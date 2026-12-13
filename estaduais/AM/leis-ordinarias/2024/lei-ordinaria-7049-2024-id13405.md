@@ -35,7 +35,7 @@ DECRETA:
 
 **Art. 4º** Os eventos públicos, privados ou público-privados deverão respeitar a ordem de prioridade estabelecida no artigo 9º da Lei Federal nº 12.305/2010, priorizando as ações voltadas à não geração e à redução da geração de resíduos.
 
-**Art. 5º** Para efeito de aplicação desta Lei, consideram- se eventos:
+**Art. 5º** Para efeito de aplicação desta Lei, consideram-se eventos:
 
 I – shows e festivais musicais;
 

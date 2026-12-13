@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137393
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137393/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137393"
-sha256_texto: "83f0826c1895b37f6c14f25b771da0ac958acd6534431e8d5ee210e5e83cfee7"
+sha256_texto: "ffddb9930d64ddf0c388de190d969439400e11a483ecdc3664de53816db1b266"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 79, de 4 de abril de 2024
@@ -312,7 +312,7 @@ a) Quanto ao percentual de presunção aplicável para fins de determinação da
 
 especificamente, art. 33, §1º., III, “b”, da Normativa RFB nº 1700, de 2017); a.2) À sua edição anteriormente à criação/existência das Sociedades de Crédito Direto, na forma da Resolução CMN nº 4.656. de 2018. a.3) Assim, também restam plenamente aplicáveis ao tema as considerações já aqui tecidas quanto à não aplicabilidade do dispositivo às SCDs, bem como quanto à impossibilidade de utilização de integração analógica com fulcro nos arts. 97 e 108 do CTN, visto que se está novamente diante de dispositivo normatizador de alíquota tributária. a.4) A partir do exposto, como corolário, de se entender aplicável à Consulente o percentual geral de presunção de 8% constante do art. 33., caput daquela Instrução Normativa nº 1.700, de 2017, caso de fato não desenvolva nenhuma das outras atividades elencadas nos demais incisos daquele art. 33 (como reporta a Consulente e se assume aqui como fato).
 
-b) Quanto ao percentual de presunção aplicável para fins de determinação da base de cálculo estimada de CSLL: Aqui, verifica-se que o questionamento da contribuinte, detalhado no âmbito dos itens 32 a 34 da Consulta formulada, limita- se a tentar a confirmar a aplicação de disposição literal de lei (arts. 15 e 20 da Lei nº 9.249, de 1995), a partir da classificação das receitas da atividade da contribuinte (classificação esta de sua responsabilidade). b.1) Assim, o questionamento relativo à matéria deve ser declarado ineficaz (assim, sem a produção de quaisquer efeitos futuros pela presente consulta), com base no inciso IX do art. 27 da Instrução Normativa RFB nº 2.058, de 2021, uma vez que se trata de fato definido e declarado em disposição literal de lei:
+b) Quanto ao percentual de presunção aplicável para fins de determinação da base de cálculo estimada de CSLL: Aqui, verifica-se que o questionamento da contribuinte, detalhado no âmbito dos itens 32 a 34 da Consulta formulada, limita-se a tentar a confirmar a aplicação de disposição literal de lei (arts. 15 e 20 da Lei nº 9.249, de 1995), a partir da classificação das receitas da atividade da contribuinte (classificação esta de sua responsabilidade). b.1) Assim, o questionamento relativo à matéria deve ser declarado ineficaz (assim, sem a produção de quaisquer efeitos futuros pela presente consulta), com base no inciso IX do art. 27 da Instrução Normativa RFB nº 2.058, de 2021, uma vez que se trata de fato definido e declarado em disposição literal de lei:
 
 **Art. 27.** Não produz efeitos a consulta formulada: (...)
 

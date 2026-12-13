@@ -21,6 +21,6 @@ LEI N. 1.574, de 6 de novembro de 19 56 para o Pia que dip empolal
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • •u sanciono a seguinte Lei:
 
-Art. 1ª - Fica aberto, pela Secretaria do In- terior e Segurança Pública, o crédito especial de ($ 90.000,00 (noventa mil cruzeiros), destinado à aquisição de novo aparelhe mento para a Estação de Radio-Telegrafia do Palácio do Govêrno.
+Art. 1ª - Fica aberto, pela Secretaria do Interior e Segurança Pública, o crédito especial de ($ 90.000,00 (noventa mil cruzeiros), destinado à aquisição de novo aparelhe mento para a Estação de Radio-Telegrafia do Palácio do Govêrno.
 
-**Art. 2°** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado de Paraíba, em João Pessoa, 6 de novembro de 1956, 688 da Proclamação da Repú- blica. téria diteira
+**Art. 2°** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado de Paraíba, em João Pessoa, 6 de novembro de 1956, 688 da Proclamação da República. téria diteira

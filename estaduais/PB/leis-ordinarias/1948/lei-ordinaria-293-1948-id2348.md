@@ -23,6 +23,6 @@ O Presidente da Assembléia faz saber que o Po der Legislativo do Estado decreta
 
 **Art. 20** - A verba de que trata o artigo 1º ser virá também para o mobiliário concernente aos salões a se - rem construidos.
 
-**Art. 30** - Revogam-se as disposições em contrá- rio. Paço da Assembléia Legislativa do Estado da Pa raiba, em 27 de Dezembro de 1948. Larichientant, MLL.
+**Art. 30** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa raiba, em 27 de Dezembro de 1948. Larichientant, MLL.
 
 PabLloada Do BIÁRIO OFICIAL do 2la 29 de da- SECAETARIA DA ASSENDIÁZA LEGISLATIVA, 29-DO- sambro-1968. 5 Sertario

@@ -21,7 +21,7 @@ LEI N. 279, de 15 de DEZEMBRO de 1948 Concede, um auxilio d 020.000,00 a Orquest
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica concedido um auxílio na impor- tância de vinte mil cruzeiros (@$ 20.000,00), à Orquestra sin fônica da Paraiba que, em consequência, se obrigará a prong ver concertos populares nesta Capital.
+**Art. 12** - Fica concedido um auxílio na importância de vinte mil cruzeiros (@$ 20.000,00), à Orquestra sin fônica da Paraiba que, em consequência, se obrigará a prong ver concertos populares nesta Capital.
 
 **Art. 29** - Para o atendimento do artigo antes rior, o Poder Executivo abrirá, no corrente exercício, ocrg dito especial necessário.
 

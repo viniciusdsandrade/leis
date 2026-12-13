@@ -19,8 +19,8 @@ baixado_em: 2026-10-13
 
 LEI N.° 2,002, DE 16 DE MARÇO DE 1959• Subvenciona a Escola Nornal Regiongi da cidade de quite, e da outras videncias+
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedida à Bacola Normal Begio nal da cidade de Cuité, uma subvenção anual de 1$ 24.000,00 (vin- te e quatro mil cruzeiros). Art, 28 - Para o cumprimento deste Lei, corrente exercício, é o Govêrno do Estado autorizado a abrir o crédito especial de igual importância.
+**Art. 18** - Fica concedida à Bacola Normal Begio nal da cidade de Cuité, uma subvenção anual de 1$ 24.000,00 (vinte e quatro mil cruzeiros). Art, 28 - Para o cumprimento deste Lei, corrente exercício, é o Govêrno do Estado autorizado a abrir o crédito especial de igual importância.
 
 **Art. 38** - A subvenção a que se refere esta las, constará, anualmente, do Orçamento do Estado, a partir de 1958 • revogadas as disposições en contrário. Paço da Assembléia Legialativa do Estado da Paraíba, 26 de Março de 1959. PRESIDENTE Sui Maranha CONTÄNTO Inneisfiestei tin 2ª SECRETARIO

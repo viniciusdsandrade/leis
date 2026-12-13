@@ -21,7 +21,7 @@ Transfere, eventualmente, a sede do Poder Legislativo para o fim que menciona.
 
 A ASSEMBLÉIA LEGISLA TIV A DO ESTADO DE RONDÔNIA aprovou e eu promulgo a seguinte Resolução:
 
-**Art. 1°.** Fica transferida, eventualmente, a sede do Poder Legislativo para a cidade de Ji-Paraná, a funcionar, excepcionalmente em Sessão Ordinária, no dia 13 de novembro do corrente ano, às 15:00 ho- ras, nas instalações do Clube Vera Cruz, localizado na avenida 2 de abril, 1345, dando cumprimento ao propósito da Assembléia Itinerante para deliberar matérias em condições regimentais e constantes da Or- dem do Dia.
+**Art. 1°.** Fica transferida, eventualmente, a sede do Poder Legislativo para a cidade de Ji-Paraná, a funcionar, excepcionalmente em Sessão Ordinária, no dia 13 de novembro do corrente ano, às 15:00 horas, nas instalações do Clube Vera Cruz, localizado na avenida 2 de abril, 1345, dando cumprimento ao propósito da Assembléia Itinerante para deliberar matérias em condições regimentais e constantes da Ordem do Dia.
 
 **Art. 2°.** Esta Resolução entra em vigor na d a sua publicação.
 

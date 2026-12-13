@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.bariri.sp.leg.br/norma/1060"
 fonte_texto: "https://sapl.bariri.sp.leg.br/media/sapl/public/normajuridica/1990/1060/lei_organica_atualizada__ate_emenda_32-2025.pdf"
 sha256_fonte: "713a2d84ad2bf6da13d992ca58b96cd85a8ab733dd9d0a87b361986fa27ef7d5"
-sha256_texto: "65b859812c6bdedd551e7a30ceccae0b6597720643c5b5183ebae84f997642bf"
+sha256_texto: "2c47cdf47b1a65b9c34c46f23b977550a4d3d03d09e7fd6e3302f755cb20431a"
 baixado_em: "2026-10-15"
 ---
 
@@ -176,7 +176,7 @@ II- elaborar seu Regimento Interno;
 
 III- dispor sobre a organização de sua Secretaria, funcionamento, polícia, criação, transformação e ou extinção dos cargos, empregos e funções de seus serviços e fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias;
 
-IV- dar posse ao Prefeito e ao Vice-Prefeito eleitos, conhecer de suas renúncias e afastá- los definitivamente do exercício dos cargos;
+IV- dar posse ao Prefeito e ao Vice-Prefeito eleitos, conhecer de suas renúncias e afastá-los definitivamente do exercício dos cargos;
 
 V- conceder licença aos Vereadores, ao Prefeito e ao Vice-Prefeito para afastamento do cargo;
 
@@ -846,7 +846,7 @@ Art. 70- Os instrumentos de planejamento municipal mencionados no artigo anterio
 
 § 2º- A escolha do órgão de imprensa particular para divulgação dos atos municipais será feita por meio de licitação em que se levarão em conta, além dos preços, as circunstâncias de periodicidade, tiragem e distribuição.
 
-Art. 72- A formalização dos atos administrativos da competência do Prefeito far- se-á:
+Art. 72- A formalização dos atos administrativos da competência do Prefeito far-se-á:
 
 I- mediante decreto, numerado em ordem cronológica, quando se tratar de:
 

@@ -206,7 +206,7 @@ SEÇÃO: Operações para Repasse - 2
 
 22 – Quando a renovação de operações constantes do item 1 do MNI 4-14-2 constituir novo crédito com base na Resolução n. 63, de 21.05.67, podem ser utilizados recursos dos depósitos especificados no item 14, no item 2 do MNI 6-7-1 ou ao amparo da Resolução n. 595, de 16.01.80. (Res. l.107-I) (\*)
 
-23 - A liberação dos recursos depositados junto ao Banco Central, na forma do item anterior far- se-á a pedido das instituições financeiras. (Res. 1.107-III) (\*)
+23 - A liberação dos recursos depositados junto ao Banco Central, na forma do item anterior far-se-á a pedido das instituições financeiras. (Res. 1.107-III) (\*)
 
 24 - A renovação de que trata o item 1 do MNI 4-14-2, com a utilização dos recursos de operações novas ou de operações já contratadas, está sujeita à prévia autorização do Departamento de Fiscalização e Registro de Capitais Estrangeiros (FIPCF), mediante utilização de modelos próprios. (Com. Firce 157-1 e 2) (\*)
 

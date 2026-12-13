@@ -17,13 +17,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5. 461 , de 11 de setembro de 19 91
 
-Reconhece de Utilidade Pública a Fun- dação da Associação de Desenvolvimen- to Comunitário de "ZUMBI" e dá outras providências.
+Reconhece de Utilidade Pública a Fundação da Associação de Desenvolvimento Comunitário de "ZUMBI" e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica reconhecida de Utilidade Pública a Fundação da Associação de Desenvolvimento Comunitário de "ZUMBI", com sede e foro no Município de Alagoa Grande.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogam-se as disposições em contrário.
 

@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 12** - A atual Escola de 1º Grau da Viração, 1oca- lizada na cidade de Canta Rita, passa a ser denominada Escola Istadu- al de 12 Grau Frof. José Vaz.
 
-**Art. 29** - Esta Lei entrará en vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em JoãO Pes- soa, 20 de Julho de 1983; 95º da Proclamação da República. GOVERNADOR JOSÉ JACKSON CARNEIRO DE CARVALHO SECRETÁRIO DA EDUCAÇÃO E CUICURA
+**Art. 29** - Esta Lei entrará en vigor na data de sua pu blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em JoãO Pessoa, 20 de Julho de 1983; 95º da Proclamação da República. GOVERNADOR JOSÉ JACKSON CARNEIRO DE CARVALHO SECRETÁRIO DA EDUCAÇÃO E CUICURA
 
 PUBLICADO NO D. OFCIAL DESTA DATA - 27: julho : 198= outerde

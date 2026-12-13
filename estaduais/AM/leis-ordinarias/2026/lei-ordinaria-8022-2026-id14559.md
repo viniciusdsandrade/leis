@@ -25,7 +25,7 @@ DECRETA:
 
 **Art. 1º** Fica obrigatória a notificação compulsória às autoridades de saúde de resultados do teste de triagem neonatal que apresentarem alguma alteração, sejam os realizados por laboratórios da rede pública, rede privada ou quaisquer outros laboratórios situados no âmbito do estado do Amazonas, visando à adoção de medidas para prevenção de complicações e sequelas, especialmente as neurológicas.
 
-**Parágrafo único.** Respeitando-se os prazos estabelecidos para as etapas da triagem, conforme as normativas do Ministério da Saúde, poderá ser realizada a busca ativa dos recém- nascidos que não realizaram o teste do pezinho ou que, tendo realizado o teste, não compareceram à consulta agendada, e, nos casos de resultados alterados, as providências devem ser imediatas.
+**Parágrafo único.** Respeitando-se os prazos estabelecidos para as etapas da triagem, conforme as normativas do Ministério da Saúde, poderá ser realizada a busca ativa dos recém-nascidos que não realizaram o teste do pezinho ou que, tendo realizado o teste, não compareceram à consulta agendada, e, nos casos de resultados alterados, as providências devem ser imediatas.
 
 **Art. 2º** O Poder Executivo poderá regulamentar esta Lei, no que couber, quando necessário, assegurando a sua execução.
 

@@ -23,6 +23,6 @@ LEI Nº 683, de 21 de concede pensão. o VID Governador do Estado da Paraíba, F
 
 **Art. 39** - A presente Lei entrará em vigor na da ta de sua publicação.
 
-**Art. 4º** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em Jo- ao Pessoa, 21 de dezembro de 1951; 632 da Proclamação da Repú - blica. em finna de de dire
+**Art. 4º** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 21 de dezembro de 1951; 632 da Proclamação da Repú - blica. em finna de de dire
 
 Publioada no DIÁRIO OFICIAL de 23 do corrente. SECNITARIA DO GOVERNO, 24-Dezembro-1951 Jos topa l SECASTÁRIO

@@ -21,17 +21,17 @@ LEI N.° 4.582 de 19 83 dezembro Reajusta vencimentos, sa lários, gratificaçõ
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - São reajustados os níveis de retribuição dos servidores - ativos e inativos - do Quadro Permanente e Quadro Especi- al da Secretaria do Poder Legislativo, observados os critérios desta
+**Art. 10** - São reajustados os níveis de retribuição dos servidores - ativos e inativos - do Quadro Permanente e Quadro Especial da Secretaria do Poder Legislativo, observados os critérios desta
 
 Lei e valores mensais estabelecidos nos Anexos I, II, III, IV, V, VI, VII, VIII e IX.
 
-**Art. 20** - Ficam transformados em FAG-1 os atuais sim bolos FAG-2 e FAG-3, enquanto os atuais FAG-4 ficam transformados em FAG-2 e são reajustados nos termos do anexo X. Parágrafo Onico - As Funções Gratificadas correspon- dentes aos símbolos FG-1 e FG-2 são reajustados de acordo com o anexo XI.
+**Art. 20** - Ficam transformados em FAG-1 os atuais sim bolos FAG-2 e FAG-3, enquanto os atuais FAG-4 ficam transformados em FAG-2 e são reajustados nos termos do anexo X. Parágrafo Onico - As Funções Gratificadas correspondentes aos símbolos FG-1 e FG-2 são reajustados de acordo com o anexo XI.
 
 **Art. 30** - Os salários dos servidores regidos pelo Di reito do Trabalho ficam reajustados de conformidade com os critérios e valores mensais estabelecidos no Anexo XII.
 
 **Art. 40** - Os proventos e vantagens dos servidores inativos são reajustados para os valores constantes do Anexo XIII.
 
-**Art. 50** - E fixado em CR$ 1.200,00 (hum mil e duzen- tos cruzeiros), por dependente, o valor do Salário-Familia.
+**Art. 50** - E fixado em CR$ 1.200,00 (hum mil e duzentos cruzeiros), por dependente, o valor do Salário-Familia.
 
 PUBLICADO NO D. OFICIAL DESTA DATA En 231/2/1983 Suedes
 
@@ -39,7 +39,7 @@ PUBLICADO NO D. OFICIAL DESTA DATA En 231/2/1983 Suedes
 
 **Art. 69** - Fica extinta a Gratificação de Servi ços Auxiliares (GSA), criada pelo artigo 11 da Lei nọ 4.168, de 10 de setembro de 1980.
 
-**Art. 70** - A partir da vigência desta lei, Gratificação de Apoio Parlamentar (GAP), criada pela Lei no 4.326, de 11 de setembro de 1981, será devida aos integrantes das cate- gorias funcionais constantes dos Anexos a esta Lei e nos percen- tuais a seguir indicados, incidentes sobre o vencimento do fun- cionario:
+**Art. 70** - A partir da vigência desta lei, Gratificação de Apoio Parlamentar (GAP), criada pela Lei no 4.326, de 11 de setembro de 1981, será devida aos integrantes das categorias funcionais constantes dos Anexos a esta Lei e nos percentuais a seguir indicados, incidentes sobre o vencimento do funcionario:
 
 ANEXOS PERCENTUAL 50% II 50% III 30 % Paragrafo Onico - A partir da vigência desta Lei, fica extinta a Gratificação de Apoio Parlamentar (GAP) ora concedida aos integrantes das categorias e classes funcionais constantes dos Anexos IV, V, VI, VII, VIII, IX, X, XI e XII.
 
@@ -57,11 +57,11 @@ Auxiliares PL-SAS-900 - Serv. Assist. e de Saude
 
 PL-ANS-600 - Atividades de Nível Superior
 
-**§ 10** - E da competência da Mesa Diretora do Poder Legislativo o ato de concessão individual da gratificação Função de Assessoramento e Assistência - FAA, devendo ser publi- cado no Diario do Poder Legislativo.
+**§ 10** - E da competência da Mesa Diretora do Poder Legislativo o ato de concessão individual da gratificação Função de Assessoramento e Assistência - FAA, devendo ser publicado no Diario do Poder Legislativo.
 
-**§ 20** - Os servidores que forem designados pa ra o exercicio de Função de Assesscramento e Assistência - FAA, ficarão sujeitos a regime especial de trabalho, sem qualquer re- muneração adicional, vedada, ainda, a percepção cumulativa de funçoes gratificadas, de representação de cargos em comissão ou de gabinete.
+**§ 20** - Os servidores que forem designados pa ra o exercicio de Função de Assesscramento e Assistência - FAA, ficarão sujeitos a regime especial de trabalho, sem qualquer remuneração adicional, vedada, ainda, a percepção cumulativa de funçoes gratificadas, de representação de cargos em comissão ou de gabinete.
 
-**§ 30** - A Função de Assessoramento e Assistên cia-FAA é incorporável aos proventos de aposentadoria, obedeci- das as disposições pertinentes do Estatuto dos Funcionários Pú- blicos Civis do Estado.
+**§ 30** - A Função de Assessoramento e Assistên cia-FAA é incorporável aos proventos de aposentadoria, obedecidas as disposições pertinentes do Estatuto dos Funcionários Públicos Civis do Estado.
 
 **§ 40** - A Gratificação de Função de Assessora mento e Assistência (FAA) poderã ser atribuida individualmente
 
@@ -81,21 +81,21 @@ PROCURADORIA JURIDICA
 
 **§ 50** - Para os efeitos do parágrafo anterior é estipulada em quinze (15) vezes a retribuição integral do simbo lo PL-DAS-l a disponibilidade mensal a ser utilizada.
 
-**§ 60** - A Assembleia Legislativa só poderá pe- dir a cessao de servidores de outros orgãos quando o ato for fun- damentado na necessidade de prover cargos em comissão ou • função gratificada, ou para prestar assessoramento ou assistência aos or gãos e unidades constantes do paragrafo quarto.
+**§ 60** - A Assembleia Legislativa só poderá pedir a cessao de servidores de outros orgãos quando o ato for fundamentado na necessidade de prover cargos em comissão ou • função gratificada, ou para prestar assessoramento ou assistência aos or gãos e unidades constantes do paragrafo quarto.
 
 **Art. 10** - A Mesa Diretora da Assembléia Legis lativa constituira Comissão Especial de Enquadramento de Cargos para proceder ao aproveitamento de servidores em vagas existentes no Quadro Permanente até o dia 31 de março de 1984, obedecidas as normas e criterios a serem estabelecidos em Ato da Mesa.
 
 **Art. 11** - ... VETADO.
 
-**Art. 12** - Os quantitativos e níveis salariais dos Empregos e Funções regidos pelo Direito do Trabalho na Secre- taria da Assembléia, a que se refere o artigo 23 da Lei nọ 4.326,
+**Art. 12** - Os quantitativos e níveis salariais dos Empregos e Funções regidos pelo Direito do Trabalho na Secretaria da Assembléia, a que se refere o artigo 23 da Lei nọ 4.326,
 
-5. ESTADO DA PARAÍBA de 11 de dezembro de 1981, (quadro Especial), são fixados no Qua dro em anexo. Parágrafo Unico - Os requisitos essenciais pa ra o provimento, bem como as prerrogativas, atribuições gerais e especificas, nomenclatura e distribuição por Grupos Ocupacionais dos Empregos e Funções a que se refere o "caput" do artigo, serão es- tabelecidos em ato da Mesa Diretora da Assembléia Legislativa.
+5. ESTADO DA PARAÍBA de 11 de dezembro de 1981, (quadro Especial), são fixados no Qua dro em anexo. Parágrafo Unico - Os requisitos essenciais pa ra o provimento, bem como as prerrogativas, atribuições gerais e especificas, nomenclatura e distribuição por Grupos Ocupacionais dos Empregos e Funções a que se refere o "caput" do artigo, serão estabelecidos em ato da Mesa Diretora da Assembléia Legislativa.
 
-**Art. 13** - A Mesa Diretora da Assembleia Legis lativa disciplinara, até 30 de junho de 1984, e através de Ato da Mesa, as normas, critérios e procedimentos necessários à seleção interna destinada a composição do Quadro Especial criado pelo ar- tigo 12, só podendo utilizar como clientela originária, os atuais servidores contratados pelo regime da Consolidação das Leis do Trabalho (CLT) com base no artigo 23 da Lei nọ 4.326/81, 1 VETA S DO 1
+**Art. 13** - A Mesa Diretora da Assembleia Legis lativa disciplinara, até 30 de junho de 1984, e através de Ato da Mesa, as normas, critérios e procedimentos necessários à seleção interna destinada a composição do Quadro Especial criado pelo artigo 12, só podendo utilizar como clientela originária, os atuais servidores contratados pelo regime da Consolidação das Leis do Trabalho (CLT) com base no artigo 23 da Lei nọ 4.326/81, 1 VETA S DO 1
 
-**Art. 14** - Fica proibida, até o dia 30 de ju- nho de 1984, a admissão de servidores para o Quadro Especial da Secretaria da Assembléia Legislativa.
+**Art. 14** - Fica proibida, até o dia 30 de junho de 1984, a admissão de servidores para o Quadro Especial da Secretaria da Assembléia Legislativa.
 
-**Art. 15** - Fica revogado o artigo 19 da Lei no 4.326, de ll de setembro de 1981, e as demais disposições em con- trário.
+**Art. 15** - Fica revogado o artigo 19 da Lei no 4.326, de ll de setembro de 1981, e as demais disposições em contrário.
 
 **Art. 16** - Esta Lei entra em vigor em lo de ja neiro de 1984. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 21 de dezembro de 1983; 950 da Proclamação da Repú - blica. WILSON LEITE TRAG Governador
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 26499 , PLO 12
 fonte: "https://sapl.campinas.sp.leg.br/norma/14344"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1970/14344/14344_texto_integral.pdf"
 sha256_fonte: "5aaae0349aa08b7c8e8ea5ade647214fcd9add86be82a5efbee3ee5242ca7436"
-sha256_texto: "0bebc9eb0b61a0f2006f285ded36fc0b545297972a3770332070cd57735bebce"
+sha256_texto: "a76de809eca97c65711e3ec00ba8c7fffd10ba6b1836b7f98083e7c04fbadb42"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ a) QUADRO FIXO
 
 III – Gratificações por serviços extraordinários ..................... Cr$ 42.000,00 0111 – 3130/00 – SERVIÇOS DE TERCEIROS
 
-III – Consertos diversos, fretes, carretos, serviços telefônicos e outros prestados por terceiros .................................... Cr$ 10.000,00 0111 – 3200/82 – TRANSFERÊNCIAS CORRENTES 0111 – 3230/82 – TRANSFERÊNCIA DE ASSISTÊNCIA E PREVI- DÊNCIA SOCIAL
+III – Consertos diversos, fretes, carretos, serviços telefônicos e outros prestados por terceiros .................................... Cr$ 10.000,00 0111 – 3200/82 – TRANSFERÊNCIAS CORRENTES 0111 – 3230/82 – TRANSFERÊNCIA DE ASSISTÊNCIA E PREVIDÊNCIA SOCIAL
 
 I – Despesas com aposentadorias já concedidas ................. Cr$ 30.000,00 SOMA .................................... Cr$ 82.000,00
 
@@ -43,7 +43,7 @@ a) QUADR FIXO
 
 I – Vencimentos e vantagens ............................................... Cr$ 42.000,00 0111 – 3130/00 – SERVIÇOS DE TERCEIROS
 
-I – Para atender as despesas com publicação de atos ofici- ais , divulgação de assuntos legislativos e outros .......... Cr$ 10.000,00 0111 – 3200/82 – TRANSFERÊNCIAS CORRENTES 0111 – 3230/82 – TRANSFERENCIA DE ASSISTÊNCIA E PREVI- DÊNCIA SOCIAL
+I – Para atender as despesas com publicação de atos oficiais , divulgação de assuntos legislativos e outros .......... Cr$ 10.000,00 0111 – 3200/82 – TRANSFERÊNCIAS CORRENTES 0111 – 3230/82 – TRANSFERENCIA DE ASSISTÊNCIA E PREVIDÊNCIA SOCIAL
 
 II – Despesas com aposentadorias a serem concedidas .... Cr$ 30.000,00 SOMA ................................... Cr$ 82.000,00
 

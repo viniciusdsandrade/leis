@@ -19,13 +19,13 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 DECRETO LEGISLATIVO N° 233, DE 21 DE NOVEMBRO DE 2007.
 
-Concede a Medalha do Mérito Legislati- vo ao Tenente PM Augusto Prudente de Almeida.
+Concede a Medalha do Mérito Legislativo ao Tenente PM Augusto Prudente de Almeida.
 
 A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta:
 
 Faço saber que a Assembléia Legislativa, com fulcro no Decreto Legislativo n ° 155, de 27 de setembro de 2001, alterado pelo Decreto n" 165, de 28 de julho de 2003, decretou, e eu, Neodi Carlos, Presidente, promulgo o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedida a Medalha do Mérito Legislativo ao Senhor Tenente PM Augus- to Prudente de Almeida.
+**Art. 1°.** Fica concedida a Medalha do Mérito Legislativo ao Senhor Tenente PM Augusto Prudente de Almeida.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

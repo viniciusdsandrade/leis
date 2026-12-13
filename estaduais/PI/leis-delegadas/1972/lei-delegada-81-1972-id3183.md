@@ -19,7 +19,7 @@ Lei nDéegaigide 28 de junho de 1912- STADODOPIALY Cria o Serviço de Retransmis
 
 **Art. 1º** - Fica criado o Serviço de Retransmissão e Repetição de - sinal de televisão, diretamente subordinado à Secretaria do Governo.
 
-**Parágrafo único** - As atividades de retransmissão e repetição de sinal de televisão serão exercidas na forma definida no Regimento da Secre- taria do Governo e segundo dispuser a legislação e instruções específicas.
+**Parágrafo único** - As atividades de retransmissão e repetição de sinal de televisão serão exercidas na forma definida no Regimento da Secretaria do Governo e segundo dispuser a legislação e instruções específicas.
 
 **Art. 2°** - Ao Serviço de Retransmissão e Repetição de Sinal de te levišão, compete:
 
@@ -33,7 +33,7 @@ IV - zelar pela conservação do patrimônio do órgão.
 
 **Art. 3º** - Ficam criados, na Secretaria do Governo, os seguintes - cargos: 1 - Diretor do Serviço de Retransmisšão - - 2-C 1 - Assessor - 4-C
 
-**Art. 4°** - O pessoal técnico indispensável à manutenção dos servi- ços de que trata a presente lei, será requisitado dos órgãos da administra- ção direta ou indireta do Estado ou contratado, na forma da Lei.
+**Art. 4°** - O pessoal técnico indispensável à manutenção dos serviços de que trata a presente lei, será requisitado dos órgãos da administração direta ou indireta do Estado ou contratado, na forma da Lei.
 
 **Art. 5º** - As despesas decorrentes da criação, instalação e manuten ção do Serviço de Retransmissão e Repetição de sinal de televisão correrão' por conta do Orçamento da Secretaria do Governo e será complementado, se for
 
@@ -49,7 +49,7 @@ IV - zelar pela conservação do patrimônio do órgão.
 
 **Art. 3º** - Ficam criados, na Secretaria do Governo, os seguintes - cargos: 1 - Diretor do Serviço de Retransmisšão - - 2-C 1 - Assessor - 4-C
 
-**Art. 4º** - O pessoal técnico indispensável à manutenção dos servi- ços de que trata a presente lei, será requisitado dos órgãos da administra- ção direta ou indireta do Estado ou contratado, na forma da Lei.
+**Art. 4º** - O pessoal técnico indispensável à manutenção dos serviços de que trata a presente lei, será requisitado dos órgãos da administração direta ou indireta do Estado ou contratado, na forma da Lei.
 
 **Art. 59** - As despesas decorrentes da criação, instalação e manuten ção do Serviço de Retransmissão e Repetição de sinal de televisão correrão' por conta do Orçamento da Secretaria do Governo e será complementado, se for o caso, com abertura de crédito suplementar.
 
@@ -65,7 +65,7 @@ IV - zelar pela conservação do patrimônio do órgão.
 
 **Art. 3º** - Ficam criados, na Secretaria do Governo, os seguintes - cargos: 1 - Diretor do Serviço de Retransmisšão - - 2-C - 4-C 1 - Assessor
 
-**Art. 4°** - O pessoal técnico indispensável à manutenção dos servi- ços de que trata a presente lei, será requisitado dos órgãos da administra- ção direta ou indireta do Estado ou contratado, na forma da Lei.
+**Art. 4°** - O pessoal técnico indispensável à manutenção dos serviços de que trata a presente lei, será requisitado dos órgãos da administração direta ou indireta do Estado ou contratado, na forma da Lei.
 
 **Art. 5º** - As despesas decorrentes da criação, instalação e manuten ção do Serviço de Retransmissão e Repetição de sinal de televisão correrão' por conta do Orçamento da Secretaria do Governo e será complementado, se for
 

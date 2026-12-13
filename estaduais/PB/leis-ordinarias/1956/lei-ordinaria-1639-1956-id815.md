@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 1.639, de 19 de dezembro de 1956. de Teixeira, e da outras provi- dencias.
+LEI N. 1.639, de 19 de dezembro de 1956. de Teixeira, e da outras providencias.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

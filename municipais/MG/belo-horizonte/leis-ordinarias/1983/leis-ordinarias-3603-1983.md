@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei3603.doc); promulgaçã
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/3603/1983"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761de31c85011e1bc2a2c30578"
 sha256_fonte: "ffaa2add1c6d4ec727a31a46392499d44d3c36d6b6f0857e4f1e42af2706a05e"
-sha256_texto: "a3e4a729d6c104fcddeea98566cc03f4887f16f48e9dae5ccd9a0f9eeddf18ef"
+sha256_texto: "a1e0a3c0b69d4bbb9cac7bd8332d10581e57b4f144c788d46a14d700aa51aa57"
 baixado_em: "2026-12-08"
 revogada: null
 ---
@@ -25,7 +25,7 @@ revogada: null
 
 O Povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Executivo autorizado a conceder licença para instalação e funcionamento de feiras- livres em vias públicas da Capital.
+**Art. 1º** - Fica o Executivo autorizado a conceder licença para instalação e funcionamento de feiras-livres em vias públicas da Capital.
 
 **Art. 2º** - A licença, referida no artigo anterior, será gratuita e o feirante ao requerê-la apresentará atestados de conduta, de sanidade e preencherá as condições exigidas em regulamento, elaborado pelas Secretarias Municipais de Desenvolvimento Urbano e de Saúde.
 

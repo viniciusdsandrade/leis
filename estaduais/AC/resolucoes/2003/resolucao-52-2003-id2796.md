@@ -21,6 +21,6 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE, no uso de suas atr
 
 **Art. 1°** ADMITIR, na forma do que preceitua a Resolução n° 84/2000, de 9 de novembro de 2000, o senhor Eusaniro Santiago de Melo, para exercer o cargo em comissão de Secretário Parlamentar SP-EG-4, da Liderança do Bloco Popular Mobilizador - BPM, na Assembléia Legislativa do Estado do Acre.
 
-**Art. 2°** Os efeitos financeiros decorrentes desta Resolução contar- se-ão a partir de 6 de março de 2003.
+**Art. 2°** Os efeitos financeiros decorrentes desta Resolução contar-se-ão a partir de 6 de março de 2003.
 
 **Art. 3°** Revogam-se as disposições em contrário. Sala das Sessões "MILTON DE MATOS ROCHA", 20 de março de 2003 Deputado Sérgio Oliveira Presidente риса Deputado Moisés Diniz Deputado Ronald Polanco 2° Secretário 1° Secretário

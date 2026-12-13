@@ -21,7 +21,7 @@ LEI N. 1.373 de 9 de 19 55 de dezembro de bireito da Para pato a facuitado
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a entregar à Faculdade de Direito da Paraíba, a titulo de adi- antamento, importância até $ 500.000,00 (quinhentos m11 cru- zeiros), destinada à sua manutenção, e a abrir o crédito es- pecial necessário.
+**Art. 1º** - Fica o Poder Executivo autorizado a entregar à Faculdade de Direito da Paraíba, a titulo de adiantamento, importância até $ 500.000,00 (quinhentos m11 cruzeiros), destinada à sua manutenção, e a abrir o crédito especial necessário.
 
 **Art. 2°** - A importância adiantada será resti- tulda pela Faculdade logo que receba as subvenções e auxílios que lhe forem concedidos.
 

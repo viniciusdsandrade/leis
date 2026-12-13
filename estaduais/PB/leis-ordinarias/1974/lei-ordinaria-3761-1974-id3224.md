@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.761 , de 08 de de 19 74 outubro Autoriza doação de imoveis do pa- trimônio do Estado à Prefeitura Munici- pal de Riacho dos Cavalos.
+LEI N.° 3.761 , de 08 de de 19 74 outubro Autoriza doação de imoveis do patrimônio do Estado à Prefeitura Municipal de Riacho dos Cavalos.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Governo do Estado autorizado a doar à Prefeitura Municipal de Riacho dos Cavalos, os seguintes i- móveis, com sua destinação específica: uma faixa de terra - consi- derada improdutiva e devoluta - medindo 100 (cem) metros de largu- ra por 350 (trezentos e cinquenta) de comprimento, pertencente Fazenda Experimental, localizada naquele município e subordinada à Secretaria da Agricultura, Indústria e Comércio, além de um terre- no sem utilização, vizinho ao Grupo Escolar ''Daniel Carneiro", da mesma comuna.
+**Art. 1º** - Fica o Governo do Estado autorizado a doar à Prefeitura Municipal de Riacho dos Cavalos, os seguintes imóveis, com sua destinação específica: uma faixa de terra - considerada improdutiva e devoluta - medindo 100 (cem) metros de largura por 350 (trezentos e cinquenta) de comprimento, pertencente Fazenda Experimental, localizada naquele município e subordinada à Secretaria da Agricultura, Indústria e Comércio, além de um terreno sem utilização, vizinho ao Grupo Escolar ''Daniel Carneiro", da mesma comuna.
 
-**Art. 2°** - Os imóveis referidos no artigo preceden- te destinam-se à ampliação da área da cidade de Riacho dos Cava - los, devendo o primeiro ser utilizado na construção de casas popu- lares que serão distribuídas sem compensações financeiras a pes- soas reconhecidamente pobres, residentes na localidade, e o último, à edificação de um próprio municipal.
+**Art. 2°** - Os imóveis referidos no artigo precedente destinam-se à ampliação da área da cidade de Riacho dos Cava - los, devendo o primeiro ser utilizado na construção de casas populares que serão distribuídas sem compensações financeiras a pessoas reconhecidamente pobres, residentes na localidade, e o último, à edificação de um próprio municipal.
 
 **Art. 3°** - Observar-se-ão as seguintes precauções para a concretização desses atos:
 
@@ -35,6 +35,6 @@ O NO D. ORCIA! OLSIA DATA / TzŽ4
 
 2 .
 
-c) os lotes não ocupados por construção após dois anos de concretizada a doação, serão revertidos ao patrimônio mu- nicipal.
+c) os lotes não ocupados por construção após dois anos de concretizada a doação, serão revertidos ao patrimônio municipal.
 
 **Art. 4°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 08 de outubro de 1974; 86° da Proclamação da República.

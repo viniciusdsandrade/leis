@@ -25,4 +25,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 22** - É autorizado a abertura de crédito especial até Cr$ 24.000,00 (vinte e quatro mil cruzeiros) com vigência em dois exercícios, necessário ao cumprimento do artigo anterior.
 
-**Art. 3º** - Esta Iei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa , 72º da Proclamação da Repúbica. 8 de Novembro de 1961‹
+**Art. 3º** - Esta Iei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa , 72º da Proclamação da Repúbica. 8 de Novembro de 1961‹

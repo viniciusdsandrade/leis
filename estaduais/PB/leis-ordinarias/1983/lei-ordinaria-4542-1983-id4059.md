@@ -35,10 +35,10 @@ lei entra em vigor na data de sua publicação.
 
 PUBLICADO NO D. OFICIAL DESTA DATA -1 12211983 Em \_ suleite
 
-ESTADO DA PARAÍBA GABINETE DO GOVERNADOR PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 30 de novembro de 1983; 959 da Proclamação da República. WILSON LETTE BRAGA GOVERNADON LUIZ SILVIO RAMALHÓ Secretário do Interior e Justiça ADAILTON COELHO COSTA Secretário da Administração
+ESTADO DA PARAÍBA GABINETE DO GOVERNADOR PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de novembro de 1983; 959 da Proclamação da República. WILSON LETTE BRAGA GOVERNADON LUIZ SILVIO RAMALHÓ Secretário do Interior e Justiça ADAILTON COELHO COSTA Secretário da Administração
 
 ESTADO DA PARAÍBA GABINETE DO GOVERNADOR
 
 LEI N° 4.542 DE 30 DE NOVEMBRO DE 1983
 
-ANEXO ÚNICO TABELA 1 Tabeliães, Oficiais: do Registro, e de Protesto; Escrivães dos demais Ofícios Cr$ 201.000,00 3ª Entrância 2ª Entrancia Cr$ 176.000,00 Cr$ 151.000,00 10 Entrancia TABELA 2 Contadores, Partidores, Distribuidores, Depositários Públicos e Avaliadores Ju- diciais Cr$ 175.000,00 3ª Entrância 2ª Entrância Cr$ 153.000,00 18 Entrância Cr$ 131.000,00 TABELA 3 Escreventes e Porteiro dos Auditórios 3ª Entrância Cr$ 81.000,00 2@ Entrância Cr$ 70.000,00 1ª Entrância Cr$ 60.000,00 TABELA 4 Substitutos de Cartório 3ª Entrância Cr$ 125.000,00Ś Cr$ 113.000,00 2@ Entrância . Cr$ 97.000,00 1ª Entrância
+ANEXO ÚNICO TABELA 1 Tabeliães, Oficiais: do Registro, e de Protesto; Escrivães dos demais Ofícios Cr$ 201.000,00 3ª Entrância 2ª Entrancia Cr$ 176.000,00 Cr$ 151.000,00 10 Entrancia TABELA 2 Contadores, Partidores, Distribuidores, Depositários Públicos e Avaliadores Judiciais Cr$ 175.000,00 3ª Entrância 2ª Entrância Cr$ 153.000,00 18 Entrância Cr$ 131.000,00 TABELA 3 Escreventes e Porteiro dos Auditórios 3ª Entrância Cr$ 81.000,00 2@ Entrância Cr$ 70.000,00 1ª Entrância Cr$ 60.000,00 TABELA 4 Substitutos de Cartório 3ª Entrância Cr$ 125.000,00Ś Cr$ 113.000,00 2@ Entrância . Cr$ 97.000,00 1ª Entrância

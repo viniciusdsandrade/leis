@@ -19,11 +19,11 @@ GOVERNO DA PARAIBA
 
 LEI N. 1.922, de 29 de Dezembro de 19 58 Reconhece de utilidade pú- mília de RodatạỊồi
 
-O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Lei:
+O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - É reconhecida de utilidade pública a Escola de Enfer magem "Sta. Emília de Rodat", anexa ao Hospital Santa Isabel, da Santa Casa de Misericórdia da Paraíba.
 
-**Art. 2º** - Fica autorizado o Govêrno do Estado a conceder à men cionada instituição uma subrenção anual de 0$ 360.000,00 (trezentos e sessen- ta mil cruzeiros).
+**Art. 2º** - Fica autorizado o Govêrno do Estado a conceder à men cionada instituição uma subrenção anual de 0$ 360.000,00 (trezentos e sessenta mil cruzeiros).
 
 Art. 3ª - Fica ainda o Governador do Estado autorizado a abrir o crédito necessário ao cumprimento desta Lei.
 

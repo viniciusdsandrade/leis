@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.granito.pe.leg.br/norma/48"
 fonte_texto: "https://sapl.granito.pe.leg.br/media/sapl/public/normajuridica/1990/48/lei_organica_do_municipio_de_granito_publicada_amupe.pdf"
 sha256_fonte: "3e0c5e610d76bc6354f145ceea8a7cc71e4a4480613061b3879cfa83a1095d77"
-sha256_texto: "a0072cbbcbf84b4de7b6cd43429a7bdd5ea6e07e9719de3621633416c1034279"
+sha256_texto: "7e0322e624593aa2fc0bd587af189dd0e7453d6e00cfc52bf7bb7dc02cd614c4"
 baixado_em: "2026-10-15"
 ---
 
@@ -327,7 +327,7 @@ e) a proteção dos documentos, obras de arte e outros bens de reconhecido valor
 
 f) a proteção do meio ambiente, combate à poluição e a garantia da qualidade de vida;
 
-g) os incentivos e o tratamento jurídico diferenciado das micro- empresas e empresas de pequeno porte, assim definidas em Lei Federal e na forma da Constituição Estadual;
+g) os incentivos e o tratamento jurídico diferenciado das microempresas e empresas de pequeno porte, assim definidas em Lei Federal e na forma da Constituição Estadual;
 
 h) o fomento da agropecuária e a organização do abastecimento alimentar, ressalvadas as Competências Legislativa e Fiscalizadoras da União e do Estado;
 
@@ -417,7 +417,7 @@ GRANITO E PELO BEM-ESTAR DO SEU POVO” e, em seguida, o secretário designado p
 
 **Art.25.** Vereador que não tomar posse na sessão prevista no art. 24, poderá fazê-lo até 15 (quinze) dias depois da primeira sessão.
 
-**Art. 26.** No dia imediato à sessão de instalação, os Vereadores reunir- se-ão sob a presidência do mais idoso dentre os eleitos e presente a maioria absoluta dos seus membros, elegerão os componentes da mesa, por escrutínio secreto e maioria absoluta dos votos, considerando-os automaticamente empossados e eleitos. \* Parágrafo único revogado pela Emenda Nº 01/2004
+**Art. 26.** No dia imediato à sessão de instalação, os Vereadores reunir-se-ão sob a presidência do mais idoso dentre os eleitos e presente a maioria absoluta dos seus membros, elegerão os componentes da mesa, por escrutínio secreto e maioria absoluta dos votos, considerando-os automaticamente empossados e eleitos. \* Parágrafo único revogado pela Emenda Nº 01/2004
 
 **Art. 27.** A Mesa será composta de um Presidente, um Vice-Presidente, um primeiro Secretário e um segundo Secretário.
 
@@ -565,7 +565,7 @@ XIV – aprovação da política de desenvolvimento urbano, atendidas as diretri
 
 XV – autorização ao Prefeito Municipal, mediante lei específica para área incluída previamente do plano diretor da cidade, nos termos da
 
-Lei Federal, impor ao proprietário do solo urbano não edificado, sub- utilizado ou não utilizado, aplicando-lhe as penas do art. 182, § 4º da Constituição Federal.
+Lei Federal, impor ao proprietário do solo urbano não edificado, sub-utilizado ou não utilizado, aplicando-lhe as penas do art. 182, § 4º da Constituição Federal.
 
 ##### SEÇÃO V DOS VEREADORES
 
@@ -1525,7 +1525,7 @@ I – formação de consciência sanitária individual nas primeiras idades, atr
 
 II – serviços hospitalares e dispensários, cooperando com a União e o Estado, bem como as iniciativas particulares e filantrópicas;
 
-III – combate à moléstias específicas, contagiosas e infecto- contagiosas;
+III – combate à moléstias específicas, contagiosas e infecto-contagiosas;
 
 IV – combate ao uso de tóxico;
 
@@ -1535,7 +1535,7 @@ V – serviços de assistência à maternidade e à infância;
 
 **Art. 148.** A inspeção médica, nos estabelecimentos de ensino municipal tem caráter obrigatório.
 
-**Parágrafo único.** Constituirá exigência indispensável e apresentação no ato da matrícula, de atestado de vacina contra moléstia infecto- contagiosa.
+**Parágrafo único.** Constituirá exigência indispensável e apresentação no ato da matrícula, de atestado de vacina contra moléstia infecto-contagiosa.
 
 **Art. 149.** O Município cuidará do desenvolvimento das obras e serviços relativos ao saneamento e urbanismo, com a assistência da União e do Estado, sob condições estabelecidas na Lei Complementar Federal.
 

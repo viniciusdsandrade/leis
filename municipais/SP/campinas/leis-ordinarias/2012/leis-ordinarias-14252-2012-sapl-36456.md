@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PEDRO
 fonte: "https://sapl.campinas.sp.leg.br/norma/36456"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36456/36456_texto_integral.pdf"
 sha256_fonte: "33e0be293f453bd0094e1024cb1ad4da0d976140d04779b59806e58d96e32fa5"
-sha256_texto: "8b960205b3b4c3bcfc718b85ac39dbdb88f0584a7d0220fa96d304c861071110"
+sha256_texto: "bb33b21d082f0d114b94833d31dd2b10dc212ab18420c54cc8bfba57c002ebc9"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.252 DE 02 DE MAIO DE 2012 DISPÕE SOBRE A MATRÍCULA DE DEFICIENTES F
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Ficam as creches e as escolas da Rede Pública Municipal de Ensino, obrigadas a garantir e priorizar vagas aos portadores de deficiência física e/ou mental, em idade pré- escolar e escolar, nas matrículas para o período letivo.
+**Art. 1º** Ficam as creches e as escolas da Rede Pública Municipal de Ensino, obrigadas a garantir e priorizar vagas aos portadores de deficiência física e/ou mental, em idade pré-escolar e escolar, nas matrículas para o período letivo.
 
 **Art. 2º** Ficam as creches e as escolas da Rede Pública Municipal de Ensino, obrigadas a garantir que os portadores de deficiência física e/ou mental tenham acesso a todas as atividades curriculares normais, além das atividades consideradas específicas para o tratamento de suas deficiências.
 

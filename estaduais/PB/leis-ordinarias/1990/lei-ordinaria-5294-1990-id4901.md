@@ -25,9 +25,9 @@ Art. lQ - Fica reconh ecida de Utilid ade Públic a a "So ciedad e Benef icente 
 
 Art. 2Q - Revog am-se as dispo sições em contr ário.
 
-Art. 3Q - Esta Lei entrar á em vigor na data da sua pu- blicaç ão.
+Art. 3Q - Esta Lei entrar á em vigor na data da sua publicaç ão.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 17 de julho de 1990; 102Q da Procla mação da Repúb lica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de julho de 1990; 102Q da Procla mação da Repúb lica.
 
 Ç'.........------ 'L 't- TARct sro DE MIRANDA BURITY GOVERNADOR
 

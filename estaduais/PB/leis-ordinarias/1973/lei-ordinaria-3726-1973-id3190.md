@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOYÊRNO DA PARAIBA
 
-LEI N.° 3.726 , de 22 de de 19 73 novembro Cria a Superintendência dos Es tadios da Paraíba (SUDEPAR) e dá ou- tras providências.
+LEI N.° 3.726 , de 22 de de 19 73 novembro Cria a Superintendência dos Es tadios da Paraíba (SUDEPAR) e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -35,7 +35,7 @@ II - ajudas e doações de qualquer natureza;
 
 III - o produto da venda de locais nos estádios;
 
-IV - o produto das arrecadações dos estadios que ex- plorar;
+IV - o produto das arrecadações dos estadios que explorar;
 
 V - o produto de operações financeiras;
 
@@ -49,11 +49,11 @@ funcionarios estaduais postos à sua disposição e por servidores contratados s
 
 **§ 2º** - A admissão de pessoal dependerá, sempre de prévia autorização do Governador do Estado.
 
-**Art. 5°** - A autarquia sera administrada por um Su- perintendente e dois Diretores Executivos, de livre nomeação do Chefe do Poder Executivo, demissíveis ad-nutumi, que exercerão as respectivas funções em regime de tempo integral, com vencimen tos que lhes forem fixados no Regulamento.
+**Art. 5°** - A autarquia sera administrada por um Superintendente e dois Diretores Executivos, de livre nomeação do Chefe do Poder Executivo, demissíveis ad-nutumi, que exercerão as respectivas funções em regime de tempo integral, com vencimen tos que lhes forem fixados no Regulamento.
 
 **Art. 6°** - O Governador do Estado, dentro de trinta dias, a contar da vigência desta Lei, baixara Decreto, regulamen tando as atividades, atribuições e competência da autarquia e fixando o quadro de pessoal, vencimentos e regime jurídico.
 
-**Art. 7°** - Fica o Poder Executivo autorizado a a- brir, no presente exercício, o crédito especial de até Cr$ ..... 1.000.000,00 (hum milhão de cruzeiros) para atender às despesas de instalação da SUDEPAR.
+**Art. 7°** - Fica o Poder Executivo autorizado a abrir, no presente exercício, o crédito especial de até Cr$ ..... 1.000.000,00 (hum milhão de cruzeiros) para atender às despesas de instalação da SUDEPAR.
 
 **Art. 8°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraiba, em João Pessoa, 22 de novembro de 1973; 85º da Proclamação da República.
 
@@ -67,8 +67,8 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 Parágrafo Único - Para os efeitos desta Lei, fica revalidado o concurso para Promotores de Justiça, ho mologado pelo Conselho Superior do Ministério Público, aos 26 de fevereiro de 1972.
 
-**Art. 2°** - O art. 63 da Lei Complementar n° 1, de 17 de fevereiro de 1971, passa a vigorar com a seguinte redação: "Art. 63 - O Quadro de Advogados de Ofício se- rá completado mediante concurso, nas condições e forma estabelecidas para o ingresso na carreira de Promotor de Justiça, após o enquadramento dos que já vinham ocu- pando, na condição de interinos, os respectivos cargos e respeitado o direito daqueles cuja estabilidade tenha sido reconhecida por ato de autoridade competante. Parágrafo Unico - Para efeito do enquadramento
+**Art. 2°** - O art. 63 da Lei Complementar n° 1, de 17 de fevereiro de 1971, passa a vigorar com a seguinte redação: "Art. 63 - O Quadro de Advogados de Ofício será completado mediante concurso, nas condições e forma estabelecidas para o ingresso na carreira de Promotor de Justiça, após o enquadramento dos que já vinham ocupando, na condição de interinos, os respectivos cargos e respeitado o direito daqueles cuja estabilidade tenha sido reconhecida por ato de autoridade competante. Parágrafo Unico - Para efeito do enquadramento
 
-de que trata este artigo, aplicar-se-á, no que couber, o disposto na Lei Estadual n° 3.625, de 31 de agosto de 1970, não se estendendo, em nenhuma hipótese, o benefí- cio aos que estiverem exercendo, em caráter de substi - tuição, a advocacia de oficioồỊồ
+de que trata este artigo, aplicar-se-á, no que couber, o disposto na Lei Estadual n° 3.625, de 31 de agosto de 1970, não se estendendo, em nenhuma hipótese, o benefício aos que estiverem exercendo, em caráter de substi - tuição, a advocacia de oficioồỊồ
 
 **Art. 3º** - Esta Lei, que será regulamentada no prazo de 30 dias, entrará em vigor na data de sua publicação, revoga das as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 22 de novembro de 1973; 85° da Proclamação da Repúbli-

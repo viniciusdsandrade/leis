@@ -21,9 +21,9 @@ CRIA o MUNICíPIO DE ZABEL! E DETERMINA OUTRAS PROVID~NCIAS.
 
 O GOVEHNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta c cu f:iancionn a seguinte Lei:
 
-Art. lQ - Fica criado o Município de Zabelê, des- membrado do Município de são Sebastião do Umbuzeiro, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
+Art. lQ - Fica criado o Município de Zabelê, desmembrado do Município de são Sebastião do Umbuzeiro, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
-**Parágrafo único** - Os limites do Município de Za- belê são os seguintes:
+**Parágrafo único** - Os limites do Município de Zabelê são os seguintes:
 
 I - A LESTE - partindo do Riacho Tanques,nas di visões das terras de Jerônimo Rafael e João Pereira, segue em linha reta, tocando na fazenda Santa Clara, de propriedade do Sr. Sousa Lima, até o limite com Pernambuco, na fazenda Estrela . , D'Alva"
 

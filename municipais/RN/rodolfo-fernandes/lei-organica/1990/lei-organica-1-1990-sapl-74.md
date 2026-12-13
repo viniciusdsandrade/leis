@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.rodolfofernandes.rn.leg.br/norma/74"
 fonte_texto: "https://sapl.rodolfofernandes.rn.leg.br/media/sapl/public/normajuridica/1990/74/lei_organica_de_rodolfo_fernandes_-_rn.pdf"
 sha256_fonte: "319d3f4ba8657c9cd600a68305e8defa774be603f83ae3a96bd4bd21d79d499c"
-sha256_texto: "ae12c6097bc85471b1ef08da3c0cc021a586a171a534eec06aacc57e0bc1db9d"
+sha256_texto: "30a6f6927113ac4aa4fd8483c7e20bdb728391db293f0debb8a9533727c12cbb"
 baixado_em: "2026-10-15"
 ---
 
@@ -817,7 +817,7 @@ IV – Pela Comissão Representativa da Câmara conforme previsto no artigo 88 d
 
 **§ 4º** - Na sessão legislativa extraordinária, a Câmara Municipal somente deliberará sobre a matéria para a qual foi convocada.
 
-**Art. 80** – A eleição da Mesa da Câmara, para o segundo biênio, far- se-á no dia 1º de janeiro do terceiro ano de cada legislatura, considerando-se automaticamente empossados os eleitos.
+**Art. 80** – A eleição da Mesa da Câmara, para o segundo biênio, far-se-á no dia 1º de janeiro do terceiro ano de cada legislatura, considerando-se automaticamente empossados os eleitos.
 
 **Art. 81** – As deliberações da Câmara serão tomadas por maioria de votos, presente a maioria de seus membros, salvo disposição em contrário constante na Constituição Federal e nesta Lei Orgânica.
 
@@ -1355,7 +1355,7 @@ II – Nos projetos sobre organização dos serviços administrativos da Câmara
 
 **Art. 123** – A matéria constante de projeto de lei rejeitado somente poderá constituir objeto de novo projeto, na mesma sessão legislativa, mediante proposta da maioria absoluta dos membros da Câmara.
 
-**Art. 124** – A resolução destina-se a regular matéria político- administrativa da Câmara, de sua competência exclusiva, não dependendo de sanção ou veto do Prefeito Municipal.
+**Art. 124** – A resolução destina-se a regular matéria político-administrativa da Câmara, de sua competência exclusiva, não dependendo de sanção ou veto do Prefeito Municipal.
 
 **Art. 125** – O decreto legislativo destina-se a regular matéria de competência exclusiva da Câmara que produza efeitos externos não dependendo de sanção ou veto do Prefeito Municipal.
 
@@ -2377,7 +2377,7 @@ III – Estímulos aos pais e às organizações sociais para formação moral, 
 
 IV – Colaboração com as entidades assistenciais que visem à proteção e educação da criança;
 
-V – Amparo às pessoas idosas, assegurando sua participação na comunidade, defendendo sua dignidade e bem estar e garantindo- lhes o direito à vida;
+V – Amparo às pessoas idosas, assegurando sua participação na comunidade, defendendo sua dignidade e bem estar e garantindo-lhes o direito à vida;
 
 VI – Colaboração com a União, com o Estado e com outros Municípios para solução do problema dos menores desamparados ou desajustados, através de processos adequados de permanente recuperação.
 

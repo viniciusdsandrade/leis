@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002409
 
 Esclarece acerca da previsao de que trata a Circular n. 2.008, de 08.08.91.
 
-Tendo em vista duvidas suscitadas por instituicoes ad- ministradoras de Fundos Mutuos de Renda Fixa, esclarecemos que a pre- visao de que trata a Circular n. 2.008, de 08.08.91, abrange a reali- zacao, por parte dos mencionados condominios, de operacoes nos merca- dos organizados de liquidacao futura envolvendo contratos referencia- dos no Indice Geral de Precos de Mercado - IGP-M divulgado pela Fun- dacao Getulio Vargas - FGV.
+Tendo em vista duvidas suscitadas por instituicoes administradoras de Fundos Mutuos de Renda Fixa, esclarecemos que a pre- visao de que trata a Circular n. 2.008, de 08.08.91, abrange a realizacao, por parte dos mencionados condominios, de operacoes nos mercados organizados de liquidacao futura envolvendo contratos referenciados no Indice Geral de Precos de Mercado - IGP-M divulgado pela Fundacao Getulio Vargas - FGV.
 
 Brasilia, 29 de setembro de 1993
 

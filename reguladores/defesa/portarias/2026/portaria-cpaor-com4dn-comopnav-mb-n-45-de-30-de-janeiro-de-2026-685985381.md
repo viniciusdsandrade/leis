@@ -340,7 +340,7 @@ PÍER DE NAVIOS
 
 \- O píer de atracação de navios, constituído por 1(um) berço operacional, tem a direção geral NE/SW, sendo constituído por um conjunto operacional de 1(uma) torre de carregamento do tipo pescante (tubo direcionador por gravidade), protegidas por um conjunto de 4(quatro) dolfins de amarração. -
 
-O cais acostável tem um comprimento de 180m e o espaçamento total entre os lançantes de popa e proa (limitado pelos dolfins) é de 298m. - Suas estruturas físicas são em concreto armado, apoiadas em fundações constituídas por estacas de concreto protendido pré- moldadas de 0,80m de diâmetro.
+O cais acostável tem um comprimento de 180m e o espaçamento total entre os lançantes de popa e proa (limitado pelos dolfins) é de 298m. - Suas estruturas físicas são em concreto armado, apoiadas em fundações constituídas por estacas de concreto protendido pré-moldadas de 0,80m de diâmetro.
 
 Cada um dos 4 dolfins de amarração possui defensa adequada ao navio de projeto. - O píer é ligado à área de retroporto através de uma galeria metálica (1.200m), que comporta o conjunto de correias transportadoras de carregamento para grãos. - A produtividade de carregamento é de 2.000t/h.
 

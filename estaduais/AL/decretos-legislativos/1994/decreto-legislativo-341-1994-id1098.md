@@ -23,6 +23,6 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta
 
 **Art. 1º** - Fica aprovada a indicação do Dr. ISNALDO BULHOES BAR ROS para o Cargo de Conselheiro do Tribunal de Contas do Estado de Alagoas, em consonância com o disposto nos parágrafos 1º e 3º do '
 
-art. 95 da Constituição do Estado e no artigo 12 do Ato das Dispo- sições Constitucionais Transitórias.
+art. 95 da Constituição do Estado e no artigo 12 do Ato das Disposições Constitucionais Transitórias.
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publica ção . SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA- ' GOAS, em Maceió, 19 de janeiro de 1993. 12x0 ALBUQUERQUEi CALVANE Presidente em Exercício PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 19 de janeiro de 1994. Dr. ENIO BARBOSA LIMA Diretor-Geral

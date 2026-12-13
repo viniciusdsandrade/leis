@@ -355,7 +355,7 @@ FUNDEPEC;
 
 XI - um representante da Universidade Federal de Roraima - UFRR.
 
-**Parágrafo único.** O Conselho Estadual de Saúde Animal - CESA reunir- se-á ordinariamente em datas previstas em calendário aprovado e extraordinariamente sempre que ocorrerem os fatos especiais ou de urgência, ou quando a maioria de seus membros entender que haja motivo suficiente para convocação, observando o regimento interno.
+**Parágrafo único.** O Conselho Estadual de Saúde Animal - CESA reunir-se-á ordinariamente em datas previstas em calendário aprovado e extraordinariamente sempre que ocorrerem os fatos especiais ou de urgência, ou quando a maioria de seus membros entender que haja motivo suficiente para convocação, observando o regimento interno.
 
 **Art. 24.** Compete ao Conselho Estadual de Saúde Animal - CESA: - deliberar sobre política de Defesa Sanitária Animal no estado de Roraima;
 

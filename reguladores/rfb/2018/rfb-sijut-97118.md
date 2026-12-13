@@ -14,18 +14,18 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/97118/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/97118/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "97118"
-sha256_texto: "101dd8f8f0ffe2d2eb905c6fa7c40b41fa074004341918db75a5dea5693cc1db"
+sha256_texto: "27ebb6ce98fb9997cce934dbb59abdbbe6b3682b017e8a8dc505c1344edd03aa"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Disit/SRRF08 nº 8045, de 26 de novembro de 2018
 
-Assunto: Contribuições Sociais Previdenciárias EMPREGADOR RURAL PESSOA FÍSICA. SUB-ROGAÇÃO. DECLARAÇÃO DE INCONSTITUCIONALIDADE. RESOLUÇÃO DO SENADO. SUSPENSÃO DA APLICAÇÃO. EFEITOS. LEI N.º 10.256, DE 2001. CONSTITUCIONALIDADE DECLARADA. A suspensão promovida pela Resolução do Senado n.º 15, de 2017, da legislação declarada inconstitucional pelo RE n.º 363.852/MG, não afeta a contribuição do empregador rural pessoa física reinstituída pela Lei n.º 10.256, de 2001, que teve a sua constitucionalidade confirmada no RE n.º 718.874/RS, sendo válidos os incisos do art. 25, assim como a sub- rogação prevista no inciso IV do art. 30, ambos da Lei n.º 8.212, de 1991. VINCULAÇÃO À SOLUÇÃO DE CONSULTA COSIT Nº 92, DE 13 DE AGOSTO DE 2018. Dispositivos Legais: Lei nº 8.212, de 24 de julho 1991, art. 25, I e II, art. 30, IV; Lei nº 10.256, de 9 de julho de 2001, art. 1º; Instrução Normativa RFB n° 971, de 13 de novembro de 2009, art. 184; Parecer Cosit nº 19, de 2017; Parecer PGFN/CRJ n° 1.447, de 2017; Solução de Consulta COSIT nº 92, de 13 de agosto de 2018.
+Assunto: Contribuições Sociais Previdenciárias EMPREGADOR RURAL PESSOA FÍSICA. SUB-ROGAÇÃO. DECLARAÇÃO DE INCONSTITUCIONALIDADE. RESOLUÇÃO DO SENADO. SUSPENSÃO DA APLICAÇÃO. EFEITOS. LEI N.º 10.256, DE 2001. CONSTITUCIONALIDADE DECLARADA. A suspensão promovida pela Resolução do Senado n.º 15, de 2017, da legislação declarada inconstitucional pelo RE n.º 363.852/MG, não afeta a contribuição do empregador rural pessoa física reinstituída pela Lei n.º 10.256, de 2001, que teve a sua constitucionalidade confirmada no RE n.º 718.874/RS, sendo válidos os incisos do art. 25, assim como a sub-rogação prevista no inciso IV do art. 30, ambos da Lei n.º 8.212, de 1991. VINCULAÇÃO À SOLUÇÃO DE CONSULTA COSIT Nº 92, DE 13 DE AGOSTO DE 2018. Dispositivos Legais: Lei nº 8.212, de 24 de julho 1991, art. 25, I e II, art. 30, IV; Lei nº 10.256, de 9 de julho de 2001, art. 1º; Instrução Normativa RFB n° 971, de 13 de novembro de 2009, art. 184; Parecer Cosit nº 19, de 2017; Parecer PGFN/CRJ n° 1.447, de 2017; Solução de Consulta COSIT nº 92, de 13 de agosto de 2018.
 
 Assunto: Contribuições Sociais Previdenciárias
 
 EMPREGADOR RURAL PESSOA FÍSICA. SUB-ROGAÇÃO. DECLARAÇÃO DE INCONSTITUCIONALIDADE. RESOLUÇÃO DO SENADO. SUSPENSÃO DA APLICAÇÃO. EFEITOS. LEI N.º 10.256, DE 2001. CONSTITUCIONALIDADE DECLARADA.
 
-A suspensão promovida pela Resolução do Senado n.º 15, de 2017, da legislação declarada inconstitucional pelo RE n.º 363.852/MG, não afeta a contribuição do empregador rural pessoa física reinstituída pela Lei n.º 10.256, de 2001, que teve a sua constitucionalidade confirmada no RE n.º 718.874/RS, sendo válidos os incisos do art. 25, assim como a sub- rogação prevista no inciso IV do art. 30, ambos da Lei n.º 8.212, de 1991.
+A suspensão promovida pela Resolução do Senado n.º 15, de 2017, da legislação declarada inconstitucional pelo RE n.º 363.852/MG, não afeta a contribuição do empregador rural pessoa física reinstituída pela Lei n.º 10.256, de 2001, que teve a sua constitucionalidade confirmada no RE n.º 718.874/RS, sendo válidos os incisos do art. 25, assim como a sub-rogação prevista no inciso IV do art. 30, ambos da Lei n.º 8.212, de 1991.
 
 VINCULAÇÃO À SOLUÇÃO DE CONSULTA COSIT Nº 92, DE 13 DE AGOSTO DE 2018.
 

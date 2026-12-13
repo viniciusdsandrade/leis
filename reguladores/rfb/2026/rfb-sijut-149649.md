@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149649
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149649/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149649"
-sha256_texto: "647617466411a83912c1b11ad6be38dc499897f1e57c1d4cb13194ee7877f2a7"
+sha256_texto: "cc2ebe8a034f3c245fbd5315232c8ba029a74cda2a0ef3e30e4ceec5749072b7"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98050, de 23 de fevereiro de 2026
@@ -56,7 +56,7 @@ Complementares do Mercosul - RGC/NCM, nas Regras Gerais Complementares da Tipi -
 
 4. A RGI 1 dispõe que os títulos das Seções, Capítulos e Subcapítulos têm apenas valor indicativo, para os efeitos legais, a classificação é determinada pelos textos das posições e das Notas de Seção e de Capítulo e, desde que não sejam contrárias aos textos das referidas posições e Notas, pelas Regras seguintes (RGI 2 a 5).
 
-5. O equipamento em consulta é uma parte exclusiva de um guindaste de pórtico de descarga, que é uma máquina classificada textualmente na posição 84.26 - Cábreas; guindastes, incluindo os de cabo; pontes rolantes, pórticos de descarga ou de movimentação, pontes- guindastes, carros-pórticos e carros-guindastes.
+5. O equipamento em consulta é uma parte exclusiva de um guindaste de pórtico de descarga, que é uma máquina classificada textualmente na posição 84.26 - Cábreas; guindastes, incluindo os de cabo; pontes rolantes, pórticos de descarga ou de movimentação, pontes-guindastes, carros-pórticos e carros-guindastes.
 
 6. Para determinar melhor o alcance da posição 84.26, recorre-se às Nesh, aprovadas pelo Decreto nº 435, de 27 de janeiro de 1992, e atualizadas pela Instrução Normativa RFB nº 2.169, de 29 de dezembro de 2023, que trazem os seguintes esclarecimentos:
 

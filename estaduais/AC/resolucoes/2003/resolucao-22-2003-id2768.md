@@ -21,6 +21,6 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE, no uso de suas atr
 
 **Art. 1°** ADMITIR, na forma do que preceitua a Resolução n° 84/2000 de 9 de novembro de 2000ại a senhora Maria Rita Pereira Batista, para exercer o cargo em comissão de Secretário Parlamentar, SP-EG.4, da Liderança do Governo, na Assembléia Legislativa do Estado do Acre.
 
-**Art. 2°** Os efeitos financeiros decorrentes desta Resolução contar- se-ão a partir de 3 de fevereiro de 2003.
+**Art. 2°** Os efeitos financeiros decorrentes desta Resolução contar-se-ão a partir de 3 de fevereiro de 2003.
 
 **Art. 3°** Revogam-se as disposições em contrário. Sala das Sessões "MILTON DE MATOS ROCHA", 18 de fevereiro de 2003 Deputado Helder Paiva Presidente, em exercício 90 м Deputado Moisés Diniz Deputado Francisco Viga 2° Secretário, em exercício 1° Secretário, em exercício

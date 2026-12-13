@@ -21,11 +21,11 @@ Ajusta o vencimento básico e gra tificação de representação dos T Procurado
 
 A Assembléia Legislativa do Estado de Rondônia, aprovou e eu promulgo a seguinte Resolução.
 
-Art. lQ - Ajustar o vencimento básico dos funcioná- rios pertencentes às Classes dos Procuradores (P.A) e dos Consulto res Técnicos Legislativos (C.T.L) desta Casa.
+Art. lQ - Ajustar o vencimento básico dos funcionários pertencentes às Classes dos Procuradores (P.A) e dos Consulto res Técnicos Legislativos (C.T.L) desta Casa.
 
-§ lQ - A gratificação de representação dos funcioná rios referidos no "caput" deste artigo passa a ser de cem por cen- to (100%) sobre o vencimento básico.
+§ lQ - A gratificação de representação dos funcioná rios referidos no "caput" deste artigo passa a ser de cem por cento (100%) sobre o vencimento básico.
 
-§ 2Q - O vencimento básico da categoria de Procura- dores e Consultores Técnicos Legislativo são os constantes do Ane- xo Único a esta Lei.
+§ 2Q - O vencimento básico da categoria de Procuradores e Consultores Técnicos Legislativo são os constantes do Anexo Único a esta Lei.
 
 Art. 2Q - Os vencimentos básicos do Procurador Ge ral, Sub-procurador Geral e Secretário Legislativo ficam equipara= dos aos vencimentos percebidos pelos cargos assemelhados do Poder Executivo.
 

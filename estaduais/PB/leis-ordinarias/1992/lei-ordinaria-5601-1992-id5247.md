@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5.601 05 junho de 19 92 ' de de
 
-Reconhece de Utilidade Pública a Asso- ciação dos Plantadores de Abacaxi do Município de Pedras de Fogo-PB.
+Reconhece de Utilidade Pública a Associação dos Plantadores de Abacaxi do Município de Pedras de Fogo-PB.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública a As- sociação dos Plantadores de Abacaxi de Pedras de Fogo, com sede e foro na cidade de Pedras de Fogo-Pb.
+Art. lQ - Fica reconhecida de Utilidade Pública a Associação dos Plantadores de Abacaxi de Pedras de Fogo, com sede e foro na cidade de Pedras de Fogo-Pb.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. JQ - Revogam-sP. as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 05 de junho de 19921 104Q da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de junho de 19921 104Q da Proclamação da República.
 
 /~~ ~~ALDO CU A LI ( ~OVERNADO Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 

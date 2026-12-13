@@ -19,7 +19,7 @@ LEI Nº 2044 de 10/06/1991
 
 AUTORIZA o Poder Executivo a criar Subelementos de Despesa no Programa de Trabalho da Defensoria Pública do Estado do Amazonas a abrir no orçamento vigente, crédito especial de Cr$ 2.001.000,00
 
-**Art. 1º** - Ficam criados os Subelementos de Despesa 3132 - Outros Serviços e Encargos e 3192 - Despesas de Exer-cícios Anteriores, na Atividade 0204014.4271 - Coordenação e Manutenção dos Serviços Administrativos, no Programa de Trabalho da Defensoria Pública do Estado do Amazonas.
+**Art. 1º** - Ficam criados os Subelementos de Despesa 3132 - Outros Serviços e Encargos e 3192 - Despesas de Exercícios Anteriores, na Atividade 0204014.4271 - Coordenação e Manutenção dos Serviços Administrativos, no Programa de Trabalho da Defensoria Pública do Estado do Amazonas.
 
 **Art. 2º** - Fica o Poder Executivo autorizado á abrir, através MLMF:. de Decreto, crédito Especial no valor de Cr$ 2.001.000,00, nos Subelementos de Despesa constantes do Programa de Trabalho de que trata o artigo 1º desta Lei.
 

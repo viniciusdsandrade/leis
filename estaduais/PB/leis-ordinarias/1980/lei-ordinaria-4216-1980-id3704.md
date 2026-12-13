@@ -21,11 +21,11 @@ LEI N.° 4.216 dezembro , de 17 de de 19 80 Dispõe sobre a estrutura organiza c
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: CAPITULO I DAS DISPOSIÇÕES PRELIMINARES
 
-**Art. 1°** - A Secretaria da Segurança Pública - SSP, cria da pela Lei n° 2.984, de 09 de março de 1963, diretamente subordinada ao Chefe do Poder Executivo, dirigida por um Secretário nomeado em comissão e de livre escolha do Governador, passa a ter a Estrutura Organizacional Bá- sica definida na presente Lei. CAPITULO II DA FINALIDADE
+**Art. 1°** - A Secretaria da Segurança Pública - SSP, cria da pela Lei n° 2.984, de 09 de março de 1963, diretamente subordinada ao Chefe do Poder Executivo, dirigida por um Secretário nomeado em comissão e de livre escolha do Governador, passa a ter a Estrutura Organizacional Básica definida na presente Lei. CAPITULO II DA FINALIDADE
 
-**Art. 2°** - A Secretaria da Segurança Pública - SSP, tem por finalidade o estudo, o planejamento, a execução e o controle de assun- tos relativos a defesa e a segurança social, competindo-lhe especialmente:
+**Art. 2°** - A Secretaria da Segurança Pública - SSP, tem por finalidade o estudo, o planejamento, a execução e o controle de assuntos relativos a defesa e a segurança social, competindo-lhe especialmente:
 
-I - Formular e executar a política destinada a promo- ver a defesa da comunidade paraibana;
+I - Formular e executar a política destinada a promover a defesa da comunidade paraibana;
 
 DESTA DATA 1→ 121-12 /80 CostUlara
 
@@ -35,7 +35,7 @@ II - manter a ordem e tranquilidade pública, co - participando da segurança in
 
 III - proteger pessoas e patrimônio assegurando os direitos e garantias individuais;
 
-IV - proteger o patrimônio público estadual e re- primir qualquer irregularidade contra ele praticada;
+IV - proteger o patrimônio público estadual e reprimir qualquer irregularidade contra ele praticada;
 
 V - definir diretrizes para o DETRAN visando o controle e policiamento de trânsito em todo • Estado;
 
@@ -91,7 +91,7 @@ XVII - Superintendências Regionais de Polícia - SRP. CAPITULO IV DA COMPETÊNC
 
 I - assessorar o Secretário de Segurança Pública na formulação da política e diretrizes relati vas a manutenção da ordem e Segurança do Esta do ;
 
-II - efetuar estudos no campo da Segurança Pública fornecendo subsídios ao Secretário, para ela- boração da programação de trabalho;
+II - efetuar estudos no campo da Segurança Pública fornecendo subsídios ao Secretário, para elaboração da programação de trabalho;
 
 III - analisar e aprovar o plano de aplicação do s recursos do Fundo Especial de Segurança Públi ca - FESP;
 
@@ -101,11 +101,11 @@ E.P. GABINETE CIVIL DO GOVERNADOR - 4
 
 ##### SEÇÃO II Do Conselho Estadual de Trânsito CETRAN
 
-**Art. 5°** - O Conselho Estadual de Trânsito órgão normativo, tem por finalidade coordenar, orientar e controlar, no ambito estadual, a política e as atividades do Sistema Nacional de Trânsito com a competência prevista na legislação propria. Parágrafo Onico - O Conselho Estadual de Trânsito - CETRAN - dispora, em Regimento Interno, aprovado pelo Governa- dor do Estado, sobre sua organização e condições de funcionamen- to.
+**Art. 5°** - O Conselho Estadual de Trânsito órgão normativo, tem por finalidade coordenar, orientar e controlar, no ambito estadual, a política e as atividades do Sistema Nacional de Trânsito com a competência prevista na legislação propria. Parágrafo Onico - O Conselho Estadual de Trânsito - CETRAN - dispora, em Regimento Interno, aprovado pelo Governador do Estado, sobre sua organização e condições de funcionamento.
 
 ##### SEÇÃO III Da Polícia Militar do Estado PM/PB
 
-**Art. 6°** - A Polícia Militar do Estado, subordina- da operacionalmente à Secretaria da Segurança Pública, tem a sua organização e competência reguladas de acordo com o artigo 3º da Lei n° 3.907, de 14 de julho de 1977.
+**Art. 6°** - A Polícia Militar do Estado, subordinada operacionalmente à Secretaria da Segurança Pública, tem a sua organização e competência reguladas de acordo com o artigo 3º da Lei n° 3.907, de 14 de julho de 1977.
 
 ##### SEÇÃO IV Do Departamento Estadual de Trânsito DETRAN
 
@@ -123,7 +123,7 @@ I - Coordenar e elaborar a programação global da Secretaria;
 
 II - Opinar sobre planos de aplicação de dotação extraorçamentária destinada à Secretaria da Segurança Publica;
 
-III - Tomar providências relativas à celebração de convênios em que a Secretaria for parte inte- ressada;
+III - Tomar providências relativas à celebração de convênios em que a Secretaria for parte interessada;
 
 IV - Coletar, tabular e analisar dados estatísti - cos ligados à Secretaria.
 
@@ -139,29 +139,29 @@ III - Atuar como relações públicas e relacionamento inter-órgãos;
 
 IV - Prestar assistência ao Secretário no exame e encaminhamento dos assuntos policiais-milita- res:
 
-V - mxer er outras atividades correlatas determi- nadas pelo Secretário da Segurança.
+V - mxer er outras atividades correlatas determinadas pelo Secretário da Segurança.
 
 DO GOVERNADOR - 7 -
 
 ##### SEÇÃO IX Da Central de Telecomunicações CT
 
-**Art. 12** - A Central de Telecomunicações diretamen- te subordinada ao Secretário, compete:
+**Art. 12** - A Central de Telecomunicações diretamente subordinada ao Secretário, compete:
 
 I - coordenar e centralizar, em todo o Estado, as atividades de telecomunicações da Secretaria da Segurança Pública;
 
-II - regulamentar as regras e condutas da explora- ção da rede criando normas padrão de funciona- mento;
+II - regulamentar as regras e condutas da exploração da rede criando normas padrão de funcionamento;
 
-III - proceder à fiscalização e manutenção do siste- ma, meios e equipamentos de telecomunicações;
+III - proceder à fiscalização e manutenção do sistema, meios e equipamentos de telecomunicações;
 
 IV - apoiar, tecnicamente, o policiamento móvel,pre ventivo e repressivo e as operações policiais civis comandadas pelo orgão competente.
 
 ##### SEÇÃO X Da Procuradoria Jurídica PJ
 
-**Art. 13** - A Procuradoria Jurídica, diretamente su- bordinada ao Secretário, compete:
+**Art. 13** - A Procuradoria Jurídica, diretamente subordinada ao Secretário, compete:
 
 I - efetuar estudos em processos emitindo corres - pondentes pareceres juridicos;
 
-II - atuar em estreita articulação, com a Procurado ria Geral do Estado, em suas relações com o Po der Judiciario, nas representações de interes- se da Secretaria da Segurança Pública.
+II - atuar em estreita articulação, com a Procurado ria Geral do Estado, em suas relações com o Po der Judiciario, nas representações de interesse da Secretaria da Segurança Pública.
 
 ##### SEÇÃO XI Da Coordenação Central de Polícia Civil CCPC
 
@@ -177,7 +177,7 @@ III - fornecer subsídios à A.T. para a elaboração da programação global da
 
 ##### SEÇÃO XII Da Coordenação Central de Polícia Ostensiva CCPO
 
-**Art. 15** - A Coordenação Central de Polícia Osten- siva compete:
+**Art. 15** - A Coordenação Central de Polícia Ostensiva compete:
 
 I - coordenar junto à Polícia Militar, diretrizes visando a execução da estratégia do policia - mento fixado por esta Secretaria;
 
@@ -193,41 +193,41 @@ I - proceder, de oficio, a correição nos órgãos da Polícia Judiciária e ad
 
 E.P. GABINETE CIVIL DO GOVERNADOR - 9 -
 
-II - centralizar os dossiês dos autos de prisão em flagrante, de processos e de inquéritos poli- ciais para, após devidamente corrigidos enca minhados à Justiça, nos prazos previstos em Lei;
+II - centralizar os dossiês dos autos de prisão em flagrante, de processos e de inquéritos policiais para, após devidamente corrigidos enca minhados à Justiça, nos prazos previstos em Lei;
 
 Ill - realizar sindicâncias e sugerir instaurações em processos administrativos disciplinares pa ra apurar responsabilidade funcional.
 
 ##### SEÇÃO XIV Da Academia de Polícia Civil Л АРС
 
-**Art. 17** - A Academia de Polícia Civil, diretamen- te subordinada ao Secretário, compete:
+**Art. 17** - A Academia de Polícia Civil, diretamente subordinada ao Secretário, compete:
 
-I - Realizar os concursos de habilitação à matrí- cula, nos diferentes cursos de formação pro - fissional especifica, exigidos para o ingres- so na "Classe Policial";
+I - Realizar os concursos de habilitação à matrícula, nos diferentes cursos de formação pro - fissional especifica, exigidos para o ingresso na "Classe Policial";
 
 II - promover os cursos de formação dos servidores policiais da Secretaria da Segurança Pública;
 
-III - promover diligências, no sentido de apurar os antecedentes dos candidatos à matrícula nos concursos que alude o ítem anterior, bem co - mo, no que tange aos demais requisitos exigi- dos para o ingresso na '"Classe Policial".
+III - promover diligências, no sentido de apurar os antecedentes dos candidatos à matrícula nos concursos que alude o ítem anterior, bem co - mo, no que tange aos demais requisitos exigidos para o ingresso na '"Classe Policial".
 
 IV - proceder aos cursos ou concursos internos, des tinados aos funcionários que por acesso, de - vam passar de uma Classe para outra;
 
-V - realizar cursos de aperfeiçoamento e treina - mento para os servidores da Secretaria da Se- gurança Pública;
+V - realizar cursos de aperfeiçoamento e treina - mento para os servidores da Secretaria da Segurança Pública;
 
-VI - proporcionar o treinamento e o constante aper feiçoamento do pessoal dos serviços policiais de sorte a mantê-los sempre atualizados, com novas técnicas adotadas na repressão a crimi- nalidade, em seus múltiplos aspectos;
+VI - proporcionar o treinamento e o constante aper feiçoamento do pessoal dos serviços policiais de sorte a mantê-los sempre atualizados, com novas técnicas adotadas na repressão a criminalidade, em seus múltiplos aspectos;
 
 E.F. GABINETE CIVIL DO GOVERNADOR - 10 -
 
 VII - realizar planos, estudos e pesquisas que visem ao estabelecimento de doutrina orientadora, em alto nível, das atividades policiais do Esta - do ;
 
-VIII - promover a difusão de matéria doutrinaria, in- formações e estudos, sobre a evolução dos ser- viços e técnicas policiais;
+VIII - promover a difusão de matéria doutrinaria, informações e estudos, sobre a evolução dos serviços e técnicas policiais;
 
-IX - conceder bolsas de estudo e prêmios pela reali zação de trabalhos policiais de característi- cas técnico-científicas;
+IX - conceder bolsas de estudo e prêmios pela reali zação de trabalhos policiais de características técnico-científicas;
 
 X - estabelecer intercâmbio com as escolas de polí cia do país e organizações congêneres estran - geiras, visando ao aperfeiçoamento e à especia lização dos servidores policiais;
 
-XI - assistir os demais órgãos da Secretaria da Se- gurança Pública, com os elementos técnicos da sua estruturação.
+XI - assistir os demais órgãos da Secretaria da Segurança Pública, com os elementos técnicos da sua estruturação.
 
 ##### SEÇÃO XV Do Instituto de Polícia Científica IPC
 
-**Art. 18** - Ao Instituto de Polícia Científica, dire tamente subordinado ao Secretário, compete: planejar, coordenar, executar e controlar as atividades de criminalística, identifica- ção civil e criminal e medicina legal. Parágrafo Unico - O Instituto de Polícia Científi- ca poderá executar prestação de serviços remunerados e particula- res na forma prevista na regulamentação desta Lei.
+**Art. 18** - Ao Instituto de Polícia Científica, dire tamente subordinado ao Secretário, compete: planejar, coordenar, executar e controlar as atividades de criminalística, identificação civil e criminal e medicina legal. Parágrafo Unico - O Instituto de Polícia Científica poderá executar prestação de serviços remunerados e particulares na forma prevista na regulamentação desta Lei.
 
 **Art. 19** - Ficam criados nos municípios os postos de identificação e nas sedes das Superintendências Regionais de Polícia as unidades de Medicina Legal e Criminalística, que serão gradativamente implantados, atendendo a densidade demográfica, ní vel de desenvolvimento, e condições do erário público estadual.
 
@@ -237,7 +237,7 @@ E.F. GABINETE CIVIL DO GOVERNADOR - 11 - Da Coordenação Central Administrativa
 
 **Art. 20** - A Coordenação Central Administrativa dire tamente subordinada ao Secretário, compete:
 
-I - programar, executar e controlar as atividades pertinentes a recursos humanos, materiais finan ceiros, comunicações administrativas, transpor- tes, limpeza, manutenção e outras correlações;
+I - programar, executar e controlar as atividades pertinentes a recursos humanos, materiais finan ceiros, comunicações administrativas, transportes, limpeza, manutenção e outras correlações;
 
 II - sugerir medidas que visem a racionalização e a integração das atividades de natureza adminis - trativa desenvolvidas pela Secretaria.
 
@@ -245,7 +245,7 @@ II - sugerir medidas que visem a racionalização e a integração das atividade
 
 **Art. 21** - As Superintendências Regionais de Polícia diretamente subordinadas ao Secretário, compete:
 
-I - coordenar e executar as atividades de preserva- ção da ordem pública, nos limites de suas cir - cunscrições em consonância com as diretrizes fixadas pela Secretaria da Segurança Pública. CAPITULO V DAS DISPOSIÇÕES FINAIS
+I - coordenar e executar as atividades de preservação da ordem pública, nos limites de suas cir - cunscrições em consonância com as diretrizes fixadas pela Secretaria da Segurança Pública. CAPITULO V DAS DISPOSIÇÕES FINAIS
 
 **Art. 22** - A representação gráfica desta Estrutura Organizacional Básica está contida nos anexos I e II desta Lei.
 
@@ -253,15 +253,15 @@ I - coordenar e executar as atividades de preserva- ção da ordem pública, nos
 
 **Art. 24** - O Secretário de Estado da Segurança Pú - blica, adotará as providências e baixará os atos administrativos
 
-E.P. GABINETE CIVIL DO GOVERNADOR - 12 - que se fizerem necessários à implantação progressiva da estrutu- ra e à efetivação das normas estabelecidas nesta lei.
+E.P. GABINETE CIVIL DO GOVERNADOR - 12 - que se fizerem necessários à implantação progressiva da estrutura e à efetivação das normas estabelecidas nesta lei.
 
-**Art. 25** - Até a implementação da reestruturação preconizada nesta Lei, os atuais órgãos da Secretaria deverão manter-se em operação, obedecendo as normas jurídico-administra- tivas em vigor. Parágrafo Unico - A redistribuição do material a- locado para o funcionamento da atual estrutura será procedida a- través de ato do Secretário da Segurança Pública.
+**Art. 25** - Até a implementação da reestruturação preconizada nesta Lei, os atuais órgãos da Secretaria deverão manter-se em operação, obedecendo as normas jurídico-administra- tivas em vigor. Parágrafo Unico - A redistribuição do material alocado para o funcionamento da atual estrutura será procedida através de ato do Secretário da Segurança Pública.
 
 **Art. 26** - O quadro de pessoal fixado para os ser- será viços, cargos e funções, decorrentes deste diploma legal, objeto de Lei própria.
 
-**Art. 27** - A Carteira de Identidade Policial, expe dida pelo Departamento de Identificação, tem fé pública e confe- re ao portador livre porte de arma e livre acesso aos locais sob a fiscalização da polícia.
+**Art. 27** - A Carteira de Identidade Policial, expe dida pelo Departamento de Identificação, tem fé pública e confere ao portador livre porte de arma e livre acesso aos locais sob a fiscalização da polícia.
 
-**Art. 28** - As despesas decorrentes da execução des ta Lei correrão a conta dos recursos específicos constantes do orçamento vigente, ficando o Poder Executivo autorizado a promo- ver as alterações orçamentárias necessárias, abrir créditos adi- cionais que se fizerem precisos, ainda no exercício corrente, pa ra fazer face as despesas com a implantação desta Lei.
+**Art. 28** - As despesas decorrentes da execução des ta Lei correrão a conta dos recursos específicos constantes do orçamento vigente, ficando o Poder Executivo autorizado a promover as alterações orçamentárias necessárias, abrir créditos adicionais que se fizerem precisos, ainda no exercício corrente, pa ra fazer face as despesas com a implantação desta Lei.
 
 **Art. 29** - Esta Lei entrará em vigor da data de da Prociamação da Rendo, e PATATA em João Pessoa, 17 de revogadas as disposições sua publicaçao, dezembro de 1980: PoLA da ( Tarcísio de Miranda Burity ) GOVERNADOR ( Geraldo AmO Arro cam Nav: SEGURANÇA SECRETÁRIO POBLICA DA ( Marcos Ubiratan Guedes Pereira ) SECRETARIO DAS FINANÇAS ( Osvaldo Trigueiro do Vale ) SECRETÁRIO DA ADMINISTRAÇÃO
 

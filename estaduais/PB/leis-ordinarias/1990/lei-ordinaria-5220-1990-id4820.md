@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislat ivo decre
 
 Art. lQ - Fica reconh ecida de Utilida de Públic a a Funda- Mu- ção de Saúde e Ação Social "Hercí lia Lourei ro" - FUSHEL , com sede no nicípio de Emas-P b.
 
-**Art. 20** - Esta Lei entrar á em vigor na data da sua publi- cação, revoga das as dispos ições em contrá rio.
+**Art. 20** - Esta Lei entrar á em vigor na data da sua publicação, revoga das as dispos ições em contrá rio.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!B A, em João Pessoa ,
 

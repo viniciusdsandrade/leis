@@ -17,15 +17,15 @@ GOVLRNO DA PARAIBA
 
 LEI N. 0 5.233 , de 17 de janeiro de 1990
 
-Reconhece de Utilidade Pública a Asso- ciação de Pais e Amigos dos Excepcionais de Pa- tos, e dã outras providências.
+Reconhece de Utilidade Pública a Associação de Pais e Amigos dos Excepcionais de Patos, e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sancH>no a seguinte l\_ei:
 
 **Art. 19** - Fica reconhecida de Utilidade Pública, a As sociação de Pais e Amigos dos Excepcionais de Patos (APAE), com sede na Cidade de Patos-Pb.
 
-**Art. 29** - Esta Lei entrarã em vigor na data de sua pu- blicação, revogadas as disposições em contrário.
+**Art. 29** - Esta Lei entrarã em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 17 de janeiro de 1990; 1029 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janeiro de 1990; 1029 da Proclamação da República.
 
 3 ...... --..! ~ !13---- r TARCÍSIO DE MIRANÓÁ~BURITY GOVERNADOR
 

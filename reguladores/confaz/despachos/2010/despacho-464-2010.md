@@ -72,7 +72,7 @@ CONVÊNIOICMS 144/10 - Convalida procedimentos adotados com base no Convênio IC
 
 CONVÊNIOICMS 145/10 - Prorroga as disposições do Convênio ICMS 78/06, que autorizao Distrito Federal a conceder isenção e remissão do ICMS nas operações deimportação realizadas pelo Ministério da Justiça para o Departamento de PoliciaFederal, no âmbito do Projeto Pró-Amazônia/Promotec.
 
-CONVÊNIOICMS 146/10 - Altera o Convênio ICMS 76/09, que autoriza os Estados doAmapá e Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissorde Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD parafins de substituição de equipamento sem requisito de MFD.
+CONVÊNIOICMS 146/10 - Altera o Convênio ICMS 76/09, que autoriza os Estados doAmapá e Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissorde Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD parafins de substituição de equipamento sem requisito de MFD.
 
 CONVÊNIOICMS 147/10 - Prorroga disposições de convênios que concedem benefíciosfiscais.
 

@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.327 , de 4 de de 1965 junho Autoriza o Govêrno do Es- tado a conceder pensão a D. Maria de Lourdes Costa e seus filhos menores.
+LEI N.° 3.327 , de 4 de de 1965 junho Autoriza o Govêrno do Estado a conceder pensão a D. Maria de Lourdes Costa e seus filhos menores.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Chefe do Poder Executivo autorizado a conceder uma pensao mensal de Cr$ 13.000 (treze mil cruzeiros), à viúva Ma- ria de Lourdes Costa e seus filhos menores, espôsa e filhos do ex-servidor do Estado Cícero Porfirio da Costa.
+**Art. 1º** - Fica o Chefe do Poder Executivo autorizado a conceder uma pensao mensal de Cr$ 13.000 (treze mil cruzeiros), à viúva Maria de Lourdes Costa e seus filhos menores, espôsa e filhos do ex-servidor do Estado Cícero Porfirio da Costa.
 
 **Art. 2º** - O Chefe do Poder Executivo, fica, igualmente au torizado a abrir o crédito especial necessário à execução da presente Lei.
 

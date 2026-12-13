@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA
 
 LEI N.° 4.511 , de 27 de de 19 83 setembro Concede Cidadania Paraibana ao Maestro Severino Araújo e da ou tras providências.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l0 - Fica concedido o título de Cidadão Parai- bano ao Maestro Severino Araujo, fundador e responsável ainda hoje pe la Orquestra Tabajara.
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l0 - Fica concedido o título de Cidadão Paraibano ao Maestro Severino Araujo, fundador e responsável ainda hoje pe la Orquestra Tabajara.
 
 **Art. 29** - Esta Lei entrarã em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 27 de setembro de 1983; 950 da Proclamação da República. HILSON LEITE BR Governador LUIS SILVIO RAMALHO Secretário do Interior e Justiça
 

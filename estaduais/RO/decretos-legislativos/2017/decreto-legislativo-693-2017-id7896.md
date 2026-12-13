@@ -33,7 +33,7 @@ Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Danie
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § IOdo artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor DANIEL PEREIRA, Vice-Governador do Estado de Rondônia, pelos relevan- tes serviços prestados ao Estado de Rondônia.
+**Art. 1°.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor DANIEL PEREIRA, Vice-Governador do Estado de Rondônia, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

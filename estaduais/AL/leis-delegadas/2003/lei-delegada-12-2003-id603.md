@@ -17,13 +17,13 @@ LEI DELEGADA Nº 12, DE 17 DE MARÇO DE 2003.
 
 Alterado pela Lei n° 6.641, de 13 de dezembro de 2005.
 
-DISPÕE SOBRE A ESTRUTURA DA SECRETARIA COORDENADORA DE INFRA- ESTRUTURA – SEINFRA, E DÁ OUTRAS PROVIDÊNCIAS.
+DISPÕE SOBRE A ESTRUTURA DA SECRETARIA COORDENADORA DE INFRA-ESTRUTURA – SEINFRA, E DÁ OUTRAS PROVIDÊNCIAS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que, no uso da delegação conferida pela Assembleia Legislativa, nos termos da Resolução nº 432, de 06 de março de 2003, decreto a seguinte Lei Delegada:
 
 ### TÍTULO I DA FINALIDADE E DA COMPETÊNCIA
 
-**Art. 1º** A Secretaria Coordenadora de Infra-Estrutura – SEINFRA, é órgão da administração direta, tendo por finalidade o planejamento, a coordenação, o controle e a execução das políticas estaduais de engenharia, abastecimento d'água, esgotamento sanitário, energia convencional e não convencional, estradas de rodagem estaduais e alimentadoras de produção, desenvolvimento urbano e habitacional, recuperação de áreas degradadas e infra- estrutura urbana e portuária, bem como a integração, a articulação e a compatibilização da atuação das entidades que integram a Célula.
+**Art. 1º** A Secretaria Coordenadora de Infra-Estrutura – SEINFRA, é órgão da administração direta, tendo por finalidade o planejamento, a coordenação, o controle e a execução das políticas estaduais de engenharia, abastecimento d'água, esgotamento sanitário, energia convencional e não convencional, estradas de rodagem estaduais e alimentadoras de produção, desenvolvimento urbano e habitacional, recuperação de áreas degradadas e infra-estrutura urbana e portuária, bem como a integração, a articulação e a compatibilização da atuação das entidades que integram a Célula.
 
 **Art. 2º** A Direção Superior da Secretaria Coordenadora de Infra-Estrutura – SEINFRA, será exercida por um Secretário de Estado, nomeado, em comissão, pelo Chefe do Poder Executivo.
 
@@ -211,7 +211,7 @@ III - intervenção, por motivo de interesse público.
 
 **Art. 20.** À Diretoria de Obras, Contratos e Convênios compete:
 
-I - planejar, coordenar e acompanhar a atuação do Poder Executivo no setor de infra- estrutura; e
+I - planejar, coordenar e acompanhar a atuação do Poder Executivo no setor de infra-estrutura; e
 
 II - realizar estudos e pesquisas que viabilizem a contratação de obras e a realização de convênios, observada a legislação vigente.
 

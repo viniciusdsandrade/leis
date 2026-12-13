@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 228 - O GOVERLADOR DO ESTADO DA PARAIBA: Faço saber que o Foder Legislativo decreta e eu san- ciono a seguinte Lei:
+- 228 - O GOVERLADOR DO ESTADO DA PARAIBA: Faço saber que o Foder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - É o Govêrno do Estado autorizado a abrir o crédito especial de C$ 1.370.000,00 (um milhão, trezentos e setenta mil cruzeirco), destinado à aquisição de mobiliário e material didá- tico, para o Colégio Estadual de Campina Grande, assim como à dota - ção dos cargos de Diretoras e Secretários do referido estabelecimen- to.
+**Art. 1º** - É o Govêrno do Estado autorizado a abrir o crédito especial de C$ 1.370.000,00 (um milhão, trezentos e setenta mil cruzeirco), destinado à aquisição de mobiliário e material didático, para o Colégio Estadual de Campina Grande, assim como à dota - ção dos cargos de Diretoras e Secretários do referido estabelecimento.
 
 **Art. 2º** - O crédito autorizado por esta Lei poderá ter a sua vigência dilatada até o exercício de 1954, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado de Paraíba, em João Pes soa, 9 de dezembro de 1952; 648 da Proclamação da República.
 
@@ -27,14 +27,14 @@ LEI Nº 852, de 11 de dezembro de 1952. Reconhece de utilidade pública e subven
 
 O GOVERNADOR DO ESTADO DA PARAIBA:
 
-- 229 - Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Dei:
+- 229 - Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Dei:
 
 **Art. 1º** - Fica reconhecida de utilidade pública sociedade de responsabilidade limitada Cooperativo dos Estudantes de Paraíba, registrada no D.A.C. dênte Estado, sob nº 38/86 e sediada na cidade de Joao Pesnoa.
 
-**Art. 2º** - Em favor da mesma cociedade fica institui- da a subvençao anual de C$ 12.000,00 (doze mil cruzeiros) e autoriza do o Governador do Estado a, no corrente exercício, abrir o crédito especial, até a importância de C$ 2.000,00 (dois mil cruzeiros), pa- ra o cumprimento desta Lei.
+**Art. 2º** - Em favor da mesma cociedade fica instituida a subvençao anual de C$ 12.000,00 (doze mil cruzeiros) e autoriza do o Governador do Estado a, no corrente exercício, abrir o crédito especial, até a importância de C$ 2.000,00 (dois mil cruzeiros), para o cumprimento desta Lei.
 
 **Art. 3º** - A presente Lei entrará em vigor a partirde 18 de Janeiro de 1753, revogadas as disposições em contrário. Palácio do Govêrno do Estado de Faraíba, em João Pes #os, 11 de dezembro de 1952; 64º da Froclamação da República.
 
 José Fernandes de Lima Joso Jurema (Publicada no "Diário Oficial" de 13.12.52). 1 19 1 18 89 09 99 1 1 11 19 1 1 1
 
-LEI Nº 853, de 11 de dezembro de 1952. Autoriza a abertura do credito es- pecial de 0e 15.000,00 para o fim que es pecifica. O SOVERMADOR DO ESTA O DA PARAIBA:
+LEI Nº 853, de 11 de dezembro de 1952. Autoriza a abertura do credito especial de 0e 15.000,00 para o fim que es pecifica. O SOVERMADOR DO ESTA O DA PARAIBA:

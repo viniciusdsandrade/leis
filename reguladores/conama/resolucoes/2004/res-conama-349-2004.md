@@ -32,11 +32,11 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das atribuições e competê
 
 Portaria revogada pela Portaria MMA no 168, de 10 de junho de 2005.
 
-I - empreendimento ferroviário: conjunto de atividades, obras e projetos desenvolvidos ou implantados pela administração ferroviária para construção, operação ou exploração comercial de ferrovias; II - administração ferroviária: a empresa privada, o órgão ou entidade pública compe-tente que já existam ou venham a ser criados, para construção, operação ou exploração comercial de ferrovias; III - obra ferroviária: obra de construção, duplicação, ampliação ou qualquer outra intervenção da via permanente e unidades de apoio;
+I - empreendimento ferroviário: conjunto de atividades, obras e projetos desenvolvidos ou implantados pela administração ferroviária para construção, operação ou exploração comercial de ferrovias; II - administração ferroviária: a empresa privada, o órgão ou entidade pública competente que já existam ou venham a ser criados, para construção, operação ou exploração comercial de ferrovias; III - obra ferroviária: obra de construção, duplicação, ampliação ou qualquer outra intervenção da via permanente e unidades de apoio;
 
 IV - operação ferroviária: atividades de formação da composição ferroviária, carre-gamento e descarregamento e circulação de trens, além das atividades de manutenção, reparação e melhoria da via permanente; V - via permanente: leito, propriamente dito, da estrada de ferro, incluindo-se os troncos, ramais e desvios ferroviários, compondo-se, ainda, de:
 
-a) infra-estrutura: obras de implantação e manutenção, tais como, fundação, terrapla- nagem, drenagens, obras de artes correntes, obras de arte especiais (pontes, pontilhões, viadutos, túneis, passagens inferiores e passagens superiores) e obras complementares;
+a) infra-estrutura: obras de implantação e manutenção, tais como, fundação, terraplanagem, drenagens, obras de artes correntes, obras de arte especiais (pontes, pontilhões, viadutos, túneis, passagens inferiores e passagens superiores) e obras complementares;
 
 b) superestrutura: partes integrantes da via permanente, tais como, sub-lastro, lastro, dormentes, trilhos e acessórios;
 
@@ -58,9 +58,9 @@ h) subestações elétricas e de comunicação;
 
 i) terminais de cargas;
 
-VIII - faixa de domínio: faixa de terreno de largura variável em relação ao seu compri-mento, em que se localizam as vias férreas e demais instalações da ferrovia, incluindo áreas adjacentes adquiridas pela administração ferroviária para fi ns de ampliação da ferrovia;
+VIII - faixa de domínio: faixa de terreno de largura variável em relação ao seu comprimento, em que se localizam as vias férreas e demais instalações da ferrovia, incluindo áreas adjacentes adquiridas pela administração ferroviária para fi ns de ampliação da ferrovia;
 
-IX - relatório ambiental: documento sobre os aspectos ambientais relacionados à im-plantação de obras ferroviárias de pequeno potencial de impacto ambiental e ao funcionamento das unidades de apoio decorrentes de tais obras, compreendendo a caracterização do empreendimento, a identifi cação das intervenções ambientais previstas, as respectivas ações de controle e de mitigação associadas e o respectivo cronograma de execução; X - pátio de cruzamento: local de espera técnica de cruzamento de duas composições em linha ferroviária, em mesmo nível;
+IX - relatório ambiental: documento sobre os aspectos ambientais relacionados à implantação de obras ferroviárias de pequeno potencial de impacto ambiental e ao funcionamento das unidades de apoio decorrentes de tais obras, compreendendo a caracterização do empreendimento, a identifi cação das intervenções ambientais previstas, as respectivas ações de controle e de mitigação associadas e o respectivo cronograma de execução; X - pátio de cruzamento: local de espera técnica de cruzamento de duas composições em linha ferroviária, em mesmo nível;
 
 XI - desvio: é a linha adjacente à linha principal ou a outra linha desviada, destinada aos cruzamentos, ultrapassagens e formação de trens;
 
@@ -90,7 +90,7 @@ RESOLUÇÕES DO CONAMA
 
 **Art. 5o** O licenciamento ambiental para atividades ou empreendimentos ferroviários de pequeno potencial de impacto ambiental, de que trata o art. 3o, caput, será integrado pelas etapas de Licença de Instalação e de Licença de Operação e deverá respeitar os termos e os prazos abaixo defi nidos:
 
-§ 1o O requerimento da Licença de Instalação deverá ser i nstruído com: I - relatório técnico contendo a localização, descrição, o projeto básico e o cronograma físico de implantação das obras ferroviárias; II - documentos e/ou autorizações legais exigidos, conforme o caso, por força de nor-mas federais, e staduais e m unicipais aplicáveis; III - Relatório Ambiental, conforme defi nido no inciso IX do art. 2 o.
+§ 1o O requerimento da Licença de Instalação deverá ser i nstruído com: I - relatório técnico contendo a localização, descrição, o projeto básico e o cronograma físico de implantação das obras ferroviárias; II - documentos e/ou autorizações legais exigidos, conforme o caso, por força de normas federais, e staduais e m unicipais aplicáveis; III - Relatório Ambiental, conforme defi nido no inciso IX do art. 2 o.
 
 § 2o O licenciamento ambiental de atividades e empreendimentos ferroviários previstos no § 1 o do art. 3o, realizadas fora da faixa de domínio, será integrado pelas etapas de Licença Prévia, Instalação e Operação.
 

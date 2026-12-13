@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.517 , de 24 de de 19 83 outubro Reconhece de utilidade pública a Associação Promocional do Ancião "Dr. João Meira de Me- nezes" - ASPAN, com sede nesta Capital.
+LEI N.° 4.517 , de 24 de de 19 83 outubro Reconhece de utilidade pública a Associação Promocional do Ancião "Dr. João Meira de Menezes" - ASPAN, com sede nesta Capital.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l0 - Fica reconhecida de utilidade pública a As sociação Promocional do Ancião "Dr. João Meira de Menezes" - ASPAN, se diada na Capital do Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 24 de outubro de 1983; 950 da Proclamação da Republica. MADRUGA JOSE Governador em exercicio Luiz Silvio Ramalho Secretario do Interior e Justiça
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 24 de outubro de 1983; 950 da Proclamação da Republica. MADRUGA JOSE Governador em exercicio Luiz Silvio Ramalho Secretario do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA 1→83 Emávăi 10 sule .83
 

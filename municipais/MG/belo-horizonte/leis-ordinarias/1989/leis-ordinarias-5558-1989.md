@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei5558-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/5558/1989"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7650d8c0ce015148e9083107a1"
 sha256_fonte: "75988a01d2991a9ba1f5e543d57d823ec4856b1e3e3dae528517107ed29f378e"
-sha256_texto: "5f79adc106819ea01544dbcd00b1638e37ec7a6eb12c48fe0e4516f4b53bcee1"
+sha256_texto: "2e8cbbbe8c2bb71cbafdeef2367f7bc06ff067c1026f2b8b3c98d58d3bf15015"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -4121,7 +4121,7 @@ SUMÁRIO DAS ATIVIDADES:
 
 \- acompanhamento do noticiário diário, registrando os de interesse da Câmara e mantendo permanentemente atualizadas as listagens das fontes;
 
-\- manutenção de contato com repórteres, oferecendo- lhes subsídios e alternativas, que lhes permitam garantir o fluxo de informações nos veículos de comunicação;
+\- manutenção de contato com repórteres, oferecendo-lhes subsídios e alternativas, que lhes permitam garantir o fluxo de informações nos veículos de comunicação;
 
 \- produção de "press cliping" com o destaque dos assuntos de interesse da Câmara e dos Vereadores;
 
@@ -9543,7 +9543,7 @@ Denominação: Código: CMRA 08 Nível: 4
 
 Bombeiro Escolaridade exigida: 2º grau.
 
-Descrição sumária das atribuições: Manter redes e equipamentos hidro- sanitários e pluviais mediante serviços de reparos, conservação e desentupimento. Ler e interpretar desenhos técnicos em nível elementar.
+Descrição sumária das atribuições: Manter redes e equipamentos hidro-sanitários e pluviais mediante serviços de reparos, conservação e desentupimento. Ler e interpretar desenhos técnicos em nível elementar.
 
 Denominação: Código: CMRA 09 Nível: 4
 

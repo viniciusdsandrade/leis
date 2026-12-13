@@ -19,9 +19,9 @@ GOVERNO DA PARAIBA de 19 59
 
 LEI N. 2.091 de 5 de Maio Teva a subvongão da escola nomington, de Caja - zeiras.
 
-O Governador do Estado da Paraíba: Pago saber que o Poder Togiolativo decrota e eu san- ciono o se dinte Dei:
+O Governador do Estado da Paraíba: Pago saber que o Poder Togiolativo decrota e eu sanciono o se dinte Dei:
 
-**Art. 19** - Tio: sutorizado o Chefe do Ixocutivo a au- mentar a subvenção anual, ordinária, de Iscola nonington, de Caja- zeiras, de c 3.600,00 (três mil e seiscentos cruseiros), pora fã. 10.000,00 (dezoito mil cruzeiros), que constará do organento.
+**Art. 19** - Tio: sutorizado o Chefe do Ixocutivo a aumentar a subvenção anual, ordinária, de Iscola nonington, de Cajazeiras, de c 3.600,00 (três mil e seiscentos cruseiros), pora fã. 10.000,00 (dezoito mil cruzeiros), que constará do organento.
 
 Art. 2e - Totá, ainda, o Governador do Dotado autori zado a abrir crédito especial correspondente ass duodócinos ponte- riores à sanção desta Lei.
 

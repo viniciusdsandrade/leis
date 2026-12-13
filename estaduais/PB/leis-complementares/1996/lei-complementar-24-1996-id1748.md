@@ -163,7 +163,7 @@ João Pessoa, 10 de abril de 1996.
 
 NOTA T~CNICA DA ASSESSORIA JUR!DICA
 
-O presente Projeto de Lei Complementar n2 02/95, de autoria do Deputado ZenÓbio Toscano, estabelece requisitos para a criação, a incorpora- ção, a fusão e o desmembramento de Municípios.
+O presente Projeto de Lei Complementar n2 02/95, de autoria do Deputado ZenÓbio Toscano, estabelece requisitos para a criação, a incorporação, a fusão e o desmembramento de Municípios.
 
 O referido Projeto apresenta várias inovações com relação à
 
@@ -171,9 +171,9 @@ Lei Complementar nQ 01/90, inclusive acrescentando fatores que implicam em uma m
 
 O art. lQ do Projeto conservou a mesma redação do art. lQ , da Lei Complementar nQ 01/90, ou seja, a criação, a incorporação, a fusão e o desmembramento de Municípios preservarao a continuidade e a unidade histórico cultural do ambiente urbano, e far-se-ão por lei, dependendo de consulta prévia, mediante plebiscito, à população diretamente interessada.
 
-Com relação ao início do processo, as alterações foram sig- nificativas. Vejamos:
+Com relação ao início do processo, as alterações foram significativas. Vejamos:
 
-a) de acordo com a Lei Complementar n2 01/90, para que se i nicie o processo de criação de municípios é necessário requerimento subscrito , no mínimo, por cinco Deputados com assento na Assembléia Legislativa. Já o Pro- jeto de Lei exige que o requerimento seja subscrito por, no mínimo, doze Deput~ dos;
+a) de acordo com a Lei Complementar n2 01/90, para que se i nicie o processo de criação de municípios é necessário requerimento subscrito , no mínimo, por cinco Deputados com assento na Assembléia Legislativa. Já o Projeto de Lei exige que o requerimento seja subscrito por, no mínimo, doze Deput~ dos;
 
 b) o nQ de eleitores, residentes e domiciliados na área res pectiva, que deverão enviar representação para a Assembléia foi elevado de cem para duzentos.
 
@@ -185,7 +185,7 @@ GOVERNO DO ESTADO DA PARAfBA GABINETE CIVIL DO GOVERNADOR
 
 - exige-se, agora, um centro urbano já construído, com numero de casas superior a trezentos. Pela Lei de 1990 este número é de cento e vinte ca sas;
 
-- foi mantido o requisito que requer do novo município a exis- tência de Cartório de Registro Civil, Posto de Polícia, Posto Telefônico, PostoMé dica e Seção Eleitoral. No entanto, o Projeto do Deputado ainda foi mais exigente ao acrescentar os seguintes {tens:
+- foi mantido o requisito que requer do novo município a existência de Cartório de Registro Civil, Posto de Polícia, Posto Telefônico, PostoMé dica e Seção Eleitoral. No entanto, o Projeto do Deputado ainda foi mais exigente ao acrescentar os seguintes {tens:
 
 a) empreendimentos comerciais e/ou industriais, na área do Di.!!. trito, com pelo menos 30 estabelecimentos inscritos na Secretaria das Finanças do Estado;
 
@@ -193,13 +193,13 @@ b) Escola de 22 grau;
 
 c) Sistema de Abastecimento d'água.
 
-No que tange à lei de criação de municípios, a Lei Complemen- tar nQ 01/90 dispõe que somente será iniciado o processo legislativo se o result~ do do plebiscito tiver sido favorável pelo voto da maioria dos eleitores que com- pareceram as urnas, em manifestação a que tenha comparecido pelo menos cinquenta por cento dos inscritos.
+No que tange à lei de criação de municípios, a Lei Complementar nQ 01/90 dispõe que somente será iniciado o processo legislativo se o result~ do do plebiscito tiver sido favorável pelo voto da maioria dos eleitores que compareceram as urnas, em manifestação a que tenha comparecido pelo menos cinquenta por cento dos inscritos.
 
 Por sua vez, o Projeto assim estabelece:
 
 "Somente sera iniciado o processo legislativo para elaboração de lei, se o resultado do plebiscito tiver sido favorável p~ lo voto da maioria absoluta dos eleitores inscritos, na área a ser desmembrada". (art. 6Q, § lQ)
 
-Por fim, o Projeto de Lei inovou no art. 16 ao dispor que o funcionário público municipal que exerça sua atividade no território do município recém instalado, poderá optar em continuar trabalhando na administração anterior, o compor o quadro de pessoal do novo município, sem prejuízo de seu tempo de ser- viço e vantagens adquiridos.
+Por fim, o Projeto de Lei inovou no art. 16 ao dispor que o funcionário público municipal que exerça sua atividade no território do município recém instalado, poderá optar em continuar trabalhando na administração anterior, o compor o quadro de pessoal do novo município, sem prejuízo de seu tempo de serviço e vantagens adquiridos.
 
 Conclui-se, finalmente, que o Projeto de Lei Complementar nQ 02/95 trouxe novos requisitos e exigências que implicam em uma maior dificuldade' para a criação de novos municípios no EQado da Paraíba.
 
@@ -209,7 +209,7 @@ De acordo. A consideração do Senhor Secretário Chefe do Gabi
 
 GOVERNO 00 ESTADO DA PARAÍBA GABINETE CIVIL DO GOVERNADOR
 
-nete Civil. Caso o interesse governamental seja no sentido de tornar mais rigoro- sos os critérios para criação de novos municípios, o Projeto atende satisfatoria
+nete Civil. Caso o interesse governamental seja no sentido de tornar mais rigorosos os critérios para criação de novos municípios, o Projeto atende satisfatoria
 
 mente esse posicionam~n~ ~~.. '.-; ~-
 

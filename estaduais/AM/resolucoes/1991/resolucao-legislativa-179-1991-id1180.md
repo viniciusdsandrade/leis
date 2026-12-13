@@ -23,7 +23,7 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do qu
 
 RESOLUÇÃO LEGISLATIVA:
 
-**Art. 1º** - Fica concedido Abono aos funcionários do Poder Legis-lativo, ativos e inativos.
+**Art. 1º** - Fica concedido Abono aos funcionários do Poder Legislativo, ativos e inativos.
 
 Parágrafo Único - Fica incorporado aos vencimentos dos servidores o abono concedido no mês seguinte à suspensão do mesmo, aos funcionários não contemplados no plano de cargos e salários e que não tenham tempo integral.
 

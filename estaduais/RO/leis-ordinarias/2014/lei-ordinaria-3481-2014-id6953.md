@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 2°.** A Escola Estadual de Ensino Fundamental e Médio Professor Francisco Desmorest Passos, observará os termos da Lei Federal n° 9.394, de 20 de dezembro de 1996 - Lei de Diretrizes e Bases da Educação Nacional e demais normas emanadas pelo órgão normativo do Sistema Estadual de Ensino.
 
-**Art. 3°.** As atividades da Escola Estadual de Ensino Fundamental e Médio Professor Francisco Desmorest Passos, destinar-se-ão à formação de educandos de Ensino Fundamental e Médio, voltando- se, essencialmente, à qualificação de trabalhadores da agricultura e música, como meio de desenvolvimento regional e enriquecimento cultural.
+**Art. 3°.** As atividades da Escola Estadual de Ensino Fundamental e Médio Professor Francisco Desmorest Passos, destinar-se-ão à formação de educandos de Ensino Fundamental e Médio, voltando-se, essencialmente, à qualificação de trabalhadores da agricultura e música, como meio de desenvolvimento regional e enriquecimento cultural.
 
 **Art. 4°.** A Escola Estadual de Ensino Fundamental e Médio Professor Francisco Desmorest Passos trabalhará atendendo às seguintes finalidades:
 

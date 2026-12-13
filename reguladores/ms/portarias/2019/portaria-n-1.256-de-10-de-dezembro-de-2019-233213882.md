@@ -1709,7 +1709,7 @@ Município/UF: Brasília/DF
 
 Valor solicitado: R$ 442.998,67 (quatrocentos e quarenta e dois mil, novecentos e noventa e oito reais e sessenta e sete centavos).
 
-Extrato do projeto (resumo): Ampliar o impacto dos serviços médico- assistenciais nas pessoas com deficiências acolhidas na Vila do Pequenino Jesus, adquirindo equipamentos para cuidados terapêuticos multidisciplinar, bem como prevê a contratação de novos profissionais essenciais para a criação de um centro de reabilitação, aumentando o número de atendimentos realizados na Instituição, passando de 400 atendimentos mensais para 1.200 atendimentos mensais. Portanto, possibilitará cerca de 28.800 atendimentos no período de 24 meses, garantindo a melhoria das condições de sua saúde física e intelectual.
+Extrato do projeto (resumo): Ampliar o impacto dos serviços médico-assistenciais nas pessoas com deficiências acolhidas na Vila do Pequenino Jesus, adquirindo equipamentos para cuidados terapêuticos multidisciplinar, bem como prevê a contratação de novos profissionais essenciais para a criação de um centro de reabilitação, aumentando o número de atendimentos realizados na Instituição, passando de 400 atendimentos mensais para 1.200 atendimentos mensais. Portanto, possibilitará cerca de 28.800 atendimentos no período de 24 meses, garantindo a melhoria das condições de sua saúde física e intelectual.
 
 CXXI - NUP: 25000.015920/2019-71
 

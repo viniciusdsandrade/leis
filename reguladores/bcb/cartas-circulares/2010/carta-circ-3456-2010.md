@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003456
 
-Divulga procedimentos para registros no sistema RECOR das operações enqua- dradas no Proagro Mais, de que trata a Resolução nº 3.867, de 10 de junho de 2010.
+Divulga procedimentos para registros no sistema RECOR das operações enquadradas no Proagro Mais, de que trata a Resolução nº 3.867, de 10 de junho de 2010.
 
 Em conformidade com as disposições do art. 4º da Resolução nº 3.867, de 10 de junho de 2010, e dos itens 3, 5, 10, 13, 14 e 21 da Seção 16-10 do Manual de Crédito Rural (MCR), comunicamos que, a partir de 1º de julho de 2010, o cadastramento das operações enquadradas no Proagro Mais no sistema Registro Comum de Operações Rurais (RECOR) deve ser efetuado em consonância com a orientação desta carta-circular.
 
 2. Ao leiaute do RECOR foram acrescentadas as posições 228 a 280, correspondentes aos itens 23, 24, 25 e 26 do DOCUMENTO 5 do MCR, relativamente aos códigos de leiaute LCOR0001 (identificação), LCOR0002 (registros propriamente ditos) e LCOR0003 (controle final).
 
-3. Deve ser observado no cadastramento das operações de cré- dito rural de custeio (agrícola ou pecuário) no RECOR, a partir de 1º de julho de 2010, que:
+3. Deve ser observado no cadastramento das operações de crédito rural de custeio (agrícola ou pecuário) no RECOR, a partir de 1º de julho de 2010, que:
 
 I - nos registros correspondentes aos códigos LCOR0001 e LCOR0003, as posições 228 a 280 devem vir "em branco";
 

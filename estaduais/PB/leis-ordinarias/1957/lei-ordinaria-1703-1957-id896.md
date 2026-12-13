@@ -23,11 +23,11 @@ O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 10** - à Divisão de Orientação e Pesquisas Edu cacionais da Secretaria de Educação e Cultura é transformada em Centro de Orientação e Pesquisas Educacionais.
 
-art. 22 - O Centro de Orientação e Pesquisas Edu- cacionais terá a seguinte lotação: 1 - Diretor 1 - Assistente de Diretor , 1 - Assistente Psico-Pedagogico - Assistente Tecnico da Escola Experimental - Chefes de ,Serviço - Bibliotecarig 6 - Auxiliares Técnicos do C.O.P.E. 6 - Orientadores Tecnicos, da E.E. 2 - Auxiliares de Secretario 2 - Continuos
+art. 22 - O Centro de Orientação e Pesquisas Educacionais terá a seguinte lotação: 1 - Diretor 1 - Assistente de Diretor , 1 - Assistente Psico-Pedagogico - Assistente Tecnico da Escola Experimental - Chefes de ,Serviço - Bibliotecarig 6 - Auxiliares Técnicos do C.O.P.E. 6 - Orientadores Tecnicos, da E.E. 2 - Auxiliares de Secretario 2 - Continuos
 
-**Art. 30** - O cargo de Diretor da Divisão de Orienta ção e Pesquisas Educacionais passa a denominar-se Diretor do Cen- tro de Orientação e Pesquisas Educacionais, classificado na tabela de Cargos Isolados de Provimento efetivo, com os vencimentos do pa drão "Q".
+**Art. 30** - O cargo de Diretor da Divisão de Orienta ção e Pesquisas Educacionais passa a denominar-se Diretor do Centro de Orientação e Pesquisas Educacionais, classificado na tabela de Cargos Isolados de Provimento efetivo, com os vencimentos do pa drão "Q".
 
-**Art. 40** - São criados no Quadro Permanente do Esta do, incluídos entre os isolados de provimento efetivo, os seguin - tes cargos: 1 - Assistente de Diretor do C.O.P.E., Padrão "'N"; 1 - Assistentę Psico-Pedagogico, Padrao "'V"; 1 - BibliotecariQ, Padrao "NiỊịi; 1 - Assistente tennico da Escola Experimental, pa- drao "'N" ;
+**Art. 40** - São criados no Quadro Permanente do Esta do, incluídos entre os isolados de provimento efetivo, os seguin - tes cargos: 1 - Assistente de Diretor do C.O.P.E., Padrão "'N"; 1 - Assistentę Psico-Pedagogico, Padrao "'V"; 1 - BibliotecariQ, Padrao "NiỊịi; 1 - Assistente tennico da Escola Experimental, padrao "'N" ;
 
 E. P. - GABINETE CIVIL DO GOVERNADOR drão "N" gerviço de Medidas Educacionais, Pa 1 - Chefe de 1 - Choro de Serviço de Triantaça ductono, ? Padrao 'N": todos com iotação no Centro de Orientação e Pesquisas Educaçionais. 6º - Orientadores Tecnicos da Escola Experimen - tal, Padrao "G".
 
@@ -35,8 +35,8 @@ E. P. - GABINETE CIVIL DO GOVERNADOR drão "N" gerviço de Medidas Educacionais,
 
 **Parágrafo único** - Os ocupantes dos atuais cargos de Assistente Técnico do C.O.P.E., Padrão "G", passam a integrar, automàticamente, a classe inicial da carreira ora cilada.
 
-Art. 6e - Ficam extintas as funções gratificadas de Chefes dos Serviços de Medidas Educacionais, de Pesquisas Pe- dagógicas e de Orientação e Pesquisas Educacionais.
+Art. 6e - Ficam extintas as funções gratificadas de Chefes dos Serviços de Medidas Educacionais, de Pesquisas Pedagógicas e de Orientação e Pesquisas Educacionais.
 
-Art. 7e - É o Chefe do Poder Executivo autoriza- do a abrir no exercício de 1957, o crédito necessário à dotação dos cargos isolados criados por Lei.
+Art. 7e - É o Chefe do Poder Executivo autorizado a abrir no exercício de 1957, o crédito necessário à dotação dos cargos isolados criados por Lei.
 
 **Art. 80** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de abril de 1957, 699 da Proclamação da República. Hario Missing

@@ -27,7 +27,7 @@ II - Divisão de Ordem Poîítica e Social;
 
 III - Serviço de Relações Públicas." "Art. 59 - A Divisão de Ordem Política e Social Compete:
 
-I - Coletar, classificar, criptografar e arqui- var as informações de interesse da ordem política e social e da segurança pública;
+I - Coletar, classificar, criptografar e arquivar as informações de interesse da ordem política e social e da segurança pública;
 
 II - Arquivar documentos e informações sigilosas;
 
@@ -45,7 +45,7 @@ II - Divisão de Ordem Poîítica e Social;
 
 III - Serviço de Relações Públicas." "Art. 59 - A Divisão de Ordem Política e Social Compete:
 
-I - Coletar, classificar, criptografar e arqui- var as informações de interesse da ordem política e social e da segurança pública;
+I - Coletar, classificar, criptografar e arquivar as informações de interesse da ordem política e social e da segurança pública;
 
 II - Arquivar documentos e informações sigilosas;
 
@@ -69,14 +69,14 @@ II - Arquivar documentos e informações sigilosas;
 
 III - Criptografar as comunicações internas e ext ternas da Secretaria, salvo quando de competência de outros órgãos;
 
-IV - apurar e processar infrações penais relacio- nadas com a Ordem Política e Social, quando especial- mente autorizada. "Parágrafo único - A Divisão de Ordem Política e Social não te- -rá estrutura, desempenhando suas atividades mediante distribui ção de tarefas entre seus integrantes ou constituição de grupo de trabalho.
+IV - apurar e processar infrações penais relacionadas com a Ordem Política e Social, quando especialmente autorizada. "Parágrafo único - A Divisão de Ordem Política e Social não te- -rá estrutura, desempenhando suas atividades mediante distribui ção de tarefas entre seus integrantes ou constituição de grupo de trabalho.
 
 **Art. 29** - Revogadas as disposições em contrário, a presente Lei-Delegada É LACIO O COito do ESTAO DO PIAUI, em Teresina, 1.7 de okil vigor na de 1971 Jan Rain Banda Mact
 
-IV - apurar e processar infrações penais relacio- nadas com a Ordem Política e Social, quando especial- mente autorizada. "Parágrafo único - A Divisão de Ordem Política e Social não te- -rá estrutura, desempenhando suas atividades mediante distribui ção de tarefas entre seus integrantes ou constituição de grupo de trabalho.
+IV - apurar e processar infrações penais relacionadas com a Ordem Política e Social, quando especialmente autorizada. "Parágrafo único - A Divisão de Ordem Política e Social não te- -rá estrutura, desempenhando suas atividades mediante distribui ção de tarefas entre seus integrantes ou constituição de grupo de trabalho.
 
 **Art. 29** - Revogadas as disposições em contrário, a presente Lei-Delegada É LACIO O COito do ESTAO DO PIAUI, em Teresina, 1.7 de okil vigor na de 1971 Jan Rain Banda Mact
 
-IV - apurar e processar infrações penais relacio- nadas com a Ordem Política e Social, quando especial- mente autorizada. "Parágrafo único - A Divisão de Ordem Política e Social não te- -rá estrutura, desempenhando suas atividades mediante distribui ção de tarefas entre seus integrantes ou constituição de grupo de trabalho.
+IV - apurar e processar infrações penais relacionadas com a Ordem Política e Social, quando especialmente autorizada. "Parágrafo único - A Divisão de Ordem Política e Social não te- -rá estrutura, desempenhando suas atividades mediante distribui ção de tarefas entre seus integrantes ou constituição de grupo de trabalho.
 
 **Art. 28** - Revogadas as disposições en contrário, a presente Lei-Delogada entrará PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 1'7 de atrI de 1971 Sau ~s Коїтия Вав Мав

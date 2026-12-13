@@ -23,7 +23,7 @@ O GOVE RNAD OR DO ESTADO DA PARAÍ BA: Faço saber que o Poder Legislativo decre
 
 Art. lQ - Fica conce dido o Titulo de Cidad ã Paraib a- na a Srª MARIA AM~LIA DUTRA GUIMARÃES.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicaç ão.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicaç ão.
 
 Art. JQ - Revog am-se todas as dispo sições em centrá - rio.
 

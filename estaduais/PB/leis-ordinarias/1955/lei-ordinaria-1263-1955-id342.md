@@ -21,7 +21,7 @@ LEI N. 1.263, de 15 de setembro Autoriza a abertura do crédito es pecial de f 1
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a a- brir, pela Secretaria do Interior e Segurança Pública, o crédito es pecial de 0$ 1.037.141,00 (hum milhão, trinta e sete m11, cento e qua renta e um cruzeiros), destinado a ocorrer às despesas seguintes:
+**Art. 10** - Fica o Poder Executivo autorizado a abrir, pela Secretaria do Interior e Segurança Pública, o crédito es pecial de 0$ 1.037.141,00 (hum milhão, trinta e sete m11, cento e qua renta e um cruzeiros), destinado a ocorrer às despesas seguintes:
 
 I - Diárias e ajuda de custo magistrados e membros do Mi 30.000,00 nisterio Publico .... ....
 

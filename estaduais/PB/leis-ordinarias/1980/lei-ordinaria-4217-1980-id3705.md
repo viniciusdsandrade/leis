@@ -65,7 +65,7 @@ ESPECIFICAÇÃO
 
 Secretaria da Administração 2.701.700 3.775.38îîŚ 5.285.532 Secretaria do Planejamento e Coordenação Geral 2.000 2.800 3.920 ..... Secretaria da Educação e Cul tura .. Secretaria da Indústria do Comércio 8.120ł 4.368 6.115 Secretaria da Saúde ..
 
-1.050 Secretaria da Segurança Pú- blica 22.900Ś 26.46ůîŚ 37.044 Secretaria do Trabalho e Ser viços Sociais .... 2.90îęîŚ 4.060 5.684 .. Secretario dos Transportes e Obras 26.570 9.198 .. 12.878 TOTAL 3.823.016 2.764.73îîŚ 5.352.223ł . . TOTAL DO TRIÊNIO .........11.939.969
+1.050 Secretaria da Segurança Pública 22.900Ś 26.46ůîŚ 37.044 Secretaria do Trabalho e Ser viços Sociais .... 2.90îęîŚ 4.060 5.684 .. Secretario dos Transportes e Obras 26.570 9.198 .. 12.878 TOTAL 3.823.016 2.764.73îîŚ 5.352.223ł . . TOTAL DO TRIÊNIO .........11.939.969
 
 f1. 4.
 

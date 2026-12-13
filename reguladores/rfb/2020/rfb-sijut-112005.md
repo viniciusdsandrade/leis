@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/112005
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/112005/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "112005"
-sha256_texto: "a275abc2c663b1ad370492bde516d41b08f91146f6f5501ed7268893a33c8c0f"
+sha256_texto: "2c2b9212d1b7a337925ac1ee6c7981cdd70bc02b1562a708183644d2bea8ad7b"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/TSA nº 17, de 26 de agosto de 2020
@@ -37,7 +37,7 @@ V - Condição onerosa atendida: Diversificação de Empreendimento na área de 
 
 VI - Setor prioritário considerado: Indústria de Transformação-Bebidas - Decreto 4.213, art. 2º, inciso VI, alínea i;
 
-VII - Atividade objeto da redução: Fabricação de aguardente de Cana- de- Açúcar ;
+VII - Atividade objeto da redução: Fabricação de aguardente de Cana-de- Açúcar ;
 
 VIII - Capacidade Instalada atual (anual): 36.288.000 litro/ano;
 

@@ -17,13 +17,13 @@ baixado_em: 2026-10-15
 
 DECRETO LEGISLATIVO N° 706, DE 28 DE JUNHO DE 2017.
 
-Suspende a execução do Parágrafo único do artigo 11 da Portaria n° 2.361, de 26 de junho de 2016, alterada pela Portaria n° 2.704, de 30 de agosto de 2016, da Secretaria de Estado da Educação - SEDUC, que "Implanta por meio tecnológico, o Diário Eletrônico no Sistema de Educação da Rede Pública Estadual de En- sino de Rondônia, e dá outras providências."
+Suspende a execução do Parágrafo único do artigo 11 da Portaria n° 2.361, de 26 de junho de 2016, alterada pela Portaria n° 2.704, de 30 de agosto de 2016, da Secretaria de Estado da Educação - SEDUC, que "Implanta por meio tecnológico, o Diário Eletrônico no Sistema de Educação da Rede Pública Estadual de Ensino de Rondônia, e dá outras providências."
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § lOdo artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § lOdo artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
 •
 
-**Art. 1°.** Fica suspensa, nos termos do inciso XX do artigo 29 da Constituição Esta- dual, a execução do Parágrafo único do artigo 11, da Portaria n° 2.361, de 26 de junho de 2016, alterada pela Portaria n° 2.704, de 30 de agosto de 2016, da Secretaria de Estado da Educação - SEDUC, que "Implanta por meio tecnológico, o Diário Eletrônico no Siste- ma de Educação da Rede Pública Estadual de Ensino de Rondônia, e dá outras providên- cias.".
+**Art. 1°.** Fica suspensa, nos termos do inciso XX do artigo 29 da Constituição Estadual, a execução do Parágrafo único do artigo 11, da Portaria n° 2.361, de 26 de junho de 2016, alterada pela Portaria n° 2.704, de 30 de agosto de 2016, da Secretaria de Estado da Educação - SEDUC, que "Implanta por meio tecnológico, o Diário Eletrônico no Sistema de Educação da Rede Pública Estadual de Ensino de Rondônia, e dá outras providências.".
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

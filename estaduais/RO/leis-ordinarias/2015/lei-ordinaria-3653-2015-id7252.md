@@ -21,31 +21,31 @@ LEI N° 3.653, DE 9 DE NOVEMBRO DE 2015. Institui a liberdade religiosa da Hoasc
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica instituída a liberdade religiosa da Hoasca no Estado de Rondônia ga- rantindo-se o uso ritualístico da Hoasca (Ayahuasca) como prática religiosa inviolável e patrimônio cultural, nos termos do artigo 5°, inciso VI e artigo 24, inciso VII, da Consti- tuição Federal.
+**Art. 1°.** Fica instituída a liberdade religiosa da Hoasca no Estado de Rondônia garantindo-se o uso ritualístico da Hoasca (Ayahuasca) como prática religiosa inviolável e patrimônio cultural, nos termos do artigo 5°, inciso VI e artigo 24, inciso VII, da Constituição Federal.
 
-**Art. 2°.** O Estado de Rondônia reconhece como sacramento religioso inerente ao ri- tual da Hoasca (Ayahuasca) as atividades de extração, coleta, e transporte do cipó Banis- teriospsis caapi e da folha Psychotria viridis, necessárias à realização da liturgia das enti- dades usuárias e patrimônio cultural o uso litúrgico respectivo.
+**Art. 2°.** O Estado de Rondônia reconhece como sacramento religioso inerente ao ritual da Hoasca (Ayahuasca) as atividades de extração, coleta, e transporte do cipó Banis- teriospsis caapi e da folha Psychotria viridis, necessárias à realização da liturgia das entidades usuárias e patrimônio cultural o uso litúrgico respectivo.
 
-**§ 1°.** . A garantia constante do caput deste artigo se harmoniza com o disposto na Lei Federal n° 12.651, de 25 de maio de 2012, em especial quanto à colheita de produtos não madeireiros na floresta, reconhecendo-se como ancestral a sustentabilidade do uso religi- oso da Hoasca (Ayahuasca) e prática que se dedica à preservação das espécies florestais Banisteriospsis caapi e Psychotria viridis, presentes nos seus registros histórico, antropo- lógico e social, merecedor de defesa e proteção pelo Estado, nos termos do artigo 215, § 1° da Constituição Federal.
+**§ 1°.** . A garantia constante do caput deste artigo se harmoniza com o disposto na Lei Federal n° 12.651, de 25 de maio de 2012, em especial quanto à colheita de produtos não madeireiros na floresta, reconhecendo-se como ancestral a sustentabilidade do uso religioso da Hoasca (Ayahuasca) e prática que se dedica à preservação das espécies florestais Banisteriospsis caapi e Psychotria viridis, presentes nos seus registros histórico, antropológico e social, merecedor de defesa e proteção pelo Estado, nos termos do artigo 215, § 1° da Constituição Federal.
 
-**§ 2°.** As entidades religiosas, legalmente identificadas por seus respectivos estatutos inscritos em registro público, constituirão cadastro junto ao órgão ambiental do Estado de Rondônia e neste mesmo órgão depositarão Termo de Compromisso estabelecendo ex- pressamente meios e formas que garantam a autossustentabilidade das espécies florestais, a fim de que se possibilite ao Órgão Ambiental e aos demais Órgãos da Administração Pública e a outros interessados a fiscalização da efetiva responsabilidade ambiental e do
+**§ 2°.** As entidades religiosas, legalmente identificadas por seus respectivos estatutos inscritos em registro público, constituirão cadastro junto ao órgão ambiental do Estado de Rondônia e neste mesmo órgão depositarão Termo de Compromisso estabelecendo expressamente meios e formas que garantam a autossustentabilidade das espécies florestais, a fim de que se possibilite ao Órgão Ambiental e aos demais Órgãos da Administração Pública e a outros interessados a fiscalização da efetiva responsabilidade ambiental e do
 
 equilíbrio da função ecológica de extração das plantas que compõem o decocto utilizado em suas atividades religiosas.
 
 **Art. 3°.** Nos termos desta Lei entende-se por:
 
-I - Hoasca: bebida enteógena resultado da decocção do cipó Banisteriospsis caapi e da folha Psychotria viridis, sacramento das entidades usuárias; religiosamente identifica- da pelos nomes nomes mais comuns de Vegetal, Daime, Santo Daime, Ayahuasca e aqui denominada de Hoasca;
+I - Hoasca: bebida enteógena resultado da decocção do cipó Banisteriospsis caapi e da folha Psychotria viridis, sacramento das entidades usuárias; religiosamente identificada pelos nomes nomes mais comuns de Vegetal, Daime, Santo Daime, Ayahuasca e aqui denominada de Hoasca;
 
-II - Banisteriospsis caapi: nome do gênero científico cuja espécie é o cipó conhecido religiosamente como Mariri, Jagube, Caapi, conduzido por pessoas autorizadas pelas en- tidades religiosas e utilizado na preparação da Hoasca; e
+II - Banisteriospsis caapi: nome do gênero científico cuja espécie é o cipó conhecido religiosamente como Mariri, Jagube, Caapi, conduzido por pessoas autorizadas pelas entidades religiosas e utilizado na preparação da Hoasca; e
 
-III - Psychotria viridis: nome científico da espécie de folha conhecida religiosamen- te como Chacrona ou Rainha, conduzida por pessoas autorizadas pelas entidades religio- sas e utilizada na preparação da Hoasca.
+III - Psychotria viridis: nome científico da espécie de folha conhecida religiosamen- te como Chacrona ou Rainha, conduzida por pessoas autorizadas pelas entidades religiosas e utilizada na preparação da Hoasca.
 
 **Art. 4°.** A exploração e o transporte com finalidade econômica do Banisteriospsis caapi e Psychotria viridis são incompatíveis com o uso ritualístico e sustentável da Hoas- ca previsto nos termos do artigo 225, VII, da Constituição Federal, não se lhes aplicando as garantias constantes desta Lei.
 
-**§ 1°** . Não é admissível nenhuma associação de substâncias psicoativas ilícitas ao ri- tual religioso da Hoasca.
+**§ 1°** . Não é admissível nenhuma associação de substâncias psicoativas ilícitas ao ritual religioso da Hoasca.
 
-**§ 2º.** Não serão admissíveis atividades comerciais, de qualquer natureza, relaciona- das à extração, transporte e uso do Chá Hoasca, caracterizada como obtenção de lucro, cabendo o descredenciamento de qualquer sociedade ou pessoa que adote tal procedimen- to, ainda que eventual, não estando tais atividades nesta Lei.
+**§ 2º.** Não serão admissíveis atividades comerciais, de qualquer natureza, relacionadas à extração, transporte e uso do Chá Hoasca, caracterizada como obtenção de lucro, cabendo o descredenciamento de qualquer sociedade ou pessoa que adote tal procedimento, ainda que eventual, não estando tais atividades nesta Lei.
 
-**Art. 5°.** Nos termos desta Lei reconhece-se a mensagem ou transporte de vegetal como ato litúrgico inerente à ritualística da Hoasca, conceito religioso fundamentalmente diferente do laico de transporte de produto florestal, que é específico da exploração eco- nômica submetido ao regime geral de fiscalização.
+**Art. 5°.** Nos termos desta Lei reconhece-se a mensagem ou transporte de vegetal como ato litúrgico inerente à ritualística da Hoasca, conceito religioso fundamentalmente diferente do laico de transporte de produto florestal, que é específico da exploração econômica submetido ao regime geral de fiscalização.
 
 **Parágrafo único.** Entende-se por Mensagem de Vegetal e Mensageiro
 
@@ -55,13 +55,13 @@ STADUAS Jhidos com o Povo
 
 I - Mensagem de Vegetal é o sacramento religioso praticado sob a responsabilidade de um Mensageiro, que consiste em conduzir o cipó Banisteriospsis caapi e a folha Psy- chotria viridis, do local de sua extração e coleta ao local da realização do preparo da Hoasca; e
 
-II - Mensageiro é a pessoa expressamente autorizada pelo representante de missão religiosa legalmente constituída, como responsável por conduzir dentro do ritual religio- so, o cipó Banisteriospsis caapi e a folha Psychotria viridis necessários à preparação da Hoasca.
+II - Mensageiro é a pessoa expressamente autorizada pelo representante de missão religiosa legalmente constituída, como responsável por conduzir dentro do ritual religioso, o cipó Banisteriospsis caapi e a folha Psychotria viridis necessários à preparação da Hoasca.
 
-**Art. 6°.** É vedado ao Estado obstaculizar por qualquer meio o regular exercício da fé religiosa da Hoasca, respeitando-se os limites fixados nesta Lei em consonância à liber- dade religiosa garantida na Constituição Federal.
+**Art. 6°.** É vedado ao Estado obstaculizar por qualquer meio o regular exercício da fé religiosa da Hoasca, respeitando-se os limites fixados nesta Lei em consonância à liberdade religiosa garantida na Constituição Federal.
 
-**Parágrafo único.** Fere o princípio da liberdade religiosa da Hoasca qualquer apreen- são ou tentativa de apreensão de Mensagem de Vegetal conduzida por Mensageiros de missão religiosa legalmente constituída e com autorização desta.
+**Parágrafo único.** Fere o princípio da liberdade religiosa da Hoasca qualquer apreensão ou tentativa de apreensão de Mensagem de Vegetal conduzida por Mensageiros de missão religiosa legalmente constituída e com autorização desta.
 
-**Art. 7°.** O Mensageiro responsável pela condução da mensagem da Hoasca portará documento próprio que o identifique como mensageiro religioso, da sociedade religiosa a que pertence, como a autorização expressa assinada pelo representante legal da institui- ção cadastrada e que tenha depositado junto ao Órgão Ambiental o Termo de Compro- misso estabelecido no § 2°, do art. 2°, desta Lei.
+**Art. 7°.** O Mensageiro responsável pela condução da mensagem da Hoasca portará documento próprio que o identifique como mensageiro religioso, da sociedade religiosa a que pertence, como a autorização expressa assinada pelo representante legal da instituição cadastrada e que tenha depositado junto ao Órgão Ambiental o Termo de Compromisso estabelecido no § 2°, do art. 2°, desta Lei.
 
 **Art. 8°.** A entidade que não esteja legalmente constituída ou que não utilize como sacramento o cipó Banisteriospsis caapi e a folha Psychotria viridis em ritual religioso não poderá invocar as garantias dispostas nesta Lei, submetendo-se ao regime das normas gerais.
 

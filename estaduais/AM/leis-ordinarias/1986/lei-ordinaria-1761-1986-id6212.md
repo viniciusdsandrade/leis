@@ -23,7 +23,7 @@ REAJUSTA os vencimentos, salários, soldos e proventos dos servidores públicos 
 
 I - Os vencimentos e as gratificações de representação permanente dos Desembargadores e dos demais membros da Magistratura dos membros do Ministério Público, dos Procuradores da Assembléia Legislativa, dos Conselheiros, Procuradores, Auditores e Auditores-Adjuntos do Tribunal de Contas do Estado, dos Procuradores do Estado e da Fazenda e dos Conselheiros e Procuradores do Tribunal de Contas dos Municípios, são os fixados na anexa Tabela I;
 
-II - Os vencimentos- e as gratificações de represen-tação dos cargos de alta direção do Poder Executivo são os fixados na anexa Tabela II;
+II - Os vencimentos- e as gratificações de representação dos cargos de alta direção do Poder Executivo são os fixados na anexa Tabela II;
 
 III - Os vencimentos e as gratificações de representação dos cargos de Secretário Geral do Tribunal de Justiça, Tribunal de Contas do Estado e Tribunal de Contas dos Municípios, de Secretário de Tribunal de Justiça, de Secretário e Subsecretário da Vara Especializada de Menores e de Secretário e Subsecretário da Corregedoria Geral de Justiça, são os constantes da anexa Tabela III;
 
@@ -73,7 +73,7 @@ XIV - Os vencimentos dos cargos comissionados da Assembléia Legislativa do Esta
 
 nº 1219, de 24 de dezembro de 1976.
 
-**Art. 7º** - Será concedida ajuda de custo para moradias aos magistrados designados para as comarcas de primeira entrância, onde não houver residência oficial para o Juiz, fixado em valor mensal e igual a 30% (trinta por cento) do vencimento básicos com a represen-tação.
+**Art. 7º** - Será concedida ajuda de custo para moradias aos magistrados designados para as comarcas de primeira entrância, onde não houver residência oficial para o Juiz, fixado em valor mensal e igual a 30% (trinta por cento) do vencimento básicos com a representação.
 
 **Parágrafo único** - A concessão do auxílio moradia a que se refere este artigo será disciplinada por Resolução do Tribunal de Justiça.
 

@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 Auror Nop. Edlson Marting 0.0. ri 2783 de 16 / 09/2015
 
-LEI N° 3.615, DE 15 DE SETEMBRO DE 2015. Dispõe sobre a obrigatoriedade da realiza- ção de concurso de remoção antes da reali- zação de concursos públicos para contrata- ção de Servidores Públicos Civis e Milita- res do Estado de Rondônia e da outras pro- vidências.
+LEI N° 3.615, DE 15 DE SETEMBRO DE 2015. Dispõe sobre a obrigatoriedade da realização de concurso de remoção antes da realização de concursos públicos para contratação de Servidores Públicos Civis e Militares do Estado de Rondônia e da outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Torna-se obrigatório ao Estado de Rondônia promover e realizar Concurso de Remoção para Servidores Públicos Civis e Militares visando o preenchimento de car- go vago, antes que seja realizada a abertura de novo concurso público de provas ou de provas e títulos que vise provimento de cargos públicos no Estado de Rondônia.
+**Art. 1°.** Torna-se obrigatório ao Estado de Rondônia promover e realizar Concurso de Remoção para Servidores Públicos Civis e Militares visando o preenchimento de cargo vago, antes que seja realizada a abertura de novo concurso público de provas ou de provas e títulos que vise provimento de cargos públicos no Estado de Rondônia.
 
-**Art. 2º.** O concurso de remoção será iniciado a partir da publicação de edital no Di- ário Oficial do Estado, que especificará:
+**Art. 2º.** O concurso de remoção será iniciado a partir da publicação de edital no Diário Oficial do Estado, que especificará:
 
 I - a vaga a ser preenchida;
 
@@ -35,7 +35,7 @@ IV - os critérios de seleção.
 
 **Parágrafo único.** Formalizada a inscrição, o candidato poderá desistir, desde que o faça até o dia útil seguinte à data do encerramento do prazo para as inscrições.
 
-**Art. 3°.** Ressalvado o interesse da Administração Pública, terá preferência no con- curso de remoção o servidor, na seguinte ordem:
+**Art. 3°.** Ressalvado o interesse da Administração Pública, terá preferência no concurso de remoção o servidor, na seguinte ordem:
 
 I - com maior tempo de serviço no cargo;
 
@@ -63,7 +63,7 @@ VI - à disposição de órgão público diverso do Poder a que esteja vinculado
 
 **§ 1º.** Se houver motivo justo, o prazo previsto neste artigo poderá ser prorrogado:
 
-I - por até 15 (quinze) dias, mediante solicitação escrita do interessado, acompa- nhada de comprovação do motivo alegado;
+I - por até 15 (quinze) dias, mediante solicitação escrita do interessado, acompanhada de comprovação do motivo alegado;
 
 Major Amarante 390 Arigolândia Porto Velho/RO.
 
@@ -79,10 +79,10 @@ III - no interesse da Administração.
 
 **Art. 5º.** No quadro de pessoal do Estado de Rondônia, as vagas serão preenchidas por remoção e, permanecendo o claro, por candidato habilitado em concurso público.
 
-**§ 1º.** Se houver candidatos aprovados em concurso público dentro do quantitativo de vagas oferecidas no edital, estes terão preferência durante o prazo de validade do cer- tame, em relação à remoção de servidores.
+**§ 1º.** Se houver candidatos aprovados em concurso público dentro do quantitativo de vagas oferecidas no edital, estes terão preferência durante o prazo de validade do certame, em relação à remoção de servidores.
 
-**§ 2º.** As vagas que surgirem além das previstas no edital de concurso público obser- varão o disposto no caput.
+**§ 2º.** As vagas que surgirem além das previstas no edital de concurso público observarão o disposto no caput.
 
-**Art. 6°.** As disposições desta Lei não prejudicarão os candidatos aprovados em con- curso público aberto até a data de sua publicação no Diário Oficial do Estado de Rondô- nia.
+**Art. 6°.** As disposições desta Lei não prejudicarão os candidatos aprovados em concurso público aberto até a data de sua publicação no Diário Oficial do Estado de Rondônia.
 
 **Art. 7°.** Esta Lei entrará em vigor na data da sua publicação. ASSEMBLEIA LEGISLATIVA, 15 de setembro de 2015. Deputado MAURÃO DE CARVALHO ALE/RO Presidente -

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/50565"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/50565/50565_texto_integral.pdf"
 sha256_fonte: "7a5665c1a8e8736c6d29294754e8950520444cdc042979361c6f4e1493c9eca1"
-sha256_texto: "97962124c53b98f08125f3d1e0ae3f83898bf30279ced0ec56651046b9a03e65"
+sha256_texto: "761c7abdcb6b5a6ef7032be27130ae72f6a9a165c3ce60d17aa2f2a1de45ebd5"
 baixado_em: "2026-10-21"
 ---
 
@@ -401,7 +401,7 @@ IV - nos demais casos, por código do sujeito passivo.
 
 **Art. 26.** A remissão de que trata o art. 25 desta Lei não acarreta qualquer direito à restituição ou à compensação de importância já paga ou compensada.
 
-**Art. 27.** A critério da Administração municipal, o recebimento de pedidos específicos a serem protocolados de que tratam os arts. 8º e 16 desta Lei poderá ser realizado a distância, por meio de e- mail ou outra ferramenta disponibilizada pela internet, nos termos de normas regulamentadoras.
+**Art. 27.** A critério da Administração municipal, o recebimento de pedidos específicos a serem protocolados de que tratam os arts. 8º e 16 desta Lei poderá ser realizado a distância, por meio de email ou outra ferramenta disponibilizada pela internet, nos termos de normas regulamentadoras.
 
 **Art. 28.** Os casos omissos, quando se tratar de créditos em dívida ativa ou de ação judicial, serão decididos pelo Procurador-Geral do Município e, nos demais casos, pelo Secretário Municipal de Finanças.
 

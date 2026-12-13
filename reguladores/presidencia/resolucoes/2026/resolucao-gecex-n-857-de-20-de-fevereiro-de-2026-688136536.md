@@ -2163,7 +2163,7 @@ Elaboração: APERAM
 
 Tabela 32- Estimativa da representatividade do aço GNO no custo e no preço dos motores elétricos da WEG [CONFIDENCIAL]
 
-| Período | Quanti-dade de motores vendidos (t) [A] | Preço médio dos motores (USD/t) [B] | Receita de motores elétricos (USD Mil) [C = A x B] | Quanti-dade de Aço GNO comprada (t) [D] | Custo com Aço GNO líquido (USD x Mil) [E] |
+| Período | Quantidade de motores vendidos (t) [A] | Preço médio dos motores (USD/t) [B] | Receita de motores elétricos (USD Mil) [C = A x B] | Quantidade de Aço GNO comprada (t) [D] | Custo com Aço GNO líquido (USD x Mil) [E] |
 | --- | --- | --- | --- | --- | --- |
 | T6 | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |
 | T7 | [CONF.] | [CONF.] | [CONF.] | [CONF.] | [CONF.] |

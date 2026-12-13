@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4:687 , de 04 de de 19 85 março Dispõe sobre a estrutura da Se- cretaria da Cultura, Esportes e Turismo - SECETUR e dá outras providências.
+LEI N.° 4:687 , de 04 de de 19 85 março Dispõe sobre a estrutura da Secretaria da Cultura, Esportes e Turismo - SECETUR e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -39,11 +39,11 @@ DE TA bATął / \*85 0 3 JO "]
 
 VE TO PARCIAL No uso da prerrogativa que me confere o inciso IV, do
 
-art. 60, combinado com o art. 35, da Constituição do Estado, VETO PARCIALMENTE o Projeto de Lei n° 113/84 que "dispõe sobre a Estrutura da Secretaria da Cultura, Esportes e Turismo-SECETUR e dá outras providências". Assim é que fica vetado no inciso V, do art. 29. expressão "da educação física", e ainda a expressão "educação fisica", no inciso VI, do art. 39, onde se lê Coordenadoria Educação Física, Desportos e Recreação. Veto, ainda, pelas razões que passo a expor, no mes- mo Projeto de Lei, o art. 26, e a seguinte expressão do art.30: "... que integram o Grupo Magistério - MAG.401, com exercício, atualmente, na Coordenadoria de Educação Física, Desportos Recreação, e bem assim, dos de outros Grupos Ocupacionais...". Justifica essa providência o fato de a Educação Fí- sica, de que tratam os referidos dispositivos, ser uma atividade essencialmente ligada à função do ensino enquanto prática educa tiva, e que, por lei, integra obrigatoriamente o núcleo comum para os curriculos do ensino do 19 e 29 graus. Ainda mais a lei n° 5692, de 11 de agosto de 1971 (Di retrizes e bases da Educação) estabelece no seu art. 79: "será obrigatória a inclusão da Educação Moral e Cívica, Educação Fí- sica, Educação Artística e Programas de Saúdenos Currículos ple nos dos estabelecimentos do 19 e 29 graus..."(o grifo é nosso). A mesma Lei, no seu art. 40. § 10, inciso I, prescre ve: "O Conselho Federal de Educação fixará para cada grau as ma terias relativas ao núcleo comum, definindo-lhes os objetivos e amplitude". Esta é uma atribuição exclusiva, por Lei, do ci- tado colegiado e à qual todo o sistema, de ensino, no âmbito na cional e estadual, deve se submeter.
+art. 60, combinado com o art. 35, da Constituição do Estado, VETO PARCIALMENTE o Projeto de Lei n° 113/84 que "dispõe sobre a Estrutura da Secretaria da Cultura, Esportes e Turismo-SECETUR e dá outras providências". Assim é que fica vetado no inciso V, do art. 29. expressão "da educação física", e ainda a expressão "educação fisica", no inciso VI, do art. 39, onde se lê Coordenadoria Educação Física, Desportos e Recreação. Veto, ainda, pelas razões que passo a expor, no mesmo Projeto de Lei, o art. 26, e a seguinte expressão do art.30: "... que integram o Grupo Magistério - MAG.401, com exercício, atualmente, na Coordenadoria de Educação Física, Desportos Recreação, e bem assim, dos de outros Grupos Ocupacionais...". Justifica essa providência o fato de a Educação Física, de que tratam os referidos dispositivos, ser uma atividade essencialmente ligada à função do ensino enquanto prática educa tiva, e que, por lei, integra obrigatoriamente o núcleo comum para os curriculos do ensino do 19 e 29 graus. Ainda mais a lei n° 5692, de 11 de agosto de 1971 (Di retrizes e bases da Educação) estabelece no seu art. 79: "será obrigatória a inclusão da Educação Moral e Cívica, Educação Física, Educação Artística e Programas de Saúdenos Currículos ple nos dos estabelecimentos do 19 e 29 graus..."(o grifo é nosso). A mesma Lei, no seu art. 40. § 10, inciso I, prescre ve: "O Conselho Federal de Educação fixará para cada grau as ma terias relativas ao núcleo comum, definindo-lhes os objetivos e amplitude". Esta é uma atribuição exclusiva, por Lei, do citado colegiado e à qual todo o sistema, de ensino, no âmbito na cional e estadual, deve se submeter.
 
-2. A luz de tais prescrições legais, o Conselho Estadu al de Educação obrigou, nos curriculos do ensino de 19 e 28 grausde todas as escolas, quer oficiais, quer particulares e su jeitas à sua jurisdição, o ensino e a prática da Educação Físi- ca. Por se tratar, pois, de uma atividade eminentemente escolar a prática de Educação Física não poderá fugir ao contro le no Conselho Estadual de Educação no que se refere ao seu a- justamento às diretrizes legais, nem ser retirada da estrutura orgânica da Secretaria da Educação no que tange à sua Coordena- ção, planejamento e execução. Apesar de suas naturais ligações com os esportes e o lazer, a Educação Fisica é uma prática educativa e, por sua es- pecificidade, integra, não apenas por lei, o currículo nos vá- rios níveis de ensino, mas por ser também um dos instrumentos bá sicos da formação integral dos educandos. Sendo assim, os vetos apostos, além de respeitarem a
+2. A luz de tais prescrições legais, o Conselho Estadu al de Educação obrigou, nos curriculos do ensino de 19 e 28 grausde todas as escolas, quer oficiais, quer particulares e su jeitas à sua jurisdição, o ensino e a prática da Educação Física. Por se tratar, pois, de uma atividade eminentemente escolar a prática de Educação Física não poderá fugir ao contro le no Conselho Estadual de Educação no que se refere ao seu ajustamento às diretrizes legais, nem ser retirada da estrutura orgânica da Secretaria da Educação no que tange à sua Coordenação, planejamento e execução. Apesar de suas naturais ligações com os esportes e o lazer, a Educação Fisica é uma prática educativa e, por sua especificidade, integra, não apenas por lei, o currículo nos vários níveis de ensino, mas por ser também um dos instrumentos bá sicos da formação integral dos educandos. Sendo assim, os vetos apostos, além de respeitarem a
 
-lei máxima do ensino brasileiro, garantirão à Secretaria da Edu cação e ao Conselho Estadual de Educação os instrumentos indis- pensáveis à continuidade dos programas de ensino e prática de Educação Física afetos às escolas. Estou certo de que, respeitadas as diretrizes legais no que atinge à prática da Educação Física, o legislador, ao to mar conhecimento das razões do veto, saberá, de certo, garantir atribuições à nova Secretaria no campo do lazer, dos desportos e da recreação que não venham colidir com as que são privativas da Secretaria da Educação. Encaminhe-se à Assembléia Legislativa, para os fins previstos na Constituição do Estado. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em 04 de março de 1985. ленні JOSE CARLOS DA SILVA JUNIOR GOVERNADOR em exercício
+lei máxima do ensino brasileiro, garantirão à Secretaria da Edu cação e ao Conselho Estadual de Educação os instrumentos indispensáveis à continuidade dos programas de ensino e prática de Educação Física afetos às escolas. Estou certo de que, respeitadas as diretrizes legais no que atinge à prática da Educação Física, o legislador, ao to mar conhecimento das razões do veto, saberá, de certo, garantir atribuições à nova Secretaria no campo do lazer, dos desportos e da recreação que não venham colidir com as que são privativas da Secretaria da Educação. Encaminhe-se à Assembléia Legislativa, para os fins previstos na Constituição do Estado. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em 04 de março de 1985. ленні JOSE CARLOS DA SILVA JUNIOR GOVERNADOR em exercício
 
 trações federal, estadual e municipal programas especiais com ações voltadas às iniciativas de fomentar o desenvolvimento cultural, des portivo e turístico;
 
@@ -51,21 +51,21 @@ III - Executar, a nível estadual, planos, programas e projetos, visando aumenta
 
 IV - Formular, coordenar, difundir e executar OS programas de incentivo das manifesrações artísticas;
 
-V - Planejar, orientar e difundir a prática VETADO, dos desportos e da recreação, visando ao aprimoramento e aproveita- mento integrado de todas as potencialidades físicas, morais, intelectu ais e psíquicas da população;
+V - Planejar, orientar e difundir a prática VETADO, dos desportos e da recreação, visando ao aprimoramento e aproveitamento integrado de todas as potencialidades físicas, morais, intelectu ais e psíquicas da população;
 
 VI - Administrar as praças e instalações culturais e desportivas integrantes do patrimônio estadual;
 
-VII - Aeticular-se com organismos federais, estadu- ais e municipais, objetivando o desenvolvimento e a formulação de iniciativas incentivadoras da pratica da cultura, do desporto, da recreação e do turismo;
+VII - Aeticular-se com organismos federais, estaduais e municipais, objetivando o desenvolvimento e a formulação de iniciativas incentivadoras da pratica da cultura, do desporto, da recreação e do turismo;
 
-VIII - Criar e desenvolver mecanismos de apoio e es- tímulo à prática do esporte amador e comunitário;
+VIII - Criar e desenvolver mecanismos de apoio e estímulo à prática do esporte amador e comunitário;
 
-IX - Exercer, privativamente, a nível estadual, a função normativa, em consonância com o Conselho Nacional de Despor- tos - CND, nos assuntos relacionados com a prática dos desportos, em geral;
+IX - Exercer, privativamente, a nível estadual, a função normativa, em consonância com o Conselho Nacional de Desportos - CND, nos assuntos relacionados com a prática dos desportos, em geral;
 
 X - Promover medidas atinentes ao desenvolvimento turístico do Estado;
 
 XI - Formular a política de exploração econômica das potencialidades e recursos turísticos do Estado;
 
-XII - ‚Zelar pela preservação do ambiente natural e da fisionomia cultural e social dos locais turísticos e das popula- ções afetadas pelo seu desenvolvimento, em articulação com os órgãos federais, estaduais e municipais atuantes no setor;
+XII - ‚Zelar pela preservação do ambiente natural e da fisionomia cultural e social dos locais turísticos e das populações afetadas pelo seu desenvolvimento, em articulação com os órgãos federais, estaduais e municipais atuantes no setor;
 
 XIII - Manter cadastro atualizado das empresas que, no âmbito estadual, desenvolvam atividades pertinentes ao turismo, e promover, em conjunto, iniciativas que objetivam o seu desenvolvi mento;
 
@@ -109,7 +109,7 @@ II - Inexistência de suporte estrutural para o desem penho das atividades a que
 
 III - Existência de recursos financeiros para manuten ção das unidades.
 
-**Art. 7º** - O detalhamento da Estrutura Organizacio- nal Básica, a nível de Direção e Assistência Intermediária, compreen- dendo o nivel divisional, secional e setorial, bem como as atribui- ções orgânicas e funcionais, denominação de cargos e simbologia ade quadas, será feito por portaria conjunta dos Secretários da Cultura, Esportes e Turismo e da Administração.
+**Art. 7º** - O detalhamento da Estrutura Organizacional Básica, a nível de Direção e Assistência Intermediária, compreendendo o nivel divisional, secional e setorial, bem como as atribuições orgânicas e funcionais, denominação de cargos e simbologia ade quadas, será feito por portaria conjunta dos Secretários da Cultura, Esportes e Turismo e da Administração.
 
 ### TÍTULO III DO CAMPO FUNCIONAL DAS UNIDADES INTEGRANTES DA ESTRUTURA ORGANIZACIONAL BÁSICA
 
@@ -117,9 +117,9 @@ III - Existência de recursos financeiros para manuten ção das unidades.
 
 ##### SEÇÃO I DO CONSELHO ESTADUAL DE CULTURA - CEC
 
-**Art. 8º** - O Conselho Estadual de Cultura - CEC, ór gão normativo e consultivo, com vistas ao desenvolvimento das artes, ciências e letras e a defesa e conservação do patrimônio histórico, artístico e cultural do Estado, tem competência e atribuições defi- nidas em Regimento, baixado através de Decreto do Chefe do Poder Executivo.
+**Art. 8º** - O Conselho Estadual de Cultura - CEC, ór gão normativo e consultivo, com vistas ao desenvolvimento das artes, ciências e letras e a defesa e conservação do patrimônio histórico, artístico e cultural do Estado, tem competência e atribuições definidas em Regimento, baixado através de Decreto do Chefe do Poder Executivo.
 
-Parágrafo Único - O Conselho Estadual de Cultura compõe-se de doze (12) membros, representantes de instituições cul- turais do Estado, nomeados pelo Chefe do Poder Executivo, por indi- cação do Secretário da Cultura, Esportes e Turismo, dentre pessoas de notório saber e experiência, atendendo à constituição das câma- ras que o integram, no que concerne à representação das Letras, Ar- tes, Ciências Humanas e Patrimônio Histórico, Artístico e Cultural.
+Parágrafo Único - O Conselho Estadual de Cultura compõe-se de doze (12) membros, representantes de instituições culturais do Estado, nomeados pelo Chefe do Poder Executivo, por indicação do Secretário da Cultura, Esportes e Turismo, dentre pessoas de notório saber e experiência, atendendo à constituição das câmaras que o integram, no que concerne à representação das Letras, Artes, Ciências Humanas e Patrimônio Histórico, Artístico e Cultural.
 
 ##### SEÇÃO II DO CONSELHO REGIONAL DE DESPORTOS - CRD
 
@@ -131,7 +131,7 @@ Parágrafo Único - O Conselho Estadual de Cultura compõe-se de doze (12) membr
 
 ##### SEÇÃO III DO CONSELHO ESTADUAL DE TURISMO - CONTUR
 
-**Art. 10** - O Conselho Estadual de Turismo - CONTUR é o órgão colegiado, de natureza consultiva, que tem a seu cargo o estudo e a formulação de diretrizes para a política estadual de tu- rismo, compõe-se de cinco (05) membros, com mandato de dois (02) anos.
+**Art. 10** - O Conselho Estadual de Turismo - CONTUR é o órgão colegiado, de natureza consultiva, que tem a seu cargo o estudo e a formulação de diretrizes para a política estadual de turismo, compõe-se de cinco (05) membros, com mandato de dois (02) anos.
 
 Parágrafo Único - A organização, competência, atri buições e funcionamento do CONTUR, serão definidos em Regulamento pró prio, aprovado pelo Governador do Estado.
 
@@ -139,17 +139,17 @@ Parágrafo Único - A organização, competência, atri buições e funcionament
 
 SEÇÃO ÚNICA DA SUPERINTENDENCIA DOS ESTÁDIOS DA PARAÍBA - SUDEPAR
 
-**Art. 11** - A Superintendência dos Estádios da Paraí ba - SUDEPAR, criada pela Lei n° 3.726, de 22 de novembro de 1973, é órgão da Administração Direta Descentralizada do Estado da Paraiba, de regime autárquico, vinculada a SECETUR, que tem por objetivo a construção, a administração e a exploração dos estádios de propri- edade do Estado. CAPITULO III
+**Art. 11** - A Superintendência dos Estádios da Paraí ba - SUDEPAR, criada pela Lei n° 3.726, de 22 de novembro de 1973, é órgão da Administração Direta Descentralizada do Estado da Paraiba, de regime autárquico, vinculada a SECETUR, que tem por objetivo a construção, a administração e a exploração dos estádios de propriedade do Estado. CAPITULO III
 
 SEÇÃO ÚNICA DO NÍVEL DE ATUAÇÃO DESCONCENTRADA DO INSTITUTO DO PATRIMÔNIO HISTÓRICO E ARTÍSTICO DO ESTADO DA PARAÍBA - IPHAEP
 
-**Art. 12** - O Instituto do Patrimônio Histórico e Ar tístico do Estado da Paraíba - IPHAEP, criado pelo Decreto n° 5.255/71, transformado em Órgão de Regime Especial de acordo com o Decreto no 7.651, de 28 de julho de 1978, constitui-se nos termos do artigo 99, inciso IV, da Lei n° 3.936/77, órgão da Administração Direta Descon- centrada do Estado da Paraíba, subordinada a SECETUR, tem por finali dade a preservação dos bens culturais do Estado.
+**Art. 12** - O Instituto do Patrimônio Histórico e Ar tístico do Estado da Paraíba - IPHAEP, criado pelo Decreto n° 5.255/71, transformado em Órgão de Regime Especial de acordo com o Decreto no 7.651, de 28 de julho de 1978, constitui-se nos termos do artigo 99, inciso IV, da Lei n° 3.936/77, órgão da Administração Direta Desconcentrada do Estado da Paraíba, subordinada a SECETUR, tem por finali dade a preservação dos bens culturais do Estado.
 
 #### CAPÍTULO IV
 
 ##### SEÇÃO I DOS ÓRGÃOS SUPERVISIONADOS DA FUNDAÇÃO ESPAÇO CULTURAL DA PARAÍBA - FUNESC
 
-**Art. 13** - A Fundação Espaço Cultural da Paraíba- FUNESC, instituída pelo Governo Estadual, através da lei n° 4.315, de 04 de dezembro de 1981, órgão de cooperação paraestatal, vinculada e supervisionada pela SECETUR, tem por finalidade promover, preser- var e difundir a cultura, as letras e as artes, nas suas diferentes formas de manifestação e expressão, de modo a contribuir para o de- senvolvimento espiritual da população paraibana.
+**Art. 13** - A Fundação Espaço Cultural da Paraíba- FUNESC, instituída pelo Governo Estadual, através da lei n° 4.315, de 04 de dezembro de 1981, órgão de cooperação paraestatal, vinculada e supervisionada pela SECETUR, tem por finalidade promover, preservar e difundir a cultura, as letras e as artes, nas suas diferentes formas de manifestação e expressão, de modo a contribuir para o desenvolvimento espiritual da população paraibana.
 
 ##### SEÇÃO II DA FUNDAÇÃO CASA DE JOSÉ AMÉRICO - FUJA
 
@@ -161,29 +161,29 @@ supervisionada pela SECETUR, tem por finalidade o desenvolvimento e da cultura, 
 
 ##### SEÇÃO I DA PARAIBA TURISMO S/A - PB-TUR
 
-**Art. 15** - A Paraiba Turismo S/A - PB-TUR, socieda de de economia mista, sujeita à supervisão da Secretaria da Cultura, Esportes e Turismo, é a entidade que tem por objetivo o fomento de iniciativas, planos, programas e projetos destinados ao desenvolvi- mento do turismo no Estado da Paraíba, com atribuições e competên- cia definidas na Lei n° 3.779, de 31 de maio de 1975.
+**Art. 15** - A Paraiba Turismo S/A - PB-TUR, socieda de de economia mista, sujeita à supervisão da Secretaria da Cultura, Esportes e Turismo, é a entidade que tem por objetivo o fomento de iniciativas, planos, programas e projetos destinados ao desenvolvimento do turismo no Estado da Paraíba, com atribuições e competência definidas na Lei n° 3.779, de 31 de maio de 1975.
 
 ##### SEÇÃO II DA PB-TUR-HOTÉIS S/A
 
 **Art. 16** - A PB-TUR-HOTÉIS S/A, sociedade de eco -
 
-nomia mista, sujeita a supervisão da Secretaria da Cultura, Esportes e Turismo, é a entidade que tem objetivo de reunir capital para es- tudos, elaboração de projetos, implantação e exploração de ativida- des de hotelaria e afins, no âmbito do turismo, com atribuições, com petência e funcionamento definidos na Ata da Assembléia Geral da Constituição e Estatutos de 27 de março de 1979, registrados no ór- gão competente.
+nomia mista, sujeita a supervisão da Secretaria da Cultura, Esportes e Turismo, é a entidade que tem objetivo de reunir capital para estudos, elaboração de projetos, implantação e exploração de atividades de hotelaria e afins, no âmbito do turismo, com atribuições, com petência e funcionamento definidos na Ata da Assembléia Geral da Constituição e Estatutos de 27 de março de 1979, registrados no órgão competente.
 
 #### CAPÍTULO VI DO NIVEL DE ASSESSORAMENTO
 
 ##### SEÇÃO I DA ASSESSORIA ESPECIAL - AESP
 
-**Art. 17** - A Assessoria Especial - AESP, órgão de as- sistência direta e imediata ao titular da Pasta, tem por finalidade ocupar-se do expediente e da administração do Gabinete do Secretá - rio da Cultura, Esportes e Turismo, do assessoramento nas audiên- cias e de outras missões confiadas pelo Secretário.
+**Art. 17** - A Assessoria Especial - AESP, órgão de assistência direta e imediata ao titular da Pasta, tem por finalidade ocupar-se do expediente e da administração do Gabinete do Secretá - rio da Cultura, Esportes e Turismo, do assessoramento nas audiências e de outras missões confiadas pelo Secretário.
 
 ##### SEÇÃO II DA PROCURADORIA JURÍDICA - PROJUR
 
-**Art. 18** - A Procuradoria Jurídica - PROJUR, é o ór- gão encarregado de prestar assessoramento direto ao Secretário da Cultura, Esportes e Turismo, em assuntos de natureza jurídica, quan- do submetidos a sua decisão.
+**Art. 18** - A Procuradoria Jurídica - PROJUR, é o órgão encarregado de prestar assessoramento direto ao Secretário da Cultura, Esportes e Turismo, em assuntos de natureza jurídica, quando submetidos a sua decisão.
 
 #### CAPÍTULO VII DO NÍVEL DE GERÊNCIA
 
 SEÇÃO ÚNICA DA DIRETORIA GERAL - DIGER
 
-**Art. 19** - A Diretoria Geral - DIGER, constitui a ba- se estrutural para a execução das atividades previstas nos planos e programas da Secretaria, direcionados para o campo da cultura, es portes, turismo VETADO, bem como o comando, a orientação e a super visão dos órgãos que lhe são subordinados.
+**Art. 19** - A Diretoria Geral - DIGER, constitui a base estrutural para a execução das atividades previstas nos planos e programas da Secretaria, direcionados para o campo da cultura, es portes, turismo VETADO, bem como o comando, a orientação e a super visão dos órgãos que lhe são subordinados.
 
 **Art. 20** - Subordinam-se à Diretoria Geral, a Nivel de Atuação Instrumental:
 
@@ -195,43 +195,43 @@ III - Unidade Setorial de Administração - USA
 
 ### TÍTULO IV DISPOSIÇÕES FINAIS E AS TRANSITÓRIAS
 
-**Art. 21** - O pessoal necessário ao exercício das atividades da Secretaria da Cultura, Esportes e Turismo, sera re - quisitado pelo titular da Pasta, aos órgãos da Adminsitração Dire- ta, Direta Descentralizada e da Indireta do Poder Executivo Esta- dual, através da Secretaria da Adminsitração.
+**Art. 21** - O pessoal necessário ao exercício das atividades da Secretaria da Cultura, Esportes e Turismo, sera re - quisitado pelo titular da Pasta, aos órgãos da Adminsitração Direta, Direta Descentralizada e da Indireta do Poder Executivo Estadual, através da Secretaria da Adminsitração.
 
-**Art. 22** - O acervo patrimonial do Governo do Es tado ora sob a guarda ou responsabilidade da Fundação Espaço Cultu ral da Paraiba - FUNESC, fica transferido e de logo afetado à Se- cretaria da Cultura, Esportes e Turismo, incorporando-se ao seu patrimônio, cabendo a Secretaria da Administração, tomar as provi- dências atinentes a efetivação da medida.
+**Art. 22** - O acervo patrimonial do Governo do Es tado ora sob a guarda ou responsabilidade da Fundação Espaço Cultu ral da Paraiba - FUNESC, fica transferido e de logo afetado à Secretaria da Cultura, Esportes e Turismo, incorporando-se ao seu patrimônio, cabendo a Secretaria da Administração, tomar as providências atinentes a efetivação da medida.
 
-**Art. 23** - Os servidores estaduais postos à dis- posição da Fundação Espaço Cultural da Paraíba - FUNESC, ficam re- lotados na Secretaria da Cultura, Esportes e Turismo, devendo den- tro do prazo de trinta (30) dias, apostilarem os respectivos títu los, junto a Secretaria da Administração.
+**Art. 23** - Os servidores estaduais postos à disposição da Fundação Espaço Cultural da Paraíba - FUNESC, ficam relotados na Secretaria da Cultura, Esportes e Turismo, devendo dentro do prazo de trinta (30) dias, apostilarem os respectivos títu los, junto a Secretaria da Administração.
 
-**Art. 24** - O Conselho Estadual de Cultura - CEC e o Conselho Regional de Desportos - CRD, órgão que integram, atual- mente, a Secretaria da Educação e Cultura, passam a compor a Estru tura Organizacional Básica da Secretaria da Cultura, Esportes e Tu rismo.
+**Art. 24** - O Conselho Estadual de Cultura - CEC e o Conselho Regional de Desportos - CRD, órgão que integram, atualmente, a Secretaria da Educação e Cultura, passam a compor a Estru tura Organizacional Básica da Secretaria da Cultura, Esportes e Tu rismo.
 
-Parágrafo Único - Ficam transferidos para a Se- cretaria da Cultura, Esportes e Turismo, o acervo patrimonial e os recursos orçamentarios consignados no orçamento de 1985, às Ativi- dades.
+Parágrafo Único - Ficam transferidos para a Secretaria da Cultura, Esportes e Turismo, o acervo patrimonial e os recursos orçamentarios consignados no orçamento de 1985, às Atividades.
 
 **Art. 25** - A Diretoria Geral de Cultura, órgão que integra, atualmente, a estrutura básica da Secretaria da Educação e Cultura, fica transferida para a Secretaria da Cultura, Esportes e Turismo, passando a integrar a ma Estrutura Organizacional Básica, juntamente com os seus respectivos órgãos subordinados, a saber: /Coordenadoria de Bibliotecas, Coordenadoria de Museus, Coordenado
 
-ria de Artes, Coordenadoria da Preservação da Memória Cultural da Paraíba, Teatro Santa Rosa, Teatro fracles Pires, Museu do Estado, Biblioteca Central, Instituto de Educação Musical e Orquestra Sin- fônica da Paraiba. Parágrafo Unico - Ficam igualmente transferidos para a Secretaria da Cultura, Esportes e Turismo, os cargos de pro vimento em comissão, de Diretor Geral de Cultura, símbolo DAS 101.1, quatro (04) cargos de Coordenador símbolo DAS 101.5 e cinco (05) caegos de Diretor símbolo DAI 201.1, bem como o pessoal, o acervo patrimonial e os recursos consignados no orçamento de 1985, as suas respectivas atividades.
+ria de Artes, Coordenadoria da Preservação da Memória Cultural da Paraíba, Teatro Santa Rosa, Teatro fracles Pires, Museu do Estado, Biblioteca Central, Instituto de Educação Musical e Orquestra Sinfônica da Paraiba. Parágrafo Unico - Ficam igualmente transferidos para a Secretaria da Cultura, Esportes e Turismo, os cargos de pro vimento em comissão, de Diretor Geral de Cultura, símbolo DAS 101.1, quatro (04) cargos de Coordenador símbolo DAS 101.5 e cinco (05) caegos de Diretor símbolo DAI 201.1, bem como o pessoal, o acervo patrimonial e os recursos consignados no orçamento de 1985, as suas respectivas atividades.
 
 **Art. 26** - VETADO
 
 **Art. 27** - A Paraíba Turismo S/A - PB-TUR, entida de da Administração Indireta, ora supervisionada pela Secretaria Extraordinária para Assuntos de Comunicação, passa a integrar a Es trutura Organizacional Básica da Secretaria da Cultura, Esportes e Turismo, na qualidade de órgão supervisionado.
 
-Parágrafo Único - Os recursos orçamentários con- signados no vigente orçamento no Projeto "1501.05653631.045 - PRO GRAMAÇÃO A CARGO DA PARAÍBA TURISMO S/A - PB-TUR", ficam transferi dos para a Secretaria da Cultura, Esportes e Turismo.
+Parágrafo Único - Os recursos orçamentários consignados no vigente orçamento no Projeto "1501.05653631.045 - PRO GRAMAÇÃO A CARGO DA PARAÍBA TURISMO S/A - PB-TUR", ficam transferi dos para a Secretaria da Cultura, Esportes e Turismo.
 
 **Art.28** - Passa a integrar a Estrutura Organiza - cional Básica da Secretaria da Cultura, Esportes e Turismo, como ór gão vinculado, a Superintendência dos Estádios da Paraíba -SUDEPAR, entidade da Administração Direta Descentralizada, ora supervisiona da pela Secretaria Extraordinária para Assuntos de Comunicação.
 
-Parágrafo Único - Os recursos orçamentários con- signados às suas Atividades e Projetos ficam transferidos para a Secretaria da Cultura, Esportes e Turismo.
+Parágrafo Único - Os recursos orçamentários consignados às suas Atividades e Projetos ficam transferidos para a Secretaria da Cultura, Esportes e Turismo.
 
 **Art. 29** - Fica transferida para a Secretaria da Cultura, Esportes e Turismo, a PB-TUR-HÓTEIS S/A, entidade da Admi
 
-nistração Indireta, ora supervisionada pela Secretaria Extraordiná- ria para Assuntos de Comunicação.
+nistração Indireta, ora supervisionada pela Secretaria Extraordinária para Assuntos de Comunicação.
 
-**Art. 30** - A Secretaria da Administração submeterá ao Chefe do Poder Executivo, os atos normativos necessários a relo- tação dos servidores VETADO que forem remanejados para a Secretaria da Cultura, Esportes e Turismo.
+**Art. 30** - A Secretaria da Administração submeterá ao Chefe do Poder Executivo, os atos normativos necessários a relotação dos servidores VETADO que forem remanejados para a Secretaria da Cultura, Esportes e Turismo.
 
 **Art. 31** - A Secretaria da Cultura, Esportes e Turis mo, criada por esta Lei, sera sediada nas instalações fisicas do Es paço Cultural José Lins do Rego.
 
-**Art. 32** - Os Núcleos Regionais terão implantação fu tura e gradativa, a medida que forem se expandindo as ações da Se- cretaria da Cultura, Esportes e Turismo pelo interior do Estado, na forma do que dispõe o TÍTULO IX, da Lei n° 3.936/77.
+**Art. 32** - Os Núcleos Regionais terão implantação fu tura e gradativa, a medida que forem se expandindo as ações da Secretaria da Cultura, Esportes e Turismo pelo interior do Estado, na forma do que dispõe o TÍTULO IX, da Lei n° 3.936/77.
 
-Parágrafo Único - Enquanto não forem implantados os Núcleos Regionais, de que trata este artigo, os serviços e encargos típicos da Secretaria da Cultura, Esportes e Turismo, poderão ser objeto de descentralização, na conformidade dos convênios e acordos que forem celebrados com essa finalidade, com os órgãos da adminis- tração estadual, da federal e da municipal.
+Parágrafo Único - Enquanto não forem implantados os Núcleos Regionais, de que trata este artigo, os serviços e encargos típicos da Secretaria da Cultura, Esportes e Turismo, poderão ser objeto de descentralização, na conformidade dos convênios e acordos que forem celebrados com essa finalidade, com os órgãos da administração estadual, da federal e da municipal.
 
-**Art. 33** - A denominação, quantitativo e níveis dos cargos em comissão destinados à Secretaria ora criada são os cons- tantes da Tabela Única do Anexo a esta Lei.
+**Art. 33** - A denominação, quantitativo e níveis dos cargos em comissão destinados à Secretaria ora criada são os constantes da Tabela Única do Anexo a esta Lei.
 
 **Art. 34** - Fica o Governador do Estado autorizado a abrir no exercício financeiro de 1985 crédito especial no valor de CR$ 90.000.000 (noventa milhões de cruzeiros) para fazer face as despesas decorrentes da implantação desta Lei.
 

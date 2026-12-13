@@ -37,7 +37,7 @@ Palácio Senador Hélio Campos/]ZR, 14 de janeiro de 2026
 
 (assinatura eletrõnica) EDILSON DAMIAO Governador do Estado de Roraima - em exercício
 
-Documento assinado eletronicamente por Edilson Damião Lama, Governa-dor do Estado de Roraima em Exercício, em 14/01/2026, às 20:46, confomaeArt. 5', Xlll, "b", do Decreto N' 27.971-E/2019
+Documento assinado eletronicamente por Edilson Damião Lama, Governador do Estado de Roraima em Exercício, em 14/01/2026, às 20:46, confomaeArt. 5', Xlll, "b", do Decreto N' 27.971-E/2019
 
 A autenticidade do documento pode ser conferida no endereço!!Bits;Üsj:n:ga)(:lzr1lali!!s11Jiicar informando o código verifícador 20653134 e o código CRC59840DCA.
 

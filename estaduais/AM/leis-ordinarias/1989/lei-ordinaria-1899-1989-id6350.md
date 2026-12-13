@@ -129,7 +129,7 @@ Conselheiro Procurador Procurador Adjunto Auditor Auditor Adjunto Auditor Assist
 
 TABELA II
 
-CARGOS VENC. (NCz$ 1,00) REPR. (NCz$ 1,00) TOTAL (NCz$ 1,00) - Secretário de Estado, Procurador Geral do Estado, Procurador Geral de Justiça, Comandante da Polícia Militar e Secretário do Gabinete do Vice-Governador - Subsecretário de Estado, Secretá-rio Particular do Vice-Governador, Subsecretário Executivo de Governo para Assuntos Técnicos, Subprocura-dor Geral do Estado e de Justiça e Subchefe da Casa Civil. 589 471 1.221 977 1.810 1.448
+CARGOS VENC. (NCz$ 1,00) REPR. (NCz$ 1,00) TOTAL (NCz$ 1,00) - Secretário de Estado, Procurador Geral do Estado, Procurador Geral de Justiça, Comandante da Polícia Militar e Secretário do Gabinete do Vice-Governador - Subsecretário de Estado, Secretário Particular do Vice-Governador, Subsecretário Executivo de Governo para Assuntos Técnicos, Subprocura-dor Geral do Estado e de Justiça e Subchefe da Casa Civil. 589 471 1.221 977 1.810 1.448
 
 TABELA III
 
@@ -183,7 +183,7 @@ TABELA XII
 
 SERVENTUÁRIO DE JUSTIÇA
 
-CARGOS VALOR (NCz$ 1,00) – Escrivão das Varas Criminais, das Varas de Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratuita. – Escrivão do Judicial e Anexos do Interior – Escreventes das Varas Criminais, das Varas do Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratuita. – Oficial de Justiça das Varas Criminais, das Varas do Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratui-ta. – Oficial de Justiça de 1ª Entrância – Oficial de Justiça das Varas Cíveis da Capital 176 176 150 128 107 103
+CARGOS VALOR (NCz$ 1,00) – Escrivão das Varas Criminais, das Varas de Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratuita. – Escrivão do Judicial e Anexos do Interior – Escreventes das Varas Criminais, das Varas do Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratuita. – Oficial de Justiça das Varas Criminais, das Varas do Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratuita. – Oficial de Justiça de 1ª Entrância – Oficial de Justiça das Varas Cíveis da Capital 176 176 150 128 107 103
 
 TABELA XIII
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/54248"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54248/lei_complementar_no_446-_28_-12-2023.pdf"
 sha256_fonte: "e58589cda9b3bfe8bcb0f346858a8029ebddf6f3e6af634e2e653537e55ed0c9"
-sha256_texto: "7728e086d973fd376ec14b59c7f158d87ea44e591b2c0204cb0885f9af7fed35"
+sha256_texto: "957b6e3a70f8237675ec65e439f9819246705f37a75bea5e27d652426c9f9e3b"
 baixado_em: "2026-10-21"
 ---
 
@@ -119,7 +119,7 @@ VII - Condutor de Veículo do Gabinete.
 
 **§ 4º** Fica autorizada a indicação de 3 (três) ou mais servidores para a composição do Comitê de Investimentos, observando-se a legislação que rege a matéria.
 
-**Art. 9º** A remuneração pelo exercício das funções gratificadas será correspondente ao valor fixado no Anexo II - Tabela de Remuneração de Funções Gratificadas desta Lei Complementar, a qual poderá ser substituída pelo valor correspondente ao percentual nela especificado sempre que esse adicional for superior à diferença entre a remuneração pelo exercício da função e o vencimento- base do servidor.
+**Art. 9º** A remuneração pelo exercício das funções gratificadas será correspondente ao valor fixado no Anexo II - Tabela de Remuneração de Funções Gratificadas desta Lei Complementar, a qual poderá ser substituída pelo valor correspondente ao percentual nela especificado sempre que esse adicional for superior à diferença entre a remuneração pelo exercício da função e o vencimento-base do servidor.
 
 **Art. 10.** Os requisitos para o provimento dos cargos e funções, bem como suas atribuições, são aqueles constantes dos anexos desta Lei Complementar.
 
@@ -135,7 +135,7 @@ VII - Condutor de Veículo do Gabinete.
 
 **§ 2º** Sobre os honorários advocatícios incidirá o imposto previsto no inciso III do art. 153 da Constituição Federal, conforme a legislação federal vigente.
 
-**§ 3º** A remuneração dos procuradores do Camprev, incluindo os honorários advocatícios, sujeita- se ao teto remuneratório dos desembargadores do Tribunal de Justiça do Estado de São Paulo, nos termos do inciso XI do art. 37 da Constituição Federal.
+**§ 3º** A remuneração dos procuradores do Camprev, incluindo os honorários advocatícios, sujeita-se ao teto remuneratório dos desembargadores do Tribunal de Justiça do Estado de São Paulo, nos termos do inciso XI do art. 37 da Constituição Federal.
 
 **§ 4º** Havendo valores cuja distribuição faria ultrapassar o limite imposto no § 3º deste artigo, serão eles mantidos em conta-corrente para rateio no mês subsequente, repetindo-se o procedimento até sua total distribuição.
 
@@ -397,7 +397,7 @@ competência; II - participar de reuniões de organismos interinstitucionais de 
 
 7. Assessor Superior II
 
-7.1. Descrição do cargo: Cargo de livre nomeação e exoneração, de provimento em comissão, que realiza atividades de assessoria ao gabinete do diretor-presidente e diretores do Instituto que exijam o desenvolvimento ou aplicação de conhecimentos teóricos, tecnológicos e/ou metodológicos em áreas de natureza administrativa e/ou técnica especializadas, bem como: I - assessorar diretamente o diretor-presidente ou diretores do Instituto na elaboração de políticas públicas de sua área de competência; II - participar de reuniões de organismos interinstitucionais de sua área de competência quando solicitadas pelo diretor; III - monitorar e auxiliar no andamento dos programas e projetos das políticas públicas estratégicas do governo em sua área de competência; IV - despachar expedientes administrativos de alta prioridade vinculados aos planos, progra- mas e projetos relacionados às ações estratégicas de governo; V - auxiliar o diretor no gerenciamento dos trabalhos do Instituto; VI - auxiliar, preparar, sistematizar dados e instruir projetos na elaboração das políticas públicas de sua área de competência; VII - fazer a triagem das matérias e documentos de cunho estritamente político-administra- tivo recepcionados pelo diretor; VIII - auxiliar seus superiores hierárquicos no alcance das metas previstas no Plano de Governo; IX - auxiliar as comissões de trabalho eventuais e permanentes, visando atender às metas do Plano de Governo; X - prestar suporte na relação do Poder Público com a sociedade civil e órgãos governamentais; XI - auxiliar nas representações e outras tarefas correlatas atribuídas pelos seus superiores hierárquicos.
+7.1. Descrição do cargo: Cargo de livre nomeação e exoneração, de provimento em comissão, que realiza atividades de assessoria ao gabinete do diretor-presidente e diretores do Instituto que exijam o desenvolvimento ou aplicação de conhecimentos teóricos, tecnológicos e/ou metodológicos em áreas de natureza administrativa e/ou técnica especializadas, bem como: I - assessorar diretamente o diretor-presidente ou diretores do Instituto na elaboração de políticas públicas de sua área de competência; II - participar de reuniões de organismos interinstitucionais de sua área de competência quando solicitadas pelo diretor; III - monitorar e auxiliar no andamento dos programas e projetos das políticas públicas estratégicas do governo em sua área de competência; IV - despachar expedientes administrativos de alta prioridade vinculados aos planos, programas e projetos relacionados às ações estratégicas de governo; V - auxiliar o diretor no gerenciamento dos trabalhos do Instituto; VI - auxiliar, preparar, sistematizar dados e instruir projetos na elaboração das políticas públicas de sua área de competência; VII - fazer a triagem das matérias e documentos de cunho estritamente político-administra- tivo recepcionados pelo diretor; VIII - auxiliar seus superiores hierárquicos no alcance das metas previstas no Plano de Governo; IX - auxiliar as comissões de trabalho eventuais e permanentes, visando atender às metas do Plano de Governo; X - prestar suporte na relação do Poder Público com a sociedade civil e órgãos governamentais; XI - auxiliar nas representações e outras tarefas correlatas atribuídas pelos seus superiores hierárquicos.
 
 7.2. Requisitos adicionais à legislação: Escolaridade mínima: curso superior completo. Idade mínima: 21 (vinte e um) anos.
 

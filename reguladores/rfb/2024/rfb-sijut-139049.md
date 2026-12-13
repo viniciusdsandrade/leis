@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139049
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139049/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139049"
-sha256_texto: "9b850ee86817fb915b6ca7aa2431d30a25560f87c27effa619f7ef85b3e24b32"
+sha256_texto: "209dad19d7db6e4cf5d18f043d39fa674cc8f3e522f067dff2b4c47434cbdf97"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 190, de 27 de junho de 2024
@@ -68,7 +68,7 @@ Lei nº 4.320, de 1964
 
 **Art. 71.** Constitui fundo especial o produto de receitas especificadas que por lei se vinculam à realização de determinados objetivos ou serviços, facultada a adoção de normas peculiares de aplicação.
 
-**Art. 72.** A aplicação das receitas orçamentárias vinculadas a fundos especiais far- se-á através de dotação consignada na Lei de Orçamento ou em créditos adicionais. [...] 18. Os documentos anexados à petição de consulta pela interessada corroboram o seu enquadramento como fundo especial de natureza contábil ou financeira, não dotado de personalidade jurídica. 19. Deste modo, adotar-se-á como segunda premissa que a consulente tem natureza jurídica de fundo especial conforme acima descrito.
+**Art. 72.** A aplicação das receitas orçamentárias vinculadas a fundos especiais far-se-á através de dotação consignada na Lei de Orçamento ou em créditos adicionais. [...] 18. Os documentos anexados à petição de consulta pela interessada corroboram o seu enquadramento como fundo especial de natureza contábil ou financeira, não dotado de personalidade jurídica. 19. Deste modo, adotar-se-á como segunda premissa que a consulente tem natureza jurídica de fundo especial conforme acima descrito.
 
 Disponível em https://concla.ibge.gov.br/estrutura/natjur-estrutura/natureza-juridica-2021/33830-2021-132-5- fundo-publico-da-administracao-direta-estadual-ou-do-distrito-federal (acesso em 12 mar. 2024)
 

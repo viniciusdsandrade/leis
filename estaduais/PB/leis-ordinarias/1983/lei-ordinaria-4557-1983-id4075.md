@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Art. 1Q - Fica denominada de Dr. ASCENDINO MOURA uma das Escolas Estaduais de l0 Grau construida no Conjunto Habitacional Deputado Alvaro Gaudêncio de Queiroz, na cidade de Campina Grande.
 
-**Art. 20** - Revogadas as disposições em contrário, es- ta Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Péssoa, 05 de dezembro de 1983; 950 da Proclamação da Republica. WILSON LENTE BRAGA GOVERNADOR\ José Jackson Carneiro de Carvalho Secretário da Educação e Cultura
+**Art. 20** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Péssoa, 05 de dezembro de 1983; 950 da Proclamação da Republica. WILSON LENTE BRAGA GOVERNADOR\ José Jackson Carneiro de Carvalho Secretário da Educação e Cultura
 
 PUBLICADO NO D. OFICIAL DESTA DATA Era 07/ 12 / 1983 Amaliz

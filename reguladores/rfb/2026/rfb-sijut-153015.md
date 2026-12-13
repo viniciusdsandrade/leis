@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153015
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153015/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153015"
-sha256_texto: "ff3ca1ef13db18097b3cb1e6a592e7b2accb4b689f7f8e9689acc16b64c9d943"
+sha256_texto: "921b44d4921867b1df6167ab4ab04d3fc73133e7212d71f452ca554a79d9480c"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -76,7 +76,7 @@ REGRA 3
 
 Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por
 
-aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar- se da forma seguinte:
+aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar-se da forma seguinte:
 
 a) A posição mais específica prevalece sobre as mais genéricas. Todavia, quando duas ou mais posições se refiram, cada uma delas, a apenas uma parte das matérias constitutivas de um produto misturado ou de um artigo composto, ou a apenas um dos componentes de sortidos acondicionados para venda a retalho, tais posições devem considerar-se, em relação a esses produtos ou artigos, como igualmente específicas, ainda que uma delas apresente uma descrição mais precisa ou completa da mercadoria.
 
@@ -138,7 +138,7 @@ seja, mesmo depois de os mini sabonetes serem consumidos, a esponja ainda pode s
 
 CONCLUSÃO
 
-15. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1, RGI 3b) (texto da posição 39.24) e RGI 6 (texto da subposição de 1º nível 3924.90.00) da NCM constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 2022; e em subsídios extraídos das Notas Explicativas do Sistema Harmonizado (Nesh), aprovadas pelo Decreto nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, a mercadoria CLASSIFICA- SE no código NCM 3924.90.00.
+15. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1, RGI 3b) (texto da posição 39.24) e RGI 6 (texto da subposição de 1º nível 3924.90.00) da NCM constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 2022; e em subsídios extraídos das Notas Explicativas do Sistema Harmonizado (Nesh), aprovadas pelo Decreto nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, a mercadoria CLASSIFICA-SE no código NCM 3924.90.00.
 
 ORDEM DE INTIMAÇÃO
 

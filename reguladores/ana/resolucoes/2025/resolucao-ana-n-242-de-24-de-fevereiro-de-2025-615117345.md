@@ -1256,7 +1256,7 @@ III - apoiar a implantação e a operacionalização da gestão integrada de rec
 
 IV - promover e coordenar a articulação das UORGs com os entes do SINGREH, em especial com os OGERHs e os CBHs, visando à implementação da Política Nacional de Recursos Hídricos;
 
-V - propor e coordenar, em articulação com as UORGs, ações que promovam a gestão integrada de recursos hídricos com órgãos e instituições governamentais e não- governamentais;
+V - propor e coordenar, em articulação com as UORGs, ações que promovam a gestão integrada de recursos hídricos com órgãos e instituições governamentais e não-governamentais;
 
 VI - elaborar e implementar ações, projetos, programas e atividades voltados para a capacitação de recursos humanos, visando à gestão de recursos hídricos, no âmbito do SINGREH, à segurança de barragens e ao saneamento básico;
 
@@ -1352,7 +1352,7 @@ VII - apoiar, em articulação com as UORGs, a integração de políticas, progr
 
 I - apoiar a criação e acompanhar a atuação das Agências de Água e/ou de qualquer entidade que execute essas funções;
 
-II - acompanhar a atuação das entidades que exerçam funções de secretaria- executiva para CIBHs sem cobrança implementada;
+II - acompanhar a atuação das entidades que exerçam funções de secretaria-executiva para CIBHs sem cobrança implementada;
 
 III - apoiar, administrativamente, a Comissão de Acompanhamento de Contratos de Gestão - CACG e a Comissão de Avaliação de Contratos de Gestão - CAv;
 
@@ -1888,7 +1888,7 @@ IX - apoiar as cooperações e parcerias com outras entidades relacionadas aos s
 
 I - coordenar o estabelecimento de marcos regulatórios, articulando-se com as UORGs, conforme necessário;
 
-II - coordenar os processos de alocação de água em sistemas hídricos, articulando- se com as UORGs, conforme necessário;
+II - coordenar os processos de alocação de água em sistemas hídricos, articulando-se com as UORGs, conforme necessário;
 
 III - elaborar estudos para o gerenciamento de reservatórios e sistemas hídricos, no que se refere à alocação de água;
 
@@ -2038,7 +2038,7 @@ X - apoiar a elaboração de planos operativos;
 
 XI - examinar a proposta de PGA do PISF encaminhada pela operadora federal, e propor o ato para a sua aprovação;
 
-XII - promover, em articulação com a COSER e a SHE, estudos de reajuste e revisão tarifária no âmbito do PISF e, quando cabível, acerca de pedidos de reequilíbrio econômico- financeiro; e
+XII - promover, em articulação com a COSER e a SHE, estudos de reajuste e revisão tarifária no âmbito do PISF e, quando cabível, acerca de pedidos de reequilíbrio econômico-financeiro; e
 
 XIII - propor anualmente as tarifas a serem praticadas na prestação de serviço de adução de água bruta do PISF, em conformidade com as diretrizes estabelecidas pela ANA.
 
@@ -2620,7 +2620,7 @@ II - implementar e acompanhar as ações relacionadas à gestão por competênci
 
 III - implementar e acompanhar a execução do plano anual de capacitação dos servidores da ANA;
 
-IV - acompanhar as atividades desenvolvidas na formação avançada - pós- graduação;
+IV - acompanhar as atividades desenvolvidas na formação avançada - pós-graduação;
 
 V - planejar, supervisionar e acompanhar a execução das atividades relativas ao processo de avaliação de desempenho individual, para fins de estágio probatório, de progressão e promoção e de pagamento das gratificações de desempenho devidas aos servidores efetivos do quadro de pessoal da ANA;
 
@@ -2812,7 +2812,7 @@ II - auxiliar os gestores dos contratos no que for necessário à fiscalização
 
 III - fiscalizar e acompanhar o recebimento e a conferência dos documentos comprobatórios da prestação de serviços e obrigações previdenciárias, fiscais e trabalhistas, para fins de pagamento e retenção dos valores para a conta-depósito vinculada, bloqueada para movimentação;
 
-IV - analisar processos de repactuação, reajuste e de reequilíbrio econômico- financeiro de valores contratuais, de acordo com a solicitação do gestor do respectivo contrato, nos termos da legislação vigente;
+IV - analisar processos de repactuação, reajuste e de reequilíbrio econômico-financeiro de valores contratuais, de acordo com a solicitação do gestor do respectivo contrato, nos termos da legislação vigente;
 
 V - analisar e fiscalizar as garantias contratuais conforme legislação vigente;
 

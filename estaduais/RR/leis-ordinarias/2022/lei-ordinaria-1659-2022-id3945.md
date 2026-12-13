@@ -17,7 +17,7 @@ Roraima Assembleia Legislativa Or)odcído Pa/o
 
 LEIN'1.659,DEI'DE ABRIL DE2022
 
-Proíbe, no âmbito do estadode Roraima, a troca de medidores e padrões de energia, como de similares instalados pelas concessi- onárias prestadoras de serviços essenciais ao fornecimento de energia elétrica, sem a devida comunicação prévia ao consumidor.
+Proíbe, no âmbito do estadode Roraima, a troca de medidores e padrões de energia, como de similares instalados pelas concessionárias prestadoras de serviços essenciais ao fornecimento de energia elétrica, sem a devida comunicação prévia ao consumidor.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMA promulga
 

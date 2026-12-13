@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.264 , de 20 de de 19 65 fevereiro Autoriza o Poder Exe- cutivo a elevar pensão.
+LEI N.° 3.264 , de 20 de de 19 65 fevereiro Autoriza o Poder Executivo a elevar pensão.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -37,4 +37,4 @@ TIBLICADO NO D. OFICIAL DESTA DATA J 19.6.5- Em 23, 2
 
 - 2 - da dotação global própria da Secretaria das Finanças.
 
-Art. 3? - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de fevereiro de 1965; ano 77º da Proclamação da República. aqua MHO
+Art. 3? - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de fevereiro de 1965; ano 77º da Proclamação da República. aqua MHO

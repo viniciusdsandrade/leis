@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 18** - Fica o Govêrno do Estado autorizado a con ceder uma pensão mensal de €$ 5.000,00 (cinco mil cruzeiros) a dona Theodomira Barbosa Delgado, viúva do ex-funcionário públi co José Bezerra Cavalcanti.
 
-**Art. 28** - Para cumprimento da presente Lei, no cor- rente exercício, fica ainda, o Govêrno do Estado autorizado a abrir o crédito especial de 0$ 50.000,00 (cinquenta mil cruzei ros).
+**Art. 28** - Para cumprimento da presente Lei, no corrente exercício, fica ainda, o Govêrno do Estado autorizado a abrir o crédito especial de 0$ 50.000,00 (cinquenta mil cruzei ros).
 
 **Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João 742 da Proclamação de Repúbli- Pessoa, 2 de agosto de 1962; ca.
 

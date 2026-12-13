@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santanadoitarare.pr.leg.br/norma/17"
 fonte_texto: "https://sapl.santanadoitarare.pr.leg.br/media/sapl/public/normajuridica/2021/17/lei_organica_do_municipio_atualizada_-_2018.pdf"
 sha256_fonte: "f2e2ba7b7b10c7c6a346d4214637c94291221736aaa5b0e417ffb55b3129041a"
-sha256_texto: "28a55d67c6f9f6b1125fc073a0f001a17d1458444cca611867310383da4e962f"
+sha256_texto: "7b8c014cce79f85aa5f4e41052b36bf1d6a6c84dbe0af320b27568cdab20a028"
 baixado_em: "2026-10-16"
 ---
 
@@ -531,7 +531,7 @@ fraudulentos, passíveis de anulação, por eles respondendo os autores, civil, 
 
 **§ 1º** - Os atos de improbidade administrativa importarão na suspensão dos direitos políticos, na perda de função pública, na indisponibilidade de bens e no ressarcimento ao erário, na forma e gradação previstas em lei, sem prejuízo da ação penal cabível.
 
-**§ 2º** - As contas da administração pública direta ou indireta, de qualquer dos poderes do município ficarão, durante sessenta dias anualmente, à disposição de qualquer contribuinte, em local próprio da Câmara Municipal, para exame e apreciação, o qual poderá questionar- lhe na legitimidade, nos termos da lei.
+**§ 2º** - As contas da administração pública direta ou indireta, de qualquer dos poderes do município ficarão, durante sessenta dias anualmente, à disposição de qualquer contribuinte, em local próprio da Câmara Municipal, para exame e apreciação, o qual poderá questionar-lhe na legitimidade, nos termos da lei.
 
 **Art. 88** - Os cargos públicos municipais, serão criados por lei que fixará as suas denominações, os padrões de vencimento, as condições de provimento, indicados os recursos pelos quais correrão as despesas.
 

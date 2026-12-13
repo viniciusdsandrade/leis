@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 83 , de 20 de julho
 
-LEI N.° 4.495 Denomina de Centro Suple- tivo na Cidade de Cajazeiras.
+LEI N.° 4.495 Denomina de Centro Supletivo na Cidade de Cajazeiras.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Art. 1ª - Fica denominado Centro Supletivo Monsenhor Vicente de Freitas, localizado à Av. Comandante Vital, s/n, na cidade de Cajazeiras - Pb.
 
-**Art. 2°** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes- soa, 20 de Julho de 1983; 95º da Proclamação da República. NETSON IAAEVORACA GOVERNADOR JOSE JACKSON CARNEIRO DE CARVALHO SECRETARIO DA EDUCAÇÃO E CULTURA
+**Art. 2°** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 20 de Julho de 1983; 95º da Proclamação da República. NETSON IAAEVORACA GOVERNADOR JOSE JACKSON CARNEIRO DE CARVALHO SECRETARIO DA EDUCAÇÃO E CULTURA
 
 filho .85

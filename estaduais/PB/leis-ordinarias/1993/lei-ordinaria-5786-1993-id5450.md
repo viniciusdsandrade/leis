@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5. 786 , de 03 de setembro de 19 93
 
-Autoriza a abertura de Crédito Espe- cial destinado a custear despesas com a manutenção do Escritório de Representação do Estado em Campina Grande, e dá outras providências.
+Autoriza a abertura de Crédito Especial destinado a custear despesas com a manutenção do Escritório de Representação do Estado em Campina Grande, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica o Poder Executivo autorizado a abrir Crédito Especial para dotação do Orçamento do Escritório de Re- presentação do Estado em Campina Grande, destinado a custear Des- pesas Correntes e Despesas de Capital, no valor de CR$ ••••••••••• 3.220.000,00 (três milhões, duzentos e vinte mil cruzeiros reais).
+Art. lQ - Fica o Poder Executivo autorizado a abrir Crédito Especial para dotação do Orçamento do Escritório de Representação do Estado em Campina Grande, destinado a custear Despesas Correntes e Despesas de Capital, no valor de CR$ ••••••••••• 3.220.000,00 (três milhões, duzentos e vinte mil cruzeiros reais).
 
 Art. 2Q - O Crédito de que trata o artigo anterior será corrigido nos termos da redação final do art. 9Q, da Lei nQ 5.699, de 29 de dezembro de 1993.
 

@@ -25,11 +25,11 @@ O Presidente da Assembléia faz saber que o Poder Le gislativo do Estado decreta
 
 **Art. 11** ..........
 
-I - Ordinariamente, duas vezes por ano, de 1º de feverei- ro a 30 de março, e de 1º de outubro a 30 de novembro.
+I - Ordinariamente, duas vezes por ano, de 1º de fevereiro a 30 de março, e de 1º de outubro a 30 de novembro.
 
 **Art. 49** .......... ...
 
-XVI - Prestar, no prazo de quinze dias, a contar do rece- bimento do pedido, as informações solicitadas pela Mesa da Câmara Municipal, sobre administração.
+XVI - Prestar, no prazo de quinze dias, a contar do recebimento do pedido, as informações solicitadas pela Mesa da Câmara Municipal, sobre administração.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revo gadas as disposições em contrário
 

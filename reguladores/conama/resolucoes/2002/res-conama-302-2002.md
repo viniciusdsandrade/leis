@@ -21,7 +21,7 @@ Correlações: · Complementa a Resolução CONAMA no 303/02
 
 Dispõe sobre os parâmetros, definições e limites de Áreas de Preservação Permanente de reservatórios artificiais e o regime de uso do entorno.
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pela Lei nº 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990, e tendo em vista o disposto nas Leis nos 4.771, de 15 de setembro de 1965, 9.433, de 8 de janeiro de 1997, e no seu Regimento Interno, e Considerando que a função sócio-ambiental da propriedade prevista nos arts. 5o, in- ciso XXIII, 170, inciso VI, 182, § 2o, 186, inciso II e 225 da Constituição, os princípios da prevenção, da precaução e do poluidor-pagador; Considerando a necessidade de regulamentar o art. 2o da Lei nº 4.771, de 1965, no que concerne às Áreas de Preservação Permanente no entorno dos reservatórios artificiais; Considerando as responsabilidades assumidas pelo Brasil por força da Convenção da Biodiversidade, de 1992, da Convenção de Ramsar, de 1971 e da Convenção de Washing- ton, de 1940, bem como os compromissos derivados da Declaração do Rio de Janeiro, de 1992; Considerando que as Áreas de Preservação Permanente e outros espaços territoriais especialmente protegidos, como instrumento de relevante interesse ambiental, integram o desenvolvimento sustentável, objetivo das presentes e futuras gerações; Considerando a função ambiental das Áreas de Preservação Permanente de preservar os recursos hídricos, a paisagem, a estabilidade geológica, a biodiversidade, o fluxo gê- nico de fauna e flora, proteger o solo e assegurar o bem estar das populações humanas, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pela Lei nº 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990, e tendo em vista o disposto nas Leis nos 4.771, de 15 de setembro de 1965, 9.433, de 8 de janeiro de 1997, e no seu Regimento Interno, e Considerando que a função sócio-ambiental da propriedade prevista nos arts. 5o, inciso XXIII, 170, inciso VI, 182, § 2o, 186, inciso II e 225 da Constituição, os princípios da prevenção, da precaução e do poluidor-pagador; Considerando a necessidade de regulamentar o art. 2o da Lei nº 4.771, de 1965, no que concerne às Áreas de Preservação Permanente no entorno dos reservatórios artificiais; Considerando as responsabilidades assumidas pelo Brasil por força da Convenção da Biodiversidade, de 1992, da Convenção de Ramsar, de 1971 e da Convenção de Washington, de 1940, bem como os compromissos derivados da Declaração do Rio de Janeiro, de 1992; Considerando que as Áreas de Preservação Permanente e outros espaços territoriais especialmente protegidos, como instrumento de relevante interesse ambiental, integram o desenvolvimento sustentável, objetivo das presentes e futuras gerações; Considerando a função ambiental das Áreas de Preservação Permanente de preservar os recursos hídricos, a paisagem, a estabilidade geológica, a biodiversidade, o fluxo gê- nico de fauna e flora, proteger o solo e assegurar o bem estar das populações humanas, resolve:
 
 **Art. 1o** Constitui objeto da presente Resolução o estabelecimento de parâmetros, definições e limites para as Áreas de Preservação Permanente de reservatório artificial e a instituição da elaboração obrigatória de plano ambiental de conservação e uso do seu entorno.
 
@@ -31,7 +31,7 @@ I - Reservatório artificial: acumulação não natural de água destinada a qua
 
 II - Área de Preservação Permanente: a área marginal ao redor do reservatório artificial e suas ilhas, com a função ambiental de preservar os recursos hídricos, a paisagem, a estabilidade geológica, a biodiversidade, o fluxo gênico de fauna e flora, proteger o solo e assegurar o bem estar das populações humanas;
 
-III - Plano Ambiental de Conservação e Uso do Entorno de Reservatório Artificial: conjunto de diretrizes e proposições com o objetivo de disciplinar a conservação, recupe- ração, o uso e ocupação do entorno do reservatório artificial, respeitados os parâmetros estabelecidos nesta Resolução e em outras normas aplicáveis;
+III - Plano Ambiental de Conservação e Uso do Entorno de Reservatório Artificial: conjunto de diretrizes e proposições com o objetivo de disciplinar a conservação, recuperação, o uso e ocupação do entorno do reservatório artificial, respeitados os parâmetros estabelecidos nesta Resolução e em outras normas aplicáveis;
 
 IV - Nível Máximo Normal: é a cota máxima normal de operação do reservatório;
 
@@ -53,7 +53,7 @@ I - trinta metros para os reservatórios artificiais situados em áreas urbanas 
 
 II - quinze metros, no mínimo, para os reservatórios artificiais de geração de energia elétrica com até dez hectares, sem prejuízo da compensação ambiental;
 
-III - quinze metros, no mínimo, para reservatórios artificiais não utilizados em abas- tecimento público ou geração de energia elétrica, com até vinte hectares de superfície e localizados em área rural.
+III - quinze metros, no mínimo, para reservatórios artificiais não utilizados em abastecimento público ou geração de energia elétrica, com até vinte hectares de superfície e localizados em área rural.
 
 § 1o Os limites da Área de Preservação Permanente, previstos no inciso I, poderão ser ampliados ou reduzidos, observando-se o patamar mínimo de trinta metros, conforme estabelecido no licenciamento ambiental e no plano de recursos hídricos da bacia onde o reservatório se insere, se houver.
 
@@ -69,7 +69,7 @@ II - geologia, geomorfologia, hidrogeologia e fisiografia da bacia hidrográfica
 
 III - tipologia vegetal;
 
-IV - representatividade ecológica da área no bioma presente dentro da bacia hidro- gráfica em que está inserido, notadamente a existência de espécie ameaçada de extinção e a importância da área como corredor de biodiversidade;
+IV - representatividade ecológica da área no bioma presente dentro da bacia hidrográfica em que está inserido, notadamente a existência de espécie ameaçada de extinção e a importância da área como corredor de biodiversidade;
 
 V - finalidade do uso da água;
 
@@ -93,9 +93,9 @@ VII - o impacto ambiental causado pela implantação do reservatório e no entor
 
 § 5o As áreas previstas no parágrafo anterior somente poderão ser ocupadas respeitadas a legislação municipal, estadual e federal, e desde que a ocupação esteja devidamente licenciada pelo órgão ambiental competente.
 
-**Art. 5o** Aos empreendimentos objeto de processo de privatização, até a data de publica- ção desta Resolução, aplicam-se as exigências ambientais vigentes à época da privatização, inclusive os cem metros mínimos de Área de Preservação Permanente.
+**Art. 5o** Aos empreendimentos objeto de processo de privatização, até a data de publicação desta Resolução, aplicam-se as exigências ambientais vigentes à época da privatização, inclusive os cem metros mínimos de Área de Preservação Permanente.
 
-**Parágrafo único.** Aos empreendimentos que dispõem de licença de operação aplicam- se as exigências nela contidas.
+**Parágrafo único.** Aos empreendimentos que dispõem de licença de operação aplicam-se as exigências nela contidas.
 
 **Art. 6o** Esta Resolução entra em vigor na data de sua publicação, incidindo, inclusive, sobre os processos de licenciamento ambiental em andamento.
 

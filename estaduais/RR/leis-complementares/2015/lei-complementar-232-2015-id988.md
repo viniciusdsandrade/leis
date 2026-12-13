@@ -23,7 +23,7 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa ap
 
 Art. Io O caput e o § 11 do artigo 77, da Lei Complementar Estadual n° 006/94, passam a vigorar com a seguinte redação:
 
-"Art 77. Os Conselheiros elegerão o Presidente, o Vice-Presidente, o Corregedor, o Ouvidor e o Presidente da Escola de Contas do Tribunal para o mandato correspondente a 2 (dois) anos civis, não sendo permitida a reeleição, estabelecendo- se, portanto, o rodízio." (NR) [...]
+"Art 77. Os Conselheiros elegerão o Presidente, o Vice-Presidente, o Corregedor, o Ouvidor e o Presidente da Escola de Contas do Tribunal para o mandato correspondente a 2 (dois) anos civis, não sendo permitida a reeleição, estabelecendo-se, portanto, o rodízio." (NR) [...]
 
 **§ 11.** O Presidente, o Vice-Presidente, o Corregedor, o Ouvidor e o Presidente da Escola de Contasfarão jus à gratificação de representação, de caráter indenizatório, no valor correspondente a 40% (quarenta por cento) para o Presidente e 30% (trinta por cento) para o Vice-Presidente, o Corregedor, o Ouvidor, o Presidente da Escola de Contas, o Presidente da Ia Câmara e o Presidente da 2a Câmara, calculados sobre o subsídio mensal do Conselheiro." (NR)
 

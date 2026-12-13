@@ -19,9 +19,9 @@ GOVERNO DA PARAIBA de 19 61 LEl Nº2.330, da 18 de Agôsto Reconhece de utilidad
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de utilidade pública o Ins- tituto Profissional "Monsenhor Valeriano Pereira", da cidade de Pombal.
+**Art. 12** - Fica reconhecida de utilidade pública o Instituto Profissional "Monsenhor Valeriano Pereira", da cidade de Pombal.
 
-**Art. 29** - Ao Instituto "Monsenhor Valeriano Pereira" , fica o Chefe do Executivo autorizado a conceder uma subvenção a- nual de $ 200.000,00 (duzentos mil cruzeiros), ficando igualmen te autorizado a abrir o crédito referido, pela Secretaria de Edu cação e Cultura, que constará das propostas orçamentárias dos fu turos exercícios.
+**Art. 29** - Ao Instituto "Monsenhor Valeriano Pereira" , fica o Chefe do Executivo autorizado a conceder uma subvenção anual de $ 200.000,00 (duzentos mil cruzeiros), ficando igualmen te autorizado a abrir o crédito referido, pela Secretaria de Edu cação e Cultura, que constará das propostas orçamentárias dos fu turos exercícios.
 
 **Art. 32** - Revogadas as disposições em contrário, esta
 

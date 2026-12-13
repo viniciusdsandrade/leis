@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei6818.doc); promulgaçã
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/6818/1994"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761f27cc0c011f6018eeb90997"
 sha256_fonte: "c663c195f08060a44249cf030eed69c85d6916df83c2a607946e7e1a1cbbe97f"
-sha256_texto: "2b374f550bbf6a9ef1126a11edca0ad6c37dba856d9c3376d31eb2124356b7a4"
+sha256_texto: "1f74b68e185f46c3da47b9207ceadebfa850f8d4050663dfe7de9607e83a6c24"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -715,7 +715,7 @@ c) da Reserva de Contingência (Código 2902.99999990.000, Natureza da Despesa 9
 
 157) R$2.000,00 para Implantação e Pavimentação de Vias Públicas (Código 2902.16915751.230, Natureza da Despesa 4311, Esfera F, Fonte 4.0), destinados à pavimentação asfáltica da Rua Janaitiba, entre as ruas Silva Alvarenga e Souza Aguiar, defronte à Escola Sara Kubitschek, no Bairro São Geraldo;
 
-158) R$750,00 para Implantação e Pavimentação de Vias Públicas (Código 2902.16915751.230, Natureza da Despesa 4311, Esfera F, Fonte 4.0), destinados ao alargamento e colocação de meio- fio na Rua Coronel Antônio Lopes Coelho, entre a Rua Inglaterra e Av. Central, no Bairro Jardim Leblon-Venda Nova;
+158) R$750,00 para Implantação e Pavimentação de Vias Públicas (Código 2902.16915751.230, Natureza da Despesa 4311, Esfera F, Fonte 4.0), destinados ao alargamento e colocação de meio-fio na Rua Coronel Antônio Lopes Coelho, entre a Rua Inglaterra e Av. Central, no Bairro Jardim Leblon-Venda Nova;
 
 159) R$1.000,00 para Implantação e Pavimentação de Vias Públicas (Código 2902.16915751.230, Natureza da Despesa 4311, Esfera F, Fonte 4.0), destinados à expansão da Rua Maria Virgínia de Jesus, no Bairro Jaqueline;
 

@@ -21,6 +21,6 @@ LEI N° 2.968, de .14. de dezembro de 19 62 Autoriza o Go vêrno do Estado a abr
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica autorizado o Govêrno do Estado a a - brir à Secretaria das Finanças, o crédito especial de .......... $ 2.541.912,00 (dois milhões, quinhentos e quarenta e um mil , novecentos e doze cruzeiros), destinados à integralização do ca- pital do Estado, na Sociedade de Economia Mista "Eletro-Cariri S/AiẠồ
+**Art. 1º** - Fica autorizado o Govêrno do Estado a a - brir à Secretaria das Finanças, o crédito especial de .......... $ 2.541.912,00 (dois milhões, quinhentos e quarenta e um mil , novecentos e doze cruzeiros), destinados à integralização do capital do Estado, na Sociedade de Economia Mista "Eletro-Cariri S/AiẠồ
 
 **Art. 2º** - Esta Lei terá vigência a partir da data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14de dezembro de 1962; 748 da Proclamação da República. сотр

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ¡Autor DEp. auras de Carialho D.O. n° 166 delo 109 1001šŘš Assembleia Legislativa do Estado de Rondônia
 
-LEI N° 4.371, DE 5 DE SETEMBRO DE 2018. Dá nova redação ao artigo 6° da Lei n° 853, de 30 de novembro de 1999, que "Dispõe so- bre a Taxa de Fiscalização e Utilização, efeti- va ou Potencial de Serviços do Corpo de Bombeiros Militar do Estado de Rondônia ou posto à disposição do contribuinte."
+LEI N° 4.371, DE 5 DE SETEMBRO DE 2018. Dá nova redação ao artigo 6° da Lei n° 853, de 30 de novembro de 1999, que "Dispõe sobre a Taxa de Fiscalização e Utilização, efetiva ou Potencial de Serviços do Corpo de Bombeiros Militar do Estado de Rondônia ou posto à disposição do contribuinte."
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 

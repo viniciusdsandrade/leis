@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.º 4.002 , de 20 de julho de 19 78 Dá denominação ao Colé gio Estadual da Cidade de Bre- jo do Cruz - Pb.
+LEI N.º 4.002 , de 20 de julho de 19 78 Dá denominação ao Colé gio Estadual da Cidade de Brejo do Cruz - Pb.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -427,7 +427,7 @@ TOTAL 100.000,00 TOTAL 100.000,00
 
 META: Para atender despesas de custeio da Unidade de Oncologia de Roraima - UNACON, Serviço de Cabeça e Pescoço, Setor de Fonoaudiologia do Estado de Roraima.
 
-Justificativa: Disponibilizar recursos objetivando dotar Unidade de Oncologia de Roraima - UNACON de infra- estrutura adequada para atender a demanda dos serviços da área de .oncologia, através de Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
+Justificativa: Disponibilizar recursos objetivando dotar Unidade de Oncologia de Roraima - UNACON de infra-estrutura adequada para atender a demanda dos serviços da área de .oncologia, através de Emenda Parlamentar Individual Impositiva de acordo com o previsto no art. 113, § 5º da Constituição do Estado de Roraima
 
 DOS SANTOSRFB, OU=RFB e-CPF A3, OU=EM
 

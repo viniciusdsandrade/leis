@@ -21,7 +21,7 @@ LEI N. 162 de 25 de OUTUBRO de 1948 Concede à Sociedade Casa Mar ternal Dr. Joa
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica concedido à Sociedade Casa Ma- ternal "Dr. João Moura", de Campina Grande, o auxilio de cem mil cruzeiros () 100.000,00) destinado à construção de um abrigo de menores.
+**Art. 19** - Fica concedido à Sociedade Casa Maternal "Dr. João Moura", de Campina Grande, o auxilio de cem mil cruzeiros () 100.000,00) destinado à construção de um abrigo de menores.
 
 **Parágrafo único** - 0 presente auxílio poderá ser pago em duas parcelas iguais, no decorrer dos exercí - cios de 1949 e 1950.
 

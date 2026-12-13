@@ -19,7 +19,7 @@ LEI foi publicada no DOr' N•• ta pata, 9Ji..L..Q!L.Li?P.1YZ L,,~:?-~~w~:C.{ 
 
 LEI N° 9.699, DE 04 DE MAIO DE 2012 AUTORIA: DEPUTADO JANDUHY CARNEIRO
 
-Dispõe sobre a contratação de mão- de-obra por empresa que firmar convênio ou contrato com o Governo do Estado.
+Dispõe sobre a contratação de mão-de-obra por empresa que firmar convênio ou contrato com o Governo do Estado.
 
 o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA Faz saber que a Assembléia Legislativa decreta, e eu, em razão da sanção tácita, nos termos do § 3° clc o § 7° do art. 65, da Constituição Estadual, Promulgo a seguinte Lei:
 

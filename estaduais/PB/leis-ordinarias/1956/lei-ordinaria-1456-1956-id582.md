@@ -43,8 +43,8 @@ e) um representante da Secretaria de Educação e Saúde;
 
 f) um representante da Prefeitura de João Pes soa •
 
-**Parágrafo único** - O Governador do Estado nomea rá, dentro de 60 dias da vigência desta le1 os componentes da re- ferida Comissão, que apresentará o seu relatório conclusivo den - tro do prazo improrrogavel de 120 días (cento e vinte dias).
+**Parágrafo único** - O Governador do Estado nomea rá, dentro de 60 dias da vigência desta le1 os componentes da referida Comissão, que apresentará o seu relatório conclusivo den - tro do prazo improrrogavel de 120 días (cento e vinte dias).
 
-**Art. 30** - É aberto à Secretaria de Educação e Saúde Pública, para os fins a que alude esta le1, o crédito espe- cial de @ 3.000.000,00 (três m1lhões de cruzeiros) com a vigência subordinada a dois exercícios consecutivos.
+**Art. 30** - É aberto à Secretaria de Educação e Saúde Pública, para os fins a que alude esta le1, o crédito especial de @ 3.000.000,00 (três m1lhões de cruzeiros) com a vigência subordinada a dois exercícios consecutivos.
 
 Art. 4e - A presente lei entrara em vigor na data de sua publicação, revogadas as disposições em contrarto. Palácio do Govêrno do Estado da Paraica, em João Pessoa, 21 de março de 1956, 688 da Proclamação da República. Hario dibries Mas Targier

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 2.566 de 8 de Novembro dé 19 61 Autoriza a concessão de pensão e dá outras providên- cias.
+LEI N. 2.566 de 8 de Novembro dé 19 61 Autoriza a concessão de pensão e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

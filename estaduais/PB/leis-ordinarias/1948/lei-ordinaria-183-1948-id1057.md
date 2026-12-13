@@ -19,7 +19,7 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOAO PESSOA, P.S.
 
 LEI N° 183, DE 6 DE NOVEMBRO DE 1948 Eleva a pensão concedida a D. Vicência de Oliveira Cesar.
 
-O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguin- te Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica elevada para $ 400,00 ( Qua trocentos cruzeiros ) mensais a pensão a que se refere o
 

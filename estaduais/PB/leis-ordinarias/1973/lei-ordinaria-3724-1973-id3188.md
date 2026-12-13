@@ -21,11 +21,11 @@ LEI N.º 3.724 , de 22 de Autoriza a abertura de Crédito Especial para fins que
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1** - Fica o Poder Executivo autorizado a abrir à Se crotaria da Educação e Cultura o crédito especial de $ 50.000,00 (cinquenta mil cruzeiros), para atender às despesas com as solenidades de substituição da Ban- deira Nacional hasteada no mastro especial plantado na Praça dos Tres Poderes, em Brasília.
+**Art. 1** - Fica o Poder Executivo autorizado a abrir à Se crotaria da Educação e Cultura o crédito especial de $ 50.000,00 (cinquenta mil cruzeiros), para atender às despesas com as solenidades de substituição da Bandeira Nacional hasteada no mastro especial plantado na Praça dos Tres Poderes, em Brasília.
 
 **Art. 2º** - As despesas a que se refere esta lei poderão ser atendidas pelo regine de adiantamentos sujeitos à prestação de contas na forma da legislação en vigor.
 
-**Art. 30** - Os recursos necessários à execução desta lei, decorrerão da anulação parcial de dotação consimada no vigente Orçamento Admi- nistrativo dos Órgãos da Administração Direta do Poder Executivo (anexo VIII), a saber : 4.5 - SECRETARIA DA EDUCAÇÃO E CULTURA 3.2.7.0 - Diversas Transferências Correntes 3.2.7.9 - Diversos
+**Art. 30** - Os recursos necessários à execução desta lei, decorrerão da anulação parcial de dotação consimada no vigente Orçamento Administrativo dos Órgãos da Administração Direta do Poder Executivo (anexo VIII), a saber : 4.5 - SECRETARIA DA EDUCAÇÃO E CULTURA 3.2.7.0 - Diversas Transferências Correntes 3.2.7.9 - Diversos
 
 . ORCIAI 1 1573.
 

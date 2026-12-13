@@ -519,7 +519,7 @@ III – 02 (dois) praças para o desempenho de atribuições compatíveis com aq
 
 IV – 02 (dois) praças para desempenho de atribuições compatíveis com aquelas de Analista Judiciário – Área Oficial de Justiça Avaliador.
 
-**§ 1º** Além do acréscimo constante do caput deste artigo, o militar que exercer as atribuições de Analista Judiciário – Área Oficial de Justiça Avaliador – perceberá o auxílio- transporte na forma como atribuída aos respectivos servidores de Carreira do Quadro Efetivo do Poder Judiciário do Estado de Alagoas.
+**§ 1º** Além do acréscimo constante do caput deste artigo, o militar que exercer as atribuições de Analista Judiciário – Área Oficial de Justiça Avaliador – perceberá o auxílio-transporte na forma como atribuída aos respectivos servidores de Carreira do Quadro Efetivo do Poder Judiciário do Estado de Alagoas.
 
 **§ 2º** O oficial que exercer as atribuições de Chefe de Secretaria do Juízo Militar perceberá, exclusivamente, a vantagem dessa função de confiança de Chefe de Secretaria FCCS1, acrescida de seus correspondentes vencimentos.
 

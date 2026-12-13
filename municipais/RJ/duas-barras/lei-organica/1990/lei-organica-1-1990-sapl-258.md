@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.duasbarras.rj.leg.br/norma/258"
 fonte_texto: "https://sapl.duasbarras.rj.leg.br/media/sapl/public/normajuridica/1990/258/lei_organica_do_municipio_duas_barras_atualizada.pdf"
 sha256_fonte: "26ad363c13f2745c44e2447bd2979cae2d8785fe8d05868448ac4ec0992d82fa"
-sha256_texto: "3db21dd9d703ec863607ae8588a357a12bcf8936c07c0f2a0d6ba5a78cdc8786"
+sha256_texto: "2bae6df71de7e739927228c4660e762587253ef86204521abe3c260add1e6d0b"
 baixado_em: "2026-10-15"
 ---
 
@@ -61,7 +61,7 @@ I – população, eleitorado e arrecadação não interiores a quinta parte exi
 
 II – existência, na povoação-sede, de pelo menos, cinquenta moradias, escola pública, posto de saúde e posto policial.
 
-Parágrafo Único – A comprovação do atendimento às exigências enumeradas neste artigo far- se-á mediante:
+Parágrafo Único – A comprovação do atendimento às exigências enumeradas neste artigo far-se-á mediante:
 
 a) declaração, emitida pela Fundação Instituto Brasileiro de Geografia e Estatística, de estimativa de população;
 
@@ -1043,7 +1043,7 @@ mandato.
 
 Parágrafo Único – O Presidente da Câmara recusando-se, por qualquer motivo, a assumir o cargo de Prefeito, renunciará, incontinenti à sua função de dirigente do legislativo, ensejando, assim a eleição de outro membro para ocupar, como Presidente da Câmara, chefia do Poder Executivo.
 
-**Art. 81** – Verificando-se a vacância do cargo de Prefeito e inexistindo Vice-Prefeito, observar- se-á o seguinte:
+**Art. 81** – Verificando-se a vacância do cargo de Prefeito e inexistindo Vice-Prefeito, observar-se-á o seguinte:
 
 I – ocorrendo a vacância nos três primeiros anos do mandato, dar-se-á eleição noventa dias após a sua abertura, cabendo aos eleitos completar o período dos seus antecessores;
 
@@ -1163,7 +1163,7 @@ XLII – decretar a prisão administrativa do servidor público municipal omisso
 
 XLIII – superintender a arrecadação dos tributos e preços, bem como a guarda, e a aplicação da receita, autorizando as despesas e os pagamentos, dentro das disponibilidades orçamentárias ou de créditos autorizados pela Câmara;
 
-XLIV – aplicar as multas previstas na legislação e nos contratos ou convênios, bem como relevá- las quando for o caso;
+XLIV – aplicar as multas previstas na legislação e nos contratos ou convênios, bem como relevá-las quando for o caso;
 
 XLV – realizar audiências públicas com entidades da sociedade civil e com membros da comunidade;
 
@@ -1237,7 +1237,7 @@ II – os Administradores Regionais;
 
 Parágrafo Único – Os cargos são de livre nomeação e demissão do Prefeito.
 
-**Art. 94** – A lei municipal estabelecerá as atribuições dos auxiliares diretos do Prefeito, definindo- lhes a competência, deveres e responsabilidades.
+**Art. 94** – A lei municipal estabelecerá as atribuições dos auxiliares diretos do Prefeito, definindo-lhes a competência, deveres e responsabilidades.
 
 **Art. 95** – Além das atribuições fixadas em lei, compete aos Secretários e Diretores:
 
@@ -2411,7 +2411,7 @@ IV – compete ao Município o controle sobre a venda de produtos agropecuários
 
 **§ 4º** - As pessoas comprovadamente carentes terão seus tratamentos financiados pelos recursos das verbas recebidas constantes no “caput” deste artigo.
 
-**§ 5º** - Os funcionários municipais e seus dependentes serão amparadas na assistência médico- odontológica pelas verbas municipais, nos hospitais públicos.
+**§ 5º** - Os funcionários municipais e seus dependentes serão amparadas na assistência médico-odontológica pelas verbas municipais, nos hospitais públicos.
 
 #### CAPÍTULO IV Da Política Econômica
 

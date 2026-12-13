@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149648
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149648/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149648"
-sha256_texto: "814ef18b4efc389aab254caa4434e90c86d2473c5ed694ff48cfaa8345db41c9"
+sha256_texto: "a48e88ef5ffa4f1299ce58fdcc232d22fab0d9771c0bb2d6d2a7f0805aef8980"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98049, de 23 de fevereiro de 2026
@@ -64,7 +64,7 @@ Constituição Federal de 1967, e mantido tal status com o advento da CF/88, é 
 
 8. A RGI/SH nº 1 dispõe que os títulos das Seções, Capítulos e Subcapítulos têm
 
-apenas valor indicativo, para os efeitos legais, a classificação é determinada pelos textos das posições e das Notas de Seção e de Capítulo e, desde que não sejam contrárias aos textos das referidas posições e Notas, pelas Regras seguintes (RGI/SH 2 a 5). A RGI/SH nº 6, por sua vez, dispõe que a classificação de mercadorias nas subposições de uma mesma posição é determinada, para os efeitos legais, pelos textos dessas subposições e das Notas de subposição respectivas, entendendo- se que apenas são comparáveis subposições do mesmo nível.
+apenas valor indicativo, para os efeitos legais, a classificação é determinada pelos textos das posições e das Notas de Seção e de Capítulo e, desde que não sejam contrárias aos textos das referidas posições e Notas, pelas Regras seguintes (RGI/SH 2 a 5). A RGI/SH nº 6, por sua vez, dispõe que a classificação de mercadorias nas subposições de uma mesma posição é determinada, para os efeitos legais, pelos textos dessas subposições e das Notas de subposição respectivas, entendendo-se que apenas são comparáveis subposições do mesmo nível.
 
 9. Além disso, no que se refere aos desdobramentos regionais, temos por fundamento a Regra Geral Complementar do Mercosul nº 1 – RGC/NCM 1 – que dispõe que as Regras Gerais para interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 

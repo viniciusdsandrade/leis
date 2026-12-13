@@ -21,13 +21,13 @@ Vincula orgaos ao Gabinete do Plane ..,. jamento e Ação Governamental, e da ou
 
 OGovernador do Estado da Paraíba Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Artigo 1º - A Superintendência de Adminis- tração do Meio Ambiente ( SUDEMA) e o Conselho de Proteção Ambiental (COPAM), ora na Secretaria da Saúde, ficam vinculados ao Gabinete do Planejamento e Ação Governamental (GAPLAN).
+Artigo 1º - A Superintendência de Administração do Meio Ambiente ( SUDEMA) e o Conselho de Proteção Ambiental (COPAM), ora na Secretaria da Saúde, ficam vinculados ao Gabinete do Planejamento e Ação Governamental (GAPLAN).
 
 Artigo 2º - A nova composição, organização e competência dos Órgãos referidos no art. 1º serão estabelecidas por Lei.
 
 Artigo 3º - Revogam-se as disposições em contrário.
 
-Artigo 4º - Esta Lei entra em vigor na da- ta de sua publicação.
+Artigo 4º - Esta Lei entra em vigor na data de sua publicação.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de setembro de 1989, 101º da Proclamação da República.
 

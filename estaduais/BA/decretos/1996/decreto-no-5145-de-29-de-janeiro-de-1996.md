@@ -242,7 +242,7 @@ VI - o inciso V ao § 2º do art. 11:
 
 VII - o § 7º ao art. 19:
 
-"§ 7º - Nas saídas de asfalto diluído de petróleo - NBM/SH 2715.00.0100 e 2715.00.9900 - efetuadas pela Petrobrás - Petróleo Brasileiro S. A., o sujeito passivo por substituição é o estabeleci-mento destinatário, relativamente às operações subseqüentes (Conv. ICMS 127/95)."
+"§ 7º - Nas saídas de asfalto diluído de petróleo - NBM/SH 2715.00.0100 e 2715.00.9900 - efetuadas pela Petrobrás - Petróleo Brasileiro S. A., o sujeito passivo por substituição é o estabelecimento destinatário, relativamente às operações subseqüentes (Conv. ICMS 127/95)."
 
 VIII - o inciso LVI ao art. 71:
 

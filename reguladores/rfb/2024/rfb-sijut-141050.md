@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141050
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141050/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141050"
-sha256_texto: "2bb10dab5301431f161d81e6f0dae5f4d08c3b287ba81eb25c4ac44b150f82c0"
+sha256_texto: "a355715aaf1e2a5ad891e2bbd04e7146b9e83ab7d8d311c12d9ff77d39cb9fc2"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98335, de 27 de setembro de 2024
@@ -86,7 +86,7 @@ WORLD CUSTOMS ORGANIZATION. INN Table. [S.l.]. WCO, 2024. Disponível em: https:
 
 21. Para definição do item e subitem, a RGC 1 estabelece que: As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
-22. A mercadoria contém como substância ativa o paricalcitol, que isoladamente se classifica na posição 29.06. Logo, a mercadoria não se amolda aos textos precedentes, classificando- se no item residual 3004.90.9 (“Outros”), que apresenta os seguintes desdobramentos em subitens: 3004.90.9 Outros 3004.90.91 Extrato de pólen 3004.90.92 Crisarobina; disofenol 3004.90.93 Diclofenaco resinato 3004.90.94 Silimarina Bussulfano; dexormaplatina; dietilestilbestrol ou seu dipropionato; enloplatina; iproplatina; lobaplatina; miboplatina; miltefosina; 3004.90.95 mitotano; ormaplatina; procarbazina ou seu cloridrato; propofol; sebriplatina; zeniplatina 3004.90.96 Complexo de ferro dextrana 3004.90.97 Sevoflurano Regenerador de cartilagem, constituído por colágeno moldado, 3004.90.98 absorvível 3004.90.99 Outros
+22. A mercadoria contém como substância ativa o paricalcitol, que isoladamente se classifica na posição 29.06. Logo, a mercadoria não se amolda aos textos precedentes, classificando-se no item residual 3004.90.9 (“Outros”), que apresenta os seguintes desdobramentos em subitens: 3004.90.9 Outros 3004.90.91 Extrato de pólen 3004.90.92 Crisarobina; disofenol 3004.90.93 Diclofenaco resinato 3004.90.94 Silimarina Bussulfano; dexormaplatina; dietilestilbestrol ou seu dipropionato; enloplatina; iproplatina; lobaplatina; miboplatina; miltefosina; 3004.90.95 mitotano; ormaplatina; procarbazina ou seu cloridrato; propofol; sebriplatina; zeniplatina 3004.90.96 Complexo de ferro dextrana 3004.90.97 Sevoflurano Regenerador de cartilagem, constituído por colágeno moldado, 3004.90.98 absorvível 3004.90.99 Outros
 
 23. O produto não corresponde a nenhum dos subitens predecessores, classificando-se no subitem residual 3004.90.99 (“Outros”), código que corresponde à sua classificação na NCM. 24. Por fim, cabe ressaltar que a Solução de Consulta não convalida informações apresentadas pelo consulente, conforme o art. 46, da IN RFB nº 2.057, de 2021. Portanto, para a adoção do código supracitado, é necessária a devida correlação das características determinantes da mercadoria com a descrição contida na respectiva ementa.
 

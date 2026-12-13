@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003436
 
-Esclarece acerca da abertura, da movimentação e do encerramento de contas de depósitos à vista espe- cíficas para a campanha eleitoral de 2010.
+Esclarece acerca da abertura, da movimentação e do encerramento de contas de depósitos à vista específicas para a campanha eleitoral de 2010.
 
 Tendo em vista o disposto na Lei nº 9.504, de 30 de setembro de 1997, na Resolução TSE nº 23.217, de 4 de março de 2010, do Tribunal Superior Eleitoral (TSE), e na Instrução Normativa Conjunta RFB/TSE nº 1.019, de 10 de março de 2010, da Secretaria da Receita Federal do Brasil e daquele tribunal, esclarecemos que devem ser observados os procedimentos de que trata esta carta-circular por parte dos bancos comerciais, dos bancos múltiplos com carteira comercial e das caixas econômicas, especificamente para fins da abertura, da movimentação e do encerramento de contas de depósitos à vista para movimentação de recursos financeiros destinados ao financiamento da campanha eleitoral de 2010.
 
@@ -66,7 +66,7 @@ III - no caso de diretório partidário nacional ou estadual, com a denominaçã
 
 13. Na hipótese de saldo financeiro remanescente nas contas eleitorais de titularidade de candidatos e comitês financeiros, por ocasião do seu encerramento, após proceder à notificação do titular, os bancos poderão efetuar, de ofício, a transferência do saldo à conta do partido político a que estiver vinculado o candidato ou comitê financeiro.
 
-14. Esta carta-circular entra em vigor na data de sua pu- blicação.
+14. Esta carta-circular entra em vigor na data de sua publicação.
 
 15. Ficam revogados a Carta-Circular nº 3.320, de 4 de junho de 2008, e o art. 5º da Carta-Circular nº 3.341, de 30 de setembro de 2008.
 

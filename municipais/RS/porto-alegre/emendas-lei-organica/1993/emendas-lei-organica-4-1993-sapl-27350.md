@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2009/1993 Norm
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27350"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Emenda%2004.pdf"
 sha256_fonte: "4a8168fd17409c9cfc96954776da664fda285c4dac2b0f82c3e5b09b0ca190b2"
-sha256_texto: "feaab522f8a5a0ffeaf353923d2130cff3ae04c496a7dd2bcca4f1d8cd740ac0"
+sha256_texto: "2c61eafe38cbfa5d40e4418806dfb961a52bc9067e07e0dac124ab7aa85140f2"
 baixado_em: "2026-10-28"
 ---
 
@@ -25,7 +25,7 @@ EMENDA À LEI ORGÂNICA Nº 04
 
 Acrescenta alinea ao inciso III do artigo 203 da Lei Organica do Município de Porto Alegre.
 
-A MESA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, no uso das atri- buições que lhe confere o parágrafo 2º do artigo 73 da Lei Orgânica do Muni- ciípio de Porto Alegre e artigo 131 do Regimento da Camara Municipal de Porto
+A MESA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, no uso das atribuições que lhe confere o parágrafo 2º do artigo 73 da Lei Orgânica do Muni- ciípio de Porto Alegre e artigo 131 do Regimento da Camara Municipal de Porto
 
 Alegre, promulga a seguinte Emenda à Lei Organica:
 

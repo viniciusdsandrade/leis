@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6677"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6677/6677_texto_integral.pdf"
 sha256_fonte: "cfd3548b8120fdd719ff4ee3252cf5cd1e2dbb0c4e420786cf608a5d26b588c4"
-sha256_texto: "38d67ca076958b6699a37eb8783fe8342f2e669b28c6793dcbd8c71c781cb196"
+sha256_texto: "e779adea7cf9c331e60d7eead9baa7636b17cb70b22c8e5c4286a3c60ef8a1d0"
 baixado_em: "2026-10-30"
 ---
 
@@ -35,7 +35,7 @@ II - 01 (um) cargo, de provimento em comissão, de Assessor Técnico Superior;
 
 III - 01 (uma) função de Presidente da Comissão de Licitação do Hospital Municipal "Dr. Mário Gatti", com remuneração equivalente à Função Gratificada, nível IV;
 
-IV - 05 (cinco) funções gratificadas, a serem atribuídas pelo exercício de coordenação, supervisão, assistência, assessoramento de apoio técnico- administrativo e coordenação de projetos e programas, nos termos da Lei
+IV - 05 (cinco) funções gratificadas, a serem atribuídas pelo exercício de coordenação, supervisão, assistência, assessoramento de apoio técnico-administrativo e coordenação de projetos e programas, nos termos da Lei
 
 Municipal nº 7.721, de 15 de dezembro de 1993.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N.º s. 721 , de 22 de abril de 19 93
 
-Recon hece de Utili dade Públi ca a As- socia ção Comu nitári a de Amigo s do Santo s Dumo nt - ACASD, e dá outra s provi dênc ias.
+Recon hece de Utili dade Públi ca a Associa ção Comu nitári a de Amigo s do Santo s Dumo nt - ACASD, e dá outra s provi dênc ias.
 
 O GOVERNADOR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decret a e eu sanc10110 u seguin te Lei:
 

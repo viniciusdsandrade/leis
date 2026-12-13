@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.165 , de 27 de Abril de 19 64 Abre o crédito especial de ..... Cr$ 800. 000, 00 para o Govêrno do Es- tado, através da Secretaria de Viação e Obras Públicas, construir o Grupo Es - colar Rural do Sítio "Engenho Novo", no município de Antenor Navarro.
+LEI N.° 3.165 , de 27 de Abril de 19 64 Abre o crédito especial de ..... Cr$ 800. 000, 00 para o Govêrno do Estado, através da Secretaria de Viação e Obras Públicas, construir o Grupo Es - colar Rural do Sítio "Engenho Novo", no município de Antenor Navarro.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 

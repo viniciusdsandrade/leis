@@ -197,7 +197,7 @@ Parágrafo UDlCO. Os contratos e respectivos aditivos celebrados entre a PB Saú
 
 I - objeto e seus elementos característ icos; 11 - regime de execução;
 
-III - preço e as condições de pagamento, os critérios, data- base e periodicidade do reajustamento de preços;
+III - preço e as condições de pagamento, os critérios, data-base e periodicidade do reajustamento de preços;
 
 IV - prazos: de início, de etapas de execução, de conclusão, de entrega, de observação e de recebimento definitivo, conforme o caso;
 

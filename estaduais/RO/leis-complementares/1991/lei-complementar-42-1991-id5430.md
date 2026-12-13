@@ -505,7 +505,7 @@ DAS DISPOSIÇÕES FINAIS
 
 y
 
-**Art. 51** - Ficam criados\os cargos em co missão e funções de confiança, com a respectiva slmbologia e remu neração, constantes dos Anexos I, II e III, que fa-zem parte inte grantes desta Lei Complementar.
+**Art. 51** - Ficam criados\os cargos em co missão e funções de confiança, com a respectiva slmbologia e remu neração, constantes dos Anexos I, II e III, que fazem parte inte grantes desta Lei Complementar.
 
 19.
 

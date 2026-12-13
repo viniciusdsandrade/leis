@@ -21,9 +21,9 @@ LEI N.° 5.076 , de 01 de setembro Reconhece de Utilidade Pública o Ministério
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade publica o Ministé- rio Missionário Juventude Evangelica Paraibana, localizada na cidade de João Pessoa-PB
+**Art. 19** - Fica reconhecida de utilidade publica o Ministério Missionário Juventude Evangelica Paraibana, localizada na cidade de João Pessoa-PB
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publica- ção.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogam-se as disposeções em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 01 de setembro de 1988; 100º da Proclamação da República. TARCÍSIO DE MIRANDA BURITY GOVERNADOR Naldyr Lira dos santos Lima Secretário da Justiça Soron Henriques de Sà é Benevides Secretário Chefe do Gabinete Civil
 

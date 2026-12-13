@@ -21,7 +21,7 @@ Conced e o Título de Cidadã o Paraiba no ao Dr. José Masci de Abreu e dá out
 
 O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte l.ei:
 
-Art. lQ - Fica conced ido o Título de Cidadã o Parai- bano ao Dr. José Masci de Abreu.
+Art. lQ - Fica conced ido o Título de Cidadã o Paraibano ao Dr. José Masci de Abreu.
 
 Art. 2Q - Esta Lei entrar á em vigor na data de sua publica ção.
 

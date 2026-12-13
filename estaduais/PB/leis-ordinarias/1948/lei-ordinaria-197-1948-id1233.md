@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOAO PESSOA, P.B.
 
-LEI N° 197, DE 9 DE NOVEMBRO DE 1948 Abre crédito para cons- trução, de uma ponte sobre o rio quipaua.
+LEI N° 197, DE 9 DE NOVEMBRO DE 1948 Abre crédito para construção, de uma ponte sobre o rio quipaua.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Governo do Estado autori- zado a abrir o crédito de @$ 300.000,00 ( Trezentos mil cru zeiros ) para construção de uma ponte sôbre o rio Quipauá, nas proximidades da cidade de Santa Luzia.
+**Art. 18** - Fica o Governo do Estado autorizado a abrir o crédito de @$ 300.000,00 ( Trezentos mil cru zeiros ) para construção de uma ponte sôbre o rio Quipauá, nas proximidades da cidade de Santa Luzia.
 
-**Art. 28** - O credito referido no art. 18 te- rá sua vigência prorrogada até o exercício de 1949, revoga das as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 9 de Novembro de 1948. Hais hibissabaut, PRESIDENTE Jet hite Fertez 18 SECRETÁRIO /20 SECRETARI
+**Art. 28** - O credito referido no art. 18 terá sua vigência prorrogada até o exercício de 1949, revoga das as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 9 de Novembro de 1948. Hais hibissabaut, PRESIDENTE Jet hite Fertez 18 SECRETÁRIO /20 SECRETARI
 
-PUBLICADA no Diário Oficial do d1a de no- vembro corrente. SECRETARIA DA ASSEMBIÈIA LEGISLATIVA? de novembro de 1948. 1° Secretário
+PUBLICADA no Diário Oficial do d1a de novembro corrente. SECRETARIA DA ASSEMBIÈIA LEGISLATIVA? de novembro de 1948. 1° Secretário

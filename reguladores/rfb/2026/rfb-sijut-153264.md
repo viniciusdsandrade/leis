@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153264
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153264/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153264"
-sha256_texto: "31ceb25672ae0f44b30e26e19b2e633d6019e41445a0be8c60b9925644375edf"
+sha256_texto: "63ae7d8662b4b5d1da3cba23914e7f648de9a5e00c31bb7353163d3ed8db5fe5"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -102,7 +102,7 @@ As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, muta
 
 Alimentadas por folhas, com velocidade de impressão, medida no 8443.31.1 formato A4 (210 mm x 297 mm), inferior ou igual a 45 páginas por minuto (ppm) De jato de tinta líquida, com largura de impressão inferior ou igual a 8443.31.11 420 mm De transferência térmica de cera sólida (por exemplo, solid ink e dye 8443.31.12 sublimation) A laser, LED (Diodos Emissores de Luz) ou LCS (Sistema de Cristal 8443.31.13 Líquido), monocromáticas, com largura de impressão inferior ou igual a 280 mm A laser, LED (Diodos Emissores de Luz) ou LCS (Sistema de Cristal 8443.31.14 Líquido), monocromáticas, com largura de impressão superior a 280 mm, mas não superior a 420 mm A laser, LED (Diodos Emissores de Luz) ou LCS (Sistema de Cristal 8443.31.15 Líquido), policromáticas 8443.31.16 Outras, com largura de impressão superior a 420 mm 8443.31.19 Outras
 
-16. Das especificações técnicas da impressora consultada, infere-se que ela possui largura máxima de impressão de aproximadamente 215 mm. Dessa forma, a mercadoria identifica- se precisamente com o texto do subitem 8443.31.11 (“De jato de tinta líquida, com largura de impressão inferior ou igual a 420 mm”), que corresponde ao seu código NCM.
+16. Das especificações técnicas da impressora consultada, infere-se que ela possui largura máxima de impressão de aproximadamente 215 mm. Dessa forma, a mercadoria identifica-se precisamente com o texto do subitem 8443.31.11 (“De jato de tinta líquida, com largura de impressão inferior ou igual a 420 mm”), que corresponde ao seu código NCM.
 
 CONCLUSÃO
 

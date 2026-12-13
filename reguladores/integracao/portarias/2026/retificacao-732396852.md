@@ -22,4 +22,4 @@ na Epígrafe, onde se lê:
 
 PORTARIA N° 3.004, de 10 de setembro de 2026
 
-Leia- se: PORTARIA Nº 3063, de 14 de setembro de 2026.
+Leia-se: PORTARIA Nº 3063, de 14 de setembro de 2026.

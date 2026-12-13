@@ -101,7 +101,7 @@ Fls. 05 sabilidade administrativa, civil e penal do in frator.
 
 Art. 33
 
-I - julgará, a partir da exatidão, da regularidade das contas e das pessoas indicadas nos arti gos 21 e 22 desta lei, mediante tomadas de con tas levantadas pelas autoridades administrati- vas.
+I - julgará, a partir da exatidão, da regularidade das contas e das pessoas indicadas nos arti gos 21 e 22 desta lei, mediante tomadas de con tas levantadas pelas autoridades administrativas.
 
 II - julgará da legalidade das concessões iniciais concede de aposentadorias, reformas e pensões concedi das pela administração direta, com base na do cumentação do órgão concessor, independendo de sua apreciação as melhorias posteriores.
 

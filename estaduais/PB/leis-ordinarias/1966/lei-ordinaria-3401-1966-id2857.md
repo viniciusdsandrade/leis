@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Fica o Poder Executivo autorizado a abrir o crédito especial para atender aos encargos da presente Lei.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pes soa, 18 de Janeiro de 1966; ano 789 da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pes soa, 18 de Janeiro de 1966; ano 789 da Proclamação da República.
 
 КЛ

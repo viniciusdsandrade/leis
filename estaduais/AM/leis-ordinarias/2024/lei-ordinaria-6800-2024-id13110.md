@@ -29,7 +29,7 @@ DECRETA:
 
 I – informar e conscientizar os estudantes das escolas estaduais sobre o ciclo menstrual;
 
-II – estabelecer um diálogo com os pais e os responsáveis dos estudantes a fim de instruí- los sobre o ciclo menstrual;
+II – estabelecer um diálogo com os pais e os responsáveis dos estudantes a fim de instruí-los sobre o ciclo menstrual;
 
 III – promover:
 

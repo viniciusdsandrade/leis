@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 81 , de 07 de dezembro
 
-LEI N.° 4.319 Autoriza a contratação de em préstimo para financiamento de estu- dos e pesquisas de águas subterrâneas no Estado e dã outras providências.
+LEI N.° 4.319 Autoriza a contratação de em préstimo para financiamento de estudos e pesquisas de águas subterrâneas no Estado e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Poder Executivo autorizado a contrair operação de crédito de acordo com as normas operacionais da FINEP - Fi- nanciadora de Estudos e Projetos, até o valor correspondente a 83.508(oi- tenta e três mil quinhentos e oito) ORTN's, equivalentes, em outubro de 1981, a Cr$ 103.500.000 (cento e três milhões e quinhentos mil cruzei - ros), para financiamento dos Estudos e Pesquisas de Águas Subterrâneas no Estado.
+**Art. 1°** - Fica o Poder Executivo autorizado a contrair operação de crédito de acordo com as normas operacionais da FINEP - Financiadora de Estudos e Projetos, até o valor correspondente a 83.508(oitenta e três mil quinhentos e oito) ORTN's, equivalentes, em outubro de 1981, a Cr$ 103.500.000 (cento e três milhões e quinhentos mil cruzei - ros), para financiamento dos Estudos e Pesquisas de Águas Subterrâneas no Estado.
 
 **Art. 2°** - As condições de financiamento, no que respei ta ao desembolso, prazos de carência, de amortização e forma de pagamen ea do dosembolso, prazos de to, serão negociadas entre o Governo do Estado e a FINEP - Financiadora
 
-**Art. 3º** - Para garantia do financiamento de que trata a presente Lel, fica autorizado o Poder Executivo a vincular as cotas do ICM - Imposto Sobre Circulação de Mercadorias, obrigando-se a con- signar anualmente em seu orçamento, durante a vigência do contrato, os recursos necessários à amortização do principal encargo.
+**Art. 3º** - Para garantia do financiamento de que trata a presente Lel, fica autorizado o Poder Executivo a vincular as cotas do ICM - Imposto Sobre Circulação de Mercadorias, obrigando-se a consignar anualmente em seu orçamento, durante a vigência do contrato, os recursos necessários à amortização do principal encargo.
 
 **Art. 4°** - Para utilização dos recursos nas finalidades previstas por esta Lei, o Poder Executivo fica autorizado a promover a abertura dos créditos adicionais que se fizerem necessários.
 

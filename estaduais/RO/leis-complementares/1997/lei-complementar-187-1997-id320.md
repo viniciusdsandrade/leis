@@ -61,7 +61,7 @@ XI- estabelecer intercâmbio com os outros Cpnsè^hos^Estaduais de Educação e 
 
 ^o
 
-XQ - emitir parecer sobre assuntos e questões de natureza técnico- pedagógica solicitadas por instituições do sistema de ensino; ym - apreciar os regimentos e currículos dos estabelecimentos de ensino e sobre eles deliberar;
+XQ - emitir parecer sobre assuntos e questões de natureza técnico-pedagógica solicitadas por instituições do sistema de ensino; ym - apreciar os regimentos e currículos dos estabelecimentos de ensino e sobre eles deliberar;
 
 XIV - fiscalizar os estabelecimentos de ensino no que diz respeito à avaliação da qualidade de ensino oferecido;
 
@@ -125,11 +125,11 @@ III - ocupante de cargo eletivo em qualquer nível da administração pública;
 
 IV - ocupante de cargo em comissão em qualquer nível, exceto:
 
-a) o previsto na alínea "c", do inciso I, do Art. 6o desta Lei Comple- mentar;
+a) o previsto na alínea "c", do inciso I, do Art. 6o desta Lei Complementar;
 
 b) quando o cargo em comissão for exercido no próprio Conselho Estadual de Educação
 
-**Art. 8o** - O mandato de Conselheiro e de seu respectivo suplen- te,atendidos os requisitos previstos no artigo 3o desta Lei Complementar, será de seis anos, vedada a recondução no biênio seguinte ao término de cada mandato.
+**Art. 8o** - O mandato de Conselheiro e de seu respectivo suplente,atendidos os requisitos previstos no artigo 3o desta Lei Complementar, será de seis anos, vedada a recondução no biênio seguinte ao término de cada mandato.
 
 § Io - O mandato dos Conselheiros representantes de que trata o inci so I do artigo 6o desta Lei Complementar pertence à entidade representada, que poderá substituir o Conselheiro, desde que cumprido, no mínimo, um terço do mandato de cada um deles. r
 
@@ -179,7 +179,7 @@ VII - nos casos de incompatibilidade previstos no artigo 7o desta Lei Complement
 
 V|j^/ CAPITULO m DO FUNCIONAMENTO
 
-**Art. 14** - O Conselho Estadual de Educação funcionará precipuamen- te, em:
+**Art. 14** - O Conselho Estadual de Educação funcionará precipuamente, em:
 
 I - Conselho ÍMeno;
 
@@ -195,7 +195,7 @@ Art. 15-0 Conselho realizará reuniões no período e na forma a se rem fixadas 
 
 Art. 16-0 Conselho Estadual de Educação contará com um corpo técnico, jurídico e administrativo de apoio às atividades e ações de sua competência, com pessoal cedido pelo Sistema Estadual de Administração, principalmente a decretaria de Es tado da Educação, atendidos os requisitos estabelecidos no Anexo A e cargos em comissão efunções gratificadas constantes do Anexo B, integrantes desta Lei Complementar.
 
-Art. 17-0 Conselho Estadual de Educação. divulgarâ\bimestralmen- te, os atos deliberativos de sua competência, encaminhando relatórios â& unidades anh§ das instituições públicas e, em especial, à Comissão de Educação do^vPoder^e^láuwEstai osatos normativos. \^
+Art. 17-0 Conselho Estadual de Educação. divulgarâ\bimestralmente, os atos deliberativos de sua competência, encaminhando relatórios â& unidades anh§ das instituições públicas e, em especial, à Comissão de Educação do^vPoder^e^láuwEstai osatos normativos. \^
 
 T
 

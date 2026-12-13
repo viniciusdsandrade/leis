@@ -486,7 +486,7 @@ II - de órgão ou entidade participante para órgão ou entidade não participa
 
 I - antes de formalizado o contrato, o órgão ou entidade participante identificar que a sua demanda inscrita na Ata de Registro de Preços (ARP) é insuficiente para atendimento de suas necessidades ao longo da vigência do contrato a ser estabelecido com o fornecedor beneficiário da Ata de Registro de Preços (ARP); ou
 
-II - após formalizada a contratação, o quantitativo contratado pelo órgão ou entidade participante com o fornecedor beneficiário da Ata de Registro de Preços (ARP) mostrar- se insuficiente para atender suas necessidades ao longo da vigência contratual, demonstrado, nos autos do requerimento ao órgão ou entidade gerenciador(a), a iminência de desabastecimento do bem ou a descontinuidade do serviço, potencialmente causadores de dano à Administração Pública estadual.
+II - após formalizada a contratação, o quantitativo contratado pelo órgão ou entidade participante com o fornecedor beneficiário da Ata de Registro de Preços (ARP) mostrar-se insuficiente para atender suas necessidades ao longo da vigência contratual, demonstrado, nos autos do requerimento ao órgão ou entidade gerenciador(a), a iminência de desabastecimento do bem ou a descontinuidade do serviço, potencialmente causadores de dano à Administração Pública estadual.
 
 **§ 1º** Para fins do disposto no caput deste artigo, competirá ao órgão ou entidade gerenciador(a) promover a análise de viabilidade do requerimento de adicional de demanda e a comunicação do aceite do requerimento ao órgão ou entidade requerente.
 

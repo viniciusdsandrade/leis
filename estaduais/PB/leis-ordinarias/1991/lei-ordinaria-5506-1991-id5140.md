@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 506 , de 18 de novembro de 19 91
 
-Reconhece de utilidade pública o INS- TITUTO "OTÃVIO OUTRA" DE ASSIST:ll:NCIA, PROTEÇÃO E EDUCAÇÃO, e dá outras pro- vidências.
+Reconhece de utilidade pública o INSTITUTO "OTÃVIO OUTRA" DE ASSIST:ll:NCIA, PROTEÇÃO E EDUCAÇÃO, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
 **Art. 10** - "Fica reconhecida de utilidade pública o INSTITUTO "OTÃVIO OUTRA" DE ASSIST:ll:NCIA, PROTEÇÃO E EDUCAÇÃO, com se de e foro no município de MALTA, neste Estado".
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revoga-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 18 de novembro de 1991; 1030 da Proclamação da República •
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de novembro de 1991; 1030 da Proclamação da República •
 
 .(2.:--.... CÍCERO DE GOVERNADOR
 

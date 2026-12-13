@@ -25,6 +25,6 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 29** - O imóvel reverterá ao patrimônio do Estado na hipótese de extinção do referido serviço.
 
-**Art. 30** - Revogam-se as disposições en contrá rio. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 29 de novembro de 1955, 678 da Proclamação da Re- pública.
+**Art. 30** - Revogam-se as disposições en contrá rio. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 29 de novembro de 1955, 678 da Proclamação da República.
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 18-dezembro-1925

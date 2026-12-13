@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140441
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140441/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140441"
-sha256_texto: "cc9da2a9ca9e82ef4072b69e76a728931ffd3ceb45201cd7f66f7d49071d7d8a"
+sha256_texto: "18a7a7040973a2ac304741871a11164cb9d7cb024f672b1539f94e2b657ee6f3"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Disit/SRRF04 nº 4035, de 9 de setembro de 2024
@@ -449,7 +449,7 @@ II - esteja sujeita à apuração anual do IRPJ e da CSLL, o benefício fiscal d
 
 III - apure o IRPJ e a CSLL pela sistemática do lucro presumido ou arbitrado, não serão computadas na determinação da base de cálculo, para fins de aplicação do disposto no inciso II do caput do art. 5º, somente as receitas auferidas no período de que trata o caput.
 
-**§ 2º** Para fins de cálculo da Contribuição para o PIS/Pasep e da Cofins, o benefício fiscal aplica- se somente às receitas do período de que trata o caput.
+**§ 2º** Para fins de cálculo da Contribuição para o PIS/Pasep e da Cofins, o benefício fiscal aplica-se somente às receitas do período de que trata o caput.
 
 (...)
 

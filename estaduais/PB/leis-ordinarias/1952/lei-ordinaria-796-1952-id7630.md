@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 LEI Nº 796 de 10 de outubro de 1952 a abertura do crédito es- Autoriza pecial de G$ 60.000,00 para fins que es pecifica.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Begislativo decreta e eu sanciono a seguinte Lei: Artigo úrico - Fica o Executivo autorizado a a - brir o crédito especial de M$ 60.000,00 (sessenta mil cruzeiros) , destinado ao pagamento das despesas de hospedagem oficial de perso- nalidades de relêvo e comissoes representativas de entidades coleti vas, que visitaram a Paraíba, no corrente exercício. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 10 de outubro de 1952; 642 da Proclamaçao da República . JOSE AMERICO Joao Jurema (Publicada no "Diário Oficial" de 12.10.52).
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Begislativo decreta e eu sanciono a seguinte Lei: Artigo úrico - Fica o Executivo autorizado a a - brir o crédito especial de M$ 60.000,00 (sessenta mil cruzeiros) , destinado ao pagamento das despesas de hospedagem oficial de personalidades de relêvo e comissoes representativas de entidades coleti vas, que visitaram a Paraíba, no corrente exercício. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 10 de outubro de 1952; 642 da Proclamaçao da República . JOSE AMERICO Joao Jurema (Publicada no "Diário Oficial" de 12.10.52).
 
 LEI Nº 797 de 10 de outubro de 1952 Amplia o Quadro de Despachantes Estaduais.
 

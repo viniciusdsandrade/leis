@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DA PARAIBA
 
-LEI N. 280, de 15 de DEZEMBRO de 1948 Abre o crédfto de $ 100,000,00, destinado a ins- talaçao de um Colegio em Souza.
+LEI N. 280, de 15 de DEZEMBRO de 1948 Abre o crédfto de $ 100,000,00, destinado a instalaçao de um Colegio em Souza.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 

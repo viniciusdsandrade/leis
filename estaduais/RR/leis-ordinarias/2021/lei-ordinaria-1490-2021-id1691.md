@@ -263,11 +263,11 @@ I - 5% (cinco por cento) ao servidor que concluir ou tiver concluído o curso de
 
 II - 10% (dez por cento) ao servidor que concluir ou tiver concluído o curso de graduação, na modalidade bacharelado ou licenciatura plena, comprovado por meio de diploma devidamente reconhecido pelo Ministério da Educação;
 
-III - 15% (quinze por cento) ao servidor que concluir ou tiver concluído, com aproveitamento, curso de pós- graduação em sentido amplo, comprovado por meio de certificado, devidamente reconhecido pelo Ministério da Educação e com carga horária mínima de 360 (trezentas e sessenta) horas-aula;
+III - 15% (quinze por cento) ao servidor que concluir ou tiver concluído, com aproveitamento, curso de pós-graduação em sentido amplo, comprovado por meio de certificado, devidamente reconhecido pelo Ministério da Educação e com carga horária mínima de 360 (trezentas e sessenta) horas-aula;
 
 IV - 20% (vinte por cento) ao servidor que concluir ou tiver concluído, com aproveitamento, pós-graduação em nível de mestrado, comprovado por meio de título ou certificado, devidamente reconhecido pelo Ministério da Educação;
 
-V - 25% (vinte e cinco por cento) ao servidor que concluir ou tiver concluído, com aproveitamento, pós- graduação em nível de doutorado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação.
+V - 25% (vinte e cinco por cento) ao servidor que concluir ou tiver concluído, com aproveitamento, pós-graduação em nível de doutorado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação.
 
 **§ 1°** Em nenhuma hipótese o servidor perceberá, cumulativamente, mais de um dentre os adicionais previstos neste artigo.
 

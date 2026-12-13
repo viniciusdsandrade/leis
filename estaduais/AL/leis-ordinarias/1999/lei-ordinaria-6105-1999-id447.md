@@ -19,7 +19,7 @@ ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribuições que lhe confere o parágrafo 69 do ar tigo 89 da Constituição Estadual, Promulga a seguinte Lei:
 
-LEI Nº 6105 de 22 de junho de 1999 DISPÕE SOBRE A CRIAÇÃO DA COMARCA DE CAMPESTRE E DA PROVIDENCIAS CORRELA- TAS.
+LEI Nº 6105 de 22 de junho de 1999 DISPÕE SOBRE A CRIAÇÃO DA COMARCA DE CAMPESTRE E DA PROVIDENCIAS CORRELATAS.
 
 **Art. 1º** - Fica criada a Comarca de Campestre, de primeira entrância, com sede na cidade de mesma denominação, que pas sará a compor a 12a Circunscrição Judiciária do Estado de Alagoas.
 
@@ -27,6 +27,6 @@ LEI Nº 6105 de 22 de junho de 1999 DISPÕE SOBRE A CRIAÇÃO DA COMARCA DE CAMP
 
 Lei abrangerá os territórios dos Municípios de Campestre, Jacuípe e Jundiá, estes dois últimos constituídos em 10 e 20 Distritos Judiciá rios, respectivamente.
 
-**Art. 3º** - A instalação da Comarca ora criada proce- der-se-á observada a disciplina dos arts. 102 e 103 da lei nº 6.020, de 02 de junho de 1998.
+**Art. 3º** - A instalação da Comarca ora criada proceder-se-á observada a disciplina dos arts. 102 e 103 da lei nº 6.020, de 02 de junho de 1998.
 
-**Art. 40** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTA- DO DE ALAGOAS, em Maceió, 22 de junho de 1999. Dep.ZIANE COSTA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ATAGOAS, em Maceió, 22 de jupho de 1999. JOTA DUARTE Diretor Geral
+**Art. 40** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 22 de junho de 1999. Dep.ZIANE COSTA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ATAGOAS, em Maceió, 22 de jupho de 1999. JOTA DUARTE Diretor Geral

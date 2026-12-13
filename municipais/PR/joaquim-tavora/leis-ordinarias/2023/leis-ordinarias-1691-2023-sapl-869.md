@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.joaquimtavora.pr.leg.br/norma/869"
 fonte_texto: "https://sapl.joaquimtavora.pr.leg.br/media/sapl/public/normajuridica/2023/869/lei_1.691_-_protocolo_de_acesso_e_controle_saude.pdf"
 sha256_fonte: "2b74b06873ef185ee28002f71ae90772c513250c78631244516e1626d56fcf5e"
-sha256_texto: "b50f140a31003fffdea66ef50628ec36942029ae122f29bbffdfe514eb2e2fd5"
+sha256_texto: "bac209872eb73d26c37046ac780aed1aa3c2974475828192e8f056c18972c901"
 baixado_em: "2026-10-20"
 ---
 
@@ -87,7 +87,7 @@ II - Notas fiscais descrevendo quantidade e tipo do exame (ex. Ultrassom/ raio-x
 
 **Art. 14.** O Secretário de Saúde deverá ter registrado todos os dados que envolvam os gastos com a realização dos exames médicos, ficando a cargo da Secretaria de Saúde o arquivo dos documentos suportes e o ateste da liquidação da despesa para pagamento.
 
-**Art. 15.** Esta Lei entrará em vigor na data de sua publicação, revogando- se as disposições em contrário.
+**Art. 15.** Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 Joaquim Távora, em 20 de setembro de 2023.
 

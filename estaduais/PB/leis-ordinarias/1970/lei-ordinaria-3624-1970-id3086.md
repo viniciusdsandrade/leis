@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOYERNO DA PARAIBA
 
-LEI N.° 3.624 , de 24 de agôsto de 19 70 reconhece de utilidade pública a Sociedade Civil "Dos Amigos do Bairro San dra Cavalcanti, com séde en Campina Gran- de, Istado da Paraíba.
+LEI N.° 3.624 , de 24 de agôsto de 19 70 reconhece de utilidade pública a Sociedade Civil "Dos Amigos do Bairro San dra Cavalcanti, com séde en Campina Grande, Istado da Paraíba.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica reconhecida de utilidade pública a Sociedade Civil "Dos Amigos do Bairro Sandra Cavalcanti", com sede em Campina Grande, Estado da Poraíba.
 

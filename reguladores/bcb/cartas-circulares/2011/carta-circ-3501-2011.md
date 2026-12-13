@@ -22,7 +22,7 @@ Divulga instruções sobre o cadastramento de dados e informações de compras d
 
 Tendo em vista as disposições do MCR 4-1-16-"d", MCR 4-5-11- "d" e MCR 9-7-2, comunicamos que os dados e informações referentes às compras de produtos vinculadas a Empréstimos do Governo Federal - EGF (MCR 4-1-16-"c"), a Linha Especial de Crédito - LEC (MCR 4-5-11-"a", "b" e "c") e a Financiamento para Aquisição de Café - FAC (MCR 9-7-1- "j") devem ser registrados no sistema Registro Comum de Operações Rurais (Recor), em conformidade com a orientação desta carta- circular:
 
-I - a operação de compra de produto vinculada a EGF, a LEC ou a FAC deve ser tratada como operação de subempréstimo (cédula- filha) e identificada por meio de código específico, conforme relação divulgada pelo Comunicado nº 20.814, de 30 de março de 2011, recomendando-se especial atenção para as disposições do inciso III, alíneas "a" e "g", deste item;
+I - a operação de compra de produto vinculada a EGF, a LEC ou a FAC deve ser tratada como operação de subempréstimo (cédula-filha) e identificada por meio de código específico, conforme relação divulgada pelo Comunicado nº 20.814, de 30 de março de 2011, recomendando-se especial atenção para as disposições do inciso III, alíneas "a" e "g", deste item;
 
 II - os dados e informações devem ser cadastrados no Recor pelas instituições financeiras concedentes dos respectivos financiamentos, com base em relações que lhes devem ser fornecidas pelos beneficiários das operações de crédito, relativamente a todas as operações da espécie contratadas a partir de 1º de julho de 2011;
 

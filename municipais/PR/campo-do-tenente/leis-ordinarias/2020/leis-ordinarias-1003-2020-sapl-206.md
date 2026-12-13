@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campodotenente.pr.leg.br/norma/206"
 fonte_texto: "https://sapl.campodotenente.pr.leg.br/media/sapl/public/normajuridica/2020/206/publicacao_diario_oficial_-_projeto_de_lei_013.pdf"
 sha256_fonte: "0796df86366ba029b6b46d99c3502269baf5a6705c31b6fefebb577b39934059"
-sha256_texto: "9548fbcdae56319811001ad082f87b7a88453147732e2545f02152cc13eb2c3c"
+sha256_texto: "350483173b27dab631483d242cbacb2d1b9aeae418c3dbf49a7f8e66a2ec319e"
 baixado_em: "2026-10-20"
 ---
 
@@ -49,7 +49,7 @@ VI – preservar, proteger e aperfeiçoar os espaços destinados às manifestaç
 
 VII – mobilizar a sociedade, mediante a adoção de mecanismos que lhe permitam, por meio de ação comunitária, assumir corresponsabilidade pela iniciativa e sustentação das manifestações e projetos artístico-culturais;
 
-VIII – promover a descentralização das ações artístico- culturais do Município, estendendo o circuito e os aparelhos culturais a toda a municipalidade;
+VIII – promover a descentralização das ações artístico-culturais do Município, estendendo o circuito e os aparelhos culturais a toda a municipalidade;
 
 IX – fortalecer o meio cultural de Campo do Tenente, promovendo a formação de público exigente e participativo, desenvolvendo condições para artistas, técnicos e produtores aperfeiçoarem seus trabalhos no Município;
 
@@ -59,7 +59,7 @@ XI – assegurar a interação da cultura com outras áreas;
 
 XII – centralizar a organização de eventos culturais e demais datas festivas Municipais, Estaduais e Federais no Departamento de Cultura;
 
-XIII – promover a fruição de recursos financeiros e mecanismos financeiros à consecução de projetos artístico- culturais;
+XIII – promover a fruição de recursos financeiros e mecanismos financeiros à consecução de projetos artístico-culturais;
 
 XIV – assegurar a interação da Cultura com outras áreas da gestão pública.
 
@@ -121,7 +121,7 @@ II – 01 (um) Representante da Sociedade Civil Organizada;
 
 III – 01 (um) Representante da Poder Executivo;
 
-**§ 1º** A representação das instituições e segmentos que compõem o Conselho Municipal de Cultura dar-se-á por 01 (um) membro titular e 01 (um) suplente, eleitos pelos setores correspondentes para o mandato de 02 (Dois) anos, permitindo- se a recondução por igual período.
+**§ 1º** A representação das instituições e segmentos que compõem o Conselho Municipal de Cultura dar-se-á por 01 (um) membro titular e 01 (um) suplente, eleitos pelos setores correspondentes para o mandato de 02 (Dois) anos, permitindo-se a recondução por igual período.
 
 **§ 2º** Na ocorrência de irrepresentatividade da categoria, os membros deveram ser nomeados pelo Poder Executivo.
 

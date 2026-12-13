@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2843/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2843/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2843"
-sha256_texto: "b2d097325ae9f3c1dc257a7514e135fc3a861cc352748971179f8d09bf9c3a11"
+sha256_texto: "88509ec4a004341b29d9d314de0de92af6f5495ef0b01619266efb96cf6f2ea5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Coana nº 146, de 24 de junho de 1994
@@ -53,7 +53,7 @@ O COORDENADOR-GERAL DO SISTEMA DE CONTROLE ADUANEIRO-SUBSTITUTO, no uso de suas 
 
 1\. TABELA DE REMUNERAÇÃO DE LAUDOS OU PARECERES TÉCNICOS:
 
-1.1 Verificação, identificação ou caracte- rização de máquinas, motores, equipa-, mentos componentes, instrumentos, par- tes, peças e outros, quando homogêneos.... URV 83,61
+1.1 Verificação, identificação ou caracterização de máquinas, motores, equipa-, mentos componentes, instrumentos, partes, peças e outros, quando homogêneos.... URV 83,61
 
 1.2 Nos casos do subitem 1.1, quando desmontados................................ URV 129,21
 

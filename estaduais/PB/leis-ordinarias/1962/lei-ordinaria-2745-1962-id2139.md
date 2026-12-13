@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.745 , de 2 de de 19 62 Janeiro Autoriza o Governo do Estado a construir casa residencial desti- nada à moradia do Juiz de Direito , nas Comarcas de primeira e segunda entrancias.
+LEI N. 2.745 , de 2 de de 19 62 Janeiro Autoriza o Governo do Estado a construir casa residencial destinada à moradia do Juiz de Direito , nas Comarcas de primeira e segunda entrancias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial necessário à construção, nas Comar- cas de primeira e segunda entrâncias, da casa residencialdes tinada a moradia do Juiz de Direito.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial necessário à construção, nas Comarcas de primeira e segunda entrâncias, da casa residencialdes tinada a moradia do Juiz de Direito.
 
 **Art. 2º** - O Govêrno do Estado promoverá convê - nios com as Prefeituras Municipais, que se obrigarão a doar uma área encravada no perímetro urbano, nunca inferior a vin te metros de frente por quarenta de fundos, nas respectivas sédes de Comarcas.
 
@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo, decreta
 
 **Parágrafo único** - As casas residenciais dos ma gistrados terão modélo uniforme e nao poderão ser ocupadas,
 
-GOVÊRNO DA PARAÍBA - 2 - sob qualquer hipótese ou pretexto, por terceiros ou particula- res, mesmo no periodo de recesso forense.
+GOVÊRNO DA PARAÍBA - 2 - sob qualquer hipótese ou pretexto, por terceiros ou particulares, mesmo no periodo de recesso forense.
 
 **Art. 42** - Os benefícios constantes da presente Led serão deferidos, exclusivamente, por intermédio do Montepio do Estado, obedecida a legislação que rege esta instituição.
 

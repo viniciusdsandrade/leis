@@ -109,7 +109,7 @@ Parágrafo Único - 0 presidente, vice-presidente e se cretário geral represent
 
 serão estabelecidas em seu regimento interno aprovado trinta dias após sua instalação.
 
-**Art. 82** - A destituição de qualquer conselheiro poderá o- correr por infrigência de dispositivo legal e ou regimental.
+**Art. 82** - A destituição de qualquer conselheiro poderá ocorrer por infrigência de dispositivo legal e ou regimental.
 
 Art. 92-0 Conselho ficará vinculado ao Gabinete do Gover nador.
 

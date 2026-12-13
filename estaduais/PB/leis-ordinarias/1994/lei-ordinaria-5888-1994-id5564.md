@@ -23,7 +23,7 @@ CIAS.
 
 o GOV ERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta c eu sa nciono a seguinte Lei:
 
-Art. lQ - Fica criado o Municipio de Riachão, des- membrado do Municipio de Araruna, tendo por sede o povoado de igual nome, elevado à cate goria de cidade.
+Art. lQ - Fica criado o Municipio de Riachão, desmembrado do Municipio de Araruna, tendo por sede o povoado de igual nome, elevado à cate goria de cidade.
 
 **Parágrafo único** - O Municipio de Riachão tem os seguintes limites:
 
@@ -31,7 +31,7 @@ I - Ao Norte , com o Municipio de Tacima;
 
 11 - Ao Sul, com Riacho da Areia e propriedade de Umburana;
 
-111 - A Oeste, limit e s da Fazenda Jirau, em linha reta até às Peladas, divisa das Fazendas Cacimba do Gado-Querido, seguindo em direção a o Municipio de Tacima, pelas localidades Gr~ ta da Fôrca e Barro Vermelho, sempre obedecendo limites da Fazen- da Cacimba do Gado até a fa z enda Grossos, seguindo a estrada as- fáltica até os limites com o Municrpio de Tacima;
+111 - A Oeste, limit e s da Fazenda Jirau, em linha reta até às Peladas, divisa das Fazendas Cacimba do Gado-Querido, seguindo em direção a o Municipio de Tacima, pelas localidades Gr~ ta da Fôrca e Barro Vermelho, sempre obedecendo limites da Fazenda Cacimba do Gado até a fa z enda Grossos, seguindo a estrada asfáltica até os limites com o Municrpio de Tacima;
 
 IV - A Leste, Riacho da Areia que limita o Munici pio de Riachão a Dona Inês.
 
@@ -39,11 +39,11 @@ IV - A Leste, Riacho da Areia que limita o Munici pio de Riachão a Dona Inês.
 
 Comarca de Araruna.
 
-**Art. 30** - A instalação do Município dar-se-á em 10 de janeiro , com a posse do Prefeito, Vice-Prefeito e Vereado- res, eleitos em pleito d i reto e simultâne o com os demais municípios do País.
+**Art. 30** - A instalação do Município dar-se-á em 10 de janeiro , com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito d i reto e simultâne o com os demais municípios do País.
 
 Art . 40 - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 50** - Revogam-se as disposiçõps em con- trário.
+**Art. 50** - Revogam-se as disposiçõps em contrário.
 
 PALAcIO DO GOVERNO DO ESTADO DA PARAtBA, em João Pessoa, 29de abril de 1994;1060 da Proclamação da República.
 

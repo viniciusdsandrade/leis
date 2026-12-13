@@ -21,7 +21,7 @@ LEI N. 920, de 9 de setembro Considera de utilidade públi ca a Escola Profissio
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica considerada como do utilidade pública a Escola Profissional "Francisco Leandro", recentemente fun- dada na cidade de Santa Luzia, dêste Estado.
+**Art. 18** - Fica considerada como do utilidade pública a Escola Profissional "Francisco Leandro", recentemente fundada na cidade de Santa Luzia, dêste Estado.
 
 **Art. 20** - A presente Lei entrora en vigor a partir da data de sua publicação, revogadas as disposições en contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de setembro de 1953; 650 da Proclamação da República. Foi Femente de hina
 

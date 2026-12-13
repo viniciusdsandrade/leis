@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.fortaleza.ce.leg.br/norma/14057"
 fonte_texto: "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2024/14057/emlom_023-2024.pdf"
 sha256_fonte: "4d55e1b984ec6367d54b606d1e968ce9e8c796a3a578f9f1a748cf2e6eb545e0"
-sha256_texto: "94af0d4424383a3535fc1c0e4ebc158a31a829843d6bb75878600164dc282070"
+sha256_texto: "e6cba337a32d34bbd7411a9c8aa871308aa35ed62ec884cc1341013911027527"
 baixado_em: "2026-10-15"
 ---
 
@@ -31,7 +31,7 @@ IX - acesso universal e igualitário à internet."
 
 **Art. 2º** Fica alterado o inciso XIX do art. 32 da Lei Orgânica do Município de Fortaleza, passando esse a vigorar com a seguinte redação: "Art. 32.
 
-XIX - fixar, para viger na legislatura subsequente, o subsídio dos Vereadores, observada, para esses, a razão de no máximo 75% (setenta e cinco por cento) daquele estabelecido, em espécie, para os Deputados Estaduais e respeitadas as condições da Constituição federal, considerando- se mantido o subsídio vigente, na hipótese de não se proceder a respectiva monetário conforme fixação na época própria, atualizado o valor, estabelecido em lei municipal específica."
+XIX - fixar, para viger na legislatura subsequente, o subsídio dos Vereadores, observada, para esses, a razão de no máximo 75% (setenta e cinco por cento) daquele estabelecido, em espécie, para os Deputados Estaduais e respeitadas as condições da Constituição federal, considerando-se mantido o subsídio vigente, na hipótese de não se proceder a respectiva monetário conforme fixação na época própria, atualizado o valor, estabelecido em lei municipal específica."
 
 Página 1 de 2
 

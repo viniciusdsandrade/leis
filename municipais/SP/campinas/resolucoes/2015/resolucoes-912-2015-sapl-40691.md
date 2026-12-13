@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MESA DIRETORA"
 fonte: "https://sapl.campinas.sp.leg.br/norma/40691"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/40691/40691_texto_integral.pdf"
 sha256_fonte: "c0f771dcde07e02df7a9bc82421e11f2a31e62ed3640408e387fe2e2e3c197b3"
-sha256_texto: "220d2e9f826dee214c3ffcb06f8ef5023bdcf7f22a362a0c43271a920e45f7c9"
+sha256_texto: "99af8da21b0a49c52ab7498ead5975742ded55be3ff6408351d5ded3c6aa5ba8"
 baixado_em: "2026-10-30"
 ---
 
@@ -95,7 +95,7 @@ casos através de formulário padronizado, sendo permitido o requerimento de ape
 
 **§ 2º** Não serão admitidos pedidos feitos através de envio direto de mensagem eletrônica (e-mail), sem o uso do formulário referido neste artigo.
 
-**Art. 11.** Constatando a Ouvidoria que a informação solicitada está disponível no Portal da Transparência, deverá responder imediatamente ao interessado por e- mail, que conterá, sempre que possível, o link para a informação desejada.
+**Art. 11.** Constatando a Ouvidoria que a informação solicitada está disponível no Portal da Transparência, deverá responder imediatamente ao interessado por email, que conterá, sempre que possível, o link para a informação desejada.
 
 ##### Seção III Do Atendimento Presencial
 

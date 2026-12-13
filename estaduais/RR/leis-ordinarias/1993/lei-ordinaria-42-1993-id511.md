@@ -169,9 +169,9 @@ a) 0 Secretário de Estado de Obras e Serviços Pú blicos, seu Presidente;
 
 b) Um representante da Secretaria de Planejamento, Indústria e Comércio;
 
-c) Um representante da Secretaria de Estado da Fa- zenda;
+c) Um representante da Secretaria de Estado da Fazenda;
 
-d) Um representante da Companhia de Desenvolvimen- to de Roraima S.A.;
+d) Um representante da Companhia de Desenvolvimento de Roraima S.A.;
 
 e) Um representante do Conselho Regional! de Enge nharia e Arquitetura;
 
@@ -223,7 +223,7 @@ art. 12.
 
 **Art. 15** - Os membros do Conselho Rodoviário jEstadual perceberão uma gratificação por sessão a que comparecerem, até o máxi mo de 5 (cinco) sessões mensais, cujo valor será de acordo com as dis posições vigentes no Estado para os órgãos colegiados da administração pública.
 
-**Art. 16** - Ao Diretor-Geral do DER/RR cabe a supervisão, a coordenação, o controle e a direção geral do Departamento, competindo- lhe especificamente:
+**Art. 16** - Ao Diretor-Geral do DER/RR cabe a supervisão, a coordenação, o controle e a direção geral do Departamento, competindo-lhe especificamente:
 
 I - dirigir, orientar, controlar e coordenar as atividades do Departamento, em consonância com a política estadual e federal de transportes rodoviários; . » i
 
@@ -281,7 +281,7 @@ Parágrafo Onico - A delegação de competência grevista no item IV deste artig
 
 Art. 17-0 Cargo de Diretor-Geral será provido em comis são por Engenheiro Civil de reconhecida competência e idoneidade, de livre escolha do Governador do Estado.
 
-**Art. 18** - Nas faltas e impedimentos do Diretor -Geral es- te será substituído pelo Diretor de Obras e"Operações ou por outro Dire tor previamente designado pelo Diretor-Geral.
+**Art. 18** - Nas faltas e impedimentos do Diretor -Geral este será substituído pelo Diretor de Obras e"Operações ou por outro Dire tor previamente designado pelo Diretor-Geral.
 
 **Art. 19** - Os cargos de Diretor de área serão providos em comissão, por indicação do Diretor-Geral e nomeação do Governador do Ejs tado. !
 
@@ -303,7 +303,7 @@ IV - do produto de aluguéis e rendimentos de bens patrimoniais do DER/RR;
 
 V - do produto de multas por infrações ao Código Nacional de Trânsito cometidas nas estradas estaduais;
 
-VI - do produto de multas e cobrança de taxas de- correntes da exploração do transporte coletivo de passageiros;
+VI - do produto de multas e cobrança de taxas decorrentes da exploração do transporte coletivo de passageiros;
 
 VII - do produto de serviços explorados nos termi nais rodoviários;
 
@@ -361,7 +361,7 @@ CAPÍTULO VjIII
 
 DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 
-Art. 29-0 Governador do Estado poderá autorizar o DER/RR a realizar operações de crédito com estabelecimentos de crédi- tos nacionais e estrangeiros, de acordo com a legislação em vigor.
+Art. 29-0 Governador do Estado poderá autorizar o DER/RR a realizar operações de crédito com estabelecimentos de créditos nacionais e estrangeiros, de acordo com a legislação em vigor.
 
 " r
 

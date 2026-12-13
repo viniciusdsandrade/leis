@@ -399,7 +399,7 @@ V - valor do precatório a ser pago, atualizado até 1° de julho de 2018.
 
 **Art. 36.** As transferências voluntárias de recursos do Estado, consignadas na Lei Orçamentária e seus créditos adicionais para os Municípios, a título de cooperação, auxílio ou assistência financeira, dependerão da comprovação, por parte da Unidade beneficiada, no ato da assinatura do instrumento original, de que se encontra em conformidade com o disposto no artigo 25 da Lei Complementar Federal n° 101, de 4 de maio de 2000, do art. 116 da Lei n° 8.666/1993 e suas alterações e no Decreto n° 19.850 - E, de 3 de novembro de 2015.
 
-**§ 1°** A contrapartida do Município deverá ser financeira, será estabelecida em termos percentuais do valor previsto no instrumento de transferência voluntária, considerando- se a capacidade financeira da Unidade beneficiada tendo como limite mínimo 2% (dois por cento) do valor total pactuado.
+**§ 1°** A contrapartida do Município deverá ser financeira, será estabelecida em termos percentuais do valor previsto no instrumento de transferência voluntária, considerando-se a capacidade financeira da Unidade beneficiada tendo como limite mínimo 2% (dois por cento) do valor total pactuado.
 
 **§ 2°** As transferências voluntárias aos municípios, a título de cooperação, auxílio ou assistência financeira, serão realizadas mediante convênio, acordo ou outro ajuste assemelhado nos termos do Decreto n° 19.850-E, de 3 de novembro de 2015.
 
@@ -593,7 +593,7 @@ VI - fomento às microempresas e empresas de pequeno porte com capital de giro, 
 
 VII - apoio financeiro a empreendimentos que desejam se implantar em Roraima, mediante fomento e financiamento das novas instalações;
 
-VIII - apoio financeiro à aquisição de veículos novos, tipo táxi, ônibus, micro- ônibus e vans, com a finalidade de transporte de passageiros;
+VIII - apoio financeiro à aquisição de veículos novos, tipo táxi, ônibus, micro-ônibus e vans, com a finalidade de transporte de passageiros;
 
 Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-1395 - Telefax: (95) 3623 3623
 
@@ -1133,7 +1133,7 @@ ASSEMBLEIA LEGISLATIVA 1)0 ESTADODE RORAIMA Oir) ".-kmazônia: Patrimônio dos B
 
 Portanto, esse resultado no tocante ao ICMS deveu-se ao melhor planejamento e controle dentro do Departamento de Receita/SEFAZ, : epecificamente nas Divisões de Fiscalização e Mercadoria em Trânsito.
 
-Quando considerado o valor realizado com a p evisão inicial da receita, observa- se o atingimento da meta.
+Quando considerado o valor realizado com a p evisão inicial da receita, observa-se o atingimento da meta.
 
 e) Meta 5 — Reforma do Estado, Ajuste Patrimonial e Alienação de Ativos
 
@@ -1225,6 +1225,6 @@ Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-13951- Telefax: (95) 3
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO I)E R(.)RATIVL4 "Amazónia: Patrimônio dos Brasileiros
 
-Considerando o acima exposto, o Governo d Estado de Roraima requer valer- se da regra contida no inciso IV do Parágrafo Único do Art. 26 da Medida Provisória n° 2.192- 70, de 24 de agosto de 2001, a avaliação que conclua pelo descumprimento das metas e compromissos poderá ser revista pelo Ministro de Estado da Fazenda, para todos os efeitos, à vista de justificativa fundamentada pelo Estado.
+Considerando o acima exposto, o Governo d Estado de Roraima requer valer-se da regra contida no inciso IV do Parágrafo Único do Art. 26 da Medida Provisória n° 2.192- 70, de 24 de agosto de 2001, a avaliação que conclua pelo descumprimento das metas e compromissos poderá ser revista pelo Ministro de Estado da Fazenda, para todos os efeitos, à vista de justificativa fundamentada pelo Estado.
 
 Praça do Centro Cívico, 202 — Centro - Fone (95) 3623-139 - Telefax: (95) 3623-3623

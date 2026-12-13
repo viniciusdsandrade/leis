@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei10213.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10213/2011"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7630d6abcb0130e1b45aef0011"
 sha256_fonte: "b445148dcb5385592449a8fb2312832ca6409dcaf38cedeef7d8b3f5da2595e6"
-sha256_texto: "80ba44908cfb56aec85336278b0cee25833eaa6f49384bcd76619f6c94c1a3c0"
+sha256_texto: "9812339592aab03aad9c8c50f210a88f53dd08d379717907f36b605e539a3821"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -103,7 +103,7 @@ XVII - disponibilizar informações na rede mundial de computadores para preveni
 
 **Art. 7º** - A Secretaria Municipal de Educação deverá disponibilizar serviço de atendimento telefônico para receber denúncias de bullying.
 
-**Art. 8º** - Para a implementação do Programa de que trata esta Lei, cada escola criará uma equipe multidisciplinar, com a participação da comunidade escolar, podendo contar com apoio da Guarda Municipal de Belo Horizonte, para promover atividades didáticas, informativas, de orientação e prevenção, observando- se os princípios da justiça restaurativa.
+**Art. 8º** - Para a implementação do Programa de que trata esta Lei, cada escola criará uma equipe multidisciplinar, com a participação da comunidade escolar, podendo contar com apoio da Guarda Municipal de Belo Horizonte, para promover atividades didáticas, informativas, de orientação e prevenção, observando-se os princípios da justiça restaurativa.
 
 **Parágrafo único** - As instituições a que se refere esta Lei deverão fazer o preenchimento da ficha de notificação, suspeita ou confirmação de prática de bullying e adotar os procedimentos necessários especificados pela Secretaria Municipal de Educação.
 

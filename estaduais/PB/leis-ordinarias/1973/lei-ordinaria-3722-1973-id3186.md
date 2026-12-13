@@ -21,6 +21,6 @@ LEI N.º 3.722 , de 15 de outubro Reconhece de Utilidade Pública a Fundação F
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1°** - Fica reconhecida de Utilidade Pública, a Fundação Francisco Mascarenhas, da cidade de Patos, mantenedora das Faculdades de Filosofia, Ciências e Letras, Economia e Agro- -Veterinária, criadora do Instituto de Pesquisas e do Departamen- to de Ajuda e Assistência à Cultura Técnica de Patos.
+**Art. 1°** - Fica reconhecida de Utilidade Pública, a Fundação Francisco Mascarenhas, da cidade de Patos, mantenedora das Faculdades de Filosofia, Ciências e Letras, Economia e Agro- -Veterinária, criadora do Instituto de Pesquisas e do Departamento de Ajuda e Assistência à Cultura Técnica de Patos.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 15 de outubro de 1973; 85º da Proclamação da República. Ern

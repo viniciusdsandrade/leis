@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136257
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136257/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136257"
-sha256_texto: "441365a948343ccf5ba796396c24edac148be812c934b8567986b6cc3387c2c9"
+sha256_texto: "04fe215be4b321efe4d2daf31a365063806fee0aebd6df34c4b43c4bde0e02fa"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Disit/SRRF04 nº 4006, de 21 de fevereiro de 2024
@@ -228,7 +228,7 @@ c) quaisquer estabelecimentos com fins exclusivos de armazenagem;
 
 d) outro estabelecimento da mesma empresa daquela onde se tiver processado a industrialização;
 
-II - amônia, uréia, sulfato de amônio, nitrato de amônio, nitrocálcio, MAP (mono- amônio fosfato), DAP (di-amônio fosfato), cloreto de potássio, adubos simples e compostos, fertilizantes e DL Metionina e seus análogos, produzidos para uso na agricultura e na pecuária, vedada a sua aplicação quando dada ao produto destinação diversa.
+II - amônia, uréia, sulfato de amônio, nitrato de amônio, nitrocálcio, MAP (mono-amônio fosfato), DAP (di-amônio fosfato), cloreto de potássio, adubos simples e compostos, fertilizantes e DL Metionina e seus análogos, produzidos para uso na agricultura e na pecuária, vedada a sua aplicação quando dada ao produto destinação diversa.
 
 **Parágrafo único.** O benefício previsto no inciso I estende-se:
 

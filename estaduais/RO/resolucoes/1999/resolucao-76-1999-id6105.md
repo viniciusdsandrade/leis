@@ -19,7 +19,7 @@ RESOLUÇÃO N° 76/99.
 
 Acrescenta dispositivo ao § 1°, art. 33 da Resolução n° 32, de 21 de agosto de 1990.
 
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RON- DÔNIA, aprovou e eu promulgo a seguinte Resolução:
+A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, aprovou e eu promulgo a seguinte Resolução:
 
 **Art. 1°** - O § lOdo art. 33 do Regimento Interno fica acrescido do inciso n, com a seguinte redação:
 
@@ -29,7 +29,7 @@ A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RON- DÔNIA, aprovou e eu promulgo a segu
 
 I- .
 
-II - havendo necessidade de prazo para a conclusão dos trabalhos, poderá o mesmo ser prorrogado por mais 30 (trinta) dias, mediante solicitação fundamen- tada da Comissão, após ouvido o Plenário".
+II - havendo necessidade de prazo para a conclusão dos trabalhos, poderá o mesmo ser prorrogado por mais 30 (trinta) dias, mediante solicitação fundamentada da Comissão, após ouvido o Plenário".
 
 **Art. 20** - Esta Resolução entra em vigor na data de sua assinatura.
 

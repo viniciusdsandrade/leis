@@ -149,7 +149,7 @@ Lei 4.320, de 27 de março de 1964.
 
 **Art. 92** - Sem prejuízo do disposto no artigo anterior, fica o Chefe do Poder Executivo autorizado a realizar Operações de Cré. dito Interna e Externa e promover sua correspondente abertura de crédito, até o limite do montante das despesas de capital.
 
-**Art. 10** - Ao realizar Operações de Crédito por antecipaçãoda Receita e Operações de Crédito a que se referem, respectivamente os artigos 82 e 92 desta Lei, fica o Chefe do Poder Executivo auto rizado a conceder garantias, mediante vinculação de parcelas de re cursos oriundos do Fundo de Participação dos Estados e Distrito Fe deral, Imposto sobre Operações relativas a Circulação de Mercado- rias e sobre Prestação de Serviço de Transportes Interestaduais e Intermunicipais e de Comunicação, ou outras fontes de Recursos do Tesouro do Estado.
+**Art. 10** - Ao realizar Operações de Crédito por antecipaçãoda Receita e Operações de Crédito a que se referem, respectivamente os artigos 82 e 92 desta Lei, fica o Chefe do Poder Executivo auto rizado a conceder garantias, mediante vinculação de parcelas de re cursos oriundos do Fundo de Participação dos Estados e Distrito Fe deral, Imposto sobre Operações relativas a Circulação de Mercadorias e sobre Prestação de Serviço de Transportes Interestaduais e Intermunicipais e de Comunicação, ou outras fontes de Recursos do Tesouro do Estado.
 
 **Art. 11** - Fica o Poder Executivo autorizado a abrir créditos suplementares até o limite de 50% (cinqüenta por cento) da despesa fixada nesta Lei, em conformidade com o art. 72, Inciso I, e art. 43, § 12, Incisos I, II e III, da Lei Federal n2 4.320, de 17 de março de 1964.
 
@@ -275,7 +275,7 @@ CÓDIGO: 04160951.047.0002 - ( VETADO )
 
 CÓDIGO: 04160951.047.0003 - Construção de Armazém e Silos, nos Municípios^de São João da Baliza, São Luiz do Anauá, Mucajaí e Alto Alegre. - Valor Cr$ 8.000.000
 
-CÓDIGO: 041407711036a0002 - Irrigação e Drenagens aos Agricultores^ das As- sociaçÕes dos Produtores Rurais da Colônia de Al. mirante Tamandaré - Mucajaí - Valor Cr$ 1.000.000
+CÓDIGO: 041407711036a0002 - Irrigação e Drenagens aos Agricultores^ das AssociaçÕes dos Produtores Rurais da Colônia de Al. mirante Tamandaré - Mucajaí - Valor Cr$ 1.000.000
 
 CÓDIGO: 04150881.038.0002 - Aquisição de reprodutores para melhoria zootécni ca dos rebanhos bovinos, eqüinos, caprinos e sui nos no Estado.
 

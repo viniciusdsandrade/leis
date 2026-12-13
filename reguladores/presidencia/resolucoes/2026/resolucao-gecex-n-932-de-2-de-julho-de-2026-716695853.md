@@ -3020,7 +3020,7 @@ Caixas de redução cicloidais compactas com torque de 4900 Nm a 15 RPM, que per
 
 464
 
-Caixas de transmissão para elevação, equipadas com fuso trapezoidal ou fuso de esferas, com velocidade de operação de até 3.000rpm, capacidade de carga en-tre 2,5 e 1.000kN, dotadas de sistema duplo de lubrificação, no qual o óleo da caixa de engrenagens permanece isolado da graxa do fuso, utilizando óleo de lubrificação de grau alimentício na caixa, carcaça com tratamento anticorrosivo e furação integrada para fixação de sistema pivotante.
+Caixas de transmissão para elevação, equipadas com fuso trapezoidal ou fuso de esferas, com velocidade de operação de até 3.000rpm, capacidade de carga entre 2,5 e 1.000kN, dotadas de sistema duplo de lubrificação, no qual o óleo da caixa de engrenagens permanece isolado da graxa do fuso, utilizando óleo de lubrificação de grau alimentício na caixa, carcaça com tratamento anticorrosivo e furação integrada para fixação de sistema pivotante.
 
 30/06/2028
 

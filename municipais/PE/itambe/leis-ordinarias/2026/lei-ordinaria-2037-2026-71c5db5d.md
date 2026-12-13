@@ -29,7 +29,7 @@ Art. 1º. Fica denominada de Rua Frei Caneca, a atual via pública
 denominada Rua Projetada 06, do Loteamento Altiplano Nobre.
 
 LEI Nº 2.037/2026.
-Dispõe sobre a denominação de logradouro pú-blico,
+Dispõe sobre a denominação de logradouro público,
 e dá outras providências.
 
 Art. 2º - Esta lei entra em vigor na data de sua publicação.

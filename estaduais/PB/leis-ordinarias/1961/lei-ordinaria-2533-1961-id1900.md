@@ -25,4 +25,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 28** - Fica o Poder Executivo autorizado a conceder uma subvenção mensal de ( 4.000,00 (quatro mil cruzeiros) à Associação referida no artigo anterior, bem assim a abrir o necessário crédito, que correrá por conta da receita ordinária do Estado.
 
-**Art. 38** - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraiba, em João Pessoa , 8 de novembro de 1961; 728 da Proclamação da República.
+**Art. 38** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraiba, em João Pessoa , 8 de novembro de 1961; 728 da Proclamação da República.

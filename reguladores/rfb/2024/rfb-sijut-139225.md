@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139225
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139225/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139225"
-sha256_texto: "f532888408add65bf48f9b9046eb83e179df5830da32312b3f4db08972bc0ae3"
+sha256_texto: "6f8dea3c4954cbf2616008100e27834b3f2a2e02b5ecfdff6221a180bbdc7343"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98182, de 28 de junho de 2024
@@ -128,7 +128,7 @@ Os álcoois graxos são monoálcoois primários com cadeias longas (com mais de 
 
 24. A classificação nos desdobramentos regionais será deliberada pela aplicação da RGC/NCM nº 1, que determina que as Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para definir, dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
-25. O item 3824.99.8 é o único capaz de abrigar a mercadoria em análise. Esse item desdobra- se em nove subitens: 3824.99.81 Preparações à base de anidrido poliisobutenilsuccínico, em óleo mineral 3824.99.82 Halquinol; tetraclorohidroxiglicina de alumínio e zircônio 3824.99.83 Triisocianato de tiofosfato de fenila ou de trifenilmetano, em
+25. O item 3824.99.8 é o único capaz de abrigar a mercadoria em análise. Esse item desdobra-se em nove subitens: 3824.99.81 Preparações à base de anidrido poliisobutenilsuccínico, em óleo mineral 3824.99.82 Halquinol; tetraclorohidroxiglicina de alumínio e zircônio 3824.99.83 Triisocianato de tiofosfato de fenila ou de trifenilmetano, em
 
 solução de cloreto de metileno ou de acetato de etila; preparações à base de tetraacetiletilenodiamina (TAED), em grânulos 3824.99.84 Que contenham éteres decabromodifenílicos 3824.99.85 Metilato de sódio em metanol 3824.99.86 Maneb; mancozeb; cloreto de benzalcônio 3824.99.87 Dispersão aquosa de microcápsulas de poliuretano ou de melamina-formaldeído contendo um precursor de corante em solventes orgânicos 3824.99.88 Misturas constituídas principalmente pelos compostos seguintes: alquilfosfonofluoridatos de O-alquila (de até C10, incluindo os cicloalquilas), N,N-dialquilfosforoamidocianidatos de O-alquila (de até C10, incluindo os cicloalquilas), hidrogênio alquilfosfonotioatos de [S-2-(dialquilamino)etila], seus ésteres de O-alquila (de até C10, incluindo os cicloalquilas) ou seus sais alquilados ou protonados, difluoretos de alquilfosfonila, hidrogênio alquilfosfonitos de [O-2-(dialquilamino)etila], seus ésteres de O-alquila (de até C10, incluindo os cicloalquilas) ou seus sais alquilados ou protonados, dialogenetos de N,N- dialquilfosforoamídicos, N,N-dialquilfosforoamidatos de dialquila, N,N-dialquil-2-cloroetilaminas ou seus sais protonados, N,N-dialquil-2-aminoetanóis ou seus sais protonados, N,N-dialquilaminoetano-2-tióis ou seus sais protonados ou por compostos que contenham um átomo de fósforo unido a um grupo alquila, sem outros átomos de carbono, (grupos alquila de C1 a C3, exceto nos casos expressamente indicados) 3824.99.89 Outros
 

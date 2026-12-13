@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/44155"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/44155/lei_no_15.449_-_28_-06-2017_compilado_ate_a_lei_no_16.967-2026.pdf"
 sha256_fonte: "d28df9c87845cd253bcd361b100c0f1d7f6c2404ca015eb28459683bd063f57c"
-sha256_texto: "8abb0f06244873237d5c5b8c66ac60293e32160496d5d7803479633e347ac79e"
+sha256_texto: "a5c97221b5119cc6e4373f491857cb31ff4737416579fc39e08aff27e263f7c4"
 baixado_em: "2026-10-21"
 ---
 
@@ -217,7 +217,7 @@ II - preservar a saúde da população humana mediante o emprego dos conheciment
 
 **§ 4º** Fica proibido o uso de marcação a fogo em animais no município de Campinas para fins de identificação de propriedade do animal.
 
-**Art. 7º** Para o cadastramento dos animais, o responsável/proprietário deverá dirigir- se a um posto de cadastramento devidamente credenciado pelo DPBEA, ocasião em que os animais serão identificados, quando serão colhidos os dados:
+**Art. 7º** Para o cadastramento dos animais, o responsável/proprietário deverá dirigir-se a um posto de cadastramento devidamente credenciado pelo DPBEA, ocasião em que os animais serão identificados, quando serão colhidos os dados:
 
 I - nome do animal, sexo, raça, porte, cor, pelagem, idade real ou presumida e foto;
 
@@ -263,7 +263,7 @@ II - ao responsável/proprietário atual, no caso de óbito.
 
 **Art. 13-A.** A prática de qualquer conduta considerada maus-tratos acarretará ao infrator a imposição de multa entre 750 (setecentas e cinquenta) e 1.900 (mil e novecentas) vezes o valor da Unidade Fiscal de Campinas - UFIC, a ser graduada de acordo com a gravidade da infração, o porte econômico do infrator, a conduta e o resultado produzido, sem prejuízo das demais sanções de natureza civil, penal ou administrativa que estejam previstas na legislação municipal, estadual ou federal. (Acrescido pela Lei nº 16.883/2026)
 
-**§ 1º** A multa será aplicada por animal, individualizando-se as vítimas e somando- se o valor de cada uma das penalidades. (Acrescido pela Lei nº 16.883/2026)
+**§ 1º** A multa será aplicada por animal, individualizando-se as vítimas e somando-se o valor de cada uma das penalidades. (Acrescido pela Lei nº 16.883/2026)
 
 **§ 2º** A multa será aplicada em dobro nas seguintes hipóteses: (Acrescido pela Lei nº 16.883/2026)
 
@@ -271,7 +271,7 @@ I - se o infrator for guardião, tutor, responsável ou agente que goze da confi
 
 II - se, em razão da prática infracional, o animal ou sua cria for a óbito, ficar enfermo ou sofrer lesão permanente. (Acrescido pela Lei nº 16.883/2026)
 
-**§ 3º** A multa será aplicada em triplo se o infrator for reincidente, entendendo-se reincidência como o cometimento de qualquer das condutas consideradas maus- tratos em período inferior a 5 (cinco) anos. (Acrescido pela Lei nº 16.883/2026)
+**§ 3º** A multa será aplicada em triplo se o infrator for reincidente, entendendo-se reincidência como o cometimento de qualquer das condutas consideradas maus-tratos em período inferior a 5 (cinco) anos. (Acrescido pela Lei nº 16.883/2026)
 
 **Art. 14.** É de responsabilidade dos tutores ou responsáveis a remoção imediata dos
 
@@ -821,7 +821,7 @@ V - tratamentos e demais procedimentos médico-veterinários que se fizerem nece
 
 **Art. 83.** Os animais recolhidos terão as seguintes destinações:
 
-I - resgate pelo proprietário, exceto em caso de constatação de abuso ou de maus- tratos, hipóteses em que o animal não será devolvido ao seu proprietário, mas permanecerá nas dependências do DPBEA ou será confiado a depositário fiel designado por autoridade competente, pelo DPBEA ou por associação civil sem fins lucrativos que tenha por finalidade estatutária a proteção dos animais;
+I - resgate pelo proprietário, exceto em caso de constatação de abuso ou de maus-tratos, hipóteses em que o animal não será devolvido ao seu proprietário, mas permanecerá nas dependências do DPBEA ou será confiado a depositário fiel designado por autoridade competente, pelo DPBEA ou por associação civil sem fins lucrativos que tenha por finalidade estatutária a proteção dos animais;
 
 II - doação para associações civis sem fins lucrativos que tenham por finalidade estatutária a proteção dos animais;
 
@@ -837,7 +837,7 @@ IV - doação para pessoas físicas ou jurídicas com a finalidade exclusiva de 
 
 **Parágrafo único.** Se houver necessidade de realização de exames complementares para diagnóstico de doenças infectocontagiosas ou zoonoses cujos resultados não se conheçam antes de 5 (cinco) dias, o prazo será prorrogado até que cesse a suspeita de moléstia,quando então o animal será liberado, após o pagamento dos respectivos preços públicos.
 
-**Art. 85.** O resgate do animal por seu proprietário nos termos do art. 84 desta Lei dar- se-á mediante:
+**Art. 85.** O resgate do animal por seu proprietário nos termos do art. 84 desta Lei dar-se-á mediante:
 
 I - apresentação de comprovantes de aplicação de vacinas obrigatórias cuja espécie seja abrangida por normas do Ministério da Agricultura, Pecuária e Abastecimento e da Secretaria de Agricultura e Abastecimento do Estado, assim como o ferrageamento dos equídeos;
 
@@ -929,9 +929,9 @@ III - instituir o Banco de Sangue Animal Municipal, responsável pela coleta, ar
 
 #### CAPÍTULO X DAS AVES E OUTRAS ESPÉCIES ANIMAIS
 
-**Art. 95.** Nas residências particulares, a criação, alojamento e manutenção de aves silvestres,domésticas ou exóticas também terão sua capacidade determinada por técnicos do DPBEA, que considerarão as condições locais quanto à higiene, bem- estar da ave, adequação das instalações, espaço disponível, tratamento dispensado às aves mesmas, risco à saúde pública associada direta ou indiretamente à manutenção das aves e regularidade destas no IBAMA, quando for o caso.
+**Art. 95.** Nas residências particulares, a criação, alojamento e manutenção de aves silvestres,domésticas ou exóticas também terão sua capacidade determinada por técnicos do DPBEA, que considerarão as condições locais quanto à higiene, bem-estar da ave, adequação das instalações, espaço disponível, tratamento dispensado às aves mesmas, risco à saúde pública associada direta ou indiretamente à manutenção das aves e regularidade destas no IBAMA, quando for o caso.
 
-**Art. 96.** Qualquer pessoa deve solicitar ação policial quando constatados a criação, a lojamentoe manutenção de aves destinadas a competição, que caracterizam maus- tratos aos animais, em zona urbana ou rural.
+**Art. 96.** Qualquer pessoa deve solicitar ação policial quando constatados a criação, a lojamentoe manutenção de aves destinadas a competição, que caracterizam maus-tratos aos animais, em zona urbana ou rural.
 
 **Art. 97.** A criação, alojamento e manutenção de outras espécies animais dependerão de avaliação de técnicos do DPBEA, que considerará as particularidades de cada caso para determinação da adequação de instalações, espaço necessário e tratamento específico ou da inviabilidade da criação.
 

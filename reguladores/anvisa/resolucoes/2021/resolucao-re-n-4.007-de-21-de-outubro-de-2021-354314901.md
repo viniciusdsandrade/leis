@@ -60,7 +60,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.875286/2021-63 / 280880018</p>
   <p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 3027168/21-5</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >COSMODERMA BEAUTY - PROTETOR SOLAR FPS 30</p>
   <p class="dou-paragraph" >25351.606254/2021-10 / 251160071</p>
   <p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 4127694/21-9</p>

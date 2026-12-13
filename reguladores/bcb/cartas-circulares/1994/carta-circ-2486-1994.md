@@ -20,9 +20,9 @@ CARTA-CIRCULAR N. 002486
 
 Altera o item "4" do Comunicado FIRCE n. 25.
 
-Levamos ao conhecimento dos interessados que fica al- terado o item "4" do Comunicado FIRCE n. 25, de 02.12.75, com as mo- dificacoes introduzidas pela Carta-Circular n. 2.173, de 31.05.91, que passa a vigorar com a seguinte redacao:
+Levamos ao conhecimento dos interessados que fica alterado o item "4" do Comunicado FIRCE n. 25, de 02.12.75, com as mo- dificacoes introduzidas pela Carta-Circular n. 2.173, de 31.05.91, que passa a vigorar com a seguinte redacao:
 
-"4. Fica a criterio dos interessados a fixacao do per- centual do valor da importacao a ser financiado."
+"4. Fica a criterio dos interessados a fixacao do percentual do valor da importacao a ser financiado."
 
 Brasilia (DF), 31 de agosto de 1994
 

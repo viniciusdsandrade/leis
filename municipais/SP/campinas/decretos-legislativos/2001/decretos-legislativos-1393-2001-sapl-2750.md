@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EX-VEREADOR AN
 fonte: "https://sapl.campinas.sp.leg.br/norma/2750"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2001/2750/2750_texto_integral.pdf"
 sha256_fonte: "2e99b1e2074362fed8371e061e847e92893b00c49c58506336f5a90b6677c946"
-sha256_texto: "1d22a98d0cd6f2c16b2304e816237b45b42d00f141ecb3d396990e21bac239d8"
+sha256_texto: "e50f7af87f049850cffbfa5e35866d09790ad1ad8ebb6918d9d17453a6559829"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto-Legislativo:
 
 **Art. 1º.** - Fica concedido o Título de Cidadã Campineira a Sra. Célia Benelli Campello Chacon "Celly Campello", pelos relevantes serviços prestados a Campinas.
 
-**Art. 2º.** - À homenageada será entregue um pergaminho contendo a íntegra deste Decreto- legislativo.
+**Art. 2º.** - À homenageada será entregue um pergaminho contendo a íntegra deste Decreto-legislativo.
 
 **Art. 3º.** - As despesas decorrentes do cumprimento deste Decreto-Legislativo correrão por conta de verbas próprias da Secretaria da Câmara, consignadas no orçamento vigente, suplementadas se necessário.
 

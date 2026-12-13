@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.º3.200, DE 22 de setembro DE 19 64 Cria no nunicípio de Rio Tin to • distrițo de Salema • da tras previdencias.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 10** - É criado no municípie de Rie Tinto • distrito de Salema, com sede no povoado de igual nome, que é ele vado à categoria de Vila, e cujos limites são es seguintes:
 
@@ -29,7 +29,7 @@ b) AO SUL, começando na fez de rio Carapucem a ou rio de Banco, segue daí en l
 
 c) A LESTE, partindo da fez de rio Carapucema, afluente de Rie Mamanguape, segue este rie até alcançar a foz de riacho Passagem da Cobra; daí, prossegue até • poveado de igual none que fica para • Distrito ora criado; dêste ponto segue rumo norte pelo referido rio Passagen da Cobra até atingir as suas - nascentes;
 
-d) A OESTE, a começar na ponte de Salema, preg segue pelos limites de município de Mamanguape com • de Rio Tin- to até alcançar a bifurcação da rodovia Natal-Mamanguapo-Rio Tin te, Já mencionada.
+d) A OESTE, a começar na ponte de Salema, preg segue pelos limites de município de Mamanguape com • de Rio Tinto até alcançar a bifurcação da rodovia Natal-Mamanguapo-Rio Tin te, Já mencionada.
 
 **Art. 29** - Fica criado na sede de distrite era instituido, um Carterie de Registro Civil de Pessoas Naturais, de acêrdo com a Lei.
 

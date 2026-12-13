@@ -49,7 +49,7 @@ Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS decreta e eu san
 
 ...................................................................................................................................”(NR)
 
-“Art. 10-A. Ao servidor efetivo estável que concluir curso de graduação ou pós- graduação, em nível de especialização, mestrado ou doutorado, é assegurado o direito à promoção por qualificação para o padrão imediatamente subsequente ao que estiver enquadrado, mantida a classe em que se encontrar posicionado, uma única vez para cada uma das seguintes hipóteses:
+“Art. 10-A. Ao servidor efetivo estável que concluir curso de graduação ou pós-graduação, em nível de especialização, mestrado ou doutorado, é assegurado o direito à promoção por qualificação para o padrão imediatamente subsequente ao que estiver enquadrado, mantida a classe em que se encontrar posicionado, uma única vez para cada uma das seguintes hipóteses:
 
 I – graduação, com carga horária mínima de 2.600 (duas mil e seiscentas) horas;
 

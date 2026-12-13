@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 FILADO NO LA ..... ESTADO DA PARAIBA m ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. IEI N° 1.712, DE 23 DE ABRIL DE 1957. Autoriza o Govêrno do Eg tado a abrir o credito espe - cial de ; 300.000,00, para o fim que especifica.
 
-O Presidente da Assembléia faz saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Lei: Art: 19 - Fica o Govêrno do Estado autorizado a abrir pela Secretaria de Educação e Cultura, o crédito especial de ..... El 300.000,00 (trezentos mil cruzeiros), para construção de um Gru- po Escolar na vila de Cachoeirinha, do mamicipio de Conceição.
+O Presidente da Assembléia faz saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Lei: Art: 19 - Fica o Govêrno do Estado autorizado a abrir pela Secretaria de Educação e Cultura, o crédito especial de ..... El 300.000,00 (trezentos mil cruzeiros), para construção de um Grupo Escolar na vila de Cachoeirinha, do mamicipio de Conceição.
 
-**Art. 28** - Esta lei entrará en vigor na data de sua pu- blicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 23 de Abr11 de 1957• PRESIDENTE Celanis 10 SECHETÁRIO Eduarteuan 28 SECRETÁRIO
+**Art. 28** - Esta lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraiba, 23 de Abr11 de 1957• PRESIDENTE Celanis 10 SECHETÁRIO Eduarteuan 28 SECRETÁRIO

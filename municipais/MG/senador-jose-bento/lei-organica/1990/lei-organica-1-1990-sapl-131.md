@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.senadorjosebento.mg.leg.br/norma/131"
 fonte_texto: "https://sapl.senadorjosebento.mg.leg.br/media/sapl/public/normajuridica/1990/131/lei_organica_municipal_de_senador_jose_bento_atualizada_com_as_emendas_ate_agosto_2026_texto_compilado.pdf"
 sha256_fonte: "3a81b05b832b40df8f9533b6b7671d362e8bb47db5175b3d0860f937263f99a6"
-sha256_texto: "407fa65d82773c9a448d0c9266dbf7153963da8fc4ab50ae4a49668f23c78747"
+sha256_texto: "420b12ff1329bb0f97a8d6a2f3515218ae34bc8dfd66ccfa9f56783bfc3c7b69"
 baixado_em: "2026-10-16"
 ---
 
@@ -321,7 +321,7 @@ XXIII – dispor sobre os serviços funerários e cemitérios;
 
 XXIV – regulamentar, licenciar, permitir, autorizar e fiscalizar a fixação de cartazes e anúncios bem como a utilização de quaisquer outros meios de publicidade e propaganda, nos locais sujeitos ao poder de polícia municipal;
 
-XXV – prestar assistência nas emergências médico- hospitalares e pronto-socorro, por seus próprios serviços ou mediante parceria com instituição especializada; (Redação dada pela Emenda nº 07, de 2016)
+XXV – prestar assistência nas emergências médico-hospitalares e pronto-socorro, por seus próprios serviços ou mediante parceria com instituição especializada; (Redação dada pela Emenda nº 07, de 2016)
 
 XXVI – organizar e manter os serviços de fiscalização necessários ao exercício do seu poder de polícia administrativa;
 
@@ -449,7 +449,7 @@ III – o vereador mais idoso, proferirá o seguinte juramento: “Prometo cumpr
 
 IV – A eleição da Mesa se dará por chapa completa, Presidente, Vice-Presidente e Secretário, podendo ser inscrita até a hora da eleição. (Redação dada pela Emenda nº 09, de 2025)
 
-**§ 1º** - A votação será nominal e aberta, considerando- se eleitos e empossados os eleitos. (Redação dada pela Emenda nº 09, de 2025)
+**§ 1º** - A votação será nominal e aberta, considerando-se eleitos e empossados os eleitos. (Redação dada pela Emenda nº 09, de 2025)
 
 **§ 2º** - Estará eleita para compor a Mesa a chapa que obtiver na primeira votação a maioria simples dos votos. (Redação dada pela Emenda nº 09, de 2025)
 
@@ -541,7 +541,7 @@ II – desde a posse:
 
 a) ser proprietário, controlador ou diretor de empresa, que goze de favor decorrente do contrato com pessoa jurídica de direito público, ou nela exercer função remunerada;
 
-b) ocupar cargo ou função de que seja demissível ad- nutum nas entidades indicadas no inciso I, alínea “a”;
+b) ocupar cargo ou função de que seja demissível adnutum nas entidades indicadas no inciso I, alínea “a”;
 
 c) patrocinar causa junto ao município em que seja interessada qualquer das entidades a que se refere o inciso I da alínea “a”;
 
@@ -687,7 +687,7 @@ VI – conceder licença para processar o vereador;
 
 VII – processar e julgar o Prefeito, o Vice-Prefeito e o Secretário Municipal, nas infrações político-administrativas;
 
-VIII – destituir do cargo o Prefeito, após condenação por crime comum ou de responsabilidade ou por infração político- administrativa o Vice-Prefeito e o Secretário Municipal, após a condenação por crime comum ou por infração político-administrativa;
+VIII – destituir do cargo o Prefeito, após condenação por crime comum ou de responsabilidade ou por infração político-administrativa o Vice-Prefeito e o Secretário Municipal, após a condenação por crime comum ou por infração político-administrativa;
 
 IX – tomar e julgar as contas do Prefeito não apresentadas dentro de 90 (noventa) dias da abertura da sessão legislativa; (Redação dada pela Emenda nº 07, de 2016)
 
@@ -1081,7 +1081,7 @@ IV - comparecer à Câmara, nos casos e para os fins previstos nesta LEI ORGÂNI
 
 V - praticar os atos pertinentes as atribuições que lhe forem outorgadas ou delegadas pelo Prefeito.
 
-**Parágrafo único.** O subsidio dos secretários municipais, seguem as mesmas regras dos subsídios do prefeito, vice- prefeito e vereadores, nos termos dos parágrafos §§ 2º, 4º, 5º e 7º do artigo 38 desta LEI ORGANICA. (parágrafo acrescentado pela Emenda nº 09, de 2025)
+**Parágrafo único.** O subsidio dos secretários municipais, seguem as mesmas regras dos subsídios do prefeito, vice-prefeito e vereadores, nos termos dos parágrafos §§ 2º, 4º, 5º e 7º do artigo 38 desta LEI ORGANICA. (parágrafo acrescentado pela Emenda nº 09, de 2025)
 
 ##### SEÇÃO IV
 
@@ -1471,7 +1471,7 @@ II – 50% (cinquenta por cento) do produto da arrecadação do imposto sobre a 
 
 III – 50% (cinquenta por cento) do produto da arrecadação do imposto do Estado sobre a propriedade de veículos automotores licenciados no território Municipal;
 
-IV – 25% (vinte e cinco por cento) do produto de arrecadação do Estado, sobre as operações relativas a circulação de mercadorias e sobre as prestações de serviços de transporte inter- estadual e inter-municipal e de comunicação.
+IV – 25% (vinte e cinco por cento) do produto de arrecadação do Estado, sobre as operações relativas a circulação de mercadorias e sobre as prestações de serviços de transporte interestadual e inter-municipal e de comunicação.
 
 **Art. 119** - A fixação dos preços públicos devidos pela utilização de bens, serviços de atividades municipais, será feita pelo Prefeito mediante edição de decreto.
 
@@ -2213,7 +2213,7 @@ II – adotar medidas para assegurar celeridade na tramitação e solução dos 
 
 **Parágrafo único** - Qualquer cidadão será parte legitima para pleitear a declaração de nulidade ou anulação dos atos lesivos ao Patrimônio Municipal. (Renumerado pela Emenda nº 07, de 2016)
 
-**Art. 179** - Fica assegurada a autonomia administrativo- financeira e contábil do Poder Legislativo.
+**Art. 179** - Fica assegurada a autonomia administrativo-financeira e contábil do Poder Legislativo.
 
 **Parágrafo único** – A proposta orçamentária do poder legislativo será elaborada pela Câmara Municipal respeitados os prazos previstos nesta LEI ORGÂNICA para apresentação dos orçamentos anuais do Município.
 

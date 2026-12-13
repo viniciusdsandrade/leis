@@ -21,7 +21,7 @@ LEI Nº 839, de 29 de novembro de 1952.
 
 conceder pensao.
 
-O Presidente da Assembléia faz saber que o Pocer Le- gislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Pocer Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 1º** - É o Govêrno do Estado autorizado a conce - der a pensão de C$ 800,00 (oitocentos cruzeiros) a Adalgisa Amorim do Carmo, viúva do Investigador da Polícia, Edgar Martins do Carmo.
 
@@ -37,9 +37,9 @@ LEI Nº 840, de 29 de novembro de 1952.
 
 conceder pensao a viuva e filhos do ex-soldado de Policia Militar do Esta do, Jose Francisco dos Santos.
 
-O Presidente da Assembléia faz saber que o Poder Le- gislativo do Estado decreta e promulga a seguinte lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a con- ceder a D. Maria Severina da Conceição e menores Maria do Carmo e Severina Francisca dos Santos, respectivamente, viúva e filhos deJo sé Francisco dos Santos, ex-soldado da Polícia Militar do Estado, a pensão mensal de Cr$ 500,00 (quinhentos cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder a D. Maria Severina da Conceição e menores Maria do Carmo e Severina Francisca dos Santos, respectivamente, viúva e filhos deJo sé Francisco dos Santos, ex-soldado da Polícia Militar do Estado, a pensão mensal de Cr$ 500,00 (quinhentos cruzeiros).
 
 **Parágrafo único** - Esta importância será dividida em quotas, distribuidas: uma de C$ 200,00 (duzentos cruzeiros) à viúva e o restante, em partes iguais, aos filnos menores.
 

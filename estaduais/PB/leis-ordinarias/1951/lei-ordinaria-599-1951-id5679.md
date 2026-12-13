@@ -21,8 +21,8 @@ LEI N.° 599 de 7 de de 1951• novembro Autoriza a abortura do crédito especia
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autori- zado a abrir o crédito especial de l) 200 000,00 (duzentos mi cruzeiros), ou a realizar operações de crédito até a mesma importância, para ocorrer a despesas com a preparação de pes soal especializado no combate as pragas da lavoura e pagamen to de salários a trabalhadores empregados em períodos de ex- tinção das mesmas.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de l) 200 000,00 (duzentos mi cruzeiros), ou a realizar operações de crédito até a mesma importância, para ocorrer a despesas com a preparação de pes soal especializado no combate as pragas da lavoura e pagamen to de salários a trabalhadores empregados em períodos de extinção das mesmas.
 
-**Art. 2º** - 0 crédito autorizado pela presen te lei terá a vigência de três exercícios, revogadas as dis- posições on contrário. Palácio do Govêrno do Estado da Paraíha, em João Pessoa, 7 de novembro de 1951; 63º da Proclamação da epública. acotunds de lima
+**Art. 2º** - 0 crédito autorizado pela presen te lei terá a vigência de três exercícios, revogadas as disposições on contrário. Palácio do Govêrno do Estado da Paraíha, em João Pessoa, 7 de novembro de 1951; 63º da Proclamação da epública. acotunds de lima
 
 Publicada ne DIAiIO OFICIAL desta data. SNCHETARIA DO GOVERNO, 10-Novembr®-1951

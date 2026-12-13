@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17264"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/17264/17264_texto_integral.pdf"
 sha256_fonte: "b41aece150c63222a790802e93fb5883020382c6bbc5946496d36b327d12a80f"
-sha256_texto: "1590c9d6681aad0e488596f8ce7413210b98870eba411e6870e3c8c3388a9644"
+sha256_texto: "5c7316eb4e42ec8b68b38eb5e1596f86064fa41d82a0e18cd24da5746e5aadb7"
 baixado_em: "2026-10-30"
 ---
 
@@ -105,7 +105,7 @@ Artigo 6º- O Conselho Municipal reunir-se-á ordinária mente uma vez por mês 
 
 I - formular a política municipal dos direitos da criança e do adolescente, fixando prioridades para a consecução das ações, assim como avaliando e controlando seus resultados;
 
-II - gerir o fundo municipal, alocando recursos para os programas das entidades governamentais e repassando verbas para as entidades não- governamentais;
+II - gerir o fundo municipal, alocando recursos para os programas das entidades governamentais e repassando verbas para as entidades não-governamentais;
 
 III - zelar pela execução dessa política, atendidas as peculiaridades das
 
@@ -161,7 +161,7 @@ XIX - mobilizar a opinião pública no sentido da indispensável participação 
 
 XX - incentivar a capacitação e o aperfeiçoamento de re cursos humanos necessários ao adequado cumprimento da Lei nº 8.069/90
 
-**Artigo 9º** - O Conselho Municipal manterá uma secretaria geral, destinada ao suporte administrativo-financeiro necessário ao seu funcionamento, utilizando- se de instalações e funcionários cedidos pela Prefeitura Municipal.
+**Artigo 9º** - O Conselho Municipal manterá uma secretaria geral, destinada ao suporte administrativo-financeiro necessário ao seu funcionamento, utilizando-se de instalações e funcionários cedidos pela Prefeitura Municipal.
 
 **Artigo 10** - O Conselho Municipal dos Direitos da Criança e do Adolescente será integrado por 12 (doze) membros efetivos e 12 (doze) suplentes, sendo:
 

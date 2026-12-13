@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 ASSEMBLEIA LEGISLATIVA
 
-LEI N° 1192, DE 3 DE ABRIL DE 2003 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Pro- jeto de Lei que "Institui o Programa Estadual de Apoio Financeiro à Escola Família Agrícola do Estado de Rondônia - PROEFAROồi A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+LEI N° 1192, DE 3 DE ABRIL DE 2003 Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Institui o Programa Estadual de Apoio Financeiro à Escola Família Agrícola do Estado de Rondônia - PROEFAROồi A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** Fica instituído o Programa Estadual de Apoio Financeiro à Escola Família Agrícola do Estado de Rondônia - PROEFARO.
 
-**Parágrafo único.** Para os efeitos desta Lei, considera-se Escola Família Agrícola o Centro Educati- vo Comunitário que: 1 - ofereça cursos gratuitos de ensino fundamental de 5ª à 8ª séries, de ensino médio e educação profissionalizante de nível técnico;
+**Parágrafo único.** Para os efeitos desta Lei, considera-se Escola Família Agrícola o Centro Educativo Comunitário que: 1 - ofereça cursos gratuitos de ensino fundamental de 5ª à 8ª séries, de ensino médio e educação profissionalizante de nível técnico;
 
-II - seja gerenciado por uma associação autônoma, composta de pais, pessoas e entidades com- prometidas com o desenvolvimento da agricultura familiar;
+II - seja gerenciado por uma associação autônoma, composta de pais, pessoas e entidades comprometidas com o desenvolvimento da agricultura familiar;
 
 III - aplique o método da pedagogia da alternância;
 
@@ -35,9 +35,9 @@ VI - tenha sido declarado de utilidade pública por lei; e
 
 VII - adote o sistema de eleição direta para os cargos de direção ou coordenação.
 
-**Art. 2°** Compete ao Poder Executivo, por meio da Secretaria de Estado da Educação, firmar con- vênios com a AEFARO, nos quais serão definidos os critérios para o repasse de recursos públicos financeiros a serem destinados às escolas de que trata esta Lei, bem como os critérios para a prestação de contas da sua aplicação.
+**Art. 2°** Compete ao Poder Executivo, por meio da Secretaria de Estado da Educação, firmar convênios com a AEFARO, nos quais serão definidos os critérios para o repasse de recursos públicos financeiros a serem destinados às escolas de que trata esta Lei, bem como os critérios para a prestação de contas da sua aplicação.
 
-**§ 1°** Fica assegurado o repasse mínimo equivalente a 50%(cinqüenta por cento) das despesas anu- ais elencadas no caput do artigo 5º.
+**§ 1°** Fica assegurado o repasse mínimo equivalente a 50%(cinqüenta por cento) das despesas anuais elencadas no caput do artigo 5º.
 
 **§ 2°** Para efeito do cálculo do repasse mínimo de que trata o parágrafo anterior a tomado como base o custo por aluno na rede pública estadual.
 

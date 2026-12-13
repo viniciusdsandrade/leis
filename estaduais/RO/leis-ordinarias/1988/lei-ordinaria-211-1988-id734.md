@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDONIA GOVERNADORIA
 
-LEI N° 211, , DE 19 DE DEZEMBRO DE 1988. Estabelece normas para padroni zação dos veículos de proprie- dade do Estado.
+LEI N° 211, , DE 19 DE DEZEMBRO DE 1988. Estabelece normas para padroni zação dos veículos de propriedade do Estado.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 60 LEl N. 2.226 de 31 de Março Autoriza a concessão do auxílio de C$ 300.000,00 para o fim que especifica.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei: Art. lº - Fica o Poder Executivo autorizado a abriro crédito especial até a importância de C$ 300.000,00 (trezent os mil cruzeiros), como contribuição do Estado para atender às des pesas com a realização do "Vº Congresso de Médicos do Nordeste", a realizar-se nesta Capital, no corrente mês.
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Poder Executivo autorizado a abriro crédito especial até a importância de C$ 300.000,00 (trezent os mil cruzeiros), como contribuição do Estado para atender às des pesas com a realização do "Vº Congresso de Médicos do Nordeste", a realizar-se nesta Capital, no corrente mês.
 
 **Art. 22** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 31 de Março de 1960; 72º da Proclamação da República. авитова
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18338"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1978/18338/18338_texto_integral.pdf"
 sha256_fonte: "0278967747dd5256563e0bd9510a9ec22e6ddba96235d98f612f110ecf0383b0"
-sha256_texto: "39639a1f15334cf274f27299250d63caee4774798678191528f0952697a1d014"
+sha256_texto: "8d83af403aa9489d42ce722f1198b9fdbe9a8cee6a5e07f20dc7f5f13ecf9f9a"
 baixado_em: "2026-10-30"
 ---
 
@@ -47,7 +47,7 @@ II – Pagar as despesas com a guarda, manutenção e conservação do prédio, 
 
 III – Ocupar o imóvel exclusivamente para os fins permitidos nesta lei, dentro do prazo de 90 (noventa) dias, contados da data de assinatura do competente contrato pela Prefeitura;
 
-IV – Restituir o imóvel à Prefeitura, nas mesmas condições em que vier a recebê- lo, quando findo o prazo da locação, sem que haja prorrogação do contrato.
+IV – Restituir o imóvel à Prefeitura, nas mesmas condições em que vier a recebê-lo, quando findo o prazo da locação, sem que haja prorrogação do contrato.
 
 **Artigo 5º** - O prazo de vigência do convênio será de 24 (vinte e quatro) meses, contados coincidentemente com a vigência do contrato de locação, podendo ser prorrogado por iguais períodos ou denunciado pelas partes, a qualquer tempo, com a antecedência mínima de 90 (noventa) dias, observadas as formalidades legais.
 

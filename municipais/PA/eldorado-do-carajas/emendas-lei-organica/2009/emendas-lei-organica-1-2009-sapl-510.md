@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.eldoradodocarajas.pa.leg.br/norma/510"
 fonte_texto: "https://sapl.eldoradodocarajas.pa.leg.br/media/sapl/public/normajuridica/2009/510/lei_organica_municipal_-_revisada_em_2009.pdf"
 sha256_fonte: "0cf690b314b09efdd6a009b7137707c53f02a9242e9feed0356e34b021db194e"
-sha256_texto: "0decde437d5160eb8ae377fb5ba9ec092986005b11cdad734259c8a6ac7da6b3"
+sha256_texto: "31186a18da410d21a084ca0cbbd3d2dd4dd13a8941eae4bb3bfbe50ef1d91179"
 baixado_em: "2026-10-15"
 ---
 
@@ -1827,7 +1827,7 @@ Art.110\*\*\* - Revogado
 
 **Art. 111** – Cabe ao Prefeito a administração dos bens municipais, respeitada a competência da Câmara quanto à deles utilizados em serviços.
 
-**Art. 112** – Todos os bens municipais deverão ser cadastrados, com identificação respectiva, numerando- se os móveis segundo o que for estabelecido em regulamento, os quais ficarão sob responsabilidade de Chefe da Secretaria, ou diretoria a que forem distribuídos.
+**Art. 112** – Todos os bens municipais deverão ser cadastrados, com identificação respectiva, numerando-se os móveis segundo o que for estabelecido em regulamento, os quais ficarão sob responsabilidade de Chefe da Secretaria, ou diretoria a que forem distribuídos.
 
 **§ 1º** - É obrigatório a realização de inventário de bens patrimoniais por parte de qualquer instituição pública municipal,(Câmara, Prefeitura, Fundação, Autarquia, etc.), realizado no período de 30 (trinta ) dias antes do inicio de cada Gestão Publica, efetivado pela Comissão de Transição, e 15 (quinze) dias após o seu início.
 

@@ -23,9 +23,9 @@ o Gov ernador do Estado da Par·arba: Faç o saber que o Poder Legislativo decre
 
 **Art. 12** - Fica criado o município de Junco do Serid6 desmembrado do município de Santa Luz ia, com 8~de n a atual vila do mesmo n ome, que fica elevada à categori a de cidade.
 
-**Parágrafo único** - O municí pio de Junco do Serid6 ~ conS- ti tu ido do territ6rio do Dis t rito de i gual denominaç ão, com os limi- tes estabelecidos pela Le i n 2 1.198, de 2 de abril de 19 55, que Fixa a Divis ão Adminis t rativa e Judiciária do Estado.
+**Parágrafo único** - O municí pio de Junco do Serid6 ~ conSti tu ido do territ6rio do Dis t rito de i gual denominaç ão, com os limites estabelecidos pela Le i n 2 1.198, de 2 de abril de 19 55, que Fixa a Divis ão Adminis t rativa e Judiciária do Estado.
 
-**Art. 22** - As eleições para Prefeito, Vice-Prefeito e Ve- readores realizar-se-ão em data designada pelo Tribunal Regional E - l e itoral, de acôrdo com a Leg isl ação em vigor.
+**Art. 22** - As eleições para Prefeito, Vice-Prefeito e Vereadores realizar-se-ão em data designada pelo Tribunal Regional E - l e itoral, de acôrdo com a Leg isl ação em vigor.
 
 **Parágrafo único** - Será de sete (7) o número de Vereado - res o. Câmara Municipal do Mun icípio ora criado.
 

@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA
 
-Decreto mIei /60 de 18 de Abri1 de 19 41 Crea quarenta cadeiras rurais e noturnas. O Interventor Federal: NO ISTADO DA PARAIBA, usando das atribuições que lhe são con- feridas no inciso III do art. 62 do decreto-lei federal 1.202, de 8 de abril de 1939, CONSIDERANDO o dever que incumbe ao Estado de promover o desenvolvimento da instrução, principalmente no seio das populações rurais, CONSIDERANDO que essa forma de assistência á Ju- ventude é um dos pontos fundamentais do programa de reconstru- ção nacional, inspirado e executado pelo Presidente Getúlio Var- cas, DECRETA:
+Decreto mIei /60 de 18 de Abri1 de 19 41 Crea quarenta cadeiras rurais e noturnas. O Interventor Federal: NO ISTADO DA PARAIBA, usando das atribuições que lhe são conferidas no inciso III do art. 62 do decreto-lei federal 1.202, de 8 de abril de 1939, CONSIDERANDO o dever que incumbe ao Estado de promover o desenvolvimento da instrução, principalmente no seio das populações rurais, CONSIDERANDO que essa forma de assistência á Juventude é um dos pontos fundamentais do programa de reconstrução nacional, inspirado e executado pelo Presidente Getúlio Var- cas, DECRETA:
 
-**Art. 1°** - Ficam creadas quarenta (40) escolas ru- rais e rudimentares noturnas, a serem distribuídas pelos diver- sos municípios do Estado, a critério do Departamento de Educação.
+**Art. 1°** - Ficam creadas quarenta (40) escolas rurais e rudimentares noturnas, a serem distribuídas pelos diversos municípios do Estado, a critério do Departamento de Educação.
 
 **Art. 22** - Revogam-se as disposições em contrário. João Pessõa, 18 de Abril de 1941- 53º da Proclamação da Re- Вру вни нер publica. Tandint ugue falcava
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 Autor sp. suíno Boa barde D. O. n° 237 de 28112/2013 Assembleia Legislativa do Estado de Rondônia
 
-LEI N° 4.451, DE 28 DE DEZEMBRO DE 2018. Dispõe sobre a afixação de placas informa- tivas nas unidades públicas e privadas de sa- úde, sobre a adoção de nascituro.
+LEI N° 4.451, DE 28 DE DEZEMBRO DE 2018. Dispõe sobre a afixação de placas informativas nas unidades públicas e privadas de saúde, sobre a adoção de nascituro.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 

@@ -29,7 +29,7 @@ I - ...
 
 i) gratificação de comando de unidade operacional, corregedoria, direção, assessoria e chefia;
 
-**§ 2°** O adicional de titulação, no máximo de vinte por cento, incidente sobre o vencimento básico, será concedido aos servidores militares estaduais, detentores de títulos escolares universitários, de aperfeiçoamento e de especialização, devendo esses dois últimos ter correlação direta com a sua área de atuação, expedidos por instituições reconhecidas pelo MEC ou Secretaria de Estado de Educação - SEE, quando couber, e cursos e estágios militares reconhecidos pela legislação própria das corporações militares federais e estaduais, bem como pelas instituições privadas e públicas de ensino policial, quando não exigidos como pré- requisito para o exercício do cargo, conforme discriminado no Anexo IV desta lei.
+**§ 2°** O adicional de titulação, no máximo de vinte por cento, incidente sobre o vencimento básico, será concedido aos servidores militares estaduais, detentores de títulos escolares universitários, de aperfeiçoamento e de especialização, devendo esses dois últimos ter correlação direta com a sua área de atuação, expedidos por instituições reconhecidas pelo MEC ou Secretaria de Estado de Educação - SEE, quando couber, e cursos e estágios militares reconhecidos pela legislação própria das corporações militares federais e estaduais, bem como pelas instituições privadas e públicas de ensino policial, quando não exigidos como pré-requisito para o exercício do cargo, conforme discriminado no Anexo IV desta lei.
 
 LEI COMPLEMENTAR N° 179 DE 4 DE DezembrO DE 2007
 

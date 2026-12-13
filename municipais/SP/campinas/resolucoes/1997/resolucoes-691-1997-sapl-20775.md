@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/20775"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1997/20775/20775_texto_integral.pdf"
 sha256_fonte: "69e0a9c61b38e47fbacec1ed09d1e21f831634c2a2130b448e1ac12fbfbe6fe6"
-sha256_texto: "ee14c3e7427420ecbe042046c85044c4039adc4c6cb9bd2f0adfbe7aa2f72a73"
+sha256_texto: "6d42dc3b507dcffbde413d535c7554a738d1c38eb124ababe88a55348c9c8d7d"
 baixado_em: "2026-10-30"
 ---
 
@@ -91,7 +91,7 @@ c) solicitação aos vereadores que assinem o termo de posse em livro próprio, 
 
 ##### Seção IV Da Posse Superveniente
 
-**Art. 14.** A posse superveniente do Prefeito, Vice-Prefeito e Vereadores regula- se pela Lei Orgânica do Município.
+**Art. 14.** A posse superveniente do Prefeito, Vice-Prefeito e Vereadores regula-se pela Lei Orgânica do Município.
 
 **§ 1º** O suplente prestará compromisso assinando livro próprio.
 
@@ -101,7 +101,7 @@ c) solicitação aos vereadores que assinem o termo de posse em livro próprio, 
 
 #### CAPÍTULO IV DAS REUNIÕES
 
-**Art. 16.** As reuniões da Câmara, exceto as solenes e comemorativas, acontecerão, obrigatoriamente, na sala "José Maria Matosinho', considerando- se nulas as que se realizarem fora dela.
+**Art. 16.** As reuniões da Câmara, exceto as solenes e comemorativas, acontecerão, obrigatoriamente, na sala "José Maria Matosinho', considerando-se nulas as que se realizarem fora dela.
 
 **Art. 17.** Poderá a Câmara Municipal, em havendo motivo relevante ou de força maior, por propositura da Mesa Diretora e aprovada pela maioria absoluta dos vereadores reunir-se em outro edifício ou em ponto diverso dentro do território do Município.
 
@@ -961,7 +961,7 @@ I) Leitura da correspondência recebida e das proposições apresentadas à Casa
 
 ##### Seção III Da Ordem do Dia
 
-**Art. 97.** Terminado o Expediente, após intervalo de 15 (quinze) minutos, dar- se-á início à Ordem do Dia com as discussões e votações.
+**Art. 97.** Terminado o Expediente, após intervalo de 15 (quinze) minutos, dar-se-á início à Ordem do Dia com as discussões e votações.
 
 **§ 1º** A Ordem do Dia será organizada pelo Presidente, observando-se o seguinte critério:
 
@@ -1351,7 +1351,7 @@ IV - Projetos de Resolução.
 
 #### CAPÍTULO VI PROJETOS DE EMENDA À LEI ORGÂNICA
 
-**Art. 135.** Projeto de Emenda à Lei Orgânica é a proposição que objetiva alterá- la, modificando, incluindo ou suprimindo dispositivos. competindo à Mesa sua promulgação, podendo ser de iniciativa:
+**Art. 135.** Projeto de Emenda à Lei Orgânica é a proposição que objetiva alterá-la, modificando, incluindo ou suprimindo dispositivos. competindo à Mesa sua promulgação, podendo ser de iniciativa:
 
 I - de um terço, no mínimo, dos membros da Câmara;
 
@@ -1639,7 +1639,7 @@ b) 10 (dez) minutos para pronunciamento.
 
 ##### Seção III Da Abstenção do Voto
 
-**Art. 169.** O vereador presente à reunião plenária, no ato em que a matéria é declarada em votação, poderá abster-se quando tiver interesse pessoal manifesto na deliberação, sob pena de nulidade da votação, quando seu voto for decisivo, devendo fazer a devida comunicação ao Presidente, computando- se, todavia, sua presença para efeito de "quorum".
+**Art. 169.** O vereador presente à reunião plenária, no ato em que a matéria é declarada em votação, poderá abster-se quando tiver interesse pessoal manifesto na deliberação, sob pena de nulidade da votação, quando seu voto for decisivo, devendo fazer a devida comunicação ao Presidente, computando-se, todavia, sua presença para efeito de "quorum".
 
 ##### Seção IV Da Justificativa de Voto
 
@@ -1927,7 +1927,7 @@ direito e, em caso contrário enviá-lo-á ao arquivo, prevalecendo o decisão o
 
 **Art. 215.** Na reunião, a autoridade fará, inicialmente, uma exposição da matéria que foi objeto de seu comparecimento, respondendo, a seguir, às interpelações dos Vereadores.
 
-**§ 1º** A autoridade, durante a sua exposição ou resposta às interpelações, bem como os Vereadores, ao enunciarem as suas perguntas, não poderão desviar- se do objeto da convocação, nem sofrerão apartes.
+**§ 1º** A autoridade, durante a sua exposição ou resposta às interpelações, bem como os Vereadores, ao enunciarem as suas perguntas, não poderão desviar-se do objeto da convocação, nem sofrerão apartes.
 
 **§ 2º** É lícito ao Vereador ou membro de Comissão, autor do requerimento de convocação, após a resposta da autoridade, à sua apelação, manifestar, durante 10 (dez) minutos, sua concordância ou discordância.
 

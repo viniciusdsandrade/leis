@@ -247,7 +247,7 @@ V - quando aplicável, sua relevância e prioridade para conclusão da investiga
 
 **Art. 22.** As intimações ocorrerão preferencialmente por meios eletrônicos que permitam registrar a ciência do intimado.
 
-**Parágrafo único.** Caberá àquele que requerer sua habilitação nos autos do inquérito administrativo, se deferida pela comissão de inquérito, fornecer as informações necessárias para a sua regular intimação e mantê- las atualizadas ao longo de todo o curso do inquérito, sob pena de ser considerada como válida, para todos os fins de direito, a intimação enviada ao endereço anteriormente informado, inclusive ao endereço eletrônico.
+**Parágrafo único.** Caberá àquele que requerer sua habilitação nos autos do inquérito administrativo, se deferida pela comissão de inquérito, fornecer as informações necessárias para a sua regular intimação e mantê-las atualizadas ao longo de todo o curso do inquérito, sob pena de ser considerada como válida, para todos os fins de direito, a intimação enviada ao endereço anteriormente informado, inclusive ao endereço eletrônico.
 
 #### CAPÍTULO IV — DA CONCLUSÃO DO INQUÉRITO ADMINISTRATIVO
 

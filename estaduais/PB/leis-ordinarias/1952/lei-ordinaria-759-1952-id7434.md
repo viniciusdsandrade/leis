@@ -21,9 +21,9 @@ LEI N° 759, de 16 de agôsto de 1952 Eleva padrão de cargo.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Paço saber que o Poder Legislativo decreta e eu sanciono o neguinte Lei:
 
-**Art. 19** - Fice elevado para K o padrão do cargo de Secretário incluído nas tabelas de "isolador de provimento efe- tivo", do Quadro Único do Estaco, com a lotação de seu ocupante fixa de no Conselho Penitenciário.
+**Art. 19** - Fice elevado para K o padrão do cargo de Secretário incluído nas tabelas de "isolador de provimento efetivo", do Quadro Único do Estaco, com a lotação de seu ocupante fixa de no Conselho Penitenciário.
 
-**Art. 2º** - O Poder Executivo é autorizado a a- brir o crédito necessário para atender à despesa decorrente da execu ção da presente Lei.
+**Art. 2º** - O Poder Executivo é autorizado a abrir o crédito necessário para atender à despesa decorrente da execu ção da presente Lei.
 
 **Art. 3º** - Revogam-se as disposiçoes em contrá - rio. Palácio do Govêrno do Estado da Paraíba, em Jo- no Pensos, 16 de agosto de 1952; 641 da Proclamação da República. JOSÉ AMÉRICO Osías Nacre Gomes (Publicado no "Diário Oficial" de
 

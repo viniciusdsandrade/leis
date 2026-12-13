@@ -21,11 +21,11 @@ LEI N° 759, de 16 de agôsto de 1952 Eleva padrão de cargo.
 
 O GOVERNADOR DO ESTADO DA PARAIRA: Paço saber que o Poder Legislativo decreta e eu sanciono a reguinte Lei:
 
-**Art. 11** - Fice elevado para K o padrão do cargo de Secretário incluído nas tabelas de "isolados de provimento efe- tivo", do Quadro Único do Estado, com a lotação de seu ocupante fixa da no Conselho Penitenciário.
+**Art. 11** - Fice elevado para K o padrão do cargo de Secretário incluído nas tabelas de "isolados de provimento efetivo", do Quadro Único do Estado, com a lotação de seu ocupante fixa da no Conselho Penitenciário.
 
-Art. 2ª - O Poder Executivo é autorizado a a- brir o crédito necessário para atender a despesa decorrente da execu çao da presente Lei.
+Art. 2ª - O Poder Executivo é autorizado a abrir o crédito necessário para atender a despesa decorrente da execu çao da presente Lei.
 
-**Art. 3º** - Revogam-se as disposiçoes em contrá - rio. Palácio do Govêrno do Betado da Paraíba, em Jo- ao Perso?, 16 de agonto de 1952; 641 da Proclamação da República.
+**Art. 3º** - Revogam-se as disposiçoes em contrá - rio. Palácio do Govêrno do Betado da Paraíba, em Joao Perso?, 16 de agonto de 1952; 641 da Proclamação da República.
 
 Osías Nacre Gomes (Publicado no "Diário Oficial" de
 
@@ -39,6 +39,6 @@ LEI N° 760, de 16 de agosto de 1952. Reconhece de utilidade publica a So clecad
 
 Osias Nacre Gomes (Publicado no "Diario Oficial" de 11 11 11 11 19 19 1 11 0 19 0 19 19 11
 
-LEI Nº 761, de 16 de agosto de 1952. Cria o Serviço Médico no Departa- mento de Serviço Social. O GOVENIADOR DO ESTADO DA PARAIBA: Faço saber que • Poder Legizlativo decreta e eu Sanciono A seguinte Lei:
+LEI Nº 761, de 16 de agosto de 1952. Cria o Serviço Médico no Departamento de Serviço Social. O GOVENIADOR DO ESTADO DA PARAIBA: Faço saber que • Poder Legizlativo decreta e eu Sanciono A seguinte Lei:
 
-**Art. 19** - Fica criado, no Departamento de Servi go Social, o Serviço Medico, diretamente subordinado ao Diretor, deg tinado a atender aos assistidos pelo Departamento, na séce do Servi- ço ou a domicílio, encaminhando-os acs serviços de saúde adequados, quando for o caso, bem como fornecer informações necessárias è orien tação dos trabalhos de reedaptação social.
+**Art. 19** - Fica criado, no Departamento de Servi go Social, o Serviço Medico, diretamente subordinado ao Diretor, deg tinado a atender aos assistidos pelo Departamento, na séce do Serviço ou a domicílio, encaminhando-os acs serviços de saúde adequados, quando for o caso, bem como fornecer informações necessárias è orien tação dos trabalhos de reedaptação social.

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154519
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154519/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154519"
-sha256_texto: "6b985124369d705a14c67cbc403bd751c69432d6e46f31a1c23dfbab15d55a93"
+sha256_texto: "644d3a873c62782644445341cc15808816adf760a574fdeb05ac4d758610e458"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 223, de 10 de novembro de 2026
@@ -41,7 +41,7 @@ DECLARAÇÃO DO IMPOSTO SOBRE A RENDA RETIDO NA FONTE – DIRF. RENDIMENTOS DO T
 
 D O C UM E N TO V A L ID AD O DO PAGAMENTO.
 
-Os rendimentos pagos em determinado ano-calendário e o respectivo Imposto sobre a Renda retido na fonte – IRRF devem constar na Declaração do Imposto sobre a Renda Retido na Fonte – Dirf referente a esse ano- calendário, ainda que os rendimentos sejam devolvidos à fonte pagadora em ano-calendário subsequente, por terem sido considerados como pagos indevidamente.
+Os rendimentos pagos em determinado ano-calendário e o respectivo Imposto sobre a Renda retido na fonte – IRRF devem constar na Declaração do Imposto sobre a Renda Retido na Fonte – Dirf referente a esse ano-calendário, ainda que os rendimentos sejam devolvidos à fonte pagadora em ano-calendário subsequente, por terem sido considerados como pagos indevidamente.
 
 Os valores relativos a rendimentos do trabalho assalariado pagos indevidamente em anos-calendário ou meses anteriores podem ser diminuídos do rendimento bruto na determinação da base de cálculo do imposto sobre a renda na fonte, no mês de sua devolução à fonte pagadora; na Dirf referente ao ano-calendário da devolução dos rendimentos constarão os rendimentos efetivamente pagos e o correspondente Imposto sobre a Renda retido na fonte.
 
@@ -133,7 +133,7 @@ I - que tenham sido objeto de retenção na fonte do imposto sobre a renda ou de
 
 D O C UM E N TO V A L ID AD O contribuições, ainda que em um único mês do ano-calendário;
 
-II - do trabalho assalariado, nos casos em que o valor pago durante o ano- calendário for igual ou superior ao estabelecido no art. 27;
+II - do trabalho assalariado, nos casos em que o valor pago durante o ano-calendário for igual ou superior ao estabelecido no art. 27;
 
 (...)
 
@@ -157,7 +157,7 @@ c) o respectivo valor do IRRF;
 
 (...)
 
-**Art. 27.** Para a apresentação da Dirf, deve ser considerado, a partir do ano- calendário de 2020, o valor pago durante o respectivo ano-calendário igual ou superior a R$ 28.559,70 (vinte e oito mil, quinhentos e cinquenta e nove reais e setenta centavos).
+**Art. 27.** Para a apresentação da Dirf, deve ser considerado, a partir do ano-calendário de 2020, o valor pago durante o respectivo ano-calendário igual ou superior a R$ 28.559,70 (vinte e oito mil, quinhentos e cinquenta e nove reais e setenta centavos).
 
 7. A incidência do Imposto sobre a Renda Retido na Fonte – IRRF sobre os rendimentos do trabalho assalariado pagos pela consulente é determinada pelo art. 7º, caput, inciso I, da Lei nº 7.713, de 22 de dezembro de 1988:
 
@@ -169,13 +169,13 @@ I - os rendimentos do trabalho assalariado, pagos ou creditados por pessoas fís
 
 (...)
 
-8. Por conseguinte, os rendimentos do trabalho assalariado pagos durante o ano- calendário, e o respectivo IRRF, em princípio, devem ser informados na Dirf, observados os critérios estipulados nos dispositivos acima transcritos.
+8. Por conseguinte, os rendimentos do trabalho assalariado pagos durante o ano-calendário, e o respectivo IRRF, em princípio, devem ser informados na Dirf, observados os critérios estipulados nos dispositivos acima transcritos.
 
 9. Na situação narrada pela consulente, no ano-calendário de 2023, determinado servidor não deveria ter recebido remuneração no período de licença por ele solicitada, “no entanto houve os pagamentos como se estivesse em exercício”; no ano-calendário de 2024, o servidor solicitou exoneração e, “No acerto, o servidor precisou devolver ao [consulente] os valores recebidos a maior em 2023, em vez de efetivamente receber”.
 
 10. Cabe assentar, primeiramente, que as informações a serem prestadas na Dirf estão relacionadas ao fato gerador do Imposto sobre a Renda; no caso, do Imposto sobre a Renda da Pessoa Física – IRPF.
 
-11. O fato gerador do IRPF e o consequente tratamento tributário na hipótese de rendimentos recebidos em certo ano-calendário que sejam devolvidos à fonte pagadora em ano- calendário posterior é matéria já examinada por esta Coordenação-Geral de Tributação – Cosit na Solução de Consulta Cosit nº 78, de 3 de abril de 2023. Assim, a orientação consignada nessa Solução de Consulta será observada na explanação que se segue, em obediência ao disposto no art. 31 da Instrução Normativa RFB nº 2.058, de 9 de dezembro de 2021.
+11. O fato gerador do IRPF e o consequente tratamento tributário na hipótese de rendimentos recebidos em certo ano-calendário que sejam devolvidos à fonte pagadora em ano-calendário posterior é matéria já examinada por esta Coordenação-Geral de Tributação – Cosit na Solução de Consulta Cosit nº 78, de 3 de abril de 2023. Assim, a orientação consignada nessa Solução de Consulta será observada na explanação que se segue, em obediência ao disposto no art. 31 da Instrução Normativa RFB nº 2.058, de 9 de dezembro de 2021.
 
 12. A íntegra da Solução de Consulta Cosit nº 78, de 3 de abril de 2023, pode ser obtida no site da Secretaria Especial da Receita Federal do Brasil (www.gov.br/receitafederal), no menu “Receita Federal”, opções “Acesso à Informação”, “Legislação e Jurisprudência”, “Legislação”, “Normas da Receita Federal”, mediante a indicação do número do ato e do ano de sua edição, nos campos próprios, ou diretamente neste link:
 
@@ -263,11 +263,11 @@ II - dos efeitos dos fatos efetivamente ocorridos.
 
 26. Note-se que, embora esse Parecer verse sobre “o tratamento tributário de
 
-D O C UM E N TO V A L ID AD O rendimentos recebidos acumuladamente”, então prescrito no art. 12 da Lei nº 7.713, de 22 de dezembro de 1988, e atualmente nos arts. 12-A e 12-B dessa mesma Lei, o entendimento mostra- se aplicável à situação descrita, porquanto se funda na premissa de que os rendimentos do trabalho assalariado pagos a maior em exercícios (anos-calendário) ou meses anteriores tenham já sido submetidos a tributação e sejam objeto de devolução à fonte pagadora, o que torna irrelevante o fato de tais rendimentos terem sido recebidos de forma acumulada ou de forma periódica.
+D O C UM E N TO V A L ID AD O rendimentos recebidos acumuladamente”, então prescrito no art. 12 da Lei nº 7.713, de 22 de dezembro de 1988, e atualmente nos arts. 12-A e 12-B dessa mesma Lei, o entendimento mostra-se aplicável à situação descrita, porquanto se funda na premissa de que os rendimentos do trabalho assalariado pagos a maior em exercícios (anos-calendário) ou meses anteriores tenham já sido submetidos a tributação e sejam objeto de devolução à fonte pagadora, o que torna irrelevante o fato de tais rendimentos terem sido recebidos de forma acumulada ou de forma periódica.
 
-27. Assim, com base no Parecer Normativo Cosit nº 5, de 8 de novembro de 1995, pode- se afirmar que os valores devolvidos pelo servidor à consulente no ano-calendário de 2024 podem ser diminuídos do rendimento bruto na determinação da base de cálculo do imposto na fonte no mês de sua devolução (e na determinação da base de cálculo do imposto na Declaração de Ajuste Anual).
+27. Assim, com base no Parecer Normativo Cosit nº 5, de 8 de novembro de 1995, pode-se afirmar que os valores devolvidos pelo servidor à consulente no ano-calendário de 2024 podem ser diminuídos do rendimento bruto na determinação da base de cálculo do imposto na fonte no mês de sua devolução (e na determinação da base de cálculo do imposto na Declaração de Ajuste Anual).
 
-28. Por conseguinte, na Dirf relativa ao ano-calendário de 2024 devem constar os rendimentos efetivamente pagos ao servidor e o respectivo IRRF. Tendo em vista que, segundo registrado na petição, o montante de rendimentos tributáveis a ser devolvido pelo servidor (no ano- calendário de 2024) era superior ao valor dessa mesma natureza recebido a esse título no ano- calendário de 2023, não haverá informação relativa a rendimentos tributáveis do trabalho assalariado decorrentes desse ajuste específico.
+28. Por conseguinte, na Dirf relativa ao ano-calendário de 2024 devem constar os rendimentos efetivamente pagos ao servidor e o respectivo IRRF. Tendo em vista que, segundo registrado na petição, o montante de rendimentos tributáveis a ser devolvido pelo servidor (no ano-calendário de 2024) era superior ao valor dessa mesma natureza recebido a esse título no ano-calendário de 2023, não haverá informação relativa a rendimentos tributáveis do trabalho assalariado decorrentes desse ajuste específico.
 
 CONCLUSÃO
 

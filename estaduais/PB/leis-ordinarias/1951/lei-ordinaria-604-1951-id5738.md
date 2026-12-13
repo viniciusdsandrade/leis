@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 60! de 9 de de 19 9 nover? ro a e pode metavo a brir o credito especial de .....• 7 457 578,60, para fins que especi- fica.
+LEI N. 60! de 9 de de 19 9 nover? ro a e pode metavo a brir o credito especial de .....• 7 457 578,60, para fins que especifica.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Governo do Estado autori- zado a abrir o crédito especial de l) 7 457 579,60 (sete mi- lhões, quatrocentos e cinquenta e sete mil, quinhentos e se- tenta e oito cruzeiros e sessenta centavos), ou a realizar com a Caixa Econômica l'ederal da Paraíba, operação de crédi- to até a mesma importância, para ocorrer a despesas com a ex tensão das rêdes de água, esgôto e iluminação elétrica do conjunto Residencial "Jardim Miramar", desta Canital.
+**Art. 18** - Fica o Governo do Estado autorizado a abrir o crédito especial de l) 7 457 579,60 (sete milhões, quatrocentos e cinquenta e sete mil, quinhentos e setenta e oito cruzeiros e sessenta centavos), ou a realizar com a Caixa Econômica l'ederal da Paraíba, operação de crédito até a mesma importância, para ocorrer a despesas com a ex tensão das rêdes de água, esgôto e iluminação elétrica do conjunto Residencial "Jardim Miramar", desta Canital.
 
 **Art. 22** - 0 crédito autorizado na presente
 

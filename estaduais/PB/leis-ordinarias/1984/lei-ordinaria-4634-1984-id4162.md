@@ -21,7 +21,7 @@ LEI N.° 4.634 , de 23 de outubro Reconhece de utilidade pública o GYMNASIUM ES
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecido de utilidade pública o GYMNASIUM ESPORTE CLUBE, com sede nesta Capital, e dá outras provi- dencias.
+**Art. 1º** - Fica reconhecido de utilidade pública o GYMNASIUM ESPORTE CLUBE, com sede nesta Capital, e dá outras providencias.
 
 Art 2º - Esta Lei entrará em vigor na data de sua públicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 23 de outubro de 1984;96 da Proclamação da República. SON EIT AGA BRA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 

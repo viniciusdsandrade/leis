@@ -25,7 +25,7 @@ Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Gov
 
 Art. 42da Constituição Estadual, promulgo a seguinte Lei Complementar: Art. Io Oartigo 8o o!a Lei Complementar n° 168, de 1996, alterada pelas Leis Complementares n°s 199, de 29 de dezembro de 1997 e213, de 25 de junho de 1999 passa avigorar acrescido de dois parágra fos/passando oParágrafo único para §Io, com aseguinte redação: "Art. 8<
 
-§ 2o 30% (trinta por cento) do total da receita obtida pelo Fundo Especial de Reequipamento Policial - FUNRESPOL em cada município serão aplicados pelo titular da Delegacia Civil, através de suplemento de fundo, nas atividades desenvolvidas pela Polícia Civil no respectivo município. $ 3o Serão considerados indisponíveis os recursos arrecadados ç não aplicados na forma do para- grafo anterior". \
+§ 2o 30% (trinta por cento) do total da receita obtida pelo Fundo Especial de Reequipamento Policial - FUNRESPOL em cada município serão aplicados pelo titular da Delegacia Civil, através de suplemento de fundo, nas atividades desenvolvidas pela Polícia Civil no respectivo município. $ 3o Serão considerados indisponíveis os recursos arrecadados ç não aplicados na forma do paragrafo anterior". \
 
 **Art. 2o** Esta Lei Complementar entra em vigor na data de sua, publjcabão. ASSEMBLÉIA LEGISLATIVA, 13 de maio de^€T02.
 

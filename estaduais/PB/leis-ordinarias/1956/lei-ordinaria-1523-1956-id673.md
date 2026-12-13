@@ -19,7 +19,7 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.. IEI N° 1.523, DE 5 
 
 O Presidente da Assembléia faz saber que o Poder Legi lativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a conce- der ao Rotary Clube de João Pessoa un auxilio de $ 80.000,00 (01 - tenta nil cruzeiros), para ampliação da "Escola Rotary", mantida pela mesna Instituição, no bairro de Jaguaribe.
+**Art. 19** - Fica o Govêrno do Estado autorizado a conceder ao Rotary Clube de João Pessoa un auxilio de $ 80.000,00 (01 - tenta nil cruzeiros), para ampliação da "Escola Rotary", mantida pela mesna Instituição, no bairro de Jaguaribe.
 
 **Art. 28** - Para atender à despesa de que trata esta Lei fica o Poder Executivo autorizado a abrir o crédito correspondente.
 

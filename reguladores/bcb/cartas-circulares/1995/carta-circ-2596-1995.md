@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002596
 
-Retifica a data estabelecida para aplicacao da Taxa de Juros de Longo Prazo em financiamen- tos de credito rural de inves- timento, contratados com recur- sos das Operacoes Oficiais de Credito.
+Retifica a data estabelecida para aplicacao da Taxa de Juros de Longo Prazo em financiamentos de credito rural de investimento, contratados com recursos das Operacoes Oficiais de Credito.
 
 A vista do disposto no art. 14 e seu paragrafo unico da Lei n. 9.126, de 10.11.95, retificamos os termos dos incisos I e II da Carta-Circular n. 2.591, de 25.10.95, esclarecendo que:
 

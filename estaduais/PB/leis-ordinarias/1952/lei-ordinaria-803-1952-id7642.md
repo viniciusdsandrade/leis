@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 - 123 - distribuidos por cadeiras, correspondentes aos cursos ministrados nas diversas séries, serao providos por concursos realizados em o bediência aos programas vigentes e subordinados às normas fixadas pelo orgão competente do Ministério de Educaçao e Saúde.
 
-**Art. 38** - Enquanto não houver professores habi- litados em concurso, os cargos de Professor criados por esta Le 1 poderão ser providos interinamente.
+**Art. 38** - Enquanto não houver professores habilitados em concurso, os cargos de Professor criados por esta Le 1 poderão ser providos interinamente.
 
 **Art. 49** - Para os cursos de lingua e literatura estrangeira e outros, poderão ser contratados professores fora do Estado ou do País, mediante retribuiçao que for convencionada.
 
-**Art. 52** - Ficam criados um cargo de Diretor, pa- drao "O", e um cargo de Secretário, padrão "I", incluidos entre os isolados de provimento em comissão, do Quadro Permanente, lotados na Faculdade de Filosofia da Paraíba.
+**Art. 52** - Ficam criados um cargo de Diretor, padrao "O", e um cargo de Secretário, padrão "I", incluidos entre os isolados de provimento em comissão, do Quadro Permanente, lotados na Faculdade de Filosofia da Paraíba.
 
 Art. 6l - A dotação dos cargos criados por esta Lei, necessários ao funcionamento da Faculdade no corrente ano , correrá por conta da verba 7, Capítulo 44, do Orçamento vigente.
 

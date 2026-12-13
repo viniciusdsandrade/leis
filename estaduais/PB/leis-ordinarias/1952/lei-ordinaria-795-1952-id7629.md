@@ -27,7 +27,7 @@ LEI N° 795 de 10 de outubro de 1952 Reconhece de utilidade pública a Escola "A
 
 Faço saber que o Poder Degislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade públicaa escola denominada "Abel da Silva", situada à Avenida Cruz das Ar- mas, nesta Capital.
+**Art. 19** - Fica reconhecida de utilidade públicaa escola denominada "Abel da Silva", situada à Avenida Cruz das Armas, nesta Capital.
 
 **Art. 28** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de outubro de 1952; 64º da Proclamação da República.
 
@@ -35,9 +35,9 @@ Osías Nacre Gomes
 
 - 118 - (Publicada no "Diário Oficial" de 12.10.52).
 
-LEI Nº 796 de 10 de outubro de 1952 Autoriza a abertura do crédito es- pecifica. a$ 60,000,00 para fino que eg
+LEI Nº 796 de 10 de outubro de 1952 Autoriza a abertura do crédito especifica. a$ 60,000,00 para fino que eg
 
-Faço saber que o Poder Begislativo decreta e eu sancioro a seguinte Lei: Artigo úrico - Fica o Executivo autorizado a a - brir o crédito especial de G$ 60.000,00 (sessenta mil cruzeiros) , destinado ao pagamento das despesas de hospedagem oficial de perso- nalidades de relêvo e comissões representativas de entidados coleti vas, que visitaram a Paraíba, no corrente exercício. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 10 de outubro de 1952; 64º da Proclamaçao da República .
+Faço saber que o Poder Begislativo decreta e eu sancioro a seguinte Lei: Artigo úrico - Fica o Executivo autorizado a a - brir o crédito especial de G$ 60.000,00 (sessenta mil cruzeiros) , destinado ao pagamento das despesas de hospedagem oficial de personalidades de relêvo e comissões representativas de entidados coleti vas, que visitaram a Paraíba, no corrente exercício. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 10 de outubro de 1952; 64º da Proclamaçao da República .
 
 Joao Jurema (Publicada no "Diário Oficial" de 12.10.52).
 

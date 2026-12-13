@@ -21,11 +21,11 @@ Autoriza a doação de terreno do Do mínio do Estado à Casa do Pequeno Davi, e
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-Art. lQ - Fica o Poder Executivo autorizado a doar à Casa do Pequeno Davi, de assistência ao Menor Carente, um terre- no localizado na rua João Ramalho (antiga Travessa Genésio de An- drade), no baixo RÓger, nesta Capital, com as respectivas benfei- torias, destinado a servir de sede da instituição e de abrigo para os trabalhos que realiza em benefício dos habitantes do bairro.
+Art. lQ - Fica o Poder Executivo autorizado a doar à Casa do Pequeno Davi, de assistência ao Menor Carente, um terreno localizado na rua João Ramalho (antiga Travessa Genésio de Andrade), no baixo RÓger, nesta Capital, com as respectivas benfeitorias, destinado a servir de sede da instituição e de abrigo para os trabalhos que realiza em benefício dos habitantes do bairro.
 
-Art. 2Q - O terreno de que trata o artigo anterior tem as seguintes dimensões e confrontações: 33,00 m de frente para a citada rua João Ramalho; 29,00 m de fundos, limitando-se com o terreno pertencente ao Sr. MALAQUIAS DE CARVALHO; 35,00 m do lado esquerdo, limitando-se com o terreno pertencente ao Sr. PAULO AL- VES; 37,00 m do lado direito, limitando-se com o terreno do Sr. LUIZ ANTONIO RIBEIRO DA SILVA.
+Art. 2Q - O terreno de que trata o artigo anterior tem as seguintes dimensões e confrontações: 33,00 m de frente para a citada rua João Ramalho; 29,00 m de fundos, limitando-se com o terreno pertencente ao Sr. MALAQUIAS DE CARVALHO; 35,00 m do lado esquerdo, limitando-se com o terreno pertencente ao Sr. PAULO ALVES; 37,00 m do lado direito, limitando-se com o terreno do Sr. LUIZ ANTONIO RIBEIRO DA SILVA.
 
-Art. 3Q - O imóvel reverterá ao patrimõnio do Esta- do, caso nao seja utilizado, para os fins indicados no art. lQ, den tro do prazo de 01 (um) ano, contado da data de assinatura da Escri tura de Doação.
+Art. 3Q - O imóvel reverterá ao patrimõnio do Estado, caso nao seja utilizado, para os fins indicados no art. lQ, den tro do prazo de 01 (um) ano, contado da data de assinatura da Escri tura de Doação.
 
 /nvs
 

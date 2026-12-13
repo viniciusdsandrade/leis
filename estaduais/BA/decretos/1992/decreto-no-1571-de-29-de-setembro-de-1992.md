@@ -4,7 +4,7 @@ uf: "BA"
 tipo: "Decreto"
 numero: "1571"
 data: 1992-09-29
-ementa: "Altera o 3º Plano Trimestral de Aplicação da Secretaria da Indústria, Comércio e Turismo e determina outras providên-cias."
+ementa: "Altera o 3º Plano Trimestral de Aplicação da Secretaria da Indústria, Comércio e Turismo e determina outras providências."
 publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-1571-de-29-de-setembro-de-1992"
@@ -14,7 +14,7 @@ baixado_em: 2026-10-16
 
 DECRETO Nº 1.571 DE 29 DE SETEMBRO DE 1992
 
-Altera o 3º Plano Trimestral de Aplicação da Secretaria da Indústria, Comércio e Turismo e determina outras providên-cias.
+Altera o 3º Plano Trimestral de Aplicação da Secretaria da Indústria, Comércio e Turismo e determina outras providências.
 
 O GOVERNADOR DO ESTADO DA BAHIA, no uso de suas atribuições, com fundamento no que dispõe o artigo 27, parágrafos 3º , e 5º da Lei nº 2.322/66 , com a redação dada pela Lei nº 3.737/79 ,
 

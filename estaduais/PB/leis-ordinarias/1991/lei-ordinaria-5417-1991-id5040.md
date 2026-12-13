@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.417 , de 08 de julho de 1991
 
-Reconhece de Utilidade Pública a Fun- dação Toinho Olímpio - FUNTOL, e dá outras providências.
+Reconhece de Utilidade Pública a Fundação Toinho Olímpio - FUNTOL, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

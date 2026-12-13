@@ -199,7 +199,7 @@ XXVI – representar ao juízo, para instauração de processos administrativos,
 
 **Art. 17.** O artigo 27, da Lei Complementar Estadual nº 01, de 30 de março de 1990, passa a vigorar com a seguinte redação: “Art. 27. São órgãos de execução da Defensoria Pública os Defensores Públicos de 1ª, 2ª, 3ª e 4ª Classe, competindo-lhes a execução das atribuições institucionais, a defesa judicial e extrajudicial, individual e coletiva dos necessitados, observado o disposto no artigo 3º desta lei complementar.”
 
-**Art. 18.** O artigo 28, da Lei Complementar Estadual nº 01, de 30 de março de 1990, passa a vigorar com a seguinte redação: “Art. 28. A Ouvidoria-Geral é órgão auxiliar da Defensoria Pública, de promoção da qualidade dos serviços prestados pela Instituição, competindo- lhe:
+**Art. 18.** O artigo 28, da Lei Complementar Estadual nº 01, de 30 de março de 1990, passa a vigorar com a seguinte redação: “Art. 28. A Ouvidoria-Geral é órgão auxiliar da Defensoria Pública, de promoção da qualidade dos serviços prestados pela Instituição, competindo-lhe:
 
 I – propor aos órgãos de administração superior da Defensoria Pública medidas e ações que visem à consecução dos princípios institucionais e ao aperfeiçoamento dos serviços prestados;
 
@@ -225,7 +225,7 @@ VII – coordenar a realização de pesquisas periódicas e produzir estatístic
 
 **§ 3º** O regulamento a que se refere este artigo disciplinará o funcionamento do estágio e da residência no âmbito da Defensoria Pública, bem como estabelecerá critérios de seleção, avaliação, permanência e dispensa.
 
-**§ 4º** O Defensor Público junto ao qual atuar o estagiário ou residente jurídico deverá orientá-lo e distribuir- lhe tarefas, apresentando à Coordenadoria de Estágio a avaliação do desempenho do mesmo.
+**§ 4º** O Defensor Público junto ao qual atuar o estagiário ou residente jurídico deverá orientá-lo e distribuir-lhe tarefas, apresentando à Coordenadoria de Estágio a avaliação do desempenho do mesmo.
 
 **§ 5º** O estágio e a residência, desenvolvido pelo acadêmico, qualquer que seja o tempo de duração, não gera nenhum vínculo jurídico funcional, empregatício ou obrigacional, por parte do poder público, nos termos da lei.
 

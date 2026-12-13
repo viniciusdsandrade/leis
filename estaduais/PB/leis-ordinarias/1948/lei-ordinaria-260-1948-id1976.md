@@ -19,9 +19,9 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA P. B.
 
 LEI N° 260, DE 10 DE DEZEMBRO DE 1948 Concede pensão a D. Josefa de Araujo Lima.
 
-O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguin- te Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedida a D. Josefa de A- raújo Lima, viúva do antigo funcionário do Estado, Luiz Pergentino de Lima, uma pensão mensal de 0$ 300,00 ( Tre- zentos cruzeiros ).
+**Art. 18** - Fica concedida a D. Josefa de A- raújo Lima, viúva do antigo funcionário do Estado, Luiz Pergentino de Lima, uma pensão mensal de 0$ 300,00 ( Trezentos cruzeiros ).
 
 **Art. 28** - É o Govêrno do Estado autorizado a abrir o crédito especial necessário ao pagamento da des pesa no corrente exercício.
 

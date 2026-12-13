@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 59 LEl N. 2.172 de 14 de Outubro Fica o Govêrno do Dotado, torizado a elevar a subvenção da Esco la do Serviço Social da Paraíba, e dã outras providências.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e cu san- ciono a seguinte Tei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Tei:
 
-**Art. 19** - Fica elevada de C) 200.000,00 (duzentos mil cruzeiros) para ta 300.000,00 (trezentos mil cruzeiros), a sub- venção anual concedida A Escola do Serviço Social da Paraíba.
+**Art. 19** - Fica elevada de C) 200.000,00 (duzentos mil cruzeiros) para ta 300.000,00 (trezentos mil cruzeiros), a subvenção anual concedida A Escola do Serviço Social da Paraíba.
 
-**Art. 2º** - Fica o Poder Executivo autorizado a abrir o crédito especial na importância de 0$ 100.000,00 (cem mil cruzei- ros), para ocorrer ao pagamento correspondente ao exercício de 1959.
+**Art. 2º** - Fica o Poder Executivo autorizado a abrir o crédito especial na importância de 0$ 100.000,00 (cem mil cruzeiros), para ocorrer ao pagamento correspondente ao exercício de 1959.
 
 **Art. 38** - A referida subvenção deverá constar dos fu turos orgamentos.
 

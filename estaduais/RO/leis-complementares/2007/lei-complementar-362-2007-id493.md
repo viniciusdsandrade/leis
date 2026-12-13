@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **Art. 1º.** O quadro do Anexo II, da Lei Complementar n° 224, de 4 de janeiro de 2000, que dispõe sobre os Cargos de Direção Superior da Secretaria de Estado do Desenvolvimento Ambiental - SEDAM passa a vigorar nos termos do Anexo único desta Lei Complementar.
 
-**Art. 2º.** As despesas decorrentes da presente Lei Complementar correrão à conta de dotação orça- mentária própria da SEDAM.
+**Art. 2º.** As despesas decorrentes da presente Lei Complementar correrão à conta de dotação orçamentária própria da SEDAM.
 
 **Art. 3°.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 15 de janeiro de 2007, 119° da República. nere ASSOL IVO NARCISO Governador
 

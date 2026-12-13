@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/14213"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/14213/14213_texto_integral.pdf"
 sha256_fonte: "c7d82fbc5480b27898b516652d3b8366e0a72e96e3ba12c1e7deacce6c37480d"
-sha256_texto: "3b58d4b16bc8f017dbb37b629b01121b0dc5a8c06c7893a7b414ce283efe2776"
+sha256_texto: "0ff81d590df13ad2e55e6398be1303ddc1fc7c1eb29976b87f25016205cf2ebd"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,9 +29,9 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Parágrafo único** – Consideram-se serviços os de:
 
-1 – Médicos, inclusive análises clínicas, eletricidade médica, radioterapia, ultra- sonografia, radiologia, tomografia e congêneres;
+1 – Médicos, inclusive análises clínicas, eletricidade médica, radioterapia, ultra-sonografia, radiologia, tomografia e congêneres;
 
-2 – Hospitais, clínicas, sanatórios, laboratórios de análise, ambulatórios, prontos- socorros, manicômios, casa de saúde, de repouso e de recuperação e congêneres;
+2 – Hospitais, clínicas, sanatórios, laboratórios de análise, ambulatórios, prontos-socorros, manicômios, casa de saúde, de repouso e de recuperação e congêneres;
 
 3 – Bancos de sangue, leite, pele, olhos, sêmen e congêneres;
 
@@ -207,7 +207,7 @@ g) Execução de música, individualmente ou por conjuntos;
 
 83 – Taxidermia;
 
-84 – Recrutamento, agenciamento, seleção, colocação ou fornecimento de mão- de-obra, mesmo em caráter temporário, inclusive por empregados do prestador do serviço ou por trabalhadores avulsos por ele contratados;
+84 – Recrutamento, agenciamento, seleção, colocação ou fornecimento de mão-de-obra, mesmo em caráter temporário, inclusive por empregados do prestador do serviço ou por trabalhadores avulsos por ele contratados;
 
 85 – Propaganda e publicidade, inclusive promoção de vendas, planejamento de campanhas ou sistemas de publicidade, elaboração de desenhos, textos e demais materiais publicitários (exceto sua impressão, reprodução ou fabricação);
 
@@ -251,7 +251,7 @@ I – Quando a prestação de serviço ocorrer sob forma de trabalho pessoal do 
 
 II – Quando os serviços a que se referem os itens 1, 4, 8, 25, 52, 88, 89, 90, 91 e 92 da lista que acompanha o parágrafo único do artigo 40 desta lei forem prestados por sociedades, estas ficarão sujeitas ao imposto calculado anualmente, na forma das alíneas “a” e “b” do item III da Tabela consubstanciada no artigo 55 desta lei, multiplicado pelo número de profissionais habilitados que sejam sócios, empregados ou não, que prestem serviços em nome da sociedade, embora assumindo responsabilidade pessoal pelos serviços executados, nos termos da lei aplicável ao exercício de sua profissão;
 
-III - Quando a prestação de serviço a que se referem os itens 38, 42, 68, 69 e 70 da lista de serviços constante do parágrafo único do artigo 40 desta lei envolver o fornecimento de mercadorias, o imposto será calculado excluindo- se a parcela que tenha servido de base de cálculo para o Imposto de Circulação de Mercadorias;
+III - Quando a prestação de serviço a que se referem os itens 38, 42, 68, 69 e 70 da lista de serviços constante do parágrafo único do artigo 40 desta lei envolver o fornecimento de mercadorias, o imposto será calculado excluindo-se a parcela que tenha servido de base de cálculo para o Imposto de Circulação de Mercadorias;
 
 IV – Quando os serviços forem prestados por laboratórios de análises clínicas e eletricidade médica, conforme previsto no item 1 da lista constante parágrafo único do artigo 40 desta lei, o imposto será calculado anualmente, na forma do item IV da Tabela consubstanciada no artigo 55 desta lei, multiplicado pelo número de profissionais habilitados, que prestem serviços em nome da sociedade, embora assumindo responsabilidade pessoal pelos serviços executados, nos termos da lei aplicável ao exercício de sua profissão;
 
@@ -265,7 +265,7 @@ b) ao valor das subempreitadas já tributadas pelo imposto.
 
 ESPECIFICAÇÃO E ANO DE ALÍQUOTA S/ QUANTIDADE DISCRIMINAÇÃO ATIVIDADE RECEITA BRU- DE TA MENSAL O.T.N.
 
-I - Itens correspon- dentes aos serviços previstos no parágra- fo único do artigo 40:
+I - Itens correspondentes aos serviços previstos no parágrafo único do artigo 40:
 
 a) item 2 6%
 
@@ -275,11 +275,11 @@ c) item 97, quanto aos serviços de transporte coletivo 7%
 
 d) item 60: a, b, c, d, f, g... 10% e (jogos eletrônicos) 20%
 
-e) serviços prestados por instituições finan- ceiras 10%
+e) serviços prestados por instituições financeiras 10%
 
 f) demais serviços 6%
 
-II - Trabalho pessoal do contribuinte (servi- ços previstos no item I do artigo 54):
+II - Trabalho pessoal do contribuinte (serviços previstos no item I do artigo 54):
 
 a) atividades para as quais se exige nível superior até 2 anos isento de 2 anos e 1 dia / até 5 anos 9,49 de 5 anos em diante 14,23
 
@@ -287,7 +287,7 @@ b) demais atividades até 2 anos isento de 2 anos e
 
 1 dia até 5 anos 4,74 de 5 anos em diante 7,11
 
-III - Sociedades profis- sionais destinadas a prestação de serviços constantes dos itens 1, 4, 8, 25, 52, 88, 89, 90, 91 e 92 da lista constante do artigo 40:
+III - Sociedades profissionais destinadas a prestação de serviços constantes dos itens 1, 4, 8, 25, 52, 88, 89, 90, 91 e 92 da lista constante do artigo 40:
 
 a) profissionais de nível superior 17,79
 

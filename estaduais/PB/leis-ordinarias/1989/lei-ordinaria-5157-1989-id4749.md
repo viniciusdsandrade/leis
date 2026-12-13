@@ -25,7 +25,7 @@ O GOV ERN ADO R DO ESTA DO DA PAR AÍBA : Faço saber que o Poder Legislativo de
 
 **Art. 29** - Revo gam- se as disp osiç ões em con trár io.
 
-**Art. 39** - Esta Lei entr a em vigo r na data de sua pu- blic ação .
+**Art. 39** - Esta Lei entr a em vigo r na data de sua public ação .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pess oa, 11 de julh o de 1989 ; 1019 da Proc lama ção da Rep úblic a.
 

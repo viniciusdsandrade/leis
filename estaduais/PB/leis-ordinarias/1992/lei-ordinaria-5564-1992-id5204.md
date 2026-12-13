@@ -17,15 +17,15 @@ Ili GOVERNO DA PARA1BA
 
 LEI N. 0 5.564 , de 03 de fevereiro de 19 92
 
-Dispõe sobre os procedimento s para elaboração e cálculo da folha de pa- gamento dos servidores públicos ci- vis do Poder Executivo, e dá outras providências .
+Dispõe sobre os procedimento s para elaboração e cálculo da folha de pagamento dos servidores públicos civis do Poder Executivo, e dá outras providências .
 
 O GOVEHNADO R DO ESTADO DA PARA1BA: Fa~'.O saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lO - Os procedimento s para elaboração e cál- culo da folha de pagamento dos servidores públicos civis do Poder Executivo reger-se-ão pelo disposto nesta Lei.
+Art. lO - Os procedimento s para elaboração e cálculo da folha de pagamento dos servidores públicos civis do Poder Executivo reger-se-ão pelo disposto nesta Lei.
 
-Parágrafo Onico - As autarquias, os órgãos de re- gime especial e as fundações mantidas pelo Estado adaptarão os procedimento s de elaboração e cálculo da folha de pagamento de seus servidores às disposições desta Lei, em prazo não superior a 60 (sessenta) dias contados da data de sua publicação.
+Parágrafo Onico - As autarquias, os órgãos de regime especial e as fundações mantidas pelo Estado adaptarão os procedimento s de elaboração e cálculo da folha de pagamento de seus servidores às disposições desta Lei, em prazo não superior a 60 (sessenta) dias contados da data de sua publicação.
 
-**Art. 20** - As parcelas da retribuição pecuniária a cada servidor, incluindo vencimento e vantagens a serem utiliza- dos no cálculo da remuneração, serão classificada s nas seguintes categorias:
+**Art. 20** - As parcelas da retribuição pecuniária a cada servidor, incluindo vencimento e vantagens a serem utilizados no cálculo da remuneração, serão classificada s nas seguintes categorias:
 
 I - Vencimento;
 
@@ -47,7 +47,7 @@ il lifil ...O h., .o'.4~~:\ J 1, ...L.Lr GU!N ETE Uv'lL DO GO\iJ tNAD OA
 
 -2- Art . 30 - Além das cat ego rias pre vis tas no Est atu to do Ser vid or Púb lico , adm item -se, exc epc ion alm ent e, as seg uin tes ca teg ori as adi cio nai s de par cel as com pon ente s da rem une raçã o:
 
-I - Dif ere nça s, par a eng lob ar as par cel as cor res pon - den tes ao pag ame nto de com plem enta ção de rem une raçã o, eve ntu alm en- te, pag as a men or em per íod os ant erio res ao da res pec tiva folh a de pag ame nto e que incl uem :
+I - Dif ere nça s, par a eng lob ar as par cel as cor res pon - den tes ao pag ame nto de com plem enta ção de rem une raçã o, eve ntu alm ente, pag as a men or em per íod os ant erio res ao da res pec tiva folh a de pag ame nto e que incl uem :
 
 a) dife ren ças rel ativ as a qua lqu er tipo de par cel a de rem une raçã o;
 
@@ -63,7 +63,7 @@ b) pec úni a por fér ias ;
 
 c) pec úni a por lice nça prê mio .
 
-III - Esp eci ais , par a eng lob ar as par cel as de nat ure za não est atu tár ia eve ntu alm ent e pag as pel o Est ado e con stit uíd as ex- clu siva men te por :
+III - Esp eci ais , par a eng lob ar as par cel as de nat ure za não est atu tár ia eve ntu alm ent e pag as pel o Est ado e con stit uíd as exclu siva men te por :
 
 a) van tage m dec orr ent e do reg ime CLT ;
 
@@ -79,31 +79,31 @@ Art . 50 - Os cód igo s de pag ame ntos adm itid os em cad a cat ego ria e seu 
 
 Lei .
 
--3- lQ - Quando a remunera ção atual do servido r § in- cluir dois ou mais códigos eliminad os e substitu ídos por um único código, conside rar-se-á , para efeito de definiçã o do novo valor, a sorna dos códigos eliminad os.
+-3- lQ - Quando a remunera ção atual do servido r § incluir dois ou mais códigos eliminad os e substitu ídos por um único código, conside rar-se-á , para efeito de definiçã o do novo valor, a sorna dos códigos eliminad os.
 
-2Q - Fica o Poder Executiv o obrigado a manter atua § lizado e disponív el um cadastro dos códigos de pagamen tos de cada categor ia estabele cidos no Anexo I desta Lei, contendo a base le- gal e os procedim entos de cálculo específicos.
+2Q - Fica o Poder Executiv o obrigado a manter atua § lizado e disponív el um cadastro dos códigos de pagamen tos de cada categor ia estabele cidos no Anexo I desta Lei, contendo a base legal e os procedim entos de cálculo específicos.
 
 Art. 6Q - Os contra-c heques dos servido res inativos deverão apresen tar a discrimi nação do valor global dos provento s corno se ativos fossem.
 
 Art. 7Q - Ficam extintos e eliminad os do Sistema de Pagamen to de Pessoal os códigos constan tes do Anexo II, desta Lei.
 
-Art. SQ - Serão codifica das como Outros Acréscim os Pecuniá rios, sem incorpo rar a respecti va remuner ação, as gratifi- cações indicada s a seguir para os grupos ocupaci onais abaixo espe- cificado s:
+Art. SQ - Serão codifica das como Outros Acréscim os Pecuniá rios, sem incorpo rar a respecti va remuner ação, as gratificações indicada s a seguir para os grupos ocupaci onais abaixo especificado s:
 
 I - A Gratific ação SEI, para os servido res do Grupo Ocupaci onal Serviços de Informá tica - SEI e para os que possuem classificação funciona l no interval o 030.00 a 030.77;
 
-II - As Gratific ações de Risco de Vida, de Função Po- licial Civil e de Atividad es Especia is GPC-GAJ , para servido res in tegrante s do Grupo Ocupaci onal Polícia Civil - GPC;
+II - As Gratific ações de Risco de Vida, de Função Policial Civil e de Atividad es Especia is GPC-GAJ , para servido res in tegrante s do Grupo Ocupaci onal Polícia Civil - GPC;
 
 III - A Gratific ação de Atividad es Especia is GAJ e a Gratific ação de Atividad es Especia is GPC-GAJ , para os servido res do Grupo Ocupaci onal Apoio Judiciár io-GAJ;
 
-IV - A Gratific ação de Atividad es Especia is CIPES Lei nQ 4.995/87 , para os servidor es do Grupo Ocupaci onal Ciência , Pes- quisa e Tecnolo gia - CIPES.
+IV - A Gratific ação de Atividad es Especia is CIPES Lei nQ 4.995/87 , para os servidor es do Grupo Ocupaci onal Ciência , Pesquisa e Tecnolo gia - CIPES.
 
-§ lQ - Os servidor es não integran tes dos Grupos Ocu- paciona is acima e que percebam qualque r das gratific ações especi- ficadas neste artigo poderão continu ar a percebê -la, mediant e exp~ sição de motivos do Secretá rio da respecti va pasta, devidam ente aprovada pelo Governa dor do Estado, comprov ando a execução de ati- vidades às quais seja a gratific ação inerente .
+§ lQ - Os servidor es não integran tes dos Grupos Ocu- paciona is acima e que percebam qualque r das gratific ações especificadas neste artigo poderão continu ar a percebê -la, mediant e exp~ sição de motivos do Secretá rio da respecti va pasta, devidam ente aprovada pelo Governa dor do Estado, comprov ando a execução de atividades às quais seja a gratific ação inerente .
 
 -4-
 
-2Q - A Gratificação prevista no art. 197, § inciso XV, da Lei Complementar 39/85, fica com o seu valor pecuniário i- nalterado até a reavaliação de sua concessão, a partir da vigência desta Lei, em procedimento idêntico ao previsto no Parágrafo ante- rior.
+2Q - A Gratificação prevista no art. 197, § inciso XV, da Lei Complementar 39/85, fica com o seu valor pecuniário i- nalterado até a reavaliação de sua concessão, a partir da vigência desta Lei, em procedimento idêntico ao previsto no Parágrafo anterior.
 
-Art. 9Q - O reajuste relativo às parcelas integran- tes da categoria Outros Acréscimos Pecuniários ocorrerá quando e na mesma proporção do reajuste do vencimento do cargo e nível em que o acréscimo foi concedido.
+Art. 9Q - O reajuste relativo às parcelas integrantes da categoria Outros Acréscimos Pecuniários ocorrerá quando e na mesma proporção do reajuste do vencimento do cargo e nível em que o acréscimo foi concedido.
 
 **Art. 10** - Esta Lei entrará em vigor na data de sua publicação.
 

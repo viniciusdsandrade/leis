@@ -17,11 +17,11 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5. 810 , de 18 de outubro de 19 93
 
-Denomina de FRANCISCO C!CERO SOBRINHO a Escola Estadual de 10 grau do Núcleo Habitacio nal III (Perímetro Irrigado de são Gonçalo), no município de Sou- sa, e dá outras providênc ias.
+Denomina de FRANCISCO C!CERO SOBRINHO a Escola Estadual de 10 grau do Núcleo Habitacio nal III (Perímetro Irrigado de são Gonçalo), no município de Sousa, e dá outras providênc ias.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc1ono a seguinte Lei:
 
-Art. lo - Fica denominad a de "Escola Estadual de lo grau Francisco Cícero Sobrinho" a Escola Estadual de lo grau do Nú- cleo Habitacio nal III (Perímetro Irrigado de São Gonçalo), no muni- cípio de Sousa-PB.
+Art. lo - Fica denominad a de "Escola Estadual de lo grau Francisco Cícero Sobrinho" a Escola Estadual de lo grau do Núcleo Habitacio nal III (Perímetro Irrigado de São Gonçalo), no município de Sousa-PB.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicaçã o.
 

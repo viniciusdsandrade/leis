@@ -17,19 +17,19 @@ baixado_em: 2026-10-13
 
 LEI N.º 5. 750 , de 11 de junho de 1993
 
-Dispõe sobre a representacão dos car- gos comissionados que menciona, e dá outras providências.
+Dispõe sobre a representacão dos cargos comissionados que menciona, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10110 a seguinte Lei:
 
-Art. lQ - A representacão dos cargos comissionados classificados nos símbolos SE-2, SE-3 e SE-4 e dos dirigentes de Autarquias, Õrgãos de Regime Especial e Fundacões são as constan- tes do anexo a esta Lei.
+Art. lQ - A representacão dos cargos comissionados classificados nos símbolos SE-2, SE-3 e SE-4 e dos dirigentes de Autarquias, Õrgãos de Regime Especial e Fundacões são as constantes do anexo a esta Lei.
 
-Parágrafo Onico - As remuneracões dos cargos de dirigentes em Empresas Públicas e Sociedades de Economia Mista, atendido o disposto no art. 173 da Constituicão Federal, serão fixadas por proposta do Governador do Estado, através de seu repre- sentante, à respectiva Assembléia Geral ou Conselho, conforme o caso.
+Parágrafo Onico - As remuneracões dos cargos de dirigentes em Empresas Públicas e Sociedades de Economia Mista, atendido o disposto no art. 173 da Constituicão Federal, serão fixadas por proposta do Governador do Estado, através de seu representante, à respectiva Assembléia Geral ou Conselho, conforme o caso.
 
 Art. 2Q - Os vencimentos dos cargos em comissão re feridos nesta Lei deverão ser ajustados ao limite estabelecido na
 
 Lei Complementar nQ 15/93.
 
-Art. 3Q - A classificacão das entidades por cate- goria será feita por Decreto do Governador do Estado.
+Art. 3Q - A classificacão das entidades por categoria será feita por Decreto do Governador do Estado.
 
 Art. 4Q - Esta Lei entra em vigor na data de sua publicacão, retroagindo seus efeitos pecuniários ao dia 111 de mar co de 1993.
 
@@ -37,7 +37,7 @@ CAE/nvs
 
 -02-
 
-Art. SQ - Revogam-se as disposições em con- trário, especialmente a Lei nQ 5.396, de 24 de abril de 1991.
+Art. SQ - Revogam-se as disposições em contrário, especialmente a Lei nQ 5.396, de 24 de abril de 1991.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de junho de 1993; lOSQ da Proclamação da República.
 

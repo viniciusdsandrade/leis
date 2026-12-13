@@ -21,7 +21,7 @@ LEI N. 1.354, de 29 de novembro de 1955 Abre o crédito especial de [ ..... 2500
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica aberto o crédito especial de C$ 2.500.000,00 (dois milhões e quinhentos mil cruzeiros), para a- tender, no presente exercício, ao pagamento de dívidas reconhe- cidas pelo Govêrno do Estado a servidores públicos, o que se f2 ra observando o seguinte critério:
+**Art. 12** - Fica aberto o crédito especial de C$ 2.500.000,00 (dois milhões e quinhentos mil cruzeiros), para atender, no presente exercício, ao pagamento de dívidas reconhecidas pelo Govêrno do Estado a servidores públicos, o que se f2 ra observando o seguinte critério:
 
 I - pagamento integral das dívidas até ($ 1.000,00 (hum mil cruzeiros), inclusive;
 
@@ -29,7 +29,7 @@ II - as demais serão pagas, no corrente exercício, as parcelas de;
 
 a) 50% para as de importância superior a ($ ...... 1.000,00 (hum mil cruzeiros) até @$ 5.000,00 (cinco m11 cruzei - ros), inclusive;
 
-b) 30% para as de importância superior a ( ...... 5.000,00 (cinco mil cruzeiros) até @$ 10.000,00 (dez m11 cruzei- ros) inclusive;
+b) 30% para as de importância superior a ( ...... 5.000,00 (cinco mil cruzeiros) até @$ 10.000,00 (dez m11 cruzeiros) inclusive;
 
 c) 20% para as de importância superior a ($ ...... 10.000,00 (dez m1l cruzeiros) até @ 20.000,00 (vinte mil cruzel ros, inclusive;
 
@@ -41,4 +41,4 @@ d) 10% para as de importância superior a ($ .... $ 20.000,00 (vinte m11 cruzeir
 
 **Art. 20** - A presente Le1 entrará em vigor na de ta de sua publicação.
 
-**Art. 30** - Revogam-se as disposições em contra - rio. Palácio do Govêrno do Estado da Paraíba, em Jo- ão Pessoa, 29 de novembro de 1955, 679 da Proclamação da Repúbli- ca •
+**Art. 30** - Revogam-se as disposições em contra - rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1955, 679 da Proclamação da República •

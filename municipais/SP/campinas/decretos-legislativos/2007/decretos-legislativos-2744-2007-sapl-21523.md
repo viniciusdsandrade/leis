@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA MARC
 fonte: "https://sapl.campinas.sp.leg.br/norma/21523"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/21523/21523_texto_integral.pdf"
 sha256_fonte: "fe74a25b3ee97e01d24fbbf926f60952d62fde43a3cfb6a35bda0f5500749243"
-sha256_texto: "c4a9dbb7ca19bdde7cbdf3faeaee077a1c4b19921692a1d8a0b3a644f6918e12"
+sha256_texto: "daee091e5967dfbe41fbc755a71ad00a15a10e2681b1d314dcd2cb1deeb059fc"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ Concede Diploma de Mérito Zumbi dos Palmares às pessoas que especifica.
 
 A Câmara Municipal aprovou e eu, Aurélio Cláudio, seu Presidente, promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido o Diploma de Mérito Zumbi dos Palmares às pessoas a seguir relacionadas, pelos relevantes serviços prestados à Campinas na defesa e integração social da comunidade negra e na difusão da cultura afro- brasileira:
+**Art. 1º** Fica concedido o Diploma de Mérito Zumbi dos Palmares às pessoas a seguir relacionadas, pelos relevantes serviços prestados à Campinas na defesa e integração social da comunidade negra e na difusão da cultura afro-brasileira:
 
 ALVARO JOSÉ MATHEUS (NENÊ DO CAVACO); ANGELO PESSOA; BERNADETE MONTEIRO; DORA CÉLIA SIMPLÍCIO; FERNANDO ANTÔNIO ABRAHÃO; JORGE LUÍS APARECIDO MATHEUS; MARCÍLIO VENTURA; SÍLVIA HELENA RODRIGUES DOS SANTOS.
 

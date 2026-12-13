@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA de 19 41.
 
-Decreto-Lei n. 178 de 1º de Agosto Autoriza a alienação de prédios, de propriedade do Estado, situados em Pilar e Sa- pé. O Interventor Federal : INTE- RINO no Estado da Paraíba, de acordo com o arte 6°, item IV, do decre- to-lei federal n° 1.202, de 8 de abril de 1939 e com aprovação do De- partamento Administrativo do Estado, DECRETA: Arte Unico- Fica o Govêrno autorizado a alienar, median- te concorrencia pública, os prédios, de propriedade do Estado, onde funcionam a Estação Fiscal de Pilar e Mesa de Rendas de Sapé, revogadas as disposições em contrário. Palacio da Redenção, em João 'essoa, 1º de Agosto de 1941, 53° da Froclamação da República. Paul Frank Trigel Faleto deles PUBLICA -
+Decreto-Lei n. 178 de 1º de Agosto Autoriza a alienação de prédios, de propriedade do Estado, situados em Pilar e Sapé. O Interventor Federal : INTERINO no Estado da Paraíba, de acordo com o arte 6°, item IV, do decreto-lei federal n° 1.202, de 8 de abril de 1939 e com aprovação do Departamento Administrativo do Estado, DECRETA: Arte Unico- Fica o Govêrno autorizado a alienar, mediante concorrencia pública, os prédios, de propriedade do Estado, onde funcionam a Estação Fiscal de Pilar e Mesa de Rendas de Sapé, revogadas as disposições em contrário. Palacio da Redenção, em João 'essoa, 1º de Agosto de 1941, 53° da Froclamação da República. Paul Frank Trigel Faleto deles PUBLICA -
 
 PUBLICADO NO ÓRGÃO OPINIAL O "TADO, NEST: D.TA.

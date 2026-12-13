@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/26206"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2010/26206/26206_texto_integral.pdf"
 sha256_fonte: "1c39c6855f75a6a383d655feb278cb6294c0769c515df8b849549624c739b57b"
-sha256_texto: "4d0c8cda462fad3b7ece69f601b80cc2e4ee6bb4d81adb7ddf297958a06ccb4c"
+sha256_texto: "6d78103810f3decc917491a2be6a17f1b87ecf4dd34ae003de1bd9b268dc636a"
 baixado_em: "2026-10-21"
 ---
 
@@ -43,7 +43,7 @@ II – parte do remanescente da Praça 02, localizada no loteamento Jardim Baron
 
 **Art. 8º** - O Poder Público concedente poderá revogar a presente concessão se a concessionária não lhe der o uso prometido no prazo de 2 (dois) anos ou, a qualquer tempo, caso ocorra desvio de finalidade ou descumprimento das condições ora estabelecidas.
 
-**§ 1°** – No caso de revogação da concessão, a concessionária deverá restituir o bem público em prazo não superior a 30 (trinta) dias, contados da data da revogação, obrigando- se enquanto estiver sob sua guarda, a zelar pelo seu bom estado de conservação.
+**§ 1°** – No caso de revogação da concessão, a concessionária deverá restituir o bem público em prazo não superior a 30 (trinta) dias, contados da data da revogação, obrigando-se enquanto estiver sob sua guarda, a zelar pelo seu bom estado de conservação.
 
 **§ 2°** – A revogação desta concessão não importa em direito da concessionária à indenização de qualquer natureza, inclusive por benfeitorias introduzidas no imóvel.
 

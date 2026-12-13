@@ -19,9 +19,9 @@ GOVERNO DA PARAÍBA
 
 LEI N. 1.6116, de 21 de dezembro de 10 56. Autoriza o Governo do Es- cado a fazer doaçao de terreno a0 Departamento de Estradas de Rodagem (DER).
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art, 1ª - Fica o Govêrno do Estado autoriza- do a fazer doação ao Departamento de Estradas de Rodagem da Pa- raiba, de um terreno de propriedade, existente na cidade de Cam pina Grande, situado entre as ruas João Suassuna, com 82,00 m. (oitenta e dois metros) e Monte Santo, com 103,00 m. (cento • tres metros), num total de 7.310,00 m2 (sete mil e trezentos e des me- tros quadrados).
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art, 1ª - Fica o Govêrno do Estado autorizado a fazer doação ao Departamento de Estradas de Rodagem da Paraiba, de um terreno de propriedade, existente na cidade de Cam pina Grande, situado entre as ruas João Suassuna, com 82,00 m. (oitenta e dois metros) e Monte Santo, com 103,00 m. (cento • tres metros), num total de 7.310,00 m2 (sete mil e trezentos e des metros quadrados).
 
-§ 1ª - O terreno a ser doado destina-se à cons- trução da Residência do DER naquela cidade, com instalação de Es- oritório, Almoxarifado e Of1onas.
+§ 1ª - O terreno a ser doado destina-se à construção da Residência do DER naquela cidade, com instalação de Es- oritório, Almoxarifado e Of1onas.
 
 **§ 2°** - O DER obriga-se a iniciar a construção dos edificios necessários às suas instalações dentro do praso de três (3) anos, contados da publicação da presente Le1.
 

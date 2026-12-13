@@ -21,4 +21,4 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decret
 
 Art. 1ª Fica aprovada a prestação de Contas da Mesa Diretora da Assembléia Legislativa, referente ao Exercício' Financeiro de 1976.
 
-**Art. 2º** Esta Resolução entrará em vigor na da- ta de sua promulgação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ES TADUAL, em Maceió, 03 de Maio de 1977. GERALDO MELO Presidente Publicada na Secretaria da Assembléia Legisla- tiva Estadual, em Maceió, 03 de-Maio de 1977. Biuk relato du EDWALDO DE MEIRAỊBARBOSA Diretor Geral 'mes'
+**Art. 2º** Esta Resolução entrará em vigor na data de sua promulgação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ES TADUAL, em Maceió, 03 de Maio de 1977. GERALDO MELO Presidente Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, 03 de-Maio de 1977. Biuk relato du EDWALDO DE MEIRAỊBARBOSA Diretor Geral 'mes'

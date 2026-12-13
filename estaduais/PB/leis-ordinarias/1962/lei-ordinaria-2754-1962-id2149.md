@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAIBA LEl N. 2.754 de 5 de Janeiro de 19 62 Subvenciona o Instituto Educa- cional Nossa Senhora de Fátima.
+GOVÊRNO DA PARAIBA LEl N. 2.754 de 5 de Janeiro de 19 62 Subvenciona o Instituto Educacional Nossa Senhora de Fátima.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a conceder ao Instituto Nossa Senhora de Fátima, já reconhecido de utilidade pú blica por lei anterior, com sede no município de São José de Pi- ranhas, a subvenção anual de ($60.000,00 (sessenta mil cruzeiros).
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder ao Instituto Nossa Senhora de Fátima, já reconhecido de utilidade pú blica por lei anterior, com sede no município de São José de Piranhas, a subvenção anual de ($60.000,00 (sessenta mil cruzeiros).
 
 **Art. 28** - Fica, igualmente, o Poder Executivo autorizado a abrir o crédito especial de C$30.000,00(trinta m11 cruzeiros), para ocorrer às despesas provenientes da presente Lei, no corren te exercício financeiro, revogadas as disposições em contrário. Palácio do Govêrno do Estedo da Paraíba, em João Pessoa, 5 de janeiro de 1962; 73º da Proclamação da República.
 

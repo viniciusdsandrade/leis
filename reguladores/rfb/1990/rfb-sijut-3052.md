@@ -14,12 +14,12 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3052/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3052/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3052"
-sha256_texto: "080ae68059c7573076cb1c5c0713243dbd8c3fc6d3e6a6daf592664133fbc1dc"
+sha256_texto: "31e1a41f288abf68ade275f5bdcd046a393e832c57e2976bc2ad117fa9287c47"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CSAR nº 207, de 25 de julho de 1990
 
-" Declara que fica habilitada a operar, o Regime de Entreposto Industrial, a empresa que mencio- ne."
+" Declara que fica habilitada a operar, o Regime de Entreposto Industrial, a empresa que mencione."
 
 O COORDENADOR DO SISTEMA ADUANEIRO, no uso da atribuição que lhe foi delegada pelo inciso I, do item único, da Portaria SRF nº 221, de O1 de abril de 1985, face às disposições nos artigos 356 e seguintes do Regulamento Aduaneiro aprovado pelo Decreto nº 91.030, de 05 de março de 1985, e tendo em vista o que consta do Processo nº 10480.004333/89-01, DECLARA:
 
@@ -77,7 +77,7 @@ DA EXPORTAÇÃO DOS PRODUTOS
 
 I - totalmente no estabelecimento da PERMISSIONÁRIA, transportando-se volumes/unidades de carga, para embarque, no regime especial de trânsito aduaneiro;
 
-III - com verificação aduaneira feita no estabelecimento industrial da PERMISSIONÁRIA ou nos estabelecimentos em que são realizadas as operações referidas no item 9, processando-se o despacho na re- partição de zona primária, de conformidade com o que dispõe os itens 13 e seguintes da IN-SRF nº 137/80.
+III - com verificação aduaneira feita no estabelecimento industrial da PERMISSIONÁRIA ou nos estabelecimentos em que são realizadas as operações referidas no item 9, processando-se o despacho na repartição de zona primária, de conformidade com o que dispõe os itens 13 e seguintes da IN-SRF nº 137/80.
 
 II - totalmente perante a repartição de zona primária;
 

@@ -21,8 +21,8 @@ LEI N. 1.179, de 29 de de 19 55 março Concede um auxíilo de $ 50.000,00\_ao Ex
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica aberto, pela Secretaria de Edu- cação e Saúde, o crédito especial de 0$ 50.000,00 (cinquenta m11 cruzeiros), destinado a auxiliar o Externato Diocesano São José, desta Capital.
+**Art. 19** - Fica aberto, pela Secretaria de Educação e Saúde, o crédito especial de 0$ 50.000,00 (cinquenta m11 cruzeiros), destinado a auxiliar o Externato Diocesano São José, desta Capital.
 
-**Art. 20** - Revogam-se as disposições em contra- rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de março de 1955, 670 da Proclamação da República.
+**Art. 20** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de março de 1955, 670 da Proclamação da República.
 
 ublicado no DIÁRIO OFIONA desta data. ÖćøAbr·2-1955 pennțas Da feeaves SECRETÁTIO DO SOVERÑO /

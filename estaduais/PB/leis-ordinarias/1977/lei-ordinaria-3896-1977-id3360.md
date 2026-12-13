@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.896 , de 23 de maio de 19 77 Autoriza a doação de imóvel do patrimônio do Estado à Companhia Bra- sileira de Armazenamento - CIBRAZEM, e dá outras providências.
+LEI N.° 3.896 , de 23 de maio de 19 77 Autoriza a doação de imóvel do patrimônio do Estado à Companhia Brasileira de Armazenamento - CIBRAZEM, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Governo do Estado autoriza do a doar à Companhia Brasileira de Armazenamento - CIBRAZEM, o seguinte imóvel, com sua destinação específica: um (1) terreno de forma irregular, situado no Distrito Industrial de Campina Grande, neste Estado, com uma área de 10.175m2 (dez mil, cento e setenta e cinco metros quadrados) limitando-se, ao Norte, com terreno de propriedade do Senhor Aluísio Afonso Campos, numa ex- tensão de 120,00m (cento e vinte metros) ao Sul, também com ter- reno de propriedade do mencionado senhor, numa extensão de ..... 127,50m (cento e vinte e sete metros e cinquenta centímetros); a Leste, com a linha férrea da Rede Ferroviária Federal e, a Oeste, com a BR-104, numa extensão de 100,00m (cem metros).
+**Art. 1°** - Fica o Governo do Estado autoriza do a doar à Companhia Brasileira de Armazenamento - CIBRAZEM, o seguinte imóvel, com sua destinação específica: um (1) terreno de forma irregular, situado no Distrito Industrial de Campina Grande, neste Estado, com uma área de 10.175m2 (dez mil, cento e setenta e cinco metros quadrados) limitando-se, ao Norte, com terreno de propriedade do Senhor Aluísio Afonso Campos, numa extensão de 120,00m (cento e vinte metros) ao Sul, também com terreno de propriedade do mencionado senhor, numa extensão de ..... 127,50m (cento e vinte e sete metros e cinquenta centímetros); a Leste, com a linha férrea da Rede Ferroviária Federal e, a Oeste, com a BR-104, numa extensão de 100,00m (cem metros).
 
 **Art. 2°** - O imóvel referido no artigo prece dente destina-se à construção, pela Companhia Brasileira de Arma zenamento - CIBRAZEM, de um armazém para estocagem de produtos agropecuários, com capacidade para 6.000.000 (seis milhões) de quilogramas, o qual integrar-se-á ao Programa Nacional de Armaze namento, do Ministério da Agricultura.
 

@@ -109,7 +109,7 @@ DA ALÍQUOTA
 
 li - 1,5% (um e meio por cento) para aeronaves;
 
-Ili - 2,0% (dois por cento) para automóveis, motocicletas, micro- ônibus, caminhonetes e embarcações recreativas ou esportivas, inclusive "jet ski", bem como para qualquer outro veículo automotor não incluído nos incisos anteriores.
+Ili - 2,0% (dois por cento) para automóveis, motocicletas, micro-ônibus, caminhonetes e embarcações recreativas ou esportivas, inclusive "jet ski", bem como para qualquer outro veículo automotor não incluído nos incisos anteriores.
 
 **Parágrafo único.** Para os efeitos do inciso 1deste artigo, entende-se por caminhão o veículo rodoviário com capacidade de carga igual ou superior a 3.500 Kg.
 
@@ -169,7 +169,7 @@ outro documento que represente a transmissão de propriedade, não podendo, em h
 
 li - 2 (duas) UFRs-PB do mês de novembro do exercício anterior à vigência da tabela divulgada pela SEFIN, para os demais veículos.
 
-( § 8º - Em se tratando de veículos de uso terrestre, com mas de quinze anos de fabricação, a base de cálculo corresponderá a um valor que, aplicando-se a alíquota correspondente, resulte no imposto equivalente a 1,5 (um vírgula cinco) UFR- PB.
+( § 8º - Em se tratando de veículos de uso terrestre, com mas de quinze anos de fabricação, a base de cálculo corresponderá a um valor que, aplicando-se a alíquota correspondente, resulte no imposto equivalente a 1,5 (um vírgula cinco) UFR-PB.
 
 **§ 9º** - Em se tratando de veículo novo, adquirido neste Estado, a base de cálculo no primeiro emplacamento, poderá ser reduzida em até 50% (cinqüenta por cento), conforme dispuser o Regulamento.
 

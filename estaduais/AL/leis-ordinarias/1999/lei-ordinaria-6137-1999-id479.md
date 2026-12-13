@@ -29,10 +29,10 @@ a) - 10 - energia elétrica, cujo fornecimento exceda 150 (cento e cinquenta) Kw
 
 ASSEMBLÉIA LEGISLATIVA ESTADUAL A PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso de suas atribuiçoẽs que lhe confere o parágrafo 60 do artigo 89 da Constituição Estadual, promulga os seguintes dispositivos da Lei:
 
-LEI N° 6.137 de 11 de Maio ¿ 2000. ALTERA DISPOSITIVO DA LEI NO 5.900, DE 27 DEZEMBRO DE 1996, NO QUE TANGE À ALÍQUOTA DO ICMS NO FORNE- CIMENTO DE ENERGIA ELETRICA, CONCEDE ISENÇÃO PARA A REFERIDA MERCADORIA NA HIPÓTESE QUE ESPECÍFICA , E DA OUTRAS PROVIDÊNCIAS.
+LEI N° 6.137 de 11 de Maio ¿ 2000. ALTERA DISPOSITIVO DA LEI NO 5.900, DE 27 DEZEMBRO DE 1996, NO QUE TANGE À ALÍQUOTA DO ICMS NO FORNECIMENTO DE ENERGIA ELETRICA, CONCEDE ISENÇÃO PARA A REFERIDA MERCADORIA NA HIPÓTESE QUE ESPECÍFICA , E DA OUTRAS PROVIDÊNCIAS.
 
-**Art. 29** - Fica isento do imposto sobre as operaçoẽs relativas a circulação de mercadorias e sobre prestação de ser- viços de transporte interestadual e intermunicipal e de comuni- cação ICMS, o fornecimento de energia elétrica até as seguintes faixas de consumo: - 30 (trinta) Kwh mensais para ligaçoẽs de energia na rede monfásica;
+**Art. 29** - Fica isento do imposto sobre as operaçoẽs relativas a circulação de mercadorias e sobre prestação de serviços de transporte interestadual e intermunicipal e de comunicação ICMS, o fornecimento de energia elétrica até as seguintes faixas de consumo: - 30 (trinta) Kwh mensais para ligaçoẽs de energia na rede monfásica;
 
 II - 100 (cem) kwh mensais para ligaçoẽs de energia na rede trifásica;
 
-III - 3.000 (três mil) kwh mensais para produ- tores rurais devidamente regularizados junto ao CACEAL - Cadastro de Contribuin- tes do Estado de Alagoas. SALA DAS SESSOES DA ASSEMBLÉIA LEGISLATIVA DO ESTADO em Maceió, 11 de maio de 2000. DE ALAGOAS, ANE COSTA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 11 de maio de 2000. • 1016,05,00 LUIZ HENRIQUE ROCHA Diretor Geral
+III - 3.000 (três mil) kwh mensais para produtores rurais devidamente regularizados junto ao CACEAL - Cadastro de Contribuintes do Estado de Alagoas. SALA DAS SESSOES DA ASSEMBLÉIA LEGISLATIVA DO ESTADO em Maceió, 11 de maio de 2000. DE ALAGOAS, ANE COSTA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 11 de maio de 2000. • 1016,05,00 LUIZ HENRIQUE ROCHA Diretor Geral

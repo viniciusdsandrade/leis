@@ -41,7 +41,7 @@ III - deverão ser previstas condições que facilitem conhecimento amplo das co
 
 **§ 2º** - A divulgação da operação será assegurada pela publicação dos editais no Diário Oficial do Estado e em jornais de grande circulação no país, em resumo, com a indicação do local em que os interessados poderão obter, gratuitamente, o texto integral, bem como demais informações sobre o assunto.
 
-**Art. 3º** - A operação de privatização será conduzida de acordo com as se-guintes diretrizes:
+**Art. 3º** - A operação de privatização será conduzida de acordo com as seguintes diretrizes:
 
 I - a alienação poderá ser feita por intermédio da Bolsa de Valores, através de leilão, por negociação direta, ou por meio de oferta única de compra;
 
@@ -49,7 +49,7 @@ II - deverão ser adotados mecanismos que promovam a disseminação da proprieda
 
 III - deverão ser previstas condições que facilitem a aquisição de ações por empregados da empresa;
 
-IV - poderá ser adotada forma de pagamento financiada total ou parcialmen-te, mediante a prestação de garantias;
+IV - poderá ser adotada forma de pagamento financiada total ou parcialmente, mediante a prestação de garantias;
 
 V - poderá ser admitido o pagamento em moeda corrente ou em títulos públicos; e
 
@@ -77,7 +77,7 @@ III - a data e as condições para a oferta de compra.
 
 **§ 3º** - Aos candidatas habilitados será permitido:
 
-I - o exame, através de representantes credenciados, registros e elementos contábeis e financeiros da empresa, inclusive relatórios técnicos e de auditori-as, bem assim a documentação jurídica pertinente aos direitos e obrigações da empresa:
+I - o exame, através de representantes credenciados, registros e elementos contábeis e financeiros da empresa, inclusive relatórios técnicos e de auditorias, bem assim a documentação jurídica pertinente aos direitos e obrigações da empresa:
 
 II - o exame dos documentos relativos a operação; e
 
@@ -87,7 +87,7 @@ III - visitar as dependências da empresa.
 
 **Art. 6º** - Poderá ser admitida a participação de mais de um comprador por lote de ações, bem como de pessoas físicas ou jurídicas não residentes no país, ou ainda de empresas nacionais controladas por estes.
 
-**Art. 7º** - Se o Estado continuar a participar da empresa, direta ou indireta-mente, com ações que representem pelo menos 5% (cinco por cento) do capital, deverá ser firmado acordo de acionistas que assegure a continuidade das operações da empresa, em con-dições usuais de mercado. .Art. 8º - O órgão condutor do processo de privatização poderá contratar instituição financeira para assessorá-lo na condução do processo,
+**Art. 7º** - Se o Estado continuar a participar da empresa, direta ou indiretamente, com ações que representem pelo menos 5% (cinco por cento) do capital, deverá ser firmado acordo de acionistas que assegure a continuidade das operações da empresa, em condições usuais de mercado. .Art. 8º - O órgão condutor do processo de privatização poderá contratar instituição financeira para assessorá-lo na condução do processo,
 
 **Art. 9º** - O processo de privatização deverá ser acompanhado por empresa de auditoria, que zelara para que seja observada a igualdade de tratamento entre os candidatos.
 

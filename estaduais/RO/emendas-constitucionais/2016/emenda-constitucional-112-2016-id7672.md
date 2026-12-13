@@ -27,9 +27,9 @@ XVI - organização, efetivos, garantias, direitos e deveres da Polícia Militar
 
 **Art. 24.** São militares do Estado os membros da Polícia Militar e do Corpo de Bombeiros Militar.
 
-**§ 1º.** As patentes, com prerrogativas, direitos e deveres a elas inerentes, são confe- ridas pelo Governador do Estado e asseguradas em plenitude aos Oficiais da ativa, da reserva ou reformados, sendo-lhes privativos os títulos e os postos militares e, junta- mente com os demais membros, o uso dos uniformes da Polícia Militar e do Corpo de Bombeiros Militar.
+**§ 1º.** As patentes, com prerrogativas, direitos e deveres a elas inerentes, são conferidas pelo Governador do Estado e asseguradas em plenitude aos Oficiais da ativa, da reserva ou reformados, sendo-lhes privativos os títulos e os postos militares e, juntamente com os demais membros, o uso dos uniformes da Polícia Militar e do Corpo de Bombeiros Militar.
 
-**§ 2º.** O Oficial só perderá o posto e a patente se for julgado, em Conselho de Justi- ficação, indigno do oficialato ou com ele incompatível, e após decisão do Tribunal de Justiça, em tempo de paz, ou de Tribunal Especial, em tempo de guerra.
+**§ 2º.** O Oficial só perderá o posto e a patente se for julgado, em Conselho de Justificação, indigno do oficialato ou com ele incompatível, e após decisão do Tribunal de Justiça, em tempo de paz, ou de Tribunal Especial, em tempo de guerra.
 
 **§ 3º.** Aplica-se aos militares do Estado a que se refere este artigo, além do que vier a ser fixado em lei, as disposições do artigo 14, § 8º, do artigo 40, § 9° e do artigo 142
 
@@ -37,17 +37,17 @@ Major Amarante 390 Arigola ww.ale.ro.gov.br 6.: 76.801/911 69 3216.
 
 §§ 2° e 3°; cabendo à lei específica dispor sobre as matérias do artigo 142, § 3° °, inciso X, todos da Constituição Federal.
 
-**§ 4º.** Os proventos e outros direitos do militar do Estado na inatividade e os bene- fícios dos pensionistas serão revistos na mesma proporção e na mesma data, sempre que se modificar a remuneração do militar na ativa.
+**§ 4º.** Os proventos e outros direitos do militar do Estado na inatividade e os benefícios dos pensionistas serão revistos na mesma proporção e na mesma data, sempre que se modificar a remuneração do militar na ativa.
 
-**§ 5º.** Os proventos da inatividade dos militares do Estado não serão inferiores à remuneração ou subsídio percebidos pelos mesmos postos e graduações na ativa, obser- vado o tempo de serviço.
+**§ 5º.** Os proventos da inatividade dos militares do Estado não serão inferiores à remuneração ou subsídio percebidos pelos mesmos postos e graduações na ativa, observado o tempo de serviço.
 
-**§ 6º.** Aplica-se aos cargos de Comandante-Geral, Chefe da Casa Militar e demais cargos de Gerenciamento Superior, a remuneração exclusiva prevista no § 4°, do artigo 39, da Constituição Federal e, nas disposições da norma infraconstitucional, concernen- tes aos cargos de Gerenciamento Superior do Executivo Estadual.
+**§ 6º.** Aplica-se aos cargos de Comandante-Geral, Chefe da Casa Militar e demais cargos de Gerenciamento Superior, a remuneração exclusiva prevista no § 4°, do artigo 39, da Constituição Federal e, nas disposições da norma infraconstitucional, concernentes aos cargos de Gerenciamento Superior do Executivo Estadual.
 
 **§ 7º.** O estipêndio do beneficio da pensão por morte corresponderá à totalidade da remuneração ou subsídio, ou proventos do militar falecido, ou acrescido de 20% (vinte por cento) quando, no caso previsto no parágrafo seguinte, for do último hierárquico.
 
-**§ 8º.** O militar do Estado que vier a falecer em consequência de ferimento em a- ções ou operações de preservação da ordem pública, de bombeiros ou defesa civil, em acidente de serviço, moléstia ou doença decorrente de qualquer destas situações, será promovido post mortem ao grau hierárquico imediato.
+**§ 8º.** O militar do Estado que vier a falecer em consequência de ferimento em ações ou operações de preservação da ordem pública, de bombeiros ou defesa civil, em acidente de serviço, moléstia ou doença decorrente de qualquer destas situações, será promovido post mortem ao grau hierárquico imediato.
 
-**§ 15.** Ficam anistiados todos os atos, sindicâncias, processos administrativos ou i- niciativas que tenham gerado ou que possam gerar qualquer especie de puniçao aos ser- vidores públicos militares, em razão da participação em movimentos de caráter reivindi- catórios e/ou de manifestação de pensamento, bem como os que foram demitidos, licen- ciados e excluídos, sem ter o devido processo legal de ampla defesa e o contraditório, até a promulgação desta Emenda à Constituição.
+**§ 15.** Ficam anistiados todos os atos, sindicâncias, processos administrativos ou iniciativas que tenham gerado ou que possam gerar qualquer especie de puniçao aos servidores públicos militares, em razão da participação em movimentos de caráter reivindicatórios e/ou de manifestação de pensamento, bem como os que foram demitidos, licenciados e excluídos, sem ter o devido processo legal de ampla defesa e o contraditório, até a promulgação desta Emenda à Constituição.
 
 I - Fica vedada à remuneração de qualquer espécie em caráter retroativo.
 
@@ -59,17 +59,17 @@ ajor Amar
 
 Assembleia Legislativa de Rondonia
 
-I - fixem, organizem ou alterem os efetivos da Polícia Militar e do Corpo de Bom- beiros Militar, observadas as diretrizes estabelecidas na Legislação Federal.
+I - fixem, organizem ou alterem os efetivos da Polícia Militar e do Corpo de Bombeiros Militar, observadas as diretrizes estabelecidas na Legislação Federal.
 
 Art. 65.
 
-XII - exercer o comando supremo da Polícia Militar e do Corpo de Bombeiros Mi- litar, nomear e exonerar seu Comandante-Geral e promover seus Oficiais.
+XII - exercer o comando supremo da Polícia Militar e do Corpo de Bombeiros Militar, nomear e exonerar seu Comandante-Geral e promover seus Oficiais.
 
 Art. 143.
 
 III - Corpo de Bombeiros Militar.
 
-**Art. 144.** As Polícias Civil, Militar e o Corpo de Bombeiros Militar serão regidos por legislação especial, que definirá as atividades e a atuação harmônica, respeitados os princípios desta Constituição e da Legislação Federal, bem corno, no que couber, o pre- visto no Estatuto dos Servidores Públicos Civis e Militares.
+**Art. 144.** As Polícias Civil, Militar e o Corpo de Bombeiros Militar serão regidos por legislação especial, que definirá as atividades e a atuação harmônica, respeitados os princípios desta Constituição e da Legislação Federal, bem corno, no que couber, o previsto no Estatuto dos Servidores Públicos Civis e Militares.
 
 Art. 148.
 

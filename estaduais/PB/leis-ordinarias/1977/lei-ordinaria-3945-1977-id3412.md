@@ -31,7 +31,7 @@ B) Ao Sul, partindo da foz do rio Camaratuba, segue rio acima até encontrar na 
 
 C) A Leste, pelo Oceano Atlântico, começando na foz do rio Camaratuba, segue rumo Norte até alcançar a foz do rio Guajú;
 
-D) A Oeste, partindo da estrada no lugar Santana, em demanda da propriedade Coêlho, prossegue pela mesma estrada até atin- gir os seus limites finais; daí segue em linha reta até alcançar o rio Guajú.
+D) A Oeste, partindo da estrada no lugar Santana, em demanda da propriedade Coêlho, prossegue pela mesma estrada até atingir os seus limites finais; daí segue em linha reta até alcançar o rio Guajú.
 
 **Art. 29** - Fica o Poder Executivo autorizado a criar uma Sub-Delegacia de Polícia, com os respectivos suplentes na forma da Lei.
 

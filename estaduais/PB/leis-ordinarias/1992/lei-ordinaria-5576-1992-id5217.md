@@ -29,7 +29,7 @@ a) a impl antaç ão e admi nistr ação da Zona de Proc es- same nto de Expo rt
 
 b) a impl antaç ão e admi nistr ação do Polo Pesq ueiro de Cabe delo;
 
-c) a atuaç ão como instr umen to de indu ção, apoio e prom oção de inve stim ento s no Esta do, medi ante a exec ução de ativ i- dade s de inco rpora ção, admi nistr ação de bens , parti cipa ção soci etá ria em empr esas, plane jame nto e impl antaç ão de proj etos estru tura - dore s e outr as açõe s corr elata s".
+c) a atuaç ão como instr umen to de indu ção, apoio e prom oção de inve stim ento s no Esta do, medi ante a exec ução de ativ idade s de inco rpora ção, admi nistr ação de bens , parti cipa ção soci etá ria em empr esas, plane jame nto e impl antaç ão de proj etos estru tura - dore s e outr as açõe s corr elata s".
 
 Art. 2Q - Fica revog ado o § 2Q, do art. 5Q da Lei acim a refe rida , trans form ado em pará grafo único o seu § lQ.
 
@@ -37,7 +37,7 @@ llm.IC ADO NO D. OFICIAL DESTA DATA a.\_/f\_\_ J. tJ~ TE CI vIL OOOO i7Utl)M lll
 
 -2-
 
-Art. 3Q - Fica o Poder Executivo autorizado a abrir, no corrente exercício, crédito especial no orçamento da Se- cretaria da Industria, Comércio, Turismo, Ciência e Tecnologia,atê o limite de Cr$ 100.000.000,00 (cem milhões de cruzeiros), para ocorrer as despesas iniciais de implantação e operacionalização da Companhia.
+Art. 3Q - Fica o Poder Executivo autorizado a abrir, no corrente exercício, crédito especial no orçamento da Secretaria da Industria, Comércio, Turismo, Ciência e Tecnologia,atê o limite de Cr$ 100.000.000,00 (cem milhões de cruzeiros), para ocorrer as despesas iniciais de implantação e operacionalização da Companhia.
 
 Art. 4Q - Esta Lei entra em vigor na data de sua publicação, revogadas às disposições em contrário.
 

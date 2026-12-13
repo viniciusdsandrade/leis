@@ -21,4 +21,4 @@ LEI N.° 4.071 de 19 79 junho Autoriza a criação do Museu "Pre sidente João P
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art.l2 - Fica o Governo do Estado da Parsíba sutorizado s criar o Museu "Presidente João Pes soa", no cidade de Umbuzeiro, s ser instalado na coso on de nasceu o ilustre homem público, locs1izido no inóvel rural "Prosperidade". - Esta Lei entrará en vigor
 
-**Art. 2°** no data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, en João Pessos, em 29 de junho de 1979,912 da Proclana- ção da República. janeiis Bupily TARCISIO DE MIRANDA BURITY
+**Art. 2°** no data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, en João Pessos, em 29 de junho de 1979,912 da Proclanação da República. janeiis Bupily TARCISIO DE MIRANDA BURITY

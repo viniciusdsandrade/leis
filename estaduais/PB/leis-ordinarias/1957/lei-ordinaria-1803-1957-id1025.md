@@ -19,12 +19,12 @@ ADA ADO NO DAE. I m / 19 ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa,
 
 LEI N° 1.803, DE 30 DE DEZEMBRO DE 1957. Cariri e de ostras Bovidenciaęłęš Hospital Regional do
 
-O Presidente da Assembléla faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte lei:
+O Presidente da Assembléla faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei:
 
-**Art. 18** - Fica o Chefe do Executivo Estadual autorizado a construir o "Hospital Regional do Cariri, na cidade de Campi- na Grande.
+**Art. 18** - Fica o Chefe do Executivo Estadual autorizado a construir o "Hospital Regional do Cariri, na cidade de Campina Grande.
 
-**Art. 20** - O Poder Executivo nomeara uma Comissão Técni- ca encarregada de realizar todos os estudos concerentes à locali- zação, orçamento das duspesas e construção da referida obra.
+**Art. 20** - O Poder Executivo nomeara uma Comissão Técnica encarregada de realizar todos os estudos concerentes à localização, orçamento das duspesas e construção da referida obra.
 
 **Art. 38** - Fica, ainda, o Govêrno do Estado autorizado a abrir o crédito especial até a Importância de li 2.000.000,00 (do1s milhões de cruzeiros), que deverá ser incluida no futuro orçamento, pare o início da construção no exercício de 1950.
 
-**Art. 48** - Esta Lei entrará en vigor na data de sua pu- blicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 30 de Dezembro de 1957• Ramin tornand de ara 14 PRESIDENTE влівнавая 10 SECRETÁRIO touro la 28 SECIETÁRIO
+**Art. 48** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 30 de Dezembro de 1957• Ramin tornand de ara 14 PRESIDENTE влівнавая 10 SECRETÁRIO touro la 28 SECIETÁRIO

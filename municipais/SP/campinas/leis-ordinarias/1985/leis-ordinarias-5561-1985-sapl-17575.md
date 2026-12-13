@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17575"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1985/17575/17575_texto_integral.pdf"
 sha256_fonte: "c7fea274f1ed2df75af9ef321fab5b50668df1176dfac2a657c71e360f707037"
-sha256_texto: "ac7423d8628a9b15cb6040d67fbd1fe866263044515afc3ebd8d49217027be78"
+sha256_texto: "7efca2e8edce7e8df3fde305b2d28b5734bcd387411d151b823d51977cc838de"
 baixado_em: "2026-10-30"
 ---
 
@@ -39,7 +39,7 @@ IV – opinar sobre os planos de incremento ao turismo, propósitos por entidade
 
 V – sugerir certames e festejos oficiais visando a difusão dos acontecimentos culturais, sociais e turísticos do Município;
 
-VI – propor aos órgãos competentes a programação e a execução de obras de infra- estrutura, visando aproveitar, para finalidades turísticas, os recursos históricos, paisagísticos, artísticos e materiais do Município;
+VI – propor aos órgãos competentes a programação e a execução de obras de infra-estrutura, visando aproveitar, para finalidades turísticas, os recursos históricos, paisagísticos, artísticos e materiais do Município;
 
 VII – opinar na elaboração do calendário turístico do Município;
 

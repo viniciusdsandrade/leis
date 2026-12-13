@@ -119,7 +119,7 @@ III – em caso de maus-tratos que levem o animal a óbito o pagamento de 2.900 
 
 **§ 2.º** Havendo reincidência de maus-tratos no mesmo exercício fiscal, a multa administrativa será duplicada por cada animal da fauna doméstica.
 
-**§ 3.º** Fica o infrator obrigado a levar o animal da fauna doméstica vítima de maus- tratos à assistência veterinária qualificada, sob pena de ter a multa administrativa triplicada e o animal recolhido pelo Centro de Controle de Zoonoses do município.
+**§ 3.º** Fica o infrator obrigado a levar o animal da fauna doméstica vítima de maus-tratos à assistência veterinária qualificada, sob pena de ter a multa administrativa triplicada e o animal recolhido pelo Centro de Controle de Zoonoses do município.
 
 **§ 4.º** As despesas com a assistência veterinária correrão por conta do infrator, devendo este arcar com todos os trâmites de assistência de saúde ao(s) animal(is) da fauna doméstica.
 

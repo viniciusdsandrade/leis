@@ -1803,7 +1803,7 @@ IV – especial.
 
 **Art. 145.** A licença paternidade será concedida pelo prazo de quinze (15) dias, contados da data da alta hospitalar do recém-nascido ou de sua mãe, o que ocorrer por último, ou da data em que for obtida a guarda judicial para fins de adoção.
 
-**Art. 146.** Será concedida licença maternidade pelo prazo de 180 (cento e oitenta) dias à magistrada gestante ou adotante, contados da data da sua alta hospitalar ou da do recém- nascido, o que ocorrer por último, ou da data em que for obtida a guarda judicial para fins de adoção.
+**Art. 146.** Será concedida licença maternidade pelo prazo de 180 (cento e oitenta) dias à magistrada gestante ou adotante, contados da data da sua alta hospitalar ou da do recém-nascido, o que ocorrer por último, ou da data em que for obtida a guarda judicial para fins de adoção.
 
 **Art. 147.** A cada quinquênio ininterrupto de exercício, o magistrado fará jus a três (03) meses de licença especial.
 

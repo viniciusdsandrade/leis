@@ -31,7 +31,7 @@ p , § 4o - Às contratações previstas no parágrafo anterior não se aplica o
 
 § 5o - As relações de emprego beneficiadas com os incentivos desta Lei devem estar regulares pe rante a legislação federal do trabalho e da previdência, cabendo ao empregador todos os ônus legais, in clusive os encargos sociais.
 
-**Art. 2o** O Programa Primeiro Emprego será coordenado e supervisionado pela Fundação de Assis tência Social de Rondônia - FASER e contará com a colaboração dos municípios, dos Conselhos Tutela- res da Criança e do Adolescente e outras organizações sem fins lucrativos, governamentais ou não.
+**Art. 2o** O Programa Primeiro Emprego será coordenado e supervisionado pela Fundação de Assis tência Social de Rondônia - FASER e contará com a colaboração dos municípios, dos Conselhos Tutelares da Criança e do Adolescente e outras organizações sem fins lucrativos, governamentais ou não.
 
 **Parágrafo único.** Os municípios poderão participar do Programa mediante o desenvolvimento de ações complementares, no âmbito de suas competências.
 

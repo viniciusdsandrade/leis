@@ -35,7 +35,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 4°** O DETRAN-RO tem por finalidade o planejamento, a coordenação e fiscalização, o controle e execução da política de trânsito no âmbito da competência do Estado, nos limites das atribuições definidas pela Legislação Federal sobre Trânsito.
 
-**Art. 5°** Sem prejuízo de outras competências definidas em legislação específica, são competências do DETRAN- RO, no âmbito do Estado do Rondônia, o planejamento, a coordenação, a fiscalização, o controle e a execução da política de trânsito, e ainda:
+**Art. 5°** Sem prejuízo de outras competências definidas em legislação específica, são competências do DETRAN-RO, no âmbito do Estado do Rondônia, o planejamento, a coordenação, a fiscalização, o controle e a execução da política de trânsito, e ainda:
 
 I - planejar, organizar, executar e controlar as atividades relacionadas com o trânsito no âmbito de sua competência, cumprindo e fazendo cumprir a legislação específica e aplicando as sanções nela previstas;
 
@@ -137,7 +137,7 @@ XI - outras rendas diversas, eventuais ou extraordinárias.
 
 **§ 1°** A Receita arrecadada com a cobrança das multas de trânsito será aplicada, exclusivamente conforme dispõe o Código de Trânsito Brasileiro observadas as demais normas sobre a matéria.
 
-**§ 2°** As taxas, os valores dos preços e dos encargos a serem cobrados pelos serviços prestados pelo DETRAN- RO, serão fixados, em Unidade de Padrão Fiscal do Tesouro Estadual - UPF/RO, mediante Lei.
+**§ 2°** As taxas, os valores dos preços e dos encargos a serem cobrados pelos serviços prestados pelo DETRAN-RO, serão fixados, em Unidade de Padrão Fiscal do Tesouro Estadual - UPF/RO, mediante Lei.
 
 **Art. 8°** Toda receita do DETRAN-RO, será contabilizada e obrigatoriamente recolhida em conta corrente bancária, respeitadas as conveniências do Órgão.
 
@@ -509,7 +509,7 @@ VII - realizar outras atribuições e/ou atividades que lhe forem fixadas em lei
 
 **Art. 22.** A quantidade de JARIs, a composição, duração dos mandatos e o seu funcionamento, será definido em seu regimento interno observadas as diretrizes estabelecidas pelo Conselho Nacional de Trânsito, a ser aprovado pelo Decreto do Chefe do Poder Executivo.
 
-**Parágrafo único.** Na composição da JARI/DETRAN-RO os Membros e Suplentes representantes do DETRAN- RO deverão ocupar cargos permanentes ou de direção superior na Autarquia e se perderem o vínculo com esta serão também desligados, automaticamente, daquela Junta.
+**Parágrafo único.** Na composição da JARI/DETRAN-RO os Membros e Suplentes representantes do DETRAN-RO deverão ocupar cargos permanentes ou de direção superior na Autarquia e se perderem o vínculo com esta serão também desligados, automaticamente, daquela Junta.
 
 **Art. 23.** Funcionará junto a JARI/DETRAN-RO uma Secretária Geral, unidade responsável pela adoção das medidas necessárias à administração da JARI/DETRAN-RO, a instrução e controle dos processos, competindo, ainda, com o apoio dos assessores da Secretaria:
 
@@ -1279,7 +1279,7 @@ V - realizar outras atribuições e/ou atividades correlatas que lhe forem deter
 
 I - assessorar os Diretores do DETRAN-RO em entrevistas coletivas,na participação em atos solenes, eventos e outros;
 
-II - planejar, promover, coordenar e executar as atividades de comunicação social interna e externa do DETRAN- RO, observada as diretrizes e orientação técnica da Secretaria de Estado de Comunicação - SECOM;
+II - planejar, promover, coordenar e executar as atividades de comunicação social interna e externa do DETRAN-RO, observada as diretrizes e orientação técnica da Secretaria de Estado de Comunicação - SECOM;
 
 III - receber, redigir, editar e difundir matérias e notícias no âmbito do DETRAN-RO;
 
@@ -1783,7 +1783,7 @@ IX - cooperar e apoiar a Gerência no processo de monitoramento, revisão do PPA
 
 X - assessorar e cooperar com a realização de levantamento de dados coletando os projetos, as propostas orçamentárias e de abertura de crédito adicional das unidades executoras da Autarquia de Trânsito;
 
-XI - cooperar e participar de reuniões dos programas vinculados, junto às unidades administrativas do DETRAN- RO, a fim de promover a melhoria do desempenho físico e orçamentário dos Programas administrativos e finalísticos, quando
+XI - cooperar e participar de reuniões dos programas vinculados, junto às unidades administrativas do DETRAN-RO, a fim de promover a melhoria do desempenho físico e orçamentário dos Programas administrativos e finalísticos, quando
 
 requisitado pela autoridade superior; e
 
@@ -1909,7 +1909,7 @@ III - executar os serviços de contabilidade Orçamentária, Financeira e Patrim
 
 IV - efetuar o exame das contas apresentadas pelos responsáveis e atestar sua exatidão e regularidade;
 
-V - elaborar os balancetes e balanços trimestrais e anuais sobre a execução orçamentária e a situação econômico- financeira e patrimonial do DETRAN-RO;
+V - elaborar os balancetes e balanços trimestrais e anuais sobre a execução orçamentária e a situação econômico-financeira e patrimonial do DETRAN-RO;
 
 VI - elaborar relatórios consolidados quantitativos e qualitativos da execução das atividades da Gerência; e
 
@@ -2675,7 +2675,7 @@ VI - realizar outras atribuições e/ou atividades correlatas que lhe forem dete
 
 I - organizar as atividades de prestação de informações sobre os serviços dos Sistemas de veículo, de habilitação e demais procedimentos prestados pelo DETRAN-RO;
 
-II - organizar e integrar-se com as Diretorias visando a uniformização dos procedimentos dos sistemas de veículo e de habilitação, promovendo soluções integradas, na busca da qualidade na prestação aos serviços ofertados pelo DETRAN- RO;
+II - organizar e integrar-se com as Diretorias visando a uniformização dos procedimentos dos sistemas de veículo e de habilitação, promovendo soluções integradas, na busca da qualidade na prestação aos serviços ofertados pelo DETRAN-RO;
 
 III - desenvolver Programa de Treinamento em conjunto com a Gerência da Treinamento para os servidores do DETRAN-RO, envolvidos no atendimento ao público;
 
@@ -2713,7 +2713,7 @@ II - promover e implementar treinamentos de conhecimento das legislações previ
 
 III - promover e implementar treinamentos de atendimento no serviço público;
 
-IV - desenvolver padrões de procedimentos para os serviços de atendimento aos usuários do sistema DETRAN- RO, no âmbito interno e externo, com postos fixos e móveis;
+IV - desenvolver padrões de procedimentos para os serviços de atendimento aos usuários do sistema DETRAN-RO, no âmbito interno e externo, com postos fixos e móveis;
 
 V - integrar as Diretorias visando a uniformização dos procedimentos dos sistemas de veículo e de habilitação;
 
@@ -4013,7 +4013,7 @@ III - propor regulamentação, atos administrativos, fluxos processuais, elabora
 
 IV - analisar e opinar pelo credenciamento e renovação do credenciamento ou não de médicos, psicólogos, clínicas de trânsito e centros de formação de condutores de veículos;
 
-V - indicar os membros para compor junta examinadora de candidatos a condutores de veículos no DETRAN- RO;
+V - indicar os membros para compor junta examinadora de candidatos a condutores de veículos no DETRAN-RO;
 
 VI - acompanhar a execução orçamentária das ações pertinentes à pasta;
 
@@ -4171,7 +4171,7 @@ V - realizar outras atribuições e/ou atividades correlatas que lhe forem deter
 
 **Art. 206.** São competências da Coordenadoria de Registro Nacional de Carteira de Habilitação - RENACH, subordinada à Diretoria Técnica de Habilitação:
 
-I - incluir, substituir e excluir dados e informações no sistema RENACH, bem como, em processos de expedição de documentos de habilitação nos sistemas internos do DETRAN- RO;
+I - incluir, substituir e excluir dados e informações no sistema RENACH, bem como, em processos de expedição de documentos de habilitação nos sistemas internos do DETRAN-RO;
 
 II - coordenar os processos de expedição dos documentos de habilitação no âmbito estadual;
 
@@ -4401,7 +4401,7 @@ IV - organizar em lotes os autos de infrações de trânsito físicos;
 
 V - articular-se junto aos setores de dívida ativa;
 
-VI - emitir relatório mensal sobre infrações de trânsito registradas e inseridas no sistema de multas do DETRAN- RO, subsistentes e insubsistentes;
+VI - emitir relatório mensal sobre infrações de trânsito registradas e inseridas no sistema de multas do DETRAN-RO, subsistentes e insubsistentes;
 
 VII - expedir, controlar e entregar nos correios, relatórios de postagem com as respectivas notificações de autuação ou de penalidade; e
 

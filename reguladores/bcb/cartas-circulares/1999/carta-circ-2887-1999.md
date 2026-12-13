@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002887
 
-Altera a forma da Tabela de Prazos dos Cheques Compensaveis e consolida as normas relativas a depositos em che- ques.
+Altera a forma da Tabela de Prazos dos Cheques Compensaveis e consolida as normas relativas a depositos em cheques.
 
 Comunicamos que, tendo em conta o disposto na Circular N. 772, de 8 de abril de 1983, fica alterada a redacao do Manual de Normas e Instrucoes do Banco Central do Brasil (MNI) 6-2-9, na forma do anexo.
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 3. Ficam revogadas as Cartas-Circulares n.s 1.866, de 9 de dezembro de 1988 e 1.875, de 22 de dezembro de 1988; a alinea F do item I da Carta-Circular n. 2.153, de 5 de marco de 1991; os itens V, VI, VII, XIV, XV, XVI e XVII do artigo 1. e o artigo 2. da Carta- Circular n. 2.422, de 9 de dezembro de 1993; e os Comunicados n.s 3.317, de 19 de maio de 1993, e 3.328, de 21 de maio de 1993.
 
@@ -44,7 +44,7 @@ a) Sistema Local: um dia util; (Cta-Circ 2887 1)
 
 b) Sistemas Integrados Regionais de Compensacao (SIRC): (Cta- Circ 2887 1)
 
-I - um dia util para os cheques de valor superior ao valor- limite estipulado para a troca nas sessoes especificas; (Cta- Circ 2887 1)
+I - um dia util para os cheques de valor superior ao valor-limite estipulado para a troca nas sessoes especificas; (Cta- Circ 2887 1)
 
 II - dois dias uteis para os cheques de valor ate o valor-limite estipulado para a troca nas sessoes especificas. (Cta-Circ 2887 1)
 
@@ -58,13 +58,13 @@ d) praca de dificil acesso: vinte dias uteis. (Cta-Circ 2887 1)
 
 2 - Todos os prazos sao contados em dias uteis, a partir do dia seguinte ao do deposito, e serao acrescidos, em funcao das seguintes ocorrencias: (Circ 2315 art 1 I/II; Cta-Circ 2887 1)
 
-a) de um dia util, se ocorrer feriado local na praca sacada, du- rante o periodo normal de bloqueio; (Circ 2315 art 1 II)
+a) de um dia util, se ocorrer feriado local na praca sacada, durante o periodo normal de bloqueio; (Circ 2315 art 1 II)
 
 b) de dois dias uteis, no caso de deposito envolvendo praca de acesso normal nao integrada a SIRC; (Cta-Circ 2887 1)
 
 c) do numero de dias uteis que durar a inoperancia de transporte, comunicada tempestivamente pelo Executante. (Cta-Circ 2887 1)
 
-3 - Os valores depositados em cheques ficam disponiveis para compen- sar debitos, nas respectivas contas-correntes dos depositantes na noite do ultimo dia de qualquer prazo de bloqueio estipulado no item 1, podendo ser sacados, diretamente no caixa do banco aco- lhedor do deposito, no dia util seguinte ao termino desses pra- zos. (Cta-Circ 2887 1)
+3 - Os valores depositados em cheques ficam disponiveis para compensar debitos, nas respectivas contas-correntes dos depositantes na noite do ultimo dia de qualquer prazo de bloqueio estipulado no item 1, podendo ser sacados, diretamente no caixa do banco acolhedor do deposito, no dia util seguinte ao termino desses prazos. (Cta-Circ 2887 1)
 
 4 - As instituicoes financeiras localizadas em pracas nao integradas de acesso normal podem: (Cta-Circ 2887 1)
 
@@ -76,11 +76,11 @@ b) emitir "CR - Comunicacao de Remessa", e o prazo para entrega fisica do respec
 
 a) em ate dois dias uteis dos prazos de bloqueio estipulados no item 1, se compensados por meio dos Sistemas Local e SIRC; (Cta- Circ 2887 1)
 
-b) ate o dia util anterior ao dobro do prazo estipulado para o bloqueio, se compensados por meio do Sistema Nacional de Compen- sacao. (Cta-Circ 2887 1)
+b) ate o dia util anterior ao dobro do prazo estipulado para o bloqueio, se compensados por meio do Sistema Nacional de Compensacao. (Cta-Circ 2887 1)
 
 6 - As agencias bancarias devem afixar, em local visivel ao publico, a tabela abaixo, contendo os prazos de bloqueio dos depositos efetuados com cheques, de entrega fisica do cheque ao cliente, no caso de devolucao, bem como relacao das pracas de dificil acesso e de acesso normal nao integradas. (Cta-Circ 2887 1)
 
-7 - Os depositos efetuados em cheque, que sofrerem bloqueio por prazos superiores aos estabelecidos nesta secao, devem ser remu- nerados, por dia que exceda o prazo de bloqueio permitido,pela Taxa SELIC. (Circ. 2868 art 2 paragrafo 1; Cta-Circ 2887 1)
+7 - Os depositos efetuados em cheque, que sofrerem bloqueio por prazos superiores aos estabelecidos nesta secao, devem ser remunerados, por dia que exceda o prazo de bloqueio permitido,pela Taxa SELIC. (Circ. 2868 art 2 paragrafo 1; Cta-Circ 2887 1)
 
 8 - O executante e incumbido de divulgar, tempestivamente: (Circ 2315
 

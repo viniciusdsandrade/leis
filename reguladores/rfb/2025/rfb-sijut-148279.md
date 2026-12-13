@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/148279
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148279/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "148279"
-sha256_texto: "4b0a276a1b9657e597af4124366a313700c62ff47d0d4c957042d9882fcb2161"
+sha256_texto: "1b96b82ff727e4387adb73db58a85dd8fdae57195178d3fc1d6e6ae2c0a0cef5"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 256, de 11 de dezembro de 2025
@@ -76,7 +76,7 @@ manifestação da Coordenação-Geral de Tributação (Cosit), por meio da Solu�
 
 7. A Resolução do Comitê Gestor do Simples Nacional (CGSN) nº 140, de 22 de maio de 2018, trata da referida situação em termos similares, dispondo que não pode recolher os tributos pelo Simples Nacional a pessoa jurídica cujo titular exerça cargo de administrador ou equivalente em outra pessoa jurídica com fins lucrativos quando a receita bruta global das duas empresas ultrapasse o limite de R$ 4.800.000,00: “Art. 15. Não poderá recolher os tributos pelo Simples Nacional a pessoa jurídica ou entidade equiparada: (Lei Complementar nº 123, de 2006, art. 17, caput).
 
-I - que tenha auferido, no ano-calendário imediatamente anterior ou no ano- calendário em curso, receita bruta superior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) no mercado interno ou superior ao mesmo limite em exportação para o exterior, observado o disposto no art. 3º; (Lei Complementar nº 123, de 2006,
+I - que tenha auferido, no ano-calendário imediatamente anterior ou no ano-calendário em curso, receita bruta superior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) no mercado interno ou superior ao mesmo limite em exportação para o exterior, observado o disposto no art. 3º; (Lei Complementar nº 123, de 2006,
 
 art. 3º, inciso II e §§ 2º, 9º, 9º-A, 10, 12 e 14)
 

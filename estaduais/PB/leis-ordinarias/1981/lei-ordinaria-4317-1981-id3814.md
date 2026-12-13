@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica o Chefe do Poder Executivo autorizado a conceder uma pensão de/até CR$ 10.000,00 (dez m11 cruzeiros) mensais, a Anita Fernandes da Nóbrega, ex-funcionaria do Estado.
 
-**Art. 2°** - Esta Lei entrara em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de dezembro de 1981; 931 da Proclamação da República. ( Tarcíslo de Miranda Burity ) GOVERNADOR ( Geraldo Medeiros ) SECRETARIO DAS FINANÇAS
+**Art. 2°** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de dezembro de 1981; 931 da Proclamação da República. ( Tarcíslo de Miranda Burity ) GOVERNADOR ( Geraldo Medeiros ) SECRETARIO DAS FINANÇAS
 
 PUBLICADO NO D. OFICIAL DESTA DATA marl /22 / 1981 Apredi

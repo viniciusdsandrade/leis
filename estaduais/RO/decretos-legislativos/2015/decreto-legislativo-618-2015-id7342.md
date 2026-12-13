@@ -21,7 +21,7 @@ Concede Medalha do Mérito Legislativo a Senhora Maria de Deus Alves Carneiro.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § IOdo artigo 14 do Regimento Interno e do
 
-Decreto Legislativo n° 591, de 20 de maio de 2015, promulga o seguinte Decreto Legisla- tivo:
+Decreto Legislativo n° 591, de 20 de maio de 2015, promulga o seguinte Decreto Legislativo:
 
 **Art. 1°.** Fica concedida a Medalha do Mérito Legislativo a Senhora MARIA DE DEUS AL VES CARNEIRO, pelos relevantes serviços prestados ao Estado de Rondô- ma.
 

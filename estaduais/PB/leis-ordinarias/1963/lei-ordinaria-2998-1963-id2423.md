@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a construir na cidade de S. José de Piranhas, um prédio destinado à instalação de uma Cadeia Publica.
 
-**Art. 2º** - Para ocorrer às despesas decorrentes desta Lei , fica o Poder Executivo autorizado a abrir o crédito especial até à importância de Cr$ 1.000.000, 00 (hum milhão de cruzeiros), o qual terá vigência em dois (2) exercícios. Art, 3° - A presente Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Abril de 1963; 75 9 da Proclamação da Republica.
+**Art. 2º** - Para ocorrer às despesas decorrentes desta Lei , fica o Poder Executivo autorizado a abrir o crédito especial até à importância de Cr$ 1.000.000, 00 (hum milhão de cruzeiros), o qual terá vigência em dois (2) exercícios. Art, 3° - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Abril de 1963; 75 9 da Proclamação da Republica.
 
 ORCIAL DESTA DATA Em. 1 163

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N°1881, DE 16 DE ABRIL DE 2008. Cria o Programa Estadual de Qualificação de Mão- de-obra de Rondônia e dá outras providências.
+LEI N°1881, DE 16 DE ABRIL DE 2008. Cria o Programa Estadual de Qualificação de Mão-de-obra de Rondônia e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

@@ -377,7 +377,7 @@ g) formular e estabelecer política de informações econômico-fiscais e implem
 
 h) realizar estudos relacionados à recuperação de créditos da Dívida Ativa do Estado, sua inscrição e controle.
 
-XIII - SECRETARIA DE ESTADO DA INFRA- ESTRUTURA
+XIII - SECRETARIA DE ESTADO DA INFRA-ESTRUTURA
 
 a) coordenar e gerenciar o planejamento e a execução de obras de infra-estrutura;
 
@@ -811,7 +811,7 @@ Desenvolvimento da Agropecuária e da Pesca e as atividades inerentes à ciênci
 
 **§ 1º** Fica denominado de Secretário de Estado do Turismo e do Desenvolvimento Econômico o seu titular.
 
-**§ 2º** Passa a denominar-se Secretário Executivo do Turismo o cargo de Secretário Executivo da Indústria, e passa a denominar- se Secretário Executivo da Indústria e do Comércio o cargo de Secretário Executivo do Comércio.
+**§ 2º** Passa a denominar-se Secretário Executivo do Turismo o cargo de Secretário Executivo da Indústria, e passa a denominar-se Secretário Executivo da Indústria e do Comércio o cargo de Secretário Executivo do Comércio.
 
 **Art. 33.** Fica transformada na Secretaria de Estado da Ciência e Tecnologia e do Meio Ambiente a Secretaria Extraordinária do Meio Ambiente, dos Recursos Hídricos e Minerais - SEMARH.
 

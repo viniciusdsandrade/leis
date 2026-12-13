@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144885
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144885/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144885"
-sha256_texto: "e08cbf81b57fa79fdb64ee2f7712c6d641036b252a4281ab9caa3825e67b7be8"
+sha256_texto: "0b92880159a3243ea296cc36a3dbe6759354425045a097eeafe809be572e46e4"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Disit/SRRF06 nº 6013, de 23 de junho de 2025
@@ -300,7 +300,7 @@ Assinatura digital ADEMAR DE CASTRO NETO Auditor-Fiscal da Receita Federal do Br
 
 ORDEM DE INTIMAÇÃO
 
-Aprovo a Solução de Consulta, vinculando-a à Solução de Consulta Cosit nº 36, de 29 de agosto de 2022, nos termos do art. 34 da Instrução Normativa RFB nº 2.058, de 2021. Publique- se na forma do art. 43 da referida Instrução Normativa. Dê-se ciência à consulente.
+Aprovo a Solução de Consulta, vinculando-a à Solução de Consulta Cosit nº 36, de 29 de agosto de 2022, nos termos do art. 34 da Instrução Normativa RFB nº 2.058, de 2021. Publique-se na forma do art. 43 da referida Instrução Normativa. Dê-se ciência à consulente.
 
 Assinatura digital HELDER GERALDO MIRANDA DE OLIVEIRA Auditor-Fiscal da Receita Federal do Brasil Chefe da Divisão de Tributação da SRRF06
 

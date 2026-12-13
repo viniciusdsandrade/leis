@@ -710,9 +710,9 @@ d) Através da Gerência de Fiscalização - GEFIS:
 
 7.4. propor a alocação dos recursos materiais e técnicos disponíveis, tendo em vista o desenvolvimento de programas de fiscalização;
 
-7.5. pesquisar e conceber, em conjunto com a GEREL, siste-mas eletrônicos de auditoria de escritas fiscais informatizadas;
+7.5. pesquisar e conceber, em conjunto com a GEREL, sistemas eletrônicos de auditoria de escritas fiscais informatizadas;
 
-7.6.pesquisar e conceber, em conjunto com a GEREL, siste-mas de fiscalização de equipamentos emissores de cupom fiscal;
+7.6.pesquisar e conceber, em conjunto com a GEREL, sistemas de fiscalização de equipamentos emissores de cupom fiscal;
 
 8\. Pela Seção de Controle e Avaliação de Resultados - SECAV:
 

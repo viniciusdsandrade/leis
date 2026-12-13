@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/2000"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/2000/2000_texto_integral.pdf"
 sha256_fonte: "4f68d2c92ac44073504a0cb5da42a727f050a35563df3860cb4f57dae86951ae"
-sha256_texto: "11dee12c5eed903bed2c4a7e24dfded9dc496b0cf20e23a66aafed7a1d8d1cb3"
+sha256_texto: "cc167e22a8b188ade9021e0848d70a07635db843a094dccd98cbaf22b9adcd8e"
 baixado_em: "2026-10-22"
 ---
 
@@ -91,7 +91,7 @@ IV - empresas ou profissionais autônomos especializados e devidamente cadastrad
 
 **Parágrafo único** - Os critérios de cadastramento e credenciamento, previstos no inciso IV serão estabelecidos por decreto.
 
-**Art. 11** - Novos empreendimentos imobiliários deverão apresentar projetos de arborização do sistema viário, das praças e áreas verdes, de acordo com o GAUC, ficando a emissão do ‘‘habite- se’’ condicionada à execução destes projetos.
+**Art. 11** - Novos empreendimentos imobiliários deverão apresentar projetos de arborização do sistema viário, das praças e áreas verdes, de acordo com o GAUC, ficando a emissão do ‘‘habite-se’’ condicionada à execução destes projetos.
 
 **Parágrafo único** - Tais projetos deverão ser analisados e aprovados pelo órgão responsável pela arborização urbana.
 

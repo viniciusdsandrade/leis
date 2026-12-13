@@ -21,7 +21,7 @@ LEI N. 644 de 3 de Concede pensão.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica concedida a D. Maria Aux1l1 adora Duarte Coutinho, uma pensão mensal de 0$ 300,00 (tre- zentos cruzeiros), a partir de 10 de janeiro de 1952, que devera constar do Orçamento respectivo.
+**Art. 1º** - Fica concedida a D. Maria Aux1l1 adora Duarte Coutinho, uma pensão mensal de 0$ 300,00 (trezentos cruzeiros), a partir de 10 de janeiro de 1952, que devera constar do Orçamento respectivo.
 
 **Art. 22** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de dezembro de 1951; 632 da Proclamação da Republica. Your farmale de liman
 

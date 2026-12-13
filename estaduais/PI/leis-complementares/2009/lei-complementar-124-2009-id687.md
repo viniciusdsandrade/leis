@@ -83,7 +83,7 @@ IV - diploma de doutor para Professor Associado, além de pertencer ao último n
 
 V - diploma de doutor para Professor Titular. (NR) ẠArt. 13.
 
-**§ 2°** Durante o estágio probatório, o tempo de afastamento do professor, exceto para a realização de mestrado e doutorado, não será computado para efeito de estabilidade, progressão e promoção. ." (NR) "Art. 14. Os professores da Universidade Estadual do Piauí serão submetidos preferencialmente ao Regime de Dedicação Exclusiva - DE, com observância da disponibilidade orçamentária e financeira do Estado e da UESPI, podendo admitir- se ainda os seguintes regimes de trabalho:
+**§ 2°** Durante o estágio probatório, o tempo de afastamento do professor, exceto para a realização de mestrado e doutorado, não será computado para efeito de estabilidade, progressão e promoção. ." (NR) "Art. 14. Os professores da Universidade Estadual do Piauí serão submetidos preferencialmente ao Regime de Dedicação Exclusiva - DE, com observância da disponibilidade orçamentária e financeira do Estado e da UESPI, podendo admitir-se ainda os seguintes regimes de trabalho:
 
 I - tempo parcial (TP-20 horas) de trabalho efetivo, nas classes de Auxiliar,
 
@@ -115,7 +115,7 @@ III - diploma de doutor para Professor Adjunto;
 
 IV - diploma de doutor para Professor Associado, além de pertencer ao último nível da classe de Adjunto há pelo menos dois anos e apresentar publicação científica indexada, reconhecida pela comunidade acadêmica e científica, nos últimos dois anos; V. - diploma de doutor para Professor Titular. 3 (NR) ạiArt. 13.
 
-**§ 2º** Durante o estágio probatório, o tempo de afastamento do professor, exceto para a realização de mestrado e doutorado, não será computado para efeito de estabilidade, progressão e promoção. (NR.) "Art. 14. Os professores da Universidade Estadual do Piauí serão submetidos preferencialmente ao Regime de Dedicação Exclusiva - DE, com observância da disponibilidade orçamentária e financeira do Estado e da UESPI, podendo admitir- se ainda os seguintes regimes de trabalho:
+**§ 2º** Durante o estágio probatório, o tempo de afastamento do professor, exceto para a realização de mestrado e doutorado, não será computado para efeito de estabilidade, progressão e promoção. (NR.) "Art. 14. Os professores da Universidade Estadual do Piauí serão submetidos preferencialmente ao Regime de Dedicação Exclusiva - DE, com observância da disponibilidade orçamentária e financeira do Estado e da UESPI, podendo admitir-se ainda os seguintes regimes de trabalho:
 
 I - tempo parcial (TP-20 horas) de trabalho efetivo, nas classes de Auxiliar, Assistente e Adjunto;
 
@@ -149,7 +149,7 @@ IV - diploma de doutor para Professor Associado, além de pertencer ao último n
 
 V - diploma de doutor para Professor Titular. ." (NR) "Art. 13.
 
-**§ 2°** Durante o estágio probatório, o tenipo de afastamento do professor, exceto para a realização de mestrado e doutorado, não será computado para efeito de estabilidade, progressão e promoção. (NR) "Art. 14. Os professores da Universidade Estadual do Piauí serão submetidos preferencialmente ao Regime de Dedicação Exclusiva - DE, com observância da disponibilidade orçamentária e financeira do Estado e da UESPI, podendo admitir- se ainda os seguintes regimes de trabalho: 1 - tempo parcial (TP-20 horas) de trabalho efetivo, nas classes de Auxiliar, Assistente e Adjunto; 11 - tempo integral (T1-40 hotas) de trabalho efetivo, nas classes de Auxiliar, Assistente, Adjunto e Associado.
+**§ 2°** Durante o estágio probatório, o tenipo de afastamento do professor, exceto para a realização de mestrado e doutorado, não será computado para efeito de estabilidade, progressão e promoção. (NR) "Art. 14. Os professores da Universidade Estadual do Piauí serão submetidos preferencialmente ao Regime de Dedicação Exclusiva - DE, com observância da disponibilidade orçamentária e financeira do Estado e da UESPI, podendo admitir-se ainda os seguintes regimes de trabalho: 1 - tempo parcial (TP-20 horas) de trabalho efetivo, nas classes de Auxiliar, Assistente e Adjunto; 11 - tempo integral (T1-40 hotas) de trabalho efetivo, nas classes de Auxiliar, Assistente, Adjunto e Associado.
 
 **§ 1º** A carga horária do professor em Regime de Dedicação Exclusiva será distribuída em dois turnos dedicados exclusivamente à instituição, sendo 16 (dezesseis) horas, obrigatoriamente, destinadas ao ensino, podendo ser reduzido, a critério da Universidade, a 8 (oito) horas, caso esteja executando atividades de pesquisa, devidamente comprovada, e as demais, prioritariamente destinadas à extensão e/ou orientação acadêmica, funções administrativas, pesquisa; devidamente comprovadas.
 
@@ -179,7 +179,7 @@ IV - diploma de doutor para Professor Associado, além de pertencer ao último n
 
 V - diploma de doutor para Professor Titular. ." (NR) "Art. 13..
 
-**§ 2º** Durante o estágio probatório, o tempo de afastamento do professor, exceto para a realização de mestrado e doutorado, não será computado para efeito de estabilidade, progressão e promoção. ẠỊ(NR) "Art. 14. Os professores da Universidade Estadual do Piauí serão submetidos preferencialmente ao Regime de Dedicação Exclusiva - DE, com observância da disponibilidade orçamentária e financeira do Estado e da UESPI, podendo admitir- se ainda os seguintes regimes de trabalho: 1 - tempo parcial (TP-20 horas) de trabalho efetivo, nas classes de Auxiliar, Assistente e Adjunto;
+**§ 2º** Durante o estágio probatório, o tempo de afastamento do professor, exceto para a realização de mestrado e doutorado, não será computado para efeito de estabilidade, progressão e promoção. ẠỊ(NR) "Art. 14. Os professores da Universidade Estadual do Piauí serão submetidos preferencialmente ao Regime de Dedicação Exclusiva - DE, com observância da disponibilidade orçamentária e financeira do Estado e da UESPI, podendo admitir-se ainda os seguintes regimes de trabalho: 1 - tempo parcial (TP-20 horas) de trabalho efetivo, nas classes de Auxiliar, Assistente e Adjunto;
 
 II - tempo integral (T1-40 horas) de trabalho efetivo, nas classes de Auxiliar, Assistente, Adjunto e Associado.
 
@@ -549,7 +549,7 @@ III - diploma de doutor para Professor Adjunto;
 
 IV - diploma de doutor para Professor Associado, além de pertencer ao último nível da classe de Adjunto há pelo menos dois anos e apresentar publicação científica indexada, reconhecida pela comunidade acadêmica e científica, nos últimos dois anos; V. - diploma de doutor para Professor Titular. 3 (NR) ạiArt. 13.
 
-**§ 2º** Durante o estágio probatório, o tempo de afastamento do professor, exceto para a realização de mestrado e doutorado, não será computado para efeito de estabilidade, progressão e promoção. (NR.) "Art. 14. Os professores da Universidade Estadual do Piauí serão submetidos preferencialmente ao Regime de Dedicação Exclusiva - DE, com observância da disponibilidade orçamentária e financeira do Estado e da UESPI, podendo admitir- se ainda os seguintes regimes de trabalho:
+**§ 2º** Durante o estágio probatório, o tempo de afastamento do professor, exceto para a realização de mestrado e doutorado, não será computado para efeito de estabilidade, progressão e promoção. (NR.) "Art. 14. Os professores da Universidade Estadual do Piauí serão submetidos preferencialmente ao Regime de Dedicação Exclusiva - DE, com observância da disponibilidade orçamentária e financeira do Estado e da UESPI, podendo admitir-se ainda os seguintes regimes de trabalho:
 
 I - tempo parcial (TP-20 horas) de trabalho efetivo, nas classes de Auxiliar, Assistente e Adjunto;
 

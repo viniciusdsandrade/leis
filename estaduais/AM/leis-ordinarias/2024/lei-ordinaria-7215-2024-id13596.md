@@ -73,7 +73,7 @@ I – procedimentos adotados para redução da quantidade e periculosidade dos r
 
 II – procedimentos adotados para redução do potencial de poluição e degradação do meio ambiente, incluindo a redução da emissão de gases de efeito estufa, assim como recuperação ou neutralização dos gases de emissão inevitável;
 
-III – procedimentos adotados para redução do consumo de água, energia e matéria- prima;
+III – procedimentos adotados para redução do consumo de água, energia e matéria-prima;
 
 IV – emprego de fontes renováveis de energia;
 

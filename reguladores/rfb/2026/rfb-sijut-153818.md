@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153818
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153818/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153818"
-sha256_texto: "65b244b304c5bbe6f285a5eddac895ea732452532901a6c4319d7fe4d8d95008"
+sha256_texto: "5631adae232dbaed553a4af20e715b8ecd6134e46b4f67484217dc60918019ec"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -187,7 +187,7 @@ art. 18, §§ 5º-J, 5º-K e 5º-M)
 
 l) medicina, inclusive laboratorial, e enfermagem; (Lei Complementar nº 123, de 2006, art. 18, § 5º-B, inciso XIX)
 
-30. Observe-se que no art. 15 da Resolução CGSN nº 140, de 22 de maio de 2018, tem- se também regra específica para afastar a vedação à opção pelo Simples Nacional da empresa que realize cessão ou locação de mão de obra (art. 15, § 3º, inciso II), que não inclui os serviços de medicina, conforme se observa abaixo (destacou-se):
+30. Observe-se que no art. 15 da Resolução CGSN nº 140, de 22 de maio de 2018, tem-se também regra específica para afastar a vedação à opção pelo Simples Nacional da empresa que realize cessão ou locação de mão de obra (art. 15, § 3º, inciso II), que não inclui os serviços de medicina, conforme se observa abaixo (destacou-se):
 
 **Art. 5º** O recolhimento na forma prevista no art. 4º não exclui a incidência dos seguintes impostos ou contribuições, devidos pela ME ou EPP na qualidade de contribuinte ou responsável, em relação aos quais será observada a legislação aplicável às demais pessoas jurídicas: (Lei Complementar nº 123, de 2006, art. 13, inciso VI, § 1º, incisos I a XV; art. 18, § 5º-C; art. 18-A, § 3º, inciso VI e art. 18-C)
 

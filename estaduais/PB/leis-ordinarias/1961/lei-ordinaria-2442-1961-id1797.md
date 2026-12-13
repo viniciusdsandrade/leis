@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a construir, na cidade de Ibiara, um prédio destinado à Delegacia e Cadeia Pública.
 
-**Art. 2º** - Para fazer face ao cumprimento da presente Lei, fi- ca o Chefe do Executivo Estadual autorizado a abrir, pela Secretaria de Vi ação e Obras Públicas, o crédito especial de 0€ 200.000,00 (duzentos mil cruzeiros), con vigência em 2 (dois) exercícios.
+**Art. 2º** - Para fazer face ao cumprimento da presente Lei, fica o Chefe do Executivo Estadual autorizado a abrir, pela Secretaria de Vi ação e Obras Públicas, o crédito especial de 0€ 200.000,00 (duzentos mil cruzeiros), con vigência em 2 (dois) exercícios.
 
 **Art. 3º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de Cutubro de 1961; 72º da Proclanação da República. .....
 

@@ -21,13 +21,13 @@ Recon hece de Utili dade Públi ca o NÚ- cleo Integ ral Rural do Sítio Brota s
 
 O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica recon hecid a de utilid ade públi ca o Nú- cleo Integ ral Rural do sítio Brota s de Pianc ó-Pb.
+**Art. 10** - Fica recon hecid a de utilid ade públi ca o Núcleo Integ ral Rural do sítio Brota s de Pianc ó-Pb.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blica ção.
+**Art. 20** - Esta Lei entra em vigor na data de sua publica ção.
 
 **Art. 30** - Revog am-se as dispo siçõe s em contr ário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 09 de janei ro de 1992; 1040 da Procl amaç ão da Repú blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 09 de janei ro de 1992; 1040 da Procl amaç ão da Repú blica .
 
 Inald o Rocha Leitã o Secre tário da Cidad ania e Justi ça
 

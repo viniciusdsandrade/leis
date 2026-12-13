@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 958, de 13 de de 1953 novembro Autoriza o Govêrno do Esta do a auxiliar a construçao Ginásio Santo Antonio, da cida- de de Guarabira.
+LEI N. 958, de 13 de de 1953 novembro Autoriza o Govêrno do Esta do a auxiliar a construçao Ginásio Santo Antonio, da cidade de Guarabira.
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

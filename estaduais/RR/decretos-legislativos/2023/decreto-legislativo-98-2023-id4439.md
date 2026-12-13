@@ -20,7 +20,7 @@ baixado_em: 2026-10-20
 
 DECRETOLEGISLATIVON'098/2023
 
-Declara de utilidade pública a Associação Cultural Desportiva lchiban Dojâ no Esta- do de Roraima.
+Declara de utilidade pública a Associação Cultural Desportiva lchiban Dojâ no Estado de Roraima.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo:
 

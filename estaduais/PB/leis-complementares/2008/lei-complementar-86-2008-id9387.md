@@ -25,7 +25,7 @@ TÍTULO 1 Da Caracterização e da Competência da Procuradoria Geral do Estado
 
 Capítulo 1 Da Caracterização
 
-ArL- 1° A Procuradorici Geral do Estado, órgão de naturez~ permanente e essencial à Justiça e à Administração Pública Estadual, é instituição de excelência na defesa dos interesses do Estado da Paraíba e no zelo e controle da coisa pública, exercendo, com exclusividade, a. representação global do Estado em juízo, o assessoramento direto do Governador, a consultoria superior do Poder Executivo e o controle jurídico- administrativo dos órgãos e entidades da administração estadual.
+ArL- 1° A Procuradorici Geral do Estado, órgão de naturez~ permanente e essencial à Justiça e à Administração Pública Estadual, é instituição de excelência na defesa dos interesses do Estado da Paraíba e no zelo e controle da coisa pública, exercendo, com exclusividade, a. representação global do Estado em juízo, o assessoramento direto do Governador, a consultoria superior do Poder Executivo e o controle jurídico-administrativo dos órgãos e entidades da administração estadual.
 
 **Parágrafo único.** A representação judicial dos órgãos integrantes do Poder Judiciário Estadual, do Tribunal de Contas do Estado, do Ministério Público Estadual e da Assembléia Legislativa incumbe, precipuamente, à Procuradoria Geral do Estado, ressalvadas as hipóteses de ~tu~ção. de. r\ órgãos na defesa de seus direitos e prerrogativas mst1tuc1ona1s.~
 
@@ -97,7 +97,7 @@ XXIX - exercer outras competências definidas em lei e compatíveis com seus pri
 
 **§ 3°** Salvo exceções expressamente previstas em lei, o Procurador do Estado subscritor do ~recer não estará sujeito à
 
-responsabilização em razão do conteúdo de sua manifestação técnico- jurídica, excetuando-se ainda os casos de dolo, erro grosseiro ou comprovada má-fé por parte do parecerista.
+responsabilização em razão do conteúdo de sua manifestação técnico-jurídica, excetuando-se ainda os casos de dolo, erro grosseiro ou comprovada má-fé por parte do parecerista.
 
 **§ 4°** A Procuradoria Geral do Estado deverá executar, no prazo máximo de 90 (noventa dias), as certidões de dívida ativa, os Acórdãos do Tribunal de Contas do Estado e demais títulos executivos, judiciais ou extrajudiciais, cuja cobrança situe-se no âmbito de sua esfera de competência.
 

@@ -45,7 +45,7 @@ V – sinalização adequada para orientar os caminhoneiros.
 
 **Art. 4º** A concessão do Selo Amigo do Motorista será realizada por um órgão competente designado pelo Poder Executivo, que avaliará o cumprimento dos critérios estabelecidos no Artigo 3º desta Lei.
 
-**Art. 5º** Os estabelecimentos premiados com o Selo Amigo do Motorista terão o direito de utilizar o selo em sua publicidade e sinalização, indicando seu compromisso com o bem- estar e a segurança dos caminhoneiros.
+**Art. 5º** Os estabelecimentos premiados com o Selo Amigo do Motorista terão o direito de utilizar o selo em sua publicidade e sinalização, indicando seu compromisso com o bem-estar e a segurança dos caminhoneiros.
 
 **Art. 6º** O Poder Executivo Estadual regulamentará esta Lei, estabelecendo os procedimentos para a concessão do Selo Amigo do Motorista e a fiscalização de seu cumprimento.
 

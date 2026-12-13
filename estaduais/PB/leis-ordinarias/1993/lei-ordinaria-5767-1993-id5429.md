@@ -17,11 +17,11 @@ JI GOVERNO DA PARAÍBA
 
 LEI N. 0 s. 767 , de 12 de julho de 19 93
 
-Fica denominad o de Açude Vicente No- gueira Filho, o Açude Público da ci- dade do Congo, e dá outras providên- cias.
+Fica denominad o de Açude Vicente Nogueira Filho, o Açude Público da cidade do Congo, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica denominad o de Açude Vicente Nogueira Filho, o Açude Público da cidade do Congo, e dá outras providên- cias.
+Art. lQ - Fica denominad o de Açude Vicente Nogueira Filho, o Açude Público da cidade do Congo, e dá outras providências.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicaçã o.
 

@@ -19,11 +19,11 @@ GOVERNO DA PARAÍBA
 
 LEI N° 657, de 5 de dezembro de 1951. Cria o Posto de Veterinaria na cidade de Souza.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** - Fica criado, na cidade de Souza, um Posto de Veterinária, subordinado a Secretaria da Agricultu ra, Viação e Obras Públicas.
 
-**Art. 22** - Para fazer face as despesas oca sionadas pela presente Lei, fica o Governo do Estado autoriza- do a abrir o crédito que se fizer necessário.
+**Art. 22** - Para fazer face as despesas oca sionadas pela presente Lei, fica o Governo do Estado autorizado a abrir o crédito que se fizer necessário.
 
 **Art. 30** - Esta lei terá, se necessária, sua vigência prorrogada ao exercício de 1952, revogadas as dig posições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 5 de dezembro de 1951; 63ª da Proclamação da Republica. Yous tenda de di Ele Line
 

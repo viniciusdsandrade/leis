@@ -45,7 +45,7 @@ I – conscientizar funcionários, família, sociedade e Estado sobre a importâ
 
 II – estimular a participação das empresas por meio da concessão de incentivos fiscais e benefícios tributários estaduais.
 
-**Art. 5º** A empresa poderá utilizar o Selo em sua logomarca, podendo, inclusive, utilizá- lo em peças publicitárias.
+**Art. 5º** A empresa poderá utilizar o Selo em sua logomarca, podendo, inclusive, utilizá-lo em peças publicitárias.
 
 **Art. 6º** As pessoas jurídicas que descumprirem o artigo 2º perderão mediante processo administrativo o Selo Empresa Acolhedora.
 

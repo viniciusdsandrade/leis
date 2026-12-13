@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 1.345, de 19 de novembro de 19 55 Fixa o efetivo da Polícia Militar do Estado para o exer. cicio de 1956 e da outras pro- videncias.
+LEI N. 1.345, de 19 de novembro de 19 55 Fixa o efetivo da Polícia Militar do Estado para o exer. cicio de 1956 e da outras providencias.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -39,7 +39,7 @@ Publicado no DIARIO OFICIAL desta data. GABINETE CIVIL DO GOVERNABOR, 23-novembr
 
 **§ 10** - As importâncias descontadas serão restitui das nos casos de baixa, promoção a 3e sargento ou elevação a artíri ce de 3ª classe, deduzindo-se, porém, a importância da dívida para com a Fazenda Estadual. Igual restituição se fará às praças que atingirem dez (10) anos de serviço ininterrupto.
 
-**§ 22** - Não se procederá ao ressarcimento às pra - ças que desertaren ou forem expulias, revertendo, nesse caso, o de- pósito às reservas administrativas da corporação.
+**§ 22** - Não se procederá ao ressarcimento às pra - ças que desertaren ou forem expulias, revertendo, nesse caso, o depósito às reservas administrativas da corporação.
 
 **§ 30** - O saldo não reclamado no prazo de dois (2) anos será incorporado às reservas administrativas, após o adequado processo.
 

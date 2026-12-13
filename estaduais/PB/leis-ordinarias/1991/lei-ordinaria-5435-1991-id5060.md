@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lO - Fica revogado o artigo 10, da Lei no 5.201,de 24 de novembro de 1989.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publi- cação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa 19 de agosto de 1991; 1030 da Proclamação da República.
 

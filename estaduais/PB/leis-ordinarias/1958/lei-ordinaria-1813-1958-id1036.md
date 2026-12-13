@@ -19,6 +19,6 @@ PURLI ADO NO D.O. -5.1958 ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA
 
 LEI N° 1.813, DE 3 DE JANEIRO DE 1058, Autoriza o Poder Executivo a construir ou adquiryr um Hospi tal nosua Cabital e da outras pro videncias. O Presidento da Assembléia faz saber que o Poder Legis lativo do Estado decreta e promulga a seguente Lei:
 
-**Art. 18** - Fica autorizado o Poder Executivo a construir ou adquirir um Pospital nesta Cavital e doa-lo ao Montepio Istado, para instalação e funcioramento do Hospital dos Servido res Públicos de Paraíba. Alt. Cu - Fica igualmente, riterizado o roder Executi- vo a abrir o crédito especial, até a i portância de i ......... 10.000,000,00 (dez milhões de cruzeiros), necessário para ocor- rez com a exocuçãc das despesas decorrentes da presente lai.
+**Art. 18** - Fica autorizado o Poder Executivo a construir ou adquirir um Pospital nesta Cavital e doa-lo ao Montepio Istado, para instalação e funcioramento do Hospital dos Servido res Públicos de Paraíba. Alt. Cu - Fica igualmente, riterizado o roder Executivo a abrir o crédito especial, até a i portância de i ......... 10.000,000,00 (dez milhões de cruzeiros), necessário para ocor- rez com a exocuçãc das despesas decorrentes da presente lai.
 
-**Art. 38** - Esta lei entrara em vigor na data de sua pu- blicação, revogadas as disposições en contrário. Paço de Assembléia Legislativa do Estado da Paraiba, 3 de Janciro de 1958. PRESIDENTE 18 SECHÉLARIO ener 20 SECRETÁRIO
+**Art. 38** - Esta lei entrara em vigor na data de sua publicação, revogadas as disposições en contrário. Paço de Assembléia Legislativa do Estado da Paraiba, 3 de Janciro de 1958. PRESIDENTE 18 SECHÉLARIO ener 20 SECRETÁRIO

@@ -52,7 +52,7 @@ LDL - Sistema de Liquidação Multilateral de Câmaras; e GEN - Sistema de Servi
 
 f) as câmaras e os prestadores de serviços de compensação e de liquidação, que operarem no modo de liquidação bruta em tempo real, deverão testar todas as mensagens do sistema LTR - Sistema de Liquidação Bruta ou Bilateral de Operações;
 
-III- Testes de simulação de operações diárias: destinam- se a simular um dia normal de operação de uma instituição financeira ou câmara ou prestador de serviços de compensação e de liquidação;
+III- Testes de simulação de operações diárias: destinam-se a simular um dia normal de operação de uma instituição financeira ou câmara ou prestador de serviços de compensação e de liquidação;
 
 IV- Testes de carga : destinam-se à simulação do volume de mensagens representativo do perfil de negócios, em situação de estresse, traçado pelo solicitante;
 

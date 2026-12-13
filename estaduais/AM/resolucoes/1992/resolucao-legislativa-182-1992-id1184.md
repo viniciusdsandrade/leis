@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Resolução"
 numero: "182"
 data: 1992-04-27
-ementa: "DISPÕE sobre o auxilio- transporte para os servidores da Assembléia Legislativa e dá outras providências."
+ementa: "DISPÕE sobre o auxilio-transporte para os servidores da Assembléia Legislativa e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.am.leg.br/norma/1184"
@@ -15,7 +15,7 @@ baixado_em: 2026-10-15
 
 PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS RESOLUÇÃO LEGISLATIVA Nº 182/1992 de 27/04/1992
 
-Ementa: DISPÕE sobre o auxilio- transporte para os servidores da Assembléia Legislativa e dá outras providências.
+Ementa: DISPÕE sobre o auxilio-transporte para os servidores da Assembléia Legislativa e dá outras providências.
 
 Texto:
 

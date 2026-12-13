@@ -225,7 +225,7 @@ VII – majorar tributo, em cada exercício, direta ou indiretamente, além do �
 
 **Art. 27.** O Poder Legislativo é exercido pela Assembléia, constituída de deputados eleitos pelo voto secreto e direto, na forma da lei, para um mandato de quatro anos.
 
-**Art. 28.** A eleição para deputado estadual far-se-á simultaneamente com as eleições gerais para governador, vice- governador, deputados federais e senadores.
+**Art. 28.** A eleição para deputado estadual far-se-á simultaneamente com as eleições gerais para governador, vice-governador, deputados federais e senadores.
 
 **Art. 29.** A Assembléia Legislativa reunir-se-á na Capital do Estado:
 
@@ -661,7 +661,7 @@ d) o Governador poderá ordenar a execução do ato a que se refere a alínea b 
 
 **Art. 66.** Em caso de impedimento ou ausência do Governador e do Vice-Governador ou vacância dos respectivos cargos, serão sucessivamente chamados ao exercício da Governança, o Presidente da Assembléia Legislativa e o do Tribunal de Justiça.
 
-**Art. 67.** Vagando os cargos de Governador e de Vice-Governador nos três primeiros anos do período de governo, far- se-á eleição trinta dias depois de aberta a última vaga, e os eleitos completarão os períodos de seus antecessores; se as vagas ocorrerem no último ano, a Assembléia Legislativa do Estado, no prazo de dez dias da abertura da última vaga, efetuará a eleição, cabendo aos eleitos que obtiverem a maioria absoluta de votos dos seus membros completar o período de seus antecessores.
+**Art. 67.** Vagando os cargos de Governador e de Vice-Governador nos três primeiros anos do período de governo, far-se-á eleição trinta dias depois de aberta a última vaga, e os eleitos completarão os períodos de seus antecessores; se as vagas ocorrerem no último ano, a Assembléia Legislativa do Estado, no prazo de dez dias da abertura da última vaga, efetuará a eleição, cabendo aos eleitos que obtiverem a maioria absoluta de votos dos seus membros completar o período de seus antecessores.
 
 **Art. 68.** Sem prévia licença da Assembléia Legislativa; sob pena de perda do cargo, o Governador e o Vice-Governador não poderão ausentar-se:
 
@@ -1469,7 +1469,7 @@ X – planejar, organizar e dirigir obras e serviços públicos locais;
 
 XI – realizar desapropriações na forma da lei;
 
-XII – representar o município como pessoa jurídica de direito público interno e como entidade político- administrativa integrante da organização e do território do Estado;
+XII – representar o município como pessoa jurídica de direito público interno e como entidade político-administrativa integrante da organização e do território do Estado;
 
 XIII – prestar contas da administração e publicar balancetes nos prazos estabelecidos em lei;
 

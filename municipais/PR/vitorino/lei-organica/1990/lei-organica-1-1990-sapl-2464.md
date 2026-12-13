@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.vitorino.pr.leg.br/norma/2464"
 fonte_texto: "https://sapl.vitorino.pr.leg.br/media/sapl/public/normajuridica/1990/2464/lei_organica_municipal_-_atualizada.pdf"
 sha256_fonte: "47b492d6095e3990032ba80e8619e402461969b7df630fa6564c091c9cb7e572"
-sha256_texto: "79c04ecb09b1689a4837f6366a95e6f71d770e0144e6eadc80d35f6b69184991"
+sha256_texto: "00b817251c653d6efdd655fcb43f11c0e5b96f9f479d0332b7befdff76b3c7f5"
 baixado_em: "2026-10-15"
 ---
 
@@ -28,7 +28,7 @@ A CÂMARA MUNICIPAL PROMULGA A SEGUINTE LEI:
 
 ### TÍTULO I DISPOSIÇÕES PRELIMINARES
 
-**Art. 1º** O Município de Vitorino, pessoa jurídica de direito publico interno, é unida de territorial que integra a organização político- administrativa da Republica Federativa do Brasil e do Estado do Paraná, criado pela Lei nº 4.245 de 25 de Julho de 1.960, e instalada em 29 de novembro de 1.961, dotado de autonomia política, administrativa, financeira e legislativa nos termos assegurados pela Constituição da República, pela Constituição do Estado e por esta Lei Orgânica.
+**Art. 1º** O Município de Vitorino, pessoa jurídica de direito publico interno, é unida de territorial que integra a organização político-administrativa da Republica Federativa do Brasil e do Estado do Paraná, criado pela Lei nº 4.245 de 25 de Julho de 1.960, e instalada em 29 de novembro de 1.961, dotado de autonomia política, administrativa, financeira e legislativa nos termos assegurados pela Constituição da República, pela Constituição do Estado e por esta Lei Orgânica.
 
 **§ 1º** A data comemorativa da emancipação e administrativa do município, e de 29 de novembro.
 

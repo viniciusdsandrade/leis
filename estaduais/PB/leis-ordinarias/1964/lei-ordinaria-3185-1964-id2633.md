@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 3185, DE 3 DE AGOSTO DE 19 64 2857, Co 1 6 0t
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 Art. 19- 7200 sovagado a artigo 49, Lad no 1052, do 20 do notembro de 1996, quo diação albro a rost aão doo proventos dos carvibaron Inativos alvio a militarco, sabado.
 

@@ -21,15 +21,15 @@ baixado_em: 2026-10-13
 
 LEI N.º 5.833 , de 28 de dezembro de 19 93
 
-Autoriza o Poder Executivo a promover a venda ao público de ações da Socie- dade Anônima de Eletrificação da Parai ba - SAELPA, e dá outras providências.
+Autoriza o Poder Executivo a promover a venda ao público de ações da Sociedade Anônima de Eletrificação da Parai ba - SAELPA, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica o Poder Executivo Estadual autorizado a promover a venda ao público ou deixar de exercer os direitos de subscrição de ações da Sociedade Anônima de Eletrificação da Paraí- ba - SAELPA que resultarem do aumento do capital social da empresa, a ser proposto em Assembléia Geral Extraordinária para o lançamento público de ações, bem assim de lote(s) de ações ordinárias da SAELPA pertencentes ao Estado da Paraíba, representativas de até 49% (qua- renta e nove por cento) do capital votante.
+Art. lQ - Fica o Poder Executivo Estadual autorizado a promover a venda ao público ou deixar de exercer os direitos de subscrição de ações da Sociedade Anônima de Eletrificação da Paraíba - SAELPA que resultarem do aumento do capital social da empresa, a ser proposto em Assembléia Geral Extraordinária para o lançamento público de ações, bem assim de lote(s) de ações ordinárias da SAELPA pertencentes ao Estado da Paraíba, representativas de até 49% (quarenta e nove por cento) do capital votante.
 
 **Parágrafo único** - O Estado da Paraíba permanecerá co mo acionista controlador da SAELPA.
 
-Art. 2Q - As vendas públicas dos direitos de subscri ção de ações e do(s) lote(s) de ações ordinárias da SAELPA, perten- centes ao Estado, deverão ocorrer por ocasião da abertura do capital social da empresa e do lançamento público de suas ações, observados os prazos estabelecidos na legislação vigente.
+Art. 2Q - As vendas públicas dos direitos de subscri ção de ações e do(s) lote(s) de ações ordinárias da SAELPA, pertencentes ao Estado, deverão ocorrer por ocasião da abertura do capital social da empresa e do lançamento público de suas ações, observados os prazos estabelecidos na legislação vigente.
 
 **Parágrafo único** - Os preços de venda dos direitos de subscrição de ações deverão ser aqueles que forem obtidos no regi me de melhor oferta, apregoada em leilão, em Bolsa de Valores e, o preço unitário de venda de ações relativas ao lote de ações do Esta-
 
@@ -41,9 +41,9 @@ CAE/nvs
 
 -2-
 
-do nao deverá ser inferior àquele que for aceito pela SAELPA pa- ra o lançamento das novas ações a serem colocadas no mercado de capitais.
+do nao deverá ser inferior àquele que for aceito pela SAELPA para o lançamento das novas ações a serem colocadas no mercado de capitais.
 
-**Art. 30** - Esta Lei entrará em vigor na da- ta de sua publicaçã o, revogadas as disposiçõ es em contrário .
+**Art. 30** - Esta Lei entrará em vigor na data de sua publicaçã o, revogadas as disposiçõ es em contrário .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de dezembro de 1993; 1050 da Proclamaç ão da República .
 

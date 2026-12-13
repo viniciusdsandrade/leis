@@ -39,6 +39,6 @@ Art. 2Q - o Estado instalará e manterá labo ratório para extração e anális
 
 **Art. 40** - Esta Lei entra em vigor na data de sua publicação,
 
-**Art. 59** - Revogam-se as disposições em con- trario.
+**Art. 59** - Revogam-se as disposições em contrario.
 
 ASSEMBLÉIA LEGISLATIVA,, 12 de abril de 1993

@@ -25,7 +25,7 @@ O Governador do Estado da Paralba: Faço sobor que o Poder Legislativo decreta e
 
 **Art. 20** - Ficam criados quatro (4) cargos de Inspetor de Alunos, Classe "B", sendo dois (2) pere cada um dos Colégios Estrduais.
 
-**Art. 32** - Ficar criadas as funções gratifica- des de Auxiliar de Secretário de Colégio Estadual de João Pessoa e do de Campina Grando, mediante a gratificação mensal de 0$ 1.000,00 (hum mil cruzeiros) cada uma. Art. l8 - Para atender, no exercício de 1956 , a estes ercergos, o ao do contrato de uma professora de trabalhos manuais, no Colégio Estadual de João Pessoa, à razão de ($2.000,00 (dois mil cruzeiros) mensais, fica aberto o crédito especial de 1: 950.000,00 ( novecentos e cincuente mi1 cruzeiros), à Secreta- ria de Educação e Saído.
+**Art. 32** - Ficar criadas as funções gratifica- des de Auxiliar de Secretário de Colégio Estadual de João Pessoa e do de Campina Grando, mediante a gratificação mensal de 0$ 1.000,00 (hum mil cruzeiros) cada uma. Art. l8 - Para atender, no exercício de 1956 , a estes ercergos, o ao do contrato de uma professora de trabalhos manuais, no Colégio Estadual de João Pessoa, à razão de ($2.000,00 (dois mil cruzeiros) mensais, fica aberto o crédito especial de 1: 950.000,00 ( novecentos e cincuente mi1 cruzeiros), à Secretaria de Educação e Saído.
 
 PUBLICADA NO DIARIO OFICIAL DESTA DATA. GABINETE CIVIL DO GOVERNADOR, 2-MARÇO-1956.
 

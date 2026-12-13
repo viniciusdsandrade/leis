@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.sertania.pe.leg.br/norma/89"
 fonte_texto: "https://sapl.sertania.pe.leg.br/media/sapl/public/normajuridica/2008/89/lo-1344-2008_3003.pdf"
 sha256_fonte: "523698aaa331c5f87cc459fc444f8bf0d164912910e08d0c65230115fff2c32c"
-sha256_texto: "0dcbb5b7f331b1d0bf16a51402e729bd801ad28c556b11a9b2cbca66b5b5acfb"
+sha256_texto: "4296a0ccf758da0ce341426145e526d721b35c889c286bbd431fe5f842b77299"
 baixado_em: "2026-10-16"
 ---
 
@@ -23,7 +23,7 @@ LEI 1.344/08
 
 EMENTA:- Dá nome à Banda Marcial da Escola Municipal Cel. Ernani Gomes de Araújo, da vila do Rio da Barra, 4º distrito de Sertânia-PE.
 
-O Prefeito Constitucional do Município de Sertânia, Estado de Per- nambuco, da República Federativa do Brasil, no uso de suas atribuições legais.
+O Prefeito Constitucional do Município de Sertânia, Estado de Pernambuco, da República Federativa do Brasil, no uso de suas atribuições legais.
 
 Faço saber que a Câmara aprovou e eu sanciono a seguinte Lei:
 

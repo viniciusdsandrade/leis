@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139884
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139884/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139884"
-sha256_texto: "da96851dd2ef2f4c1221ca7f41701da3a06417be344c1494cd844eba836cabea"
+sha256_texto: "5ac431bd13600575afba59ca8289b674ea4093656c250300f81057c21485a8ca"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98233, de 29 de julho de 2024
@@ -108,7 +108,7 @@ A classificação de mercadorias nas subposições de uma mesma posição é det
 
 2909.49.50 Álcoois fenoxibenzílicos 2909.49.90 Outros 16. Para definição do item e subitem, a RGC 1 estabelece que: As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
-17. Por consistir num éter de etilenoglicol, por aplicação da RGC 1, o produto classifica- se no item 2909.49.2, que, por sua vez, desmembra-se nos seguintes subitens: 2909.49.2 Etilenoglicóis e seus éteres 2909.49.21 Trietilenoglicol 2909.49.22 Tetraetilenoglicol 2909.49.23 Pentaetilenoglicol e seus éteres 2909.49.24 Éter fenílico do etilenoglicol 2909.49.29 Outros
+17. Por consistir num éter de etilenoglicol, por aplicação da RGC 1, o produto classifica-se no item 2909.49.2, que, por sua vez, desmembra-se nos seguintes subitens: 2909.49.2 Etilenoglicóis e seus éteres 2909.49.21 Trietilenoglicol 2909.49.22 Tetraetilenoglicol 2909.49.23 Pentaetilenoglicol e seus éteres 2909.49.24 Éter fenílico do etilenoglicol 2909.49.29 Outros
 
 18. O produto coaduna-se justamente ao texto do subitem 2909.49.24, que constitui, portanto, seu código NCM.
 

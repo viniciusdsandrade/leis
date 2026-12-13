@@ -21,9 +21,9 @@ LEI COMPLEMENTAR N° 986, DE 24 DE JULHO DE 2018. Altera dispositivos da Lei Com
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei Complementar:
 
-**Art. 1°.** Ficam criados os cargos constantes do Anexo Único desta Lei Complemen- tar, que passa a integrar o Anexo V, Quadro I e II, da Lei Complementar n° 568, de 29 de março de 2010.
+**Art. 1°.** Ficam criados os cargos constantes do Anexo Único desta Lei Complementar, que passa a integrar o Anexo V, Quadro I e II, da Lei Complementar n° 568, de 29 de março de 2010.
 
-**Art. 2º.** As despesas decorrentes da criação dos cargos serão suportadas pelas dota- çoes orçamentarias do Tribunal de Justiça, suplementadas, se necessário, respeitados os limites estabelecidos na Lei Complementar Federal n° 101/2000.
+**Art. 2º.** As despesas decorrentes da criação dos cargos serão suportadas pelas dotaçoes orçamentarias do Tribunal de Justiça, suplementadas, se necessário, respeitados os limites estabelecidos na Lei Complementar Federal n° 101/2000.
 
 **Art. 3º.** Esta Lei Complementar entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 24 de julho de 2018. Deputado MAURÃO DE CARVALHO Presidente — ALE/RO
 

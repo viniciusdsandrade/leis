@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN°699, DE 27 DE DEZEMBRO DE 1996. Autoriza o Poder Executivo a receber por doação, com encargos, áreas de ter- ras e seus acessórios, e dá outras provi- dências.
+GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN°699, DE 27 DE DEZEMBRO DE 1996. Autoriza o Poder Executivo a receber por doação, com encargos, áreas de terras e seus acessórios, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
@@ -23,12 +23,12 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Parágrafo único** - O encargo de que trata o presente artigo, consiste na obrigação de manter as terras rurais a serem recebidas em doação, exclusivamente para a implantação de Unidades de Conservação.
 
-**Art. 2°** - A Procuradoria Geral do Estado adotará as medidas neces- sárias junto aos órgãos e entidades da administração Pública Federal, objetivando o cum- primento da presente Lei.
+**Art. 2°** - A Procuradoria Geral do Estado adotará as medidas necessárias junto aos órgãos e entidades da administração Pública Federal, objetivando o cumprimento da presente Lei.
 
 **Art. 3°** - Para as despesas decorrentes da aplicação desta Lei, serão utilizados recursos alocados no orçamento do Estado, dentro da Programação Orçamentaria do Instituto de Terras e Colonização de Rondônia - ITERON.
 
 **Art. 4°** - Esta Lei entra em vigor na dada de sua publicação.
 
-**Art. 5°** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 27 de de- zembro de 1996, 108º da República. VALDIR RAUPP DE MATOS Governador
+**Art. 5°** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 27 de dezembro de 1996, 108º da República. VALDIR RAUPP DE MATOS Governador
 
 Oficial Diárlo no Pubicado 1: 3663 do dia 27 1 12 476

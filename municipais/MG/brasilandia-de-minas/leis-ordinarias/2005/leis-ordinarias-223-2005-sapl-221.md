@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/221"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/216/text"
 sha256_fonte: "a77a7f83fe1d3679338b0e702a82898b34eac0981166b5577fd14bd03aede4a3"
-sha256_texto: "c3a94c3259b255cf8951e5f2fd38a19c880b75c4ea22f80abe58c5cc5c0b36a0"
+sha256_texto: "28522489daa53bb3ff4f7654a0d44b7a8c4237b97e6630b241b967070ed1fba4"
 capturado_em_fonte: "2026-10-27T19:58:01.847314-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O Prefeito do Município de Brasilândia de Minas-MG Faço saber que a Câmara M
 
 Art. 1º.
 
-A via Pública, loteamento Setor 02-Bairro Bela Vista, com inicio na Rua Versonil Pereira de Oliveira e término na Rua Antônio Alves Zica, passa a denominar- se Travessa FELICIANA GONÇALVES DA SILVA.
+A via Pública, loteamento Setor 02-Bairro Bela Vista, com inicio na Rua Versonil Pereira de Oliveira e término na Rua Antônio Alves Zica, passa a denominar-se Travessa FELICIANA GONÇALVES DA SILVA.
 
 
 Art. 2º.

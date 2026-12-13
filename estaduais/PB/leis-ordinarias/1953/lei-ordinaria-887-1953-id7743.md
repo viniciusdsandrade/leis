@@ -31,7 +31,7 @@ c) possibilidade de estocagem, armazenamento e silagem de gêneros alimentícios
 
 d) organizaçao do serviço de transporte para a distribuição;
 
-e) instalação de padarias, frigoríficos e ou- tras pequenas indústrias cuja exploração for indicada, como meio de conseguir o mais baixo prêço dos gêneros e utilidades destina dos ao consumo dos servidores publicos;
+e) instalação de padarias, frigoríficos e outras pequenas indústrias cuja exploração for indicada, como meio de conseguir o mais baixo prêço dos gêneros e utilidades destina dos ao consumo dos servidores publicos;
 
 f) aquisição de imóveis e do material necessá rio para o funcionamento dêsse serviço.
 
@@ -39,6 +39,6 @@ Publicada no DIARIO OFICIAL desta data.
 
 **Art. 20** - O crédito autorizado pela presente Lei vigora rá em três exercícios e terá caráter rotativo, correndo à conta do sal do orçamentário ou operações de crédito.
 
-**Art. 3º** - Fica criada uma comissao de compras constitui da do Secretário da Agricultura, Viação e Obras Públicas, como Presi- dente, e de um representante da Secretaria das Finanças e de outro da Associação dos Servidores Públicos, para tomada de prêços e efetuação das compras superiores a Q 10.000,00 (dez mil cruzeiros).
+**Art. 3º** - Fica criada uma comissao de compras constitui da do Secretário da Agricultura, Viação e Obras Públicas, como Presidente, e de um representante da Secretaria das Finanças e de outro da Associação dos Servidores Públicos, para tomada de prêços e efetuação das compras superiores a Q 10.000,00 (dez mil cruzeiros).
 
 **Art. 4º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de março de 1953; 658 da Proclamação da República. Fri temanha line

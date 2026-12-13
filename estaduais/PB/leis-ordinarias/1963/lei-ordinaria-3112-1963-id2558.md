@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.112 , de 27 de novembro de 19 63 Autoriza o Poder Executivo a construir predios na cidade de Itapo- roroca e da outras providencias.
+LEI N.° 3.112 , de 27 de novembro de 19 63 Autoriza o Poder Executivo a construir predios na cidade de Itapororoca e da outras providencias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
 **Art. 18** - É o Poder Executivo autorizado a constru- 1r dois prédios destinados a un Pôsto de Saúde e uma Cadeia Públi ca na cidade de Itapororoca.
 
-**Art. 28** - E, igualmente, o Poder Executivo, autori- zado a abrir com vigência em dois exercícios, o crédito especial na importância de dois milhões de cruzeiros () 2.000.000,00), pa- ra a efetivação da medida, contando para isso, com recursos decor rentes do excesso de arrecadação que se vem verificando anualmen- te.
+**Art. 28** - E, igualmente, o Poder Executivo, autorizado a abrir com vigência em dois exercícios, o crédito especial na importância de dois milhões de cruzeiros () 2.000.000,00), para a efetivação da medida, contando para isso, com recursos decor rentes do excesso de arrecadação que se vem verificando anualmente.
 
 **Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de Novembro de 1963, 750 da Proclamação da República. 201.
 

@@ -21,7 +21,7 @@ LEI N. 1.054, de 14 de abril de 1954 Autoriza elevar a subvenção da Conferenci
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 10** - Fica o Govêrno do Estado autorizado a elevar, para @$ 12.000,00 (doze mil cruzeiros), a subvenção a- nual concedida à Conferência de São Vicente de Paulo, de Soleda- de •
+**Art. 10** - Fica o Govêrno do Estado autorizado a elevar, para @$ 12.000,00 (doze mil cruzeiros), a subvenção anual concedida à Conferência de São Vicente de Paulo, de Soleda- de •
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 1½ de abr11 de 195!; 668 da Proclamação da Repúbl1 ca. Jean Emente de lin Antoni o Pich & Olivei
 

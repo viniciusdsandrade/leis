@@ -45,17 +45,17 @@ pa de comun, par 1942 - air a de Del vene 1. 60 - maliciais on qu? , para foco f
 
 **§ 18** - Cada Município constitui un Comissariado de Políeda o cada distrito um Sub-Comiscariado, bovendo na co- pital do Istaro, criados pelo Chofe do Precutivo, tantos Cómis sariados quantos forom exigidos polo serviço policial.
 
-**§ 20** - Os Contesariados de Polícia da capital ficam subordinados de Delegacias Especiais e, quanto ao proces- samento das infragões penais, à Pologacia Famcial de Investi- gações e Costumes.
+**§ 20** - Os Contesariados de Polícia da capital ficam subordinados de Delegacias Especiais e, quanto ao processamento das infragões penais, à Pologacia Famcial de Investigações e Costumes.
 
 Art. 8e - O Instituto de Polícia Técnica tom por finalidado a prática de perícias módico-judiciárias, o forneci
 
-3 . mento de subsídios de órdem técnica necesários ao bom desem - penho das atribuições dos orgaos policiais e ao esclarecimen- to das autoridades judiciárias, bem como promover a habilita- ção técnica 'es que se destinan à função policial.
+3 . mento de subsídios de órdem técnica necesários ao bom desem - penho das atribuições dos orgaos policiais e ao esclarecimento das autoridades judiciárias, bem como promover a habilitação técnica 'es que se destinan à função policial.
 
-**Parágrafo único** - O Instituto de Polícia Técni- ca sera constituido de: Gabinête de Identificação; Gabinete Médico Legal; Gabinete de Exames Periciais; Escola de Polícia; Secção de Estatística e Arq,ivo Criminal; Museu Policial.
+**Parágrafo único** - O Instituto de Polícia Técnica sera constituido de: Gabinête de Identificação; Gabinete Médico Legal; Gabinete de Exames Periciais; Escola de Polícia; Secção de Estatística e Arq,ivo Criminal; Museu Policial.
 
 **Art. 9°** - À Inspetoria de Polícia Marítima • Ae rea incumbe a exccução dos serviços relacionados com o movi - mento de transporte em embarcações marítimas o aéreas em todo o Estado.
 
-**Parágrafo único** - No tocante à navegação aérea as atribuições da Inspetoria de Polícia Marítima ficam exten- sivas nas localidades do interior servidas de aeroporto ao Co missariado dos Municípios onde estiver situado.
+**Parágrafo único** - No tocante à navegação aérea as atribuições da Inspetoria de Polícia Marítima ficam extensivas nas localidades do interior servidas de aeroporto ao Co missariado dos Municípios onde estiver situado.
 
 **Art. 100** - A Guarda Civil tem por finalidade au xiliar a manutenção da órdem e tranquilidade pública, exercen do o policiamento preventivo, de modo a prestar imediata ga - rantia a quem dela necessitar.
 
@@ -93,9 +93,9 @@ d) un de Inspetor de lolícia Varitima e Aerea;
 
 o) un de Diretor da Guarda Civil, com o venci - mento do padrão I;
 
-f) cinquenta e seis lugares, ôsses, porén, isola dos de provimento ofetivo, de Iscrivão de Polícia, sendo: doz do padrão Q, lotados nas Deloracias Ispeciais da Canital Campina Grando; vinte e cinco do padrão B, sendo seis lota - dos nas Delegecins Regionais e dezenove lotados nos Comissari ados de Polícia da sódo de conarca de 2º Entrância; e vinte e um do nadřao A, lotados nos Conierarindos de Polícia de sé- de de comarca de 14 Intrancia;
+f) cinquenta e seis lugares, ôsses, porén, isola dos de provimento ofetivo, de Iscrivão de Polícia, sendo: doz do padrão Q, lotados nas Deloracias Ispeciais da Canital Campina Grando; vinte e cinco do padrão B, sendo seis lota - dos nas Delegecins Regionais e dezenove lotados nos Comissari ados de Polícia da sódo de conarca de 2º Entrância; e vinte e um do nadřao A, lotados nos Conierarindos de Polícia de séde de comarca de 14 Intrancia;
 
-g) dó, de Inspotor de rolícia, de provinento e- fetivo, com o vencimento do podrão E, Lotados na Guarda Civil.
+g) dó, de Inspotor de rolícia, de provinento efetivo, com o vencimento do podrão E, Lotados na Guarda Civil.
 
 **Art. 23** - Fica elevados para três os cargos de Ajulante de inspetor, padrão C, incluidos entro os isolados de provimento ofotivo e lotados na Inspetoria de polícia farí tima e dérea.
 
@@ -115,7 +115,7 @@ cargos da classo B
 
 **Art. 26** - Fica criada a carreiro de Investigador com a lotação de sens ocupantes fixada no Depentamento da Po- ljeia Civil e a seguinte estrutra: 10 cargos da classe D 15 cargos da classe C 55 cargos da classe B - 2 execientes. Parágrafo ínico - os atenis permantos dos cargos isolados de Investigador, com estabilidade, serão automâtica- mente ineluidos na classe correspondente s0 seu padrão de ven cimento.
 
-**Art. 27** - Poderão ser nomeados, interinamente, candidatos para a elasse inicial das carreirar o para os car- nos isolados de que trata a prerente lei, dependendo a efeti- vação, da conclusão do curso na Escola de Polícia. Art. PR - São criadas na Iabela D, do Juadro Ú- nico do stado, as servintes funções gratificadas:
+**Art. 27** - Poderão ser nomeados, interinamente, candidatos para a elasse inicial das carreirar o para os car- nos isolados de que trata a prerente lei, dependendo a efetivação, da conclusão do curso na Escola de Polícia. Art. PR - São criadas na Iabela D, do Juadro Ú- nico do stado, as servintes funções gratificadas:
 
 a) u Chefe de Gahinete de Indentificação, um Choro do Gabinete l'édico Legal e um Chefe do Gabinete de Ixa- mos Periciais, con a pratificação mensal de 500,00 (quinhen tos cruzeiros) cada um;
 
@@ -123,7 +123,7 @@ b) um Chefe da Secção de Estatíctica e Arquivo Criminal, con a fratificação
 
 e) um Chefe do Serviço de Registro de Tetrangoi ros, da Dolorecia Especial de ordem Política, Social e Bennô- mica, con a pratificação mensa] de 300,20 (trezentos cruzel ros).
 
-**Art. 29** - Ficam extintos, no Quadro Único do Estado: o cargo de Dolopado de Polícia de Campina Grande, pa drão K; o cargo de Inspetor de Polícia !'arítima, padrão D, e as funções pratificadas de Diretor • Chefe da Secção de Iden- tificação, do Instituto 'édico legal, e Chefo da Secção de Po liciamento, da Delegacia de Trânsito e Vinilância.
+**Art. 29** - Ficam extintos, no Quadro Único do Estado: o cargo de Dolopado de Polícia de Campina Grande, pa drão K; o cargo de Inspetor de Polícia !'arítima, padrão D, e as funções pratificadas de Diretor • Chefe da Secção de Identificação, do Instituto 'édico legal, e Chefo da Secção de Po liciamento, da Delegacia de Trânsito e Vinilância.
 
 **Art. 30** - Os serviços prestados pelos orçãos do Departarento da Polícia Civil serão cobrados eu sôlo do Ista-
 
@@ -131,13 +131,13 @@ do, de acôrdo com a tabela en anero à preconte lei.
 
 **Art. 31** - Os Investicadores, os Inspetores de Polícia, Quandas-Civis e Viscais de Trânsito, serão renovidos por portaria do Chefe de Polícia.
 
-**Art. 32** - Dentro de sessenta (60) dias, apos a publicação desta lei, será baixado o novo Recipento do Depar- ta ento da Polícia Civil.
+**Art. 32** - Dentro de sessenta (60) dias, apos a publicação desta lei, será baixado o novo Recipento do Departa ento da Polícia Civil.
 
-**Art. 33** - A presente Lel entrará en vicor a par tir de 10 de janeiro de 1952, revoradas os disposições em con trario. Palácio do Govârno do Estado da Paraíba, en Jo- ão Pessoa, 2l: de novembro de 1051; 632 da Proclaração da Re- publica. Joes Geracals de hina
+**Art. 33** - A presente Lel entrará en vicor a par tir de 10 de janeiro de 1952, revoradas os disposições em con trario. Palácio do Govârno do Estado da Paraíba, en João Pessoa, 2l: de novembro de 1051; 632 da Proclaração da Republica. Joes Geracals de hina
 
 PAPELA DE FREE, CURAS O CO
 
-I - sêlo) (Cobradas e Ate todo de hons antecedentes 2,00 cortado de verificação de du ston cia médica .... 20,00 Corteira de Identidade Civil 10,00 Carteiro de Identidade poro dorest 2,00 Certificado de ezame médico legal 50,00 pressõos digitais , Certificado de reconhecimento de cada ima ....... 2,00 Certificado de exare de cenidade pontal 50,00 Certificadó do Arquivo Policial Crin Inal (folha corri- de) izenta de busca . 20,00 Certidão fornecida pela Policia critiva e Apres 10,00 Tais busca, por ano •...... 1,00 Licouça para exumação e recropeia . 100,00 Licenga enml para porto de y de defesa : Uº1. 70,00 Licença anual para porte de arro de defesa dentro de enfonóvel, quando en viágem 20,00 Lipença para guardo de era de defesa, en casa 30,00 Licença anual para o copércio de arras, mimições, emo sivos e inflaráveis...... 100,00 Licença para compra de ora, amigão ou explosivos 5,00 Licengo para uso de arro de cara, cada no 10,00 Irença enual para falrico de material plccivo e fo- gos de artifício . 100,00 Linença anual para o colércio de fogos de artifício 50,00 Licença para queim n fogos en comenorações e festejos pinticos ..... 20,00 Licença para depósito e emprêgo de explosivos en pe- 50,00 deiras • Licença anual para diversões publicas : as Sinoocke
+I - sêlo) (Cobradas e Ate todo de hons antecedentes 2,00 cortado de verificação de du ston cia médica .... 20,00 Corteira de Identidade Civil 10,00 Carteiro de Identidade poro dorest 2,00 Certificado de ezame médico legal 50,00 pressõos digitais , Certificado de reconhecimento de cada ima ....... 2,00 Certificado de exare de cenidade pontal 50,00 Certificadó do Arquivo Policial Crin Inal (folha corri- de) izenta de busca . 20,00 Certidão fornecida pela Policia critiva e Apres 10,00 Tais busca, por ano •...... 1,00 Licouça para exumação e recropeia . 100,00 Licenga enml para porto de y de defesa : Uº1. 70,00 Licença anual para porte de arro de defesa dentro de enfonóvel, quando en viágem 20,00 Lipença para guardo de era de defesa, en casa 30,00 Licença anual para o copércio de arras, mimições, emo sivos e inflaráveis...... 100,00 Licença para compra de ora, amigão ou explosivos 5,00 Licengo para uso de arro de cara, cada no 10,00 Irença enual para falrico de material plccivo e fogos de artifício . 100,00 Linença anual para o colércio de fogos de artifício 50,00 Licença para queim n fogos en comenorações e festejos pinticos ..... 20,00 Licença para depósito e emprêgo de explosivos en pe- 50,00 deiras • Licença anual para diversões publicas : as Sinoocke
 
 a) de divertimentos se IE e Jogos permitidor 200,00 • de 100,00
 
@@ -151,9 +151,9 @@ c) de estações radio-emissoras com programas diver- cionais . 20,00
 
 1) de estereo, dancinco e senelhantes →00 ' não especifiondos ..... 10,00 Licengo puro miles publiccs, casados carnavalescos, 5,00 potaculos, cuermerres e semelhentos Licenga para exilições publions e cortojos recreativos e carnavalescos, quer se trate de sociedade ja li - cenciada para funcionar, quer de agruporentos ante 10,00 se formoren para aquele fi Licença para acípcios de estabelecimentos e propaganda comercial e inctalação de nIto-folantes para cine comerciaie, válidas por um ano . 20,00 Ideinga para funcionorento de cletrolas e alto-falantes er estabelecimentos corcrci sic, eu porario perditi- do, villar por ii ano ... 50,00 Licenga de enfarenções concedidas pela Folfeio Veríti- a e Aírez: Ate 10.000 quilos 5,00 Ate 25.000 20170s 10,00 Até 50.000 2111cs 15,00 Até 75.0n : 1765 20,00 Ate 100.000 adars 25,00 1e1 de 100.000 quilos ... 30,00 Licenças de aeronave .. 20,00 ultas pelas seguintes infrações:
 
-a) Arma de fego não registrada (clandestina) encon- trada e apreendida en residência particular O u estanelectrento comercial - - 100,00 pôla primei ¡ 20,00 pelas arrar subrequentes; ra arra e,
+a) Arma de fego não registrada (clandestina) encontrada e apreendida en residência particular O u estanelectrento comercial - - 100,00 pôla primei ¡ 20,00 pelas arrar subrequentes; ra arra e,
 
-b) Arna branca proibida encontrada ou apreendida em residência particular ou estabelecirento comer - cial ou estabelecimento comercial - 2 20,00 pe- la prineira e / 5,00 polas armas subsequentes;
+b) Arna branca proibida encontrada ou apreendida em residência particular ou estabelecirento comer - cial ou estabelecimento comercial - 2 20,00 pela prineira e / 5,00 polas armas subsequentes;
 
 c) Arma de fogo, não registrada, encontrada ou apre endida eu veiculo, na via ou en logradouro públi co - 2 100,00 por cada arma;
 
@@ -161,7 +161,7 @@ d) Arma bronca proibida encontrada eu apreendida em via ou logradouro píblico, 
 
 e) Explosivos em geral, encchtrados e apreendidos quando portados ou vendidos ciadastinamente - S 100,00 pelo primeiro duttogpomo eiạ 20,00 pelos subserventer;
 
-f) Punigão de qual ner enrecie encontrada e apreen- dida e cuja evistência soja clandestina - 270,00 por una corca e a 5,00 por cada carca subsequente; 3) Pogos de artifício proibidos, encontrodre quando
+f) Punigão de qual ner enrecie encontrada e apreendida e cuja evistência soja clandestina - 270,00 por una corca e a 5,00 por cada carca subsequente; 3) Pogos de artifício proibidos, encontrodre quando
 
 portados, vendidos ou erąś - 20,00 por eras queama cie .. Pasce de esfaa conccdido rola Polfeio ritira e Aereo pide cabotagem:
 
@@ -193,7 +193,7 @@ AS DE 2 DE 1 - 22010230 DE VR1C00
 
 n) Vefentos automotores: 1 - Autorévela de percolo de qualquer fôrça em HP ... 250,00 2 - Autonóreio de cremida de qualquer fôrça em HP ... 300,00 350,00 ! - Micro-ônibus, station-vagons ou caminhonetes para pasongeiros e pi ilores de qualquer fôrça en IP.. 200,00 E - Confihonetes pato corca e sinilares de qualquer fôrça en DE .... 200,00 6 - Cantinhñer de mi força en !p 350,00 7 - Carree finebres de alcuer força em HP 250,00ł 8 - 'otociclotas se" : le-car e similares de qualquer fôrga en IP 1.00,00 9 - Motocicletes com de-car e sinilares de qualquer fêrça en IP 150,00 Nota I - Tendo velculos de aluguel, a taxa corres dente será reduzida de 20% (vinte por cento)• Demais Veiculos : perga, ate una tonelada. 10 - Peboalte 150,00 11 - TeLo: o corce, de mais de uma tonelada 250,00 13 - Tebo siros 150,00 1; - Carroças de | rodas 60,00
 
-I - Corroços de duns rodas para condução de mercado- rias posdas .... 22,00 15 - Carroças para conlução de gêreros alimenticios • 10,00 15 - Carros de parcelo ...... 30,00 17 - Carrocinhas de tragão manual ......... 30,00 18 - Carretas para transporte de grande péso ••. 40,00 19 - Bicicletas particulares • 30,00 20 - Bicicletas de aluguei . 20,00 21 - Triciclos com cair. 30,00 LIE = TAXAS DI (Cobradas em sêlo do Estado) 1 - Licença anual para escola de aprendizágem 220,00 2 - Licenças para substituição de placas inutilizadas 20,00 > - Licença para transferência de domícílio de veícy lo antomotor de outro Estado para êste 100,00
+I - Corroços de duns rodas para condução de mercadorias posdas .... 22,00 15 - Carroças para conlução de gêreros alimenticios • 10,00 15 - Carros de parcelo ...... 30,00 17 - Carrocinhas de tragão manual ......... 30,00 18 - Carretas para transporte de grande péso ••. 40,00 19 - Bicicletas particulares • 30,00 20 - Bicicletas de aluguei . 20,00 21 - Triciclos com cair. 30,00 LIE = TAXAS DI (Cobradas em sêlo do Estado) 1 - Licença anual para escola de aprendizágem 220,00 2 - Licenças para substituição de placas inutilizadas 20,00 > - Licença para transferência de domícílio de veícy lo antomotor de outro Estado para êste 100,00
 
 aria 781005 4 - Idccuga pora Arenterêne! rter deạẠạii cgcria de autoncvel al% regão de co 5 - Licenga pers 52,20 de Aluguel pregão de categorie de al S - Licençe para fl 12,00 2021 de pinguel pare en qualquer veiculo 20,00 7 - Licença paro alteração de 20,00 otor de automoveis. 8 - 722694 30,00 2 - Licenga para : 10 - Licengo poro painhão conduzi 300,00
 
@@ -203,7 +203,7 @@ h) por reic 150,00 30,00 PO% 11 - Licença para saída de chagrte ou vefenlo aut
 
 a) Cortêjo, ornamentado ou não
 
-b) Um vefento pos dia .. 30,00 16 - Licença para trensferência de propriedade de vel- 50,00 enlo automoter....• 17 - Licenzo pora transferência de propriedado e veícu 10,00 lce diversos .. 10,00 10 - Outras licenças, por cobivos especiais. 19 - Inserizão de erase para motorista auador 150,0ą 100,00 ve pora notoriste profissional 20 - Inscrição de er 21 - Inscrição de exano poro notorneiro 50,00 30,00 22 - Inscrição de erone pere motociolista amador 50,00 22 - Incerição de erede pora notociclicta proficsional 24 - Inccrigão de cr e povo cochcivo ou carroceiro •. 30,00 25 - Inscrição para troca de corteira antiga pela Naci 150,00 onal de motorista amador arteira antiga pela Naci 26 - Inserição para troca de 100,00 - la repotição de exame, a " AO! Hora p marido de 50% (cinquento pes ento). 27 - Taxa de expedição de Carteira lacional de Habili- 20,00 tação ...... ......... 28 - Taxa de expedição de Carteira de Condutor de Veí- culo de tração animal. 10,00 29 - Abertura de prontuário de portadores de Carteiras Nacionais de Habilitação expedidas por outros ms= 50,00 tados
+b) Um vefento pos dia .. 30,00 16 - Licença para trensferência de propriedade de vel- 50,00 enlo automoter....• 17 - Licenzo pora transferência de propriedado e veícu 10,00 lce diversos .. 10,00 10 - Outras licenças, por cobivos especiais. 19 - Inserizão de erase para motorista auador 150,0ą 100,00 ve pora notoriste profissional 20 - Inscrição de er 21 - Inscrição de exano poro notorneiro 50,00 30,00 22 - Inscrição de erone pere motociolista amador 50,00 22 - Incerição de erede pora notociclicta proficsional 24 - Inccrigão de cr e povo cochcivo ou carroceiro •. 30,00 25 - Inscrição para troca de corteira antiga pela Naci 150,00 onal de motorista amador arteira antiga pela Naci 26 - Inserição para troca de 100,00 - la repotição de exame, a " AO! Hora p marido de 50% (cinquento pes ento). 27 - Taxa de expedição de Carteira lacional de Habili- 20,00 tação ...... ......... 28 - Taxa de expedição de Carteira de Condutor de Veículo de tração animal. 10,00 29 - Abertura de prontuário de portadores de Carteiras Nacionais de Habilitação expedidas por outros ms= 50,00 tados
 
 20,90 30 - Traslaro de 2 vie Me 1icenc! entc 21 - Pescalves, curado colicitodos peles interes eny prezo Littado até 5 dias 10,00 ara cada 1 - Para do Coulceão Examinadora, na Cap 25,00 ....... 2 - Taxa de Comiseão Ixoninadora, na cal 50,00 , especial, para cada mentro .
 

@@ -23,7 +23,7 @@ LEI N° 4:229 DE 9 DE MARÇO DE 1901. esse atestados e dá outras providências.
 
 II - Atestado de residência; 111- Atestado de pobreza:
 
-IV - Atestado de dependência econônica; - Atestado de Idoneidado ado de bons entecedentos Ar. 20 - As declarações feiaas perante os órgãos pú- blicos de Administração Direta e Indireta serão suficientes ... reputar-se-io verdadeires até prova em centrário.
+IV - Atestado de dependência econônica; - Atestado de Idoneidado ado de bons entecedentos Ar. 20 - As declarações feiaas perante os órgãos públicos de Administração Direta e Indireta serão suficientes ... reputar-se-io verdadeires até prova em centrário.
 
 **Art. 5°** - Harendo dúvida quento a ideatidade do claranto ou i veracidade das deciarações, o interessado intizado para diriair a dúvida.
 

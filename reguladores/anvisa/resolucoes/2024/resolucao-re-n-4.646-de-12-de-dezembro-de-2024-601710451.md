@@ -85,7 +85,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.137415/2022-01 / 275010011</p>
   <p class="dou-paragraph" >242 - REG. COSMÉTICOS - Alteração do Prazo de Validade de Produto Registrado / 0466005/24-5</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >THINK VEGAN - YOUR SUN FACIAL PROTETOR SOLAR FPS 70</p>
   <p class="dou-paragraph" >25351.584163/2021-16 / 251160065</p>
   <p class="dou-paragraph" >235 - REG. COSMÉTICOS - Cancelamento de Registro do Produto a Pedido / 1671267/24-9</p>

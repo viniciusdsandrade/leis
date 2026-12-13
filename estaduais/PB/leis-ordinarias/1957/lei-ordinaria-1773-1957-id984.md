@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 PEDI ADO NO 1.O. ' 57 : 10 26/ 11 GOVERNO DA PARAIBA de 1957
 
-LEI N.1.773, de 23 de novembro Concede isenção de impos- tos.
+LEI N.1.773, de 23 de novembro Concede isenção de impostos.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

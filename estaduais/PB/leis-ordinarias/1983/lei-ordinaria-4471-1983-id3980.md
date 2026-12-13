@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÉRNO DA PARAIBA de 19 83 , de 22 de junho
 
-LEI N.° 4.471 Denomina Conjunto Resi dencial, e dá outras providên- cias.
+LEI N.° 4.471 Denomina Conjunto Resi dencial, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

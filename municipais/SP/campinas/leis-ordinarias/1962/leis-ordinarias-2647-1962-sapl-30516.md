@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 292/61 PROCESSO 158
 fonte: "https://sapl.campinas.sp.leg.br/norma/30516"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1962/30516/30516_texto_integral.pdf"
 sha256_fonte: "41533ff15cae879421bebae8a3331becce6c72a2c98a803ca04650ba871fe0fa"
-sha256_texto: "487d0d6174782c9c539f23ae5f2dbb83d3c3ca1a4995df4808e8b17e68badb0b"
+sha256_texto: "215ddf4ff859dbdb124920b619b47edd974aa8f6c1938ad873efcb217bf64ded"
 baixado_em: "2026-10-30"
 ---
 
@@ -161,7 +161,7 @@ m) – serem as fontes protegidas e todo o transporte de água feito por encanam
 
 n) – terem a água disponível a no mínimo 20m (vinte metros) da residência;
 
-o) – serem dotadas de fossa seca, privada higiênica, fossa séptica ou rede de esgotos; nos casos de fossa seca ou privada higiênica as fossas devem situar- se em nível inferior ao dos poços de abastecimento de água e a uma distância mínima de 15m (quinze metros);
+o) – serem dotadas de fossa seca, privada higiênica, fossa séptica ou rede de esgotos; nos casos de fossa seca ou privada higiênica as fossas devem situar-se em nível inferior ao dos poços de abastecimento de água e a uma distância mínima de 15m (quinze metros);
 
 p) – setem dotadas de eletricidade, se houver na propriedade rede elétrica a menos de 1 km (um quilômetro) da residência.
 

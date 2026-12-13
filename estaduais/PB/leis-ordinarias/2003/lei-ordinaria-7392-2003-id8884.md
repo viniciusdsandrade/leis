@@ -33,7 +33,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 11- 2/3 (dois terços) por representantes das entidades que compõe o Movimento Socíat Organizado de Mulheres e de Defesa e Promoção dos Direitos da Mulher, reconhecida por sua contribuição à causa da mulher paraibana, com um minimo de um ano de atuação;
 
-Ili - o processo de escolha das representantes titulares e suplentes das entidades que compõe o Movimento Social orgamzado de Mulheres ficará a cargo das mesmas desde que atendam os pré- requisitos do caput e inciso anterior, podendo o processo de escolha ser fiscalizado por representante do Ministério Púb1ioo a ser indicado pela Procuradoria Geral de Justiça, por solicitação da presidenta ou por membro da Diretoria do CEDM-PB, ou por quem estiver presidindo esse processo eletivo~
+Ili - o processo de escolha das representantes titulares e suplentes das entidades que compõe o Movimento Social orgamzado de Mulheres ficará a cargo das mesmas desde que atendam os pré-requisitos do caput e inciso anterior, podendo o processo de escolha ser fiscalizado por representante do Ministério Púb1ioo a ser indicado pela Procuradoria Geral de Justiça, por solicitação da presidenta ou por membro da Diretoria do CEDM-PB, ou por quem estiver presidindo esse processo eletivo~
 
 . .
 

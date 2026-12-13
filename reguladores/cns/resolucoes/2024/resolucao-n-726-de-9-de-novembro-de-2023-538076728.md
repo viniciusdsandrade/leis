@@ -127,7 +127,7 @@ PROPOSTAS
 
 PROPOSTAS
 
-1 - O Ministério da Saúde e a Secretaria Especial de Saúde Indígena devem ampliar a articulação da biomedicina com a medicina tradicional indígena, buscando para tal parcerias com organizações governamentais e não- governamentais, com o controle social, movimento indígena e equipes de saúde.
+1 - O Ministério da Saúde e a Secretaria Especial de Saúde Indígena devem ampliar a articulação da biomedicina com a medicina tradicional indígena, buscando para tal parcerias com organizações governamentais e não-governamentais, com o controle social, movimento indígena e equipes de saúde.
 
 2 - O Ministério da Saúde e a Secretaria Especial de Saúde Indígena devem ampliar articulação entre os membros das Equipes Multidisciplinares de Saúde Indígena (EMSI) e os especialistas indígenas para promoção de uma atenção diferenciada.
 
@@ -153,7 +153,7 @@ EIXO 2: MODELO DE ATENÇÃO E ORGANIZAÇÃO DOS SERVIÇOS DE SAÚDE
 
 PROPOSTAS
 
-1 - O Governo Federal através do Ministério da Saúde deve fortalecer a SESAI como responsável pela Política Nacional de Atenção à Saúde dos Povos Indígenas - PNASPI, garantindo o modelo de atenção diferenciada priorizando a organização e as especificidades de cada povo, conforme determina os artigos 231 e 232 da Constituição Federal, reconhecendo os rituais sagrados como método de cura e prevenção de saúde- doença, respeitando e quando necessário apoiando o cumprimento das práticas tradicionais, construindo e fortalecendo ações em saúde que sejam sócio-culturalmente adaptadas, levando em consideração particularidades étnicas, epidemiológicas e logísticas para o atendimento das comunidades indígenas.
+1 - O Governo Federal através do Ministério da Saúde deve fortalecer a SESAI como responsável pela Política Nacional de Atenção à Saúde dos Povos Indígenas - PNASPI, garantindo o modelo de atenção diferenciada priorizando a organização e as especificidades de cada povo, conforme determina os artigos 231 e 232 da Constituição Federal, reconhecendo os rituais sagrados como método de cura e prevenção de saúde-doença, respeitando e quando necessário apoiando o cumprimento das práticas tradicionais, construindo e fortalecendo ações em saúde que sejam sócio-culturalmente adaptadas, levando em consideração particularidades étnicas, epidemiológicas e logísticas para o atendimento das comunidades indígenas.
 
 2 - O Ministério da Saúde, a Secretaria Especial de Saúde Indígena e os Distritos Sanitários Especiais Indígenas devem assegurar a implementação de equipamentos, materiais, insumos de apoio diagnóstico, bem como laboratórios de análises clínicas, de forma regionalizada, para o aprimoramento do modelo de atenção à saúde dentro do território, garantindo a aquisição de equipamentos, insumos, contratação de profissionais qualificados, a realização de exames básicos nas aldeias indígenas, qualificando a resolutividade da atenção básica por meio da incorporação de equipamentos como: ultrassom, equipamentos de radiografias, hemoglobinômetro, glicosímetro e, quando necessário, outros equipamentos portáteis para a realização de exames bioquímicos básicos com a devida capacitação das equipes para seu uso correto e racional.
 
@@ -641,7 +641,7 @@ PROPOSTAS
 
 8 - As instituições competentes da esfera pública devem articular a prevenção, fiscalização e controle de venda e distribuição indiscriminadas de bebidas alcoólicas e outras drogas nas terras indígenas, apoiando as famílias indígenas e lideranças nas tentativas de resolução desta problemática, por meio de reuniões e outras ações.
 
-9 - O Ministério da Saúde, por meio da Secretaria Especial de Saúde Indígena, através de parcerias com órgãos governamentais e não- governamentais e instituições de ensino e pesquisa devem fomentar a implantação de Núcleos de Estudos para a produção de conhecimento acadêmico sobre: (1) doenças psicossociais e de cunho espiritual entre os povos indígenas; (2) identificação de fatores de risco para suicídio, transtornos de uso de álcool e doenças crônicas; (3) prevenção do suicídio indígena; (4) prevenção e controle do consumo de bebidas alcoólicas, drogas ilícitas e ingestão de gasolina; (5) cuidados culturalmente apropriados dos usuários e dependentes químicos de acordo com especificidade de cada povo.
+9 - O Ministério da Saúde, por meio da Secretaria Especial de Saúde Indígena, através de parcerias com órgãos governamentais e não-governamentais e instituições de ensino e pesquisa devem fomentar a implantação de Núcleos de Estudos para a produção de conhecimento acadêmico sobre: (1) doenças psicossociais e de cunho espiritual entre os povos indígenas; (2) identificação de fatores de risco para suicídio, transtornos de uso de álcool e doenças crônicas; (3) prevenção do suicídio indígena; (4) prevenção e controle do consumo de bebidas alcoólicas, drogas ilícitas e ingestão de gasolina; (5) cuidados culturalmente apropriados dos usuários e dependentes químicos de acordo com especificidade de cada povo.
 
 EIXO 7: CONTROLE SOCIAL E GESTÃO PARTICIPATIVA
 

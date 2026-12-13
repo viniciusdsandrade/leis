@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 572 de 11 de outubro de 1951. Autoriza a aquisiçao de materi- al agricola.
+LEI N. 572 de 11 de outubro de 1951. Autoriza a aquisiçao de material agricola.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autori- zado a adquirir ate 20 000 enxadas para serem cedidas aos a- gricultores pobres do Estado, 30 preço de custo. • Art. 22 - As despesas para atender a execu ção do disposto na presente Lei correrão por conta do artigo 12, alínea f, da Lei nº 5/16, de I/l de setembro de 1951.
+**Art. 19** - Fica o Govêrno do Estado autorizado a adquirir ate 20 000 enxadas para serem cedidas aos agricultores pobres do Estado, 30 preço de custo. • Art. 22 - As despesas para atender a execu ção do disposto na presente Lei correrão por conta do artigo 12, alínea f, da Lei nº 5/16, de I/l de setembro de 1951.
 
 **Art. 38** - Revogam-se as disposições em con trário. Palácio do Govêrno do Jetado da Paraíba, em Joao Pessoa, 11 de outubro de 1951; 632 da Proclamação da Re publica. ni Tem z de fina
 

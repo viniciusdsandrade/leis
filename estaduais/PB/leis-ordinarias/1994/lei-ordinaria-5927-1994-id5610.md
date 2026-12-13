@@ -25,7 +25,7 @@ Art. lQ - Fica criado o Município de Sobrado, desmem brado do Município de Sap
 
 **Parágrafo único** - Os limites do Município de Sobrado são os seguintes:
 
-I - Ao Norte e Leste, com o município de Sapé co- meçando na foz do Riacho da Lagoa Cercada no Riacho Ribeiro, segue pelo Riacho da Lagoa Cercada a montante até sua nascente, daí segue pela rodovia PB-055 até o entrocamento da estrada para Jiqui, segue por esta estrada até seu cruzamento com o Riacho Bonito, segue por este Riacho a jusante até a sua foz no Rio Gurinhém, segue por este Rio a jusante até seu cruzamento com a rodovia BR-230;
+I - Ao Norte e Leste, com o município de Sapé começando na foz do Riacho da Lagoa Cercada no Riacho Ribeiro, segue pelo Riacho da Lagoa Cercada a montante até sua nascente, daí segue pela rodovia PB-055 até o entrocamento da estrada para Jiqui, segue por esta estrada até seu cruzamento com o Riacho Bonito, segue por este Riacho a jusante até a sua foz no Rio Gurinhém, segue por este Rio a jusante até seu cruzamento com a rodovia BR-230;
 
 II - Ao Sul, com o município de são Miguel de Taipú, começando no cruzamento do Rio Gurinhém com a rodovia BR-230, segue por esta rodovia até o entrocamento com a rodovia PB-048, Pilar/Cor- redor, segue por esta rodovia até o seu cruzamento com o Riacho Curi mataú, ainda, com o Município de Pilar, no cruzamento da rodovia PB-048 com O Riacho Curimataú, segue por este Riacho a montante até o seu cruzamento com a estrada Pilar/Mata da Bandeira;
 
@@ -35,7 +35,7 @@ CAE/vls
 
 Fl.02
 
-cruzamento do Riacho Curimataú com a estrada Pilar/Mata da Bandeira, daí segue por uma linha reta ao cruzamento do Riacho AntA com a ro- dovia BR-230, daí segue uma linha reta à foz do Riacho T~mbaúba no Riacho Gurinhém, segue pelo Riacho Gurinhém a montante até a foz do Riacho Ribeiro, segue por este a montante até a foz do Riacho da La- goa Cercada.
+cruzamento do Riacho Curimataú com a estrada Pilar/Mata da Bandeira, daí segue por uma linha reta ao cruzamento do Riacho AntA com a rodovia BR-230, daí segue uma linha reta à foz do Riacho T~mbaúba no Riacho Gurinhém, segue pelo Riacho Gurinhém a montante até a foz do Riacho Ribeiro, segue por este a montante até a foz do Riacho da Lagoa Cercada.
 
 Art. 2Q - O Município de Sobrado fica integr~ do à Comarca de Sapé.
 

@@ -57,13 +57,13 @@ d) Fundações públicas
 
 I - Autarquia - entidade com personalidade jurídica de direito público, patrimônio e receita próprias, para a execução de atividades típicas da administração Pública que requeiram, para seu melhor funcionamento, gestão administrativa e financeira descentralizada;
 
-II - Empresa Pública - entidade dotada de personalidade jurídi-ca de direito privado, com patrimônio e receitas
+II - Empresa Pública - entidade dotada de personalidade jurídica de direito privado, com patrimônio e receitas
 
 próprias, com capital exclusivo do Estado do Amazonas, com criação autorizada por lei, para exploração de ativada de econômica que o Governo seja levado a exercer por força de contingência ou de conveniência administrativa, podendo revestir-se de qualquer das formas admitidas em direito;
 
 III - Sociedade de Economia Mista - entidade dotada de personalidade jurídica de direito privado, com criação autorizada por lei, para exploração de atividade econômica, sob a forma de sociedade anônima, cujas ações com direito a voto pertençam, em sua maioria, do Estado do Amazonas a às suas entidades da Administração Indireta;
 
-IV - Fundação Pública - entidade com personalidade jurídica de direito privado, sem fins lucrativos, criada em virtude de autorização legislativa, para o desenvolvimento de atividades que não exijam execução por órgãos ou entida-de de direito publico, com autonomia administrativa, patrimônio próprio gerido pelos respectivos órgãos de direção e funcionamento custeado por recursos do Estado e de outras fontes.
+IV - Fundação Pública - entidade com personalidade jurídica de direito privado, sem fins lucrativos, criada em virtude de autorização legislativa, para o desenvolvimento de atividades que não exijam execução por órgãos ou entidade de direito publico, com autonomia administrativa, patrimônio próprio gerido pelos respectivos órgãos de direção e funcionamento custeado por recursos do Estado e de outras fontes.
 
 Parágrafo Único - o Poder Executivo enquadrará as entidades da Administração Indireta existentes nas categorias constantes deste artigo.
 
@@ -111,11 +111,11 @@ n) Secretaria para Promoção e Desenvolvimento Econômico.
 
 Parágrafo Único - Os titulares das Secretarias do Estado, da Secretaria de Governo, da Casa Militar, da Secretaria Particular do Governador, da Secretaria para Assuntos Especiais são Secretários de Estado.
 
-**Art. 11** - Ficam fixados em 17 o número de cargos de Secretários de Estado distribuídos um para cada Secretaria de Estado e para cada órgão do Ga-binete do Governador relacionados no artigo 8º desta Lei.
+**Art. 11** - Ficam fixados em 17 o número de cargos de Secretários de Estado distribuídos um para cada Secretaria de Estado e para cada órgão do Gabinete do Governador relacionados no artigo 8º desta Lei.
 
 **Art. 12** - Os cargos de Subsecretários de Estado ficam fixados em 24 assim distribuídos:
 
-a) 3 para a Secretaria de Estado da Educação, Cultura e Despor-tos, com as denominações de: Subsecretário da Educação Subsecretário da Cultura e Subsecretário de Desportos;
+a) 3 para a Secretaria de Estado da Educação, Cultura e Desportos, com as denominações de: Subsecretário da Educação Subsecretário da Cultura e Subsecretário de Desportos;
 
 b) 3 para a Secretaria de governo, com as denominações de: Subsecretário Executivo, Subsecretário Técnico e Subsecretário da Comunicação Social;
 
@@ -123,7 +123,7 @@ c) 3 para a Secretaria de Estado da Economia, com as denominações de Subsecret
 
 d) 2 para a Secretaria de Planejamento e articulação dos Municípios, com as denominações de: Subsecretário de Planejamento, Subsecretário para Articulação dos Municípios;
 
-e) 1 para cada Subsecretária de Estado e órgãos integrantes do Gabinete do Governador não abrangidos pelas alíneas anterio-res deste artigo.
+e) 1 para cada Subsecretária de Estado e órgãos integrantes do Gabinete do Governador não abrangidos pelas alíneas anteriores deste artigo.
 
 SEÇAD II
 
@@ -133,9 +133,9 @@ DA ÁREA DE COMPETENCIA DOS ORGÃOS
 
 I - Gabinete do Governador:
 
-a) Secretaria de Governo - Assistência do Governador no desempenho de suas atribuições; coordenação das atividades dos oficiais de Ga-binete do Governador; coordenação da Ação Administrativa do Governo, acompanhamento de programas e políticas governamentais e relacionamento com a união, os Estados e os Municípios; elaboração das Mensagens do Governador a Assembléia Legislativa acompanhamento da tramitação de atos legislativos e exame em conjunto com os ou-tros órgãos da Administração Pública Estadual, dos Projetos que forem submetidos à Sanção Governamental; numeração e registros da publicação das Leis e Decretos comunicação social; divulgação das atividades governamentais; integração das comu-nidades às atividades públicas.
+a) Secretaria de Governo - Assistência do Governador no desempenho de suas atribuições; coordenação das atividades dos oficiais de Gabinete do Governador; coordenação da Ação Administrativa do Governo, acompanhamento de programas e políticas governamentais e relacionamento com a união, os Estados e os Municípios; elaboração das Mensagens do Governador a Assembléia Legislativa acompanhamento da tramitação de atos legislativos e exame em conjunto com os outros órgãos da Administração Pública Estadual, dos Projetos que forem submetidos à Sanção Governamental; numeração e registros da publicação das Leis e Decretos comunicação social; divulgação das atividades governamentais; integração das comunidades às atividades públicas.
 
-b) Casa Militar - assistência ao Governador no desempenho de suas atribuições nos assuntos referentes à administração militar; segurança do Governador e Vice-Governador, bem como das respectivas residências e do Pa-lácio; coordenação da participação do Governador em cerimônia militar; supervisão das atividades de transportes do Governador.
+b) Casa Militar - assistência ao Governador no desempenho de suas atribuições nos assuntos referentes à administração militar; segurança do Governador e Vice-Governador, bem como das respectivas residências e do Palácio; coordenação da participação do Governador em cerimônia militar; supervisão das atividades de transportes do Governador.
 
 c) Secretaria Particular do Governador - correspondência pessoal do Governador; arquivo pessoal do Governador; outras atividades que lhe forem atribuídas pelo Governador.
 
@@ -145,11 +145,11 @@ II - Gabinete do Vice-Governador:
 
 a) Secretaria Executiva - orientação, coordenação, supervisão e controle das atividades do Gabinete do Vice-Governador.
 
-b) Secretaria Particular - correspondência pesso-al do Vice-Governador; arquivo pessoal do Vice-Governador; outras atividades que lhe forem atribuídas pelo Vice-Governador.
+b) Secretaria Particular - correspondência pessoal do Vice-Governador; arquivo pessoal do Vice-Governador; outras atividades que lhe forem atribuídas pelo Vice-Governador.
 
 III - Secretarias de Estado:
 
-a) Secretaria da Justiça - Apoio Jurídico; coordenação e execução das atividades pertinentes à administração penitenciária; e Defe-sa do Consumidor.
+a) Secretaria da Justiça - Apoio Jurídico; coordenação e execução das atividades pertinentes à administração penitenciária; e Defesa do Consumidor.
 
 b) Secretaria da Administração - administração e normalização dos assuntos pertinentes, ao pessoal, material e patrimônio da Administração Pública Estadual Direta e Indireta, bem como aos serviços gerais, transportes oficiais, modernização administrativa.
 
@@ -165,13 +165,13 @@ entidades financeiras; auditoria e contabilidade pública; incentivos fiscais; r
 
 g) Secretaria da Produção Rural e Abastecimento produção agrícola e pecuária; indústria extrativa animal e vegetal; assistência técnica e extensão rural.
 
-h) Secretaria de Saúde - política estadual de saúde, de acordo com os objetivos e normas do Sistema Unificado de Saúde (SUS); Assistência médico-sanitária e Odontológica; ação preventiva e de pesquisas nas áreas de saúde pública e vigilância sanitária; controle de drogas, medicamentos e alimen-tação.
+h) Secretaria de Saúde - política estadual de saúde, de acordo com os objetivos e normas do Sistema Unificado de Saúde (SUS); Assistência médico-sanitária e Odontológica; ação preventiva e de pesquisas nas áreas de saúde pública e vigilância sanitária; controle de drogas, medicamentos e alimentação.
 
 i) Secretaria da Segurança Pública - polícia Civil, polícia militar; trânsito.
 
 j) Secretaria do Trabalho e Ação Comunitária serviços de assistência, trabalho e promoção comunitária; mercado de trabalho e Política de empregos. 1) Secretaria dos Transportes e Obras – sistemas viários; obras públicas.
 
-m) Secretaria do Meio Ambiente, Ciência e Tecnolo-gia - planejamento, coordenação, supervisão, e controle das atividades de ciência, tecnologia e meio ambiente de acordo com as diretrizes estabelecidas pelo Governo do Estado;
+m) Secretaria do Meio Ambiente, Ciência e Tecnologia - planejamento, coordenação, supervisão, e controle das atividades de ciência, tecnologia e meio ambiente de acordo com as diretrizes estabelecidas pelo Governo do Estado;
 
 n) Secretaria para promoção do Desenvolvimento atração de investimentos com vistas ao desenvolvimento industrial e comercial do Estado.
 
@@ -201,7 +201,7 @@ a) Para Secretaria de Governo o referente à Casa Civil do Gabinete do Governado
 
 b) Para Secretaria da Economia o referente às Secretarias da Fazenda e da Indústria, Comércio e Turismo.
 
-c) Para Secretaria do Planejamento e Articulação dos Municípios o pertinente ás Secretarias do Planejamento e Coordenação Geral e Se-cretaria para a Promoção de Desenvolvimento das áreas de fronteira.
+c) Para Secretaria do Planejamento e Articulação dos Municípios o pertinente ás Secretarias do Planejamento e Coordenação Geral e Secretaria para a Promoção de Desenvolvimento das áreas de fronteira.
 
 **Art. 15** - Ficam extintas as seguintes autarquias:
 
@@ -255,7 +255,7 @@ b) Frigorífico Matadouro de Manaus S.A. - FRIGOMASA.
 
 c) Companhia de Navegação do Interior do Amazonas - CONAVI.
 
-**Art. 19** - Fica restaurada, como entidade autárquica, a Im-prensa Oficial do Estado, com personalidade Jurídica de direito público, autonomia administrativa e financeira, com a competência estabelecida no artigo 3º da Lei nº 899, de 24 de novembro de 1969.
+**Art. 19** - Fica restaurada, como entidade autárquica, a Imprensa Oficial do Estado, com personalidade Jurídica de direito público, autonomia administrativa e financeira, com a competência estabelecida no artigo 3º da Lei nº 899, de 24 de novembro de 1969.
 
 **§ 1º** - Ficam criados os cargos de Diretor Presidente, Diretor Administrativo-Financeiro e Diretor de Produção com a remuneração estabelecida para os dirigentes de Autarquia.
 
@@ -263,17 +263,17 @@ c) Companhia de Navegação do Interior do Amazonas - CONAVI.
 
 **§ 3º** - A estrutura organizacional assim como o quadro de Pessoal da Autarquia serão estabelecidos em decreto do Governador do Estado, ...VETADO...
 
-**Art. 20** - A fundação Para o Desenvolvimento e Apoio Comunitário do Estado do Amazonas - FUNDAC passa a denominar-se Fundação de Assuntos So-ciais dos Carentes do Estado do Amazonas- FUNASC.
+**Art. 20** - A fundação Para o Desenvolvimento e Apoio Comunitário do Estado do Amazonas - FUNDAC passa a denominar-se Fundação de Assuntos Sociais dos Carentes do Estado do Amazonas- FUNASC.
 
 **Art. 21** - A Radio Cabocla passa a ser operacionalizada pela Superintendência de Radio e Televisão educativa do Amazonas.
 
 Parágrafo Único - O acervo patrimonial da Fundação Radio Cabocla, bem como suas atribuições, direitos e responsabilidades resultantes de contrato ou ato administrativo serão transferidos para a Superintendência de Radio e Televisão Educativa do Amazonas.
 
-**Art. 22** - Fica o Poder Executivo autorizado a remanejar as dota-ções orçamentárias dos órgãos e entidades extintas na forma deste Capítulo, para os órgãos e entidades que tiveram absorvidas suas atribuições.
+**Art. 22** - Fica o Poder Executivo autorizado a remanejar as dotações orçamentárias dos órgãos e entidades extintas na forma deste Capítulo, para os órgãos e entidades que tiveram absorvidas suas atribuições.
 
 **Art. 23** - A Empresa Amazonense de Turismo - EMAMTUR passa a ser dirigida pelo Subsecretário de Estado de Turismo.
 
-**Art. 24** - Os titulares dos órgãos e entidades integrantes da Ad-ministração Direta e Indireta deverão submeter ao Governador do Estado, por intermédio da Secretaria de Estado da Administração, proposta de reestruturação organizacional de seus órgãos e quando for o caso dos respectivos regimentos, com simplifi-cação de estrutura e redução do numero de cargos em comissão e funções gratificadas.
+**Art. 24** - Os titulares dos órgãos e entidades integrantes da Administração Direta e Indireta deverão submeter ao Governador do Estado, por intermédio da Secretaria de Estado da Administração, proposta de reestruturação organizacional de seus órgãos e quando for o caso dos respectivos regimentos, com simplificação de estrutura e redução do numero de cargos em comissão e funções gratificadas.
 
 **Art. 25** - Após a aprovação ...VETADO... das estruturas referidas no artigo anterior, que estabelecera os cargos em comissão e as funções gratificadas necessárias ao funcionamento de cada órgão ou entidade, a Tabela Salarial desses cargos e funções a ser aplicada às estruturas fica reduzida para 4 níveis, conferindo-lhes as seguintes
 
@@ -287,7 +287,7 @@ Gratificação de Função
 
 Símbolo valor Cr$ 1,00 GF 1 GF 2 GF 3 GF 4 70.000 56.000 44.800 35.840
 
-**Art. 26** - Ficam criados 5 cargos com a denominação de Assessor do Governador, de provimento em comissão, com vencimento de Cr$ 180.000,00 e repre-sentação de Cr$ 420.000,00 para assistir o Chefe do poder Executivo nas seguintes áreas: Econômica, Saúde, Engenharia, Administração, Assuntos Internacionais.
+**Art. 26** - Ficam criados 5 cargos com a denominação de Assessor do Governador, de provimento em comissão, com vencimento de Cr$ 180.000,00 e representação de Cr$ 420.000,00 para assistir o Chefe do poder Executivo nas seguintes áreas: Econômica, Saúde, Engenharia, Administração, Assuntos Internacionais.
 
 **Art. 27** - Ficam criados 3 cargos em comissão de Assessor do Vice-Governador com vencimentos de Cr$ 150.000,00 e representação de Cr$ 350.000,00.
 

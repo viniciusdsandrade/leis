@@ -71,7 +71,7 @@ Art. 8" A Secretaria Especial de Estado de Polfticas Públicas para as Mulheres 
 
 «Art, 1° Ficam criados os Abrigos que comporão a Rede Pública de Casas de Apoio, vinculados à Secretaria Especial de Estado de
 
-l'oUticils Públicas para as Mulheres - SEPM, para acolltimento provisório de mulhe~es vitimas de violência doméstica, principalmente flsica e psicológica, garantida sua segurança, manutenç!o, assisltncia jurfdica, médica, psico- social, 'educacional e de inclusao no mercado de trabalho.
+l'oUticils Públicas para as Mulheres - SEPM, para acolltimento provisório de mulhe~es vitimas de violência doméstica, principalmente flsica e psicológica, garantida sua segurança, manutenç!o, assisltncia jurfdica, médica, psico-social, 'educacional e de inclusao no mercado de trabalho.
 
 **§ 10** As mulheres e crianças vitimas de violência flsica e sexual serao encaminhadas às Casas de Abrigos pela Delegacia Especializada da Mulher, pelos Conselhos dos Direitos da Mulher Municipais e Estadual, e instituições afrns.
 

@@ -19,7 +19,7 @@ Ementa: REAJUSTA a Gratificação de Representação Militar e dá outras provid
 
 Texto:
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atribuições que lhe confere a letra “a”, do ítem I, do artigo 20, da Resolução Legislativa nº 181/91 - Regimento Interno - e artigo 20, da Constituição Estadual, faz saber aos que a presente virem, que “AD REFERENDUM”, do douto Plená-rio, promulga a seguinte
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atribuições que lhe confere a letra “a”, do ítem I, do artigo 20, da Resolução Legislativa nº 181/91 - Regimento Interno - e artigo 20, da Constituição Estadual, faz saber aos que a presente virem, que “AD REFERENDUM”, do douto Plenário, promulga a seguinte
 
 RESOLUÇÃO LEGISLATIVA:
 

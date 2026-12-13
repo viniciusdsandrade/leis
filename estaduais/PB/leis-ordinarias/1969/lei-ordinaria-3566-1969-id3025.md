@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.566 , de 29 de de 1969 janeiro Concede gratificação de nível univer- sitário aos Advogados de Ofício.
+LEI N.° 3.566 , de 29 de de 1969 janeiro Concede gratificação de nível universitário aos Advogados de Ofício.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 29** - Os servidores beneficiados por esta lei fican ex - cluidos da percepção do abono e vantagens concedidas pela iei no 3.555, de 09 de dezembro de 1968.
 
-**Art. 39** - As despesas decorrentes desta lei correrão por con- ta das dotações orçamentárias próprias.
+**Art. 39** - As despesas decorrentes desta lei correrão por conta das dotações orçamentárias próprias.
 
 **Art. 40** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 29 de janeiro de 1969; 819 da Proclamação da República. medeino Ki
 

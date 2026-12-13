@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica reconhecido de utilidade pública o "Guarani Esporte Clube", de Cabaceiras.
 
-**Art. 2º** - E concedida uma subvençao anual de Cr$ ... 60.000,00 (sessenta mil cruzeiros) à entidade esportiva menciona da no artigo anterior, ficando aberto o crédito especial da mes ma quantia para cumprimento do disposto neste artigo, no exercí- cio de 1962.
+**Art. 2º** - E concedida uma subvençao anual de Cr$ ... 60.000,00 (sessenta mil cruzeiros) à entidade esportiva menciona da no artigo anterior, ficando aberto o crédito especial da mes ma quantia para cumprimento do disposto neste artigo, no exercício de 1962.
 
 **Art. 39** - A subvenção ora concedida constará dos orçamentos futuros, no capítulo próprio.
 

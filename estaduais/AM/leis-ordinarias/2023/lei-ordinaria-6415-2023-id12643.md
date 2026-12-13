@@ -19,7 +19,7 @@ LEI Nº 6.415, DE 18 DE SETEMBRO DE 2023.
 
 ALTERA, na forma que especifica, a
 
-Lei nº 2.885, de 27 de abril de 2004, que “DISPÕE sobre a licença à gestante, a adotante e a licença- paternidade, e dá outras providências”.
+Lei nº 2.885, de 27 de abril de 2004, que “DISPÕE sobre a licença à gestante, a adotante e a licença-paternidade, e dá outras providências”.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

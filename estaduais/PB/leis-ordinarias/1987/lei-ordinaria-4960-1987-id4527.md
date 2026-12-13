@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA , de 09 setembro de 19 87 4.960
 
-LEI N.° de Reconhece de Utilidade Pública a Asso- ciação de Moradores do Conjunto Renas- cer II, e dá outras providências.
+LEI N.° de Reconhece de Utilidade Pública a Associação de Moradores do Conjunto Renascer II, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de Utilidade Pública a Associa- ção dos Moradores do Conjunto Renascer II, do município de Cabedelo.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação dos Moradores do Conjunto Renascer II, do município de Cabedelo.
 
 **Art. 2º** - A presente lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de setembro de 1987; 999 da Proclamação da República. SanitaBun TARCÍSIO DE MIRANDA BURITY Governador
 

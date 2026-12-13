@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.amontada.ce.leg.br/norma/296"
 fonte_texto: "https://sapl.amontada.ce.leg.br/ta/594/text"
 sha256_fonte: "8a517b5eaf5e6b359c50c142136a23bc9821a325412ec6a87ac0659adf5b6731"
-sha256_texto: "346f2fa6dba651e4f74647ded653d8a6e62b8496b751e35acb05fa3884948268"
+sha256_texto: "731eadb02e84a802a95902ef1f1bf0d4c85cbf759ef0a99a66674644a93ba7c5"
 capturado_em_fonte: "2026-10-21T07:05:54.837902-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -135,12 +135,12 @@ Equipar e modernizar as unidades escolares com recursos audiovisuais, retro-proj
 
 s)
 
-Apoio técnico- pedagógico ao projeto de Educação de Adultos;
+Apoio técnico-pedagógico ao projeto de Educação de Adultos;
 
 
 t)
 
-Proporcionar a equipe de apoio técnico- pedagógico, cursos específicos, treinamentos em geral;
+Proporcionar a equipe de apoio técnico-pedagógico, cursos específicos, treinamentos em geral;
 
 
 u)

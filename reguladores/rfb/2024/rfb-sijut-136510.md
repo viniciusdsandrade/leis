@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136510
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136510/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136510"
-sha256_texto: "6b7c3a4b4846e4b220798e4e72cdb3f13bf9f4c8ceb23c169bd7ff4f0399b24e"
+sha256_texto: "87d7800e3b193b87033c67c67c3089d6acc90932321befb823998f732675d408"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98028, de 29 de fevereiro de 2024
@@ -76,7 +76,7 @@ a) A posição mais específica prevalece sobre as mais genéricas. Todavia, qua
 
 b) Os produtos misturados, as obras compostas de matérias diferentes ou constituídas pela reunião de artigos diferentes e as mercadorias apresentadas em sortidos acondicionados para venda a retalho, cuja classificação não se possa efetuar pela aplicação da Regra 3 a), classificam-se pela matéria ou artigo que lhes confira a característica essencial, quando for possível realizar esta determinação.
 
-c) Nos casos em que as Regras 3 a) e 3 b) não permitam efetuar a classificação, a mercadoria classifica- se na posição situada em último lugar na ordem numérica, dentre as suscetíveis de validamente se tomarem em consideração. (grifou-se) 10. Considerando que o produto em análise é um artigo de decoração, e que as características estéticas da mercadoria decorrem mormente do plástico, fica evidente que esse material é o responsável por conferir sua característica essencial. 11. Dessa forma, a aplicação da RGI 3 b), em associação à RGI 6, resulta no enquadramento do produto na subposição de primeiro nível 6702.10.00 (“-- De plástico”), a qual não apresenta desdobramentos em subposições de segundo nível, tampouco aberturas regionais em itens e subitens, correspondendo, desta forma, à classificação final da mercadoria na NCM. 12. Por fim, cabe ressaltar que a Solução de Consulta não convalida informações apresentadas pelo consulente, conforme o art. 46 da IN RFB nº 2.057, de 2021. Portanto, para a adoção do código supracitado, é necessária a devida correlação das características determinantes da mercadoria com a descrição contida na respectiva ementa.
+c) Nos casos em que as Regras 3 a) e 3 b) não permitam efetuar a classificação, a mercadoria classifica-se na posição situada em último lugar na ordem numérica, dentre as suscetíveis de validamente se tomarem em consideração. (grifou-se) 10. Considerando que o produto em análise é um artigo de decoração, e que as características estéticas da mercadoria decorrem mormente do plástico, fica evidente que esse material é o responsável por conferir sua característica essencial. 11. Dessa forma, a aplicação da RGI 3 b), em associação à RGI 6, resulta no enquadramento do produto na subposição de primeiro nível 6702.10.00 (“-- De plástico”), a qual não apresenta desdobramentos em subposições de segundo nível, tampouco aberturas regionais em itens e subitens, correspondendo, desta forma, à classificação final da mercadoria na NCM. 12. Por fim, cabe ressaltar que a Solução de Consulta não convalida informações apresentadas pelo consulente, conforme o art. 46 da IN RFB nº 2.057, de 2021. Portanto, para a adoção do código supracitado, é necessária a devida correlação das características determinantes da mercadoria com a descrição contida na respectiva ementa.
 
 CONCLUSÃO
 

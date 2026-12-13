@@ -91,7 +91,7 @@ IV – Quadro Administrativo composto pelos seguintes cargos, oriundos das Carre
 
 a) Agente Administrativo, Assistente de Administração, Técnico de Estatística e Técnico Foto-Leitor, todos de nível médio, que passam a ser redenominados Assistente Administrativo de Perícia, preservando-se os mesmos requisitos de ingresso, as mesmas atribuições, matriz de desenvolvimento e valores remuneratórios da carreira de origem; e
 
-b) Artífice, Auxiliar de Serviços Diversos, Motorista e Vigia, todos de nível elementar, que passam a ser redenominados Auxiliar Administrativo de Perícia, preservando- se os mesmos requisitos de ingresso, as mesmas atribuições, matriz de desenvolvimento e valores remuneratórios da carreira de origem, sendo extintos à medida que vagarem.
+b) Artífice, Auxiliar de Serviços Diversos, Motorista e Vigia, todos de nível elementar, que passam a ser redenominados Auxiliar Administrativo de Perícia, preservando-se os mesmos requisitos de ingresso, as mesmas atribuições, matriz de desenvolvimento e valores remuneratórios da carreira de origem, sendo extintos à medida que vagarem.
 
 **Parágrafo único.** Fica considerado em extinção, à medida que vagar, o cargo de Perito Policial de Local, assegurando-se tratamento equivalente ao que é oferecido ao cargo de Perito Criminal, quanto à remuneração e ao desenvolvimento na carreira.
 
@@ -291,7 +291,7 @@ d) Papiloscopista:
 
 **§ 2º** Para os servidores de que trata o caput deste artigo será exigida carga horária mínima de 40 (quarenta) horas de cursos de capacitação integrantes na área de atuação, ofertados pela Administração Pública ou Instituição Privada, desde que validados pela Comissão Permanente para validação de cursos e certificados vinculada à Secretaria de Estado do Planejamento, Gestão e Patrimônio – SEPLAG.
 
-**§ 3º** A avaliação de desempenho para os servidores de trata o caput deste artigo dar- se-á proporcionalmente ao ciclo de 12 (doze) meses a partir da data da publicação desta Lei.
+**§ 3º** A avaliação de desempenho para os servidores de trata o caput deste artigo dar-se-á proporcionalmente ao ciclo de 12 (doze) meses a partir da data da publicação desta Lei.
 
 **Art. 23.** Nenhuma redução remuneratória poderá resultar da reestruturação da carreira, sendo assegurado ao servidor o direito ao valor da diferença entre a remuneração total legalmente percebida até a data da edição desta Lei e o subsídio correspondente, como complemento constitucional, que será absorvido ao longo dos aumentos e das progressões subsequentes, ficando extintas todas as vantagens, gratificações, adicionais, abonos, verbas de representação e outras espécies remuneratórias incorporadas.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2•359 de 23 de Setembro de 19 61 Concede pensão a determina outros provi- dências.
+LEI N. 2•359 de 23 de Setembro de 19 61 Concede pensão a determina outros providências.
 
 O Governador do Estado da Paraíba: Paço sabor que o Poder Iogislativo decrota e eu sanciono a seguinte Lei:
 

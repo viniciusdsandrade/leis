@@ -20,7 +20,7 @@ Assembleia Legislativa do Estado de Rondônia
 
 LEI N° 4.145, DE 29 DE SETEMBRO DE 2017.
 
-Altera a ementa, artigo e acrescenta dispo- sitivo à Lei n° 1.630, de 18 de maio de 2006, que "Institui no Estado de Rondônia a meia entrada para professores em estabe- lecimentos de cultura, esportes e lazer, e dá outras providências".
+Altera a ementa, artigo e acrescenta dispositivo à Lei n° 1.630, de 18 de maio de 2006, que "Institui no Estado de Rondônia a meia entrada para professores em estabelecimentos de cultura, esportes e lazer, e dá outras providências".
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIV A DO ESTADO,
 
@@ -30,7 +30,7 @@ Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, 
 
 **Art. 2°.** O artigo 1° da Lei n° 1.630, de 18 de maio de 2006, passa a vigorar com a seguinte redação:
 
-"Art. 1° Fica instituído no Estado de Rondônia a meia entrada para Professores, Po- liciais e Bombeiros Militares, Policiais Civis, Agentes Penitenciários e Socioeducadores, em estabelecimentos que promovam o lazer, entretenimento e cultura."
+"Art. 1° Fica instituído no Estado de Rondônia a meia entrada para Professores, Policiais e Bombeiros Militares, Policiais Civis, Agentes Penitenciários e Socioeducadores, em estabelecimentos que promovam o lazer, entretenimento e cultura."
 
 **Art. 3°.** Esta Lei entra em vigor na data de sua publicação.
 

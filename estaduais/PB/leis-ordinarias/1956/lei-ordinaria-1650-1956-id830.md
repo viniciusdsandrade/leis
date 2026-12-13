@@ -21,7 +21,7 @@ LEI N° 1.650, DE 27 DE DEZEMBRO DE 1956. Autoriza a con cessão de pensão.
 
 O Presidente da Assembléia faz saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 10** - Fica o Govêrno do Estado autorizado a conce- der a d. Ester Pires Lima, viúva do ex-fiscal de Trânsito João Fer- reira hima, e aos seus quatro filhos menores, a pensão mensal de ... la 1.000,00 (hum m11 cruzeiros).
+**Art. 10** - Fica o Govêrno do Estado autorizado a conceder a d. Ester Pires Lima, viúva do ex-fiscal de Trânsito João Ferreira hima, e aos seus quatro filhos menores, a pensão mensal de ... la 1.000,00 (hum m11 cruzeiros).
 
 **Art. 28** - O benefício de que trata o artigo anteriof y será assim distribuido: @ 400,00 (quatrocertos cruzeiros) para viúva e o restante para os quatro nenores, dividido en partes 1guala.
 

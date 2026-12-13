@@ -30,7 +30,7 @@ I - examinar a constitucionalidade, legalidade e técnica legislativa de propost
 
 II - apresentar substitutivo ao Plenário, acompanhado da versão original da matéria examinada;
 
-III - devolver a matéria à Câmara Técnica competente, com recomendações de mo- dificação; e
+III - devolver a matéria à Câmara Técnica competente, com recomendações de modificação; e
 
 IV - rejeitar em parte ou na sua integralidade, proposta, analisada sob o aspecto da constitucionalidade, legalidade e técnica legislativa.
 

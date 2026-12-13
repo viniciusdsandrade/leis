@@ -89,7 +89,7 @@ V - Unidade Executora Estadual do Programa de Desenvolvimento do Turismo – PRO
 
 VI - Sociedade de Economia Mista Gás de Alagoas – ALGÁS
 
-**Parágrafo único.** São vinculadas à Secretaria Coordenadora de Desenvolvi- mento Econômico, para fins de controle finalístico, as autarquias, constantes do inciso IV, e a sociedade de economia mista, do inciso VI.
+**Parágrafo único.** São vinculadas à Secretaria Coordenadora de Desenvolvimento Econômico, para fins de controle finalístico, as autarquias, constantes do inciso IV, e a sociedade de economia mista, do inciso VI.
 
 ### TÍTULO III DA ESTRUTURA E DAS ATRIBUIÇÕES
 

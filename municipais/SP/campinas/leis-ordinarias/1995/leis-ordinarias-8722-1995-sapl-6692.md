@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6692"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6692/6692_texto_integral.pdf"
 sha256_fonte: "e7e7940af362357d2f6b75c64492ab9ed5d4f3192a6823a3398f3d156961253e"
-sha256_texto: "5243ef0612bb53007f58b723df2d1c53c90688aae4f94dcd895f6aa7d5adfc3b"
+sha256_texto: "e362ad939cecb723f84f2db25b3cf028cf2ae2e3114a47ccbc8a144a1e58cfc6"
 baixado_em: "2026-10-30"
 ---
 
@@ -57,7 +57,7 @@ IX - participação em projetos de melhoria da circulação viária;
 
 X - participação em projetos de marketing e divulgação do centro.
 
-**Artigo 4º** - As indicações de ações a serem desenvolvidas deverão constar de propostas específicas por logradouros ou trechos de logradouros, com a adesão formal do interessado, constando o tipo de obra, serviço ou atividade e o cronograma físico- financeiro.
+**Artigo 4º** - As indicações de ações a serem desenvolvidas deverão constar de propostas específicas por logradouros ou trechos de logradouros, com a adesão formal do interessado, constando o tipo de obra, serviço ou atividade e o cronograma físico-financeiro.
 
 **§ 1º** - Para que a proposta possa ser analisada, deverá ser demonstrada a forma de sua viabilização econômica, detalhando os benefícios públicos dela decorrentes.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 1969
 
-LEI N° 3.573, , de 25 de fevereiro Fixa o efetivo da Policia Mili- tar do Estado para o exercício de 1969, e dá outras providências.
+LEI N° 3.573, , de 25 de fevereiro Fixa o efetivo da Policia Militar do Estado para o exercício de 1969, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legisiativo decreta e eu sanciono a seguinte Lei :
 

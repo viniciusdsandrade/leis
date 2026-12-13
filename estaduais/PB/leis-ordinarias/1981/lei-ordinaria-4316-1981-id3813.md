@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3°** - As despesas decorrentes da presente Lei serão atendidas através de recursos orçamentários consignados para o presente exercício.
 
-**Art. 4°** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, \*' 07 de dezembro de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Oswaldo Trigueiro do Valle ) SECRETÁRIO DA ADMINISTRAÇÃO ( Geraldo Amorim Navarro ) SECRETARIO DA SEGURANÇA POBLICA
+**Art. 4°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, \*' 07 de dezembro de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Oswaldo Trigueiro do Valle ) SECRETÁRIO DA ADMINISTRAÇÃO ( Geraldo Amorim Navarro ) SECRETARIO DA SEGURANÇA POBLICA
 
 PUBLICADO NO D. OFICIAL PESTA DATA / 21/211981 Predes Rup.07.01￾32
 

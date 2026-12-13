@@ -21,9 +21,9 @@ LEI N. 2.819 de 19 62 fevereiro Autoriza o Govêrno do Estado a abrir o crédito
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a a- brir um crédito especial de Crã 200.000,00 (duzentos mil cruzei ros), destinado à construção da séde própria da Associação Co mercial de Sousa.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir um crédito especial de Crã 200.000,00 (duzentos mil cruzei ros), destinado à construção da séde própria da Associação Co mercial de Sousa.
 
-**Art. 2º** - O Poder Executivo abrirá o crédito espe cial equivalente ao auxílio concedido, efetuando-se o pagamen- to em dois exercícios.
+**Art. 2º** - O Poder Executivo abrirá o crédito espe cial equivalente ao auxílio concedido, efetuando-se o pagamento em dois exercícios.
 
 **Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de fevereiro de 1962; 74º da Proclamação da Repú - blica. Leais orde
 

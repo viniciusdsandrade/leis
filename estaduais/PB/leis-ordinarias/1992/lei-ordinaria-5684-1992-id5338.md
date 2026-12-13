@@ -17,13 +17,13 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 5.684 , de 18 de dezembro de 19 92
 
-Reconhece de Utilidade Pública a FUN- DAÇÃO MtDICO-HOSPITALAR MARIA ALVES,em Brejo dos Santos.
+Reconhece de Utilidade Pública a FUNDAÇÃO MtDICO-HOSPITALAR MARIA ALVES,em Brejo dos Santos.
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Fundação Médico-Hosp italar "MARIA ALVES", com sede e foro na cida- de de Brejo dos Santos.
+**Art. 10** - Fica reconhecida de Utilidade Pública a Fundação Médico-Hosp italar "MARIA ALVES", com sede e foro na cidade de Brejo dos Santos.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições contrárias.
 

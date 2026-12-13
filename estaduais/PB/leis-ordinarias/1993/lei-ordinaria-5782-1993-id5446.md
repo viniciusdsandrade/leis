@@ -23,7 +23,7 @@ O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lQ - O inciso I, do artigo 7Q, da Lei nQ 5.699, de 29 de dezembro de 1992, passa a vigorar com a seguinte redação:
 
-"I - Durante o exercício, abrir créditos suplemen- tares até o limite de 40% (quarenta por cento), do total da Despe- sa fixada no artigo 4Q, desta Lei, observado o disposto no artigo 10, inciso I e artigo 43 parágrafo lo, incisos I, II e III, da Lei Federal nQ 4.320, de 17 de março de 1964".
+"I - Durante o exercício, abrir créditos suplementares até o limite de 40% (quarenta por cento), do total da Despesa fixada no artigo 4Q, desta Lei, observado o disposto no artigo 10, inciso I e artigo 43 parágrafo lo, incisos I, II e III, da Lei Federal nQ 4.320, de 17 de março de 1964".
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 

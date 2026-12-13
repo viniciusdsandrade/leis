@@ -41,7 +41,7 @@ a) alheia à competência da Assembleia;
 
 b) evidentemente inconstitucional;
 
-c) antirregimental. g4' O autor da proposição poderá recon-er ao Plenário no prazo de 5 (cinco) dias da publicação do despacho, ouvindo-se a Comissão de Constitui(;ão,Justiça e RedaçãoFinal em igual prazo. Caso s;ejaprovido o recurso, a proposição voltará à presi-dência para o devido trâmite." (NR)
+c) antirregimental. g4' O autor da proposição poderá recon-er ao Plenário no prazo de 5 (cinco) dias da publicação do despacho, ouvindo-se a Comissão de Constitui(;ão,Justiça e RedaçãoFinal em igual prazo. Caso s;ejaprovido o recurso, a proposição voltará à presidência para o devido trâmite." (NR)
 
 Art. 4' O art. 187 do Regimento Intimo desta Casa passa a vigorar com a seguinte redação:
 

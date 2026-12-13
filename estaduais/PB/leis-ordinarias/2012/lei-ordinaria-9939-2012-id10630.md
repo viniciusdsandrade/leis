@@ -67,7 +67,7 @@ XV - a parcela paga a servidor público indicado para integrar conselho ou órg�
 
 governo, de órgão ou de entidade da Administração Pública do qual é servidor.
 
-**§ 4°** Os segurados ativos contribuirão também sobre o décimo terceiro salário, bem como sobre os benefícios de licença- maternidade e licença para tratamento de saúde, e os inativos e pensionistas sobre a gratificação natalina ou abono anual.
+**§ 4°** Os segurados ativos contribuirão também sobre o décimo terceiro salário, bem como sobre os benefícios de licença-maternidade e licença para tratamento de saúde, e os inativos e pensionistas sobre a gratificação natalina ou abono anual.
 
 **§ 5°** Quando O pagamento mensal do servidor sofrer descontos em razão de faltas ou de quaisquer outras ocorrências, a alíquota de contribuição deverá incindir sobre o valor total da remuneração de contribuição prevista em Lei, relativa à remuneração mensal do servidor no cargo efetivo, desconsiderados os descontos.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146630
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146630/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146630"
-sha256_texto: "cb3a65c27195d89a57880f1334b41184162a9f7e82add7267a4d3a7d48cde628"
+sha256_texto: "bd2554b8fd0c1e56c36eecb4a78c5579e18f04b59b4843fdf280e70e109b390a"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 188, de 19 de setembro de 2025
@@ -226,7 +226,7 @@ II - em tese, com referência a fato genérico, ou, ainda, que não identifique 
 
 CONCLUSÃO
 
-40. Ante o exposto, declara-se como ineficaz o segundo questionamento formulado pela consulente e responde-se, em relação ao primeiro questionamento, que o limite máximo do salário- de-contribuição fixado pelo artigo 4º e parágrafo único da Lei nº 6.950, de 1981, em valor correspondente a 20 (vinte) vezes o maior salário-mínimo vigente no País, não se aplica às contribuições devidas a terceiros, pois revogado pelo artigo 3º do Decreto-Lei nº 2.318, de 1986, bem como conforme disciplinado por legislação posterior específica relativa a cada contribuição.
+40. Ante o exposto, declara-se como ineficaz o segundo questionamento formulado pela consulente e responde-se, em relação ao primeiro questionamento, que o limite máximo do salário-de-contribuição fixado pelo artigo 4º e parágrafo único da Lei nº 6.950, de 1981, em valor correspondente a 20 (vinte) vezes o maior salário-mínimo vigente no País, não se aplica às contribuições devidas a terceiros, pois revogado pelo artigo 3º do Decreto-Lei nº 2.318, de 1986, bem como conforme disciplinado por legislação posterior específica relativa a cada contribuição.
 
 Assinatura digital ÁLVARO AGUIAR LIMA DE OLIVEIRA Auditor-Fiscal da Receita Federal do Brasil Disit/SRRF01
 

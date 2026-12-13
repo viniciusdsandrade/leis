@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/32891"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1977/32891/32891_texto_integral.pdf"
 sha256_fonte: "63caf1048675a0b4a874b05317147743335ceb62787d99833c5ef95978a4ff31"
-sha256_texto: "7b54a5c07076bcd220573ee59668758041b2a28bb84008286f7c202255a100c5"
+sha256_texto: "73b4f268694d04ce0d34be837d3101f2bba7d0ed44d4b34dbad9cf2e105806f2"
 baixado_em: "2026-10-30"
 ---
 
@@ -33,7 +33,7 @@ I – Atender à insuficiência das dotações, especialmente das relativas a en
 
 II – Atender a programas financiados por receitas com destinação específica, utilizando-se como recurso o definido no item I do § 1º, combinado com o § 3º, da Lei Federal nº 4.320, de 17 de março de 1964;
 
-III – Atender à insuficiência das dotações destinadas a programas prioritários, utilizando- se como recurso o definido no item III do § 1º, do artigo 43 da Lei Federal nº 4.320, de 17 de março de 1964”.
+III – Atender à insuficiência das dotações destinadas a programas prioritários, utilizando-se como recurso o definido no item III do § 1º, do artigo 43 da Lei Federal nº 4.320, de 17 de março de 1964”.
 
 **Artigo 2º** – Esta lei entrará em vigor na data de sua publicação, retroagindo seus efeitos a 1º de janeiro de 1977, revogadas as disposições em contrário.
 

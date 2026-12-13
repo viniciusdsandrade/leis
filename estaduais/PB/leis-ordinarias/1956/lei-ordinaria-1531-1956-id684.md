@@ -25,4 +25,4 @@ O Presidente da Assembléia faz saber que o Poder legia- lativo do Istado decret
 
 **Art. 28** - Para cumprimento da presente Lei, no corrente exercicio, fica o Governo do Estado autorizado a abrir um crédito eg pecial até G 18.000,00 (dezoito n1l cruzelros).
 
-**Art. 30** - Esta lei entrará em vigor na data de sua pu- blicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 12 setembro de 1956. hamin time i Perte PRESIDENTE usa Casca heli 2us3. 18 SECRETÁRIO миси 22 SECRETÁRIO PUBLICADA ND DIARIO DO PODER IEGISIATIVO de 14-setembro-1956.
+**Art. 30** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 12 setembro de 1956. hamin time i Perte PRESIDENTE usa Casca heli 2us3. 18 SECRETÁRIO миси 22 SECRETÁRIO PUBLICADA ND DIARIO DO PODER IEGISIATIVO de 14-setembro-1956.

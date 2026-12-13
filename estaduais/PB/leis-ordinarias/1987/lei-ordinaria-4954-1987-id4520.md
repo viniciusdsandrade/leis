@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N.° 4.954 , de 19 de agosto de 1987 Reconhece de Utilidade Pública a Associa- ção dos Filhos de Patos e dá outras pro - vidências.
+LEI N.° 4.954 , de 19 de agosto de 1987 Reconhece de Utilidade Pública a Associação dos Filhos de Patos e dá outras pro - vidências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de Utilidade Pública a ASSOCIA- ÇÃO DOS FILHOS DE PATOS, com sede na cidade de João Pessoa.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO DOS FILHOS DE PATOS, com sede na cidade de João Pessoa.
 
 **Art. 2º** - Ista lei entrara em vigor na data de sua publi - cação revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , de agosto de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITI Governador
 

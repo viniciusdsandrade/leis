@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/18518"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2020/18518/lei_complementar_no_132-2020.pdf"
 sha256_fonte: "d19d3666ce4bdfe3bbe25ef78081fff3a115b1bc5a1c92adf24fbe85bb1635ae"
-sha256_texto: "3044db651be92955adb610c3f518f8811d76e940276db19c40ac417943605aa3"
+sha256_texto: "65adf45e5fbf3bfe0b6b277d025e2afeb47c3965908b9db4260bf9d7290a270f"
 baixado_em: "2026-12-07"
 ---
 
@@ -115,5 +115,5 @@ II- relatório de execução financeira com a descrição das despesas e receita
 
 **Art. 5°.** Esta Lei entra em vigor na data da sua publicação.
 
-**Art. 6°.** Revogam-se as disposições em sentido contrário. PAÇO DO GABINETE DA PREFEITURA MUNICIPAL DE JOÃO PESSOA- PB, em 17 de junho de 2020. LUCIANO CARTAXO PIRES DE SÁ Prefeito Autoria: Executivo Municipal PUBLICADA NO SEMANÁRIO OFICIAL, EDIÇÃO ESPECIAL DE 17/06/2020, COMO LEI ORDINÁRIA N° 13.970, REPUBLICADA POR INCORREÇÃO. PUBLICADO NO SEMANÁRIO OFICIAL N° 1759 de 11 a 17 de 10 de 2020 Aleide Mi O Leão Mat. 63.-905-2
+**Art. 6°.** Revogam-se as disposições em sentido contrário. PAÇO DO GABINETE DA PREFEITURA MUNICIPAL DE JOÃO PESSOA-PB, em 17 de junho de 2020. LUCIANO CARTAXO PIRES DE SÁ Prefeito Autoria: Executivo Municipal PUBLICADA NO SEMANÁRIO OFICIAL, EDIÇÃO ESPECIAL DE 17/06/2020, COMO LEI ORDINÁRIA N° 13.970, REPUBLICADA POR INCORREÇÃO. PUBLICADO NO SEMANÁRIO OFICIAL N° 1759 de 11 a 17 de 10 de 2020 Aleide Mi O Leão Mat. 63.-905-2
 

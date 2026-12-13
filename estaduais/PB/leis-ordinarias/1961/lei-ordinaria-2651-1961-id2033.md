@@ -17,7 +17,7 @@ GOVQtRNO DA PARAiBA
 
 LEI N, 2. 65lde 20 de Dezembro de 19
 
-Oria O aunioipio de são Sebas- tião de Lagoa de Roça.
+Oria O aunioipio de são Sebastião de Lagoa de Roça.
 
 o Governador do Estado da Paralba: Yaço saber que o Poder Legislativo deoreta e eu s~ cionc a seguinte Leil
 
@@ -25,7 +25,7 @@ o Governador do Estado da Paralba: Yaço saber que o Poder Legislativo deoreta e
 
 de Lasoa de Roça, ooa sede na vila do me..o no.e, elevada à o~ tegoria de oidade. Parágrafo únioo - O munio1pio ora criado, deBm ..br~ do do aunic1pio de Alagoa BOTa, terá os ae ..o. l1aite. e.tabe- leoidos na Lei nl 1.198, de 2 de abril de 1955.
 
-**Art. 21** - BDquanto não se verifioar.. as eleiçõesp'! ra Prefeito, Vioe-Prefeito e Vereadores do .unicipio, o Poder do Executivo .erá exeroido por um Prefeito Doaeado pelo Gover- nador 40 E.tado, o qual, 81 .. das atribuições definida. .. Lei, poderá elaborar o Orçamento e expedir deoretoe-1eis "ad-- -referendum" da futura Oâmara Munioipal.
+**Art. 21** - BDquanto não se verifioar.. as eleiçõesp'! ra Prefeito, Vioe-Prefeito e Vereadores do .unicipio, o Poder do Executivo .erá exeroido por um Prefeito Doaeado pelo Governador 40 E.tado, o qual, 81 .. das atribuições definida. .. Lei, poderá elaborar o Orçamento e expedir deoretoe-1eis "ad-- -referendum" da futura Oâmara Munioipal.
 
 **Art. 3** 1 - A. e1eiçõe. para Prefeito, '9'1oe-Prefei to e Vereadore. do munioipio re81isar-.e-ão .. data ae.iguada pelo Tribunal Regional Eleitoral, de acôrdo com a 1ec1s1ação T1~CD- te.
 

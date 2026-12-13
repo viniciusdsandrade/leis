@@ -41,7 +41,7 @@ VI – integrar organizações governamentais, não governamentais e empresas p�
 
 I – emitir o ARPAM efetuando um disparo simultâneo de e-mails, rádios ou em mídias sociais a todos os órgãos da administração pública direta, indireta e fundacional dos Poderes Legislativo, Judiciário e Executivo;
 
-II – enviar mensagem de texto aos aparelhos de telefones celulares dos diretores- gerais de cada instituição, inclusive de portos, aeroportos e terminais rodoviários, assim como aos Comandantes da Polícia Militar, em especial aos postos das Polícias Rodoviárias responsáveis pelas praças de pedágios das rodovias, Guardas Municipais, Prefeituras e Câmaras Municipais.
+II – enviar mensagem de texto aos aparelhos de telefones celulares dos diretores-gerais de cada instituição, inclusive de portos, aeroportos e terminais rodoviários, assim como aos Comandantes da Polícia Militar, em especial aos postos das Polícias Rodoviárias responsáveis pelas praças de pedágios das rodovias, Guardas Municipais, Prefeituras e Câmaras Municipais.
 
 **Art. 4º** Todos os órgãos da administração pública direta, indireta e fundacional dos Poderes Legislativo, Judiciário e Executivo do Estado do Amazonas, ao aderir ao sistema, deverão divulgar o ARPAM nos seus sítios eletrônicos, no prazo máximo de trinta minutos depois de expedido.
 

@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Ficam os hospitais e maternidades da rede publica estadual, municipal e privados do Estado da Paraíba, obrigados a realizarem exame para detectar doenças cardíacas congênicas em recém- nascidos, denominado Teste de Oximetria.
+**Art. 1°** Ficam os hospitais e maternidades da rede publica estadual, municipal e privados do Estado da Paraíba, obrigados a realizarem exame para detectar doenças cardíacas congênicas em recém-nascidos, denominado Teste de Oximetria.
 
 **Parágrafo único.** O teste de Oximetria será realizado gratuitamente.
 

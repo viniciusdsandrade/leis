@@ -21,7 +21,7 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS DECRETA:
 
 **Art. 1.º** Fica criado o fundo especial denominado Fundo de Apoio ao Exercício do Controle Externo - FAECE, vinculado ao Tribunal de Contas do Estado do Amazonas, tendo por objetivo:
 
-I - a complementação de recursos financeiros para propiciar a modernização técnico- administrativa e a otimização das atividades do Tribunal de Contas do Estado do Amazonas;
+I - a complementação de recursos financeiros para propiciar a modernização técnico-administrativa e a otimização das atividades do Tribunal de Contas do Estado do Amazonas;
 
 II - o desenvolvimento e execução de ações de modernização, aperfeiçoamento e reaparelhamento dos serviços do Tribunal de Contas, incluindo aquisição de equipamentos, móveis e utensílios necessários ao serviço e ainda as áreas de recursos humanos e de tecnologia;
 

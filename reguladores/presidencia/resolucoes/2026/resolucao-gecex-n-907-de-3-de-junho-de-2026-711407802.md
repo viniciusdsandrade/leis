@@ -1471,7 +1471,7 @@ Objeto
 
 Características físico-químicas
 
-4.2.2. Características físico- químicas. O leite em pó deverá conter somente as proteínas, açúcares, gorduras e outras substâncias minerais do leite e nas mesmas proporções relativas, salvo pelas modificações originadas por um processo tecnologicamente adequado
+4.2.2. Características físico-químicas. O leite em pó deverá conter somente as proteínas, açúcares, gorduras e outras substâncias minerais do leite e nas mesmas proporções relativas, salvo pelas modificações originadas por um processo tecnologicamente adequado
 
 **Art. 5º** O leite cru refrigerado deve atender aos seguintes parâmetros físico-químicos: I - teor mínimo de gordura de 3,0g/100g (três gramas por cem gramas); II - teor mínimo de proteína total de 2,9g/100g (dois inteiros e nove décimos de gramas por cem gramas); III - teor mínimo de
 

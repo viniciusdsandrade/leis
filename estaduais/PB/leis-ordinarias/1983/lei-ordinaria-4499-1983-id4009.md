@@ -21,7 +21,7 @@ LEI N.° 4.499 , de 12 de de 1983 AGOSTO Altera a Tabela "B" da Lei nQ 3.742 de 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - O item 18 "UTILIZAÇÃO DE SERVIÇOS DIVERSOS" da TABELA "B", constante do Anexo II da Lei no 3.742, de 26.12.1973, que alterou os valores da TAXA DE UTILIZAÇÃO DE SERVIÇOS POBLICOS, passa a vigorar com a seguinte redação: 18 - UTILIZAÇÃO DE SERVIÇOS DIVERSOS Competencia de todas as reparti ções públicas estaduais e autar quias: ASSISTENCIA A MICRO-EMPRESA ALIQUOTA - sobre 80% (oitenta por cento) do valor do Pagamento efetuado pelo Estado decorrente de Con- trato de Obras Públicas, de Ser viços, de Trabalhos Artísticos e de fornecimentos.
+**Art. 10** - O item 18 "UTILIZAÇÃO DE SERVIÇOS DIVERSOS" da TABELA "B", constante do Anexo II da Lei no 3.742, de 26.12.1973, que alterou os valores da TAXA DE UTILIZAÇÃO DE SERVIÇOS POBLICOS, passa a vigorar com a seguinte redação: 18 - UTILIZAÇÃO DE SERVIÇOS DIVERSOS Competencia de todas as reparti ções públicas estaduais e autar quias: ASSISTENCIA A MICRO-EMPRESA ALIQUOTA - sobre 80% (oitenta por cento) do valor do Pagamento efetuado pelo Estado decorrente de Contrato de Obras Públicas, de Ser viços, de Trabalhos Artísticos e de fornecimentos.
 
 **Art. 20** - 0 tributo não incidira sobre:
 
@@ -31,8 +31,8 @@ II - pagamento de adiantamento a servidores públicos;
 
 OTICAL 0217 \* 83
 
-III - pagamento inferior ao valor de 5 (cinco) Obriga- ções Reajustaveis do Tesouro Nacional (ORTN): Paragrafo Unico - Mediante Decreto, e atendidas as conveniencias do Estado, podera o Poder Executivo estabelecer outras hi- poteses de não incidência.
+III - pagamento inferior ao valor de 5 (cinco) Obrigações Reajustaveis do Tesouro Nacional (ORTN): Paragrafo Unico - Mediante Decreto, e atendidas as conveniencias do Estado, podera o Poder Executivo estabelecer outras hipoteses de não incidência.
 
 **Art. 30** - 0 Poder Executivo baixara os atos necessã- rios a regulamentação, disciplinamento e aplicação dos recursos oriun - dos da presente Lei.
 
-**Art. 40** - Revogadas as disposições em contrario, es- ta Lei entrarã em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa, 12 de Agosto de 1983; 959 da Proclamação da República. • LEITE BRAGA WILSON Governador PEDROVADELSON GUEDES DOS SANTOS Secretário das Finanças LUIZ SILVIO RAMALHO Secretário do Interior e Justiça
+**Art. 40** - Revogadas as disposições em contrario, esta Lei entrarã em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa, 12 de Agosto de 1983; 959 da Proclamação da República. • LEITE BRAGA WILSON Governador PEDROVADELSON GUEDES DOS SANTOS Secretário das Finanças LUIZ SILVIO RAMALHO Secretário do Interior e Justiça

@@ -147,7 +147,7 @@ LEIN. 1.912 DE 31 DE fullro
 
 **Art. 14.** A posse dos membros do Conselho Gestor da unidade ocorrerá em até quinze dias após as eleições.
 
-**Art. 15.** O Conselho Gestor da unidade de saúde elegerá seu coordenador e secretário- geral dentre seus membros.
+**Art. 15.** O Conselho Gestor da unidade de saúde elegerá seu coordenador e secretário-geral dentre seus membros.
 
 **Parágrafo único.** O coordenador e o secretário-geral do Conselho Gestor poderão ser destituídos pela Assembléia Geral de conselheiros, mediante convocação feita por escrito para este fim, com quarenta e oito horas de antecedência, pelo voto de dois terços de seus membros.
 
@@ -205,7 +205,7 @@ IX - acompanhar as ações desenvolvidas pela direção da unidade de saúde; e
 
 X - deliberar sobre a devolução de profissionais de saúde lotados na unidade, a SESACRE ou à FUNDHACRE
 
-**Art. 23.** O Conselho Gestor da unidade pode solicitar à SESACRE abertura de sindicância e de processo administrativo disciplinar para apurar a responsabilidade do gerente- geral da unidade, em caso de infração funcional prevista na Lei Complementar n. 39, de 29 de dezembro de 1993, queỗẠdispõe sobre o Estatuto dos Servidores Públicos Civis do Estado do Acre, das Autarquias e das Fundações Públicas instituídas e mantidas pelo poder público" e descumprimento das atribuições prevista no art. 26 desta lei. CAPITULO V Do Gerente Geral das Unidades de Saúde
+**Art. 23.** O Conselho Gestor da unidade pode solicitar à SESACRE abertura de sindicância e de processo administrativo disciplinar para apurar a responsabilidade do gerente-geral da unidade, em caso de infração funcional prevista na Lei Complementar n. 39, de 29 de dezembro de 1993, queỗẠdispõe sobre o Estatuto dos Servidores Públicos Civis do Estado do Acre, das Autarquias e das Fundações Públicas instituídas e mantidas pelo poder público" e descumprimento das atribuições prevista no art. 26 desta lei. CAPITULO V Do Gerente Geral das Unidades de Saúde
 
 **Art. 24.** O gerente-geral deverá cumprir dois turnos de trabalho, sendo obrigatório o cumprimento de escala semanal que possibilite sua presença em todos os turnos de funcionamento da unidade de saúde.
 
@@ -221,7 +221,7 @@ V - manter e conservar o espaço fisico e o patrimônio da unidade de saúde, en
 
 LEIN. 1.912 DE 31 DE Jullo
 
-VI - elaborar e manter atualizada a relação de lotação do quadro de servidores da unidade de saúde, enviando-a semestralmente à SESACRE ou à FUNDHACRE, observando- se critérios contidos em instrução normativa;
+VI - elaborar e manter atualizada a relação de lotação do quadro de servidores da unidade de saúde, enviando-a semestralmente à SESACRE ou à FUNDHACRE, observando-se critérios contidos em instrução normativa;
 
 VII - executar e fazer cumprir o PDUS e o regimento interno da unidade;
 

@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 Autor Dep. Nelcio da TV D. O. n° 237 de 228/12/20/5
 
-LEI N° 4.449, DE 28 DE DEZEMBRO DE 2018. Institui o Programa Estadual de In- centivo ao Jovem Empreendedor, a ser desenvolvido em escolas públicas, no âmbito do Estado de Rondônia.
+LEI N° 4.449, DE 28 DE DEZEMBRO DE 2018. Institui o Programa Estadual de Incentivo ao Jovem Empreendedor, a ser desenvolvido em escolas públicas, no âmbito do Estado de Rondônia.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** Fica instituído o Programa Estadual de Incentivo ao Jovem Empreendedor, a ser desenvolvido em escolas públicas do Estado de Rondônia.
 
-**Parágrafo único.** Entende-se por empreendedorismo o aprendizado pessoal que, im- pulsionado pela motivação, criatividade e iniciativa, capacita para a descoberta vocacio- nal, a percepção de oportunidades e a construção de um projeto de vida.
+**Parágrafo único.** Entende-se por empreendedorismo o aprendizado pessoal que, impulsionado pela motivação, criatividade e iniciativa, capacita para a descoberta vocacional, a percepção de oportunidades e a construção de um projeto de vida.
 
 **Art. 2°.** O Programa tem como objetivos:
 
@@ -49,9 +49,9 @@ III - promover a entrada no mercado de novos produtos e serviços;
 
 IV - incentivar a realização de pesquisas, experimentos e atividades que visem o aprimoramento de idéias, à concretização e ao efetivo funcionamento dos negócios implementados;
 
-V - realizar convênios e acordo de cooperação técnica com órgão, instituições ofi- ciais e privadas, estabelecendo parcerias e ações integradas para o desenvolvimento do Programa; e
+V - realizar convênios e acordo de cooperação técnica com órgão, instituições oficiais e privadas, estabelecendo parcerias e ações integradas para o desenvolvimento do Programa; e
 
-VI - desenvolver parcerias com outras escolas, universidades e instituições de fo- mento e apoio ao empreendedorismo.
+VI - desenvolver parcerias com outras escolas, universidades e instituições de fomento e apoio ao empreendedorismo.
 
 **Art. 4°.** Esta Lei entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 28 de dezembro de 2018. Deputado MAURAO DE CARVALHO Presidente - ALEXRO
 

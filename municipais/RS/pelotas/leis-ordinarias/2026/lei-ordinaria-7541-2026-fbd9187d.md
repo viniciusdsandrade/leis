@@ -1909,7 +1909,7 @@ Quadro: QCC (a) cargos em comissão parlamentar especial
 Grupo: Apoio técnico Legislativo - GAT
 Nível / padrão: CCPE
 Lotação: assessoria jurídica
-Descrição resumida: Responder pela representação e assessoramento jurídico de caráter político- administrativo do Legislativo Municipal,
+Descrição resumida: Responder pela representação e assessoramento jurídico de caráter político-administrativo do Legislativo Municipal,
 coordenando os trabalhos da Assessoria Jurídica; representar a Câmara Municipal e a Presidência em juízo ou fora dele quando para isso tiver
 poderes outorgados e/ou for credenciado; atender e informar consultas e processos que lhe forem submetidos pelo Presidente, Mesa Diretora,
 Comissões e Diretor da Câmara; supervisionar as tarefas dos demais assessores jurídicos.

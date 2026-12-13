@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/54802"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54802/lei_complementar_no_472-_20-05-2024.pdf"
 sha256_fonte: "6407f5a29462da69b062d4b04a092da88b65b48c83cd401d2fb52e9526feb800"
-sha256_texto: "8f066d8e51df2963a7c1a6cf5368d2131e6557d6abd7da116e2bd9299543e51e"
+sha256_texto: "987df3a8db6be37e0ede7b538299ee84627db1abb3832fc1b087e59c1e35690b"
 baixado_em: "2026-10-21"
 ---
 
@@ -47,7 +47,7 @@ de 2007, que estabelece as diretrizes para atuação em plantões fora de sua es
 
 título, e considerada vencimento para todos os fins, sendo calculado e pago de forma proporcional por ocasião da fruição de férias e décimo terceiro salário.
 
-**§ 1º** O cálculo da limitação de carga horária a 44 (quarenta e quatro) horas semanais será efetuado com base na referência de labor mensal, computando- se o total de horas prestado em um mês, que não poderá ultrapassar o total que seria correspondente às 44 (quarenta e quatro) horas semanais.
+**§ 1º** O cálculo da limitação de carga horária a 44 (quarenta e quatro) horas semanais será efetuado com base na referência de labor mensal, computando-se o total de horas prestado em um mês, que não poderá ultrapassar o total que seria correspondente às 44 (quarenta e quatro) horas semanais.
 
 **§ 2º** É obrigatória, para atribuição de carga horária complementar, a observância de intervalo mínimo de 11 (onze) horas entre o término da jornada de um dia e o início da jornada de trabalho subsequente, bem como do repouso semanal remunerado.
 

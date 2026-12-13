@@ -27,7 +27,7 @@ Parágrafo Único - Os vencimentos dos cargos obedecem aos valores atribuídos a
 
 **Art. 3º** - Os Procuradores Regionais, em número de dois, e a Assessoria Técnica, com quatro Assessores, terão suas atribuições fixadas de acordo com a Lei Federal nº 4.725, de 13 de julho de 1965 e a remuneração fixada no Anexo III.
 
-**Art. 4º** - Os servidores vinculados à Junta Comercial, por outro regime jurídico, à data da vigência desta Lei poderão ingressar no regime estatutário, mediante opção manifestada por escri-to, em cargo de igual denominação e de acordo com a qualificação mínima estabelecida no Anexo IV desta Lei.
+**Art. 4º** - Os servidores vinculados à Junta Comercial, por outro regime jurídico, à data da vigência desta Lei poderão ingressar no regime estatutário, mediante opção manifestada por escrito, em cargo de igual denominação e de acordo com a qualificação mínima estabelecida no Anexo IV desta Lei.
 
 **Art. 5º** - As despesas decorrentes desta Lei correrão à conta das dotações próprias previstas no Orçamento da Junta Comercial do Estado do Amazonas.
 

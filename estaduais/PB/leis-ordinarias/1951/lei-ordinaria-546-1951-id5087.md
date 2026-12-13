@@ -21,7 +21,7 @@ LEI N. 546 de 14 de setembro de 19 51. Autoriza a abertura do credito especial d
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 1º** - Fica o Executivo autorizado a a- brir o crédito especial de @$ 19.000.000,00 (dezenove milhões de cruzeiros), ou a realizar operação de crédito até a mes- ma importância, destinado aos seguintes fins:
+**Art. 1º** - Fica o Executivo autorizado a abrir o crédito especial de @$ 19.000.000,00 (dezenove milhões de cruzeiros), ou a realizar operação de crédito até a mesma importância, destinado aos seguintes fins:
 
 a) aquisição de material agrícola de tra - çao animal e motorizada para revenda aos agricultores pelo custo, acrescido das despêsas ........... $ 10.000.000,00;
 
@@ -33,7 +33,7 @@ d) imigração e colonização, especialmente para a pródução de gêneros des
 
 e) criação de cursos de tratoristas • de outros operadores necessarios ao desenvolvimento da lavou- ..... 0$ 200.000,00;
 
-f) fomento de outras atividades do cam- po .. ... 0$ 800.000,00.
+f) fomento de outras atividades do campo .. ... 0$ 800.000,00.
 
 **Art. 2º** - A presente Lei sera regulamenta-
 

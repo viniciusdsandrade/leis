@@ -21,8 +21,8 @@ LEI N. 2.311 de 27 de Junho Altera denominação de município.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 1º** - Passa a denominar-se Boqueirão o atual mu- nicípio de Carnoió.
+**Art. 1º** - Passa a denominar-se Boqueirão o atual município de Carnoió.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa 27 de Junho de 1961; 72º da Proclamação da Republica.
+**Art. 22** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 27 de Junho de 1961; 72º da Proclamação da Republica.
 
 PUBLICADO NO D.D. LESTA IAD / 18 0р Em 29/ Rep. 1-1-61

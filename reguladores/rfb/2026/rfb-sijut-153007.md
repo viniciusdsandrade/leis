@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153007
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153007/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153007"
-sha256_texto: "637f69e244a95d1edab9b596ff25478a0a895d9caeb1fcc2b767132ccdab83ab"
+sha256_texto: "cd0828cec60ff7fb280b7498738f84a7cc81f2e33e9f447de26f6280f5ecaf00"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -154,7 +154,7 @@ não compreendem as partes ou acessórios que não sejam exclusiva ou principalm
 
 (grifou-se)
 
-20. Isso posto, visto que o suporte sob consulta, que é utilizado para fixação do para- lama ao chassi de caminhão trator, ao ser instalado na longarina do veículo por meio parafusos, não é alcançado pelas exclusões da Nota 2 da Seção XVII e é caracterizado como principalmente destinado a um caminhão trator do código NCM 8701.21.00, então, ele está incluído na posição 87.08, por aplicação da RGI/SH nº 1 e em conformidade com os esclarecimentos extraídos das Notas Explicativas da respectiva posição. Essa posição desdobra-se nas seguintes subposições de primeiro nível:
+20. Isso posto, visto que o suporte sob consulta, que é utilizado para fixação do paralama ao chassi de caminhão trator, ao ser instalado na longarina do veículo por meio parafusos, não é alcançado pelas exclusões da Nota 2 da Seção XVII e é caracterizado como principalmente destinado a um caminhão trator do código NCM 8701.21.00, então, ele está incluído na posição 87.08, por aplicação da RGI/SH nº 1 e em conformidade com os esclarecimentos extraídos das Notas Explicativas da respectiva posição. Essa posição desdobra-se nas seguintes subposições de primeiro nível:
 
 8708.10.00 - Para-choques e suas partes 8708.2 - Outras partes e acessórios de carroçarias2 (incluindo as de cabinas):
 
@@ -190,7 +190,7 @@ CONCLUSÃO
 
 28. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI/SH 1 (texto da posição 87.08), RGI/SH 6 (textos das subposições 8708.2 e 8708.29) e RGC 1 (texto do item 8708.29.9 e o texto do subitem 8708.29.99) da NCM, constante da Tarifa Externa Comum, aprovada
 
-pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados, aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, e suas alterações posteriores, e ainda em subsídios extraídos das Notas Explicativas do Sistema Harmonizado, aprovadas pelo Decreto nº 435, de 27 de janeiro de 1992, e atualizadas pela Instrução Normativa RFB nº 2.169, de 29 de dezembro de 2023, a mercadoria objeto da consulta CLASSIFICA- SE no código NCM/TEC/TIPI 8708.29.99.
+pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados, aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, e suas alterações posteriores, e ainda em subsídios extraídos das Notas Explicativas do Sistema Harmonizado, aprovadas pelo Decreto nº 435, de 27 de janeiro de 1992, e atualizadas pela Instrução Normativa RFB nº 2.169, de 29 de dezembro de 2023, a mercadoria objeto da consulta CLASSIFICA-SE no código NCM/TEC/TIPI 8708.29.99.
 
 ORDEM DE INTIMAÇÃO
 

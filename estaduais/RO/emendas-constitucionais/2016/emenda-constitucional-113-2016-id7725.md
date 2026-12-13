@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 EMENDA CONSTITUCIONAL N° 113/2016
 
-Altera a redação dos §§ 3°, 5° e 6°, do artigo 161, da Constituição do Estado de Rondô- nia, modificando a natureza jurídica da Em- presa Pública EMA TER para Autarquia.
+Altera a redação dos §§ 3°, 5° e 6°, do artigo 161, da Constituição do Estado de Rondônia, modificando a natureza jurídica da Empresa Pública EMA TER para Autarquia.
 
 ,,
 
@@ -25,11 +25,11 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do 
 
 "Art. 161 .
 
-**§ 3°.** A Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER-RO, Entidade da Administração Indireta do Estado de Rondô- nia, responsável por desenvolver as atividades de Assistência Técnica e Extensão Rural, tratada no caput deste artigo, tem a natureza de Autarquia, prestadora de serviços públi- cos, vinculada à Secretaria de Estado de Agricultura.
+**§ 3°.** A Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER-RO, Entidade da Administração Indireta do Estado de Rondônia, responsável por desenvolver as atividades de Assistência Técnica e Extensão Rural, tratada no caput deste artigo, tem a natureza de Autarquia, prestadora de serviços públicos, vinculada à Secretaria de Estado de Agricultura.
 
-**§ 5°.** O patrimônio pertencente à EMATER/RO referido no § 3°, deste artigo, pró- prio e cedido pela Administração Pública Estadual, passa a compor o patrimônio da En- tidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER/RO.
+**§ 5°.** O patrimônio pertencente à EMATER/RO referido no § 3°, deste artigo, próprio e cedido pela Administração Pública Estadual, passa a compor o patrimônio da Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER/RO.
 
-**§ 6°.** O Poder Executivo Estadual implantará por meio de Lei Estadual o Orça- mento, o Quadro de Pessoal e o Plano de Cargos, Salários e Beneficios da Entida- de Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia-
+**§ 6°.** O Poder Executivo Estadual implantará por meio de Lei Estadual o Orçamento, o Quadro de Pessoal e o Plano de Cargos, Salários e Beneficios da Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia-
 
 ~ ~m,,,o~ Cep.: 76.801-911 390 Arlqolãndi Porto Velholfiô, 693216.2816 www.ale.ro.gov.br DS FIJDIJS E5TIIDUJlIS Unidos com ·0 Povo
 
@@ -39,7 +39,7 @@ EMA TERlRO, e integrarão o referido plano em quadro de extinção, os empregado
 
 **Art. 2°.** A implantação de que trata o § 6° do artigo 161 da Constituição Estadual se dará no prazo de 1 (um) ano após a publicação desta Emenda Constitucional.
 
-**Art. 3°.** Esta Emenda Constitucional Estadual entra em vigor na data de sua publi- cação.
+**Art. 3°.** Esta Emenda Constitucional Estadual entra em vigor na data de sua publicação.
 
 ASSEMBLEIA LEGISLATIVA, 30 de novembro de 2016.
 

@@ -17,11 +17,11 @@ m GOVERNO DA PARAÍBA
 
 LEI N.º 5.949 , de 23 de junho de 19 94
 
-RECONHECE DE UTILIDADE POBLICA A FUNDAÇÃO HOSPITALAR "JANDUI SUASSUNA SALDANHA", E DÃ OU- TRAS PROVID!NCIAS .
+RECONHECE DE UTILIDADE POBLICA A FUNDAÇÃO HOSPITALAR "JANDUI SUASSUNA SALDANHA", E DÃ OUTRAS PROVID!NCIAS .
 
 O GOVEHNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-Art. lQ - Fica reconhecida de utilidade pública a Fundação Hospitalar " JANDUI SUASSUNA SALDANHA", com sede á Rua Francisco Barbosa de Almeida, 50 na cidade de Riacho dos Cava- los, e foro em Catolé do Rocha, ambas neste Estado.
+Art. lQ - Fica reconhecida de utilidade pública a Fundação Hospitalar " JANDUI SUASSUNA SALDANHA", com sede á Rua Francisco Barbosa de Almeida, 50 na cidade de Riacho dos Cavalos, e foro em Catolé do Rocha, ambas neste Estado.
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 

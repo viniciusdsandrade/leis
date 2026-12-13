@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/28949/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28949/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "28949"
-sha256_texto: "dcc847037c26455ba190010636a03c40fe86aaf74959002998ea302653b6d604"
+sha256_texto: "74c4588a572af972fde575823be8af78c58b990711664de3fa01cc72848cc70d"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 615, de 23 de novembro de 1994
@@ -41,7 +41,7 @@ CÓDIGO DA TAB MERCADORIA
 
 8451.30.0000 "Ex" 002 - Prensa para passar, com controle programável de vapor e movimento automático microprocessado
 
-9024.80.0100 "Ex" 001 - Sistema de microfiação computa- dorizado para avaliação de qualidade de fibras e fios têxteis
+9024.80.0100 "Ex" 001 - Sistema de microfiação computadorizado para avaliação de qualidade de fibras e fios têxteis
 
 9024.80.0100 "Ex" 002 - Aparelho para medição contínua das variáveis de tensão em fios têxteis no processo de produção, com registro de dados por computador
 

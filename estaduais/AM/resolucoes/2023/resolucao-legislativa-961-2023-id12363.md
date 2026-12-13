@@ -43,7 +43,7 @@ i) garantia do efetivo cumprimento dos mecanismos de proteção aos animais quan
 
 j) fomento do controle da natalidade de cães e gatos, permitindo a amplitude na educação da comunidade e impedindo quaisquer atos lesivos contra a saúde dos animais, através de práticas cruéis;
 
-k) garantia, quanto aos direitos dos animais, da preservação da vida e saúde dos mesmos, devendo ser garantidos todos os meios de coibir ações que possam submetê- los a torturas, sofrimentos físicos ou comportamentais degradantes e antinaturais;
+k) garantia, quanto aos direitos dos animais, da preservação da vida e saúde dos mesmos, devendo ser garantidos todos os meios de coibir ações que possam submetê-los a torturas, sofrimentos físicos ou comportamentais degradantes e antinaturais;
 
 l) promoção, no âmbito do Poder Legislativo local, da divulgação de estudos e pesquisas, além da discussão através de seminários, palestras e encontros, para a abordagem do tema que envolva o debate de leis protetivas dos animais e do Sistema de Garantia de Direitos com o apoio dos grupos e organizações voltadas ao bem-estar do animal;
 

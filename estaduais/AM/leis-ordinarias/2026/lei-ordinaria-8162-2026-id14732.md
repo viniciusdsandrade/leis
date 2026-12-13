@@ -111,7 +111,7 @@ art. 11, § 1º, III a VII, da Lei 9.504/1997, diploma ou certidão comprovando 
 
 **Art. 13.** Os prazos previstos nesta lei e no edital de convocação não se suspendem nos sábados, domingos e feriados e nem se prorrogam se o termo final deles recair nesses dias.
 
-**§ 1º** Na contagem dos prazos estabelecidos em dias, exclui-se o dia do começo e inclui- se o do final, observados os horários de funcionamento definidos no artigo anterior.
+**§ 1º** Na contagem dos prazos estabelecidos em dias, exclui-se o dia do começo e inclui-se o do final, observados os horários de funcionamento definidos no artigo anterior.
 
 **§ 2º** Para efeito dos prazos fixados em horas, do corpo dos editais publicados no Diário Oficial do Legislativo constarão a data e o horário de cada publicação, as quais também serão certificadas nos autos, bem como os horários de notificações pessoais.
 

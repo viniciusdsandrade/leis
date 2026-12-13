@@ -21,9 +21,9 @@ DECRETO LEGISLATIVO N° 137, DE 11 DEZEMBRO DE 1997.
 
 Concede o título de Cidadão do Estado de Rondônia ao Dr. Leônidas Rachid Jaudy.
 
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RON- DÔNIA, decreta:
+A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, decreta:
 
-Faço saber que a Asse bléia Legislativa decretou, nos termos da alínea ')" do inciso I do Art. 166 do Regime o Interno, e eu, Marcos Donadon, pro- mulgo o seguinte Decreto Legislativo:
+Faço saber que a Asse bléia Legislativa decretou, nos termos da alínea ')" do inciso I do Art. 166 do Regime o Interno, e eu, Marcos Donadon, promulgo o seguinte Decreto Legislativo:
 
 o honorífico de Cidadão do Esta-
 

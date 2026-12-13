@@ -123,7 +123,7 @@ V
 
 para atender programação a ser desenvolvida por outra entidade, que não aquela geradora de recursos e, ainda, incluindo quaisquer despesas que não sejam de competência e atribuição do Estado.
 
-**Art. 12** - Não poderão ser destinados recursos para atender despesas de associação, sindicato, clube ou entidade congênere de servidores, excetuadas as contribuições sindicais e outros repasses assemelhados, dos quais o Estado é mero depositário, e os recursos utilizados para a implantação, manutenção ou expansão de creches, lactários, escolas de atendimento pré- escolar e entidades de saúde comprovadamente sem fins lucrativos.
+**Art. 12** - Não poderão ser destinados recursos para atender despesas de associação, sindicato, clube ou entidade congênere de servidores, excetuadas as contribuições sindicais e outros repasses assemelhados, dos quais o Estado é mero depositário, e os recursos utilizados para a implantação, manutenção ou expansão de creches, lactários, escolas de atendimento pré-escolar e entidades de saúde comprovadamente sem fins lucrativos.
 
 **Art. 13** - A transferência de recursos para municípios, em virtude de convênio, acordo ou instrumento congênere, ressalvada a destinada a atender caso de calamidade pública, somente poderá ser realizada se o município a ser beneficiado comprovar:
 

@@ -21,7 +21,7 @@ LEI N. 1.284, de 20 de setembro Faculta aposentadofia aos guardas- civis, inspet
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 10** - É facultada aos guardas-civis, inspeto res de trânsito, guardas-presídios lotados na Cadeia Pública des- ta Capital e investigadores de polícia, a aposentadoria aos vinte e oito (28) anos de serviço público, contados na forma da legisla ção em vigor.
+**Art. 10** - É facultada aos guardas-civis, inspeto res de trânsito, guardas-presídios lotados na Cadeia Pública desta Capital e investigadores de polícia, a aposentadoria aos vinte e oito (28) anos de serviço público, contados na forma da legisla ção em vigor.
 
 **Art. 2º** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de setembro de 1955; 670 da Proclâmação da República. passei
 

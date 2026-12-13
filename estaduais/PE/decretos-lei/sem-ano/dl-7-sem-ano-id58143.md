@@ -45,7 +45,7 @@ b) do crédito especial autorizado pelo art. 14 da Lei n° 6.117, de 21 de junho
 
 c) de entidades da administração indireta estadual ou de outros órgãos públicos que os requisitarem.
 
-**Art. 7°** O reconhecimento de contribuições ao Instituto Nacional de Previdência Social (INPS) ou ao Instituto de Previdencia dos Servidores do Estado de Pernambuco (IPSEP), de- vidas por órgãos da administração direta estadual em virtude de utilizarem servidores do Departamento de Saneamento do Estado, será efetuado pela Secretaria da Fazenda, com recursos do crédito especial de que trata a alínea "b” do artigo precedente.
+**Art. 7°** O reconhecimento de contribuições ao Instituto Nacional de Previdência Social (INPS) ou ao Instituto de Previdencia dos Servidores do Estado de Pernambuco (IPSEP), devidas por órgãos da administração direta estadual em virtude de utilizarem servidores do Departamento de Saneamento do Estado, será efetuado pela Secretaria da Fazenda, com recursos do crédito especial de que trata a alínea "b” do artigo precedente.
 
 **Parágrafo único.** Aplica-se a idêntico recolhimento, por entidades da administração descentralizada do Estado, a regra das alíneas “a” e "c” do artigo anterior.
 

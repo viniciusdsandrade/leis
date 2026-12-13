@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica autorizado o Govêrno do Estado a construir um Lactário e Pôsto de Puericultura no bairro de Oitizeiro, neg ta Cidade.
 
-**Art. 2º** - É autorizado o Govêrno do Estado a abrir, pela Secretaria de Saúde e Assistência Social, um crédito especial até c#1.000.000, 00(hum milhão de cruzeiros), revogadas as dispo- sições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 24 de outubro de 1961; 722 da Proclamação da República
+**Art. 2º** - É autorizado o Govêrno do Estado a abrir, pela Secretaria de Saúde e Assistência Social, um crédito especial até c#1.000.000, 00(hum milhão de cruzeiros), revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 24 de outubro de 1961; 722 da Proclamação da República
 
 od oN ovaa TESTA TARA : 28/ 10 / 1961

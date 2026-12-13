@@ -30,7 +30,7 @@ Com base no item 4 da Circular nº 1.540, de 6 de outubro de 1989, e na Resoluç
 
 3.0.9.74.00-3 LIMITES OPERACIONAIS - AJUSTES 3.0.9.74.10-6 Investimentos em Cooperativas Centrais 9.0.9.74.00-5 AJUSTES - LIMITES OPERACIONAIS.
 
-4. Ficam incluídos na Tabela de Classificação de Ativos de que trata o art. 2º, parágrafo 1º, do Regu-lamento anexo IV à Resolução nº 2.099, de 17 de agosto de 1994, e alterações posteriores, com sinal positivo e fator de ponderação de 100%, os subtítulos contábeis Participação em Cooperativas, Exceto Cooperativa Central de Crédito, código 2.1.5.30.15-7, Participação em Empresas Controladas por Cooperativa Central de Crédito, código 2.1.5.30.20-5, e Outras Participações, código 2.1.5.30.90-6.
+4. Ficam incluídos na Tabela de Classificação de Ativos de que trata o art. 2º, parágrafo 1º, do Regulamento anexo IV à Resolução nº 2.099, de 17 de agosto de 1994, e alterações posteriores, com sinal positivo e fator de ponderação de 100%, os subtítulos contábeis Participação em Cooperativas, Exceto Cooperativa Central de Crédito, código 2.1.5.30.15-7, Participação em Empresas Controladas por Cooperativa Central de Crédito, código 2.1.5.30.20-5, e Outras Participações, código 2.1.5.30.90-6.
 
 5. Os saldos das participações mantidas por cooperativas de crédito registrados em outros títulos e subtítulos do Cosif devem ser transferidos para o título e subtítulos ora criados.
 

@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.125 , de 27 de dezembro de 1979 DISPÕE SOBRE O SISTEMA TRIBU IARIO ESTADUAL, REGULA O PROCES- SO ADMINISTRATIVO TRIBUTÁRIO E DA OUTRAS PROVIDÊNCIAS.
+LEI N.° 4.125 , de 27 de dezembro de 1979 DISPÕE SOBRE O SISTEMA TRIBU IARIO ESTADUAL, REGULA O PROCESSO ADMINISTRATIVO TRIBUTÁRIO E DA OUTRAS PROVIDÊNCIAS.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 LIVRO PRIMEIRO PARTE GERAL TITULO I Sistema Tributário Estadual CAPITULO UNICO Da Competência Tributária
 
-**Art. 18** - O sistema Tributário do Estado da Paraíba compõe-se dos tributos pertencentes à sua competência impositiva e é regido pelo disposto nesta Lei, no Código Tribu tário Nacional e demais leis complementares federais pertinen- tes, em resoluções do Senado e nas Constituições do Estado e da República.
+**Art. 18** - O sistema Tributário do Estado da Paraíba compõe-se dos tributos pertencentes à sua competência impositiva e é regido pelo disposto nesta Lei, no Código Tribu tário Nacional e demais leis complementares federais pertinentes, em resoluções do Senado e nas Constituições do Estado e da República.
 
 **Art. 29** - Pertencem à competência do Estado:
 
@@ -37,13 +37,13 @@ II - Taxas:
 
 a) de utilização de Serviços Públicos.
 
-III - Contribuição de Melhoría. Parágrafo Onico - Pertencem ainda ao Esta do os impostos que lhe forem transferidos pela União no exercí- cio de sua competência residual e as receitas provenientes de impostos federais de cujo produto participe, na forma da Consti tuição da República. TITULO II Do Imposto sobre Operações Relativas à Circulação de Mercadorias CAPITULO I Da Incidência
+III - Contribuição de Melhoría. Parágrafo Onico - Pertencem ainda ao Esta do os impostos que lhe forem transferidos pela União no exercício de sua competência residual e as receitas provenientes de impostos federais de cujo produto participe, na forma da Consti tuição da República. TITULO II Do Imposto sobre Operações Relativas à Circulação de Mercadorias CAPITULO I Da Incidência
 
 **Art. 38** - O Imposto sobre Operações Relati vas à Circulação de Nercadorias (ICM) tem como fato gerador:
 
 I - a saída de mercadorias de estabeleci - mento comercial, industrial ou produtor;
 
-II - o fornecimento de alimentação, bebidas e outras mercadorias ca restaurntes, bares, cafés e estabeleci- mentos similares; lir - o fornecimento de mercadorias com pres tação de servisos: não relacionalos na lista vigente para Fervigos de qualquer Natureza de que tra efeito do Ir e 3l1e6, na alterações do artigo 101 18 591, do 08.09.1969; 39, in
+II - o fornecimento de alimentação, bebidas e outras mercadorias ca restaurntes, bares, cafés e estabelecimentos similares; lir - o fornecimento de mercadorias com pres tação de servisos: não relacionalos na lista vigente para Fervigos de qualquer Natureza de que tra efeito do Ir e 3l1e6, na alterações do artigo 101 18 591, do 08.09.1969; 39, in
 
 Fl.3
 
@@ -51,27 +51,27 @@ b) relacionados na lista com indicação expres sa da incidência do ICM sobre o
 
 IV -a entrada, em estabelecimento comercial, in dustrial ou produtor, de mercadoria importada do exterior pe lo titular do estabelecimento;
 
-V - a arrematação em leição, ou a aquisição em concorrência promovida pelo Poder Público, por estabelecimen- to comercial, industrial ou produtor, de mercadoria importada e/ou apreendida.
+V - a arrematação em leição, ou a aquisição em concorrência promovida pelo Poder Público, por estabelecimento comercial, industrial ou produtor, de mercadoria importada e/ou apreendida.
 
 **§ 19** - Equipara-se à saída a transmissão dapro priedade da mercadoria, quando esta não transitar pelo estabe lecimento transmitente,
 
-**§ 28** - Para os efeitos desta lei, considera-se: saída do estabelecimento a mercadoria ' constante do estoque final na data de encerramento de suas a- tividades;
+**§ 28** - Para os efeitos desta lei, considera-se: saída do estabelecimento a mercadoria ' constante do estoque final na data de encerramento de suas atividades;
 
 II - saida do estabelecimento remetente, a mer cadoria remetida para armazém geral ou para depósito fechado do próprio contribuinte neste Estado: no momento da saida da mercadoria do ar- a) mazém geral ou do depósito fechado, salvo se para retornar ao estabelecimento de origem; no momento da transmissão de propriedade b) da mercadoria depositada.
 
 III - saida do estabelecimento do importador ou arrematante, nosto Estado, a mercadoria estrangeira saída da repartição aduancira com destino a estabelecimento diverso da quele que a tiver importado ou arrematado;
 
-IV - saída do estabelecimento autor da encomen da dentro do Ratado, a mercadoria que, pelo estabelecimento e- xecutor da industrialização, for remetida diretamente a tercei ros adquirentes ou a estabelecimento diferente daquele que tiver mandado industrializar.
+IV - saída do estabelecimento autor da encomen da dentro do Ratado, a mercadoria que, pelo estabelecimento executor da industrialização, for remetida diretamente a tercei ros adquirentes ou a estabelecimento diferente daquele que tiver mandado industrializar.
 
 Fl.4.
 
-**§ 38** - São irrelevantes para a caracterização do fato gerador: - a natureza juridica da operação de que resultem a saída da mercadoria, a transmissão de sua proprie- dade ou a entrada de mercadoria importada do exterior:
+**§ 38** - São irrelevantes para a caracterização do fato gerador: - a natureza juridica da operação de que resultem a saída da mercadoria, a transmissão de sua propriedade ou a entrada de mercadoria importada do exterior:
 
-II - o título jurídico pelo qual a mercado- ria efetivamente saída do estabelecimento estava na posse do respectivo titular.
+II - o título jurídico pelo qual a mercadoria efetivamente saída do estabelecimento estava na posse do respectivo titular.
 
 **§ 48** - Para efeito de incidência do imposto , considera-se: - mercadoria, qualquer bem móvel, novo ou I usado, inclusive semovente;
 
-II - industrialização, qualquer operação que modifique a natureza, o funcionamento, o acabamento, a apresen tação ou a finalidade do produto ou o aperfeiçoe para consu- mo • CAPITULO II Da Imunidade
+II - industrialização, qualquer operação que modifique a natureza, o funcionamento, o acabamento, a apresen tação ou a finalidade do produto ou o aperfeiçoe para consumo • CAPITULO II Da Imunidade
 
 **Art. 40** - São imunes ao imposto: - as saídas de papel destinado cxclusi I vamente à impressão de livros, jornais e periódicos; - as saídas de livros, jornais e perió II dicos excluídos os livros em branco ou para escrituração.
 
@@ -81,15 +81,15 @@ CAPÍTULO 1II Da Não Ineidencia
 
 F1.5
 
-I - a saída decorrente de operações que destinem ao ex- terior produtos industrializados;
+I - a saída decorrente de operações que destinem ao exterior produtos industrializados;
 
 II - a saída de mercadorias de estabelecimentos in dustriais ou de seus depósitos, com destino: a empresas comerciais que operem exclusivamen a) te no ramo de exportação; a armazens alfandegados e entrepostos aduanei b) ros; a empresas comerciais exportadoras, com a fi c) nalidade específica de serem exportadas;
 
-III -a saida de produtos industrializados de origem nacional com destino a Zona Franca, para consumo, industriali- zação ou reexportação para o estrangeiro à exceção das saídas' de armas e munições, perfumes, fumo, bebidas alcoólicas e auto móveis de passageiros;
+III -a saida de produtos industrializados de origem nacional com destino a Zona Franca, para consumo, industrialização ou reexportação para o estrangeiro à exceção das saídas' de armas e munições, perfumes, fumo, bebidas alcoólicas e auto móveis de passageiros;
 
-IV - a saída de mercadorias remetidas a outro esta- belecimento do mesmo contribuinte ou de terceiro, dentro do Es tado, para fins de industrialização, desde que o produto final tenha de retornar ao estabelecimento de origem no prazo e na forma estabelecidos no Regulamento.
+IV - a saída de mercadorias remetidas a outro estabelecimento do mesmo contribuinte ou de terceiro, dentro do Es tado, para fins de industrialização, desde que o produto final tenha de retornar ao estabelecimento de origem no prazo e na forma estabelecidos no Regulamento.
 
-V - a saída de produto primário em bruto ou subme- tido a boncficiamento elcmentar, quando remetido de um para outro estabelecimento produtor do mosmo contribuinte ou de ter ceiro, localizados no Estado, desde que ao estabelecimento de origem tenha de retornar, atendidos os prazos fixados no Regu- lamento.
+V - a saída de produto primário em bruto ou submetido a boncficiamento elcmentar, quando remetido de um para outro estabelecimento produtor do mosmo contribuinte ou de ter ceiro, localizados no Estado, desde que ao estabelecimento de origem tenha de retornar, atendidos os prazos fixados no Regulamento.
 
 VI - a saída do produto primário de que trata o in ciso anterior, quando cin retorno ao estabelecimento remetente;
 
@@ -97,21 +97,21 @@ VII- a saída de mercadorias transferidas de um para outro estabelecimento de id
 
 F1.6
 
-VIII - a saída de mercadorias destinadas a arma- zém geral ou para depósito fechado do próprio contribuinte, des- de que localizados dentro do Estado;
+VIII - a saída de mercadorias destinadas a armazém geral ou para depósito fechado do próprio contribuinte, desde que localizados dentro do Estado;
 
-IX - a saída de mercadorias dos estabelecimen- tos referidos no inciso anterior, em retorno ao estabelecimento' depositante; - a saída de lubrificantes e combustíveis lí quidos ou gasosos, bem como as de energia elétrica e de minerais' do País, que estejam sujeitas aos impostos federais a que se re- ferem os incisos VIII e IX do art. 21 da Constituição Federal, res salvada, quanto aos últimos a hipótese de terem sido submetidos a processos de industrialização; - a saída de mercadorias de estabelecimento XI prestador dos serviços a que se refere o artigo 89 do Decreto Lei Federal n° 834, de 08 de setembro de 1969, de mercadorias a serem ou que tenham sido utilizadas na prestação de tais serviços, res salvadas as hipóteses previstas nas alíneas "a" e "b" do inciso ' III do artigo 30 .
+IX - a saída de mercadorias dos estabelecimentos referidos no inciso anterior, em retorno ao estabelecimento' depositante; - a saída de lubrificantes e combustíveis lí quidos ou gasosos, bem como as de energia elétrica e de minerais' do País, que estejam sujeitas aos impostos federais a que se referem os incisos VIII e IX do art. 21 da Constituição Federal, res salvada, quanto aos últimos a hipótese de terem sido submetidos a processos de industrialização; - a saída de mercadorias de estabelecimento XI prestador dos serviços a que se refere o artigo 89 do Decreto Lei Federal n° 834, de 08 de setembro de 1969, de mercadorias a serem ou que tenham sido utilizadas na prestação de tais serviços, res salvadas as hipóteses previstas nas alíneas "a" e "b" do inciso ' III do artigo 30 .
 
-XII - a saida de mercadorias decorrente de alie- nação fiduciária em garantia;
+XII - a saida de mercadorias decorrente de alienação fiduciária em garantia;
 
 XIII - a saída de mercadorias de estabelecimento de empresas de transportes, ou de depósito por conta e ordem des ta, desde que pertencentes a tercciros;
 
-XIV - a saída de produtos industrializados de origem nacional, destinados ao consumo ou uso de embarcações ou aeronave de bandeira estrangeira, aportadas no Pais, qualquer que seja a finalidade do produto a bordo, desde que cumpridas as exi- gências do Regulamento. - a cntrada, em estabelecimento comercial,in dustrial ou produtor, de bens de capital importados do exterior ' pelo titular do estabelecimento, quando destinados a integrar ativo fixo da empresa.
+XIV - a saída de produtos industrializados de origem nacional, destinados ao consumo ou uso de embarcações ou aeronave de bandeira estrangeira, aportadas no Pais, qualquer que seja a finalidade do produto a bordo, desde que cumpridas as exigências do Regulamento. - a cntrada, em estabelecimento comercial,in dustrial ou produtor, de bens de capital importados do exterior ' pelo titular do estabelecimento, quando destinados a integrar ativo fixo da empresa.
 
 £l.7
 
 **§ 10** - Nas hipóteses dos incisos I e II, tornar se-á exigível o imposto devido pela saída da mercadoria, quando não se efetivar a exportação, ocorrer sua perda ou reintrodução no mercado interno.
 
-**§ 20** - Na hipótese do inciso III, verificado, a qualquer tempo, que a mercadoria não chegou ao destino indicado ou foi reintroduzida no mercado interno, a operação será consi- derada tributada, ficando o contribuinte obrigado a recolher o imposto relativo à saída, sem prejuízo da multa cabível.
+**§ 20** - Na hipótese do inciso III, verificado, a qualquer tempo, que a mercadoria não chegou ao destino indicado ou foi reintroduzida no mercado interno, a operação será considerada tributada, ficando o contribuinte obrigado a recolher o imposto relativo à saída, sem prejuízo da multa cabível.
 
 #### CAPÍTULO IV Das Isenções
 
@@ -119,7 +119,7 @@ XIV - a saída de produtos industrializados de origem nacional, destinados ao co
 
 **§ 18** - A isenção não dispensa o contribuinte do cumprimento das obrigações acessórias.
 
-**§ 28** - Quando a isenção do imposto depender de coniição: a ser preenchida posteriormente, não sendo esta satis- feita, o imposto será considerado devido no momento em que ocor- rer a operação. CAPITULO V Da Suspensão
+**§ 28** - Quando a isenção do imposto depender de coniição: a ser preenchida posteriormente, não sendo esta satisfeita, o imposto será considerado devido no momento em que ocorrer a operação. CAPITULO V Da Suspensão
 
 **Art. 78** - Dar-se-á a suspensção do imposto:
 
@@ -127,11 +127,11 @@ I - nas saidas de mercadorias remetidas pelo estabelecimento de produtor para es
 
 F1.8
 
-II - nas saídas de mercadorias remetidas pe lo estabelecimento de Cooperativa de Produtores, para estabe- lecimento, no Estado, da própria Cooperativa, de Cooperativa' Central ou de Federação de Cooperativas de que a Cooperativa- remetente faça parte.
+II - nas saídas de mercadorias remetidas pe lo estabelecimento de Cooperativa de Produtores, para estabelecimento, no Estado, da própria Cooperativa, de Cooperativa' Central ou de Federação de Cooperativas de que a Cooperativa- remetente faça parte.
 
 III - nas transferências de mercadorias ocor ridas no território do Estado, por ocasião e como decorrência de transformação, fusão ou incorporação de empresas; IV . nos casos em que a incidência do impos to ficar condicionada a evento futuro, na forma estabelecida' em convênios celebrados nos termos da legislação federal. Parágrafo Onico - O imposto devido pelas saí das mencionadas nos incisos I e II será recolhido pelo destina tário quando da saída subsequente, esteja esta sujeita ou não ao pagamento do tributo. CAPITULO VI Do Diferimento
 
-**Art. 89** - O Regulamento podera dispor que o lançamento e o pagamento do imposto incidente sobre a saída de determinadas mercadorias sejam diferidos para etapas posterio- res de sua comercialização. CAPITULO VII Da Alíquota
+**Art. 89** - O Regulamento podera dispor que o lançamento e o pagamento do imposto incidente sobre a saída de determinadas mercadorias sejam diferidos para etapas posteriores de sua comercialização. CAPITULO VII Da Alíquota
 
 **Art. 98** - As alíquotas do imposto serão uni - formos para todas as mercadorias nas operações internas, inter estaduais e de exportação e serão aplicadas da seguinte forma:
 
@@ -139,7 +139,7 @@ Fl.9
 
 I - nas operações internas e interestadu ais 15% ( Dezesseis por cento);
 
-II - nas operações de exportação 13% (tre ze por cento). Parágrafo Onico - Considera-se como opera ção interna a de entrada, em estabelecimento de contribuinte, de mercadoria importada do exterior pelo titular do estabele- cimento.
+II - nas operações de exportação 13% (tre ze por cento). Parágrafo Onico - Considera-se como opera ção interna a de entrada, em estabelecimento de contribuinte, de mercadoria importada do exterior pelo titular do estabelecimento.
 
 #### CAPÍTULO VIII Da Base de Cálculo
 
@@ -161,7 +161,7 @@ F1.10 e não efetuar vendas a outros comerciantes ou a industriais;
 
 IV - 75 & (setenta e cinco por cento) do pre ço de varejo citado na letra "a", nas saídas de mercadorias para estabelecimento situado em outro Estado, pertecente ao mesmo titular ou seu representante, quando concorrerem as se guintes condições:
 
-a) o preço da mercadoria for uniforme em to- do o País e a remessa for feita por esse preço;
+a) o preço da mercadoria for uniforme em todo o País e a remessa for feita por esse preço;
 
 b) a mercadoria não deva sofrer, no estabele cimento de destino, alteração de qualquer espécie, salvo rea condicionamento,
 
@@ -175,7 +175,7 @@ VIII - o valor líquido faturado, a ele não se adicionando o frete aufcrido por
 
 F1.11 tima, na saída de mercadorias para o exterior ou para empresas comerciais, que operem exclusivamente no ramo de exportação, bem como para armazéns alfandegados e entrepostos aduaneiros;
 
-IX - o preço mínimo fixado pela autoridade com petente, nas saidas de mercadorias decorrentes de operações de vendas aos encarregados na execução da política de preços míni- mos;
+IX - o preço mínimo fixado pela autoridade com petente, nas saidas de mercadorias decorrentes de operações de vendas aos encarregados na execução da política de preços mínimos;
 
 X - 10% (dez por cento) do valor da operação; na saída de móveis, máquinas, equipamen - a) tos ou veículos a motor, usados, que tenham sido adquiridos pa ra comercialização, desde que regularmente registradas as opera ções no livro competente;
 
@@ -187,7 +187,7 @@ XI - o preço das mercadorias, acrescido do va lor da prestação do serviço, n
 
 XII - o preço das mercadorias, se incidente o imposto, na prestação de serviço com fornecimento de mercadorias quando incluídos na lista prevista pela legislação federal vi gente;
 
-VIII- o valor da industrialização acrescido do preço das mercadorias empregadas pelo executor da encomenda, se for o caso, nas saídas de mercadorias em retorno ao estabeleci- mento que as remeteu para industrialização;
+VIII- o valor da industrialização acrescido do preço das mercadorias empregadas pelo executor da encomenda, se for o caso, nas saídas de mercadorias em retorno ao estabelecimento que as remeteu para industrialização;
 
 F1.12
 
@@ -195,7 +195,7 @@ XIV - o valor provável da venda futura em re lação:
 
 a) ao estoque final de mercadorias existen - tes no estabelecimento, nos casos de baixa ou cancelamento' de inscrição, quando não ocorrer transferência a outro con tribuinte;
 
-b) às mercadorias encontradas sem documenta- ção fiscal ou em estabelecimento não inscrito.
+b) às mercadorias encontradas sem documentação fiscal ou em estabelecimento não inscrito.
 
 **§ 18** - Nas operações interestaduais entre es tabelecimentos de contribuintes diferentes, quando houver ' reajuste do valor da operação depois da remessa, a diferen ça ficará sujeita ao imposto no estabelecimento de origem.
 
@@ -213,7 +213,7 @@ Fl.13
 
 **§ 58** - nas operações entre contribuintes dife rentes, quando a fixação do valor da operação depender de fa tos ou condições supervenientes à saída da mercadoria, tais como pesagens, análises, medições, classificações e apuração de despesas, o imposto será calculado inicialmente sobre valor da cotação do dia ou, na sua falta, o valor provável da operação, obtido pela estimativa do elemento desconhecido e, após o implemento deste, sobre a diferença, se houver, no es tabelecimento de origem.
 
-**§ 69** - Em caso de diferença a menor a repeti - ção do indébito fica condicionada ao prévio estorno do crédi- to pelo destinatário.
+**§ 69** - Em caso de diferença a menor a repeti - ção do indébito fica condicionada ao prévio estorno do crédito pelo destinatário.
 
 **§ 78** - O valor da operação poderá ser arbitra- do pela autoridade fiscal;
 
@@ -225,7 +225,7 @@ II - quando os documentos fiscais não represen tarem o valor real.
 
 II - no caso de veículo, quando tenham mais de 06 (seis) meses de uso ou mais de 10.000 (dez mil) quilômetros
 
-**§ 99** - O Sccretário das Finanças poderã estabe- lecer, alterar ou revogar pauta de valorcs para base de cálcu- lo do imposto incidente sobre produtos agro-pecuários, a ser o bedecida nas operações de saída de estabelecimento produtor ou nas de entrada no estabelecimento do contribuinte substituto.
+**§ 99** - O Sccretário das Finanças poderã estabelecer, alterar ou revogar pauta de valorcs para base de cálculo do imposto incidente sobre produtos agro-pecuários, a ser o bedecida nas operações de saída de estabelecimento produtor ou nas de entrada no estabelecimento do contribuinte substituto.
 
 Fl.14
 
@@ -233,9 +233,9 @@ Fl.14
 
 **Art. 11** - A base de cálculo do imposto podera ser o valor estimado das operações de que decorrerem as sai das de mercadorias, a critério do Secretário das Finanças, quando:
 
-I - se tratar de estabelecimento de funcio- namento provisório;
+I - se tratar de estabelecimento de funcionamento provisório;
 
-II - o volume e a modalidade do negócio acon selharem tratamento fiscal mais simples e econômico, e se- ja impraticavel a emissão de nota fiscal;
+II - o volume e a modalidade do negócio acon selharem tratamento fiscal mais simples e econômico, e seja impraticavel a emissão de nota fiscal;
 
 III- se tornar conveniente, para defesa de in teresse do fisco.
 
@@ -249,25 +249,25 @@ III- se tornar conveniente, para defesa de in teresse do fisco.
 
 Fl.15 CAPITULO X Do Recolhimento do Imposto
 
-**Art. 14** - Observado o princípio da não cumulativi dade, o imposto sera recolhido através de guias e documen- tos de arrecadação, na forma que dispuser o Regulamento.
+**Art. 14** - Observado o princípio da não cumulativi dade, o imposto sera recolhido através de guias e documentos de arrecadação, na forma que dispuser o Regulamento.
 
 **Art. 15** - A importância a recolher será a resul - tante do calculo do imposto incidente sobre as operações de cada periodo, deduzido:
 
 I - o valor do imposto relativo às mercadorias re cebidas no período considerado, para comercialização, inclu sive as embalagens;
 
-II - o valor do imposto relativo às matérias primas produtos intermediários e embalagens recebidos no período, pa ra emprego no processo de produção ou industrialização; Il1 - o valor dos direitos autorais, artísticos e conexos, comprovadamente pagos pelas empresas, no mesmo perío do, aos artistas e autores nacionais ou domiciliados no País, assim como a seus herdeiros e sucessores, mesmo através de en tidades que os representem, quando se tratar de empresas pro- dutoras de discos fonográficos e de outros materiais de grava ção de som; tos entrados no estabelecimento de indústria consumidora de mincrais, quando esta for contribuinte. Parágrafo Unico É facultado ao Poder Executivo deter minor que o imposto devido resulte da diferença a maior, en tro o montante do imposto relativo à operação a tributar e o
+II - o valor do imposto relativo às matérias primas produtos intermediários e embalagens recebidos no período, pa ra emprego no processo de produção ou industrialização; Il1 - o valor dos direitos autorais, artísticos e conexos, comprovadamente pagos pelas empresas, no mesmo perío do, aos artistas e autores nacionais ou domiciliados no País, assim como a seus herdeiros e sucessores, mesmo através de en tidades que os representem, quando se tratar de empresas produtoras de discos fonográficos e de outros materiais de grava ção de som; tos entrados no estabelecimento de indústria consumidora de mincrais, quando esta for contribuinte. Parágrafo Unico É facultado ao Poder Executivo deter minor que o imposto devido resulte da diferença a maior, en tro o montante do imposto relativo à operação a tributar e o
 
 Fl.16 pago na incidência anterior sobre a mesma mercadoria, nas se guintes hipoteses:
 
-I - saída de estabelecimento comercial ataca distas ou cooperativas de beneficiamento e venda em comum, de produtos agricolas em estado natural ou simplesmente benefi- ciados;
+I - saída de estabelecimento comercial ataca distas ou cooperativas de beneficiamento e venda em comum, de produtos agricolas em estado natural ou simplesmente beneficiados;
 
 II - operações realizadas por comerciantes am bulantes e por estabelecimentos de existênciá transitória.
 
 **Art. 16** - E assegurado ao contribuinte salvo disposição expressa em contrário, o direito de creditar-se ' do imposto cobrado e destacado em documento fiscal relativo' as mercadorias entradas em seu estabelecimento.
 
-**§ 19** - Sendo o imposto destacado a maior no documento fiscal, o valor do crédito não compreenderá o cor- respondente ao excesso.
+**§ 19** - Sendo o imposto destacado a maior no documento fiscal, o valor do crédito não compreenderá o correspondente ao excesso.
 
-**§ 29** - O estabelecimento que receber mercado\_ ria devolvida por particular, produtor ou qualquer pessoa ' física ou jurídica não considerada contribuinte ou não obri- gada à emissão de documentos fiscais, poderá creditar-se do imposto pago por ocasião da saída de mercadoria, na forma dis posta no Regulamento.
+**§ 29** - O estabelecimento que receber mercado\_ ria devolvida por particular, produtor ou qualquer pessoa ' física ou jurídica não considerada contribuinte ou não obrigada à emissão de documentos fiscais, poderá creditar-se do imposto pago por ocasião da saída de mercadoria, na forma dis posta no Regulamento.
 
 **Art. 17** - Não será permitida a dedução do im posto relativo as mercadorias entradas, quando;
 
@@ -287,11 +287,11 @@ VI - forem acobertadas por documentação fiscal ' falsa ou viciada.
 
 **§ 18** - Não será estornado o imposto relativo às mercadorias entradas para utilização, como matéria prima ou ma terial secundário, na fabricação ou embalagem dos produtos de que tratam os incisos I, II e III do artigo 58, observado o dis posto no parágrafo seguinte.
 
-**§ 28** - Não se aplica o disposto no parágrafo an terior, quando se tratar de matérias primas de origem animal ou vegetal que representem individualmente, mais de 50% (cinquenta por cento) do valor do produto resultante de sua industrializa- ção, casos em que o percentual de estorno dos créditos será fixado, em relação a cada produto, nos termos dos convênios para este fim celebrados.
+**§ 28** - Não se aplica o disposto no parágrafo an terior, quando se tratar de matérias primas de origem animal ou vegetal que representem individualmente, mais de 50% (cinquenta por cento) do valor do produto resultante de sua industrialização, casos em que o percentual de estorno dos créditos será fixado, em relação a cada produto, nos termos dos convênios para este fim celebrados.
 
 **§ 39** - O valor a que se refere o parágrafo anteri or será equivalente ao líquido faturado.
 
-**§ 48** - O disposto no inciso III não se aplica às entradas de mercadorias que venham a ser transferidas nos ter- mos do inciso VII do art. 59 .
+**§ 48** - O disposto no inciso III não se aplica às entradas de mercadorias que venham a ser transferidas nos termos do inciso VII do art. 59 .
 
 **Art. 18** - O Poder Executivo, tendo em vista o es tabelecido em convênio celebrado na forma prevista na legisla - ção federal poderã:
 
@@ -305,9 +305,9 @@ Fl.18 ou Documento de Arrecadação Estadual ao órgão arrecadador do local da 
 
 **Art. 20** - O recolhimento será efetuado nos pra zos fixados no Regulamento os quais poderão ser alterados pe lo Poder Executivo, na forma prevista em convênio celebrado e ratificado pelos Estados e Distrito Federal.
 
-**§ 18** - O importador de mercadorias estrangei- ras recolherá o imposto antes do desembaraço aduaneiro.
+**§ 18** - O importador de mercadorias estrangeiras recolherá o imposto antes do desembaraço aduaneiro.
 
-**§ 29** - No caso de atividade de carater eventu al ou temporário, poderá ser exigido o recolhimento antecipa- do do imposto, na forma que dispuser o Regulamento.
+**§ 29** - No caso de atividade de carater eventu al ou temporário, poderá ser exigido o recolhimento antecipado do imposto, na forma que dispuser o Regulamento.
 
 #### CAPÍTULO XII Da Restituição
 
@@ -319,9 +319,9 @@ Fl.18 ou Documento de Arrecadação Estadual ao órgão arrecadador do local da 
 
 F1.19
 
-**§ 38** - A correção monetária de que trata o pa rágrafo anterior, será efetuada trimestralmente com base na tabela em vigor na data da efetivação de restituição em moe- da corrente ou na data em que for autorizado o crédito para pagarentos futuros do imposto, conforme o caso, considerando se termo inicial o trimestre civil seguinte ao em que fica- ram apuradas a liquidez e certeza da importância a restituir.
+**§ 38** - A correção monetária de que trata o pa rágrafo anterior, será efetuada trimestralmente com base na tabela em vigor na data da efetivação de restituição em moeda corrente ou na data em que for autorizado o crédito para pagarentos futuros do imposto, conforme o caso, considerando se termo inicial o trimestre civil seguinte ao em que ficaram apuradas a liquidez e certeza da importância a restituir.
 
-**Art. 22** - A restituição das quantias referidas no artigo anterior dã lugar à restituição, na mesma proporção dos juros de mora e das penalidades pecuniárias, salvo as re- ferentes a infrações de caráter formal que não se devam repu- tar prejudicadas pela causa assecuratória da restituição. CAPITULO XIII Dos Contribuintes e Responsáveis
+**Art. 22** - A restituição das quantias referidas no artigo anterior dã lugar à restituição, na mesma proporção dos juros de mora e das penalidades pecuniárias, salvo as referentes a infrações de caráter formal que não se devam reputar prejudicadas pela causa assecuratória da restituição. CAPITULO XIII Dos Contribuintes e Responsáveis
 
 **Art. 23** - Contribuinte do imposto é o comercian te, industrial ou produtor que promova a saída da mercadoria, o que a importe do exterior, e o que a arremate em leilão ou a adquira, em concorrência promovida pelo Poder Público, quan do importada e/ou apreendida.
 
@@ -329,19 +329,19 @@ F1.19
 
 I - as sociedades civis de fins econômicos, inclusive as cooperativas que pratiquem com habitualidade ope rações relativas à circulação de mercadorias;
 
-II - as sociedades civis de fins não econômi- cos que explorem estabelecimentos industriais ou que pratiquem com habitualidade, venda de mercadorias que para esse fim ad- quirirem ou produzirem;
+II - as sociedades civis de fins não econômicos que explorem estabelecimentos industriais ou que pratiquem com habitualidade, venda de mercadorias que para esse fim adquirirem ou produzirem;
 
 III - os órgãos da administração pública direta,
 
-F1.20 as autarquias e empresas públicas federais, estaduais e munici pais, que vendam, ainda que apenas a compradores de determina- da categoria profissional ou funcional, mercadorias para esse' fim adquiridas ou produzidas;
+F1.20 as autarquias e empresas públicas federais, estaduais e munici pais, que vendam, ainda que apenas a compradores de determinada categoria profissional ou funcional, mercadorias para esse' fim adquiridas ou produzidas;
 
 IV - qualquer pessoa física ou jurídica que pratique com habitualidade operações relativas à circulação de mercadorias.
 
-**§ 29** - Considera-se contribuinte autônomo ca da estabelecimento, permanente ou temporário, de comerciante , industrial ou produtor, inclusive nos casos previstos no Regu- lamento, de veículos utilizados por aqueles no comêrcio ambu - lante.
+**§ 29** - Considera-se contribuinte autônomo ca da estabelecimento, permanente ou temporário, de comerciante , industrial ou produtor, inclusive nos casos previstos no Regulamento, de veículos utilizados por aqueles no comêrcio ambu - lante.
 
 **Art. 24** - São responsáveis pelo imposto: 1 - os transportadores;
 
-a) em relação às mercadorias que transpor- tarem sem documentação fiscal ou quando esta não satisfizer aos requisitos legais; em relação às mercadorias a que tiverem b) dado destino diverso do indicado na documentação fiscal;
+a) em relação às mercadorias que transportarem sem documentação fiscal ou quando esta não satisfizer aos requisitos legais; em relação às mercadorias a que tiverem b) dado destino diverso do indicado na documentação fiscal;
 
 II - qualquer possuidor, em relação às merca dorias que possuir na situação da letra "a", do inciso anteri or:
 
@@ -357,7 +357,7 @@ V - os arnadens gerais e os depositários a qualquer título, que receberen para
 
 VI - Os estabelecimentos comerciais e indus triais, nas aquisições de mercadorias a produtor que não for pes soa jurídica, ou não tiver escrita fiscal que o habilite ao aten dimento das obrigações tributárias, bem como nas aquisições de mercadorias a quaisquer pessoas não inscritas como contribuinte.
 
-**§ 18** - Poderá, ainda, o Poder Executivo a- tribuir a condição de contribuinte substituto aos industriais e comerciantes atacadistas, em relação às vendas efetuadas aos co- merciantes varejistas, inclusive feirantes e ambulantes.
+**§ 18** - Poderá, ainda, o Poder Executivo atribuir a condição de contribuinte substituto aos industriais e comerciantes atacadistas, em relação às vendas efetuadas aos comerciantes varejistas, inclusive feirantes e ambulantes.
 
 **§ 29** - O contribuinte substituto subroga - se em todos os direitos e obrigações do contribuinte originário.
 
@@ -379,9 +379,9 @@ I - inscrever-se na repartição fiscal, antes do início das suas atividades, n
 
 II - manter livros fiscais devidamente registra dos na repartição fiscal de seu domicilio, bem como os docu - mentos fiscais, pelo prazo previsto na legislação tributária;
 
-III- exibir ou entregar ao fisco, quando exigi- do em lei ou quando solicitado, os livros ou documentos fiscais assim como outros elementos auxiliares relacionados com a con - dição de contribuinte;
+III- exibir ou entregar ao fisco, quando exigido em lei ou quando solicitado, os livros ou documentos fiscais assim como outros elementos auxiliares relacionados com a con - dição de contribuinte;
 
-IV - comunicar à repartição fiscal, as alterações contratuais e estatutárias de interesse do fisco, bem como as mudanças de domicilio fiscal, venda ou transferência de estabe lecimento e encerramento de atividade, na forma e prazos esta- belecidos no Regulamento;
+IV - comunicar à repartição fiscal, as alterações contratuais e estatutárias de interesse do fisco, bem como as mudanças de domicilio fiscal, venda ou transferência de estabe lecimento e encerramento de atividade, na forma e prazos estabelecidos no Regulamento;
 
 V - solicitar autorização da repartição fiscal competente, quando para imprimir ou mandar imprimir documento fiscal;
 
@@ -397,7 +397,7 @@ IX - comunicar ao fisco quaisquer irregulari dades de que tiver conhecimento;
 
 X - pagar o imposto devido na forma e prazos estipulados na legislação tributária;
 
-XI - exigir de outro contribuinte, nas opera ções que com ele realizar, a exibição da ficha de inscri - ção cadastral, sob pena de responder solidariamente pelo imposto devido, calculado na forma que o Regulamento estabe lecer, se de tal descumprimento decorrer o seu não recolhi- mento no todo ou em parte.
+XI - exigir de outro contribuinte, nas opera ções que com ele realizar, a exibição da ficha de inscri - ção cadastral, sob pena de responder solidariamente pelo imposto devido, calculado na forma que o Regulamento estabe lecer, se de tal descumprimento decorrer o seu não recolhimento no todo ou em parte.
 
 XII - exibir a outro contribuinte a ficha de inscrição cadastral nas operações que com ele realizar.
 
@@ -413,13 +413,13 @@ III - as cooperativas;
 
 IV - as companhias de armazens gerais; - as empresas de transporte de mercadorias;
 
-VI - os representantes ou pessoas a eles equi- paradas;
+VI - os representantes ou pessoas a eles equiparadas;
 
 VII - as empresas de prestação de serviços, quan do estes envolverem fornecimento de mercadorias;
 
 VIlI- os leilociros e as demais pessoas naturais ou jurídicas, de direito público ou privado, que praticarem ha
 
-F1.24 bitualmente, em nome próprio ou de terceiro, operações re lativas à circulação de mercadorias. Parágrafo Unico - Se as pessoas menciona- das neste artigo mantiverem mais de um estabelecimento, em relação a cada um deles será exigida inscrição.
+F1.24 bitualmente, em nome próprio ou de terceiro, operações re lativas à circulação de mercadorias. Parágrafo Unico - Se as pessoas mencionadas neste artigo mantiverem mais de um estabelecimento, em relação a cada um deles será exigida inscrição.
 
 **Art. 28** - A inscrição poderá ser cancelada "ex-ofício", quando houver provas de infrações praticadas com dolo, fraude, simulação ou de irregularidades que carac terize crime de sonegação fiscal, na forma estabelecida pe - la Secretaria das Finanças.
 
@@ -433,11 +433,11 @@ Parágrafo Único - O Poder Executivo ooderá - instituir outros documentos fisc
 
 **Art. 31** - Nas operacões a serem realizadas no
 
-F1.25 território do Estado, com mercadorias trazidas sem destina tario certo, para comércio ambulante, por pessoa física ' ou jurídica domiciliada em outra Unidade da Federação, imoosto será calculado sobre o valor de saída das mercado- rias transportadas e recolhido no orimeiro posto de fisca- lização ou repartição fiscal por onde transitarem.
+F1.25 território do Estado, com mercadorias trazidas sem destina tario certo, para comércio ambulante, por pessoa física ' ou jurídica domiciliada em outra Unidade da Federação, imoosto será calculado sobre o valor de saída das mercadorias transportadas e recolhido no orimeiro posto de fiscalização ou repartição fiscal por onde transitarem.
 
-**§ 10** - Admitir-se-á dedução do imoosto devi do no Estado de origem, sobre o valor das mercadorias cons- tantes dos resoectivos documentos fiscais.
+**§ 10** - Admitir-se-á dedução do imoosto devi do no Estado de origem, sobre o valor das mercadorias constantes dos resoectivos documentos fiscais.
 
-**§ 20** - Para efeito de anlicação do dispos- to neste artigo, o valor de saída de mercadoria corresponde rã ao constante dos documentos fiscais de origem, de que trata o parágrafo anterior, acrescido de no mínimo 30% (trin ta por cento).
+**§ 20** - Para efeito de anlicação do disposto neste artigo, o valor de saída de mercadoria corresponde rã ao constante dos documentos fiscais de origem, de que trata o parágrafo anterior, acrescido de no mínimo 30% (trin ta por cento).
 
 **§ 30** - Se as mercadorias estiverem desaco- bertadas de documentação fiscal. exigir-se-á o imposto. cal será culado sobre o valor de saída que. se não conhecido, arbitrado na forma do § 70 do artigo 10 desta lei.
 
@@ -451,7 +451,7 @@ F1.25 território do Estado, com mercadorias trazidas sem destina tario certo, p
 
 F1.26
 
-Parágrafo Único - No caso de recusa, a fisca lização poderá lacrar os móveis ou depósitos onde possivel - mente estejam os documentos exigidos, lavrando termo desse procedimento, do qual deixará cópia com o contribuinte, soli citando de imediato, à autoridade administrativa a que esti- ver subordinado, providências para que se faça a exibição ju dicial.
+Parágrafo Único - No caso de recusa, a fisca lização poderá lacrar os móveis ou depósitos onde possivel - mente estejam os documentos exigidos, lavrando termo desse procedimento, do qual deixará cópia com o contribuinte, soli citando de imediato, à autoridade administrativa a que estiver subordinado, providências para que se faça a exibição ju dicial.
 
 **Art. 35** - O Secretário das Finanças, em casos excepcionais expressamente previstos no Regulamento, poderá submeter o contribuinte ou responsavel a regime especial de controle e fiscalização.
 
@@ -463,19 +463,19 @@ Parágrafo Único - No caso de recusa, a fisca lização poderá lacrar os móve
 
 **§ 29** - Se a prova das faltas existentes em
 
-livros ou documentos fiscais ou comerciais, ou verificada a través deles, independer de verificação da mercadoria, será feita a aprecnsão somente do documento que contiver a infra- ção ou que comprovar a sua existência.
+livros ou documentos fiscais ou comerciais, ou verificada a través deles, independer de verificação da mercadoria, será feita a aprecnsão somente do documento que contiver a infração ou que comprovar a sua existência.
 
 F1.27
 
 **Art. 37** - Havendo prova ou fundada suspeita de que as mercadorias, objetos e livros fiscais se encontram em residência particular ou em dependência de estabelecimento co mercial, industrial, produtor, profissional ou qualquer outro utilizado como moradia, tomadas as necessárias cautelas para evitar a sua remoção clandestina será promovida judicialmente a busca e apreensão se o morador ou detentor, pessoalmente in timado recusar-se a fazer a sua entrega.
 
-**Art. 38** - No caso de suspeita de estarem em si tuação irregular as mercadorias que devam ser expedidas nas estações de transportes ferroviário, rogoviário, aéreo, fluvi- al ou marítimo, serão tomadas as medidas necessárias à reten - ção dos volumes até que se proceda a verificação.
+**Art. 38** - No caso de suspeita de estarem em si tuação irregular as mercadorias que devam ser expedidas nas estações de transportes ferroviário, rogoviário, aéreo, fluvial ou marítimo, serão tomadas as medidas necessárias à reten - ção dos volumes até que se proceda a verificação.
 
 **§ 10** - No caso de ausência da fiscalização a empresa transportadora se encarregará de comunicar o fato ao órgão fiscalizador mais próximo, aquardando as providências ' legais.
 
 **§ 29** - Se a susveita ocorrer na ocasião da des carga, a empresa transportadora agira pela forma indicada no final deste artigo e no seu parágrafo 19.
 
-**Art. 39** - As mercadorias apreendidas poderão ' ser restituídas antes do julgamento definitivo do processo, a requerimento da parte, depois de sanadas as irregularidades que motivaram a aprcensão e mediante depósito, na repartição compe- tente, do valor do imposto e do máximo da multa aplicável ou prestação de fiança idônea, quando cabível, ficando retidos os espécimes necessários ao esclarecimento do processo.
+**Art. 39** - As mercadorias apreendidas poderão ' ser restituídas antes do julgamento definitivo do processo, a requerimento da parte, depois de sanadas as irregularidades que motivaram a aprcensão e mediante depósito, na repartição competente, do valor do imposto e do máximo da multa aplicável ou prestação de fiança idônea, quando cabível, ficando retidos os espécimes necessários ao esclarecimento do processo.
 
 **§ 18** - As mercadorias apreendidas que não fo - rem retiradas depois de decorrido o prazo da intimação do jul\_ gamento definitivo do procosso, que terá tramitação urgente e prioritária, considerar-se-ão abandonadas e serão vendidas em leilão na forma do Regulamento.
 
@@ -487,23 +487,23 @@ F1.28
 
 **Art. 40** - As mercadorias e os objetos apreendi dos que estiverem depositados em poder de comerciante que vier a falir, não serão arrecadados na massa, mas removidos para ou tro local a pedido do chefe da repartição arrecadadora. CAPITULO XX Das Penalidades
 
-**Art. 41** - As multas serão calculadas tomando- se como base:
+**Art. 41** - As multas serão calculadas tomando-se como base:
 
 I - o valor da Unidade Fiscal de Referência do Estado da Paraiba (UFRPB) prevista no artigo 188, desta lei, vigente no exercício em que se tenha constatado a infração;
 
-II - O valor do imposto não recolhido tempes- tivamente no todo ou em parte;
+II - O valor do imposto não recolhido tempestivamente no todo ou em parte;
 
 III - o valor do acréscimo de que trata o arti go 48 desta lei.
 
 **§ 18** - As multas serão cumulativas quando resul tarem concomitantemente do não cumprimento das obrigações tribu tárias acessória e principal.
 
-**§ 28** - o pagamento de multa não dispensa a exi- gência do imposto, quando devido, e a imposição de outras pena- lidades.
+**§ 28** - o pagamento de multa não dispensa a exigência do imposto, quando devido, e a imposição de outras penalidades.
 
 **§ 30** - As multas por descumprimento de obriga - ções acessórias poderão ser reduzidas ou canceladas pelos órgãos
 
 F1.29 julgadores administrativos, desde que fique provado que as infrações tenham sido praticadas sem dolo, má fé, fraude ou simulação e não impliquem em falta de recolhimento do impos to.
 
-**Art. 42** - A multa para a qual se adotará o critério referido no inciso III do artigo 41, é fixada em 300% do valor do acréscimo e será aplicada aos que recolhe- rem o imposto devido, fora do prazo legal, espontaneamente, sem a multa de mora correspondente.
+**Art. 42** - A multa para a qual se adotará o critério referido no inciso III do artigo 41, é fixada em 300% do valor do acréscimo e será aplicada aos que recolherem o imposto devido, fora do prazo legal, espontaneamente, sem a multa de mora correspondente.
 
 **Art. 43** - As multas para as quais se adotará o critério referido no inciso II do artigo 4l, serão as se - guintes: - de 60% (sessenta por cento): aos que, desobrigados da escrita fiscal a) e da emissão de documentos, deixarem de recolher o imposto no prazo legal;
 
@@ -511,23 +511,23 @@ b) aos que, tendo emitido os documentos fis - cais e lançado no livro próbrio 
 
 a) aos que, obrigados ao pagamento do imposto por estimativa, sonegarem documentos necessários à fixação do valor estimado do imposto;
 
-b) aos que, sujeitos a escrita fiscal não lan garem no registro de saídasas notas fiscais emitidas e deixa- rem de recolher no prazo legal, no todo ou em parte, o impos- to correspondente;
+b) aos que, sujeitos a escrita fiscal não lan garem no registro de saídasas notas fiscais emitidas e deixarem de recolher no prazo legal, no todo ou em parte, o imposto correspondente;
 
 c) aos que, deixarem de recolher o imposto em decorrência do uso antecipado de crédito fiscal;
 
-d) aos que transferirem para outros estabele- cimentos, crédito do imposto, nas hipóteses não permitidas pe la legislação tributária;
+d) aos que transferirem para outros estabelecimentos, crédito do imposto, nas hipóteses não permitidas pe la legislação tributária;
 
 e) aos que deixarem de recolher o imposto, no todo ou em parte, nas demais hipóteses não contidas neste artigo.
 
 III - de 120% (cento e vinte por cento) aos que deixarem de recolher o imposto em virtude de haver registrado, de forma incorreta, nos livros fiscais, o valor real das operações.
 
-IV - de 150% (cento e cinquenta por cento) aos que indicarem como isentas ou não tributadas, nos documentos fis- cais, as operações sujeitas ao imposto.
+IV - de 150% (cento e cinquenta por cento) aos que indicarem como isentas ou não tributadas, nos documentos fiscais, as operações sujeitas ao imposto.
 
 V - de 200% (duzentos por cento):
 
 a) aos que deixarem de emitir nota fiscal de entrada ou saída de mercadoria, ou de venda a consumidor, ou as emitirem sem observância dos requisitos legais;
 
-b) aos que entrogarem, remeterem, transporta- rem, receberem, estocarem ou depositarem mercadorias desacompa - nhadas de documentos fiscais habeis;
+b) aos que entrogarem, remeterem, transportarem, receberem, estocarem ou depositarem mercadorias desacompa - nhadas de documentos fiscais habeis;
 
 c) aos que desviarem, do seu destino, mercado rias em trânsito ou entregarem-nas sem prévia autorização do ór - gão competente a destinatário diverso do indicado no documento fiscal; d) aos que entregarem mercadorias depositadas a pessoa ou estabelecimento diverso do depositante, quando este não tenha emitido o documento fiscal correspondente;
 
@@ -539,7 +539,7 @@ F1.30-A
 
 VI - de 300% (trezentos por cento):
 
-a) aos que deixarem de recolher, na qualida- de de contribuinte substituto, o imposto retido na fonte;
+a) aos que deixarem de recolher, na qualidade de contribuinte substituto, o imposto retido na fonte;
 
 b) aos que acobertarem, mais de uma vez e com o mesmo documento fiscal, o trânsito de mercadoria;
 
@@ -549,7 +549,7 @@ d) aos que emitirem documento fiscal contendo indicações diferentes nas respec
 
 f) aos que forjarem, adulterarem oufalsifica- rem livros ou documentos fiscais ou contábeis, com a finalida de de se eximirem do pagamento do impoșto ou proporcionarem a outrén a mesma var tagem;
 
-g) aos que recebcrem mercadoria cujo documen - to fiscal de origem consigne importância inferior à do efeti- vo valor da operação ou quantidade inferior à efetivamente en trada, sobre a diferença apurada;
+g) aos que recebcrem mercadoria cujo documen - to fiscal de origem consigne importância inferior à do efetivo valor da operação ou quantidade inferior à efetivamente en trada, sobre a diferença apurada;
 
 h) aos que emitirem documento fiscal que não corresponda efetivamente a uma saída de mercadoria, a uma transmissão de propriedade desta ou ainda a uma entrada no es tabelecimento;
 
@@ -557,31 +557,31 @@ h) aos que emitirem documento fiscal que não corresponda efetivamente a uma sa�
 
 F1. 31
 
-I - de 0,5 (metade) da UFR-Pb, aos que tiverem documentos fiscais semovisto do posto de fiscalização, quan- do exigido, por cada documento não visado;
+I - de 0,5 (metade) da UFR-Pb, aos que tiverem documentos fiscais semovisto do posto de fiscalização, quando exigido, por cada documento não visado;
 
 II - de 1 (uma) UFR-Pb:
 
-a) aos que, nas operações não sujeitas ao pa- gamento do imposto, sendo legalmente obrigados a emitir nota fiscal ou outro documento de controle, não o emitirem;
+a) aos que, nas operações não sujeitas ao pagamento do imposto, sendo legalmente obrigados a emitir nota fiscal ou outro documento de controle, não o emitirem;
 
 b) aos que, sujeitos a escrita fiscal, não lan çarem as notas fiscais correspondentes às mercadorias recebi das, no livro Registro de Entradas, ressalvada a hipótesepre vista no parágrafo único deste artigo, por cada nota;
 
-c) aos que, sujeitos a escrita fiscal, deixa- rem de apresentar, no prazo legal, o DAE com saldo credor.
+c) aos que, sujeitos a escrita fiscal, deixarem de apresentar, no prazo legal, o DAE com saldo credor.
 
 III - De 3 (três) UFR-Pb:
 
 a) aos que utilizarem livros ou notas fiscais sem a prévia autenticação na repartição competente;
 
-b) aos que não fizerem a entrega da GIA ou qualquer outro documento de controle e informações econômico- fiscais, no prazo estabelecido;
+b) aos que não fizerem a entrega da GIA ou qualquer outro documento de controle e informações econômico-fiscais, no prazo estabelecido;
 
 c) aos que deixarem de comunicar à repartição fiscal o encerramento da atividade do estabelecimento;
 
-d) aos que deixarem de comunicar a transferên- cia do estabelecimento, bem como qualquer modificação ocorri da relativamente aos dados que impliquem em alteração cadas- tral;
+d) aos que deixarem de comunicar a transferência do estabelecimento, bem como qualquer modificação ocorri da relativamente aos dados que impliquem em alteração cadastral;
 
 e) aos que deixarem de comunicar à repartição competente o montante das mercadorias existentes em seu esta belecimento por ocasião do encerramento do exercício finan - ceiro, nos prazos e na forma estabelecidos no Regulamento;
 
 F1. 32
 
-f) aos que imprimirem ou mandarem imprimir no ta fiscal sem autorização da repartição competente ou em de- sacordo com a mesma.
+f) aos que imprimirem ou mandarem imprimir no ta fiscal sem autorização da repartição competente ou em desacordo com a mesma.
 
 IV - De 1, 2, 5 e 10 (uma, duas, cinco e dez ) UFR-Pb, aos que por qualquer forma embaraçarem ou iludirem a ação fiscal, ou ainda, se recusarem a apresentar livros ou ' documentos exigidos pela fiscalização, na forma estabelecida no Regulamento.
 
@@ -589,7 +589,7 @@ V - De 0,5,1,2 e 5 (metade, uma, duas e cinco) UFR-Pb, aos que infrigirem dispos
 
 VI - De 10 (dez) UFR-Pb, aos que não cumprirem as exigências relativas ao uso de máquinas registradoras. Parágrafo Unico - Não se aplicará a penalidade prevista na alínea "b" do inciso II, quando ficar provado que o contribuinte não se beneficiou, sob qualquer forma, da omis são do registro.
 
-**Art. 45** - Admitir-se-á como espontâneo, para os efeitos do artigo 48 desta lei, o pagamento efetuado dentro ' de 15 (quinze) dias contados do término do prazo normal de re colhimento do imposto se, até a data do vencimento da obriga- ção, o contribuinte apresentar à repartição arrecadadora do seu domicílio o DAE devidamente preenchido, declarando, por escrito, a impossibilidadede efetuar o pagamento do imposto de vido.
+**Art. 45** - Admitir-se-á como espontâneo, para os efeitos do artigo 48 desta lei, o pagamento efetuado dentro ' de 15 (quinze) dias contados do término do prazo normal de re colhimento do imposto se, até a data do vencimento da obrigação, o contribuinte apresentar à repartição arrecadadora do seu domicílio o DAE devidamente preenchido, declarando, por escrito, a impossibilidadede efetuar o pagamento do imposto de vido.
 
 **Art. 46** - A reincidência punir-se-á com multa acrescida de 50% (cinquenta por cento ), adicionando-se a essa pena 10% (dez por cento) da multa original a cada nova recidi va.
 
@@ -601,13 +601,13 @@ F1.33 da data em que se tornar definitiva a decisão referente à in fração an
 
 I - de 50% (cinquenta por cento) no caso de pa gamento da importância exigida, dentro de 30 (trinta) dias con tados da data do recebimento do auto de infração;
 
-II - de 40% (quarenta por cento) no caso de pa- gamento da importância exigida quando decorridos mais de
+II - de 40% (quarenta por cento) no caso de pagamento da importância exigida quando decorridos mais de
 
 (trinta) dias da data do recebimento do auto da infração;
 
 III - de 30% ( trinta por cento), no caso de pa gamento da importância exigida no prazo de 30 (trinta) dias da ciência da decisão de primeira instância. Parágrafo Unico - O disposto neste artigo não se aplica às multas previstas no inciso VI do art. 43.
 
-**Art. 48** Os que, antes de qualquer procedimen- to fiscal, procurarem espontaneamente a repartição fazendária de seu domicílio para sanar irregularidades, não sofrerão pe nalidades, salvo se se tratar de falta de lançamento ou reco- lhimento de imposto, caso em que ficarão sujeitos às multas de:
+**Art. 48** Os que, antes de qualquer procedimento fiscal, procurarem espontaneamente a repartição fazendária de seu domicílio para sanar irregularidades, não sofrerão pe nalidades, salvo se se tratar de falta de lançamento ou recolhimento de imposto, caso em que ficarão sujeitos às multas de:
 
 I - 5% (cinco por cento) do valor do imposto , se recolhido o débito dentro de 30 (trinta) días contados do tér mino do prazo previsto para o recolhimento tempestivo;
 
@@ -625,9 +625,9 @@ Parágrafo Único - Após 120 dias, contados do término do prazo previsto para 
 
 Decreto Lei n° 79/66, e legislação posterior nos termos em que determinar o Regulamento.
 
-**Art. 50** - O Estado da Paraiba manterá políti- ca de estímulos fiscais que permita incentivar a instalação , modernização e ampliação de indústrias em seu território, que consistirá em depósito no Banco do Estado da Paraiba S/A (BEP), de parte do imposto sobre circulação de mercadorias a recolher na forma estabelecida no Regulamento.
+**Art. 50** - O Estado da Paraiba manterá política de estímulos fiscais que permita incentivar a instalação , modernização e ampliação de indústrias em seu território, que consistirá em depósito no Banco do Estado da Paraiba S/A (BEP), de parte do imposto sobre circulação de mercadorias a recolher na forma estabelecida no Regulamento.
 
-**Art. 51** - O disposto no § 19 do artigo 69, a- plica-se igualmente aos casos de imunidade e não incidência.
+**Art. 51** - O disposto no § 19 do artigo 69, aplica-se igualmente aos casos de imunidade e não incidência.
 
 **Art. 52** - Do produto do imposto arrecadado na forma desta lei, 20% (vinte por conto) constituirão receita dos municípios, na forma da legislação federal. TITULO III Do Imposto Sobre a Transmissão De Pens Imoreis e de Direitos a eles Relativos
 
@@ -641,9 +641,9 @@ II - a transmissão, a qualquer título, de direitos re ais sobre imóveis, exce
 
 III - a cessão de direitos relativos à aquisição dos bens referidos nos incisos anteriores.
 
-**Parágrafo único** - Nas transmissões decorrentes de su- cessão, legítima ou testamentária, ocorre tantos fatos geradores distintos quantos sejam os herdeiros ou legatários.
+**Parágrafo único** - Nas transmissões decorrentes de sucessão, legítima ou testamentária, ocorre tantos fatos geradores distintos quantos sejam os herdeiros ou legatários.
 
-**Art. 54** - O imposto é devido, quando os bens transmi- tidos ou sobre os quais versarem os direitos cedidos se situarem no território do Estado, ainda que a mutação patrimonial decorra de ato produzido ou de sucessão aberta fora do Estado ou no 'es- trangeiro. CAFITULO II Da Imunidade
+**Art. 54** - O imposto é devido, quando os bens transmitidos ou sobre os quais versarem os direitos cedidos se situarem no território do Estado, ainda que a mutação patrimonial decorra de ato produzido ou de sucessão aberta fora do Estado ou no 'estrangeiro. CAFITULO II Da Imunidade
 
 **Art. 55** - são imunes ao imposto as transmissões de bos e direitos referidos nesta lei ao patrimônio: !\
 
@@ -655,9 +655,9 @@ II - de templos de qualquer culto;
 
 III - de partidos políticos;
 
-IV - de instituições de educação ou de assistência so- cial, observados os requisitos legais.
+IV - de instituições de educação ou de assistência social, observados os requisitos legais.
 
-**§ 18** - O disposto nos incisos III e IV deste artigo é subordinado à observância dos seguintes requisitos pelas entida- des neles referidas:
+**§ 18** - O disposto nos incisos III e IV deste artigo é subordinado à observância dos seguintes requisitos pelas entidades neles referidas:
 
 I - não distribuirem qualquer parcela do seu patrimônio ou de suas rendas, a título de lucro ou participação no seu resul tado;
 
@@ -679,9 +679,9 @@ IV - ocorrer a transmissão do dominio direto e da nua-propriedade.
 
 **Art. 57** - O disposto nos incisos I e II do ar tigo anterior, não se aplica quando a pessoa jurídica adqui rente tiver como atividade preponderante a venda ou a loca\_ ção de propriedade imobiliária ou a cessão de direitos rela tivos à sua aquisição.
 
-**§ 19** - Considera-se caracterizada a atividade preponderante referida neste artigo quando mais de 50% (cin- quenta por cento) da receita operacional da pessoa jurídica adquirente, nos 2 (dois) anos anteriores e nos 2 (dois) anos subsequentes à aquisição, decorrer de transações mencionadas neste artigo.
+**§ 19** - Considera-se caracterizada a atividade preponderante referida neste artigo quando mais de 50% (cinquenta por cento) da receita operacional da pessoa jurídica adquirente, nos 2 (dois) anos anteriores e nos 2 (dois) anos subsequentes à aquisição, decorrer de transações mencionadas neste artigo.
 
-**§ 28** - Se a pessoa jurídica adquirente inici- ar suas atividades após a aquisição, ou menos de 2 (dois) a- nos antes dela, apurar-se-á a preponderância referida no pa ragrafo anterior, levando em conta os 3 (três) primeiros anos seguintes à data da aquisição.
+**§ 28** - Se a pessoa jurídica adquirente iniciar suas atividades após a aquisição, ou menos de 2 (dois) anos antes dela, apurar-se-á a preponderância referida no pa ragrafo anterior, levando em conta os 3 (três) primeiros anos seguintes à data da aquisição.
 
 **§ 39** - Verificada a preponderância da ativida" de referida neste artigo tornar-se-á devido o imposto nos ter mos da lei vigente à data da aquisição, sobre o valor do bem ou direito nessa data.
 
@@ -705,7 +705,7 @@ título oneroso;
 
 III- 28 (dois por cento) nas transmissões a título oratuito.
 
-**Parágrafo único** - A líquota fixada no inciso I a- plica-se apenas à parcela financiada pelo Sistema Financeiro de Habitação, ficando a parcela restante sujeita à alíquota estabe- lecida no inciso II • CAPITULO VI Da Base de Cálculo
+**Parágrafo único** - A líquota fixada no inciso I aplica-se apenas à parcela financiada pelo Sistema Financeiro de Habitação, ficando a parcela restante sujeita à alíquota estabelecida no inciso II • CAPITULO VI Da Base de Cálculo
 
 **Art. 60** - A base de cálculo do imposto é o valor venal dos bens ou direitos no momento da transmissão ou cessão, segundo a estimativa fiscal aceita pelo contribuinte.
 
@@ -719,7 +719,7 @@ f1.39
 
 **Art. 62** - Nos casos abaixo especificados, base de cálculo será:
 
-I - na transmissão por sucessão legítima ou testamentária, o valor venal dos bens ou direitos, no momen- to da avaliação do inventário ou do arrolamento, deduzido: o valor das custas devidas, inclusive a a) taxa judiciária; o valor dos honorários de advogados contra b) inventariante e homologado pelo Juiz; tado pelo
+I - na transmissão por sucessão legítima ou testamentária, o valor venal dos bens ou direitos, no momento da avaliação do inventário ou do arrolamento, deduzido: o valor das custas devidas, inclusive a a) taxa judiciária; o valor dos honorários de advogados contra b) inventariante e homologado pelo Juiz; tado pelo
 
 II - na arrematação ou leilão e na adjudicação de bens penhorados o valor da avaliação judicial para a primei ra ou única praça ou o preço pago, se este for maior;
 
@@ -733,13 +733,13 @@ IV - na transmissão de domínio útil, o valor venal do imovel aforado; - na in
 
 F1. 40 forme dispuser o Regulamento. CAPITULO VIII Do Local, Prazo e Forma de Pagamento
 
-**Art. 64** - O pagamento do imposto far-se-á junto ás re- partições arrecadadoras ou à rede bancária credenciada, no muni- cípio onde estiver localizado o imóvel.
+**Art. 64** - O pagamento do imposto far-se-á junto ás repartições arrecadadoras ou à rede bancária credenciada, no município onde estiver localizado o imóvel.
 
 **§ 18.** Quando não houver repartição arrecadadora ou es tabelecimento bancário credenciado no município de localização do imóvel, o imposto será pago junto à repartição a que estiver ju- risdicionando o município.
 
-**§ 29** - No caso de localização do imóvel em mais de um município, o imposto será recolhido naquele onde ficar localiza- da a maior parte do imóvel.
+**§ 29** - No caso de localização do imóvel em mais de um município, o imposto será recolhido naquele onde ficar localizada a maior parte do imóvel.
 
-**Art. 65** - O imposto será recolhido no prazo e na forma que o Regulamento dispuser, observadas as disposições da lei ci- vil, no que forem aplicâveis.
+**Art. 65** - O imposto será recolhido no prazo e na forma que o Regulamento dispuser, observadas as disposições da lei civil, no que forem aplicâveis.
 
 **Art. 66** - O comprovante do pagamento do imposto estará sujeito a revalidação quando a transmissão da propriedade ou dos direitos a ela relativos não se efetivar dentro de 90 ( noventa) dias, contados da data de sua emissão. CAPITULO IX Da Restituição
 
@@ -749,13 +749,13 @@ I - não se cfetivar o ato ou contrato sobre que se ti ver pago;
 
 F1. 41
 
-II - for declarada, por decisão judicial, transita- da em julgado, a nulidade do ato ou contrato sobre que se ti- ver pago;
+II - for declarada, por decisão judicial, transitada em julgado, a nulidade do ato ou contrato sobre que se tiver pago;
 
 III - for posteriormente reconhecida a não incidên - cia ou o direito à isenção;
 
 IV - houver sido recolhido a maior.
 
-**Parágrafo único** - Nos casos de retrovenda e de com- pra e venda clausulada com pacto de melhor comprador, a volta' dos bens ao domínio do alienante não importa em direito à res~ tituição do imposto originalmente pago.
+**Parágrafo único** - Nos casos de retrovenda e de compra e venda clausulada com pacto de melhor comprador, a volta' dos bens ao domínio do alienante não importa em direito à res~ tituição do imposto originalmente pago.
 
 #### CAPÍTULO X Do contribuinte e do responsável
 
@@ -787,13 +787,13 @@ II - de 100% (cem por cento) do valor do imposto, ocorrendo a falta ou inexatid�
 
 Fl. 43 Parágrafo Unico - A reincidência punir-se-á com a multa majorada de 100% (cem por cento).
 
-**Art. 72** - O serventuário ou funcionário do Fisco' que não observar os dispositivos legais e regulamentares re- lativos ao imposto, concorrendo de qualquer modo para o seu não pagamento, ficará sujeito às mesmas penalidades estabele cidas para os contribuintes, devendo ser notificado para o recolhimento da multa, sem prejuízo do processo criminal ou administrativo cabíveis. CAPITULO XIII Disposições Gerais
+**Art. 72** - O serventuário ou funcionário do Fisco' que não observar os dispositivos legais e regulamentares relativos ao imposto, concorrendo de qualquer modo para o seu não pagamento, ficará sujeito às mesmas penalidades estabele cidas para os contribuintes, devendo ser notificado para o recolhimento da multa, sem prejuízo do processo criminal ou administrativo cabíveis. CAPITULO XIII Disposições Gerais
 
-**Art. 73** - As cartas precatorias de outros Estados, para avaliação de bens situados na Paraíba, não serão devol- vidas sem pagamento do imposto de transmissão devido.
+**Art. 73** - As cartas precatorias de outros Estados, para avaliação de bens situados na Paraíba, não serão devolvidas sem pagamento do imposto de transmissão devido.
 
 **Art. 74** - O instrumento de compromisso de compra e venda de terreno ou de fração ideal deste, bem como de ces são dos respectivos direitos, cumulado com o de construção, por empreitada de lavor e materiais deve ser exibido à Fazen da, antes de iniciada a obra contratada.
 
-Parágrafo Único - Na falta de cumprimento da for- malidade prevista neste artigo, a base de cálculo do imposto incluirá o valor venal de construção no estado em que se en- contrar, no momento do pagamento do tributo. TITULO IV Da Taxa de Utilização de Serviços Públicos CAPITULO I Da Incidência
+Parágrafo Único - Na falta de cumprimento da formalidade prevista neste artigo, a base de cálculo do imposto incluirá o valor venal de construção no estado em que se encontrar, no momento do pagamento do tributo. TITULO IV Da Taxa de Utilização de Serviços Públicos CAPITULO I Da Incidência
 
 F1. 44
 
@@ -803,13 +803,13 @@ I - utilizados pelo contribuinte:
 
 a) efetivamente, quando, por ele usufruidos a qual quer título;
 
-b) potencialmente, quando, sendo de utilização com pulsória, sejam postos à sua disposição mediante atividade ad- ministrativa em efetivo funcionamento;
+b) potencialmente, quando, sendo de utilização com pulsória, sejam postos à sua disposição mediante atividade administrativa em efetivo funcionamento;
 
-II - específicos, quando possam ser destacados em unidades autônomas de intervenção, de utilidade ou de necessi- dade pública;
+II - específicos, quando possam ser destacados em unidades autônomas de intervenção, de utilidade ou de necessidade pública;
 
 III - divisíveis, quando suscetíveis de utilização , separadamente, por parte de cada usuário. CAPITULO II Das Isenções
 
-**Art. 76** - São isentos da Taxa de Utilização de Ser- viços Públicos os atos e documentos relativos:
+**Art. 76** - São isentos da Taxa de Utilização de Serviços Públicos os atos e documentos relativos:
 
 I - às finalidades escolares, militares, ou eleito rais;
 
@@ -829,7 +829,7 @@ VII - aos interesses dos partidos políticos e de templos de qualquer culto.
 
 #### CAPÍTULO III Da AlÍquotas e da Base de Cálculo
 
-**Art. 77** - A Taxa de Utilização de Serviços Públi - cos serã cobrada de acordo com a alíquotas constantes da Tabe- la "A", e terá como base de cálculo o valor da UFR-Pb prevista no artigo 188 desta lei, vigente no exercício de ocorrência do fato gerador. CAPITULO IV Da forma de Paqamento
+**Art. 77** - A Taxa de Utilização de Serviços Públi - cos serã cobrada de acordo com a alíquotas constantes da Tabela "A", e terá como base de cálculo o valor da UFR-Pb prevista no artigo 188 desta lei, vigente no exercício de ocorrência do fato gerador. CAPITULO IV Da forma de Paqamento
 
 **Art. 78** - A Taxa de Utilização de Serviços será re colhida através de guia em estabelecimento bancario autorizado ou repartição arrecadadora, a critério da Secretaria das Finan ças. CAPITULO V Do Prazo de Pagamento momento da ocor
 
@@ -843,37 +843,37 @@ VII - aos interesses dos partidos políticos e de templos de qualquer culto.
 
 **Art. 82** - A falta de pagamento da Taxa de Utilização de Servicos Públicos, bem como seu pagamento insuficiente. im- plicarã na aplicação da multa de 100% (cem por cento) sobre o valor deixado de recolher.
 
-**Art. 83** - O servidor público, inclusive o serventuá rio de ofício, que prestar o servico ou formalizar o ato tribu- tável, sem o pagamento da taxa devida, responderá solidariamen- te com o sujeito passivo da obrigação tributária, inclusive pe la multa, sem prejuízo do prcesso administrativo cabível.
+**Art. 83** - O servidor público, inclusive o serventuá rio de ofício, que prestar o servico ou formalizar o ato tributável, sem o pagamento da taxa devida, responderá solidariamente com o sujeito passivo da obrigação tributária, inclusive pe la multa, sem prejuízo do prcesso administrativo cabível.
 
 F1.47. TITULO V Da Contribuição de Melhoria
 
-**Art. 84** - A Contribuição de Melhoria tem como fato gerador a construção de obra pública de que decorra valoriza- ção imobiliãria, direta ou indiretamente, observadas as normas da legislação federal especifica e de conformidade com o dis- posto em Regulamento. CAPITULO I Da Não Incidência
+**Art. 84** - A Contribuição de Melhoria tem como fato gerador a construção de obra pública de que decorra valorização imobiliãria, direta ou indiretamente, observadas as normas da legislação federal especifica e de conformidade com o disposto em Regulamento. CAPITULO I Da Não Incidência
 
-**Art. 85** - A Contribuição de Melhoria não incide so- bre a valorização dos imôveis que constituam patrimônio: 1) da União, Estados, Municipios e demais Pessoas jurídicas de direito público interno;
+**Art. 85** - A Contribuição de Melhoria não incide sobre a valorização dos imôveis que constituam patrimônio: 1) da União, Estados, Municipios e demais Pessoas jurídicas de direito público interno;
 
 II - de partidos volíticos:
 
 III - de templos de qualquer culto;
 
-IV - de instituiçõcs de cducação e assistência soci al, devidamente reconhecidas, observados os requisitos previs- tos em Regulamento. CAPITULO IJ Do Lançamento e da Cobrança
+IV - de instituiçõcs de cducação e assistência soci al, devidamente reconhecidas, observados os requisitos previstos em Regulamento. CAPITULO IJ Do Lançamento e da Cobrança
 
 **Art. 86** - O Regulamento fixará os critérios, os 11 mitos e as formas de lançamento e cobrança da Contribuição de
 
-- 48 Melhoria, a ser exigida de cada proprietário de imóvel, para fa- zer face ao custo de obras públicas de que decorra a valorização imobiliãria, tendo como limite total a despesa realizada e, como limite individual, o acréscimo de valor que da obra resultar ca- da imóvel beneficiado. TITULO III Dos Contribuintes e Responsáveis
+- 48 Melhoria, a ser exigida de cada proprietário de imóvel, para fazer face ao custo de obras públicas de que decorra a valorização imobiliãria, tendo como limite total a despesa realizada e, como limite individual, o acréscimo de valor que da obra resultar cada imóvel beneficiado. TITULO III Dos Contribuintes e Responsáveis
 
 **Art. 87** - A Contribuição de Melhoria será cobrada do proprietário do imóvel ao tempo de seu lançamento, si tuado na área beneficiada direta ou indiretamente pela obra.
 
 **§ 10** - Nos casos de enfiteuse a Contribuí- ção da Melhoria será cobrada do enfiteuta.
 
-**§ 28** - Os bens indivisos serão considera - dos como pertencentes a um só proprietário e aquele que for lan- çado terá direito de exigir dos condôminos as parcelas que lhes couberem.
+**§ 28** - Os bens indivisos serão considera - dos como pertencentes a um só proprietário e aquele que for lançado terá direito de exigir dos condôminos as parcelas que lhes couberem.
 
 **Art. 88** - São solidariamente responsáveis pelo pagamento da Contribuição de Melhoria os adquirentes e su - cessores, a qualquer título, do domínio do imóvel. CAPITULO IV Das Penalidades
 
-**Art. 89** - O atraso no pagamento da Contri- buição de Melhoria fixada no lançamento sujeítará o contribuinte ou responsável à multa de 3% (três por cento) por mês de atraso , até o limite de 100% (cem por cento). TITULO VI CAPITULO ONICO Da Correção Monetária
+**Art. 89** - O atraso no pagamento da Contribuição de Melhoria fixada no lançamento sujeítará o contribuinte ou responsável à multa de 3% (três por cento) por mês de atraso , até o limite de 100% (cem por cento). TITULO VI CAPITULO ONICO Da Correção Monetária
 
 **Art. 90** - Os débitos decorrentes do não recolhi-
 
-F1.49 mento de tributos no prazo legal, terão seu valor corrigido em função da variação do poder aquisitivo da moeda, segundo coeficientes fixados pelo órgão federal competente e adota- dos para correção dos débitos fiscais federais.
+F1.49 mento de tributos no prazo legal, terão seu valor corrigido em função da variação do poder aquisitivo da moeda, segundo coeficientes fixados pelo órgão federal competente e adotados para correção dos débitos fiscais federais.
 
 **Art. 91** - A correção monetária será efetuada com base na tabela em vigor na data da efetiva liquidação do débito, considerando-se termo inicial o trimestre civil se - guinte ao em que houver expirado o prazo normal para recolhi mento do tributo.
 
@@ -909,7 +909,7 @@ F1.51. meça pela instauração do procedimento contencioso tributa rio e termin
 
 **Art. 100** - A instrução do processo compete às Repartições Fazendárias.
 
-**Art. 101** - Os prazos processuais serão con tinuos, excluindo-se na contagem o dia do início e incluin- do-se o do vencimento. Parágrafo Onico - Os prazos só se iniciam ou vencem em dia de expediente normal na ropartição em que cor ra o processo ou deva ser praticado o ato.
+**Art. 101** - Os prazos processuais serão con tinuos, excluindo-se na contagem o dia do início e incluindo-se o do vencimento. Parágrafo Onico - Os prazos só se iniciam ou vencem em dia de expediente normal na ropartição em que cor ra o processo ou deva ser praticado o ato.
 
 **Art. 102** - A inobservância dos prazos destina dos a instrução, movimentação e julgamento de processos res ponsabilizará disciplinarmente o funcionário culpado, mas não acarretara a nulidade do procedimento fiscal.
 
@@ -919,11 +919,11 @@ I - a declaração de inconstitucionalidade;
 
 II - a aplicação de equidade.
 
-**Art. 104** - As ações propostas contra a Fa zenda Estadual, sobre matéria tributária, inclusive manda- dos de segurança contra atos de autoridades estaduais, nao prejudicarão o julgamento dos respectivos processos adminis trativos. tributários. Parágrafo Onico - Na ocorrência disposto
+**Art. 104** - As ações propostas contra a Fa zenda Estadual, sobre matéria tributária, inclusive mandados de segurança contra atos de autoridades estaduais, nao prejudicarão o julgamento dos respectivos processos adminis trativos. tributários. Parágrafo Onico - Na ocorrência disposto
 
 F1.52 neste artigo, a Procuradoria competente poderá requisitar cópias dos autos ou peças fiscais para exame, orientação' e instrução da defesa cabível.
 
-**Art. 105** - Constatada no processo adminis trativo tributário a ocorrência de crime de sonegação fis cal, os elementos comprobatórios da infração penal serão remetidos ao Ministério Público, para o procedimento cri- minal cabível, independentemente da execução do crédito ' tributário apurado.
+**Art. 105** - Constatada no processo adminis trativo tributário a ocorrência de crime de sonegação fis cal, os elementos comprobatórios da infração penal serão remetidos ao Ministério Público, para o procedimento criminal cabível, independentemente da execução do crédito ' tributário apurado.
 
 **Art. 106** - Nenhum processo por infração a legislação tributária será arquivado senão após decisão final proferida na orbita administrativa, nem sobrestado, sal vo caso legalmente previsto.
 
@@ -933,7 +933,7 @@ F1.52 neste artigo, a Procuradoria competente poderá requisitar cópias dos aut
 
 I - o auto de infração, se a falta for apu rada polo serviço externo da fiscalização;
 
-II - a representação, se a falta for apura- da pelo serviço interno da fiscalização. Parágrafo Onico - A peça básica obedecerá as exigências e requisitos previstos no Regulamento.
+II - a representação, se a falta for apurada pelo serviço interno da fiscalização. Parágrafo Onico - A peça básica obedecerá as exigências e requisitos previstos no Regulamento.
 
 ##### SEÇÃO I Do Início do Procedimento procedimen
 
@@ -947,13 +947,13 @@ II - com a lavratura de termo de apreensão de mercadorias e documentos fiscais 
 
 III- com a lavratura de auto de infração ou de representação;
 
-IV - com qualquer outro ato escrito de servi - dor fazendário, próprio de sua atividade funcional especí- fica, a partir de quando o fiscalizado for cientificado.
+IV - com qualquer outro ato escrito de servi - dor fazendário, próprio de sua atividade funcional específica, a partir de quando o fiscalizado for cientificado.
 
 **§ 19** - O início do procedimento alcança todos aqueles que estejam diretamente envolvidos nas infrações ' porventura apuradas no decorrer da ação fiscal, e somente abrange os atos que lhe forcm antcriores.
 
 **§ 28** - Os trabalhos deverão ser concluídos no prazo estabelecido no Regulamento.
 
-**Art. 109** - A lavratura de auto de infração de represcntação é de competência exclusiva dos Agentes Fis cais da Fazenda Estadual com exercício nas repartições fis cais, conforme as infrações sejam apuradas no serviço exter no ou interno de fiscalização, na forma do Regulamento. Parágrafo Unico - As incorreções ou omissões não acarretam a nulidade do processo quando dele constarem ele- mentos suficientes para determinar com segurança a natureza da infração e a pessoa do infrator.
+**Art. 109** - A lavratura de auto de infração de represcntação é de competência exclusiva dos Agentes Fis cais da Fazenda Estadual com exercício nas repartições fis cais, conforme as infrações sejam apuradas no serviço exter no ou interno de fiscalização, na forma do Regulamento. Parágrafo Unico - As incorreções ou omissões não acarretam a nulidade do processo quando dele constarem elementos suficientes para determinar com segurança a natureza da infração e a pessoa do infrator.
 
 **Art. 110** - O sujeito passivo terá ciência da la da representação: vratura do auto ou
 
@@ -961,7 +961,7 @@ I - pessoalmento, mediante entrega de cópia da pola luvrada, contra recilo nos 
 
 F1.54
 
-II - por via postal, com aviso de recepção (AR), quando, a critério do autor do procedimento fiscal, tiver ha- vido obstáculo à ciência na forma do inciso anterior;
+II - por via postal, com aviso de recepção (AR), quando, a critério do autor do procedimento fiscal, tiver havido obstáculo à ciência na forma do inciso anterior;
 
 III - por Edital, afixado na repartição prepara dora ou publicado no Diário Oficial do Estado. Parágrafo Unico - A assinatura e o recebimento da peça fiscal não implicam em confissão da falta arguída.
 
@@ -981,7 +981,7 @@ III- o rocobimento das petições de reclamação e de recurso e a anexação de
 
 IV - a determinação de diligêncins ou exatos e o cumprimento dos ordénados pelasautoridades julgadoras;
 
-V - o encaminhamento do processo às autorida- des julgadors.
+V - o encaminhamento do processo às autoridades julgadors.
 
 F1.55
 
@@ -991,7 +991,7 @@ F1.55
 
 **Art. 114** - Antes ou depois de apresentada defe sa, havendo diligências ou exames a realizar, serão eles de terminados pela repartição preparadora, de ofício ou a pedi do do autor do procedimento ou do acusado.
 
-**Art. 115** - A solicitação e concessão de exames ou diligências, bem como os prazos para realização dos mes- mos serão disciplinados pelo Regulamento. SECÃO IV Da Defesa
+**Art. 115** - A solicitação e concessão de exames ou diligências, bem como os prazos para realização dos mesmos serão disciplinados pelo Regulamento. SECÃO IV Da Defesa
 
 **Art. 116** - A defcsa comprcende qualquer manifes tação do contribuinte com vistas a, dentro dos princípios le gais reclamar, impugnar ou opor cmbargos à concretização de exigôncia fiscal, medianto processo, inclusive o recurso. Parágrafo Onico - Entende-se por reclamação a petição reclamatória contra o lançamento do crédito tributá rio.
 
@@ -999,7 +999,7 @@ F1.55
 
 Fl.56
 
-**Art. 118** - Quando, no decorrer da ação fiscal, se in dicar como responsável pela falta pessoa diversa da que figure no auto ou na representação ou forem apurados no vos fatos envolvendo o autuado ou outras pessoas, ser - lhes-a marcado igual prazo para defesa no mesmo processo. Paragrafo Unico - Do mesmo modo proceder-se- a sempre que, para elucidação de faltas se tenham de subme- ter à verificação ou exames técnicos, documentos, livros, objetos ou mercadorias a que se referir o processo.
+**Art. 118** - Quando, no decorrer da ação fiscal, se in dicar como responsável pela falta pessoa diversa da que figure no auto ou na representação ou forem apurados no vos fatos envolvendo o autuado ou outras pessoas, ser - lhes-a marcado igual prazo para defesa no mesmo processo. Paragrafo Unico - Do mesmo modo proceder-se- a sempre que, para elucidação de faltas se tenham de submeter à verificação ou exames técnicos, documentos, livros, objetos ou mercadorias a que se referir o processo.
 
 **Art. 119** - Na reclamação, o contribuinte alegara por escrito, toda a matéria que entender útil, indicando ou requerendo as provas que pretende produzir e juntando desde logo as que constarem de documentos.
 
@@ -1027,9 +1027,9 @@ F1.57
 
 **Art. 124** - Findo o prazo da intimação, sem pa gamento do débito nem apresentação da reclamação, o funcionário responsavel certificará o não recolhimento, providenciará a la vratura do termo de revelia e cncaminhará os autos à autoridade preparadora, para cumprimento do disposto no artiqo anterior.
 
-**Art. 125** - O recurso apresentado intempestiva- mente será arquivado, não se tomando conhecimento dos seus ter mos.
+**Art. 125** - O recurso apresentado intempestivamente será arquivado, não se tomando conhecimento dos seus ter mos.
 
-**§ 18** - E facultado à parte, dentro dos 10 (dez) primciros dias que se seguirem no da ciência do despacho que de- terminou o arquivamento do recurso, agravar ao Conselho, de Recur sos Fiscais para reparação de erro na contagem do prazo de recur SO .
+**§ 18** - E facultado à parte, dentro dos 10 (dez) primciros dias que se seguirem no da ciência do despacho que determinou o arquivamento do recurso, agravar ao Conselho, de Recur sos Fiscais para reparação de erro na contagem do prazo de recur SO .
 
 F1.58
 
@@ -1041,7 +1041,7 @@ F1.58
 
 **Art. 127** - A decisão de primeira instância será proferida nos prazos estabelecidos no Regulamento e conterá:
 
-I - o relatório, que será uma síntese do proces- sO;
+I - o relatório, que será uma síntese do processO;
 
 II - os fundamentos de fato e de direito.
 
@@ -1063,7 +1063,7 @@ F1.59
 
 **§ 20** - Na hipótese do parágrafo anterior, o recor rente sob pena de perempção do recurso, deverá pagar, no prazo' deste artigo, a parte não litigiosa.
 
-**Art. 130** - O recurso será interposto por petição escrita, dirigida ao Conselho de Recursos Fiscais e entregue na Repartição preparadora do processo que, após ouvido o autor do procedimento sobre as razões oferecidas, o remeterá no prazo es tabelecido no Regulamento. Parágrafo Onico - É vedado reunir em uma só peti- ção recursos referentes a mais de uma decisão, ainda que versan do sobre o mesmo assunto e alcançando o mesmo contribuinte.
+**Art. 130** - O recurso será interposto por petição escrita, dirigida ao Conselho de Recursos Fiscais e entregue na Repartição preparadora do processo que, após ouvido o autor do procedimento sobre as razões oferecidas, o remeterá no prazo es tabelecido no Regulamento. Parágrafo Onico - É vedado reunir em uma só petição recursos referentes a mais de uma decisão, ainda que versan do sobre o mesmo assunto e alcançando o mesmo contribuinte.
 
 **Art. 131** - Se dentro do prazo legal, não for apre sentada a petição de recurso, será feita declaração nesse sen tido, na qual se mencionará o número de dias contados a partir' da ciência da intimação, seguindo o processo os trâmites legais, observado o prazo do § 18 do artigo 125.
 
@@ -1081,15 +1081,15 @@ II - houver nos autos prova de recolhimento do tributo e/ou penalidades exigidos
 
 III - o cancelamento do feito fiscal tiver por fundamento disposição expressa em lei que importe em remissão do crédito tributário, ou anistia da pena discutida.
 
-**§ 29** - o recurso de ofício será manifestado me- diante declaração na própria decisão, devendo o autor do pro cedimento ser ouvido sobre os fundamentos da sentença, na for ma e prazo previstos no Regulamento.
+**§ 29** - o recurso de ofício será manifestado mediante declaração na própria decisão, devendo o autor do pro cedimento ser ouvido sobre os fundamentos da sentença, na for ma e prazo previstos no Regulamento.
 
-**Art. 133** - Sempre que, fora dos casos previstos no § 10 do artigo anterior, deixar de ser interposto recurso de ofício, cumpre ao funcionário que iniciou o processo ou seu substituto designado para contestar a reclamação, comuni- car a omissão à autoridade imediatamente superior, a fim de que esta providencie saná-la.
+**Art. 133** - Sempre que, fora dos casos previstos no § 10 do artigo anterior, deixar de ser interposto recurso de ofício, cumpre ao funcionário que iniciou o processo ou seu substituto designado para contestar a reclamação, comunicar a omissão à autoridade imediatamente superior, a fim de que esta providencie saná-la.
 
 ##### SEÇÃO IX Do Julgamento em Scgunda Instânc
 
 **Art. 134** - O julgamento cm segunda Instância , far-se-á pelo Conselho de Recursos Fiscais, cujas decisões são definitivas e irrecorríveis por parte do sujeito passivo.
 
-**Art. 135** - As decisões scrão tomadas por maio- ria, cabendo ao Presidente, em matéria de voto, apenas o de qualidade.
+**Art. 135** - As decisões scrão tomadas por maioria, cabendo ao Presidente, em matéria de voto, apenas o de qualidade.
 
 **Art. 136** - Será facultada a sustentação oral do recurso perante o Conselho de Recursos Fiscais, na forma do Regimento Interno.
 
@@ -1101,13 +1101,13 @@ F1.61 sos Fiscais, contrárias à Fazenda Estadual, haverá recurso de ofício, 
 
 **Art. 139** - Os acórdãos do Conselho de Recur sos Fiscais serão publicados no órgão da imprensa oficial do Estado.
 
-**Art. 140** - A intimação ãs partes, da decisão do Conselho de Recursos Fiscais, far-se-á através da reparti - ção preparadora do processo, de acordo com o disposto no arti- go 110 e incisos.
+**Art. 140** - A intimação ãs partes, da decisão do Conselho de Recursos Fiscais, far-se-á através da reparti - ção preparadora do processo, de acordo com o disposto no artigo 110 e incisos.
 
 ##### SEÇÃO X Da Instância Especial
 
 **Art. 141** " A instância especial é exercida pe lo Secretário das Finanças, no julgamento de processos oriundos do Conselho de Recursos Fiscais. conforme disoñe o artigo 138./38 Parágrafo Onicio - Em casos de avocação, instância especial supre as anteriores.
 
-**Art. 142** - As propostas de aplicação de equi- dáde apresentadas pelo Conselho de Recursos Fiscais atenderão as características pessoais ou materiais da espécie julgada e serão restritas à dispensa total ou parcial da penalidade pecu- niária, nos casos em que não houver reincidência nem sonegação, fraude ou conluio. :
+**Art. 142** - As propostas de aplicação de equi- dáde apresentadas pelo Conselho de Recursos Fiscais atenderão as características pessoais ou materiais da espécie julgada e serão restritas à dispensa total ou parcial da penalidade pecuniária, nos casos em que não houver reincidência nem sonegação, fraude ou conluio. :
 
 ##### SEÇÃO XI Da Execução das Decisões
 
@@ -1127,7 +1127,7 @@ III - de instância especial. Parágrafo Onico - Serão também definitivas as d
 
 **Art. 146** - A DIvida Ativa regularmente inscrita goza de presunção de certeza e liquidez e tem o efeito de prova pré-constituída. Parágrafo Onico - A presunção a que se refere es te artigo é relativa, ficando a cargo dó sujeito passivo ou de terceiros, a que aproveite, o ônus de ilidi-la por pro va inequivoca.
 
-**Art. 147** - No caso de apreensão de mercadorias a exccução far-se-á pela venda do produto em leilão, na for- ma regulamentar.
+**Art. 147** - No caso de apreensão de mercadorias a exccução far-se-á pela venda do produto em leilão, na forma regulamentar.
 
 **Art. 148** - Exccutada a decisão, o processo consi derar-se-a findo administrativamente.
 
@@ -1141,7 +1141,7 @@ F1.63
 
 **Art. 150** - A consulta será formulada, mediar peti ção escrita, ao Diretor do Departamento da Receita, através da repartição preparadora do domicílio fiscal do consulente, devendo indicar, claramente, se versa sobre hipótese em re lação à qual já se verificou ou não a ocorrência do fato gera dor.
 
-**Art. 151** - As consultas serão decididas em primeira instância, pelo Diretor do Departamento da Receita, que profe rirá o despacho e o encaminhará à repartição preparadora do domicilio do consulente, onde este será cientificado pessoal- mente, por correspondência com aviso de recepção ou por edi- tal.
+**Art. 151** - As consultas serão decididas em primeira instância, pelo Diretor do Departamento da Receita, que profe rirá o despacho e o encaminhará à repartição preparadora do domicilio do consulente, onde este será cientificado pessoalmente, por correspondência com aviso de recepção ou por edital.
 
 **Art. 152** - Das decisões proferidas em primeira ins tância, caberá recurso para o Conselho de Recursos Fiscais: 1 - de ofício, no despacho decisório, quando a de cisão for favorável ao consulente; de 1I - voluntário, com efeito suspensivo, dentro 30 (trinta) dias, contados da data cm que o consulente tomou ciência da decisão.
 
@@ -1159,7 +1159,7 @@ II - não descrever com fidelidade e em toda sua ex tensão o fato que lhe deu o
 
 III - formulada após o início do procedimento fis - cal;
 
-IV - seja meramente protelatória, assim entendida a versar sobre disposições claramente expressas na Legislação tributária ou sobre questão de direito já resolvida por deci- são administrativa ou judicial, definitiva passada em julgado, publicada há mais de 30 (trinta) dias antes da aprescntação da consulta;
+IV - seja meramente protelatória, assim entendida a versar sobre disposições claramente expressas na Legislação tributária ou sobre questão de direito já resolvida por decisão administrativa ou judicial, definitiva passada em julgado, publicada há mais de 30 (trinta) dias antes da aprescntação da consulta;
 
 V - se tratar de indagação versand sobre espécie que já tenha sido objeto de decisão dada a cónsulta anterior' formulada pelo mesmo contribuinte;
 
@@ -1167,7 +1167,7 @@ VI - versar sobro espície já decidida por solução com efeito normativo e ado
 
 **§ 18** - Proferido do despacho de solução à consulta e cientificado o consulente, desaparece a espontensidade previa ta neste artigo.
 
-**§ 28** - A adoção da solução dada à consulta não exi- me o consulente das sanções cabíveis, se já houverl se consu-
+**§ 28** - A adoção da solução dada à consulta não exime o consulente das sanções cabíveis, se já houverl se consu-
 
 F1.65 mado o 1lícito tributário à data de sua protocolização na repartição competente.
 
@@ -1177,11 +1177,11 @@ SEÇÃO 11 Do Processo de Restituição
 
 I - qualificação do requerente;
 
-II - indicação do dispositivo legal em que se ampa- ra o pedido e prova de nele estar enquadrado;
+II - indicação do dispositivo legal em que se ampara o pedido e prova de nele estar enquadrado;
 
 III- certidão de existência ou inexistência de débi to para com a Fazenda Estadual.
 
-**Art. 157** - a restituição far-se-á sempre que possí- vel pelo sistema de autorização do registro do crédito cor- respondente, em livro próprio, na forma disposta no Regula - mento.
+**Art. 157** - a restituição far-se-á sempre que possível pelo sistema de autorização do registro do crédito correspondente, em livro próprio, na forma disposta no Regula - mento.
 
 **Art. 158** - O direito de pleitear a restituição extin gue- se com o decurso do prazo de 5 (cinco) anos contados!
 
@@ -1189,13 +1189,13 @@ I - da data da extinção do crédito tributário nos casos de recolhimento inde
 
 II - da data em que se tornar definitiva a decisão ' administrativa ou passar em julgado a decisão judicial que tenham reformado, anulado, revogado ou rescindido a decisão condenatória.
 
-**Art. 159** - Prescreve em 2 (dois) anos, a ação anula- tória de decisão administrativa que denegar restituição.
+**Art. 159** - Prescreve em 2 (dois) anos, a ação anulatória de decisão administrativa que denegar restituição.
 
 F1.66 Parágrafo Onico - O prazo de prescrição é inter rompido pelo início da ação judicial, recomeçando o seu curso, por metade, a partir da data da intimação validamen te feita ao representante judicial da Fazenda Estadual.
 
 ##### SEÇÃO III Do Processo de Parcelamento
 
-**Art. 160** - A concessão de parcelamento de débi tos fiscais dependerá de requerimento dirigido ao Secretá rio das Finanças, através da repartição preparadora do do micílio fiscal do interessado, sendo por ele despachado , após ouvido o Departamento da Receita, e quando se tratar de débito ajuizado, a Procuradoria Competente. Parágrafo Onico - Em casos especiais, previstos no Regulamento, poderá o Secretário das finanças delegar ' competência a outra autoridade administrativa, para a con- cessão de parcelamento de débitos fiscais.
+**Art. 160** - A concessão de parcelamento de débi tos fiscais dependerá de requerimento dirigido ao Secretá rio das Finanças, através da repartição preparadora do do micílio fiscal do interessado, sendo por ele despachado , após ouvido o Departamento da Receita, e quando se tratar de débito ajuizado, a Procuradoria Competente. Parágrafo Onico - Em casos especiais, previstos no Regulamento, poderá o Secretário das finanças delegar ' competência a outra autoridade administrativa, para a concessão de parcelamento de débitos fiscais.
 
 **Art. 161** - As exigências para solicitação de par celamento de débitos fiscais, assim como as condições para deferimento do pedido scrão estipuladas no Regulamento.
 
@@ -1225,25 +1225,25 @@ F1. 68 contribuintes e a Fazenda Estadual, supervisionado pela Se cretaria das F
 
 I - O Presidente, dentre cidadãos de 1libada reputação e reconhecida competência intelectual, Bacharéis em Direito e integrantes da carreira de Agente Fiscal;
 
-II - dois conselheiros indicados pelo Secreta- rio das Finanças, dentre cidadãos com os requisitos do inci so anterior;
+II - dois conselheiros indicados pelo Secretario das Finanças, dentre cidadãos com os requisitos do inci so anterior;
 
 III - os demais, por indicação da. Federação da Indústria e do Comércio, deste Estado, dentre Bacharéis em Direito, de ilibada reputação, escolhidos em lista tríplice um para cada entidade representada.
 
 **§ 18** - Recusando a indicação o Chefe do Poder Exe cutivo fixara prazo para apresentação de nova lista.
 
-**§ 20** - A cada Consclhciro corresponde um Suplente adotados os mesmos critérios da indicação, escolha e nomea- ção.
+**§ 20** - A cada Consclhciro corresponde um Suplente adotados os mesmos critérios da indicação, escolha e nomeação.
 
 **Art. 166** - O Sccretário das Finanças designará um Procurador da Fazenda para, sem projuízo de suag funções, issessorar os trabalhos do Conselho de Recursos Fiscais.
 
-**Art. 167** - A estrutura e funcionamento di Conse- lho de Recursos Fiscais, serão estabelecidos no Regulamento que poderá autorizar a sua divisão em Turmas de Julgamento, mediante convocação de suplentes.
+**Art. 167** - A estrutura e funcionamento di Conselho de Recursos Fiscais, serão estabelecidos no Regulamento que poderá autorizar a sua divisão em Turmas de Julgamento, mediante convocação de suplentes.
 
 F1.69
 
 ##### SEÇÃO III Da Coordenadoria de Julgamento de Processos Fiscais
 
-**Art. 168** - A Coordenadoria de Julgamento de Proces sos Fiscais, com sede em João Pessoa, funcionará junta à Se cretaria das Finanças, com subordinação hierárquica, compe - tindo-lhe julgar, em primeira instância administrativa, as questões tributárias, surgidas, em qualquer parte do terri- tório paraibano, entre os contribuintes e a Fazenda Estadual.
+**Art. 168** - A Coordenadoria de Julgamento de Proces sos Fiscais, com sede em João Pessoa, funcionará junta à Se cretaria das Finanças, com subordinação hierárquica, compe - tindo-lhe julgar, em primeira instância administrativa, as questões tributárias, surgidas, em qualquer parte do território paraibano, entre os contribuintes e a Fazenda Estadual.
 
-**Art. 169** - A Coordenadoria de Julgamento de Proces- sos Fiscais compor-se-a de oito membros, além do Coordenador, denominados Julgadores Fiscais, desiqnados pelo Secretario das Finanças, escolhidos dentre Bacharéis em Direito. Ciências Con tábeis, Administração ou Economia, integrantes da carreira de Agente Fiscal. Paragrafo Oni-o - A Coordenadoria referida neste ar tigo, será assessorada por um auditor jurídico, Bacharel em Di reito, da carreira de Agente Fiscal.
+**Art. 169** - A Coordenadoria de Julgamento de Processos Fiscais compor-se-a de oito membros, além do Coordenador, denominados Julgadores Fiscais, desiqnados pelo Secretario das Finanças, escolhidos dentre Bacharéis em Direito. Ciências Con tábeis, Administração ou Economia, integrantes da carreira de Agente Fiscal. Paragrafo Oni-o - A Coordenadoria referida neste ar tigo, será assessorada por um auditor jurídico, Bacharel em Di reito, da carreira de Agente Fiscal.
 
 **Art. 170** - A Coordcnadoria de Julgamento de Processos Fiscais será chefiada por um Coordenador, Simbolo- DAS-3, nomca do pelo Govcrnador do Estado, mediante indicação do Secretário das Finanças, dentre os Bachareis em Direito, integrantes da carreira de Agente Fiscal.
 
@@ -1259,9 +1259,9 @@ f1.70 em lei
 
 **Art. 174** - Mediante intimação escrita são obriga dos a prestar à autoridade fiscalizadora todas as informações de que disponham com relação aos bens, negócios ou atividades pró prias ou de terceiros.
 
-I - Os contribuintes e todas as pessoas físicas ou jurídicas que tomarem parte em operações sujeitas a tributa- ção;
+I - Os contribuintes e todas as pessoas físicas ou jurídicas que tomarem parte em operações sujeitas a tributação;
 
-II - Os tabeliães, escrivães e demais serventua- rios da Justiça;
+II - Os tabeliães, escrivães e demais serventuarios da Justiça;
 
 III- Os servidores do Estado; IVồẠ As empresas de transporte e os condutores de veículos em geral, empregados no transporte de mercadorias.
 
@@ -1275,15 +1275,15 @@ VIII- As empresas de administração de bons;
 
 IX - As companhias de armazéns gerais;
 
-X - Todos os que, embora não contribuintes do im posto sobre circulação de Mercadorias, prestem serviços à comer- ciantes, industriais e produtores; NI - Quaisquer outras entidades ou pessoas em ra- zão de seu cargo, offeio, função, ministério, atividade ou pro
+X - Todos os que, embora não contribuintes do im posto sobre circulação de Mercadorias, prestem serviços à comerciantes, industriais e produtores; NI - Quaisquer outras entidades ou pessoas em razão de seu cargo, offeio, função, ministério, atividade ou pro
 
-F1.71 fissão. Parágrafo Unico - No caso do inciso VII, deste artigo, a intimação será sempre antecipada de instauração de Processo Administrativo Tributário, com a autuação dos docu mentos indicativos de sonegação fiscal, a fim de serem apu- radas as responsabilidades tributárias correspondentes (§§ 58 e 68 do art. 38, da Lei Federal n° 4.595, de 21.12.64, pu blicada no D.O.U de 31.12.64).
+F1.71 fissão. Parágrafo Unico - No caso do inciso VII, deste artigo, a intimação será sempre antecipada de instauração de Processo Administrativo Tributário, com a autuação dos docu mentos indicativos de sonegação fiscal, a fim de serem apuradas as responsabilidades tributárias correspondentes (§§ 58 e 68 do art. 38, da Lei Federal n° 4.595, de 21.12.64, pu blicada no D.O.U de 31.12.64).
 
-**Art. 175** - Sem prejuizo do disposto na legis- lação criminal, é vedada a divulgação, para qualquer fim, por parte da Fazenda Pública ou de seus funcionários, de qual - quer informação obtida em razão de ofício, sobre a situação economica ou financeira dos sujeitos passivos ou de tercei - e sobre a natureza e o estado de seus negócios ou ativi rOS dades, ressalvados os casos de mútua assistência entre Fazenda Pública e os de requisição regular de autoridade ju diciaria.
+**Art. 175** - Sem prejuizo do disposto na legislação criminal, é vedada a divulgação, para qualquer fim, por parte da Fazenda Pública ou de seus funcionários, de qual - quer informação obtida em razão de ofício, sobre a situação economica ou financeira dos sujeitos passivos ou de tercei - e sobre a natureza e o estado de seus negócios ou ativi rOS dades, ressalvados os casos de mútua assistência entre Fazenda Pública e os de requisição regular de autoridade ju diciaria.
 
 **Art. 176** - Os livros e documentos que envolvam, direta ou indiretamente, matéria de interesse tributário, são de exibição obrigatória ao fisco, quando solicitado. CAPITULO III Das Infrações
 
-**Art. 177.** Constitui infração toda a ação ou omissão, voluntária ou involuntária, que importe em inobser - vancia, por parte de pessoa natural ou jurídica, de norma es tabelecida por lei, por regulamento ou pelos atos administra- tivos de carater normativo destinados a complementá-los.
+**Art. 177.** Constitui infração toda a ação ou omissão, voluntária ou involuntária, que importe em inobser - vancia, por parte de pessoa natural ou jurídica, de norma es tabelecida por lei, por regulamento ou pelos atos administrativos de carater normativo destinados a complementá-los.
 
 F1. 72
 
@@ -1291,11 +1291,11 @@ F1. 72
 
 **§ 28** - A responsabilidade independe da intenção' do agente ou responsável e da efetividade, natureza ou ex tensão dos efeitos do ato.
 
-**Art. 178** - Interpreta-se a legislação tributária definidora de infrações ou cominadora de penalidades de maneira favorável ao acusado, desde que haja dúvida quan- to a:
+**Art. 178** - Interpreta-se a legislação tributária definidora de infrações ou cominadora de penalidades de maneira favorável ao acusado, desde que haja dúvida quanto a:
 
 I - capitulação legal do fato;
 
-II - natureza ou circunstâncias materiais do fa- to, ou natureza ou extensão de seus efeitos;
+II - natureza ou circunstâncias materiais do fato, ou natureza ou extensão de seus efeitos;
 
 III - autoria, imputabilidade ou punibilidade;
 
@@ -1315,7 +1315,7 @@ F1. 73
 
 **Art. 181** - A ação para a cobrança do crédito tri butário prescreve em 5 (cinco) anos, contados da data do lançamento. Parágrafo Unico - A prescrição se interrompe:
 
-I - pela reclamação ou impugnação do lançamento' por parte do sujeito passivo ou por quem a ele aproveite, recomeçando a correr a partir da ciência da decisão irre- corrível na órbita administrativa ou do decurso do prazo recursal, quando este não tenha sido interposto;
+I - pela reclamação ou impugnação do lançamento' por parte do sujeito passivo ou por quem a ele aproveite, recomeçando a correr a partir da ciência da decisão irrecorrível na órbita administrativa ou do decurso do prazo recursal, quando este não tenha sido interposto;
 
 II - pela citação pessoal feita ao devedor;
 
@@ -1323,21 +1323,21 @@ III - por qualquer ato judicial que constitua em mora o devedor;
 
 IV - por qualquer ato inequivoco, ainda que extra judicial, que importe em reconhecimento do débito pelo de vedor. CAPITULO IV Da Denúncia Espontânea
 
-**Art. 182** - A responsabilidade por infração obrigação tributária é excluída pela denúncia espontânea' acompanhada do pagamento do tributo, se devido, e de mul- ta de mora e demais acréscimos legais, ou do depósito da importância arbitrada pela autoridade administrativa, quan do o montante do tributo dependa de apuração. Parñyrafo Unico - Não so considera espontânea a denúncia apresentada após o início de qualquer procedimen to administrativo ou ação fiscal relacionados com o perío
+**Art. 182** - A responsabilidade por infração obrigação tributária é excluída pela denúncia espontânea' acompanhada do pagamento do tributo, se devido, e de multa de mora e demais acréscimos legais, ou do depósito da importância arbitrada pela autoridade administrativa, quan do o montante do tributo dependa de apuração. Parñyrafo Unico - Não so considera espontânea a denúncia apresentada após o início de qualquer procedimen to administrativo ou ação fiscal relacionados com o perío
 
 F1. 74 do em que foi cometida a infração. CAPITULO V Das Formas Especiais de Pagamento
 
-**Art. 183** - O Poder Executivo, através de decreto que indicará a autoridade competente, poderá autorizar a realização de compensação, transação, concessão de anis- tia, remissão, moratória e ampliação do prazo de recolhi- mento de tributo, observadas, relativamente ao Imposto so bre Operação Relativas à Circulação de Mercadorias (ICM), as condições gerais definidas em convênios- celebrados e ratificados pelos Estados e Distrito Federal, na forma ' prevista na legislação federal.
+**Art. 183** - O Poder Executivo, através de decreto que indicará a autoridade competente, poderá autorizar a realização de compensação, transação, concessão de anistia, remissão, moratória e ampliação do prazo de recolhimento de tributo, observadas, relativamente ao Imposto so bre Operação Relativas à Circulação de Mercadorias (ICM), as condições gerais definidas em convênios- celebrados e ratificados pelos Estados e Distrito Federal, na forma ' prevista na legislação federal.
 
 #### CAPÍTULO VI Da Certidão Negativa de Débito
 
-**Art. 184** - A prova de quitação de tributo serã' feita mediante apresentação de certidão negativa, expedi- da à vista de requerimento do interessado que contenha to das as informações necessárias à sua pessoa, domicílio ' fiscal e ramo de atividade e que indique o periodo a que se refere o pedido.
+**Art. 184** - A prova de quitação de tributo serã' feita mediante apresentação de certidão negativa, expedida à vista de requerimento do interessado que contenha to das as informações necessárias à sua pessoa, domicílio ' fiscal e ramo de atividade e que indique o periodo a que se refere o pedido.
 
 Parágrafo Único - A certidão scrá expedida nos termos em que tenha sido requerida e scrá fornecida e no prazo máximo de 10 (dez) dias.
 
 **Art. 185** - Tem os mesmos efcitos previstos no ar tigo anterior a certidão de que consta a existência de
 
-F1. crédito não vencidos, em curso de cobrança executiva em que tenha sido efetivada a penhora, ou cuja exigibilidade este- ja suspensa.
+F1. crédito não vencidos, em curso de cobrança executiva em que tenha sido efetivada a penhora, ou cuja exigibilidade esteja suspensa.
 
 **Art. 186** - A certidão negativa será exigida nos se guintes casos:
 
@@ -1345,7 +1345,7 @@ I - pedido de restituição de tributo e/ou multas pagos indevidamente;
 
 II - pedido de incentivos fiscais;
 
-III - transação de qualquer natureza com órgão pú- blicos ou autárquicos estaduais;
+III - transação de qualquer natureza com órgão públicos ou autárquicos estaduais;
 
 IV - recebimento de créditos decorrentes das tran sações referidas no inciso anterior;
 
@@ -1361,41 +1361,41 @@ VIII - transmissão de bons imóveis e direitos a eles relativos;
 
 F1. 76
 
-**Art. 188** - As importância fixas ou corresponden- tes a taxas, multas, limites para fixação de multas ou a limites de faixas para efeito de tributação, passarão a ser expressas pormeio de múltiplos e submúltiplos da uni- dade denominada "Unidade Fiscal de Referência do Estado da Paraíba", que figurará na legislação tributária sob a forma abreviada de UFR-Pb.
+**Art. 188** - As importância fixas ou correspondentes a taxas, multas, limites para fixação de multas ou a limites de faixas para efeito de tributação, passarão a ser expressas pormeio de múltiplos e submúltiplos da unidade denominada "Unidade Fiscal de Referência do Estado da Paraíba", que figurará na legislação tributária sob a forma abreviada de UFR-Pb.
 
 **§ 18** - Fica fixado em Cr$ 1.380,00 ( hum mil tre zentos e oitenta cruzeiros) o valor da UFR-Pb.
 
-**§ 29** - A UFR-Pb será atualizada por ato da auto- ridade indicada no Regulamento, mediante aplicação do coe ficiente de atualização monetária fixado na forma do arti go 29 da Lei Federal n° 6.205, de 29 de abril de 1975.
+**§ 29** - A UFR-Pb será atualizada por ato da autoridade indicada no Regulamento, mediante aplicação do coe ficiente de atualização monetária fixado na forma do arti go 29 da Lei Federal n° 6.205, de 29 de abril de 1975.
 
 **§ 39** - Na fixação da UFR-Pb serão desprezadas as frações de Cr$ 10,00 (dez cruzelros).
 
-**Art. 189** - O Conselho de Contribuintes do Estado da Paraiba passa a denominar-se Conselho de Recursos Fis- cais, cuja composição é a prevista no artigo 165 desta lei. Parágrafo Onico - O Consclho de Recursos Fiscais assume o acervo, competência e atribuiçãó do órgão extin- to, e tera sua cstrutura fixada no Regulamento.
+**Art. 189** - O Conselho de Contribuintes do Estado da Paraiba passa a denominar-se Conselho de Recursos Fiscais, cuja composição é a prevista no artigo 165 desta lei. Parágrafo Onico - O Consclho de Recursos Fiscais assume o acervo, competência e atribuiçãó do órgão extinto, e tera sua cstrutura fixada no Regulamento.
 
-**Art. 190** - Até que soja regulamentada a prosente lei, continuam cm vigor as isençõcs do Imposto sobre Ope- rações Relativas à Circulação de Mercadorias, concedidas' pelo Poder Exccutivo, com baso em convênios celebrados e ratificados pelo Estado o na legislação federal capecífi- ca. justiça
+**Art. 190** - Até que soja regulamentada a prosente lei, continuam cm vigor as isençõcs do Imposto sobre Operações Relativas à Circulação de Mercadorias, concedidas' pelo Poder Exccutivo, com baso em convênios celebrados e ratificados pelo Estado o na legislação federal capecífi- ca. justiça
 
-**Art. 191** - As taxas dos serviços de: inclusive custas e emolumentos, continuarão a ser cobra- dos nos termos da legialação em viyor.
+**Art. 191** - As taxas dos serviços de: inclusive custas e emolumentos, continuarão a ser cobrados nos termos da legialação em viyor.
 
 - 77
 
-**Art. 192** - Continuam em vigor, até que sejam baixados novos atos de regulamentação, os regulamentos aprovados pelos decretos números 5.227, de 26 de fevereiro de 1971 e 5.247, de 27 de fevereiro de 1971, no que forem compatíveis com as dis- posições desta Lei.
+**Art. 192** - Continuam em vigor, até que sejam baixados novos atos de regulamentação, os regulamentos aprovados pelos decretos números 5.227, de 26 de fevereiro de 1971 e 5.247, de 27 de fevereiro de 1971, no que forem compatíveis com as disposições desta Lei.
 
-**Art. 193** - Continuam em vigor as disposições legais relativas ao julgamento de processos fiscais até a insta- lação do Conselho de Recursos Fiscais e da Coordenadoria de Jul- gamentos de Processos Fiscais.
+**Art. 193** - Continuam em vigor as disposições legais relativas ao julgamento de processos fiscais até a instalação do Conselho de Recursos Fiscais e da Coordenadoria de Julgamentos de Processos Fiscais.
 
-**Art. 194** - As disposições relativas ao Proces- so Administrativo Tributário aplicar-se-ão, desde logo, aos pro- cessos pendentes.
+**Art. 194** - As disposições relativas ao Processo Administrativo Tributário aplicar-se-ão, desde logo, aos processos pendentes.
 
-**Art. 195** - O Poder Executivo decretará até dia 31 de janeiro de cada ano a incorporação à letislação tribu- tária, de todas as normas gerais de direito tributário que vie - rem a ser reguladas por atos de competência da União, de cumpri- mento obrigatório para os Estados, bem como as disposições cons- tantes de convênios, protocolos e ajustes, celebrados e ratifica dos com base na legislação federal.
+**Art. 195** - O Poder Executivo decretará até dia 31 de janeiro de cada ano a incorporação à letislação tributária, de todas as normas gerais de direito tributário que vie - rem a ser reguladas por atos de competência da União, de cumprimento obrigatório para os Estados, bem como as disposições constantes de convênios, protocolos e ajustes, celebrados e ratifica dos com base na legislação federal.
 
-**Art. 196** - Ficam revogadas as disposições em contrário, especialmente as Leis n°s 3.454 e 3.455, de 31 de de- zembro de 1966, bem como a Lei 3.466, de 28 de fevereiro de 1967, (vetado), a lei N° 3.518, de 02 de fevereiro de 1968, a Lei 3.649, de 08 de fevereiro de 1971, a Lei n° 3.740, de 26 de de - zembro de 1973, (vetado), e a Lei n° 3.839, de 18 de maio de 1976, ressalvado o disposto no artigo 58, da lei n° 3.740, de 26 de dezembro de 1973.
+**Art. 196** - Ficam revogadas as disposições em contrário, especialmente as Leis n°s 3.454 e 3.455, de 31 de dezembro de 1966, bem como a Lei 3.466, de 28 de fevereiro de 1967, (vetado), a lei N° 3.518, de 02 de fevereiro de 1968, a Lei 3.649, de 08 de fevereiro de 1971, a Lei n° 3.740, de 26 de de - zembro de 1973, (vetado), e a Lei n° 3.839, de 18 de maio de 1976, ressalvado o disposto no artigo 58, da lei n° 3.740, de 26 de dezembro de 1973.
 
 **Art. 197** - A presente Lei serã regulamentada no prazo de 60 (sessenta) dias.
 
 • 78
 
-**Art. 198** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 27 de dezembro de 1979; 918 da Proclamação da Repú- blica. TACISTO DE MERANDA BURETY UBTRATAN GUEDES PEREIRA MARÇOS
+**Art. 198** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 27 de dezembro de 1979; 918 da Proclamação da República. TACISTO DE MERANDA BURETY UBTRATAN GUEDES PEREIRA MARÇOS
 
-VETO PARCIAL Valendo-me da prerrogativa que me é outorgada nos arts.35 e 60, IV, da Constituiçao Estadual, VETO, em parte, o Projeto de Lei n° 97/79, que dispõe sobre o Sistema Tributário Estadual, e regula seu procedimento administra tivo, por considerá-lo parcialmante contrário e inconve- niente ao interesse do Estado. A vedação governamental alude exclusivamente a 02. expressões contidas no artigo 196, que revogam expresse mente as leis 3 515, de 28 de dezembro de 1967 e 3 742, de 26 de deembro de 1973, instituidoras das Taxas de Fig calização e Utilização de Serviços Públicos, cobradas Pe lo Estado. Visa a Mensagem do Poder Executivo, com a cria - 03. ção do Sistena Tributário Estadual, reunir, em texto úni co, toda a legislação vigente, relativa aos tributos cu Ja competência cabe aos Estados-membros definir.0 Pro jeto, sob exame, disciplinava, em seus artigos 75 a 87, a incidência e alíquota das Taxas de Fiscalização e, como essa matéria se achasse amplamente regulada na referida propositura legislativa, foi acolhida,nesta, a orientação de ser a legislação específica (leis 3 515/67 e 3 742 (73) revogada, através do mesmo Projeto. Entretanto, su pressas pela Assembléia Legislativa aquelas normas e, em consequência, anuladas por revogação as referidas - leis, entendeu o Governo, com apresente veto, de manter- a legislação anterior para que, mesmo não participando- do Sistema, parmanecesse, em favor do Estado, o suporte - legal para a continuação da cobrança do mesmo tributo. 04• Se acolhido o Projeto, como foi aprovado, em sua redação integral, verificar-se-ia a extinção - de um tributo cuja incidência compete, também, ao Estado definir e que constitui,na Paraíba, fonte de receita em que se esteia substancialmente a manutençao dos ser viços de segurança pública.Seria a abdicação da com
+VETO PARCIAL Valendo-me da prerrogativa que me é outorgada nos arts.35 e 60, IV, da Constituiçao Estadual, VETO, em parte, o Projeto de Lei n° 97/79, que dispõe sobre o Sistema Tributário Estadual, e regula seu procedimento administra tivo, por considerá-lo parcialmante contrário e inconveniente ao interesse do Estado. A vedação governamental alude exclusivamente a 02. expressões contidas no artigo 196, que revogam expresse mente as leis 3 515, de 28 de dezembro de 1967 e 3 742, de 26 de deembro de 1973, instituidoras das Taxas de Fig calização e Utilização de Serviços Públicos, cobradas Pe lo Estado. Visa a Mensagem do Poder Executivo, com a cria - 03. ção do Sistena Tributário Estadual, reunir, em texto úni co, toda a legislação vigente, relativa aos tributos cu Ja competência cabe aos Estados-membros definir.0 Pro jeto, sob exame, disciplinava, em seus artigos 75 a 87, a incidência e alíquota das Taxas de Fiscalização e, como essa matéria se achasse amplamente regulada na referida propositura legislativa, foi acolhida,nesta, a orientação de ser a legislação específica (leis 3 515/67 e 3 742 (73) revogada, através do mesmo Projeto. Entretanto, su pressas pela Assembléia Legislativa aquelas normas e, em consequência, anuladas por revogação as referidas - leis, entendeu o Governo, com apresente veto, de manter- a legislação anterior para que, mesmo não participando- do Sistema, parmanecesse, em favor do Estado, o suporte - legal para a continuação da cobrança do mesmo tributo. 04• Se acolhido o Projeto, como foi aprovado, em sua redação integral, verificar-se-ia a extinção - de um tributo cuja incidência compete, também, ao Estado definir e que constitui,na Paraíba, fonte de receita em que se esteia substancialmente a manutençao dos ser viços de segurança pública.Seria a abdicação da com
 
-petência que lhe defere o artigo 18,1,da Constituição Federal,no que se prende a faculdade de instituir esse tributo. As Taxas - como é a hipótese - arreca- dadas em razão do exercício do poder de polícia, ca bem não só à União, ao Distrito Federal e aos Muni pios, mas também aos Estados instituir, prescreve o 1n ciso I, do artigo 18 da Carta Magna Federal.Compete - aos E tados instituí-las, como retribuição pelo ser viço que presta. "A Constituição autoriza a percepção de taxas, em primeiro lugar, como contrapartida do poder de Polícia" (Comentários à Constituição, M.Gonçal - ves, art.18). A taxa é una espécie de tributo, a qual, para legitimar sua cobrança,se destingue das demais por sua função do exercício regular do poder de polí cia. Baixando normas gerais de Direito Tributário, o Có digo Tributário Nacional deu novo conceito de taxa, em seu artigo 77: "As taxas cobradas pela União, pelos Estados, pelo Distrito Federal e pelos Municípios, no âmbito de suas respectivas competências, têm como fato gerador o EXERCÍCIO REGULAR DO PODER DE POLÍCIA, ou a utilização, efetiva ou potencial, de serviço público es pecífico e divisível, prestado ao contribuinte ou pos to à sua disposição" (lei 5 172, de 1966). E,no dispo sitivo seguinte, define esse Poder: "Considera-se po der de polícia a atividade da administração pública que, limitando ou disciplinando direito,interesse ou l1 berdade, regula a pratica de ato ou abstenção de fato, em razão de interesse público concernente seguran Sa,à higiene, à ordem, aos costumes,à disciplina da pro dução e do mercado, ao exercício de atividades econô- micas dependentes de concessão ou autorização do Poder público, à tranquilidade pública ou ao respeito a pre priedade e aos direitos individuais ou coletivos" (art. 78). Se a Constituição Federal preceitua que 06. aos Estados incumbe estabelecer as "taxas arrecada
+petência que lhe defere o artigo 18,1,da Constituição Federal,no que se prende a faculdade de instituir esse tributo. As Taxas - como é a hipótese - arrecadadas em razão do exercício do poder de polícia, ca bem não só à União, ao Distrito Federal e aos Muni pios, mas também aos Estados instituir, prescreve o 1n ciso I, do artigo 18 da Carta Magna Federal.Compete - aos E tados instituí-las, como retribuição pelo ser viço que presta. "A Constituição autoriza a percepção de taxas, em primeiro lugar, como contrapartida do poder de Polícia" (Comentários à Constituição, M.Gonçal - ves, art.18). A taxa é una espécie de tributo, a qual, para legitimar sua cobrança,se destingue das demais por sua função do exercício regular do poder de polí cia. Baixando normas gerais de Direito Tributário, o Có digo Tributário Nacional deu novo conceito de taxa, em seu artigo 77: "As taxas cobradas pela União, pelos Estados, pelo Distrito Federal e pelos Municípios, no âmbito de suas respectivas competências, têm como fato gerador o EXERCÍCIO REGULAR DO PODER DE POLÍCIA, ou a utilização, efetiva ou potencial, de serviço público es pecífico e divisível, prestado ao contribuinte ou pos to à sua disposição" (lei 5 172, de 1966). E,no dispo sitivo seguinte, define esse Poder: "Considera-se po der de polícia a atividade da administração pública que, limitando ou disciplinando direito,interesse ou l1 berdade, regula a pratica de ato ou abstenção de fato, em razão de interesse público concernente seguran Sa,à higiene, à ordem, aos costumes,à disciplina da pro dução e do mercado, ao exercício de atividades econômicas dependentes de concessão ou autorização do Poder público, à tranquilidade pública ou ao respeito a pre priedade e aos direitos individuais ou coletivos" (art. 78). Se a Constituição Federal preceitua que 06. aos Estados incumbe estabelecer as "taxas arrecada
 
 das em razão do exercício do poder de polícia", o Gg verno da Paraíba não poderia fugir ao uso dessa pre rogativa, em defesa do interesse publico. Por outro 1g do, não convence o entendimento da existência de bi tributação - um dos motivos em que se louvaram ilustres legisladores - , uma vez que os fatos gera dores dos impostos e das taxas são acontecimentos - inteiramente distintos, sem a possibilidade de configurar-se a dupla indidência.Um e outro tributo se diferenciam pela natureza especifica do seu fato gerador.O imposto é "tributo cuja obrigação tem por fato gerador uma situação independente de qualquer a tividade estatal relativa ao contribuinte! enquanto que a"taxa e tributo cuda obrigaçao tem por fato gerador uma atividade estatal especifica dirigida ao contribuinte" (Doutrina e Pratica das Taxas, de Bernar do Ribeiro de Morais,n° 20). Por estas razões, oponho meu VETO que se refere à revogação das leis 3 515, de 28 de de zembro de 1967 e 3 742, de 26 de dezembro de 1973, con tidas no art.196 do Projeto. Publique-se a presente decisão no prazo legal, fazendo-se a comunicação de vida ao Exmo.Sr.Presidente da Assembléia Legislativa, de acordo com o que determina o art.35 da Constitui ção Estadual. João Pessoa, em 27 de dezembro - de 1979 inino Bang TARCÍSIO DE MIRANDA BURITI = GOVERNADOR =
 
@@ -1451,7 +1451,7 @@ amostra 35% Colimetria de água 10.1 Anilise Incteriológica de 10.2 45% aliment
 
 + P — GABINETE DO GOVERNADOR
 
-LEI N° 4.125, de 27 de dezembro de 1979 DISPÕL SOBRE O SISTEMA TRIBUTÁRIO ESTADUAL; REGULA O PROCESSO ADMINIS - TRATIVO TRIBUTÁRIO E DA OUTRAS PRO- VIDÊNCIAS.
+LEI N° 4.125, de 27 de dezembro de 1979 DISPÕL SOBRE O SISTEMA TRIBUTÁRIO ESTADUAL; REGULA O PROCESSO ADMINIS - TRATIVO TRIBUTÁRIO E DA OUTRAS PROVIDÊNCIAS.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: ........ ::::::::: ......:
 
@@ -1467,7 +1467,7 @@ I -
 
 II - .....
 
-III - os leiloeiros, os síndicos, os comissários e os inventariantes, em relação as saídas de mercadorias decorren- tes de alienação de bens em leilões, falências, concordatas, in- ventários ou arrolamentos. ...........
+III - os leiloeiros, os síndicos, os comissários e os inventariantes, em relação as saídas de mercadorias decorrentes de alienação de bens em leilões, falências, concordatas, inventários ou arrolamentos. ...........
 
 **Art. 43** - As multas para as quais se adotará critério referido no inciso II do artigo 41, serão as seguintes:
 
@@ -1479,13 +1479,13 @@ a) aos que, desobrigados da escrita fiscal e
 
 da emissão de documentos, deixarem de recolher o imposto no pra zo legal;
 
-b) aos que, tendo emitido os documentos fis- cais e lançado no livro próprio as operações realizadas, deixa- rem de recolher no prazo legal, no todo ou em parte, o imposto correspondente.
+b) aos que, tendo emitido os documentos fiscais e lançado no livro próprio as operações realizadas, deixarem de recolher no prazo legal, no todo ou em parte, o imposto correspondente.
 
 II - de 100% (cem por cento);
 
-a) aos que, obrigados ao pagamento do impos- to por estimativa, sonegarem documentos necessários à fixação do valor estimado do imposto;
+a) aos que, obrigados ao pagamento do imposto por estimativa, sonegarem documentos necessários à fixação do valor estimado do imposto;
 
-b) aos que, sujeitos a escrita fiscal não lançarem no registro de saídas as notas fiscais emitídas e dei- xarem de recolher no prazo legal, no todo ou em parte, o impos- to correspondente;
+b) aos que, sujeitos a escrita fiscal não lançarem no registro de saídas as notas fiscais emitídas e deixarem de recolher no prazo legal, no todo ou em parte, o imposto correspondente;
 
 c) aos que deixarem de recolher o imposto em decorrência do uso antecipado de crédito fiscal;
 
@@ -1493,7 +1493,7 @@ d) aos que transferirem para outros estabele cimentos, crédito do imposto, nas 
 
 e) aos que deixarem de recolher o imposto , no todo ou em parte, nas demais hipóteses não contidas neste artigo.
 
-III - de 120% (cento e vinte por cento) aos que deixarem de recolher o imposto em virtude de haver registrado , de forma incorreta, nos livros fiscais, o valor real das opera- ções.
+III - de 120% (cento e vinte por cento) aos que deixarem de recolher o imposto em virtude de haver registrado , de forma incorreta, nos livros fiscais, o valor real das operações.
 
 IV - de 150% (cento e cinquenta por cento) aos que indicarem como isentas ou não tributadas, nos documen - tos fiscais, as operações sujeitas ao imposto.
 
@@ -1501,9 +1501,9 @@ V - de 200% (duzentos por cento) :
 
 a) aos que deixarem de emitir nota fiscal de entrada ou saída de mercadoria, ou de venda a consumidor, ou as emitirem sem observancia dos requisitos legais;
 
-b) aos que entregarem, remeterem, transporta- rem, receberem, estocarem ou depositarem mercadorias desacompa - nhadas de documentos fiscais hábeis;
+b) aos que entregarem, remeterem, transportarem, receberem, estocarem ou depositarem mercadorias desacompa - nhadas de documentos fiscais hábeis;
 
-c) aos que desviarem, do seu destino, mercado rias em trânsito ou entregarem-nas sem prévia autorização do ór- gão competente a destinatário diverso do indicado no documento fiscal; aos que entregarem mercadorias depositadas d) a pessoa ou estabelecimento diverso do depositante, quando este não tenha emitido o documento fiscal correspondente;
+c) aos que desviarem, do seu destino, mercado rias em trânsito ou entregarem-nas sem prévia autorização do órgão competente a destinatário diverso do indicado no documento fiscal; aos que entregarem mercadorias depositadas d) a pessoa ou estabelecimento diverso do depositante, quando este não tenha emitido o documento fiscal correspondente;
 
 e) aos que deixarem de recolher o imposto pro veniente de saída de mercadorias, dissimulada por receita de ori gem não comprovada, inclusive a representada por despesa realiza da a descoberto de caixa, pela existência de passivo fictício , ou por qualquer forma apurada através de levantamento da escrita contâbil;
 
@@ -1523,11 +1523,11 @@ d) aos que emitirem documento fiscal contendo indicações diferentes nas respec
 
 e) aos que consignarem no documento importância diversa do valor da operação;
 
-f) aos que forjarem, adulterarem ou falsifi- carem livros ou documentos fiscais ou contabeis, com a finalida de de se eximirem do pagamento do imposto ou porporcionarem a outrém a mesma vantagem;
+f) aos que forjarem, adulterarem ou falsificarem livros ou documentos fiscais ou contabeis, com a finalida de de se eximirem do pagamento do imposto ou porporcionarem a outrém a mesma vantagem;
 
 g) aos que receberem mercadoria cujo documen to fiscal de origem consigne importância inferior à do efetivo valor da operação ou quantidade inferior à efetivamente entra - da, sobre a diferença apurada;
 
-h) aos que emitirem documento fiscal que não corresponda efetivamente a uma saída de mercadoria, a uma trans missão de propriedade desta ou ainda a uma entrada no estabele- cimento. ONDE SE LE:
+h) aos que emitirem documento fiscal que não corresponda efetivamente a uma saída de mercadoria, a uma trans missão de propriedade desta ou ainda a uma entrada no estabelecimento. ONDE SE LE:
 
 **Art. 58** -
 
@@ -1573,7 +1573,7 @@ LEIA-SE:
 
 #### CAPÍTULO V Das Penalidades PUBLICADO NO DIÁRIO OFICIAL DE 28.12.1979 REPUBLICADO POR INCORREÇÃO
 
-LEI NO 4.125, DE 27 DE DEZEMBRO DE 1979 DISPÕE SOBRE O SISTEMA TRIBUTA- RIO ESTADUAL, REGULA O PROCESSO AD- MINISTRATIVO TRIBUTARIO E DA OUTRAS PROVIDÊNCIAS.
+LEI NO 4.125, DE 27 DE DEZEMBRO DE 1979 DISPÕE SOBRE O SISTEMA TRIBUTARIO ESTADUAL, REGULA O PROCESSO ADMINISTRATIVO TRIBUTARIO E DA OUTRAS PROVIDÊNCIAS.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: CAPITULO VIII Da Base de Calculo
 
@@ -1581,23 +1581,23 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 II - o preço corrente da mercadoria, ou sua símilar, no mercado atacadista da preça do remetente, na falta do valor a que se refere o inciso anterior;
 
-III - a media ponderada dos preços efetivamen- te cobrados pelo estabelecimento remetente, no segundo mês ante rior ao da remessa, na falta do valor e na impossibilidade de determinar o preço aludido no inciso anterior, considerando:
+III - a media ponderada dos preços efetivamente cobrados pelo estabelecimento remetente, no segundo mês ante rior ao da remessa, na falta do valor e na impossibilidade de determinar o preço aludido no inciso anterior, considerando:
 
 a) o preço FOB estabelecimento industrial à vista, se o remetente for industrial;
 
-b) o preço POB estabelecimento comercial à vista, em vendas a outros comerciantes ou industriais, se o re- metente for comerciante;
+b) o preço POB estabelecimento comercial à vista, em vendas a outros comerciantes ou industriais, se o remetente for comerciante;
 
 - 2 -
 
 c) 75% (setenta e cinco por cento) do preço de venda de seu estabelecimento, se o remetente for comerciante e não efetuar vendas a outros comerciantes ou a industriais;
 
-IV - 75% (setenta e cinco por cento) do pre- ço de varejo citado na letra "a", nas saídas de mercadorias pa- ra estabelecimento situado em outro Estado, pertencente ao mes- no titular ou seu representante, quando concorrerem as seguin - tes condições:
+IV - 75% (setenta e cinco por cento) do preço de varejo citado na letra "a", nas saídas de mercadorias para estabelecimento situado em outro Estado, pertencente ao mes- no titular ou seu representante, quando concorrerem as seguin - tes condições:
 
 a) o preço da mercadoria for uniforme em todo o País e a remessa for feita por esse preço;
 
-b) a mercadoria não deva sofrer, no estabe lecimento de destino, alteração de qualquer espêcie, salvo rea- condicionamento.
+b) a mercadoria não deva sofrer, no estabe lecimento de destino, alteração de qualquer espêcie, salvo reacondicionamento.
 
-V - o valor constante dos documento: de im - portaçao convertido em cruzeiros à taxa cambial efetivamente a- plicada em cada caso, acrescido do valor dos impostos de impor- tação e sobre produtos industrializados e demais despesas adua- neiras efetivamente pagas, no caso do entrada de mercadorias im portadas diretamente pelo estabelccimento;
+V - o valor constante dos documento: de im - portaçao convertido em cruzeiros à taxa cambial efetivamente aplicada em cada caso, acrescido do valor dos impostos de importação e sobre produtos industrializados e demais despesas aduaneiras efetivamente pagas, no caso do entrada de mercadorias im portadas diretamente pelo estabelccimento;
 
 VI - o valor constante dos documentos de arre cadação ou aquisição em concorrência, acrescida do valor dos im postos de importação e sobre produtos industrializados e demais despesas efetivamente pagas, no caso da aquisição em leilão de produtos estrangeiros apreendidos e leiloados por repartição pu blica;
 
@@ -1605,51 +1605,51 @@ VII - a diferença a maior entre o valor da ope ração de que decorrer a saída
 
 VIII - o valor líquido faturado, a cle nao se
 
-- 3 - adicionando o frete auferido por terceiros, seguro, ou despesas marítima, decorrentes do serviço de embarque por via aérea ou na saída de mercadorias para o exterior ou para empresas comer- ciais, que operem exclusivamente no ramo de exportação, bem como para armazéns alfandegados e entrepostos aduaneiros;
+- 3 - adicionando o frete auferido por terceiros, seguro, ou despesas marítima, decorrentes do serviço de embarque por via aérea ou na saída de mercadorias para o exterior ou para empresas comerciais, que operem exclusivamente no ramo de exportação, bem como para armazéns alfandegados e entrepostos aduaneiros;
 
 IX - o preço mínimo fixado pela autoridade competente, nas saídas de mercadorias decorrentes de operações de vendas aos encarregados na execução da política de preços mí nimos:
 
 X - 10\* (des por cento) do valor da operação
 
-a) na saída de môveis, máquinas, equipamen tos ou veículos a motor, usados, que tenham sido adquiridos pa- ra comercialização, desde que regularmente registradas as opera ções no livro competente;
+a) na saída de môveis, máquinas, equipamen tos ou veículos a motor, usados, que tenham sido adquiridos para comercialização, desde que regularmente registradas as opera ções no livro competente;
 
 b) na saída de mercadorias integradas no ativo fixo ou imobilizado dos estabelecimentos comerciais ou in dustriais, quando desincorporadas;
 
-c) na saída de obras de arte de qualquer natureza de estabelecimentos inscritos no cadastro de contribu- intes do ICM, e legalmente estabelecidos no ramo de comércio de arte;
+c) na saída de obras de arte de qualquer natureza de estabelecimentos inscritos no cadastro de contribuintes do ICM, e legalmente estabelecidos no ramo de comércio de arte;
 
 XI - o preço das mercadorias, acrescido do valor da prestação do serviço, no fornecimento de mercadorias com prestação de serviços, não incluídos na lista prevista na legislação federal vigente para a cobrança do Imposto sobre Ser viços;
 
-Xil - o preço das morcadorias, se incidente o imposto, na prestação do serviço con fornecimento de mercadori- as quando incluídos na lista prevista pela legislação foderal vigente;
+Xil - o preço das morcadorias, se incidente o imposto, na prestação do serviço con fornecimento de mercadorias quando incluídos na lista prevista pela legislação foderal vigente;
 
 XIII - o valor da industrializaçao acrescido do
 
 - 4 - preço das mercadorias empregadas pelo executor da encomenda, se for o caso, nas saidas de mercadorias em retorno ao estabeleci - mento que as remeteu para industrialização;
 
-XIV - o valor provável da venda futura em re- lação: ao estoque final de mercadorias existen a) tes no estabelecimento, nos casos de baixa ou cancelamento de inscrição, quando não ocorrer transferência a outro contribuinte;
+XIV - o valor provável da venda futura em relação: ao estoque final de mercadorias existen a) tes no estabelecimento, nos casos de baixa ou cancelamento de inscrição, quando não ocorrer transferência a outro contribuinte;
 
-b) às mercadorias encontradas sem documen- tação fiscal ou em estabelecimento não inscrito.
+b) às mercadorias encontradas sem documentação fiscal ou em estabelecimento não inscrito.
 
-**§ 18** - Nas operações interestaduais entre es- tabelecimentos de contribuintes diforentes, quando houver reajos te do valor da operação depois da remessa, a diferença ficará su jeita ao imposto no estabelecimento de origem.
+**§ 18** - Nas operações interestaduais entre estabelecimentos de contribuintes diforentes, quando houver reajos te do valor da operação depois da remessa, a diferença ficará su jeita ao imposto no estabelecimento de origem.
 
 **§ 29** - O montante do imposto sobre produtos industrializados não integra a basc de câlculo definida neste ar tigo;
 
 I - quando a operação constitua fato gerador de ambos os impostos;
 
-II - em relação às mercadorias sujeitas ao im- posto sobre produtos industrializados, com base de cálculo rela- cionada com o preço máximo de venda no varejo, marcado pelo fa - bricante.
+II - em relação às mercadorias sujeitas ao imposto sobre produtos industrializados, com base de cálculo relacionada com o preço máximo de venda no varejo, marcado pelo fa - bricante.
 
 **§ 38** - O montante do imposto sobre operações relativas à circulação de mercadorias é parte integrante e in - dissociável da base de calculo, constituindo o respectivo desta que nos documentos fiscais mera indicação para fins de controle.
 
-**§ 48** - Integram a base de cálculo todas as despesas acessórias debitadas ao destinatário, bem como os des- contos, diferenças ou abatimentos concedidos sob condição, como
+**§ 48** - Integram a base de cálculo todas as despesas acessórias debitadas ao destinatário, bem como os descontos, diferenças ou abatimentos concedidos sob condição, como
 
-- 5 - tal entendidos os que estiverem subordinados a evento futuro e in- certo.
+- 5 - tal entendidos os que estiverem subordinados a evento futuro e incerto.
 
-**§ 59** - Nas operações entre contribuintes dife - rentes, quando a fixaçao do valor da operação depender de fatos ou condições supervenientes à saída da nercadoria, tais como pesagens, análises, medições, classificações e apuração de despesas, o impos to será calculado inicialmente sobre o valor da cotação do dia ou, na sua falta, o valor provável da operação, obtido pela estimativa do elemento desconhecido e, após o implemento deste, sobre a dife- rença, se houver, no estabelecimento de origem.
+**§ 59** - Nas operações entre contribuintes dife - rentes, quando a fixaçao do valor da operação depender de fatos ou condições supervenientes à saída da nercadoria, tais como pesagens, análises, medições, classificações e apuração de despesas, o impos to será calculado inicialmente sobre o valor da cotação do dia ou, na sua falta, o valor provável da operação, obtido pela estimativa do elemento desconhecido e, após o implemento deste, sobre a diferença, se houver, no estabelecimento de origem.
 
 **§ 69** - Em caso de diferença a menor a repetição de indébito fica condicionada ao prévio estorno do crédito pelo destinatário.
 
 **§ 78** - O valor da operação poderá ser arbitrado pela autoridade fiscal;
 
-I - quando não forem exibidos à fiscalização e- lementos comprobatórios desse valor, inclusive em razão de perda ou extravio de livros ou documentos fiscais;
+I - quando não forem exibidos à fiscalização elementos comprobatórios desse valor, inclusive em razão de perda ou extravio de livros ou documentos fiscais;
 
 II - quando os documentos fiscais não representa rem o valor real.
 
@@ -1661,7 +1661,7 @@ II - no caso de veículo, quando tenham mais de 06 (seis) meses de uso ou mais d
 
 **§ 99** - O Secretário das Fínanças poderá estabe- ler, alterar ou revogar pauta de valores para base de cálculo de
 
-- 6 - imposto incidente sobre produtos agro-pecuários, a ser obedecida nas operações de saída de estabelecimento produtor ou nas de en- trada no estabelecimento do contribuinte substituto.
+- 6 - imposto incidente sobre produtos agro-pecuários, a ser obedecida nas operações de saída de estabelecimento produtor ou nas de entrada no estabelecimento do contribuinte substituto.
 
 **§ 10** - Os valores da pauta a que se refere o deverão parágrafo anterior serao uniformes para todo Estado e ser revistos e atualizados semestralmente pelo menos. Art. ll -.
 

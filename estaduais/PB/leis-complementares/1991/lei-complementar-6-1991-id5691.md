@@ -17,11 +17,11 @@ LEI COMPLEMENTAR NO 06 " ESTADO DA PARAÍBA
 
 de 09 de janeiro de 1991
 
-Dispõe sobre a aposentadoria dos Procuradores do Estado, nos termos dos AE tigos 34, § lo, e 136, Inciso V, da Cons- tituição do Estado, e adota outras provi- dências.
+Dispõe sobre a aposentadoria dos Procuradores do Estado, nos termos dos AE tigos 34, § lo, e 136, Inciso V, da Constituição do Estado, e adota outras providências.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Os Procuradores do Estado serão aposen- tados voluntariamente com proventos integrais, após trinta (30) anos de serviço.
+**Art. 10** - Os Procuradores do Estado serão aposentados voluntariamente com proventos integrais, após trinta (30) anos de serviço.
 
 **Art. 20** - Esta Lei Complementar entra em vigor na data de sua publicação.
 

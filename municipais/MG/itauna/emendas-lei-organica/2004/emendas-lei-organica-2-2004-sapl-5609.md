@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.itauna.mg.leg.br/norma/5609"
 fonte_texto: "https://sapl.itauna.mg.leg.br/media/sapl/public/normajuridica/2004/5609/5639_texto_integral.pdf"
 sha256_fonte: "a4e76d231becfbf8d59559fa15633a81e714f87770756ab64a738c14ba497644"
-sha256_texto: "ebc9b269e55a8924b2867c8076a518a1f055e939306630eb7f7f2516eba19431"
+sha256_texto: "8b4530d0e97aa948e625155733162642f46afcc3773031b72b734ec74b3674d8"
 baixado_em: "2026-10-15"
 ---
 
@@ -247,7 +247,7 @@ VII - impugnar as proposições que lhe pareçam contrárias à Constituição, 
 
 VIII - dar posse aos Vereadores e convocar o suplente;
 
-IX - nomear, exonerar, aposentar ou promover servidor da Câmara, bem como conceder- lhe licença, ouvidos os demais integrantes da Mesa Diretora;
+IX - nomear, exonerar, aposentar ou promover servidor da Câmara, bem como conceder-lhe licença, ouvidos os demais integrantes da Mesa Diretora;
 
 X - ordenar as despesas de administração da Câmara;
 

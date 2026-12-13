@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/15805"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/15805/15805_texto_integral.pdf"
 sha256_fonte: "3d560f39a78b9ca66f4ea1a496e0c073df9132e4859acf56ca5d4d29cd2b0db6"
-sha256_texto: "cc6d1cac0c7baeebfc50c897ea0b72788adccbf2c626b5b6a73c103364e64f56"
+sha256_texto: "4f9c3aed2177a6935f3dc057a0dad5864e6903dc2fd10c7da8c56892a4600180"
 baixado_em: "2026-10-22"
 ---
 
@@ -195,7 +195,7 @@ I - Trabalho Docente com Aluno (TDA) : compreende o exercício da docência em c
 
 II - Horas-atividade: de cumprimento obrigatório para todos os docentes, inclusive aos que se encontrem em regime de acumulação de cargos, formada por:
 
-a) Trabalho Docente Coletivo (TDC) : espaço formativo que compreende reuniões pedagógicas da equipe escolar para a construção, o acompanhamento e a avaliação do projeto político- pedagógico da Unidade Educacional e para as atividades de interesse da Secretaria Municipal de Educação;
+a) Trabalho Docente Coletivo (TDC) : espaço formativo que compreende reuniões pedagógicas da equipe escolar para a construção, o acompanhamento e a avaliação do projeto político-pedagógico da Unidade Educacional e para as atividades de interesse da Secretaria Municipal de Educação;
 
 b) Trabalho Docente Individual (TDI) : compreende o atendimento e a recuperação dos alunos, reuniões com pais, atividades educacionais e culturais com alunos;
 

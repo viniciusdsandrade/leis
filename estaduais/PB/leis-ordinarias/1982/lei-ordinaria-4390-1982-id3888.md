@@ -31,4 +31,4 @@ Art. 4e - Esta Lei entrará em vigor na data de sua publicação, revogadas as d
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 12/ maio / 1082
 
-ESTADO DA PARAÍBA •02. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 14 de maio de 1982; 940 da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR Secretaria do Interior e Justiça
+ESTADO DA PARAÍBA •02. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de maio de 1982; 940 da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR Secretaria do Interior e Justiça

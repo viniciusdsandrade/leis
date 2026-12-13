@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5. 710 , de os de janeiro de 19 93
 
-Reconhece de Utilidade Pública a As- sociação de Pais e Amigos de Defici- entes Auditivos-APADA Pombal-Pb.
+Reconhece de Utilidade Pública a Associação de Pais e Amigos de Deficientes Auditivos-APADA Pombal-Pb.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, Oà de janeiro de 1993; 1050 da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, Oà de janeiro de 1993; 1050 da Proclamação da República.
 
 Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 

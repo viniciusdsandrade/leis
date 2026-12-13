@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 LEI N.º s. 497 , de 18 de novembro de 1991
 
-Reconhece de utilidade pública a Asso- ciação Comunitária dos Filhos e Amigos de Serraria de Cima e dá outras provi- dências.
+Reconhece de utilidade pública a Associação Comunitária dos Filhos e Amigos de Serraria de Cima e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecida de utilidade pública a Asso- ciação Comunitária dos Filhos e Amigos de Serraria de Cima, com sede e foro no município de Boqueirão-Pb.
+Art. lQ - Fica reconhecida de utilidade pública a Associação Comunitária dos Filhos e Amigos de Serraria de Cima, com sede e foro no município de Boqueirão-Pb.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. JQ - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 18 de novembro de 1991; lOJQ da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de novembro de 1991; lOJQ da Proclamação da República.
 
 t2-·..e.- C!CERO DE GOVERNADOR
 

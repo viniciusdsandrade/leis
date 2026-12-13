@@ -21,9 +21,9 @@ LEI N.° 3.015 , de 20 de Abril de 1963 Autoriza o Govêrno do Estado a contrair
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a contrair à União, pelo Ministério da Fazenda e através do Banco do Brasil S/A, emprés- timo em Letras do Tesouro Nacional, até a quantia de Cr$ 1.500. 000. 000, 00 (hum bilhão e quinhentos milhões de cruzeiros), com resgate no prazo míni - mo de cinco (5) anos, a juros de seis por cento (6%) ao ano, destinado à execu ção de obras e serviços nos seguintes setores: agrícola, rodoviário, saúde pú blica e eletrificação.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a contrair à União, pelo Ministério da Fazenda e através do Banco do Brasil S/A, empréstimo em Letras do Tesouro Nacional, até a quantia de Cr$ 1.500. 000. 000, 00 (hum bilhão e quinhentos milhões de cruzeiros), com resgate no prazo míni - mo de cinco (5) anos, a juros de seis por cento (6%) ao ano, destinado à execu ção de obras e serviços nos seguintes setores: agrícola, rodoviário, saúde pú blica e eletrificação.
 
-**Parágrafo único** - O plano de aplicação do empréstimo de que trata êste artigo obedecerá às normas gerais aprovadas na Reunião de Go- vernadores realizada em Brasília, em novembro de 1962, sendo que a aplica - ção preferencial será nos setores agrícola (45%), de comunicação e transpor- te (25%), de saúde pública e educação (20%) e de eletrificação (10%).
+**Parágrafo único** - O plano de aplicação do empréstimo de que trata êste artigo obedecerá às normas gerais aprovadas na Reunião de Governadores realizada em Brasília, em novembro de 1962, sendo que a aplica - ção preferencial será nos setores agrícola (45%), de comunicação e transporte (25%), de saúde pública e educação (20%) e de eletrificação (10%).
 
 **Art. 2º** - Fica, igualmente, o Poder Executivo autorizado a emitir, através da Secretaria das Finanças, título da dívida pública, em i -
 
@@ -47,6 +47,6 @@ b) Frigorífico para Batata-Semente
 
 c) Indústria de Leite e Laticínios
 
-d) Programas de Fomento da Secretaria da Agri- cultura em Convênio com o FAGRIN. 1.3. Infra-Estrutura 1.3.1. Projeto e Implantação dos Distritos Industriais do Estado 2.1. Aquisição de Máquinas Rodoviárias 2.2. Conclusão de Rodovias já iniciadas 2.3. Implantação de Rodovias dentro do Plano Prioritá
+d) Programas de Fomento da Secretaria da Agricultura em Convênio com o FAGRIN. 1.3. Infra-Estrutura 1.3.1. Projeto e Implantação dos Distritos Industriais do Estado 2.1. Aquisição de Máquinas Rodoviárias 2.2. Conclusão de Rodovias já iniciadas 2.3. Implantação de Rodovias dentro do Plano Prioritá
 
-- 3 - rio do DER 2.4. Pavimentação 2.5. Construção e Reparos de Campos de Pouso 3. SETOR DE SAÚDE PÚBLICA E EDUCAÇÃO (20%) 3.1. Abastecimento D'Água e Saneamento 3.1.1. João Pessoa 3.1.2. Integralização do Capital do Estado na SANESA 3.1.3. Participação do Estado no Plano Integrado de Saúde 4. ELETRIFICAÇÃO (10%) 4.1. Eletrificação Rural visando potencializar o abaste - cimento dos centros urbanos 4.2. Obrigações do Estado para com o FUNDO DE ELE- TRIFICAÇÃO.
+- 3 - rio do DER 2.4. Pavimentação 2.5. Construção e Reparos de Campos de Pouso 3. SETOR DE SAÚDE PÚBLICA E EDUCAÇÃO (20%) 3.1. Abastecimento D'Água e Saneamento 3.1.1. João Pessoa 3.1.2. Integralização do Capital do Estado na SANESA 3.1.3. Participação do Estado no Plano Integrado de Saúde 4. ELETRIFICAÇÃO (10%) 4.1. Eletrificação Rural visando potencializar o abaste - cimento dos centros urbanos 4.2. Obrigações do Estado para com o FUNDO DE ELETRIFICAÇÃO.

@@ -21,7 +21,7 @@ LEI N.º 3.595, de 19 69 , de 05 de novembro Autoriza a abertura de crédito esp
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir crédito es pecial até a quantia de NCR$ 150.000,00 (cento e cinquenta mil cruzeiros novos), para cobertura das despesas necessárias à efetivação da desapropriação dos imó- veis indispensáveis à construção do "quarteirão judiciário" desta Capital.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir crédito es pecial até a quantia de NCR$ 150.000,00 (cento e cinquenta mil cruzeiros novos), para cobertura das despesas necessárias à efetivação da desapropriação dos imóveis indispensáveis à construção do "quarteirão judiciário" desta Capital.
 
 **Art. 2º** - Esta lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 05 de novembro de 1969; 819 da Proclamação da República.
 

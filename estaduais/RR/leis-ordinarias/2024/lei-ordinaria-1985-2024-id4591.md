@@ -23,7 +23,7 @@ O Presidente da ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga, nos termos
 
 Art. I' A Lei Ordinária n 1.791, de 17 de janeiro de 2023, passaa vigorar com a seguinte alteração:
 
-**Art. 57-A.** O anexo ll desta Lei e suas altera- ções não se aplica ao agricultor íàmiliar, indí- gena e empreendimento conelato quando transportar:
+**Art. 57-A.** O anexo ll desta Lei e suas alterações não se aplica ao agricultor íàmiliar, indígena e empreendimento conelato quando transportar:
 
 l -- leite e derivados, desd-3que para consumo proprio; 11-- animais de pequeno porte; 111-- ovos férteis e pintos, até 200 (duzentos);
 
@@ -31,9 +31,9 @@ IV -- peixes adultos, vivos; e V até 200 (duzentos) quilos de pescado. (AC)
 
 **Art. 57-B** Fica concedido 50% (cinquenta por cento) de desconto das l:axas constantes no
 
-anexo ll ao agricultor familiar, indígena e em- preendimento conelato. (A.C)
+anexo ll ao agricultor familiar, indígena e empreendimento conelato. (A.C)
 
-**Art. 57-C** Para efeitos dessa Lei, considera-se agricultor familiar e indíÊlena aqueles enqua- drados na Lei Federa] n. 1 ]. .326, de 24 de julho de 2006 e suas alterações. (AC)
+**Art. 57-C** Para efeitos dessa Lei, considera-se agricultor familiar e indíÊlena aqueles enquadrados na Lei Federa] n. 1 ]. .326, de 24 de julho de 2006 e suas alterações. (AC)
 
 Art. 2' Esta lei entra em vigor na data de sua publicação e produzirÊtefeitos a partir da execuçãoorçamentária do exercício financeiro subsequente.
 

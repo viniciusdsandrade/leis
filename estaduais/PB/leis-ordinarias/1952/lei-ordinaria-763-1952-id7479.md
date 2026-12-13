@@ -29,7 +29,7 @@ LEI Nº 763 de 18 de agôsto de 1952 Autoriza o Poder Ixecutivo a abrir crédito
 
 Lei nº 602, de 7 de Novembro de 1951, que concede pensão a Ernestina Bulcão da Silva.
 
-**Art. 2º** - Revogam-se as disposições em contrá- rio• Palácio de Redenção, em Joño Pessoa, 18 de agôs to de 1952; 64º da Proclamação da República.
+**Art. 2º** - Revogam-se as disposições em contrário• Palácio de Redenção, em Joño Pessoa, 18 de agôs to de 1952; 64º da Proclamação da República.
 
 - 66 -
 
@@ -37,7 +37,7 @@ João Jurema (Publicado no "Diário Oficial" de 20.8.52). " " " " " " " " " "
 
 LEI N° 764 de 18 de agôsto de 1952 Autoriza o Govêrro do Estado a abrir o crédito especial de ...... 0r$ 277.400,00 para fins que especifica. O GOVERIADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legiglativo decreta e eu parciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir, à Secretaria do Interior e Segurença Pública, c crédito espe- cial de G$ 277.400,00 (duzentos e setenta e sete mil e quatrocento $ cruzeiros), destirado a atender à reforna da Colônia Penal de Nan - gabeira.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir, à Secretaria do Interior e Segurença Pública, c crédito especial de G$ 277.400,00 (duzentos e setenta e sete mil e quatrocento $ cruzeiros), destirado a atender à reforna da Colônia Penal de Nan - gabeira.
 
 Art. 2ª - Esta Lei ertrerá em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio da Redenção, em Jozo Pessos, 18 de a- rôsto de 1952; 64$ de Proclamação de Repúblics.
 

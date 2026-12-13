@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.º 3.063 , de 4 de de 1963 Setembro Autoriza o Poder Exe cutivo a garantir solidariamente as obrigações a serem contraidas pe- lo Saneamento de Campina Grande S/A (SANESA), emitir apólices e caucioná-las, e dá outras provi - dencias.
+LEI N.º 3.063 , de 4 de de 1963 Setembro Autoriza o Poder Exe cutivo a garantir solidariamente as obrigações a serem contraidas pelo Saneamento de Campina Grande S/A (SANESA), emitir apólices e caucioná-las, e dá outras provi - dencias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica o Poder Executivo autorizado a garantir soli - dariamente as obrigações a serem contraidas pelo Saneamento de Campina Gran de S/A (SANESA), por fôrça da operação de abertura de crédito a ser contrata - da com o Banco do Nordeste do Brasil S/A, Banco do Brasil S/A, ou outro estabe lecimento oficial de crédito, pelo prazo de 30 (trinta) anos, a juros não execeden- tes a 3,3/4 % (três e três quartos por cento) ao ano, comissões e outras condições de praxe.
 
-**Art. 29** - A importância oriunda da abertura do crédito refe- rido no artigo anterior, é originário do repasse da operação creditícia a ser con- tratada com o Banco Interamericano de Desenvolvimento, e destina-se ao financi- amento parcial do sistema de abastecimento d'água da cidade de Campina Gran - de, deste Estado.
+**Art. 29** - A importância oriunda da abertura do crédito referido no artigo anterior, é originário do repasse da operação creditícia a ser contratada com o Banco Interamericano de Desenvolvimento, e destina-se ao financiamento parcial do sistema de abastecimento d'água da cidade de Campina Gran - de, deste Estado.
 
 **Art. 3º** - Para efetivação da garantia de que trata o artigo an terior, fica o Poder Executivo igualmente autorizado a emitir apólices de poder liberatório de impostos, taxas e quaisquer dívidas fiscais estaduais, no montan-
 
@@ -31,11 +31,11 @@ ADO NO O 1 1363 Em le
 
 - 2 - te de Cr$ 1.433.422.000, 00 (hum bilhão, quatrocentos e trinta e três milhões e quatrocentos e vinte e dois mil cruzeiros).
 
-**§ 1º** - Para o exercício do poder liberatório das apólices, se rá obrigatório o seu recebimento pelo Estado, mediante simples apresentação d respectivo título às repartições arrecadadoras, independentemente de qualquer formalidade especial, procedimento administrativo ou judicial. $ 2º - As apólices terão o valor nominal de Cr$ 50.000,00 ( cinquenta mil cruzeiros) cada uma, e serão assinadas pelo Governador do Esta- do e pelo Secretário da Fazenda.
+**§ 1º** - Para o exercício do poder liberatório das apólices, se rá obrigatório o seu recebimento pelo Estado, mediante simples apresentação d respectivo título às repartições arrecadadoras, independentemente de qualquer formalidade especial, procedimento administrativo ou judicial. $ 2º - As apólices terão o valor nominal de Cr$ 50.000,00 ( cinquenta mil cruzeiros) cada uma, e serão assinadas pelo Governador do Estado e pelo Secretário da Fazenda.
 
 **§ 3º** - As apólices, quando lançadas em circulação na for - ma do disposto no artigo 39, vencerão juros de 6 % (seis por cento) ao ano, res gatáveis semestralmente.
 
-§ 4? - O resgate das apólices far-se-á de acôrdo com o que preceitua o $ 1º dêste artigo. As apólices não lançadas em circulação serão de- volvidas ao Poder Executivo, quando da liquidação total da operação a que garan tem.
+§ 4? - O resgate das apólices far-se-á de acôrdo com o que preceitua o $ 1º dêste artigo. As apólices não lançadas em circulação serão devolvidas ao Poder Executivo, quando da liquidação total da operação a que garan tem.
 
 **Art. 49** - As apólices de que trata o artigo anterior serão caucionadas no Banco do Nordeste do Brasil S/A., ou no estabelecimento de cré dito que contratar a operação, ficando êste expressamente autorizado a lançá - las em circulação, no caso de inadimplemento de obrigações decorrentes do con trato referido no art. 19.
 

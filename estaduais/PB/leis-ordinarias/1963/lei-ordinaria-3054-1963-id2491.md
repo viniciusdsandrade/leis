@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N.° 3.054 , de 27 de Junho de 19
 
-Abre crédito es pecial para fins que espe- cifica.
+Abre crédito es pecial para fins que especifica.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 

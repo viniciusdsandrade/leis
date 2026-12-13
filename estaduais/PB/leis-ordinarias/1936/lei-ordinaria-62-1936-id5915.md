@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 #. 62 - de 22 de ontubro de 1936 Autoriza e celebrar com o e assignar necordo Covèrno Foderal sobre a organização de varios ser. viçis publicos. 4 Asembléa irrisatha de Estado decreto e eu saneciono a lei se- \*xnte:
 
-**Art. 1** - Pas o Covênio do Estado autobaulo a celebrar e assig- nar com o Govérno de Uso acordos reterentes à organização racional do so descavolvimento dos nos ternos estudodos e contendonados na remião dos secretarios da Agra cultura dos estados, restada recentemente na Capital Pederal sob a presi- denela do ministro da Acrienitura. 2.° - O Gorcruador do Estado poderá escolher entre as for- AI1. mulas estudadas e approvadas as que melhor convierem ao interesse do Es- tado.
+**Art. 1** - Pas o Covênio do Estado autobaulo a celebrar e assignar com o Govérno de Uso acordos reterentes à organização racional do so descavolvimento dos nos ternos estudodos e contendonados na remião dos secretarios da Agra cultura dos estados, restada recentemente na Capital Pederal sob a presi- denela do ministro da Acrienitura. 2.° - O Gorcruador do Estado poderá escolher entre as for- AI1. mulas estudadas e approvadas as que melhor convierem ao interesse do Estado.
 
 **Art. 3.2** - Flor ainda o Poder Executivo autorizado a fazer a re- Polentação que se faer necessaria a esses serviços. - Iteroma-se as disposições em contreto.
 

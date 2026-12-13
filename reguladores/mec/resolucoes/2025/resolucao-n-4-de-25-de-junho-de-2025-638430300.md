@@ -223,7 +223,7 @@ II- as aquisições de material de consumo devem ser efetivadas, preferencialmen
 
 III- as solicitações de contratações diretas, por meio de dispensa de licitação, para aquisição de itens ou contratações de serviços destinados exclusivamente para pesquisa, devem ser fundamentadas por projeto de pesquisa devidamente aprovado na Universidade, que preveja essas demandas;
 
-IV- as solicitações que não puderem ser implementadas por meio de requisição, que não apresentem a totalidade da documentação necessária à implementação da dispensa de licitação ou que não comprovem a caracterização de hipótese de inexigibilidade devem obedecer aos procedimentos necessários à implementação de licitação, com a observância dos prazos indicados no calendário de compras, que é divulgado institucionalmente, por meio de Portaria emitida pela Pró- reitoria de Planejamento e Desenvolvimento (PPLAN).
+IV- as solicitações que não puderem ser implementadas por meio de requisição, que não apresentem a totalidade da documentação necessária à implementação da dispensa de licitação ou que não comprovem a caracterização de hipótese de inexigibilidade devem obedecer aos procedimentos necessários à implementação de licitação, com a observância dos prazos indicados no calendário de compras, que é divulgado institucionalmente, por meio de Portaria emitida pela Pró-reitoria de Planejamento e Desenvolvimento (PPLAN).
 
 **Art. 28** Para a realização de aquisição de bens ou contratação de serviços por meio de dispensa de licitação ou inexigibilidade de licitação, o requerente deve encaminhar à Secretaria do Programa a documentação indicada nas orientações propostas na página do Setor de Compras e Licitações (SECOL) da UFSJ.
 

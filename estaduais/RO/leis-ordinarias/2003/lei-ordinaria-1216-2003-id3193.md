@@ -57,7 +57,7 @@ Departamento de Viação e Obras Públicas do Estado de Rondônia
 
 1920.175121060.1124 Saneamento básico urbano. 4490.5100 16 25.500,00
 
-Agência de Defesa Sanitária Agro- silvopastoril do Estado de Rondô nia
+Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondô nia
 
 1923.206031018.2267 Inspeção e Defesa Sanitária Vegetal. 3390.3000 40 80.000,00 3390.3900 40 50.000,00 130.000,00
 
@@ -89,13 +89,13 @@ Departamento de Viação e Obras Públicas do Estado de Rondônia
 
 1920.041220000.0110 Despesas de Exerc. anteriores. 4490.9200 16 25.500,00
 
-Agência de Defesa Sanitária Agro- silvopastoril do Estado de Rondô nia
+Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondô nia
 
 1923.041221015.2261 Manutenção dos serviços administrati vos gerais. 3390.3900 40 68.000,00 TOTAL 4.590.405,02
 
 CREDITO SUPLEMENTAR ANEXO I SUPLEMENTA NATUREZA F CÓDIGO ESPECIFICAÇÃO DA N VALOR
 
-Agência de Defesa Sanitária Agro- silvopastoril do Estado de Rondô nia
+Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondô nia
 
 1923.041221015.2585 Manutenção de serviços de transpor te. 3390.3000 40 274.500,00
 

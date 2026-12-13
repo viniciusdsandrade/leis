@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/3951"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1999/3951/3951_texto_integral.pdf"
 sha256_fonte: "ae927d8bc9e0b165aa4adbdda165a6213dfba3efd2db2d04148154a8ea35b832"
-sha256_texto: "c4aac16a9cc30bf194852b6a9a5d1fe1396d22a932ffad05112501be4491d66e"
+sha256_texto: "e6498ab4f16a89ae681b296c984a8824c4739fbac2535ffb4fde509aa2cd6421"
 baixado_em: "2026-10-30"
 ---
 
@@ -79,7 +79,7 @@ e) toldos, desde que se limitem a simples coberturas para portas e janelas, sem 
 
 **§ 1º** - Existindo débitos em cobrança judicial, ficará a critério do Departamento de cobrança e Controle de Arrecadação da Secretaria Municipal de Finanças, a liberação da alteração de que trata o “caput”, desde que ocorra a comprovação da existência de garantia oferecida pelo contribuinte, preferencialmente diversa do imóvel objeto da alteração física, em procedimento judicial e que os pagamentos, sendo o caso, estejam rigorosamente unificado.
 
-**§ 3º** - Verificado o fato do parágrafo anterior, a Secretaria Municipal de Finanças comunicá- lo-á ao órgão competente, para que proceda de acordo com a legislação aplicável.”
+**§ 3º** - Verificado o fato do parágrafo anterior, a Secretaria Municipal de Finanças comunicá-lo-á ao órgão competente, para que proceda de acordo com a legislação aplicável.”
 
 **Art. 7º** - O artigo 132 e seu parágrafo único, da Lei nº 5.626, de 29 de novembro de 1985, passam a ter a seguinte redação:
 

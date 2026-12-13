@@ -23,7 +23,7 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMA ZONAS, no uso de sua
 
 DECRETA :
 
-**Art. 1º** - Os vencimentos e proventos dos servidores ativos e inativos do Quadro de Pessoal deste Poder, ficam reajusta-dos em trinta ponto vinte e cinco por cento (30.25%).
+**Art. 1º** - Os vencimentos e proventos dos servidores ativos e inativos do Quadro de Pessoal deste Poder, ficam reajustados em trinta ponto vinte e cinco por cento (30.25%).
 
 **Art. 2º** - Os valores dos Cargos Comissionados; das Funções Gratificadas; da Gratificação de Representação do Gabinete Militar e do Motorista da Presidência, ficam reajustados em trinta ponto vinte e cinco por cento (30.25%).
 

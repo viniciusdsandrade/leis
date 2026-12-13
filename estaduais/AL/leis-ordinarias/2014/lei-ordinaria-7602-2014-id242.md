@@ -59,7 +59,7 @@ I – Nível I - Curso de qualificação profissional, na área de atuação, co
 
 II – Nível II - Curso de especialização (pós-graduação), na área de atuação;
 
-III – Nível III - Curso de mestrado ou 3 (três) cursos de especialização (pós- graduação), todos na área de atuação; e
+III – Nível III - Curso de mestrado ou 3 (três) cursos de especialização (pós-graduação), todos na área de atuação; e
 
 IV – Nível IV - Curso de doutorado ou 4 (quatro) cursos de especialização (pós-graduação), na área de atuação.
 

@@ -5063,7 +5063,7 @@ Prazo de Captação: 01/01/2024 à 31/12/2024
 
 234151 - Fragmento Pernambucano
 
-Taunay Kligerman Produções Artísticas LTDA- ME
+Taunay Kligerman Produções Artísticas LTDA-ME
 
 CNPJ/CPF: 13.461.910/0001-13
 

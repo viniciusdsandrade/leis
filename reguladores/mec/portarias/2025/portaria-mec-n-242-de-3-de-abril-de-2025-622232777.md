@@ -58,7 +58,7 @@ EJA Presencial
 
 Creche
 
-Pré- escola
+Pré-escola
 
 Anos Iniciais
 
@@ -512,7 +512,7 @@ EJA Presencial
 
 Creche
 
-Pré- escola
+Pré-escola
 
 Anos Iniciais
 

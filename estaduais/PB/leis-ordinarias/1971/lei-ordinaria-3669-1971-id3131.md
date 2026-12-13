@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 12** - E reconhecida de utilidade pública a Associação Interamericana de Direito Romano, desta Capital.
 
-**Art. 20** - Revogan-se as disposições em contrá- rio, esta Lei entrará en vigor na data de sua publicação. Palácio do Govêro do distado da Paraíba, em João Pessoa, 19 de outubro de 1971; 638 da Prochamação da Repú blica.
+**Art. 20** - Revogan-se as disposições em contrário, esta Lei entrará en vigor na data de sua publicação. Palácio do Govêro do distado da Paraíba, em João Pessoa, 19 de outubro de 1971; 638 da Prochamação da Repú blica.

@@ -81,7 +81,7 @@ IV - aos militares no ambiente dos quartéis.
 
 **Art. 9o** A assistência religiosa poderá ser prestada fora dos horários normais de visitas e os ministros de culto religioso terão acesso às dependências dos hospitais e estabelecimentos prisionais ou sócio-educativos, onde lhes será prestada toda a colaboração necessária ao desempenho de suas atribuições.
 
-**Art. 10.** O acesso às dependências dos hospitais, estabelecimentos prisionais, sócio- educativos e quartéis, na conformidade do artigo anterior, fica condicionado à apresentação, pelo ministro de culto religioso, de credencial especifica, fornecida pela Secretaria de Estado da Justiça e Cidadania.
+**Art. 10.** O acesso às dependências dos hospitais, estabelecimentos prisionais, sócio-educativos e quartéis, na conformidade do artigo anterior, fica condicionado à apresentação, pelo ministro de culto religioso, de credencial especifica, fornecida pela Secretaria de Estado da Justiça e Cidadania.
 
 **Art. 11.** As entidades religiosas que desejarem prestar assistência religiosa a presos, internados e em quartéis, deverão cadastrar-se na Secretaria de Estado da Justiça e Cidadania, mediante a apresentação de cópia autenticada de seus atos constitutivos, devidamente registrados.
 

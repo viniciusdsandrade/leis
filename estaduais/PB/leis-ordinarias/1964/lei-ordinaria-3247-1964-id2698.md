@@ -21,7 +21,7 @@ LEI N.° 3.247 , de 30 de dezembro de 1964 Eleva gratificação dos Serventuári
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - A atual gratificação mensal atribuída aos serven- tuários da Justiça pela Lei Estadual nº 3.068, de 18 de setembro de 1963, pas sará a obedecer a seguinte tabela: Comarca de la. Entrância Cr$ 6.000,00 Comarca de 2a. Entrância Cr$ 8.000,00 Comarca de 3a. Entrância Cr$ 10.000,00
+**Art. 1º** - A atual gratificação mensal atribuída aos serventuários da Justiça pela Lei Estadual nº 3.068, de 18 de setembro de 1963, pas sará a obedecer a seguinte tabela: Comarca de la. Entrância Cr$ 6.000,00 Comarca de 2a. Entrância Cr$ 8.000,00 Comarca de 3a. Entrância Cr$ 10.000,00
 
 **Art. 2º** - Fica o Poder Executivo autorizado a abrir o cré - dito suplementar necessário ao cumprimento desta Lei.
 

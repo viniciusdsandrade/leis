@@ -33,7 +33,7 @@ lla.cambira , ;~ t f · · )';. i;r~!"I:n r- 8e com ~ mu~icirio de It ;:~po r2.n
 
 ..l. rt . ag - Enqw:!.!1to não S~ re ::l liz:.:~rem. ns ~ J ei çõ e s paraPr~ f ~i to , Vice-Pref e ito e Ve r e c,dor e s , o P od~: r EIt:cutivo do novo mun i cipio s~r~ t:!xf.:l"cido 110r U;7l Prefei to nom', :[.:.r}o 2) ~ 10 Goven1~\dor do Es ] t l UO, o :.11ém das ~tril)i.:i~õcs l'r ~:vist[ls e m ~ ci, ~lüborai:'6. O lu;.• l Ol'ç~!!len to r: cX1-"2d irá dcc rtl t0s- 1 c is 1I ~:.d - rcfercndur.l ll, da Câma r r! r::u- nic i pal .
 
-Art . )2 - ..l,. s e l ei ·.:Õ !: 0 r ;.:ra l)refeito , Vice-Pr~'i'ei to e Ve - r~ (tdo re s rea11zêLr- s c= e o em dat2. des i g !~ Hda !;(" lo 'rrlb unal R e ~:'i on aI El ei tore.l, d e [~ côrdo com u Legi slação e!1 ~igo r . "i) ..', r~~ \_ ..... v'~r"..." . fe> . u'ni- co Sc!'<~ el e se t" ( [3) o número d e Ve r ~ a d o -
+Art . )2 - ..l,. s e l ei ·.:Õ !: 0 r ;.:ra l)refeito , Vice-Pr~'i'ei to e Ve - r~ (tdo re s rea11zêLr- s c= e o em dat2. des i g !~ Hda !;(" lo 'rrlb unal R e ~:'i on aI El ei tore.l, d e [~ côrdo com u Legi slação e!1 ~igo r . "i) ..', r~~ \_ ..... v'~r"..." . fe> . u'nico Sc!'<~ el e se t" ( [3) o número d e Ve r ~ a d o -
 
 .\l't . ". c - ". (VEl'':, DJ) .',rt . 52 - '" ('!J:::l'.', j}) ;\rt , ,~Q - • •• (lfE1'.',DO)
 

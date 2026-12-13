@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 3.216 , de 23 de de 1964 novembro Transforma cargo isola- do, no Quadro Permanente do Es - tado.
+LEI N. 3.216 , de 23 de de 1964 novembro Transforma cargo isolado, no Quadro Permanente do Es - tado.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O cargo de Diretor da Divisão de Educação Física, nível F-26, de provimento em comissão, passa a integrar, no Quadro Perma - nente do Estado, a tabela dos cargos isolados, de provimento efetivo, classifi- cado no mesmo nível, com a sua lotação fixada no Departamento de Educação.
+**Art. 19** - O cargo de Diretor da Divisão de Educação Física, nível F-26, de provimento em comissão, passa a integrar, no Quadro Perma - nente do Estado, a tabela dos cargos isolados, de provimento efetivo, classificado no mesmo nível, com a sua lotação fixada no Departamento de Educação.
 
 **Parágrafo único** - O cargo, agora transformado, de que tra - ta êste artigo, será provido, em caráter efetivo, pelo seu atual ocupante.
 
@@ -33,7 +33,7 @@ LICAD ICIAL DE - 2-1
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.216-A , de 23 de novembro de 1964 Altera nível de vencimen tos de cargo isolado, no Quadro Per manente do Estado e dá outras provi- dências.
+LEI N.° 3.216-A , de 23 de novembro de 1964 Altera nível de vencimen tos de cargo isolado, no Quadro Per manente do Estado e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

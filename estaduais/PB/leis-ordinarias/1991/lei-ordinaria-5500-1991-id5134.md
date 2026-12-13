@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 500 , de 18 de novembro de 19 91
 
-Reconhece de utilidade pública a Asso- ciação Comunitária dos Filhos e Amigos de Caturité e dá outras providências.
+Reconhece de utilidade pública a Associação Comunitária dos Filhos e Amigos de Caturité e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lo - Fica reconhecida de utilidade pública a As- sociação Comunitária dos Filhos e Amigos de Caturité, com sede e fo- ro no município de Boqueirão-Pb.
+Art. lo - Fica reconhecida de utilidade pública a Associação Comunitária dos Filhos e Amigos de Caturité, com sede e foro no município de Boqueirão-Pb.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua pu blicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 18 de novembro de 1991; 1030 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de novembro de 1991; 1030 da Proclamação da República.
 
 12:\_,,\_\_\_ CÍCERO DE GOVERNADOR EM
 

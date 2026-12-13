@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.altogarcas.mt.leg.br/norma/3"
 fonte_texto: "https://sapl.altogarcas.mt.leg.br/ta/3/text"
 sha256_fonte: "a9b38541ebff915952fb732662492bd86be1b455dc4290bfbec4235d6aa5d61d"
-sha256_texto: "39255d664c5b19f1e1b417fab3ff56b4f6a9fe36c9b34f9289b12c54d31dba36"
+sha256_texto: "718d2bb415fb0ccfe2cdfd6cc2d0476a47c9fe84352c1b306df878f9fbef767d"
 capturado_em_fonte: "2026-10-21T05:30:49.599692-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -230,7 +230,7 @@ O órgão gestor da política de assistência social no Município de Alto Garç
 
 Art. 8º.
 
-O Sistema Único de Assistência Social no âmbito do Município de Alto Garças/MT organiza- se pelos seguintes tipos de proteção:
+O Sistema Único de Assistência Social no âmbito do Município de Alto Garças/MT organiza-se pelos seguintes tipos de proteção:
 
 
 I –
@@ -1583,7 +1583,7 @@ Ausência ou limitação de autonomia, de capacidade, de condições ou de meios
 
 Art. 41.
 
-Os benefícios eventuais prestados em virtude de desastre ou calamidade pública constituem- se provisão suplementar e provisória de assistência social para garantir meios necessários à sobrevivência da família e do indivíduo, com o objetivo de assegurar a dignidade e a reconstrução da autonomia familiar e pessoal.
+Os benefícios eventuais prestados em virtude de desastre ou calamidade pública constituem-se provisão suplementar e provisória de assistência social para garantir meios necessários à sobrevivência da família e do indivíduo, com o objetivo de assegurar a dignidade e a reconstrução da autonomia familiar e pessoal.
 
 
 Art. 42.

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 292/61 PROCESSO 158
 fonte: "https://sapl.campinas.sp.leg.br/norma/26281"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1962/26281/26281_texto_integral.pdf"
 sha256_fonte: "de1865c2eef0c24cddfdcaf2c7bbef1abcdbd53363eaabee0e4bb47d076e56e8"
-sha256_texto: "9a2eb46ceb70ed740224c3950ace27b5fa11417b5501d103f11a37c840d102a2"
+sha256_texto: "0ddd9bf9763b8e905757483e1f1f1c55685190137030d27bb38bf14dd55d7988"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a
 
 #### CAPÍTULO I DA INCIDÊNCIA
 
-**Artigo 1º** – O imposto sobre transmissão de propriedade imobiliária “inter- vivos” (Cont., art. 29 nº III Emenda Const. nº 5 e Lei Municipal nº 2004, de 24 de novembro de 1961) tem como fato gerador qualquer ato entre vivos, a título oneroso ou gratuito, inclusive quando praticado para realização de capital subscrito em pessoa jurídica de qualquer tipo, espécie ou objeto, que importe:
+**Artigo 1º** – O imposto sobre transmissão de propriedade imobiliária “inter-vivos” (Cont., art. 29 nº III Emenda Const. nº 5 e Lei Municipal nº 2004, de 24 de novembro de 1961) tem como fato gerador qualquer ato entre vivos, a título oneroso ou gratuito, inclusive quando praticado para realização de capital subscrito em pessoa jurídica de qualquer tipo, espécie ou objeto, que importe:
 
 I – Transmissão de domínio, pleno ou não, de bem imóvel;
 
@@ -65,7 +65,7 @@ Parágrafo Único – As guias de recolhimento serão obrigatoriamente visadas p
 
 **Artigo 7º** – O imposto será calculado sobre o valor dos bens ou direitos transmitidos.
 
-**§ 1º** – O imposto devido pelas transmissões oriundas de promessa ou compromisso de compra e venda e de permuta de imóveis será pago tomando- se por base o valor do imóvel prometido ou compromissado na data do compromisso ou da permuta.
+**§ 1º** – O imposto devido pelas transmissões oriundas de promessa ou compromisso de compra e venda e de permuta de imóveis será pago tomando-se por base o valor do imóvel prometido ou compromissado na data do compromisso ou da permuta.
 
 **§ 2º** – É facultado ao compromissário comprador, bem como ao primeiro cessionário, ainda que esteja quitado ou vencido o compromisso, recolher por antecipação e pelo valor do imóvel na data do compromisso originário o imposto sobre transmissão da propriedade imobiliária “inter-vivos” devido pela transmissão.
 

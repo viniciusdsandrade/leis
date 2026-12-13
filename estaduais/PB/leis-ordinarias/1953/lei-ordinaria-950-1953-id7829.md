@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 950, de 4 de novembro de 19 53 Reconhece de utilidade pu- blica a Conferencia de Sao Vicen te de Paulo, de Soledade.
+LEI N. 950, de 4 de novembro de 19 53 Reconhece de utilidade publica a Conferencia de Sao Vicen te de Paulo, de Soledade.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -19,7 +19,7 @@ LEI Nº 1875 de 20/12/1988
 
 ALTERA o artigo 32 e parágrafo único da Lei nº 1778 de 08 de janeiro de 1987 e dá outras providências.
 
-**Art. 1º** - O art. 32 e parágrafo único da Lei nº 1778, de 8 de janeiro de 1987, passam a vigorar com a seguinte redação: “Art. 32 - Readaptação e o aproveitamento do integrante do Grupo Magistério em cargo compatível com a sua capacidade fí-sica e/ou mental, atestada em inspeção médica oficial, e far-se-á por transferência de um para outro cargo do mesmo quadro ou de diferente quadro de pessoal.
+**Art. 1º** - O art. 32 e parágrafo único da Lei nº 1778, de 8 de janeiro de 1987, passam a vigorar com a seguinte redação: “Art. 32 - Readaptação e o aproveitamento do integrante do Grupo Magistério em cargo compatível com a sua capacidade física e/ou mental, atestada em inspeção médica oficial, e far-se-á por transferência de um para outro cargo do mesmo quadro ou de diferente quadro de pessoal.
 
 **Parágrafo único** - A readaptação prevista neste artigo não acarretará redução de vencimentos ou vantagens legais.”
 

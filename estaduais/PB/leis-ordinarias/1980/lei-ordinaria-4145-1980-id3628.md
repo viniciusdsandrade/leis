@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA junho
 
-LEI N.° 4.145 , de 03 de de 1980 Dispõe sobre revisão de proventos dos Ex-Combatentes e dã ou- tras providências.
+LEI N.° 4.145 , de 03 de de 1980 Dispõe sobre revisão de proventos dos Ex-Combatentes e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - 0 Servidor Público Civil ou Militar, ex-Combatentes da Segunda Guerra Mundial, que tenha, comprovadamente, participado de operações bé- licas, ou servido em áreas consideradas zonas de Guerra, como tais definidas e con- figuradas na legislaçãovigente, passarão a ter seus proventos reajustados com base na retribuição correspondente ao vencimento que estiver percebendo o servidor em ati vidade, de mesma categoria funcional e de igual classe, nível ou código.
+**Art. 1º** - 0 Servidor Público Civil ou Militar, ex-Combatentes da Segunda Guerra Mundial, que tenha, comprovadamente, participado de operações bélicas, ou servido em áreas consideradas zonas de Guerra, como tais definidas e configuradas na legislaçãovigente, passarão a ter seus proventos reajustados com base na retribuição correspondente ao vencimento que estiver percebendo o servidor em ati vidade, de mesma categoria funcional e de igual classe, nível ou código.
 
-Parágrafo Único - A comprovação documental de que trata este artigo, sera feita mediante a apresentação de Certificado e Diploma de Medalha de Guerra ou de certidão autêntica, fornecida pela Unidade Militar em que servia o in- teressado.
+Parágrafo Único - A comprovação documental de que trata este artigo, sera feita mediante a apresentação de Certificado e Diploma de Medalha de Guerra ou de certidão autêntica, fornecida pela Unidade Militar em que servia o interessado.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,
 

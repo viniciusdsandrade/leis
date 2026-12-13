@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.509 , de 27 de de 1983 setembro Autoriza a criação de uma Escola Estadual de 10 Grau e dã outras providên- cias.
+LEI N.° 4.509 , de 27 de de 1983 setembro Autoriza a criação de uma Escola Estadual de 10 Grau e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

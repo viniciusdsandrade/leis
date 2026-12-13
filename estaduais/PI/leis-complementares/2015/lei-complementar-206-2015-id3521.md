@@ -21,7 +21,7 @@ LEI COMPLEMENTAR Nº206 DE 19 DE MAIO DE 2015 Estende e institui aos servidores 
 
 O GOVERNADOR DO ESTADO DO PIAUI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°** A assistência à saúde dos servidores em exercício de cargo em comissão, símbolo PJG, do Poder Judiciário, será prestada na forma de auxílio financeiro, denominado de auxílio- saúde.
+**Art. 1°** A assistência à saúde dos servidores em exercício de cargo em comissão, símbolo PJG, do Poder Judiciário, será prestada na forma de auxílio financeiro, denominado de auxílio-saúde.
 
 **Parágrafo único.** O reajuste previsto no caput deste artigo não incide sobre às demais vantagens remuneratórias
 

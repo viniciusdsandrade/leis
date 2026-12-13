@@ -21,7 +21,7 @@ LEI N.1.021, de 13 de Janeiro Autoriza o Governo dg Esta do a doar terrenos a Le
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 12** - Fica o Governo do Estado autorizado a doar à Legião Brasileira de Assistência os terrenos onde es - tão edificados os prédios da Maternidade "Cândida Vargas" e do Hospital Infantil " Arlinda Marques dos Reis", ambos desta Ca- pital.
+**Art. 12** - Fica o Governo do Estado autorizado a doar à Legião Brasileira de Assistência os terrenos onde es - tão edificados os prédios da Maternidade "Cândida Vargas" e do Hospital Infantil " Arlinda Marques dos Reis", ambos desta Capital.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba em Toão Pessoa, 13 de Janeiro de 1954; 662 da Proclamação da Repú- Yout Elemen ls de ling
 
@@ -31,8 +31,8 @@ GOVÊRNO DA PARAÍBA LEl N.1.020, de 13 de Janeiro de 1954 Autoriza o Govêrno d
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 18** - Fica o Governo do Estado autorizado a doar a Legião Brasileira de Assistência os terrenos onde es - tão edificados os prédios da Maternidade "Cândida Vargas" e do Hospital Infantil " Arlinda Marques dos Reis", ambos desta Ca- pital.
+**Art. 18** - Fica o Governo do Estado autorizado a doar a Legião Brasileira de Assistência os terrenos onde es - tão edificados os prédios da Maternidade "Cândida Vargas" e do Hospital Infantil " Arlinda Marques dos Reis", ambos desta Capital.
 
-**Art. 29** - Esta Le1 entrará em v1gor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba em João Pessoa, 13 de Janeiro de 1954} 662 da Proclamação da Repú- blica. Jou Genuls de ling
+**Art. 29** - Esta Le1 entrará em v1gor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba em João Pessoa, 13 de Janeiro de 1954} 662 da Proclamação da República. Jou Genuls de ling
 
 Publicada no DIÁRIO OFICIAL desta data SECRETARIA DO GOVÊRNO, em 16 de Janeiro de 1954

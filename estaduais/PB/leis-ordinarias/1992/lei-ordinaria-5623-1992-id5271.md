@@ -23,9 +23,9 @@ O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lO - Fica instituído o Fundo Estadual de Ciência e Tecnologi a da Paraíba (FECT).
 
-**Art. 20** - O Fundo Estadual de Ciência e Tecnologi a da Paraíba (FECT) tem por finalidade apoiar financiam ento de programas e projetos de pesquisas e desenvolv imento, que sejam considera dos, por maioria simples do Conselho Estadual de Ciência e Tecnologi a (CECT), de relevância para o desenvolv imento científico e tecnológic o do Es- tado.
+**Art. 20** - O Fundo Estadual de Ciência e Tecnologi a da Paraíba (FECT) tem por finalidade apoiar financiam ento de programas e projetos de pesquisas e desenvolv imento, que sejam considera dos, por maioria simples do Conselho Estadual de Ciência e Tecnologi a (CECT), de relevância para o desenvolv imento científico e tecnológic o do Estado.
 
-**Art. 30** - O apoio financeiro a que se refere o artigo anterior será concedido a instituiçõ es de ensino, pesquisa e desen- volviment o, formalmen te constituíd as, públicas ou privadas, em opera- ção no Estado da Paraíba, de acordo com os critérios , mecanismo s e procedime ntos do Plano de Ciência e Tecnologi a.
+**Art. 30** - O apoio financeiro a que se refere o artigo anterior será concedido a instituiçõ es de ensino, pesquisa e desenvolviment o, formalmen te constituíd as, públicas ou privadas, em operação no Estado da Paraíba, de acordo com os critérios , mecanismo s e procedime ntos do Plano de Ciência e Tecnologi a.
 
 **Art. 40** - Constitui rão recursos do FECT:
 
@@ -53,7 +53,7 @@ V - out ras fon tes de rec urs os ter na ou ext ern a.
 
 am ent ária re- Par ágr afo úni co - A dot açã o orç
 
-xi- a de form a pro gre ssi va, nos pró fer ida no item I ser á con sig nad (hum trê s ano s, de aco rdo com os seg uin tes val ore s: 199 2 - 1% mos (do is mei o por cen to) ; 199 4 - 2,5% por cen to) ; 199 3 - 1,5% (hum e e mei o por cen to) .
+xi-a de form a pro gre ssi va, nos pró fer ida no item I ser á con sig nad (hum trê s ano s, de aco rdo com os seg uin tes val ore s: 199 2 - 1% mos (do is mei o por cen to) ; 199 4 - 2,5% por cen to) ; 199 3 - 1,5% (hum e e mei o por cen to) .
 
 con ta esp e- Art . 5Q - O sal do dis pon ive l da ica do l "Fu ndo Est adu al de Ciê nci a e Tec nol ogi a" pod erá ser apl cia cá- de ban co int egr ant e da red e ban no mer cad o fin anc eir o, atr avé s des sas ndo ao Fun do o res ult ado ria Fed era l ou Est adu al, rev erte apl ica çõe s.
 
@@ -71,7 +71,7 @@ II - 20% (vi nte por cen to) par dia nte apr o- Apo io à Pes qui sa - FAP ESQ ,
 
 -3- Est adu al de Ciê nci a e Tec nol ogi a;
 
-III - 60% (se sse nta por cen to) par a o CONSELHO ESTADUAL DE CitN CIA E TECNOLOGIA, par a a- plic açã o med iant e cot ejo e ava liaç ão dos pro gram as set ori ais de Ciê nci a e Tec nol o- gia enc ami nha dos pel as Sec reta rias de Es- tad o, Em pres as e Uni dad es de Pes qui sa e Des env olv ime nto Est ata is, bem com o pel a FAPESQ, FUNCETI e UEPB - Uni ver sida de Es- tad ual da Par aíb a.
+III - 60% (se sse nta por cen to) par a o CONSELHO ESTADUAL DE CitN CIA E TECNOLOGIA, par a a- plic açã o med iant e cot ejo e ava liaç ão dos pro gram as set ori ais de Ciê nci a e Tec nol o- gia enc ami nha dos pel as Sec reta rias de Estad o, Em pres as e Uni dad es de Pes qui sa e Des env olv ime nto Est ata is, bem com o pel a FAPESQ, FUNCETI e UEPB - Uni ver sida de Estad ual da Par aíb a.
 
 Par ágr afo úni co - Os rec urs os, qua ndo dis po- nív eis , ser ão rep ass ado s à FUN CET I, à FAPESQ e ao CECT, man tida em cad a tran sfe rên cia , a pro por cio nal ida de a que se ref ere est e art i- go.
 
@@ -83,12 +83,12 @@ Art . 10 - A Sec reta ria Exe cut iva do CECT, de- sem pen had a pel a Sec reta 
 
 Art . 11 - Fic a ext into o Fun do de Des env olv i- men to Cie ntíf ico e Tec nol ógi co do Est ado da Par aíb a - FDC T, cria do pel a Lei no 4.4 16, de 27 de ago sto de 198 2.
 
-Par ágr afo úni co - O pat rim ôni o mo bili ário e imo bili ário per ten cen te ao Fun do de que tra ta o "ca put " des te ar- tigo inc orp ora r-se -á ao FEC T.
+Par ágr afo úni co - O pat rim ôni o mo bili ário e imo bili ário per ten cen te ao Fun do de que tra ta o "ca put " des te artigo inc orp ora r-se -á ao FEC T.
 
 -4-
 
 **Art. 12** - Esta Lei entra em vigor na data de sua publica ção, revoga das as dispos ições em contrá rio.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa , 06 de julho de 1992; 104Q da Proclam ação da Repú- blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa , 06 de julho de 1992; 104Q da Proclam ação da República.
 
 GOVERNADO

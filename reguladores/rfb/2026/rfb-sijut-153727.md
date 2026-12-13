@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153727
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153727/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153727"
-sha256_texto: "6f138e0010a5cf90faf63efd8bb4413a4c7030aceebf5f54cc55f34ca53b404b"
+sha256_texto: "d30926a8a97876bfd8b15fc4ea42aa903bca363bed89441b2c550ce26f2490c2"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -81,7 +81,7 @@ Classificação da mercadoria:
 
 REGRA 3
 
-Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar- se da forma seguinte:
+Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar-se da forma seguinte:
 
 a) A posição mais específica prevalece sobre as mais genéricas. Todavia, quando duas ou mais posições se refiram, cada uma delas, a apenas uma parte das matérias constitutivas de um produto misturado ou de um artigo composto, ou a apenas um dos componentes de sortidos acondicionados para venda a retalho, tais posições devem considerar-se, em relação a esses produtos ou artigos, como igualmente específicas, ainda que uma delas apresente uma descrição mais precisa ou completa da mercadoria.
 

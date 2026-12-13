@@ -123,9 +123,9 @@ Cep.: 76.801-911 69 3216.2816 www.ale.ro.gov.br
 
 AUTÓGRAFO DE LEI N° 260/2015 Acrescenta, altera e revoga dispositivos da
 
-Lei n° 688, de 27 de dezembro de 1996, que instituiu o Imposto sobre Operações relativas à Circulação de Mercadorias e so- bre Prestação de Serviços de Transporte In- terestadual e Intermunicipal e de Comuni- cação - ICMS. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta:
+Lei n° 688, de 27 de dezembro de 1996, que instituiu o Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta:
 
-**Art. 1°.** Os dispositivos adiante enumerados da Lei n° 688, de 27 de dezembro de 1996, que instituiu o Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunica- ção - ICMS passam a vigorar com as seguintes redações: "Art. 11-A.
+**Art. 1°.** Os dispositivos adiante enumerados da Lei n° 688, de 27 de dezembro de 1996, que instituiu o Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMS passam a vigorar com as seguintes redações: "Art. 11-A.
 
 XIV - solidariamente, a pessoa que tenha interesse comum na situação que constitua o fato gerador da obrigação tributária principal e acessória, inclusive o contabilista definido no § 3º ou a organização contábil;
 
@@ -189,7 +189,7 @@ II - o parágrafo único do artigo 57 e o inciso VII do artigo 163, ambos da Lei
 
 I - a partir de 1º de janeiro de 2016 em relação ao disposto nos artigos 1° e 2°; e
 
-II - a partir da data da publicação da Lei n° 2.620, de 4 de novembro de 2011, em re- lação ao disposto no inciso I do artigo 3°. ASSEMBLEIA LEGISLATIVA, 3 de dezembro de 2015. Deputado MAURÃO DE CARVALHO Presidente - ALE/RO
+II - a partir da data da publicação da Lei n° 2.620, de 4 de novembro de 2011, em relação ao disposto no inciso I do artigo 3°. ASSEMBLEIA LEGISLATIVA, 3 de dezembro de 2015. Deputado MAURÃO DE CARVALHO Presidente - ALE/RO
 
 DEBUTADOS Major Amarante 390 Arigolândia Porto Velho|RO.
 

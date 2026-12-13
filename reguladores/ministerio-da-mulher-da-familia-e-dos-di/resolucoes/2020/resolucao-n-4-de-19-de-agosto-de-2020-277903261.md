@@ -41,7 +41,7 @@ CONSIDERANDO que a interrupção das atividades do CNDM ocasiona prejuízos à P
 
 **§ 3º** A convocação deverá ser expedida pelo correio eletrônico da Coordenação- Geral do CNDM, por determinação da Presidente;
 
-**§ 4º** Na ausência da Presidente, a atribuição de convocar as reuniões e conduzi- las será em conformidade com a previsão regimental;
+**§ 4º** Na ausência da Presidente, a atribuição de convocar as reuniões e conduzi-las será em conformidade com a previsão regimental;
 
 **§ 5º** A Secretaria Nacional de Políticas para as Mulheres deve garantir canal de videoconferência acessível para realização das Reuniões virtuais;
 

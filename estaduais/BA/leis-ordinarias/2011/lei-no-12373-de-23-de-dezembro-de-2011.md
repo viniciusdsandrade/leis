@@ -718,7 +718,7 @@ trata o Item VIII da Tabela I.
 
 7) Na hipótese de compra e venda com mútuo e garantia hipotecária ou alienação fiduciária, as taxas serão devidas sobre o valor da transação e sobre o valor da dívida, respectivamente.
 
-8) Sendo objeto da escritura de transmissão mais de uma unidade imobiliária, será considerado o valor de cada unidade em separado, para efeito de cobrança das taxas. Caso não estejam fixados os valores individuais dos imóveis, efetuar- se-á a divisão do valor total da avaliação destes pela sua quantidade, observado o limite previsto na nota I-1.
+8) Sendo objeto da escritura de transmissão mais de uma unidade imobiliária, será considerado o valor de cada unidade em separado, para efeito de cobrança das taxas. Caso não estejam fixados os valores individuais dos imóveis, efetuar-se-á a divisão do valor total da avaliação destes pela sua quantidade, observado o limite previsto na nota I-1.
 
 9) As taxas serão calculadas com base nos seguintes parâmetros, prevalecendo o que for maior:
 

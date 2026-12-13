@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.claraval.mg.leg.br/norma/1451"
 fonte_texto: "https://sapl.claraval.mg.leg.br/media/sapl/public/normajuridica/2024/1451/lei_organica_claraval.pdf"
 sha256_fonte: "4df436e322ad4af71c473419fd0cda13609ad30d40c28a7f74de9c2599d042df"
-sha256_texto: "747b2c6a41c74cbf6b39bfa011b242eb4e2046b849df084ebea7e714e0f17078"
+sha256_texto: "7d0b478c8912b6119a602ab503c15032eda80e7f66c7aebea08bbc15a37c2b77"
 baixado_em: "2026-10-15"
 ---
 
@@ -153,7 +153,7 @@ XXXV. promover a acessibilidade nas edificações e logradouros de uso público 
 
 XXXVI. desapropriar, por necessidade ou utilidade pública, ou por interesse social, nos casos previstos em lei;
 
-XXXVII. elaborar o Plano Diretor, estabelecendo, no que couber, o adequado ordenamento territorial, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano, respeitando-se o Código de Obras, Código de Meio Ambiente, Política Municipal de Recursos Hídricos e Plano de Municipal de Saneamento, preservando- se condições naturais de iluminação e ventilação;
+XXXVII. elaborar o Plano Diretor, estabelecendo, no que couber, o adequado ordenamento territorial, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano, respeitando-se o Código de Obras, Código de Meio Ambiente, Política Municipal de Recursos Hídricos e Plano de Municipal de Saneamento, preservando-se condições naturais de iluminação e ventilação;
 
 XXXVIII. estabelecer normas de prevenção e controle de ruído, da poluição do meio ambiente, do espaço aéreo e das águas, inclusive demarcar o reflorestamento às margens dos rios;
 
@@ -309,7 +309,7 @@ DA COMPETÊNCIA PRIVATIVA
 
 I. eleger sua Mesa Diretora e Comissões Permanentes, bem como destituí-las, na forma desta Lei Orgânica e do Regimento Interno;
 
-II. elaborar seu Regimento Interno, o qual disporá sobre sua organização político- administrativa, provimento de cargos de seus servidores e todo e qualquer assunto de sua administração interna;
+II. elaborar seu Regimento Interno, o qual disporá sobre sua organização político-administrativa, provimento de cargos de seus servidores e todo e qualquer assunto de sua administração interna;
 
 III. dispor sobre sua organização, funcionamento, política, criação, transformação ou extinção de cargos e funções de seus serviços e a iniciativa de lei para a fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentarias e prévia dotação orçamentária própria;
 
@@ -327,7 +327,7 @@ b) as contas de que trata esse inciso deverão ficar por sessenta dias, anualmen
 
 VIII. declarar a perda do mandato do Prefeito, do Vice-Prefeito e dos Vereadores, nos casos previstos em lei;
 
-IX. processar e julgar o prefeito e os vereadores, por prática de infração político- administrativa, na forma desta Lei Orgânica, utilizando no que couber a legislação federal;
+IX. processar e julgar o prefeito e os vereadores, por prática de infração político-administrativa, na forma desta Lei Orgânica, utilizando no que couber a legislação federal;
 
 X. proceder a tomadas de contas da Prefeitura Municipal, quando não apresentadas à Câmara dentro do prazo de sessenta dias após a abertura da sessão legislativa;
 
@@ -389,7 +389,7 @@ DA POSSE
 
 **Artigo 14.** No primeiro ano de cada legislatura, no dia 1° de janeiro, às 10:00 (dez) horas, em sessão solene de instalação, independente do quorum, os Vereadores, sob a Presidência do Vereador mais votado dentre os presentes, prestarão compromisso e tomarão posse.
 
-**§1°.** O Vereador que não tomar posse, na sessão prevista neste artigo, deverá fazê- lo no prazo de 15 (quinze) dias corridos, salvo motivo justo e aceito pela Câmara.
+**§1°.** O Vereador que não tomar posse, na sessão prevista neste artigo, deverá fazê-lo no prazo de 15 (quinze) dias corridos, salvo motivo justo e aceito pela Câmara.
 
 **§2º.** Ao ser empossado, o Vereador prestará o seguinte compromisso:
 
@@ -995,7 +995,7 @@ V. deixar de apresentar à Câmara, no devido tempo, o Plano Plurianual de Inves
 
 VI. deixar de cumprir o orçamento aprovado para o exercício financeiro;
 
-VII. praticar contra expressa disposição de lei, ato de sua competência ou omitir- se na sua prática;
+VII. praticar contra expressa disposição de lei, ato de sua competência ou omitir-se na sua prática;
 
 VIII. omitir-se ou negligenciar, na defesa dos bens, rendas, direitos ou interesses do Município, sujeitos à administração da Prefeitura Municipal;
 
@@ -1211,7 +1211,7 @@ DOS BENS MUNICIPAIS
 
 **Artigo 94.** Pertencem ao patrimônio municipal às terras devolutas que se localizarem dentro de seus limites.
 
-**Artigo 95.** Todos os bens municipais deverão ser cadastrados com a identificação respectiva, numerando- se os móveis, segundo o que for estabelecido em regulamento.
+**Artigo 95.** Todos os bens municipais deverão ser cadastrados com a identificação respectiva, numerando-se os móveis, segundo o que for estabelecido em regulamento.
 
 **Artigo 96.** Cabe ao Prefeito Municipal a administração dos bens municipais, respeitada a competência da Câmara quanto àqueles utilizados em seus serviços e sob seu uso e guarda.
 
@@ -1545,7 +1545,7 @@ d) livros, jornais, periódicos e o papel destinado à sua impressão.
 
 **§1º.** A proibição do inciso VI, “a”, é extensiva às autarquias e às fundações instituídas ou mantidas pelo Município, no que se refere ao patrimônio, à renda e aos serviços, vinculados aos seus fins essenciais ou deles decorrentes.
 
-**§2º.** As proibições do inciso VI, “a” e do parágrafo anterior, não se aplicam ao patrimônio, à renda e aos serviços relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contra- prestação ou pagamento de preços, ou tarifas pelo usuário.
+**§2º.** As proibições do inciso VI, “a” e do parágrafo anterior, não se aplicam ao patrimônio, à renda e aos serviços relacionados com exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contraprestação ou pagamento de preços, ou tarifas pelo usuário.
 
 **§3º.** As proibições expressas no inciso VI, alínea “b” e “c”, compreendem somente o patrimônio, a renda e os serviços, relacionados com as finalidades essenciais das entidades nelas mencionadas.
 
@@ -1815,7 +1815,7 @@ XIII. autorizar o Município a criar dispositivos e instrumentos que visem ao ap
 
 XIV. autorizar o Município a criar ou participar de Consórcios Nacionais e Internacionais de Proteção Ambiental, com a finalidade de realização ou participação em estudos regionais, visando a manutenção, recuperação e conservação da natureza, assegurando-se para tanto do CONDEMA, ou delegando ao referido Conselho tais atribuições;
 
-XV. criar dispositivos ou instrumentos que regulem e proporcionem a ocupação e o uso operacional do solo urbano e rural, bem como sua recuperação, destacando- se:
+XV. criar dispositivos ou instrumentos que regulem e proporcionem a ocupação e o uso operacional do solo urbano e rural, bem como sua recuperação, destacando-se:
 
 a) a limpeza e sua manutenção, dos terrenos baldios da zona urbana, exigindo-se de seus proprietários tais providências, sob pena da Lei;
 

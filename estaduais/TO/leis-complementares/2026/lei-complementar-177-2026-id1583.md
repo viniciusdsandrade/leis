@@ -131,7 +131,7 @@ X – apoio e fomento à pesca esportiva e ao turismo de pesca.
 
 ##### Seção I Da aqüicultura
 
-**Art. 6º** A atividade pesqueira e aquícola de que trata esta Lei Complementar, no que se refere à coleta, captura e transporte de organismos aquáticos silvestres para fins técnico- científicos ou comerciais, observará a legislação federal e estadual pertinente, especialmente a
+**Art. 6º** A atividade pesqueira e aquícola de que trata esta Lei Complementar, no que se refere à coleta, captura e transporte de organismos aquáticos silvestres para fins técnico-científicos ou comerciais, observará a legislação federal e estadual pertinente, especialmente a
 
 Lei Federal nº 11.959, de 29 de junho de 2009, e a Lei Estadual nº 2.034, de 16 de abril de 2009.
 

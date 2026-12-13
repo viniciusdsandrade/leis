@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N.º 5.092 , de 03 de outubro de 19 88
 
-Ajusta as Tabelas de Venciment os da Se cretaria do Tribunal de Justiça e da Corre- gedoria de Justiça, aos termos da Lei n9 4.933, de 01 de julho de 1987, e dá outras providênc ias.
+Ajusta as Tabelas de Venciment os da Se cretaria do Tribunal de Justiça e da Corregedoria de Justiça, aos termos da Lei n9 4.933, de 01 de julho de 1987, e dá outras providênc ias.
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e
 
 Anexos às leis n9s 5.073 e 5.072, ambas de 23 de agosto de 1988, de a - cordo com o que dispõe a Lei n9 4.933, de 01 de julho de 1987.
 
-**Art. 29** - Para cumprimen to do que estabelec e o artigo anterior, as nomenclat uras, os simbolos, os códigos e os valores dos niveis de venciment os dos cargos e funções do Quadro de Pessoal da Se- cretaria do Tribunal de Justiça e da Corregedo ria de Justiça do Estado, passam a vigorar na forma dos Anexos I a XII do presente diploma.
+**Art. 29** - Para cumprimen to do que estabelec e o artigo anterior, as nomenclat uras, os simbolos, os códigos e os valores dos niveis de venciment os dos cargos e funções do Quadro de Pessoal da Secretaria do Tribunal de Justiça e da Corregedo ria de Justiça do Estado, passam a vigorar na forma dos Anexos I a XII do presente diploma.
 
-**Art. 39** - Os servidore s do Quadro Permanent e da Secreta- ria do Tribunal de Justiça e da Corregedo ria de Justiça do Estado, inte- grantes dos Grupos Ocupacion ais TJ-STCJ-3 00; TJ-STAE-4 00; TJ-SAS-GO O;TJ- GSA-500; e CJ-GSA-30 0, farão jús à vantagem concedida pelo art.15,da Lei n9 4.988, de 11 de dezembro de 1987, combinado com o art. 39, da Lei n9. 5.073, de 23 de agosto de 1988.
+**Art. 39** - Os servidore s do Quadro Permanent e da Secretaria do Tribunal de Justiça e da Corregedo ria de Justiça do Estado, integrantes dos Grupos Ocupacion ais TJ-STCJ-3 00; TJ-STAE-4 00; TJ-SAS-GO O;TJ- GSA-500; e CJ-GSA-30 0, farão jús à vantagem concedida pelo art.15,da Lei n9 4.988, de 11 de dezembro de 1987, combinado com o art. 39, da Lei n9. 5.073, de 23 de agosto de 1988.
 
 **Art. 49** - Por força do que dispõe o art. 19 da presente Lei, integram o símbolo DSAE-1 os cargos de Secretári o Particula r do Pr~ sidente, Diretor da Secretari a da OAB, Diretor do Conselho Penitenci ário,
 
@@ -37,15 +37,15 @@ l'UBLJ~f - -- ''· OFICIAL
 
 • GOVERNO DO ESTADO DA PARA1BA
 
-Assesso r de Gabinete de Desemba rgador, de Relações Públicas e de Impren- sa, e bem assim os que compunha m o antigo Código DAS-2.
+Assesso r de Gabinete de Desemba rgador, de Relações Públicas e de Imprensa, e bem assim os que compunha m o antigo Código DAS-2.
 
-PARAGRAFO ÚNICO - O Grupo Direção Superio r e Assesso ra mento Especia lizado, do Quadro de Pessoal da Secreta ria do Tribuna l de Justiça e da Correge doria de Justiça do Estado, é integrad o pelos simbo- los DSAE-1 e DSAE-2, passando os atuais ocupante s dos níveis DAS-3 e DAS-4 a comporem o símbolo, 'bSAE-2.
+PARAGRAFO ÚNICO - O Grupo Direção Superio r e Assesso ra mento Especia lizado, do Quadro de Pessoal da Secreta ria do Tribuna l de Justiça e da Correge doria de Justiça do Estado, é integrad o pelos simbolos DSAE-1 e DSAE-2, passando os atuais ocupante s dos níveis DAS-3 e DAS-4 a comporem o símbolo, 'bSAE-2.
 
-**Art. 59** - Serão observad os, automat icamente , nos reaju~ tes salariai s que vierem a ocorrer, os princípi os constitu cionais de par- tida dos três poderes , mencion ados na legislaç ão citada neste diploma , e~ pecialm ente na Lei n9 4.933, de 01. 07. 87, em cumprim ento ao que dispõe o § 19 do art. 78, da Constitu ição Estadua l.
+**Art. 59** - Serão observad os, automat icamente , nos reaju~ tes salariai s que vierem a ocorrer, os princípi os constitu cionais de partida dos três poderes , mencion ados na legislaç ão citada neste diploma , e~ pecialm ente na Lei n9 4.933, de 01. 07. 87, em cumprim ento ao que dispõe o § 19 do art. 78, da Constitu ição Estadua l.
 
 **Art. 69** - Revogam -se as disposiç ões em contrár io.
 
-**Art. 79** - Esta Lei entra em vigor na data de sua publi- cação, vigorand o os seus efeitos patrimo niais a partir de 19 de agosto de 1988. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 03 de outubro de 1988; 1009 da Proclama ção da Repúblic a.
+**Art. 79** - Esta Lei entra em vigor na data de sua publicação, vigorand o os seus efeitos patrimo niais a partir de 19 de agosto de 1988. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 03 de outubro de 1988; 1009 da Proclama ção da Repúblic a.
 
 \_ç-~~((L\_-7 TARCf SIO DE MIRANDA BURITY GOVERNADOR -- Waldyr Lira dos Santos Lima Secretá rio da Justiça
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guaira.pr.leg.br/norma/134"
 fonte_texto: "https://sapl.guaira.pr.leg.br/ta/958/text"
 sha256_fonte: "977f9cd356416299f7202b7afcf62ffffe70856abf88cf6469e8a71eebca2cb9"
-sha256_texto: "2d16d01484cca63b7ad0511f68fb2119ea7a4b7a5c63cc319db41082d12bb2b3"
+sha256_texto: "577509ffd9274b724939705984330519a91005deb14c4db23fd0b1632da12dc3"
 capturado_em_fonte: "2026-10-28T13:17:00.941681-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -112,7 +112,7 @@ Revogam-se as disposições em contrário, especialmente as Leis Municipais 1.69
 
 Art. 10.
 
-Esta Lei entra em vigor na data de sua publicação, retroagindo- se seus efeitos a partir de 1º de Agosto de 2014.
+Esta Lei entra em vigor na data de sua publicação, retroagindo-se seus efeitos a partir de 1º de Agosto de 2014.
 
 
 Gabinete do Prefeito Municipal de Guaíra - Pr, em 23 de setembro de 2014.  

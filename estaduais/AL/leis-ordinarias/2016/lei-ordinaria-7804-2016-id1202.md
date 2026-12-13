@@ -151,7 +151,7 @@ VIII – à sociedade como um todo: manter atenção permanente à formação de
 
 **Art. 8º** Fica instituída a Unidade Gestora de Educação Ambiental no âmbito da Secretaria de Estado do Meio Ambiente e dos Recursos Hídricos e da Secretaria de Estado da Educação, que coordenarão a Política Estadual de Educação Ambiental.
 
-**Parágrafo único.** O regulamento da Unidade Gestora de Educação Ambiental dar- se-á mediante decreto estadual que resultará da atuação conjunta das áreas da Educação Ambiental da Secretaria de Estado da Educação, da Secretaria de Estado do Meio Ambiente e dos Recursos Hídricos, da Secretaria de Estado da Saúde, da Secretaria de Estado da Agricultura, Pecuária, Pesca e Aquicultura, da Secretaria de Estado da Ciência, da Tecnologia e da Inovação e da Secretaria de Estado do Desenvolvimento Econômico e Turismo.
+**Parágrafo único.** O regulamento da Unidade Gestora de Educação Ambiental dar-se-á mediante decreto estadual que resultará da atuação conjunta das áreas da Educação Ambiental da Secretaria de Estado da Educação, da Secretaria de Estado do Meio Ambiente e dos Recursos Hídricos, da Secretaria de Estado da Saúde, da Secretaria de Estado da Agricultura, Pecuária, Pesca e Aquicultura, da Secretaria de Estado da Ciência, da Tecnologia e da Inovação e da Secretaria de Estado do Desenvolvimento Econômico e Turismo.
 
 **Art. 9º** Fica institucionalizada a Comissão Interinstitucional de Educação Ambiental, composta paritariamente por representantes governamentais e não governamentais, com a finalidade de propor, apoiar, apreciar e avaliar a implantação da Política Estadual de Educação Ambiental e os programas, projetos e ações de Educação Ambiental, exercendo o controle social.
 

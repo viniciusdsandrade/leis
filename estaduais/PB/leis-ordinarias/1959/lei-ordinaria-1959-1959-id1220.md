@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA LIl N. 1.959, de 20 de Janeiro de 1959 Autoriza a abertura d
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo Decreta e eu sanciono a seguin te Lei:
 
-**Art. 19** - Fica o Poder Exccutivo autorizado a abrir o credito es- pecial da quantia de ($4.000.000,00 (quatro milhões de cruzeiros), destina- do à aquisição de material para reaparelhamento das oficinas, laboratório , escritório, almoxarifado, conunicação telefônica e serviço de transportes do Saneamento de Campina Grande.
+**Art. 19** - Fica o Poder Exccutivo autorizado a abrir o credito especial da quantia de ($4.000.000,00 (quatro milhões de cruzeiros), destinado à aquisição de material para reaparelhamento das oficinas, laboratório , escritório, almoxarifado, conunicação telefônica e serviço de transportes do Saneamento de Campina Grande.
 
 **Art. 2º** - Esta Lei entrará em vigor na data da sua publicação, re vogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de Janciro de 1259, 71º da Proclanação da República. ше
 

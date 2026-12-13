@@ -27,7 +27,7 @@ Art. lO - t concedida pensão especial à conta do Tesou ro do Estado, a ROSALIN
 
 Parágrafo Onico - A pensão corresponderá a remuneração do cargo símbolo SE-4, da Administração Direta do Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 

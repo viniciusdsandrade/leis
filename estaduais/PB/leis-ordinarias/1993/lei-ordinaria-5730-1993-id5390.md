@@ -17,7 +17,7 @@ li GOV ERNO DA l'AI"(AÍBA
 
 LEI N. 0 s. 730 , de 23 de abri l de 1993
 
-Conc ede Títu lo de Cida dão Para ibano ao DR. EVANDRO CAVALCANTI LINS E SIL- VA, e dá outr as prov idên cias.
+Conc ede Títu lo de Cida dão Para ibano ao DR. EVANDRO CAVALCANTI LINS E SILVA, e dá outr as prov idên cias.
 
 O GOV ERNA DOR DO ESTA DO DA PARA ÍBA: Faço saber que o Pode r Legislativo decre ta e eu sanci ono a segui nte Lei:
 

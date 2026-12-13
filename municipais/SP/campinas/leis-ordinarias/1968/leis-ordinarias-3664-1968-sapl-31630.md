@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 23991 - PLO 28
 fonte: "https://sapl.campinas.sp.leg.br/norma/31630"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1968/31630/31630_texto_integral.pdf"
 sha256_fonte: "481e6dffa93d68c36c728069e0fd0aac45427f9cd6aad29f298257d31078f180"
-sha256_texto: "39081522c46038d9f22b17a83b6a03504c8309a3dfe38640f4f6bbfc7c672632"
+sha256_texto: "b37d418f3b1a0adb1c3f44f1f41660797a5ad973fbc7d91d39f1bff0b79c30f1"
 baixado_em: "2026-10-30"
 ---
 
@@ -21,7 +21,7 @@ baixado_em: "2026-10-30"
 
 16, Vaudra Câmara Municipal de атрипал
 
-= LEI Nº 3664 → DE 15 DE MAIO \_DE 1968.= DISPÕE SOBRE A REORGANIZAÇÃO DO QUADRO DE FUNCIONÁRIOS DA PREFEITURA MUNICIPAL, FIXA NOVOS NÍVEIS DE VENCIMENTOS E DÁ OU- TRAS PROVIDENCIAS• A CÂMARA MUNICIPAL, DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A SEGUINTE IBI:
+= LEI Nº 3664 → DE 15 DE MAIO \_DE 1968.= DISPÕE SOBRE A REORGANIZAÇÃO DO QUADRO DE FUNCIONÁRIOS DA PREFEITURA MUNICIPAL, FIXA NOVOS NÍVEIS DE VENCIMENTOS E DÁ OUTRAS PROVIDENCIAS• A CÂMARA MUNICIPAL, DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A SEGUINTE IBI:
 
 CAPÍTULO I DA ESTRUTURA DO QUADRO Artigo 1º - Os cargos e as funções da Prefeitura passam a à organização estabelecida pela presente lei. obedecer 'Artigo 22 - O nõvo sistema de organização dos cargos e das funções basela-se nos conceitos de cargo, função gratificada, classe, série de classes e grupo ocupacional. Artigo 38 - Para os efeitos desta lei, cargo é um conjunto de deveres, atribuições e responsabilidades cometido a uma pessoa.
 
@@ -29,9 +29,9 @@ Parágrafo Único - Quanto à forma de provimento os cargos se classificam em:
 
 I - Cargos de provimento efetivo, constantes das letras A, B e D do Anexo I;
 
-II - Cargos de provimento em comissão, constantes da letra C do Anexo I• Artigo 4º - Função gratificada é uma vantagem acessória aos vencimentos concedida pelo efetivo exercício de chefia ou de as- sessoramento. Artigo 5º - Classe é o agrupamento de cargos de atribuições da mesma natureza, de denominação idêntica, do mesmo nível de venci- mentos e semelhantes quanto ao grau de dificuldade e responsabilida- de das atribuições.
+II - Cargos de provimento em comissão, constantes da letra C do Anexo I• Artigo 4º - Função gratificada é uma vantagem acessória aos vencimentos concedida pelo efetivo exercício de chefia ou de assessoramento. Artigo 5º - Classe é o agrupamento de cargos de atribuições da mesma natureza, de denominação idêntica, do mesmo nível de vencimentos e semelhantes quanto ao grau de dificuldade e responsabilidade das atribuições.
 
-Parágrafo Único - As classes são isoladas ou integram sé- ries. Artigo 6º - Série de classes é o conjunto de classes de atribuições da mesma natureza, escalonadas segundo o grau de dificul dade e responsabilidade que compreendem. Artigo 7º - Grupo ocupacional é a reuntão de classesisola- das ou séries de classes correlatas quanto à natureza de suas atri- buições. Artigo 82 - Os cargos constituem o Quadro da Prefeitura (Ane
+Parágrafo Único - As classes são isoladas ou integram séries. Artigo 6º - Série de classes é o conjunto de classes de atribuições da mesma natureza, escalonadas segundo o grau de dificul dade e responsabilidade que compreendem. Artigo 7º - Grupo ocupacional é a reuntão de classesisola- das ou séries de classes correlatas quanto à natureza de suas atribuições. Artigo 82 - Os cargos constituem o Quadro da Prefeitura (Ane
 
 Vaudra
 
@@ -39,7 +39,7 @@ Câmara Muricipal de Campiras
 
 =[lse2"= Artigo 92 - Além do pessoal do Quadro, a Prefeitura poderá admitir pessoal eventual ou variável, segundo as normas estabelecidas no Capítulo VII da presente lei.
 
-CAPÍTULO II DO PROVIMENTO DOS CARGOS Artigo 108 - O provimento dos cargos públicos será feito em obediência ao disposto nesta lei e às disposições estatutárias perti- nentes. Artigo 11 - O provimento dos cargos de provimento efetivo far-se-á:
+CAPÍTULO II DO PROVIMENTO DOS CARGOS Artigo 108 - O provimento dos cargos públicos será feito em obediência ao disposto nesta lei e às disposições estatutárias pertinentes. Artigo 11 - O provimento dos cargos de provimento efetivo far-se-á:
 
 I - Por concurso público, tratando-se de classe isolada ou de classe inicial de série, quando o provimento não se possa realizar por acesso (Constituição Federal, § 1º, artigo 95);
 
@@ -47,15 +47,15 @@ II - Por promoção, tratando-se de classe intermediária ou de final de série 
 
 III - Por acesso, tratando-se de classe isolada ou de inicial de série, quando passíveis de provimento por acesso.
 
-Parágrafo Único - As formas de provimento dos cargos de pro rimento efetivo são especificadas, por classe, no Anexo Vo Artigo 12 - Os cargos em comissão serão providos mediante livre escolha do Prefeito Municipal, dentre pessoas que satisfaçam os requisitos legais para investidura no serviço público. Artigo 13 - Na admissão de funcionários, os requisitos mí- nimos para o provimento dos cargos, estabelecidos por classe na for- ma do Anexo V, serão rigorosamente observados, sob pena de ser o ato de admissão considerado nulo de pleno direito, não gerando obrigação de espécie alguna para a Prefeitura, nem qualquer direito para o be- neficiário, além de acarretar a responsabilização de quem Ihe der - posse. Artigo 14 - Os cargos que, após o enquadramento de que tra~ ta o Capítulo VIII, e o cumprimento do disposto no artigo 71, e seus parágrafos, permanecerem vagos, ou vierem a vagar, e os que forem - criados, só poderão ser providos na forma estatutária dêste Capítulo. Artigo 15 - Far-se-á nomeação interina somente para cargo vago, até que êste seja provido por concurso.
+Parágrafo Único - As formas de provimento dos cargos de pro rimento efetivo são especificadas, por classe, no Anexo Vo Artigo 12 - Os cargos em comissão serão providos mediante livre escolha do Prefeito Municipal, dentre pessoas que satisfaçam os requisitos legais para investidura no serviço público. Artigo 13 - Na admissão de funcionários, os requisitos mínimos para o provimento dos cargos, estabelecidos por classe na forma do Anexo V, serão rigorosamente observados, sob pena de ser o ato de admissão considerado nulo de pleno direito, não gerando obrigação de espécie alguna para a Prefeitura, nem qualquer direito para o beneficiário, além de acarretar a responsabilização de quem Ihe der - posse. Artigo 14 - Os cargos que, após o enquadramento de que tra~ ta o Capítulo VIII, e o cumprimento do disposto no artigo 71, e seus parágrafos, permanecerem vagos, ou vierem a vagar, e os que forem - criados, só poderão ser providos na forma estatutária dêste Capítulo. Artigo 15 - Far-se-á nomeação interina somente para cargo vago, até que êste seja provido por concurso.
 
 #### CAPÍTULO ILI DA PROMOÇÃO E DO ACESSO Artigo 16 - Promoção é a elevação do funcionário efetivo, polo critório de merecimento, à classe imediatamente superior, dentro
 
 /63 Saudra Cimara Municipal de Campinas
 
-= Els..3= da mesma série de classes. Artigo 17 - Acesso é a passagem do funcionário efetivo, pe- lo critério de merecimento, de classe isolada ou de classe final de sua série para outra de nível mais elevado, isolada ou inicial da sé- rie de classes. Artigo 18 - As perspectivas de promoção e acesso estão es- tabelecidas no Anexo V. Artigo 19 - Para concorrer à promoção ou ao acesso, o fun- cionário deverá comprovar capacidade funcional para o exercício das atribuições da classe a que concorra, e, ainda, obter um número mí- nimo de pontos no boletim de merecimento, na forma a ser estabeleci da em regulamento.
+= Els..3= da mesma série de classes. Artigo 17 - Acesso é a passagem do funcionário efetivo, pelo critério de merecimento, de classe isolada ou de classe final de sua série para outra de nível mais elevado, isolada ou inicial da série de classes. Artigo 18 - As perspectivas de promoção e acesso estão estabelecidas no Anexo V. Artigo 19 - Para concorrer à promoção ou ao acesso, o funcionário deverá comprovar capacidade funcional para o exercício das atribuições da classe a que concorra, e, ainda, obter um número mínimo de pontos no boletim de merecimento, na forma a ser estabeleci da em regulamento.
 
-**§ 1º** - A comprovação de capacidade funcional far-se-á atra- vés de provas de conhecimento.
+**§ 1º** - A comprovação de capacidade funcional far-se-á através de provas de conhecimento.
 
 **§ 20** - 0 boletim de merecimento apurará únicamente:
 
@@ -65,83 +65,83 @@ II - Pontualidade;
 
 III - Elogios e punições;
 
-IV - Cursos de treinamento correlacionados com as atribui- ções do cargo.
+IV - Cursos de treinamento correlacionados com as atribuições do cargo.
 
 **§ 38** - As provas terão pèso 3 (três) e o boletim 2 (dois).
 
 **§ 4º** - O merecimento é adquirido ña classe.
 
-**§ 52** - Não será classificado para promoção ou acesso o ser- vidor que não obtiver, em cada uma das provas, pelo menos 50% (cin- quenta por cento) do seu valor total.
+**§ 52** - Não será classificado para promoção ou acesso o servidor que não obtiver, em cada uma das provas, pelo menos 50% (cinquenta por cento) do seu valor total.
 
 **§ 68** - Para concorrer à promoção ou ao acesso o funcionário deverá satisfazer os requisitos mínimos para provimento da classe a que concorrer (Anexo V) .
 
-**§ 79** - É de 730 (setecentos e trinta) dias de efetivo exer- cício na classe o interstício mínimo para concorrer à promoção ou ao acesso • Artigo 20 - O Prefeito Municipal constituirá Comissão de Promoção para apurar o merecimento dos funcionários, a qual se reuni- rá nos meses de março e setembro de cada ano, sempre que existirem cargos vagos que devam ser providos por promoção ou acesso.
+**§ 79** - É de 730 (setecentos e trinta) dias de efetivo exercício na classe o interstício mínimo para concorrer à promoção ou ao acesso • Artigo 20 - O Prefeito Municipal constituirá Comissão de Promoção para apurar o merecimento dos funcionários, a qual se reunirá nos meses de março e setembro de cada ano, sempre que existirem cargos vagos que devam ser providos por promoção ou acesso.
 
-**§ 1º** - A Comissão de Promoção organizará para cada classe uma lista de funcionários classificados para promoção e acesso por ordem de classificação obtida nas provas ( § 1º, artigo 19) e no bo- letim de merecimento ( § 2º, artigo 19), a qual terá validade de 2 (dois) anos, contados da data de sua publicação.
+**§ 1º** - A Comissão de Promoção organizará para cada classe uma lista de funcionários classificados para promoção e acesso por ordem de classificação obtida nas provas ( § 1º, artigo 19) e no boletim de merecimento ( § 2º, artigo 19), a qual terá validade de 2 (dois) anos, contados da data de sua publicação.
 
 laudra Câmara Municipal de Campinas
 
 =11se 4=
 
-**§ 22** - Publicada a lista de classificação, o funcionário que se julgar prejudicado poderá recorrer para o Prefeito, dentro do prazo de 10 (dez) dias. Artigo 21 - A decretação de promoção ou de acesso depende- rá sempre da existência de cargo vago, observando-se o disposto no artigo Il desta lei, e obedecerá, rigorosamente, à ordem de classificação nas provas e no boletim de merecimento de que trata o artigo 19-
+**§ 22** - Publicada a lista de classificação, o funcionário que se julgar prejudicado poderá recorrer para o Prefeito, dentro do prazo de 10 (dez) dias. Artigo 21 - A decretação de promoção ou de acesso dependerá sempre da existência de cargo vago, observando-se o disposto no artigo Il desta lei, e obedecerá, rigorosamente, à ordem de classificação nas provas e no boletim de merecimento de que trata o artigo 19-
 
-**§ 1º** - Vagando cargo passível de provimento por promoção ou acesso, o Prefeito, dentro do prazo de 30 (trinta) dias, efetua- rá a promoção ou acesso, caso exista funcionário classificado.
+**§ 1º** - Vagando cargo passível de provimento por promoção ou acesso, o Prefeito, dentro do prazo de 30 (trinta) dias, efetuará a promoção ou acesso, caso exista funcionário classificado.
 
-**§ 22** - 0 prazo previsto no parágrafo anterior não se apli- ca aos cargos novos, tratando-se de primeiro provimento.
+**§ 22** - 0 prazo previsto no parágrafo anterior não se aplica aos cargos novos, tratando-se de primeiro provimento.
 
-**§ 32** - Quando não forem efetuados os 30 (trinta) dias pre- vistos no § 1º, a promoção e o acesso produzidão seus efeitos a par- tir do dia imediato ao término do prazo previsto neste artigo. Artigo 22 - Declarados sem efeito a promoção ou o acesso, expedir-se-á nôvo decreto em benefício de quem tenha direito.
+**§ 32** - Quando não forem efetuados os 30 (trinta) dias previstos no § 1º, a promoção e o acesso produzidão seus efeitos a partir do dia imediato ao término do prazo previsto neste artigo. Artigo 22 - Declarados sem efeito a promoção ou o acesso, expedir-se-á nôvo decreto em benefício de quem tenha direito.
 
 § 19"- O funcionário que tenha sua promoção ou seu acesso decretados indevidamente não ficará obrigado a restituir o que em decorrência tiver recebido.
 
-**§ 22** - O funcionário a quem cabia a promoção ou o acesso será indenizado da diferença de vencimentos ou remuneração a que ti- ver direito. Artigo 23 - O funcionário suspenso não concorrerá à promo- ção ou ao acesso dentro de 2 (dois) anos contados do término do cum- primento da penalidade.
+**§ 22** - O funcionário a quem cabia a promoção ou o acesso será indenizado da diferença de vencimentos ou remuneração a que tiver direito. Artigo 23 - O funcionário suspenso não concorrerá à promoção ou ao acesso dentro de 2 (dois) anos contados do término do cumprimento da penalidade.
 
-Parágrafo Único - O funcionário classificado para promoção ou acesso, que vier a sofrer pena de suspensao, não será promovido, nem provido em outro cargo por acesso, no decurso de igual período. Artigo 24 - O funcionário que não estiver em exercício do cargo, ressalvadas as hipóteses consideradas como efetivo exercício pelo Estatuto dos Funcionários Públicos Municipais, não poderá con- correr à promoção ou ao acesso. Artigo 25 - Poderão ser providos por concurso público os cargos cujo provimento deva dar-se por promoção ou por acesso, se após a realização das provas e da apuração de merecimento a Comissão de Promoção (artigo 20) constatar a inexistência de servidores habi- litados.
+Parágrafo Único - O funcionário classificado para promoção ou acesso, que vier a sofrer pena de suspensao, não será promovido, nem provido em outro cargo por acesso, no decurso de igual período. Artigo 24 - O funcionário que não estiver em exercício do cargo, ressalvadas as hipóteses consideradas como efetivo exercício pelo Estatuto dos Funcionários Públicos Municipais, não poderá concorrer à promoção ou ao acesso. Artigo 25 - Poderão ser providos por concurso público os cargos cujo provimento deva dar-se por promoção ou por acesso, se após a realização das provas e da apuração de merecimento a Comissão de Promoção (artigo 20) constatar a inexistência de servidores habilitados.
 
 Yaudh Camara Muricipal de Campinas
 
 = {18.5 =
 
-CAPÍTULO IV DAS FUNÇÕES GRATIFICADAS Artigo 26 - Criar-se-ão funções gratificadas unicamente pa- ra as atribuições de chefia prevista nos regimentos internos da Pre- feitura e para assessoramento de Secretários Municipais, Diretores, e Autoridades de igual nível hierárquico.
+CAPÍTULO IV DAS FUNÇÕES GRATIFICADAS Artigo 26 - Criar-se-ão funções gratificadas unicamente para as atribuições de chefia prevista nos regimentos internos da Prefeitura e para assessoramento de Secretários Municipais, Diretores, e Autoridades de igual nível hierárquico.
 
 Parágrafo Único - A criação de funções gratificadas poderá ser feita por decreto do Prefeito Municipal desde que haja dotação orçamentaria para atender ao encargo. Artigo 27 - Somente serão designados para o exercício de função gratificada servidores públicos municipais, ou funcionários federais, estaduais ou de outros municípios e de suas autarquias, à disposição da Prefeitura. postos
 
-**§ 1º** - 4 designação para o exercício de função gratificada será feita pelo Prefeito, por indicação do respectivo Secretário Mu- nicipal ou autoridade de igual nível hieráquico.
+**§ 1º** - 4 designação para o exercício de função gratificada será feita pelo Prefeito, por indicação do respectivo Secretário Municipal ou autoridade de igual nível hieráquico.
 
 **§ 22** - Não perderé a vantagem de que trata êste Capítulo o funcionário que se ausentar em virtude de férias, luto, casamento, doença comprovada, serviço obrigatório por lei ou licença prêmio.
 
-§ 3e - É vedado conceder função gratificada ao funcionário, pelo exercício de chefia, ou de assessoramento, quando esta ativida- de fôr inerente ao exercício de seu cargo.
+§ 3e - É vedado conceder função gratificada ao funcionário, pelo exercício de chefia, ou de assessoramento, quando esta atividade fôr inerente ao exercício de seu cargo.
 
-CAPÍTULO V DOS VENCIMENTOS E DAS VANTAGENS Artigo 28 - As classes de cargos de provimento efetivo que não requerem formação universitária são ordenades pelo níveis de ven cimentos na forma da letra A do Anexo II• Artigo 29 - As classes de cargos de provimento efetivo que requerem formação universitária são ordenadas pelos níveis de venci- mentos na forma da letra B do Anexo II• Artigo 30 - Os cargos de provimento em comissão são classi- ficados por símbolos na forma da letra C do Anexo II. Artigo 31 - As tabelas de vencimentos e a tabela de valores das funções gratificadas são as constantes do Anexo III.
+CAPÍTULO V DOS VENCIMENTOS E DAS VANTAGENS Artigo 28 - As classes de cargos de provimento efetivo que não requerem formação universitária são ordenades pelo níveis de ven cimentos na forma da letra A do Anexo II• Artigo 29 - As classes de cargos de provimento efetivo que requerem formação universitária são ordenadas pelos níveis de vencimentos na forma da letra B do Anexo II• Artigo 30 - Os cargos de provimento em comissão são classificados por símbolos na forma da letra C do Anexo II. Artigo 31 - As tabelas de vencimentos e a tabela de valores das funções gratificadas são as constantes do Anexo III.
 
-I - Na letra A, a tabela de vencimentos das classes de car- gos de provimento efetivo que não requerem formação universitária;
+I - Na letra A, a tabela de vencimentos das classes de cargos de provimento efetivo que não requerem formação universitária;
 
-II - Na letra B, a tabela de vencimentos das classes de car- gos de provimento efetivo que requerem formação universitária;
+II - Na letra B, a tabela de vencimentos das classes de cargos de provimento efetivo que requerem formação universitária;
 
 Saboia Câmara Muricipal de Campiras
 
 = 115. 6 =
 
-III - Na letra C, a tabela de vencimentos dos cargos de pro- vimento em comissão; das funções gratifica-
+III - Na letra C, a tabela de vencimentos dos cargos de provimento em comissão; das funções gratifica-
 
-IV - Na letra D, a tabela de valores das. Artigo 32 - Os vencimentos das classes de cargos de provi- mento efetivo extintos quando tagarem são os estabelecidos por clas- se no Anexo IV. Artigo 33 - Aos ocupantes dos cargos das classes de Tesou- reiro e Tesoureiro-Chefe, quando em exercício das atribuições ineren- tes a seus cargos, será concedida uma gratificação de 15% (quinze por cento) sôbre o nível de suas respectivas classes, a título de auxílio para diférença de caixa. Хал
+IV - Na letra D, a tabela de valores das. Artigo 32 - Os vencimentos das classes de cargos de provimento efetivo extintos quando tagarem são os estabelecidos por classe no Anexo IV. Artigo 33 - Aos ocupantes dos cargos das classes de Tesoureiro e Tesoureiro-Chefe, quando em exercício das atribuições inerentes a seus cargos, será concedida uma gratificação de 15% (quinze por cento) sôbre o nível de suas respectivas classes, a título de auxílio para diférença de caixa. Хал
 
-**§ 19** - A vantagem objeto dêste artigo será calculada inica- mente com base no nível de vencimentös da classe que o servidor ocu- pa, não incidindo sobre qualquer vantagem.
+**§ 19** - A vantagem objeto dêste artigo será calculada inica- mente com base no nível de vencimentös da classe que o servidor ocupa, não incidindo sobre qualquer vantagem.
 
-**§ 22** - Não perderá a vantagem de que trata êste artigo o funcionário que se ausentar em virtude de férias, luto, casamento, doença comprovada, serviço obrigatório por lei ou licença prêmio. CAPÍRUTO VI DO REGIME DE TEMPO INTEGRAL Ártigo 34 - O Prefeito Municipal poderá convocar funcioná- rios para a prestação de serviços em regime de tempo integral, atendi das as necessidades do serviço público municipal e a existência de dotações orçamentárias próprias. Artigo 35 - O funcionário convocado para o regime de tempo integral perceberá, enquanto exercer suas atribuições neste regime, uma gratificação equivalente a 35% (trinta e cinco por cento) do ní- vel de vencimentos do cargo que ocupa.
+**§ 22** - Não perderá a vantagem de que trata êste artigo o funcionário que se ausentar em virtude de férias, luto, casamento, doença comprovada, serviço obrigatório por lei ou licença prêmio. CAPÍRUTO VI DO REGIME DE TEMPO INTEGRAL Ártigo 34 - O Prefeito Municipal poderá convocar funcionários para a prestação de serviços em regime de tempo integral, atendi das as necessidades do serviço público municipal e a existência de dotações orçamentárias próprias. Artigo 35 - O funcionário convocado para o regime de tempo integral perceberá, enquanto exercer suas atribuições neste regime, uma gratificação equivalente a 35% (trinta e cinco por cento) do nível de vencimentos do cargo que ocupa.
 
 **§ 19** - A vantagem dêste artigo será calculada únicamente com base no nível de vencimentos da classe a que pestencé o cargo do servidor, não incidindo sôbre qualquer vantagem.
 
 **§ 22** - Não perdèrá a vantagem dêste artigo o funcionário que se ausentar em virtude de férias, luto, casamento, doença compro vada, serviço obrigatório por lei ou licença prêmio.
 
-**§ 32** - A gratificação pelo exercício em regime de tempo in- tegral será considerada, para efeito do cálculo do provento de aposen tadoria à razão de 1/30 (um trinta avos) por ano de efetiva permanên- cia neste regime.
+**§ 32** - A gratificação pelo exercício em regime de tempo integral será considerada, para efeito do cálculo do provento de aposen tadoria à razão de 1/30 (um trinta avos) por ano de efetiva permanência neste regime.
 
 Camara Municipal de Campinas
 
-= LIse 1 = Artigo 36 - Os servidores que, na data da vigência da pre- sente lei, estiveren ocupando em caráter efetivo os cargos que obri- ao regime especial de trabalho de que trata o artigo 1l da Lei nº 2,958, de 27 de dezembro de 1963, ficarão obrigados à prestação de 44 (quarenta e quatro) horas semanais de trabalho, após o enqua- dramento no nôvo quadro, sendo-lhes assegurada a vantagem do § 1º do artigo aqui mencionado. Artigo 37 - Os ocupantes de cargos de provimento em comis- são são obrigados à prestação de 44 (quarenta e quatro) horas sema- nais de trabalho, não fazendo jus à percepção da vantagem do artigo 35 desta lei.
+= LIse 1 = Artigo 36 - Os servidores que, na data da vigência da presente lei, estiveren ocupando em caráter efetivo os cargos que obri- ao regime especial de trabalho de que trata o artigo 1l da Lei nº 2,958, de 27 de dezembro de 1963, ficarão obrigados à prestação de 44 (quarenta e quatro) horas semanais de trabalho, após o enquadramento no nôvo quadro, sendo-lhes assegurada a vantagem do § 1º do artigo aqui mencionado. Artigo 37 - Os ocupantes de cargos de provimento em comissão são obrigados à prestação de 44 (quarenta e quatro) horas semanais de trabalho, não fazendo jus à percepção da vantagem do artigo 35 desta lei.
 
 #### CAPÍTULO VII DO PESSOAL VARIÁVEL Artigo 38 - A admissão de pessoal de que trata o artigo ge só será feita nos seguintes casos:
 
-I - Para funções técnicas ou especializadas, quando inexis- tir no Quadro funcionários habilitados para o seu exercício;
+I - Para funções técnicas ou especializadas, quando inexistir no Quadro funcionários habilitados para o seu exercício;
 
 II - Para o exercício de funções técnicas ou especializadas junto a outras entidades, quando o Município, através de programa de cooperação, a isso se obrigar;
 
@@ -151,9 +151,9 @@ IV - Para o exercício de funções de zeladoria, de carater braçal, de execuç
 
 V - Para o exercício das funções de professor primário subs tituto, nos têrmos da legislação vigente.
 
-Parágrafo Único - É considerado pessoal especializado o admitido para as funções dos itens I, II, e III, e pessoal de obras o admitido para as funções do item IV. Artigo 39 - O pessoal para o exercício das funções mencio- nadas nos itens I, II, III e IV do artigo 38 será admitido pelo re- gime da legislação trabalhista.
+Parágrafo Único - É considerado pessoal especializado o admitido para as funções dos itens I, II, e III, e pessoal de obras o admitido para as funções do item IV. Artigo 39 - O pessoal para o exercício das funções mencionadas nos itens I, II, III e IV do artigo 38 será admitido pelo regime da legislação trabalhista.
 
-**§ 1º** - A admissão a que se refere êste artigo será autori- zada pelo Prefeito Municipal, mediante proposta do órgão interessado, havendo dotação orçamentária própria para atender às despesas.
+**§ 1º** - A admissão a que se refere êste artigo será autorizada pelo Prefeito Municipal, mediante proposta do órgão interessado, havendo dotação orçamentária própria para atender às despesas.
 
 Saudra Cimara Municipal de Campinas
 
@@ -165,7 +165,7 @@ I - Possuir carteira profissional;
 
 II - Ser portador de certificado de reservista ou de isenção do serviço militar;
 
-III - Comprovar quitação com as obrigações decorrentes da le- gislação eleitoral;
+III - Comprovar quitação com as obrigações decorrentes da legislação eleitoral;
 
 IV - Ser maior de 18 (dezoito) e menor de 45 (quarenta e cin- encetan co) anos de idade;
 
@@ -175,11 +175,11 @@ VI - Apresentar atestado de bons antecedentes passado por autoridade policial co
 
 VII - Comprovar habilitação para o desempenho da função.
 
-Parágrafo Único - O horário de trabalho do pessoal de obras será de 48 (quarenta e oito) horas semanais e os salários serão equi- valentes aos pagos no mercado de trabalho pela prestação de serviços semelhantes aos que se contratam. Artigo 41 - O candidato à admissão na categoria de pessoal especializado (itens I, II e III dó artigo 38) deverá preencher as condições dos itens I, II, III, V e VI do artigo 40 e comprovar es- pecialização técnica.
+Parágrafo Único - O horário de trabalho do pessoal de obras será de 48 (quarenta e oito) horas semanais e os salários serão equivalentes aos pagos no mercado de trabalho pela prestação de serviços semelhantes aos que se contratam. Artigo 41 - O candidato à admissão na categoria de pessoal especializado (itens I, II e III dó artigo 38) deverá preencher as condições dos itens I, II, III, V e VI do artigo 40 e comprovar especialização técnica.
 
 CAPÍTULO VIII DO ENQUADRAMENTO Artigo 42 - O enquadramento dos servidores no nõvo Quadro obedecerá às regras a seguir estabelecidas. Ártigo 43 - Nenhum servidor será enquadrado com base em car go que ocupe em substituição ou em comissão.
 
-Parágrafo Único - A continuidade da substituição ou do comis sionamento dependerá de nova nomeação. Artigo 44 - Os funionários ocupantes de cargos de provimen- to efetivo serão enquadrados em cargos cujas atribuições sejam de na tureza e grau de dificuldade semelhantes as dos cargos que ocuparem ~ s na data da vigência desta lei, reppeitando-se o disposto nos artigos 45 a 61.
+Parágrafo Único - A continuidade da substituição ou do comis sionamento dependerá de nova nomeação. Artigo 44 - Os funionários ocupantes de cargos de provimento efetivo serão enquadrados em cargos cujas atribuições sejam de na tureza e grau de dificuldade semelhantes as dos cargos que ocuparem ~ s na data da vigência desta lei, reppeitando-se o disposto nos artigos 45 a 61.
 
 Câmara Muricipal de Campinas
 
@@ -189,15 +189,15 @@ Câmara Muricipal de Campinas
 
 **§ 22** - Caso o funcionário efetivo seja enquadrado em cargo de vencimentos inferiores aos do que ocupava efetivamente na data da vigência desta lei, não sofrerá redução de vencimentos.
 
-**§ 32** - No caso do parágrafo anterior, o funcionário perce- berá a diferena existente entre os vencimentos do cargo de que era titular efetivo e os vencimentos do nôvo cargo em que foi enquadrado, até que por qualquer razão os seus vencimentos se igualem aos do car- go antigo ou os superem. Artigo 45 - Na série de classes 1.01 do grupo ocupacional Administração de Escritório enquadrar-se-ão os ocupantes dos cargos de Escriturário, Encarregado de Impõsto Territorial, Encarregado de Serviço de Certidões, "pontador, Auxiliar de Incarregado de Registro de Frequência, Auxiliar de Secretaria do Iribunal Municipal de Impos- tos e Taxas, Encarregado do Registro de Frequência, Encarregado de Contas, Encarregado de Documentação, Encarregado do Museu, Encarrega- do do Protocolo de Papéis, Apropriador, Encarregado do Serviço Holle- rith, Auxiliar do Serviço de Imprensa, Encarregado de Notas de Com- pras, Auxiliar Administrativo, Auxiliar de Avaliador e Chefe de Trans porte.
+**§ 32** - No caso do parágrafo anterior, o funcionário perceberá a diferena existente entre os vencimentos do cargo de que era titular efetivo e os vencimentos do nôvo cargo em que foi enquadrado, até que por qualquer razão os seus vencimentos se igualem aos do cargo antigo ou os superem. Artigo 45 - Na série de classes 1.01 do grupo ocupacional Administração de Escritório enquadrar-se-ão os ocupantes dos cargos de Escriturário, Encarregado de Impõsto Territorial, Encarregado de Serviço de Certidões, "pontador, Auxiliar de Incarregado de Registro de Frequência, Auxiliar de Secretaria do Iribunal Municipal de Impostos e Taxas, Encarregado do Registro de Frequência, Encarregado de Contas, Encarregado de Documentação, Encarregado do Museu, Encarregado do Protocolo de Papéis, Apropriador, Encarregado do Serviço Holle- rith, Auxiliar do Serviço de Imprensa, Encarregado de Notas de Compras, Auxiliar Administrativo, Auxiliar de Avaliador e Chefe de Trans porte.
 
 **§ 1º** - O enquadramento dêste artigo fęr-se-á pela ordem de referencia de vencimentos dos cargos mencionados, enquadrando-se nas classes superiores os ocupantes dos de referência mais elevada.
 
-**§ 29** - Na hipótese do número de cargos de uma classe não ser suficiente para o enquadramento de todos os servidores ocupantes de cargos de igual referência de vencimentos, ocupará a classe supe- rior o de maior tempo de efetivo exercício na Prefeitura. Artigo 46 - Enquadrar-se-ão na série de classes 1.02 do - grupo ocupacional Administração de Escritório:
+**§ 29** - Na hipótese do número de cargos de uma classe não ser suficiente para o enquadramento de todos os servidores ocupantes de cargos de igual referência de vencimentos, ocupará a classe superior o de maior tempo de efetivo exercício na Prefeitura. Artigo 46 - Enquadrar-se-ão na série de classes 1.02 do - grupo ocupacional Administração de Escritório:
 
-I - Na classe inicial (1.02.1), os ocupantes do cargo de Encarregado do Contrôle e Distribuição de Papéis e dos cargos de As- sistente de Advogado, referência 30 (trinta) • 31 (trinta e um);
+I - Na classe inicial (1.02.1), os ocupantes do cargo de Encarregado do Contrôle e Distribuição de Papéis e dos cargos de Assistente de Advogado, referência 30 (trinta) • 31 (trinta e um);
 
-II - Na classe intermediária (1.02.2), os ocupantes dos car- gos de Chefe de Seção, Encarregado Agministrativo da Junta de Alista mento Militar, Assistente de Advogado, referência 32 (trinta e dois) e Assistente de Diretor do Departamento de Obras e Viação;
+II - Na classe intermediária (1.02.2), os ocupantes dos cargos de Chefe de Seção, Encarregado Agministrativo da Junta de Alista mento Militar, Assistente de Advogado, referência 32 (trinta e dois) e Assistente de Diretor do Departamento de Obras e Viação;
 
 III - Na classe final (1.02.3), os ocupantes dos cargos de Chefe de Serviço, Chefe do Setor de Compras, Assistente de Adminis-
 
@@ -209,33 +209,33 @@ Parágrafo Único - O chefe de Serviço, lotado no Serviço de Limpeza Pública 
 
 I - Na classe inicial (3.01.1), os ocupantes dos cargos de Contador, referência 39 (trinta e nove) ;
 
-II - Na classe intermediária (3.01.2), os ocupantes dos car- gos de Contador, referência 41 (quarenta e um) ; I11 - Na classe final (3.01.3), os ocupantes dos cargos de Contador, referência 43 (quarenta e três). Artigo 48 - Enquadrar-se-ão ña classe inicial (3.04.1) da série de classes 3.04, do grupo ocupacional Administração Finaceira e Contábil, os ocupantes dos cargos de lançador, referência 25 (vin- te e cinco) e de Avaliador. Artigo 49 - Os ocupantes dos cargos de Operador de Máqui- nas IBM serão enquadrados nas classes da série 3.02, do grupo ocupa cional Administração Financeira e Contábil e na classe isolada de Auxiliar de Mecanografia.
+II - Na classe intermediária (3.01.2), os ocupantes dos cargos de Contador, referência 41 (quarenta e um) ; I11 - Na classe final (3.01.3), os ocupantes dos cargos de Contador, referência 43 (quarenta e três). Artigo 48 - Enquadrar-se-ão ña classe inicial (3.04.1) da série de classes 3.04, do grupo ocupacional Administração Finaceira e Contábil, os ocupantes dos cargos de lançador, referência 25 (vinte e cinco) e de Avaliador. Artigo 49 - Os ocupantes dos cargos de Operador de Máquinas IBM serão enquadrados nas classes da série 3.02, do grupo ocupa cional Administração Financeira e Contábil e na classe isolada de Auxiliar de Mecanografia.
 
 **§ 19** - O enquadramento na série de classes de que trata o artigo dependerá de comprovação de capacidade para o exercício das suas atribuições mediante prova de habilitação.
 
-**§ 20** - Em caso de empate na classificação, terá prioridade para enquadramento o de maior tempo de efetivo exercício na Prefeitu- ra• Artigo 50 - Enquadrar-se-ão na classe isolada de Fiscal os ocupantes dos cargos de metrologista. Artigo 51 - Enquadrar-se-ão na classe de Procurador os ocu- pantes efetivos dos cargos de Chefe de Divisão e de Chefe de Sub-Di- visão, lotados na secretaria dos Negócios Jurídicos, e o ocupante do cargo de Assessor Jurídico da Junta de Recursos Fiscais. Artigo 52 - Os ocupantes dos cargos de Chefe de Divisão e Chefe de Subdivisão lotados na Secretaria de Obras e Serviços Públi- cos e os que estejam à disposição do Departamento de Água e Esgõto serão enquadrados na classe de Engenheiro, desde que satisfaçam os requisitos mínimos para provimento na classe.
+**§ 20** - Em caso de empate na classificação, terá prioridade para enquadramento o de maior tempo de efetivo exercício na Prefeitura• Artigo 50 - Enquadrar-se-ão na classe isolada de Fiscal os ocupantes dos cargos de metrologista. Artigo 51 - Enquadrar-se-ão na classe de Procurador os ocupantes efetivos dos cargos de Chefe de Divisão e de Chefe de Sub-Di- visão, lotados na secretaria dos Negócios Jurídicos, e o ocupante do cargo de Assessor Jurídico da Junta de Recursos Fiscais. Artigo 52 - Os ocupantes dos cargos de Chefe de Divisão e Chefe de Subdivisão lotados na Secretaria de Obras e Serviços Públicos e os que estejam à disposição do Departamento de Água e Esgõto serão enquadrados na classe de Engenheiro, desde que satisfaçam os requisitos mínimos para provimento na classe.
 
 Saudro 17) Câmara Municipal de Campiras
 
-"[lsell = Artigo 53 - Os ocupantes dos cargos de Diretor serão enqua- drados nos cargos de Assessor Médico, Assessor de Engenharia II, As- sessor de Educação, Consultor Jurídico, Assessor Financeiro e Asses- soride Administração, segundo sua fornação profissional.
+"[lsell = Artigo 53 - Os ocupantes dos cargos de Diretor serão enquadrados nos cargos de Assessor Médico, Assessor de Engenharia II, Assessor de Educação, Consultor Jurídico, Assessor Financeiro e Asses- soride Administração, segundo sua fornação profissional.
 
-Parágrafo Único - Os ocupantes dos cargos de Subdirétor se- rão enquadrados nos cargos de Assessor de Engenharia I, Artigo 54 - Os ocupantes dos argos de Chefe de Divisão e Chefe de Subdivisão lotados na Secretaria da Fazenda serão enquadra- dos na classe de Assistente de Finanças. Artigo 55 - Os ocupantes dos cargos de Chefe deDivisão e Chefe de Subdivisão, lotados na Secretaria de Saúde e Bem Estar So- chal, serão enquadrados nos cargos de Médico II, Médico Veterinário II e Dentista II, segundo sua formação profissional. Artigo 56 - Dependerá de prova de habilitação o enquadra- mento na classe final da série de classes 5.02 do grupo ocupacional Engenharia e Afins, enquadrando-se nela os melhores classificados.
+Parágrafo Único - Os ocupantes dos cargos de Subdirétor serão enquadrados nos cargos de Assessor de Engenharia I, Artigo 54 - Os ocupantes dos argos de Chefe de Divisão e Chefe de Subdivisão lotados na Secretaria da Fazenda serão enquadrados na classe de Assistente de Finanças. Artigo 55 - Os ocupantes dos cargos de Chefe deDivisão e Chefe de Subdivisão, lotados na Secretaria de Saúde e Bem Estar So- chal, serão enquadrados nos cargos de Médico II, Médico Veterinário II e Dentista II, segundo sua formação profissional. Artigo 56 - Dependerá de prova de habilitação o enquadramento na classe final da série de classes 5.02 do grupo ocupacional Engenharia e Afins, enquadrando-se nela os melhores classificados.
 
-Parágrafo Único - Ocorrendo empate na classificação, será enquadrado na classe final o de maior tempo de efetivo exercício na Prefeitura. Artigo 57 - Os ocupantes dos cargos de Licenciado Agrimen- sor serão enquadrados nas classes de Topógrafo Auxiliar I e Topógra- fo Auxiliar II. Parágrafo Inico - O enquadramento obedecerá ao disposto no artigo 56, § único, desta 1e1. Artigo 58 - Os ocupantes dos cargos de Desenhista serão en quadrados nas classes da série 5.01 do grupo ocupacional Engenharia e Afins, observando-se os critérios dos §§ 1º e 2º do artigo 45. Artigo 59 - O ocupante do cargo de Encarregado do Cinema Educativo será enquadrado na classe de Fotógrafo Laboratorista II, Artigo 60 - Os ocupantes dos cargos de Encarregado do Ar- quivo Geral, Encarregado de Arquivo e Arquivista serão enquadrados na classe de Arquivista. Artigo 61 - Os ocupantes dos cargos de Cobrador serão en- quadrados na classe de Entregador de Avisos. Artigo 62 - Enquadrar-se-ão na classe de Almoxarife os ocu pantes dos cargos de Encarregado do Depósito e Almoxarifado, Encarre gado do Depósito da Ponte Preta, e na classe de Almoxarife Auxiliar os ocupantes dos cargos de Almoxarife, Encarregado do Contrôle de Materiais e Auxiliar de Metrologista• Artigo 63 - 0 ocupante do cargo de Encarregado de Serviço
+Parágrafo Único - Ocorrendo empate na classificação, será enquadrado na classe final o de maior tempo de efetivo exercício na Prefeitura. Artigo 57 - Os ocupantes dos cargos de Licenciado Agrimensor serão enquadrados nas classes de Topógrafo Auxiliar I e Topógrafo Auxiliar II. Parágrafo Inico - O enquadramento obedecerá ao disposto no artigo 56, § único, desta 1e1. Artigo 58 - Os ocupantes dos cargos de Desenhista serão en quadrados nas classes da série 5.01 do grupo ocupacional Engenharia e Afins, observando-se os critérios dos §§ 1º e 2º do artigo 45. Artigo 59 - O ocupante do cargo de Encarregado do Cinema Educativo será enquadrado na classe de Fotógrafo Laboratorista II, Artigo 60 - Os ocupantes dos cargos de Encarregado do Arquivo Geral, Encarregado de Arquivo e Arquivista serão enquadrados na classe de Arquivista. Artigo 61 - Os ocupantes dos cargos de Cobrador serão enquadrados na classe de Entregador de Avisos. Artigo 62 - Enquadrar-se-ão na classe de Almoxarife os ocu pantes dos cargos de Encarregado do Depósito e Almoxarifado, Encarre gado do Depósito da Ponte Preta, e na classe de Almoxarife Auxiliar os ocupantes dos cargos de Almoxarife, Encarregado do Contrôle de Materiais e Auxiliar de Metrologista• Artigo 63 - 0 ocupante do cargo de Encarregado de Serviço
 
 You Camara Muricipal de Campiras
 
-= flse 12 = de Iransferência será enquadrado no cargo de Encarregado de Pavimen- tação. Artigo 64 - Enquadrar-se-ão na classe de Orientador Peda- gógico os ocupantes dos cargos de Chefe de Seção lotados na Seção de Ensino e na Seção de Assistência Sócio-Educacional e os ocupantes dos cargos de Assistente de Educação. Artigo 65 - O ocupante do cargo de Encarregado do Laborató- rio de Solos e voncretos será enquadrado na classe de Auxiliar de En- genheiro. Artigo 66 - Os servidores admitidos mediante contrato ou por portaria para o exercício de funções próprias de cargos previs- tos na presente lei e que estiverem exercendo-as de fato e em cara- ter permanente, na data da vigência desta lei, poderão ser enquadra- dos nos cargos correspondentes" a essas funções, a critério da Admi- nistração, desde que tenha sido beneficiados pelo § 28 do Artigo 177 da Constituição Federal, ou tenham sido classificados em concurso - público ou tenham obtido os benefícios da Lei ne 3587, de 9 de maio de 1967, ainda que por substituição.
+= flse 12 = de Iransferência será enquadrado no cargo de Encarregado de Pavimentação. Artigo 64 - Enquadrar-se-ão na classe de Orientador Pedagógico os ocupantes dos cargos de Chefe de Seção lotados na Seção de Ensino e na Seção de Assistência Sócio-Educacional e os ocupantes dos cargos de Assistente de Educação. Artigo 65 - O ocupante do cargo de Encarregado do Laboratório de Solos e voncretos será enquadrado na classe de Auxiliar de Engenheiro. Artigo 66 - Os servidores admitidos mediante contrato ou por portaria para o exercício de funções próprias de cargos previstos na presente lei e que estiverem exercendo-as de fato e em carater permanente, na data da vigência desta lei, poderão ser enquadrados nos cargos correspondentes" a essas funções, a critério da Administração, desde que tenha sido beneficiados pelo § 28 do Artigo 177 da Constituição Federal, ou tenham sido classificados em concurso - público ou tenham obtido os benefícios da Lei ne 3587, de 9 de maio de 1967, ainda que por substituição.
 
-**§ 1º** - O enquadramento de que trata éste artigo não bene- ficia os servidores regidos pela lei n° 1.822, de 21 de outubro de 1957•
+**§ 1º** - O enquadramento de que trata éste artigo não beneficia os servidores regidos pela lei n° 1.822, de 21 de outubro de 1957•
 
 **§ 29** - O disposto neste artigo não se aplica aos servidores exercício, na data da vigência desta lei, nos órgãos descentra- com lizados, e aos que estejam exercendo funções técnicas especializadas, em virtude de programa de cooperação, junto a entidades estranhas a estrutura administrativa da Prefeitura.
 
-**§ 39** - O enquadramento de que trata o presente artigo de- penderá da existência de cargo vago e só i poderá ser feito após o en- quadramento dos funcionários efetivos. Artigo 67 - O servidor enquadrado em cargo de provimento efetivo ocupará o nôvo cargo:
+**§ 39** - O enquadramento de que trata o presente artigo dependerá da existência de cargo vago e só i poderá ser feito após o enquadramento dos funcionários efetivos. Artigo 67 - O servidor enquadrado em cargo de provimento efetivo ocupará o nôvo cargo:
 
 I - Em caráter efetivo:
 
-a) - se na data da vigência desta lei fôr funcionário efe- tivo;
+a) - se na data da vigência desta lei fôr funcionário efetivo;
 
 b) - se tiver sido classificado em concurso publico;
 
@@ -247,7 +247,7 @@ sandra Camara Municipal de Campinas
 
 = 11se: 13 =
 
-II - Em caráter interino se não se enquadrar numa das hipó- teses das letras "'a", "b" e "e" do item I dêste artigo. Artigo 68 - O Prefeito Municipal fará publicar as listas- nominais de enquadramento dentro de 60 (sessenta) dias, contados da vigência desta lei.
+II - Em caráter interino se não se enquadrar numa das hipóteses das letras "'a", "b" e "e" do item I dêste artigo. Artigo 68 - O Prefeito Municipal fará publicar as listas- nominais de enquadramento dentro de 60 (sessenta) dias, contados da vigência desta lei.
 
 #### CAPÍTULO IX DA IMPLANTAÇÃO DO QUADRO Artigo 69 - O enquadramento de que trata o Capítulo VIII da presente lei será feito por uma comissão constituída dos seguintes membros :
 
@@ -259,7 +259,7 @@ III - O Procurador Geral.
 
 **§ 19** - O Coordenador da Reforma Administrativa presidirá a comissão.
 
-**§ 29** - Os trabalhos da comissão terão a duração de 90 (no- venta) dias, contados da vigência desta lei, extinguindo-se automa- ticamente após decorrer êste prazo. Artigo 70 - O servidor cujo enquadramento tenha sido feito em desacördo com as normas desta lei poderá, através de pedição fun damentada, solicitar à comissão de que trata o artigo 69 reconsidera- ção do ato que o enquadrou.
+**§ 29** - Os trabalhos da comissão terão a duração de 90 (noventa) dias, contados da vigência desta lei, extinguindo-se automaticamente após decorrer êste prazo. Artigo 70 - O servidor cujo enquadramento tenha sido feito em desacördo com as normas desta lei poderá, através de pedição fun damentada, solicitar à comissão de que trata o artigo 69 reconsideração do ato que o enquadrou.
 
 **§ 19** - O pedido de reconsideração deverá ser formulado no prazo de 10 (dez) dias contados da publicação da lista nominal de em- quadramento.
 
@@ -273,19 +273,19 @@ Sauda Câmara Municipal de Campiras
 
 = 15. il=
 
-CAPÍTULO I DAS DISPOSIÇÕES FINAIS Artigo 72 - O Prefeito Municipal fará realizar concurso pú blico dentro de 90 (noventa) dias, contados do término do prazo pre- visto no artigo 71, para provimento efetivo dos cargos em que se te- nha feito enquadramento em caráter interino. §. 10 - Após a realização dos concursos serão exonerados os interinos que não lograram classificação. 1 ocupantes
+CAPÍTULO I DAS DISPOSIÇÕES FINAIS Artigo 72 - O Prefeito Municipal fará realizar concurso pú blico dentro de 90 (noventa) dias, contados do término do prazo previsto no artigo 71, para provimento efetivo dos cargos em que se tenha feito enquadramento em caráter interino. §. 10 - Após a realização dos concursos serão exonerados os interinos que não lograram classificação. 1 ocupantes
 
-**§ 2º** - Tratando-se de classe sujeita a provimento por pro- moção ou acesso, na conformidade dos itens II e III do artigo 1l, - somente os cargos que estiverem preenchidos interinamente serão pro- vídos na forma do presente artigo. Artigo 73 - Os vencimentos constantes das tabelas das le- tras A, B e C do Anexo III e os constantes do Are xo IV entrarão em vigor, parceladamente, em 2 (duas) fases, da seguinte forma:
+**§ 2º** - Tratando-se de classe sujeita a provimento por promoção ou acesso, na conformidade dos itens II e III do artigo 1l, - somente os cargos que estiverem preenchidos interinamente serão pro- vídos na forma do presente artigo. Artigo 73 - Os vencimentos constantes das tabelas das letras A, B e C do Anexo III e os constantes do Are xo IV entrarão em vigor, parceladamente, em 2 (duas) fases, da seguinte forma:
 
 I - No período de 1l de abril de 1968 a 31 de agôsto de 1968, vigorarão reduzidos de 10% (dez por cento) do seu valor;
 
-II - A partir de 1º de setembro de 1968, passarão a vigorar nas suas importâncias totais. Artigo 74 - As vantagens pecuniárias decorrentes da aplica ção desta lel somente começarão a ser pagas após a publicação das 11s tas nominais do 'enquadramento de que trata o artigo 68 da presente lei. Artigo 75 - Os cargos que forem vagando em virtude do enqua dramento nos novos cargos previstos nesta lei, ou em razão de qual- quer outra das formas de vacância, ficarão automăticamente extintos. Artigo 76 - Os cargos constantes da letra D do Anexo I des- ta lei extinguir-se-ão, automaticamente, à medida que vagarem. Artigo 77 - Os funcionários efetivos nos cargos de qe tra- ta o artigo 1º da Iei ne 3.301, de 12 de agosto de 1965, ficarão - obrigados à prestação de 33 (trinta e três) horas de trabalho sema- nais, após o enquadramento no nôvo Quadro, sendo-lhes assegurada a vantagem do § 1º do artigo aqui mencionado. Artigo 78 - Fica revogada a Lei 1.822, de 21-10-1951, bem como as leis complementares, respeitados os direitos adquiridos dos servidores regidos por essa legislação. Artigo 79 - Fica o Prefeito Municipal autorizado a baixar a tabela de salários do pessoal de qe trata o artigo anterior.
+II - A partir de 1º de setembro de 1968, passarão a vigorar nas suas importâncias totais. Artigo 74 - As vantagens pecuniárias decorrentes da aplica ção desta lel somente começarão a ser pagas após a publicação das 11s tas nominais do 'enquadramento de que trata o artigo 68 da presente lei. Artigo 75 - Os cargos que forem vagando em virtude do enqua dramento nos novos cargos previstos nesta lei, ou em razão de qualquer outra das formas de vacância, ficarão automăticamente extintos. Artigo 76 - Os cargos constantes da letra D do Anexo I desta lei extinguir-se-ão, automaticamente, à medida que vagarem. Artigo 77 - Os funcionários efetivos nos cargos de qe trata o artigo 1º da Iei ne 3.301, de 12 de agosto de 1965, ficarão - obrigados à prestação de 33 (trinta e três) horas de trabalho semanais, após o enquadramento no nôvo Quadro, sendo-lhes assegurada a vantagem do § 1º do artigo aqui mencionado. Artigo 78 - Fica revogada a Lei 1.822, de 21-10-1951, bem como as leis complementares, respeitados os direitos adquiridos dos servidores regidos por essa legislação. Artigo 79 - Fica o Prefeito Municipal autorizado a baixar a tabela de salários do pessoal de qe trata o artigo anterior.
 
 /sau Câmara Muricipal de Campiras
 
-= Ilse 15 = Artigo 80 - Os proventos dos funcionários aposentados serão revistos automaticamente, na mesma proporção dos aumentosdos venci- mentos decorrentes da aplicação desta Lei.
+= Ilse 15 = Artigo 80 - Os proventos dos funcionários aposentados serão revistos automaticamente, na mesma proporção dos aumentosdos vencimentos decorrentes da aplicação desta Lei.
 
-Parágrafo Único - Para efeito do disposto neste artigo, obe- decer-se-á à equivalência dos cargos constantes desta lei com o car- go no qual se verificou a aposentadoria do servidor. Artigo 81'- Nos 2 (dois) primeiros anos de vigência da pre- sente lei, o funcionário efetivo poderá concorrer à promoção ou aces- so, independentemente da satisfação do disposto no parágrato 78 do artigo 19, desde que conte, no mínimo, 2 (dois) anos de efetivo exer cício na Prefeitura. 'Artigo 82 - No primeiro, ano de vigencia da presente lei o funcionário efetivo que tenha no mínimo 2 (dois) anos de efetivo - exercício na Prefeitura, ocupante de cargo pertencente a classe 1so- lada ou a classe inicial, intermediária e final da série, poderá con correr, por acesso, á qualquer cargo de nível mais elevado, desde - que tenha a instrução e a habilitação legal exigidas pelo Anexo V, que acompanha a presente lei.
+Parágrafo Único - Para efeito do disposto neste artigo, obedecer-se-á à equivalência dos cargos constantes desta lei com o cargo no qual se verificou a aposentadoria do servidor. Artigo 81'- Nos 2 (dois) primeiros anos de vigência da presente lei, o funcionário efetivo poderá concorrer à promoção ou acesso, independentemente da satisfação do disposto no parágrato 78 do artigo 19, desde que conte, no mínimo, 2 (dois) anos de efetivo exer cício na Prefeitura. 'Artigo 82 - No primeiro, ano de vigencia da presente lei o funcionário efetivo que tenha no mínimo 2 (dois) anos de efetivo - exercício na Prefeitura, ocupante de cargo pertencente a classe 1so- lada ou a classe inicial, intermediária e final da série, poderá con correr, por acesso, á qualquer cargo de nível mais elevado, desde - que tenha a instrução e a habilitação legal exigidas pelo Anexo V, que acompanha a presente lei.
 
 **Parágrafo único** - O disposto neste artigo não dispensa a prova de capacidade funcional e o boletim de merecimento previstos no artigo 19 e parágrafos. Artigo 83 - Os funcionários do Q.A., Q.E. o C.B., que pe- Ias disposições desta lei não forem beneficiados com aumento de ven cimentos superior a 20% (vinte por cento), perceberão o adicional necessário para atingir êsse aumento mínimo, até que sejam nomeados Parturo para os do de tatot encontro não prosuacesá a qualquer título para cargo de maior vencimento. em nenhuma hipótese a vantagem concedida no parágrafo 3e do artigo 44. Artigo 84 - Para fins de percepção de proventos de aposen-/ tadoria os ex-integrantes do extinto Corpo de Bombeiros Municipal: ficam equiparados na forma dos parágrafos seguintes.
 
@@ -293,7 +293,7 @@ Parágrafo Único - Para efeito do disposto neste artigo, obe- decer-se-á à eq
 
 **§ 29** - Os ex-ocupantes dos postos de 2º tenente equiparam- aos de fotógrafo-laboratorista II. -se
 
-**§ 39** - Os ex-ocupantes dos postos de lº sargento equipa- ram-se aos de Assistente de Administração I.
+**§ 39** - Os ex-ocupantes dos postos de lº sargento equiparam-se aos de Assistente de Administração I.
 
 Saudro Cimara Municipal de Campinas
 
@@ -303,7 +303,7 @@ f1s.16.
 
 **§ 69** - Os ex-ocupantes do pôsto de cabo equiparam-se aos de Fiscal.
 
-**§ 79** - Os ex-ocupantes do pôsto de soldado equiparam-se aos de Escriturário-Datilografo II. Artigo 85 - Fica assegurado aos atuais Chefe de Divisão da Contabilidade e Despesa, Chefe de Sub-'Divisão da Contadoria, trans- formados em Assistentes de Finanças e aos Contadores portadores de di- ploma de Técnico em Contabilidade, o direito de ocuparem o cargo de Contador-Chefe, nível "B". Artigo 86 - Ficam revogadas as disposições em contrário e es- pecialmente as leis nºs, 2811, de 16 de janeiro de 1963, 2.958, de 27 de dezembro de 1963, 2969, de 30 de dezembro de 1963, 1822, de 21 de outubro de 1957, 1.888, de 13 de junho de 1958, 2.583, de 18 de outu- bro de 1961, 3.133, de 23 de novembro de 1964, 2.156, de 24 de setem- bro de 1959, 3.587, de 9 de maio de 1967 e 3.649, de 1ll de março de 1968. Artigo 87 - As despesas com a execução desta lei correrão por conta de verbas próprias do orçamento vigente, suplementadas se necessár Artigo 88 - Esta Lei entrará em vigor em 1º de abril de 1968. Paço Municipal de Campinas, aos.....de •de 1968. PREFEITO MUNICIPAL. CAMPINAS, 29 DE ABRII DE 1968. Passentan SANTINI. ROMEU Presidente. alun eus SATIM DR. FERES Secretario. 5 C FORTUNATO GA 2º Secretario.
+**§ 79** - Os ex-ocupantes do pôsto de soldado equiparam-se aos de Escriturário-Datilografo II. Artigo 85 - Fica assegurado aos atuais Chefe de Divisão da Contabilidade e Despesa, Chefe de Sub-'Divisão da Contadoria, transformados em Assistentes de Finanças e aos Contadores portadores de diploma de Técnico em Contabilidade, o direito de ocuparem o cargo de Contador-Chefe, nível "B". Artigo 86 - Ficam revogadas as disposições em contrário e especialmente as leis nºs, 2811, de 16 de janeiro de 1963, 2.958, de 27 de dezembro de 1963, 2969, de 30 de dezembro de 1963, 1822, de 21 de outubro de 1957, 1.888, de 13 de junho de 1958, 2.583, de 18 de outubro de 1961, 3.133, de 23 de novembro de 1964, 2.156, de 24 de setembro de 1959, 3.587, de 9 de maio de 1967 e 3.649, de 1ll de março de 1968. Artigo 87 - As despesas com a execução desta lei correrão por conta de verbas próprias do orçamento vigente, suplementadas se necessár Artigo 88 - Esta Lei entrará em vigor em 1º de abril de 1968. Paço Municipal de Campinas, aos.....de •de 1968. PREFEITO MUNICIPAL. CAMPINAS, 29 DE ABRII DE 1968. Passentan SANTINI. ROMEU Presidente. alun eus SATIM DR. FERES Secretario. 5 C FORTUNATO GA 2º Secretario.
 
 saudra Camara Muricipal de атрига)
 
@@ -399,7 +399,7 @@ To Boonomista 0...00•• 8o 2100u22002 0000000•.... 48090000Vo 90Engentet000
 
 10. Arqui00s0 00° Cargos de Provimento em centosão (Etem II, DerRetO único, a2do 32) 1o Chefe do Gabinete ..... 20 Oficial de Gabinete 0o0vo .... So Socretário Municipal do Aaministragão.o Secretário Municipal do Negócios Juridi
 
-COS 000000000000000000000000 c....cdcood 5o Secretário Municipal da Pazendo •c00000 6o Socretário Municipal de Educação e Cul~ bure 0000 7. Secretário Municipal de Saúde e Ben Es- tar Social ....•• 8o Secretário Municipal de Obras e Servi - gos Públicos c0c......... 90 Cheie do Servigo de Purismo 000.....••• 10, Ascendor de Programação e Orgamento ••• Ilo Secretório Particular •• ..... S.:.I.T. - 315x215mm 2° 708 2.000 - 5,60 - L. 24
+COS 000000000000000000000000 c....cdcood 5o Secretário Municipal da Pazendo •c00000 6o Socretário Municipal de Educação e Cul~ bure 0000 7. Secretário Municipal de Saúde e Ben Estar Social ....•• 8o Secretário Municipal de Obras e Servi - gos Públicos c0c......... 90 Cheie do Servigo de Purismo 000.....••• 10, Ascendor de Programação e Orgamento ••• Ilo Secretório Particular •• ..... S.:.I.T. - 315x215mm 2° 708 2.000 - 5,60 - L. 24
 
 imara Muricipal de Campinas
 
@@ -425,13 +425,13 @@ Clesses Número Cargos 290 Auxiliar de Químico
 
 saudra Cimara Municipal de Campinas
 
-ANEXO II - A - Classes de cargos. de provimento efetivo que não requerem formegão universitária ordena- das segundo os níveis - de vencimentos; M 3 - Classes de cargos de provimento efetivo qua requerem formação uni- versitária ordenadas se gundo os níveis de ven cimentos;
+ANEXO II - A - Classes de cargos. de provimento efetivo que não requerem formegão universitária ordenadas segundo os níveis - de vencimentos; M 3 - Classes de cargos de provimento efetivo qua requerem formação universitária ordenadas se gundo os níveis de ven cimentos;
 
 C - Cargos de provimento em consabão classifi - cados por símbolos. S. N.I.J. - 315x215mm - o.° 708 12.000 - 5/60 • L. 24
 
 Cimara Municipal de Campinas
 
-Classes de cargos de provimento efetivo que não regioron fos- neção universitária ordenadas segundo o8 Lívete de vencimen- tos (arto 28) livel Classe Aiministração de Escritório
+Classes de cargos de provimento efetivo que não regioron fos- neção universitária ordenadas segundo o8 Lívete de vencimentos (arto 28) livel Classe Aiministração de Escritório
 
 Escriturário-Datilógrafo I »•
 
@@ -505,13 +505,13 @@ art. 30) CC.1 Secretário Municipal de Administração Secretário Municipal de 
 
 Câmara Municipal de Campinas
 
-ANEXO III - A - Tabela de vencimentos. das classes de cargos de provimento efetivo que não requerem for- mação univercitária. 3 - Tabela de vencimentos das classes de cargos de provimento efetivo que requerem formação universitária.
+ANEXO III - A - Tabela de vencimentos. das classes de cargos de provimento efetivo que não requerem formação univercitária. 3 - Tabela de vencimentos das classes de cargos de provimento efetivo que requerem formação universitária.
 
-C - Tabela de vencimentos. dos cargos de provi- mento em comissão. • D - Tabela de valôres das funções gratificadas. S. N.I.I. - 315x215mm • n.° 708 12.000 - 5,60 - L. 24
+C - Tabela de vencimentos. dos cargos de provimento em comissão. • D - Tabela de valôres das funções gratificadas. S. N.I.I. - 315x215mm • n.° 708 12.000 - 5,60 - L. 24
 
 (Sandra Camara Muricipal de Campinas
 
-Ao Tabela dos vencimentos das classes de cargos de provimento efetivo que não requerem formação universitária, estabele- cidos por nivel (item I, art. 31) Nível Vencimento 150,00:
+Ao Tabela dos vencimentos das classes de cargos de provimento efetivo que não requerem formação universitária, estabelecidos por nivel (item I, art. 31) Nível Vencimento 150,00:
 
 160,00 170,00
 
@@ -549,7 +549,7 @@ Saudha
 
 Camara Muricipal de Campinas
 
-Classes Vencimento 33. Encarregado de Apreensão de Animais 170,00 34.. Encarregado de Serviço .. 140,00 35• Coveiro ... 150,00 36• Encarregado de Leitura ... 170,00 37• Encarregado de Reservatório 170,00 .. 38. Assessor do Presidente da Junta de Alis- tamento Militar ..... 480,00 39. Chefe de Limpeza Urbana .. 480,00 40. Assessor de Engenharia II 960,00 ... 41. Assessor Médico ..... 750,00 42o Assessor de Educação 660,00 43• Consultor Jurídico ... 960,00 44. Assistente de Finanças •• 570,00 45. Assessor de Administração 660,00 46• Assessor Financeiro ..... 660,00 47• Assessor de Engenharia I. 930,00 48. Médico II .... 700,00 49. Veterinário II 700,00 50. Dentista II .. 570,00 51. Administrador Geral das Praças de Espor- tes 255,00 S. N.J.J. - 315x215mm 12.000 - 5/60
+Classes Vencimento 33. Encarregado de Apreensão de Animais 170,00 34.. Encarregado de Serviço .. 140,00 35• Coveiro ... 150,00 36• Encarregado de Leitura ... 170,00 37• Encarregado de Reservatório 170,00 .. 38. Assessor do Presidente da Junta de Alistamento Militar ..... 480,00 39. Chefe de Limpeza Urbana .. 480,00 40. Assessor de Engenharia II 960,00 ... 41. Assessor Médico ..... 750,00 42o Assessor de Educação 660,00 43• Consultor Jurídico ... 960,00 44. Assistente de Finanças •• 570,00 45. Assessor de Administração 660,00 46• Assessor Financeiro ..... 660,00 47• Assessor de Engenharia I. 930,00 48. Médico II .... 700,00 49. Veterinário II 700,00 50. Dentista II .. 570,00 51. Administrador Geral das Praças de Esportes 255,00 S. N.J.J. - 315x215mm 12.000 - 5/60
 
 Sauda pH Câmara Municipal de Campinas
 
@@ -563,17 +563,17 @@ Saudra
 
 Camara Municipal de Campinas Estado de São
 
-NIVEL: 5 CLASSE: ESCRITURÁRIO-DATILÓGRAFO I Requisitos mínimos para provimento Experiência: Instrução: secundária, primeiro ci- clo completo. Outros reouisitos Conhecimentos especializados: Domínio da Técnica de datilografia. Conhécimentos de português sufici- entes para informações simples. Conhecimentos elementares de matemá tica. Perspectiva de promoção e acesso Recrutamento: Geral Possibilita promoção: À classe de Escriturário-Datilógrafo II. Possibilita acesso: Às classes de O- perador de Perfuradora e de Fiscal. 15:25mm+. n. 708
+NIVEL: 5 CLASSE: ESCRITURÁRIO-DATILÓGRAFO I Requisitos mínimos para provimento Experiência: Instrução: secundária, primeiro ciclo completo. Outros reouisitos Conhecimentos especializados: Domínio da Técnica de datilografia. Conhécimentos de português suficientes para informações simples. Conhecimentos elementares de matemá tica. Perspectiva de promoção e acesso Recrutamento: Geral Possibilita promoção: À classe de Escriturário-Datilógrafo II. Possibilita acesso: Às classes de O- perador de Perfuradora e de Fiscal. 15:25mm+. n. 708
 
 Sauda
 
 Cimara Municipal de Campinas
 
-NIVEL: 7 CLASSE: ESCRITURÁRIO-DATILÓGRAFO II Requisítos mínimos para provimento Instrução: secundária, primeiro ci- Experiência: 730 dias de efetivo exercício na clas clo completo. se Escriturário-Datiló - grafo I. Outros revisitos Conhecimentos especializados: Domínio da Técnica de datilografia. Bons conhecimentos de português. Ca pacidade para informar processos. Conhecimento da legislação referen- te à organização e funcionamento dos serviços municipais. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: à classe de Escriturário-Datilógrafo III ocupantes da classe de Escriturário-Datilógra- fo I. Possibilita acesso: à classe de Te- soureiro-Auxiliar. S. N.I.I. - 315x215mm n.º 708 12.000 - 5/60 • L. 24
+NIVEL: 7 CLASSE: ESCRITURÁRIO-DATILÓGRAFO II Requisítos mínimos para provimento Instrução: secundária, primeiro ci- Experiência: 730 dias de efetivo exercício na clas clo completo. se Escriturário-Datiló - grafo I. Outros revisitos Conhecimentos especializados: Domínio da Técnica de datilografia. Bons conhecimentos de português. Ca pacidade para informar processos. Conhecimento da legislação referente à organização e funcionamento dos serviços municipais. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: à classe de Escriturário-Datilógrafo III ocupantes da classe de Escriturário-Datilógra- fo I. Possibilita acesso: à classe de Tesoureiro-Auxiliar. S. N.I.I. - 315x215mm n.º 708 12.000 - 5/60 • L. 24
 
 Camara Municipal de Campinas
 
-CIASSE: ESCRITURÁRIO-DATILÓGRAFO III NIVED: 9 Requisítos mínimos para provimento Instrução: secundária, primeiro ci-Exoeriência: 730 dias de clo completo. efetivo exercício na classe de Escriturário- Datilógrafo II. Outros requisitos: Connecimentos especializados: Domínio da Técnica de datilografia, escrevendo com rapidez e precisão. conhecimentos de português sufici- entes para redigir ofigios, memoran dos e prestar informações e orais com precisao. Conhecimento da legislação referente a organiza- çao e funcionamento dos serviços mu nicipais. Perspectiva de promoção e acesso Possibilita promoção: Recrutamento Dentre os ocupantes da classe de Escriturário-Datilógra- IO II. Possibilita acesso: à classe de As- sistente de Administração I. .1.7. - 315x215mm - n.° 2 00 . 5/60 • L. 24
+CIASSE: ESCRITURÁRIO-DATILÓGRAFO III NIVED: 9 Requisítos mínimos para provimento Instrução: secundária, primeiro ci-Exoeriência: 730 dias de clo completo. efetivo exercício na classe de Escriturário- Datilógrafo II. Outros requisitos: Connecimentos especializados: Domínio da Técnica de datilografia, escrevendo com rapidez e precisão. conhecimentos de português suficientes para redigir ofigios, memoran dos e prestar informações e orais com precisao. Conhecimento da legislação referente a organizaçao e funcionamento dos serviços mu nicipais. Perspectiva de promoção e acesso Possibilita promoção: Recrutamento Dentre os ocupantes da classe de Escriturário-Datilógra- IO II. Possibilita acesso: à classe de Assistente de Administração I. .1.7. - 315x215mm - n.° 2 00 . 5/60 • L. 24
 
 Saudra
 
@@ -581,7 +581,7 @@ Cimara Muricipal de Campinas
 
 CIASSE: ASSISTENTE DE ADMINISTRAÇÃO I NÍVED: 11 Requisítos mínimos para provimento Instrução: Secundária, segundo
 
-ci-Experiência: 730 dias clo completo. de efetivo exercício nu- ma das classes de Escri- turário-Datilógrafo III, Almoxarife ou Arquivista . Conhecimentos especializados: Outros requisitos Conhecimento considerável de portu- gues e capacidade para redigir clareza e precisão. considerável da legislaçao munici pal referente à organização e fun- cionamento dos serviços municipais. Domínio da Técnica de datilografia. Perspectiva de promoção e acesso Possibilita promoção: A classe de Recrutamento: Dentre os Assistente de Administração II. ocupantes das classes de Escriturário-Datilógrafo III, Almoxarife e Arqui- Vista. Possibilita acesso: S.N.I.J. - 315x215mm n.° 708 12.000 • 5/60
+ci-Experiência: 730 dias clo completo. de efetivo exercício numa das classes de Escriturário-Datilógrafo III, Almoxarife ou Arquivista . Conhecimentos especializados: Outros requisitos Conhecimento considerável de portugues e capacidade para redigir clareza e precisão. considerável da legislaçao munici pal referente à organização e funcionamento dos serviços municipais. Domínio da Técnica de datilografia. Perspectiva de promoção e acesso Possibilita promoção: A classe de Recrutamento: Dentre os Assistente de Administração II. ocupantes das classes de Escriturário-Datilógrafo III, Almoxarife e Arqui- Vista. Possibilita acesso: S.N.I.J. - 315x215mm n.° 708 12.000 • 5/60
 
 Sandra 20° Municipal de Camara Campinas
 
@@ -589,17 +589,17 @@ CIASSE: ASSISTENTE DE ADMINISTRAÇÃO II NIVEL: 13 Requisítos mínimos para pro
 
 Sandra Camara Muricipal de Campinas
 
-NIVEL: 15 CLASSE: ASSISTENTE DE ADMINISTRAÇÃO III Requisítos mínimos para provimento Instrução: Secundária, segundo ci- Experiência: 730 dias de efetivo exercício na clas clo completo. se de Assistente de Admi- nistração II. • Outros especializados: requisitos Conhecimentos Conhecimento consideravel de portu- para redigir com capacidade correção. Conhecimento de adminis - tração geral. Perspectiva de promoção e acesso Possibilita promoção: Recrutamento: Dentre OS ocupantes da classe de Assistente de Administra São II. Possibilita acesso: 5-\* 11.03- 380 - : 2\* 708
+NIVEL: 15 CLASSE: ASSISTENTE DE ADMINISTRAÇÃO III Requisítos mínimos para provimento Instrução: Secundária, segundo ci- Experiência: 730 dias de efetivo exercício na clas clo completo. se de Assistente de Administração II. • Outros especializados: requisitos Conhecimentos Conhecimento consideravel de portu- para redigir com capacidade correção. Conhecimento de adminis - tração geral. Perspectiva de promoção e acesso Possibilita promoção: Recrutamento: Dentre OS ocupantes da classe de Assistente de Administra São II. Possibilita acesso: 5-\* 11.03- 380 - : 2\* 708
 
 Saudha
 
 Campinas Cimara Muricipal de
 
-NIVEL: 10 CLASSE: FOTÓGRAFO-LABORATOKISTA I Requisitos mínimos para provimento Experiência: Instrução: Secundária, segunda série do primeiro ciclo. Cutros requisitos Conhecimentos especializaãos: Conhecimento das técnicas de foto- grafia. Conhecimento dos aparelhos utilizados. Conhecimento dos proces- sos químicos em uso nos laboratórios Perspectiva de promoção e acesso Possibilita promoção: À classe de Recrutamento: Geral Fotógrafo-Laboratorista II Possibilita acesso: N.I.J. - 315x215mm - n.° 70 2.000 • 5/60 - L. 24
+NIVEL: 10 CLASSE: FOTÓGRAFO-LABORATOKISTA I Requisitos mínimos para provimento Experiência: Instrução: Secundária, segunda série do primeiro ciclo. Cutros requisitos Conhecimentos especializaãos: Conhecimento das técnicas de fotografia. Conhecimento dos aparelhos utilizados. Conhecimento dos processos químicos em uso nos laboratórios Perspectiva de promoção e acesso Possibilita promoção: À classe de Recrutamento: Geral Fotógrafo-Laboratorista II Possibilita acesso: N.I.J. - 315x215mm - n.° 70 2.000 • 5/60 - L. 24
 
 Sancha Camara Municipa Campiras al d
 
-NIVEL: 12 CLASSE: FOTÓGRAFO-LABORATORISTA II Requisítos mínimos para provimento Instrução: secundária, primeiro ci-Experiência: 730 dias de efetivo exercício na clo completo classe de Fotógrafo-Labo ratorista I Outros reavisitos Conhecimentos especializados: Conhecimento aprofundado das técni- cas de fotografia. Conhecimento dos aparelhos utilizados. Conhecimento dos processos químicos utilizados. Habilidade para instalar e operar de projeção de filmes e maquinas dispositivos. Нам Perspectiva de promoção e acesso Recrutamento: Dentreos Possibilita promoção: ocupantes da classe de Fotógrafo-Laboratorista Possibilita acesso: n.° 708 S. N.T.J. - 315x215mm: 12.000 - 5/60 • L..
+NIVEL: 12 CLASSE: FOTÓGRAFO-LABORATORISTA II Requisítos mínimos para provimento Instrução: secundária, primeiro ci-Experiência: 730 dias de efetivo exercício na clo completo classe de Fotógrafo-Labo ratorista I Outros reavisitos Conhecimentos especializados: Conhecimento aprofundado das técnicas de fotografia. Conhecimento dos aparelhos utilizados. Conhecimento dos processos químicos utilizados. Habilidade para instalar e operar de projeção de filmes e maquinas dispositivos. Нам Perspectiva de promoção e acesso Recrutamento: Dentreos Possibilita promoção: ocupantes da classe de Fotógrafo-Laboratorista Possibilita acesso: n.° 708 S. N.T.J. - 315x215mm: 12.000 - 5/60 • L..
 
 Saudha
 
@@ -611,7 +611,7 @@ Saudha
 
 Camara Municipal de Campinas
 
-NIVEL: CLASSE: TELEFONISIA Requisítos mínimos para provimento Experiência: Instrução: Secundária, segunda sé- rie do primeiro ciclo. Outros requisitos: Clas- Conhecimentos especializados: ão método de operação se privativa de pessoas Conhecimento Conhecimento da da mesa telefônica. das repar- do sexo feminino. localização e finalidade tições municipais. Conhecimentos de portugues suficientes para a anota- ção com exatidao e clareza ae reca- Perspectiva de promoção e acesso Recrutamento: Geral Possibilita promoção: Possibilita acesso:
+NIVEL: CLASSE: TELEFONISIA Requisítos mínimos para provimento Experiência: Instrução: Secundária, segunda série do primeiro ciclo. Outros requisitos: Clas- Conhecimentos especializados: ão método de operação se privativa de pessoas Conhecimento Conhecimento da da mesa telefônica. das repar- do sexo feminino. localização e finalidade tições municipais. Conhecimentos de portugues suficientes para a anotação com exatidao e clareza ae reca- Perspectiva de promoção e acesso Recrutamento: Geral Possibilita promoção: Possibilita acesso:
 
 S.N.I.J. - 315x215mm: 12.000 - 5/60 • L.
 
@@ -619,7 +619,7 @@ Camara Municipal de al de Campina.
 
 NIVEL:
 
-CLASSE: ENTREGADOR DE AVISOS provimento Requisítos mínimos para Experiência: Instrução: Primária, curso primário completo. Outros requisitos: Clas- Conhecimenios especializados: Conhecimento da localização se privativa de pessoas дав logradouros e bairros da ci- ruas, do sexo masculino. dade. Conhecimento do sistema de Idade de 18 a 25 transporte urbano. Capacidade para anos. dar informações simples por escri- to. Perspectiva de promoção e acesso promoção: Recrutamento: Possibilita Geral Possibilita acesso: À classe de Oficial de Diligência. 12003215 - L- 22 708 S.N.1.1. - 315x215mm
+CLASSE: ENTREGADOR DE AVISOS provimento Requisítos mínimos para Experiência: Instrução: Primária, curso primário completo. Outros requisitos: Clas- Conhecimenios especializados: Conhecimento da localização se privativa de pessoas дав logradouros e bairros da ci- ruas, do sexo masculino. dade. Conhecimento do sistema de Idade de 18 a 25 transporte urbano. Capacidade para anos. dar informações simples por escrito. Perspectiva de promoção e acesso promoção: Recrutamento: Possibilita Geral Possibilita acesso: À classe de Oficial de Diligência. 12003215 - L- 22 708 S.N.1.1. - 315x215mm
 
 Saudha
 
@@ -631,7 +631,7 @@ NIVEL: Requisitos mínimos para provimento Instrução: Secundária, segunda sé
 
 Sandra Camara Municipal de Campinas
 
-NIVEL: 13 CLASSE: TÉCNICO EM CONTABILIDADE I Requisítos mínimos para provimento Experiência: Instrução: Secundária, segundo ci- clo completo. Ser portador de certi ficado de conclusão do Curso Técni- co de Contabilidade. Outros requisiios: Habi- especializados: Conhecimentos Conhecimento de contabilidade públi-litação legal para o exer cício da profissão. C ao Perspectiva de promoção e acesso de Recrutamento: Possibilita promoção: à classe Geral Técnico em Contabilidade II• Possibilita acesso: À classe de Fiscal de Rendas• S. N.I.J. - 315x215mm • n.° 708 12.000 - 5/60 - L. 24
+NIVEL: 13 CLASSE: TÉCNICO EM CONTABILIDADE I Requisítos mínimos para provimento Experiência: Instrução: Secundária, segundo ciclo completo. Ser portador de certi ficado de conclusão do Curso Técnico de Contabilidade. Outros requisiios: Habi- especializados: Conhecimentos Conhecimento de contabilidade públi-litação legal para o exer cício da profissão. C ao Perspectiva de promoção e acesso de Recrutamento: Possibilita promoção: à classe Geral Técnico em Contabilidade II• Possibilita acesso: À classe de Fiscal de Rendas• S. N.I.J. - 315x215mm • n.° 708 12.000 - 5/60 - L. 24
 
 Sandra
 
@@ -641,7 +641,7 @@ NIVEL: 14 CIASSE: TÉCNICO EM CONTABILIDADE II Requisítos mínimos para provime
 
 Saudra Cimara Municipal de Campinas
 
-NIVEL: 16 CLASSE: TÉCNICO EM CONTABILIDADE III Requisítos mínimos para provimento Experiência: 730 dias de Instrução: Secundária, segundo ci- efetivo exercício na clas clo completo. Ser portador de cer tificado de conclusão do Curgo Téc se de Técnico em Contabi lidade II. nico de Contabilidade. Outros requisitos: Ha- Conhecimentos especializados: Conhecimento considerável de conta- bilitação legal para o exercício da profissão. Dública. Conhecimento bilidade a contabilida- legislaçao que rege de pública do Município. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: ocupantes da classe de Técnico em Contabilida- de II Possibilita acesso: A classe de Contador-Chefe• S. N.T.J. - 315x215mm - n." 708 12.000 - 5/60 - L. 24
+NIVEL: 16 CLASSE: TÉCNICO EM CONTABILIDADE III Requisítos mínimos para provimento Experiência: 730 dias de Instrução: Secundária, segundo ci- efetivo exercício na clas clo completo. Ser portador de cer tificado de conclusão do Curgo Téc se de Técnico em Contabi lidade II. nico de Contabilidade. Outros requisitos: Ha- Conhecimentos especializados: Conhecimento considerável de conta- bilitação legal para o exercício da profissão. Dública. Conhecimento bilidade a contabilida- legislaçao que rege de pública do Município. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: ocupantes da classe de Técnico em Contabilidade II Possibilita acesso: A classe de Contador-Chefe• S. N.T.J. - 315x215mm - n." 708 12.000 - 5/60 - L. 24
 
 Saudra
 
@@ -659,11 +659,11 @@ Sauda
 
 Cimara Municipal de Campinas
 
-NIVEL: 11 CIASSE: TESOUREIRO-AUXILIAR Requisítos mínimos para provimento Experiência: 730 dias Instrução: Secundária, primeiro ci- de efetivo exercício na clo completo. classe de Escriturário- Datilógrafo II. Outros requisitos Conhecimentos especializados: Conhecimentos de aritmética sufici- entes para fazer calculos com rapi- dez e precisao. Conhecimentos de datilografia. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: A classe de ocupantes da classe de Tesoureiro Escriturário-Datilógra- fo II• Possibilita acesso: n. 708 .N.I.J. • 315x215mm 12.000 - 5/60 - L. 24
+NIVEL: 11 CIASSE: TESOUREIRO-AUXILIAR Requisítos mínimos para provimento Experiência: 730 dias Instrução: Secundária, primeiro ci- de efetivo exercício na clo completo. classe de Escriturário- Datilógrafo II. Outros requisitos Conhecimentos especializados: Conhecimentos de aritmética suficientes para fazer calculos com rapidez e precisao. Conhecimentos de datilografia. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: A classe de ocupantes da classe de Tesoureiro Escriturário-Datilógra- fo II• Possibilita acesso: n. 708 .N.I.J. • 315x215mm 12.000 - 5/60 - L. 24
 
 Saudha Camara Municipal de Campinas
 
-NIVEL: CLASSE: TESOUREIRO Requisítos mínimos para provimento Instrução: Secundária, primeiro ci- Experiência: 730 dias de efetivo exercício na clo completo• classe de Tesoureiro-Au- xiliar. Outros requisitos especializados: Conhecimentos de aritmética sufici- Conhecimentos entes para fazer calculos com rapi- dez e precisão. Conhecimentos dos trabalhos da Tesouraria. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: A classe de ocupantes da classe de Tesoureiro-Chefe. Tesoureiro-Auxiliar. Possibilita acesso. S.N.1.J. - 315x215mm - n.° 708 12.000 • 5/60 • L. 24
+NIVEL: CLASSE: TESOUREIRO Requisítos mínimos para provimento Instrução: Secundária, primeiro ci- Experiência: 730 dias de efetivo exercício na clo completo• classe de Tesoureiro-Au- xiliar. Outros requisitos especializados: Conhecimentos de aritmética sufici- Conhecimentos entes para fazer calculos com rapidez e precisão. Conhecimentos dos trabalhos da Tesouraria. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: A classe de ocupantes da classe de Tesoureiro-Chefe. Tesoureiro-Auxiliar. Possibilita acesso. S.N.1.J. - 315x215mm - n.° 708 12.000 • 5/60 • L. 24
 
 Sauda Camara Muricipal de Campinas
 
@@ -675,7 +675,7 @@ CLASSE: LANÇADOR II NIVEL: 14 Requisitos mínimos para provimento Instrução: 
 
 Saudra 2/6 Camara Muricipal de Campiras
 
-CLASSE: LANÇADOR I NIVEL: 10 Requisítos mínimos para provimento Experiência: 730 dias de Instrução: Secundária, primeiro ci- efetivo exercício numa clo completo. das classes de Fiscal Distrital, Fiscal ou Fiscal de Obras. Outros reouisitos: Clas- Conhecimentos especializados: Conhecimento da legislação tributá- se privativa de pessoas ria municipal. Conhecimento de mate do sexo masculino. matica suficiente para a feitura de cálculos com rapidez e precisao. Co nhecimentos elementares de desenho croquis. para a feitura de Perspectiva de promoção e acesso Possibilita promoção: À classe de Recrutamento: Dentre os Lançador II. ocupantes das classes de Fiscal Distrital, Fis- cal e Fiscal de Obras. Possibilita acesso: S. N.1.1. - 315x215mm 12.000 - 5/60 - L. 24
+CLASSE: LANÇADOR I NIVEL: 10 Requisítos mínimos para provimento Experiência: 730 dias de Instrução: Secundária, primeiro ci- efetivo exercício numa clo completo. das classes de Fiscal Distrital, Fiscal ou Fiscal de Obras. Outros reouisitos: Clas- Conhecimentos especializados: Conhecimento da legislação tributá- se privativa de pessoas ria municipal. Conhecimento de mate do sexo masculino. matica suficiente para a feitura de cálculos com rapidez e precisao. Co nhecimentos elementares de desenho croquis. para a feitura de Perspectiva de promoção e acesso Possibilita promoção: À classe de Recrutamento: Dentre os Lançador II. ocupantes das classes de Fiscal Distrital, Fiscal e Fiscal de Obras. Possibilita acesso: S. N.1.1. - 315x215mm 12.000 - 5/60 - L. 24
 
 Sanoha Cimara Muricipal de Campinas
 
@@ -683,17 +683,17 @@ NIVEL: 8 CLASSE: FISCAI Requisítos mínimos para provimento Experiência: 730 d
 
 Sandra Câmara Muricipal de Campinas
 
-NÍVEL: 9 CLASSE: FISCAL DISTRITAL Requisítos mínimos para provimento Experiência: 730 dias Instrução: secundária, segunda sé- de efetivo exercício na rie do primeiro ciclo. classe de Fiscal. Cutros reavisitos • Clas- Conhecimentos especializados: tes para a redação atuguês suficien Conhecimentos de se privativa de pessoas informações do sexo masculino. de aritméti- simples. Conhecimentos fazer calculos Idade de 18 a 25 anos ca. suficientes para com rapidez e exatidao. Conhecimen- quando o provimento se to elementar da legislação tributá- der por' ria, das posturas municipais e das recrutamento ge- as edificações. leis referentes Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: ocupantes da classe de Fiscal. Possibilita acesso: À classe de Lançador I• S. N.1.1. - 315×215mm - n.° 708 12.000 - 5/60 - L. 24
+NÍVEL: 9 CLASSE: FISCAL DISTRITAL Requisítos mínimos para provimento Experiência: 730 dias Instrução: secundária, segunda séde efetivo exercício na rie do primeiro ciclo. classe de Fiscal. Cutros reavisitos • Clas- Conhecimentos especializados: tes para a redação atuguês suficien Conhecimentos de se privativa de pessoas informações do sexo masculino. de aritméti- simples. Conhecimentos fazer calculos Idade de 18 a 25 anos ca. suficientes para com rapidez e exatidao. Conhecimen- quando o provimento se to elementar da legislação tributá- der por' ria, das posturas municipais e das recrutamento ge- as edificações. leis referentes Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: ocupantes da classe de Fiscal. Possibilita acesso: À classe de Lançador I• S. N.1.1. - 315×215mm - n.° 708 12.000 - 5/60 - L. 24
 
 Saudra
 
 Camara Municipal de Campinas
 
-NIVEL: 14 CLASSE: FISCAL DE RENDAS Requisítos mínimos para provimento dias Experiência: 730 Instrução: secundária, segundo ci- de efetivo exercício na clo completo. Certificado de con- classe de Técnico em clusão do Curso Técnico de Conta- Contabilidade I. bilidade. Outros requisitos : Conhecimentos especializados: \_portugues sufici - Conhecimentos de Classe privativa de entes para redação de comunicaçoes complexas. Conhecimento de contabi- pessoas do sexo mascu da Conhecimento Lidade comercial• lino. legislação tributaria do Municipio. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: ocupantes da Classe de Técnico em Contabilida- de Io Possibilita acesso: 3. N.I.I. - 315x215mm - n. 70g 12.000 - 5/60 - L. 24
+NIVEL: 14 CLASSE: FISCAL DE RENDAS Requisítos mínimos para provimento dias Experiência: 730 Instrução: secundária, segundo ci- de efetivo exercício na clo completo. Certificado de con- classe de Técnico em clusão do Curso Técnico de Conta- Contabilidade I. bilidade. Outros requisitos : Conhecimentos especializados: \_portugues sufici - Conhecimentos de Classe privativa de entes para redação de comunicaçoes complexas. Conhecimento de contabi- pessoas do sexo mascu da Conhecimento Lidade comercial• lino. legislação tributaria do Municipio. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: ocupantes da Classe de Técnico em Contabilidade Io Possibilita acesso: 3. N.I.I. - 315x215mm - n. 70g 12.000 - 5/60 - L. 24
 
 Sandra Camara Muricipal de Campinas
 
-NIVEL: AUXILIAR DE MECANOGRAFIA CLASSE: Requisítos mínimos para provimento Experiência: Instrução: Secundária, segunda sé- rie do primeiro ciclo. Outros requisitos Conhecimentos especializados: Conhecimentos de aritmética sufici- entes para fazer calculos com rapi- dez e precisao. Conhecimentos ele - mentares dos metodos de operaçao de equipamentos Hollerith. Perspectiva de promoção e acesso Recrutamento: Geral Possibilita promoção: Possibilita acesso: À classe de Operador de Perfuradora. S. N.T.I. • 315×215mm - n.° 708 12.000 - 5/60 • L. 24
+NIVEL: AUXILIAR DE MECANOGRAFIA CLASSE: Requisítos mínimos para provimento Experiência: Instrução: Secundária, segunda série do primeiro ciclo. Outros requisitos Conhecimentos especializados: Conhecimentos de aritmética suficientes para fazer calculos com rapidez e precisao. Conhecimentos ele - mentares dos metodos de operaçao de equipamentos Hollerith. Perspectiva de promoção e acesso Recrutamento: Geral Possibilita promoção: Possibilita acesso: À classe de Operador de Perfuradora. S. N.T.I. • 315×215mm - n.° 708 12.000 - 5/60 • L. 24
 
 Sauda Câmara Muricipal de Campiras
 
@@ -701,7 +701,7 @@ NIVEL: 2 CLASSE: AIMOXARI FE-AUXILIAR ' Requisitos mínimos para provimento Expe
 
 Ja Camara Municipal de Campiras
 
-NIVEL: CIASSE: AIMOXARIFE Requisítos mínimos para provimento Experiência: 730 dias Instrução: Secundária, segunda sé- de efetivo exercício na rie do primeiro ciclo. classe de Almoxarife-Au- xiliar. Outros requisitos : Conhecimentos especializados: de Conhecimentos aprofundados dos tra- Classe privativa balhos de almoxarifado. Bons conhe- pessoas do sexo mascu- cimentos de aritmética. Conhecimen- lino. tos da legislaçao reterente a orga- nizaçao e funcionamento dos servi - Idade de 18 a 25 anos, ços municipais. quando ó provimento se der por recrutamento ge ral. Perspectiva de promoção e acesso Recrutamento: Dentre os promoção: Possibilita ocupantes da classe de Almoxarife-Auxiliar. Possibilita acesso: à classe de As- sistente de Administração I.. 1° 708 S. N.I.I. - 315x215mm 12.000 - 5/60 • L. 24
+NIVEL: CIASSE: AIMOXARIFE Requisítos mínimos para provimento Experiência: 730 dias Instrução: Secundária, segunda séde efetivo exercício na rie do primeiro ciclo. classe de Almoxarife-Au- xiliar. Outros requisitos : Conhecimentos especializados: de Conhecimentos aprofundados dos tra- Classe privativa balhos de almoxarifado. Bons conhe- pessoas do sexo mascu- cimentos de aritmética. Conhecimen- lino. tos da legislaçao reterente a organizaçao e funcionamento dos servi - Idade de 18 a 25 anos, ços municipais. quando ó provimento se der por recrutamento ge ral. Perspectiva de promoção e acesso Recrutamento: Dentre os promoção: Possibilita ocupantes da classe de Almoxarife-Auxiliar. Possibilita acesso: à classe de Assistente de Administração I.. 1° 708 S. N.I.I. - 315x215mm 12.000 - 5/60 • L. 24
 
 Saudra
 
@@ -713,13 +713,13 @@ NIVEL: CLASSE: DESENHISTA I Requisítos mínimos para provimento Instrução: Se
 
 Saudra Camara Municipal de Campiras
 
-NIVEL: 10 CLASSE: DESENHISTA II Requisítos mínimos para provimento Experiência: 730 Instrução: Secundária, segundo ci- dias de efetivo exercício na clo completo. classe de Desenhista I Outros requisitos , especializados: Conhecimentos Conhecimento aprofundado das técni- Capacidade para ae- senvolvimento sob orientação de tra balhos de relativa dificuldade. No- ções gerais de técnica de topogra- tecnologia de fia•Noções gerais de Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: À classe de de. ocupantes da classe Desenhista III Desenhista I.. Possibilita acesso:
+NIVEL: 10 CLASSE: DESENHISTA II Requisítos mínimos para provimento Experiência: 730 Instrução: Secundária, segundo ci- dias de efetivo exercício na clo completo. classe de Desenhista I Outros requisitos , especializados: Conhecimentos Conhecimento aprofundado das técni- Capacidade para ae- senvolvimento sob orientação de tra balhos de relativa dificuldade. Noções gerais de técnica de topogra- tecnologia de fia•Noções gerais de Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: À classe de de. ocupantes da classe Desenhista III Desenhista I.. Possibilita acesso:
 
 S.N.1.J. - 315x215mm 12.000 - 5/60 •
 
 Sauda Câmara Muricipal de Campinas
 
-NÍVEL: 13 CIASSE: DESENHISTA III Requisitos mínimos para provimento Instrução: Secundária, segundo ci- Experiência: 730 dias de efetivo exercício na clo completo. classe de Desenhista II. Conhecimentos especializados: Outros requisitos Conhecimento das técnicas de dese- nho suficiente para desenvolver pro jetos de porte médio esboçados arquiteto ou engenheiro e de execu- tar outros trabalhos de igual grau de dificuldade. Noções gerais de teo nologia de materiais. Noções gerais de técnica de topografia.. Perspectiva de promoção e acesso Possibilita promoção: Recrutamento: Dentre os ocupantes da classe de Desenhista II. Possibilita acesso: 120031-3150 ° L 20 700 S. N.1.J. - 315x215mm
+NÍVEL: 13 CIASSE: DESENHISTA III Requisitos mínimos para provimento Instrução: Secundária, segundo ci- Experiência: 730 dias de efetivo exercício na clo completo. classe de Desenhista II. Conhecimentos especializados: Outros requisitos Conhecimento das técnicas de desenho suficiente para desenvolver pro jetos de porte médio esboçados arquiteto ou engenheiro e de executar outros trabalhos de igual grau de dificuldade. Noções gerais de teo nologia de materiais. Noções gerais de técnica de topografia.. Perspectiva de promoção e acesso Possibilita promoção: Recrutamento: Dentre os ocupantes da classe de Desenhista II. Possibilita acesso: 120031-3150 ° L 20 700 S. N.1.J. - 315x215mm
 
 2,27 Saudra Camara Municipal de Campirias
 
@@ -727,13 +727,13 @@ V CLASSE: TOPÓGRAFO-AUXILIAR I NIVEL: 11 Requisitos mínimos para provimento In
 
 Sandha Camara Municipal de Campinas
 
-NIVEL: 13 CLASSE: TOPÓGRAFO-AUXILIAR II Requisitos mínimos para provimento Experiência: 730 dias Instrução: secundária, primeiro ci- de efetivo exercício na clo completo. classe de Topógrafo-Au- xiliar I. Outros requisitos Conhecimentos especializados: Conhecimentos aprofundados das téc- Classe privativa de pes- nicas de topografia. Conhecimentos soas do sexo masculino. de trigonometria e geometria descri- tiva. Capacidade para executar cál- Idade de 18 a 30 anos, quando o provimento se culos der por 'recrutemento ge- ral. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: ocupantes da classe de topógrafo-Auxiliar I• acesso: Possibilita 5. 12000 - 8180 - 2\* 708
+NIVEL: 13 CLASSE: TOPÓGRAFO-AUXILIAR II Requisitos mínimos para provimento Experiência: 730 dias Instrução: secundária, primeiro ci- de efetivo exercício na clo completo. classe de Topógrafo-Au- xiliar I. Outros requisitos Conhecimentos especializados: Conhecimentos aprofundados das téc- Classe privativa de pes- nicas de topografia. Conhecimentos soas do sexo masculino. de trigonometria e geometria descritiva. Capacidade para executar cál- Idade de 18 a 30 anos, quando o provimento se culos der por 'recrutemento geral. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: ocupantes da classe de topógrafo-Auxiliar I• acesso: Possibilita 5. 12000 - 8180 - 2\* 708
 
 Sandra
 
 Cimara Municipal de Campinas
 
-CLASSE: CADASTRADOR NIVEL: 2 Requisítos mínimos para provimento Experiência: Instrução: Primária, curso primá- rio completo. Outros seguisitos Lonheciment os especializados: Conhecimentos elementares das téc- Classe privativa de de desenho. Conhecimento de pessoas do sexo masculi aritmética suficiente para fazer cál culos de levantamento cadastral com no• Idade de 18 a 25 precisao• anos• Perspectiva de promoção e acesso Recrutamento: Geral Possibilita promoção: Possibilita acesso: À classe de Fia cal de Obras. S. N.I.J. - 315x215mm - n.° 708 12.000 - 5/60 • L. 24
+CLASSE: CADASTRADOR NIVEL: 2 Requisítos mínimos para provimento Experiência: Instrução: Primária, curso primário completo. Outros seguisitos Lonheciment os especializados: Conhecimentos elementares das téc- Classe privativa de de desenho. Conhecimento de pessoas do sexo masculi aritmética suficiente para fazer cál culos de levantamento cadastral com no• Idade de 18 a 25 precisao• anos• Perspectiva de promoção e acesso Recrutamento: Geral Possibilita promoção: Possibilita acesso: À classe de Fia cal de Obras. S. N.I.J. - 315x215mm - n.° 708 12.000 - 5/60 • L. 24
 
 saudra
 
@@ -745,17 +745,17 @@ Sauda 23) Camara Municipal de Campiras Estado de São Paulo
 
 NIVEL:
 
-CLASSE: AUXILIAR DE ENGENHEIRO Requisítos mínimos para provimento Instrução: Secundária, segundo ci- Experiência: clo. completo. : • requisitos Conhecimentos especializados: Outros Conhecimentos elementares de física Classe privativa de pes e matemática. Conhecimentos gerais soas do sexo masculino. de tecnologia de materiais de cons- trução e de desenho técnico. Perspectiva de promoção e acesso Possibilita promoção: Recrutamento: Geral Possibilita acesso: S. N.I.I. - 315×215mm - n.' 708 12.000 - 5/60 - L. 24
+CLASSE: AUXILIAR DE ENGENHEIRO Requisítos mínimos para provimento Instrução: Secundária, segundo ci- Experiência: clo. completo. : • requisitos Conhecimentos especializados: Outros Conhecimentos elementares de física Classe privativa de pes e matemática. Conhecimentos gerais soas do sexo masculino. de tecnologia de materiais de construção e de desenho técnico. Perspectiva de promoção e acesso Possibilita promoção: Recrutamento: Geral Possibilita acesso: S. N.I.I. - 315×215mm - n.' 708 12.000 - 5/60 - L. 24
 
 Sauda
 
 Camara Municipal de Campinas
 
-NIVEL: 12 CLASSE: DIRETOR DE UNIDADE ESCOLAR Requisítos mínimos para provimento Experiência: 730 dias de Instrução: Secundária, segundo ci- clo completo. Certificado de conclu-efetivo exercício numa das são do Curso Normal Colegial. classes de Professor Pri mário ou de Assistente de Direção de Escola Par que • Outros requisitos Conhecimentos especializados: Conhecimento considerável dos méto- dos modernos de ensino. Conhecimen- to da legislaçao referente ao ensi- no primário. Possuir conhecimentos administração escolar. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: A classe de ocupantes das classes de Diretor de Escola Parque. Professor Primário eAs- sistente de Direção de Escola Parque. Possibilita acesso: A classe de Orientador Pedagógico. S. N.I.J. - 315x215ram • n.° 70B 12.000 - 5/60 • L. 24
+NIVEL: 12 CLASSE: DIRETOR DE UNIDADE ESCOLAR Requisítos mínimos para provimento Experiência: 730 dias de Instrução: Secundária, segundo ciclo completo. Certificado de conclu-efetivo exercício numa das são do Curso Normal Colegial. classes de Professor Pri mário ou de Assistente de Direção de Escola Par que • Outros requisitos Conhecimentos especializados: Conhecimento considerável dos métodos modernos de ensino. Conhecimento da legislaçao referente ao ensino primário. Possuir conhecimentos administração escolar. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: A classe de ocupantes das classes de Diretor de Escola Parque. Professor Primário eAs- sistente de Direção de Escola Parque. Possibilita acesso: A classe de Orientador Pedagógico. S. N.I.J. - 315x215ram • n.° 70B 12.000 - 5/60 • L. 24
 
 sau Camara Municipal de Campiras
 
-NIVEL: 13 CIASSE: DIRETOR DE ESCOLA PARQUE Requisítos mínimos para provimento Experiência: 730 dias de Instrução: secundária, segundo ci- efetivo exercício na clas clo completo. Certificado de conclu- se de Diretor de Unidade são do Curso Normal Colegial. Escolar. Outros requisitos Conhecimentos especializados: Conhecimento, aprofundado dos méto- dos modernos de ensino. Conhecimen to da legislação referente ao ensi conhecimentos no primário. Possuir de administração escolar. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: ocupantes da classe de Diretor de Unidade Esco- lar. Possibilita acesso: À classe de Orientador Pedagógico 12.0 - 3/60 - L: 2: 708 S.N.1.1. - 315x215mm
+NIVEL: 13 CIASSE: DIRETOR DE ESCOLA PARQUE Requisítos mínimos para provimento Experiência: 730 dias de Instrução: secundária, segundo ci- efetivo exercício na clas clo completo. Certificado de conclu- se de Diretor de Unidade são do Curso Normal Colegial. Escolar. Outros requisitos Conhecimentos especializados: Conhecimento, aprofundado dos métodos modernos de ensino. Conhecimen to da legislação referente ao ensi conhecimentos no primário. Possuir de administração escolar. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: ocupantes da classe de Diretor de Unidade Escolar. Possibilita acesso: À classe de Orientador Pedagógico 12.0 - 3/60 - L: 2: 708 S.N.1.1. - 315x215mm
 
 Camara Muricipal de Campiras
 
@@ -773,11 +773,11 @@ Câmara Municipa Campiras al d
 
 NIVEL:
 
-CLASSE: AUXILIAR DE BIBIIOTECA Requisítos mínimos para provimento Experiência: Instrução: secundária, primeiro ci- clo completo. Outros requisitos Conhecimentos especializados: Conhecimentos de datilografia. Conhe cimentos elementares de organização de biblioteca. Perspectiva de promoção e acesso Recrutamento: Possibilita promoção: Geral. A classe de Possibilita acesso: Arquivista. S.N.I.J. - 315x215mm - n.° 708 12.000 - 5/60 • L.. 24
+CLASSE: AUXILIAR DE BIBIIOTECA Requisítos mínimos para provimento Experiência: Instrução: secundária, primeiro ciclo completo. Outros requisitos Conhecimentos especializados: Conhecimentos de datilografia. Conhe cimentos elementares de organização de biblioteca. Perspectiva de promoção e acesso Recrutamento: Possibilita promoção: Geral. A classe de Possibilita acesso: Arquivista. S.N.I.J. - 315x215mm - n.° 708 12.000 - 5/60 • L.. 24
 
 sandro Camara Municipal de Campinas
 
-NIVEL: 9 CLASSE: PROFESSOR PRIMÁRIO • Requisítos mínimos para provimento Experiência: Instrução: Secundária, segundo ci- clo completo. Certificado de conclu são do Curso Normal @legial. Outros requisitos especializados: "Conhecimentos de Classe privativa pessoas do sexo femini- no. Idade de 18 a 30 anos. Perspectiva de promoção e acesso Recrutamento: Geral Possibilita promoção: Possibilita acesso: Às classes de Diretor de Unidade Escolar e Assis- de Direção de Escola Parque. tente . N.I.J. - 315x215mm - n.° 70€ 2.000 • 5/60 - L. 24
+NIVEL: 9 CLASSE: PROFESSOR PRIMÁRIO • Requisítos mínimos para provimento Experiência: Instrução: Secundária, segundo ciclo completo. Certificado de conclu são do Curso Normal @legial. Outros requisitos especializados: "Conhecimentos de Classe privativa pessoas do sexo feminino. Idade de 18 a 30 anos. Perspectiva de promoção e acesso Recrutamento: Geral Possibilita promoção: Possibilita acesso: Às classes de Diretor de Unidade Escolar e Assis- de Direção de Escola Parque. tente . N.I.J. - 315x215mm - n.° 70€ 2.000 • 5/60 - L. 24
 
 Saudia
 
@@ -789,7 +789,7 @@ Saudha
 
 Camara Municipal de Campinas
 
-NIVEL: 15 CLASSE: ORIENTADOR PEDAGÓGICO Requisitos mínimos para provimento Experiência: 730 dias Instrução: Secundária, segundo ci- de efetivo exercício nu- clo completo. Certificado de conclu ma das classes de Dire- são do Curso Normal Colegial. tor de Escola Parque ou de Diretor de Unidade Escolar. Outros requisitos Conhecimentos especializados: Conhecimento das modernas técnicas e métodos de ensino. Capacidade pa- ra orientar a aplicaçao desses méto dos e técnicas. Conhecimento da le- ao ensino. Pos- gislaçao referente suir conhecimentos de administração escolar. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: ocupantes das classes de Diretor de Escola Parque e Diretor de Unidade Es- colar. Possibilita acesso: S. N.1.J. • 315x215mm - n.° 708 12.000 - 5/60 • L. 24
+NIVEL: 15 CLASSE: ORIENTADOR PEDAGÓGICO Requisitos mínimos para provimento Experiência: 730 dias Instrução: Secundária, segundo ci- de efetivo exercício nu- clo completo. Certificado de conclu ma das classes de Dire- são do Curso Normal Colegial. tor de Escola Parque ou de Diretor de Unidade Escolar. Outros requisitos Conhecimentos especializados: Conhecimento das modernas técnicas e métodos de ensino. Capacidade para orientar a aplicaçao desses méto dos e técnicas. Conhecimento da le- ao ensino. Pos- gislaçao referente suir conhecimentos de administração escolar. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: ocupantes das classes de Diretor de Escola Parque e Diretor de Unidade Escolar. Possibilita acesso: S. N.1.J. • 315x215mm - n.° 708 12.000 - 5/60 • L. 24
 
 Saudha
 
@@ -817,23 +817,23 @@ NIVEL: E CLASSE: DENTISTA Requisítos mínimos para provimento Experiência: Ins
 
 Sandra Camara Municipal de Campinas
 
-CLASSE: MÉDICO NIVEL: G Requisítos mínimos para provimento Instrução: Superior, diploma de Experiência: grau superior em Medicina. Conhecimentos especializados: Outros requisitos: Habilitação legal para • exercício da profis- são. Perspectiva de promoção e acesso Possibilita promoção: Recrutamento: Geral. Possibilita acesso: . N.J.J. • 315x215mm - n.° 70 2.000 - 5/60 • L. 24
+CLASSE: MÉDICO NIVEL: G Requisítos mínimos para provimento Instrução: Superior, diploma de Experiência: grau superior em Medicina. Conhecimentos especializados: Outros requisitos: Habilitação legal para • exercício da profissão. Perspectiva de promoção e acesso Possibilita promoção: Recrutamento: Geral. Possibilita acesso: . N.J.J. • 315x215mm - n.° 70 2.000 - 5/60 • L. 24
 
 Camara Municipal de Campinas
 
-CLASSE:VETERINÁRIO NIVEL: Requisitos mínimos para provimento Instrução: Superior, diploma de grau Experiência: superior em Medicina Veterinária Outros requisitos : Conhecimentos especializados: Habilitação legal para o exercício da profis- são Perspectiva de promoção e acesso Recrutamento: Geral promoção: Possibilita acesso: Possibilita S.N.1.J. - 315x215mm • n.\* 708 15 000. RIAN • L. 26
+CLASSE:VETERINÁRIO NIVEL: Requisitos mínimos para provimento Instrução: Superior, diploma de grau Experiência: superior em Medicina Veterinária Outros requisitos : Conhecimentos especializados: Habilitação legal para o exercício da profissão Perspectiva de promoção e acesso Recrutamento: Geral promoção: Possibilita acesso: Possibilita S.N.1.J. - 315x215mm • n.\* 708 15 000. RIAN • L. 26
 
 vandra
 
 Câmara Muricipal de Campinas
 
-NIVEL: B CLASSE: CONTADOR-CHEFE Requisitos mínimos para provimento de Técnico em Experiência: 730 dias Instrução: Diploma de efetivo exercício na Contabilidade. classe de Técnico em Con tabilidade III• Outros requisitos Conhecimentos especializados: Habilitação legal para de contabilida- Amplo conhecimento de pública e matemática financeira. o exercício da profis- Amplo conhecimento das normas que são. regem a contabilidade pública Município. Capacidade para inter - pretar e orientar a apiicação des- sas normas. Perspectiva de promoção e acesso Possibilita promoção: Recrutamento: Dentre O8 ocupantes da classe de Técnico em Contabilida- de III. Possibilita acesso: S. N.J.J. • 315×215mm - n.° 708 12.000 - 5/60 - L. 2
+NIVEL: B CLASSE: CONTADOR-CHEFE Requisitos mínimos para provimento de Técnico em Experiência: 730 dias Instrução: Diploma de efetivo exercício na Contabilidade. classe de Técnico em Con tabilidade III• Outros requisitos Conhecimentos especializados: Habilitação legal para de contabilida- Amplo conhecimento de pública e matemática financeira. o exercício da profis- Amplo conhecimento das normas que são. regem a contabilidade pública Município. Capacidade para inter - pretar e orientar a apiicação dessas normas. Perspectiva de promoção e acesso Possibilita promoção: Recrutamento: Dentre O8 ocupantes da classe de Técnico em Contabilidade III. Possibilita acesso: S. N.J.J. • 315×215mm - n.° 708 12.000 - 5/60 - L. 2
 
 vanobra
 
 Camara Muricipal de Campiras
 
-NIVEL: B CIASSE: CONTADOR-CHEFE Requisítos mínimos para provimento Experiência: 730 dias Instrução: Diploma de Técnico em de efetivo exercício na Contabilidade. classe de Técnico em Con tabilidade III• Sec Oviros requisitos "Conhecimentos especializados: Habilitação legal para de contabilida- Amplo conhecimento de pública e matemática financeira. o exercício da profis- Amplo conhecimento das normas que são. regem a contabilidade pública Município. Capacidade para inter - pretar e orientar a aplicação des- sas normas. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: ocupantes da classe de Técnico em Contabilida- de III. Possibilita acesso: S.N.1.J. - 315x215mm • n.° 708 12.000 - 5/60 • Le. 24
+NIVEL: B CIASSE: CONTADOR-CHEFE Requisítos mínimos para provimento Experiência: 730 dias Instrução: Diploma de Técnico em de efetivo exercício na Contabilidade. classe de Técnico em Con tabilidade III• Sec Oviros requisitos "Conhecimentos especializados: Habilitação legal para de contabilida- Amplo conhecimento de pública e matemática financeira. o exercício da profis- Amplo conhecimento das normas que são. regem a contabilidade pública Município. Capacidade para inter - pretar e orientar a aplicação dessas normas. Perspectiva de promoção e acesso Recrutamento: Dentre os Possibilita promoção: ocupantes da classe de Técnico em Contabilidade III. Possibilita acesso: S.N.1.J. - 315x215mm • n.° 708 12.000 - 5/60 • Le. 24
 
 Câmara Municipal de Campinas
 
@@ -841,13 +841,13 @@ NIVEL: C CLASSE: ECONOMISTA Requisitos mínimos para provimento Experiência: In
 
 Campinas Câmara Mu unicipal de
 
-NIVEL: A CLASSE: PROCURADOR Requisitos mínimos para provimento Experiência: Instruçao: Superior, diploma de grau superior em Ciências. Jurídicas e Sociais: Outros requisitos Gonhecimentos especializados: Habilitação legal para o exercício da profis- são. Perspectiva de promoção e acesso Possibilita promoção: Recrutamento: Geral. Possibilita acesso: • n. 708 S. N.T.J. • 315x215mm 15000 - 5/60 • L. 24
+NIVEL: A CLASSE: PROCURADOR Requisitos mínimos para provimento Experiência: Instruçao: Superior, diploma de grau superior em Ciências. Jurídicas e Sociais: Outros requisitos Gonhecimentos especializados: Habilitação legal para o exercício da profissão. Perspectiva de promoção e acesso Possibilita promoção: Recrutamento: Geral. Possibilita acesso: • n. 708 S. N.T.J. • 315x215mm 15000 - 5/60 • L. 24
 
 Sau Cimara Municipal de Campinas
 
-NIVEL: A CLASSE: ENGENHEIRO Requisítos mínimos para provimento Experiência: Instrução: Superior, diploma de grau superior em Engenharia. Outros requisitos Conhecimentos especializados: Habilitação legal para o exercício da profis- são. Perspectiva de promoção e acesso Recrutamento: Geral. Possibilita promoção: Possibilita acesso: n.° 708 8. N.1.1. • 315: 215mm
+NIVEL: A CLASSE: ENGENHEIRO Requisítos mínimos para provimento Experiência: Instrução: Superior, diploma de grau superior em Engenharia. Outros requisitos Conhecimentos especializados: Habilitação legal para o exercício da profissão. Perspectiva de promoção e acesso Recrutamento: Geral. Possibilita promoção: Possibilita acesso: n.° 708 8. N.1.1. • 315: 215mm
 
 сам Camara Municipal de Campiras
 
-NIVEL: A CLASSE: ARQUITETO Requisítos mínimos para provimento Experiência: Instrução: Superior, diploma de grau superior em Arquitetura. Outros requisitos Conhecimentos especializados: Habilitação legål para o exercício da profis- são. Perspectiva de promoção e acesso Recrutamento: Geral. Possibilita promoção: асевво: Possibilita n.° 708 3.N.I.1. - 315x215mm 12.000 - 5/60 - L. 24
+NIVEL: A CLASSE: ARQUITETO Requisítos mínimos para provimento Experiência: Instrução: Superior, diploma de grau superior em Arquitetura. Outros requisitos Conhecimentos especializados: Habilitação legål para o exercício da profissão. Perspectiva de promoção e acesso Recrutamento: Geral. Possibilita promoção: асевво: Possibilita n.° 708 3.N.I.1. - 315x215mm 12.000 - 5/60 - L. 24
 

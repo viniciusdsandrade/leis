@@ -17,7 +17,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 6. 024 , de 29 de dezembro de 19 94
 
-Estende aos Servidores do Poder Judiciá- rio os efeitos da Lei nQ 5.970, de 25 de novembro de 1994, e do Decreto 17.086 de 28 de novembro de 1994.
+Estende aos Servidores do Poder Judiciário os efeitos da Lei nQ 5.970, de 25 de novembro de 1994, e do Decreto 17.086 de 28 de novembro de 1994.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

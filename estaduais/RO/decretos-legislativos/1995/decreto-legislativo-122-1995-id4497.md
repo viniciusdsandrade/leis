@@ -19,13 +19,13 @@ ASSEMBLÉIA LEGISLATIVA . :~:l-~~:e~~5-1 . -~
 
 DECRETO LEGISLATIVO N° 122 DE 26 DE MAIO DE 1995.
 
-Aprova o nome do Senhor DIlIIiel He- ringer para o cargo de Adminis1rador do Município de Teixeirópolis,
+Aprova o nome do Senhor DIlIIiel Heringer para o cargo de Adminis1rador do Município de Teixeirópolis,
 
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔ- NIA, decreta:
+A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, decreta:
 
 **Art. 10** - Fica aprovado o nome do Senhor DIIIIkl Heringer para o cargo de Administrador do Município de Teíxeirópolis. /-
 
-**Art. 20** - Este Decreto .I.l('v~.~tivo entra em vigor na data de sua publi- cação, /, \\ I ~ .
+**Art. 20** - Este Decreto .I.l('v~.~tivo entra em vigor na data de sua publicação, /, \\ I ~ .
 
 **Art. 30** - Rev.-se. aj"~'1 ~O$t~~~
 

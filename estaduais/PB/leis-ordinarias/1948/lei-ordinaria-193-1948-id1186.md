@@ -25,6 +25,6 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Art. 28** - Fica o Govêrno do Estado autoriza do a abrir o crédito respectivo, que será consignado no or çamento para o exercício de 1949.
 
-**Art. 38** - Revogam-se as disposições em con- trario. Paço da Assembléia Legislativa do Estado da Paraíba, em 9 de Novembro de 1948. PRESIDENTE Dark Grilene Frantz ECRETARIO ix valeail. ° SECRETARI
+**Art. 38** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Paraíba, em 9 de Novembro de 1948. PRESIDENTE Dark Grilene Frantz ECRETARIO ix valeail. ° SECRETARI
 
-Publicada no DIARIO OFICIAL de de no- vembro corrente. SECRETARIA DA ASSEMBLÉIA, de novembro de 1948. 1° Secretario
+Publicada no DIARIO OFICIAL de de novembro corrente. SECRETARIA DA ASSEMBLÉIA, de novembro de 1948. 1° Secretario

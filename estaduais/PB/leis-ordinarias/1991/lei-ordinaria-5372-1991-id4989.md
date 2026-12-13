@@ -21,7 +21,7 @@ Reconh ece de Utilida de Públic a a ASSOCIAÇÃO DOS MORADORES DO Z~ DE MOU RA,
 
 O GOVER NADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder L e g is 1ativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconh ecida de Utilida de Públic a a Associ ação dos Morado res do zé de Moura, com sede e fôro na Cida- de de Umbuz eiro, neste Estado .
+**Art. 10** - Fica reconh ecida de Utilida de Públic a a Associ ação dos Morado res do zé de Moura, com sede e fôro na Cidade de Umbuz eiro, neste Estado .
 
 Art. 2Q - Esta Lei entrar á em vigor na data de sua publica ção.
 

@@ -21,7 +21,7 @@ ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.• 4.087, DE 30 DE JULHO DE 19 Cria o Distrito de São José de Pi lar e dá outras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 1°** - Fica criado no Município de Pilar, o Distrito Judiciário e Administrativo denominado São José de Pilar, com sêde no povoado de igual nome que é elevado à categoria de Vila.
 

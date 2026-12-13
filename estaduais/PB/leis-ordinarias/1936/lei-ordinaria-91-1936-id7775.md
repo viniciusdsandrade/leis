@@ -15,6 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 91 Executivo a Autoriza o Poder abrir o credito de 15:0005000 para re- presentação do Estado no Congresso de Estatistica Educacional. A Arsenalea Legislativa do Estado decrela e eu sancciono a Id
+LEI N. 91 Executivo a Autoriza o Poder abrir o credito de 15:0005000 para representação do Estado no Congresso de Estatistica Educacional. A Arsenalea Legislativa do Estado decrela e eu sancciono a Id
 
 Art. 1ại - Fica o Govêrno do Estado autorizado a abrir o credito da quantia de quinze contos de réis (15:000$000) destinado a despésas com r. representação do Estado no Congresso de Estatistica Educacional a rea- licar-se na capital do País, no mês de dezembro actual. 2° - Revogam-se as disposições em contrario. Palacio da Redempção, em João Pessaa, 17 de dezembro de 1936. 48° da Proclamação da Republica. Argemiro de Figucirédo José Marques da Silva Mariz Isidro Gomes da Silva

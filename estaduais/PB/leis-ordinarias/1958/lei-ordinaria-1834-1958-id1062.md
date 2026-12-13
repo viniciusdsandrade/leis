@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 1.334 de 22 de Agôsto de 19 53 Reestrutura as carreiras de In vestigador, Charda Civil e Inspe- tor de Transito, do Quadro Perma - nente do Estado, e da outras provi dencias.
+LEI N. 1.334 de 22 de Agôsto de 19 53 Reestrutura as carreiras de In vestigador, Charda Civil e Inspetor de Transito, do Quadro Perma - nente do Estado, e da outras provi dencias.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e cu sanciono a se- Cuinte Lei:
 
@@ -27,7 +27,7 @@ Art. 2ª - Pican automaticamente clussificados nas classes D, n, F e G, os atuai
 
 **Parágrafo único** - VETADO
 
-**Art. 3º** - Os funcionarios atingidos por esta Lei deverão apos- tilar seus títulos, no Departanento do Serviço Publico, dentro do prazo de vinte (20) dias.
+**Art. 3º** - Os funcionarios atingidos por esta Lei deverão apostilar seus títulos, no Departanento do Serviço Publico, dentro do prazo de vinte (20) dias.
 
 **Art. 4º** - Fica autorizado o Poder Executivo a abrir o crédito especial necessário à cobertura da despesa ora criada.
 
@@ -37,6 +37,6 @@ Art. 2ª - Pican automaticamente clussificados nas classes D, n, F e G, os atuai
 
 revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa , 22 de Agôsto de 1258, 709 da Proclanação de República. O,c. \_A.DE.
 
-VETO PARCIAL VETO o parágrafo único do art. 2º do Projeto de Lei nº 369/57, usendo da faculdade que ne outorga o inciso II, do Art. 52, d a Constituição do Istado e de acôrdo com o 5 1º, do art. 33, da Carta Cons- titucional. Restringia-se o projeto, no forma de iniciativa do ixe cutivo, à reestruturação de carreira de Investigador do Quadro Permanente do Datado. A classificação estatuida no art. 2º é ua decorrência d a reestruturação e atinge aos objetivos por aquele visados. à extensão dos benefícios, apenas neste aspecto, às carreiras de Guarda Civil e Inspetor de Trânsito, desfigura o projeto na finalidade pretendida, e acarretaria, apenas, uma promoção nos ocupantes das diversas classes daquelas carrei- ras, medida que poderá concretizar-se no âmbito administrativo, segundo a
+VETO PARCIAL VETO o parágrafo único do art. 2º do Projeto de Lei nº 369/57, usendo da faculdade que ne outorga o inciso II, do Art. 52, d a Constituição do Istado e de acôrdo com o 5 1º, do art. 33, da Carta Constitucional. Restringia-se o projeto, no forma de iniciativa do ixe cutivo, à reestruturação de carreira de Investigador do Quadro Permanente do Datado. A classificação estatuida no art. 2º é ua decorrência d a reestruturação e atinge aos objetivos por aquele visados. à extensão dos benefícios, apenas neste aspecto, às carreiras de Guarda Civil e Inspetor de Trânsito, desfigura o projeto na finalidade pretendida, e acarretaria, apenas, uma promoção nos ocupantes das diversas classes daquelas carreiras, medida que poderá concretizar-se no âmbito administrativo, segundo a
 
-lei e os critérios que presiden àquela natureza de acesso. O VETO PARCIAL, ao parégrafo único do art. 29 do Proje- to de Lei 360/57 consulta ao interesse do istado. Incaninhe-se à Assembléia Legislativa, para os fins constitucionais. Palúcio do Govêrno da Paraíba, João Pessoa, 22 de agôs to de 1958, 70º da Proclamação da República. edia
+lei e os critérios que presiden àquela natureza de acesso. O VETO PARCIAL, ao parégrafo único do art. 29 do Projeto de Lei 360/57 consulta ao interesse do istado. Incaninhe-se à Assembléia Legislativa, para os fins constitucionais. Palúcio do Govêrno da Paraíba, João Pessoa, 22 de agôs to de 1958, 70º da Proclamação da República. edia

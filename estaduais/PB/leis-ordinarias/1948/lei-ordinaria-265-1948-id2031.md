@@ -37,7 +37,7 @@ Publicado no dia 16 de dezembro corrente no DI- ÁRIO OFICIAL- Socretaria do Gov
 
 - 2-
 
-III - Nos prédios escolares poderão funcio- nar, em horários convenientes, escolas estaduais e munici- pais ou simultaneamente.
+III - Nos prédios escolares poderão funcionar, em horários convenientes, escolas estaduais e municipais ou simultaneamente.
 
 IV - O Estado entregará ao Município, logo após a assinatura do contrato, a verba neste determinada.
 
@@ -45,4 +45,4 @@ V - Na hipótese de não cumprir o Município de Princesa Isabel as cláusulas c
 
 **Art. 39** - Fica o Govêrno do Estado autoriza do a abrir o crédito especial de cem mil cruzeiros C...... 100.000,00), no corrente exercício, ou no exercício de 1949, desde que não seja incluida no respectivo Orçamento, a ne - cessária dotação.
 
-**Art. 48** - Esta le1 entrará em vigor na da- ta de sua publicação, revogadas as disposições em contrá- rio. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 14 de dezembro de 1948; 60° da Proclamação da República. LPT/
+**Art. 48** - Esta le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 14 de dezembro de 1948; 60° da Proclamação da República. LPT/

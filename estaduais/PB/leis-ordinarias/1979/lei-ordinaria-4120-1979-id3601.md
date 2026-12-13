@@ -21,6 +21,6 @@ LEI N. 4.120 , de 0:4 de de 19 79 dezembro Reconhece de utilidade pública a Soc
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de utilidade pública a So ciedade São Vicente de Paula da cidade de Mari, deste Estado, funda- da em 28 de agosto de 1954.
+**Art. 1º** - Fica reconhecida de utilidade pública a So ciedade São Vicente de Paula da cidade de Mari, deste Estado, fundada em 28 de agosto de 1954.
 
 **Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de dezembro de 1979; 919 da Proclamação da República. TARCÍSIO DE MIRANDA BURITY Ananias Pordeus Gadelha Edme Tavares de Albuquerque

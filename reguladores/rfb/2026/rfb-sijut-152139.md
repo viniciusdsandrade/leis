@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152139
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152139/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152139"
-sha256_texto: "5154945cef27366f74484efcc945a949549cc831ebd27933c9b30d8150998b3d"
+sha256_texto: "29a9870cc2615dfd3bbfb47fce6ea6cf9d7527cde4de42525d12a6245645458c"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -78,7 +78,7 @@ A parcela do valor da operação de alienação de participação societária au
 
 título de preço complementar, passível de determinação em razão do implemento de condição suspensiva, integra o preço de venda da participação societária.
 
-Por conta da progressividade das alíquotas do Imposto sobre a Renda sobre o ganho de capital, quando da determinação das condições de avaliação das ações e do recebimento do valor complementar, recalcula-se o ganho de capital, considerando- se como valor de alienação o valor total, compreendendo o somatório do valor antecipado com o valor complementar, e tomando-se a mesma quantidade de ações vendidas e o mesmo custo de aquisição.
+Por conta da progressividade das alíquotas do Imposto sobre a Renda sobre o ganho de capital, quando da determinação das condições de avaliação das ações e do recebimento do valor complementar, recalcula-se o ganho de capital, considerando-se como valor de alienação o valor total, compreendendo o somatório do valor antecipado com o valor complementar, e tomando-se a mesma quantidade de ações vendidas e o mesmo custo de aquisição.
 
 Para efeito de recolhimento do Imposto sobre a Renda, o imposto sobre o ganho de capital recalculado deve ser diminuído do valor pago quando do recebimento da antecipação.
 

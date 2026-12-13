@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cerrocora.rn.leg.br/norma/491"
 fonte_texto: "https://sapl.cerrocora.rn.leg.br/media/sapl/public/normajuridica/2023/491/lei_municipal_977.2023.pdf"
 sha256_fonte: "872f560913ee76ff17b88daf1b8658a1a68f34363798445894dcb134bf9cebd3"
-sha256_texto: "844aa875154f628ac0b80b6807889302840b8a28b63e175c2b3c4b2b21dcfd84"
+sha256_texto: "3854f52723281998df8699739c188839109f117e0488d9a7ad8e21cc8e236ee8"
 baixado_em: "2026-10-16"
 ---
 
@@ -31,7 +31,7 @@ O Prefeito Municipal de Cerro Corá/RN: Faz saber que a Câmara Municipal aprova
 
 **Art. 1º.** Esta Lei dispõe sobre a POLÍTICA MUNICIPAL DE ATENDIMENTO DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE e estabelece normas gerais para sua adequada aplicação.
 
-**Art. 2º.** O atendimento dos direitos da criança e do adolescente, no âmbito do Município de Cerro Corá/RN, far- se-á através de:
+**Art. 2º.** O atendimento dos direitos da criança e do adolescente, no âmbito do Município de Cerro Corá/RN, far-se-á através de:
 
 I - políticas sociais básicas de saúde, alimentação, educação, assistência social, cultura, esportes, lazer, profissionalização, convivência familiar e comunitária e de proteção contra toda forma de negligência, discriminação, exploração, violência, crueldade e opressão.
 
@@ -489,7 +489,7 @@ XII - aplicar medida contrariando decisão colegiada do Conselho Tutelar, e dest
 
 ##### SEÇÃO VI Do processo disciplinar e das sanções disciplinares
 
-**Art. 56.** O processo disciplinar para apurar os fatos e aplicar penalidade a Conselheiro Tutelar que praticar falta funcional será conduzido por Comissão especialmente designada, formada por 01 (um) representante do Executivo Municipal, 02 (dois) representantes do Conselho Municipal dos Direitos da Criança e do Adolescente, um governamental e outro não- governamental e 01 (um) representante do próprio Conselho Tutelar, de todos sendo exigido conhecimento acerca do Estatuto da Criança e do Adolescente.
+**Art. 56.** O processo disciplinar para apurar os fatos e aplicar penalidade a Conselheiro Tutelar que praticar falta funcional será conduzido por Comissão especialmente designada, formada por 01 (um) representante do Executivo Municipal, 02 (dois) representantes do Conselho Municipal dos Direitos da Criança e do Adolescente, um governamental e outro não-governamental e 01 (um) representante do próprio Conselho Tutelar, de todos sendo exigido conhecimento acerca do Estatuto da Criança e do Adolescente.
 
 **Art. 57.** Os representantes supracitados serão indicados, respectivamente:
 
@@ -539,7 +539,7 @@ III - perda do mandato.
 
 **Art. 65.** Perderá o mandato o Conselheiro Tutelar que:
 
-I - receber esta penalidade em processo administrativo- disciplinar, nos termos do § 1º do Art. 64;
+I - receber esta penalidade em processo administrativo-disciplinar, nos termos do § 1º do Art. 64;
 
 II - deixar de residir no município;
 

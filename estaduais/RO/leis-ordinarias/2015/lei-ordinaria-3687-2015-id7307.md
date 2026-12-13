@@ -25,7 +25,7 @@ I - o hospital previamente estabelecido como referência não pode negar atendim
 
 II - pacientes em estado grave e com risco de morte não podem ser removidos sem a prévia realização de diagnóstico médico, com obrigatória avaliação e atendimento básico respiratório e hemodinâmico, além da realização de outras medidas urgentes e específicas para cada caso;
 
-III - pacientes em estado grave e com risco potencial de morte devem ser removidos acompanhados de uma equipe composta por tripulação mínima de um médico, um profis- sional de enfermagem conforme o preceituado na Lei Federal n° 7.498, de 25 de junho de 1986, em seu artigo 11, inciso I, Letra "L" e motorista, em ambulância ou piloto em caso de transporte aéreo. Nas situações em que seja tecnicamente impossível o cumprimento desta norma, deve ser avaliado o risco potencial do transporte em relação à permanência do paciente no local de origem;
+III - pacientes em estado grave e com risco potencial de morte devem ser removidos acompanhados de uma equipe composta por tripulação mínima de um médico, um profissional de enfermagem conforme o preceituado na Lei Federal n° 7.498, de 25 de junho de 1986, em seu artigo 11, inciso I, Letra "L" e motorista, em ambulância ou piloto em caso de transporte aéreo. Nas situações em que seja tecnicamente impossível o cumprimento desta norma, deve ser avaliado o risco potencial do transporte em relação à permanência do paciente no local de origem;
 
 IV - deverá haver uma concordância entre as unidades de saúde encaminhadora e receptora do paciente, através da comunicação prévia dos médicos das unidades, antes da remoção do paciente;
 
@@ -35,11 +35,11 @@ Assembleia Legislativa de Rondonia
 
 exames, hipótese diagnóstica e tratamento recebido, assinado pelo médico da referência, que passará a integrar o prontuário de destinado, e assinado pelo médico receptor;
 
-VI - para o transporte, faz-se necessária a obtenção de consentimento por escrito, após esclarecimento dos riscos que o paciente apresenta de sua morbidade e do transpor- te, assinado pelo paciente ou seu responsável legal, podendo ser dispensado quando hou- ver risco de morte ou impossibilidade de localizar seu responsável. Nesta circunstância, o médico solicitante pode autorizar o transporte, documentando tal fato no prontuário e
+VI - para o transporte, faz-se necessária a obtenção de consentimento por escrito, após esclarecimento dos riscos que o paciente apresenta de sua morbidade e do transporte, assinado pelo paciente ou seu responsável legal, podendo ser dispensado quando houver risco de morte ou impossibilidade de localizar seu responsável. Nesta circunstância, o médico solicitante pode autorizar o transporte, documentando tal fato no prontuário e
 
 VII - a responsabilidade inicial da remoção é do médico transferente, assistente ou substituto, até que o paciente seja efetivamente recebido pelo médico receptor.
 
-**Art. 2°.** Os prefeitos, secretários de saúde municipais e estadual, diretores hospitala- res, médicos diretores técnicos das instituições, deverão cumprir fielmente os termos des- ta Lei.
+**Art. 2°.** Os prefeitos, secretários de saúde municipais e estadual, diretores hospitalares, médicos diretores técnicos das instituições, deverão cumprir fielmente os termos desta Lei.
 
 **Art. 3°.** Fica estipulada multa de 5.000 (cinco mil) Unidades Fiscais de Referência UFIR's, em caso de descumprimento desta Lei, nos seguintes termos:
 

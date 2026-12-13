@@ -207,7 +207,7 @@ Art. lQ- o número de cargos e respectivos valores de vencimento do Grup~ Ocupac
 
 Art. 20- Revogam-se as disposições em contrário.
 
-Art. 30- Esta Lei entra em vigor na data de sua publi- caçao, retroagindo seus efeitos ao dia lQ de março de 1989. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de julho de 1989; 1019 da Proclamação da República.
+Art. 30- Esta Lei entra em vigor na data de sua publicaçao, retroagindo seus efeitos ao dia lQ de março de 1989. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 03 de julho de 1989; 1019 da Proclamação da República.
 
 Td~~·~I~~I;F GOVE~MI<~~
 

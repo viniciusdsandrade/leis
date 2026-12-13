@@ -49,7 +49,7 @@ III - planejamento, coordenação, normatização, orientação e fiscalização
 
 IV - elaboração e propositura da programação anual de trabalho das unidades de polícia técnica, análise e consolidação em relatórios das atividades desempenhadas;
 
-V - assessoramento à Delegacia-Geral da Polícia Civil nos assuntos de polícia técnico- científica;
+V - assessoramento à Delegacia-Geral da Polícia Civil nos assuntos de polícia técnico-científica;
 
 VI - promoção, realização, supervisão e execução da articulação dos Institutos entre si e com as demais unidades de investigação da Polícia Civil, visando à integração da atividade de apuração das infrações penais;
 
@@ -77,7 +77,7 @@ II - Instituto de Identificação Civil e Criminal - IICC.
 
 **Art. 6°** Compete ao IML:
 
-I - planejamento, direção, coordenação, controle e execução das seguintes perícias médico- legais e odontolegais:
+I - planejamento, direção, coordenação, controle e execução das seguintes perícias médico-legais e odontolegais:
 
 a) em pessoas vivas, cadáveres humanos e em peças do corpo humano, necessárias à apuração de infrações penais; e
 

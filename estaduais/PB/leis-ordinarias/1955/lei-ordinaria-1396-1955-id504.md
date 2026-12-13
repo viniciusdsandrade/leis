@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.396, de 23 de dezembro de 1955 Autoriza a abertura do crédito especial de @$ 1.700.000,00 para pros- seguimento das obras da Penitenciaria Modelo.
+LEI N. 1.396, de 23 de dezembro de 1955 Autoriza a abertura do crédito especial de @$ 1.700.000,00 para prosseguimento das obras da Penitenciaria Modelo.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir, pela Secretaria da Agricultura, Viação e Obras Públicas, o crédito especial de @$ 1.700.000,00 (hum milhão e setecentos mil cruzeiros), destinado ao prosseguimento das obras de cons- trução da Penitenciária Modêlo, desta Capital.
+**Art. 12** - Fica o Poder Executivo autorizado a abrir, pela Secretaria da Agricultura, Viação e Obras Públicas, o crédito especial de @$ 1.700.000,00 (hum milhão e setecentos mil cruzeiros), destinado ao prosseguimento das obras de construção da Penitenciária Modêlo, desta Capital.
 
 **Art. 2º** - Parte da importância dispendida, até @$ 1.000.000,00 (hum milhão de cruzeiros), será reposta com recebimento da verba federal que é destinada a essa construção no Orçamento da União para o corrente ano.
 

@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 Art. 1l - Fica concedido o Título de Cidadão Paraiba no ao General Galileu Hachado Gonçalves, atual Comandante do 18 Gru pamento de Engenharia desta Capital.
 
-**Art. 29** - Revogadas as disposições em contrário, es- ta Lei entrará em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, 09 de dezembro de 1975; 87º da Proclamação da Hepública. 2 Balara
+**Art. 29** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, 09 de dezembro de 1975; 87º da Proclamação da Hepública. 2 Balara
 
 : 10: 12ś Luteide @Lues

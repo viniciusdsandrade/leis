@@ -597,7 +597,7 @@ Gestão e Patrimônio – SEPLAG e da Secretaria de Estado de Transporte e Desen
 
 **Art. 6º** Ficam acrescidos ao Anexo VI da Lei Delegada nº 47, de 2015, os símbolos e os valores descritos no Anexo V desta Lei.
 
-**Art. 7º** Ao Anexo VII da Lei Delegada nº 47, de 2015, ficam acrescidos os pré- requisitos e as atribuições dos cargos dispostos no Anexo V desta Lei.
+**Art. 7º** Ao Anexo VII da Lei Delegada nº 47, de 2015, ficam acrescidos os pré-requisitos e as atribuições dos cargos dispostos no Anexo V desta Lei.
 
 **Art. 8º** Esta Lei entra em vigor na data de sua publicação, com efeitos financeiros condicionados ao atendimento dos limites estabelecidos pela Lei Complementar Federal nº 101, de 4 de maio de 2000.
 

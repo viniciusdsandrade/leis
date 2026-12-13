@@ -21,9 +21,9 @@ LEI N. 2.123 da 11 de Autoriza a abertura de crédito especial de Q$1.649.279,50
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguin te Leis
 
-**Art. 19** - Fica o Chefe do Poder Executivo autorizado a abrir credito especial da quantia de Q$1.649.279,50(hum milhão seiscentos e qua - renta e nove mil duzentos e setenta e nove cruzeiros e cinquenta centavos ) para pagamento à Rêde Ferroviária Federal S.A. (Rêde Ferroviária do Nordes- te), de transportes requisitados pelo Estado em exercícios encerrados.
+**Art. 19** - Fica o Chefe do Poder Executivo autorizado a abrir credito especial da quantia de Q$1.649.279,50(hum milhão seiscentos e qua - renta e nove mil duzentos e setenta e nove cruzeiros e cinquenta centavos ) para pagamento à Rêde Ferroviária Federal S.A. (Rêde Ferroviária do Nordeste), de transportes requisitados pelo Estado em exercícios encerrados.
 
-**Art. 2º** - O crédito a que se refere esta Lei poderá ter a sua vi- gência condicionada a dois exercícios consecutivos.
+**Art. 2º** - O crédito a que se refere esta Lei poderá ter a sua vigência condicionada a dois exercícios consecutivos.
 
 **Art. 3º** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 11 de Maio de 1959⅔ 71º da Proclamação da República.
 

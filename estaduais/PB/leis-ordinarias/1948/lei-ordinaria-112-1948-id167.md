@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA SECRETARIA DA ASSEMBLEIA LEGISLATIVA JOÃO PESSOA, P.B.
 
-LEI N§ 112, de 4 de setembro de 1948 Concede auxilio finan- ceiro ao "Treze Futebol Clube". "O Presidente da Assembléia faz sabor que o Poder Legislativo do Estado decreta e promulga a seguinte lei:"'
+LEI N§ 112, de 4 de setembro de 1948 Concede auxilio financeiro ao "Treze Futebol Clube". "O Presidente da Assembléia faz sabor que o Poder Legislativo do Estado decreta e promulga a seguinte lei:"'
 
 **Art. 18** - Fica concedido ao "Treze Futebol Clube", com séde na cidade de Camnina Grande, o auxílio recuniário de 3 50.000,00 (Cinquenta mil cruzeiros), que serão anlicados na construção de sua arquibancada.
 
-**Art. 28** - O Poder Executivo abrira, no corrente e- xercício, o crédito esnecial corresnondente àquela importân - cia, povogadas as disposições em contrario. FAÇO DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍ- BA, EM 4 DE SETEMBRO DE 1948. Jok Griteie Franz blanissegessa barti PU -
+**Art. 28** - O Poder Executivo abrira, no corrente exercício, o crédito esnecial corresnondente àquela importân - cia, povogadas as disposições em contrario. FAÇO DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA, EM 4 DE SETEMBRO DE 1948. Jok Griteie Franz blanissegessa barti PU -
 
 Pablicada no DIGRIO OFICIAL de 9 de setembro de 1945• SICA TARIA DA ASSINaLÉIa, 9 de setembro de 1948. 1 Sertario

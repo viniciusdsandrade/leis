@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/56988"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56988/lei_no_16.788-2025.pdf"
 sha256_fonte: "046b0f135c1b8db5801d1e31d431f600a6634c7cefe5760e62c95f12ee2c94b8"
-sha256_texto: "ab60ae56aa6ba3dcf5714ca42f204fff82b5f2e98ccda0d764a654d317f1f21b"
+sha256_texto: "3046826113986c0de33d5d5c25fcfbfb3cdcf539d2950c48772bf85a2519420b"
 baixado_em: "2026-10-22"
 ---
 
@@ -41,9 +41,9 @@ II - licença ou alvará sanitário expedido por órgão estadual ou municipal d
 
 III - Certidão de Regularidade Técnica emitida pelo conselho regional de farmácia da respectiva jurisdição;
 
-IV - Manual de Boas Práticas Farmacêuticas, conforme a legislação vigente e as espe- cificidades de cada estabelecimento;
+IV - Manual de Boas Práticas Farmacêuticas, conforme a legislação vigente e as especificidades de cada estabelecimento;
 
-V - assistência farmacêutica durante todo o período de funcionamento do estabeleci- mento.
+V - assistência farmacêutica durante todo o período de funcionamento do estabelecimento.
 
 **Art. 4º** Não poderão ser dispensados, sob nenhuma hipótese, medicamentos:
 
@@ -53,7 +53,7 @@ II - manipulados;
 
 III - suspeitos de terem sido fraudados ou com a embalagem primária violada;
 
-IV - mal identificados, com nome ilegível ou em língua estrangeira, sem data de vali- dade, sem dosagem, sem lote ou sem concentração;
+IV - mal identificados, com nome ilegível ou em língua estrangeira, sem data de validade, sem dosagem, sem lote ou sem concentração;
 
 V - com integridade física comprometida ou que apresentem manchas, grumos, problemas na coloração, umidade, deformação aparente ou outros danos;
 

@@ -21,11 +21,11 @@ Reconh ece de Utilid~decPública e dá outras provid ências .
 
 O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconh ecido de utilida de públic a o Sindic ato dos Trabal hadore s em Empres as Ferrov iária do Estado .da Pa- raíba, com sede e foro na Cidade de João Pessoa .
+**Art. 10** - Fica reconh ecido de utilida de públic a o Sindic ato dos Trabal hadore s em Empres as Ferrov iária do Estado .da Paraíba, com sede e foro na Cidade de João Pessoa .
 
 **Art. 20** - Revoga m-se as dispos ições em contrá rio.
 
-**Art. 30** - Esta Lei entra em vigor na data da sua pu- blicaçã o.
+**Art. 30** - Esta Lei entra em vigor na data da sua publicaçã o.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa,26 de abril de 1991; 1030 da Proclam ação da Repúbl ica.
 

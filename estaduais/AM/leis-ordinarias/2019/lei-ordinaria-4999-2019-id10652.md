@@ -33,7 +33,7 @@ II – 10 % quando se tratar de ensino fundamental e médio.
 
 **Art. 2.º** Para o cumprimento do disposto no art. 1.º, fica a direção de cada estabelecimento de ensino incumbida de indicar o material escolar a ser transportado diariamente, de acordo com a programação das diversas disciplinas.
 
-**Art. 3.º** A aferição do peso do aluno será feita mediante declaração escrita do próprio aluno, quando no ensino médio, ou por seus pais ou responsáveis, quando em creches, pré- escolas ou ensino fundamental.
+**Art. 3.º** A aferição do peso do aluno será feita mediante declaração escrita do próprio aluno, quando no ensino médio, ou por seus pais ou responsáveis, quando em creches, pré-escolas ou ensino fundamental.
 
 **Art. 4.º** Todo estabelecimento de ensino deverá divulgar, junto ao seu corpo docente e funcionários, a norma contida nesta Lei, bem como promover campanhas informativas dirigidas aos pais e alunos.
 

@@ -19,15 +19,15 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s.142 , de 24 de maio de 19 89
 
-Reconhece de Utilidade Pública a Associação dos Amigos dos Bairros Bela Vista e Primavera, com sede à Rua Hen- rique Pacífico, 204, na cidade de Gua- rabira-Pb, e dá outras providências.
+Reconhece de Utilidade Pública a Associação dos Amigos dos Bairros Bela Vista e Primavera, com sede à Rua Henrique Pacífico, 204, na cidade de Guarabira-Pb, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Asso- ciação dos Amigos dos Bairros Bela Vista e Primavera, com sede à Rua Henrique Pacífico, 204, Guarabira-Pb.
+**Art. 10** - Fica reconhecida de Utilidade Pública a Associação dos Amigos dos Bairros Bela Vista e Primavera, com sede à Rua Henrique Pacífico, 204, Guarabira-Pb.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publi- cação, revogadas as disposições em contrário.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 24 de maio de 1989; 1010 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de maio de 1989; 1010 da Proclamação da República.
 
 TARCÍSIO DE MIRANDA BURITY GOVERNADOR
 

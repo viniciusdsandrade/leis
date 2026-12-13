@@ -17,7 +17,7 @@ lt GOVERNO DA PARAÍB A
 
 LEJ N. 0 5. 735 , de 12 de maio de 1993
 
-Reconhe ce de Utilidad e Pública a Fun- dação ANA MARIA MARTINS - FAMMA, e dá outras providê ncias.
+Reconhe ce de Utilidad e Pública a Fundação ANA MARIA MARTINS - FAMMA, e dá outras providê ncias.
 
 O GOVERNADOR DO ESTADO DA PARA1B A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

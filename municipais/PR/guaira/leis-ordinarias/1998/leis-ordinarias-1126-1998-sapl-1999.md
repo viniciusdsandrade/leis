@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guaira.pr.leg.br/norma/1999"
 fonte_texto: "https://sapl.guaira.pr.leg.br/ta/555/text"
 sha256_fonte: "613d260294f5e7c1071787e61318f2c735b5f84ee9e562e5eb5fc94d0fc7b8ab"
-sha256_texto: "80dd7fce311b9f3afcc8c3084362d67bb31eca3181386b1a16d952a4197cd203"
+sha256_texto: "6d3d3dfd8076f53595073254c793efb7f5632e5dbbf534671310bd9887245016"
 capturado_em_fonte: "2026-10-28T13:33:27.770220-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -1096,7 +1096,7 @@ Aplica-se o disposto no parágrafo anterior à administração da dívida ativa.
 
 § 3º
 
-As alterações referidas no caput deste artigo somente poderão ser efetivadas antes da aprovação do orçamento- programa para o exercício de 1999.
+As alterações referidas no caput deste artigo somente poderão ser efetivadas antes da aprovação do orçamento-programa para o exercício de 1999.
 
 
 I –

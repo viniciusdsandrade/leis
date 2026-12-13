@@ -21,7 +21,7 @@ LEI N. 160 de 25 de OUTUBRO de 194 8 Concede isenção de impostos
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 18** - Fica concedida à fibra, resíduos de caroá e respectivas fábricas descorticadoras, isenção de todos os impostos estaduais, exceto o de vendas e consig- nações, a partir da presenta data até 31 de dezembro de 1953.
+**Art. 18** - Fica concedida à fibra, resíduos de caroá e respectivas fábricas descorticadoras, isenção de todos os impostos estaduais, exceto o de vendas e consignações, a partir da presenta data até 31 de dezembro de 1953.
 
 **Art. 2º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de outubro de 1948; 602 da Proclamação da República. mini a tamalene Juvenis a di Nes CCT-
 

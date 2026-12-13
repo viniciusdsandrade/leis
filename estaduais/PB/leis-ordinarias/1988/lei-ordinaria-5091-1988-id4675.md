@@ -21,11 +21,11 @@ Reconhece de Utilidade Pública e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconhecida de Utilidade Pública a SOCIE- DADE DE SÃO VICENTE D~ PAULO, associação de cunho eminentemente filan- trópico, com sede e foro na cidade de Desterro-Paraíba.
+Art. lO - Fica reconhecida de Utilidade Pública a SOCIEDADE DE SÃO VICENTE D~ PAULO, associação de cunho eminentemente filantrópico, com sede e foro na cidade de Desterro-Paraíba.
 
 **Art. 20** - Revogam-se as disposições em contrário.
 
-Art. JQ - Esta Lei entra em vigor na data de sua publica- çao.
+Art. JQ - Esta Lei entra em vigor na data de sua publicaçao.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 28 de setembro de 1988; 1000 da Proclamação da República.
 

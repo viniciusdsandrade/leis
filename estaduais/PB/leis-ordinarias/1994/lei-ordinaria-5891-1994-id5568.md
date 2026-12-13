@@ -31,7 +31,7 @@ I - Ao Norte , com o l1u nic i pio de Riacho dos Ca - va l os i
 
 111 - Ao Oeste , com o Mu nicipio de Jericõ, parti~ do da rodovia PB- 325 , nos limites com o Munic í pio d e Lagoa , segui~
 
-do a r efe rid a r odovia em direção Norte , até encont r ar a estra da Jericó/Mato Grosso nas imediações da propriedade dos herdeiro s de Antõnio Andrade de Fr eitas , dai segue pela margem direita d a re- ferida es tr ada at é o Bue ir o do Riacho Logradou ro , d aí pa r tindo em direçáo Norte pe l a margem direita do Riac h o Lograd ouro , passando pe l a trijunção dos Riac hos ; Carro Queb rad o , Salgadinha e Logrado~ rOi seguindo por uma li nha imaginária e m direção ao Norte até O mo rão da porteira da propriedade Caatinga do Senhor sese~o -
+do a r efe rid a r odovia em direção Norte , até encont r ar a estra da Jericó/Mato Grosso nas imediações da propriedade dos herdeiro s de Antõnio Andrade de Fr eitas , dai segue pela margem direita d a referida es tr ada at é o Bue ir o do Riacho Logradou ro , d aí pa r tindo em direçáo Norte pe l a margem direita do Riac h o Lograd ouro , passando pe l a trijunção dos Riac hos ; Carro Queb rad o , Salgadinha e Logrado~ rOi seguindo por uma li nha imaginária e m direção ao Norte até O mo rão da porteira da propriedade Caatinga do Senhor sese~o -
 
 CAE/v ls ~
 
@@ -51,7 +51,7 @@ Art . 30 - A instalaçã o do Município dar - se - á em 10 de j aneiro , com a
 
 Art . 4Q - Esta Lei entra em vigor na data de sua publicação .
 
-Art . 50 - Revogam- se as disposicões em contrário .
+Art . 50 - Revogam-se as disposicões em contrário .
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pessoa , 29de abri l de 1994 ; 1060 da Proclamação da Repúbli ca.
 

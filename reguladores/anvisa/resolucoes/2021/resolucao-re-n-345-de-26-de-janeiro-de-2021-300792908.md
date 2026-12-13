@@ -58,7 +58,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.378278/2016-31 / 216760188</p>
   <p class="dou-paragraph" >289 - REG. COSMÉTICOS - Alteração de Rotulagem de Produto Registrado / 4093760/20-9</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 009.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 009.601.610/0001-15</p>
   <p class="dou-paragraph" >My Sun - FPS 50</p>
   <p class="dou-paragraph" >25351.940350/2020-11 / 251160063</p>
   <p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 3086152/20-6</p>

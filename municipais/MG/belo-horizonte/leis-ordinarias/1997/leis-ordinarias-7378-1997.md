@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei7378-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/7378/1997"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f766ef062fb016f2400a0f1013c"
 sha256_fonte: "fc0633b0765b6a5aa0d3f0c9b406cc59852f2060e865d1dd527dbb9ab6996b67"
-sha256_texto: "92760959009288bf01aee4353de96a71afcc1e6f0092b990084106011a90932e"
+sha256_texto: "cdb9d4b1dc771813214af8cdc44ff32d01fd436d73f08b77be1d8c49e9f011a2"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -85,7 +85,7 @@ IV - o valor venal do imóvel.
 
 I - em relação aos cadastros municipais:
 
-a - por deixar de inscrever- se no Cadastro Mobiliário de Contribuintes, na forma e prazos previstos na legislação municipal:
+a - por deixar de inscrever-se no Cadastro Mobiliário de Contribuintes, na forma e prazos previstos na legislação municipal:
 
 1 - pessoa física: 30 (trinta) UFIR por trimestre ou fração, a contar da obrigatoriedade;
 

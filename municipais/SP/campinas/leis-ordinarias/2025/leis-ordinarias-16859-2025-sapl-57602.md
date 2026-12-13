@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; REPUBLICADA NO DIÁRIO 
 fonte: "https://sapl.campinas.sp.leg.br/norma/57602"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57602/lei_no_16.859-2025_republicacao.pdf"
 sha256_fonte: "f62506d2ed535fab5d5c4858f8db8d3b890c00f60418b7e2cff99415f1d1ef99"
-sha256_texto: "9a5224a1c018114af33ac3cbc7c03db30e22a613db7e9ddf97dbad4d857bc025"
+sha256_texto: "d4ecb9abf7fe5a96bcd34534e0799ca4cf2c29a13c60827b5289717607dba8d6"
 baixado_em: "2026-10-22"
 ---
 
@@ -41,7 +41,7 @@ II - abrir créditos adicionais até o limite da dotação consignada como Reser
 
 **§ 1º** Não onerarão o limite previsto no inciso I do caput deste artigo os créditos:
 
-I - destinados a suprir insuficiências das dotações orçamentárias relativas a pessoal e encargos sociais, inativos e pensionistas, Pasep, auxílio-alimentação e vale- transporte dos servidores, honras de aval, débitos constantes de precatórios judiciais, serviços da dívida pública e acordos de outras dívidas e despesas de exercícios anteriores;
+I - destinados a suprir insuficiências das dotações orçamentárias relativas a pessoal e encargos sociais, inativos e pensionistas, Pasep, auxílio-alimentação e vale-transporte dos servidores, honras de aval, débitos constantes de precatórios judiciais, serviços da dívida pública e acordos de outras dívidas e despesas de exercícios anteriores;
 
 II - de recursos recebidos da União e do Estado não previstos nesta Lei Orçamentária, inclusive de emendas parlamentares;
 
@@ -63,7 +63,7 @@ decreto, para transpor, remanejar ou transferir recursos de um programa para out
 
 **Parágrafo único.** Não onerarão o limite previsto no caput deste artigo os créditos:
 
-I - destinados a suprir insuficiências nas dotações orçamentárias relativas a pessoal e encargos sociais, benefícios previdenciários, Pasep, auxílio-alimentação e vale- transporte dos servidores do Poder Legislativo, débitos constantes de precatórios judiciais e despesas de exercícios anteriores;
+I - destinados a suprir insuficiências nas dotações orçamentárias relativas a pessoal e encargos sociais, benefícios previdenciários, Pasep, auxílio-alimentação e vale-transporte dos servidores do Poder Legislativo, débitos constantes de precatórios judiciais e despesas de exercícios anteriores;
 
 II - que promoverem remanejamento dentro da mesma ação.
 
@@ -71,7 +71,7 @@ II - que promoverem remanejamento dentro da mesma ação.
 
 reais), obedecendo aos seguintes montantes:
 
-**Art. 9º** Poderá o chefe do Poder Executivo realizar operações de crédito por antecipação de receita, com a finalidade de manter o equilíbrio orçamentário- financeiro do Município, observados os limites fixados para Estados e Municípios em resolução do Senado Federal.
+**Art. 9º** Poderá o chefe do Poder Executivo realizar operações de crédito por antecipação de receita, com a finalidade de manter o equilíbrio orçamentário-financeiro do Município, observados os limites fixados para Estados e Municípios em resolução do Senado Federal.
 
 **Art. 10.** Fica o Poder Executivo autorizado a contrair financiamentos com agências nacionais e/ou internacionais oficiais de crédito para aplicações em investimentos fixados nesta Lei, bem como a oferecer as contragarantias necessárias à obtenção de garantia do Tesouro Nacional para realização desses financiamentos.
 

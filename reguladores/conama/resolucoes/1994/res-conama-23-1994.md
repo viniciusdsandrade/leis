@@ -19,9 +19,9 @@ RESOLUÇÃO CONAMA nº 23, de 7 de dezembro de 1994 Publicada no DOU no 248, de 
 
 Institui procedimentos específicos para o licenciamento de atividades relacionadas à exploração e lavra de jazidas de combustíveis líquidos e gás natural.
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990, alterado pelo Decreto no 1.205, de 1º de agosto de 1994183 e seu anexo I, e tendo em vista o disposto em seu Regimento Interno, e Considerando a necessidade de serem estabelecidos critérios específicos para licen- ciamento ambiental visando o melhor controle e gestão ambiental das atividades rela- cionadas à exploração e lavra de jazidas de combustíveis líquidos e gás natural, na forma da Legislação vigente. Considerando que a atividade ora denominada EXPROPER (Exploração, Perfuração e Produção de Petróleo e Gás Natural), se reveste de intenso dinamismo, sendo o lapso temporal entre uma fase e outra, por vezes, imperceptível, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990, alterado pelo Decreto no 1.205, de 1º de agosto de 1994183 e seu anexo I, e tendo em vista o disposto em seu Regimento Interno, e Considerando a necessidade de serem estabelecidos critérios específicos para licenciamento ambiental visando o melhor controle e gestão ambiental das atividades relacionadas à exploração e lavra de jazidas de combustíveis líquidos e gás natural, na forma da Legislação vigente. Considerando que a atividade ora denominada EXPROPER (Exploração, Perfuração e Produção de Petróleo e Gás Natural), se reveste de intenso dinamismo, sendo o lapso temporal entre uma fase e outra, por vezes, imperceptível, resolve:
 
-**Art. 1o** Instituir procedimentos específicos para o licenciamento das atividades relacio- nadas à exploração e lavra de jazidas de combustíveis líquidos e gás natural.
+**Art. 1o** Instituir procedimentos específicos para o licenciamento das atividades relacionadas à exploração e lavra de jazidas de combustíveis líquidos e gás natural.
 
 **Art. 2o** Considera-se como atividade de exploração e lavra de jazidas de combustíveis líquidos e gás natural:
 
@@ -33,13 +33,13 @@ III - A produção efetiva para fins comerciais.
 
 **Parágrafo único.** Para efeito desta Resolução considera-se atividade a implantação e ou operação de empreendimento ou conjunto de empreendimentos afins, localizados numa área geográfica definida.
 
-**Art. 3o** A exploração e lavra das jazidas de combustíveis líquidos e gás natural depen- derão de prévio licenciamento ambiental nos termos desta Resolução.
+**Art. 3o** A exploração e lavra das jazidas de combustíveis líquidos e gás natural dependerão de prévio licenciamento ambiental nos termos desta Resolução.
 
 **Art. 4o** O empreendedor articular-se-á com o órgão indigenista oficial, que emitirá orientações para o desenvolvimento das atividades, quando estas forem planejadas para áreas próximas a áreas indígenas.
 
-**Art. 5o** Os Órgãos Estaduais de Meio Ambiente e o IBAMA, quando couber, no exer- cício de suas atribuições de controle das atividades descritas no artigo 2o, expedirão as seguintes licenças:
+**Art. 5o** Os Órgãos Estaduais de Meio Ambiente e o IBAMA, quando couber, no exercício de suas atribuições de controle das atividades descritas no artigo 2o, expedirão as seguintes licenças:
 
-I - LICENÇA PRÉVIA PARA PERFURAÇÃO - LPper, autorizando a atividade de perfura- ção e apresentando, o empreendedor, para a concessão deste ato, Relatório de Controle Ambiental - RCA, das atividades e a delimitação da área de atuação pretendida;
+I - LICENÇA PRÉVIA PARA PERFURAÇÃO - LPper, autorizando a atividade de perfuração e apresentando, o empreendedor, para a concessão deste ato, Relatório de Controle Ambiental - RCA, das atividades e a delimitação da área de atuação pretendida;
 
 II - LICENÇA PRÉVIA DE PRODUÇÃO PARA PESQUISA - LPpro, autorizando a produção para pesquisa da viabilidade econômica da jazida, apresentando, o empreendedor, para a concessão deste ato, o Estudo de Viabilidade Ambiental - EVA;
 
@@ -55,9 +55,9 @@ I - ESTUDO DE IMPACTO AMBIENTAL - EIA e respectivo RIMA, de acordo com as diretr
 
 II - RELATÓRIO DE CONTROLE AMBIENTAL - RCA, elaborado pelo empreendedor, contendo a descrição da atividade de perfuração, riscos ambientais, identificação dos impactos e medidas mitigadoras;
 
-III - ESTUDO DE VIABILIDADE AMBIENTAL - EVA, elaborado pelo empreendedor, contendo plano de desenvolvimento da produção para a pesquisa pretendida, com ava- liação ambiental e indicação das medidas de controle a serem adotadas;
+III - ESTUDO DE VIABILIDADE AMBIENTAL - EVA, elaborado pelo empreendedor, contendo plano de desenvolvimento da produção para a pesquisa pretendida, com avaliação ambiental e indicação das medidas de controle a serem adotadas;
 
-IV - RELATÓRIO DE AVALIAÇÃO AMBIENTAL - RAA, elaborado pelo empreendedor, contendo diagnóstico ambiental da área onde já se encontra implantada a atividade, descrição dos novos empreendimentos ou ampliações, identificação e avaliação do im- pacto ambiental e medidas mitigadoras a serem adotadas, considerando a introdução de outros empreendimentos;
+IV - RELATÓRIO DE AVALIAÇÃO AMBIENTAL - RAA, elaborado pelo empreendedor, contendo diagnóstico ambiental da área onde já se encontra implantada a atividade, descrição dos novos empreendimentos ou ampliações, identificação e avaliação do impacto ambiental e medidas mitigadoras a serem adotadas, considerando a introdução de outros empreendimentos;
 
 V - PROJETO DE CONTROLE AMBIENTAL - PCA, elaborado pelo empreendedor, contendo os projetos executivos de minimização dos impactos ambientais avaliados nas fases da LPper, LPpro e LI, com seus respectivos documentos.
 
@@ -77,7 +77,7 @@ IV - LICENÇA DE OPERAÇÃO - LO: · Requerimento de Licença de Operação - LO
 
 **Art. 9o** O empreendedor solicitará, do órgão ambiental competente, autorização de desmatamento, quando couber.
 
-**Art. 10.** A licença de Instalação deverá ser requerida ao órgão ambiental competente, ocasião em que o empreendedor deverá apresentar o EIA e o respectivo RIMA, caso o em- preendimento esteja sendo planejado para a área onde a atividade não esteja implantada, ou o RAA para a área onde a atividade já esteja implantada.
+**Art. 10.** A licença de Instalação deverá ser requerida ao órgão ambiental competente, ocasião em que o empreendedor deverá apresentar o EIA e o respectivo RIMA, caso o empreendimento esteja sendo planejado para a área onde a atividade não esteja implantada, ou o RAA para a área onde a atividade já esteja implantada.
 
 **Art. 11.** Caso a atividade implantada esteja sujeita a regularização, o RAA deverá contemplar ainda todos os empreendimentos localizados na área, o impacto ambiental existente e as medidas de controle adotadas até então.
 

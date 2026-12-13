@@ -342,7 +342,7 @@ DISSECTOR DESCATÁVEL CONMED
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 Needs Gel Lubrificante Íntimo
 
@@ -794,7 +794,7 @@ Família Para Teste de Glicemia MedLevensohn
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-MEDMAX COMÉRCIO DE EQUIPAMENTOS MÉDICOS E SIMILARES LTDA- ME / 07.760.277/0001-61
+MEDMAX COMÉRCIO DE EQUIPAMENTOS MÉDICOS E SIMILARES LTDA-ME / 07.760.277/0001-61
 
 ELETRODO MEDIDOR MAXLINE
 

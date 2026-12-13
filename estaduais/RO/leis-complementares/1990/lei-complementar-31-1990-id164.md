@@ -65,9 +65,9 @@ II - delimitação da área da unidade pro
 
 GOVERNO DO ESTADO DE RONDÔNIA
 
-• 03 posta, através de divisas claras, precisas e contínuas, após prévia consulta ao órgão geográfico e geológico competente, existente no Es- tado.
+• 03 posta, através de divisas claras, precisas e contínuas, após prévia consulta ao órgão geográfico e geológico competente, existente no Estado.
 
-**Art. 9º** - A instalação dos novos municí- pios dar-se-á com a observância do disposto no Art. 108 e seus pará- grafos, da Constituição Estadual!
+**Art. 9º** - A instalação dos novos municípios dar-se-á com a observância do disposto no Art. 108 e seus parágrafos, da Constituição Estadual!
 
 **Art. 10** - VETADO.
 
@@ -75,13 +75,13 @@ GOVERNO DO ESTADO DE RONDÔNIA
 
 Art. 1l - Visando eliminar a repetição de topônimos de municípios e distritos, são estabelecidas as seguintes regras:
 
-I - quando duas ou mais localidades tive rem a mesma denominação, promover-se-á a alteração do topônimo, fican- do com a denominação original e de mais elevada categoria administra tiva ou judiciária, na seguinte ordem de precedência: Sede da Comarca, Sede do Município e Sede do Distrito;
+I - quando duas ou mais localidades tive rem a mesma denominação, promover-se-á a alteração do topônimo, ficando com a denominação original e de mais elevada categoria administra tiva ou judiciária, na seguinte ordem de precedência: Sede da Comarca, Sede do Município e Sede do Distrito;
 
 II - no caso de haver mais de uma localida de com o mesmo nome, prevalecerá para aquele que o possuir há mais tempo;
 
 III - na designação de novos topônimos, não serão utilizadas designações de datas ou nome de pessoas vivas.
 
-**Art. 12** - Os projetos de criação ou de alteração da denominação de municípios ou distritos deverão ser ins- truídos com informação da Fundação Instituto Brasileiro de Geografia e Estatística-IBGE sobre a existência de topônimo correlato, na mesma ou em outras Unidades da Federação.
+**Art. 12** - Os projetos de criação ou de alteração da denominação de municípios ou distritos deverão ser instruídos com informação da Fundação Instituto Brasileiro de Geografia e Estatística-IBGE sobre a existência de topônimo correlato, na mesma ou em outras Unidades da Federação.
 
 **Art. 13** - Para promover a alteração de limites, aplica-se o disposto no Art. 41, das Disposições Constitucio nais Transitórias da Constituição Estadual.
 

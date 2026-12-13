@@ -43,7 +43,7 @@ Parágrafo Úni co - Os limites do Município de São Domingos de Cabac e iras s
 
 I - Ao Nor te e Leste : com o Muni cíp io de Cabaceiras começa na foz do Riacho Macambi r a no Riacho Algodoais, segue por este riacho à jusante até o cruzamento da estrada Cabaceiras/Ria- c ho Fu ndo , segu e por esta estrada até confrontar o Rio Paraíba .
 
-II - Ao Sul : com o MunicÍpio de Barra de São Miguel :e~ meça na confrontaç ~o da estrada Cabace iras /Riacho Fundo, no Rio Paraíba, segue por este rio à mont a nte até a foz do Riacho Bolão, segue por este riacho à mon tan te até a foz do Riacho Doce, daí vai por Jinha reta até a foz do Riacho do Ao i no Rio ParaÍba;ain- da ao Sul, com o Município de S~o João do Carir i, começa na foz do Riacho do Boi no Rio Paraíba, vai por uma linha reta a foz do Riacho Cachoeirinha no Riacho Salgadinho.
+II - Ao Sul : com o MunicÍpio de Barra de São Miguel :e~ meça na confrontaç ~o da estrada Cabace iras /Riacho Fundo, no Rio Paraíba, segue por este rio à mont a nte até a foz do Riacho Bolão, segue por este riacho à mon tan te até a foz do Riacho Doce, daí vai por Jinha reta até a foz do Riacho do Ao i no Rio ParaÍba;ainda ao Sul, com o Município de S~o João do Carir i, começa na foz do Riacho do Boi no Rio Paraíba, vai por uma linha reta a foz do Riacho Cachoeirinha no Riacho Salgadinho.
 
 IV - A Oeste : com o Mun icí p io d e S~o João do Cariri ~.::hJ/ meç a na foz do Riacho Cachoeirinha no Riacho Salgadinho, daí po~
 
@@ -55,7 +55,7 @@ Ar t . 2º - O MunicÍpio de São Domingos de Caba ce iras fica in teg rado à C
 
 Ar t. 42 - Esta Lei entra em vigor na data de sua publicação.
 
-Art . 5º Revogam- se as Disposições em c entrá- r io.
+Art . 5º Revogam-se as Disposições em c entrá- r io.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, e m 29 de abril de 1994; 106º da P roclamaç?.o da RepÚb l i- ca .
 

@@ -19,9 +19,9 @@ LEI N° 903, DE 08 JUNHO DE 2000. Dispõe sobre a criação de Curso Especial, p
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DE ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia
 
-decretou, o Governador do Estado de Rondônia sancionou, e eu, Silvernani Santos, Pre- sidente da Assembléia, nos termos dos §§ 3° e 7°, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+decretou, o Governador do Estado de Rondônia sancionou, e eu, Silvernani Santos, Presidente da Assembléia, nos termos dos §§ 3° e 7°, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°** - Fica instituído no âmbito das Organizações Militares Es- taduais, o curso especial para formação de cabos e sargentos PM/BM pelo critério de antigüidade.
+**Art. 1°** - Fica instituído no âmbito das Organizações Militares Estaduais, o curso especial para formação de cabos e sargentos PM/BM pelo critério de antigüidade.
 
 **§ 1º** - Os militares do Estado para ingressarem em um dos cursos especiais de formação de cabos e sargentos deverão, até a data da publicação da relação dos alunos, estar, no mínimo, no comportamento bom.
 
@@ -37,9 +37,9 @@ I - ter, no mínimo, cinco anos de efetivo serviço na graduação de PM/BM 1ª 
 
 II - ter, no mínimo, cinco anos de efetivo serviço na graduação de cabo, para o curso especial de formação de sargentos.
 
-**Art. 3°** - Fica dispensada a exigência de comprovante de escolari- dade e da realização de concurso, para a matrícula nos cursos especiais previstos na for- ma do art. 1° desta Lei.
+**Art. 3°** - Fica dispensada a exigência de comprovante de escolaridade e da realização de concurso, para a matrícula nos cursos especiais previstos na forma do art. 1° desta Lei.
 
-**Art. 4°** - As organizações militares estaduais deverão realizar os cursos especiais para formação de cabos e sargentos anualmente, desde que haja candida- tos e vagas.
+**Art. 4°** - As organizações militares estaduais deverão realizar os cursos especiais para formação de cabos e sargentos anualmente, desde que haja candidatos e vagas.
 
 **Art. 5°** - Esta Lei entra em vigor na data de sua publicação.
 

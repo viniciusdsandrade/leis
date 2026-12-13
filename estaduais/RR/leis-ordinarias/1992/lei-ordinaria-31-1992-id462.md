@@ -21,7 +21,7 @@ LEI N2 051/92 DE 28 DE dezembro DE 1992
 
 0 GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa do Estado aprovou e eu sanciono a seguinte Lei:
 
-Art. I9 -Fica instituido na Secretaria do Trabalho e Bem-Estar Social - SETRABES, através da Coordenação dos Serviços Sociais, o registro de entidades de promoção sócio-cultural e de saúde interessadas em participar de programas de assistência sócio- cultural e de saúde com a cooperação técnica e financeira do Estado.
+Art. I9 -Fica instituido na Secretaria do Trabalho e Bem-Estar Social - SETRABES, através da Coordenação dos Serviços Sociais, o registro de entidades de promoção sócio-cultural e de saúde interessadas em participar de programas de assistência sócio-cultural e de saúde com a cooperação técnica e financeira do Estado.
 
 **Parágrafo único.** Entende-se como entidades deproroção Sócio-Cultural e de saúde aquelas não religiosas, que organizadas por iniciativa comunitária, sem fins lucrativos, objetivem prevenir, minorar ou solucionar problemas sociais e de saúde, ou promoção cul tural.
 

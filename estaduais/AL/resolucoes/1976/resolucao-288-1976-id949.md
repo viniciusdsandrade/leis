@@ -21,7 +21,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decret
 
 **Art. 1º** - Entende-se e considera-se também, como missão auto Fizada de que trata o art. 21, inciso III, da Constituição Esta - dual, a participação dos Deputados na campanha eleitoral do ano em curso.
 
-**Art. 2º** - As Lideranças ficam incumbidas de comunicar à Mesa Diretora, para efeito do artigo anterior, os dias da semana com - preendidos no período de 1º de setembro a 20 de novembro, do cor- rente ano, em que não haverá reunião.
+**Art. 2º** - As Lideranças ficam incumbidas de comunicar à Mesa Diretora, para efeito do artigo anterior, os dias da semana com - preendidos no período de 1º de setembro a 20 de novembro, do corrente ano, em que não haverá reunião.
 
 Parágrafo Único - Exceto a semana que preceder a eleição, ha verá pelo menos duas (2) reuniões plenárias por semana.
 

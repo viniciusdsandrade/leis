@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153267
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153267/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153267"
-sha256_texto: "b1416f15527d6ee7c05dedc993c8120f060fd17a3a3e5f67be7636f2eae60d36"
+sha256_texto: "58c0b553ef0d0e0f88dc928f18e1e478aa49814ed23ec466bd272027c1508287"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -92,7 +92,7 @@ maçanetas, aldrabas, suportes, toalheiros, espelhos de interruptores e outras p
 
 A presente posição abrange os monofilamentos cuja maior dimensão da seção transversal seja superior a 1 mm (monofios), as varas, bastões e perfis. Estes produtos obtêm-se em comprimentos indeterminados numa única operação (em geral, extrusão) e apresentam, de uma extremidade à outra, uma seção transversal constante ou repetitiva. Os perfis ocos têm seção transversal diferente da dos tubos da posição 39.17 (ver a Nota 8 do presente Capítulo). Incluem-se também nesta posição os produtos que tenham sido simplesmente cortados em comprimentos determinados, desde que o seu comprimento exceda a
 
-maior dimensão da seção transversal ou que tenham sido trabalhados à superfície (polidos, foscados, etc.), mas não trabalhados de outro modo. Os perfis utilizados para vedar as juntas dos caixilhos de janelas, em que uma das faces é adesiva, classificam- se na presente posição. Os produtos cortados em comprimentos determinados, quando o seu comprimento não exceda a maior dimensão da seção transversal, ou que tenham sofrido qualquer outro trabalho (perfuração, fresagem, reunião por colagem, por costura, etc.), excluem-se da presente posição. Estes produtos classificam-se como obras das posições 39.18 a 39.26, desde que não sejam referidos mais especificamente noutras posições da Nomenclatura. (Negritou-se)
+maior dimensão da seção transversal ou que tenham sido trabalhados à superfície (polidos, foscados, etc.), mas não trabalhados de outro modo. Os perfis utilizados para vedar as juntas dos caixilhos de janelas, em que uma das faces é adesiva, classificam-se na presente posição. Os produtos cortados em comprimentos determinados, quando o seu comprimento não exceda a maior dimensão da seção transversal, ou que tenham sofrido qualquer outro trabalho (perfuração, fresagem, reunião por colagem, por costura, etc.), excluem-se da presente posição. Estes produtos classificam-se como obras das posições 39.18 a 39.26, desde que não sejam referidos mais especificamente noutras posições da Nomenclatura. (Negritou-se)
 
 9. A mercadoria em estudo atende às características descritas pelas Nesh para os “perfis”, visto que a sua forma definitiva é obtida por uma única operação (extrusão), seguida de um corte
 

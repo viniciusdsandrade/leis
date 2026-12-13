@@ -139,7 +139,7 @@ executivo', a que alude o art. 1.102a, do CPC, no caso um cheque
 devolvido por insuficiência de fundos, nominal ao autor da ação
 monitória. Conforme assinalou o acórdão recorrido [...]: 'Vale ressaltar
 que a prova escrita, exigida para a propositura da ação monitória, não
-compreende todos os fatos da causa. Incumbe ao autor, tão- somente,
+compreende todos os fatos da causa. Incumbe ao autor, tão-somente,
 produzir prova do fato constitutivo do seu crédito, com as qualidades de
 liquidez e certeza, como fez o recorrente na inicial. É sabido que
 opostos os embargos, de iniciativa do devedor, o procedimento especial

@@ -41,7 +41,7 @@ PU!:IL1cr.oo DlArno C:'IC!AL DE:Sr.!.'.\ :VAÁA
 
 \* •
 
-m · a promoção da capacitação e do treinamento dos recursos humanos a serem utilizados nas atividades voltadas para o desenvolvimento sócio- econômico inseridas no seu objetivo social;
+m · a promoção da capacitação e do treinamento dos recursos humanos a serem utilizados nas atividades voltadas para o desenvolvimento sócio-econômico inseridas no seu objetivo social;
 
 IV • a administração e a concessão de incentivos fiscais, financeiros e imobiliários às empresas.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138947
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138947/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138947"
-sha256_texto: "fcff6369e8bedc0d9f760832a470039c80ffab320a86f28f64fdca9268601289"
+sha256_texto: "cd54352c2eac7dc29a3bc83874baa5c8304a13505bf4062d98bfba509e61c638"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98163, de 19 de junho de 2024
@@ -52,7 +52,7 @@ Contadores de gases, de líquidos ou de eletricidade, incluindo os aparelhos par
 
 9028.10 - Contadores de gases 9028.10.1 De gás natural comprimido, eletrônicos 9028.10.90 Outros
 
-8. A RGC-1 dispõe que as Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente. Considerando que o texto do item 9028.10.1 refere- se ao gás natural exclusivamente do tipo comprimido, também denominado GNV (gás natural veicular) e Compressed natural gas (CNG), não sendo o caso do produto em questão, que se trata de gás natural ou liquefeito de petróleo (GLP), o produto enquadra-se no item residual 9028.10.90, que não se desdobra em subitem, sendo o código final da classificação.
+8. A RGC-1 dispõe que as Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente. Considerando que o texto do item 9028.10.1 refere-se ao gás natural exclusivamente do tipo comprimido, também denominado GNV (gás natural veicular) e Compressed natural gas (CNG), não sendo o caso do produto em questão, que se trata de gás natural ou liquefeito de petróleo (GLP), o produto enquadra-se no item residual 9028.10.90, que não se desdobra em subitem, sendo o código final da classificação.
 
 CONCLUSÃO
 

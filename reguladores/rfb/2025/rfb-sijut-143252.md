@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143252
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143252/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143252"
-sha256_texto: "36773d90f3c37e477a7727c8c402ce95d8283b1fcff74c9c10e7ed53adda70b4"
+sha256_texto: "872eefbd85d9d1524609d10f28d127610d14d439666297dda463555096982323"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 34, de 12 de março de 2025
@@ -94,7 +94,7 @@ registros e controles das operações e prestações por ela realizadas”, entr
 
 Anexo I (...), bem como os procedimentos de fornecimento e utilização do selo de controle a que estão sujeitos esses produtos” (art. 1º). No rol constante no citado Anexo I da Instrução Normativa RFB nº 1.432, de 2013, encontram-se, entre outras bebidas alcoólicas, as aguardentes de cana-de- açúcar, classificadas no código 2208.40.00 da Tabela de Incidência do IPI (Tipi), a cuja produção o consulente se dedica. 13. O art. 16 da Instrução Normativa RFB nº 1.432, de 2013, enumera hipóteses em que a selagem é dispensada. Não há menção às microempresas ou às empresas de pequeno porte optantes pelo Simples Nacional no art. 16, ou em qualquer outro preceito integrante da referida Instrução Normativa RFB nº 1.432, de 2013.
 
-14. Considerando sistematicamente o conjunto de normas coligido até este passo, tem- se que:
+14. Considerando sistematicamente o conjunto de normas coligido até este passo, tem-se que:
 
 a) como regra geral, a atividade de fabricação de bebidas alcoólicas impede a opção pelo Simples Nacional; excepciona essa vedação, entre outras, a produção efetuada por micro e pequenas destilarias; nessa hipótese de exceção à vedação de opção, a microempresa ou a empresa de pequeno porte optante pelo Simples Nacional deverá, entre outras obrigações, obedecer à regulamentação da Secretaria Especial da Receita Federal do Brasil (RFB) quanto à produção e à comercialização de bebidas alcoólicas (Lei Complementar nº 123, de 2006, art. 17, inciso X, alínea “c”, item 4, e § 5º);
 

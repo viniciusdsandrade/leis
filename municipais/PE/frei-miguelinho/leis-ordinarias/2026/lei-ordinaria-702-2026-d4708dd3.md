@@ -2326,7 +2326,7 @@ Da Taxa de Licença de Vigilância Sanitária
 Art. 233.A taxa de vigilância sanitária tem como fato gerador o poder de polícia administrativa municipal quanto à observância da legislação
 sanitária, em relação às atividades sujeitas à fiscalização sanitária.
 § 1º.Para efeito de incidência da taxa, consideram-se sujeitas à fiscalização sanitária as atividades abrangidas pela legislação sanitária, especialmente
-as de indús-tria, comércio, distribuição, armazenamento, transporte e de prestação de serviços em geral, inclusive as exercidas por entidades,
+as de indústria, comércio, distribuição, armazenamento, transporte e de prestação de serviços em geral, inclusive as exercidas por entidades,
 sociedades ou associações civis, desportivas, classistas, cooperativas, mesmo que constituídas sem finalidade lucrativa, ou ainda as atividades
 decorrentes de profissão, arte ou ofício.
 § 2º.Considera-se ocorrido o fato gerador da taxa de vigilância sanitária:

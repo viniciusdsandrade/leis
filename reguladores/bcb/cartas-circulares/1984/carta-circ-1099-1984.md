@@ -47,7 +47,7 @@ CAPÍTULO: Operações Acessórias – 10
 
 SEÇÃO: Saneamento do Meio Circulante – 5
 
-1 – O saneamento do meio circulante consiste na permanente renovação do papel- moeda em poder do público, visando a mantê-lo em boas condições de uso pela comunidade. 2 – Por meio do mecanismo de “troca de numerário”, as cédulas consideradas imprestáveis à circulação e as chamadas a recolhimento são retiradas do meio circulante pelas instituições financeiras para troca com o Banco Central por cédulas utilizáveis e moedas. 3 – Para promover o recolhimento de cédulas ao Banco Central, as instituições financeiras devem observar os seguintes procedimentos:
+1 – O saneamento do meio circulante consiste na permanente renovação do papel-moeda em poder do público, visando a mantê-lo em boas condições de uso pela comunidade. 2 – Por meio do mecanismo de “troca de numerário”, as cédulas consideradas imprestáveis à circulação e as chamadas a recolhimento são retiradas do meio circulante pelas instituições financeiras para troca com o Banco Central por cédulas utilizáveis e moedas. 3 – Para promover o recolhimento de cédulas ao Banco Central, as instituições financeiras devem observar os seguintes procedimentos:
 
 a) agrupar, em maços de 100 (cem) unidades, e em posição normal de leitura, cédulas com a mesma:
 

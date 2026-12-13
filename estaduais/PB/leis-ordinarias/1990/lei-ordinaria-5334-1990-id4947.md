@@ -17,7 +17,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 334 , de 29 de novembro de 1990
 
-Reconhece de Utilidade Públi- ca o CENTRO ESPÍRITA KARDECISTA SE- GUIDORES DE JESUS.
+Reconhece de Utilidade Pública o CENTRO ESPÍRITA KARDECISTA SEGUIDORES DE JESUS.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

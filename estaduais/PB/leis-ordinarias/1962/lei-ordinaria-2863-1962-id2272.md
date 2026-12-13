@@ -21,7 +21,7 @@ LEI N. 2.863 , de 25 de de 1962 JUNHO redaçao ao ar Dá nova tigo 1º da Lei n�
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - O artigo 1º da Lei nº 2.762, de 8 de janei ro de 1962, passará a ter a seguinte redação: "Fica criado no município de Serra Gran- de, o distrito de São José, com sede no povoado do mesmo nome, que se rá elevado à categoria de Vila, com os limites especificados na Lei aci - ma mencionada".
+**Art. 1º** - O artigo 1º da Lei nº 2.762, de 8 de janei ro de 1962, passará a ter a seguinte redação: "Fica criado no município de Serra Grande, o distrito de São José, com sede no povoado do mesmo nome, que se rá elevado à categoria de Vila, com os limites especificados na Lei aci - ma mencionada".
 
 **Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 25 de de 1962; 74º da Proclamação da República. Junho
 

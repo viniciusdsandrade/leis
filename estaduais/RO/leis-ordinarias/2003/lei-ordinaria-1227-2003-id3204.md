@@ -35,7 +35,7 @@ Art. Io Os estabelecimentos comerciais que confeccionem e/ou comercializem farda
 
 **Art. 5o** A confecção de fardas militares será restrita ao atendimento à Polícia Militar e Bombeiros Militar do Estado de Rondônia.
 
-**Art. 6o** O descumprimento a qualquer dispositivo estabelecido nesta Lei, importará em descreden- ciamento imediato do estabelecimento comercial infrator.
+**Art. 6o** O descumprimento a qualquer dispositivo estabelecido nesta Lei, importará em descredenciamento imediato do estabelecimento comercial infrator.
 
 **Art. 7o** Os estabelecimentos comerciais tem o prazo de 30 (trinta) dias para adequarem-se às exi gências desta Lei.
 

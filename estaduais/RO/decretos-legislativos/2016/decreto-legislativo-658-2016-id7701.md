@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 
 ти Дер. дипо 10 наі 1820 110 12016| 0. 0% Assembleia Legislativa do Estado de Rondônia
 
-DECRETO LEGISLATIVO N° 658, DE 19 DE OUTUBRO DE 2016. Concede Medalha do Mérito Legislativo ao Senhor Cletho Muniz de Brito, Superinten- dente do INCRA.
+DECRETO LEGISLATIVO N° 658, DE 19 DE OUTUBRO DE 2016. Concede Medalha do Mérito Legislativo ao Senhor Cletho Muniz de Brito, Superintendente do INCRA.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14 do Regimento Interno e do
 

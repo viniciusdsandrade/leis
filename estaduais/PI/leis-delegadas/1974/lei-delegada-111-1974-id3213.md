@@ -67,6 +67,6 @@ II - DATILÓGRAFO - OF . ADMINISTRAÇÃO ESCRITURARIO - TÉCNICO AUXILIAR OF. AD
 
 **Art. 6º** - Fica mantido o Quadro de Pessoal da Secretaria da Fa zenda, com as alterações constante desta Lei.
 
-**Art. 7º** - Dentro de 90 (noventa) dias, da data da publicação desta Lei, será baixado por Decreto do Poder Executivo a sua regulamenta- ção.
+**Art. 7º** - Dentro de 90 (noventa) dias, da data da publicação desta Lei, será baixado por Decreto do Poder Executivo a sua regulamentação.
 
 **Art. 8º** - Revogadas as disposições em contrário, esta Lei entra rã em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 2] de MaNçO SECRETARIA DO GOVERNO Serviço de Administração Geral Publicado D.O. n° 46de ozde 1974

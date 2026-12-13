@@ -1719,7 +1719,7 @@ TOTAL DO PERÍODO - Neste campo deverá ser calculada o somatório dos campos an
 
 11\. ANEXO X - RELATÓRIO DAS OPERAÇÕES INTERESTADUAIS COM GÁS LIQUEFEITO DERIVADO DE GÁS NA-TURAL REALIZADAS POR DISTRIBUIDORA
 
-11.1. São obrigadas ao preenchimento do Anexo X, as Distribuidoras de Combustíveis que efetuarem operações interestaduais com GLGNn e/ou GLGNi cujo imposto tenha sido retido anterior-mente.
+11.1. São obrigadas ao preenchimento do Anexo X, as Distribuidoras de Combustíveis que efetuarem operações interestaduais com GLGNn e/ou GLGNi cujo imposto tenha sido retido anteriormente.
 
 11.2. O anexo será preenchido mensalmente e por unidade federada destinatária.
 
@@ -1939,7 +1939,7 @@ ICMS ST DEVIDO A UF DE DESTINO: Corresponderá ao valor do ICMS ST devido a UF d
 
 "PARCELA DO IMPOSTO DISPONÍVEL PARA REPASSE" - Será o resultado da subtração do campo 4.1 pelo campo do quadro 4 deste relatório. Este campo só será preenchido se o resultado da subtração for positivo.
 
-"ICMS DEVIDO A UNIDADE FEDERADA DE DESTINO" - Será o somatório dos valores transportados do campo "ICMS DEVIDO/ICMS DO DESTINO" do quadros 3 deste rela-tório.
+"ICMS DEVIDO A UNIDADE FEDERADA DE DESTINO" - Será o somatório dos valores transportados do campo "ICMS DEVIDO/ICMS DO DESTINO" do quadros 3 deste relatório.
 
 "IMPOSTO A SER REPASSADO PARA A UNI-DADE FEDERADA DE DESTINO" - Corresponderá ao valor preenchido no campo 4.3 do quadro 4 deste relatório.
 

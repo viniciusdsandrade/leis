@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - É o Poder Executivo outorizado a elevar para 08 360.000,00 (trezentos e sessenta mil cruzeiros), a subvenção da Orques tra Sinfônico da Paraíba.
 
-**Art. 2º** - Fica igualmente o Poder Exccutivo autorizado a abrir o crédito especial até a importância de 0) 160.000,00 (cento e ses- senta mil crusciros), para atender à despesa criada por esta Lei.
+**Art. 2º** - Fica igualmente o Poder Exccutivo autorizado a abrir o crédito especial até a importância de 0) 160.000,00 (cento e sessenta mil crusciros), para atender à despesa criada por esta Lei.
 
 **Art. 3º** - A presente Lei terá vigência a partir de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraibo, en João Pessoa, 6 de Hovembro de 1959; 71º da Proclamação da República.
 

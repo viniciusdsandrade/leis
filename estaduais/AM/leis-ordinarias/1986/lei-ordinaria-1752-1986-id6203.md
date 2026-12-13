@@ -25,7 +25,7 @@ DISPÕE sobre os níveis de vencimentos das séries de classe de motorista da Ad
 
 **Art. 3º** - Fica criado, no Quadro de Pessoal da Secretaria de Estado da Indústria, Comércio e Turismo, 01 (um) cargo comissionado, símbolo CC-1, de Coordenador Geral.
 
-**Art. 4º** - Esta Lei entrará em vigor na data de sua publi-cação.
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 5º** Revogam-se as disposições em contrário.
 

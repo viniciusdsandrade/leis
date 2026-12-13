@@ -17,15 +17,15 @@ GOVÊRN O DA PARAIBA
 
 LEI N.º 5. 240 , de 24 de janeiro de 19 90
 
-Dispõe sobre a criação de cargos do Quadro de Serviços Auxilia res do Mi- nistério Público na Secreta ria da Procu radoria Geral de Justiça, fixa-lhe s ve~ cimento , gratific ação e represen tação,e dá outras providê ncias.
+Dispõe sobre a criação de cargos do Quadro de Serviços Auxilia res do Ministério Público na Secreta ria da Procu radoria Geral de Justiça, fixa-lhe s ve~ cimento , gratific ação e represen tação,e dá outras providê ncias.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sJnc10110 J seguinte Lei:
 
-Art. lO - Ficam criados os cargos de provime nto em co- missão que integram o Quadro de Serviços Auxilia res do ministé rio Pú- blico na Secreta ria da Procura doria Geral de Justiça , respecti vos ven- cimentos e gratific ações na forma do Anexo I, da presente Lei. Parágraf o Onico - Os cargos de Assesso r do Colégio de Procurad ores e do Conselho Superio r do Ministé rio Público serão preen- chidos por Bacharé is em Direito .
+Art. lO - Ficam criados os cargos de provime nto em comissão que integram o Quadro de Serviços Auxilia res do ministé rio Público na Secreta ria da Procura doria Geral de Justiça , respecti vos vencimentos e gratific ações na forma do Anexo I, da presente Lei. Parágraf o Onico - Os cargos de Assesso r do Colégio de Procurad ores e do Conselho Superio r do Ministé rio Público serão preenchidos por Bacharé is em Direito .
 
 **Art. 20** - Ficam criados os cargos de provime nto efetivo que integram o Quadro de Serviços Auxilia res do Ministé rio Público na Procura doria Geral de Justiça, respecti vos vencime ntos, na forma do Ane xo II da presente Lei.
 
-Art. 3Q - Fica atribuíd a aos ocupante s de cargo de pro- vimento efetivo, represen tação em razão do disposto no Art. 163 da Lei Complem entar no 39, de 26.17..85 e em consonâ ncia com o disposto no Art. 15 da Lei no 4.988 de 11.12.87 , o percentu al de 70% (setenta por cento) para os Grupos Ocupaci onais PGJ-STC -300 e PGJ-STA E-400,e 100%(cem por cento) para os Grupos Ocupaci onais PGJ-SEA -500 e PGJ-SAS -600.
+Art. 3Q - Fica atribuíd a aos ocupante s de cargo de provimento efetivo, represen tação em razão do disposto no Art. 163 da Lei Complem entar no 39, de 26.17..85 e em consonâ ncia com o disposto no Art. 15 da Lei no 4.988 de 11.12.87 , o percentu al de 70% (setenta por cento) para os Grupos Ocupaci onais PGJ-STC -300 e PGJ-STA E-400,e 100%(cem por cento) para os Grupos Ocupaci onais PGJ-SEA -500 e PGJ-SAS -600.
 
 **Art. 40** - Os servidor es que, ao tempo da publicaç ão da presente Lei, estivere m prestand o serviços na Secreta ria da Procura doria
 
@@ -41,13 +41,13 @@ Geral de Justiça poderão, no prazo de 15 (quinze)dias, a contar da viqência d
 
 **Art. 60** - t fixado em NCZ$ 38,17 (trinta e oito cruzados novos e dezessete centavos), o valor da cota correspondente ao auxílio-família.
 
-**Art. 70** - Fica instituído, a partir de janeiro de 1990, o reajuste trimestral para os níveis de retribuição dos Servido res ativos e inativos, do Quadro Permanente da Secretaria da Procura- doria Geral de Justiça, em percentual correspondente a 70% ( setenta por cento ) da variação acumulada do Indice de Preços ao Consumidor (IPC) apurado pela Fundação Instituto Brasileiro de Geografia e Esta- tística (TRGF.) ,ou outro que lhe venha substituir, verificada nos 03 (três) meses imediatamente anteriores, deduzidas as antecipações acu- muladas nos termos do Art. 80, que estabelecerá, ainda, os limites des ses reaiustes.
+**Art. 70** - Fica instituído, a partir de janeiro de 1990, o reajuste trimestral para os níveis de retribuição dos Servido res ativos e inativos, do Quadro Permanente da Secretaria da Procuradoria Geral de Justiça, em percentual correspondente a 70% ( setenta por cento ) da variação acumulada do Indice de Preços ao Consumidor (IPC) apurado pela Fundação Instituto Brasileiro de Geografia e Estatística (TRGF.) ,ou outro que lhe venha substituir, verificada nos 03 (três) meses imediatamente anteriores, deduzidas as antecipações acumuladas nos termos do Art. 80, que estabelecerá, ainda, os limites des ses reaiustes.
 
 **Parágrafo único** - Os reajustes operar-se-ão nos meses de ianeiro, abril,julho e outubro de cada ano.
 
 **Art. 80** - Será concedido, mensalmente, antecipação dos reaiustes trimestrais, em Índice correspondente a 70% (setenta por cento) do IPC do mês imediatamente anterior.
 
-**Art. 90** - Os mecanismos e processos de correção sa- larial aplicados em relação aos Servidores da Secretaria da Procuradoria Geral de Justica, referidos nos Arts. 70 e 80, serão no que couber, os mesmos estabelecidos pelo Poder Executivo para a remuneração dos seus servidores.
+**Art. 90** - Os mecanismos e processos de correção salarial aplicados em relação aos Servidores da Secretaria da Procuradoria Geral de Justica, referidos nos Arts. 70 e 80, serão no que couber, os mesmos estabelecidos pelo Poder Executivo para a remuneração dos seus servidores.
 
 **Art. 100** - As despesas decorrentes da aplicação de~ ta Lei correrao à conta das dotações orçamentárias próprias consignadas no Orçamento do Estado ao Ministério Público, suplementadas, se necessa rio, nos termos da legislação em vigor.
 

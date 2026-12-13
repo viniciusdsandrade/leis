@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/20311"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/20311/20311_texto_integral.pdf"
 sha256_fonte: "d299ed62228e15025c62867a3713e207b10e066c467574dffe213e901ac3383d"
-sha256_texto: "068dcb1a089e1e680621170628b70ece200329853e68587101ce6b86283ed94b"
+sha256_texto: "dc9a3036ef7186d97c810c9bbbe9fc5297510ec72dd075c1a90cdb1411f8ed8d"
 baixado_em: "2026-10-22"
 ---
 
@@ -197,7 +197,7 @@ IV - no dia seguinte ao envio da notificação, nos demais casos.
 
 **Parágrafo único.** Para produzir efeitos, a notificação por via postal ou por meio eletrônico independe do recebimento pessoal do interessado, bastando que a correspondência ou a mensagem eletrônica seja encaminhada ao endereço por ele informado.
 
-**Art. 23.** Os prazos serão contínuos, excluindo-se na sua contagem o dia do início e incluindo- se o do vencimento.
+**Art. 23.** Os prazos serão contínuos, excluindo-se na sua contagem o dia do início e incluindo-se o do vencimento.
 
 **Parágrafo único.** Os prazos só se iniciam ou vencem em dia de expediente normal no órgão em que corra o processo ou deva ser praticado o ato.
 
@@ -511,7 +511,7 @@ II - sem imposição de penalidades, nos demais casos.”
 
 **Art. 78.** Admitido o Recurso de Revisão pelo Presidente da JRT, terá a parte recorrida o prazo de 30 (trinta) dias, a contar da notificação que lhe for feita, para produzir suas alegações.
 
-**Parágrafo único.** Quando o Recurso de Revisão for interposto pelo contribuinte, manifestar- se-á em contra-razões o Representante Fiscal no prazo de 30 (trinta) dias, contados da vista que lhe for aberta.
+**Parágrafo único.** Quando o Recurso de Revisão for interposto pelo contribuinte, manifestar-se-á em contra-razões o Representante Fiscal no prazo de 30 (trinta) dias, contados da vista que lhe for aberta.
 
 **Art. 79.** Instruído e preparado o Recurso de Revisão, será ele distribuído a Relator e submetido a julgamento pela Reunião Plenária.
 

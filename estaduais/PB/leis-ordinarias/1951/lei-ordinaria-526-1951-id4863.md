@@ -21,11 +21,11 @@ LEI N. 526 de fevereiro de 1951. Autoriza o Govêrno do Esta do a arrendar a Rá
 
 O Governador do Estado da Paralba, Raço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autori- zado a arrendar a Rádio Tabajara, mediante concorrência pu- blica a ser promovida pela Secretaría do Interior.
+**Art. 18** - Fica o Govêrno do Estado autorizado a arrendar a Rádio Tabajara, mediante concorrência publica a ser promovida pela Secretaría do Interior.
 
 **Art. 22** - O arrendamento poderá ser feito a Emprêsa ou pessoa idônea e tera o prazo mínimo de dois (2) anos e maximo de cinco (5) anos, de acôrdo com o que combina rem as partes interessadas.
 
-**Art. 32** - O arrendatário reservará tempo su ficiente, no período de irradiação, para as informações de ca ráter oficial e às campanhas educadoras que se fizerem neces- sárias.
+**Art. 32** - O arrendatário reservará tempo su ficiente, no período de irradiação, para as informações de ca ráter oficial e às campanhas educadoras que se fizerem necessárias.
 
 **Art. 42** - A presente lei entrará em vigôr na data de sua publicação, revogadas as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 632 da Proclamação da República. Lesioney
 

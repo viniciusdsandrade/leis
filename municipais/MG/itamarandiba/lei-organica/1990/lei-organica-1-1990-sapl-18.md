@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.itamarandiba.mg.leg.br/norma/18"
 fonte_texto: "https://sapl.itamarandiba.mg.leg.br/media/sapl/public/normajuridica/1990/18/lei_organica_escaneada.pdf"
 sha256_fonte: "3ce8c36ad31cdc1e110f60638026ac57aa4727548a29027bd88def055cdc3905"
-sha256_texto: "65b23ce405875f68c6e414b6bbbf5e680c9386123830d8331388be00a8fee615"
+sha256_texto: "39f9b4e7010cf4b2ccc59b8745eb767105c8a4355efcfdef3ccccaa660af49fd"
 baixado_em: "2026-10-15"
 ---
 
@@ -411,7 +411,7 @@ Lei Federal n° 1.579 de 18/03/1952, para a apuração de fato determinado que d
 
 **§ 5°** Na formação das comissões, o Presidente indicará os partidos que farão parte da comissão e os lideres dos partidos indicarão os membros a representá-los, respeitando a proporcionalidade de representação dos partidos da Câmara, quanto possivel,
 
-**Art. 26.** Os partidos políticos, o Prefeito Municipal, poderão ter lideres e vice-lideres na Camara, que serão seus porta- vozes com prerrogativas constantes do Regimento Interno.
+**Art. 26.** Os partidos políticos, o Prefeito Municipal, poderão ter lideres e vice-lideres na Camara, que serão seus porta-vozes com prerrogativas constantes do Regimento Interno.
 
 **§ 1°** A indicação e destituição dos líderes será feita subscrito documento membros majoritárias, minoritárias, representações parlamentares ou partidos políticos à Mesa, blocos no inicio à instalação do primeiro período legislativo anual.
 

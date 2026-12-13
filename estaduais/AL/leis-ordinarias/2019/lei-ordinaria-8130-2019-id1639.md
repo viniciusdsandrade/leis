@@ -79,7 +79,7 @@ VI – liberdade para ingestão de líquidos e comer comidas leves.” (NR)
 
 **Art. 6º** O art. 6º da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte
 
-“Art. 6º Toda gestante atendida pelo Sistema Único de Saúde – SUS no Estado de Alagoas, pela rede própria ou conveniada e pela rede privada, terá direito a ser informada, de forma clara, precisa e objetiva, sobre todas as rotinas e procedimentos eletivos de assistência ao parto, assim como as implicações de cada um deles para o bem-estar físico e emocional da gestante e do recém- nascido.” (NR)
+“Art. 6º Toda gestante atendida pelo Sistema Único de Saúde – SUS no Estado de Alagoas, pela rede própria ou conveniada e pela rede privada, terá direito a ser informada, de forma clara, precisa e objetiva, sobre todas as rotinas e procedimentos eletivos de assistência ao parto, assim como as implicações de cada um deles para o bem-estar físico e emocional da gestante e do recém-nascido.” (NR)
 
 **Art. 7º** O art. 7º da Lei Estadual nº 7.873, de 2017, passa a vigorar com a seguinte
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/55601"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55601/lei_no_16.646-2024.pdf"
 sha256_fonte: "20e372b3489efabd7529b1a12428012751615f415eccc1725b86988a13aae9d9"
-sha256_texto: "ebcc5c5c9e3f32a9ce85e849d8caecd62a01f0efe93f57580a9baa5cc6e96923"
+sha256_texto: "24943e73758fb92a392078e6c4992b2f1af6c10ea8cb8b22b1b1370f2e25418f"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e 
 
 **Art. 1º** Fica instituído no calendário oficial de Campinas o Dia Municipal do Motoclube, a ser comemorado anualmente no terceiro sábado de setembro.
 
-**Art. 2º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orça- mentárias próprias, suplementadas se necessário.
+**Art. 2º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 

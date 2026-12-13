@@ -19,9 +19,9 @@ GOSEMALEIA PUBLICADO NO D. OFICIAL DESTA DATA Em 18/ 12 \_/ 1262 ESTADO DA PARA�
 
 LEI N. °2,950, DE 4 DE DEZEMBRO DE 19 62% Autoriza concessao de pensao a D• Maria Emilia Bezerra Cavalcanti.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fios o Chefe do Executivo autoriza- do a conceder uma pensão neneal de 0$ 6.000,00 (sele mil eru - so1ron) & D. Maria En(lia Becorra Covalcanti, viúva do ex-cor vidor públieo, Lindolte Pererre Cavalcanti.
+**Art. 18** - Fios o Chefe do Executivo autorizado a conceder uma pensão neneal de 0$ 6.000,00 (sele mil eru - so1ron) & D. Maria En(lia Becorra Covalcanti, viúva do ex-cor vidor públieo, Lindolte Pererre Cavalcanti.
 
 **Art. 28** - É aberto no presento exerefeio o crédito especial até a quantia de 0$ 24.000,00 (vinte • quatro mil ceuzeiros), destinado a ocorrer às despesas decorrentes da presente lei.
 

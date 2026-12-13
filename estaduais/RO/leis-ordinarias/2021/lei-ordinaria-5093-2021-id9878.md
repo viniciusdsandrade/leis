@@ -61,7 +61,7 @@ V - meio ambiente equilibrado.
 
 **Art. 5°** São objetivos da Política Estadual de Turismo:
 
-I - estimular o desenvolvimento do turismo no Estado, contribuindo para a elevação do bem- estar da população;
+I - estimular o desenvolvimento do turismo no Estado, contribuindo para a elevação do bem-estar da população;
 
 II - colaborar para a redução das disparidades sociais e econômicas de ordem regional, promovendo uma melhor distribuição de renda e inclusão social por meio do crescimento da oferta de trabalho no setor turístico de Rondônia;
 

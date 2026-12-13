@@ -47,7 +47,7 @@ f) serão promovidas outras finalidades de caráter cul tural estabelecidas em s
 
 **§ 12** - 0 Conselho Diretor será composto de 9 (nove) membros, a saber:
 
-a) pelo Presidente do Conselho Diretor, competindo- lhe a administração da Fundação;
+a) pelo Presidente do Conselho Diretor, competindo-lhe a administração da Fundação;
 
 b) pelo Diretor do Centro de Ensino Superior da Funda çao;
 

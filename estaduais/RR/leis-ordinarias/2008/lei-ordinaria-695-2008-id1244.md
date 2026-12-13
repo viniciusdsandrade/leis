@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA S Faço saber que aAssembléia Legislativa apr
 
 fe£3
 
-Art. Io Ocaput do art. Io da Lei n° 030/92 passa a vigorar com as seguintes alterações: Art. Io Fica criado o Instituto de Terras e Colonização de Roraima - ITERAIMA, como entidade autárquica da administração indireta, com personalidade jurídica de Direito Público, sem fins lucrativos, com sede e foro na Capital do Estado de Roraima, e vincula- se, prioritariamente, às políticas públicas da Secretaria de Estado da Agricultura, Pecuária e Abastecimento - SEAPA. (NR)
+Art. Io Ocaput do art. Io da Lei n° 030/92 passa a vigorar com as seguintes alterações: Art. Io Fica criado o Instituto de Terras e Colonização de Roraima - ITERAIMA, como entidade autárquica da administração indireta, com personalidade jurídica de Direito Público, sem fins lucrativos, com sede e foro na Capital do Estado de Roraima, e vincula-se, prioritariamente, às políticas públicas da Secretaria de Estado da Agricultura, Pecuária e Abastecimento - SEAPA. (NR)
 
 **Art. 2o** Fica acrescido aoart 2o o parágrafo único com a seguinte redação:
 

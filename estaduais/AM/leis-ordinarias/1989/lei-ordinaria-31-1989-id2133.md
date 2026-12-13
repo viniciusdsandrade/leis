@@ -19,7 +19,7 @@ LEI Nº 31 de 16/03/1989
 
 DISPÕE sobre a medida de integração das pessoas portadoras de deficiência no mercado de trabalho e dá outras providências. (Lei nº 3243 - D.Of. nº 31.315 de 02.04.08 - Altera e revoga dispositivos desta Lei)
 
-A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMA ZONAS, na forma do que estabelece a alínea “i”, do inciso I, do artigo 12, da Resolução Legislativa nº 103, de 10 de de-zembro de 1980 - Regimento Interno - faz saber aos que a presente virem que promulga a seguinte
+A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMA ZONAS, na forma do que estabelece a alínea “i”, do inciso I, do artigo 12, da Resolução Legislativa nº 103, de 10 de dezembro de 1980 - Regimento Interno - faz saber aos que a presente virem que promulga a seguinte
 
 LEI PROMULGADA:
 
@@ -37,7 +37,7 @@ LEI PROMULGADA:
 
 **Art. 5º** - As admissões de que trata o artigo 3º, serão regulamentadas por ato do Governador do Estado.
 
-**Art. 6º** - Os órgãos da Administração pública e as empresas privadas, com mais de 100 (cem) empregados encaminharão, anualmente, à Comissão Estadual de Apoio Permanente aos Deficientes, a relação dos servidores e empregados portadores de deficiências, existentes nos seus qua-dros, bem como o número de vagas oferecidas aos deficientes, esclarecendo quais as atividades que poderão ser desempenhadas pelos mesmos, e quais os tipos de deficientes que poderão aproveitar.
+**Art. 6º** - Os órgãos da Administração pública e as empresas privadas, com mais de 100 (cem) empregados encaminharão, anualmente, à Comissão Estadual de Apoio Permanente aos Deficientes, a relação dos servidores e empregados portadores de deficiências, existentes nos seus quadros, bem como o número de vagas oferecidas aos deficientes, esclarecendo quais as atividades que poderão ser desempenhadas pelos mesmos, e quais os tipos de deficientes que poderão aproveitar.
 
 **Art. 7º** - As pessoas portadoras de deficiências, admitidas nos termos desta Lei, exercerão funções ou empregos compatíveis com as limitações que apresentarem.
 

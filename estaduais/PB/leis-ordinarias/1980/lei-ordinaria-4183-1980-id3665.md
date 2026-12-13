@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica criada, na estrutura da Adninistração Direta do Poder Executivo, a Secretaria de Energia e Recursos Minerais.
 
-**Art. 2°** - Constituem ârea de competência da Secreta- ria criada pela presente Lei as atividades que digam respeito a:
+**Art. 2°** - Constituem ârea de competência da Secretaria criada pela presente Lei as atividades que digam respeito a:
 
 I - desenvolvimento de recursos minerais
 
@@ -33,7 +33,7 @@ III - programas estaduais de eletricidade
 
 IV - desenvolvimento de fontes alternativas de energia
 
-V - geração, adaptação e difusão de tecnologia volta- da para o aproveitamento de recursos minerais energéticos
+V - geração, adaptação e difusão de tecnologia voltada para o aproveitamento de recursos minerais energéticos
 
 VI - preservação e melhoria do meio ambiente.
 
@@ -49,11 +49,11 @@ f1. 2.
 
 **§ 1º** - A realização dos objetivos fixados nos atos de constituição das entidades referidas neste artigo serã exercida sob a supervisão e controle da Secretaria de Energia e Recursos Minerais.
 
-**§ 2°** - As disponibilidades orçamentárias con- signadas aos órgãos vinculados na forma do presente artigo fi- cam transferidas para a Secretaria de Energia e Recursos Mine- rais.
+**§ 2°** - As disponibilidades orçamentárias consignadas aos órgãos vinculados na forma do presente artigo ficam transferidas para a Secretaria de Energia e Recursos Minerais.
 
-**Art. 4°** - Passa a integrar a estrutura da Se- cretaria de Energia e Recursos Minerais, a Superintendência de Administração do Meio Ambiente e dos Recursos Hídricos da Parai ba - SUDEMA-PB.
+**Art. 4°** - Passa a integrar a estrutura da Secretaria de Energia e Recursos Minerais, a Superintendência de Administração do Meio Ambiente e dos Recursos Hídricos da Parai ba - SUDEMA-PB.
 
-**Art. 5°** - A fim de atender às necessidades da Secretaria de Energia e Recursos Minerals, ficam criados os car gos constantes do Anexo Unico. Parágrafo Unico - Os titulares dos cargos cria dos pelo anexo único a que se refere este artigo requisitarão da administração direta, direta descentralizadas e indireta, o pessoal indispensável ao exercício das atividades das respecti- vas áreas.
+**Art. 5°** - A fim de atender às necessidades da Secretaria de Energia e Recursos Minerals, ficam criados os car gos constantes do Anexo Unico. Parágrafo Unico - Os titulares dos cargos cria dos pelo anexo único a que se refere este artigo requisitarão da administração direta, direta descentralizadas e indireta, o pessoal indispensável ao exercício das atividades das respectivas áreas.
 
 **Art. 68** - Ficam extintos, na Secretaria dos Transportes e Obras, os cargos de Diretor Superintendente da SUDEMA, nível DAS-2, e de Diretor Técnico da SUDEMA, nível DAS-3.
 
@@ -65,7 +65,7 @@ decreto dentro de 90 dias dispondo sobre o regulamento e a es - trutura organiza
 
 f1. 3. tuição Estadual.
 
-**Art. 9°** - Revogadas as disposições em contrá- rio, esta Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de novembro de 1980; 92° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR (sua Trigueiro do Vale ) ( Osvaldo SECRETARIO DA ADMINISTRAÇÃO Ubiratan Guedes Pereira ) \ Marcos SECRETARIO DAS FINANÇAS
+**Art. 9°** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de novembro de 1980; 92° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR (sua Trigueiro do Vale ) ( Osvaldo SECRETARIO DA ADMINISTRAÇÃO Ubiratan Guedes Pereira ) \ Marcos SECRETARIO DAS FINANÇAS
 
 49.140,00 90.000,00 43.680,00 43.680,00 43.680,00 68.044,00 38.220,00 38.220,00 38,220,00 32.760,00 Total RETRIBUIÇÃO MENSAL (CR$ 1,00) Vencimentos 'Representação! QUADRO PERMANENTE AO SERVIÇO DA ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO 34.022,00 21.840,00 45.000,00 24.570,00 16.380,00 21.840,00 19.110,00 19.110,00 19,110,00 21.840,00
 

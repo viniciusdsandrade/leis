@@ -87,7 +87,7 @@ II – subsidiar o Mecanismo Estadual de Prevenção e Combate à Tortura, com r
 
 III – coordenar e promover o processo de seleção dos membros do Mecanismo Estadual de Prevenção e Combate à Tortura do Amazonas;
 
-IV – articular-se com o Comitê Nacional de Prevenção e Combate à Tortura, de forma a unificar e fortalecer estratégias e políticas voltadas à prevenção da tortura e outros maus- tratos, integrando-se ao Sistema Nacional de Prevenção e Combate à Tortura, nos termos do artigo 2º, § 2º, da Lei Federal nº 12.847, de 2 de agosto de 2013;
+IV – articular-se com o Comitê Nacional de Prevenção e Combate à Tortura, de forma a unificar e fortalecer estratégias e políticas voltadas à prevenção da tortura e outros maus-tratos, integrando-se ao Sistema Nacional de Prevenção e Combate à Tortura, nos termos do artigo 2º, § 2º, da Lei Federal nº 12.847, de 2 de agosto de 2013;
 
 V – elaborar e aprovar o seu Regimento Interno;
 

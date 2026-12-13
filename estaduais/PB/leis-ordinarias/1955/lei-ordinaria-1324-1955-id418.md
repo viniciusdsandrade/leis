@@ -21,6 +21,6 @@ LEI N. 1.52, de 11 de novenco de 1955 Autorize a pereirca de ur en 11t0 esnecial
 
 O Governador do Estado da Paralba: Paço sabor que o Poder Iocislativo decreta e ou servione e reprinte Iei:
 
-**Art. 19** ~ Pica e Fedor Prentivo autorizado a Pate o crédito especial dei 7.000.000,00 (três milhões de cru zolpos), fortinado ne rrosseruimento da reforra da rôde elétri- ca derte Capilal papa rocobiment de ecorgia de Paulo Afonso. Art. Pf - Bovor-se ee disposições en contrá pio. Plácio do novêno do Estado da Parelho, em ¡não Focado, 11 de novorico de 1955, 6/0 da Proclaração da Re- publica. Jari A an
+**Art. 19** ~ Pica e Fedor Prentivo autorizado a Pate o crédito especial dei 7.000.000,00 (três milhões de cru zolpos), fortinado ne rrosseruimento da reforra da rôde elétrica derte Capilal papa rocobiment de ecorgia de Paulo Afonso. Art. Pf - Bovor-se ee disposições en contrá pio. Plácio do novêno do Estado da Parelho, em ¡não Focado, 11 de novorico de 1955, 6/0 da Proclaração da Republica. Jari A an
 
 Fulicado no DIRIO OFICIAL de 15 de errrente.

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/3958"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1999/3958/3958_texto_integral.pdf"
 sha256_fonte: "faff3784638008e231de9e57d7d43a52dc52fb11710c6dfab426d00d943514f7"
-sha256_texto: "a0b91ae5a4f636390b86ad542c2857bd4d460884982cb81a7224a42d3e49c020"
+sha256_texto: "787c80190e94d18b4f08939f328a555064d3fd6f161238246e8e87de665a4a80"
 baixado_em: "2026-10-30"
 ---
 
@@ -61,7 +61,7 @@ Assistência e Previdência...................................................91
 
 **§ 2º** - Excluem-se do limite fixado neste artigo, podendo ser abertos de acordo com as necessidades, os créditos adicionais suplementares destinados a suprir insuficiência nas dotações relativas a:
 
-I - Pessoal e respectivos cargos, benefícios previdenciários. PASEP. Complementação de assistência médica, auxilio alimentação e vale- transporte aos servidores;
+I - Pessoal e respectivos cargos, benefícios previdenciários. PASEP. Complementação de assistência médica, auxilio alimentação e vale-transporte aos servidores;
 
 II - Serviço da Divida Pública bancaria e acordos junto ao INSS, PASEP e FGTS.
 
@@ -929,9 +929,9 @@ EDUCAÇÃO E CULTURA 08 EDUCAÇÃO DA CRIANÇA DE 0 A 41 6 ANOS CRECHE 185 CONST
 
 MANUTENÇÃO DAS CRECHES 0701 08 41 185 2074 PESSOAL CIVIL 3111 00 00 1 OBRIGAÇÕES PATRONAIS 3113 00 00 4 MATERIAL DE CONSUMO 3120 00 00 2 OUTROS SERVIÇOS E ENCARGOS 3132 00 00 2 EQUIPAMENTOS E MATERIAL PERMANENTE 4120 00 00 4 EQUIPAMENTOS E MATERIAL PERMANENTE 4120 00 00 3
 
-EDECAÇÃO E CULTURA 08 EDUCAÇÃO DA CRIANÇA DE 0 A 6 ANOS 41 EDUCAÇÃO PRÉ- ESCOLAR 190 CONSTR.E REF.DE ESCOLAS DE PRE-ENSINO 0701 08 41 190 1052 OBRAS E INSTALAÇÕES 4110 00 00 4
+EDECAÇÃO E CULTURA 08 EDUCAÇÃO DA CRIANÇA DE 0 A 6 ANOS 41 EDUCAÇÃO PRÉ-ESCOLAR 190 CONSTR.E REF.DE ESCOLAS DE PRE-ENSINO 0701 08 41 190 1052 OBRAS E INSTALAÇÕES 4110 00 00 4
 
-MANUTENÇÃO DO ENSINO PRE- ESCOLAR 0701 08 41 190 2075 PESSOAL CIVIL 3111 00 00 1 OBRIGAÇÕES PATRONAIS 3113 00 00 1
+MANUTENÇÃO DO ENSINO PRE-ESCOLAR 0701 08 41 190 2075 PESSOAL CIVIL 3111 00 00 1 OBRIGAÇÕES PATRONAIS 3113 00 00 1
 
 MATERIAL DE CONSUMO 3120 00 00 1 OUTROS SERVIÇOS E ENCARGOS 3132 00 00 1 EQUIPAMENTOS E MATERIAL 4120 00 00 8 PERMANENTE
 
@@ -1813,7 +1813,7 @@ II - Investimentos
 
 27 - Anel de Reforço Profilurb - Ree/ Grav. - 2ª Etapa, beneficiando 5.000 hab 182.076. 28 - Anel de Reforço ETA DIC 381.472. 29 - Abastecimento de bairros e projetos de obras beneficiando 51.000 hab. 1.649.62 30 - Abastecimento de favelas, beneficiando 17.000 hab. 300.000. 31 - Coletor Tronco Anhumas, beneficiando 495.000 hab. 5.010.52 32 - Coletor Tronco Sousas/ J. Egidio, beneficiando 3.000 hab. 306.650. 33 - Coletor Tronco Unicamp 173.613. 34 - Coletor Tronco Santa Mônica beneficiando 23.000 hab. 939.335. 35 - Coletor Tronco Costa e Silva, beneficiando 25.000 hab. 252.153. 36 - Coletor Tronco Vila Mimosa 296.879. 37 - Coletor Tronco DIC 871.658. 38 - Esgotamento de bairros e projetos de obras, beneficiando 139.000 hab. 2.465.11 39 - Esgotamento de Favelas, beneficiando 52.000 hab. 500.000. 40 - E.T.E Anhumas p/ 890 1/s - 1ª etapa, beneficiando 495.000 hab. 9.964.12 41 - E.T.E p/ 441/s - Sistema Santa Cândida 779.234. 42 - E.T.E p/ 421/s - s. Sousas/ J. Egidio 1.294.92 43 - CT/E.E.E.S. Gonçalo p/ 141/s - Sis.S.Mônica, Bosque Barão beneficiando 7.000. Hab 703.992. 44 - E.T.E p/551/s Sistema Sta Mônica, E.T.E Sta Mônica 23.000 hab 2.099.74 45 - E.T.E p/ 141/s - Sistema Santa Mônica, E.T.E Bosque Barão Geraldo 1.647.32 46 - E.T.E p/61/s - Setor San Martin, beneficiando 1.400 habitantes 513.253. 47 - E.T.E p/ 130a/s - Setor Costa e Silva. Beneficiando 25.000 hab 268.421. 48 - E.T.E p/ 5001/s - Pirração, beneficiando 213.000 hab 4.066.98 49 - Redução de controle de perdas DI 1.952.15
 
-CEASA – CENTRAIS DE ABASTECIMENTO S/A \* Construir, instalar, administrar e permissionar espaço nas Centrais de Abastecimento, Mercados do produtor, hortomercados, Varejões, Feiras- livres e outras formas de equipamentos destinados a orientar e disciplinar a comercialização, a distribuição e a colocação de produtos hortigranjeiros e outros produtos alimentícios e serviços de apoio a atividade, a níveis de atacado e varejo: \* Participar dos planos e programas de governo para a educação e abastecimento a níveis municipal, regional, estadual e nacional, promovendo e facilitando o intercambio de mercado com as demais Unidades afins e entidades vinculadas ao Setor. \* Firmar, convênios acordos, contratos com pessoas físicas e judiciárias, de direito publico ou privado, nacionais ou estrangeiras, pertinentes as sua atividades, ouvidas o conselho de administração; \* Desenvolver, em caráter subsidiário e auxiliar, a política de abastecimento e preços do produto alimentares do governo Municipal, Estadual e Federal, estudos e pesquisa dos processos,
+CEASA – CENTRAIS DE ABASTECIMENTO S/A \* Construir, instalar, administrar e permissionar espaço nas Centrais de Abastecimento, Mercados do produtor, hortomercados, Varejões, Feiras-livres e outras formas de equipamentos destinados a orientar e disciplinar a comercialização, a distribuição e a colocação de produtos hortigranjeiros e outros produtos alimentícios e serviços de apoio a atividade, a níveis de atacado e varejo: \* Participar dos planos e programas de governo para a educação e abastecimento a níveis municipal, regional, estadual e nacional, promovendo e facilitando o intercambio de mercado com as demais Unidades afins e entidades vinculadas ao Setor. \* Firmar, convênios acordos, contratos com pessoas físicas e judiciárias, de direito publico ou privado, nacionais ou estrangeiras, pertinentes as sua atividades, ouvidas o conselho de administração; \* Desenvolver, em caráter subsidiário e auxiliar, a política de abastecimento e preços do produto alimentares do governo Municipal, Estadual e Federal, estudos e pesquisa dos processos,
 
 condições e veículos de comercialização de gêneros alimentícios abrangido por sua competência; \* Criar e Desenvolver o Departamento de Agricultura destinado a promover programas de apoio à agropecuária no Município de Campinas podendo estender – se a outras regiões; \* Dotar o Departamento de Agricultura de Mecanismos especiais para atendimento a níveis técnicos e legais, com o fim de desenvolver programas especiais destinados ao incentivo a produtividade e da qualidade com projetos capares de permitir a projeção da Empresa em todos os campos do processo de produção e alimentação. \* Absorver e administrar programa de Feiras – livres no Município de Campinas, orientando projetos de incentivo a feirantes, melhoria de qualidade, incremento d vendas e políticas de preços que possibilitem melhores condições ao consumidor final.
 

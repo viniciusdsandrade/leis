@@ -21,7 +21,7 @@ Reconhece de Utilidade Pública o Conselho de Desenvolvime nto Com~ nitário de 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica reconhecido de Utilidade Pública o Conselho de Desenvolvime nto Comunitário de Lagoa, com sede no Mu- nicípio de Lagoa e Foro na Comarca de Pombal, neste Estado.
+Art. lQ - Fica reconhecido de Utilidade Pública o Conselho de Desenvolvime nto Comunitário de Lagoa, com sede no Município de Lagoa e Foro na Comarca de Pombal, neste Estado.
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 

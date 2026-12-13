@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.acari.rn.leg.br/norma/1142"
 fonte_texto: "https://sapl.acari.rn.leg.br/media/sapl/public/normajuridica/2010/1142/lei_organica_municipal_-_2010.pdf"
 sha256_fonte: "1c6d35c021554e8185740cc0afa627b71dd24a88073d2d16af4573053d6d185a"
-sha256_texto: "c2391f5d594aab476d2f565117c6f88bc1cba1eb9f0c0f96c9fc5156bcc5a6a0"
+sha256_texto: "920ac71188fa92d35ebbe60c9eb32e70f9e6d19bb488f6f82e599bb0e4736bd0"
 baixado_em: "2026-10-16"
 ---
 
@@ -145,7 +145,7 @@ IX - instituir o quadro, os planos de carreira e o regime único dos servidores 
 
 X - organizar e prestar, diretamente, ou sob o regime de concessão ou permissão, os serviços públicos locais, inclusive de transporte coletivo, que tem caráter essencial;
 
-XI - manter com a cooperação técnica e financeira da União do Estado, programa de Educação pré-escolar, ensino fundamental, ensino vocacional, agrícola e agro- industrial;
+XI - manter com a cooperação técnica e financeira da União do Estado, programa de Educação pré-escolar, ensino fundamental, ensino vocacional, agrícola e agro-industrial;
 
 XII - instituir, executar e apoiar programas educacionais e culturais que propiciem o pleno desenvolvimento da criança e do adolescente;
 
@@ -255,7 +255,7 @@ XII – estabelecer e implantar política de educação para a segurança do tr�
 
 ##### SEÇÃO III Da Competência Suplementar
 
-**Art. 16.** Compete ao Município suplementar a legislação federal e a estadual no que couber e aquilo que disser respeito ao seu peculiar interesse, visando adaptá- la à realidade e às necessidades locais.
+**Art. 16.** Compete ao Município suplementar a legislação federal e a estadual no que couber e aquilo que disser respeito ao seu peculiar interesse, visando adaptá-la à realidade e às necessidades locais.
 
 #### CAPÍTULO IV Das Vedações
 
@@ -799,7 +799,7 @@ II - organização dos serviços administrativos da Câmara, criação, transfor
 
 **§ 6º** Esgotado sem deliberação o prazo estabelecido no §4º, o veto será colocado na Ordem do Dia da Sessão, imediatamente sobrestadas as demais proposições, até a sua votação final, ressalvadas as matéria que trata o art. 54, desta Lei Orgânica.
 
-**§ 7º** A não promulgação da Lei no prazo de 48 (quarenta e oito) horas pelo Prefeito, no caso dos parágrafos 2° e 5º, autoriza o presidente da Câmara a fazê- lo em igual prazo.
+**§ 7º** A não promulgação da Lei no prazo de 48 (quarenta e oito) horas pelo Prefeito, no caso dos parágrafos 2° e 5º, autoriza o presidente da Câmara a fazê-lo em igual prazo.
 
 **Art. 56.** As Leis delegadas serão elaboradas pelo Prefeito, que deverá solicitar a delegação à Câmara Municipal.
 
@@ -811,7 +811,7 @@ II - organização dos serviços administrativos da Câmara, criação, transfor
 
 **Art. 57.** Os projetos de resolução disporão sobre matérias de interesse interno da Câmara e os projetos de Decreto Legislativo sobre os demais casos de sua competência privativa.
 
-Parágrafo único: Nos Casos de Projeto de Resolução e Projeto de Decreto Legislativo, considerar- se -à concluída a deliberação com a votação final e elaboração da norma jurídica, que será promulgada pelo presidente da Câmara.
+Parágrafo único: Nos Casos de Projeto de Resolução e Projeto de Decreto Legislativo, considerar-se -à concluída a deliberação com a votação final e elaboração da norma jurídica, que será promulgada pelo presidente da Câmara.
 
 **Art. 58.** A matéria constante do Projeto de Lei rejeitado, somente poderá ser objeto de novo projeto, na mesma sessão legislativa, mediante proposta da maioria absoluta dos membros da Câmara.
 
@@ -1019,7 +1019,7 @@ VII - praticar, contra expressa disposição de Lei, Ato de sua competência ou 
 
 VIII - omitir-se ou negligenciar na defesa de bens, renda, direitos ou interesses do Município, sujeitos a administração pública municipal;
 
-IX - ausentar-se do município, por tempo superior ao permitido em Lei, ou afastar- se da Prefeitura, sem autorização da Câmara municipal;
+IX - ausentar-se do município, por tempo superior ao permitido em Lei, ou afastar-se da Prefeitura, sem autorização da Câmara municipal;
 
 X - proceder de modo incompatível com a dignidade ou decoro do cargo; e
 
@@ -1481,7 +1481,7 @@ objetivando proporcionar a ele, dentre outros benefícios, meios de produção e
 
 **Parágrafo único.** A fiscalização de que trata este artigo compreende o exame contábil e as perícias necessárias à apuração das inversões de capital e dos lucros auferidos pelas empresas concessionárias.
 
-**Art. 142.** O Município dispensará à microempresa e a empresa de pequeno porte, assim definidas em Lei Federal, tratamento jurídico diferenciado, visando incentivá- las pelas simplificações de suas obrigações administrativas, tributárias, previdenciárias e creditícias ou pela eliminação ou redução destas, por meio de Lei.
+**Art. 142.** O Município dispensará à microempresa e a empresa de pequeno porte, assim definidas em Lei Federal, tratamento jurídico diferenciado, visando incentivá-las pelas simplificações de suas obrigações administrativas, tributárias, previdenciárias e creditícias ou pela eliminação ou redução destas, por meio de Lei.
 
 #### CAPÍTULO II A Política Urbana
 

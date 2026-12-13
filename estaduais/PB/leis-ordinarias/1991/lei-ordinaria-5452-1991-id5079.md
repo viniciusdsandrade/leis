@@ -21,13 +21,13 @@ Reconhece de Utilidade Pública o Cen tro de Estudos e Pesquisas Sociais- CEPS, 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública o Cen- tro de Estudos e Pesquisas Sociais - CEPS, com sede e foro no Municí- pio de João Pessoa, neste Estado.
+Art. lQ - Fica reconhecida de Utilidade Pública o Centro de Estudos e Pesquisas Sociais - CEPS, com sede e foro no Município de João Pessoa, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicacão.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicacão.
 
 Art. JQ - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 06 de setembro de 1991; 103Q da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de setembro de 1991; 103Q da Proclamação da República.
 
 a--- C!CERO DE
 

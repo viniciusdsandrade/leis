@@ -196,7 +196,7 @@ SEÇÃO: Operações com Entidades Públicas - 4
 
 3 - Nas operações de que trata o item anterior, a sociedade de arrendamento mercantil deve apresentar ao Banco Central/Departamento de Operações com Títulos e Valores Mobiliários solicitação formal, acompanhada de documentação em que constem os seguintes elementos:
 
-a) parecer conclusivo da sociedade de arrendamento mercantil sobre a viabilidade técnico- financeira da operação;
+a) parecer conclusivo da sociedade de arrendamento mercantil sobre a viabilidade técnico-financeira da operação;
 
 b) características da operação, indicando o cronograma de reembolso;
 

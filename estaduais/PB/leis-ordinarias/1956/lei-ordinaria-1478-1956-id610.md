@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 HONE GOVÊRNO DA PARAÍBA
 
-LEI N.1.478, de 13 de de 19 56 abril Reconhece de utilidade pu blica a Sociedade União Benefi- cente da cidade de Areia, e con cede subvençao.
+LEI N.1.478, de 13 de de 19 56 abril Reconhece de utilidade pu blica a Sociedade União Beneficente da cidade de Areia, e con cede subvençao.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** - Fica reconhecida de ut1l1dade públ1 ca a Sociedade União Beneficente, da cidade de Arela.
 
-**Art. 28** - É concedida à Sociedade União Bene- ficente, da cidade de Areia, uma subvenção anual de 3$ 24.000,00 (vinte e quatro mil cruzeiros) paga em doze prestações mensais.
+**Art. 28** - É concedida à Sociedade União Beneficente, da cidade de Areia, uma subvenção anual de 3$ 24.000,00 (vinte e quatro mil cruzeiros) paga em doze prestações mensais.
 
 **Art. 3°** - Fica aberto, pela Secretaria das F1 nanças, um crédito especial de @ 24.000,00 (vinte e quatro m11 cruzeiros) para atender às despesas da presente Lei, no próximo exercício, a qual entrará em vigor no dia 18 de janeiro de 1956, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de abr1l de 1956, 689 da Proclamação da Repúbli ca. presida trancică de luta
 

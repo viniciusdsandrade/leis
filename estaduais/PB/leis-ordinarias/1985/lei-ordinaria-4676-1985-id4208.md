@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica autorizado ao Poder Executivo promover a transferência, no âmbito da Administração Direta do Poder Executivo, do regime jurídico dos servidores ocupantes de empregos e funções regidos pe la C.L.T. - Consolidação das Leis do Trabalho para o Quadro Especial regi do pelas disposições da Lei Complementar n° 25 de 19 de dezembro de 1981.
 
-**Art. 2º** - A inclusão dos servidores celetistas de que trata esta Lei, no Quadro Especial será feita opcionalmente, devendo os seus ocupantes apostilarem, dentro do prazo de 30 dias os respectivos tí- tulos na Secretaria da Administração.
+**Art. 2º** - A inclusão dos servidores celetistas de que trata esta Lei, no Quadro Especial será feita opcionalmente, devendo os seus ocupantes apostilarem, dentro do prazo de 30 dias os respectivos títulos na Secretaria da Administração.
 
 **Art. 3º** - Os servidores integrados ao Quadro Especial por força desta Lei, terão assegurados os níveis salariais de emprego e renda e, farão jus a gratificação adicional por tempo de serviço e demais direitos e vantagens conferidas pela legislação vigente.
 
-**Art. 4º** - O Poder Executivo poderá mediante Decreto a dequar a nomenclatura dos empregos para compatibiliza-la com as denomina- das Funções Permanentes criadas pelo Decreto n° 9.404/82, ou instituir no vas denominações, garantidos os níveis salariais e a correlação com empre go anteriormente exercido, respeitando as aptidões e a qualificação do servidor.
+**Art. 4º** - O Poder Executivo poderá mediante Decreto a dequar a nomenclatura dos empregos para compatibiliza-la com as denominadas Funções Permanentes criadas pelo Decreto n° 9.404/82, ou instituir no vas denominações, garantidos os níveis salariais e a correlação com empre go anteriormente exercido, respeitando as aptidões e a qualificação do servidor.
 
 **Art. 5º** - Fica o Poder Executivo autorizado a baixar
 
@@ -35,4 +35,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 as Normas Regulamentares e Complementares necessárias a execução da presente Lei.
 
-**Art. 6º** - Esta Lei entrará em vigor em 18 de janeiro de 1985, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de fevereiro de 1985; 979 da Proclamação da Re- pública. VILSON LEITE BRAGA GOVERNADOR Carlos Alberto Pinto Mangueira SECREÇÁRIO DA ADMINISTRAÇÃO
+**Art. 6º** - Esta Lei entrará em vigor em 18 de janeiro de 1985, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 05 de fevereiro de 1985; 979 da Proclamação da República. VILSON LEITE BRAGA GOVERNADOR Carlos Alberto Pinto Mangueira SECREÇÁRIO DA ADMINISTRAÇÃO

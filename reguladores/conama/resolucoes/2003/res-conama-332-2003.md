@@ -24,13 +24,13 @@ Institui a Câmara Técnica de Assuntos Internacionais
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990, e tendo em vista o disposto em seu Regimento Interno, anexo à Portaria no 499, de 18 de dezembro de 2002225, resolve:
 
-Art 1o Instituir a Câmara Técnica de Assuntos Internacionais, com a finalidade de com- patibilizar as resoluções do CONAMA com as medidas adotadas pelos órgãos e entidades brasileiras, relativas às questões ambientais, no âmbito internacional.
+Art 1o Instituir a Câmara Técnica de Assuntos Internacionais, com a finalidade de compatibilizar as resoluções do CONAMA com as medidas adotadas pelos órgãos e entidades brasileiras, relativas às questões ambientais, no âmbito internacional.
 
 **Art. 2o** A Câmara Técnica será composta por um representante dos órgãos e entidades abaixo indicados: I - Governo Federal: a) Ministério das Relações Exteriores; b) Ministério da Defesa; II - Governos Estaduais: a) Estado de Goiás; b) Estado do Rio Grande do Sul;
 
 III - Governos Municipais: a) Municípios da Região Centro-Oeste; IV - Setor Empresarial:
 
-a) Confederação Nacional do Comércio-CNC; V - Entidades da Sociedade Civil: a) Entida- des Ambientalistas da Região Norte; 1 - SOS Amazônia - Estado do Acre. (revogado pela Resolução n°360/05 e 376/06)
+a) Confederação Nacional do Comércio-CNC; V - Entidades da Sociedade Civil: a) Entidades Ambientalistas da Região Norte; 1 - SOS Amazônia - Estado do Acre. (revogado pela Resolução n°360/05 e 376/06)
 
 **Art. 3o** A Câmara Técnica de Assuntos Internacionais será permanente.
 

@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, P.B. IBI NO 1.045, DE 10
 
 O Presidente da Assembléia fas saber que o Poder la gislativo do Bstado decreta e promilga a seguinte Leis
 
-**Art. 10** - Fica concedida a Amarentina Beserra de 84 va e aos seus filhos monores Claudio Bezerra Pinto, Claudenor de Oliveira Pinto, Maria Santana de Oliveira e Clovis de Oliveira Pia to, respectivamente, viúva e filhos do servidor publico falecido , João Pinto Sobrinho, una pensão mensal no valor de ($ 500,00 (qui- nhentos cruzeiros).
+**Art. 10** - Fica concedida a Amarentina Beserra de 84 va e aos seus filhos monores Claudio Bezerra Pinto, Claudenor de Oliveira Pinto, Maria Santana de Oliveira e Clovis de Oliveira Pia to, respectivamente, viúva e filhos do servidor publico falecido , João Pinto Sobrinho, una pensão mensal no valor de ($ 500,00 (quinhentos cruzeiros).
 
 **Parágrafo único** - A pensão referida no artigo 10, metade caberá à viúva e a outre sos menores, até que completem sua maioridade.
 

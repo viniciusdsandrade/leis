@@ -39,6 +39,6 @@ atribuições, a de orientar e dirigir os trabalhos da Secção de Bibliotéca.
 
 **Art. 52** - Dentro de sessenta ( 60 ) dias, contados da publicação desta lei, será baixado o Regiment o do Serviço de Educação Sanitária do Departamento de Saúde, dispondo sôbre a sua organização e fixando as atribuições do pessoal respectivo.
 
-Art. 6e - Esta Lei entrará em vigor a par- tir de le de janeiro de 1950.
+Art. 6e - Esta Lei entrará em vigor a partir de le de janeiro de 1950.
 
-**Art. 70** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de maio de 1950; 620 da Proclamação da Repú- blica. Case & Tiguistas Selle ¡ue tentes e de Ses
+**Art. 70** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de maio de 1950; 620 da Proclamação da República. Case & Tiguistas Selle ¡ue tentes e de Ses

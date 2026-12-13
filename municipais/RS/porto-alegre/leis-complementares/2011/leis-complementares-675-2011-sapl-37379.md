@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1024986119/201
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/37379"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2011/37379/lei_complementar_no_675.pdf"
 sha256_fonte: "86b14ded286b101822c1151f678e8a400818ee2ddac1aeaf4357958215bee2c4"
-sha256_texto: "b3d6035a8cc5a0d143de18bbe0dbde2bc66631a6bcf33b4d58a106f7c9c2084b"
+sha256_texto: "dc1c033ae71fd96546100e3b6b5841a0a6abccd9fb6c449edbb81e4a76e669b0"
 baixado_em: "2026-10-28"
 ---
 
@@ -27,7 +27,7 @@ O PREF EITO MUN ICIPAL DE PO RTO ALEGRE Faço sab er que a Câmara Municipa l ap
 
 “Art. 9º-A Fica permit ido à adotante, nos termos do inc. II do art. 3º desta Le i Complement ar, o cercame nto de áreas dest inadas ao e ntretenimento infant il.
 
-**§ 1º** A adotante fica responsá vel pela ma nute nção e pela conserv a- ção da área cercada.
+**§ 1º** A adotante fica responsá vel pela ma nute nção e pela conserv ação da área cercada.
 
 **§ 2º** Qualqu er decisão no s ent ido de atender ao disposto neste art i- go dependerá de avaliação do órgão competente do Mu nicíp io .”
 

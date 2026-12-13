@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 - 51 - quirir um terreno afim de nele ser construido um Grupo Escolar. O GOVEREADOR DO ESTADO DA PAPAIBA: Faço saber que o Poder Legislativo decreta e eu san- cioro a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a adqui- rir um terrero, ro boirro de Cruz das Armas, desta Capital, afim de rele ser construido um Grupo Escolar, no mínimo, com quatro ( 4) salas.
+**Art. 1º** - Fica o Poder Executivo autorizado a adquirir um terrero, ro boirro de Cruz das Armas, desta Capital, afim de rele ser construido um Grupo Escolar, no mínimo, com quatro ( 4) salas.
 
 **Art. 2º** - Fica, igualmente, o Poder Executivo autori zado a abrir o crédito especial de Cr$ 450.000,00 (quetrocentos e cinquenta mil cruzeiros) para ocorrer às despesas com a aquisição do terreno e construçao do prédio destinado ao Grupo Escolar.
 
@@ -31,7 +31,7 @@ LEI Nº 747 de 30 de junho de 1952 Autoriza abertura de crédito pars
 
 - 52 - construção de edificio ra cidade de Campina Grande, ra importân - cia de 0$ 800.000,00. O GOVERRADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sar- ciono a seguinte Lei:
 
-**Art. 11** - Fica o Govêrno do Estado autorizado a abrir o crédito de U$ 800.000,00 (oitocentos mil cruzeiros), para ocor- rer àr despesas de construçao de un edificio em Campina Grande , destinado à Delegacia de Polícia e à 3ª Circunscrição de Trânsito.
+**Art. 11** - Fica o Govêrno do Estado autorizado a abrir o crédito de U$ 800.000,00 (oitocentos mil cruzeiros), para ocorrer àr despesas de construçao de un edificio em Campina Grande , destinado à Delegacia de Polícia e à 3ª Circunscrição de Trânsito.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em Joño Peg 30a, 30 de junho de 1952; 641 da Proclamação da República.
 
@@ -39,6 +39,6 @@ Osías Nacre Gomes
 
 (Publicado ro "Diário Oficial" de 5.7.52). • 19 99 1 1 11 01 11 19 11
 
-LEI Nº 748, de 28 de julho de 1952. Autoriza a abertura do crédito es- pecial de 0$ 60.000,00 para reparos e limpe- za de predio.
+LEI Nº 748, de 28 de julho de 1952. Autoriza a abertura do crédito especial de 0$ 60.000,00 para reparos e limpeza de predio.
 
 O GOVERNADOR DO ESTADO DA PARAIRA:

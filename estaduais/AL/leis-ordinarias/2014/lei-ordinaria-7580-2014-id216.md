@@ -19,7 +19,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 1º** Os subsídios dos Militares, integrantes da Polícia Militar e do Corpo de Bombeiros Militar do Estado de Alagoas, já incluída a revisão anual do exercício de 2013 e 2014, realizada no mês de maio de 2014, são fixados na forma dos Anexos I a IV desta Lei.
 
-**Art. 2º** A implementação do reajuste previsto nos Anexos III e IV desta Lei condiciona- se ao atendimento dos limites estabelecidos pela Lei Complementar nº 101, de 4 de maio de 2000.
+**Art. 2º** A implementação do reajuste previsto nos Anexos III e IV desta Lei condiciona-se ao atendimento dos limites estabelecidos pela Lei Complementar nº 101, de 4 de maio de 2000.
 
 **Art. 3º** Os níveis de escalonamento na Carreira dos Militares Estaduais obedecerão os seguintes critérios:
 

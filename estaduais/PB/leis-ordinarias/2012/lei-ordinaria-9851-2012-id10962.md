@@ -33,11 +33,11 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Lei , serão direcionadas para o atendimento às gestantes atendidas no âmbito das unidades públicas de saúdc do Estado da Paraíba, bcm como as que forem atendidas em unidades de saúde mantidas por entidades filantrópicas subsidiadas com recursos oriundos do SUS, as quais visarão efetivamente:
 
-I - a prevenção e detccção quanto ao aparecimcnto dos sintomas e/ou evidências de que deles possa ocorrer a depressão pós- parto;
+I - a prevenção e detccção quanto ao aparecimcnto dos sintomas e/ou evidências de que deles possa ocorrer a depressão pós-parto;
 
 II - efetuar pesquisas visando ao diagnóstico precoce da depressão pós-parto;
 
-III - evitar ou diminuir as gravcs complicações de correntes do desconhecimento do fal o de ser pOliadora da depressão pós- parto; IV a identificação, cadastramento e acompanhamento de mulheres portadoras de depressão pós-parto;
+III - evitar ou diminuir as gravcs complicações de correntes do desconhecimento do fal o de ser pOliadora da depressão pós-parto; IV a identificação, cadastramento e acompanhamento de mulheres portadoras de depressão pós-parto;
 
 V - a conscientização de pacientes e de pessoas que desenvolvam atividades junto às unidades de saúde do E stado, quanto aos sintomas e à gravidade do problema;
 

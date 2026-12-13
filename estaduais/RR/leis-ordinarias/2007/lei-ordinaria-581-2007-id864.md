@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa apr
 
 Art Io Esta Lei dispõe sobre a instituição, implantação e gestão do Plano de Cargos, Carreiras e Remunerações da Universidade Estadual de Roraima - UERR.
 
-§ Io Os cargos da UERR ficam organizados e providos em carreiras de técnico- administrativos efetivos de nível médio e superior, de professor do magistério superior; de professor titular; e de cargos em comissão, direção, chefia ou assessoramento ou de natureza especial, conforme estabelece esta Lei e seus anexos.
+§ Io Os cargos da UERR ficam organizados e providos em carreiras de técnico-administrativos efetivos de nível médio e superior, de professor do magistério superior; de professor titular; e de cargos em comissão, direção, chefia ou assessoramento ou de natureza especial, conforme estabelece esta Lei e seus anexos.
 
 § 2o O regime jurídico dos servidores de que trata o caput deste artigo é o de natureza estatutária e, no que couber, o previsto na Lei Complementar n° 053, de 31 de dezembro de 2001, que dispõe sobre o Regime Jurídico dos ServidoresPúblicos Civis do Estado de Roraima
 
@@ -549,7 +549,7 @@ IV - participarde órgão de deliberação coletiva ou outros relacionados com a
 
 § 3o A concessão do afastamento a que se refere o item I importaráno compromisso de, ao seu retorno, o servidor permanecer, obrigatoriamente, na UERR, por tempo igual ao do afastamento, incluídas as prorrogações, sob pena de indenização de todas as despesas.
 
-§ 4o Aplica-se o disposto neste artigo ao servidor que realizar curso de pós- graduação na UERR.
+§ 4o Aplica-se o disposto neste artigo ao servidor que realizar curso de pós-graduação na UERR.
 
 § 5o O afastamento será autorizado pelo reitor, observadaa legislação vigente.
 
@@ -621,7 +621,7 @@ Art 42. Os candidatos aprovados no concurso público serão nomeados, observando
 
 Art 43. A partir da vigência desta Lei, os servidores efetivos da FESUR, quando extinta, serão enquadrados e reposicionados neste Plano, observando-se na transposição a paridade da função e do nível de escolaridade.
 
-Art 44. Fica vedado o provimento efetivo de professor e de técnicos- administrativos de nível médio e superior no exercício de 2007, permitindo-se somente a nomeação e posse de servidores até o limite das vagas estabelecidas nas tabelas I, II e III do
+Art 44. Fica vedado o provimento efetivo de professor e de técnicos-administrativos de nível médio e superior no exercício de 2007, permitindo-se somente a nomeação e posse de servidores até o limite das vagas estabelecidas nas tabelas I, II e III do
 
 Anexo I.
 

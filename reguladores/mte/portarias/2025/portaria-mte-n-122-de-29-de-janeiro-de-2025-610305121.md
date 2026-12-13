@@ -1388,7 +1388,7 @@ LUVA DE PROTEÇÃO
 
 Equipamento de Proteção Individual - EPI com características que buscam conferir proteção à mão do usuário contra riscos existentes durante a atividade que executa e dos que possam advir de acidentes ou minimizar a ação nociva de agentes externos durante o uso. Pode, adicionalmente, proteger parte do antebraço e braço.
 
-LUVA DE PROTEÇÃO PARA CORTE MANUAL DE CANA- DE-AÇÚCAR
+LUVA DE PROTEÇÃO PARA CORTE MANUAL DE CANA-DE-AÇÚCAR
 
 Luva com características que visam à proteção contra riscos existentes na atividade específica de corte manual da cana-de-açúcar e que atende a todos os requisitos deste Regulamento Técnico.
 
@@ -1915,9 +1915,9 @@ c) presença de elementos lubrificantes entre a mão e o objeto manuseado, como 
 
 d) tipo e frequência de movimentos e fadiga do trabalhador.
 
-Pelos fatores acima expostos, as luvas podem apresentar algumas características para não proporcionar um grande aumento da força de preensão por parte do trabalhador quando as utilizar, comparando- se com a força de preensão se a mão estivesse nua que, de forma exemplificativa, são:
+Pelos fatores acima expostos, as luvas podem apresentar algumas características para não proporcionar um grande aumento da força de preensão por parte do trabalhador quando as utilizar, comparando-se com a força de preensão se a mão estivesse nua que, de forma exemplificativa, são:
 
-a) o formato da luva deve se adaptar o mais fielmente possível à forma das mãos, proporcionando no nível mais elevado possível os seguintes fatores: sensibilidade tátil (capacidade de sentir o objeto quando em contato com o mesmo), destreza dos dedos, flexibilidade e liberdade de movimentos, o que pode ser obtido através da utilização de materiais com a menor espessura possível, respeitando- se a proteção e os níveis de desempenho esperados, e da disponibilização de uma gama de tamanhos suficientes para atender a todos os tamanhos de mão;
+a) o formato da luva deve se adaptar o mais fielmente possível à forma das mãos, proporcionando no nível mais elevado possível os seguintes fatores: sensibilidade tátil (capacidade de sentir o objeto quando em contato com o mesmo), destreza dos dedos, flexibilidade e liberdade de movimentos, o que pode ser obtido através da utilização de materiais com a menor espessura possível, respeitando-se a proteção e os níveis de desempenho esperados, e da disponibilização de uma gama de tamanhos suficientes para atender a todos os tamanhos de mão;
 
 b) utilização de materiais que proporcionem conforto térmico e propriedades, tais como, a permeação do suor para o ambiente;
 

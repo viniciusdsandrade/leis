@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152140
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152140/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152140"
-sha256_texto: "b4224921cda73612edf6b02f570d1cea2457245367af840e1436ad59d1674a17"
+sha256_texto: "0e200cd4b0250610d9e94edde553e216ce36310703c97414e9199a7ba730c2dd"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -64,7 +64,7 @@ FUNDAMENTOS
 
 I - na prestação de serviços ou nas operações com mercadorias com valores a
 
-receber a prazo, a parcela não vencida deverá obrigatoriamente integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional até o último mês do ano- calendário subsequente àquele em que tenha ocorrido a respectiva prestação de serviço ou operação com mercadorias;
+receber a prazo, a parcela não vencida deverá obrigatoriamente integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional até o último mês do ano-calendário subsequente àquele em que tenha ocorrido a respectiva prestação de serviço ou operação com mercadorias;
 
 II - a receita auferida e ainda não recebida deverá integrar a base de cálculo dos tributos abrangidos pelo Simples Nacional, na hipótese de:
 

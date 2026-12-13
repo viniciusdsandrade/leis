@@ -1165,7 +1165,7 @@ II - II - Laboratório de prótese dentária independente: gestão e localizaç�
 
 **Art.158.** Todo laboratório de prótese dentária deve funcionar na presença física de um responsável técnico (RT) pelo estabelecimento.
 
-**§1º** Para os Laboratórios de Prótese Dentária, admite- se que o RT seja um Técnico em Prótese Dentária, devidamente inscrito junto ao Conselho Regional de Odontologia do seu território.
+**§1º** Para os Laboratórios de Prótese Dentária, admite-se que o RT seja um Técnico em Prótese Dentária, devidamente inscrito junto ao Conselho Regional de Odontologia do seu território.
 
 **§2º** O responsável técnico deve responder por toda e qualquer atividade realizada no laboratório de prótese dentária.
 

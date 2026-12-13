@@ -61,7 +61,7 @@ VI - instalação e administração de locais para coleta;
 
 VII - promoção permanente de conscientização da população quanto ao descarte do produto;
 
-VIII - estímulo e apoio às iniciativas não- governamentais voltadas à reciclagem. bem como a outras ações ligadas às diretrizes de politica ambiental de que trata esta Lei.
+VIII - estímulo e apoio às iniciativas não-governamentais voltadas à reciclagem. bem como a outras ações ligadas às diretrizes de politica ambiental de que trata esta Lei.
 
 **Art. 6°** O Poder Executivo regulamentará a presente Lei.
 

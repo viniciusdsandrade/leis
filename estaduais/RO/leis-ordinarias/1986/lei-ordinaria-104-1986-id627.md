@@ -25,7 +25,7 @@ Art. 1- - Os limites do município de Alta Floresta D'Oeste são os seguintes: p
 
 **Art. 32** - O município de Alta Floresta D'Oeste passará a pertencer à Comarca de Rolim de Moura.
 
-**Art. 42** - A instalação do município dar- se-á com a posse do Prefeito, Vicos-Prefeito e Vereadores eleitos na forma da Lei. /ff
+**Art. 42** - A instalação do município dar-se-á com a posse do Prefeito, Vicos-Prefeito e Vereadores eleitos na forma da Lei. /ff
 
 CUV«\*> àc"> 0^ f?6 o\\* 0°
 

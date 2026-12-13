@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica reconhecida de Utilidade Pública a AÇÃO SOCIAL DIOCESANA DE PATOS, com sede na Cidade de Patos.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, •' 15 de julho de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, •' 15 de julho de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Era 7/ 07 / 1381 Apedes

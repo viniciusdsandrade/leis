@@ -87,7 +87,7 @@ XIII – avaliar o desempenho profissional de cada Procurador de Estado, inclusi
 
 I – orientar, coordenar e superintender a atuação dos Procuradores de Estado lotados na respectiva unidade e os serviços administrativos;” (NR)
 
-“Art. 24. As Procuradorias Especializadas e a Assessoria do Procurador Geral do Estado terão Assistentes de Procuradoria para assessoramento, graduados em direito e nomeados em comissão, encarregados de prestar apoio jurídico- administrativo.” (NR)
+“Art. 24. As Procuradorias Especializadas e a Assessoria do Procurador Geral do Estado terão Assistentes de Procuradoria para assessoramento, graduados em direito e nomeados em comissão, encarregados de prestar apoio jurídico-administrativo.” (NR)
 
 “Art. 28. O concurso para ingresso na carreira será realizado quando o interesse público exigir, a critério do Conselho Superior da Procuradoria Geral do Estado.” (NR)
 

@@ -23,13 +23,13 @@ Presidente - ALE/RO RECEBIDO NA DITEL Em 24 / 08 /216 Horas\_ 07 : 50 Por:
 
 Major Amarante 390 Arigolândia Porto Velho|RO.
 
-LEI N° 3.881, DE 22 DE AGOSTO DE 2016. Altera a redação do artigo 1° e revoga o Pa- rágrafo único do artigo 3° da Lei n° 3.656, de 2015, que "Institui o Dia do Policial Mili- tar e do Bombeiro Militar da Reserva Re- munerada ou Reformado, no âmbito do Es- tado de RondôniaiẠạ
+LEI N° 3.881, DE 22 DE AGOSTO DE 2016. Altera a redação do artigo 1° e revoga o Parágrafo único do artigo 3° da Lei n° 3.656, de 2015, que "Institui o Dia do Policial Militar e do Bombeiro Militar da Reserva Remunerada ou Reformado, no âmbito do Estado de RondôniaiẠạ
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°** O artigo 1° da Lei n° 3.656, de 9 de novembro de 2016, passar a vigorar com a seguinte redação: "Art. 1°. Fica instituído, no âmbito do Estado de Rondônia, o Dia do Policial Militar e do Bombeiro Militar da Reserva Remunerada ou Reformado, a ser comemorado sempre no dia 11 de fevereiro pela Polícia Militar e 26 de outubro pelo Corpo de Bombeiro Mili- tar."
+**Art. 1°** O artigo 1° da Lei n° 3.656, de 9 de novembro de 2016, passar a vigorar com a seguinte redação: "Art. 1°. Fica instituído, no âmbito do Estado de Rondônia, o Dia do Policial Militar e do Bombeiro Militar da Reserva Remunerada ou Reformado, a ser comemorado sempre no dia 11 de fevereiro pela Polícia Militar e 26 de outubro pelo Corpo de Bombeiro Militar."
 
-**Art. 2°** Fica revogado o Parágrafo único do artigo 3° da Lei n° 3.656, de 9 de no- vembro de 2015.
+**Art. 2°** Fica revogado o Parágrafo único do artigo 3° da Lei n° 3.656, de 9 de novembro de 2015.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação.
 

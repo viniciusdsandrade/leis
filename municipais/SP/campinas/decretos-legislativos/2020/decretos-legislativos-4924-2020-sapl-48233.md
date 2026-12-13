@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/48233"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48233/48233_texto_integral.pdf"
 sha256_fonte: "7bf30d0d4035b24a7f24b161b797a541e6d69db0dc062f5e5b7a621ba1a50877"
-sha256_texto: "fefdf7d6203f9f208bcd43cc966ae545c4fba83a6a014f7c546271226e7ce718"
+sha256_texto: "c65c2e4743b7d8ca8beecd75b29cb71e1f4ca5bce6d71f138562874e1996bf57"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito Gastronômico ao Restaurante Fogão Mineiro.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido Diploma de Mérito Gastronômico ao Restaurante Fogão Mi- neiro por sua contribuição ao desenvolvimento da gastronomia no município de Campinas.
+**Art. 1º** Fica concedido Diploma de Mérito Gastronômico ao Restaurante Fogão Mineiro por sua contribuição ao desenvolvimento da gastronomia no município de Campinas.
 
 **Art. 2º** Ao estabelecimento homenageado será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

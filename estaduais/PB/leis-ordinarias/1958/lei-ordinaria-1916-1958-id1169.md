@@ -23,10 +23,10 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Fica reconhecido de utilidade publica o Centro Social "D. Vital", do Curato de Bayeux, do Município de Santa Rita.
 
-**Art. 22** - Fica o Governo autorizado a conceder à Socieda- de referida no artigo anterior, a subvenção anual, até @$ 200.000,00 (duzentos mil cruzeiros) e um auxílio de igual importância.
+**Art. 22** - Fica o Governo autorizado a conceder à Sociedade referida no artigo anterior, a subvenção anual, até @$ 200.000,00 (duzentos mil cruzeiros) e um auxílio de igual importância.
 
-**Art. 31** - Para atender às despesas decorrentes desta Lei, fica, ainda, o Chefe do Executivo autorizado a abrir, no presente e- xercício, o crédito especial ate a importância de @$ 100.000,00 (cem mil cruzeiros).
+**Art. 31** - Para atender às despesas decorrentes desta Lei, fica, ainda, o Chefe do Executivo autorizado a abrir, no presente exercício, o crédito especial ate a importância de @$ 100.000,00 (cem mil cruzeiros).
 
-**Art. 42** - Esta Lei entrara en vigor na data de sua publi- cação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 17 de Dezembro de 1958, 702 da Proclamação da República
+**Art. 42** - Esta Lei entrara en vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 17 de Dezembro de 1958, 702 da Proclamação da República
 
 PUBLICADO NO D.C. DESTA LATA ef Em 20/ 12 / 1958

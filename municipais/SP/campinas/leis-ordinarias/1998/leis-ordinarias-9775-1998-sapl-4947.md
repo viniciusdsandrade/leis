@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/4947"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1998/4947/4947_texto_integral.pdf"
 sha256_fonte: "5ef11a9c285e0ddd62d849d0bfab10858480dffb41f7f4e9accc83b313b806e7"
-sha256_texto: "6ae0f7b665db193686985a54c9ac3b7e6fc569c965aba286be8197661da70db0"
+sha256_texto: "04c6fd34c62cfdccee00f66cfdb47ea3b793c5f040d47ded716351485f0ab74a"
 baixado_em: "2026-10-30"
 ---
 
@@ -53,7 +53,7 @@ XII - Todos os lotes de frente para a Avenida Arymana, dos Quarteirões de Códi
 
 XIII - Todos os lotes de frente para a Avenida Martinho Lutero, dos Quarteirões de Código Cartográfico n° 1462, 1454, 1455, 1467, 1469, 1260, 1282, 2104, 1274, 1251, 1459, 1447, 1445 e 1444 da PRC n° 3364.
 
-**Parágrafo único** - As glebas com frente para as vias mencionadas no caput deste artigo permanecem com o zoneamento estabelecido pela Lei n° 6.031/88, podendo, no ato do cadastramento ou solicitação de diretrizes, ter o respectivo zoneamento confirmado por ato do Poder Executivo ou revisto mediante lei, tendo- se em conta os usos predominantes adotados em áreas envoltórias.
+**Parágrafo único** - As glebas com frente para as vias mencionadas no caput deste artigo permanecem com o zoneamento estabelecido pela Lei n° 6.031/88, podendo, no ato do cadastramento ou solicitação de diretrizes, ter o respectivo zoneamento confirmado por ato do Poder Executivo ou revisto mediante lei, tendo-se em conta os usos predominantes adotados em áreas envoltórias.
 
 **Artigo 2o** - A delimitação gráfica das áreas referidas no artigo anterior se encontram nas plantas anexas, constantes de fls. 333, 335, 336, 3341, 3342, 3343, 3344, 3362, 3364, 3451 e que passam a fazer parte integrante desta lei.
 

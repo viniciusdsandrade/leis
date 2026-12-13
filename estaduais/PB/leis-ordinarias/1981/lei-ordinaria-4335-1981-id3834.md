@@ -21,7 +21,7 @@ LEI N.° 4.335 dezembro Dispõe sobre a prevenção e controle da poluição amb
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - A atividade preventiva, fiscalizadora e re pressiva no Estado, na defesa dos recursos ambientais, será exercida pelo Conselho de Proteção Ambiental, pela Superintendência de Adminis- tração do Meio Ambiente e dos Recursos Hídricos da Paraíba - SUDEMA-PB. CAPITULO I Da Poluição
+**Art. 19** - A atividade preventiva, fiscalizadora e re pressiva no Estado, na defesa dos recursos ambientais, será exercida pelo Conselho de Proteção Ambiental, pela Superintendência de Administração do Meio Ambiente e dos Recursos Hídricos da Paraíba - SUDEMA-PB. CAPITULO I Da Poluição
 
 **Art. 2°** - Para os fins previstos nesta lei, entende- -se por:
 
@@ -43,15 +43,15 @@ d) afetem as condições estéticas ou sanitárias do meio ambiente;
 
 e) lancem matéria ou energia em desacordo com os padrões ambientais estabelecidos.
 
-II - meio ambiente, o conjunto de condições, leis, influências e interações de ordem física, química e bio- lógica, que permite, abriga e rege a vida em todas as suas for mas;
+II - meio ambiente, o conjunto de condições, leis, influências e interações de ordem física, química e biológica, que permite, abriga e rege a vida em todas as suas for mas;
 
-III - fonte poluidora, pessoa física ou jurídi- ca, de direito público ou privado, responsável, direta ou indi retamente, por atividades causadoras da degradação ambiental;
+III - fonte poluidora, pessoa física ou jurídica, de direito público ou privado, responsável, direta ou indi retamente, por atividades causadoras da degradação ambiental;
 
-IV - recursos ambientais, a atmosfera, as aguas interiores ou costeiras, superficiais ou subterrâneas, os es- tuários, o solo, o subsolo e os elementos da biosfera.
+IV - recursos ambientais, a atmosfera, as aguas interiores ou costeiras, superficiais ou subterrâneas, os estuários, o solo, o subsolo e os elementos da biosfera.
 
 Parágrafo Único - Considera-se degradação da qualidade ambiental a alteração adversa das caracteristicas do meio ambiente.
 
-**Art. 3º** - Os resíduos líquidos, sólidos, ga - sosos, ou em qualquer estado de agregação da matéria, proveni- entes de estabelecimentos ou atividades industriais, comerciais, agropecuárias, domésticas, públicas, recreativas, exercidas no Estado da Paraíba, só poderão ser despejados nos recursos ambi entais se não causarem ou tenderem a causar degradação da qua- lidade ambiental.
+**Art. 3º** - Os resíduos líquidos, sólidos, ga - sosos, ou em qualquer estado de agregação da matéria, provenientes de estabelecimentos ou atividades industriais, comerciais, agropecuárias, domésticas, públicas, recreativas, exercidas no Estado da Paraíba, só poderão ser despejados nos recursos ambi entais se não causarem ou tenderem a causar degradação da qualidade ambiental.
 
 **§ 1º** - Os resíduos de que trata o "caput", so mente serão lançados com prévia autorização do Conselho de Pro teção Ambiental - COPAM, após parecer técnico da Superintendên cia de Administração do Meio Ambiente e dos Recursos Hidricos da Paraíba - SUDEMA-PB.
 
@@ -65,7 +65,7 @@ reta ou indiretamente, através de quaisquer meios de lançamen to, inclusive a 
 
 #### CAPÍTULO II Da Política Estadual do Meio Ambiente
 
-**Art. 4°** - A política do meio ambiente compreen derá o conjunto de diretrizes administrativas, normas e instru- ções técnicas destinadas a fixar a ação governamental no campo de utilização e manejo racional dos recursos ambientais, visan- do à preservação e ao controle da degradação da qualidade ambi- ental.
+**Art. 4°** - A política do meio ambiente compreen derá o conjunto de diretrizes administrativas, normas e instruções técnicas destinadas a fixar a ação governamental no campo de utilização e manejo racional dos recursos ambientais, visando à preservação e ao controle da degradação da qualidade ambiental.
 
 **Art. 5º** - Compete à Secretaria de Estado de Energia e Recursos Minerais coordenar a política estadual do meio ambiente. CAPITULO III Dos Orgãos de Prevenção e Controle da Poluição
 
@@ -83,9 +83,9 @@ LEI N° 4.335 trole da poluição, à proteção e à utilização adequada dos 
 
 III - autorizar a operação de estabelecimentos e atividades utilizadoras de recursos ambientais, considerados efe tiva ou potencialmente, poluidoras;
 
-IV - aprovar diretrizes, normas e instruções ne- cessarias ao controle dos recursos ambientais.
+IV - aprovar diretrizes, normas e instruções necessarias ao controle dos recursos ambientais.
 
-V - proporcionar assistência científica, tecno- lógica e creditícia às indústrias, a fim de transformar os resí- duos poluentes em matérias primas proveitosas ou adubo orgânico. Parágrafo Unico - O COPAM utilizará os recursos técnicos da SUDEMA para exercer suas funções.
+V - proporcionar assistência científica, tecnológica e creditícia às indústrias, a fim de transformar os resíduos poluentes em matérias primas proveitosas ou adubo orgânico. Parágrafo Unico - O COPAM utilizará os recursos técnicos da SUDEMA para exercer suas funções.
 
 **Art. 89** - A SUDEMA atuará como órgão técnico e executor da política estadual do meio ambiente, competindo-lhe:
 
@@ -97,7 +97,7 @@ III - sugerir ao COPAM as medidas necessarias ao controle da poluição e à pro
 
 IV - exercer, em nome do COPAM a fiscalização do cumprimento da legislação federal e estadual atinentes ao contro ambientais le da poluição e à utilização racional dos recursos no território do Estado;
 
-V - incentivar os municípios a adotar providên- cias que racionalizem o desenvolvimento e a expressão urbana den tro de limites que garantam a manutenção de condições ecologicas . imprescindiveis ao bem estar da população;
+V - incentivar os municípios a adotar providências que racionalizem o desenvolvimento e a expressão urbana den tro de limites que garantam a manutenção de condições ecologicas . imprescindiveis ao bem estar da população;
 
 fl.5.
 
@@ -109,17 +109,17 @@ VI - delimitar zonas de reservas biolõgicas e florestais para proteção às es
 
 **Art. 9°** - O COPAM e a SUDEMA, na forma do Capi tulo III, exercerão o controle sobre as fontes poluidoras, fazen do observar o que dispõe a presente lei e atos complementares.
 
-**Art. 10** - As fontes poluidoras, ficam obriga- das a registrar na SUDEMA e a requerer autorização do COPAM pa- ra operação ou funcionamento das suas atividades consideradas efetiva ou potencialmente poluidoras.
+**Art. 10** - As fontes poluidoras, ficam obrigadas a registrar na SUDEMA e a requerer autorização do COPAM para operação ou funcionamento das suas atividades consideradas efetiva ou potencialmente poluidoras.
 
 **Art. 11** - As fontes potencialmente poluidoras que vierem a se instalar no território do Estado, cujas ativida des possam ser causadoras de degradação ambiental, ficam obriga das a, sob pena de responsabilidade:
 
 I - submeter à aprovação da SUDEMA, anterior - mente a sua construção ou implantação, os projetos, planos e da dos característicos relacionados à poluição;
 
-II - obter prévia autorização do COPAM para ope ração ou funcionamento de suas instalações ou atividades consi- deradas.
+II - obter prévia autorização do COPAM para ope ração ou funcionamento de suas instalações ou atividades consideradas.
 
 **Art. 12** - A enumeração das fontes poluidoras ou potencialmente poluidoras referidas neste Capítulo será fixa da em regulamento. CAPITULO V Das Penalidades
 
-**Art. 13** - Sem prejuízo das penalidades defini- das na legislação federal, o não cumprimento das medidas desti- . nadas à preservação ou correção dos Inconvenientes e danos cau-
+**Art. 13** - Sem prejuízo das penalidades definidas na legislação federal, o não cumprimento das medidas desti- . nadas à preservação ou correção dos Inconvenientes e danos cau-
 
 f1.6.
 
@@ -167,12 +167,12 @@ V - incentivar os municípios a adotar providências que racionalizem o desenvol
 
 **Art. 13** - .
 
-**§ 4º** - A suspensão de instalação que contrarie a legis lação sobre prevenção e controle da poluição será aplicada pelo Governador do Estado por proposta do Secretário de Estado de Energia e Recursos Mine- rais ........... ....... PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 16 de dezembro de 1981; 93º da Proclamação da República. Tarcisio de Miranda Burity Governsaor Marcelo de Figueiredo Lopes Sec. de Energia e Recursos Minerais Geraldo Vedeiros Secretario das Finanças PUBLICADO NO D.O. DE 18.12.31 REPUBLICADO POR INCORREÇÃO
+**§ 4º** - A suspensão de instalação que contrarie a legis lação sobre prevenção e controle da poluição será aplicada pelo Governador do Estado por proposta do Secretário de Estado de Energia e Recursos Minerais ........... ....... PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 16 de dezembro de 1981; 93º da Proclamação da República. Tarcisio de Miranda Burity Governsaor Marcelo de Figueiredo Lopes Sec. de Energia e Recursos Minerais Geraldo Vedeiros Secretario das Finanças PUBLICADO NO D.O. DE 18.12.31 REPUBLICADO POR INCORREÇÃO
 
 ESTADO DA PARAIBA GABINETE DO GOVERNADOR
 
 LEI NQ 4.335, de 16 de dezembro de 1981 Dispõe sobre a prevenção e contro le da poluição ambiental e estabelece normas disciplinadoras da espécie.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 15** - O produto de arrecadação das multas, bem assim, da indenização dos custos decorrentes de prestação de artigo serviços serão aplicados de acordo com o disposto no 59, da Lei n° 4.033, de 20.12.78. REPUBLICADO POR INCORREÇÃO D.O. de 18.12.1981

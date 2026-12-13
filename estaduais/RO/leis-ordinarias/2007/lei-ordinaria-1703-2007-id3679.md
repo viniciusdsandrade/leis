@@ -21,6 +21,6 @@ LEI Nº1703 , DE 9 DE JANEIRO DE 2007. Declara de utilidade pública a Associaç
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Fica declarada de utilidade pública a Associação Rádio Comunitária Educativa Verde Ama- zônia - FM, com sede na cidade de Ariquemes.
+**Art. 1°.** Fica declarada de utilidade pública a Associação Rádio Comunitária Educativa Verde Amazônia - FM, com sede na cidade de Ariquemes.
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 9 de janeiro de 2007, 119° da República. IVO NARCISO CARIO Governador

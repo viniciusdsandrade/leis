@@ -93,7 +93,7 @@ XXVIII - resíduo de serviço de saúde: é todo o resíduo que apresenta risco 
 
 XXIX - notificação: é o ato administrativo formulado por escrito, através do qual se dá conheci mento à parte de providência ou medida que a ela incumbe realizar.
 
-**Art. 2o** A SEDAM no exercício de sua competência de controle ambiental, expedirá os seguintes a- tos administrativos:
+**Art. 2o** A SEDAM no exercício de sua competência de controle ambiental, expedirá os seguintes atos administrativos:
 
 I - Licença Prévia (LP) - concedida na fase preliminar do planejamento do empreendimento ou ati vidade aprovando sua localização e concepção, atestando a viabilidade ambiental e estabelecendo os re quisitos básicos e condicionantes, a serem atendidos nas próximas fases de sua implementação;
 
@@ -101,7 +101,7 @@ II - Licença de Instalação (LI) - autoriza a instalação do empreendimento o
 
 III - Licença de Operação (LO) - autoriza a operação da atividade ou empreendimento, após a veri ficação do efetivo cumprimento do que consta das licenças anteriores, com as medidas de controle ambi entais e condicionantes determinados para a operação.
 
-§ Io Os atos administrativos expedidos pela SEDAM são tr/ansfenveis e, deverão ser mantidos, o- brigatoriamente, no local de operação do empreendimento, atividade/ou cora.
+§ Io Os atos administrativos expedidos pela SEDAM são tr/ansfenveis e, deverão ser mantidos, obrigatoriamente, no local de operação do empreendimento, atividade/ou cora.
 
 § 2o Ocorrendo alteração da Razão Social ou dos Estatutos da empresa ou alienação do imóvel, a SEDAM deverá ser imediata e formalmente comunicada pelo empreendedor, a fim de receber instruções para regularização.
 
@@ -185,7 +185,7 @@ CAPÍTULO n DO CONTROLE DE RESÍDUOS SÓLIDOS
 
 **Art. 15.** Somente será tolerada a acumulação temporária de resíduos sólidos na fonte geradora ou em outros locais, desde que autorizada pela SEDAjS
 
-**Art. 16.** A destinação de resíduos gerados por atividades comerciais ou industriais, passíveis de rea- proveitamento e reciclagem é de responsabilidade do gerador, devendo solicitar autorização prévia à SEDAM.
+**Art. 16.** A destinação de resíduos gerados por atividades comerciais ou industriais, passíveis de reaproveitamento e reciclagem é de responsabilidade do gerador, devendo solicitar autorização prévia à SEDAM.
 
 **Art. 17.** Não é permitido a queima a céu aberto de qualquer tipo de resíduo.
 
@@ -365,7 +365,7 @@ VIII - ocorrência de queima.
 
 **Art. 46.** Responde pela infração quem por ação ou omissão lhe deu causa, ou concorreu para sua prática, ou dela se beneficiou.
 
-**Art. 47.** Na hipótese de o infrator estar em lugar incerto ou não sabido, a notificação far-se-á por e- dital, com prazo de 15 (quinze) dias a partir de sua publicação, para cumprimento da obrigação.
+**Art. 47.** Na hipótese de o infrator estar em lugar incerto ou não sabido, a notificação far-se-á por edital, com prazo de 15 (quinze) dias a partir de sua publicação, para cumprimento da obrigação.
 
 **Art. 48.** Pela gravidade do fato ou persistindo a situação proibida ou vedada por esta Lei, será lavra do o auto de infração, no qual se assinalará a irregularidade constatada e a sanção prevista.
 
@@ -599,7 +599,7 @@ w b) detalhamento do tratamento; e
 
 c) disposição final do resíduo;
 
-II - Plano de Controle Ambiental, contendo o monitoramento das águas superficiais, das águas resi- duárias, do ar e de ruído.
+II - Plano de Controle Ambiental, contendo o monitoramento das águas superficiais, das águas residuárias, do ar e de ruído.
 
 **Art. 71.** Para outros sistemas de disposição final de resíduos sólidos, considerar as normas da ABNT:
 
@@ -911,7 +911,7 @@ II - ser instalados por autoridades estaduais ou municipais para uso público, s
 
 § T Não podem ser instalados incineradores de resíduos sólidos em edificações residenciais, co merciais e de prestação de serviços.
 
-§ 8o Nos planos ou projetos de destinação final de resíduos sólidos devem ser incentivadas as solu w ções conjuntas para grupos de municípios, bem como soluções que importem em reciclagem e reaprovei- tamento racionais dos resíduos.
+§ 8o Nos planos ou projetos de destinação final de resíduos sólidos devem ser incentivadas as solu w ções conjuntas para grupos de municípios, bem como soluções que importem em reciclagem e reaproveitamento racionais dos resíduos.
 
 **Art. 86.** Caberá à SEDAM, a aplicação e fiscalização, para o fiel cumprimento desta Lei e das nor mas dela decorrentes.
 

@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 ASSEMBLEIA LEGISLATIVA
 
-LEI N° 1220, DE 22 DE SETEMBRO DE 2003. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Proje- to de Lei que "Estabelece a Política Estadual de Reciclagem de Materiais e dá outras providências". A Assembléia Legislativa do Estado de Rondônia manteve e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+LEI N° 1220, DE 22 DE SETEMBRO DE 2003. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Estabelece a Política Estadual de Reciclagem de Materiais e dá outras providências". A Assembléia Legislativa do Estado de Rondônia manteve e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°** A política estadual de reciclagem de materiais tem o objetivo de incentivar o uso, a co- mercialização e a industrialização de materiais recicláveis, tais como: 1 - papel usado, aparas de papel e papelão;
+**Art. 1°** A política estadual de reciclagem de materiais tem o objetivo de incentivar o uso, a comercialização e a industrialização de materiais recicláveis, tais como: 1 - papel usado, aparas de papel e papelão;
 
 II - sucatas de metais ferrosos e não ferrosos;
 
@@ -35,7 +35,7 @@ VII - outros materiais.
 
 **Art. 2°** Compete ao Poder Executivo, para a consecução da política de que trata esta Lei:
 
-I - apoiar a criação de centros de prestação de serviços e de comercialização, distribuição e arma- zenagem de materiais recicláveis;
+I - apoiar a criação de centros de prestação de serviços e de comercialização, distribuição e armazenagem de materiais recicláveis;
 
 II - incentivar a criação de distritos industriais voltados para a indústria de materiais recicláveis;
 
@@ -49,10 +49,10 @@ Diário Oficial 1°5319 do dia 2319103Śł Publicado n1°
 
 ASSEMBLÉIA LEGISLATIVA
 
-VI - promover, em articulação com os municípios, campanhas de incentivos à realização de cole- tas seletivas de lixo.
+VI - promover, em articulação com os municípios, campanhas de incentivos à realização de coletas seletivas de lixo.
 
-**Art. 3°** Os benefícios de que trata esta Lei serão concedidos exclusivamente aos usuários, produto- res e comerciantes cadastrados na Secretaria de Estado do Meio Ambiente - SEDAM, responsável pela coordenação e implantação dos objetivos previstos no artigo 2° desta Lei.
+**Art. 3°** Os benefícios de que trata esta Lei serão concedidos exclusivamente aos usuários, produtores e comerciantes cadastrados na Secretaria de Estado do Meio Ambiente - SEDAM, responsável pela coordenação e implantação dos objetivos previstos no artigo 2° desta Lei.
 
-**Art. 4°** Esta Lei será regulamentada no prazo de 90 (noventa) dias, contados a partir de sua publi- cação.
+**Art. 4°** Esta Lei será regulamentada no prazo de 90 (noventa) dias, contados a partir de sua publicação.
 
 **Art. 5°** Esta Lei entra em vigor na data de sua publicação. ASSEMBLÉIA LEGISLATIVA, 22 de solembro de 2003. Carlão de Oliveira

@@ -23,9 +23,9 @@ Reconhece de Utilidade Pública a Associa- ç;c:o Co~nuni tária I<1ariana, e d�
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a Asso- ciação Comunitária Mariana, com sede na Cidade de Lastro, Estado da Pa- raiba.
+**Art. 19** - Fica reconhecida de Utilidade Pública a Associação Comunitária Mariana, com sede na Cidade de Lastro, Estado da Paraiba.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua pu- blicação.
+**Art. 29** - Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 39** - Ficam revogadas as disposições em contrário.
 

@@ -21,7 +21,7 @@ LEI N.° 4.840 , de 08 de julho Reconhece de Utilidade Pú blica a Associação 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de Utilidade Pública a As- sociação dos Moradores do Conjunto Ernani Satyro - AMES, com sede e fo- ro nesta Capital.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação dos Moradores do Conjunto Ernani Satyro - AMES, com sede e foro nesta Capital.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de julho de 1986; 989 da Proclamação da República.
 

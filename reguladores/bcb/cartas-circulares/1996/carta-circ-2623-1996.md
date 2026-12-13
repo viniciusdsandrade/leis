@@ -18,47 +18,47 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002623
 
-Altera procedimentos para registro de capitais estrangeiros aplicados em So- ciedades de Investimento - Capital Es- trangeiro (SICE), em Fundos de Investi- mento - Capital Estrangeiro (FICE) e em Carteiras de Titulos e Valores Mobilia- rios mantidas no Pais por entidades de investimento coletivo estrangeiras, de que tratam os Decretos-Leis n.s 1.986, de 28.12.82 e 2.285, de 23.07.86.
+Altera procedimentos para registro de capitais estrangeiros aplicados em Sociedades de Investimento - Capital Estrangeiro (SICE), em Fundos de Investimento - Capital Estrangeiro (FICE) e em Carteiras de Titulos e Valores Mobiliarios mantidas no Pais por entidades de investimento coletivo estrangeiras, de que tratam os Decretos-Leis n.s 1.986, de 28.12.82 e 2.285, de 23.07.86.
 
-Tendo em vista os termos dos Regulamentos aprovados pela Resolucao n. 1.289, de 20.03.87, comunicamos que doravante devem ser observados os seguintes procedimentos para registro de capitais estrangeiros aplicados em Sociedades de Investimento - Capital Es- trangeiro (SICE), em Fundos de Investimento - Capital Estrangeiro (FICE) e em Carteiras de Titulos e Valores Mobiliarios mantidas no Pais por entidades de investimento coletivo estrangeiras, de que tra- tam os Decretos-Leis n.s 1.986, de 28.12.82 e 2.285, de 23.07.86.
+Tendo em vista os termos dos Regulamentos aprovados pela Resolucao n. 1.289, de 20.03.87, comunicamos que doravante devem ser observados os seguintes procedimentos para registro de capitais estrangeiros aplicados em Sociedades de Investimento - Capital Estrangeiro (SICE), em Fundos de Investimento - Capital Estrangeiro (FICE) e em Carteiras de Titulos e Valores Mobiliarios mantidas no Pais por entidades de investimento coletivo estrangeiras, de que tratam os Decretos-Leis n.s 1.986, de 28.12.82 e 2.285, de 23.07.86.
 
-2. A Instituicao Administradora da carteira de titulos e valores mobiliarios da SICE, do FICE ou da Carteira de Titulos e Va- lores Mobiliarios, de acordo com os prazos estabelecidos nos respec- tivos Regulamentos, deve solicitar o registro a Delegacia Regional do Banco Central do Brasil a que estiver jurisdicionada, nos seguintes casos:
+2. A Instituicao Administradora da carteira de titulos e valores mobiliarios da SICE, do FICE ou da Carteira de Titulos e Valores Mobiliarios, de acordo com os prazos estabelecidos nos respectivos Regulamentos, deve solicitar o registro a Delegacia Regional do Banco Central do Brasil a que estiver jurisdicionada, nos seguintes casos:
 
 I - ingresso da primeira parcela do investimento;
 
-II - transferencias de acoes ou quotas entre investi- dores estrangeiros, assim como substituicao de agente fiduciario, no caso dos Fundos de Investimento.
+II - transferencias de acoes ou quotas entre investidores estrangeiros, assim como substituicao de agente fiduciario, no caso dos Fundos de Investimento.
 
-3. Os mencionados registros devem ser solicitados median- te apresentacao de:
+3. Os mencionados registros devem ser solicitados mediante apresentacao de:
 
-I - nos casos de aplicacoes em Sociedades de Investi- mento - Capital Estrangeiro:
+I - nos casos de aplicacoes em Sociedades de Investimento - Capital Estrangeiro:
 
 a) modelos anexos n.s 1 e 2, devidamente preenchidos, caracteristicas do(s) contrato(s) de cambio, autorizacao da Comissao de Valores Mobiliarios (CVM), onde conste o valor maximo de captacao autorizado e copia do Regulamento da Sociedade;
 
-b) modelo anexo n. 2, devidamente preenchido, e ori- ginal do Certificado de Registro - CR, para atualizacao, quando se tratar de transferencia de acoes;
+b) modelo anexo n. 2, devidamente preenchido, e original do Certificado de Registro - CR, para atualizacao, quando se tratar de transferencia de acoes;
 
 II - nos casos de aplicacoes em Fundos de Investimento - Capital Estrangeiro:
 
-a) modelos anexos n.s 3 e 4, devidamente preenchidos, caracteristicas do(s) contrato(s) de cambio, regulamento do Fundo e autorizacao concedida pela CVM para constituicao do Fundo, onde cons- te o valor maximo de captacao;
+a) modelos anexos n.s 3 e 4, devidamente preenchidos, caracteristicas do(s) contrato(s) de cambio, regulamento do Fundo e autorizacao concedida pela CVM para constituicao do Fundo, onde conste o valor maximo de captacao;
 
-b) original do CR a ser alterado, quando se tratar de transferencia de quotas, sempre que o Certificado estiver em nome do investidor e nao do agente fiduciario, ou quando da substituicao des- te;
+b) original do CR a ser alterado, quando se tratar de transferencia de quotas, sempre que o Certificado estiver em nome do investidor e nao do agente fiduciario, ou quando da substituicao deste;
 
-III - nos casos de aplicacoes em Carteira de Titulos e Valores Mobiliarios, modelo anexo n. 5, devidamente preenchido, ca- racteristicas do(s) contrato(s) de cambio, regulamento da Carteira e autorizacao concedida pela CVM.
+III - nos casos de aplicacoes em Carteira de Titulos e Valores Mobiliarios, modelo anexo n. 5, devidamente preenchido, caracteristicas do(s) contrato(s) de cambio, regulamento da Carteira e autorizacao concedida pela CVM.
 
 4. O registro de que trata o item 2-I deve ser efetuado no valor e na moeda estrangeira efetivamente ingressada no Pais.
 
-5. Os registros subsequentes de novos investimentos e das transferencias para o exterior devem ser realizados de forma escritu- ral, via Sistema de Informacoes Banco Central - SISBACEN, por ocasiao das respectivas contratacoes de cambio.
+5. Os registros subsequentes de novos investimentos e das transferencias para o exterior devem ser realizados de forma escritural, via Sistema de Informacoes Banco Central - SISBACEN, por ocasiao das respectivas contratacoes de cambio.
 
 6. Para fins do disposto no paragrafo precedente, o banco interveniente na operacao de cambio deve, obrigatoriamente, informar, no campo proprio do contrato de cambio, o numero do CR relativo ao investimento inicial.
 
-7. A Instituicao Administradora deve, mensalmente, do 10. ate o 15. dia util do mes subsequente, apresentar (via Correio Ele- tronico, na forma do modelo anexo n. 6) demonstrativo de movimentacao da carteira a dependencia do Banco Central que emitiu o CR, no que diz respeito aos ingressos de investimentos no Pais e a quaisquer re- messas ao exterior.
+7. A Instituicao Administradora deve, mensalmente, do 10. ate o 15. dia util do mes subsequente, apresentar (via Correio Eletronico, na forma do modelo anexo n. 6) demonstrativo de movimentacao da carteira a dependencia do Banco Central que emitiu o CR, no que diz respeito aos ingressos de investimentos no Pais e a quaisquer remessas ao exterior.
 
-8. A Instituicao Administradora deve apresentar a Delega- cia Regional a que estiver jurisdicionada, no prazo de 30 (trinta) dias, a contar da data desta Carta-Circular, CR ja emitido ao amparo dos Regulamentos Anexos I a III a Resolucao n. 1.289/87, para substi- tuicao com adocao da nova sistematica.
+8. A Instituicao Administradora deve apresentar a Delegacia Regional a que estiver jurisdicionada, no prazo de 30 (trinta) dias, a contar da data desta Carta-Circular, CR ja emitido ao amparo dos Regulamentos Anexos I a III a Resolucao n. 1.289/87, para substi- tuicao com adocao da nova sistematica.
 
-9. A nao observancia das disposicoes desta Carta- Circular e das condicoes de registro constantes do respectivo Certi- ficado implica na sua automatica suspensao na rede SISBACEN, ficando vedadas, em consequencia, remessas a qualquer titulo ao exterior.
+9. A nao observancia das disposicoes desta Carta- Circular e das condicoes de registro constantes do respectivo Certificado implica na sua automatica suspensao na rede SISBACEN, ficando vedadas, em consequencia, remessas a qualquer titulo ao exterior.
 
 10. Ficam mantidas as disposicoes da Carta-Circular n. 1.620, de 11.05.87, para os investimentos de que trata o artigo 11 do Regulamento anexo a Resolucao n. 1.460, de 01.02.88.
 
-11. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+11. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 14 de fevereiro de 1996.
 
@@ -94,7 +94,7 @@ Ao Banco Central do Brasil Delegacia Regional em ...
 
 Ref.: Pedido de Registro de Capital Estrangeiro Sociedade de Investimento - Ficha Individual Resolucao n. 1.289/87 - Anexo I
 
-Em cumprimento ao disposto na Carta-Circular n. 2.623, de 14.02.96, solicitamos o registro de capital estrangeiro abaixo es- pecificado:
+Em cumprimento ao disposto na Carta-Circular n. 2.623, de 14.02.96, solicitamos o registro de capital estrangeiro abaixo especificado:
 
 I - Do Investidor Nome: Endereco: Natureza Juridica:
 
@@ -142,7 +142,7 @@ Ao Banco Central do Brasil Delegacia Regional em ...
 
 Ref.: Pedido de Registro de Capital Estrangeiro Fundo de Investimento - Ficha Individual Resolucao n. 1.289/87 - Anexo II
 
-Em cumprimento ao disposto na Carta-Circular n. 2.623, de 14.02.96, solicitamos o registro de capital estrangeiro abaixo es- pecificado:
+Em cumprimento ao disposto na Carta-Circular n. 2.623, de 14.02.96, solicitamos o registro de capital estrangeiro abaixo especificado:
 
 I - Do Investidor/Agente Fiduciario
 
@@ -172,9 +172,9 @@ ANEXO 05 A CARTA-CIRCULAR N. 2.623, de 14.02.96 (local e data)
 
 Ao Banco Central do Brasil Delegacia Regional em ...
 
-Ref.: Pedido de Registro de Capital Estrangeiro Carteira de Titulos de Valores Mobiliarios - Fi- cha Individual Resolucao n. 1.289/87 - Anexo III
+Ref.: Pedido de Registro de Capital Estrangeiro Carteira de Titulos de Valores Mobiliarios - Ficha Individual Resolucao n. 1.289/87 - Anexo III
 
-Em cumprimento ao disposto na Carta-Circular n. 2.623, de 14.02.96, solicitamos o registro de capital estrangeiro abaixo es- pecificado:
+Em cumprimento ao disposto na Carta-Circular n. 2.623, de 14.02.96, solicitamos o registro de capital estrangeiro abaixo especificado:
 
 I - Do Investidor Nome: Endereco: Natureza Juridica:
 
@@ -238,6 +238,6 @@ III - O Patrimonio Liquido (PL) e o valor de cada acao/quota devem corresponder 
 
 IV - Ocorrendo transferencias em moeda nacional ao amparo da Circular n. 2.409, de 02.03.94, relacionar as operacoes e respectivos valores, com identificacao do banco operador, praca, n. de referencia da operacao cadastrada no sistema PCAM300, data da transferencia, sem efetuar a conversao do seu valor em moeda estrangeira.
 
-V - Firmar declaracao nos seguintes termos: "Declaramos sob as penas da lei que as informacoes acima es- tao corretas e completas, inexistindo quaisquer outras re- messas do/para o exterior ao amparo do presente Certificado de Registro".
+V - Firmar declaracao nos seguintes termos: "Declaramos sob as penas da lei que as informacoes acima estao corretas e completas, inexistindo quaisquer outras remessas do/para o exterior ao amparo do presente Certificado de Registro".
 
 VI) Identificacao de dois signatarios da mensagem.

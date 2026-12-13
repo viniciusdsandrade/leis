@@ -1462,7 +1462,7 @@ Valor Aprovado: R$ 783.402,84
 
 Prazo de Captação: 07/05/2026 à 31/12/2026
 
-Resumo do Projeto: Simpósio Internacional de Escultores Land Art, com participação de artistas sul- americanos e de outros continentes, tendo como matéria prima principal ramos e galhos de videiras e elementos naturais da região, resultando na criação de 6 obras originais de Land Art. Com realização na Fazenda Bom Retiro, localizada em Bom Retiro/SC.
+Resumo do Projeto: Simpósio Internacional de Escultores Land Art, com participação de artistas sul-americanos e de outros continentes, tendo como matéria prima principal ramos e galhos de videiras e elementos naturais da região, resultando na criação de 6 obras originais de Land Art. Com realização na Fazenda Bom Retiro, localizada em Bom Retiro/SC.
 
 ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )
 

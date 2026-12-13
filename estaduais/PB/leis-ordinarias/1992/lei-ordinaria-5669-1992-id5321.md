@@ -17,7 +17,7 @@ li GOVERNO DA PARA1BA
 
 LEI N.º 5.669 , de 16 de n<!ivembro de 1992
 
-Autoriza a abertura de crédito espe- cial destinad o às despesa s com a rea- bertura do PARAIBAN - Banco do Estado da Paraíba S/A e dá outras providê n- cias.
+Autoriza a abertura de crédito especial destinad o às despesa s com a reabertura do PARAIBAN - Banco do Estado da Paraíba S/A e dá outras providê n- cias.
 
 O GOVERNADOR DO ESTADO DA PARA1B A: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -25,15 +25,15 @@ Art. lQ - Fica o Poder Executiv o autoriza do a abrir crédito especia l, no or�
 
 I - informa tização do PARAIBAN;
 
-II - adequaçã o das instalaç ões físicas das agên- cias;
+II - adequaçã o das instalaç ões físicas das agências;
 
 III - aperfeiç oamento do seu quadro de pessoal ;
 
-IV - implanta ção de rotinas e modelos bancário s mo- dernos e raciona lizados.
+IV - implanta ção de rotinas e modelos bancário s modernos e raciona lizados.
 
-Art. 2Q - Compete à Secreta ria das Finanças as a- quisiçõe s de bens e contrata ção de serviços necessá rios ao aten- dimento dos itens mencion ados no artigo anterio r.
+Art. 2Q - Compete à Secreta ria das Finanças as a- quisiçõe s de bens e contrata ção de serviços necessá rios ao atendimento dos itens mencion ados no artigo anterio r.
 
-Art. JQ - Os equipam entos adquirid os através dos recursos do crédito especia l de que trata esta Lei serão cedidos em regime de comodato ao PARAIBAN, enquanto perdura r o atual pro- cesso de liquidaç ão extra-ju dicial, incorpor ando-se definitiv amen te ao patrimô nio do Banco, após a sua reabertu ra definiti va.
+Art. JQ - Os equipam entos adquirid os através dos recursos do crédito especia l de que trata esta Lei serão cedidos em regime de comodato ao PARAIBAN, enquanto perdura r o atual processo de liquidaç ão extra-ju dicial, incorpor ando-se definitiv amen te ao patrimô nio do Banco, após a sua reabertu ra definiti va.
 
 CAE/nvs
 

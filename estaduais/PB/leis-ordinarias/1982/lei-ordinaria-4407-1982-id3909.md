@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - É reconhecida de utilidade pública a Santa Casa de Misericordia da Paraíba, sediada em João Pessoa, capital do Estado da Paraíba.
 
-**Art. 2º** - Fica o Chefe do Executivo autorizado a fir mar convênio, de interesse recíproco, com a Santa Casa de Nisericór dia da Paraiba e suas unidades de serviço e a manter os Já existen- tes.
+**Art. 2º** - Fica o Chefe do Executivo autorizado a fir mar convênio, de interesse recíproco, com a Santa Casa de Nisericór dia da Paraiba e suas unidades de serviço e a manter os Já existentes.
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições en contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, en João Pessoa, 19 de julho de 1982; 942 da Proclamação da República. ( Clóvis Bezerra Cavalcanti ) GOVERNADOR Padila
 

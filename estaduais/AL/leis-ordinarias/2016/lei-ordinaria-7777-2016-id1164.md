@@ -99,7 +99,7 @@ III – definição de metas operacionais, indicativas de melhoria da eficiênci
 
 IV – definição de indicadores adequados de avaliação de desempenho e de qualidade na prestação dos serviços autorizados;
 
-V – comprovação da regularidade jurídico-fiscal e da boa situação econômico- financeira da entidade; e
+V – comprovação da regularidade jurídico-fiscal e da boa situação econômico-financeira da entidade; e
 
 VI – comprovação de experiência técnica para desempenho da atividade objeto do Contrato de Gestão.
 

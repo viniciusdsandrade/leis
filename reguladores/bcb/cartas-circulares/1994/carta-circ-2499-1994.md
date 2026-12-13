@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002499
 
-Divulga inclusao de codigos no Regula- mento sobre Contratos de Cambio e Clas- sificacao de Operacoes divulgado pela Circular n. 2.231, de 25.09.92.
+Divulga inclusao de codigos no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes divulgado pela Circular n. 2.231, de 25.09.92.
 
 Tendo em vista o disposto na Resolucao n. 2.111, de 22.09.94, levamos ao conhecimento dos interessados as inclusoes de codigos de natureza referentes as operacoes de cambio relativas aos Fundos de Investimento no Exterior.
 
-2. Encontram-se anexas as folhas necessarias a atualiza- cao do Regulamento sobre Contratos de Cambio e Classificacao de Ope- racoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC), cujos excertos relativos as alteracoes ora efetuadas sao divulgados via SISBACEN, a seguir.
+2. Encontram-se anexas as folhas necessarias a atualiza- cao do Regulamento sobre Contratos de Cambio e Classificacao de Operacoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC), cujos excertos relativos as alteracoes ora efetuadas sao divulgados via SISBACEN, a seguir.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 28 de setembro de 1994
 

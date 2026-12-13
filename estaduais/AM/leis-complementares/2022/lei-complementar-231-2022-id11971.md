@@ -43,7 +43,7 @@ Emenda Constitucional nº 103, de 2019, e que não tenha feito a opção do art.
 
 modificar a remuneração dos servidores em atividade, inclusive quando decorrentes de transformação ou reclassificação do cargo ou função em que se deu a aposentadoria, na forma da lei.
 
-**§ 4º** Aplicação do disposto no caput ao servidor, que haja ingressado na carreira de policial civil antes da vigência da Emenda Constitucional nº 41, de 19 de dezembro de 2003, far- se-á com observância das seguintes garantias, que lhe são asseguradas:
+**§ 4º** Aplicação do disposto no caput ao servidor, que haja ingressado na carreira de policial civil antes da vigência da Emenda Constitucional nº 41, de 19 de dezembro de 2003, far-se-á com observância das seguintes garantias, que lhe são asseguradas:
 
 I – inexigibilidade do requisito de idade, sujeitando-se a sua aposentadoria apenas ao tempo de contribuição, reduzido de 05 (cinco) anos, e ao exercício do vintenário de suas atividades laborais;
 

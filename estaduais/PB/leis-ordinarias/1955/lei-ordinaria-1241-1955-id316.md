@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 1.241, de 25 de julho de 1955 Autoriza a abertura de crédito para fins que es- pecifica.
+LEI N. 1.241, de 25 de julho de 1955 Autoriza a abertura de crédito para fins que especifica.
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

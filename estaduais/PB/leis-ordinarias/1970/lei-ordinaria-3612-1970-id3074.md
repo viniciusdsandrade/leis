@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA
 
 LEI N.° 3.612, , de 15 de maio de 19 70 ¡bre crédito especial en favor do Ing tituto do Pesos e Medidas do Estado da Paraíba (IPELPB), o dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: .rt. 18 - Fica o Podor Executivo autorizado a abrir à Secrotaria Extraordinária do Planejamento o Coordenação Económica, crédito especial na quantia de até l'er$ 100.000,00 (com mil cruzeiros novos), para atendor às despesas de implantação e instalação do Instituto de Posos o Me- didas do Estado da Paraíba (IPENPB).
+O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: .rt. 18 - Fica o Podor Executivo autorizado a abrir à Secrotaria Extraordinária do Planejamento o Coordenação Económica, crédito especial na quantia de até l'er$ 100.000,00 (com mil cruzeiros novos), para atendor às despesas de implantação e instalação do Instituto de Posos o Medidas do Estado da Paraíba (IPENPB).
 
 art. 28 - Esta lei entrará en vigor na data de sua pu - blicação, revogadas as disposiçõos em contrário Palácio do Governo do Estado da Paraíba, / em Joao Possoa, 15 de naio do de 1970; 828 da Proclamação da Republica. n fi ping
 

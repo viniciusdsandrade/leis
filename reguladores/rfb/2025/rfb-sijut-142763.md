@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142763
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142763/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142763"
-sha256_texto: "56e36bc5c1cb5cdefe151113cd0c00ea17990ff5c92b07169d1a2d9d6187d387"
+sha256_texto: "8f0a5f7c242c939eb9df541a92890983d0b394e4a5c7e4bd3ad8eda524b02e53"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 7, de 12 de fevereiro de 2025
@@ -76,7 +76,7 @@ II - os seguintes rendimentos pagos pelas previdências públicas e privadas: (.
 
 b) os proventos de aposentadoria ou reforma motivadas por acidente em serviço e aqueles percebidos pelos portadores de moléstia profissional, tuberculose ativa, alienação mental, esclerose múltipla, neoplasia maligna, cegueira, hanseníase, paralisia irreversível e incapacitante, cardiopatia grave, doença de Parkinson, espondiloartrose, anquilosante, nefropatia grave, hepatopatia grave, estados avançados de doença de Paget (osteíte deformante), contaminação por radiação, síndrome de imunodeficiência adquirida e fibrose cística (mucoviscidose), com base em conclusão da medicina especializada, mesmo que a doença tenha sido contraída depois da aposentadoria ou da reforma. (Lei nº 7.713, de 1988, art. 6º, caput , inciso XIV ; e Lei nº 9.250, de 1995, art. 30, § 2º) ; (...)
 
-**§ 4º** As isenções a que se referem as alíneas “b” e “c” do inciso II do caput aplicam- se:
+**§ 4º** As isenções a que se referem as alíneas “b” e “c” do inciso II do caput aplicam-se:
 
 I - aos rendimentos recebidos a partir:
 

@@ -21,9 +21,9 @@ Reconhe ce de Utilidad e Pública a Fundação de Assistên cia ao Trabalho e Be
 
 O GOVERNADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhe cida de Utilidad e Pública , a Fun- dação de Assistên cia ao Trabalho e Bem Estar Social - SÃO JOSt, no Mu- nicípio de São José de Caiana, neste Estado.
+Art. lQ - Fica reconhe cida de Utilidad e Pública , a Fundação de Assistên cia ao Trabalho e Bem Estar Social - SÃO JOSt, no Município de São José de Caiana, neste Estado.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua pu- blicação , revogada s as disposiç ões em contrár io.
+Art. 2Q - Esta Lei entrará em vigor na data de sua publicação , revogada s as disposiç ões em contrár io.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAfBA, em João Pessoa, 17 de janeiro de 1990; 102Q da Proclam ação da Repúbli ca.
 

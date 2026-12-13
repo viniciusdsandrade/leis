@@ -23,7 +23,7 @@ LEI N. 1.683 de 29 de de 19 57• Março Estende a funcionários estaduais os be
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - dos funcionarios estaduais que ocu- param ou ocupem o cargo de Prefeito Municipal, com a função cumy lativa, gratuita, de Presidente de Junta do Serviço de Recrutamen to M111tar, ficam extensivos os henefícios da Le1 na go4, de 23 de Julho de 1953.
+**Art. 1°** - dos funcionarios estaduais que ocuparam ou ocupem o cargo de Prefeito Municipal, com a função cumy lativa, gratuita, de Presidente de Junta do Serviço de Recrutamen to M111tar, ficam extensivos os henefícios da Le1 na go4, de 23 de Julho de 1953.
 
 **Art. 2°** - Esta Le1 entrará de vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 29 de Março de 1957, 69º da Proclamação da República. teoriadidain
 

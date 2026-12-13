@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.919 de 19 77 , de 10 de outubro QUE CONCEDE CIDADANIA PARA- IBANA ao Dr. David Hardner Barlow e contém outras providências.
+LEI N.° 3.919 de 19 77 , de 10 de outubro QUE CONCEDE CIDADANIA PARAIBANA ao Dr. David Hardner Barlow e contém outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica concedido o Título de Cidadão Paraibano ao Dr. DAVID HARDNER BARLOW, pelos relevantes serviços prestados à edu- cação paraibana.
+**Art. 1º** - Fica concedido o Título de Cidadão Paraibano ao Dr. DAVID HARDNER BARLOW, pelos relevantes serviços prestados à educação paraibana.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua pu- blicação revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 10 de outubro de 1977; 89° da Proclamação da República. 2 Sabare S ranunestel
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 10 de outubro de 1977; 89° da Proclamação da República. 2 Sabare S ranunestel

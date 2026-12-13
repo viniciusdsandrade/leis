@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 22.0.000023875
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/44071"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2022/44071/lei_complementar_no_945.pdf"
 sha256_fonte: "d2896c1fc8987c1886f7a3ba8af9eba7e5ffa390b196dce5981a36308f3d15ae"
-sha256_texto: "3ccdfd96f4b2bafb02c8dabfa1c2e141deeafb1db17110254fdd3f601abbcefe"
+sha256_texto: "c8d243186a9db5c9d52013b29f9a50c18c4a59c0f713aa25531692a912fd973d"
 baixado_em: "2026-10-28"
 ---
 
@@ -151,7 +151,7 @@ a) obrigatoriamente, nos recursos cuja exigência ultrapasse o montante fixado n
 
 ..........................................................................................................................”(NR)
 
-**Art. 17.** Fica incluído § 2º renomeando-se o parágrafo único para § 1º e mantendo- se sua redação atual, no art. 16 da Lei Complementar nº 534, de 2005, e alterações posteriores, conforme segue:
+**Art. 17.** Fica incluído § 2º renomeando-se o parágrafo único para § 1º e mantendo-se sua redação atual, no art. 16 da Lei Complementar nº 534, de 2005, e alterações posteriores, conforme segue:
 
 “Art. 16. ....................................................................................................................
 

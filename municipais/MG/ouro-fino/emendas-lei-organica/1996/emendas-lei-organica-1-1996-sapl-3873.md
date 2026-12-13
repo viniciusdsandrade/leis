@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.ourofino.mg.leg.br/norma/3873"
 fonte_texto: "https://sapl.ourofino.mg.leg.br/media/sapl/public/normajuridica/1996/3873/emendas_1.pdf"
 sha256_fonte: "92587224621b29bc4081fdd57fcd91a972d021db5f2934e3b9bab5de3c7405d5"
-sha256_texto: "f23e83c4f19fc34dcbc99aa764205786ea205d4fb91606928b679f45013c238d"
+sha256_texto: "58d3e55f8cf47616a8cb3cae743f1b2643ded7dab6cf0767814b82b2968b90c3"
 baixado_em: "2026-10-15"
 ---
 
@@ -291,7 +291,7 @@ EMENDA À LEI ORGÂNICA MUNICIPAL Nº 001/11
 
 MODIFICA O INCISO PRIMEIRO DO ARTIGO 15, DA LEI ORGÂNICA DO MUNICÍPIO DE OURO FINO, ESTADO DE MINAS GERAIS E DÁ OUTRAS PROVIDÊNCIAS.
 
-Faço saber que a Câmara Municipal de Ouro Fino, Estado de Minas Gerais, através dos Vereadores que ao final subs- crevem, de conformidade com o artigo 49, inciso I, e artigo 242, ambos da L.O.M., propõe emenda à Lei Orgânica Municipal, que entra em vigor na data de sua publicação, modificando o inciso I do artigo 15, que passa a ter a seguinte redação:
+Faço saber que a Câmara Municipal de Ouro Fino, Estado de Minas Gerais, através dos Vereadores que ao final subscrevem, de conformidade com o artigo 49, inciso I, e artigo 242, ambos da L.O.M., propõe emenda à Lei Orgânica Municipal, que entra em vigor na data de sua publicação, modificando o inciso I do artigo 15, que passa a ter a seguinte redação:
 
 ARTIGO 15 – ..................................................................................................
 

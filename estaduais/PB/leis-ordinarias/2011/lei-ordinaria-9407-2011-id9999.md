@@ -31,7 +31,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 2°** No Programa 3R, os estudantes receberão, através de aulas ministradas com Vídeos e DVD, informações e material didático para a iniciação no processo de pré-seleção de materiais rec ic1áveis.
 
-**Art. 3°** As escolas participarão do programa através da conscientização e recolhimento de materiais recic1áveis, encaminhando- os aos postos de recebimento determinados pelos órgãos competentes.
+**Art. 3°** As escolas participarão do programa através da conscientização e recolhimento de materiais recic1áveis, encaminhando-os aos postos de recebimento determinados pelos órgãos competentes.
 
 **Parágrafo único.** Para os efeitos desta Lei, considera-se lixo recic1ável domiciliar: metal, plástico, vidro, papel, papelão e óleo vegetal.
 

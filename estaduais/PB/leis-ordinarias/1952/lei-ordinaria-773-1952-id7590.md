@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 - 73 -
 
-**Art. 22** - A presente Lei entrará em vigor a par- tir da sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de agôsto de 1952; 642 da Proclamação da República.
+**Art. 22** - A presente Lei entrará em vigor a partir da sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de agôsto de 1952; 642 da Proclamação da República.
 
 José Medeiros
 
@@ -25,7 +25,7 @@ José Medeiros
 
 LEI Nº 773, de 22 de agôsto de 1952. Abre o crédito especial de ...... 0$ 50.000,00 para fim due especifica.
 
-Art. Unico - Autoriza o Poder Executivo a abrir o crédito especial de 0$ 50.000,00 (cinquenta mil cruzeiros), desti nado a auxiliar a realização da 7ª Assembléia de Geógrafos Brasilei ros. Palácio do Govêrno do Estado da Paraíba, em Jo- ao Pessoa, 22 de agôsto de 1952; 642 da Proclamação da República.
+Art. Unico - Autoriza o Poder Executivo a abrir o crédito especial de 0$ 50.000,00 (cinquenta mil cruzeiros), desti nado a auxiliar a realização da 7ª Assembléia de Geógrafos Brasilei ros. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 22 de agôsto de 1952; 642 da Proclamação da República.
 
 - 74 -
 
@@ -33,6 +33,6 @@ LEI Nº 774, de 26 de agôsto de 1952. Autoriza o Poder Brecutivo a a - brir o c
 
 **Art. 12** - Fica o Poder Executivo autorizado a a brir o crédito especial de 0$ 2.880,00 (dois mil, oitocentos e 01 - tenta cruzeiros), destinado ao pagamento a D. Guajarina da Cunha Na roja, pelos serviços prestados ao Departamento de Cooperativismo , nas funçoes de Inspetor de Cooperativas Escolares, no período de 12 de Janeiro a 6 de Abril do corrente ano.
 
-**Art. 28** - Revogan-se as disposições em contrá - rio. Palácio do Govêrno do Betado da Paraíba, em Jo- ão Pessoa, 26 de agôato de 1952; 642 da Proclamação da República.
+**Art. 28** - Revogan-se as disposições em contrá - rio. Palácio do Govêrno do Betado da Paraíba, em João Pessoa, 26 de agôato de 1952; 642 da Proclamação da República.
 
 (Publicada no "Diário Oficial" de 30.8.52). "....

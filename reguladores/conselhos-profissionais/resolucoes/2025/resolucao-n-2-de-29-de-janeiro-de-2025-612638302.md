@@ -64,7 +64,7 @@ h) sugerir medidas de aperfeiçoamento de procedimentos internos do CFF e dos CR
 
 CONTROLADORIA
 
-**Art. 38** - A Controladoria é órgão independente de controle e fiscalização interna, competindo- lhe a execução de procedimentos de Controladoria e na Jurisdição Administrativa do Conselho Federal de Farmácia.
+**Art. 38** - A Controladoria é órgão independente de controle e fiscalização interna, competindo-lhe a execução de procedimentos de Controladoria e na Jurisdição Administrativa do Conselho Federal de Farmácia.
 
 **Parágrafo único** - A direção ou chefia da Controladoria pode ser exercida por função de livre nomeação e exoneração, a critério do Presidente.
 

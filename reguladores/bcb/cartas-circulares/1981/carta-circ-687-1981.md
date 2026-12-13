@@ -124,7 +124,7 @@ b) independentemente da manifestação da CENAL, destinar-se a cobrir acréscimo
 
 a) 80% (oitenta por cento), no caso de projetos que utilizem a cana-de-açúcar como matéria-prima;
 
-b) 90% (noventa por cento), no caso de projetos que utilizem outras matérias- primas, inclusive resíduos agrícolas. 6 — Sobre o valor encontrado na forma do item anterior aplica-se o percentual correspondente ao limite do financiamento, obtendo-se a parcela do empréstimo que será destinada à cobertura do Imposto sobre Operações de Crédito. 7 — Tendo por base o somatório dos resultados obtidos na forma dos itens 4 e 6 e o cronograma de desembolso, calculando-se os encargos financeiros durante a construção, no caso de destilarias anexas, ou durante o período de carência, no caso de destilarias autônomas,
+b) 90% (noventa por cento), no caso de projetos que utilizem outras matérias-primas, inclusive resíduos agrícolas. 6 — Sobre o valor encontrado na forma do item anterior aplica-se o percentual correspondente ao limite do financiamento, obtendo-se a parcela do empréstimo que será destinada à cobertura do Imposto sobre Operações de Crédito. 7 — Tendo por base o somatório dos resultados obtidos na forma dos itens 4 e 6 e o cronograma de desembolso, calculando-se os encargos financeiros durante a construção, no caso de destilarias anexas, ou durante o período de carência, no caso de destilarias autônomas,
 
 mediante aplicação das taxas a seguir indicadas:
 
@@ -136,7 +136,7 @@ I — projeto localizado na área de atuação da SUDAM ou SUDENE, tendo como ma
 
 II — projeto localizado em outras regiões, tendo como matéria-prima a cana-de- açúcar: — destilaria autônoma e tancagem............................................................................... 5% a.a. — destilaria anexa e tancagem...................................................................................... 6% a.a.
 
-III — projeto localizado em qualquer região, com utilização de outras matérias- primas, inclusive resíduos agrícolas.............................................................................. 2% a.a. 8 — Na falta de cronograma de desembolso, a estimativa dos encargos financeiros durante o período de construção ou de carência será efetuada com base no limite de crédito para as inversões fixas, durante os seguintes prazos máximos:
+III — projeto localizado em qualquer região, com utilização de outras matérias-primas, inclusive resíduos agrícolas.............................................................................. 2% a.a. 8 — Na falta de cronograma de desembolso, a estimativa dos encargos financeiros durante o período de construção ou de carência será efetuada com base no limite de crédito para as inversões fixas, durante os seguintes prazos máximos:
 
 a) 36 (trinta e seis) meses para destilarias autônomas;
 
@@ -144,7 +144,7 @@ b) 6 (seis) meses para destilarias anexas. 9 — Sobre o valor obtido na forma d
 
 ou dos equipamentos substituídos. CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS — 28 Programa Nacional do Álcool — Operações Industriais — 5 Propostas de Financiamento — 8 Itens alterados 1 — Os projetos para implantação, ampliação e modernização de unidades produtoras de álcool e de tancagem isolada serão elaborados de acordo com os roteiros estabelecidos pela Comissão Executiva Nacional do Álcool (CENAL), em 4 (quatro) vias, e encaminhados àquela comissão, em Brasília (DF). 2 — Para análise dos aspectos técnicos e de localização a CENAL, tão logo receba o projeto, encaminhará uma de suas vias:
 
-a) ao Instituto do Açúcar e do Álcool (IAA), quando a matéria-prima for a cana- de-açúcar;
+a) ao Instituto do Açúcar e do Álcool (IAA), quando a matéria-prima for a cana-de-açúcar;
 
 b) à Secretaria de Tecnologia Industrial à Empresa Brasileira de Assistência Técnica e Extensão Rural, quando a matéria-prima não for a cana-de-açúcar. Itens excluídos 8 — Independentemente de consulta ao Banco Central e à Comissão Executiva Nacional do Álcool, o agente financeiro poderá decidir quanto a proposta de financiamento adicional para cobertura de acréscimo de custo do projeto financiado, desde que:
 

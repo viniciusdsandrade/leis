@@ -47,7 +47,7 @@ O PRESIDENTE DO INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANÍSIO T
 
 **Art. 7º** Compete à Mesa Diretora:
 
-I - registrar os presentes à audiência, identificando-os por nome, telefone, endereço de e- mail, número de carteira de identidade e, se for o caso, instituição que representa.
+I - registrar os presentes à audiência, identificando-os por nome, telefone, endereço de email, número de carteira de identidade e, se for o caso, instituição que representa.
 
 II - inscrever os interessados em fazer uso da palavra e marcar o tempo das respectivas manifestações; e
 

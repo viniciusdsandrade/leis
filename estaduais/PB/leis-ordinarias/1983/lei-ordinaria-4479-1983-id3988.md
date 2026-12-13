@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 28 de junho
 
-LEI N.° 4.479 de 1983 Denomina Escola e dá ou- tras providências.
+LEI N.° 4.479 de 1983 Denomina Escola e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -33,9 +33,9 @@ Art. 3' As impressões digitais serão colhidas após o nascimento por leitor bi
 
 Art. 4' São recursos para implementação desse programa, além de outros:
 
-1 - o Fundo Estadual para Criança e Adolescente, criado pela Lei Estadual n. 224, de 30 de ju- nho de 1999;
+1 - o Fundo Estadual para Criança e Adolescente, criado pela Lei Estadual n. 224, de 30 de junho de 1999;
 
-11- o Fundo Estadual de SegurançaPública, criado pela Lei Estadual n. 1.:355,de 25 de no- vembro de 2019.
+11- o Fundo Estadual de SegurançaPública, criado pela Lei Estadual n. 1.:355,de 25 de novembro de 2019.
 
 Art. 5' Esta Lei entra em vigor no prazo de 180 (cento e oitenta) dias, a pairtir da data de sua publicação.
 

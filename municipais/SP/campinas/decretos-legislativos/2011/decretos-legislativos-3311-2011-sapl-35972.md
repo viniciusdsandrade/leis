@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBAS
 fonte: "https://sapl.campinas.sp.leg.br/norma/35972"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/35972/35972_texto_integral.pdf"
 sha256_fonte: "02d950220a9ed46e9c505c2b0160cd08b02186bbaa9248c1cba81cfb9217af4b"
-sha256_texto: "adea7b6fd67bca6257970ea122967b90015f9ecd21c1d881545acd597bc96275"
+sha256_texto: "be84838d0f72549833eff8094963d7913a2d3e27198d67de2d3d218c67b8ba6a"
 baixado_em: "2026-10-30"
 ---
 
@@ -21,7 +21,7 @@ baixado_em: "2026-10-30"
 
 D.O.M 04L 08/2011 py, 20
 
-DECRETO LEGISLATIVO N° 3311, DE 03 DE AGOSTO DE 2011. CONCEDE DIPLOMA DE MÉRITO JURÍDICO 'A RUBENS EIDE JÚNIOR A Câmara Municipal aprovou e eu, seu Presidente, Pedro Sernfim, promulgo o seguin- te Decreto Legislativo;
+DECRETO LEGISLATIVO N° 3311, DE 03 DE AGOSTO DE 2011. CONCEDE DIPLOMA DE MÉRITO JURÍDICO 'A RUBENS EIDE JÚNIOR A Câmara Municipal aprovou e eu, seu Presidente, Pedro Sernfim, promulgo o seguinte Decreto Legislativo;
 
 Art. 1\* - Fica concedido "Diploma de Mérito Jurídico" a Rubens Eide Júnior, pelor elevautos scrviços prestados na árca jurídica ao Município de Campinas. umento, suplementadas, se necessário rt 4ª - Este Decreto Legislativo entra em vigor na data de sua publicação, revogada Presidente UBLICADO-NA SECRETARIA DA CÂMARA MUNICIPAL DE CAMPINAS AOS 03 DE AGOSTO DE 2011 ISRAEL MAZZO DIRETOR GERAL
 

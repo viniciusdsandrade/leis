@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002951
 
 Esclarece acerca da contabilizacao de fianca bancaria amparada pelo Programa de Recuperacao Fiscal - REFIS.
 
-Com base no item 4 da Circular n. 1.540, de 6 de outubro de 1989, esclarecemos que as responsabilidades decorrentes de fianca bancaria amparada pelo Programa de Recuperacao Fiscal - REFIS devem ser registradas no titulo RESPONSABILIDADES POR GARANTIAS PRESTADAS, subtitulo NO PAIS - OUTRAS, codigo 9.0.1.30.10-0, tendo como contra- partida o adequado subtitulo da conta BENEFICIARIOS DE GARANTIAS PRESTADAS, codigo 3.0.1.30.00-5, do Plano Contabil das Instituicoes do Sistema Financeiro Nacional - COSIF.
+Com base no item 4 da Circular n. 1.540, de 6 de outubro de 1989, esclarecemos que as responsabilidades decorrentes de fianca bancaria amparada pelo Programa de Recuperacao Fiscal - REFIS devem ser registradas no titulo RESPONSABILIDADES POR GARANTIAS PRESTADAS, subtitulo NO PAIS - OUTRAS, codigo 9.0.1.30.10-0, tendo como contrapartida o adequado subtitulo da conta BENEFICIARIOS DE GARANTIAS PRESTADAS, codigo 3.0.1.30.00-5, do Plano Contabil das Instituicoes do Sistema Financeiro Nacional - COSIF.
 
 Brasilia, 12 de janeiro de 2001.
 

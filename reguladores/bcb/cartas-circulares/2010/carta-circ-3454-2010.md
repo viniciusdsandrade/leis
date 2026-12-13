@@ -473,7 +473,7 @@ a) tipo: numérico;
 
 b) tamanho: 18 caracteres;
 
-c) descrição: número sequencial gerado pela instituição financeira para identificação dos registros de ORIGEM\_DESTINO. Este código não pode ser repetido no ar- quivo;
+c) descrição: número sequencial gerado pela instituição financeira para identificação dos registros de ORIGEM\_DESTINO. Este código não pode ser repetido no arquivo;
 
 II - campo "CODIGO\_CHAVE\_EXTRATO":
 
@@ -489,7 +489,7 @@ a) tipo: numérico;
 
 b) tamanho: 14 caracteres;
 
-c) descrição: valor individual de cada documento da transa- ção;
+c) descrição: valor individual de cada documento da transação;
 
 IV - campo "NUMERO\_DOCUMENTO\_TRANSACAO":
 
@@ -631,7 +631,7 @@ VI - os campos do tipo numérico devem conter apenas números, sem formatação 
 
 11. As instituições financeiras poderão utilizar sistemas de informática integrados de validação, transmissão, recepção e controle de atendimento das informações previstas nesta carta-circular, observados os requisitos de segurança.
 
-12. Esta carta-circular entra em vigor na data de sua publica- ção.
+12. Esta carta-circular entra em vigor na data de sua publicação.
 
 13. Fica revogada a Carta-Circular nº 3.254, de 8 de dezembro de 2006.
 

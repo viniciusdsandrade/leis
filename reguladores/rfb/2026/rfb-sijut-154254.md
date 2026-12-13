@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154254
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154254/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154254"
-sha256_texto: "aa4e456e430aa130c413db16550706cfd5ca27cee34046f6b9b0956f711f1fa4"
+sha256_texto: "6c0087de1ceef04f2fafb6adaab7c48279600a0e6acf2554072d7aedcc1b4ad9"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 98357, de 9 de outubro de 2026
@@ -119,7 +119,7 @@ Sorvetes (gelados\*), mesmo que contenham cacau.
 
 18. As Nesh da posição 21.05 esclarecem:
 
-A presente posição compreende os sorvetes (gelados\*) preparados, geralmente, com leite ou creme de leite (nata) e os produtos gelados semelhantes (picolés, por exemplo), mesmo que contenham cacau em qualquer proporção. Todavia, excluem- se desta posição as misturas e preparações para a fabricação de sorvetes (gelados\*), que se classificam conforme a natureza do ingrediente essencial que contêm (por exemplo posições 18.06, 19.01 ou 21.06). (grifou-se)
+A presente posição compreende os sorvetes (gelados\*) preparados, geralmente, com leite ou creme de leite (nata) e os produtos gelados semelhantes (picolés, por exemplo), mesmo que contenham cacau em qualquer proporção. Todavia, excluem-se desta posição as misturas e preparações para a fabricação de sorvetes (gelados\*), que se classificam conforme a natureza do ingrediente essencial que contêm (por exemplo posições 18.06, 19.01 ou 21.06). (grifou-se)
 
 D O C UM E N TO V A L ID AD O 19. Verifica-se, portanto, que a posição 21.05 não se restringe aos sorvetes elaborados com leite ou creme de leite. As Nesh estendem expressamente seu alcance aos "produtos gelados semelhantes", categoria na qual se enquadra o creme de açaí congelado pronto para consumo. A utilização do advérbio "geralmente" demonstra, inclusive, que a presença de ingredientes lácteos não constitui requisito para a classificação nessa posição.
 

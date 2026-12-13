@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002851
 
-Divulga criterios para credencia- mento e descredenciamento de insti- tuicoes "dealers" que operarao com o Departamento de Operacoes das Re- servas Internacionais (DEPIN) - Circular n. 2888, de 20 de maio de 1999.
+Divulga criterios para credenciamento e descredenciamento de instituicoes "dealers" que operarao com o Departamento de Operacoes das Reservas Internacionais (DEPIN) - Circular n. 2888, de 20 de maio de 1999.
 
-Tendo em vista o disposto na Circular n. 2888, de 20 de maio de 1999, as operacoes de compra e de venda de moeda estran- geira pelo Banco Central do Brasil, no mercado interbancario, serao realizadas pelo Departamento de Operacoes das Reservas Internacionais (DEPIN) exclusivamente com instituicoes credenciadas para esta fina- lidade ("dealers"), nas seguintes modalidades:
+Tendo em vista o disposto na Circular n. 2888, de 20 de maio de 1999, as operacoes de compra e de venda de moeda estrangeira pelo Banco Central do Brasil, no mercado interbancario, serao realizadas pelo Departamento de Operacoes das Reservas Internacionais (DEPIN) exclusivamente com instituicoes credenciadas para esta finalidade ("dealers"), nas seguintes modalidades:
 
 I - diretamente com instituicoes credenciadas;
 
@@ -28,7 +28,7 @@ II - sistema informatizado - leilao eletronico;
 
 III - sistema de leilao telefonico.
 
-2. Os "dealers" serao selecionados entre as instituicoes auto- rizadas a operar no mercado de cambio mediante avaliacao de desempe- nho realizada com base na apuracao de media ponderada, computadas as informacoes dos ultimos seis meses dos seguintes itens:
+2. Os "dealers" serao selecionados entre as instituicoes autorizadas a operar no mercado de cambio mediante avaliacao de desempenho realizada com base na apuracao de media ponderada, computadas as informacoes dos ultimos seis meses dos seguintes itens:
 
 I - mercado interbancario - sera considerado o volume de cambio negociado pela instituicao no mercado interbancario, com peso 2,5;
 
@@ -36,15 +36,15 @@ II - importacao e exportacao - sera computado o volume de operacoes de cambio vi
 
 III - titulos cambiais - sera computado o volume de titulos da divida publica com correcao cambial negociado pela instituicao, com peso 1;
 
-IV - cambio financeiro - sera considerado o volume de cam- bio financeiro negociado pela instituicao, com peso 3; e
+IV - cambio financeiro - sera considerado o volume de cambio financeiro negociado pela instituicao, com peso 3; e
 
-V - informacoes prestadas ao Banco Central do Brasil - com peso 1. O objetivo deste item e avaliar a qualidade das informa- coes prestadas e a forma de atuacao de cada instituicao no mercado de cambio.
+V - informacoes prestadas ao Banco Central do Brasil - com peso 1. O objetivo deste item e avaliar a qualidade das informacoes prestadas e a forma de atuacao de cada instituicao no mercado de cambio.
 
-3. O periodo de validade de cada credenciamento de "dealers" sera de seis meses abrangendo os meses de junho a novembro e de de- zembro a maio, sendo obrigatorio o rodizio de, pelo menos, tres ins- tituicoes a cada novo periodo de credenciamento.
+3. O periodo de validade de cada credenciamento de "dealers" sera de seis meses abrangendo os meses de junho a novembro e de dezembro a maio, sendo obrigatorio o rodizio de, pelo menos, tres instituicoes a cada novo periodo de credenciamento.
 
 4. O numero de "dealers" credenciados para operar com o Banco Central do Brasil sera de vinte e cinco.
 
-Paragrafo 1. O primeiro credenciamento de instituicoes em conformidade com o disposto nesta Carta-Circular devera ocorrer em 01 de junho de 1999 e implicara no descredenciamento de todas as insti- tuicoes que atualmente operam com o DEPIN da condicao de "dealers";
+Paragrafo 1. O primeiro credenciamento de instituicoes em conformidade com o disposto nesta Carta-Circular devera ocorrer em 01 de junho de 1999 e implicara no descredenciamento de todas as instituicoes que atualmente operam com o DEPIN da condicao de "dealers";
 
 Paragrafo 2. Excepcionalmente, para o credenciamento que se inicia em 01 de junho de 1999, as informacoes a que se refere o item 2 desta Carta-Circular abrangerao o periodo de 19 de marco de 1999 a 19 de maio de 1999.
 
@@ -58,9 +58,9 @@ III - manter comportamento de normalidade operacional;
 
 IV - adotar politica de fortalecimento do capital social;
 
-V - inexistir restricao ou ressalva junto ao Banco Central do Brasil que, a seu exclusivo criterio, desaconselhem o credencia- mento;
+V - inexistir restricao ou ressalva junto ao Banco Central do Brasil que, a seu exclusivo criterio, desaconselhem o credenciamento;
 
-VI - nao estar incluida, nem seus administradores e contro- ladores, no Cadastro Informativo de Creditos nao Quitados do Setor Publico (CADIN); e
+VI - nao estar incluida, nem seus administradores e controladores, no Cadastro Informativo de Creditos nao Quitados do Setor Publico (CADIN); e
 
 VII - dispor de linha exclusiva de comunicacao telefonica com a mesa de operacoes do DEPIN, correndo por conta da instituicao os custos de instalacao e de manutencao.
 
@@ -76,19 +76,19 @@ III - cotar, sempre que solicitadas, taxas de compra e de venda de moedas estran
 
 IV - prover liquidez aos mercados de cambio;
 
-V - fornecer ao Banco Central do Brasil, diariamente, in- formacoes sobre suas atividades operacionais - as quais terao trata- mento estritamente confidencial - que possibilitem avaliar a insti- tuicao e a sua participacao no mercado de cambio; e
+V - fornecer ao Banco Central do Brasil, diariamente, informacoes sobre suas atividades operacionais - as quais terao tratamento estritamente confidencial - que possibilitem avaliar a insti- tuicao e a sua participacao no mercado de cambio; e
 
 VI - participar de reunioes previamente convocadas pelo Banco Central do Brasil.
 
-8. E expressamente vedada a divulgacao, a propaganda ou qual- quer outra forma de exploracao mercadologica da condicao de "dealer", sob pena de perda da condicao de instituicao credenciada por prazo minimo de doze meses.
+8. E expressamente vedada a divulgacao, a propaganda ou qualquer outra forma de exploracao mercadologica da condicao de "dealer", sob pena de perda da condicao de instituicao credenciada por prazo minimo de doze meses.
 
 9. O credenciamento da instituicao nao gera qualquer direito de permanencia nessa condicao, podendo o Banco Central do Brasil, a qualquer tempo e a seu exclusivo criterio, promover alteracoes no grupo de "dealers".
 
-10. Constitui fator de descredenciamento de uma instituicao, en- tre outros, a utilizacao da condicao de "dealer" para dominar, mani- pular ou impor condicoes que ensejem a formacao artificial de precos, bem como o emprego de outros metodos que, na avaliacao do Banco Cen- tral do Brasil, contrariem as praticas regulares e saudaveis de mer- cado.
+10. Constitui fator de descredenciamento de uma instituicao, entre outros, a utilizacao da condicao de "dealer" para dominar, manipular ou impor condicoes que ensejem a formacao artificial de precos, bem como o emprego de outros metodos que, na avaliacao do Banco Central do Brasil, contrariem as praticas regulares e saudaveis de mercado.
 
-11. Sera realizado acompanhamento da atuacao dos "dealers" e registradas as ocorrencias consideradas relevantes para fins de ava- liacao do credenciamento da instituicao.
+11. Sera realizado acompanhamento da atuacao dos "dealers" e registradas as ocorrencias consideradas relevantes para fins de avaliacao do credenciamento da instituicao.
 
-12. Esta Carta-Circular entra em vigor na data de sua publica- cao.
+12. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 20 de maio de 1999.
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guaira.pr.leg.br/norma/2119"
 fonte_texto: "https://sapl.guaira.pr.leg.br/ta/644/text"
 sha256_fonte: "f60bae731bffc174e26f726707822304165a0fb0d919018c02ed2a978ec3bf90"
-sha256_texto: "97499dc4a23bbe88542cb24c8362469c0f0d7c3c06fe598e3638ace6a3cda343"
+sha256_texto: "6cf46e2eed63e234887b97312256c0eb55c53836c36c662cc9b49e68b07bc714"
 capturado_em_fonte: "2026-10-28T13:07:12.776654-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -1398,7 +1398,7 @@ As multas previstas neste Capítulo devem ser recolhidas em parcela única diret
 
 Art. 34.
 
-Fica criada a taxa de análise de EIV/RIV no valor- base de 05 UFG (cinco Unidades Fiscais de Guaíra), constituindo como fato gerador a prestação de serviço de exame do estudo, sem prejuízo dos valores correspondentes a outros procedimentos.
+Fica criada a taxa de análise de EIV/RIV no valor-base de 05 UFG (cinco Unidades Fiscais de Guaíra), constituindo como fato gerador a prestação de serviço de exame do estudo, sem prejuízo dos valores correspondentes a outros procedimentos.
 
 
 § 1º

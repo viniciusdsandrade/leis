@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/677"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/595/text"
 sha256_fonte: "8cab085a04a372f8f37f083e11680b16b2f0ac7c74c566973b1841146ac1d64c"
-sha256_texto: "417a72d174d34a255e0cee39a1e060aa6449fd7076fd756226170bc0ace0a8c4"
+sha256_texto: "7b273e76f1255f8c224f94f4e6f76164493e9452df1a9ebb2da2bb9686c63a21"
 capturado_em_fonte: "2026-10-27T19:41:31.776641-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ Fica instituído no Município de Brasilândia de Minas o POLO DE APOΙΟ PRESEN
 
 Parágrafo único
 
-Caracteriza-se Pólo de Apoio Presencial como Unidade Operacional para o desenvolvimento descentralizado das atividades didático- pedagógicas e administrativas relativas a cursos e programas ofertados a distância, nos quais os momentos presenciais mínimos serão obrigatórios segundo a regulamentação da educação à distância no Brasil.
+Caracteriza-se Pólo de Apoio Presencial como Unidade Operacional para o desenvolvimento descentralizado das atividades didático-pedagógicas e administrativas relativas a cursos e programas ofertados a distância, nos quais os momentos presenciais mínimos serão obrigatórios segundo a regulamentação da educação à distância no Brasil.
 
 
 Art. 2º.
@@ -64,7 +64,7 @@ Proporcionar através de convênios e parcerias Cursos Superiores e Cursos Profi
 
 IV –
 
-Ampliar projetos de pesquisa e extensão que visem o desenvolvimento sócio- educacional em regime de colaboração com empresas privadas, estatais e ONGs.
+Ampliar projetos de pesquisa e extensão que visem o desenvolvimento sócio-educacional em regime de colaboração com empresas privadas, estatais e ONGs.
 
 
 Art. 4º.

@@ -84,7 +84,7 @@ a) estar o financiamento em curso normal à data do evento adverso;
 
 b) ser possível á perícia reavaliar a produção, após o evento adverso. 6 — O PROAGRO cobre:
 
-a) o saldo devedor do principal, até o teto sobre o qual houve incidência do adicional, deduzindo- se:
+a) o saldo devedor do principal, até o teto sobre o qual houve incidência do adicional, deduzindo-se:
 
 1 — o valor das perdas por causas não amparadas;
 

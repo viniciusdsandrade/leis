@@ -29,7 +29,7 @@ O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: 
 
 **Art. 2°** Fica alterado o art. 18 da Lei Complementar n° 703, de 2013, que passa a vigorar com a seguinte alteração:
 
-“Art. 18. Fica autorizada a DPE-RO a conceder aos Servidores do Quadro de Pessoal Administrativo: auxílio-alimentação, auxílio-creche, auxílio- funeral, auxílio pré-escola, auxílio-saúde e auxílio-odontológico, em valores e forma definidos em regulamento expedido pelo Defensor Público-Geral do Estado.”. (NR)
+“Art. 18. Fica autorizada a DPE-RO a conceder aos Servidores do Quadro de Pessoal Administrativo: auxílio-alimentação, auxílio-creche, auxílio-funeral, auxílio pré-escola, auxílio-saúde e auxílio-odontológico, em valores e forma definidos em regulamento expedido pelo Defensor Público-Geral do Estado.”. (NR)
 
 **Art. 3°** O Anexo I da Lei Complementar n° 703, de 2013, passa a vigorar com as alterações dispostas no Anexo II desta Lei Complementar.
 

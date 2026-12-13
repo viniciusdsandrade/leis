@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/47715"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47715/47715_texto_integral.pdf"
 sha256_fonte: "40bdabfb31ffc893b61203f9207ac57dcffefbfad0b545d9690c869612268b0e"
-sha256_texto: "4321908f7d122ba8601ce132a7b92f732883fff9ab64c13a706101071a66cd85"
+sha256_texto: "502aec36ed72efffc64de822081353fe7732a860eaef03192bd7d296e5d1519a"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito “Zumbi dos Palmares” a Mônica Aparecida Queiróz
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido Diploma de Mérito “Zumbi dos Palmares” a Mônica Aparecida Queiróz por sua contribuição à valorização da comunidade negra e da cultura afro- brasileira.
+**Art. 1º** Fica concedido Diploma de Mérito “Zumbi dos Palmares” a Mônica Aparecida Queiróz por sua contribuição à valorização da comunidade negra e da cultura afro-brasileira.
 
 **Art. 2º** À homenageada será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

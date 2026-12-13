@@ -21,7 +21,7 @@ LEI N. 1.132,de 29 de de 1955 Cria carcos e funções gratifica as na Façuldade
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 12** - Ficam criados no Quadro Permanente e incluidos na tabela de isplatos de provimento efetivo, quator- ze carcos de Professor Catedrático, Padrão io, que irão consti- tuir o corno docente da Faculdade de Odontoloria da Paraíba. Art. ?9 - Os carros de que trata o artigo an- terior serão providos por concursos realizados en obediência aos propra os vicentes e subordinados às normas estabelecidas pelo or ção competente do Ministério da Educação e Cultura.
+**Art. 12** - Ficam criados no Quadro Permanente e incluidos na tabela de isplatos de provimento efetivo, quatorze carcos de Professor Catedrático, Padrão io, que irão constituir o corno docente da Faculdade de Odontoloria da Paraíba. Art. ?9 - Os carros de que trata o artigo anterior serão providos por concursos realizados en obediência aos propra os vicentes e subordinados às normas estabelecidas pelo or ção competente do Ministério da Educação e Cultura.
 
 **Parágrafo único** - Enquanto não houver professo res habilitados em concurgo, os cargos de Professor criados por esta Lei poderão ser providos interinanente.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/27696"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/27696/27696_texto_integral.pdf"
 sha256_fonte: "9bce648575c8ed2be89287e7a41cc50faf05740c22033baebe9be3f4215e8ee0"
-sha256_texto: "e40e676fd69f083a3634d255c5904128bd215ea691bd6e67a54bbec7034d8c10"
+sha256_texto: "accdf3990a62b713ba78465a06762ee047b71bae75dfccf621551189c6f7f0a8"
 baixado_em: "2026-10-30"
 ---
 
@@ -21,7 +21,7 @@ baixado_em: "2026-10-30"
 
 D.O.M 18 : 06 2011
 
-DECRETO LEGISLATIVO N° 3300, DE 17 DE JUNHO DE 2011. CONCEDE 'MEDALHA ARAUTOS DA PAZ'A MANOEL LAMAS DE CARVALHO A Câmara Municipal aprovou e eu, Pedro Serafim, seu Presidente, promilgo o seguin- te Decreto Legislativo:
+DECRETO LEGISLATIVO N° 3300, DE 17 DE JUNHO DE 2011. CONCEDE 'MEDALHA ARAUTOS DA PAZ'A MANOEL LAMAS DE CARVALHO A Câmara Municipal aprovou e eu, Pedro Serafim, seu Presidente, promilgo o seguinte Decreto Legislativo:
 
 art. 1° - Fica concedida Medalha Arautos da Paz:a Manoel Lamas de Carvalho po e destacar de forma exemplar no trabalho em defesa da vida e da paz no Municípi de Campinas:
 

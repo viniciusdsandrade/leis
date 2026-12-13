@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145245
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145245/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145245"
-sha256_texto: "28670b1d041feebc3d149561ba38c167a2ec597bb55aaf4bc544a7696d7ad917"
+sha256_texto: "0c1eba7600df4730663c3cca88fa11a30b8c0887f46d91acc2402ea92079cfbd"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Disit/SRRF04 nº 4038, de 24 de julho de 2025
@@ -68,7 +68,7 @@ Trata-se de consulta interposta a XX de XXX de 202X pela pessoa jurídica acima 
 
 2. Informa sujeitar-se, atualmente, ao regime de apuração não cumulativa da Contribuição para o PIS/Pasep, nos termos dos arts. 1° e 2° da Lei n° 10.637, de 30 de dezembro de 2002.
 
-3. Ademais, articula que também presta serviços de brigadista/socorrista de incêndio (bombeiro civil), de que trata a NBR (Norma Brasileira) 14276:2020, da ABNT (Associação Brasileira de Normas Técnicas). Sustenta que essa atividade seria considerada como de vigilância e segurança privada, nos termos do art. 10, I, da Lei n° 7.102, de 20 de junho de 1983, e do art. 2° da Lei n° 11.901, de 12 de janeiro de 2009, pelo que, a seu ver, a pessoa jurídica que a realiza pode submeter- se à incidência cumulativa da referida contribuição, ainda que tributada com base no lucro real, citando, em suposto abono dessa tese, o art. 8°, I, da Lei n° 10.637, de 2002, bem como as Soluções de Consulta Cosit n° 103, de 28 de setembro de 2020, e n° 262, de 26 de setembro de 2014.
+3. Ademais, articula que também presta serviços de brigadista/socorrista de incêndio (bombeiro civil), de que trata a NBR (Norma Brasileira) 14276:2020, da ABNT (Associação Brasileira de Normas Técnicas). Sustenta que essa atividade seria considerada como de vigilância e segurança privada, nos termos do art. 10, I, da Lei n° 7.102, de 20 de junho de 1983, e do art. 2° da Lei n° 11.901, de 12 de janeiro de 2009, pelo que, a seu ver, a pessoa jurídica que a realiza pode submeter-se à incidência cumulativa da referida contribuição, ainda que tributada com base no lucro real, citando, em suposto abono dessa tese, o art. 8°, I, da Lei n° 10.637, de 2002, bem como as Soluções de Consulta Cosit n° 103, de 28 de setembro de 2020, e n° 262, de 26 de setembro de 2014.
 
 4. Põe em relevo que, segundo a Solução de Consulta Cosit n° 262, de 2014, as atividades de bombeiro civil e brigadista fazem parte do rol de serviços citados na Lei n° 7.102, de 1983, pelo que as empresas optantes pelo Simples Nacional que prestam esses serviços podem ser tributadas na forma do Anexo IV da Lei Complementar n° 123, de 14 de dezembro de 2006, «que é exclusivo para empresas de vigilância», e, por analogia, no que tange às pessoas jurídicas obrigadas à apuração do lucro real, do ponto de vista da Consultante, a tributação das respectivas receitas deve ser mantida no regime cumulativo de apuração da contribuição em tela.
 

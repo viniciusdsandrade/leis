@@ -21,11 +21,11 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO comunica a Vossa Excelência qu
 
 Deputado MAURÃO DE CARVALHO ALE/RO Presidente RECEBIDO NA DITEL Em 29 / 03/ 2017 Horas 08 : 25 Por: Denni
 
-LEI N° 4.010, DE 28 DE MARÇO DE 2017. Dispõe sobre a obrigatoriedade aos concur- sos públicos realizados no Estado de Ron- dônia de divulgar os gabaritos acompanha- dos da justificação de cada resposta apon- tadas pela banca examinadora.
+LEI N° 4.010, DE 28 DE MARÇO DE 2017. Dispõe sobre a obrigatoriedade aos concursos públicos realizados no Estado de Rondônia de divulgar os gabaritos acompanhados da justificação de cada resposta apontadas pela banca examinadora.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1º.** Nos concursos públicos para provimento de cargo público pela Administra- ção Direta, Indireta, Autárquica e Fundacional no Estado de Rondônia, fica obrigatória a divulgação dos gabaritos acompanhados da justificação de cada resposta apontadas pela banca examinadora.
+**Art. 1º.** Nos concursos públicos para provimento de cargo público pela Administração Direta, Indireta, Autárquica e Fundacional no Estado de Rondônia, fica obrigatória a divulgação dos gabaritos acompanhados da justificação de cada resposta apontadas pela banca examinadora.
 
 **Art. 2°.** Fica criada pelo Poder Executivo a senha de Atendimento Preferencial na rede de saúde pública aos aprovados em concursos públicos, no momento da realização de exames admissionais.
 

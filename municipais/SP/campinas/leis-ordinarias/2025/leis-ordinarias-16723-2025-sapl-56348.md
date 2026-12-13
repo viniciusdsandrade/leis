@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/56348"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/56348/lei_no_16.723-2025.pdf"
 sha256_fonte: "3ca6858285e7505f3a383cebbc7bcf05318d22c6529489d5dc9adfaeff786e65"
-sha256_texto: "2b8a3c81a60142ae5478fa3be73a063a44d8925381de7678c01fcdc32c183808"
+sha256_texto: "b7853109b64a7d86da4c742d504608d002e10467d05738ac1140f785d1233da6"
 baixado_em: "2026-10-22"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-22"
 
 LEI Nº 16.723 DE 23 DE ABRIL DE 2025
 
-Denomina Rua Orlando Lucchini uma via pública do município de Campi- nas.
+Denomina Rua Orlando Lucchini uma via pública do município de Campinas.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 

@@ -589,7 +589,7 @@ b) máquinas e equipamentos de irrigação,
 
 c) aeronaves de fabricação nacional, respectivos motores e peças de reposição hangares e demais investimentos necessários à aviação agrícola;
 
-d) equipamentos de fabricação, devidamente homologados, bem como sua adaptação, para instalação em motores empregadas na atividade agrícola. 5 - Fica a critério do agente financeiro definir as garantias da operação, observando- se que:
+d) equipamentos de fabricação, devidamente homologados, bem como sua adaptação, para instalação em motores empregadas na atividade agrícola. 5 - Fica a critério do agente financeiro definir as garantias da operação, observando-se que:
 
 a) em operações de custeio e investimento, a garantia só é exigível nos financiamentos de valor superior a 50 MVR ou quando a soma das responsabilidades do mutuário exceder aquele limite,
 

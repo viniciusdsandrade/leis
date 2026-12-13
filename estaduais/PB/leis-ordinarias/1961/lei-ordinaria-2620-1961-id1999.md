@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.620 da 13 de dezembro de 19 61 Concede auxilio ao Hospital de Pronto Socorro de Joao Pessoa e da outras provi- dências.
+LEI N. 2.620 da 13 de dezembro de 19 61 Concede auxilio ao Hospital de Pronto Socorro de Joao Pessoa e da outras providências.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Poder Executivo autorizado a conceder um auxílio ao Hospital de Pronto Socorro de João Pessoa, até a im portância de Cr$ 500.000,00 (quinhentos mil cruzeiros), cujo paga mento poderá ser feito parceladamente.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N° 3.494 , de 17 de Outubro de 1967. Reconhece de utilidade publi ca a Faculdade de Filosofia, de Gua- rabira.
+LEI N° 3.494 , de 17 de Outubro de 1967. Reconhece de utilidade publi ca a Faculdade de Filosofia, de Guarabira.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

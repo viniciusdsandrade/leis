@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 **LEI N. 770, DE 6 DE OUTUBRO DE 1983**
 
-**“Considera de utilidade pública a Associa-ção de Pais e Amigos dos Excepcionais- APAE de Rio Branco - Acre.”**
+**“Considera de utilidade pública a Associação de Pais e Amigos dos Excepcionais- APAE de Rio Branco - Acre.”**
 
 **O GOVERNADOR DO ESTADO DO ACRE**
 

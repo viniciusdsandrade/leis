@@ -17,16 +17,16 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.004, de 28 de dezembro de 19 53 Reconhece de utilidade pú- blica e subvenciona o Abrigo Dom Bosco, da cidade de Cajazeiras.
+LEI N. 1.004, de 28 de dezembro de 19 53 Reconhece de utilidade pública e subvenciona o Abrigo Dom Bosco, da cidade de Cajazeiras.
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-**Art. 19** - Fica reconhecido como de utilidad e pública o Abrigo Dom Bôsco, da cidade de Cajazeiras, dêste Es- tado.
+**Art. 19** - Fica reconhecido como de utilidad e pública o Abrigo Dom Bôsco, da cidade de Cajazeiras, dêste Estado.
 
 **Art. 2°** - VETADO.
 
 **Art. 3º** - Regovam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba. em João Pessoa, 28 de dezembro de 1953; 650 da Proclamação da Re pública. pode trande do ling Opia Macre jonas VE -
 
-VETO PARCIAL À vista das medidas de compressão adotadas pelo Executivo, dado o desequilíbrio financeiro que impõe rigorosa e- conomia nas despesas públicas, várias vêzes acentuado em vetos an teriores, nego sanção ao art. 22 do decreto legislativo, oriundo do projeto de lei n° 253/52, usando da faculdade que me outorga o
+VETO PARCIAL À vista das medidas de compressão adotadas pelo Executivo, dado o desequilíbrio financeiro que impõe rigorosa economia nas despesas públicas, várias vêzes acentuado em vetos an teriores, nego sanção ao art. 22 do decreto legislativo, oriundo do projeto de lei n° 253/52, usando da faculdade que me outorga o
 
 **§ 18** do art. 33 da Constituição Estadual, motivo por que devolvo o mesmo à Assembléia Legislativa para os fins previstos no § 3º daquele artigo. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1953; 650 da Proclamação da República. Joaă Grunnes de ling

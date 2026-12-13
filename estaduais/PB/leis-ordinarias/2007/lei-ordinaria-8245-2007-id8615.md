@@ -27,7 +27,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** Fica o Poder Executivo autorizado a doar ao Município de Cajazeiras um terreno integrante do acervo imobiliário do Estado da Paraíba, com 82.230,00 m2 (oitenta e dois mil, duzentos e trinta metros quadrados), localizado às margens da BR 230, km 494, no perímetro urbano da cidade de Cajazeiras, cuja aquisição foi lavrada nas notas do Cartório Decarlinto, 10° Ofício de Notas, no livro 157, fls.23/24, à Prefeitura desse município, com sede na Rua Coronel Juvêncio Carneiro, 253, CNPJ n° 08.923.971/0001-15.
 
-**Art. 2°** O terreno de que trata o artigo anterior destina- se à construção de um conjunto habitacional.
+**Art. 2°** O terreno de que trata o artigo anterior destina-se à construção de um conjunto habitacional.
 
 **Art. 3°** O terreno objeto desta Lei retomará à posse do Estado doador, caso o enJe donatário, no prazo de 24 (vinte e quatro) meses, a contar da publicação desta Lei, não conclua a construção da obra apontada no artigo precedenteQ
 

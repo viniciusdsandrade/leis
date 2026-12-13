@@ -21,13 +21,13 @@ Autoriza o Poder Executivo a prestar garantia do Estado a contrato de f i- nanci
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica o Poder Executivo autorizado a pres- tar garantia do Estado, mediante a vinculação de parcelas do Fundo de Participação dos Estados e do Distrito Federal-FPE- aos seguin- tes contratos a serem celebrados entre a SOCIEDADE ANÔNIMA DE ELE- TRIFICAÇÃO DA PARA!BA-SAELPA e as CENTRAIS ELtTRICAS BRASILEIRAS S.A. - ELETROBRÃS:
+Art. lO - Fica o Poder Executivo autorizado a prestar garantia do Estado, mediante a vinculação de parcelas do Fundo de Participação dos Estados e do Distrito Federal-FPE- aos seguintes contratos a serem celebrados entre a SOCIEDADE ANÔNIMA DE ELETRIFICAÇÃO DA PARA!BA-SAELPA e as CENTRAIS ELtTRICAS BRASILEIRAS S.A. - ELETROBRÃS:
 
-I - Financiamento conversível em ações preferenci- ais, sem direito a voto, no montante de Cr$ 5.700.000.000,00 (cinco bilhões e setecentos milhões de cruzeiros) a preços de agosto de 1991;
+I - Financiamento conversível em ações preferenciais, sem direito a voto, no montante de Cr$ 5.700.000.000,00 (cinco bilhões e setecentos milhões de cruzeiros) a preços de agosto de 1991;
 
-II - Consolidação de financiamentos, em moeda nacio- nal e em fase de amortização, nas mesmas condições de garantia e de reajuste do saldo devedor estipuladas no contrato principal (inci- so I), no valor de Cr$ 30.000.000,00 (trinta milhões de cruzeiros) retroativo a 31 de janeiro de 1991; .·~
+II - Consolidação de financiamentos, em moeda nacional e em fase de amortização, nas mesmas condições de garantia e de reajuste do saldo devedor estipuladas no contrato principal (inciso I), no valor de Cr$ 30.000.000,00 (trinta milhões de cruzeiros) retroativo a 31 de janeiro de 1991; .·~
 
-III - Aditivo ao contrato no ECR-27/69, de 06/08/1969,~< para reforço de garantia, no valor de CAN$ 20.000.00 (vinte mil dó- lares canadenses), correspondentes em moeda nacional a Cr$ 12.700. 000,00 (doze milhões e setecentos mil cruzeiros), a preços de 25 de outubro de 1991.
+III - Aditivo ao contrato no ECR-27/69, de 06/08/1969,~< para reforço de garantia, no valor de CAN$ 20.000.00 (vinte mil dólares canadenses), correspondentes em moeda nacional a Cr$ 12.700. 000,00 (doze milhões e setecentos mil cruzeiros), a preços de 25 de outubro de 1991.
 
 CAE/nvs
 
@@ -35,10 +35,10 @@ P\f lUC Al> O NO D. OF ICI AL •JT "T~, DA TA
 
 La\_{.,,~.. 4 A .. \_j 191 ..i. . ~-1r<cTE C1 v iL UO GO VE RN AD O&
 
--2- Parágrafo Onico - Os recursos oriundos do finan- ciamento previsto no inciso I, destinam- se à quitação dos débi- tos da SAELPA, junto à Companhia Hidroelét rica do São Francis- co-CHESF, no montante, ali, especifica do.
+-2- Parágrafo Onico - Os recursos oriundos do financiamento previsto no inciso I, destinam-se à quitação dos débitos da SAELPA, junto à Companhia Hidroelét rica do São Francisco-CHESF, no montante, ali, especifica do.
 
 Art. 2Q - Esta Lei entra em vigor, na data de sua publicaçã o, revogadas as disposiçõ es em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de novembro de 1991; 103Q da Proclamaç ão da Repú- blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de novembro de 1991; 103Q da Proclamaç ão da República.
 
 GOVERNADOR EM EXERC!CIO

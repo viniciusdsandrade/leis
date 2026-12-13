@@ -17,15 +17,15 @@ baixado_em: 2026-11-21
 
 RESOLUÇÃO CONAMA nº 312, de 10 de outubro de 2002 Publicada no DOU no 203, de 18 de outubro de 2002, Seção 1, páginas 60-61
 
-Dispõe sobre o licenciamento ambiental dos empreendi- mentos de carcinicultura na zona costeira.
+Dispõe sobre o licenciamento ambiental dos empreendimentos de carcinicultura na zona costeira.
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, tendo em vista as competências que lhe foram conferidas pela Lei nº 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto nº 99.274, de 6 de junho de 1990, alterado pelo Decreto nº 3.942, de 27 de setembro de 2001, e tendo em vista o disposto nas Resoluções CONAMA nº 237, de 19 de dezembro de 1997, e nº 1, de 23 de janeiro de 1986 e em seu Regimento Interno, e Considerando que a Zona Costeira, nos termos do § 4o, art. 225 da Constituição Fe- deral, é patrimônio nacional e que sua utilização deve se dar de modo sustentável e em consonância com os critérios previstos na Lei nº 7.661, de 16 de maio de 1988; Considerando a fragilidade dos ambientes costeiros, em especial do ecossistema man- guezal, área de preservação permanente nos termos da Lei nº 4.771, de 15 de setembro 1965, com a definição especificada no inciso IX, art. 2o da Resolução do CONAMA nº 303, de 20 de março de 2002, e a necessidade de um sistema ordenado de planejamento e controle para preservá-los; Considerando a função sócio-ambiental da propriedade, prevista nos artigos 5o, inciso XXIII, 170, inciso VI, 182, § 2o, 186, inciso II e 225 da Constituição Federal; Considerando os Princípios da Precaução, da Prevenção, Usuário-Pagador e do Po- luidor-Pagador; Considerando a necessidade de serem editadas normas específicas para o licencia- mento ambiental de empreendimentos de cultivo de camarões na zona costeira; Considerando que a atividade de carcinicultura pode ocasionar impactos ambientais nos ecossistemas costeiros; Considerando a importância dos manguezais como ecossistemas exportadores de matéria orgânica para águas costeiras o que faz com que tenham papel fundamental na manutenção da produtividade biológica; Considerando que as áreas de manguezais, já degradadas por projetos de carcinicul- tura, são passíveis de recuperação; Considerando as disposições do Código Florestal, instituído pela Lei nº 4.771 de 1965, do Decreto Federal nº 2.869, de 9 de dezembro de 1998, do Zoneamento Ecológico-Eco- nômico, dos Planos de Gerenciamento Costeiro, e da Resolução CONAMA nº 303, de 2002, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, tendo em vista as competências que lhe foram conferidas pela Lei nº 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto nº 99.274, de 6 de junho de 1990, alterado pelo Decreto nº 3.942, de 27 de setembro de 2001, e tendo em vista o disposto nas Resoluções CONAMA nº 237, de 19 de dezembro de 1997, e nº 1, de 23 de janeiro de 1986 e em seu Regimento Interno, e Considerando que a Zona Costeira, nos termos do § 4o, art. 225 da Constituição Federal, é patrimônio nacional e que sua utilização deve se dar de modo sustentável e em consonância com os critérios previstos na Lei nº 7.661, de 16 de maio de 1988; Considerando a fragilidade dos ambientes costeiros, em especial do ecossistema manguezal, área de preservação permanente nos termos da Lei nº 4.771, de 15 de setembro 1965, com a definição especificada no inciso IX, art. 2o da Resolução do CONAMA nº 303, de 20 de março de 2002, e a necessidade de um sistema ordenado de planejamento e controle para preservá-los; Considerando a função sócio-ambiental da propriedade, prevista nos artigos 5o, inciso XXIII, 170, inciso VI, 182, § 2o, 186, inciso II e 225 da Constituição Federal; Considerando os Princípios da Precaução, da Prevenção, Usuário-Pagador e do Poluidor-Pagador; Considerando a necessidade de serem editadas normas específicas para o licenciamento ambiental de empreendimentos de cultivo de camarões na zona costeira; Considerando que a atividade de carcinicultura pode ocasionar impactos ambientais nos ecossistemas costeiros; Considerando a importância dos manguezais como ecossistemas exportadores de matéria orgânica para águas costeiras o que faz com que tenham papel fundamental na manutenção da produtividade biológica; Considerando que as áreas de manguezais, já degradadas por projetos de carcinicultura, são passíveis de recuperação; Considerando as disposições do Código Florestal, instituído pela Lei nº 4.771 de 1965, do Decreto Federal nº 2.869, de 9 de dezembro de 1998, do Zoneamento Ecológico-Eco- nômico, dos Planos de Gerenciamento Costeiro, e da Resolução CONAMA nº 303, de 2002, resolve:
 
-**Art. 1o** O procedimento de licenciamento ambiental dos empreendimentos de carci- nicultura na zona costeira obedecerá o disposto nesta Resolução, sem prejuízo de outras exigências estabelecidas em normas federais, estaduais e municipais.
+**Art. 1o** O procedimento de licenciamento ambiental dos empreendimentos de carcinicultura na zona costeira obedecerá o disposto nesta Resolução, sem prejuízo de outras exigências estabelecidas em normas federais, estaduais e municipais.
 
 **Art. 2o** É vedada a atividade de carcinicultura em manguezal.
 
-**Art. 3o** A construção, a instalação, a ampliação e o funcionamento de empreendi- mentos de carcinicultura na zona costeira, definida pela Lei nº 7.661, de 1988, e pelo Plano Nacional de Gerenciamento Costeiro, nos termos desta Resolução, dependem de licenciamento ambiental.
+**Art. 3o** A construção, a instalação, a ampliação e o funcionamento de empreendimentos de carcinicultura na zona costeira, definida pela Lei nº 7.661, de 1988, e pelo Plano Nacional de Gerenciamento Costeiro, nos termos desta Resolução, dependem de licenciamento ambiental.
 
 **Parágrafo único.** A instalação e a operação de empreendimentos de carcinicultura não prejudicarão as atividades tradicionais de sobrevivência das comunidades locais.
 
@@ -33,9 +33,9 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, tendo em vista as competências que
 
 PORTE ÁREA EFETIVAMENTE INUNDADA (ha) Pequeno Menor ou igual a 10,0 Médio Maior que 10,0 e menor ou igual a 50,0 Grande Maior que 50,0
 
-§ 1o Os empreendimentos com área menor ou igual a 10 (dez) ha poderão ser licen- ciados por meio de procedimento de licenciamento ambiental simplificado, desde que este procedimento tenha sido aprovado pelo Conselho Ambiental.
+§ 1o Os empreendimentos com área menor ou igual a 10 (dez) ha poderão ser licenciados por meio de procedimento de licenciamento ambiental simplificado, desde que este procedimento tenha sido aprovado pelo Conselho Ambiental.
 
-§ 2o No processo de licenciamento será considerado o potencial de produção ecologi- camente sustentável do estuário ou da bacia hidrográfica, definida e limitada pelo ZEE.
+§ 2o No processo de licenciamento será considerado o potencial de produção ecologicamente sustentável do estuário ou da bacia hidrográfica, definida e limitada pelo ZEE.
 
 § 3o Os empreendimentos com área maior que 10 (dez) ha, ficam sujeitos ao processo de licenciamento ambiental ordinário.
 
@@ -43,7 +43,7 @@ PORTE ÁREA EFETIVAMENTE INUNDADA (ha) Pequeno Menor ou igual a 10,0 Médio Maio
 
 § 5o Na ampliação dos projetos de carcinicultura os estudos ambientais solicitados serão referentes ao novo porte em que será classificado o empreendimento.
 
-**Art. 5o** Ficam sujeitos à exigência de apresentação de EPIA/RIMA, tecnicamente justi- ficado no processo de licenciamento, aqueles empreendimentos:
+**Art. 5o** Ficam sujeitos à exigência de apresentação de EPIA/RIMA, tecnicamente justificado no processo de licenciamento, aqueles empreendimentos:
 
 I - com área maior que 50 (cinqüenta) ha;
 
@@ -57,11 +57,11 @@ III - a serem localizados em áreas onde se verifique o efeito de adensamento pe
 
 **Art. 8o** O empreendedor ao solicitar a Licença Prévia - LP, Licença de Instalação - LI e Licença de Operação - LO para empreendimentos de carcinicultura deverá apresentar no mínimo os documentos especificados no anexo I.
 
-**Art. 9o** O órgão licenciador deverá exigir obrigatoriamente no licenciamento ou re- gularização de empreendimentos de carcinicultura as outorgas de direito de uso dos recursos hídricos.
+**Art. 9o** O órgão licenciador deverá exigir obrigatoriamente no licenciamento ou regularização de empreendimentos de carcinicultura as outorgas de direito de uso dos recursos hídricos.
 
 **Parágrafo único.** Fica vedada a instalação de empreendimentos em áreas de domínio da União nas quais não exista registro de ocupação ou aforamento anterior a fevereiro de 1997, nos termos do artigo 9o da Lei nº 9.636, de 15 de maio de 1998.
 
-**Art. 10.** O Órgão Ambiental licenciador deverá comunicar ao respectivo Conselho Ambiental, no prazo máximo de trinta dias, as Licenças Ambientais expedidas para car- cinicultura.
+**Art. 10.** O Órgão Ambiental licenciador deverá comunicar ao respectivo Conselho Ambiental, no prazo máximo de trinta dias, as Licenças Ambientais expedidas para carcinicultura.
 
 **Art. 11.** Quando da etapa de Licença de Instalação - LI será exigido Plano de Controle Ambiental - PCA, contendo no mínimo o que consta do anexo II desta Resolução.
 
@@ -69,17 +69,17 @@ III - a serem localizados em áreas onde se verifique o efeito de adensamento pe
 
 **Art. 13.** Esta Resolução aplica-se também aos empreendimentos já licenciados, que a ela deverão se ajustar.
 
-**Parágrafo único.** Os empreendimentos em operação na data de publicação desta Re- solução deverão requerer a adequação do licenciamento ambiental, no prazo de noventa dias, a partir da data de publicação desta Resolução, e ajustar-se no prazo máximo de trezentos e sessenta dias contados a partir do referido requerimento.
+**Parágrafo único.** Os empreendimentos em operação na data de publicação desta Resolução deverão requerer a adequação do licenciamento ambiental, no prazo de noventa dias, a partir da data de publicação desta Resolução, e ajustar-se no prazo máximo de trezentos e sessenta dias contados a partir do referido requerimento.
 
 **Art. 14.** Os projetos de carcinicultura, a critério do órgão licenciador, deverão observar, dentre outras medidas de tratamento e controle dos efluentes, a utilização das bacias de sedimentação como etapas intermediárias entre a circulação ou o deságüe das águas servidas ou, quando necessário, a utilização da água em regime de recirculação.
 
-**Parágrafo único.** A água utilizada pelos empreendimentos da carcinicultura deverá retornar ao corpo d’água de qualquer classe atendendo as condições definidas pela Re- solução do CONAMA nº 20, de 18 de junho de 1986193.
+**Parágrafo único.** A água utilizada pelos empreendimentos da carcinicultura deverá retornar ao corpo d’água de qualquer classe atendendo as condições definidas pela Resolução do CONAMA nº 20, de 18 de junho de 1986193.
 
 **Art. 15.** O descumprimento das disposições desta Resolução sujeitará o infrator às penalidades previstas na Lei nº 8.974, de 5 de janeiro de 1995194, na Lei nº 9.605, de 12 de fevereiro de 1998, e outros dispositivos legais pertinentes.
 
 **Art. 16.** Sem prejuízo das sanções penais e administrativas cabíveis, o órgão licenciador competente, mediante decisão motivada, poderá alterar os condicionantes e as medidas de controle e adequação, inclusive suspendendo cautelarmente a licença expedida, dentre outras providências necessárias, quando ocorrer:
 
-I - descumprimento ou cumprimento inadequado das medidas condicionantes pre- vistas no licenciamento, ou desobediência das normas legais aplicáveis, por parte do detentor da licença;
+I - descumprimento ou cumprimento inadequado das medidas condicionantes previstas no licenciamento, ou desobediência das normas legais aplicáveis, por parte do detentor da licença;
 
 II - fornecimento de informação falsa, dúbia ou enganosa, inclusive por omissão, em qualquer fase do procedimento de licenciamento ou no período de validade da licença;
 
@@ -87,7 +87,7 @@ III - superveniência de informações adicionais sobre riscos ao meio ambiente,
 
 **Art. 17.** A licença ambiental para atividades ou empreendimentos de carcinicultura será concedida sem prejuízo da exigência de autorizações, registros, cadastros, entre outros, em atendimento às disposições legais vigentes.
 
-**Art. 18.** No processo de licenciamento ambiental, os subscritores de estudos, documen- tos pareceres e avaliações técnicas são considerados peritos, para todos os fins legais.
+**Art. 18.** No processo de licenciamento ambiental, os subscritores de estudos, documentos pareceres e avaliações técnicas são considerados peritos, para todos os fins legais.
 
 **Art. 19.** Esta Resolução entra em vigor na data de sua publicação.
 
@@ -97,19 +97,19 @@ JOSÉ CARLOS CARVALHO - Presidente do Conselho
 
 ANEXO I DOCUMENTOS MÍNIMOS NECESSÁRIOS AO PROCESSO DE LICENCIAMENTO
 
-TIPO DE LICENÇA DOCUMENTOS MÍNIMOS NECESSÁRIOS 1. Comprovação de propriedade, posse ou cessão de uso da área do em- preendimento; 2. Requerimento da LP; 3. Cópia da publicação do pedido da LP; 4. Certidão de anuência da Prefeitura Municipal, e da Secretaria do Patri- mônio da União, quando couber; Licença Prévia - LP 5. Estudos de Viabilidade Técnica, Econômica, Social e Ambiental, inclusi- ve EIA/RIMA ou EA, o que couber; 6. Cópia do pedido de outorga de direito de uso dos recursos hídricos; 7. Registro no Cadastro Técnico Federal de atividades potencialmente po- luidoras e/ou utilizadoras de recursos naturais, emitido pelo IBAMA; 8. Certidão negativa de débitos financeiros de natureza ambiental e certi- dão negativa de infração ambiental administrativamente irrecorrível. 1. Requerimento da LI; 2. Cópia da publicação do pedido da LI; 3. Cópia da publicação da concessão da LP; 4. Projetos ambientais, inclusive os de tratamento de efluentes, de enge- nharia e quanto aos aspectos tecnológicos e metodológicos de todas as etapas do cultivo, e do pré-processamento e processamento, neste caso, quando couber; Licença de Instalação - LI 5. Registro de aqüicultor emitido pelo Ministério da Agricultura e Abaste- cimento; 6. Plano de Controle Ambiental - PCA; 7. Cópia do documento de outorga de direito de uso dos recursos hídri- cos; 8. Autorização de desmatamento ou de supressão de ecossistemas natu- rais, expedida pelo órgão ambiental competente, quando for o caso. 1. Requerimento da LO; 2. Cópia da publicação do pedido da LO; 3. Cópia da publicação da concessão da LI; Licença do Operação - LO 4. Licença Ambiental de cada um dos laboratórios fornecedores das pós- larvas; 5. Programa de Monitoramento Ambiental - PMA.
+TIPO DE LICENÇA DOCUMENTOS MÍNIMOS NECESSÁRIOS 1. Comprovação de propriedade, posse ou cessão de uso da área do empreendimento; 2. Requerimento da LP; 3. Cópia da publicação do pedido da LP; 4. Certidão de anuência da Prefeitura Municipal, e da Secretaria do Patrimônio da União, quando couber; Licença Prévia - LP 5. Estudos de Viabilidade Técnica, Econômica, Social e Ambiental, inclusive EIA/RIMA ou EA, o que couber; 6. Cópia do pedido de outorga de direito de uso dos recursos hídricos; 7. Registro no Cadastro Técnico Federal de atividades potencialmente poluidoras e/ou utilizadoras de recursos naturais, emitido pelo IBAMA; 8. Certidão negativa de débitos financeiros de natureza ambiental e certidão negativa de infração ambiental administrativamente irrecorrível. 1. Requerimento da LI; 2. Cópia da publicação do pedido da LI; 3. Cópia da publicação da concessão da LP; 4. Projetos ambientais, inclusive os de tratamento de efluentes, de engenharia e quanto aos aspectos tecnológicos e metodológicos de todas as etapas do cultivo, e do pré-processamento e processamento, neste caso, quando couber; Licença de Instalação - LI 5. Registro de aqüicultor emitido pelo Ministério da Agricultura e Abastecimento; 6. Plano de Controle Ambiental - PCA; 7. Cópia do documento de outorga de direito de uso dos recursos hídricos; 8. Autorização de desmatamento ou de supressão de ecossistemas naturais, expedida pelo órgão ambiental competente, quando for o caso. 1. Requerimento da LO; 2. Cópia da publicação do pedido da LO; 3. Cópia da publicação da concessão da LI; Licença do Operação - LO 4. Licença Ambiental de cada um dos laboratórios fornecedores das pós- larvas; 5. Programa de Monitoramento Ambiental - PMA.
 
 ANEXO II PLANO DE CONTROLE AMBIENTAL PARÂMETROS MÍNIMOS
 
 1. Identificação do Empreendedor/ Empreendimento Nome/Razão Social: Endereço: CPF/CNPJ:
 
-2. Caracterização do Empreendimento - Inserção locacional georeferenciada do empreendimento; - Descrição da área de influencia direta e indireta do empreendimento; - Justificativa do empreendimento em termos de importância do contexto socioeco- nômico da região; - Justificativa locacional; - Descrição e fluxograma do processo de cultivo; - Tipo de equipamentos utilizados (justificativa); - Detalhamento da vegetação existente, áreas alagadas e alagáveis e cursos d’água.
+2. Caracterização do Empreendimento - Inserção locacional georeferenciada do empreendimento; - Descrição da área de influencia direta e indireta do empreendimento; - Justificativa do empreendimento em termos de importância do contexto socioeconômico da região; - Justificativa locacional; - Descrição e fluxograma do processo de cultivo; - Tipo de equipamentos utilizados (justificativa); - Detalhamento da vegetação existente, áreas alagadas e alagáveis e cursos d’água.
 
-3. Diagnóstico ambiental - Caracterização da área de influência direta e indireta do empreendimento contendo o de- talhamento dos aspectos qualitativos e quantitativos da água para captação e lançamento;
+3. Diagnóstico ambiental - Caracterização da área de influência direta e indireta do empreendimento contendo o detalhamento dos aspectos qualitativos e quantitativos da água para captação e lançamento;
 
-- Caracterização da área do entorno abrangendo vias de acesso, aglomerados popu- lacionais, industriais, agropecuários, dentre outros; - Caracterização do meio físico e biológico abrangendo a geologia, pedologia, geomor- fologia, fauna e flora (terrestre e aquática), da área em questão.
+- Caracterização da área do entorno abrangendo vias de acesso, aglomerados populacionais, industriais, agropecuários, dentre outros; - Caracterização do meio físico e biológico abrangendo a geologia, pedologia, geomorfologia, fauna e flora (terrestre e aquática), da área em questão.
 
-4. Avaliação dos impactos ambientais - Identificar, mensurar e avaliar os impactos ambientais significativos nas fases de pla- nejamento, implantação, operação e desativação do empreendimento, dentre outros; Possíveis impactos devidos à implantação do empreendimento: - Degradação do ecossistema e da paisagem; - Exploração de áreas de empréstimo para aterro (construção de talude); - Risco de remobilização de sedimentos para a coluna d`água na fase de implanta- ção; - Perda da cobertura vegetal; - Redução da capacidade assimilativa de impactos futuros; - Redução de áreas de proteção/berçários de espécies autóctones/nativas; - Redução de áreas propícias à presença de espécies em extinção; - Risco de alteração de refúgios de aves-migratórias; - Alteração da função de filtro biológico; - Comprometimento dos corredores de trânsito de espécies nativas; - Impacto dos resíduos resultantes dos processos de cultivo, pré-processamento e processamento; - Alterações físico-químicas e biológicas de corpos receptores de efluentes; - Impactos sobre o aqüífero e conseqüente aumento da cunha salina; - Recuperação de áreas abandonadas pelo cultivo; - Risco de introdução de espécies exóticas.
+4. Avaliação dos impactos ambientais - Identificar, mensurar e avaliar os impactos ambientais significativos nas fases de planejamento, implantação, operação e desativação do empreendimento, dentre outros; Possíveis impactos devidos à implantação do empreendimento: - Degradação do ecossistema e da paisagem; - Exploração de áreas de empréstimo para aterro (construção de talude); - Risco de remobilização de sedimentos para a coluna d`água na fase de implantação; - Perda da cobertura vegetal; - Redução da capacidade assimilativa de impactos futuros; - Redução de áreas de proteção/berçários de espécies autóctones/nativas; - Redução de áreas propícias à presença de espécies em extinção; - Risco de alteração de refúgios de aves-migratórias; - Alteração da função de filtro biológico; - Comprometimento dos corredores de trânsito de espécies nativas; - Impacto dos resíduos resultantes dos processos de cultivo, pré-processamento e processamento; - Alterações físico-químicas e biológicas de corpos receptores de efluentes; - Impactos sobre o aqüífero e conseqüente aumento da cunha salina; - Recuperação de áreas abandonadas pelo cultivo; - Risco de introdução de espécies exóticas.
 
 5. Proposta de controle e mitigação dos impactos - Indicar e detalhar medidas, através de projetos técnicos e atividades que visem a mitigação dos impactos.
 
@@ -123,6 +123,6 @@ estações seca e chuvosa Identificar a estrutura quali-quantitativa da comunida
 
 3 - CRONOGRAMA Apresentar cronograma de execução do Plano de Monitoramento durante o período de validade da Licença de Operação.
 
-4 - RELATÓRIO TÉCNICO Apresentar os relatórios técnicos dos parâmetros hidrobiológicos e dos parâmetros biológicos no prazo de trinta dias após cada coleta, e relatório anual com todos os dados analisados e interpretados, no qual deverão constar as principais alterações ambientais, decorrentes do empreendimento, bem como fazer comparações com as análises ante- riores.
+4 - RELATÓRIO TÉCNICO Apresentar os relatórios técnicos dos parâmetros hidrobiológicos e dos parâmetros biológicos no prazo de trinta dias após cada coleta, e relatório anual com todos os dados analisados e interpretados, no qual deverão constar as principais alterações ambientais, decorrentes do empreendimento, bem como fazer comparações com as análises anteriores.
 
 Este texto não substitui o publicado no DOU, de 18 de outubro de 2002

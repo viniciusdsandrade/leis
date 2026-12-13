@@ -28,7 +28,7 @@ D E C R E T A
 
 **Art. 3º** - Este Decreto entrará em vigor na data de sua publicação.
 
-**Art. 4º** - Revogam- se as disposições em contrário.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA BAHIA, em 17 de julho de 2003.
 

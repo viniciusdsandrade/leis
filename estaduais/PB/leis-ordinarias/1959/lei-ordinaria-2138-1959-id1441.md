@@ -21,7 +21,7 @@ Cria o municí ,- io de Caci m b~ de Dentro e dá ou tras providêne ias .
 
 o Go ve rnador d e Esta do d a Par a fb .. ;
 
-Faço saber qu e o ?ode r Le e islativo decre ta e eu san- ciono a s egu inte Lei : Art . 12 - E criado o munic ípi o de Caci mba de Dentro , com sede na a t ual vila do mesmo nome , 'lu e fica elevada à catego ri ~ de cidade .
+Faço saber qu e o ?ode r Le e islativo decre ta e eu sanciono a s egu inte Lei : Art . 12 - E criado o munic ípi o de Caci mba de Dentro , com sede na a t ual vila do mesmo nome , 'lu e fica elevada à catego ri ~ de cidade .
 
 **Art. 22** - O m~ll1icípio de Caci mba de Den tro terá os seguintes l imites : ao O;;;STE pelo Estado do Hio Grande do Nor t e , estrada de 1.Ja l hada da Cruz, do município de são José de Campest re e ainda c om o munici!)io de Cui tê até encontra r com o rio Cu r ima ta ú ; (VETADO) Ao NORTE, partindo do Anafê , na est rada carr oç ável - 'lue vai pa ra o açu de de Lagoa da l;Jat a, sC1in do na es t r ada de r oda- gem que li t:a Araruna a Cacimba de Dentro at é a estra da que vai pa ra Mo cot6, passan do em Doa Vi sta, at é o li mite com o munic í pio de são Jos é de Campestre , do Rio Gr ande do Norte . Art . )2 - Enquanto não se veri fic arem as e leiç õ es f'~ ra Prefeito , Vice-Prefeito e Ver eadores no mun ic í pio ora criado , o Poder Executivo se rá exercido por um Prefeito nomeado pelo Go vernador do Estado , o qual "lém das atribuições definidas em Le:i, poderá elaborar o orçamento e expedir De cre to s-Leis "ad- r eferen - dum li da Câmara Muni c i pal • Art . 42 - As elei ções para Prefeito , Vice- Prefeito e Ve re a dores re a lizar- se - ao em data designada pe l o ~ribunal ~{e ..':~io - na1 Elei to r al , de aca r do com a lecislaçio em vigar.
 
@@ -33,7 +33,7 @@ Pará g rafo único - ' " (VE'l'ADü) .
 
 Art . 6Q - . . . (VETADO) .
 
-Art . 7 Q F i ca criad o o Com issariad o de Polícia do munie i pi o de Caci mba de Dentro , com os respec t ivos Sup len tes , na forma - da 1eeislação em vi go r . Art . 8 2 - Para o correr à s d espesas c om a execu çao da p re - sent e Lei, fica o Po der Executivo autorizado a abrir o c rédi to es- pec ia l a té a quan tia de Cr:[\ 200 . 000 , 00 (du ze nt os mil cruz eiro s) .
+Art . 7 Q F i ca criad o o Com issariad o de Polícia do munie i pi o de Caci mba de Dentro , com os respec t ivos Sup len tes , na forma - da 1eeislação em vi go r . Art . 8 2 - Para o correr à s d espesas c om a execu çao da p re - sent e Lei, fica o Po der Executivo autorizado a abrir o c rédi to espec ia l a té a quan tia de Cr:[\ 200 . 000 , 00 (du ze nt os mil cruz eiro s) .
 
 Ar t . 9 2 - Esta Lei entrará em v i go r no di a 12 de Se tembro de 1 959 e a i nstal a ção do mu nic í pio e Comissariado d e Pol í cia será fe ita até o dia 30 d o me smo mes .
 

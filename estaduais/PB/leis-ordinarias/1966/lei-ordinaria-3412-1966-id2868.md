@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Ao inciso III, da Tabela "B" da Lei n? 3.358, de 2 de agosto de 1965, acrescente-se "Procurador Fiscal, nos inventários e executivos fiscais - 8 iồỊi
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de janeiro de 1966; 78 da Proclamação da República Bais
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de janeiro de 1966; 78 da Proclamação da República Bais
 
 29: 1

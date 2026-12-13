@@ -35,13 +35,13 @@ lO - O Policial-Militar promovido nas condições de~ § te artigo será, na mes
 
 PU IUC AD O NO D. OFICIAL DESTA DA TA r- oi 1 O f 1 191 "7
 
-Art. 2Q - As promoções referidas no artigo anterior se- rão processadas nas datas fixadas na Lei nQ 3.908, de 14 de julho de 1977, e no Decreto nQ 8.463, de 22 de abril de 1980, e deverão serre- queridas até o 30Q (trigésimo) dia anterior ao da data para a promo- çao.
+Art. 2Q - As promoções referidas no artigo anterior serão processadas nas datas fixadas na Lei nQ 3.908, de 14 de julho de 1977, e no Decreto nQ 8.463, de 22 de abril de 1980, e deverão serre- queridas até o 30Q (trigésimo) dia anterior ao da data para a promoçao.
 
 **Parágrafo único** - Os Policiais-Militares considerados inabilitados pelas Comissões de Promoções para o acesso ao posto ou graduação imediata, não concorrerão às promoções previstas no artigo anterior."
 
 Art. 2Q - Revogam-se as disposições em contrário.
 
-Art. 3Q - Esta Lei entra em vigor na data de sua publi- cação.
+Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 29 de junho de 1990; 102Q da Proclamação da República.
 

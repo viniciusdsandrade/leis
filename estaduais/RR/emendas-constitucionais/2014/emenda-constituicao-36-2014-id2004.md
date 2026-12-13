@@ -25,7 +25,7 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saber que o P
 
 **Art. 27-A.** O servidor público estadual que seja responsável legal e cuida diretamente de pessoa com deficiência ou idoso que, comprovadamente, necessita de assistência permanente, independentemente de está sobre tratamento terapêutico, terá a redução de 50% de sua carga horária de trabalho, sem prejuízo de sua integral remuneração. (AC)
 
-**§1°** Para fins de concessão do beneficio de que trata este artigo, considera portador de necessidade especial a pessoa idosa ou de qualquer idade portadora de deficiência física ou mental comprovada e que tenha dependência sócio- educacional e econômica do servidor público.
+**§1°** Para fins de concessão do beneficio de que trata este artigo, considera portador de necessidade especial a pessoa idosa ou de qualquer idade portadora de deficiência física ou mental comprovada e que tenha dependência sócio-educacional e econômica do servidor público.
 
 **§2°** A redução da carga horária de que trata este artigo perdurará enquanto permanecer a necessidade de assistência e a dependência econômica do portador de necessidade especial ou idoso.
 

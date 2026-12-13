@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.riocrespo.ro.leg.br/norma/1553"
 fonte_texto: "https://sapl.riocrespo.ro.leg.br/media/sapl/public/normajuridica/2024/1553/emenda_a_lei_organica_de_rio_crespo_n.002-2024.pdf"
 sha256_fonte: "59341e35644e0bc0654d15ef912bd074b0f11cccf1cf83548c8f512306837d9b"
-sha256_texto: "be6f719c3fcea03e0c3544e6cf3a8b8a3b93b1a0d0e63c5593eb0f02f1573367"
+sha256_texto: "f61fb1e5eb45c661806caa462b675ca9343ecb6eb9bfcb06f252bc15654bcb3b"
 baixado_em: "2026-10-16"
 ---
 
@@ -127,7 +127,7 @@ Art. 76-C, Art. 76-D, Art. 76-E, Art. 76-F, Art. 76-G, Art. 76-H, Art. 76-I, na 
 
 Da Advocacia Pública
 
-<Art. 76-A. A Procuradoria-Geral do Município é a instituição que, diretamente, representa o Município judicial e extrajudicialmente, cabendo- lhe, nos termos da lei que dispuser sobre sua organização e funcionamento as atividades de consultoria e assessoramento jurídico na defesa do interesse público dos órgãos e entidades da administração direta e indireta do Poder Executivo Municipal.=
+<Art. 76-A. A Procuradoria-Geral do Município é a instituição que, diretamente, representa o Município judicial e extrajudicialmente, cabendo-lhe, nos termos da lei que dispuser sobre sua organização e funcionamento as atividades de consultoria e assessoramento jurídico na defesa do interesse público dos órgãos e entidades da administração direta e indireta do Poder Executivo Municipal.=
 
 https://lxsign.lxsistemas.com.br/cmriocrespo/documento/documentoAssinado/8818. Folha 5 de 14 <Art. 76-B. Compete exclusivamente à Procuradoria-Geral do Município a execução da dívida ativa de natureza tributária do Município de Rio Crespo- RO, observado o disposto em Lei de iniciativa do Poder Executivo.=
 
@@ -319,7 +319,7 @@ https://lxsign.lxsistemas.com.br/cmriocrespo/documento/documentoAssinado/8818. F
 
 Servidores Efetivos providos nos cargos de Controlador Interno da administração pública direta e indireta do Município de Rio Crespo-RO.=
 
-<Art. 115-F. Compete ao Conselho Superior o monitoramento Interno da atuação administrativa e orçamentária da Controladoria Geral e a supervisão da atuação institucional e cumprimento deveres funcionais previstos em lei de seus membros e assegurar as prerrogativas de autonomia profissional e independência técnica dos Controladores Internos do Munícipio, cabendo- lhe, além de outras atribuições que lhe forem conferidas pela Lei, respeitadas as prerrogativas de atuação e os procedimentos éticos disciplinares de
+<Art. 115-F. Compete ao Conselho Superior o monitoramento Interno da atuação administrativa e orçamentária da Controladoria Geral e a supervisão da atuação institucional e cumprimento deveres funcionais previstos em lei de seus membros e assegurar as prerrogativas de autonomia profissional e independência técnica dos Controladores Internos do Munícipio, cabendo-lhe, além de outras atribuições que lhe forem conferidas pela Lei, respeitadas as prerrogativas de atuação e os procedimentos éticos disciplinares de
 
 Conselho de Classe.=
 

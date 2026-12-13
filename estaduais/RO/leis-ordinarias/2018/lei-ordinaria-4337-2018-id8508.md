@@ -223,7 +223,7 @@ VI - amortização da dívida - 6.
 
 **§ 4º.** A Reserva do Regime Próprio de Previdência Social será alocada na Unidade Orçamentária Fundo Previdenciário, Capitalizado do IPERON, e será classificada no Grupo de Natureza de Despesa 9.
 
-**§ 5º.** A modalidade de aplicação destina-se a indicar se os recursos serão aplicados diretamente pela Unidade detentora do crédito orçamentário ou transferidos, ainda que na forma de descentralização, a outras esferas de Governo, Órgãos ou Entidades, de acordo com a especificação estabelecida, observando- se, no mínimo, o seguinte detalhamento:
+**§ 5º.** A modalidade de aplicação destina-se a indicar se os recursos serão aplicados diretamente pela Unidade detentora do crédito orçamentário ou transferidos, ainda que na forma de descentralização, a outras esferas de Governo, Órgãos ou Entidades, de acordo com a especificação estabelecida, observando-se, no mínimo, o seguinte detalhamento:
 
 I - transferências à União - 20;
 

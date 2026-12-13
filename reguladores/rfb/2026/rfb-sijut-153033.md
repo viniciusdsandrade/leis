@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153033
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153033/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153033"
-sha256_texto: "ce093f70a2c1f76958241c689542bdcb515473ca0b9887e65542ca250b415c59"
+sha256_texto: "53798d820ba90b07822b9ae6b6995132815b4b4bb2674aabc45fe6213ffcb539"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -91,7 +91,7 @@ CONCLUSÃO
 
 14. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1 c/c RGI 3b (texto da posição 39.26), RGI 6 (texto da subposição 3926.90) e RGC 1 (texto do item fechado 3926.90.90) da Nomenclatura Comum do Mercosul (NCM/SH), constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex n.º 272, de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto n.º 11.158, de 2022, e subsídios extraídos das Nesh aprovadas pelo Decreto nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, e
 
-As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo- se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
+As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
 alterações posteriores, o rodízio objeto da consulta formulada neste processo classifica-se no código NCM/SH 3926.90.90, sem enquadramento em Ex da Tipi.
 

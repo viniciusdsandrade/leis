@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. DE 19 62-
 
 LEI N.° 2.924, DE 20 DE AGOSTO Autoriza o Chefe do Bagontivo a doar, ao municipio de muxinana, una fai ra de terra de 470 › 230 metros, pex - concente ao retado, para tine de pro - Longenentos de rune ja existentes, sobrão con a planta e loteamento apro vados pela Frefeitura local.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei: Arte 18 - Fica autorizado o Chefe do Exeouti vo a doar, ao l'unicípio de uxinenê, uno friza de terra de 470 y 230 retros, pertencente ao Entedo, par: fine de prolongones- to do ruas já exietentes, de acôrdo coe: e planta • lotemmento, apromdos pela refoltara local.
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: Arte 18 - Fica autorizado o Chefe do Exeouti vo a doar, ao l'unicípio de uxinenê, uno friza de terra de 470 y 230 retros, pertencente ao Entedo, par: fine de prolongones- to do ruas já exietentes, de acôrdo coe: e planta • lotemmento, apromdos pela refoltara local.
 
 **Art. 28** - O terreno er questão destinar-se é à loonli: ação dos imbreie pablicos federale, octoduais, runios palo, autárquicos, entidados proticalaros de cartões associati vo, não podendo a Prefoltura, sob hipóteso alguns, cedor e sua posse ou transforir o seu doninio, parcial ou total, a portiog
 

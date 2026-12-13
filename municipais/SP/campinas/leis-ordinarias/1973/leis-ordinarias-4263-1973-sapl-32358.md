@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/32358"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1973/32358/32358_texto_integral.pdf"
 sha256_fonte: "ff0b0bba664dbc82e6e7aa058b305e3e03c0f8b662f50a214150fbcb8897696f"
-sha256_texto: "04e0577c0e0c5d5ca9b90b265c6bf7942d145d15f3afd530836a74dfbc8c4b39"
+sha256_texto: "d5c929c6bef714e4d8ddb0b6c58fae4c1a4accc65c8c46cd9edad573b53ed57f"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,9 +27,9 @@ Decreto-lei Estadual Complementar n.o 9 de 31 de dezembro de 1.969, 1990/7: sanc
 
 I — Faixa de terreno, remanescente do imóvel n.o 1616 da Av. Dr. Moraes Sales, com 42,40 m2 de área, medindo: 3,70m pelo alinhamento G da Av. Dr. Moraes Sales; 11,73m lateralmente à esquerda divisando com o DI o imóvel n.o 1602; 11,66m lateralmente à direita divisando com o imó- MA vel n.o 1620 e 3,57m pelos fundos divisando com o imóvel n.o 1602.
 
-II - Faixa de terreno, remanescente do imóvel n.o 1620 da Av. Dr. Moraes Sales, com 63,00 m2 de área, medindo: 5,57m pelo alinhamen- to da Av. Dr. Moraes Sales; 11,66m lateralmente à esquerda divisando com o imóvel n.o 1616; 1,70m mais 0,20m mais 9,96m divisando com o imóvel n. o 1630 e 5,29m divisando com o imóvel no 1602 Artigo 2.o — Fica a Prefeitura Municipal autorizada a vender aos Srs. José Francisco Bento Homem de Mello, Arthur Arnaldo Pereira Borgonovi e Rodolfo Carlos Godoy Tella, proprietários do imóvel n.o Dr. Moraes Sales, de acordo com o parágrafo 2.o do artigo 1602 da Av. 63 do Decreto-Lei Complementar Estadual n.o 9, de 31 de dezembro de 1.969, as faixas de terreno descritas no artigo anterior, pelos preços de onze mil quatrocentos e quarenta e oito cruzeiros (Cr$ 11.448,00) e de- zessete mil e dez cruzeiros (Cr$ 17.010,00), respectivamente, conforme elementos constantes do protocolado n.o 34.907, de 3 de dezembro de (3). Defiro, concedend io in (dor) 1.971, em nome de Affonso Waldemar Capellaro.
+II - Faixa de terreno, remanescente do imóvel n.o 1620 da Av. Dr. Moraes Sales, com 63,00 m2 de área, medindo: 5,57m pelo alinhamento da Av. Dr. Moraes Sales; 11,66m lateralmente à esquerda divisando com o imóvel n.o 1616; 1,70m mais 0,20m mais 9,96m divisando com o imóvel n. o 1630 e 5,29m divisando com o imóvel no 1602 Artigo 2.o — Fica a Prefeitura Municipal autorizada a vender aos Srs. José Francisco Bento Homem de Mello, Arthur Arnaldo Pereira Borgonovi e Rodolfo Carlos Godoy Tella, proprietários do imóvel n.o Dr. Moraes Sales, de acordo com o parágrafo 2.o do artigo 1602 da Av. 63 do Decreto-Lei Complementar Estadual n.o 9, de 31 de dezembro de 1.969, as faixas de terreno descritas no artigo anterior, pelos preços de onze mil quatrocentos e quarenta e oito cruzeiros (Cr$ 11.448,00) e dezessete mil e dez cruzeiros (Cr$ 17.010,00), respectivamente, conforme elementos constantes do protocolado n.o 34.907, de 3 de dezembro de (3). Defiro, concedend io in (dor) 1.971, em nome de Affonso Waldemar Capellaro.
 
 **Parágrafo único** — O pagamento pela aquisição das áreas de De Maria terreno deverá ser feito à vista. Artigo 3.0 — A escritura deverá ser lavrada no prazo de noventa (90) dias, contados da data da publicação desta lei.
 
-**Parágrafo único** — Não sendo lavrada a escritura no prazo des- te artigo, as áreas serão reavaliadas para atualização dos preços Artigo 4.o — As despesas decorrentes da venda autorizada por Apareci esta lei ficarão a cargo do comprador. Esta lei entrará em vigor na data de sua publica- Artigo 5.0 - ção, revogadas as disposições em contrário. Campinas, 8 de março de 1973 DR. LAURO PÉRICLES GONCALVES PREFEITO MUNICIPAL
+**Parágrafo único** — Não sendo lavrada a escritura no prazo deste artigo, as áreas serão reavaliadas para atualização dos preços Artigo 4.o — As despesas decorrentes da venda autorizada por Apareci esta lei ficarão a cargo do comprador. Esta lei entrará em vigor na data de sua publica- Artigo 5.0 - ção, revogadas as disposições em contrário. Campinas, 8 de março de 1973 DR. LAURO PÉRICLES GONCALVES PREFEITO MUNICIPAL
 

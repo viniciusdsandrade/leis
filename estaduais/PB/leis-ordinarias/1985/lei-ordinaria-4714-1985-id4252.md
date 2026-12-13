@@ -23,23 +23,23 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Poder Executivo autorizado a pro ceder a alteração da natureza Jurídica da sociedade de economia mis ta A UNIÃO - Companhia Editora, obedecida a legislação federal per tinente.
 
-**Art. 2º** - A alteração de que trata o artigo ante- rior proceder-se-á através de transformação da entidade em Órgão de Regime Especial, por Decreto do Poder Executivo, observados os cri térios da lei n° 3.936, de 22 de novembro de 1977, e as seguintes condições:
+**Art. 2º** - A alteração de que trata o artigo anterior proceder-se-á através de transformação da entidade em Órgão de Regime Especial, por Decreto do Poder Executivo, observados os cri térios da lei n° 3.936, de 22 de novembro de 1977, e as seguintes condições:
 
 I - sejam mantidos os mesmos objetivos da entidade;
 
 II - não haja acréscimo de despesas para o erário es tadual;
 
-III - não haja aumento quantitativo no Quadro de Pes- soal;
+III - não haja aumento quantitativo no Quadro de Pessoal;
 
 IV - seja adotado o regime estatutário;
 
-V - seja o patrimônio da entidade sucedida reverti- do ao Estado e afetado ao órgão sucessor;
+V - seja o patrimônio da entidade sucedida revertido ao Estado e afetado ao órgão sucessor;
 
-VI - sejam estendidos ao órgão sucessor todas as fran quias, isenções e privilégios inerentes aos ór- gãos da Administração Direta do Poder Executivo.
+VI - sejam estendidos ao órgão sucessor todas as fran quias, isenções e privilégios inerentes aos órgãos da Administração Direta do Poder Executivo.
 
 REFUBLICADO NO D. OFICIAL DESTA DATA OFCIAL PUBLICAD ENO PIA DO Y
 
-**Parágrafo único** - O ato normativo de insti tucionalização do órgão sucessor definirá a sua natureza, finalidade, estrutura, vinculação, competência ôrganica e funcional, regime disciplinar, bem como os critérios transformação, transposição, e aproveitamento dos emprega- dos que irão integrar o seu Quadro de Pessoal, inclusive quantitativos, códigos, classes e níveis de vencimentos.
+**Parágrafo único** - O ato normativo de insti tucionalização do órgão sucessor definirá a sua natureza, finalidade, estrutura, vinculação, competência ôrganica e funcional, regime disciplinar, bem como os critérios transformação, transposição, e aproveitamento dos empregados que irão integrar o seu Quadro de Pessoal, inclusive quantitativos, códigos, classes e níveis de vencimentos.
 
 **Art. 38** - Os atuais empregados de A UNIÃO - Companhia Editora serão integrados sob o regime estatutário, e estabilizados, se, no prazo de trinta (30) dias, contados da publicação do Decreto de institucionalização do órgão su cessor, manifestarem, expressamente, opção por esse regime de trabalho.
 

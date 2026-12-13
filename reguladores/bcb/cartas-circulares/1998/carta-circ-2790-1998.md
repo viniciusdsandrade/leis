@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002790
 
 Altera a quantidade de vias do bloqueto de cobranca, modelo CADOC 24044-4.
 
-Em face da necessidade de aprimoramento do bloqueto de cobranca, modelo CADOC 24044-4, instituido pela Carta-Circular n. 2.414, de 07.10.93, ficam alteradas as suas especificacoes, com vali- dade a partir de 31.03.98, na forma das instrucoes em anexo.
+Em face da necessidade de aprimoramento do bloqueto de cobranca, modelo CADOC 24044-4, instituido pela Carta-Circular n. 2.414, de 07.10.93, ficam alteradas as suas especificacoes, com validade a partir de 31.03.98, na forma das instrucoes em anexo.
 
 2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
@@ -70,9 +70,9 @@ I - parte superior esquerda: o nome do banco, podendo conter o logotipo e, a dir
 
 Nota: no numero-codigo, caracter com 5 mm e tracos ou fios de 1,2 mm.
 
-II - parte superior direita: deve haver representacao numeri- ca do conteudo do codigo de barras, com dimensoes de 3,5 mm a 4 mm e tracos ou fios de 0,3 mm, distribuida em 5 (cinco) campos, como a seguir, sendo que, para cada um dos 3 (tres) primeiros campos, um digito verificador (modulo-10) e, entre cada campo, espaco equivalente a 2 (duas) posicoes, permitindo a digitacao dos dados, no caso de rejeicao pela leitura do codigo:
+II - parte superior direita: deve haver representacao numerica do conteudo do codigo de barras, com dimensoes de 3,5 mm a 4 mm e tracos ou fios de 0,3 mm, distribuida em 5 (cinco) campos, como a seguir, sendo que, para cada um dos 3 (tres) primeiros campos, um digito verificador (modulo-10) e, entre cada campo, espaco equivalente a 2 (duas) posicoes, permitindo a digitacao dos dados, no caso de rejeicao pela leitura do codigo:
 
-1. Campo - composto pelo codigo do banco, codigo da moe- da, as cinco primeiras posicoes do campo livre e digito verificador deste campo;
+1. Campo - composto pelo codigo do banco, codigo da moeda, as cinco primeiras posicoes do campo livre e digito verificador deste campo;
 
 2. Campo - composto pelas posicoes 6. a 15. do campo livre e digito verificador deste campo;
 
@@ -80,11 +80,11 @@ II - parte superior direita: deve haver representacao numeri- ca do conteudo do 
 
 4. Campo - digito verificador do codigo de barras; e
 
-5. Campo - composto pelo valor nominal do documento, sem indicacao de zeros a esquerda e sem edicao (sem ponto e sem virgula). Quando se tratar de valor zerado, a re- presentacao deve ser 000 (tres zeros).
+5. Campo - composto pelo valor nominal do documento, sem indicacao de zeros a esquerda e sem edicao (sem ponto e sem virgula). Quando se tratar de valor zerado, a representacao deve ser 000 (tres zeros).
 
 Nota 1: editar os tres primeiros campos com um ponto.
 
-Nota 2: os dados da representacao numerica nao se apre- sentam na mesma ordem do codigo de barras, mas sim de acordo com a sequencia descrita acima.
+Nota 2: os dados da representacao numerica nao se apresentam na mesma ordem do codigo de barras, mas sim de acordo com a sequencia descrita acima.
 
 Nota 3: os digitos verificadores referentes aos 1., 2. e 3. campos nao sao representados no codigo de barras.
 
@@ -94,7 +94,7 @@ III - quadro de impressao:
 
 anexo;
 
-- o tamanho de cada campo (numero de posicoes) pode va- riar, desde que obedecidas a mesma disposicao do modelo e as dimensoes minimas do formulario;
+- o tamanho de cada campo (numero de posicoes) pode variar, desde que obedecidas a mesma disposicao do modelo e as dimensoes minimas do formulario;
 
 - os campos nao utilizados podem ficar sem indicacao;
 
@@ -106,9 +106,9 @@ IV - na parte inferior, abaixo do quadro de impressao:
 
 - na extremidade esquerda: campo destinado a indicacao obrigatoria do codigo de barras, que deve ser do tipo "2 de 5 intercalado";
 
-Nota 1: "2 de 5" significa que 5 barras definem 1 ca- racter, sendo que duas delas sao barras largas.
+Nota 1: "2 de 5" significa que 5 barras definem 1 caracter, sendo que duas delas sao barras largas.
 
-Nota 2: "intercalado" significa que os espacos entre bar- ras tambem tem significado, de maneira analoga as barras.
+Nota 2: "intercalado" significa que os espacos entre barras tambem tem significado, de maneira analoga as barras.
 
 Nota 3: deve ser observada a distancia de:
 
@@ -130,7 +130,7 @@ Posicao Tamanho Picture Conteudo
 
 01-03 3 9 (3) Identificacao do banco 04-04 1 9 Codigo da moeda (1-cruzeiro, 5-cruzeiro real, 9-real) 05-05 1 9 Digito verificador do codigo de barras 06-19 14 9 (12) V99 Valor 20-44 25 9 (25) CAMPO LIVRE
 
-Nota 1: o calculo do digito verificador do codigo de bar- ras, na posicao "5",e modulo "11", de 2 a 9, utilizando o digito 1(um) para os restos 0, 10 ou 1 (zero, dez ou um).
+Nota 1: o calculo do digito verificador do codigo de barras, na posicao "5",e modulo "11", de 2 a 9, utilizando o digito 1(um) para os restos 0, 10 ou 1 (zero, dez ou um).
 
 Nota 2: para o calculo, considerar as posicoes de 1 a 4 e de 6 a 44, iniciando pela 44. posicao e saltando a 5. posicao.
 

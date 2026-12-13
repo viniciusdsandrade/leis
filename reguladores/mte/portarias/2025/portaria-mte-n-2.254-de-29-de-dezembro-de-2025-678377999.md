@@ -91,7 +91,7 @@ V -providenciar toda a infraestrutura e logística necessárias para atender a t
 
 VI - conhecer, cumprir e fazer cumprir os dispositivos constantes na Lei nº 13.709, de 14 de agosto de 2018 - Lei Geral de Proteção de Dados Pessoais (LGPD), bem como promover o tratamento condigno dos dados pessoais relativos a consulta a margem da consignável disponível do trabalhador.
 
-VII - não utilizar qualquer uma das marcas ou símbolos de identificação do Governo Federal para qualquer finalidade e valer- se do TERMO para se apresentar como representante do Governo Federal.
+VII - não utilizar qualquer uma das marcas ou símbolos de identificação do Governo Federal para qualquer finalidade e valer-se do TERMO para se apresentar como representante do Governo Federal.
 
 VIII - cumprir as obrigações assumidas neste Termo de Habilitação Simplificado, nas normas expedidas pelo MTE e pelo Comitê Gestor do Crédito Consignado de que trata o art. 2º-G da Lei nº 10.820, de 2003, tendo ciência de que a habilitação poderá ser suspensa ou cancelada, em decorrência de decisão judicial, apuração de denúncia ou em virtude de procedimento administrativo que constate que a instituição deixou de cumprir tais obrigações, conforme disposto no Capítulo III da Portaria MTE nº 434, de 20 de março de 2025.
 

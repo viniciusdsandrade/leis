@@ -351,7 +351,7 @@ b) requisitos: diploma, devidamente registrado, de conclusão de curso graduaç�
 
 I - cargos de Assistente de Controle Externo - A, B e C:
 
-a) atribuições e competências: desenvolver e/ou executar atividades técnico- administrativas e de apoio ao controle externo necessárias ao desempenho das atividades inerentes ao funcionamento e ao exercício das atribuições do Tribunal de Contas do Estado do Amazonas;
+a) atribuições e competências: desenvolver e/ou executar atividades técnico-administrativas e de apoio ao controle externo necessárias ao desempenho das atividades inerentes ao funcionamento e ao exercício das atribuições do Tribunal de Contas do Estado do Amazonas;
 
 b) requisitos: certificado de conclusão de curso de nível médio (antigo segundo grau), expedido por instituição de ensino reconhecida pelo Ministério da Educação (MEC).
 
@@ -1041,7 +1041,7 @@ CARGO CHEFE DA DIVISÃO DE PREPARO DE JULGAMENTO
 
 Receber e processar os feitos para inclusão na fase de julgamento, adotando as medidas regimentais aplicáveis; Elaborar, na forma regimental, as pautas de julgamento e demais expedientes inerentes ao feito, às pautas administrativas, especiais, ordinárias e extraordinárias de julgamento das respectivas sessões do Tribunal Pleno; Revisar as pautas, antes de disponibilizá-las para suas assinaturas ao Secretário do Tribunal Pleno e ATRIBUIÇÕES aos respectivos destinos; Disponibilizar as pautas das sessões administrativas, especiais, ordinárias e extraordinárias de julgamento ao agente responsável, ao Órgão incumbido da matéria e à parte interessada, quando solicitado, podendo, ainda, ser realizado via sistema digital para os relatores, demais Conselheiros votantes e para o representante do Ministério Público de Contas; Proceder à devolução dos processos, após a conclusão de suas atribuições à Secretaria do Tribunal Pleno, para aguardo da sessão ou demais medidas necessárias. Escolaridade de nível superior completo em qualquer área; REQUISITOS Recrutamento limitado.
 
-CARGO CHEFE DE DIVISÃO DE REDAÇÃO DE ACÓRDÃOS Acompanhar as sessões de julgamento para subsidiar a formatação e a redação final de decisórios; Examinar o relatório-voto, de forma minuciosa e precisa, além do pronunciamento do Ministério Público e órgão técnico para a confecção do julgado; ATRIBUIÇÕES Redigir os decisórios com clareza, objetividade e celeridade, utilizando as regras gramaticais do Português de padrão culto, observadas a peculiaridades da linguagem técnica aplicável; Realizar a digitalização dos decisórios para disponibilização do público interno e externo e conferi- los com precisão.
+CARGO CHEFE DE DIVISÃO DE REDAÇÃO DE ACÓRDÃOS Acompanhar as sessões de julgamento para subsidiar a formatação e a redação final de decisórios; Examinar o relatório-voto, de forma minuciosa e precisa, além do pronunciamento do Ministério Público e órgão técnico para a confecção do julgado; ATRIBUIÇÕES Redigir os decisórios com clareza, objetividade e celeridade, utilizando as regras gramaticais do Português de padrão culto, observadas a peculiaridades da linguagem técnica aplicável; Realizar a digitalização dos decisórios para disponibilização do público interno e externo e conferi-los com precisão.
 
 Escolaridade de nível superior completo em qualquer área; REQUISITOS Recrutamento limitado.
 

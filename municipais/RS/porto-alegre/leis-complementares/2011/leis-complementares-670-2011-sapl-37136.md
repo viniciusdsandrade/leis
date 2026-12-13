@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1048414093/200
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/37136"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2011/37136/lei_complementar_no_670.pdf"
 sha256_fonte: "1cad7edeccd57e026ea9d74c588cd5c36aae38294de32bdbc19aed6a09d8235a"
-sha256_texto: "c13cee71fb72cc4c3920cea1f1886248fa784bfc3cf4b402f7daf48f25a41e1f"
+sha256_texto: "cdd6a6713ae3ca9a757ff23e400374ed5095800fe722d753a2eacde552ce35a5"
 baixado_em: "2026-10-28"
 ---
 
@@ -63,7 +63,7 @@ Faço saber que a Câmara Municipal aprovou e eu, no uso dasatribuições que me
 
 “Art. 70. ....................................................................................
 
-III – para o pensionista inválido, pela cessação dainvalidez, verificada em exame médico- pericial, por meio do órgão de perícia médicaprevidenciária do PREVIMPA.
+III – para o pensionista inválido, pela cessação dainvalidez, verificada em exame médico-pericial, por meio do órgão de perícia médicaprevidenciária do PREVIMPA.
 
 ..........................................................................................”(NR)
 
@@ -141,7 +141,7 @@ Faço saber que a Câmara Municipal aprovou e eu, no uso dasatribuições que me
 
 “Art. 70. ....................................................................................
 
-III – para o pensionista inválido, pela cessação dainvalidez, verificada em exame médico- pericial, por meio do órgão de perícia médicaprevidenciária do PREVIMPA.
+III – para o pensionista inválido, pela cessação dainvalidez, verificada em exame médico-pericial, por meio do órgão de perícia médicaprevidenciária do PREVIMPA.
 
 ..........................................................................................”(NR)
 
@@ -221,7 +221,7 @@ Faço saber que a Câmara Municipal aprovou e eu, no uso dasatribuições que me
 
 “Art. 70. ....................................................................................
 
-III – para o pensionista inválido, pela cessação dainvalidez, verificada em exame médico- pericial, por meio do órgão de perícia médicaprevidenciária do PREVIMPA.
+III – para o pensionista inválido, pela cessação dainvalidez, verificada em exame médico-pericial, por meio do órgão de perícia médicaprevidenciária do PREVIMPA.
 
 ..........................................................................................”(NR)
 

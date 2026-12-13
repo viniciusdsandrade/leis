@@ -100,7 +100,7 @@ d) fornecimento de cana nas 3 (três) últimas safras;
 
 e) caracterização da operação de crédito (se para fundação, ampliação ou renovação de lavouras), indicando as áreas;
 
-f) produção esperada. 8 — O IAA deve comunicar, também via telex, diretamente à agência do Banco, o quantitativo de cana passível de financiamento pelo PROÁLCOOL, em cada caso. 9 — Para a concessão dos financiamentos, à exceção dos destinados à formação de canteiros, será levada em conta a quantidade de mataria-prima a ser produzida, que deve guardar consonância com a capacidade industrial de processamento das destilarias a que se destine. 10 — A moagem ou processamento de cana-de-açúcar e de outras matérias- primas destinadas à fabricação de álcool deve estar assegurada:
+f) produção esperada. 8 — O IAA deve comunicar, também via telex, diretamente à agência do Banco, o quantitativo de cana passível de financiamento pelo PROÁLCOOL, em cada caso. 9 — Para a concessão dos financiamentos, à exceção dos destinados à formação de canteiros, será levada em conta a quantidade de mataria-prima a ser produzida, que deve guardar consonância com a capacidade industrial de processamento das destilarias a que se destine. 10 — A moagem ou processamento de cana-de-açúcar e de outras matérias-primas destinadas à fabricação de álcool deve estar assegurada:
 
 a) no caso de fornecedores: pelo compromisso formal de recebimento do produto por destilaria autônoma ou anexa;
 

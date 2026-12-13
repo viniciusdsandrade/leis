@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA LEl N. 2.102 de 8 de Maio de 19 59 Autoriza o Govêrno do De tudo a conceder de filhas do falecI do Bel. Cradio da Costa Gouveia, di iz de Direito Aposentado, a pendao- mensal de C4 8.000,00.
 
-O Governador do Estado da Paraíba: Paço saber que o Poder Legisletivo decrota e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Paço saber que o Poder Legisletivo decrota e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fies o Govêrno do Estudo autorizado a con- ceder às senhoritas Stelvina de Souza Gouveia, Ircilia de Souza - Gouveia, Maria de Jesus de Souza Gouveia e Áurea de Souza Couveia, filhas do falecido Pel. Ovídio du Costa Gouveia, Juiz de Direito a posentado, a rensão mensal de até de 8.000,00 (oito mil cruzeiros) divida em parcelas ipois.
+**Art. 1º** - Fies o Govêrno do Estudo autorizado a conceder às senhoritas Stelvina de Souza Gouveia, Ircilia de Souza - Gouveia, Maria de Jesus de Souza Gouveia e Áurea de Souza Couveia, filhas do falecido Pel. Ovídio du Costa Gouveia, Juiz de Direito a posentado, a rensão mensal de até de 8.000,00 (oito mil cruzeiros) divida em parcelas ipois.
 
 **Art. 2°** - Com o casamento ou Colecinento de qualquer das bel eficifrias, o cota que lhe couber da pensão on autorizada, revorterá en fuvor das beneficiárias restantes.
 

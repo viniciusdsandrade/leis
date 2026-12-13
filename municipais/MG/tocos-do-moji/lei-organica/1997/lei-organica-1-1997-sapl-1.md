@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tocosdomoji.mg.leg.br/norma/1"
 fonte_texto: "https://sapl.tocosdomoji.mg.leg.br/media/sapl/public/normajuridica/1997/1/lei-organica-atualizada-ate-emenda-014-2022-completa.pdf"
 sha256_fonte: "f5e46875b1efa21f1654404cf6069b3349342e1ec3ccd2ee3791fab1a5a92c4b"
-sha256_texto: "1cd0a8086d572a37719ee13627c8febceb9dc4287cb98c67dac4100edc89825e"
+sha256_texto: "0f373905c8bd79fd455efd015c64143c412fa2b5ec0779b39053cf370cfc04bb"
 baixado_em: "2026-10-15"
 ---
 
@@ -589,7 +589,7 @@ II – nas sociedades de economia mista, empresa pública e demais entidades de 
 
 **Art. 37.** A Lei estabelecerá os casos de contratação por tempo determinado, para atender à necessidade temporária de excepcional interesse público.
 
-**Art. 38.** A revisão geral da remuneração do servidor público, sob um índice único, far- se-á sempre na mesma data.
+**Art. 38.** A revisão geral da remuneração do servidor público, sob um índice único, far-se-á sempre na mesma data.
 
 **§ 1º** A Lei fixará o limite máximo e a relação entre a menor remuneração do servidor público, observada, como limite máximo, a remuneração percebida em espécie, a qualquer
 
@@ -2099,7 +2099,7 @@ VII – atendimento ao educando, no ensino fundamental, através de programas su
 
 **§ 2º** O não oferecimento de ensino obrigatório pelo Poder Público, sua oferta irregular, importa responsabilidade da autoridade competente.
 
-**§ 3º** Compete ao Poder Público recensear os educandos no ensino fundamental, fazer- lhes a chamada e zelar, junto aos pais e responsáveis, pela frequência à escola.
+**§ 3º** Compete ao Poder Público recensear os educandos no ensino fundamental, fazer-lhes a chamada e zelar, junto aos pais e responsáveis, pela frequência à escola.
 
 **Art. 133.** O ensino será ministrado com base nos seguintes princípios:
 

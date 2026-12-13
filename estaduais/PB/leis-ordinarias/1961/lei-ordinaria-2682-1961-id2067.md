@@ -23,7 +23,7 @@ o Governador do Estado da Pararba:
 
 ~a90 saber que o Poder Legislativo deoreta e eu SaD- oiono a seguinte Leia
 
-**Art. 11** - ~ca criado o Municipio de são Jos' do Sa- bugi, desmembrado do Municipio de Santa Lu.ia, oom .'de na
+**Art. 11** - ~ca criado o Municipio de são Jos' do Sabugi, desmembrado do Municipio de Santa Lu.ia, oom .'de na
 
 atual vila do mesmo nome, que fioa elevada a oategoria de oi- dade.
 
@@ -55,7 +55,7 @@ os respeotivos suplentes, na forma da lei vigente.
 
 **Art. 51** - Para ocorrer as despesas com a execuçao da- presente Lei, fica o Poder Exeoutivo autorizado a abrir um crédito especial até a importância de Q$300.000,00(trezentos mil oruzeiros).
 
-**Art. 61** - Esta Lei entrará em vigor . . 10 de janei- ro de 1962, quando será instalado o Município. Paláoio do Govêrno do Estado da Paraíba, em João ~
+**Art. 61** - Esta Lei entrará em vigor . . 10 de janeiro de 1962, quando será instalado o Município. Paláoio do Govêrno do Estado da Paraíba, em João ~
 
 soa, 22 de dezembro de 1961; 721 da "PT'I da Republi- Da.
 

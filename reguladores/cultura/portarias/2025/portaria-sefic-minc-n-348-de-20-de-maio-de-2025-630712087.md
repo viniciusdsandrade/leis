@@ -214,7 +214,7 @@ Valor Aprovado: R$ 4.448.412,00
 
 Prazo de Captação: 21/05/2025 à 31/12/2025
 
-Resumo do Projeto: Um encontro entre música, poesia e meio ambiente. Itinerância de exposição móvel dentro de um caminhão baú que se transforma em galeria de arte. Exposição dirigida ao público infanto- juvenil homenageando ANTONIO CARLOS JOBIM, que percorrerá estados brasileiros.Vídeos registros da exposição e oficinas de arte, música, literatura e meio-ambiente para alunos da rede pública.
+Resumo do Projeto: Um encontro entre música, poesia e meio ambiente. Itinerância de exposição móvel dentro de um caminhão baú que se transforma em galeria de arte. Exposição dirigida ao público infanto-juvenil homenageando ANTONIO CARLOS JOBIM, que percorrerá estados brasileiros.Vídeos registros da exposição e oficinas de arte, música, literatura e meio-ambiente para alunos da rede pública.
 
 ÁREA: 3 MúSICA (Artigo 18 , § 1º )
 

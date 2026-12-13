@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 959/1994 Norma
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27784"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Emenda%2007.pdf"
 sha256_fonte: "3ff3f57977bdfd3e22a9230260497947ad2cb17efb5ba23696275d704764c6b0"
-sha256_texto: "4169ef15c57515a4f2193c4f662d9198bbf8f928b43643f4a886945904a1ff71"
+sha256_texto: "4e355c2856036e4ad764818825cb418db49ff9b386c1b528ea541d9a3d082203"
 baixado_em: "2026-10-28"
 ---
 
@@ -33,7 +33,7 @@ A MESA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, no uso das atribuições que lhe co
 
 EMENDA À LEI ORGÂNICA Nº 07
 
-**Art. 19.** Inclua-se inciso VII ao art. 31 da Lei Orgã- nica do Município de Porto Alegre, renumerando-se os demais, com a seguinte redação:
+**Art. 19.** Inclua-se inciso VII ao art. 31 da Lei Orgãnica do Município de Porto Alegre, renumerando-se os demais, com a seguinte redação:
 
 "Art. 31 ess
 

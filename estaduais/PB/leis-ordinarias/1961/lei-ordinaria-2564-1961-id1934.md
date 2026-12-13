@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Art. 1ª - Fica o Govêrno do Estado autorizado a abrir um crédito especial de Cr$ 1.500.000,00 (hum milhão e quinhentos mil cruzeiros), para a construção da Coletoria Estadual de Sousa.
 
-**Art. 2°** - Através da Secretaria de Viação e Obras Públi- cas, fica aberto o crédito necessário para atender as despesas pre vistas na presente Lei, efetuando-se o pagamento em dois exercí - cios.
+**Art. 2°** - Através da Secretaria de Viação e Obras Públicas, fica aberto o crédito necessário para atender as despesas pre vistas na presente Lei, efetuando-se o pagamento em dois exercí - cios.
 
 **Art. 39** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de Novembro de 1961; 728 da Proelamação da República. Xeo\* 0700
 

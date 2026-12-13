@@ -385,7 +385,7 @@ TABELA II CARGOS DE NÍVEL MÉDIO ADMINISTRATIVO CARGO H i PADRÀO/REF IC
 
 ESCOLARIDADE Ensino Médio completo. CURSO ESPECIFICO Operacionalização em informática
 
-Organizar e executar trabalhos de recebimento, registro e entrega de materiais, ferramentas e equipamentos, responsabilizando- se pela estocagem e inventário dos mesmos, observando normas e instruções de armazenagem, bem como, níveis satisfatórios de estoques, solicitando a reposição dentro das necessidades; Recepcionar os materiais entregues pelos fornecedores, conferindo as notas fiscais com os pedidos, verificando quantidades, qualidade e especificações,
+Organizar e executar trabalhos de recebimento, registro e entrega de materiais, ferramentas e equipamentos, responsabilizando-se pela estocagem e inventário dos mesmos, observando normas e instruções de armazenagem, bem como, níveis satisfatórios de estoques, solicitando a reposição dentro das necessidades; Recepcionar os materiais entregues pelos fornecedores, conferindo as notas fiscais com os pedidos, verificando quantidades, qualidade e especificações,
 
 ESCOLARIDADE Ensino Médio completo. CURSO ESPECIFICO Operacionalização em informática
 
@@ -469,7 +469,7 @@ ESCOLARIDADE Bacharelado, com registro profissional. CURSO Serviço Social ESPEC
 
 Realizar atividades de programação ou execução qualificada de trabalhos relacionados com o desenvolvimento e a avaliação da comunidade em seus aspectos sociais e assistênciasocial, respeitada a formação, a legislação profissional e os regulamentos do serviço. CARGO PADRAO/REF IA
 
-ESCOLARIDADE Bacharelado, com registro profissional. CURSO Biologia ESPECÍFICO ATRIBUIÇÕES GENÉRICAS" Executar atividades técnicas e científicas que envolvam o planejamento, a supervisão, a coordenação e elaboração de trabalhos relacionados com estudos, pesquisas, projetos, consultorias, emissão de laudos, pareceres técnicos e assessoramento técnico- científico e complementares atinentes à conservação, preservação, erradicação, manejo e melhoramento de organismos e do meioambiente e à educação ambiental. CARGO m) SI PADRÃO/REF IA
+ESCOLARIDADE Bacharelado, com registro profissional. CURSO Biologia ESPECÍFICO ATRIBUIÇÕES GENÉRICAS" Executar atividades técnicas e científicas que envolvam o planejamento, a supervisão, a coordenação e elaboração de trabalhos relacionados com estudos, pesquisas, projetos, consultorias, emissão de laudos, pareceres técnicos e assessoramento técnico-científico e complementares atinentes à conservação, preservação, erradicação, manejo e melhoramento de organismos e do meioambiente e à educação ambiental. CARGO m) SI PADRÃO/REF IA
 
 ESCOLARIDADE Bacharelado, com registro profissional. CURSO Ciências Contábeis. ESPECÍFICO
 

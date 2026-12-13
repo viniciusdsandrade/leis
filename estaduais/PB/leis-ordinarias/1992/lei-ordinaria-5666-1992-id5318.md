@@ -17,7 +17,7 @@ GOVÊRN O DA PARAIBA
 
 LEI N. 0 5.666 , de 09 de novembro de 19 92
 
-Altera o valor do abono provisó rio con- cedido pela Lei no 5.599, de 05 de ju- nho de 1992.
+Altera o valor do abono provisó rio concedido pela Lei no 5.599, de 05 de junho de 1992.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -27,7 +27,7 @@ Parágraf o Onico - Para os servidor es com remunera ção igual ou superio r a 
 
 **Art. 22** - Esta Lei entra em vigor na data de sua publi cação, retroagi ndo seus efeitos finance iros a 12 de setembro de 1992.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 09 de novembro de 1992; 1042 da Proclam ação da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de novembro de 1992; 1042 da Proclam ação da Repúbli ca.
 
 GOVERNADOR
 

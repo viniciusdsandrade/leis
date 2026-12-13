@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-EH ADO NO D.B. 11411¿$8 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Ph ISI N° 1.783, DE 16 DE DEZEMBRO DE 1957• Dispõe sôbre o recolhimen to do imposto de Vendas e Con signações decorrente do forne- cimento de cana de açucar usinas.
+EH ADO NO D.B. 11411¿$8 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Ph ISI N° 1.783, DE 16 DE DEZEMBRO DE 1957• Dispõe sôbre o recolhimen to do imposto de Vendas e Con signações decorrente do fornecimento de cana de açucar usinas.
 
 O Presidente da Assembléia fas saber que o Pode r Legislativo do Estado decreta e promulga a seguinte Lei :
 

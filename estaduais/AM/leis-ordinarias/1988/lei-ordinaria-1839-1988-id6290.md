@@ -21,17 +21,17 @@ REAJUSTA os vencimentos, salários, soldos e proventos dos servidores públicos 
 
 **Art. 1º** - Os vencimentos e salários, os soldos, os proventos, as representações e as gratificações de funções dos servidores públicos civis e militares da Administração Direta e Indireta do Poder Executivo, do Poder Judiciário, da Assembléia Legislativa, do Tribunal de Contas do Estado e do Tribunal de Contas dos Municípios, ficam reajustados, a partir de 1º de maio de 1988, de conformidade com os valores constantes dos anexos desta Lei:
 
-I - Os vencimentos e as gratificações de representação permanente dos Desembargadores e dos demais membros da Magistratura, dos membros do Ministério Público, dos Procuradores da Assembléia Legislativa, dos Conselheiros, Procuradores, Auditores e Auditores-Adjuntos do Tribunal de Contas do Estado, dos Procurado-res do Estado e dos Conselheiros, Procuradores, Procuradores Adjuntos Auditores e Auditores-Adjuntos, do Tribunal de Contas dos Municípios, são os fixados na anexa Tabela I;
+I - Os vencimentos e as gratificações de representação permanente dos Desembargadores e dos demais membros da Magistratura, dos membros do Ministério Público, dos Procuradores da Assembléia Legislativa, dos Conselheiros, Procuradores, Auditores e Auditores-Adjuntos do Tribunal de Contas do Estado, dos Procuradores do Estado e dos Conselheiros, Procuradores, Procuradores Adjuntos Auditores e Auditores-Adjuntos, do Tribunal de Contas dos Municípios, são os fixados na anexa Tabela I;
 
 II - Os vencimentos e gratificações de representação dos cargos de alta direção do Poder Executivo são os constantes da anexa Tabela II;
 
-III - Os vencimentos e as gratificações de representação dos cargos de Secretário Geral do Tribunal de Justiça, do Tribunal de Contas do Estado e Tribunal de Contas dos Municípios, de Secretário do Tribunal de Justiça, de Secretário e Subsecretário da Vara Especiali-zada de Menores, de Secretário e Subsecretário da Corregedoria Geral de Justiça, são os estabelecidos na anexa Tabela III;
+III - Os vencimentos e as gratificações de representação dos cargos de Secretário Geral do Tribunal de Justiça, do Tribunal de Contas do Estado e Tribunal de Contas dos Municípios, de Secretário do Tribunal de Justiça, de Secretário e Subsecretário da Vara Especializada de Menores, de Secretário e Subsecretário da Corregedoria Geral de Justiça, são os estabelecidos na anexa Tabela III;
 
 IV - Os vencimentos e gratificações de representação dos cargos em Comissão vinculados a símbolo, são os constantes da anexa Tabela IV;
 
 V - Os valores das funções gratificadas são os fixados na anexa Tabela V;
 
-VI - Os valores das representações atribuídas aos motoristas do Governador, Vice-Governador, dos Secretários de Estado, Procurador Geral do Estado e Procurador Geral de Justiça, são os estabele-cidos na anexa Tabela VI;
+VI - Os valores das representações atribuídas aos motoristas do Governador, Vice-Governador, dos Secretários de Estado, Procurador Geral do Estado e Procurador Geral de Justiça, são os estabelecidos na anexa Tabela VI;
 
 VII - Os vencimentos dos cargos integrantes dos Quadros de Pessoal dos Órgãos da Administração Direta, vinculados a níveis, e correspondentes às respectivas referências salariais, são os constantes da anexa Tabela VII;
 
@@ -57,7 +57,7 @@ XIV - Os vencimentos e gratificações de representação dos cargos de confian�
 
 Parágrafo Único - Fica o Poder Executivo autorizado a restabelecer a hierarquia salarial das Autarquias, de modo a corrigir distorções e imperfeições nas Tabelas de vencimentos ou salários, no caso de eliminação da diferença dos valores existentes entre os níveis salariais básicos.
 
-**Art. 3º** - O piso salarial do Estado fica fixado em Cz$ 9.000,00 (nove mil cruzados), a partir de 1º de maio de 1988, aplicável aos órgãos da Administração Direta e Autarquias do Poder Execu-tivo, aos órgãos do Poder Judiciário, Poder Legislativo e Tribunais de Contas do Estado e dos Municípios.
+**Art. 3º** - O piso salarial do Estado fica fixado em Cz$ 9.000,00 (nove mil cruzados), a partir de 1º de maio de 1988, aplicável aos órgãos da Administração Direta e Autarquias do Poder Executivo, aos órgãos do Poder Judiciário, Poder Legislativo e Tribunais de Contas do Estado e dos Municípios.
 
 **Art. 4º** - O salário-família dos servidores estatutários passará a ser pago, por dependente, na importância de Cz$ 210,00 (duzentos e dez cruzados), a partir de 1º de maio de 1988.
 
@@ -73,7 +73,7 @@ por tempo de serviço, calculada sobre o padrão do vencimento mais a gratifica�
 
 **§ 2º** - A gratificação por tempo de serviço a que se refere o parágrafo anterior incorpora-se ao vencimento para todos os efeitos legais, salvo para o cálculo de futuros adicionais e/ou quaisquer outras vantagens remuneratórias.
 
-**Art.7º** - É vedada a percepção cumulativa da gratificação de produtividade ou de prêmio por produção com a gratificação pela prestação de serviço em regime de tempo integral ou tempo integral com dedicação exclusiva, a que se referem os incisos IV e IX, respectiva-mente, da Lei nº 1.762, de 14 de novembro de 1986.
+**Art.7º** - É vedada a percepção cumulativa da gratificação de produtividade ou de prêmio por produção com a gratificação pela prestação de serviço em regime de tempo integral ou tempo integral com dedicação exclusiva, a que se referem os incisos IV e IX, respectivamente, da Lei nº 1.762, de 14 de novembro de 1986.
 
 **Art. 8º** - São vedados e considerados nulos de pleno direito, todos os atos e disposições que a qualquer título vincularem e/ou equipararem vencimentos de cargos públicos aos vencimentos de outro cargo, no âmbito dos Poderes Executivo, Legislativo e Judiciário e dos Tribunais de Contas do Estado e dos Municípios, ressalvados os permissivos constitucionais.
 
@@ -121,7 +121,7 @@ I - o percentual de 25% (vinte e cinco por cento) para os professores e especial
 
 II - o percentual de 50% (cinqüenta por cento) para os professores e especialistas de educação com até 3 (três) faltas ao trabalho, desde que justificadas.”
 
-**Art. 20** - Fica o Chefe do Poder Executivo autorizado a abrir crédito suplementar até o limite de Cz$ 5.000.000.000,00 (cinco bilhões de cruzados) à conta do excesso de arrecadação e do resul-tado de anulação parcial ou total de dotações orçamentárias e/ou operações de crédito, para atender despesas decorrentes desta Lei e outras despesas eventuais e necessárias no corrente exercício.
+**Art. 20** - Fica o Chefe do Poder Executivo autorizado a abrir crédito suplementar até o limite de Cz$ 5.000.000.000,00 (cinco bilhões de cruzados) à conta do excesso de arrecadação e do resultado de anulação parcial ou total de dotações orçamentárias e/ou operações de crédito, para atender despesas decorrentes desta Lei e outras despesas eventuais e necessárias no corrente exercício.
 
 Parágrafo Único - A abertura de crédito a que se refere este artigo fica excluída da aplicação do disposto no Inciso I
 

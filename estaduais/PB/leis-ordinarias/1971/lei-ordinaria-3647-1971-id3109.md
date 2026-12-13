@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.647 , de 08 de de 19 71 fevereiro Fixa limites mínimos para a re- tribuição dos professores primários do Estado no período de julho a dezembro ' de 1970, e dá putras providências.
+LEI N.° 3.647 , de 08 de de 19 71 fevereiro Fixa limites mínimos para a retribuição dos professores primários do Estado no período de julho a dezembro ' de 1970, e dá putras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -27,7 +27,7 @@ I - Diplomados .....
 
 II - Com curso ginasial qu curso de trei namento .. .... Cr$ 79,50
 
-III - Sem curso ginasial e sem curso de treinamento...................... Cr$ 63,00 Parégrafo Unico - Quando a duração da jornada sema- nal de trabalho fôr inferior a 20 (vinte) horas, os limites estabele cidos nêste artigo serão reduzidos na mesma proporção.
+III - Sem curso ginasial e sem curso de treinamento...................... Cr$ 63,00 Parégrafo Unico - Quando a duração da jornada semanal de trabalho fôr inferior a 20 (vinte) horas, os limites estabele cidos nêste artigo serão reduzidos na mesma proporção.
 
 **Art. 28** - A diferença entre a retribuição que o pro fessor houver percebido no período indicado no artigo anterior e os limites nêle estabelecidos será paga pelo Estado a título de comple-
 
@@ -35,6 +35,6 @@ PUBLICADO NO D. OFICIAL DESTA DATA / 1971 Бот 21 2
 
 - 2 - mentação salarial.
 
-**Art. 31** - Para ocorrer às despesas previstas nes- ta lei, fica o Poder Executivo autorizado a abrir crédito especial, pela Secretaria das Finanças, até o valor de Cr$ 200.000,00 (duzen tos mil cruzeiros).
+**Art. 31** - Para ocorrer às despesas previstas nesta lei, fica o Poder Executivo autorizado a abrir crédito especial, pela Secretaria das Finanças, até o valor de Cr$ 200.000,00 (duzen tos mil cruzeiros).
 
 **Art. 42** - Esta lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João de 1971; 838 da Proclamação da Repú- Pessoa, 08 de fevereiro blica. Otacilio Siiva de

@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 61
 
-LEI N. 2.592 da 8 de Novembro Autoriza o Poder Executivo a a brir crédito para construçao da Cole- toria Estadual de Remígio.
+LEI N. 2.592 da 8 de Novembro Autoriza o Poder Executivo a a brir crédito para construçao da Coletoria Estadual de Remígio.
 
-O Governador do Estado da Paraíba: Faço saber que • Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que • Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizade a abrir pe- la Secretaria de Viação e Obras Públicas, o crédito de Cr$ ...... 200.000,00 (duzentos mil cruzeires), destinado a construção de um prédio para Coletoria Estadual da cidade de Remígio.
+**Art. 19** - Fica o Poder Executivo autorizade a abrir pela Secretaria de Viação e Obras Públicas, o crédito de Cr$ ...... 200.000,00 (duzentos mil cruzeires), destinado a construção de um prédio para Coletoria Estadual da cidade de Remígio.
 
 **Art. 2º** - Esta Lei netrará em vigor, na data de sua pu- blicaças, revogadas as disposições em contrário. Palácio do Govêrno de Estado da Paraíba, em Joao Pessoa, de 1961; 729 da Proclamação da República. 8 de Novembro IR lon
 

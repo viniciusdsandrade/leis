@@ -19,7 +19,7 @@ Autor Dep. Carmem Gon D. 0.1° 080 de 28/05 12014 Assembléia Legislativa do Est
 
 DECRETO LEGISLATIVO N° 545, DE 28 DE MAIO DE 2014. Concede Medalha do Mérito Legislativo ao Senhor Manoel Cardoso da Cruz.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14 do Regimento Interno e do Decreto Legislativo n° 155 e suas alterações, promulga o seguinte Decreto Legis- lativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14 do Regimento Interno e do Decreto Legislativo n° 155 e suas alterações, promulga o seguinte Decreto Legislativo:
 
 **Art. 1°.** Fica concedida Medalha do Mérito Legislativo ao Senhor MANOEL CARDOSO DA CRUZ, pelos relevantes serviços prestados ao Estado de Rondônia.
 

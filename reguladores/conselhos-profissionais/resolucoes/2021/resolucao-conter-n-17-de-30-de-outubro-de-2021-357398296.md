@@ -503,7 +503,7 @@ Parágrafo Único. As Comissões de Tomadas de Contas dos Conselhos Regionais po
 
 **§ 7º** A Coordenação Nacional de Fiscalização (CONAFI), órgão auxiliar do plenário, será de caráter permanente, tendo por dever buscar, por todos os meios legais, a padronização e a uniformização dos processos e dos procedimentos de fiscalização do Sistema.
 
-#### CAPÍTULO V — DA COMPETÊNCIA DE JULGAR OS PROCESSOS EM GERAL, DE EXERCER CONTROLE ÉTICO- DISCIPLINAR E DE ATOS DE GESTÃO
+#### CAPÍTULO V — DA COMPETÊNCIA DE JULGAR OS PROCESSOS EM GERAL, DE EXERCER CONTROLE ÉTICO-DISCIPLINAR E DE ATOS DE GESTÃO
 
 **Art. 29.** Os Conselheiros do Conselho Nacional de Radiologia exercem jurisdição em todo o território nacional e possuem competência para julgar os processos de acordo com as previsões do Código de Processos Administrativos do Sistema CONTER/CRTRs e das demais normas legais ou regulamentadoras; em especial, julgar, orginalmente, os seus Conselheiros e os dos Regionais, em razão de má conduta, quebra de decoro e atos de responsabilidade gestão.
 
@@ -789,7 +789,7 @@ IV - Aqueles que sejam partes ou interessados: pessoa com idade igual ou superio
 
 **Art. 69.** O relator ou outro Conselheiro que não se considerar habilitado a proferir imediatamente o seu voto poderá solicitar vista, pelo prazo máximo de 2h (duas horas), após o qual o processo será reincluído em pauta para julgamento na sessão seguinte à da devolução:
 
-§ 1o Sendo possível, o prosseguimento do julgamento dar-se-á na mesma sessão, colhendo- se os votos de outros Conselheiros que porventura componham o Plenário;
+§ 1o Sendo possível, o prosseguimento do julgamento dar-se-á na mesma sessão, colhendo-se os votos de outros Conselheiros que porventura componham o Plenário;
 
 § 2o O relator poderá solicitar a suspensão ou adiamento do julgamento durante a sessão deste, em razão de fato que deixe o processo sem condições de julgamento, seja por ele detectado, após ter sido incluído em pauta, ou por fato apontado por um dos demais Conselheiros, partes ou interessados.
 

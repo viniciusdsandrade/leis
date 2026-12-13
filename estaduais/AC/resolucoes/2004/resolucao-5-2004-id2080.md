@@ -19,6 +19,6 @@ ESTADO DO ACRE ASSEMBLÉIA LEGISLATIVA RESOLUÇÃON. 05/2004 MESA DIRETORA DA A 
 
 **Art. 1°** ADMITIR, na forma do que preceitua a Resolução n° 48-D/2003, de 13 de março de 2003, a senhora Altair Schafer, para exercer o cargo em comissão de Assessor Parlamentar, SP-EG-9, da Liderança da Bancada do Partido Social Democrata Cristão - PSDC, na Assembléia Legislativa do Estado do Acre.
 
-**Art. 2°** Os efeitos financeiros decorrentes desta Resolução contar- se-ão a partir de 2 de janeiro de 2004.
+**Art. 2°** Os efeitos financeiros decorrentes desta Resolução contar-se-ão a partir de 2 de janeiro de 2004.
 
 **Art. 3°** Esta Resolução entrará em vigor na data de sua publicação. Sala das Sessões "MILTON DE MATOS ROCHA", 6 de janeiro de 2004 Deputado Sérgio Oliveira Presidente Deputado Moisés Diniz Deputado Ronald Polanco 2° Secretário 1° Secretário

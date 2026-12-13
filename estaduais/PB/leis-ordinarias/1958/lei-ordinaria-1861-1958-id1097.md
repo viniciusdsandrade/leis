@@ -21,8 +21,8 @@ LEI N. 1.861 de 18 de setembro de 19 58 Autoriza o Poder Executivo a doar terren
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 1º** - Fica o Governo do Estado autorizado a doar ao "Onze Esporte Clube Recreativo", sediado nesta Capital, à Rua Juiz Gama e Mélo, 297, um terreno, de propriedade do Istado, con cento e trinta (130) metros de comprimento por cento e vinte (120) metros de largura, situado no bairro do Rogers, servindo, atual - mente, de campo de esporte do referido clube, com as seguintes de- limitações: ao norte e a leste, com terrenos pertencentes ao pa- trimônio estadual; ao sul, com terreno de Arquidiocese; e, a oeste, com a linha de ferro da Rêde Ferroviaria do Nordeste.
+**Art. 1º** - Fica o Governo do Estado autorizado a doar ao "Onze Esporte Clube Recreativo", sediado nesta Capital, à Rua Juiz Gama e Mélo, 297, um terreno, de propriedade do Istado, con cento e trinta (130) metros de comprimento por cento e vinte (120) metros de largura, situado no bairro do Rogers, servindo, atual - mente, de campo de esporte do referido clube, com as seguintes delimitações: ao norte e a leste, com terrenos pertencentes ao patrimônio estadual; ao sul, com terreno de Arquidiocese; e, a oeste, com a linha de ferro da Rêde Ferroviaria do Nordeste.
 
-**Art. 2º** - Esta Lei entrara em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pes- soa, 18 de setembro de 1958, 70º da Proclamação da Republiça. Lenio
+**Art. 2º** - Esta Lei entrara em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 18 de setembro de 1958, 70º da Proclamação da Republiça. Lenio
 
 n.O.

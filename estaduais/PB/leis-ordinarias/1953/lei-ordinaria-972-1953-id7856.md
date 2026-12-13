@@ -51,7 +51,7 @@ Publicada no DI1RIO OFICIAL desta data. SECRETARIA DO GOv!RNO, 5-Dezembro-1953
 
 •
 
-**Art. 4º** - As eleiç5es para a constit ui ç ~o dos , - Poderes inerentes ao nov o Municipio reaJ.izar-se-ao e M data d e s i ~ na - , - d:1 nela Tri buna l 1egiona', .nei toral., na f or ma rIa legi~la ça o en vi- gor.
+**Art. 4º** - As eleiç5es para a constit ui ç ~o dos , - Poderes inerentes ao nov o Municipio reaJ.izar-se-ao e M data d e s i ~ na - , - d:1 nela Tri buna l 1egiona', .nei toral., na f or ma rIa legi~la ça o en vigor.
 
 )< . . J\_ el.e Uirauna f'era com
 

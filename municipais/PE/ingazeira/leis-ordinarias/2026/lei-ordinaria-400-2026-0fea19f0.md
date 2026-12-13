@@ -182,7 +182,7 @@ informações do Município divulgados pelo Tribunal de Contas do
 Estado de Pernambuco;
 VIII - o sítio oficial do Município e o portal da transparência.
 § 2º Serão seguidas as disposições sobre transparência constantes na
-Resolução TCE- PE nº 157, de 15 de dezembro de 2021, do Tribunal
+Resolução TCE-PE nº 157, de 15 de dezembro de 2021, do Tribunal
 de Contas do Estado de Pernambuco e suas alterações.
 § 3º Serão realizadas audiências públicas:
 I - no período de elaboração da revisão do Plano Plurianual-PPA
@@ -1257,7 +1257,7 @@ seguintes.
 valores limites constantes nos incisos I e II do art. 75 da Lei Federal
 nº 14.133, de 1º de abril de 2021 e atualizações.
 § 3º Para despesas até o limite do § 2º não cabe emissão de impacto
-orçamentário- financeiro, nos termos da Lei Complementar nº
+orçamentário-financeiro, nos termos da Lei Complementar nº
 101/2000.
 Art. 119. O órgão responsável pelas finanças municipais terá o prazo
 de 10 (dez) dias para produzir os demonstrativos de impacto

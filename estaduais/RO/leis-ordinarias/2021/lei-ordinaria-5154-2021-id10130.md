@@ -27,7 +27,7 @@ II - oferecido acompanhamento psicológico à gestante e ao pai desde o momento 
 
 III - encaminhamento após a alta hospitalar, quando solicitado ou constatada a necessidade, para acompanhamento psicológico da mãe ou pai, que ocorrerá na unidade de saúde da residência do enlutado, ou, em caso de nesta não haver profissional habilitado, na unidade de saúde mais próxima de sua residência;
 
-IV- comunicado pela equipe hospitalar a ocorrência de perda gestacional ou neonatal às unidades de saúde locais, as quais realizavam atendimento pessoal da gestante, para que descontinuem as visitas do pré-natal, para que não haja a confecção do cartão da criança e evitem questionamentos acerca de realização de exames e vacinas de rotina de recém- nascidos;
+IV- comunicado pela equipe hospitalar a ocorrência de perda gestacional ou neonatal às unidades de saúde locais, as quais realizavam atendimento pessoal da gestante, para que descontinuem as visitas do pré-natal, para que não haja a confecção do cartão da criança e evitem questionamentos acerca de realização de exames e vacinas de rotina de recém-nascidos;
 
 V - acomodação para o pré-parto de parturientes, cujo feto tenha sido diagnosticado incompatível com a vida extrauterina, em ala separada das demais parturientes;
 

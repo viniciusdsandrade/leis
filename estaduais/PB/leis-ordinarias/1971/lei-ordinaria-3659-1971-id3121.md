@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.659, , de 16 de julho de 19 71 Fixa a contribuição do Estado da Paraíba para o Progra- ma de Formação do Patrimônio do Ser vidor Público, e da outras providên cias•
+LEI N.° 3.659, , de 16 de julho de 19 71 Fixa a contribuição do Estado da Paraíba para o Programa de Formação do Patrimônio do Ser vidor Público, e da outras providên cias•
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - O Estado da Paraiba contribuira para o Programa de Formação do Patrimônio do Servidor Público, de acôrdo con o disposto na Alinea II, letras "a" e "b" e seu parágrafo único d a
 
@@ -33,8 +33,8 @@ a) 1% das receitas correntes próprias deduzida s as transferências feitas a ou
 
 - 2 - 1971; 0,6%, em 1972 e 0,8%, no ano de 1973 e subsequentes.
 
-**Art. 38** - Aplicam-se, no que couber, aos órgãos da administração, direta, indireta e às fundações do Estado da Pa- raíba, bem como aos seus servidores as demais disposições da Lei Complementar n° 8, de 3 de dezembro de 1970.
+**Art. 38** - Aplicam-se, no que couber, aos órgãos da administração, direta, indireta e às fundações do Estado da Paraíba, bem como aos seus servidores as demais disposições da Lei Complementar n° 8, de 3 de dezembro de 1970.
 
 **Art. 42** - As despesas com a execução desta Lei, no corrente exercício, correrão por conta da dotação orçamentária 3.2.5.0 - Contribuição de Previdência Social, da Secretaria das Fi nanças (Encargos Gerais).
 
-**Art. 52** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de julho de 1971; 83º da Proclamação da Repúbli- ca. рими ESS
+**Art. 52** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de julho de 1971; 83º da Proclamação da República. рими ESS

@@ -67,7 +67,7 @@ I - verificar, para efeitos de publicação, se os dados estão de acordo com os
 
 II - contatar o responsável pelos dados, caso verifique que algum dos arquivos catalogados se tornou indisponível.
 
-III - identificar e propor proposta para possíveis melhorias de qualidade dos dados disponibilizados e novos conjuntos de dados candidatos a abertura de dados. As propostas deverão ser construí- das a partir da experiência do Sistema de Informação ao Cidadão (SIC), com as demandas de informação pela sociedade e da gestão de dados da CGTI, que gerencia e oferece soluções transversais para as necessidades de compartilhamento de dados entre os diferentes sistemas mantidos pelas unidades do Ibama.
+III - identificar e propor proposta para possíveis melhorias de qualidade dos dados disponibilizados e novos conjuntos de dados candidatos a abertura de dados. As propostas deverão ser construídas a partir da experiência do Sistema de Informação ao Cidadão (SIC), com as demandas de informação pela sociedade e da gestão de dados da CGTI, que gerencia e oferece soluções transversais para as necessidades de compartilhamento de dados entre os diferentes sistemas mantidos pelas unidades do Ibama.
 
 **Art. 5º** A Coordenação Geral de Assuntos Estratégicos (CGae), por meio da Coordenação de Governança e Apoio Institucional (CGov) do Ibama será responsável por assegurar a publicação e a atualização do Plano de Dados Abertos, e exercerá as seguintes atribuições:
 

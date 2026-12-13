@@ -63,7 +63,7 @@ CC-1 ora criado, designada pela Presidência do Tribunal.
 
 **Art. 5º** Desde o recebimento da reclamação, a Ouvidoria da Mulher adotará as medidas necessárias à salvaguarda da identidade da reclamante e à proteção das informações recebidas, nos termos da Lei nº 13.709, de 14 de agosto de 2018, compreendendo, dentre outros, dados cadastrais, atributos genéticos, atributos biométricos e dados biográficos.
 
-**Art. 6º** O acesso às informações oriundas de demandas recebidas pela Ouvidoria da Mulher será restrito aos agentes públicos legalmente autorizados e com necessidade de conhecê- las, os quais estarão sujeitos à responsabilização por seu uso indevido.
+**Art. 6º** O acesso às informações oriundas de demandas recebidas pela Ouvidoria da Mulher será restrito aos agentes públicos legalmente autorizados e com necessidade de conhecê-las, os quais estarão sujeitos à responsabilização por seu uso indevido.
 
 **Art. 7º** O Tribunal de Contas do Estado do Amazonas deverá assegurar à Ouvidoria da Mulher os recursos humanos, materiais, financeiros e tecnológicos necessários ao seu funcionamento.
 

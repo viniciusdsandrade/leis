@@ -23,6 +23,6 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 12** - Fica o 'oder Executivo autorizado a abrir o crédito especial de C 900.000,00 (novecentos mil cruzeiros) deg tinado à aquisição de um veículo para a Escola Politécnica de Cam pina Grande.
 
-**Art. 22** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 19 de Fevereiro de 1960; 72º da Proclamação da República.
+**Art. 22** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de Fevereiro de 1960; 72º da Proclamação da República.
 
 PUBLICADO NO D.O. ¡ESTA PATA 111 20/ = -/ 1960

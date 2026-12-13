@@ -21,7 +21,7 @@ LEI N. 313, de 31 de DEZEMBRO Cria o plano de constru ao de predios escelare: on
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - O Poder Executivo construirá duran- te o quinquênio de 10 de Janeiro de 1950 a 31 de dezembro de 1954, em parcelas anuais 1guais, oitocentos (800) pré- dios escolares, na zona rural do Estado.
+**Art. 12** - O Poder Executivo construirá durante o quinquênio de 10 de Janeiro de 1950 a 31 de dezembro de 1954, em parcelas anuais 1guais, oitocentos (800) prédios escolares, na zona rural do Estado.
 
 **Art. 20** - Os prédios em apreço observarão, em sua construção, a planta que acompanha a presente Lei, ad mitidas modificações exclusivamente no sentido de melhorá- 1a.
 
@@ -31,23 +31,23 @@ Art. 4e - Os. prédios serão distribuidos toman do-se por base a media resultan
 
 Publicado no dia 4 de janeiro corrente no DIÁRIO OFICIAL.
 
-- 2- Navarro, 18; Araruna, 14; Areia, 18; Bananeiras, 20; Tape- roá, 12; Bonito de Santa Fé, 6; Brejo do Cruz, 16; Cabace1- ras, 30; Caiçara, 12; Cajazeiras, 13; Campina Grande, 51 ¡ Catolé do Rocha, 19; Conceição, 16; Cuité, 19; Esperança , 6; Guarabira, 23; Soledade, 17; Ingá, 12; Itaporanga, 18 ; Jatobá, 8; João Pessoa, 32; Cruz do Espirito Santo, 14; Ma- manguape, 32; Monteiro, 45; Patos, 29; Piancó, 36; Picuí , 18; Pilar, 14; Pombal, 25; Princesa Izabel, 22; Santa Lu - zia, 18; Santa Rita, 15; Sapé, 139 São João do Cariri, 37 ; Serraria, 8; Sousa, 27; Itabaiana, 16; Teixeira, 16 e Um- buzeiro, 18.
+- 2- Navarro, 18; Araruna, 14; Areia, 18; Bananeiras, 20; Taperoá, 12; Bonito de Santa Fé, 6; Brejo do Cruz, 16; Cabace1- ras, 30; Caiçara, 12; Cajazeiras, 13; Campina Grande, 51 ¡ Catolé do Rocha, 19; Conceição, 16; Cuité, 19; Esperança , 6; Guarabira, 23; Soledade, 17; Ingá, 12; Itaporanga, 18 ; Jatobá, 8; João Pessoa, 32; Cruz do Espirito Santo, 14; Mamanguape, 32; Monteiro, 45; Patos, 29; Piancó, 36; Picuí , 18; Pilar, 14; Pombal, 25; Princesa Izabel, 22; Santa Lu - zia, 18; Santa Rita, 15; Sapé, 139 São João do Cariri, 37 ; Serraria, 8; Sousa, 27; Itabaiana, 16; Teixeira, 16 e Umbuzeiro, 18.
 
 **Art. 59** - Os orçamentos correspondentes a cada um dos anos compementes do quinquênio, consignarão a verba de quatro milhões de cruzeiros (à 4.000.000,00), para ocorrer às despesas da presente Lei •
 
 Art. 6e - O Poder Executivo poderá antecipar o tér mino da construção do total dos prédios, se assim o permitirem as finanças do Estado.
 
-**Art. 7º** - Se assim convier a ambos, o Poder Execu- tivo poderá atribuir às Prefeituras, mediante contrato sem 0- nus, o encargo de dirigir os trabalhos de construção dos pré - dios destinados aos respectivos municípios.
+**Art. 7º** - Se assim convier a ambos, o Poder Executivo poderá atribuir às Prefeituras, mediante contrato sem 0- nus, o encargo de dirigir os trabalhos de construção dos pré - dios destinados aos respectivos municípios.
 
 **Parágrafo único** - Poderá também contratar sua cons trução com pessoas particulares de reconhecida idoneidade, me- dianté concorrência pública.
 
-**Art. 82** - 0 plano de construções da presente Lei terá sua execução suspensa naqueles municípios cujas Prefeitu- ras se recusarem a doar ao Estado área de terra correspondente a dois mil e quinhentos (2.500) metros quadrados para cada uni
+**Art. 82** - 0 plano de construções da presente Lei terá sua execução suspensa naqueles municípios cujas Prefeituras se recusarem a doar ao Estado área de terra correspondente a dois mil e quinhentos (2.500) metros quadrados para cada uni
 
 - 3 - dade que lhes competir.
 
-**Parágrafo único** - Os prédios que em face do arti- go 8º, deixarem de ser construidos em determinados municípios, serão distribuidos entre os demais, à juizo do Executivo, obe decendo-se a maior equidade possivel nesta nova distribuição.
+**Parágrafo único** - Os prédios que em face do artigo 8º, deixarem de ser construidos em determinados municípios, serão distribuidos entre os demais, à juizo do Executivo, obe decendo-se a maior equidade possivel nesta nova distribuição.
 
-**Art. 92** - Fica o Poder Executivo autorizado a au- mentar a consignação orçamentária a que se refere o artigo 5º caso eventuais modificações, para melhor, do plano, assim o exigirem.
+**Art. 92** - Fica o Poder Executivo autorizado a aumentar a consignação orçamentária a que se refere o artigo 5º caso eventuais modificações, para melhor, do plano, assim o exigirem.
 
 **Art. 10º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 31de dezembro de 1948; 60º da Proflamação da Repúbl1 ca. facilio Guimarač si Pretin de di Al
 

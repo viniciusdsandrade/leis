@@ -23,7 +23,7 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-**Art. 1º** Fica proibida, no âmbito do Estado do Amazonas, a realização de corridas competitivas ou atividades extenuantes de mesma natureza utilizando cães, em que figurem ou não em apostas, oferta de brindes ou promoções, qualquer que seja a raça, linhagem, variante ou categoria canina à qual estes forem associados, sendo considerado como abuso e maus- tratos aos animais essa conduta cruel.
+**Art. 1º** Fica proibida, no âmbito do Estado do Amazonas, a realização de corridas competitivas ou atividades extenuantes de mesma natureza utilizando cães, em que figurem ou não em apostas, oferta de brindes ou promoções, qualquer que seja a raça, linhagem, variante ou categoria canina à qual estes forem associados, sendo considerado como abuso e maus-tratos aos animais essa conduta cruel.
 
 **Art. 2º** Sem prejuízo da responsabilização cível e criminal, aqueles que organizarem, promoverem, facilitarem, realizarem ou participarem sob qualquer circunstância, de corrida de cães ou atividades similares estarão sujeitos às seguintes sanções, aplicáveis pelas autoridades sanitárias ou policiais:
 

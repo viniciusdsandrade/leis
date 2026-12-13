@@ -20,25 +20,25 @@ CARTA-CIRCULAR N. 002544
 
 Divulga novo Demonstrativo do Saldo Exigivel - Depositos a Prazo, de que trata a Circular n. 2.570, de 10.05.95.
 
-As instituicoes financeiras discriminadas no art. 1. da Circular n. 2.570, de 10.05.95, para efeito de informacao dos va- lores sujeitos a recolhimento e calculo da exigibilidade sobre depo- sitos a prazo, recursos de aceites cambiais e de cedulas pignorati- cias de debentures, deverao utilizar transacao do Sistema de Informa- coes Banco Central (SISBACEN).
+As instituicoes financeiras discriminadas no art. 1. da Circular n. 2.570, de 10.05.95, para efeito de informacao dos valores sujeitos a recolhimento e calculo da exigibilidade sobre depositos a prazo, recursos de aceites cambiais e de cedulas pignorati- cias de debentures, deverao utilizar transacao do Sistema de Informacoes Banco Central (SISBACEN).
 
-2. Enquanto nao disponibilizada no SISBACEN a transacao referida no item anterior, as instituicoes financeiras deverao preen- cher o Demonstrativo do Saldo Exigivel - Depositos a Prazo, conforme modelo anexo, cuja codificacao no Catalogo de Documentos (CADOC) e a seguinte:
+2. Enquanto nao disponibilizada no SISBACEN a transacao referida no item anterior, as instituicoes financeiras deverao preencher o Demonstrativo do Saldo Exigivel - Depositos a Prazo, conforme modelo anexo, cuja codificacao no Catalogo de Documentos (CADOC) e a seguinte:
 
 SEGMENTO Bancos Comerciais .................................. 20.1.1.061-9 Bancos Multiplos ................................... 26.1.1.401-1 Bancos de Desenvolvimento .......................... 22.1.1.071-0 Bancos de Investimento ............................. 24.1.1.401-3 Caixas Economicas Estaduais ........................ 36.1.1.071-3 Caixa Economica Federal ............................ 38.0.1.071-8 Sociedades de Credito, Financ. e Investimento ...... 81.1.1.401-8
 
-3. Alternativamente a entrega do Demonstrativo do Saldo Exigivel - Depositos a Prazo, as instituicoes financeiras poderao in- formar os dados por intermedio de correio eletronico, diretamente a Delegacia Regional do Banco Central do Brasil onde estiver jurisdi- cionada, observada a periodicidade definida no 1. do art. 5. da referida Circular.
+3. Alternativamente a entrega do Demonstrativo do Saldo Exigivel - Depositos a Prazo, as instituicoes financeiras poderao informar os dados por intermedio de correio eletronico, diretamente a Delegacia Regional do Banco Central do Brasil onde estiver jurisdicionada, observada a periodicidade definida no 1. do art. 5. da referida Circular.
 
-4. As despesas a apropriar de que trata o art. 2. da Cir- cular n. 2.570, para efeito de apuracao dos saldos a serem informados ao Banco Central do Brasil, deverao ser calculadas diariamente, es- clarecido que os saldos relativos aos recursos captados com clausula de rendimento pos-fixado, na hipotese de desconhecimento do indexa- dor, deverao ser apurados com a utilizacao:
+4. As despesas a apropriar de que trata o art. 2. da Circular n. 2.570, para efeito de apuracao dos saldos a serem informados ao Banco Central do Brasil, deverao ser calculadas diariamente, esclarecido que os saldos relativos aos recursos captados com clausula de rendimento pos-fixado, na hipotese de desconhecimento do indexador, deverao ser apurados com a utilizacao:
 
 a) da Taxa Referencial (TR) relativa ao dia da efetiva captacao, "pro rata die"; ou
 
 b) da TR relativa ao primeiro dia de cada mes a que se referir a informacao.
 
-5. A instituicao financeira devera indicar a opcao esco- lhida entre as alternativas do item anterior, esclarecido que poste- rior mudanca para outra forma admitida de apuracao das despesas a apropriar dependera de previa e expressa autorizacao da Delegacia Re- gional do Banco Central onde estiver jurisdicionada.
+5. A instituicao financeira devera indicar a opcao escolhida entre as alternativas do item anterior, esclarecido que posterior mudanca para outra forma admitida de apuracao das despesas a apropriar dependera de previa e expressa autorizacao da Delegacia Regional do Banco Central onde estiver jurisdicionada.
 
-6. A instituicao financeira cuja exigibilidade a ser cum- prida em titulos for igual ou inferior a R! 5.000,00 (cinco mil reais) fica dispensada da vinculacao junto ao Sistema Especial de Li- quidacao e de Custodia (SELIC), estando, entretanto, obrigada a pres- tar as informacoes de que trata o item 1 desta Carta-Circular.
+6. A instituicao financeira cuja exigibilidade a ser cumprida em titulos for igual ou inferior a R! 5.000,00 (cinco mil reais) fica dispensada da vinculacao junto ao Sistema Especial de Li- quidacao e de Custodia (SELIC), estando, entretanto, obrigada a prestar as informacoes de que trata o item 1 desta Carta-Circular.
 
-7. A instituicao financeira cujo saldo em todas as rubri- cas sujeitas a recolhimento for igual a zero fica dispensada da pres- tacao das informacoes de que trata o item 1 desta Carta-Circular, permanecendo nesta condicao enquanto perdurar tal situacao.
+7. A instituicao financeira cujo saldo em todas as rubricas sujeitas a recolhimento for igual a zero fica dispensada da prestacao das informacoes de que trata o item 1 desta Carta-Circular, permanecendo nesta condicao enquanto perdurar tal situacao.
 
 8. Ficam revogadas, a partir de 02.06.95, as Carta-Circu- lares n.s 2.497, de 12.09.94, e 2.500, de 30.09.94.
 

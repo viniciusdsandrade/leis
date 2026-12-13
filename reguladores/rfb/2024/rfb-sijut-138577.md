@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138577
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138577/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138577"
-sha256_texto: "1145807fb1cd2185b823c80bb6d2d8834e57ee5455d8f2395d922f295c3e0331"
+sha256_texto: "07aaecef800a8be7d9a8cc166f4f8fb93de6d013d751b3348dddb0a158d40075"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 153, de 7 de junho de 2024
@@ -99,7 +99,7 @@ IV - na data do registro da declaração de admissão temporária para utilizaç
 
 21. Nesse sentido, por força da legislação específica, o prazo de início da vigência da apólice poderá ser anterior ao prazo de vigência do regime, que ocorrerá apenas com o desembaraço das mercadorias sujeitas à admissão temporária para utilização econômica. Com efeito, esse entendimento tem o condão de proporcionar a contratação antecipada do seguro aduaneiro, tendo em vista que a data do registro da declaração está sob o domínio do importador, ao passo que o desembaraço aduaneiro ocorre em data posterior, que dificilmente pode ser pré-determinada pelo importador, como destaca a consulente.
 
-22. Por fim, observe-se que o termo final do prazo de vigência do seguro aduaneiro não pode ser inferior à data do termo final do prazo de permanência do bem no País. Além disso, observe- se ainda que a Portaria RFB nº 315, de 14 de abril de 2023, que regulamenta o oferecimento e a
+22. Por fim, observe-se que o termo final do prazo de vigência do seguro aduaneiro não pode ser inferior à data do termo final do prazo de permanência do bem no País. Além disso, observe-se ainda que a Portaria RFB nº 315, de 14 de abril de 2023, que regulamenta o oferecimento e a
 
 aceitação da fiança bancária e do seguro-garantia no âmbito da RFB, determina em seu art. 3º, § 3º, que a vigência da apólice do seguro-garantia será de no mínimo 5 (cinco) anos, exceto para o seguro aduaneiro exigido na habilitação comum para operar o despacho aduaneiro de remessas expressas, cujo prazo será igual ao prazo de habilitação.
 

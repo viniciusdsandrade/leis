@@ -45,7 +45,7 @@ aos do pessoal de carreira, sem contudo ter direito a progressão funcional.
 
 **§ 29** - Sempre que houver necessidade de admi tir servidores de provimento temporário o Poder Executivo enviará mensagem ã Assembléia estabelecendo os cargos e quantidade de profissionais a serem admitidos, cujo projeto tramitará em regime de urgência urgentíssima.
 
-**§ 39** - Os cargos de provimento temporário ex- tinguem-se automaticamente com o prazo de sua duração.
+**§ 39** - Os cargos de provimento temporário extinguem-se automaticamente com o prazo de sua duração.
 
 **Art. 59** - Fica terminantemente vedado cometer, qualquer cargo público a pessoa admitida sem concurso, mesmo que seja contratada através de empresa de economia mista, e outras não abrangidas por este Regime Jurídico Onico, para prestarem serviços em qualquer órgão da Administração Di reta, Autárquica e Fundacional, configurando crime de res ponsabilidade tal prática.
 
@@ -57,7 +57,7 @@ aos do pessoal de carreira, sem contudo ter direito a progressão funcional.
 
 **Art. 99** - Esta Lei Complementar entra em vi gor na data de sua publicação.
 
-**Art. 10** - Revogam-se as disposições em con- trário.
+**Art. 10** - Revogam-se as disposições em contrário.
 
 ASSEMBLÉIA LEGISL/pI^A, 08 de abril de 19 94.
 

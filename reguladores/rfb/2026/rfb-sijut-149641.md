@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149641
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149641/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149641"
-sha256_texto: "404a8c003620b0bc267a3e9067d1714e10df245d7489b5e9756451c58c010762"
+sha256_texto: "d27a46d9d99bb4cd3c866f124d3429e1089c55d548f8a3afe06af5eb53d686ae"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98073, de 27 de fevereiro de 2026
@@ -80,7 +80,7 @@ A classificação de mercadorias nas subposições de uma mesma posição é det
 
 8424.89 -- Outros 8424.89.10 Aparelhos de pulverização constituídos por botão de pressão com bocal (tampa spray), válvula do tipo aerossol, junta de estanqueidade (junta de canopla) e tubo de imersão, montados sobre um corpo metálico (canopla), do tipo utilizado para serem montados no gargalo de recipientes, para projetar líquidos, pós ou espumas 8424.89.20 Aparelhos automáticos para projetar lubrificantes sobre pneumáticos, que contenham uma estação de secagem por ar preaquecido e dispositivos para agarrar e movimentar pneumáticos 8424.89.90 Outros
 
-11. Para classificação nos itens e subitens, a RGC 1 estabelece que: As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo- se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
+11. Para classificação nos itens e subitens, a RGC 1 estabelece que: As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
 12. Dessa forma, por aplicação da RGC 1, sem corresponder aos textos dos itens anteriores, a mercadoria classifica-se no item residual 8424.89.90, que não se desdobra em subitens, sendo portanto seu código na NCM.
 

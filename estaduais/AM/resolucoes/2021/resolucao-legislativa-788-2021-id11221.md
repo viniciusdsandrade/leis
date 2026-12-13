@@ -109,7 +109,7 @@ e) fomento do controle da natalidade de cães e gatos, permitindo a amplitude na
 
 f) garantia, quanto aos direitos dos animais, da preservação da vida e saúde dos mesmos, devendo ser garantidos todos os meios de coibir ações que possam submetê-los a torturas, sofrimentos físicos ou comportamentais degradantes e antinaturais;
 
-g) promoção, no âmbito do Poder Legislativo local, da divulgação de estudos e pesquisas, além da discussão através de seminários, palestras e encontros, para a abordagem do tema que envolva o debate de leis protetivas dos animais e do Sistema de Garantia de Direitos com o apoio dos grupos e organizações voltadas ao bem- estar do animal;
+g) promoção, no âmbito do Poder Legislativo local, da divulgação de estudos e pesquisas, além da discussão através de seminários, palestras e encontros, para a abordagem do tema que envolva o debate de leis protetivas dos animais e do Sistema de Garantia de Direitos com o apoio dos grupos e organizações voltadas ao bem-estar do animal;
 
 h) recebimento de representações que contenham denúncias de violação aos direitos dos animais no âmbito estadual, verificando sua procedência, e encaminhando-as às autoridades competentes para tomada de providências em relação aos abusos e à apuração das responsabilidades;
 

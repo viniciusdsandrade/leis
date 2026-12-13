@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.156, de 15 de março de 19 55 Autoriza o Govêrno do Es tado a concorrer com a quan- tia de $ 30.000,00 par: as lespesas do 19 Congresso Es- tadual dos Agavicultores.
+LEI N. 1.156, de 15 de março de 19 55 Autoriza o Govêrno do Es tado a concorrer com a quantia de $ 30.000,00 par: as lespesas do 19 Congresso Estadual dos Agavicultores.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Governo do Estado autorizado a abrir o crédito de 0$ 30.000,00 (trinta mil cruzeiros) para au- xílio ès despesas com o 19 Congresso Estadual dos Agavicultores, realizado em janeiro do corrente ano, na cidade de Teixeira.
+**Art. 18** - Fica o Governo do Estado autorizado a abrir o crédito de 0$ 30.000,00 (trinta mil cruzeiros) para auxílio ès despesas com o 19 Congresso Estadual dos Agavicultores, realizado em janeiro do corrente ano, na cidade de Teixeira.
 
 **Art. 2°** - O auxílio será pago ao Tesoureiro da Comissão Promotora do referido Congresso.
 

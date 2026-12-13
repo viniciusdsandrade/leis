@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146914
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146914/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146914"
-sha256_texto: "5477d76a95ce70fd780545269f19075b6af4f7edb37f14969dbdb0991a6f3cc9"
+sha256_texto: "12b046141cf3dcbe4e4c1c11dcff2e9dec83d2d67445b1dd11c2862cfadf6dc6"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Disit/SRRF10 nº 10015, de 29 de setembro de 2025
@@ -87,7 +87,7 @@ contraída depois da aposentadoria ou da reforma (Lei nº 7.713, de 1988, art. 6
 
 **§ 3º** Para o reconhecimento das isenções de que tratam as alíneas “b” e “c” do inciso II do caput, a moléstia será comprovada mediante laudo pericial emitido por serviço médico oficial da União, dos Estados, do Distrito Federal e dos Municípios, que fixará o prazo de validade do laudo pericial, na hipótese de moléstias passíveis de controle (Lei nº 9.250, de 1995, art. 30, caput, e § 1º).
 
-**§ 4º** As isenções a que se referem as alíneas “b” e “c” do inciso II do caput aplicam- se:
+**§ 4º** As isenções a que se referem as alíneas “b” e “c” do inciso II do caput aplicam-se:
 
 I - aos rendimentos recebidos a partir:
 

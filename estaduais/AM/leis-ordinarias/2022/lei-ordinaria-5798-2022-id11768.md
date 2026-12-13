@@ -43,7 +43,7 @@ c) animais de pequeno porte: até 500 animais/dia.”
 
 **§ 2º** As autorizações ou licenças ambientais que dependam de supressão de vegetação nativa em imóvel rural ficarão condicionadas às informações prestadas na inscrição do CAR.”
 
-**Art. 4º** Altera o caput do artigo 16-A da Lei n. 3.785, de 24 de julho de 2012, que passa a vigorar com a seguinte redação: “Art. 16-A. A Licença por Adesão e Compromisso - LAC autoriza a instalação e a operação de atividade ou empreendimento do setor primário, de porte micro/pequeno e com potencial poluidor degradador até médio, mediante apresentação de projeto com Anotação de Responsabilidade Técnica emitida por profissional legalmente habilitado em conselho de classe, ou ainda projeto elaborado por entidades públicas de extensão rural ou pesquisa, adesão e compromisso do empreendedor aos requisitos pré- estabelecidos pela autoridade licenciadora.”
+**Art. 4º** Altera o caput do artigo 16-A da Lei n. 3.785, de 24 de julho de 2012, que passa a vigorar com a seguinte redação: “Art. 16-A. A Licença por Adesão e Compromisso - LAC autoriza a instalação e a operação de atividade ou empreendimento do setor primário, de porte micro/pequeno e com potencial poluidor degradador até médio, mediante apresentação de projeto com Anotação de Responsabilidade Técnica emitida por profissional legalmente habilitado em conselho de classe, ou ainda projeto elaborado por entidades públicas de extensão rural ou pesquisa, adesão e compromisso do empreendedor aos requisitos pré-estabelecidos pela autoridade licenciadora.”
 
 **Art. 5º** Altera o item 3103 do Anexo I da Lei n. 3.785, de 24 de julho de 2012: “3103 - Criação de animais de grande porte em regime extensivo. Potencial Poluidor/degradador: Grande”
 

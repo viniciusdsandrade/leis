@@ -17,11 +17,11 @@ fl GOVERNO DA PARAÍBA
 
 LEI N. 0 5. 980 , de 06 de dezembro de 19 94
 
-Dispõe sobre a criação de cargos e Serventias para instalação da Comar- ca de MAR! de primeira entrância, e dá outras providências .
+Dispõe sobre a criação de cargos e Serventias para instalação da Comarca de MAR! de primeira entrância, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Ficam criados, para efeito de instalação na Comarca de Marí, de que trata a Lei nQ 4.807, de 26 de dezem- bro de 1985, os seguintes cargos:
+Art. lQ - Ficam criados, para efeito de instalação na Comarca de Marí, de que trata a Lei nQ 4.807, de 26 de dezembro de 1985, os seguintes cargos:
 
 1) um cargo de Juiz de Direito, de 1ª entrância, Símbolo PJ-1;
 
@@ -31,9 +31,9 @@ Art. lQ - Ficam criados, para efeito de instalação na Comarca de Marí, de que
 
 4) três cargos de Oficial de Justiça, de lª entrân eia, Símbolo PJ-SSJ-102;
 
-5) um cargo de Oficial de Serventia, de 1ª entrân- cia, Símbolo PJ-SSJ-104;
+5) um cargo de Oficial de Serventia, de 1ª entrância, Símbolo PJ-SSJ-104;
 
-6) um cargo de Registrador, com as atribuições de- finidas nos artigos 218 e 219 do Código de Organização Judiciá- ria.
+6) um cargo de Registrador, com as atribuições definidas nos artigos 218 e 219 do Código de Organização Judiciária.
 
 CAE/nvs
 
@@ -45,7 +45,7 @@ Ar t. 3Q - Of ici al do Re gis tro Ci vil de Pes soa s Na tur ais exe rce rá cu
 
 Ar t. 4Q - As des pes as ne ces sár ias ao cum - pri me nto de sta Le i, no pre sen te ex erc íci o, oco rre m po r con ta dos rec urs os orç am ent ári os pró pri os do Po der Ju dic iár io do Es tad o.
 
-Ar t. SQ - Es ta Le i en tra rá em vig or na da- ta de sua pu bli caç ão.
+Ar t. SQ - Es ta Le i en tra rá em vig or na data de sua pu bli caç ão.
 
 Ar t. 6Q - Rev oga m-s e as dis po siç õe s em con trá rio .
 

@@ -28,7 +28,7 @@ II - pelo antigo governo do Iraque ou de seus entes estatais, empresas ou agênc
 
 III - pelas pessoas que perpetram ou intentam perpetrar atos terroristas ou neles participam ou facilitam o seu cometimento, pelas entidades pertencentes ou controladas, direta ou indiretamente, por essas pessoas, bem como por pessoas e entidades atuando em seu nome ou sob seu comando, conforme o Decreto nº 3.976, de 18 de outubro de 2001, que dispõe sobre a execução da Resolução nº 1.373, de 28 de setembro de 2001, do Conselho de Segurança das Nações Unidas.
 
-2. Devem ainda ser comunicadas, nos termos do item 1 desta carta-circular, as operações realizadas ou os serviços prestados, ou as propostas para sua realização ou prestação, que possam constituir- se em sérios indícios:
+2. Devem ainda ser comunicadas, nos termos do item 1 desta carta-circular, as operações realizadas ou os serviços prestados, ou as propostas para sua realização ou prestação, que possam constituir-se em sérios indícios:
 
 I - dos atos de financiamento do terrorismo, previstos na Convenção Internacional para a Supressão do Financiamento do Terrorismo, de que trata o Decreto nº 5.640, de 2005;
 
@@ -36,7 +36,7 @@ II - dos crimes previstos nos arts. 8º a 29 da Lei nº 7.170, de 14 de dezembro
 
 3. Aplicam-se às informações de que trata esta carta- circular as disposições do item 3 da Carta-Circular nº 2.826, de 4 de dezembro de 1998.
 
-4. A comunicação, nos termos do art. 4º da Circular nº 2.852, de 1998, das situações previstas nesta carta-circular, deve ser realizada até o dia útil seguinte àquele em que verificadas, por meio da transação PCAF500 do Sisbacen ou mediante transmissão de arquivos pela internet com a utilização do aplicativo PSTAW10, de que trata a Carta-Circular nº 2.847, de 13 de abril de 1999, observando- se as instruções divulgadas pela Carta-Circular nº 3.151, de 1º de dezembro de 2004.
+4. A comunicação, nos termos do art. 4º da Circular nº 2.852, de 1998, das situações previstas nesta carta-circular, deve ser realizada até o dia útil seguinte àquele em que verificadas, por meio da transação PCAF500 do Sisbacen ou mediante transmissão de arquivos pela internet com a utilização do aplicativo PSTAW10, de que trata a Carta-Circular nº 2.847, de 13 de abril de 1999, observando-se as instruções divulgadas pela Carta-Circular nº 3.151, de 1º de dezembro de 2004.
 
 5. Esta carta-circular entra em vigor na data de sua publicação.
 

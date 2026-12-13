@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 908, de 3 de 19 53• de agosto Considera de utilidade pú- blica a Escola Particular "Bom Samaritano", desta Capital ; Mista e autoriza o Governo do Estado conceder-lhe subvenção.
+LEI N. 908, de 3 de 19 53• de agosto Considera de utilidade pública a Escola Particular "Bom Samaritano", desta Capital ; Mista e autoriza o Governo do Estado conceder-lhe subvenção.
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É reconhecida de ut1lidade pública a Escola Particular Mista "Bom Samaritano", sediada no bairro de Cruz das Armas, desta Capital e fica o Poder Executivo auto- rizado a conceder-lhe a subvenção mensal de oitocentos cruzei - ros (€$ 800,00).
+**Art. 12** - É reconhecida de ut1lidade pública a Escola Particular Mista "Bom Samaritano", sediada no bairro de Cruz das Armas, desta Capital e fica o Poder Executivo autorizado a conceder-lhe a subvenção mensal de oitocentos cruzei - ros (€$ 800,00).
 
 **Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de agosto de 1953; 65ª da Proclamação da Repú - blica.
 

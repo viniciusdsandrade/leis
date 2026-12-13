@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 2.215 de 12 de Fevereiro de 19 60 Autoriza a abertura do cré dito especial de Cr 916.320,00 pa- ra o fim que especifica.
+LEI N. 2.215 de 12 de Fevereiro de 19 60 Autoriza a abertura do cré dito especial de Cr 916.320,00 para o fim que especifica.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial da quantia de cr$ 916.320,00 (novecentos e dezes- seis mil, trezentos e vinte cruzeiros) para ocorrer à despesa com a desapropriação dos terrenos a que se refere o Decreto nº 1.374, de 30 de Setembro de 1958, para prosseguimento das obras de urba- nização da práia de Tambaú, pertencentes ao domínio da União, numa extensão de 20.188 m2, dos quais 16.602 m2 são ocupados por Ronal do Franca de Araújo e 3.586 m? por Manuel Ribeiro de Morais.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial da quantia de cr$ 916.320,00 (novecentos e dezesseis mil, trezentos e vinte cruzeiros) para ocorrer à despesa com a desapropriação dos terrenos a que se refere o Decreto nº 1.374, de 30 de Setembro de 1958, para prosseguimento das obras de urbanização da práia de Tambaú, pertencentes ao domínio da União, numa extensão de 20.188 m2, dos quais 16.602 m2 são ocupados por Ronal do Franca de Araújo e 3.586 m? por Manuel Ribeiro de Morais.
 
-**Art. 22** - Esta Lei entrará en vigor na data de sua pu- blicação, revogadas as disposições em cóntrário, Palácio do Govêrno do Estado da Paraíba, en João Pes - soa, 12 de Fevereiro de 1960; 72º da Proclamação da República. com o tua
+**Art. 22** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em cóntrário, Palácio do Govêrno do Estado da Paraíba, en João Pes - soa, 12 de Fevereiro de 1960; 72º da Proclamação da República. com o tua
 
 PEDLEADO NO D.O. 1m 14 / 2 / 196:

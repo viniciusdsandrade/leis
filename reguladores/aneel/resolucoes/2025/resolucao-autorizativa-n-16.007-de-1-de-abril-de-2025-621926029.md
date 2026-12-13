@@ -18,6 +18,6 @@ RESOLUÇÃO AUTORIZATIVA Nº 16.007, DE 1º DE ABRIL DE 2025
 
 O DIRETOR-GERAL DA AGÊNCIA NACIONAL DE ENERGIA ELÉTRICA - ANEEL, com base no art. 16, IV, do Regimento Interno da ANEEL, resolve:
 
-Processo nº Listados no Anexo I. Interessado: Listados no Anexo I Objeto: Revogar a autorização dos agentes listados no Anexo I para comercializar energia no âmbito da CCEE. A íntegra desta Resolução consta nos autos e encontra- se disponível no endereço eletrônico http://biblioteca.aneel.gov.br/.
+Processo nº Listados no Anexo I. Interessado: Listados no Anexo I Objeto: Revogar a autorização dos agentes listados no Anexo I para comercializar energia no âmbito da CCEE. A íntegra desta Resolução consta nos autos e encontra-se disponível no endereço eletrônico http://biblioteca.aneel.gov.br/.
 
 SANDOVAL DE ARAÚJO FEITOSA NETO

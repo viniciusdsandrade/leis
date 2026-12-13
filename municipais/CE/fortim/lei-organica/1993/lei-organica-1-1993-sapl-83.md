@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.fortim.ce.leg.br/norma/83"
 fonte_texto: "https://sapl.fortim.ce.leg.br/media/sapl/public/normajuridica/1993/83/lei_organica_-_municipio_de_fortim.pdf"
 sha256_fonte: "ba21e5e690f0ab94380d8098212a14d60ab8449b10007ad13e929afb37808c51"
-sha256_texto: "236bbb90cbe1dd92baaa68452762bf8e19dab5ca7e8f6883109dfc244d240e10"
+sha256_texto: "91db43bae2cee26a5f6e320553a6585591b4fc85a6eb6dcd83ea5a8ad7c0961c"
 baixado_em: "2026-10-15"
 ---
 
@@ -95,7 +95,7 @@ DAS DISPOSIÇÕES CONSTITUCIONAIS GERAIS
 
 PREÂMBULO
 
-Nós, delegados pelo povo Fortinense, reunidos em Assembléia Municipal Constituinte, para instituir no Município uma legislação que assegure o exercício dos direitos sociais e individuais, a liberdade, a segurança, o bem- estar,o desenvolvimento, a igualdade e a justiça como valores supremos da sociedade, promulgamos a seguinte LEI ORGÂNICA DO MUNICIPIO DE FORTIM-CEARÁ.
+Nós, delegados pelo povo Fortinense, reunidos em Assembléia Municipal Constituinte, para instituir no Município uma legislação que assegure o exercício dos direitos sociais e individuais, a liberdade, a segurança, o bem-estar,o desenvolvimento, a igualdade e a justiça como valores supremos da sociedade, promulgamos a seguinte LEI ORGÂNICA DO MUNICIPIO DE FORTIM-CEARÁ.
 
 TITULO I
 
@@ -815,7 +815,7 @@ I – Que a carne comercializada passe pelo componente exame de qualidade;
 
 II – Orientar a população na construção de fossas e outros meios que preservem detritos fora do perigo de contaminação;
 
-III – Fiscalizar o padrão de higiene de bens, lanchonetes e restaurantes, classificando- os nos termos da lei;
+III – Fiscalizar o padrão de higiene de bens, lanchonetes e restaurantes, classificando-os nos termos da lei;
 
 IV – Assistir à entidades filantrópicas com recursos para a promoção de programas de educação sanitária e assistência à saúde.
 

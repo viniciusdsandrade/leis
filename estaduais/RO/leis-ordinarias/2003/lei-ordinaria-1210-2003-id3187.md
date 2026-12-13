@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEIN° 1210, DE 29 DE JULHO DE 2003. Autoriza o Poder Executivo a abrir crédito adicional suplementar e criar elemento de despesa até o montante de R$ 8.712.067,34 (oito milhões, setecen- tos e doze mil, sessenta e sete reais e trinta e quatro centavos), em favor do Executivo.
+LEIN° 1210, DE 29 DE JULHO DE 2003. Autoriza o Poder Executivo a abrir crédito adicional suplementar e criar elemento de despesa até o montante de R$ 8.712.067,34 (oito milhões, setecentos e doze mil, sessenta e sete reais e trinta e quatro centavos), em favor do Executivo.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

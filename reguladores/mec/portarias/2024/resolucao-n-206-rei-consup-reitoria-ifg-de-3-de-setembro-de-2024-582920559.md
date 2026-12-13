@@ -89,7 +89,7 @@ A PRESIDENTE DO CONSELHO SUPERIOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E
 
 **§ 1º** O número de vagas derivadas a que se refere o caput do artigo será definido com base nos dados de matrícula constante do Sistema de Gestão Acadêmica, de responsabilidade da Diretoria de Gestão Acadêmica da Pró-Reitoria de Ensino, e mediante consulta aos Departamentos de Áreas Acadêmicas.
 
-**§ 2º** O preenchimento das vagas derivadas nas modalidades previstas nos incisos I e II ocorrerá no âmbito do Conselho Departamental nas datas estabelecidas no calendário acadêmico da Instituição, observando- se o índice de rendimento acadêmico do discente constante no Sistema de Gestão Acadêmica - SGA.
+**§ 2º** O preenchimento das vagas derivadas nas modalidades previstas nos incisos I e II ocorrerá no âmbito do Conselho Departamental nas datas estabelecidas no calendário acadêmico da Instituição, observando-se o índice de rendimento acadêmico do discente constante no Sistema de Gestão Acadêmica - SGA.
 
 **§ 3º** O preenchimento das vagas derivadas na modalidade prevista no inciso III ocorrerá mediante processo seletivo conduzido pelas Coordenações de Administração Acadêmica e Apoio ao Ensino dos câmpus.
 

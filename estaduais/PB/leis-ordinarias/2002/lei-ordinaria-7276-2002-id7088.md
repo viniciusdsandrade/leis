@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAiBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - O Instituto de Pesos e Medidas da Paraíba passa a denominar- se Instituto de Metrologia e Qualidade Industrial da Paraíba - IMEQ-PB.
+**Art. 1º** - O Instituto de Pesos e Medidas da Paraíba passa a denominar-se Instituto de Metrologia e Qualidade Industrial da Paraíba - IMEQ-PB.
 
 **Art. 2º** - O IMEQ é o órgão responsável pela execução das atividades de natureza metrológica e de controle da qualidade de bens e serviços, por delegação do Instituto Nacional de Metrologia, Normalização e Qualidade Industrial - INMETRO
 

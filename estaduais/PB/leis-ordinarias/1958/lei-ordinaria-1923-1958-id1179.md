@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 1958
 
-LEI N. 1.923, de 29 de dezembro Autoriza a abertura do crédi- to especial de cr$ 50.000,00, para fins que especifica.
+LEI N. 1.923, de 29 de dezembro Autoriza a abertura do crédito especial de cr$ 50.000,00, para fins que especifica.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Dei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir, pe la Secretaria do Interior e Segurança Pública, o crédito especial d quantia de cr$ 50.000,00 (cinquenta mil cruzeiros), como auxílio ao Aéro Clube da Paraíva, destinado à recuperação de uma de suas aero- naves, acidentada quando em viagem a serviço do Estado.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, pe la Secretaria do Interior e Segurança Pública, o crédito especial d quantia de cr$ 50.000,00 (cinquenta mil cruzeiros), como auxílio ao Aéro Clube da Paraíva, destinado à recuperação de uma de suas aeronaves, acidentada quando em viagem a serviço do Estado.
 
-**Art. 2º** - Esta Lei entrara em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 29 de dezembro de 1958, 70º da Froclamação da República. sectio ne
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 29 de dezembro de 1958, 70º da Froclamação da República. sectio ne
 
 PUBLICADO NO D. O. DESTA DATA Em 3 / 1 / 1959 cf .

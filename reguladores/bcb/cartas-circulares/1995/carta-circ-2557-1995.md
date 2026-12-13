@@ -18,17 +18,17 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002557
 
-Divulga inclusoes e exclusoes de codi- gos no Regulamento sobre Contratos e Classificacao de Operacoes, instituido pela Circular n. 2.231, de 25.09.92.
+Divulga inclusoes e exclusoes de codigos no Regulamento sobre Contratos e Classificacao de Operacoes, instituido pela Circular n. 2.231, de 25.09.92.
 
-Tendo em vista o disposto no artigo 4. da Circular n. 2.231, de 25.09.92, levamos ao conhecimento dos interessados as se- guintes modificacoes no Regulamento sobre Contratos de Cambio e Clas- sificacao de Operacoes (Capitulo 1 da Consolidacao das Normas Cam- biais - CNC):
+Tendo em vista o disposto no artigo 4. da Circular n. 2.231, de 25.09.92, levamos ao conhecimento dos interessados as seguintes modificacoes no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC):
 
-I - no titulo 10, inclusao de codigos de cidade; II - nos titulos 11 e 12, inclusao e exclusao de codi- gos de paises e de moedas;
+I - no titulo 10, inclusao de codigos de cidade; II - nos titulos 11 e 12, inclusao e exclusao de codigos de paises e de moedas;
 
 III - no titulo 14, inclusao de codigos de grupo e de natureza de operacao.
 
 2. Encontram-se anexas as folhas necessarias a atualiza- cao do citado Regulamento.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 29 de junho de 1995.
 
@@ -76,4 +76,4 @@ XIX - CAPITAIS ESTRANGEIROS A LONGO PRAZO
 
 NATUREZA DA OPERACAO N. CODIGO
 
-Financiamento ao setor agroindusrial - custeio, investimento, comerciali- zacao da producao agropecuaria 70803
+Financiamento ao setor agroindusrial - custeio, investimento, comercializacao da producao agropecuaria 70803

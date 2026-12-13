@@ -22,6 +22,6 @@ Onde se lê :
 
 Portaria n.º 3412, de 06 de outubro de 2026
 
-Leia- se:
+Leia-se:
 
 Portaria n.º 3412, de 05 de outubro de 2026

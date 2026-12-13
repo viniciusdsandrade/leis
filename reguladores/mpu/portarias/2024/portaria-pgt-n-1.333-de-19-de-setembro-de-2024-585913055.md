@@ -21,7 +21,7 @@ O PROCURADOR-GERAL DO TRABALHO, no uso da atribuição prevista no inciso XXI do
 
 **Art. 1º** Redistribuir definitivamente o 1º Ofício Geral da Procuradoria do Trabalho no Município - PTM de Cáceres/MT, com sua respectiva área de atribuição, para a Sede da Procuradoria Regional do Trabalho - PRT da 23ª Região, em Cuiabá/MT.
 
-**Parágrafo único** - O 1º Ofício Geral da PTM de Cáceres/MT manterá sua designação até que a atual titular dele se remova voluntariamente, quando então passará a integrar a estrutura da Sede da PRT da 23ª Região como 10º Ofício Especializado, sendo assim oferecido em regular processo de remoção, efetivando- se a desinstalação permanente da PTM de Cáceres/MT.
+**Parágrafo único** - O 1º Ofício Geral da PTM de Cáceres/MT manterá sua designação até que a atual titular dele se remova voluntariamente, quando então passará a integrar a estrutura da Sede da PRT da 23ª Região como 10º Ofício Especializado, sendo assim oferecido em regular processo de remoção, efetivando-se a desinstalação permanente da PTM de Cáceres/MT.
 
 **Art. 2º** Transferir 01 (um) cargo de Analista do MPU/Direito e 01 (um) cargo de Técnico do MPU/Administração da PTM de Cáceres/MT para a Sede da PRT da 23ª Região, em Cuiabá/MT.
 

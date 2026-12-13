@@ -832,7 +832,7 @@ e) o valor da Multa é estipulado pelo Decreto 6.514/2008, sendo no mínimo de R
 
 f) o Agente da Autoridade Marítima, ao lavrar o Auto de Infração, indicará a Multa aplicável à conduta, bem como, se for o caso, às demais sanções estabelecidas neste Capítulo, observando:
 
-I) a gravidade dos fatos, tendo em vista os motivos da infração e suas con- sequências para a saúde humana e para o meio ambiente marinho;
+I) a gravidade dos fatos, tendo em vista os motivos da infração e suas consequências para a saúde humana e para o meio ambiente marinho;
 
 II) os antecedentes do Infrator quanto ao cumprimento da legislação de interesse ambiental; e
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.acari.rn.leg.br/norma/109"
 fonte_texto: "https://sapl.acari.rn.leg.br/ta/206/text"
 sha256_fonte: "5e0f91887b4677faa8310e29d4aeb211acc46b0d4ecb9572a3aebc47f8c3802c"
-sha256_texto: "d56670fc8018bae916ca76b987dcb8555e362991da5ee1bbce9607d00d357d08"
+sha256_texto: "97ceea7fbb3ebc9249f66ced6799c7638a9011ef3058c1a0b5532811c2714184"
 capturado_em_fonte: "2026-10-21T05:15:43.069073-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -1021,7 +1021,7 @@ A autoridade sanitária promoverá, de modo sistemático e continuado, o monitor
 
 Art. 84.
 
-Na admissão da criança em creches, estabelecimentos de ensino pré- escolar e primeiro grau, será obrigatória a apresentação de documento comprobatório de recebimento de vacinas indicadas para o seu grupo etário, cabendo ao responsável técnico pelo estabelecimento, o cumprimento do disposto neste artigo.
+Na admissão da criança em creches, estabelecimentos de ensino pré-escolar e primeiro grau, será obrigatória a apresentação de documento comprobatório de recebimento de vacinas indicadas para o seu grupo etário, cabendo ao responsável técnico pelo estabelecimento, o cumprimento do disposto neste artigo.
 
 
 Art. 85.

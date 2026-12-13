@@ -153,7 +153,7 @@ IV - avaliação permanente pelo CEE, que poderá resultar em sindicância ou na
 
 **Art. 13.** A gestão das escolas públicas que fazem parte do Sistema Estadual de Educação será desenvolvida com base nos princípios da gestão democrática.
 
-**Art. 14.** Para efeitos desta lei, entende-se por gestão democrática o processo intencional e sistemático de decisão e efetivação coletiva, mobilizando meios e procedimentos para se atingir os objetivos da instituição escolar, envolvendo os aspectos pedagógico, técnico- administrativo e gerencial do processo escolar.
+**Art. 14.** Para efeitos desta lei, entende-se por gestão democrática o processo intencional e sistemático de decisão e efetivação coletiva, mobilizando meios e procedimentos para se atingir os objetivos da instituição escolar, envolvendo os aspectos pedagógico, técnico-administrativo e gerencial do processo escolar.
 
 **Art. 15.** Constituem-se em princípios da gestão democrática:
 
@@ -245,7 +245,7 @@ V - assessoria de apoio jurídico e administrativo.
 
 **§ 8º** Para executar suas ações, o CEE terá disponibilizado pela SEE recursos humanos, financeiros e materiais, além de dispor de apoio de igual ordem das secretarias municipais e de outros órgãos que atendam peculiaridades dos programas e projetos educacionais.
 
-**§ 9º** As ações desenvolvidas pelo CEE são de natureza técnico- pedagógica e, por suas relevâncias para e educação do Estado, têm prioridade sobre quaisquer funções públicas que exerçam.
+**§ 9º** As ações desenvolvidas pelo CEE são de natureza técnico-pedagógica e, por suas relevâncias para e educação do Estado, têm prioridade sobre quaisquer funções públicas que exerçam.
 
 **Art. 24.** A estrutura organizacional do CEE será regulamentada através do regimento interno da instituição, aprovado pelo governador do Estado.
 

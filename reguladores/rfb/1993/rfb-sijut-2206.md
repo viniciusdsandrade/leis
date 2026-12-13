@@ -14,12 +14,12 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2206/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2206/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2206"
-sha256_texto: "eff3bf834aab2c6e8bcc72d893759c07842b40221d1a247dc881802d8e31ad4e"
+sha256_texto: "33b0521e2ebba00f14e5f1f7dd422b256b6960cdc8d3ba77f36235ecc0dceecb"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 67, de 27 de maio de 1993
 
-"Fixa a Tabela de IPI para as bebidas a vi- gorar a partir de 01/06/93."
+"Fixa a Tabela de IPI para as bebidas a vigorar a partir de 01/06/93."
 
 O SECRETÁRIO DA RECEITA FEDERAL, no uso da delegação de competência conferida pela Portaria MF nº 678, de 22 de outubro de 1992, declara:
 

@@ -37,7 +37,7 @@ foram estabeleoidos pela Lei na 1.198, de 2 de abril de 1955,que
 
 Art.2a - As eleiçoe8 para Prefeito, Vice-Prefeito e - em data designada pelo Tribunal Regio- Vereadores realizar-se-ao nal Eleitoral, de aoôrdo com a Legislação em vigor.
 
-**Parágrafo único** - Será de sete (7) o número de Verea- dores à OÂmsra Municipal do município ora criado. Art. )a - Pioa extinto o Sub-Oomissariado de Policia
+**Parágrafo único** - Será de sete (7) o número de Vereadores à OÂmsra Municipal do município ora criado. Art. )a - Pioa extinto o Sub-Oomissariado de Policia
 
 do antigo distrito de Sao Jose, dos Oordeiros e criado em seu lugar o Oomiesariado de Policia do municípiO ora criado, com os respeotivo. suplentes, na forma da Lei vigente.
 

@@ -319,11 +319,11 @@ XLV - acrescida dos arts. 183-A, 183-B, 183-Ce 183-D:
 
 “Art. 183-A. No caso de servidora comissionada, sem vínculo efetivo com a Administração, as despesas relativas aos últimos 60 (sessenta) dias da licença-maternidade correrão à conta dos recursos do tesouro do Estado da Paraíba.
 
-**Art. 183-B.** Na hipótese de o período da licença-maternidade coincidir com o da fruição de férias, este será automaticamente alterado pela Administração para a data imediatamente posterior ao término da licença- maternidade.
+**Art. 183-B.** Na hipótese de o período da licença-maternidade coincidir com o da fruição de férias, este será automaticamente alterado pela Administração para a data imediatamente posterior ao término da licença-maternidade.
 
 **Art. 183-C.** A servidora deverá comunicar imediatamente eventual revogação da guarda judicial.
 
-**Parágrafo único.** A falta de comunicação acarretará a cassação da licença- maternidade, bem como a perda total da remuneração ou subsídio a partir da data da revogação da guarda judicial, sem prejuízo da aplicação das penalidades disciplinares cabíveis, a qualquer tempo.
+**Parágrafo único.** A falta de comunicação acarretará a cassação da licença-maternidade, bem como a perda total da remuneração ou subsídio a partir da data da revogação da guarda judicial, sem prejuízo da aplicação das penalidades disciplinares cabíveis, a qualquer tempo.
 
 **Art. 183-D.** Após o término da licença, a servidora disporá de uma hora por dia, que poderá ser parcelada em 2 (dois) períodos de 30 (trinta) minutos cada, para amamentação do filho, até os 12 (doze) meses de idade.”
 
@@ -341,7 +341,7 @@ XLVI - acrescida da seção “IV-A DA LICENÇA PATERNIDADE”, com os arts. 183
 
 **Art. 183-EL** O servidor deverá comunicar imediatamente eventual revogação da guarda judicial.
 
-**Parágrafo único.** A falta de comunicação acarretará a cassação da licença- paternidade, bem como a perda total da remuneração ou do subsídio a partir da data da revogação da guarda judicial, sem prejuízo da aplicação das penalidades disciplinares cabíveis, a qualquer tempo.
+**Parágrafo único.** A falta de comunicação acarretará a cassação da licença-paternidade, bem como a perda total da remuneração ou do subsídio a partir da data da revogação da guarda judicial, sem prejuízo da aplicação das penalidades disciplinares cabíveis, a qualquer tempo.
 
 Art. 183-1. No caso de o período da licença-paternidade coincidir com o da fruição de férias, este será automaticamente alterado pela Administração para a data imediatamente posterior ao término da licença-paternidade.”
 

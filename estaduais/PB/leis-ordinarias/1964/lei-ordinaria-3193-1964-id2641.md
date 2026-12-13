@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N. °3-193, DE 2 DE SITEMBRO DE 19 64 Autoriza o Govarzo do da tado a cozoados una paraño na nal • D Colina Ifl10 de 811-
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei: Art, 19 - Fion • Goverzo do Jatado autorisado • coroadas una panaão nuneal do 08 10.000,00 (dos mi] araras - ros) a D Coliso [dlia de 511ra, viúva de as-rorridor Canilo if 11e dos santos,
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: Art, 19 - Fion • Goverzo do Jatado autorisado • coroadas una panaão nuneal do 08 10.000,00 (dos mi] araras - ros) a D Coliso [dlia de 511ra, viúva de as-rorridor Canilo if 11e dos santos,
 
 **Art. 20** - 7100 atada, o Govôrno do Datado au torizado a abrir an erádito aspooial de 0ó 35.000,00 (trinta o eleco mil erusalros), no corrente exarolado, para cumprinento da presente Lei.
 

@@ -456,7 +456,7 @@ I - em cada formulário, exceto o último, deverá constar, no campo Informaçõ
 
 II - quando não se conhecer previamente a quantidade de formulários a serem utilizados, emitir-se-á, salvo o disposto no inciso III, abaixo, o número total de folhas utilizadas (NN);
 
-III - os campos referentes aos quadros Cálculo do Imposto e Transportador/Volumes Transportados só poderão ser preenchi-dos no último formulário, que também deverá conter, no referido campo Informações Complementares, a expressão Folha XX/NN;
+III - os campos referentes aos quadros Cálculo do Imposto e Transportador/Volumes Transportados só poderão ser preenchidos no último formulário, que também deverá conter, no referido campo Informações Complementares, a expressão Folha XX/NN;
 
 IV - nos formulários que antecedem o último, os campos referentes ao quadro Cálculo do Imposto deverão ser preenchidos com asteriscos (\*).
 

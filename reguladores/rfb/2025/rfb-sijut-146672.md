@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146672
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146672/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146672"
-sha256_texto: "62b5b4386fa1aee8f50729c61b398f311378bc9988238d96c1bb3d1495d24fa4"
+sha256_texto: "67890f77bad5645c547c1479a88c893310efd9bdebd01f08d83148ac762fed8a"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 199, de 24 de setembro de 2025
@@ -120,7 +120,7 @@ II - da data do aporte, no caso de aportes de recursos realizados a partir de 1�
 
 **Art. 2º** Os participantes de planos de benefícios de caráter previdenciário, estruturados nas modalidades de contribuição definida ou contribuição variável, das entidades de previdência complementar e das sociedades seguradoras, que fizeram a opção pelo regime de tributação de que trata o art. 1º da Lei nº 11.053, de 29 de dezembro de 2004, poderão exercer novamente a opção pelo regime de tributação anterior à referida Lei até o momento da obtenção do benefício ou da requisição do primeiro resgate feita após a publicação desta Lei.
 
-14. É mister acrescentar que “os valores pagos aos próprios participantes e segurados ou aos assistidos ou beneficiários, a título de benefícios ou resgates, não estão mais sujeitos a mudanças no regime de tributação” (art. 3º da Lei nº 14.803, de 2004). 15. Vistas as disposições acima explanadas, no que interessa à presente consulta, pode- se afirmar que os participantes de planos de benefícios de caráter previdenciário estruturados nas modalidades de contribuição definida ou contribuição variável, inclusive os participantes que tenham neles ingressado até 1º de janeiro de 2005, podem optar pelo regime de tributação regressivo, de forma irretratável, até o momento da obtenção do benefício ou da requisição do primeiro resgate referente aos valores acumulados nesses planos (Lei nº 11.053, de 2004, art. 1º, caput e § 6º, e art. 2º, caput e § 4º).
+14. É mister acrescentar que “os valores pagos aos próprios participantes e segurados ou aos assistidos ou beneficiários, a título de benefícios ou resgates, não estão mais sujeitos a mudanças no regime de tributação” (art. 3º da Lei nº 14.803, de 2004). 15. Vistas as disposições acima explanadas, no que interessa à presente consulta, pode-se afirmar que os participantes de planos de benefícios de caráter previdenciário estruturados nas modalidades de contribuição definida ou contribuição variável, inclusive os participantes que tenham neles ingressado até 1º de janeiro de 2005, podem optar pelo regime de tributação regressivo, de forma irretratável, até o momento da obtenção do benefício ou da requisição do primeiro resgate referente aos valores acumulados nesses planos (Lei nº 11.053, de 2004, art. 1º, caput e § 6º, e art. 2º, caput e § 4º).
 
 CONCLUSÃO
 

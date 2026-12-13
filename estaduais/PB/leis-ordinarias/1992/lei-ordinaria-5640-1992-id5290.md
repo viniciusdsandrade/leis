@@ -25,13 +25,13 @@ O GOVEI~NADOR DO ESTADO DA PARAlBA: Faço saber que o Poder Legislativo decreta 
 
 Parágrafo Onico - O reajuste de que trata o caput deste artigo será pago em duas parcelas iguais e inacumuladas,nos meses de agosto e setembro.
 
-**Art. 20** - As despesas decorrentes desta Lei corre- rão a conta de recursos consignados no orçamento do Poder Judi- ciário.
+**Art. 20** - As despesas decorrentes desta Lei correrão a conta de recursos consignados no orçamento do Poder Judiciário.
 
 **Art. 30** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 10 de agosto de 1992.
 
 **Art. 40** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 25 de agosto de 1992; 1040 da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 25 de agosto de 1992; 1040 da Proclamação da República.
 
 GOVE CUHA~ ADOR CAE/nvs
 

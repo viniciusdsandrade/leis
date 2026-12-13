@@ -347,7 +347,7 @@ IV - provisionar recursos para eventual pagamento de passivos que possam vir a s
 
 #### CAPÍTULO XI DA EDUCAÇÃO, PESQUISA E INOVAÇÃO
 
-**Art. 30.** A FPTHI, ao desenvolver atividades de educação, pesquisa e inovação tecnológica constituir-se-á como Instituição Científica, Tecnológica e de Inovação nos termos da Lei Federal n° 10.973, de 02 de dezembro de 2004, cabendo- lhe a formação, o desenvolvimento de pessoal e de pesquisa básica ou aplicada, ambas de caráter científico e tecnológico, destinadas a fomentar estratégias para o desenvolvimento econômico e social, a partir dos serviços prestados.
+**Art. 30.** A FPTHI, ao desenvolver atividades de educação, pesquisa e inovação tecnológica constituir-se-á como Instituição Científica, Tecnológica e de Inovação nos termos da Lei Federal n° 10.973, de 02 de dezembro de 2004, cabendo-lhe a formação, o desenvolvimento de pessoal e de pesquisa básica ou aplicada, ambas de caráter científico e tecnológico, destinadas a fomentar estratégias para o desenvolvimento econômico e social, a partir dos serviços prestados.
 
 n /1 3
 

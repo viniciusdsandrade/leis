@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146347
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146347/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146347"
-sha256_texto: "fe13ce8306d6a394d94ad7be96b29a4a9a5b71f735804cceb4b0ad63d57055b7"
+sha256_texto: "757c60a76d82552f8597b81165cf060f41c6728bc10e0a624d3ee4d734b9a4d7"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98216, de 27 de agosto de 2025
@@ -146,7 +146,7 @@ c) O glicerofosfato de sódio. (grifou-se)
 
 3004.90.29 Outros
 
-17. Por não apresentar aderência ao texto de nenhum dos subitens precedentes, conclui- se que a classificação da mercadoria recai no subitem residual 3004.90.29, que corresponde, portanto, a seu código NCM.
+17. Por não apresentar aderência ao texto de nenhum dos subitens precedentes, conclui-se que a classificação da mercadoria recai no subitem residual 3004.90.29, que corresponde, portanto, a seu código NCM.
 
 CONCLUSÃO
 

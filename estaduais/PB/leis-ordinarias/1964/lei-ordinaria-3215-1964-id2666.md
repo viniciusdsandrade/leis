@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.215 , de 16 de de 19 64 novembro Equipara nível de re tribuiçao de cargo isolado, inte- grante do Quadro Permanente do Estado.
+LEI N.° 3.215 , de 16 de de 19 64 novembro Equipara nível de re tribuiçao de cargo isolado, integrante do Quadro Permanente do Estado.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber quo o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - O cargo de Assessor Técnico de Cooperativas, in- tegrante do Quadro Permanente do Estado, fica equiparado, para efeito de per- cepção de vencimentos e vantagens previstas em lei, ao de Assessor Técnico de Estatística, todos isolados, de provimento efetivo e classificados sempre no mesmo nível de retribuição.
+**Art. 1º** - O cargo de Assessor Técnico de Cooperativas, integrante do Quadro Permanente do Estado, fica equiparado, para efeito de percepção de vencimentos e vantagens previstas em lei, ao de Assessor Técnico de Estatística, todos isolados, de provimento efetivo e classificados sempre no mesmo nível de retribuição.
 
 **Art. 2º** - Os benefícios previstos nesta Lei serão devidos a partir de 1° de junho do corrente ano, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de novembro de 1964; ano 76º da Proclamação da República. cais o ale

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/36433"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36433/36433_texto_integral.pdf"
 sha256_fonte: "bee0a5a04fbc9b84df29e38eaca7e61326b442c79bfade359c74b733a03f89cf"
-sha256_texto: "bcfbb5642c526b0290fb74602619990a2e2b0122060254d1615e103e1698e641"
+sha256_texto: "1a1e3ba310ed9ae8fcb221a45fc61778e51e1881bcedbfbfc2801637248935cc"
 baixado_em: "2026-10-21"
 ---
 
@@ -35,7 +35,7 @@ V - não estejam situadas em áreas de risco;
 
 VI - não possuam vão de iluminação, ventilação ou insolação a menos de 1,50m (um metro e cinquenta centímetros) da divisa de propriedade vizinha, salvo anuência expressa de seus titulares.
 
-§ 1º- A Prefeitura Municipal poderá, a qualquer tempo, determinar vistoria na edificação para decidir sobre a efetiva expedição do auto de regularização, verificando- se a veracidade das informações, as condições de estabilidade, permeabilidade, acessibilidade, segurança, higiene e salubridade.
+§ 1º- A Prefeitura Municipal poderá, a qualquer tempo, determinar vistoria na edificação para decidir sobre a efetiva expedição do auto de regularização, verificando-se a veracidade das informações, as condições de estabilidade, permeabilidade, acessibilidade, segurança, higiene e salubridade.
 
 **§ 2º** - As edificações situadas em logradouros pertencentes a loteamentos clandestinos e/ou irregulares poderão ser regularizadas após manifestação da unidade competente, que indicará quanto às condições de parcelamento do solo, de sua irreversibilidade, da inexistência de intervenções físicas e outras características que possam vir a interferir nas construções.
 

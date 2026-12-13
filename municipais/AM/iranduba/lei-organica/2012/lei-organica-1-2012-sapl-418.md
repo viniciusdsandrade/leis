@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.iranduba.am.leg.br/norma/418"
 fonte_texto: "https://sapl.iranduba.am.leg.br/media/sapl/public/normajuridica/2024/418/lei_organica_de_iranduba.pdf"
 sha256_fonte: "81749e7e5b9c65ccafe86714cc69e75f77af7e64d8d729e06a3e0b71130addfe"
-sha256_texto: "728d74dbf416fd9a7bc3c1f01ee762646e1e55ec42fc030843282b5a42089b1d"
+sha256_texto: "e01437c63510dd02c1eb37747334b5757626734641b88fd37ca21e160307bced"
 baixado_em: "2026-10-15"
 ---
 
@@ -419,7 +419,7 @@ XII - fiscalizar e controlar, diretamente, os atos do Poder Executivo, incluído
 
 XIII - proceder à tomada de contas do Prefeito, quando não apresentadas à Câmara dentro de 60 dias, após a abertura da sessão legislativa;
 
-XIV - dar posse ao Prefeito e ao Vice-Prefeito, conhecer de sua renúncia e afastá- los definitivamente do cargo, nos termos previstos em lei;
+XIV - dar posse ao Prefeito e ao Vice-Prefeito, conhecer de sua renúncia e afastá-los definitivamente do cargo, nos termos previstos em lei;
 
 XV - conceder licença ao Prefeito, ao Vice - Prefeito e aos Vereadores, para afastamento do cargo, nos termos desta lei;
 
@@ -471,7 +471,7 @@ III - a requerimento da maioria absoluta dos membros da Câmara.
 
 “Prometo defender e cumprir a Constituição Federal e Estadual, observar as Leis e desempenhar com honra e lealdade as minhas funções, trabalhando para o bem-estar da Comunidade e Desenvolvimento do Município.”
 
-**§ 2º** O vereador que não tomar posse na sessão prevista neste artigo deverá fazê- lo no prazo de quinze dias, salvo motivo justo e aceito pela Câmara Municipal.
+**§ 2º** O vereador que não tomar posse na sessão prevista neste artigo deverá fazê-lo no prazo de quinze dias, salvo motivo justo e aceito pela Câmara Municipal.
 
 **§ 3º** No ato da posse, os vereadores deverão desincompatibilizar-se, e fazer declarações de seus bens, repetida quando do término do mandato, sendo ambas transcritas em livro próprio resumidas em ata e divulgadas para conhecimento público.
 
@@ -1085,7 +1085,7 @@ IX - a instituição de fundos de qualquer natureza, sem prévia autorização l
 
 **§ 3º** Abertura de crédito extraordinário será somente admitida para atender às despesas imprevisíveis e urgentes, como as decorrentes de calamidades públicas.
 
-**Art.83.** Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados aos órgãos do Poder Legislativo, ser- lhe-á entregue até o dia vinte de cada mês, na forma da Lei Complementar a que se refere o artigo 157, § 9º, da Constituição Estadual.
+**Art.83.** Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados aos órgãos do Poder Legislativo, ser-lhe-á entregue até o dia vinte de cada mês, na forma da Lei Complementar a que se refere o artigo 157, § 9º, da Constituição Estadual.
 
 **Parágrafo único.** No decorrer da execução orçamentária, o montante correspondente ao Poder Legislativo será corrigido na mesma proporção do excesso de arrecadação apurado em relação à previsão orçamentária.
 
@@ -1821,7 +1821,7 @@ e) prevenção, tratamento e reabilitação dos diversos tipos de deficiências.
 
 VII - fiscalizar e inspecionar os alimentos compreendidos o controle de seu teor nutricional, bem como bebidas e águas para o consumo humano;
 
-VIII - fiscalizar as agressões ao meio ambiente que tenham repercussão sobre a saúde humana, atuando junto aos órgãos Estaduais e Federais competentes para controlá- las;
+VIII - fiscalizar as agressões ao meio ambiente que tenham repercussão sobre a saúde humana, atuando junto aos órgãos Estaduais e Federais competentes para controlá-las;
 
 IX - avaliar e controlar a execução de convênios e contratos celebrados pelo Município, com entidades privadas prestadoras de serviços de saúde;
 
@@ -2319,7 +2319,7 @@ IV – Lei Agrícola Municipal;
 
 V – Plano Diretor.
 
-**Parágrafo único.** A Câmara Municipal apreciará os projetos de Lei a que se refere este artigo, no prazo de 60 dias, contados da data de sua apresentação, colocando- os nos primeiros 30 dias à disposição das associações representativas, a fim de que ofereçam sugestões julgadas necessárias a um devido aprimoramento.
+**Parágrafo único.** A Câmara Municipal apreciará os projetos de Lei a que se refere este artigo, no prazo de 60 dias, contados da data de sua apresentação, colocando-os nos primeiros 30 dias à disposição das associações representativas, a fim de que ofereçam sugestões julgadas necessárias a um devido aprimoramento.
 
 **Art. 262.** Após a publicação desta Lei Orgânica Municipal no Diário Oficial o Poder Público Municipal, com a colaboração das Instituições de nosso Município, promoverá edições populares do texto integral, em forma de livro, para ser distribuído gratuitamente nas escolas, associações e entidades representativas.
 

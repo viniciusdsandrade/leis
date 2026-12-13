@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA de 19 56.
 
-LEI N. 1.637 de 15 de de zembro Abre o crédito es- pecial de C 200.000,00 para o fim que especifica .
+LEI N. 1.637 de 15 de de zembro Abre o crédito especial de C 200.000,00 para o fim que especifica .
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica aberto o crédito especial de Ra 200.000,00 (duzentos mil cruzeiros), a fim de atender à ele vação da contribuição do Estado para os Serviços de Floresta- mento, e Reflorestamento, em regime de Acôrdo com a União Fe- deral, relativa ao exercício de 1956.
+**Art. 1°** - Fica aberto o crédito especial de Ra 200.000,00 (duzentos mil cruzeiros), a fim de atender à ele vação da contribuição do Estado para os Serviços de Florestamento, e Reflorestamento, em regime de Acôrdo com a União Federal, relativa ao exercício de 1956.
 
 Art. 2s - Revogam-se as disposicões em contrá r10• Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 15 de dezembro de 1956, 68ª da Proclamação da Re pública. Hario dileiro
 

@@ -19,7 +19,7 @@ FUBLICADO NO "DIARTO DA ASSEMBLCIA" DE /8/// 196/ ESTADO DA PARAÍBA ASSEMBLÉIA
 
 LEI N.° 2,292,DE 12 DE JANEIRO DE 19 61 providontade pensão e dá outras
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fioa conoedida uns pensão mensal De Maria Amabília de Araújo e seus filhos menoros João, Flina , Fluisa e Carlos da importância de 1) 3,000,00 (três mil crusebres,
 

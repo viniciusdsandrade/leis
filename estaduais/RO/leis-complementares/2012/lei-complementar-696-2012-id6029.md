@@ -37,7 +37,7 @@ II - nos cartórios contadores, a formação exigida é o bacharelado em ciênci
 
 art. 36-A:
 
-"Art. 36-A. Fica o Poder Judiciário do Estado de Rondônia autorizado a transformar, sem aumento da despesa, no âmbito de suas competências, os cargos efetivos e os cargos em comissão, bem como as funções gratificadas de seu Quadro de Pessoal, vedada a transformação de função em cargo ou vice- versa.\*'
+"Art. 36-A. Fica o Poder Judiciário do Estado de Rondônia autorizado a transformar, sem aumento da despesa, no âmbito de suas competências, os cargos efetivos e os cargos em comissão, bem como as funções gratificadas de seu Quadro de Pessoal, vedada a transformação de função em cargo ou vice-versa.\*'
 
 **Art. 3o.** Esta Lei Complementar entra em vigor na data de sua publicação.
 

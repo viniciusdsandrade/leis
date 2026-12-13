@@ -17,11 +17,11 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 DECRETO LEGISLATIVO N° 141, DE 08 DE ABRIL DE 1999.
 
-Concede o título de Cidadã do Esta- do de Rondônia à Senhora Margarida Maria de Paula Rocha.
+Concede o título de Cidadã do Estado de Rondônia à Senhora Margarida Maria de Paula Rocha.
 
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔ- NIA, decreta:
+A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, decreta:
 
-Faço saber que a Assembléia Legislativa decretou, nos termos da alínea "J" do inciso I do Art. 166 do Regimento Interno, e eu, Silvernani Santos, Presiden- te, promulgo o seguinte Decreto Legislativo:
+Faço saber que a Assembléia Legislativa decretou, nos termos da alínea "J" do inciso I do Art. 166 do Regimento Interno, e eu, Silvernani Santos, Presidente, promulgo o seguinte Decreto Legislativo:
 
 **Art. 10** - Fica concedido, o título honorífico de Cidadã do Estado de Rondônia à Senhora Margarida Maria de Pauta Rocha.
 

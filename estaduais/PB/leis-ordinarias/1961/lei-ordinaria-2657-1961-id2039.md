@@ -19,7 +19,7 @@ LEI N. 2.657,dz 21 de dezembro de 19 61
 
 Cri. o munioípio ( ••• VBTA DO) de Manaira e dá outras providênoia••
 
-o Governador do Estado da Pararba= ~açosaber que o Poder Legislativo deoreta e eu sanoiono a seguinte Lei: Art. la - Com os limites que lhe foram estabe1~ oido. pela Lei na 1.198, de 2 de abril de 1955, fioa elevado à~ tegoria de munio!pio ( ••• ~ADO) o atual distrito de Manaíra,oom séde na vila de igual nome, erigida em oidade. Parágrafo únioo - ~oa elevado à oategoria de di.trito, oom a respeotiva .'de elevada à oategoria de vila o a- tual povoado de Pelo Sinal, parte integrante do novo munioípio.
+o Governador do Estado da Pararba= ~açosaber que o Poder Legislativo deoreta e eu sanoiono a seguinte Lei: Art. la - Com os limites que lhe foram estabe1~ oido. pela Lei na 1.198, de 2 de abril de 1955, fioa elevado à~ tegoria de munio!pio ( ••• ~ADO) o atual distrito de Manaíra,oom séde na vila de igual nome, erigida em oidade. Parágrafo únioo - ~oa elevado à oategoria de di.trito, oom a respeotiva .'de elevada à oategoria de vila o atual povoado de Pelo Sinal, parte integrante do novo munioípio.
 
 **Art. 21** - ~oam criado.: 11 em o novo munioípio:
 
@@ -29,7 +29,7 @@ b) ••• (vmADO)
 
 o) o Coái ••ariâdo de Po1íoia e euas re.pecti\_ vas sup1ênoias, extintos o atual sub-oomissariado e .up1ênoia.oqr respondente •• 21 - ••• (VB!ADO) Parágrafo únioo - ••• (VBTADO)
 
-**Art. 3** a - O Governo 40 Bstado providenoiará a oonstruçao ou aquisiçao por oompra, na .'de do novo munioípio, de edifíoios oondígno. para inata1açao do pô.to de Higiene, Comissa- riado de Po1íoia, ( ••• VB!ADO) Cadeia PÚb1ioa ( ••• VETADO) n o prazo máximo de dois (2) ano ••
+**Art. 3** a - O Governo 40 Bstado providenoiará a oonstruçao ou aquisiçao por oompra, na .'de do novo munioípio, de edifíoios oondígno. para inata1açao do pô.to de Higiene, Comissariado de Po1íoia, ( ••• VB!ADO) Cadeia PÚb1ioa ( ••• VETADO) n o prazo máximo de dois (2) ano ••
 
 **Art. 4** 1 - Será de .ete (7) o número de Vereado \_ res à oâmara Munioipal de Manafra.
 
@@ -37,13 +37,13 @@ o) o Coái ••ariâdo de Po1íoia e euas re.pecti\_ vas sup1ênoias, extintos
 
 da pelo Tribunal Regional Eleitoral, de acôrdo com a leg1s1~ção em vigor.
 
-**Art. 61** - Enquanto não se verificarem as elei- ções para Prefeito, Vice-Prefeito e Vereadores, o Poder Execut! vo do novo município será exercido por um Prefeito escolhido p~ lo Governador do Estado ( ••• VETADO). Parágrafo únicc - Além das atribuições previs- tas em lei, o Prefeitc elaborará o Orçamento e expedirá decre - ~o \_\_leis "Ad-referendum" da Oâmara Municipal.
+**Art. 61** - Enquanto não se verificarem as eleições para Prefeito, Vice-Prefeito e Vereadores, o Poder Execut! vo do novo município será exercido por um Prefeito escolhido p~ lo Governador do Estado ( ••• VETADO). Parágrafo únicc - Além das atribuições previstas em lei, o Prefeitc elaborará o Orçamento e expedirá decre - ~o \_\_leis "Ad-referendum" da Oâmara Municipal.
 
 **Art. 7** 1 - Para atender às despesas decorrente. da presente Lei, fica autorizado o GOV!RNO DO ESTADO a abrir,no corrente exercíCiO, ou nos exercíCiO. vindourcs, o crédito e.p~ cial até a importância de at 1.000.000,00 (hum milhão de cruze! ros).
 
 Art. 8R - A presente Lei entrará em 'Y1gor a 7 de setembro do corrente ano e a instalação do novo município se dará no dia 31 de dezembro, ( ••• VETADO).
 
-**Art. 9** 1 - Aplicar-se-á, em tudc o que for omiA so nesta Lei, o que dispuser a Lei Orgânica dos Municípios, re- - , vogada. as disposiçoe. contrarias ~ ao texto expresso. , do Govern~Estado Palacio A--- ---- da araíba, em JIl ao Pessoa, 21 de dezembro de~, 721 da Procl ação da Repú- blica. /í
+**Art. 9** 1 - Aplicar-se-á, em tudc o que for omiA so nesta Lei, o que dispuser a Lei Orgânica dos Municípios, re- - , vogada. as disposiçoe. contrarias ~ ao texto expresso. , do Govern~Estado Palacio A--- ---- da araíba, em JIl ao Pessoa, 21 de dezembro de~, 721 da Procl ação da República. /í
 
 VETO PARCIAL
 

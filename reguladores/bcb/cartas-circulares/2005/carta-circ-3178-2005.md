@@ -208,7 +208,7 @@ V - os subtítulos 1.8.2.26.30-2, 1.8.2.26.40-5, 1.8.2.26.50- 8 e 1.8.2.26.70-4 
 
 10. Os valores registrados nos títulos e subtítulos do Cosif relacionados no item 4 devem ser reclassificados, conforme sua natureza, para os adequados títulos e subtítulos correspondentes ao Mercado de Câmbio naquele plano.
 
-11. Esta carta-circular entra em vigor na data de sua publica- ção, ficando revogados os arts. 1º, 2º, 4º e 5º da Carta-Circular 2.280, de 26 de maio de 1992, os parágrafos 1º, 2º e 3º do art. 1º e os arts. 2º e 3º da Carta-Circular 2.394, de 6 de agosto de 1993, as alíneas "b" dos incisos I e II do item 1 da Carta-Circular 2.859, de 7 de julho de 1999, e o inciso III do item 1 da Carta-Circular 2.870, de 30 de agosto de 1999.
+11. Esta carta-circular entra em vigor na data de sua publicação, ficando revogados os arts. 1º, 2º, 4º e 5º da Carta-Circular 2.280, de 26 de maio de 1992, os parágrafos 1º, 2º e 3º do art. 1º e os arts. 2º e 3º da Carta-Circular 2.394, de 6 de agosto de 1993, as alíneas "b" dos incisos I e II do item 1 da Carta-Circular 2.859, de 7 de julho de 1999, e o inciso III do item 1 da Carta-Circular 2.870, de 30 de agosto de 1999.
 
 Brasília, 24 de março de 2005.
 

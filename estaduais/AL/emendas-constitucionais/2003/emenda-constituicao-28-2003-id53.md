@@ -25,7 +25,7 @@ II - piso vencimental nunca inferior a 1/40 (um quarenta avos) da maior remunera
 
 XVI - o valor bruto da remuneração e do subsídio dos ocupantes de cargos, funções e empregos públicos da administração direta, indireta e fundacional pública e dos proventos ou qualquer outra espécie remuneratória, excluídas as vantagens de caráter individual, observarão como limite máximo, em cada Poder, o valor devido, em espécie, a título de remuneração mensal, ao Secretário de Estado, ao Deputado Estadual e ao Desembargador do Tribunal de Justiça. (AC)
 
-**§3.º** Para os fins do inciso XVI deste artigo, consideram- se vantagens de caráter individual exclusivamente os adicionais por tempo de serviço, até o limite total de 35% (trinta e cinco por cento) sobre a remuneração do servidor. (AC)
+**§3.º** Para os fins do inciso XVI deste artigo, consideram-se vantagens de caráter individual exclusivamente os adicionais por tempo de serviço, até o limite total de 35% (trinta e cinco por cento) sobre a remuneração do servidor. (AC)
 
 **§4.º** Além do disposto no parágrafo anterior e observado o § 5º, excluem-se do limite previsto no inciso XVI deste artigo, apenas:
 

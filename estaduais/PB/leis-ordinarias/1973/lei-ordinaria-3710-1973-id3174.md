@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 METE GOVÊRNO DA PARAIBA de 1973
 
-LEI N.° 3.710 , de 26 de Junho Autoriza o Poder Executivo a consti tuir uma sociedade de economia mista para construção, instalação e exploração de Cen- trais de Abastecimento, e dã outras provi - dencias.
+LEI N.° 3.710 , de 26 de Junho Autoriza o Poder Executivo a consti tuir uma sociedade de economia mista para construção, instalação e exploração de Centrais de Abastecimento, e dã outras provi - dencias.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Parágrafo único** - A Sociedade de que trata esta Lei te rá a denominação de Centrais de Abastecimento da Paraíba S.A. - CEASA/PB, n a forma do parágrafo único do art. 30 do Decreto n° 70.502, de 11 de maio de 1972, e sede na cidade de João Pessoa.
 
-**Art. 29** - É facultada ao Município de João Pessoa, di- retamente, ou através de Empresa Municipal, a participação acionária da socieda de cuja constituição ora é autorizada, mediante a aquisição de parcela das ações pertencentes ao Estado da Paraíba.
+**Art. 29** - É facultada ao Município de João Pessoa, diretamente, ou através de Empresa Municipal, a participação acionária da socieda de cuja constituição ora é autorizada, mediante a aquisição de parcela das ações pertencentes ao Estado da Paraíba.
 
 **Art. 30** - A CEASA-PB terá o capital inicial recomenda- do em estudo de viabilidade técnico-econômico-financeiro, aprovado pelo Grupo Executivo de Modernização do Sistema de Abastecimento - GEMAB, podendo a União Federal, por intermédio da COBAL, subscrever até 60% das ações com direito a vo to.
 
@@ -35,17 +35,17 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 201\_ 6 7 1 1923 Minera
 
-- 2 - bens móveis assim como o imóvel localizado nesta Capital, com área total de 165.000 mº, bairro Cristo Redentor, com os seguintes limites e confrontações: Ao Norte - numa extensão de 303 m com a propriedade Cristo Redentor; ao Sul - numa extensão de 59,55 m com a faixa de domínio da BR-230 no trecho de contorno da cidade de João Pessoa; a Sudeste - numa ex - tensão de 135,15 m ainda com a faixa de domínio da BR-230; ao Nascente - nu- ma extensão de 186 m com a propriedade Água Fria e numa extensão de 269 m com a propriedade Cristo Redentor; ao Poente - numa extensão de 580,90 m com o loteamento cidade Redenção. Valor - Cr$ 208.140,00, conforme Decreto Estadual de desapropriação no 5.522, de 19.04.72, publicado no Diário Oficial de 21.04.72, despesas com estudo de viabilidade Técnico-Econômico-Financeiro no valor de @ 280.000,00.
+- 2 - bens móveis assim como o imóvel localizado nesta Capital, com área total de 165.000 mº, bairro Cristo Redentor, com os seguintes limites e confrontações: Ao Norte - numa extensão de 303 m com a propriedade Cristo Redentor; ao Sul - numa extensão de 59,55 m com a faixa de domínio da BR-230 no trecho de contorno da cidade de João Pessoa; a Sudeste - numa ex - tensão de 135,15 m ainda com a faixa de domínio da BR-230; ao Nascente - numa extensão de 186 m com a propriedade Água Fria e numa extensão de 269 m com a propriedade Cristo Redentor; ao Poente - numa extensão de 580,90 m com o loteamento cidade Redenção. Valor - Cr$ 208.140,00, conforme Decreto Estadual de desapropriação no 5.522, de 19.04.72, publicado no Diário Oficial de 21.04.72, despesas com estudo de viabilidade Técnico-Econômico-Financeiro no valor de @ 280.000,00.
 
-**Art. 40** - Para os fins desta Lei, obriga-se o Poder Executivo a garantir empréstimos próprios e/ou da CEASA, caucionando a parti- cipação estadual no Imposto sobre Circulação de Mercadorias - ICM, Cotas do Fundo de Participação dos Estados, e/ou outras garantias consideradas conveni entes pelo Banco Nacional de Desenvolvimento Econômico - BNDE, observadas as diretrizes do Govemo Federal.
+**Art. 40** - Para os fins desta Lei, obriga-se o Poder Executivo a garantir empréstimos próprios e/ou da CEASA, caucionando a participação estadual no Imposto sobre Circulação de Mercadorias - ICM, Cotas do Fundo de Participação dos Estados, e/ou outras garantias consideradas conveni entes pelo Banco Nacional de Desenvolvimento Econômico - BNDE, observadas as diretrizes do Govemo Federal.
 
-**Art. 59** - A CEASA/PB será administrada na forma de seus estatutos sociais, redigidos com observância do modelo padrão do Sistema Nacional de Centrais de Abastecimento - SINAC, e emitirá os tipos de ações, debêntures, partes beneficiárias e outros títulos previstos na legislação es- pecífica, conforme forem indicadas e disciplinadas nos referidos estatutos.
+**Art. 59** - A CEASA/PB será administrada na forma de seus estatutos sociais, redigidos com observância do modelo padrão do Sistema Nacional de Centrais de Abastecimento - SINAC, e emitirá os tipos de ações, debêntures, partes beneficiárias e outros títulos previstos na legislação específica, conforme forem indicadas e disciplinadas nos referidos estatutos.
 
 **Art. 69** - O Estado da Paraíba será representado na assembléia geral de acionistas pela pessoa do seu Secretário da Agricultura, Indústria e Comércio, ou de acordo com sua delegação.
 
 **Art. 70** - A CEASA - Pb observará o regime jurídico da Consolidação das leis do Trabalho e legislação complementar para a composi ção do seu quadro de pessoal.
 
-Art. 8Q - Fica estabelecida, para efeitos técnicos e administrativos, a integração da Unidade da Central de Campina Grande à Cen - trais de Abastecimento da Paraiba S/A. Paragrafo único - A integração de que trata este ar- tigo visa atender às exigências contidas no Decreto n° 70.502, de 11.05.72, que criou o Sistema Nacional de Centrais de Abastecimento.
+Art. 8Q - Fica estabelecida, para efeitos técnicos e administrativos, a integração da Unidade da Central de Campina Grande à Cen - trais de Abastecimento da Paraiba S/A. Paragrafo único - A integração de que trata este artigo visa atender às exigências contidas no Decreto n° 70.502, de 11.05.72, que criou o Sistema Nacional de Centrais de Abastecimento.
 
 **Art. 99** - Os casos. omissos serão resolvidos em assem bléia geral dos acionistas da CEASA-PB.
 

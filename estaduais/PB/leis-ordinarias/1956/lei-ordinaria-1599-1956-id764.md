@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
-LEI N° 1.599, DE 16 DE NOVEMBRO DE 1956. tado a abrir credito ero da lutoriza, el 100.000,00, para fins que espe- cifica•
+LEI N° 1.599, DE 16 DE NOVEMBRO DE 1956. tado a abrir credito ero da lutoriza, el 100.000,00, para fins que especifica•
 
 O Presidente da Assembléia fas saber que o Poder Id gislativa do Estado decreta e promulga a seguinte Lei:
 

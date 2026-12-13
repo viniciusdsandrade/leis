@@ -51,9 +51,9 @@ Art. 3Q. - Incluem -se entre as hipótese s definida s no artigo anterio r, alé
 
 I - a sucessão legítima ou testame ntária de bens imóveis situados no Estado e de direitos a eles relati - vos;
 
-II - a sucessão legítima ou testame ntária de bens móveis, títulos e créditos , quando o inventá rio ou arro- lamento se process ar neste Estado;
+II - a sucessão legítima ou testame ntária de bens móveis, títulos e créditos , quando o inventá rio ou arrolamento se process ar neste Estado;
 
-III - a doação, a qualque r título, de bens imó veis e respecti vos direitos e de bens móveis, títulos, crédi- tos e direitos a eles relativo s;
+III - a doação, a qualque r título, de bens imó veis e respecti vos direitos e de bens móveis, títulos, créditos e direitos a eles relativo s;
 
 IV - a institui ção de usufruto ou a sua extin çao;
 
@@ -63,7 +63,7 @@ VI - a reversao dos bens ao patrimôn io do doa dor ou de terceir.o , por morte 
 
 VII - a incorpor ação de bem móvel ou imóvel ao patrimôn io de pessoa jurídica ;
 
-VIII - a transfer ência de bem móvel ou imóvel do patrimôn io de pessoa jurídica para o de qualque r dos seus só- cios, acionis tas ou respecti vos sucesso res;
+VIII - a transfer ência de bem móvel ou imóvel do patrimôn io de pessoa jurídica para o de qualque r dos seus sócios, acionis tas ou respecti vos sucesso res;
 
 IX - a quota-p arte que exceder ao valor da mea- çao do patrimôn io comunia l em virtude da separaçã o judicia l ou falecime nto;
 
@@ -81,25 +81,25 @@ Art. 4Q. - O imposto nao incide sobre:
 
 I - as transmissões de bens ou direitos ' legados ou doados:
 
-a) a União, aos Estados, ao Distrito Fe- deral e aos Municípios;
+a) a União, aos Estados, ao Distrito Federal e aos Municípios;
 
-b) aos partidos políticos e suas funda- coes;
+b) aos partidos políticos e suas fundacoes;
 
-e) as entidades sindicais dos trabalhado- res;
+e) as entidades sindicais dos trabalhadores;
 
-d) às instituições de educação e assistê~ eia social, sem fins lucrativos, atendidos os requisitos esta- belecidos no § lQ. deste artigo;
+d) às instituições de educação e assistê~ eia social, sem fins lucrativos, atendidos os requisitos estabelecidos no § lQ. deste artigo;
 
-e) àsautarquias e fundações instituídas e mantidas pelo poder público, no que se refere ao patrimônio vinculado às suas finalidades essenciais ou às delas decorren- tes;
+e) àsautarquias e fundações instituídas e mantidas pelo poder público, no que se refere ao patrimônio vinculado às suas finalidades essenciais ou às delas decorrentes;
 
 II - a desistência ou renúncia à herança ou legado, desde que quaisquer delas se efetive de conformidade ' com o disposto nas alíneas seguintes, concomitantemente:
 
 a) seja feita, sem ressalva, em benefício ' do monte;
 
-b) nao tenha o desistente ou renunciante praticado qualquer ato que evidencie intenção de aceitar a he- rança ou legado;
+b) nao tenha o desistente ou renunciante praticado qualquer ato que evidencie intenção de aceitar a herança ou legado;
 
 III - a meaçao do patrimônio resultante de s~
 
-paraçao judicial ou falecimento, havendo ocorrido o casamento sob o regime da comunhão de bens, quando o valor da meação cor- responder à metade do valor da totalidade dos bens que integram o patrimônio comunial;
+paraçao judicial ou falecimento, havendo ocorrido o casamento sob o regime da comunhão de bens, quando o valor da meação corresponder à metade do valor da totalidade dos bens que integram o patrimônio comunial;
 
 li GOVERNO DO ESTADO DA PARAISA
 
@@ -107,9 +107,9 @@ IV - a transmissã o resultante da arrecada- FLS.04
 
 çao de bens vacantes, na forma da lei civil.
 
-lQ. - O disposto nas alíneas "b , ''e", § 11 11 d", 11 e 11 , deste artigo está subordinad o à observãnc ia pelas entidades ne- las referidas , dos seguintes requisito s:
+lQ. - O disposto nas alíneas "b , ''e", § 11 11 d", 11 e 11 , deste artigo está subordinad o à observãnc ia pelas entidades nelas referidas , dos seguintes requisito s:
 
-I - nao distribuír em qualquer parcela de seu patrimôni o ou de suas rendas, a título de lucro ou partici- pação no seu resultado ;
+I - nao distribuír em qualquer parcela de seu patrimôni o ou de suas rendas, a título de lucro ou participação no seu resultado ;
 
 II - aplicarem integralm ente, no País, os seus recursos, na manutençã o dos seus objetivos institucio nais;
 
@@ -135,7 +135,7 @@ FLS.05 - GOVERNO DO ESTADO DA PARAIBA
 
 III - a transmissão "causa-mortis" e a doação de bens móveis sem expressão econômica, na forma do reg~ lamento;
 
-IV - a doação de imóvel rural com o ob- jetivo de desenvolver programa de reforma agrária, promovido p~
+IV - a doação de imóvel rural com o objetivo de desenvolver programa de reforma agrária, promovido p~
 
 lo Poder Público;
 
@@ -147,7 +147,7 @@ CAPITULO I I I DA AL!QUOTA E DA BASE DE CALCULO
 
 **Art. 60.** - A alíquota do imposto corresponderá ao limite máximo fixado em resolução do Senado Federal, nos ter mos do art. 155. § lO, inciso IV, da Constituição Federal.
 
-**Parágrafo único** - Até que seja baixada a reso- lução referida neste artigo, será adotada a alíquota de 4% (qu~
+**Parágrafo único** - Até que seja baixada a resolução referida neste artigo, será adotada a alíquota de 4% (qu~
 
 tro por cento) nas transmissões e doações reguladas por esta Lei.
 
@@ -155,7 +155,7 @@ tro por cento) nas transmissões e doações reguladas por esta Lei.
 
 ##### Seção I I DA BASE DE CALCULO
 
-Art. ao. - A base de cálculo do imposto é: I - tratando-se de bens imóveis e res pectivos direitos, o valor venal dos bens ou direitos, apurados mediante avaliação procedida por órgão da Fazenda Pública Esta- dual;
+Art. ao. - A base de cálculo do imposto é: I - tratando-se de bens imóveis e res pectivos direitos, o valor venal dos bens ou direitos, apurados mediante avaliação procedida por órgão da Fazenda Pública Estadual;
 
 li GOVERNO DO ESTAOO OA PARA"A FLS.06
 
@@ -173,7 +173,7 @@ lQ. - Nas doações com reserva de usufruto ou § na instituição deste em favo
 
 § 2Q. - A extinção do usufruto aplicam-se as normas relativas a sua instituição.
 
-3Q. - Do valor venal que servir de base de cálculo' § do imposto não poderão ser deduzidas quaisquer parcelas corres- pondentes a custas, emolumentos, tributos e honorários advocatí cios.
+3Q. - Do valor venal que servir de base de cálculo' § do imposto não poderão ser deduzidas quaisquer parcelas correspondentes a custas, emolumentos, tributos e honorários advocatí cios.
 
 #### CAPÍTULO IV DO SUJEITO PASSIVO
 
@@ -203,9 +203,9 @@ títulos, créditos e respectivos direitos e ações;
 
 III - o doador, em caso de inadimplênci a do dona tário.
 
-**Parágrafo único** - Responderão pelo pagamento do impos- to, na falta de cumprimento da obrigação tributária principal:
+**Parágrafo único** - Responderão pelo pagamento do imposto, na falta de cumprimento da obrigação tributária principal:
 
-I - os bancos, as casas bancárias e as insti- tuições financeiras que entregarem valores ou títulos deposit~ dos em nome de pessoa falecida, sem o respectivo alvará, expe- dido pelo juiz competente;
+I - os bancos, as casas bancárias e as instituições financeiras que entregarem valores ou títulos deposit~ dos em nome de pessoa falecida, sem o respectivo alvará, expedido pelo juiz competente;
 
 II - as empresas que procederem ao registro ou qualquer ato translativo de direitos e ações.
 
@@ -233,7 +233,7 @@ b) relativament e à doação, no lugar do domicílio do doa dor.
 
 #### CAPÍTULO VI DO PRAZO E FORMA DE PAGAMENTO
 
-**Art. 13** - Nas transmissões "causa-morti s", o pagamento do im- posto será feito no prazo de 30 (trinta) dias contados da data da ci- ência de sentença homologatóri a do cálculo ou da partilha amigável.
+**Art. 13** - Nas transmissões "causa-morti s", o pagamento do imposto será feito no prazo de 30 (trinta) dias contados da data da ciência de sentença homologatóri a do cálculo ou da partilha amigável.
 
 **Parágrafo único** - Respondem pelo nao cumprimento do disposto ' neste artigo, as pessoas indicadas no inciso I, do artigo 10 desta Lei.
 
@@ -243,11 +243,11 @@ I - antes da lavratura do instrumento público;
 
 ~ GOVERNO DO ESTADO DA PARAIBA FLS · 09
 
-~ II - 30 (trinta) dias apos a lavratura do instru mento particular, mediante a apresentação deste ao órgão fazen- dário competente para a avaliação da base de cálculo do imposto devido.
+~ II - 30 (trinta) dias apos a lavratura do instru mento particular, mediante a apresentação deste ao órgão fazendário competente para a avaliação da base de cálculo do imposto devido.
 
-**Art. 15** - Nas transmissões por instrumento público ou particular lavrados em outro Estado, ou em virtude de adjudica- ção ou sentença judicial, bem como em decorrência de doação ou sucessão legítima ou testamentári a, o imposto será pago no pra- zo de 60 (sessenta) dias contados da data da assinatura do ato ou contrato, devendo o respectivo instrumento ser apresentado ' ao órgão fazendário estadual para cálculo do imposto ou reconhe cimento da isenção ou não-incidênc ia.
+**Art. 15** - Nas transmissões por instrumento público ou particular lavrados em outro Estado, ou em virtude de adjudicação ou sentença judicial, bem como em decorrência de doação ou sucessão legítima ou testamentári a, o imposto será pago no prazo de 60 (sessenta) dias contados da data da assinatura do ato ou contrato, devendo o respectivo instrumento ser apresentado ' ao órgão fazendário estadual para cálculo do imposto ou reconhe cimento da isenção ou não-incidênc ia.
 
-**Art. 16** - O pagamento do imposto será feito junto as repartições arrecadadora s ou à rede bancária devidamente creden ciada para o recebimento, do município onde estiver situado o imóvel ou, tratando-se de bem móvel, títulos e créditos, do mu- nicípio onde se processar o inventário, arrolamento, doação ou ato que configure qualquer das hipóteses previstas nos arts. 3Q e 4Q desta Lei.
+**Art. 16** - O pagamento do imposto será feito junto as repartições arrecadadora s ou à rede bancária devidamente creden ciada para o recebimento, do município onde estiver situado o imóvel ou, tratando-se de bem móvel, títulos e créditos, do município onde se processar o inventário, arrolamento, doação ou ato que configure qualquer das hipóteses previstas nos arts. 3Q e 4Q desta Lei.
 
 § lQ - Quando nao houver repartição arrecadadora ou estabelecime nto bancário credenciado no município referido no "caput" deste artigo, o imposto será pago junto à repartição fiscal a que estiver jurisdicionad o o município.
 
@@ -265,29 +265,29 @@ II - de 100% (cem por cento) do valor do impo~ to, quando ocorrer a falta ou ine
 
 **Parágrafo único** - A reincidência sera punida com a ma joração de 100% (cem por cento) da multa.
 
-**Art. 18** - A inobservância das disposições legais, reg~ lamentares e· complementares relativas ao imposto, por parte dos serventuários de ofício referidos no inciso I do artigo 10, desta Lei, ou dos funcionários do Fisco que, de qualquer modo, concor - ram para o seu não pagamento, sujeita os infratores às mesmas pe- nalidades estabelecidas para os contribuintes, sem prejuízo do processo criminal e administrativo cabíveis.
+**Art. 18** - A inobservância das disposições legais, reg~ lamentares e· complementares relativas ao imposto, por parte dos serventuários de ofício referidos no inciso I do artigo 10, desta Lei, ou dos funcionários do Fisco que, de qualquer modo, concor - ram para o seu não pagamento, sujeita os infratores às mesmas penalidades estabelecidas para os contribuintes, sem prejuízo do processo criminal e administrativo cabíveis.
 
 **Art. 19** - Será aplicada a multa de 10% (dez por cento) sobre o valor do imposto de transmissão "causa-mortis", quando o inventário ou arrolamento for aberto após 30 (trinta) dias da ocorrência do óbito.
 
 #### CAPÍTULO VIII DA FISCALIZAÇÃO
 
-**Art. 20** - a fiscalização do imposto compete aos fun- cionários do Fisco Estadual, no exercício dos respectivos cargos.
+**Art. 20** - a fiscalização do imposto compete aos funcionários do Fisco Estadual, no exercício dos respectivos cargos.
 
-**Art. 21** - São também responsáveis pela fiscalização nos atos oficiais de que participem, as autoridades judiciárias , os serventuários da Justiça, os membros do Ministério Público Es tadual, na conformidade do disposto nesta Lei, no Código de Pro- cesso Civil, Código de Organização Judiciária e Lei Orgância do Ministério Público.
+**Art. 21** - São também responsáveis pela fiscalização nos atos oficiais de que participem, as autoridades judiciárias , os serventuários da Justiça, os membros do Ministério Público Es tadual, na conformidade do disposto nesta Lei, no Código de Processo Civil, Código de Organização Judiciária e Lei Orgância do Ministério Público.
 
 § lo. - Incluem-se, também, na categoria de responsá - veis pela fiscalização, as entidades referidas no inciso II, do
 
 art. 10, desta Lei.
 
-**§ 20.** - Os serventuáios da Justiça, as empresas, insti- tuições financeiras ou bancárias e assemelhadas são obrigadas a:
+**§ 20.** - Os serventuáios da Justiça, as empresas, instituições financeiras ou bancárias e assemelhadas são obrigadas a:
 
 I - proceder à transcrição literal da guia de re-
 
 GOVERNO DO ESTADO DA PARAISA FLS.11
 
-colhimento do imposto ou documento que a represente e da certi- dão negativa de débito para com a Fazenda Pública Estadual, nos instrumentos formais de transmissão de bens imóveis e respecti- vos direitos;
+colhimento do imposto ou documento que a represente e da certidão negativa de débito para com a Fazenda Pública Estadual, nos instrumentos formais de transmissão de bens imóveis e respectivos direitos;
 
-II - facilitar aos funcionários do Fisco Estadual o exame dos livros, autos, registros, fichas, papéis ou quais- quer documentos de interesse da fiscalização ou arrecadação do imposto.
+II - facilitar aos funcionários do Fisco Estadual o exame dos livros, autos, registros, fichas, papéis ou quaisquer documentos de interesse da fiscalização ou arrecadação do imposto.
 
 #### CAPÍTULO IX DA RESTITUIÇÃO
 
@@ -317,9 +317,9 @@ A 1)
 
 **Art. 26** - Em processo de inventário ou arrolamento de acionista ou sócio de sociedade de fins lucrativos, fica a pe~
 
-soa jurídica obrigada a fornecer à Fazenda Estadual, o montan- te dos haveres apurados do acionista ou sócio falecido.
+soa jurídica obrigada a fornecer à Fazenda Estadual, o montante dos haveres apurados do acionista ou sócio falecido.
 
-**Art. 27** - Fica o Poder Executivo autorizado a regula- mentar a presente Lei no prazo de 30 (trinta) dias, contados da sua vigência, e expedir, quando lhe aprouver, as normas com plementares.
+**Art. 27** - Fica o Poder Executivo autorizado a regulamentar a presente Lei no prazo de 30 (trinta) dias, contados da sua vigência, e expedir, quando lhe aprouver, as normas com plementares.
 
 **Art. 28** - Esta Lei entrará em vigor em 19 de março do corrente ano.
 

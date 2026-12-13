@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N° 3.791 , de 31 de de 19 75 julho Reconhece de Utilidade Publi- ca e dá outras providências.
+LEI N° 3.791 , de 31 de de 19 75 julho Reconhece de Utilidade Publica e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica reconhecida de Utilidade Pública a Sociedade Civil DIACONIA, de caráter beneficente e com atuação neste Estado.
 
-**Art. 29** - levogadas as disposições em contrário , esta lei entrará em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, 31 de julho de 1975; 87º da Proclamação da Repú- blica.
+**Art. 29** - levogadas as disposições em contrário , esta lei entrará em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, 31 de julho de 1975; 87º da Proclamação da República.

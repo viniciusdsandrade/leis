@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI N° 9.725 ,DE 29 DE HAlO DE 2012 AUTORIA: DEPUTADA OLENKA MARANHÃO
 
-Obriga os Hospitais públicos ou particulares a comunicarem às Delegacias de Polícias mais próximas, sobre os atendimentos de casos de mulheres, crianças e adolescentes vítimas de agressão fisica realizados em seus pronto- socorros.
+Obriga os Hospitais públicos ou particulares a comunicarem às Delegacias de Polícias mais próximas, sobre os atendimentos de casos de mulheres, crianças e adolescentes vítimas de agressão fisica realizados em seus pronto-socorros.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 

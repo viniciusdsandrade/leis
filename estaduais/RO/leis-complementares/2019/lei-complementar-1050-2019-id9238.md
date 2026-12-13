@@ -53,7 +53,7 @@ IX - as decorrentes de dotações orçamentárias consignadas no orçamento do E
 
 X - as provenientes de transferências voluntárias e obrigatórias, nos termos da legislação em vigor;
 
-XI - os recursos oriundos de sanções judiciais destinados ao FUN- HEURO; e
+XI - os recursos oriundos de sanções judiciais destinados ao FUN-HEURO; e
 
 XII - as multas contratuais aplicadas no âmbito administrativo.
 

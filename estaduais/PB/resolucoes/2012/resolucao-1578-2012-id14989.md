@@ -1639,7 +1639,7 @@ III - metade do prazo da proposição principal, quando se tratar de emendas apr
 
 **§ 1°** O Relator disporá da metade do prazo concedido à Comissão para oferecer seu parecer.
 
-**§ 2°** O Presidente da Comissão poderá, a requerimento do Relator, conceder- lhe prorrogação de até metade dos prazos previstos neste artigo, exceto se em regime de urgência a matéria.
+**§ 2°** O Presidente da Comissão poderá, a requerimento do Relator, conceder-lhe prorrogação de até metade dos prazos previstos neste artigo, exceto se em regime de urgência a matéria.
 
 **§ 3°** Esgotado o prazo destinado ao Relator, o Presidente da Comissão avocará a proposição ou designará outro membro para relatá-la, no prazo de dois dias, se em regime de urgência, e de cinco dias, se em regime de tramitação ordinária.
 
@@ -1729,7 +1729,7 @@ XVII - quando algum membro de Comissão retiver em seu poder papéis a ela perte
 
 a) frustrada a reclamação escrita do Presidente da Comissão, o fato será comunicado à Mesa;
 
-b) o Presidente da Assembleia fará apelo a este membro da Comissão no sentido de atender à reclamação, fixando- lhe, para isso, o prazo de quarenta e oito horas;
+b) o Presidente da Assembleia fará apelo a este membro da Comissão no sentido de atender à reclamação, fixando-lhe, para isso, o prazo de quarenta e oito horas;
 
 c) se, vencido o prazo, não houver sido atendido o apelo, o Presidente da Assembleia designará substituto na Comissão para o membro faltoso, por indicação do Líder da bancada respectiva, e mandará proceder à restauração dos autos;
 
@@ -1963,7 +1963,7 @@ IX - se o Deputado perturbar a ordem ou o andamento regimental da sessão, o Pre
 
 X - o Deputado, ao falar, dirigirá a palavra ao Presidente, ou aos Deputados de modo geral;
 
-XI - referindo-se, em discurso, a colega, o Deputado deverá fazer preceder o seu nome do tratamento de Senhor ou de Deputado; quando a ele se dirigir, o Deputado dar- lhe-á o tratamento de Excelência;
+XI - referindo-se, em discurso, a colega, o Deputado deverá fazer preceder o seu nome do tratamento de Senhor ou de Deputado; quando a ele se dirigir, o Deputado dar-lhe-á o tratamento de Excelência;
 
 XII - nenhum Deputado poderá referir-se de forma descortês ou injuriosa a membros do Poder Legislativo ou às autoridades constituídas;
 
@@ -2953,7 +2953,7 @@ III - o exercício da faculdade prevista neste artigo não implica dilação dos
 
 **Art. 143.** Se a Comissão a que for distribuída uma proposição se julgar incompetente para apreciar a matéria, será este conflito de competência dirimido pelo Presidente da Assembleia, dentro de dois dias úteis, ou de imediato, se a matéria for urgente, cabendo recurso para o Plenário no mesmo prazo.
 
-**Art. 144.** Estando em curso duas ou mais proposições da mesma espécie, que regulem matéria idêntica ou correlata, é licito promover sua tramitação conjunta, mediante requerimento de qualquer Comissão ou Deputado ao Presidente da Assembleia, observando- se que:
+**Art. 144.** Estando em curso duas ou mais proposições da mesma espécie, que regulem matéria idêntica ou correlata, é licito promover sua tramitação conjunta, mediante requerimento de qualquer Comissão ou Deputado ao Presidente da Assembleia, observando-se que:
 
 I - do despacho do Presidente caberá recurso para o Plenário, no prazo de cinco sessões contado de sua publicação;
 
@@ -2969,7 +2969,7 @@ II - terá precedência a mais antiga sobre as mais recentes proposições;
 
 III - em qualquer caso, as proposições serão incluídas conjuntamente na Ordem do Dia da mesma sessão.
 
-**Parágrafo único.** O regime especial de tramitação de uma proposição estende- se às demais que lhe estejam apensas.
+**Parágrafo único.** O regime especial de tramitação de uma proposição estende-se às demais que lhe estejam apensas.
 
 #### CAPÍTULO IV Da Apreciação Preliminar
 
@@ -4115,7 +4115,7 @@ III - esgotado o prazo previsto no inciso II, o processo será colocado na Ordem
 
 IV - o Presidente convocará, se necessário, sessão extraordinária, para que o pedido seja imediatamente deliberado;
 
-V - aprovado o pedido de reconhecimento do estado de calamidade pública, será promulgado e publicado pelo Presidente da Assembleia Legislativa, no prazo de vinte e quatro horas, o respectivo Decreto Legislativo, caso contrário, arquiva-se o processo, dando- se, em qualquer hipótese, de imediato conhecimento ao Chefe do Poder Executivo competente, para as providências à seu cargo.
+V - aprovado o pedido de reconhecimento do estado de calamidade pública, será promulgado e publicado pelo Presidente da Assembleia Legislativa, no prazo de vinte e quatro horas, o respectivo Decreto Legislativo, caso contrário, arquiva-se o processo, dando-se, em qualquer hipótese, de imediato conhecimento ao Chefe do Poder Executivo competente, para as providências à seu cargo.
 
 #### CAPÍTULO XIV Da Proposta de Emenda à Constituição Federal
 
@@ -4179,7 +4179,7 @@ CAPITULO I Da Posse do Governador e do Vice-Governador do Estado
 
 **§ 2°** A convite do Presidente, o Governador, e depois o Vice-Governador, de pé com os presentes ao ato, proferirão o seguinte compromisso: "Prometo manter, defender e cumprir a Constituição, observar as leis e promover o bem geral do povo Paraibano".
 
-**§ 3°** O Governador do Estado e o Deputado que estiver presidindo a sessão, poderão fazer uso da palavra, podendo este indicar um dos parlamentares da Casa para fazê- lo.
+**§ 3°** O Governador do Estado e o Deputado que estiver presidindo a sessão, poderão fazer uso da palavra, podendo este indicar um dos parlamentares da Casa para fazê-lo.
 
 **§ 4°** Finda a sessão, o Governador e o Vice-Governador serão acompanhados até a porta do edifício da Assembleia pela mesma Comissão de Deputados.
 
@@ -4525,7 +4525,7 @@ IV - investidura em qualquer dos cargos referidos no art. 58, I, da Constituiç�
 
 **Art. 285.** Em caso de incapacidade civil absoluta, julgada por sentença de interdição ou comprovada mediante laudo médico passado por junta nomeada pela Mesa, será o Deputado suspenso do exercício do mandato, sem perda da remuneração, enquanto durarem os seus efeitos.
 
-**§ 1°** No caso de o Deputado se negar a submeter-se ao exame de saúde, poderá o Plenário, em sessão secreta, por deliberação da maioria absoluta dos seus membros, aplicar- lhe a medida suspensiva.
+**§ 1°** No caso de o Deputado se negar a submeter-se ao exame de saúde, poderá o Plenário, em sessão secreta, por deliberação da maioria absoluta dos seus membros, aplicar-lhe a medida suspensiva.
 
 **§ 2°** A junta deverá ser constituída, no mínimo, de três médicos de reputada idoneidade profissional, não pertencente aos serviços da Assembleia Legislativa.
 
@@ -4757,7 +4757,7 @@ títulos, ressalvados os cargos em comissão destinados a recrutamento interno d
 
 III - adoção de política de valorização de recursos humanos, através de programas e atividades permanentes e sistemáticas de capacitação, treinamento, desenvolvimento e avaliação profissional; da instituição do sistema de carreira e do mérito, e de processos de capacitação e especialização de pessoal entre as diversas atividades administrativas e legislativas;
 
-IV - existência de assessoramento institucional unificado, de caráter técnico- legislativo ou especializado, à Mesa, às Comissões, aos Deputados e à Administração da Casa, na forma de lei específica, fixando-se desde logo a obrigatoriedade da realização de concurso público para provimento de vagas ocorrentes, sempre que não haja candidatos anteriormente habilitados para quaisquer das áreas de especialização ou campos temáticos compreendidos nas atividades da Consultoria Legislativa;
+IV - existência de assessoramento institucional unificado, de caráter técnico-legislativo ou especializado, à Mesa, às Comissões, aos Deputados e à Administração da Casa, na forma de lei específica, fixando-se desde logo a obrigatoriedade da realização de concurso público para provimento de vagas ocorrentes, sempre que não haja candidatos anteriormente habilitados para quaisquer das áreas de especialização ou campos temáticos compreendidos nas atividades da Consultoria Legislativa;
 
 V - existência de assessoria de orçamento, controle e fiscalização financeira, acompanhamento de planos, programas e projetos, a ser regulamentada por resolução própria, para atendimento à Comissão de Orçamento, Fiscalização, Tributação e Transparência a que se refere o art. 169, § 1°, da Constituição do Estado, bem como às Comissões Permanentes, Parlamentares de Inquérito ou Especiais da Casa, relacionado ao âmbito de atuação destas. \*Denominação da “Comissão de Orçamento, Fiscalização, Tributação e Transparência” dada pela Resolução n° 1.827, de 2019.
 
@@ -6311,7 +6311,7 @@ a) favoráveis - os "pelas conclusões’, "com restrições" e "em separado" n�
 
 b) contrários - os "vencidos" e os "em separado" divergentes das conclusões;
 
-XI - se ao voto do Relator forem sugeridas alterações com as quais ele concorde, ser- lhe-á concedido prazo até a reunião ordinária seguinte para a redação do novo texto;
+XI - se ao voto do Relator forem sugeridas alterações com as quais ele concorde, ser-lhe-á concedido prazo até a reunião ordinária seguinte para a redação do novo texto;
 
 XII - se o voto do Relator não for adotado pela Comissão, a redação do parecer vencedor será feita até a reunião ordinária seguinte pelo Relator Substituto designado pelo Presidente;
 
@@ -6327,7 +6327,7 @@ XVII - quando algum membro de Comissão retiver em seu poder papéis a ela perte
 
 a) frustrada a reclamação escrita do Presidente da Comissão, o fato será comunicado à Mesa;
 
-b) o Presidente da Assembleia fará apelo a este membro da Comissão no sentido de atender à reclamação, fixando- lhe, para isso, o prazo de quarenta e oito horas;
+b) o Presidente da Assembleia fará apelo a este membro da Comissão no sentido de atender à reclamação, fixando-lhe, para isso, o prazo de quarenta e oito horas;
 
 c) se, vencido o prazo, não houver sido atendido o apelo, o Presidente da Assembleia designará substituto na Comissão para o membro faltoso, por indicação do Líder da bancada respectiva, e mandará proceder à restauração dos autos;
 
@@ -6589,7 +6589,7 @@ III - abertura de sessão legislativa.
 
 ##### Seção I Disposições Preliminares
 
-**Art. 76.** As sessões ordinárias terão normalmente duração de quatro horas, iniciando- se às quatorze e trinta horas nas segundas-feiras e às nove e trinta horas das terças às sextas- feiras, compreendendo:
+**Art. 76.** As sessões ordinárias terão normalmente duração de quatro horas, iniciando-se às quatorze e trinta horas nas segundas-feiras e às nove e trinta horas das terças às sextas-feiras, compreendendo:
 
 I - sessão de debates, às segundas e sextas-feiras, que constarão de:
 
@@ -7433,7 +7433,7 @@ III - o exercício da faculdade prevista neste artigo não implica dilação dos
 
 **Art. 143.** Se a Comissão a que for distribuída uma proposição se julgar incompetente para apreciar a matéria, será este conflito de competência dirimido pelo Presidente da Assembleia, dentro em dois dias úteis, ou de imediato, se a matéria for urgente, cabendo recurso para o Plenário no mesmo prazo.
 
-**Art. 144.** Estando em curso duas ou mais proposições da mesma espécie, que regulem matéria idêntica ou correlata, é licito promover sua tramitação conjunta, mediante requerimento de qualquer Comissão ou Deputado ao Presidente da Assembleia, observando- se que:
+**Art. 144.** Estando em curso duas ou mais proposições da mesma espécie, que regulem matéria idêntica ou correlata, é licito promover sua tramitação conjunta, mediante requerimento de qualquer Comissão ou Deputado ao Presidente da Assembleia, observando-se que:
 
 I - do despacho do Presidente caberá recurso para o Plenário, no prazo de cinco sessões contado de sua publicação;
 
@@ -7513,7 +7513,7 @@ II - quórum para deliberação.
 
 ##### Seção II Do Requerimento de Urgência Urgentíssima
 
-**Art. 155.** A Urgência Urgentíssima poderá ser requerida para as proposições que versem sobre matérias de relevante e inadiável interesse estadual, com o objetivo de incluí- las automaticamente na Ordem do Dia para discussão e votação imediata, ainda que iniciada a sessão em que for apresentada.
+**Art. 155.** A Urgência Urgentíssima poderá ser requerida para as proposições que versem sobre matérias de relevante e inadiável interesse estadual, com o objetivo de incluí-las automaticamente na Ordem do Dia para discussão e votação imediata, ainda que iniciada a sessão em que for apresentada.
 
 **Parágrafo único.** Não poderá ser requerida a “urgência urgentíssima” para as seguintes proposições:
 
@@ -7861,7 +7861,7 @@ d) o resultado da votação;
 
 e) o total dos votantes; VIII - o Primeiro-Secretário rubricará a listagem especial, determinando sua anexação ao processo da matéria respectiva.
 
-§ Io Quando o sistema de votação eletrônico não estiver em condições de funcionar, a votação nominal será feita pela chamada em ordem alfabética dos Deputados, observando- se que:
+§ Io Quando o sistema de votação eletrônico não estiver em condições de funcionar, a votação nominal será feita pela chamada em ordem alfabética dos Deputados, observando-se que:
 
 I - os nomes serão enunciados em voz alta pelo Primeiro Secretário;
 
@@ -8213,7 +8213,7 @@ emendas coletivas, de interesse do partido ou bloco parlamentar, subscritas pela
 
 emenda ou de emendas.
 
-**Art. 225.** Após a publicação do Parecer Definitivo, o projeto será incluído na pauta da Ordem do Dia para discussão e votação em turno único. § Io A discussão e votação em Plenário dos projetos de leis orçamentárias, processar- se-á nos termos do parecer da Comissão de Acompanhamento e Controle da Execução Orçamentária.
+**Art. 225.** Após a publicação do Parecer Definitivo, o projeto será incluído na pauta da Ordem do Dia para discussão e votação em turno único. § Io A discussão e votação em Plenário dos projetos de leis orçamentárias, processar-se-á nos termos do parecer da Comissão de Acompanhamento e Controle da Execução Orçamentária.
 
 § 2o O Relator terá o tempo de trinta minutos para apresentar o Parecer cm Plenário, antes de iniciada a discussão.
 
@@ -8859,7 +8859,7 @@ II - tratamento de saúde;
 
 III - tratar, sem remuneração, dc interesse particular, desde que o afastamento não ultrapasse cento e vinte dias por sessão legislativa;
 
-IV - investidura em qualquer dos cargos referidos no art. 58, I, da Constituição do Estado. § Io As Deputadas poderão ainda obter licença-gcstantc, e os Deputados, licença- paternidade, nos termos previstos no art. 7o, incisos XVIII e XIX, da Constituição Federal.
+IV - investidura em qualquer dos cargos referidos no art. 58, I, da Constituição do Estado. § Io As Deputadas poderão ainda obter licença-gcstantc, e os Deputados, licença-paternidade, nos termos previstos no art. 7o, incisos XVIII e XIX, da Constituição Federal.
 
 § 2o Salvo nos casos de prorrogação da sessão legislativa ordinária ou de convocação extraordinária da Assembleia Legislativa, não se concederão as licenças referidas nos incisos II e III durante os períodos de recesso constitucional.
 
@@ -8877,7 +8877,7 @@ IV - investidura em qualquer dos cargos referidos no art. 58, I, da Constituiç�
 
 **Parágrafo único.** Para obtenção ou prorrogação da licença, será necessário laudo de inspeção de saúde, firmado por três integrantes do corpo médico da Assembleia, com a expressa indicação de que o paciente não pode continuar no exercício ativo de seu mandato.
 
-**Art. 285.** Em caso de incapacidade civil absoluta, julgada por sentença de interdição ou comprovada mediante laudo médico passado por junta nomeada pela Mesa, será o Deputado suspenso do exercício do mandato, sem perda da remuneração, enquanto durarem os seus efeitos. § Io No caso de o Deputado se negar a submeter-se ao exame de saúde, poderá o Plenário, em sessão secreta, por deliberação da maioria absoluta dos seus membros, aplicar- lhe a medida suspensiva.
+**Art. 285.** Em caso de incapacidade civil absoluta, julgada por sentença de interdição ou comprovada mediante laudo médico passado por junta nomeada pela Mesa, será o Deputado suspenso do exercício do mandato, sem perda da remuneração, enquanto durarem os seus efeitos. § Io No caso de o Deputado se negar a submeter-se ao exame de saúde, poderá o Plenário, em sessão secreta, por deliberação da maioria absoluta dos seus membros, aplicar-lhe a medida suspensiva.
 
 § 2o A junta deverá ser constituída, no mínimo, de três médicos de reputada idoneidade profissional, não pertencente aos serviços da Assembleia Legislativa.
 
@@ -9089,7 +9089,7 @@ II - orientação da política de recursos humanos da Casa no sentido de que as 
 
 III - adoção de política de valorização de recursos humanos, através de programas e atividades permanentes e sistemáticas de capacitação, treinamento, desenvolvimento e avaliação profissional; da instituição do sistema de carreira e do mérito, e de processos de capacitação e especialização de pessoal entre as diversas atividades administrativas e legislativas;
 
-IV - existência de assessoramento institucional unificado, de caráter técnico- legislativo ou especializado, à Mesa, às Comissões, aos Deputados e à Administração da Casa, na forma de lei específica, fixando-se desde logo a obrigatoriedade da realização de concurso público para provimento de vagas ocorrentes, sempre que não haja candidatos anteriormente habilitados para quaisquer das áreas de especialização ou campos temáticos compreendidos nas atividades da Consultoria Legislativa;
+IV - existência de assessoramento institucional unificado, de caráter técnico-legislativo ou especializado, à Mesa, às Comissões, aos Deputados e à Administração da Casa, na forma de lei específica, fixando-se desde logo a obrigatoriedade da realização de concurso público para provimento de vagas ocorrentes, sempre que não haja candidatos anteriormente habilitados para quaisquer das áreas de especialização ou campos temáticos compreendidos nas atividades da Consultoria Legislativa;
 
 V - existência de assessoria de orçamento, controle e fiscalização financeira, acompanhamento de planos, programas e projetos, a ser regulamentada por resolução própria, para atendimento à Comissão de Acompanhamento e Controle da Execução Orçamentária a que se refere o art. 169, § Io, da Constituição do Estado, bem como às Comissões Permanentes, Parlamentares de Inquérito ou Especiais da Casa, relacionado ao âmbito de atuação destas.
 
@@ -9115,7 +9115,7 @@ V - existência de assessoria de orçamento, controle e fiscalização financeir
 
 **Art. 314.** Se algum Deputado, no âmbito da Casa, cometer qualquer excesso que deva ter repressão disciplinar, o Presidente da Assembleia ou de Comissão conhecerá do fato e promoverá a abertura de sindicância ou inquérito destinado a apurar responsabilidades e propor as sanções cabíveis.
 
-**Art. 315.** Quando, nos edifícios da Assembleia, for cometido algum delito, instaurar- se-á inquérito a ser presidido pelo Diretor de Serviços de Segurança ou, se o indiciado ou o preso for membro da Casa, pelo Corregedor ou Corregedor substituto. § I o Serão observados, no inquérito, o Código de Processo Penal e os regulamentos policiais do Estado, no que lhe forem aplicáveis.
+**Art. 315.** Quando, nos edifícios da Assembleia, for cometido algum delito, instaurar-se-á inquérito a ser presidido pelo Diretor de Serviços de Segurança ou, se o indiciado ou o preso for membro da Casa, pelo Corregedor ou Corregedor substituto. § I o Serão observados, no inquérito, o Código de Processo Penal e os regulamentos policiais do Estado, no que lhe forem aplicáveis.
 
 § 2o A Assembleia poderá solicitar a cooperação técnica de órgãos policiais especializados ou requisitar servidores de seus quadros para auxiliar na realização do inquérito.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.conquistadoeste.mt.leg.br/norma/128"
 fonte_texto: "https://sapl.conquistadoeste.mt.leg.br/media/sapl/public/normajuridica/2010/128/lei_organica_de_conquista_do_oeste_-_mt.pdf"
 sha256_fonte: "bceb482cd027bdbc4890ca1d4748855bd464a2843ee257b7756020fa82af9b4b"
-sha256_texto: "46bfd5fe7dcf6ec90384ef1ff9a1d6694b765d7f7542d7abaa43d015248b694f"
+sha256_texto: "347c7897c4deccd85296ec1f72d1c98afef585fd5a8da1a1df047f738e281808"
 baixado_em: "2026-10-15"
 ---
 
@@ -643,7 +643,7 @@ emendas de Vereadores que aumentem a despesa prevista.
 
 **Art. 45** Aprovado o projeto de lei, será este enviado ao Prefeito, que, aquiescendo, o sancionará.
 
-**§ 1º** O Prefeito considerando o projeto, no todo ou em parte, inconstitucional ou contrário ao interesse público vetá- lo-á total ou parcialmente, no prazo de quinze (15) dias úteis, contados da data do recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos Vereadores, em escrutínio secreto.
+**§ 1º** O Prefeito considerando o projeto, no todo ou em parte, inconstitucional ou contrário ao interesse público vetá-lo-á total ou parcialmente, no prazo de quinze (15) dias úteis, contados da data do recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos Vereadores, em escrutínio secreto.
 
 **§ 2º** O veto parcial somente abrangerá texto integral de artigo, de parágrafo, de inciso ou de alínea.
 
@@ -683,7 +683,7 @@ Art. 49A fiscalização contábil, financeira e orçamentária do Município ser
 
 **§ 3º** Somente por decisão de dois terços dos membros da Câmara Municipal deixará de prevalecer o parecer emitido pelo Tribunal de Contas do Estado.
 
-**§ 4º** A prestação de contas anual do Prefeito estará sujeita à exibição de prova inequívoca de recolhimento dos encargos sociais, que, se não efetuado, constituirá em impedimento intransponível à aprovação, sendo as mesmas, imediata- mente, encaminhadas ao Ministério Público para fins de apuração de crime de responsabilidade.
+**§ 4º** A prestação de contas anual do Prefeito estará sujeita à exibição de prova inequívoca de recolhimento dos encargos sociais, que, se não efetuado, constituirá em impedimento intransponível à aprovação, sendo as mesmas, imediatamente, encaminhadas ao Ministério Público para fins de apuração de crime de responsabilidade.
 
 **§ 5º** As contas relativas à aplicação dos recursos transferidos da União e do Estado serão prestadas na forma da legislação federal e estadual em vigor, podendo o Município suplementar essas contas, sem prejuízo de sua inclusão na prestação anual de contas.
 
@@ -1445,7 +1445,7 @@ IV - integração das ações dos Órgãos Públicos e entidades ligadas à áre
 
 V - as ações governamentais e os programas de assistência social, por sua natureza emergencial e compensatória, não deverão prevalecer sobre a formulação e a aplicação de políticas sociais básicas nas áreas de saúde, educação, abastecimento, transporte e alimentação;
 
-VI - os programas e projetos propostos serão constantemente revistos à luz do conhecimento teórico- prático e sempre com a participação dos usuários;
+VI - os programas e projetos propostos serão constantemente revistos à luz do conhecimento teórico-prático e sempre com a participação dos usuários;
 
 VII - a participação dos usuários será uma constante em todos os passos da ação, incluindo o direito à participação no processo da tomada de decisão.
 
@@ -1653,7 +1653,7 @@ V - os bens tombados por Lei Municipal, Estadual e Federal, localizados dentro d
 
 **§ 2º** O Poder Público fará o inventário dos bens que formam o patrimônio cultural do Município.
 
-**§ 3º** Os bens tombados pelas Leis Federal e Estadual, e os que vierem a sê-lo, localizados no Município consideram- se tombados pelo Poder Municipal.
+**§ 3º** Os bens tombados pelas Leis Federal e Estadual, e os que vierem a sê-lo, localizados no Município consideram-se tombados pelo Poder Municipal.
 
 **§ 4º** Todos os bens culturais tombados serão inscritos no Livro do Tombo Municipal, aberto especialmente para este fim.
 
@@ -1863,7 +1863,7 @@ III - estímulo aos pais e às organizações sociais para formação moral, cí
 
 IV - colaboração com as Entidades Assistenciais que visem à proteção e educação da criança;
 
-V - amparo às pessoas idosas, assegurando sua participação na Comunidade, defendendo sua dignidade e bem- estar e garantindo-lhes o direito à vida;
+V - amparo às pessoas idosas, assegurando sua participação na Comunidade, defendendo sua dignidade e bem-estar e garantindo-lhes o direito à vida;
 
 VI - colaboração com a União, com o Estado e com outros Municípios para a solução do problema dos menores carentes ou desajustados, através de processos adequados de permanente recuperação;
 

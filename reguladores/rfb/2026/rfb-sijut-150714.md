@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150714
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150714/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150714"
-sha256_texto: "f24e32b7c3d50391a0f317efbbb0e396c7d88c5b19c4fbd8b23258b45f1296cc"
+sha256_texto: "0621e401f92990681a9d51cc61d343a218f362e4b9c878e3f82e3491138885ff"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98127, de 15 de abril de 2026
@@ -53,7 +53,7 @@ Identificação da mercadoria:
 
 9. As Notas Explicativas do Sistema Harmonizado (Nesh) trazem as seguintes orientações acerca da posição:
 
-E - OUTROS APARELHOS ELETROTÉRMICOS DE USO DOMÉSTICO Este grupo compreende os aparelhos que se utilizam normalmente em trabalhos caseiros. Alguns deles (aquecedores de água, aparelhos para aquecimento de ambientes, secadores de cabelo e ferros de passar, por exemplo) já foram citados acima com os aparelhos industriais correspondentes. Entre os outros, podem citar- se: [...] 2) Os outros fornos e fogões de cozinha, fogareiros (incluindo as chapas de cocção), grelhas e assadeiras (aparelhos de resistência, de convecção, de raios infravermelhos ou de indução de alta frequência e aparelhos mistos gás- eletricidade, por exemplo). [...] (grifos acrescidos)
+E - OUTROS APARELHOS ELETROTÉRMICOS DE USO DOMÉSTICO Este grupo compreende os aparelhos que se utilizam normalmente em trabalhos caseiros. Alguns deles (aquecedores de água, aparelhos para aquecimento de ambientes, secadores de cabelo e ferros de passar, por exemplo) já foram citados acima com os aparelhos industriais correspondentes. Entre os outros, podem citar-se: [...] 2) Os outros fornos e fogões de cozinha, fogareiros (incluindo as chapas de cocção), grelhas e assadeiras (aparelhos de resistência, de convecção, de raios infravermelhos ou de indução de alta frequência e aparelhos mistos gás- eletricidade, por exemplo). [...] (grifos acrescidos)
 
 10. Assim, a mercadoria em comento, forno elétrico de uso doméstico, classifica-se na posição 85.16, que se divide em subposições de 1º nível da seguinte forma:
 
@@ -65,7 +65,7 @@ supracitado, é necessária a devida correlação das características determina
 
 CONCLUSÃO
 
-14. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1 (texto da posição 85.16) e RGI 6 (texto da subposição de primeiro nível 8516.60.00) da NCM constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 2022; e em subsídios extraídos das Notas Explicativas do Sistema Harmonizado (Nesh), aprovadas pelo Decreto nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, a mercadoria CLASSIFICA- SE no código NCM 8516.60.00.
+14. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1 (texto da posição 85.16) e RGI 6 (texto da subposição de primeiro nível 8516.60.00) da NCM constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 2022; e em subsídios extraídos das Notas Explicativas do Sistema Harmonizado (Nesh), aprovadas pelo Decreto nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, a mercadoria CLASSIFICA-SE no código NCM 8516.60.00.
 
 ORDEM DE INTIMAÇÃO
 

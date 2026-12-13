@@ -23,13 +23,13 @@ O GOVEI~NADOR DO EST ADO DA PAR AÍBA : Faço sabe r que o Pode r Legislativo de
 
 **Art. 19** - Fica o Chef e do Pode r Exec utivo auto riza do a. extin guir, por Dec reto , 30% (trin ta por cent o) dos carg os de prov imen to em co miss ão dos órgã os inte gran tes na Adm inist raçã o Dire ta e Indi reta do Pode r Exec utiv o.
 
-**Art. 29** - Em subs titui ção aos carg os exti ntos na for ma do artig o prec eden te, pode rá o Chef e do Pode r Exec utiv o, por Dec reto , es- tend er às Secr etar ias de Esta do e órgã os inte gran tes da Gov erna dori a, a fun- ção de Asse ssor de Gab inete , prev ista no art. 13, da Lei 5.40 4 de 17.0 5.91 ,em núme ro de atê 03(t rês) por órgã o ou secr etar ia.
+**Art. 29** - Em subs titui ção aos carg os exti ntos na for ma do artig o prec eden te, pode rá o Chef e do Pode r Exec utiv o, por Dec reto , es- tend er às Secr etar ias de Esta do e órgã os inte gran tes da Gov erna dori a, a função de Asse ssor de Gab inete , prev ista no art. 13, da Lei 5.40 4 de 17.0 5.91 ,em núme ro de atê 03(t rês) por órgã o ou secr etar ia.
 
 **Art. 39** - Os valo res do venc imen to e da grat ifica ção de exer cíci o dos carg os clas sific ado s nos símb olos DAS e DAI ficam reaj usta - dos na form a da tabe la anex a a esta Lei. Pará graf o únic o - A fixa ção a que se refe re o capu t dest e artig o será exte nsiv a, conf orme o caso , aos carg os com issio nado s corr es pend ente s da Adm inist raçã o Autá rqui ca e Fund acio nal do Pode r Exec utiv o.
 
 **Art. 49** - os valo res dos símb olos SE-3 e SE-4 , serã o fixa dos por Dec reto , resp eita do o limi te máxi mo de até 0,7( sete décim os) da retr ibui ção do símb olo SE-2 .
 
-**Art. 59** - Esta Lei entr a em vigo r na data de sua pu- blic ação , prod uzin do seus efei tos fina ncei ros a part ir do dia 19 de març o de 1992 .
+**Art. 59** - Esta Lei entr a em vigo r na data de sua public ação , prod uzin do seus efei tos fina ncei ros a part ir do dia 19 de març o de 1992 .
 
 r - - - - ------- 1191.JCAUO NO D. OFICIAL DESTA r;;;,TA ..• ..\_ffj\_\_\_ / 19~. ADOR.
 

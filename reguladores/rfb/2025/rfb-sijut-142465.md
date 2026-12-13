@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142465
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142465/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142465"
-sha256_texto: "315ab0349aa62121fb57c611c03ab871ddb4dcbea890e47632a51560ed101a1e"
+sha256_texto: "61fcabdb9b63a0c265338252d3b980c4a25db9c8db0911a5f39c6e723a34c476"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 2, de 16 de janeiro de 2025
@@ -294,7 +294,7 @@ II - respaldam o sujeito passivo que as aplicar, ainda que não seja o respectiv
 
 **§ 2º** A vinculação a que se refere esta Seção será realizada somente à solução de consulta publicada a partir de 17 de setembro de 2013.
 
-26. Em relação ao questionamento sobre a possibilidade de tributação dos ganhos de apostas e jogos na pessoa jurídica da qual o consulente é participante do capital, percebendo pró- labore e lucros, deve-se declarar a ineficácia dessa questão, uma vez que o dispositivo legal alegado
+26. Em relação ao questionamento sobre a possibilidade de tributação dos ganhos de apostas e jogos na pessoa jurídica da qual o consulente é participante do capital, percebendo pró-labore e lucros, deve-se declarar a ineficácia dessa questão, uma vez que o dispositivo legal alegado
 
 para interpretação não se aplica. Além disso, não foi apresentado nenhum outro dispositivo da legislação tributária que pudesse ser interpretado neste contexto. 27. O Decreto nº 70.235, de 6 de março de 1972, em seus artigos 46 e 52, inciso I, e a Instrução Normativa RFB nº 2.058, de 2021, nos artigos 1º, 13, incisos I e II, e 27, incisos I e II, estabelecem que a consulta formulada não produz efeitos, entre outros casos, quando não identifica o dispositivo da legislação tributária sobre o qual há dúvida ou não contém os elementos necessários à solução, conforme se observa a seguir:
 

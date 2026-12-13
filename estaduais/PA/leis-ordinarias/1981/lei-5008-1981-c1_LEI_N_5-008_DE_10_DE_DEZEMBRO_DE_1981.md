@@ -58,7 +58,7 @@ Parágrafo Único - Os membros dessas Comissões são designados pelo Presidente
 
 #### CAPÍTULO I DIVISÃO JUDICIÁRIA
 
-**Art. 8º** - O território do Estado do Pará, para os fins da administração da Justiça, divide- se em Regiões Judiciárias, Comarcas, Termos, Distritos, Subdistritos, formando, porém uma só circunscrição para os atos da competência do Tribunal de Justiça.
+**Art. 8º** - O território do Estado do Pará, para os fins da administração da Justiça, divide-se em Regiões Judiciárias, Comarcas, Termos, Distritos, Subdistritos, formando, porém uma só circunscrição para os atos da competência do Tribunal de Justiça.
 
 Parágrafo Único - As regiões Judiciais, numeradas ordinalmente, conforme quadro em
 
@@ -104,7 +104,7 @@ Parágrafo Único - Exibida a documentação a que se refere o artigo anterior, 
 
 **§ 3º** - O Município interessado na instalação da Comarca poderá concorrer com meios próprios para a efetivação das condições referidas no parágrafo anterior.
 
-**Art. 14** - A audiência pública de instalação da Comarca será dirigida pelo Presidente do Tribunal, em data previamente fixada, com lavratura de ata, em livro próprio, enviando- se cópia autêntica ao Governador do Estado, Assembléia Legislativa e Tribunal Regional Eleitoral, para os devidos fins.
+**Art. 14** - A audiência pública de instalação da Comarca será dirigida pelo Presidente do Tribunal, em data previamente fixada, com lavratura de ata, em livro próprio, enviando-se cópia autêntica ao Governador do Estado, Assembléia Legislativa e Tribunal Regional Eleitoral, para os devidos fins.
 
 **Art. 15** - A extinção de uma Comarca só produzirá efeito um ano depois da publicação do ato que a determinou.
 
@@ -130,7 +130,7 @@ ORGANIZAÇÃO JUDICIÁRIA ÓRGÃOS DO PODER JUDICIÁRIO
 
 #### CAPÍTULO I TRIBUNAL DE JUSTIÇA
 
-**Art. 17** - O Tribunal de Justiça, Órgão supremo do Poder Judiciário do Estado compõe- se de vinte e sete (27) desembargadores.
+**Art. 17** - O Tribunal de Justiça, Órgão supremo do Poder Judiciário do Estado compõe-se de vinte e sete (27) desembargadores.
 
 **§ 1º** - Este número somente será majorado se o total de processos distribuídos e julgados, durante o ano anterior superar o índice de trezentos feitos por Juiz.
 
@@ -164,7 +164,7 @@ Emenda Constitucional n.º 7, de 13 de abril de 1977, constará de três nomes, 
 
 **§ 6º** O Presidente, o Vice-Presidente, os Corregedores Gerais e os Membros do Conselho da Magistratura tomarão posse perante o Tribunal, em sessão solene, no primeiro dia útil de fevereiro do ano imediato, com qualquer número.(NR)
 
-**Art. 21** - O Tribunal reunir-se-á em sessão plenária nas primeiras e terceiras quartas- feiras de cada mês pelo menos com a presença mínima de nove Desembargadores, inclusive o Presidente.
+**Art. 21** - O Tribunal reunir-se-á em sessão plenária nas primeiras e terceiras quartas-feiras de cada mês pelo menos com a presença mínima de nove Desembargadores, inclusive o Presidente.
 
 #### CAPÍTULO II ÓRGÃOS DE JULGAMENTO DO TRIBUNAL
 
@@ -1792,7 +1792,7 @@ Parágrafo 5º - A Juízo do Tribunal de Justiça, poderá ainda ser provida, pe
 
 **Art. 191** - Se por merecimento, a indicação far-se-á em lista tríplice organizada pelo Tribunal, em escrutínio secreto e por maioria absoluta de votos.
 
-Parágrafo Único: Não se apurada maioria absoluta o Tribunal de Justiça procederá a novo escrutínio entre os dois mais votados e, se houver empate na votação, considerar- se-á eleito o mais antigo no quadro da Magistratura.
+Parágrafo Único: Não se apurada maioria absoluta o Tribunal de Justiça procederá a novo escrutínio entre os dois mais votados e, se houver empate na votação, considerar-se-á eleito o mais antigo no quadro da Magistratura.
 
 **Art. 192** - Nos casos de Promoção ou Remoção o Presidente do Tribunal de Justiça fará publicar edital e telegrafará aos Juízes de entrância imediatamente inferior, especificando o critério a ser atendido no preenchimento da vaga e marcando-lhes o prazo de dez (10) dias para serem apresentados os requerimentos dos que a pretendam.
 
@@ -2366,7 +2366,7 @@ Parágrafo Único - Na circunscrição judiciária onde houver mais de um Juiz R
 
 **Art. 286** - Os Juízes devem conceder audiências nos dias úteis, observando a legislação vigente.
 
-**Art. 287** - As audiências serão dadas no foro, nas salas próprias das Prefeituras ou em Casas Públicas para esse fim destinadas e, só em falta absoluta destas, poderão realizar- se na casa do Juiz ou em qualquer parte.
+**Art. 287** - As audiências serão dadas no foro, nas salas próprias das Prefeituras ou em Casas Públicas para esse fim destinadas e, só em falta absoluta destas, poderão realizar-se na casa do Juiz ou em qualquer parte.
 
 **Art. 288** - As audiências, sessões do Tribunal de Justiça e do Júri, salvo nos casos previstos em Lei, serão públicas, às portas abertas, com a assistência do Secretário, dos Escrivães, Oficiais de Justiça e Porteiro, que deverão comparecer com necessária antecedência, anunciando o seu início por toque de campainha.
 

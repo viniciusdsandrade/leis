@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei7449.doc); promulgaçã
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/7449/1998"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761c32571d011c950a0d9b0862"
 sha256_fonte: "11b213512e614c33c9c72e7978236403da4e7e6492a6f30882aa6a23e5b0f22a"
-sha256_texto: "a1cc006858c82bc79832c2fd0701a679aabf9f0c5393452d7331901393a8d264"
+sha256_texto: "79be5d25f4a7edab6d7a23d97c8d1a07e67e45f08bd8223a108325ca0bc99fbd"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -25,7 +25,7 @@ revogada: null
 
 O Povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Passa a denominar- se Lírios do Campo a Rua Rosa Negra (cód. 124.481), no Bairro Juliana, Distrito de Venda Nova.
+**Art. 1º** - Passa a denominar-se Lírios do Campo a Rua Rosa Negra (cód. 124.481), no Bairro Juliana, Distrito de Venda Nova.
 
 **Art. 2º** - O Executivo providenciará a colocação de placas indicativas, bem como a devida comunicação à CEMIG, à COPASA, à ECT e à TELEMIG.
 

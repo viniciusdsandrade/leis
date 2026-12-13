@@ -21,11 +21,11 @@ LEI N° 4.369, DE 27 DE AGOSTO DE 2018. Dispõe sobre a gravação em áudio e v
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1º.** Todo processo licitatório realizado pelos órgãos e entidades da administra- ção direta e indireta, fundações e autarquias estaduais do Estado de Rondônia, serão gra- vados em áudio e vídeo e transmitidos ao vivo por meio da internet, no Portal de Trans- parência.
+**Art. 1º.** Todo processo licitatório realizado pelos órgãos e entidades da administração direta e indireta, fundações e autarquias estaduais do Estado de Rondônia, serão gravados em áudio e vídeo e transmitidos ao vivo por meio da internet, no Portal de Transparência.
 
-**Art. 2°.** Para efeito do disposto no artigo 1° desta Lei, a gravação abrangerá os pro- cedimentos de abertura dos envelopes contendo a documentação relativa à habilitação dos concorrentes, de verificação da conformidade de cada proposta com os requisitos do edital e de julgamento e classificação das propostas de acordo com os critérios de avalia- ção constante no edital.
+**Art. 2°.** Para efeito do disposto no artigo 1° desta Lei, a gravação abrangerá os procedimentos de abertura dos envelopes contendo a documentação relativa à habilitação dos concorrentes, de verificação da conformidade de cada proposta com os requisitos do edital e de julgamento e classificação das propostas de acordo com os critérios de avaliação constante no edital.
 
-**Parágrafo único.** Excluam-se do disposto nesta Lei os processos licitatórios realiza- dos por meio dos pregões eletrônicos na internet e por compra direta.
+**Parágrafo único.** Excluam-se do disposto nesta Lei os processos licitatórios realizados por meio dos pregões eletrônicos na internet e por compra direta.
 
 **Art. 3º.** A gravação em áudio e vídeo do processo licitatório será arquivada por no mínimo 5 (cinco) anos.
 

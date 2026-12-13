@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.fortaleza.ce.leg.br/norma/5674"
 fonte_texto: "https://sapl.fortaleza.ce.leg.br/ta/3085/text"
 sha256_fonte: "68e57bdc58ba940e3873a372fa06174a64eddf953883fd0e6974b1a9030e7aed"
-sha256_texto: "0b44af968ce25b204ff7df571f237aa181725069591fd5df2f765720afdc1bd7"
+sha256_texto: "48c5064ac31904cd0a564145e5e385ae004304494b25ef1090a04bf48aff85d6"
 capturado_em_fonte: "2026-10-21T03:41:33.899071-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -69,7 +69,7 @@ distribuição de cartilhas instrutivas, elaboradas especialmente para esses eve
 
 a)
 
-conteúdo informativo adequado aos alunos das escolas e a outros públicos- alvo;
+conteúdo informativo adequado aos alunos das escolas e a outros públicos-alvo;
 
 
 b)

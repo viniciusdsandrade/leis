@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002958
 
 Esclarece sobre a remessa das informacoes de que trata a Resolucao n° 2.303, de 25.07.1996 - Servicos Tarifados e respectivos valores.
 
-Tendo em vista o disposto no art.3º da Resolucao n° 2.303, de 25 de julho de 1996, com a redacao que lhe foi dada pelo art. 1º da Resolucao n° 2.343, de 19 de dezembro de 1996, esclarecemos que as informacoes previstas naquela norma devem, doravante, ser prestadas pelas instituicoes via transacao PESP580 do SISBACEN - Sistema de In- formacoes Banco Central.
+Tendo em vista o disposto no art.3º da Resolucao n° 2.303, de 25 de julho de 1996, com a redacao que lhe foi dada pelo art. 1º da Resolucao n° 2.343, de 19 de dezembro de 1996, esclarecemos que as informacoes previstas naquela norma devem, doravante, ser prestadas pelas instituicoes via transacao PESP580 do SISBACEN - Sistema de Informacoes Banco Central.
 
 2. As informacoes deverao ser remetidas sempre que houver alteracao do valor ou da periodicidade da cobranca do servico, observado o prazo estabelecido no paragrafo 1º do art. 3º da Resolucao n° 2.303, de 25 de julho de 1996, com a redacao que lhe foi dada pelo art. 1º da Resolucao n° 2.343, de 19 de dezembro de 1996.
 

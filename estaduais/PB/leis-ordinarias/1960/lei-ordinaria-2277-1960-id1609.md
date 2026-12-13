@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA de 19 60
 
-LEI Nº2277, de 1 de Desembro Autoriza abertura de credito espe- cial de ate a importancia de 08.•...••• 1.000.000,00, para o fim que especifica.
+LEI Nº2277, de 1 de Desembro Autoriza abertura de credito especial de ate a importancia de 08.•...••• 1.000.000,00, para o fim que especifica.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica o Poder Executivo autorizado a abrir o crédito eg pecial de até a importância de 0$ 1.000.000,00 (Hum milhão de cruzeiros), deg tinado à aquisição de equipamentos de escritório para a Secretaria do Govêrno.
 

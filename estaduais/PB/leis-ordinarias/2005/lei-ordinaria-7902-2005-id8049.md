@@ -21,7 +21,7 @@ LEI N° 7. 902 \*
 
 'DE 2 2 DE DEZEMBRO DE2005
 
-Proíbe as empresas concessionárias de serviço público de energia elétrica de efetuarem, às sextas-feiras após o meio- dia, nos finais de semana e em feriados, os serviços por falta de pagamento.
+Proíbe as empresas concessionárias de serviço público de energia elétrica de efetuarem, às sextas-feiras após o meio-dia, nos finais de semana e em feriados, os serviços por falta de pagamento.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA:
 

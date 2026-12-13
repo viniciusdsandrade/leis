@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002565
 
-Esclarece sobre recolhimento ao Banco Central do Brasil por conta de defi- ciencia de aplicacoes em credito rural (MCR 6-2).
+Esclarece sobre recolhimento ao Banco Central do Brasil por conta de deficiencia de aplicacoes em credito rural (MCR 6-2).
 
-Com vistas a dirimir duvidas, esclarecemos que, no primeiro dia util de periodo de ajustamento (MCR 6-2-5), pode ser efetuado recolhimento ao Banco Central do Brasil por conta de previ- sao de deficiencia futura de aplicacoes em credito rural, cujo valor ficara retido e podera ser computado para satisfacao da exigibilida- de, na forma disposta no MCR 6-2-20.
+Com vistas a dirimir duvidas, esclarecemos que, no primeiro dia util de periodo de ajustamento (MCR 6-2-5), pode ser efetuado recolhimento ao Banco Central do Brasil por conta de previ- sao de deficiencia futura de aplicacoes em credito rural, cujo valor ficara retido e podera ser computado para satisfacao da exigibilidade, na forma disposta no MCR 6-2-20.
 
 Brasilia, 01 de agosto de 1995.
 

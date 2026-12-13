@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.626 , de 31 de agôsto de 1970 Eleva os valores corresponden- tes aos níveis de vencimentos dos o ficiais e Praças da Polícia Militar do listado, e da outras providências.
+LEI N.° 3.626 , de 31 de agôsto de 1970 Eleva os valores correspondentes aos níveis de vencimentos dos o ficiais e Praças da Polícia Militar do listado, e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Os níveis de vencimentos dos Oficiais e Praças da Polícia Militar do Estado, ativos ou reformados, passam a corresponder aos valores constantes da Tabela anexa.
 
-**Parágrafo único** - O abono provisório de que trata o art. 2º, da Lei n° 3.555, de 9 de dezembro de 1968, fica incor- porado ao vencimento fixado nesta Lei e deixará de ser pago ao militar a partir da data da vigência desta Lei.
+**Parágrafo único** - O abono provisório de que trata o art. 2º, da Lei n° 3.555, de 9 de dezembro de 1968, fica incorporado ao vencimento fixado nesta Lei e deixará de ser pago ao militar a partir da data da vigência desta Lei.
 
-**Art. 29** - A gratificação de aquartelamento devida ao Oficial da ativa passa a corresponder a 15% do valor atribuí- do ao respectivo nível de vencimento.
+**Art. 29** - A gratificação de aquartelamento devida ao Oficial da ativa passa a corresponder a 15% do valor atribuído ao respectivo nível de vencimento.
 
 **Art. 3º** - A gratificação de fardamento devida ao Oficial e Praça da ativa é fixada em 10% do valor atribuído ao repectivo nível de vencimentoe a etapa de alimentação das Praças em
 
@@ -33,7 +33,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 - 2 - 50% sôbre o mesmo valôr.
 
-**Art. 4º** - Para atender às despesas com a manutenção do rancho das Praças em serviço nos Quarteis do 1º e 22 Batalhão e no Corpo de Bomboiros, a Secretaria das Finanças liberará, mensal- mente, à conta da dotação orçamentária própria, em favor do Coman- do da Polícia Militar, quentia correspondente a 1/30 (um trinta á- vos) do nível M-1, por Praça/dia em serviço.
+**Art. 4º** - Para atender às despesas com a manutenção do rancho das Praças em serviço nos Quarteis do 1º e 22 Batalhão e no Corpo de Bomboiros, a Secretaria das Finanças liberará, mensalmente, à conta da dotação orçamentária própria, em favor do Comando da Polícia Militar, quentia correspondente a 1/30 (um trinta á- vos) do nível M-1, por Praça/dia em serviço.
 
 **Art. 5º** - As despesas decorrentes desta lei corre - rão por conta de dotação orçamentária própria.
 
@@ -49,4 +49,4 @@ ATUAL CAÇÃO DE GRATIFI-| GRATIFI- 45,75 39,00 58,50 52,50 FARD A-
 
 MENTO CAÇÃO DE! AQUARTE\_ 80,00 80,00 80,00 60,00 SITUAÇÃO 40,00 40,00 LAMENTO 15, .2, 2, 305,00| 91,50| 67,00| 63,00| 260,00| 78,50| 350,00|105,00| 5,10l ›|117,00 20,93
 
-I ABONO 210,00| 52,001 46,501 173,00| 226,00| 115,00| 58,00| 106,00| 97,50| 89,00 390,00 VENCI- MENTO PM-13 PM-14 0100 SIM BOLO PM-: PM- PM- PM- PM- Cabo de Fileira, Soldado Bombeiro de 2ª Classe. Especialista e Bombei- To de lª Classe ...... Cabo Especialista .... GRADUAÇÃO Soldado de Fileira POSTO Tenente Coronel OU • . . 32 Sargento 10 Sargento 28 Sargento Sub-Tenente 1º Tenente 20 Tenente Aspirante Coronel Capitão Major
+I ABONO 210,00| 52,001 46,501 173,00| 226,00| 115,00| 58,00| 106,00| 97,50| 89,00 390,00 VENCIMENTO PM-13 PM-14 0100 SIM BOLO PM-: PM- PM- PM- PM- Cabo de Fileira, Soldado Bombeiro de 2ª Classe. Especialista e Bombei- To de lª Classe ...... Cabo Especialista .... GRADUAÇÃO Soldado de Fileira POSTO Tenente Coronel OU • . . 32 Sargento 10 Sargento 28 Sargento Sub-Tenente 1º Tenente 20 Tenente Aspirante Coronel Capitão Major

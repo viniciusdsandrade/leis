@@ -31,7 +31,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA promulga:
 
 **Parágrafo único.** A multa de que trata o caput deste artigo será atualizada anualmente pela variação do Indice de Preços ao Consumidor Amplo - IPCA, apurado pelo Instituto Brasileiro de Geografia e Estatística - IBGE, acumulado no exercício anterior, sendo que, no caso de extinção deste índice, será adotado outro a ser criado por legislação federal que reflita e reponha o poder aquisitivo da moeda.
 
-**Art. 4°** As despesas decorrentes da execução desta lei correrão por conta das dotações orça- mentárias próprias, suplementadas se necessário.
+**Art. 4°** As despesas decorrentes da execução desta lei correrão por conta das dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 5º** O Poder Executivo regulamentará a presente lei no prazo de 90 (noventa) dias, contados da data de sua publicação.
 

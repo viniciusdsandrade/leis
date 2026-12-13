@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.317 , de 31 de maio de 1965 Autoriza o Govêrno do Es- tado a doar prédio.
+LEI N.° 3.317 , de 31 de maio de 1965 Autoriza o Govêrno do Estado a doar prédio.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a doar à Prefeitura de Mogeiro um prédio situado na cidade do mesmo nome, que se destina à instalação de um Pôsto Médico.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Passos 31 de maio de 1965; ano 779 da Proclamação da República parana edia
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Passos 31 de maio de 1965; ano 779 da Proclamação da República parana edia
 
 PUBLICADO NO D. OFIGIAL DESTA DATA 1 79\_65
 

@@ -19,7 +19,7 @@ ESTADO DA PARAIRA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa João Pessoa 
 
 LEI N° 4.421, DE 30 DE AGOSTO DE 1982 Reconhece de utilidade públi ca e dá outras providências.
 
-o Presidente da Assembléia Legislativa faz sa ber que o Poder Legislativo do Estado decreta e promulga a seguin- te Lei:
+o Presidente da Assembléia Legislativa faz sa ber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 Art. 1°- Fica reconhecida de utilidade publica a Fundação Educacional e Beneficente do Curimataú - FEBEC -, com se de na cidade de Cuité.
 

@@ -42,9 +42,9 @@ b) 4.3.2.40.10-2 Emitidas após 23 de maio de 2013.
 
 **Art. 2º** Ficam alteradas as funções dos seguintes títulos contábeis:
 
-I - a função do título 4.1.5.10.00-9 DEPÓSITOS A PRAZO passa a ser a de regis-trar os depósitos sujeitos a condições definidas de prazo e de encargos, com ou sem emissão de Certificado de Depósito Bancário, observado que:
+I - a função do título 4.1.5.10.00-9 DEPÓSITOS A PRAZO passa a ser a de registrar os depósitos sujeitos a condições definidas de prazo e de encargos, com ou sem emissão de Certificado de Depósito Bancário, observado que:
 
-a) a instituição deve manter controles dos limites de captação de depósitos a pra-zo, adotando para isso subtítulos de uso interno, observado o disposto no item 1.12.2.1 das Nor-mas Básicas do Cosif sobre depósitos vencidos e não resgatados;
+a) a instituição deve manter controles dos limites de captação de depósitos a prazo, adotando para isso subtítulos de uso interno, observado o disposto no item 1.12.2.1 das Normas Básicas do Cosif sobre depósitos vencidos e não resgatados;
 
 b) o subtítulo "Com Certificado" destina-se ao registro de depósitos a prazo com emissão de Certificado de Depósito Bancário, independentemente da titularidade;
 

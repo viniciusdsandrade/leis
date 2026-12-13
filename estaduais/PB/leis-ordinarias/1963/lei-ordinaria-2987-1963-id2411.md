@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 2.987 , de 15 de de 1963 Março Autoriza o Poder Fxe cutivo a conceder auxílio ao Instituto de Proteção aos Cegos, de Campina Gran- de •
+LEI N.° 2.987 , de 15 de de 1963 Março Autoriza o Poder Fxe cutivo a conceder auxílio ao Instituto de Proteção aos Cegos, de Campina Grande •
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legisiativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a con- ceder ao Instituto de Proteção aos Cegos, da cidade de Campina Gran de, um auxílio até à importância de dois milhões de cruzeiros ...... (" 2.000.000,00), destinado à construção de sua sede própria.
+**Art. 18** - Fica o Govêrno do Estado autorizado a conceder ao Instituto de Proteção aos Cegos, da cidade de Campina Gran de, um auxílio até à importância de dois milhões de cruzeiros ...... (" 2.000.000,00), destinado à construção de sua sede própria.
 
-**Art. 29** - E, 1gualmente, autorizado o Govêrno do Es- tado a abrir crédito especial até aquela inportância, para o fin de que se trata.
+**Art. 29** - E, 1gualmente, autorizado o Govêrno do Estado a abrir crédito especial até aquela inportância, para o fin de que se trata.
 
 **Art. 38** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraída, em João Pes soa, 15 de Março de 1963; 75º da Proclamação da República
 

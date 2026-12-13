@@ -192,7 +192,7 @@ PROTETOR SOLAR PS-05 FPS 70 PRINCIPIA COR 5.0
 
 --------------------------------------
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 PROTETOR SOLAR PRO SUMMER FACIAL FPS 50
 

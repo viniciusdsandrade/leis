@@ -25,10 +25,10 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - A lotação das Funções Gratificadas de que trata o artigo anterior, será feita em atendimento ao estabelecido pela Resolução da Mesa de n° 405, de 29/11/1984.
 
-Parágrafo Único - O provimento das Funções Gratifi- cadas ora criadas, será feito pela Mesa Executiva, mediante indica- ção de cada Gabinete, podendo os indicados serem ou não servidores públicos.
+Parágrafo Único - O provimento das Funções Gratificadas ora criadas, será feito pela Mesa Executiva, mediante indicação de cada Gabinete, podendo os indicados serem ou não servidores públicos.
 
 **Art. 3º** - As despesas decorrentes com a criação das Funções Gratificadas objeto desta Lei, correrão à conta da rubrica própria do orçamento desta Assembléia para o corrente exercício.
 
-**Art. 4º** - Esta Lei entrará em vigor a partir da da- ta de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 13 de maio de 1985; 979 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Carlos Alberto Pinto Mangueira Secrtário da Administração
+**Art. 4º** - Esta Lei entrará em vigor a partir da data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 13 de maio de 1985; 979 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Carlos Alberto Pinto Mangueira Secrtário da Administração
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 141 apaio / 1985 Caulerda

@@ -135,7 +135,7 @@ I - coordenar e administrar o Programa, por meio da sua equipe técnica;
 
 II - selecionar e cadastrar o Micro Empreendedor Individual que serão beneficiados pelo Programa; e
 
-III - celebrar convênios e contratos com outras instituições governamentais e/ou não- governamentais, no âmbito do Programa e na forma da legislação em vigor.
+III - celebrar convênios e contratos com outras instituições governamentais e/ou não-governamentais, no âmbito do Programa e na forma da legislação em vigor.
 
 **Art. 11.** Aos demais departamentos vinculados à SEAGRI, competem:
 

@@ -21,7 +21,7 @@ LEI N.° 2.760 , de 8 de de 19 62 Janeiro Sou a Fato e da otit providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Pica criado no município de Souza, o dis trito judiciário de Iastro, com séde no povoado de igual deno- minação que é elevado à categoria de vila.
+**Art. 1º** - Pica criado no município de Souza, o dis trito judiciário de Iastro, com séde no povoado de igual denominação que é elevado à categoria de vila.
 
 **Art. 22** - 0 distrito de Lastro terá os seguintes 11 mites: AO NORTE - limita-se com o Istado do Rio Grande do Norte, partindo das proximidades do sítio fantas (inclusive) , até encontrar a linha que serve de limite com o distrito de Santa Cruz; A LESTE - limita-se com Santa Cruz até alcançar a ferrovia Mossoró-Souza; segue por esta até as proximidades do Sítio São Paulo (exclusive); A0 SUL - Dêste ponto, segue uma linha que passa pe- 1o Sítio Espera (exclusive); Sítio Pau d'Arco (exclusive); Fa zonda funto fortrudes (exclusive) utf mlcançar a estrada carro gável Souza-Vieirópolis no ponto em que esta cruza o Riacho São Francisco; A OESTE - limita-se com o município de Vieirópolis.
 

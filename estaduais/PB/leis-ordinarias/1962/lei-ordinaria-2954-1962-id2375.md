@@ -49,7 +49,7 @@ g) coligir, coordenar e interpretar dados estatísti cos de interêsse para a ad
 
 h) prestar, permanentemente, informações ao públ1- co sôbre itinerários, distâncias, condições técnicas, estado de conservaçao das estradas e recursos disponíveis ao longo das mes mas; 1) divulgar trabalhos e estudos sôbre técnica, eco nomia e administração rodoviárias;
 
-j) esclarecer as populações sôbre o valor econômi- co e social das rodovias; 1) propor ao Govêrno a elaboração, modificação ou revogação de normas legislativas e executivas sôbre viação rodo viária, bem como as alterações da lei institucional do DER;
+j) esclarecer as populações sôbre o valor econômico e social das rodovias; 1) propor ao Govêrno a elaboração, modificação ou revogação de normas legislativas e executivas sôbre viação rodo viária, bem como as alterações da lei institucional do DER;
 
 m) representar o Estado nos congresgos e reuniõ e s sôbre estradas de rodagem;
 
@@ -109,13 +109,13 @@ g) o Diretor Geral do DER.
 
 **§ 1º** - Os membros do Conselho Rodoviário serão es colhidos dentre brasileiros natos, de idoneidade e competênciare conhecidas.
 
-**§ 2º** - O Presidente será engenheiro civil, estra - nho aos quadros da Secretaria da Viação e Obras Públicas, livre- mente escolhido pelo Governador do Estado.
+**§ 2º** - O Presidente será engenheiro civil, estra - nho aos quadros da Secretaria da Viação e Obras Públicas, livremente escolhido pelo Governador do Estado.
 
 **§ 3º** - O Diretor Geral do DER é membro nato do Con selho Rodoviário.
 
 **§ 40** - Os demais membros serão nomeados pelo Gover nador do Estado, para um mandato de três (3) anos, mediante indi cação dos órgãos e entidades representados.
 
-**§ 58** - O Governador do Estado ao nomear os membros do Conselho Rodoviário designará, também, os respectivos suplen- tes •
+**§ 58** - O Governador do Estado ao nomear os membros do Conselho Rodoviário designará, também, os respectivos suplentes •
 
 **Art. 7º** - Ao Conselho Rodoviário compete:
 
@@ -145,7 +145,7 @@ m) as normas e os contratos-padrão para adjudicação de serviços;
 
 III - Deliberar, em última instância, sôbre:
 
-n) os recursos interpostos pelos concorrentes quanto no julgamento de suas propostas de serviço, dentro de prazo esti- pulado em regulamento;
+n) os recursos interpostos pelos concorrentes quanto no julgamento de suas propostas de serviço, dentro de prazo estipulado em regulamento;
 
 o) a contratação de serviços nos casos especiais pre vistos nas normas para Adjudicação de Serviços.
 
@@ -155,17 +155,17 @@ o) a contratação de serviços nos casos especiais pre vistos nas normas para A
 
 - 6 - e imediatamente submetidas ao Secretário da Viação e Obras Pú blicas, para decisão final.
 
-**Art. 82** - As deliberações do Conselho Rodoviá rio serão tomadas por maioria de votos desde que estejam pre- sentes, pelo menos, metade e mais um dos seus membros, caben- do ao Presidente, em caso de empate, além do voto comum, o de desempate.
+**Art. 82** - As deliberações do Conselho Rodoviá rio serão tomadas por maioria de votos desde que estejam presentes, pelo menos, metade e mais um dos seus membros, cabendo ao Presidente, em caso de empate, além do voto comum, o de desempate.
 
 **Parágrafo único** - O Diretor Geral do DER não terá direito de voto nas deliberações pertinentes à aprecia - ção dos seus relatórios e prestações de contas, nem nas que envolverem providências sugeridas pelo Conselho de Administra ção ou pela Comissão de Contrôle de Contas sôbre atos conside rados irregulares, de sua responsabilidade.
 
 **Art. 92** - As deliberações do Conselho Rodoviá rio, tomadas ad referendum do Secretário da Viação e Obras Pú blicas, sóbre as matérias enumeradas no ítem II do art. 78,se rão consideradas aprovadas para todos os efeitos se aquela au toridade não as vetar nem alterar dentro do prazo de trinta (30) dias, a contar da data do respetivo encaminhamento.
 
-**Art. 10** - O Conselho Rodoviário reunir-ge-á , ordinariamente, de conformidade com o que dispuzer o Regula- mento e, extraordinariamente, quando convocado pelo seu Presi dente.
+**Art. 10** - O Conselho Rodoviário reunir-ge-á , ordinariamente, de conformidade com o que dispuzer o Regulamento e, extraordinariamente, quando convocado pelo seu Presi dente.
 
 **§ 1º** - No caso de impedimento ou falta do Pre sidente, o Conselho Rodoviário reunir-se-á, extraordinàriamen te, por convocação do Diretor Geral do DER.
 
-**§ 22** - Nas ausências do Presidente, as reu- niões do Conselho serão presididas por um dos membros presen- tes, eleito pelos adis. CAPITULO IV Do Conselho de Administração
+**§ 22** - Nas ausências do Presidente, as reuniões do Conselho serão presididas por um dos membros presentes, eleito pelos adis. CAPITULO IV Do Conselho de Administração
 
 - 7 -
 
@@ -179,7 +179,7 @@ c) o Chefe do Serviço de Pessoal;
 
 d) os Diretores de Divisão;
 
-e) o Chefe do Laboratório de Ensaios e Pesqui- sas ; 1) o Chefe da Oficina Mecânica Central.
+e) o Chefe do Laboratório de Ensaios e Pesquisas ; 1) o Chefe da Oficina Mecânica Central.
 
 **Art. 12** - Ao Conselho de Administração compete:
 
@@ -201,7 +201,7 @@ h) deliberar sôbre qualquer consulta que lhe fôr formulada pelo Diretor Geral 
 
 j) baixar e rever o seu regimento, sujeito à apro vação do Secretário da Viação e Obras Públicas.
 
-**Art. 13** - As deliberações do Conselho de Adminis- tração serão tomadas por maioria de votos, desde que estejam pre sentes, pelo menos, metade e mais um de seus membros, cabendo ao Presidente, em caso de empate, além do voto comum, o de desempate.
+**Art. 13** - As deliberações do Conselho de Administração serão tomadas por maioria de votos, desde que estejam pre sentes, pelo menos, metade e mais um de seus membros, cabendo ao Presidente, em caso de empate, além do voto comum, o de desempate.
 
 CAPÍTULO Y Da Comissão de Contrôle de Contas
 
@@ -217,9 +217,9 @@ c) um representante da Secção de Tomada de Contas da Secretaria das Finanças.
 
 **§ 2º** - O representante da Contadoria Geral do Es tado deverá ser Contador ou Bacharel em Ciências Contábeis.
 
-**§ 38** - O representante da Secção de Tomada de Con tas, da Secretaria das Finanças, deverá, de preferência, ser Ba- charel em Ciências Jurídicas e Sociais.
+**§ 38** - O representante da Secção de Tomada de Con tas, da Secretaria das Finanças, deverá, de preferência, ser Bacharel em Ciências Jurídicas e Sociais.
 
-**§ 42** - Os membros da Comissao de Contrôle de Con- tas serão designados pelos titulares das Secretarias de Estado re presentadas.
+**§ 42** - Os membros da Comissao de Contrôle de Contas serão designados pelos titulares das Secretarias de Estado re presentadas.
 
 **Art. 15** - A Comissão de Contrôle compete:
 
@@ -255,13 +255,13 @@ c) presidir ao Conselho de Administração e partici par do Conselho Rodoviário
 
 d) apresentar ao Conselho Rodoviário com parecer de Comissão de Contrôle de Contas, balancetes mensais, relatórios a nuais e prestações de contas;
 
-e) autorizar, ad referendum dos Conselho de Admi - nistração e Rodoviário a execução de obras de emergência, em ca- so de calamidade pública; 1) assessorar o Secretário da Viação e Obras Pú - blicas em questões rodoviárias;
+e) autorizar, ad referendum dos Conselho de Admi - nistração e Rodoviário a execução de obras de emergência, em caso de calamidade pública; 1) assessorar o Secretário da Viação e Obras Pú - blicas em questões rodoviárias;
 
 g) baixar os regimentos das divisões e serviços;
 
-h) abrir créditos adicionais aprovados pelo Secre- tário da Viação e Obras Públicas; 1) convocar o Conselho Rodoviário, nos casos de im pedimento do Presidente;
+h) abrir créditos adicionais aprovados pelo Secretário da Viação e Obras Públicas; 1) convocar o Conselho Rodoviário, nos casos de im pedimento do Presidente;
 
-J) admitir e dispensar, de acôrdo com a legisla - ção em vigor, o pessoal do DER; propor modificações do Quadro de Pessoal Permanente e funções gratificadas; 1) ordenar a instauração de processo contra servi- dor e a abertura de inquérito administrativo gôbre ocorrência, que, a seu juizo, o exigir;
+J) admitir e dispensar, de acôrdo com a legisla - ção em vigor, o pessoal do DER; propor modificações do Quadro de Pessoal Permanente e funções gratificadas; 1) ordenar a instauração de processo contra servidor e a abertura de inquérito administrativo gôbre ocorrência, que, a seu juizo, o exigir;
 
 m) submeter aos Conselhos de Administração e Rodo viário, bem como à Comissão de Contrôle de Contas, a matéria da competência de cada um dêssesórgãos;
 
@@ -277,7 +277,7 @@ q) propor a alienação de bens pertencentes ao DER;
 
 r) autorizar desapropriações. CAPITULO VII Do Gabinete Executivo
 
-**Art. 20** - O Gabinete Executivo tem por atribui ções assessorar e auxiliar o Diretor Geral na preparação da ba se física de ação, na constituição do corpo social, na formula ção de políticas, na fixação de objetivos, na direção, coorde- nação e contrôle dos órgaos executivos, e, particularmente, no que concerne à elaboração e execução de planos, programas de trabalho e orçamentos, à estrutura dos órgãos, à divisão de funções, aos mét dos de trabalho, à formulação e ao desenvolvi mento da política jurídica, à solução dos problemas de direito, à interpretação das leis, à formulação e ao desenvolvimento da política de pessoal, à elaboração dos regulamentos e à execu - ção de tôdas as atividades de pessoal.
+**Art. 20** - O Gabinete Executivo tem por atribui ções assessorar e auxiliar o Diretor Geral na preparação da ba se física de ação, na constituição do corpo social, na formula ção de políticas, na fixação de objetivos, na direção, coordenação e contrôle dos órgaos executivos, e, particularmente, no que concerne à elaboração e execução de planos, programas de trabalho e orçamentos, à estrutura dos órgãos, à divisão de funções, aos mét dos de trabalho, à formulação e ao desenvolvi mento da política jurídica, à solução dos problemas de direito, à interpretação das leis, à formulação e ao desenvolvimento da política de pessoal, à elaboração dos regulamentos e à execu - ção de tôdas as atividades de pessoal.
 
 **Art. 21** - O Gabinete Executivo tem a seguin + • constituição:
 
@@ -309,11 +309,11 @@ g) promover a divulgação, interna e externa , de assuntos relacionados com a v
 
 h) elaborar os relatórios do Diretor Geral;
 
-i) preparar os pareceres técnicos e a corres- pondência do Diretor Geral;
+i) preparar os pareceres técnicos e a correspondência do Diretor Geral;
 
 j) exercer outras atribuições que lhe forem de legadas pelo Diretor Geral. CAPITULO IX Da Assessoria de Planejamento e Orçamento
 
-**Art. 23** - À Assessoria de Planejamento e Orça- mento, compete:
+**Art. 23** - À Assessoria de Planejamento e Orçamento, compete:
 
 a) assistir o Diretor Geral no planejamento e programação das atividades do DER;
 
@@ -321,7 +321,7 @@ b) realizar estudos sôbre economia rodoviária;
 
 c) propor modificações do plano Rodoviário do Estado;
 
-d) pesquisar as necessidades rodoviárias do Bs- tado;
+d) pesquisar as necessidades rodoviárias do Bstado;
 
 - 13 -
 
@@ -335,13 +335,13 @@ h) elaborar, de conformidade com as determinações do Diretor Geral, o plano an
 
 **Art. 24** - 1 Assessoria de Organização e Métodos com pete:
 
-a) propor medidas para o aperfeiçoamento da estru- tura e dos métodos de trabalho;
+a) propor medidas para o aperfeiçoamento da estrutura e dos métodos de trabalho;
 
 b) organizar e orientar programas de análise admi - nistrativa e simplificação de trabalho;
 
 c) projetar, elaborar e rever formulários, modêlo s e outros papeis;
 
-d) dar redação final a regulamento s e regimentos, com o fim de uniformizá-los em sua estrutura, estilo e terminolo- gia;
+d) dar redação final a regulamento s e regimentos, com o fim de uniformizá-los em sua estrutura, estilo e terminologia;
 
 e) elaborar manuais de serviços ou orientar sua ela boração. CAPITULO XI Do Serviço de Pessoal
 
@@ -357,7 +357,7 @@ c) velar pelo cumprimento da legislação de pessoal e propor modificações que
 
 d) elaborar e executar programas de treinamento e aperfeiçoamento de pessoal;
 
-e) organizar coletâneas de leis, decretos, regula- mentos e outras referentes à administração de pessoal;
+e) organizar coletâneas de leis, decretos, regulamentos e outras referentes à administração de pessoal;
 
 f) executar tôdas as atividades de pessoal, de acôr do com a legislação em vigor, excetuando-se o disposto na alinea "j" do art. 19, desta Lei. CAPITULO XII Do Serviço Jurídico
 
@@ -367,11 +367,11 @@ a) assessorar o Diretor Geral no exercício de tôdas as atividades Jurídicas d
 
 b) estudar problemas de Direito e Legislação;
 
-o) elaborar parecres, normas e instruções de cará- ter jurídico;
+o) elaborar parecres, normas e instruções de caráter jurídico;
 
 d) oficiar em todos os procedimentos em que o DER seja autor, réu, interveniente, opoente ou, apenas, interessado;
 
-e) supervisionar e elaboração de minutas de contra- to, de escrituras e de quaisquer projetos ou expediente a que en- volvam matéria jurídica. CAPITULO XIII Da Divisão de Serviços Gerais
+e) supervisionar e elaboração de minutas de contrato, de escrituras e de quaisquer projetos ou expediente a que envolvam matéria jurídica. CAPITULO XIII Da Divisão de Serviços Gerais
 
 **Art. 27** - À Divisão de Serviços Gerais compete:
 
@@ -385,7 +385,7 @@ d) manter permanentemente atualizado o inventário dos
 
 - 15 - bens materiais do DER.
 
-e) fixar normas para utilização, conservação e se gurança dos edifícios pertencentes ao DER; 1) coligir, produzir, classificar, catalogar, ar- quivar e reproduzir documentos. CAPITULO XIV Da Divisão de Contabilidade e Finanças
+e) fixar normas para utilização, conservação e se gurança dos edifícios pertencentes ao DER; 1) coligir, produzir, classificar, catalogar, arquivar e reproduzir documentos. CAPITULO XIV Da Divisão de Contabilidade e Finanças
 
 **Art. 28** - A Divisão de Contabilidade e Finanças compete:
 
@@ -397,7 +397,7 @@ c) prever a receita e a despesa;
 
 d) manejar e controlar o dinheiro;
 
-e) colaborar com a Assegsoria Geral de Planejamen to e Orçamento na conversão do programa anual de trabalho em or çamento do DER para o exercício financeiro seguinte; 1) assistir o Diretor Geral mediante prestação per manente informações necessárias ao contrôle geral da administra- ção contábil e financeira. CAPITULO XV Da Divisão de Estudos e Projetos
+e) colaborar com a Assegsoria Geral de Planejamen to e Orçamento na conversão do programa anual de trabalho em or çamento do DER para o exercício financeiro seguinte; 1) assistir o Diretor Geral mediante prestação per manente informações necessárias ao contrôle geral da administração contábil e financeira. CAPITULO XV Da Divisão de Estudos e Projetos
 
 **Art. 29** - A Divisão de Estudos e Projetos compete:
 
@@ -407,7 +407,7 @@ b) assessorar o Diretor Geral nos assuntos de estu dos e projetos;
 
 o) elaborar nomes, aspecificações e instruçõe s pertinentes aos assuntos de sua competência;
 
-d) supervisionar a composição de preços e a elabo- ração de orçamentos de rodovias, obras de arte e instalações;
+d) supervisionar a composição de preços e a elaboração de orçamentos de rodovias, obras de arte e instalações;
 
 e) promover a organização dos cadastros de imó-
 
@@ -417,19 +417,19 @@ e) promover a organização dos cadastros de imó-
 
 a) executar e fiscalizar os trabalhos de cons trução de rodovias e obras d'arte;
 
-b) dirigir e fiscalizar a construção de insta- lações |
+b) dirigir e fiscalizar a construção de instalações |
 
 c) Executar e fiscalizar a conservaçao e o me lhoramento de rodovias, obras de arte e instalações;
 
 d) executar e conservar serviços de utilidad e pública, sinalização e paisagismo;
 
-e) Assessorar o Diretor Geral nos assuntos re- lativos à construção e conservação de rodovias, obras de ar te e instalações, execução e conservação de serviços de utili dade pública, paisagismo e instalações; 1) elaborar normas, especificações e instruções pertinentes aos assuntos de sua competência. CAPITULO XVII Do laboratório de Ensaios e Pesquisas
+e) Assessorar o Diretor Geral nos assuntos relativos à construção e conservação de rodovias, obras de ar te e instalações, execução e conservação de serviços de utili dade pública, paisagismo e instalações; 1) elaborar normas, especificações e instruções pertinentes aos assuntos de sua competência. CAPITULO XVII Do laboratório de Ensaios e Pesquisas
 
 **Art. 31** - Ao Laboratório de Ensaios e Pesquisas compete:
 
 a) realizar ensaios e pesquisas tecnológicos;
 
-b) assessorar o Diretor Geral, a Divisão de Es- tudos e Projetos e a divisão de Construção e Conservação, em assuntos de tecnologia rodoviária;
+b) assessorar o Diretor Geral, a Divisão de Estudos e Projetos e a divisão de Construção e Conservação, em assuntos de tecnologia rodoviária;
 
 c) elaborar normas, especificações e instruções
 
@@ -437,21 +437,21 @@ c) elaborar normas, especificações e instruções
 
 **Art. 32** - A Oficina Mecânica Central compete:
 
-a) inspecionar, reparar, conservar os veículos e equipamentos pertencentes ao DER e prover ao transporte neces- sário à execução das suas atividades afins;
+a) inspecionar, reparar, conservar os veículos e equipamentos pertencentes ao DER e prover ao transporte necessário à execução das suas atividades afins;
 
 b) assessorar o Diretor Geral nos assuntos refe rentes a inspeção, reparo, conservação e substituição de veícu los e equipamentos;
 
 c) elaborar normas, especificações e instruçõe s pertinentes aos assuntos de sua competência;
 
-d) assistir a Divisão de Serviços Gerais nas ope- rações de compra e alienação de equipamentos mecânicos e veícu- los em geral;
+d) assistir a Divisão de Serviços Gerais nas operações de compra e alienação de equipamentos mecânicos e veículos em geral;
 
-e) colaborar com o Serviço de Pessoal na organiza ção de curso de treinamento de artífices, motoristas e operado- res de equipamentos mecânicos e no exame de seleção do pessoal que o DER recrutar para essas funções;
+e) colaborar com o Serviço de Pessoal na organiza ção de curso de treinamento de artífices, motoristas e operadores de equipamentos mecânicos e no exame de seleção do pessoal que o DER recrutar para essas funções;
 
 f) organizar e manter serviço de transporte. CAPITULO XIX Da Receita
 
 **Art. 33** - A Receita do DER divide-se em Receita Or çamentária e Receita Extraordinária.
 
-**Parágrafo único** - A Receita Orçamentária, subdivi- doda em Receita Efetiva e Receita de Capital, compreende a renda de tributos previstos em lei e o produto de operações patrimoni- ais, industriais ou de crédito, ou resultantes de convênios de
+**Parágrafo único** - A Receita Orçamentária, subdivi- doda em Receita Efetiva e Receita de Capital, compreende a renda de tributos previstos em lei e o produto de operações patrimoniais, industriais ou de crédito, ou resultantes de convênios de
 
 - 18 - delegação.
 
@@ -473,9 +473,9 @@ a) o produto de alienação de bens patrimoniaisq
 
 b) o produto de operações de crédito;
 
-c) as receitas transferidas, que são fundos ou dotações globais previstos em lei, transferidos ao DER para 2 plicação em determinados trabalhos rodoviários, e dotações es pecíficas dos orçamentos federal, estadual e municipal desti- nadas a obras delegadas ao DER.
+c) as receitas transferidas, que são fundos ou dotações globais previstos em lei, transferidos ao DER para 2 plicação em determinados trabalhos rodoviários, e dotações es pecíficas dos orçamentos federal, estadual e municipal destinadas a obras delegadas ao DER.
 
-**Art. 37** - A Receita Extraorçamentária e consti- tuida do produto de créditos especiais e extraordinários em favor do DER, abertos em leis ou decretos federais, estaduais e municipais.
+**Art. 37** - A Receita Extraorçamentária e constituida do produto de créditos especiais e extraordinários em favor do DER, abertos em leis ou decretos federais, estaduais e municipais.
 
 **Art. 38** - A receita será recolhida a estabeleci mentos bancários oficiais, em conta de depósitos com juros,
 
@@ -485,13 +485,13 @@ c) as receitas transferidas, que são fundos ou dotações globais previstos em 
 
 **Art. 40** - A Despesa do DER divide-ge em Despesa Efetiva e Despesa de Capital.
 
-Art. 4l - E Despesa Efetiva a que diminui o pa- trimônio líquido do DER.
+Art. 4l - E Despesa Efetiva a que diminui o patrimônio líquido do DER.
 
 **Art. 42** - A Despesa Efetiva subdivide-se em Deg- pesas de Custeio e Transferências Correntes.
 
-**Art. 43** - Consideram-se como Despesas de Custeio as dotações para manutenção de serviços existentes, inclusive as destinadas à conservação e ao melhoramento da rêde rodoviá- ria e bens imóveis e semoventes do DER.
+**Art. 43** - Consideram-se como Despesas de Custeio as dotações para manutenção de serviços existentes, inclusive as destinadas à conservação e ao melhoramento da rêde rodoviária e bens imóveis e semoventes do DER.
 
-**Art. 44** - Consideram-se como Transferência Corren tes as dotações para despesas às quais não correspondem a con- tra prestação direta em bens e serviços, que sejam contribuições de assistência social, que sejam pagamentos de inativos e amor- tizações de empréstimos ou outros compromissos de servidores au torizados em lei.
+**Art. 44** - Consideram-se como Transferência Corren tes as dotações para despesas às quais não correspondem a contra prestação direta em bens e serviços, que sejam contribuições de assistência social, que sejam pagamentos de inativos e amortizações de empréstimos ou outros compromissos de servidores au torizados em lei.
 
 **Art. 45** - As Despesas de Custeio subdividem-se nos seguintes títulos e subtítulos:
 
@@ -533,7 +533,7 @@ b) Inativos: pagamento de proventos de aposentado ria.
 
 **Art. 50** - Incluem-se nas Transferência Correntes os seguintes itens:
 
-a) Despesas de Assistência Social: pagamento de a cidente de trabalho, abono familiar, contribuições de previdên- cia e outras despesas referentes a encargos sociais;
+a) Despesas de Assistência Social: pagamento de a cidente de trabalho, abono familiar, contribuições de previdência e outras despesas referentes a encargos sociais;
 
 - 21 -
 
@@ -541,7 +541,7 @@ b) Inativos: pagamento de proventos de aposenta dos •
 
 **Art. 51** - E Despesa de Capital a que mantém patrimônio líquido do DER, decorrente de mutações patrimoni - ais.
 
-**Art. 52** - São Despesas de Capital: aquisição de bens de utilidade pública e patrimoniais, inclusive os inves- timentos e seus resgates que se destinarem direta ou indereta mente ao financiamento dessas despesas.
+**Art. 52** - São Despesas de Capital: aquisição de bens de utilidade pública e patrimoniais, inclusive os investimentos e seus resgates que se destinarem direta ou indereta mente ao financiamento dessas despesas.
 
 **Art. 53** - As Despesas de Capital subdividem-s e em:
 
@@ -587,9 +587,9 @@ a) pessoal transitório da categoria de operári o utilizado em trabalhos de est
 
 b) pessoal técnico altamente especializado;
 
-c) pessoal estudante universitário, cujos traba- lhos, pela sua natureza, sejam passíveis de utilização pelo DER.
+c) pessoal estudante universitário, cujos trabalhos, pela sua natureza, sejam passíveis de utilização pelo DER.
 
-**Art. 59** - A relação jurídica de emprêgo dos fun- cionários será defenida em Regulamento de Pessoal a ser apre - sentado pelo Diretor Geral, aprovado pelos Conselho de Adminis traçao e Rodoviário e expedido pelo Chefe do Poder Executivo.
+**Art. 59** - A relação jurídica de emprêgo dos funcionários será defenida em Regulamento de Pessoal a ser apre - sentado pelo Diretor Geral, aprovado pelos Conselho de Adminis traçao e Rodoviário e expedido pelo Chefe do Poder Executivo.
 
 **Art. 60** - A relação jurídica de emprêgo dos con tratados, inclusive pessoal de obras, é constante do instrumen to de contrato, na conformidade da legislação trabalhista fede ral.
 
@@ -601,13 +601,13 @@ c) pessoal estudante universitário, cujos traba- lhos, pela sua natureza, sejam
 
 **Art. 63** - Ao ser aprovado, ros têrmos desta Lei, o projeto para construção de rodovia estadual, o Diretor Ge - ral declarará de utilidade pública a faixa de domínio respecti va.
 
-**Art. 64** - Serão declarados de utilidade pública, para sua utilização presente ou futura pelo DER, jazidas, pe- dreiras, aguadas e quaisquer materiais necessários a obras ro- doviárias.
+**Art. 64** - Serão declarados de utilidade pública, para sua utilização presente ou futura pelo DER, jazidas, pedreiras, aguadas e quaisquer materiais necessários a obras rodoviárias.
 
-**Art. 65** - Aos membros do Conselho Rodoviário, da Comissao de Contrôle de Contas e do Conselho de Administração será atribuida uma gratificação de representação mensal con- signada no orçamento do DER.
+**Art. 65** - Aos membros do Conselho Rodoviário, da Comissao de Contrôle de Contas e do Conselho de Administração será atribuida uma gratificação de representação mensal consignada no orçamento do DER.
 
 **Art. 66** - Aos membros do Conselho Modoviário, do Conselho de Administração e da Comissão de Contrôle de Contas será paga uma gratificação por sessão a que comparecerem, até o máximo de cinco (5) por mês aos membros dos dois primeiros órgãos, e até o máximo de três (3) por mês aos do último.
 
-**Parágrafo único** - A gratificação aos membros do Conselho de Administração sòmente será paga por sessão reali- zada fora do expediente. CAPITULO XXIII Disposição Transitórias
+**Parágrafo único** - A gratificação aos membros do Conselho de Administração sòmente será paga por sessão realizada fora do expediente. CAPITULO XXIII Disposição Transitórias
 
 - 24 -
 

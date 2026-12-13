@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saogotardo.mg.leg.br/norma/1946"
 fonte_texto: "https://sapl.saogotardo.mg.leg.br/media/sapl/public/normajuridica/2017/1946/lei_organica-5-89.pdf"
 sha256_fonte: "fb6b460edb678bd78b3ec800a6d370c3767f9584e3b50ae0c2be8b8f26054a44"
-sha256_texto: "4c939305b00f7d2f39dd4b259897b9544253a6689bff75842e132ce809740c32"
+sha256_texto: "1c0f79dea75371a169d55b822aa61fb28620785cfe998ba6d682a635e4762c69"
 baixado_em: "2026-10-15"
 ---
 
@@ -223,7 +223,7 @@ IV - a oeste limita-se com Rio Paranaíba e Campos Altos.
 
 **Art. 8°** A delimitação das áreas urbana e rural, o zoneamento urbano, o uso e ocupação do solo e a política urbana atenderão ao disposto no Plano Diretor, na forma desta Lei Complementar.
 
-**§ 1°** O Plano Diretor, aprovado pela Câmara Municipal por Lei Complementar, é o instrumento basico da politica de desenvolvimento e de expansao urbana, constituindo- se na construção de um pacto pelo futuro da Cidade, e que deverá no prazo de 10 (dez) anos ser revisto, não se permitindo subtração de seus preceitos basilares, conforme o art. 42, § 4°.
+**§ 1°** O Plano Diretor, aprovado pela Câmara Municipal por Lei Complementar, é o instrumento basico da politica de desenvolvimento e de expansao urbana, constituindo-se na construção de um pacto pelo futuro da Cidade, e que deverá no prazo de 10 (dez) anos ser revisto, não se permitindo subtração de seus preceitos basilares, conforme o art. 42, § 4°.
 
 **§ 2°** O Plano Diretor disciplinará pelo menos o seguinte:
 
@@ -427,7 +427,7 @@ III - à maioria de seus membros.
 
 **Art. 21.** O mandato da Mesa Diretora será de 1 (um) ano, vedada a recondução para o mesmo cargo na eleição imediatamente posterior.
 
-**Art. 22.** A Mesa Diretora da Câmara Municipal se compõe do Presidente, do Vice- presidente, do Primeiro Secretário e do Segundo Secretário, que se substituirão nessa ordem.
+**Art. 22.** A Mesa Diretora da Câmara Municipal se compõe do Presidente, do Vice-presidente, do Primeiro Secretário e do Segundo Secretário, que se substituirão nessa ordem.
 
 **§ 1°** Na constituição da Mesa Diretora é assegurada, tanto quanto possível, a representação proporcional dos partidos ou dos blocos parlamentares que participam da Casa.
 
@@ -645,7 +645,7 @@ XXVI- elaborar Lei Delegada, estabelecendo limites referentes ao conteúdo da de
 
 **§ 1°** Os Projetos de Resolução disporão sobre matérias de interesse interno da Câmara Municipal e os Projetos de Decreto Legislativo sobre os demais casos de sua competência privativa.
 
-**§ 2°** Nos casos dos Projetos de Resolução e dos Projetos de Decreto Legislativo, considerar- se-á encerrada, com a votação final, a elaboração da norma jurídica, que será promulgada pelo Presidente da Câmara Municipal.
+**§ 2°** Nos casos dos Projetos de Resolução e dos Projetos de Decreto Legislativo, considerar-se-á encerrada, com a votação final, a elaboração da norma jurídica, que será promulgada pelo Presidente da Câmara Municipal.
 
 ##### SEÇÃO IV DOS VEREADORES
 
@@ -689,7 +689,7 @@ VIl- quando decretar a Justiça Eleitoral, nos casos previstos na Constituição
 
 VIII- que sofrer condenação criminal em sentença transitada em julgado.
 
-**§ 1°** Além de outros casos definidos no Regimento Interno da Câmara Municipal, considerar- se-á incompatível com o decoro parlamentar o abuso das prerrogativas ao Vereador ou a percepção de vantagens ilícitas ou imorais.
+**§ 1°** Além de outros casos definidos no Regimento Interno da Câmara Municipal, considerar-se-á incompatível com o decoro parlamentar o abuso das prerrogativas ao Vereador ou a percepção de vantagens ilícitas ou imorais.
 
 **§ 2°** Em qualquer caso previsto nestes incisos, a cassação do mandato de Vereador será declarada pela Câmara Municipal por voto aberto e maioria qualificada de 2/3 (dois terços) de seus membros, mediante provocação da Mesa ou de partido político representado na Câmara Municipal, assegurada ampla defesa.
 
@@ -717,7 +717,7 @@ III- para desempenhar missões temporárias, de caráter cultural ou de interess
 
 **§ 6°** O suplente será convocado nos casos de vaga, de investidura em cargo mencionado neste artigo, ou de licença superior a 120 (cento e vinte) dias, devendo tomar posse no prazo de 15 (quinze) dias, contados da data da convocação, salvo justo motivo, aceito pela Mesa da Câmara Municipal que poderá prorrogar o prazo por decisão da maioria absoluta.
 
-**§ 7°** Enquanto a vaga a que se refere o parágrafo anterior não for preenchida, calcular- se-á o quórum em função dos Vereadores remanescentes.
+**§ 7°** Enquanto a vaga a que se refere o parágrafo anterior não for preenchida, calcular-se-á o quórum em função dos Vereadores remanescentes.
 
 ##### SEÇÃO V DO PROCESSO LEGISLATIVO
 
@@ -817,7 +817,7 @@ XIII - Lei que crie a Guarda Civil Municipal.
 
 **§ 3°** O Decreto Legislativo poderá determinar a apreciação do Projeto de Lei pela Câmara Municipal que a fará em votação única, vedada apresentação de emenda.
 
-**Art. 47.** O Decreto Legislativo representa a deliberação legislativa de natureza político- administrativa de efeitos externos e impositivos para seus destinatários, devendo ser aprovado por maioria qualificada, sendo utilizado para disciplinar matéria de competência exclusiva do Poder Legislativo.
+**Art. 47.** O Decreto Legislativo representa a deliberação legislativa de natureza político-administrativa de efeitos externos e impositivos para seus destinatários, devendo ser aprovado por maioria qualificada, sendo utilizado para disciplinar matéria de competência exclusiva do Poder Legislativo.
 
 **§ 1°** Serão objeto de Decreto Legislativo, entre outros, os seguintes atos:
 
@@ -1225,7 +1225,7 @@ VII - pertencer a Partido Político que faça oposição direta ao Prefeito Muni
 
 **§ 4°** A notificação a que se refere o inciso IV do caput deste artigo, caso o Preterto se encontre ausente do Município sem autorização da Câmara Municipal, será feita por edital, publicado duas vezes, no Orgão Oficial, com intervalo de 3 (três) dias, pelo menos, contado o prazo da primeira publicação.
 
-**§ 5°** O denunciado deverá ser intimado de todos os atos do processo, pessoalmente, ou na pessoa de seu procurador, com a antecedência de pelo menos 24 (vinte e quatro horas), sendo- lhe permitido assistir as diligências e audiências, bem como formular perguntas e reperguntas às testemunhas e requerer o que for de interesse da defesa.
+**§ 5°** O denunciado deverá ser intimado de todos os atos do processo, pessoalmente, ou na pessoa de seu procurador, com a antecedência de pelo menos 24 (vinte e quatro horas), sendo-lhe permitido assistir as diligências e audiências, bem como formular perguntas e reperguntas às testemunhas e requerer o que for de interesse da defesa.
 
 **§ 6°** O processo deverá estar concluído dentro de 90 (noventa) dias corridos, contados da citação do acusado, e, transcorrido o prazo sem julgamento, sera arquivado, sem prejuizo de nova denúncia, ainda que sobre os mesmos fatos.
 
@@ -1243,7 +1243,7 @@ VII - pertencer a Partido Político que faça oposição direta ao Prefeito Muni
 
 **Parágrafo único.** Os cargos mencionados no artigo são de livre nomeação e demissão do Prefeito.
 
-**Art. 77.** Lei Municipal estabelecerá as atribuições dos auxiliares diretos do Prefeito, definindo- lhes a competência, deveres e responsabilidades.
+**Art. 77.** Lei Municipal estabelecerá as atribuições dos auxiliares diretos do Prefeito, definindo-lhes a competência, deveres e responsabilidades.
 
 **Art. 78.** São condições essenciais para a investidura no cargo de Secretário, Diretor ou Assessor:
 
@@ -1287,7 +1287,7 @@ VI- é garantido ao servidor público civil o direito à livre associação sind
 
 VII- o direito de greve será exercido nos termos e nos limites definidos em lei específica;
 
-Vill- a lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão, devendo esse percentual nunca ser inferior a 5% (cinco por cento) das vagas de concurso ou processo seletivo simplificado, e nunca ultrapassar 20% (vinte por cento) destas mesmas vagas;
+Villa lei reservará percentual dos cargos e empregos públicos para as pessoas portadoras de deficiência e definirá os critérios de sua admissão, devendo esse percentual nunca ser inferior a 5% (cinco por cento) das vagas de concurso ou processo seletivo simplificado, e nunca ultrapassar 20% (vinte por cento) destas mesmas vagas;
 
 IX- a lei estabelecerá os casos de contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público;
 
@@ -1643,7 +1643,7 @@ Il- as obrigações dos concessionários ou permissionários quanto à oferta e 
 
 III- as condições de exploração, sob Concessão ou Permissão, a intervenção nas concessionárias ou permissionárias, a desapropriação ou encampação de seus bens e sua reversão ou incorporação ao patrimônio do Município, observada a legislação federal e estadual pertinente.
 
-**§ 3°** A lei instituirá e regulará as Parcerias Público-Privadas no âmbito municipal, entendendo- se serem elas os Contratos de Concessões em regime especial firmados pela Administração Pública, de um lado, e particulares, de outro, que têm como objeto a delegação de gestão de um serviço público, do patrimônio público ou de outra atividade pública, com um regime jurídico especial, que necessariamente deve envolver contraprestação pecuniária do parceiro público ao parceiro privado, observado o seguinte:
+**§ 3°** A lei instituirá e regulará as Parcerias Público-Privadas no âmbito municipal, entendendo-se serem elas os Contratos de Concessões em regime especial firmados pela Administração Pública, de um lado, e particulares, de outro, que têm como objeto a delegação de gestão de um serviço público, do patrimônio público ou de outra atividade pública, com um regime jurídico especial, que necessariamente deve envolver contraprestação pecuniária do parceiro público ao parceiro privado, observado o seguinte:
 
 I- a Parceria Público-Privada é contrato entre parceiros público e privado, sendo que, por definição, o parceiro privado pretende obter lucro, de modo que, resultam afastadas desse regime, as parcerias estabelecidas com Entidades sem fins lucrativos;
 
@@ -1701,7 +1701,7 @@ V- Instrução Normativa: elaborada pelas Secretarias de Governo e outros Órgã
 
 VI- Parecer Normativo: manifestação de Órgão técnico sobre questões que lhes são apresentadas, e que, ao ser homologado pela autoridade competente, converte-se em norma de procedimento interno, tornando-se impositivo e vinculante para todos os Órgãos hierarquizados à autoridade que o aprovou;
 
-VII- Portaria Normativa: utilizada pelos Secretários de Governo, Presidente da Câmara Municipal e Diretores vinculados à Administração Indireta para explicitar a aplicação da lei ou outro ato normativo aos cidadãos em geral, ou a particulares diretamente interessados, dando- lhes conhecimento do procedimento a seguir em casos especificados, devendo ser publicizada;
+VII- Portaria Normativa: utilizada pelos Secretários de Governo, Presidente da Câmara Municipal e Diretores vinculados à Administração Indireta para explicitar a aplicação da lei ou outro ato normativo aos cidadãos em geral, ou a particulares diretamente interessados, dando-lhes conhecimento do procedimento a seguir em casos especificados, devendo ser publicizada;
 
 VIII- Despacho Normativo: que é a forma pela qual são exarados documentos em casos concretos com abrangência a todos os casos analogos.
 
@@ -2813,7 +2813,7 @@ VII- proteger a fauna e a flora, vedadas, na forma da lei, as práticas que colo
 
 VIII- considerar patrimônio ambiental do Município os remanescentes das veredas, os campos rupestres, as cavernas, as paisagens notáveis e outras unidades de relevante interesse ecológico, cuja utilização se fará, na mesma forma da lei, em condições que assegurem sua conservaçao;
 
-IX- criar parques, reservas, estações ecológicas e outras unidades de conservação, mantê- los sob especial proteção e dotá-los de infraestrutura indispensável às suas finalidades;
+IX- criar parques, reservas, estações ecológicas e outras unidades de conservação, mantê-los sob especial proteção e dotá-los de infraestrutura indispensável às suas finalidades;
 
 X- promover o inventário, o mapeamento e o monitoramento das cobertas vegetais e de seus recursos hídricos para a adoção de medidas especiais de proteção;
 
@@ -2881,7 +2881,7 @@ VI- ativar o Conselho de Defesa do Meio Ambiente CODEMA;
 
 **§ 1°** Caso tenha sido negado acesso a informação solicitada constantes de registros ou bancos de dados municipais, e desde que essa informação seja relativa à pessoa do requisitante, caberá habeas data para assegurar a garantia desse direito fundamental.
 
-**§ 2°** Também caberá habeas data para a retificação de dados, quando não se prefira fazê- lo por processo sigiloso, judicial ou administrativo.
+**§ 2°** Também caberá habeas data para a retificação de dados, quando não se prefira fazê-lo por processo sigiloso, judicial ou administrativo.
 
 **Art. 193.** Fica assegurada a participação das Associações e Entidades Prestadoras de Serviços Públicos em decisões relativas a planos e programas de expansão destes serviços, ao nível de atendimento da população, aos mecanismos para atenção de pedidos e as reclamações dos usuários.
 

@@ -19,9 +19,9 @@ ESTADO DA PARA BA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 3.965 , DE 16 DE JANEIRO DE 19 78. Cria o Distrito de OLHO D'AGUINHA e dá outras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 1°** - Fica criado o Distrito judiciário e Administra tivo de OLHO D'AGUINHA, no Município de Brejo dos Santos, com sede no povoado de igual nome que é elevado ao predicamento de Vila, cujos limites são os se- guintes:
+**Art. 1°** - Fica criado o Distrito judiciário e Administra tivo de OLHO D'AGUINHA, no Município de Brejo dos Santos, com sede no povoado de igual nome que é elevado ao predicamento de Vila, cujos limites são os seguintes:
 
 a) ao Norte, com o Estado do Rio Grande do Norte;
 
@@ -29,7 +29,7 @@ b) ao Sul, com o Município de Bom Sucesso;
 
 c) ao Leste, por uma linha convencional partindo do sí - tio Serrote Pau Ferro, limite com o Município de Bom Sucesso, Salgadinho até o limite com o Rio Grande do Norte;
 
-d) ao Deste, com o sítio Piranha até o limite do Municí- pio de Bom Sucesso.
+d) ao Deste, com o sítio Piranha até o limite do Município de Bom Sucesso.
 
 **Art. 2°** - Fica o Poder Executivo, autorizado a criar uma Sub-Delegacia de Polícia, com os respectivos suplentes, na forma da Lei.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 Lei heteros de 28 denovenade 1973 Dá nova redação ao art. 2º, art. 4º,
 
-Parágrafo único, arts. 7º, 12 e 13 da Lei-Dele- gada n° 66, de 21.10.71 e dá outras providênci- as •
+Parágrafo único, arts. 7º, 12 e 13 da Lei-Dele- gada n° 66, de 21.10.71 e dá outras providências •
 
 O GOVERNADOR DO ESTADO DO PIAUÍ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\*\*\*XXXXXXXxX\*X No uso de suas atribuições legais e com fundamento na Resolução nº 118, de 23.03.73, faz promulgar a seguinte Lei Delegada:
 
@@ -41,7 +41,7 @@ b) O Serviço de Registro de Vida Escolar e do Magistério;
 
 c) O Serviço de Assistência ao Educando.
 
-V - Os de direção, ligados à execução de programas e planos espe- cíficos;
+V - Os de direção, ligados à execução de programas e planos específicos;
 
 a) Departamento de Ensino de 1º Grau:
 
@@ -53,7 +53,7 @@ d) Departamento de Educação Física, Desportos e Recreação.
 
 Lein. 03 de 28 de novena de 1973 Dá nova redação ao art. 2º, art. 4º,
 
-Parágrafo único, arts. 7º, 12 e 13 da Lei-Dele- gada nº 66, de 21.10.71 e dá outras providênci- as •
+Parágrafo único, arts. 7º, 12 e 13 da Lei-Dele- gada nº 66, de 21.10.71 e dá outras providências •
 
 O GOVERNADOR DO ESTADO DO PIAUÍ No uso de suas atribuições legais e com fundamento na Resolução nº 118, de 23.03.73, faz promulgar a seguinte Lei Delegada:
 
@@ -77,7 +77,7 @@ b) O Serviço de Registro de Vida Escolar e do Magistério;
 
 c) O Serviço de Assistência ao Educando.
 
-V - Os de direção, ligados à execução de programas e planos espe- cíficos;
+V - Os de direção, ligados à execução de programas e planos específicos;
 
 a) Departamento de Ensino de 1º Grau;
 
@@ -89,7 +89,7 @@ d) Departamento de Educação Física, Desportos e Recreação.
 
 Lei heteros de 28 denovenade 1973 Dá nova redação ao art. 2º, art. 4º,
 
-Parágrafo único, arts. 7º, 12 e 13 da Lei-Dele- gada n° 66, de 21.10.71 e dá outras providênci- as •
+Parágrafo único, arts. 7º, 12 e 13 da Lei-Dele- gada n° 66, de 21.10.71 e dá outras providências •
 
 O GOVERNADOR DO ESTADO DO PIAUÍ XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX\*\*\*XXXXXXXxX\*X No uso de suas atribuições legais e com fundamento na Resolução nº 118, de 23.03.73, faz promulgar a seguinte Lei Delegada:
 
@@ -113,7 +113,7 @@ b) O Serviço de Registro de Vida Escolar e do Magistério;
 
 c) O Serviço de Assistência ao Educando.
 
-V - Os de direção, ligados à execução de programas e planos espe- cíficos;
+V - Os de direção, ligados à execução de programas e planos específicos;
 
 a) Departamento de Ensino de 1º Grau:
 
@@ -157,6 +157,6 @@ ANEXO SECRETARIA DA EDUCAÇÃO E CULTURA - CARGOS EM COMISSÃO SÍMBOLO DENOMINA
 
 **Art. 4°** -
 
-**Parágrafo único** - O assessoramento jurídico à Secretaria da Educação será prestado pela Procuradoria Geral do Estado, nos ter- mos da legislação específica:" "Art. 7º - O Conselho Estadual de Educação, o Conselho Regio - nas de Desportos e a Coordenação de Educação Moral e Cívica terão sua organização e atribuições definidas na legislação própria." "Art. 12 - As unidades orçamentárias da Secretaria da Educação e Cultura, constantes da Lei nº 3.177, de 05 de dezembro de 1972 (Lei de Orçamento), ficam assim constituidas no exercício de 1973: Conselho Estadual de Educação (CEE); Gabinete do Secretário (GAB); Assessoria Técnica (AT); Centro de Reeinamento e Aperfeiçoamento de Pessoal para a Educação e Cultura (CENTREPEC); Serviço de Infor mação e Estatística Educacional (SIEE); Serviço de Administração Geral (SAG); Serviço de Assistência ao Educando (SAE); Serviço de Vida Escolar e Registro do Magistério (SERMAG); Departamento de Ensino de 1º Grau (DEP); Departamento de Ensino de 2º Grau (DES) ; Departamento de Educação Física, Desportos e Recreação (DED) e De- partamento de Ensino Supletivo. "Art. 13 - Os cargos em comissão, constantes do anexo que cons titui parte integrante desta lei, ficam transformados e reclassificados na forma nele indicados, com os respectivos valores". "Art. 2º - Revogadas as disposições em contrário, a presente
+**Parágrafo único** - O assessoramento jurídico à Secretaria da Educação será prestado pela Procuradoria Geral do Estado, nos termos da legislação específica:" "Art. 7º - O Conselho Estadual de Educação, o Conselho Regio - nas de Desportos e a Coordenação de Educação Moral e Cívica terão sua organização e atribuições definidas na legislação própria." "Art. 12 - As unidades orçamentárias da Secretaria da Educação e Cultura, constantes da Lei nº 3.177, de 05 de dezembro de 1972 (Lei de Orçamento), ficam assim constituidas no exercício de 1973: Conselho Estadual de Educação (CEE); Gabinete do Secretário (GAB); Assessoria Técnica (AT); Centro de Reeinamento e Aperfeiçoamento de Pessoal para a Educação e Cultura (CENTREPEC); Serviço de Infor mação e Estatística Educacional (SIEE); Serviço de Administração Geral (SAG); Serviço de Assistência ao Educando (SAE); Serviço de Vida Escolar e Registro do Magistério (SERMAG); Departamento de Ensino de 1º Grau (DEP); Departamento de Ensino de 2º Grau (DES) ; Departamento de Educação Física, Desportos e Recreação (DED) e Departamento de Ensino Supletivo. "Art. 13 - Os cargos em comissão, constantes do anexo que cons titui parte integrante desta lei, ficam transformados e reclassificados na forma nele indicados, com os respectivos valores". "Art. 2º - Revogadas as disposições em contrário, a presente
 
 lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 28 Morenibro de 1973. Dmay

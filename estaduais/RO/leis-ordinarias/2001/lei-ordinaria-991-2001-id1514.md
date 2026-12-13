@@ -339,7 +339,7 @@ a) unidades equipadas, essenciais à ação das organizações militares e a res
 
 b) as despesas dessa natureza, que sejam relativas à sede oficial da representação do Estado em la - 5 despesas dessa Brasília - DF.
 
-**§ 2º** Os serviços de consultoria somente serão contratados para execução de atividades que comprovadamente não possam ser desempenhadas por servidores da Administração Estadual, publicando- se no Diário Oficial do Estado, além do extrato do contrato, a justificativa e a autorização da contratação.
+**§ 2º** Os serviços de consultoria somente serão contratados para execução de atividades que comprovadamente não possam ser desempenhadas por servidores da Administração Estadual, publicando-se no Diário Oficial do Estado, além do extrato do contrato, a justificativa e a autorização da contratação.
 
 **Art. 19.** Somente poderão ser incluídas no projeto de lei orçamentária dotações relativas às operações de crédito contratadas ou aprovadas pela Assembléia Legislativa do Estado, até 30 de junho de 2001.
 

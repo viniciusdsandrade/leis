@@ -30,7 +30,7 @@ c) os invólucros deverão conter, necessariamente, a identificação da entidad
 
 2. As moedas de Cr$ 0,10 (diâmetro de 23 mm), Cr$ 0,20 (diâmetro de 25 mm), Cr$ 0,50 (diâmetro de 27 mm) e Cr$ 1,00 (diâmetro de 29 mm), da linha em extinção, bem como as de Cr$ 0,01 (diâmetro de 14 mm) e Cr$ 1,00 (diâmetro de 20 mm), Cr$ 5,00 (diâmetro de 22 mm) e Cr$ 10,00 (diâmetro de 24 mm) continuarão possuindo valor legal.
 
-3. As eventuais diferenças apuradas pelo Banco Central na conferência do numerário em espécie deverão ser regularizadas dentro das 24 horas subseqüentes à comunica- ção da ocorrência.
+3. As eventuais diferenças apuradas pelo Banco Central na conferência do numerário em espécie deverão ser regularizadas dentro das 24 horas subseqüentes à comunicação da ocorrência.
 
 D.O.U. 16.05.80
 

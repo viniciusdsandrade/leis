@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151991
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151991/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "151991"
-sha256_texto: "a29a3cb96efacf09e762168ea099ee2ba12d2afffb0734e2033fce011c77a5f3"
+sha256_texto: "206593fea185d1de16632d6b31e80a411dd877e1cc88dcbf5620d477e91a1716"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -108,7 +108,7 @@ modo ideal, o provimento jurisdicional deve decompor-se nas duas vertentes finan
 
 integrados ao Cadastro Nacional de Informações Sociais – CNIS, assegurando os direitos previdenciários do trabalhador.
 
-17. É certo que o Tribunal de Justiça atua na gestão financeira e operacional do pagamento, cumprindo a função processual de satisfação do crédito. Entretanto, sua atuação limita- se à entrega dos valores e à instrumentalização das retenções determinadas na sentença ou na lei.
+17. É certo que o Tribunal de Justiça atua na gestão financeira e operacional do pagamento, cumprindo a função processual de satisfação do crédito. Entretanto, sua atuação limita-se à entrega dos valores e à instrumentalização das retenções determinadas na sentença ou na lei.
 
 18. Essa intervenção administrativa do tribunal não altera a relação jurídico-tributária material, que permanece vinculada aos sujeitos originais: o segurado (prestador do serviço/beneficiário) e o ente público executado (tomador/empregador). É o ente público que figura na condição de sujeito passivo da obrigação e de "empresa" para fins previdenciários. Portanto, o fato de o pagamento ser processado pelo tribunal não exime o ente público da responsabilidade final pelo custeio patronal e pela acurácia das informações prestadas ao Fisco.
 

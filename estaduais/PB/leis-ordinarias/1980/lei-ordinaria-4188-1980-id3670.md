@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.188 , de 12 de novembro de 19 80 Reconhece de utilidade pública a Associa- ção dos Oficiais de Justiça do Estado da Paraí- ba - AOJEP, sediada em João Pessoa.
+LEI N.° 4.188 , de 12 de novembro de 19 80 Reconhece de utilidade pública a Associação dos Oficiais de Justiça do Estado da Paraíba - AOJEP, sediada em João Pessoa.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Revogadas as disposições em contrário, esta
 
-lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 12 de novembro de 1980; 92° da Proclamação da República. \_Fan ( Tarcísio de Miranda Burity ) GOVERNADOR Кан вопят facetle, SECRETÁRIO DO INTERIOR E JUSTIÇA
+lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de novembro de 1980; 92° da Proclamação da República. \_Fan ( Tarcísio de Miranda Burity ) GOVERNADOR Кан вопят facetle, SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 PUDUCADO TE F= 261 11 Filara.

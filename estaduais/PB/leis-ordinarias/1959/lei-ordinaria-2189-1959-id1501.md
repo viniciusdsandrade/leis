@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.2.189 de 6 de Novembro de 1959 autoriza a abertura de cré- dito especial para os fins que especifica.
+LEI N.2.189 de 6 de Novembro de 1959 autoriza a abertura de crédito especial para os fins que especifica.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguin- te Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Exccutivo autorizado a abrir pela Secreta- ria da Viação e Uras Públicas o crédito especial de 0$ 2,030.000,00 (dois milhões, seiscentos e oitenta mil cruzeiros), para custeio das seguintes obres públicas:
+**Art. 1º** - Fica o Poder Exccutivo autorizado a abrir pela Secretaria da Viação e Uras Públicas o crédito especial de 0$ 2,030.000,00 (dois milhões, seiscentos e oitenta mil cruzeiros), para custeio das seguintes obres públicas:
 
 a) Construção de um distribuidor de agua no bair ro de Mandacarú ...... 2.050.000,00
 

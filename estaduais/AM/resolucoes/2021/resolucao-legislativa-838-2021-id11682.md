@@ -17,7 +17,7 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 RESOLUÇÃO LEGISLATIVA N. 838, DE 15 DE DEZEMBRO DE 2021.
 
-CONCEDE os valores de benefício de vale- alimentação aos servidores efetivos e comissionados e do vale-medicamento aos servidores aposentados da Assembleia Legislativa do Estado do Amazonas.
+CONCEDE os valores de benefício de vale-alimentação aos servidores efetivos e comissionados e do vale-medicamento aos servidores aposentados da Assembleia Legislativa do Estado do Amazonas.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso de suas atribuições legais, com amparo no que dispõe o artigo 17, I, alínea a, da Resolução Legislativa nº 469, de 19 de março de 2010 - Regimento Interno deste Poder; CONSIDERANDO a competência do Poder Legislativo para dispor sobre assuntos de sua administração, consoante a regra inserta no art. 28, I, da Constituição Estadual, propõe a seguinte:
 

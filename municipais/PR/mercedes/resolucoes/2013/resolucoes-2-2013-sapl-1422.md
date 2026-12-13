@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.mercedes.pr.leg.br/norma/1422"
 fonte_texto: "https://sapl.mercedes.pr.leg.br/media/sapl/public/normajuridica/2013/1422/resolucao_0002_2013.pdf"
 sha256_fonte: "c53abd79349f5d1c34acaf5118d3672bba47bde9fe23ca024ea14611d1ad2b39"
-sha256_texto: "ef2f9e6a64a0403452ce20752b8279883db57726e3715fca105730565f953dd2"
+sha256_texto: "efc993e040486be465ccf3cca8f01fc58f9cfe2d70fbd9079bb4857baedc6b49"
 baixado_em: "2026-10-16"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-16"
 
 CAMARA MUNICIPAL DE MERCEDES Estado do Paraná
 
-Resolução nº 002/2013 Ementa: Dispõe sobre normas transitórias para protocolo e tra- mitação de proposições na Câmara Municipal.
+Resolução nº 002/2013 Ementa: Dispõe sobre normas transitórias para protocolo e tramitação de proposições na Câmara Municipal.
 
 Faço saber, que a Câmara Municipal de Mercedes, Estado do Paraná, aprovou e eu, Presidente, promulgo a seguinte Resolução:
 

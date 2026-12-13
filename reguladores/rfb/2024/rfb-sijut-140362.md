@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140362
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140362/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140362"
-sha256_texto: "2d09ca792126d0122cf9fa24cda451ad80006b00b96c994c4c6c74e3df0fcd36"
+sha256_texto: "40cbf1261a52c25f954dd19865900dca7feff987ff120f7e246971334b304191"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98280, de 30 de agosto de 2024
@@ -57,7 +57,7 @@ E) As máquinas que incorporem uma máquina automática para processamento de da
 
 11. O produto não pode ser classificado como uma máquina automática de processamento de dados da posição 84.71, já que não atende ao disposto nos itens 1º a 4º da alínea
 
-A) da Nota 6, acima, típicos dessas máquinas, uma vez que sua função não é o processamento de dados, no sentido da citada Nota, mas, sim, a execução das funções mencionadas no parágrafo 7, ainda que possua um processador embarcado. Nesse sentido, o produto apresenta uma função própria que não é o processamento de dados e deve classificar-se na posição correspondente à essa função ou, caso não exista, numa posição residual, conforme o disposto na alínea “E” da referida Nota. 12. A função principal do produto não encontra abrigo em nenhuma outra posição específica do Capítulo 84, nem do Capítulo 85, e deve ser entendida como integrante da posição residual 85.43 (“Máquinas e aparelhos elétricos com função própria, não especificados nem compreendidos noutras posições do presente Capítulo”). 13. Sendo assim, o aparelho consultado, pela aplicação da Nota 3 da Seção XVI, classifica- se na posição 85.43, que é dividida em subposições como mostrado a seguir:
+A) da Nota 6, acima, típicos dessas máquinas, uma vez que sua função não é o processamento de dados, no sentido da citada Nota, mas, sim, a execução das funções mencionadas no parágrafo 7, ainda que possua um processador embarcado. Nesse sentido, o produto apresenta uma função própria que não é o processamento de dados e deve classificar-se na posição correspondente à essa função ou, caso não exista, numa posição residual, conforme o disposto na alínea “E” da referida Nota. 12. A função principal do produto não encontra abrigo em nenhuma outra posição específica do Capítulo 84, nem do Capítulo 85, e deve ser entendida como integrante da posição residual 85.43 (“Máquinas e aparelhos elétricos com função própria, não especificados nem compreendidos noutras posições do presente Capítulo”). 13. Sendo assim, o aparelho consultado, pela aplicação da Nota 3 da Seção XVI, classifica-se na posição 85.43, que é dividida em subposições como mostrado a seguir:
 
 85.43 Máquinas e aparelhos elétricos com função própria, não especificados nem compreendidos noutras posições do presente Capítulo. 8543.10.00 - Aceleradores de partículas 8543.20.00 - Geradores de sinais
 

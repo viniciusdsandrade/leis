@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.sertaneja.pr.leg.br/norma/189"
 fonte_texto: "https://sapl.sertaneja.pr.leg.br/media/sapl/public/normajuridica/2021/189/download_lei_1.pdf"
 sha256_fonte: "b78cd999a6273ebe237a21c85e49b610eadd474f322a61d3f6363e0690b9ad8e"
-sha256_texto: "1a98fe5e5f1daa547a7458a9808c824cfbd4842102ef98290f3d30d832cb4081"
+sha256_texto: "eecab2272c132d52316ed9d15cc3eb1bf729cb733a622e45fda5c4d359693834"
 baixado_em: "2026-10-15"
 ---
 
@@ -120,7 +120,7 @@ X) Aprovar o Plano Diretor; XI) Delimitar o perímetro urbano; XII) Autorizar a 
 
 XIII) Exercer, com auxílio do Tribunal de Contas de Estado, a fiscalização financeira, orçamentária, operacional e patrimonial, ARTIGO 8.º - Compete a Câmara, privativamente as seguintes atribuições, entre outras:
 
-I) Eleger sua Mesa e construir as Comissões; II) Elaborar seu Regimento Interno; III) Dispor sobre a organização de sua Secretária, funcionamento, polícia, criação, transformação ou remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias; IV) Dar posse ao Prefeito e ao Vice-Prefeito eleitos, conhecer de suas renúncias e afastá- los definitivamente do exercício dos cargos;
+I) Eleger sua Mesa e construir as Comissões; II) Elaborar seu Regimento Interno; III) Dispor sobre a organização de sua Secretária, funcionamento, polícia, criação, transformação ou remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias; IV) Dar posse ao Prefeito e ao Vice-Prefeito eleitos, conhecer de suas renúncias e afastá-los definitivamente do exercício dos cargos;
 
 V) Conceder licença aos Vereadores, ao Prefeito e ao Vice-Prefeito para afastamento do cargo; VI) Conceder licença ao Prefeito para ausentar-se do Município por mais quinze dias; VII) Fixar, de uma para outra legislatura, a remuneração dos Vereadores, do Prefeito e do Vice-Prefeito; VIII) Tomar e julgar, anualmente, as contas prestadas pela Mesa da Câmara Municipal e pelo Prefeito, e apreciar o relatório sobre a execução do plano de Governo; IX) Autorizar o Prefeito a efetuar ou contrariar empréstimos, salvo com o Estado, a União, ou ainda com suas entidades descentralizadas;
 
@@ -472,7 +472,7 @@ I) – Avaliar o cumprimento das metas previstas no plano plurianual, a execuç�
 
 #### CAPÍTULO II DO PODER EXECUTIVO
 
-##### SEÇÃO I – DO PREFEITO E VICE- PREFEITO
+##### SEÇÃO I – DO PREFEITO E VICE-PREFEITO
 
 ###### SUBSEÇÃO I – DA ELEIÇÃO
 
@@ -1248,7 +1248,7 @@ c) – programas dependentes da cooperação de outras entidades públicas.
 
 #### CAPÍTULO I DISPOSIÇÃO GERAL
 
-ARTIGO 195 - A ordem social tem como base o primado do trabalho e como objetivo o bem- estar social e a distribuição eqüitativa da justiça para a sociedade como um todo homogêneo, garantindo através do Poder Público e seus executores o pleno acesso aos bens e serviços essenciais ao desenvolvimento individual e coletivo.
+ARTIGO 195 - A ordem social tem como base o primado do trabalho e como objetivo o bem-estar social e a distribuição eqüitativa da justiça para a sociedade como um todo homogêneo, garantindo através do Poder Público e seus executores o pleno acesso aos bens e serviços essenciais ao desenvolvimento individual e coletivo.
 
 ##### SEÇÃO I – DISPOSIÇÃO GERAL
 
@@ -1334,7 +1334,7 @@ PARÁGRAFO ÚNICO Mediante convênio com o Estado, o Município, por meio da Gua
 
 ##### SEÇÃO I – DA EDUCAÇÃO
 
-ARTIGO 213 - O Município atuará prioritariamente na área do ensino fundamental e pré- escolar, com assistência técnica e financeira do Estado e da União, além das dotações orçamentárias próprias.
+ARTIGO 213 - O Município atuará prioritariamente na área do ensino fundamental e pré-escolar, com assistência técnica e financeira do Estado e da União, além das dotações orçamentárias próprias.
 
 ARTIGO 214 - O ensino será ministrado com base nos seguintes princípios: I)- Igualdade de condições para o acesso e permanência nas escolas; II)- Liberdade de aprender, ensinar, pesquisar e divulgar o pensamento, a arte e o saber; III)- Gratuidade do ensino público em estabelecimentos municipais; IV)- Valorização dos profissionais do ensino, estabelecendo planos de carreira para o magistério público municipal, com piso salarial equivalente ao do magistério publico estadual;
 

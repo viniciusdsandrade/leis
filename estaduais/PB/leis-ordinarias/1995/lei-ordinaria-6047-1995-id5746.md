@@ -17,16 +17,16 @@ baixado_em: 2026-10-13
 
 LEI N. 0 6.047 , de 10 de maio de 19 95
 
-Reconhece de utilidade pública o Centro Assistencial e Comunitário do Bento e Relva da cidade de Bo- queirão-PB, e dá outras providên- cias.
+Reconhece de utilidade pública o Centro Assistencial e Comunitário do Bento e Relva da cidade de Boqueirão-PB, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecida de utlidade pública, o Centro Assistencial e Comunitário do Bento e Relva da cidade de Bo- queirão-Pb.
+Art. lQ - Fica reconhecida de utlidade pública, o Centro Assistencial e Comunitário do Bento e Relva da cidade de Boqueirão-Pb.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 10 de maio de 1995; 107Q da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 10 de maio de 1995; 107Q da Proclamação da República.
 
 l>ubllcaclo D iá ri o O fi ic ia l Em, AA:,;TAo5';:15 \~~. Ga bi ne te Ci vi l do Go ve rn ad or

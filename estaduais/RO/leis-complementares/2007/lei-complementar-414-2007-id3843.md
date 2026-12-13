@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N° 414 , DE 28 DE DEZEMBRO DE 2007. Estabelece as Regiões de Planejamento e Gestão para o Estado de Rondônia e dá outras providên- cias.
+LEI COMPLEMENTAR N° 414 , DE 28 DE DEZEMBRO DE 2007. Estabelece as Regiões de Planejamento e Gestão para o Estado de Rondônia e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -71,11 +71,11 @@ X - Região X - Guajará-Mirim.
 
 **Art. 5°.** O inciso III, do artigo 24 e inciso II, do artigo 25, da Lei Complementar n° 224, de 4 de janeiro de 2000, passam a vigorar com a seguinte redação: "Art. 24
 
-III - de gerência técnica, representado pelo Procurador Geral Adjunto, pelo Controlador Geral, pelos Coordenadores, Secretários Adjuntos, Secretários Executivos Regionais e pelos Diretores Execu- tivos, com funções relativas à liderança técnica na condução das atividades gerenciais, que digam respeito à programação, organização, direção e coordenação das Secretarias de Estado;
+III - de gerência técnica, representado pelo Procurador Geral Adjunto, pelo Controlador Geral, pelos Coordenadores, Secretários Adjuntos, Secretários Executivos Regionais e pelos Diretores Executivos, com funções relativas à liderança técnica na condução das atividades gerenciais, que digam respeito à programação, organização, direção e coordenação das Secretarias de Estado;
 
 **Art. 25** …
 
-II - em nível de gerência técnica e coordenação, a instância administrativa referente ao Procura- dor Geral Adjunto, Secretários Adjuntos, Secretários Executivos Regionais e Coordenadores".
+II - em nível de gerência técnica e coordenação, a instância administrativa referente ao Procurador Geral Adjunto, Secretários Adjuntos, Secretários Executivos Regionais e Coordenadores".
 
 **Art. 6º.** Para atender o disposto nesta Lei Complementar a composição dos Cargos de Direção Superior da SEPLAN passa a vigorar conforme o disposto no Anexo único a esta Lei Complementar, passando o mesmo a integrar o Anexo II, da Lei Complementar n° 224, de 4 de janeiro de 2000.
 
@@ -83,7 +83,7 @@ II - em nível de gerência técnica e coordenação, a instância administrativ
 
 **Art. 8°.** Fica o Poder Executivo autorizado a ajustar a Lei que Institui o Plano Plurianual, no que se refere a distribuição dos municípios por Região de Planejamento e Gestão.
 
-**Art. 9º.** As despesas decorrentes da aplicação da presente Lei Complementar correrão por conta de dotações orçamentárias próprias a serem estabelecidas pela Secretaria de Planejamento e Coordena- ção Geral - SEPLAN, na forma da legislação vigente.
+**Art. 9º.** As despesas decorrentes da aplicação da presente Lei Complementar correrão por conta de dotações orçamentárias próprias a serem estabelecidas pela Secretaria de Planejamento e Coordenação Geral - SEPLAN, na forma da legislação vigente.
 
 **Art. 10.** Fica revogada a Lei n° 1.808, de 20 de novembro de 2007.
 

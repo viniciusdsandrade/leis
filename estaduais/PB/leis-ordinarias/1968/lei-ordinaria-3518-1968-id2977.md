@@ -19,7 +19,7 @@ ESTADO DA PARAIBA
 
 LEI NO 3.518 DE 2 DE FEVEREIRO DE 1968. Reorganiza a Secretaria das Finan - ças e dá outras providências.
 
-O Governador do Estado da Paraíba, Faço saber que, nos têrmos do art. 54, inciso II, com- binado com o art. 27, $ 19, da Constituição do Estado, sanciono e promulgo a seguinte Iei :
+O Governador do Estado da Paraíba, Faço saber que, nos têrmos do art. 54, inciso II, combinado com o art. 27, $ 19, da Constituição do Estado, sanciono e promulgo a seguinte Iei :
 
 **Art. 19** - A Secretaria das Finanças passa a ter a se - guinte estrutura administrativa:
 
@@ -37,9 +37,9 @@ VI - Contadoria Geral do Estado;
 
 VII - Conselho de Contribuintes.
 
-**Art. 29** - O Regimento Intemo da Secretaria estabelece rã a estruturação dos órgãos referidos no artigo anterior em divisões, serviços e sec- ções, fixando-lhes a composição e competência.
+**Art. 29** - O Regimento Intemo da Secretaria estabelece rã a estruturação dos órgãos referidos no artigo anterior em divisões, serviços e secções, fixando-lhes a composição e competência.
 
-**Art. 39** - O Conselho de Contribuintes funcionara como última instância administrativa em questões fiscais ressalvado o disposto no parágrafo 20 e compor-se-á de dois representantes da Fazenda e dois dos contribuintes, cujo pro- cesso de escolha e designação e prazo de mandato serão estabelecidos no Regimento In-
+**Art. 39** - O Conselho de Contribuintes funcionara como última instância administrativa em questões fiscais ressalvado o disposto no parágrafo 20 e compor-se-á de dois representantes da Fazenda e dois dos contribuintes, cujo processo de escolha e designação e prazo de mandato serão estabelecidos no Regimento In-
 
 UBLICADONO D. OFICIAL DESTA DATA Em Y\_/ / 1268Ř Дер. 10. 2.09
 
@@ -47,15 +47,15 @@ UBLICADONO D. OFICIAL DESTA DATA Em Y\_/ / 1268Ř Дер. 10. 2.09
 
 **§ 29** - Das decisões do Conselho contrárias aos interêsses da Fazenda, haverá recurso ex-officio para o Secretário das Finanças.
 
-**Art. 49** - O Poder Executivo disciplinará por de- creto o processo fiscal relativo à cobrança dos tributos estaduais, estabelecen- do a competência das autoridades julgadoras de primeira instância.
+**Art. 49** - O Poder Executivo disciplinará por decreto o processo fiscal relativo à cobrança dos tributos estaduais, estabelecendo a competência das autoridades julgadoras de primeira instância.
 
-**Art. 50** - As reduções de multas fiscais previs- tas no art. 58 e seu parágrafo único, da Lei no 3.454, de 31 de dezembro de 1966, passam a ser feitas nas seguintes bases:
+**Art. 50** - As reduções de multas fiscais previstas no art. 58 e seu parágrafo único, da Lei no 3.454, de 31 de dezembro de 1966, passam a ser feitas nas seguintes bases:
 
 I - 2/3 (dois terços), no caso de pagamento d e una só vez, dentro do prazo legal da notificação preliminar;
 
 II - 50% (cinquenta por cento), no caso de paga - mento, de uma só vez, no prazo previsto para interposição de recurso da decisão de primeira instância;
 
-III - 25% (vinte e cinco por cento), no caso de pe dido de pagamento parcelado feito no prazo para interposição de recurso da deci- são de primeira instância, desde que tôdas as prestações sejam pontualmente reco lhidas.
+III - 25% (vinte e cinco por cento), no caso de pe dido de pagamento parcelado feito no prazo para interposição de recurso da decisão de primeira instância, desde que tôdas as prestações sejam pontualmente reco lhidas.
 
 **Parágrafo único** - Compete ao Secretário das Fi - nanças, mediante proposta do Conselho de Contribuintes, a dispensa, por equidade, das multas fiscais, na forma e nos casos previstos na legislação do processo tri butário.
 
@@ -71,9 +71,9 @@ lei especial, a Procuradoria Geral da Fazenda.
 
 **Parágrafo único** - Fica o Poder Executivo autorizado a criar as funções gratificadas correspondentes às chefias de serviços e secções a que se refere o art. 20, fixando-lhes os respectivos valores, e extinguir os cargos e funções que forem substituíãos ou vagarem em virtude desta Lei.
 
-**Art. 99** - O cargo de Secretário de Estado e de Chefe da Casa Civil tera o vencimento de NCR$400,00 (quatrocentos cruzeiros novos) e gra- tificação de representação de igual valor.
+**Art. 99** - O cargo de Secretário de Estado e de Chefe da Casa Civil tera o vencimento de NCR$400,00 (quatrocentos cruzeiros novos) e gratificação de representação de igual valor.
 
-**Art. 10** - Para atender às despesas decorrentes desta Lei, no exercício de 1968, é o Poder Executivo autorizado a abrir, pela Secreta- ria das Finanças, crédito especial até o valor de NCR$30.000,00 (trinta mil cru- zeiros novos).
+**Art. 10** - Para atender às despesas decorrentes desta Lei, no exercício de 1968, é o Poder Executivo autorizado a abrir, pela Secretaria das Finanças, crédito especial até o valor de NCR$30.000,00 (trinta mil cruzeiros novos).
 
 **Art. 11** - Revogadas as disposições em contrário, esta
 

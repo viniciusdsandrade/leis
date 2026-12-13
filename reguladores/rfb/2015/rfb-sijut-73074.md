@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73074/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73074/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73074"
-sha256_texto: "65137899788a823c4491af30a3763e881737941eeaa2d0ac067c9d51cb53762b"
+sha256_texto: "24055bd419f94c14e6601f97e9309f3a7c3265f43ef5703969aed0249ec69c89"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 35, de 9 de março de 2015
@@ -25,7 +25,7 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribuições q
 
 Art. 1~~º~~. HABILITADA a operar como beneficiária do Regime Especial de Incentivo para o Desenvolvimento da Infra-Estrutura (REIDI), a empresa COMPANHIA HIDRO ELÉTRICA DO SÃO FRANCISCO – CNPJ n~~º~~ 33.541.368/0001-16, domiciliada à Rua Delmiro Gouveia, 333 – San Martin – Recife/PE – 50761-901, na forma da Instrução Normativa RFB n~~º~~ 758, de 25/07/2007, conforme Portaria n~~º~~ 195, de 29 de julho de 2014, do Ministério de Minas e Energia, e, ainda, pelo que consta do processo administrativo fiscal n~~º~~ 10480.721687/2015-11.
 
-Art. 2~~º~~. O benefício no REIDI poderá ser usufruído nas aquisições e importações realizadas no período de 5 (cinco) anos contados da data da habilitação da pessoa jurídica, titular do projeto de infra- estrutura. (Lei n~~º~~ 11.488/2007, art. 5~~º~~).
+Art. 2~~º~~. O benefício no REIDI poderá ser usufruído nas aquisições e importações realizadas no período de 5 (cinco) anos contados da data da habilitação da pessoa jurídica, titular do projeto de infra-estrutura. (Lei n~~º~~ 11.488/2007, art. 5~~º~~).
 
 Art. 3~~º~~. A referida habilitação é específica para Projeto de Transmissão de Energia Elétrica, relativo ao Lote B do Leilão no 03/2012-ANEEL, compreendendo: I - Linha de Transmissão Russas II - Banabuiu C2, em 230 kV, Circuito Simples, com extensão aproximada de cento e dez quilômetros, com origem na Subestação Russas II e término na Subestação Banabuiu; II - Linha de Transmissão Touros - Ceara Mirim II, em 230 kV, Circuito Simples, com extensão aproximada de cinquenta e seis quilômetros e cento e setenta metros, com origem na Subestação Touros e término na Subestação Ceará Mirim II; III - Linha de Transmissão Mossoró IV - Mossoró II, em 230 kV, Circuito Simples, com extensão aproximada de quarenta quilômetros, com origem na Subestação Mossoró IV e término na Subestação Mossoró II; IV - Subestação Touros, em 230 kV; V - Subestação Mossoró IV, em 230 kV; VI - Entradas de Linha, Interligações de Barras, Módulos Gerais, Barramentos, instalações vinculadas e demais instalações necessárias às funções de medição, supervisão, proteção, comando, controle, telecomunicação, administração e apoio; e VII - Instalações de Transmissão de Interesse Exclusivo de Centrais de Geração para Conexão Compartilhada - ICG compostas pelo Transformador 230/69 kV, 150 MVA na Subestação Touros, pelo Transformador 230/69 kV, 100 MVA na Subestação Mossoró IV, respectivas Conexões de Transformadores, Interligação de Barramentos, Módulo Geral 69 kV, Barramentos, Transformador de Aterramento, instalações vinculadas e demais instalações necessárias às funções de medição (inclusive de faturamento), supervisão, proteção, comando, controle, telecomunicação, administração e apoio, discriminados no Anexo da Portaria MME n~~º~~ 51, de 06 de fevereiro de 2015, cujo prazo estimado para execução da obra é de 24 (vinte e quatro) meses.
 

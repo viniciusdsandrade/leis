@@ -42,9 +42,9 @@ Dispõe sobre a produção e a comercialização de queijos e outros produtos l�
 
 **IX -** padrão de identidade: conjunto de parâmetros que permite identificar um produto de origem animal quanto à sua natureza, à sua característica sensorial, à sua composição, ao seu tipo de processamento e ao seu modo de apresentação, a serem fixados por meio de Regulamento Técnico de Identidade e Qualidade;
 
-**X -** Regulamento Técnico de Identidade e Qualidade – RTIQ: Ato normativo com o objetivo de fixar a identidade e as características mínimas de qualidade que os produtos de origem animal devem atender. Os RTIQs contemplarão a definição dos produtos, sua tecnologia de obtenção, os ingredientes autorizados, e, no que couber, os parâmetros microbiológicos, físico- químicos, requisitos de rotulagem e outros julgados necessários. Em se tratando de queijos artesanais os RTIQs deverão ser elaborados por equipes multidisciplinares;
+**X -** Regulamento Técnico de Identidade e Qualidade – RTIQ: Ato normativo com o objetivo de fixar a identidade e as características mínimas de qualidade que os produtos de origem animal devem atender. Os RTIQs contemplarão a definição dos produtos, sua tecnologia de obtenção, os ingredientes autorizados, e, no que couber, os parâmetros microbiológicos, físico-químicos, requisitos de rotulagem e outros julgados necessários. Em se tratando de queijos artesanais os RTIQs deverão ser elaborados por equipes multidisciplinares;
 
-**XI -** Boas Práticas de Fabricação – BPF: Condições e procedimentos higiênico- sanitários e operacionais sistematizados, aplicados em todo o fluxo de produção, com o objetivo de garantir a inocuidade, a identidade, a qualidade e a integridade dos produtos de origem animal;
+**XI -** Boas Práticas de Fabricação – BPF: Condições e procedimentos higiênico-sanitários e operacionais sistematizados, aplicados em todo o fluxo de produção, com o objetivo de garantir a inocuidade, a identidade, a qualidade e a integridade dos produtos de origem animal;
 
 #### CAPÍTULO II — DA PRODUÇÃO DO QUEIJO E OUTROS PRODUTOS ARTESANAIS
 
@@ -68,7 +68,7 @@ Dispõe sobre a produção e a comercialização de queijos e outros produtos l�
 
 **§ 2**º - É permitida a realização do processo de maturação do queijo em ambiente climatizado ou em temperatura ambiente, desde que, sejam comprovadas as características que o queijo se propõe.
 
-**§ 3**º - É permitida a realização do processo de maturação do queijo em tábuas de madeira previamente tratadas, mantidas devidamente limpas e higienizadas, observando- se as características formadas por biofilme para a proteção da maturação.
+**§ 3**º - É permitida a realização do processo de maturação do queijo em tábuas de madeira previamente tratadas, mantidas devidamente limpas e higienizadas, observando-se as características formadas por biofilme para a proteção da maturação.
 
 **§ 4**º - É permitida a mistura de leite de espécies animais diferentes, desde que conste na denominação de venda do produto e seja informada na rotulagem a porcentagem do leite de cada espécie.
 
@@ -281,7 +281,7 @@ II – é obrigatório o uso de uniformes, gorros, calçados próprios e limpos 
 
 **III -** suspensão das atividades do estabelecimento, quando as mesmas causarem risco ou ameaça de natureza higiênico-sanitária, ou no caso de o proprietário dificultar a ação fiscalizatória, ou se houver reincidência dos casos referidos nos incisos I e/ou II deste artigo;
 
-**IV -** interdição total ou parcial do estabelecimento, na hipótese de adulteração ou falsificação de produto ou de inexistência de condições higiênico- sanitárias;
+**IV -** interdição total ou parcial do estabelecimento, na hipótese de adulteração ou falsificação de produto ou de inexistência de condições higiênico-sanitárias;
 
 **V -** cancelamento do registro, quando o motivo da interdição, prevista no inciso IV deste artigo, não for sanado.
 

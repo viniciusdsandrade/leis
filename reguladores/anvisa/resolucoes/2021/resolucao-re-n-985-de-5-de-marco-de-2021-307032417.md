@@ -383,7 +383,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.406918/2012-51 / 7363967</p>
   <p class="dou-paragraph" >7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 0654411218</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >nardin e ferreira ltda- me / 17.369.952/0001-80</p>
+  <p class="dou-paragraph" >nardin e ferreira ltda-me / 17.369.952/0001-80</p>
   <p class="dou-paragraph" >25351.357694/2017-51 / 7528321</p>
   <p class="dou-paragraph" >7111 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - AMPLIAÇÃO DE ATIVIDADES / 0706676217</p>
   <p class="dou-paragraph" >--------------------------------------</p>

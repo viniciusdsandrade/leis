@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/51085"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/51085/51085_texto_integral.pdf"
 sha256_fonte: "3b9e28d7b38f9d50fda64794a33651f1689178cb343902dfef4ca2c385138517"
-sha256_texto: "6d2db54609c8b42b7917abcc7609175e9bb4fc75892d13fccee89a1e1a4a1123"
+sha256_texto: "b70158ef1e72bb0d56ef44bdd410ea7e9b11dbbc45dd9b1ffe7261267b8bd369"
 baixado_em: "2026-10-21"
 ---
 
@@ -269,7 +269,7 @@ poderão ser ressarcidos pelo Município, nos temos da legislação aplicável.
 
 **§ 1º** A estrutura organizacional da EFPC prevista no caput deste artigo, as formas de governança, controle e fiscalização e as demais normas exigidas pelo órgão regulador e fiscalizador para o seu funcionamento serão disciplinadas em lei municipal específica.
 
-**§ 2º** O Camprev fica autorizado a promover os estudos pertinentes à prévia análise da viabilidade econômico- financeira para a constituição da EFPC prevista no caput deste artigo, observando-se o disposto no parágrafo único do art. 19 desta Lei Complementar.
+**§ 2º** O Camprev fica autorizado a promover os estudos pertinentes à prévia análise da viabilidade econômico-financeira para a constituição da EFPC prevista no caput deste artigo, observando-se o disposto no parágrafo único do art. 19 desta Lei Complementar.
 
 **Art. 21.** Fica o Poder Executivo municipal autorizado a proceder às alterações orçamentárias que se fizerem necessárias em decorrência desta Lei Complementar.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA outubro de 1961
 
-LEI N. 2.499 de 23 de Autoriza o Governo do Estado a abrir o credito especia, de de .;. 500.000,00, para construçao do pre- dio da Coletoria Estadual de Ibiara.
+LEI N. 2.499 de 23 de Autoriza o Governo do Estado a abrir o credito especia, de de .;. 500.000,00, para construçao do predio da Coletoria Estadual de Ibiara.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo do Estado decreta e eu sanciono a seguinte Iei:
 

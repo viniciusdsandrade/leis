@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.imbau.pr.leg.br/norma/456"
 fonte_texto: "https://sapl.imbau.pr.leg.br/media/sapl/public/normajuridica/2018/456/1_lei_organica_do_municipio_de_imbau.pdf"
 sha256_fonte: "3f13eb0c3acc19cc597fc8caf146066f72847b8b07858cadcaa3d3f60217d723"
-sha256_texto: "86ef6c62f95ccf0702f4f116a798a9aeff62d440d1272443a88b8ccd3da08937"
+sha256_texto: "11d7fe94f86d65e18c80ba74538c953c019db9a1d388e815d07420657b9b2c6c"
 baixado_em: "2026-10-15"
 ---
 
@@ -651,7 +651,7 @@ XXIV - decidir sobre a perda de mandato de Prefeito, Vice-Prefeito e Vereador, p
 
 **§ 1º** - A renúncia de Prefeito ou de Vice-Prefeito submetido a processo de cassação de mandato terá seus efeitos suspensos até as deliberações finais do referido processo.
 
-**§ 2º** - Independentemente da convocação a que se refere o inciso XIII, poderá qualquer autoridade municipal prestar esclarecimentos ou solicitar providências legislativas em hora e dia designados pela Câmara para ouvi- la.
+**§ 2º** - Independentemente da convocação a que se refere o inciso XIII, poderá qualquer autoridade municipal prestar esclarecimentos ou solicitar providências legislativas em hora e dia designados pela Câmara para ouvi-la.
 
 **§ 3º** - É fixado em quinze dias, prorrogável por igual período, desde que solicitado e devidamente justificado, o prazo para que os pedidos de informação de que trata o inciso XIV deste artigo sejam atendidos, importando em infração político-administrativa do Prefeito a informação falsa, a recusa ou o não-cumprimento do prazo.
 
@@ -1211,7 +1211,7 @@ II - inquérito, que compreende Instrução, Defesa e Parecer Final;
 
 III – julgamento final.
 
-**Art. 57-C** - O julgamento das contas, acompanhadas do parecer prévio do Tribunal de Contas do Estado, far- se-á no prazo máximo de 120 (cento e vinte) dias, a contar do recebimento do parecer pelo Presidente da Câmara, não correndo este prazo durante o recesso da Câmara. (AC)
+**Art. 57-C** - O julgamento das contas, acompanhadas do parecer prévio do Tribunal de Contas do Estado, far-se-á no prazo máximo de 120 (cento e vinte) dias, a contar do recebimento do parecer pelo Presidente da Câmara, não correndo este prazo durante o recesso da Câmara. (AC)
 
 **Art. 57-D** - É nulo o julgamento das contas do Prefeito Municipal pela Câmara Municipal, quando o Tribunal de Contas não haja exarado parecer prévio. (AC)
 
@@ -1717,7 +1717,7 @@ c) a de dois cargos privativos de profissionais de saúde, com profissões regul
 
 XVIII – a proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias e sociedades controladas, direta ou indiretamente, pelo poder público;
 
-XIX – os vencimentos dos servidores municipais devem ser pagos até o último dia do mês vencido, corrigindo- se os seus valores se tal prazo for ultrapassado;
+XIX – os vencimentos dos servidores municipais devem ser pagos até o último dia do mês vencido, corrigindo-se os seus valores se tal prazo for ultrapassado;
 
 XX – somente a lei poderá instituir vantagens de qualquer natureza aos servidores públicos municipais;
 

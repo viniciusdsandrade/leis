@@ -703,7 +703,7 @@ XXIX - Autorizar o afastamento, do Estado, de Magistrados e servidores da Justi�
 
 XXX - Proceder à convocação de Juiz de Direito da Capital, para completar o quorum de julgamento, quando por suspeição ou impedimento dos integrantes do Tribunal, não for possível a substituição na forma prevista neste Código.
 
-XXXI - Admitir ou rejeitar os recursos para as instâncias superiores federais, processá- los na forma da Lei e decidir as questões que suscitarem;
+XXXI - Admitir ou rejeitar os recursos para as instâncias superiores federais, processá-los na forma da Lei e decidir as questões que suscitarem;
 
 XXXII - Prestar as informações às instâncias superiores federais, quando requisitadas;
 
@@ -2033,7 +2033,7 @@ IV - Quaisquer outras informações idôneas.
 
 §2o. Os Juízes Substitutos de Carreira não poderão perder o cargo senão por deliberação do Tribunal de Justiça, tomada pelo voto de dois terços (2/3) de seus membros efetivos.
 
-§3o. Afastado o Juiz do exercício do cargo, na forma do parágrafo anterior, e decidindo- se pelo não vitaliciamento, a exoneração caberá ao Presidente do Tribunal, ainda que a decisão seja proferida após o biênio.
+§3o. Afastado o Juiz do exercício do cargo, na forma do parágrafo anterior, e decidindo-se pelo não vitaliciamento, a exoneração caberá ao Presidente do Tribunal, ainda que a decisão seja proferida após o biênio.
 
 **Art. 190** - Antes de decorrido o biênio, necessário à aquisição da vitaliciedade, desde que seja apresentada proposta pelo Tribunal ao seu Presidente, para exoneração do Juiz Substituto, este ficará afastado de suas funções e perderá o direito à vitaliciedade ainda que o ato de exoneração seja assinado após o decurso daquele período.
 
@@ -3031,7 +3031,7 @@ III - Quando se tratar de falta punível com as sanções da alínea “e” do 
 
 §2o. Achando-se o indiciado ausente do lugar em que se realiza o processo, será ele citado pelo meio mais rápido, juntando-se aos autos o comprovante da citação.
 
-§3o. Não sendo encontrado o indiciado, ou ignorando-se o seu paradeiro, a citação far- se-á por edital, com o prazo de quinze (15) dias, publicado por três vezes seguidas, no Diário da Justiça.
+§3o. Não sendo encontrado o indiciado, ou ignorando-se o seu paradeiro, a citação far-se-á por edital, com o prazo de quinze (15) dias, publicado por três vezes seguidas, no Diário da Justiça.
 
 §4o. O prazo, a que se refere o parágrafo anterior, será contado da primeira publicação, certificando o secretário, no processo, as datas em que as publicações foram feitas.
 

@@ -23,11 +23,11 @@ ESTADO DE RONDONIA D.O. n° uC I ;' n ASSEMBLÉIA LEGISLATIVA
 
 DECRETO LEGISLA TIVO N° 126 DE 15 DE DEZEMBRO DE 1995.
 
-Susta dispositivos do Decreto Gover- namental n° 7239, de 29 de novembro de 1995
+Susta dispositivos do Decreto Governamental n° 7239, de 29 de novembro de 1995
 
-A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔ- NIA, decreta:
+A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, decreta:
 
-Faço saber que a Assembléia Legislativa decretou, nos termos do inci- so XIX do Art. 29 da Constituição Estadual e eu promulgo o seguinte Decreto Legislativo:
+Faço saber que a Assembléia Legislativa decretou, nos termos do inciso XIX do Art. 29 da Constituição Estadual e eu promulgo o seguinte Decreto Legislativo:
 
 **Art. 1°** - Ficam su tados os efeitos do § 1°, do Art. 1° e inciso VIII, do Art. 2° do Decreto Governamental nO 39, de 29 de novembro de 1995.
 

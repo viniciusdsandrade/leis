@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139133
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139133/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139133"
-sha256_texto: "f09ad10403b56cadcf6f95e425c8e787e804ab75e1b67bbfbf94673560726ea9"
+sha256_texto: "2a4b8b5f1be5baa621a480154bfdca1ee7c038852e67f4fa1c8465353cc7d2f9"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 199, de 3 de julho de 2024
@@ -86,7 +86,7 @@ INDAGA a CONSULENTE se é correto seu entendimento no sentido de enquadrar os re
 
 FUNDAMENTOS
 
-13. O procedimento de consulta é disciplinado nos arts. 46 a 53 do Decreto nº 70.235, de 1972 e nos arts. 48 a 50 da Lei nº 9.430, de 1996. Sua regulamentação em âmbito federal encontra- se no Decreto nº 7.574, de 2011 e na Instrução Normativa RFB nº 2.058, de 2021. A consulta fiscal tem por finalidade dirimir dúvidas sobre a interpretação de dispositivos da legislação tributária
+13. O procedimento de consulta é disciplinado nos arts. 46 a 53 do Decreto nº 70.235, de 1972 e nos arts. 48 a 50 da Lei nº 9.430, de 1996. Sua regulamentação em âmbito federal encontra-se no Decreto nº 7.574, de 2011 e na Instrução Normativa RFB nº 2.058, de 2021. A consulta fiscal tem por finalidade dirimir dúvidas sobre a interpretação de dispositivos da legislação tributária
 
 federal aplicável à luz de um caso concreto. Por esse motivo, as soluções de consulta não convalidam ou invalidam as afirmativas do consulente. Sua eficácia pressupõe a conformidade entre a narrativa apresentada e a realidade fática. 14. O art. 1.368-C do Código Civil, que trata dos fundos de investimento, dispõe:
 

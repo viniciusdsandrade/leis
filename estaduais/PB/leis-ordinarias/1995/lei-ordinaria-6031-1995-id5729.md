@@ -21,11 +21,11 @@ AUTORIZA A ABERTURA DE CR~DITO ESPECIAL AO ORÇAMENTO VIGENTE E DÃ OUTRAS PROVI
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-Art. lQ - Fica autorizada a abertura de Crédito Es- pecial, no valor de R$ 44.200.000,00 no orçamento da unidade 30000 - Encargos Gerais do Estado - 30102 - Recursos sob a super- visão da Secretaria das Finanças, destinado à amortização e encar gos da Dívida Interna oriunda do lançamento de Letras Financeiras do Estado da Paraíba - LFTPB.
+Art. lQ - Fica autorizada a abertura de Crédito Especial, no valor de R$ 44.200.000,00 no orçamento da unidade 30000 - Encargos Gerais do Estado - 30102 - Recursos sob a supervisão da Secretaria das Finanças, destinado à amortização e encar gos da Dívida Interna oriunda do lançamento de Letras Financeiras do Estado da Paraíba - LFTPB.
 
 Art. 2Q - Os recursos, no total ou parcialmente, p~
 
-ra cobertura de crédito especial autorizado nesta Lei, são oriun- dos de operação de crédito relativa à colocação, no mercado, de Letras Financeiras do Tesouro da Paraíba - LFTPB, e/ou de outras fontes admitidas na legislação pertinente.
+ra cobertura de crédito especial autorizado nesta Lei, são oriundos de operação de crédito relativa à colocação, no mercado, de Letras Financeiras do Tesouro da Paraíba - LFTPB, e/ou de outras fontes admitidas na legislação pertinente.
 
 Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.arinos.mg.leg.br/norma/3884"
 fonte_texto: "https://sapl.arinos.mg.leg.br/media/sapl/public/normajuridica/2017/3884/3884_texto_integral.pdf"
 sha256_fonte: "7fa31ed80f3bdffffbfb4017f018a53c3694d87abd3ab034a27a7df3fab59110"
-sha256_texto: "1249dd9b9f657d061599cbf27b012130baae9ae68e236552397a746ecc3015c8"
+sha256_texto: "a0cc0c54f42feab0f0e4319de970cc9a264cad9f0e6e7aace000d6de9d7974cf"
 baixado_em: "2026-10-16"
 ---
 
@@ -877,9 +877,9 @@ DO PREFEITO E DO VICE-PREFEITO
 
 **Parágrafo único.** A recusa do Presidente da Câmara em assumir o mandato de Prefeito implicará a perda do cargo que ocupa na Mesa da Câmara.
 
-**Art. 76.** O Prefeito não poderá, sem licença da Câmara Municipal, ausentar- se do Município por período superior a 15 (quinze) dias, sob pena de perda do mandato.
+**Art. 76.** O Prefeito não poderá, sem licença da Câmara Municipal, ausentar-se do Município por período superior a 15 (quinze) dias, sob pena de perda do mandato.
 
-**Parágrafo único.** As ausências por período inferior a 15 (quinze) dias, dar- se-ão exclusivamente para tratar de assuntos de interesse do município.
+**Parágrafo único.** As ausências por período inferior a 15 (quinze) dias, dar-se-ão exclusivamente para tratar de assuntos de interesse do município.
 
 **Art. 77.** O Prefeito poderá licenciar-se:
 
@@ -919,7 +919,7 @@ III - tiver suspensos os direitos políticos.
 
 Lei Federal.
 
-**Parágrafo único.** O Prefeito será julgado pela prática de infrações político- administrativas perante a Câmara Municipal.
+**Parágrafo único.** O Prefeito será julgado pela prática de infrações político-administrativas perante a Câmara Municipal.
 
 **Art. 82.** Até trinta dias antes do fim do mandato, o Prefeito deverá preparar, para entrega ao sucessor e para publicação imediata, relatório da situação geral da Administração municipal, que conterá, entre outras, informações atualizadas sobre:
 
@@ -2061,7 +2061,7 @@ VII - auxílio financeiro ao educando matriculado em estabelecimento superior de
 
 **Art. 212.** O Município aplicará, anualmente, no mínimo, 25% (vinte e cinco por cento) da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino fundamental e da educação infantil, nos termos do art. 212, parágrafo 5º, da Constituição da República.
 
-**§ 1º.** O Município desenvolverá planos e diligenciará para o recebimento e aplicação dos recursos adicionais, provenientes da contribuição social e do salário- educação de que trata o artigo 212, parágrafo 5º, assim como de outros recursos, conforme o artigo 211, § 5º, da Constituição da República.
+**§ 1º.** O Município desenvolverá planos e diligenciará para o recebimento e aplicação dos recursos adicionais, provenientes da contribuição social e do salário-educação de que trata o artigo 212, parágrafo 5º, assim como de outros recursos, conforme o artigo 211, § 5º, da Constituição da República.
 
 **§ 2º.** O atendimento ao educando se dará também através de programas de transportes, alimentação e assistência à saúde, nos termos dos arts. 208, VII, e 212, § 4º, da Constituição da República.
 
@@ -2285,7 +2285,7 @@ III - o uso racional e responsável dos recursos hídricos para quaisquer finali
 
 IV - a criação e manutenção de áreas de especial interesse histórico, urbanístico, social, ambiental, arquitetônico, paisagístico, cultural, turístico, esportivo e de utilização pública, de acordo com a sua localização e características;
 
-V - ações precipuamente dirigidas às moradias coletivas, objetivando dotá- las de condições adequadas de segurança e salubridade; e
+V - ações precipuamente dirigidas às moradias coletivas, objetivando dotá-las de condições adequadas de segurança e salubridade; e
 
 VI - o combate a todas as formas de poluição ambiental, inclusive a sonora e nos locais de trabalho.
 

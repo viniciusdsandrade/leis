@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.158, de 16 de março de 19 55 Abre, pela secretaria do In terior e Segurança Publica; c crédito especial de ......... 90.000,00 (noventa mil cruzei- ros), destinado a execução da
+LEI N. 1.158, de 16 de março de 19 55 Abre, pela secretaria do In terior e Segurança Publica; c crédito especial de ......... 90.000,00 (noventa mil cruzeiros), destinado a execução da
 
 Lei n° 1.075, de 12-11-1954.
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1ª - Fica aberto pela Secretaria do Inte rior e Segurança Pública, o crédito especial de @$ 90.000,00 (noven ta mil cruzeiros), destinado ao pagamento dos vencimentos do Dele- gado Bspecial de Vigilância Geral e Costumes, cargo criado pela Lel n° 1.075, de 12 de novembro de 1954, e despesas sob a rubricaạD1- ligências Civis e Militares" da Delegacia a seu cargo, durante exercicio do corrente ano.
+Art. 1ª - Fica aberto pela Secretaria do Inte rior e Segurança Pública, o crédito especial de @$ 90.000,00 (noven ta mil cruzeiros), destinado ao pagamento dos vencimentos do Delegado Bspecial de Vigilância Geral e Costumes, cargo criado pela Lel n° 1.075, de 12 de novembro de 1954, e despesas sob a rubricaạD1- ligências Civis e Militares" da Delegacia a seu cargo, durante exercicio do corrente ano.
 
 **Art. 20** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 16 de março de 1955, 678 da Proclamação da República. Paris ana p
 

@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 29 de
 
-LEI N.° 4.763 de 19 85 novembro Dá denominação a Escola Estadual de 19 Grau D. Fernandes Gomes dos San - tos, ora em construção na cidade de Pa- tos.
+LEI N.° 4.763 de 19 85 novembro Dá denominação a Escola Estadual de 19 Grau D. Fernandes Gomes dos San - tos, ora em construção na cidade de Patos.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - A Escola Estadual de 19 Grau ora em constru ção na cidade de Patos, sera denominada de D. Fernandes Gomes dos Santos.
 
-**Art. 2º** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 29 de novembro de 1985; 979 da Proclamação da República. Atachuma JOSÉ CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO José Loureiro Lopes Secretário da Educação
+**Art. 2º** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de novembro de 1985; 979 da Proclamação da República. Atachuma JOSÉ CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCICIO José Loureiro Lopes Secretário da Educação
 
 FUBLIC -CO NO D. OFICIAL DESTA DATA 11 031/2 / 1985 SERETARIA DO GOVERNO

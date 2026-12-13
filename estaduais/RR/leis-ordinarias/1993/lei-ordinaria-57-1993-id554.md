@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assem bléia Legislativa do
 
 **Art. 12** - Fica o Poder Executivo autorizado a abrir crédi tos suplementares a Lei Orçamentária Anual do Estado de Roraima (Lei na 032, de 31.12.92) até o limite de Cr$ 1.114.000.000,00 (UM BILHÃO, CENTO E QUATORZE MILHÕES DE CRUZEIROS REAIS) para atender a programa ção constante de ANEXO I, nos valores ali indicados. I
 
-Art. 2S - Os recursos necessários ao atendimento dos cre- ditos autorizados nos artigos anteriores correrão à conta do previs- to no Art. 43, II e III da Lei na 4.320, de 17.03.64.
+Art. 2S - Os recursos necessários ao atendimento dos creditos autorizados nos artigos anteriores correrão à conta do previsto no Art. 43, II e III da Lei na 4.320, de 17.03.64.
 
 **Art. 32** - Esta lei entrará em vigor na data de sua publi\_ cação.
 

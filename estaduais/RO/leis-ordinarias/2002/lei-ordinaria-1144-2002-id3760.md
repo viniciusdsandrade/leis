@@ -25,7 +25,7 @@ Art. Io Esta Lei, com fundamento na Lei Federal n° 9985 dejulho de 2000 e artig
 
 k Art. 2o Para os fins previstos nesta Lei, entende-se por: yfcf W\*
 
-I - unidade de conservação: espaço territorial e seus recursos ambientais, incluindo as águas jurisdi- cionais, com características naturais relevantes, legalmente instituído pelo Poder Público, com objetivos e limites definidos, sob regime especial de administração, com garantias adequadas de proteção;
+I - unidade de conservação: espaço territorial e seus recursos ambientais, incluindo as águas jurisdicionais, com características naturais relevantes, legalmente instituído pelo Poder Público, com objetivos e limites definidos, sob regime especial de administração, com garantias adequadas de proteção;
 
 II - conservação da natureza: manejo do uso humano dos recursos ambientais, compreendendo a preservação, a manutenção, a utilização sustentável, a restauração e a recuperação do ambiente natural, para que possa produzir maior beneficio, em bases sustentáveis, às atuais gerações e às gerações futuras, garantindo a manutenção dos ecossistemas existentes e a sobrevivência dos seres vivos em geral;
 
@@ -279,7 +279,7 @@ VI - Reserva Particular do Patrimônio Natural - RPPN.
 
 § 2o Respeitados os limites constitucionais, podem ser estabelecidas normas e restrições para a utili zação deuma propriedade privada localizada em uma Área de Relevante Interesse Ecológico.
 
-**Art. 20.** A Reserva Particular do Patrimônio Natural Estadual é uma área privada, gravada com per- petuidade, com objetivo de conservar a diversidade biológica.
+**Art. 20.** A Reserva Particular do Patrimônio Natural Estadual é uma área privada, gravada com perpetuidade, com objetivo de conservar a diversidade biológica.
 
 § Io O gravame de que trata este artigo constará de termo de compromisso assinado perante o órgão ambiental, que verificará a existência de interesse público e fiscalização do uso da área, e será averbado à margem da inscrição no Registro Público de4móveis.
 
@@ -301,7 +301,7 @@ II - a visitação pública com fins turísticos, recreativos e educacionais.
 
 § 4o A unidade de conservação do grupo de Uso Sustentável pode ser transformada total ou parci almente em unidades do grupo de Proteção Integral, por instrumento normativo do mesmo nível hierár quico ao que criou a unidade, desde que obedecidos os procedimentos de consulta estabelecidos no § Io deste artigo.
 
-§ 5o A ampliação dos limites de uma unidade de conservação, sem modificação dos seus limites o- riginais, exceto pelo acréscimo proposto, pode ser feita por instrumento normativo do mesmo nível hie rárquico ao que criou a unidade, desde que obedecidos os procedimentos de consulta estabelecidos no ^ § Io deste artigo.
+§ 5o A ampliação dos limites de uma unidade de conservação, sem modificação dos seus limites originais, exceto pelo acréscimo proposto, pode ser feita por instrumento normativo do mesmo nível hie rárquico ao que criou a unidade, desde que obedecidos os procedimentos de consulta estabelecidos no ^ § Io deste artigo.
 
 § 6o A desafetação ou redução dos limites de uma unidade de conservação só pode ser feita median te lei específica, e obrigatoriamente precedida de estudostécnicos que justifiquem o ato.
 
@@ -335,7 +335,7 @@ III - demais normas estabelecidas na legislação, no plano de manejo da unidade
 
 § 3o As unidades que têm outro tipo de instrumento de planejamento e ou normatização, os mesmos devem ser integrados ao plano de manejo da área.
 
-§ 4o O plano de desenvolvimento e plano de utilização das Reservas Extrativistas anteriormente e- laborados e aprovados deverão ser considerados e incorporados ao plano de manejo da unidade.
+§ 4o O plano de desenvolvimento e plano de utilização das Reservas Extrativistas anteriormente elaborados e aprovados deverão ser considerados e incorporados ao plano de manejo da unidade.
 
 § 5o O plano de manejo será elaborado no prazo de 5 (cinco) anos, a partir da data da sua criação, e revisado no máximo a cada 10 (dez) anos.
 

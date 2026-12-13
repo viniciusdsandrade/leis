@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/54159"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/54159/54159_texto_integral.pdf"
 sha256_fonte: "1e5ace7f1391333c09df552a83b716446a1932fbfec00534121004062551129a"
-sha256_texto: "94aa2c84645d33d857b15f91d9304dbe4a0c74f5a9a316969bba2c370d7eef63"
+sha256_texto: "d0a74d9a9345e96184e04f6b1933aa260bc0520ab4ba989bdbea48cb36662985"
 baixado_em: "2026-10-21"
 ---
 
@@ -329,13 +329,13 @@ d) execução, no todo ou em parte, do cronograma físico de serviços e implant
 
 - executar o monitoramento de toda a extensão territorial norte do município para evitar o surgimento e a consolidação de novos núcleos urbanos informais, bem como o adensamento dos núcleos urbanos informais existentes;
 
-- elaborar e expedir notificação administrativa visando à desocupação de área pública municipal quando constatada a sua ocupação irregular, identificando- se o responsável;
+- elaborar e expedir notificação administrativa visando à desocupação de área pública municipal quando constatada a sua ocupação irregular, identificando-se o responsável;
 
-- elaborar e expedir notificação administrativa visando à paralisação de qualquer obra irregular identificada em área pública municipal, identificando- se o responsável;
+- elaborar e expedir notificação administrativa visando à paralisação de qualquer obra irregular identificada em área pública municipal, identificando-se o responsável;
 
 - elaborar relatório técnico a fim de instruir ação demolitória de construções irregulares erigidas sobre área pública municipal, observada a legislação em vigor;
 
-- elaborar e expedir notificação administrativa ao proprietário de área particular quando constatada a sua ocupação irregular, identificando- se o responsável, para que este adote as medidas administrativas e judiciais cabíveis;
+- elaborar e expedir notificação administrativa ao proprietário de área particular quando constatada a sua ocupação irregular, identificando-se o responsável, para que este adote as medidas administrativas e judiciais cabíveis;
 
 - realizar o procedimento de selagem, com apoio das demais unidades da Secretaria Municipal de Habitação, dos núcleos urbanos informais;
 
@@ -349,13 +349,13 @@ d) execução, no todo ou em parte, do cronograma físico de serviços e implant
 
 - executar o monitoramento de toda extensão territorial leste do município para evitar o surgimento e a consolidação de novos núcleos urbanos informais, bem como o adensamento dos núcleos urbanos informais existentes;
 
-- elaborar e expedir notificação administrativa visando à desocupação de área pública municipal quando constatada a sua ocupação irregular, identificando- se o responsável;
+- elaborar e expedir notificação administrativa visando à desocupação de área pública municipal quando constatada a sua ocupação irregular, identificando-se o responsável;
 
-- elaborar e expedir notificação administrativa visando à paralisação de qualquer obra irregular identificada em área pública municipal, identificando- se o responsável;
+- elaborar e expedir notificação administrativa visando à paralisação de qualquer obra irregular identificada em área pública municipal, identificando-se o responsável;
 
 - elaborar relatório técnico a fim de instruir ação demolitória de construções irregulares erigidas sobre área pública municipal, observada a legislação em vigor;
 
-- elaborar e expedir notificação administrativa ao proprietário de área particular quando constatada a sua ocupação irregular, identificando- se o responsável, para que este adote as medidas administrativas e judiciais cabíveis;
+- elaborar e expedir notificação administrativa ao proprietário de área particular quando constatada a sua ocupação irregular, identificando-se o responsável, para que este adote as medidas administrativas e judiciais cabíveis;
 
 - realizar o procedimento de selagem, com apoio das demais unidades da Secretaria Municipal de Habitação, dos núcleos urbanos informais;
 
@@ -369,13 +369,13 @@ d) execução, no todo ou em parte, do cronograma físico de serviços e implant
 
 - executar o monitoramento de toda a extensão territorial noroeste do município para evitar o surgimento e a consolidação de novos núcleos urbanos informais, bem como o adensamento dos núcleos urbanos informais existentes;
 
-- elaborar e expedir notificação administrativa visando à desocupação de área pública municipal quando constatada a sua ocupação irregular, identificando- se o responsável;
+- elaborar e expedir notificação administrativa visando à desocupação de área pública municipal quando constatada a sua ocupação irregular, identificando-se o responsável;
 
-- elaborar e expedir notificação administrativa visando à paralisação de qualquer obra irregular identificada em área pública municipal, identificando- se o responsável;
+- elaborar e expedir notificação administrativa visando à paralisação de qualquer obra irregular identificada em área pública municipal, identificando-se o responsável;
 
 - elaborar relatório técnico a fim de instruir ação demolitória de construções irregulares erigidas sobre área pública municipal, observada a legislação em vigor;
 
-- elaborar e expedir notificação administrativa ao proprietário de área particular quando constatada a sua ocupação irregular, identificando- se o responsável, para que este adote as medidas administrativas e judiciais cabíveis;
+- elaborar e expedir notificação administrativa ao proprietário de área particular quando constatada a sua ocupação irregular, identificando-se o responsável, para que este adote as medidas administrativas e judiciais cabíveis;
 
 - realizar o procedimento de selagem, com apoio das demais unidades da Secretaria Municipal de Habitação, dos núcleos urbanos informais;
 
@@ -389,13 +389,13 @@ d) execução, no todo ou em parte, do cronograma físico de serviços e implant
 
 - executar o monitoramento de toda a extensão territorial sudoeste do município para evitar o surgimento e a consolidação de novos núcleos urbanos informais, bem como o adensamento dos núcleos urbanos informais existentes;
 
-- elaborar e expedir notificação administrativa visando à desocupação de área pública municipal quando constatada a sua ocupação irregular, identificando- se o responsável;
+- elaborar e expedir notificação administrativa visando à desocupação de área pública municipal quando constatada a sua ocupação irregular, identificando-se o responsável;
 
-- elaborar e expedir notificação administrativa visando à paralisação de qualquer obra irregular identificada em área pública municipal, identificando- se o responsável;
+- elaborar e expedir notificação administrativa visando à paralisação de qualquer obra irregular identificada em área pública municipal, identificando-se o responsável;
 
 - elaborar relatório técnico a fim de instruir ação demolitória de construções irregulares erigidas sobre a área pública municipal, observada a legislação em vigor;
 
-- elaborar e expedir notificação administrativa ao proprietário de área particular quando constatada a sua ocupação irregular, identificando- se o responsável, para que este adote as medidas administrativas e judiciais cabíveis;
+- elaborar e expedir notificação administrativa ao proprietário de área particular quando constatada a sua ocupação irregular, identificando-se o responsável, para que este adote as medidas administrativas e judiciais cabíveis;
 
 - realizar o procedimento de selagem, com apoio das demais unidades da Secretaria Municipal de Habitação, dos núcleos urbanos informais;
 
@@ -409,13 +409,13 @@ d) execução, no todo ou em parte, do cronograma físico de serviços e implant
 
 - executar o monitoramento de toda a extensão territorial sul do município para evitar o surgimento e a consolidação de novos núcleos urbanos informais, bem como o adensamento dos núcleos urbanos informais existentes;
 
-- elaborar e expedir notificação administrativa visando à desocupação de área pública municipal quando constatada a sua ocupação irregular, identificando- se o responsável;
+- elaborar e expedir notificação administrativa visando à desocupação de área pública municipal quando constatada a sua ocupação irregular, identificando-se o responsável;
 
-- elaborar e expedir notificação administrativa visando à paralisação de qualquer obra irregular identificada em área pública municipal, identificando- se o responsável;
+- elaborar e expedir notificação administrativa visando à paralisação de qualquer obra irregular identificada em área pública municipal, identificando-se o responsável;
 
 - elaborar relatório técnico a fim de instruir ação demolitória de construções irregulares erigidas sobre a área pública municipal, observada a legislação em vigor;
 
-- elaborar e expedir notificação administrativa ao proprietário de área particular quando constatada a sua ocupação irregular, identificando- se o responsável para que este adote as medidas administrativas e judiciais cabíveis;
+- elaborar e expedir notificação administrativa ao proprietário de área particular quando constatada a sua ocupação irregular, identificando-se o responsável para que este adote as medidas administrativas e judiciais cabíveis;
 
 - realizar o procedimento de selagem, com apoio das demais unidades da Secretaria Municipal de Habitação, dos núcleos urbanos informais;
 

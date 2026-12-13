@@ -21,9 +21,9 @@ DISPÕE sobre o Quadro Permanente de Pessoal do Conselho de Contas dos Municípi
 
 **Art. 1º** - O Quadro Permanente de Pessoal do Conselho de Contas dos Municípios fica estruturado na forma dos
 
-Anexos I e II compreendendo respectivamente os cargos e funções de con-fiança e os cargos de provimento efetivo.
+Anexos I e II compreendendo respectivamente os cargos e funções de confiança e os cargos de provimento efetivo.
 
-Parágrafo Único - O Quadro de que trata este artigo será regido pelo Estatuto dos Funcionários Públicos Civis do Es-tado e normas regulamentares com os vencimentos fixados no Anexo III desta Lei.
+Parágrafo Único - O Quadro de que trata este artigo será regido pelo Estatuto dos Funcionários Públicos Civis do Estado e normas regulamentares com os vencimentos fixados no Anexo III desta Lei.
 
 **Art. 2º** - Respeitados os requisitos de qualificação mínima estabelecidos no Anexo IV, os atuais servidores estatutá -rios do Conselho de Contas serão reclassificados nos cargos constantes do Anexo II desta Lei, através de ato do Presidente.
 
@@ -37,7 +37,7 @@ Parágrafo Único - O Quadro de que trata este artigo será regido pelo Estatuto
 
 **§ 5º** - Julgados os recursos interpostos e definida a situação de cada servidor, o Conselho Pleno editará Resolução revalidando a reclassificação ou retificando-a, total ou parcialmente, e declarando extintos os antigos cargos anteriormente ocupados pelos servidores reclassificados.
 
-**Art. 3º** - Concluídos os procedimentos previstos no artigo anterior, os servidores estaduais estatutários postos à disposição do Conselho de Contas poderão ser beneficiados com a reclassificação, nas vagas remanescentes, respeitadas as seguin-tes formalidades:
+**Art. 3º** - Concluídos os procedimentos previstos no artigo anterior, os servidores estaduais estatutários postos à disposição do Conselho de Contas poderão ser beneficiados com a reclassificação, nas vagas remanescentes, respeitadas as seguintes formalidades:
 
 I - Requerimento do servidor, protocolado nos 5 (cinco) dias seguintes à publicação do ato de que trata o § 5º do artigo 2º.
 
@@ -113,7 +113,7 @@ NÍVEL VENCIMENTO (Cr$ 1) 01 02 03 04 05 06 07 08 09 10 11 421.000 505.000 606.0
 
 REQUISITOS DE QUALIFICAÇÃO MÍNIMA
 
-CARGO QUALIFICAÇÃO INSPETOR DE CONTAS Escolaridade:Curso Superior completo nas áreas de Direito, Economia, Contabilidade ou Administração. TÉCNICO DE CONTROLE EXTERNO Escolaridade: Acadêmico de Curso Superior nas áreas de Direito, Economia, Contabilidade ou Administração. TÉCNICO ADMINISTRATIVO Escolaridade: Curso Superior Comple-to. ASSISTENTE TÉCNICO Escolaridade: Acadêmico de Curso Superior. BIBLIOTECÁRIO Escolaridade: Nível Superior em Biblioteconomia. ENGENHEIRO Escolaridade: Nível Superior em Engenharia. AUXILIAR DE CONTROLE EXTERNO Escolaridade: 2º Grau Completo. AUXILIAR ADMINISTRATIVO Escolaridade: 2º Grau Completo. Outras características:Curso de da-tilografia. AGENTE ADMINISTRATIVO Escolaridade: 1º Grau completo TAQUÍGRAFO REDATOR Escolaridade: 2º Grau Completo. Outras características: Curso de taquigrafia e de da-tilografia, e pratica comprovada de redação. MOTORISTA Habilitação profissional específica. AUXILIAR DE SERVIÇOS GERAIS Conhecimento ao nível de qualquer das quatro (4) primeiras séries do Ensino de Primeiro Grau.
+CARGO QUALIFICAÇÃO INSPETOR DE CONTAS Escolaridade:Curso Superior completo nas áreas de Direito, Economia, Contabilidade ou Administração. TÉCNICO DE CONTROLE EXTERNO Escolaridade: Acadêmico de Curso Superior nas áreas de Direito, Economia, Contabilidade ou Administração. TÉCNICO ADMINISTRATIVO Escolaridade: Curso Superior Completo. ASSISTENTE TÉCNICO Escolaridade: Acadêmico de Curso Superior. BIBLIOTECÁRIO Escolaridade: Nível Superior em Biblioteconomia. ENGENHEIRO Escolaridade: Nível Superior em Engenharia. AUXILIAR DE CONTROLE EXTERNO Escolaridade: 2º Grau Completo. AUXILIAR ADMINISTRATIVO Escolaridade: 2º Grau Completo. Outras características:Curso de da-tilografia. AGENTE ADMINISTRATIVO Escolaridade: 1º Grau completo TAQUÍGRAFO REDATOR Escolaridade: 2º Grau Completo. Outras características: Curso de taquigrafia e de da-tilografia, e pratica comprovada de redação. MOTORISTA Habilitação profissional específica. AUXILIAR DE SERVIÇOS GERAIS Conhecimento ao nível de qualquer das quatro (4) primeiras séries do Ensino de Primeiro Grau.
 
 ## ANEXO V
 

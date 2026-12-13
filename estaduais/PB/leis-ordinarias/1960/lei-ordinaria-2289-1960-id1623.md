@@ -21,7 +21,7 @@ LEI N. 2.289 de 17 de Dozembro de 19 60 Autoriza o Govêrno do Estado a abrir cr
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a a- brir o crédito especial de (r$ 500.000,00 (quinhentos mil cruzei ros) para construção da Casa "Padre Zé Coutinho".
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de (r$ 500.000,00 (quinhentos mil cruzei ros) para construção da Casa "Padre Zé Coutinho".
 
 **Art. 22** - O crédito a que se refere o artigo anteri or deverá ser pago em dois (2) exercícios.
 

@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151055
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151055/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "151055"
-sha256_texto: "acbbc7b6ad47c5945318d39ff02f07930080e2874f4ae9f67ca2adecfaac0420"
+sha256_texto: "2a4289ffcf6bb61cb6007acfe1622707f27c24836fdb20d013e391254b458603"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -137,7 +137,7 @@ Tema nº 1.254 de Repercussão Geral e cisão de regimes
 
 21. O entendimento vinculante firmado pelo STF no Tema nº 1.254 de Repercussão Geral3 é relevante para a compreensão do contexto, pois, ao tratar de situação análoga com enfoque previdenciário, serve de paradigma interpretativo. Nesse precedente, o STF definiu o alcance do art. 40 da Constituição Federal, estabelecendo uma distinção determinante que se aplica, por extensão lógica de razões, aos serventuários ingressantes antes da publicação da Lei nº 8.935, de 18 de novembro de 1994. A tese fixada é taxativa, com os grifos ora acrescidos:
 
-Somente os servidores públicos civis detentores de cargo efetivo (art. 40, CF, na redação dada pela EC 20/98) são vinculados ao regime próprio de previdência social, a excluir os estáveis nos termos do art. 19 do ADCT e os demais servidores admitidos sem concurso público, ressalvadas as aposentadorias e pensões já concedidas ou com requisitos já satisfeitos até a data da publicação da ata de julgamento destes embargos declaratórios. 22. Delimita-se, assim, o alcance da decisão que validou a relação jurídico-administrativa. Embora o STF tenha reconhecido a submissão desses agentes ao regime estatutário – assegurando- lhes o gozo de direitos funcionais típicos, como a estabilidade no serviço, licenças e vantagens temporais –, tal reconhecimento não implica, por si só, transposição do limite estabelecido pela Carta Magna quanto à seara previdenciária. A ausência de aprovação em concurso público e a consequente falta de efetividade no cargo configuram óbice intransponível para o ingresso e a permanência no RPPS, resultando na cisão do regime: administrativo-estatutário para fins laborais, mas vinculado ao RGPS para fins previdenciários.
+Somente os servidores públicos civis detentores de cargo efetivo (art. 40, CF, na redação dada pela EC 20/98) são vinculados ao regime próprio de previdência social, a excluir os estáveis nos termos do art. 19 do ADCT e os demais servidores admitidos sem concurso público, ressalvadas as aposentadorias e pensões já concedidas ou com requisitos já satisfeitos até a data da publicação da ata de julgamento destes embargos declaratórios. 22. Delimita-se, assim, o alcance da decisão que validou a relação jurídico-administrativa. Embora o STF tenha reconhecido a submissão desses agentes ao regime estatutário – assegurando-lhes o gozo de direitos funcionais típicos, como a estabilidade no serviço, licenças e vantagens temporais –, tal reconhecimento não implica, por si só, transposição do limite estabelecido pela Carta Magna quanto à seara previdenciária. A ausência de aprovação em concurso público e a consequente falta de efetividade no cargo configuram óbice intransponível para o ingresso e a permanência no RPPS, resultando na cisão do regime: administrativo-estatutário para fins laborais, mas vinculado ao RGPS para fins previdenciários.
 
 Solução de Consulta Cosit nº 9, de 8 de março de 2018, e Instruções Normativas
 

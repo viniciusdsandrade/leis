@@ -31,7 +31,7 @@ DECRETO LEGISLATIVO:
 
 Parágrafo Único - Ausentando-se do Estado, a serviço o Governador do Estado perceberá diárias no valor de 600 BTN’S mensal.
 
-**Art. 2º** - As despesas decorrentes da execução deste Decreto Legislativo correrão à conta das dotações próprias previs-tas no Orçamento.
+**Art. 2º** - As despesas decorrentes da execução deste Decreto Legislativo correrão à conta das dotações próprias previstas no Orçamento.
 
 **Art. 3º** - Revogam-se as disposições em contrário.
 

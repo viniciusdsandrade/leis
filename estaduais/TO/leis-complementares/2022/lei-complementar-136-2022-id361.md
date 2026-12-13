@@ -79,7 +79,7 @@ ANEXO III AO AUTÓGAFO DE LEI COMPLEMENTAR Nº 04, de 30 de março de 2022.
 
 Anexo Único da Lei nº 2.865, de 14 de maio de 2014 CARGO REQUISITOS ATRIBUIÇÕES REMUNERAÇÃO QUANT. Aos ocupantes dos TOTAL VENCIMENTO GRATIFICAÇÃO cargos descritos nesta (R$)
 
-Lei cumpre prestar a assistência técnico- jurídica necessária aos Graduação em Defensores Públicos e ciências jurídicas às demais Unidades Assessor e sociais, com da Defensoria, Técnico de diploma minutar petições,
+Lei cumpre prestar a assistência técnico-jurídica necessária aos Graduação em Defensores Públicos e ciências jurídicas às demais Unidades Assessor e sociais, com da Defensoria, Técnico de diploma minutar petições,
 
 Defensor registrado por realizar 1.818,00 1.123,35 2.941,35 Público faculdade de acompanhamento de Direito processos judiciais e reconhecida. administrativos, executar outras atividades afins à sua área de atuação e formação profissional.
 
@@ -121,7 +121,7 @@ Anexo Único da Lei nº 2.865, de 14 de maio de 2014
 
 CARGO REQUISITOS ATRIBUIÇÕES REMUNERAÇÃO QUANT. Aos ocupantes dos TOTAL VENCIMENTO GRATIFICAÇÃO cargos descritos nesta (R$)
 
-Lei cumpre prestar a assistência técnico- jurídica necessária Graduação em aos Defensores ciências Públicos e às demais jurídicas e Assessor Unidades da sociais, com Técnico de Defensoria, minutar diploma 160 Defensor petições, realizar registrado por 1.818,00 1.299,83 3.177,83 Público acompanhamento de faculdade de processos judiciais e Direito administrativos, reconhecida. executar outras atividades afins à sua área de atuação e formação profissional.
+Lei cumpre prestar a assistência técnico-jurídica necessária Graduação em aos Defensores ciências Públicos e às demais jurídicas e Assessor Unidades da sociais, com Técnico de Defensoria, minutar diploma 160 Defensor petições, realizar registrado por 1.818,00 1.299,83 3.177,83 Público acompanhamento de faculdade de processos judiciais e Direito administrativos, reconhecida. executar outras atividades afins à sua área de atuação e formação profissional.
 
 ANEXO VII À LEI COMPLEMENTAR Nº136, DE 1º DE ABRIL DE 2022.
 

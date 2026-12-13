@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - A Lei n° 1.841, de 26 de Agôsto d e 1958, fica com a sua vigência prorrogada em dois (2) exercícios.
 
-**Art. 2°** - Revogam-se as disposições em contrá- rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de Abril de 1960, 722 da Proclamação da República. foi desinte in
+**Art. 2°** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de Abril de 1960, 722 da Proclamação da República. foi desinte in
 
 PUBLICADO NO D.O. TESTA LAg Fm24/ 4 . 1060

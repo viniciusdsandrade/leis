@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI NẠỊ 15 Autoriza o Poder Executivo a abrir o cre- dito especial de oitenta contos de réis (80:000$000), destinados á construcção de um monumento ao intertentor Antbenor Navarro. A Assembléa Legislativa do Estado decreta e cu sancciono a lei
+LEI NẠỊ 15 Autoriza o Poder Executivo a abrir o credito especial de oitenta contos de réis (80:000$000), destinados á construcção de um monumento ao intertentor Antbenor Navarro. A Assembléa Legislativa do Estado decreta e cu sancciono a lei
 
-**Art. 1.5** —- Fica o Poder Laxecutivo autorizado a abrir o credito es- pecial de oitenta contos de réis (50:000$000), destinados á construcção de um monumento sobre o tumulo do mallogrado interventor Anthenor Na- varro, no Cemiterio do Senhor da Boa Sentença, de accórdo com o projecto classificado em 1Ịạ lugar no concurso já realizado pela Prefeitura desta
+**Art. 1.5** —- Fica o Poder Laxecutivo autorizado a abrir o credito especial de oitenta contos de réis (50:000$000), destinados á construcção de um monumento sobre o tumulo do mallogrado interventor Anthenor Navarro, no Cemiterio do Senhor da Boa Sentença, de accórdo com o projecto classificado em 1Ịạ lugar no concurso já realizado pela Prefeitura desta
 
 **Art. 2.°** — Fica revogado o decreto n $12, de 26 de abril de 1934. que abriu o credito de sessenta contos de réis (60:000$000), para o fim de
 

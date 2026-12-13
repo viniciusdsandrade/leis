@@ -21,6 +21,6 @@ LEI N. 3.020 , de 07 de dezembro de 19 75 com sede na cidade de Cajazei ras.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de utilidade pú- blica o Grupo de Integração do henor na Comunidade (GIMC), com sede na cidade de Cajazeiras, neste Listado.
+**Art. 1º** - Fica reconhecida de utilidade pública o Grupo de Integração do henor na Comunidade (GIMC), com sede na cidade de Cajazeiras, neste Listado.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, en João Pessoa, 07 de dezembro de 1975; 878 da Proclanação da República.

@@ -99,7 +99,7 @@ A Assembleia Legislativa do Estado de' Rondônia manteve, e eu, 10 Vice- Preside
 
 I-com desconto de 80% (oitenta por cento) dos juros de mora e 60% (sessenta por cento) da multa, com pagamento à vista;
 
-lI-com desconto de 70% (setenta por cento) dos juros de mora.e 50% (cinquen- ta por cento) da multa, para pagamentos em parcelas de 'até 18 (dezoito) meses; e'
+lI-com desconto de 70% (setenta por cento) dos juros de mora.e 50% (cinquenta por cento) da multa, para pagamentos em parcelas de 'até 18 (dezoito) meses; e'
 
 > ;) ASSEMBLEIA LEGISLATIV A, 10 de ab .
 

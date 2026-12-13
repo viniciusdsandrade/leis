@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 Art. 2e - Para o cu:primento das obrigações decorrentesdo artigo anterior, fica o Chefe do Executivo, igualmente autorizado a abrir um crédito especial até a importância de 0) 400.000,00 (quatrocentos mil cry zeiros), com vigência em dois (2) exercícios.
 
-**Art. 38** - Esta Lei entrará en vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de agosto de 1958, 70% da Proclamação da República. Ince porc
+**Art. 38** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de agosto de 1958, 70% da Proclamação da República. Ince porc
 
 .......

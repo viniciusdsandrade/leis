@@ -21,9 +21,9 @@ LEI N.° 2.984 , de 9 de março Cria a Secretaria de Se gurança Publica, dispo 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legisiativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - E criada a Secretaria de Estado da Seguran- ça Pública, desmembrada da atual Secretaria de Estado do Interior e Segurança Pública, a qual passará a denominar-se Secretaria de Esta- do do Interior e Justiça.
+**Art. 18** - E criada a Secretaria de Estado da Segurança Pública, desmembrada da atual Secretaria de Estado do Interior e Segurança Pública, a qual passará a denominar-se Secretaria de Estado do Interior e Justiça.
 
-**Art. 20** - Ficam subordinados à Secretaria de Seguran- ça Pública, os seguintes órgãos:
+**Art. 20** - Ficam subordinados à Secretaria de Segurança Pública, os seguintes órgãos:
 
 a) Delegacia de Ordem Política, Social e Econômica;
 
@@ -63,7 +63,7 @@ III - Manter a Polícia Técnica e atividades relacionadas;
 
 IV - Colaborar com as Polícias Federais e de outros Estados em suas atividadefespecíficas no território do Estado;
 
-V - Cooperar no cumprimento da orientação do Departamento Federal de Segurança Pública, nos assuntos relacionados com a segu- rança nacional;
+V - Cooperar no cumprimento da orientação do Departamento Federal de Segurança Pública, nos assuntos relacionados com a segurança nacional;
 
 VI - Superintender e fiscalizar o trânsito no território es tadual;
 
@@ -71,24 +71,24 @@ VII - Deter os indivíduos processados, custodiados, presos preventivamente, pro
 
 \* 503 - 3- lei.
 
-**Art. 52** - A Secretaria de Estado do Interior e Justi- ça permanecerão afetas as demais funções da atual Secretaria de Esta do do Interior e segurança Pública, não mencionadas no artigo anteri OI •
+**Art. 52** - A Secretaria de Estado do Interior e Justiça permanecerão afetas as demais funções da atual Secretaria de Esta do do Interior e segurança Pública, não mencionadas no artigo anteri OI •
 
-**Art. 62** - Os Departamentos, Divisões, Serviços e de- mais órgãos transferidos para as demais pastas, permanecerão disei - plinados pela respectiva legislação orgânica já em vigor, salvo os casos em que se verificar conflito com as modificações da presente lei.
+**Art. 62** - Os Departamentos, Divisões, Serviços e demais órgãos transferidos para as demais pastas, permanecerão disei - plinados pela respectiva legislação orgânica já em vigor, salvo os casos em que se verificar conflito com as modificações da presente lei.
 
-**Art. 72** - Fica criado o cargo de Secretário de Estado da Segurança pública, Nível F-31, isolado, de provimento em comissão, passando a denominar-se Secretário de Estado do Interior e Justiça, o atual cargo de Secretário de Estado do Interior e Segurança Pública. 1rt. 8e - São criados, na Secretaria de Estado da Se- gurança Pública, o Gabinete do Secretário e o Serviço Central de Ad- ministração a ser exercido por funcionários do quadro Permanente do Istado, mediante função gratificada.
+**Art. 72** - Fica criado o cargo de Secretário de Estado da Segurança pública, Nível F-31, isolado, de provimento em comissão, passando a denominar-se Secretário de Estado do Interior e Justiça, o atual cargo de Secretário de Estado do Interior e Segurança Pública. 1rt. 8e - São criados, na Secretaria de Estado da Segurança Pública, o Gabinete do Secretário e o Serviço Central de Administração a ser exercido por funcionários do quadro Permanente do Istado, mediante função gratificada.
 
 **Art. 99** - Os servidores da atual Secretaria de Estado do Interior e Segurança Pública, serão relotados nas novas Secretari as, na medida das necessidade, através de Decretos Executivos que transferirão as respectivas dotações.
 
-**Art. 10** - Fica lotado no Gabinete do Secretário da Se gurança Pública o atual Procurador Jurídico da Secretaria do Interi- or e Segurança Pública.
+**Art. 10** - Fica lotado no Gabinete do Secretário da Se gurança Pública o atual Procurador Jurídico da Secretaria do Interior e Segurança Pública.
 
-**Art. 11** - Dentro do prazo de noventa (90) dias o Che- fe do Executivo expedira Decreto regulamentando, no que couper, a ma
+**Art. 11** - Dentro do prazo de noventa (90) dias o Chefe do Executivo expedira Decreto regulamentando, no que couper, a ma
 
 - 4 - téria de que trata esta Lei.
 
-**Art. 12** - Para atender às despesas com a execução da presente Lei, no corrente exercício, fica o Poder Executivo autori- zado a abrir créditos especiais até a importância de ....... € 10.000.000,00 (dez milhões de cruzeiros).
+**Art. 12** - Para atender às despesas com a execução da presente Lei, no corrente exercício, fica o Poder Executivo autorizado a abrir créditos especiais até a importância de ....... € 10.000.000,00 (dez milhões de cruzeiros).
 
 **Art. 13** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. João Palácio do Govêro do Estado da Paraíba, em Pessoa, 9 de Março de 1963; 750 da Proclamação da República. édsprd ..... OS.V
 
-VETO PARCIAL Usando das atribuições que me confere o art. 52, inci so II, da Constituição do Estado, VETO PARCIALENTE o Decreto Legis- lativo nº 2, de 8 do corrente, originário do Projeto de Lei na 489/59 que cria a Secretaria da Segurança Pública, dispõe sôbre sua organi- zação e dá outras providências. Seria de incluir a Escola Profissional "presidente Jo ão Pessoa" dentre os órgãos que vão estruturar a Secretaria do Inte- rior e Justiça, à semelhança, mesmo, da legislação federal que disci plina a matéria. Com efeito, a tendência moderna é no sentido da u nificação dos serviços, evitando, necessariamente, dispersão de ati- vidades análogas, sob a tutela de órgãos mais diversificados. Na verdade, o Departamento de Assistência e Proteção aos Menores, que guarda absoluta paridade com os objetivos da Iscola Profissional "presidente João Pessoa", integra, hoje, como d'antes , as preocupações ad inistrativas da Secretaria do Interior e Justiça. No entanto, a pública administração estadual está às vésperas de uma profunda e estrutural reforma, momento, então, en que serão corrigidos êsses desencontros administrativos, que não po- dem, entanto, pela sua complexidade, receber os renédios necessários, através do suporte de um substitutivo, sen fôrça de generalidade. Sòmente o destempo da corração, convence o Chefe 10 2 der Executivo a vetar a parte que manda incluir dentre as atribui - ções da Secretaria do Interior e Justiça, a Escola Profissional "Pre sidente João Pessoa". Devolva-se à Assembléia Legislativa, para os fins cons
+VETO PARCIAL Usando das atribuições que me confere o art. 52, inci so II, da Constituição do Estado, VETO PARCIALENTE o Decreto Legislativo nº 2, de 8 do corrente, originário do Projeto de Lei na 489/59 que cria a Secretaria da Segurança Pública, dispõe sôbre sua organização e dá outras providências. Seria de incluir a Escola Profissional "presidente Jo ão Pessoa" dentre os órgãos que vão estruturar a Secretaria do Interior e Justiça, à semelhança, mesmo, da legislação federal que disci plina a matéria. Com efeito, a tendência moderna é no sentido da u nificação dos serviços, evitando, necessariamente, dispersão de atividades análogas, sob a tutela de órgãos mais diversificados. Na verdade, o Departamento de Assistência e Proteção aos Menores, que guarda absoluta paridade com os objetivos da Iscola Profissional "presidente João Pessoa", integra, hoje, como d'antes , as preocupações ad inistrativas da Secretaria do Interior e Justiça. No entanto, a pública administração estadual está às vésperas de uma profunda e estrutural reforma, momento, então, en que serão corrigidos êsses desencontros administrativos, que não podem, entanto, pela sua complexidade, receber os renédios necessários, através do suporte de um substitutivo, sen fôrça de generalidade. Sòmente o destempo da corração, convence o Chefe 10 2 der Executivo a vetar a parte que manda incluir dentre as atribui - ções da Secretaria do Interior e Justiça, a Escola Profissional "Pre sidente João Pessoa". Devolva-se à Assembléia Legislativa, para os fins cons
 
 - 2 - titucionais. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 9 de Março de 1963; 75º da Proclamação da República. GOVERNADOR

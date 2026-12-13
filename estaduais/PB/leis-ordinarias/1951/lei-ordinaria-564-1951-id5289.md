@@ -21,7 +21,7 @@ LEI N. 564 de 5 de outubro de 19 51 Reconhece de ytilidade pública a "Orquestra
 
 O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1e - Fica reconhecida de utilidade pú blica a Orquestra Sinfônica da Paraíba, com séde nesta Capi- tal.
+Art. 1e - Fica reconhecida de utilidade pú blica a Orquestra Sinfônica da Paraíba, com séde nesta Capital.
 
 **Art. 20** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíha, em João Pessoa, 5 de outubro de 1951; 638 da Proclamação da Re publica.
 

@@ -21,9 +21,9 @@ LEI N. 2.060 dz 23 de Abri1 de 1959 Autoriza o Poder Executive a abrir crédito 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguin te Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de ($150.000,00(cento e cinquenta mil cruzeiros), desti- nado à aquisição de carteiras escolares para as Escolas Técnicas "Santo Antônio", "Roberto Simmsen' e Constantino Vieira", respectivaminte de Guarabira, Patos e Cajazeiros.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de ($150.000,00(cento e cinquenta mil cruzeiros), destinado à aquisição de carteiras escolares para as Escolas Técnicas "Santo Antônio", "Roberto Simmsen' e Constantino Vieira", respectivaminte de Guarabira, Patos e Cajazeiros.
 
-**Art. 2º** - Esta Lei entrará en vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Abril de 1959; 719 da Proclanação da República.
+**Art. 2º** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Abril de 1959; 719 da Proclanação da República.
 
 PUBLICADO NO D.O. I TA DATA e Em 25, / 19.59. REPRODUZIDO POR INCOR. REGÕES EM 29/4/1959
 
@@ -39,10 +39,10 @@ PUBLICADO NO D.O. I TA DATA e Em 25, / 19.59. REPRODUZIDO POR INCOR. REGÕES EM 
 
 **Art. 7º** - Fica criado o cartório do Registro Ci vil das Fe soas Naturais da comarca de Serra Branca.
 
-**Art. 89** - Cria o Comissariado de Polícia do Mu- nicípio de Serra Branca, com os respectivos Suplentes, na for- ma de legislação em vigor.
+**Art. 89** - Cria o Comissariado de Polícia do Município de Serra Branca, com os respectivos Suplentes, na forma de legislação em vigor.
 
-**Art. 99** - Para ocorrer às despesas com a execu- ção desta Lei, fica o Poder Executivo autorizado a abrir crédi to especial até a importância de Cr$ 300.000,00 (trezentos mil cruzeiros).
+**Art. 99** - Para ocorrer às despesas com a execução desta Lei, fica o Poder Executivo autorizado a abrir crédi to especial até a importância de Cr$ 300.000,00 (trezentos mil cruzeiros).
 
-Art. 10% - 0 município e comarca de Serra Bran- ca, ora criado, será instalado trinta (30) dias após a publica çao deste Lei.
+Art. 10% - 0 município e comarca de Serra Branca, ora criado, será instalado trinta (30) dias após a publica çao deste Lei.
 
 **Art. 119** - Revogam-se as disposições en contra - rio•

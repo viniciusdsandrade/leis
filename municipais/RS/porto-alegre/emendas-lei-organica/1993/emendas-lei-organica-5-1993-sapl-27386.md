@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1782/1993 Norm
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/27386"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Emenda%2005.pdf"
 sha256_fonte: "ff859749b2dde082a6c07d80a1e6b669e8e3acece33d72466995ec05b5c3dddb"
-sha256_texto: "8676d8598c171cab1c7f22e8e3ba02465a32032c64c0afb1adfa63f83e88c951"
+sha256_texto: "dddc7fd0e3e2e80b8fb0202ca77fcd2b8c98a2becc92b7ac4d5c59265782d3af"
 baixado_em: "2026-10-28"
 ---
 
@@ -35,7 +35,7 @@ EMENDA À LEI ORGÂNICA Nº 05
 
 “Art. 150. Serã cassado o alvarã de instalação e funcionamento de . estabelecimento de pessoa física ou jurídica que, no território do Município pratique ato de discriminação racial; de genero; por orientação sexual, etni
 
-ca ou religiosa; em razão de nascimento; de idade;. de estado civil; de tra- balho rural ou urbano; de filosofia ou convicção política; de deficiência fi. sica, imunologica, sensorial ou mental; de cumprimento de pena; cor ou em ra
+ca ou religiosa; em razão de nascimento; de idade;. de estado civil; de trabalho rural ou urbano; de filosofia ou convicção política; de deficiência fi. sica, imunologica, sensorial ou mental; de cumprimento de pena; cor ou em ra
 
 zão de qualquer particularidade ou condição".
 

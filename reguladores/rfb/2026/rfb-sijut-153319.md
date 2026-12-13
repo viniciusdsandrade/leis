@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153319
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153319/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153319"
-sha256_texto: "c78c65702087a2ce8ede1fe90890439df86a7afa0977939d7eefd952e6fbbae5"
+sha256_texto: "f4a02a7d0c6f5cd832ea87e46e58fb2941ae31cc6236c64d4545a802c01a9066"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -85,7 +85,7 @@ superfície da chapa, nas microfissuras e nas porosidades;
 
 10. A posição 84.64 compreende, segundo seu texto, as “Máquinas-ferramentas para trabalhar pedra, produtos cerâmicos, concreto (betão\*), fibrocimento ou matérias minerais semelhantes, ou para o trabalho a frio do vidro” (grifou-se).
 
-11. Desta forma, como a função do produto é realizar um trabalho de aperfeiçoamento da qualidade da pedra, por aplicação da Nota 4 da Seção XVI, a unidade funcional deve classificar- se na posição 84.64, que assim se desdobra em subposições de primeiro nível:
+11. Desta forma, como a função do produto é realizar um trabalho de aperfeiçoamento da qualidade da pedra, por aplicação da Nota 4 da Seção XVI, a unidade funcional deve classificar-se na posição 84.64, que assim se desdobra em subposições de primeiro nível:
 
 84.64 Máquinas-ferramentas para trabalhar pedra, produtos cerâmicos, concreto (betão\*), fibrocimento ou matérias minerais semelhantes, ou para o trabalho a frio do vidro 8464.10.00 - Máquinas para serrar 8464.20 - Máquinas para esmerilar ou polir 8464.90 - Outras
 

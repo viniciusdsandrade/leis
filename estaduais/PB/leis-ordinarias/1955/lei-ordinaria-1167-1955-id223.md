@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta
 
 Art. 1e - Fica reconhecida de ut1lidade públ1- ca a Associação de Proteção e Assistência à Maternidade e à Infân cia da vila de Cabedelo, neste Estado.
 
-**Art. 28** - Revogam-se as disposições em contrá- rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de março de 1955, 672 da Proclamação da República. Irigen
+**Art. 28** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de março de 1955, 672 da Proclamação da República. Irigen
 
 Publicada no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 30-Março-1955 SECRETARIO DO GOVERNO

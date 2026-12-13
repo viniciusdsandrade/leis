@@ -23,11 +23,11 @@ Autoriza contrair empréstimo complementar para financiamento do pro grama de ro
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Poder Executivo autorizado a contrair empréstimo, de acordo com as normas operacionais do Programa de Rodovias Vicinais, até o valor correspondente a 146.311,00 ( ORTN'S ), equivalen - tes nesta data a CR$ 162.152.092,00 (cento e sessenta e dois milhões, cen to e cinquenta e dois mil e noventa e dois cruzeiros), para complementa- ção do financiamento do Programa de Rodovias Vicinais da Zona Canavieira.
+**Art. 1°** - Fica o Poder Executivo autorizado a contrair empréstimo, de acordo com as normas operacionais do Programa de Rodovias Vicinais, até o valor correspondente a 146.311,00 ( ORTN'S ), equivalen - tes nesta data a CR$ 162.152.092,00 (cento e sessenta e dois milhões, cen to e cinquenta e dois mil e noventa e dois cruzeiros), para complementação do financiamento do Programa de Rodovias Vicinais da Zona Canavieira.
 
 **Art. 2°** - As condições de financiamento, no que respei ta ao desembolso, prazos de carência, amortização e forma de pagamento, se rão negociados entre o Governo do Estado da Paraíba e o Banco Nacional de Desenvolvimento Econômico (BNDE), de acordo com as normas do Programa de Rodovias Vicinais.
 
-**Art. 3º** - Para garantia do financiamento de que trata a presente lei, fica autorizado o Poder Executivo a vincular as cotas-par tes do Fundo Rodoviário Nacional (FRN), obrigando-se a consignar anualmen te, no orçamento do Estado, durante a vigência do contrato, recursos ne- cessários à amortização do principal e encargos.
+**Art. 3º** - Para garantia do financiamento de que trata a presente lei, fica autorizado o Poder Executivo a vincular as cotas-par tes do Fundo Rodoviário Nacional (FRN), obrigando-se a consignar anualmen te, no orçamento do Estado, durante a vigência do contrato, recursos necessários à amortização do principal e encargos.
 
 **Art. 4°** - Para utilização dos recursos nas finalidades previstas por esta Lei, o Poder Executivo fica autorizado a promover abertura dos creditos adicionais que se fizerem necessários.
 

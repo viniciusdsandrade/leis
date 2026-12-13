@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIS 
 fonte: "https://sapl.campinas.sp.leg.br/norma/23518"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/23518/23518_texto_integral.pdf"
 sha256_fonte: "309fb43cc01d405f69200206427548985737f491aec1932673dc85d60ab8600f"
-sha256_texto: "45582d96fb5d59e489285ecfe256db380ed1adf83c1330700f8ec52759956f87"
+sha256_texto: "a7bc1b7303be5e2db5fbfa6c9bc8ff817c9c067a35f39b6c8169786f0f7f24c4"
 baixado_em: "2026-10-22"
 ---
 
@@ -31,7 +31,7 @@ A Câmara Municipal aprovou e eu, seu presidente, Aurélio Cláudio, promulgo, n
 
 **Art. 4º** - A notificação de casos suspeitos ou confirmados de acidentes de consumo detectados por profissionais de saúde deverá ser feita em instrumento próprio, a ser utilizado pelos serviços hospitalares, urgência e emergência, ambulatoriais e demais serviços de saúde.
 
-**Art. 5º** - Os dados coletados deverão constituir um banco de dados, contendo o perfil sócio- econômico da vítima, em especial, faixa etária, escolaridade, tipo de lesão, produto ou serviço que causou o acidente, marca, modelo, local, data e descrição sumária do acidente.
+**Art. 5º** - Os dados coletados deverão constituir um banco de dados, contendo o perfil sócio-econômico da vítima, em especial, faixa etária, escolaridade, tipo de lesão, produto ou serviço que causou o acidente, marca, modelo, local, data e descrição sumária do acidente.
 
 **Art. 6º** - O banco de dados a que se refere o artigo anterior deverá ser compilado e ficar disponível para consulta de órgãos e entidades de defesa do consumidor e ser disponibilizado para consulta pela internet.
 

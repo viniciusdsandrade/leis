@@ -33,13 +33,13 @@ Parág rafo único - A repre senta ção mensa l a que fazem jús os memb ros da
 
 **Art. 49** - A parti r de fever eiro de 1989 o valor do venc
 
-i- mento dos magi strad os será corri gido, mens almen te, de acord o com o índi- ce da OTN do mês anter ior, caben do ao Presi dente do Tribu nal deter mina r a impla ntaçã o do valor corri gido.
+i- mento dos magi strad os será corri gido, mens almen te, de acord o com o índice da OTN do mês anter ior, caben do ao Presi dente do Tribu nal deter mina r a impla ntaçã o do valor corri gido.
 
 D. OFICIAL PUBLICADO N O A T A l'· ic ST t, D --1 191Z. E m \_ Q ] / ... \_/..L.~- ER N A D O R ,L D O G O V G A B IN ET E; JV
 
 • GOVERNO DO ESTADO DA PARAÍBA
 
-**Art. 59** - As despesas decorre ntes da aplicaçã o des ta Lei correrão à conta das dotações orçamen tárias própria s, con- signadas no orçamen to do Estado, ao Poder Judiciá rio.
+**Art. 59** - As despesas decorre ntes da aplicaçã o des ta Lei correrão à conta das dotações orçamen tárias própria s, consignadas no orçamen to do Estado, ao Poder Judiciá rio.
 
 **Art. 69** - Esta Lei entra em vigor na data de sua publicaç ão, produzin do seus efeitos finance iros a partir do dia 19 de janeiro de 1989.
 

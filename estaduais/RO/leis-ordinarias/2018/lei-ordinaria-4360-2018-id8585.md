@@ -17,19 +17,19 @@ baixado_em: 2026-10-13
 
 Autorzap. Anderson do Sinopperon 154 de22 108/2018 D. O. n°
 
-LEI N° 4.360, DE 20 DE AGOSTO DE 2018. Dispõe sobre a implementação de ativida- des com fins educativos para reparar danos causados no ambiente escolar do Estado de Rondônia, denominada Lei Harfouche e dá outras providências.
+LEI N° 4.360, DE 20 DE AGOSTO DE 2018. Dispõe sobre a implementação de atividades com fins educativos para reparar danos causados no ambiente escolar do Estado de Rondônia, denominada Lei Harfouche e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Ficam as instituições de ensino educacionais obrigadas a executarem a apli- cação de atividades com fins educativos como ação disciplinar posterior à advertência verbal e escrita, observando-se o Estatuto da Criança e do Adolescente-ECA e o Regi- mento Interno das escolas.
+**Art. 1°.** Ficam as instituições de ensino educacionais obrigadas a executarem a aplicação de atividades com fins educativos como ação disciplinar posterior à advertência verbal e escrita, observando-se o Estatuto da Criança e do Adolescente-ECA e o Regimento Interno das escolas.
 
 **§ 1º.** As atividades com fins educativos são a PAE (prática de ação educacional) e a MAE (manutenção ambiental escolar).
 
-**§ 2°.** A aplicação de atividades com fins educativos deverá ocorrer mediante a prá- tica de preservação ambiental, a reparação de danos ou a realização de atividade extracur- ricular, através de registro da ocorrência escolar com lavratura de termo de compromisso, constando a presença e a anuência dos pais ou responsável legal, em obediência ao dis- posto no art. 1.634, incisos, I, II e VII do Código Civil.
+**§ 2°.** A aplicação de atividades com fins educativos deverá ocorrer mediante a prática de preservação ambiental, a reparação de danos ou a realização de atividade extracurricular, através de registro da ocorrência escolar com lavratura de termo de compromisso, constando a presença e a anuência dos pais ou responsável legal, em obediência ao disposto no art. 1.634, incisos, I, II e VII do Código Civil.
 
-**§ 3º.** A aplicação de atividades com fins educativos deverá ser exercida e acompa- nhada pelos gestores escolares.
+**§ 3º.** A aplicação de atividades com fins educativos deverá ser exercida e acompanhada pelos gestores escolares.
 
-**Art. 2º.** Caberá ao pai ou responsável legal reparar o eventual dano causado à uni- dade escolar ou aos objetos dos colegas, professores e servidores públicos.
+**Art. 2º.** Caberá ao pai ou responsável legal reparar o eventual dano causado à unidade escolar ou aos objetos dos colegas, professores e servidores públicos.
 
 **Art. 3º.** Na aplicação disciplinar serão consideradas a natureza e a gravidade da in- tração cometida, os danos que dela provierem, tanto em relação ao patrimônio público ou
 
@@ -37,7 +37,7 @@ Major Amarante 390 Arigolândia Porto Velhol
 
 particular quanto à integridade física e psíquica dos colegas, professores e servidores.
 
-**Art. 4°.** O gestor escolar providenciará a revista do material escolar, quando houver suspeita de que o estudante esteja carregando algum objeto que coloque em risco a inte- gridade física própria ou de terceiros, sendo vedada, a exposição do revistado ou situação vexatória.
+**Art. 4°.** O gestor escolar providenciará a revista do material escolar, quando houver suspeita de que o estudante esteja carregando algum objeto que coloque em risco a integridade física própria ou de terceiros, sendo vedada, a exposição do revistado ou situação vexatória.
 
 **Art. 5º.** Fica estabelecido que os pais ou responsáveis que não matricularem e a- companharem a frequência e o desempenho escolar de seus filhos ou que não atenderem à convocação do gestor escolar, para comparecimento à escola, terão suspensos todo e qualquer benefício social.
 

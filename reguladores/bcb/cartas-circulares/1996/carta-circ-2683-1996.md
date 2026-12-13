@@ -20,9 +20,9 @@ CARTA-CIRCULAR N. 002683
 
 Esclarece sobre a devolucao de cheques administrativos pelo motivo 21.
 
-Esclarecemos aos participantes do Servico de Compensa- cao de Cheques e Outros Papeis (SCCOP) que e vedada a devolucao de cheques administrativos pelo motivo "21 - contra-ordem (ou revogacao) ou oposicao (ou sustacao) ao pagamento pelo emitente ou pelo porta- dor", por iniciativa da propria instituicao emitente.
+Esclarecemos aos participantes do Servico de Compensacao de Cheques e Outros Papeis (SCCOP) que e vedada a devolucao de cheques administrativos pelo motivo "21 - contra-ordem (ou revogacao) ou oposicao (ou sustacao) ao pagamento pelo emitente ou pelo portador", por iniciativa da propria instituicao emitente.
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 12 de setembro de 1996.
 

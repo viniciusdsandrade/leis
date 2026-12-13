@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.trindade.pe.leg.br/norma/1050"
 fonte_texto: "https://sapl.trindade.pe.leg.br/media/sapl/public/normajuridica/2023/1050/emenda_no_10-2023_-lei_organica.pdf"
 sha256_fonte: "7297f64fed679a5fd5683e77fc050488f3ee4ec4bf91152e80908e00ef8d6d85"
-sha256_texto: "8fdc75eac9460a1122347bfbf68c24966d33133ae1138d882ba8432adc027352"
+sha256_texto: "6c9e6324877ac0a98e1f8cf9295ef1598e943fb4efd9a71f5f8a1e03301551bc"
 baixado_em: "2026-10-15"
 ---
 
@@ -43,7 +43,7 @@ Constituição Federal, preservado o direito adquirido para os atuais servidores
 
 **§ 3º** - O benefício de pensão por morte será concedido nos termos da lei, sendo vedada a sua concessão em valor inferior ao que se refere o § 2º do art. 201 da Constituição Federal quando se tratar da única fonte de renda formal auferida pelo dependente.
 
-**§ 4º** - Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma da Constituição Federal, é vedada a percepção de mais de uma aposentadoria à conta de Regime Próprio de Previdência Social, aplicando- se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social.
+**§ 4º** - Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma da Constituição Federal, é vedada a percepção de mais de uma aposentadoria à conta de Regime Próprio de Previdência Social, aplicando-se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social.
 
 **§ 5º** - Para o cálculo dos proventos de aposentadoria do Regime de Previdência do Município de Trindade, será utilizada a média aritmética simples dos salários de contribuição, subsídios, salários e das remunerações adotados como base para contribuições a Regime Próprio de Previdência Social e ao Regime Geral de Previdência Social, ou como base para contribuições decorrentes das atividades militares de que tratam os arts. 42 e 142 da Constituição Federal, atualizados monetariamente, correspondentes a 100% (cem por cento) do período contributivo desde a competência julho de 1994 ou desde o início da contribuição, se posterior àquela competência.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cruzmaltina.pr.leg.br/norma/54"
 fonte_texto: "https://sapl.cruzmaltina.pr.leg.br/media/sapl/public/normajuridica/1997/54/54_texto_integral.pdf"
 sha256_fonte: "e3ddc68260a36b45159fea8c1e0bbd4ebb4dca9d9ffc347c6b74b136d06e7faf"
-sha256_texto: "7169561e307d952b992b49f2ea33d16494f740dd41a7cf4db32b53d49f86bb39"
+sha256_texto: "3b55c7b33dd9c58515df2a437664ca4c980e650c67f334eacf06c3aecc3e0ebb"
 baixado_em: "2026-10-16"
 ---
 
@@ -509,9 +509,9 @@ COMISSÕES
 
 **§ 2º** - As Comissões de Inquérito terão poderes de investigação próprios, previstos no Regimento Interno sendo suas conclusões encaminhadas ao Ministério Público, para que promova a responsabilização civil ou criminal dos indiciados, se for o caso.
 
-**Art. 41.** – Na composição da Mesa da Câmara e das Comissões, assegurar- se-á, tanto quanto possível, a representação proporcional dos partidos políticos ali representados.
+**Art. 41.** – Na composição da Mesa da Câmara e das Comissões, assegurar-se-á, tanto quanto possível, a representação proporcional dos partidos políticos ali representados.
 
-**Art. 42.** – Independentemente de convocação, a sessão legislativa iniciar- se-á no dia 15 de fevereiro a 30 de junho e de 1º de agosto a 15 de dezembro de cada ano, sem interrupção.
+**Art. 42.** – Independentemente de convocação, a sessão legislativa iniciar-se-á no dia 15 de fevereiro a 30 de junho e de 1º de agosto a 15 de dezembro de cada ano, sem interrupção.
 
 Parágrafo Único – Os períodos de 1º de julho a 31 de julho e 15 de dezembro a 15 de fevereiro serão considerados recesso parlamentar.
 

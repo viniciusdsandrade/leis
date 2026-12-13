@@ -207,7 +207,7 @@ II - promoção, por gestores de saúde públicos e privados, da alfabetização
 
 III - promoção do uso de soluções de tecnologia de informação e comunicação que possibilitem aos Conselhos de Saúde a análise e avaliação dos benefícios da saúde digital, a sistematização de informações, o acompanhamento das ações em saúde e a participação da comunidade;
 
-IV - monitoramento, avaliação e auditoria permanentes do nível de satisfação da população sobre sua experiência com os serviços de saúde digital, a partir da criação de interfaces funcionais, com design intuitivo e que sigam os princípios da experiência do usuário, considerando a diversidade de públicos- alvo;
+IV - monitoramento, avaliação e auditoria permanentes do nível de satisfação da população sobre sua experiência com os serviços de saúde digital, a partir da criação de interfaces funcionais, com design intuitivo e que sigam os princípios da experiência do usuário, considerando a diversidade de públicos-alvo;
 
 V - incentivo a projetos de criação de soluções digitais e espaços de aprendizagem no contexto de atenção à saúde, que visem a diminuir os desafios socioculturais e ampliar as possibilidades de educação em saúde digital;
 

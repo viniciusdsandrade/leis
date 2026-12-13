@@ -17,15 +17,15 @@ GOVl~RNO DA PARAIBA
 
 LEI N. 0 5. 309 , de 14 de setembro de 19 90
 
-Dispõe sobre a denomin ação de grupos oc~ paciona is da FUSEP e da FEBEMAA; fixa valor do nível inicial de vencime nto, e dá outras pro- vidência s.
+Dispõe sobre a denomin ação de grupos oc~ paciona is da FUSEP e da FEBEMAA; fixa valor do nível inicial de vencime nto, e dá outras providência s.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Os grupos ocupaci onais Atividad es de Nível Su perior e Técnico de Nível Superio r, que integram os quadros permane n- tes da Fundação de Saúde do Estado da Paraíba e da Fundação Estadua l do Bem Estar do Menor Alice de Almeida , respecti vamente , passam a de- nominar -se Atividad es Técnicas de Nível Superio r, código ATNS-18 00.
+Art. lQ - Os grupos ocupaci onais Atividad es de Nível Su perior e Técnico de Nível Superio r, que integram os quadros permane n- tes da Fundação de Saúde do Estado da Paraíba e da Fundação Estadua l do Bem Estar do Menor Alice de Almeida , respecti vamente , passam a denominar -se Atividad es Técnicas de Nível Superio r, código ATNS-18 00.
 
-Art. 2Q - As categor ias funcion ais que integram o gru- po ocupacio nal Atividad es Técnicas de Nível Superio r das fundaçõe s re- feridas no artigo precede nte, bem como o valor dos respecti vos níveis iniciais de vencime nto são os constan tes dos Anexos I e II, a esta lei.
+Art. 2Q - As categor ias funcion ais que integram o grupo ocupacio nal Atividad es Técnicas de Nível Superio r das fundaçõe s referidas no artigo precede nte, bem como o valor dos respecti vos níveis iniciais de vencime nto são os constan tes dos Anexos I e II, a esta lei.
 
-Art. 3Q - Esta lei entra em vigor na data de sua publi- cação, retroagi ndo seus efeitos ao dia lQ de agosto de 1990.
+Art. 3Q - Esta lei entra em vigor na data de sua publicação, retroagi ndo seus efeitos ao dia lQ de agosto de 1990.
 
 /nvs
 
@@ -33,7 +33,7 @@ OFICIAL - .i < :A 0 0 N ODADT. A DESTA . . /( [/ {) '9 / 19 9 0 OR D O GOVERNAD 
 
 **Art. 40** - Revogam -se as disposiç ões em centrá rio.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de setembro de 1990; 1020 da Proclam a- ção da Repúblic a.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de setembro de 1990; 1020 da Proclam ação da Repúblic a.
 
 r-; ------------tÍ-> L TARC!SIO DE MIRANDA BURITY GOVERNADOR
 

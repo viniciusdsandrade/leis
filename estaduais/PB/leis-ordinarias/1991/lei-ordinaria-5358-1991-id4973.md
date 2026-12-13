@@ -17,13 +17,13 @@ GO VÊ RN O DA PARAIBA
 
 LEI N. 0 5.3 58 , de 16 de jan eir o de 19 91
 
-Au tor iza a doa ção de um ter ren o do dom íni o do Es tad o, con jun tam ent e com to- das as be nfe ito ria s, à Co mp anh ia Int e- gra da de De sen vol vim ent o Ag rop ecu ári o da Pa raí ba - CIDAGRO - e dá ou tra s pro vi- dê nc ias .
+Au tor iza a doa ção de um ter ren o do dom íni o do Es tad o, con jun tam ent e com todas as be nfe ito ria s, à Co mp anh ia Int e- gra da de De sen vol vim ent o Ag rop ecu ári o da Pa raí ba - CIDAGRO - e dá ou tra s pro vi- dê nc ias .
 
 O GO VE RN AD OR DO ESTADO DA PARAÍBA: Faço saber que o Pod er Legisla tivo decreta e eu sanc10no a seguinte lei:
 
 Ar t. lQ - Fic a o Po der Ex ecu tiv o aut ori zad o a do ar à COMPANHIA INTEGRADA DE DESENV OLVIMENTO AGROPECUÃRIO DA CIDAGRO-, a Es taç ão de Pis cic PARAfBA- ult ura de Ita po ran ga, com pre áre a de ter ra e tod as as be end end o a nfe ito ria s ex ist en tes .
 
-Ar t. 2Q - O con jun to pa tri mo nia l de que tra ta o ar- tig o pre ced ent e, ass en ta- se sob re um im óve l rur al com áre he cta res lim ita nd o-s e ao no a de 25, 70 rte com ter ras de Joã o Alv es lho ; ao su l com ter ras de Fra de Ca rva - nci sco Jam acy Se raf im ; ao les ter ras de Joã o Alv es de Ca te com rva lho ; e ao oe ste com ter ras co Jam acy Se raf im . de Fra nc is-
+Ar t. 2Q - O con jun to pa tri mo nia l de que tra ta o artig o pre ced ent e, ass en ta- se sob re um im óve l rur al com áre he cta res lim ita nd o-s e ao no a de 25, 70 rte com ter ras de Joã o Alv es lho ; ao su l com ter ras de Fra de Ca rva - nci sco Jam acy Se raf im ; ao les ter ras de Joã o Alv es de Ca te com rva lho ; e ao oe ste com ter ras co Jam acy Se raf im . de Fra nc is-
 
 Ar t. 3Q - O con jun to rev ert erá ao pat rim ôn io do Es - tad o, cas o a Co mp anh ia Do nat ári a não ass um a o efe tiv o fun da Es taç ão, den tro do pra zo cio nam ent o de 01 (um) mê s, con tan do a da ta da ass ina tur a da esc rit pa rti r da ura de doa ção .
 

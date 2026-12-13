@@ -19,9 +19,9 @@ GOVÊRNO DA PARAÍBA LEl N. 1.989 de 4 de Fevereiro de 19 59 Autoriza o Covernad
 
 O Governador do Estado da Paraíba: Faço saber que o Foder Iegislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Governador do Estado autorizado a permu - tar o edificio onde atualmente funciona a Escola Politecnica da Uni - versidade da Paraíba por um terreno medindo 27,200 metros quadrados, situado no bairro de Podocongó daquela cidade, e pertencente à Funda- ção para o Desenvolvimento da Ciência e da Técnica, entidade criadape 1o Eunicípio de Campina Grande, conforme Lei Hunicipal n° 48, de
+**Art. 1º** - Fica o Governador do Estado autorizado a permu - tar o edificio onde atualmente funciona a Escola Politecnica da Uni - versidade da Paraíba por um terreno medindo 27,200 metros quadrados, situado no bairro de Podocongó daquela cidade, e pertencente à Fundação para o Desenvolvimento da Ciência e da Técnica, entidade criadape 1o Eunicípio de Campina Grande, conforme Lei Hunicipal n° 48, de
 
-de Dezembro de 1957. Paragrafo unico - O terreno referido neste artigo se desti na à construção da séde definitiva da Escola Politécnica de Campin a Grande a fim de garantir a expansão de suas atividades, de acôrdo com convênios assinados con o Ministério de Educação e Cultura, e permi- tir a instalação de todos os seus serviços.
+de Dezembro de 1957. Paragrafo unico - O terreno referido neste artigo se desti na à construção da séde definitiva da Escola Politécnica de Campin a Grande a fim de garantir a expansão de suas atividades, de acôrdo com convênios assinados con o Ministério de Educação e Cultura, e permitir a instalação de todos os seus serviços.
 
 **Art. 2º** - Revogam-se as disposições en contrario. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 4 de Fevereiro de 1959, 71º da Froclamação da Repúblíca. Seadordue
 

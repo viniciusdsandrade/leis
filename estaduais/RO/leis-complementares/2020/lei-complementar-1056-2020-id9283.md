@@ -283,7 +283,7 @@ Lei Complementar será estabelecido por Resolução.
 
 ##### SEÇÃO I DAS DISPOSIÇÕES GERAIS
 
-**Art. 24.** Os servidores investidos nos cargos comissionados, de que trata a presente Lei Complementar, submetem- se ao Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia, no que couber.
+**Art. 24.** Os servidores investidos nos cargos comissionados, de que trata a presente Lei Complementar, submetem-se ao Regime Jurídico dos Servidores Públicos Civis do Estado de Rondônia, no que couber.
 
 **Art. 25.** As férias do servidor agregado, lotado na Secretaria de Segurança Institucional, serão elaboradas pelo órgão de origem, que comunicará à Assembleia Legislativa para fins de controle. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=11679087&i… 6/69
 
@@ -2643,7 +2643,7 @@ VII - oferecer orientação técnica e administrativa aos processos de organiza�
 
 VIII - analisar e emitir parecer sobre os projetos pedagógicos dos cursos e sobre a programação de eventos de capacitação, atualização e treinamento;
 
-IX - promover a orientação técnica e pedagógica para o corpo docente, visando ao aprimoramento do processo ensino- aprendizagem;
+IX - promover a orientação técnica e pedagógica para o corpo docente, visando ao aprimoramento do processo ensino-aprendizagem;
 
 X - dar assistência ao aluno em suas atividades discentes e nos relacionamentos na comunidade escolar;
 

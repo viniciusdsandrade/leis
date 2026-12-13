@@ -337,7 +337,7 @@ Art 41. O Governador e os Secretários de Estado exercem" as atribuições de su
 
 **Parágrafo único.** As entidades se distinguem, fundamentalmente, dos órgãos, por serem dotadas de personalidade jurídica.
 
-**Art. 42.** Todo dirigente de Órgão ou entidade da Administração Pública Estadual, qualquer que seja a natureza, categoria ou nível hierárquico do cargo, obriga- se ao cumprimento dos deveres de probidade, eficiência, eficácia e efetividade, sob pena de responsabilidade.
+**Art. 42.** Todo dirigente de Órgão ou entidade da Administração Pública Estadual, qualquer que seja a natureza, categoria ou nível hierárquico do cargo, obriga-se ao cumprimento dos deveres de probidade, eficiência, eficácia e efetividade, sob pena de responsabilidade.
 
 **Art. 43.** A Administração compõe-se:
 
@@ -387,7 +387,7 @@ d) Seção.
 
 **Art. 47.** Além das unidades cujas denominações estão estabelecidas no artigo anterior, Conselhos, Comitês, Comissões e outros Órgãos colegiados poderão integrar a estrutura das Secretarias de Estado e dos Órgãos da Govemadoria
 
-**Parágrafo único.** Competem aos Órgãos colegiados as funções de normalização, deüberação, fiscalização, consulta, coordenação, assessoramento e formulação de políticas setoriais que lhe forem destinadas no seu ato de criação. 'Art. 48. Fica vedada a criação de unidades administrativas, de qualquer natureza, ou a qualquer título, com finalidade exclusiva de prestar apoio técnico ou administrativo aos Órgãos deque trata o artigo anterior. § Io O apoio previsto neste artigo deve ser prestado com os recursos físico- financeiros do Órgão cuja finalidade esteja mais próxima dos objetivos do colegiado.
+**Parágrafo único.** Competem aos Órgãos colegiados as funções de normalização, deüberação, fiscalização, consulta, coordenação, assessoramento e formulação de políticas setoriais que lhe forem destinadas no seu ato de criação. 'Art. 48. Fica vedada a criação de unidades administrativas, de qualquer natureza, ou a qualquer título, com finalidade exclusiva de prestar apoio técnico ou administrativo aos Órgãos deque trata o artigo anterior. § Io O apoio previsto neste artigo deve ser prestado com os recursos físico-financeiros do Órgão cuja finalidade esteja mais próxima dos objetivos do colegiado.
 
 § 2o Odisposto no parágrafo anterior não exclui a faculdade do colegiado de solicitar assessoria técnica a outros Órgãos cujas finalidades tenham relação com suas competências.
 

@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.567 de 29 de de 19 56. outubro Autoriza abertura de crédito especial destinado a auxiliar a Fe- deração Paraibana de Foot-Ball.
+LEI N. 1.567 de 29 de de 19 56. outubro Autoriza abertura de crédito especial destinado a auxiliar a Federação Paraibana de Foot-Ball.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Govêrno do Estado autoriza- do a abrir, no presente exercício, o crédito especial de que rente $11 cruzeiros (($ 40.000,00 ), destinado a cobrir a deg pesa com o preparo da pista do Campeonato Brasileiro de Foot- Ball.
+**Art. 1°** - Fica o Govêrno do Estado autorizado a abrir, no presente exercício, o crédito especial de que rente $11 cruzeiros (($ 40.000,00 ), destinado a cobrir a deg pesa com o preparo da pista do Campeonato Brasileiro de Foot- Ball.
 
 **Art. 2°** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraiba, en João Pessoa, 29 de outubro de 1956, 68e da Proclamação da Republica.

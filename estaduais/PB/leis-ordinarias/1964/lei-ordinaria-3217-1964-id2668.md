@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.217 , de 23 de de 19 64 novembro Inclui entre os isola- dos, de provimento efetivo, cargo de Diretor do DATM.
+LEI N.° 3.217 , de 23 de de 19 64 novembro Inclui entre os isolados, de provimento efetivo, cargo de Diretor do DATM.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

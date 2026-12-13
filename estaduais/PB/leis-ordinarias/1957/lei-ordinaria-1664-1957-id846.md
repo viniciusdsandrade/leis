@@ -21,4 +21,4 @@ LEI N. 1.664, de 11 de março de 1957 Reconhece de utilidade publ1- a a Escola C
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - É reconhecida de ut1l1dade publica a Escola Comercial "Adelino Pinto", sediada na cidade de An- tenor Navarro, município do mesmo nome. Art; 20 - Esta Lel entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de março de 1957, 69% da Proclamação da Repú blica. Toris Mitries
+**Art. 10** - É reconhecida de ut1l1dade publica a Escola Comercial "Adelino Pinto", sediada na cidade de Antenor Navarro, município do mesmo nome. Art; 20 - Esta Lel entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de março de 1957, 69% da Proclamação da Repú blica. Toris Mitries

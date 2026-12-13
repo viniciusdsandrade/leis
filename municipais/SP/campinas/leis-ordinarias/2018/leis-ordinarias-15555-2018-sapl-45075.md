@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/45075"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2018/45075/45075_texto_integral.pdf"
 sha256_fonte: "9b9cba04fc209bc309262ff6c5b0dfc320b597672052543e83eab655baa1e979"
-sha256_texto: "f95cff7b32e81ecaf7834c8de21b1e1d32710041e99c392c5dbc7b8c887b5b7b"
+sha256_texto: "95786776b0e7dd49968424c40fdda6693e396a396e614eb74b0f7d4d3c12a6b5"
 baixado_em: "2026-10-21"
 ---
 
@@ -169,7 +169,7 @@ IX - guarda, pela Administração, de todos os documentos relativos à eleição
 
 **Art. 19.** A vacância definitiva de cargo ocorrida durante o mandato será suprida por suplente, obedecida a ordem de colocação decrescente que consta na ata de eleição, sendo os motivos registrados em ata de reunião.
 
-**Art. 20.** A Administração designará, dentre seus representantes, o presidente da CIPA, e os representantes dos servidores escolherão, dentre os titulares, o vice- presidente.
+**Art. 20.** A Administração designará, dentre seus representantes, o presidente da CIPA, e os representantes dos servidores escolherão, dentre os titulares, o vice-presidente.
 
 **§ 1º** Em caso de afastamento definitivo do presidente, a Administração indicará o substituto em dois dias úteis, preferencialmente entre os membros da CIPA.
 

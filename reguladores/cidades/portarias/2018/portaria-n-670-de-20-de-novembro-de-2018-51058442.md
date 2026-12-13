@@ -29,7 +29,7 @@ O MINISTRO DE ESTADO DAS CIDADES, no uso das atribuições que lhe conferem os i
 
 3\. regularização fundiária: valor correspondente aos custos necessários à implementação do conjunto de ações que objetivem a regularização jurídico-fundiária do assentamento, objeto da intervenção, em favor das famílias moradoras.
 
-3.1 Poderão compor os custos da regularização fundiária as atividades jurídico- administrativas e técnicas que compõem o plano de regularização fundiária das áreas objeto da intervenção, excetuando-se aquelas cujas isenções já estejam previstas em Lei ou que já estejam contempladas em outros itens de composição do investimento:
+3.1 Poderão compor os custos da regularização fundiária as atividades jurídico-administrativas e técnicas que compõem o plano de regularização fundiária das áreas objeto da intervenção, excetuando-se aquelas cujas isenções já estejam previstas em Lei ou que já estejam contempladas em outros itens de composição do investimento:
 
 a) levantamento fundiário registral realizado perante o Cartório de Registro de Imóveis e órgãos públicos competentes;
 

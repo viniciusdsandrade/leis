@@ -17,13 +17,13 @@ GOVÊRN O DA PARAIBA
 
 LEI N.º 5.667 , de 13 de novembro de 19 92
 
-Autoriza o Governo do Estado da Paraíba a realizar a permuta de 02 (duas) Aero- naves de sua propried ade por outra de maior utilidad e, e adota outras provi- dências .
+Autoriza o Governo do Estado da Paraíba a realizar a permuta de 02 (duas) Aeronaves de sua propried ade por outra de maior utilidad e, e adota outras providências .
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica o Governo do Estado da Paraíba autori- zado, sem necessid ade de nova licitaçã o, em razão dos 02 (dois) lei- lões negativo s anterior mente realizad os e aprovaçã o pela Comissão es- pecialm ente designad a a procede r permuta de 02 (duas) Aeronav es de sua propried ade, uma modelo Bandeir ante EMB 110 Pl e outra Sêneca II EMB 810 c, pela Aeronave modelo CHEYENNE III, de propried ade da firma ARISTEK - Comércio e Aeronáu tica Ltda., nas condiçõe s estabele cidas nesta Lei.
+Art. lQ - Fica o Governo do Estado da Paraíba autorizado, sem necessid ade de nova licitaçã o, em razão dos 02 (dois) leilões negativo s anterior mente realizad os e aprovaçã o pela Comissão es- pecialm ente designad a a procede r permuta de 02 (duas) Aeronav es de sua propried ade, uma modelo Bandeir ante EMB 110 Pl e outra Sêneca II EMB 810 c, pela Aeronave modelo CHEYENNE III, de propried ade da firma ARISTEK - Comércio e Aeronáu tica Ltda., nas condiçõe s estabele cidas nesta Lei.
 
-Art. 2Q - O valor estipula do para as 02 (duas) Aerona- ves de propried ade do Estado, descrita s no art. lQ desta Lei, é de Cr$ 4.829.12 9.500,00 (quatro bilhões , oitocen tos e vinte e nove mi- lhões, cento e vinte e nove mil e quinhen tos cruzeiro s), e o valores tipulado para a Aeronave de propried ade da firma ARISTEK - Comércio e Aeronáu tica Ltda., também descrita no art. lQ, desta Lei, é de Cr$ 8.915.31 6.000,00 (oito bilhões , novecen tos e quinze milhões e trezen tos e dezesse is mil cruzeiro s), que serão consider ados para efeito de realizaç ão da permuta prevista no artigo anterio r.
+Art. 2Q - O valor estipula do para as 02 (duas) Aeronaves de propried ade do Estado, descrita s no art. lQ desta Lei, é de Cr$ 4.829.12 9.500,00 (quatro bilhões , oitocen tos e vinte e nove milhões, cento e vinte e nove mil e quinhen tos cruzeiro s), e o valores tipulado para a Aeronave de propried ade da firma ARISTEK - Comércio e Aeronáu tica Ltda., também descrita no art. lQ, desta Lei, é de Cr$ 8.915.31 6.000,00 (oito bilhões , novecen tos e quinze milhões e trezen tos e dezesse is mil cruzeiro s), que serão consider ados para efeito de realizaç ão da permuta prevista no artigo anterio r.
 
 CAE/nvs
 
@@ -31,6 +31,6 @@ CAE/nvs
 
 ga me nto se rá fe ito em
 
-II - O re st an te do pa id as p~ ns ais de ig ua l va lo r, de vi da me nt e co rr ig (d ez ) pa rc el as me ra vi er a su bs ti- po r ou tro Ín di ce of ic ia l qu e po rv en tu la TR ou ra 05 (c in - ter mi na çã o le ga l, ve nc en do -se a pr im ei tu í- la , po r de in ci so ga me nto da pa rc el a in ic ia l re fe rid a no co ) me se s ap ós o pa I. co n- da Pa ra íb a, se lh e 20 - Po de rá o Es tad o § II , in ci so o pa ga me nto da s pa rc el as pr ev is ta s no vi er , in ic ia r az o de ro , do ar t. 20 , an te s de de co rri do o pr do pa rá gr af o pr im ei tig o. 05 (c in co ) me se s, es ta be le ci do ne ste ar ca rê nc ia de ge ra is ga da s as di sp os iç õe s Ar t. 30 - Fi ca m re vo rs a à ma dis po nh am em co nt rá rio ou de fo rm a di ve ou es pe ci ai s qu e en te Le i. té ri a co nt id a na pr es su a - Es ta Le i en tra em vi go r na da ta de Ar t. 40
+II - O re st an te do pa id as p~ ns ais de ig ua l va lo r, de vi da me nt e co rr ig (d ez ) pa rc el as me ra vi er a su bs tipo r ou tro Ín di ce of ic ia l qu e po rv en tu la TR ou ra 05 (c in - ter mi na çã o le ga l, ve nc en do -se a pr im ei tu í- la , po r de in ci so ga me nto da pa rc el a in ic ia l re fe rid a no co ) me se s ap ós o pa I. co n- da Pa ra íb a, se lh e 20 - Po de rá o Es tad o § II , in ci so o pa ga me nto da s pa rc el as pr ev is ta s no vi er , in ic ia r az o de ro , do ar t. 20 , an te s de de co rri do o pr do pa rá gr af o pr im ei tig o. 05 (c in co ) me se s, es ta be le ci do ne ste ar ca rê nc ia de ge ra is ga da s as di sp os iç õe s Ar t. 30 - Fi ca m re vo rs a à ma dis po nh am em co nt rá rio ou de fo rm a di ve ou es pe ci ai s qu e en te Le i. té ri a co nt id a na pr es su a - Es ta Le i en tra em vi go r na da ta de Ar t. 40
 
 pu bl ic aç ão . Jo ão ESTADO DA PA RA !B A, em PALÃCIO DO GOVERNO DO Re pú - da de 19 92 ; 10 40 da Pr oc lam aç ão Pe ss oa , 13 de no ve mb ro bl ic a.

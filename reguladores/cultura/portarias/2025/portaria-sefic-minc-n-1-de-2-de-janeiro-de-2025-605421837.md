@@ -4398,7 +4398,7 @@ Prazo de Captação: 01/01/2025 à 31/12/2025
 
 2310892 - Festival de Teatro Associativo Nacional - FETAN
 
-Taunay Kligerman Produções Artísticas LTDA- ME
+Taunay Kligerman Produções Artísticas LTDA-ME
 
 CNPJ/CPF: 13.461.910/0001-13
 
@@ -34376,7 +34376,7 @@ Prazo de Captação: 01/01/2025 à 31/12/2025
 
 242640 - CIDA - Uma Opereta Brasileirada
 
-Maria Lua produções Artísticas LTDA- ME
+Maria Lua produções Artísticas LTDA-ME
 
 CNPJ/CPF: 09.008.407/0001-30
 

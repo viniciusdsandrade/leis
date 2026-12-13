@@ -25,7 +25,7 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, no uso das atr
 
 RESOLUÇÃO LEGISLATIVA:
 
-**Art. 1º** - Fica reorganizado, na forma dos anexos desta Resolução, o Quadro de Provimento Efetivo da Assembléia Legislativa do Estado do Amazo-nas.
+**Art. 1º** - Fica reorganizado, na forma dos anexos desta Resolução, o Quadro de Provimento Efetivo da Assembléia Legislativa do Estado do Amazonas.
 
 **Art. 2º** - Os atuais cargos de provimento efetivo ficam transformados, no quantitativo e na forma prevista do Anexo I desta Resolução, extintos os do Anexo I, da Lei nº 34, de 03 de fevereiro de 1.992.
 
@@ -33,7 +33,7 @@ RESOLUÇÃO LEGISLATIVA:
 
 **Art. 4º** - Observados os termos estabelecidos no Anexo III, os servidores serão reorganizados no quadro através de Ato do Presidente da Assembléia Legislativa, tendo por base a escolaridade apresentada e o tempo de efetivo serviço prestado a este Poder, contando até o dia 31 de maio de 1.994.
 
-**§ 1º** - Os critérios de maior tempo no Servi-ço Público e maior idade serão utilizados para desigualar as condições comuns.
+**§ 1º** - Os critérios de maior tempo no Serviço Público e maior idade serão utilizados para desigualar as condições comuns.
 
 **§ 2º** - Do Ato que promover a reestruturação caberá recurso à Mesa Diretora no prazo de 10 (dez) dias, constados da publicação.
 
@@ -45,13 +45,13 @@ II - a transposição ao cargo de Técnico Auxiliar, Classe Singular, ao servido
 
 III - a inserção na 2ª Classe do cargo de Assistente Legislativo ao servidor que contar, no mínimo, 10 (dez) anos de efetivo serviço prestado a Assembléia Legislativa, computados até o dia 31 de maio do corrente ano.
 
-**Art. 6º** - Os servidores da Assembléia Legislativa que integram o Quadro Suplementar, per-manecerão regidos pelos termos da Lei nº 2.018, de 17 de janeiro de 1.991, respeitadas as alterações promovidas pela Lei nº 2.083, de 25 de outubro de 1.991.
+**Art. 6º** - Os servidores da Assembléia Legislativa que integram o Quadro Suplementar, permanecerão regidos pelos termos da Lei nº 2.018, de 17 de janeiro de 1.991, respeitadas as alterações promovidas pela Lei nº 2.083, de 25 de outubro de 1.991.
 
-Parágrafo Único - Ato do Presidente da Assembléia Legislativa ratificará os servidores do Qua-dro Suplementar, considerando-se extintos os cargos que excederem aquele registro.
+Parágrafo Único - Ato do Presidente da Assembléia Legislativa ratificará os servidores do Quadro Suplementar, considerando-se extintos os cargos que excederem aquele registro.
 
 **Art. 7º** - Os proventos de responsabilidade da Assembléia Legislativa serão atualizados, atendidas as normas do
 
-ítem XXI, do artigo 109 da Constituição do Estado do Amazonas, mediante correla-ção estabelecida no Anexo IV desta Resolução.
+ítem XXI, do artigo 109 da Constituição do Estado do Amazonas, mediante correlação estabelecida no Anexo IV desta Resolução.
 
 **Art. 8º** - As despesas decorrentes desta Resolução correrão à conta da dotação orçamentária própria do Poder Legislativo.
 

@@ -27,7 +27,7 @@ CAPÍTULO Da Criação, Natureza Jurídica e Competências da Agência de Águas
 
 3. Nivel de Atuação instrumental 3. 1. Coordenadoria Administrativa e financeira 3. 1. 1 Núcleo de Administração Geral 3.1.2. Núcleo de Controle de Pessoal 3.1.3 Núcleo de Orçamento 3.1.4 Núcleo Financeiro
 
-4. Nivel de execução programática 4.1. Coordenadoria de Planejamento, Gestão de Recursos Hidricos , de Outorga e Cobrança pelo uso de Recursos Hidricos 4.2 Coordenadoria de Operação, manutenção de infra- estrutura hídrica, de Regulação e Fiscalização de Agricultura Irrigada 4.3. Coordenadoria de Planejamento, regulação e Fiscalização de Serviços de Saneamento.
+4. Nivel de execução programática 4.1. Coordenadoria de Planejamento, Gestão de Recursos Hidricos , de Outorga e Cobrança pelo uso de Recursos Hidricos 4.2 Coordenadoria de Operação, manutenção de infra-estrutura hídrica, de Regulação e Fiscalização de Agricultura Irrigada 4.3. Coordenadoria de Planejamento, regulação e Fiscalização de Serviços de Saneamento.
 
 5. Nível de Atuação Regional 5.1 Coordenadoria Regional.
 
@@ -149,7 +149,7 @@ li - Considerar o fato de que, sendo os cursos d'água localizados no Estado da 
 
 Ili - Considerar a ciasse de uso preponderante, em qu& se enquadra o corpo de água onde se localiza o uso ou a derivação, o consumo efetivo e a finalidade a que se destina.
 
-IV - Estabelecer a cobrança pela diluição, transporte e assimilação de efluentes de sistemas de esgotos ou outros contaminantes de qualquer natureza, considerando a classe de uso em que se enquadra o corpo de água receptor, a proporção da carga lançada em relação à vazão natural ou regularizada, ponderando se dentre outros os parámetros orgânicos físico- químicos e bacteriológicos dos efluentes.
+IV - Estabelecer a cobrança pela diluição, transporte e assimilação de efluentes de sistemas de esgotos ou outros contaminantes de qualquer natureza, considerando a classe de uso em que se enquadra o corpo de água receptor, a proporção da carga lançada em relação à vazão natural ou regularizada, ponderando se dentre outros os parámetros orgânicos físico-químicos e bacteriológicos dos efluentes.
 
 **§1º** - A definição das tarifas praticadas pelo uso de água bruta de domínio do Estado da Paraíba será estabelecida mediante Decreto do Governador do Estado, sendo esses valores previamente analisados e aprovados pelo Conselho Estadual de Recursos Hídricos, com base em estudos substanciados executados pela "AAGISA".
 

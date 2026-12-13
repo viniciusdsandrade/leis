@@ -15,13 +15,13 @@ baixado_em: 2026-11-21
 ---
 # Resolução CONAMA nº 26, de 7 de dezembro de 1994
 
-RESOLUÇÃO CONAMA nº 26, de 7 de dezembro de 1994 Publicada no DOU no 248, de 30 de dezembro de 1994, Seção 1, página 21347 Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONAMA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006 Define vegetação primária e secundária nos estágios ini- cial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado do Piauí. O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada pela Lei no 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199247, e tendo em vista o disposto em seu Regimento Interno, e Considerando a necessidade de definir vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica em cumprimento ao disposto no artigo 6o do Decreto no 750, de 10 de fevereiro de 1993, na Resolução CONAMA nº 10, de 1 de outubro de 1993, e a fim de orientar os procedimentos para licenciamento de atividades florestais no Estado do Piauí, resolve:
+RESOLUÇÃO CONAMA nº 26, de 7 de dezembro de 1994 Publicada no DOU no 248, de 30 de dezembro de 1994, Seção 1, página 21347 Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONAMA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006 Define vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado do Piauí. O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada pela Lei no 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199247, e tendo em vista o disposto em seu Regimento Interno, e Considerando a necessidade de definir vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica em cumprimento ao disposto no artigo 6o do Decreto no 750, de 10 de fevereiro de 1993, na Resolução CONAMA nº 10, de 1 de outubro de 1993, e a fim de orientar os procedimentos para licenciamento de atividades florestais no Estado do Piauí, resolve:
 
-**Art. 1o** Vegetação primária é aquela de máxima expressão local, com grande diversi- dade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies.
+**Art. 1o** Vegetação primária é aquela de máxima expressão local, com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies.
 
 **Parágrafo único.** A vegetação de que trata este artigo é composta pelas formações florestais denominadas Floresta Estacional Decidual (Florestas das Terras Baixas, Floresta Submontana e Floresta Montana), Floresta Estacional Semidecidual (Floresta Submontana e Floresta Montana), restingas e manguezais.
 
-**Art. 2o** Vegetação secundária ou em regeneração é aquela resultante dos processos natu- rais de sucessão, após supressão total ou parcial de vegetação primária por ações antrópicas ou causas naturais, podendo ocorrer árvores remanescentes da vegetação primária.
+**Art. 2o** Vegetação secundária ou em regeneração é aquela resultante dos processos naturais de sucessão, após supressão total ou parcial de vegetação primária por ações antrópicas ou causas naturais, podendo ocorrer árvores remanescentes da vegetação primária.
 
 **Art. 3o** Os estágios em regeneração da vegetação secundária a que se refere o artigo 6 do Decreto nº 750/93, passam a ser assim definidos: o
 
@@ -65,7 +65,7 @@ i) a florística está representada em maior freqüência por: Caesalpinia sp. (
 
 III - Estágio avançado de regeneração:
 
-a) fisionomia arbórea dominante sobre as demais, formando dossel fechado e rela- tivamente uniforme no porte, podendo ou não apresentar árvores emergentes; a altura média é superior a 12 m;
+a) fisionomia arbórea dominante sobre as demais, formando dossel fechado e relativamente uniforme no porte, podendo ou não apresentar árvores emergentes; a altura média é superior a 12 m;
 
 b) espécies emergentes ocorrendo com diferentes graus de intensidade;
 

@@ -21,7 +21,7 @@ LEI N. 1.684 de 29 de de 19 57. Março Autoriza a doação de imóvel e abre cre
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1e Fica o Govêrno do Fistado autorizado a adquirir um terreno medindo 67 metros de frente por 50 de fundos, situado nas proxinidades do Grupo Escolar "Dr. Cunha Lima", na (V1) 1a) de Remígio, e fazer doação do mesmo ao Serviço Especial de Sa- úde Pública (SESP), que o ut1lizará para a construção de um Pôsto de Saude na citada vila.
+Art. 1e Fica o Govêrno do Fistado autorizado a adquirir um terreno medindo 67 metros de frente por 50 de fundos, situado nas proxinidades do Grupo Escolar "Dr. Cunha Lima", na (V1) 1a) de Remígio, e fazer doação do mesmo ao Serviço Especial de Saúde Pública (SESP), que o ut1lizará para a construção de um Pôsto de Saude na citada vila.
 
 **Art. 2°** - É aberto à Secretaria das Finanças o crédito especial na importância de quarenta mil cruzeiros ( 0 .. 40.000,00), para o fim constante do artigo anterior.
 

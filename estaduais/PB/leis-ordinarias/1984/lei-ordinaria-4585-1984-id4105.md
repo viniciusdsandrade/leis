@@ -21,9 +21,9 @@ LEI NO 4.585, de 14 1984 de março de Autoriza extinção de Entidades Públicas
 
 O Governador do Estado da Paraiba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica autorizado o Governador a promover, no prazo de 180 dias, a reorganização administrativa do Estado, com a extinção, transformação, incorporação, fusão, cisão ou criação de órgãos da administração centralizada, ou en- tidades da Administração Direta Descentralizada, da Indireta, inclusive das fundações instituídas ou mantidas pelo Poder Publico Estadual, observadas as normas pertinentes da Legislação-Federal.
+**Art. 19** - Fica autorizado o Governador a promover, no prazo de 180 dias, a reorganização administrativa do Estado, com a extinção, transformação, incorporação, fusão, cisão ou criação de órgãos da administração centralizada, ou entidades da Administração Direta Descentralizada, da Indireta, inclusive das fundações instituídas ou mantidas pelo Poder Publico Estadual, observadas as normas pertinentes da Legislação-Federal.
 
-**Art. 29** - O Poder Executivo podera alterar a natureza juri- dica das entidades mencionadas no artigo anterior, mediante adoção de forma autărqui ca ou de órgão de regime especial. Parágrafo Unico - As autarquias ou órgão de regime especial que porventura venham a suceder as empresas publicas, as sociedades de economia mista e as fundações, nos termos do disposto neste artigo, serão instituidas por decreto do Poder Executivo, desde que:
+**Art. 29** - O Poder Executivo podera alterar a natureza juridica das entidades mencionadas no artigo anterior, mediante adoção de forma autărqui ca ou de órgão de regime especial. Parágrafo Unico - As autarquias ou órgão de regime especial que porventura venham a suceder as empresas publicas, as sociedades de economia mista e as fundações, nos termos do disposto neste artigo, serão instituidas por decreto do Poder Executivo, desde que:
 
 I - sejam mantidos os mesmos objetivos do órgão sucedido;
 
@@ -39,15 +39,15 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 121 maço / 1984
 
 -02- ferências do erário estadual para ocorrer às despesas de pessoal, encar gos sociais e custeios em geral.
 
-**Art. 49** - Os empregados das fundações, empre sas públicas ou sociedades de economia mista que forem transformadas em autarquias ou órgãos de regime especial, ou tiverem suas atividades ab- sorvidas por órgãos da administração centralizada ou autárquica já exis tentes, serão integrados sob o regime estatutário, como estatáveis, se, no prazo de trinta (30) dias, contados da publicação desta lei, mani - festarem, empressamente, opção por este regime jurídico de trabalho.
+**Art. 49** - Os empregados das fundações, empre sas públicas ou sociedades de economia mista que forem transformadas em autarquias ou órgãos de regime especial, ou tiverem suas atividades absorvidas por órgãos da administração centralizada ou autárquica já exis tentes, serão integrados sob o regime estatutário, como estatáveis, se, no prazo de trinta (30) dias, contados da publicação desta lei, mani - festarem, empressamente, opção por este regime jurídico de trabalho.
 
 **§ 19** - Decorrido o prazo de que trata este artigo, o silêncio do servidor implicará aceitação tácita pelo pelo car go, emprego, função e regime de trabalho anteriores.
 
-**§ 29** - Os servidores que não optarem pelo re gime de trabalho no órgão sucessor poderão ter os seus contratos rescin didos, ou suspensos, observadas as prescrições da legislação trabalhis- ta, a conveniência do serviço e a existencia de recursos. deră, excepcionalmente, a créterio do dider Execento, se de star o pe gime celetista, vinculando em todo e qualquer caso a contribuição pre- videnciária para o Instituto de Previdencia do Estado da Paraíba.
+**§ 29** - Os servidores que não optarem pelo re gime de trabalho no órgão sucessor poderão ter os seus contratos rescin didos, ou suspensos, observadas as prescrições da legislação trabalhista, a conveniência do serviço e a existencia de recursos. deră, excepcionalmente, a créterio do dider Execento, se de star o pe gime celetista, vinculando em todo e qualquer caso a contribuição previdenciária para o Instituto de Previdencia do Estado da Paraíba.
 
 **§ 40** - O disposto neste artigo aplica-se tam bem aos empregados que estejam com o seu contrato de trabalho suspenso.
 
-**Art. 59** - O Poder Executivo promoverá o en- quadramento dos servidores optantes pelo regime estatutário, em cargos compatíveis com as funções ou empregos anteriormente exercidos. Parágrafo Unico - A diferença que se verifi- car a menor entre os vencimentos dos novos cargos e a remuneração ante- clormente percebida, sera paga ao servidor como vantagem irreajustavel e pessoal, nominalmente identificável, e não servirá de base de dálculo para a concessão de qualquer vantagem ou incentivado funcional
+**Art. 59** - O Poder Executivo promoverá o enquadramento dos servidores optantes pelo regime estatutário, em cargos compatíveis com as funções ou empregos anteriormente exercidos. Parágrafo Unico - A diferença que se verificar a menor entre os vencimentos dos novos cargos e a remuneração ante- clormente percebida, sera paga ao servidor como vantagem irreajustavel e pessoal, nominalmente identificável, e não servirá de base de dálculo para a concessão de qualquer vantagem ou incentivado funcional
 
 - 03-
 
@@ -107,11 +107,11 @@ ESTADO DA PARAÍBA
 
 LEI N° 4.585, de 14 de março de 1984
 
-IV - promover as modificações de ordem orça- mentária necessárias ao cumprimento des ta Lei, mediante a abertura de créditos especiais ou suplementares ao orçamento vigente, respeitados os valores glo- bais nele consignados às entidades ex- tintas ou transformadas;
+IV - promover as modificações de ordem orçamentária necessárias ao cumprimento des ta Lei, mediante a abertura de créditos especiais ou suplementares ao orçamento vigente, respeitados os valores globais nele consignados às entidades extintas ou transformadas;
 
 V - expedir os demais atos normativos neces sários à execução desta Lei.
 
-**Art. 19** - Revogadas as disposições em con- trário, esta Lei entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de março de 1984, 969 da Proclamação da Repú blica. sovernador || Pedro Adelson Guedes dos Santos Secretário das Finanças Adailton Coelho Costa Secretário da Administração Marcelo Lopes de Figueiredo Secretário do Planejamento e Coordena- ção Geral Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 19** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de março de 1984, 969 da Proclamação da Repú blica. sovernador || Pedro Adelson Guedes dos Santos Secretário das Finanças Adailton Coelho Costa Secretário da Administração Marcelo Lopes de Figueiredo Secretário do Planejamento e Coordenação Geral Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 ESTADO DA PARAÍBA Elzir Nogueira Matos Secretário da Agricultura e Abastecimento Fernando Paulo Carrilho Milanez Secretário da Segurança Pública José Jackson Carneiro de Carvalho Secretário da Educação e Cultura Hermano Augusto de Almeida Secretário dos Transportes e Obras José Tota Soares de Figueiredo Secretário da Saúde Eitel Santiago de Brito Pereira Secretário de Serviços Sociais Amir Gaudêncio de Queiroz Secretário da Industria e do Comércio Patricio Leal de Melo Filho Secretario de Minas, Energia e Meio Ambiente Enivaldo Ribeiro Secretário de Saneamento e Habitação José Silvino Sobrinho Secretário de Recursos Hidricos
 

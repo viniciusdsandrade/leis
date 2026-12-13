@@ -637,7 +637,7 @@ GOVERNO DE RORAIMA ‘Amazõnia: Patrimônio dos Brasileiros”
 
 **Art. 74.** Ficam preservados os direitos adquiridos do servidor do quadro de pessoal efetivo da ALE-RR.
 
-**Art. 75.** O servidor regulamentado por esta Lei fará jus ao auxílio-alimentação, auxílio- saúde, auxílio-escola, auxílio-transporte, auxílio-natalidade, bem como a quaisquer outros que por ventura venham a ser implementados na ALE-RR, nos termos das respectivas resoluções.
+**Art. 75.** O servidor regulamentado por esta Lei fará jus ao auxílio-alimentação, auxílio-saúde, auxílio-escola, auxílio-transporte, auxílio-natalidade, bem como a quaisquer outros que por ventura venham a ser implementados na ALE-RR, nos termos das respectivas resoluções.
 
 **Art. 76.** Fica estabelecida a jornada de trabalho, no âmbito da estrutura administrativa da ALE-RR, de segunda a sexta-feira, em turnos assim distribuídos: — 1° Turno: das 7h30min às l3h3Omin, sendo 6 (seis) horas ininterruptas, com carga horária de 30 (trinta) horas semanais; II 2° Turno: das 1 3h às 1 9h, sendo 6 (seis) horas ininterruptas, com carga horária de —
 

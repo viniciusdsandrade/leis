@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.bomjardim.rj.leg.br/norma/27"
 fonte_texto: "https://sapl.bomjardim.rj.leg.br/media/sapl/public/normajuridica/1990/27/lei_organica_municipal_de_bom_jardim_-_rj_atualizada.pdf"
 sha256_fonte: "b2fe7296a2cc6fe9814ec0e50f9d2b27ac9c2e867eb8c8981bccbf53dbb1837c"
-sha256_texto: "6fd4d7cb920e9fc1fd94f770c3b8e56e8281791e0a933085eb2f0c3ca4d9680c"
+sha256_texto: "50510d269379655b24baedd225be8dc1a1664871c274bdbea9711f012e92aeaf"
 baixado_em: "2026-10-15"
 ---
 
@@ -146,7 +146,7 @@ XII - estabelecer a implantar política de educação para a segurança do trân
 
 **Art. 14.** É vedado ao Município:
 
-I - estabelecer cultos religiosos e igrejas, subvencioná-los, embaraçar- lhes o funcionamento ou manter com eles os seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público;
+I - estabelecer cultos religiosos e igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles os seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público;
 
 II - recusar fé aos documentos públicos;
 
@@ -550,7 +550,7 @@ II - promulgar e fazer publicar, obrigatoriamente, as resoluções e os
 
 decretos legislativos, sempre que o Presidente, ainda que se ache em exercício, deixar de fazê-lo no prazo estabelecido;
 
-III - promulgar e fazer publicar, obrigatoriamente, as leis, quando o Prefeito Municipal e o Presidente da Câmara, sucessivamente, tenham deixado de fazê- lo, sob pena de perda do mandato do membro da Mesa.
+III - promulgar e fazer publicar, obrigatoriamente, as leis, quando o Prefeito Municipal e o Presidente da Câmara, sucessivamente, tenham deixado de fazê-lo, sob pena de perda do mandato do membro da Mesa.
 
 ##### Seção XI Do Secretário da Câmara Municipal
 
@@ -772,7 +772,7 @@ XI - autorização para obtenção de empréstimo de particular.
 
 **§ 8º** - Se o Prefeito Municipal não promulgar a lei nos prazos previstos e, ainda no caso de sanção tácita, o Presidente da Câmara a promulgará e, se este
 
-não o fizer, no prazo de quarenta e oito horas, caberá ao Vice-Presidente fazê- lo obrigatoriamente. (Redação dada pela Emenda à Lei Orgânica nº 07, de 2006).
+não o fizer, no prazo de quarenta e oito horas, caberá ao Vice-Presidente fazê-lo obrigatoriamente. (Redação dada pela Emenda à Lei Orgânica nº 07, de 2006).
 
 **§ 9º** A manutenção do veto não restaura matéria suprimida ou modificada pela Câmara.
 
@@ -1404,7 +1404,7 @@ b) até ¼ (um quarto), de acordo com o que dispuser a lei estadual.
 
 **Art. 147.** A União entregará 22,5% do produto da arrecadação dos impostos sobre a renda e proventos de qualquer natureza e sobre produtos industrializados ao Fundo de Participação dos Municípios.
 
-**Parágrafo único.** As normas de entrega desses recursos serão estabelecidas em lei complementar, em obediência ao disposto no artigo 161, inciso II da Constituição Federal, com o objetivo de promover o equilíbrio sócio- econômico entre os Municípios.
+**Parágrafo único.** As normas de entrega desses recursos serão estabelecidas em lei complementar, em obediência ao disposto no artigo 161, inciso II da Constituição Federal, com o objetivo de promover o equilíbrio sócio-econômico entre os Municípios.
 
 **Art. 148.** A União entregará ao Município 70% (setenta por cento) do montante arrecadado, relativo ao imposto sobre operações de crédito, câmbio e seguro ou relativos a títulos ou valores mobiliários que venham a incidir sobre outro originário do Município.
 
@@ -1456,7 +1456,7 @@ d) prova oral eliminatória;
 
 e) presença, na banca examinadora, de parentes, até o terceiro grau, consanguíneos ou afins, dos candidatos inscritos, admitida a argüição de suspeição ou de impedimentos, nos termos da lei processual civil, sujeita, a decisão, a recurso hierárquico no prazo de 5 (cinco) dias.
 
-**Parágrafo único.** A participação de que trata o inciso I será dispensada se, em 10 (dez) dias o Conselho Seccional não se fizer apresentar, prosseguindo- se o concurso.
+**Parágrafo único.** A participação de que trata o inciso I será dispensada se, em 10 (dez) dias o Conselho Seccional não se fizer apresentar, prosseguindo-se o concurso.
 
 **Parágrafo único.** A participação de que trata o inciso I será dispensada se em 10 (dez) dias, o Conselho Seccional não se fizer apresentar após o comunicado oficial, prosseguindo-se o concurso. (Redação dada pela Emenda à Lei Orgânica nº 18, de 2022).
 
@@ -1910,7 +1910,7 @@ III - aprovar a instalação e o funcionamento de novos serviços públicos ou p
 
 **Art. 216.** O Município criará e implantará Sistema Municipal Público de sangue, componentes e derivados para garantir a auto-suficiência do Município no setor, assegurando a preservação da saúde do doador e do receptor de sangue, bem como a manutenção de laboratórios e Hemocentros nos Hospitais ligados ao Sistema Único de Saúde, segundo suas atribuições e competência.
 
-**Art. 217.** O Poder Público, mediante ação conjunta de suas áreas de Educação e Saúde, garantirá aos alunos da rede pública de ensino, acompanhamento médico-odontológico, e às crianças que ingressem no pré- escolar, exames e tratamentos oftalmológicos e fonoaudiológicos.
+**Art. 217.** O Poder Público, mediante ação conjunta de suas áreas de Educação e Saúde, garantirá aos alunos da rede pública de ensino, acompanhamento médico-odontológico, e às crianças que ingressem no pré-escolar, exames e tratamentos oftalmológicos e fonoaudiológicos.
 
 **Art. 218.** O Município instituirá mecanismos de controle e fiscalização adequados para coibir a imperícia, a negligência, a imprudência e a omissão de socorro nos estabelecimentos hospitalares oficiais e particulares, cominando penalidades severas aos culpados.
 
@@ -2204,9 +2204,9 @@ c) estímulos fiscais e financeiros;
 
 d) serviços de suporte informativo ou de mercado.
 
-**Art. 283.** É de responsabilidade do Município, no campo de sua competência, a realização de investimentos para formar e manter a infra- estrutura básica capaz de atrair, apoiar ou incentivar o desenvolvimento de atividades produtivas, seja diretamente ou mediante delegação ao setor privado para esse fim.
+**Art. 283.** É de responsabilidade do Município, no campo de sua competência, a realização de investimentos para formar e manter a infra-estrutura básica capaz de atrair, apoiar ou incentivar o desenvolvimento de atividades produtivas, seja diretamente ou mediante delegação ao setor privado para esse fim.
 
-**Parágrafo único.** A atuação do Município dar-se-á, inclusive, no meio rural, para a fixação de contingentes populacionais, possibilitando-lhes acesso ao meio de produção e geração de renda e estabelecendo a necessária infra- estrutura destinada a viabilizar esse propósito.
+**Parágrafo único.** A atuação do Município dar-se-á, inclusive, no meio rural, para a fixação de contingentes populacionais, possibilitando-lhes acesso ao meio de produção e geração de renda e estabelecendo a necessária infra-estrutura destinada a viabilizar esse propósito.
 
 **Art. 284.** Facilitar-se-á a instalação de pequenas indústrias no Município, aproveitando a matéria-prima da região (derivados da agricultura).
 

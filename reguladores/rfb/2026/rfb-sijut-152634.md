@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152634
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152634/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152634"
-sha256_texto: "20703ab4056d70fe7ceb5977b453dd92ac52855396ae65d7de0db45fb524cd9c"
+sha256_texto: "d871fa36d4634ad078ee6eaa6fb40ef321f4371cea7eee83409003eae9bc174f"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -163,7 +163,7 @@ a) na prestação de serviços hospitalares e de auxílio diagnóstico e terapia
 
 (...)
 
-**§ 3º** Para fins de aplicação do disposto na alínea “a” do inciso II do § 1º, entende- se como atendimento às normas da Anvisa, entre outras, a prestação de serviços em ambientes desenvolvidos de acordo com o item 3 - Dimensionamento,
+**§ 3º** Para fins de aplicação do disposto na alínea “a” do inciso II do § 1º, entende-se como atendimento às normas da Anvisa, entre outras, a prestação de serviços em ambientes desenvolvidos de acordo com o item 3 - Dimensionamento,
 
 Quantificação e Instalações Prediais dos Ambientes da Parte II - Programação Físico-Funcional dos Estabelecimentos Assistenciais de Saúde da Resolução RDC nº 50, de 21 de fevereiro de 2002, cuja comprovação deve ser feita mediante alvará da vigilância sanitária estadual ou municipal.
 
@@ -249,7 +249,7 @@ Lei nº 9.249/95, considerando a alteração promovida pela Lei nº 11.727/2008 
 
 Referência: Nota PGFN/CRJ/Nº 539/2017
 
-OBSERVAÇÃO 3: "Nos termos do art. 33, § 3º, da IN RFB 1700/2017, entende- se como atendimento às normas da Anvisa, entre outras, a prestação de serviços em ambientes desenvolvidos de acordo com o item 3 - Dimensionamento, Quantificação e Instalações Prediais dos Ambientes da Parte II - Programação Físico-Funcional dos Estabelecimentos Assistenciais de Saúde da Resolução RDC nº 50, de 21 de fevereiro de 2002, cuja comprovação deve ser feita mediante alvará da vigilância sanitária estadual ou municipal".
+OBSERVAÇÃO 3: "Nos termos do art. 33, § 3º, da IN RFB 1700/2017, entende-se como atendimento às normas da Anvisa, entre outras, a prestação de serviços em ambientes desenvolvidos de acordo com o item 3 - Dimensionamento, Quantificação e Instalações Prediais dos Ambientes da Parte II - Programação Físico-Funcional dos Estabelecimentos Assistenciais de Saúde da Resolução RDC nº 50, de 21 de fevereiro de 2002, cuja comprovação deve ser feita mediante alvará da vigilância sanitária estadual ou municipal".
 
 OBSERVAÇÃO 4: o acórdão proferido no REsp 1.116.399/BA impede sejam impostas limitações relacionadas aos serviços de Home Care e às sociedades que desempenham atividade com a utilização da estrutura de terceiro, muito embora essa última situação possa indicar que a sociedade não apresenta elemento de empresa.
 

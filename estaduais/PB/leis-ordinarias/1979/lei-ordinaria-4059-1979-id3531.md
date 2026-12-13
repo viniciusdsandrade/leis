@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** ~ Os dispositivos da Lei nº 4.043, de 12 de janeiro de 1979, adiante mencionados, passam a vigorar com a seguin te redação:
 
-**Art. 50** - Passarão a integrar as classes de que tra- ta o art, 29, desta Lei, mediante transposição, a requerimento, os atuais ocupantes de cargos de Agente Fiscal da Fazenda Estadual e de Agente Fiscal de Tributos Estaduais, observados os seguintes cri térios: I. - Na classe TAF-501.1
+**Art. 50** - Passarão a integrar as classes de que trata o art, 29, desta Lei, mediante transposição, a requerimento, os atuais ocupantes de cargos de Agente Fiscal da Fazenda Estadual e de Agente Fiscal de Tributos Estaduais, observados os seguintes cri térios: I. - Na classe TAF-501.1
 
-a) Os atuais ocupantes de cargos de Agente Fis- cal da Fazenda Estadual e Agente Fiscal dos Tributos Estaduais, classe "A"; II. - Na classe TAF-501.2
+a) Os atuais ocupantes de cargos de Agente Fiscal da Fazenda Estadual e Agente Fiscal dos Tributos Estaduais, classe "A"; II. - Na classe TAF-501.2
 
-a) Os atuais ocupantes de cargos de Agente Fis- cal da Fazenda Estadual, classe AF-2 e de Agente Fiscal dos Tributos Estaduais classe "B" ;
+a) Os atuais ocupantes de cargos de Agente Fiscal da Fazenda Estadual, classe AF-2 e de Agente Fiscal dos Tributos Estaduais classe "B" ;
 
 b) Os mencionados na alínea "a", do inciso I completo;
 
@@ -37,7 +37,7 @@ b) Os mencionados na alínea "a", do inciso I completo;
 
 2 . III. - Na classe TAF-501.3
 
-a) Os atuais ocupantes de cargos de Agente Fiscal da Fazenda Estadual, classe AF-3 e de Agente Fiscal dos Tributos Estadu- ais, classe "C";
+a) Os atuais ocupantes de cargos de Agente Fiscal da Fazenda Estadual, classe AF-3 e de Agente Fiscal dos Tributos Estaduais, classe "C";
 
 b) Os mencionados na alínea "a", do inciso II, deste artigo, que possuam curso de 20 grau completo;
 
@@ -45,7 +45,7 @@ c) Os mencionados na alínea "a", do inciso I, deste artigo, que possuam curso s
 
 a) Os atuais ocupantes de cargos de Agente Fiscal da Fazenda Estadual, classe AF-4;
 
-b) Os mencionados na alínea "a", do inciso II, deste artigo, que possuam curso su- perior completo de Administração, Conta bilidade, Direito e Economia;
+b) Os mencionados na alínea "a", do inciso II, deste artigo, que possuam curso superior completo de Administração, Conta bilidade, Direito e Economia;
 
 c) Os mencionados na alínea "a", do inciso I, deste artigo, que possuam curso supe rior completo de Administração, Contabi lidade, Direito e Economia, mais Curso de treinamento, na área fazendária, de no mínimo 150 horas;
 
@@ -55,17 +55,17 @@ a) Os mencionados na alínea "a", dos inci - sos III e IV deste artigo, que poss
 
 3.
 
-b) Os mencionados na alínea "a", do inciso II deste artigo, que possuam curso su- perior completo em Administração, Con- tabilidade, Direito e Economia, mais curso de treinamento, na área fazendã- ria, de no mínimo 240 horas.
+b) Os mencionados na alínea "a", do inciso II deste artigo, que possuam curso superior completo em Administração, Contabilidade, Direito e Economia, mais curso de treinamento, na área fazendã- ria, de no mínimo 240 horas.
 
-**Art. 69** - O requerimento de que trata o artigo anterior deverã ser dirigido ao Secretário da Administração, no prazo de 180 (cento e oitenta) dias, contados da data da publica- ção desta Lei."
+**Art. 69** - O requerimento de que trata o artigo anterior deverã ser dirigido ao Secretário da Administração, no prazo de 180 (cento e oitenta) dias, contados da data da publicação desta Lei."
 
 **Art. 29** - Revogadas as disposições em contrário esta Lei entrara em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de abril de 1979; 919 da Proclamação da República. Sanina Mm TARCISTO DE MIRANDA BURITY Devas. de Oswaldo Frigueiro do Valle stan Guedes Pereira Marcus Ubi
 
 LEI N° 4.059, de 06 de ABRIL DE 1979 ESTADO DA PARAIBA GOVERNO DA PARAIBA VETO PARCIAL No uso da prerrogativa que me outorga o art. 35 da Constituição do Estado, oponho o meu veto parcial ao Pro jeto de Lei n° 11/79, que modifica dispositivos da Lei n° 4.043, de 12 de janeiro de 1979. Faço-o em relação à alínea '¿' do inciso IV do
 
-art. 5º que permite a transposição, para a Classe TAF-501.4 de ocupantes de cargos de Agente Fiscal da Fazenda Estadu- al AF-3 e de Agentes Fiscais dos Tributos Estaduais Classe "C", portadores de curso de 2º Grau completo mais curso de treinamento na área fazendaria de, no mínimo, 180 horas. O dispositivo a que oponho veto, oriundo de e - menda do Poder Legislativo, é flagrantemente inconstitucio nal. Com efeito, o art. 30 da Carta Estadual precei- tua que é da competência exclusiva do Governador do Estado a iniciativa das leis que disponham sobre servidores publi cos do Estado, seu regime juridico, provimento de cargos estabilidade e aposentadoria (inciso III). Dispõe também que a esses projetos não serão admitidas emendas que aumen tem a despesa prevista (§ 1º). A emenda, em sendo complascente, fará carrear ' para a Classe TAF-501-4 maior número de Agentes Fiscais de Classes AF-3 e de Classe "C' portadores apenas de Curso de 2° Grau Completo e de treinamento na área fazendária de 180 horas, do que se a exigência se relacionasse com portado - res de Curso Superior, como o fazem os incisos as alíneas' "b' e "c', do mesmo inciso IV. Ora, essa generosidade fará elevar a despesa pre vista, sendo, porisso mesmo contrária à Constituição. A emenda é também discriminatória e, portanto , contrária ao interesse público. Exigindo para as demais si tuações (alíneas "b" e "c") Curso Superior específico, ado ta em relação aos servidores referidos na alínea "d', a e-
+art. 5º que permite a transposição, para a Classe TAF-501.4 de ocupantes de cargos de Agente Fiscal da Fazenda Estadual AF-3 e de Agentes Fiscais dos Tributos Estaduais Classe "C", portadores de curso de 2º Grau completo mais curso de treinamento na área fazendaria de, no mínimo, 180 horas. O dispositivo a que oponho veto, oriundo de e - menda do Poder Legislativo, é flagrantemente inconstitucio nal. Com efeito, o art. 30 da Carta Estadual preceitua que é da competência exclusiva do Governador do Estado a iniciativa das leis que disponham sobre servidores publi cos do Estado, seu regime juridico, provimento de cargos estabilidade e aposentadoria (inciso III). Dispõe também que a esses projetos não serão admitidas emendas que aumen tem a despesa prevista (§ 1º). A emenda, em sendo complascente, fará carrear ' para a Classe TAF-501-4 maior número de Agentes Fiscais de Classes AF-3 e de Classe "C' portadores apenas de Curso de 2° Grau Completo e de treinamento na área fazendária de 180 horas, do que se a exigência se relacionasse com portado - res de Curso Superior, como o fazem os incisos as alíneas' "b' e "c', do mesmo inciso IV. Ora, essa generosidade fará elevar a despesa pre vista, sendo, porisso mesmo contrária à Constituição. A emenda é também discriminatória e, portanto , contrária ao interesse público. Exigindo para as demais si tuações (alíneas "b" e "c") Curso Superior específico, ado ta em relação aos servidores referidos na alínea "d', a e-
 
-ESTADO DA PARAIBA GOVERNO DA PARAIBA xigência do simples curso de 2º grau completo mais curso de treinamento em área fazendária. Impõe-se, portanto, o veto oposto ao dispositivo que resultou da emenda do Poder Legislativo, por imperativo de ordem constitucional. Encaminha-se à Assembléia Legislativa para o cum- primento das exigências previstas na Carta Magna Estadual. TARCISIO DE MIRANDA BURITI GOVERNADOR
+ESTADO DA PARAIBA GOVERNO DA PARAIBA xigência do simples curso de 2º grau completo mais curso de treinamento em área fazendária. Impõe-se, portanto, o veto oposto ao dispositivo que resultou da emenda do Poder Legislativo, por imperativo de ordem constitucional. Encaminha-se à Assembléia Legislativa para o cumprimento das exigências previstas na Carta Magna Estadual. TARCISIO DE MIRANDA BURITI GOVERNADOR
 
 E P — CASA CIVIL DO GOVERNADOR
 
@@ -87,7 +87,7 @@ Interio, sectetaria ESTADO DA PARAÍBA SEGRETARIA DO INTERIOR E JUSTIÇA publica
 
 2. Distribuição atualmente em uso, os atos praticados com base nas Ta belas "B", "D" e "F", anexas, sob pena de nulidade.
 
-**§ 29** - No momento da distribuição dos atos in dicados neste artigo sera cobrada a taxa de Cr$ 5,00 (cinco cruzei ros), destinada às associações da Magistratura e do Ministério Pú- blico e à Fundação Epitácio Pessoa, atribuindo-se a esta a quantia de Cr$ 2,00 (dois cruzeiros) e o restante iateado entre as duas primeiras.
+**§ 29** - No momento da distribuição dos atos in dicados neste artigo sera cobrada a taxa de Cr$ 5,00 (cinco cruzei ros), destinada às associações da Magistratura e do Ministério Público e à Fundação Epitácio Pessoa, atribuindo-se a esta a quantia de Cr$ 2,00 (dois cruzeiros) e o restante iateado entre as duas primeiras.
 
 **§ 39** - Será depositado em estabelecimerto ban cârio, ou, na sua falta, na Coletoria Estadual, em conta especial, o produto da arrecadação da taxa mencionada no dispositivo supra, devendo o serventuário que a cobrar remeter, no prazo de 72 (seten ta e duas) horas, úteis, às referidas entidades, comprovante depósito.
 
@@ -113,7 +113,7 @@ V - Processo ou Recurso não previsto em outro item ........ 150,00
 
 VI - Exceção de Suspeição 80,00
 
-VII - Atos do Presidente e do Vice-Presidente a. Assinatura: 1. Carta de Sentença 15,00 2. De qualquer ordem que expedir e ter- mos não especificados . 15,00 3. De Alvara 15,00 b. Despacho admitindo ou negando Recurso Ex traordinário . 80,00 c. Distribuição 15,00
+VII - Atos do Presidente e do Vice-Presidente a. Assinatura: 1. Carta de Sentença 15,00 2. De qualquer ordem que expedir e termos não especificados . 15,00 3. De Alvara 15,00 b. Despacho admitindo ou negando Recurso Ex traordinário . 80,00 c. Distribuição 15,00
 
 VIII - Aos Desembargadores em Função singular no Cível ou Crime relatório sobre qualquer ma teria ...... 50,00
 
@@ -127,7 +127,7 @@ d. Pelo que exceder de Cr$50.000,00 até Cr$100.000,00, mais ...
 
 e. Pelo que exceder de Cr$100.000,00 mais
 
-II - (Omissis) a. Justificação: Averbação e Retificação de Registro Civil, Cancelamento de Protes- tos, Abertura de Testamento, Alimentos e, em geral, qualquer ação sobre o Esta do e Capacidade de Pessoa, exceto Sepa ração e Divórcio ...... 500,00 b. Separação e Divórcio .. 5.000,00 c. Cominatória; Declaratória; Venda e Arre matação de Bens; Ratificação de Protes tos Marítimos; Processos de Naturaliza ção; Atentados; Interpelações; e Medi das Preventivas . 2.000,00 d. Mandados de Segurança e Ações Possessõ rias; Nulidade de Patente de Invenção e marca de Indústria ou Comércio. 2.000,0ął
+II - (Omissis) a. Justificação: Averbação e Retificação de Registro Civil, Cancelamento de Protestos, Abertura de Testamento, Alimentos e, em geral, qualquer ação sobre o Esta do e Capacidade de Pessoa, exceto Sepa ração e Divórcio ...... 500,00 b. Separação e Divórcio .. 5.000,00 c. Cominatória; Declaratória; Venda e Arre matação de Bens; Ratificação de Protes tos Marítimos; Processos de Naturaliza ção; Atentados; Interpelações; e Medi das Preventivas . 2.000,00 d. Mandados de Segurança e Ações Possessõ rias; Nulidade de Patente de Invenção e marca de Indústria ou Comércio. 2.000,0ął
 
 e. Processo Criminal (Juiz Singular) ... 1.000,00 f. Processo Criminal (Juri) ............ 2.000,00 g. Habeas Corpus, Livramento Condicional e outros Processos Criminais ........ 500,00 h. Feitos não constantes das letras ante riores ... 1.000,00
 
@@ -135,7 +135,7 @@ III - (Omissis)
 
 IV - (Omissis)
 
-V - Atos não previstos nos itens anteriores. 18 - Ato dos Juizes 1. Abertura, numeração e rubrica de li vros excetuando-se dos Escrivães, Dis tribuidores e demais Serventuarios que servirem perante eles, e dos quais na da perceberão (de cada folha) 0,50 2. Expedição de Alvaras, exceto os reque ridos no curso de outro processo jurí dico ...... 3,00 3. Por todos os atos de despachos em processos de habilitação de casamen- to, inclusive sua celebração 15,00 4. Celebração fora do Cartório ou Sala das Audiências . 20,00 5. Da matricula de Oficina, impressora, Jornais e outros periódicos .. 10,00 6. Visto em Balanço em Casa Comercial .. 10,00 28 - Atos do Ministério Público
+V - Atos não previstos nos itens anteriores. 18 - Ato dos Juizes 1. Abertura, numeração e rubrica de li vros excetuando-se dos Escrivães, Dis tribuidores e demais Serventuarios que servirem perante eles, e dos quais na da perceberão (de cada folha) 0,50 2. Expedição de Alvaras, exceto os reque ridos no curso de outro processo jurí dico ...... 3,00 3. Por todos os atos de despachos em processos de habilitação de casamento, inclusive sua celebração 15,00 4. Celebração fora do Cartório ou Sala das Audiências . 20,00 5. Da matricula de Oficina, impressora, Jornais e outros periódicos .. 10,00 6. Visto em Balanço em Casa Comercial .. 10,00 28 - Atos do Ministério Público
 
 1. Por despachos em Processos de habi litação de Casamento............. 5,00 38 - Atos do Distribuidor 1. Ao Distribuidor, em escrituras, se rao atribuidos custas no valor de 15% das atribuidas ao Tabelião . 2. Nos atos da Tabela "p", serão co bradas custas de acordo com o item III, da Tabela 'B", desta Lei.
 
@@ -153,13 +153,13 @@ II - Do Registro integral de Contrato, titu lo ou documento com valor declarado:
 
 III - Averbação .... 30,00
 
-IV - Notificação, inclusive certidão, aver- bação à margem do registro e do docu- mento, e condução: a. Perímetro Urbano 50,00 b. Perímetro Pural 100,00
+IV - Notificação, inclusive certidão, averbação à margem do registro e do documento, e condução: a. Perímetro Urbano 50,00 b. Perímetro Pural 100,00
 
 V - Matrícula de Oficina Impressora, Jor nais e periódicos 200,00
 
 VI - Da inscrição de pessoas jurídicas de
 
-fins cientificos, culturais, beneficen- tes e religiosos, inclusive todos OS atos do processo de registro e o arqui- 150,00 vamento .... .......
+fins cientificos, culturais, beneficentes e religiosos, inclusive todos OS atos do processo de registro e o arqui- 150,00 vamento .... .......
 
 VII - Da inscrição de pessoas jurídicas de fins econômicos, incluindo todos OS atos do processo, registro e arquivamen to, sobre o capital: 180,00 a. Até Cr$100.000,00 até b. De mais de Cr$100.000,00 550,00 Cr$500.000,00, mais até c. De mais de Cr$500.000,00 750,00 Cr$1.000.000,00, mais d. De mais de Cr$1.000.000,00, por cada mil cruzeiros ou fração, mais 0,02% 12.000,00 sendo o máximo .
 
@@ -199,15 +199,15 @@ b. De mais de 5, até 10 (dez) anos... 80,00 c. De mais de 10, até 20 (vinte) a
 
 I - Dos Atos que lhe sejam permitidos pra ticar como Tabeliães de Notas, o taxa- do para estes.
 
-II - Do Casamento: a. Pela autuação dos documentos apre- sentados pelos nubentes, bem como todo e qualquer ato para essa fina- lidade, celebração no Cartório ou na Sala das Audiências e inscrição de Casamento religioso com efeito Civil, inclusive, certidão........ 350,00 b. Fora do Cartório ou da Sala de Au
+II - Do Casamento: a. Pela autuação dos documentos apresentados pelos nubentes, bem como todo e qualquer ato para essa finalidade, celebração no Cartório ou na Sala das Audiências e inscrição de Casamento religioso com efeito Civil, inclusive, certidão........ 350,00 b. Fora do Cartório ou da Sala de Au
 
 diências, excluida a condução que será fornecida pelo interessado........... 500,00 c. Havendo dispensa de proclamas ou de prazo, mais.......................... 100,00 a. Afixação de Edital de outro Cartório . 100.01
 
-III - Dos Assesntos, inclusive a primeira cer- tidão fornecida à parte, quer de Nascimen to ou Óbito: a. No prazo da Lei n° 6.014/1973 . 50,00 b. Fora do prazo . 60,00 c. Fora do prazo, sujeito a petição ao Juiz ...... 100,00
+III - Dos Assesntos, inclusive a primeira certidão fornecida à parte, quer de Nascimen to ou Óbito: a. No prazo da Lei n° 6.014/1973 . 50,00 b. Fora do prazo . 60,00 c. Fora do prazo, sujeito a petição ao Juiz ...... 100,00
 
 IV - Do Registro ou inscrição das Sentenças de emancipação, de interdição, tutela, opção de Nacionalidade, Separação, Consensual e Judicial e Divórcio, inclusive certidão 150,00
 
-V-Da Transcrição do Registro de Nascimento, Casamento ou Obito, verificado no estran- geiro, inclusive a certidão fornecida parte ........ 150,00
+V-Da Transcrição do Registro de Nascimento, Casamento ou Obito, verificado no estrangeiro, inclusive a certidão fornecida parte ........ 150,00
 
 VI - Retificação .. 100,00
 
@@ -229,7 +229,7 @@ c. Pelo excedente até Cr$5.000,00, mais 3,58 d. Pelo excedente até Cr$10.000,0
 
 II - Averbação, inclusive buscas, ções reais e pessoais, certidão, ta 1ão: a. Valor até Cr$1.000,00 1‚58 b. Sobre o que exceder de Cr$ 1.000,00 até Cr$5.000,00, mais . 1% c. Sobre o que exceder de Cr$5.000,00, mais ..... 0,58
 
-III - Do Loteamento, pela Lei n° 6.015/1973: a. Inscrição do memorial de loteamento urbano, além das despesas de publi- caçao por lote 50,00
+III - Do Loteamento, pela Lei n° 6.015/1973: a. Inscrição do memorial de loteamento urbano, além das despesas de publicaçao por lote 50,00
 
 b. Idem loteamento rural, por gleba ... 100,00 c. Averbação à margem da inscrição, o mesmo taxado no item II, desta Tabe la. d. De intimação, além das despesas de condução ou publicação pela impren sa, por lote .... 200,00 Nota 1. (Omissis)
 

@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002534
 
-Divulga a classificacao dos bancos com direito a guiche nas camaras de compen- sacao de Sao Paulo (SP), do Rio de Ja- neiro (RJ), de Brasilia (DF) e de Reci- fe (PE).
+Divulga a classificacao dos bancos com direito a guiche nas camaras de compensacao de Sao Paulo (SP), do Rio de Janeiro (RJ), de Brasilia (DF) e de Recife (PE).
 
-Tendo em vista as disposicoes contidas na Circular n. 1.880, de 11.01.91, fica estabelecido que as camaras de compensacao de Sao Paulo (SP), do Rio de Janeiro (RJ), de Brasilia (DF) e de Re- cife (PE) deverao obedecer, no periodo de 01.04.95 a 31.03.96, aos seguintes parametros:
+Tendo em vista as disposicoes contidas na Circular n. 1.880, de 11.01.91, fica estabelecido que as camaras de compensacao de Sao Paulo (SP), do Rio de Janeiro (RJ), de Brasilia (DF) e de Recife (PE) deverao obedecer, no periodo de 01.04.95 a 31.03.96, aos seguintes parametros:
 
 I - a quantidade de guiches instalados sera de 51 (cinquenta e um) nas camaras de Sao Paulo (SP) e do Rio de Janeiro (RJ), 35 (trinta e cinco) na de Brasilia (DF) e 26 (vinte e seis) na de Recife (PE);
 
-II - terao guiche permanente, conforme disposto no pa- ragrafo 1. do artigo 2. do regulamento anexo a Circular n. 1.880, o Banco do Brasil S.A. e as 4 (quatro) associacoes de bancos com as- sento no Grupo Consultivo para Assuntos de Compensacao;
+II - terao guiche permanente, conforme disposto no paragrafo 1. do artigo 2. do regulamento anexo a Circular n. 1.880, o Banco do Brasil S.A. e as 4 (quatro) associacoes de bancos com assento no Grupo Consultivo para Assuntos de Compensacao;
 
 III - os guiches restantes serao destinados aos bancos a seguir relacionados, em ordem alfabetica, classificados, em cada camara, de acordo com o volume de documentos recebidos no ano de 1994:
 
@@ -44,7 +44,7 @@ d) Recife (PE):
 
 1. Banco America do Sul S.A.; 2. Banco Bamerindus do Brasil S.A.; 3. Banco Bandeirantes S.A.; 4. Banco Banorte S.A.; 5. Banco Boavista S.A.; 6. Banco Bradesco S.A.; 7. Banco Cidade S.A.; 8. Banco de Credito Nacional S.A.; 9. Banco do Estado de Pernambuco S.A.; 10. Banco do Nordeste do Brasil S.A.; 11. Banco Economico S.A.; 12. Banco Itau S.A.; 13. Banco Mercantil S.A.; 14. Banco Meridional do Brasil S.A.; 15. Banco Nacional S.A.; 16. Banco Real S.A.; 17. Banco Rural S.A.; 18. Banco Safra S.A.; 19. Caixa Economica Federal; 20. Citibank N.A.; 21. Unibanco - Uniao de Bancos Brasileiros S.A.;
 
-IV - na hipotese de qualquer um dos bancos classifica- dos optar por ser representado, o executante do Servico de Compensa- cao de Cheques e Outros Papeis (SCCOP) oferecera o guiche vago aos demais bancos, obedecida a seguinte classificacao, por camara, em or- dem decrescente de volume de documentos recebidos em 1994, sob comu- nicacao ao Banco Central do Brasil/Departamento de Operacoes Banca- rias - DEBAN:
+IV - na hipotese de qualquer um dos bancos classificados optar por ser representado, o executante do Servico de Compensacao de Cheques e Outros Papeis (SCCOP) oferecera o guiche vago aos demais bancos, obedecida a seguinte classificacao, por camara, em ordem decrescente de volume de documentos recebidos em 1994, sob comunicacao ao Banco Central do Brasil/Departamento de Operacoes Bancarias - DEBAN:
 
 a) Sao Paulo (SP):
 
@@ -62,7 +62,7 @@ d) Recife (PE):
 
 1. Banco do Estado do Rio de Janeiro S.A.; 2. Banco Mercantil do Brasil S.A.; 3. Banco Noroeste S.A.; 4. Banco do Estado de Sao Paulo S.A.; 5. Banco Frances e Brasileiro S.A.; 6. Banco Sudameris Brasil S.A.; 7. Banco Brasileiro Comercial S.A. - BBC; 8. The First National Bank of Boston; 9. Banco do Estado do Rio Grande do Sul S.A.; 10. Banco de Credito Real de Minas Gerais S.A.
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 3. Fica revogada, a partir de 01.04.95, a Carta-Circular n. 2.436, de 07.02.94.
 

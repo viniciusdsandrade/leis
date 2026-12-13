@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.esperafeliz.mg.leg.br/norma/1340"
 fonte_texto: "https://sapl.esperafeliz.mg.leg.br/media/sapl/public/normajuridica/2000/1340/1340_texto_integral.pdf"
 sha256_fonte: "610f8390a20fa9b8a4bcd452cffa92f5eea1086b4999d0092e14cde63098e482"
-sha256_texto: "0196b93788b24487f3dd497221adad9a3c89e958f8bff97b5e4d552394d4fd18"
+sha256_texto: "1ba2dae24add05f4998622ad7e680c783f6f41d266f0b76f0a032d2560e1b360"
 baixado_em: "2026-10-16"
 ---
 
@@ -635,7 +635,7 @@ III – Para desempenhar missões temporárias, de caráter cultural ou de inter
 
 **§ 1º** - Não perderá o mandato, considerando-se automaticamente licenciado, o Vereador investido em cargo comissionado, conforme o previsto, no artigo 37, inciso II, alínea “a” desta Lei Orgânica.
 
-**§ 2º** - Ao Vereador licenciado nos termos dos incisos I e III, a Câmara poderá determinar o pagamento, no valor que estabelecer e na forma que especificar, de auxílio- doença ou de auxílio especial.
+**§ 2º** - Ao Vereador licenciado nos termos dos incisos I e III, a Câmara poderá determinar o pagamento, no valor que estabelecer e na forma que especificar, de auxílio-doença ou de auxílio especial.
 
 **§ 3º** - O auxílio de que trata o parágrafo anterior poderá ser fixado no curso da legislatura e não será computado para o efeito de cálculo da remuneração dos Vereadores.
 
@@ -939,7 +939,7 @@ PARÁGRAFO ÚNICO – O Prefeito será julgado pela prática de crime de respons
 
 **Art. 71** – Serão infrações político-administrativas do Prefeito as previstas em Lei Federal.
 
-PARÁGRAFO ÚNICO – O Prefeito será julgado pela prática de infrações político- administrativas perante a Câmara.
+PARÁGRAFO ÚNICO – O Prefeito será julgado pela prática de infrações político-administrativas perante a Câmara.
 
 **Art. 72** – Será declarado vago, pela Câmara Municipal, o cargo de Prefeito quando:
 
@@ -1623,7 +1623,7 @@ Da Família, da Educação, da Cultura e do Desporto
 
 **§ 2º** - A Lei disporá sobre a assistência a idosos, a maternidade e aos excepcionais.
 
-**§ 3º** - Compete ao Município suplementar a legislação federal e estadual dispondo sobre a proteção à infância, à juventude e às pessoas portadoras de deficiência, garantindo- lhes o acesso a logradouros, edifícios públicos e veículos de transporte coletivo.
+**§ 3º** - Compete ao Município suplementar a legislação federal e estadual dispondo sobre a proteção à infância, à juventude e às pessoas portadoras de deficiência, garantindo-lhes o acesso a logradouros, edifícios públicos e veículos de transporte coletivo.
 
 **§ 4º** - Para a execução do previsto neste artigo, serão adotadas, entre outras, as seguintes medidas:
 
@@ -1703,7 +1703,7 @@ PARÁGRAFO ÚNICO – Os recursos de que trata este artigo serão destinados a b
 
 **Art. 159** – O Município aplicará, anualmente, nunca menos de 25% (vinte e cinco por cento), no mínimo, da receita resultante de impostos, compreendida e proveniente de transferência, na manutenção e desenvolvimento do ensino.
 
-**Art. 160** – O Município realizará anualmente o Censo Escolar com o cadastramento de crianças de zero a seis anos, afim de oferecer um melhor atendimento à clientela do pré- escolar, principalmente onde haja demanda.
+**Art. 160** – O Município realizará anualmente o Censo Escolar com o cadastramento de crianças de zero a seis anos, afim de oferecer um melhor atendimento à clientela do pré-escolar, principalmente onde haja demanda.
 
 **Art. 161** – O Município deverá elaborar o Estatuto do Magistério, que será aprovado por Lei.
 
@@ -1739,7 +1739,7 @@ V – Noções de higiene.
 
 **Art. 168** – O Município promoverá eventos cívicos culto-educacionais nos estabelecimentos de ensino, exigindo-se o canto do Hino Nacional e do Município,
 
-estimulando ainda a participação de todas as escolas municipais nos eventos cívicos, fazendo- se representar por Comissão de Alunos e Professores.
+estimulando ainda a participação de todas as escolas municipais nos eventos cívicos, fazendo-se representar por Comissão de Alunos e Professores.
 
 **Art. 169** – O Município incentivará a criação de uma mini-biblioteca em cada estabelecimento de ensino.
 

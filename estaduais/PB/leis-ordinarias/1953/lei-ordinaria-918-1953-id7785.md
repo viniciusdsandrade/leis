@@ -25,7 +25,7 @@ O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e
 
 **Art. 29** - A pensão concedida será partilhada entre a viúva e filhos, una metade cabendo aquela e a outra a estes, enquanto subsistir sua menoridade.
 
-**Art. 30** - Para ocorrer às despesas com a exe- cução da presente lei, no exercício em curso, fica o Govêrno do Estado autorizado a abrir o crédito especial até a impor- tância de $ 10.000,00 (dez m11 cruzeiros).
+**Art. 30** - Para ocorrer às despesas com a execução da presente lei, no exercício em curso, fica o Govêrno do Estado autorizado a abrir o crédito especial até a importância de $ 10.000,00 (dez m11 cruzeiros).
 
 Art. 4e - Esta lei entrará em vigor a partir da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de agosto de 1953; 650 da Proclamação da Re publica. jenni le de linera
 

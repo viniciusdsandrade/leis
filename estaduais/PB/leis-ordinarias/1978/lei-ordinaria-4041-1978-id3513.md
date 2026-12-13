@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica reconhecido de Utilidade Pública o COLÉ GIO TÉCNICO "DOM VITAL", com sede e foro na cidade de Catolé do Rocha, neste Estado.
 
-**Art. 2º** - Esta Lei entrara em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de dezembro de 1978; 900 da Proclamação da República. GOVERNADOR ( Adailton Coelho Costa ) ( João Maurício de Lima Neves )
+**Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de dezembro de 1978; 900 da Proclamação da República. GOVERNADOR ( Adailton Coelho Costa ) ( João Maurício de Lima Neves )

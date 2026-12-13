@@ -29,7 +29,7 @@ I – incentivar a conscientização dos consumidores pela escolha de produtos p
 
 II – estimular o consumo consciente de água, energia e de outros recursos naturais, renováveis e não renováveis, no âmbito residencial e das atividades de produção, de comércio e de serviços;
 
-III – promover a redução do acúmulo de resíduos sólidos, através de medidas pós- consumo de embalagens, pilhas, baterias, pneus, lâmpadas e outros produtos considerados perigosos ou de difícil decomposição;
+III – promover a redução do acúmulo de resíduos sólidos, através de medidas pós-consumo de embalagens, pilhas, baterias, pneus, lâmpadas e outros produtos considerados perigosos ou de difícil decomposição;
 
 IV – criar política de redução de embalagens por parte do fabricante, utilizando processos que eliminam ou reduzem o resíduo da fonte ou permitem o reuso ou a reciclagem;
 

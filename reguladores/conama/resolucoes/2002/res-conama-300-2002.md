@@ -27,17 +27,17 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe s�
 
 § 2o A autorização será emitida, após vistoria técnica pelo órgão ambiental competente e terá prazo de validade de noventa dias, podendo ser prorrogada, excepcionalmente, por mais trinta dias, mediante justificativa. ...................................................................”
 
-**Art. 2o** Poderá ser autorizado o corte de exemplares de espécies da flora nativa amea- çadas de extinção, além do disposto no artigo anterior, nos seguintes casos:
+**Art. 2o** Poderá ser autorizado o corte de exemplares de espécies da flora nativa ameaçadas de extinção, além do disposto no artigo anterior, nos seguintes casos:
 
 I - quando o risco à vida ou ao patrimônio for comprovado por meio de laudo técnico, emitido pelo órgão ambiental ou florestal competente;
 
-II - de exemplares localizados em áreas urbanas consolidadas e devidamente licenci- ados com comprovada inexistência de alternativas;
+II - de exemplares localizados em áreas urbanas consolidadas e devidamente licenciados com comprovada inexistência de alternativas;
 
 III - necessários para a realização de pesquisas cientificas;
 
 IV - nos casos de utilidade pública.
 
-**Art. 3o** Os casos previstos nos arts. 1o e 2o desta Resolução ficam condicionados à res- pectiva autorização para corte e transporte, expedida pelo órgão ambiental ou florestal competente, bem como à reposição florestal obrigatória da espécie, após comprovação de regularidade ambiental da propriedade e cumprimento integral de toda a legislação ambiental e florestal vigente.
+**Art. 3o** Os casos previstos nos arts. 1o e 2o desta Resolução ficam condicionados à respectiva autorização para corte e transporte, expedida pelo órgão ambiental ou florestal competente, bem como à reposição florestal obrigatória da espécie, após comprovação de regularidade ambiental da propriedade e cumprimento integral de toda a legislação ambiental e florestal vigente.
 
 **Art. 4o** Esta Resolução entra em vigor na data de sua publicação.
 

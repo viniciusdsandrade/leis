@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA julho de 19 76
 
-LEI N.° 3.851 , de 19 de Reconhece de Utilidade Pú blica a Sociedade Paraibana de Le- tras e Artes.
+LEI N.° 3.851 , de 19 de Reconhece de Utilidade Pú blica a Sociedade Paraibana de Letras e Artes.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

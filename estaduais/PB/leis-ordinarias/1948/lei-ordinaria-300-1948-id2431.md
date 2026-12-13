@@ -21,7 +21,7 @@ LEI Nº 300 DE 27 DE DEZEMBRO DE 1948 Autoriza o Poder Executivo a abrir o credi
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir à Secretaria de Educação e Saúde pública, o crédi- to especial até $120.000,00 (cento e vinte m11 cruzeiros ) para a construção de um edificio destinado ao Grupo Esco - lar da vila de Seridó, do municinio de Ibiapinópolis.
+**Art. 19** - Fica o Poder Executivo autorizado a abrir à Secretaria de Educação e Saúde pública, o crédito especial até $120.000,00 (cento e vinte m11 cruzeiros ) para a construção de um edificio destinado ao Grupo Esco - lar da vila de Seridó, do municinio de Ibiapinópolis.
 
 **Parágrafo único** - O prédio de que fala o ar tigo acima constará de dois salões de aulas e demais depar tamentos necessários aos fins a que é destinado.
 

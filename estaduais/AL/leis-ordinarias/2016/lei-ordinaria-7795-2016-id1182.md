@@ -103,7 +103,7 @@ III – analisar e propor a revisão do percentual de investimento público em e
 
 **§ 6º** O fortalecimento do regime de colaboração entre o Estado e os Municípios incluirá a instituição de instâncias permanentes de negociação, cooperação e pactuação no Estado.
 
-**§ 7º** O fortalecimento do regime de colaboração entre o Estado e os Municípios dar- se-á, inclusive, mediante a adoção de arranjos de desenvolvimento da educação.
+**§ 7º** O fortalecimento do regime de colaboração entre o Estado e os Municípios dar-se-á, inclusive, mediante a adoção de arranjos de desenvolvimento da educação.
 
 **§ 8º** (VETADO).
 
@@ -405,7 +405,7 @@ Meta 5: Alfabetizar todas as crianças, com aprendizagem adequada, no máximo, a
 
 5.9) Apoiar, em regime de colaboração, a alfabetização de crianças do campo, indígenas, quilombolas e de populações itinerantes, com a produção de materiais didáticos específicos, e desenvolver instrumentos de acompanhamento que considerem o uso da língua materna pelas comunidades indígenas e a identidade cultural das comunidades quilombolas, tendo como principais orientadores os Direitos Humanos e, por extensão, a Educação em Direitos Humanos;
 
-5.10) Promover, a partir do primeiro ano de vigência do PEE-AL, a formação inicial e continuada de professores/as para a alfabetização de crianças, com o conhecimento de novas tecnologias educacionais e práticas pedagógicas inovadoras, articulando programas de pós- graduação lato e stricto sensu e ações de formação continuada de professores/as para a alfabetização entre as secretarias de educação do Estado e dos Municípios e as IES ofertantes;
+5.10) Promover, a partir do primeiro ano de vigência do PEE-AL, a formação inicial e continuada de professores/as para a alfabetização de crianças, com o conhecimento de novas tecnologias educacionais e práticas pedagógicas inovadoras, articulando programas de pós-graduação lato e stricto sensu e ações de formação continuada de professores/as para a alfabetização entre as secretarias de educação do Estado e dos Municípios e as IES ofertantes;
 
 5.11) Promover, em regime de colaboração, a alfabetização das pessoas com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação, considerando as suas especificidades, inclusive a alfabetização bilíngue de pessoas surdas, sem estabelecimento de terminalidade temporal; e
 
@@ -465,7 +465,7 @@ b) no 9º (nono) ano de vigência deste PEE, pelo menos 70% (setenta por cento) 
 
 7.5) Promover o processo contínuo de autoavaliação das escolas de educação básica, por meio de instrumentos de avaliação que orientem a elaboração de planejamento estratégico, a melhoria contínua da qualidade educacional, a formação continuada dos/as profissionais da educação e o aprimoramento da gestão democrática;
 
-7.6) Dotar as escolas públicas da rede estadual de infraestrutura material, didático- pedagógica e tecnológica, garantindo um número compatível de profissionais em educação que possibilite empregar tal estrutura em prol de um ensino de boa qualidade, em todos os níveis, etapas e modalidades;
+7.6) Dotar as escolas públicas da rede estadual de infraestrutura material, didático-pedagógica e tecnológica, garantindo um número compatível de profissionais em educação que possibilite empregar tal estrutura em prol de um ensino de boa qualidade, em todos os níveis, etapas e modalidades;
 
 7.7) Formalizar e executar os planos de ações articuladas dando cumprimento às metas de qualidade estabelecidas para a educação básica pública e às estratégias de apoio técnico e financeiro voltadas à melhoria da gestão educacional, à formação inicial e continuada de professores/as e dos demais profissionais da escola, à ampliação e ao desenvolvimento de recursos pedagógicos e à melhoria e expansão da infraestrutura física da rede escolar, com atenção especial às escolas do campo, indígenas e quilombolas;
 
@@ -509,7 +509,7 @@ b) no 9º (nono) ano de vigência deste PEE, pelo menos 70% (setenta por cento) 
 
 7.27) Implementar políticas interinstitucionais de inclusão e permanência na escola para adolescentes e jovens que se encontram em regime de liberdade assistida e em situação de rua, assegurando os princípios da Lei Federal nº 8.069, de 13 de julho de 1990 – Estatuto da Criança e do Adolescente;
 
-7.28) Garantir nos currículos escolares conteúdos sobre a história e as culturas afro- brasileira e indígenas e implementar ações educacionais, nos termos das Leis Federais nºs 10.639, de 09 de janeiro de 2003, e 11.645, de 10 de março de 2008, assegurando-se a implementação das respectivas diretrizes curriculares nacionais, por meio de ações colaborativas com fóruns de educação para a diversidade étnico-racial e indígena, conselhos escolares, equipes pedagógicas e a sociedade civil;
+7.28) Garantir nos currículos escolares conteúdos sobre a história e as culturas afro-brasileira e indígenas e implementar ações educacionais, nos termos das Leis Federais nºs 10.639, de 09 de janeiro de 2003, e 11.645, de 10 de março de 2008, assegurando-se a implementação das respectivas diretrizes curriculares nacionais, por meio de ações colaborativas com fóruns de educação para a diversidade étnico-racial e indígena, conselhos escolares, equipes pedagógicas e a sociedade civil;
 
 7.29) Consolidar, conforme previsto na Resolução nº 40 de dezembro 2014 do Conselho Estadual de Educação de Alagoas – CEE/AL, a educação escolar no campo de populações tradicionais, de populações itinerantes e de comunidades indígenas e quilombolas, respeitando a articulação entre os ambientes escolares e comunitários, de forma a garantir o desenvolvimento sustentável e preservação da identidade cultural com a participação da comunidade na definição do modelo de organização pedagógica e de gestão das instituições, consideradas as práticas socioculturais e as formas particulares de organização do tempo;
 
@@ -787,7 +787,7 @@ superior, com vistas a potencializar a atuação regional, buscando maior visibi
 
 13.7) Elevar gradualmente a taxa de conclusão média dos cursos de graduação presenciais nas universidades públicas estaduais, de modo a atingir 90% (noventa por cento) em 2020 e fomentar a melhoria dos resultados de aprendizagem, de modo que, em 05 (cinco) anos, pelo menos, 60% (sessenta por cento) dos estudantes apresentem desempenho positivo igual ou superior a 60% (sessenta por cento) no Exame Nacional de Desempenho de Estudantes – ENADE e, no último ano de vigência, pelo menos 75% (setenta e cinco por cento) dos estudantes obtenham desempenho positivo igual ou superior a 75% (setenta e cinco por cento), nesse exame, em cada área de formação profissional;
 
-13.8) Promover a formação inicial e continuada dos (as) profissionais técnico- administrativos da educação superior estadual;
+13.8) Promover a formação inicial e continuada dos (as) profissionais técnico-administrativos da educação superior estadual;
 
 13.9) Prover condições às IES públicas estaduais de atender aos requisitos de oferta de programas de Pós-Graduação Lato e Stricto Sensu;
 
@@ -831,7 +831,7 @@ Estratégias:
 
 14.14) Assegurar que a FAPEAL estimule a pesquisa aplicada nas universidades estaduais, em parceria com outras instituições de ensino superior ou ICT’s de modo a incrementar a inovação e a produção e registro de patentes;
 
-14.15) Assegurar que a FAPEAL amplie o investimento na formação de pós- graduados em stricto sensu, inclusive com bolsas de apoio.
+14.15) Assegurar que a FAPEAL amplie o investimento na formação de pós-graduados em stricto sensu, inclusive com bolsas de apoio.
 
 14.16) Implantar e ampliar a oferta de programas de pós-graduação stricto sensu, especialmente os de doutorado, nos campi novos abertos em decorrência dos programas de expansão e interiorização das instituições superiores públicas estaduais; e
 
@@ -867,7 +867,7 @@ Estratégias:
 
 15.13) Participar da instituição do programa nacional de concessão de bolsas de estudos para que os/as professores/as de idiomas das escolas públicas de educação básica realizem estudos de imersão e aperfeiçoamento nos países que tenham como idioma nativo as línguas que lecionem;
 
-15.14) Desenvolver e divulgar modelos de formação docente para a educação profissional que valorizem a experiência prática, por meio da oferta, nas redes estaduais de educação profissional, de cursos voltados à complementação e certificação didático- pedagógica de profissionais experientes;
+15.14) Desenvolver e divulgar modelos de formação docente para a educação profissional que valorizem a experiência prática, por meio da oferta, nas redes estaduais de educação profissional, de cursos voltados à complementação e certificação didático-pedagógica de profissionais experientes;
 
 15.15) As escolas das redes pública e privada, de todos os níveis, desenvolverão atividades pedagógicas com o objetivo de transmitir aos alunos informações sobre as consequências do uso de drogas lícitas e ilícitas;
 
@@ -891,9 +891,9 @@ Estratégias:
 
 16.6) Desenvolver e consolidar políticas de produção e disseminação de materiais pedagógicos que promovam a educação em direitos humanos;
 
-16.7) Fomentar, em articulação com as IES, a ampliação da oferta de cursos de pós- graduação nas diferentes áreas do magistério, voltados para a prática educacional, destinados com prioridade para os profissionais de educação básica pública, a partir da vigência deste PEE;
+16.7) Fomentar, em articulação com as IES, a ampliação da oferta de cursos de pós-graduação nas diferentes áreas do magistério, voltados para a prática educacional, destinados com prioridade para os profissionais de educação básica pública, a partir da vigência deste PEE;
 
-16.8) Assegurar, pela FAPEAL, a ampliação da oferta de bolsas de estudo para pós- graduação dos professores e das professoras e demais profissionais da educação básica;
+16.8) Assegurar, pela FAPEAL, a ampliação da oferta de bolsas de estudo para pós-graduação dos professores e das professoras e demais profissionais da educação básica;
 
 16.9) Fortalecer a formação dos/as professores/as das escolas públicas de educação básica, por meio da implementação das ações do Plano Nacional do Livro e Leitura e da instituição de programa nacional de disponibilização de recursos para acesso a bens culturais pelo magistério público; e
 

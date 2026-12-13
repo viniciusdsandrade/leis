@@ -107,13 +107,13 @@ GOVERNO DO ESTADO NIVEL DE ASSESSORAMENTO Chefia de Gabinete NÍVEL DE ATUAÇÃO
 
 NIVEL DE EXECUÇÃO PROGRAMÁTICA Coordenadoria Técnica Coordenadoria de Projetos Espec1a1s
 
-**Art.6°** - Passa a denominar- se Secretário Extraordinário de Articulação Governamental, símbolo SE-1, o cargo de provimento em comissão de Chefe do Escritório de Representação do Governo do Estado em Brasília, símbolo SE-1
+**Art.6°** - Passa a denominar-se Secretário Extraordinário de Articulação Governamental, símbolo SE-1, o cargo de provimento em comissão de Chefe do Escritório de Representação do Governo do Estado em Brasília, símbolo SE-1
 
 **Art. 7°** - A competência dos órgãos e atribuições dos dirigentes da Secretaria Extraordinária de Articulação Governamental serão definidas em Decreto
 
 **Parágrafo único** - Os cargos de provimento em comissão necessários ao funcionamento da Secretaria Extraord1nar1a de Artjc11!ação Governamental são os constantes do Anexo li a esta lei..
 
-**Art. 8°** - Fica o Poder Executivo autorizado a transferir para a Secretaria Extraordinária de Comunicação Institucional e para a Secretaria Extraordinária de Articulação Governamental· os saldos das dotações orçamentárias destinadas á Assessoria de Comunica<;,ão do Gabinete Civil e ao Escritório de Representação Go- verno do Estado em Bras1lia, para o corrente exercício
+**Art. 8°** - Fica o Poder Executivo autorizado a transferir para a Secretaria Extraordinária de Comunicação Institucional e para a Secretaria Extraordinária de Articulação Governamental· os saldos das dotações orçamentárias destinadas á Assessoria de Comunica<;,ão do Gabinete Civil e ao Escritório de Representação Governo do Estado em Bras1lia, para o corrente exercício
 
 **Art. 9°** - São declarados extintos os cargos de provimento em comissão constantes do Anexo Ili, a esta lei.
 
@@ -257,7 +257,7 @@ NÍVEL DE EXECUÇÃO PROGRAMÁTICA Coordenadoria Técnica Coordenadoria de Proje
 
 **Parágrafo único** - Os cargos de provimento em comissão necessários ao funcionamento da Secretaria Extraordinária de Comunicação Institucional são os constantes do Anexo li a esta Lei.
 
-**Art. 8°** - Fica o Poder Executivo autorizado a transferir para a Secretaria Extraordinário de Comunicação Institucional e para a Secretaria Extraordinária de Articulação Governamental os saldos das dotações orçamentárias destinadas à Assessoria de Comunicação do Gabinete Civil e ao Escritório de Representação Go- verno do Estado em Brasília, para o corrente exercício.
+**Art. 8°** - Fica o Poder Executivo autorizado a transferir para a Secretaria Extraordinário de Comunicação Institucional e para a Secretaria Extraordinária de Articulação Governamental os saldos das dotações orçamentárias destinadas à Assessoria de Comunicação do Gabinete Civil e ao Escritório de Representação Governo do Estado em Brasília, para o corrente exercício.
 
 **Art. 9°** - São declarados extintos os cargos de provimento em comissão constantes do Anexo Ili, a esta Lei.
 

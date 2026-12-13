@@ -25,7 +25,7 @@ O Governador do Estado da Paraíba,: Pago saber que e Poror Iorielativo decrete 
 
 **Art. 28** - A redução a que se rofero esta Lei será concella em função de número de habitações construídas, pro porcionolzonte à área de propriedade.
 
-**Art. 38** - O Govêrno regulamentara a presente Loi, estabelecendo o rotimo rera a concessão da redução de impos- to, aspim como o tipo de habitação e demais requisitos mínimos ne cersários ao reconhocironto de direito ao benefício desta Lei.
+**Art. 38** - O Govêrno regulamentara a presente Loi, estabelecendo o rotimo rera a concessão da redução de imposto, aspim como o tipo de habitação e demais requisitos mínimos ne cersários ao reconhocironto de direito ao benefício desta Lei.
 
 Publicada no pARTO OFICIAL desta nata.
 

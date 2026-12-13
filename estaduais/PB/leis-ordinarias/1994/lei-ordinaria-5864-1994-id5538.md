@@ -21,11 +21,11 @@ Conce de título de Cidadã o Paraib ano ao Bispo da Dioce se de Guara bira, Dom
 
 O GOVEHNADOR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-Art. lQ - Fica conce dido o título de Cidadã o Parai bano a Dom Marce lo Pinto de Carva lheira , Bispo da Dioce se de Gua- rabira .
+Art. lQ - Fica conce dido o título de Cidadã o Parai bano a Dom Marce lo Pinto de Carva lheira , Bispo da Dioce se de Guarabira .
 
 Art. 2Q - Esta Lei entrar á em vigor na data de sua public ação, revoga das as dispo sições em contr ário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pesso a, 12 de janeir o de 1994; 106Q da Procla mação da Repú- blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pesso a, 12 de janeir o de 1994; 106Q da Procla mação da República .
 
 ..t2..:-e.- C!CERO DE
 

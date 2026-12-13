@@ -19,7 +19,7 @@ Assembleia Legislativa 1997- LEGISLATIVO N° 118, DE 17 DE DEZEMBRO DE 1997.
 
 DECRETO Atribui o título de Cidadã Piauien- se à Doutora NIÉDE GUIDON.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos arts.27, V, "g' e 19, VII, "j', decreta e eu promulgo o seguinte Decreto Le- gislativo:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO PIAUÍ, Faço saber que o Poder Legislativo, nos termos dos arts.27, V, "g' e 19, VII, "j', decreta e eu promulgo o seguinte Decreto Legislativo:
 
 DECRETO LEGISLATIVO
 

@@ -43,6 +43,6 @@ Ar!. 3° Ficam exclúfdos da prioridade de que trata o art. 10 os estabel ecimen
 
 Art. SOEsta Lei entra em vigor a data de sua publicação.
 
-Arl. 6° Revogam- se as disposições em contrário.
+Arl. 6° Revogam-se as disposições em contrário.
 
 PAL..\CIO DO GOVERNO DO EStADO DA PARAÍBA , em João Pessoa,29 de dezembro, de 2010; 122° da Proclamação da República. -

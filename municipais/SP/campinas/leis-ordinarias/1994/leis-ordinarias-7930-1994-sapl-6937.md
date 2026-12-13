@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MARCO ABI CHED
 fonte: "https://sapl.campinas.sp.leg.br/norma/6937"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1994/6937/6937_texto_integral.pdf"
 sha256_fonte: "bc376a7b8ffa31611d35ced96741e2635b4cb54058b3e7d6abef3c3b9b3808c8"
-sha256_texto: "9f7eced2b68fe561c833b78b9849961306a98171247dc72b4e73687a34a163c0"
+sha256_texto: "3056d5cd41711316752d986e12969d418ebb255371cf6eab6bfe9f721beead37"
 baixado_em: "2026-10-30"
 ---
 
@@ -59,7 +59,7 @@ eventual acréscimo.
 
 **Artigo 3º** - A não apresentação da declaração a que se refere o artigo 1º por ocasião da posse, implicar a não realização daquele ato, ou sua nulidade, se celebrado sem esse requisito essencial.
 
-**Parágrafo único** - Nas demais hipóteses, a não apresentação da declaração, a falta ou, atraso na remessa de sua cópia as autoridades mencionadas no art. 1º, # 2º, ou a declaração dolosamente inexata implicarão, conforme o caso, infração político- administrativa ou falta grave disciplinar, passível de perda de mandato, demissão do cargo, exoneração do emprego ou destituição da função, além da inabilitação, até cinco anos, para o exercício de qualquer cargo, emprego ou função pública, observada a legislação específica.
+**Parágrafo único** - Nas demais hipóteses, a não apresentação da declaração, a falta ou, atraso na remessa de sua cópia as autoridades mencionadas no art. 1º, # 2º, ou a declaração dolosamente inexata implicarão, conforme o caso, infração político-administrativa ou falta grave disciplinar, passível de perda de mandato, demissão do cargo, exoneração do emprego ou destituição da função, além da inabilitação, até cinco anos, para o exercício de qualquer cargo, emprego ou função pública, observada a legislação específica.
 
 **Artigo 4º** - Os administradores ou responsáveis por bens e valores públicos da administração direta, indireta e fundacional de qualquer dos Poderes do Município, assim como toda a pessoa que, por força da lei, estiver sujeita a prestação de contas ao Tribunal de Contas do Estado, são obrigados a juntar a documentação correspondente, cópia da declaração de rendimentos e de bens, relativa ao período-base da gestão, entregue à repartição competente, de conformidade com a legislação do Imposto de Renda.
 

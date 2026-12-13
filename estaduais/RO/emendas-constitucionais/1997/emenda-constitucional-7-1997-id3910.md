@@ -17,11 +17,11 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 EMENDA CONSTITUCIONAL N° 07
 
-Acrescenta parágrafo ao arti- go 241, da Constituição Es- tadual.
+Acrescenta parágrafo ao artigo 241, da Constituição Estadual.
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do § 30 do artigo 38, da Constituição Es- tadual, promulgaa seguinte Emenda ao texto constitucional:
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do § 30 do artigo 38, da Constituição Estadual, promulgaa seguinte Emenda ao texto constitucional:
 
-Artigo único - O artigo 241, da Constituição Estadual passa a vi- gorar com o acréscimo de parágrafo, passando o parágrafo único a ser parágrafo segun- do, com a seguinte redação:
+Artigo único - O artigo 241, da Constituição Estadual passa a vigorar com o acréscimo de parágrafo, passando o parágrafo único a ser parágrafo segundo, com a seguinte redação:
 
 "Art. 241 - .
 

@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002991
 
-Efetua ajustes nos anexos da Carta- Circular 2.972, de 2001, modificada pela Carta-Circular 2.982, de 2001, sobre a remessa das informacoes relativas a Cir- cular 3.046, de 2001, e da outros escla- recimentos.
+Efetua ajustes nos anexos da Carta- Circular 2.972, de 2001, modificada pela Carta-Circular 2.982, de 2001, sobre a remessa das informacoes relativas a Circular 3.046, de 2001, e da outros esclarecimentos.
 
 Tendo em vista o disposto na Circular 3.046, de 12 de julho de 2001, e na Carta-Circular 2.972, de 27 de agosto de 2001, com os ajustes efetuados pela Carta-Circular 2.982, de 3 de outubro de 2001, esclarecemos que:
 
 I - os valores para as posicoes passivas dos documentos 2310 e 2320 devem vir acompanhados do sinal negativo na primeira posicao a esquerda;
 
-II - os valores informados nas linhas A1, A2 e A5 do docu- mento 2310 e A1, A3, A4 e A5 do documento 2320, quando as posicoes passivas forem maiores que as ativas, devem vir acompanhados do sinal negativo na primeira posicao a esquerda;
+II - os valores informados nas linhas A1, A2 e A5 do documento 2310 e A1, A3, A4 e A5 do documento 2320, quando as posicoes passivas forem maiores que as ativas, devem vir acompanhados do sinal negativo na primeira posicao a esquerda;
 
 III - os campos numericos informados no Anexo A, da Carta- Circular 2.972, de 2001, devem ser informados no formato decimal externo ('DISPLAY') e nao mais no formato absoluto.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. DE 1978
 
-LEI N.° 3959 , DE 16 de JANEIRO Cria o Distrito de Santa Cecí lia, no Município de Umbuzei- ro, e dá outras providências.
+LEI N.° 3959 , DE 16 de JANEIRO Cria o Distrito de Santa Cecí lia, no Município de Umbuzeiro, e dá outras providências.
 
 O Presidente da Assembléia faz saber que o Poder Legis lativo do Estado decreta e promulga a seguinte Lei:
 

@@ -18,15 +18,15 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002699
 
-Define data para a teletransmissao dos dados relativos aos cheques abaixo do valor limite estabelecido para as ses- soes de troca especifica.
+Define data para a teletransmissao dos dados relativos aos cheques abaixo do valor limite estabelecido para as sessoes de troca especifica.
 
 Tendo em conta o disposto no art. 3. do regulamento
 
-anexo a Circular n. 2.398, de 29.12.93, comunicamos que a partir de 29.11.96, inclusive, os cheques de valor abaixo do valor limite es- tabelecido para as sessoes de troca especifica, acolhidos pela rede bancaria em todos os Sistemas Integrados Regionais de Compensacao (SIRC) do pais, devem ser processados via compensacao eletronica me- diante teletransmissao dos dados para Sao Paulo (SP) e Rio de Janeiro (RJ).
+anexo a Circular n. 2.398, de 29.12.93, comunicamos que a partir de 29.11.96, inclusive, os cheques de valor abaixo do valor limite estabelecido para as sessoes de troca especifica, acolhidos pela rede bancaria em todos os Sistemas Integrados Regionais de Compensacao (SIRC) do pais, devem ser processados via compensacao eletronica mediante teletransmissao dos dados para Sao Paulo (SP) e Rio de Janeiro (RJ).
 
 2. O executante do SCCOP fica incumbido de divulgar os procedimentos e as rotinas necessarios ao cumprimento do disposto nesta Carta-Circular.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 22 de novembro de 1996.
 

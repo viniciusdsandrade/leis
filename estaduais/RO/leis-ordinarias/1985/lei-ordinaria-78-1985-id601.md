@@ -57,7 +57,7 @@ para cada exercício.
 
 cluir no orçamento plurianual de investimentos, para o triênio 1986 a 1988, os recursos provenientes de créditos adicionais que forem abertos nos termos dos Arts. 72 e 43 da Lei Federal n2 4.320, de 17 de março de 1964.
 
-**Art. 62** - Esta Lei entrara em vigor em 12 de ja- neiro de 1986
+**Art. 62** - Esta Lei entrara em vigor em 12 de janeiro de 1986
 
 **Art. 72** - Revogam-se as disposições em contrário,
 

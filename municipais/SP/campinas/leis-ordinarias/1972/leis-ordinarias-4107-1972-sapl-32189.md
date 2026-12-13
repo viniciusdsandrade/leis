@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 27856 ,PLO 24/
 fonte: "https://sapl.campinas.sp.leg.br/norma/32189"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1972/32189/32189_texto_integral.pdf"
 sha256_fonte: "189fdcb5967af4d9839801e70a2754c537ed8fa0ece255a6ad0eeabdf99a1d18"
-sha256_texto: "c4750f30c695dbc5a35b97d51058c702d5714b43c815ecab124ceb4e8a3fad3f"
+sha256_texto: "f7f744c90981cea0dd9a6707a600afe38f90f7364a926e9256ad3108aaeb3225"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ Parágrafo Primeiro – A sociedade de que trata esta lei terá a denominação 
 
 Parágrafo Segundo – Fica facultada ao Estado de São Paulo, diretamente ou através de empresa estadual, a participação acionária na sociedade cuja constituição ora é autorizada, através de aquisição de parcela das ações pertencentes ao Município de Campinas.
 
-**Art. 2º** – A CEASA terá o capital inicial recomendado em estudo de viabilidade técnico- econômico-financeiro, aprovado pelo Grupo Executivo de Modernização do Sistema de Abastecimento, GEMAB, facultada à União Federal, através da COBAL, a subscrição de 51% (cinquenta e um por cento) das ações com direito a voto.
+**Art. 2º** – A CEASA terá o capital inicial recomendado em estudo de viabilidade técnico-econômico-financeiro, aprovado pelo Grupo Executivo de Modernização do Sistema de Abastecimento, GEMAB, facultada à União Federal, através da COBAL, a subscrição de 51% (cinquenta e um por cento) das ações com direito a voto.
 
 Parágrafo primeiro – A participação do Município no capital social da CEASA será inicialmente de CR$ 9.263.000,00 (nove milhões, duzentos e sessenta e três mil cruzeiros), utilizando-se os recursos consignados em orçamentos, para tal fim, de conformidade com o Plano Trienal de Investimentos.
 

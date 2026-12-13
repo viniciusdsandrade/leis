@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES BIL
 fonte: "https://sapl.campinas.sp.leg.br/norma/37266"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37266/37266_texto_integral.pdf"
 sha256_fonte: "0be2d3457a2f400c51b28c93c3a245540ea684905cad43c9bfce72885108b804"
-sha256_texto: "c6e0e1776df66f246fa8d08b20b15d75abf7a62b0aea6dabe53d304d1c907741"
+sha256_texto: "5bc07052645d3ff11e31e421c003b9ee8d2155ed54ac2017de82ef49fb134003"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 14.580 DE 11 DE MARÇO DE 2013. DISPÕE SOBRE A OBRIGATORIEDADE DE ESTAB
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art. 1º** Ficam os estabelecimentos de saúde - clínicas e hospitais - prestadores de servi- ços contratados, credenciados, cooperados ou referenciados das Operadoras de Planos de Assistência à Saúde e Seguradoras Especializadas em Saúde, obrigados a afixar cartazes informativos com conteúdo legal do art. 1º da Resolução Normativa nº 44 da Agência Nacional de Saúde.
+**Art. 1º** Ficam os estabelecimentos de saúde - clínicas e hospitais - prestadores de serviços contratados, credenciados, cooperados ou referenciados das Operadoras de Planos de Assistência à Saúde e Seguradoras Especializadas em Saúde, obrigados a afixar cartazes informativos com conteúdo legal do art. 1º da Resolução Normativa nº 44 da Agência Nacional de Saúde.
 
 **Parágrafo único** Os cartazes de que tratam o caput deste artigo devem ter a seguinte redação: COBRANÇA DE CAUÇÃO - “É proibida, em qualquer situação, por parte dos hospitais e clínicas, a exigência de depósito de qualquer natureza, nota promissória ou quaisquer outros títulos de crédito no ato ou anteriormente à prestação do serviço” (Consultar art. 1º da Resolução Normativa nº 44/03 da Agência Nacional de Saúde – ANS).
 

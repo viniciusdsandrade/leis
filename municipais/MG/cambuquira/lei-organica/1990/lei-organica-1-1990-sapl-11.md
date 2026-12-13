@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cambuquira.mg.leg.br/norma/11"
 fonte_texto: "https://sapl.cambuquira.mg.leg.br/media/sapl/public/normajuridica/1990/11/lei_organica_municipal_2026_final_publicada.pdf"
 sha256_fonte: "b113028a44c71b79055f308961b044f14236deae1f6eac39b2b603318d7550e7"
-sha256_texto: "08a27e086b0195fb04c4b5d84a459091d37260f36d7359665d9069534d9afa5a"
+sha256_texto: "2de5662d19ba624c7db80f50b2da53d87e7aecbdd0cd321cf1a987ed30d549d3"
 baixado_em: "2026-10-15"
 ---
 
@@ -240,7 +240,7 @@ II – recusar fé aos documentos públicos;
 
 III – criar distinção entre brasileiros ou preferência entre si;
 
-IV – subvencionar ou auxiliar, de qualquer modo, com recursos pertencentes aos cofres públicos, quer pela imprensa, rádio, televisão, serviço de alto falante ou qualquer meio de comunicação, propaganda político- partidária;
+IV – subvencionar ou auxiliar, de qualquer modo, com recursos pertencentes aos cofres públicos, quer pela imprensa, rádio, televisão, serviço de alto falante ou qualquer meio de comunicação, propaganda político-partidária;
 
 V – manter a publicidade de atos, programas, obras, serviços e campanhas de órgãos públicos que não tenham caráter educativo, informativo ou de orientação social, assim como a publicidade da qual constem nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridade ou servidores públicos;
 
@@ -430,11 +430,11 @@ X – acompanhar a implantação dos programas de que trata o inciso anterior e 
 
 **§ 2º** - A Comissão Representativa deverá apresentar relatório dos trabalhos por ela realizados quando do reinício do período de funcionamento ordinário da Câmara.
 
-**Art. 30** – A maioria, a minoria e as representações partidárias que compõem a Casa terão líderes e vice- líderes. (Alterado conforme emenda n° 14, de 02/04/08).
+**Art. 30** – A maioria, a minoria e as representações partidárias que compõem a Casa terão líderes e vice-líderes. (Alterado conforme emenda n° 14, de 02/04/08).
 
 **§ 1º** - As indicações dos líderes serão feitas em documentos subscritos pelos membros das representações majoritárias e minoritárias à Mesa, nas vinte e quatro horas que se seguirem à instalação do primeiro período legislativo anual.
 
-**§ 2º** - Os líderes indicarão os respectivos vice- líderes, dando conhecimento à Mesa da Câmara desta designação.
+**§ 2º** - Os líderes indicarão os respectivos vice-líderes, dando conhecimento à Mesa da Câmara desta designação.
 
 **Art. 31** – Além de outras atribuições previstas no Regimento Interno, os líderes indicarão os representantes partidários nas comissões da Câmara.
 
@@ -1154,7 +1154,7 @@ IV – perder ou tiver suspensos os direitos políticos.
 
 **Art. 77** – São auxiliares diretos do Prefeito os Secretários ou Diretores, os quais são de livre nomeação e exoneração. (Alterado conforme emenda n° 14, de 02/04/08).
 
-**Art. 78** – A lei municipal estabelecerá as atribuições dos auxiliares diretos do Prefeito, definindo- lhes a competência, deveres e responsabilidades.
+**Art. 78** – A lei municipal estabelecerá as atribuições dos auxiliares diretos do Prefeito, definindo-lhes a competência, deveres e responsabilidades.
 
 **§ 1°** - A lei de que trata o caput deste artigo deverá ser feita observando-se o artigo 37, inciso V da Constituição da República.
 
@@ -1946,7 +1946,7 @@ IV – serviços de assistência à maternidade e a infância através de equipe
 
 I – descentralização com direção única, em nível estadual e municipal;
 
-II – atendimento integral, com prioridade para as ações preventivas e consideradas as características sócio- econômicas da população e de cada região, sem prejuízo de serviços assistenciais;
+II – atendimento integral, com prioridade para as ações preventivas e consideradas as características sócio-econômicas da população e de cada região, sem prejuízo de serviços assistenciais;
 
 III – participação da comunidade;
 
@@ -2128,7 +2128,7 @@ II – os modos de criar, fazer e viver;
 
 III – as criações científicas, artísticas e tecnológicas;
 
-IV – as obras, objetos, documentos, edificações e demais espaços destinados às manifestações artístico- culturais;
+IV – as obras, objetos, documentos, edificações e demais espaços destinados às manifestações artístico-culturais;
 
 V – os conjuntos urbanos e sítios de valor histórico, paisagístico, artístico, arqueológico, paleontológico, ecológico e científico.
 
@@ -2604,7 +2604,7 @@ III – instalação de unidades experimentais, campos de demonstração e de co
 
 IV – preservação e utilização racional dos recursos: água, solo, flora e fauna, tendo como unidade de referência as microbacias hidrográficas.
 
-**Art. 212** – O Município, em regime de co- participação com a União e o Estado, dotará o meio rural da infraestrutura de serviços sociais básicos nas áreas de saúde, educação, saneamento, habitação, transporte, energia, comunicação, segurança e lazer.
+**Art. 212** – O Município, em regime de co-participação com a União e o Estado, dotará o meio rural da infraestrutura de serviços sociais básicos nas áreas de saúde, educação, saneamento, habitação, transporte, energia, comunicação, segurança e lazer.
 
 **Art. 213** – O Município apoiará e estimulará:
 

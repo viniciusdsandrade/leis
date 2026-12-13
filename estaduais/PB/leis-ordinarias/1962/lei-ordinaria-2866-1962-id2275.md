@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** Fica o Chefe do Poder Executivo autorizado a elevar para 0$ 3.000,00 (três mil cruzeiros) mensais, a pensão concedida a D. Antônia Ribeiro de Albuquerque.
 
-**Art. 2º** - Para atender a despesa de que trata o ar tigo anterior, no exercício de 1962, é, igualmente, autorizado o Govêrno do Estado a abrir o cr'edito especial até a Importância de G$ 19.800,00 (deze- nove mil e oitocentos cruzeiros).
+**Art. 2º** - Para atender a despesa de que trata o ar tigo anterior, no exercício de 1962, é, igualmente, autorizado o Govêrno do Estado a abrir o cr'edito especial até a Importância de G$ 19.800,00 (dezenove mil e oitocentos cruzeiros).
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estadó da Parafba, em João Pessoa, 25 de junho de 1962; 74º da Proclamação da República. EAR {APF
 

@@ -21,6 +21,6 @@ PIEHADO NO D.O. ¡ 1A 144 7/157
 
 LEI N.1.741, de 8 de Abre credito especial para pagomento de diferença de subvençao.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sonciono d seguinte Lei: Ari.19 - Fica aberto à Secretarin de Saude e Assistência Sg cial, o crélito especial de f' 120.000,00 ( cento e vinte cinco mil cru- zeiros), destinado a stender, no corrente exercício, à despesa decorrer te do aumento da subvanção do Hospital e Maternidade São Vicente de Par 1o, de Itabuiano, concedido pela Dei n° 1.655, de 15 de janeiro de 1957,
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sonciono d seguinte Lei: Ari.19 - Fica aberto à Secretarin de Saude e Assistência Sg cial, o crélito especial de f' 120.000,00 ( cento e vinte cinco mil cruzeiros), destinado a stender, no corrente exercício, à despesa decorrer te do aumento da subvanção do Hospital e Maternidade São Vicente de Par 1o, de Itabuiano, concedido pela Dei n° 1.655, de 15 de janeiro de 1957,
 
 **Art. 2º** - A presente dei entrerá em vigor na data de sua pi blicação, revondas us disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de jalho de 1957, 699 da Proclamação da República. Davis Adina

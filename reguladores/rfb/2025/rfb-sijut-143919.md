@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143919
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143919/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143919"
-sha256_texto: "408875bd4009586bdc11dc3dd430db5cb0ed57e125ce39553ef5a30050f7f348"
+sha256_texto: "80b39d466e4f7a5fa8845df854bc8972910882ff67018df7c83ecb8aba974a90"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98075, de 27 de março de 2025
@@ -77,7 +77,7 @@ A) Produtos de padaria, pastelaria ou da indústria de bolachas e biscoitos, mes
 
 17. A preparação alimentícia sob análise, conhecida como “joelho”, classifica-se, de acordo com a RGI 6, na subposição NCM residual 1905.90, pois as precedentes não são adequadas. 18. A subposição NCM 1905.90 possui os seguintes desdobramentos regionais em itens:
 
-1905.90.10 Pão de forma 1905.90.20 Bolachas e biscoitos 1905.90.90 Outros 19. Por não corresponder aos textos anteriores, a preparação alimentícia em exame classifica- se no item NCM 1905.90.90, em consonância com a RGC 1, que corresponde ao seu código NCM/SH. 20. Cabe esclarecer que o código NCM/SH 1905.90.90 possui o seguinte Ex do IPI : 01 Pão do tipo comum
+1905.90.10 Pão de forma 1905.90.20 Bolachas e biscoitos 1905.90.90 Outros 19. Por não corresponder aos textos anteriores, a preparação alimentícia em exame classifica-se no item NCM 1905.90.90, em consonância com a RGC 1, que corresponde ao seu código NCM/SH. 20. Cabe esclarecer que o código NCM/SH 1905.90.90 possui o seguinte Ex do IPI : 01 Pão do tipo comum
 
 21. Cumpre esclarecer que a preparação alimentícia conhecida como “joelho” não se enquadra no Ex 01 da Tipi, associado ao código 1905.90.90, visto que tal Ex está destinado apenas ao “pão do tipo comum”.
 

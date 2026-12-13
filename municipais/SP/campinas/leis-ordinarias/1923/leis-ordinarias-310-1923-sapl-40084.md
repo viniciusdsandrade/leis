@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; ato recortado da págin
 fonte: "https://sapl.campinas.sp.leg.br/norma/40084"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1923/40084/40084_texto_integral.pdf"
 sha256_fonte: "dccb773d785d27d3a85314491e582577bc7bcc2c89e3ee554b0e5d410366af7e"
-sha256_texto: "17a5c6c88b8e75092b38207254daf0e8cdacc404e88c3ab157dc4a2797d11499"
+sha256_texto: "949f7e5f4d800abf49c3dd1a4b05c089b4ee4441b4618f2c3f3b6f1ba7e49163"
 baixado_em: "2026-11-01"
 ---
 
@@ -23,9 +23,9 @@ LEI N. 310 ( Revogando a lei n.° 304, nos pontos sobre localização do Theatro
 
 **Art. 1.°** — Fica revogada a lei n.° 304, de 24 de Março de 1923, nos pontos em que dispoz sobre a localização do projectado Theatro Municipal e considerando de utilidade publica, para serem desapropriados, os terrenos pertencentes á " Associação Beneficente , e necessarios á ampliação do largo Ruy Bar- Salles de Oliveira " bosa, onde deverá ser construido o mesmo Theatro ( arts. 1., 2., 3.° e 4.°) .
 
-**Art. 2º** — Fica o Prefeito autorizado a promover, na fórma da lei, a desistencia do respectivo processo de desapropriação, inten- tado perante o poder competente.
+**Art. 2º** — Fica o Prefeito autorizado a promover, na fórma da lei, a desistencia do respectivo processo de desapropriação, intentado perante o poder competente.
 
-**Art. 3.º** — Revogam-se as disposições em contrario. Mando, portanto, a todas as autoridades a quem o conhecimento e execução da presente lei competir, que a cumpram e façam cum- prir tão inteiramente como nella se contem. Campinas, 17 de Agosto de 1923. Dr. Miguel de Barros Penteado.
+**Art. 3.º** — Revogam-se as disposições em contrario. Mando, portanto, a todas as autoridades a quem o conhecimento e execução da presente lei competir, que a cumpram e façam cumprir tão inteiramente como nella se contem. Campinas, 17 de Agosto de 1923. Dr. Miguel de Barros Penteado.
 
 Publicada na Secretaria da Prefeitura, aos 17 de Agosto de 1923.
 

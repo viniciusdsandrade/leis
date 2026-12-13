@@ -51,7 +51,7 @@ I – por membros das Secretarias de Segurança Pública e Administração Penit
 
 II – por instituições reconhecidas pelo Sistema Nacional de Formação de Mão-de-Obra com experiência em cursos de Psicologia, especializados em análise de comportamento e capacitação em protocolos de intervenção física para situações emergenciais.
 
-**Parágrafo único.** As instituições vinculadas ao Sistema Nacional de Formação de Mão- de- Obra, credenciadas pelo órgão responsável, deverão realizar recadastramento bienal para garantir a atualização de suas práticas e qualificações.
+**Parágrafo único.** As instituições vinculadas ao Sistema Nacional de Formação de Mão-de- Obra, credenciadas pelo órgão responsável, deverão realizar recadastramento bienal para garantir a atualização de suas práticas e qualificações.
 
 **Art. 6º** As capacitações poderão ser oferecidas também na modalidade a distância, desde que regulamentadas e com conteúdo didático-pedagógicos previamente aprovados, garantindo o mesmo nível de qualidade das capacitações presenciais.
 

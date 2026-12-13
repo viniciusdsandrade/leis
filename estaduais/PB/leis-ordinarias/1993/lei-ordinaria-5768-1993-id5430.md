@@ -17,13 +17,13 @@ li GOVERNO DA PARAÍ BA
 
 LEI N. 0 s. 768 , de 12 de julho de 19 93
 
-Altera denomi nação da Matern idade Nos- sa Senhor a de Fátima , em Cajaze iras-PB .
+Altera denomi nação da Matern idade Nossa Senhor a de Fátima , em Cajaze iras-PB .
 
 O GOVER NADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lf'i:
 
-**Art. 10** - Fica denomi nada de "DEODATO CARTAXO DE SÃ", a atual Matern idade Nossa Senhor a de Fátima , localiz ada no Mu- nicípio de Cajaze iras - PB.
+**Art. 10** - Fica denomi nada de "DEODATO CARTAXO DE SÃ", a atual Matern idade Nossa Senhor a de Fátima , localiz ada no Município de Cajaze iras - PB.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicaçã o.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o.
 
 **Art. 30** - Revoga m-se as dispos ições em contrá rio.
 

@@ -21,6 +21,6 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO ACRE, no uso de suas atr
 
 **Art. 1°** ADMITIR, na forma do que preceitua a Resolução n° 292/92, de 18 de dezembro de 1992, o senhor Wlisses James de Farias Silva, para exercer o cargo em comissão de Assessor Parlamentar DAS.4, do Gabinete do 2° Secretário, na Assembléia Legislativa do Estado do Acre.
 
-**Art. 2°** Os efeitos financeiros decorrentes desta Resolução contar- se-ão a partir de 3 de fevereiro de 2003.
+**Art. 2°** Os efeitos financeiros decorrentes desta Resolução contar-se-ão a partir de 3 de fevereiro de 2003.
 
 **Art. 3°** Revogam-se as disposições em contraro. Sala das Sessões "MILTON DE MATOS ROCHA", 18 de fevereiro de 2003. Deputado Helder Paiva Presidente, em exercício Deputado Francisco Viga Deputado Moisés Diniz 2° Secretário, em exercício 1° Secretário, em exercício

@@ -157,7 +157,7 @@ V - elaborar anteprojetos de lei sobre matéria de interesse do Ministério Púb
 
 VI - aprovar a indicação ou designar servidores para responderem pelo expediente das unidades subordinadas, em caráter permanente ou em substituição;
 
-VII - coordenar a elaboração da proposta orçamentária do Ministério Público e encaminhá- la ao Procurador-Geral;
+VII - coordenar a elaboração da proposta orçamentária do Ministério Público e encaminhá-la ao Procurador-Geral;
 
 VIII - supervisionar as atividades administrativas que envolvam membros do Ministério Público;
 

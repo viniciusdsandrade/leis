@@ -21,7 +21,7 @@ Lor Deleg. ESTADO DA PALA 122 de 10 de Maisde 1974 n. Dispõe sobre o ingresso d
 
 **Art. 1º** - A presente Lei estabelece os princípios, os requisitos e as condições básicas que regulam o ingresso nos Quadros de Oficiais de Acministração (QUA) e de Oficiais Especialistas (QDE).
 
-**Art. 2º** - Como Oficial dos serviços os integrantes do QOA e QOE des tinam-se, respectivamente, ao exercício de funções de natureza burocrá- tica e especializada, no Quartel do Comando Geral, nas Unidades, Repar- tições, Chefias e demais orgãos da Polícia Militar que, por sua espécie não exijam Curso de Formação de Oficiais.
+**Art. 2º** - Como Oficial dos serviços os integrantes do QOA e QOE des tinam-se, respectivamente, ao exercício de funções de natureza burocrática e especializada, no Quartel do Comando Geral, nas Unidades, Repartições, Chefias e demais orgãos da Polícia Militar que, por sua espécie não exijam Curso de Formação de Oficiais.
 
 **Art. 3º** - Os Oficiais do QDA e QOE só poderão exercer as funções es pecíficas dos seus respectivos Quadros.
 
@@ -33,7 +33,7 @@ Deleg ESTADO DO DI n. 122 de 10 de Maiode 1974 Dispõe sobre o ingresso dos Pra�
 
 **Art. 1º** - A presente Lei estabelece os princípios, os requisitos e as condições básicas que regulam o ingresso nos Quadros de Oficiais de Acministração (Q0A) e de Oficiais Especialistas (QDE).
 
-**Art. 2º** - Como Oficial dos serviços os integrantes do Q0A e QDE des tinam-se, respectivamente, ao exercício de funções de natureza burocrá- tica e especializada, no Quartel do Comando Geral, nas Unidades, Repar- tições, Chefias e demais orgãos da Polícia Nilitar que, por sua espécie não exijam Curso de Formação de Oficiais.
+**Art. 2º** - Como Oficial dos serviços os integrantes do Q0A e QDE des tinam-se, respectivamente, ao exercício de funções de natureza burocrática e especializada, no Quartel do Comando Geral, nas Unidades, Repartições, Chefias e demais orgãos da Polícia Nilitar que, por sua espécie não exijam Curso de Formação de Oficiais.
 
 **Art. 39** - Os Oficiais do QDA e Q0E só poderão exercer as funções eg pecíficas dos seus respectivos Quadros.
 
@@ -45,7 +45,7 @@ Lor Deleg. ESTADO DA PALA 122 de 10 de Maisde 1974 n. Dispõe sobre o ingresso d
 
 **Art. 1º** - A presente Lei estabelece os princípios, os requisitos e as condições básicas que regulam o ingresso nos Quadros de Oficiais de Acministração (QUA) e de Oficiais Especialistas (QDE).
 
-**Art. 2º** - Como Oficial dos serviços os integrantes do QOA e QOE des tinam-se, respectivamente, ao exercício de funções de natureza burocrá- tica e especializada, no Quartel do Comando Geral, nas Unidades, Repar- tições, Chefias e demais orgãos da Polícia Militar que, por sua espécie não exijam Curso de Formação de Oficiais.
+**Art. 2º** - Como Oficial dos serviços os integrantes do QOA e QOE des tinam-se, respectivamente, ao exercício de funções de natureza burocrática e especializada, no Quartel do Comando Geral, nas Unidades, Repartições, Chefias e demais orgãos da Polícia Militar que, por sua espécie não exijam Curso de Formação de Oficiais.
 
 **Art. 3º** - Os Oficiais do QDA e QOE só poderão exercer as funções es pecíficas dos seus respectivos Quadros.
 
@@ -59,9 +59,9 @@ Lor Deleg. ESTADO DA PALA 122 de 10 de Maisde 1974 n. Dispõe sobre o ingresso d
 
 **Art. 5º** - É vedado aos Oficiais do QUA e do QOE a transferência do seu 'respectivo Quadro para qualquer outro, da mesma forma que lhes fica vedada a matrícula nas Escolas de Formação e Aperfeiçoamento de Ofici - ais Combatentes ou dos Serviços.
 
-**Art. 6º** - Consoante as necessidades da Polícia Militar, poderá Comandante da Polícia Militar matricular Oficiais do QOA e QOE em cur - sos de especialização ou aperfeiçoamento de grau referente as suas ati- vidades profissionais específicas.
+**Art. 6º** - Consoante as necessidades da Polícia Militar, poderá Comandante da Polícia Militar matricular Oficiais do QOA e QOE em cur - sos de especialização ou aperfeiçoamento de grau referente as suas atividades profissionais específicas.
 
-**Art. 7º** - O QOA será constituido por pessoal proveniente das Quali- ficações Policiais-Militares não enquadradas como especialistas.
+**Art. 7º** - O QOA será constituido por pessoal proveniente das Qualificações Policiais-Militares não enquadradas como especialistas.
 
 FICHA PARA INGRESSO DE SIRZENENTE E 19 SOT NO NA E / (Para as Promoções em SubIen. (Sgt.) •Encerramento Alt. Identidade. •Q P MG:. Q P M: ,Q P M P:. FATORES PON COEFICI TOTAL OBSER DADOS Ref VAÇOE TOS ENTE TEMPO DE SERVIÇO Total Geral
 
@@ -241,7 +241,7 @@ Otimo
 
 Excepcional
 
-FALTAS PUNIDAS Número e natureza das faltas que resulta- rem em punição Grave ( × 12 ) Média ( x 6 ) (200.1)
+FALTAS PUNIDAS Número e natureza das faltas que resultarem em punição Grave ( × 12 ) Média ( x 6 ) (200.1)
 
 De a Leve ( = 3 ) do c CONTRIBUIÇÃO DE CARATER TECNICO-PRO Art. FISSIONAL Regular
 
@@ -265,7 +265,7 @@ COMPORTAMENTO POLICIAL MILITAR Bom
 
 Ótimo
 
-Excepcional FALTAS PUNIDAS Número e natureza das faltas que resulta- rem em punição Grave ( × 12 ) Média ( x 6) (2001)
+Excepcional FALTAS PUNIDAS Número e natureza das faltas que resultarem em punição Grave ( × 12 ) Média ( x 6) (2001)
 
 De a Leve ( I 3 ) do c CONTRIBUIÇÃO DE CARATER TECNICO PRO Art. FISSIONAL egular
 
@@ -281,11 +281,11 @@ Observações: 1 - Data do nascimento: 2 - Data de promoção a graduação atua
 
 **Art. 8º** - O Q0E será constituido por pessoal proveniente dos respectivos Quadros de Especialistas, dada a transferência para outro Quadro.
 
-**Art. 9°** - De Oficiais integrantes do QUA e do Q0E tem os mesmos deveres, direitos, regalias, prerrogativas, vencimentos e vantagens dos demais Ofici- ais da Polícia Militar, ressalvadas as restrições expressas na presente Lei.
+**Art. 9°** - De Oficiais integrantes do QUA e do Q0E tem os mesmos deveres, direitos, regalias, prerrogativas, vencimentos e vantagens dos demais Oficiais da Polícia Militar, ressalvadas as restrições expressas na presente Lei.
 
-**Art. 10** - O ingresso no QOA e no Q0E se processará pela promoção do Sub- Ten. e 1º Sgt. ao posto de 2º Tenente, com discriminação de origem e partin- do das respectivas Qualificações-Militares, satisfeitas as concições estabe- lecidas nesta Lei.
+**Art. 10** - O ingresso no QOA e no Q0E se processará pela promoção do Sub- Ten. e 1º Sgt. ao posto de 2º Tenente, com discriminação de origem e partindo das respectivas Qualificações-Militares, satisfeitas as concições estabelecidas nesta Lei.
 
-**Art. 11** - São condições para o ingresco dos Subtenentes e 1ª Sargentos no QOA e QOE: a. possuir o curso ginasial completo ou equivalente; D. possuix o curso de Aperfeiçoamento de Sargento, Combatente ou especi- alista; c. ter no máximo 57 (cinquenta e sete) anos de idade; d. ter, pelo menos, 16 (dezesseis) anos de praça, sendo 6 (seis) meses na graduação atual, quando Subtenente e 3 (três) anos quando 1º Sar- • gento; e. ter capacidade física necessária ao exercício das funções, comprovada em inspeção de saúde pela Junta Médica de Saúde da PMPi e em exame físico; f. estar classificado, pelo menos, no Comportamento "BON"; g. ter parecer favorável da Comissão de Promoções de Oficiais.
+**Art. 11** - São condições para o ingresco dos Subtenentes e 1ª Sargentos no QOA e QOE: a. possuir o curso ginasial completo ou equivalente; D. possuix o curso de Aperfeiçoamento de Sargento, Combatente ou especialista; c. ter no máximo 57 (cinquenta e sete) anos de idade; d. ter, pelo menos, 16 (dezesseis) anos de praça, sendo 6 (seis) meses na graduação atual, quando Subtenente e 3 (três) anos quando 1º Sar- • gento; e. ter capacidade física necessária ao exercício das funções, comprovada em inspeção de saúde pela Junta Médica de Saúde da PMPi e em exame físico; f. estar classificado, pelo menos, no Comportamento "BON"; g. ter parecer favorável da Comissão de Promoções de Oficiais.
 
 **Art. 12** - A promoção de Subtenente e 1º Sargento ao posto de 2º Tenente, para ingresso no Q0A e no QUE, é da competência do Governador do Estado, me- ciante proposta do Comandante Geral da PMPi, que obedecerá ao critério
 
@@ -295,21 +295,21 @@ classificação por pontos nos respectivos quadros de acesso, devendo ser orga n
 
 **Art. 13** - Quando, na mesma data, os Subtenentes ingressarem no Q0A e no QUE, sua antiguidade como 2ª Tenente obedecerá a classificação por pontos obtidos nos repectivos quadros.
 
-**Parágrafo único** - Ingressando, na mesma data, Subtenentes e Primeiros- Sargentos, ainda que em Quadros diferentes, a antiguidade caberá em primei- ro lugar aos Subtenentes e, em seguida, aos Primeiros Sargentos, na ordem decrescente de pontos obtidos. Axt. 14 - As promoções no QUA e QUE serão processadas de acordo e • na forma estabelecida na lei de Promoções de Oficiais vigentes na Polícia Mi- litar no que for aplicável e não colidir com os dispositivos da presente Lei.
+**Parágrafo único** - Ingressando, na mesma data, Subtenentes e Primeiros- Sargentos, ainda que em Quadros diferentes, a antiguidade caberá em primeiro lugar aos Subtenentes e, em seguida, aos Primeiros Sargentos, na ordem decrescente de pontos obtidos. Axt. 14 - As promoções no QUA e QUE serão processadas de acordo e • na forma estabelecida na lei de Promoções de Oficiais vigentes na Polícia Militar no que for aplicável e não colidir com os dispositivos da presente Lei.
 
-**Art. 15** - Os Quadros de Acesco para ingresso nos Q0A e QUE serão organi- zados e publicados em Boletim com a antecedência de 30 (trinta) dias da data fixada para promoções.
+**Art. 15** - Os Quadros de Acesco para ingresso nos Q0A e QUE serão organizados e publicados em Boletim com a antecedência de 30 (trinta) dias da data fixada para promoções.
 
-**Art. 16** - A presente Lei entrará em vigor na data de sua publicação, re- vogadas as disposições em contrário. aus PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em TereSina, 10 de ~ de 1974.
+**Art. 16** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. aus PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em TereSina, 10 de ~ de 1974.
 
 **Art. 8º** - O QOE será constituido por pessoal proveniente dos respectivos Quadros de Especialistas, dada a transferência para outro Quadro.
 
-**Art. 9º** - Os Oficiais integrantes do QUA e do Q0E tem os mesmos deveres, direitos, regalias, prerrogativas, vencimentos e vantagens dos demais Ofici- ais da Polícia Militar, ressalvadas as restrições expressas na presente Lei.
+**Art. 9º** - Os Oficiais integrantes do QUA e do Q0E tem os mesmos deveres, direitos, regalias, prerrogativas, vencimentos e vantagens dos demais Oficiais da Polícia Militar, ressalvadas as restrições expressas na presente Lei.
 
-**Art. 10** - O ingresso no QDA e no QOE se processará pela promoção do Sub- Ten. e 1º Sgt. ao posto de 2º Tenente, com discriminação de origem e partin- do das respectivas Qualificações-Militares, satisfeitas as concições estabe- lecidas nesta Lei.
+**Art. 10** - O ingresso no QDA e no QOE se processará pela promoção do Sub- Ten. e 1º Sgt. ao posto de 2º Tenente, com discriminação de origem e partindo das respectivas Qualificações-Militares, satisfeitas as concições estabelecidas nesta Lei.
 
-**Art. 11** - São condições para o ingresso dos Subtenentes e 1º Sargentos no QOA e QOE: a. possuir o curso ginasial completo ou equivalente; b. possuir o curso de Aperfeiçoamento de Sargento, Combatente ou especi- alista; c. ter no máximo 57 (cinquenta e sete) anos de idade; d. ter, pelo menos, 16 (dezesseis) anos de praça, sendo 6 (seis) meses na graduação atual, quando Subtenente e 3 (três) anos quando 1º Sar- • gento; e. ter capacidade física necessária ao exercício das funções, comprovada em inspeção de saúde pela Junta Médica de Saúde da PMPi e em exame físico; f. estar classificado, pelo menos, no Comportamento "BOM"; g. ter parecer favorável da Comissão de Promoções de Oficiais.
+**Art. 11** - São condições para o ingresso dos Subtenentes e 1º Sargentos no QOA e QOE: a. possuir o curso ginasial completo ou equivalente; b. possuir o curso de Aperfeiçoamento de Sargento, Combatente ou especialista; c. ter no máximo 57 (cinquenta e sete) anos de idade; d. ter, pelo menos, 16 (dezesseis) anos de praça, sendo 6 (seis) meses na graduação atual, quando Subtenente e 3 (três) anos quando 1º Sar- • gento; e. ter capacidade física necessária ao exercício das funções, comprovada em inspeção de saúde pela Junta Médica de Saúde da PMPi e em exame físico; f. estar classificado, pelo menos, no Comportamento "BOM"; g. ter parecer favorável da Comissão de Promoções de Oficiais.
 
-**Art. 12** - A promoção de Subtenente e 1º Sargento ao posto de 2º Tenente, para ingresso no Q0A e no Q0E, é da competência do Governador do Estado, me- diante proposta do Comandante Geral da PMPi, que obedecerá ao critério
+**Art. 12** - A promoção de Subtenente e 1º Sargento ao posto de 2º Tenente, para ingresso no Q0A e no Q0E, é da competência do Governador do Estado, mediante proposta do Comandante Geral da PMPi, que obedecerá ao critério
 
 classificação por pontos nos respectivos quadros de acesso, devendo ser orga nizado um quadro de acesso, para o QOA e um para cada especialidade do Q0E.
 
@@ -317,23 +317,23 @@ classificação por pontos nos respectivos quadros de acesso, devendo ser orga n
 
 **Art. 13** - Quando, na mesma data, os Subtenentes ingressarem no QA e no QDE, sua antiguidade como 2ª Tenente obedecerá a classificação por pontos obtidos nos repectivos quadros.
 
-**Parágrafo único** - Ingressando, na mesma data, Subtenentes e Primeiros- Sargentos, ainda que em Quadros diferentes, a antiguicade caberá em primei- ro lugar aos Subtenentes e, em seguida, aos Primeiros Sargentos, na ordem decrescente de pontos obtidos.
+**Parágrafo único** - Ingressando, na mesma data, Subtenentes e Primeiros- Sargentos, ainda que em Quadros diferentes, a antiguicade caberá em primeiro lugar aos Subtenentes e, em seguida, aos Primeiros Sargentos, na ordem decrescente de pontos obtidos.
 
-**Art. 14** - As promoções no QUA e QUE serão processadas de acorco e • na forma estabelecida na lei de Promoções de Oficiais vigentes na Polícia Mi- litar no que for aplicável e não colidir com os dispositivos da presente Lei.
+**Art. 14** - As promoções no QUA e QUE serão processadas de acorco e • na forma estabelecida na lei de Promoções de Oficiais vigentes na Polícia Militar no que for aplicável e não colidir com os dispositivos da presente Lei.
 
-**Art. 15** - Os Quadros de Acesco para ingresso nos Q0A e Q0E serão organi- zados e publicados em Boletim com a antecedência de 30 (trinta) dias da data fixada para promoções.
+**Art. 15** - Os Quadros de Acesco para ingresso nos Q0A e Q0E serão organizados e publicados em Boletim com a antecedência de 30 (trinta) dias da data fixada para promoções.
 
-**Art. 16** - A presente Lei entrará em vigor na data de sua publicação, re- vogadas as disposições em contrário. aus PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, 10 de ~ de 1974.
+**Art. 16** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. aus PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, 10 de ~ de 1974.
 
 **Art. 8º** - O QUE será constituido por pessoal proveniente dos respectivos Quadros de Especialistas, deda a transferência para outro Quadro.
 
-**Art. 99** - Os Oficiais integrantes do QUA e do Q0E tem os mesmos deveres, direitos, regalias, prerrogativas, vencimentos e vantagens dos demais Ofici- ais da Polícia Militar, ressalvadas as restrições expressas na presente Lei.
+**Art. 99** - Os Oficiais integrantes do QUA e do Q0E tem os mesmos deveres, direitos, regalias, prerrogativas, vencimentos e vantagens dos demais Oficiais da Polícia Militar, ressalvadas as restrições expressas na presente Lei.
 
-**Art. 10** - O ingresso no QUA e no QUE se processará pela promoção do Sub- Ten. e 1º Sgt. ao posto de 2ª Tenente, com discriminação de origem e partin- do das respectivas Qualificações-Militares, satisfeitas as condições estabe- lecidas nesta Lei.
+**Art. 10** - O ingresso no QUA e no QUE se processará pela promoção do Sub- Ten. e 1º Sgt. ao posto de 2ª Tenente, com discriminação de origem e partindo das respectivas Qualificações-Militares, satisfeitas as condições estabelecidas nesta Lei.
 
-**Art. 11** - São condições para o ingresso dos Subtenentes e 1ª Sargentos no QOA e QOE: a. possuir o curso ginasial completo ou equivalente; D. possuix o curso de Aperfeiçoamento de Sargento, Combatente ou especi- alista; c. ter no máximo 57 (cinquenta e sete) anos de idade; d. ter, pelo menos, 16 (dezesseis) anos de praça, sendo 6 (seis) meses na graduação atual, quando Subtenente e 3 (três) anos quando 1º Sar- . gento; e. ter capacidade física necessária ao exercício das funções, comprovada em inspeção de saúde pela Junta Médica de Saúde da PMPi e em exame físico; f. estar classificado, pelo menos, no Comportamento "BOM"; g. ter parecer favorável da Comissão de Promoções de Oficiais.
+**Art. 11** - São condições para o ingresso dos Subtenentes e 1ª Sargentos no QOA e QOE: a. possuir o curso ginasial completo ou equivalente; D. possuix o curso de Aperfeiçoamento de Sargento, Combatente ou especialista; c. ter no máximo 57 (cinquenta e sete) anos de idade; d. ter, pelo menos, 16 (dezesseis) anos de praça, sendo 6 (seis) meses na graduação atual, quando Subtenente e 3 (três) anos quando 1º Sar- . gento; e. ter capacidade física necessária ao exercício das funções, comprovada em inspeção de saúde pela Junta Médica de Saúde da PMPi e em exame físico; f. estar classificado, pelo menos, no Comportamento "BOM"; g. ter parecer favorável da Comissão de Promoções de Oficiais.
 
-**Art. 12** - A promoção de Subtenente e 1º Sargento ao posto de 2º Tenente, para ingresso no QUE e no QOE, é da competência do Governador do Estado, me- diante proposta do Comandante Geral da PMPi, que obedecerá ao critério
+**Art. 12** - A promoção de Subtenente e 1º Sargento ao posto de 2º Tenente, para ingresso no QUE e no QOE, é da competência do Governador do Estado, mediante proposta do Comandante Geral da PMPi, que obedecerá ao critério
 
 classificação por pontos nos respectivos quadros de acesso, devendo ser orga nizado um quadro de acesso, para o QOA e um para cada especialidade do Q0E.
 
@@ -341,10 +341,10 @@ classificação por pontos nos respectivos quadros de acesso, devendo ser orga n
 
 **Art. 13** - Quando, na mesma data, os Subtenentes ingressarem no QOA e no QOE, sua antiguidade como 2º Tenente obedecerá a classificação por pontos obtidos nos repectivos quadros.
 
-**Parágrafo único** - Ingressando, na mesma data, Subtenentes e Primeiros- Sargentos, ainda que em Quadros diferentes, a antiguicade caberá em primei- ro lugar aos Subtenentes e, em seguida, aos Primeiros Sargentos, na ordem decrescente de pontos obtidos.
+**Parágrafo único** - Ingressando, na mesma data, Subtenentes e Primeiros- Sargentos, ainda que em Quadros diferentes, a antiguicade caberá em primeiro lugar aos Subtenentes e, em seguida, aos Primeiros Sargentos, na ordem decrescente de pontos obtidos.
 
-**Art. 14** - As promoções no QUA e QUE serão processadas de acordo e na forma estabelecida na lei de Promoções de Oficiais vigentes na Polícia Mi- litar no que for aplicével e não colidir com os dispositivos da presente Lei.
+**Art. 14** - As promoções no QUA e QUE serão processadas de acordo e na forma estabelecida na lei de Promoções de Oficiais vigentes na Polícia Militar no que for aplicével e não colidir com os dispositivos da presente Lei.
 
-**Art. 15** - Os Quadros de Acesso para ingresso nos Q0A e QUE serão organi- zados e publicados em Boletim com a antecedência de 30 (trinta) dias da data fixada para promoções.
+**Art. 15** - Os Quadros de Acesso para ingresso nos Q0A e QUE serão organizados e publicados em Boletim com a antecedência de 30 (trinta) dias da data fixada para promoções.
 
-**Art. 16** - A presente Lei entrará em vigor na data de sua publicação, re- vogadas as disposições em contrário. da ~ PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Taresina, 1O de 1974.
+**Art. 16** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. da ~ PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Taresina, 1O de 1974.

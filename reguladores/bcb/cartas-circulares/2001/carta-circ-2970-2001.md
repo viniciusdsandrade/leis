@@ -24,9 +24,9 @@ Comunicamos que, tendo em conta o disposto na Circular n 772, de 8 de abril de 1
 
 49 - Remessa nula, caracterizada pela reapresentacao de cheque devolvido pelos motivos 12, 13, 14, 20, 25, 28, 30, 35, 43, 44 e 45, podendo a sua devolucao ocorrer a qualquer tempo.
 
-2. O Executante do SCCOP fica incumbido de divulgar as ro- tinas necessarias ao cumprimento do disposto nesta Carta-Circular.
+2. O Executante do SCCOP fica incumbido de divulgar as rotinas necessarias ao cumprimento do disposto nesta Carta-Circular.
 
-3. Esta Carta-Circular entra em vigor na data de sua publi- cacao, produzindo efeitos a partir de 3 de setembro de 2001.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao, produzindo efeitos a partir de 3 de setembro de 2001.
 
 Brasilia, 15 de agosto de 2001.
 

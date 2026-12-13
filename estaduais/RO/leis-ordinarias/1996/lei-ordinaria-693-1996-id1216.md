@@ -25,7 +25,7 @@ Art. Io - A inspeção, o registro, a fiscalização da produção, do comércio
 
 I - agrotóxicos e afins:
 
-a) os produtos e os agentes de componentes físicos, químicos ou biológicos destinados ao uso nos segmentos de produção, no armazenamento e no bene- ficiamento dos produtos agrícolas e florestais, nas pastagens, na proteção de reflorestamen- tos com essências nativas ou exóticas, assim como em outros ecossistemas e ambientes ur banos, e industriais, cuja finalidade seja alterar a composição da flora ou fauna, a fim de pre servar as culturas, criações, instalações, produtos ou subprodutos, da ação de seres vivos considerados nocivos as mesmas; rJ
+a) os produtos e os agentes de componentes físicos, químicos ou biológicos destinados ao uso nos segmentos de produção, no armazenamento e no beneficiamento dos produtos agrícolas e florestais, nas pastagens, na proteção de reflorestamentos com essências nativas ou exóticas, assim como em outros ecossistemas e ambientes ur banos, e industriais, cuja finalidade seja alterar a composição da flora ou fauna, a fim de pre servar as culturas, criações, instalações, produtos ou subprodutos, da ação de seres vivos considerados nocivos as mesmas; rJ
 
 b) substâncias e produtos empregados como desfolhantes, dessecantes, estimulantes, inibidores de crescimento, fungicidas, inseticidas, antibióticos, bactericidas, acaricidas e herbicidas.
 
@@ -65,7 +65,7 @@ mentais e não governamentais - ONGS, ligados à área de agropecuária, saúde 
 
 **Art. 7o** - As embalagens de agrotóxicos e afins deverão conter, além do previsto na legislação federal pertinente e sem prejuízo da verificação por parte do consumidor das demais informações exigidas, a indicação do número de registro do produto no cadastro da Secretaria de Estado da Agricultura e Reforma Agrária, acompanhado da sigla da Unidade da Federação.
 
-**Art. 8o** - Os produtos agrotóxicos e afins somente poderão ser vendidos a usuários mediante a apresentação por estes, de receituário próprio prescrito por profissional legalmente habilitado, pelo Conselho Profissional Regional respectivo, conforme o que estabelece a Lei Federal n° 7.802, de 11 de julho de 1989 e seu decreto regulamenta- dor.
+**Art. 8o** - Os produtos agrotóxicos e afins somente poderão ser vendidos a usuários mediante a apresentação por estes, de receituário próprio prescrito por profissional legalmente habilitado, pelo Conselho Profissional Regional respectivo, conforme o que estabelece a Lei Federal n° 7.802, de 11 de julho de 1989 e seu decreto regulamentador.
 
 § Io - Excetuam-se os produtos da classe toxocológica IV ou aqueles destinados à dedetização ou higienização de residências, lojas e ambientes seme lhantes, assim como transportes coletivos ou ambientes públicos, tratamento da água e ao uso em campanhas de saúde pública.
 
@@ -113,7 +113,7 @@ LX - destruição de vegetal, parte de vegetal e alimento nos quais tenha havido
 
 § Io - No caso da aphcação de sanção prevista neste artigo, não caberá direito a ressarcimento ou indenização por eventuais prejuízos.
 
-§ 2o - Os custos resultantes de quaisquer das sanções elenca- das neste artigo correrão por conta do infrator.
+§ 2o - Os custos resultantes de quaisquer das sanções elencadas neste artigo correrão por conta do infrator.
 
 § 3o - A autoridade fiscalizadora fará a divulgação da imposi ção de sanção ao infrator desta Lei.
 

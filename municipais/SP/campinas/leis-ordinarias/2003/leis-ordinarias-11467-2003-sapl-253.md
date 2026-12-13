@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ROBER
 fonte: "https://sapl.campinas.sp.leg.br/norma/253"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/253/253_texto_integral.pdf"
 sha256_fonte: "66044eb47b5484ccfbeca7e79cfcb0a6953befaaaa1f296b014b7ebe943d8b8b"
-sha256_texto: "cbc55da1ba9603b61993a9dee3a72106cc651ddac503f526c2cccd3c6ad9d2a7"
+sha256_texto: "0a0f0089cb388fe7c3ecd9a76f0d412558065fd14d5a96a04b03b5ca43d50da8"
 baixado_em: "2026-10-22"
 ---
 
@@ -51,7 +51,7 @@ V - os alunos residentes na zona rural.
 
 **§ 1º** - Terão prioridade na participação no Programa os alunos portadores de necessidades especiais.
 
-**§ 2º** - Para os fins de aferição da renda familiar mencionada no inciso III deste artigo, considera- se família o núcleo de pessoas formado por, no mínimo, um dos pais ou responsável legal, filhos e/ou dependentes que estejam sob tutela ou guarda, devidamente formalizados pelo juízo competente, bem como parentes ou outros indivíduos que residam com o grupo sob o mesmo teto e contribuam economicamente para sua subsistência.
+**§ 2º** - Para os fins de aferição da renda familiar mencionada no inciso III deste artigo, considera-se família o núcleo de pessoas formado por, no mínimo, um dos pais ou responsável legal, filhos e/ou dependentes que estejam sob tutela ou guarda, devidamente formalizados pelo juízo competente, bem como parentes ou outros indivíduos que residam com o grupo sob o mesmo teto e contribuam economicamente para sua subsistência.
 
 **Art. 7º** - A implantação e operacionalização do Programa ficará a cargo da Secretaria Municipal de Educação e da Emdec que, por meio de regulamento, definirão:
 

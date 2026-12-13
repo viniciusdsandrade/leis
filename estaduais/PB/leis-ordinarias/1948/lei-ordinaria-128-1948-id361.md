@@ -21,9 +21,9 @@ LEI N. 128 de 20 de SETEMBRO Regula a concessão de subvenções.
 
 O Governador do Estado da Paraíba Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - A concessão de subvenções, pelo Es- tado, obedecerá ao disposto na presente lei.
+**Art. 19** - A concessão de subvenções, pelo Estado, obedecerá ao disposto na presente lei.
 
-**Art. 20** - Poderá ser concedida subvenção anu- al :
+**Art. 20** - Poderá ser concedida subvenção anual :
 
 a) aos estabelecimentos de ensino primário , secundário e técnico;
 

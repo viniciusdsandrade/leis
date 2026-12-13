@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **Art. 1°** Nos termos da Lei Estadual n° 1184, de 27 de março de 2003, para atender necessidade temporária, inadiavel e de excepcional interesse público, fica o Poder Executivo autorizado a contratar docentes para atuar nas escolas das áreas indígenas, num total de 165 (cento e sessenta e cinco) professores, pelo prazo determinado de 06 (seis) meses, prorrogável por igual período, em atendimento a legislação específica da Educação Escolar Indígena. § Ú. Acompanha o texto desta Lei o Anexo Unico, com a quantidade de docentes índios a serem contratados, especificado por município.
 
-**Art. 2°** O exercício da atividade para a qual ora se contrata pessoal em caráter emergencial, iniciar- se-á imediatamente após a contratação de que trata esta Lei, não podendo as atividades sofrerem solução de continuidade.
+**Art. 2°** O exercício da atividade para a qual ora se contrata pessoal em caráter emergencial, iniciar-se-á imediatamente após a contratação de que trata esta Lei, não podendo as atividades sofrerem solução de continuidade.
 
 **Art. 3º** O processo seletivo, a contratação, bem como os direitos e obrigações decorrentes dos contratos celebrados com fundamento nesta Lei serão regidos, in totum, pelas normas contidas na Lei n° 1184, de 2003.
 

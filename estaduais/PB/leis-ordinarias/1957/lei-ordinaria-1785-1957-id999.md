@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA
 
 ASSEMBLEIA LEGISLATIVA João Pessoa, Pb IEI N$ 1.785, DE 23 DE DEZEMBRO DE 1957. Altera dispositivo da (Estatuto dos Funcionarios bliros Civis do Estado).
 
-O Presidente da Assembléia faz saber que o Poder Legisla- tivo do Estado decreta e promulga a seguinte lei¿
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei¿
 
 **Art. 18** - O iten II, do art. 203, da lei no 952, de 5 de Novembro de 1953, passa a ter a seguinte redação: "II - a pedido, quando contar trinta (30) anos de serviço%
 

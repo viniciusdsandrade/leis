@@ -79,7 +79,7 @@ V - o mel de abelha, e a cera e seus derivados.
 
 **Art. 12** - A fiscalização e a inspeção de que trata a presente lei serão exercidas em caráter periódico ou permanente , segundo as necessidades do serviço.
 
-**Art. 13** - Será cobrada taxa de expediente pela lavra- tura de laudo de vistoria, quando da inspeção dos estabelecimentos referidos no artigo 79, nos termos da legislação tributária esta dual e do regulamento desta lei.
+**Art. 13** - Será cobrada taxa de expediente pela lavratura de laudo de vistoria, quando da inspeção dos estabelecimentos referidos no artigo 79, nos termos da legislação tributária esta dual e do regulamento desta lei.
 
 **Art. 14** - Os estabelecimentos registrados que adquiri rem produtos ce origem animal para beneficiar, manipular,industria is lizar ou armazenar, deverão manter livro especial do registro de entrada e saída, constando obrigatoriamente a natureza e a proce dência das mercadorias.
 

@@ -25,11 +25,11 @@ O GOV ERNA DOR DO ESTA DO DA PARAÍBA: Paço saber que o Poder Legislativo decre
 
 **Art. 10** - Fica recon hecid a de Utili dade Públ ica o Clu be de Mães de Cupi ssura , com sede e foro na cidad e de Caaporã-PB,ne~ te Estad o.
 
-**Art. 20** - Esta Lei entra em vigo r na data de sua pu- blica ção.
+**Art. 20** - Esta Lei entra em vigo r na data de sua publica ção.
 
 **Art. 30** - Revo gam- se as disp osiçõ es em cont rário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 06 de julho de 1992 ; 1040 da Procl amaç ão da Repú blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de julho de 1992 ; 1040 da Procl amaç ão da Repú blica .
 
 HA~ 1 Inald o Roch a Leitã o Secr etári o da Just iça, Cida dania e Meio Amb iente
 

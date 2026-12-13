@@ -53,7 +53,7 @@ V - requisitar servidores de órgãos e entidades da administração direta e in
 
 I - Diretoria
 
-II - Conselho Estadual de Defesa do Consumidor – CONDECON -, compondo sua estrutura quando da regulamentação da presente Lei, obrigatoriamente, de 01 (hum) representan-te da Associação da Defesa ao Consumidor e do Presidente da Comissão de Defesa ao Consumidor, do Poder Legislativo.
+II - Conselho Estadual de Defesa do Consumidor – CONDECON -, compondo sua estrutura quando da regulamentação da presente Lei, obrigatoriamente, de 01 (hum) representante da Associação da Defesa ao Consumidor e do Presidente da Comissão de Defesa ao Consumidor, do Poder Legislativo.
 
 **Art. 4º** - À Secretaria de Estado da Justiça compete o controle e supervisão das atividades e funcionamento do programa.
 

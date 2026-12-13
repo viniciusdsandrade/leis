@@ -21,6 +21,6 @@ LEI N.º 3.877 dezembro Concede o Título de C1 dadão Paraibano ao Professor Se
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica concedido o Título de Cidadão Paraiba no ao Professor Serafim Rodriguez Martinez pelos relevantes servi- ços prestados ao Estado da Paraíba no desempenho das funções públi cas que tem ocupado com eficiência e dedicação constantes.
+**Art. 1º** - Fica concedido o Título de Cidadão Paraiba no ao Professor Serafim Rodriguez Martinez pelos relevantes serviços prestados ao Estado da Paraíba no desempenho das funções públi cas que tem ocupado com eficiência e dedicação constantes.
 
 **Art. 2º** - Revogam-se as disposições em contrário, es ta Lei entrará em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João dezembro de 1976; 889 da Proclamação da Repúbli- Pessoa, 28 de → Bahn Su ca. Jarian Jue Carlus Cast daria Dialet de Besaba Sele w!

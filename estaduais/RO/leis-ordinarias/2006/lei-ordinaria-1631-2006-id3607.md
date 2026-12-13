@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **Art. 1°.** As provas de concursos públicos e de exames vestibulares promovidos por instituições pú blicas ou privadas serão realizadas no período de domingo a sexta-feira, no horário compreendido entre 8 (oito) e 18 (dezoito) horas.
 
-**Art. 2o.** Os estabelecimentos de ensino da rede pública e privada abonarão as faltas de alunos que, por motivo de crença religiosa, estejam impedidos de freqüentar aulas das 18 (dezoito) horas de sexta- feira até as 18 (dezoito) horas do sábado.
+**Art. 2o.** Os estabelecimentos de ensino da rede pública e privada abonarão as faltas de alunos que, por motivo de crença religiosa, estejam impedidos de freqüentar aulas das 18 (dezoito) horas de sexta-feira até as 18 (dezoito) horas do sábado.
 
 **§ 1°.** Para serbeneficiado do disposto neste artigo o aluno apresentará ao estabelecimento de ensino declaração da denominação religiosa a que pertence, com firma reconhecida, atestando sua condição de membro congregante.
 

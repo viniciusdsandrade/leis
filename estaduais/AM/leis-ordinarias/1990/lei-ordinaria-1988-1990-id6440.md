@@ -99,7 +99,7 @@ j) Secretaria de Estado da Justiça;
 
 l) Secretaria de Estado do Trabalho e Bem Estar Social.
 
-II - A Sociedade civil indicará seus próprios represen-tantes, estabelecendo-se como critérios;
+II - A Sociedade civil indicará seus próprios representantes, estabelecendo-se como critérios;
 
 a) Três vagas para entidades de defesa dos direitos humanos;
 
@@ -113,11 +113,11 @@ c) Três vagas para entidades de classe.
 
 **Art. 5º** - Os Conselheiros serão nomeados por ato do Governador do Estado, para mandatos de dois anos, podendo ser reconduzidos apenas por uma vez.
 
-**§ 1º** - A fundação de membro do Conselho Estadual de Defesa da Criança e do Adolescente é considerada de interesse públi-co relevante e não será remunerada.
+**§ 1º** - A fundação de membro do Conselho Estadual de Defesa da Criança e do Adolescente é considerada de interesse público relevante e não será remunerada.
 
 **§ 2º** - O servidor público que fizer parte do Conselho Estadual de Defesa da Criança e do Adolescente não poderá abandonar as funções de seu cargo ou emprego.
 
-**Art. 6º** - No caso de extinção de entidades representa-das, desistência ou perda de seu direito, caberá ao Conselho Esta-dual de Defesa da Criança e do Adolescente a indicação de novos representantes.
+**Art. 6º** - No caso de extinção de entidades representadas, desistência ou perda de seu direito, caberá ao Conselho Estadual de Defesa da Criança e do Adolescente a indicação de novos representantes.
 
 **Art. 7º** - O Conselho Estadual de Defesa da Criança e do Adolescente contará, para viabilização de suas atividades,com a seguinte organização:
 

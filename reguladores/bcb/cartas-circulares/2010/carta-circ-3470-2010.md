@@ -40,9 +40,9 @@ Acima de R$10.000.000.000,00 0,00011% R$10.500,00
 
 3. A tabela do parágrafo 2 é aplicada sobre os títulos:
 
-I - do participante - custódia própria e de terceiros, exce- to clientes individualizados - que se encontrem registrados em suas contas de custódia e em contas de depósito e de garantia das câmaras; e
+I - do participante - custódia própria e de terceiros, exceto clientes individualizados - que se encontrem registrados em suas contas de custódia e em contas de depósito e de garantia das câmaras; e
 
-II - de cada cliente individualizado do participante institui- ção, que se encontrem registrados em contas de custódia do próprio participante e em contas de depósito e de garantia das câmaras.
+II - de cada cliente individualizado do participante instituição, que se encontrem registrados em contas de custódia do próprio participante e em contas de depósito e de garantia das câmaras.
 
 4. A base de cálculo da tabela do parágrafo 2 corresponde à média aritmética dos valores dos títulos, observado que:
 
@@ -50,7 +50,7 @@ I - a média aritmética considera apenas os dias úteis do mês;
 
 II - a posição de títulos de cada conta corresponde ao saldo de fechamento do dia; e
 
-III - os valores dos títulos são calculados de acordo com os pre- ços unitários aceitos pelo Banco Central do Brasil em suas operações compromissadas, divulgados diariamente pelo Departamento de Operações do Mercado Aberto (Demab) ou, na falta desses preços, de acordo com os valores nominais atualizados.
+III - os valores dos títulos são calculados de acordo com os preços unitários aceitos pelo Banco Central do Brasil em suas operações compromissadas, divulgados diariamente pelo Departamento de Operações do Mercado Aberto (Demab) ou, na falta desses preços, de acordo com os valores nominais atualizados.
 
 5. O ressarcimento mínimo sobre custódia de títulos, do participante e de cada cliente individualizado seu, é de R$75,00 (setenta e cinco reais), ainda que da aplicação da tabela do parágrafo 2 resulte valor inferior.
 

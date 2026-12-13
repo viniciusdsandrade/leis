@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROC. Nº 0506/22\r\nPE
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/45346"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2022/45346/emenda_49_2022_lompa.pdf"
 sha256_fonte: "2b73361d395d0661247ec7490e141467c260bf8c3cabcc2c2ce040a88f71e27f"
-sha256_texto: "df99fbe8e7bef10af4c164e0664530ef30cb8922e516ce28ca6ade186255a271"
+sha256_texto: "a885d5c9055883ee99964a944e8d0b3f08eadd418d16c733f8c4a8251301dd38"
 baixado_em: "2026-10-28"
 ---
 
@@ -35,7 +35,7 @@ Emenda à Lei Orgânica:
 
 ..............................................................................................................................................................................................................
 
-**§ 2º** O Município promoverá, no mínimo trimestralmente, transferência de verbas às escolas públicas municipais, garantindo- lhes autonomia de gestão financeira, por meio de sua competência para o ordenamento e a execução de gastos rotineiros de manutenção, custeio e com pequenos investimentos.” (NR)
+**§ 2º** O Município promoverá, no mínimo trimestralmente, transferência de verbas às escolas públicas municipais, garantindo-lhes autonomia de gestão financeira, por meio de sua competência para o ordenamento e a execução de gastos rotineiros de manutenção, custeio e com pequenos investimentos.” (NR)
 
 **Art. 2º** Esta Emenda à Lei Orgânica entra em vigor na data de sua publicação.
 

@@ -23,11 +23,11 @@ Lei n° 4.675, de 09 de janeiro de 1985 e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Os anexos I, II, III, VIII e IX da Lei 4.675, de 09 de janeiro de 1985, passam a ter as composições adotadas pe- los anexos I, II, III, IV e V da presente Lei.
+**Art. 1º** - Os anexos I, II, III, VIII e IX da Lei 4.675, de 09 de janeiro de 1985, passam a ter as composições adotadas pelos anexos I, II, III, IV e V da presente Lei.
 
-**Art. 2º** - O Tribunal de Contas do Estado da Paraíba com base na Legislação aplicável ao Poder Executivo, que autoriza a regu- larização da condição funcional de servidores baixará Resolução fixando normas para o enquadramento dos funcionários do Tribunal, adotando a clas sificação essencial exigida no anexo IV da presente Lei.
+**Art. 2º** - O Tribunal de Contas do Estado da Paraíba com base na Legislação aplicável ao Poder Executivo, que autoriza a regularização da condição funcional de servidores baixará Resolução fixando normas para o enquadramento dos funcionários do Tribunal, adotando a clas sificação essencial exigida no anexo IV da presente Lei.
 
-**Art. 3º** - Fica criado no Grupo Inspetoria de Engenha- ria do Tribunal de Contas, Símbolo TC-IE-1, um (01) cargo de Arquiteto e Urbanista. Paragrafo Unico - O provimento do cargo previsto nes- te artigo deve ser feito por funcionário do Tribunal, através de enquadra mento, portador de Diploma de Curso Superior em Arquitetura e Urbanismo.
+**Art. 3º** - Fica criado no Grupo Inspetoria de Engenharia do Tribunal de Contas, Símbolo TC-IE-1, um (01) cargo de Arquiteto e Urbanista. Paragrafo Unico - O provimento do cargo previsto neste artigo deve ser feito por funcionário do Tribunal, através de enquadra mento, portador de Diploma de Curso Superior em Arquitetura e Urbanismo.
 
 **Art. 4º** - As despesas decorrentes desta Lei correrão à conta de dotação própria do Tribunal de Contas.
 

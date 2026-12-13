@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002858
 
 Esclarece relativamente ao envio de relatorios gerenciais diarios para o cumprimento do estabelecido na Circular n. 2.894, de 1999.
 
-Com vistas ao atendimento do disposto na Circular n. 2.894, de 27 de maio de 1999, as instituicoes financeiras e demais institui- coes autorizadas a funcionar pelo Banco Central do Brasil cujas expo- sicoes, em bases consolidadas, excedam 20% (vinte por cento) do pa- trimonio liquido ajustado (PLA) deverao, pelo periodo compreendido entre a edicao desta Carta-Circular e o dia 31 de agosto de 1999, en- viar, diariamente, as Divisoes Regionais de Fiscalizacao as quais su- as sedes estejam jurisdicionadas, relatorio gerencial, firmado pelo diretor responsavel pela area de cambio, contendo o total de sua ex- posicao em ativos e passivos referenciados em variacao cambial.
+Com vistas ao atendimento do disposto na Circular n. 2.894, de 27 de maio de 1999, as instituicoes financeiras e demais instituicoes autorizadas a funcionar pelo Banco Central do Brasil cujas exposicoes, em bases consolidadas, excedam 20% (vinte por cento) do patrimonio liquido ajustado (PLA) deverao, pelo periodo compreendido entre a edicao desta Carta-Circular e o dia 31 de agosto de 1999, enviar, diariamente, as Divisoes Regionais de Fiscalizacao as quais suas sedes estejam jurisdicionadas, relatorio gerencial, firmado pelo diretor responsavel pela area de cambio, contendo o total de sua exposicao em ativos e passivos referenciados em variacao cambial.
 
 Brasilia, 30 de junho de 1999.
 

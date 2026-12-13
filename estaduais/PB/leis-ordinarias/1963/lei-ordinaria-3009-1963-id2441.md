@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3:009 , de 17 de Abril de 19 63 Cria o cargo de Di retor de Organização e Controle do Pessoal do Departamento de Educa- ção e dá outras providências.
+LEI N.° 3:009 , de 17 de Abril de 19 63 Cria o cargo de Di retor de Organização e Controle do Pessoal do Departamento de Educação e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica criado o cargo isolado, de provimento efeti- vo, de Diretor de Organização e Controle do Pessoal, Padrão "T"', do Quadro Permanente do Estado, com lotação do seu ocupante fixada no Departamento de Educação.
+**Art. 1º** - Fica criado o cargo isolado, de provimento efetivo, de Diretor de Organização e Controle do Pessoal, Padrão "T"', do Quadro Permanente do Estado, com lotação do seu ocupante fixada no Departamento de Educação.
 
-**Art. 2º** - Fica o Poder Executivo autorizado a abrir o crédi to necessário à cobertura da despesa decorrente do artigo anterior, no presen- te exercício.
+**Art. 2º** - Fica o Poder Executivo autorizado a abrir o crédi to necessário à cobertura da despesa decorrente do artigo anterior, no presente exercício.
 
 **Art. 3º** - Esta Lei entrará em vigor no dia 19 de Março de 1961. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de Abril de 1863; 75º da Proclamação da República.

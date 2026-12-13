@@ -21,7 +21,7 @@ LEI N.° 3.662, , de 24 de de 19 71 agôuto Altora a redação dos orts. 51, 52,
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Os dispositivos de Lei Complementor n° 1, de 17 de feverciro de 1971, que dispõe sôbre e orgenização do linistério Público do Es- tedo, odiente indicados, possom a vigorar com a soguinte redação: MArt. 51 - Compete nos Promotores de Justiça, como Curdores de Menores o interditos:
+**Art. 10** - Os dispositivos de Lei Complementor n° 1, de 17 de feverciro de 1971, que dispõe sôbre e orgenização do linistério Público do Estedo, odiente indicados, possom a vigorar com a soguinte redação: MArt. 51 - Compete nos Promotores de Justiça, como Curdores de Menores o interditos:
 
 I - funcionr, n form de loi processul civil, em todos os feitos edministrativos ou contenciosos, o que sajom interessados incapazes"; ẠArt. 52 - Compete nos Promotores de Justiço como Curdores de Ausentes":
 

@@ -244,7 +244,7 @@ II - da saída de combustível de estabelecimento de contribuinte, exceto se imp
 
 **§ 1º** Não se considera fato gerador do imposto a comercialização de combustível à temperatura ambiente, pelos estabelecimentos distribuidores, em volume superior ao recebido de seus fornecedores, faturado a 20ºC (vinte graus Celsius), decorrente de variação volumétrica, cuja variação esteja dentro do limite previsto pelo FCV divulgado em Ato COTEPE/ICMS.
 
-**§ 2º** Na constatação de comercialização de combustível à temperatura ambiente, pelos estabelecimentos distribuidores, em volume superior ao recebido de seus fornecedores, faturado a 20ºC (vinte graus Celsius), de- corrente de variação volumétrica, cuja variação esteja acima do limite previsto pelo FCV divulgado em Ato COTEPE/ICMS, a UF do distribuidor deverá considerar como base de cálculo a diferença entre o volume de estoque final adicionado ao volume total de saídas à temperatura ambiente e o volume de estoque inicial adicionado ao volume total de entradas à temperatura ambiente, aplicando-se a correção volumétrica sobre o volume recebido a 20ºC (vinte graus Celsius), conforme a fórmula: Base de Cálculo = (Volume em Estoque Final a Temperatura Ambiente + Volume Total de Saídas a Temperatura Ambiente) – [Volume em Estoque Inicial a Temperatura Ambiente + Volume Total de Entradas a Temperatura Ambiente + (Volume Total de Entradas a 20ºC / FCV)]
+**§ 2º** Na constatação de comercialização de combustível à temperatura ambiente, pelos estabelecimentos distribuidores, em volume superior ao recebido de seus fornecedores, faturado a 20ºC (vinte graus Celsius), decorrente de variação volumétrica, cuja variação esteja acima do limite previsto pelo FCV divulgado em Ato COTEPE/ICMS, a UF do distribuidor deverá considerar como base de cálculo a diferença entre o volume de estoque final adicionado ao volume total de saídas à temperatura ambiente e o volume de estoque inicial adicionado ao volume total de entradas à temperatura ambiente, aplicando-se a correção volumétrica sobre o volume recebido a 20ºC (vinte graus Celsius), conforme a fórmula: Base de Cálculo = (Volume em Estoque Final a Temperatura Ambiente + Volume Total de Saídas a Temperatura Ambiente) – [Volume em Estoque Inicial a Temperatura Ambiente + Volume Total de Entradas a Temperatura Ambiente + (Volume Total de Entradas a 20ºC / FCV)]
 
 **§ 3º** Considera-se ocorrido o fato gerador no momento da constatação de mercadoria desacobertada de documentação fiscal regulamentar, nos termos da legislação.
 
@@ -416,7 +416,7 @@ II - à refinaria de petróleo ou suas bases, nas operações com Óleo Diesel B
 
 **§ 1º** O valor do imposto de que trata este artigo deverá ser retido concomitantemente com o imposto devido pelas operações com Óleo Diesel A e informados nos campos próprios do documento fiscal, de forma que componha integralmente o imposto devido às UFs de destino do Óleo Diesel B resultante da mistura.
 
-**§ 2º** O cálculo do imposto retido corresponderá, a cada operação, à aplicação da seguinte fórmula: IRBM = [QTDA/ (1 - IM)] X IM X ALIQ X PDEST, considerando- se:
+**§ 2º** O cálculo do imposto retido corresponderá, a cada operação, à aplicação da seguinte fórmula: IRBM = [QTDA/ (1 - IM)] X IM X ALIQ X PDEST, considerando-se:
 
 \*Art. 12, § 1º e caput do § 2º tiveram a redação alterada pelo Decreto nº 3.054, de 02 de maio de 2023, publicado no DOE Nº 35.384, de 03/05/2023.
 
@@ -428,7 +428,7 @@ II - à refinaria de petróleo ou suas bases, nas operações com Óleo Diesel B
 
 I - IRBM: imposto retido sobre o biocombustível (B100) a ser adicionado para composição do Óleo Diesel B;
 
-II - QTDA: quantidade de Óleo Diesel A, convertidos a 20ºC (vinte graus Celsius) e faturados pelo contribuinte sujeito passivo da tributação mono- fásica na operação tributada;
+II - QTDA: quantidade de Óleo Diesel A, convertidos a 20ºC (vinte graus Celsius) e faturados pelo contribuinte sujeito passivo da tributação monofásica na operação tributada;
 
 III - IM: índice de mistura do B100 no Óleo Diesel B instituído pelo órgão regulamentador;
 

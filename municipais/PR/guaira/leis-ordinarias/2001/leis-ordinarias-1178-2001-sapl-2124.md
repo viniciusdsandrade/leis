@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guaira.pr.leg.br/norma/2124"
 fonte_texto: "https://sapl.guaira.pr.leg.br/ta/651/text"
 sha256_fonte: "f38cb3cfb120f61c7aa658faa7d8e4825ade2479274ccc171b425fe5c4b9c076"
-sha256_texto: "ac16d3b1c7710770ade33448686c84a2ff459eb6a62056bcc7dc31d71b407780"
+sha256_texto: "d300e3f6f8db5d13c9d5ea78513036d7faea2f9ef023fb682fddae19b592c952"
 capturado_em_fonte: "2026-10-28T13:31:42.543185-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -29,7 +29,7 @@ A Câmara Municipal de Guaíra, estado do Paraná, aprovou, e eu, Prefeito Munic
 
 Art. 1º.
 
-Fica instituído, no âmbito deste município, o Programa de Garantia de Renda Mínima associado a ações sócio- educativas.
+Fica instituído, no âmbito deste município, o Programa de Garantia de Renda Mínima associado a ações sócio-educativas.
 
 
 § 1º

@@ -39,7 +39,7 @@ Art. 2' São diretrizes do Programa Cuidar de Quem Educa para os proHlssionaisld
 
 1 - promover a integração do bem-estar, incorporando conceitos, práticas e proyetos relacionadas à qualidade de vida, saúde integral e bem-estar emocional;
 
-11 - criar e manter ambientes físicos, emocionais e sociais saudáveis {:centrodas unidades escolares e administrativas, proporcionando espaços seguros, acolhedores e inclusivos que promovam o bem- estar de alunos, professores e funcionários;
+11 - criar e manter ambientes físicos, emocionais e sociais saudáveis {:centrodas unidades escolares e administrativas, proporcionando espaços seguros, acolhedores e inclusivos que promovam o bem-estar de alunos, professores e funcionários;
 
 ITI - VETADO;
 

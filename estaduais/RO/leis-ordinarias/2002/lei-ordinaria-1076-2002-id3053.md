@@ -19,7 +19,7 @@ Matéria vetada pelo Governador do Estado emantido otexto pela Assembléia Legis
 
 **Parágrafo único.** Oservidor terá aliberdade de escolher qualquer Faculdade existente no Estado que melhor atenda às suas necessidades.
 
-Art 2° Ovalor aser despendido com oressarcimento será estabelecido, anualmente, de acordo com adotação específica consignada na Lei Orçamentária Anual. §i». Ovalor do ressarcimento ao servidor no corrente exercício financeiro será de R$ 70,00 (se- tenta reais) mensais. \i|jpi
+Art 2° Ovalor aser despendido com oressarcimento será estabelecido, anualmente, de acordo com adotação específica consignada na Lei Orçamentária Anual. §i». Ovalor do ressarcimento ao servidor no corrente exercício financeiro será de R$ 70,00 (setenta reais) mensais. \i|jpi
 
 **§2°.** Sobre ovalor da ajuda creditado ao servidor não incidirá qualquer desconto.
 
@@ -27,7 +27,7 @@ Art 3° Para fazer jus ao beneficio oservidor deverá, obrigatoriamente, apresen
 
 **Parágrafo único.** ACoordenadoria Gera. de Recursos Humanos -CGRH, àvista do comprovante de adesão, verificará averacidade das informações.
 
-Art 4° Ovalor referente ao auxílio deverá ser lançado no contracheque do servidor como rendi- mento não tributável, para fins de Imposto de Renda Retido na Fonte.
+Art 4° Ovalor referente ao auxílio deverá ser lançado no contracheque do servidor como rendimento não tributável, para fins de Imposto de Renda Retido na Fonte.
 
 **Art. 5o.** São de exclusiva responsabilidade do servidor: ,-opagamento das mensalidadesàentidade de Nível SupenW^Uue esteja matriculado:
 

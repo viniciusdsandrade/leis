@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152552
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152552/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152552"
-sha256_texto: "ef52d04b3fb16ab45bd782fdea410ad806c700e56e5b34af5fd079935767d0e5"
+sha256_texto: "898be5a3ffa98a12b514bb755def118952f9212676146ce4161c43ddf8e976b3"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -238,7 +238,7 @@ solicitação do consumidor e demais usuários, incluem (i) o deslocamento ou re
 
 17. Note-se que, apesar da distribuição de energia elétrica e de diversos serviços vinculados a ela serem prestados em benefício do consumidor e dos outros usuários, existem situações em que as naturezas jurídicas dessas duas atividades (distribuição de energia elétrica e serviços vinculados) não se confundem.
 
-18. Na hipótese de serviços de distribuição de energia elétrica e de outras atividades- meio imprescindíveis para a prestação desses serviços incluídas em contratos de concessão, esses dois grupos de atividades (distribuição de energia elétrica e serviços vinculados) consistem em serviços públicos, prestados nos termos da Lei nº 8.987, de 13 de fevereiro de 1995, da Lei nº 9.074, de 7 de julho de 1995, e da Lei nº 9.427, de 26 de dezembro de 1996, que determinam (sem destaques nos originais):
+18. Na hipótese de serviços de distribuição de energia elétrica e de outras atividades-meio imprescindíveis para a prestação desses serviços incluídas em contratos de concessão, esses dois grupos de atividades (distribuição de energia elétrica e serviços vinculados) consistem em serviços públicos, prestados nos termos da Lei nº 8.987, de 13 de fevereiro de 1995, da Lei nº 9.074, de 7 de julho de 1995, e da Lei nº 9.427, de 26 de dezembro de 1996, que determinam (sem destaques nos originais):
 
 Lei nº 8.987, de 13 de fevereiro de 1995
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/20457"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/20457/20457_texto_integral.pdf"
 sha256_fonte: "015c2ea0727b564f5f88bd4a7c6af8d34f19ea82e84efb27c566c15862320170"
-sha256_texto: "31a04fca9db6225bdb6c459aef7aea8efd269ad2f3e1b2f2014af2a3a2d7aaa0"
+sha256_texto: "939f1331f2d3d843acd96863ed3a6f48428957f474a701fe5a5a8027a7c4358e"
 baixado_em: "2026-10-30"
 ---
 
@@ -167,7 +167,7 @@ a) vinte e um cargos de auxiliar de informática, referência CC1 (Tabela A do a
 
 b) quarenta e dois cargos de auxiliar de atendimento ao público, referência CC1 (mesma tabela da alínea "a” anterior), lotados nos Gabinetes dos Senhores Vereadores, Providos em comissão Pela Mesa da Câmara Municipal;
 
-c) cinco cargos de Coordenador de Assessoria da Mesa, referência CC4 (mesma tabela da alínea “a" anterior) lotados no gabinete de Vices-Presidentes, de Secretários de Mesa e de ex- presidente (um para cada), Providos em comissão pela Mesa da Câmara Municipal;
+c) cinco cargos de Coordenador de Assessoria da Mesa, referência CC4 (mesma tabela da alínea “a" anterior) lotados no gabinete de Vices-Presidentes, de Secretários de Mesa e de ex-presidente (um para cada), Providos em comissão pela Mesa da Câmara Municipal;
 
 d) Um cargo de Coordenador de Assessoria de Presidência, referência CC3 (mesma tabela da alínea "a" anterior), provido por livre nomeação da Presidência.
 

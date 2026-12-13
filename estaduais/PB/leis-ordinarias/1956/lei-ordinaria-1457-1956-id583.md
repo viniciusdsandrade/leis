@@ -21,4 +21,4 @@ LEI N° 1.457, DE 5 DE ABRIL DE 1956 Autoriza o Govêrgo do Esta do a conceder s
 
 **Art. 18** - Fica o Govêrno do Estado autorizado a conco- der à Associação Beneficente dos Punoionários de Trânsito • da Guarda C1v1l, com séde nesta Capital, uma subrenção anual de 8$ .. 12.000,00 (doze m11 cruzeiros ).
 
-**Art. 29** - Esta Lei entrará en vigor na data de sua pu- blicação, revogadas as disposições em contrário. Pago de Assemblóia Legisletiva do Estado de Paraíba, em João Pessoa, 5 de abril de 1956. Ramin Fernan de de Carth PRESIDENTE 2\* SECRETÁRIO PUBLICADA NO MARTA DO PODER LEGISIATIVO DE 7-ABRIL-1956
+**Art. 29** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Pago de Assemblóia Legisletiva do Estado de Paraíba, em João Pessoa, 5 de abril de 1956. Ramin Fernan de de Carth PRESIDENTE 2\* SECRETÁRIO PUBLICADA NO MARTA DO PODER LEGISIATIVO DE 7-ABRIL-1956

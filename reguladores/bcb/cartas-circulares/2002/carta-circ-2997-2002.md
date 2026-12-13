@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002997
 
-Divulga recomendacao para monitoramento intensificado de transacoes financeiras com pais nao cooperane quanto à preven- cao e repressao a lavagem de dinheiro.
+Divulga recomendacao para monitoramento intensificado de transacoes financeiras com pais nao cooperane quanto à prevencao e repressao a lavagem de dinheiro.
 
 O Conselho de Controle de Atividades Financeiras (COAF), em cumprimento à recomendação 21 do Grupo de Ação Financeira contra a Lavagem de Dinheiro (GAFI/FATF), organismo intergovernamental no âmbito da Organização para a Cooperação e Desenvolvimento Econômico (OCDE), do qual o Brasil é membro efetivo, emitiu a Carta-Circular 004/02, de 7.2.2002, divulgando a decisão do GAFI/FATF de aplicar contramedidas a Nauru, pelo fato de essa jurisdição não ter adotado legislação adequada de combate à lavagem de dinheiro, e a recomendação de que os países membros procedam monitoramento intensificado de transações financeiras com a referida jurisdição.
 

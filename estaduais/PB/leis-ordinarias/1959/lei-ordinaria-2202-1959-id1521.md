@@ -19,7 +19,7 @@ DE 959 j (PUBLICADO NO DIARIO DA ASSABINIA DE ESTADO DA PARAÍBA ASSEMBLÉIA LEG
 
 LEI N.° 2.202, DE18 DE NOVEMBRO Bleva pensão.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 10** - Fica elevada para () 1.500,00 (hum nil e quinhentos cruzeiros) a pensão mensal concedida a Da Adelina Segerra Cavaloanti. Art, 20 - É aberto, no corrente exarelado , o crédito especial até (° 3.000,00 (três all croseiros), para execução desta Lei.
 

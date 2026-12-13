@@ -21,17 +21,17 @@ baixado_em: 2026-10-13
 
 **Art. 5º** - O Poder Executivo regulamentará esta Lei , até o término do presente ano letivo.
 
-**Art. 62** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 12 de setembro de 1952; 648 da Proclamação da República.
+**Art. 62** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de setembro de 1952; 648 da Proclamação da República.
 
 (Publicada no "Diário Oficial" de 14.9.52).
 
-LEI N° 783 de 16 de setembro de 1952 Autoriza a abertura do crédito espe cial de 0$ 100.000,00 para auxílio à Esco- la Normal Padre Diniz, de Misericordia.
+LEI N° 783 de 16 de setembro de 1952 Autoriza a abertura do crédito espe cial de 0$ 100.000,00 para auxílio à Escola Normal Padre Diniz, de Misericordia.
 
 Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 18** - Fica o Governador do Estado autorizado a a- brir o crédito de 0$ 100.000,00 (cem mil cruzeiros) para cumpriment o da Lei n° 681, de 2l de Dezembro de 1951.
+**Art. 18** - Fica o Governador do Estado autorizado a abrir o crédito de 0$ 100.000,00 (cem mil cruzeiros) para cumpriment o da Lei n° 681, de 2l de Dezembro de 1951.
 
-**Art. 28** - Revogan-se as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes- soa, 16 de setembro de 1952; 648 da Proclamaçeo da República.
+**Art. 28** - Revogan-se as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 16 de setembro de 1952; 648 da Proclamaçeo da República.
 
 - 104 -
 
@@ -41,8 +41,8 @@ LEI Nº 784 de 16 de setembro de 1952 Altera a redaçao do artigo 28 da
 
 Lei n° 595, de 27 de outubro de 1951.
 
-Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O artigo 28 da Lei n° 595, de 27 de outu - bro de 1951 passará a ter a seguinte redaçao: ẠỌ¿ O provimento do cargo de Assistente Social podera ser independente de concurso, se o candidato for portador de diploma expedido por Escola ou Curso de Serviço Social, reconhecido pelo Es- tado, ou contar mais de cinco (5) anos de exercície no Serviço Soci- al, na data da promulgação da referida Lei e for portador de um di - ploma de curso secundário expedido por qualquer estabelecimento de ensino oficializadoại.
+**Art. 18** - O artigo 28 da Lei n° 595, de 27 de outu - bro de 1951 passará a ter a seguinte redaçao: ẠỌ¿ O provimento do cargo de Assistente Social podera ser independente de concurso, se o candidato for portador de diploma expedido por Escola ou Curso de Serviço Social, reconhecido pelo Estado, ou contar mais de cinco (5) anos de exercície no Serviço Social, na data da promulgação da referida Lei e for portador de um di - ploma de curso secundário expedido por qualquer estabelecimento de ensino oficializadoại.
 
 **Art. 22** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 16 de setembro de 1952; 642 da Proolamação da República. JOSE AMERICO Osías Nacre Gomes

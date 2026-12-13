@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154465
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154465/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154465"
-sha256_texto: "bbb4348b449bb1b6c4776cfb5473633f1915a59be4cf2247e02f1ad9d1140eca"
+sha256_texto: "b8fa75cc98166731807d7b33ba7a7c561a4eefdd9e99ac1ebfbbdd55de015cac"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 219, de 6 de novembro de 2026
@@ -257,7 +257,7 @@ Dispositivos Legais: Lei nº 12.546, 14 de dezembro de 2011, art. 7º, § 6º e 
 
 (...)
 
-13. A permanência da redação do § 6º do art. 7º da Lei nº 12.546, de 2011, e a atualização da Instrução Normativa RFB nº 2.053, de 6 de dezembro de 2021, pela Instrução Normativa RFB nº 2.242, de 30 de dezembro de 2024, evidenciam que o legislador e a Administração Tributária mantiveram a sistemática de retenção diferenciada durante o regime de transição. Logo, o entendimento da consulente encontra respaldo na legislação vigente. A partir de 1º de janeiro de 2028, com o retorno ao regime ordinário previsto no art. 22 da Lei nº 8.212, de 24 de julho de 1991, deixa de subsistir o fundamento jurídico da retenção diferenciada prevista no § 6º do art. 7º da Lei nº 12.546, de 14 de dezembro de 2011, passando a aplicar- se a sistemática geral do art. 31 da Lei nº 8.212, de 24 de julho de 1991.
+13. A permanência da redação do § 6º do art. 7º da Lei nº 12.546, de 2011, e a atualização da Instrução Normativa RFB nº 2.053, de 6 de dezembro de 2021, pela Instrução Normativa RFB nº 2.242, de 30 de dezembro de 2024, evidenciam que o legislador e a Administração Tributária mantiveram a sistemática de retenção diferenciada durante o regime de transição. Logo, o entendimento da consulente encontra respaldo na legislação vigente. A partir de 1º de janeiro de 2028, com o retorno ao regime ordinário previsto no art. 22 da Lei nº 8.212, de 24 de julho de 1991, deixa de subsistir o fundamento jurídico da retenção diferenciada prevista no § 6º do art. 7º da Lei nº 12.546, de 14 de dezembro de 2011, passando a aplicar-se a sistemática geral do art. 31 da Lei nº 8.212, de 24 de julho de 1991.
 
 CONCLUSÃO
 

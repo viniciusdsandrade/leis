@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEIN. 0 5.769 , de 12 de julho de 19 93
 
-Reconhece de Utilidade Pública a Asso ciação Assistenc ial e Comunitár ia de Esperança , com sede e foro na cidade de Esperança , neste Estado e dá ou- tras providênc ias.
+Reconhece de Utilidade Pública a Asso ciação Assistenc ial e Comunitár ia de Esperança , com sede e foro na cidade de Esperança , neste Estado e dá outras providênc ias.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lt>i:
 
-Art. lQ - Fica reconhecid a de utilidade pública a Associaçã o Assistenc ial e Comunitár ia de Esperança , com sede e fo- ro na cidade de Esperança , no Estado da Paraíba.
+Art. lQ - Fica reconhecid a de utilidade pública a Associaçã o Assistenc ial e Comunitár ia de Esperança , com sede e foro na cidade de Esperança , no Estado da Paraíba.
 
 Art. 2Q - Esta Lei entrará em vigor na data de sua publicaçã o.
 

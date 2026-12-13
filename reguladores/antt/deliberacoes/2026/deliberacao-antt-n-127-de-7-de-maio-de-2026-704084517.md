@@ -52,7 +52,7 @@ TABELA DE TARIFAS
 | 6 | Caminhão com reboque, caminhão-trator com semirreboque | 4 | Dupla | 4,0 | 14,80 |
 | 7 | Caminhão com reboque, caminhão-trator com semirreboque | 5 | Dupla | 5,0 | 18,50 |
 | 8 | Caminhão com reboque, caminhão-trator com semirreboque | 6 | Dupla | 6,0 | 22,20 |
-| 9 | Caminhão com reboque, caminhão- trator com semirreboque | 7 | Dupla | 7,0 | 25,90 |
-| 10 | Caminhão com reboque, caminhão- trator com semirreboque | 8 | Dupla | 8,0 | 29,60 |
+| 9 | Caminhão com reboque, caminhão-trator com semirreboque | 7 | Dupla | 7,0 | 25,90 |
+| 10 | Caminhão com reboque, caminhão-trator com semirreboque | 8 | Dupla | 8,0 | 29,60 |
 | 11 | Motocicletas, motonetas, triciclos e bicicletas moto | - | - | - | - |
 | 12 | Ambulâncias, veículos oficiais e do Corpo Diplomático | - | - | - | - |

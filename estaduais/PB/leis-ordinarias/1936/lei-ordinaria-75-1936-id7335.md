@@ -15,4 +15,4 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N" 75 Transfere a séde da Estação Fiscal de Serra Branca pura a cidade de S. João do Cariry. A Assembléa Legislativa do Estado decreta e eu sancciono a lei se- guinte: 1." -- Fica transferida a séde da Estação Fiscal de para a cidade do com a fenominação de Estação Fiscal de S. João do Cariry. - Revogam-se as disposições em contrario. PALACIO DA REDEMPÇÃO. em João Pessóa, 4 de Dezembro de 1930, 18.° da Proclamação da Republica. Argemiro de Figueirédo Isidro Gomes da Silva
+LEI N" 75 Transfere a séde da Estação Fiscal de Serra Branca pura a cidade de S. João do Cariry. A Assembléa Legislativa do Estado decreta e eu sancciono a lei seguinte: 1." -- Fica transferida a séde da Estação Fiscal de para a cidade do com a fenominação de Estação Fiscal de S. João do Cariry. - Revogam-se as disposições em contrario. PALACIO DA REDEMPÇÃO. em João Pessóa, 4 de Dezembro de 1930, 18.° da Proclamação da Republica. Argemiro de Figueirédo Isidro Gomes da Silva

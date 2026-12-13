@@ -17,11 +17,11 @@ GOV ÊRN O DA PARAIBA
 
 LEI N. 0 5.5 69 , de 13 de abr il de 19 92
 
-Rec onh ece de uti lid ade púb lica a As- soc iaçã o Jov em do Con jun to Ern ani Sá- tyr o, e dá out ras pro vid ênc ias.
+Rec onh ece de uti lid ade púb lica a Assoc iaçã o Jov em do Con jun to Ern ani Sá- tyr o, e dá out ras pro vid ênc ias.
 
 O GOV ERN ADO R DO ESTADO DA PAR AÍBA: Faço saber que o Poder Legislativo decr eta e eu sanc10no a seguinte Lei :
 
-Art . lO - Fic a rec onh ecid a de uti lid ade púb lica a As- soc iaçã o Jove m do Con jun to Ern ani Sát yro , com sed e e foro nes ta Ca- pit al.
+Art . lO - Fic a rec onh ecid a de uti lid ade púb lica a Assoc iaçã o Jove m do Con jun to Ern ani Sát yro , com sed e e foro nes ta Capit al.
 
 Art . 20 - Est a Lei ent rar á em vig or na dat a de sua pub lica ção , rev oga das as dis pos içõ es em con trár io.
 

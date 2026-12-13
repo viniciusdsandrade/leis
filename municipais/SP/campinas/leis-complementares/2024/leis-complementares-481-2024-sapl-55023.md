@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/55023"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55023/lei_complementar_no_481-_24-06-2024.pdf"
 sha256_fonte: "4e8105e3a3dce1e161b74e911cb6d8b52fee6c3adb4d9f3b93a4d5d2226ce3ab"
-sha256_texto: "9688febb4bf5633cbecf7edb15969a22e95e603be6309212f56e9d18fdeeaa21"
+sha256_texto: "41856d3b39ff6db57d0fd903f3807f46160a3fbafdd875f3baec2735fbde46ac"
 baixado_em: "2026-10-21"
 ---
 
@@ -33,7 +33,7 @@ O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e 
 
 **Parágrafo único.** O valor previsto no caput deste artigo não se aplica aos servidores públicos da Câmara Municipal de Campinas, aplicando-se às verbas indenizatórias, auxílios e demais componentes do sistema remuneratório dos servidores do Poder Legislativo o índice previsto no art. 1º desta Lei Complementar.
 
-**Art. 4º** O valor do auxílio nutricional concedido aos servidores aposentados e aos pensionistas com proventos e pensões não superiores a três vezes o piso dos servidores públicos municipais, correspondente ao menor vencimento- padrão fixado no Quadro Geral de Cargos do Anexo
+**Art. 4º** O valor do auxílio nutricional concedido aos servidores aposentados e aos pensionistas com proventos e pensões não superiores a três vezes o piso dos servidores públicos municipais, correspondente ao menor vencimento-padrão fixado no Quadro Geral de Cargos do Anexo
 
 I - A - Quadro Geral da Lei nº 12.985, de 28 de junho de 2007, será reajustado para R$ 300,00 (trezentos reais), retroativo a 1º de maio de 2024.
 

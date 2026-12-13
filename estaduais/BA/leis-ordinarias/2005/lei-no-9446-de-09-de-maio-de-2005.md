@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA BAHIA, faço saber que a Assembléia Legislativa decre
 **Art. 1º** - São consideradas de pequeno valor, para os fins do disposto nos §§ 3º e 4º do artigo 100 da Constituição Federal, as obrigações atribuídas ao Estado da Bahia, suas Autarquias e Fundações Públicas, por decisão judicial transitada em julgado, atualizada na data da respectiva requisição, que não exceder a 20 (vinte) salários mínimos.
 
 Redação de acordo com a Lei nº 12.581 , de 20 de junho de 2012.  
-Redação original: Art. 1º - Para os efeitos do disposto no art. 100, §§ 3º e 5º, da Constituição Federal, considera-se de pequeno valor a obrigação atribuída ao Estado da Bahia, suas Autarquias e Fundações Públicas, por decisão judicial transitada em julgado, atualizada na data da respectiva requisição, que não exceder a 20 (vinte) salários- mínimos."
+Redação original: Art. 1º - Para os efeitos do disposto no art. 100, §§ 3º e 5º, da Constituição Federal, considera-se de pequeno valor a obrigação atribuída ao Estado da Bahia, suas Autarquias e Fundações Públicas, por decisão judicial transitada em julgado, atualizada na data da respectiva requisição, que não exceder a 20 (vinte) salários-mínimos."
 
 **§ 1º** - Fica vedado o fracionamento, repartição ou quebra do valor da execução de cada autor, a fim de que o pagamento se faça, em parte, na forma estabelecida no caput e, em parte, mediante expedição de precatório.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147536
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147536/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147536"
-sha256_texto: "b008a11c6372831e322be7d56fbf582e8230a4f95980c1e3061d65b897af0cff"
+sha256_texto: "0edae09d4f9a64c70c1851a93aa2c11dc955d034ee0a76bc173c0637915ae407"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98337, de 14 de outubro de 2025
@@ -90,7 +90,7 @@ Capítulo 84 Reatores nucleares, caldeiras, máquinas, aparelhos e instrumentos 
 
 a) Aquelas que são especialmente concebidas para serem utilizadas única e principalmente, sobre uma máquina determinada (mesmo uma máquina que se classifique nas posições 84.79 ou 85.43, ou eventualmente na Seção XVII, no
 
-Capítulo 90, etc.); estas partes seguem o regime da própria máquina ou classificam- se, quando for o caso, na posição específica que lhes compete.
+Capítulo 90, etc.); estas partes seguem o regime da própria máquina ou classificam-se, quando for o caso, na posição específica que lhes compete.
 
 b) As partes que se classificam nas posições 84.81 a 84.84.
 

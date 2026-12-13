@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA de 19 60 Dezembro
 
-LEI N. 2.284 de 5 de Autoriza o Poder Exe- cutivo a conceder auxílio aos Sindicatos Reunidos dos Traba - lhadores de Compina Grande.
+LEI N. 2.284 de 5 de Autoriza o Poder Executivo a conceder auxílio aos Sindicatos Reunidos dos Traba - lhadores de Compina Grande.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
 **Art. 12** - Fica o Poder Ixecutivo autorizado a conce - der um auxílio de a 1.000.000,00 (hum milhão de cruzeiros) aos Sindicatos Reunidos dos Trabalhadores de Campina Grande.
 
-Art. 2ª - Para ocorrer ao disposto no artigo 12 fica o Poder Ixecutivo autorizado a abrir o crédito especial necessá- rio.
+Art. 2ª - Para ocorrer ao disposto no artigo 12 fica o Poder Ixecutivo autorizado a abrir o crédito especial necessário.
 
 **Art. 39** - Revogadas as disposições em contrário, esta
 

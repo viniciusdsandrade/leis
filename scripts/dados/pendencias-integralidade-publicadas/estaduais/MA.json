@@ -64,7 +64,7 @@
     },
     {
       "path": "estaduais/MA/leis-ordinarias/2010/lei-9133-2010.md",
-      "sha256_md": "18d673225180a4542dd39a3e832dd840af5a693310430405344b998d1539bb99",
+      "sha256_md": "44e21204d640135b930c65c64c6c5423da58bb7f45fb22d2513cd37f8462bf06",
       "estado": "texto_de_outro_ato_na_fonte",
       "motivo": "O arquivo da fonte para este ato traz o texto de outro (\"LEI Nº 9.132, DE 24 DE MARÇO DE 2010\"): falta o texto próprio.",
       "evidencia": {

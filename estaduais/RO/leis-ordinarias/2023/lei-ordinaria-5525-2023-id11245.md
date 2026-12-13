@@ -10165,7 +10165,7 @@ IV - Modernização da Gestão Pública DIANA SILVA ABICHABKI PEREIRA
 
 Público Alvo
 
-Governo do Estado de Rondônia Objetivo: Promover a Comunicação Governamental, levando aos públicos interno e externo os atos e fatos de governo por meio das ações de comunicação corporativa (produção de releases, matérias jornalísticas, notas distribuídas aos veículos de comunicação estaduais e nacionais, atendimento à imprensa, realização de entrevistas coletivas, realização de eventos; qualificação dos porta- vozes institucionais, qualificação do quadro de assessores de comunicação), e por meio da publicidade institucional e de utilidade pública.
+Governo do Estado de Rondônia Objetivo: Promover a Comunicação Governamental, levando aos públicos interno e externo os atos e fatos de governo por meio das ações de comunicação corporativa (produção de releases, matérias jornalísticas, notas distribuídas aos veículos de comunicação estaduais e nacionais, atendimento à imprensa, realização de entrevistas coletivas, realização de eventos; qualificação dos porta-vozes institucionais, qualificação do quadro de assessores de comunicação), e por meio da publicidade institucional e de utilidade pública.
 
 Indicador: Número de entregas realizadas
 
@@ -15599,7 +15599,7 @@ Total da Unidade: 10.147.000,00 10.462.503,00 8.712.203,00 18.070.664,00 47.392.
 
 Justificativa
 
-Planejar, coordenar e controlar a execução dos serviços de prevenção e combate e incêndios; busca, salvamento e resgate; atendimento pré- hospitalar; proteção do meio ambiente e ações de defesa civil; de forma integrada, tecnicamente moderna, eficaz e proativa promovendo o bem estar social e propiciando segurança e qualidade de vida à população.
+Planejar, coordenar e controlar a execução dos serviços de prevenção e combate e incêndios; busca, salvamento e resgate; atendimento pré-hospitalar; proteção do meio ambiente e ações de defesa civil; de forma integrada, tecnicamente moderna, eficaz e proativa promovendo o bem estar social e propiciando segurança e qualidade de vida à população.
 
 Eixo Estratégico Gerente
 
@@ -16005,7 +16005,7 @@ Recursos para Apoio das Ações 0,00 0,00 0,00 0,00 0,00 0110 e Serviços de SA�
 
 Justificativa
 
-Planejar, coordenar e controlar a execução dos serviços de prevenção e combate a incêndios; busca, salvamento e resgate; atendimento pré- hospitalar; proteção do meio ambiente e ações de defesa civil; de forma integrada, tecnicamente moderna, eficaz e proativa promovendo o bem estar social e propiciando segurança e qualidade de vida à população.
+Planejar, coordenar e controlar a execução dos serviços de prevenção e combate a incêndios; busca, salvamento e resgate; atendimento pré-hospitalar; proteção do meio ambiente e ações de defesa civil; de forma integrada, tecnicamente moderna, eficaz e proativa promovendo o bem estar social e propiciando segurança e qualidade de vida à população.
 
 Eixo Estratégico Gerente
 
@@ -16949,7 +16949,7 @@ Ação: 16.001.12.122.1015.2367 - MANTER CONSELHOS
 
 Apoiar as ações desenvolvidas pelos Conselhos vinculados a Secretaria de Estado da Educação com a aquisição de bens e/ou serviços que contribuam para a manutenção e desenvolvimento do ensino na Educação Básica Pública.
 
-Por meio de realização direta de aquisições de bens e/ou serviços e demais despesas oriundas das atividades de manutenção, apoio técnico- pedagógico, inspeção, fiscalização e regularização, como: diárias, passagens, serviços de terceiros, aquisição de material permanente e de consumo. . Conselho Estadual de Educação - CEE. . Conselho de Alimentação Escolar de Rondônia - CAERO . Conselho de Acompanhamento e Controle Social do Fundeb - CACS Fundeb.
+Por meio de realização direta de aquisições de bens e/ou serviços e demais despesas oriundas das atividades de manutenção, apoio técnico-pedagógico, inspeção, fiscalização e regularização, como: diárias, passagens, serviços de terceiros, aquisição de material permanente e de consumo. . Conselho Estadual de Educação - CEE. . Conselho de Alimentação Escolar de Rondônia - CAERO . Conselho de Acompanhamento e Controle Social do Fundeb - CACS Fundeb.
 
 Conselho mantido Un
 
@@ -16983,7 +16983,7 @@ Região I 76,00 76,00 76,00 76,00 76,00 Região II 2,00 2,00 2,00 2,00 2,00 Regi
 
 Ação: 16.001.12.368.1015.2432 - ATENDER MILITARES RECONVOCADOS COM AUXÍLIOS
 
-Realizar pagamentos de auxílios a militares convocados da reserva remunerada, que desenvolverão atividades de apoio pedagógico, técnico- administrativo e/ou na gestão escolar das escolas modelo CTPM - Escolas Militares ou Cívico-Militar.
+Realizar pagamentos de auxílios a militares convocados da reserva remunerada, que desenvolverão atividades de apoio pedagógico, técnico-administrativo e/ou na gestão escolar das escolas modelo CTPM - Escolas Militares ou Cívico-Militar.
 
 Manutenção do atendimento a servidores convocados do corpo voluntário de militares do Estado de Rondônia da reserva remunerada, que envolve o pagamento de auxílio alimentação e auxílio fardamento.
 
@@ -17055,7 +17055,7 @@ Seduc/Folha de Pagamento de julho de 2019. Índice 2020 2021 2022 2023 Esperado 
 
 Qualificar e aperfeiçoar servidores estaduais, estabelecendo formalmente políticas de formação.
 
-Por meio de estudos específicos, desenvolver proposta de oferta de cursos, de forma presencial e à distância, de graduação e extensão, pós- graduação em lato e stricto sensu, que contemplem as áreas do conhecimento e/ou as lotações específicas dos servidores, chegando aos lugares mais remotos, de modo a contemplar aqueles que necessitam de qualificação profissional, considerando a realidade dos setores produtivos do estado.
+Por meio de estudos específicos, desenvolver proposta de oferta de cursos, de forma presencial e à distância, de graduação e extensão, pós-graduação em lato e stricto sensu, que contemplem as áreas do conhecimento e/ou as lotações específicas dos servidores, chegando aos lugares mais remotos, de modo a contemplar aqueles que necessitam de qualificação profissional, considerando a realidade dos setores produtivos do estado.
 
 Projeto de aperfeiçoamento e qualificação implantado. Un
 
@@ -22291,7 +22291,7 @@ Dados Financeiros Consolidados do Programa
 
 Justificativa
 
-A agroindústria familiar é uma organização em que a família rural e/ou associações rurais produz, processa e/ou transforma parte de sua produção agrícola e/ou pecuária, visando, sobretudo, agregação de valor ao produto. Por isso, há necessidade de identificar e adotar ferramentas adequadas para Regularização e Gestão (produtiva/ pessoal e comercialização), que venham contribuir para o crescimento e desenvolvimento de forma a torná- las um empreendimento sustentável com geração de emprego e renda, sobretudo, fixando o homem no campo, com qualidade de vida e novas perspectivas.
+A agroindústria familiar é uma organização em que a família rural e/ou associações rurais produz, processa e/ou transforma parte de sua produção agrícola e/ou pecuária, visando, sobretudo, agregação de valor ao produto. Por isso, há necessidade de identificar e adotar ferramentas adequadas para Regularização e Gestão (produtiva/ pessoal e comercialização), que venham contribuir para o crescimento e desenvolvimento de forma a torná-las um empreendimento sustentável com geração de emprego e renda, sobretudo, fixando o homem no campo, com qualidade de vida e novas perspectivas.
 
 Eixo Estratégico Gerente
 

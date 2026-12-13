@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 21922 - PLO 27
 fonte: "https://sapl.campinas.sp.leg.br/norma/31529"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1967/31529/31529_texto_integral.pdf"
 sha256_fonte: "e6bab029f05c46e6ca1b47c771b9e60c80f4e21436c853a20b11428f211f30d8"
-sha256_texto: "4f6b8cbcbe79ea4fc8fb308f8396a29abde2cac5e1b795155e8f3651660ff8a2"
+sha256_texto: "1fe7719d9be91cf482e85f3eeb3fb5af107c90b513ef43a08a9dc6c40b0d65c8"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ REFERÊNCIA VENCIMENTO NCr$ 1 ….................................... 122,00 2 �
 
 **Art. 2º** – Fica o Executivo autorizado a baixar por decreto a tabela de salários do pessoal do Quadro de operários do Quadro Provisório, com vigência a partir de 1º de janeiro de 1967.
 
-**Art. 3º** – Fica revogada a lei nº 1986, de 30 de dezembro de 1958, que concede auxílio- maternidade.
+**Art. 3º** – Fica revogada a lei nº 1986, de 30 de dezembro de 1958, que concede auxílio-maternidade.
 
 **Art. 4º** – Os secretários municipais e o Presidente do Instituto de Previdencia dos Municipiários de Campinas perceberão remuneração correspondente à referência 90, com as vantagens da lei 2.958, de 27 de dezembro de 1963, acrescida de 10% (dez por cento), a título de verba de representação.
 

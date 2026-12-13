@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002505
 
-Esclarece acerca das operacoes de fi- nanciamento de aquisicao de bens e de prestacao de servicos mediante cartao de credito.
+Esclarece acerca das operacoes de financiamento de aquisicao de bens e de prestacao de servicos mediante cartao de credito.
 
 Tendo em vista duvidas suscitadas por instituicoes do mercado financeiro relativamente ao disposto no art. 2. da Resolucao n. 2.118, de 19.10.94, esclarecemos que a vedacao, de que trata o seu inciso II, aplica-se as aquisicoes de bens e de prestacao de servicos efetuadas a partir de 21.10.94.
 

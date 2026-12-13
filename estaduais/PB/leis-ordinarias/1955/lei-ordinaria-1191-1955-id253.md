@@ -21,7 +21,7 @@ LEI N. 1.191, de 2 de abril Abre o crédito especial pa ra os fins que especific
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica aberto, pela Secretaria de Edu cação e Saúde, o crédito especial de @$ 100.000,00 (cem mil cru - zeiros), destinado a atender despesas com o reajustamento de sa- larios de professores contratados e contrato de novos professo - res para o Colégio Estadual de Campina Grande, no corrente exer- cício.
+**Art. 1°** - Fica aberto, pela Secretaria de Edu cação e Saúde, o crédito especial de @$ 100.000,00 (cem mil cru - zeiros), destinado a atender despesas com o reajustamento de salarios de professores contratados e contrato de novos professo - res para o Colégio Estadual de Campina Grande, no corrente exercício.
 
 **Art. 20** - Revogam-se as disposições em contra rIO. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 2 de abril de 1955, 672 da Proclamação da República. rete Приволокавайте,
 

@@ -20,7 +20,7 @@ Assembleia Legislativa do Estado de Rondônia
 
 LEI N° 4.204, DE 13 DE DEZEMBRO DE 2017.
 
-Declara de utilidade pública a Associação dos Pequenos Criadores de Suínos de Mi- rante da Serra - APCS, com sede no Muni- cípio de Mirante da Serra.
+Declara de utilidade pública a Associação dos Pequenos Criadores de Suínos de Mirante da Serra - APCS, com sede no Município de Mirante da Serra.
 
 o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 

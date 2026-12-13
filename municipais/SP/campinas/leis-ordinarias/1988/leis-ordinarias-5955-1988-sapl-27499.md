@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/27499"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1988/27499/27499_texto_integral.pdf"
 sha256_fonte: "c15d4cda15a70d35df2545177bfbf7e370c30475ec2c01972bef8e4caa6ba541"
-sha256_texto: "f2207e35d6cfedf6deaea0f9b77808523b17c6656141bfe61931fa285e394103"
+sha256_texto: "305092cff3268ce9cabf5f0f744ebb30708411feab5051bcc28a793a1e10faab"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 I – o prazo da operação será de julho de 1987 a dezembro de 1996, com carência de 06 (seis) anos;
 
-II – a amortização dar-se-á de 1993 a 1996, em parcelas semestrais vencíveis em 30 de junho e 30 de dezembro de cada ano, sendo que a primeira parcela de amortização dar- se-á em 30 de junho de 1993;
+II – a amortização dar-se-á de 1993 a 1996, em parcelas semestrais vencíveis em 30 de junho e 30 de dezembro de cada ano, sendo que a primeira parcela de amortização dar-se-á em 30 de junho de 1993;
 
 III – sobre o valor do empréstimo haverá incidência de juros à taxa de 1% (um por cento) ao mês e correção monetária de acordo com a variação mensal das Obrigações do Tesouro Nacional – OTN's, devidos mensalmente a partir de 30 de janeiro de 1989;
 

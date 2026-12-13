@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 15.0.000003969
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/40080"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20763.pdf"
 sha256_fonte: "456e5680b4c69c4b7ae08e2a0e1b8f593b75755f9646e3aec23737455caebc58"
-sha256_texto: "3b4277678a18bc4c108a02b632f18b4d1cb589ac8306e19e5c90bb2c15caeb49"
+sha256_texto: "0210147cc6f2321410260b3d1dbbb1cdd481bc6bb1734e7845b634df36215db0"
 baixado_em: "2026-10-28"
 ---
 
@@ -19,19 +19,19 @@ baixado_em: "2026-10-28"
 
 LEI COMPLEMENTAR Nº 763, DE 18 DE JUNHO DE 2015.
 
-Altera os incs. I e II do caput do art. 82 da Lei Complementar nº 7, de 7 de de- zembro de 1973 – que institui e disciplina os tributos de competência do Município –, e alterações posteriores, alterando prazos e percentual de redução para pa- gamento do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU), da Taxa de Coleta de Lixo (TCL) e do Im- posto sobre Serviços de Qualquer Natu- reza, relativo à prestação de serviços sob a forma de trabalho pessoal do próprio contribuinte (ISSQN – TP), do exercício, mediante parcela única, que são faculta- dos ao Executivo Municipal conceder.
+Altera os incs. I e II do caput do art. 82 da Lei Complementar nº 7, de 7 de dezembro de 1973 – que institui e disciplina os tributos de competência do Município –, e alterações posteriores, alterando prazos e percentual de redução para pagamento do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU), da Taxa de Coleta de Lixo (TCL) e do Imposto sobre Serviços de Qualquer Natureza, relativo à prestação de serviços sob a forma de trabalho pessoal do próprio contribuinte (ISSQN – TP), do exercício, mediante parcela única, que são faculta- dos ao Executivo Municipal conceder.
 
-O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atri- buições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
+O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
-**Art. 1º** Ficam alterados os incs. I e II do caput do art. 82 da Lei Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, con- forme segue:
+**Art. 1º** Ficam alterados os incs. I e II do caput do art. 82 da Lei Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, conforme segue:
 
 “Art. 82. ....................................................................................
 
-I – até 20% (vinte por cento) de redução, se o pagamento for efetu- ado até o 2º (segundo) dia útil de janeiro do ano da competência;
+I – até 20% (vinte por cento) de redução, se o pagamento for efetuado até o 2º (segundo) dia útil de janeiro do ano da competência;
 
-II – até 15% (quinze por cento) de redução, se o pagamento for efe- tuado até o 7º (sétimo) dia útil de janeiro do ano da competência;” (NR)
+II – até 15% (quinze por cento) de redução, se o pagamento for efetuado até o 7º (sétimo) dia útil de janeiro do ano da competência;” (NR)
 
-**Art. 2º** Esta Lei Complementar entra em vigor na data de sua pu- blicação.
+**Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 18 de junho de 2015.
 

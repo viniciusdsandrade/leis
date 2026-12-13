@@ -527,7 +527,7 @@ I - a definição da política de segurança dos produtos de origem vegetal, com
 
 II - o sistema de gestão dos produtos de origem vegetal que contemple os princípios das boas práticas de fabricação, os programas de pré-requisitos, a rastreabilidade, os procedimentos de monitoramento, verificação e autocorreção;
 
-III - os registros sistematizados e auditáveis do processo produtivo, desde a obtenção e a recepção da matéria- prima, dos ingredientes e dos insumos até a expedição do produto;
+III - os registros sistematizados e auditáveis do processo produtivo, desde a obtenção e a recepção da matéria-prima, dos ingredientes e dos insumos até a expedição do produto;
 
 IV - o programa de treinamento dos trabalhadores quanto às suas responsabilidades relacionadas à segurança dos produtos de origem vegetal;
 

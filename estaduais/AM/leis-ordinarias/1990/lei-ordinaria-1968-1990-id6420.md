@@ -35,7 +35,7 @@ IV - Orçamento de Investimentos das Empresas Publicas, Fundações e Sociedades
 
 V - Orçamento da Ciência e Tecnologia.
 
-**Art. 3º** - À falta da Lei de que trata o artigo 158 da Constituição do Estado do Amazonas, fica definido o prazo, de até 30 de setembro do ano em curso, para encaminhamento, pelo Poder Legislativo, da Lei Orça-mentária objeto do artigo 1º desta Lei.
+**Art. 3º** - À falta da Lei de que trata o artigo 158 da Constituição do Estado do Amazonas, fica definido o prazo, de até 30 de setembro do ano em curso, para encaminhamento, pelo Poder Legislativo, da Lei Orçamentária objeto do artigo 1º desta Lei.
 
 **Art. 4º** - As estimativas que consubstanciam os orçamentos, objeto do artigo 2º desta Lei, deverão guardar o equilíbrio entre o montante das receitas e das despesas e seus valores serão estimados, segundo os preços vigentes em maio de 1990, acrescidos da estimativa média da variação do índice oficial de inflação, no período compreendido entre maio e setembro de 1990, explicitando-se os critérios adotados.
 
@@ -65,7 +65,7 @@ IV - de outros fatores que venham a tornar-se relevantes para as finalidades aqu
 
 **Art. 8º** - As receitas próprias de órgão da administração direta, autarquias, empresas públicas, sociedades de economia mista e fundações, serão programadas, prioritariamente, para atender gastos com pessoal, encargos sociais, contrapartida de financiamento ou participações, despesas com manutenção e conservação de bens móveis e imóveis.
 
-**Art. 9º** - O custeio com o pessoal terá prevalência abso-luta sobre qualquer outro tipo de dispêndio.
+**Art. 9º** - O custeio com o pessoal terá prevalência absoluta sobre qualquer outro tipo de dispêndio.
 
 Parágrafo Único - Para efeito do disposto no "caput" deste artigo será observado o estabelecimento no art. 7º e seu
 
@@ -77,7 +77,7 @@ parágrafo único, do Ato das Disposições Transitórias da Constituição do E
 
 **Art. 12** - A manutenção, modernização e informatização , bem como a conservação, recuperação e expansão de prédios públicos terão prioridade sobre novas obras.
 
-**Art. 13** - Sob nenhuma hipótese, serão admitidas despe-sas com aquisição, construção ou locação de imóveis residenciais de representação, bem como, aquelas destinadas à compra ou aluguel de mobiliários ou equipaimentos,
+**Art. 13** - Sob nenhuma hipótese, serão admitidas despesas com aquisição, construção ou locação de imóveis residenciais de representação, bem como, aquelas destinadas à compra ou aluguel de mobiliários ou equipaimentos,
 
 para idênticas finalidades.
 
@@ -87,7 +87,7 @@ para idênticas finalidades.
 
 **Art. 16** - A Lei Orçamentária observará ainda o disposto no Título IV, Capítulo II, Seção II, artigo 157, § 6º, 7º e 8º, da Constituição do Estado do Amazonas.
 
-**Art. 17** - A Legislação Orçamentária, em quaisquer de suas modalidades, não destinará recursos para a execução de projetos e atividades típicos de administrações de outras esferas de Governo ou de âmbito priva-do, ressalvados os casos já autorizados ou previstos em Lei.
+**Art. 17** - A Legislação Orçamentária, em quaisquer de suas modalidades, não destinará recursos para a execução de projetos e atividades típicos de administrações de outras esferas de Governo ou de âmbito privado, ressalvados os casos já autorizados ou previstos em Lei.
 
 **Art. 18** - O Projeto de Lei Orçamentária será acompanhado do demonstrativo a que se refere o artigo 157, § 6º, da Constituição do Estado do Amazonas.
 
@@ -141,7 +141,7 @@ fixados na Lei Orçamentária.
 
 **Art. 25** - Deverão ser observadas, para a elaboração Orçamento Fiscal, as seguintes vinculações, definidas pela Constituição do Estado do Amazonas:
 
-I - 50% (cinqüenta por cento) do produto da arrecadação do imposto sobre a propriedade de veícu-los automotores licenciados no Estado - artigo 147, § 2º III;
+I - 50% (cinqüenta por cento) do produto da arrecadação do imposto sobre a propriedade de veículos automotores licenciados no Estado - artigo 147, § 2º III;
 
 II - 25% (vinte e cinco por cento) dos recursos recebidos pelo Estado nos termos do artigo 159, § 3º da Constituição da República, relativos à exportação de produtos industrializados - artigo 147, § 22, VII;
 
@@ -169,7 +169,7 @@ Anexos I e III desta Lei.
 
 Parágrafo Único - Terão prevalência para o aporte de recursos concernentes às despesas de capital, aquelas destinadas a atender projetos em execução.
 
-**Art. 28** - A Secretaria de Estado do Planejamento e Coordena-ção Geral, no prazo de sessenta dias, a contar da data de publicação da Lei Orçamentária, divulgará os quadros relativos ao detalhamento das despesas relativos aos Orçamento Fiscal e Orçamento da Administração Indireta, especificando, por projeto e atividades, os elementos de despesas.
+**Art. 28** - A Secretaria de Estado do Planejamento e Coordenação Geral, no prazo de sessenta dias, a contar da data de publicação da Lei Orçamentária, divulgará os quadros relativos ao detalhamento das despesas relativos aos Orçamento Fiscal e Orçamento da Administração Indireta, especificando, por projeto e atividades, os elementos de despesas.
 
 #### CAPÍTULO III
 
@@ -255,9 +255,9 @@ Do Orçamento da Ciência e Tecnologia
 
 **Art. 45** - Constituirão receitas da Ciência e Tecnologia:
 
-I - Recursos do Tesouro Estadual comprometidos com o funcionamento e atuação das instituições da estru-tura do Governo do Estado Integrantes do Sistema Estadual de Ciência e Tecnologia;
+I - Recursos do Tesouro Estadual comprometidos com o funcionamento e atuação das instituições da estrutura do Governo do Estado Integrantes do Sistema Estadual de Ciência e Tecnologia;
 
-II - Recursos alocados ao Fundo Especial do Meio Ambiente e de Apoio ao Desenvolvimento Científico e Tec-nológico;
+II - Recursos alocados ao Fundo Especial do Meio Ambiente e de Apoio ao Desenvolvimento Científico e Tecnológico;
 
 III - Receitas próprias das Instituições de que trata o inciso I deste artigo;
 
@@ -317,11 +317,11 @@ VIII - A execução provável de despesa fixada para o exercício em que se elab
 
 IX - A despesa fixada para o exercício a que se refere a proposta;
 
-X- Estudo referente à política de financiamento dos gastos nos últimos três anos, evidenciando défi-cit ou superávit verificados nesses exercícios;
+X- Estudo referente à política de financiamento dos gastos nos últimos três anos, evidenciando déficit ou superávit verificados nesses exercícios;
 
 XI - Demonstrativos regionalizados do efeito sobre as receitas e despesas, decorrente de isenções, anistias, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia; e
 
-XII - Anexos com detalhamento da receita e da despe-sa.
+XII - Anexos com detalhamento da receita e da despesa.
 
 ##### SEÇÃO II
 
@@ -339,7 +339,7 @@ Das Classificações da Receita e da Despesa
 
 **§ 4º** - São receitas de transferências as provenientes de recursos financeiros recebidos de outras pessoas de direito público ou privado, não implicando em contraprestação.
 
-**Art. 55** - Em relação a cada unidade orçamentária, a despesa se apresentará discriminada segundo um Programa de Trabalho e sua natureza eco-nômica e por elementos agregados.
+**Art. 55** - Em relação a cada unidade orçamentária, a despesa se apresentará discriminada segundo um Programa de Trabalho e sua natureza econômica e por elementos agregados.
 
 **Art. 56** - A classificação funcional-programática agrupa as ações integrantes do Programa de Trabalho segundo seus objetivos, com base numa relação de função, programa e subprogramas.
 
@@ -409,7 +409,7 @@ V- Estabelecendo-se como base para o acompanhamento físico-financeiro e a gerê
 
 **Art. 60** - O Orçamento será executado por intermédio dos créditos orçamentários e adicionais.
 
-Art. 6l - Crédito Orçamentário é a autorização dada pela Lei Orçamentária, para aplicação de determinado montante de recursos discrimi-nados conforme as classificações.
+Art. 6l - Crédito Orçamentário é a autorização dada pela Lei Orçamentária, para aplicação de determinado montante de recursos discriminados conforme as classificações.
 
 **Art. 62** - São créditos adicionais:
 
@@ -467,9 +467,9 @@ mesmas regras, inclusive na questão de prazos definidos nesta Lei.
 
 **Art. 72** - Para distribuição dos recursos dos Municípios será observado o disposto no Artigo 148, I, a e b da Constituição do Estado do Amazonas.
 
-Parágrafo Único - Consideram-se para efeito de atendimento do que trata a alínea b, do artigo 148, supra mencionado, os critérios atu-almente em vigor.
+Parágrafo Único - Consideram-se para efeito de atendimento do que trata a alínea b, do artigo 148, supra mencionado, os critérios atualmente em vigor.
 
-**Art. 73** - A Lei Orçamentária destinará ainda dotação para cumprimento do que dispõem o artigo 68, §§ 1º e 2º da Constituição do Estado do Amazonas, e o artigo 13 do Ato das Disposições Transitórias à mesma Consti-tuição.
+**Art. 73** - A Lei Orçamentária destinará ainda dotação para cumprimento do que dispõem o artigo 68, §§ 1º e 2º da Constituição do Estado do Amazonas, e o artigo 13 do Ato das Disposições Transitórias à mesma Constituição.
 
 **Art. 74** - É vedado ao Poder Executivo empenhar até 15 de março de 1991 além do correspondente a 2,5/12 avos da despesa prevista para cada categoria de programação, salvo com expressa e prévia autorização legislativa.
 

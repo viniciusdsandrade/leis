@@ -381,7 +381,7 @@ Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR- Brasil
 
 § 2o Recebida e protocolada a proposta pelo Secretário do Colégio, este, no prazo de 72 (setenta e duas) horas, dela cientificará, pessoalmente, o Procurador Geral de Contas, fazendo-lhe entrega da segundavia.
 
-§ 3o Oferecida a contestação, no prazo de 05 (cinco) dias, contado da ciência da proposta, será marcada, no prazo de 48 (quarenta e oito) horas, areunião que apreciará o documento, facultando- se, então, ao Procurador Geral de Contas fazer sustentação oral, finda a qual, o Presidente do Colégio de Procuradores de Contas procederá a coleta dos votos.
+§ 3o Oferecida a contestação, no prazo de 05 (cinco) dias, contado da ciência da proposta, será marcada, no prazo de 48 (quarenta e oito) horas, areunião que apreciará o documento, facultando-se, então, ao Procurador Geral de Contas fazer sustentação oral, finda a qual, o Presidente do Colégio de Procuradores de Contas procederá a coleta dos votos.
 
 §4o A reunião será presidida pelo Procurador Corregedor, servindo de Secretário aquele que exercer as funções perante o Colégio de Procuradores de Contas.
 
@@ -715,7 +715,7 @@ III - as anotações desabonatórias ou de mérito, as quais serão lançadas ap
 
 **Art. 26.** A Ouvidoria do Ministério Público de Contas tem por titular o Procurador Ouvidor e é organizada emato normativo próprio, submetido à deliberação do Conselho Superior.
 
-§ Io A Ouvidoria atua como unidade de controle social e tem por objetivos receber manifestações sobre serviços prestados pelo Ministério Público de Contas, bem como por entidades públicas ou privadas que exercem atividades de interesse público, de atos de agentes públicos jurisdicionados ao Tribunal de Contas do Estado de Roraima, ou de serviços por eles prestados, dando- lhes o devido encaminhamento, acompanhando a apuração de ilegalidades e irregularidades, se houver, assim como manter o interessado informado sobre o andamento da demanda, com vistas ao aperfeiçoamento da gestão pública, bem como aproteção dos direitos da sociedade. í
+§ Io A Ouvidoria atua como unidade de controle social e tem por objetivos receber manifestações sobre serviços prestados pelo Ministério Público de Contas, bem como por entidades públicas ou privadas que exercem atividades de interesse público, de atos de agentes públicos jurisdicionados ao Tribunal de Contas do Estado de Roraima, ou de serviços por eles prestados, dando-lhes o devido encaminhamento, acompanhando a apuração de ilegalidades e irregularidades, se houver, assim como manter o interessado informado sobre o andamento da demanda, com vistas ao aperfeiçoamento da gestão pública, bem como aproteção dos direitos da sociedade. í
 
 § 2o O Procurador Ouvidor será o substituto automático do Procurador Geral e do Procurador Corregedor, em caso de vacância, afastamento, ausência, férias, impedimento oi; suspeição e, nafalta dele, o substituto será o Procurador deContas mais antigo no cargo.
 
@@ -855,7 +855,7 @@ IV - título que possua.
 
 **Art. 40.** São atribuições do estagiário do Ministério Público de Contas:
 
-I - auxiliar o membro do Ministério Público de Contas junto ao qual servir, acompanhando- o em todos os atos e termos judiciais;
+I - auxiliar o membro do Ministério Público de Contas junto ao qual servir, acompanhando-o em todos os atos e termos judiciais;
 
 II - auxiliar o membro do Ministério Público de Contas no exame de autos e papéis, realização de pesquisas, organização de notas e fichários e controle do recebimento e devolução de autos, dando-lhe ciência das irregularidades que observar; e
 

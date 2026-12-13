@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIS 
 fonte: "https://sapl.campinas.sp.leg.br/norma/22746"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/22746/22746_texto_integral.pdf"
 sha256_fonte: "597d42749483b271b5696c93e3509a4002758e777216c4a32c10563de070a60f"
-sha256_texto: "c4c191bf41408edfd9fd5e966fa3d8261c24d789234c08980d0ef13394a37016"
+sha256_texto: "cc9c32a7b0d028660d9c45bf0a1297a9b01826bde0030cd64ca21174eebef04b"
 baixado_em: "2026-10-22"
 ---
 
@@ -43,7 +43,7 @@ II - implementar infra-estrutura para o trânsito de bicicletas e introduzir cri
 
 III - implantar trajetos cicloviários onde os desejos de viagem sejam expressivos para a demanda que se pretende atender;
 
-IV - agregar aos terminais e estações de transferência de transporte coletivo urbano infra- estrutura apropriada para a guarda de bicicletas;
+IV - agregar aos terminais e estações de transferência de transporte coletivo urbano infra-estrutura apropriada para a guarda de bicicletas;
 
 V - promover atividades educativas visando à formação de comportamento seguro e responsável no uso da bicicleta e, sobretudo no uso do espaço compartilhado;
 

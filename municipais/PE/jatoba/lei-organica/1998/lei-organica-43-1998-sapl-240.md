@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.jatoba.pe.leg.br/norma/240"
 fonte_texto: "https://sapl.jatoba.pe.leg.br/media/sapl/public/normajuridica/1998/240/lei-043-1998-36.pdf"
 sha256_fonte: "e4ce21dcddf525ceb6522fd3e426bafdb2f0a8edb3693028b3ede1f5816d4963"
-sha256_texto: "3d363c1fbbe66f3e53d9eda46cb1586a5931bcaaefb62ebaa01f92eb59f2c9ad"
+sha256_texto: "bbf7601b83dede2fed06a16ecf6ec6d4b8db11088456d1b90646fab92418a84b"
 baixado_em: "2026-10-15"
 ---
 
@@ -27,7 +27,7 @@ LEI N° 043/98 EMENTA: Estabelece a nova Estrutura Administrativa do Município 
 
 Parágrafo Único - Integra, ainda, a presente lei, o Anexo Unico, que consubstancia o quantitativo de servidores do Quadro do Município, os grupos ocupacionais, as referências de cargos e respectivos vencimentos e gratificações.
 
-Art 2°. A Estrutura Administrativa da Prefeitura Municipal de Jatobá é composta de Secretarias Municipais, seus Departamentos e Divisões; Assessores diretamente subordinados ao Prefeito, como Orgãos Setoriais, ambos, encarregados da promoção e desenvolvimento socio- econômico do Municipio.
+Art 2°. A Estrutura Administrativa da Prefeitura Municipal de Jatobá é composta de Secretarias Municipais, seus Departamentos e Divisões; Assessores diretamente subordinados ao Prefeito, como Orgãos Setoriais, ambos, encarregados da promoção e desenvolvimento socioeconômico do Municipio.
 
 Art 3°. Os Órgãos de apoio técnico e administrativo têm a seguinte estrutura organizacional: I. SECRETARIA DO GOVERNO MUNICIPAL
 

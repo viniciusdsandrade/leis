@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 81
 
-LEI N.° 4.220 , de 15 de janeiro Reconhece de Utilidade Pública o CENTRO ASSISTENCIAL DE BODOCONGO, do Muni cípio de Boqueirão, e dã outras providen- cias.
+LEI N.° 4.220 , de 15 de janeiro Reconhece de Utilidade Pública o CENTRO ASSISTENCIAL DE BODOCONGO, do Muni cípio de Boqueirão, e dã outras providencias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

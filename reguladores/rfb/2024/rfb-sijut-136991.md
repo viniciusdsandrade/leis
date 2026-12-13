@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136991
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136991/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136991"
-sha256_texto: "ac5495bbacdfd9db7e4aa0c3e59835f2c60900fd563385f0ef49f97a559c44df"
+sha256_texto: "d024ae541cf82e62c8b91b9db44b1eb6e558a18ac19a9672e18e64bccbcb8a6a"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 39, de 20 de março de 2024
@@ -107,7 +107,7 @@ I - poderá ocorrer uma única vez a cada ano-calendário, retornando ao enquadr
 
 II - não implica em interrupção da contagem do prazo original da aplicação, inclusive para fins de aplicação das alíquotas previstas no art. 6º, com relação aos rendimentos referidos no inciso I do caput.
 
-22 Quanto à tal dúvida, esclareça-se em resposta que o comando contido no dispositivo acima estabelece que, em havendo o desenquadramento do fundo fechado, de longo prazo para curto prazo, aplicam-se quando do resgate (e também quando da amortização, consoante interpretação ora defendida): a) as alíquotas referentes aos fundos de longo prazo, para os rendimentos produzidos até a data do desenquadramento e b) as alíquotas referentes aos fundos de curto prazo para os rendimentos produzidos a partir do dia do desenquadramento, devendo-se, em ambos os casos, note- se, levar em consideração o prazo de aplicação (até a data de amortização ou resgate), para fins de determinação da alíquota efetivamente aplicável.
+22 Quanto à tal dúvida, esclareça-se em resposta que o comando contido no dispositivo acima estabelece que, em havendo o desenquadramento do fundo fechado, de longo prazo para curto prazo, aplicam-se quando do resgate (e também quando da amortização, consoante interpretação ora defendida): a) as alíquotas referentes aos fundos de longo prazo, para os rendimentos produzidos até a data do desenquadramento e b) as alíquotas referentes aos fundos de curto prazo para os rendimentos produzidos a partir do dia do desenquadramento, devendo-se, em ambos os casos, note-se, levar em consideração o prazo de aplicação (até a data de amortização ou resgate), para fins de determinação da alíquota efetivamente aplicável.
 
 23 Ou seja, para fins de incidência, deve-se, a partir da determinação do “prazo de aplicação” (obtido pelo prazo transcorrido entre data de aplicação e data de amortização ou resgate), aplicar: a) as alíquotas aplicáveis aos fundos de investimento de longo prazo, constantes do art. 6º. da IN RFB nº 1.585, de 2015, para quaisquer rendimentos recebidos produzidos até a data do desenquadramento e b) as alíquotas aplicáveis aos fundos de investimento de curto prazo, constantes do art. 8º. da IN RFB nº 1.585, de 2015, para os rendimentos recebidos produzidos a partir da data do desenquadramento, enquanto este dure.
 

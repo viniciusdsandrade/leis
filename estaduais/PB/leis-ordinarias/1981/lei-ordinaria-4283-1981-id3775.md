@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica revogada a Lei n° 4.252, de 25.06.1981.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua pu- blicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de outubro de 1981; 93° da Proclamação da República. Jam ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 07 de outubro de 1981; 93° da Proclamação da República. Jam ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA

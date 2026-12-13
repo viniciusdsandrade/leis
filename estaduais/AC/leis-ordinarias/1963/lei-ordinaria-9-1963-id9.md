@@ -43,7 +43,7 @@ I - Os impostos
 
 a) sobre vendas e consignações;
 
-b) de transmissão causa- mortis; e
+b) de transmissão causa-mortis; e
 
 c) de selo.
 

@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei9330-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/9330/2007"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769a2f4485019a55a082ba0252"
 sha256_fonte: "a6bb8fe5a874d274cc65d9ddd8cc2ac453c0c79c8b2fcc390ff9637b642f666d"
-sha256_texto: "e96a324c1f2ea4b98a52d7abedf228aeeb612d97b22913bbb0e705e6890d1bfa"
+sha256_texto: "437fd4cbe28bfddf1022b6209389438027e9bfc1be1a8a8cc4b6768e8e729c29"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -109,7 +109,7 @@ VIII - parcela paga a título de diferença salarial, em decorrência de decisã
 
 **Art. 5º** - O auxílio-creche, auxílio mensal de natureza indenizatória, e devido exclusivamente aos empregados públicos integrantes deste Plano de Carreira, passa a ser pago no valor de R$196,00 (cento e noventa e seis reais), e as condições para a sua concessão serão definidas mediante Portaria do Superintendente da SUDECAP.
 
-**Parágrafo único** - A vantagem prevista no *caput* deste artigo extinguir- se-á à medida que os filhos dos empregados públicos optantes por este Plano de Carreira alcançarem a idade-limite de 6 (seis) anos, 11 (onze) meses e 29 (vinte e nove) dias.
+**Parágrafo único** - A vantagem prevista no *caput* deste artigo extinguir-se-á à medida que os filhos dos empregados públicos optantes por este Plano de Carreira alcançarem a idade-limite de 6 (seis) anos, 11 (onze) meses e 29 (vinte e nove) dias.
 
 **Art. 6º** - Os auxílios destinados à nutrição dos empregados públicos integrantes deste Plano de Carreira, denominados vale-refeição/alimentação e vale-lanche, serão unificados e quitados em um único benefício de natureza indenizatória a partir da publicação desta Lei, a ser pago no valor de R$7,00 (sete reais) por dia de trabalho, nas condições definidas em instrumento próprio, mediante ato do Superintendente da SUDECAP, que fixará o valor da contrapartida devida pelo empregado público a esse título, estabelecida conforme o nível de salário-base em que estiver posicionado.
 

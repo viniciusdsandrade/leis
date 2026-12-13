@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 ### TÍTULO I Do Sistema Penitenciário Disposição Preliminar
 
-**Art. 1°** - O Sistema Penitenciário do Estado da Pa- raíba, tem por finalidade a custódia das pessoas que estiverem pri- vadas de seu direito de ir e vir por decisão do Poder Judiciário e a sua readaptação ao convívio social. TITULO II Dos Orgãos do Sistema Penitenciário CAPITULO I Disposições Iniciais
+**Art. 1°** - O Sistema Penitenciário do Estado da Paraíba, tem por finalidade a custódia das pessoas que estiverem privadas de seu direito de ir e vir por decisão do Poder Judiciário e a sua readaptação ao convívio social. TITULO II Dos Orgãos do Sistema Penitenciário CAPITULO I Disposições Iniciais
 
 **Art. 2°** - O Sistema Penitenciário do Estado tem a seguinte estrutura basica:
 
@@ -41,11 +41,11 @@ V - Orgãos de Cooperação
 
 #### CAPÍTULO II Do Órgão Central
 
-**Art. 3°** - O Departamento Central de Estabelecimen- tos Penais do Estado (D E P E), órgão Central do Sistema Penitencia rio da Paraiba, será diretamente subordinado à Secretaria do Inte - rior e Justiça.
+**Art. 3°** - O Departamento Central de Estabelecimentos Penais do Estado (D E P E), órgão Central do Sistema Penitencia rio da Paraiba, será diretamente subordinado à Secretaria do Inte - rior e Justiça.
 
-**Art. 4°** - Compete ao Departamento Central de Estabe lecimentos Penais do Estado coordenar o funcionamento da rede peni- tenciária e presidiária do Estado da Paraíba.
+**Art. 4°** - Compete ao Departamento Central de Estabe lecimentos Penais do Estado coordenar o funcionamento da rede penitenciária e presidiária do Estado da Paraíba.
 
-**Art. 5°** - O Departamento Central de Estabelecimen- tos Penais do Estado sera dirigido por um Diretor, a quem cabe supe rintender, coordenar, orientar e fiscalizar todos os serviços técni cos, cientificos e administrativos, dos órgãos que o constituem.
+**Art. 5°** - O Departamento Central de Estabelecimentos Penais do Estado sera dirigido por um Diretor, a quem cabe supe rintender, coordenar, orientar e fiscalizar todos os serviços técni cos, cientificos e administrativos, dos órgãos que o constituem.
 
 **Art. 6°** - Integram o Departamento Central de Estabe lecimentos Penais do Estado os seguintes órgãos:
 
@@ -57,7 +57,7 @@ III - Divisão de Classificação e Triagem
 
 IV - Divisão de Assistência CAPITULO III Dos Orgãos Subordinados
 
-**Art. 7°** - Os Estabelecimentos Penais serão subordi- nados técnica, administrativa e diretamente ao Departamento Central de Estabelecimentos Penais do Estado.
+**Art. 7°** - Os Estabelecimentos Penais serão subordinados técnica, administrativa e diretamente ao Departamento Central de Estabelecimentos Penais do Estado.
 
 3 . Parágrafo Unico - Os Estabelecimentos Penais classi ficam-se em:
 
@@ -73,15 +73,15 @@ V - Estabelecimentos para jovens Adultos
 
 VI - Estabelecimentos Especiais para Menores
 
-**Art. 8°** - Os Estabelecimentos Presidiários destinam -se aos internos provisórios e aos condenados à pena de prisão sim- ples e administrativa.
+**Art. 8°** - Os Estabelecimentos Presidiários destinam -se aos internos provisórios e aos condenados à pena de prisão simples e administrativa.
 
-**Art. 9°** - Os Estabelecimentos Penitenciarios desti- nam-se aos condenados, com sentença transitada em Julgado, a pena de detenção ou reclusão.
+**Art. 9°** - Os Estabelecimentos Penitenciarios destinam-se aos condenados, com sentença transitada em Julgado, a pena de detenção ou reclusão.
 
 **Art. 10** - Os Estabelecimentos Médico-Penais desti - nam-se aos submetidos à medida de segurança detentiva, aos senten - ciados e a processados portadores de enfermidades e suspeitos de in sanidade mental.
 
-Art. 1l - Os Estabelecimentos para Egressos désti - nam-se a promover a assistência e a vigilância dos egressos do Sis- tema Penitenciário, cabendo-lhes, fundamentalmente, protegê-los con tra qualquer arbitrariedade e a prevenção do ambiente social.
+Art. 1l - Os Estabelecimentos para Egressos désti - nam-se a promover a assistência e a vigilância dos egressos do Sistema Penitenciário, cabendo-lhes, fundamentalmente, protegê-los con tra qualquer arbitrariedade e a prevenção do ambiente social.
 
-**Art. 12** - Os Estabelecimentos Especiais para meno - res destinam-se ao recolhimento de menores processados, segundo a legislação especifica, e a eles encaminhados pela autoridade compe- tente.
+**Art. 12** - Os Estabelecimentos Especiais para meno - res destinam-se ao recolhimento de menores processados, segundo a legislação especifica, e a eles encaminhados pela autoridade competente.
 
 **Art. 13** - Em qualquer dos Estabelecimentos menciona dos no artigo 7º, haverá sempre a separação e distinção, conforme o sexo, personalidade, faixa etária dos internos, espécie e grau da pena aplicada.
 
@@ -89,13 +89,13 @@ Art. 1l - Os Estabelecimentos para Egressos désti - nam-se a promover a assist�
 
 4 . superior a 60 (sessenta) anos.
 
-**§ 2°** - Para efeitos desta lei, entende-se por inter no toda pessoa sujeita à prisão provisória, ou com sentença transi- tada em julgado, ou sob medida de segurança privativa da liberdade.
+**§ 2°** - Para efeitos desta lei, entende-se por inter no toda pessoa sujeita à prisão provisória, ou com sentença transitada em julgado, ou sob medida de segurança privativa da liberdade.
 
 **Art. 14** - Os estabelecimentos para jovens - adultos destinam-se ao recolhimento de condenado com faixa etária entre 18 (dezoito) e vinte e um (21) anos e permanência até os 24 (vinte e quatro) anos. CAPITULO IV DO ÓRGÃO AUXILIAR
 
 **Art. 15** - A Escola de Estudos Penitenciários (ESEPE), subordinada à Secretaria do Interior e Justiça, é órgão auxiliar do Sistema Penitenciário.
 
-**Art. 16** - A Escola de Estudos Penitenciarios tem como objetivo treinar e aperfeiçoar o pessoal do Sistema Penitenciá rio, propondo-se, ainda, a se constituir em centro regional de pes- quisa e difusão de assuntos penitenciários e de criminologia.
+**Art. 16** - A Escola de Estudos Penitenciarios tem como objetivo treinar e aperfeiçoar o pessoal do Sistema Penitenciá rio, propondo-se, ainda, a se constituir em centro regional de pesquisa e difusão de assuntos penitenciários e de criminologia.
 
 #### CAPÍTULO V DO ÓRGÃO DE COORDENAÇÃO
 
@@ -111,19 +111,19 @@ III - de um representante do Ministério Público, indi cado pelo Procurador Ger
 
 IV - de um representante do Conselho Penitenciário, indicado pelo respectivo Presidente;
 
-V - de um representante do Sistema Penitenciário, na pessoa do Diretor do Departamento Central de Estabelecimentos Pe- nais do Estado.
+V - de um representante do Sistema Penitenciário, na pessoa do Diretor do Departamento Central de Estabelecimentos Penais do Estado.
 
 Parágrafo Único - Funcionará como Secretário do Con selho o Diretor da Divisão de Administração do Departamento Central de Estabelecimentos Penais do Estado.
 
-**Art. 18** - Compete ao Conselho Estadual de Coordena- ção Penitenciária:
+**Art. 18** - Compete ao Conselho Estadual de Coordenação Penitenciária:
 
-I - estabelecer normas gerais de assistência ao in- terno;
+I - estabelecer normas gerais de assistência ao interno;
 
-II - tomar conhecimento dos problemas do Sistema Pe- nitenciário e sugerir solução a quem de direito; II1 - propor modificações do Regulamento do Sistema Penitenciário;
+II - tomar conhecimento dos problemas do Sistema Penitenciário e sugerir solução a quem de direito; II1 - propor modificações do Regulamento do Sistema Penitenciário;
 
-IV - propor modificações do Regimento Interno do De- partamento Central de Estabelecimentos Penais do Estado e do Regi - mento Interno de cada Estabelecimento Penal;
+IV - propor modificações do Regimento Interno do Departamento Central de Estabelecimentos Penais do Estado e do Regi - mento Interno de cada Estabelecimento Penal;
 
-V - aprovar seu Regimento Interno e respectivas al- terações ;
+V - aprovar seu Regimento Interno e respectivas alterações ;
 
 VI - sugerir à Escola de Estudos Penitenciários realização de cursos que visem aperfeiçoar e desenvolver as aptidões e conhecimentos dos servidores do Sistema Penitenciário do Estado.
 
@@ -133,7 +133,7 @@ VI - sugerir à Escola de Estudos Penitenciários realização de cursos que vis
 
 6 .
 
-**Art. 20** - São Orgãos de Cooperação do Sistema Peni- tenciario:
+**Art. 20** - São Orgãos de Cooperação do Sistema Penitenciario:
 
 a) os Juizos das Execuções Criminais;
 
@@ -149,7 +149,7 @@ f) os Juízos de Menores. Parágrafo Onico - As atribuições dos órgãos de qu
 
 **Art. 21** - O sistema celular individual é princípio basico do regime penal.
 
-**Art. 22** - As celas objetivam, sobretudo, o repouso noturno e a intimidade do interno e terão, obrigatoriamente, condi- ções mínimas de conforto e higiene.
+**Art. 22** - As celas objetivam, sobretudo, o repouso noturno e a intimidade do interno e terão, obrigatoriamente, condições mínimas de conforto e higiene.
 
 #### CAPÍTULO II Do Regime Presidiário
 
@@ -179,9 +179,9 @@ tado, ouvida a Divisão de Classificação e triagem, que atenderá à conveniê
 
 **Parágrafo único** - Em caso de urgência, o Diretor do Estabelecimento determinará a transferência do interno para ou tro, comunicando, de imediato, à autoridade judiciária competente e ao Diretor do Departamento Central de Estabelecimentos Penais do Estado.
 
-**Art. 30** - A transferência podera ser provocada por indicação do Diretor do Estabelecimento ou por solicitação funda- mentada do sentenciado.
+**Art. 30** - A transferência podera ser provocada por indicação do Diretor do Estabelecimento ou por solicitação fundamentada do sentenciado.
 
-**Art. 31** - Não será concedida a transferência quan- do esta importar em prejuízo ou suspensão do tratamento penal do sentenciado.
+**Art. 31** - Não será concedida a transferência quando esta importar em prejuízo ou suspensão do tratamento penal do sentenciado.
 
 ##### SEÇÃO IV Da Liberdade
 
@@ -249,7 +249,7 @@ VII - assistência moral.
 
 **Parágrafo único** - São excluídos do trabalho os en - fermos e os maiores de setenta (70) anos.
 
-**Art. 43** - O trabalho sera executado nos estabeleci- mentos penais, ou externamente, a critério da autoridade judiciá ria ouvido o Departamento Central de Estabelecimentos Penais e o Ministério Público.
+**Art. 43** - O trabalho sera executado nos estabelecimentos penais, ou externamente, a critério da autoridade judiciá ria ouvido o Departamento Central de Estabelecimentos Penais e o Ministério Público.
 
 ##### SEÇÃO V Da Disciplina
 
@@ -267,9 +267,9 @@ VII - assistência moral.
 
 **Art. 48** - E dever do interno proceder segundo a moral, conduzindo-se ordeira e disciplinarmente, em obediência aos regula mentos.
 
-**Art. 49** - São assegurados aos internos todos os direi- tos não atingidos pela sentença condenatória ou sanção disciplinar e outros expressamente consignados em regulamentos.
+**Art. 49** - São assegurados aos internos todos os direitos não atingidos pela sentença condenatória ou sanção disciplinar e outros expressamente consignados em regulamentos.
 
-**Art. 50** - Segundo o índice de aproveitamento e o grau de adaptação social do interno, terá este tratamento gradativo es- pecial, concedido, na forma prevista no Regulamento.
+**Art. 50** - Segundo o índice de aproveitamento e o grau de adaptação social do interno, terá este tratamento gradativo especial, concedido, na forma prevista no Regulamento.
 
 #### CAPÍTULO V Do Regime Especial para Menores Infratores
 
@@ -277,9 +277,9 @@ VII - assistência moral.
 
 **Art. 52** - O Regime Especial de internamento de menor, será semelhante ao Regime Penitenciário, evidenciando-se sempre educação e formação profissional.
 
-**Art. 53** - A Divisão de Classificação e Triagem, atra - vés do diretor do Departamento Central de Estabelecimentos Penais, remeterá à autoridade judiciaria parecer sobre a cessação de peri- culosidade do menor.
+**Art. 53** - A Divisão de Classificação e Triagem, atra - vés do diretor do Departamento Central de Estabelecimentos Penais, remeterá à autoridade judiciaria parecer sobre a cessação de periculosidade do menor.
 
-**Art. 54** - A critério da autoridade judiciária, o menor sujeito à vigilância apresentar-se-a, periodicamente, ao Estabele- cimento Especial de Menores.
+**Art. 54** - A critério da autoridade judiciária, o menor sujeito à vigilância apresentar-se-a, periodicamente, ao Estabelecimento Especial de Menores.
 
 #### CAPÍTULO VI Do Regime Especial para Deficientes Mentais
 
@@ -287,7 +287,7 @@ VII - assistência moral.
 
 12.
 
-**Art. 56** - O Regime Especial de internamento de de- ficientes mentais será semelhante ao Regime Penitenciario, evi - denciando-se sempre o tratamento psiquiátrico.
+**Art. 56** - O Regime Especial de internamento de deficientes mentais será semelhante ao Regime Penitenciario, evi - denciando-se sempre o tratamento psiquiátrico.
 
 **Art. 57** - A Divisão de Classificação e Triagem, a través do diretor do Departamento Central de Estabelecimentos Pe nais do Estado, remeterá, à autoridade judiciária, parecer sobre a cessação de periculosidade do paciente.
 
@@ -319,7 +319,7 @@ VII - pessoal estagiário.
 
 **Art. 60** - A nomeação ou contratação para qualquer cargo ou emprego do Sistema Penitenciário do Estado só poderá ser feita se o candidato satisfizer as qualificações essenciais exigi das para o mesmo, observado o critério do concurso público e/ ou prova de seleção.
 
-**Parágrafo único** - Constituirá qualificação essen- cial para o preenchimento de cargos de direção, inspeção, técnico e de segurança, além de outras, ter o candidato curso referente a conhecimentos de assuntos penitenciários, ou estágio, ambos em es colas penitenciárias e, ainda, especialização em direito peniten- ciário. CAPITULO II Do Pessoal de Direção
+**Parágrafo único** - Constituirá qualificação essencial para o preenchimento de cargos de direção, inspeção, técnico e de segurança, além de outras, ter o candidato curso referente a conhecimentos de assuntos penitenciários, ou estágio, ambos em es colas penitenciárias e, ainda, especialização em direito penitenciário. CAPITULO II Do Pessoal de Direção
 
 **Art. 61** - São cargos de direção:
 
@@ -331,7 +331,7 @@ c) Diretores de Divisão do Departamento Central de Estabelecimentos Penais do E
 
 d) Diretores de Estabelecimento Penal.
 
-**Art. 62** - São qualificações essenciais para inves- tidura em cargo de direção, além do previsto no parágrafo único do artigo 60:
+**Art. 62** - São qualificações essenciais para investidura em cargo de direção, além do previsto no parágrafo único do artigo 60:
 
 I - em cargo previsto nas alíneas "a" e'b" do artigo 61, curso de Bacharelado em Ciências Jurídicas;
 
@@ -343,7 +343,7 @@ II - em cargo previsto nas alineas "c" e '"d" do artigo 61, curso superior compa
 
 14.
 
-**Art. 64** - Os inspetores penitenciários serão nomea dos dentre técnicos penitenciários, mencionados no art. 66, alí- nea "q', desta lei. CAPITULO IV Do Pessoal Técnico de Nível Superior
+**Art. 64** - Os inspetores penitenciários serão nomea dos dentre técnicos penitenciários, mencionados no art. 66, alínea "q', desta lei. CAPITULO IV Do Pessoal Técnico de Nível Superior
 
 **Art. 65** - Os cargos técnicos de nível superior são de carreira e providos pelo regime da Consolidação das Leis do Trabalho.
 
@@ -361,7 +361,7 @@ e) Psicólogo do Sistema Penitenciário;
 
 f) Nutricionista do Sistema Pemitenciário;
 
-g) Orientador Educacional do Sistema Peniten- ciário;
+g) Orientador Educacional do Sistema Penitenciário;
 
 h) Orientador Religioso do Sistema Penitencia rio;
 
@@ -379,7 +379,7 @@ p) Engenheiro Civil do Sistema Penitenciário;
 
 q) Técnico Penitenciário.
 
-**Art. 67** - É qualificação essencial para a investi- dura em cargo referido no art. 66, alíneas "a" a "q", além da pre vista no art. 60, curso superior que o habilite para o exercício da profissão correspondente ao cargo.
+**Art. 67** - É qualificação essencial para a investidura em cargo referido no art. 66, alíneas "a" a "q", além da pre vista no art. 60, curso superior que o habilite para o exercício da profissão correspondente ao cargo.
 
 **Parágrafo único** - Constitui qualificação essencial para a investidura em cargo de Técnico Penitenciario, o diploma
 
@@ -403,9 +403,9 @@ f) Assistente de Administração
 
 g) Monitor Penitenciário.
 
-**Art. 69** - É qualificação essencial para a investi dura no cargo inicial das carreiras referidas no art. 68, alíne- as "a" a "g", além da prevista no parágrafo único do art. 60, o diploma de curso de 2° grau ou equivalente, que comprove a habili tação do candidato ao exercício da profissão correspondente ao cargo.
+**Art. 69** - É qualificação essencial para a investi dura no cargo inicial das carreiras referidas no art. 68, alíneas "a" a "g", além da prevista no parágrafo único do art. 60, o diploma de curso de 2° grau ou equivalente, que comprove a habili tação do candidato ao exercício da profissão correspondente ao cargo.
 
-**Parágrafo único** - Considera-se qualificação essen cial para a investidura em cargo inicial da carreira de Monitor Penitenciário, curso de 2° grau ou equivalente e curso de Forma- ção Penitenciaria. CAPITULO VI Do Pessoal de Segurança
+**Parágrafo único** - Considera-se qualificação essen cial para a investidura em cargo inicial da carreira de Monitor Penitenciário, curso de 2° grau ou equivalente e curso de Formação Penitenciaria. CAPITULO VI Do Pessoal de Segurança
 
 **Art. 70** - Os cargos do pessoal de segurança são efetivos de carreira, e distribuem-se nas seguintes classes:
 
@@ -419,9 +419,9 @@ b) Vigilante Penitenciário.
 
 I - em cargo da classe inicial da carreira , prevista na alínea "a' do art. 70, curso de 2° grau ou equivalen - te;
 
-II - em cargo da classe inicial da carreira prevista na alínea "b', do art. 70, curso de 1° grau ou equivalen- te- CAPITULO VII Do Pessoal Auxiliar
+II - em cargo da classe inicial da carreira prevista na alínea "b', do art. 70, curso de 1° grau ou equivalente- CAPITULO VII Do Pessoal Auxiliar
 
-**Art. 72** - Os cargos do pessoal auxiliar são de pro- vimento efetivo, de carreira, e distribuem-se nas seguintes clas - ses:
+**Art. 72** - Os cargos do pessoal auxiliar são de provimento efetivo, de carreira, e distribuem-se nas seguintes clas - ses:
 
 a) Escrevente Datilógrafo;
 
@@ -449,13 +449,13 @@ III - em cargo previsto nas alíneas "d" e "e", do art. 72, conclusão da quarta
 
 17. estudantes de qulaquer dos cursos superiores, que concluiram, pe lo menos, a metade dos créditos escolares.
 
-**Art. 75** - O estagiário será admitido pelo Secre- tário do Interior e Justiça e fará jús a uma retribuição a título de Bolsa de Complementação Educacional. CAPITULO IX Do Pessoal Docente da Escola de Estudos Penitenciários
+**Art. 75** - O estagiário será admitido pelo Secretário do Interior e Justiça e fará jús a uma retribuição a título de Bolsa de Complementação Educacional. CAPITULO IX Do Pessoal Docente da Escola de Estudos Penitenciários
 
 **Art. 76** - O pessoal docente da Escola de Estudos Penitenciário será contratado para ministração de cursos aos ser vidores e candidatos a servidores do Sistema Penitenciario com carga horária a ser definida nos contratos respectivos.
 
 **§ 1º** - Os serviços profissionais prestados de a cordo com o "caput" deste artigo serão pagos à conta de "Serviços de Terceirosồi, e não constituirão vínculo empregatício de qualquer espécie para o Estado.
 
-**§ 2°** - Poderão ser postos à disposição da Escola de Estudos Penitenciários, professores do Sistema Estadual de Edu cação, os quais não sofrerão prejuízo em seus direitos, vencimen- tos e vantagens. TITULO V Dos Recursos Financeiros
+**§ 2°** - Poderão ser postos à disposição da Escola de Estudos Penitenciários, professores do Sistema Estadual de Edu cação, os quais não sofrerão prejuízo em seus direitos, vencimentos e vantagens. TITULO V Dos Recursos Financeiros
 
 **Art. 77** - Os recursos para o Sistema Penitencia - rio compreendem:
 
@@ -489,7 +489,7 @@ b) Escola de Estudos Penitenciários;
 
 c) Conselho Estadual de Coordenação Penitencia ria.
 
-**Art. 80** - O Sistema Penitenciário do Estado com- preende cento e vinte (120) estabelecimentos penais assim distri- buídos:
+**Art. 80** - O Sistema Penitenciário do Estado compreende cento e vinte (120) estabelecimentos penais assim distribuídos:
 
 a) cinco (5) estabelecimentos penais de la. ca tegoria;
 
@@ -511,23 +511,23 @@ d) cem (100) cadeias públicas.
 
 **Art. 82** - Ficam extintos os cargos em comissão do Quadro Permanente do Estado, de acordo com o Anexo I.
 
-**Art. 83** - Os cargos constantes do Anexo II, pas sam a integrar o Quadro Suplementar do Estado, criado pela Lei n° 3.625, de 31 de agosto de 1970, considerados automaticamente extintos os cargos vagos à data desta lei, e os que vagarem pos- teriormente.
+**Art. 83** - Os cargos constantes do Anexo II, pas sam a integrar o Quadro Suplementar do Estado, criado pela Lei n° 3.625, de 31 de agosto de 1970, considerados automaticamente extintos os cargos vagos à data desta lei, e os que vagarem posteriormente.
 
 **Art. 84** - Fica extinto o Quadro de Pessoal do Centro de Recuperação dos Presidiários do Estado - CEREPE -, re ferido no Anexo III.
 
-**Art. 85** - Fica criado o Quadro de Pessoal do Sistema Penitenciário do Estado, constituido dos cargos constan- tes dos Anexos IV, V e VI.
+**Art. 85** - Fica criado o Quadro de Pessoal do Sistema Penitenciário do Estado, constituido dos cargos constantes dos Anexos IV, V e VI.
 
-**§ 1º** - Os salários, vencimentos e representação referentes aos cargos criados nesta lei são os previstos no Ane- xo VII.
+**§ 1º** - Os salários, vencimentos e representação referentes aos cargos criados nesta lei são os previstos no Anexo VII.
 
-**§ 2°** - As atribuições especificas, critérios de promoção e acesso los cargos do Quadro de Pessoal do Sistema Pe nitenciário, criados neste artigo, serão definidos no Regulamen- to .
+**§ 2°** - As atribuições especificas, critérios de promoção e acesso los cargos do Quadro de Pessoal do Sistema Pe nitenciário, criados neste artigo, serão definidos no Regulamento .
 
 **§ 3º** - São distribuidos a Secretaria doInterior e Justiça, o cargos a que se refere este artigo.
 
 20.
 
-**Art. 86** - Os cargos criados na presente lei se- rão providos com o inicio do funcionamento do Departamento Cen tral de Estabelecimentos Penais do Estado e à medida que forem sendo readaptados ou instalados os Estabelecimentos penais.
+**Art. 86** - Os cargos criados na presente lei serão providos com o inicio do funcionamento do Departamento Cen tral de Estabelecimentos Penais do Estado e à medida que forem sendo readaptados ou instalados os Estabelecimentos penais.
 
-**Art. 87** - Os servidores nomeados ou contratados, admitidos a qualquer título ou contratados pelo regime da Consoli dação das Leis do Trabalho, pelos órgãos preservados ou extintos, poderão ser aproveitados, desde que satisfaçam os requisitos des- ta lei e submetam-se às exigências do concurso e preparação em es tágio ou cursos de especialização.
+**Art. 87** - Os servidores nomeados ou contratados, admitidos a qualquer título ou contratados pelo regime da Consoli dação das Leis do Trabalho, pelos órgãos preservados ou extintos, poderão ser aproveitados, desde que satisfaçam os requisitos desta lei e submetam-se às exigências do concurso e preparação em es tágio ou cursos de especialização.
 
 **§ 1º** - Os servidores do Serviço Civil da Adminis tração Direta do Poder Executivo, a que se refere o"caput" deste artigo, que forem aproveitados no Quadro de Pessoal do Sistema Pe nitenciario do Estado, terão assegurados, no novo regime, todos os direitos inerentes ao cargo anterior, inclusive a contagem do tempo de serviço publico prestado, a licença especial não gozada e a estabilidade.
 

@@ -17,8 +17,8 @@ baixado_em: 2026-10-13
 
 Delegado ESTADO DO PRALD de março de 1971 56 de 9
 
-Lei n. Dispõe sôbre fixação do quadro de Pessoal do Departanento de Estradas de Ro- dagem do Piauí - DER -PI. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais e com fundamento na Resolução nº 245/70 da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
+Lei n. Dispõe sôbre fixação do quadro de Pessoal do Departanento de Estradas de Rodagem do Piauí - DER -PI. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições legais e com fundamento na Resolução nº 245/70 da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 18** - É fixado em mais 2 (dois) o núnero de cargos de Técnico Auxili- ar, Grupo 2 - Nível 17, do quadro de Pessoal do Departamento de Estradas de Ro dagem do Piauí - DER-PI.
+**Art. 18** - É fixado em mais 2 (dois) o núnero de cargos de Técnico Auxiliar, Grupo 2 - Nível 17, do quadro de Pessoal do Departamento de Estradas de Ro dagem do Piauí - DER-PI.
 
 **Art. 20** - Revogadas as disposições em contrário, a presente Lei-Delegada PALACIO DO GOVENHO DO ESTADO DO PIATEAdOR entrará en vigor na data de sua publicação. Ana, 9 de Marco de 1971.

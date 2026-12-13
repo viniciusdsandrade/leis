@@ -513,7 +513,7 @@ III – por ter passado à disposição de órgão do governo federal, estadual,
 
 #### CAPÍTULO VI DO PROCESSAMENTO DAS PROMOÇÕES
 
-**Art. 28.** É nula a promoção realizada em desobediência aos princípios estabele- cidos nesta Lei ou realizada indevidamente por erro ou fraude, com ou sem a participação direta ou indireta do beneficiado.
+**Art. 28.** É nula a promoção realizada em desobediência aos princípios estabelecidos nesta Lei ou realizada indevidamente por erro ou fraude, com ou sem a participação direta ou indireta do beneficiado.
 
 **Art. 29.** A promoção, por qualquer dos critérios enumerados no art. 5º desta Lei, processar-se-á por ato do Governador do Estado, quando Oficial, e pelo Comandante Geral da Polícia Militar e do Corpo de Bombeiros Militar, quando Praça.
 

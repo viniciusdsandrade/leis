@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 1.956, dz 19 de Janeiro de 19 59 Reconhece de utilidade pública e subvenciona o Botafôgo Futebol Clu- be.
+LEI N. 1.956, dz 19 de Janeiro de 19 59 Reconhece de utilidade pública e subvenciona o Botafôgo Futebol Clube.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguin te Lei.
 

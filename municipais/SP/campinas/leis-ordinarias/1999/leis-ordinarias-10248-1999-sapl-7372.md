@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; REMISSIVAS: ALTERACAO P
 fonte: "https://sapl.campinas.sp.leg.br/norma/7372"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1999/7372/lei_no_10.248_-_1999.pdf"
 sha256_fonte: "8b3e11c4f20b4c90704da8a451dfc2c27412d94f6b9d74a7cc1c89317909b4cc"
-sha256_texto: "862c385d41635467a21495ebf0f9764f9af174ae8cc6c54c1665bbc8a0712624"
+sha256_texto: "618b5a4ae43b1ea676d754e922c84e68d25629c428a48da9234c08252bf6ad10"
 baixado_em: "2026-10-30"
 ---
 
@@ -457,7 +457,7 @@ Integram a estrutura organizacional da Secretaria Municipal de Finanças:
 
 2. Departamento de Receitas Mobiliárias: planejar e executar as atividades relativas aos tributos mobiliários; exercer fiscalização direta e externa; propor alterações de normas legais; manter atualizado o cadastro mobiliário e elaborar o enquadramento dos contribuintes para fins de lançamento:
 
-3. Departamento de Administração Financeira: controlar a arrecadação orçamentária e extra- orçamentária, efetuar os pagamentos devidos pelo tesouro, programar e acompanhar os desembolsos financeiros relativos aos processos licitatórios; gerenciar as disponibilidades financeiras; preparar e manter atualizado o fluxo de caixa.
+3. Departamento de Administração Financeira: controlar a arrecadação orçamentária e extra-orçamentária, efetuar os pagamentos devidos pelo tesouro, programar e acompanhar os desembolsos financeiros relativos aos processos licitatórios; gerenciar as disponibilidades financeiras; preparar e manter atualizado o fluxo de caixa.
 
 4. Departamento de Contabilidade e Orçamento: elaborar a proposta de Plano Plurianual, de Lei de Diretrizes Orçamentárias e dos Orçamentos anuais; executar todos os controles contábeis e orçamentários das Administrações Direta e Indireta; atender às solicitações da Câmara Municipal e do Tribunal de Contas do Estado, por intermédio do Gabinete do Prefeito.
 
@@ -643,7 +643,7 @@ Integram a estrutura organizacional Secretaria Municipal de Assistência Social 
 
 1. Departamento de Gestão e Desenvolvimento Social: garantir o planejamento e o desenvolvimento das Políticas Públicas de Assistência Social, com vistas ao atendimento das necessidades básicas dos segmentos populacionais, vulnerabilizados pela pobreza e pela exclusão social, buscando a inserção, prevenção, promoção e proteção do indivíduo; elaborar projetos e programas nas áreas abrangidas pela assistência social; coordenar e supervisionar os Grupos Técnicos de Planejamento (GTP's); fornecer subsídios à formulação do Plano Municipal de Assistência Social; integrar e harmonizar as propostas elaboradas pelos GTP's; organizar e manter banco de dados; manter informações sobre os recursos humanos; materiais envolvidos nas atividades e projetos previstos no Plano Municipal de Assistência Social; monitorar atividades de todos recursos humanos da Secretaria; dar suporte, planejamento e acompanhamento da execução orçamentária da Secretaria Municipal de Assistência Social; executar atividades de natureza administrativa relativas a suprimentos, bens patrimoniais e serviços necessários ao funcionamento da Secretaria.
 
-2. Departamento de Operações de Assistência Social: organizar e supervisionar as atividades técnico- operacionais dás áreas de família, criança e adolescente, mulher, idosos, desempregados, força de trabalho; pessoas portadoras de deficiência, migrante, itinerante e mendicante; supervisionar as atividades desenvolvidas pelas unidades descentralizadas de operações de assistência social visando a implementação de programas nestas áreas; coordenar e supervisionar as relações entre os centros de referência e as entidades governamentais e não governamentais de assistência social; realizar outras atividades inerentes a sua área de atuação.
+2. Departamento de Operações de Assistência Social: organizar e supervisionar as atividades técnico-operacionais dás áreas de família, criança e adolescente, mulher, idosos, desempregados, força de trabalho; pessoas portadoras de deficiência, migrante, itinerante e mendicante; supervisionar as atividades desenvolvidas pelas unidades descentralizadas de operações de assistência social visando a implementação de programas nestas áreas; coordenar e supervisionar as relações entre os centros de referência e as entidades governamentais e não governamentais de assistência social; realizar outras atividades inerentes a sua área de atuação.
 
 SECRETARIA MUNICIPAL DE COOPERAÇÃO INTERNACIONAL
 

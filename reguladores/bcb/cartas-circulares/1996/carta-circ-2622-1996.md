@@ -18,15 +18,15 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002622
 
-Divulga criterios para registro de re- cursos novos ("fresh funds") ingressa- dos no Pais, para aplicacao em Fundos de Privatizacao - Capital Estrangeiro.
+Divulga criterios para registro de recursos novos ("fresh funds") ingressa- dos no Pais, para aplicacao em Fundos de Privatizacao - Capital Estrangeiro.
 
-Comunicamos que devem ser observados os seguintes pro- cedimentos para registro de capitais estrangeiros mediante ingresso de recursos novos ("fresh funds"), para aplicacao em Fundos de Priva- tizacao - Capital Estrangeiro, constituidos na forma das Instrucoes CVM n.s 157 e 222, respectivamente de 21.08.91 e 21.10.94, e Circular n. 1.998, de 31.07.91.
+Comunicamos que devem ser observados os seguintes procedimentos para registro de capitais estrangeiros mediante ingresso de recursos novos ("fresh funds"), para aplicacao em Fundos de Priva- tizacao - Capital Estrangeiro, constituidos na forma das Instrucoes CVM n.s 157 e 222, respectivamente de 21.08.91 e 21.10.94, e Circular n. 1.998, de 31.07.91.
 
 2. A Instituicao Administradora do Fundo de Privatizacao deve solicitar o registro a Delegacia Regional do Banco Central a que estiver jurisdicionada, em nome do investidor, ate o 5. (quinto) dia util subsequente ao ingresso de divisas no Pais, para aplicacao no Fundo.
 
 3. O registro deve ser solicitado mediante apresentacao de:
 
-I - modelos anexos n.s 1 e 2, devidamente preenchi- dos;
+I - modelos anexos n.s 1 e 2, devidamente preenchidos;
 
 II - copia do Oficio CVM autorizando a constituicao e o funcionamento do Fundo;
 
@@ -34,19 +34,19 @@ III - copia do Regulamento do Fundo.
 
 4. Os recursos transferidos do exterior sao registrados na moeda estrangeira efetivamente ingressada no Pais.
 
-5. Os registros subsequentes de novos investimentos e das transferencias para o exterior devem ser realizados de forma escritu- ral, via Sistema de Informacoes Banco Central - SISBACEN, por ocasiao das respectivas contratacoes de cambio.
+5. Os registros subsequentes de novos investimentos e das transferencias para o exterior devem ser realizados de forma escritural, via Sistema de Informacoes Banco Central - SISBACEN, por ocasiao das respectivas contratacoes de cambio.
 
 6. Para fins do disposto no paragrafo precedente, o banco interveniente na operacao de cambio deve, obrigatoriamente, informar, no campo proprio do contrato de cambio, o numero do Certificado de Registro - CR relativo ao investimento inicial.
 
-7. Dentro de 05 (cinco) dias uteis a contar da ocorrencia de transferencia de quotas entre investidores estrangeiros ou de in- vestimentos entre Fundos, deve ser apresentado pedido de atualizacao, acompanhado do original do CR a ser alterado.
+7. Dentro de 05 (cinco) dias uteis a contar da ocorrencia de transferencia de quotas entre investidores estrangeiros ou de investimentos entre Fundos, deve ser apresentado pedido de atualizacao, acompanhado do original do CR a ser alterado.
 
-8. A Instituicao Administradora deve, mensalmente, ate o 5. dia util do mes subsequente, apresentar (via Correio Eletronico, na forma do modelo anexo n. 3) demonstrativo de movimentacao do Fundo a dependencia do Banco Central que emitiu o CR, no que diz respeito aos ingressos de investimentos no Pais e a quaisquer remessas ao ex- terior.
+8. A Instituicao Administradora deve, mensalmente, ate o 5. dia util do mes subsequente, apresentar (via Correio Eletronico, na forma do modelo anexo n. 3) demonstrativo de movimentacao do Fundo a dependencia do Banco Central que emitiu o CR, no que diz respeito aos ingressos de investimentos no Pais e a quaisquer remessas ao exterior.
 
-9. A Instituicao Administradora deve apresentar a Delega- cia Regional a que estiver jurisdicionada, no prazo de 30 (trinta) dias, a contar da data desta Carta-Circular, CR ja emitido para subs- tituicao com adocao da nova sistematica.
+9. A Instituicao Administradora deve apresentar a Delegacia Regional a que estiver jurisdicionada, no prazo de 30 (trinta) dias, a contar da data desta Carta-Circular, CR ja emitido para subs- tituicao com adocao da nova sistematica.
 
-10. A nao observancia das disposicoes desta Carta-Circular e das condicoes de registro constantes do respectivo Certificado im- plica na sua automatica suspensao na rede SISBACEN, ficando vedadas, em consequencia, remessas a qualquer titulo ao exterior.
+10. A nao observancia das disposicoes desta Carta-Circular e das condicoes de registro constantes do respectivo Certificado implica na sua automatica suspensao na rede SISBACEN, ficando vedadas, em consequencia, remessas a qualquer titulo ao exterior.
 
-11. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+11. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 14 de fevereiro de 1996.
 
@@ -84,7 +84,7 @@ Ao Banco Central do Brasil Delegacia Regional em ...
 
 Ref.: Pedido de Registro de Capital Estrangeiro Fundo de Privatizacao - Ficha Individual
 
-Em cumprimento ao disposto na Carta-Circular n. 2.622, de 14.02.96, solicitamos o registro de capital estrangeiro abaixo es- pecificado:
+Em cumprimento ao disposto na Carta-Circular n. 2.622, de 14.02.96, solicitamos o registro de capital estrangeiro abaixo especificado:
 
 I - Do Investidor/Agente Fiduciario
 
@@ -150,10 +150,10 @@ I - Contrato de cambio: Tipo: 3= Ingresso (+); 4=Egresso (-) Banco: codigo do ba
 
 II - As remessas de rendimentos nao devem ser abatidas do saldo, acumulando-se na coluna correspondente.
 
-III - O Patrimonio Liquido (PL) e o valor de cada quota devem cor- responder aos do final do mes do demonstrativo.
+III - O Patrimonio Liquido (PL) e o valor de cada quota devem corresponder aos do final do mes do demonstrativo.
 
-IV - Ocorrendo transferencias em moeda nacional ao amparo da Cir- cular n. 2.409, de 02.03.94, relacionar as operacoes e res- pectivos valores, com identificacao do banco operador, pra- ca, n. de referencia da operacao cadastrada no sistema PCAM300, data da transferencia, sem efetuar a conversao do seu valor em moeda estrangeira.
+IV - Ocorrendo transferencias em moeda nacional ao amparo da Circular n. 2.409, de 02.03.94, relacionar as operacoes e respectivos valores, com identificacao do banco operador, praca, n. de referencia da operacao cadastrada no sistema PCAM300, data da transferencia, sem efetuar a conversao do seu valor em moeda estrangeira.
 
-V - Firmar declaracao nos seguintes termos: "Declaramos sob as penas da lei que as informacoes acima es- tao corretas e completas, inexistindo quaisquer outras re- messas do/para o exterior ao amparo do presente Certificado de Registro".
+V - Firmar declaracao nos seguintes termos: "Declaramos sob as penas da lei que as informacoes acima estao corretas e completas, inexistindo quaisquer outras remessas do/para o exterior ao amparo do presente Certificado de Registro".
 
 VI - Identificacao de dois signatarios da mensagem.

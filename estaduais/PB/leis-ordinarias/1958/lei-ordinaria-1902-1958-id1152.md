@@ -21,8 +21,8 @@ LEI R° 1.902, DE 10 DE DEZEIBRO DE 1058 Amplia os favores fiscais da 1564i, de 
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 10** - Compreenúen-se na isenção concedida pe- la Ie1 no 1.564, de 25 de outubro de 1956, os tributos que provaremos atos de constituição de firna ou emprêsa e a incorporação dos bens ao patrimônio social, aquisição de 1móveis e demais atos necessários formação do capital da Sociedade.
+**Art. 10** - Compreenúen-se na isenção concedida pela Ie1 no 1.564, de 25 de outubro de 1956, os tributos que provaremos atos de constituição de firna ou emprêsa e a incorporação dos bens ao patrimônio social, aquisição de 1móveis e demais atos necessários formação do capital da Sociedade.
 
 **Art. 20** - As indústrias novas que se instalarem ao interior do Estado, nua raio de trinta (30) quilônetros do marco zero da cidade de João Pessoa, dentro da exigência da Le1 n° 1.5644, de 25 de Outubro de 1956, gozarãc de isenções tributárias por prazo superior en cinguenta por cento (50%) àquelas que se instalaren na Capital do Esta do •
 
-**Art. 30** - Esta lei entrará em vigor na data de sa publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraí- ba, 10 de Dezembro de 1958. Lulouis d' pak ~ RESIDEIA EM EXERCICI нехо. • SECRET R Eduard SECANTARIO
+**Art. 30** - Esta lei entrará em vigor na data de sa publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 10 de Dezembro de 1958. Lulouis d' pak ~ RESIDEIA EM EXERCICI нехо. • SECRET R Eduard SECANTARIO

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a As sembléia Legislativa do
 
 **Art. 20** - Ao Conselho Estadual de Política Agrícola do Estado de Roraima compete:
 
-I - estimular e promover propostas de políticas agrícolas e a realização de estudos e pesquisas, sobre problemas a- gropecuários e de abastecimento do Estado;
+I - estimular e promover propostas de políticas agrícolas e a realização de estudos e pesquisas, sobre problemas agropecuários e de abastecimento do Estado;
 
 II - promover, controlar e avaliar a execução da Política Agrícola e de Abastecimento, para o fiel cumprimento dos seus objetivos e adequada aplicação dos recursos destinados ao Se tor:
 
@@ -41,7 +41,7 @@ VI - assegurar o Governo do Estado, através da Se cretaria de Agricultura e Aba
 
 VII - opinar sobre a legislação relacionada com o Setor agrícola;
 
-VIII - manter intercâmbio permanente com outras en tidades congêneres para aperfeiçoamento das propostas de política a- grícola;
+VIII - manter intercâmbio permanente com outras en tidades congêneres para aperfeiçoamento das propostas de política agrícola;
 
 IX - consultar as entidades privadas para identi ficação das necessidades setoriais.
 
@@ -105,11 +105,11 @@ Art- 4© - O Conselho Estadual de Política Agrícola con tara com uma Secretár
 
 Art% 50 - A estrutura funcional do CEPAGRI será inte grada por Câmaras setoriais especializadas, criadas e nominadas de conformidade com o Setor, sendo seus trabalhos coordenados pela Se cretaria Executiva.
 
-Parágrafo Onico - Competirá ao Secretário de Agricul- tura e Abastecimento a instalação das Câmaras setoriais.
+Parágrafo Onico - Competirá ao Secretário de Agricultura e Abastecimento a instalação das Câmaras setoriais.
 
 o X
 
-Art. 60-0 Secretário de Agricultura e Abastecimento, dentro de 30 (trinta) dias, submeterá ao Governador do Estado o Regi mento Interno do Conselho, para elaboração de Decreto regulamentan- do-o. T
+Art. 60-0 Secretário de Agricultura e Abastecimento, dentro de 30 (trinta) dias, submeterá ao Governador do Estado o Regi mento Interno do Conselho, para elaboração de Decreto regulamentando-o. T
 
 **Art. 70** - Esta Lei entrará em vigor na data Ide sua pu blicaçao, revogadas as disposições em contrário.
 

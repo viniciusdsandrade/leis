@@ -63,7 +63,7 @@ XI - decidir sobre denúncia que lhe seja encaminhada por qualquer cidadão, par
 
 XII - elaborar e alterar seu Regimento Interno;
 
-XIII - eleger seu Presidente e seu Vice-Presidente, e dar- lhes posse; XIV - conceder licença, férias e outros afast Conselheiros, aos Conselheiros Substitutos e aos membros do Ministério Público de Contas, dependendo de inspeção por junta médica a licença para tratamento de saúde por prazo superior a seis meses;
+XIII - eleger seu Presidente e seu Vice-Presidente, e dar-lhes posse; XIV - conceder licença, férias e outros afast Conselheiros, aos Conselheiros Substitutos e aos membros do Ministério Público de Contas, dependendo de inspeção por junta médica a licença para tratamento de saúde por prazo superior a seis meses;
 
 2fie
 
@@ -353,7 +353,7 @@ III - competência para requerer, nos termos do Regimento Interno, aos responsá
 
 § 2o 0 atraso na remessa de balancetes mensais do Estado ao Tribunal de Contas autoriza a determinação, às instituições financeiras depositárias, enquanto persistir o atraso, de bloqueio da movimentação das contas bancárias do Poder Executivo e das entidades de sua administração indireta.
 
-**Art. 42.** Às contas dos Poderes e órgãos estaduais aplica- se, no que couber, o disposto nesta seção.
+**Art. 42.** Às contas dos Poderes e órgãos estaduais aplica-se, no que couber, o disposto nesta seção.
 
 ##### Seção III Das Contas das Administrações Municipais
 
@@ -569,7 +569,7 @@ II - intimação, nos demais casos.
 
 § 3o Os prazos referidos nesta Lei contam-se do primeiro dia útil que seguir ao considerado como data da publicação eletrônica.
 
-§ 4o Nas citações postais ou por pessoa designada, conta- se o prazo da juntada aos autos da confirmação da ciência e a identificação de quem o recebeu, cabendo às Secretarias dos órgãos decisórios a certificação da juntada, nos termos do Regimento Interno.
+§ 4o Nas citações postais ou por pessoa designada, conta-se o prazo da juntada aos autos da confirmação da ciência e a identificação de quem o recebeu, cabendo às Secretarias dos órgãos decisórios a certificação da juntada, nos termos do Regimento Interno.
 
 #### CAPÍTULO III DOS RECURSOS
 

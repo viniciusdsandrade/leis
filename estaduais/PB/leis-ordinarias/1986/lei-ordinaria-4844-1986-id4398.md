@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.844 , de 11 de de 1986 julho Reconhece de utilidade públi- ca a ASSOCIAÇÃO DOS AMIGOS MORADORES DO DISTRITO DE CAO, e dá outras provi vidências.
+LEI N.° 4.844 , de 11 de de 1986 julho Reconhece de utilidade pública a ASSOCIAÇÃO DOS AMIGOS MORADORES DO DISTRITO DE CAO, e dá outras provi vidências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -88,7 +88,7 @@ V- plano de contingência detalhado;
 
 VI- detalhamento da solução oferecida aos aglomerados, se for o caso.
 
-5. Quando se tratar de provedores de serviços de contingência, de que trata a Carta-Circular 3.012, de 19.04.2002, deve ser informa- do:
+5. Quando se tratar de provedores de serviços de contingência, de que trata a Carta-Circular 3.012, de 19.04.2002, deve ser informado:
 
 I- endereço completo e a configuração do Centro de Processamento de Dados (CPD);
 

@@ -19,9 +19,9 @@ GOVÊRNO DA PARAIBA
 
 LEI N.° 2.906 , de 9 de agosto de 19 62 Autoriza abertura de crédito especial e dá ou tras providências.
 
-O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Chefe do Poder Executivo autori- zado a abrir, pela Secretaria da Educação e Cultura, orédito eg pecial até a importância de C 250.000,00 (duzentos e cinquent a mil cruzeiros), para aquisição de material necessário à instala- ção de uma Escola de Corte, Costura e Bordado, no Círculo Operá- rio de Campina Grande.
+O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Chefe do Poder Executivo autorizado a abrir, pela Secretaria da Educação e Cultura, orédito eg pecial até a importância de C 250.000,00 (duzentos e cinquent a mil cruzeiros), para aquisição de material necessário à instalação de uma Escola de Corte, Costura e Bordado, no Círculo Operário de Campina Grande.
 
-**Art. 2º** - O material de que trata o artigo ante- rior será adquirido pela própria Direção da Instituição e incor- porado ao seu patrimônio.
+**Art. 2º** - O material de que trata o artigo anterior será adquirido pela própria Direção da Instituição e incorporado ao seu patrimônio.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado de Paraíba, em João 748 da Proclamação da/Repúb11ca. Pessoa, 9 de Agosto de 1962
 

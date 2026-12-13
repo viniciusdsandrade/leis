@@ -25,7 +25,7 @@ DECRETA:
 
 I – promover a coleta, armazenamento e distribuição de leite humano pasteurizado para atender a recém-nascidos, especialmente prematuros e de baixo peso, em hospitais públicos e privados;
 
-II – desenvolver campanhas educativas para sensibilizar e incentivar a doação de leite humano, destacando seus benefícios para a saúde dos recém- nascidos;
+II – desenvolver campanhas educativas para sensibilizar e incentivar a doação de leite humano, destacando seus benefícios para a saúde dos recém-nascidos;
 
 III – oferecer suporte técnico e treinamento contínuo para profissionais de saúde, visando a melhoria das práticas de apoio ao aleitamento materno;
 

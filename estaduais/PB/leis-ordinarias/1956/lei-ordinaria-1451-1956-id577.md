@@ -25,7 +25,7 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 20** - São atribuições dessa carrelra o es tudo e cálculo concernentes à tributação, ao acréscimo ou dim1 - nuição de Patrimônio do Estado, ben assim, tudo o que se referir Economia Pública.
 
-**Art. 30** - A lotação inicial da carreira fica- rá assim distribuída: 2 cargos na Secretaria das Finanças; l car g0 na Secretaria da Agricultura, Indústria e Comércio; 1 cargo na Secretaria da Viação e Obras Públicas; 1 cargo na Secretaria de Educação e Saúde e 1 cargo no Departamento do Serviço Público.
+**Art. 30** - A lotação inicial da carreira ficará assim distribuída: 2 cargos na Secretaria das Finanças; l car g0 na Secretaria da Agricultura, Indústria e Comércio; 1 cargo na Secretaria da Viação e Obras Públicas; 1 cargo na Secretaria de Educação e Saúde e 1 cargo no Departamento do Serviço Público.
 
 **Art. 40** - Os cargos criados na presente le1, só poterão ser providos por portadores de título de economistas, pre ferindo-se os que forem servidores públicos estaduais.
 

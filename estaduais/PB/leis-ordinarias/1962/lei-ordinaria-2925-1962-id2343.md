@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.º 2.925, DE 20 M. 1005TO DE 1962. Autoriza o Governo do rasado a olg var penado,
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei: Arto 1: - Fica a'itorisado o Governador a alg var do G8 600,00 para of 3.000,00 (tabe n11 oranoiros) e por- eão mensal de i aria Detela Rocalho Ribelro, filha do eservi- dor e educador Joaquin Mamal Ribeiro Barros,
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: Arto 1: - Fica a'itorisado o Governador a alg var do G8 600,00 para of 3.000,00 (tabe n11 oranoiros) e por- eão mensal de i aria Detela Rocalho Ribelro, filha do eservi- dor e educador Joaquin Mamal Ribeiro Barros,
 
 **Art. 20** - Suba lei entrará ou vigor na data do sua ;ublicação, ravogadas ao disposiçõee en contrário. Paço do Assembléia Togiolativa do Batado da Parnião, en Joño losaco, 20 de agoato de 1962. PRESIDER • SECRECÁRIO 28 CECRSTÁRIO
 

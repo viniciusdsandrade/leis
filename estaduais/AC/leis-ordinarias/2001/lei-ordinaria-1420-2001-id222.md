@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 **LEI N. 1.420, DE 18 DE DEZEMBRO DE 2001**
 
-**“Autoriza o Poder Executivo a contratar operações de crédito e a abrir créditos adicionais para o programa de desenvol-vimento sustentável do Estado do Acre, junto ao Banco Interamericano de Desenvolvimento – BID e dá outras providências.”**
+**“Autoriza o Poder Executivo a contratar operações de crédito e a abrir créditos adicionais para o programa de desenvolvimento sustentável do Estado do Acre, junto ao Banco Interamericano de Desenvolvimento – BID e dá outras providências.”**
 
 **O GOVERNADOR DO ESTADO DO ACRE**
 

@@ -27,11 +27,11 @@ a que se retare a Divisa0 ldBinistrativa e Judi01aria do Estado, elll vigor;
 
 b) ooa o Illlnio{pio de .l reia cOlll6çando elll Bar-
 
-ra do Camar~ seglllndo pela adutora do Banealll6nto de CaÇilnl GraD de até a estaca Zero, seguindo da! pela astrada que vai a Rem! - gio até Titara, donde vai direto ao Ôlho D' .'gua do Cunha, proprj, edád~ dos herdeiros de Sabino . de Barros, nesta atravessa o Ria- cho do Cunha 00. pr08seguilll6nto para ~ap1. da Cheiro, antiga pr~ prledade de Cazuza Freire, atravessando a estrada de rodagem Re-
+ra do Camar~ seglllndo pela adutora do Banealll6nto de CaÇilnl GraD de até a estaca Zero, seguindo da! pela astrada que vai a Rem! - gio até Titara, donde vai direto ao Ôlho D' .'gua do Cunha, proprj, edád~ dos herdeiros de Sabino . de Barros, nesta atravessa o Riacho do Cunha 00. pr08seguilll6nto para ~ap1. da Cheiro, antiga pr~ prledade de Cazuza Freire, atravessando a estrada de rodagem Re-
 
 destl, segue ate encontrar o riaoho que banha a ~
 
-priedade Capim de ~eiro, seguindo por esta até QueI.adas, da! se- gue atingIndo a embocadura da estrada Queiaada-Junco, sague e. 11- A nha reta para a sa!dl da estrada Lagoa do Jogo-Junco, dobrando en-
+priedade Capim de ~eiro, seguindo por esta até QueI.adas, da! segue atingIndo a embocadura da estrada Queiaada-Junco, sague e. 11- A nha reta para a sa!dl da estrada Lagoa do Jogo-Junco, dobrando en-
 
 tão à direita pela estrada Rem!gio-Arara, ate os limites com Serr~ ria.
 
@@ -43,15 +43,15 @@ laborAr o Orçamento e expedir decretos-leis "ad-reterenda" da câ. ra Municipal
 
 **Art. 38** - As eleições para Preteito, Vioe-Pretei to e Vereadores realizar-se-ão em data deSignada pelo Tribunal Regi anal Eleitoral, de acôrdo co. a legislação em vigor. Par~grato único - Ser~ de sete (7) o número de V~ readores do municlpio. Art. h8 - O município de Rem!gio ficará pertencqQ do •a CORarca de Areia.
 
-~rt. 58 - Fica pertencendo ao município o Carto- rio do Registro Civil das Pessoas Naturais do extinto distrito de ~ lI!!gio, respeitados os direitos do atual serventu~rio. ~rt. 68 - FiCa criada uma Coletoria de 4~ classe no mUniclpio de RemlgI0, e criados também os cargos de Coletor, Te- soureIro e Escrivão da ~sma Coletoria, com a remuneração prevista em le i, autorizado o Chefe do Governo a abrir credito ate I?! 50.000,00 A "
+~rt. 58 - Fica pertencendo ao município o Cartorio do Registro Civil das Pessoas Naturais do extinto distrito de ~ lI!!gio, respeitados os direitos do atual serventu~rio. ~rt. 68 - FiCa criada uma Coletoria de 4~ classe no mUniclpio de RemlgI0, e criados também os cargos de Coletor, TesoureIro e Escrivão da ~sma Coletoria, com a remuneração prevista em le i, autorizado o Chefe do Governo a abrir credito ate I?! 50.000,00 A "
 
 (cinquenta \*il cruzeiros) para o paga~to dos vencimentos corresp~ dentes aoS ditos cargos, no corrente eferclcio.
 
-**Art. 78** - Fica extinto o Sub-Co.lssarlado de Po~ cia do antlgÓ distrito e criado o Comissariado de Policia do municl- pio de Remlgio, COll! os respectivos Suplentes, na forma da leglwlação vigente.
+**Art. 78** - Fica extinto o Sub-Co.lssarlado de Po~ cia do antlgÓ distrito e criado o Comissariado de Policia do municlpio de Remlgio, COll! os respectivos Suplentes, na forma da leglwlação vigente.
 
 - 3 -
 
-4rt. [lo - Para 0cor"er ns despes~s COl'l a execu- çao da pr e sente Lei, f ica:> Pode r Execlltivo autorizado a abrir o , , A cr e dito especi~l ate a importRncia de Cl. 200.000,00 (duzentos 111 i 1
+4rt. [lo - Para 0cor"er ns despes~s COl'l a execuçao da pr e sente Lei, f ica:> Pode r Execlltivo autorizado a abrir o , , A cr e dito especi~l ate a importRncia de Cl. 200.000,00 (duzentos 111 i 1
 
 cruze iros) •
 

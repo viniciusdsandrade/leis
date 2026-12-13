@@ -43,7 +43,7 @@ Este texto não substitui o publicado no DOE do dia 14.06.2010
 
 ANEXO I INCLUSÃO DE AÇÃO
 
-Meta Valor Área de Resultado/Ação/Finalidade/ PT Quant./Und.Medida Fonte/Categoria (Em R$ 1,00) Meta/Região. 2009 2010/2011 Econômica 2009 2010/2011 U.O.: INSTITUTO DE TECNOLOGIA EM INFORMÁTICA E INFORMAÇÃO - ITEC 5-NOVAS INSTITUIÇÕES E RENOVAÇÃO DA GESTÃO PÚBLICA. AÇÃO: IMPLANTAÇÃO DE TELECENTRO. 500.000,00 - 19.126.0041.17130000 FINALIDADE: contribuir com a promoção do desenvolvimento sócio- econômico de Alagoas, através da convergência das diversas iniciativas de Inclusão digital. REG IÃO: Todo o Estado 500.000,00 - META: Telecentro Implantado. 30% - 0116 – Fundo Est. de Erradicação da Pobreza - FECOEP. 500.000,00 - 3- Desp. Correntes 100.000,00 - 4- Desp. de Capital 400.000,00 -
+Meta Valor Área de Resultado/Ação/Finalidade/ PT Quant./Und.Medida Fonte/Categoria (Em R$ 1,00) Meta/Região. 2009 2010/2011 Econômica 2009 2010/2011 U.O.: INSTITUTO DE TECNOLOGIA EM INFORMÁTICA E INFORMAÇÃO - ITEC 5-NOVAS INSTITUIÇÕES E RENOVAÇÃO DA GESTÃO PÚBLICA. AÇÃO: IMPLANTAÇÃO DE TELECENTRO. 500.000,00 - 19.126.0041.17130000 FINALIDADE: contribuir com a promoção do desenvolvimento sócio-econômico de Alagoas, através da convergência das diversas iniciativas de Inclusão digital. REG IÃO: Todo o Estado 500.000,00 - META: Telecentro Implantado. 30% - 0116 – Fundo Est. de Erradicação da Pobreza - FECOEP. 500.000,00 - 3- Desp. Correntes 100.000,00 - 4- Desp. de Capital 400.000,00 -
 
 AÇÃO: ALFABETIZAÇÃO DIGITAL E EMPREENDEDORISMO 19.126.0041.17140000 1.454.278,00 - FINALIDADE: Combater o analfabetismo digital incrementando os laboratórios das escolas públicas e realizando a capacitação em tecnologia da informação e comunicação. REGIÃO: Todo o Estado 1.454.278,00 -
 

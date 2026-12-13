@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica elevada para Cr$ 60.000, 00 (sessenta mil cruzeiros) mensais a subvenção concedida a Escola de Enfermagem "Santa Emília de Rodatồ
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publi- cação devendo ser consignada na Lei Orçamentária, a partir do próximo exer cício, dotação para fazer face à despesa ora criada. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de outubro de 1963; 759 da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação devendo ser consignada na Lei Orçamentária, a partir do próximo exer cício, dotação para fazer face à despesa ora criada. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de outubro de 1963; 759 da Proclamação da República.
 
 BLICADO N D. OFICIAL DATA Em4 / 10 € - {8=10-63

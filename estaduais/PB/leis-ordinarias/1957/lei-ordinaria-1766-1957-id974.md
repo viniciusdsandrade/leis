@@ -21,6 +21,6 @@ LEI N. 1.766 de 11 de Novembro Abre crédito especial para • fim que especific
 
 O Governador do Estado da Paraíba: Faço saber que • Poder Legislative decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica aberto, pela Secretaria da Viação e Obras Pú blicas, • crédito especial de ($ 400.000,00 (quatrocentes m1] cruzei ros), para aquisição de dois cloradores, destinados ao serviço de a- bastecimento dágua da Capital.
+**Art. 1°** - Fica aberto, pela Secretaria da Viação e Obras Pú blicas, • crédito especial de ($ 400.000,00 (quatrocentes m1] cruzei ros), para aquisição de dois cloradores, destinados ao serviço de abastecimento dágua da Capital.
 
 **Art. 2º** - Esta Lei entrara em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio de Govêrno de Estado da Paraíba, em João Pessoa, 11 de Novembro de 1957, 69º da Proclamação da República.

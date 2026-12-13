@@ -19,8 +19,8 @@ Dep. scaurão di Cartalho e Autor Aler Redano D.O. n° 062 de 12/04/2018 Assembl
 
 DECRETO LEGISLATIVO N° 818, DE 11 DE ABRIL DE 2018. Susta os efeitos da Instrução Normativa n° 2, de 9 de agosto de 2017, que "Estabelece regras para aprovação das áreas de Reserva Legal no âmbito do Estado de Rondônia e dá outras providências."
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica sustado os efeitos, nos termos do inciso XIX do artigo 29 da Constitu- ição Estadual, da Instrução Normativa n° 2, de 9 de agosto de 2017, que "Estabelece re- gras para aprovação das áreas de Reserva Legal no âmbito do Estado e Rondônia e dá outras providênciasiẠại
+**Art. 1°.** Fica sustado os efeitos, nos termos do inciso XIX do artigo 29 da Constituição Estadual, da Instrução Normativa n° 2, de 9 de agosto de 2017, que "Estabelece regras para aprovação das áreas de Reserva Legal no âmbito do Estado e Rondônia e dá outras providênciasiẠại
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 11 de abril de 2018. Deputado MAURÃO DE CARVALHO / -ALE/RO Presidente - DEPUTADOS Major Amarante 390 Arigolândia Porto Velho|RO. Cep.: 76.801-911 69 3216.2816 www.ale.ro.gov.br ESTADUAIS Unidos com o Povo Assembleia Legislativa de Rondônia

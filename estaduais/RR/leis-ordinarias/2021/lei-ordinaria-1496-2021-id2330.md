@@ -1211,7 +1211,7 @@ GOVERNODE RORAIMA "Amazõnia: Património dos Brasileiros"
 
 O principal destino das mercadoriasroraimensesnestetrimestre foi a Venezuelaque adquiriu 95% dos itens exportados-- US$$ 52,4 milhões. Logo em seguida,aparecenosso outro país vizinho, a Guiana com US$ 2,2 milhões e além destespaíses,houve vendastambém o para Suriname US$ 148 mil e BangladeshUS$ 66,2 mil. Conforme o Diretor do Departamento de Comercio Exterior (DECOEX), Eduardo
 
-Oestreicher, "Diante dessesnúmeros, focando na relação com a Guina c dentro da perspectiva de aumento dos negócios em razão do crescimento do PIB guianense, observa- se que o país vizinho vem
+Oestreicher, "Diante dessesnúmeros, focando na relação com a Guina c dentro da perspectiva de aumento dos negócios em razão do crescimento do PIB guianense, observa-se que o país vizinho vem
 
 expandindo suas importações adquiridas diretamente das empresasroraimenses.A variação favorável de 37,5% no primeiro trimestrede 2021 em relaçãoao mesmoperíodo de 2020 demonstraque as expectativasvêm se confirmando, mesmono momentocomplicado o qual atravessamosem que somente há permissão para um dia na semana ocorrerem a passagem das cargas pela fronteira e consequente desembaraço aduaneiro pelas respectivas aduanas,que acontece às quintas-feiras, conforme informações advindas da Câmara de Comércio Brasil-Guiada' Diferentemente das exportações, as importações apresentaram queda de 33% no primeiro
 
@@ -2369,7 +2369,7 @@ Valores 3.89% Taxa de Ju-os Real (a.a.) [.uu?b Taxa Real de Crescime nto L).UL)y
 
 Novos Entrados 113LIE-ZU l / Tábua de Morta Tábua de Mortalidade Tábua de Mortalidad Tábua de Entrada em Invlyd Composição Família!
 
-EXACTTUS Consultor-ia Àt\litro(t! Lida CNPJ 08. 4Q1.147/0QO1-03 Rttu Dr. TorsoMastins, 100, cj 403, Vila Murialtu, são Pauío, SP, CEP 04120-QS0 elgç!!!!$@àgXgcaus.com. br - Tetll 5083.9734
+EXACTTUS Consultoria Àt\litro(t! Lida CNPJ 08. 4Q1.147/0QO1-03 Rttu Dr. TorsoMastins, 100, cj 403, Vila Murialtu, são Pauío, SP, CEP 04120-QS0 elgç!!!!$@àgXgcaus.com. br - Tetll 5083.9734
 
 !PER Relatório Avaliação ÁMaria} Atina! Setembro, 2020.
 
@@ -3103,7 +3103,7 @@ o Estado alcançou o total de R$ 1,537 bilhão.
 
 Receitas de Arrecadação Própria R$ bilhões Prevista! : ;:,...' : l$ :.:1\*.{#ü Realizada 1.189 1.537 iiiii;:"CGCE / REFAZ / Anexil X - 2020(29/04/2020) FIP729 - Demonstrativo da Receita Orçada e Arrecadada (29/04/2020)
 
-Mesmo com o planejainentoe controle do Departamentode Receita / SEFAZ, especificamentenas Divisões de Fiscalização e Mercadoria em Trânsito, os esforços não foram suficientes para alcançar um resultado previsto. O Estado busca uma política de expansãoda Receita Própria por incremento do .. ......]..;. . 'l'- ",'P.n;mPnt. ..nnâmicn Para efetivacão da meta, vem esforçode arrecadação e do c implementando as seguintes ações: . Melhorar a capacitaçãodo aparelho fiscal, visando agregar maior conhecimento técnico- operacional, objetivando dar mais agilidade e qualidade aos trabalhos fiscais na busca da maior eficiência e eHlcáciadas fiscalizações desenvolvidas;
+Mesmo com o planejainentoe controle do Departamentode Receita / SEFAZ, especificamentenas Divisões de Fiscalização e Mercadoria em Trânsito, os esforços não foram suficientes para alcançar um resultado previsto. O Estado busca uma política de expansãoda Receita Própria por incremento do .. ......]..;. . 'l'- ",'P.n;mPnt. ..nnâmicn Para efetivacão da meta, vem esforçode arrecadação e do c implementando as seguintes ações: . Melhorar a capacitaçãodo aparelho fiscal, visando agregar maior conhecimento técnico-operacional, objetivando dar mais agilidade e qualidade aos trabalhos fiscais na busca da maior eficiência e eHlcáciadas fiscalizações desenvolvidas;
 
 . Desenvolver relatórios gerenciais que proporcionem com maior rapidez, eficiência e eficácia a identificação de indícios de irregularidades praticadaspelos contribuintes, visando o indicativo de fiscalização.Em especialo relatório da "malha fiscal", que, além de diversas informações, pem)itirá a utilização de índices de desempenhoa fim de diagnosticar os contribuintes abaixo da média de cada setor de atividade económica;
 

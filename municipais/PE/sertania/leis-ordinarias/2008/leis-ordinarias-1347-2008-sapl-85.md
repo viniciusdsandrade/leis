@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.sertania.pe.leg.br/norma/85"
 fonte_texto: "https://sapl.sertania.pe.leg.br/media/sapl/public/normajuridica/2008/85/lo-1347-2008_2654.pdf"
 sha256_fonte: "6d62fa017571c5b0928d5826cc41591ccdaf237c433fbec4c3933625694ba5ea"
-sha256_texto: "7c43d8123a446a32a5ebb19efcdf2b5919afd0627f3a1916aa655b07437cf65a"
+sha256_texto: "ff928a91a97aef9e508f41bf13b34ec8b5579b4d45186815cd2e15a51d6ebcca"
 baixado_em: "2026-10-16"
 ---
 
@@ -21,13 +21,13 @@ GABINETE DO PREFEITO
 
 LEI 1.347/08
 
-EMENTA:- Dá nome ao prédio do açou- gue público da vila do Rio da Barra, 4º distrito de Sertânia-PE.
+EMENTA:- Dá nome ao prédio do açougue público da vila do Rio da Barra, 4º distrito de Sertânia-PE.
 
-O Prefeito Constitucional do Município de Sertâ- nia, Estado de Pernambuco, da República Federativa do Brasil, no uso de suas atribuições legais.
+O Prefeito Constitucional do Município de Sertânia, Estado de Pernambuco, da República Federativa do Brasil, no uso de suas atribuições legais.
 
 Faço saber que a Câmara aprovou e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica denominado o prédio do açougue pú- blico municipal da vila do Rio da Barra, 4º distrito de Sertânia-PE, de A- çougue Público Municipal Elpídio Roque da Silva.
+**Art. 1º** - Fica denominado o prédio do açougue público municipal da vila do Rio da Barra, 4º distrito de Sertânia-PE, de A- çougue Público Municipal Elpídio Roque da Silva.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 

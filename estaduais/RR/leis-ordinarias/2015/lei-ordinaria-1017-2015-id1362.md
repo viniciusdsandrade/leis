@@ -21,7 +21,7 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa ap
 
 Art. Io Fica Instituído no Calendário Oficial do Estado de Roraima a Semana da Pessoa com Deficiência, a ser comemorada, anualmente, no período de 21 a 27 de setembro.
 
-**Art. 2o** A Semana da Pessoa com Deficiência, tem como finalidade promover atividades sobre a temática da pessoa com deficiência, bem como na promoção social, educação especial, geração de oportunidades de trabalho, esporte, lazer, divulgação de avanços técnico- científicos e médicos.
+**Art. 2o** A Semana da Pessoa com Deficiência, tem como finalidade promover atividades sobre a temática da pessoa com deficiência, bem como na promoção social, educação especial, geração de oportunidades de trabalho, esporte, lazer, divulgação de avanços técnico-científicos e médicos.
 
 **Art. 3o** A competência para definir a programação da Semana Estadual da Pessoa com Deficiência fica a cargo do Poder Executivo.
 

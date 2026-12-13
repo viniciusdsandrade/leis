@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/16697"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/16697/16697_texto_integral.pdf"
 sha256_fonte: "8d3fd0ff65af00e647b1db05a3db29d6f5bd2296fbe35826078885f99a00d4ce"
-sha256_texto: "515c0797176bbef7be07adf5d905246127cab9deed5b96e18b98b0b39c5a11e2"
+sha256_texto: "9548c752f15a566aff15add2d84f8276c87fad04b75b6e63550dfc62140b4cd8"
 baixado_em: "2026-10-30"
 ---
 
@@ -83,7 +83,7 @@ l) Um membro indicado pela Associação das Pequenas e Médias Empresas de Campi
 
 **§ 4º** - Os representantes indicados exercerão suas atividades no Conselho de forma gratuita sem nada auferir dos cofres públicos, quer direta ou indiretamente, sendo seus serviços considerados relevantes para o Município.
 
-**Artigo 5º** - O Conselho Municipal de Ciência e Tecnologia elegerá dentre seus membros uma Diretoria composta por: presidente, vice-presidente, primeiro- secretário, segundo-secretário, sendo que o presidente será sempre o diretor- presidente da Companhia de Desenvolvimento do Pólo de Alta Tecnologia de Campinas (CIATEC).
+**Artigo 5º** - O Conselho Municipal de Ciência e Tecnologia elegerá dentre seus membros uma Diretoria composta por: presidente, vice-presidente, primeiro-secretário, segundo-secretário, sendo que o presidente será sempre o diretor-presidente da Companhia de Desenvolvimento do Pólo de Alta Tecnologia de Campinas (CIATEC).
 
 Parágrafo único: Deverão ser constituídas, na forma do Regimento Interno, tantas comissões técnicas quantas forem necessárias, auxiliadas por assessores independentes, procedentes da comunidade científica e tecnológica.
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 1º** O art. 45 da Lei Estadual nº 7.210, de 22 de dezembro de 2010, passa a vigorar acrescido dos §§ 1º e 2º:
 
-“Art. 45. A requisição e a cessão de servidores, seja pelo Poder Judiciário do Estado de Alagoas, seja a ele por qualquer outra instituição pública, destinar- se-á, obrigatoriamente, ao preenchimento de cargo de provimento em comissão ou ao exercício de função gratificada, precisamente indicado no ato administrativo formalizador da requisição ou da cessão, conforme o caso.
+“Art. 45. A requisição e a cessão de servidores, seja pelo Poder Judiciário do Estado de Alagoas, seja a ele por qualquer outra instituição pública, destinar-se-á, obrigatoriamente, ao preenchimento de cargo de provimento em comissão ou ao exercício de função gratificada, precisamente indicado no ato administrativo formalizador da requisição ou da cessão, conforme o caso.
 
 **§ 1º** O disposto no caput deste artigo, não se aplica aos servidores cedidos a este Poder, quando o ônus recair no órgão de origem e quando decorra da celebração de convênios de cooperação entre o Poder Judiciário de Alagoas e os entes da Federação para a consecução de serviços de interesse comum.
 

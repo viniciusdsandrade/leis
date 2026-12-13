@@ -21,7 +21,7 @@ LEI N. 1.299, de 26 de outubro de 19 55 Reconhece de utilidade pública e Fubven
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legiclativo decreta e eu sanciono a reguinte Lei:
 
-**Art. 18** - Fica reconhecido de utilidade públion o Centro Beneficente de Artistar e Operários", da cidare de Gua- rabira, dêste Istado.
+**Art. 18** - Fica reconhecido de utilidade públion o Centro Beneficente de Artistar e Operários", da cidare de Guarabira, dêste Istado.
 
 **Art. 28** - É concedida à mesma sociedade uma suh - vonção anual de " 12.000,00 (doze mil cruzeiros).
 

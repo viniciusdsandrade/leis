@@ -27,7 +27,7 @@ Prestar assessoramento, Assessor assistência e secretaria em geral
 
 a membros do Poder, aos Parlamentar membros da Mesa Diretora, Líderes de Bancadas ou Blocos
 
-Assistente Parlamentares e Líder do Parlamentar Governo, com desempenho de atribuições nos Gabinetes Parlamentares ou nos municípios bases de representação político- parlamentar.
+Assistente Parlamentares e Líder do Parlamentar Governo, com desempenho de atribuições nos Gabinetes Parlamentares ou nos municípios bases de representação político-parlamentar.
 
 **Art. 3°.** As atividades dos cargos de Assessor Técnico e Assistente Técnico, previstas nos itens 15 e 20 do Anexo V da Lei Complementar n° 326, de 2005, passam a vigorar com a seguinte redação:
 

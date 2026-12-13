@@ -31,7 +31,7 @@ Art. 2Q - Em garantia do financiamento contraído para as finalidades indicadas 
 
 Art. 3Q - Esta Lei entra em vigor na da ta de sua publicação.
 
-**Art. 4°** - Revogam- se as disposições em contrário.
+**Art. 4°** - Revogam-se as disposições em contrário.
 
 Palácio do Governo do Estado de Rondo nia, em 18 de dezembro de 1990, 1039 da República.
 

@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 - 159 -
 
-**Art. 29** - Caso nao apareçam licitantes, poderá o Exe- cutivo arrendar os imóveis aludidos no artigo anterior desde que arrendatário s comprometa a instalar ou construir nos mesmos, Arma- zens Gerais para a serventia do comércio e da indústria.
+**Art. 29** - Caso nao apareçam licitantes, poderá o Executivo arrendar os imóveis aludidos no artigo anterior desde que arrendatário s comprometa a instalar ou construir nos mesmos, Armazens Gerais para a serventia do comércio e da indústria.
 
-**Art. 3º** - Em igualdade de condições, será dado prefe rência a quem se propuzer a adquirir ao mesmo tempo o material cons- tante das instalações da indústria que funcionou nos imóveis referi- dos nesta lei.
+**Art. 3º** - Em igualdade de condições, será dado prefe rência a quem se propuzer a adquirir ao mesmo tempo o material constante das instalações da indústria que funcionou nos imóveis referidos nesta lei.
 
 **Art. 4º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Peg soa, 14 de novembro de 1952; 64º da Proclamação da República.
 

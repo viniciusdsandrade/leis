@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 
 Autor Lep. Edvalelo soares D. O. n° 071 de 15 105 1014 ONDÔNIA Assembleia Legislativa do Estado de Rondônia.
 
-DECRETO LEGISLATIVO N° 525, DE 14 DE MAIO DE 2014. Concede Medalha do Mérito Legislativo ao Funcionário Público Antônio Roberto Ribeiro de Santana, servidor da Secreta- ria de Saúde do Estado de Rondônia.
+DECRETO LEGISLATIVO N° 525, DE 14 DE MAIO DE 2014. Concede Medalha do Mérito Legislativo ao Funcionário Público Antônio Roberto Ribeiro de Santana, servidor da Secretaria de Saúde do Estado de Rondônia.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14 do Regimento Interno e do
 

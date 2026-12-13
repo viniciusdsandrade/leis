@@ -19,9 +19,9 @@ baixado_em: 2026-10-15
 
 de junho de 1995. AUTORIZA A CESSÃO DE FUNCIONARIOS E ADOTA PROVIDÊNCIAS CORRELATAS.
 
-O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução: Art. lº - Fica a Mesa Diretora da Assembléia Legislativa do Estado de Alagoas autorizada a ceder funcionários do Quadro Espe- cial da Secretariado Poder Legislativo, para prestar serviços em es tabelecimentos de ensino público.
+O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução: Art. lº - Fica a Mesa Diretora da Assembléia Legislativa do Estado de Alagoas autorizada a ceder funcionários do Quadro Especial da Secretariado Poder Legislativo, para prestar serviços em es tabelecimentos de ensino público.
 
-**Art. 2º** - O horário de trabalho do funcionário cedido será o mesmo exigido para o serviço prestado no Poder Legislativo, sendo permitido, às entidades que os receberem, pagamento de serviço ex- traordinário, que porventura venham ali prestar.
+**Art. 2º** - O horário de trabalho do funcionário cedido será o mesmo exigido para o serviço prestado no Poder Legislativo, sendo permitido, às entidades que os receberem, pagamento de serviço extraordinário, que porventura venham ali prestar.
 
 **Art. 3º** - Esta Resolução entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 27 de junho de 1995. ANTONIO ALBUQUERQUE
 
@@ -35,7 +35,7 @@ d) Elaborar o Relatória Anual da Coordenadoria.
 
 e) Organizar, controlar e manter um cadastro do pessoal que serve ao órgão, anotando as alterações e movimentações ocorri das •
 
-**Art. 52** - As despesas decorrentes da execução desta Reso- lução, correrão a conta de dotação própria do Orçamento Estadual.
+**Art. 52** - As despesas decorrentes da execução desta Resolução, correrão a conta de dotação própria do Orçamento Estadual.
 
 **Art. 6º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 30 de junho de 1995. ANTONIO ALBUQUEQUE
 

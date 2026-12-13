@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA › de 07 abril
 
-LEI N.° de 1988 5.020 de Dispõe sobre a nova estrutura organiza- cional básica do Poder Executivo: extingue ór gãos e cargos, e determina outras providên- cias correlatas.
+LEI N.° de 1988 5.020 de Dispõe sobre a nova estrutura organizacional básica do Poder Executivo: extingue ór gãos e cargos, e determina outras providências correlatas.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
@@ -69,15 +69,15 @@ IV - SECRETARIAS DE ESTADO PARA A IMPLANTAÇÃO E EXPAN SAO DA INFRA-ESTRUTURA
 
 a) Secretaria dos Transportes e Obras;
 
-b) Secretaria do Desenvolvimento Urbano e Regio- nal.
+b) Secretaria do Desenvolvimento Urbano e Regional.
 
 V - SECRETARIAS DE ESTADO PARA O DESENVOLVIMENTO DA PRODUÇÃO
 
 a) Secretaria da Indústria, Comércio e Turismo;
 
-b) Secretaria da Agricultura, Irrigação e Abas- tecimento.
+b) Secretaria da Agricultura, Irrigação e Abastecimento.
 
-**Art. 20** - A estruturação, organização, regulamenta- ção e normas de funcionamento dos órgãos que compõem a Estru- tura Organizacional Básica do Poder Executivo, dentro do Sis tema de Administração Pública Estadual, serão estabelecidas em
+**Art. 20** - A estruturação, organização, regulamentação e normas de funcionamento dos órgãos que compõem a Estrutura Organizacional Básica do Poder Executivo, dentro do Sis tema de Administração Pública Estadual, serão estabelecidas em
 
 Decreto do Chefe do Poder Executivo.
 
@@ -85,7 +85,7 @@ Decreto do Chefe do Poder Executivo.
 
 I - Assessoria Especial do Governador;
 
-II - Secretaria Extraordinária para Assuntos de Comu- nicação;
+II - Secretaria Extraordinária para Assuntos de Comunicação;
 
 III - Secretaria das Minas, Energia e Meio Ambiente;
 
@@ -105,7 +105,7 @@ IX - Gabinete Civil do Vice-Governador.
 
 **Art. 40** - São criados os seguintes cargos de provi - mento em comissão:
 
-I - Consultor Jurídico do Governador, com atribui - ções específicas de prestar assessoramento jurí dico direto ao Chefe do Poder Executivo, símbo- lo SE-2, privativo de Bacharel em Direito;
+I - Consultor Jurídico do Governador, com atribui - ções específicas de prestar assessoramento jurí dico direto ao Chefe do Poder Executivo, símbolo SE-2, privativo de Bacharel em Direito;
 
 II - Chefe do Gabinete do Governador, símbolo SE-2;
 
@@ -119,7 +119,7 @@ Anexo Único, a esta Lei.
 
 **Art. 50** - Passam a denominar-se:
 
-I - Gabinete do Planejamento e Ação Governamental, a Secretaria do Planejamento e Coordenação Ge- ral;
+I - Gabinete do Planejamento e Ação Governamental, a Secretaria do Planejamento e Coordenação Geral;
 
 II - Gabinete Civil, a Casa Civil do Governador;
 
@@ -133,9 +133,9 @@ VI - Secretaria do Desenvolvimento Urbano e Regional, a Secretaria do Desenvolvi
 
 VII - Secretaria da Indústria, Comércio e Turismo, a Secretaria da Indústria e do Comércio;
 
-VIII - Secretaria da Agricultura, Irrigação e Abaste- cimento, a Secretaria da Agricultura e Abaste- cimento. Artigo 69 - Para os efeitos do artigo anterior, fi- ca alterada a denominação dos cargos de:
+VIII - Secretaria da Agricultura, Irrigação e Abastecimento, a Secretaria da Agricultura e Abastecimento. Artigo 69 - Para os efeitos do artigo anterior, fica alterada a denominação dos cargos de:
 
-4 . Secretário do Planejamento e Coordenação Geral; Secretário-Chefe da Casa Civil do Governador; Secretário da Educação; Secretário do Interior e Justiça; Secretário de Serviços Sociais; Secreta- rio do Desenvolvimento Urbano; Secretário da Indús tria e do Comércio e Secretario da Agricultura e Abastecimento para, respectivamente: Secretário-Chefe do Gabinete do Planejamento e Ação Governamental; Secretário-Chefe do Gabinete Civil; da Secretário da Educação e Cultura; Secretario Justiça; Secretário do Trabalho e Serviços Sociais; Secretário do Desenvolvimento Urbano e Regional; Se cretário da Indústria, Comércio e Turismo e Secretá rio da Agricultura, Irrigação e Abastecimento. Artigo 70 - Fica extinta a Superintendencia de Comu nicação Social (SUCOM). Artigo 89 - São extintos, nas estruturas das Secre- tarias de Estado, os cargos de Diretor-Geral e de Coordenador de Assessoria Especial. Artigo 90 - Os órgãos que integram a Administração Direta Descentralizada, Direta Desconcentrada e a Administra- ção Indireta, do Poder Executivo, vinculam-se da seguinte for ma:
+4 . Secretário do Planejamento e Coordenação Geral; Secretário-Chefe da Casa Civil do Governador; Secretário da Educação; Secretário do Interior e Justiça; Secretário de Serviços Sociais; Secretario do Desenvolvimento Urbano; Secretário da Indús tria e do Comércio e Secretario da Agricultura e Abastecimento para, respectivamente: Secretário-Chefe do Gabinete do Planejamento e Ação Governamental; Secretário-Chefe do Gabinete Civil; da Secretário da Educação e Cultura; Secretario Justiça; Secretário do Trabalho e Serviços Sociais; Secretário do Desenvolvimento Urbano e Regional; Se cretário da Indústria, Comércio e Turismo e Secretá rio da Agricultura, Irrigação e Abastecimento. Artigo 70 - Fica extinta a Superintendencia de Comu nicação Social (SUCOM). Artigo 89 - São extintos, nas estruturas das Secretarias de Estado, os cargos de Diretor-Geral e de Coordenador de Assessoria Especial. Artigo 90 - Os órgãos que integram a Administração Direta Descentralizada, Direta Desconcentrada e a Administração Indireta, do Poder Executivo, vinculam-se da seguinte for ma:
 
 I - ao Gabinete Civil;
 
@@ -145,7 +145,7 @@ b) A UNIÃO - Superintendência de Imprensa e Edi tora;
 
 c) Empresa Rádio Tabajara da Paraiba S/A.
 
-II - Ao Gabinete do Planejamento e Ação Governamental; Instituto de Desenvolvimento Municipal e Estadu- al da Paraiba (IDEME).
+II - Ao Gabinete do Planejamento e Ação Governamental; Instituto de Desenvolvimento Municipal e Estadual da Paraiba (IDEME).
 
 III - A Secretaria da Administração:
 
@@ -173,7 +173,7 @@ b) Superintendência dos Estádios da Paraiba (SUDEPAR)
 
 c) Fundação Casa de José Américo (FCJA);
 
-d) Instituto do Patrimônio Histórico e Artísti- co do Estado da Paraiba (IPHAEP);
+d) Instituto do Patrimônio Histórico e Artístico do Estado da Paraiba (IPHAEP);
 
 e) Universidade Estadual da Paraiba (UEPB);
 
@@ -183,7 +183,7 @@ VII - A Secretaria da Segurança Pública: Departamento Estadual de Transito (DE
 
 VIII - A Secretaria do Trabalho e Serviços Sociais:
 
-a) Fundação Estadual do Bem Estar do Menor Ali- ce de Almeida (FEBEMAA);
+a) Fundação Estadual do Bem Estar do Menor Alice de Almeida (FEBEMAA);
 
 b) Fundação de Ação Comunitária (FAC).
 
@@ -191,11 +191,11 @@ IX - A Secretaria dos Transportes e Obras:
 
 a) Departamento de Estradas e Rodagem (DER);
 
-b) Superintendência de Obras do Plano de Desen- volvimento do Estado (SUPLAN).
+b) Superintendência de Obras do Plano de Desenvolvimento do Estado (SUPLAN).
 
 X - A Secretaria do Desenvolvimento Urba o e Regio nal:
 
-a) Sociedade Anônima de Eletrificação da Paraí- ba (SAELPA) ;
+a) Sociedade Anônima de Eletrificação da Paraíba (SAELPA) ;
 
 6 .
 
@@ -213,7 +213,7 @@ c) Instituto de Pesos e Medidas (IPEM);
 
 d) Junta Comercial do Estado da Paraiba (JUCEP);
 
-e) Escritório de Promoções de Exportação do Es- tado da Paraiba (PROMOEXPORT);
+e) Escritório de Promoções de Exportação do Estado da Paraiba (PROMOEXPORT);
 
 f) Companhia de Desenvolvimento de Recursos Mi nerais da Paraiba (CDRM);
 
@@ -221,7 +221,7 @@ g) Fundação do Centro de Tecnologia Industrial da Paraiba (FUNCETI).
 
 XII - A Secretaria da Agricultura, Irrigação e Abastecimento:
 
-a) Comissão Estadual de Planejamento Agrí- cola (CEPA) ;
+a) Comissão Estadual de Planejamento Agrícola (CEPA) ;
 
 b) Fundação de Colonização e Desenvolvimen to Agrário do Estado da Paraiba (FUNDAP);
 
@@ -231,15 +231,15 @@ d) Companhia Integrada de Desenvolvimento Agropecuário da Paraiba (CIDAGRO);
 
 e) Centrais de Abastecimento da Paraíba S/A (CEASA) ;
 
-f) Empresa Estadual de Pesquisa Agropecuá- ria da Paraiba (EMEPA/PB);
+f) Empresa Estadual de Pesquisa Agropecuária da Paraiba (EMEPA/PB);
 
 g) Cidades Hortigranjeiras da Paraiba S/A (CIDHORT) . Artigo 10 - O Instituto de Planejamento da Paraiba (IPLAN) Superintendência de Administração do Meio Ambiente e dos Recursos Hídricos da Paraiba (SUDEMA), órgãos de Regime Es pecial, passam a denominar-se Instituto de Desenvolvimento Mu nicipal e Estadual da Paraiba (IDEME) e Superintendência de Administração do Meio Ambiente (SUDEMA).
 
 7 . Artigo 11 - Para os fins de implantação desta Lei, fica o Chefe do Poder Executivo autorizar a:
 
-I - redistribuir os créditos consignados no orçamento de 1988, com vistas a atender o reordenamento de competên- cia institucional entre os órgãos da administração estadual;
+I - redistribuir os créditos consignados no orçamento de 1988, com vistas a atender o reordenamento de competência institucional entre os órgãos da administração estadual;
 
-II - promover a reestruturação e reorgani zação dos órgãos existentes e a ex - tinção dos comprovadamente desneces- sários;
+II - promover a reestruturação e reorgani zação dos órgãos existentes e a ex - tinção dos comprovadamente desnecessários;
 
 III - reorganizar, reclassificar, transpor, tranformar ou adaptar à nova estrutu ra organizacional os órgaõs e cargos de provimento em comissão existentes, bem como declarar extintos os rema - nescentes;
 

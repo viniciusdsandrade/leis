@@ -21,6 +21,6 @@ LEI N. 1.570 de 31 de outubro de 19 56. autoriza a doaçao de imovel do patrimon
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Poder Executivo autorizado a fazer doação, a Bolsa Oficial de Valores da Paraiba, para conatrução de seu edifício séde, de um terreno, medindo 280,20 mã, situado na rua Barão do Triunfo, esquina com a rua Desem- bargador Trindade.
+**Art. 1°** - Fica o Poder Executivo autorizado a fazer doação, a Bolsa Oficial de Valores da Paraiba, para conatrução de seu edifício séde, de um terreno, medindo 280,20 mã, situado na rua Barão do Triunfo, esquina com a rua Desembargador Trindade.
 
 **Art. 20** - Revogan-se as disposições em contrá I10. Palácio do Governo do Estado da Paralva, em João Pessoa, 31 de outubro de 1956, 68º da Proclamação da Repú plica•

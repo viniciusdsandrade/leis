@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA
 
-Decreto-Lei n. 219 de 26 de dezembro de 19 41 REDUZ DOTAÇÕES ORÇAMENTARIAS E ABRE CREDITO SUPLE- MENTAR NO TOTAL DE 20:000$000. O Interventor Federal: NO ES- TADO DA PARAIBA, usando das atribuições que lhe são conferidas pe- art° 6°, inciso IV, do Decreto-lei Federal n° 1.202 de 8 de abril de 1939 e com aprovação do Departamento Administrativo do Estado, DECRETA:
+Decreto-Lei n. 219 de 26 de dezembro de 19 41 REDUZ DOTAÇÕES ORÇAMENTARIAS E ABRE CREDITO SUPLEMENTAR NO TOTAL DE 20:000$000. O Interventor Federal: NO ESTADO DA PARAIBA, usando das atribuições que lhe são conferidas pe- art° 6°, inciso IV, do Decreto-lei Federal n° 1.202 de 8 de abril de 1939 e com aprovação do Departamento Administrativo do Estado, DECRETA:
 
-Art. 1°-Ficam reduzidas as seguintes dotações orçamentá- rias, assim distribuidas: 5-SECRETARIA DA FAZENDA
+Art. 1°-Ficam reduzidas as seguintes dotações orçamentárias, assim distribuidas: 5-SECRETARIA DA FAZENDA
 
 IX-Patrimônio do Estado 8090-Pessoal Fixo 2-Um Engenheiro 6:000$000 3-SECRETARIA DO INTERIOR E SEGURANÇA PUBLICA
 

@@ -37,22 +37,22 @@ PUBLICAR D OFICIAL DESTA DATA Em 30 / 1L. / 12 62
 
 - 2 - petores de Alunos, Padrão "B" e dois (2) Serventes, Referência 3;
 
-b) No Quadro de Funcionários do Colégio Estadual de Patos: um (1) cargo de Diretor, Padrão "T"; um (1) cargo de Vice-Diretor, padrão "S"\* quatro (4) cargos de Auxiliar de Escritório, Classe "B"; cinco (5) cargos de Ins- petores de Alunos, Padrão "B'; três (3) cargos de Servente, Referência 3 e três (3) cargos de Vigia, Referência 3.
+b) No Quadro de Funcionários do Colégio Estadual de Patos: um (1) cargo de Diretor, Padrão "T"; um (1) cargo de Vice-Diretor, padrão "S"\* quatro (4) cargos de Auxiliar de Escritório, Classe "B"; cinco (5) cargos de Inspetores de Alunos, Padrão "B'; três (3) cargos de Servente, Referência 3 e três (3) cargos de Vigia, Referência 3.
 
-**Art. 59** - Os Diretores dos Colégios Estaduais de Santa Ri- ta e Patos especificarão novas atribuições aos funcionários atuais dos Ginásios , distribuindo-as por ambos os cíclos secundários.
+**Art. 59** - Os Diretores dos Colégios Estaduais de Santa Rita e Patos especificarão novas atribuições aos funcionários atuais dos Ginásios , distribuindo-as por ambos os cíclos secundários.
 
 **Art. 69** - Para efeito de vencimentos e gratificações por aula extraordinária ou execedente e de contrato especial em regime de "prolabo- rei, respeitar-se-ão as normas contidas na Lei que criou o Ginásio Estadual de Santa Rita.
 
 **Art. 79** - Ficam criados dois (2) cargos de Orientador E- ducacional, Padrão "S", nos Colégios Estaduais de Santa Rita e Patos, assegu - rando-se-lhes os mesmos direitos e vantagens dos catedráticos.
 
-**Parágrafo único** - Para a nomeação de Orientador Educaci- onal serão exigidos dos candidatos os requisitos estabelecidos na Lei de Diretri- zes e Bases da Educação Nacional.
+**Parágrafo único** - Para a nomeação de Orientador Educacional serão exigidos dos candidatos os requisitos estabelecidos na Lei de Diretrizes e Bases da Educação Nacional.
 
 **Art. 89** - Está o Chefe do Govêrno autorizado a manter nos Colégios Estaduais de Santa Rita e Patos, com regime disciplinar idêntico, o cur so de admissão, permanente, nele aproveitando-se pessoal docente lotado no De partamento de Educação, ou em regime de "pro-labore" professores dos mes mos educadários.
 
-**Art. 99** - Denominar-se-ão de "Biblioteca Governador Pe- dro Gondim" e 'Biblioteca Monsenhor Manoel Vieira", respectivamente, as Bibli otecas dos Colégios Estaduais de Santa Rita e Patos.
+**Art. 99** - Denominar-se-ão de "Biblioteca Governador Pedro Gondim" e 'Biblioteca Monsenhor Manoel Vieira", respectivamente, as Bibli otecas dos Colégios Estaduais de Santa Rita e Patos.
 
 - 3 -
 
-**Art. 10** - Está o Chefe do Executivo autorizado a abrir o crédito especial necessário, no exercício de 1963, à instalação dos Colégios Es- taduais de Santa Rita e Patos.
+**Art. 10** - Está o Chefe do Executivo autorizado a abrir o crédito especial necessário, no exercício de 1963, à instalação dos Colégios Estaduais de Santa Rita e Patos.
 
 **Art. 11** - Esta Lei entrará em vigor na data de sua publi - cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1962; 74? da Proclamação da República. eo

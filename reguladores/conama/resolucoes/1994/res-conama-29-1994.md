@@ -19,11 +19,11 @@ RESOLUÇÃO CONAMA nº 29, de 7 de dezembro de 1994 Publicada no DOU no 248, de 
 
 Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONAMA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006
 
-Define vegetação primária e secundária nos estágios ini- cial, médio e avançado de regeneração da Mata Atlântica, considerando a necessidade de definir o corte, a exploração e a supressão de vegetação secundária no estágio inicial de regeneração no Estado do Espírito Santo.
+Define vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica, considerando a necessidade de definir o corte, a exploração e a supressão de vegetação secundária no estágio inicial de regeneração no Estado do Espírito Santo.
 
-Biomas O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada pela Lei no 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199250, e tendo em vista o disposto em seu Regimento Interno, e Considerando decisão conjunta entre a Superintendência do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA no Estado do Espírito Santo, a Secretaria Estadual para Assuntos do Meio Ambiente - SEAMA, e o Instituto de Terras, Cartografia e Florestas - ITFC, em cumprimento ao disposto nos artigos 6o e 4o do Decreto nº 750, de 10 de fevereiro de 1993, e na Resolução CONAMA nº 10, de 10 de outubro de 1993; Considerando a necessidade de se definir vegetação primária e secundária nos está- gios inicial, médio e avançado de regeneração da Mata Atlântica e de se definir o corte, a exploração e a supressão da vegetação secundária no estágio inicial de regeneração da Mata Atlântica no Estado do Espírito Santo, resolve:
+Biomas O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada pela Lei no 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199250, e tendo em vista o disposto em seu Regimento Interno, e Considerando decisão conjunta entre a Superintendência do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA no Estado do Espírito Santo, a Secretaria Estadual para Assuntos do Meio Ambiente - SEAMA, e o Instituto de Terras, Cartografia e Florestas - ITFC, em cumprimento ao disposto nos artigos 6o e 4o do Decreto nº 750, de 10 de fevereiro de 1993, e na Resolução CONAMA nº 10, de 10 de outubro de 1993; Considerando a necessidade de se definir vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica e de se definir o corte, a exploração e a supressão da vegetação secundária no estágio inicial de regeneração da Mata Atlântica no Estado do Espírito Santo, resolve:
 
-**Art. 1o** Vegetação primária é aquela de máxima expressão local, com grande diversi- dade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies, sendo que as espécies que caracterizam esse estágio sucessional são, principalmente: peroba-amarela (Aspidosperma polyneuron), óleo-de-copaíba (Copaifera langsdorfii), araribá (Centrolo- bium robustum), ipê-roxo (Tecoma heptaphilla), pau-ferro (Caesalpinia ferrea), pau-de- cortiça (Sterculia chicha), ipê-amarelo (Tabebuia spp.), roxinho (Peltogyne ongustiflora), canela (Ocotea sp.), jequitibá (Cariniana sp.), louro (Cordia trichotoma), cedro-rosa (Ce- drela odorata), jacarandá-caviúna (Dalbergia nigra), angico (Piptadenia sp.), vinhático (Platymenia foliolosa).
+**Art. 1o** Vegetação primária é aquela de máxima expressão local, com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies, sendo que as espécies que caracterizam esse estágio sucessional são, principalmente: peroba-amarela (Aspidosperma polyneuron), óleo-de-copaíba (Copaifera langsdorfii), araribá (Centrolo- bium robustum), ipê-roxo (Tecoma heptaphilla), pau-ferro (Caesalpinia ferrea), pau-de- cortiça (Sterculia chicha), ipê-amarelo (Tabebuia spp.), roxinho (Peltogyne ongustiflora), canela (Ocotea sp.), jequitibá (Cariniana sp.), louro (Cordia trichotoma), cedro-rosa (Ce- drela odorata), jacarandá-caviúna (Dalbergia nigra), angico (Piptadenia sp.), vinhático (Platymenia foliolosa).
 
 **Art. 2o** Vegetação secundária ou em regeneração é aquela resultante de processos naturais de sucessão, após supressão total ou parcial da vegetação primária por ações antrópicas ou causas naturais, podendo ocorrer árvores remanescentes da vegetação primária.
 
@@ -69,7 +69,7 @@ h) subosque presente;
 
 i) as espécies vegetais que caracterizam esse estágio sucessional são, principalmente: cinco-folhas (Sparattosperma vernicosum), boleira (Joanesia princeps), pau-d’alho (Galle- sia gorazema), goiabeira (Psidium guajava), jacaré (Piptadenia communis), quaresmeira- roxa (Tibouchina grandiflora), ipê-felpudo (Zeyhera tuberculosa), araribá (Centrolobium sp.), caixeta (Tabebuia spp.), jenipapo (Genipa americana), guapuruvu (Schizolobium parahyba), cajueiro (Anacardium sp.), oitizeiro (Licania tomentosa), quaresma (Annona cacans), ipê-roxo (Tecoma heptaphila).
 
-IV - Estágio avançado de regeneração da Mata Atlântica é a formação florestal secun- dária que apresenta as seguintes características:
+IV - Estágio avançado de regeneração da Mata Atlântica é a formação florestal secundária que apresenta as seguintes características:
 
 a) fisionomia arbórea dominante sobre as demais, formando um dossel fechado e relativamente uniforme no porte, com altura média superior a 10 m, podendo apresentar árvores emergentes ocorrendo com diferentes graus de intensidade;
 
@@ -77,7 +77,7 @@ b) copas superiores horizontalmente amplas;
 
 c) distribuição diamétrica de grande amplitude com DAP médio superior a 18 cm e área basal superior a 18 m²/ha;
 
-d) epífitas presentes em grande número de espécies e com grande abundância, prin- cipalmente na Floresta Ombrófila;
+d) epífitas presentes em grande número de espécies e com grande abundância, principalmente na Floresta Ombrófila;
 
 e) trepadeiras geralmente lenhosas, sendo mais abundantes e ricas em espécies na Floresta Estacional; f ) serapilheira abundante;
 
@@ -85,7 +85,7 @@ g) diversidade biológica muito grande devido à complexidade estrutural;
 
 h) estratos herbáceo, arbustivo e um notadamente arbóreo;
 
-i) florestas neste estágio podem apresentar fisionomia semelhante à vegetação pri- mária;
+i) florestas neste estágio podem apresentar fisionomia semelhante à vegetação primária;
 
 j) subosque normalmente menos expressivo do que no estágio médio;
 
@@ -93,7 +93,7 @@ l) dependendo da formação florestal podem haver espécies dominantes;
 
 m) as espécies vegetais que caracterizam esse estágio sucessional são, principalmente: guapuruvu (Schizolobium parahyba), cinco-folhas (Sparattosperma vernicosum), boleira
 
-Biomas (Joanesia princeps), pau-d’alho (Gallesia gorazema), jacaré (Piptadenia communis), qua- resmeira-roxa (Tibouchina grandiflora), cedro (Cedrela fissilis), farinha-seca (Pterigota bra- siliensis), ipê-roxo (Tecoma heptaphilla), pau-ferro (Caesalpinia ferrea), óleo-de-copaíba (Copaifera langsdorffii), araribá-vermelho (Centrolobium robustum), sapucaia-vermelha (Lecythis pisonis), pau-sangue (Pterocarpus violaceus), caviúna (Dalbergia villosa).
+Biomas (Joanesia princeps), pau-d’alho (Gallesia gorazema), jacaré (Piptadenia communis), qua- resmeira-roxa (Tibouchina grandiflora), cedro (Cedrela fissilis), farinha-seca (Pterigota brasiliensis), ipê-roxo (Tecoma heptaphilla), pau-ferro (Caesalpinia ferrea), óleo-de-copaíba (Copaifera langsdorffii), araribá-vermelho (Centrolobium robustum), sapucaia-vermelha (Lecythis pisonis), pau-sangue (Pterocarpus violaceus), caviúna (Dalbergia villosa).
 
 **Art. 4o** Os parâmetros relacionados no artigo 3o que definem o estágio de regeneração da Floresta Secundária podem apresentar diferenciações de acordo com as condições topográficas, climáticas e edáficas do local, além do histórico do uso da terra.
 

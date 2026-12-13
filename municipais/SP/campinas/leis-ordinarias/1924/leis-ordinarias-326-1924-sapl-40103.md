@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/40103"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1924/40103/40103_texto_integral.pdf"
 sha256_fonte: "362501e68186872f41d2941d068f1d10490cc4301e1ecb3be8eadd288657c118"
-sha256_texto: "718a6482147ffbcf3b9dee68cbd57f1857d0611f98f0a2d856473046c7d65eac"
+sha256_texto: "bb9c8e377dff47b8af28b93be468885e1181cbe7e1db2e177fa641eb29577eb1"
 baixado_em: "2026-10-30"
 ---
 
@@ -21,7 +21,7 @@ baixado_em: "2026-10-30"
 
 LEI N. 326 mento e execução da presente façam cumprir tão inteiramente (Approva a escriptura da encampação do serviço de aguas e esgotos Campinas, 14 de Maio de e determina medidas relativamente a esse serviço ) Dr A Camara Municipal de Campinas decreta : Publicada na Secretaria 1924.
 
-Art. 1.\* — Fica approvada, em todos os seus termos, a escri- ptura lavrada entre o Prefeito e a Companhia Campineira de Águas e Esgotos, nas notas do 2." tabellião desta comarca, Aristides Leite de Barros, a 29 de Dezembro de 1923, encampando os serviços a Dr. Miguel de Barros Penteado cargo da referida Companhia.
+Art. 1.\* — Fica approvada, em todos os seus termos, a escriptura lavrada entre o Prefeito e a Companhia Campineira de Águas e Esgotos, nas notas do 2." tabellião desta comarca, Aristides Leite de Barros, a 29 de Dezembro de 1923, encampando os serviços a Dr. Miguel de Barros Penteado cargo da referida Companhia.
 
 **Art. 2.°** — Ficam approvados os actos praticados pelo Pre.. ele. feito para dar execução á dita escriptura, assim como para organi Faço saber que a Camara , var provisoriamente o serviço municipal.
 

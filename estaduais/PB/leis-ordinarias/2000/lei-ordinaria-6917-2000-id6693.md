@@ -205,7 +205,7 @@ Ili - incluídas despesas à conta de Investimentos em Regime de Execução Espe
 
 •- ESTADO DA PARAÍBA
 
-1 - clubes e associações de servidores ou quaisquer outras entidades congêneres, excetuadas creches e escolas para o atendimento pré- escolar;
+1 - clubes e associações de servidores ou quaisquer outras entidades congêneres, excetuadas creches e escolas para o atendimento pré-escolar;
 
 li - pagamento, a qualquer título, a servidor da administração pública ou empregado de empresa pública ou sociedade de economia mista, por serviços de consultoria ou assistência técnica, inclusive custeados com recursos provenientes de convênios, acordos, ajustes ou instrumentos congêneres, firmados com órgãos de direito público ou privado, nacionais ou internacionais.
 

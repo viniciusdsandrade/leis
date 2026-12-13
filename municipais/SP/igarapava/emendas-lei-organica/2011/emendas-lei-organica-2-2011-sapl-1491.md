@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.igarapava.sp.leg.br/norma/1491"
 fonte_texto: "https://sapl.igarapava.sp.leg.br/media/sapl/public/normajuridica/2011/1491/emenda_a_lei_organica_002.2011.pdf"
 sha256_fonte: "25c3eafa4781354a686e2086e68f64504486a206735dcf0e14d00af80adcdf23"
-sha256_texto: "fc7dbbf66384823526722cc8379a2f31d4b914f92fc798a609842693f27a8ad0"
+sha256_texto: "36fc7895346f2ef1b70e9e56d6b29bee9e3a25db64f4ddf05803f9f871027d41"
 baixado_em: "2026-10-15"
 ---
 
@@ -372,7 +372,7 @@ IV - (Inciso revogado pela Emenda à Lei Orgânica n. 02/11)
 
 **§ 1º** A posse ocorrerá em sessão solene, que se realizará independentemente do número, sob a Presidência do Vereador mais votado dentre os presentes.
 
-**§ 2º.** O Vereador que não tomar posse na sessão prevista no parágrafo anterior, deverá fazê- lo dentro do prazo de 15 (quinze) dias, sob pena de perda de mandato, salvo motivo justo, aceito pela maioria absoluta dos membros da Câmara Municipal.
+**§ 2º.** O Vereador que não tomar posse na sessão prevista no parágrafo anterior, deverá fazê-lo dentro do prazo de 15 (quinze) dias, sob pena de perda de mandato, salvo motivo justo, aceito pela maioria absoluta dos membros da Câmara Municipal.
 
 **§ 3º.** Imediatamente após a posse, os Vereadores reunir-se-ão sob a Presidência do mais votado dentre os presentes e, havendo maioria absoluta dos membros da Câmara Municipal, elegerão os componentes da Mesa Diretora, que serão automaticamente empossados.
 
@@ -638,7 +638,7 @@ III - para desempenhar missões temporárias de caráter cultural ou de interess
 
 **§ 1°.** Não perderá o mandato, considerando-se automaticamente licenciado, o Vereador investido no cargo de Secretário Municipal ou Diretor equivalente.
 
-**§ 2°** Ao Vereador licenciado nos termos dos incisos I e III, a Câmara Municipal poderá determinar o pagamento no valor que estabelecer e na forma que especificar, de auxílio- doença ou de auxílio especial.
+**§ 2°** Ao Vereador licenciado nos termos dos incisos I e III, a Câmara Municipal poderá determinar o pagamento no valor que estabelecer e na forma que especificar, de auxílio-doença ou de auxílio especial.
 
 **§ 3º** O auxílio de que trata o parágrafo anterior poderá ser fixado no curso de Legislatura e não será computado para efeito de cálculo da remuneração dos Vereadores.
 
@@ -916,7 +916,7 @@ XXXVI - enviar à Câmara Municipal, no prazo improrrogável de 07 (sete) dias, 
 
 **Art. 65.** São infrações político-administrativas do Prefeito Municipal as previstas em lei federal.
 
-**Parágrafo único.** O Prefeito Municipal será julgado, pela prática de infrações político- administrativas, perante a Câmara Municipal.
+**Parágrafo único.** O Prefeito Municipal será julgado, pela prática de infrações político-administrativas, perante a Câmara Municipal.
 
 **Art. 66.** Será declarado vago, pela Câmara Municipal, o cargo de Prefeito Municipal quando: 1 - ocorrer falecimento, renúncia ou condenação por crime funcional ou eleitoral;
 

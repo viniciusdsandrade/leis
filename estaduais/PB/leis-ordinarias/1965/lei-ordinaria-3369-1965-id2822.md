@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Art 1º - Fica o Poder Executivo autorizado a elevar para Cr$ 17, 500 (dezessete mil e quinhentos cruzeiros) mensais a pensão concedida a Dona Maria de Lourdes Costa de Luna Freire.
 
-Art 2º - A pensão de seus filhos menores Fernanda e Ale- xandre, fica, igualmente elevada para CR$ 17,500 (dezessete mil e quinhentos cru zeiros mensais obedecidos os dispositivos da Lei n° 1.110, de 15 de dezemb ro de 1954.
+Art 2º - A pensão de seus filhos menores Fernanda e Alexandre, fica, igualmente elevada para CR$ 17,500 (dezessete mil e quinhentos cru zeiros mensais obedecidos os dispositivos da Lei n° 1.110, de 15 de dezemb ro de 1954.
 
-**Art. 3º** - Para atender à presente despesa fica o Gover no do Estado autorizado a abrir crédito especial no corrente exercício, até a impor- tancia de CR$ 150. 000 (cento e cinquenta mil cruzeiros).
+**Art. 3º** - Para atender à presente despesa fica o Gover no do Estado autorizado a abrir crédito especial no corrente exercício, até a importancia de CR$ 150. 000 (cento e cinquenta mil cruzeiros).
 
 **Art. 4º** - A presente Lei entrará em vigor no dia 19 de julho de 1965, revogadas as disposições em contrário.
 

@@ -601,7 +601,7 @@ transtornos;
 
 c) gerenciar as atividades de manutenção e conservação das instalações da unidade, visando manter as condições de funcionamento e segurança;
 
-d) zelar pelo cumprimento do regulamento interno do edifício, evitando o uso indevido das instalações e levando à administração os problemas surgidos, para possibilitar a manutenção da ordem e promover o bem- estar de seus ocupantes; SECRETÁRIO e) redigir correspondências e documentos de rotina, CC/05 EXECUTIVO observando os padrões estabelecidos de forma e estilo para assegurar o funcionamento do sistema de comunicação interna e externa;
+d) zelar pelo cumprimento do regulamento interno do edifício, evitando o uso indevido das instalações e levando à administração os problemas surgidos, para possibilitar a manutenção da ordem e promover o bem-estar de seus ocupantes; SECRETÁRIO e) redigir correspondências e documentos de rotina, CC/05 EXECUTIVO observando os padrões estabelecidos de forma e estilo para assegurar o funcionamento do sistema de comunicação interna e externa;
 
 f) fazer chamadas telefônicas, requisições de material, registro e expedição de documentos e outras tarefas correlatas, seguindo os processos de rotina, para cumprir e agilizar os serviços no setor em colaboração com a chefia;
 
@@ -861,7 +861,7 @@ c) fazer cumprir as normas e ordens de serviço, organizando, distribuindo e ori
 
 g) controlar todas as fases dos processos judiciais, mantendo atualizadas as informações pertinentes ao mesmo;
 
-h) monitorar os processos através de lançamentos e baixa deles aos advogados, partes, peritos, dando- lhe vistas dos autos em livro próprio;
+h) monitorar os processos através de lançamentos e baixa deles aos advogados, partes, peritos, dando-lhe vistas dos autos em livro próprio;
 
 i) controlar despachos e sentenças, conferindo e remetendo para publicação no Diário da Justiça, a fim de intimação das partes, através de seus advogados.
 

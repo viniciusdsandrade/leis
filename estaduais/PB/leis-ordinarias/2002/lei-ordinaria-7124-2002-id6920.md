@@ -57,7 +57,7 @@ II - Sistematizar toda a produção legislativa conforme os respectivos campos t
 
 Ili - Exercer absoluto acompanhamento das normas regulamentadoras entre outras atividades que lhe sejam determinadas;
 
-**§ 5°** - Compete ao Departamento de Saúde dirigir e supervisionar os serviços médicos, odontológicos e psicológicos, através da DIVISÃO MÉDICA - DIMED, DIVISÃO ODONTOLÓGICA - DIODON e DIVISÃO DE PSICOLOGIA - DIPSI, desenvolvendo as seguintes atividades: executar os serviços de assistência médico- odontológica aos deputados e servidores, estabelecer escala de plantão médico durante as reuniões do Poder Legislativo, supervisionar os serviços da Junta Médica e oferecer aos servidores ativos, inativos e seus dependentes um trabalho especializado nas áreas de Psicologia Clínica, Escolar, Organizacional e Social, conforme Anexo IV.
+**§ 5°** - Compete ao Departamento de Saúde dirigir e supervisionar os serviços médicos, odontológicos e psicológicos, através da DIVISÃO MÉDICA - DIMED, DIVISÃO ODONTOLÓGICA - DIODON e DIVISÃO DE PSICOLOGIA - DIPSI, desenvolvendo as seguintes atividades: executar os serviços de assistência médico-odontológica aos deputados e servidores, estabelecer escala de plantão médico durante as reuniões do Poder Legislativo, supervisionar os serviços da Junta Médica e oferecer aos servidores ativos, inativos e seus dependentes um trabalho especializado nas áreas de Psicologia Clínica, Escolar, Organizacional e Social, conforme Anexo IV.
 
 **§ 6°** - As competências e atribuições das Divisões de Transporte e Segurança ( .: · passam a ser exercidas pela Assessoria Militar da Presidência.
 

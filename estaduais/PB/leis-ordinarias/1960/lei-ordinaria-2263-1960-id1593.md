@@ -25,6 +25,6 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 29** - É o Poder Executivo igualmente autorizado a abrir o crédito especial necessário ao cumprimento da presente Lei, até a importância de (r$ 100.000,00 (cem mil cruzeiros)
 
-**Art. 3º** - Esta Lei terá vigência a partir da data d a sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 21 de Junho de 1960, 72º da Proclamação da República. Foi tema perfura
+**Art. 3º** - Esta Lei terá vigência a partir da data d a sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de Junho de 1960, 72º da Proclamação da República. Foi tema perfura
 
 111 25/ 19 60

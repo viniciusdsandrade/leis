@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEIN. 0 5.742 , de 28 de maio de 19 93
 
-Dispõe sobre a Criação de Cargos na Comarca de RIO TINTO, elevada à cate- goria de 2ª Entrância pela Lei nQ 4.807/85, e dá outras providênc ias.
+Dispõe sobre a Criação de Cargos na Comarca de RIO TINTO, elevada à categoria de 2ª Entrância pela Lei nQ 4.807/85, e dá outras providênc ias.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -47,4 +47,4 @@ Art. 5Q - Revog am-se as dispo sições em con-
 
 trário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pesso a, 28 de maio de 1993; 105Q da Procla mação da Repú- blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pesso a, 28 de maio de 1993; 105Q da Procla mação da República .

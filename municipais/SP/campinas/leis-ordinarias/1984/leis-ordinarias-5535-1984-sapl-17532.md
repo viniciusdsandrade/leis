@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17532"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1984/17532/17532_texto_integral.pdf"
 sha256_fonte: "1216744b346dc209bc270a81f74af4c0134c2e3ccf44516993d7a5df02e898fb"
-sha256_texto: "555ebb90e700b6bd7ae7cca9e3650500ae31337cd0868921362e20f41b953133"
+sha256_texto: "0de7965f4fe411bae4d2cf9f5dccc0b908f1bcbcabc24716317856fe8ebbb5fc"
 baixado_em: "2026-10-30"
 ---
 
@@ -307,7 +307,7 @@ c) faltar a mais de 3 (três) sessões consecutivas ou 5 (cinco) interpolados, n
 
 **Artigo 19** – A organização, compreendendo o número de Câmaras, o funcionamento, a ordem dos trabalhos e competências e as atribuições do Presidente, Vice – Presidente, membros e servidores do Conselho de Contribuintes e os respectivos prazos para seus atos, serão disciplinados em Regimento Interno aprovado por Decreto do Executivo.
 
-**Artigo 20** – Ficam isentos do Imposto sobre a Propriedade Predial e Territorial Urbana os imóveis de ex- combatentes da FEB, da FAB, da Marinha de Guerra, e da Marinha Mercante em missões de patrulhamento aéreo – naval, ou de unidades que transportaram as tropas brasileiras para o centro de operações, inclusive dos que hajam servido as Forças Armadas do Brasil, em zona de guerra, delimitada pelo Decreto Federal nº 10.490 – A, de 25 de setembro de 1942 e, e ex- participantes da Revolução Constitucionalista de 1932, desde que preenchidos os seguintes requisitos:
+**Artigo 20** – Ficam isentos do Imposto sobre a Propriedade Predial e Territorial Urbana os imóveis de ex-combatentes da FEB, da FAB, da Marinha de Guerra, e da Marinha Mercante em missões de patrulhamento aéreo – naval, ou de unidades que transportaram as tropas brasileiras para o centro de operações, inclusive dos que hajam servido as Forças Armadas do Brasil, em zona de guerra, delimitada pelo Decreto Federal nº 10.490 – A, de 25 de setembro de 1942 e, e ex- participantes da Revolução Constitucionalista de 1932, desde que preenchidos os seguintes requisitos:
 
 I – que o contribuinte seja proprietário, possuidor ou titular de domínio útil de, no Maximo, 2 (dois) imóveis;
 

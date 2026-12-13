@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152774
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152774/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152774"
-sha256_texto: "e6cf560fef291b64dede9f8c1eb3b1d9737969a0e89cef5e67dea6377c6c6139"
+sha256_texto: "29a51f3fca850a7f238504df14bd0ec04025d06f200f2dbd7b3f99e0c8405fbe"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -104,7 +104,7 @@ Resolução CGSN nº 140, de 2018
 
 **Art. 15.** Não poderá recolher os tributos pelo Simples Nacional a pessoa jurídica ou entidade equiparada: (Lei Complementar nº 123, de 2006, art. 17, caput)
 
-I - que tenha auferido, no ano-calendário imediatamente anterior ou no ano- calendário em curso, receita bruta superior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) no mercado interno ou superior ao mesmo limite em
+I - que tenha auferido, no ano-calendário imediatamente anterior ou no ano-calendário em curso, receita bruta superior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) no mercado interno ou superior ao mesmo limite em
 
 exportação para o exterior, observado o disposto no art. 3º; (Lei Complementar nº 123, de 2006, art. 3º, inciso II e §§ 2º, 9º, 9º-A, 10, 12 e 14)
 
@@ -118,7 +118,7 @@ a) Participação em empresas beneficiárias da LC nº 123/2006: a pessoa juríd
 
 desde que a receita bruta global, no ano-calendário imediatamente anterior ou no ano-calendário em curso, ultrapasse o limite de R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) no mercado interno ou ultrapasse o mesmo valor em exportação para o exterior; e
 
-b) Participação superior a 10% em empresas não beneficiárias: a pessoa jurídica cujo titular ou sócio participe com mais de 10% (dez por cento) do capital de outra empresa não beneficiada pela Lei Complementar nº 123, de 2006, desde que a receita bruta global, no ano- calendário imediatamente anterior ou no ano-calendário em curso, ultrapasse o teto de R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) no mercado interno ou ultrapasse o mesmo valor em exportação para o exterior.
+b) Participação superior a 10% em empresas não beneficiárias: a pessoa jurídica cujo titular ou sócio participe com mais de 10% (dez por cento) do capital de outra empresa não beneficiada pela Lei Complementar nº 123, de 2006, desde que a receita bruta global, no ano-calendário imediatamente anterior ou no ano-calendário em curso, ultrapasse o teto de R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) no mercado interno ou ultrapasse o mesmo valor em exportação para o exterior.
 
 9. O art. 81, inciso II, alínea “c”, itens 1 e 2, da Resolução CGSN nº 140, de 2018, estabelece que as hipóteses de vedação ao Simples Nacional analisadas na presente Solução de Consulta devem ser comunicadas obrigatoriamente pela consulente até o último dia útil do mês
 
@@ -138,7 +138,7 @@ art. 15, hipótese em que a exclusão: (Lei Complementar nº 123, de 2006, art. 
 
 2. produzirá efeitos a partir do primeiro dia do mês seguinte ao da ocorrência da situação de vedação; (Lei Complementar nº 123, de 2006, art. 31, inciso II)
 
-10. Desse modo, responde-se à consulente, quanto ao primeiro questionamento, que, caso incorra em situação de vedação ao Simples Nacional prevista nos incisos IV ou V do art. 15 da Resolução CGSN nº 140, de 2018, em setembro de 2024, e tenha sido realizada a comunicação obrigatória de exclusão, os efeitos da exclusão se iniciaram a partir de 1º de outubro de 2024 e perdurarão pelo menos até 31 de dezembro de 2025, uma vez que, para a verificação da admissibilidade da opção em 2025, também deve ser considerada a receita bruta global do ano- calendário imediatamente anterior. Portanto, nova opção pelo regime simplificado somente será admitida a partir de 1º de janeiro de 2026, desde que a pessoa jurídica não incorra em qualquer outra causa impeditiva prevista na legislação.
+10. Desse modo, responde-se à consulente, quanto ao primeiro questionamento, que, caso incorra em situação de vedação ao Simples Nacional prevista nos incisos IV ou V do art. 15 da Resolução CGSN nº 140, de 2018, em setembro de 2024, e tenha sido realizada a comunicação obrigatória de exclusão, os efeitos da exclusão se iniciaram a partir de 1º de outubro de 2024 e perdurarão pelo menos até 31 de dezembro de 2025, uma vez que, para a verificação da admissibilidade da opção em 2025, também deve ser considerada a receita bruta global do ano-calendário imediatamente anterior. Portanto, nova opção pelo regime simplificado somente será admitida a partir de 1º de janeiro de 2026, desde que a pessoa jurídica não incorra em qualquer outra causa impeditiva prevista na legislação.
 
 11. Caso não seja feita a comunicação obrigatória da exclusão, o art. 84 da Resolução CGSN nº 140, de 2018, prevê que haverá a exclusão de ofício, com início dos efeitos nas mesmas datas aplicáveis à exclusão por comunicação obrigatória:
 

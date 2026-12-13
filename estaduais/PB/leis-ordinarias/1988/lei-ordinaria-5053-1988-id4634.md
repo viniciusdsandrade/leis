@@ -21,7 +21,7 @@ LEI N.° julho "Cria no Município de Boqueirão o Distrito de Mororó, e dã ou
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica criado no Município de Boqueirão o Distri- to Administrativo e Judiciário de MORORÓ, cujos limites são os seguintes: AO NORTE: Com o Município de Queimadas, linha divisória do Município; AO LESTE: Com o Município de Aroeiras, linha divisória do Município; AO OESTE: Com o Distrito de Bodocongó, pela BR-104, desde o Rio Paraíba até o Município de Queimadas; AO SUL: Com o Distrito de Bodocongó e Alcantil desde Mu- nicípio pelo leito do Rio Paraiba.
+**Art. 18** - Fica criado no Município de Boqueirão o Distrito Administrativo e Judiciário de MORORÓ, cujos limites são os seguintes: AO NORTE: Com o Município de Queimadas, linha divisória do Município; AO LESTE: Com o Município de Aroeiras, linha divisória do Município; AO OESTE: Com o Distrito de Bodocongó, pela BR-104, desde o Rio Paraíba até o Município de Queimadas; AO SUL: Com o Distrito de Bodocongó e Alcantil desde Município pelo leito do Rio Paraiba.
 
 **Art. 29** - Fica o Poder Executivo autorizado a criar uma Sub-Delegacia de Policia com os respectivos Suplentes, com Jurisdição no território do Distrito ora instituido, na forma estabelecida em Lei, bem como um Cartório de Registro Civil.
 

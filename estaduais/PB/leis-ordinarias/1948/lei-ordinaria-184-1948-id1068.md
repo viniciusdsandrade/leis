@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA
 
-LEI N° 184, DE 6 DE NOVEMBRO DE 1948 JOÃO PESSOA, P.B. Abre crédito para a construção de um predio destinado a Cadeia Publi- ca de Santa rita.
+LEI N° 184, DE 6 DE NOVEMBRO DE 1948 JOÃO PESSOA, P.B. Abre crédito para a construção de um predio destinado a Cadeia Publica de Santa rita.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autori- zado a abrir crédito até a importância de @$ 150.000,00 ( Cento e cinquenta mil cruzeiros ) para a construção de y ma Cadeia Publica na cidade de Santa Rita.
+**Art. 18** - Fica o Govêrno do Estado autorizado a abrir crédito até a importância de @$ 150.000,00 ( Cento e cinquenta mil cruzeiros ) para a construção de y ma Cadeia Publica na cidade de Santa Rita.
 
 **Art. 28** - Revogam-se as disposições em con trario. Paço da Assembleia Legislativa do Estado da Paraíba, em 6 de Novembro de 1948. Haris thiestant PRESIDENTE Jack ilume Ente 10 SECRETÁRIO N28 SECRETÁRIO
 

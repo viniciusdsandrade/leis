@@ -383,7 +383,7 @@ VI – articulação com as Conferências Municipais e Nacional de Assistência 
 
 ##### Seção V Da Instância de Pactuação do Sistema Descentralizado e Participativo da Assistência Social
 
-**Art. 25.** A Comissão de Intergestores Bipartite do Estado de Alagoas – CIB/AL constitui- se como espaço de interlocução de gestores, sendo um requisito central em sua constituição a representação do Estado e dos Municípios em seu âmbito, levando em conta o porte dos Municípios e sua distribuição regional, considerando que os seus membros devem representar os interesses e as necessidades coletivas referentes à Política de Assistência Social do Estado e dos Municípios.
+**Art. 25.** A Comissão de Intergestores Bipartite do Estado de Alagoas – CIB/AL constitui-se como espaço de interlocução de gestores, sendo um requisito central em sua constituição a representação do Estado e dos Municípios em seu âmbito, levando em conta o porte dos Municípios e sua distribuição regional, considerando que os seus membros devem representar os interesses e as necessidades coletivas referentes à Política de Assistência Social do Estado e dos Municípios.
 
 **§ 1º** As pactuações realizadas na CIB/AL devem ser publicadas no Diário Oficial do Estado, amplamente divulgadas, inseridas na rede articulada de informações para a gestão da Assistência Social e encaminhadas, pelo gestor, para apreciação e aprovação no CEAS/AL.
 

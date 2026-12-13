@@ -18,19 +18,19 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002849
 
-Esclarece a apuracao do multiplica- dor dos juros das Notas do Banco Central do Brasil - Serie Especial (NBCE), com prazo em dias.
+Esclarece a apuracao do multiplicador dos juros das Notas do Banco Central do Brasil - Serie Especial (NBCE), com prazo em dias.
 
 Para fins de calculo do multiplicador de juros, relativo a cada periodo de fluencia, das Notas do Banco Central do Brasil (NBCE), a que se refere a alinea "b" do art. 2. da Circular n. 2.878, de 18.03.99, deve ser observado, inicialmente, o disposto no inciso V do art. 1. da Resolucao n. 2.043, de 13.01.94.
 
 2. Assim, o pagamento de juros das NBCE com prazos em dias, obedecera a periodicidade semestral, com ajuste no primeiro periodo de fluencia, quando couber.
 
-3. O calculo do multiplicador de juros para o periodo de ajuste, considerando tambem os titulos com prazo inferior a seis meses, sera efetuado mediante a decomposicao desse periodo, do seu final para a sua origem. Inicialmente, devem ser destacados os meses inteiros, se existirem, e, em seguida, os dias que complementam o pe- riodo de ajuste, se existirem.
+3. O calculo do multiplicador de juros para o periodo de ajuste, considerando tambem os titulos com prazo inferior a seis meses, sera efetuado mediante a decomposicao desse periodo, do seu final para a sua origem. Inicialmente, devem ser destacados os meses inteiros, se existirem, e, em seguida, os dias que complementam o periodo de ajuste, se existirem.
 
 4. Os multiplicadores apresentados no art. 2. da Circular n. 2.878, de 18.03.99, devem ser utilizados para cada periodo de flu- encia.
 
 5. Nao serao emitidas NBCE cujo calculo de juros nao seja satisfeito pela presente Carta-Circular.
 
-6. Sao apresentados, em anexo, exemplos de calculos de multi- plicadores relativos a periodos de fluencia de juros de NBCE com pra- zos selecionados.
+6. Sao apresentados, em anexo, exemplos de calculos de multiplicadores relativos a periodos de fluencia de juros de NBCE com prazos selecionados.
 
 Rio de Janeiro, 29 de abril de 1999
 
@@ -122,6 +122,6 @@ No calculo do multiplicador de j1 deve-se considerar os seguintes parametros:
 
 m = 6 (6 meses, de 28.04.1999 a 28.10.1999)
 
-d = 0 (0 dia, n. de dias que excedem o periodo e- quivalente a meses inteiros, de 28.04.1999 a 28.10.1999)
+d = 0 (0 dia, n. de dias que excedem o periodo equivalente a meses inteiros, de 28.04.1999 a 28.10.1999)
 
 n = 61 (61 dias, de 28.03.1999 a 28.05.1999)

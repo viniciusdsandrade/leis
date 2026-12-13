@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.araguari.mg.leg.br/norma/11"
 fonte_texto: "https://sapl.araguari.mg.leg.br/media/sapl/public/normajuridica/1998/11/emenda-a-lei-organica-8-1998-araguari-mg.pdf"
 sha256_fonte: "8b86d9b5a86ab3d8b8e8ecc9f123548dda3c6639c003d27933772ecc9700a764"
-sha256_texto: "cf750c0f4c2a9e924f65258070da593f40cb4af4a75007aa5a2a5b9feb083d80"
+sha256_texto: "3ddac6f4d1778bdd39ff728cb071defd9e64d61b1f562851d1692c3620f0cb98"
 baixado_em: "2026-10-16"
 ---
 
@@ -27,7 +27,7 @@ ART. 38 DO ATO DAS DISPOSIÇÕES GERAIS E TRANSITÓRIAS DA LEI ORGÂNICA DO MUNI
 
 A Câmara Municipal de Araguari, Estado de Minas Gerais, aprova e a Mesa Diretora promulga a seguinte Emenda à Lei Orgânica do Município:
 
-**Art. 1º** O art. 38 do Ato das Disposições Gerais e Transitórias da Lei Orgânica do Município de Araguari - MG, de 21 de abril de 1990, passa a vigorar com a seguinte redação, inserindo- se no artigo parágrafo único:
+**Art. 1º** O art. 38 do Ato das Disposições Gerais e Transitórias da Lei Orgânica do Município de Araguari - MG, de 21 de abril de 1990, passa a vigorar com a seguinte redação, inserindo-se no artigo parágrafo único:
 
 "Art. 38 Os terrenos recebidos pelo Município, em função da aprovação de loteamentos, na forma da Lei Federal nº 6.7 66, de 19 de dezembro de 1979, não poderão ser alienados a qualquer título.
 

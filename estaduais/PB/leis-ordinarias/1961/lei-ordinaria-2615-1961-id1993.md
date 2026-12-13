@@ -41,7 +41,7 @@ Art. )Q - As eleições para Prefeito, Vice-Prefeito e T! readores, realizar-se-
 
 - 2 -
 
-**Art. 59** - Para ocorrer às despesas com a execu- çao da presente Le i, fica o Poder Executivo autorizado a abrir o crédito especial até a i mpo rtância de Cr$ 300.000,00 ( treze~ tos mil cruzeiros).
+**Art. 59** - Para ocorrer às despesas com a execuçao da presente Le i, fica o Poder Executivo autorizado a abrir o crédito especial até a i mpo rtância de Cr$ 300.000,00 ( treze~ tos mil cruzeiros).
 
 Art . 69 - Esta Lei entrará em vigor na data de sua publicação , devendo a instalação do município real izar-se tr i nta dias depois de sua v i gência, revogadas as disposições - em contrário.
 

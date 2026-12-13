@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 10** - Fica o Governo do Estado autorizado a proceder lançamento no mercado de Obrigações do Tesouro do Estado da Paraíba - OTPB, no montante de 1.618.000 (hum milhão seiscentas e dezoito mil), destinadas à liquidação da dívida dos empréstimos por Antecipação de Receita, registrada em 31 de dezembro de 1987 e renovada em janeiro de 1988.
 
-**Art. 20** - Os juros e encargos incidentes nas operações de lançamento dos titulos serão os praticados pelo mercado à época das ne- gociações, ficando o Governo do Estado autorizado a renegociar a dívida mediante o lançamento de títulos exclusivamente para aquela finalidade.
+**Art. 20** - Os juros e encargos incidentes nas operações de lançamento dos titulos serão os praticados pelo mercado à época das negociações, ficando o Governo do Estado autorizado a renegociar a dívida mediante o lançamento de títulos exclusivamente para aquela finalidade.
 
-**Art. 30** - O Governo do Estado fará incluir no Orçamento Geral do Estado as dotações necessárias à amortização e encargos dos tí- tulos lançados.
+**Art. 30** - O Governo do Estado fará incluir no Orçamento Geral do Estado as dotações necessárias à amortização e encargos dos títulos lançados.
 
 **Art. 49** - Esta Lei entra em vigor na data de sua publicação.
 

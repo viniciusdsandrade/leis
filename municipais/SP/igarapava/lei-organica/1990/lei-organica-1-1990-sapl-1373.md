@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.igarapava.sp.leg.br/norma/1373"
 fonte_texto: "https://sapl.igarapava.sp.leg.br/media/sapl/public/normajuridica/2011/1373/lei_organica_atualizada_e_com_capa.pdf"
 sha256_fonte: "000d77f184771054a1ae44abc210893f261da45fe5b08a859c216e5efa884797"
-sha256_texto: "94020c83d732ba9e0b61236ef3453d339a37e24d8e276d46d5b42f1e66de5b55"
+sha256_texto: "e520f062940dca896bb546330fe48429384e23e51b2063bd5d358f378c7e9c6e"
 baixado_em: "2026-10-15"
 data_no_cadastro: "2011-11-04"
 observacao_data: "Texto integral assinado apenas com ano de 1990; cadastro apresenta 2011-11-04, sem confirmação no documento."
@@ -767,7 +767,7 @@ III – para desempenhar missões temporárias de caráter cultural ou de intere
 
 **§1º.** Não perderá o mandato, considerando-se automaticamente licenciado, o Vereador investido no cargo de Secretário Municipal ou Diretor equivalente.
 
-**§2º** Ao Vereador licenciado nos termos dos incisos I e III, a Câmara Municipal poderá determinar o pagamento no valor que estabelecer e na forma que especificar, de auxílio- doença ou de auxílio especial.
+**§2º** Ao Vereador licenciado nos termos dos incisos I e III, a Câmara Municipal poderá determinar o pagamento no valor que estabelecer e na forma que especificar, de auxílio-doença ou de auxílio especial.
 
 **§3º** O auxílio de que trata o parágrafo anterior poderá ser fixado no curso de Legislatura e não será computado para efeito de cálculo da remuneração dos Vereadores.
 
@@ -921,7 +921,7 @@ III – avaliar os resultados alcançados pelos administradores;
 
 IV – verificar a execução de contratos.
 
-**Art. 50.** As contas do Município ficarão, durante 60 (sessenta) dias, anualmente, à disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar- lhes a legitimidade, nos termos da lei.
+**Art. 50.** As contas do Município ficarão, durante 60 (sessenta) dias, anualmente, à disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar-lhes a legitimidade, nos termos da lei.
 
 Lei Orgânica do Município de Igarapava/SP - Página 25 de 82
 
@@ -1109,7 +1109,7 @@ Lei Orgânica do Município de Igarapava/SP - Página 30 de 82
 
 **Art. 65.** São infrações político-administrativas do Prefeito Municipal as previstas em lei federal.
 
-**Parágrafo único.** O Prefeito Municipal será julgado, pela prática de infrações político- administrativas, perante a Câmara Municipal.
+**Parágrafo único.** O Prefeito Municipal será julgado, pela prática de infrações político-administrativas, perante a Câmara Municipal.
 
 **Art. 66.** Será declarado vago, pela Câmara Municipal, o cargo de Prefeito Municipal quando:
 
@@ -1435,7 +1435,7 @@ CAPITULO II DOS ATOS MUNICIPAIS
 
 **Art. 84.** A publicação das leis e atos municipais far-se-á em órgão da imprensa local ou regional ou por afixação na sede da Prefeitura Municipal ou da Câmara Municipal, conforme o caso.
 
-**§1º.** A escolha do órgão de imprensa para a divulgação das leis e atos administrativos far- se-á através de licitação, em que se levarão em conta não só as condições de preço, como as circunstancias de freqüência, horário, tiragem e distribuição.
+**§1º.** A escolha do órgão de imprensa para a divulgação das leis e atos administrativos far-se-á através de licitação, em que se levarão em conta não só as condições de preço, como as circunstancias de freqüência, horário, tiragem e distribuição.
 
 **§2º.** Nenhum ato produzirá efeito antes de sua publicação.
 
@@ -2147,7 +2147,7 @@ III – estímulo aos pais e às organizações sociais para formação moral, c
 
 IV – colaboração com entidades assistenciais que visem à proteção e educação da criança;
 
-V – amparo às pessoas idosas, assegurando sua participação na comunidade, defendendo- lhe o direito à vida;
+V – amparo às pessoas idosas, assegurando sua participação na comunidade, defendendo-lhe o direito à vida;
 
 VI – colaboração com a União, com o Estado e com outros municípios para a solução do problema dos menores desempregados ou desajustados, através de processos adequados de permanente recuperação;
 

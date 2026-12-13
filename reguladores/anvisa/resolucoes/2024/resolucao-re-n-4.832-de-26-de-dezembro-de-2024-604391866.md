@@ -45,7 +45,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.771373/2018-47 / 216760191</p>
   <p class="dou-paragraph" >230 - REG. COSMÉTICOS - Modificação de Fórmula de Produto Registrado - Nacional / 0373641/24-9</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >PROSUMMER BRONZE FPS 6</p>
   <p class="dou-paragraph" >25351.279324/2014-90 / 251160031</p>
   <p class="dou-paragraph" >289 - REG. COSMÉTICOS - Alteração de Rotulagem de Produto Registrado / 0648588/24-6</p>

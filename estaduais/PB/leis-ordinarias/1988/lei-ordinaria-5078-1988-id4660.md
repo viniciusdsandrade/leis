@@ -21,9 +21,9 @@ LEI N.° 5.078 Reconhece de Utilidade Pública a ASSOCIAÇÃO COMUNITÁRIA AMIGO
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a ASSO- CIAÇÃO COMUNITÁRIA AMIGOS E MORADORES DO JARDIM SÃO LOURENÇO localizada na Rua São Lourenço nº 801, na Cidade de Bayeux.
+**Art. 10** - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO COMUNITÁRIA AMIGOS E MORADORES DO JARDIM SÃO LOURENÇO localizada na Rua São Lourenço nº 801, na Cidade de Bayeux.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publi- cação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de setembro de 1988, 1000 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário da Justiça de sá e Benevides Solon Henriques Secretário Chefe do Gabinete Civil
 

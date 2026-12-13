@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tomazina.pr.leg.br/norma/11"
 fonte_texto: "https://sapl.tomazina.pr.leg.br/media/sapl/public/normajuridica/2008/11/leiorganica.pdf"
 sha256_fonte: "dfe83d67cf826bb683c94b7b95890053cb15e897bf839a05affdb6b9e15814bd"
-sha256_texto: "9beebfcbf1f5792d3021b3d548a71e36b36c84ec8edb8f9095991651a3d6b1ea"
+sha256_texto: "03dcc3850dfb0d129934788b5f62cc889c332af42b498d5cfdbddc7152b0c771"
 baixado_em: "2026-10-15"
 ---
 
@@ -196,7 +196,7 @@ Parágrafo Único: O Município poderá revogar a concessão ou permissão, desd
 
 **Art. 12** - É vetado ao Município:
 
-I – Estabelecer cultos religiosos ou igrejas, subvenciona-los, embaraçar- lhes o funcionamento ou manter com eles ou seus representantes relações de dependências ou alianças, ressalvada, na forma da lei, a colaboração de interesse público;
+I – Estabelecer cultos religiosos ou igrejas, subvenciona-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependências ou alianças, ressalvada, na forma da lei, a colaboração de interesse público;
 
 II – Recusar fé aos documentos públicos;
 
@@ -406,7 +406,7 @@ XVII – Dispor sobre a organização de serviços da Prefeitura.
 
 Parágrafo Único: Cabe ainda à Câmara propor medidas que complementem as leis federais e estaduais, especialmente no que diz respeito à saúde, assistência pública, o cuidado com os portadores de deficiência, acesso à cultura, à educação e à ciência, o incentivo à indústria e ao comércio, à criação de distritos industriais, à proteção ao
 
-meio ambiente, ao combate à poluição, incentivo da produção agro- pecuária e a organização do abastecimento alimentar, ao uso e armazenamento de agro-tóxicos, seus componentes e afins.
+meio ambiente, ao combate à poluição, incentivo da produção agropecuária e a organização do abastecimento alimentar, ao uso e armazenamento de agro-tóxicos, seus componentes e afins.
 
 **Art. 31** - Compete, privativamente a Câmara, entre outras, as seguintes atribuições:
 
@@ -548,13 +548,13 @@ IV – A Vereadora gestante terá licença Maternidade por cento e vinte (120) d
 
 **§ 1º** - Considerar-se-á presente à sessão o Vereador que assinar o livro ou a folha de presença até o início da ordem do dia e participar das votações.
 
-**§ 2º** - A convocação de sessão extraordinária no período ordinário, far- se-á por simples comunicação do Presidente inserida na ata, ficando automaticamente cientificados todos os Vereadores presentes à sessão.
+**§ 2º** - A convocação de sessão extraordinária no período ordinário, far-se-á por simples comunicação do Presidente inserida na ata, ficando automaticamente cientificados todos os Vereadores presentes à sessão.
 
 **§ 3º** - Os Vereadores ausentes serão cientificados mediante citação pessoal.
 
 **Art. 40** - Somente serão remuneradas uma sessão por diante, no máximo quatro sessões extraordinárias por mês.
 
-**Art. 41** - A convocação extraordinária da Câmara, no período de recesso, dar- se-á:
+**Art. 41** - A convocação extraordinária da Câmara, no período de recesso, dar-se-á:
 
 I – Pelo seu Presidente, para compromisso e a posse do Prefeito e Vice Prefeito, como no caso de intervenção;
 
@@ -994,7 +994,7 @@ XIX – Somente por Lei específica poderão ser criadas empresas públicas, soc
 
 XX – Depende de autorização legislativa em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresas privadas;
 
-XXI – Ressalvados os casos especificados na legislação, as obras, serviços compras e alienações serão contratadas mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da Lei exigindo- se qualificação técnica-econômica indispensável à garantia do cumprimento das obrigações;
+XXI – Ressalvados os casos especificados na legislação, as obras, serviços compras e alienações serão contratadas mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da Lei exigindo-se qualificação técnica-econômica indispensável à garantia do cumprimento das obrigações;
 
 **§ 1º** - A publicação dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.
 
@@ -1540,7 +1540,7 @@ III – Fundo Municipal de Saúde.
 
 **Art. 162** – A inspeção médica, nos estabelecimentos de ensino municipal terá caráter obrigatório.
 
-Parágrafo Único: Constituirá exigência indispensável apresentação, no ato da matricula, de atestado de vacina contra moléstias infecto- contagiosas.
+Parágrafo Único: Constituirá exigência indispensável apresentação, no ato da matricula, de atestado de vacina contra moléstias infecto-contagiosas.
 
 #### CAPÍTULO IV DA FAMÍLIA, DA EDUCAÇÃO, DA CULTURA E DO DESPORTO
 
@@ -1608,7 +1608,7 @@ Parágrafo Único: Para cumprimento do “caput” deste artigo, com recursos fi
 
 **§ 2º** - É obrigatório o ensino da letra e musica do Hino Nacional Brasileiro, Hino do Estado do Paraná e Hino do Município de Tomazina no primeiro grau.
 
-**Art. 168** – O Município atuara prioritariamente no ensino fundamental e pré- escolar.
+**Art. 168** – O Município atuara prioritariamente no ensino fundamental e pré-escolar.
 
 Parágrafo Único: O Município implantará, na forma da Lei, o sistema de escolas com tempo integral.
 
@@ -1680,7 +1680,7 @@ Parágrafo Único: Fundado nos princípios da dignidade de pessoa humana e da pa
 
 **§ 2º** - A Lei disporá sobre as normas de construção dos logradouros e dos edifícios de uso público, a fim de garantir acesso adequado às pessoas portadoras de deficiência.
 
-**§ 3º** - No entendimento dos direitos da criança e do adolescente, levar- se-á em consideração o disposto no artigo 157 desta lei Orgânica.
+**§ 3º** - No entendimento dos direitos da criança e do adolescente, levar-se-á em consideração o disposto no artigo 157 desta lei Orgânica.
 
 **§ 4º** - O Município não concederá incentivos nem benefícios a empresas e entidades privadas que dificultem o acesso do trabalhador à escola.
 

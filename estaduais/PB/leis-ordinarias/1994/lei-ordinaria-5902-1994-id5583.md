@@ -17,7 +17,7 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 5. 902 , de 29 de abril de 19 94
 
-CRIA O MUNICÍPIO DE SÃO DOMINGOS DE POMBAL E DETERMINA OUTRAS PROVIDÊN- CIAS.
+CRIA O MUNICÍPIO DE SÃO DOMINGOS DE POMBAL E DETERMINA OUTRAS PROVIDÊNCIAS.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
@@ -31,7 +31,7 @@ II - Ao Sul: com o Distrito de várzea Comprida, e as propriedad es Cajazeira s,
 
 III - A Leste: começando pelo sítio Riacho, prolongan do- se até os sítios Estreito e Jurema.
 
-IV - A Oeste: limita-se com o Município de sousa, par- tindo da propriedad e Cajazeira s e prolongan do-se até os limites do Distrito de Várzea Comprida.
+IV - A Oeste: limita-se com o Município de sousa, partindo da propriedad e Cajazeira s e prolongan do-se até os limites do Distrito de Várzea Comprida.
 
 '·, 0 5 ' o5
 

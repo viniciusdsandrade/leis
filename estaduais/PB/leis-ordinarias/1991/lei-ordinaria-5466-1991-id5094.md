@@ -25,7 +25,7 @@ CAPITULO I
 
 DA ESTRUTURA
 
-**Art. 19** - Ficam criados no Estado da Paraíba, nos termos do art. 98, I, da Constituição Federal, os Juizados Especi- ais, que se compõem:
+**Art. 19** - Ficam criados no Estado da Paraíba, nos termos do art. 98, I, da Constituição Federal, os Juizados Especiais, que se compõem:
 
 I - Juizados Especiais Civeis;
 
@@ -35,9 +35,9 @@ III - Turmas Recursais Civeis;
 
 IV - Turmas Recursais Criminais.
 
-**Art. 29** - Ao Conselho Superior da Magistratura com- pete planejar, supervisionar e orientar, no plano administrativo, o funcionamento e as diretrizes dos Juizados.
+**Art. 29** - Ao Conselho Superior da Magistratura compete planejar, supervisionar e orientar, no plano administrativo, o funcionamento e as diretrizes dos Juizados.
 
-**Art. 39** - Os Juizados Especiais constituem-se em uni dades jurisdicionais, servidas por Secretarias Judiciais e servido- res do Quadro Permanente de Pessoal dos serviços auxiliares da Jus- tiça, de primeira instância.
+**Art. 39** - Os Juizados Especiais constituem-se em uni dades jurisdicionais, servidas por Secretarias Judiciais e servidores do Quadro Permanente de Pessoal dos serviços auxiliares da Justiça, de primeira instância.
 
 CAE/nvs
 
@@ -59,17 +59,17 @@ II - árbitro;
 
 III - concilia dores.
 
-Parágraf o Onico - O Conselho da Magistr atura esta- belecerá o número de concilia dores e de árbitros que atuarão nas unidades jurisdic ionais, de acordo com a necessid ade da comarca .
+Parágraf o Onico - O Conselho da Magistr atura estabelecerá o número de concilia dores e de árbitros que atuarão nas unidades jurisdic ionais, de acordo com a necessid ade da comarca .
 
 **Art. 59** - Os Juizados Especia is serão presidid os por Juízes de Direito de entrânc ia equivale nte à Comarca onde se localiza m, sendo os cargos respecti vos providos pelos critério s de remoção ou promoça o.
 
 **Art. 69** - Os Concilia dores e Ãrbitro s são auxilia - res da Justiça para os fins dos arts. 23 e 26 desta Lei.
 
-**§ 19** - Os Concilia dores serao recrutad os entre ba- charéis em direito , preferen cialmen te entre Juízes ou Promoto res aposenta dos.
+**§ 19** - Os Concilia dores serao recrutad os entre bacharéis em direito , preferen cialmen te entre Juízes ou Promoto res aposenta dos.
 
-**§ 29** - Os Ãrbitros serão escolhid os entre profis- sionais liberais , pelo Conselho da Magistr atura, prefere ncial- mente, dentre advogad o, engenhe iro ou funcion ário público apo- sentado com notório conhecim ento técnico e reputaçã o ilibada.
+**§ 29** - Os Ãrbitros serão escolhid os entre profissionais liberais , pelo Conselho da Magistr atura, prefere ncial- mente, dentre advogad o, engenhe iro ou funcion ário público aposentado com notório conhecim ento técnico e reputaçã o ilibada.
 
-**§ 39** - Os Concilia dores e os Ãrbitros atuarão pelo período renováv el de dois anos e perceber ão gratific ação não in- corporá vel, de valor correspo ndente ao vencime nto básico do Juiz Presiden te do Juizado Especia l.
+**§ 39** - Os Concilia dores e os Ãrbitros atuarão pelo período renováv el de dois anos e perceber ão gratific ação não incorporá vel, de valor correspo ndente ao vencime nto básico do Juiz Presiden te do Juizado Especia l.
 
 ##### SEÇÃO II
 
@@ -79,13 +79,13 @@ DA COMPET~NCIA
 
 I - as causas cujo valor não excede r a vinte vezes o salário minimo ;
 
-II - as enumer as no art. 275, II, do Código de Pro- cesso Civil, obedec idos os valore s consta ntes no item anteri or.
+II - as enumer as no art. 275, II, do Código de Processo Civil, obedec idos os valore s consta ntes no item anteri or.
 
 **§ 19** - Compet e ainda ao Juizad o Especi al promov er a execuç ao:
 
 a) dos seus julgad os;
 
-b) dos títulos execut ivos extra- judici ais, no va- lor de até 20 vezes o salário mínimo .
+b) dos títulos execut ivos extra- judici ais, no valor de até 20 vezes o salário mínimo .
 
 **§ 29** - Estão excluíd os da compet ência do Juizad o Especi al as causas de nature za sucess ória, alimen tar,fal imenta r, fiscal e de interes se da Fazend a Públic a, e também as relativ as a aciden tes de trabalh o, resídu o, ao estado e capacid ade das pe~ soas e aquela s regulad as pela Lei n9 7.347, de 24.07.8 5, ainda que de cunho patrim onial.
 
@@ -113,15 +113,15 @@ DOS ATOS PROCESSUAIS
 
 -4-
 
-**Art. 99** - Os atos processuais serao públicos e po- derão realizar-se em horário noturno, até as 23:00 horas.
+**Art. 99** - Os atos processuais serao públicos e poderão realizar-se em horário noturno, até as 23:00 horas.
 
 **Art. 10** - Os atos processuais serão válidos sempre que preencherem as finalidades para as quais foram realizadas.
 
 **§ 19** - Não se pronunciará qualquer nulidade sem que tenha havido prejuízo.
 
-**§ 29** - A prática de atos processuais em outras Co- marcas poderá ser solicitada por qualquer meio idôneo de comuni- cação.
+**§ 29** - A prática de atos processuais em outras Comarcas poderá ser solicitada por qualquer meio idôneo de comunicação.
 
-**§ 39** - Apenas os atos considerados essenciais se- rão objeto de resumido registro escrito, a ser feito por manus- crito, datilografia ou taquigrafia. Os demais atos poderão ser gravados em fita magnética ou equivalente, que será inutilizado após o trânsito em julgado da decisão.
+**§ 39** - Apenas os atos considerados essenciais serão objeto de resumido registro escrito, a ser feito por manuscrito, datilografia ou taquigrafia. Os demais atos poderão ser gravados em fita magnética ou equivalente, que será inutilizado após o trânsito em julgado da decisão.
 
 **§ 49** - Normas do Conselho da Magistratura disporão sobre a conservação das peças do processo e demais documentos.
 
@@ -129,7 +129,7 @@ DOS ATOS PROCESSUAIS
 
 DOS ATOS DO JUIZ, DOS CONCILIADORES E DOS ÁRBITROS
 
-**Art. 11** - o Juiz dirigirá o processo com liberdade para determinar as provas a serem produzidas, para apreciá-las e para dar valor especial às regras de experiência comum ou técni- co.
+**Art. 11** - o Juiz dirigirá o processo com liberdade para determinar as provas a serem produzidas, para apreciá-las e para dar valor especial às regras de experiência comum ou técnico.
 
 **Art. 12** - O Juiz adotará em cada caso a decisão que reputar mais justa e equãnime, atendendo aos fins sociais da
 
@@ -185,9 +185,9 @@ II - os fatos e fundam entos, em forma sucin ta; III o objeto e seu valor .
 
 **Art. 20** - Registrado o pedido, independe ntemente de distribuiç ão e autuação, a Secretari a do Juizado designará a sessão de conciliaç ão, a realizar-s e no prazo máximo de cinco dias.
 
-**Art. 21** - Comparece ndo inicialme nte ambas as par- tes, instaurar -se-á, desde logo, a sessão de conciliaç ão,dispen - sando o registro prévio do pedido e a citação.
+**Art. 21** - Comparece ndo inicialme nte ambas as partes, instaurar -se-á, desde logo, a sessão de conciliaç ão,dispen - sando o registro prévio do pedido e a citação.
 
-**Parágrafo único** - Havendo pedidos contrapos tos, p~ derá ser dispensad a a contestaçã o formal e ambos serão aprecia- dos na mesma sentença.
+**Parágrafo único** - Havendo pedidos contrapos tos, p~ derá ser dispensad a a contestaçã o formal e ambos serão apreciados na mesma sentença.
 
 SEÇÂO VI
 
@@ -197,13 +197,13 @@ DAS CITAÇÕES E INTIMAÇÕES
 
 I por correspon dência, com aviso de recebimen to em mao própria;
 
-II - tratando- se de pessoa jurídica ou firma indi- vidual, mediante entrega ao encarregad o da recepção, que será obrigatori amente identifica do;
+II - tratando-se de pessoa jurídica ou firma individual, mediante entrega ao encarregad o da recepção, que será obrigatori amente identifica do;
 
 III - excepcion almente e a critério do Juiz, por oficial de justiça dispensan do-se mandado ou carta precatóri a.
 
 **§ 19** - A citação conterá cópia do pedido inicial, dia e hora para o comparecim ento do citando e advertênc ia de que, nao comparece ndo, considera r-se-ão verdadeir as as alegações iniciais e será proferido julgamento de plano;
 
-**§ 29** - As partes comunicar ão ao juízo as mudanças de endereço ocorridas no curso do processo, reputando -se efica- zes as intimaçõe s enviadas ao local anteriorm ente indicado na sência da comunicaç ão.
+**§ 29** - As partes comunicar ão ao juízo as mudanças de endereço ocorridas no curso do processo, reputando -se eficazes as intimaçõe s enviadas ao local anteriorm ente indicado na sência da comunicaç ão.
 
 -7-
 
@@ -211,13 +211,13 @@ III - excepcion almente e a critério do Juiz, por oficial de justiça dispensan
 
 DA CONCILIAÇÃO E DO JUÍZO ARBITRAL
 
-**Art. 23** - Aberta a sessão , o Juiz togado ou o con- da ciliad or esclar ecerá as partes prese ntes sobre as vantag ens lití conci liação , mostr ando- lhes os riscos e as conse quênc ias do art. gio, espec ialme nte quanto ao dispo sto no parág rafo 39, do 79, desta Lei.
+**Art. 23** - Aberta a sessão , o Juiz togado ou o con- da ciliad or esclar ecerá as partes prese ntes sobre as vantag ens lití conci liação , mostr ando-lhes os riscos e as conse quênc ias do art. gio, espec ialme nte quanto ao dispo sto no parág rafo 39, do 79, desta Lei.
 
 **Art. 24** - A conci liação será condu zida pelo Juiz togado ou pelo conci liador , sob sua orient ação e, obtida a conci liação , será reduz ida a escrit o e homol ogada pelo Juiz togado
 
 por senten ça com eficác ia de título execu tivo.
 
-**Art. 25** - Não compa recend o o deman dado o Juiz pro- ferirá a senten ça.
+**Art. 25** - Não compa recend o o deman dado o Juiz proferirá a senten ça.
 
 **Art. 26** - Não obtida a conci liação , as partes po- pre- derão optar , de comum acordo , pelo juízo arbit ral, na forma vista nesta Lei.
 
@@ -239,7 +239,7 @@ poderã o ser ouvid as as parte s, colhen do-se as prova s e proferi~ do-se sent
 
 -8-
 
-**Art. 29** - Serão decididos de plano todos os inci- dentes que possam interferir no regular prosseguimen to da audi- ência. As demais questões serão decididas na sentença.
+**Art. 29** - Serão decididos de plano todos os incidentes que possam interferir no regular prosseguimen to da audiência. As demais questões serão decididas na sentença.
 
 **Parágrafo único** - Sobre os documentos apresentados por uma das partes, manifestar-s e-á imediatament e a parte contrá ria, sem interrupção da audiência.
 
@@ -251,21 +251,21 @@ DA RESPOSTA DO RtU
 
 **Art. 31** - Não se admitirá a reconvenção. t lícito ao réu na contestação, formular pedido em seu favor nos limites do Art. 79, desta Lei, desde que fundado nos mesmos fatos que constitui o objeto da controvérsia .
 
-**Parágrafo único** - o autor poderá responder o pedi- do do réu na própria audiência ou requerer a designação de nova data, que será desde logo fixada, para um dos dez dias seguintes cientes todos os presentes.
+**Parágrafo único** - o autor poderá responder o pedido do réu na própria audiência ou requerer a designação de nova data, que será desde logo fixada, para um dos dez dias seguintes cientes todos os presentes.
 
 ##### SEÇÃO X
 
 DAS PROVAS
 
-**Art. 32** - Todos os meios de provas moralmente le- gítimas, ainda que não especificada s em Lei, são hábeis para pr~ var a veracidade dos fatos alegados pela parte.
+**Art. 32** - Todos os meios de provas moralmente legítimas, ainda que não especificada s em Lei, são hábeis para pr~ var a veracidade dos fatos alegados pela parte.
 
-**Art. 33** - Todas as provas serão produzidas na au- diência de instrução e julgamento, ainda que não requerida pre- viamente, podendo o Juiz limitar ou excluir a que considerar ex- cessiva, impertinente ou protelatória .
+**Art. 33** - Todas as provas serão produzidas na audiência de instrução e julgamento, ainda que não requerida previamente, podendo o Juiz limitar ou excluir a que considerar excessiva, impertinente ou protelatória .
 
-**Art. 34** - AS têStêmunhas, ate o máximo de três pa- ra cada parte, comparecerão à audiência de instrução e julgamen~ to, levadas pela parte que a tenha arrolada, independente de in- timação ou mediante esta se assim for referido.
+**Art. 34** - AS têStêmunhas, ate o máximo de três para cada parte, comparecerão à audiência de instrução e julgamen~ to, levadas pela parte que a tenha arrolada, independente de intimação ou mediante esta se assim for referido.
 
 -9-
 
-**§ 19** - O requerimento para intimação de testemu- nhas sera apresentado à secretaria 48 horas antes da audiência, pelo menos.
+**§ 19** - O requerimento para intimação de testemunhas sera apresentado à secretaria 48 horas antes da audiência, pelo menos.
 
 **§ 29** - Não comparecendo a testemunha intimada, o Juiz poderá determinar a sua imediata condução, valendo-se, se necessário do concurso de força pública.
 
@@ -273,19 +273,19 @@ DAS PROVAS
 
 **Parágrafo único** - No curso da audiência, poderá o Juiz, de ofício ou a requerimento das partes, realizar inspeção em pessoas ou coisas ou determinar que o faça pessoa de conf ian- ça que lhe relatará informalmente o verificado.
 
-**Art. 36** - A prova oral não sera reduzida a escri- to, devendo a sentença referir, no essencial, os informes trazi- dos no depoimento.
+**Art. 36** - A prova oral não sera reduzida a escrito, devendo a sentença referir, no essencial, os informes trazi- dos no depoimento.
 
 ##### SEÇÃO XI
 
 DA SENTENÇA
 
-**Art. 37** - A sentença mencionará os elementos de convicção do Juiz, com breve resumo dos fatos relevantes ocorri- dos em audiência, dispensando o relatório.
+**Art. 37** - A sentença mencionará os elementos de convicção do Juiz, com breve resumo dos fatos relevantes ocorridos em audiência, dispensando o relatório.
 
-**Parágrafo único** Não se admitirá sentença conde- natória por quantia ilíquida, ainda que genérico o pedido.
+**Parágrafo único** Não se admitirá sentença condenatória por quantia ilíquida, ainda que genérico o pedido.
 
 **Art. 38** - ineficaz a sentença condenatória ~ na parte que exceder à alçada estabelecida nesta Lei.
 
-**Art. 39** - O árbitro que dirigir uma instrução pro- ferirá sua decisão e imediatamente a submeterá ao Juiz togado, que poderá homologá-la, proferir outra em substituição, ou antes de se manifestar, determinar a realização de ato• probatórtoo~ dispensáveis.
+**Art. 39** - O árbitro que dirigir uma instrução proferirá sua decisão e imediatamente a submeterá ao Juiz togado, que poderá homologá-la, proferir outra em substituição, ou antes de se manifestar, determinar a realização de ato• probatórtoo~ dispensáveis.
 
 -10-
 
@@ -293,7 +293,7 @@ DA SENTENÇA
 
 DOS RECURSOS
 
-**Art. 40** - Das decisõ es profer idas nos Juizad os es- peciai s, são cabíve is, os seguin tes recurso s:
+**Art. 40** - Das decisõ es profer idas nos Juizad os especiai s, são cabíve is, os seguin tes recurso s:
 
 a) Apelaç ão;
 
@@ -315,9 +315,9 @@ DA APELAÇÃO
 
 **§ 19** - O preparo será feito no ato da interpo sição do recurs o, sob pena de não ser recebid o.
 
-**§ 29** - Após o prepar o, a secret aria intimi rá o re- corrido para oferec er respos ta escrita no prazo de cinco dias.
+**§ 29** - Após o prepar o, a secret aria intimi rá o recorrido para oferec er respos ta escrita no prazo de cinco dias.
 
-**Art. 45** - O recurso terá soment e efeito devolu tivo podend o o Juiz dar-lhe o efeito suspen sivo, em casos excepc io- nais para evitar danos irrepar áveis para a parte.
+**Art. 45** - O recurso terá soment e efeito devolu tivo podend o o Juiz dar-lhe o efeito suspen sivo, em casos excepc ionais para evitar danos irrepar áveis para a parte.
 
 **Art. 46** - As partes poderi o requer er a transc rição da fita magnét ica que alude o parágr afo 39 do art. 10 des(\ Lei, corrend o por conta da requer ente a despes a respec tiva. ~
 
@@ -335,7 +335,7 @@ DOS EMBARGOS DE DECLARAÇÃO
 
 Parágraf o Único - Os erros materia is podem ser cor rigidos de ofício.
 
-**Art. 50** - Os embargo s de declarac ão serao opostos por escrito ou oralmen te, no prazo de dois dias, contado s da ci- ência do julgado.
+**Art. 50** - Os embargo s de declarac ão serao opostos por escrito ou oralmen te, no prazo de dois dias, contado s da ciência do julgado.
 
 **Art. 51** - Os embargo s de declarac ão quando opostos contra sentenç a, suspende o prazo para apelação .
 
@@ -345,7 +345,7 @@ DA EXTINÇÃO DO PROCESSO SEM JULGAMENTO DO MtRITO
 
 **Art. 52** - Extingu e-se o processo , alêm dos casos previsto s em Lei:
 
-19 - quando o autor deixar de compare cer a qual- quer audiênc ia do processo ; 29 - quando inadmis sível o procedim ento instituí do por esta Lei ou seu prossegu imento após a concilia ção; 39 - quando for reconhe cida a incompe tência terri- torial; 49 - quando eobrevi er oe impedim entoe previeto e ~
+19 - quando o autor deixar de compare cer a qualquer audiênc ia do processo ; 29 - quando inadmis sível o procedim ento instituí do por esta Lei ou seu prossegu imento após a concilia ção; 39 - quando for reconhe cida a incompe tência territorial; 49 - quando eobrevi er oe impedim entoe previeto e ~
 
 art. 15 desta Lei;
 
@@ -353,27 +353,27 @@ art. 15 desta Lei;
 
 59 - quando, falecido o autor, a habilitação depe~ der de sentença ou não se der no prazo de vinte dias; 69 - quando, falecido o réu, o autor nao promover a citação dos sucessores no prazo de vinte dias da ciência do fa to.
 
-**Parágrafo único** - A extinção do processo indepen- derá em qualquer hipótese, de prévia intimação pessoal das par- tes.
+**Parágrafo único** - A extinção do processo independerá em qualquer hipótese, de prévia intimação pessoal das partes.
 
 ##### SEÇÃO XIV
 
 DA EXECUÇÃO
 
-**Art. 53** - A execução da sentença processar-se -á no próprio juizado, aplicando-se , no que couber, o disposto no Có- digo de Processo Civil, com as seguintes alterações:
+**Art. 53** - A execução da sentença processar-se -á no próprio juizado, aplicando-se , no que couber, o disposto no Código de Processo Civil, com as seguintes alterações:
 
 a) as sentenças serão necessariame nte liquidas,co~ tendo a conversão em índice oficial do Governo, para efeito de atualização;
 
-b) os cálculos de conversão de índices, de honorá- rios, de juros e de outras parcelas, serão efetuadas por servi- dor judicial;
+b) os cálculos de conversão de índices, de honorários, de juros e de outras parcelas, serão efetuadas por servidor judicial;
 
-c) a intimação da sentença será feita sempre que possível, na própria audiência em que foi proferida, e nessa in- timação o vencido será instado a cumpri-la tão logo ocorra o trãnsito em julgado e advertido do efeito do descumprimen to;
+c) a intimação da sentença será feita sempre que possível, na própria audiência em que foi proferida, e nessa intimação o vencido será instado a cumpri-la tão logo ocorra o trãnsito em julgado e advertido do efeito do descumprimen to;
 
-d) não cumprida voluntariame nte a sentença transi- tada em julgado e tendo havido solicitação do interessado, que poderá ser verbal, proceder-se- á de logo, a execução, dispensada nova citação;
+d) não cumprida voluntariame nte a sentença transitada em julgado e tendo havido solicitação do interessado, que poderá ser verbal, proceder-se- á de logo, a execução, dispensada nova citação;
 
 e) nos casos de obrigação de entregar, de fazer,ou de nao fazer, o Juiz, na sentença ou na fase de execução, comi- nará multa diária, arbitrada de acordo com as condições econõmi- cas do devedor, para hipótese de inadimplemen to. Não cumprida a obrigação, o credor poderá requerer a elevação da multa ou a transformaçã o da condenação em perdas e danos, que o Juiz de ime diato arbitrará, seguindo a execução por quantia certa, incluída a multa vencida até ali. O Juiz também poderá impor multa para obrigação de dar, quando evidenciado a malícia do devedor no ex~ cução do julgado;
 
 -13-
 
-f) na obrigaçã o de fazer, o Juiz pode determi nar o cumprim ento por outrem, fixando o valor que o devedor deve depo- sitar para as despesa s, sob pena de multa diária;
+f) na obrigaçã o de fazer, o Juiz pode determi nar o cumprim ento por outrem, fixando o valor que o devedor deve depositar para as despesa s, sob pena de multa diária;
 
 g) na alienaçã o forçada dos bens, o Juiz deverá au torizar o devedor , o credor ou terceira pessoa idônea a tratar da alienaçã o dos bens penhora dos, a qual aperfeiç oará em juízo até a data fixada para praça ou leilão. Sendo o preço inferior ao da avaliaçã o, as partes serão ouvidas . Se o pagamen to não for à vista, será oferecid a caução idônea;
 
@@ -385,15 +385,15 @@ i) o devedor poderá oferece r defesa no prazo de cinco dias, contados da intima
 
 **Art. 54** - A execução de título extraju dicial, no valor de até vinte salários mínimos , obedece rá ao disposto no CPC, com as modifica ções introduz idas por esta Lei.
 
-**§ 19** - Efetuada a penhora , o devedor sera intima- do, no próprio mandado , para compare cer à audiênc ia de concilia - ção, quando poderá oferece r defesa por escrito ou verbal, obser- vado o disposto no art. 53, alínea I, desta Lei.
+**§ 19** - Efetuada a penhora , o devedor sera intimado, no próprio mandado , para compare cer à audiênc ia de concilia - ção, quando poderá oferece r defesa por escrito ou verbal, observado o disposto no art. 53, alínea I, desta Lei.
 
-**§ 29** - Na audiênc ia será buscado um meio mais ef i- caz e rápido para solução do litígio, se possíve l com dispensa de alienaçã o judicia l, devendo o Juiz propor, entre outras medi- das cabívei s, o pagamen to do débito a prazo ou a prestaçã o, da açao em pagamen to ou a imediata adjudica ção do bem penhorad o.
+**§ 29** - Na audiênc ia será buscado um meio mais ef i- caz e rápido para solução do litígio, se possíve l com dispensa de alienaçã o judicia l, devendo o Juiz propor, entre outras medidas cabívei s, o pagamen to do débito a prazo ou a prestaçã o, da açao em pagamen to ou a imediata adjudica ção do bem penhorad o.
 
 **§ 39** - Não apresen tada ou julgada improce dente a defesa, qualque r das partes poderá requere r ao Juiz a adoção urna das alternat ivas do parágraf o anterio r.
 
 -14-
 
-**§ 49** - Não encont rado o devedo r ou inexis tindo bens penhor áveis, o proces so será imedia tament e extint o, devol- vendo os docume ntos ao autor.
+**§ 49** - Não encont rado o devedo r ou inexis tindo bens penhor áveis, o proces so será imedia tament e extint o, devolvendo os docume ntos ao autor.
 
 ##### SEÇÃO XV
 
@@ -403,9 +403,9 @@ DAS DESPESAS
 
 Parágr afo único - O prepar o do recurso na forma do
 
-art. 44, parágr afo 19, desta Lei, compre enderá todas as despes as proces suais, inclus ive aquela s dispen sadas no primei ro grau de jurisdi ção, ressalv ada a hipóte se de Assist ência Judici ária Gra- tuita.
+art. 44, parágr afo 19, desta Lei, compre enderá todas as despes as proces suais, inclus ive aquela s dispen sadas no primei ro grau de jurisdi ção, ressalv ada a hipóte se de Assist ência Judici ária Gratuita.
 
-**Art. 56** - A sentenç a de primei ro grau não conden a- rá o vencid o em custas e honorá rios de advoga do, ressalv ado os casos de litigán cia de má fê. Em segund o grau, o recorr ente, ven cido pagará as custas e honorá rios de advoga do, que serão fixa- dos em 10% e 20% do valor da conden ação, ou, não havend o conde- nação, em valor arbitra do pela turma recurs a!.
+**Art. 56** - A sentenç a de primei ro grau não conden a- rá o vencid o em custas e honorá rios de advoga do, ressalv ado os casos de litigán cia de má fê. Em segund o grau, o recorr ente, ven cido pagará as custas e honorá rios de advoga do, que serão fixados em 10% e 20% do valor da conden ação, ou, não havend o condenação, em valor arbitra do pela turma recurs a!.
 
 Parágr afo único - Na execuç ao não serao contad as custas , salvo quando :
 
@@ -413,7 +413,7 @@ a) reconh ecida a litigân cia de ma fé;
 
 b) improc edente a defesa ;
 
-c) tratar- se de execuç ão de sentenç a que tenha si- do objeto de recurso improv ido do devedo r.
+c) tratar-se de execuç ão de sentenç a que tenha sido objeto de recurso improv ido do devedo r.
 
 #### CAPÍTULO II
 
@@ -433,7 +433,7 @@ I - Juiz de Direito;
 
 II - Juízes não togados.
 
-**§ 19** - Poderão funcionar no juizado tantas unida- des jurisdicionais quantas necessárias à boa e rápida prestação.
+**§ 19** - Poderão funcionar no juizado tantas unidades jurisdicionais quantas necessárias à boa e rápida prestação.
 
 **§ 29** - As unidades jurisdicionais serão sempre pr~
 
@@ -457,31 +457,31 @@ III - as contravenções.
 
 DO PROCEDIMENTO DOS JUIZADOS ESPECIAIS CRIMINAIS
 
-**Art. 60** - A autoridade policial, dispensado o in- quérito, lavrará boletim circunstanciado da ocorrência, que deve rã conter, se possível: exame pericial: auto de apreensão dos instrumentos e de todos os objetos que tiverem relação com o f a- to: todas as provas que servirem para esclarecimento dos fatos e suas circunstâncias.
+**Art. 60** - A autoridade policial, dispensado o inquérito, lavrará boletim circunstanciado da ocorrência, que deve rã conter, se possível: exame pericial: auto de apreensão dos instrumentos e de todos os objetos que tiverem relação com o f a- to: todas as provas que servirem para esclarecimento dos fatos e suas circunstâncias.
 
 **§ 19** - Em seguida, tais peças serao autuadas e en caminhadas ao Juizado Especial.
 
 -16-
 
-**§ 29** - No Juizado , recebend o os elemento s coligi- dos pela autorida de policia l, o Ministé rio Público oferece rá de- núncia oral lavrada por termo na Secreta ria, ou requere rá o ar- quivame nto.
+**§ 29** - No Juizado , recebend o os elemento s coligi- dos pela autorida de policia l, o Ministé rio Público oferece rá denúncia oral lavrada por termo na Secreta ria, ou requere rá o ar- quivame nto.
 
 **§ 39** - Se insufici entes os elemento s apresen tados, o Ministé rio Público poderá requere r ao Juiz prazo de até quinze dias para colher provas, prorrogá vel por outro tanto. Esgotado esse tempo, deverá manifes tar-se pela denúncia ou pelo arquiva - mento.
 
-**§ 49** - Oferecid a a denúnci a, o Juiz, ao recebê- la:
+**§ 49** - Oferecid a a denúnci a, o Juiz, ao recebê-la:
 
 19 ordenará a citação do réu;
 
-29 deferirá as provas que devam ser produzid as em audiênc ia de instruçã o e julgame nto, ordenand o, se for o ca- so, a realizaç ão de exames pericia is; 39 - designa rá data para a audiênc ia de instruçã o e julgame nto para um dos próximo s cinco dias.
+29 deferirá as provas que devam ser produzid as em audiênc ia de instruçã o e julgame nto, ordenand o, se for o caso, a realizaç ão de exames pericia is; 39 - designa rá data para a audiênc ia de instruçã o e julgame nto para um dos próximo s cinco dias.
 
-**Art. 61** - A citação do réu será feita por mandado , onde sera cientificado, também, da data da audiênc ia de instru- çao e julgamen to e do seu direito de constitu ir advogado e arro- lar até três testemun has.
+**Art. 61** - A citação do réu será feita por mandado , onde sera cientificado, também, da data da audiênc ia de instru- çao e julgamen to e do seu direito de constitu ir advogado e arrolar até três testemun has.
 
-**§ 19** - O rol de testemun has deve ser deposita do em Juizo, até 48 horas antes da audiênc ia, sob pena de somente se- rem ouvidas se levadas pela parte que as tenha arrolado .
+**§ 19** - O rol de testemun has deve ser deposita do em Juizo, até 48 horas antes da audiênc ia, sob pena de somente serem ouvidas se levadas pela parte que as tenha arrolado .
 
-**§ 29** - o acusado , quando presente à audiênc ia, po- derá desisti r da produção de provas. Com a concord áncia do Minis tério Público , prosseg uir-se-á de imediato corno determin ado no artigo seguinte , itens 59 e 69.
+**§ 29** - o acusado , quando presente à audiênc ia, poderá desisti r da produção de provas. Com a concord áncia do Minis tério Público , prosseg uir-se-á de imediato corno determin ado no artigo seguinte , itens 59 e 69.
 
 **Art. 62** - Na audiênc ia de instruçã o e julgame nto, sera obedecid a a seguinte ordem:
 
-19 - interrog atório do réu; 29 defesa oral em 10 minutos , pelo advogado cons tituido ou dativo; 39 - inquiriç ão de testemun has arrolada s pelo Mi- nistério Público ; 49 - inquiriç ão das testemun has arrolada s pela de- fesa;
+19 - interrog atório do réu; 29 defesa oral em 10 minutos , pelo advogado cons tituido ou dativo; 39 - inquiriç ão de testemun has arrolada s pelo Ministério Público ; 49 - inquiriç ão das testemun has arrolada s pela defesa;
 
 -17-
 
@@ -489,7 +489,7 @@ DO PROCEDIMENTO DOS JUIZADOS ESPECIAIS CRIMINAIS
 
 **§ 19** - O laudo dos exames , vistor ias, levanta mento topogr áfico, além de outros elemen tos de provas , poderã o ser a- presen tados até antes dos debate s.
 
-**§ 29** - As testem unhas, porven tura ouvida s na esfe- ra polici al, soment e serão novame nte inquir idas se o Minist ério Público ou a defesa afirmar em indispe nsávei s para o perfei to es- clareci mento dos fatos.
+**§ 29** - As testem unhas, porven tura ouvida s na esfera polici al, soment e serão novame nte inquir idas se o Minist ério Público ou a defesa afirmar em indispe nsávei s para o perfei to es- clareci mento dos fatos.
 
 **Art. 63** - O ocorrid o nas audiên cias será regist ra- do pelo Escrivã o em termo resumi do, onde consta rão a denúnc ia, a súmula das declara ções das pessoa s ouvida s e dos debate s, a fun- dament ação da sentenç a e a decisã o.
 
@@ -501,7 +501,7 @@ Parágr afo único - Poderã o ser usados serviço s de gravaç ão de som, de i
 
 DOS RECURSOS
 
-**Art. 65** - Dos atos profer idos ao proced imento cri- minal sumarís simo caberá :
+**Art. 65** - Dos atos profer idos ao proced imento criminal sumarís simo caberá :
 
 I apelaç ão; II agravo retido ;
 
@@ -535,7 +535,7 @@ DOS EMBARGOS DE DECLARAÇÃO
 
 DOS EMBARGOS DE DIVERG~NCIA
 
-**Art. 69** - Cabem embarg os de diverg ência, ao Tribu- nal de Justiç a, no prazo de cinco dias, com efeito suspen sivo, dos julgam entos que divergi rem da jurispr udênci a do próprio Tri- bunal ou de decisõ es de outra Turma Recurs al do Juizad o.
+**Art. 69** - Cabem embarg os de diverg ência, ao Tribunal de Justiç a, no prazo de cinco dias, com efeito suspen sivo, dos julgam entos que divergi rem da jurispr udênci a do próprio Tribunal ou de decisõ es de outra Turma Recurs al do Juizad o.
 
 ##### SEÇÃO V
 
@@ -545,7 +545,7 @@ DO ARBITRAMENTO DO VALOR DO DANO
 
 -19-
 
-Parágrafo Onico - Para a execução civil, serao en- tregues ao credor, sem ônus, cópia autenticada da sentença, acom panhada do arbitramento do valor dos danos e certidão do seu trânsito em julgado.
+Parágrafo Onico - Para a execução civil, serao entregues ao credor, sem ônus, cópia autenticada da sentença, acom panhada do arbitramento do valor dos danos e certidão do seu trânsito em julgado.
 
 ##### SEÇÃO VI
 
@@ -557,17 +557,17 @@ DA EXECUÇÃO
 
 DA TRANSAÇÃO
 
-**Art. 72** - Poderá haver transação sobre a punibili- dade nos crimes referidos no art. 59.
+**Art. 72** - Poderá haver transação sobre a punibilidade nos crimes referidos no art. 59.
 
-**Art. 73** - O reu primário terá suspensa a punibili- dade pela sentença que homologar a transação, desde que aceite e se comprometa ao cumprimento de uma das seguintes condições, de- terminadas pelo Juiz:
+**Art. 73** - O reu primário terá suspensa a punibilidade pela sentença que homologar a transação, desde que aceite e se comprometa ao cumprimento de uma das seguintes condições, determinadas pelo Juiz:
 
 I - reparaçao do dano direto decorrente de infra- çao;
 
 II - prestação de serviços à comunidade; III interdição temporária de direitos.
 
-**§ 19** - Para estabelecer as condições o Juiz ouvirá o Ministério Público e o ofendido, ou seu representante, e leva- rá em conta as circunstâncias da infração e as condições pesso- ais do indiciado ou acusado.
+**§ 19** - Para estabelecer as condições o Juiz ouvirá o Ministério Público e o ofendido, ou seu representante, e levará em conta as circunstâncias da infração e as condições pessoais do indiciado ou acusado.
 
-**§ 29** - Verificando o descumprimento das condições aceitas, o Juiz, de ofício ou a requerimento das partes determi- nará o reinício da tramitação do processo. Essa decisão inter- romperá a prescrição.
+**§ 29** - Verificando o descumprimento das condições aceitas, o Juiz, de ofício ou a requerimento das partes determinará o reinício da tramitação do processo. Essa decisão interromperá a prescrição.
 
 **§ 39** - Ao reu que vier a ser condenado depois descumprir condição, aceita:
 
@@ -577,7 +577,7 @@ a) a pena sera aumentada de metade;
 
 b) não será substituíds, apesar de cabível, a pena privativa de liberdade pela de multa.
 
-**§ 49** - Cumpridas as condições, o Juiz decretará ex- tinta a punibilidade .
+**§ 49** - Cumpridas as condições, o Juiz decretará extinta a punibilidade .
 
 **Art. 74** - O Juiz proporá a transação às partes na instalação das audiências e antes de proferir a sentença.
 
@@ -591,7 +591,7 @@ DA COMPOSIÇÃO
 
 **Art. 75** - Cada Turma Recursal, Cível ou Criminal,s~ ra composta de três juízes togados, em exercício no primeiro grau de jurisdição, reunidos na sede do juizado.
 
-**§ 19** - Por ato do Presidente do Tribunal de Justiça e escolha do Conselho de Magistratura , serão designados os compo- nentes das Turmas Recursais e três suplentes.
+**§ 19** - Por ato do Presidente do Tribunal de Justiça e escolha do Conselho de Magistratura , serão designados os componentes das Turmas Recursais e três suplentes.
 
 **§ 29** - A Turma Recursal será presidida pelo Juiz mais antigo dentre os seus componentes.
 
@@ -613,23 +613,23 @@ DA COMPET~NCIA DAS TURMAS RECURSAIS CRIMINAIS
 
 DAS DISPOSIÇÕES GERAIS
 
-**Art. 78** - O acordo extrajudicial, de qualquer natu- reza ou valor, poderá ser homologado, no Juizado Especial, inde- pendentemente de termo, valendo a sentença como título executivo judicial.
+**Art. 78** - O acordo extrajudicial, de qualquer natureza ou valor, poderá ser homologado, no Juizado Especial, independentemente de termo, valendo a sentença como título executivo judicial.
 
-Parágrafo Onico - Valerá como título executivo ex- trajudicial o acordo celebrado pelas partes, por instrumento ins- crito, referendado pelo órgão competente do Ministério Público.
+Parágrafo Onico - Valerá como título executivo extrajudicial o acordo celebrado pelas partes, por instrumento inscrito, referendado pelo órgão competente do Ministério Público.
 
-**Art. 79** - As normas de execução judiciária regula- mentares poderão estender a conciliação previstas nos arts. 23 e 24, as causas não abrangidas nesta Lei.
+**Art. 79** - As normas de execução judiciária regulamentares poderão estender a conciliação previstas nos arts. 23 e 24, as causas não abrangidas nesta Lei.
 
-**Art. 80** - Não se admitirá ação rescisória nas cau- sas sujeitas ao procedimento instituído nesta Lei.
+**Art. 80** - Não se admitirá ação rescisória nas causas sujeitas ao procedimento instituído nesta Lei.
 
-**Art. 81** - Normas complementares à presente Lei se- rao editadas pelo Tribunal de Justiça, sobre proposta do Conselho da Magistratura.
+**Art. 81** - Normas complementares à presente Lei serao editadas pelo Tribunal de Justiça, sobre proposta do Conselho da Magistratura.
 
 **Art. 82** - Os serviços de cartórios poderão ser pre~
 
 tados e as audiências realizadas fora da sede do juizado, em bair ros ou cidades circunvizinhas, ocupando instalação do forum ou de outros prédios públicos.
 
-**Art. 83** - Os juizados especiais, cíveis e crimi- nais, serão instalados, inicialmente, nas Comarcas de Terceira e Segunda Entrâncias.
+**Art. 83** - Os juizados especiais, cíveis e criminais, serão instalados, inicialmente, nas Comarcas de Terceira e Segunda Entrâncias.
 
-**§ 19** - A instalação nas Comarcas da Capital e de Campina Grande dar-se-á em até sessenta dias da publicação desta Lei, e nas demais ficará a cargo de Resolução do Conselho da Ma- gistratura.
+**§ 19** - A instalação nas Comarcas da Capital e de Campina Grande dar-se-á em até sessenta dias da publicação desta Lei, e nas demais ficará a cargo de Resolução do Conselho da Magistratura.
 
 **§ 29** - O Conselho da Magistratura poderá estender a instalação dos juizados especiais às Comarcas de Primeira Entrâ eia, por Resolução própria, considerando previamente as dades de cada uma.
 
@@ -647,7 +647,7 @@ a - dois (02) de Juiz de Direito, Símbolo PJ-3; b - dois (02) encargos de repre
 
 III - de 2~ Entrãncia :
 
-a - sessenta (60) de Juiz de Direito, Símbolo PJ-2; b - trinta (30) encargos de representa ção,Símbo lo APJ-2; e - sessenta (60) encargos de representa ção, Sím- bolo CPJ-2; d - trinta (30) de escrivão, Símbolo STJ-2-101 ; e - noventa (90) de escrevent e, Símbolo STAE-2- 202; f - noventa (90) de Oficial de Justiça, Símbolo STAE-2-20 2.
+a - sessenta (60) de Juiz de Direito, Símbolo PJ-2; b - trinta (30) encargos de representa ção,Símbo lo APJ-2; e - sessenta (60) encargos de representa ção, Símbolo CPJ-2; d - trinta (30) de escrivão, Símbolo STJ-2-101 ; e - noventa (90) de escrevent e, Símbolo STAE-2- 202; f - noventa (90) de Oficial de Justiça, Símbolo STAE-2-20 2.
 
 **§ 19** - Os cargos referidos no inciso anterior serão distribuíd os definitiva mente pelas diversas Comarcas de 2~ Entrân eia, à medida da instalação de cada juizado especial, por Res ção do Conselho de Magistrat ura.
 

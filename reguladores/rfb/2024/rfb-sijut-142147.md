@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142147
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142147/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142147"
-sha256_texto: "825fd457ac85379a7aeb326a209fe0f7d96c95e8b8bc427fc67b0af3bdef2d26"
+sha256_texto: "5f2ddb24bfb8abbe417f484e960f1b237bd7fa2c00227b722c0f17113ad0cb0a"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 292, de 17 de dezembro de 2024
@@ -235,7 +235,7 @@ a) Novamente, de forma essencial à presente análise e à conclusão de que se
 
 tratam de a5vos diversos com consequente caracterização de mutação patrimonial na montagem de ADRs, verifica-se que a convergência de valores entre o preço de mercado dos ADRs (em USD) e o valor de mercado do lote de ações correspondentes (lastro) negociado no âmbito da B3 (em R$) depende de mecanismo de arbitragem entre ambos os a5vos, a par5r do comportamento de ambos os mercados, envolvendo tal arbitragem, ainda, a necessária observação da taxa cambial vigente, o que demonstra, de forma cabal, que se está diante de dois a5vos dis5ntos, e não de um “mesmo a5vo”, conforme quer fazer crer a Consulente.
 
-b) Ainda, na hipótese de valorização das ações entre o momento de sua aquisição originária e o momento da montagem da ADRs em questão (como se assume ser o caso, a par5r da Consulta da recorrente), cediço que tal valor aproximadamente coincidente (o valor das ações de5das e do lote de ADRs a serem montados – estes novos a5vos) abrange um acréscimo patrimonial em relação ao custo originário das ações de3das que darão lastro à emissão dos respec5vos ADRs, com tal acréscimo patrimonial, nunca antes oferecido à tributação, tornando- se defini3vo quando do desaparecimento de tais ações do patrimônio, a fim de serem subs3tuídas por a3vo diverso (lote de ADRs).
+b) Ainda, na hipótese de valorização das ações entre o momento de sua aquisição originária e o momento da montagem da ADRs em questão (como se assume ser o caso, a par5r da Consulta da recorrente), cediço que tal valor aproximadamente coincidente (o valor das ações de5das e do lote de ADRs a serem montados – estes novos a5vos) abrange um acréscimo patrimonial em relação ao custo originário das ações de3das que darão lastro à emissão dos respec5vos ADRs, com tal acréscimo patrimonial, nunca antes oferecido à tributação, tornando-se defini3vo quando do desaparecimento de tais ações do patrimônio, a fim de serem subs3tuídas por a3vo diverso (lote de ADRs).
 
 c) A par5r do exposto, entende esta Coordenação que, diante de tal hipótese (desaparecimento das ações para surgimento de ADRs a par5r do depósito das ações), resta configurada modalidade de alienação das referidas ações e, assim, hipótese de realização do citado acréscimo patrimonial, com ocorrência do fato gerador do Imposto sobre a Renda, na forma estabelecida pelo art. 43 do Código Tributário Nacional. Resumidamente, entende-se que, no momento de tal desaparecimento das ações do patrimônio da inves5dora não residente, para fins de surgimento subsequente dos ADRs (na mesma data de montagem), resta caracterizada a disponibilidade econômica e jurídica, para a inves5dora, da variação posi5va entre o valor das ações
 

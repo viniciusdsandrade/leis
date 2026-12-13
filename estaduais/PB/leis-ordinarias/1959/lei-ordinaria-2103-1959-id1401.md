@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 59 LEl N. 2.103 de 8 de Maio Autoriza o Govêrno do Tutado e construir un Fôsto de Higiene, na cidade de Be lém e dá outras providênci- ₴S •
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreto e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreto e eu sanciono a seguinte Lei:
 
 **Art. 18** - Pica o Govêrno do Estado autorizado a abrir pela Secreteria de Saúde e Assistência Social o crédito especial de Cf 400.000,00 (quatrocentos mil cruzeiros), destinado à construção de um Pôsto de Migiene, na cidade de Belém, neste Tatudo.
 

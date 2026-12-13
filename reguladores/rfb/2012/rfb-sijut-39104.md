@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/39104/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/39104/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "39104"
-sha256_texto: "87798417a1f894a22eb1a0b450b12433736d73bc1d9abfdd1230981e95d703f5"
+sha256_texto: "f258ccb55e503ba88f47111c88387cf006fd8ae513cf89fac887c72534f7b007"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 272, de 13 de dezembro de 2012
@@ -27,9 +27,9 @@ O SECRETÁRIO EXECUTIVO DO MINISTÉRIO DA FAZENDA, no uso de suas atribuições 
 
 **Parágrafo único.** O Sistema de Comunicação Visual será objeto de regulamento específico, aprovado pelo Subsecretário de Planejamento, Orçamento e Administração, e ficará disponível, na rede informatizada interna do MF (http://www.fazendanet/), a todas as unidades da Administração Pública Federal direta integrantes da estrutura regimental fazendária.
 
-**Art. 2º** A gestão do Sistema de Comunicação Visual, de responsabilidade da Subsecretaria de Planejamento, Orçamento e Administração, em especial quanto à aplicação do disposto no regulamento, fica a cargo de suas unidades administrativas descentra-lizadas, nos Estados e no Distrito Federal, as Superintendências de Administração do Ministério da Fazenda.
+**Art. 2º** A gestão do Sistema de Comunicação Visual, de responsabilidade da Subsecretaria de Planejamento, Orçamento e Administração, em especial quanto à aplicação do disposto no regulamento, fica a cargo de suas unidades administrativas descentralizadas, nos Estados e no Distrito Federal, as Superintendências de Administração do Ministério da Fazenda.
 
-**Parágrafo único.** As unidades administrativas centrais da Subsecretaria de Planejamento, Orçamento e Administração, notadamente as Coordenações-Gerais de Recursos Logísticos e de Tecnologia da Informação, prestarão apoio técnico-administrativo às uni-dades descentralizadas, nos aspectos relativos às respectivas competências institucionais, em particular quanto à solução de dúvidas porventura surgidas e orientações eventualmente necessárias.
+**Parágrafo único.** As unidades administrativas centrais da Subsecretaria de Planejamento, Orçamento e Administração, notadamente as Coordenações-Gerais de Recursos Logísticos e de Tecnologia da Informação, prestarão apoio técnico-administrativo às unidades descentralizadas, nos aspectos relativos às respectivas competências institucionais, em particular quanto à solução de dúvidas porventura surgidas e orientações eventualmente necessárias.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação.
 

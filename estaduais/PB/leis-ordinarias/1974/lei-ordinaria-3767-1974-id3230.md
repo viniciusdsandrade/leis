@@ -19,7 +19,7 @@ SPE ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb,
 
 LEI N.° 8767, DE 05 DE DEZEMERO DE 19 7ª Que recontace de DMH- dade Pública o FRENAOR ANO PERSOA - AMICOLC, DeLadO DAR ta Capital, à Au. Vasco de Ga - ma, ai 900 - em Jaguaribe.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 19** - Fica recentacido de UNIdade Pública o PRO- NAOS JOAO PERSOA - AMORC, madlado Desta Cepttal, à AV. Vasco de Cleme, n° 900, em Jaguaribe. Art. a1 - Esta Lal entrarí em vigor na data de ma po- blicação, revogadas as disposições em contrário. Paço da Assembléta Legislativa do Estado da Peralha, era Joño Pensos, 28 de novembro de 187% radil 1 TARI
 

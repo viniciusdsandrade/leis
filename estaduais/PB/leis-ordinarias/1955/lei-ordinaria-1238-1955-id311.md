@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 55
 
-LEI N.1.238, de 25 de julho Autoriza a abertura de cré- dito especial para fins que especifica.
+LEI N.1.238, de 25 de julho Autoriza a abertura de crédito especial para fins que especifica.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -27,7 +27,7 @@ a) construção de cadeias públicas: ($ 2.500.000,00
 
 b) construção de postos fiscais:.. 700.000,00
 
-c) construção, conclusão e equipa- mento de unidades escolares ... 4.500.000,00
+c) construção, conclusão e equipamento de unidades escolares ... 4.500.000,00
 
 d) conclusão das obras do abasteci mento d'água de Mamanguape .... 470.000,00
 

@@ -29,7 +29,7 @@ Art. I' O art. 33 da Constituição do Estado de Roraima passa a vigoram'acresci
 
 $ 4' São direitos institucionais da AssemblleiaLegislativa do Estado de Roraima:
 
-1 - autonomia administrativa, entendida como o direito de organizar sua própria estruturaadministrativa,incluindo a criação e ft=lncionamento de órgãos intemos, a criação de cargos, a fixação das respectivas remuneraç(Eles,a realização de concurso para o provimento de vagas, os ato!; de provimento de cargo público e a administração do quadro de pessoal, a instituição e condução de processos licitatóri-os, a celebração de contratos, convênios, acordos e termos de cooperação técnica, a publicação de seus ates e a prática de atos administrativos em geral;
+1 - autonomia administrativa, entendida como o direito de organizar sua própria estruturaadministrativa,incluindo a criação e ft=lncionamento de órgãos intemos, a criação de cargos, a fixação das respectivas remuneraç(Eles,a realização de concurso para o provimento de vagas, os ato!; de provimento de cargo público e a administração do quadro de pessoal, a instituição e condução de processos licitatórios, a celebração de contratos, convênios, acordos e termos de cooperação técnica, a publicação de seus ates e a prática de atos administrativos em geral;
 
 11 - autonomia financeira, considerada a capacidade de gerir seu próprio orçamento, conforme estabelecido pela Constituição Federal, por esta Constituir)ão, e pelas leis federais e estaduais;
 
@@ -79,7 +79,7 @@ lgihU ASSEUBLEn LEGISLATIVA DO ESTADO DU RORAÍMA 0:il Rom;==.a
 
 mediante solicitação do interessado e o fato questionado tenha ocorrido no exercício de suas atribuições constitucionais, legais ou regulamentares, devendo o lequerime:nto demonstrar a existência de interesse público." (NR)
 
-Art 3' Esta emenda constitucional entra em vigor na data de sua publi-cação.
+Art 3' Esta emenda constitucional entra em vigor na data de sua publicação.
 
 Palácio Antânio Augusto Martins, 20 de agosto de 2025
 

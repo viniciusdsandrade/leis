@@ -57,7 +57,7 @@ b) animal silvestre nativo como todo animal pertencente a espécie nativa, migra
 
 **Art. 3º** Em qualquer atividade escolar que envolva a presença de animais, sejam eles domésticos ou silvestres, as seguintes condições deverão ser atendidas:
 
-I – garantia de que o manejo não cause estresse, sofrimento, desconforto ou maus- tratos aos animais, respeitando suas necessidades naturais de alimentação, descanso e comportamento;
+I – garantia de que o manejo não cause estresse, sofrimento, desconforto ou maus-tratos aos animais, respeitando suas necessidades naturais de alimentação, descanso e comportamento;
 
 II – proibição do uso de produtos químicos, como tinturas, laquês, ou outros que possam causar danos à saúde dos animais; e
 

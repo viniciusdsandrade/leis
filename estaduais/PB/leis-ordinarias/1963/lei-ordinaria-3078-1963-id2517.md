@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.078 , de 19 de de 19 63 Setembro Autoriza o Go vêrno do Estado a conceder au xílio Rêde Feminina de Com bate ao Câncer, em João Pes- soa.
+LEI N.° 3.078 , de 19 de de 19 63 Setembro Autoriza o Go vêrno do Estado a conceder au xílio Rêde Feminina de Com bate ao Câncer, em João Pessoa.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo dacreta e eu sanciono a seguinte Lei :
 

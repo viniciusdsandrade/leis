@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.brejodopiaui.pi.leg.br/norma/260"
 fonte_texto: "https://sapl.brejodopiaui.pi.leg.br/media/sapl/public/normajuridica/2025/260/lei_organica.pdf"
 sha256_fonte: "405608dc679ef1a3133b4e1e37384732189404f9b5d27683b7bad8e22ddf6999"
-sha256_texto: "c8b7c1d2d70a5a0c05e73e5b52ee545deded63c5de990d6744daed0b33d596e3"
+sha256_texto: "d5137baedfdffabc71b8e765c3b74f9018f65b34a02be80138dc8cf3344bb1d9"
 baixado_em: "2026-10-15"
 ---
 
@@ -1163,7 +1163,7 @@ IV – o orçamento da seguridade social, abrangendo todas as entidades e órgã
 
 **Art. 91.** São vedados:
 
-I – a inclusão de dispositivos estranhos à previsão da receita e à fixação da despesa, excluindo- se as autorizações para abertura de créditos adicionais suplementares e contratações de operações de crédito de qualquer natureza e objetivo;
+I – a inclusão de dispositivos estranhos à previsão da receita e à fixação da despesa, excluindo-se as autorizações para abertura de créditos adicionais suplementares e contratações de operações de crédito de qualquer natureza e objetivo;
 
 II – o início de programas ou projetos não incluídos na lei orçamentária anual;
 
@@ -1543,7 +1543,7 @@ III - protegerá, por todos os meios ao seu alcance, obras, objetos, documentos 
 
 **Art. 153.** O Município incentivará o lazer, como forma de promoção social.
 
-**Art. 154.** O Município procederá, anualmente, ao censo escolar do ensino fundamental e da pré- escola, e fará a chamada dos educandos.
+**Art. 154.** O Município procederá, anualmente, ao censo escolar do ensino fundamental e da pré-escola, e fará a chamada dos educandos.
 
 #### CAPÍTULO V DA POLÍTICA AGRÍCOLA, DA PECUÁRIA E DE ABASTECIMENTO
 

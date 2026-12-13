@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.276, de 15 de setembro de 19 55. Reconhece de ut1l.1 lade pública o Ginasio e Escola Normal Santa Ri- ta, da cidade de Areia.
+LEI N. 1.276, de 15 de setembro de 19 55. Reconhece de ut1l.1 lade pública o Ginasio e Escola Normal Santa Rita, da cidade de Areia.
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

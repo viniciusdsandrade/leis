@@ -21,7 +21,7 @@ LEI N.° 2,873 , de 20 de j u 1 h o de 19 62 Autoriza abertura de crédito espec
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Para a construção de um Posto de Hi giene, no Município de São Bento, fica o Govêrno do Estado auto- rizado a abrir, pela Secretaria da Viação e Obras Públicas, crédito especial até ($ 300.000,00 (trezentos mil cruzeiros), no corrente exercício.
+**Art. 12** - Para a construção de um Posto de Hi giene, no Município de São Bento, fica o Govêrno do Estado autorizado a abrir, pela Secretaria da Viação e Obras Públicas, crédito especial até ($ 300.000,00 (trezentos mil cruzeiros), no corrente exercício.
 
 **Art. 22** - Revogadas as disposições em contrá - rio, esta lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em 74e da Proclamação da Repúbl1 João Pessoa, 20 de julho de 1962; ca • Veda
 

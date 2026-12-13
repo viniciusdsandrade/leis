@@ -17,21 +17,21 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR N°18 DE 21 DE JUNHO DE 199€ Dispõe sobre a criação de cargos de Procurador de Justiça e dá outras providências. PUBLICADO 0.01 :: 121 25/06 Sou Set 1996
 
-O Governador do Estado do Piaui, FAÇO saber que a Assembléia Legislativa do Esta- do do Piauí estatui e eu sanciono a seguinte Lei:
+O Governador do Estado do Piaui, FAÇO saber que a Assembléia Legislativa do Estado do Piauí estatui e eu sanciono a seguinte Lei:
 
 **Art. 19** - Ficam criados no Ministério Público do Estajo, no segundo grau de jurisdição, cinco (05) cargos de Procurador de Justiça.
 
-**Art. 29** - As despesas decorrentes desta Lei cor- rerão por conta das dotações orçamentárias do Ministério Público do Es- tado.
+**Art. 29** - As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias do Ministério Público do Estado.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário. PALACIO DE KARNAK, em Teresina (PI), 2l de JuulLO de 1996. Foram GOVERNADOR DO ESTADO
 
 LE COMPLEMENTAR N°1B DE 21 DE JUNHO DE 199€ Dispõe sobre a criação de cargos de Procurador de Justiça e dá outras providências. PUBLICADO : = 121: 25/06 D. Of 1996
 
-O Governador do Estado do Piaui, FAÇO saber que a Assembléia Legislativa do Esta- do do Piauí estatui e eu sanciono a seguinte Lei:
+O Governador do Estado do Piaui, FAÇO saber que a Assembléia Legislativa do Estado do Piauí estatui e eu sanciono a seguinte Lei:
 
 **Art. 19** - Ficam criados no Ministério Público do Estajo, no segundo grau de jurisdição, cinco (05) cargos de Procurador de Justiça.
 
-**Art. 29** - As despesas decorrentes desta Lei cor- rerão por conta das dotações orçamentárias do Ministério Público do Es- tado.
+**Art. 29** - As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias do Ministério Público do Estado.
 
 **Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogando-se as disposições em contrário. PALÁCIO DE KARNAR, em Teresina (PI), 21 de Juulo de 1996. GOVERNADOR DO ESTADO
 
@@ -51,7 +51,7 @@ VI - manifestar-se, por qualquer meio de comunicação, sobre assun- substituíd
 
 VII — empregar em despacho, promoção, informação ou peça pro-
 
-**§ 3º** - (is critérios de substituição estabelecidos neste artigo pode- rão, todavia, no interesse ou necessidade do serviço, ser alterados pelo cessual, expressão ou termo desrespeitoso à Justiça, ao Ministério Público Procurador Geral de Justiça, mediante designação de outro membro do e às autoridades constituídas. Ministério Público até ulterior deliberação.
+**§ 3º** - (is critérios de substituição estabelecidos neste artigo poderão, todavia, no interesse ou necessidade do serviço, ser alterados pelo cessual, expressão ou termo desrespeitoso à Justiça, ao Ministério Público Procurador Geral de Justiça, mediante designação de outro membro do e às autoridades constituídas. Ministério Público até ulterior deliberação.
 
 **Parágrafo único** — Não constituem acumulação, para os efeitos do inciso IV, as atividades exercidas em organismos estatais e afetos à área
 
@@ -65,7 +65,7 @@ VII — empregar em despacho, promoção, informação ou peça pro-
 
 **Art. 84** - Os vencimentos dos membros do Ministério Público serão Geral de Justiça, 25% (vinte e cinco por cento) ao Subprocurador Geral de fixados em nível condizente com a relevância da função e de forma a Justiça, ao Chefe de Gabinete e ao Corregedor Geral do Ministério Público, compensar todas as vedações e incompatibilidades específicas que lhes 20% (vinte por cento) ao Secretário Geral do Ministério Público, Assesso- são impostas. res, ao Coordenador dos Centros de Apoio Operacional, do Centro de
 
-**§ 1º** — A remuneração dos membros do Ministério Público observará Estudos e Aperfeiçoamento Funcional, Coordenador das Procuradorias e Promotorias de Justiça e ao Coordenador do DECOM. como limite máximo, os valores percebidos como remuneração pelos mem- bros do Poder Judiciário local, ressalvadas as vantagens de caráter pes- soal e em razão do exercício de cargo ou função temporária.
+**§ 1º** — A remuneração dos membros do Ministério Público observará Estudos e Aperfeiçoamento Funcional, Coordenador das Procuradorias e Promotorias de Justiça e ao Coordenador do DECOM. como limite máximo, os valores percebidos como remuneração pelos membros do Poder Judiciário local, ressalvadas as vantagens de caráter pessoal e em razão do exercício de cargo ou função temporária.
 
 ##### SEÇÃO I
 
@@ -83,7 +83,7 @@ SEÇÃO ||
 
 **Art. 86** — Na Comarca da Capital, os Promotores se substituirão nas avos) dos vencimentos do cargo, se o deslocamento se der dentro ou fora do Estado, respectivamente, para atender às despesas de locomoção, férias, licenças, faltas ou impedimentos, na ordem da numeração, cabendo alimentação e pousada. ao primeiro substituir o último, ao segundo o primeiro, e sucessivamente,
 
-disposto no ar. pavagrato paragrato ponciso , aiaia e, da constitui Federal; to pertinente a seu oficio, salvo quando autorizado pelo Procurador Geral salvo uma de magistério; de Justiça; inciso IV, as atividades exercidas em organismos estatais e afetos à área cessual, expressão ou termo desrespeitoso a Justiça, ao Ministério Público e às autoridades constituidas. cício de cargos de confiança na sua administração e nos órgãos auxiliares. de atuação do Ministério Público, em Centro de Estudos e Aperfeiçoamento do Ministério Público, em entidades de representação de classe e o exer- fixados em nível condizente com a relevância da função e de forma a são impostas. compensar todas as vedações e incompatibilidades especificas que lhes como limite máximo, os valores percebidos como remuneração pelos mem- bros do Poder Judiciário local, ressalvadas as vantagens de caráter pes- soal e em razão do exercício de cargo ou função temporária. fixados com diferença não excedente a 10% (dez por cento) de uma para contido no parágrafo 1º do art. 84 e § 1° do art. 85, desta Lei. Público serão reajustados mediante lei ordinária, atendendo o preceito outra entrância ou categoria, ou da entrância mais elevada para o cargo de não menos de 95% (noventa e cinco por cento) dos vencimentos atribuídos Procurador Geral de Justiça, garantindo-se aos Procuradores de Justiça ao Procurador Geral. para efeito do disposto no § 1º, do art. 39, da Constituição Federal, guar- darão equivalência com os vencimentos dos Desembargadores do Tribunal férias, licenças, faltas ou impedimentos, na ordem da numeração, cabendo de Justiça, nos termos do art. 84, § 1º, desta Lei. ao primeiro substituir o último, ao segundo o primeiro, e sucessivamente,
+disposto no ar. pavagrato paragrato ponciso , aiaia e, da constitui Federal; to pertinente a seu oficio, salvo quando autorizado pelo Procurador Geral salvo uma de magistério; de Justiça; inciso IV, as atividades exercidas em organismos estatais e afetos à área cessual, expressão ou termo desrespeitoso a Justiça, ao Ministério Público e às autoridades constituidas. cício de cargos de confiança na sua administração e nos órgãos auxiliares. de atuação do Ministério Público, em Centro de Estudos e Aperfeiçoamento do Ministério Público, em entidades de representação de classe e o exer- fixados em nível condizente com a relevância da função e de forma a são impostas. compensar todas as vedações e incompatibilidades especificas que lhes como limite máximo, os valores percebidos como remuneração pelos membros do Poder Judiciário local, ressalvadas as vantagens de caráter pessoal e em razão do exercício de cargo ou função temporária. fixados com diferença não excedente a 10% (dez por cento) de uma para contido no parágrafo 1º do art. 84 e § 1° do art. 85, desta Lei. Público serão reajustados mediante lei ordinária, atendendo o preceito outra entrância ou categoria, ou da entrância mais elevada para o cargo de não menos de 95% (noventa e cinco por cento) dos vencimentos atribuídos Procurador Geral de Justiça, garantindo-se aos Procuradores de Justiça ao Procurador Geral. para efeito do disposto no § 1º, do art. 39, da Constituição Federal, guardarão equivalência com os vencimentos dos Desembargadores do Tribunal férias, licenças, faltas ou impedimentos, na ordem da numeração, cabendo de Justiça, nos termos do art. 84, § 1º, desta Lei. ao primeiro substituir o último, ao segundo o primeiro, e sucessivamente,
 
 IV - exercer, ainda que em disponibilidade, qualquer outra funçao,
 

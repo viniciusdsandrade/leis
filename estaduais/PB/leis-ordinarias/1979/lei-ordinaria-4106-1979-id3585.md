@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.106 , de 13 de novembro de 19 79 Adapta o Código de Organização Judiciária do Estado à Constituição da República e à Lei Orgânica da Ma- gistratura Nacional.
+LEI N.° 4.106 , de 13 de novembro de 19 79 Adapta o Código de Organização Judiciária do Estado à Constituição da República e à Lei Orgânica da Magistratura Nacional.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os dispositivos do Código de Organização Ju diciária do Estado da Paraíba, abaixo enumerados e não expressamente revogados, passam a vigorar com a seguinte redação: "Art. 89 - A alteração da organização e divisão ju- diciárias estabelecidas neste Código se fará por proposta do Tribu - nal de Justiça ao Poder Legislativo do Estado, vedadas emendas estra nhas ao objeto da proposta ou que determinem aumento de despesa. (Cons tituição da República, art. 144, § 59).
+**Art. 19** - Os dispositivos do Código de Organização Ju diciária do Estado da Paraíba, abaixo enumerados e não expressamente revogados, passam a vigorar com a seguinte redação: "Art. 89 - A alteração da organização e divisão judiciárias estabelecidas neste Código se fará por proposta do Tribu - nal de Justiça ao Poder Legislativo do Estado, vedadas emendas estra nhas ao objeto da proposta ou que determinem aumento de despesa. (Cons tituição da República, art. 144, § 59).
 
 **Art. 99** - São requisitos essenciais para criação e instalação de comarcas (Lei Orgânica da Magistratura Nacional ( art. 97) -
 
@@ -53,7 +53,7 @@ V - A Corregedoria -Geral da Justiça.
 
 **§ 28** - O Presidente, o Vice-Presidente e o Corregcdor-Geral são eleitos pelo prazo de dois (2) anos, na forma prevista na Lei Orgância da Ma gistratura Nacional e no Regimento Interno do Tribunal.
 
-**Art. 17** - As duas Câmaras Civeis se compõem de quatro (4) De- sembargadores, cada uma, e a Câmara Criminal, de cinco (5), mas somente três- (3), em cada uma delas, participarão dos julgamentos.
+**Art. 17** - As duas Câmaras Civeis se compõem de quatro (4) Desembargadores, cada uma, e a Câmara Criminal, de cinco (5), mas somente três- (3), em cada uma delas, participarão dos julgamentos.
 
 **Art. 18** - O Tribunal de Justiça funcionará como Tribunal Pleno integrado pela totalidade de seus membros e deliberará com a presença mínima de oito (8) membro desimpedidos.
 
@@ -107,7 +107,7 @@ F1.4 definidos no Regimento Interno do Tribunal de Justiça. (art. 115-III da Co
 
 **Art. 27** - Caberi è part prejudicada. ou ạẠạ Puri: de Ministério
 
-F1. 5 Público, pedir correição parcial nos seguintes casos: a) omissões graves do Juíz, inércia, desídia e excesso de prazos; b) - contra despacho que negue formação ou seguimento do agravo de instrumento ou que receba re- cursos com efeitos diversos dos previstos em le1; c) - quando o Juíz ino. var no processo, com infração do art. 521 do Código do Processo Civil.
+F1. 5 Público, pedir correição parcial nos seguintes casos: a) omissões graves do Juíz, inércia, desídia e excesso de prazos; b) - contra despacho que negue formação ou seguimento do agravo de instrumento ou que receba recursos com efeitos diversos dos previstos em le1; c) - quando o Juíz ino. var no processo, com infração do art. 521 do Código do Processo Civil.
 
 **§ 1°** - Não se dará correição se a medida comportar re curso.
 
@@ -125,7 +125,7 @@ F1. 5 Público, pedir correição parcial nos seguintes casos: a) omissões grav
 
 **§ 3°** - Substituirá o Corregedor-Geral o Desmbargador mais an
 
-F1.6 tigo que se encontrar em exercício. $ 4° - Se o Corregedor-Geral deixar a função, por motivo previsto em lei, proceder-se-á eleição de novo titular, que completará o mandato. Se o prazo que faltar for inferior a um ano, o novo Corre- gedor poderá ser reeleito para o período seguinte.
+F1.6 tigo que se encontrar em exercício. $ 4° - Se o Corregedor-Geral deixar a função, por motivo previsto em lei, proceder-se-á eleição de novo titular, que completará o mandato. Se o prazo que faltar for inferior a um ano, o novo Corregedor poderá ser reeleito para o período seguinte.
 
 **Art. 31** - Os Juízes Corregedores atuarão como auxiliares do Corregedor-Geral, e, por delegação, exercerão as suas atribuições.
 
@@ -199,7 +199,7 @@ VII - Em cada Comarca haverá um Tribunal do Júri.
 
 **Art. 59** - Nas Comarcas da Capital e de Campina Grande sei virão como substitutos três (3) Juízes de Direito, designados por ordem' numérica.
 
-**Parágrafo único** - O Tribunal fará a escolha dentre magis- trados que, na 2a. entrância, contem mais de dois (2) anos de interstício, e serão removidos na forma deste Código.
+**Parágrafo único** - O Tribunal fará a escolha dentre magistrados que, na 2a. entrância, contem mais de dois (2) anos de interstício, e serão removidos na forma deste Código.
 
 **§ 1°** - Revogado.
 
@@ -241,9 +241,9 @@ F1. 10
 
 **Art. 103** - 1I1 - processar e julgar as ações de alimento, separação judicial, divórcio, nulidade e anulação de casamento.
 
-**Art. 109** - I - a: as ações de alimento, separa- ção judicial, divórcio, nulidade e anulação de casamento.
+**Art. 109** - I - a: as ações de alimento, separação judicial, divórcio, nulidade e anulação de casamento.
 
-**Art. 120** - Em circunstâncias excepcionais o Ju- ri poderá reunir-se extraordinariamente mediante convocação "ex officio" do Juiz competente, ou por determinação do Conselho da Magistratura.
+**Art. 120** - Em circunstâncias excepcionais o Juri poderá reunir-se extraordinariamente mediante convocação "ex officio" do Juiz competente, ou por determinação do Conselho da Magistratura.
 
 **Art. 122** - São magistrados os Desembargadores e Juizes de Direito.
 
@@ -255,11 +255,11 @@ F1. 10
 
 **Parágrafo único** - Revogado.
 
-**Art. 127** - O concurso é válido por dois (2) a- nos, improrrogâveis.
+**Art. 127** - O concurso é válido por dois (2) anos, improrrogâveis.
 
-**Art. 128** - o Desembargador e o Juiz de Direito tomarão posse no cargo e entrarão em exercício dentro de trin- ta (30) dias, contados da publicação do ato de nomeação no ór- gão oficial.
+**Art. 128** - o Desembargador e o Juiz de Direito tomarão posse no cargo e entrarão em exercício dentro de trinta (30) dias, contados da publicação do ato de nomeação no órgão oficial.
 
-**§ 20** - A nomeação ficarã sem efeito e o concur- so perempto, se o nomeado nao assumir o exercício dentro d o prazo.
+**§ 20** - A nomeação ficarã sem efeito e o concurso perempto, se o nomeado nao assumir o exercício dentro d o prazo.
 
 **Art. 133** - A promoção do Juiz far-se-ã, alterna damente, por antiguidade e merecimento, observadas as normas prescritas na Lei Orgânica da Magistratura Nacional.
 
@@ -275,7 +275,7 @@ F1.15
 
 **Art. 203** - Decidindo o Tribunal pela remoção, disponibi lidade, aposentadoria ou demissão do magistrado, oficiará ao Chefe do Po der Executivo para a formalização do ato.
 
-**Art. 215** - Os cartórios poderão ter conforme a necessida de do serviço, um ou mais escreventes, com as atribuições previstas nes- te Código, em número fixado pelo Conselho da Magistratura. ... XIII - apresentar ao Conselho da Magistre
+**Art. 215** - Os cartórios poderão ter conforme a necessida de do serviço, um ou mais escreventes, com as atribuições previstas neste Código, em número fixado pelo Conselho da Magistratura. ... XIII - apresentar ao Conselho da Magistre
 
 **Art. 237** - tura, em janeiro de cada ano, relação das causas em andamento e dos pro cessos paralizados ou retidos em poder do Juíz, Promotor, Advogado e Sar vidores da Justiça;
 
@@ -319,7 +319,7 @@ F1.17 $ 1° - Das decisões condenatórias não unânimes do Conselho da Magistr
 
 **Art. 311** - Computar-se-é, para efeito de aposentadoria e dis ponibilidade o tempo de exercicio de advocacia até o máximo de 15 anos, em termos da constituição Federol ( ert. 144, IV]. CgM favor do desembargador nomeado para os cargos reservados, a advogados, nos
 
-**Art. 315** - ... $ 3° - A designação poderá recair em juíz su- bstituto.
+**Art. 315** - ... $ 3° - A designação poderá recair em juíz substituto.
 
 **Art. 326** - O Conselho da Magistratura baixará instruções so bre a redistribuição dos feitos que, por força deste Código, passaram à competência de outro Juiz ou cartorio.
 

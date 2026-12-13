@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 003111
 
 Estabelece procedimentos a serem observados na Centralizadora da Compensação de Cheques e Outros Papéis - Compe
 
-Tendo em conta o disposto na Circular 772, de 8 de abril de 1983, comunicamos que o banco sacado pode emitir Comunicação de De- volução - CD, no âmbito de um Sistema Integrado Regional de Compen- sação - SIRC, da Centralizadora da Compensação de Cheques e Outros Papeis - Compe, para antecipar os dados dos cheques devolvidos ao banco acolhedor do depósito, nas situações de inoperância de transporte do roteiro da agência sacada, devidamente comunicada pelo Executante, e no caso de documentos devolvidos, não encaminhados à centralizadora pela agência sacada no prazo normal de devolução, observado que:
+Tendo em conta o disposto na Circular 772, de 8 de abril de 1983, comunicamos que o banco sacado pode emitir Comunicação de Devolução - CD, no âmbito de um Sistema Integrado Regional de Compensação - SIRC, da Centralizadora da Compensação de Cheques e Outros Papeis - Compe, para antecipar os dados dos cheques devolvidos ao banco acolhedor do depósito, nas situações de inoperância de transporte do roteiro da agência sacada, devidamente comunicada pelo Executante, e no caso de documentos devolvidos, não encaminhados à centralizadora pela agência sacada no prazo normal de devolução, observado que:
 
 I - o banco emissor da CD deve entregar o documento físico ao banco destinatário até a sessão noturna de devolução do primeiro dia útil subseqüente à emissão da CD, ou do dia útil seguinte ao da regularização da inoperância; e
 

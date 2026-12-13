@@ -137,7 +137,7 @@ II - tratando-se de bem móvel, títulos e créditos, no local onde se processar
 
 yq III - no domicilio do herdeiro, legatário
 
-ou donatarLó se,o "de cujus" possuía bens, era residente, domicilia- do ou teve o inventario processado no exterior, bem caro se o dcador lá tiver seu domicilio ou residência.
+ou donatarLó se,o "de cujus" possuía bens, era residente, domiciliado ou teve o inventario processado no exterior, bem caro se o dcador lá tiver seu domicilio ou residência.
 
 Art. 11-0 imposto e pago na época, prazo
 

@@ -25,7 +25,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS faz saber que o Pod
 
 Art. 1º- Fica concedida a COMENDA TAVARES BASTOS ao Advogado MARCOS ANTONIO PEREIRA pelos relevantes serviços prestados ao Estado de Alagoas.
 
-Art. 2º- Esta Resolução entra em vigor na data de sua publicação, revogando- se as disposições em contrário.
+Art. 2º- Esta Resolução entra em vigor na data de sua publicação, revogando-se as disposições em contrário.
 
 SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, em 03 de junho de 2015.
 

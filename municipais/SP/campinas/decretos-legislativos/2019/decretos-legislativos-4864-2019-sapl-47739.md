@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/47739"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47739/47739_texto_integral.pdf"
 sha256_fonte: "8696c48a4b27c04a3ed0f894dbaf76a84b5f4dfdc576864f99d383ee1f13b73a"
-sha256_texto: "66ccee6acbd692dcbeb5c1bfc18ab2c86ea1b600f3b987ce887a0ae4bd2afc36"
+sha256_texto: "f8897221b5b51b3905433231e786469c67e411d6463c4bd546265489f3fd3cc1"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito “Zumbi dos Palmares” a Clebson Ribeiro da Silva
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido Diploma de Mérito “Zumbi dos Palmares” a Clebson Ribeiro da Silva por sua contribuição à valorização da comunidade negra e da cultura afro- brasileira.
+**Art. 1º** Fica concedido Diploma de Mérito “Zumbi dos Palmares” a Clebson Ribeiro da Silva por sua contribuição à valorização da comunidade negra e da cultura afro-brasileira.
 
 **Art. 2º** Ao homenageado será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

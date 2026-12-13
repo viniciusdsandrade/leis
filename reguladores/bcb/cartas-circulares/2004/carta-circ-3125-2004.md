@@ -20,9 +20,9 @@ CARTA-CIRCULAR N. 003125
 
 Divulga relação das instituições financeiras pertencentes ao "Grupo A" e ao "Grupo B", para fins do recolhimento compulsório e do encaixe obrigatório sobre recursos à vista.
 
-Divulgamos, em anexo, as relações discriminando a com- posição do "Grupo A" e do "Grupo B", conforme estabelecido no § 2º do art. 10 da Circular 3.169, de 19 de dezembro de 2002.
+Divulgamos, em anexo, as relações discriminando a composição do "Grupo A" e do "Grupo B", conforme estabelecido no § 2º do art. 10 da Circular 3.169, de 19 de dezembro de 2002.
 
-2. Fica revogada a Carta-Circular 3.069, de 23 de dezem- bro de 2002.
+2. Fica revogada a Carta-Circular 3.069, de 23 de dezembro de 2002.
 
 Brasília, 19 de março de 2004.
 

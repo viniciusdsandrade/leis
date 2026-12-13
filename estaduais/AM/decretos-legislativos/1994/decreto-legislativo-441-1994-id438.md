@@ -27,7 +27,7 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que
 
 DECRETO LEGISLATIVO
 
-**Art. 1º** - Fica aprovado o nome da doutora MA-RIA DOMINGAS GOMES LARANJEIRA, para integrar o Con-selho Estadual de Defesa do Consumidor - CONDECON/AM.
+**Art. 1º** - Fica aprovado o nome da doutora MA-RIA DOMINGAS GOMES LARANJEIRA, para integrar o Conselho Estadual de Defesa do Consumidor - CONDECON/AM.
 
 **Art. 2º** - Este Decreto Legislativo entrara em vigor na data de sua publicação.
 

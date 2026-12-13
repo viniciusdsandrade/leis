@@ -29,11 +29,11 @@ lO - As remunerações dos cargos referidos na Lei § no 5.750, de 11 de julho d
 
 **Art. 20** - O Governador do Estado fixará, na forma da
 
-Lei Complementar no 15, de 26 de fevereiro de 1993, as parcelas re lativas ao vencimento, a gratificação de exercício e a representa- ção dos cargos referidos nesta Lei.
+Lei Complementar no 15, de 26 de fevereiro de 1993, as parcelas re lativas ao vencimento, a gratificação de exercício e a representação dos cargos referidos nesta Lei.
 
-**Art. 30** - O reajuste de que trata esta Lei será es- tendido, por Decreto, aos cargos em comissão e funções gratifica- das das autarquias, fundações e órgãos de regime especial.
+**Art. 30** - O reajuste de que trata esta Lei será estendido, por Decreto, aos cargos em comissão e funções gratificadas das autarquias, fundações e órgãos de regime especial.
 
-Parágrafo Onico - A fixação a que se refere este ar- tigo atenderá ao disposto no artigo anterior, e objetivará a uni- ficação dos valores dos cargos em comissão no Pod xecutivo.
+Parágrafo Onico - A fixação a que se refere este artigo atenderá ao disposto no artigo anterior, e objetivará a unificação dos valores dos cargos em comissão no Pod xecutivo.
 
 CAE/nvs ~
 

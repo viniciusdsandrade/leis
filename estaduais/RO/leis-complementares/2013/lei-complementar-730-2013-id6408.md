@@ -17,7 +17,7 @@ Autornl~0~ ~ D. O. n°<>2311 deL;~~
 
 LEI COMPLEMENTAR N° 730, DE 30 DE SETEMBRO DE 2013
 
-Estabelece a Estrutura Organizacional Admi- nistrativa e o Quadro Gerencial da Assem- bleia Legislativa do Estado de Rondônia.
+Estabelece a Estrutura Organizacional Administrativa e o Quadro Gerencial da Assembleia Legislativa do Estado de Rondônia.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO,
 
@@ -25,31 +25,31 @@ Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do
 
 #### CAPÍTULO I DISPOSIÇÕES PRELIMINARES
 
-**Art. 1°.** Esta Lei Complementar estabelece a Estrutura Organizacional Administra- tiva e o Quadro Gerencial da Assembleia Legislativa do Estado de Rondônia.
+**Art. 1°.** Esta Lei Complementar estabelece a Estrutura Organizacional Administrativa e o Quadro Gerencial da Assembleia Legislativa do Estado de Rondônia.
 
-**Parágrafo único.** Os cargos de provimento em comissão do Quadro Gerencial, de livre nomeação e exoneração, caracterizam-se pelo princípio da confiança, segundo a na- tureza, graus de responsabilidade e complexidade, habilitação e atribuições específicas.
+**Parágrafo único.** Os cargos de provimento em comissão do Quadro Gerencial, de livre nomeação e exoneração, caracterizam-se pelo princípio da confiança, segundo a natureza, graus de responsabilidade e complexidade, habilitação e atribuições específicas.
 
 CAPÍTULO 11 DA ESTRUTURA ORGANIZACIONAL
 
-**Art. 2°.** Ficam criados os Gabinetes da Presidência, das Vice-Presidências, dos Secretários da Mesa Diretora, dos Deputados, das Comissões Permanentes, da Ouvidoria Parlamentar, da Corregedoria Parlamentar, da Liderança do Governo, a Secretaria Geral, a Secretaria Legislativa, a Secretaria Administrativa, a Secretaria de Planejamento e Mo- dernização da Gestão, a Secretaria Especial de Engenharia e Arquitetura, a Advocacia Geral, a Controladoria Geral, a Corregedoria Administrativa, a Polícia Legislativa e a Escola do Legislativo.
+**Art. 2°.** Ficam criados os Gabinetes da Presidência, das Vice-Presidências, dos Secretários da Mesa Diretora, dos Deputados, das Comissões Permanentes, da Ouvidoria Parlamentar, da Corregedoria Parlamentar, da Liderança do Governo, a Secretaria Geral, a Secretaria Legislativa, a Secretaria Administrativa, a Secretaria de Planejamento e Modernização da Gestão, a Secretaria Especial de Engenharia e Arquitetura, a Advocacia Geral, a Controladoria Geral, a Corregedoria Administrativa, a Polícia Legislativa e a Escola do Legislativo.
 
-**§ 1°.** As competências e atribuições do Presidente, dos Vice-Presidentes, dos Se- cretários da Mesa Diretora e das Comissões Permanentes são as constantes do Regimento Interno da Assembleia Legislativa.
+**§ 1°.** As competências e atribuições do Presidente, dos Vice-Presidentes, dos Secretários da Mesa Diretora e das Comissões Permanentes são as constantes do Regimento Interno da Assembleia Legislativa.
 
 **§ 2°.** As competências dos órgãos da Assembleia Legislativa e as atribuições das unidades administrativas serão estabelecidas em Ato da Mesa Diretora.
 
-**Art. 3°.** Ficam criadas as unidades administrativas constantes das tabelas do Ane- xo I, que integram a estrutura dos órgãos referidos no artigo 2°, dirigidas por servidores do Quadro de Pessoal Permanente e/ou do Quadro Gerencial.
+**Art. 3°.** Ficam criadas as unidades administrativas constantes das tabelas do Anexo I, que integram a estrutura dos órgãos referidos no artigo 2°, dirigidas por servidores do Quadro de Pessoal Permanente e/ou do Quadro Gerencial.
 
 **Art. 4°.** As titularidades da Corregedoria Parlamentar e da Ouvidoria Parlamentar serão exercidas por Deputados, eleito na forma regimental, para um mandato de 2 (dois) anos, permitida a recondução.
 
 **Parágrafo único.** As competências e atribuições da Corregedoria Parlamentar e da Ouvidoria Parlamentar serão estabelecidas em Ato da Mesa Diretora.
 
-**Art. 5°.** Fica a Mesa Diretora autorizada a instalar Extensões da Escola do Legis- lativo nos Municípios Polos de Referência Regionais discriminados nos incisos 11a X do
+**Art. 5°.** Fica a Mesa Diretora autorizada a instalar Extensões da Escola do Legislativo nos Municípios Polos de Referência Regionais discriminados nos incisos 11a X do
 
-**§ 1°** do artigo 1° da Lei Complementar n" 414, de 28 de dezembro de 2007, que estabele- ce as Regiões de Planejamento e Gestão para o Estado de Rondônia.
+**§ 1°** do artigo 1° da Lei Complementar n" 414, de 28 de dezembro de 2007, que estabelece as Regiões de Planejamento e Gestão para o Estado de Rondônia.
 
-**§ 1°** As Extensões da Escola do Legislativo no Estado atuarão precipuamente como instrumento de aproximação da sociedade com o Poder Legislativo, através de pro- jetos de educação e mecanismos de participação popular, visando o fortalecimento da Assembleia Legislativa como instrumento essencial ao democrático exercício da cidada- ma.
+**§ 1°** As Extensões da Escola do Legislativo no Estado atuarão precipuamente como instrumento de aproximação da sociedade com o Poder Legislativo, através de projetos de educação e mecanismos de participação popular, visando o fortalecimento da Assembleia Legislativa como instrumento essencial ao democrático exercício da cidada- ma.
 
-**§ 2°.** As Extensões coordenarão em cada região de referência as atividades da Escola do Legislativo, inclusive com a execução e acompanhamento dos convênios e termos de cooperação ou parceria com instituições públicas ou privadas em todo territó- rio estadual, inclusive na profissionalização e capacitação de servidores públicos de Câ- maras e Prefeituras Municipais e da comunidade em geral.
+**§ 2°.** As Extensões coordenarão em cada região de referência as atividades da Escola do Legislativo, inclusive com a execução e acompanhamento dos convênios e termos de cooperação ou parceria com instituições públicas ou privadas em todo território estadual, inclusive na profissionalização e capacitação de servidores públicos de Câmaras e Prefeituras Municipais e da comunidade em geral.
 
 CAPÍTULO 111 DO QUADRO GERENCIAL
 
@@ -61,31 +61,31 @@ CAPÍTULO 111 DO QUADRO GERENCIAL
 
 Seção 11 Do Quantitativo e Provimento de Cargos
 
-**Art. 7°.** Ficam criados os cargos de provimento em comissão constantes do Ane- xo I desta Lei Complementar, que compõem o Quadro Gerencial da Assembleia Legisla- tiva.
+**Art. 7°.** Ficam criados os cargos de provimento em comissão constantes do Anexo I desta Lei Complementar, que compõem o Quadro Gerencial da Assembleia Legislativa.
 
-**Parágrafo único.** Ato da Mesa Diretora poderá remanejar os cargos do Quadro Gerencial para suprir as necessidades e demandas dos serviços legislativos e administra- tivos dos órgãos da Assembleia Legislativa.
+**Parágrafo único.** Ato da Mesa Diretora poderá remanejar os cargos do Quadro Gerencial para suprir as necessidades e demandas dos serviços legislativos e administrativos dos órgãos da Assembleia Legislativa.
 
-**Art. 8°.** As formas de provimento dos cargos em comissão da Assembleia Legis- lativa são:
+**Art. 8°.** As formas de provimento dos cargos em comissão da Assembleia Legislativa são:
 
-I - de recrutamento restrito aos servidores efetivos, no mínimo, 20% (vinte por cento) do total da soma dos cargos administrativos das seguintes estruturas da Assem- bleia Legislativa: Secretaria Geral, Secretaria Legislativa, Secretaria de Planejamento e Modernização da Gestão, Secretaria Administrativa, Secretaria Especial de Engenharia e Arquitetura, Advocacia Geral, Controladoria Geral, Escola do Legislativo, Corregedoria Administrativa, Superintendência de Finanças, Superintendência de Recursos Humanos, Superintendência de Compras e Licitação, Departamento de Cerimonial, Departamento de Comunicação Social, Departamento Legislativo, Departamento de Apoio à Produção Parlamentar, Assessoria da Mesa Diretora, Departamento de Gestão de Pessoas, Depar- tamento Financeiro, Departamento de Compras, Departamento Médico, Departamento de Logística, Departamento de Informática, Departamento de Planejamento Geral, Departa- mento de Engenharia e Departamento de Arquitetura; e
+I - de recrutamento restrito aos servidores efetivos, no mínimo, 20% (vinte por cento) do total da soma dos cargos administrativos das seguintes estruturas da Assembleia Legislativa: Secretaria Geral, Secretaria Legislativa, Secretaria de Planejamento e Modernização da Gestão, Secretaria Administrativa, Secretaria Especial de Engenharia e Arquitetura, Advocacia Geral, Controladoria Geral, Escola do Legislativo, Corregedoria Administrativa, Superintendência de Finanças, Superintendência de Recursos Humanos, Superintendência de Compras e Licitação, Departamento de Cerimonial, Departamento de Comunicação Social, Departamento Legislativo, Departamento de Apoio à Produção Parlamentar, Assessoria da Mesa Diretora, Departamento de Gestão de Pessoas, Departamento Financeiro, Departamento de Compras, Departamento Médico, Departamento de Logística, Departamento de Informática, Departamento de Planejamento Geral, Departamento de Engenharia e Departamento de Arquitetura; e
 
-II - de recrutamento amplo, os cargos em comissão integrantes da lotação do Ga- binete da Presidência, dos Gabinetes das Vice-Presidências, dos Gabinetes dos Secretá- rios da Mesa Diretora, dos Gabinetes dos Deputados, dos Gabinetes das Comissões Per- manentes, do Gabinete da Ouvidoria Parlamentar, do Gabinete da Corregedoria Parla- mentar, do Gabinete de Liderança do Governo, da Polícia Legislativa, bem como o res- tante dos cargos de que tratam o inciso I deste artigo.
+II - de recrutamento amplo, os cargos em comissão integrantes da lotação do Gabinete da Presidência, dos Gabinetes das Vice-Presidências, dos Gabinetes dos Secretários da Mesa Diretora, dos Gabinetes dos Deputados, dos Gabinetes das Comissões Permanentes, do Gabinete da Ouvidoria Parlamentar, do Gabinete da Corregedoria Parlamentar, do Gabinete de Liderança do Governo, da Polícia Legislativa, bem como o restante dos cargos de que tratam o inciso I deste artigo.
 
 **§ 1°.** No cumprimento do disposto no inciso I deste artigo, deve-se observar a proporcionalidade do total de cargos comissionados nomeados.
 
 **§ 2°.** O quantitativo dos servidores efetivos que forem nomeados para ocuparem cargos na forma do disposto no inciso II deste artigo será considerado para cálculo de cumprimento do percentual mínimo de que trata o inciso L
 
-**Art. 9°.** A indicação para os cargos de provimento em comissão de Assessor Par- lamentar, Assistente Parlamentar, Assessor Técnico e Assistente Técnico e a fixação dos respectivos níveis de remuneração serão feitas pelos titulares dos Gabinetes da Presidên- cia, das Vice-Presidências, dos Secretários da Mesa Diretora, dos Deputados, das Comis- sões Permanentes, da Ouvidoria Parlamentar, da Corregedoria Parlamentar e da Lideran- ça do Governo, através de formulário próprio à Superintendência de Recursos Humanos.
+**Art. 9°.** A indicação para os cargos de provimento em comissão de Assessor Parlamentar, Assistente Parlamentar, Assessor Técnico e Assistente Técnico e a fixação dos respectivos níveis de remuneração serão feitas pelos titulares dos Gabinetes da Presidência, das Vice-Presidências, dos Secretários da Mesa Diretora, dos Deputados, das Comissões Permanentes, da Ouvidoria Parlamentar, da Corregedoria Parlamentar e da Liderança do Governo, através de formulário próprio à Superintendência de Recursos Humanos.
 
-**§ 1°.** Os cargos de assessores e assistentes descritos no caput deste artigo serão exercidos em 30 (trinta) códigos diferentes de remuneração, de acordo com a natureza, graus de complexidade e responsabilidade, habilitação profissional e das atribuições co- metidas.
+**§ 1°.** Os cargos de assessores e assistentes descritos no caput deste artigo serão exercidos em 30 (trinta) códigos diferentes de remuneração, de acordo com a natureza, graus de complexidade e responsabilidade, habilitação profissional e das atribuições cometidas.
 
-**§ 2°.** Dentro da Cota de Gabinete Parlamentar, o Deputado tem direito à nomea- ção de, até, 40 (quarenta) servidores, desde que a remuneração bruta não seja inferior ao salário mínimo.
+**§ 2°.** Dentro da Cota de Gabinete Parlamentar, o Deputado tem direito à nomeação de, até, 40 (quarenta) servidores, desde que a remuneração bruta não seja inferior ao salário mínimo.
 
-**§ 3°.** Os titulares dos Gabinetes das Vice-Presidências, das Secretarias da Mesa Diretora, das Comissões Permanentes, da Ouvidoria Parlamentar, da Corregedoria Par- lamentar e da Liderança do Governo tem direito à nomeação de até 15 (quinze) servido- res, dentro do valor mensal estipulado e desde que preencham os requisitos exigidos para o exercício do cargo.
+**§ 3°.** Os titulares dos Gabinetes das Vice-Presidências, das Secretarias da Mesa Diretora, das Comissões Permanentes, da Ouvidoria Parlamentar, da Corregedoria Parlamentar e da Liderança do Governo tem direito à nomeação de até 15 (quinze) servidores, dentro do valor mensal estipulado e desde que preencham os requisitos exigidos para o exercício do cargo.
 
 Seção 111 Da Nomeação, Exoneração e Movimentação
 
-**Art. 10.** Os atos de nomeação e exoneração dos cargos do Quadro Gerencial se- rão firmados pelo Presidente da Mesa Diretora e pelo Secretário Geral e publicados no Diário Oficial da Assembleia Legislativa, sendo que a posse ocorrerá perante o Superin- tendente de Recursos Humanos.
+**Art. 10.** Os atos de nomeação e exoneração dos cargos do Quadro Gerencial serão firmados pelo Presidente da Mesa Diretora e pelo Secretário Geral e publicados no Diário Oficial da Assembleia Legislativa, sendo que a posse ocorrerá perante o Superintendente de Recursos Humanos.
 
 **§ 1°.** A nomeação somente ocorrerá mediante o cumprimento de exigências e formalidades previstas no regulamento.
 
@@ -97,29 +97,29 @@ Seção 111 Da Nomeação, Exoneração e Movimentação
 
 **§ 1°.** Também poderá ocorrer a alteração do cargo em comissão e/ou do nível de remuneração, sem relotação e sem desligamento do servidor, na forma prevista no artigo 9° desta Lei Complementar.
 
-. § 2°. A relotação se dará exclusivamente para o ajustamento de pessoal às neces- sidades de serviço, condicionada, porém, à existência de vaga na unidade administrativa.
+. § 2°. A relotação se dará exclusivamente para o ajustamento de pessoal às necessidades de serviço, condicionada, porém, à existência de vaga na unidade administrativa.
 
 ##### Seção IV Da Lotação e da Jornada de Trabalho
 
-**Art. 12.** Os ocupantes dos cargos de provimento em comissão de Assessor Par- lamentar e Assistente Parlamentar, por sua natureza político-administrativa, serão lotados e desempenharão suas atribuições nos gabinetes parlamentares ou nos Municípios bases de suas representações político-parlamentares, cabendo ao Deputado assessorado o con- trole de suas atividades.
+**Art. 12.** Os ocupantes dos cargos de provimento em comissão de Assessor Parlamentar e Assistente Parlamentar, por sua natureza político-administrativa, serão lotados e desempenharão suas atribuições nos gabinetes parlamentares ou nos Municípios bases de suas representações político-parlamentares, cabendo ao Deputado assessorado o controle de suas atividades.
 
-**Parágrafo único.** Os escritórios de representações dos Parlamentares em suas ba- ses eleitorais constituem extensão de seus gabinetes na sede da Assernbleiá Legislativa.
+**Parágrafo único.** Os escritórios de representações dos Parlamentares em suas bases eleitorais constituem extensão de seus gabinetes na sede da Assernbleiá Legislativa.
 
-**Art. 13.** Os ocupantes dos cargos de provimento em comissão de Assessor Técni- co e Assistente Técnico serão lotados e desempenharão suas atribuições nos Gabinetes da Mesa Diretora, da Corregedoria Parlamentar, da Ouvidoria Parlamentar e das Comissões Permanentes e nas unidades administrativas da Assembleia Legislativa.
+**Art. 13.** Os ocupantes dos cargos de provimento em comissão de Assessor Técnico e Assistente Técnico serão lotados e desempenharão suas atribuições nos Gabinetes da Mesa Diretora, da Corregedoria Parlamentar, da Ouvidoria Parlamentar e das Comissões Permanentes e nas unidades administrativas da Assembleia Legislativa.
 
 **Art. 14.** Em cada um dos gabinetes relacionados no artigo 9° poderão ser lotados até 5 (cinco) servidores do Quadro de Pessoal Permanente, cuja jornada de trabalho será exercida na forma prevista no artigo 15 desta Lei Complementar.
 
-**Art. 15.** A jornada de trabalho dos servidores pertencentes ao Quadro Gerencial da Assembleia Legislativa será de 40 (quarenta) horas semanais, sendo que as dos servi- dores lotados nos Gabinetes Parlamentares serão cumpridas em local e de acordo com as determinações do titular do gabinete.
+**Art. 15.** A jornada de trabalho dos servidores pertencentes ao Quadro Gerencial da Assembleia Legislativa será de 40 (quarenta) horas semanais, sendo que as dos servidores lotados nos Gabinetes Parlamentares serão cumpridas em local e de acordo com as determinações do titular do gabinete.
 
 ##### Seção V Da Remuneração
 
-**Art. 16.** Os ocupantes dos cargos de direção, gerência, chefia e secretaria cons- tantes do Quadro Gerencial terão a remuneração fixada de acordo com o Anexo II e os ocupantes dos cargos de Assessor Parlamentar, Assistente Parlamentar, Assessor Técnico e Assistente Técnico de acordo com o Anexo lII desta Lei Complementar.
+**Art. 16.** Os ocupantes dos cargos de direção, gerência, chefia e secretaria constantes do Quadro Gerencial terão a remuneração fixada de acordo com o Anexo II e os ocupantes dos cargos de Assessor Parlamentar, Assistente Parlamentar, Assessor Técnico e Assistente Técnico de acordo com o Anexo lII desta Lei Complementar.
 
-**Parágrafo único.** O servidor do Quadro de Pessoal Permanente da Assembleia . Legislativa, ou da administração pública federal, estadual ou municipal colocado à sua disposição, nomeado para cargo do Quadro Gerencial poderá optar pelo vencimento e demais vantagens do seu cargo efetivo, acrescido de gratificação de função correspon- dente a 90% (noventa por cento) do valor da remuneração do respectivo cargo de provi- mento em comissão.
+**Parágrafo único.** O servidor do Quadro de Pessoal Permanente da Assembleia . Legislativa, ou da administração pública federal, estadual ou municipal colocado à sua disposição, nomeado para cargo do Quadro Gerencial poderá optar pelo vencimento e demais vantagens do seu cargo efetivo, acrescido de gratificação de função correspondente a 90% (noventa por cento) do valor da remuneração do respectivo cargo de provimento em comissão.
 
 **Art. 17.** Ato da Mesa Diretora fixará:
 
-l-a Cota de Gabinete Parlamentar, que se constituiu no valor mensal de dispên- dio com as nomeações de servidores para cargos de provimento em comissão em cada gabinete; e
+l-a Cota de Gabinete Parlamentar, que se constituiu no valor mensal de dispêndio com as nomeações de servidores para cargos de provimento em comissão em cada gabinete; e
 
 II - o valor mensal de dispêndio com a remuneração bruta dos servidores de cada um dos gabinetes relacionados no § 3° do artigo 9° desta Lei Complementar.
 
@@ -129,25 +129,25 @@ II - o valor mensal de dispêndio com a remuneração bruta dos servidores de ca
 
 ##### Seção VI Da Substituição
 
-**Art. 18.** Nos casos de afastamento ou impedimento legal do ocupante de cargo do Quadro Gerencial, cuja ausência possa acarretar prejuízo às atividades normais do órgão ou da unidade administrativa, será designado um substituto que fará jus a uma gra- tificação de função, proporcional aos dias de efetiva substituição.
+**Art. 18.** Nos casos de afastamento ou impedimento legal do ocupante de cargo do Quadro Gerencial, cuja ausência possa acarretar prejuízo às atividades normais do órgão ou da unidade administrativa, será designado um substituto que fará jus a uma gratificação de função, proporcional aos dias de efetiva substituição.
 
 **§ 1°.** A gratificação do substituto será calculada com base na remuneração do cargo substituído.
 
-**§ 2°.** Havendo acumulação de cargos, o substituto perceberá a gratificação pre- vista no caput deste artigo ou a correspondente ao seu cargo, se esta for superior.
+**§ 2°.** Havendo acumulação de cargos, o substituto perceberá a gratificação prevista no caput deste artigo ou a correspondente ao seu cargo, se esta for superior.
 
 #### CAPÍTULO IV DAS DISPOSIÇÕES GERAIS E FINAIS
 
 ##### Seção I Das Disposições Gerais
 
-**Art. 19.** As férias não gozadas e em via de acumulação por período superior ao permitido por lei serão concedidas de ofício pela Superintendência de Recursos Huma- nos.
+**Art. 19.** As férias não gozadas e em via de acumulação por período superior ao permitido por lei serão concedidas de ofício pela Superintendência de Recursos Humanos.
 
 **Art. 20.** A hora-aula na Escola do Legislativo, ministrada por profissional que não pertença ao Quadro de Pessoal Permanente da Assembleia Legislativa, será paga com base nos valores constantes do Anexo IV desta Lei Complementar, de acordo com o nível de habilitação.
 
-**Parágrafo único.** Visando a preservação do poder aquisitivo, a Mesa Diretora po- derá reajustar periodicamente os valores da hora-aula descritos no caput deste artigo, de acordo com as disponibilidades orçamentárias e financeiras.
+**Parágrafo único.** Visando a preservação do poder aquisitivo, a Mesa Diretora poderá reajustar periodicamente os valores da hora-aula descritos no caput deste artigo, de acordo com as disponibilidades orçamentárias e financeiras.
 
-**Art. 21.** A Mesa Diretora poderá criar comissões administrativas temporárias pa- ra realizar atividades específicas no âmbito da administração da Assembleia Legislativa.
+**Art. 21.** A Mesa Diretora poderá criar comissões administrativas temporárias para realizar atividades específicas no âmbito da administração da Assembleia Legislativa.
 
-**§ 1°.** Poderão funcionar concomitantemente até 5 (cinco) comissões temporárias, com 5 (cinco) membros, no máximo, participação obrigatória de 50% (cinquenta por cen- to) de servidores efetivos e duração de 90 (noventa) dias, prorrogáveis por até 90 (noven- ta) dias.
+**§ 1°.** Poderão funcionar concomitantemente até 5 (cinco) comissões temporárias, com 5 (cinco) membros, no máximo, participação obrigatória de 50% (cinquenta por cento) de servidores efetivos e duração de 90 (noventa) dias, prorrogáveis por até 90 (noventa) dias.
 
 **§ 2°.** Os valores das gratificações por função emcomissões de que tratam o caput são as constantes no Anexo V desta Lei Complementar.
 
@@ -155,7 +155,7 @@ II - o valor mensal de dispêndio com a remuneração bruta dos servidores de ca
 
 Seção 11 Das Disposições Finais
 
-**Art. 23.** As despesas decorrentes desta Lei Complementar correrão à conta de do- tações consignadas no orçamento da Assembleia Legislativa.
+**Art. 23.** As despesas decorrentes desta Lei Complementar correrão à conta de dotações consignadas no orçamento da Assembleia Legislativa.
 
 **Art. 24.** Ato da Mesa Diretora regulamentará esta Lei Complementar, no prazo máximo de 180 (cento e oitenta) dias, a contar da data de sua publicação.
 

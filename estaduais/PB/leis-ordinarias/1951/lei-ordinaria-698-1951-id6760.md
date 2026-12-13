@@ -31,7 +31,7 @@ Publicada no DIÁRIO OFICIAL desta data. GOVERNO, 3-Jeneiro-1952
 
 2.• provenientes da taxa de pedágio e da contribuição de melhoria que se instituirem.
 
-**Art. 5º** - Destina-se a receita do adicio - nal exclusivamente a pavimentação, com revestimento de t1po supe- rior, de rodovias estaduais, segundo o plano previamente traçado pelo D.E.R. e aprovado pelo Chefe do Govêrno.
+**Art. 5º** - Destina-se a receita do adicio - nal exclusivamente a pavimentação, com revestimento de t1po superior, de rodovias estaduais, segundo o plano previamente traçado pelo D.E.R. e aprovado pelo Chefe do Govêrno.
 
 **Art. 62** - O produto da arrecadação será de positado até o dia 5 de cada mês em estabelecimento de crédito, à escolha do Govêrno, do qual serão retiradas, mediante autorização do titular da Secretaria das Finanças, as somas requisitadas pelo D.E.R. para execuçao das obras.
 
@@ -43,12 +43,12 @@ Publicada no DIÁRIO OFICIAL desta data. GOVERNO, 3-Jeneiro-1952
 
 **Parágrafo único** - A gradual redução da per centagem do adicional será decretada antes, se a taxa de pedágio e a contribuição de melhoria suprirem a carência de recursos.
 
-Art. 9ª - A Secretaria das Finanças, atra- vés do competente órgão, administrará o serviço de juros e resga- te das apólices rodoviárias, sendo, para êsse fim, suprida com os necessários fundos.
+Art. 9ª - A Secretaria das Finanças, através do competente órgão, administrará o serviço de juros e resgate das apólices rodoviárias, sendo, para êsse fim, suprida com os necessários fundos.
 
-**Art. 10** - Após cinco (5) anos do início da execução desta Lei, a Secretaria das Finanças receberá, em apóli- ces rodoviárias, até 20% (vinte por cento) do pagamento do impos-
+**Art. 10** - Após cinco (5) anos do início da execução desta Lei, a Secretaria das Finanças receberá, em apólices rodoviárias, até 20% (vinte por cento) do pagamento do impos-
 
 3• to adicional, contribuição de melhoria e taxa rodoviária.
 
-**Art. 11** - Sôbre a arrecadação do adicional não perceberão os funcionários das coletorias quaisquer percenta- gens.
+**Art. 11** - Sôbre a arrecadação do adicional não perceberão os funcionários das coletorias quaisquer percentagens.
 
-**Art. 12** - Fica o Poder Executivo autoriza- do a promover a emissão das apolices rodoviárias e a regulamentar a presente le1, que entrará em vigor no dia 1º de Janeiro de 1952, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1951; 630 da Proclamação da Repú- hlica.
+**Art. 12** - Fica o Poder Executivo autorizado a promover a emissão das apolices rodoviárias e a regulamentar a presente le1, que entrará em vigor no dia 1º de Janeiro de 1952, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1951; 630 da Proclamação da Repú- hlica.

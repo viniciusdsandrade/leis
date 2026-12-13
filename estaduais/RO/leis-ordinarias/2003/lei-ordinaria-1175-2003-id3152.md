@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
-LEI N° 1175, DE 20 DE JANEIRO DE 2003. Autoriza o Poder Executivo a receber terras perten- centes às Empresas devedoras ao Fisco Estadual, como forma de pagamento de suas dívidas.
+LEI N° 1175, DE 20 DE JANEIRO DE 2003. Autoriza o Poder Executivo a receber terras pertencentes às Empresas devedoras ao Fisco Estadual, como forma de pagamento de suas dívidas.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decretou, o Governador do Estado sancionou, e eu, Nata- nael Silva, Presidente da Assembléia, nos termos dos §§ 3° e 7°, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decretou, o Governador do Estado sancionou, e eu, Natanael Silva, Presidente da Assembléia, nos termos dos §§ 3° e 7°, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** Fica o Poder Executivo autorizado a receber terras pertencentes às Empresas devedoras ao Fisco Estadual, como forma de pagamento de suas dívidas.
 

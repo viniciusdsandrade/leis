@@ -83,7 +83,7 @@ o) Polícia Militar do Estado da Paraíba- PMPB.
 
 I - a Casa Civil do Governador, dirigida pelo Secretário Executivo Chefe da Casa Civil do Governador; H - a Casa Militar do Governador, dirigida pelo Secretário Executivo Chefe da Casa Militar do Governador, cargo de natureza policial-militar, a ser ocupado, exclusivamente, por policial militar em serviço ativo.
 
-**Parágrafo único.** Considera-se organização policial- militar a Casa Militar do Governador, sendo os cargos a ela integrados ocupados exclusivamente por policial militar em serviço ativo, para fins do disposto na Lei n• 3.909, de 14 de julho de 1977, e suas alterações.
+**Parágrafo único.** Considera-se organização policial-militar a Casa Militar do Governador, sendo os cargos a ela integrados ocupados exclusivamente por policial militar em serviço ativo, para fins do disposto na Lei n• 3.909, de 14 de julho de 1977, e suas alterações.
 
 CAPÍTULO 11 Da Finalidade, Competência e Classificação dos Órgãos Integrantes do Poder Executivo
 
@@ -327,7 +327,7 @@ d) fortalecer as relações entre o governo e os cidadãos, estimulando a partic
 
 e) monitorar a percepção da qualidade dos serviços prestados pelo Estado, através do gerenciamento de informações captadas pela Ouvidoria e a distribuição destas informações aos setores responsáveis, de modo a promover o seu controle.
 
-XV- SECRETARIA DE ESTADO DA INFRA- ESTRUTURA
+XV- SECRETARIA DE ESTADO DA INFRA-ESTRUTURA
 
 a) coordenar e gerenciar o planejamento e a execução de obras de infra-estrutura;
 
@@ -337,7 +337,7 @@ c) coordenar a avaliação de ativos de infra-estrutura, objeto de negociação,
 
 d) gerenciar programa estadual de transportes rodoviários e, em caráter supletivo, os programas de âmbito federal e municipal;
 
-e) gerenciar estudos, programas e projetos de infra- estrutura no território paraibano;
+e) gerenciar estudos, programas e projetos de infra-estrutura no território paraibano;
 
 t) gerenciar estudos, programas e projetos para solução de problemas habitacionais no território paraibano;
 
@@ -821,7 +821,7 @@ Gerente Regional de Perícia Médica da Décima Primeira Região CGF-4 1 Membro 
 
 6. Secretaria de Estado do Planejamento e Gestão - ícÃRGo·· -----
 
-SIMBOLO QUANTITATIVO I Secretário de Estad<? qo Planejamento e Gestão CDS-1 1 : Secretário Executivo da Secretaria de Estado do Planejam-ento e Gestão Assessor de Gabinete da Secretaria de Estado do Plan~jamento e Gestão - - \_CDS-2 ,i===j .CAD-4 3 ' Secretário do Secretário de Estado do Planejamento e Gestão CAD-6 l Secretário do Secretário Executivo da Secretaria de Estado do Planejamento e Gestão CAD-7 1 ISecretário do Conselho de Desenvolvimento Estadu\_al .~ CAD-7 I J Chefe de Gabinete da Secretaria de Estado do Planejamento e Gestão CAD-3 l I Assessor Técnico da Chefia de-Gabinete da Secretaria de Estado do -· ·---· Planejamento e Gestão CAD-7 2 ~ecretário da Chefiade Gabinete da-Secretaria de Estado do Planejamento e-~ Gestão - ------- ~ FGT-2 1 Coordenador da Assessoria Jurídica da Secretaria de Estado do Planejamento e Gestão .... CAD-4 l -· ··-·······
+SIMBOLO QUANTITATIVO I Secretário de Estad<? qo Planejamento e Gestão CDS-1 1 : Secretário Executivo da Secretaria de Estado do Planejamento e Gestão Assessor de Gabinete da Secretaria de Estado do Plan~jamento e Gestão - - \_CDS-2 ,i===j .CAD-4 3 ' Secretário do Secretário de Estado do Planejamento e Gestão CAD-6 l Secretário do Secretário Executivo da Secretaria de Estado do Planejamento e Gestão CAD-7 1 ISecretário do Conselho de Desenvolvimento Estadu\_al .~ CAD-7 I J Chefe de Gabinete da Secretaria de Estado do Planejamento e Gestão CAD-3 l I Assessor Técnico da Chefia de-Gabinete da Secretaria de Estado do -· ·---· Planejamento e Gestão CAD-7 2 ~ecretário da Chefiade Gabinete da-Secretaria de Estado do Planejamento e-~ Gestão - ------- ~ FGT-2 1 Coordenador da Assessoria Jurídica da Secretaria de Estado do Planejamento e Gestão .... CAD-4 l -· ··-·······
 
 Assistente Jurídico da Assessoria Jurídica da Secretaria de Estado do I Planejamento e <;Jestão CAD-6 2 ·-· Assessor Técnico da Assessoria Técnica da Secretaria de Estado do , Planejamento e Gestão CAD-7 4 --· Assessor de Imprensa da Secretaria de Estado do Plan~jamento e Gestão CAD-7 - ... 1 Assessor para Assuntos Parlamentares da Secretaria de Estado do Planejamento e Gestão CAD-7 1 i Gerente deAdministração da Secretaria de Estado do Planejamento e Gestão CGI-l 1 \
 

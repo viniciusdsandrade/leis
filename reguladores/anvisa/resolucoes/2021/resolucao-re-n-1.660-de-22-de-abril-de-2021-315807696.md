@@ -561,7 +561,7 @@ EXPEDIENTE DA PETIÇÃO: 0191061/21-2
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-NOME DA EMPRESA: Cosmoderma industria e com. ltda- me
+NOME DA EMPRESA: Cosmoderma industria e com. ltda-me
 
 AUTORIZAÇÃO: 3.04628-1
 

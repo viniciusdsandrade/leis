@@ -25,11 +25,11 @@ DISCIPLINA EMP~STIMOS IMOBILIÃRIOS FINANCIADOS COM RECURSOS PRÕPRIOS DO IPEP E
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - O IPEP poderá conceder empréstimos imobi- liários para construção, aquisição e reforma de unidades residen- ciais isoladas, com recursos originários de sua própria receita até o limite de 5.000 (cinco mil) VRF (Valor de Referência de Financia- mento), ou outra unidade monetária de referência substitutiva .
+Art. lQ - O IPEP poderá conceder empréstimos imobiliários para construção, aquisição e reforma de unidades residenciais isoladas, com recursos originários de sua própria receita até o limite de 5.000 (cinco mil) VRF (Valor de Referência de Financiamento), ou outra unidade monetária de referência substitutiva .
 
-**Parágrafo único** - Os recursos anuais de que trata es- te artigo, serão distribuídos , proporcionalm ente, com os Distritos Geo-Adminis trativos, em bases proporcionai s às populações respecti- vas de servidores públicos.
+**Parágrafo único** - Os recursos anuais de que trata este artigo, serão distribuídos , proporcionalm ente, com os Distritos Geo-Adminis trativos, em bases proporcionai s às populações respectivas de servidores públicos.
 
-Art. 2Q - As taxas anuais de juros, nos empréstimos de que trata o artigo anterior, serão aplicados nos seguintes per- centuais progressivos :
+Art. 2Q - As taxas anuais de juros, nos empréstimos de que trata o artigo anterior, serão aplicados nos seguintes percentuais progressivos :
 
 Até 1. 000 U.P.F. ••••••••••••• •••••••• 1% Até 2.000 U.P.F. ••••••••••••• •••••••• 3% Até 3.000 U.P.F. •••••••••.••• •••••.•• 5% Até 4.000 U.P.F. ••••••••••••• •••••••• 7 % Até 5.000 U.P.F. ••••.•••••••• •••.•••• 9%
 
@@ -65,15 +65,15 @@ lQ - A amort ização das presta ções será feita me- § Depar - diante desco 
 
 § 3Q - Quando se tratar de mutuário segurado facul tativo do IPEP, as prestações serão reajustadas, semestralmen te, de acordo com o índice oficial de atualização monetária.
 
-§ 4Q - As prestações incluem, além da parcela de amortização e juros, o valor corresponden te ao prêmio de seguro imo biliário, calculado nas mesmas condições dos financiamento s do Sis- tema Financeiro de Habitação.
+§ 4Q - As prestações incluem, além da parcela de amortização e juros, o valor corresponden te ao prêmio de seguro imo biliário, calculado nas mesmas condições dos financiamento s do Sistema Financeiro de Habitação.
 
-Art. 7Q - O saldo devedor do financiamento corres- ponderá ao produto de número de prestações vincendas, pelo valor da prestação, devidamente atualizada à data do cálculo.
+Art. 7Q - O saldo devedor do financiamento corresponderá ao produto de número de prestações vincendas, pelo valor da prestação, devidamente atualizada à data do cálculo.
 
-Art. BQ - Nas transferênci as dos imóveis financia- dos, de acordo com esta Lei, dar-se-á sub-rogação hipotecária, fi- cando assim mantidas as condições do contrato original.
+Art. BQ - Nas transferênci as dos imóveis financiados, de acordo com esta Lei, dar-se-á sub-rogação hipotecária, ficando assim mantidas as condições do contrato original.
 
-Art. 9Q - Será publicada no Diário Oficial do Es- tado, quinzenalmen te, a relação dos beneficiário s do empréstimo imo biliário, destacando-s e o valor total e o prazo do financiament o, bem como o valor da prestação inicial.
+Art. 9Q - Será publicada no Diário Oficial do Estado, quinzenalmen te, a relação dos beneficiário s do empréstimo imo biliário, destacando-s e o valor total e o prazo do financiament o, bem como o valor da prestação inicial.
 
-**Art. 10** - Os recursos próprios oriundos do retor- no das aplicações imobiliárias serão contabilizad os em conta pró- pria para reaplicação em novos financiament os.
+**Art. 10** - Os recursos próprios oriundos do retorno das aplicações imobiliárias serão contabilizad os em conta própria para reaplicação em novos financiament os.
 
 **Art. 11** - Esta Lei entra em vigor na data de sua publicação.
 

@@ -19,7 +19,7 @@ RESOLUÇÃO CONAMA nº 32, de 7 de dezembro de 1994 Publicada no DOU no 248, de 
 
 Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONAMA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006
 
-Define vegetação primária e secundária nos estágios ini- cial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado do Rio Grande do Norte.
+Define vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado do Rio Grande do Norte.
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada pela Lei no 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199253, e tendo em vista o disposto em seu Regimento Interno, e Considerando a necessidade de se definir vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica em cumprimento ao disposto no artigo 6o do Decreto no 750, de 10 de fevereiro de 1993, na Resolução CONAMA nº 10, de 1º de outubro de 1993, e a fim de orientar os procedimentos para licenciamento de atividades florestais no Estado do Rio Grande do Norte, resolve:
 
@@ -59,11 +59,11 @@ a) nesse estágio a área basal média varia de 4,00 (quatro) a 14,00 m² (quato
 
 Biomas quadrados) por ha;
 
-b) fisionomia arbórea e arbustiva predominando sobre a herbácea podendo cons- tituir estratos diferenciados; altura média variando entre 4,00 (quatro) e 10,00 m (dez metros);
+b) fisionomia arbórea e arbustiva predominando sobre a herbácea podendo constituir estratos diferenciados; altura média variando entre 4,00 (quatro) e 10,00 m (dez metros);
 
 c) cobertura arbórea variando de aberta a fechada, com ocorrência eventual de indivíduos emergentes;
 
-d) distribuição diamétrica apresentando amplitude moderada com predomínio dos pe- quenos diâmetros, com DAP médio variando de 4 (quatro) a 10 cm (dez centímetros);
+d) distribuição diamétrica apresentando amplitude moderada com predomínio dos pequenos diâmetros, com DAP médio variando de 4 (quatro) a 10 cm (dez centímetros);
 
 e) epífitas aparecendo com maior número de indivíduos e espécies em relação ao estágio inicial, sendo mais abundante na floresta ombrófila; f ) trepadeiras, quando presentes, são predominantemente lenhosas;
 
@@ -105,7 +105,7 @@ n) espécies indicadoras: n.1) Floresta Ombrófila Densa: Polypodium martonianum
 
 **Art. 4o** A caracterização dos estágios de regeneração da vegetação definidos no artigo 3 desta Resolução, não é aplicável para manguezais e restingas. o
 
-**Art. 5o** Os parâmetros de área basal média, altura média e DAP médio definidos nesta Resolução, excetuando-se manguezais e restinga, estão válidos para todas as demais for- mações florestais existentes no território do Estado do Rio Grande do Norte, previstas no Decreto nº 750/93; os demais parâmetros podem apresentar diferenciações em função das condições de relevo, clima e solos locais e do histórico do uso da terra, que também podem determinar a não ocorrência de uma ou mais espécies indicadoras, citadas no artigo 3o, o que não descaracteriza o seu estágio sucessional.
+**Art. 5o** Os parâmetros de área basal média, altura média e DAP médio definidos nesta Resolução, excetuando-se manguezais e restinga, estão válidos para todas as demais formações florestais existentes no território do Estado do Rio Grande do Norte, previstas no Decreto nº 750/93; os demais parâmetros podem apresentar diferenciações em função das condições de relevo, clima e solos locais e do histórico do uso da terra, que também podem determinar a não ocorrência de uma ou mais espécies indicadoras, citadas no artigo 3o, o que não descaracteriza o seu estágio sucessional.
 
 **Art. 6o** Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

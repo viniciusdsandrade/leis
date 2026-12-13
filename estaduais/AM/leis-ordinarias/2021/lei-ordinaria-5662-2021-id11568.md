@@ -81,7 +81,7 @@ por profissional legalmente habilitado em conselho de classe, ou ainda projeto e
 
 **§ 5º** Serão considerados empreendimentos ou atividades passíveis de licenciamento, por meio da LAC, aqueles listados em portaria específica, a ser editada pelo órgão ambiental licenciador, com consulta aos órgãos e entidades inerentes do setor.
 
-**§ 6º** Para obtenção da LAC, o requerente deverá estar ciente das condicionantes ambientais estabelecidas previamente pelo órgão licenciador, comprometendo- se ao seu atendimento, as quais deverão contemplar as medidas mitigadoras para a localização, implantação e operação dos empreendimentos e das atividades.
+**§ 6º** Para obtenção da LAC, o requerente deverá estar ciente das condicionantes ambientais estabelecidas previamente pelo órgão licenciador, comprometendo-se ao seu atendimento, as quais deverão contemplar as medidas mitigadoras para a localização, implantação e operação dos empreendimentos e das atividades.
 
 **§ 7º** A inclusão de empreendimento ou atividade no rol definido pelo órgão ambiental como passível de licenciamento via LAC não afeta procedimentos administrativos licenciados ou já iniciados em seu âmbito, permanecendo em tramitação, se já em curso, até a implantação da atividade no sistema.
 

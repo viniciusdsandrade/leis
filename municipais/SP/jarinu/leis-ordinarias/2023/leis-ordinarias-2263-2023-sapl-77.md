@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Acervo Revogaço. Sisca
 fonte: "https://sapl.jarinu.sp.leg.br/norma/77"
 fonte_texto: "https://sapl.jarinu.sp.leg.br/media/sapl/public/normajuridica/2023/77/lo_2263_2023.pdf"
 sha256_fonte: "336bc04a2c650037870026745a0b512ff27ec91966f50e53a9dedd8e02f29788"
-sha256_texto: "99294c2cd5837e37a29a76575aa781bc241f7d7d1cd8e8b9f14a1fea05459095"
+sha256_texto: "de02a0f27b954b62c3e87043e08c0d08d389bcb2df75a252115026d90622dcba"
 baixado_em: "2026-11-17"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-11-17"
 
 LEI Nº 2263 DE 08 DE DEZEMBRO DE 2023
 
-“Fixa o subsídio do Prefeito, Vice- Prefeito e Secretários do município de Jarinu para a 19ª Legislatura, a iniciar- se em 01 de janeiro de 2025 e dá outras providências”
+“Fixa o subsídio do Prefeito, Vice- Prefeito e Secretários do município de Jarinu para a 19ª Legislatura, a iniciar-se em 01 de janeiro de 2025 e dá outras providências”
 
   DÉBORA CRISTINA DO PRADO BELINELLO, Prefeita do Município de Jarinu, Estado de São Paulo, no uso de suas atribuições que lhe confere o artigo 62, III da Lei Orgânica do Município, faz saber que a Câmara Municipal aprovou e ela sanciona e promulga a presente Lei:
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140029
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140029/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140029"
-sha256_texto: "664b603c5921e59b6681c08bd48d9a4e3e3ff6785b0bc83e0f7a980c4b7502db"
+sha256_texto: "f6b0e56d02ab26c3c30f596b6b434d029fe5e8e9f4613b6ca97c6fb6a0478b1c"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Disit/SRRF04 nº 4032, de 20 de agosto de 2024
@@ -96,13 +96,13 @@ c) produtos vendidos a pessoa jurídica comercial exportadora com o fim específ
 
 d) nos casos “b” e “c” do item 13.3, o frete deverá referir-se ao transporte dos produtos até o ponto de saída do território nacional; e
 
-e) indicação na nota fiscal de que o produto transportado destina- se à exportação ou à formação de lote com a finalidade de exportação, a ser comprovado mediante Registro de Exportação. (...) 27. Registre-se que o conteúdo da Instrução Normativa SRF nº 595, de 27 de dezembro de 2005, supracitada, está reproduzido hoje na Instrução Normativa RFB nº 2.121, de 2022.
+e) indicação na nota fiscal de que o produto transportado destina-se à exportação ou à formação de lote com a finalidade de exportação, a ser comprovado mediante Registro de Exportação. (...) 27. Registre-se que o conteúdo da Instrução Normativa SRF nº 595, de 27 de dezembro de 2005, supracitada, está reproduzido hoje na Instrução Normativa RFB nº 2.121, de 2022.
 
 9. Adicionalmente, a título de informação, convém referir, ainda que de escantilhão, por
 
 brevidade de causa, trechos das ementas destoutros atos interpretativos que esclarecem aspectos diversos da questão ora consultada, estando seu inteiro teor disponibilizado no sítio oficial da Receita Federal na rede mundial de computadores. 10. A Solução de Consulta Cosit nº 257, de 17 de dezembro de 2018, dispõe: ASSUNTO: CONTRIBUIÇÃO PARA O PIS/PASEP SUSPENSÃO PREVISTA NOS §§ 6-A A 9º DO ART. 40 DA LEI Nº 10.865, DE 2004. FRETE CONTRATADO POR COMERCIAL EXPORTADORA. INAPLICABILIDADE. Somente pessoa jurídica preponderantemente exportadora regularmente habilitada perante a Secretaria da Receita Federal do Brasil pode contratar serviços de transporte (frete) com a suspensão da incidência da Contribuição para o PIS/Pasep prevista nos §§ 6-A a 9º do art. 40 da Lei nº 10.865, de 2004. Esta suspensão não alcança as receitas de frete obtidas por transportador subcontratado para a execução dos serviços de transporte.
 
-11. Preconiza a Solução de Consulta Cosit nº 585, de 21 de dezembro de 2017: ASSUNTO: CONTRIBUIÇÃO PARA O PIS/PASEP RECEITA DE FRETE. SUSPENSÃO. PESSOA JURÍDICA PREPONDERANTEMENTE EXPORTADORA. Estão sujeitas à suspensão da incidência da Contribuição para o PIS/Pasep as receitas de frete contratado por pessoa jurídica preponderantemente exportadora, no mercado interno, para o transporte dentro do território nacional de matérias- primas, produtos intermediários e materiais de embalagem adquiridos na forma do
+11. Preconiza a Solução de Consulta Cosit nº 585, de 21 de dezembro de 2017: ASSUNTO: CONTRIBUIÇÃO PARA O PIS/PASEP RECEITA DE FRETE. SUSPENSÃO. PESSOA JURÍDICA PREPONDERANTEMENTE EXPORTADORA. Estão sujeitas à suspensão da incidência da Contribuição para o PIS/Pasep as receitas de frete contratado por pessoa jurídica preponderantemente exportadora, no mercado interno, para o transporte dentro do território nacional de matérias-primas, produtos intermediários e materiais de embalagem adquiridos na forma do
 
 art. 40 da Lei nº 10.865, de 2004, e de produtos saídos de seu estabelecimento destinados à exportação até o ponto de saída do território nacional.
 

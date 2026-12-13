@@ -379,7 +379,7 @@ V - as contribuições e mensalidades autorizadas pelos segurados e pensionistas
 
 **§ 1.º** Para efeito deste artigo, sob pena de responsabilidade, qualquer reajuste, revisão ou modificação na remuneração ou no plano de carreira dos servidores, deverá ser precedido de estudo atuarial para a necess ária compatibilização dos respectivos Planos de Custeio Atuarial.
 
-**§ 2.º** Salvo em caso de divisão entre aqueles que a eles fizerem jus, nenhum dos benefícios previstos nesta Lei Complementar terá valor inferior a um salário- mínimo”.
+**§ 2.º** Salvo em caso de divisão entre aqueles que a eles fizerem jus, nenhum dos benefícios previstos nesta Lei Complementar terá valor inferior a um salário-mínimo”.
 
 “Art. 46 Salvo na hipótese de recolhimento indevido, não haverá restituição de contribuições”.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18595"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1981/18595/18595_texto_integral.pdf"
 sha256_fonte: "af61faa422e45155989287cfbe473bd7bc99d0f75bbaed34c13bd53aa8809f11"
-sha256_texto: "3d3cf8291c4f4ad2f54c31a1b8de066fdaf32f103f58516cdaa8d88cc37894a9"
+sha256_texto: "067072cd21e9210fe513ae7a3b0836b340c8067805482aac63b6119f1588126a"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ II - “Parte da passagem de pedestres, situada na quadra X do Jardim São Ferna
 
 **Artigo 3º** - Para a aquisição de cada parte da passagem para pedestres, os preços mínimos serão os constantes do artigo 1º que serão atualizados até o dia anterior ao da publicação do Edital de Concorrência.
 
-**Artigo 4º** - O pagamento dos preços das faixas de terreno deverá ser feito à vista, dentro de até 60 (sessenta) dias contados da data de homologação da concorrência, outorgando- se, no mesmo prazo, as respectivas escrituras.
+**Artigo 4º** - O pagamento dos preços das faixas de terreno deverá ser feito à vista, dentro de até 60 (sessenta) dias contados da data de homologação da concorrência, outorgando-se, no mesmo prazo, as respectivas escrituras.
 
 **Parágrafo único** - Não sendo recolhidos os preços devidos no prazo estabelecido no “caput” deste artigo, poderá o Poder Executivo determinar a anulação da concorrência ou reavaliação dos imóveis, para efeito de atualização dos respectivos preços, atendendo ao interesse público.
 

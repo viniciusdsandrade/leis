@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002400
 
 Esclarece sobre o endosso em cheques durante o periodo de incidencia do IPMF.
 
-Em face de duvidas levantadas por instituicoes integrantes do Sistema Financeiro Nacional a respeito do contido no art. 19, inciso I, da Lei Complementar n. 77, de 13.07.93, comunica- mos que o entendimento deste Banco Central e o de que, independente- mente de sua natureza -- endosso-recibo, endosso-transferencia (arts. 28 e 17 combinado com 46, respectivamente, da Lei n. 7.357, de 02.09.85) ou outra modalidade qualquer --, admite-se um unico endosso nos cheques pagaveis no Pais.
+Em face de duvidas levantadas por instituicoes integrantes do Sistema Financeiro Nacional a respeito do contido no art. 19, inciso I, da Lei Complementar n. 77, de 13.07.93, comunica- mos que o entendimento deste Banco Central e o de que, independentemente de sua natureza -- endosso-recibo, endosso-transferencia (arts. 28 e 17 combinado com 46, respectivamente, da Lei n. 7.357, de 02.09.85) ou outra modalidade qualquer --, admite-se um unico endosso nos cheques pagaveis no Pais.
 
 Brasilia (DF), 25 de agosto de 1993
 

@@ -19,16 +19,16 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESBOA, P.B.
 
 LEI N° 206, DE 11 DE NOVEMBRO DE 1948 Autoriza o Poder Executivo a abrir crédito especial para a cons : truçao de um edificio, destinado Coletoria de Sta. Luzia.
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica o Govêrno do Estado autorizado a incluir no plano de obras do atual exercício, a construção de um prédio, na cidade de Santa Luzia, para a Coletoria Esta dual.
 
-Parágrafo Único - O prédio mencionado terá de- pendência destinada à moradia do Coletor.
+Parágrafo Único - O prédio mencionado terá dependência destinada à moradia do Coletor.
 
 **Art. 28** - Para ocorrer à despesa constante da presente Lei é concedida, ao Poder Executivo, a autorização pa ra abrir, no presente exercício, o crédito de 0$ 120.000,00 ( Cento e vinte mil cruzeiros ).
 
 **Art. 38** - O credito a que se refere o artigo an terior sera transferido automaticamente para o exercício se - guinte, caso o Govêrno do Estado não o execute no ano em cur- SO e
 
-**Art. 48** - Revogam-se as disposições em contra- rio. Paço da Assembléia Legislativa do Estado da Pa raíba, em 11 de Novembro de 1948. Hario Jaeh trate 1° SEGRETARI
+**Art. 48** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Pa raíba, em 11 de Novembro de 1948. Hario Jaeh trate 1° SEGRETARI
 
-Publicada no DIÁRIO OFICIAL de 13 de novem- bro do corrente ano. SECRETARIA DA ASSEMBLÉIA, 13-Novembro-1948 1° Secretário
+Publicada no DIÁRIO OFICIAL de 13 de novembro do corrente ano. SECRETARIA DA ASSEMBLÉIA, 13-Novembro-1948 1° Secretário

@@ -21,10 +21,10 @@ LEI N. 2.259 de 27 de Maio mento da aula exce- †ednal de Sané e do Instituto 
 
 O Governador do Estado da Paraíba: Pago saber que o Poder Iegislarivo decreta e eu sancio ro a seguinte Dei:
 
-**Art. 18** - A aula excedente nos Colégios e Ginásios Is- taduais, bem como nu Tecola de Formação de irofessores do Institu- to de Educação, pará pase l razão de lf sôbre os vencinentos do ca tedrático, elevado-se, nesta proporção, toda vez que houver aumen to do valor atribuido so respectivo padrão.
+**Art. 18** - A aula excedente nos Colégios e Ginásios Is- taduais, bem como nu Tecola de Formação de irofessores do Instituto de Educação, pará pase l razão de lf sôbre os vencinentos do ca tedrático, elevado-se, nesta proporção, toda vez que houver aumen to do valor atribuido so respectivo padrão.
 
 **Art. 29** - Os carcos de Secretário dos Colégios Dstadu- ais de João Fessoa, Campina Grande e do Ginásio Estadual de Sapé, ficam erquadrados no Padrão "a".
 
-**Art. 3º** - Fica nutorizado o Poder Executivo a abrir, no corrente exercício, pela Secretaria de Mucação e Cultura, o crédi to especial até a importância de cinco milhões e cento e dezessete mil cruzeiros (0$5.117.000,00), para atender às despesas com a exe cução desta Lei. Ant. 4º - Esta Lei entrará em vigor na dela da sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 27 de Maio de 1960, 729 da Proclamação da Repúblico. só termonis de line
+**Art. 3º** - Fica nutorizado o Poder Executivo a abrir, no corrente exercício, pela Secretaria de Mucação e Cultura, o crédi to especial até a importância de cinco milhões e cento e dezessete mil cruzeiros (0$5.117.000,00), para atender às despesas com a exe cução desta Lei. Ant. 4º - Esta Lei entrará em vigor na dela da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 27 de Maio de 1960, 729 da Proclamação da Repúblico. só termonis de line
 
 PUDEI ALO NORO :m28/ 5 6șŘ REPUB. POM INCORRE DES. EN. 2-6- 61ś

@@ -21,7 +21,7 @@ LEI N° 1.552, DE 12 DE CUTUBRO DE 1956. Autoriza a concessão de peg são-
 
 O Presidente da Assembléia 12z saber que o Poder Ia- glalatiro do Estado decreta e promulga a seguinte leis
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a conci des a d. Clotildo Belmiro dos Santos, viúva do ex-soldado reforma- do da Policia Militar do Estado, João Augusto César, a pensão mano sal de 600,00 (seiscentos cruzeiros).
+**Art. 19** - Fica o Govêrno do Estado autorizado a conci des a d. Clotildo Belmiro dos Santos, viúva do ex-soldado reformado da Policia Militar do Estado, João Augusto César, a pensão mano sal de 600,00 (seiscentos cruzeiros).
 
 **Art. 28** - O Chefe do Poder Exeoutivo f1oa Igualmente autorizado a abrir o crédito especial, até a luportância de (fesce» 2,400,00 (doia mil e quatrocentos cruseiros), para ocorrer à despa sa desta lei, no vigente exercicio.
 

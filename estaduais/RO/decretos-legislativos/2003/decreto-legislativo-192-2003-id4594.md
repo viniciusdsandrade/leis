@@ -25,7 +25,7 @@ li-Paraná.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA decreta:
 
-Faço saber que a Assembléia Legislativa, com fulcro no Decreto Legislativo n° 155, de 27 de se- tembro de 2001, alterado pelo Decreto Legislativo n° 165, de 28 de julho de 2003, decretou, e eu, Carlão de Oliveira, Presidente, promulgo o seguinte Decreto Legislativo:
+Faço saber que a Assembléia Legislativa, com fulcro no Decreto Legislativo n° 155, de 27 de setembro de 2001, alterado pelo Decreto Legislativo n° 165, de 28 de julho de 2003, decretou, e eu, Carlão de Oliveira, Presidente, promulgo o seguinte Decreto Legislativo:
 
 **Art. 10** Fica concedida a Medalha do Mérito Legislativo a Vossa Reverendíssima Dom Antônio Possamai, Bispo de Ji-Paraná, pelos relevantes serviços prestados ao Estado de Rondônia e ao Poder Legislativo.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/83090/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/83090/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "83090"
-sha256_texto: "74fb663fcc1527353c205522e35de934e23b6de2175efc0c07e7e53d3555e50c"
+sha256_texto: "b9b3a595fccad0bfa5373357958237f90b90a9999002672adf8208c116588441"
 baixado_em: "2026-10-16"
 ---
 # Portaria SRRF04 nº 217, de 24 de maio de 2017
@@ -27,7 +27,7 @@ O SUPERINTENDENTE DA RECEITA FEDERAL DO BRASIL NA 4ª REGIÃO FISCAL, no uso das
 
 **Art. 2º** Transferir competências, no âmbito da Delegacia da Receita Federal do Brasil em Maceió - DRF/MAC, entre a Seção de Orientação e Análise Tributária - SAORT e as Agências da Receita Federal do Brasil - ARFs, para atuarem no controle e operacionalização dos pedidos de reembolso, restituição e compensação de créditos tributários controlados em processo administrativo, independentemente do domicílio fiscal do contribuinte.
 
-**Art. 3º** Autorizar o Delegado da Receita Federal do Brasil em Maceió a instituir Grupos Locais de Trabalho para análise de processos administrativos fiscais e processos de reembolso, restitui- ção e compensação tributárias, de interesse de contribuintes de sua jurisdição, composto por servidores da SACAT, SAORT e ARFs, de acordo com sua conveniência, visando equacionar seus estoques.
+**Art. 3º** Autorizar o Delegado da Receita Federal do Brasil em Maceió a instituir Grupos Locais de Trabalho para análise de processos administrativos fiscais e processos de reembolso, restituição e compensação tributárias, de interesse de contribuintes de sua jurisdição, composto por servidores da SACAT, SAORT e ARFs, de acordo com sua conveniência, visando equacionar seus estoques.
 
 **Parágrafo único.** Os integrantes dos Grupos Locais de Trabalho terão competência para análise e movimentação dos processos administrativos selecionados, independentemente do domicílio fiscal do contribuinte, bem como para efetuar os respectivos registros nos sistemas informatizados.
 

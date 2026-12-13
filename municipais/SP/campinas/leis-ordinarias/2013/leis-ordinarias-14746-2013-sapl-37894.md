@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/37894"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37894/37894_texto_integral.pdf"
 sha256_fonte: "79355fad326ac51083c3a84a3c54bc6a78efac247b26ed5428704017a3f9fe2d"
-sha256_texto: "a4b3fa1b84c7dedf69edc59a8e8d38a4323503240e27eab9320dd49b5e29f47d"
+sha256_texto: "29dec3babafffd8d6e7a1f9e291db9c481f1ad825a3d5ff833967a5bd8f63d61"
 baixado_em: "2026-10-21"
 ---
 
@@ -83,7 +83,7 @@ Art. 4º- Os membros do Conselho Municipal de Desenvolvimento Rural e do Agroneg
 
 Art. 5º- O mandato dos membros do Conselho Municipal de Desenvolvimento Rural e do Agronegócio será de 2 (dois) anos, permitida a recondução para igual período.
 
-§1º- O presidente do Conselho será indicado pelo Prefeito Municipal de Campinas, o vice- presidente e o secretário serão eleitos por maioria absoluta dos membros do Conselho.
+§1º- O presidente do Conselho será indicado pelo Prefeito Municipal de Campinas, o vice-presidente e o secretário serão eleitos por maioria absoluta dos membros do Conselho.
 
 §2º- As funções de presidência, de vice-presidência, de secretário e dos demais membros do Conselho não serão remuneradas a qualquer título, sendo, porém, consideradas de relevante interesse público.
 

@@ -21,11 +21,11 @@ Art. 1." — Fica organizada a Força Publica Militar do Estado, que paa- no a L
 
 A) COMMANDO GERAL:
 
-b) TROPA; O COMMANDO GERAL é constituido: Estado-Maior, Companhia Ex- tra-numeraria e Centro de Instrucção. A TROPA é constituida de dois Batalhões de Caçadores, uma Com- panhia de Metralhadoras, um Esquadrão de Cavallaria (menos dois pelotões) e OS SERVIÇOS compõem-se de Contadoria, Almoxarifado, Transportes, un Corpo de Bombeiros. Transmissão, Reparos e Conservação; Officinas de reparações, Iluminação, $ 1.º - Cada Batalhão de Caçadores é composto de: Estado-Maior, um Pelotão Extranumerario e três Companhias. $ 2.° - O Corpo de Bombeiros é constilnido de um Pelotão;
+b) TROPA; O COMMANDO GERAL é constituido: Estado-Maior, Companhia Extra-numeraria e Centro de Instrucção. A TROPA é constituida de dois Batalhões de Caçadores, uma Companhia de Metralhadoras, um Esquadrão de Cavallaria (menos dois pelotões) e OS SERVIÇOS compõem-se de Contadoria, Almoxarifado, Transportes, un Corpo de Bombeiros. Transmissão, Reparos e Conservação; Officinas de reparações, Iluminação, $ 1.º - Cada Batalhão de Caçadores é composto de: Estado-Maior, um Pelotão Extranumerario e três Companhias. $ 2.° - O Corpo de Bombeiros é constilnido de um Pelotão;
 
 **§ 30** — O Esquadrão de Cavallaria é constituido de um pelotão.
 
-**Art. 20°** - O pessoal excedente deverá ser aproveitado no preenchi- mento das vagas que se derem no quadro geral, podendo constituir um quadro de delegados e sub-delegados.
+**Art. 20°** - O pessoal excedente deverá ser aproveitado no preenchimento das vagas que se derem no quadro geral, podendo constituir um quadro de delegados e sub-delegados.
 
 **Art. 3.º** - Fica fixada em 35000 a elapa das praças.
 
@@ -33,11 +33,11 @@ b) TROPA; O COMMANDO GERAL é constituido: Estado-Maior, Companhia Ex- tra-numer
 
 O Governador do Estado terá, como ajudante de ordens, um official da Policia Militar, á sua escolha.
 
-**Art. 6.°** - O 1.° Batalhão de Caçadores terá séde na capital; o 2° Ba- talhão de Caçadores, com suas sub-unidades, terá séde onde determinar o Go- — Os vencimentos dos componentes da Policia Militar serão vernador do Estado. os da tabella n° 2, annexa, comprehendendo o més commercial. - O Governador do Estado poderá augmentar ou diminuir o
+**Art. 6.°** - O 1.° Batalhão de Caçadores terá séde na capital; o 2° Batalhão de Caçadores, com suas sub-unidades, terá séde onde determinar o Go- — Os vencimentos dos componentes da Policia Militar serão vernador do Estado. os da tabella n° 2, annexa, comprehendendo o més commercial. - O Governador do Estado poderá augmentar ou diminuir o
 
 **Art. 9º** — As ajudas de custo, diarias, serão pagas de accôrdo com a effectivo da Policia Militar
 
-**Art. 10** - O Commando da Policia Militar poderá requisitar da Se-. creatria da Fazenda as importancias necessarias, para as despêsas de urgen- cia e de prompto pagamento, mediante empenho, chedecendo, perém, ao duo- decimo das respectivas verbas inclusive as importancias para pagamento de ajuda de custo a officiaes; ficando o responsavel por esses adeantamentos su- leito a prestações de contas, pela forma estabeleció no Regimento de Secre-
+**Art. 10** - O Commando da Policia Militar poderá requisitar da Se-. creatria da Fazenda as importancias necessarias, para as despêsas de urgencia e de prompto pagamento, mediante empenho, chedecendo, perém, ao duodecimo das respectivas verbas inclusive as importancias para pagamento de ajuda de custo a officiaes; ficando o responsavel por esses adeantamentos su- leito a prestações de contas, pela forma estabeleció no Regimento de Secre-
 
 **Art. 11** - O presente decreto entrará em vigor em 1° de janeiro do taria da Fazenda. anno proximo vindouro.
 

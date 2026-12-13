@@ -63,7 +63,7 @@ VIII - armazenamento de resíduos a contenção temporária de resíduos, em ár
 
 **Art. 6º** - O licenciamento, o controle e a fiscalização de todo e qualquer sistema, público ou privado, de geração, coleta, transporte, armazenamento, tratamento e disposição final de resíduos perigosos, nos aspectos concernentes aos impactos sobre o meio ambiente e a saúde humana, são de responsabilidade dos órgãos ambientais e de saúde pública competentes.
 
-**Art. 7º** - O produtor ou o gerador de resíduos perigosos serão responsáveis pelo transporte, pelo armazenamento, pela reciclagem, pelo tratamento e pela disposição final dos resíduos do empreendimento, e co- responsáveis no caso de transferência a terceiros.
+**Art. 7º** - O produtor ou o gerador de resíduos perigosos serão responsáveis pelo transporte, pelo armazenamento, pela reciclagem, pelo tratamento e pela disposição final dos resíduos do empreendimento, e co-responsáveis no caso de transferência a terceiros.
 
 **Art. 8º** - O produtor ou o gerador poderão encaminhar os resíduos perigosos à unidade receptora de resíduos perigosos operada por terceiros, para fins de reutilização, reciclagem, tratamento ou disposição final, desde· que a unidade esteja devidamente licenciada pelo órgão ambiental competente, mediante autorização específica para o transporte dos resíduos.
 
@@ -115,7 +115,7 @@ art. 65 da Constituição Estadual, decidi vetar parcialmente, por contrariar o 
 
 Razões de veto
 
-Uma vez que a competência para legislar sobre proteção ao meio ambiente é concorrente à União, aos Estados e ao Distrito Federal, como bem disciplina o art. 24 da Constituição Pátria, contemplado pela Constituição Estadual no seu art. 7°, e verificando- se a legislação estadual relacionada à proteção do meio ambiente, vê- se que a Paraíba não tem nenhuma lei que disponha sobre resíduos sólidos perigosos.
+Uma vez que a competência para legislar sobre proteção ao meio ambiente é concorrente à União, aos Estados e ao Distrito Federal, como bem disciplina o art. 24 da Constituição Pátria, contemplado pela Constituição Estadual no seu art. 7°, e verificando-se a legislação estadual relacionada à proteção do meio ambiente, vê-se que a Paraíba não tem nenhuma lei que disponha sobre resíduos sólidos perigosos.
 
 O Projeto de lei não deixa de ser interessante, inclusive, por estar de acordo com as resoluções do CONAMA e Legislação Federal pertinentes. Entretanto, o veto se deve ao fato de que no Estado da Paraíba existem inúmeros empreendimentos que produzem resíduos radioativos. Dependentes, portanto, de preocupação por parte deste ente federativo.
 

@@ -22,7 +22,7 @@ CARTA–CIRCULAR Nº 1.646
 
 Comunicamos que o valor limite dos cheques a serem trocados nas sessões específicas, de que trata o MNI 4–3–6–6, em todos os Sistemas Integrados Regionais de Compensação, fica alterado para o equivalente, em cruzado, a 25 OTN, com arredondamento para a unidade de milhar mais próxima, exclusive.
 
-2. A propósito, informamos, ainda, que o valor–limite de que se trata deve ser reajustado no primeiro dia útil dos meses de março, junho, setembro e dezembro, considerando- se os valores da OTN publicados, respectivamente, nos meses de fevereiro, maio, agosto e novembro.
+2. A propósito, informamos, ainda, que o valor–limite de que se trata deve ser reajustado no primeiro dia útil dos meses de março, junho, setembro e dezembro, considerando-se os valores da OTN publicados, respectivamente, nos meses de fevereiro, maio, agosto e novembro.
 
 3. O novo valor–limite, tendo por base o valor da OTN publicado em maio/87, passará a vigorar nas sessões especificas de troca a partir de data a ser divulgada pelo Banco do Brasil S.A., na qualidade de Executante do Serviço de Compensação de Cheques e Outros Papéis.
 

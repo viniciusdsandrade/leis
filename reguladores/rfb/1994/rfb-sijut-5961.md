@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5961/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5961/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5961"
-sha256_texto: "460ef22e6d036e58ac2ae5daa9c306689f6d2ba17f80d123be1e413bfa1fc49b"
+sha256_texto: "939c57aa524ba2780d13bc66fd28392774ce7faf3f4e12d2a0e2dd6c94114075"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Normativo Cosit nº 20, de 15 de abril de 1994
@@ -23,6 +23,6 @@ Dispõe sobre o preenchimento do Anexo 2 do Formulário I.
 
 O COORDENADOR-GERAL DO SISTEMA DE TRIBUTAÇÃO , no uso das atribuições que lhe confere o art. 147, inciso III, do Regimento Interno aprovado pela Portaria MEFP nº 606, de 3 de setembro de 1992,
 
-declara, em caráter normativo, às Superintendências Regionais e aos demais inte- ressados, que os valores correspondentes às participações de administradores e partes beneficiárias, deverão ser incluídos na linha 04/07 do Anexo 2 - Participações não Dedutíveis, do Formulário I.
+declara, em caráter normativo, às Superintendências Regionais e aos demais interessados, que os valores correspondentes às participações de administradores e partes beneficiárias, deverão ser incluídos na linha 04/07 do Anexo 2 - Participações não Dedutíveis, do Formulário I.
 
 ARISTÓFANES FONTOURA DE HOLANDA

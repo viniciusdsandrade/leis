@@ -4,7 +4,7 @@ uf: "BA"
 tipo: "Lei Ordinária"
 numero: "6329"
 data: 1991-10-21
-ementa: "Institui a obrigatoriedade da apresen-tação da Caderneta de Vacinação para matrícula dos estudantes menores de 7 anos de idade, nos estabelecimentos de ensino público e privado."
+ementa: "Institui a obrigatoriedade da apresentação da Caderneta de Vacinação para matrícula dos estudantes menores de 7 anos de idade, nos estabelecimentos de ensino público e privado."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-6329-de-21-de-outubro-de-1991"
@@ -16,7 +16,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA BAHIA PROMULGA E FAZ PUBLIC
 
 LEI Nº 6.329 DE 21 DE OUTUBRO DE 1991
 
-Institui a obrigatoriedade da apresen-tação da Caderneta de Vacinação para matrícula dos estudantes menores de 7 anos de idade, nos estabelecimentos de ensino público e privado.
+Institui a obrigatoriedade da apresentação da Caderneta de Vacinação para matrícula dos estudantes menores de 7 anos de idade, nos estabelecimentos de ensino público e privado.
 
 A ASSEMBLÉIA LEGISLATIVA
 

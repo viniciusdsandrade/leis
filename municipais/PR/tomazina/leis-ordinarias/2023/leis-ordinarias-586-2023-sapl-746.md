@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tomazina.pr.leg.br/norma/746"
 fonte_texto: "https://sapl.tomazina.pr.leg.br/media/sapl/public/normajuridica/2023/746/lei_586-2023_-_cria_conselho_direitos_da_mulher.pdf"
 sha256_fonte: "b605916dc3345b79c4926e28cee923cca056d00f592c0f86f6648b5e61bc7bf0"
-sha256_texto: "04601662a20c3352c728aa9648464491027760e2b2cfd0cbb2b91f5308f21c97"
+sha256_texto: "afceb8cfcf0d36a3e069fb9ac0efb5c7bf44660ed5be3b1d966fcc6a5e953ad9"
 baixado_em: "2026-10-16"
 ---
 
@@ -125,7 +125,7 @@ III - secretária-geral.
 
 **Art. 7°.** O COMDIM poderá convidar para participar de suas sessões, com direito a voz, mas sem direito a voto, representantes de entidades e órgãos públicos ou privados, cuja participação seja considerada importante diante da pauta da sessão, e pessoas que, por seus conhecimentos e experiências profissionais, possam contribuir para as discussões das matérias em exame.
 
-**Art. 8°.** O Conselho Municipal dos Direitos da Mulher reunir- se-á ordinariamente a cada mês e, extraordinariamente, por convocação de seu Presidente ou a requerimento da maioria de seus membros.
+**Art. 8°.** O Conselho Municipal dos Direitos da Mulher reunir-se-á ordinariamente a cada mês e, extraordinariamente, por convocação de seu Presidente ou a requerimento da maioria de seus membros.
 
 **Art.9°.** A administração Municipal deverá proporcionar ao Conselho Municipal dos Direitos da mulher - COMDIM, recursos materiais e humanos necessários ao seu regular funcionamento.
 

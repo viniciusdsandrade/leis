@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.turiuba.sp.leg.br/norma/2"
 fonte_texto: "https://sapl.turiuba.sp.leg.br/media/sapl/public/normajuridica/2003/2/lei_organica_02_-_18-08-2003_28124530.pdf"
 sha256_fonte: "fd9dd86ca316cd273a4690a0444e386b36c95e264ccacdd837822863fd87a37f"
-sha256_texto: "ad0b21903a7a39a606ef9ceef379d71ac95167b913420de009695b589b76ee01"
+sha256_texto: "f63535fa907cfada43fb5a4763ed175de53e5416cd3821d997dd979609cd53c4"
 baixado_em: "2026-10-15"
 ---
 
@@ -166,7 +166,7 @@ Il - insignia de Honra ao Mérito - as pessoas que tenham prestado relevantes se
 
 **§ 1°** - O Vereador que não tomar posse na sessão prevista neste artigo, deverá faze-lo no prazo de 15 (quinze) dias, perante a Mesa, salvo motivo, aceito pela Câmara.
 
-**§ 2°** - No ato da posse, os Vereadores deverão desincompatibilizar- se, Na mesma ocasiao e ao termino do mandato deverão fazer declaração de seus bens, que será transcrita em livro próprio, constando de ata o seu resumo. × 05 >
+**§ 2°** - No ato da posse, os Vereadores deverão desincompatibilizar-se, Na mesma ocasiao e ao termino do mandato deverão fazer declaração de seus bens, que será transcrita em livro próprio, constando de ata o seu resumo. × 05 >
 
 Sub-Seção I Da Licença do Vereador
 
@@ -508,7 +508,7 @@ lei original, observado o prazo estipulado no paragrafo 69.
 
 **Parágrafo único** - O decreto legislativo aprovado pelo Plenário, em um só turno de votação, será promulgado pelo Presidente da Câmara.
 
-**Art. 50** - O projeto de resolução é a proposição destinada a regular matéria político-administrativa da Câmara, de suas competência exclusivas, e não depende de sanção do Prefeito, terá um só turno de votação exigindo- se maioria simples será promulgado pelo Presidente da Camara e na sua ausência deste pelo Vice.
+**Art. 50** - O projeto de resolução é a proposição destinada a regular matéria político-administrativa da Câmara, de suas competência exclusivas, e não depende de sanção do Prefeito, terá um só turno de votação exigindo-se maioria simples será promulgado pelo Presidente da Camara e na sua ausência deste pelo Vice.
 
 **Parágrafo único** - O projeto de resolução aprovado pelo Plenário, em um só turno de votação, será promulgado pelo Presidente da Câmara.
 
@@ -614,7 +614,7 @@ XX - superintender a arrecadação dos tributos e preços bem como a guarda e ap
 
 XXI - colocar à disposição da Câmara, dentro de 15 (quinze) dias de sua requisição, as quantias que devem ser despendidas de uma só vez, e até o dia 20 (vinte) de cada mês, parcela correspondente ao duodécimo de sua dotação orçamentária:
 
-XXII - aplicar multas previstas em lei e contratos, bem como relevá- las quando impostas irregularmente;
+XXII - aplicar multas previstas em lei e contratos, bem como relevá-las quando impostas irregularmente;
 
 XXIII - resolver sobre os requerimentos, reclamações ou representações que lhe forem dirigidos:
 
@@ -784,7 +784,7 @@ Constituição Federal esta Lei Orgânica e demais disposições legais conceren
 
 ##### Seção V Mandato Eletivo do Servidor
 
-**Art. 94** - Ao servidor municipal no tocante a mandato eletivo observar- se-á as disposições constitucionais e legais pertinentes TITULO IV Da Administração Financeira
+**Art. 94** - Ao servidor municipal no tocante a mandato eletivo observar-se-á as disposições constitucionais e legais pertinentes TITULO IV Da Administração Financeira
 
 #### Capítulo I Dos Tributos Municipais
 

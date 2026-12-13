@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141545
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141545/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141545"
-sha256_texto: "922bbc1949da66bb285ad62ac60daf728752feb2a6d1c63eacbfd64929e4b650"
+sha256_texto: "dcba4b2e8b114da537dece0332dd33609acce955c2b6c49fc085ac0dca4db9d9"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98359, de 25 de outubro de 2024
@@ -110,7 +110,7 @@ CONCLUSÃO
 
 17. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1 e Nota 5 do Capítulo 48 (texto da posição 48.02), RGI 6 (texto da subposição de primeiro nível 4802.6 e da subposição de segundo nível 4802.61) e RGC 1 (texto do item 4802.61.9 e do subitem 4802.61.99), da NCM constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, e em subsídios extraídos das Notas Explicativas do Sistema Harmonizado (Nesh), aprovadas pelo Decreto nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, e alterações posteriores, a mercadoria CLASSIFICA-SE no código NCM/SH 4802.61.99.
 
-3 As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo- se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
+3 As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
 ORDEM DE INTIMAÇÃO
 

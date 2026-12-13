@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tamarana.pr.leg.br/norma/3"
 fonte_texto: "https://sapl.tamarana.pr.leg.br/media/sapl/public/normajuridica/2002/3/lei_organica_.pdf"
 sha256_fonte: "54744d3b78a8918cc2a7d0d07de1ffc451d2d112e7fb96748ae357abed084282"
-sha256_texto: "34df9e543c8472e38fc7a9fd9974857b86d8376e0f95a91f8fc20c4620a73e47"
+sha256_texto: "0937ba13a8a6c71766e3ddf140d30be2caaedbb923ae5390a5d1d67096c4df76"
 baixado_em: "2026-10-16"
 ---
 
@@ -1655,7 +1655,7 @@ IV – acesso do cidadão a todas as informações da política municipal de sa�
 
 V – utilização do método epidemiológico para planejamento.
 
-Parágrafo único: as conferências municipais de saúde e conselhos municipais e distritais de saúde serão criados por lei, sendo que estes terão caráter deliberativo e paritário, garantindo- se a participação dos usuários, prestadores de serviço e gestores, na sua composição.
+Parágrafo único: as conferências municipais de saúde e conselhos municipais e distritais de saúde serão criados por lei, sendo que estes terão caráter deliberativo e paritário, garantindo-se a participação dos usuários, prestadores de serviço e gestores, na sua composição.
 
 **Art. 103** - A assistência à saúde é livre à iniciativa privada.
 
@@ -2011,7 +2011,7 @@ XXII – as obras, serviços, compras e alienações contratadas de forma parcel
 
 **§ 1°** - A publicidade de atos, programas, obras, serviços e campanhas de órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou de servidores públicos.
 
-**§ 2°** - Trimestralmente, a administração pública direta, indireta ou fundacional, de qualquer dos Poderes do Município, publicará, em seu órgão oficial, relatório das despesas com a propaganda e publicidade dos atos, programas, obras, serviços e campanhas, especificando- se os nomes dos veículos de comunicação e as respectivas quantias a eles pagas.
+**§ 2°** - Trimestralmente, a administração pública direta, indireta ou fundacional, de qualquer dos Poderes do Município, publicará, em seu órgão oficial, relatório das despesas com a propaganda e publicidade dos atos, programas, obras, serviços e campanhas, especificando-se os nomes dos veículos de comunicação e as respectivas quantias a eles pagas.
 
 **§ 3°** - A não observância do disposto nos incisos II, III, IV, IX e XXII do caput deste artigo implicará a nulidade do ato e a punição da autoridade responsável nos termos da lei.
 

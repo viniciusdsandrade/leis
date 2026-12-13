@@ -21,7 +21,7 @@ Reconhece de Utilidade Pública e dá outras providências .
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconhecida de Utilidade Pública a Associação Comunitária "José Caxias de Lima", com sede no Distri- to São José do Município de Pilar - PB.
+Art. lO - Fica reconhecida de Utilidade Pública a Associação Comunitária "José Caxias de Lima", com sede no Distrito São José do Município de Pilar - PB.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 

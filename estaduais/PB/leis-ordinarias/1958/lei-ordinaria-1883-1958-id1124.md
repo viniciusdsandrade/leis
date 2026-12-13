@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 58
 
-LEI N. 1.883 de 3 de Dezembro Autoriza o Govergador do istado a conceder pensao e da ou- tras providencias.
+LEI N. 1.883 de 3 de Dezembro Autoriza o Govergador do istado a conceder pensao e da outras providencias.
 
 O Governador do Estado da Parafba: Faço saber que o Poder Legislativo decreta e eu sanciono a se guinte Lei:
 

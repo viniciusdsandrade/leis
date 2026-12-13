@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PUBLICACAO EM SUPLEMENT
 fonte: "https://sapl.campinas.sp.leg.br/norma/39044"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/39044/39044_texto_integral.pdf"
 sha256_fonte: "18ff623eb0a9c64de7e052f6eace9bb455996396de1e1ea1d731b935117773a0"
-sha256_texto: "ec39784d4acb81a748de1c4b6bbae8b034b314f2bffc18ab5257e28e7970884e"
+sha256_texto: "e1487f32c4300ba52c158ae5abc78e6ec22fb93874b1a1b097d56bc29dcb1196"
 baixado_em: "2026-10-21"
 ---
 
@@ -47,7 +47,7 @@ TOTAL DA ADMINISTRAÇÃO DIRETA 4.034.633.236,00
 
 2.2. RECEITAS DE CAPITAL 83.100,00
 
-2.3. RECEITA DE CONTRIBUIÇÕES INTRA- ORÇAMENTÁRIA 292.218.086,00
+2.3. RECEITA DE CONTRIBUIÇÕES INTRA-ORÇAMENTÁRIA 292.218.086,00
 
 TOTAL DAS AUTARQUIAS E FUNDAÇÕES 507.487.048,00
 
@@ -111,7 +111,7 @@ CEASA – CENTRAIS DE ABASTECIMENTO DE CAMPINAS S/A. 38.583.500,00 CIATEC – CO
 
 TOTAL 253.431.025,00
 
-**Art. 8º** - Poderá o chefe do Executivo realizar operações de crédito por antecipação de receita, com a finalidade de manter o equilíbrio orçamentário- financeiro do Município, observados os limites fixados para Estados e Municípios em resolução do Senado Federal.
+**Art. 8º** - Poderá o chefe do Executivo realizar operações de crédito por antecipação de receita, com a finalidade de manter o equilíbrio orçamentário-financeiro do Município, observados os limites fixados para Estados e Municípios em resolução do Senado Federal.
 
 **Art. 9º** - Fica o Poder Executivo autorizado a contrair financiamentos com agências nacionais e/ou internacionais oficiais de crédito para aplicações em investimentos fixados nesta Lei, bem como oferecer as contra-garantias necessárias à obtenção de garantia do Tesouro Nacional para realização destes financiamentos.
 

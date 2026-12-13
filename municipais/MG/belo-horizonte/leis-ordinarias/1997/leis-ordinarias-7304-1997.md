@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei7304.doc); promulgaçã
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/7304/1997"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761c9ec5b6011cba019bb20445"
 sha256_fonte: "924662ec39facb375364ce7eb8c3dc8716560947d0e6188d82438729f17c6910"
-sha256_texto: "ca76d7a02d3801942241c3b2da3bb8869bf9dc7ab464dcd5d638bb7d93b1b056"
+sha256_texto: "2d9c126f700184ce24de12261b82f3ef556342d75e78c20e268ab473068c37da"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -25,7 +25,7 @@ revogada: null
 
 O Povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art.1º** - Passa a denominar- se Cândido Portinari a Rua Cinquenta (cód. 79.635) do Bairro Floramar.
+**Art.1º** - Passa a denominar-se Cândido Portinari a Rua Cinquenta (cód. 79.635) do Bairro Floramar.
 
 **Art.2º** - O Executivo providenciará a colocação de placas indicativas, bem como a devida comunicação à CEMIG, à COPASA, à ECT e à TELEMIG.
 

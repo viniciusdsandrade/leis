@@ -19,12 +19,12 @@ baixado_em: 2026-10-15
 
 LEI N° 245, DE 3 DE DEZEMBRO DE 1948 Concede uma subvenção anual a Sociedade Beneficente S. Vicente de Paula, da cidade de Esperança.
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica concedida a subvenção anual de @$ 6.000,00 ( Seis mil cruzeiros ) Sociedade Beneficente ạẠạ. Vicente de Paula", da cidade de Esperança.
 
 **Art. 28** - Fica o Govêrno do Estado autorizado a abrir o crédito necessário para ocorrer à despesa constanteda presente lei, no atual exercício.
 
-**Art. 38** - Revogam-se as disposições em contrá - rio. Paço da Assembléia Legislativa do Estado da Pa- raíba, em 3 de Dezembro de 1948. Jacsh Gilheme Franz Celinersaben
+**Art. 38** - Revogam-se as disposições em contrá - rio. Paço da Assembléia Legislativa do Estado da Paraíba, em 3 de Dezembro de 1948. Jacsh Gilheme Franz Celinersaben
 
-PUBLICADA no DIARIO OFICIAL do día 7 de de- zembro corrente. SECRETARIA De ASSEMBLÈIA LEGISLATIVA, 9 de dezem bro de 1948. 1° Secretario
+PUBLICADA no DIARIO OFICIAL do día 7 de dezembro corrente. SECRETARIA De ASSEMBLÈIA LEGISLATIVA, 9 de dezem bro de 1948. 1° Secretario

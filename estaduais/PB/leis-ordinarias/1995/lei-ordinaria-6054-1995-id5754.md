@@ -21,9 +21,9 @@ Reconhece de utilidade pública a Associação Comunitafia de Mara- caipe, com s
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de utilidade pública a As- sociação Comunitária de Maracaipe (ACOMAR), com sede e foro na cidade de Itabaiana, neste Estado.
+**Art. 10** - Fica reconhecida de utilidade pública a Associação Comunitária de Maracaipe (ACOMAR), com sede e foro na cidade de Itabaiana, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 

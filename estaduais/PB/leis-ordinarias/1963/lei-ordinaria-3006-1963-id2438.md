@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 3,006, DE 27 DE ABRIT DE 1963 Rea Justa os so0 dos membros da. • Ministezie tipo rizitar o de
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei: Art, 18 - De cargos de Magiatratara, mindo tério Públioo o Juntiga R1I1ter, e ou a flos aquiperados per 101, ora Lategrentes do Quadro Formanente do Jotado, passa constituis ua Quadro sopooial, con oe seguintes simbolos • Joros nomeado, rentes já inalaidas ao vantaçons de paridades EMBOLOS 60-000,00 2б-д 0000000. 63.500,00 .... 85-3 67.000,00 70.500.00 .... 74.1000, 0șŘ .... .... 87-6 .ŘŚę 77.500-0 23-7. 32.000.00 ... Perdernto único - Floan alanaitlondons
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: Art, 18 - De cargos de Magiatratara, mindo tério Públioo o Juntiga R1I1ter, e ou a flos aquiperados per 101, ora Lategrentes do Quadro Formanente do Jotado, passa constituis ua Quadro sopooial, con oe seguintes simbolos • Joros nomeado, rentes já inalaidas ao vantaçons de paridades EMBOLOS 60-000,00 2б-д 0000000. 63.500,00 .... 85-3 67.000,00 70.500.00 .... 74.1000, 0șŘ .... .... 87-6 .ŘŚę 77.500-0 23-7. 32.000.00 ... Perdernto único - Floan alanaitlondons
 
 a) Do catabolo 27-7, DesnaDaseadores, Fran rador Geral e Sabprocurador Geral;
 

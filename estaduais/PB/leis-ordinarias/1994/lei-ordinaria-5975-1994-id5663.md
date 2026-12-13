@@ -21,19 +21,19 @@ Institui o Fundo de Risco de Operações de Fomento e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica instituído o Fundo de Risco de Opera- ções de Fomento - FUNDEF, com o objeto de assegurar a cobertura de inadimplência de financiamentos de projetos e programas prioritá- rios ao desenvolvimento económico e social do Estado da Paraíba.
+Art. lQ - Fica instituído o Fundo de Risco de Operações de Fomento - FUNDEF, com o objeto de assegurar a cobertura de inadimplência de financiamentos de projetos e programas prioritários ao desenvolvimento económico e social do Estado da Paraíba.
 
 Art. 2Q - Constituem recursos do FUNDEF:
 
 I - dotações orçamentárias;
 
-II - receitas provenientes de aplicações das disponi- bilidades, inclusive no mercado financeiro;
+II - receitas provenientes de aplicações das disponibilidades, inclusive no mercado financeiro;
 
 III - recuperação de créditos cobertos pelo Fundo;
 
 IV - outras fontes não onerosas.
 
-Art. 3Q - Os recursos do FUNDEF serão depositados no PARAIBAN - Banco do Estado da Paraíba S/A e aplicados na cobertura de eventuais inadimplências de financiamentos rurais, industriais e agroindustriais, realizados pelo banco depositário com recursos próprios ou oriundos de repasses e refinanciamentos de órgãos fi- nanceiros e/ou de desenvolvimento, no ãmbito do Governo Estadual ou Federal.
+Art. 3Q - Os recursos do FUNDEF serão depositados no PARAIBAN - Banco do Estado da Paraíba S/A e aplicados na cobertura de eventuais inadimplências de financiamentos rurais, industriais e agroindustriais, realizados pelo banco depositário com recursos próprios ou oriundos de repasses e refinanciamentos de órgãos financeiros e/ou de desenvolvimento, no ãmbito do Governo Estadual ou Federal.
 
 **Art. 40** - o Fundo será administrado por um Conselho Diretor integrado pelos seguintes membros:
 
@@ -45,7 +45,7 @@ I - Secret ário das Finanç as;
 
 II - Secret ário do Planeja mento;
 
-III - Secret ário da Indúst ria, Comérc io, Tu- rismo, Ciênci a e Tecnol ogia;
+III - Secret ário da Indúst ria, Comérc io, Turismo, Ciênci a e Tecnol ogia;
 
 IV - Secret ário da Agricu ltura; e
 
@@ -55,7 +55,7 @@ Parágr afo Onico - O Conselh o Direto r terá co mo Presid ente o Secret ário 
 
 Art. SQ - Compet e ao Conselh o Direto r do FUNDEF:
 
-I - aprova r program as de financi amento s con- siderad os priori tários ao desenv olvime n- to econôm ico e social do Estado da Pa- raíba~
+I - aprova r program as de financi amento s con- siderad os priori tários ao desenv olvime n- to econôm ico e social do Estado da Paraíba~
 
 II - indica r provid ências para compa tibiliza - ção dos program as de financi amento s com os planos de ações de desenv olvime nto do Estado da Paraíb a;
 
@@ -63,9 +63,9 @@ III - autoriz ar a utiliza ção dos recurs os, em conson ãncia com os objetiv 
 
 Art. 6Q - Fica designa do o PARAIBAN - Banco segui~ do Estado da Paraíb a S/A como órgão gestor do FUNDEF, com as tes atribui ções:
 
-I - firmar convên ios, acordo s e contra tos vi sando à consec ução dos objetiv os do Fun- do;
+I - firmar convên ios, acordo s e contra tos vi sando à consec ução dos objetiv os do Fundo;
 
-II - formal izar, em articul ação com a Secre- taria de Estado corresp ondent e, os pro-
+II - formal izar, em articul ação com a Secretaria de Estado corresp ondent e, os pro-
 
 \* GO VE RN O DO ESTADO DA PAR AIBA \_,\_
 
@@ -91,9 +91,9 @@ III - con jug açã o do cré dit o com ass ist ên cia téc nic a, ext ens ão 
 
 IV - pre serv açã o do mei o amb ien te;
 
-V - trat am ent o pre fer enc ial a emp reen dim en- tos loc aliz ado s no int eri or, obj etiv and o cri ar nov os pol os din ãmi cos na eco nom ia par aib ana .
+V - trat am ent o pre fer enc ial a emp reen dim entos loc aliz ado s no int eri or, obj etiv and o cri ar nov os pol os din ãmi cos na eco nom ia par aib ana .
 
-Art . 10 - O Fun do de que tra ta est a Lei ter á nat ure za e ind ivid ual iza ção con táb il, car áte r rot ativ o e ges tão au- tôno ma, não se lhe apl ican do o dis pos to no Art . 10 da Lei no 3.9 16, de 14 de sete mbr o de 197 7.
+Art . 10 - O Fun do de que tra ta est a Lei ter á nat ure za e ind ivid ual iza ção con táb il, car áte r rot ativ o e ges tão autôno ma, não se lhe apl ican do o dis pos to no Art . 10 da Lei no 3.9 16, de 14 de sete mbr o de 197 7.
 
 Art . 11 - Est a Lei ent ra em vig or na dat a de sua pub lica ção .
 

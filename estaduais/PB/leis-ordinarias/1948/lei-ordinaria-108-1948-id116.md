@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DA PARAIBA
 
-LEI N. 108 de 3. de SETEMBRO de 1948 Assegura aos extranumer rários diaristas e horistas do Estado, o direito ao repouso se- manal femunerado, e da outras - providencias.
+LEI N. 108 de 3. de SETEMBRO de 1948 Assegura aos extranumer rários diaristas e horistas do Estado, o direito ao repouso semanal femunerado, e da outras - providencias.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1°** - E assegurado aos extranumerarios - diaristas e horistas do Estado o direito ao repouso sema- nal remunerado, preferentemente no domingo.
+**Art. 1°** - E assegurado aos extranumerarios - diaristas e horistas do Estado o direito ao repouso semanal remunerado, preferentemente no domingo.
 
 **§ 1º** - Para que faça jús à percepção obrigató ria do dia de descanso semanal, é preciso que o extranume rário tenha comparecido ao serviço da segunda-feira ao sí bado •
 
 **§ 2°** - Não prejudicarão a vantagem acima reig rida as faltas motivadas por doenças devidamente comprova das por atestado de medico da Saude Publica ou da Caixa de Aposentadoria e Pensões dos Servidores Públicos, na Pa raíba.
 
-**§ 3°** - O atestado mencionado no paragrafo an- terior sera fornecido gratuitamente.
+**§ 3°** - O atestado mencionado no paragrafo anterior sera fornecido gratuitamente.
 
 art. 2° - Esta lei entrara em vigor na data de PU -
 

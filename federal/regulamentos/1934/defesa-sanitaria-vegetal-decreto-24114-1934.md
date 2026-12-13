@@ -270,7 +270,7 @@ f) multa de 50$ a 200$ para os proprietários dos estabelecimentos referidos no 
 
 **Art. 37.** Em se tratando de doença ou praga que embora mais ou menos disseminada no país, exija, por sua importância econômica, medidas de caráter rigorôso, poderá o Ministério da Agricultura equipará-la as de que tratam os artigos 29 e 34, baixando para tal fim as portarias que se fizerem necessárias.
 
-**Art. 38.** Sempre que os proprietários, arrendatários, usufrutuários ou ocupantes a qualquer título dos estabelecimentos agrícolas de uma determinada região conjugarem esforços para o combate a uma doença ou praga que não passa ser eficazmente combatida sem a generalização das respectivas medidas de controle a uma área de determinada extensão, poderão dirigir-se ao Ministério da Agricultura, solicitando- lhe, que declare obrigatório o combate à referida doença ou praga, dentro de, um perímetro circundando os seus estabelecimentos.
+**Art. 38.** Sempre que os proprietários, arrendatários, usufrutuários ou ocupantes a qualquer título dos estabelecimentos agrícolas de uma determinada região conjugarem esforços para o combate a uma doença ou praga que não passa ser eficazmente combatida sem a generalização das respectivas medidas de controle a uma área de determinada extensão, poderão dirigir-se ao Ministério da Agricultura, solicitando-lhe, que declare obrigatório o combate à referida doença ou praga, dentro de, um perímetro circundando os seus estabelecimentos.
 
 **Art. 39.** O Ministério da Agricultura verificará preliminarmente:
 

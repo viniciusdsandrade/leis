@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASS EMBLEIA LEGISLATIVA João Pessoa, P. B. IEI NA 1.106, DE 
 
 O Presidente da Assembléia fas saber que o Poder La- gislativo do Estado decreta e promlga a seguinte Lais
 
-**Art. 18** - Fica concedida à Sociedade Benefioente 19 de Abril, dos Porteiros, Continuos e serventes, deste Capital, re- conhecida de ut1lidade pública pela lei nê 678, de 10 de desembro de 1951, o auxillo de @$ 3.600,00 (três mil e seincentos eraseiros) que sera pago mensalmente na rasão de duodécipo, ao Presidente Tesourelro da citada Sociedade.
+**Art. 18** - Fica concedida à Sociedade Benefioente 19 de Abril, dos Porteiros, Continuos e serventes, deste Capital, reconhecida de ut1lidade pública pela lei nê 678, de 10 de desembro de 1951, o auxillo de @$ 3.600,00 (três mil e seincentos eraseiros) que sera pago mensalmente na rasão de duodécipo, ao Presidente Tesourelro da citada Sociedade.
 
 **Art. 28** - As despesas decorrentes da presente Lei. rerão por conta da verba 5 - Previdêneia e Assistência social 51, do orçamento para o exercieio de 1954.
 

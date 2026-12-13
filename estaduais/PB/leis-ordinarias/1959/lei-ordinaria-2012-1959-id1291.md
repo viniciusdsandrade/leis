@@ -17,16 +17,16 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 2.012 de 2 de Abri7 de 19 9 Autoriza a concessão de auxílio e dá outras providên- cias.
+LEI N. 2.012 de 2 de Abri7 de 19 9 Autoriza a concessão de auxílio e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a conce- der à Escola Técnica "Santo Antonio", de Guarabira, um auxilio de C$ 200.000,00 (duzentos mil cruzeiros), destinado à construção do seu prédio próprio.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder à Escola Técnica "Santo Antonio", de Guarabira, um auxilio de C$ 200.000,00 (duzentos mil cruzeiros), destinado à construção do seu prédio próprio.
 
-**Parágrafo único** - O auxílio a que se refere êste arti- go será pago em duas prestações anuais.
+**Parágrafo único** - O auxílio a que se refere êste artigo será pago em duas prestações anuais.
 
 **Art. 22** - Fica o Govêrno do Estado igualmente autoriza do a abrir o crédito especial necessário ao cumprimento da presente Lei.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em JoãoPe: soa 2 de Abril de 1959; 71° da Proclamação da República.
+**Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em JoãoPe: soa 2 de Abril de 1959; 71° da Proclamação da República.
 
 PUBLICADO NO D.O. TESTA LATA im 3 / 4 / 1959

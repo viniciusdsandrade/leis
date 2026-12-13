@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica considerado de utilidade pública o Posto de Enfermagem Manuel Barbosa, da Cidade de Campina Grande.
 
-**Art. 28** - Revogadas as disposições em contrário, a presente Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em Jo- ao Pessoa, 17 de abril de 1962, 742 da Proclamação da Repú blica.
+**Art. 28** - Revogadas as disposições em contrário, a presente Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 17 de abril de 1962, 742 da Proclamação da Repú blica.

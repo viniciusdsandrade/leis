@@ -21,7 +21,7 @@ LEI N.° 2,812 , de 15 de fevereiro de 19 62 Aumenta subvenção e dá outras pr
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica elevada para trinta e seis mil cru- zeiros (Cr$ 36.000,00), a subvenção anual concedida à Sociedade São Vicente de Paulo, de Teixeira, neste Estado.
+**Art. 1º** - Fica elevada para trinta e seis mil cruzeiros (Cr$ 36.000,00), a subvenção anual concedida à Sociedade São Vicente de Paulo, de Teixeira, neste Estado.
 
 **Art. 2º** - Fica o Poder Executivo autorizado a a - brir, no corrente exercício, o crédito necessário ao pagamento do encargo elevado no artigo anterior.
 

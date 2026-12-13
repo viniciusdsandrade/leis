@@ -15,15 +15,15 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAIBA de 1959 LEl N. 2.136 de 18 de Maio Cria o plano estadual de as- sistência médica aos municípios.
+GOVERNO DA PARAIBA de 1959 LEl N. 2.136 de 18 de Maio Cria o plano estadual de assistência médica aos municípios.
 
-O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte lei: Art. lº - Fica criado o plano estadual de assistên - cia médica aos municípios.
+O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei: Art. lº - Fica criado o plano estadual de assistên - cia médica aos municípios.
 
-**Art. 2º** - Esse plano tem por finalidades: 1º) Levar a assistência médica aos municípios menos favo ecidos; 22) Fixar o médico nos municípios cujas condições e- conômicas e sociais não tem favorecido a localização do referido pro fissional.
+**Art. 2º** - Esse plano tem por finalidades: 1º) Levar a assistência médica aos municípios menos favo ecidos; 22) Fixar o médico nos municípios cujas condições econômicas e sociais não tem favorecido a localização do referido pro fissional.
 
-**Art. 3º** - Para aplicação dêsse plano divide-se o Es- tado em duas zonas: a 1, com reendendo a Capital e Campina Grand e e a 2ª, os demais municípios.
+**Art. 3º** - Para aplicação dêsse plano divide-se o Estado em duas zonas: a 1, com reendendo a Capital e Campina Grand e e a 2ª, os demais municípios.
 
-**Parágrafo único** - A juizo da Secretaria de Saúde, pa- ra conveniência do serviço, outros municípios poderão ser transferi- dos para a lª zona.
+**Parágrafo único** - A juizo da Secretaria de Saúde, para conveniência do serviço, outros municípios poderão ser transferidos para a lª zona.
 
 **Art. 41** - As nomeações de novos médicos deverão ser feitas exclusivamente para a 2ª zona.
 
@@ -33,9 +33,9 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 PUBLICADO NO D.O. LESTA LATA F 20/ 5 / 1959
 
-apresentação de três (3) trabalhos de interêsse para a saúde pú- blica.
+apresentação de três (3) trabalhos de interêsse para a saúde pública.
 
-**Art. 5º** - Fica a Secretaria de Saúde autorizada a: 12) - Dar a título de gratificação, a todo médi- co nomeado para município onde não exista outro profiasional da nedicina, ciquenta por cento (50%) sôbre o salário inicial da car reira de médico; 22) - Entrar em entendimento com o município inte ressado, a fim de que êste contribua também com uma gratificação na mesma base.
+**Art. 5º** - Fica a Secretaria de Saúde autorizada a: 12) - Dar a título de gratificação, a todo médico nomeado para município onde não exista outro profiasional da nedicina, ciquenta por cento (50%) sôbre o salário inicial da car reira de médico; 22) - Entrar em entendimento com o município inte ressado, a fim de que êste contribua também com uma gratificação na mesma base.
 
 **Art. 6º** - Na falta de unidade sanitária estadua 1 ou muñicipal para o expediente diário do médico, êate poderá a - tender em seu próprio consultório, após entendimento com a Secre taria de Saúde que fixará o expediente mais conveniênte.
 

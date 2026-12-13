@@ -21,7 +21,7 @@ LEI N.° 4.231 , de 18 de maio Autoriza a abertura de Cré dito Especial e dá o
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Poder Executivo autorizado a abrir, ao orçamento do Estado, um crédito especial, até o limite de 50% (cinquenta por cento) da receita do Imposto sobre Transmissão de Bens Imóveis (ITBI) arreca dado no corrente exercício, destinado a custear as despesas com a transferên cia da quota-parte dos Municípios na arrecadação do tributo, determinada pe- la Emenda Constitucional n° 17, de 12 de dezembro de 1980.
+**Art. 1°** - Fica o Poder Executivo autorizado a abrir, ao orçamento do Estado, um crédito especial, até o limite de 50% (cinquenta por cento) da receita do Imposto sobre Transmissão de Bens Imóveis (ITBI) arreca dado no corrente exercício, destinado a custear as despesas com a transferên cia da quota-parte dos Municípios na arrecadação do tributo, determinada pela Emenda Constitucional n° 17, de 12 de dezembro de 1980.
 
 **Art. 2°** - A classificação orçamentária de despesa e os recursos necessários à cobertura do crédito especial de que trata o artigo anterior, serão definidos no respectivo decreto de abertura.
 

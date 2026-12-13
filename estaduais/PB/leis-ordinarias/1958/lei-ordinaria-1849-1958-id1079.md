@@ -19,9 +19,9 @@ GOVERNO DA PARAÍBA
 
 LEI N. 1.849 de 29 de agôsto de 19 58 Autoriza o Governo do Estado a assunir responsabi- nhas.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Ici:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Ici:
 
-**Art. 19** - Fica o Govêrno do Estado com a necessária au- torizaçao para a sumir a responsabilidade solidária do chpréstimo a ser contraído pela Prefeitura Municipal de S. José de Piranhas com o Banco do Nordeste do Brasil S/A., ou qualquer outro estabelecimen to de crédito do País, até a importância de 0 1.000.000,00 (hum mi- lhão de cruzeiros), destinado à compra de um conjunto elétrico, para a iluninação publica da cidade.
+**Art. 19** - Fica o Govêrno do Estado com a necessária autorizaçao para a sumir a responsabilidade solidária do chpréstimo a ser contraído pela Prefeitura Municipal de S. José de Piranhas com o Banco do Nordeste do Brasil S/A., ou qualquer outro estabelecimen to de crédito do País, até a importância de 0 1.000.000,00 (hum milhão de cruzeiros), destinado à compra de um conjunto elétrico, para a iluninação publica da cidade.
 
 **Art. 22** - O empréstimo a que se refore o artigo anterid será amortizado segundo as clausulas que forem estabelecidas no com petente instrumento de contrato, devendo a municipalidade oferecer em garantia, conforme autorização constante da Lei Municipal n° 19, de 28 de Dezembro de 1957, as importâncias correspondentes às quotas previstas no art. 15, § 42, da Constituição Federal, nos e - xercícios de 1958, 1959, 1960, 1961 e 1962, até completo ressanoi = mento do capital e juros respectivos.
 

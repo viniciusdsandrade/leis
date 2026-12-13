@@ -21,7 +21,7 @@ LEI N.1.926 de 29 de dezembro de 19 58 Dá nova redação ao artigo 2º, da Lei 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sonciono a reguinte Lei:
 
-**Art. 1º** - O artigo 2º, da Lei nº 1.867, de 30 de setembro de 1958, passa a ter a seguinte redação: "Art. 2º - Fica, ainda, o Poder Executi- vo autorizado a abrir o crédito necessário ao cumprinento desta Lei, o qual terá vigência nos exercícios de 1958 e 1959, revoga - das as disposições em contrário."
+**Art. 1º** - O artigo 2º, da Lei nº 1.867, de 30 de setembro de 1958, passa a ter a seguinte redação: "Art. 2º - Fica, ainda, o Poder Executivo autorizado a abrir o crédito necessário ao cumprinento desta Lei, o qual terá vigência nos exercícios de 1958 e 1959, revoga - das as disposições em contrário."
 
 **Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de dezembro de 1958, 70º da Proclanação da República. Tectio
 

@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 s. 354 , de 15 de janeiro de 19 91
 
-Dispõe sobre o quadro de pessoal permanente da Fundação Centro Inte- grado de Apoio ao Portador de Defici- ência - FUNAD, e dá outras providên- cias.
+Dispõe sobre o quadro de pessoal permanente da Fundação Centro Integrado de Apoio ao Portador de Deficiência - FUNAD, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - O quadro de pessoal permanente da Funda- ção Centro Integrado de Apoio ao Portador de Deficiência FUNAD, será constituído dos seguintes grupos ocupacionais :
+**Art. 10** - O quadro de pessoal permanente da Fundação Centro Integrado de Apoio ao Portador de Deficiência FUNAD, será constituído dos seguintes grupos ocupacionais :
 
 CÕDIGO D E N O M I N A Ç Ã O
 
-FUNAD - ATCR-400 Atividades Técnico/Cien tíficas em Reabi- litação. FUNAD - ATNS-500 Outras Atividades Técnicas de Nível Supe- rior. FUNAD - AAR-600 Atividades Auxiliares em Reabilitação . FUNAD - SEI-700 Serviços de Informática FUNAD - ATIP-800 Atividades Técnicas de Nível Intermediá- rio Profissional izante.
+FUNAD - ATCR-400 Atividades Técnico/Cien tíficas em Reabilitação. FUNAD - ATNS-500 Outras Atividades Técnicas de Nível Superior. FUNAD - AAR-600 Atividades Auxiliares em Reabilitação . FUNAD - SEI-700 Serviços de Informática FUNAD - ATIP-800 Atividades Técnicas de Nível Intermediário Profissional izante.
 
-**Art. 20** - As categorias funcionais, o número de cargos e o respectivo valor do nível inicial de vencimento que in- tegram o quadro de pessoal permanente da FUNAD sao os constantes dos anexos I a V, a esta Lei.
+**Art. 20** - As categorias funcionais, o número de cargos e o respectivo valor do nível inicial de vencimento que integram o quadro de pessoal permanente da FUNAD sao os constantes dos anexos I a V, a esta Lei.
 
 /nvs
 
@@ -39,9 +39,9 @@ FUNAD - ATCR-400 Atividades Técnico/Cien tíficas em Reabi- litação. FUNAD - 
 
 Art. JQ - O Regime Jurídico dos servidore s da FUNAD será o do Estatuto dos Funcionár ios Públicos Civis do Estado (Lei Complemen tar nQ 39, de 26 de dezembro de 1985).
 
-Art. 4Q - Decreto do Chefe do Poder Executi- vo definirá as especifica ções e atribuiçõe s dos cargos que integram o quadro de pessoal de que trata esta Lei.
+Art. 4Q - Decreto do Chefe do Poder Executivo definirá as especifica ções e atribuiçõe s dos cargos que integram o quadro de pessoal de que trata esta Lei.
 
-Art. 5Q - Revogam-s e as disposiçõ es em con- trário.
+Art. 5Q - Revogam-s e as disposiçõ es em contrário.
 
 Art. 6Q - Esta Lei entra em vigor na data de sua publicaçã o.
 

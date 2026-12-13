@@ -21,13 +21,13 @@ Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa
 
 A Assembléia Legislativa do Estado de Rondônia manteve e eu, Silvernani Santos, Presidente da Assembléia Legislativa, nos termos do § 70, do art. 42 dá Constituição Estadual, promulgo a seguinte Lei:
 
-Art. lo - Fica assegurado, aos Professores Hora-Aula do Estado, nos termos dos arts. 60, 70, IV e 39 § 20, da Constituição Federal, o direito ã- assistência previ- denciaria, através do Instituto de Previdência dos Servido res Públicos do Estado de Rondônia - IPERON, a partir da sua contratação.
+Art. lo - Fica assegurado, aos Professores Hora-Aula do Estado, nos termos dos arts. 60, 70, IV e 39 § 20, da Constituição Federal, o direito ã- assistência previdenciaria, através do Instituto de Previdência dos Servido res Públicos do Estado de Rondônia - IPERON, a partir da sua contratação.
 
 **Art. 20** - A Secretaria de Estado da Educação providenciará, junto ao Instituto de Previdência dos Servi dores Públicos do Estado de Rondônia - IPERON, os registros e demais atos necessários à filiação dos Professores Hora- Aula.
 
 **Art. 30** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 4o** - Revogam-se as disposições em con- trario.
+**Art. 4o** - Revogam-se as disposições em contrario.
 
 ASSEMBLÉIA LEGISLATÍ abril de 1993
 

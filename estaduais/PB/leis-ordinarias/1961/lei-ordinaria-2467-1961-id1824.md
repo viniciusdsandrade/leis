@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica considerada de utilidade pública e autori zado o Govêrno do Estado a subvencionar com C$ 4.000,00 (quatro mil cruzeiros) mensais, a Escola Normal Regional "Nossa Senhora da Concei ção", de Itabaiana.
 
-**Art. 29** - Para ocorrer às despesas constantes da presen- te Lei, fica o Chefe do Poder Executivo autorizado a abrir, no corren te exercício, o crédito correspondente a $ 20.000,00 (vinte mil cry zeiros).
+**Art. 29** - Para ocorrer às despesas constantes da presente Lei, fica o Chefe do Poder Executivo autorizado a abrir, no corren te exercício, o crédito correspondente a $ 20.000,00 (vinte mil cry zeiros).
 
 **Art. 39** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de outubro de 1961; 722 da Proclamação da República.
 

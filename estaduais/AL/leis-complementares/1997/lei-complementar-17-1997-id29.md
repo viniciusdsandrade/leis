@@ -21,7 +21,7 @@ LEI COMPLEMENTAR NO 17 DE 10 DE NOVEMBRO DE 1997 ALTERA A LEI COMPLEMENTAR NO 07
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** o artigo 40, incisos I e II, da Lei Comple- mentar nº 07, de 18 de julho de 1991, passa a vigorar com a se- quinte redação:
+**Art. 10** o artigo 40, incisos I e II, da Lei Complementar nº 07, de 18 de julho de 1991, passa a vigorar com a sequinte redação:
 
 **Art. 49** - Compete à Advocacia Geral do Estado: - a representação em juízo, com exclusividade, do Estado de Alagoas e sua Fazenda; - a promoção de inscrição e cobrança da dívida II ativa do Estado e das Autarquias Estaduais; .•..) 1..
 

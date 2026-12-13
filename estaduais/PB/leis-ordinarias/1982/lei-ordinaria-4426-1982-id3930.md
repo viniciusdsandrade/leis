@@ -101,6 +101,6 @@ b) Especialistas - Subtenente PM..
 
 - Soldado P.
 
-**Art. 3º** - Fica extinta a vaga de Major PM no Quadro de Capelão Policial Militar (QCPM), a qual passa- rá a integrar o Quadro de Oficiais Policiais Militares (QOPM).
+**Art. 3º** - Fica extinta a vaga de Major PM no Quadro de Capelão Policial Militar (QCPM), a qual passará a integrar o Quadro de Oficiais Policiais Militares (QOPM).
 
-**Art. 4º** - Esta Lei entrará em vigor na da ta de sua publicação, revogada a Lei n° 3.289, de 13 de abril de 1065 e demais disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA , em João Pessoa, em 09 de setembro de 1982, 94° da Proclama- ção da República. CLOVIS BEZERRA CAVALCANTI GOVERNADOR Joaquin Antonio Maia Martins SECRETARI DA SEGURANÇA POBLICA
+**Art. 4º** - Esta Lei entrará em vigor na da ta de sua publicação, revogada a Lei n° 3.289, de 13 de abril de 1065 e demais disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA , em João Pessoa, em 09 de setembro de 1982, 94° da Proclamação da República. CLOVIS BEZERRA CAVALCANTI GOVERNADOR Joaquin Antonio Maia Martins SECRETARI DA SEGURANÇA POBLICA

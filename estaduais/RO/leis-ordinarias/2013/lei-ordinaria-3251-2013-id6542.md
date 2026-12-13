@@ -2367,9 +2367,9 @@ MA 1987. Assembleia Legislativa do Estado de Rondônia. MENSAGEM N° 436/2013-AL
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO encaminha a Vossa Excelência para os fins constitucionais o incluso Autógrafo de Lei n° 1097/2013, que "Autoriza o Poder Executivo a alienar bens considerados inservíveis para o serviço público, pertencentes à frota da Secretaria de Estado da Segurança, Defesa e Cidadania - SESDECạẠạ ASSEMBLEIA LEGISLATIVA, 13 de novembro de 2013. Deputado HERMÍNIO COLHO Presidente - ALEIRO RECEBIDO NA COTEL Em: 14 / 11 /2013 Horas: 216-52 Por: mexer Rua Major Amarantes, 390 - Arigolândia - Porto Velho - RO CEP: 76801-91I / Fone: (69) 3216-2800 / 3216-2824 / Site: www.ale.ro.gov.br
 
-RONDÔNIA Assembleia Legislativa do Estado de Rondônia. AUTÓGRAFO DE LEI N° 1097/2013 Autoriza o Poder Executivo a alienar bens considerados inservíveis para o Serviço Público, pertencentes à frota da Secretaria de Estado da Segurança, De- fesa e Cidadania - SESDEC. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta:
+RONDÔNIA Assembleia Legislativa do Estado de Rondônia. AUTÓGRAFO DE LEI N° 1097/2013 Autoriza o Poder Executivo a alienar bens considerados inservíveis para o Serviço Público, pertencentes à frota da Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a alienar, mediante venda, por meio de Licitação Pública, na modalidade de Leilão, 589 (quinhentos e oitenta e nove) veículos e sucatas, considerados inservíveis para o Serviço Público e de recuperação antieconômica e 29 (vinte e nove) lotes remanescentes do leilão de 2011, pertencentes à frota à Secreta- ria de Estado da Segurança, Defesa e Cidadania - SESDEC.
+**Art. 1°.** Fica o Poder Executivo autorizado a alienar, mediante venda, por meio de Licitação Pública, na modalidade de Leilão, 589 (quinhentos e oitenta e nove) veículos e sucatas, considerados inservíveis para o Serviço Público e de recuperação antieconômica e 29 (vinte e nove) lotes remanescentes do leilão de 2011, pertencentes à frota à Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC.
 
 **§ 1º.** A Licitação Pública será coordenada pela Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC.
 
@@ -2379,9 +2379,9 @@ RONDÔNIA Assembleia Legislativa do Estado de Rondônia. AUTÓGRAFO DE LEI N° 1
 
 **Art. 3º.** Os valores arrecadados com a venda dos bens serão depositados, em conta corrente, conforme a correspondência a seguir: 1 - os valores arrecadados com a venda dos lotes pertencentes à Polícia Civil serão depositados em conta corrente do FUNRESPOL;
 
-II - os valores arrecadados com a venda dos lotes pertencentes ao Corpo de Bom- beiros serão depositados em conta corrente do FUNRESBOM; e
+II - os valores arrecadados com a venda dos lotes pertencentes ao Corpo de Bombeiros serão depositados em conta corrente do FUNRESBOM; e
 
-III - os valores arrecadados com a venda dos lotes pertencentes à Polícia Militar se- rão depositados em conta corrente do FUNRESPOM.
+III - os valores arrecadados com a venda dos lotes pertencentes à Polícia Militar serão depositados em conta corrente do FUNRESPOM.
 
 Rua Major Amarantes, 390 - Arigolândia - Porto Velho - RO CEP: 76801-91I / Fone: (69) 3216-2800 / 3216-2824 / Site: www.ale.ro.gov.br
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 Autor Mesa Diretora D. 0. nº2454 de 09105 12014 Assembleia Legislativa do Estado de Rondônia.
 
-LEI COMPLEMENTAR N° 772, DE 9 DE MAIO DE 2014 Revoga a Lei Complementar n° 749, de 16 de dezembro de 2013, que "Acrescenta o inciso IV ao artigo 22 e artigo 29, revoga a alínea "ba do artigo 29 e altera o parágrafo único do artigo 25, todos da Lei Complementar n° 154, de 26 de ju- lho de 1996ạẠạ
+LEI COMPLEMENTAR N° 772, DE 9 DE MAIO DE 2014 Revoga a Lei Complementar n° 749, de 16 de dezembro de 2013, que "Acrescenta o inciso IV ao artigo 22 e artigo 29, revoga a alínea "ba do artigo 29 e altera o parágrafo único do artigo 25, todos da Lei Complementar n° 154, de 26 de julho de 1996ạẠạ
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e eu, nos termos do §§ 3° e 7º do artigo 42 da constituição Estadual, promulgo a seguinte Lei complementar:
 

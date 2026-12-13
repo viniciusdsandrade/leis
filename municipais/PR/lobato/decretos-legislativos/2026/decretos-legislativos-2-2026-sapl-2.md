@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.lobato.pr.leg.br/norma/2"
 fonte_texto: "https://sapl.lobato.pr.leg.br/media/sapl/public/normajuridica/2026/2/decreto_legislativo_no_002.pdf"
 sha256_fonte: "ee9a5847395a76c5b623fd326ba4a3f90176b5b25ffece598c4d9b743bf2dd62"
-sha256_texto: "b276f56bfab91b08b57c553c5994d30abf2b41697d3dbb79f97131acd5b6e70f"
+sha256_texto: "0c8aa4e785c9868f8de56b30efd5085bf7d4cb9a098e90e0a7b17c99fd86dbbe"
 baixado_em: "2026-10-16"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-16"
 
 DECRETO LEGISLATIVO N° 002/2026 -L
 
-Súmula: dispõe sobre a abertura de Crédito Adicional Suplementar e dá outras provi- dências.
+Súmula: dispõe sobre a abertura de Crédito Adicional Suplementar e dá outras providências.
 
 APARECIDO FIALHO DE CARVALHO, Presidente da Câmara Municipal de Lobato, Estado do Paraná, no uso de suas atribuições legais e autorizado pela Lei Municipal n° 1.607/2025-E de 16/12/2025.
 

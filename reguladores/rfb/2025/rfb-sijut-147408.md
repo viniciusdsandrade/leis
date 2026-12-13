@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147408
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147408/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147408"
-sha256_texto: "3840488fd20bb9be1f496d71ba1f71eb707b81d58d79844989151523bb5d778c"
+sha256_texto: "1a307337af21c1ba71cef21d6f0d778f4d5c7cc915b929aad2d7446f54ae77c3"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 228, de 30 de outubro de 2025
@@ -268,7 +268,7 @@ Lei nº 11.901, de 2009
 
 30. Os elementos trazidos à baila são bastantes para se concluir que a prestação de serviços de bombeiro civil está fora do catálogo de serviços descritos na Lei nº 14.967, de 2024, não se qualificando como serviço de segurança privada, a que se refere essa norma.
 
-31. A autorização conferida pelo Estatuto da Segurança Privada para que a empresa de segurança possa também prestar serviços de bombeiro civil não significa uma equiparação. Trata- se de duas atividades distintas, que podem ser exercidas por uma mesma pessoa jurídica. 32. Deste modo, caso uma empresa exerça exclusivamente a prestação de serviços vinculados à atividade de bombeiro civil, não estará submetida à disciplina da Lei nº 14.967, de 2024, tampouco terá suas receitas submetidas ao regime cumulativo da Contribuição para o PIS/Pasep e da Cofins. 33. Todavia, caso exerça essa atividade juntamente com o monitoramento de sistemas eletrônicos de segurança (caso da consulta) ou qualquer outra listada no art. 5º da Lei nº 14.967, de 2024, submeterá todas as suas receitas ao regime cumulativo das referidas contribuições.
+31. A autorização conferida pelo Estatuto da Segurança Privada para que a empresa de segurança possa também prestar serviços de bombeiro civil não significa uma equiparação. Trata-se de duas atividades distintas, que podem ser exercidas por uma mesma pessoa jurídica. 32. Deste modo, caso uma empresa exerça exclusivamente a prestação de serviços vinculados à atividade de bombeiro civil, não estará submetida à disciplina da Lei nº 14.967, de 2024, tampouco terá suas receitas submetidas ao regime cumulativo da Contribuição para o PIS/Pasep e da Cofins. 33. Todavia, caso exerça essa atividade juntamente com o monitoramento de sistemas eletrônicos de segurança (caso da consulta) ou qualquer outra listada no art. 5º da Lei nº 14.967, de 2024, submeterá todas as suas receitas ao regime cumulativo das referidas contribuições.
 
 DA INEFICÁCIA PARCIAL DA CONSULTA 34. O segundo questionamento apresentado, deve ser declarado ineficaz, na medida em que a peticionante não identifica o dispositivo da legislação sobre cuja aplicação haja dúvida. Ademais, configura verdadeira solicitação de assessoramento jurídico e contábil-fiscal por parte da
 

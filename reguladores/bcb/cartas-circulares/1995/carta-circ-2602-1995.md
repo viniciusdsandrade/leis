@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002602
 
-Divulga instrucoes para utilizacao da transacao PESP550 do Sistema de Infor- macoes Banco Central (SISBACEN).
+Divulga instrucoes para utilizacao da transacao PESP550 do Sistema de Informacoes Banco Central (SISBACEN).
 
 Tendo em conta as disposicoes contidas na Circular n. 2.644, de 29.11.95, comunicamos que:
 
-I - as instituicoes financeiras abaixo relacionadas devem informar, diariamente, ao Banco Central do Brasil, via SISBA- CEN, por meio da transacao PESP550, os dados estatisticos mencionados no inciso III a seguir:
+I - as instituicoes financeiras abaixo relacionadas devem informar, diariamente, ao Banco Central do Brasil, via SISBACEN, por meio da transacao PESP550, os dados estatisticos mencionados no inciso III a seguir:
 
 a) Banco America do Sul S.A.;
 
@@ -80,13 +80,13 @@ i) faixa 9: de 200,00 a 499,99;
 
 j) faixa 10: a partir de 500,00;
 
-III - o preenchimento diario dos campos do quadro dis- ponivel na mencionada transacao (Anexo) deve seguir os seguintes cri- terios:
+III - o preenchimento diario dos campos do quadro disponivel na mencionada transacao (Anexo) deve seguir os seguintes criterios:
 
 a) por data-base entende-se a data em que realizada a troca dos documentos (sessoes de troca especifica e noturna);
 
 b) as informacoes devem ser prestadas com, no maximo, tres dias uteis de defasagem;
 
-c) na coluna "VOLUME", devem ser informadas as quan- tidades, em unidades, dos documentos correspondentes a cada faixa;
+c) na coluna "VOLUME", devem ser informadas as quantidades, em unidades, dos documentos correspondentes a cada faixa;
 
 d) na coluna "VALOR", deve ser informado o total, em reais, dos documentos correspondentes a cada faixa;
 
@@ -94,17 +94,17 @@ e) nas faixas de 1 a 10, devem ser considerados os cheques trocados na camara de
 
 f) a faixa 11 corresponde ao somatorio das faixas de 1 a 10;
 
-g) na faixa 12, devem ser considerados os documentos de recebimento trocados na sessao noturna (bloquetos de cobranca, do- cumentos de credito - DOC modelo "C" e outros, se for o caso) na ca- mara de compensacao n. 018;
+g) na faixa 12, devem ser considerados os documentos de recebimento trocados na sessao noturna (bloquetos de cobranca, documentos de credito - DOC modelo "C" e outros, se for o caso) na camara de compensacao n. 018;
 
 h) o "TOTAL GERAL" corresponde a soma das faixas 11 e 12;
 
-IV - para fins de consulta, esta disponivel a transa- cao SISBACEN PESP555, a qual permite as instituicoes relacionadas no inciso I o acesso as suas proprias informacoes, bem como aos dados consolidados, estes ultimos acessiveis, tambem, a todas as institui- coes financeiras participantes do Servico de Compensacao de Cheques e Outros Papeis (SCCOP);
+IV - para fins de consulta, esta disponivel a transa- cao SISBACEN PESP555, a qual permite as instituicoes relacionadas no inciso I o acesso as suas proprias informacoes, bem como aos dados consolidados, estes ultimos acessiveis, tambem, a todas as instituicoes financeiras participantes do Servico de Compensacao de Cheques e Outros Papeis (SCCOP);
 
-V - os dados ja informados podem ser alterados ate o decimo dia util, a contar da data da posicao sob alteracao, exclusi- vamente pelo Departamento de Operacoes Bancarias (DEBAN), mediante solicitacao formal encaminhada pela Instituicao, com as devidas jus- tificativas, assinada por, pelo menos, dois diretores;
+V - os dados ja informados podem ser alterados ate o decimo dia util, a contar da data da posicao sob alteracao, exclusivamente pelo Departamento de Operacoes Bancarias (DEBAN), mediante solicitacao formal encaminhada pela Instituicao, com as devidas justificativas, assinada por, pelo menos, dois diretores;
 
 VI - as informacoes diarias de que se trata deverao ser prestadas a partir da data-base de 04.12.95, inclusive, admitida a defasagem citada na alinea "b" do inciso III.
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 3. Ficam revogadas, a partir de 04.12.95, as Cartas-Cir- culares n. 2.435, de 27.01.94, e n. 2.513, de 02.12.94.
 

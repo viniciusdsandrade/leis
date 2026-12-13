@@ -115,7 +115,7 @@ IX - DEPARTAMENTO DE INVESTIGAÇÃO SOBRE NARCÓTICOS – coordenação e atuaç
 
 X - DEPARTAMENTO DE TECNOLOGIA DA INFORMAÇÃO – coordenação e articulação da implantação de banco de dados, visando às ações unificadas e integradas eletronicamente, sistematizando e disseminando a troca de informações internas na Polícia Civil, e da Instituição com outros órgãos da Administração Pública; administração e controle das informações tecnológicas de dados na área da informação, internet, intranet, website, dando suporte, coordenando e dirigindo as gerências de informática, comunicação e estatística, subsidiando a administração a alimentação de dados destes setores;
 
-XI - DEPARTAMENTO DE POLÍCIA TÉCNICO- CIENTÍFICA – supervisão, coordenação e controle da execução de tarefas específicas das unidades que o integram; elaboração de planos e programas nos campos da Criminalística, Identificação, Medicina Legal, de DNA Forense, de Toxicologia Forense e de Anatopatologia Forense, a serem observados pelos organismos subordinados;
+XI - DEPARTAMENTO DE POLÍCIA TÉCNICO-CIENTÍFICA – supervisão, coordenação e controle da execução de tarefas específicas das unidades que o integram; elaboração de planos e programas nos campos da Criminalística, Identificação, Medicina Legal, de DNA Forense, de Toxicologia Forense e de Anatopatologia Forense, a serem observados pelos organismos subordinados;
 
 XII - DEPARTAMENTO DE POLÍCIA DO INTERIOR - supervisão, coordenação e controle das atividades e ações de Polícia Judiciária nos Municípios do Interior do Estado;
 

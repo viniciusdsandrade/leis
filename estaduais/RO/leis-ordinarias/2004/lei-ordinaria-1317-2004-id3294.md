@@ -19,7 +19,7 @@ LEI N° 1317, DE 01 DE ABRIL DE 2004.
 
 Matéria vetada pelo Governador do Estado emantido otexto pela Assembléia Legislativa, do Proje to de Lei que "Dispõe sobre doação de armas de fogo para as polícias civil e militar". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da ^ Assembléia Legislativa, nos termos do §t do art. 42 da Constituição Estadual, promulgo aseguinte Lei: Art. Io. Fica o Poder Executivo autorizado a utilizar as armas de fogo apreendidas no território es tadual.
 
-**Art. 2o.** As armas de fogo apreendidas serão repassadas pela autoridade competente a cada trimes- tre.
+**Art. 2o.** As armas de fogo apreendidas serão repassadas pela autoridade competente a cada trimestre.
 
 **Parágrafo único.** Os repasses das armas de fogo que trata o caput deste artigo serão encaminhados ao Poder Executivo após transitado em julgado os autos do processo a que estão vinculadas.
 

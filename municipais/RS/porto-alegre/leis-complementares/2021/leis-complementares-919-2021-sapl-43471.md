@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo PLCL 025/19/"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/43471"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2021/43471/lei_complementar_no_919.pdf"
 sha256_fonte: "7a90c557a177370ea151b52623108cae38a0d6e52f05cd874ccfc79420902baa"
-sha256_texto: "cd2b4a22af84560d86ee70ecbd3facb6fded6a78a3932e9ffac12fc3506738b2"
+sha256_texto: "c56b79b19765eb8f27385353353b4e43bf20409c7e802370004508f9717206ad"
 baixado_em: "2026-10-28"
 ---
 
@@ -21,7 +21,7 @@ PROC. Nº 0574/19 PLCL Nº 025/19
 
 LEI COMPLEMENTAR Nº 919, DE 17 DE NOVEMBRO DE 2021.
 
-Altera os limites das Subunidades 01, 02 e 04 da Unidade de Estruturação Urbana (UEU) 62 da Macrozona (MZ) 8 e cria e institui como Área Especial de Interesse Social (AEIS) III a Subunidade 14 na UEU 62 da MZ 8, definindo- lhe regime urbanístico.
+Altera os limites das Subunidades 01, 02 e 04 da Unidade de Estruturação Urbana (UEU) 62 da Macrozona (MZ) 8 e cria e institui como Área Especial de Interesse Social (AEIS) III a Subunidade 14 na UEU 62 da MZ 8, definindo-lhe regime urbanístico.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obrigam os §§ 3º e 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo a Lei Complementar nº 919, de 17 de novembro de 2021, como segue:
 

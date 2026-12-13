@@ -39,7 +39,7 @@ Art. 3o- Precederá a assinatura dos contratos e convênios, a análise e aprova
 
 **Parágrafo único** - Norma regulamentar estabelecerá as formas e os sistemas de orientação técnica , supervisão e controle a cargo do Poder Público, abrangendo o processo licitatório, a execução e a fiscalização, na consecução dos objetivos .
 
-Art. 5o- A contratação da parceria de que trata esta Lei dependerá, em alguns casos , da verificação da possibilidade de a empresa ou as empresas consorciadas obterem incremento significativo de faturamento em decorrência da construção , da recuperação ou do melhoramento da infra- estrutura de interesse comum , na forma reconhecida em estimativa previamente feita pela Secretaria de Estado do Planejamento e Coordenação Geral - SEPLAN e pela Secretaria de Estado da Fazenda - SEFAZ.
+Art. 5o- A contratação da parceria de que trata esta Lei dependerá, em alguns casos , da verificação da possibilidade de a empresa ou as empresas consorciadas obterem incremento significativo de faturamento em decorrência da construção , da recuperação ou do melhoramento da infra-estrutura de interesse comum , na forma reconhecida em estimativa previamente feita pela Secretaria de Estado do Planejamento e Coordenação Geral - SEPLAN e pela Secretaria de Estado da Fazenda - SEFAZ.
 
 **Parágrafo único** - O incremento significativo de faturamento que se refere o "caput" deste artigo será calculado com base no faturamento obtido pela empresa no exercício anterior aquele em que ocorrer a apresentação da proposta de parceria , devidamente protocolada no órgão competente .
 

@@ -65,7 +65,7 @@ II- Referentes às Pessoas Jurídicas:
 
 **Art. 7º** - Serão observadas as regras dos artigos 5º e 8º da Resolução/CFF n.º 714/2021, quanto à eventual isenção de anuidade.
 
-**Art. 8º** - Às pessoas jurídicas enquadradas como MEI - Microempreendedor Individual aplicam- se os termos do art. 4º, § 3º e demais disposições pertinentes ao MEI, constantes da Lei Complementar n.º 123/2006 e alterações posteriores.
+**Art. 8º** - Às pessoas jurídicas enquadradas como MEI - Microempreendedor Individual aplicam-se os termos do art. 4º, § 3º e demais disposições pertinentes ao MEI, constantes da Lei Complementar n.º 123/2006 e alterações posteriores.
 
 **Art. 9º** - Caso a empresa não altere quaisquer dos dados contidos na certidão de regularidade técnica (CRT) 2021 e opte por expedir a CRT 2022 apenas por meio do site do CRF/RS (documento eletrônico através do acesso restrito), não haverá necessidade de recolhimento dos custos de emissão da referida certidão.
 

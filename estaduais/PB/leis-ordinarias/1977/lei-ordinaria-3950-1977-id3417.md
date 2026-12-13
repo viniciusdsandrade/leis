@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.950 dezembro , de 13 de de 19 77 Concede o Titulo de Ci- dadão Paraibano ao Dr. Antônio Nil son Craveiro Holanda.
+LEI N.° 3.950 dezembro , de 13 de de 19 77 Concede o Titulo de Cidadão Paraibano ao Dr. Antônio Nil son Craveiro Holanda.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

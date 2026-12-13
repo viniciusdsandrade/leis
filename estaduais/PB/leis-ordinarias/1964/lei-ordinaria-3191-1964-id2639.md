@@ -51,7 +51,7 @@ b) no nível F-14, quatro (4) cargos de Ajudante de Inspetor da Polícia Maríti
 
 - 3 - curadores do Quadro Efetivo do Estado, com os benefícios da Lei n? 2. 296, de 30 de Janeiro de 1961.
 
-**Art. 6º** - Fica criado, no Quadro Permanente do Estado, in cluído, entre os isolados de provimento efetivo, um cargo de Assistente de Ad- ministração nível F-17, com a lotação de seu ocupante fixada na Secretaria da Segurança Pública.
+**Art. 6º** - Fica criado, no Quadro Permanente do Estado, in cluído, entre os isolados de provimento efetivo, um cargo de Assistente de Administração nível F-17, com a lotação de seu ocupante fixada na Secretaria da Segurança Pública.
 
 **Art. 7º** - É aberto, pela Secretaria da Segurança, crédito especial até a quantia de Cr$ 40. 000. 000, 00 (quarenta milhões de cruzeiros) pa ra atender, no corrente exercício, às despesas decorrentes desta Lei.
 

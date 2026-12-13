@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - Fica reconhecida como de utilidade pública a Sociedade Civil de direito privado "CLUBE DE MAES" da cidade de Brejo dos Santos, deste Estado.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de novembro de 1981; 93° da Proclamação da República. Janei ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de novembro de 1981; 93° da Proclamação da República. Janei ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DATA 5.221/// 981 Anudes

@@ -23,16 +23,16 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - É o Poder Executivo autorizado a conceder pen são ao pessoal de obras ou prolaborista de órgão da administração estadual dis pensado em janeiro do corrente ano.
 
-**Art. 20** - A pensão será proporcional ao tempo de servi- ço prestado, salvo nos casos de invalidez decorrente de moléstia que assegure ao servidor público vencimentos integrais.
+**Art. 20** - A pensão será proporcional ao tempo de serviço prestado, salvo nos casos de invalidez decorrente de moléstia que assegure ao servidor público vencimentos integrais.
 
 **Art. 39** - 0 beneficiário deverá satisfazer um dos se- quintes requisitos: 19) estar invalido para o trabalho; 20) ter mais de setenta anos de idade; 39) contar mais de trinta anos de trabalho.
 
 **Art. 40** - São reajustados para Ner$ 30,00 (trinta cru - zeiros novos) mensais as pensões concedidas à conta do Tesouro do Estado infe riores a esse valor.
 
-**Art. 59** - É o Poder Executivo autorizado a aprir crédi- to especial até Nor$ 45.000,00 (quarenta e cinco mil cruzeiros novos) para
+**Art. 59** - É o Poder Executivo autorizado a aprir crédito especial até Nor$ 45.000,00 (quarenta e cinco mil cruzeiros novos) para
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 5/20 1 1067 r. eu. 11- 10-27
 
 - 2 - atender às despesas com a execução da presente Lei.
 
-**Art. 69** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 2 de Outubro de 1967; 799 da Proclamação da República-
+**Art. 69** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de Outubro de 1967; 799 da Proclamação da República-

@@ -21,7 +21,7 @@ LEI N. 563 de 5 de outubro de 19 51. Autoriza o Govêrno do Estado a brir o cred
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autori- zado a abrir o crédito especial de 0) 27 030,00 (vinte e sete mil e trinta cruzeiros) para pagamento do terreno de proprie dade do Sr. Alberto San Juan, situado à avenida Epitácio Peg soa e destinado a construção da residência nêste Estado do Departamento Nacional de Obras de Saneamento - Distrito Nordeste.
+**Art. 19** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de 0) 27 030,00 (vinte e sete mil e trinta cruzeiros) para pagamento do terreno de proprie dade do Sr. Alberto San Juan, situado à avenida Epitácio Peg soa e destinado a construção da residência nêste Estado do Departamento Nacional de Obras de Saneamento - Distrito Nordeste.
 
 **Art. 20** - Revogam-se as disposições em con trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de outubro de 1951; 63º da Proclamação da Re publica.
 

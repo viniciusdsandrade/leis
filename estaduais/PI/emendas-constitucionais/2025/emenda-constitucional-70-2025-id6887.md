@@ -27,7 +27,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 16 de dezembro de 2025.
 
-EMENDA CONSTITUCIONAL Nº 70 DE 16 DE DEZEMBRO DE 2025 Altera a Constituição Estadual do Piauí para adequá- la às disposições da Emenda Constitucional nº 132, de 20 de dezembro de 2023, que instituiu a Reforma Tributária Nacional.
+EMENDA CONSTITUCIONAL Nº 70 DE 16 DE DEZEMBRO DE 2025 Altera a Constituição Estadual do Piauí para adequá-la às disposições da Emenda Constitucional nº 132, de 20 de dezembro de 2023, que instituiu a Reforma Tributária Nacional.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , nos termos do art. 74, § 2º, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 
@@ -389,7 +389,7 @@ GOVERNO DO ESTADO DO PIAUÍ SECRETARIA DE GOVERNO DO ESTADO DO PIAUÍ - SEGOV-PI
 
 PROPOSIÇÃO 2025/SEGOV-PI/GAB/PROTO-ALEPI Teresina/PI, 16 de dezembro de 2025.
 
-EMENDA CONSTITUCIONAL Nº 70 DE 16 DE DEZEMBRO DE 2025 Altera a Constituição Estadual do Piauí para adequá- la às disposições da Emenda Constitucional nº 132, de 20 de dezembro de 2023, que instituiu a Reforma Tributária Nacional.
+EMENDA CONSTITUCIONAL Nº 70 DE 16 DE DEZEMBRO DE 2025 Altera a Constituição Estadual do Piauí para adequá-la às disposições da Emenda Constitucional nº 132, de 20 de dezembro de 2023, que instituiu a Reforma Tributária Nacional.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO PIAUÍ , nos termos do art. 74, § 2º, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 

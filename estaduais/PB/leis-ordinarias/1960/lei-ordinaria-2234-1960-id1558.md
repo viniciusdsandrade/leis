@@ -21,6 +21,6 @@ LEI N.2.234 de 11 de Abril Autoriza o Govêrno do Estado a construir um Posto de
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei: Art. l9 - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria de Saúde e Assistência Social, crédito especial a- té a importância de (r) 400.000,00 (quatrocentos mil cruzeiros), des tinado à construção de um Posto de Saúde, na vila de Mulungú, do município de Guarabira, neste Estado.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, em 11 de Abril de 1960; 72º da Proclamação da República. Patena faz
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, em 11 de Abril de 1960; 72º da Proclamação da República. Patena faz
 
 PUBLICADO NO D.O. PENTA LATA E 1060

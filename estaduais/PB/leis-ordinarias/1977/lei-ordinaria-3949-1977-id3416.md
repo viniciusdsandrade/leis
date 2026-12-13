@@ -21,7 +21,7 @@ LEI N.° 3.949 , de 13 de dezembro de 1977 Dispõe sobre a situação dos Procur
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Os Procuradores Judiciais e Assessores Ju ridicos das Autarquias estaduais, regidos pelo Estatuto dos Fun- cionários e que se encontrem, há mais de dois anos, à disposição da administração centralizada, passarão a ter a respectiva lota- ção fixada na Procuradoria Geral do Estado, com todos os direi- tos e vantagens,, desde que contem, nos cargos de que são titula- res, mais de dez (10) anos de efetivo exercício. Parágrafo Unico - Os ocupantes de cargos das duas categorias que satisfaçam as exigências deste artigo, terão prazo de trinta (30) dias, contados da publicação desta Lei, pa- ra requererem ao Chefe do Poder Executivo, a sua transferência de lotação.
+**Art. 1º** - Os Procuradores Judiciais e Assessores Ju ridicos das Autarquias estaduais, regidos pelo Estatuto dos Funcionários e que se encontrem, há mais de dois anos, à disposição da administração centralizada, passarão a ter a respectiva lotação fixada na Procuradoria Geral do Estado, com todos os direitos e vantagens,, desde que contem, nos cargos de que são titulares, mais de dez (10) anos de efetivo exercício. Parágrafo Unico - Os ocupantes de cargos das duas categorias que satisfaçam as exigências deste artigo, terão prazo de trinta (30) dias, contados da publicação desta Lei, para requererem ao Chefe do Poder Executivo, a sua transferência de lotação.
 
 **Art. 2º** - Fica o Chefe do Poder Executivo autoriza do a abrir, no corrente exercício, o crédito suplementar às dota ções de pessoal da Procuradoria Geral do Estado, de, até Cr$.. 100.000,00 (cem mil cruzeiros), para atendimento das despesas de correntes da aplicação desta lei. cont
 
@@ -29,4 +29,4 @@ DO NO D. OFICIAL LESTA DATA 12 / 1977 En 16;
 
 -2-
 
-**Art. 38** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 13 de dezembro de 1977; 899 da Proclamação da Repúbli- ca • 93h 51 \*Enfinho
+**Art. 38** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 13 de dezembro de 1977; 899 da Proclamação da República • 93h 51 \*Enfinho

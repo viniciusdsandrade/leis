@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber qua o Poder Legislativo decreta e
 
 **Art. 19** - Os níveis de vencimentos dos Magistrados o Mem bros do Ministério Público, símbolos PJ-1, PJ-2, PJ-3 • PJ-4 passam a ser fixados, respectivanente, de acordo com os símbolos e valores seguintes: SÍMBOLOS VENCIMENTOS (Valor Nº3) PJ-5 560,00 PJ-6 630,00 PJ-7 700,00 PJ-8 840,00
 
-**Art. 20** - A remeração pola substituição de juizes • promotores será calculada en função do número de dias nos quais o substituto por- maneceu, ofetivanente, em serviço na sedo da comarca ou vara sem titular em exer- cício e não excederá, mensalmente, a dois terços dos vencinentos do substituido.
+**Art. 20** - A remeração pola substituição de juizes • promotores será calculada en função do número de dias nos quais o substituto por- maneceu, ofetivanente, em serviço na sedo da comarca ou vara sem titular em exercício e não excederá, mensalmente, a dois terços dos vencinentos do substituido.
 
-**Art. 38** - É o Poder Executivo autorizado a abrir, na So- cretaria das Finanças, o crédito especial de N$ 550.000,00 (quinhentos o cinquen- ta nd1 cruzeiros novos) para atender, no exercício de 67, às despesas resultantes
+**Art. 38** - É o Poder Executivo autorizado a abrir, na So- cretaria das Finanças, o crédito especial de N$ 550.000,00 (quinhentos o cinquenta nd1 cruzeiros novos) para atender, no exercício de 67, às despesas resultantes
 
 PUBLICADO NO D. OFIGIAL DESTA DATA Fan 1 / 6 11067
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.fenix.pr.leg.br/norma/5"
 fonte_texto: "https://sapl.fenix.pr.leg.br/ta/3/text"
 sha256_fonte: "32e146a151b90d21b861ad2edb62773957a55ec76ab5f82e9c95bc08a8f0966d"
-sha256_texto: "41e50fe0faa053dc2ca26e1907e2560cd2a1e09723d26df33eacf38568e86afb"
+sha256_texto: "0c75f3e2e264e8fc8fcce8544c258b736750d61eff19e6415dea215d3da9ff13"
 capturado_em_fonte: "2026-10-28T10:33:15.278650-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -424,7 +424,7 @@ prestar, com a cooperação técnica e financeira da União e do Estado do Paran
 
 IV –
 
-promover a proteção do patrimônio histórico- cultural local, observada a legislação e ação fiscalizadora federal e estadual;
+promover a proteção do patrimônio histórico-cultural local, observada a legislação e ação fiscalizadora federal e estadual;
 
 
 V –
@@ -1811,7 +1811,7 @@ As contas estarão á disposição dos contribuintes, no mesmo período, em loca
 #### CAPÍTULO II — DO PODER EXECUTIVO
 
 
-##### Seção I — DO PREFEITO E DO VICE- PREFEITO
+##### Seção I — DO PREFEITO E DO VICE-PREFEITO
 
 
 Art. 47.

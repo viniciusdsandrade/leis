@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2575/1996 Norm
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/28780"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Emenda%2010.pdf"
 sha256_fonte: "90bc958d9b3a782e746ec8994b5e31cc5d0835729e43331a054a30232b183443"
-sha256_texto: "168de19f24e269829af62d17d6ec18e9a6791d1faf108c2a00fa860b9e6474b4"
+sha256_texto: "605cef12cd4bbc47c2efa4f558d34776c006d6f52e364251796b23e2109202bf"
 baixado_em: "2026-10-28"
 ---
 
@@ -37,15 +37,15 @@ Lei Orgânica do Município de Porto Alegre e dá outras providências.
 
 A MESA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, no uso das atribuições que lhe confere o parágrafo 2º do artigo 73 da Lei Orgânica do Muni-
 
-cípio de Porto Alegre e artigo 131 do Regimento da Câmara Municipal de Porto Ale- gre, promulga a seguinte
+cípio de Porto Alegre e artigo 131 do Regimento da Câmara Municipal de Porto Alegre, promulga a seguinte
 
 EMENDA À LEI ORGÂNICA Nº 10
 
-**Art. 1º.** Fica acrescido o inciso XX ao art. 94 da Lei Orgânica do Mu- nicípio de Porto Alegre, com a seguinte redação:
+**Art. 1º.** Fica acrescido o inciso XX ao art. 94 da Lei Orgânica do Município de Porto Alegre, com a seguinte redação:
 
 "Art. 94. Compete privativamente ao Prefeito:
 
-XX - manifestar-se, dentro do prazo de trinta dias, prorrogáveis, jus- tificadamente, por mais quinze dias, quanto à viabilidade de atendimento de proposi-
+XX - manifestar-se, dentro do prazo de trinta dias, prorrogáveis, justificadamente, por mais quinze dias, quanto à viabilidade de atendimento de proposi-
 
 ção solicitada pela Câmara Municipal através de Pedido de Providências."
 

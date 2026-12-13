@@ -195,7 +195,7 @@ linha reta ou colateral, até o terceiro grau, inclusive, dos respectivos membro
 
 **Art. 21.** Será concedida ao servidor que esteja no desempenho de suas funções gratificação natalina correspondente a sua remuneração integral devida no mês de dezembro.
 
-**§1°** A gratificação de que trata este artigo corresponderá a 1/12 (um doze avos) da remuneração a que fizer jus o servidor no mês de dezembro, por mês de efetivo exercício, considerando- se as frações iguais ou superiores a 15 dias como mês integral.
+**§1°** A gratificação de que trata este artigo corresponderá a 1/12 (um doze avos) da remuneração a que fizer jus o servidor no mês de dezembro, por mês de efetivo exercício, considerando-se as frações iguais ou superiores a 15 dias como mês integral.
 
 **§2°** O pagamento da gratificação natalina será efetuado até o dia 20 do mês de dezembro de cada exercício.
 

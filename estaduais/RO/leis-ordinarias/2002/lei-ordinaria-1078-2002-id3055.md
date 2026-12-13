@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-IBid on Gusaldo GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 10/8 , DE 13 DE JUNHO DE 2002. Dispõe sobre a fiscalização e o controle provi- sorio da aplicação dos recursos financeiros e das ações do Programa de Apoio Financeiro - PROAFI, instituído através do Decreto n° 8.793, de 13 de julho de 1999.
+IBid on Gusaldo GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 10/8 , DE 13 DE JUNHO DE 2002. Dispõe sobre a fiscalização e o controle provisorio da aplicação dos recursos financeiros e das ações do Programa de Apoio Financeiro - PROAFI, instituído através do Decreto n° 8.793, de 13 de julho de 1999.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA de 19 55
 
-LEI N. 1.21/1, de 27 de junho Cria para o Estado a obriga- ção de parar ao Montenio do Pete- do de Porriba, cesa de funciona - rio que falece antes de decorrido o período de carência.
+LEI N. 1.21/1, de 27 de junho Cria para o Estado a obrigação de parar ao Montenio do Pete- do de Porriba, cesa de funciona - rio que falece antes de decorrido o período de carência.
 
 O Governador do Estado da Paraíba,: Paço saber que o Poder Legisletivo decreta e eu sanciono e seguinte Lei:
 

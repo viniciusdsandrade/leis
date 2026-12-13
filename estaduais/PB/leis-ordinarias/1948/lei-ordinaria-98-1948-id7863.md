@@ -21,7 +21,7 @@ LEI N. 98 de 25 de de 1948 AGOSTO Autoriza o Goverga do r. do Estado a abrir o c
 
 O Governador do Estado da Paraíba Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Governador do Estado autori- zado a abrir o crédito especial de tresentos mil cruzeiros (C$ 300.000,00), à Secretaria de Educação e Saúde, para con clusão das obras do " Hospital Regional de Tabaiana ".
+**Art. 1°** - Fica o Governador do Estado autorizado a abrir o crédito especial de tresentos mil cruzeiros (C$ 300.000,00), à Secretaria de Educação e Saúde, para con clusão das obras do " Hospital Regional de Tabaiana ".
 
 **Art. 2°** - O crédito referido nesta lei vigora rá até o exercício de 1949.
 

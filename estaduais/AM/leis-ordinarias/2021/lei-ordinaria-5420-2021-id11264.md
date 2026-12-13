@@ -857,7 +857,7 @@ III – híbrido ou misto.
 
 **§ 2.º** O regime tarifário a ser adotado será aquele que melhor atenda às necessidades do serviço, considerando o estímulo à eficiência e ao investimento.
 
-**§ 3.º** As tarifas poderão ser diferenciadas, em função das características técnicas e dos consumos específicos provenientes do atendimento aos distintos segmentos de usuários, levando- se em conta os seguintes parâmetros:
+**§ 3.º** As tarifas poderão ser diferenciadas, em função das características técnicas e dos consumos específicos provenientes do atendimento aos distintos segmentos de usuários, levando-se em conta os seguintes parâmetros:
 
 I – volume de gás fornecido ou consumido;
 
@@ -919,7 +919,7 @@ V – investimento marginal nos ramais de conexão ao sistema.
 
 **§ 1.º** O valor do desconto da tarifa social do gás natural será determinado, anualmente, pela CIGÁS, de acordo com os termos da Agência Reguladora de Serviços Públicos do Estado do Amazonas-ARSEPAM, sendo a informação publicada até 20 de novembro de cada ano, de modo a que possa produzir efeitos no cálculo das tarifas de gás natural para o ano seguinte.
 
-**§ 2.º** A definição dos valores da tarifa social não poderá atingir o equilíbrio econômico- financeiro do Contrato de Concessão da distribuidora local de gás canalizado, devendo ser repassada aos demais consumidores da concessionária a diferença entre a tarifa limite e a tarifa social, mediante a instituição de encargo tarifário específico.
+**§ 2.º** A definição dos valores da tarifa social não poderá atingir o equilíbrio econômico-financeiro do Contrato de Concessão da distribuidora local de gás canalizado, devendo ser repassada aos demais consumidores da concessionária a diferença entre a tarifa limite e a tarifa social, mediante a instituição de encargo tarifário específico.
 
 **§ 3.º** As tarifas sociais destinam-se a clientes finais economicamente vulneráveis, sendo clientes que se encontram nesta situação os que, cumulativamente, reúnam as seguintes condições:
 

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI Nº 3.803, DE 28 DE JULHO DE 2021. Publicado no Diário Oficial nº 5.898 de 30/07/2021.
 
-Cria o Parque Agrotecnológico do Estado do Tocantins e autoriza a concessão e demais espécies de parcerias público- privadas, e adota outras providências.
+Cria o Parque Agrotecnológico do Estado do Tocantins e autoriza a concessão e demais espécies de parcerias público-privadas, e adota outras providências.
 
 O Governador do Estado do Tocantins, Faço saber que a Assembleia Legislativa do Estado do Tocantins decreta e eu sanciono a seguinte Lei:
 

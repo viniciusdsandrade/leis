@@ -21,7 +21,7 @@ LEI N.° 4.526 Novembro Denomina Escola Estadual. e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - A atual Escola Estadual de 10 e 20 graus de Taperoã, passa a se denominar Escola Estadual de 10 e 20 graus Mel- quiades Vilar.
+**Art. 10** - A atual Escola Estadual de 10 e 20 graus de Taperoã, passa a se denominar Escola Estadual de 10 e 20 graus Melquiades Vilar.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 18 de de 1983; 950 da Proclamação da República. Novembro WILSON LEITE BRAG Governado José Jackson Carneiro de Carvalho Secretário da Educação e Cultura
 

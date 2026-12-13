@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA
 
 LEI COMPLEMENTAR N° 34, de 08 de fevereiro de 1985 Altera os dispositivos da
 
-Lei Complementar n° 28, de 06 de julho de 1982 (Lei Orgânica do Mi- nistério Público) e dá outras pro- vidências.
+Lei Complementar n° 28, de 06 de julho de 1982 (Lei Orgânica do Ministério Público) e dá outras providências.
 
 O Governador do Estado da Paraíba : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -33,7 +33,7 @@ O Governador do Estado da Paraíba : Faço saber que o Poder Legislativo decreta
 
 I -
 
-II - possuir título de Bacharel em Direito, conce dido por Universidade do país, oficial ou re conhecida, há, pelo menos, 02 (dois) anos, salvo se aprovado em curso oficial de prepa- ração para carreira ou escola oficial de aper feiçoamento ou, ainda, ter sido aprovado em curso da Escola Superior da Magistratura.
+II - possuir título de Bacharel em Direito, conce dido por Universidade do país, oficial ou re conhecida, há, pelo menos, 02 (dois) anos, salvo se aprovado em curso oficial de preparação para carreira ou escola oficial de aper feiçoamento ou, ainda, ter sido aprovado em curso da Escola Superior da Magistratura.
 
 III - ......
 

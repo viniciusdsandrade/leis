@@ -19,7 +19,7 @@ LEIN°1730 , DE 3 DE MAIO DE 2007. Autoriza o Poder Executivo a contratar profes
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Nos termos da Lei Estadual n° 1.184, de 27 de março de 2003, para atender necessidade tem- poraria, inadiável e de excepcional interesse público, fica o Poder Executivo autorizado a contratar pelo prazo determinado de 6 (seis) meses, prorrogável por igual período e dispensável no ato do preenchimen- to da vaga por servidor concursado, professores para o Ensino Médio, conforme o Convênio n° 850012/2006 e, professores para atuar no Ensino Fundamental, com os respectivos quantitativos de pro- fessores e distribuição geográfica das vagas, a ser contratados para os níveis Médio e Fundamental e tabe- la salarial bruta distribuída por carga horária, nos termos dos Anexos I, II e III a esta Lei, respectivamen- te.
+**Art. 1°.** Nos termos da Lei Estadual n° 1.184, de 27 de março de 2003, para atender necessidade temporaria, inadiável e de excepcional interesse público, fica o Poder Executivo autorizado a contratar pelo prazo determinado de 6 (seis) meses, prorrogável por igual período e dispensável no ato do preenchimento da vaga por servidor concursado, professores para o Ensino Médio, conforme o Convênio n° 850012/2006 e, professores para atuar no Ensino Fundamental, com os respectivos quantitativos de professores e distribuição geográfica das vagas, a ser contratados para os níveis Médio e Fundamental e tabela salarial bruta distribuída por carga horária, nos termos dos Anexos I, II e III a esta Lei, respectivamente.
 
 **Art. 2°.** As contratações serão baseadas nos princípios da publicidade e impessoalidade, convocando os interessados para habilitação, em conformidade com as qualificações necessárias para a ocupação do emprego e da função, observadas as características do tipo de educação e clientela a ser atendida.
 
@@ -35,7 +35,7 @@ Lei n° 1.184, de 2003.
 
 **Art. 6º.** É vedado o desvio de função dos contratados por esta Lei, inclusive sua movimentação e utilização em escolas que não pertençam a Rede Estadual de Ensino, além de sua utilização em atividades meio.
 
-**Parágrafo único.** Os profissionais contratados por este dispositivo legal deverão atuar exclusivamen- te na docência de sala de aula das escolas estaduais, ressalvadas as instituições privadas de caráter filan- trópico que mantenham convênio educacional atualizado com a SEDUC e Prefeituras que ofereçam o Programa de Ensino Médio no Campo de Rondônia - PROEMCRO em parceria com a SEDUC.
+**Parágrafo único.** Os profissionais contratados por este dispositivo legal deverão atuar exclusivamente na docência de sala de aula das escolas estaduais, ressalvadas as instituições privadas de caráter filantrópico que mantenham convênio educacional atualizado com a SEDUC e Prefeituras que ofereçam o Programa de Ensino Médio no Campo de Rondônia - PROEMCRO em parceria com a SEDUC.
 
 **Art. 7º.** As despesas com a execução desta Lei, bem como as prorrogações previstas na Lei n. 1.569 de 13 de janeiro de 2006, correrão por conta de dotação orçamentária própria para cada nível de ensino:
 

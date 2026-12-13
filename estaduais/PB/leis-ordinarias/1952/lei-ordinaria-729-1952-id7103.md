@@ -21,7 +21,7 @@ LEI N° 728, de 4 de janeiro de 1952. Autoriza a abertura do crédito es pecial 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de G$ 500.000,00 (quinhentos mil cruzeiros ) para ocorrer a despesas com pesquisas de minerais no território parai baro•
 
-**Art. 2°** - O credito autorizado na presente Lei terá vigencia em três exercícios, revogadas as disposições em contrá- rio. Palácio do Govêrno do Estado da Paraiba, em Jo- ão Pessoa, 4 de janeiro de 1052; 64ª da Proclamação da República.
+**Art. 2°** - O credito autorizado na presente Lei terá vigencia em três exercícios, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 4 de janeiro de 1052; 64ª da Proclamação da República.
 
 Joao Jurema
 
@@ -29,11 +29,11 @@ Joao Jurema
 
 LEI Nº 729, de 4 de janeiro de 1952
 
-- 30 - Autoriza o Govérro do Estado a ad- quirir uma ambulancia para servir ao Posto Medido e ao Posto de Puericultura de Umbu - zeiro. O GOVERLADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu parcioro a seguinte lei:
+- 30 - Autoriza o Govérro do Estado a adquirir uma ambulancia para servir ao Posto Medido e ao Posto de Puericultura de Umbu - zeiro. O GOVERLADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu parcioro a seguinte lei:
 
-**Art. 1º** - Fica o Govêrro do Estado autoriza- do a adquirir uma ambulância para servir ao Posto Médico e ao Posto de Puericultura de Umbuzeiro.
+**Art. 1º** - Fica o Govêrro do Estado autorizado a adquirir uma ambulância para servir ao Posto Médico e ao Posto de Puericultura de Umbuzeiro.
 
-**Art. 29** - Pera ocorrer às despesas criadas - pela presente Lei, fica o Govêrro do Estado autorizado a abrir um cré- dito especial de C$ 150.000,00 (certo e cinquenta mil cruzeiros).
+**Art. 29** - Pera ocorrer às despesas criadas - pela presente Lei, fica o Govêrro do Estado autorizado a abrir um crédito especial de C$ 150.000,00 (certo e cinquenta mil cruzeiros).
 
 **Art. 3º** - Revogam-se as disposições em con - trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de jareiro de 1952; 649 da Proclamação da República.
 

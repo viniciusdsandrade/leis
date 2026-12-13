@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PAULO
 fonte: "https://sapl.campinas.sp.leg.br/norma/37780"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37780/37780_texto_integral.pdf"
 sha256_fonte: "b4a85adfce1c1c210e4e2cf72aca8ecbb57f12cbc5ae42a0c563b77ab5ca2b06"
-sha256_texto: "31800f2826524d09a314bfd25c3bcad3ca539a61e9547b5bb03837a3ce7ec311"
+sha256_texto: "9c4c1b05d14b554465db247d9fe607a9491f07196045fc6ea102768367242034"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Decreto Legislativo:
 
 **Art.1º** - Altera a ementa e o artigo 1º do Decreto Legislativo nº 3.557, de 26 de fevereiro de 2013, que passam a vigorar com a seguinte redação: "CONCEDE DIPLOMA DE MÉRITO 'ZUMBI DOS PALMARES' A MARIA DE FÁTIMA MARQUES BARRETO.
 
-**Art. 1º** - Fica concedido diploma de Mérito "Zumbi dos Palmares" a Maria de Fátima Marques Barreto, pelos relevantes serviços prestados à Campinas na defesa e integração social dos membros da comunidade negra, bem como na difusão da cultura afro- brasileira."
+**Art. 1º** - Fica concedido diploma de Mérito "Zumbi dos Palmares" a Maria de Fátima Marques Barreto, pelos relevantes serviços prestados à Campinas na defesa e integração social dos membros da comunidade negra, bem como na difusão da cultura afro-brasileira."
 
 **Art. 2º** - Este Decreto Legislativo entra em vigor na data de sua publicação.
 

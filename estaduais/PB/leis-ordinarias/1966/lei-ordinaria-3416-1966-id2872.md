@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 3.416 FEVEREIRO , de 16 de de 1966 Autoriza o Govêrno do Esta- do a doar imovel que abaixo especifica.
+LEI N. 3.416 FEVEREIRO , de 16 de de 1966 Autoriza o Govêrno do Estado a doar imovel que abaixo especifica.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 

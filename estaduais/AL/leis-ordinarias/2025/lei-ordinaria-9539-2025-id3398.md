@@ -29,7 +29,7 @@ I – Agricultor(a) Familiar e Empreendedor(a) Familiar: aquele(a) que pratica a
 
 II – Formas Associativas de Organização da Agricultura Familiar: pessoas jurídicas formadas sob os arranjos de cooperativa ou associação da agricultura familiar;
 
-III – Agroindústria Familiar ou Unidade de Beneficiamento Familiar: empreendimento de propriedade ou posse de agricultores familiares sob gestão individual ou coletiva, localizado em área rural ou urbana, com área útil construída de até 250m2 (duzentos e cinquenta metros quadrados), com a finalidade de beneficiar e/ou transformar matérias- primas provenientes de explorações agrícolas, pecuárias, pesqueiras, aquícolas, extrativistas e florestais, abrangendo desde os processos simples até os mais complexos, como operações físicas, químicas e/ou biológicas, sendo classificado da seguinte forma, para beneficiamento de:
+III – Agroindústria Familiar ou Unidade de Beneficiamento Familiar: empreendimento de propriedade ou posse de agricultores familiares sob gestão individual ou coletiva, localizado em área rural ou urbana, com área útil construída de até 250m2 (duzentos e cinquenta metros quadrados), com a finalidade de beneficiar e/ou transformar matérias-primas provenientes de explorações agrícolas, pecuárias, pesqueiras, aquícolas, extrativistas e florestais, abrangendo desde os processos simples até os mais complexos, como operações físicas, químicas e/ou biológicas, sendo classificado da seguinte forma, para beneficiamento de:
 
 a) carnes e produtos cárneos;
 

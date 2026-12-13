@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140168
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140168/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140168"
-sha256_texto: "fd3f04379d49a64c3e7be3e45f11bd53c544ab8724b064c587c6d160835e6759"
+sha256_texto: "bdf3fde0c0b593f510f4b8a2695c83c299bb9adb36c2a67c43191ceb2d0b2d85"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 247, de 27 de agosto de 2024
@@ -84,7 +84,7 @@ estarão sujeitas à alíquota zero (0%) do Imposto de Renda Retido na Fonte –
 
 FUNDAMENTOS
 
-6. O procedimento de consulta é disciplinado nos arts. 46 a 53 do Decreto nº 70.235, de 1972 e nos arts. 48 a 50 da Lei nº 9.430, de 1996. Sua regulamentação em âmbito federal encontra- se no Decreto nº 7.574, de 2011, e na Instrução Normativa RFB nº 2.058, de 2021. A consulta fiscal tem por finalidade dirimir dúvidas sobre a interpretação de dispositivos da legislação tributária federal aplicável à luz de um caso concreto. Por esse motivo, as soluções de consulta não convalidam ou invalidam as afirmativas do consulente. Sua eficácia pressupõe a conformidade entre a narrativa apresentada e a realidade fática. 7. A consulente tem dúvidas sobre o regime tributário aplicável às remessas ao exterior destinadas ao pagamento das despesas com sua participação, como representante do Brasil, na Exposição Universal de Osaka de 2025. 7.1. A consulta menciona duas situações em que a alíquota do IRRF incidente nas
+6. O procedimento de consulta é disciplinado nos arts. 46 a 53 do Decreto nº 70.235, de 1972 e nos arts. 48 a 50 da Lei nº 9.430, de 1996. Sua regulamentação em âmbito federal encontra-se no Decreto nº 7.574, de 2011, e na Instrução Normativa RFB nº 2.058, de 2021. A consulta fiscal tem por finalidade dirimir dúvidas sobre a interpretação de dispositivos da legislação tributária federal aplicável à luz de um caso concreto. Por esse motivo, as soluções de consulta não convalidam ou invalidam as afirmativas do consulente. Sua eficácia pressupõe a conformidade entre a narrativa apresentada e a realidade fática. 7. A consulente tem dúvidas sobre o regime tributário aplicável às remessas ao exterior destinadas ao pagamento das despesas com sua participação, como representante do Brasil, na Exposição Universal de Osaka de 2025. 7.1. A consulta menciona duas situações em que a alíquota do IRRF incidente nas
 
 remessas foi reduzida a zero. Para a consulente, ambas as situações seriam aplicáveis ao caso concreto. 8. Em razão de sua simplicidade, iniciaremos a análise pela situação de alíquota zero prevista no art. 1º, inciso III, alínea “b”, da Lei nº 9.481, de 1997 (grifos nossos):
 

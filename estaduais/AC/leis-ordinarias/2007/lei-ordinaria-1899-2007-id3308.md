@@ -47,7 +47,7 @@ IX - um representante do Conselho Estadual de Educação - CEE.
 
 **§ 2º** O presidente do Conselho do FUNDEB será eleito por seus pares em reunião do Colegiado, sendo impedidos de ocupar a função o representante do governo estadual e o gestor dos recursos do Fundo.
 
-**Art. 3°** São impedidos de integrar o Conselho do FUNDEB: 1 - cônjuge e parentes consangüíneos ou afins, até terceiro grau, do governador, do vice- governador e do Secretário de Estado de Educação;
+**Art. 3°** São impedidos de integrar o Conselho do FUNDEB: 1 - cônjuge e parentes consangüíneos ou afins, até terceiro grau, do governador, do vice-governador e do Secretário de Estado de Educação;
 
 II - tesoureiro, contador ou funcionário de empresa de assessoria ou consultoria que prestem serviços relacionados à administração ou controle interno dos recursos do Fundo, bem como cônjuges, parentes consangüíneos ou afins, até terceiro grau, desses profissionais;
 

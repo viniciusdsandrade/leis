@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138367
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138367/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138367"
-sha256_texto: "9d3d43f1009ceeece7fa039ebc8a573258f23d14b3c5dbfb60f12bb5ea29fcf4"
+sha256_texto: "b8cf7ee1b2fa62b6930e2f98bc43c8b6cb77b00d8c958c0c4a000be5b8f455fd"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 147, de 27 de maio de 2024
@@ -60,7 +60,7 @@ mencionados nos parágrafos acima poderão ser tributados em ambos os Estados Co
 
 FUNDAMENTOS
 
-6. O procedimento de consulta é disciplinado nos arts. 46 a 53 do Decreto nº 70.235, de 1972 e nos arts. 48 a 50 da Lei nº 9.430, de 1996. Sua regulamentação em âmbito federal encontra- se no Decreto nº 7.574, de 2011 e na Instrução Normativa RFB nº 2.058, de 2021. A consulta fiscal tem por finalidade dirimir dúvidas sobre a interpretação de dispositivos da legislação tributária federal aplicável à luz de um caso concreto. Por esse motivo, as soluções de consulta não convalidam ou invalidam as afirmativas do consulente. Sua eficácia pressupõe a conformidade entre a narrativa apresentada e a realidade fática. 7. A tributação dos ganhos de capital é tratada no Art. 13 do ADT Brasil-Bélgica. Ressalte-se que esse dispositivo não foi alterado pelo Decreto nº 6.332, de 2007, que alterou partes daquele acordo. 7.1. Abaixo transcrevemos o Art. 13 do ADT Brasil-Bélgica (grifos nossos):
+6. O procedimento de consulta é disciplinado nos arts. 46 a 53 do Decreto nº 70.235, de 1972 e nos arts. 48 a 50 da Lei nº 9.430, de 1996. Sua regulamentação em âmbito federal encontra-se no Decreto nº 7.574, de 2011 e na Instrução Normativa RFB nº 2.058, de 2021. A consulta fiscal tem por finalidade dirimir dúvidas sobre a interpretação de dispositivos da legislação tributária federal aplicável à luz de um caso concreto. Por esse motivo, as soluções de consulta não convalidam ou invalidam as afirmativas do consulente. Sua eficácia pressupõe a conformidade entre a narrativa apresentada e a realidade fática. 7. A tributação dos ganhos de capital é tratada no Art. 13 do ADT Brasil-Bélgica. Ressalte-se que esse dispositivo não foi alterado pelo Decreto nº 6.332, de 2007, que alterou partes daquele acordo. 7.1. Abaixo transcrevemos o Art. 13 do ADT Brasil-Bélgica (grifos nossos):
 
 ARTIGO 13 GANHOS DE CAPITAL 1. Os ganhos provenientes da alienação de bens imobiliários, conforme são definidos no parágrafo 2º do artigo 6º são tributáveis no Estado Contratante em que esses bens estiverem situados. 2. Os ganhos provenientes da alienação de bens mobiliários que façam parte do ativo de um estabelecimento permanente que uma empresa um Estado Contratante tenha no outro Estado Contratante, ou de bens, mobiliários constitutivos de uma instalação fixa que um residente de um Estado Contratante tenha no outro Estado Contratante para o exercício de uma profissão liberal, incluindo os ganhos provenientes da alienação global desse estabelecimento permanente (só ou com o conjunto da empresa) ou dessa instalação fixa, são tributáveis nesse outro Estado.
 

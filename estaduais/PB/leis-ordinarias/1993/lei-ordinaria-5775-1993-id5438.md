@@ -21,15 +21,15 @@ Dispõe sobre a obrigatoriedade da lim peza, higienização e desinfecção dos 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Fài;-o saber que o Poder Legislativo decreta e eu sanciono a seguinte '{,ei:
 
-Art. lQ - Esta Lei estabelece, no Estado da Paraí- ba, as obrigações com a limpeza, higienização e desinfecção dos reservatórios de água destinadas ao consumo humano com finalidade de manutenção dos padrões de Potabilidade estabelecidos na Porta- ria nQ 36 de janeiro de 1990 do Ministério da Saúde.
+Art. lQ - Esta Lei estabelece, no Estado da Paraíba, as obrigações com a limpeza, higienização e desinfecção dos reservatórios de água destinadas ao consumo humano com finalidade de manutenção dos padrões de Potabilidade estabelecidos na Portaria nQ 36 de janeiro de 1990 do Ministério da Saúde.
 
-Art. 2Q - Cabe a Secretaria da saúde do Estado, a- través de seu órgão de Vigilância Sanitária, fiscalizar o cumpri- mento desta Lei.
+Art. 2Q - Cabe a Secretaria da saúde do Estado, através de seu órgão de Vigilância Sanitária, fiscalizar o cumprimento desta Lei.
 
-lQ - Fica assegurado o livre acesso dos fiscais § às dependências onde estiverem localizados os reservatórios pre- diais de água para o consumo humano.
+lQ - Fica assegurado o livre acesso dos fiscais § às dependências onde estiverem localizados os reservatórios prediais de água para o consumo humano.
 
 2Q - A inobservância, por ação ou omissão § ao disposto nesta Lei, será considerada infração punível de acordo com o disposto na Lei Estadual nQ 4.427/82.
 
-Art. 3Q - Incumbe ao órgão fiscalizador cadastrar, pessoas físicas e/ou jurídicas, comprovadamente capacitada, para proceder os serviços de limpeza, higienização, desinfecção e co- leta de amostra dos reservatórios, mediante documento compr bató- rio de capacidade técnica.
+Art. 3Q - Incumbe ao órgão fiscalizador cadastrar, pessoas físicas e/ou jurídicas, comprovadamente capacitada, para proceder os serviços de limpeza, higienização, desinfecção e coleta de amostra dos reservatórios, mediante documento compr bató- rio de capacidade técnica.
 
 CAE/nvs
 
@@ -39,7 +39,7 @@ CAE/nvs
 
 Pará grafo Onic o - O pres tado r do serv iço fica obrig ado a forne cer o "Ate stado de Sane amen to".
 
-Art. 4Q - Ficam obrig ados os respo nsáv eis pelo s rese rvató rios pred iais de água desti nada ao consu mo huma no a prov iden ciar a higie niza ção e desin fecçã o dess es rese rvat ório s, bem como a mant er a sua boa cons ervaç ão e a proc eder ao cont role sani tário da água nele s cont ida confo rme os padr ões de pota bili- dade vige ntes.
+Art. 4Q - Ficam obrig ados os respo nsáv eis pelo s rese rvató rios pred iais de água desti nada ao consu mo huma no a prov iden ciar a higie niza ção e desin fecçã o dess es rese rvat ório s, bem como a mant er a sua boa cons ervaç ão e a proc eder ao cont role sani tário da água nele s cont ida confo rme os padr ões de pota bilidade vige ntes.
 
 Art. SQ - A higie niza ção e desin fecçã o dos rese rvató rios pred iais de água deve ter cará ter prev entiv o, sendo obri gató rio a sua execu ção perió dica de quat ro em quat ro mese s, no máxim o.
 
@@ -55,11 +55,11 @@ Art. 9Q - O órgão comp etent e fica incum bi- do de cria r e regu lame ntar um
 
 -03- Pará grafo único - Ficam suje itos a este progr ama toda s edificaçõ es públ icas e part icula res no Estad o da Para íba.
 
-**Art. 10** - Cabe rá ao Pode r Exec utivo re- gulam entar a pres ente Lei, no prazo de 60 (sess enta) dias .
+**Art. 10** - Cabe rá ao Pode r Exec utivo regulam entar a pres ente Lei, no prazo de 60 (sess enta) dias .
 
-**Art. 11** - Esta Lei entra em vigo r na da- ta de sua publ icaçã o, revog adas as disp osiçõ es em cont rário .
+**Art. 11** - Esta Lei entra em vigo r na data de sua publ icaçã o, revog adas as disp osiçõ es em cont rário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pess oa, 12 de julho de 1993 ; lOSQ da Proc lama ção da Re- públ ica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pess oa, 12 de julho de 1993 ; lOSQ da Proc lama ção da Repúbl ica.
 
 GOVERNADOR
 

@@ -17,8 +17,8 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. IEI N° 1.611, DE 29 DE NOVEMBRO DE 1956. tado a abrir o cias.
 
-O Presidente da Assembléia fas saber que o Poder 4a glalativo do Estado decreta e promulga a seguinte Lei: Art, 18 - Fica o Chefe do Govêrno autorizado a a- brir o crédito especial de @ 30,000,00 (trinta mil cruseiros) destinado a excursão, à Cachoeira de Paulo Afonso, da turma de concluintes da Escola Técnica de Coméroio "Santo Antônio", de Guarabira, dêste Estado.
+O Presidente da Assembléia fas saber que o Poder 4a glalativo do Estado decreta e promulga a seguinte Lei: Art, 18 - Fica o Chefe do Govêrno autorizado a abrir o crédito especial de @ 30,000,00 (trinta mil cruseiros) destinado a excursão, à Cachoeira de Paulo Afonso, da turma de concluintes da Escola Técnica de Coméroio "Santo Antônio", de Guarabira, dêste Estado.
 
-**Art. 20** - A presente lei entrará en vigor a par- tir de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraí- ba, 29 de Novembro de 1956. THan PRESIDENTE 18 SECRSTÁRIO Artima l normandorei 28 SECRETÁRIO PUBLICADA NO DIARIO DO PODER LEGISLATIVO DE 2DEZEMBRO-1956.
+**Art. 20** - A presente lei entrará en vigor a partir de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 29 de Novembro de 1956. THan PRESIDENTE 18 SECRSTÁRIO Artima l normandorei 28 SECRETÁRIO PUBLICADA NO DIARIO DO PODER LEGISLATIVO DE 2DEZEMBRO-1956.
 
 PUBLICADA NO DIARIO OFICIAL DE 2-DEZEMBRO-1956. GABINETE CIVIL, 3-DEZEMBRO-1956. ( SECRETARIO DO GOVERNO\*\*

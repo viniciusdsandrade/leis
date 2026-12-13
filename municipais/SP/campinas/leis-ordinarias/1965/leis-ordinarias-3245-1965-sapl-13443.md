@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 18839;PLO 180/
 fonte: "https://sapl.campinas.sp.leg.br/norma/13443"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1965/13443/13443_texto_integral.pdf"
 sha256_fonte: "fedda2e69e5a01facdc6bd3e56010048b37797adc5b1a953bc11876739ad3726"
-sha256_texto: "e582dd631f5a1984c39fe675615d31cc5f77c5b099bb891e7cb102cd72e9dcaa"
+sha256_texto: "4c1ac3c8c45c4bd07c648198c3c263a6c786d40fb6e4740a69be92415bef7eee"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ CONCEDE PENSÃO MENSAL A DONA THEREZA SILVA.
 
 A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte lei:
 
-**Artigo 1º** - Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal equivalente à metade do salário mínimo que sempre viger em Campinas, de acordo com o estabelecido pela Lei nº 2.395, de 30 de dezembro de 1960 , pessoal, intransferível e vitalícia a Dona Thereza Silva, viúva do ex- servidor municipal Sr. Fábio Silva.
+**Artigo 1º** - Fica a Prefeitura Municipal autorizada a conceder uma pensão mensal equivalente à metade do salário mínimo que sempre viger em Campinas, de acordo com o estabelecido pela Lei nº 2.395, de 30 de dezembro de 1960 , pessoal, intransferível e vitalícia a Dona Thereza Silva, viúva do ex-servidor municipal Sr. Fábio Silva.
 
 § Único - A beneficiária perderá o direito se convolar novas núpcias ou der justa causa á perda do benefício.
 

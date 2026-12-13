@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-fe dr GOVERNO DA PARADA ABRIL de 1976 LE. COMPLENENTARN9,7, 23 CO Modifica a redação do Parúa. fo Único do Artigo 15, da Lei Com- plementar n° 1, de 17 de fevereiro de 1971 e dã outras providências.
+fe dr GOVERNO DA PARADA ABRIL de 1976 LE. COMPLENENTARN9,7, 23 CO Modifica a redação do Parúa. fo Único do Artigo 15, da Lei Complementar n° 1, de 17 de fevereiro de 1971 e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

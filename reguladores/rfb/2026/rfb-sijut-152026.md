@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152026
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152026/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152026"
-sha256_texto: "399d7071f3eae01470b03ed5a51ea9267d8db2f010d5234f6e3eca6a6e6ab360"
+sha256_texto: "edfff7ef920aeda412da9a7a2ce2e8ac68e6dc586cb9a3f9d92084109dbab4e8"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -117,7 +117,7 @@ de um conjunto de conteúdos sugestivos e balizadores da construção da abordag
 
 3.2.2.1.3. As planilhas "COMPETÊNCIASBNCC E ED.FISCALRFB" e "HABILIDADESBNCC E ED.FISCALRFB". Apresentam propostas de abordagens em Cidadania e Educação Fiscal e conexão com a "MATRIZ CURRICULAR EM EDUCAÇÃO FISCAL. LETRAMENTO EM CIDADANIA E EDUCAÇÃO FISCAL", por competências e por habilidades da BNCC;
 
-3.2.2.1.4. A apostila "CIDADANIA FISCAL NA EDUCAÇÃO. ENSINO BÁSICO. CONTEÚDO: TÓPICOS E TEMAS PARA APOIO DIDÁTICO-PEDAGÓGICO EM SALA DE AULA, CONTENDO ABORDAGENS E FORMAS DE ORGANIZAÇÃO, MODELOS E ROTEIROS DE AULA E, MATERIAIS DE APOIO DIDÁTICO". Material de uso didático-pedagógico que faz a conexão entre o acervo disponibilizado pela Receita Federal e a aplicabilidade prática no planejamento e execução de aulas a respeito do tema "Cidadania e Educação Fiscal". Possui um Anexo com a ligação de cada competência da Matriz de Educação Fiscal RFB aos materiais didático- pedagógicos produzidos pela RFB.
+3.2.2.1.4. A apostila "CIDADANIA FISCAL NA EDUCAÇÃO. ENSINO BÁSICO. CONTEÚDO: TÓPICOS E TEMAS PARA APOIO DIDÁTICO-PEDAGÓGICO EM SALA DE AULA, CONTENDO ABORDAGENS E FORMAS DE ORGANIZAÇÃO, MODELOS E ROTEIROS DE AULA E, MATERIAIS DE APOIO DIDÁTICO". Material de uso didático-pedagógico que faz a conexão entre o acervo disponibilizado pela Receita Federal e a aplicabilidade prática no planejamento e execução de aulas a respeito do tema "Cidadania e Educação Fiscal". Possui um Anexo com a ligação de cada competência da Matriz de Educação Fiscal RFB aos materiais didático-pedagógicos produzidos pela RFB.
 
 3.2.3. FORMAÇÃO DOCENTE E CAPACITAÇÃO EM CIDADANIA E EDUCAÇAO FISCAL
 

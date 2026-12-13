@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 1365 , PLO 265
 fonte: "https://sapl.campinas.sp.leg.br/norma/28186"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1949/28186/28186_texto_integral.pdf"
 sha256_fonte: "b974e4e84909c443549013211f15d0b455b6afcfd161c303109c529e4ed7e112"
-sha256_texto: "6ab3f2cf95b3d0fb7e8fe340fcf3c4ff8ec28d10b89f2a1ce8b220f0e6371542"
+sha256_texto: "2ab39e44503fcfe5a36e7e0d50d4a995abacee66b173a759fcc5d3e6d9cfcbaa"
 baixado_em: "2026-10-30"
 ---
 
@@ -41,7 +41,7 @@ Total “ 243967,50
 
 a) O proveniente da anulação parcial de que trata o artigo 2º ….............................................................. Cr.$ 243967,50
 
-b) O proveniente de operação de crédito que o Pre- feito fica autorizado a realizar …............................. Cr.$ 2740000,00
+b) O proveniente de operação de crédito que o Prefeito fica autorizado a realizar …............................. Cr.$ 2740000,00
 
 **Artigo 3º** – Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

@@ -22,7 +22,7 @@ O DIRETOR-GERAL DO CAMPUS PIÚMA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E 
 
 PORTUGUÊS
 
-| Inscrição | Nome | Nota prova de Títulos | Nota Prova Didática | Nota Final | Classifi- cação |
+| Inscrição | Nome | Nota prova de Títulos | Nota Prova Didática | Nota Final | Classificação |
 | --- | --- | --- | --- | --- | --- |
 | PIPOR362024002 | ANA RITA LOUZADA COELHO | 57,00 | 92,00 | 78,00 | 1º |
 | PIPOR362024027 | THAÍSE DE SANTANA SANTOS | 48,00 | 85,00 | 70,20 | 2º |
@@ -30,7 +30,7 @@ PORTUGUÊS
 
 MATEMÁTICA
 
-| Inscrição | Nome | Nota prova de Títulos | Nota Prova Didática | Nota Final | Classifi- cação |
+| Inscrição | Nome | Nota prova de Títulos | Nota Prova Didática | Nota Final | Classificação |
 | --- | --- | --- | --- | --- | --- |
 | PIMAT362024008 | CLAUDIOVANI PERES DE SOUZA | 40,00 | 60,00 | 52,00 | 1º |
 | PIMAT362024020 | JOSÉ EDUARDO RAMALHO DANTAS | 33,00 | 63,67 | 51,40 | 2º |

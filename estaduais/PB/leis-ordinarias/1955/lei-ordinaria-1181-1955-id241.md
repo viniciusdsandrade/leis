@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.181, de 29 de de 19 55 março Autoriza a abertura do cré dito especial de R 60.000,00 ; destinado a aquisiçao de terre- no para doaçao ao Sindicato dos Estivadores de Cabedelo, para construçao de casas.
+LEI N. 1.181, de 29 de de 19 55 março Autoriza a abertura do cré dito especial de R 60.000,00 ; destinado a aquisiçao de terreno para doaçao ao Sindicato dos Estivadores de Cabedelo, para construçao de casas.
 
 O Governador do Estado da Paraíba, : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

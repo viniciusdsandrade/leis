@@ -787,11 +787,11 @@ V - cinco dirigentes, caso a entidade exceda oitocentos filiados.
 
 **§ 3º** O servidor beneficiado pelos afastamentos previstos neste artigo terá que permanecer no exercício de suas funções após o seu retorno por um período igual ao do afastamento concedido.
 
-**§ 4º** O período dos afastamentos previstos neste artigo será de, no máximo, dois anos para mestrado e pós- doutorado e quatro anos para doutorado.
+**§ 4º** O período dos afastamentos previstos neste artigo será de, no máximo, dois anos para mestrado e pós-doutorado e quatro anos para doutorado.
 
 **§ 5º** Caso o servidor venha a solicitar exoneração do cargo ou aposentadoria, antes de cumprido o período de permanência previsto no § 3º deste artigo, deverá ressarcir a ALERR os gastos com seu aperfeiçoamento.
 
-**§ 6º** Caso o servidor não obtenha, no período previsto, o título ou grau que justificou seu afastamento, aplicar- se-á o disposto no § 5º deste artigo, salvo na hipótese comprovada de força maior ou de caso fortuito.
+**§ 6º** Caso o servidor não obtenha, no período previsto, o título ou grau que justificou seu afastamento, aplicar-se-á o disposto no § 5º deste artigo, salvo na hipótese comprovada de força maior ou de caso fortuito.
 
 **§ 7º** Quando o período de afastamento coincidir com período de gozo de férias, não será concedido gozo posterior de férias ao servidor afastado, devendo este informar à SGP o respectivo período de férias apenas para concessão do adicional e anotações em sua pasta funcional.
 

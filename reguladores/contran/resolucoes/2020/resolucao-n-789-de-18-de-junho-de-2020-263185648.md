@@ -1485,7 +1485,7 @@ Agência Nacional de Transportes Terrestres
 
 • Orientações do fabricante (leitura do manual quanto à simbologia do painel, e manutenção do veiculo de duas rodas);
 
-Carga horária total do curso teórico técnico: 20 horas- aulas
+Carga horária total do curso teórico técnico: 20 horas-aulas
 
 1.2. DISPOSIÇÕES GERAIS
 
@@ -3315,7 +3315,7 @@ Os cursos terão validade em todo o território nacional.
 
 3\. ESTRUTURA CURRICULAR BÁSICA
 
-3.1 - CURSO PARA INSTRUTOR DE TRÂNSITO 180 HORAS- AULA
+3.1 - CURSO PARA INSTRUTOR DE TRÂNSITO 180 HORAS-AULA
 
 3.1.1. MÓDULO I - FUNDAMENTOS DA EDUCAÇÃO 16 HORAS-AULA
 
@@ -3421,7 +3421,7 @@ Cada aluno deverá ministrar aula teórica, sob supervisão do professor da Inst
 
 3.2.2.1. MÓDULO I - CURSO DE INSTRUTOR DE TRÂNSITO - 180 HORAS-AULA
 
-3.2.2.2. MÓDULO II - CURSO PARA CONDUTORES DE VEÍCULO DE TRANSPORTE ESCOLAR - 50 HORAS- AULA
+3.2.2.2. MÓDULO II - CURSO PARA CONDUTORES DE VEÍCULO DE TRANSPORTE ESCOLAR - 50 HORAS-AULA
 
 3.2.2.3 MÓDULO III - O TRANSPORTE ESCOLAR - FUNDAMENTOS E NOÇÕES GERAIS - 40 HORAS-AULA
 
@@ -3561,7 +3561,7 @@ Cada aluno deverá ministrar aula teórica, sob supervisão do professor da Inst
 
 3.5.1. MÓDULO I - CURSO DE INSTRUTOR DE TRANSITO - 180 HORAS-AULA
 
-3.5.2. MÓDULO II - FUNDAMENTOS DO PROCESSO DA AVALIAÇÃO - 12 HORAS- AULA
+3.5.2. MÓDULO II - FUNDAMENTOS DO PROCESSO DA AVALIAÇÃO - 12 HORAS-AULA
 
 • Avaliação/ conceito, teorias, técnicas e medidas educacionais.
 

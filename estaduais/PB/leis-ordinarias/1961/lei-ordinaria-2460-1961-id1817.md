@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 2.460 de 12 de Outubro de 19 61 Autoriza o Govêrno do Estado a elevar subvençao e da outras pro- videncias
+LEI N. 2.460 de 12 de Outubro de 19 61 Autoriza o Govêrno do Estado a elevar subvençao e da outras providencias
 
 O Governador do Estado da Paralba: Faço saber que o Poder "egislativo decreta e eu sancio no a seguinte Lei:
 
@@ -25,6 +25,6 @@ O Governador do Estado da Paralba: Faço saber que o Poder "egislativo decreta e
 
 **Art. 28** - Pica, igualmente, o Govêrno do Estado autori zado a abrir, no corrente exercício, o crédito especial necessário, na importância de cento e vinte mil cruzeiros (($120.000,00), para pcorrer às despesas decorrentes do artigo primeiro.
 
-Art. 3ª - Esta lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - sos, 12 de outubro de 1961; 728 da Proclamação da Repúb}ica. коем umb+
+Art. 3ª - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - sos, 12 de outubro de 1961; 728 da Proclamação da Repúb}ica. коем umb+
 
 rm 171 10/136ąś

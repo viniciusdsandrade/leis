@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17664"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1985/17664/17664_texto_integral.pdf"
 sha256_fonte: "5fe2c3c5236193f7e2511a88ff61a9272d4ad3d6169a7445f0439b5eb5666308"
-sha256_texto: "7104691ce547d61a613b7156367bbee8a9c031882eff704361dac8035515c740"
+sha256_texto: "0eda5029ebb9fd3311dcbab6bdd41efe199a48625e61d66ed8e0a682479589d7"
 baixado_em: "2026-10-30"
 ---
 
@@ -273,7 +273,7 @@ também neste caso, como domicilio tributário, o local em que estiver situado o
 
 **§ 3º** - Nos casos previstos nos parágrafos 1º e 2º o contribuinte será notificado do lançamento por edital, publicado no Diário Oficial do município.
 
-**§ 4º** - Quando o contribuinte eleger domicilio fiscal fora do Município, considerar- se-á notificado do lançamento com a remessa do respectivo aviso por via postal registrada, ou por edital publicado na forma do parágrafo anterior.
+**§ 4º** - Quando o contribuinte eleger domicilio fiscal fora do Município, considerar-se-á notificado do lançamento com a remessa do respectivo aviso por via postal registrada, ou por edital publicado na forma do parágrafo anterior.
 
 **Artigo 35** – O recolhimento do imposto será feito em até 11 (onze) prestações mensais e sucessivas, na forma, prazo e condições regulamentares, respeitado, na fixação do número de parcelas, o limite mínimo, por parcela, de 4% (quatro por cento) do valor de referência, vigente em 1º de janeiro do exercício a que corresponda o lançamento. (ALT. P/ LEI 5901, 6163 e LEI 6360) ( REG. P/ DEC. 10703; ALT. P/ DEC. 11089 E REG. P/ DEC. 11708)
 
@@ -991,7 +991,7 @@ CÁLCULO
 
 (REV. P/ LEI 6357)
 
-ALÍQUOTA SOBRE O VALOR ESPÉCIE DE PUBLICIDADE DE REFERÊNCIA POR METRO QUADRADO OU FRACÇÃO A- publicidade relativa à atividade exercida no local, afixada na parte externa de estabelecimentos industriais, comerciais, agro- pecuários, de prestação de serviços e outros. Por ano e por unidade.................................................................. 0,12
+ALÍQUOTA SOBRE O VALOR ESPÉCIE DE PUBLICIDADE DE REFERÊNCIA POR METRO QUADRADO OU FRACÇÃO A- publicidade relativa à atividade exercida no local, afixada na parte externa de estabelecimentos industriais, comerciais, agropecuários, de prestação de serviços e outros. Por ano e por unidade.................................................................. 0,12
 
 B- Publicidade própria em conjunto com terceiros, no local da atividade. Por ano e por unidade.................................................................. 0,15
 

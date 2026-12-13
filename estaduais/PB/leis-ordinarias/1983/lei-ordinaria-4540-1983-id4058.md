@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA , de 18 de de 19 83
 
 LEI N.° 4.540 novembro Reconhece de utilidade pú blica e dã outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l0 - Fica reconhecida de utilidade pública o Cen tro Social e Educacional Lourdes Torres, da cidade de João Pessoa, nes- te Estado.
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l0 - Fica reconhecida de utilidade pública o Cen tro Social e Educacional Lourdes Torres, da cidade de João Pessoa, neste Estado.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua pu blicação, revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 18 de novembro de 1983; 950 da Proclamação da Republica. WILSON LEME BRAGA Governador Eitel Santiago de Brito Pereira Secretario de Serviços Sociais
 

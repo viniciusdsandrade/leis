@@ -23,7 +23,7 @@ Cria o Dia Estadual do Desafio no Estado de Rondônia.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-Art. Io. Fica instituído o Dia Estadual do Desafio, a ser comemorado anualmente, na última quarta- feira do mês de maio de cada ano.
+Art. Io. Fica instituído o Dia Estadual do Desafio, a ser comemorado anualmente, na última quarta-feira do mês de maio de cada ano.
 
 **Art. 2o.** Esta data fica incluída no calendário oficial do Estado de Rondônia.
 

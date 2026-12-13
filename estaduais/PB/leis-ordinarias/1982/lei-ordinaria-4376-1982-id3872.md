@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - As Funções Gratificadas de Chefe de Escriva nia, símbolo FG-3, constantes do Anexo IV, a que se refere o art. 12, da Lei nº 3.860, de 15.10.76, ficam transformadas em cargos de Técnico Judiciário, em Comissão, Código TJ-GAA-200, nível 3, com vencimentos definidos em Lei, os quais, quando vierem a vagar, serão privativos de Bacharel em Direito.
 
-**Art. 2º** - Os cargos de Diretor de Departamento Judi- ciário, Assessores de Câmaras e Diretores dos Serviços Cível e Crimi- nal, criados pela Lei nº 3.860, de 15.10.76, quando vierem a vagar, de verão ser preenchidos por Bacharéis ou estudantes de Direito.
+**Art. 2º** - Os cargos de Diretor de Departamento Judiciário, Assessores de Câmaras e Diretores dos Serviços Cível e Criminal, criados pela Lei nº 3.860, de 15.10.76, quando vierem a vagar, de verão ser preenchidos por Bacharéis ou estudantes de Direito.
 
 **Art. 3º** - O cargo de Escrivão de Menores da Comarca de João Pessoa, remunerado pelo Poder Público, em conformidade com a
 
-Lei 3.665, de 10 de fevereiro de 1971, privativo de Bacharel em Direi- to, terá vencimento correspondente ao valor do símbolo SEJ-304, do Gru po Serviços Jurídicos de que trata a Lei 4.361 de 18 de dezembro de 1981, e constante do Anexo II da mesma Lei.
+Lei 3.665, de 10 de fevereiro de 1971, privativo de Bacharel em Direito, terá vencimento correspondente ao valor do símbolo SEJ-304, do Gru po Serviços Jurídicos de que trata a Lei 4.361 de 18 de dezembro de 1981, e constante do Anexo II da mesma Lei.
 
 **Art. 42** - As Funções Gratificadas, designadas pelos simbolos FG-1, FG-2, FG-3 e FG-4, ficam reajustadas de acordo com
 
@@ -37,9 +37,9 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 04/ maio / 1952 Luaia
 
 2. DE 30 DE abril DE 1982 ISI Nº 4.376,
 
-**Art. 5º** - As despesas com execução desta Lei serão atendidas con os recursos orçamentários próprios do Tri- bunal de Justiça.
+**Art. 5º** - As despesas com execução desta Lei serão atendidas con os recursos orçamentários próprios do Tribunal de Justiça.
 
-**Art. 69** - Revogadas as disposições em contrá- rio, esta Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, João Pessoa, 30 de abril de 1982; 942 da Proclamação da Repú - blica. n ( Tarcísio de Miranda Burity ) GOVERNADOR ( Oswaldo Trigueiro do Walle ) SECRETÁRIO DA ADIINISIPAÇÃO
+**Art. 69** - Revogadas as disposições em contrário, esta Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, João Pessoa, 30 de abril de 1982; 942 da Proclamação da Repú - blica. n ( Tarcísio de Miranda Burity ) GOVERNADOR ( Oswaldo Trigueiro do Walle ) SECRETÁRIO DA ADIINISIPAÇÃO
 
 ANEXO I SECRETARIA DO TRIBUNAL DE JUSTIÇA FUNÇÕES GRATIFICADAS GRATIFICAÇÃO MENSAL SİMBOLO DEZEMBRO JULHO 33.600,00 21.000,00 FG-1 16.800,00 27.600,00 FG-2 22.400,00 14.000,00 FG-3 FG-4 19.200,00 12.000,00
 

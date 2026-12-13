@@ -19,7 +19,7 @@ INSTITUI O INCENTIVO À MODERNIZAÇÃO DA RELAÇÃO FISCO-CONTRIBUINTE – IMFC,
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Fica instituído o Incentivo à Modernização da Relação Fisco-Contribuinte – IMFC, a fim de assegurar a melhor efetividade do Programa Contribuinte Arretado, observando- se o disposto nesta Lei e em ato normativo do Secretário de Estado da Fazenda.
+**Art. 1º** Fica instituído o Incentivo à Modernização da Relação Fisco-Contribuinte – IMFC, a fim de assegurar a melhor efetividade do Programa Contribuinte Arretado, observando-se o disposto nesta Lei e em ato normativo do Secretário de Estado da Fazenda.
 
 **Art. 2º** O IMFC, verba de caráter indenizatório, calculado quadrimestralmente e pago em até 60 (sessenta) dias após sua apuração, não integrará o vencimento básico nem servirá de base de cálculo para adicionais, gratificações, contribuição previdenciária ou qualquer outra vantagem, podendo-se levar em consideração as atividades desempenhadas e a natureza da função exercida e será devido aos ocupantes dos cargos integrantes do Grupo Ocupacional Tributação e Finanças, observado, em cada parcela, o limite estabelecido no art. 52-A da Lei Estadual nº 6.285, de 23 de janeiro de 2002.
 

@@ -21,7 +21,7 @@ LEI Nº 740, de 7 de jareiro de 1952. Autoriza o Govêrro do Estado a cong truir
 
 **Art. 1º** - Fica o Poder Executivo autorizadoa construir grupos escolares ras vilas de São José da Lagoa Tapada, Na zarezirho, Santa Cruz e na povoação de São Francisco, no municípiode Sousa.
 
-**Art. 29** - Para atender às despesas decorren- tes da presente Lei fica o Governador do Estado autorizado a abrir o crédito de (r$ 1.200.000,00 (um milhão e duzentos mil cruzeiros).
+**Art. 29** - Para atender às despesas decorrentes da presente Lei fica o Governador do Estado autorizado a abrir o crédito de (r$ 1.200.000,00 (um milhão e duzentos mil cruzeiros).
 
 **Art. 3º** - Revogam-se as disposições em con - trário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 7 de janeiro de 1952; 64º da Proclamação de Repúblico. JOSÉ AMÉRICO José Fernandes de Lima
 
@@ -31,9 +31,9 @@ LEI N° 741 de 7 de janeiro de 1952. Autoriza o Govêrro do Estado a
 
 = 46 - auxiliar o Instituto Erasmo Braga.
 
-O GOVERNADOR DO ESTADO DA FARAIBA: Faço saber que o Poder Leginlativo decreta e eu san- ciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA FARAIBA: Faço saber que o Poder Leginlativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de 0$ 80.000,00 (oitenta mil cruzeiros) para auxiliar a conclusão do edifício próprio do Instituto Erasmo Bra- ga, instalado na cidade de Compina Grande.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de 0$ 80.000,00 (oitenta mil cruzeiros) para auxiliar a conclusão do edifício próprio do Instituto Erasmo Braga, instalado na cidade de Compina Grande.
 
 **Art. 29** - Este auxílio será executado en duas presta gões trimentrais, de 0$ 40.000,00 (quarenta mil cruzeiros), cada uma, entrando esta lei en vigor na data de sua publicaçao.
 

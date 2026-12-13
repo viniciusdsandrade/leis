@@ -21,9 +21,9 @@ LEI N. 945, de 31 de outubro de 19 53 Concede pensão è viúva e ags filhos do 
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - É condedida a pensão mensal de (... 2.000,00 (dois mil cruzeiros) a d. Noemi de Holanda Mariz, viú- va do ex-deputado José Marques da S1lva Mariz, e a de ($ 1.000,00 (hum mil cruzeiros) aos seus filhos menores Antônio e José, en quanto subsistir a menoridade dêstes.
+**Art. 19** - É condedida a pensão mensal de (... 2.000,00 (dois mil cruzeiros) a d. Noemi de Holanda Mariz, viúva do ex-deputado José Marques da S1lva Mariz, e a de ($ 1.000,00 (hum mil cruzeiros) aos seus filhos menores Antônio e José, en quanto subsistir a menoridade dêstes.
 
-**Art. 20** - Para ocorrer as despesas com a exe- cução da presente Lei, no exercício em curso, fica o Governador do Estado autorizado a abrir um crédito especial até a importân cia de @$ 18.000,00 (dezoito m11 cruzeiros).
+**Art. 20** - Para ocorrer as despesas com a execução da presente Lei, no exercício em curso, fica o Governador do Estado autorizado a abrir um crédito especial até a importân cia de @$ 18.000,00 (dezoito m11 cruzeiros).
 
 **Art. 30** - Esta Lei entrará em vigor a partir da sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 31 de outubro de 1953⅔ 650 da Proclamação da Repú blica.
 

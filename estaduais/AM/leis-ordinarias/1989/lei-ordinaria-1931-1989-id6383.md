@@ -51,7 +51,7 @@ II - Colaborar, com recursos humanos qualificados, em conjuntos cora órgãos p�
 
 III - Estimular a participação da população no processo de desenvolvimento;
 
-IV - Possibilitar a Instituições de ensino, participa-ção efetiva no processo de desenvolvimento sócio-econômico-político-cultural do Estado do Amazonas de forma integrada, criando condições para concretização de um processo de ensino, pesquisa e extensão;
+IV - Possibilitar a Instituições de ensino, participação efetiva no processo de desenvolvimento sócio-econômico-político-cultural do Estado do Amazonas de forma integrada, criando condições para concretização de um processo de ensino, pesquisa e extensão;
 
 V - Proporcionar aos estudantes de Instituições de Ensino Superior participantes de projetos e atividades, aprendizado sócio-profissional adequado às exigências da realidade e às necessidades da maioria da população amazônica;
 
@@ -77,7 +77,7 @@ VIII - Promover gestões junto a órgãos federais, estaduais e instituições p
 
 IX - Prover pessoal de apoio necessário ao funciona mento dos Campi Avançados.
 
-**Art. 7º** As Instituições de Ensino Superior que receberem dotações compulsórias, subvenções e auxílios de qualquer nature-za, por parte do poder público estadual, para o desenvolvimento de ações extensionistas, serão obrigadas a planejar e executar suas ati-vidades em obediência aos princípios e objetivos traçados pela FUNDAÇÃO RONOON e submeter-lhe, anualmente, seus planos globais de trabalho e relatórios circunstanciados dos serviços executados.
+**Art. 7º** As Instituições de Ensino Superior que receberem dotações compulsórias, subvenções e auxílios de qualquer natureza, por parte do poder público estadual, para o desenvolvimento de ações extensionistas, serão obrigadas a planejar e executar suas atividades em obediência aos princípios e objetivos traçados pela FUNDAÇÃO RONOON e submeter-lhe, anualmente, seus planos globais de trabalho e relatórios circunstanciados dos serviços executados.
 
 **Parágrafo único** - O Inadimplemento da obrigação prevista neste artigo importará na perda da subvenção ou auxílio.
 

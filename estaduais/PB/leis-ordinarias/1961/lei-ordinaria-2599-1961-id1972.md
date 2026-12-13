@@ -23,10 +23,10 @@ O Governador do Estado da Paraiba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 12** - Fica criado o distrito judiciário de Condado, no município de Malta, dêste Estado.
 
-**Art. 22** - É criado no distrito judiciário de Condado um Cartório de Registro Civil das Pessoas Naturais, com as atribui- çoes estabelecidas na Lei de Organização Judiciária do Estado.
+**Art. 22** - É criado no distrito judiciário de Condado um Cartório de Registro Civil das Pessoas Naturais, com as atribuiçoes estabelecidas na Lei de Organização Judiciária do Estado.
 
-**Art. 3º** - Para execuçao da presente Lei, fica o Poder Executivo autorizado a abrir, pela Secretaria competente, o cré- dito especial até a importância de C$60.000,00(sessenta mil cru- zeiros).
+**Art. 3º** - Para execuçao da presente Lei, fica o Poder Executivo autorizado a abrir, pela Secretaria competente, o crédito especial até a importância de C$60.000,00(sessenta mil cruzeiros).
 
-**Art. 42** - Esta Lei entrará em vigor a partir de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessos, de novembro de 1961; 722 da Proclamaçao da República.
+**Art. 42** - Esta Lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessos, de novembro de 1961; 722 da Proclamaçao da República.
 
 PUBLICAI •: 30

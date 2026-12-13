@@ -391,7 +391,7 @@ CAPITULO Vlll DA UTILIZAÇÃO DA ATA DE REGISTRODE PREÇOS
 
 111 - consulta e aceitação prévias do órgão ou da entidade gerenc:ladora e do fomecedor, e
 
-IV - os órgãos e entidadesde direito privado sem fins lucrativos que: aderirem a quaisquer das citas da Administração Pública, submeter-se-ão às regras e pr-ocedimentos previstos nestaresolução, excluindo-se a aplicação de qualquer outro normativo. $ 1' A autorização do órgão ou da entidade gerenciadora apenas será realizada após a aceitação da adesão pelo fornecedor.
+IV - os órgãos e entidadesde direito privado sem fins lucrativos que: aderirem a quaisquer das citas da Administração Pública, submeter-se-ão às regras e procedimentos previstos nestaresolução, excluindo-se a aplicação de qualquer outro normativo. $ 1' A autorização do órgão ou da entidade gerenciadora apenas será realizada após a aceitação da adesão pelo fornecedor.
 
 $ 2' Após a autorização do órgão ou da entidade gerenciadora, o órgão ou a entidade não participante efetivará a aquisição ou a contratação solicitada em até n-aventadias, observado o prazo de vigência da ata. 1 3' O prazo previsto no $ 2' poderá ser prorrogado excepcionalmente,mediante solicitação do órgão ou da entidade não participante aceita pelo órgão ou pela entidade gerenciadora, desde que respeitado o limite temporal de vigência da Ata de Registro de Preços e
 

@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: raço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Fica autorizado o Poder Executivo a abrir à Secretaria de Saúde e Assistência Social, o crédito especial de trezentos e sessenta mil cru - zeiros (Q$ 360.000,00), para cumprimento do disposto no artigo precedente.
 
-**Art. 3º** - Esta Lei entrará em vigor na data da sua publicação, revo gadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pegsoa, 12 de Ou- tubro de 1961, 72º da Proclamação da República. ed,
+**Art. 3º** - Esta Lei entrará em vigor na data da sua publicação, revo gadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pegsoa, 12 de Outubro de 1961, 72º da Proclamação da República. ed,
 
 POL Em 17110/ mas

@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5.271 , de 14 de maio de 19 90
 
-Reconhece de Utilidade Pública a Associa- ção dos Analistas de Controle Externo e Interno do Estado.
+Reconhece de Utilidade Pública a Associação dos Analistas de Controle Externo e Interno do Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Asso- ciação dos Analistas de Controle Externo e Interno do Estado - AACIEX, entidade Sócio-recreativa, com sede e fÔro nesta Capital.
+**Art. 10** - Fica reconhecida de Utilidade Pública a Associação dos Analistas de Controle Externo e Interno do Estado - AACIEX, entidade Sócio-recreativa, com sede e fÔro nesta Capital.
 
 **Art. 20** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publi- cação.
+**Art. 30** - Esta Lei entra em vigor na data de sua publicação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa,14 de maio de 1990; 1020 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,14 de maio de 1990; 1020 da Proclamação da República.
 
 ,..--- /YJ / e~~-...\_~.....\_· ' r-..---.r'// TARCÍSIO DE, MIRANDA BURITY GOVERNADOR
 

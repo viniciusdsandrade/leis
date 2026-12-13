@@ -17,11 +17,11 @@ Assembleia Legislativa do Estado de Rondônia
 
 DECRETO LEGISLATIVO N° 665, DE 9 DE NOVEMBRO DE 2016.
 
-Concede Título Honorífico de Cidadão do Es- tado de Rondônia ao Excelentíssimo Reveren- díssimo Bispo Dom Antônio Possamai.
+Concede Título Honorífico de Cidadão do Estado de Rondônia ao Excelentíssimo Reveren- díssimo Bispo Dom Antônio Possamai.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § IOdo artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Excelentíssimo Reverendíssimo Bispo DOM ANTÔNIO POSSAMAI, pelos rele- vantes serviços prestados ao Estado de Rondônia.
+**Art. 1°.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Excelentíssimo Reverendíssimo Bispo DOM ANTÔNIO POSSAMAI, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

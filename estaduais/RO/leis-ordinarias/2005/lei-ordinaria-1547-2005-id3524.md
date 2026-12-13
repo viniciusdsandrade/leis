@@ -25,7 +25,7 @@ II - 266 (duzentos e sessenta e seis) professores de nível 1, com 20 (vinte) ho
 
 **Parágrafo único.** Os quantitativos a que se refere este artigo serão contratados por área de atuação, lotação, formação e especialidades, conforme o Anexo único a esta Lei.
 
-**Art. 2°.** O exercício das atividades para as quais se contrata pessoal em caráter emergencial, iniciar- se-á imediatamente após a contratação de que trata esta Lei.
+**Art. 2°.** O exercício das atividades para as quais se contrata pessoal em caráter emergencial, iniciar-se-á imediatamente após a contratação de que trata esta Lei.
 
 **Parágrafo único.** As atividades na área da Educação de que trata o caput deste artigo não poderá sofrer solução de continuidade, em razão do caráter permanente na prestação de serviços relativos à oferta do Ensino.
 

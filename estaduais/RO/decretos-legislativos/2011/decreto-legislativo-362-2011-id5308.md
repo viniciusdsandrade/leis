@@ -19,9 +19,9 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 DECRETO LEGISLA TIVO N° 362, DE 16 DE MARÇO DE 2011.
 
-Concede Título Honorífico de Honra ao Mérito ao Delegado e Diretor Geral da Polícia Civil de Rondônia Tulio Anderson Rodri- gues da Costa.
+Concede Título Honorífico de Honra ao Mérito ao Delegado e Diretor Geral da Polícia Civil de Rondônia Tulio Anderson Rodrigues da Costa.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
 **Art. 1°.** Fica concedido o Título Honorífico de Honra érito do e Diretor Geral da Polícia Civil TULIO ANDERSON RO GUES DA STA, pelos relevantes serviços prestados ao Estado de Rondônia co o profissional e ap icador das Ciências Jurídicas.
 

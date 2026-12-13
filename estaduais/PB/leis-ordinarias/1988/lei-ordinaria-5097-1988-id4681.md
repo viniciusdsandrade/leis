@@ -21,11 +21,11 @@ Conced e abono provis ório e determ ina outras provid ências .
 
 O GOVERNADOR DO ESTADO DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - t conced ido aos servido res estadu ais, civis e milita res, ativos e inativo s da Admin istraçã o Direta do Poder Execut ivo, do Poder Judici ário e do Tribun al de Contas , um abono provis ório equi- valente a 100%(ce m por cento) ao respec tivo vencim ento, salário ou soldo, não podenn o ser inferio r a cz$ 15.552 (quinze mil, quinhe ntos e cinque n- ta e dois cruzad os).
+**Art. 19** - t conced ido aos servido res estadu ais, civis e milita res, ativos e inativo s da Admin istraçã o Direta do Poder Execut ivo, do Poder Judici ário e do Tribun al de Contas , um abono provis ório equivalente a 100%(ce m por cento) ao respec tivo vencim ento, salário ou soldo, não podenn o ser inferio r a cz$ 15.552 (quinze mil, quinhe ntos e cinque n- ta e dois cruzad os).
 
 **§ 19** - O dispos to neste artigo nao prejud icará a percep - ção do abono conced ido pelas Leis n9s. 5.072, 5.073 e 5.074, de 23.08.8 8, e 5.092, de 13.10.8 8.
 
-**§ 29** - Aos funcio nários aposen tados nos cargos de símbo- lo CD-1 e CD-2, que não possuem corresp ondent e na ativida de, o abono será conced ido em valor equiva lente à retribu ição do cargo de provim en- to em comiss ão, símbolo DAS-2.
+**§ 29** - Aos funcio nários aposen tados nos cargos de símbolo CD-1 e CD-2, que não possuem corresp ondent e na ativida de, o abono será conced ido em valor equiva lente à retribu ição do cargo de provim ento em comiss ão, símbolo DAS-2.
 
 **§ 39** - O abono dos servido res regido s pela Consol idação das Leis do Trabalh o (CLT) será igual ao valor do vencim ento atribuí do ao cargo do Quadro Perman ente, quando houver identid ade de funçõe s.
 
@@ -45,13 +45,13 @@ Art . 59 - o ben efic io des ta Lei pod erá, med iant e Dec re to do Che fe do 
 
 Art . 69 - O art . 89 da Lei n9 5.07 2, de 23 de ago sto de 198 8, pas sa a vig ora r com a seg uin te reda ção :
 
-"Ar t. 89 - Aos Mag istr ado s e Mem bros do Min isté rio Pú- blic o que con tare m tem po de serv iço púb lico inf erio r a 25 (vin te e cinc o) ano s, é asse gur ada a perc epç ão , em car áte r exc epc ion al, de adi cio nal por tem po de ser viço em val or que corr esp ond a ao que faze m jus os in- teg ran tes des sas car reir as, qua ndo atin gem , em obe di- ênc ia à leg isla ção pró pria , o equ ival ente a 05( cinc o) quin que nios ".
+"Ar t. 89 - Aos Mag istr ado s e Mem bros do Min isté rio Públic o que con tare m tem po de serv iço púb lico inf erio r a 25 (vin te e cinc o) ano s, é asse gur ada a perc epç ão , em car áte r exc epc ion al, de adi cio nal por tem po de ser viço em val or que corr esp ond a ao que faze m jus os integ ran tes des sas car reir as, qua ndo atin gem , em obe di- ênc ia à leg isla ção pró pria , o equ ival ente a 05( cinc o) quin que nios ".
 
 Par ágr afo únic o - ... (VETADO) .
 
 • GOVERNO DO ESTADO DA PARA1BA
 
-Art . 79 - Rev ogam -se as disp osiç ões em con trár io. Art . 89 - Esta Lei ent ra em vig or na data de sua pu- blic açã o, retr oag ind o os seu s efe itos a 19 de nov emb ro de 198 8.
+Art . 79 - Rev ogam -se as disp osiç ões em con trár io. Art . 89 - Esta Lei ent ra em vig or na data de sua public açã o, retr oag ind o os seu s efe itos a 19 de nov emb ro de 198 8.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PAR AÍBA , em Joã o Pes soa , 24 de nove mbr o de 198 8; 100 9 da Pro clam ação da Rep úbli ca.
 
@@ -89,15 +89,15 @@ Usan do das atrib uiçõ es que me conf ere o art. 60, i~ ciso IV, da Con stitu 
 
 art. 69, do Proj eto de Lei n9 96/8 8, que conc ede abon o prov isó - rio aos serv idor es esta duai s.
 
-Prete nde o disp ositi vo que cons titui emen da ao pro- jeto gove rnam ental , esten der aos memb ros da Proc urad oria Gera l do Estad o e da Assi stên cia Judi ciár ia bene fício conc edido aos Ma gistr ados e Prom otore s de Just iça.
+Prete nde o disp ositi vo que cons titui emen da ao projeto gove rnam ental , esten der aos memb ros da Proc urad oria Gera l do Estad o e da Assi stên cia Judi ciár ia bene fício conc edido aos Ma gistr ados e Prom otore s de Just iça.
 
-Com efei to, ao atrib uir, em cará ter exce pcio nal,a os Mag istra dos e Memb ros do Min istér io Públ ico que conta rem temp o de serv iço públ ico· infe rior a 25 (vin te e cinco ) anos um adic io- nal por temp o de serv iço em valo r equi vale nte a 5 (cinc o) qÜin - quên ios, o Exec utivo obje tivou comp ensar os integ rant es dess as carr eira s das perd as que sofre m face as proi biçõ es lega is do exer cício de outr as funç ões, bem corno da obri gato rieda de de per- manê ncia cons tante em suas coma rcas.
+Com efei to, ao atrib uir, em cará ter exce pcio nal,a os Mag istra dos e Memb ros do Min istér io Públ ico que conta rem temp o de serv iço públ ico· infe rior a 25 (vin te e cinco ) anos um adic ional por temp o de serv iço em valo r equi vale nte a 5 (cinc o) qÜin - quên ios, o Exec utivo obje tivou comp ensar os integ rant es dess as carr eira s das perd as que sofre m face as proi biçõ es lega is do exer cício de outr as funç ões, bem corno da obri gato rieda de de per- manê ncia cons tante em suas coma rcas.
 
 E: evide nte que os memb ros da Proc urad oria Gera l do Es tado e da Assi stên cia Judi ciár ia prest am relev ante s e ines timá - veis serv iços ao Estad o e às popu laçõe s care ntes . Entr etan to há de se conv ir que não lhes é defe so o exer cício de sua prof issão libe ral ou de outr as ativi dade s remu nerad as.
 
 Por outr o lado , a Con stitu ição do Esta do, em seu
 
-art. 3 O, incis o II, coopete> exclu sivam ente ao Gove rnado r do Esta do a inic iativ a de leis que criem , auto rizem ou eleve m a desp esa pú- blic a, e o Pará grafo Prim eiro, dest e mesm o artig o não admi te emen das que aume ntem a desp esa prev ista.
+art. 3 O, incis o II, coopete> exclu sivam ente ao Gove rnado r do Esta do a inic iativ a de leis que criem , auto rizem ou eleve m a desp esa públic a, e o Pará grafo Prim eiro, dest e mesm o artig o não admi te emen das que aume ntem a desp esa prev ista.
 
 ESTADO DA PARAIDA GABINETE DO GOVERNADOR
 

@@ -31,9 +31,9 @@ rente ao mês de janeiro de 1995 será pago em duas (02) parcelas iguais, nos me
 
 ta Lei extingue a parcela a que se refere o parágrafo único do art. lQ, da Lei nQ 6.019, de 29 de dezembro de 1994.
 
-Art. 2Q - O disposto nesta lei se aplica aos ina- tivos e pensionis tas.
+Art. 2Q - O disposto nesta lei se aplica aos inativos e pensionis tas.
 
-Art. 3Q - As despesas resultante s desta Lei corre- rão a conta de recursos próprios consignad os no orçamento do Es- tado em favor do Ministéri o Público.
+Art. 3Q - As despesas resultante s desta Lei correrão a conta de recursos próprios consignad os no orçamento do Estado em favor do Ministéri o Público.
 
 Public ado Diário Ofiicia l gsTA DATA !"" c:$!~\_1 o 3 /~' C,.,.~ ~ .... et.t C.o\·il e,;.o G;;;>v-•madtc t ~Q'~
 

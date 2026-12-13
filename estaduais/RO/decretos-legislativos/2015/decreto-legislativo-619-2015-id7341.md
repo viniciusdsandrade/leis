@@ -17,9 +17,9 @@ Assembleia Legislativa do Estado de Rondônia
 
 DECRETO LEGISLATIVO N° 619, DE 16 DE DEZEMBRO DE 2015.
 
-Homologa a Declaração de Irmandade que ce- lebram o Governo do Estado de Rondônia e o Governo do Departamento Autônomo do Beni - Bolívia.
+Homologa a Declaração de Irmandade que celebram o Governo do Estado de Rondônia e o Governo do Departamento Autônomo do Beni - Bolívia.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
 **Art. 1°.** Fica homologado em todos os seus termos a Declaração de Irmandade que celebram o Governo do Estado de Rondônia e o Governo do Departamento Autônomo do Beni - Bolívia.
 

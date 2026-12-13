@@ -593,7 +593,7 @@ II - o Poder Executivo comunicará aos demais Poderes, ao Ministério Público e
 
 III - os Poderes Legislativo e Judiciário, o Ministério Público e a Defensoria Pública, com base na comunicação referida no inciso anterior, publicarão ato próprio, até o final do mês subsequente ao encerramento do bimestre pertinente, fixando os montantes disponíveis para empenho e movimentação financeira, detalhado por grupo de despesa, de acordo com a definição do § 2o do art. 9o desta Lei;
 
-IV - a limitação de empenho e a movimentação financeira deverão ser efetuadas observando- se a seguinte ordem decrescente:
+IV - a limitação de empenho e a movimentação financeira deverão ser efetuadas observando-se a seguinte ordem decrescente:
 
 a) investimentos e inversões financeiras;
 
@@ -697,7 +697,7 @@ I - sejam acessórias, instrumentais ou complementares aos assuntos que constitu
 
 II - não sejam inerentes às categorias funcionais abrangidas por plano de cargos do quadro de pessoal do órgão ou entidade, salvo expressa disposição legal em contrário, ou quando se tratar de cargo ou categoria em extinção.
 
-**§2°** Para os efeitos deste artigo, não serão considerados os contratos de terceirização de mão-de- obra para execução de serviços de limpeza, vigilância e segurança patrimonial e outros de atividades- meio, desde que as categorias funcionais específicas existentes no quadro de pessoal do órgão ou entidade sejam remanescentes de fusões institucionais ou de quadros anteriores, não comportando a existência de vagas para novas admissões ou contratações.
+**§2°** Para os efeitos deste artigo, não serão considerados os contratos de terceirização de mão-de- obra para execução de serviços de limpeza, vigilância e segurança patrimonial e outros de atividades-meio, desde que as categorias funcionais específicas existentes no quadro de pessoal do órgão ou entidade sejam remanescentes de fusões institucionais ou de quadros anteriores, não comportando a existência de vagas para novas admissões ou contratações.
 
 #### CAPÍTULO V DA POLÍTICA DE APLICAÇÃO DE RECURSOS PELAS AGÊNCIAS FINANCEIRAS OFICIAIS DE FOMENTO
 

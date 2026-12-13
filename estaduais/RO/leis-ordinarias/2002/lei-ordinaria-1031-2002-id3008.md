@@ -47,7 +47,7 @@ XII - V E T A D O;
 
 XIII - compra e venda de materiais de construção necessários à consecução dos seus objetivos;
 
-XlV - celebrar convênios com entidades afins, com o intuito de desenvolver programas agro- industriais, de agrovilas e outros; e
+XlV - celebrar convênios com entidades afins, com o intuito de desenvolver programas agro-industriais, de agrovilas e outros; e
 
 d-
 
@@ -75,8 +75,8 @@ XII - comercialização de imóveis em geral, somente com autorização da Assem
 
 ,
 
-XV - compra e venda, sem fins lucrativos, com ou sem subvenções econômicas federais, estaduais ou municipais, de produtos de origem agrícola destinados a programas sociais ou intercâmbio comercial que visem o desenvolvimento de entidades organizacionais agrícolas, somente com autorização da As- sembléia Legislativa.
+XV - compra e venda, sem fins lucrativos, com ou sem subvenções econômicas federais, estaduais ou municipais, de produtos de origem agrícola destinados a programas sociais ou intercâmbio comercial que visem o desenvolvimento de entidades organizacionais agrícolas, somente com autorização da Assembléia Legislativa.
 
-**Art. 2°.** A Secretaria de Estado do Planejamento, Coordenação Geral e Administração - SEPLAD adequará a nova denominação aos orçamentos do Estado, somente com autorização da Assembléia Legis- lativa".
+**Art. 2°.** A Secretaria de Estado do Planejamento, Coordenação Geral e Administração - SEPLAD adequará a nova denominação aos orçamentos do Estado, somente com autorização da Assembléia Legislativa".
 
 A o de 2002.

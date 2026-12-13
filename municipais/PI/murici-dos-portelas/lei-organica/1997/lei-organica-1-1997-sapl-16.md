@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.muricidosportelas.pi.leg.br/norma/16"
 fonte_texto: "https://sapl.muricidosportelas.pi.leg.br/media/sapl/public/normajuridica/1997/16/lom.pdf"
 sha256_fonte: "369691d7377efde47f81ea56f77640de695f174427829ce65cbb7a569cd9e204"
-sha256_texto: "5cdf489dd2fb30a0c7c12b4909efba03c61af8384b89c815bd5cd1d346f9e0b8"
+sha256_texto: "7ffed2703ad3e9f2d86836a16be6036ed59f9c53ab20118412e3f9c674f9c54c"
 baixado_em: "2026-10-15"
 ---
 
@@ -1197,7 +1197,7 @@ I - prevenir distorções e abusos no deãfrute econômico da propriedade urbana
 
 II - assegurar o adequado aproveitamento, peia atiyidáde .imobiliária, do potencial dos terrenos urbanos, respeitados os limites da capacidade instalada dos serviços públicos;
 
-III - assegurar a justa distribuiçap dps Ônus e encargos decorrerdes.das ol ras e serviços da infra- estrutura urbana e recuperai- para a coletividade a valorização imobiliária decor ente da ação do Poder Público. .' íj . '.: Ü 2" - O direito de construir será exercido segundo os princípios previstos h iste Capítulo e critérios estabelecidos em Lei Municipal. - / ■ >^■•1 •
+III - assegurar a justa distribuiçap dps Ônus e encargos decorrerdes.das ol ras e serviços da infra-estrutura urbana e recuperai- para a coletividade a valorização imobiliária decor ente da ação do Poder Público. .' íj . '.: Ü 2" - O direito de construir será exercido segundo os princípios previstos h iste Capítulo e critérios estabelecidos em Lei Municipal. - / ■ >^■•1 •
 
 Ait. 143 - O Município poderá, na forma da lei, obter recursos'junto à. niciativa privada para construção de obras e equipamentos, através das operações urbanas.
 

@@ -411,7 +411,7 @@ SEÇÃO ÚNICA DA FREQUENCIA E DO HORÁRIO
 
 18.
 
-**Art. 59** - A frequência do servidor será computada pelo registro diário de ponto ou outro mecanismo de controle estabelecido em regulamento. $ 19 - Ponto é o registro que as sinala o comparecimento do servidor ao trabalho e pelo qual se ve rifica, diariamente, a sua entrada e saída. $ 2º - Os registros de ponto deve rão conter todos os elementos necessários à apuração da frequen- cia.
+**Art. 59** - A frequência do servidor será computada pelo registro diário de ponto ou outro mecanismo de controle estabelecido em regulamento. $ 19 - Ponto é o registro que as sinala o comparecimento do servidor ao trabalho e pelo qual se ve rifica, diariamente, a sua entrada e saída. $ 2º - Os registros de ponto deve rão conter todos os elementos necessários à apuração da frequencia.
 
 **Art. 60** - E vedado dispensar o ser vidor do registro de ponto, abonar faltas ou reduzir a jornada de trabalho, salvo nos casos expressamente previstos em lei ou regula mento.
 
@@ -721,7 +721,7 @@ superior a 15 (quinze) dias será considerada como mês integral.
 
 I - de trabalho de que venha resultar beneficio para a humanidade;
 
-II - de trabalho de que venha resultar melhoria das condições econômicas na Nação ou do Estado, ou do bem- estar da coletividade;
+II - de trabalho de que venha resultar melhoria das condições econômicas na Nação ou do Estado, ou do bem-estar da coletividade;
 
 III - de trabalho de que venha resultar melhoria sensível para a Administração Pública, ou em benefício do público, ou de seus próprios serviços;
 
@@ -1359,7 +1359,7 @@ I - tenha sido mínima a cooperação do servidor na prática da infração;
 
 II - tenha o agente:
 
-a) procurado, espontaneamente e com eficiência, logo após o cometimento da infração ou em tempo evitar- lhe ou minorar-lhe as consequências, ou ter, antes do julgamento, re parado o dano civil;
+a) procurado, espontaneamente e com eficiência, logo após o cometimento da infração ou em tempo evitar-lhe ou minorar-lhe as consequências, ou ter, antes do julgamento, re parado o dano civil;
 
 b) cometido a infração sob coação de superior hierárquico, a quem não tivesse como resistir, ou sob in fluência de emoção violenta, provocada por ato injusto de terceiros;
 
@@ -1449,7 +1449,7 @@ III - instauração de processo discipli nar.
 
 58.
 
-se em fatos ou denúncias, tiver ciência de irregularidade no ser- viço público, é obrigadá a promover-lhe a imediata apuração em Processo Administrativo Disciplinar, assegurando-se, ao denuncia do, ampla defesa.
+se em fatos ou denúncias, tiver ciência de irregularidade no serviço público, é obrigadá a promover-lhe a imediata apuração em Processo Administrativo Disciplinar, assegurando-se, ao denuncia do, ampla defesa.
 
 **Parágrafo único** - O Processo Adminis trativo Disciplinar precederá à aplicação das penas de suspensão por mais de 30 (trinta) dias, destituição de função, demissão, cassação de aposentadoria ou de disponibilidade, ressalvada a hi pótese de penalidade decorrente de sentença judicial.
 
@@ -1465,7 +1465,7 @@ se em fatos ou denúncias, tiver ciência de irregularidade no ser- viço públi
 
 **§ 19** - Instaurado o processo discipli nar, determinará o presidente a citação do acusado para interroga tório, com prazo mínimo de 24 (vinte e quatro) horas, que será acompanhado de extrato da portaria de instauração, que conterá a acusação imputada ao acusado com todas as suas caracteristicas.
 
-**§ 29** - Achando-se o acusado em lugar incerto e não sabido, ou por se ocultar para não receber a cita- ção, expedir-se-á edital, com prazo de 15 (quinze) dias, publica do 03 (três) vezes no Diário Oficial do Estado, em dias consecuti vos. $ 39 - O prazo a que se refere o pará grafo anterior, será contado da última publicação certificando o Secretário, no processo, as datas em que as publicações foram fei tas.
+**§ 29** - Achando-se o acusado em lugar incerto e não sabido, ou por se ocultar para não receber a citação, expedir-se-á edital, com prazo de 15 (quinze) dias, publica do 03 (três) vezes no Diário Oficial do Estado, em dias consecuti vos. $ 39 - O prazo a que se refere o pará grafo anterior, será contado da última publicação certificando o Secretário, no processo, as datas em que as publicações foram fei tas.
 
 **§ 49** - Após o interrogatório, deverá abrir-se o prazo de 05 (cinco) dias para apresentação de defesa prévia, na qual o acusado devera requerer as provas a serem produ zidas na instauração, apresentando rol de testemunhas até o máxi mo de 10 (dez), as quais serão notificadas.
 

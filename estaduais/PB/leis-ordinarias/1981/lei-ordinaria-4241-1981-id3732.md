@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 81
 
-LEI N.° 4.241 , de 02 de junho Reconhece de utilidade pu blica a Associação Comercial de Ca- jazeiras.
+LEI N.° 4.241 , de 02 de junho Reconhece de utilidade pu blica a Associação Comercial de Cajazeiras.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** - Fica reconhecida de utilidade pública a Asso ciação Comercial de Cajazeiras.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de 1981; 93° da Proclamação da República. 02 de junho \_ILL ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus 6adelha ) E JUSTIÇA SECRETARIO INTERIOR DO Carlos Pessoa (ilho ) SECRETÁRIO DA INDÚSTRÍA E DO COMERCIO
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, de 1981; 93° da Proclamação da República. 02 de junho \_ILL ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus 6adelha ) E JUSTIÇA SECRETARIO INTERIOR DO Carlos Pessoa (ilho ) SECRETÁRIO DA INDÚSTRÍA E DO COMERCIO
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 051 06 / 181 Sopredes

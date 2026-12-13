@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/58927"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58927/lei_no_16.975-2026.pdf"
 sha256_fonte: "c4a2a591221208abe623831e3b0bcdc541b615a4502de28f8d70755d8d5846b5"
-sha256_texto: "c5c19acf77fb85e84ec393668cbe3850a9fb7b2e83a18125c8ff23b2be417d62"
+sha256_texto: "889eba049c2c9a0547e6dbf58fca87843777f4fe7d595e8193bd0bb4867f17c3"
 baixado_em: "2026-10-22"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-22"
 
 LEI Nº 16.975, DE 8 DE OUTUBRO DE 2026
 
-Denomina Rua Hermano Roberto Santamaria uma via pública do municí- pio de Campinas
+Denomina Rua Hermano Roberto Santamaria uma via pública do município de Campinas
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 

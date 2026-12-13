@@ -67,7 +67,7 @@ VI - avaliar oimpacto que as novas tecnologias e processos de trabalho provocam 
 
 **Art. 7o.** Compete às Secretarias Municipais de Saúde:
 
-I - elaborar diagnósticos referentes à saúde do trabalhador, compreendendo identificação por: ativi dade econômica, grau de risco, número de empresas, número de trabalhadores expostos, dados de morbi- mortalidade, com a finalidade de estabelecer diretrizes para a política e planejamento das ações para a saúde do trabalhador;
+I - elaborar diagnósticos referentes à saúde do trabalhador, compreendendo identificação por: ativi dade econômica, grau de risco, número de empresas, número de trabalhadores expostos, dados de morbimortalidade, com a finalidade de estabelecer diretrizes para a política e planejamento das ações para a saúde do trabalhador;
 
 II - realizar ações de vigilância nos ambientes e processos de trabalho, compreendendo a identifica ção das situações de risco e a tomada de medidas pertinentes para a resolução da situação e a investigação epidemiológica.
 
@@ -113,7 +113,7 @@ T
 
 **Parágrafo único.** O sistema que trata o caput conterá informações detalhadas de acidentes e doenças relacionadas com o trabalho, classificadas por empresas, segundo ramo de atividade e grau de risco.
 
-**Art. 16.** A notificação de acidentes e doenças relacionadas ao trabalho deverá ser feita, compulsori- amente, pelos serviços de saúde públicos e privados, abrangendo todos os trabalhadores, obedecendo ao fluxo estabelecido pelos SUS e pelas Portarias Ministeriais.
+**Art. 16.** A notificação de acidentes e doenças relacionadas ao trabalho deverá ser feita, compulsoriamente, pelos serviços de saúde públicos e privados, abrangendo todos os trabalhadores, obedecendo ao fluxo estabelecido pelos SUS e pelas Portarias Ministeriais.
 
 ##### Seção V Da Vigilância Sanitária Relativa à Saúde do Trabalhador
 
@@ -145,7 +145,7 @@ V - a investigação de agravos à saúde do trabalhador.
 
 **Art. 22.** A intervenção no ambiente de trabalho deve visar a eliminação ou a redução dos riscos, priorizando sempre a implantação de medidas de proteção de caráter coletivo, obedecendo aseguinte or dem de prioridade: eliminação da fonte de risco; controle dos riscos na fonte; controle dos riscos no am biente de trabalho; ecomo última opção aadoção de medidas de proteção individual.
 
-**Art. 23.** Enquanto não se conseguir viabilizar aadoção de medidas de proteção de caráter coletivo, ou enquanto estas não forem suficientes, ou se encontrarem em fase de estudo, planejamento ou implanta ção, ou ainda em caráter complementar ou emergencial, deverão ser adotadas outras medidas, obedecen- do-se a seguinte ordem de prioridades:
+**Art. 23.** Enquanto não se conseguir viabilizar aadoção de medidas de proteção de caráter coletivo, ou enquanto estas não forem suficientes, ou se encontrarem em fase de estudo, planejamento ou implanta ção, ou ainda em caráter complementar ou emergencial, deverão ser adotadas outras medidas, obedecendo-se a seguinte ordem de prioridades:
 
 I - medidas de caráter administrativo ou de organização do trabalho que reduzam a exposição ao risco;
 
@@ -273,7 +273,7 @@ C Subseção V Da Investigação de Agravos à Saúde do Trabalhador
 
 **Art. 32.** Visando a preservação da integridade física e da saúde do trabalhador, a autoridade sanitá riadeve desencadear a investigação nos ambientes e processos de trabalho, previamente definidas em seu planejamento, a fim deestabelecer asmedidas preventivas, corretivas e punitivas previstas em lei. § Io. Se durante a investigação for constatada pela autoridade sanitária situação de risco grave e iminente ou dano à saúde do trabalhador, serão implementados, de imediato, ações preventivas, de corre ção ou de interdição parcial ou total.
 
-§ 2o. Serão considerados para fins de investigação todos os óbitos, amputações, doenças ocupacio- nais de caráter epidêmico, bem como, outros acidentes graves relacionados com o trabalho e considerados como eventos sentinela.
+§ 2o. Serão considerados para fins de investigação todos os óbitos, amputações, doenças ocupacionais de caráter epidêmico, bem como, outros acidentes graves relacionados com o trabalho e considerados como eventos sentinela.
 
 ##### Seção VI Das Disposições Finais da Saúde e do Trabalho Njju/
 

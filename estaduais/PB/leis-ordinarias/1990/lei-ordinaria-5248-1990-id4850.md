@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 248 , de 26 de março de 1990
 
-Dá novos valores aos níveis de venci- mento das Categorias Funcionais, do Gru po Serviços de Saúde - SSA-1200, e ado- ta outras providências.
+Dá novos valores aos níveis de vencimento das Categorias Funcionais, do Gru po Serviços de Saúde - SSA-1200, e adota outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - os níveis de vencimento das Categorias Fun- cionais do Grupo Ocupacional Serviços de Saúde, Código SSA - 1200 pa~ sam a ter os valores constantes do Anexo único, Tabelas 1 a 4, a esta Lei.
+**Art. 19** - os níveis de vencimento das Categorias Funcionais do Grupo Ocupacional Serviços de Saúde, Código SSA - 1200 pa~ sam a ter os valores constantes do Anexo único, Tabelas 1 a 4, a esta Lei.
 
-**Art. 29** - os ocupantes de Funções Permanentes do Qua- dro Especial da Lei Complementar n9 25/81, e os contratados pelo re- gime da Consolidação das Leis do Trabalho (CLT) farão jus a salário básico em valor idêntico ao vencimento inicial das Categorias Fun- cionais do Grupo Serviços de Saúde com as quais guardem identidade de nomenclatura.
+**Art. 29** - os ocupantes de Funções Permanentes do Quadro Especial da Lei Complementar n9 25/81, e os contratados pelo regime da Consolidação das Leis do Trabalho (CLT) farão jus a salário básico em valor idêntico ao vencimento inicial das Categorias Funcionais do Grupo Serviços de Saúde com as quais guardem identidade de nomenclatura.
 
-**Art. 39** - Ficam transformados em: I - Auxiliar de Radiologia, Código SSA-1233, os atuais titulares do cargo de Operador de Raios X, da sis- temática de classificação de cargos da Lei n9 3625/70;
+**Art. 39** - Ficam transformados em: I - Auxiliar de Radiologia, Código SSA-1233, os atuais titulares do cargo de Operador de Raios X, da sistemática de classificação de cargos da Lei n9 3625/70;
 
-II - Agente de Saúde, Código SSA-1241, os atuais titu- lares dos cargos de Atendente; Guarda-Sanitário e de Visitador Sanitário, da sistemática de classificação de cargos da Lei n9 3625/70;
+II - Agente de Saúde, Código SSA-1241, os atuais titulares dos cargos de Atendente; Guarda-Sanitário e de Visitador Sanitário, da sistemática de classificação de cargos da Lei n9 3625/70;
 
 /nvs
 
@@ -47,7 +47,7 @@ IV - Técnico de Laboratórios Médicos, Código SSA-1222, os atuais titulares d
 
 **Art. 69** - Esta Lei entra em vigor na data de sua publicação, retroagindo os seus efeitos financeiros a 19 de fevereiro de 1990.
 
-**Art. 79** - Revogam-se as disposições em con- trário.
+**Art. 79** - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 26 de março de 1990; 1029 da Proclamação da República.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/5996"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1996/5996/5996_texto_integral.pdf"
 sha256_fonte: "d734018699586f62e0ad82948de386e7a7bb0bbaa54d6b4c4ff1fcea62e54139"
-sha256_texto: "ff69d06adbea1dc81e512480661b83c2d5f5a8f3ee2e5cbddd2087f6ea8f52d0"
+sha256_texto: "5664a2b154dbbe6b178ce34b015d4dd10ba8b035cb6fa2711ce4773a9c5fdcfd"
 baixado_em: "2026-10-30"
 ---
 
@@ -35,7 +35,7 @@ II - Departamento de Esportes, com atribuições de: planejar, coordenar e divul
 
 interesse da Administração; promover os esportes considerando seu aspecto de competição; organizar e divulgar calendário dos eventos e atividades especiais de esportes e de recreação; organizar a participação, bem como a divulgação do município em eventos de esporte competitivo locais, regionais, nacionais e internacionais; gerir o Fundo de Assistência ao Desporto Amador, promovendo a cobrança de preços públicos, pelo uso de próprios municipais, cuja arrecadação constitui receita do referido fundo; administrar o patrimônio adquirido com recursos do fundo.
 
-**Parágrafo único** - A estrutura complementar da Secretaria Municipal de Esportes e suas unidades departamentais, correspondentes às unidades técnico- administrativas, unidades físicas e às atividades de assessoramento e apoio técnico-administrativo, será estabelecida e alterada por decreto, respeitados os critérios fixados na legislação pertinente.
+**Parágrafo único** - A estrutura complementar da Secretaria Municipal de Esportes e suas unidades departamentais, correspondentes às unidades técnico-administrativas, unidades físicas e às atividades de assessoramento e apoio técnico-administrativo, será estabelecida e alterada por decreto, respeitados os critérios fixados na legislação pertinente.
 
 **Artigo 3º** - O Fundo de Assistência do Desporto Amador, criado pela Lei nº 4.334/73, passa a fazer parte do Departamento de Esportes criado nos termos desta lei.
 

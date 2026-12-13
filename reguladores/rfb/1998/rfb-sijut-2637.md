@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2637/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2637/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2637"
-sha256_texto: "477181eed7af1d4c32e2d58774c0104966888c4bbb5ab53bd97c2eb46bc517ec"
+sha256_texto: "c2361ce726afd55128b8baf67d3a75dd56e250cf58e3467b7100b05057a4901c"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 109, de 24 de julho de 1998
@@ -37,7 +37,7 @@ d) quatro pátios, com as seguintes metragens: 160.000,00 m2; 70.000,00 m2; 60.0
 
 2\. A instalação portuária ora alfandegada ficará sob a jurisdição da Alfândega do Porto de Santos/SP, que poderá baixar as rotinas operacionais que se fizerem necessárias ao controle fiscal.
 
-3\. Cumprirá à autorizada ressarcir ao Fundo Especial de De-senvolvimento e Aperfeiçoamento das Atividades de Fiscalização - FUNDAF, instituído pelo Decreto-lei No 1.437, de 17 de dezembro de 1975, de acordo com o caput do art. 4o do Decreto No 1.912, de 21 de maio de 1996, adotando-se, para esse fim, a sistemática estabelecida na Instrução Normativa SRF No 48, de 23 de agosto de 1996.
+3\. Cumprirá à autorizada ressarcir ao Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização - FUNDAF, instituído pelo Decreto-lei No 1.437, de 17 de dezembro de 1975, de acordo com o caput do art. 4o do Decreto No 1.912, de 21 de maio de 1996, adotando-se, para esse fim, a sistemática estabelecida na Instrução Normativa SRF No 48, de 23 de agosto de 1996.
 
 4\. Aos recintos ora alfandegados atribui-se o código 8.93.13.06-2, consoante determinação da Instrução Normativa SRF No 15, de 22 de fevereiro de 1991.
 

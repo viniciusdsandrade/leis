@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 
 RESOLUCA? N° 433DE 26 DE 02 A:D.O.E DE 07 DE 03 900.
 
-RESOLUÇÃO N° 433 DE 26 DE FEVEREIRO DE 2003. ALTERA DISPOSITIVOS DA RESOLU- ÇÃO N° 369 DE 11 DE JANEIRO DE 1993 - REGIMENTO INTERNO DA ASSEM- BLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS - CRIA A COMISSÃO PERM- NENTE DE DIREITOS HUMANOS.
+RESOLUÇÃO N° 433 DE 26 DE FEVEREIRO DE 2003. ALTERA DISPOSITIVOS DA RESOLUÇÃO N° 369 DE 11 DE JANEIRO DE 1993 - REGIMENTO INTERNO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS - CRIA A COMISSÃO PERM- NENTE DE DIREITOS HUMANOS.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte Resolução:
 
@@ -43,9 +43,9 @@ IX - DIREITOS HUMANOS
 
 a) - Receber, avaliar e proceder investigação de denúncias relativas as ameaças ou violações de direitos humanos;
 
-b) - Fiscalizar e acompanhar programas e projetos governamentais rela- tivos a proteção e a promoção dos direitos humanos ;
+b) - Fiscalizar e acompanhar programas e projetos governamentais relativos a proteção e a promoção dos direitos humanos ;
 
-c) - Colaborar com entidades não governamentais nacionais e interna- cionais que atuem na defesa e na promoção dos direitos humanos;
+c) - Colaborar com entidades não governamentais nacionais e internacionais que atuem na defesa e na promoção dos direitos humanos;
 
 d) - Opinar sobre todas as proposições legislativa que versem sobre a temática dos direitos humanos;
 

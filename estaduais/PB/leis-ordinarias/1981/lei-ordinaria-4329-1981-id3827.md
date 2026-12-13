@@ -19,13 +19,13 @@ GOVERNO DA PARAIBA
 
 LEI N.° 4.329 de 19 81 de , de 14 dezembro "Cria o Distrito de FAZENDA NOVA no Município de Viraúna, e dá outras pr vidências".
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica criado o Distrito Administrativo e Judi ciário de FAZENDA NOVA, com sede no povoado de igual nome, que é eleva- do à categoria de Vila, no Município de Uiraúna.
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica criado o Distrito Administrativo e Judi ciário de FAZENDA NOVA, com sede no povoado de igual nome, que é elevado à categoria de Vila, no Município de Uiraúna.
 
 **Art. 2º** - O Distrito ora criado terá os seguintes limi tes:
 
 a) Ao Nascente - Limita-se o Sítio Sacos dos Claudinos numa distância de 05 (cinco) quilômetros, a margem direita da estrada Viraúna a Santa Rita.
 
-b) Ao Poente - Limita-se com o vizinho Municipio de Tri únfo, ficando os Sítios Cafundó dos Messias e os Sítios Cacimba na dis- tância de 05 (cinco) quilômetros.
+b) Ao Poente - Limita-se com o vizinho Municipio de Tri únfo, ficando os Sítios Cafundó dos Messias e os Sítios Cacimba na distância de 05 (cinco) quilômetros.
 
 c) Ao Norte - Limita-se com as estradas de Uirauna ac Distrito de Poço Dantas a margen direita, incravados também os Sítios Golfos, Montanha e Timbaúba, na distância de 05 (cinco) quilômetros. - Limita-se com a estrada que liga o Sítio
 

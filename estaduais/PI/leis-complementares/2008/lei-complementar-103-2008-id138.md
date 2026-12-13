@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR Nº 103, DE 15 DE MAIO DE 2008
 
-Institui, no âmbito do Estado do Piauí, bolsa profissionalizante para egressos de medidas sócio- educativas; bolsa profissionalizante para os coordenadores e instrutores comunitários que prestam serviços educativos junto à Coordenadoria de Polícia Comunitária e Cidadania; bolsa monitora para os alunos das escolas públicas estaduais do Ensino Médio; e bolsa para alunos oriundos da escola pública na Universidade Estadual do Piauí – UESPI.
+Institui, no âmbito do Estado do Piauí, bolsa profissionalizante para egressos de medidas sócio-educativas; bolsa profissionalizante para os coordenadores e instrutores comunitários que prestam serviços educativos junto à Coordenadoria de Polícia Comunitária e Cidadania; bolsa monitora para os alunos das escolas públicas estaduais do Ensino Médio; e bolsa para alunos oriundos da escola pública na Universidade Estadual do Piauí – UESPI.
 
 PUBLICADA NO DOE N° 90, DE 15-05-2008
 
@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ, FAÇO saber que o Poder Legislativo decreta e 
 
 **Art. 1º** Ficam instituídas as seguintes bolsas profissionalizantes no âmbito da Administração Pública do Estado do Piauí:
 
-I – bolsa profissionalizante para os adolescentes egressos das medidas sócio- educativas de prestação de serviços à comunidade, de liberdade assistida, de semi-liberdade e de internação, das unidades de atendimento da Secretaria de Assistência Social e Cidadania do Estado do Piauí – SASC;
+I – bolsa profissionalizante para os adolescentes egressos das medidas sócio-educativas de prestação de serviços à comunidade, de liberdade assistida, de semi-liberdade e de internação, das unidades de atendimento da Secretaria de Assistência Social e Cidadania do Estado do Piauí – SASC;
 
 II – bolsa profissionalizante para os coordenadores e instrutores comunitários do Projeto Núcleo Comunitário Social Mirim – PNCSM desenvolvido pelos Conselhos Comunitários de Segurança de Teresina, vinculados à Coordenadoria de Polícia Comunitária e Cidadania – CPCC da Polícia Militar do Estado do Piauí;
 
@@ -169,7 +169,7 @@ III – na assessoria a trabalhos em grupo e seminários em sala de aula e na co
 
 **Art. 20.** A concessão da bolsa de que trata esta Lei, também poderá ser cancelada a qualquer tempo, por conveniência da administração e de acordo com a disponibilidade financeira da SASC, da CPCC e da SEDUC.
 
-**Art. 21.** O bolsista da SASC e o bolsista monitor da SEDUC que necessitar de vales- transporte para chegar ao local onde realiza atividade profissionalizante terão direito a recebê-los respectivamente, da Secretaria de Assistência Social e Cidadania e da Secretaria Estadual de Educação e Cultura.
+**Art. 21.** O bolsista da SASC e o bolsista monitor da SEDUC que necessitar de vales-transporte para chegar ao local onde realiza atividade profissionalizante terão direito a recebê-los respectivamente, da Secretaria de Assistência Social e Cidadania e da Secretaria Estadual de Educação e Cultura.
 
 **Art. 22.** Os bolsistas da CPCC e da SASC que forem beneficiados por esta Lei devem estar regularmente matriculados e freqüentando a escola em qualquer dos níveis de ensino.
 

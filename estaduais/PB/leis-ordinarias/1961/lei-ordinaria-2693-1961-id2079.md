@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo, decreta 
 
 **Art. 1º** - Fica criado o cargo isolado de privimen to efetivo, de Delegado Especial da Polícia Interestadual, Pa drão 4-3, com a lotação de seu ocupante fixada no Departamento da Polícia Civil.
 
-**Art. 22** - Para provimento do cargo a que se refe- re o artigo anterior, será nomeado Bacharel em Direito, commais de quatro (4) anos de inscrição na Ordem dos Advogados • que haja ocupado as funções de Delegado Regional ou Especial da Ca pital do Estado ou de Campina Grande, por tempo nunca inferi o I a um (1) ano.
+**Art. 22** - Para provimento do cargo a que se refere o artigo anterior, será nomeado Bacharel em Direito, commais de quatro (4) anos de inscrição na Ordem dos Advogados • que haja ocupado as funções de Delegado Regional ou Especial da Ca pital do Estado ou de Campina Grande, por tempo nunca inferi o I a um (1) ano.
 
 **Art. 32** - Para cumprimento desta Lei, fica o Go vêrno do Estado autorizado a abrir um crédito especial, no exer cio de 1962 até a importância de C$ 500.000,00 (quinhentos m11 cruzeiros), sendo ($ 300.000,00 (trezentos mil cruzeiros) para pagamento dos vencimentos do titular do cargo e Cr$ 200.000,00 (duzentos mil cruzeiros) para as despesas de instalação e manu-
 

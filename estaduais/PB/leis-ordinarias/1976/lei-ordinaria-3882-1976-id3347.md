@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA DEZEMBRO DE 1976
 
 LEI N° 3.882, DE 28 DE Revoga a Lei 3,812, de 14 de novembro de 1975.
 
-O Governador do Estado da Paraíba, FAÇO saber que, nos termos do art. 31, § 39, combi nado com o art. 36 da Constituição do Estado, sanciono e promulgo a se- guinte Lei:
+O Governador do Estado da Paraíba, FAÇO saber que, nos termos do art. 31, § 39, combi nado com o art. 36 da Constituição do Estado, sanciono e promulgo a seguinte Lei:
 
 **Art. 1º** - E revogada a Lei 3.812, de 14 de novem - bro de 1975, que concede isenção de cobrança da contribuição da Caixa Escolar.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 195ąą
 
-LEI N. 1.1121, de 16 de fevoreiro Autoriza a abertura do cré rito especial de n ...... 2.000.000,00, para recupe- ração de maquinaria agrico 1.a.
+LEI N. 1.1121, de 16 de fevoreiro Autoriza a abertura do cré rito especial de n ...... 2.000.000,00, para recuperação de maquinaria agrico 1.a.
 
 O Governador do EstadO da Paraíba: Faço sabor que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

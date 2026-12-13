@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.pequeri.mg.leg.br/norma/263"
 fonte_texto: "https://sapl.pequeri.mg.leg.br/media/sapl/public/normajuridica/2026/263/site_oficial_lei_organica_pequeri_atualizada_2026.pdf"
 sha256_fonte: "2b96837ea7e99bff630828b0383f117d97e160d5620dcd9fbf806ce49356e098"
-sha256_texto: "f1f4d91eb8ed2b258d3b059aefc8fd2da4b92a7864a6656a705e081c02f8cac8"
+sha256_texto: "513eb796bbe4acd853fe58977e62afa6e6af87a3e1763296c92684a9d5584a8e"
 baixado_em: "2026-10-15"
 ---
 
@@ -354,7 +354,7 @@ XV – convênios com entidades públicas ou particulares e consórcio com outro
 
 XVI – criação, organização e supressão de distritos mediante prévia consulta plebiscitária;
 
-XVII – o subsídio do prefeito, do vice- prefeito, dos vereadores e dos secretários municipais, em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono ou prêmio, verba de representação ou outra espécie remuneratória, admitida sempre a atualização monetária, atendidos os limites constitucionais.
+XVII – o subsídio do prefeito, do vice-prefeito, dos vereadores e dos secretários municipais, em parcela única, vedado o acréscimo de qualquer gratificação, adicional, abono ou prêmio, verba de representação ou outra espécie remuneratória, admitida sempre a atualização monetária, atendidos os limites constitucionais.
 
 **Parágrafo único.** O disposto no inciso IV deste artigo não se aplica à aquisição de imóveis por doação sem encargo.
 
@@ -692,7 +692,7 @@ IV - para desempenhar funções ou missões, de caráter cultural ou de interess
 
 **Art. 51.** Dar-se-á a convocação do Suplente de Vereador nos casos de vaga ou de licença, devendo tomar posse no prazo de até 15 (quinze) dias, contados da data de convocação.
 
-**Parágrafo único.** Enquanto a vaga a que se refere o artigo anterior não for preenchida, calcular- se-á o quorum em função dos Vereadores remanescentes.
+**Parágrafo único.** Enquanto a vaga a que se refere o artigo anterior não for preenchida, calcular-se-á o quorum em função dos Vereadores remanescentes.
 
 ###### Subseção I
 
@@ -1304,7 +1304,7 @@ IV. desafetação.
 
 **Art. 117.** A aquisição de bens imóveis, por compra ou permuta, dependerá de prévia avaliação, autorização legislativa e licitação, ressalvados os casos de dispensa e inexigibilidade previstos em lei federal.
 
-**Art. 118.** O uso de bens municipais por terceiros poderá ser feito mediante concessão, permissão ou autorização, conforme o caso, e o interesse público, devidamente justificado, o exigir, garantindo-se em qualquer hipótese, a preservação do meio ambiente e do patrimônio histórico- cultural.
+**Art. 118.** O uso de bens municipais por terceiros poderá ser feito mediante concessão, permissão ou autorização, conforme o caso, e o interesse público, devidamente justificado, o exigir, garantindo-se em qualquer hipótese, a preservação do meio ambiente e do patrimônio histórico-cultural.
 
 **§ 1º.** A concessão administrativa dos bens públicos de uso dominical dependerá de autorização legislativa e licitação.
 
@@ -1932,7 +1932,7 @@ Do Desenvolvimento Urbano
 
 DA POLÍTICA URBANA
 
-**Art. 175.** A política de desenvolvimento urbano, executada pelo Poder Público municipal, conforme diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem- estar de seus habitantes, mediante a implementação dos seguintes objetivos:
+**Art. 175.** A política de desenvolvimento urbano, executada pelo Poder Público municipal, conforme diretrizes gerais fixadas em lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem-estar de seus habitantes, mediante a implementação dos seguintes objetivos:
 
 I – ordenação da expansão urbana;
 

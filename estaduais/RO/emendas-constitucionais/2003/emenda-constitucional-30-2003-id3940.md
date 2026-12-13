@@ -19,7 +19,7 @@ EMENDA CONSTITUCIONAL N° 030/2003
 
 Dá nova redação aos incisos I e 11,§ 2° do artigo 48 da Constituição Estadual.
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte emenda ao texto cons- titucional:
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte emenda ao texto constitucional:
 
 **Art. 1°** Os incisos I e 11 do § 2° do artigo 48 da Constituição Estadual, passam a vigorar com a seguinte redação:
 
@@ -27,7 +27,7 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos d
 
 **§ 2°** .
 
-I - três pelo Governador do Estado, com aprovação da Assembléia Legislativa, sendo dois, al- ternadamente, dentre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Tribunal, segundo os critérios de antigüidade e merecimento;
+I - três pelo Governador do Estado, com aprovação da Assembléia Legislativa, sendo dois, alternadamente, dentre auditores e membros do Ministério Público junto ao Tribunal, indicados em lista tríplice pelo Tribunal, segundo os critérios de antigüidade e merecimento;
 
 11 - quatro pela Assembléia Legislativa."
 

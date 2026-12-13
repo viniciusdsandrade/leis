@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guaira.pr.leg.br/norma/2683"
 fonte_texto: "https://sapl.guaira.pr.leg.br/ta/1018/text"
 sha256_fonte: "96296f6e9fe87754f8a4f2c1c146a278bbe43ff4ece96170f01f088c581ca1dc"
-sha256_texto: "0db9bd481142f578afacaa1d18182a01057c06e54ffdac1687c9e30522de58f3"
+sha256_texto: "e4df9ba17a3009c26dc0e075c554477e229fc61df6be0b86b01cfdef6c235f15"
 capturado_em_fonte: "2026-10-28T13:18:53.630862-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -309,7 +309,7 @@ Fica o Poder Executivo Municipal autorizado a isenção das taxas de aprovação
 
 Art. 21.
 
-Poderão ser integradas ao Programa Minha Casa Minha Vida - PMCMV, outras entidades representativas de movimentos populares ligados a habitação, mediante convênio, desde que tragam ganhos para a produção, condução e gestão deste processo, o qual tem por finalidade a produção imediata de unidades habitacionais, regularizando- se sempre que possível, áreas invadidas e ocupações irregulares, propiciando o atendimento as famílias mais carentes do Município.
+Poderão ser integradas ao Programa Minha Casa Minha Vida - PMCMV, outras entidades representativas de movimentos populares ligados a habitação, mediante convênio, desde que tragam ganhos para a produção, condução e gestão deste processo, o qual tem por finalidade a produção imediata de unidades habitacionais, regularizando-se sempre que possível, áreas invadidas e ocupações irregulares, propiciando o atendimento as famílias mais carentes do Município.
 
 
 Parágrafo único

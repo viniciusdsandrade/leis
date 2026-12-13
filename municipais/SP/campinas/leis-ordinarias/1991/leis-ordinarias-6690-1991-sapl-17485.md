@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17485"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/17485/17485_texto_integral.pdf"
 sha256_fonte: "f42f0cd7785441f4c74daae2a7280cc2e2c4da748e634abf10f09bf6364b5693"
-sha256_texto: "2c291687338004814af1765159d3de3bee07a576f66e3b5f3d455b84aae07b09"
+sha256_texto: "48e53364f1db69cca385a96d7d763a53f550e311f1e963ee0fe9150e4305b432"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 “Artigo 2º - ...................................................................................................
 
-I – exerce a vigilância interna e externa sobre os próprios municipais, parques, jardins, teatros, museus, bibliotecas, cemitérios, mercados, feiras- livres, Paço Municipal, aqueles tombados pelo valor histórico cultural e arquitetônico, escolas de 1º e 2º graus e outros visando:”
+I – exerce a vigilância interna e externa sobre os próprios municipais, parques, jardins, teatros, museus, bibliotecas, cemitérios, mercados, feiras-livres, Paço Municipal, aqueles tombados pelo valor histórico cultural e arquitetônico, escolas de 1º e 2º graus e outros visando:”
 
 **Artigo 2º** Acrescente-se ao artigo 2º da Lei nº 6497, de 06 de junho de 1.991,
 

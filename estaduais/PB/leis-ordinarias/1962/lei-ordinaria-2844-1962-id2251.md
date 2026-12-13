@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA FARAIBA
 
-LEI N.° 2.844 , de 5 de de 1962 junho ¡leva pensão e dá outras pro- vidências.
+LEI N.° 2.844 , de 5 de de 1962 junho ¡leva pensão e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

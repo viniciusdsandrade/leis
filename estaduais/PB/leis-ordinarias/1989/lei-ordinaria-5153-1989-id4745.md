@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 49** - Esta Lei entra em vigor na data de sua pu - blicação, retroagindo seus efeitos ao dia 19 de março de 1989.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 30 de junho de 1989; 1019 da Proclamação da República.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de junho de 1989; 1019 da Proclamação da República.
 
 \_f~~(JS...,..\_\_:\_\_~ TARCISIO DE MIRANDA BURrTY. GOVERNADOR
 

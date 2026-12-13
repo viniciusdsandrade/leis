@@ -21,7 +21,7 @@ Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS aprovou e, decor
 
 **Art. 1º** Fica assegurado às pessoas com deficiência o percentual de 10% das vagas oferecidas em concursos públicos para provimento de cargos, empregos ou funções públicas no âmbito da administração pública estadual direta, autárquica e fundacional.
 
-**§1°** Para concorrer às vagas reservadas, o candidato deverá, no ato da inscrição, declarar- se pessoa com deficiência e, posteriormente, comprovar sua condição por meio de laudo médico ou outro documento equivalente que ateste a espécie e o grau ou nível da deficiência, conforme as exigências do edital.
+**§1°** Para concorrer às vagas reservadas, o candidato deverá, no ato da inscrição, declarar-se pessoa com deficiência e, posteriormente, comprovar sua condição por meio de laudo médico ou outro documento equivalente que ateste a espécie e o grau ou nível da deficiência, conforme as exigências do edital.
 
 **§2°** É assegurada às pessoas com deficiência a realização de provas e exames em condições de igualdade com os demais candidatos, por meio de adaptações razoáveis e fornecimento de recursos de acessibilidade que atendam às suas necessidades específicas, conforme previsto em edital.
 

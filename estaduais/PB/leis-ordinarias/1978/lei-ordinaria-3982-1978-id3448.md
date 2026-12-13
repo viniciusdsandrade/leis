@@ -21,7 +21,7 @@ LEI N.° 3.982 Dã nova redação ao Art. 12 da Lei n° 3.927, de 17 de outubro 
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - 0 Art. 12 da Lei nº 3.927, de 17 de outubro de 1977, passa a vigorar com a seguinte redação. "Art. 12 - A Gratificação de Produtividade ins tituída pelo Art. 49 da Lei nº 3.600, de 14 de novembro de 1969, será atribuída mediante o sistema de pontos, até o limite de 100 (cem), correspondendo cada um a 0,118 (cento e de zoito milésimos) do valor do vencimento atri buído ao nível 01 do Quadro Permanente de Pessoal do Serviço Civil da Administração Di reta do Poder Executivo, desprezadas as fra- ções de cruzeiros."
+**Art. 19** - 0 Art. 12 da Lei nº 3.927, de 17 de outubro de 1977, passa a vigorar com a seguinte redação. "Art. 12 - A Gratificação de Produtividade ins tituída pelo Art. 49 da Lei nº 3.600, de 14 de novembro de 1969, será atribuída mediante o sistema de pontos, até o limite de 100 (cem), correspondendo cada um a 0,118 (cento e de zoito milésimos) do valor do vencimento atri buído ao nível 01 do Quadro Permanente de Pessoal do Serviço Civil da Administração Di reta do Poder Executivo, desprezadas as frações de cruzeiros."
 
 **Art. 29** - A partir da vigência desta Lei, fica vedada a vinculação do Valor de Referência instituído pela Lei Federal n? 6.205, de 29 de abril de 1975, para efeito de pagamento de retribu ição, a qualquer título, de servidores da Administração Direta e Direta Descentralizada, ressalvadas despesas com indenização. A mil i I
 

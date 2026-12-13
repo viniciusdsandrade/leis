@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 .
 
-**Art. 19** - o Orçamento Geral do Estado para o exerc1c10 . financeiro de 1990, composto pelas Receitas e Despesas do Tesouro Esta- dual e das Entidades da Administração Direta Descentralizada, Indireta e Fundações instituídas pelo Poder Público fica reajustado em Cr$ 97.836.369.000,00 (noventa e sete bilhões, oitocentos e trinta e seis milhões, trezentos e sessenta e nove mil cruzeiros), sem inclusão e/ou exclusão de projetos e atividades aprovado pela Lei n9 5.210 de 29 de dezembro de 1989.
+**Art. 19** - o Orçamento Geral do Estado para o exerc1c10 . financeiro de 1990, composto pelas Receitas e Despesas do Tesouro Estadual e das Entidades da Administração Direta Descentralizada, Indireta e Fundações instituídas pelo Poder Público fica reajustado em Cr$ 97.836.369.000,00 (noventa e sete bilhões, oitocentos e trinta e seis milhões, trezentos e sessenta e nove mil cruzeiros), sem inclusão e/ou exclusão de projetos e atividades aprovado pela Lei n9 5.210 de 29 de dezembro de 1989.
 
 **Art. 29** - A Receita reajustada apresenta o seguinte des dobramento, com detalhamento no anexo I.
 
@@ -39,13 +39,13 @@ RECEITA ESTIMADA RECEITA REAJUSTADA 1990 1990
 
 RECEITAS CDRRENTES 6.015.767 49.351.706 Receita Tributária 2.461.520 16.554.917 Receita de Contribuições 1. 200 8.078 Receita Patrimonial 200.065 4.951.766 Transferências Correntes 3.196.887 26.786.177 Outras Receitas Correntes 156.095 1. 050. 768
 
-RECEITAS DE CAPITAL 2.845.026 19.151.576 Operações de Crédito Inter- nas 2.480.528 16.697.922 Operações de Crédito Ex:ter- nas 112.095 754.579 Alienação de Bens 152.051 1.023.546 Outras Receitas de capital 100.352 675.529
+RECEITAS DE CAPITAL 2.845.026 19.151.576 Operações de Crédito Internas 2.480.528 16.697.922 Operações de Crédito Ex:ter- nas 112.095 754.579 Alienação de Bens 152.051 1.023.546 Outras Receitas de capital 100.352 675.529
 
 2 - RECEITAS DE OUTRAS FONTES 29.333.087
 
-A Receita proveniente das entidades da Administração Direta Des- centralizada, Indireta e Fundações (excluídas as Transferências do Tesouro) fica reajustada segundo o coeficiente de 6,2296 do seu va lor original aprovado pela Lei n9 5.210, de 29 de dezembro de 1989, cujo total passará a Cr$ 29.333.087.000,00 (vinte e nove bilhões, trezentos e trinta e três milhões e oitenta e sete mil cruzeiros).
+A Receita proveniente das entidades da Administração Direta Descentralizada, Indireta e Fundações (excluídas as Transferências do Tesouro) fica reajustada segundo o coeficiente de 6,2296 do seu va lor original aprovado pela Lei n9 5.210, de 29 de dezembro de 1989, cujo total passará a Cr$ 29.333.087.000,00 (vinte e nove bilhões, trezentos e trinta e três milhões e oitenta e sete mil cruzeiros).
 
-**Art. 39** - A Despesa reajustada apresenta por Catego- rias Econômicas, Poder e órgãos a seguinte distribuição, com detalha- menta especificado no anexo II. ( Cr $ 1 • OOO, OO)
+**Art. 39** - A Despesa reajustada apresenta por Categorias Econômicas, Poder e órgãos a seguinte distribuição, com detalha- menta especificado no anexo II. ( Cr $ 1 • OOO, OO)
 
 DESPESA FIXADA DESPESA REAJUSTADA 1 - CATEGORIAS ECONÔMICAS 1990 1990
 
@@ -53,11 +53,11 @@ DESPESA FIXADA DESPESA REAJUSTADA 1 - CATEGORIAS ECONÔMICAS 1990 1990
 
 - DESPESAS CDRRENTES 5.127.254 44.651.583 Pessoal e Encargos So ciais 2.707.694 27.200.342
 
-Juros e Encargos da Dívida 915.600 6.571.352 outras Despesas Cor- rentes 1.503.960 10.879.889
+Juros e Encargos da Dívida 915.600 6.571.352 outras Despesas Correntes 1.503.960 10.879.889
 
 -3-
 
-DESPESAS DE CAPITAL 3.722.58 6 23. 840. 746 Investime ntos 383.929 2. 676-764 Inversões Financei- ras 27.310 170.609 Anortizaç ão da Dívi- da 596.700 3.728.01 2 Q.itras Despesas de Capital 2.714.64 7 17.265.3 61
+DESPESAS DE CAPITAL 3.722.58 6 23. 840. 746 Investime ntos 383.929 2. 676-764 Inversões Financeiras 27.310 170.609 Anortizaç ão da Dívida 596.700 3.728.01 2 Q.itras Despesas de Capital 2.714.64 7 17.265.3 61
 
 RESERVA DE CONI'ING~IA 10.953 10.953
 
@@ -65,7 +65,7 @@ RESERVA DE CONI'ING~IA 10.953 10.953
 
 (Cr$ 1.000,00 )
 
-Procurado ria Geral da Justiça 112.470 502.974 Procu:rad oria de Assis tência Judiciári a 34.519 764.208 Secretari a da Adrni- nistração 42.820 460.559 Secretari a das Finan- ças 130.064 1 .562. 723 Secretari a da Agricu:!:\_ tura, Irrigação e Aba~ tecimento 160.594 1 .659.922. Secretari a da Educação e Cultura 1.100.98 3 1o.21 3.939' Secretari a da Indústria , Ccrnércio e Turisrro 41.000 4 27 .369 Secretari a da Justiça 34.234 642.538 Secretari a da Saúde 532.042 3.732.13 0 Secretari a da Segurança Pública 111.474 1. 019.2 75 Secretari a do Trabalho e Serviços Sociais 73. 1 61 688.319 Secretari a dos Transpor- tese Cbras 990.006 6.758.10 7 Secretari a do Desenvolv i mento Urbano e Regional 1 .908. 787 11 • 9 29. 16 9 y
+Procurado ria Geral da Justiça 112.470 502.974 Procu:rad oria de Assis tência Judiciári a 34.519 764.208 Secretari a da Adrni- nistração 42.820 460.559 Secretari a das Finanças 130.064 1 .562. 723 Secretari a da Agricu:!:\_ tura, Irrigação e Aba~ tecimento 160.594 1 .659.922. Secretari a da Educação e Cultura 1.100.98 3 1o.21 3.939' Secretari a da Indústria , Ccrnércio e Turisrro 41.000 4 27 .369 Secretari a da Justiça 34.234 642.538 Secretari a da Saúde 532.042 3.732.13 0 Secretari a da Segurança Pública 111.474 1. 019.2 75 Secretari a do Trabalho e Serviços Sociais 73. 1 61 688.319 Secretari a dos Transpor- tese Cbras 990.006 6.758.10 7 Secretari a do Desenvolv i mento Urbano e Regional 1 .908. 787 11 • 9 29. 16 9 y
 
 - 4-
 
@@ -91,19 +91,19 @@ RESERVA DE <XJNI'~IA 10.953 10.953
 
 (Cr$ 1.000,00)
 
-2. 2 - PIDGRAMAÇilü Â <XJNI'A DE RE- CURSOS PRÓPRIOS DE ENrIDA- DES DA AIMINISTRAÇl\O DIRE- 'm DESCENTRALIZADA, INDI~
+2. 2 - PIDGRAMAÇilü Â <XJNI'A DE RECURSOS PRÓPRIOS DE ENrIDA- DES DA AIMINISTRAÇl\O DIRE- 'm DESCENTRALIZADA, INDI~
 
 TA E FUNDAÇÕES (EXCLUfDAS AS TRANSF'ERJ;NCIAS 00 TESOO RO). 29.333.087
 
 TOTAL 97.836.369
 
-**Art. 49** - Fica o Poder Executivo autorizado a apro- var o Quadro de Detalhamento da Despesa relativo ao Excesso de Arreca- dação previsto na quantia de Cr$ 84.266.913.000,00 (Oitenta e quatro bilhões, duzentos e sessenta e seis milhões, novecentos e treze mil cru zeiros), conforme disciplinam as Leis n9s. 4.320/64 e 3.654/71.
+**Art. 49** - Fica o Poder Executivo autorizado a aprovar o Quadro de Detalhamento da Despesa relativo ao Excesso de Arrecadação previsto na quantia de Cr$ 84.266.913.000,00 (Oitenta e quatro bilhões, duzentos e sessenta e seis milhões, novecentos e treze mil cru zeiros), conforme disciplinam as Leis n9s. 4.320/64 e 3.654/71.
 
 **Art. 59** - As condições e autorizações aprovadas pela
 
 Lei n9 5.210, de 29 de dezembro de 1989, permanecem inalteradas.
 
-**Art. 69** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 69** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 79** - Revogam-se as disposições em contrário.
 

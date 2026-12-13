@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/23516"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/23516/23516_texto_integral.pdf"
 sha256_fonte: "a3e695ee45a1a864d64312d147daa7418741b46650ca21c31575c62305c9d868"
-sha256_texto: "437d16e5b982be8d51e8a29c23403e9e2856e0ca64247638c0993f9ea3d6ea97"
+sha256_texto: "54b201ad8b4723441ece5674c980bc84a3ecd6a413cc062ba385dc6101d6dcc7"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº 6.422, DE 05 DE ABRIL DE 1991
 
 ALTERA DISPOSITIVOS DA LEI Nº 5.830, DE 16 DE SETEMBRO DE 1987, QUE AUTORIZA O PODER EXECUTIVO A INSTITUIR A FUNDAÇÃO MUNICIPAL PARA EDUCAÇÃO COMUNITÁRIA - FUMEC, E DÁ OUTRAS PROVIDÊNCIAS. A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** - Passam a ter a seguinte redação os artigos 2º, 3º, 4º, 9º e 15º da Lei nº 5.830/87: "Artigo 2º - A Fundação, com prazo de duração indeterminado, sede e foro na cidade de Campinas, terá natureza e personalidade jurídica de direito público, sujeitando- se às normas legais aplicáveis à espécie.
+**Artigo 1º** - Passam a ter a seguinte redação os artigos 2º, 3º, 4º, 9º e 15º da Lei nº 5.830/87: "Artigo 2º - A Fundação, com prazo de duração indeterminado, sede e foro na cidade de Campinas, terá natureza e personalidade jurídica de direito público, sujeitando-se às normas legais aplicáveis à espécie.
 
 **Artigo 3º** - A Fundação terá por principal objetivo o desenvolvimento de atividades educacionais básicas, seguindo orientação comunitária relativa a Programas de alfabetização e educação básica de jovens e adultos e Pré-Escola e a implantação de cursos profissionalizantes, atendendo a situações emergenciais da Secretaria de Educação.
 

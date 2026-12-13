@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 21161 - PLO 80
 fonte: "https://sapl.campinas.sp.leg.br/norma/14088"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1966/14088/14088_texto_integral.pdf"
 sha256_fonte: "1a4b18a3e538b71d607986a96d0f3acf12f0c391dec1850579457ec8e73c92f1"
-sha256_texto: "3a63606aa088e6f4b0b7a292ccb256a975ca14ccab3f45ed4164a925bab1014f"
+sha256_texto: "e99f35acc29c30158ba26a9d0532eb6f39b4bdeeb731bada099e9693dd83c29a"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ A CÂMARA MUNICIPAL DECRETA E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A
 
 Parágrafo Único – A diferença apurada entre os valores dos terrenos, que é de: Cr$ 2.145 (dois mil, cento e quarenta e cinco cruzeiros), será paga pela Prefeitura ao Sr. Silvério Presente, no ato da escritura.
 
-**Artigo 3º** - As despesas de escritura e do imposto de transmissão imobiliária inter- vivos”, decorrentes da permuta autorizada no artigo 1º, desta Lei, correrão por conta do Sr. Silvério Presente .
+**Artigo 3º** - As despesas de escritura e do imposto de transmissão imobiliária inter-vivos”, decorrentes da permuta autorizada no artigo 1º, desta Lei, correrão por conta do Sr. Silvério Presente .
 
 **Artigo 4º** - As despesas com a execução desta Lei correrão pela verba própria do orçamento vigente codificada sob nº 551/4210/95.
 

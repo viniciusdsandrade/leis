@@ -21,7 +21,7 @@ Auto riza o Poder Execu tivo a abrir crédi to Espe cial no valor de CZ$ ....•
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Execu tivo autor izado a abrir o crédi to espec ial no valor de CZ$ 29.22 4.986 ,22 (vint e e nove milhõ es, du zento s e vinte e quatr o mil, novec entos e oiten ta e seis cruza dos e vinte e dois centa vos), desti nado ao Fundo de Apoio ao Desen volvi mento Fazen dá- rio-FA DEF, criad o pela Lei n9 4.980 , de 30 de novem bro de 1987, para ate~ der às despe sas com a conti nuida de das obras de const rução de Cole taria s e Posto s Fisca is do Estad o, bem como a aquis ição de mobi liário para diver sas repar tiçõe s fisca is.
+**Art. 19** - Fica o Poder Execu tivo autor izado a abrir o crédi to espec ial no valor de CZ$ 29.22 4.986 ,22 (vint e e nove milhõ es, du zento s e vinte e quatr o mil, novec entos e oiten ta e seis cruza dos e vinte e dois centa vos), desti nado ao Fundo de Apoio ao Desen volvi mento Fazen dário-FA DEF, criad o pela Lei n9 4.980 , de 30 de novem bro de 1987, para ate~ der às despe sas com a conti nuida de das obras de const rução de Cole taria s e Posto s Fisca is do Estad o, bem como a aquis ição de mobi liário para diver sas repar tiçõe s fisca is.
 
 **Art. 29** - Esta Lei entra em vigor na data da sua public~ çao.
 

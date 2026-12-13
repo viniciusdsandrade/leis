@@ -70,7 +70,7 @@ b) não serão indenizadas pelo programa as perdas decorrentes de falhas na germ
 
 c) eventuais perdas decorrentes das causas indicadas na alínea anterior (III-b) são de minha inteira responsabilidade;
 
-d) a referida permissão para enquadramento no "Proagro Mais" aplica- se exclusivamente à safra 2005/2006 (operações formalizadas no ano- agrícola compreendido no período de 1º de julho de 2005 a 30 de junho de 2006);
+d) a referida permissão para enquadramento no "Proagro Mais" aplica-se exclusivamente à safra 2005/2006 (operações formalizadas no ano- agrícola compreendido no período de 1º de julho de 2005 a 30 de junho de 2006);
 
 e) é necessário pleitear, pelos meios competentes, o cadastramento das cultivares referidas nesta declaração no Registro Nacional de Cultivares (RNC), bem como sua inclusão no Zoneamento Agrícola.
 

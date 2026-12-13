@@ -38,7 +38,7 @@ IV - o expediente de solicitação de abertura de conta deverá conter o nome, C
 
 3. O solicitante deverá providenciar sua conexão à Rede do Sistema Financeiro Nacional - RSFN, observando o disposto na Circular 3.104, de 28 de março de 2002, bem como a prestação das informações definidas na Carta-Circular 3.014, de 19 de abril de 2002.
 
-4. O solicitante deverá submeter à aprovação do Deban cro- nograma dos testes a serem realizados, compreendendo as etapas a se- guir descritas:
+4. O solicitante deverá submeter à aprovação do Deban cronograma dos testes a serem realizados, compreendendo as etapas a seguir descritas:
 
 I - testes de infra-estrutura - compreendem a verificação da conexão à RSFN, utilizando-se de todos os equipamentos e aplicativos instalados, da certificação digital e de mensagem criptografada;
 
@@ -70,17 +70,17 @@ V - testes de contingência: destinam-se a testar a capacidade de operação do 
 
 5. A realização de etapa subseqüente dos testes somente poderá ser iniciada após o recebimento e validação pelo Deban da declaração do solicitante de cumprimento da fase anterior.
 
-6. Poderá o Deban, a seu exclusivo critério, determinar a repetição de uma ou mais etapas dos testes declaradas como cumpri- das pelo solicitante.
+6. Poderá o Deban, a seu exclusivo critério, determinar a repetição de uma ou mais etapas dos testes declaradas como cumpridas pelo solicitante.
 
-7. A partir da confirmação do início do processo de abertu- ra da conta Reservas Bancárias, o solicitante tem o prazo de 90 (no- venta) dias para o início dos testes citados no parágrafo 4. O não cumprimento desse prazo implicará o descredenciamento do solicitante do ambiente de homologação do STR e, se for o caso, o reinício do processo de abertura de conta junto ao Deban.
+7. A partir da confirmação do início do processo de abertura da conta Reservas Bancárias, o solicitante tem o prazo de 90 (noventa) dias para o início dos testes citados no parágrafo 4. O não cumprimento desse prazo implicará o descredenciamento do solicitante do ambiente de homologação do STR e, se for o caso, o reinício do processo de abertura de conta junto ao Deban.
 
 8. A instituição financeira e a câmara ou o prestador de serviços de compensação e de liquidação devem manter documentação completa de elaboração, validação e implementação do cronograma de testes, com vistas à eventual análise por parte do Banco Central do Brasil.
 
-9. Comprovada a capacidade tecnológica, o solicitante defi- nirá a data de abertura da conta Reservas Bancárias. Quando se tratar de Conta de Liquidação, a data de abertura da conta estará condicio- nada à conclusão do processo de autorização de funcionamento da câma- ra ou do prestador de serviço de compensação e de liquidação.
+9. Comprovada a capacidade tecnológica, o solicitante definirá a data de abertura da conta Reservas Bancárias. Quando se tratar de Conta de Liquidação, a data de abertura da conta estará condicionada à conclusão do processo de autorização de funcionamento da câmara ou do prestador de serviço de compensação e de liquidação.
 
 10. A partir da abertura da conta, o seu titular ficará responsável pelo monitoramento e custos pela utilização do STR.
 
-11. Esta Carta-Circular entra em vigor na data da sua publi- cação.
+11. Esta Carta-Circular entra em vigor na data da sua publicação.
 
 12. Fica revogada a Carta-Circular 3.115 de 9 de janeiro de 2004.
 

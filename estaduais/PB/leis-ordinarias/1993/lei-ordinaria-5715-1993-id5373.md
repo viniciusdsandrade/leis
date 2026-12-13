@@ -17,11 +17,11 @@ m GOVERNO DA PARAÍBA
 
 LEI N.º 5. 715 , de 25 de fevereiro de 19 93
 
-Reajusta venciment os, salários, gra- tificaçõe s e pensões dos servidore s civis do Poder Executivo , e dá ou- tras providênc ias.
+Reajusta venciment os, salários, gra- tificaçõe s e pensões dos servidore s civis do Poder Executivo , e dá outras providênc ias.
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica concedido reajuste de 206% (duzen- tos e seis por cento) sobre os venciment os dos servidore s públi- cos civis, do Poder Executivo vigentes no mês de janeiro.
+**Art. 10** - Fica concedido reajuste de 206% (duzentos e seis por cento) sobre os venciment os dos servidore s públicos civis, do Poder Executivo vigentes no mês de janeiro.
 
 lO - O reajuste será aplicado em duas parcelas, § não cumulativ as, sendo uma de 120% no mês de fevereiro e outra de 86% no mês de março.
 
@@ -29,7 +29,7 @@ lO - O reajuste será aplicado em duas parcelas, § não cumulativ as, sendo uma
 
 **Art. 20** - O abono provisório concedido pela Lei no 5.671/92, permanece rá até a implantaçã o da segunda parcela do rea juste.
 
-**Art. 30** - Após a publicação da Lei Complemen tar o que se referem os artigos 30, XV, 32, Parágrafo Onico, e 38 da Constituiç ão do Estado, o Governado r do Estado implement ará com- plementaç ão salarial objetivand o a implantaçã o gradativa da iso- nomia de cargos.
+**Art. 30** - Após a publicação da Lei Complemen tar o que se referem os artigos 30, XV, 32, Parágrafo Onico, e 38 da Constituiç ão do Estado, o Governado r do Estado implement ará com- plementaç ão salarial objetivand o a implantaçã o gradativa da isonomia de cargos.
 
 CAE/nvs
 
@@ -39,19 +39,19 @@ OL
 
 -2-
 
-**Art. 40** - O valor de cada quota do salá- rio família, as pensões e provento s serão reajusta dos nas mesmas condiçõe s do artigo primeiro .
+**Art. 40** - O valor de cada quota do salário família, as pensões e provento s serão reajusta dos nas mesmas condiçõe s do artigo primeiro .
 
 **Art. 50** - O reajuste de que trata esta
 
-Lei não se aplica aos servidor es do Grupo Ocupaci onal Polícia Ci- vil, símbolo GPC-600 .
+Lei não se aplica aos servidor es do Grupo Ocupaci onal Polícia Civil, símbolo GPC-600 .
 
-**Art. 60** - Fica transfor mada em comple- mentação salaria l, nos mesmos valores e condiçõ es, a antecipa ção concedid a pelo Decreto no 15.109, de 29 de janeiro de 1993.
+**Art. 60** - Fica transfor mada em complementação salaria l, nos mesmos valores e condiçõ es, a antecipa ção concedid a pelo Decreto no 15.109, de 29 de janeiro de 1993.
 
 **Art. 70** - O reajuste de que trata esta
 
 Lei aplica-s e aos servidor es dos Órgãos da adminis tração indireta e fundacio nal.
 
-**Art. 80** - Esta Lei entra em vigor na da- ta de sua publicaç ão, retroagi ndo seus efeitos ao dia 10 de feve- reiro.
+**Art. 80** - Esta Lei entra em vigor na data de sua publicaç ão, retroagi ndo seus efeitos ao dia 10 de fevereiro.
 
 **Art. 90** - Revogam -se as disposiç ões em contrár io.
 

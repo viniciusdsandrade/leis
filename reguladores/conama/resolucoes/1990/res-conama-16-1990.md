@@ -23,7 +23,7 @@ Dispõe sobre estudos a garantir a sustentação econômica, a qualidade de vida
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei nº 6.938, de 31 de agosto de I981, alterada pela Lei nº 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto nº 99.74, de 06 de junho de 1990, e tendo em vista o disposto em seu Regimento Interno, e
 
-Considerando que o Plano Estratégico para o Arquipélago de Fernando de Noronha, desenvolvido por uma Comissão formada por representantes governamentais e não- governamentais, estabelece a capacidade de 250 (duzentos e cinqüenta) turistas por dia;
+Considerando que o Plano Estratégico para o Arquipélago de Fernando de Noronha, desenvolvido por uma Comissão formada por representantes governamentais e não-governamentais, estabelece a capacidade de 250 (duzentos e cinqüenta) turistas por dia;
 
 Considerando que a presença maciça de turistas na ilha de Fernando de Noronha chega, hoje, à casa de 400 (quatrocentos) turistas/dia com conseqüências graves de ordem ecológica, econômica e social;
 

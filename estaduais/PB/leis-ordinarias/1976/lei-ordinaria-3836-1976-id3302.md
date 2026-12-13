@@ -21,11 +21,11 @@ LEI N° 3.830 janeiro Concede o Vítido de Cidadão Paraibano ac Col. Jacob Guil
 
 art. 19 - Fica concedido o Título de Cidadão Paraiba no no Coronel Jacob Guilherme Frantz, atual Profeito de Antenor Na varro, coste istado.
 
-art. 29 - hevogadas as disposições eu contrario, es- ta loi entrará ca vigor na data de sua publicação. Palício do Governo de Estado da Paraíba, en João Possoa, 14 de janeiro de 1970; 809 da Proclamação da República.
+art. 29 - hevogadas as disposições eu contrario, esta loi entrará ca vigor na data de sua publicação. Palício do Governo de Estado da Paraíba, en João Possoa, 14 de janeiro de 1970; 809 da Proclamação da República.
 
 de 1976 ABRIL
 
-LEI COMPLEMENTAR N°, 7, 23 de Modifica a redação do Parágra fo Único do Artigo 15, da Lei Com- plementar n° 1, de 17 de fevereiro de 1971 e dá outras providências.
+LEI COMPLEMENTAR N°, 7, 23 de Modifica a redação do Parágra fo Único do Artigo 15, da Lei Complementar n° 1, de 17 de fevereiro de 1971 e dá outras providências.
 
 **Art. 1°** - O Parágrafo Único do Artigo 15, da Lei Complementar n° 1, de 17 de fevereiro de 1971, modificado pelo artigo 1° da Lei Complementar n° 5, de 22 de fevereiro de 1973, passa a vigorar com a seguinte redação: "Parágrafo Unico - Fica revigorado o con curso público de Promotor de Justiça, homologadope lo Conselho Superior do Ministério Público, em 26 de fevereiro de 1972, até a nomeação do último can didato aprovado".
 

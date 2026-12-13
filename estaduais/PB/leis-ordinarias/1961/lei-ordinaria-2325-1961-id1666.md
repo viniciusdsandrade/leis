@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 61 Julho
 
-LEI Nº2.325, dz 29 de Autoriza o Govêrno do Estedo a as sumir responsabilidade solidária de ampres timo a ser contraído pela Prefeitura Muni- cipal de Conceição.
+LEI Nº2.325, dz 29 de Autoriza o Govêrno do Estedo a as sumir responsabilidade solidária de ampres timo a ser contraído pela Prefeitura Municipal de Conceição.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a geguinte Iei:
 

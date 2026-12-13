@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N' 128 Autoriza o Govêrno do Estado a conceder favores aos que cultiva- rem plantas oleaginosas. A Assembléa Legislativa do Estado decreta e en sancciono a lei Art.: 2.° -- O Governo do Estado premiará aos que plantarem oiti- proporção de 1:000$000 por grupo de cica. ou tungue, na a contar da data da saneção desta lei. centro do periodo de Este premio será pago depois que as arvores deis metros de altura, devendo os plantadores requererem á Sccretaria da o registro de suas plantações. para inico — Os premios e alaesquer outras despesas serão pagas.
+LEI N' 128 Autoriza o Govêrno do Estado a conceder favores aos que cultivarem plantas oleaginosas. A Assembléa Legislativa do Estado decreta e en sancciono a lei Art.: 2.° -- O Governo do Estado premiará aos que plantarem oiti- proporção de 1:000$000 por grupo de cica. ou tungue, na a contar da data da saneção desta lei. centro do periodo de Este premio será pago depois que as arvores deis metros de altura, devendo os plantadores requererem á Sccretaria da o registro de suas plantações. para inico — Os premios e alaesquer outras despesas serão pagas.
 
 por intermedio da Secretaria da Agricultura, que estabelecerá as condições
 

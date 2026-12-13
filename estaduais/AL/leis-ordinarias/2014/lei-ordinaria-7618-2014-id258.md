@@ -544,7 +544,7 @@ VI – suspensão ou perda da licença de pesca, das autorizações, dos registr
 
 ##### Seção III Da Aplicação das Penalidades
 
-**Art. 49.** As sanções estabelecidas na seção anterior se aplicam a todo aquele que promover, facilitar ou incentivar a pesca predatória, a aquicultura irregular, o comércio ilegal de pescado ou, de qualquer modo contribuir para as infrações previstas nesta Lei, observando- se o seguinte:
+**Art. 49.** As sanções estabelecidas na seção anterior se aplicam a todo aquele que promover, facilitar ou incentivar a pesca predatória, a aquicultura irregular, o comércio ilegal de pescado ou, de qualquer modo contribuir para as infrações previstas nesta Lei, observando-se o seguinte:
 
 I – a advertência será aplicada a infrações esporádicas que não causem maiores danos à fauna aquática, mediante a lavratura de auto próprio, onde deverá constar a qualificação do infrator, o motivo da advertência e o prazo para sua correção;
 

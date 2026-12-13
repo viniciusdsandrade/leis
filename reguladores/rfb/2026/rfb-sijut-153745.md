@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153745
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153745/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153745"
-sha256_texto: "7f89398fcc0deb4adda674845ccc0c3544dd5b114254818147c3977674605fea"
+sha256_texto: "039b041da0e5edf898a95052ec317c965412039c02b5bf9cfe1ccf72c242c249"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -74,7 +74,7 @@ I.- OS APARELHOS PARA INTERRUPÇÃO OU SECCIONAMENTO
 
 ...
 
-C) Relés. Os relés são dispositivos automáticos por meio dos quais um circuito é comandado ou controlado em função das variações que se produzem nesse circuito ou num outro. Aplicam-se em vários setores, tais como as telecomunicações, a sinalização de vias de comunicação, o comando ou a proteção de máquinas- ferramentas.
+C) Relés. Os relés são dispositivos automáticos por meio dos quais um circuito é comandado ou controlado em função das variações que se produzem nesse circuito ou num outro. Aplicam-se em vários setores, tais como as telecomunicações, a sinalização de vias de comunicação, o comando ou a proteção de máquinas-ferramentas.
 
 Distinguem-se, por exemplo:
 

@@ -15,21 +15,21 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Assembleia Legisiativa MENDA CONSTITUCIONAL N° 05, DE 19 DE ABRIL DE 1996. Altera dispositivos da Constituição Es- tadual
+Assembleia Legisiativa MENDA CONSTITUCIONAL N° 05, DE 19 DE ABRIL DE 1996. Altera dispositivos da Constituição Estadual
 
 A Mesa da Assembléia Legislativa do Estado do Piaui, termos do Art. 74, 9 2°,, da Constituição do Estado, promulga a seguin te FENDA ao texto constitucional:
 
-Art 1º - O art. 11 do Ato das Disposições Transitórias da constituição Estadual passa a vigorar com a seguinte redação: "Art. 11 - Cessada a investidura no cargo de Governador do Estado, quem o tiver exercido, em caráter permanente, fará jus, a título de representação, a um subsídio mensal e vi- talício igual aos vencimentos do cargo de Desembargador do Tribunal de Justiça do Estado.
+Art 1º - O art. 11 do Ato das Disposições Transitórias da constituição Estadual passa a vigorar com a seguinte redação: "Art. 11 - Cessada a investidura no cargo de Governador do Estado, quem o tiver exercido, em caráter permanente, fará jus, a título de representação, a um subsídio mensal e vitalício igual aos vencimentos do cargo de Desembargador do Tribunal de Justiça do Estado.
 
-**§ 12** - O subsídio previsto neste artigo será concedido, me- diante lei específica, somente ao ex-governador que, nhecidamente, não possua rendimentos suficientes para man- reco ter, com dignidade, sua condição de ex-chefe do Executivo Estadual e que tenha exercido o cargo de Governador em cara
+**§ 12** - O subsídio previsto neste artigo será concedido, mediante lei específica, somente ao ex-governador que, nhecidamente, não possua rendimentos suficientes para man- reco ter, com dignidade, sua condição de ex-chefe do Executivo Estadual e que tenha exercido o cargo de Governador em cara
 
 go em caráter permanente até 31 de dezembro de 1998.
 
-§ 2ª - O Ex-Governador do Estado, investivo em cargo eleti- vo, não perceberá pensão enquanto durar o mandato, ressal- vado o direito dos atuais beneficiários, previsto no § 1½'
+§ 2ª - O Ex-Governador do Estado, investivo em cargo eletivo, não perceberá pensão enquanto durar o mandato, ressalvado o direito dos atuais beneficiários, previsto no § 1½'
 
 terá
 
-**§ 3°** - O Ex-Governador que for servidor do Estado como penção a complementação de seu salário, que não ul- trapassará os vencimentos de desembargador. Art, 2% - Esta Emenda Constitucional entra em vigor
+**§ 3°** - O Ex-Governador que for servidor do Estado como penção a complementação de seu salário, que não ultrapassará os vencimentos de desembargador. Art, 2% - Esta Emenda Constitucional entra em vigor
 
 Dep. Juraci Leite
 
@@ -59,23 +59,23 @@ na-PI. P.P. 0 3 6 3 Dep. Adolfo Nunes 1 Vice-Presidente
 
 Assembleia Legislativa
 
-EMENDA CONSTITUCIONAL N° 05, DE 19 DE ABRIL DE 1996. Altera dispositivos da Constituição Es- tadual
+EMENDA CONSTITUCIONAL N° 05, DE 19 DE ABRIL DE 1996. Altera dispositivos da Constituição Estadual
 
 A Mesa da Assembléia Legislativa do Estado do Piauí, nos termos do Art. 74, § 2º, da Constituição do Estado, promulga a seguin te EMENDA ao texto constitucional:
 
-Art 1º - O art. 11 do Ato das Disposições Transitórias da Constituição Estadual passa a vigorar com a seguinte redação: "Art. 1l - Cessada a investidura no cargo de Governador do Estado, quem o tiver exercido, em caráter permanente, fará jus, a título de representação, a um subsídio mensal e vi- talício igual aos vencimentos do cargo de Desembargador do Tribunal de Justiça do Estado.
+Art 1º - O art. 11 do Ato das Disposições Transitórias da Constituição Estadual passa a vigorar com a seguinte redação: "Art. 1l - Cessada a investidura no cargo de Governador do Estado, quem o tiver exercido, em caráter permanente, fará jus, a título de representação, a um subsídio mensal e vitalício igual aos vencimentos do cargo de Desembargador do Tribunal de Justiça do Estado.
 
-**§ 1º** - O subsídio previsto neste artigo será concedido, me- diante lei específica, somente ao ex-governador que, reco nhecidamente, não possua rendimentos suficientes para man- ter, com dignidade, sua condição de ex-chefe do Executivo Estadual e que tenha exercido o cargo de Governador em cara
+**§ 1º** - O subsídio previsto neste artigo será concedido, mediante lei específica, somente ao ex-governador que, reco nhecidamente, não possua rendimentos suficientes para manter, com dignidade, sua condição de ex-chefe do Executivo Estadual e que tenha exercido o cargo de Governador em cara
 
 go ém carater permanente até 31 de dezembro de 1998.
 
-**§ 2º** - O Ex-Governador do Estado, investivo em cargo eleti- vo, não perceberá pensão enquanto durar o mandato, ressal- vado o direito dos atuais beneficiários, previsto no § 1º
+**§ 2º** - O Ex-Governador do Estado, investivo em cargo eletivo, não perceberá pensão enquanto durar o mandato, ressalvado o direito dos atuais beneficiários, previsto no § 1º
 
 Assembleia Legislativa
 
 EMENDA CONSTITUCIONAL N° 05, DE 19 DE ABRIL DE 1996. terá
 
-**§ 3º** - O Ex-Governador que for servidor do Estado como pensão a complementação de seu salário, que não ul- trapassará os vencimentos de desembargador.
+**§ 3º** - O Ex-Governador que for servidor do Estado como pensão a complementação de seu salário, que não ultrapassará os vencimentos de desembargador.
 
 **Art. 2º** - Esta Emenda Constitucional entra em vigor
 

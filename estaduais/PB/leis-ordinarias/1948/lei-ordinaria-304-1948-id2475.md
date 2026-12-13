@@ -23,6 +23,6 @@ O Presidente da Assembléia Legislativa faz sa ber que o Poder Legislativo decre
 
 **Art. 18** - Fica oẠovêrno do Estado autorizado a abrir à Secretaria da Agricultura, Viação e Obras Públ1 - cas, um crédito especial até 100.000,00 (cem mi1 cruzeiros) destinado a construção de uma ponte sobre , o riacho Macacos, na estrada que liga as vilas de Fagundes e Tataguassú, ambas do municipio de Campina Grande,
 
-**Art. 20** - Revogam-se as disposições em contra- rio. Paço da Assembléia Legislativa do Estado da Pa raiba, em 30 de Dezembro de 1948. Harin Mibisnobaust, Jar Frilherme trent blovissezerra bavakant RIT T
+**Art. 20** - Revogam-se as disposições em contrario. Paço da Assembléia Legislativa do Estado da Pa raiba, em 30 de Dezembro de 1948. Harin Mibisnobaust, Jar Frilherme trent blovissezerra bavakant RIT T
 
 PUBLICADA no DIÁRIO OFICIAL, do dla 3I de dezembro corrente. SICHETARIA DE AMOSMILIA, 3I-DOIOnbrO-1943

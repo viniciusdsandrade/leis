@@ -17,11 +17,11 @@ ti ESTADO DA PARAÍBA
 
 LEI COMPLEMENTAR NO 07 de 11 de janeiro de 1991
 
-Dispõe sobre a aposentadoria dos Advogados de Oficio - integrantes do Gru po Serviços de Assistência Judiciária, nos termos do Artigo 34, § 10, da Cons- tituição do Estado, e adota outras pro- vidências.
+Dispõe sobre a aposentadoria dos Advogados de Oficio - integrantes do Gru po Serviços de Assistência Judiciária, nos termos do Artigo 34, § 10, da Constituição do Estado, e adota outras providências.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - Os Advogados de Oficio - integrantes do Grupo Serviços de Assistência Judiciária, serão aposentados voluntaria- mente com proventos integrais, aos trinta (30) anos de serviço.
+Art. lo - Os Advogados de Oficio - integrantes do Grupo Serviços de Assistência Judiciária, serão aposentados voluntariamente com proventos integrais, aos trinta (30) anos de serviço.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 

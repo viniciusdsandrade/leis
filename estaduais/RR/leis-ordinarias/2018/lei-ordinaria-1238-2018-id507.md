@@ -295,7 +295,7 @@ III - 20 % (vinte por cento) incidente sobre o vencimento básico, para os servi
 
 títulos, diplomas ou certificados de cursos de graduação ou pós-graduação, em sentido amplo ou estrito, reconhecidos pelo Ministério da Educação.
 
-**Art. 32.** A Gratificação de Qualificação — GQ incidirá sobre vencimento efetivo do servidor, como retribuição pela participação com aproveitamento em curso de graduação e pós- graduação, em sentido amplo ou estrito, observados os seguintes percentuais e limites:
+**Art. 32.** A Gratificação de Qualificação — GQ incidirá sobre vencimento efetivo do servidor, como retribuição pela participação com aproveitamento em curso de graduação e pós-graduação, em sentido amplo ou estrito, observados os seguintes percentuais e limites:
 
 I - 5% (cinco por cento) ao servidor que concluir ou tiver concluído o curso de graduação, na modalidade tecnólogo superior, comprovado por meio de diploma devidamente reconhecido pelo Ministério da Educação;
 

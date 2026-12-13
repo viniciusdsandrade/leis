@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/52524"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52524/52524_texto_integral.pdf"
 sha256_fonte: "1f86cb4badabd651e63f37afee07ac6e58a0f377299f360ca2bca71a5d896661"
-sha256_texto: "e235c18a227649f57b9f104ea34821845e135d8b6367184cfc8d0a5a5bfd9b5b"
+sha256_texto: "ee4503f25e26e5dd598b4578d353d2afd8599d9d8d29f7044388d5c6a3214d29"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-21"
 
 LEI Nº 16.314, DE 18 DE OUTUBRO DE 2022
 
-Revoga dispositivos da Lei nº 15.943, de 6 de agosto de 2020, que “dispõe sobre o Cadastro de Voluntários para a distribuição de alimentos à popula- ção em situação de rua e dá outras providências”.
+Revoga dispositivos da Lei nº 15.943, de 6 de agosto de 2020, que “dispõe sobre o Cadastro de Voluntários para a distribuição de alimentos à população em situação de rua e dá outras providências”.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei :
 

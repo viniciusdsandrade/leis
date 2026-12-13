@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.688 , de 26 de 19 61 de dezembro Cria o município de Cachoei- ra dos Índios e dá outras providên- cias.
+LEI N. 2.688 , de 26 de 19 61 de dezembro Cria o município de Cachoeira dos Índios e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei :
 
 **Art. 12** - Fica criado o município de Cachoeira dos Indios, desmembrado do munioípio de Cajazeiras, com sede na dual vila do mesmo nome, que fica elevada à categoria de oidade.
 
-**Parágrafo único** - O município de Cachoeira dos In- dios é constituido pelos territórios do distrito deigual denomi naçao, com os limites que a éstes foram estabelecida pela Lei nº 1.198, de 2 de abril de 1955, que "Fixa a Divisão Administra tiva e Judiciária do Estado ".
+**Parágrafo único** - O município de Cachoeira dos Indios é constituido pelos territórios do distrito deigual denomi naçao, com os limites que a éstes foram estabelecida pela Lei nº 1.198, de 2 de abril de 1955, que "Fixa a Divisão Administra tiva e Judiciária do Estado ".
 
 **Art. 22** - Enquanto não se verificarem as eleições para Prefeito, Vice-Prefeito e Vereadores, o Poder Executivo do novo município será exercido por um Prefeito nomeado pelo Gover nador do Estado, o qual, além das atribuições previstas em lei, poderá elaborar o Orçamento e expedir Decretos-Leisiad-referen dum" da Câmara Municipal.
 
@@ -41,10 +41,10 @@ GOVERNO DA PARAÍBA - 2 -
 
 **Art. 68** - ... (VETADO).
 
-**Art. 78** - Fica extinto o Subcomissariado de Elícia do antigo Distrito de Cachoeira dos Índios e criado no seu lu- gar o Comissariado de Polícia do municipio ora oriado, com os respectivos Suplentes, na forma da lei vigente.
+**Art. 78** - Fica extinto o Subcomissariado de Elícia do antigo Distrito de Cachoeira dos Índios e criado no seu lugar o Comissariado de Polícia do municipio ora oriado, com os respectivos Suplentes, na forma da lei vigente.
 
-**Art. 82** - Para ocorrer às despesas com a execução da presente Lei, fica o Poder Executivo autorizado a abrir um crédito até a importância de G$400.000,00(quatrocentos mil cru- zeiros).
+**Art. 82** - Para ocorrer às despesas com a execução da presente Lei, fica o Poder Executivo autorizado a abrir um crédito até a importância de G$400.000,00(quatrocentos mil cruzeiros).
 
 **Art. 92** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João da Republi Pessoa, 2 6 de dezembro de 1961; 722 da Proclamaçao sedio lena
 
-VETO PARCIAL Usando das atribuições que me confere o art, 52, incisol, da Constituição do Estado, VETO PARCIALMENTE o Decreto Legislativo nº 474, de 15 do corrente, que visa a criação do Município e da Comarca de Cachoeira dos Indios e dá outras providências. O veto atinge os arts. 4º, 5º e 6º do Decreto em análise. A circunstância de haver Cachoeira dos Indios conquistado sua aula ia polftica, objetivada com a criação do municipio do mesmo nome, não im- porta, necessariamente, na criação de Comarca, cuja supressão, atraves do veto aos arts. 4º, 5º e 6º, nenhuma limitação acarretará à administra ção da justiça, naquela árca, que continuará a exercitar-se por intermédio da Comarca de Cajazeiras. Devolva-se à Assembléia Legislativa, para os fins cons - titucionais, Palacio do Govêrno do Estado da Paraíba, em João Pes - soa, 26 de dezembro de 1961; 72º da Proclamação da República. GOVERNADOR
+VETO PARCIAL Usando das atribuições que me confere o art, 52, incisol, da Constituição do Estado, VETO PARCIALMENTE o Decreto Legislativo nº 474, de 15 do corrente, que visa a criação do Município e da Comarca de Cachoeira dos Indios e dá outras providências. O veto atinge os arts. 4º, 5º e 6º do Decreto em análise. A circunstância de haver Cachoeira dos Indios conquistado sua aula ia polftica, objetivada com a criação do municipio do mesmo nome, não importa, necessariamente, na criação de Comarca, cuja supressão, atraves do veto aos arts. 4º, 5º e 6º, nenhuma limitação acarretará à administra ção da justiça, naquela árca, que continuará a exercitar-se por intermédio da Comarca de Cajazeiras. Devolva-se à Assembléia Legislativa, para os fins cons - titucionais, Palacio do Govêrno do Estado da Paraíba, em João Pes - soa, 26 de dezembro de 1961; 72º da Proclamação da República. GOVERNADOR

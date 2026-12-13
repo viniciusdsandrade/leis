@@ -19,6 +19,6 @@ GOVERNO DA PARAIBA
 
 LEI N.2.062 de 24 de 10ri1 de 19 29 Abre cré ito para auti- de post munto universitário.
 
-O Governador do Estado da Paraíba: 7ig0 5nh0r Po o Poder Ie inativo decreta e en gincio • 2 C\_ into Tei: int. 12 - 1 aberto à Universidade da Paraíba, o crédi- to corecia de 04 250.000,20 (azotos 6 cique tu mil dureiros), destinado e aux) int 1 Trito Potadual de Totalates (a Iraiba, 24 construgão e instalação, nocta da 1/d, de un restourante univor - Art. De - 1 Trecente Lei vigora a furtir de sa pa - 1liongão, revogueno - disposições en contrario. Pallelo do Govêrno do Tetudo da Paraíba, em toño Pos - soa, 24 de Abril de 1959; 719 de Proclamação da Repíntion beastram
+O Governador do Estado da Paraíba: 7ig0 5nh0r Po o Poder Ie inativo decreta e en gincio • 2 C\_ into Tei: int. 12 - 1 aberto à Universidade da Paraíba, o crédito corecia de 04 250.000,20 (azotos 6 cique tu mil dureiros), destinado e aux) int 1 Trito Potadual de Totalates (a Iraiba, 24 construgão e instalação, nocta da 1/d, de un restourante univor - Art. De - 1 Trecente Lei vigora a furtir de sa pa - 1liongão, revogueno - disposições en contrario. Pallelo do Govêrno do Tetudo da Paraíba, em toño Pos - soa, 24 de Abril de 1959; 719 de Proclamação da Repíntion beastram
 
 PUBLICADO 1 - F. 01. DESTA • A Em 281\_41 . 1959

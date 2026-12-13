@@ -139,7 +139,7 @@ Vr - um representante das associações de bairro. com abrangência e.tadilal nl
 
 $ 1' A presidência do Conselho, respeitadas as restrições de natureza legal, será definida pelo governador do Estado.
 
-g2' O diretor-presidente do instituto de Terras e Colonização de Roraima - ITERAIMA é o secretário- executivo do Conselho de Administração.
+g2' O diretor-presidente do instituto de Terras e Colonização de Roraima - ITERAIMA é o secretário-executivo do Conselho de Administração.
 
 g3' Os secretários de Estado mencionados nos incisos 1, 111e IV do caput deste artigo, na impossibilidade de comparecer a uma reunião do conselho, deverão fazer-se representar pelos respectivos secretários de Estado adjuntos.
 

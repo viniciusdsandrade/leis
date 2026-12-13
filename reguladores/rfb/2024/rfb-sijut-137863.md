@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137863
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137863/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137863"
-sha256_texto: "bba747ec3da68c784f4477cc87a0dd55c12fe65338d5e92923fbe6eb24bbb66b"
+sha256_texto: "6d3f7360dce80ffd8e72866d0109a22eee07327b102b2009b38bca10572634c9"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 123, de 7 de maio de 2024
@@ -149,7 +149,7 @@ FUNDAMENTOS
 
 16. Inicialmente, cabe ressaltar que a Instrução Normativa RFB nº 1.396, de 16 de setembro de 2013, pela qual foi apresentada a presente consulta, foi revogada pela Instrução Normativa RFB nº 2.058, de 09 de dezembro de 2021. 17. Importa, ainda, esclarecer que o processo de consulta, regido pelos arts. 48 a 50 da
 
-Lei nº 9.430, de 27 de dezembro de 1996, arts. 46 a 53 do Decreto nº 70.235, de 6 de março de 1972, e pela Instrução Normativa RFB nº 2.058, de 2021, destina-se exclusivamente a dirimir dúvidas sobre a interpretação de dispositivos da legislação tributária federal. 18. É necessário, ainda, ressaltar que o instituto da consulta não está no campo da aplicação do direito, mas da interpretação, segundo se verifica facilmente no art. 1º da Instrução Normativa RFB nº 2.058, de 2021 (que trata do processo de consulta sobre interpretação da legislação tributária e aduaneira dos tributos sob administração da Receita Federal do Brasil), o que implica dizer, compete à consulente analisar os elementos fáticos e corretamente enquadrá- los à luz da legislação. Portanto, a presente Solução de Consulta não convalida nem invalida quaisquer das afirmativas da consulente (art. 28 da mencionada Instrução Normativa), mormente, se, em ação fiscal, for comprovada a inverdade dos fatos alegados. 19. Observa-se que a legislação posta para interpretação trata: 19.1. das características de um consórcio de empresas, nos termos dos arts. 278 e 279 da
+Lei nº 9.430, de 27 de dezembro de 1996, arts. 46 a 53 do Decreto nº 70.235, de 6 de março de 1972, e pela Instrução Normativa RFB nº 2.058, de 2021, destina-se exclusivamente a dirimir dúvidas sobre a interpretação de dispositivos da legislação tributária federal. 18. É necessário, ainda, ressaltar que o instituto da consulta não está no campo da aplicação do direito, mas da interpretação, segundo se verifica facilmente no art. 1º da Instrução Normativa RFB nº 2.058, de 2021 (que trata do processo de consulta sobre interpretação da legislação tributária e aduaneira dos tributos sob administração da Receita Federal do Brasil), o que implica dizer, compete à consulente analisar os elementos fáticos e corretamente enquadrá-los à luz da legislação. Portanto, a presente Solução de Consulta não convalida nem invalida quaisquer das afirmativas da consulente (art. 28 da mencionada Instrução Normativa), mormente, se, em ação fiscal, for comprovada a inverdade dos fatos alegados. 19. Observa-se que a legislação posta para interpretação trata: 19.1. das características de um consórcio de empresas, nos termos dos arts. 278 e 279 da
 
 Lei nº 6.404, de 1976. 19.2. do tratamento fiscal dispensados aos consórcios nos termos da Instrução Normativa RFB nº 1.199, de 2011, arts. 3º, 4º, 5º; 19.3. do conceito de receita bruta, nos termos do art. 12 do Decreto-Lei nº 1.598, de 26 de dezembro de 1977, para fins de apuração da base de cálculo do IRPJ, e de apuração da base de cálculo da CSLL, nos termos dos arts. 1º e 2º da Lei nº 7.689, de 1988;
 
@@ -301,7 +301,7 @@ cálculo da contribuição previdenciária sobre a receita bruta (CPRB). Nesse c
 
 47. Em síntese, alega a consulente que a conjugação de esforços, conhecimento e investimento para a realização de pesquisa e desenvolvimento de novos produtos e para oferecer
 
-soluções integradas de maior amplitude aos clientes, visa obter benefícios decorrentes das sinergias existentes entre as empresas do grupo, como a redução de custos e elevação de receitas. 48. Cumpre destacar que, independentemente da formalização de um consórcio, trata- se de grupo econômico formado entre empresas sediadas no Brasil e no exterior, que atuam sob controle comum. 49. Assim, no que se refere às operações realizadas entre a consulente e as empresas do grupo sediadas no exterior, cabe observar o disposto na legislação que trata das regras de preços de transferência. 50. Até 31 de dezembro de 2023, encontrava-se vigente a Lei nº 9.430, de 27 de dezembro de 1996, dispondo:
+soluções integradas de maior amplitude aos clientes, visa obter benefícios decorrentes das sinergias existentes entre as empresas do grupo, como a redução de custos e elevação de receitas. 48. Cumpre destacar que, independentemente da formalização de um consórcio, trata-se de grupo econômico formado entre empresas sediadas no Brasil e no exterior, que atuam sob controle comum. 49. Assim, no que se refere às operações realizadas entre a consulente e as empresas do grupo sediadas no exterior, cabe observar o disposto na legislação que trata das regras de preços de transferência. 50. Até 31 de dezembro de 2023, encontrava-se vigente a Lei nº 9.430, de 27 de dezembro de 1996, dispondo:
 
 **Art. 18.** Os custos, despesas e encargos relativos a bens, serviços e direitos,
 

@@ -19,9 +19,9 @@ LEI Nº 2186 de 05/04/1993
 
 ALTERA a Lei nº 1923, de 04 de outubro de 1989.
 
-**Art. 1º** - Fica estabelecido em Cr$ 3.500.000,00 (Três Milhões e Quinhentos Mil Cruzeiros), o valor da pensão especial concedi-da ao Pe. RAIMUNDO NONATO PINHEIRO, através da Lei nº 1.923, de 04 de outubro de 1989.
+**Art. 1º** - Fica estabelecido em Cr$ 3.500.000,00 (Três Milhões e Quinhentos Mil Cruzeiros), o valor da pensão especial concedida ao Pe. RAIMUNDO NONATO PINHEIRO, através da Lei nº 1.923, de 04 de outubro de 1989.
 
-**Art. 2º** - A pensão de que trata esta Lei será automati-camente reajustada na mesma data e no mesmo percentual de reajuste dos benefícios concedidos aos pensionistas do Estado. MLMF:.
+**Art. 2º** - A pensão de que trata esta Lei será automaticamente reajustada na mesma data e no mesmo percentual de reajuste dos benefícios concedidos aos pensionistas do Estado. MLMF:.
 
 **Art. 3º** - Revogam-se as disposições em contrário.
 

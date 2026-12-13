@@ -17,7 +17,7 @@ GOVÊR NO DA PARAIBA
 
 LEI N. 0 5. 293 , de 17 de julho de 19 90
 
-Reconh ece de Utilida de Públic a a Asso- ciação Rural Comun itária da Comuni dade de Laje da Onça de Tavare s-PB. (ARCLON).
+Reconh ece de Utilida de Públic a a Associação Rural Comun itária da Comuni dade de Laje da Onça de Tavare s-PB. (ARCLON).
 
 O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -27,7 +27,7 @@ O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 **Art. 30** - Esta Lei entrar á em vigor na data da sua publica ção.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 17 de julho de 1990; 1020 da Proclam ação da Repúbl ica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de julho de 1990; 1020 da Proclam ação da Repúbl ica.
 
 1- TARC!S IO DE MIRANDA BURITY GOVERNADOR
 

@@ -57,7 +57,7 @@ I – produto alimentício;
 
 II – a reprodução em papel, madeira, tecido e outras matérias-primas de produtos industrializados, bem como a mera reprodução de desenhos de terceiros ou protegidos por direitos autorais;
 
-III – a pintura enquanto matéria-prima, exceto quando for técnica principal e enquadrar- se no inciso II do caput.
+III – a pintura enquanto matéria-prima, exceto quando for técnica principal e enquadrar-se no inciso II do caput.
 
 **Art. 5º** O artesanato amazonense, desde que atendidos os critérios definidos nos artigos 3º e 4º desta Lei, será assim classificado para fins de regularização:
 

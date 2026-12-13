@@ -37,7 +37,7 @@ IV - outros recursos que, especificamente de qualquer ori gem, lhe forem destina
 
 **Art. 3o** - Compete à Secretaria de Estado da Agricultura e Retorma Agraria - SEAGRI, prestar suporte técnico e administrativo ao Fundo Emer gencial Agropecuário do Estado de Rondônia -FEARO, sendo também responsá vel pela gestão de seus recursos.
 
-**Art. 4o** - Os recursos do Fundo Emergencial Agropecuário do Estado de Rondônia - FEARO, serão aplicados na cobertura de despesas emer- genciais, com eventos relacionados a atividades sazonais ou outros que possam trazer prejuízos ao Estado, se providências imediatas não forem tomadas ou prejudicadas em função de limitações inerentes aos trâmites normais da administração pública, princi palmente as relacionadas ao aspecto orçamentário e financeiro.
+**Art. 4o** - Os recursos do Fundo Emergencial Agropecuário do Estado de Rondônia - FEARO, serão aplicados na cobertura de despesas emergenciais, com eventos relacionados a atividades sazonais ou outros que possam trazer prejuízos ao Estado, se providências imediatas não forem tomadas ou prejudicadas em função de limitações inerentes aos trâmites normais da administração pública, princi palmente as relacionadas ao aspecto orçamentário e financeiro.
 
 **Parágrafo único** - As despesas de que trata este artigo refe rem-se a:
 

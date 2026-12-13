@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROC. Nº 0242/23 \r\nP
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/49767"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2025/49767/lcl1035.pdf"
 sha256_fonte: "25239f96196d277f6fcee94d977cc66c9d440dd7f1c0478798b16b4ab1cf8877"
-sha256_texto: "a72286fb53cd30dbf208bbccefd13aa5ee4d222ea98f5d987669b94acbdddb22"
+sha256_texto: "1a45b8f8b270410d10313131604f7c63938196158139454e54be8ef116819ff8"
 baixado_em: "2026-10-28"
 ---
 
@@ -21,7 +21,7 @@ PROC. Nº 0242/23 PLCL Nº 004/23
 
 LEI COMPLEMENTAR Nº 1.035, DE 23 DE JANEIRO DE 2025.
 
-Inclui art. 89-A na Lei Complementar nº 12, de 7 de janeiro de 1975 – que institui Posturas para o Município de Porto Alegre e dá outras providências –, excepcionando bares e estabelecimentos similares, bem como festas, shows e espetáculos, que não sejam considerados como entretenimento noturno, do disposto nos arts. 89 e 90 daquela Lei Complementar e permitindo a realização de apresentações musicais ao vivo após a meia- noite, desde que atendidas as disposições que especifica.
+Inclui art. 89-A na Lei Complementar nº 12, de 7 de janeiro de 1975 – que institui Posturas para o Município de Porto Alegre e dá outras providências –, excepcionando bares e estabelecimentos similares, bem como festas, shows e espetáculos, que não sejam considerados como entretenimento noturno, do disposto nos arts. 89 e 90 daquela Lei Complementar e permitindo a realização de apresentações musicais ao vivo após a meia-noite, desde que atendidas as disposições que especifica.
 
 A PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE Faço saber, no uso das atribuições que me obrigam os §§ 3º e 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal aprovou e eu promulgo a Lei Complementar nº 1.035, de 23 de janeiro de 2025, como segue:
 

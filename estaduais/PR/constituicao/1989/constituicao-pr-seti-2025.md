@@ -414,7 +414,7 @@ decreto interventivo, para bem e lealmente desempenhar as funções de seu encar
 
 **§ 4º.** O interventor prestará contas de sua administração à Câmara Municipal e ao Tribunal de Contas, nas mesmas condições estabelecidas para o Prefeito Municipal.
 
-**§ 5º.** No caso do inciso IV deste artigo, dispensada a apreciação pela Assembléia Legislativa, o decreto limitar- se-á a suspender a execução do ato impugnado, se essa medida bastar ao restabelecimento da normalidade.
+**§ 5º.** No caso do inciso IV deste artigo, dispensada a apreciação pela Assembléia Legislativa, o decreto limitar-se-á a suspender a execução do ato impugnado, se essa medida bastar ao restabelecimento da normalidade.
 
 **§ 6º.** Cessados os motivos da intervenção, as autoridades afastadas de seus cargos a esses retornarão, salvo impedimento legal.
 
@@ -422,7 +422,7 @@ decreto interventivo, para bem e lealmente desempenhar as funções de seu encar
 
 **Art. 21.** O Estado instituirá, mediante lei complementar, regiões metropolitanas, aglomerações urbanas e microrregiões, constituídas por agrupamentos de Municípios limítrofes, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum, assegurando-se a participação dos Municípios envolvidos e da sociedade civil organizada na gestão regional. (vide Lei Complementar 81 de 17/06/1998) (vide Lei Complementar 81 de 17/06/1998) (vide Lei Complementar 81 de 17/06/1998) (vide Lei Complementar 81 de 17/06/1998) (vide Lei Complementar 81 de 17/06/1998) (vide Lei Complementar 81 de 17/06/1998) (vide Lei Complementar 81 de 17/06/1998) (vide Lei Complementar 81 de 17/06/1998) (vide Lei Complementar 81 de 17/06/1998) (vide Lei Complementar 83 de 17/07/1998) (vide Lei Complementar 83 de 17/07/1998) (vide Lei Complementar 83 de 17/07/1998) (vide Lei Complementar 111 de 11/08/2005)
 
-**Art. 22.** O planejamento das regiões metropolitanas, aglomerações urbanas e microrregiões deverá adequar- se às diretrizes de desenvolvimento do Estado.
+**Art. 22.** O planejamento das regiões metropolitanas, aglomerações urbanas e microrregiões deverá adequar-se às diretrizes de desenvolvimento do Estado.
 
 **Art. 23.** É facultada a criação, mediante lei, de órgãos ou entidades de apoio técnico de âmbito regional, para organizar, planejar e executar as funções públicas de interesse comum.
 
@@ -480,7 +480,7 @@ b) quando o aproveitamento do potencial de abastecimento constante da alínea an
 
 c) os recursos da compensação deverão ser aplicados pelos Municípios, em programas de urbanização, de desenvolvimento social e de preservação do meio ambiente. (Incluído pela Emenda Constitucional 28 de 31/08/2010)
 
-**§ 2º** A compensação tratada no parágrafo primeiro não dependerá de lei complementar e terá eficácia imedi- ata. (Incluído pela Emenda Constitucional 28 de 31/08/2010)
+**§ 2º** A compensação tratada no parágrafo primeiro não dependerá de lei complementar e terá eficácia imediata. (Incluído pela Emenda Constitucional 28 de 31/08/2010)
 
 ### TÍTULO II DA ADMINISTRAÇÃO PÚBLICA
 
@@ -616,7 +616,7 @@ lei federal, sem prejuízo da ação penal cabível. (Redação dada pela Emenda
 
 **§ 6º.** As pessoas jurídicas de direito público e as de direito privado prestadoras de serviços públicos responderão pelos danos que seus agentes, nessa qualidade, causarem a terceiros, assegurado o direito de regresso contra o responsável nos casos de dolo ou culpa. (vide Lei Complementar 109 de 16/06/2005)
 
-**§ 7º.** Os vencimentos dos servidores estaduais devem ser pagos até o último dia do mês vencido, corrigindo- se os seus valores, se tal prazo for ultrapassado. (vide ADIN 175)
+**§ 7º.** Os vencimentos dos servidores estaduais devem ser pagos até o último dia do mês vencido, corrigindo-se os seus valores, se tal prazo for ultrapassado. (vide ADIN 175)
 
 **§ 8º.** A sonegação e o fornecimento incompleto ou incorreto ou a demora na prestação de informações públicas importam em responsabilidade, punível na forma da lei.
 
@@ -758,7 +758,7 @@ X - gozo de férias anuais remuneradas com, pelo menos, um terço a mais do que 
 
 XI - licença à gestante, sem prejuízo do emprego e dos vencimentos e com a duração de cento e vinte dias;
 
-XI - licença à gestante, sem prejuízo do cargo ou emprego e dos vencimentos ou subsídios, com a duração de cento e vinte dias; (Redação dada pela Emenda Constitucional 7 de 24/04/2000) (vide Lei 16176 de 14/07/2009) (vide ADI 7.528) O STF, julgou o pedido parcialmente procedente para: i) declarar a nulidade parcial, sem redução do texto, do inciso XI do art. 34 e o § 4º do inciso III do art.60 da Constituição do Estado,bem como do art. 1º, caput, e parágrafo único da Lei estadual nº 16.176/2009 e dos incisos V e VI do art. 393 do Decreto estadual nº 7.339/2010 e, assim, garantir ao pai solo, biológico ou adotante, o mesmo período de afastamento concedido para a licença- maternidade no respectivo regime; e ii) reconhecer o direito das servidoras temporárias e das comissionadas ao gozo da licença-maternidade de acordo com os respectivos regimes jurídicos.
+XI - licença à gestante, sem prejuízo do cargo ou emprego e dos vencimentos ou subsídios, com a duração de cento e vinte dias; (Redação dada pela Emenda Constitucional 7 de 24/04/2000) (vide Lei 16176 de 14/07/2009) (vide ADI 7.528) O STF, julgou o pedido parcialmente procedente para: i) declarar a nulidade parcial, sem redução do texto, do inciso XI do art. 34 e o § 4º do inciso III do art.60 da Constituição do Estado,bem como do art. 1º, caput, e parágrafo único da Lei estadual nº 16.176/2009 e dos incisos V e VI do art. 393 do Decreto estadual nº 7.339/2010 e, assim, garantir ao pai solo, biológico ou adotante, o mesmo período de afastamento concedido para a licença-maternidade no respectivo regime; e ii) reconhecer o direito das servidoras temporárias e das comissionadas ao gozo da licença-maternidade de acordo com os respectivos regimes jurídicos.
 
 XII - licença-paternidade, nos termos fixados em lei;
 
@@ -900,7 +900,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **§ 10.** A lei não poderá estabelecer qualquer forma de contagem de tempo de contribuição fictício. (Incluído pela Emenda Constitucional 7 de 24/04/2000)
 
-**§ 10.** Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis previsto na Constituição Federal, é vedada a percepção de mais de uma aposentadoria à conta de regime próprio de previdência social, aplicando- se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional 45 de 04/12/2019)
+**§ 10.** Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis previsto na Constituição Federal, é vedada a percepção de mais de uma aposentadoria à conta de regime próprio de previdência social, aplicando-se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social. (Redação dada pela Emenda Constitucional 45 de 04/12/2019)
 
 **§ 11.** Aplica-se o limite fixado no art. 27, XI desta Constituição à soma total dos proventos da inatividade, inclusive quando decorrentes da acumulação de cargos ou empregos públicos, bem como de outras atividades sujeitas a contribuição para o regime geral de previdência social, e ao montante resultante da adição de proventos de inatividade com remuneração de cargo acumulável na forma desta Constituição, cargo em comissão declarado em lei de livre nomeação e exoneração, e de cargo eletivo. (Incluído pela Emenda Constitucional 7 de 24/04/2000)
 
@@ -1006,7 +1006,7 @@ Ministério Público, do Tribunal de contas, os serventuários da justiça e os 
 
 **§ 4º.** A contribuição social do estado e a dos seus servidores para o sistema de previdência e assistência serão devidas na forma e percentual fixados em lei.
 
-**§ 4º.** A inscrição ao órgão de previdência e assistência dos servidores de que trata o § 1° é obrigatória, sendo a contribuição social do Estado e de seus servidores devidas na forma e percentual fixados em lei, separando- se as contribuições para a previdência e para a assistência. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
+**§ 4º.** A inscrição ao órgão de previdência e assistência dos servidores de que trata o § 1° é obrigatória, sendo a contribuição social do Estado e de seus servidores devidas na forma e percentual fixados em lei, separando-se as contribuições para a previdência e para a assistência. (Redação dada pela Emenda Constitucional 7 de 24/04/2000)
 
 **Art. 43.** É vedada a cessão de servidores públicos da administração direta ou indireta do Estado a empresas ou entidades públicas ou privadas, salvo a órgãos do mesmo poder, comprovada a necessidade, ou para o exercício de função de confiança, nos termos da lei. (vide Lei 9198 de 18/01/1990)
 
@@ -1100,7 +1100,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **§ 9º** do artigo 44, ambos da Constituição Federal. (Redação dada pela Emenda Constitucional 30 de 22/05/2012)
 
-**§ 16.** A partir da implantação da remuneração dos militares estaduais na forma do § 15 deste artigo, exigir- se-á, para o preenchimento do cargo, na Polícia Militar do Paraná, além de outras condições definidas em lei, curso de nível superior para ingresso como Soldado de Segunda Classe e curso de Direito para ingresso na carreira de Oficial do Quadro de Oficiais Policiais-Militares e curso de Engenharia para ingresso no Quadro de Oficiais Bombeiros-Militares. (Incluído pela Emenda Constitucional 29 de 20/10/2010) (Revogado pela Emenda Constitucional 30 de 22/05/2012)
+**§ 16.** A partir da implantação da remuneração dos militares estaduais na forma do § 15 deste artigo, exigir-se-á, para o preenchimento do cargo, na Polícia Militar do Paraná, além de outras condições definidas em lei, curso de nível superior para ingresso como Soldado de Segunda Classe e curso de Direito para ingresso na carreira de Oficial do Quadro de Oficiais Policiais-Militares e curso de Engenharia para ingresso no Quadro de Oficiais Bombeiros-Militares. (Incluído pela Emenda Constitucional 29 de 20/10/2010) (Revogado pela Emenda Constitucional 30 de 22/05/2012)
 
 #### CAPÍTULO IV DA SEGURANÇA PÚBLICA
 
@@ -2606,7 +2606,7 @@ X - participar em organismos estatais de defesa do meio ambiente, do trabalhador
 
 XI - receber petições, reclamações, representações ou queixas de qualquer pessoa por desrespeito aos direitos assegurados na Constituição Federal e nesta, promovendo as medidas necessárias à sua garantia;
 
-XII - exercer outras funções que lhe forem conferidas, desde que compatíveis com as suas finalidades, sendo- lhe vedada a representação judicial e a consultoria jurídica de entidades públicas.
+XII - exercer outras funções que lhe forem conferidas, desde que compatíveis com as suas finalidades, sendo-lhe vedada a representação judicial e a consultoria jurídica de entidades públicas.
 
 **Parágrafo único.** A legitimação do Ministério Público para as ações civis previstas neste artigo não impede a de terceiros, nas mesmas hipóteses, segundo o disposto na Constituição Federal e na lei.
 
@@ -2788,7 +2788,7 @@ III - o orçamento de investimento das empresas públicas e daquelas em que o Es
 
 Lei de Diretrizes Orçamentárias. (Incluído pela Emenda Constitucional 8 de 14/03/2001)
 
-**§ 11.** Os recursos, a que se referem o art. 136, serão repassados, com base na receita, em duodécimos e ser- lhe-á entregue até o dia 20 de cada mês, corrigidas as parcelas na mesma proporção do excesso de arrecadação. (Incluído pela Emenda Constitucional 8 de 14/03/2001)
+**§ 11.** Os recursos, a que se referem o art. 136, serão repassados, com base na receita, em duodécimos e ser-lhe-á entregue até o dia 20 de cada mês, corrigidas as parcelas na mesma proporção do excesso de arrecadação. (Incluído pela Emenda Constitucional 8 de 14/03/2001)
 
 **Art. 134.** Os projetos de lei relativos ao plano plurianual, às diretrizes orçamentárias, ao orçamento anual e aos créditos adicionais serão apreciados pela Assembléia Legislativa. (vide Lei 12214 de 10/07/1998) (vide Lei 12605 de 06/07/1999) (vide Lei 12895 de 06/07/2000) (vide Lei 13235 de 25/07/2001) (vide Lei 13727 de 15/07/2002) (vide Lei 14468 de 21/07/2004) (vide Lei 14783 de 14/07/2005) (vide Lei 15226 de 25/07/2006) (vide Lei 15609 de 22/08/2007) (vide Lei 15917 de 12/08/2008) (vide Lei 16193 de 30/07/2009) (vide Lei 16889 de 02/08/2011)
 
@@ -3264,9 +3264,9 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 VI - organização do sistema estadual de ensino; (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
 
-VIII - assistência técnica e financeira aos Municípios para o desenvolvimento do ensino fundamental, pré- escolar e de educação especial;
+VIII - assistência técnica e financeira aos Municípios para o desenvolvimento do ensino fundamental, pré-escolar e de educação especial;
 
-VII - assistência técnica e financeira aos Municípios para o desenvolvimento do ensino fundamental, pré- escolar e de educação especial; (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
+VII - assistência técnica e financeira aos Municípios para o desenvolvimento do ensino fundamental, pré-escolar e de educação especial; (Renumerado pela Emenda Constitucional 7 de 24/04/2000)
 
 IX - atendimento ao educando, no ensino pré-escolar, fundamental, médio e de educação especial, através de programas suplementares e material didático-escolar, transporte, alimentação e assistência à saúde, sem ônus para o orçamento da educação;
 
@@ -3952,7 +3952,7 @@ https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=iniciarProce
 
 **Art. 31.** Ficam revogados, a partir da promulgação desta Constituição, todos os dispositivos legais que atribuam ou deleguem a órgãos do Poder Executivo competência assinalada pela Constituição à Assembléia Legislativa.
 
-**Art. 32.** O Estado, em colaboração com o Município e a comunidade de Palmeira e sob a coordenação da Secretaria de Estado da Cultura, reconstituirá, dentro de dois anos da promulgação desta Constituição, parte da Colônia Cecília, fundada nesse Município, no século XIX, para a preservação de seus caracteres histórico- culturais.
+**Art. 32.** O Estado, em colaboração com o Município e a comunidade de Palmeira e sob a coordenação da Secretaria de Estado da Cultura, reconstituirá, dentro de dois anos da promulgação desta Constituição, parte da Colônia Cecília, fundada nesse Município, no século XIX, para a preservação de seus caracteres histórico-culturais.
 
 **Art. 33.** O disposto no art. 125, § 3°, I, desta Constituição não se aplica aos atuais procuradores do Estado.
 

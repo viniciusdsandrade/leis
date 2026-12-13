@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/9651"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2006/9651/9651_texto_integral.pdf"
 sha256_fonte: "3c42f5c58c49ec418d4039f15d07b5eed480b99992379c2052c5697a67a66b14"
-sha256_texto: "7fb91b62a9e7b12dd0328424d2320d533b52af52ae2fd7d105f91b1cfcb3e355"
+sha256_texto: "d4437fa19d65a0ac73995b9e48cb3f740b53cb7c6dc2ca55e76db886b3c75f4e"
 baixado_em: "2026-10-22"
 ---
 
@@ -33,7 +33,7 @@ III – 700 (setecentas) funções de Professor Substituto.
 
 **Parágrafo único** - Na vacância, as funções criadas por esta Lei serão automaticamente extintas.
 
-**Art. 2º** - A contratação do pessoal a que se refere esta lei será precedida de processo seletivo simplificado sujeito a ampla divulgação, inclusive através do Diário Oficial do Município, e dar- se-á pelo Regime de Consolidação das Leis do Trabalho - CLT, por prazo improrrogável e coincidente com o ano letivo de 2007, para atender à necessidade temporária de excepcional interesse público, nos termos do inciso IX do artigo 37 da Constituição Federal.
+**Art. 2º** - A contratação do pessoal a que se refere esta lei será precedida de processo seletivo simplificado sujeito a ampla divulgação, inclusive através do Diário Oficial do Município, e dar-se-á pelo Regime de Consolidação das Leis do Trabalho - CLT, por prazo improrrogável e coincidente com o ano letivo de 2007, para atender à necessidade temporária de excepcional interesse público, nos termos do inciso IX do artigo 37 da Constituição Federal.
 
 **Art. 3º** - A remuneração mensal dos profissionais de que trata esta Lei será a seguinte:
 

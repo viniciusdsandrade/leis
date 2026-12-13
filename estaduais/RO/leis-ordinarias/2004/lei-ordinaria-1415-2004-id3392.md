@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
-LEI N° 1415, DE 18 DE NOVEMBRO DE 2004. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Proje- to de Lei que Modifica dispositivo da Lei n° 1265. de 8 de dezembro de 2003" A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia. Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual. promulgo a seguinte Lei:
+LEI N° 1415, DE 18 DE NOVEMBRO DE 2004. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que Modifica dispositivo da Lei n° 1265. de 8 de dezembro de 2003" A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia. Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual. promulgo a seguinte Lei:
 
 **Art. 1°.** O inciso XI do artigo 3°, da Lei n° 1265, de 8 de dezembro de 2003, passa a vigorar com a redação a seguir: "Art. 3°...
 

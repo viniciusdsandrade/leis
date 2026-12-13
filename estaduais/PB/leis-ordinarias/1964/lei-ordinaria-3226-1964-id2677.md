@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.226 , de 3 de de 19 64 dezembro Reconhece de utilidade públi- ca e concede subvenção.
+LEI N.° 3.226 , de 3 de de 19 64 dezembro Reconhece de utilidade pública e concede subvenção.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Fica, igualmente, o Govêrno do Estado autoriza - do a abrir o crédito necessário para cumprimento desta Lei.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua publica- çao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 dezembro de de 1964; ano 769 da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 dezembro de de 1964; ano 769 da Proclamação da República.
 
 PUBLICADO NO D. OFICIAL DESTA DATA 12 / 1264 5\_1 Em\_ Ress

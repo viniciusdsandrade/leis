@@ -269,7 +269,7 @@ II - qualidade do trabalho executado; III avaliação pelo usuário do serviço 
 
 IV - obj etividade dos processos, procedimentos e instrumentos de avaliação.
 
-§ 1o A SER, ouvidas as sugestões das chefias técnico- operacionais, estabelecerá e fará publicar, anualmente, um plano de metas globais a serem alcançadas pelos vários órgãos de sua estrutura funcional, a partir do qual serão traçadas as estratégias de ação e as metas operacionais.
+§ 1o A SER, ouvidas as sugestões das chefias técnico-operacionais, estabelecerá e fará publicar, anualmente, um plano de metas globais a serem alcançadas pelos vários órgãos de sua estrutura funcional, a partir do qual serão traçadas as estratégias de ação e as metas operacionais.
 
 **§ 2°** As chefias imediatas, tomando como referencial as metas operacionais, individualmente e de forma acordada, constituirão plano de trabalho do Servidor Fiscal Tributário, parâmetro para sua contribuição para o alcance das metas globais e para a avaliação do seu desempenho, sendo objeto de acompanhamento permanente, com o fim de aj ustá-las à dinâmica organizacional e à superveniência de fatos e acontecimentos que exijam sua redefinição e de propiciar ao servidor contrapartida acerca do seu desempenho em relação à efetiva execução dos planos referidos.
 
@@ -343,7 +343,7 @@ administrativa e financeira, a .ser gerida nos tennos de seu regimento a ser apr
 
 ###### Subseção IV Da Remoção
 
-**Art. 32.** Remoção é o deslocamento do Servidor Fiscal Tributário de uma para outra unidade administrativa da SER, e dar- se-á:
+**Art. 32.** Remoção é o deslocamento do Servidor Fiscal Tributário de uma para outra unidade administrativa da SER, e dar-se-á:
 
 I -a pedido, a critério da Administração Tributária;
 
@@ -555,27 +555,27 @@ LEI Nn 8 .427 DE 10.12.2007 Ca rgos de Provimento em Comissão e Funções Grati
 
 Cargo Tempo Unidade
 
-Curso de pós- graduação de 360 h, Coordenador 5 AFTE no mínimo, em área- fim Assessor de Curso de pós- Assessoria Política e graduação de 360 h, 3 AFTE Técnica Tributária Normatização no mínimo, em área- Tributária fim Curso de pós- graduação de 3 60 h, Assessor 3 AFTE no mínimo, em área- fim Curso de Inteligência Fiscal e Assessoria Curso de pós- Técnica de Coordenador 5 AFTE graduação de 360 h, Inteligência Fiscal no mínimo, em área- fim Curso de Inteligência Fiscal e Assessor Curso de pós- AFTEe
+Curso de pós-graduação de 360 h, Coordenador 5 AFTE no mínimo, em área-fim Assessor de Curso de pós- Assessoria Política e graduação de 360 h, 3 AFTE Técnica Tributária Normatização no mínimo, em área- Tributária fim Curso de pós-graduação de 3 60 h, Assessor 3 AFTE no mínimo, em área-fim Curso de Inteligência Fiscal e Assessoria Curso de pós- Técnica de Coordenador 5 AFTE graduação de 360 h, Inteligência Fiscal no mínimo, em área-fim Curso de Inteligência Fiscal e Assessor Curso de pós- AFTEe
 
-Técnico graduação de 360 h, AFMT no mínimo, em área- fim
+Técnico graduação de 360 h, AFMT no mínimo, em área-fim
 
 .,
 
-Cargo Tempo Unidade Exigências Cargo Curso de Inteligência Fiscal e Curso de pós- AFTEe Agente 3 graduação de 360 h, AFMT no mínimo, em área- fim Curso de pós- graduação de 360 h, Coordenador 10 AFTE no mínimo, em área- Corregedoria fim Fiscal' Curso de pós- Corregedor graduação de 360 h, AFTEe
+Cargo Tempo Unidade Exigências Cargo Curso de Inteligência Fiscal e Curso de pós- AFTEe Agente 3 graduação de 360 h, AFMT no mínimo, em área-fim Curso de pós-graduação de 360 h, Coordenador 10 AFTE no mínimo, em área- Corregedoria fim Fiscal' Curso de pós- Corregedor graduação de 360 h, AFTEe
 
 Fiscal no mínimo, em área- AFMT fim Assessoria Curso de pós- Técnica do Assessor graduação de 360 h, Secretário 5 AFTE Técnico no mínimo, em área- Executivo fim
 
-Estar em Exercício na fiscalização de Estabelecimento, no Executiva de mínimo 3 anos, e Gerente 5 AFTE Fiscalização Curso de pós- graduação de 3 60 h, no m ínimo, em área- fim
+Estar em Exercício na fiscalização de Estabelecimento, no Executiva de mínimo 3 anos, e Gerente 5 AFTE Fiscalização Curso de pós-graduação de 3 60 h, no m ínimo, em área-fim
 
-I Cargo Tempo Unidade Exigências Cargo (função) (anos) Estar em exercício na fiscalização de Estabelecimento, no Operacional de mínimo 3 anos, e Fiscalização de Gerente 5 AFTE Curso de pós- Estabelecimento graduação de 360 h, no mínimo, em área- I fim Estar em Exercício na fiscalização de Estabelecimento, no Núcleo de Fiscalização mínimo 3 anos, e Chefe 5 AFTE Curso de pós- Especial graduação de 360 h, I no mínimo, em área- fim
+I Cargo Tempo Unidade Exigências Cargo (função) (anos) Estar em exercício na fiscalização de Estabelecimento, no Operacional de mínimo 3 anos, e Fiscalização de Gerente 5 AFTE Curso de pós- Estabelecimento graduação de 360 h, no mínimo, em área- I fim Estar em Exercício na fiscalização de Estabelecimento, no Núcleo de Fiscalização mínimo 3 anos, e Chefe 5 AFTE Curso de pós- Especial graduação de 360 h, I no mínimo, em área-fim
 
-Núcleo de Análise Estar em Exercício e Controle de na fiscalização de Fiscalização da Estabelecimento, no Gerência de Chefe mínimo 3 anos, e 5 AFTE Operações de I Curso de pós- Fiscalização de graduação de 360 h, I no mínimo, em área- Estabelecimento l fim Estar em Exercício na fiscalização de Núcleo de Estabelecimento, no I Fiscalização de Chefe rrúnimo 3 anos, e Transações 5 AFTE Curso de pós- Automatizadas graduação de 360 h, no mínimo, em área- fim
+Núcleo de Análise Estar em Exercício e Controle de na fiscalização de Fiscalização da Estabelecimento, no Gerência de Chefe mínimo 3 anos, e 5 AFTE Operações de I Curso de pós- Fiscalização de graduação de 360 h, I no mínimo, em área- Estabelecimento l fim Estar em Exercício na fiscalização de Núcleo de Estabelecimento, no I Fiscalização de Chefe rrúnimo 3 anos, e Transações 5 AFTE Curso de pós- Automatizadas graduação de 360 h, no mínimo, em área-fim
 
 i •
 
-Cargo Tempo Unidade E xigências Cargo i \_{função) -r (anos) I Estar em Exercício I na fiscalização de Núcleo de I Estabelecimento, no Controle e mínimo 3 anos, e Chefe 5 AFTE Qualidade de Curso de pós- Auditorias graduação de 3 60 h, no mínimo, em área- fim Estar em Exercício na fiscalização de Supervisão de I I Estabelecimento, no Segmento da Indústria I Supervisor : 5 mínimo 3 anos, e Curso de pós- AFTE I graduação de 360 h, I no mínimo, em área- I fim . I
+Cargo Tempo Unidade E xigências Cargo i \_{função) -r (anos) I Estar em Exercício I na fiscalização de Núcleo de I Estabelecimento, no Controle e mínimo 3 anos, e Chefe 5 AFTE Qualidade de Curso de pós- Auditorias graduação de 3 60 h, no mínimo, em área-fim Estar em Exercício na fiscalização de Supervisão de I I Estabelecimento, no Segmento da Indústria I Supervisor : 5 mínimo 3 anos, e Curso de pós- AFTE I graduação de 360 h, I no mínimo, em área- I fim . I
 
-Estar em Exercício na fiscalização de Supervisão do Estabelecimento, no Segmento do mínimo 3 anos, e Supervisor 5 Comércio Curso de pós- graduação de 360 h, no mínimo, em área- fim Estar em Exercício na fiscalização de Supervisão do Estabelecimento, no Segmento de mínimo 3 anos, e Supervisor 5 AFTE Serviços Curso de pós- graduação de 360 h, no mínimo, em área- fun
+Estar em Exercício na fiscalização de Supervisão do Estabelecimento, no Segmento do mínimo 3 anos, e Supervisor 5 Comércio Curso de pós-graduação de 360 h, no mínimo, em área-fim Estar em Exercício na fiscalização de Supervisão do Estabelecimento, no Segmento de mínimo 3 anos, e Supervisor 5 AFTE Serviços Curso de pós-graduação de 360 h, no mínimo, em área- fun
 
 ~------~~~~T~~~-----------r---1 l •
 
@@ -585,7 +585,7 @@ Núcleo de \_Análise i , Curso de pós- e Controle da I graduação de 3 60 h, 
 
 Curso de pós- Núcleo de Análise graduação de 360 h, e Controle do Chefe 5 AFTE no mínimo, em área- Comércio Exterior j fim ,...,. J ~
 
-Unidade !. Cargo Tempo Exigências Cargo i {função) (anos) Núcleo de l I Curso de pós- graduação de 360 h, Fiscalização de I Chefe 5 no minimo, em área- AFTE Combustível I fim Executiva de Curso de pós- Arrecadação e de ! graduação de 3 60 h, Gerente 5 AFTE Informações no mínimo, em área- Fiscais fim Curso de pós- I Operacional de I graduação de 360 h, Arrecadação Gerente I 5 AFTE I no mínimo, em área- i i fim I Curso de pós- N úcleo de grad~a~ão de 36,0 h, AFTEe Programação da · 1 Chefe 3 Arrecadação I
+Unidade !. Cargo Tempo Exigências Cargo i {função) (anos) Núcleo de l I Curso de pós-graduação de 360 h, Fiscalização de I Chefe 5 no minimo, em área- AFTE Combustível I fim Executiva de Curso de pós- Arrecadação e de ! graduação de 3 60 h, Gerente 5 AFTE Informações no mínimo, em área- Fiscais fim Curso de pós- I Operacional de I graduação de 360 h, Arrecadação Gerente I 5 AFTE I no mínimo, em área- i i fim I Curso de pós- N úcleo de grad~a~ão de 36,0 h, AFTEe Programação da · 1 Chefe 3 Arrecadação I
 
 no nun1mo, em area- AFMT
 
@@ -597,19 +597,19 @@ Crédito Tributário fim Operacional de Curso de pós- Informações !I graduaç
 
 Unida de
 
-Cargo Tempo Exigências Cargo (função) {anos) Curso de pós- Núcleo de graduação de 360 h, AFTEe Chefe 3 Declarações no mínimo, em área- AFMT fim Núcleo de Análise Curso de pós- e Planejamento de graduação de 360 h, AFTEe Chefe 3 Documentos no mínimo, em área- AFMT Fiscais Ifim Curso de pós- graduação de 360 h, no mínimo, em área- Executiva de fim e ter exercido Tributação Gerente 3 qualquer função nos AFTE órgãos j ulgadores ou nas assessonas técnicas e jurídicas da SER Curso de pós- graduação de 360 h, Operacional de no mínimo, em área- Interpretação e fim e ter exercido
+Cargo Tempo Exigências Cargo (função) {anos) Curso de pós- Núcleo de graduação de 360 h, AFTEe Chefe 3 Declarações no mínimo, em área- AFMT fim Núcleo de Análise Curso de pós- e Planejamento de graduação de 360 h, AFTEe Chefe 3 Documentos no mínimo, em área- AFMT Fiscais Ifim Curso de pós-graduação de 360 h, no mínimo, em área- Executiva de fim e ter exercido Tributação Gerente 3 qualquer função nos AFTE órgãos j ulgadores ou nas assessonas técnicas e jurídicas da SER Curso de pós-graduação de 360 h, Operacional de no mínimo, em área- Interpretação e fim e ter exercido
 
 Gerente 5 quatquer função nos AFTE Orientação Tributária órgãos julgadores ou nas assessorias l 1 1 técnicas e jurídicas l~----------~---------i\_\_\_\_\_cd=a~S=E=R~~----~----~ ~
 
 •
 
-Cargo Tempo Cargo Unidade Exigências Curso de pós- graduação de 360 h, no mínimo, em área- Operacional de fim e ter exercido Relacionamento AFTE Gerente 5 qualquer função nos com Contribuintes órgãos julgadores ou -Plantão Fiscal nas assessonas técnicas e jurídicas da SER
+Cargo Tempo Cargo Unidade Exigências Curso de pós-graduação de 360 h, no mínimo, em área- Operacional de fim e ter exercido Relacionamento AFTE Gerente 5 qualquer função nos com Contribuintes órgãos julgadores ou -Plantão Fiscal nas assessonas técnicas e jurídicas da SER
 
-Curso de pós- graduação de 360 h, no mínimo, em área- fim, ter exercido Gerente 5 qualquer função nos AFTE órgãos julgadores ou nas assessonas técnica e jurídica da SER Curso de pós- Executiva de graduação de 360 h, Julgamento de no mínimo, em área- · Processos Fiscais fu.-n e concluído Julgador estágio mínimo de 6 5 AFTE Fiscal meses na Gejup, através de prova seletiva ou ter sido Auditor ou Conselheiro Curso de pós- graduação de 360 h, Auditor 5 AFTE no mínimo, em área- fim
+Curso de pós-graduação de 360 h, no mínimo, em área-fim, ter exercido Gerente 5 qualquer função nos AFTE órgãos julgadores ou nas assessonas técnica e jurídica da SER Curso de pós- Executiva de graduação de 360 h, Julgamento de no mínimo, em área- · Processos Fiscais fu.-n e concluído Julgador estágio mínimo de 6 5 AFTE Fiscal meses na Gejup, através de prova seletiva ou ter sido Auditor ou Conselheiro Curso de pós-graduação de 360 h, Auditor 5 AFTE no mínimo, em área-fim
 
 C argo Tempo Cargo Unidade Exigências \ (função) (an os) l I Curso de pós- I graduação de 360 h, no mínimo, em área- Presidente 5 AFTE fim e ter exercido o I I mandato de Conselheiro Conselho de Curso de pós- ··Recursos Fiscais graduação de 360 h, no mínimo, em área- Conselheiros 5 fim, ter sido Auditor AFTE ou Julgador por três anos ou ter sido ,., .. . . Conselheiro .'-. . ..,.,::·: (; .~ .....,; . :·"::";! "~'""~:· ':": ~:· ~ ~·;::·' r"!~~~ '~- • .!. •' ' .: . . ;j
 
-Curso de pós- graduação de 360 h, Gerência Regional Gerente 5 AFTE no mínimo, em área- fim Sub-gerência Curso de pós- Regional de graduação de 360 h, AFTEe \_F iscalização de Mercadorias em Subgerente
+Curso de pós-graduação de 360 h, Gerência Regional Gerente 5 AFTE no mínimo, em área-fim Sub-gerência Curso de pós- Regional de graduação de 360 h, AFTEe \_F iscalização de Mercadorias em Subgerente
 
 l no mínimo, em área- AFMT Trânsito I I 'I fim
 
@@ -617,9 +617,9 @@ II Curso de pós- Sub-gerência graduação de 360 h, Regional de no mínimo, em
 
 Unidade
 
-Cargo Tempo Exigências Cargo r-----------+-~(\_fu\_n~s:ã\_ol\_+~(:a~n~o~~~·-------------~----~ Curso de pós- graduação de 360 h, AFTEe Coletorias Coletor 3 no mínimo, em área- AFMT r------------~.----------4----~~fi~tm=-------------+-----~ I
+Cargo Tempo Exigências Cargo r-----------+-~(\_fu\_n~s:ã\_ol\_+~(:a~n~o~~~·-------------~----~ Curso de pós-graduação de 360 h, AFTEe Coletorias Coletor 3 no mínimo, em área- AFMT r------------~.----------4----~~fi~tm=-------------+-----~ I
 
-I Curso de pós- graduação de 3 60 h, no mínimo, em área- Supervisor Fiscal : Supervisor l 3 fim e estar em exercício na função AFTEe AFMT específica (trânsito ou estabelecimento} I Supervisor de Curso de pós- Centro de graduação de 360 h, AFTEe Operações e I Supervisor 3 no mínimo, em área- AFMT I Prestações I I fim
+I Curso de pós-graduação de 3 60 h, no mínimo, em área- Supervisor Fiscal : Supervisor l 3 fim e estar em exercício na função AFTEe AFMT específica (trânsito ou estabelecimento} I Supervisor de Curso de pós- Centro de graduação de 360 h, AFTEe Operações e I Supervisor 3 no mínimo, em área- AFMT I Prestações I I fim
 
 ## ANEXO IV
 

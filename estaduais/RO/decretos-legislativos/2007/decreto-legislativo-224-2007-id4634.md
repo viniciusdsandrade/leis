@@ -25,9 +25,9 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta:
 
 Faço saber que a Assembléia Legislativa decretou, nos termos "g" do inciso I do
 
-**Art. 166** do Regimento Interno, em conformidade com a alínea "e" do inciso XXIV do Art. 29 da Constituição Estadual, e eu, Neodi Carlos, Presidente, promulgo o seguinte Decreto Legis- lativo:
+**Art. 166** do Regimento Interno, em conformidade com a alínea "e" do inciso XXIV do Art. 29 da Constituição Estadual, e eu, Neodi Carlos, Presidente, promulgo o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica aprovado o nome do Senhor ANTÔNIO FRANCELINO DOS SAN- TOS, para ocupar o cargo de Defensor Público-Geral.
+**Art. 1°.** Fica aprovado o nome do Senhor ANTÔNIO FRANCELINO DOS SANTOS, para ocupar o cargo de Defensor Público-Geral.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

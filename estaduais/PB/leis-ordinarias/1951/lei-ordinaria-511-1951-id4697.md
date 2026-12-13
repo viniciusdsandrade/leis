@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 511, de 26 de Janeiro de 19 51. Autoriza o, Govêrno do Estado a abrir o credito especi- al de $ 12.000,00, para os fins que especifica.
+LEI N. 511, de 26 de Janeiro de 19 51. Autoriza o, Govêrno do Estado a abrir o credito especial de $ 12.000,00, para os fins que especifica.
 
-O Governador do Estado da Paraíba, FAÇO saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei : • Art. 19 - Fica o Governador do Estado au- torizado a abrir o crédito especial da quantia de doze mil cruzeiros (@$ 12.000,00 ), destinado ao pagamento, no exer cício de 1950, dos vencimentos atribuidos aos Depositários Públicos das comarcas de João Pessoa e Campina Grande, pe- la Lei n° 288, de 23 de dezembro de 1948.
+O Governador do Estado da Paraíba, FAÇO saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei : • Art. 19 - Fica o Governador do Estado autorizado a abrir o crédito especial da quantia de doze mil cruzeiros (@$ 12.000,00 ), destinado ao pagamento, no exer cício de 1950, dos vencimentos atribuidos aos Depositários Públicos das comarcas de João Pessoa e Campina Grande, pela Lei n° 288, de 23 de dezembro de 1948.
 
 **Art. 20** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de Janeiro de 1951; 630 da Proclamação da República. Hari Fase
 

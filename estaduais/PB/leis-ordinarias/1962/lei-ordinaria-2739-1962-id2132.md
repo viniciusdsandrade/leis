@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.739 , de 2 de de 1962 Janeiro Autoriza a abertura de cré dito especial para fins que espe- cifica.
+LEI N. 2.739 , de 2 de de 1962 Janeiro Autoriza a abertura de cré dito especial para fins que especifica.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
@@ -39,13 +39,13 @@ GOVÊRNO DA PARAÍBA - 2- NOME DA ESCOLA
 
 AUXILIO Escola Comercial "Prof. Clóvis Limaồi. Cuité Cr$24.000,00 Escola Comercial "5 de Agôsto".. Picui
 
-"Lauro Montenegro" Alagoinha 24.000,00 G$30.000,00 .. .... Escola Comercial "Taba- jara". Alagôa Nova
+"Lauro Montenegro" Alagoinha 24.000,00 G$30.000,00 .. .... Escola Comercial "Tabajara". Alagôa Nova
 
 30.000,00 Escola Comercial "15 de Novembro" Pilões
 
 30,000,00 Escola Comercial "Mar - cos Barbosa" São Mamede
 
-30.000,00 Escola Comercial "Inde- pendência" Espírito Santo 24.000,00 30.000,00 Escola Comercial "Iri - neu Jofily" Remígio
+30.000,00 Escola Comercial "Independência" Espírito Santo 24.000,00 30.000,00 Escola Comercial "Iri - neu Jofily" Remígio
 
 30.000,00 Inácio "Comercial "Padre Esçola Boqueirao
 
@@ -55,4 +55,4 @@ AUXILIO Escola Comercial "Prof. Clóvis Limaồi. Cuité Cr$24.000,00 Escola Com
 
 30.000,00 G$ 336-000,00 270.000,00
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Faraíba, em João Pessoa, 2 de daneiro de 1962; 732 da Proclamaçao da Repúbli- ca.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Faraíba, em João Pessoa, 2 de daneiro de 1962; 732 da Proclamaçao da República.

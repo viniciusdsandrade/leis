@@ -197,7 +197,7 @@ Secretaria de Estado da Agricultura, Pro dução e do Desenvolvimento Econômico
 
 1901.203011015.2463 Assistência Médica 3390.9300 00 2.000,00
 
-269.000,00 Agência de Defesa Sanitária Agrosilvopas- toril do Estado de Rondônia
+269.000,00 Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia
 
 1923.041221015.2262 Remuneração de Pessoal Civil Ativo da IDARON e Encargos Sociais 3190.1100 00 1.615.000,00 3190.1300 oo 108.000,00 1.723.000,00
 

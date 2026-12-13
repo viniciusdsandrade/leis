@@ -41,7 +41,7 @@ Art .. 1º - Fica a Companhia Estadual de Habitação - CEHAP, autorizada a redu
 
 **Art. 4º** - Quando do levantamento do saldo residual do Contrato junto à Caixa Econômica, para efeito de habitação no Fundo de Compensação de Variação Salarial - FCVS, a diferença apurada em conseqüência do desconto, ora concedido, será de responsabilidade do Estado da Paraíba.
 
-**Art. 5°** - Com vistas a recuperação do seu equilíbrio econômico- financeiro, fica a Companhia Estadual de Habitação Popular - CEHAP autorizada a conceder, para os mutuários de outros Conjuntos Habitacionais que pretendam atualizar seus débitos, um desconto em suas dividas de até 303 (trinta por cento).
+**Art. 5°** - Com vistas a recuperação do seu equilíbrio econômico-financeiro, fica a Companhia Estadual de Habitação Popular - CEHAP autorizada a conceder, para os mutuários de outros Conjuntos Habitacionais que pretendam atualizar seus débitos, um desconto em suas dividas de até 303 (trinta por cento).
 
 **Art. 6º** - A presente Lei será regulamentada por decreto do Poder Executivo.
 

@@ -35,7 +35,7 @@ Palácio SenadorHélio Campos/RR, 16 de setembro de 2024
 
 (assinatura eles'âltica) ANTONIO DENARIUM Governador do Estado de Roraima
 
-:o assinadoeletronicamentepor Antonio Denarium, Governad-or do Estado de em 16/09/2024, às 19:56, confomaeArt. 5', Xlll, "b", do Decreto N' 27.971-
+:o assinadoeletronicamentepor Antonio Denarium, Governador do Estado de em 16/09/2024, às 19:56, confomaeArt. 5', Xlll, "b", do Decreto N' 27.971-
 
 A autenticidade do documento pode ser conferida no
 

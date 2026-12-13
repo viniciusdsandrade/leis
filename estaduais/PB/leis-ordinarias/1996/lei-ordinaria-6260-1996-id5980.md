@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEINº 6.260 , DE 30 DE ABRIL DE 1996
 
-Concede Título de Cidadão Paraibano ao Dr. Francisco Glauberto Be-zerra.
+Concede Título de Cidadão Paraibano ao Dr. Francisco Glauberto Bezerra.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 

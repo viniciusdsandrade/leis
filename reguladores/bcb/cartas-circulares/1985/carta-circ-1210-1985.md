@@ -606,7 +606,7 @@ a) que impliquem na utilização conjunta de recursos decorrentes de depósitos 
 
 b) em que figurem como “credor” entidades financeiras outras que não os titulares dos depósitos, porém a estes por qualquer forma vinculadas e desde que previamente apresentada a este Órgão manifestação favorável dos titulares quando se referir a recursos depositados nos termos dos item 6-1-1-2;
 
-c) que constituem renovação, com o mesmo mutuário, de compromissos de natureza financeira sujeitos a depósitos nos termos do item 6-7-1-3. 3 - As operações de empréstimos a mutuários no País sujeitam-se a pedidos de autorização prévia formulados de acordo com o disposto nas seções 6-3-1 e 6-3-2 e observando as inclusões e /ou esclarecimentos indicados nos itens a seguir. 4 - Indicar no pedido de autorização prévia o valor e a origem dos recursos a serem utilizados na concessão dos empréstimos mediante inclusão de item especifico, mencionando tratar- se de: Credor (repetir para cada participante):
+c) que constituem renovação, com o mesmo mutuário, de compromissos de natureza financeira sujeitos a depósitos nos termos do item 6-7-1-3. 3 - As operações de empréstimos a mutuários no País sujeitam-se a pedidos de autorização prévia formulados de acordo com o disposto nas seções 6-3-1 e 6-3-2 e observando as inclusões e /ou esclarecimentos indicados nos itens a seguir. 4 - Indicar no pedido de autorização prévia o valor e a origem dos recursos a serem utilizados na concessão dos empréstimos mediante inclusão de item especifico, mencionando tratar-se de: Credor (repetir para cada participante):
 
 a) novos ingressos (verificar primeiro se não são cabíveis as alíneas “d” e “e”); .................................................;
 

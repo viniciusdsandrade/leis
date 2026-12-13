@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141820
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141820/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141820"
-sha256_texto: "c56b396b18098c386cd34f574e959e24cc146c555e52377493b534ccac0fdeab"
+sha256_texto: "0ebd4ab83e482ddcdf91c05ec2a2d5f7be08f814f28e67772933dc9de2df4588"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98405, de 14 de novembro de 2024
@@ -70,7 +70,7 @@ Misturas de substâncias odoríferas e misturas (incluindo as soluções alcoól
 
 15. Para classificação nas subposições, a RGI 6 estabelece que: A classificação de mercadorias nas subposições de uma mesma posição é determinada, para efeitos legais, pelos textos dessas subposições e das Notas de subposição respectivas, bem como, mutatis mutandis, pelas Regras precedentes, entendendo-se que apenas são comparáveis subposições do mesmo nível. Na acepção da presente Regra, as Notas de Seção e de Capítulo são também aplicáveis, salvo disposições em contrário.
 
-16. O aroma natural de fumaça líquida é empregado tanto por indústrias de diversos portes quanto por restaurantes e consumidores na fabricação e no preparo de alimentos; portanto, pode- se afirmar que o produto é “do tipo” utilizado pela indústria alimentar. Sendo assim, ele se coaduna com o texto da subposição de primeiro nível 3302.10.00, a qual não contém subposições de segundo nível e não apresenta desdobramentos regionais em itens ou subitens, correspondendo, dessa forma, ao seu código de classificação na NCM. 17. Por fim, cabe ressaltar que a Solução de Consulta não convalida informações apresentadas pelo consulente, conforme o art. 46, da IN RFB nº 2.057, de 2021. Portanto, para a adoção do código supracitado, é necessária a devida correlação das características determinantes da mercadoria com a descrição contida na respectiva ementa.
+16. O aroma natural de fumaça líquida é empregado tanto por indústrias de diversos portes quanto por restaurantes e consumidores na fabricação e no preparo de alimentos; portanto, pode-se afirmar que o produto é “do tipo” utilizado pela indústria alimentar. Sendo assim, ele se coaduna com o texto da subposição de primeiro nível 3302.10.00, a qual não contém subposições de segundo nível e não apresenta desdobramentos regionais em itens ou subitens, correspondendo, dessa forma, ao seu código de classificação na NCM. 17. Por fim, cabe ressaltar que a Solução de Consulta não convalida informações apresentadas pelo consulente, conforme o art. 46, da IN RFB nº 2.057, de 2021. Portanto, para a adoção do código supracitado, é necessária a devida correlação das características determinantes da mercadoria com a descrição contida na respectiva ementa.
 
 CONCLUSÃO
 

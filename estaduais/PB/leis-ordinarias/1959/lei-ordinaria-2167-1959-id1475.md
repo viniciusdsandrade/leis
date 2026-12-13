@@ -17,14 +17,14 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 1959
 
-LEI N. 2.167 de 15 de Outuoro Autoriza o Poder Exe- cutivo a subscrever o aumento de capital do Banco do Estado da Pa raíba S.A. e abrir o crédito res pectivo e dá outras providências.
+LEI N. 2.167 de 15 de Outuoro Autoriza o Poder Executivo a subscrever o aumento de capital do Banco do Estado da Pa raíba S.A. e abrir o crédito res pectivo e dá outras providências.
 
 O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
 **Art. 18** - Fica o Poder Executivo autorizado a subscre ver o aumento de capital do Banco do Estado da Paraíba S.A., até a importância de (r$ 20.000.000,00 (vinte milhões de cruzeiros) e a abrir o crédito especial da mesma importância, com vigência em dois exercícios.
 
-**Art. 2º** - Constitui disponibilidade para a abertura do crédito a que se refere o artigo anterior a proveniente do exces- so de arrecadação, podendo, entretanto, o Executivo, se necessá - rio, para êsse fim, contrair empréstimo ou realizar operações de crédito, até a importância fixada nesta Lei.
+**Art. 2º** - Constitui disponibilidade para a abertura do crédito a que se refere o artigo anterior a proveniente do excesso de arrecadação, podendo, entretanto, o Executivo, se necessá - rio, para êsse fim, contrair empréstimo ou realizar operações de crédito, até a importância fixada nesta Lei.
 
-**Art. 38** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 15 de Outubro de 1959, 71f da Proclamação da República.
+**Art. 38** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de Outubro de 1959, 71f da Proclamação da República.
 
 14/ 10 " 59 Em

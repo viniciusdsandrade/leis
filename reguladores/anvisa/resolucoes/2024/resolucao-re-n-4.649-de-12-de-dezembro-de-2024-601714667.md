@@ -119,7 +119,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.002499/2023-35 /</p>
   <p class="dou-paragraph" >30020 - REG. SANEANTES - Registro de produtos saneantes / 0003550/23-1</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >GlutaPro 2%</p>
   <p class="dou-paragraph" >25351.446268/2023-30 /</p>
   <p class="dou-paragraph" >30020 - REG. SANEANTES - Registro de produtos saneantes / 0721146/23-6</p>

@@ -290,7 +290,7 @@ CONTRATOS DE CÂMBIO - 1 Cancelamento - 9
 
 4.2 Termo de compromisso - O compromisso, de parte do exportador, nesse sentido, incluirá o de negociar com banca autorizada a operar em câmbio o produto em moeda estrangeira que apurar da exportação e, expresso na forma do modelo que constitui o ANEXO N. 5 deste Capítulo, será encaminhado, através do banco operador ao setor de controle cambial local juntamente com as vias do contrato de cancelamento ao mesmo destinada. (Com. GECAM 331- 39)
 
-5. Transferência para posição especial - Os contratos de câmbio referentes a exportação, em que se evidencie inviável o pagamento, no exterior, das mercadorias embarcadas e cujo cancelamento não possa ser processado, de imediato, por falta de preenchimento dos pré- requisitos estabelecidos neste Título, poderão ser transferidos, pelo banco comprador do câmbio, para posição especial, observadas as disposições pertinentes contidas no Título 22-3. (Com. DECAM 66-1)
+5. Transferência para posição especial - Os contratos de câmbio referentes a exportação, em que se evidencie inviável o pagamento, no exterior, das mercadorias embarcadas e cujo cancelamento não possa ser processado, de imediato, por falta de preenchimento dos pré-requisitos estabelecidos neste Título, poderão ser transferidos, pelo banco comprador do câmbio, para posição especial, observadas as disposições pertinentes contidas no Título 22-3. (Com. DECAM 66-1)
 
 CANCELAMENTO DE CONTRATOS DE CÂMBIO DE EXPORTAÇÃO
 
@@ -368,7 +368,7 @@ liquidadas com erro ou vício ou, ainda, que não produzam o respectivo ingresso
 
 6.2 Requisitos - Para tanto, devem os bancos encaminhar ao setor de controle cambial local circunstanciada exposição a respeito, instruída por cópia de todas as peças relevantes ao exame do assunto. Sempre que seja o caso, deve ser obtido do exportador termo de compromisso na forma do ANEXO N. 5 deste Capítulo, cujo original deve ser entregue, pelo banco interveniente na operação, ao referido setor. (Com GECAM 302-7)
 
-7. Transferência para posição especial - Os contratos de câmbio referentes a exportação, em que se evidencie inviável o pagamento, no exterior, das mercadorias embarcadas e cujo cancelamento não possa ser processado, de imediato, por falta de preenchimento dos pré- requisitos estabelecidos para tal fim, podem ser transferidos, pelo banco comprador do câmbio, para posição especial, observadas as disposições pertinentes contidas no Título 22-3. (Com. DECAM 66-1)
+7. Transferência para posição especial - Os contratos de câmbio referentes a exportação, em que se evidencie inviável o pagamento, no exterior, das mercadorias embarcadas e cujo cancelamento não possa ser processado, de imediato, por falta de preenchimento dos pré-requisitos estabelecidos para tal fim, podem ser transferidos, pelo banco comprador do câmbio, para posição especial, observadas as disposições pertinentes contidas no Título 22-3. (Com. DECAM 66-1)
 
 BAIXA DE CONTRATO DE CAMBIO DE EXPORTAÇÃO PREVIAMENTE AO EMBARQUE
 
@@ -1896,7 +1896,7 @@ III - crédito em conta do Banco do Banco Central no exterior - a constituição
 
 c) remuneração - a remuneração dos depósitos é pactuada por ocasião da sua constituição;(c 1.929-1.a.III)
 
-d) levantamento. Pré-aviso - o levantamento dos depósitos ocorrerá mediante pré- aviso de 1 (um) dia útil quando se tratar do dólar dos Estados Unidos, ou 2 (dois) dias úteis, no caso de outras moedas, dispensada esta exigência quando os recursos devam ser aplicados na liquidação de repasses ao Banco Central; (c 1.929-1.a.IV)
+d) levantamento. Pré-aviso - o levantamento dos depósitos ocorrerá mediante pré-aviso de 1 (um) dia útil quando se tratar do dólar dos Estados Unidos, ou 2 (dois) dias úteis, no caso de outras moedas, dispensada esta exigência quando os recursos devam ser aplicados na liquidação de repasses ao Banco Central; (c 1.929-1.a.IV)
 
 e) juros. Pagamento - os juros são pagos, diariamente, mediante crédito à conta "RESERVAS BANCARIAS" do depositante, por sua equivalência em moeda nacional apurada à taxa de cobertura fixada, para a moeda, no boletim de taxas de câmbio "Abertura" do dia do pagamento. (Circ. 1.480-4, c 1.929-1 .a. V)
 

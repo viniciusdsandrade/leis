@@ -21,9 +21,9 @@ LEI N. 414 de 18 de janeiro Cria a Taxa de Extinção de Incêndio.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica instituida a Taxa de Extin- ção de Incêndio, destinada ao equipamento e instalação
+**Art. 19** - Fica instituida a Taxa de Extinção de Incêndio, destinada ao equipamento e instalação
 
-Secção de Bombeiros de Campina Grande, criada pela Lei n° 31 de 10 de novembro de 19417, e à renovação do material da Com- panhia de Bombeiros de João Pessoa, bem como ao custelo e ma nutenção dêsses mesmos serviços.
+Secção de Bombeiros de Campina Grande, criada pela Lei n° 31 de 10 de novembro de 19417, e à renovação do material da Companhia de Bombeiros de João Pessoa, bem como ao custelo e ma nutenção dêsses mesmos serviços.
 
 **Art. 22** - A taxa ora criada é anval e inc1 dirá sôbre os estabelecimentos comerciais e industriais, con sultórios e escritórios de qualquer natureza, situados no pe rimetro urbano da Capital e da Cidade de Campina Grande, será cobrada de acôrdo com o valor locativo do prédio em que funcionem, na seguinte forma:
 
@@ -43,11 +43,11 @@ Publicade no DIARIO OFICIAL de 20 de janeiro
 
 2.
 
-**Parágrafo único** - A cobrança da taxa acima referida só. se tornará efetiva, quanto a Campina Grande, de- pois de devidamente instalado o seu Serviço de Bombeiros.
+**Parágrafo único** - A cobrança da taxa acima referida só. se tornará efetiva, quanto a Campina Grande, depois de devidamente instalado o seu Serviço de Bombeiros.
 
-**Art. 3º** - O produto da arrecadação da taxa será recolhido mensalmente a estabelecimento de crédito ofi- cial e constituirá ur fundo especial destinado aos fins pre- vistos no art. 1º.
+**Art. 3º** - O produto da arrecadação da taxa será recolhido mensalmente a estabelecimento de crédito oficial e constituirá ur fundo especial destinado aos fins previstos no art. 1º.
 
-**Art. 4º** - O Govêrno do Estado regulamenta- rá a presente lei, determinando o modo de lançamento e arre- cadação da taxa e aplicação do fundo especial.
+**Art. 4º** - O Govêrno do Estado regulamentará a presente lei, determinando o modo de lançamento e arrecadação da taxa e aplicação do fundo especial.
 
 **Art. 59** - Esta lei entrará em vigor em 1 e de janeiro de 1951.
 

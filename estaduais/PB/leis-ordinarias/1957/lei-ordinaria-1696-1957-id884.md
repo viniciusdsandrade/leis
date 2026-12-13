@@ -23,4 +23,4 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Art. 10** - Fica o Governador do Estado autorizado a abrir, no corrente exercício, o crédito especial até a importência de 0 .... 100.000,00 (cem mil cruzeiros) destinado a indenisar a Prefeitura Municipal de Princesa Isabel, dêste Estado, pelos serviços por ela executados, para o restabelecimento do tráfego na estrada Princesa -Pianco, da competência do D.E.R.
 
-**Art. 22** - A presente Lei entrará em vigôr na data de sua pu- blicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Batado da Paraiba, 8 de Abril de 1957• Antone de in PRESIDENTE 1Q SECRETÁRIO 20 SECRETÁRIO
+**Art. 22** - A presente Lei entrará em vigôr na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Batado da Paraiba, 8 de Abril de 1957• Antone de in PRESIDENTE 1Q SECRETÁRIO 20 SECRETÁRIO

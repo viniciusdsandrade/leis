@@ -19,6 +19,6 @@ ESTADO DO ACRE ASSEMBLÉIA LEGISLATIVA RESOLUÇÃONº94/2003 MESA DIRETORA DA AS
 
 **Art. 1°** ADMITIR, na forma do que preceitua a Resolução n° 48-D/2003, de 13 de março de 2003, o senhor Manoel Tavares Borges, para exercer o cargo em comissão de Assessor Parlamentat, SP - EG-9, da Liderança da Bancada do Partido Popular Socialista- PPS, na Assembléia Legislativa do Estado do Acre.
 
-**Art. 2°** Os efeitos financeiros decorrentes desta Resolução contar- se-ão a partir de 2 de maio de 2003.
+**Art. 2°** Os efeitos financeiros decorrentes desta Resolução contar-se-ão a partir de 2 de maio de 2003.
 
 **Art. 3°** Revogam-se as disposições em contrário. Sala das Sessões "MILTON DE MATOS ROCHA", 14 de maio de 2003 INO Deputado Sérgio Oliveira Presidente Deputado Moisés Diniz Deputado Ronald Polanco 2° Secretário 1° Secretário

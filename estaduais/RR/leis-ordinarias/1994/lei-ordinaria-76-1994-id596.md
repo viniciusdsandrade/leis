@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa apr
 
 Art. ls - Fica criado o Conselho Deliberativo! Esco lar, órgão de deliberação coletiva, de caráter consultivo e de liberativo, integrante da estrutura administrativa das escolas públicas da rede oficial de Ensino do Estado.
 
-**Art. 22** - Conselho Deliberativo Escolar terá as se- í guintes finalidades: I - auxiliar a direção da Escola na condução do Processo Administrativo e Tecnico-Pedagógico; e j II - assessorar a Direção, propondo normas com- plementares, procedimentos metodológicos alternativos e medi das educacionais, tendo sempre como referencial maior a melho ria da qualidade do ensino, o cumprimento da legislação e a in tegração escola/comunidade. j
+**Art. 22** - Conselho Deliberativo Escolar terá as se- í guintes finalidades: I - auxiliar a direção da Escola na condução do Processo Administrativo e Tecnico-Pedagógico; e j II - assessorar a Direção, propondo normas complementares, procedimentos metodológicos alternativos e medi das educacionais, tendo sempre como referencial maior a melho ria da qualidade do ensino, o cumprimento da legislação e a in tegração escola/comunidade. j
 
 **Art. 32** - Cumpre ao Conselho Deliberativo Escolar,en tre outras, as seguintes funções: I - analisar propostas da Direção;
 
@@ -87,7 +87,7 @@ Art. 62-0 mandato de Conselheiro terá a dura
 
 **§ 12** - No caso de vacância, será escolhido um substituto para cumprir o mandato anterior.
 
-**§ 22** - No caso de qualquer dos representantes, no decorrer de seu mandato, mudar de função, escola ou série por ele representada, perderá o mandato de membro do Conse lho e será substituído por outro, garantindo a representati- vidade original.
+**§ 22** - No caso de qualquer dos representantes, no decorrer de seu mandato, mudar de função, escola ou série por ele representada, perderá o mandato de membro do Conse lho e será substituído por outro, garantindo a representatividade original.
 
 **Art. 72** - Cada Conselho terá o seu Regimento pró prio, aprovado por seus membros e homologado pela Secretaria de Educação, Cultura e Desporto, não podendo o mesmo contradi zer ou confrontar com as disposições do Regimento Escolar.
 

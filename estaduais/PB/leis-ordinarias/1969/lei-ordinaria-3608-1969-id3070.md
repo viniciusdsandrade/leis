@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 20** - Para efeito desta lei, as confeoções das cartei ras serão feitas dentro dos moldes atuais, a critério de cada Estabelecimento de obedecidas as nomas vigentes. ensino, primario, secundário e superior S 19 - ... (VETADO). $ 29 - ... (VETADO).
 
-**Art. 30** - Fica determinado que sômente durante os perio - dos de 20 de junho à 31 de julho e de 1 (um) de dezembro à 28 (vinte e oito) d e fevereiro de cada ano e na Semana Santa, poderão os estudantes usufruir dos bene- fícios desta Lei.
+**Art. 30** - Fica determinado que sômente durante os perio - dos de 20 de junho à 31 de julho e de 1 (um) de dezembro à 28 (vinte e oito) d e fevereiro de cada ano e na Semana Santa, poderão os estudantes usufruir dos benefícios desta Lei.
 
-**Art. 40** - samente serão permitidos viajar em cada car- ro-horário das imprêsas inter-municipais, estudantes em número de 10 (dez) no má-
+**Art. 40** - samente serão permitidos viajar em cada carro-horário das imprêsas inter-municipais, estudantes em número de 10 (dez) no má-
 
 2+0 20 12 alicada
 

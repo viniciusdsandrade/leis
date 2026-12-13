@@ -131,7 +131,7 @@ VIII - peixe processado e seus subprodutos. CAPITULO IV DAS RELAÇÕES COM O MEI
 
 **Art. 6°.** Será autorizada, pelo Órgão Ambiental, respeitadas as obrigações previstas nos artigos 61-A ao 65, da Lei Federal n. 12.651, de 25 de maio de 2012, a implantação da atividade de aquicultura em área de preservação permanente (APP), que irregularmente foram subtraídas para dar lugar a pastagens e outras atividades agropecuárias, quando:
 
-I - comprovada a imprescindibilidade da intervenção na APP para a viabilidade econômico- financeira total do empreendimento;
+I - comprovada a imprescindibilidade da intervenção na APP para a viabilidade econômico-financeira total do empreendimento;
 
 II - comprovado o acompanhamento técnico de profissionais habilitados para condução dos projetos de engenharia (obras de arte) e/ou do licenciamento ambiental;
 

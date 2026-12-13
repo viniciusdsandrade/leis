@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141569
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141569/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141569"
-sha256_texto: "0a25263638984508d48556a7b0fa80932e9c28931b1ad73002c61e8e2dafcd78"
+sha256_texto: "ac61f82d104e6728dfa33fc8d442be387c33ce9191312206681d26308391cfea"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98393, de 4 de novembro de 2024
@@ -58,7 +58,7 @@ Harmonizado (Nesh).
 
 5. A mercadoria apresentada é um lençol absorvente descartável que possui a propriedade de absorção de líquidos, facilitando a limpeza e higienização da superfície a proteger, no caso um colchão.
 
-6. Tem como matérias preponderantes a polpa de celulose e o papel tissue (cerca de 60 %, em peso), além de poliacrilato de sódio, filme de polietileno, tecido não tecido de polipropileno e adesivos termoplásticos para colagem das suas camadas e tiras para fixação em uma superfície. A regra 3 b) determina: REGRA 3 Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar- se da forma seguinte:
+6. Tem como matérias preponderantes a polpa de celulose e o papel tissue (cerca de 60 %, em peso), além de poliacrilato de sódio, filme de polietileno, tecido não tecido de polipropileno e adesivos termoplásticos para colagem das suas camadas e tiras para fixação em uma superfície. A regra 3 b) determina: REGRA 3 Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar-se da forma seguinte:
 
 a) A posição mais específica prevalece sobre as mais genéricas. Todavia, quando duas ou mais posições se refiram, cada uma delas, a apenas uma parte das matérias constitutivas de um produto misturado ou de um artigo composto, ou a apenas um dos componentes de sortidos acondicionados para venda a retalho, tais posições devem considerar-se, em relação a esses produtos ou artigos, como igualmente
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136955
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136955/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136955"
-sha256_texto: "ccfd34bc0c6b0c1213ecfbd9c4d26bcbcfef9cc1b60c59680ba7a9d945e95f89"
+sha256_texto: "a54dd66c6ba2ea3493562bac75e614589bcfc8256c6459281354383f00ce9c18"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 13, de 17 de março de 2021
@@ -80,7 +80,7 @@ Fundamentos
 
 10. Salienta-se que o instituto da consulta se encontra regulamentado na Instrução Normativa RFB nº 1.396, de 2013, a qual trata, dentre outras questões, da legitimidade para formulação de consulta, dos requisitos a serem atendidos, dos seus efeitos, bem como de suas hipóteses de ineficácia.
 
-11. Cabe ressaltar que o objetivo do processo administrativo de consulta é dar segurança jurídica ao sujeito passivo que apresenta à Administração Pública dúvida sobre dispositivo da legislação tributária aplicável a fato determinado de sua atividade, propiciando- lhe o correto cumprimento das obrigações tributárias, principais e acessórias, de forma a evitar eventuais sanções. Constitui, assim, instrumento à disposição do sujeito passivo para lhe possibilitar acesso à interpretação dada pela Fazenda Pública a um fato determinado.
+11. Cabe ressaltar que o objetivo do processo administrativo de consulta é dar segurança jurídica ao sujeito passivo que apresenta à Administração Pública dúvida sobre dispositivo da legislação tributária aplicável a fato determinado de sua atividade, propiciando-lhe o correto cumprimento das obrigações tributárias, principais e acessórias, de forma a evitar eventuais sanções. Constitui, assim, instrumento à disposição do sujeito passivo para lhe possibilitar acesso à interpretação dada pela Fazenda Pública a um fato determinado.
 
 12. A Solução de Consulta não se presta a verificar a exatidão dos fatos apresentados pelo interessado, uma vez que se limita a apresentar a interpretação da legislação tributária conferida a tais fatos, partindo da premissa de que há conformidade entre o que foi narrado e a realidade factual. Nesse sentido, não convalida nem invalida quaisquer informações, interpretações, ações ou classificações fiscais procedidas pelo consulente e não gera qualquer efeito caso se constate, a qualquer tempo, que não foram descritos, adequadamente, os fatos, aos quais, em tese, aplica-se a Solução de Consulta.
 

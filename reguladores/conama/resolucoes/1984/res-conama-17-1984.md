@@ -16,11 +16,11 @@ baixado_em: 2026-11-20
 
 RESOLUÇÃO CONAMA nº 17, de 18 de dezembro de 1984 Publicada no Boletim de Serviço/MI, de 25 de janeiro de 1985
 
-Dispõe sobre a execução de procedimentos administrati- vos visando a implantação da Áreas de Relevante Interesse Ecológico – Vale dos Dinossauros e Manguezais da Foz de Rio Mamanguape/PB
+Dispõe sobre a execução de procedimentos administrativos visando a implantação da Áreas de Relevante Interesse Ecológico – Vale dos Dinossauros e Manguezais da Foz de Rio Mamanguape/PB
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o artigo 7o, inciso X, do Decreto nº 88.351, de 1º de junho de 19835, e con- siderando haver necessidade urgente de tomar medidas para melhor salvaguardar algumas áreas naturais de grande importância ecológica, e tendo em vista o disposto no Decreto nº 89.336, de 31 de janeiro de 1984, e na Proposição CONAMA nº 15, de 18 de dezembro de 1984, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o artigo 7o, inciso X, do Decreto nº 88.351, de 1º de junho de 19835, e considerando haver necessidade urgente de tomar medidas para melhor salvaguardar algumas áreas naturais de grande importância ecológica, e tendo em vista o disposto no Decreto nº 89.336, de 31 de janeiro de 1984, e na Proposição CONAMA nº 15, de 18 de dezembro de 1984, resolve:
 
-Determinar que sua Secretaria Executiva prepare as respectivas minutas de Decreto e as encaminhe ao Poder Executivo, através do Ministério do Interior6, visando a implan- tação das seguintes Áreas de Relevante Interesse Ecológico: · Vale dos Dinossauros, localizado na Região do Rio do Peixe, nos Municípios de Souza e Antenor Navarro, no Estado da Paraíba. · Manguezais da Foz do Rio Mamanguape, localizados no Município de Rio Tinto, no Estado da Paraíba.
+Determinar que sua Secretaria Executiva prepare as respectivas minutas de Decreto e as encaminhe ao Poder Executivo, através do Ministério do Interior6, visando a implantação das seguintes Áreas de Relevante Interesse Ecológico: · Vale dos Dinossauros, localizado na Região do Rio do Peixe, nos Municípios de Souza e Antenor Navarro, no Estado da Paraíba. · Manguezais da Foz do Rio Mamanguape, localizados no Município de Rio Tinto, no Estado da Paraíba.
 
 PAULO NOGUEIRA NETO - Presidente do Conselho
 

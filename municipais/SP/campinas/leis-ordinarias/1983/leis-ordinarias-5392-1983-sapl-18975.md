@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18975"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1983/18975/18975_texto_integral.pdf"
 sha256_fonte: "1e046f93ba30f971f8fba152b697f87ae7f3782008c1cda6025eb7417081471b"
-sha256_texto: "e0b7892734b28f5580bf1bbed8ac70417df8d7de85c4c70f023d1a7a86a99493"
+sha256_texto: "d88ad9fd14cd57880e15899c159a5d7553f0b37c6c9f7c3e116352bd8fa291be"
 baixado_em: "2026-10-30"
 ---
 
@@ -45,7 +45,7 @@ a) Para os meses de Janeiro a Junho: Valor hora/aula 2.508,00 Repouso semanal re
 
 b) Para os meses de Julho a Dezembro: Valor hora/aula 2.904,00 Repouso semanal remunerado 484,00 Valor final por hora/aula 3.388,00
 
-**Artigo 6º** - Fica o Poder Executivo autorizado a conceder aos, servidores municipais ativos um auxílio- transporte no valor mensal fixo de Cr$10.000,00 (dez mil cruzeiros).
+**Artigo 6º** - Fica o Poder Executivo autorizado a conceder aos, servidores municipais ativos um auxílio-transporte no valor mensal fixo de Cr$10.000,00 (dez mil cruzeiros).
 
 Parágrafo Único - O valor concedido a titulo de auxílio-transporte, face à sua finalidade, será sempre especificado separadamente das demais parcelas salariais e será pago independentemente de teto salarial, deixando de ser devido em caso de aposentadoria, ou disponibilidade.
 

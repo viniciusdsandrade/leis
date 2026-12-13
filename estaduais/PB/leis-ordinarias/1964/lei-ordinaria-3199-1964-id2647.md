@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 10
 
-LEI N.° 3.199 de 1964 setembro de Autoriza o Govêrno do Estado a elevar subvenção do Giná- sio Comercial Professor Batista Leite.
+LEI N.° 3.199 de 1964 setembro de Autoriza o Govêrno do Estado a elevar subvenção do Ginásio Comercial Professor Batista Leite.
 
 O GOVERNADOR DO ESTADO DA PARAIBA i Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,4 +25,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA i Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Fica, ainda, o Govêrno do Estado autorizado a abrir o crédito especial de Cr$ 600. 000, 00 (seiscentos mil cruzeiros) para cumprimento da presente Lei.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes- soa, 10 de Setembro de 1964; ano 769 da Proclamação da Republica cano edui
+**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 10 de Setembro de 1964; ano 769 da Proclamação da Republica cano edui

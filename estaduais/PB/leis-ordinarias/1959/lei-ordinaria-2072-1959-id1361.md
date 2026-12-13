@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA
 
 LEI N. 2.072 de 29 de Abril de 1959 Reconhece de utili dade pública a Campanha = - ducacional de Esgerança, e autoriza subvençao.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei: Art. lº - Fica reconhecida de utilidade pública Campanha Educacional de Isperança.
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica reconhecida de utilidade pública Campanha Educacional de Isperança.
 
 **Art. 29** - Fica autorizado o Chefe do Executivo a con ceder à mesma instituição a subvenção anual de dezoito mil cruzei - ros•
 

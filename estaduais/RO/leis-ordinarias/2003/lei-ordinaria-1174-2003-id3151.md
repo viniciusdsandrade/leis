@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
-LEI N° 1174, DE 20 DE JANEIRO DE 2003. Autoriza o Poder Executivo a realizar obras emergen- ciais em Rodovias Federais.
+LEI N° 1174, DE 20 DE JANEIRO DE 2003. Autoriza o Poder Executivo a realizar obras emergenciais em Rodovias Federais.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decretou, o Governador do Estado sancionou, e eu, Nata- nael Silva, Presidente da Assembléia, nos termos dos §§ 3° e 7°, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decretou, o Governador do Estado sancionou, e eu, Natanael Silva, Presidente da Assembléia, nos termos dos §§ 3° e 7°, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°** Fica o Poder Executivo autorizado a realizar obras emergenciais de recuperação nas Rodo- vias Federais dentro do Estado.
+**Art. 1°** Fica o Poder Executivo autorizado a realizar obras emergenciais de recuperação nas Rodovias Federais dentro do Estado.
 
 **Parágrafo único.** Serão consideradas obras emergenciais aquelas indispensáveis à trafegabilidade dos veículos.
 

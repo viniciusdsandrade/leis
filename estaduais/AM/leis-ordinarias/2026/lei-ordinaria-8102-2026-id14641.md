@@ -57,7 +57,7 @@ I – respeito aos direitos humanos com garantia de autonomia, independência e 
 
 II – promoção do respeito às diferenças e da aceitação de pessoas com síndrome da fadiga crônica, com enfrentamento de estigmas e preconceitos;
 
-III – desenvolvimento de atividades reguladas preferencialmente na lógica das redes de saúde existentes e pactuadas nas comissões intergestoras ou outras que vierem a substituí- las.
+III – desenvolvimento de atividades reguladas preferencialmente na lógica das redes de saúde existentes e pactuadas nas comissões intergestoras ou outras que vierem a substituí-las.
 
 **Art. 5º** As responsabilidades para a implementação de ações e programas governamentais no âmbito da política de que trata esta Lei serão de responsabilidade da Secretaria de Saúde do Estado do Amazonas.
 

@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saojoaodafronteira.pi.leg.br/norma/42"
 fonte_texto: "https://sapl.saojoaodafronteira.pi.leg.br/media/sapl/public/normajuridica/1997/42/lei_organica.pdf"
 sha256_fonte: "7a6eb9ac65e96b9c1517601daf17d3575e92717fb1bb25739fede25d09243301"
-sha256_texto: "6aadbdd746fb1b7a7056a60cb9171614be09f29994d6fa21be09c8aee2e74194"
+sha256_texto: "4171c1a704479cbd19286875dc5ef37ed6431b5b3ef82642dee03ad14fe18afc"
 baixado_em: "2026-10-15"
 ---
 
@@ -86,7 +86,7 @@ lll - a dignidade da pessoa humana; TEXTO ARTIGO | PÁGINA 1V - os valores socia
 
 CAPÍTULO | DAS DISPOSIÇÕES GERAIS 98 a 105 43 DIREITOS E GARANTIAS FUNDAMENTAIS
 
-Seção | Da Politica da Z’:;.'f’fJfg ÉAss's'ê"uª Secial pos . Art. 4º - O Município assegura, no seu território e nos limites de DA POIE:ÍÃIFÍÇUI?\_É?TXÚDE 107 e 108 44 sua competéncia, a inviolabilidade dos direitos e garantias fundamentais DA FAMILIA, DA EDU(;AC;\IOI DA CULTURA que a Constituição Fedefal confere 2 aos brasileiros. EDO DESPORJSPITULO w 109 a 123 45 § 1° - Incorre.na penalidade de destituição do mandato DA POLÍTICA URBANA 124 a 128 47 adml.nl‘straflv? ou de cargo ou de função de diregdo, em órgão da CAPITULO V administragdo direta ou indireta, inclusive funcional, o agente DA POL'TgPfi.%E"oE'\fi AMBIENTE 129 a 134 48 —— público que, dentro de noventa dias, deixar, injustificadamente, de DISPOSIÇÕES GERAIS 135 a 147 sanar omissão inviabilizadora do exercício de direito constitucionalmente assegurado, sem prejuízo da responsa- bilidade civil ou penal decorrente do ato omissivo. $ 2º - Ninguém será discriminado ou de qualquer forma prejudicado pelo fato de litigiar com o órgão público municipal, administrativa ou judicialmente.
+Seção | Da Politica da Z’:;.'f’fJfg ÉAss's'ê"uª Secial pos . Art. 4º - O Município assegura, no seu território e nos limites de DA POIE:ÍÃIFÍÇUI?\_É?TXÚDE 107 e 108 44 sua competéncia, a inviolabilidade dos direitos e garantias fundamentais DA FAMILIA, DA EDU(;AC;\IOI DA CULTURA que a Constituição Fedefal confere 2 aos brasileiros. EDO DESPORJSPITULO w 109 a 123 45 § 1° - Incorre.na penalidade de destituição do mandato DA POLÍTICA URBANA 124 a 128 47 adml.nl‘straflv? ou de cargo ou de função de diregdo, em órgão da CAPITULO V administragdo direta ou indireta, inclusive funcional, o agente DA POL'TgPfi.%E"oE'\fi AMBIENTE 129 a 134 48 —— público que, dentro de noventa dias, deixar, injustificadamente, de DISPOSIÇÕES GERAIS 135 a 147 sanar omissão inviabilizadora do exercício de direito constitucionalmente assegurado, sem prejuízo da responsabilidade civil ou penal decorrente do ato omissivo. $ 2º - Ninguém será discriminado ou de qualquer forma prejudicado pelo fato de litigiar com o órgão público municipal, administrativa ou judicialmente.
 
 § 3°- Nos processos administrativos, qualquer que seja o objeto (Continua na próxima página)
 

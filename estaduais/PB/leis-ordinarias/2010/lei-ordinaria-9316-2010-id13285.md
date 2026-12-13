@@ -643,7 +643,7 @@ IV - estabelecer os objetivos e parâmetros a serem seguidos no desenvolvimento 
 
 ###### Subseção I Da Comissão de Licitação
 
-**Art. 37.** A Comissão de Licitação tem por missão realizar licitações, incumbindo- lhe, especialmente:
+**Art. 37.** A Comissão de Licitação tem por missão realizar licitações, incumbindo-lhe, especialmente:
 
 1 - programar e realizar certames, elaborar atos convocatórios, processar atos procedimentais e decisórios, proceder diligências e dar ciência do resultado do julgamento ao órgão requisitante da licitação;
 
@@ -1329,7 +1329,7 @@ III - emitir relatórios de supervisão das atividades desenvolvidas pelas gerê
 
 IV - articular-se com as demais gerências, visando à atualização da dinâmica dos trabalhos de supervisão;
 
-V - infonnar à gerência a que estiver vinculado a ocorrência de qUalquer fato re- levante que necessite da adoção de providências urgentes;
+V - infonnar à gerência a que estiver vinculado a ocorrência de qUalquer fato relevante que necessite da adoção de providências urgentes;
 
 VI - exercer outras atribuições vinculadas às suas funções, detenninadas pelo titular da gerência.
 

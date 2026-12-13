@@ -52,7 +52,7 @@ III — saldo devedor dos créditos anteriores em fase de reembolso.
 
 5. Devem-se computar na apuração de responsabilidades também os créditos rurais deferidos por outras instituições financeiras, declarados na proposta ou comprovados por outros meios.
 
-6. Esclarecemos que esses critérios são aplicáveis por beneficiário, processando- se a soma mesmo se os financiamentos forem de linhas operacionais ou programas diversos, inclusive especiais.
+6. Esclarecemos que esses critérios são aplicáveis por beneficiário, processando-se a soma mesmo se os financiamentos forem de linhas operacionais ou programas diversos, inclusive especiais.
 
 7. Fica cancelada a Carta-Circular nº 225, de 03.05.77.
 

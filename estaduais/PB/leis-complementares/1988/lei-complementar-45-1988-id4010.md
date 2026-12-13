@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 45, de 06 de julho de 1988 Congela vantagens que especifica
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - As vantagens conferidas pelo art. 154, da Lei Complementar n° 39, de 26 de dezembro de 1985, para efeito de adi- cionais, ficam congeladas nos valores fixados nos Anexos às Leis n9s4.984, de 30 de novembro de 1987; 4.986 e 4.987, de 11 de dezembro de 1987; 4.995, de 23 de dezembro de 1987, e outras normas legais pertinentes.
+**Art. 1º** - As vantagens conferidas pelo art. 154, da Lei Complementar n° 39, de 26 de dezembro de 1985, para efeito de adicionais, ficam congeladas nos valores fixados nos Anexos às Leis n9s4.984, de 30 de novembro de 1987; 4.986 e 4.987, de 11 de dezembro de 1987; 4.995, de 23 de dezembro de 1987, e outras normas legais pertinentes.
 
 **Art. 2º** - Revogam-se as disposições em contrário.
 

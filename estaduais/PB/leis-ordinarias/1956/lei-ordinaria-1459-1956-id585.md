@@ -23,7 +23,7 @@ O Presidente da Assembléla sas saber que o Poder Legia Lativo do Estado deorota
 
 **Art. 18** - Fica o Chafe de Exeoutivo autorizado a conca der a pensão monsal de d$ 900,00 ( novocentos cruselros ) dividida en partes iguals en favor de Marcionila das Mereês • Marfisa das Meroês, filhas do ex-funcionario públice - José das Mercês Paraí- De .
 
-**Art. 29** - Fioa autorisado o Governador do Estado a a- brir, no corrente exerefeio, o crédito até el 2.800,00 (mil o 01- tocentos cruzelros ) e até ($ 10.800,00 ( des m11 e oltocentos oru seiros) no exeroicio de 1956.
+**Art. 29** - Fioa autorisado o Governador do Estado a abrir, no corrente exerefeio, o crédito até el 2.800,00 (mil o 01- tocentos cruzelros ) e até ($ 10.800,00 ( des m11 e oltocentos oru seiros) no exeroicio de 1956.
 
 Art. 3e - Revogan-se as disposições en contrário. Paço da Assembléia Logialativa do Estado da Paraíba, en João Pessos, 5 de abril de 1956. Ramin fernanda de Car 12 PRESIDENTE boralant.
 

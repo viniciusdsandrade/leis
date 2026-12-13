@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 004003663124/2
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/38982"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20716.pdf"
 sha256_fonte: "04ba8f294d5ad061ba32196bfa97d9d688b99cade619c41485ef7659d021205c"
-sha256_texto: "ca9a826044cb5ec88dd27d680638fb72728ec931bdb33a25e2bee97f66fac6e1"
+sha256_texto: "9748f6b2777e57a1addd26d2ce46ffb40393899481b1b9cb902ca2bfbba7965b"
 baixado_em: "2026-10-28"
 ---
 
@@ -37,7 +37,7 @@ V – 07 na UEU 026, MZ 04; e
 
 VI – 14, 15, 16, 17, 18 e 19 na UEU 040, MZ 04.
 
-**Art. 2º** Ficam alterados os limites das seguintes subunidades, con- forme Anexo desta Lei:
+**Art. 2º** Ficam alterados os limites das seguintes subunidades, conforme Anexo desta Lei:
 
 I – 01 da UEU 080, MZ 01;
 
@@ -53,7 +53,7 @@ VI – 01 da UEU 040, MZ 04.
 
 **Art. 3º** Ficam instituídos os seguintes regimes urbanísticos:
 
-I – para as subunidades 14, 15, 16, 17, 18 e 19 da UEU 040 e a su- bunidade 18 da UEU 020, ambas da MZ 04, e para a subunidade 01 da UEU 080, MZ 01:
+I – para as subunidades 14, 15, 16, 17, 18 e 19 da UEU 040 e a subunidade 18 da UEU 020, ambas da MZ 04, e para a subunidade 01 da UEU 080, MZ 01:
 
 a) densidade bruta: Código 05;
 
@@ -91,13 +91,13 @@ e) recuo de jardim: 4 (quatro) metros.
 
 **Art. 4º** Poderão as bacias de amortecimento, quando necessárias nas áreas referidas no art. 3º desta Lei, ser construídas em áreas públicas.
 
-**Art. 5º** Poderão as áreas de equipamentos comunitários, quando so- licitadas, serem atendidas em áreas próximas, pelo Poder Público.
+**Art. 5º** Poderão as áreas de equipamentos comunitários, quando solicitadas, serem atendidas em áreas próximas, pelo Poder Público.
 
-**Art. 6º** Fica o número de vagas de estacionamento flexibilizado pa- ra as áreas alteradas por esta Lei.
+**Art. 6º** Fica o número de vagas de estacionamento flexibilizado para as áreas alteradas por esta Lei.
 
-**Art. 7º** As áreas de que trata esta Lei destinar-se-ão, prioritariamen- te, para o reassentamento das famílias atingidas pelas obras da Avenida Tronco e, posteriormente, para as demandas de habitação e regularização fundiária do Orçamento Participativo das regiões Glória, Cruzeiro e Cristal, por meio do programa Minha Casa, Minha Vida, para famílias com renda situada na Faixa 1 do referido programa.
+**Art. 7º** As áreas de que trata esta Lei destinar-se-ão, prioritariamente, para o reassentamento das famílias atingidas pelas obras da Avenida Tronco e, posteriormente, para as demandas de habitação e regularização fundiária do Orçamento Participativo das regiões Glória, Cruzeiro e Cristal, por meio do programa Minha Casa, Minha Vida, para famílias com renda situada na Faixa 1 do referido programa.
 
-**Art. 8º** Esta Lei Complementar entra em vigor na data de sua pu- blicação.
+**Art. 8º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 19 de julho de 2013.
 

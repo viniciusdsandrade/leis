@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 EMENDA CONSTITUCIONAL N° 07512011
 
-Acrescenta parágrafo ao artigo 252 e revoga o § 9° do artigo 104 da Constituição Estadual para estabe- lecer o limite do subsídio da carrei- ra de Advogado da Assembleia Legislativa .
+Acrescenta parágrafo ao artigo 252 e revoga o § 9° do artigo 104 da Constituição Estadual para estabelecer o limite do subsídio da carreira de Advogado da Assembleia Legislativa .
 
 •
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLA TIV A DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte Emenda Constitucional:
 
-**Art. 1°.** Fica acrescentado o § 3° ao artigo 252 da Constituição Estadual, com a se- guinte redação:
+**Art. 1°.** Fica acrescentado o § 3° ao artigo 252 da Constituição Estadual, com a seguinte redação:
 
 "Art. 252 .
 
-**§ 3°.** O subsídio mensal do nível máximo da carreira de Advogado da Assembleia Legislativa, fixado por lei, de iniciativa da Mesa Diretora, não poderá exceder o subsídio mensal, em espécie, do Desembargador do Tribunal de Justiça do Estado, sendo os subsí- dios dos demais níveis da referida carreira fixados com diferenç 0% (dez por cen- to) entre os níveis."
+**§ 3°.** O subsídio mensal do nível máximo da carreira de Advogado da Assembleia Legislativa, fixado por lei, de iniciativa da Mesa Diretora, não poderá exceder o subsídio mensal, em espécie, do Desembargador do Tribunal de Justiça do Estado, sendo os subsídios dos demais níveis da referida carreira fixados com diferenç 0% (dez por cento) entre os níveis."
 
 **Art. 2°.** Fica revogado o § 9° do artigo 104 da Co
 

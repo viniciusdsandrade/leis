@@ -27,7 +27,7 @@ DECRETA:
 
 **Art. 2.º** O Dia e a Semana Estadual dos Povos Indígenas terão como objetivo valorizar e apoiar a realização de encontros, exposições, estudos, debates, eventos e todas as atividades relacionadas à cultura e à preservação das comunidades indígenas do Estado.
 
-**Art. 3.º** Durante a Semana Estadual dos Povos Indígenas poderão ser organizadas atividades a cargo das entidades representativas da comunidade indígena e organizações não- governamentais vinculadas à causa indígena, com apoio da Secretaria de Estado de Governo, Televisão e Rádio Cultura, da Secretaria de Estado de Cultura, Secretaria de Estado da Juventude, Desporto e Lazer.
+**Art. 3.º** Durante a Semana Estadual dos Povos Indígenas poderão ser organizadas atividades a cargo das entidades representativas da comunidade indígena e organizações não-governamentais vinculadas à causa indígena, com apoio da Secretaria de Estado de Governo, Televisão e Rádio Cultura, da Secretaria de Estado de Cultura, Secretaria de Estado da Juventude, Desporto e Lazer.
 
 **Art. 4.º** A Semana de que trata esta Lei deverá ser incluída no Calendário Oficial de Eventos do Estado.
 

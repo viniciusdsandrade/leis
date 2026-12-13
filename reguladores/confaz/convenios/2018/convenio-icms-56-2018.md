@@ -53,9 +53,9 @@ III - está condicionada à desistência de eventuais ações ou embargos à exe
 
 IV - não confere qualquer direito à restituição ou compensação das importâncias já pagas por contribuintes que não utilizaram o benefício.
 
-**Cláusula terceira** O disposto neste convênio não prejudica a utilização da denúncia espon-tânea.
+**Cláusula terceira** O disposto neste convênio não prejudica a utilização da denúncia espontânea.
 
-**Cláusula quarta** A legislação estadual fixará o prazo máximo para o recolhimento previsto no inciso II da cláusula segunda, que não poderá exceder a 3 (três) meses da instituição do benefício, po-dendo ser prorrogado por uma única vez pelo mesmo período.
+**Cláusula quarta** A legislação estadual fixará o prazo máximo para o recolhimento previsto no inciso II da cláusula segunda, que não poderá exceder a 3 (três) meses da instituição do benefício, podendo ser prorrogado por uma única vez pelo mesmo período.
 
 **Cláusula quinta** Deverá ser observado intervalo mínimo de 4 (quatro) anos para a concessão de nova anistia relativamente às operações de que trata este convênio.
 

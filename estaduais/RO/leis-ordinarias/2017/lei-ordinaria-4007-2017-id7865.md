@@ -21,15 +21,15 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO comunica a Vossa Excelência qu
 
 Major Amarante 390 Arigolândia Porto Velho RO. Cep.: 76.801-911 69 3216.2816 www.ale.ro.gov.br
 
-LEI N° 4.007, DE 28 DE MARÇO DE 2017. Dispõe sobre a adoção do juízo arbitral para a solução de litígio em que o Estado de Rondô- nia seja parte e dá outras providências.
+LEI N° 4.007, DE 28 DE MARÇO DE 2017. Dispõe sobre a adoção do juízo arbitral para a solução de litígio em que o Estado de Rondônia seja parte e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** O juízo arbitral, instituído pela Lei Federal n° 9.307, de 23 de setembro de 1996, alterada pela Lei Federal n° 13.129, de 26 de maio de 2015, para a solução de lití- gio em que o Estado de Rondônia seja parte, será efetivado conforme procedimentos es- tabelecidos nesta Lei.
+**Art. 1°.** O juízo arbitral, instituído pela Lei Federal n° 9.307, de 23 de setembro de 1996, alterada pela Lei Federal n° 13.129, de 26 de maio de 2015, para a solução de litígio em que o Estado de Rondônia seja parte, será efetivado conforme procedimentos estabelecidos nesta Lei.
 
 **Art. 2°.** O Estado de Rondônia e os órgãos e as entidades da administração estadual direta e indireta poderão optar pela adoção do juízo arbitral para a solução dos conflitos relativos a direito patrimonial disponível.
 
-**Art. 3°.** A inclusão de cláusula compromissória em contrato celebrado pelo Estado de Rondônia ou a estipulação de compromisso arbitral obedecerão ao disposto na Lei Federal n° 9.307, de 23 de setembro de 1996, alterada pela Lei Federal n° 13.129, de 26 de maio de 2015, nas normas que regulam os contratos administrativos e nesta Lei, res- peitados os princípios que orientam a administração pública, estabelecidos no art. 37 da Constituição Federal e na Constituição do Estado de Rondônia.
+**Art. 3°.** A inclusão de cláusula compromissória em contrato celebrado pelo Estado de Rondônia ou a estipulação de compromisso arbitral obedecerão ao disposto na Lei Federal n° 9.307, de 23 de setembro de 1996, alterada pela Lei Federal n° 13.129, de 26 de maio de 2015, nas normas que regulam os contratos administrativos e nesta Lei, respeitados os princípios que orientam a administração pública, estabelecidos no art. 37 da Constituição Federal e na Constituição do Estado de Rondônia.
 
 **Art. 4°.** O juízo arbitral, para fins desta Lei, instituir-se-á exclusivamente por meio de órgão arbitral institucional.
 
@@ -41,7 +41,7 @@ II - deter conhecimento técnico compatível com a natureza do contrato;
 
 Major Amarante Arigolândia Porto Velho|RO. Ag 3216 2816 www.ale.ro.gov.b Cep.: 76.801.942
 
-III - não ter, com as partes nem com o litígio que lhe for submetido, relações que ca- racterizam os casos de impedimento ou suspeição de Juízes, conforme previsto no Códi- go de Processo Civil; e
+III - não ter, com as partes nem com o litígio que lhe for submetido, relações que caracterizam os casos de impedimento ou suspeição de Juízes, conforme previsto no Código de Processo Civil; e
 
 IV - ser membro de câmara inscrita no Cadastro Geral de Fornecedores de Serviços do Estado de Rondônia.
 
@@ -49,9 +49,9 @@ IV - ser membro de câmara inscrita no Cadastro Geral de Fornecedores de Serviç
 
 **Parágrafo único.** A arbitragem que envolva a administração pública será sempre de direito e respeitará o princípio da publicidade.
 
-**Art. 7°.** A arbitragem relativa aos contratos internacionais em que o Estado de Ron- dônia for parte atenderá as normas e aos tratados internacionais com eficácia no ordena- mento jurídico nacional.
+**Art. 7°.** A arbitragem relativa aos contratos internacionais em que o Estado de Rondônia for parte atenderá as normas e aos tratados internacionais com eficácia no ordenamento jurídico nacional.
 
-**Art. 8°.** O procedimento arbitral para a solução de litígio relativo a contrato, acordo ou convênio celebrado pelo Estado de Rondônia fica condicionado à existência de cláu- sula compromissória cheia ou à formação de compromisso arbitral.
+**Art. 8°.** O procedimento arbitral para a solução de litígio relativo a contrato, acordo ou convênio celebrado pelo Estado de Rondônia fica condicionado à existência de cláusula compromissória cheia ou à formação de compromisso arbitral.
 
 **Art. 9°.** O procedimento arbitral instaura-se mediante provocação de uma das partes contratantes.
 

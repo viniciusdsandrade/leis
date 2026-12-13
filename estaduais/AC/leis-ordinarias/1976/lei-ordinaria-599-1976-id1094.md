@@ -67,7 +67,7 @@ baixado_em: 2026-10-13
 
 | **N. DE CARGOS** | **DIREÇÃO** **SUPERIOR** | **CÓDIGO** **AL-DAS-101** | **N. DE** **CARGOS** | **ASSESSORAMENTO SUPERIOR** | **CÓDIGO** **AL-DAS-102** |
 | --- | --- | --- | --- | --- | --- |
-| 1 1 1 1 1 1 | Diretor Geral Diretor Administrativo Diretor Legislativo Contador Geral Diretor do Depto. Financeiro Coordenador do Serviço de Comuni- cação Social | AL-DAS-101.4 AL-DAS-101.2 AL-DAS-101.2 AL-DAS-101.2 AL-DAS-101.1 AL-DAS-101.1 | 5 1 | Assessor Técnico Assessor Técnico da Mesa | AL-DAS-102.3 AL-DAS-102.2 |
+| 1 1 1 1 1 1 | Diretor Geral Diretor Administrativo Diretor Legislativo Contador Geral Diretor do Depto. Financeiro Coordenador do Serviço de Comunicação Social | AL-DAS-101.4 AL-DAS-101.2 AL-DAS-101.2 AL-DAS-101.2 AL-DAS-101.1 AL-DAS-101.1 | 5 1 | Assessor Técnico Assessor Técnico da Mesa | AL-DAS-102.3 AL-DAS-102.2 |
 
 ## ANEXO II — QUADRO DE PESSOAL DA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA
 

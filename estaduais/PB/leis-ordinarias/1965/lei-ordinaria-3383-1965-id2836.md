@@ -23,7 +23,7 @@ Altera dispositivo da Lei nº 3.256, de 13 de janeiro de 1965.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - As Comissões devidas aos despachantes estaduais, pe- la prestação dos serviços especificados no art. 1º da Lei n° 3.116, de 28 de novembro de 1965, serão calculadas de acordo com as seguintes tabelas: TABELA "A" POR DESPACHO PARA O EXTERIOR
+**Art. 10** - As Comissões devidas aos despachantes estaduais, pela prestação dos serviços especificados no art. 1º da Lei n° 3.116, de 28 de novembro de 1965, serão calculadas de acordo com as seguintes tabelas: TABELA "A" POR DESPACHO PARA O EXTERIOR
 
 até ..............
 

@@ -21,8 +21,8 @@ LEI N.1.160, de 16 de de 1955 março o credito es-
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica aberto, pela Secretaria de Edu- cação e Saúde, o crédito especial de $ 600.000,00 (seiscentos m11 cruzeiros), afim de ocorrer às despesas com o reequipamento do Hospital Pronto Socorro da Capital: Arsenal cirúrgico, ester1l1- zação, cama de Fowler, aparelhagem para anestesia, tenda de oxigê nio e material correlato.
+**Art. 19** - Fica aberto, pela Secretaria de Educação e Saúde, o crédito especial de $ 600.000,00 (seiscentos m11 cruzeiros), afim de ocorrer às despesas com o reequipamento do Hospital Pronto Socorro da Capital: Arsenal cirúrgico, ester1l1- zação, cama de Fowler, aparelhagem para anestesia, tenda de oxigê nio e material correlato.
 
-**Art. 2°** - Revogam-se as disposições em contrá- rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de março de 1955, 678 da Proclamação da República. máfe
+**Art. 2°** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de março de 1955, 678 da Proclamação da República. máfe
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 19-março-1955 SECRETÁRIO DO GOVÊRNO

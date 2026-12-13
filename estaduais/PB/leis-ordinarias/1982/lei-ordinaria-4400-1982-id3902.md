@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4,400 , de 02 de de 19 82 junho Denomina de Perpetuo Correia Lima o Estádio de Futebol a ser cons- truído pelo Governo do Estado na cida- de de Cajazeiras. e dá outras provi - dências.
+LEI N.° 4,400 , de 02 de de 19 82 junho Denomina de Perpetuo Correia Lima o Estádio de Futebol a ser construído pelo Governo do Estado na cidade de Cajazeiras. e dá outras provi - dências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica denominado de Perpetuo Correia Lima o Estádio de Futebol a ser construído na Cidade de Cajazeiras.
 

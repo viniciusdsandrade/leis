@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 #### CAPÍTULO I GRUPO OCUPACIONAL AUDITORIA E CONTROLE INTERNO
 
-**Art. 1º** - E criado, no Serviço Civil da Administração Di- reta do Poder Executivo, o Grupo Ocupacional Auditoria e Controle Interno, de signado pelo código ACI-1800, integrado por Categorias Funcionais desdobra - das em classes compostas exclusivamente de cargos de provimento efetivo, des tinados ao desempenho das atividades específicas de auditoria e de controle interno previstas no artigo 49 da Constituição do Estado e Capitulo I, do Ti tulo X, da Lei n° 3.654, de 10 de fevereiro de 1971.
+**Art. 1º** - E criado, no Serviço Civil da Administração Direta do Poder Executivo, o Grupo Ocupacional Auditoria e Controle Interno, de signado pelo código ACI-1800, integrado por Categorias Funcionais desdobra - das em classes compostas exclusivamente de cargos de provimento efetivo, des tinados ao desempenho das atividades específicas de auditoria e de controle interno previstas no artigo 49 da Constituição do Estado e Capitulo I, do Ti tulo X, da Lei n° 3.654, de 10 de fevereiro de 1971.
 
 **Art. 2º** - O Grupo Auditoria e Controle Interno é consti - tuído pela Categoria Funcional Técnico de Controle Interno, designada pelo códiço ACI-1801.
 
@@ -39,7 +39,7 @@ Fls. 03 classes e respectivos níveis de vencimento da Categoria Funcional Técn
 
 **Art. 4º** - O Grupo Ocupacional Auditoria e Con trole Interno - ACI-1800, destina-se a atender as necessidades de recursos humanos para a realização das atividades de Controle Inter no da Administração Direta do Poder Executivo, Direta Descentraliza da, e da Indireta.
 
-**§ 19** - Os titulares de Cargos da Categoria Fun cional Técnico de Controle Interno têm lotação fixada exclusivamen- te na Secretaria Especial de Controle Interno.
+**§ 19** - Os titulares de Cargos da Categoria Fun cional Técnico de Controle Interno têm lotação fixada exclusivamente na Secretaria Especial de Controle Interno.
 
 **§ 29** - As atividades de profissões regulamenta das somente poderão ser exercidas por técnico de Controle Interno que possua a habilitação correspondente e o competente registro na respectiva entidade de fiscalização do exercício profissional.
 
@@ -67,7 +67,7 @@ Decreto do Chefe do Poder Executivo e programa de treinamento.
 
 **Art. 10** - O provimento do cargo de Técnico de Controle Interno sera feito da seguinte forma:
 
-I - 2/3 (dois terços) das vagas existentes na classe inicial serão prenchidas por candida- tos aprovados em concurso público; e
+I - 2/3 (dois terços) das vagas existentes na classe inicial serão prenchidas por candidatos aprovados em concurso público; e
 
 II - 1/3 (um terço) por servidores estaduais habi litados em provas de acesso.
 
@@ -91,23 +91,23 @@ Parágrafo Único - Os candidatos estranhos ao ser viço público estadual que f
 
 Fls. 06
 
-**§ 19** - Serão considerados para a Ascensão os atri- butos que se refiram ao interstício na classe, formação acadêmica, habilitação, desempenho funcional e exercicio de cargos de provimen to em comissão, entre outros.
+**§ 19** - Serão considerados para a Ascensão os atributos que se refiram ao interstício na classe, formação acadêmica, habilitação, desempenho funcional e exercicio de cargos de provimen to em comissão, entre outros.
 
-**§ 28** - A Ascensão implica no posicionamento do fun cionário no nível de vencimento correspondente ao seu tempo de ser- viço público, dentro da nova classe.
+**§ 28** - A Ascensão implica no posicionamento do fun cionário no nível de vencimento correspondente ao seu tempo de serviço público, dentro da nova classe.
 
 #### CAPÍTULO VI DISPOSIÇÕES GERAIS
 
-**Art. 13** - Os funcionários que integram o Grupo Au- ditoria e Controle Interno estão sujeitos à jornada de trabalho es- tabelecida pela repartição, de conformidade com o respectivo funcio namento, observado o minimo de 30 (trinta) horas semanais, podendo serem convocados para a prestação de serviço extraordinário sempre que o exigir o interesse do serviço.
+**Art. 13** - Os funcionários que integram o Grupo Auditoria e Controle Interno estão sujeitos à jornada de trabalho estabelecida pela repartição, de conformidade com o respectivo funcio namento, observado o minimo de 30 (trinta) horas semanais, podendo serem convocados para a prestação de serviço extraordinário sempre que o exigir o interesse do serviço.
 
 **Art. 14** - A Gratificação de Atividades Especiais a que fazem jus os titulares do cargo Técnico de Controle Interno, na forma e condições do artigo 22, da Lei n° 4.830, de 14 de junho de 1986, é devida mensalmente à base de 80% (oitenta por cento), calcu lados sobre o valor do nível de vencimento do cargo efetivo.
 
-**Art. 15** - Aplica-se aos ocupantes de cargos e fun ções de direção, chefia, assessoramento, inclusive o especial, as- sistência e secretariado da Estrutura Organizacional Básica e Regu- lamento da Secretaria Especial de Controle Interno o sistema de re- tribuição estabelecido pelo artigo 68, da Lei n° 3.600, de 14 de no vembro de 1969, e sua regulamentação.
+**Art. 15** - Aplica-se aos ocupantes de cargos e fun ções de direção, chefia, assessoramento, inclusive o especial, assistência e secretariado da Estrutura Organizacional Básica e Regulamento da Secretaria Especial de Controle Interno o sistema de retribuição estabelecido pelo artigo 68, da Lei n° 3.600, de 14 de no vembro de 1969, e sua regulamentação.
 
 Parágrafo Único - O sistema de retribuição de que trata o "caput" deste artigo não se aplica aos cargos de Secretario de Estado, símbolo SE-1.
 
 **Art. 16** - Aos funcionários que integram o Grupo Au ditoria e Controle Interno - ACI-1800 é vedado o desempenho de atri buições diversas daquelas constantes das especificações de classe a que pertencerem.
 
-Parágrafo Único - Os funcionários a que se refere o "caput" deste artigo somente poderão ser postos à disposição de ou- tros órgãos ou entidades da administração pública para exercer car- gos de provimento em comissão de direção ou assessoramento superior, salvo os casos previstos em lei, ou a critério do Covernador do Es-
+Parágrafo Único - Os funcionários a que se refere o "caput" deste artigo somente poderão ser postos à disposição de outros órgãos ou entidades da administração pública para exercer cargos de provimento em comissão de direção ou assessoramento superior, salvo os casos previstos em lei, ou a critério do Covernador do Es-
 
 Fls. 07 tado.
 

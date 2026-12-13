@@ -21,7 +21,7 @@ LEI N.° 3.183 Junho de 1964 Autoriza a conces - são de auxílio às Festividad
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a con- ceder um auxflio de Cr$ 1.000.000, 00 (hum milhão de cruzeiros) para as festi vidades comemorativas do Centenario de Cajazeiras.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder um auxflio de Cr$ 1.000.000, 00 (hum milhão de cruzeiros) para as festi vidades comemorativas do Centenario de Cajazeiras.
 
 **Art. 2º** - O Chefe do Executivo fica autorizado a a - brir, pela Secretaria de Educação e Cultura, o crédito especial necessário de Cr$ 1.000.000, 00 (hum milhão de cruzeiros), no corrente exercício, para fa - zer face às despesas criadas no artigo anterior.
 

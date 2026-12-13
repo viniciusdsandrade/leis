@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR PEDRO
 fonte: "https://sapl.campinas.sp.leg.br/norma/2899"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2001/2899/2899_texto_integral.pdf"
 sha256_fonte: "d7cea6639d1281936fa829404a3a2a35f57288009cac26dacc8f97a70ae74bfe"
-sha256_texto: "e0201768ae3be7f83870594788b579523f5cf01fd8eba9dd268626318771c63b"
+sha256_texto: "20d9e89f552e9ee0e4eec5e1055a81ff1c53f1b068ca0df322dda303e24e160c"
 baixado_em: "2026-10-30"
 ---
 
@@ -21,7 +21,7 @@ Publicado na Secretaria da Câmara Municipal de Campinas em 19/11/2001
 
 DECRETO-LEGISLATIVO Nº. 1470, DE 19 DE NOVEMBRO DE 2001 CONCEDE MEDALHA CARLOS GOMES À CAROLINA ENGLER
 
-A Câmara Municipal aprovou e eu, Romeu Santini, seu Presidente, promulgo o seguinte Decreto- legislativo:
+A Câmara Municipal aprovou e eu, Romeu Santini, seu Presidente, promulgo o seguinte Decreto-legislativo:
 
 **Art. 1º.** - Fica concedida a Medalha Carlos Gomes à Carolina Engler, pelos relevantes serviços prestados no campo das artes, como fotógrafa.
 

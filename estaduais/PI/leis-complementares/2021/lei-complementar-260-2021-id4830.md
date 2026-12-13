@@ -489,7 +489,7 @@ d) zelar pelo cumprimento do regulamento interno do edifício, evitando o uso in
 
 f) fazer chamadas telefônicas, requisições de material, registro e expedição de documentos e outras tarefas correlatas, seguindo os processos de rotina, para cumprir e agilizar os serviços no setor em colaboração com a chefia;
 
-g) receber visitantes que procuram a administração da unidade, prestando- lhes as informações necessárias para atender às solicitações dos mesmos;
+g) receber visitantes que procuram a administração da unidade, prestando-lhes as informações necessárias para atender às solicitações dos mesmos;
 
 h) elaborar relatórios periódicos, fazendo exposições pertinentes, para informar seu superior imediato sobre o andamento dos trabalhos;
 

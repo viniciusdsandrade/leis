@@ -23,11 +23,11 @@ O GOVEHNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lO - Fica criada na estrutura da Administr ação Direta do Poder Executivo Estadual a Secretari a de Articulaç ão Municipal .
 
-**Art. 20** - A Secretari a de Articulaç ão Municipal é órgão do primeiro nível hierárquic o na Administr ação Direta do Po- der Executivo Estadual, de natureza substantiv a, vinculada direta- mente ao Gabinete do Governado r.
+**Art. 20** - A Secretari a de Articulaç ão Municipal é órgão do primeiro nível hierárquic o na Administr ação Direta do Poder Executivo Estadual, de natureza substantiv a, vinculada diretamente ao Gabinete do Governado r.
 
-**Art. 30** - t competênc ia Geral da Secretari a de Ar- ticulação Municipal .
+**Art. 30** - t competênc ia Geral da Secretari a de Articulação Municipal .
 
-I - Atuar, junto ao Governado r do Estado, co- mo órgão de Assessoram ento na promoção de relações públicas, in- clusive as de natureza protocola r, com Autoridad es represent ativas Municipai s;
+I - Atuar, junto ao Governado r do Estado, como órgão de Assessoram ento na promoção de relações públicas, inclusive as de natureza protocola r, com Autoridad es represent ativas Municipai s;
 
 II - Articular -se com Orgãos do Poder Público Estadual visando a integração da política de ação municipal ;
 
@@ -47,7 +47,7 @@ V - Acomp anhar, junto aos demai s níveis Gover namen tais e na esfera privad a
 
 VI - Realiz ar outras ativid ades corre latas.
 
-Art. 42.- A estrut ura organ izacio nal da Secre taria de Articu lação munic ipal é compo sta por unidad es Admi nistra tivas , subord inadas direta mente ao Gabin ete do Secre tário de Articu lação Munic ipal, defini das por níveis de hierar quia, instit uídas na for- ma estabe lecida do anexo I desta Lei.
+Art. 42.- A estrut ura organ izacio nal da Secre taria de Articu lação munic ipal é compo sta por unidad es Admi nistra tivas , subord inadas direta mente ao Gabin ete do Secre tário de Articu lação Munic ipal, defini das por níveis de hierar quia, instit uídas na forma estabe lecida do anexo I desta Lei.
 
 **Art. 52** - As unidad es admin istrati vas que compõe m a estrut ura organ izacio nal da Secre taria de Articu lação Munic ipal são dirigi das por titula res de cargos de provim ento em comis são, de livre nomea ção e exone ração pelo Gover nador, criado s na forma consta nte do anexo II desta Lei.
 
@@ -61,7 +61,7 @@ I - Trans ferir para a Secre taria de Articu - lação Munic ipal o planej ament
 
 II - Estab elecer por Decre to o regula mento da Secre taria de Articu lação Munic ipal;
 
-III - Exped ir Decre tos e dem atos norma ti- vos que se fizere m neces sários à sua execu ção.
+III - Exped ir Decre tos e dem atos norma tivos que se fizere m neces sários à sua execu ção.
 
 Fl. 03
 
@@ -69,7 +69,7 @@ Art . 7Q - Par a ate nde r as des pes as da exe cuç ao des ta Lei , fic a o Pod
 
 Art . SQ - Rev oga das as dis pos içõ es em con trá rio , est a Lei ent ra em vig or na dat a de sua pub lica ção .
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Joã o Pes soa , 24 de sete mb ro de 199 3; lOSQ da Pro cla ma ção da Re- púb lica .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em Joã o Pes soa , 24 de sete mb ro de 199 3; lOSQ da Pro cla ma ção da Repúb lica .
 
 A~'UUR CUNHA LIMA
 

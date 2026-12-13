@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Autor Executivo Municip
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/15652"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2013/15652/15652_texto_integral.pdf"
 sha256_fonte: "b33fb10b2335370c43072aecb8e538d5655b9ad138e0920a81ec38ff6a9e182a"
-sha256_texto: "98a18ece2cb9140041582708a7272e934740a281dc729fa92fdca4126c922064"
+sha256_texto: "31c7ff3abbb16704a130a0baa93f0ba23fbbb64693bf56ef82fd7067823cf633"
 baixado_em: "2026-12-07"
 ---
 
@@ -175,7 +175,7 @@ V - 02 (dois) níveis no padrão de vencimento tratando-se de pós-graduação n
 
 **§ 2°** Para fins de concessão da progressão por mérito será observada a ordem de classificação obtida pelo servidor no processo de avaliação de desenvolvimento funcional anual, observado o interstício mínimo de 03 (três) anos, para efeito de implantação.
 
-**§ 3°** Terão direito à progressão por mérito os servidores vinculados a esta Lei, resguardando- se a proporcionalidade nas diferentes categorias funcionais e resultados obtidos na avaliação funcional, conforme regulamentação.
+**§ 3°** Terão direito à progressão por mérito os servidores vinculados a esta Lei, resguardando-se a proporcionalidade nas diferentes categorias funcionais e resultados obtidos na avaliação funcional, conforme regulamentação.
 
 **Art. 25.** Cada progressão por mérito corresponderá à mudança de um padrão de vencimento correspondente ao cargo ocupado pelo servidor, conforme anexo III.
 

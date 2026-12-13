@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137815
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137815/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137815"
-sha256_texto: "d1e4032b542573b298d17fb7a796d7a733e5187c1db58c663809b6134d1f45f7"
+sha256_texto: "baaf0939b0b95167396e66dc8a4dde3eca4f116259201c7390f5de0866bb271f"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 111, de 2 de maio de 2024
@@ -149,7 +149,7 @@ II - no caso de empresa de pequeno porte, aufira, em cada ano-calendário, recei
 
 **Art. 30.** A exclusão do Simples Nacional, mediante comunicação das microempresas ou das empresas de pequeno porte, dar-se-á:
 
-IV - obrigatoriamente, quando ultrapassado, no ano-calendário, o limite de receita bruta previsto no inciso II do caput do art. 3º, quando não estiver no ano- calendário de início de atividade.
+IV - obrigatoriamente, quando ultrapassado, no ano-calendário, o limite de receita bruta previsto no inciso II do caput do art. 3º, quando não estiver no ano-calendário de início de atividade.
 
 **§ 1º** A exclusão deverá ser comunicada à Secretaria da Receita Federal: (...)
 

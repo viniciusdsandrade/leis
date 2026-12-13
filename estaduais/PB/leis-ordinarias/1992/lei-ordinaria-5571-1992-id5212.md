@@ -25,13 +25,13 @@ Art. lQ - Fica o Pode r Exec utivo auto rizad o a firm ar acord o de parce lame 
 
 Art. 2Q - Para pagam ento de pres tação do prin cipa l e de seus aces sório s, e de cont ribui ções norm ais de que trata o artig o ante rior, fica o Chef e do Pode r Exec utivo auto rizad o a utili zar, vin cula r e perm itir a reten ção de parc elas do Fund o de Part icipa ção dos Estad os - FPE.
 
-Art. JQ - O Pode r Exec utivo cons igna rá nos orçam entos anua l e plur ianu al dos õrgã os bene ficia dos com o parc elam ento ,de que trata o artig o lQ, dotaç ões espe cífic as para o pagam ento de cont ri- buiçõ es norm ais e para a amor tizaç ão do prin cipa l e aces sório s re- sulta ntes do cump rimen to desta Lei.
+Art. JQ - O Pode r Exec utivo cons igna rá nos orçam entos anua l e plur ianu al dos õrgã os bene ficia dos com o parc elam ento ,de que trata o artig o lQ, dotaç ões espe cífic as para o pagam ento de cont ri- buiçõ es norm ais e para a amor tizaç ão do prin cipa l e aces sório s resulta ntes do cump rimen to desta Lei.
 
 Art. 4Q - Esta Lei entr ará em vigo r na data de s blica ção, revog adas as disp osiçõ es em cont rário .
 
 CAE/ nvs
 
--2- PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 23 de abril de 1992; 1040 da Proclamação da Repú- blica.
+-2- PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 23 de abril de 1992; 1040 da Proclamação da República.
 
 GOVERNADOR
 

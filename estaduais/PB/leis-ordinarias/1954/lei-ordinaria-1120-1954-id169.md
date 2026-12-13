@@ -21,7 +21,7 @@ LEI N. 1.120, de 28 de dezembro de 19 54 Inclui cargos na Tabela dos iso lados d
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Ficam incluidos na Tabela dos isola dos de provimento efetivo do Quadro Permanente do Estado e classi- ficados no padrão "O", os corgos de Diretor da Divisão de Fiscali- zação e Inspeção e de Inspetor da Polícia Marítima e Aérea, lota - dos respectivemente nos Departamentos da Fazenda e da Polícia Ci - Vil.
+**Art. 18** - Ficam incluidos na Tabela dos isola dos de provimento efetivo do Quadro Permanente do Estado e classificados no padrão "O", os corgos de Diretor da Divisão de Fiscalização e Inspeção e de Inspetor da Polícia Marítima e Aérea, lota - dos respectivemente nos Departamentos da Fazenda e da Polícia Ci - Vil.
 
 **Art. 20** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 28 de dezembro de 1954, 668 da Proclamação da Repúb11 ca.
 

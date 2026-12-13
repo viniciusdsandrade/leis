@@ -21,6 +21,6 @@ LEI N. 1.774 de 25 de Novembro de 1957 Abre credito especial.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 1º** - Fica aberto, pela Secretaria do Governo, o crédito especial de 0) 300.000,00 (trezentos mil cruzeiros) para ocor- rer às despesas com a recepção ao Senhor Presidente da Republica e so lenidades programadas para essa oportunidade.
+**Art. 1º** - Fica aberto, pela Secretaria do Governo, o crédito especial de 0) 300.000,00 (trezentos mil cruzeiros) para ocorrer às despesas com a recepção ao Senhor Presidente da Republica e so lenidades programadas para essa oportunidade.
 
-**Art. 2°** - Esta Lei entrara em vigor na data de sua pu- blicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 25 de Novembro de 1957, 69º da Proclamação da Renublica.
+**Art. 2°** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 25 de Novembro de 1957, 69º da Proclamação da Renublica.

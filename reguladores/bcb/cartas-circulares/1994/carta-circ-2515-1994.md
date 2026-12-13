@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002515
 
-Divulga demonstrativos do saldo exigi- vel de que trata a Circular n. 2.511, de 02.12.94, e presta outros esclareci- mentos.
+Divulga demonstrativos do saldo exigivel de que trata a Circular n. 2.511, de 02.12.94, e presta outros esclarecimentos.
 
-Tendo em conta a edicao da Circular n. 2.511, de 02.12.94, que instituiu recolhimento compulsorio/encaixe obrigatorio sobre operacoes ativas e passivas, esclarecemos que, para fins de apuracao da exigibilidade de recolhimento, em se tratando das opera- coes caracterizadas como de assuncao de obrigacoes (item III da cita- da Circular) nao contabilizadas na respectiva rubrica contabil (4.9.9.12.00-1), devera ser observado o seguinte escalonamento:
+Tendo em conta a edicao da Circular n. 2.511, de 02.12.94, que instituiu recolhimento compulsorio/encaixe obrigatorio sobre operacoes ativas e passivas, esclarecemos que, para fins de apuracao da exigibilidade de recolhimento, em se tratando das operacoes caracterizadas como de assuncao de obrigacoes (item III da citada Circular) nao contabilizadas na respectiva rubrica contabil (4.9.9.12.00-1), devera ser observado o seguinte escalonamento:
 
 I - operacoes contratadas ate 02.12.94:
 
@@ -32,9 +32,9 @@ II - operacoes contratadas a partir de 05.12.94:
 
 a) Instituicoes do Grupo A, a partir do periodo de calculo de 08.12.94 a 14.12.94;
 
-b) Instituicoes do Grupo B e aquelas sujeitas ao dis- posto na Circular n. 2.476, de 08.09.94, a partir do periodo de cal- culo de 05.12.94 a 09.12.94.
+b) Instituicoes do Grupo B e aquelas sujeitas ao disposto na Circular n. 2.476, de 08.09.94, a partir do periodo de calculo de 05.12.94 a 09.12.94.
 
-2. As informacoes de que trata o item anterior deverao ser prestadas mediante o preenchimento do DEMONSTRATIVO - SALDO DE OPERACOES ATIVAS E PASSIVAS -- MODELO A (item III do art.1. da Circu- lar n. 2.511, anexo I a esta Carta-Circular), que devera ser entregue a Delegacia Regional do Banco Central onde jurisdicionada a institui- cao financeira ate o penultimo dia util anterior ao de ajuste da po- sicao respectiva.
+2. As informacoes de que trata o item anterior deverao ser prestadas mediante o preenchimento do DEMONSTRATIVO - SALDO DE OPERACOES ATIVAS E PASSIVAS -- MODELO A (item III do art.1. da Circular n. 2.511, anexo I a esta Carta-Circular), que devera ser entregue a Delegacia Regional do Banco Central onde jurisdicionada a institui- cao financeira ate o penultimo dia util anterior ao de ajuste da po- sicao respectiva.
 
 3. A codificacao no Catalogo de Documentos (CADOC), para as informacoes de que trata o item anterior e a seguinte:
 
@@ -42,7 +42,7 @@ SEGMENTO Bancos Multiplos...................................... 26.1.1.403-5 Ban
 
 4. O ajuste do recolhimento de que se trata sera efetuado nos dias a seguir discriminados, esclarecido que, na hipotese de nao ser dia util, sera realizado no dia util imediatamente seguinte:
 
-a) Instituicoes do Grupo A e aquelas sujeitas ao dis- posto na Circular n. 2.476, de 08.09.94 - sexta-feira seguinte ao periodo de calculo; e
+a) Instituicoes do Grupo A e aquelas sujeitas ao disposto na Circular n. 2.476, de 08.09.94 - sexta-feira seguinte ao periodo de calculo; e
 
 b) Instituicoes do Grupo B - terca-feira da semana subsequente ao periodo de calculo.
 
@@ -60,15 +60,15 @@ SEGMENTO Bancos Multiplos...................................... 26.1.1.404-2 Ban
 
 10. Fica esclarecido que o recolhimento compulsorio de que trata a Circular n. 2.447, de 13.07.94, permanecera sendo efetuado mediante a vinculacao de titulos federais no Sistema Especial de Li- quidacao e de Custodia (SELIC).
 
-11. As operacoes ativas e passivas ja alcancadas pelo re- colhimento compulsorio/encaixe obrigatorio de que tratam as Circula- res n.s 2.447, de 13.07.94, 2.498 e 2.499, de 20.10.94, permanecem sujeitas as normas ali estabelecidas, nao se aplicando, em consequen- cia, a tais operacoes, o disposto na Circular n. 2.511.
+11. As operacoes ativas e passivas ja alcancadas pelo recolhimento compulsorio/encaixe obrigatorio de que tratam as Circulares n.s 2.447, de 13.07.94, 2.498 e 2.499, de 20.10.94, permanecem sujeitas as normas ali estabelecidas, nao se aplicando, em consequencia, a tais operacoes, o disposto na Circular n. 2.511.
 
-12. A instituicao que nao tenha realizado operacoes sob as modalidades sujeitas ao disposto na Circular n. 2.511 e que apresente declaracao nesse sentido a Delegacia Regional do Banco Central onde jurisdicionada, ate a data prevista para a entrega do primeiro de- monstrativo, fica dispensada do envio dos demonstrativos anexos a es- ta Carta-Circular enquanto nao realizar qualquer de tais operacoes.
+12. A instituicao que nao tenha realizado operacoes sob as modalidades sujeitas ao disposto na Circular n. 2.511 e que apresente declaracao nesse sentido a Delegacia Regional do Banco Central onde jurisdicionada, ate a data prevista para a entrega do primeiro demonstrativo, fica dispensada do envio dos demonstrativos anexos a esta Carta-Circular enquanto nao realizar qualquer de tais operacoes.
 
-13. As operacoes ativas ou passivas realizadas entre ins- tituicoes financeiras e fundos de investimento nao estao sujeitas ao disposto na Circular n. 2.511.
+13. As operacoes ativas ou passivas realizadas entre instituicoes financeiras e fundos de investimento nao estao sujeitas ao disposto na Circular n. 2.511.
 
 14. Excepcionalmente, as instituicoes do grupo "B" poderao prestar as informacoes relativas ao primeiro periodo de calculo ate 13.12.94.
 
-15. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+15. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 09 de dezembro de 1994
 
@@ -82,7 +82,7 @@ IDENTIFICACAO DO DOCUMENTO
 
 :01 CODIGO CADOC :02 N. DE ORDEM : : : :
 
-DEMONSTRATIVO - SALDO DE OPERACOES ATI- VAS E PASSIVAS - CIRCULAR N. 2.511 - MODELO A
+DEMONSTRATIVO - SALDO DE OPERACOES ATIVAS E PASSIVAS - CIRCULAR N. 2.511 - MODELO A
 
 PERIODO DE CALCULO
 
@@ -122,9 +122,9 @@ Campos 05 e 06 - Preencher conforme indicado.
 
 QUADRO - VALORES SUJEITOS A RECOLHIMENTO
 
-Campo 07 - Preencher com os dias uteis do periodo de calculo, no for- mato DD/MM/AA. Campo 08 - Preencher, para os dias uteis constantes no Campo 07, com os saldos das operacoes realizadas ate 02.12.94. Campo 09 - Preencher, para os dias uteis constantes no Campo 07, com os saldos das operacoes realizadas a partir de 05.12.94. Campos 10 e 11 - Preencher com a soma dos valores incritos nos Campos 08 e 09, respectivamente. Campos 12 e 13 - Preencher com as medias aritmeticas dos valores ins- critos nos Campos 08 e 09, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo. Campo 14 - Para os periodos de calculo pertencentes ao mes de dezem- bro de 1994, preencher com 0 (zero).
+Campo 07 - Preencher com os dias uteis do periodo de calculo, no formato DD/MM/AA. Campo 08 - Preencher, para os dias uteis constantes no Campo 07, com os saldos das operacoes realizadas ate 02.12.94. Campo 09 - Preencher, para os dias uteis constantes no Campo 07, com os saldos das operacoes realizadas a partir de 05.12.94. Campos 10 e 11 - Preencher com a soma dos valores incritos nos Campos 08 e 09, respectivamente. Campos 12 e 13 - Preencher com as medias aritmeticas dos valores inscritos nos Campos 08 e 09, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo. Campo 14 - Para os periodos de calculo pertencentes ao mes de dezembro de 1994, preencher com 0 (zero).
 
-Para os periodos de calculo seguintes, aplicar as aliquo- tas indicadas sobre o Campo 12: Grupo A periodo de 05.01 a 11.01.95: 15% (quinze por cento); periodo de 12.01 a 18.01.95: 30% (trinta por cento); periodo de 19.01 a 25.01.95: 45% (quarenta e cinco por cento); a partir do periodo de 26.01 a 01.02.95: 60% (sessenta por cento). Grupo B periodo de 02.01 a 06.01.95: 15% (quinze por cento); periodo de 09.01 a 13.01.95: 30% (trinta por cento); periodo de 16.01 a 20.01.95: 45% (quarenta e cinco por cento); a partir do periodo de 23.01 a 27.01.95: 60% (sessenta por cento). Campos 15 e 16 - Preencher conforme indicado no demonstrativo.
+Para os periodos de calculo seguintes, aplicar as aliquotas indicadas sobre o Campo 12: Grupo A periodo de 05.01 a 11.01.95: 15% (quinze por cento); periodo de 12.01 a 18.01.95: 30% (trinta por cento); periodo de 19.01 a 25.01.95: 45% (quarenta e cinco por cento); a partir do periodo de 26.01 a 01.02.95: 60% (sessenta por cento). Grupo B periodo de 02.01 a 06.01.95: 15% (quinze por cento); periodo de 09.01 a 13.01.95: 30% (trinta por cento); periodo de 16.01 a 20.01.95: 45% (quarenta e cinco por cento); a partir do periodo de 23.01 a 27.01.95: 60% (sessenta por cento). Campos 15 e 16 - Preencher conforme indicado no demonstrativo.
 
 QUADRO - DECLARACAO
 
@@ -136,7 +136,7 @@ IDENTIFICACAO DO DOCUMENTO
 
 :01 CODIGO CADOC :02 N. DE ORDEM : : : :
 
-DEMONSTRATIVO - SALDO DE OPERACOES ATI- VAS E PASSIVAS - CIRCULAR N. 2.511 - MODELO B
+DEMONSTRATIVO - SALDO DE OPERACOES ATIVAS E PASSIVAS - CIRCULAR N. 2.511 - MODELO B
 
 PERIODO DE CALCULO
 
@@ -188,13 +188,13 @@ Campos 05 e 06 - Preencher conforme indicado no demonstrativo.
 
 QUADRO - VALORES SUJEITOS A RECOLHIMENTO
 
-Campo 07 - Preencher com os dias uteis do periodo de calculo, no for- mato DD/MM/AA. Campos 08 a 12 - Preencher, para os dias uteis constantes do campo 07, com os saldos das operacoes ativas nas modalidades previstas nos itens I, II, IV, V e VI do art. 1. da Circu- lar n. 2.511, realizadas ate 02.12.94. Campos 13 a 17 - Preencher com a soma dos valores inscritos nos cam- pos 08 a 12, respectivamente. Campos 18 a 22 - Preencher com as medias aritmeticas dos valores ins- critos nos campos 08 a 12, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo. Campo 23 - Preencher conforme indicado no demonstrativo. Campo 24 - Preencher com os dias uteis do periodo de calculo, no for- mato DD/MM/AA. Campos 25 a 28 - Preencher, para os dias uteis constantes do campo 24, com os saldos das operacoes passivas nas modalidades previstas nos itens I, II, V e VI do art. 1. da Circular n. 2.511, realizadas ate 02.12.94. Campos 29 a 32 - Preencher com a soma dos valores inscritos nos cam- pos 25 a 28, respectivamente. Campos 33 a 36 - Preencher com as medias aritmeticas dos valores ins- critos nos campos 25 a 28, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo. Campo 37 - Preencher conforme indicado no demonstrativo. Campo 38 - Preencher com os dias uteis do periodo de calculo, no for- mato DD/MM/AA. Campos 39 a 43 - Preencher, para os dias uteis constantes do campo 38, com os saldos das operacoes ativas nas modalidades previstas nos itens I, II, IV, V e VI do art. 1. da Circu- lar n. 2.511, realizadas a partir de 05.12.94. Campos 44 a 48 - Preencher com a soma dos valores inscritos nos cam- pos 39 a 43, respectivamente. Campos 49 a 53 - Preencher com as medias aritmeticas dos valores ins- critos nos campos 39 a 43, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
+Campo 07 - Preencher com os dias uteis do periodo de calculo, no formato DD/MM/AA. Campos 08 a 12 - Preencher, para os dias uteis constantes do campo 07, com os saldos das operacoes ativas nas modalidades previstas nos itens I, II, IV, V e VI do art. 1. da Circular n. 2.511, realizadas ate 02.12.94. Campos 13 a 17 - Preencher com a soma dos valores inscritos nos campos 08 a 12, respectivamente. Campos 18 a 22 - Preencher com as medias aritmeticas dos valores inscritos nos campos 08 a 12, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo. Campo 23 - Preencher conforme indicado no demonstrativo. Campo 24 - Preencher com os dias uteis do periodo de calculo, no formato DD/MM/AA. Campos 25 a 28 - Preencher, para os dias uteis constantes do campo 24, com os saldos das operacoes passivas nas modalidades previstas nos itens I, II, V e VI do art. 1. da Circular n. 2.511, realizadas ate 02.12.94. Campos 29 a 32 - Preencher com a soma dos valores inscritos nos campos 25 a 28, respectivamente. Campos 33 a 36 - Preencher com as medias aritmeticas dos valores inscritos nos campos 25 a 28, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo. Campo 37 - Preencher conforme indicado no demonstrativo. Campo 38 - Preencher com os dias uteis do periodo de calculo, no formato DD/MM/AA. Campos 39 a 43 - Preencher, para os dias uteis constantes do campo 38, com os saldos das operacoes ativas nas modalidades previstas nos itens I, II, IV, V e VI do art. 1. da Circular n. 2.511, realizadas a partir de 05.12.94. Campos 44 a 48 - Preencher com a soma dos valores inscritos nos campos 39 a 43, respectivamente. Campos 49 a 53 - Preencher com as medias aritmeticas dos valores inscritos nos campos 39 a 43, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
 
-Campo 54 - Preencher com os dias uteis do periodo de calculo, no for- mato DD/MM/AA. Campos 55 a 58 - Preencher, para os dias uteis constantes do campo 54, com os saldos das operacoes passivas nas modalidades previstas nos itens I, II, V e VI do art. 1. da Circular n. 2.511, realizadas a partir de 05.12.94. Campos 59 a 62 - Preencher com a soma dos valores inscritos nos cam- pos 55 a 58, respectivamente. Campos 63 a 66 - Preencher com as medias aritmeticas dos valores ins- critos nos campos 55 a 58, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
+Campo 54 - Preencher com os dias uteis do periodo de calculo, no formato DD/MM/AA. Campos 55 a 58 - Preencher, para os dias uteis constantes do campo 54, com os saldos das operacoes passivas nas modalidades previstas nos itens I, II, V e VI do art. 1. da Circular n. 2.511, realizadas a partir de 05.12.94. Campos 59 a 62 - Preencher com a soma dos valores inscritos nos campos 55 a 58, respectivamente. Campos 63 a 66 - Preencher com as medias aritmeticas dos valores inscritos nos campos 55 a 58, respectivamente, tomando-se por base o numero de dias uteis do periodo de calculo.
 
 QUADRO - CALCULO DA EXIGIBILIDADE
 
-Campo 67 - Para os periodos de calculo pertencentes ao mes de dezem- bro de 1994, prencher com 0 (zero). Para os periodos de calculo a seguir, aplicar as aliquotas indicadas sobre o campo 23: periodo de 02.01 a 06.01.95: 4% (quatro por cento); periodo de 09.01 a 13.01.95: 8% (oito por cento); periodo de 16.01 a 20.01.95: 12% (doze por cento); a partir do periodo de 23.01 a 27.01.95: 15% (quinze por cento. Campo 68 - Para os periodos de calculo pertencentes ao mes de dezem- bro de 1994, prencher com 0 (zero). Para os periodos de calculo a seguir, aplicar as aliquotas indicadas sobre o campo 37: periodo de 02.01 a 06.01.95: 7,5% (sete e meio por cento); periodo de 09.01 a 13.01.95: 15% (quinze por cento);
+Campo 67 - Para os periodos de calculo pertencentes ao mes de dezembro de 1994, prencher com 0 (zero). Para os periodos de calculo a seguir, aplicar as aliquotas indicadas sobre o campo 23: periodo de 02.01 a 06.01.95: 4% (quatro por cento); periodo de 09.01 a 13.01.95: 8% (oito por cento); periodo de 16.01 a 20.01.95: 12% (doze por cento); a partir do periodo de 23.01 a 27.01.95: 15% (quinze por cento. Campo 68 - Para os periodos de calculo pertencentes ao mes de dezembro de 1994, prencher com 0 (zero). Para os periodos de calculo a seguir, aplicar as aliquotas indicadas sobre o campo 37: periodo de 02.01 a 06.01.95: 7,5% (sete e meio por cento); periodo de 09.01 a 13.01.95: 15% (quinze por cento);
 
 periodo de 16.01 a 20.01.95: 22,5% (vinte e dois e meio por cento); a partir do periodo de 23.01 a 27.01.95: 30% (trinta por cento. Campos 69 a 71 - Preencher conforme indicado no demonstrativo.
 

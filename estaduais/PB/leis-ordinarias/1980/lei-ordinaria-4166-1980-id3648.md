@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA
 
 LEI N° 4.166 , de 11 de agosto de 1980 Cria cargos de Secretário Extraordinário e da outras providências.
 
-O Governador do Estado da Paraíba, no uso das atribuições que lhe conferem os arts. 60, inciso III, e 36 da Constitui- ção do Estado, sanciona e promulga a seguinte Lei:
+O Governador do Estado da Paraíba, no uso das atribuições que lhe conferem os arts. 60, inciso III, e 36 da Constituição do Estado, sanciona e promulga a seguinte Lei:
 
 **Art. 1°** - Ficam criados três (03) cargos de Secretário Extraordinário, com a finalidade de coordenar as atividades de Comu nicação, Saneamento, Habitação, Esporte e Turismo no Estado.
 

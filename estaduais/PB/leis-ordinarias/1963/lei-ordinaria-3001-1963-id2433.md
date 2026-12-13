@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Para o cumprimento da presente Lei, fica o Govêrno do Estado autorizado a abrir o crédito especial necessário, que constará da futu - ra proposta orçamentária, com vigência em dois exercícios.
 
-**Art. 3º** - Revogadas as disposições em contrário, esta Lei en- trará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Abril de 1963; 759 da Proclamação da República
+**Art. 3º** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Abril de 1963; 759 da Proclamação da República
 
 ¿ PUBLICADO NO D. OFICIAL DESTE DATA \_/ 19.63

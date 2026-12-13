@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147049
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147049/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147049"
-sha256_texto: "ff25efb514636244fe3dfc6df4e09f4b02c2dccc5080817eda369b43d8600b37"
+sha256_texto: "54984c66e7c65339c0ce45668c68c1dcab6b2d2caf3c25c7032beafa0c268627"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Disit/SRRF04 nº 4055, de 9 de outubro de 2025
@@ -289,7 +289,7 @@ h) na prática, o julgado somente regulará os fatos geradores ocorridos a parti
 
 i) as ações judiciais ajuizadas até 17/09/2021, incluindo o dia 17/09/2021, ainda que preventivas, foram ressalvadas da modulação temporal, sendo a elas aplicáveis o entendimento firmado no Tema n° 962, desde que atendidos os prazos prescricionais. Nesses casos, a carreira encontra-se dispensada de atuar, a teor do art. 19, VI, “a”, da
 
-Lei n° 10.522, de 2002, com base no aludido precedente, orientando- se a reconhecer a procedência do pedido, não impugnar o cumprimento de sentença e pugnar pela não condenação de honorários advocatícios com fulcro no art. 19, § 1°, da Lei n° 10.522, de
+Lei n° 10.522, de 2002, com base no aludido precedente, orientando-se a reconhecer a procedência do pedido, não impugnar o cumprimento de sentença e pugnar pela não condenação de honorários advocatícios com fulcro no art. 19, § 1°, da Lei n° 10.522, de
 
 2002;
 

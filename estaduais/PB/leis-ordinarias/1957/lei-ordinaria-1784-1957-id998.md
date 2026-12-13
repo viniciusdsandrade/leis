@@ -23,6 +23,6 @@ O Presidente de Assembléia faz saber que o Podor Lo - gislativo do Estado decre
 
 **Art. 18** - Fica elevada para & 720.000,00 (setecentos e vinte mil cruzeiros) anuais a subrenção concedida à Santa Casa de Misericórdia, para o Hospital Santa Isabel, pela Lei n$ 962, de 16 de Novembro de 1953.
 
-**Art. 28** - O pagamento da despesa criada pola prezen- te lei dererá constar do Orçamento do Estado, para o exercício fi- nanceiro de 1958.
+**Art. 28** - O pagamento da despesa criada pola prezen- te lei dererá constar do Orçamento do Estado, para o exercício financeiro de 1958.
 
 **Art. 38** - A presente Lei entrará em vigor na data de sus publicação, revogadas as disposições em contrário. Paço da Assembléia Logislativa do Bstado da Paraíba, 18 de Dezembro de 1957• Grain trovand e 2M PRESIDENTE 18 SECRETÁRIO batime conivenda en 28 SECRETARIO

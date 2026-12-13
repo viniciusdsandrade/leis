@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MESA DA CAMARA
 fonte: "https://sapl.campinas.sp.leg.br/norma/43894"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/43894/43894_texto_integral.pdf"
 sha256_fonte: "50d27b298c269ad9a367b0d415820b56d69c892b101cbd655fb25326f8ba6fb1"
-sha256_texto: "642b7337f2567fa486d03fd524191b336ebacc471744368255c45a959ab6e448"
+sha256_texto: "6fbb42d86b054556392e0df795a15eba7e91bda5eee539dfcaaaf71c24724ae8"
 baixado_em: "2026-10-30"
 ---
 
@@ -37,7 +37,7 @@ XIV - exercer a consultoria jurídica prestando assessoramento técnico-jurídic
 
 **Art. 4º** - Fica acrescido o art. 28-A à Resolução nº 886, de 17 de fevereiro de 2014, com a seguinte redação: “Art. 28-A. Ao Controlador-Geral Adjunto compete:
 
-I - auxiliar o Controlador-Geral no desempenho de suas atribuições e substituí- lo em seus impedimentos e afastamentos;
+I - auxiliar o Controlador-Geral no desempenho de suas atribuições e substituí-lo em seus impedimentos e afastamentos;
 
 II - colaborar com o Controlador-Geral na supervisão das atividades da Controladoria;
 

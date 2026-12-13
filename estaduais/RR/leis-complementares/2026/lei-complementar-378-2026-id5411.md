@@ -565,7 +565,7 @@ II - última instância de revisão: recurso hierárquico impróprio ao Chefe do
 
 **Art. 22.** Ficam transformados os atuais cargos de Perito Criminal de Polícia Civil, Médico-Legista de Polícia Civil e Odontolegista de Polícia Civil no cargo único de Perito Oficial Criminal de Polícia Civil, sendo os seus atuais ocupantes enquadrados na classe correspondente, sem prejuízo da área de atuação pericial decorrente do cargo de origem, na forma do § 6º do art. 31 da Lei Complementar nº 55, de 31 de dezembro de 2001.
 
-**§ 1º** Para fins de enquadramento funcional, lotação, exercício, distribuição de efetivo e preservação da correspondência técnico- profissional, observar-se-á a seguinte equivalência:
+**§ 1º** Para fins de enquadramento funcional, lotação, exercício, distribuição de efetivo e preservação da correspondência técnico-profissional, observar-se-á a seguinte equivalência:
 
 I - os atuais ocupantes do cargo de Perito Criminal de Polícia Civil serão enquadrados no cargo de Perito Oficial Criminal de Polícia Civil, especialidade Criminalística;
 

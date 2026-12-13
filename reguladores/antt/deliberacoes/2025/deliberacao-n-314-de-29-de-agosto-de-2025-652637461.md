@@ -25,7 +25,7 @@ A Diretoria Colegiada da Agência Nacional de Transportes Terrestres - ANTT, no 
 
 **Art. 2º** Fica mantido o quantitativo de postos previstos originalmente no Contrato, com a necessidade de submeter os estudos técnicos e os projetos à análise e à aprovação das unidades competentes da ANTT, e mantidas todas as demais obrigações contratuais e regulatórias.
 
-**Art. 3º** As alterações tratadas nesta Deliberação não acarretam reequilíbrio econômico- financeiro da Tarifa de Pedágio do Contrato do Edital de Concessão nº 01/2023.
+**Art. 3º** As alterações tratadas nesta Deliberação não acarretam reequilíbrio econômico-financeiro da Tarifa de Pedágio do Contrato do Edital de Concessão nº 01/2023.
 
 **Art. 4º** Esta Deliberação entra em vigor na data de sua publicação.
 

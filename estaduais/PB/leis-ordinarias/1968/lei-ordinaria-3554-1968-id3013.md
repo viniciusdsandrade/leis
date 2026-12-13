@@ -21,7 +21,7 @@ LEI N.° 3.554 , de 6 de de 19 68 dezembro Assegura aos integrantes dos Qua dros
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica assegurada aos integrantes dos Quadros de pesso- al e aos extranumerários do serviço público estadual, da administração direta e autárquica, para efeito de aposentadoria, disponibilidade e estabilidade, a con- tagem de tempo de serviço prestado como pessoal para obras, até a data da promul gação da Constituição do Estado.
+**Art. 19** - Fica assegurada aos integrantes dos Quadros de pessoal e aos extranumerários do serviço público estadual, da administração direta e autárquica, para efeito de aposentadoria, disponibilidade e estabilidade, a contagem de tempo de serviço prestado como pessoal para obras, até a data da promul gação da Constituição do Estado.
 
 **Art. 20** - A apuração de tempo de que trata a presente Lei, será feita à vista de fôlhas de pagamento e a contagem respectiva será em dias, n a forma da legislação em vigor.
 

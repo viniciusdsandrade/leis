@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber qua o Poder Legislativo decreta 
 
 **§ 1°** - O Comandante da Polícia Militar determinará a época em que, duas vezes por ano, de seis em seis meses,
 
-Sub-Tenentes e Sargentos da Corporação deverão adquirir no E.F. E. os seus fardamentos os quais serão pagos em prestações módi- cas, descontadas mensalmente nos vencimentos de cada um.
+Sub-Tenentes e Sargentos da Corporação deverão adquirir no E.F. E. os seus fardamentos os quais serão pagos em prestações módicas, descontadas mensalmente nos vencimentos de cada um.
 
 § 2§ - Determinará também o Comandante da Polícia a qualidade dos tecidos a serem adquiridos para a confecção dos fardamentos, o número de peças uniformes necessários e tudo mais que julgar corveniente à boa apregentação do militar no serviço ou fora dele.
 
@@ -35,4 +35,4 @@ PUBLICAD ICIAL DES / 17602. 21-8+62
 
 - 2 os que deixarem de cumprir o que nela se contém, dentro dos prazos a serem estipulados para a qquisição da indumentária.
 
-Art. 2ª - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de agosto de 1962; 74º da Proclamação da Repú- blica
+Art. 2ª - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de agosto de 1962; 74º da Proclamação da República

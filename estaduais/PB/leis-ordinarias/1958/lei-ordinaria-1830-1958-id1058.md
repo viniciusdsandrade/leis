@@ -19,12 +19,12 @@ GOVERNO DA PARAIBA LEl N. 1.830 de 18 de Agôsto de 19 58 Cria um Posto de Saúd
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lci:
 
-**Art. 1º** - Fica criado no municipio de Joaseirinho, um Posto de Saúde, ocorrendo as despesas de seu funcionamento pela dotação da Divi- são dos Serviços Distritais do Departamento de Saúde.
+**Art. 1º** - Fica criado no municipio de Joaseirinho, um Posto de Saúde, ocorrendo as despesas de seu funcionamento pela dotação da Divisão dos Serviços Distritais do Departamento de Saúde.
 
 **Art. 2º** - Fica o Govêrno do Estado autoriza lo a abrir pela Secretaria de Saúde e Assistência Social, um crédito especial de C$ ...... 200.000,00 (duzentos mil cruzeiros) para reforma e adaptação do prédio do antigo Grupo Escolar daquela cidade, onde passará a funcionar o Posto Médi co criado pelo artigo anterior.
 
 **Art. 3º** - O Departamento de Saúde fará no prazo de noventa (90) dias tôda a organização sanitária para o funcionamento do referido Posto, dotando-o do equipamento necessário.
 
-**Art. 4º** - Esta Lei entrara em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 18 de Agôsto de 1958, 70º da Proclamação da República.
+**Art. 4º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 18 de Agôsto de 1958, 70º da Proclamação da República.
 
 ..C.

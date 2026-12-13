@@ -16,7 +16,7 @@ baixado_em: 2026-11-21
 ---
 # Carta Circular nº 451, de 12 de junho de 1980
 
-CARTA-CIRCULAR N° 451 Às Instituições Financeiras do Sistema Nacional de Crédito Rural MCR 5-3 — DESPESAS — Imposto sobre Operações de Crédito — Em decor- rência do disposto na Resolução n° 619, de 29.05.80, estamos anexando as folhas necessárias à atualização do MCR. D.O.U. 17.06.80 Brasília (DF), l2 de junho de 1980 DEPARTAMENTO DO CRÉDITO RURAL Geraldo Martins Teixeira — Chefe
+CARTA-CIRCULAR N° 451 Às Instituições Financeiras do Sistema Nacional de Crédito Rural MCR 5-3 — DESPESAS — Imposto sobre Operações de Crédito — Em decorrência do disposto na Resolução n° 619, de 29.05.80, estamos anexando as folhas necessárias à atualização do MCR. D.O.U. 17.06.80 Brasília (DF), l2 de junho de 1980 DEPARTAMENTO DO CRÉDITO RURAL Geraldo Martins Teixeira — Chefe
 
 Este texto não substitui o publicado no DOU e no Sisbacen. ATUALIZAÇÃO MNI N° 462 MCR N° 022 MANUAL DE NORMAS E INSTRUÇÕES CRÉDITO RURAL Índice dos Capítulos e seções
 
@@ -42,13 +42,13 @@ VI — concedido por cooperativa a associado....................................
 
 VII — de pré-comercialização, como extensão do custeio, formalizado no mesmo instrumento.................................................................................................................................nihil 2 — O imposto no crédito de pré-comercialização:
 
-a) é calculado mediante aplicação da alíquota sobre a média mensal dos saldos de- vedores diários da conta vinculada, apurada no último dia de cada mês;
+a) é calculado mediante aplicação da alíquota sobre a média mensal dos saldos devedores diários da conta vinculada, apurada no último dia de cada mês;
 
-b) é cobrado até o dia 10 do mês subseqüente ao considerado para apuração da ba- se de cálculo e na liquidação da dívida. 3 — O imposto no desconto:
+b) é cobrado até o dia 10 do mês subseqüente ao considerado para apuração da base de cálculo e na liquidação da dívida. 3 — O imposto no desconto:
 
 a) é calculado mediante aplicação da alíquota sobre o valor nominal do título;
 
-b) é cobrado até o 10° (décimo) dia subseqüente ao da operação. 5 — O disposto no inciso IV da alínea c do item 1 prevalece apenas enquanto o total de responsabilidades do beneficiário, em créditos de comercialização, não exceder 50 (cinqüenta) vezes o MVR. 7 — O imposto é calculado e cobrado somente no crédito novo, sobre seu valor integral, quando o total de responsabilidades exceder 50 (cinqüenta) vezes o MVR, na forma dos itens 5 e 6. Itens excluídos 4 — O imposto devido em crédito de pré-comercialização de prazo igual ou superior 180 (cento e oitenta) dias pode ser calculado paulatinamente sobre as parcelas e respec- tivos encargos financeiros, na medida da utilização. 5 — O cálculo do imposto incidente em crédito de pré-comercialização de prazo superior a 180 (cento e oitenta) dias pode fazer-se pelo cômputo apenas dos encargos financeiros dos 6 (seis) primeiros meses, efetuando-se a tributação dos remanescentes à época de seu débito ao beneficiário. 6 — Está isento do imposto o crédito rural:
+b) é cobrado até o 10° (décimo) dia subseqüente ao da operação. 5 — O disposto no inciso IV da alínea c do item 1 prevalece apenas enquanto o total de responsabilidades do beneficiário, em créditos de comercialização, não exceder 50 (cinqüenta) vezes o MVR. 7 — O imposto é calculado e cobrado somente no crédito novo, sobre seu valor integral, quando o total de responsabilidades exceder 50 (cinqüenta) vezes o MVR, na forma dos itens 5 e 6. Itens excluídos 4 — O imposto devido em crédito de pré-comercialização de prazo igual ou superior 180 (cento e oitenta) dias pode ser calculado paulatinamente sobre as parcelas e respectivos encargos financeiros, na medida da utilização. 5 — O cálculo do imposto incidente em crédito de pré-comercialização de prazo superior a 180 (cento e oitenta) dias pode fazer-se pelo cômputo apenas dos encargos financeiros dos 6 (seis) primeiros meses, efetuando-se a tributação dos remanescentes à época de seu débito ao beneficiário. 6 — Está isento do imposto o crédito rural:
 
 a) de custeio ou investimento;
 

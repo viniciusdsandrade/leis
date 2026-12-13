@@ -52,7 +52,7 @@ c ) pelo menos, um representante da Sociedade Civil.
 
 **§ 9º** O quórum mínimo para a abertura dos trabalhos é de maioria absoluta dos membros convocados, e o de aprovação das matérias é de maioria simples.
 
-**§ 10.** A convocação para as reuniões será por meio de ofício, sendo enviado ainda por e- mail, e por mensagem no aplicativo WhatsApp.
+**§ 10.** A convocação para as reuniões será por meio de ofício, sendo enviado ainda por email, e por mensagem no aplicativo WhatsApp.
 
 **§ 11.** O Coordenador dos comitês poderá convidar representantes de outros órgãos e entidades, públicos e privados, para participar de suas reuniões, quando da pauta constar tema relacionado às suas áreas de atuação, sem direito a voto.
 

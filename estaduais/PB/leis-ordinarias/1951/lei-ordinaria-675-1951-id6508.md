@@ -21,9 +21,9 @@ LEI Nº 675, de 20 de dezembro de 1957. Cria a Taxa Rodoviária.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica instituida a "Taxa Rodovia- ria" destinada a custear as despesas com a pavimentação de es tradas de rodagem.
+**Art. 10** - Fica instituida a "Taxa Rodoviaria" destinada a custear as despesas com a pavimentação de es tradas de rodagem.
 
-**Art. 22** - A taxa sera cobrada anualmente e de uma só vez, por verba, no respectivo certificado de matrí- cula do veículo, destinando-se 10% da arrecadação a melhora - mentos fiscais e contáveis, independente da percentagem regu- lamentar que couber aos funcionários das Coletorias no interi or •
+**Art. 22** - A taxa sera cobrada anualmente e de uma só vez, por verba, no respectivo certificado de matrícula do veículo, destinando-se 10% da arrecadação a melhora - mentos fiscais e contáveis, independente da percentagem regulamentar que couber aos funcionários das Coletorias no interi or •
 
 **Art. 39** - O produto líquido da arrecadação do tributo será recolhido, cada mês, em estabelecimento de crédito, à escolha do Govêrno, en conta especial, a credito do Fundo de Pavimentação de Estradas de Rodagem.
 
@@ -57,6 +57,6 @@ d) as bicicletas de qualquer tipo, as car-
 
 3• roças sem molas de capacidade até 500 kg e semelhantes.
 
-**Art. 68** - Fica o Secretário das Finanças autorizado a baixar as instruções que se fizerem necessarias à fiel execução da presente Lei, que entrará em vigor a par- tir de 1º de Janeiro de 1952, devendo as taxas ora criadas constar do respectivo orçamento.
+**Art. 68** - Fica o Secretário das Finanças autorizado a baixar as instruções que se fizerem necessarias à fiel execução da presente Lei, que entrará em vigor a partir de 1º de Janeiro de 1952, devendo as taxas ora criadas constar do respectivo orçamento.
 
 **Art. 7º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1951; 63º da Proclamação da República.

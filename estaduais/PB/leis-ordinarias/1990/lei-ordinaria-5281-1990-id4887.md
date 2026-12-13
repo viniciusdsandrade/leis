@@ -21,7 +21,7 @@ Altera dispositivos que menciona da Lei n9 4.835, de 01 de julho de 1986 e dá o
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O art. 29 e o § 29 do art. 49, da Lei n9 4.835, de 01 de julho de 1986 passam a vigorar com a seguinte reda- çao:
+**Art. 19** - O art. 29 e o § 29 do art. 49, da Lei n9 4.835, de 01 de julho de 1986 passam a vigorar com a seguinte redaçao:
 
 **Art. 29** - O direito à pensao complementar se divide em duas parcelas, uma pertencente ao cônjuge sobrevivente, e a outra,aos filhos menores, correspondendo cada uma a cinquenta por cento (50%)do valor total.
 

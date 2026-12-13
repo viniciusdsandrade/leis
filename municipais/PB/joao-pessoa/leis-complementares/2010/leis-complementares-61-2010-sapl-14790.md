@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Autor EXECUTIVO MUNICIP
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/14790"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2010/14790/14790_texto_integral.pdf"
 sha256_fonte: "383bfb95debc77ccd1c6885af4250ec1989b7e5baeb2b360f6ae9609a6974e40"
-sha256_texto: "6cfd3d99b413392664c46cc0abb398e9de9779eaec30d130eb476a61bc5194c8"
+sha256_texto: "46db7bf04011100ad1941cdac28121d22a4f558ab119852dd73720047293f39f"
 baixado_em: "2026-12-07"
 ---
 
@@ -75,7 +75,7 @@ XXI - propor medidas de caráter jurídico que visem proteger o patrimônio do m
 
 **§ 1°** Os pronunciamentos da Procuradoria Geral do Município, nos processos submetidos ao seu exame e parecer, quando homologados pelo Prefeito Municipal, esgotam a apreciação da matéria no âmbito do Poder Executivo Municipal, tendo caráter vinculante e sendo de observância obrigatória para toda a administração pública municipal.
 
-**§ 2º** A Procuradoria Geral do Município deverá executar, no prazo máximo de 120 (cento e vinte dias), as certidões de dívida ativa e demais títulos executivos, judiciais ou extrajudiciais, cuja cobrança situe- se no âmbito de sua esfera de competência.
+**§ 2º** A Procuradoria Geral do Município deverá executar, no prazo máximo de 120 (cento e vinte dias), as certidões de dívida ativa e demais títulos executivos, judiciais ou extrajudiciais, cuja cobrança situe-se no âmbito de sua esfera de competência.
 
 **§ 3°** Caso os títulos apresentados não preencham os requisitos mínimos para a sua válida e efetiva execução, em face da ausência de informações que inviabilizem a propositura da competente ação, compete à Procuradoria Geral do Município comunicar ao órgão de origem do título, a fim de possibilitar a correção da irregularidade, recomeçando a fluir o prazo previsto neste dispositivo a contar da cessação da lacuna.
 
@@ -701,7 +701,7 @@ IV - eficiência no desempenho das funções.
 
 ##### SEÇÃO VI DAS FORMAS DE PROVIMENTO DERIVADO
 
-**Art. 51.** O provimento derivado das vagas verificadas na carreira dos Procuradores do Município far- se-á mediante promoção, reintegração e aproveitamento.
+**Art. 51.** O provimento derivado das vagas verificadas na carreira dos Procuradores do Município far-se-á mediante promoção, reintegração e aproveitamento.
 
 ###### SUBSEÇÃO I DA PROMOÇÃO
 

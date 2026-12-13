@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 OVERNO DA PARAIBA
 
-LEI N. 3.907 | de 14 de de 19 77 julho Dispõe sobre a ORGANIZA- ÇÃO BÁSICA DA POLÍCIA MILITAR DO ESTADO DA PARAÍBA e dã ou- tras providências. OVERNADOR DO ESTADO DA PARAIBA: saber que o Poder Legislativo decreta e eu sanciono a seguint ei :
+LEI N. 3.907 | de 14 de de 19 77 julho Dispõe sobre a ORGANIZAÇÃO BÁSICA DA POLÍCIA MILITAR DO ESTADO DA PARAÍBA e dã outras providências. OVERNADOR DO ESTADO DA PARAIBA: saber que o Poder Legislativo decreta e eu sanciono a seguint ei :
 
-Título I GENERALIDADES CAPITULO UNICO CÃO - MISSÕES - SUBORDINAÇÃO DESTI 19 - A Polícia Militar do Estado da Paraíba, con liar, reserva do Exército, organizada com base na siderada força a hierarquia e na ciplina, em conformidade com as disposições do De 12 de julho de 1969, destina-se à manutenção da or creto-Lei 667, di dem pública na do Estado. 29 - Compete à Polícia Militar: Executar com exclusividade, ressalvadas as mis - sões peculiares Forças Armadas, o policiamento ostensivo fardado, doridades policiais competentes, a fim de assegu- planejado pelas rar o cumpriment la lei, a manutenção da ordem pública e o exerci - Istituídos; cio dos poderes i Atuar de maneira preventiva, como força de dis- suasão, em local bu áreas específicas, onde se presuma ser possível \*. a perturbação d dem;
+Título I GENERALIDADES CAPITULO UNICO CÃO - MISSÕES - SUBORDINAÇÃO DESTI 19 - A Polícia Militar do Estado da Paraíba, con liar, reserva do Exército, organizada com base na siderada força a hierarquia e na ciplina, em conformidade com as disposições do De 12 de julho de 1969, destina-se à manutenção da or creto-Lei 667, di dem pública na do Estado. 29 - Compete à Polícia Militar: Executar com exclusividade, ressalvadas as mis - sões peculiares Forças Armadas, o policiamento ostensivo fardado, doridades policiais competentes, a fim de assegu- planejado pelas rar o cumpriment la lei, a manutenção da ordem pública e o exerci - Istituídos; cio dos poderes i Atuar de maneira preventiva, como força de dissuasão, em local bu áreas específicas, onde se presuma ser possível \*. a perturbação d dem;
 
 20/01 7
 
@@ -27,13 +27,13 @@ Título I GENERALIDADES CAPITULO UNICO CÃO - MISSÕES - SUBORDINAÇÃO DESTI 19
 
 III - Atuar de maneira repressiva, em caso de pertur bação da ordem, precedendo o eventual emprego das Forças Armadas;
 
-IV - Atender à convocação do Governo Federal em ca- so de guerra externa ou para prevenir ou reprimir grave subversão da ordem ou ameaça de sua irrupção, subordinando-se ao Comando das Regiões Militares para emprego em suas atribuições específicas de Policia Militar e como participante da Defesa Territorial;
+IV - Atender à convocação do Governo Federal em caso de guerra externa ou para prevenir ou reprimir grave subversão da ordem ou ameaça de sua irrupção, subordinando-se ao Comando das Regiões Militares para emprego em suas atribuições específicas de Policia Militar e como participante da Defesa Territorial;
 
-V - Realizar serviços de prevenção e de extinção de incêndios, simultaneamente com o de proteção e salvamento de vi das e materiais no local do sinistro, bem como o de busca e salva- mento, prestando socorros em casos de afogamentos, inundações, de- sabamentos, acidentes em geral, catástrofes e calamidades públicas.
+V - Realizar serviços de prevenção e de extinção de incêndios, simultaneamente com o de proteção e salvamento de vi das e materiais no local do sinistro, bem como o de busca e salvamento, prestando socorros em casos de afogamentos, inundações, desabamentos, acidentes em geral, catástrofes e calamidades públicas.
 
 **Art. 39** - A Polícia Militar subordina-se, direta - mente, ao Governador do Estado, nos termos do parágrafo único do
 
-**Art. 65** da Constituição Estadual e, operacionalmente, ao Secreta- rio da Segurança Pública, nos termos do Art. 49 do Decreto-Lei n° 667, de 02 de julho de 1969 e do n° 8 do Art. 28 do R-200, aprova- do pelo Decreto 66.862, de 08 de julho de 1970.
+**Art. 65** da Constituição Estadual e, operacionalmente, ao Secretario da Segurança Pública, nos termos do Art. 49 do Decreto-Lei n° 667, de 02 de julho de 1969 e do n° 8 do Art. 28 do R-200, aprovado pelo Decreto 66.862, de 08 de julho de 1970.
 
 **Art. 49** - A administração, o comando e o emprego da Corporação são da competência e responsabilidade do Comando-Geral, assessorado e auxiliado pelos órgãos de direção.
 
@@ -47,7 +47,7 @@ V - Realizar serviços de prevenção e de extinção de incêndios, simultaneam
 
 - 3 - atividade meio e atuam em cumprimento das diretrizes e ordens dos órgãos de direção.
 
-**Art. 89** - Os órgãos de execução são constituídos pelas Unidades Operacionais da Corporação e se destinam a ativida- de-fim; cumprem as missões, ou a destinação da Corporação. Para is so, executam as ordens e as diretrizes emanadas dos órgãos de dire ção e são apoiados em suas necessidades de pessoal e material pe - los órgãos de apoio. CAPITULO II CONSTITUIÇÃO E ATRIBUIÇÕES DOS ÓRGÃOS DE DIREÇÃO
+**Art. 89** - Os órgãos de execução são constituídos pelas Unidades Operacionais da Corporação e se destinam a atividade-fim; cumprem as missões, ou a destinação da Corporação. Para is so, executam as ordens e as diretrizes emanadas dos órgãos de dire ção e são apoiados em suas necessidades de pessoal e material pe - los órgãos de apoio. CAPITULO II CONSTITUIÇÃO E ATRIBUIÇÕES DOS ÓRGÃOS DE DIREÇÃO
 
 **Art. 99** - Os órgãos de direção compõem o Comando- -Geral da Corporação, que compreende:
 
@@ -57,7 +57,7 @@ b) O Estado-Maior, como órgão de Direção Geral
 
 c) As Diretorias, como órgãos de Direção Setorial
 
-d) A Ajudância-Geral, órgão que atende às necessi- dades de material e de pessoal do Comando-Geral
+d) A Ajudância-Geral, órgão que atende às necessidades de material e de pessoal do Comando-Geral
 
 e) Comissões
 
@@ -67,23 +67,23 @@ g) Assessorias
 
 ##### SEÇÃO I DO COMANDANTE-GERAL
 
-**Art. 10** - O Comandante-Geral é o responsável supe- rior pelo comando e pela administração da Corporação. Será um oficial superior do serviço ativo do Exército, proposto ao Ministério do Exército, pelo Governador do Estado; excepcionalmente, ouvido o Ministério do Exército, poderá ser um oficial do mais alto posto existente na Corporação, neste caso, sempre que a escolha não re- precedência cair no oficial mais antigo da Corporação, terá ele funcional sobre os demais oficiais. 19 - O provimento do cargo de Comandante-Geral do Governador do Estado, após ser designado por sera feito por al
+**Art. 10** - O Comandante-Geral é o responsável superior pelo comando e pela administração da Corporação. Será um oficial superior do serviço ativo do Exército, proposto ao Ministério do Exército, pelo Governador do Estado; excepcionalmente, ouvido o Ministério do Exército, poderá ser um oficial do mais alto posto existente na Corporação, neste caso, sempre que a escolha não re- precedência cair no oficial mais antigo da Corporação, terá ele funcional sobre os demais oficiais. 19 - O provimento do cargo de Comandante-Geral do Governador do Estado, após ser designado por sera feito por al
 
-decreto do Poder xecutivo Federal o oficial que ficará à disposi- ção do Governo para esse fim. Os atos de nomeação e exoneração do Comandante da Pol cia Militar deverão ser simultâneos, obedecidas as prescrições do Art. 60 do Decreto-Lei nº 667, de 02 de julho de ·-1969.
+decreto do Poder xecutivo Federal o oficial que ficará à disposição do Governo para esse fim. Os atos de nomeação e exoneração do Comandante da Pol cia Militar deverão ser simultâneos, obedecidas as prescrições do Art. 60 do Decreto-Lei nº 667, de 02 de julho de ·-1969.
 
 - 4 - § |? - O oficial do Exército nomeado para o cargo de Comandante-Ger: sera comissionado no mais alto posto existente na Corporação, cas! sua patente seja inferior a esse posto. § ||? - O Comandante-Geral disporã de um Tenente- -Coronel Assistent e de um Capitão Ajudante de Ordens.
 
-SEÇÃO II DO ESTADO-MAIOR A: |. 11 - O Estado-Maior é o órgão de direção ge- ral responsável, !|¡ rante o Comandante-Geral, pelo estudo, planeja- mento, coordenação fiscalização e controle de todas as atividades da Corporação, in usive dos órgãos de direção setorial. E, ainda, o órgão central d sistema de planejamento administrativo, progra- mação e orçamento Flabora as diretrizes e ordens do Comando que acionam os órgãos ¡ e direção setorial e os de execução no cumpri - mento de suas mis |¡ es. § | Q - O Estado-Maior será assim organizado: a | Chefe do Estado-Maior S! ões: -| a. Seção (PM/1): assuntos relativos a pessoal e legislação -| a. Seção (PM/2): assuntos relativos a informa - Ões - # a. Seção (PM/3): assuntos relativos a instrução, perações e ensino; -] a. Seção (PM/4): assuntos relativos a logística estatística; - # a. Seção (PM/5): assuntos civis; -] a. Seção (PM/6): assuntos relativos a planeja - ento, administração e orçamentação.
+SEÇÃO II DO ESTADO-MAIOR A: |. 11 - O Estado-Maior é o órgão de direção geral responsável, !|¡ rante o Comandante-Geral, pelo estudo, planejamento, coordenação fiscalização e controle de todas as atividades da Corporação, in usive dos órgãos de direção setorial. E, ainda, o órgão central d sistema de planejamento administrativo, programação e orçamento Flabora as diretrizes e ordens do Comando que acionam os órgãos ¡ e direção setorial e os de execução no cumpri - mento de suas mis |¡ es. § | Q - O Estado-Maior será assim organizado: a | Chefe do Estado-Maior S! ões: -| a. Seção (PM/1): assuntos relativos a pessoal e legislação -| a. Seção (PM/2): assuntos relativos a informa - Ões - # a. Seção (PM/3): assuntos relativos a instrução, perações e ensino; -] a. Seção (PM/4): assuntos relativos a logística estatística; - # a. Seção (PM/5): assuntos civis; -] a. Seção (PM/6): assuntos relativos a planeja - ento, administração e orçamentação.
 
 **§ 9** - O Chefe do Estado-Maior acumula as funções de Subcomandante Il Corporação, sendo pois o substituto eventual do Comandante-Ger nos impedimentos deste. Deverá ser oficial su perior do mais alI posto existente na Corporação, escolhido pelo Comandante-Geral; uando a escolha não recair no oficial mais anti \*'go, o escolhido ta á precedência funcional sobre os demais.Dirige,
 
 - 5 - orienta, coordena e fiscaliza os trabalhos do Estado-Maior. E o principal assessor do Comandante-Geral.
 
-**§ 39** - O Substituto eventual do Chefe do Estado Maior é o Coronel PM mais antigo dos Quadros de Oficiais Polici- ais-Militares.
+**§ 39** - O Substituto eventual do Chefe do Estado Maior é o Coronel PM mais antigo dos Quadros de Oficiais Policiais-Militares.
 
 SEÇÃO I11 DAS DIRETORIAS
 
-**Art. 12** - As Diretorias constituem os órgãos de direção setorial, estruturadas sob forma de sistema, para as ati- vidades de administração financeira, contabilidade e auditoria de pessoal e de logistica. Parágrafo Unico - A Corporação terá as seguintes Diretorias:
+**Art. 12** - As Diretorias constituem os órgãos de direção setorial, estruturadas sob forma de sistema, para as atividades de administração financeira, contabilidade e auditoria de pessoal e de logistica. Parágrafo Unico - A Corporação terá as seguintes Diretorias:
 
 a) de Finanças;
 
@@ -91,11 +91,11 @@ b) de Pessoal;
 
 c) de Apoio Logístico.
 
-**Art. 13** - A Diretoria de Finanças é o órgão de di reção setorial do sistema de Administração Financeira, Contabili- dade e Auditoria e tem como finalidade supervisionar as ativida - des financeiras de todos os órgãos da Corporação e promover a dis tribuição de recursos orçamentários e extraordinários aos respon- sáveis pelas despesas, de acordo com o planejamento estabelecido. Parágrafo Unico - Compõe a Diretoria de Finanças:
+**Art. 13** - A Diretoria de Finanças é o órgão de di reção setorial do sistema de Administração Financeira, Contabilidade e Auditoria e tem como finalidade supervisionar as ativida - des financeiras de todos os órgãos da Corporação e promover a dis tribuição de recursos orçamentários e extraordinários aos responsáveis pelas despesas, de acordo com o planejamento estabelecido. Parágrafo Unico - Compõe a Diretoria de Finanças:
 
 a) Diretor
 
-b) Seções: - De Administração Financeira (DF/1) - De Contabilidade (DF/2) - De Auditoria (DF/3) - De Expediente (DF/4) At. 14 - A Diretoria de Pessoal é o órgão de di- reção setorial de Sistema de Pessoal. Incumbe¿se do planejamento, cud das atividades relacionadas com E 11 execução, contro \*• o pessoal.
+b) Seções: - De Administração Financeira (DF/1) - De Contabilidade (DF/2) - De Auditoria (DF/3) - De Expediente (DF/4) At. 14 - A Diretoria de Pessoal é o órgão de direção setorial de Sistema de Pessoal. Incumbe¿se do planejamento, cud das atividades relacionadas com E 11 execução, contro \*• o pessoal.
 
 - 6 - Paragrafo Unico - Compõe a Diretoria de Pessoal:
 
@@ -103,7 +103,7 @@ a) Diretor
 
 b) Seções: - De Seleção e Inclusão (DP/1) - De Identificação (DP/2) - De Cadastro e Avaliação (DP/3) - De Movimentação e Promoções (DP/4) - De Justiça e Disciplina (DP/5) - De Inativos e Pensionistas (DP/6) - De Assistência Social (DP/7) - De Expediente (DP/8)
 
-**Art. 15** - A Diretoria de Apoio Logístico é o órgão de Direção setorial do Sistema Logístico; incumbe-se do planejamen to, coordenação, fiscalização e controle das atividades de supri - mento e manutenção de material e das necessidades de apoio de saú- de ã Corporação. Parágrafo Unico - Compõe a Diretoria de Apoio Lo- gístico:
+**Art. 15** - A Diretoria de Apoio Logístico é o órgão de Direção setorial do Sistema Logístico; incumbe-se do planejamen to, coordenação, fiscalização e controle das atividades de supri - mento e manutenção de material e das necessidades de apoio de saúde ã Corporação. Parágrafo Unico - Compõe a Diretoria de Apoio Logístico:
 
 a) Diretor
 
@@ -111,7 +111,7 @@ b) Seções: - De Suprimento (DAL/1) - De Manutenção (DAL/2) - De Saúde (DAL/
 
 ##### SEÇÃO IV DA AJUDÂNCIA GERAL
 
-**Art. 16** - A Ajudância-Geral tem a seu cargo as fun ções administrativas do Comando Geral considerado como Unidade Ad- ministrativa, bem como outras atividades de pessoal para a Corpora ção como um todo.
+**Art. 16** - A Ajudância-Geral tem a seu cargo as fun ções administrativas do Comando Geral considerado como Unidade Administrativa, bem como outras atividades de pessoal para a Corpora ção como um todo.
 
 **§ 19** - Compete a Ajudância-Geral:
 
@@ -145,9 +145,9 @@ e) Companhia de Comando
 
 ##### SEÇÃO V DAS COMISSÕES
 
-**Art. 17** - A Comissão de Promoções de Oficiais pre- sidida pelo Comandante-Geral e a Comissão de Promoções de Praças presidida pelo Chefe do Estado-Maior, terão a sua composição fixa- da por regulamento, aprovado por Decreto do Chefe do Poder Executi vO .
+**Art. 17** - A Comissão de Promoções de Oficiais presidida pelo Comandante-Geral e a Comissão de Promoções de Praças presidida pelo Chefe do Estado-Maior, terão a sua composição fixada por regulamento, aprovado por Decreto do Chefe do Poder Executi vO .
 
-**§ 19** - Quando necessárias, poderão ser ainda cria- das outras Comissões, de caráter temporário, a critério do Coman - dante-Geral.
+**§ 19** - Quando necessárias, poderão ser ainda criadas outras Comissões, de caráter temporário, a critério do Coman - dante-Geral.
 
 **§ 29** - As Comissões a que se refere este artigo se rão compostas por membros natos e outros da escolha do Comandante Geral.
 
@@ -165,7 +165,7 @@ d) Demais atribuições que venham a ser previs tas em regulamentos.
 
 ##### SEÇÃO VII DAS ASSESSORIAS
 
-**Art. 19** - As Assessorias constituídas eventu- almente para determinados estudos que escapam às atribuições nor- mais e específicas dos órgãos de direção e destinadas a dar flexi- bilidade à estrutura de Comando da Corporação, serão integradas por elementos civis, contratados pelo regime CIT, ou por servido- res do Estado, postos à disposição da Corporação, por ato do Gover nador do Estado.
+**Art. 19** - As Assessorias constituídas eventualmente para determinados estudos que escapam às atribuições normais e específicas dos órgãos de direção e destinadas a dar flexibilidade à estrutura de Comando da Corporação, serão integradas por elementos civis, contratados pelo regime CIT, ou por servidores do Estado, postos à disposição da Corporação, por ato do Gover nador do Estado.
 
 #### CAPÍTULO III CONSTITUIÇÃO E ATRIBUIÇÕES DOS ÓRGÃOS DE APOIO
 
@@ -177,7 +177,7 @@ b) Órgãos de apoio logístico:
 
 I - Centro de Suprimento e Manutenção de Mate rial Bélico (CSM/MB);
 
-II - Centro de Suprimento e Manutenção de In- tendência (CSM/Int);
+II - Centro de Suprimento e Manutenção de Intendência (CSM/Int);
 
 III - Centro de Suprimento e Manutenção de 0 - \* bras (CSM/O); ¿ - Órgão de apoio de saúde: - Ambulatório e Junta Médica e outros órgãos que se tornem necessários;
 
@@ -189,7 +189,7 @@ e) Órgão de apoio de finanças: - Pagadoria de Pessoal
 
 - 9 - ÓRGÃOS DE APOIO
 
-**Art. 21** - O Órgão de apoio de ensino subordina -se diretament L mandante-Geral e tem a seu cargo a formação e especializaci erfeiçoamento das praças da Corporação. larágrafo Onico - A formação, especialização e • 'ficiais serão realizados em escolas da Poli- o aperfeiçoam s Corporações. cia Militar ou de . 22 - Os órgãos de apoio logístico subordi nam-se a Diretoria i boio Logístico e destinam-se ao recebimento, estocagem e dis hiGã de suprimento e à manutenção de todo o ma- terial. 23 - Os órgãos de apoio de saúde subordi- nam-se à Diretori poio Logístico e destinam-se à execução das atividades de sau acionadas com o estado sanitário do pessoal da Corporação e set ependentes. rt. 24 - O Centro de Suprimento e Manutenção órgão de apoio incumbido do recebimento, da de Material Belico uição dos suprimentos e da execução da manu - estocagem e da dist tenção, no que con‹ e a armamento e munição, material de comunica ções e a material ¿ otomecanização. arágrafo Unico - Compõe o Centro de Suprimen- to e Manutenção de • erial Bélico: | eções: De Recebimento e Distribuição; # De Oficinas; | De Expediente. rt. 25 - O Centro de Suprimento e Manutenção de Intendência é o ño de apoio incumbido do recebimento, do arma • ição dos suprimentos e da execução da manuten zenamento, da distr ção do material de endência; tem ainda a seu cargo, o recebimen distribuição de víveres, como apoio de subsis to, armazenamento e tência à Corporação arágrafo Unico - Compõe o Centro de Suprimen- lendência: \*' to e Manutenção de " eções: - De Recebimento e Distribuição;
+**Art. 21** - O Órgão de apoio de ensino subordina -se diretament L mandante-Geral e tem a seu cargo a formação e especializaci erfeiçoamento das praças da Corporação. larágrafo Onico - A formação, especialização e • 'ficiais serão realizados em escolas da Poli- o aperfeiçoam s Corporações. cia Militar ou de . 22 - Os órgãos de apoio logístico subordi nam-se a Diretoria i boio Logístico e destinam-se ao recebimento, estocagem e dis hiGã de suprimento e à manutenção de todo o material. 23 - Os órgãos de apoio de saúde subordinam-se à Diretori poio Logístico e destinam-se à execução das atividades de sau acionadas com o estado sanitário do pessoal da Corporação e set ependentes. rt. 24 - O Centro de Suprimento e Manutenção órgão de apoio incumbido do recebimento, da de Material Belico uição dos suprimentos e da execução da manu - estocagem e da dist tenção, no que con‹ e a armamento e munição, material de comunica ções e a material ¿ otomecanização. arágrafo Unico - Compõe o Centro de Suprimento e Manutenção de • erial Bélico: | eções: De Recebimento e Distribuição; # De Oficinas; | De Expediente. rt. 25 - O Centro de Suprimento e Manutenção de Intendência é o ño de apoio incumbido do recebimento, do arma • ição dos suprimentos e da execução da manuten zenamento, da distr ção do material de endência; tem ainda a seu cargo, o recebimen distribuição de víveres, como apoio de subsis to, armazenamento e tência à Corporação arágrafo Unico - Compõe o Centro de Suprimen- lendência: \*' to e Manutenção de " eções: - De Recebimento e Distribuição;
 
 - 10 -
 
@@ -203,9 +203,9 @@ III - De Expediente.
 
 **Art. 28** - O Centro de Assistência Social subordi na-se à Diretoria de Pessoal e tem a seu cargo a assistência social ao pessoal da Corporação e seus dependentes.
 
-**Art. 29** - A Pagadoria de Pessoal subordina-se à Diretoria de Finanças e tem a seu cargo o pagamento do pessoal ati- vo e inativo da Corporação. CAPITULO IV CONSTITUÍÇÃO E ATRIBUÍÇÕES DOS ÓRGÃOS DE EXECUÇÃO
+**Art. 29** - A Pagadoria de Pessoal subordina-se à Diretoria de Finanças e tem a seu cargo o pagamento do pessoal ativo e inativo da Corporação. CAPITULO IV CONSTITUÍÇÃO E ATRIBUÍÇÕES DOS ÓRGÃOS DE EXECUÇÃO
 
-**Art. 30** - Os órgãos de execução da Polícia Mili- tar constituem as Unidades Operacionais da Corporação.
+**Art. 30** - Os órgãos de execução da Polícia Militar constituem as Unidades Operacionais da Corporação.
 
 **§ 19** - Compõe os Órgãos de Execução:
 
@@ -215,11 +215,11 @@ b) Unidades de Bombeiros.
 
 **§ 29** - As Unidades de Polícia Militar são as que têm a seu cargo as diférentes missões policiais-militares.
 
-**§ 39** - As Unidades de Bombeiros são as que têm a seu cargo as missões do Corpo de Bombeiros da Polícia Militar, cujo Comando são subordinadas diretamente. Art; 31 - As Unidades de Polícia Militar da Capi tal e as do Interior ficarão subordinadas, respectivamente, do Co - mando de Policiamento da Capital e ao Comando de Policiamento do In terior, órgãos responsáveis perante o Comandante-Geral, pela manu- tenção da ordem públic na Capital e no Interior do Estado, de acor do com as diretrizes e normas emanadas do Comandante-Geral. Parmgrafo Onico - Os Comandos do Policiamento da Capital (CPC) e do Int rior (CPI) têm a seguinte organização:
+**§ 39** - As Unidades de Bombeiros são as que têm a seu cargo as missões do Corpo de Bombeiros da Polícia Militar, cujo Comando são subordinadas diretamente. Art; 31 - As Unidades de Polícia Militar da Capi tal e as do Interior ficarão subordinadas, respectivamente, do Co - mando de Policiamento da Capital e ao Comando de Policiamento do In terior, órgãos responsáveis perante o Comandante-Geral, pela manutenção da ordem públic na Capital e no Interior do Estado, de acor do com as diretrizes e normas emanadas do Comandante-Geral. Parmgrafo Onico - Os Comandos do Policiamento da Capital (CPC) e do Int rior (CPI) têm a seguinte organização:
 
 a) Comandante
 
-~ 11 - tado-Maior Hefe do EM c) | ção de Apoio Administrativo (P/1, P/4) a; | |ção de Operações (P/2, P/3) e) Entro de Operações da Polícia Militar £) OPOM) para o CPC e Centro de Comunica - #les para o Interior (CCI), para o CP1. I 32 - Os Comandos de Policiamento da Capi tal e Interior são esca | s intermediãrios de Comando e lhes são subordinadas, operacior lente, as unidades e subunidades da Poli- cia Militar, sediadas, • pectivamente, na Capital e no Interior do Estado. Pa Frafo Unico - O CPC poderá abranger deter minados Municípios limi Il fes com a Capital. Ar ' 33 - Sempre que o policiamento da Capi - tal ou do Interior o e› || r, poderão ser criadas, a critério do Co mandante Geral, mediant Il provação da IGPM, Comandos de Policiamen | kalões intermediários, subordinados, res to de Áreas (CPA), comc pectivamente, ao Comanć [l e Policiamento da Capital (CPC) ou ao Co mando de Policiamento ‹ iterior (CPI). P¿ Il rafo Unico - Os Comandos de Policiamento de Area, em suas jurisć Il es, terão atribuíções semelhantes aos Co mandos de Policiamento # Capital e do Interior. SE E UNIDADES I OLÍCIA MILITAR 34 - São Unidades da Polícia Militar: :alhão de Polícia Militar (BPM) a) :alhão de Polícia de Guarda (B P Gd) b) talhão de Polícia Rodoviária (B P Rv) c) talhão de Polícia de Trânsito (B P TRAN) d} talhão de Polícia de Rádio¿Patrulha e) ₽ Rp)
+~ 11 - tado-Maior Hefe do EM c) | ção de Apoio Administrativo (P/1, P/4) a; | |ção de Operações (P/2, P/3) e) Entro de Operações da Polícia Militar £) OPOM) para o CPC e Centro de Comunica - #les para o Interior (CCI), para o CP1. I 32 - Os Comandos de Policiamento da Capi tal e Interior são esca | s intermediãrios de Comando e lhes são subordinadas, operacior lente, as unidades e subunidades da Policia Militar, sediadas, • pectivamente, na Capital e no Interior do Estado. Pa Frafo Unico - O CPC poderá abranger deter minados Municípios limi Il fes com a Capital. Ar ' 33 - Sempre que o policiamento da Capi - tal ou do Interior o e› || r, poderão ser criadas, a critério do Co mandante Geral, mediant Il provação da IGPM, Comandos de Policiamen | kalões intermediários, subordinados, res to de Áreas (CPA), comc pectivamente, ao Comanć [l e Policiamento da Capital (CPC) ou ao Co mando de Policiamento ‹ iterior (CPI). P¿ Il rafo Unico - Os Comandos de Policiamento de Area, em suas jurisć Il es, terão atribuíções semelhantes aos Co mandos de Policiamento # Capital e do Interior. SE E UNIDADES I OLÍCIA MILITAR 34 - São Unidades da Polícia Militar: :alhão de Polícia Militar (BPM) a) :alhão de Polícia de Guarda (B P Gd) b) talhão de Polícia Rodoviária (B P Rv) c) talhão de Polícia de Trânsito (B P TRAN) d} talhão de Polícia de Rádio¿Patrulha e) ₽ Rp)
 
 f) Q mpanhia de Polícia Militar (CIA PM) mpanhia de Polícia de Guardas (Cia PM Gd) ‚mpanhia de Polícia Rodoviária (Cia PM Rv) 1\ mpanhia de Polícia de Rádio-Patrulha ia P Rp)
 
@@ -229,13 +229,13 @@ j) Companhia de Polícia de Trânsito (Cia P Tran)
 
 - 13 - mando ›) Ceitro de Suprimento e Manutenção Operacio nal (CSM/Op)
 
-p) Unilades Operacionais ato 4 - O Comando compreende: a mandante cado-Maior b} •retaria ão de Comando Б' Comandante será um oficial do posto ciais Bombeiros-Militares (OBM). Caso mais elevado do Qu o Comandante não v o oficial mais antigo, terá ele prece- dência funcional so mais. Estado-Maior compreende: do Estado-Maior eção (B/1) : pessoal eção (B/2): informações eção (B/3): instruções e operações eção (B/4): fiscalização administrati- Logística eção (B/5): assuntos civis eção (B/6): Seção de Serviço Técnico Ompete a Seção de Serviço Técnico: ntar e supervisionar o disposto na le- gislação do Estado hstalação de equipamentos e às medidas preventivas contra! eder a exame de plantas e perícias; zar teste de incombustibilidade; visionar a instalação da rede de hi- drantes públicos. Chefe do Estado-Maior, com atribui- ostituto eventual do Comandante do Cor ções de subcomandar po de Bombeiros no os deste. Secretaria tem a seu cargo os traba - lhos burocraticos o. mpete à Seção de Comando: Quoio de pessoal auxiliar (praças) neces
+p) Unilades Operacionais ato 4 - O Comando compreende: a mandante cado-Maior b} •retaria ão de Comando Б' Comandante será um oficial do posto ciais Bombeiros-Militares (OBM). Caso mais elevado do Qu o Comandante não v o oficial mais antigo, terá ele precedência funcional so mais. Estado-Maior compreende: do Estado-Maior eção (B/1) : pessoal eção (B/2): informações eção (B/3): instruções e operações eção (B/4): fiscalização administrati- Logística eção (B/5): assuntos civis eção (B/6): Seção de Serviço Técnico Ompete a Seção de Serviço Técnico: ntar e supervisionar o disposto na legislação do Estado hstalação de equipamentos e às medidas preventivas contra! eder a exame de plantas e perícias; zar teste de incombustibilidade; visionar a instalação da rede de hidrantes públicos. Chefe do Estado-Maior, com atribui- ostituto eventual do Comandante do Cor ções de subcomandar po de Bombeiros no os deste. Secretaria tem a seu cargo os traba - lhos burocraticos o. mpete à Seção de Comando: Quoio de pessoal auxiliar (praças) neces
 
 - 14 - sário aos trabalhos burocráticos do Comando;
 
-II - Os serviços gerais e a segurança do aquarte- lamento.
+II - Os serviços gerais e a segurança do aquartelamento.
 
-**Art. 41** - O Centro de Suprimento e Manutenção de Material Operacional (CSM/MOp) é o órgão incumbido do recebimento, es tocagem, distribuição dos suprimentos e execução da manutenção no que concerne a material de motomecanização e a material especializa- do de bombeiros.
+**Art. 41** - O Centro de Suprimento e Manutenção de Material Operacional (CSM/MOp) é o órgão incumbido do recebimento, es tocagem, distribuição dos suprimentos e execução da manutenção no que concerne a material de motomecanização e a material especializado de bombeiros.
 
 Parágrafo Único - O Centro de Suprimento e Manu - tenção de Material Operacional se compõe das seguintes seções:
 
@@ -247,13 +247,13 @@ c) de Expediente
 
 **Art. 42** - O apoio de suprimento e de manutenção de intendência, de obras, de armamento, de munições e de material de comunicações será prestado pelos órgãos de apoio da Corporação.
 
-**Art. 43** - As Unidades Operacionais são constituí- das de:
+**Art. 43** - As Unidades Operacionais são constituídas de:
 
-I - Grupamento de Incêndio (GI): Unidades direta- mente subordinadas ao Comando do Corpo de Bombeiros, incumbidos de missões de extinção de incêndios, podendo ainda integrar missões de busca e salvamento.
+I - Grupamento de Incêndio (GI): Unidades diretamente subordinadas ao Comando do Corpo de Bombeiros, incumbidos de missões de extinção de incêndios, podendo ainda integrar missões de busca e salvamento.
 
-II - Subgrupamentos de Incêndios (S/GI): Unidade iqualmente com missões de extinção de incêndio, porém subordinado a um grupamento de incêndio, os quais poderão integrar missões de bus- ca e salvamento.
+II - Subgrupamentos de Incêndios (S/GI): Unidade iqualmente com missões de extinção de incêndio, porém subordinado a um grupamento de incêndio, os quais poderão integrar missões de busca e salvamento.
 
-III - Grupamento de Busca e Salvamento (GBS): Uni- dade diretamente subordinada po Comando do Corpo de Bombeiros, incum bida de missões de busca e salvamento.
+III - Grupamento de Busca e Salvamento (GBS): Unidade diretamente subordinada po Comando do Corpo de Bombeiros, incum bida de missões de busca e salvamento.
 
 **Art. 44** - Os Grupamentos de Incêndio compreendem:
 
@@ -269,9 +269,9 @@ d) Seção • Incêndio
 
 - 15 -
 
-**§ 28** - Quando uma Unidade de extinção de in- cêndio integrar missões de hisca e salvamento deverá ser dotada de uma Seção de Busca e Salvamento.
+**§ 28** - Quando uma Unidade de extinção de incêndio integrar missões de hisca e salvamento deverá ser dotada de uma Seção de Busca e Salvamento.
 
-**Art. 45** - Os Subgrupamentos de Indêndio com- preendem:
+**Art. 45** - Os Subgrupamentos de Indêndio compreendem:
 
 a) Comando
 
@@ -299,7 +299,7 @@ Art. 4d - O pessoal da Polícia Militar compõe -se de:
 
 I - Pesoal da ativa
 
-a) Ofidiais, constituindo os seguintes qua- dros :
+a) Ofidiais, constituindo os seguintes quadros :
 
 A) Quadro de Oficiais Policiais-Militares (Q0PM) †o de Oficiais Bombeiros-Militares(Q0BM)
 
@@ -331,7 +331,7 @@ A) Pess 1l da reserva remunerada: Oficiais Praç ; transferidos para a reserva r
 
 n) Pes: il Reformado: Oficiais e Praças refor- madc .
 
-**Art. 49** ' As Praças Policiais-Militares e Bom- beiros-Militares serão grupa s em Qualificações Policiais-Milita - res Gerais e Particulares ([ [G) e QPMP). diversificação das qualificações pre- 6 19 - ima indispensável, de modo a possibi- vistas neste artigo sera a m litar uma ampla utilização ¿ praças neles incluídas. Governador do Estado baixará em Decre € 29 - ção Policial-Militar das Praças, medi to, as normas para a Qualifi ante proposta do Comandante- ral, devidamente aprovada pela IGPM. CAF : ULO II DO EFETIVO I POLÍCIA MILITAR O efetivo da Polícia Militar será fi
+**Art. 49** ' As Praças Policiais-Militares e Bombeiros-Militares serão grupa s em Qualificações Policiais-Milita - res Gerais e Particulares ([ [G) e QPMP). diversificação das qualificações pre- 6 19 - ima indispensável, de modo a possibi- vistas neste artigo sera a m litar uma ampla utilização ¿ praças neles incluídas. Governador do Estado baixará em Decre € 29 - ção Policial-Militar das Praças, medi to, as normas para a Qualifi ante proposta do Comandante- ral, devidamente aprovada pela IGPM. CAF : ULO II DO EFETIVO I POLÍCIA MILITAR O efetivo da Polícia Militar será fi
 
 Art. 5l xado em legislação própria - lei de Fixação de Efetivos da Polícia Militar que, após a prévia a ¡ ovação do Estado-Maior do Exército, se rá proposto pelo Governador Estado à Assembléia Legislativa. Respeitada a Lei de Fixação de Efeti
 
@@ -341,17 +341,17 @@ Art. 5l xado em legislação própria - lei de Fixação de Efetivos da Polícia
 
 **Art. 52** - A Organização Básica prevista nesta
 
-Lei deverá ser efetivada, progressivamente, na dependência da dis- ponibilidade de instalações e de pessoal, a critério do Governo do Estado, ouvido o Ministério do Exército.
+Lei deverá ser efetivada, progressivamente, na dependência da disponibilidade de instalações e de pessoal, a critério do Governo do Estado, ouvido o Ministério do Exército.
 
 #### CAPÍTULO II DISPOSIÇÕES FINAIS
 
 **Art. 53** - O Comandante-Geral da Polícia Militar na forma da Legislação em vigor, observado quadro estabelecido em Lei, poderá propor contratação de pessoal civil, para prestação de serviço de natureza técnica ou especializada, à corporação.
 
-**Art. 54** - Compete ao Governador do Estado, medi ante Decreto, a criação, transformação, extinção, denominação, loca lização e a estrutura dos órgãbs de direção, dos órgãos de apoio e órgãos de execução da Polícia Militar, de acordo com a organização basica prevista nesta Lei, dentro dos limites de efetivos fixados na Lei de Fixação de Efetivos, por proposta do Comandante-Geral, a- pós apreciação e aprovação do Estado-Maior do Exército.
+**Art. 54** - Compete ao Governador do Estado, medi ante Decreto, a criação, transformação, extinção, denominação, loca lização e a estrutura dos órgãbs de direção, dos órgãos de apoio e órgãos de execução da Polícia Militar, de acordo com a organização basica prevista nesta Lei, dentro dos limites de efetivos fixados na Lei de Fixação de Efetivos, por proposta do Comandante-Geral, após apreciação e aprovação do Estado-Maior do Exército.
 
 **Art. 55** - Fica extinto o Quadro Ordinário (00) cujo efetivo, com os respectivos postos, passará a integrar o Qua - dro de Oficiais Policiais-Mili ares (Q0PM).
 
-**Art. 56** - Fica criado o Quadro de Oficiais Bom- beiros-Militares (Q0BM). Parágrafo nico - A constituição e as condições de ingresso no Quadro de Oficilis Bombeiros-Militares (QBeM) serão reguladas através de Decreto Chefe do Poder Executivo, mediante proposta do Comandante-Geral, • evidamente aprovada pelo Estado \*' Maior do I'xército.
+**Art. 56** - Fica criado o Quadro de Oficiais Bombeiros-Militares (Q0BM). Parágrafo nico - A constituição e as condições de ingresso no Quadro de Oficilis Bombeiros-Militares (QBeM) serão reguladas através de Decreto Chefe do Poder Executivo, mediante proposta do Comandante-Geral, • evidamente aprovada pelo Estado \*' Maior do I'xército.
 
 - 18 - Art. | - Esta Lei entra em vigor na data de as disposições em contrário. sua publicação, revogando ¡o Governo do Estado da Paraíba, em PalácI de 1977; 899da Proclamação da Repú João Pessoa, 14 de jul blica.
 
@@ -371,7 +371,7 @@ d) "post-mort - Em casos extraordinários poderá haver pro- Paragrafo Uni moç�
 
 **Art. 7°** - A | ou atos não comuns de coragem el llácia que, ultrapassando os limites normais Im feitos indispensáveis ou úteis às opera - do cumprimento do dever, represe ções policiais-militares, pelos| ¡hultados alcançados ou pelo exemplo positivo deles emanados.
 
-**Art. 8°** - Prijão "post-mortem" é aquela que visa expressar o reconhecimento do Estado ao of lal PM falecido no cumprimento do dever ou em consequência disto, ou a reconhe IN o direito do oficial PM a quem cabia a pro- moção, não efetivada por motivo| lilobito.
+**Art. 8°** - Prijão "post-mortem" é aquela que visa expressar o reconhecimento do Estado ao of lal PM falecido no cumprimento do dever ou em consequência disto, ou a reconhe IN o direito do oficial PM a quem cabia a promoção, não efetivada por motivo| lilobito.
 
 **Art. 9°** - Pr lilão em ressarcimento de preterição é aquela feita após ser reconhecido ao of lal PM preterido o direito à promoção que lhe caberia. Parágrafo Uni - A promoção efetuada segundo os critérios de antiguidade ou de merecimente recebendo o oficial PM o número que lhe compe tia na escala hierárquica, como houvesse sido promovido na época devida. •noções são efetuadas:
 
@@ -383,9 +383,9 @@ b) para as Vades de oficiais superiores, no posto de Major
 
 c) para as vag : e Coronel PM, somente pelo critério de merecimento. Parágrafo Unid -uando o Oficial PM concorrer à promoção por ambos os critérios, o preench| enfo de vagas de antiguidade poderá ser fei to pelo critério de merecimento, | | rejuízo do cômputo das futuras quotas de merecimento. CAPITUL] ' [I DAS CONDIÇO $ 1 {SICAS Art. ll - O ing esa, na carreira de oficial PM é feito , nos postos iniciais assim considerados na egislação específica de cada Quadro, sa tisfeitas as exigências legais. u1a - orem o quica de •er irquica de colocação dos oficiais PM nos postos iniciais resulta da ordem de cl issificação em curso, concurso ou está - gio.
 
-**§ 2°** - No caso • firmação de oficiais ter sido realizada no mesmo ano letivo, em mais de um co poração, com datas diferentes da decla- ração de aspirante-a-oficial PM, sá 1xada pelo Comandante Geral da Corpora- ção uma data comum para nomeação emnc usão de todos os aspirantes-a-oficial PM, que constituirão uma turma de Ir ção única; a classificação na turma o- bedecerá aos graus absolutos obtido ni conclusão dos cursos.
+**§ 2°** - No caso • firmação de oficiais ter sido realizada no mesmo ano letivo, em mais de um co poração, com datas diferentes da declaração de aspirante-a-oficial PM, sá 1xada pelo Comandante Geral da Corporação uma data comum para nomeação emnc usão de todos os aspirantes-a-oficial PM, que constituirão uma turma de Ir ção única; a classificação na turma obedecerá aos graus absolutos obtido ni conclusão dos cursos.
 
-**§ 3°** - O aluno-c ic al classificado em primeiro lugar den- tre todos os que, da Polícia Milita dil Paraíba, conclufram o curso de forma - brumovido ao posto de 2° Tenente PM. na da ção de oficiais num mesmo ano, seri ta fixada na conformidade do parágr fo anterior.
+**§ 3°** - O aluno-c ic al classificado em primeiro lugar dentre todos os que, da Polícia Milita dil Paraíba, conclufram o curso de forma - brumovido ao posto de 2° Tenente PM. na da ção de oficiais num mesmo ano, seri ta fixada na conformidade do parágr fo anterior.
 
 **Art. 12** - Não hờ promoção de Oficial PM por ocasião de sua transferência para a reserva remune ade ou reforma. r promovido pelos critérios de antiguidade
 
@@ -411,9 +411,9 @@ c) Conceito moral. Parágrafo Unico - A regulamentação da presente Lei definir
 
 **Art. 16** - O Oficial PM que se julgar prejudicado em seu di - reito de promoção, em consequência de mposição de Quadro de Acesso, poderá im petrar recurso ao Comandante-Geral da lima Militar.
 
-**§ 1°** - Para a apreso tajão do recurso, o Oficial PM terá o prazo de 15 (quinze) dias corridos, a qnt jr do recebimento da comunicação ofi- cial do ato que julga prejudicá-lo, ou o lonhecimento, na OPM em que serve, da publicação oficial a respeito.
+**§ 1°** - Para a apreso tajão do recurso, o Oficial PM terá o prazo de 15 (quinze) dias corridos, a qnt jr do recebimento da comunicação oficial do ato que julga prejudicá-lo, ou o lonhecimento, na OPM em que serve, da publicação oficial a respeito.
 
-**§ 2°** - O recurso ref reite à composição do Quadro de Acesso e à promoção deverá ser julgado no praz mximo de 60 (sessenta) dias contados a partir da data de seu recebimento. assil decisão, poderá o prejudicado, por escrito e no prazo de 10 (dez) dias, Pr intermédio do Comandante Geral da Po- lícia Militar, recorrer ao Governador d F'#ado, que decidirá em última instân- cia na esfera administrativa. M 'erá ressarcido da preterição, desde
+**§ 2°** - O recurso ref reite à composição do Quadro de Acesso e à promoção deverá ser julgado no praz mximo de 60 (sessenta) dias contados a partir da data de seu recebimento. assil decisão, poderá o prejudicado, por escrito e no prazo de 10 (dez) dias, Pr intermédio do Comandante Geral da Polícia Militar, recorrer ao Governador d F'#ado, que decidirá em última instância na esfera administrativa. M 'erá ressarcido da preterição, desde
 
 **Art. 17** - 0 Oficial \*- que seja reconhecido o seu direito à prno‹ño, quando:
 
@@ -431,11 +431,11 @@ e) tiver sido prejulla o por comprovado erro administrati- Vo.
 
 **Art. 18** - A promoção él pr ubstanciada em ato do Governador do Estado.
 
-**§ 1°** - O ato da nomeaç |dra o posto inicial da carreira e os atos de promoção daquele posto e ao mimiro de oficial superior, acarre- tam expedição de cartas patentes, pelo Golo do Estado.
+**§ 1°** - O ato da nomeaç |dra o posto inicial da carreira e os atos de promoção daquele posto e ao mimiro de oficial superior, acarretam expedição de cartas patentes, pelo Golo do Estado.
 
 **§ 2°** - A promoção aos • hals postos é apostilada à última carta patente expedida.
 
-**Art. 19** - Nos diferente fo adros, as vagas a serem conside- radas para promoção serão provenientes de;
+**Art. 19** - Nos diferente fo adros, as vagas a serem consideradas para promoção serão provenientes de;
 
 a) promoção ao posto sla or;
 
@@ -465,17 +465,17 @@ c) como dispuser a Lei, o vaso de aumento de efetivo. um leterminado posto acarr
 
 - 6 - guidade ou merecimento, nos dias 21 de abi.., 25 de agosto e 25 de dezembro para as vagas abertas e publicadas oficia. irme até o dia 1° de abril, 1° de agosto e 5 de dezembro, respectivamente, ' im omo as decorrentes de promo - ções.
 
-Parágrafo Único - A an igu dade no posto é contada a par- tir da data do ato de promoção, ressalvadi i da casos de desconto de tempo não computáveis de acordo com o Estatuto , '¡ oliciais-Militares e de promo- minto de preterição, quando pode ção "post-mortem", por bravura e em ressa: rá ser estabelecida outra data. Polta no socióncio do ras e pro quatro tute
+Parágrafo Único - A an igu dade no posto é contada a partir da data do ato de promoção, ressalvadi i da casos de desconto de tempo não computáveis de acordo com o Estatuto , '¡ oliciais-Militares e de promo- minto de preterição, quando pode ção "post-mortem", por bravura e em ressa: rá ser estabelecida outra data. Polta no socióncio do ras e pro quatro tute
 
 **Art. 21** - A promoção pq a tiguidade, em qualquer Quadro
 
 **Art. 22** - A promoção pi recimento é feita com base no Quadro de Acesso por merecimento, de acor , dim a regulamentação desta Lei.
 
-**Art. 23** - A Comissão de " moções de Oficiais PM (CPOPM) é o órgão de processamento das promoções. Thos desse órgão, que envolvam Parágrafo Onico - Os t: 1) avaliação de mérito de oficial PM e a res n va documentação, terão classi- ficação sigilosa.
+**Art. 23** - A Comissão de " moções de Oficiais PM (CPOPM) é o órgão de processamento das promoções. Thos desse órgão, que envolvam Parágrafo Onico - Os t: 1) avaliação de mérito de oficial PM e a res n va documentação, terão classificação sigilosa.
 
 **Art. 24** - A Comissão de I moção de Oficiais PM ( CPOPM ) tem caráter permanente, é constituída por i muros natos e membros efetivos e é presidida pelo Comandante-Geral da Corpo!
 
-**§ 1°** - São membros natc] • Chefe do Estado-Maior e o Che- fe da 1ª Seção do Estado-Maior. Botand loi con
+**§ 1°** - São membros natc] • Chefe do Estado-Maior e o Chefe da 1ª Seção do Estado-Maior. Botand loi con
 
 **§ 2°** - Os membros efeti : a perão em número de 04 (quatro), de preferência oficiais superiores designa! pelo Comandante-Geral. $ 3° - Os membros efeti :] erão nomeados pelo prazo de 01 (um) ano, podendo ser reconduzidos por 1gu] |# ríodo.
 
@@ -495,11 +495,11 @@ b) em consequência de fer; mo recebido na manutenção da ordem pública, ou do
 
 c) em acidente de serviço nido pelo Governador do Esta do ou em consequência de doença, moléstia ou : l ermidade que nele tenham sua causa eficiente.
 
-**§ 1°** - O oficial será tan ‹m promovido se, ao falecer, sa- tisfazia as condições de acesso e integrava fixa dos que concorrem à promo ção pelos critérios de antiguidade ou mereci (o.
+**§ 1°** - O oficial será tan ‹m promovido se, ao falecer, satisfazia as condições de acesso e integrava fixa dos que concorrem à promo ção pelos critérios de antiguidade ou mereci (o.
 
 **§ 2°** - A promoção que res ] r de qualquer das situações estabelecidas nas letras "a", "b' e "c" inde in erá daquela prevista no pará grafo anterior.
 
-**§ 3º** - Os casos de morte ¡ consequência de doença, molés- tia ou enfermidade referidos neste artigo, e 1 comprovados por atestado de orígem, inquérito sanitário de orígem, sendo : # termos de acidente, baixa ao hospital, papeletas de tratamento nas enferm ms e hospitais, e os registros de baixa, utilizados como meios subsidiários ira esclarecer a situação.
+**§ 3º** - Os casos de morte ¡ consequência de doença, moléstia ou enfermidade referidos neste artigo, e 1 comprovados por atestado de orígem, inquérito sanitário de orígem, sendo : # termos de acidente, baixa ao hospital, papeletas de tratamento nas enferm ms e hospitais, e os registros de baixa, utilizados como meios subsidiários ira esclarecer a situação.
 
 **§ 4°** - No caso de falecin 1 do oficial, a promoção por bravura exclui a promoção "post-mortem, que : pultaria das consequências do ato de bravura. CAPITULO V DOS QUADROS DE AC N D
 
@@ -509,11 +509,11 @@ c) em acidente de serviço nido pelo Governador do Esta do ou em consequência d
 
 **§ 1°** - O Quadro de Acesso po riguidade é a relação dos oficiais habilitados ao acesso e colocados em os im decrescente de antiguida de •
 
-**§ 2°** - O Quadro de Acesso por l recimento é a relação dos oficiais habilitados ao acesso e resultante da ¿ ¡ piação do mérito e quali- dades exigidas para a promoção, que devem conside im além de outros requisi- tos:
+**§ 2°** - O Quadro de Acesso por l recimento é a relação dos oficiais habilitados ao acesso e resultante da ¿ ¡ piação do mérito e qualidades exigidas para a promoção, que devem conside im além de outros requisitos:
 
-a) a eficiência revelada no c :penho de cargos e comis- sões e não a natureza intrínseca destes e nem o :o de exercício nos mes- mos;
+a) a eficiência revelada no c :penho de cargos e comissões e não a natureza intrínseca destes e nem o :o de exercício nos mesmos;
 
-b) a potencialidade para o de : menho de cargos mais ele- vados ;
+b) a potencialidade para o de : menho de cargos mais elevados ;
 
 c) a capacidade de liderança, ' (ciativa e presteza de decisões;
 
@@ -521,7 +521,7 @@ d) os resultados dos cursos r i lamentares realizados; e
 
 e) o realce do oficial entre : 1, pares.
 
-**§ 3°** - Os Quadros de Acesso po Intiguidade e Merecimento são organizados para cada data de promoção, na fc 1 estabelecida na regula- mentação da presente Lei.
+**§ 3°** - Os Quadros de Acesso po Intiguidade e Merecimento são organizados para cada data de promoção, na fc 1 estabelecida na regulamentação da presente Lei.
 
 **Art. 28** - Apenas os oficiais q • satisfaçam as condições de acesso e estejam compreendidos nos limites qu titativos de antiguidade fixados na regulamentação desta Lei, serão relacil w dos pela Comissão de Pro moção de Oficiais PM (CPOPM), para estudo destin \* ¡à inclusão nos Quadros de Acesso por Antiguidade e Merecimento. Parágrafo Unico - Os limites pi entuais para promoção por antiguidade referidos neste artigo destinam-se " estabelecer, por postos, nos Quadros, as faixas de oficiais que concorrem ¿ e nstituição dos Quadros de Acesso por Antiguidade e por Merecimento.
 
@@ -533,17 +533,17 @@ b) for considerado inabilitado # m o acesso em caráter provisório, a juízo da
 
 - 9 - "h" e "c" do Art. 14;
 
-c) for preso preventivamente, em flagrante delito, enquan- to a prisão não for revogada ;
+c) for preso preventivamente, em flagrante delito, enquanto a prisão não for revogada ;
 
 d) for denunciado em processo-crime, enquanto a sentença final não transitar em julgado;
 
-e) estiver submetido a conselho de justificação, instaura- do "ex-offício";
+e) estiver submetido a conselho de justificação, instaurado "ex-offício";
 
-f) for preso, preventivamente, em virtude de Inquérito Po- licial Militar instaurado;
+f) for preso, preventivamente, em virtude de Inquérito Policial Militar instaurado;
 
 g) for condenado, enquanto durar o cumprimento da pena, in clusive no caso de suspensão condicional da pena, não se computando o tempo a crescido à pena original para fins de sua suspensão condicional;
 
-h) for licenciado para tratar de interesse particular; 1) for condenado à pena de suspensão do exercício do posto, cargo ou função prevista no Código Penal Militar, durante o prazo de sua sus- pensão;
+h) for licenciado para tratar de interesse particular; 1) for condenado à pena de suspensão do exercício do posto, cargo ou função prevista no Código Penal Militar, durante o prazo de sua suspensão;
 
 j) for considerado desaparecido; 1) for considerado extraviado;
 
@@ -555,7 +555,7 @@ n) estiver em dívida para com a Fazenda Pública, por alcan ce.
 
 **§ 28** - Recebido o relatório do Conselho de Justificação, instaurado na forma do parágrafo 1°, o Governador do Estado, em sua decisão, se for o caso, considerará o oficial não habilitado para o acesso em caráter definitivo, na forma do Estatuto dos Policiais-Militares.
 
-**§ 3º** - Será excluído de qualquer Quadro de Acesso o ofici- al que incidir em uma das circunstâncias previstas neste artigo ou ainda:
+**§ 3º** - Será excluído de qualquer Quadro de Acesso o oficial que incidir em uma das circunstâncias previstas neste artigo ou ainda:
 
 a) for nele incluído indevidamente;
 
@@ -567,26 +567,26 @@ d) passar à inatividade.
 
 • 10 -
 
-**Art. 30** - Sera excluído do Quadro de Acesso por Merecimen- to, já organizado, ou dele não poderá constar, o oficial que agregar ou esti- ver agregado:
+**Art. 30** - Sera excluído do Quadro de Acesso por Merecimento, já organizado, ou dele não poderá constar, o oficial que agregar ou estiver agregado:
 
 a) por motivo de gozo de licença para tratamento de saúde em pessoa da família, por prazo superior a 06 (seis) meses contínuos;
 
-b) em virtude de encontrar-se no exercício de cargo públi- co civil temporario, não efetivo, inclusive da Administração indireta; ou
+b) em virtude de encontrar-se no exercício de cargo público civil temporario, não efetivo, inclusive da Administração indireta; ou
 
-c) por ter passado à disposição de órgão do Governo Fede - ral, do Governo Estadual, de Território ou de Distrito Federal, para exercer função de natureza civil. Paragrafo Único - Para poder ser incluído ou reincluido no Quadro de Acesso por Merecimento, o oficial abrangido pelo disposto neste ar- tigo deve reverter à Corporação, pelo menos 30 (trinta) dias antes da data da promoção.
+c) por ter passado à disposição de órgão do Governo Fede - ral, do Governo Estadual, de Território ou de Distrito Federal, para exercer função de natureza civil. Paragrafo Único - Para poder ser incluído ou reincluido no Quadro de Acesso por Merecimento, o oficial abrangido pelo disposto neste artigo deve reverter à Corporação, pelo menos 30 (trinta) dias antes da data da promoção.
 
 **Art. 31** - O oficial que, no posto, deixar de figurar, por 03 (três) vezes, consecutivas ou não, em Quadro de Acesso por Merecimento, se em cada um deles participou oficial mais moderno, é considerado inabilitado para a promoção ao posto imediato pelo critério de merecimento.
 
-**Art. 32** - Considera-se o oficial não habilitado para o a- cesso em caráter definitivo somente quando incidir no caso do $ 2°, do Art. 29.
+**Art. 32** - Considera-se o oficial não habilitado para o acesso em caráter definitivo somente quando incidir no caso do $ 2°, do Art. 29.
 
 **Art. 33** - O oficial promovido indevidamente passará à si - tuação de excedente. Parágrafo Unico - O oficial que se encontrar na situação prevista neste artigo contara antiguidade e receberá o número que lhe compe - tir na escala hierárquica, quando a vaga a ser preenchida corresponder ao cri tério pelo qual deveria ser promovido, desde que satisfaça aos requisitos exi gidos para a promoção. CAPITULO VI DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-**Art. 34** - Aos aspirantes-a-oficial PM aplicam-se os dispo- sitivos desta Lei, no que lhes for pertinente.
+**Art. 34** - Aos aspirantes-a-oficial PM aplicam-se os dispositivos desta Lei, no que lhes for pertinente.
 
 **Art. 35** - Poderão ser aproveitados no Quadro de Oficiais
 
-- 11 - PM, oficiais da reserva das Forças Armadas, de acordo com o contido no art. 13, do Decreto n° 66.862, de 08 de julho de 1970 (Regulamento para as PolÍcias Mi- litares e Corpos de Bombeiros Militares-R.200) desde que frequentem, pelo me- nos, os dois últimos anos do Curso de Formação de Oficiais da Polícia Militar da Paraíba, com as mesmas exigências atribuídas aos demais alunos-oficiais.
+- 11 - PM, oficiais da reserva das Forças Armadas, de acordo com o contido no art. 13, do Decreto n° 66.862, de 08 de julho de 1970 (Regulamento para as PolÍcias Militares e Corpos de Bombeiros Militares-R.200) desde que frequentem, pelo menos, os dois últimos anos do Curso de Formação de Oficiais da Polícia Militar da Paraíba, com as mesmas exigências atribuídas aos demais alunos-oficiais.
 
-**Art. 36** - Fica o Poder Executivo autorizado a regulamentar a presente Lei, no prazo de 60 (sessenta) dias, a contar da data de sua publi- cação.
+**Art. 36** - Fica o Poder Executivo autorizado a regulamentar a presente Lei, no prazo de 60 (sessenta) dias, a contar da data de sua publicação.
 
 **Art. 37** - Revogadas as disposições em contrário esta Lei entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 \*- de julho de 1977; 89° da Proclamação da República.

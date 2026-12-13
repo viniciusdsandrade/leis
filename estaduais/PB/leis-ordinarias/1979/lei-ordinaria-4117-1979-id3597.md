@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - Fica o Poder Executivo autorizado a criar, na cidade de Arara, uma Escola de 10 e 20 graus.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de dezembro de 1979; 918 da Proclamação da República. A EMERANDA BURITY TARCISIO Arlindo Carolino Delgado
+**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de dezembro de 1979; 918 da Proclamação da República. A EMERANDA BURITY TARCISIO Arlindo Carolino Delgado

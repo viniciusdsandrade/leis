@@ -23,7 +23,7 @@ Lei n° 224, de 23 de Novembro d e 1948.
 
 O Governador do Estado da Paraíba: Paço saber que o Foder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - O art. 7º da Lei nº 224, de 23 de Novembro d e 1948, rassa a vigorar con a seguinte redação: "Art. 7º - O salário-família será concedido medi- ante requerimento do interessado, deferido pelo Secretá - rio das Finanças".
+**Art. 1º** - O art. 7º da Lei nº 224, de 23 de Novembro d e 1948, rassa a vigorar con a seguinte redação: "Art. 7º - O salário-família será concedido mediante requerimento do interessado, deferido pelo Secretá - rio das Finanças".
 
 **Art. 2º** - Esta Iei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba em João Pessoa, 26 de Janeiro, de 1959, 71º da Proclamação da República, EN
 

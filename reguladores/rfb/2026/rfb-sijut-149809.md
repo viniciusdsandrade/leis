@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149809
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149809/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149809"
-sha256_texto: "d65e6df7a32fce23930000b7e713201418967f1cb909d179a2a144c959ac1ab8"
+sha256_texto: "a02e95e7465ee13141c2469fac000baca60507f41c80e2d5c6bb59cfd47cd670"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Disit/SRRF10 nº 10001, de 9 de março de 2026
@@ -102,7 +102,7 @@ c) pessoas físicas e jurídicas residentes e domiciliadas no País que efetuara
 
 V - auferidos por residentes ou domiciliados no exterior, inclusive nos casos de isenção e de alíquota de 0% (zero por cento), observado o disposto no § 6º; [...]
 
-VIII - de dividendos e lucros, pagos a partir de 1996, e de valores pagos a titular ou sócio de microempresa ou empresa de pequeno porte, exceto pró- labore e aluguéis, caso o valor total anual pago seja igual ou superior ao estabelecido no art. 27;
+VIII - de dividendos e lucros, pagos a partir de 1996, e de valores pagos a titular ou sócio de microempresa ou empresa de pequeno porte, exceto pró-labore e aluguéis, caso o valor total anual pago seja igual ou superior ao estabelecido no art. 27;
 
 IX – de dividendos e lucros pagos ao sócio, ostensivo ou participante, pessoa física ou jurídica, de SCP; [...]
 
@@ -120,7 +120,7 @@ d) os valores de lucros e dividendos efetivamente pagos ou creditados no ano-cal
 
 art. 10; [...]
 
-**Art. 27.** Para a apresentação da Dirf, deve ser considerado, a partir do ano- calendário de 2020, o valor pago durante o respectivo ano-calendário igual ou superior a R$ 28.559,70 (vinte e oito mil, quinhentos e cinquenta e nove reais e setenta centavos).
+**Art. 27.** Para a apresentação da Dirf, deve ser considerado, a partir do ano-calendário de 2020, o valor pago durante o respectivo ano-calendário igual ou superior a R$ 28.559,70 (vinte e oito mil, quinhentos e cinquenta e nove reais e setenta centavos).
 
 9. Percebe-se que a legislação expressamente impõe a obrigação de entrega da EFD-Reinf às pessoas físicas e jurídicas residentes e domiciliadas no País que efetuarem pagamento, crédito, entrega, emprego ou remessa a pessoa física ou jurídica residente ou domiciliada no exterior, de valores referentes a lucros e dividendos distribuídos, ainda que não tenha havido retenção do imposto, conforme art. 2°, II, "c", item 12, da IN RFB n° 1.990, de 2020. Uma vez enquadrada no referido dispositivo, a fonte pagadora deverá aplicar o art. 10, V, da IN, observado o disposto no § 6°, que remete ao limite do art. 27. 10. No que toca à distribuição de lucros e dividendos a pessoa física ou jurídica residente ou domiciliada no Brasil, deve-se atentar para o § 2º do art. 3º da IN RFB nº 2.043, de 2021, que prevê a observância das regras constantes do Manual de Orientação do Usuário da EFD-Reinf:
 

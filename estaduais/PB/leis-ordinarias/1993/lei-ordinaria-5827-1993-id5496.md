@@ -17,15 +17,15 @@ li GOVERNO DA PARAÍBA
 
 LEI N.º 5.827 , de 26 de novembro de 19 93
 
-Reajusta os vencimentos dos Servido- res Auxiliares do Ministério Público e dá outras providências.
+Reajusta os vencimentos dos Servidores Auxiliares do Ministério Público e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Os valores dos vencimentos básicos dos cargos de provimento efetivo dos Serviços Auxiliares do Ministé- rio Público ficam reajustados em 100% (cem por cento) a partir de lO de novembro de 1993.
+**Art. 10** - Os valores dos vencimentos básicos dos cargos de provimento efetivo dos Serviços Auxiliares do Ministério Público ficam reajustados em 100% (cem por cento) a partir de lO de novembro de 1993.
 
-§ lo - No mes de outubro, será acrescido às remu- nerações dos servidores o valor correspondente a 100% (cem por cento) do respectivo vencimento básico, como antecipação do rea- juste a que se refere o caput deste artigo.
+§ lo - No mes de outubro, será acrescido às remunerações dos servidores o valor correspondente a 100% (cem por cento) do respectivo vencimento básico, como antecipação do reajuste a que se refere o caput deste artigo.
 
-**§ 20** - Fica mantido o benefício de que trata o § 20 do art. lo, da Lei no 5.779, de 13 de agosto de 1993, obedeci- dos os mesmos índices percentuais que vêm sendo aplicados sobre o vencimento básico de cada servidor.
+**§ 20** - Fica mantido o benefício de que trata o § 20 do art. lo, da Lei no 5.779, de 13 de agosto de 1993, obedecidos os mesmos índices percentuais que vêm sendo aplicados sobre o vencimento básico de cada servidor.
 
 **Art. 20** - Os vencimentos básicos dos cargos de pr~ vimento em comissão ficam reajustados conforme tabela em anexo.
 
@@ -39,17 +39,17 @@ CAE/nvs
 
 -2-
 
-"§ 22 - As diversas carreira s de cargos do ' . menciona do Grupo Ocupaci onal compreen dem 03 (três) niveis ver- ticais, em ordem crescen te de A a C, cujos valores terão uma di ferença de 25% (vinte e cinco por cento), a partir do cargo ini cial sobre o vencime nto do nível imediata mente anterio r".
+"§ 22 - As diversas carreira s de cargos do ' . menciona do Grupo Ocupaci onal compreen dem 03 (três) niveis verticais, em ordem crescen te de A a C, cujos valores terão uma di ferença de 25% (vinte e cinco por cento), a partir do cargo ini cial sobre o vencime nto do nível imediata mente anterio r".
 
-**Art. 42** - Estende -se aos inativos e pensio- nistas o disposto nesta Lei.
+**Art. 42** - Estende -se aos inativos e pensionistas o disposto nesta Lei.
 
 **Art. 52** - As despesas resultan tes da presente
 
-Lei correrao à conta de recursos próprios consigna dos no orça- mento em favor do Ministé rio PÚblico , supleme ntado, se necessá - rio, nos termos da legislaç ão em vigor.
+Lei correrao à conta de recursos próprios consigna dos no orçamento em favor do Ministé rio PÚblico , supleme ntado, se necessá - rio, nos termos da legislaç ão em vigor.
 
 **Art. 62** - Esta Lei entrará em vigor na data de sua publicaç ão, retroagi ndo seus efeitos a 12 de outubro de 1993.
 
-**Art. 72** - Revogam -se as disposiç ões em con- trário.
+**Art. 72** - Revogam -se as disposiç ões em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 26 de novembro de 1993; 1052 da Proclama ção da Repúbli ca.
 

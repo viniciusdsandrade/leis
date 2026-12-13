@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 20 de de 19 71 dezembro
 
-LEI N.° 3.677 Reconhece de utilidade pública a Sociedade de Difu- são Cultural de São Bento ,
+LEI N.° 3.677 Reconhece de utilidade pública a Sociedade de Difusão Cultural de São Bento ,
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 

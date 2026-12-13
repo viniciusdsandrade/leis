@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.sertania.pe.leg.br/norma/873"
 fonte_texto: "https://sapl.sertania.pe.leg.br/media/sapl/public/normajuridica/2010/873/lo-1400-2010_9483.pdf"
 sha256_fonte: "1737f3c9d4268f3be0596391e50956af52ecd5743a21033b2ee306b196a43766"
-sha256_texto: "f4d00a69684ee562a0e792d32dab91729d00e3e66781d843e4fb7bbca99ab846"
+sha256_texto: "2edeb937d35bc8b1c9e92128e2859105bea7d767c25b6bf6ab0ff470bcf6fb33"
 baixado_em: "2026-10-16"
 ---
 
@@ -21,7 +21,7 @@ GABINETE DA PREFEITA
 
 LEI 1.400/10
 
-EMENTA: Extingue a verba inde- nizatória do exercício parlamentar do Município de Sertânia e dá outras providências.
+EMENTA: Extingue a verba indenizatória do exercício parlamentar do Município de Sertânia e dá outras providências.
 
 A Prefeita Constitucional do Município de Sertânia, Estado de Pernambuco, da República Federativa do Brasil, no uso de suas atribuições legais.
 

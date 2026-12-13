@@ -47,7 +47,7 @@ ASSEMBLEIA LEGISLATIVA
 
 **§ 3º** O ato de delegação de competência indicará com precisão a autoridade delegante, a autoridade delegada e as atribuições objeto da delegação.
 
-**§ 4º** Os órgãos estaduais, atuando em cooperação, conservarão a autoridade normativa e exercerão controle e fiscalização indispensáveis à execução local dos seus programas, condicionando- se a liberação de recursos ao fiel cumprimento dos programas e convênios.
+**§ 4º** Os órgãos estaduais, atuando em cooperação, conservarão a autoridade normativa e exercerão controle e fiscalização indispensáveis à execução local dos seus programas, condicionando-se a liberação de recursos ao fiel cumprimento dos programas e convênios.
 
 **§ 5º** Para a realização de serviços, obras e outras atividades de sua competência, a administração procurará realizar as tarefas executivas, recorrendo, sempre que possível, à execução indireta.
 
@@ -201,7 +201,7 @@ XVII - alteração da denominação de Secretaria de Estado de Assistência Soci
 
 **Art. 9°** A descentralização da administração consistirá na transferência de atividades e serviços da administração direta para a administração indireta, de acordo com a legislação específica.
 
-**Art. 10.** A supervisão do Secretário de Estado às entidades da administração indireta dar- se-á através de orientação, coordenação e controle das atividades vinculadas e, em especial, ao seguinte: 1 - monitoramento da realização dos objetivos legais da entidade supervisionada, bem como da harmonia de suas atividades com a programação do governo;
+**Art. 10.** A supervisão do Secretário de Estado às entidades da administração indireta dar-se-á através de orientação, coordenação e controle das atividades vinculadas e, em especial, ao seguinte: 1 - monitoramento da realização dos objetivos legais da entidade supervisionada, bem como da harmonia de suas atividades com a programação do governo;
 
 II - acompanhamento da eficiência administrativa;
 
@@ -471,7 +471,7 @@ c) promover, coordenar e supervisionar a política e o plano estadual de ciênci
 
 d) promover a articulação entre o setor público e o setor produtivo, visando o desenvolvimento de programas e projetos, bem como a transferência de tecnologias, para o desenvolvimento sustentável do Estado;
 
-e) promover e apoiar a modernização do sistema de informações cartográficas e sócio- econômicas do Estado e realizar sua difusão;
+e) promover e apoiar a modernização do sistema de informações cartográficas e sócio-econômicas do Estado e realizar sua difusão;
 
 f) estabelecer diretrizes e coordenar as ações voltadas à qualificação profissional, geração de emprego e renda; e,
 

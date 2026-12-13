@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.515, de 29 de de 19 56 agosto Reconhece de utilidade publica a Associação dos Serven- tuários da Justiça da Paraiba.
+LEI N. 1.515, de 29 de de 19 56 agosto Reconhece de utilidade publica a Associação dos Serventuários da Justiça da Paraiba.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 20** - A presente le1 entrará em vigor a partir da data de sua publicação.
 
-**Art. 3º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de agosto de 1956, 688 da Proclamação da Repúbli- ca •
+**Art. 3º** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de agosto de 1956, 688 da Proclamação da República •
 
 PUBLICADA NO DIARIO OPICIAL DE 2-Setembro-1956. GABINETE CIVIL DO GOVERNADOR, 3-Setembro-1956.

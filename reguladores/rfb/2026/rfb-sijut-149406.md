@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149406
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149406/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149406"
-sha256_texto: "4326ee68f729082bcb1d54f5be3e94c8f7cc8b27f78f1eecfddb4313894f9c7e"
+sha256_texto: "f499b7ed704823b0415af40c2b2e0908d4df347ded4cd8d9ad7d3c5fff367c38"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98028, de 6 de fevereiro de 2026
@@ -98,7 +98,7 @@ polias para cadernais; embreagens e dispositivos de acoplamento, incluindo as ju
 
 As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
-11. Por aplicação da RGC 1, o equipamento, por não se tratar de embreagem, classifica- se no item 8483.60.90, que não se desdobra em subitens, sendo assim seu código na NCM.
+11. Por aplicação da RGC 1, o equipamento, por não se tratar de embreagem, classifica-se no item 8483.60.90, que não se desdobra em subitens, sendo assim seu código na NCM.
 
 12. O consulente sugeriu a posição 83.02 para a mercadoria consultada:
 

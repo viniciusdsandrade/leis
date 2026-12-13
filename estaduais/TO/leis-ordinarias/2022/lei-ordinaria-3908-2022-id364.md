@@ -49,7 +49,7 @@ ANEXO I À LEI Nº 3.908, DE 1º DE ABRIL DE 2022.
 
 “ANEXO II À LEI No 3.490, de 1º de agosto de 2019.
 
-1) Assistente social; 2) Biólogo em Saúde; 3) Biomédico; 4) Enfermeiro; 5) Farmacêutico; 6) Farmacêutico- bioquímico; 7) Fonoaudiólogo; 8) Nutricionista; 9) Psicólogo; 10) Técnico em Laboratório; 11) Auxiliar em Laboratório; 12) Técnico em Enfermagem; 13) Auxiliar em Enfermagem; 14) Fisioterapeuta; 15) Terapeuta Ocupacional.
+1) Assistente social; 2) Biólogo em Saúde; 3) Biomédico; 4) Enfermeiro; 5) Farmacêutico; 6) Farmacêutico-bioquímico; 7) Fonoaudiólogo; 8) Nutricionista; 9) Psicólogo; 10) Técnico em Laboratório; 11) Auxiliar em Laboratório; 12) Técnico em Enfermagem; 13) Auxiliar em Enfermagem; 14) Fisioterapeuta; 15) Terapeuta Ocupacional.
 
 - nove plantões de 12 horas ou 108 horas laboradas e - dezoito plantões de 6 horas, ou 27 horas de folga - quatro plantões de 24horas e um remunerada plantão de 12 horas.
 

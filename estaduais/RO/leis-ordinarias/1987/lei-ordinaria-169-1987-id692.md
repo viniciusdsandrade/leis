@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, façO saber que a Assembléia Legislativa d
 
 **Art. 4º** - A distribuição dos recursos e dispêndios fixados nos Arts. 2º e 3º desta Lei, poderá ser reprograma da pelo Executivo, mantendo-se inalterado os valores totais estabele cidos para cada Exercício.
 
-**Art. 5º** - Fica o Poder Executivo autori zado a incluir no Orçamento Plurianual de Investimentos para o Triê- nio 1988 a 1990 os recursos provenientes de Créditos Adicionais que forem abertos nos termos dos Arts. 7º e 43 da Lei Federal nº 4320, de 17 de março de 1964.
+**Art. 5º** - Fica o Poder Executivo autori zado a incluir no Orçamento Plurianual de Investimentos para o Triênio 1988 a 1990 os recursos provenientes de Créditos Adicionais que forem abertos nos termos dos Arts. 7º e 43 da Lei Federal nº 4320, de 17 de março de 1964.
 
 **Art. 6º** - Esta Lei entra em vigor na data de sua publicação.
 

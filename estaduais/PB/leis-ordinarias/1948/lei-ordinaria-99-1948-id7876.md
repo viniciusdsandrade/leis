@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DA PARAIBA de 194 8
 
-LEI N. 99 de 25 de AGOSTO Concede auxílio fi- nanceiro a uma praça de e portes em construçao cidade de Cajazeiras.
+LEI N. 99 de 25 de AGOSTO Concede auxílio financeiro a uma praça de e portes em construçao cidade de Cajazeiras.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 art. 2° - O auxílio em apreço é condicionad o ao direito que terão os escolares daquela cidade de utiliza rem o referido estadium para a prática da educação física , esportes e as paradas cívicas.
 
-Art. 3ª - O Poder Executivo é autorizado a a- brir, no corrente exercício, o crédito especial correspon - dente à quantia mencionada no artigo 1°, revogadas as disposi ções em contrario. Palácio do Govêrno do Estado da Paraiba em João Pessoa, 25 de Agôsto de 1948; 60° da Proclamação da República. Mitute de el Anes ligueis de thugug bello
+Art. 3ª - O Poder Executivo é autorizado a abrir, no corrente exercício, o crédito especial correspon - dente à quantia mencionada no artigo 1°, revogadas as disposi ções em contrario. Palácio do Govêrno do Estado da Paraiba em João Pessoa, 25 de Agôsto de 1948; 60° da Proclamação da República. Mitute de el Anes ligueis de thugug bello
 
 Publicado no dia 28 de agosto de 1948 no DIABIO OFICIAL do Estado, Secretaria de Govêrno, 28 de agosto. de 19.48.. Arto zer SECRETARIO

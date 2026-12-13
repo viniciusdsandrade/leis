@@ -190,7 +190,7 @@ b) transferência da administração do fundo para outra instituição; (Res. 1.
 
 c) liquidação do fundo. (Res. 1.022 - Reg. Anexo-art. 13-III)
 
-12 - E vedado à instituição administradora, no exercício especifico de sues funções e utilizando- se dos recursos do fundo mútuo de investimento: (Res. 1.022 - Reg. Anexo-art. 14)
+12 - E vedado à instituição administradora, no exercício especifico de sues funções e utilizando-se dos recursos do fundo mútuo de investimento: (Res. 1.022 - Reg. Anexo-art. 14)
 
 a) conceder empréstimos ou adiantamentos ou abrir créditos,, sob qualquer modalidade; (Res. 1.022 - Reg. Anexo-art. 14-I)
 

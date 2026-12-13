@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.magda.sp.leg.br/norma/14"
 fonte_texto: "https://sapl.magda.sp.leg.br/media/sapl/public/normajuridica/2005/14/lei_organica_do_municipio_de_magda-atualizada.pdf"
 sha256_fonte: "2b3ed3b7974545b790cfeffcc6a42c06d97b537f5255a5632f2f591f8839a994"
-sha256_texto: "0c3787d13756b3dbe146bd512608dda61db6ed2243357af4bcdf03294b300e17"
+sha256_texto: "e0d9336aed8f728fa0006ac29bb8b56940be938ced268370edfa381dd2710af2"
 baixado_em: "2026-10-15"
 ---
 
@@ -671,7 +671,7 @@ Art. 47- Compete à Procuradoria do Município, exercer a representação judici
 
 **§ 2º** O regime jurídico dos Procuradores Municipais é o estatutário, previsto no Estatuto dos Funcionários Públicos de Magda e à sua jornada de trabalho será de 20 (vinte) horas semanais. (Redação dada pela Emenda à Lei Orgânica nº 06, de 2017)
 
-**§ 3º** O Procurador Jurídico, no exercício de suas funções, goza de independência e das prerrogativas inerentes à atividade advocatícia, em especial sobre questões de natureza técnico- científicas emitidas em parecer, petição ou qualquer arrazoado produzido em processo administrativo ou judicial. (Incluído pela Emenda à Lei Orgânica nº 06, de 2017)
+**§ 3º** O Procurador Jurídico, no exercício de suas funções, goza de independência e das prerrogativas inerentes à atividade advocatícia, em especial sobre questões de natureza técnico-científicas emitidas em parecer, petição ou qualquer arrazoado produzido em processo administrativo ou judicial. (Incluído pela Emenda à Lei Orgânica nº 06, de 2017)
 
 **§ 4º** Os Procuradores Municipais ficam impedidos de exercer a advocacia contra a Fazenda Pública que os remunere ou à qual seja vinculada a entidade empregadora, nos termos do art. 30, inciso I, do Estatuto da Advocacia (Lei nº 8.906/94). (Incluído pela Emenda à Lei Orgânica nº 06, de 2017)
 

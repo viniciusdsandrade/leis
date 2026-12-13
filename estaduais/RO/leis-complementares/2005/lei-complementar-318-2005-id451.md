@@ -41,7 +41,7 @@ II - o Estado fica dividido em regiões orçamentárias de acordo com o Plano Pl
 
 #### CAPÍTULO II DOS EVENTOS
 
-**Art. 4o.** Os eventos do Orçamento Participativo, que serãoy^Ç^lí^fn todo oEstado, classificam- se:
+**Art. 4o.** Os eventos do Orçamento Participativo, que serãoy^Ç^lí^fn todo oEstado, classificam-se:
 
 Publicado no Diário Oficial /
 

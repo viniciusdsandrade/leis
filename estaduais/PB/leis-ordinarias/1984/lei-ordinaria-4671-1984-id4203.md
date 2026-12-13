@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Parágrafo Único - ... VETADO.
 
-**Art. 2º** - Esta Lei entra em vigor a 18 de janeiro de 1985, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 24 de dezembro de 1984; 969 da de República. Proclamação LEITE BR WILSON GOVERNADOR Carlos Alberto Pinto Mangueira Secretário da Administração
+**Art. 2º** - Esta Lei entra em vigor a 18 de janeiro de 1985, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de dezembro de 1984; 969 da de República. Proclamação LEITE BR WILSON GOVERNADOR Carlos Alberto Pinto Mangueira Secretário da Administração
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 27112 / 1984 Simida

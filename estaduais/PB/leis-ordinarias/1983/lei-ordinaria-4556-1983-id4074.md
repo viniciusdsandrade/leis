@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA , de 05 de
 
 LEI N.° 4.556 de 1983 Dezembro Reconhece de Utilidade Públi ca a Associação dos Servidores do Tri bunal de Contas do Estado-ASTCE.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu.. sanciono a seguinte Lei: Art. lQ - Fica reconhecida de Utilidade Publica a As- sociação dos Servidores do Tribunal de Contas do Estado-ASTCE, sediada em João Pessoa.
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu.. sanciono a seguinte Lei: Art. lQ - Fica reconhecida de Utilidade Publica a Associação dos Servidores do Tribunal de Contas do Estado-ASTCE, sediada em João Pessoa.
 
 **Art. 29** - Revogadas as disposições em contrário a pre sente Lei, entrara em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 05 de dezembro de 1983; 95Q da Proclamação da República. Luiz Silvio Ramalho Secretário do Interior e Justiça
 

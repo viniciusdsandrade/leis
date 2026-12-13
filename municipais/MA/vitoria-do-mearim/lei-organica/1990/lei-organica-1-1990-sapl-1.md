@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.vitoriadomearim.ma.leg.br/norma/1"
 fonte_texto: "https://sapl.vitoriadomearim.ma.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica_do_municipio_de_vitoria_do_mearim-ma.pdf"
 sha256_fonte: "aa06f3f61b7fe9f556e7397b6fcfe19b1818b62e9d8eec51f7b45425a7c5573a"
-sha256_texto: "4c5d562e92a1debcdd5b2a9b40b5e72a0a4587d9def27829d8db817564fcf70e"
+sha256_texto: "8f6467ea57dd2664f953945328aeba1772a97bacd2dee5a183627c8b90bc3047"
 baixado_em: "2026-10-16"
 ---
 
@@ -25,7 +25,7 @@ TITULO I DA ORGANIZAÇÃO MUNICIPAL CAPITULO I DO MUNICIPIO
 
 ##### SEÇÃO I DOS PRINCIPIOS FUNDAMENTAIS
 
-**Art. 1°** - O município de Vitória do Mearim, pessoa jurídico de direitos público interno, é unidade territorial que integra a organização político- administrativa da República Federal do Brasil, dotada de autonomia política, administrativa, financeira e legislativa, nos ternos assegurados pela Constituição Federal, pela Constituição do Estado do Maranhão e por esta Lei Orgânica, votada e aprovada por sua Câmara Municipal e pela qual é regido juntamente com as leis que adotar.
+**Art. 1°** - O município de Vitória do Mearim, pessoa jurídico de direitos público interno, é unidade territorial que integra a organização político-administrativa da República Federal do Brasil, dotada de autonomia política, administrativa, financeira e legislativa, nos ternos assegurados pela Constituição Federal, pela Constituição do Estado do Maranhão e por esta Lei Orgânica, votada e aprovada por sua Câmara Municipal e pela qual é regido juntamente com as leis que adotar.
 
 **§ 1°** - todo o poder do Município emana do seu povo, que o exerce por meio de representantes eleitos ou diretamente, nos ternos da Constituição Federal e desta Lei Orgânica, sendo a soberania popular exercida pelo sufrágio universal e pelo voto direto e secreto, com valor igual para todos, e, nos ternos da lei, mediante:
 
@@ -213,7 +213,7 @@ Parágrafo Único – Ficam reservadas ao Município todas as competências que 
 
 **Art. 12** – Ao Município é vedado:
 
-I – estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar- lhes o funcionamento ou manter com eles os seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público;
+I – estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles os seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público;
 
 II – recusar fé aos documentos públicos;
 
@@ -993,7 +993,7 @@ V – ser proprietário, controlador ou diretor de empresa que goze de favor dec
 
 VI – deixar de residir no município.
 
-**Art. 76** – São crimes de responsabilidade e infrações político- administrativas do Prefeito as condutas previstas na Lei Federal.
+**Art. 76** – São crimes de responsabilidade e infrações político-administrativas do Prefeito as condutas previstas na Lei Federal.
 
 Parágrafo Único – O Prefeito será julgado, pela prática de crime de responsabilidade, perante o Tribunal de Justiça do Estado, e, pela prática de infrações político-administrativas, perante a Câmara Municipal.
 
@@ -2031,7 +2031,7 @@ IX – gerir laboratórios públicos de saúde;
 
 X – avaliar e controlar a execução de convênios
 
-XI – autorizar a instalações de serviços privados de saúde e fiscalizar- lhes o funcionamento.
+XI – autorizar a instalações de serviços privados de saúde e fiscalizar-lhes o funcionamento.
 
 **Art. 204** – As ações e os serviços de saúde realizados no Município integram uma rede regionalizada e hierarquizada constituindo o Sistema de Saúde no âmbito do Município, organizado de acordo com as seguintes diretrizes:
 
@@ -2085,7 +2085,7 @@ III – aprovar a instalação e o funcionamento de novos serviços públicos ou
 
 **Art. 211** – A inspeção médica nos estabelecimento de ensino municipal terá caráter obrigatório.
 
-Parágrafo Único – Constituirá exigência indispensável a apresentação, no ato de matrícula, da atestado de vacina contra moléstias infecto- contagiosas.
+Parágrafo Único – Constituirá exigência indispensável a apresentação, no ato de matrícula, da atestado de vacina contra moléstias infecto-contagiosas.
 
 ##### SEÇÃO II DA PREVIDÊNCIA E DA ASSISTÊNCIA SOCIAIS.
 
@@ -2301,7 +2301,7 @@ V – definidor do emprego dos recursos do Fundo Municipal da Criança e do Adol
 
 funções sociais da cidade e o bem estar dos seus habitantes, em consonância com as políticas sociais e econômicas do Município.
 
-Parágrafo Único – As funções sociais da cidade dependem do acesso de todos os cidadãos aos bens e aos serviços urbanos, assegurando- se-lhes condições de vida e moradia compatíveis com o estágio de desenvolvimento do município.
+Parágrafo Único – As funções sociais da cidade dependem do acesso de todos os cidadãos aos bens e aos serviços urbanos, assegurando-se-lhes condições de vida e moradia compatíveis com o estágio de desenvolvimento do município.
 
 **Art. 244** – a política do desenvolvimento urbano do Município, observadas as diretrizes fixadas em Lei federal, buscará implementação dos seguintes objetivos específicos:
 
@@ -2661,7 +2661,7 @@ Parágrafo Único – O Município poderá solicitar do Estado ou à União que 
 
 **Art. 5º** - Dentro de cento e oitenta dias proceder-se-á à revisão dos direitos dos servidores públicos municipais inativos e pensionistas e à
 
-atualização dos proventos e pensões a eles devidos, a fim de ajustá- los ao disposto nesta lei.
+atualização dos proventos e pensões a eles devidos, a fim de ajustá-los ao disposto nesta lei.
 
 **Art. 6º** - Até o dia 5 de maio de 1990, será editada lei regulamentando a compatibilização dos servidores públicos municipais ao regime jurídico estatutário e à reforma administrativa decorrente do disposto no art. 39 da Constituição Federal.
 

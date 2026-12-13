@@ -33,7 +33,7 @@ A Assembléia Legislativa do Estado de Rondô nia manteve e eu, Silvernani Santo
 
 **Art. 59** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 69** - RevogamAse as disposições em con- trário.
+**Art. 69** - RevogamAse as disposições em contrário.
 
 ASSEMBLÉIA LEGIS VA, 08 de abril de 1994. 1994.
 

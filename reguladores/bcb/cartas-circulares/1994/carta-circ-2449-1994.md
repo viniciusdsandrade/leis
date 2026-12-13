@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002449
 
-Cria codigo de classificacao para os fundos de privatizacao amparados pela Resolucao n. 1.806, de 27.03.91 e Cir- cular n. 1.998, de 31.07.91.
+Cria codigo de classificacao para os fundos de privatizacao amparados pela Resolucao n. 1.806, de 27.03.91 e Circular n. 1.998, de 31.07.91.
 
 Tendo em vista o disposto na Resolucao n. 1.806, de 27.03.91, do Conselho Monetario Nacional, e na Circular n. 1.998, de 31.07.91, levamos ao conhecimento dos interessados que fica criado o codigo "70315 - CAPITAIS ESTRANGEIROS A LONGO PRAZO - INVESTIMENTOS DIRETOS NO BRASIL - FUNDOS DE PRIVATIZACAO - RECURSOS NOVOS - Res. 1.806/Circ. 1998".
 
-2. Encontra-se anexa a folha destinada a atualizacao do Regulamento sobre Contratos de Cambio e Classificacao de Operacoes instituido pela Circular n. 2.231, de 25.09.92 (Consolidacao das Nor- mas Cambiais - CNC, capitulo 1)
+2. Encontra-se anexa a folha destinada a atualizacao do Regulamento sobre Contratos de Cambio e Classificacao de Operacoes instituido pela Circular n. 2.231, de 25.09.92 (Consolidacao das Normas Cambiais - CNC, capitulo 1)
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 07 de abril de 1994
 

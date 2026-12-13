@@ -45,7 +45,7 @@ IV– Agentes Relevantes do Mercado Livre: Concessionário, Agente Operador do S
 
 V – ANP: Agência Nacional do Petróleo, Gás Natural e Biocombustíveis;
 
-VI – Autoimportador: agente autorizado, conforme legislação federal vigente, para a importação de gás que utiliza parte ou totalidade do produto importado como matéria- prima ou combustível em suas instalações industriais ou em instalações industriais de empresas controladas e coligadas;
+VI – Autoimportador: agente autorizado, conforme legislação federal vigente, para a importação de gás que utiliza parte ou totalidade do produto importado como matéria-prima ou combustível em suas instalações industriais ou em instalações industriais de empresas controladas e coligadas;
 
 VII – Autoprodutor: agente explorador e produtor de gás que, nos termos da regulação da ANP, utiliza parte ou totalidade de sua produção como matéria-prima ou combustível em suas instalações industriais ou em instalações industriais de empresas controladas e coligadas;
 
@@ -543,7 +543,7 @@ V – despesas jurídicas relacionadas com comercialização e ativos utilizados
 
 **§ 5º** Para os casos em que houver o atendimento de mais de um subsegmento de uso em uma mesma unidade usuária, a TUSD será aquela relativa a cada um dos respectivos subsegmentos de uso verificados, aplicada sobre a medição individualizada de cada um deles.
 
-**§ 6º** O Concessionário submeterá à proposta de valor da TUSD, em periodicidade a ser regulamentada pela ARSAL, com a garantia da manutenção do equilíbrio econômico- financeiro do Contrato de Concessão do serviço público de distribuição de gás canalizado.
+**§ 6º** O Concessionário submeterá à proposta de valor da TUSD, em periodicidade a ser regulamentada pela ARSAL, com a garantia da manutenção do equilíbrio econômico-financeiro do Contrato de Concessão do serviço público de distribuição de gás canalizado.
 
 **§ 7º** Os Agentes Livres de Mercado atendidos por Ramais Dedicados terão direito à aplicação da TUSD-E.
 

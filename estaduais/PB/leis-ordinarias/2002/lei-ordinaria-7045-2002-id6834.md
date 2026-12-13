@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 1º** - Fica o concedido o Título de Cidadão Paraibano ao General- de Brigada Godofredo Jesus Corrêa.
+**Art. 1º** - Fica o concedido o Título de Cidadão Paraibano ao General-de Brigada Godofredo Jesus Corrêa.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua publicação.
 

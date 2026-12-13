@@ -81,7 +81,7 @@ V - do corpo discente, indicada através das suas entidades de representação, 
 
 #### CAPÍTULO IV Da Estrutura e do funcionamento
 
-Art 9" - O Conselho Estadual de Educação compõe- se dos seguintes órgãos:
+Art 9" - O Conselho Estadual de Educação compõe-se dos seguintes órgãos:
 
 1 - Plenário;
 

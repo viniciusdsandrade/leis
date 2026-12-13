@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.doresdoindaia.mg.leg.br/norma/717"
 fonte_texto: "https://sapl.doresdoindaia.mg.leg.br/ta/690/text"
 sha256_fonte: "19bc0e21673a4f884dd51a1961895efb5bd0ba768e25c43db16e722e6cc2219a"
-sha256_texto: "bc6100696a67484174df3fa998ffccc06e45f4c119f32300a941b3b477978405"
+sha256_texto: "3c78368de7439726cf61112fc1c47e597216b1c647c1a5ccbad33ea11fd39fcf"
 capturado_em_fonte: "2026-10-28T10:19:20.892448-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -41,7 +41,7 @@ Fica o Executivo Municipal autorizado a abrir crédito suplementar de mais 3,5% 
 
 Art. 2º.
 
-Como recurso à abertura do crédito suplementar autorizado no art. 1º, utilizar- se-á:
+Como recurso à abertura do crédito suplementar autorizado no art. 1º, utilizar-se-á:
 
 
 I –

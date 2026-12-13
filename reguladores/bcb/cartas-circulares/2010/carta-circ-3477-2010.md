@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003477
 
-Estabelece procedimentos para o fornecimento de informações rela- tivas a captações de recursos no exterior, de que trata a Circular nº 3.518, de dezembro de 2010.
+Estabelece procedimentos para o fornecimento de informações relativas a captações de recursos no exterior, de que trata a Circular nº 3.518, de dezembro de 2010.
 
 O fornecimento de informações relativas a captações de recursos no exterior, pelas instituições mencionadas no art. 1º da Circular nº 3.518, de 22 de dezembro de 2010, deve ser realizado por meio da transação PCAM630, do Sistema de Informações Banco Central (Sisbacen), conforme os procedimentos estabelecidos nesta carta- circular.
 
@@ -36,7 +36,7 @@ II - as obrigações decorrentes de cartas de crédito destinadas a amparar impo
 
 III - as captações de empréstimos amparadas ou lastreadas em papéis (bônus, notes, commercial papers e assemelhados), adquiridos por pessoas naturais ou por entidades não-financeiras.
 
-4. Os saques e os pagamentos devem ser informados individualmen- te, incluindo os intermediários e as antecipações, até o segundo dia útil seguinte às respectivas datas de realização, destacando os realizados pelas instituições localizadas no Brasil daqueles efetiva- dos pelas suas dependências e suas subsidiárias no exterior.
+4. Os saques e os pagamentos devem ser informados individualmente, incluindo os intermediários e as antecipações, até o segundo dia útil seguinte às respectivas datas de realização, destacando os realizados pelas instituições localizadas no Brasil daqueles efetivados pelas suas dependências e suas subsidiárias no exterior.
 
 5. O fornecimento das informações sobre saques deve ser realizado nos campos específicos da transação PCAM630 do Sisbacen, observados os seguintes procedimentos:
 

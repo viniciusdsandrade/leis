@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 003427
 
 Altera critério para aceitação do registro de operações no âmbito do Convênio de Pagamentos e Créditos Recíprocos - CCR.
 
-Tendo em vista o disposto no Título 1, Capítulo 17, Seção 6, item 4 do Regulamento do Mercado de Câmbio e Capitais Internacio- nais - RMCCI, divulgado pela Circular 3.280, de 9 de março de 2005, comunicamos que fica revogada a Carta- Circular 3.407, de 30 de julho de 2009.
+Tendo em vista o disposto no Título 1, Capítulo 17, Seção 6, item 4 do Regulamento do Mercado de Câmbio e Capitais Internacionais - RMCCI, divulgado pela Circular 3.280, de 9 de março de 2005, comunicamos que fica revogada a Carta- Circular 3.407, de 30 de julho de 2009.
 
 2. Esta Carta-Circular entra em vigor a partir da data de sua publicação.
 

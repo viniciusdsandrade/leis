@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 532, de 21 de fevereiro de 1951. Estende aos Fiscais de Rendas as vantagens do art. 13 da Lei nº 250, de 9/12/1948.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - São extensivos aos Fiscais de Renda as percentagens estabelecidas pelo art. 13 da Lei nº 250, de 9/12/1948.
 

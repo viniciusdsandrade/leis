@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.039, de 2 de abr11 de 1954 Concede aumen- to de pensão.
+LEI N. 1.039, de 2 de abr11 de 1954 Concede aumento de pensão.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
 **Art. 1°** - Fica elevada para ) 500,00 (quinhen tos cruzeiros) mensais a pensão concedida a d. Júlia Pires de F1 gueirêdo 0l1veira, viúva do jornalista Aderbal Piragibe de 011 - veira, pela Lei n° 413, de 17 de Janeiro de 1950.
 
-**Art. 20** - Para atender às despesas com a exe- cução da presente Lei, fica aberto o crédito especial ao Govêrno do Estado de @$ 1.800,00 (hum m11 e oitocentos cruzeiros).
+**Art. 20** - Para atender às despesas com a execução da presente Lei, fica aberto o crédito especial ao Govêrno do Estado de @$ 1.800,00 (hum m11 e oitocentos cruzeiros).
 
 **Art. 30** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de abril de 1954; 660 da Proclamação da República. Autanis peds de list
 

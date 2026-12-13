@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.607 , de 27 de junho de 19 84 Reconhece de utilidade pú- blica a Associação Filantrópica de Arara e dá outras providências.
+LEI N.° 4.607 , de 27 de junho de 19 84 Reconhece de utilidade pública a Associação Filantrópica de Arara e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sancigno a seguinte Lei:
 
@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação.
 
-**Art. 3º** - Revogam-se as disposições em contrá- rio. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984; 969 da Proclamação da Repúbli ca. Хватании JOSE CARIOS DA SILVA JUNIOR GOVERNADOR EM EXERCÍCIO Luiz Sílvio Ramalho Secretário do Interior e Justiça
+**Art. 3º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de junho de 1984; 969 da Proclamação da Repúbli ca. Хватании JOSE CARIOS DA SILVA JUNIOR GOVERNADOR EM EXERCÍCIO Luiz Sílvio Ramalho Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA 0611884 Em 30, Sellaio

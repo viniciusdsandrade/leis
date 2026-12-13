@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - Fica reconhecida de utilidade pública a Associação dos Servidores do Departamento de Publicidada, com sede na Capital do Estado, à Av. Sonador João Lira, 697.
 
-**Art. 28** - Esta Lei entrará en vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 24 de agôsto do 1970; 822 da Proclanação da República.
+**Art. 28** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 24 de agôsto do 1970; 822 da Proclanação da República.

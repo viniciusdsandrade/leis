@@ -21,7 +21,7 @@ LEI N.° 3.992 , de 02 de junho Concede a cidadania e d outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica concedida a cidadania paraibana à professora LEA DE AQUINO BANDEIRA, Vice-Presidente da Campanha Na- cional de Escolas da Comunidade.
+**Art. 1º** - Fica concedida a cidadania paraibana à professora LEA DE AQUINO BANDEIRA, Vice-Presidente da Campanha Nacional de Escolas da Comunidade.
 
 **Art. 2º** - Esta Lei entrarã em vigor na data de sua publicação, revogadas as disposições em contrário. Palacio do Governo do Estado da Paraiba, em Joao Pessoa, 02 de junho de 1978; 908 da proclamaçaq da Republica. Afaston Cuch Cold. Esaria dalý r. Maria Gente de Settalian C
 

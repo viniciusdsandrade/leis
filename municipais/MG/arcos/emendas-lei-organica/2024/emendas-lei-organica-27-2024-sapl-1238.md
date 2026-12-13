@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.arcos.mg.leg.br/norma/1238"
 fonte_texto: "https://sapl.arcos.mg.leg.br/media/sapl/public/normajuridica/2024/1238/emenda_loa_no_27.pdf"
 sha256_fonte: "25e0d2dcf4850bbab05bb8b12af4f1eb66f7608c07d27c92e1b0145abd9feac2"
-sha256_texto: "0897a9419472b057f9da94e0ea90bf6beccf58cca1f2ab36f36a28c7f61ed055"
+sha256_texto: "f2394978a004c5985bcd6fff06d23c2de197f8e36db199f04445dd8eee430e12"
 baixado_em: "2026-10-15"
 ---
 
@@ -25,7 +25,7 @@ EMENDA N° 27 Altera o inciso XVI do artigo 128 da Lei Orgânica Municipal de Ar
 
 **Art. 1°** Altera-se o inciso XVI do artigo 128 da Lei Orgânica de Arcos, que passa a vigorar com a seguinte redação: Ạ¿Art. 128 (...) (-)
 
-XVI - conceder título de cidadão honorário ou conferir homenagem a pessoa que reconhecidamente tenha prestado relevantes serviços ao Município, ou nele se destaque pela atuação exemplar na vida pública ou particular, cuja aprovação dar- se-á nos termos de seu Regimento Interno."
+XVI - conceder título de cidadão honorário ou conferir homenagem a pessoa que reconhecidamente tenha prestado relevantes serviços ao Município, ou nele se destaque pela atuação exemplar na vida pública ou particular, cuja aprovação dar-se-á nos termos de seu Regimento Interno."
 
 **Art. 2°** Esta Emenda entra em vigor na data de sua publicação. Arcos, 03 de junho de 2024. FLÁVIO CORRETA DA SILVA CARLOS ANTÔNIO DA SILVA Vereador - Vice-Presidente Vereador - Presidente Panto Ferreira: João. Plemas D. deder JOÃO PAULO FERREIRA ADEMAR AURELIANO DE MEDEIROS Vereador- 1° Secretário Vereador - 2° Secretário Promulgação Promulgo a presento Rosólução. Registre-sc. Publique-se. Arcos, 04 de junho de 2024. João Lando terrear Presidente da Câmara. 1ª Secretário.
 

@@ -27,13 +27,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 I - Os recursos oriundos das taxas do Poder de Polí cia e da Utilização de Serviços Públicos, cobrados pela Secretaria de Segurança Pública;
 
-II - Auxílios, subvenções, doações de organismos fe- derais, estaduais, municipais e privados, ou oriundos de convênios e acordos celebrados com a Secretaria da Segurança Pública; e
+II - Auxílios, subvenções, doações de organismos federais, estaduais, municipais e privados, ou oriundos de convênios e acordos celebrados com a Secretaria da Segurança Pública; e
 
 III - Outras rendas eventuais.
 
 **Art. 3°** - O Fundo Especial de Segurança Pública - FESP será gerido pelo Secretário da Segurança Publica, na forma do Regulamento a ser baixado pelo Chefe do Poder Executivo.
 
-**Art. 4°** - Os recursos do FESP serão recolhidos obri gatoriamente ao Banco do Estado da Paraíba S/A, a ordem da Secreta- ria da Segurança Pública.
+**Art. 4°** - Os recursos do FESP serão recolhidos obri gatoriamente ao Banco do Estado da Paraíba S/A, a ordem da Secretaria da Segurança Pública.
 
 **Art. 5°** - O Fundo Especial de Segurança Pública - FESP, é dotado de contabilidade própria, nos termos da legislação específica. CA SNA
 

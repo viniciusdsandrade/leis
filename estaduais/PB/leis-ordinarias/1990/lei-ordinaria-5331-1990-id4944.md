@@ -25,7 +25,7 @@ Modifica dispositiv o da Lei nQ 4.816, de 03 de junho de 1986, e dá outras prov
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - O art. lQ da Lei nº 4.816, de 03 de junho de 1986, com a redação dada pela Lei nQ 5.278, de 29 de junho de 1990 passa a vigorar com a seguinte redação: " Art. lQ - O Policial-M ilitar que conte mais de 30 (trinta) anos de serviço, exceto se ocupante do Último posto da hierar- quia da corporaçã o, poderá ser promovido ao posto ou graduação superior, independe ntemente de vagas".
+Art. lQ - O art. lQ da Lei nº 4.816, de 03 de junho de 1986, com a redação dada pela Lei nQ 5.278, de 29 de junho de 1990 passa a vigorar com a seguinte redação: " Art. lQ - O Policial-M ilitar que conte mais de 30 (trinta) anos de serviço, exceto se ocupante do Último posto da hierarquia da corporaçã o, poderá ser promovido ao posto ou graduação superior, independe ntemente de vagas".
 
 Art. 2Q - Esta lei entra em vigor na data de sua public~ ção
 

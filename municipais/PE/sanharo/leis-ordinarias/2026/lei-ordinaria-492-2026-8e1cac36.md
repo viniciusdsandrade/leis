@@ -43,7 +43,7 @@ i) Motivos de Rescisão;
 j) Concessão do recesso dentro do período de vigência do Termo;
 k) Valor da Bolsa, nos termos do art. 12 da Lei Federal nº
 11.788/2009;
-l) Valor do auxílio- transporte, nos termos do art.12 da Lei Federal nº
+l) Valor do auxílio-transporte, nos termos do art.12 da Lei Federal nº
 11.788/2009
 m) Concessão de benefícios, nos termos do §1º do art. 12 da Lei
 Federal nº 11.788/2009;

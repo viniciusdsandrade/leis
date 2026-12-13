@@ -17,13 +17,13 @@ GOVÊRN O DA PARAIBA
 
 LEI N.º 5·633 30 julho , de de de 19 92
 
-Autoriza o Poder Executiv o a refinan- ciar, junto à UNIÃO, suas dívidas in- ternas, incluída s as de respons abili- dade das Adminis trações Direta e Indi- reta, bem como a constit uir garantia s para lastrear as operaçõ es de refinan- ciamento e dá outras providê ncias.
+Autoriza o Poder Executiv o a refinanciar, junto à UNIÃO, suas dívidas internas, incluída s as de respons abili- dade das Adminis trações Direta e Indireta, bem como a constit uir garantia s para lastrear as operaçõ es de refinanciamento e dá outras providê ncias.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-Art. lQ - Fica o Poder Executiv o autoriza do a contra- tar, junto à UNIÃO, operaçõe s de crédito destinad as à consolid ação e ao reescalo namento de dívidas da Adminis tração Direta e Indireta do Estado, observad os os termos e condiçõe s estabele cidos na Lei Fede- ral nQ 8.388, de 30-12-91 , no Decreto Federal nQ 456, de 26-02-92 ,na Resoluçã o do Senado nQ 36, de 30-06-92 , e demais normas regulam enta- res pertinen tes, bem como consolid ar e reescalo nar os débitos exter- nos dos entes públicos e dos definido s pela Lei Federal nQ 7.976, de 27-12-89 , assim como quaisqu er outros débitos não abrangid os na Lei nQ 8.388/91 , existen tes na data da assinatu ra dos contrato s relacio- nados com esta lei.
+Art. lQ - Fica o Poder Executiv o autoriza do a contratar, junto à UNIÃO, operaçõe s de crédito destinad as à consolid ação e ao reescalo namento de dívidas da Adminis tração Direta e Indireta do Estado, observad os os termos e condiçõe s estabele cidos na Lei Federal nQ 8.388, de 30-12-91 , no Decreto Federal nQ 456, de 26-02-92 ,na Resoluçã o do Senado nQ 36, de 30-06-92 , e demais normas regulam enta- res pertinen tes, bem como consolid ar e reescalo nar os débitos externos dos entes públicos e dos definido s pela Lei Federal nQ 7.976, de 27-12-89 , assim como quaisqu er outros débitos não abrangid os na Lei nQ 8.388/91 , existen tes na data da assinatu ra dos contrato s relacionados com esta lei.
 
-lQ - O serviço da dívida, decorren te das operaçõ es § mencion adas no "caput" deste artigo, que exceder os limites estabe- lecidos pelo Senado Federal, será refinanc iado em até 40 (quarent a) prestaçõ es trimest rais consecu tivas, vencend o-se a primeira 3 (três) meses após o término previsto nos contrato s de refinanc iamento , ob- servada s, no que couber, as condiçõe s estabele cidas nesta lei.
+lQ - O serviço da dívida, decorren te das operaçõ es § mencion adas no "caput" deste artigo, que exceder os limites estabelecidos pelo Senado Federal, será refinanc iado em até 40 (quarent a) prestaçõ es trimest rais consecu tivas, vencend o-se a primeira 3 (três) meses após o término previsto nos contrato s de refinanc iamento , observada s, no que couber, as condiçõe s estabele cidas nesta lei.
 
 CAE/nvs
 
@@ -41,9 +41,9 @@ Pará grafo único - Ficam as empr esas refe rida s neste artig o auto rizad as 
 
 art. 159, I, "a", e II da Cons titui ção Fede ral, bem como por quai sque r outr as gara ntias por Dire ito admi tidas .
 
-Pará grafo único - Os títul os públ icos espe ci- ais, refer idos neste artig o també m pode rão gara ntir os cont ratos a serem celeb rado s pela s empr esas de sanea ment o e conc essio nária s de ener gia elét rica , desd e que as rece itas próp rias dess as enti - dade s sejam insu ficie ntes para gara ntir seus resp ectiv os cont ra- tos de refin ancia ment o.
+Pará grafo único - Os títul os públ icos espe ciais, refer idos neste artig o també m pode rão gara ntir os cont ratos a serem celeb rado s pela s empr esas de sanea ment o e conc essio nária s de ener gia elét rica , desd e que as rece itas próp rias dess as enti - dade s sejam insu ficie ntes para gara ntir seus resp ectiv os cont ratos de refin ancia ment o.
 
-**Art. 40** - Os títul os espe ciais a serem emit idos pelo Estad o, para efei to do disp osto no art. 30 desta Lei, deno - mina r-se- ão Nota Espe cial Fina ncei ra do Teso uro do Estad o da Pa- raíba - NEFTPB e Letra Espe cial Fina ncei ra do Teso uro do Estad o da Para íba - LEFT PB.
+**Art. 40** - Os títul os espe ciais a serem emit idos pelo Estad o, para efei to do disp osto no art. 30 desta Lei, deno - mina r-se- ão Nota Espe cial Fina ncei ra do Teso uro do Estad o da Paraíba - NEFTPB e Letra Espe cial Fina ncei ra do Teso uro do Estad o da Para íba - LEFT PB.
 
 **§ 10** - A Nota Espe cial Fina ncei ra do Teso uro do Estad o da Para íba - LEFTPB sera emit ida com as cara cter ístic as abaix o:
 
@@ -57,13 +57,13 @@ III - atua lizaç ão do valo r nomi nal: pela varia ção do !ndic e Gera l de 
 
 IV - taxa de juros: 6% (seis por cento) ao ano, calcula da sobre o valor nomina l atualiz ado;
 
-V - modali dade: nomina tiva e negoci ável a par- tir do vencim ento;
+V - modali dade: nomina tiva e negoci ável a partir do vencim ento;
 
 VI - forma de coloca ção: ao par, direto a União;
 
 VII - resgate de princi pal e dos juros: trimes - tralme nte, sempre no lo dia útil de cada trimes tre.
 
-**§ 20** - A Letra Especi al Financ eira do Tesour o do Estado da Paraíb a - LEFTPB será emitid a com as seguin tes ca- racter ísticas :
+**§ 20** - A Letra Especi al Financ eira do Tesour o do Estado da Paraíb a - LEFTPB será emitid a com as seguin tes caracter ísticas :
 
 I - valor nomina l: múltip lo de Cr$ 1.000,0 0(hum mil cruzei ros);
 
@@ -73,11 +73,11 @@ III - forma de coloca ção: ao par, em favor da Uni ão;
 
 IV - remune ração: com base no custo médio diário de financi amento dos títulos da dívida públic a mobili ária federa l divulga do pelo Banco Centra l do Brasil ;
 
-V - modali dade: nomina tiva e negoci ável a par- tir do vencim ento; e
+V - modali dade: nomina tiva e negoci ável a partir do vencim ento; e
 
 VI - resgate : trimes tralme nte, sempre no lO(pri - meiro) dia útil de cada trimes tre.
 
-**§ 30** - A Nota Especi al Financ eira do Tesour o do Estado da Paraíb a - NEFTPB sera emitid a em garant ia das operaç oes de refinan ciamen to das dívida s oriund as de operaç ões de crédito interno e externo e a Letra Especi al Financ eira do Tesour o do Es- tado da Paraíb a - LEFTPB , em garant ia do refinan ciamen to da dívi- da mobili ária.
+**§ 30** - A Nota Especi al Financ eira do Tesour o do Estado da Paraíb a - NEFTPB sera emitid a em garant ia das operaç oes de refinan ciamen to das dívida s oriund as de operaç ões de crédito interno e externo e a Letra Especi al Financ eira do Tesour o do Estado da Paraíb a - LEFTPB , em garant ia do refinan ciamen to da dívida mobili ária.
 
 **§40** - Os títulos públic os estadu ais especi ais a que se refere esta Lei têm poder libera tório nas datas dos seus vencim entos sobre as receita s própri as do Estado , nos respec tivos montan tes da dívida refinan ciada a serem deposi tadas junto ao Te-
 
@@ -85,15 +85,15 @@ VI - resgate : trimes tralme nte, sempre no lO(pri - meiro) dia útil de cada tr
 
 -4-
 
-**Art. 50** - A emissão dos títulos públicos espe- ciais a que se refere o art. 40 desta Lei, process ar-se-á sob a forma escritur a!, mediante registro dos respecti vos direitos cre- ditórios , bem como das cessões desses direitos , no Sistema Espe- cial de Liquidaç ão e de Custódia - SELIC, por interméd io do qual serão também creditad os os juros e os resgates do princip al.
+**Art. 50** - A emissão dos títulos públicos especiais a que se refere o art. 40 desta Lei, process ar-se-á sob a forma escritur a!, mediante registro dos respecti vos direitos creditórios , bem como das cessões desses direitos , no Sistema Especial de Liquidaç ão e de Custódia - SELIC, por interméd io do qual serão também creditad os os juros e os resgates do princip al.
 
-**Art. 60** - Fica o Poder Executiv o também autori- zado a firmar contrato s de refinanc iamento s da dívida externa nas mesmas condiçõe s que vierem a ser realizad as pelo Governo Federal junto a credores estrang eiros, conforme preceitu a o art. 60 da
+**Art. 60** - Fica o Poder Executiv o também autorizado a firmar contrato s de refinanc iamento s da dívida externa nas mesmas condiçõe s que vierem a ser realizad as pelo Governo Federal junto a credores estrang eiros, conforme preceitu a o art. 60 da
 
 Lei no 8.388/91 .
 
-**Art. 70** - Fica estabele cido o limite máximo de 60% (sessent a por cento) da receita corrente líquida para as Des- pesas de Pessoal e Encargo s Sociais .
+**Art. 70** - Fica estabele cido o limite máximo de 60% (sessent a por cento) da receita corrente líquida para as Despesas de Pessoal e Encargo s Sociais .
 
-Parágraf o único - Para os fins do disposto no "caput" deste artigo, entende -se como receita corrente líquida aquela definida na Lei Federal no 4.320, de 1964, deduzido s os v~ lares das transfer ências por particip ações constitu cionais e le- gais dos Municíp ios na arrecada ção de tributos de competê ncia do Estado.
+Parágraf o único - Para os fins do disposto no "caput" deste artigo, entende -se como receita corrente líquida aquela definida na Lei Federal no 4.320, de 1964, deduzido s os v~ lares das transfer ências por particip ações constitu cionais e legais dos Municíp ios na arrecada ção de tributos de competê ncia do Estado.
 
 **Art. 80** - Fica o Poder Executiv o, incluind o os órgãos da Adminis tração Direta e Indireta , autoriza do a abrir cre ditos supleme ntares, em qualque r tempo, destinad os a atender a despesas decorre ntes do refinanc iamento mencion ado nesta lei.
 

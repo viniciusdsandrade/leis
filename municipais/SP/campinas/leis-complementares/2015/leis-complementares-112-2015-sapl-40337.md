@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ZE CA
 fonte: "https://sapl.campinas.sp.leg.br/norma/40337"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/40337/40337_texto_integral.pdf"
 sha256_fonte: "92639a12626ff7731138bed93b967f44f824bbee8d88bf932f17086d98013ac0"
-sha256_texto: "77d85aae2c69767206c925e120be022c27353d3fc272b0749bfead764f5b517f"
+sha256_texto: "1752289d131930570524a3ba10b63e636c454986b0580ea01f8e95971b6f0557"
 baixado_em: "2026-10-21"
 ---
 
@@ -43,7 +43,7 @@ VII- não possuam, junto às divisas, altura superior a 9,00 m (nove metros) med
 
 **§ 2º** - A Prefeitura Municipal poderá, a qualquer tempo, determinar vistoria na edificação para decidir sobre a expedição do auto de regularização, onde serão identificados, entre outros pontos: a veracidade das informações, as condições de estabilidade, permeabilidade, acessibilidade, segurança, higiene e salubridade das construções e o direito de vizinhança.
 
-**§ 3º** - Na constatação da divergência, o interessado será notificado para saná- la, aplicadas as sanções cabíveis.
+**§ 3º** - Na constatação da divergência, o interessado será notificado para saná-la, aplicadas as sanções cabíveis.
 
 **§ 4º** - Poderá ser concedida regularização a obras clandestinas e/ou irregulares que ainda estejam em andamento, desde que iniciadas em razão de direito adquirido decorrente de ato administrativo expedido em data anterior à publicação desta Lei Complementar.
 

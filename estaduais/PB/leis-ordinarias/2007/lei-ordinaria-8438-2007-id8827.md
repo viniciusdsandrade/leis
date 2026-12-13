@@ -99,7 +99,7 @@ IV - 30% (trinta por cento) da diferença referida no caput deste artigo no ano 
 
 § 2• Nos anos de 2008 a 2010, como forma de incentivo ao aumento da arrecadação tributária estadual, em sendo superada a meta, a ser d~finida e regulamentada por meio de ato do Chefe do Poder Executivo, os percentuais referidos no inciso IV deste artigo poderão ser antecipados para o ano imediatamente seguinte ao da superação da meta.
 
-Art. s• Os valores constantes do Anexo Único serão reajustados em cada exercício financeiro, adotando-se como índice o resultado da comparação percentual entre as receitas tributãrias, assim compreendidas as atinentes ao ICMS, IPVA, ITCD e Taxas, dos dois exercícios imediatamente anteriores, tendo como limite máximo 1,6 (um inteiro e seis décimos) do Índice Nacional de Preços ao Consumidor Amplo (!PC-A) do Instituto Brasileiro de Geografia e Estatística (IBGE) ou índice que venha a substitui- lo.
+Art. s• Os valores constantes do Anexo Único serão reajustados em cada exercício financeiro, adotando-se como índice o resultado da comparação percentual entre as receitas tributãrias, assim compreendidas as atinentes ao ICMS, IPVA, ITCD e Taxas, dos dois exercícios imediatamente anteriores, tendo como limite máximo 1,6 (um inteiro e seis décimos) do Índice Nacional de Preços ao Consumidor Amplo (!PC-A) do Instituto Brasileiro de Geografia e Estatística (IBGE) ou índice que venha a substitui-lo.
 
 § 1• Quando o índice previsto no caput for superior à variação do IPC-A, o reajuste dos valores constantes do Anexo Único dar-se-á na seguinte proporção em relação ao índice acumulado do !PC-A do exercício financeiro imediatamente anterior:
 

@@ -4,7 +4,7 @@ uf: "BA"
 tipo: "Decreto"
 numero: "3251"
 data: 1994-06-22
-ementa: "Abre, ao Orçamento Fiscal, na Secretaria da Administração, o crédito suplementar no valor de CR$406.000.000,00 (quatro-centos e seis milhões de cruzeiros reais), na forma que indica e dá outras providências."
+ementa: "Abre, ao Orçamento Fiscal, na Secretaria da Administração, o crédito suplementar no valor de CR$406.000.000,00 (quatrocentos e seis milhões de cruzeiros reais), na forma que indica e dá outras providências."
 publicacao: ""
 versao_texto: "texto do Portal de Legislação da Bahia"
 fonte: "https://www.legislabahia.ba.gov.br/documentos/decreto-no-3251-de-22-de-junho-de-1994"
@@ -14,7 +14,7 @@ baixado_em: 2026-10-16
 
 DECRETO Nº 3.251 DE 22 DE JUNHO DE 1994
 
-Abre, ao Orçamento Fiscal, na Secretaria da Administração, o crédito suplementar no valor de CR$406.000.000,00 (quatro-centos e seis milhões de cruzeiros reais), na forma que indica e dá outras providências.
+Abre, ao Orçamento Fiscal, na Secretaria da Administração, o crédito suplementar no valor de CR$406.000.000,00 (quatrocentos e seis milhões de cruzeiros reais), na forma que indica e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA BAHIA, no uso de suas atribuições, com fundamento no que dispõem os artigos 58, parágrafo 1º, inciso III e 62, inciso III, da Lei nº 2.322/66 , segundo as alterações introduzidas pela Lei nº 2.588/68 , e devidamente autorizado pelo artigo 7º, inciso I, letra e da Lei nº 6.528/93 ,
 

@@ -38,7 +38,7 @@ V - ar condicionado automotivo;
 
 VI - todos os usos como solventes.
 
-**Art. 2o** Fica proibida, a partir de 1º de janeiro de 2001, em todo o território nacional, a utilização das substâncias controladas constantes dos anexos A e B do Protocolo de Montreal nos sistemas, equipamentos, instalações e produtos novos, nacionais ou im- portados:
+**Art. 2o** Fica proibida, a partir de 1º de janeiro de 2001, em todo o território nacional, a utilização das substâncias controladas constantes dos anexos A e B do Protocolo de Montreal nos sistemas, equipamentos, instalações e produtos novos, nacionais ou importados:
 
 I - refrigeradores e congeladores domésticos;
 
@@ -82,7 +82,7 @@ II - como agente de processos químicos e analíticos e como reagente em pesquis
 
 III - em extinção de incêndio na navegação aérea e marítima, aplicações militares não especificadas, acervos culturais e artísticos, centrais de geração e transformação de energia elétrica e nuclear, e em plataformas marítimas de extração de petróleo - Halons: bromoclorodifluormetano (Halons 1211) e bromotrifluormetano (Halons 1301).
 
-**Art. 5o** É proibida, com os países não signatários do Protocolo de Montreal, a importa- ção e exportação de quaisquer das substâncias controladas ou de produtos/equipamentos que as contenham.
+**Art. 5o** É proibida, com os países não signatários do Protocolo de Montreal, a importação e exportação de quaisquer das substâncias controladas ou de produtos/equipamentos que as contenham.
 
 **Art. 6o** É proibida a importação de substâncias controladas recicladas, exceto o bromo- clorodifluormetano (Halon 1211) e o bromotrifluormetano (Halon 1301) para atendimento aos usos essenciais especificados no art. 4o, Inciso III desta Resolução.
 
@@ -94,21 +94,21 @@ III - em extinção de incêndio na navegação aérea e marítima, aplicações
 
 dros retornáveis de aço para gases comprimidos que atenham às normas técnicas NBR- 12.790 e NBR-12.791,ou normas supervinientes. (Revogado pela Resolução n° 340/03)
 
-**Art. 8o** As empresas contempladas com recursos do Fundo Multilateral para a Imple- mentação do Protocolo de Montreal-FMPM ao substituírem os equipamentos, nos prazos estabelecidos nos respectivos projetos, ou adequarem tecnologias para operar sem as substâncias controladas, não mais poderão fazer uso destas, devendo os equipamentos substituídos serem retirados da linha de produção.
+**Art. 8o** As empresas contempladas com recursos do Fundo Multilateral para a Implementação do Protocolo de Montreal-FMPM ao substituírem os equipamentos, nos prazos estabelecidos nos respectivos projetos, ou adequarem tecnologias para operar sem as substâncias controladas, não mais poderão fazer uso destas, devendo os equipamentos substituídos serem retirados da linha de produção.
 
 **Art. 9o** As empresas que produzam, importem, exportem, comercializem ou utilizem as substâncias controladas relacionadas nos anexos do Protocolo de Montreal, ou produtos que as contenham, especialmente no setor de serviços, em quantidade anual igual ou superior a duzentos quilogramas, deverão estar cadastradas junto ao IBAMA até doze meses a partir da data de publicação desta Resolução.
 
-§ 1o Estão dispensadas do cadastramento de que trata este artigo as empresas que operem, no total de suas unidades, com menos de duzentos quilogramas anuais de subs- tâncias controladas, e também as empresas, como lojas e supermercados, que apenas comercializam produtos que contenham essas substâncias.
+§ 1o Estão dispensadas do cadastramento de que trata este artigo as empresas que operem, no total de suas unidades, com menos de duzentos quilogramas anuais de substâncias controladas, e também as empresas, como lojas e supermercados, que apenas comercializam produtos que contenham essas substâncias.
 
-§ 2o Para as substâncias controladas constantes do Grupo II do anexo A do Protocolo de Montreal, quais sejam, Halon 1211, Halon 1301 e o dibromotetrafluoretano (Halon 2402), o cadastramento junto ao IBAMA é obrigatório para qualquer quantidade impor- tada, exportada, comercializada ou utilizada, conforme previsto em Instrução Normativa específica do IBAMA ou Norma equivalente.
+§ 2o Para as substâncias controladas constantes do Grupo II do anexo A do Protocolo de Montreal, quais sejam, Halon 1211, Halon 1301 e o dibromotetrafluoretano (Halon 2402), o cadastramento junto ao IBAMA é obrigatório para qualquer quantidade importada, exportada, comercializada ou utilizada, conforme previsto em Instrução Normativa específica do IBAMA ou Norma equivalente.
 
 **Art. 10.** As empresas cadastradas devem fornecer anualmente ao IBAMA, até 30 de abril de cada ano, o inventário com os dados quantitativos relativos às substâncias controladas comercializadas e/ou utilizadas no período de 1º de janeiro a 31 de dezembro do exercício imediatamente anterior ao corrente.
 
 **Parágrafo único.** Para o atendimento das disposições previstas no art. 9o e no caput deste artigo, as empresas deverão responder aos formulários de Cadastro e de Inventário Anual de Empresas que Operam com Substâncias Controladas pelo Protocolo de Montreal, disponibilizados pelo IBAMA.
 
-**Art. 11.** As empresas vendedoras de substâncias controladas devem enviar ao IBAMA no final de cada semestre, correspondente aos períodos de 1º de janeiro a 30 de junho e de 1º de julho a 31 de dezembro, a relação das empresas que compraram substâncias controla- das, com os respectivos códigos de cadastro do IBAMA e as quantidades adquiridas.
+**Art. 11.** As empresas vendedoras de substâncias controladas devem enviar ao IBAMA no final de cada semestre, correspondente aos períodos de 1º de janeiro a 30 de junho e de 1º de julho a 31 de dezembro, a relação das empresas que compraram substâncias controladas, com os respectivos códigos de cadastro do IBAMA e as quantidades adquiridas.
 
-**Parágrafo único.** Nas operações comerciais com as substâncias controladas, as empre- sas compradoras deverão apresentar seu código de cadastro fornecido pelo IBAMA.
+**Parágrafo único.** Nas operações comerciais com as substâncias controladas, as empresas compradoras deverão apresentar seu código de cadastro fornecido pelo IBAMA.
 
 **Art. 12.** O IBAMA e os Órgãos Estaduais e Municipais de Meio Ambiente devem exercer atividades orientadoras e fiscalizadoras com vistas ao cumprimento do disposto nesta Resolução.
 
@@ -152,6 +152,6 @@ ANEXO D (1) LISTA DE PRODUTOS (2) CONTENDO SUBSTÂNCIAS DO ANEXO A PRODUTO · Un
 
 ANEXO E Grupo I SUBSTÂNCIA NOME GENÉRICO COMPOSIÇÃO QUÍMICA CH3Br
 
-CODEL, 1988. Regulamento para uso e homologação de dispersantes químicos em derrame de petróleo no mar. CODEL-Comitê de Defesa do Litoral, Secretaria de Estado do Meio Ambiente de São Paulo, São Paulo, 9pp. DOERFER, J.W., 1992. Oil spill response in the marine environment. Pergamon Press, 391pp. DOU, 2000. Diário Oficial no 82-A, abril, Atos do Poder Executivo, Lei no 9.966. EXXON, 1994. Exxon dispersants guidelines. Exxon Research and Engineering Co., USA, 109pp. IMO, 1995. IMO/UNEP guidelines on oil spill dispersants application including envi- ronmental considerations. London, UK, 55pp. IPIECA, 1993. Dispersants and their role in oil spill response. IPIECA Report Series, vol. 5 London, UK, 24pp. ITOPF, 1987. Response marine oil spill. Whiterby&The Internacional Tanker Owners Pollution Federation (ITOPF), London, UK, 150pp. ITOPF, 1998. Documentos/Arquivos/Internet/Óleo – Dispersantes. The Internacional Tanker Owners Pollution Federation (ITOPF), London, UK, 5pp. Ministry of Agriculture, Ficheries and Food, 1997. The approval and use of oil disper- sants in the UK, MAFF Publications, London, UK, 22pp. NRC, 1989. Using oil spill dispersants on the sea. National Academy Press, Washington, D.C., USA, 335pp. PETROBRÁS, 1995. Critérios para utilização de dispersantes químicos. CPNTEC-Co- missão de Normas Técnicas-N 2563, Dezembro de 1995, Rio de Janeiro, RJ, 13pp. PETROBRÁS, 1995. Critérios para homologação de dispersantes químicos. CPNTEC- Comissão de Normas Técnicas-N 2530, Março de 1995, Rio de Janeiro, RJ, 13pp. POFFO, I.R.F;MIDAGLIA, C.L.M.; CANTÃO, R.F.;HEITZMANN, S.R.; EYSINK, G.G.J.; NAKASAKI, A.; CAETANO, N.A.; POMPÉIA, S.L.; 1996. Dinâmica dos vazamentos de óleo no canal de São Sebastião, S.P. (1974-1994). CETESB, SP, 2 vol.
+CODEL, 1988. Regulamento para uso e homologação de dispersantes químicos em derrame de petróleo no mar. CODEL-Comitê de Defesa do Litoral, Secretaria de Estado do Meio Ambiente de São Paulo, São Paulo, 9pp. DOERFER, J.W., 1992. Oil spill response in the marine environment. Pergamon Press, 391pp. DOU, 2000. Diário Oficial no 82-A, abril, Atos do Poder Executivo, Lei no 9.966. EXXON, 1994. Exxon dispersants guidelines. Exxon Research and Engineering Co., USA, 109pp. IMO, 1995. IMO/UNEP guidelines on oil spill dispersants application including environmental considerations. London, UK, 55pp. IPIECA, 1993. Dispersants and their role in oil spill response. IPIECA Report Series, vol. 5 London, UK, 24pp. ITOPF, 1987. Response marine oil spill. Whiterby&The Internacional Tanker Owners Pollution Federation (ITOPF), London, UK, 150pp. ITOPF, 1998. Documentos/Arquivos/Internet/Óleo – Dispersantes. The Internacional Tanker Owners Pollution Federation (ITOPF), London, UK, 5pp. Ministry of Agriculture, Ficheries and Food, 1997. The approval and use of oil disper- sants in the UK, MAFF Publications, London, UK, 22pp. NRC, 1989. Using oil spill dispersants on the sea. National Academy Press, Washington, D.C., USA, 335pp. PETROBRÁS, 1995. Critérios para utilização de dispersantes químicos. CPNTEC-Co- missão de Normas Técnicas-N 2563, Dezembro de 1995, Rio de Janeiro, RJ, 13pp. PETROBRÁS, 1995. Critérios para homologação de dispersantes químicos. CPNTEC- Comissão de Normas Técnicas-N 2530, Março de 1995, Rio de Janeiro, RJ, 13pp. POFFO, I.R.F;MIDAGLIA, C.L.M.; CANTÃO, R.F.;HEITZMANN, S.R.; EYSINK, G.G.J.; NAKASAKI, A.; CAETANO, N.A.; POMPÉIA, S.L.; 1996. Dinâmica dos vazamentos de óleo no canal de São Sebastião, S.P. (1974-1994). CETESB, SP, 2 vol.
 
 Este texto não substitui o publicado no DOU, de 11 de dezembro de 2000.

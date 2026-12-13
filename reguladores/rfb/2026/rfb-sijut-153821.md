@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153821
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153821/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153821"
-sha256_texto: "54cdb590c51453bd62dbc2dc2672364c4ddf0fbd11d4b72a73340f0205620389"
+sha256_texto: "ae45a349e0ce2f6b5d2932eb81625ee95538983106152a45d056f93fc0540ba0"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -54,7 +54,7 @@ entre os Anexos III e V da Resolução CGSN nº 140, de 22 de maio de 2018, a de
 
 1 - Considerando que a consulente era MEI nos 12 meses anteriores em relação ao primeiro mês do período de competência para o qual fará apuração e recolhimento dos seus impostos através do sistema simplificado do Simples Nacional - PGDAS, e que a condição do sistema de tributação do MEI – PGMEI guarda relação distinta
 
-quando comparado ao sistema de tributação do Simples Nacional -PGDAS, quanto à apuração e o recolhimento de impostos e contribuições previdenciárias, indagamos se devemos considerar que não haveria Receita Bruta e folha salarial nos 12 meses anteriores ao primeiro mês de apuração, PA 02/2025, ou seja, seria ZERO para ambos, pois de fato, só haveria Receita Bruta e Folha Salarial do pró- labore correspondente a sua atividade sujeita ao fator “R” no primeiro mês de competência da apuração pelo Simples Nacional?
+quando comparado ao sistema de tributação do Simples Nacional -PGDAS, quanto à apuração e o recolhimento de impostos e contribuições previdenciárias, indagamos se devemos considerar que não haveria Receita Bruta e folha salarial nos 12 meses anteriores ao primeiro mês de apuração, PA 02/2025, ou seja, seria ZERO para ambos, pois de fato, só haveria Receita Bruta e Folha Salarial do pró-labore correspondente a sua atividade sujeita ao fator “R” no primeiro mês de competência da apuração pelo Simples Nacional?
 
 2 - Considerando que o primeiro mês de apuração dos tributos e contribuições através do sistema do Simples Nacional PGDAS é o mês de competência do PA 02/2025, e sendo considerado ZERO para a Receita Bruta e Folha Salarial acumulada nos 12 meses anteriores ao PA 02/2025, teríamos o fator “R” igual a 0,28?
 

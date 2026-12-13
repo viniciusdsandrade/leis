@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150584
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150584/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150584"
-sha256_texto: "f68f0a42e71eb4e6890f902ddebab22253e96d952ad77674477be9230a5799a3"
+sha256_texto: "42aeb24dcc92963b5577c012d89b8bbe80ea2ccc86943e0c97793777baca6768"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 56, de 9 de abril de 2026
@@ -70,7 +70,7 @@ de multa ou juros de mora, relativamente à matéria consultada, desde a data de
 
 13. São, portanto, duas as condições essenciais para que a LLC seja considerada como regime fiscal privilegiado: (1) sua participação deve ser composta de não residente nos Estados Unidos da América; e (2) não estar sujeita ao imposto de renda federal norte-americano.
 
-14. As LLCs cuja participação seja composta de não residente nos Estados Unidos da América e que sejam tratadas como transparentes de acordo com a legislação fiscal norte- americana perfazem ambas as condições e, por conseguinte, devem ser tratadas como regime fiscal privilegiado nos termos do inciso VII do art. 2º da Instrução Normativa RFB nº 1.037, de 4 de junho de 2010. Na linha da Solução de Consulta Cosit nº 218, de 2018, a qualificação decorre da própria estrutura do regime previsto na legislação norte-americana, e não da verificação casuística da carga tributária efetivamente suportada em cada exercício pelos respectivos sócios. Ressalte-se que, por meio de tais entidades os lucros auferidos, especialmente aqueles oriundos de renda passiva auferida fora dos Estados Unidos da América, podem não estar sujeitos à tributação pelo imposto de renda federal daquele país.
+14. As LLCs cuja participação seja composta de não residente nos Estados Unidos da América e que sejam tratadas como transparentes de acordo com a legislação fiscal norte-americana perfazem ambas as condições e, por conseguinte, devem ser tratadas como regime fiscal privilegiado nos termos do inciso VII do art. 2º da Instrução Normativa RFB nº 1.037, de 4 de junho de 2010. Na linha da Solução de Consulta Cosit nº 218, de 2018, a qualificação decorre da própria estrutura do regime previsto na legislação norte-americana, e não da verificação casuística da carga tributária efetivamente suportada em cada exercício pelos respectivos sócios. Ressalte-se que, por meio de tais entidades os lucros auferidos, especialmente aqueles oriundos de renda passiva auferida fora dos Estados Unidos da América, podem não estar sujeitos à tributação pelo imposto de renda federal daquele país.
 
 CONCLUSÃO
 

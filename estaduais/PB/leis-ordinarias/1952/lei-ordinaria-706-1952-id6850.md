@@ -37,10 +37,10 @@ O GOVERNADOR DO ESTADO DA PARAIRA,
 
 Art. 2l - Revogam-se as disposições em con
 
-Palácio do Govêrro do Estado da Paraíba, em João Pessoa, 3 de janeiro de 1052; 642 da Proclamação da Repúbli- ca.
+Palácio do Govêrro do Estado da Paraíba, em João Pessoa, 3 de janeiro de 1052; 642 da Proclamação da República.
 
 Osías Nacre Gomes (Publicado no "Diário Oficial" de 8.1.52).
 
 LEI Nº 707. de 3 de janeiro de 1952. Subvenciona o "Grupo Escolar Santo Antônio" e a "Escola Profissional Irineu Joffily", de Campina Grande. O GOVERMADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica concedida uma subvenção men- sal de G$ 2 000,00 (dois mil cruzeiros) ao "Grupo Escolar Santo
+**Art. 12** - Fica concedida uma subvenção mensal de G$ 2 000,00 (dois mil cruzeiros) ao "Grupo Escolar Santo

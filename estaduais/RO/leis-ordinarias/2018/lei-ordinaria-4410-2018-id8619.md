@@ -27,7 +27,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a
 
 **§ 1º.** As informações poderão ser pintadas, bordadas ou afixadas de outra forma, desde que permanente e duradoura.
 
-**§ 2º.** Ficará a cargo das escolas privadas a definição da melhor opção que lhes con- vier dentre as citadas no § 1° deste artigo.
+**§ 2º.** Ficará a cargo das escolas privadas a definição da melhor opção que lhes convier dentre as citadas no § 1° deste artigo.
 
 **§ 3º.** A definição da opção padronizada, a ser adotada pelas escolas da rede pública estadual, ficará sob responsabilidade da Secretaria Estadual de Educação.
 

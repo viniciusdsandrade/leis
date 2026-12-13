@@ -33,17 +33,17 @@ PUBLICADO NO D. OFICIAL DESTA DATA 11 / 19.77 Em 241\_. SECRETARIA DO GOVERNO
 
 ##### SEÇÃO I Das Atividades da Administração
 
-**Art. 4°** - A Administração do Poder Executivo compreende um conjunto de atividades que visam a consecução dos objetivos do Es- tado, a saber:
+**Art. 4°** - A Administração do Poder Executivo compreende um conjunto de atividades que visam a consecução dos objetivos do Estado, a saber:
 
 I - Supervisão e coordenação geral da programação e do planejamento da ação governamental;
 
-II - Relacionamento entre o Chefe do Poder Executivo' os órgãos da Administração Direta e Indireta, bem como o assessoramento direto nos assuntos das á- reas civil e militar;
+II - Relacionamento entre o Chefe do Poder Executivo' os órgãos da Administração Direta e Indireta, bem como o assessoramento direto nos assuntos das áreas civil e militar;
 
-III- Apoio administrativo no tocante às áreas de pes- soal, material, patrimônio, transportes, comuni- cação e documentação;
+III- Apoio administrativo no tocante às áreas de pessoal, material, patrimônio, transportes, comunicação e documentação;
 
 IV - Apoio financeiro e controle contábil referente à arrecadação, tributação, custeio de despesas contabilização; - Apoio político, abrangendo o assessoramento nos assuntos políticos e representativos do Estado , no ambito interno e externo;
 
-VI - Apoio jurídico, compreendendo assessoramento nos assuntos jurídicos e à defesa judicial dos inte- resses do Estado;
+VI - Apoio jurídico, compreendendo assessoramento nos assuntos jurídicos e à defesa judicial dos interesses do Estado;
 
 VII- Execução de programas e projetos concernentes às atividades fins de cada Secretaria.
 
@@ -53,29 +53,29 @@ VII- Execução de programas e projetos concernentes às atividades fins de cada
 
 3. econômico e social, em consonância com as diretrizes superiores pre conizadas nos Planos Nacionais de Desenvolvimento, nortear-se-á pe las seguintes diretrizes básicas:
 
-I - Planejamento, compreendendo a elaboração, avalia- ção e atualização do Plano Geral do Governo, pro- gramas gerais, setoriais e regionais de duração ' plurianual e programação financeira de desembolso.
+I - Planejamento, compreendendo a elaboração, avaliação e atualização do Plano Geral do Governo, programas gerais, setoriais e regionais de duração ' plurianual e programação financeira de desembolso.
 
-II - Delegação de Competência, como instrumento descen tralizador da ação administrativa, visando assegu rar maior rapidez e objetividade às decisões, si- tuando-se na proximidade dos fatos, pessoas problemas a atender, sendo facultado ao Chefe do Poder Executivo, aos Secretários de Estado e, em geral, às autoridades da Administração Estadual - Direta ou Indireta, delegar competência para prática de atos administrativos, conforme se dis puser em regulamento.
+II - Delegação de Competência, como instrumento descen tralizador da ação administrativa, visando assegu rar maior rapidez e objetividade às decisões, situando-se na proximidade dos fatos, pessoas problemas a atender, sendo facultado ao Chefe do Poder Executivo, aos Secretários de Estado e, em geral, às autoridades da Administração Estadual - Direta ou Indireta, delegar competência para prática de atos administrativos, conforme se dis puser em regulamento.
 
 III - Descentralização, como ato de atribuir maior auto nomia a órgãos setoriais quer no planejamento, quer na supervisão, coordenação ou execução de ativida des ou serviços. Parágrafo Unico - Dentro dos quadros da Administração' Estadual, a descentralização será posta em prática em três planos - principais: Nos próprios quadros da Administração Estadual a) distinguindo-se claramente o nível de direção do de execução; Da Administração Estadual para as unidades munici b) pais, quando estejam devidamente aparelhadas e mediante convênio;
 
 c) Da Administração Estadual para a órbita privada - mediante contratos, convênios ou concessões.
 
-**Art. 6°** - Em cada unidade da Administração Estadual, os órgãos que compõem a estrutura central da direção devem concentrar- se nas atividades de planejamento, supervisão, /coordenação e contro le•
+**Art. 6°** - Em cada unidade da Administração Estadual, os órgãos que compõem a estrutura central da direção devem concentrar-se nas atividades de planejamento, supervisão, /coordenação e contro le•
 
 4 .
 
-**§ 1°** - Ressalvados os casos de manifesta impraticabili dade ou inconveniência, a execução de programas estaduais de cará - ter nitidamente local poderá ser delegada, no todo ou em parte, me diante convênio, às Prefeituras Municipais. $ 2° - A Administração poderá desobrigar-se da realiza ção material de tarefas executivas, recorrendo à execução indireta, mediante contrato, obedecidas as formalidades legais, desde que exis ta, na área, iniciativa privada suficientemente desenvolvida e capa- citada a desempenhar os encargos de execução, e não haja incoveniên- cia para o interesse público e para a segurança.
+**§ 1°** - Ressalvados os casos de manifesta impraticabili dade ou inconveniência, a execução de programas estaduais de cará - ter nitidamente local poderá ser delegada, no todo ou em parte, me diante convênio, às Prefeituras Municipais. $ 2° - A Administração poderá desobrigar-se da realiza ção material de tarefas executivas, recorrendo à execução indireta, mediante contrato, obedecidas as formalidades legais, desde que exis ta, na área, iniciativa privada suficientemente desenvolvida e capacitada a desempenhar os encargos de execução, e não haja incoveniên- cia para o interesse público e para a segurança.
 
 **§ 3º** - Compete aos órgãos que compõem a estrutura cen - tral de direção o estabelecimento de normas, critérios, programas e princípios, que os serviços responsáveis pela execução são obrigados a respeitar na solução dos casos individuais e no desempenho de suas atribuições.
 
-**§ 4°** - Os órgãos estaduais, responsáveis pelos programas conservarão, em todos os casos, autoridade normativa e exercerão con trole e fiscalização indispensáveis sobre a execução local, condicio- nada a liberação de recursos ao fiel cumprimento dos convênios ou con tratos.
+**§ 4°** - Os órgãos estaduais, responsáveis pelos programas conservarão, em todos os casos, autoridade normativa e exercerão con trole e fiscalização indispensáveis sobre a execução local, condicionada a liberação de recursos ao fiel cumprimento dos convênios ou con tratos.
 
 ### TÍTULO I I I Do Poder Executivo como Sistema Organizacional
 
-**Art. 7°** - O Poder Executivo compreende dois conjuntos organizacionais permanentes representados pela administração dire- ta e indireta, integrados segundo setores e atividades relativos às e objetivos que devem, conjuntamente, procurar atingir. metas
+**Art. 7°** - O Poder Executivo compreende dois conjuntos organizacionais permanentes representados pela administração direta e indireta, integrados segundo setores e atividades relativos às e objetivos que devem, conjuntamente, procurar atingir. metas
 
-**Art. 8°** - O Poder Executivo é exercido diretamente pe- lo Governador do Estado, auxiliado pelo Vice-Governador e pelos Se- cretarios de Estado.
+**Art. 8°** - O Poder Executivo é exercido diretamente pelo Governador do Estado, auxiliado pelo Vice-Governador e pelos Secretarios de Estado.
 
 5.
 
@@ -85,9 +85,9 @@ I - Unidades de assessoramento e apoio direto ao Go vernador, no desempenho de f
 
 II - Secretarias de Estado de natureza instrumental e substantiva, como órgãos do primeiro nível hi erárquico, para o exercício do planejamento, co mando, coordenação, fiscalização, execução, con trole e orientação normativa da ação do Poder E xecutivo;
 
-III -Autarquías, órgãos da administração direta des- centralizados, criados e organizados por ato do Poder Executivo, dotados de personalidade jurí- dica de direito público com patrimônio e recei- ta próprios, para o desempenho de atividades ti picas da administração pública, funcionando sob a tutela administrativa de Secretarias de Esta- do e com autonomia de gestão;
+III -Autarquías, órgãos da administração direta descentralizados, criados e organizados por ato do Poder Executivo, dotados de personalidade jurídica de direito público com patrimônio e receita próprios, para o desempenho de atividades ti picas da administração pública, funcionando sob a tutela administrativa de Secretarias de Estado e com autonomia de gestão;
 
-IV - Órgãos de Regime Especial, criados por ato do Poder Executivo, com autonomia relativa, resul- tantes de desconcentração administrativa de Se- cretaria de Estado, para o desempenho de ativi- dades cujo tratamento diverso ao aplicável aos demais órgãos da administração direta possa con tribuir para melhoria operacional das Secretari as •
+IV - Órgãos de Regime Especial, criados por ato do Poder Executivo, com autonomia relativa, resultantes de desconcentração administrativa de Secretaria de Estado, para o desempenho de atividades cujo tratamento diverso ao aplicável aos demais órgãos da administração direta possa con tribuir para melhoria operacional das Secretari as •
 
 **Parágrafo único** - A autonomia relativa a que se refere o inciso IV, deste artigo, se expressa na faculdade de contratação ' de pessoal, para atividades temporárias pelo regime da legislação- trabalhista e/ou especial e de manter contabilidade própria, bem como de custear a execução de seus programas por meio de dotações'
 
@@ -95,37 +95,37 @@ IV - Órgãos de Regime Especial, criados por ato do Poder Executivo, com autono
 
 **Art. 10** - A administração indireta compreende serviços instituídos para limitar a expansão da administração direta ou aperfeiçoar sua ação executiva no desempenho de atividades de interesse público, de caráter social ou econômico desfrutando- para tanto de autonomia funcional controlada, a saber:
 
-I - Empresas Públicas, entidades de personalida- de jurídica de direito privado, autorizadas' por lei e organizadas por estatutos, com pa- trimônio próprio ou de afetação, capital ma joritário do Estado, para o desempenho de a tividades econômicas estranhas à administra- ção pública, com fins lucrativos, destina - dos ao aumento do capital de giro, constitui ção de reservas e reinvestimentos.
+I - Empresas Públicas, entidades de personalidade jurídica de direito privado, autorizadas' por lei e organizadas por estatutos, com patrimônio próprio ou de afetação, capital ma joritário do Estado, para o desempenho de a tividades econômicas estranhas à administração pública, com fins lucrativos, destina - dos ao aumento do capital de giro, constitui ção de reservas e reinvestimentos.
 
 II - Sociedades de Economia Mista, entidades de ' personalidade jurídica de direito privado, instituídas por lei e organizadas por estatu tos, com patrimônio próprio, capital repre - sentado por ações de posse majoritária do Es tado e fins declaradamente lucrativos.
 
-**Art. 11** - As entidades que integram a administração in direta vinculam-se às Secretarias de Estado, conforme o dispos to nesta lei, sujeitando-se à fiscalização e ao controle orga- nizados que, não infringindo o teor da autonomia caracteriza- da nos seus respectivos atos de criação, permitem, eficazmente a avaliação do seu desempenho econômico e financeiro e à análi se periódica dos seus resultados em cotejo com os objetivos do Governo TITULO IV Das Fundações
+**Art. 11** - As entidades que integram a administração in direta vinculam-se às Secretarias de Estado, conforme o dispos to nesta lei, sujeitando-se à fiscalização e ao controle organizados que, não infringindo o teor da autonomia caracterizada nos seus respectivos atos de criação, permitem, eficazmente a avaliação do seu desempenho econômico e financeiro e à análi se periódica dos seus resultados em cotejo com os objetivos do Governo TITULO IV Das Fundações
 
 **Art. 12** - As Fundações, entidades de personalidade ju-
 
 7 . rídica de direito privado, instituídas pelo Poder Público e orga nizadas por estatutos, com patrimônio e bens afetos a objetivos- previamente determinados de utilidade pública.
 
-**Art. 13** - As Fundações se destinam, nitidamente, a co- operar com o Poder Público na consecução dos objetivos para quais foram instituídas. TITULO V Da Estrutura Organizacional do Poder Executivo
+**Art. 13** - As Fundações se destinam, nitidamente, a cooperar com o Poder Público na consecução dos objetivos para quais foram instituídas. TITULO V Da Estrutura Organizacional do Poder Executivo
 
 #### CAPÍTULO I Disposições Preliminares sobre a Estrutura Básica
 
-**Art. 14** - Os serviços dependentes que integram a admi- nistração direta, objeto do artigo 9º, referem-se a:
+**Art. 14** - Os serviços dependentes que integram a administração direta, objeto do artigo 9º, referem-se a:
 
 I - Governadoria, integrada por unidades de asses soramento e apoio direto ao Chefe do Poder E xecutivo, na realização, acompanhamento e con trole de programas e projetos governamentais;
 
-II - Secretarias de Estado, de natureza instrumen- tal, representadas por entidades que centrali zam e provêem os meios administrativos neces- sários à ação do Governo;
+II - Secretarias de Estado, de natureza instrumental, representadas por entidades que centrali zam e provêem os meios administrativos necessários à ação do Governo;
 
-III- Secretarias de Estado, de natureza substanti- va, representadas por entidades de orientação técnica. especializadas e de execução dos pro gramas e projetos definidos ou aprovados pelo Chefe do Poder Executivo.
+III- Secretarias de Estado, de natureza substantiva, representadas por entidades de orientação técnica. especializadas e de execução dos pro gramas e projetos definidos ou aprovados pelo Chefe do Poder Executivo.
 
 **Art. 15** - A estrutura organizacional basica das Secreta rias de Estado compreende: - Nível de Direção Especial, representado pelo- Secretário de Estado, com funções relativas à
 
-8 . liderança e articulação institucional ampla das atividades atinentes à Pasta, inclusive a repre sentação e as relações intersecretariais e in - tergovernamentais; - Nível de Gerência, representado pelos Sub-Secre II tários Chefes dos Gabinetes Civil e Militar, bem como Diretores Gerais de Secretarias e de Órgãos de Regime Especial, com funções relativas à co- ordenação e controle dos programas e projetos ' do órgão, além da ordenação das atividades de ' gerência relativas aos meios necessários a seu funcionamento;
+8 . liderança e articulação institucional ampla das atividades atinentes à Pasta, inclusive a repre sentação e as relações intersecretariais e in - tergovernamentais; - Nível de Gerência, representado pelos Sub-Secre II tários Chefes dos Gabinetes Civil e Militar, bem como Diretores Gerais de Secretarias e de Órgãos de Regime Especial, com funções relativas à coordenação e controle dos programas e projetos ' do órgão, além da ordenação das atividades de ' gerência relativas aos meios necessários a seu funcionamento;
 
-III - Nível de assessoramento, relativo às funções de apoio direto ao Secretário no desempenho de suas atribuições, especialmente na coordenação e con trole das atividades ligadas ao gabinete do Ti- tular da Pasta; - Nível de atuação instrumental, representado por IV unidades setoriais concernentes aos sistemas es truturantes, com funções relativas à coordena - ção da atividade de planejamento e à prestação' de serviços necessários ao funcionamento da Se- cretaria; - Nível de execução programática, representado pe las unidades encarregadas da execução das ativi dades ou funções típicas da Secretaria;
+III - Nível de assessoramento, relativo às funções de apoio direto ao Secretário no desempenho de suas atribuições, especialmente na coordenação e con trole das atividades ligadas ao gabinete do Titular da Pasta; - Nível de atuação instrumental, representado por IV unidades setoriais concernentes aos sistemas es truturantes, com funções relativas à coordena - ção da atividade de planejamento e à prestação' de serviços necessários ao funcionamento da Secretaria; - Nível de execução programática, representado pe las unidades encarregadas da execução das ativi dades ou funções típicas da Secretaria;
 
 VI - Nível de atuação descentralizada, representado' pelas autarquias instituidas pelo inciso Ill, do artigo 9°.
 
-VII - Nível de atuação desconcentrada, representado ' por Orgãos de Regime Especial, instituídos em conformidade com o estabelecido no art. 98, in- ciso IV, desta lei.
+VII - Nível de atuação desconcentrada, representado ' por Orgãos de Regime Especial, instituídos em conformidade com o estabelecido no art. 98, inciso IV, desta lei.
 
 #### CAPÍTULO II Da Estrutura Organizacional Básica
 
@@ -187,15 +187,15 @@ IV - Policia Militar do Estado
 
 10. CAPITULO I I I Disposições Finais sobre a Estrutura Básica
 
-**Art. 19** - Constam da estrutura organizacional básica de ca da uma das Secretarias de Estado, as seguintes instâncias e unida- des administrativas:
+**Art. 19** - Constam da estrutura organizacional básica de ca da uma das Secretarias de Estado, as seguintes instâncias e unidades administrativas:
 
 I - No Nível de Direção Especial, a instância admi - nistrativa referente ao cargo de Secretário de Es tado;
 
-II - No Nível de Gerência, a instância administrativa' referente ao cargo de Sub-Secretário Chefe dos Ga binetes Civil e Militar e de Diretor Geral de Se- cretaria, das Procuradorias Gerais do Estado e da Justiça, bem como Diretores Gerais, Presidentes e Superintendentes de Autarquias e ógãos de Regime- Especial;
+II - No Nível de Gerência, a instância administrativa' referente ao cargo de Sub-Secretário Chefe dos Ga binetes Civil e Militar e de Diretor Geral de Secretaria, das Procuradorias Gerais do Estado e da Justiça, bem como Diretores Gerais, Presidentes e Superintendentes de Autarquias e ógãos de Regime- Especial;
 
 III - No Nível de Assessoramento, a instância referente ao cargo de Coordenador de Assessoria Especial; -No Nível de Atuação Instrumental, a instância ad- IV ministrativa referente ao cargo de Coordenador ' de Unidades Setoriais de Administração, Finanças- e Planejamento.
 
-**Art. 20** - A estruturação e regulamentação dos órgãos inte - grantes da Governadoria, das Secretarias de Estado, das Autarquias' e dos Órgãos de Regime Especial serão definidas por Decreto do Che- fe do Poder Executivo. TITULO VI Do âmbito de Ação dos Órgãos da Administração Direta CAPITULO I Da Governadoria
+**Art. 20** - A estruturação e regulamentação dos órgãos inte - grantes da Governadoria, das Secretarias de Estado, das Autarquias' e dos Órgãos de Regime Especial serão definidas por Decreto do Chefe do Poder Executivo. TITULO VI Do âmbito de Ação dos Órgãos da Administração Direta CAPITULO I Da Governadoria
 
 11.
 
@@ -209,15 +209,15 @@ II - Assistência direta e imediata ao Chefe do Poder' Executivo, na sua represe
 
 III- Relações públicas e de natureza protocolar com autoridades civis, políticas e com representantes dos Poderes Legislativo e Judiciario, a Igreja, os Sindicatos, os Partidos Políticos e outros grupos sociais organizados;
 
-IV - Recepção, estudo e triagem de expedientes encami- nhados ao Governador;
+IV - Recepção, estudo e triagem de expedientes encaminhados ao Governador;
 
 V - Transmissão e controle da execução das ordens ema nadas do Governador;
 
-VI - Coordenação da mensagem anual do Governo à Assem- bléia Legislativa;
+VI - Coordenação da mensagem anual do Governo à Assembléia Legislativa;
 
 VII - Relacionamento com as lideranças políticas do Go verno para formalização de aprovação e/ou vetos - de projetos de Lei em andamento no legislativo e acompanhar sua tramitação.
 
-VIII-Coordenação das medidas relativas ao cumprimento- de prazos de pronunciamentos, pareceres e informa ções do Chefe do Executivo às solicitações da As- sembléia Legislativa;
+VIII-Coordenação das medidas relativas ao cumprimento- de prazos de pronunciamentos, pareceres e informa ções do Chefe do Executivo às solicitações da Assembléia Legislativa;
 
 IX - Outras atividades cometidas pelo Governador.
 
@@ -247,7 +247,7 @@ VIII-Outras atividades cometidas pelo Governador.
 
 **Art. 23** - A Assessoria Especial compete:
 
-I - Assistir e assessorar diretamente o Gover- nador no trato de assuntos, providências e iniciativas de seu expediente particular;
+I - Assistir e assessorar diretamente o Governador no trato de assuntos, providências e iniciativas de seu expediente particular;
 
 II - O assessoramento jurídico;
 
@@ -267,9 +267,9 @@ V - Desempenhar outras atividades que lhe sejam
 
 **Art. 25** - Compete à Procuradoria Geral do Estado:
 
-I - Exercer, em juízo, a representação dos interes- ses do Estado;
+I - Exercer, em juízo, a representação dos interesses do Estado;
 
-II - Atuar como órgão de consultoria do Chefe do Po- der Executivo e de seu Secretariado;
+II - Atuar como órgão de consultoria do Chefe do Poder Executivo e de seu Secretariado;
 
 III- Assessorar os órgãos superiores da administração pública estadual em suas relações com o Poder Ju diciário.
 
@@ -299,7 +299,7 @@ I - A assistência direta e imediata ao Vice-Gover nador nas suas relações ofi
 
 II - Recepção, estudo e triagem do expediente enca minhado ao Vice-Governador;
 
-III- Provimento dos meios necessários ao funciona- mento da Vice-Governadoria;
+III- Provimento dos meios necessários ao funcionamento da Vice-Governadoria;
 
 IV - Outras tarefas correlatas. CAPITULO I I Das Secretarias de Estado de Natureza Instrumental
 
@@ -311,9 +311,9 @@ IV - Outras tarefas correlatas. CAPITULO I I Das Secretarias de Estado de Nature
 
 I - A prestação, de forma centralizada, dos serviços \_meio necessários ao funcionamento regular dos órgãos da Administração Direta, relativos a material, patrimônio , transportes, documentação e arquivo;
 
-II - Elaboração de estudos, visando a padronização, uniformiza- ção e racionalização de serviços, equipamentos e materi - ais de expediente;
+II - Elaboração de estudos, visando a padronização, uniformização e racionalização de serviços, equipamentos e materi - ais de expediente;
 
-III -A administração geral dos recursos humanos, na administra ção direta, inclusive órgãos descentralizados e desconcen- trados, em todos os seus aspectos, como treinamento, recru tamento, seleção, análise e classificação de cargos e salá rios;
+III -A administração geral dos recursos humanos, na administra ção direta, inclusive órgãos descentralizados e desconcentrados, em todos os seus aspectos, como treinamento, recru tamento, seleção, análise e classificação de cargos e salá rios;
 
 IV - Realização de concursos públicos;
 
@@ -327,7 +327,7 @@ VI - Outras atividades correlatas.
 
 I - A análise e avaliação da situação econômica do Estado;
 
-II- A direção e execução da política e da administração tribu- tária;
+II- A direção e execução da política e da administração tributária;
 
 III-O controle interno e a coordenção das providências exigi-
 
@@ -341,19 +341,19 @@ VI -A orientação e o relacionamento com os contri buintes;
 
 VII-O controle da gestao de fundos especiais;
 
-VIII- A execução do orçamento do Estado/desembol- so programado dos recursos financeiros aloca- dos aos órgãos governamentais;
+VIII- A execução do orçamento do Estado/desembol- so programado dos recursos financeiros alocados aos órgãos governamentais;
 
 IX -Outras atividades correlatas.
 
 ##### SEÇÃO III Da Secretaria do Planejamento e Coordenação Geral
 
-**Art. 31** - A Secretaria do Planejamento e Coordenação Ge- ral compete:
+**Art. 31** - A Secretaria do Planejamento e Coordenação Geral compete:
 
-I - Manter perfeita articulação com o Sistema Fe- deral de Planejamento, visando a compatibili zação e integração do planejamento estadual as diretrizes nacionais de desenvolvimento;
+I - Manter perfeita articulação com o Sistema Federal de Planejamento, visando a compatibili zação e integração do planejamento estadual as diretrizes nacionais de desenvolvimento;
 
-II- Expedir normas e diretrizes relativas ¿ siste- mática de elaboração e execução de planos, pro gramas e projetos governamentais, bem como sua adequação às prioridades estabelecidas na polí tica de desenvolvimento econômico e social di Estado;
+II- Expedir normas e diretrizes relativas ¿ sistemática de elaboração e execução de planos, pro gramas e projetos governamentais, bem como sua adequação às prioridades estabelecidas na polí tica de desenvolvimento econômico e social di Estado;
 
-III-Coordenar a elaboração das propostas de orça- mentos plurianuais de investimentos e de orça- mentos anuais, promovendo, ainda, o acompanha- mento de sua execução;
+III-Coordenar a elaboração das propostas de orçamentos plurianuais de investimentos e de orçamentos anuais, promovendo, ainda, o acompanhamento de sua execução;
 
 17.
 
@@ -399,7 +399,7 @@ XV - O abastecimento e outras políticas delegadas pelo Governo Estadual;
 
 ##### SEÇÃO II Da Secretaria da Educação e Cultura
 
-**Art. 33** - A Secretaria da Educação e Cultura compete: - A execução, supervisão e controle da ação ' do Governo relativa à Educação, Cultura, Re creação e Desportos; - O controle e fiscalização do funcionamento- II de estabelecimentos de ensino, nos diferen- tes graus e níveis públicos e particulares;
+**Art. 33** - A Secretaria da Educação e Cultura compete: - A execução, supervisão e controle da ação ' do Governo relativa à Educação, Cultura, Re creação e Desportos; - O controle e fiscalização do funcionamento- II de estabelecimentos de ensino, nos diferentes graus e níveis públicos e particulares;
 
 III - O apoio ao ensino de iniciativa privada;
 
@@ -419,7 +419,7 @@ VIII- Outras atividades correlatas.
 
 **Art. 34** - A Secretaria da Indústria e do Comércio compete:
 
-I - A promoção econômica e das medidas de atuação, 10 calização, manutenção e desenvolvimento de inici ativas privadas, de natureza industrial e comer- cial, de sentido econômico para o Estado; - O conhecimento e orientação do fluxo de comercia II 11zação dos produtos do Estado;
+I - A promoção econômica e das medidas de atuação, 10 calização, manutenção e desenvolvimento de inici ativas privadas, de natureza industrial e comercial, de sentido econômico para o Estado; - O conhecimento e orientação do fluxo de comercia II 11zação dos produtos do Estado;
 
 III - As atividades relativas a metrologia e registro' comercial;
 
@@ -431,7 +431,7 @@ VI - Outras atividades correlatas.
 
 **Art. 35** - A Secretaria do Interior e Justiça compete:
 
-I - O entrosamento com entidades e programas do Gover no Federal para coordenação e articulação do Esta do e Municípios na obtenção de recursos financei- ros e de apoio técnico especializado;
+I - O entrosamento com entidades e programas do Gover no Federal para coordenação e articulação do Esta do e Municípios na obtenção de recursos financeiros e de apoio técnico especializado;
 
 II - A assistência, em articulação com a Secretaria do Planejamento e Coordenação Geral, aos municípios' e associações municipais;
 
@@ -453,13 +453,13 @@ VIII- Outras atividades correlatas.
 
 **Art. 36** - A Secretaria da Saúde compete:
 
-I - A aplicação das medidas de proteção à saúde pú- blica, mediante o controle e combate a doenças' de massa;
+I - A aplicação das medidas de proteção à saúde pública, mediante o controle e combate a doenças' de massa;
 
-II- A fiscalização e controle das condições sanitá- rias, de higiene e de saneamento básico;
+II- A fiscalização e controle das condições sanitárias, de higiene e de saneamento básico;
 
 III-A fiscalização da qualidade de medicamentos, ali mentos e cosméticos e da prática profissional - médica e paramédica;
 
-IV -A prestação de serviços médicos ambulatoriais de urgência e emergência à população de baixo ní- vel de renda;
+IV -A prestação de serviços médicos ambulatoriais de urgência e emergência à população de baixo nível de renda;
 
 V - A produção e distribuição de medicamentos;
 
@@ -473,7 +473,7 @@ VII-Outras atividades correlatas,
 
 I - A promoção das medidas necessárias à manutenção da ordem e da segurança pública;
 
-II- A defesa das garantias individuais e proprieda- des públicas;
+II- A defesa das garantias individuais e propriedades públicas;
 
 III-A repressão e apuração de infrações penais;
 
@@ -487,13 +487,13 @@ V - Outras atividades correlatas.
 
 **Art. 38** - A Secretaria do Trabalho e Serviços Sociais compe te:
 
-I - A sistematização, coordenação, execução, avalia- ção e controle das atividades de promoção social atraves da prestação de serviços assistenciais ' ao trabalhador e sua família e aos desempregados;
+I - A sistematização, coordenação, execução, avaliação e controle das atividades de promoção social atraves da prestação de serviços assistenciais ' ao trabalhador e sua família e aos desempregados;
 
 II -A execução da política de emprego e preparação de mão-de-obra;
 
 III-O Desenvolvimento, a nível estadual, da política e dos programas nacionais de bem-estar do menor;
 
-IV -O Desenvolvimento comunitário e a política habi- tacional;
+IV -O Desenvolvimento comunitário e a política habitacional;
 
 V - A defesa e atendimento às populações atingidas' por calamidades públicas, em cooperação com a Se cretaria dos Transportes e Obras;
 
@@ -503,7 +503,7 @@ VI -Dutras atividades correlatas à ação social de in teresse do Estado ou det
 
 **Art. 39** - A Secretaria dos Transportes e Obras compete:
 
-I - A promoção das medidas para a implantação da po- lítica estadual de viação e o controle dos recur sos federais destinados ao setor de transportes- no Estado;
+I - A promoção das medidas para a implantação da política estadual de viação e o controle dos recur sos federais destinados ao setor de transportes- no Estado;
 
 22.
 
@@ -517,7 +517,7 @@ V - Orientação, controle e supervisão da construção de obras públicas, bem
 
 VI - Realização de estudos geotécnicos, geográficos e cartográficos;
 
-VII - A execução de obras de proteção contra secas e i- nundações e assistência às populações atingidas ' por calamidades públicas;
+VII - A execução de obras de proteção contra secas e inundações e assistência às populações atingidas ' por calamidades públicas;
 
 VIII- A operação e manutenção dos portos;
 
@@ -529,7 +529,7 @@ IX - Outras atividades correlatas.
 
 I - Assistir diretamente o Governador do Estado quanto à disciplina e promoção de seus membros;
 
-II - responder, conjuntamente com a Secretaria da Segu- rança Pública, pela manutenção da ordem e seguran- ça pública;
+II - responder, conjuntamente com a Secretaria da Segurança Pública, pela manutenção da ordem e segurança pública;
 
 III- Outras atividades correlatas.
 
@@ -545,21 +545,21 @@ III - Relações públicas, guarda e catalogação de docu mentos e relacionamen
 
 IV - Outras atividades correlatas ao pleno cumprimen to de suas atribuições.
 
-**Art. 42** - A Unidade Setorial de Planejamento compete: - A vinculação entre a Secretaria cuja estrutura' integra e a Secretaria do Planejamento e Coor- denação Geral para a execução das atividades re lativas ao sistema de planejamento;
+**Art. 42** - A Unidade Setorial de Planejamento compete: - A vinculação entre a Secretaria cuja estrutura' integra e a Secretaria do Planejamento e Coordenação Geral para a execução das atividades re lativas ao sistema de planejamento;
 
-II - A elaboração dos programas e projetos da Secre- taria;
+II - A elaboração dos programas e projetos da Secretaria;
 
-III - A preparação, controle è acompanhamento da exe- cução da proposta orçamentária;
+III - A preparação, controle è acompanhamento da execução da proposta orçamentária;
 
 IV - Outras atividades correlatas.
 
-**Art.43** - A Unidade Setorial de Administração compete: - A vinculação entre a Secretaria cuja estrutura' integra e o órgão central do Sistema de Adminis tração Geral para a execução das atividades con cernentes ao sistema, compreendendo a prestação dos serviços- meio necessários ao funcionamento regular da Secretaria; - A vinculação entre a Secretaria cuja estrutura' II integra e o órgão central do Sistema de Recur - sos Humanos, compreendendo o fornecimento de da dos para a atualização do cadastro central de ' pessoal;
+**Art.43** - A Unidade Setorial de Administração compete: - A vinculação entre a Secretaria cuja estrutura' integra e o órgão central do Sistema de Adminis tração Geral para a execução das atividades con cernentes ao sistema, compreendendo a prestação dos serviços-meio necessários ao funcionamento regular da Secretaria; - A vinculação entre a Secretaria cuja estrutura' II integra e o órgão central do Sistema de Recur - sos Humanos, compreendendo o fornecimento de da dos para a atualização do cadastro central de ' pessoal;
 
 III - O controle da alocação de pessoal aos diversos' programas da Secretaria, bem como a análise
 
 24. os estudos referentes às necessidades de treinamen to para os seus servidores;
 
-IV - Realizar outras tarefas compatíveis com a sua área de atuação, em atendimento às necessidades do Sis- tema.
+IV - Realizar outras tarefas compatíveis com a sua área de atuação, em atendimento às necessidades do Sistema.
 
 Art. 44- À Unidade Setorial de Finanças compete:
 
@@ -585,7 +585,7 @@ I - Do Governador do Estado, as que lhe são cometidas pe\_ la Constituição do
 
 II - Do Secretário Chefe do Gabinete Civil;
 
-a) Promover a administração geral do Gabinete Civil, dos Palacios dos Despachos e da Fedenção e da Re- sidência Oficial do Governador:
+a) Promover a administração geral do Gabinete Civil, dos Palacios dos Despachos e da Fedenção e da Residência Oficial do Governador:
 
 25.
 
@@ -593,11 +593,11 @@ b) Prestar assistência direta e imediata ao Gover nador do Estado no desempenho
 
 c) Despachar diretamente com o Governador, dele - gar competência; supervisionar a execução e controlar os resultados;
 
-d) Supervisionar ação disciplinar, ordenar despe- sas, requisitar pessoal, serviços e meios admi nistrativos;
+d) Supervisionar ação disciplinar, ordenar despesas, requisitar pessoal, serviços e meios admi nistrativos;
 
 e) Atender e encaminhar autoridades que se dirijam ao Governador;
 
-f) Superintender as atividades de cerimonial, re- lações públicas dos Palácios dos Despachos e da Redenção e da Chefia do Poder Executivo, e relacionadas com o processo legislativo;
+f) Superintender as atividades de cerimonial, relações públicas dos Palácios dos Despachos e da Redenção e da Chefia do Poder Executivo, e relacionadas com o processo legislativo;
 
 g) Representar o Governador, quando designado;
 
@@ -619,13 +619,13 @@ f) Desempenhar outras tarefas compatíveis com a po sição ou determinadas pelo
 
 ##### SEÇÃO II Dos Secretários de Estado
 
-**Art. 46** - São atribuições básicas de todos os Secretá- rios de Estado:
+**Art. 46** - São atribuições básicas de todos os Secretários de Estado:
 
 26.
 
 a) As previstas na Constituição do Estado, nesta e em outras Leis;
 
-b) A Administração geral da Secretaria, em perfei- ta observância das disposições legais da admi - nistração pública estadual e, quando cabível, da federal;
+b) A Administração geral da Secretaria, em perfeita observância das disposições legais da admi - nistração pública estadual e, quando cabível, da federal;
 
 c) Exercer a liderança política e institucional do setor polarizado pela Pasta;
 
@@ -633,17 +633,17 @@ d) Assessorar o Governador e os outros Secretários em assuntos de competência 
 
 e) Despachar diretamente com o Governador;
 
-f) Participar de reuniões do Conselho de Desenvol- vimento Estadual;
+f) Participar de reuniões do Conselho de Desenvolvimento Estadual;
 
-g) Fazer indicações ao Governador para provimento' dos cargos em comissão e prover as funções gra- tificadas no âmbito da Secretaria;
+g) Fazer indicações ao Governador para provimento' dos cargos em comissão e prover as funções gratificadas no âmbito da Secretaria;
 
-h) Promover o controle e fiscalização das entidades da administração indireta vinculadas à Secreta- ria;
+h) Promover o controle e fiscalização das entidades da administração indireta vinculadas à Secretaria;
 
 i) Delegar atribuições e tarefas aos diretores rais da Secretaria;
 
 j) Atender solicitações e convocações da Assembléia Legislativa, ouvido o Governador; 1] Apreciar, em grau de recurso, quaisquer decisões no ambito da Secretaria e das entidades a ela ' vinculadas, ouvindo, sempre, a autoridade cuja decisão enseje recurso;
 
-m) Emitir parecer final e conclusivo, sobre os as- suntos de sua competência;
+m) Emitir parecer final e conclusivo, sobre os assuntos de sua competência;
 
 n) autorizar a instalação e homologar processo de licitação, ou a sua dispensa, nos termos da le gislação aplicável à matéria;
 
@@ -685,11 +685,11 @@ f) Coordenar a atuação dos grupos setoriais • no âmbito da Secretaria, cent
 
 g) Sugerir aos responsáveis pelos grupos setori ais a instalação de grupos auxiliares e de - grupos de unidades;
 
-h) Praticar os atos administrativos relacionados com os sistemas de planejamento, financeiro , de administração geral e de recursos humanos, em articulação com os respectivos responsáveis; 1) Exercer a ação gerencial e disciplinar, orde- nar despesas, requisitar pessoal, serviços meios administrativos;
+h) Praticar os atos administrativos relacionados com os sistemas de planejamento, financeiro , de administração geral e de recursos humanos, em articulação com os respectivos responsáveis; 1) Exercer a ação gerencial e disciplinar, ordenar despesas, requisitar pessoal, serviços meios administrativos;
 
 j) Promover o controle dos resultados das ações' da Secretaria, em confronto com a programação, expectativa inicial de desempenho e volume de recursos utilizados; 1) Autorizar a expedição de certidões e atestados relativos a assuntos da Secretaria;
 
-m) Assegurar, no que couber à Secretaria, a rigo- rosa atualização do cadastro central de recur- sos humanos e de patrimônio da Secretaria Administração;
+m) Assegurar, no que couber à Secretaria, a rigorosa atualização do cadastro central de recursos humanos e de patrimônio da Secretaria Administração;
 
 n) Propor ao Secretário a realização de licitações sugerindo, quando for o caso, a sua homologação, anulação ou dispensa;
 
@@ -715,11 +715,11 @@ f) Acompanhar a execução do orçamento e produzir da dos para sua reformulaç�
 
 g) Produzir elementos e evidência facilitadoras da correta avaliação dos resultados dos programas de trabalho da Secretaria;
 
-h) Promover a coleta de informações técnicas deter - minadas pela Secretaria do Planejamento e Coorde- nação Geral no setor polarizado pela Pasta; 1) Manter estreita articulação com as unidades espe- cializadas da Secretaria do Planejamento e Coorde nação Geral para execução de suas diretrizes e de terminações técnicas no âmbito da Secretaria;
+h) Promover a coleta de informações técnicas deter - minadas pela Secretaria do Planejamento e Coordenação Geral no setor polarizado pela Pasta; 1) Manter estreita articulação com as unidades especializadas da Secretaria do Planejamento e Coorde nação Geral para execução de suas diretrizes e de terminações técnicas no âmbito da Secretaria;
 
-j) Promover a consolidação sistemática de dados e in formações de interesse da Secretaria, para o pro- cesso decisório de suas autoridades; 1) Orientar técnica e administrativamente grupos au xiliares e grupos de unidades;
+j) Promover a consolidação sistemática de dados e in formações de interesse da Secretaria, para o processo decisório de suas autoridades; 1) Orientar técnica e administrativamente grupos au xiliares e grupos de unidades;
 
-m) Desempenhar outras tarefas compatíveis com a posi ção e as determinadas pelo Secretário do Planeja- mento e Coordenação Geral.
+m) Desempenhar outras tarefas compatíveis com a posi ção e as determinadas pelo Secretário do Planejamento e Coordenação Geral.
 
 ##### SEÇÃO V Dos Coordenadores de Unidades Setoriais de Finanças
 
@@ -747,7 +747,7 @@ i) Promover o levantamento e análise sistemática' dos custos operacionais da S
 
 j) Orientar técnica e administrativamente grupos- auxiliares e grupos de unidades; 1) Representar à Secretaria das Finanças sobre - quaisquer irregularidades relativas ao sistema financeiro;
 
-m) Executar outras tarefas compatíveis com a po- sição e as determinadas pelo Secretário das Fi nanças.
+m) Executar outras tarefas compatíveis com a posição e as determinadas pelo Secretário das Fi nanças.
 
 ##### SEÇÃO VI Dos Coordenadores de Unidades Setoriais de Administração
 
@@ -757,7 +757,7 @@ I - No âmbito da Administração Geral: Promover a perfeita integração funcio
 
 32. Proceder à fiscalização do uso e aplicação d) de serviços, equipamentos e facilidades pa ra detectar formas de desperdício, usos i- nadequados e impróprios; Orientar técnica e administrativamente gru e) pos auxiliares e grupos de unidades;
 
-f) Manter perfeita articulação com as unidades especializadas da Secretaria da Administra ção para aplicação de suas diretrizes e de terminações técnicas no âmbito da Secreta- ria; Colher dados e informações, na Secretaria e g) no setor, sobre licitações de interesse pa- ra o cadastro da Secretaria da Administra - ção.
+f) Manter perfeita articulação com as unidades especializadas da Secretaria da Administra ção para aplicação de suas diretrizes e de terminações técnicas no âmbito da Secretaria; Colher dados e informações, na Secretaria e g) no setor, sobre licitações de interesse para o cadastro da Secretaria da Administra - ção.
 
 II- No âmbito da Administração dos Recursos Hu manos : Providenciar as requisições de pessoal pa- a) ra os programas e atividades da Secretaria; Controlar a lotação e os custos de pessoal, por categoria, função e outras diminsões;
 
@@ -769,7 +769,7 @@ g) Promover junto a entidades de administração in direta vinculadas à Secreta
 
 h) Desempenhar outras tarefas compatíveis com posição e as determinadas pelo Secretário da Ad ministração. TITULO VIII Dos Sistemas Estruturantes CAPITULO I Da Caracterização e Abrangência
 
-**Art. 51** - Para assegurar, na administração direta, a predomi nância de seu funcionamento voltado para os objetivos, as ativida- des de planejamento, administração financeira e administração geral serão conduzidas de forma centralizada, por meio dos seguintes sis- temas estruturantes:
+**Art. 51** - Para assegurar, na administração direta, a predomi nância de seu funcionamento voltado para os objetivos, as atividades de planejamento, administração financeira e administração geral serão conduzidas de forma centralizada, por meio dos seguintes sistemas estruturantes:
 
 a) Sistema de Planejamento;
 
@@ -777,31 +777,31 @@ b) Sistema Financeiro;
 
 c) Sistema de Administração Geral.
 
-**Art. 52** - A concepção de sistema estruturante compreende existência de uma organização base, a nível de Secretaria de Esta- do, com capacidade normativa e orientadora, da qual emanem unidades ou núcleos setoriais como órgãos executores.
+**Art. 52** - A concepção de sistema estruturante compreende existência de uma organização base, a nível de Secretaria de Estado, com capacidade normativa e orientadora, da qual emanem unidades ou núcleos setoriais como órgãos executores.
 
 **Art. 53** - As Secretarias de Estado de natureza instrumental , referidas no inciso II, do artigo 12, constituem a base dos siste - mas estruturantes, tendo como órgãos executivos as unidades mencio nadas no artigo 13, inciso IV. da
 
 **Art. 54** - As unidades setoriais constituem prolongamentos
 
-34. estrutura orgânica da respectiva Secretaria de natureza instru mental e têm atuação no âmbito de todas as Secretarias e Gabi- netes Civil e Militar, para assegurar uma padronização de ser- viços e execução integrada das atividades que representem.
+34. estrutura orgânica da respectiva Secretaria de natureza instru mental e têm atuação no âmbito de todas as Secretarias e Gabinetes Civil e Militar, para assegurar uma padronização de serviços e execução integrada das atividades que representem.
 
 **Parágrafo único** - Os aspectos normativos e operaci onais dispostos neste artigo aplicam-se também às autarquias. CAPITULO II Do Funcionamento dos Sistemas
 
 ##### SEÇÃO I Do Sistema de Planejamento
 
-**Art. 5** - A Secretaria do Planejamento e Coordenação Geral, como órgão base do Sistema de Planejamento, cujo obje- tivo principal é fomentar o desenvolvimento econômico e soci al do Estado, através de uma integração administrativa, compe te:
+**Art. 5** - A Secretaria do Planejamento e Coordenação Geral, como órgão base do Sistema de Planejamento, cujo objetivo principal é fomentar o desenvolvimento econômico e soci al do Estado, através de uma integração administrativa, compe te:
 
-I - Elaborar planos e programas gerais de go- verno;
+I - Elaborar planos e programas gerais de governo;
 
-II- Promover o planejamento estadual em conso nância com as diretrizes nacionais do de- senvolvimento;
+II- Promover o planejamento estadual em conso nância com as diretrizes nacionais do desenvolvimento;
 
-III-Coordenar a elaboração das propostas orça mentárias anual e plurianuais de investi- mento;
+III-Coordenar a elaboração das propostas orça mentárias anual e plurianuais de investimento;
 
-IV- Acompanhar a execução dos planos, progra- mas, projetos e orçamentos, avaliando os respectivos resultados;
+IV- Acompanhar a execução dos planos, programas, projetos e orçamentos, avaliando os respectivos resultados;
 
 V - Traçar políticas e diretrizes de moderniza ção no âmbito do Sistema de Planejamento;
 
-VI- Promover a compatibilização das ações de planejamento a nível municipal às diretri- zes estaduais de desenvolvimento;
+VI- Promover a compatibilização das ações de planejamento a nível municipal às diretrizes estaduais de desenvolvimento;
 
 35.
 
@@ -811,7 +811,7 @@ VIII- Aplicar critérios técnicos, econômicos e administrativos no estabelecim
 
 IX - Promover a pesquisa, a coleta e o tratamen to de informações necessárias à alimenta - ção do Sistema de Planejamento;
 
-X - Estabelecer fluxos permanentes de informa- ções entre os órgãos integrantes do siste- ma, a fim de racionalizar o processo deci- sório.
+X - Estabelecer fluxos permanentes de informações entre os órgãos integrantes do sistema, a fim de racionalizar o processo decisório.
 
 ##### SEÇÃO II Do Sistema Financeiro
 
@@ -821,9 +821,9 @@ a) Cronograma financeiro de desembolso para os programas, projetos e atividades 
 
 b) Medidas asseguradoras. do equilíbrio orçamen tário;
 
-c) A auditoria da forma e conteúdo dos atos fi- nanceiros;
+c) A auditoria da forma e conteúdo dos atos financeiros;
 
-d) Tomada de contas dos responsáveis por adian- tamentos;
+d) Tomada de contas dos responsáveis por adiantamentos;
 
 e) Intervenção contábil-financeira em unidades administrativas.
 
@@ -831,15 +831,15 @@ e) Intervenção contábil-financeira em unidades administrativas.
 
 36. va os seguintes processos:
 
-a) Contabilização, referente ao registro dos atos financeiros das ordenações de despe- sas; à execução orçamentária, a guarda de documentos contábeis; o registro e inscri ção do patrimônio; a emissão de balanços' e balancetes; a movimentação de fundos e a inscrição de restos a pagar;
+a) Contabilização, referente ao registro dos atos financeiros das ordenações de despesas; à execução orçamentária, a guarda de documentos contábeis; o registro e inscri ção do patrimônio; a emissão de balanços' e balancetes; a movimentação de fundos e a inscrição de restos a pagar;
 
-b) Arrecadação, como processo de coleta, re- gistro e controle da receita,
+b) Arrecadação, como processo de coleta, registro e controle da receita,
 
-c) Controle relativamente aos atos financei- ros praticados descentralizadamente e tomada de contas dos responsáveis pela a- plicação dos recursos do Estado.
+c) Controle relativamente aos atos financeiros praticados descentralizadamente e tomada de contas dos responsáveis pela aplicação dos recursos do Estado.
 
 ##### SEÇÃO III Do Sistema de Administração Geral
 
-**Art. 58** - A Secretaria da Administração, como órgão ba se do Sistema, compete a prestação de serviços-meio de forma cen- tralizada, através da:
+**Art. 58** - A Secretaria da Administração, como órgão ba se do Sistema, compete a prestação de serviços-meio de forma centralizada, através da:
 
 I - A Administração Geral, compreendendo:
 
@@ -847,9 +847,9 @@ a) Administração de materiais, entendendo a li citação, aquisição, recepç
 
 b) Administração patrimonial, entendendo o tom bamento, registro, carga, conservação, repa ração e alienação, inclusive de obras de er te de propriedade do Governo;
 
-c) Administração de veículos, entendendo a aqui sição, guarda, manutenção, controle e alie- nação;
+c) Administração de veículos, entendendo a aqui sição, guarda, manutenção, controle e alienação;
 
-d) Documentação, entendendo arquivo, microfil- magem, publicação e reprodução de documen - tos oficiais;
+d) Documentação, entendendo arquivo, microfilmagem, publicação e reprodução de documen - tos oficiais;
 
 37.
 
@@ -867,11 +867,11 @@ c) Treinamento e capacitação dos recursos huma nos no âmbito da Administraç�
 
 d) Elaboração e operacionalização de planos - de classificação de cargos e salários;
 
-e) Planejamento, elaboração e execução de con- cursos públicos no âmbito da Administração- Direta;
+e) Planejamento, elaboração e execução de concursos públicos no âmbito da Administração- Direta;
 
 f) Movimentação de pessoal;
 
-g) Celebração de convênio e acordos com entida des públicas e privadas, nacionais e inter- nacionais para cumprimento de suas finalida des;
+g) Celebração de convênio e acordos com entida des públicas e privadas, nacionais e internacionais para cumprimento de suas finalida des;
 
 h) Preparação e controle de pagamento do pesso al civil, ativo e inativo da Administração- Direta e Autarquica;
 
@@ -879,7 +879,7 @@ i) Concessão de direitos e vantagens. TITULO IX Da Regionalização Administrat
 
 **Art. 59** - Para efeito de descentralização do processo de-
 
-38. cisório, ficam criadas, no Estado da Paraíba, nove (9) Distri tos Geo-Administrativos, objetivando interiorizar a ação exe- cutiva dos órgãos da Administração Direta e Autárquica.
+38. cisório, ficam criadas, no Estado da Paraíba, nove (9) Distri tos Geo-Administrativos, objetivando interiorizar a ação executiva dos órgãos da Administração Direta e Autárquica.
 
 **§ 18** - Os Distritos Geo-Administrativos de que tra ta o "caput" deste artigo, terão como sede as cidades de João Pessoa, Campina Grande, Guarabira, Cuité, Monteiro, Patos, I taporanga, Cajazeiras e Catolé do Rocha.
 
@@ -887,9 +887,9 @@ i) Concessão de direitos e vantagens. TITULO IX Da Regionalização Administrat
 
 **Art. 60** - Quando no cumprimento do disposto neste
 
-Título, as Secretarias de Estado instalarão seus núcleos de re presentação nas cidades-sedes dos Distritos de modo a concen - trar a presença do Governo e permitir a redução de custos ope- racionais pelo uso comum de instalações físicas, equipamentos e pessoal de apoio.
+Título, as Secretarias de Estado instalarão seus núcleos de re presentação nas cidades-sedes dos Distritos de modo a concen - trar a presença do Governo e permitir a redução de custos operacionais pelo uso comum de instalações físicas, equipamentos e pessoal de apoio.
 
-**Parágrafo único** - As entidades da Administração Di- reta e Autárquica que já contem representação no interior do Es tado deverão, gradativamente, promover a transferência dessas - para as cidades mencionadas nof 1° do artigo 59. TITULO X Da Supervisão
+**Parágrafo único** - As entidades da Administração Direta e Autárquica que já contem representação no interior do Es tado deverão, gradativamente, promover a transferência dessas - para as cidades mencionadas nof 1° do artigo 59. TITULO X Da Supervisão
 
 #### CAPÍTULO I Da Supervisão do Governador do Estado
 
@@ -901,7 +901,7 @@ Título, as Secretarias de Estado instalarão seus núcleos de re presentação 
 
 **Art. 62** - Todo e qualquer órgão da Administração Es tadual, Direta ou Indireta, está sujeito à supervisão do Secre tário de Estado competente, excetuados, unicamente, os submeti dos à supervisão direta do Governador do Estado.
 
-**Art. 63** - O Secretário de Estado é responsável, pe- rante o Chefe do Poder Executivo, pela supervisão dos órgãos ' sua área de competência. enquadrados em
+**Art. 63** - O Secretário de Estado é responsável, perante o Chefe do Poder Executivo, pela supervisão dos órgãos ' sua área de competência. enquadrados em
 
 **Parágrafo único** - A supervisão se exercerá através da orientação, coordenação e controle das atividades dos órgãos subordinados ou vinculados à Secretaria de Estado, nos termos - desta Lei.
 
@@ -909,23 +909,23 @@ Título, as Secretarias de Estado instalarão seus núcleos de re presentação 
 
 I - Assegurar a observância da Lei,
 
-II- Promover a execução dos programas do Gover- no;
+II- Promover a execução dos programas do Governo;
 
-III-Coordenar as atividades dos órgãos supervi- sionados e harmonizar sua atenção com a das demais Secretarias;
+III-Coordenar as atividades dos órgãos supervisionados e harmonizar sua atenção com a das demais Secretarias;
 
-IV - Fiscalizar a aplicação e utilização de di- nheiros, valores e bens públicos;
+IV - Fiscalizar a aplicação e utilização de dinheiros, valores e bens públicos;
 
 V - Acompanhar os custos globais de programas - setoriais do Governo, cbjetivando alcançar' uma prestação racional e econômica de servi cos;
 
-VI -Prestar à Secretaria das Finanças e ao Tri- bunal de Contas do Estado as informações re lativas à administração financeira e patri- monial dos órgãos da Secretaria.
+VI -Prestar à Secretaria das Finanças e ao Tribunal de Contas do Estado as informações re lativas à administração financeira e patrimonial dos órgãos da Secretaria.
 
 **Art. 65** - No que se refere à Administração Indireta,
 
 40. a Supervisão visará assegurar, ainda;
 
-I - A perfeita realização dos objetivos fixa- dos nos atos de constituição de entidades;
+I - A perfeita realização dos objetivos fixados nos atos de constituição de entidades;
 
-II- A harmonia com a política e a progamação do Governo para o setor de atuação da entida- de;
+II- A harmonia com a política e a progamação do Governo para o setor de atuação da entidade;
 
 III-A eficiência administrativa,
 
@@ -935,23 +935,23 @@ V - A rentabilidade, em se tratando de empresa pública ou sociedade de economia
 
 **Art. 66** - A supervisão, nos termos desta Lei, será- exercida mediante a adoção das seguintes medidas, além de ou - tras estabelecidas em regulamentos:
 
-I - Proposição ao Chefe do Poder Executivo dos dirigentes da entidade para nomeação ou e- leição, de acordo com sua natureza jurídi- ca;
+I - Proposição ao Chefe do Poder Executivo dos dirigentes da entidade para nomeação ou eleição, de acordo com sua natureza jurídica;
 
-II- Representação, ou escolha de seu represen- tante, quando não puder comparecer às reu- niões ou assembléias de órgãos da adminis- tração ou controle da entidade;
+II- Representação, ou escolha de seu representante, quando não puder comparecer às reuniões ou assembléias de órgãos da administração ou controle da entidade;
 
-III-Recebimento sistemático de relatórios, in- formações, balancetes e balanços que permi tam acompanhar as atividades da entidade e a execução do orçamento programa e da pro gramação financeira aprovada pelo Chefe do Poder Executivo;
+III-Recebimento sistemático de relatórios, informações, balancetes e balanços que permi tam acompanhar as atividades da entidade e a execução do orçamento programa e da pro gramação financeira aprovada pelo Chefe do Poder Executivo;
 
 IV - Encaminhamento ao Governador do Estado da proposta anual do orçamento programa e programação financeira da entidade;
 
 V - Aprovação de contas, relatórios de ativida
 
-41. des e balanços, diretamente ou através de re- presentante, em assembléias ou reuniões de ór gãos de administração ou controle de entidade;
+41. des e balanços, diretamente ou através de representante, em assembléias ou reuniões de ór gãos de administração ou controle de entidade;
 
 VI - Fixação de critérios para gastos com publicida de, divulgação e relações públicas,
 
-VII- Fixação em níveis compatíveis com as demais en tidades, de despesas relativas a pessoal e ad- ministração mediante aprovação do Governador:
+VII- Fixação em níveis compatíveis com as demais en tidades, de despesas relativas a pessoal e administração mediante aprovação do Governador:
 
-VIII-Solicitação, junto ao Governador, de providência para intervenção por motivo de interesse pú- blico.
+VIII-Solicitação, junto ao Governador, de providência para intervenção por motivo de interesse público.
 
 **Art. 67** - A entidade supervisionada deverá estar habilita da a:
 
@@ -963,7 +963,7 @@ III-Evidenciar os resultados positivos ou negativos- de um trabalho, indicando e
 
 ### TÍTULO XI Disposições Gerais
 
-**Art. 68** - Os níveis de hierarquia dos órgãos integrantes - da estrutura básica da Administração Direta do Poder Executivo se- rão definidos através de Decreto.
+**Art. 68** - Os níveis de hierarquia dos órgãos integrantes - da estrutura básica da Administração Direta do Poder Executivo serão definidos através de Decreto.
 
 42.
 
@@ -971,13 +971,13 @@ III-Evidenciar os resultados positivos ou negativos- de um trabalho, indicando e
 
 **Art. 69** - As proposições para criação, transformação, re estruturação ou extinção de órgãos da administração direta e fun dações instituídas pelo Poder Público, ficarão condicionadas à análise prévia pela Secretaria da Administração, à qual caberá ' encaminhá-las ao Chefe do Poder Executivo, para pronunciamento - conclusivo.
 
-**Art. 70** - Fica o Poder Executivo autorizado a: buição de competência entre os órgãos da Admi- nistração resultantes da implantação da nova ' estrutura organizacional do Estado;
+**Art. 70** - Fica o Poder Executivo autorizado a: buição de competência entre os órgãos da Administração resultantes da implantação da nova ' estrutura organizacional do Estado;
 
 II- Promover a reorganização dos órgãos existentes e a estruturação daqueles resultantes da nova sistemática;
 
 III-Reorganizar, reformar, transformar ou adaptar- ao novo sistema administrativo os órgãos e car gos existentes, e declarar extintos os desne - cessários ou não ajustáveis à nova estrutura. TITULO XII Disposições Finais e Transitórias
 
-**Art. 71** - Todas as unidades, serviços e pessoal encarre- gados da execução de atividades auxiliares e serviços-meio nas Secretarias de Estado passam ao comando administrativo e técnico da Unidade Setorial correspondente,
+**Art. 71** - Todas as unidades, serviços e pessoal encarregados da execução de atividades auxiliares e serviços-meio nas Secretarias de Estado passam ao comando administrativo e técnico da Unidade Setorial correspondente,
 
 **Art. 72** - Ficam transformados em Órgãos de Regime Especi al:
 
@@ -985,7 +985,7 @@ III-Reorganizar, reformar, transformar ou adaptar- ao novo sistema administrativ
 
 I - A Superintendência de Comunicação Social, in tegrante da estrutura da Governadoria,
 
-II- A Comissão Estadual de Planejamento Agríco- la - CEPA, integrante da estrutura da Secre taria da Agricultura e Abastecimento;
+II- A Comissão Estadual de Planejamento Agrícola - CEPA, integrante da estrutura da Secre taria da Agricultura e Abastecimento;
 
 III-A Loteria do Estado da Paraíba-LEP, integran te da estrutura da Secretaria das Finanças.
 
@@ -999,7 +999,7 @@ III- Secretaria da Educação e Cultura Superintendência dos Estádios da Para�
 
 IV - Secretaria da Segurança Pública a] Departamento Estadual de Trânsito -DETRAN - Secretaria dos Transportes, e Obras Superintendência de Obras do Plano de Desen a) volvimento do Estado - SUPLAN Departamento de Estradas de Rodagem-DER Administração do Porto de Cabedelo-APC
 
-**Art. 74** - As entidades da Administração Indireta vincu- lam-se às Secretarias de Estado na forma abaixo indicada:
+**Art. 74** - As entidades da Administração Indireta vinculam-se às Secretarias de Estado na forma abaixo indicada:
 
 I - A Secretaria da Agricultura e Abastecimento Companhia Integrada de Desenvolvimento Agro a)
 
@@ -1043,12 +1043,12 @@ b) "A União" Companhia Editora
 
 45. entra em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pes M a soa, de novembro de 1977; 899 da Proclamação da República.
 
-ESTADO DA PARAIBA VETO PARCIAL No exercício da faculdade que me confere o art. 60, inciso IV, da Constituição do Estado, veto o art. 18 do Pro- jeto de Lei no 45/77, que dispõe sobre a Organização do Poder E- xecutivo no Sistema de Administração Publica do Estado da Paraï- ba. Pretende o dispositivo, que constitui emenda ao Projeto governamental, atribuir ao Comando da Polícia Militar a competencia que a Constituição Estadual confere aos Secretários' de Estado. O art. 18 do Projeto inicial visava a atribuir, ao Comando da Policia Militar, as prerrogativas (honras, dignida de, distinções, devidas ao grau do cargo) e o nível hierárquico' de Secretário de Estado; não idêntica competência. Esta é assegu rada na Constituição Estadual. Não poderia, pois, a lei ordinária, por si só, outorgar idêntica aptidão a titular de cargo que não é, essencialmente, de Secretario de Estado. Pode a lei ordinária estabelecer outras atribui ções aos Secretarios de Estado. Não, porém, aquelas que a Consti tuição reservou para o âmbito de sua hierarquia legal peculiar. A competência do Comando da Polícia Militar hã de ser fixada em lei específica, isto é, aquela que o Decreto no 66.862, de 8 de julho de 1970, conceitua como"legislação promulga da pela União", ou em lei estadual que, nesta, tenha fulcro. Somente a Constituição, repita-se, poderia ou - torgar competência de Secretario de Estado a titular de cargo que apenas guarda, em relação aquele, o nível hierarquico que a lei passara a conferir. Importa destacar que o Decreto Lei n° 667, de 2 de julho de 1969, baixado com apoio no art. 20 do Ato Institucio nal n° 5, de 13.12.1968, dispõe:
+ESTADO DA PARAIBA VETO PARCIAL No exercício da faculdade que me confere o art. 60, inciso IV, da Constituição do Estado, veto o art. 18 do Projeto de Lei no 45/77, que dispõe sobre a Organização do Poder E- xecutivo no Sistema de Administração Publica do Estado da Paraï- ba. Pretende o dispositivo, que constitui emenda ao Projeto governamental, atribuir ao Comando da Polícia Militar a competencia que a Constituição Estadual confere aos Secretários' de Estado. O art. 18 do Projeto inicial visava a atribuir, ao Comando da Policia Militar, as prerrogativas (honras, dignida de, distinções, devidas ao grau do cargo) e o nível hierárquico' de Secretário de Estado; não idêntica competência. Esta é assegu rada na Constituição Estadual. Não poderia, pois, a lei ordinária, por si só, outorgar idêntica aptidão a titular de cargo que não é, essencialmente, de Secretario de Estado. Pode a lei ordinária estabelecer outras atribui ções aos Secretarios de Estado. Não, porém, aquelas que a Consti tuição reservou para o âmbito de sua hierarquia legal peculiar. A competência do Comando da Polícia Militar hã de ser fixada em lei específica, isto é, aquela que o Decreto no 66.862, de 8 de julho de 1970, conceitua como"legislação promulga da pela União", ou em lei estadual que, nesta, tenha fulcro. Somente a Constituição, repita-se, poderia ou - torgar competência de Secretario de Estado a titular de cargo que apenas guarda, em relação aquele, o nível hierarquico que a lei passara a conferir. Importa destacar que o Decreto Lei n° 667, de 2 de julho de 1969, baixado com apoio no art. 20 do Ato Institucio nal n° 5, de 13.12.1968, dispõe:
 
 ESTADO DA PARAIBA "Art, 49 - As Policias Militares subordinam-se' ao órgão que, nos governos dos Estados, Territórios e no Distrito Federal, for responsāvel pela ordem ' publica e pela segurança interna. Jã a recente Lei no 6.450, de 14 de outubro de 1977, que dispõe, com base no Decreto-Lei n° 667/69, sobre a organização da Po lícia Militar do Distrito Federal é clara, ao estabelecer: "Art. 39 - A Polícia Militar do Distrito Federal subordina-se ao Secretário de Segurança Pública". E ainda marcante a precisão subordinativa que ressalta ' do mesmo diploma legal, ao preceituar: "Art. 49 - 0 Comandante da Policia Militar do Distrito Federal é o responsável pela administração, comando e emprego da Corporação, de acordo com as diretrizes do Secretario de Segurança Publica". Seria, pois, esdruxulo que o titular da Polícia Militar' do Estado e o da Secretaria da Segurança Pública, entre as quais a
 
 lei federal estabeleceu subordinação, fossem detentores da mesma com petência. Tal identidade somente favoreceria os conflitos jurisdicio nais. Nestas condições, nego sanção ao art. 18 do Projeto de
 
-Lei no 45/77, por considerã-lo inconstitucional, e o faço com supor- te no art. 35 da Carta Magna Estadual. Encaminhe-se à Assembléia Legislativa, para os fins cons titucionais previstos. Palácio do Governo do Estado da Paraíba, em João Pessoa, 19 de novembro de 1977; 899 da Proclamação da Republica.
+Lei no 45/77, por considerã-lo inconstitucional, e o faço com suporte no art. 35 da Carta Magna Estadual. Encaminhe-se à Assembléia Legislativa, para os fins cons titucionais previstos. Palácio do Governo do Estado da Paraíba, em João Pessoa, 19 de novembro de 1977; 899 da Proclamação da Republica.
 
 / IVAN BICHARA SOBREIRA GOVERNADOR

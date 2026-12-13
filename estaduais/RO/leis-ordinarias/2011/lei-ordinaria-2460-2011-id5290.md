@@ -24,6 +24,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **Art. 1°.** Ficam revogadas as Leis n°s 276, de 19 de abril de 1990 e 50, de 31 de julho de 1985, que definem pensão para ex-Governadores do Estado.
 
-**Art. 2°.** Caso venha a ocupar qualquer cargo público ou função pública remunerada, o ex- governador que estiver percebendo a pensão instituída pela Lei n° 50, de 1985, terá que optar, durante o período de exercício, pela percepção da pensão ou pela retribuição inerente ao cargo ou função.
+**Art. 2°.** Caso venha a ocupar qualquer cargo público ou função pública remunerada, o ex-governador que estiver percebendo a pensão instituída pela Lei n° 50, de 1985, terá que optar, durante o período de exercício, pela percepção da pensão ou pela retribuição inerente ao cargo ou função.
 
 **Art. 3º.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 17 de maio de 2011, 123° da República. lure CONFUCIO AIRES MOURA Governador

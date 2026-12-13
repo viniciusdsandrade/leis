@@ -17,17 +17,17 @@ GOVÊR NO DA PARAIBA
 
 LEI N.º 5.158 , de 27 de julho de 19 89
 
-Autori za o Poder Execut ivo a criar uma Es- cola de 20 Grau, e dá outras provid ências
+Autori za o Poder Execut ivo a criar uma Escola de 20 Grau, e dá outras provid ências
 
 O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte lei:
 
-Art. lO - Fica o Poder Execut ivo autoriz ado a criar uma Escola de 20 Grau no Conjun to Tibiri II, no Municí pio de Santa Ri- ta, na forma da lei em vigor.
+Art. lO - Fica o Poder Execut ivo autoriz ado a criar uma Escola de 20 Grau no Conjun to Tibiri II, no Municí pio de Santa Rita, na forma da lei em vigor.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publi- cação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revoga m-se as dispos ições em contrá rio.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 27 de julho de 1989; 1010 da Proclam ação da Repúbl ica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 27 de julho de 1989; 1010 da Proclam ação da Repúbl ica.
 
 r 1L·1~ --< ··--- TARC!S IO DE MIRANDA BURITY GOVERNADOR
 

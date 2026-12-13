@@ -21,6 +21,6 @@ LEI N.° 3,900 de 19 77 , de 14 de julho Denomina Escola e dã outras providênc
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica denominada Escolas Reunidas "Belmira Arruda Alcoforadoồi, a atual Escola Rural Mista da Vila de Sertão- zinho, Município de Pirpirituba.
+**Art. 1°** - Fica denominada Escolas Reunidas "Belmira Arruda Alcoforadoồi, a atual Escola Rural Mista da Vila de Sertãozinho, Município de Pirpirituba.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 14 de julho de 1977; 89° da Proclamação da República.

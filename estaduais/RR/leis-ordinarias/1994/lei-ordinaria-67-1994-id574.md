@@ -23,7 +23,7 @@ Art. I2 - Fica o Poder Executivo autorizado, nos ter mos desta Lei, a contratar 
 
 Parágrafo l2 - 0 Estado assumirá previamente perante os credores as dívidas de responsabilidade de suas controladas , ficando estas autorizadas a promover a transferência ou a con tratar diretamente com a União o refinanciamento de que trata este artigo.
 
-Parágrafo 2a - A dívida de que trata a presente Lei está discriminada e relacionada no Anexo I, acrescidos da corre- ão pela Unidade Padrão de Financiamento e pela Taxa média de ju- s.
+Parágrafo 2a - A dívida de que trata a presente Lei está discriminada e relacionada no Anexo I, acrescidos da correão pela Unidade Padrão de Financiamento e pela Taxa média de ju- s.
 
 **Art. 22** - A dívida mobiliária poderá ser refinanciada nto à União Federal de acordo com os critérios por esta estabe. cidos, observados quanto a prazos e garantias também as condi-
 

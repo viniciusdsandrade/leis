@@ -55,7 +55,7 @@ II - Instituições culturais que, em virtude de convênio, se vincula rem a Sec
 
 **§ 19** - O Secretârio poderá constituir grupos-tarefa, regulando lhes - os encargos especiais e a duração.
 
-**§ 29** - O assessoramento jurídico à Secretaria da Cultura será presta- do pela Procuradoria Geral do Estado.
+**§ 29** - O assessoramento jurídico à Secretaria da Cultura será prestado pela Procuradoria Geral do Estado.
 
 CAPITULO III ESTRUTURA DOS ÓRGÃOS
 
@@ -69,7 +69,7 @@ II - preparar e encaminhar o expediente do Secretário;
 
 III - coordenar as relações da Secretaria com poderes públicos.
 
-**Art. 59** - O Gabinete do Secretário, dirigido pelo Chefe de Gabi- nete, terá a estrutura que lhe der o regulamento da Secretaria.
+**Art. 59** - O Gabinete do Secretário, dirigido pelo Chefe de Gabinete, terá a estrutura que lhe der o regulamento da Secretaria.
 
 ##### Seção II DO DEPARTAMENTO DE ADMINISTRAÇÃO GERAL
 
@@ -115,7 +115,7 @@ III - Divisão de Publicações e Documentação;
 
 IV - Divisão de Turismo.
 
-**§ 19** - Compreendem-se na Divisão de Atividades Artísticas o Tea- tro "4 de Setembro" e outros teatros, que se vincularem à Secretaria, em virtude de convênios.
+**§ 19** - Compreendem-se na Divisão de Atividades Artísticas o Teatro "4 de Setembro" e outros teatros, que se vincularem à Secretaria, em virtude de convênios.
 
 **§ 29** - Na Divisão de Atividades Literárias e Cientifícas se in cluem as instituições literárias e científicas, que se vincularem Secretaria, em virtude de convênios.
 
@@ -153,7 +153,7 @@ III - Divisão de Publicações e Documentação;
 
 IV - Divisão de Turismo.
 
-**§ 19** - Compreendem-se na Divisão de Atividades Artisticas o Tea- tro "4 de Setembro" e outros teatros, que se vincularem à Secretaria, em virtude de convênios. in
+**§ 19** - Compreendem-se na Divisão de Atividades Artisticas o Teatro "4 de Setembro" e outros teatros, que se vincularem à Secretaria, em virtude de convênios. in
 
 **§ 29** - Na Divisão de Atividades Literárias e Cientificas se cluem as instituições literárias e científicas, que se vincularem Secretaria, em virtude de convênios.
 
@@ -203,13 +203,13 @@ IV - as bibliotecas e os museus, que se vincularem à Secretaria' da Cultura, em
 
 I - São, entre outras, atribuições do Conselho:
 
-a) de ofício, ou por solicitação de órgão da Secretaria, apre- ciar matérias pertinentes à cultura e às atividades culturais da pas ta:
+a) de ofício, ou por solicitação de órgão da Secretaria, apreciar matérias pertinentes à cultura e às atividades culturais da pas ta:
 
 b) elaborar o plano geral e os planos parciais das atividades' culturais do Estado;
 
 c) elaborar o plano editorial da Secretaria;
 
-d) organizar a revista "Presença" a ser editada pelo Departa- mento de Difusão da Cultura;
+d) organizar a revista "Presença" a ser editada pelo Departamento de Difusão da Cultura;
 
 e) acompanhar as atividades dos diferentes órgãos da Secretar ria, para lhes imprimir organicidade, dinamicidade e elvado teor cul tural.
 

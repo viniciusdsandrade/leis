@@ -16,7 +16,7 @@ baixado_em: 2026-11-21
 ---
 # Carta Circular nº 448, de 11 de junho de 1980
 
-CARTA-CIRCULAR N° 448 Às Instituições Financeiras do Sistema Nacional do Crédito Rural MCR 9-2 — CRÉDITOS DE CUSTEIO AGRÍCOLA — Comunicamos que as instituições financeiras devem exigir a liquidação dos créditos de custeio no vencimento, não po- dendo ser tolerada qualquer prorrogação ou prazo de espera, exceto nos casos amparados pelo PROAGRO, com processo de cobertura pendente de decisão. D.O.U. 13.06.80 Brasília (DF), 11 de junho de 1980 DEPARTAMENTO DO CRÉDITO RURAL Geraldo Martins Teixeira — Chefe
+CARTA-CIRCULAR N° 448 Às Instituições Financeiras do Sistema Nacional do Crédito Rural MCR 9-2 — CRÉDITOS DE CUSTEIO AGRÍCOLA — Comunicamos que as instituições financeiras devem exigir a liquidação dos créditos de custeio no vencimento, não podendo ser tolerada qualquer prorrogação ou prazo de espera, exceto nos casos amparados pelo PROAGRO, com processo de cobertura pendente de decisão. D.O.U. 13.06.80 Brasília (DF), 11 de junho de 1980 DEPARTAMENTO DO CRÉDITO RURAL Geraldo Martins Teixeira — Chefe
 
 Este texto não substitui o publicado no DOU e no Sisbacen.
 

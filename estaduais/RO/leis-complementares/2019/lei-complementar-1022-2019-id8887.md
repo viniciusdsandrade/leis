@@ -213,7 +213,7 @@ Assessor Técnico AT 01-30 2
 
 Assistente Técnico AST 01-30 2
 
-Diretor de Departamento de DEPARTAMENTO DE Planejamento e Acompanha-mento DGS-2 1 PLANEJAMENTO E Orçamentário ACOMPANHAMENTO ORÇAMENTÁRIO Assessor Técnico AT 01-30 4
+Diretor de Departamento de DEPARTAMENTO DE Planejamento e Acompanhamento DGS-2 1 PLANEJAMENTO E Orçamentário ACOMPANHAMENTO ORÇAMENTÁRIO Assessor Técnico AT 01-30 4
 
 Assistente Técnico AST 01-30 4
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.claraval.mg.leg.br/norma/644"
 fonte_texto: "https://sapl.claraval.mg.leg.br/media/sapl/public/normajuridica/1990/644/lei-organica-1-1990-claraval-mg.pdf"
 sha256_fonte: "6c69cfc3fc981712fd809eb4878afcd0bf7490ee9a76297f4bd230fbe270a635"
-sha256_texto: "3cc9558c14e84f42443cdaa475dcd24c569f0fff7fa84576e3bbfdf1d2ee7615"
+sha256_texto: "2154d3a7ea3b565fc5e4b8e7b6f25c4067b9c32892fcbf0e6c47ee9c04940baa"
 baixado_em: "2026-10-15"
 ---
 
@@ -79,7 +79,7 @@ TITULO II Dos Direitos e Garantias Fundamentais
 
 **§ 5°** - Independe de pagamento de taxa ou de emolumentos ou de garantia de instância o exercício do direito de petição ou representação, bem como a obtenção de certidão, no prazo máximo de trinta dias, para a defesa de direitos ou esclarecimento de interesse pessoal ou coletivo.
 
-**§ 6º** - É direito de qualquer cidadão e entidade legalmente constituída denunciar às autoridades competentes a prática, por órgão ou entidade pública ou por empresas concessionárias ou permis- sionárias de serviços públicos, de atos lesivos aos direitos dos usuários, cabendo ao Poder Público apurar a sua veracidade ou não e aplicar as sanções cabíveis, sob pena de responsabilidade.
+**§ 6º** - É direito de qualquer cidadão e entidade legalmente constituída denunciar às autoridades competentes a prática, por órgão ou entidade pública ou por empresas concessionárias ou permissionárias de serviços públicos, de atos lesivos aos direitos dos usuários, cabendo ao Poder Público apurar a sua veracidade ou não e aplicar as sanções cabíveis, sob pena de responsabilidade.
 
 **§ 7°** - Todos podem reunir-se pacificamente, sem armas, em locais abertos ou públicos, independentemente de autorização, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido prévio aviso de quarenta e oito horas à autoridade competente.
 
@@ -347,7 +347,7 @@ VI - outorgar isenções e anistias fiscais, ou permitir a remissão de dívidas
 
 VII - exigir ou aumentar tributo sem lei que o estabeleça;
 
-VIII - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, indepen- dentemente da denominação jurídica dos rendimentos, títulos ou direitos;
+VIII - instituir tratamento desigual entre contribuintes que se encontrem em situação equivalente, proibida qualquer distinção em razão de ocupação profissional ou função por eles exercida, independentemente da denominação jurídica dos rendimentos, títulos ou direitos;
 
 IX - estabelecer diferença tributária entre bens e serviços de qualquer natureza, em razão de sua procedência ou destino;
 
@@ -373,13 +373,13 @@ d) livros, jornais, periódicos e o papel destinado a sua impressão.
 
 **§ 1º** - A vedação do inciso XIII, a, é extensiva às autarquias e às fundações instituídas e mantidas pelo Poder Público, no que se refere ao patrimônio, à renda e aos serviços, vinculados às suas finalidades essenciais ou às delas decorrentes;
 
-**§ 2°** - As vedações do inciso XIII, a, e do parágrafo anterior não se aplicam ao patrimônio, à renda e aos serviços relacionados com a exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contra-prestação ou pagamento de preços ou tarifas pelo usuários, nem exonera o promitente comprador da obrigação de pagar imposto relativa- mente ao bem imóvel;
+**§ 2°** - As vedações do inciso XIII, a, e do parágrafo anterior não se aplicam ao patrimônio, à renda e aos serviços relacionados com a exploração de atividades econômicas regidas pelas normas aplicáveis a empreendimentos privados, ou em que haja contra-prestação ou pagamento de preços ou tarifas pelo usuários, nem exonera o promitente comprador da obrigação de pagar imposto relativamente ao bem imóvel;
 
 **§ 33** - As vedações expressas no inciso XIII, alíneas b e c, compreendem somente o patrimônio, a renda e os serviços relacionados com as finalidades essenciais das entidades nelas mencionadas;
 
 **§ 4º** - As vedações expressas no incisos VII e XIII serão regulamentadas em lei complementar
 
-**§ 5º** - E vedado ao Poder Público edificar, descaracterizar ou abrir vias públicas em praças, parques, reservas ecológicas e espaços tombados do Município, ressalvadas as construções estri- tamente necessárias à preservação e ao aperfeiçoamento das mencionadas áreas. SEÇAO V Dos Serviços e Obras Publicas
+**§ 5º** - E vedado ao Poder Público edificar, descaracterizar ou abrir vias públicas em praças, parques, reservas ecológicas e espaços tombados do Município, ressalvadas as construções estritamente necessárias à preservação e ao aperfeiçoamento das mencionadas áreas. SEÇAO V Dos Serviços e Obras Publicas
 
 **Art. 18.** - No exercício de sua competência, para organizar e regulamentar os serviços públicos e de utilidade pública de interesse local, o Município observará os requisitos de comodidade, conforme o bem estar dos usuários.
 
@@ -495,7 +495,7 @@ X - a revisão geral da remuneração dos servidores públicos, sem distinção 
 
 XL - a lei fixará o limite máximo e a relação de valores entre o maior e a menor remuneração dos
 
-servidores públicos, observados como limites máximos e no âmbito dos respectivos poderes, os valo- res percebidos como remuneração, em espécie, a qualquer título, pelo Prefeito;
+servidores públicos, observados como limites máximos e no âmbito dos respectivos poderes, os valores percebidos como remuneração, em espécie, a qualquer título, pelo Prefeito;
 
 XII - os vencimentos dos cargos do Poder Legislativo não poderão ser superiores aos pagos pelo Poder Executivo;
 
@@ -511,7 +511,7 @@ XVII - a contribuição do servidor público, para efeito do disposto no inciso 
 
 XVIII - os órgãos de direção de entidades responsável pela previdência e assistência social terão a participação de servidores públicos municipais de carreira dela contribuintes;
 
-XIX - é vedada a acumulação remunerada de cargos públicos, exceto, quando houver compati- bilidade de horários:
+XIX - é vedada a acumulação remunerada de cargos públicos, exceto, quando houver compatibilidade de horários:
 
 a) a de dois cargos de professor;
 
@@ -551,7 +551,7 @@ havendo compatibilidade, será aplicada norma do inciso anterior.
 
 IV - em qualquer caso que exija o afastamento para o exercício eletivo, seu tempo de serviço será contado para todos os efeitos legais, exceto para promoção ou merecimento;
 
-V - para efeito de benefícios previdenciário, no caso de afastamento, os valores serão determina- dos como se no exercício estivesse.
+V - para efeito de benefícios previdenciário, no caso de afastamento, os valores serão determinados como se no exercício estivesse.
 
 **Art. 33.** - O Município instituirá regime jurídico único e planos de carreira para os servidores da administração pública direta, das autarquias e das fundações públicas.
 
@@ -587,7 +587,7 @@ d) aos sessenta e cinco anos de idade, se homem e aos sessenta, se mulher, com p
 
 **§ 2°** - Invalidade por sentença judicial a demissão do servidor estável, será ele reintegrado, e o eventual ocupante da vaga reconduzido ao cargo de origem, sem direito a indenização, aproveitamento em outro cargo ou posto em disponibilidade.
 
-**§ 3º** - Extinto o cargo ou declarada sua desnecessidade, o servidor estável ficará em disponibili- dade remunerada, ate seu adequado aproveitamento em outro cargo.
+**§ 3º** - Extinto o cargo ou declarada sua desnecessidade, o servidor estável ficará em disponibilidade remunerada, ate seu adequado aproveitamento em outro cargo.
 
 **Art. 36.** - A despesa com o pessoal ativo e com o inativo do Município não pode exceder os limites estabelecidos em lei complementar federal.
 
@@ -607,7 +607,7 @@ V - remuneração compatível com a complexidade e responsabilidade das tarefas 
 
 **Art. 39.** - E garantida a liberação de dois servidores públicos para o exercício do mandato eletivo de cargos de sua entidade sindical, sem prejuízo da remuneração e dos demais direitos e vantagens de seu cargo. CAPITULO II Da Organização dos Poderes do Município SEÇAO I Do Poder Legislativo DA CÂMARA MUNICIPAL
 
-**Art. 40.** - O Poder legislativo é exercido pela Câmara Municipal, que se compõem de representan- tes do povo eleitos na forma de lei federal.
+**Art. 40.** - O Poder legislativo é exercido pela Câmara Municipal, que se compõem de representantes do povo eleitos na forma de lei federal.
 
 **§ 1º** - O número de Vereadores à Câmara Municipal será proporcional à população do Município e será estabelecido em lei, observados os limites na Constituição Federal, através de resolução da Câmara, cento e vinte dias antes das eleições.
 
@@ -671,7 +671,7 @@ a) o parecer do tribunal somente deixará de prevalecer por ocasião de dois ter
 
 b) rejeitadas as contas, serão estas, imediatamente remetidas ao Ministério Público, para fins de
 
-VIII - fixar, em conformidade com os arts. 37, XI, 150, II, 153, III e § 2°, da Constituição Federal, em cada legislatura para a subseqüente, a remuneração do Prefeito, do Vice-Prefeito e dos Vereado- res, cento e vinte dias antes das eleições;
+VIII - fixar, em conformidade com os arts. 37, XI, 150, II, 153, III e § 2°, da Constituição Federal, em cada legislatura para a subseqüente, a remuneração do Prefeito, do Vice-Prefeito e dos Vereadores, cento e vinte dias antes das eleições;
 
 IX - criar comissões especiais de inquérito, sobre fato determinado que se inclua na competência municipal, sempre que o requerer pelo menos um terço de seus membros;
 
@@ -835,7 +835,7 @@ VII - acompanhar a elaboração da proposta orçamentária e a posterior execuç
 
 **§ 4º** - As comissões Parlamentares de Inquérito que terão poderes de investigação, além de outros previstos no Regimento Interno da Câmara, serão criadas pela Câmara, mediante requerimento de um terço de seus membros, para a apuração de fato determinado e por prazo certo, sendo suas conclusões, se for o caso, encaminhadas ao Ministério Público para que promova a responsabilidade civil ou criminal dos infratores.
 
-**Art. 60** - As Comissões Parlamentares de Inquérito, no interesse da investigação, poderão: - proceder vistorias e levantamentos nas repartições públicas municipais e entidades descentrali- zadas, onde terão livre ingresso e permanência;
+**Art. 60** - As Comissões Parlamentares de Inquérito, no interesse da investigação, poderão: - proceder vistorias e levantamentos nas repartições públicas municipais e entidades descentralizadas, onde terão livre ingresso e permanência;
 
 II - requisitar de seus responsáveis a exibição de documentos e a prestação dos esclarecimentos necessários ;
 
@@ -963,7 +963,7 @@ Art. 73- Se o Prefeito julgar o projeto, no todo ou em parte, inconstitucional o
 
 **Art. 74** - A matéria constante de projeto de lei rejeitado somente poderá constituir objeto, na mesma sessão legislativa, mediante proposta da maioria absoluta dos membros da Câmara.
 
-**Parágrafo único** - O disposto neste artigo não se aplica aos projetos de iniciativa do Prefeito, que serão sempre submetidos à deliberação da Câmara. SUB- SEÇÃO IV Das Resoluções
+**Parágrafo único** - O disposto neste artigo não se aplica aos projetos de iniciativa do Prefeito, que serão sempre submetidos à deliberação da Câmara. SUBSEÇÃO IV Das Resoluções
 
 **Art. 75** - A resolução é destinada a regular matéria de competência e interesse exclusivos da Câmara.
 
@@ -1107,7 +1107,7 @@ d) ser titular de mais de um cargo ou mandato público eletivo;
 
 **Art. 91** - Vagando os cargos de Prefeito e Vice-Prefeito até o primeiro trimestre do quarto ano de mandato, far-se-á eleição para o preenchimento deste cargos, observada a prescrição da lei eleitoral.
 
-**Parágrafo único** - Ocorrendo a vacância posteriormente, cabe ao Presidente da Câmara comple- tar, em substituição, o mandato do Prefeito.
+**Parágrafo único** - Ocorrendo a vacância posteriormente, cabe ao Presidente da Câmara completar, em substituição, o mandato do Prefeito.
 
 **Art. 92** - O Prefeito e o Vice Prefeito, quando no exercício do cargo, não poderão, sem licença da Câmara Municipal ausentar-se do Município por período superior a vinte dias, sob pena de perda do cargo ou de mandato .
 
@@ -1159,7 +1159,7 @@ créditos votados pela Câmara;
 
 XX - colocar à disposição da Câmara, dentro de quinze dias de sua requisição, as quantias que devem ser despendidas de uma só vez, e, até o dia 10 de cada mês, a parcela correspondente ao duodécimo de sua dotação orçamentária, compreendendo os créditos suplementares e especiais;
 
-XXI - aplicar multas previstas em lei e contratos, bem como revelá-las quando impostos irregu- larmente;
+XXI - aplicar multas previstas em lei e contratos, bem como revelá-las quando impostos irregularmente;
 
 XXII - resolver sobre os requerimentos, reclamações ou representações que lhe foram dirigidos;
 
@@ -1273,7 +1273,7 @@ VI - por três representantes do Poder Legislativo, respeitada a proporcionalida
 
 **Parágrafo único** - O Conselho Municipal de Saúde se regerá por Regimento Interno, observados os limites de sua competência.
 
-**Art. 103** - O Conselho Municipal de Educação e Cultura órgão consultivo para ações e planeja- mento da educação e cultura no município terá poder fiscalizador sobre o desenvolvimento da atividade educacional e cultural e será formado:
+**Art. 103** - O Conselho Municipal de Educação e Cultura órgão consultivo para ações e planejamento da educação e cultura no município terá poder fiscalizador sobre o desenvolvimento da atividade educacional e cultural e será formado:
 
 I - cinco profissionais da área, indicados pela associação dos professores ;
 
@@ -1455,7 +1455,7 @@ III - Os Orçamentos Anuais.
 
 **§ 4º** - O plano plurianual deverá explicitar os programas de governo, evidenciar objetivos e metas a serem atingidos, bem como mensurar o valor de seus custos.
 
-**Art. 116** - O Orçamento será uno, incorporando-se obrigatoriamente, na receita todos os tributos, renda e suprimentos de fundos, e incluindo-se discriminadamente na despesa, as dotações ne- cessárias ao custeio de todos os serviços municipais.
+**Art. 116** - O Orçamento será uno, incorporando-se obrigatoriamente, na receita todos os tributos, renda e suprimentos de fundos, e incluindo-se discriminadamente na despesa, as dotações necessárias ao custeio de todos os serviços municipais.
 
 **Art. 117** - A lei orçamentária anual compreenderá: 1 - o orçamento fiscal referente aos poderes municipais, fundos, órgãos e entidades da administração direta e indireta, inclusive fundações instituídas e mantidas pelo Poder Público;
 
@@ -1469,11 +1469,11 @@ Público.
 
 **§ 2°** - A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da despesa, não se incluindo na proibição e autorização para abertura de créditos suplementares e contratação de operações de crédito, inclusive por antecipação da receita, nos termos da lei.
 
-**§ 3º** - O Município aplicará, anualmente, núnca menos de vinte e cinco por cento de receita, resultante de impostos, compreendida e a proveniente de transferências, na manutenção e desen- volvimento do ensino.
+**§ 3º** - O Município aplicará, anualmente, núnca menos de vinte e cinco por cento de receita, resultante de impostos, compreendida e a proveniente de transferências, na manutenção e desenvolvimento do ensino.
 
 **§ 4°** - Para efeitos de cumprimento do disposto acima, serão considerados os recursos aplicados no sistema de ensino municipal e nas escolas previstas no art. 213 da Constituição Federal.
 
-**§ 5°** - A distribuição dos recursos públicos assegurará prioridade ao atendimento das necessi- dades do ensino obrigatório.
+**§ 5°** - A distribuição dos recursos públicos assegurará prioridade ao atendimento das necessidades do ensino obrigatório.
 
 **§ 6°** - Os programas suplementares de alimentação, e assistência à saúde previstos no art. 208, Vii, da Constituiçao Federal, serao financiados com recursos provenientes de contribuições sociais e outros recursos orçamentários.
 
@@ -1539,7 +1539,7 @@ IX - a instituição de fundos de qualquer natureza sem prévia autorização le
 
 **§ 3º** - A abertura de crédito extraordinário somente será admitida para atender a despesaș imprevisíveis e urgentes.
 
-**Art. 122.** - Os recursos correspondentes às dotações orçamentárias, inclusive créditos suplemen- tares e especiais destinados ao Poder Legislativo, ser-lhe-ão entregues até o dia vinte de cada mês, na forma da Lei Complementar.
+**Art. 122.** - Os recursos correspondentes às dotações orçamentárias, inclusive créditos suplementares e especiais destinados ao Poder Legislativo, ser-lhe-ão entregues até o dia vinte de cada mês, na forma da Lei Complementar.
 
 **Art. 123.** - A Lei Orçamentária Municipal garantirá investimento na área da Saúde não inferior a cinqüenta por cento do destinado à Viação, Obras e Serviços Urbanos.
 
@@ -1647,7 +1647,7 @@ III - a prevenção da violência no âmbito das relações familiares;
 
 **§ 2º** - O Município destinará recursos à assistência materno-infantil.
 
-**Art. 136.** - O Município manterá programas sócio-educativos destinados à criança e ao adoles- cente, privados das condições fundamentais necessárias ao seu pleno desenvolvimento, e estimulará, por meio de apoio técnico e financeiro, os de igual natureza de iniciativa de entidades filantrópicas.
+**Art. 136.** - O Município manterá programas sócio-educativos destinados à criança e ao adolescente, privados das condições fundamentais necessárias ao seu pleno desenvolvimento, e estimulará, por meio de apoio técnico e financeiro, os de igual natureza de iniciativa de entidades filantrópicas.
 
 **Art. 137.** - O Município assegurará condições de prevenção das deficiências físicas, sensorial e mental, com prioridade para a assistência pré-natal e infância, e de integração social do portador de deficiência, em especial do adolescente, e a facilitação do acesso a bens e serviços coletivos, com eliminação e preconceitos e remoção de obstáculos arquitetônicos.
 
@@ -1677,7 +1677,7 @@ II - firmar convênio com entidades públicas ou privada cadastrada no Conselho 
 
 ##### SEÇÃO V Da Educação
 
-**Art. 140.** - A educação, enquanto direito de todos, é um dever dos Poderes Públicos e da sociedade e deve ser buscada nos princípios da democracia, da liberdade de expressão, da solidariedade e do respeito aos direitos humanos, visando constituir-se em instrumento do desenvolvimento da ca- pacidade de elaboração e de reflexão crítica da realidade.
+**Art. 140.** - A educação, enquanto direito de todos, é um dever dos Poderes Públicos e da sociedade e deve ser buscada nos princípios da democracia, da liberdade de expressão, da solidariedade e do respeito aos direitos humanos, visando constituir-se em instrumento do desenvolvimento da capacidade de elaboração e de reflexão crítica da realidade.
 
 **Art. 141.** - O ensino será ministrado com base nos seguintes princípios:
 
@@ -1757,7 +1757,7 @@ III - integração de pré-escolas e creches.
 
 **§ 2º** - O Poder Executivo publicará, até o dia dez de março de cada ano, demonstrativo da aplicação de verbas na educação, especificando a destinação das mesmas.
 
-**Art. 145.** - O Município elaborará plano bienal de educação, visando à aplicação e melhoria do a- tendimento de suas obrigações para com a oferta de ensino publico e gratuito.
+**Art. 145.** - O Município elaborará plano bienal de educação, visando à aplicação e melhoria do atendimento de suas obrigações para com a oferta de ensino publico e gratuito.
 
 **Parágrafo único** - A proposta do plano será elaborada pelo Poder Executivo, com a participação da sociedade civil e encaminhada, para aprovação da Câmara, até o dia trinta e um de agosto do ano imediatamente anterior ao início de sua execução.
 
@@ -1911,7 +1911,7 @@ III - a preferência na formulação e na execução das políticas sociais púb
 
 IV - o aquinhoamento privilegiado de recursos públicos nas áreas relacionadas com a proteção à infância e à juventude, notadamente no que disser respeito a tóxico e drogas afins.
 
-**Art. 161.** - O Município, em conjunto com a sociedade, criará e manterá programas sócio- educativos e de assistência judiciária, destinados ao atendimento de crianças e adolescente privados das condições necessárias ao seu pleno desenvolvimento e incentivará, ainda, os programas de iniciativa das comunidades, mediante apoio técnico e financeiro, vinculado ao orçamento, de forma a garantir-se o completo atendimento dos direitos constantes desta Lei Orgânica.
+**Art. 161.** - O Município, em conjunto com a sociedade, criará e manterá programas sócio-educativos e de assistência judiciária, destinados ao atendimento de crianças e adolescente privados das condições necessárias ao seu pleno desenvolvimento e incentivará, ainda, os programas de iniciativa das comunidades, mediante apoio técnico e financeiro, vinculado ao orçamento, de forma a garantir-se o completo atendimento dos direitos constantes desta Lei Orgânica.
 
 **§ 1º** - As ações do Município de proteção a infância e à adolescência serão organizados na forma da lei, com base nas seguintes diretrizes: - desconcentração do atendimento;
 
@@ -1961,7 +1961,7 @@ II - o direito à informação, comunicação, transporte e segurança.
 
 II - cumprimento da função social da propriedade;
 
-III - distribuição espacial adequada da população, das atividades sócio-econômicos, da infra- estrutura básica e dos equipamentos urbanos e comunitários;
+III - distribuição espacial adequada da população, das atividades sócio-econômicos, da infra-estrutura básica e dos equipamentos urbanos e comunitários;
 
 IV - integração e complementariedade das atividades urbanas e rurais, no âmbito da área polarizada pelo Município.
 
@@ -1995,7 +1995,7 @@ II - contenção de excessiva concentração urbana;
 
 III - indução à ocupação do solo urbano edificável, ocioso ou sub-utilizado;
 
-IV - adensamento condicionado à adequada disponibilidade de equipamento urbanos e comu- nitários;
+IV - adensamento condicionado à adequada disponibilidade de equipamento urbanos e comunitários;
 
 V - urbanização, regularização e titulação das áreas ocupadas por população de baixa renda;
 
@@ -2007,7 +2007,7 @@ SUB-SEÇÃO II Do Plano Diretor
 
 **Art. 168.** - O Plano Diretor, aprovado pela maioria absoluta dos membros da Câmara, conterá;
 
-I- exposição circunstanciada das condições econômicas, financeiras, sociais, culturais e admIn- istrativas do Municipio;
+I- exposição circunstanciada das condições econômicas, financeiras, sociais, culturais e admInistrativas do Municipio;
 
 II - objetivos estratégicos fixados com vistas à solução dos principais entraves ao desenvolvimento
 
@@ -2035,7 +2035,7 @@ VI - áreas de transferência do direito de construir.
 
 **§ 1°** - áreas de urbanização preferencial são as destinadas:
 
-a) aproveitamento adequado de terrenos não edificados, sub-utilizados ou não utilizados, obser- vado o disposto no art. 182° § 4º, I, II, III, da Constituição da República;
+a) aproveitamento adequado de terrenos não edificados, sub-utilizados ou não utilizados, observado o disposto no art. 182° § 4º, I, II, III, da Constituição da República;
 
 b) implantação prioritária de equipamentos urbanos e comunitários;
 
@@ -2059,7 +2059,7 @@ e) manutenção do nível de ocupação da área;
 
 f) implantação e operação de equipamentos urbanos de grande porte, tais como terminais aéreos, rodoviários, ferroviários e autopistas.
 
-**§ 4º** - áreas de regularização são as ocupadas por população de baixa renda, sujeitas a critérios especiais de urbanização, bem como à implantação prioritária de equipamentos urbanos e comu- nitários.
+**§ 4º** - áreas de regularização são as ocupadas por população de baixa renda, sujeitas a critérios especiais de urbanização, bem como à implantação prioritária de equipamentos urbanos e comunitários.
 
 **§ 5º** - áreas de transferência do direito de construir são as passíveis de adensamento, observados os critérios estabelecidos na lei de parcelamento, ocupação e uso do solo.
 
@@ -2115,7 +2115,7 @@ VI - na regularização fundiária e urbanização específicas de favelas e lot
 
 VII - na assessoria à população em matéria de usucapião urbano;
 
-ViII - em conjunto com os municípios da região visando ao estabelecimento de estratégia comum de atendimento de demanda regional, bem como à viabilização de formas consorciadas de inves- timento no setor.
+ViII - em conjunto com os municípios da região visando ao estabelecimento de estratégia comum de atendimento de demanda regional, bem como à viabilização de formas consorciadas de investimento no setor.
 
 **§ 2º** - A lei orçamentária anual destinará ao fundo de habitação popular recursos necessários à implantação de política habitacional.
 
@@ -2191,7 +2191,7 @@ IV - no apoio à organização da atividade econômica em cooperativas e estímu
 
 V - na democratização da atividade econômica.
 
-**Parágrafo único** - O município dispensará tratamento jurídico diferenciado à pequena e microem- presa, assim definidas em lei, visando a incentivá-las pela simplificação de suas obrigações adminis- trativas, tributárias e creditícias, ou pela eliminação ou redução destas por meio de lei.
+**Parágrafo único** - O município dispensará tratamento jurídico diferenciado à pequena e microempresa, assim definidas em lei, visando a incentivá-las pela simplificação de suas obrigações administrativas, tributárias e creditícias, ou pela eliminação ou redução destas por meio de lei.
 
 **Art. 183.** - A empresa pública, a sociedade de economia mista e outras entidades que exploram atividade econômica sujeitam-se ao regime jurídico próprio das empresas privadas, inclusive quanto às obrigações trabalhistas e tributárias.
 

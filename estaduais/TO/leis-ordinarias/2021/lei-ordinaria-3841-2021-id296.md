@@ -111,7 +111,7 @@ II - dois padrões, ao Técnico de Controle Externo;
 
 II - dois padrões, ao Assistente de Controle Externo. ...............;.............................................................................................................................
 
-**Art. 31.** É assegurado ao servidor efetivo que comprovar o nível de escolaridade superior ao exigido para a sua investidura, e àquele que concluir quaisquer cursos de pós- graduação, seja especialização, mestrado ou doutorado, o direito ao enquadramento no padrão ou classe imediatamente superior do seu cargo, por uma única vez para cada nível de pós- graduação.
+**Art. 31.** É assegurado ao servidor efetivo que comprovar o nível de escolaridade superior ao exigido para a sua investidura, e àquele que concluir quaisquer cursos de pós-graduação, seja especialização, mestrado ou doutorado, o direito ao enquadramento no padrão ou classe imediatamente superior do seu cargo, por uma única vez para cada nível de pós-graduação.
 
 **Art. 32.** O servidor efetivo integrante do Quadro de Pessoal do Tribunal de Contas investido em cargo de provimento em comissão poderá optar por perceber a remuneração total atribuída ao cargo comissionado ou pela remuneração de seu cargo efetivo acrescida de representação no valor correspondente a 50% da remuneração total do cargo em comissão respectivo.
 

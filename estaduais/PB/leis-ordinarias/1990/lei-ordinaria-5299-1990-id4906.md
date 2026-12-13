@@ -17,7 +17,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 299 , de 17 de julho de 1990
 
-Reconhece de Utilidade Pública a Associação dos Defensores Públi- cos do Estado da Paraíba - ADEPEP.
+Reconhece de Utilidade Pública a Associação dos Defensores Públicos do Estado da Paraíba - ADEPEP.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -41,13 +41,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 300 , de 17 de julho de 1990
 
-Autoriza a permuta de terreno do Domí- nio do Estado e dá outras providên- cias.
+Autoriza a permuta de terreno do Domínio do Estado e dá outras providências.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a segtlintc l\_ei:
 
-**Art. 10** - Fica o Poder Executivo autorizad o a permu- tar um terreno do Domínio do Estado, situado em Mangabeir a, nesta Ca pital, com outro de propriedad e do Auto Esporte Clube, localizado na rua Rodrigues Chaves, Varadouro , nesta Capital.
+**Art. 10** - Fica o Poder Executivo autorizad o a permutar um terreno do Domínio do Estado, situado em Mangabeir a, nesta Ca pital, com outro de propriedad e do Auto Esporte Clube, localizado na rua Rodrigues Chaves, Varadouro , nesta Capital.
 
-**Art. 20** - Os terrenos de que trata o artigo anterior possuem as seguintes dimensões e limites: o do Domínio do Estado me- de 100,00m X 250,00m, limitando -se, pela frente e fundo, com as ruas projetada s que dão acesso à praia da Penha; à direita, com edifica- ções do Estado, ocupadas pela Secretari a da Segurança Pública e, à esquerda, com nova rua projetada . O de propriedad e do Auto Esporte Clube, limita-se , ao norte, numa extensão de 130,00m, com a rua Ro- drigues Chaves; ao sul, numa extensão de 62,00m, com rua projetada ; ao leste, numa extensão de 97,00m com área da Prefeitur a Municipal de João Pessoa e, a oeste, numa extensão de 112,00m, com nova rua projetada .
+**Art. 20** - Os terrenos de que trata o artigo anterior possuem as seguintes dimensões e limites: o do Domínio do Estado mede 100,00m X 250,00m, limitando -se, pela frente e fundo, com as ruas projetada s que dão acesso à praia da Penha; à direita, com edificações do Estado, ocupadas pela Secretari a da Segurança Pública e, à esquerda, com nova rua projetada . O de propriedad e do Auto Esporte Clube, limita-se , ao norte, numa extensão de 130,00m, com a rua Rodrigues Chaves; ao sul, numa extensão de 62,00m, com rua projetada ; ao leste, numa extensão de 97,00m com área da Prefeitur a Municipal de João Pessoa e, a oeste, numa extensão de 112,00m, com nova rua projetada .
 
 **Art. 30** - A Procurado ria Geral do Estado, através da Procurado ria do Domínio, promoverá a elaboraçã o dos atos necessário s à efetivação da permuta autorizad a por esta lei.
 

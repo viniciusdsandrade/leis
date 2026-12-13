@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAÍBA LEl N. 2048 de 20 de Abril de 1959 Dá nova denominação a car- go integrante do Quadro de Pessoal da Secretaria do Govêrno e dá ou- tras providências.
+GOVÊRNO DA PARAÍBA LEl N. 2048 de 20 de Abril de 1959 Dá nova denominação a cargo integrante do Quadro de Pessoal da Secretaria do Govêrno e dá outras providências.
 
 O Governador do Estado da Paraíba: Fago saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - O utual carco de Chefe do Cerimonial, Padrão "S", integrante do Quadro de Pessoal da Secretaria do Govêrno, cri- não pela ei nº 1.796, de 26 de dezembro de 1957, passa a denominar- se Assistente Técnico, classificado no Padrão "Z-3".
+**Art. 1º** - O utual carco de Chefe do Cerimonial, Padrão "S", integrante do Quadro de Pessoal da Secretaria do Govêrno, cri- não pela ei nº 1.796, de 26 de dezembro de 1957, passa a denominar-se Assistente Técnico, classificado no Padrão "Z-3".
 
 **Art. 2º** - Ista Dei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Polício do Govano do Batado da Paraíba, Em João Pessoa, 20 de abril de 1059: 71º da Proclamação da República,
 

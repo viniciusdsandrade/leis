@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.juazeiro.ba.leg.br/norma/2174"
 fonte_texto: "https://sapl.juazeiro.ba.leg.br/media/sapl/public/normajuridica/2017/2174/lei_organica_do_municipio_de_juazeiro_nova_salvo_automaticamente.pdf"
 sha256_fonte: "f71a2e7a363aa9ecaaee8b2a38e46d03a40d8494c7b84373d42cfd5ba106d269"
-sha256_texto: "78ff601c99facef395c0c54c2af5a7c312a19ff58779aa2332c29611029132b3"
+sha256_texto: "b25482e83cd7664f536c8340a89be6f69b0cc353ee6d3309dccb2782a79b4a7c"
 baixado_em: "2026-10-16"
 ---
 
@@ -413,7 +413,7 @@ II – recusar fé aos documentos públicos;
 
 III – criar distinções entre brasileiros ou preferenciais entre si;
 
-IV – permitir ou fazer uso de bens de seu patrimônio como meio de propaganda político- partidária;
+IV – permitir ou fazer uso de bens de seu patrimônio como meio de propaganda político-partidária;
 
 V – outorgar isenções de tributos ou anistias fiscais ou permitir a remissão de dividas sem interesse público justificado e reconhecido por lei, sob pena de nulidade do ato;
 
@@ -1321,7 +1321,7 @@ Parágrafo Único. A Procuradoria Geral do Município tem por chefe o Procurador
 
 **Art. 70.** A Procuradoria Geral do Município reger-se-á por lei própria, atendendo-se com relação aos seus integrantes, o disposto nos arts. 37, inciso XII, 39 § 1º, e 135 da Constituição da República.
 
-Parágrafo Único. O ingresso na classe inicial da carreira de Procurador Municipal far- se-á mediante concurso público de provas e títulos.
+Parágrafo Único. O ingresso na classe inicial da carreira de Procurador Municipal far-se-á mediante concurso público de provas e títulos.
 
 #### CAPÍTULO V DA GUARDA MUNICIPAL
 
@@ -1913,7 +1913,7 @@ a) pré-vestibular, e
 
 b) de qualificação profissional
 
-IX – o Município incentivará e apoiará a produção de obras de cunho artístico- cultural
+IX – o Município incentivará e apoiará a produção de obras de cunho artístico-cultural
 
 realizadas por pessoas portadoras de deficiência física.
 
@@ -1923,7 +1923,7 @@ X – o piso salarial profissional nacional para os profissionais da educação 
 
 **§ 2º** O não oferecimento do ensino obrigatório pelo Município, ou sua oferta irregular, importa responsabilidade do Prefeito.
 
-**§ 3º** Compete ao Poder Público recensear os educando no ensino fundamental, fazer- lhe a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola.
+**§ 3º** Compete ao Poder Público recensear os educando no ensino fundamental, fazer-lhe a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola.
 
 **Art. 105.** A. O ensino será com base nos seguintes princípios:
 
@@ -1941,7 +1941,7 @@ VI – gestão democrática do ensino público, na forma da lei;
 
 VII – garantia de padrão de qualidade.
 
-**Art. 106.** O Município manterá o seu sistema de ensino em colaboração com a União e o Estado, atuando prioritariamente no ensino fundamental e pré- escolar, provendo seu território de vagas suficiente para atender à demanda.
+**Art. 106.** O Município manterá o seu sistema de ensino em colaboração com a União e o Estado, atuando prioritariamente no ensino fundamental e pré-escolar, provendo seu território de vagas suficiente para atender à demanda.
 
 **§ 1º** Os recursos para a manutenção e desenvolvimento do ensino compreenderão:
 
@@ -1983,7 +1983,7 @@ II – autorização e avaliação de qualidade pelo poder público.
 
 **Art. 108.** A. Serão fixados conteúdos mínimos para o ensino fundamental de maneira a assegurar formação básica comum e respeito aos valores culturais e artísticos, nacionais e regionais.
 
-**Art. 109.** Serão criados o Conselho Municipal de Educação e Colegiados Escolares, cuja composição e competência serão definidas em lei, garantindo- se a representação da comunidade escolar e da sociedade.
+**Art. 109.** Serão criados o Conselho Municipal de Educação e Colegiados Escolares, cuja composição e competência serão definidas em lei, garantindo-se a representação da comunidade escolar e da sociedade.
 
 **Parágrafo único.** Os diretores e vice-diretores serão escolhidos através de eleição direta, na forma da lei.
 
@@ -2111,7 +2111,7 @@ perigoso no território do Município.
 
 **Art. 124.** A política assecuratória dos direitos à vida, à saúde, à alimentação, à educação, ao lazer, à profissionalização, à cultura, à dignidade, ao respeito, à liberdade e à convivência familiar e comunitária, protegendo-a de toda forma de negligência, discriminação, exploração, violência, crueldade e opressão, será realizada pelo Poder Público Municipal através do Conselho Municipal de Promoção dos Direitos da Criança e do adolescente criado por Lei Complementar, que disporá sobre os recursos dessa ação.
 
-**Art. 124.** A. O Município promoverá programas de assistência integral à saúde da criança e do adolescente, admitida participação de entidades não- governamentais e obedecendo aos seguintes preceitos:
+**Art. 124.** A. O Município promoverá programas de assistência integral à saúde da criança e do adolescente, admitida participação de entidades não-governamentais e obedecendo aos seguintes preceitos:
 
 I – aplicação de percentual dos recursos públicos destinados à saúde na assistência materno-infantil;
 
@@ -2387,7 +2387,7 @@ de lei sobre o Plano Municipal de Meio Ambiente, cuja elaboração deverá conta
 
 **Art. 19.** As disposições desta Lei Orgânica são auto aplicáveis, menos as que expressamente dependem de regulamentação.
 
-**Art. 20.** O Poder Legislativo mandará imprimir a presente Lei Orgânica, para distribuí- la, ampla e gratuitamente, a todos os organismos públicos, educacionais, associações e entidades filantrópicas.
+**Art. 20.** O Poder Legislativo mandará imprimir a presente Lei Orgânica, para distribuí-la, ampla e gratuitamente, a todos os organismos públicos, educacionais, associações e entidades filantrópicas.
 
 Juazeiro-Ba, 30 de março de 1990. Gilson Ramos Borges Viana Presidente
 
@@ -2439,7 +2439,7 @@ Agradecemos ao renomado Jurista, Professor da USP - Universidade de São Paulo, 
 
 COMISSÃO GERAL ORGANIZANTE
 
-PRESIDENTE - Gilson Ramos Borges Viana VICE- PRESIDENTE - Vicente Comes da Silva RELATOR - José Carlos Vianna Tanuri
+PRESIDENTE - Gilson Ramos Borges Viana VICE-PRESIDENTE - Vicente Comes da Silva RELATOR - José Carlos Vianna Tanuri
 
 1 - ORGANIZAÇÃO DO MUNICIPIO MoaniIton Mesquita Lopes - Presidente Bertolino Alves do Nascimento Miguel Lustosa Leite
 

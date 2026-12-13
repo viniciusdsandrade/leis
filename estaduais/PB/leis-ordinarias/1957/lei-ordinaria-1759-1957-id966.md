@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 PUBL! SLO TS I! ... > 57 GOVERNO DA PARAÍBA 1: 11 de 1957
 
-LEI N. 1.759 de 31 de Outubro Cria carge no Quadro Permanen te de Estado, com lotaçao na Secre- taria de Educação e Cultura.
+LEI N. 1.759 de 31 de Outubro Cria carge no Quadro Permanen te de Estado, com lotaçao na Secretaria de Educação e Cultura.
 
 O Governador do Estado da Paraíba: Faço saber que • Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica criado, no Quadro Permanente de Estado, • car 6° de Assistente de Administração, Padrão "Q", isolado, de provimen- to efetivo, com lotação fixada na Secretaria de Educação e Cultura.
+**Art. 1°** - Fica criado, no Quadro Permanente de Estado, • car 6° de Assistente de Administração, Padrão "Q", isolado, de provimento efetivo, com lotação fixada na Secretaria de Educação e Cultura.
 
 **Art. 2°** - Abre-se • crédito especial de $$24.000,00 (vin te e quatro mil cruzeires), destinado a ocorrer às despesas decorren tes da presente Lei.
 
-art. 3e - Esta lei entrará en vigor a partir de sua py blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 31 de Outubro de 1957, 699 da Proclamação da República. Hario Nikua
+art. 3e - Esta lei entrará en vigor a partir de sua py blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 31 de Outubro de 1957, 699 da Proclamação da República. Hario Nikua

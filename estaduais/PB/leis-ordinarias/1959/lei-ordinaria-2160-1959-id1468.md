@@ -57,9 +57,9 @@ a) Secção de Distribuição de Merenda Escolar
 
 b) Secção de Estatística de Merenda Escolar
 
-**Art. 2°** - Ficam extintas as funções gratificadas exis - tentes na Diretoria do Departamento de Educação e criadas as adi- ante discriminadas e os seguintes cargos, que são distribuidos pe los órgãos correspondentes acima descrito. CARGOS
+**Art. 2°** - Ficam extintas as funções gratificadas exis - tentes na Diretoria do Departamento de Educação e criadas as adiante discriminadas e os seguintes cargos, que são distribuidos pe los órgãos correspondentes acima descrito. CARGOS
 
-a) Isolados de provimento efetivo: 1 Diretor de Divisão Administrativa, pa- drão "p" 1 Diretor de Divisão do Ensino Primário, pa drão "p" 1 Diretor da Divisão de Atividades Extra Escolares, padrão "p" 1 Chefe do Serviço de Merenda Escolar, pa- arão "I" 1 Almoxarife da Merenda Escolar, classe "E" 1 Nutricionista, padrão "p"
+a) Isolados de provimento efetivo: 1 Diretor de Divisão Administrativa, padrão "p" 1 Diretor de Divisão do Ensino Primário, pa drão "p" 1 Diretor da Divisão de Atividades Extra Escolares, padrão "p" 1 Chefe do Serviço de Merenda Escolar, pa- arão "I" 1 Almoxarife da Merenda Escolar, classe "E" 1 Nutricionista, padrão "p"
 
 b) Isolado de provimento em comissão: Chefe do Serviço de Prédios Escolares, pa
 
@@ -91,4 +91,4 @@ h) de Estatística da Merenda Escolar, enqua drados no símbolo FG-3. 1 Chefe de
 
 **Art. 42** - As atribuições dos órgãos ora reestruturados se rão definidas em Decreto Executivo no prazo de trinta (30) dias a contar da publicação desta Lei.
 
-**Art. 5º** - Fica o Chefe do Poder Executivo autorizado a a- brir, pela Secretaria de Educação e Cultura, o crédito especial de a$ 250.000,00 (duzentos e cinquenta mil cruzeiros), destinado a e- xecução da presente Lei, no corrente exercício. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 17 de setembro de 1959; 712 da Proclamação da República.
+**Art. 5º** - Fica o Chefe do Poder Executivo autorizado a abrir, pela Secretaria de Educação e Cultura, o crédito especial de a$ 250.000,00 (duzentos e cinquenta mil cruzeiros), destinado a execução da presente Lei, no corrente exercício. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 17 de setembro de 1959; 712 da Proclamação da República.

@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N.° 3.060 , de 5
 
-de de 19 63 Autoriza o Govêrno do Estado a assumir responsabilida de solidária em empréstimo contra- ído pela Prefeitura Municipal de São Mamede.
+de de 19 63 Autoriza o Govêrno do Estado a assumir responsabilida de solidária em empréstimo contraído pela Prefeitura Municipal de São Mamede.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

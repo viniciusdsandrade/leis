@@ -363,7 +363,7 @@ Art. 62.
 
 **§ 1°** Até o 15° (décimo quinto) dia, o servidor terá direito a licença para tratamento de saúde a pedido ou de ofício, sem prejuízo de sua remuneração pelo órgão de origem, desde que homologada pela CEPEM, ou sucessora desta.
 
-**§ 2°** Havendo necessidade de permanência da licença médica após 15 (quinze) dias, o servidor será submetido à nova perícia médica atestando a capacidade física ou mental para o trabalho, encaminhando- o ao IPERON para obtenção do beneficio de auxílio-doença.
+**§ 2°** Havendo necessidade de permanência da licença médica após 15 (quinze) dias, o servidor será submetido à nova perícia médica atestando a capacidade física ou mental para o trabalho, encaminhando-o ao IPERON para obtenção do beneficio de auxílio-doença.
 
 **Art. 69-A.** Prescreve em 5 (cinco) anos, a contar da data em que deveriam ter sido pagas, toda e qualquer ação do beneficiário para haver prestações vencidas ou quaisquer restituições ou diferenças devidas pelo Regime de Previdência dos Servidores Públicos do Estado, salvo o direito dos menores, incapazes e ausentes, na forma do Código Civil.
 

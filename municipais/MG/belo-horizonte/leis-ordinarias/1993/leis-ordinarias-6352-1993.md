@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei6352-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/6352/1993"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76237ff19b0123802171540001"
 sha256_fonte: "9ffd06f2b8b525b4829fb8dc1358175f58de80cd6adf749ff8dbdee1e9a7d6e7"
-sha256_texto: "a42b5ab6f39d14d83ceb26413261a88b0dfe30766846e972c1ca54a323d07ab0"
+sha256_texto: "9053da53b3fd74d9d148c8e0bafdb9557dc02ac805a38eba39480b0147b9e6cb"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -131,7 +131,7 @@ II.0.1 - Seção de Criação e Programação.
 
 **Art. 8°** - Compete à Auditoria-Geral do Município dirigir, supervisionar e executar os serviços de auditoria nos diversos órgãos da Administração Municipal, Direta e Indireta, observada a legislação aplicável, bem como normas, planos, programas e procedimentos estabelecidos.
 
-**Art. 9°** - A Auditoria-Geral do Município compõe- se de:
+**Art. 9°** - A Auditoria-Geral do Município compõe-se de:
 
 I - Departamento de Auditoria:
 
@@ -497,9 +497,9 @@ II.1.0.1 – Setor de Expedição, Informação e Aprovação de Projetos;
 
 II.1.0.2 - Setor de Vistoria e Acompanhamento;
 
-II.2 - Serviço de Baixa de Construção e Habite- se:
+II.2 - Serviço de Baixa de Construção e Habite-se:
 
-II.2.0.1 - Setor de Vistoria de Baixa e Habite- se;
+II.2.0.1 - Setor de Vistoria de Baixa e Habite-se;
 
 II.2.0.2 - Setor de Expedição de Certidões;
 
@@ -1323,7 +1323,7 @@ II - planejar e coordenar, nos níveis ambulatorial e hospitalar, as atividades 
 
 III - coordenar as atividades dos Distritos Sanitários.
 
-**Art. 53** - A Secretaria Municipal de Saúde compõe- se de:
+**Art. 53** - A Secretaria Municipal de Saúde compõe-se de:
 
 I - Departamento de Administração e Finanças:
 
@@ -1419,7 +1419,7 @@ III.2.1 - Seção de Fiscalização de Rendas;
 
 III.2.2 - Seção de Fiscalização de Posturas e Meio Ambiente;
 
-IV - Departamento de Desenvolvimento Econômico- social:
+IV - Departamento de Desenvolvimento Econômico-social:
 
 IV.1 - Serviço de Atividades Econômicas e Sociais:
 
@@ -1655,7 +1655,7 @@ VI.13 - Escola Municipal Arthur Versiani Velloso."
 
 ***Inciso VI.13 acrescentado pela Lei nº 6.500, de 30/12/1993 (Art. 6º)***
 
-**Art. 57** - A Administração Regional Leste compõe- se de:
+**Art. 57** - A Administração Regional Leste compõe-se de:
 
 I - Departamento de Administração e Finanças:
 
@@ -2099,7 +2099,7 @@ VI.24 - Escola Municipal Prefeito Oswaldo Pierucetti.
 
 ***Inciso VI.24 acrescentado pela Lei nº 6.500, de 30/12/1993 (Art. 9º)***
 
-**Art. 60** - A Administração Regional Norte compõe- se de:
+**Art. 60** - A Administração Regional Norte compõe-se de:
 
 I - Departamento de Administração e Finanças:
 

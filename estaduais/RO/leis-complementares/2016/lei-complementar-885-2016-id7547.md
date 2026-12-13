@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 2°.** No ANEXO II - CARGOS DE DIREÇÃO SUPERIOR DIRETAS E INDIRETAS, da Lei Complementar n° 841, de 2015, onde se lê: Superintendente Estadual de Promoção da Paz, leia-se: Superintendente de Estado de Política sobre Drogas, conforme redação dada pela Lei Complementar n° 838, de 26 de outubro de 2015.
 
-**Art. 3°.** No ANEXO II - CARGOS DE DIREÇÃO SUPERIOR DIRETAS E INDIRETAS, da Lei Complementar n° 841, de 2015, onde se lê: Secretaria de Estado de Assuntos Estratégicos - SEAE, leia- se: Superintendência Estadual de Assuntos Estratégicos - SEAE, conforme redação dada pela Lei Complementar n° 827, de 15 de julho de 2015.
+**Art. 3°.** No ANEXO II - CARGOS DE DIREÇÃO SUPERIOR DIRETAS E INDIRETAS, da Lei Complementar n° 841, de 2015, onde se lê: Secretaria de Estado de Assuntos Estratégicos - SEAE, leia-se: Superintendência Estadual de Assuntos Estratégicos - SEAE, conforme redação dada pela Lei Complementar n° 827, de 15 de julho de 2015.
 
 **Art. 4°.** Esta Lei Complementar entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 27 de junho de 2016, 128° da República. CONFUCIO AIRES MOURA Governador

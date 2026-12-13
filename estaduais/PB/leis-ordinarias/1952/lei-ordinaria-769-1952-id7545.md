@@ -21,6 +21,6 @@ LEI Nº 769, de 22 de agôsto de 1952. Concede subvenção à Escola Re - mingto
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 12** - E concedida a Bacola Remington da cida de de Cajazeiras, a subvenção anual de 0$ 3.600,00 (três mil e seis- centos cruzeiros), que será paga en prestações mensais de 0$ 300,00 (trezentos cruzeiros).
+**Art. 12** - E concedida a Bacola Remington da cida de de Cajazeiras, a subvenção anual de 0$ 3.600,00 (três mil e seiscentos cruzeiros), que será paga en prestações mensais de 0$ 300,00 (trezentos cruzeiros).
 
-**Art. 22** - Fica o Poder Erecutivo autorizado a a- brir, no corrente exercício, o crédito especial de igual valor para atendimento da presente Lei que entrará em vigor a partir da data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Para íba, 22 de Agosto de 1952. Ivan Bichara Sobreira PRESIDENTE Tertuliano Corrêa da Costa Brito 1° SECRETÁRIO Fernando Paulo Carrilho Milanez 2ª SECRETARIO (Publicada no "DIÁRIO DA ASSEMBLÉIA" de 26.8.52) .......
+**Art. 22** - Fica o Poder Erecutivo autorizado a abrir, no corrente exercício, o crédito especial de igual valor para atendimento da presente Lei que entrará em vigor a partir da data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Para íba, 22 de Agosto de 1952. Ivan Bichara Sobreira PRESIDENTE Tertuliano Corrêa da Costa Brito 1° SECRETÁRIO Fernando Paulo Carrilho Milanez 2ª SECRETARIO (Publicada no "DIÁRIO DA ASSEMBLÉIA" de 26.8.52) .......

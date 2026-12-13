@@ -50,7 +50,7 @@ IV - elaborar, propor normas, diretrizes e padrões técnicos para uso e ocupaç
 
 I - analisar projetos técnico-econômicos com vistas à implantação de atividades de exploração de recursos hídricos, agricultura, pecuária, agroindústrias, turismo, mineração e outras no âmbito da SUFRAMA;
 
-II - propor diretrizes, normas e padrões técnicos de apresentação, análise, acompanhamento e fiscalização de projetos técnico- econômicos, assim como de ocupação e utilização de lotes alienados no âmbito do distrito agropecuário da SUFRAMA;
+II - propor diretrizes, normas e padrões técnicos de apresentação, análise, acompanhamento e fiscalização de projetos técnico-econômicos, assim como de ocupação e utilização de lotes alienados no âmbito do distrito agropecuário da SUFRAMA;
 
 III - analisar projetos de engenharia rural e de levantamento topográfico inerentes a empreendimentos a serem instalados no distrito agropecuário mediante projeto técnico-econômico aprovado pela SUFRAMA;
 

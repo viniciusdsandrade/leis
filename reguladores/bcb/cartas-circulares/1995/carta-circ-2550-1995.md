@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002550
 
-Esclarece acerca da exclusao de opera- coes de que trata a Circular n. 2.575, de 25.05.95.
+Esclarece acerca da exclusao de operacoes de que trata a Circular n. 2.575, de 25.05.95.
 
 Esclarecemos que a exclusao de operacoes de que trata o art. 1. da Circular n. 2.575, de 25.05.95, aplica-se a partir do periodo de calculo de 22.05 a 26.05.95, cujo ajuste sera efetuado em 02.06.95.
 

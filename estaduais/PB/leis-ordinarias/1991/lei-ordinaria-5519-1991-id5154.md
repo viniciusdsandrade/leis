@@ -17,11 +17,11 @@ GOVÊRNO DA PARAÍBA
 
 LEI N.0 5.519 , de 26 de dezembro de 19 91
 
-Reconhece de Utilidade Pública e dá ou- tras providências .
+Reconhece de Utilidade Pública e dá outras providências .
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública a Fundação Educacional e Cultural de Pitimbú, com sede e foro na cida- de de Pitimbú, neste Estado.
+Art. lQ - Fica reconhecida de Utilidade Pública a Fundação Educacional e Cultural de Pitimbú, com sede e foro na cidade de Pitimbú, neste Estado.
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 

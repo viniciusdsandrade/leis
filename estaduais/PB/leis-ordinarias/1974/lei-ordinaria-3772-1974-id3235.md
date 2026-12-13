@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N° 3,772 , de 18 de de 1974 dezembro Concede Título de Cidadão Parai- bano a LEOPOLDO RODRIGUES PINHEIRO e da outras providências.
+LEI N° 3,772 , de 18 de de 1974 dezembro Concede Título de Cidadão Paraibano a LEOPOLDO RODRIGUES PINHEIRO e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

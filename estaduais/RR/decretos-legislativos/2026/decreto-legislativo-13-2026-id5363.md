@@ -19,7 +19,7 @@ DECRETOLEGISLATIVON.013/2026
 
 Concedea comendaOrgulho de Roraima aos DefensoresPúblicos do estado de Roraima e dá outras providências.
 
-A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM.al faz saberque o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promt.ligo o seguinte decreto legislativo: Art. I' Fica concedida a comenda Orgulho de Roraima, nos termos da Resolução Legislativa n' 010, de 7 de abril de 2009, aos seguintes Defensores Públic-os do Estado de Roraima, pelos relevantes serviços e contribuições prestados ao longo de su;astrajetórias em prol do desenvolvimento social, do acessoà justiça e da defesa dos direitos da população em situação de vulnerabilidade: 1 - Dr. Oleno Inácio de Matos; 1] - Dr. Wallace Rodrigues da Silvo; 111- Dr. Thaumaturgo Cezar Moreira do Nascimento;
+A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIM.al faz saberque o Plenário aprovou e eu, presidenteda Assembleia Legislativa, promt.ligo o seguinte decreto legislativo: Art. I' Fica concedida a comenda Orgulho de Roraima, nos termos da Resolução Legislativa n' 010, de 7 de abril de 2009, aos seguintes Defensores Públicos do Estado de Roraima, pelos relevantes serviços e contribuições prestados ao longo de su;astrajetórias em prol do desenvolvimento social, do acessoà justiça e da defesa dos direitos da população em situação de vulnerabilidade: 1 - Dr. Oleno Inácio de Matos; 1] - Dr. Wallace Rodrigues da Silvo; 111- Dr. Thaumaturgo Cezar Moreira do Nascimento;
 
 IV - Dr' Terezinha Muniz de Souza Cruz;
 

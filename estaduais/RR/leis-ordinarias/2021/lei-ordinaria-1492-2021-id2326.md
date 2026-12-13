@@ -73,7 +73,7 @@ V data de expedição e validade da CIV.
 
 ##### Seção l Do benefício da meia-entrada no âmbito do Estadode Roraima
 
-Art. 8' Os voluntários devidamentecadastradosno CEV terão direito ao beneficio da meia- entrada, nos mesmos termos da Lei 12.993/13, para acesso a salas de cinema, cineclubes, teatros, cspetáculos musicais e circenses e eventos educativos, esportivos, de lazer e de entretenimento,no âmbito do Estado de Roraima, promovidos por quaisquer entidades e realizados em estabelecimentos públicos ou particulares, mediante a apresentação da CTV. no momento da aquisição do ingresso e do acessoao local de realização do evento
+Art. 8' Os voluntários devidamentecadastradosno CEV terão direito ao beneficio da meia-entrada, nos mesmos termos da Lei 12.993/13, para acesso a salas de cinema, cineclubes, teatros, cspetáculos musicais e circenses e eventos educativos, esportivos, de lazer e de entretenimento,no âmbito do Estado de Roraima, promovidos por quaisquer entidades e realizados em estabelecimentos públicos ou particulares, mediante a apresentação da CTV. no momento da aquisição do ingresso e do acessoao local de realização do evento
 
 ##### Seção ll Da isenção do pagamento de taxas de inscrição em concursos públicos promovidos pela Administração Pública Estadual
 

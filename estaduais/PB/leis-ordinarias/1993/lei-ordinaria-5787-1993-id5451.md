@@ -17,11 +17,11 @@ li GOVERNO DA PARAlBA
 
 LEI N. 0 s.787 , de 03 de setembro de 1993
 
-Reconhece de Utilidade Pública a Fun- dação Beneficente dos Cultos Africa- nos, Filosóficos e Sociológicos São Jorge Guerreiro, e dá outras provi- dências.
+Reconhece de Utilidade Pública a Fundação Beneficente dos Cultos Africa- nos, Filosóficos e Sociológicos São Jorge Guerreiro, e dá outras providências.
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconhecida de utilidade pública a Fundação Beneficente dos Cultos Africanos, Filosóficos e Socioló- gicos são Jorge Guerreiro, com sede e foro na cidade de Itabaia- na-Pb.
+Art. lO - Fica reconhecida de utilidade pública a Fundação Beneficente dos Cultos Africanos, Filosóficos e Sociológicos são Jorge Guerreiro, com sede e foro na cidade de Itabaia- na-Pb.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
 

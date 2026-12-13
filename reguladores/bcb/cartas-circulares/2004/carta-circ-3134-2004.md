@@ -34,7 +34,7 @@ II - para geração do "digest" (resumo do documento) deve ser utilizado o algor
 
 III - na assinatura digital deve ser utilizado o algoritmo assimétrico RSA, com uso das respectivas chaves privadas das partes para cifragem do "digest" do documento, no padrão PKCS#1 (RFC 2313);
 
-IV - cada assinatura deve ser executada considerando o atributo "signingTime" no campo "authenticatedAttributes" da estrutu- ra "SignerInfo", refletindo a data-hora de sua efetivação, sendo que todas as assinaturas assim obtidas devem estar no mesmo nível na estrutura do PKCS#7, pela repetição do campo "SignerInfo" da estrutu- ra "SignedData", tantas vezes quantas forem o número de assinaturas digitais apostas. A data-hora de efetivação deve ser controlada pela contratante;
+IV - cada assinatura deve ser executada considerando o atributo "signingTime" no campo "authenticatedAttributes" da estrutura "SignerInfo", refletindo a data-hora de sua efetivação, sendo que todas as assinaturas assim obtidas devem estar no mesmo nível na estrutura do PKCS#7, pela repetição do campo "SignerInfo" da estrutura "SignedData", tantas vezes quantas forem o número de assinaturas digitais apostas. A data-hora de efetivação deve ser controlada pela contratante;
 
 V - o pacote PKCS#7 resultante, contendo o contrato de câmbio, as assinaturas digitais geradas e os respectivos certificados digitais utilizados, deve ser armazenado em claro, conforme definido no inciso I, pelo prazo que a regulamentação cambial determinar, sendo opcional o armazenamento dos certificados digitais das Autoridades Certificadoras participantes da cadeia de confiança, bem como das respectivas Listas de Certificados Revogados (LCRs);
 

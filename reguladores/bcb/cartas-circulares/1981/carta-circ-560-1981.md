@@ -24,7 +24,7 @@ b) cronograma de reembolso: em 6 (seis) prestações iguais e sucessivas, após 
 
 c) estoque; o mutuário obriga-se a manter, durante a carência, estoque igual ao volume adquirido, efetuando, no prazo de 30 (trinta) dias, a reposição das partidas consumidas pelo rebanho;
 
-d) plano ou projeto: será dispensável a apresentação, bastando a entrega de orça- mento subscrito por técnico habilitado:
+d) plano ou projeto: será dispensável a apresentação, bastando a entrega de orçamento subscrito por técnico habilitado:
 
 e) fiscalização: o agente financeiro se obriga a fiscalizar o empreendimento, vistoriando o milho estocado e acompanhando o fluxo de consumo, de conformidade com as projeções estabelecidas. D.O.U. 25.02.81 Brasília (DF), 20 de fevereiro de 1981 DEPARTAMENTO DO CRÉDITO RURAL Francisco S. de Paula Pessoa — CHEFE Substituto
 

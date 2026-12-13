@@ -81,7 +81,7 @@ IV - dois representantes do Ministério do Desenvolvimento e Assistência Social
 
 **§ 3º** Os membros do grupo de trabalho reunir-se-ão, em regra, presencialmente, sem prejuízo de, em caso de identificação de representante em atividade fora de Brasília, realizarem reunião com auxílio de recurso de videoconferência.
 
-**§ 4º** O Ministério da Saúde exercerá a secretaria-executiva e prestará o apoio técnico- administrativo necessário ao grupo de trabalho.
+**§ 4º** O Ministério da Saúde exercerá a secretaria-executiva e prestará o apoio técnico-administrativo necessário ao grupo de trabalho.
 
 **§ 5º** Na reunião de instalação do grupo de trabalho deverá ser definida a metodologia a ser seguida.
 

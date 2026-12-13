@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa apr
 
 **Art. 2o** - É concedido o Abono de Incentivo aos profissionais do Magistério do Ensino Fundamental do Estado de Roraima, cujo valor, fórmula de cálculo e descrição serão regulamentados por Decreto do Poder Executivo.
 
-Art 3o - Integram o Magistério do Ensino Fundamental, para os fins do disposto nesta Lei, os profissionais lotados em Unidades Escolares, no exercício efetivo da docência, e aqueles que estiverem no efetivo desempenho das funções de direção, vice- direção, supervisão escolar, coordenação de ensino, orientação educacional e assistência de alunos, desde que ocupem cargos criados por lei e que atuem no suporte^técnico- pedagógico direto, na área do Ensino Fundamental.
+Art 3o - Integram o Magistério do Ensino Fundamental, para os fins do disposto nesta Lei, os profissionais lotados em Unidades Escolares, no exercício efetivo da docência, e aqueles que estiverem no efetivo desempenho das funções de direção, vice-direção, supervisão escolar, coordenação de ensino, orientação educacional e assistência de alunos, desde que ocupem cargos criados por lei e que atuem no suporte^técnico-pedagógico direto, na área do Ensino Fundamental.
 
 '& «\*\*•
 

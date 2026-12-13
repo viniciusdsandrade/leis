@@ -59,7 +59,7 @@ COMBUSTÃO Cinzas, máx % massa 0,020 0,020 0,020 0,020 D 482 RCR, nos 10% finai
 
 CONTAMINANTES Água e sedimentos % vol. 0,05 0,05 0,05 0,05 D 1796
 
-(1) Todos os limites especificados são valores absolutos de acordo com a norma ASTM E-29 (2) Conforme tabela II (3) No caso das refinarias brasileiras que não possuam motor CFR, é dispensada a de- terminação do número de cetano. Entretanto o óleo Diesel deverá ter número de cetano assegurado conforme especificações.
+(1) Todos os limites especificados são valores absolutos de acordo com a norma ASTM E-29 (2) Conforme tabela II (3) No caso das refinarias brasileiras que não possuam motor CFR, é dispensada a determinação do número de cetano. Entretanto o óleo Diesel deverá ter número de cetano assegurado conforme especificações.
 
 ANEXO B
 

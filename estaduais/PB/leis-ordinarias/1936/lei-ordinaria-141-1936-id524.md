@@ -21,7 +21,7 @@ LEI N. 141 Dispõe sobre a Sub-Prefeltura de Cabedello. A Assembica Legislativa 
 
 Art. 2.i - Esse districto Capital. na forma da lei n." 676, de 20 de novembro de 1928.
 
-**Art. 3.°** - Para todos os effeitos de ordem administrativa e legisla- tiva fica o districto de Cabedello dependente da Prefcitura Municipal da Capital.
+**Art. 3.°** - Para todos os effeitos de ordem administrativa e legislativa fica o districto de Cabedello dependente da Prefcitura Municipal da Capital.
 
 **Art. 4.º** - Será da competencia do sub-prefeito a nomeação e exo- heração dos funcionarios do distrieto.
 

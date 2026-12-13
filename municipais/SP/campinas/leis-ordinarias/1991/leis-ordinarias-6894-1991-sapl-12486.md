@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/12486"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/12486/12486_texto_integral.pdf"
 sha256_fonte: "4529d7c24e523049b47e06db6971efe222b3102f8d94610e19541cdc38b0d3b8"
-sha256_texto: "d9ffb235d1605e851e313a6289eb45d187759e00c138da3a566b6cacb7616c62"
+sha256_texto: "416b35ad4547ac3f7cbce83e8c53759af52a707d3224f7db54c9c4b0b81afe57"
 baixado_em: "2026-10-30"
 ---
 
@@ -901,7 +901,7 @@ Títulos cífica conforme legislação em Vigor e no mínimo 2 anos de efetivo e
 
 -Diretor Acesso por Concurso Licenciatura Plena em Peda- Educacional Interno de Provas e gogia com habilitação espe-
 
-Títulos cífica conforme legislação em Vigor e no mínimo 2 anos de efetivo exercício no cargo de Vice-Diretor ou Orientador Pedagógico no Magistério Público Municipal de Campi- nas ou ser titular de cargo de Coordenador Pedagógico. -Supervisor Acesso por Concurso Licenciatura Plena em Pe- Educacional Interno de Provas e dagogia com habilitação es-
+Títulos cífica conforme legislação em Vigor e no mínimo 2 anos de efetivo exercício no cargo de Vice-Diretor ou Orientador Pedagógico no Magistério Público Municipal de Campinas ou ser titular de cargo de Coordenador Pedagógico. -Supervisor Acesso por Concurso Licenciatura Plena em Pe- Educacional Interno de Provas e dagogia com habilitação es-
 
 Títulos pecífica conforme legislação em vigor e no mínimo 2 anos de efetivo exercício no cargo de Coordenador Pedagógico ou de Diretor Educacional no
 

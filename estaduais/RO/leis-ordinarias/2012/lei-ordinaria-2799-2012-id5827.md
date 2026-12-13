@@ -299,7 +299,7 @@ XI - quadro de detalhamento de dotações na forma do artigo 5° desta Lei.
 
 **§ 3º.** A Comissão permanente de Deputados prevista no § 1°, do artigo 135 da Constituição Estadual, terá acesso a todos os dados utilizados na elaboração da proposta orçamentária.
 
-**Art. 9°.** A modalidade de aplicação destina-se a indicar se os recursos serão aplicados diretamente pela unidade detentora do crédito orçamentário, ou transferidos, ainda que na forma de descentralização, a outras esferas de governo, órgãos ou entidades, de acordo com a especificação estabelecida observando- se, no mínimo, o seguinte detalhamento: 1 - transferências à União - 20;
+**Art. 9°.** A modalidade de aplicação destina-se a indicar se os recursos serão aplicados diretamente pela unidade detentora do crédito orçamentário, ou transferidos, ainda que na forma de descentralização, a outras esferas de governo, órgãos ou entidades, de acordo com a especificação estabelecida observando-se, no mínimo, o seguinte detalhamento: 1 - transferências à União - 20;
 
 II - transferências a Municípios - 40;
 
@@ -571,7 +571,7 @@ Lei Orçamentária de 2013, o cronograma anual de cotas mensais e bimestrais de 
 
 **Art. 41.** São vedados quaisquer procedimentos pelos ordenadores de despesa que viabilizem a execução de despesas sem comprovada e suficiente disponibilidade de dotação orçamentária.
 
-**Parágrafo único.** A contabilidade registrará os atos e fatos relativos à gestão orçamentário- financeira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
+**Parágrafo único.** A contabilidade registrará os atos e fatos relativos à gestão orçamentário-financeira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
 
 **Art. 42.** Para fins de apreciação da proposta orçamentária, do acompanhamento e da fiscalização orçamentária a que se refere o artigo 135, § 1º da Constituição Estadual, será assegurado à comissão responsável, o acesso irrestrito ao Sistema de Administração Financeira dos Estados e Municípios -
 

@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 628 de 29 de novembro de 1951 abre, pela Secretaria das de credito especial finanças, @$ 240.950,00, para fins que esps cifica.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei :
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
 Art. 1ª - É aberto, pela Secretaría das Finanças, o crédito especial de @$ 240.950,00 (duzentos e qua renta mil, novecentos e cinquenta cruzeiros), destinado a au x1l1ar a Faculdade de Medicina da Paraíba, na compra de 1mó- veis e utensílios para sua instalação.
 

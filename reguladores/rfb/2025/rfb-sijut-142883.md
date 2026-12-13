@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142883
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142883/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142883"
-sha256_texto: "1680fa39da282cef38280c0a8c3878d57c1276c53e0f8b9364efab0023befc12"
+sha256_texto: "0b908a6855974ce56c6be7cd0ea0eade11ca3748782d279168e02570a2bf6ad0"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 6, de 10 de fevereiro de 2025
@@ -35,7 +35,7 @@ CNPJ/CPF
 
 Assunto: Simples Nacional
 
-O ingresso de diretor de sociedade anônima no quadro societário da pessoa jurídica veda a sua adesão ao Simples Nacional, desde que, no ano- calendário imediatamente anterior ou no ano-calendário em curso, a receita
+O ingresso de diretor de sociedade anônima no quadro societário da pessoa jurídica veda a sua adesão ao Simples Nacional, desde que, no ano-calendário imediatamente anterior ou no ano-calendário em curso, a receita
 
 bruta global seja superior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) no mercado interno ou superior ao mesmo limite em exportação para o exterior. Dispositivos Legais: Lei nº 6.404, de 1976, art. 138, caput e § 1º; Lei Complementar nº 123, de 2006, art. 3º, inciso II, § 4º, inciso V; Resolução CGSN nº 140, de 2018, art. 15, incisos I e VI.
 
@@ -75,7 +75,7 @@ V - cujo sócio ou titular seja administrador ou equiparado de outra pessoa jur�
 
 **Art. 15.** Não poderá recolher os tributos pelo Simples Nacional a pessoa jurídica ou entidade equiparada: (Lei Complementar nº 123, de 2006, art. 17, caput)
 
-I - que tenha auferido, no ano-calendário imediatamente anterior ou no ano- calendário em curso, receita bruta superior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) no mercado interno ou superior ao mesmo limite em exportação para o exterior, observado o disposto no art. 3º; (Lei Complementar nº 123, de 2006, art. 3º, inciso II e §§ 2º, 9º, 9º-A, 10, 12 e 14) (...)
+I - que tenha auferido, no ano-calendário imediatamente anterior ou no ano-calendário em curso, receita bruta superior a R$ 4.800.000,00 (quatro milhões e oitocentos mil reais) no mercado interno ou superior ao mesmo limite em exportação para o exterior, observado o disposto no art. 3º; (Lei Complementar nº 123, de 2006, art. 3º, inciso II e §§ 2º, 9º, 9º-A, 10, 12 e 14) (...)
 
 VI - cujo sócio ou titular exerça cargo de administrador ou equivalente em outra pessoa jurídica com fins lucrativos, desde que a receita bruta global ultrapasse um dos limites máximos de que trata o inciso I do caput; (Lei Complementar nº 123, de 2006, art. 3º, § 4º, inciso V, § 14) (...)
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/39821"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1907/39821/39821_texto_integral.pdf"
 sha256_fonte: "5540349383db3c44494f1cdd872e460b5daa7344533433fb4f74281acf981918"
-sha256_texto: "e945cf19939421514c9193b6373030f718c94ebd1af2c8465918674ab87c84dc"
+sha256_texto: "062529281ba4f12b55566a675a6b68d338cf2d4a6608636eeaa661e0f2a59697"
 baixado_em: "2026-10-30"
 ---
 
@@ -19,13 +19,13 @@ baixado_em: "2026-10-30"
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 56 - - 57 - a diminuição do preço maximo em vigor; si não hou- ver accordo a esse respeito, recorrer-se-á ao arbitra- ORÇAMENTO MUNIGIPAL mento por meio de 2 peritos, um nomeado pela Pre- feitura, outro pelo concessionario e um terceiro desem- O doutor Francisco de Araujo Mascarenhas, Intendente Mu- patador, em accordo mutuo entre as partes. nicipal de Campinas, ete. 20. "-Os concessionarios serão obrigados a manter á sua custa as installações necessarias a todos os en- Faço saber que a Camara decretou e eu promulgo a saios photometricos e todas as verificações que a Pre- seguinte feitura julgar conveniente effectuar.
+- 56 - - 57 - a diminuição do preço maximo em vigor; si não houver accordo a esse respeito, recorrer-se-á ao arbitra- ORÇAMENTO MUNIGIPAL mento por meio de 2 peritos, um nomeado pela Prefeitura, outro pelo concessionario e um terceiro desem- O doutor Francisco de Araujo Mascarenhas, Intendente Mu- patador, em accordo mutuo entre as partes. nicipal de Campinas, ete. 20. "-Os concessionarios serão obrigados a manter á sua custa as installações necessarias a todos os en- Faço saber que a Camara decretou e eu promulgo a saios photometricos e todas as verificações que a Pre- seguinte feitura julgar conveniente effectuar.
 
-LEI N. 125 21 .'—Nos casos de urgencia, para evitar interru- pções no serviço, as obras de reparação poderão ser (Orça a receita e fixa a despeza para o exercicio de 1908) encetalas sem prévio aviso á municipalidade, do, no entretanto, ser feita prompta communicação a CAPITULO I Prefeitura por intermedio do respectivo fiscal desse Da despeza 22. '—Os concessionarios poderão recusar ligação
+LEI N. 125 21 .'—Nos casos de urgencia, para evitar interrupções no serviço, as obras de reparação poderão ser (Orça a receita e fixa a despeza para o exercicio de 1908) encetalas sem prévio aviso á municipalidade, do, no entretanto, ser feita prompta communicação a CAPITULO I Prefeitura por intermedio do respectivo fiscal desse Da despeza 22. '—Os concessionarios poderão recusar ligação
 
 **Art. 1.º-A** despeza ordinaria com os serviços munici- ás installações particulares que não preencherem as exercicio de 1908, fica fixada na importancia de rs. paes, 1.050:000,5000. condições technicas necessarias, assistindo porém aos
 
-Art. 2°-Por conta da quantia constante do interessados o direito de recurso para o executivo art. ante- cedente, fica o poder executivo municipal municipal. autorisado a des- pender com os serviços a cargo das repartições e outros, as 23. "-Os concessionarios terão o direito de cortar verbas seguintes : a ligação aos consumidores que abusarem do forneci- mento que lhes fôr feito.
+Art. 2°-Por conta da quantia constante do interessados o direito de recurso para o executivo art. antecedente, fica o poder executivo municipal municipal. autorisado a despender com os serviços a cargo das repartições e outros, as 23. "-Os concessionarios terão o direito de cortar verbas seguintes : a ligação aos consumidores que abusarem do fornecimento que lhes fôr feito.
 
 § 1.º—Secretaria da Camara 24. "—Os concessionarios entrarão
 
@@ -45,7 +45,7 @@ c) Ao ex-porteiro do matadouro Joaquim de Arruda. 6008000 O Secretario,
 
 d) Ao ex-jardineiro Bernardino LEOPOLDO AMARAL. 6006000
 
-e) Ao ex-lançador Virgilio Bit- tencourt. 1:7008000 6:055,8340
+e) Ao ex-lançador Virgilio Bittencourt. 1:7008000 6:055,8340
 
 § 10—Thesouraria
 
@@ -205,5 +205,5 @@ escripturario 3:600฿000 » » » 1:920$000 - 1 professor de aula nocturna . 2 
 
 adjunto 17:400,5000 5:000,8000 Tres cobradores com porcenta- 960$000
 
-8:640$000 porteiro gem fixa de 8 por cento ESCOLA FERREIRA PENTEADO sobre a arrecadação que effectuarem, sem outro or- 3:000$000 1 professora denado ou vencimento. 1 adjunta 1:8008000 O lançador de impostos terá, 8408000 1 zeladora . 5:6406000 do ordenado, além uma REGULADORES PUBLICOS gratificação de 400$000 an- nuaes, que lhe será entre- 600$000 1 zelador profissional • • duas prestações, gue em MERCADO uma depois do lançamento do imposto predial e outra 1 fiscal do mercado 2:4008000 no fim do exercicio finan- ceiro.
+8:640$000 porteiro gem fixa de 8 por cento ESCOLA FERREIRA PENTEADO sobre a arrecadação que effectuarem, sem outro or- 3:000$000 1 professora denado ou vencimento. 1 adjunta 1:8008000 O lançador de impostos terá, 8408000 1 zeladora . 5:6406000 do ordenado, além uma REGULADORES PUBLICOS gratificação de 400$000 annuaes, que lhe será entre- 600$000 1 zelador profissional • • duas prestações, gue em MERCADO uma depois do lançamento do imposto predial e outra 1 fiscal do mercado 2:4008000 no fim do exercicio financeiro.
 

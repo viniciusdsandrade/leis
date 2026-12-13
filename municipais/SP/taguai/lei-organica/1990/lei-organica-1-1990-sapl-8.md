@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.taguai.sp.leg.br/norma/8"
 fonte_texto: "https://sapl.taguai.sp.leg.br/media/sapl/public/normajuridica/1990/8/lei_organica_de_taguai.pdf"
 sha256_fonte: "27157191f563e3ca3bcc5b704f16a0872f80293baf01c6bff87af90f123cd68b"
-sha256_texto: "7f22c313486c7779f70f835d87672e0acb237f5142690758cfab9ea659349ad0"
+sha256_texto: "deda1fccfaf738cadd78464c9d307dc816784c381aee4dd31c90d5eeaa19050f"
 baixado_em: "2026-10-15"
 ---
 
@@ -279,7 +279,7 @@ XXIX - dispor sobre os serviços funerários e de cemitérios;
 
 XXX - regulamentar, licenciar, permitir, autorizar e fiscalizar a afixação de cartazes e anúncios, bem como a utilização de quaisquer outros meios de publicidade e propaganda, nos locais sujeitos ao poder de polícia municipal;
 
-XXXI - prestar assistência nas emergências médico-hospitalares de pronto- socorro, por seus próprios serviços ou mediante convênio com instituição especializada;
+XXXI - prestar assistência nas emergências médico-hospitalares de pronto-socorro, por seus próprios serviços ou mediante convênio com instituição especializada;
 
 XXXII- organizar e manter os serviços de fiscalização necessários ao exercício do seu poder de polícia administrativa;
 
@@ -575,7 +575,7 @@ Parágrafo Único: No Regimento Interno da Câmara, para todas as deliberações
 
 **Art. 29.** Por deliberação da maioria de seus membros, a Câmara poderá convocar Secretário Municipal ou Diretor equivalente para, pessoalmente, prestar informações acerca de assuntos previamente estabelecidos.
 
-**Parágrafo único.** A falta de comparecimento do Secretário Municipal ou Diretor equivalente, sem justificativa razoável, será considera do desacato à Câmara, e, se o Secretário ou Diretor for Vereador licenciado, o não- comparecimento nas condições mencionadas caracterizará procedimento incompatível com a dignidade da Câmara, para instauração do respectivo processo, na forma da lei federal, e conseqüente cassação do mandato.
+**Parágrafo único.** A falta de comparecimento do Secretário Municipal ou Diretor equivalente, sem justificativa razoável, será considera do desacato à Câmara, e, se o Secretário ou Diretor for Vereador licenciado, o não-comparecimento nas condições mencionadas caracterizará procedimento incompatível com a dignidade da Câmara, para instauração do respectivo processo, na forma da lei federal, e conseqüente cassação do mandato.
 
 **Art. 30.** 0 Secretário Municipal ou Diretor equivalente, a seu pedido, poderá comparecer perante o Plenário ou qualquer comissão da Câmara para expor assunto e discutir projeto de lei ou qualquer ato normativo relacionado com o seu serviço administrativo.
 
@@ -895,7 +895,7 @@ Art. 48- O Prefeito poderá solicitar urgência para apreciação de projetos de
 
 § 4.º: apreciação do veto pelo plenário da Câmara será dentro de 30 (trinta) dias, a contar do seu recebimento, em uma só discussão e votação, com parecer ou sem ele, considerando-se rejeitado pelo voto da maioria absoluta dos Vereadores em votação aberta. \*Parágrafo alterado pela Emenda a Lei Orgânica n.º 04/2001 de 04 de setembro de 2001.
 
-Texto revogado (§ 4.º- apreciação do veto pelo plenário da Câmara será, dentro de 30 (trinta) dias a contar do seu recebimento, em uma só discussão e votação, com parecer ou sem ele, considerando- se rejeitado pelo voto da maioria absoluta dos Vereadores, em escrutínio secreto.)
+Texto revogado (§ 4.º- apreciação do veto pelo plenário da Câmara será, dentro de 30 (trinta) dias a contar do seu recebimento, em uma só discussão e votação, com parecer ou sem ele, considerando-se rejeitado pelo voto da maioria absoluta dos Vereadores, em escrutínio secreto.)
 
 § 5.º- Rejeitado o veto, será o projeto enviado ao Prefeito para a promulgação.
 
@@ -955,7 +955,7 @@ Do Prefeito e do Vice-Prefeito
 
 **Art. 56.** 0 Poder Executivo Municipal é exercido pelo Prefeito, auxiliado pelos Secretários Municipais ou Diretores equivalentes.
 
-**Parágrafo único.** Aplica- se à elegibilidade para Prefeito e Vice-Prefeito o disposto no § 1.º do art. 15 desta Lei Orgânica e a idade mínima de vinte e um anos.
+**Parágrafo único.** Aplica-se à elegibilidade para Prefeito e Vice-Prefeito o disposto no § 1.º do art. 15 desta Lei Orgânica e a idade mínima de vinte e um anos.
 
 **Art. 57.** A eleição do Prefeito e do Vice-Prefeito realizar-se-á simultaneamente, nos termos estabelecidos no art. 29, incisos I e II da Constituição Federal.
 
@@ -1093,7 +1093,7 @@ Da Perda e Extinção do Mandato
 
 **Art. 72.** São infrações político-administrativas do Prefeito as previstas em lei federal.
 
-**Parágrafo único.** 0 Prefeito será julgado, pela prática de infrações político- administrativas, perante a Câmara.
+**Parágrafo único.** 0 Prefeito será julgado, pela prática de infrações político-administrativas, perante a Câmara.
 
 **Art. 73.** Será declarado vago, pela Câmara Municipal, o cargo de Prefeito quando:
 
@@ -1507,7 +1507,7 @@ IV - os prazos para o seu início e conclusão, acompanhados da respectiva justi
 
 § 4.º: As concorrências para a concessão de serviço público deverão ser precedidas de ampla publicidade, em jornais e rádios locais, inclusive em órgãos da imprensa da capital do Estado, mediante edital ou comunicado resumido.
 
-**Art. 110.** As tarifas dos serviços deverão ser fixadas pelo Executivo, tendo- se em vista ajusta remuneração.
+**Art. 110.** As tarifas dos serviços deverão ser fixadas pelo Executivo, tendo-se em vista ajusta remuneração.
 
 **Art. 111.** Nos serviços, obras e concessões do Município, bem como nas compras e alienações, será adotada a licitação, nos termos da lei.
 
@@ -1751,7 +1751,7 @@ Parágrafo único: Compete ao Município suplementar, se necessário, a legisla�
 
 **Art. 151.** O Município cuidará do desenvolvimento das obras e serviços relativos ao saneamento e urbanismo, com a assistência da União e do Estado, sob condições estabelecidas na lei complementar federal.
 
-**Art. 152.** Os estabelecimentos comerciais e industriais que produzam, comercializem ou reciclem pneus, recipientes plásticos, garrafas, vidros, vasos, ferro- velho, material de construção e outros recipientes que possam acumular água e se tornarem criadouros de Aedes aegypti e Aedes albopictus, são obrigados a mantê-los em locais cobertos contra chuva.
+**Art. 152.** Os estabelecimentos comerciais e industriais que produzam, comercializem ou reciclem pneus, recipientes plásticos, garrafas, vidros, vasos, ferro-velho, material de construção e outros recipientes que possam acumular água e se tornarem criadouros de Aedes aegypti e Aedes albopictus, são obrigados a mantê-los em locais cobertos contra chuva.
 
 § 1º: Constitui infração sanitária, com penalidade previstas em lei complementar, o não cumprimento do caput deste artigo ou o encontro de larvas dos referidos insetos nos estabelecimentos citados.
 

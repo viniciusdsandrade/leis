@@ -23,7 +23,7 @@ Art. IO - Fica o Poder Executivo autorizado a abrir Crédí to Especial à Lei O
 
 **Art. 20** - Os recursos necessários ao atendimento do crédi to autorizado no artigo anterior decorrerão da anulação parcial da dota ção indicada no anexo II, de conformidade com o previsto no art. 43, in ciso III, da Lei no 4.320, de 17.03.64.
 
-Art. 3Q - Esta Lei entrará em vigor na data de sua publi- cação.
+Art. 3Q - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. 4Q - Revogam-se as disposições em contrário
 

@@ -33,7 +33,7 @@ CAPÍTILO I Das Disposições Preliminares
 
 Art. 1" São estabelecidas, em cumprimento ao disposto !lO art. 166, § 2°, da Constituição Estadual, e na Lei Complementar Federal n° 101, de 04 de maio de 2000, as diretrizes orçamentárias do Estado para o exercício financeiro de 2013, compreendendo:
 
-I - as prioridades e metas da Administ-ração PClblica Estadual; TI - a estrutura e a organização dos orçamentos; lU ' - as diretri zes gerais as orientações e os critérios para a elaboração e a execução dos orçamentos do Estado e suas alterações; TV - as disposições sobre alterações na legislação tributália;
+I - as prioridades e metas da Administração PClblica Estadual; TI - a estrutura e a organização dos orçamentos; lU ' - as diretri zes gerais as orientações e os critérios para a elaboração e a execução dos orçamentos do Estado e suas alterações; TV - as disposições sobre alterações na legislação tributália;
 
 V - as disposições relativas ús despesas do Estado com pessoal e encargos SOCiaiS;
 

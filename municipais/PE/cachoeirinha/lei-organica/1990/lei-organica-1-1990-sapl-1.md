@@ -11,13 +11,13 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cachoeirinha.pe.leg.br/norma/1"
 fonte_texto: "https://sapl.cachoeirinha.pe.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica.pdf"
 sha256_fonte: "fb0a911f575844a02b8f7494e0851cc2d681e85240e2794491abb027de1ff7f7"
-sha256_texto: "95b0203017034b83a467c2736fb160c8bcbdbc77bcdb67fba06ad4584e8cc426"
+sha256_texto: "99edd2eb559115f926be30ead05858323ee2aa80e6bece5c09cb144f7821dd02"
 baixado_em: "2026-10-15"
 ---
 
 # Lei Orgânica Municipal-GABPRES nº 1, de 05 de abril de 1990
 
-\. CASA VEREADOR CíCERO CINTRA , .J Pur-'" ente •..• Kennedy, 126 . Cachoe-irinha - PE
+\. CASA VEREADOR CíCERO CINTRA , .J Pur-'" ente •..• Kennedy, 126 . Cachoeirinha - PE
 
 S U M Á R I O
 
@@ -123,13 +123,13 @@ Capí tulo VII - Da Administração dos Bens Patr imoniais ... .................
 
 ##### Seção I Disposições Gerais ..... (art. 139 a 144) 53
 
-Seção 11 Da Cooperação das Associações do Planeja- mento Municipal (art. 145 a 147) 55
+Seção 11 Da Cooperação das Associações do Planejamento Municipal (art. 145 a 147) 55
 
 #### capítulo X - Das Políticas Municipais .............................. 55
 
 ##### Seção I - Da política de Saúde 48 a 156) (art. ·1 55
 
-Seção 11 - Da Política Educacional, Cultural e Des- portiva .......•........ (art. 157 a 183) 58
+Seção 11 - Da Política Educacional, Cultural e Desportiva .......•........ (art. 157 a 183) 58
 
 Seção 111 - Da Política de Assistência e Previdência Social ................................. (art. 184 e 185) 62
 
@@ -155,7 +155,7 @@ r CACHOEIRINHA - PERNAMBUCO
 
 P R E Â M B U L O
 
-Sob a proteção de Deus, nos representantes do povo cachoeirinhense, reunidos em Comissão Especial Constituinte, p~ ra dotar o Município de Cachoeirinha de sua Carta Magna, dentro de um Estado Democrático, objetivando assegurar o exercício dos direitos sociais e individuais, a liberdade, a segurança, o bem- estar, o desenvolvimento, a igualdade e a justiça como valores' supremos de uma comunidade fraterna e sem preconceitos, baseada' ~a paz social, no progresso e no respeito à pessoa humana, nort~ ados pelo que diz o arte 19 da Declaração Universal dos Direitos Humanos, de que "Todos os homens nascem livres e iguais em dign~ ade e direitos. são dotados de razão e consciência e devem agir em relação uns aos outros com espírito de fraternidade." PROMUL-. ~AMOS a seguinte LEI ORGÂNICA MUNICIPAL DE CACHOEIRINHA, ESTADO !)E PERJAMBUCO.
+Sob a proteção de Deus, nos representantes do povo cachoeirinhense, reunidos em Comissão Especial Constituinte, p~ ra dotar o Município de Cachoeirinha de sua Carta Magna, dentro de um Estado Democrático, objetivando assegurar o exercício dos direitos sociais e individuais, a liberdade, a segurança, o bem-estar, o desenvolvimento, a igualdade e a justiça como valores' supremos de uma comunidade fraterna e sem preconceitos, baseada' ~a paz social, no progresso e no respeito à pessoa humana, nort~ ados pelo que diz o arte 19 da Declaração Universal dos Direitos Humanos, de que "Todos os homens nascem livres e iguais em dign~ ade e direitos. são dotados de razão e consciência e devem agir em relação uns aos outros com espírito de fraternidade." PROMUL-. ~AMOS a seguinte LEI ORGÂNICA MUNICIPAL DE CACHOEIRINHA, ESTADO !)E PERJAMBUCO.
 
 - 01 -
 
@@ -173,7 +173,7 @@ Das Disposições Permanentes
 
 Dos Princípios Fundamentais
 
-**Art. 19** - O Município de Cachoeirinha, criado pela Lei Estadu al n9 3.309, de 17 de dezembro de 1958, e uma das unidades do terri- tório do Estado de Pernambuco, com quem mantém união indissolúvel juntamente com a República Federativa do Brasil, constituído dentro do estado democrático de direto, em esfera de governo local, tendo como objetivo, na circunscrição de sua área territorial e competenc~ ali o seu desenvolvimento com a construção de uma comunidade livre , justa e solidária, fundamentada na autonomia que lhe confere o art. 18 da Constituição Federal, bem como nos fundamentos atinentes a so berania, cidadania, a dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político r nos moldes do que está exarado nos incisos I a V do artigo 19 da Constituição Fede ralo
+**Art. 19** - O Município de Cachoeirinha, criado pela Lei Estadu al n9 3.309, de 17 de dezembro de 1958, e uma das unidades do território do Estado de Pernambuco, com quem mantém união indissolúvel juntamente com a República Federativa do Brasil, constituído dentro do estado democrático de direto, em esfera de governo local, tendo como objetivo, na circunscrição de sua área territorial e competenc~ ali o seu desenvolvimento com a construção de uma comunidade livre , justa e solidária, fundamentada na autonomia que lhe confere o art. 18 da Constituição Federal, bem como nos fundamentos atinentes a so berania, cidadania, a dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político r nos moldes do que está exarado nos incisos I a V do artigo 19 da Constituição Fede ralo
 
 **§ 19** - O Município de Cachoeirinha exercerá o seu poder por decisão dos munícipes, pelos seus legítimos representantes eleitos ' diretamente, nos termos desta Lei Orgânica, da Constituição do Esta do de pernarnbuco e da Constituição Federal.
 
@@ -283,7 +283,7 @@ XV - realizar programas de alfabetização;
 
 XVI- realizar atividades de defesa civil, inclusive a de com aLe a incêndios e prevenção de acidentes naturais e coordenação com a nião e o Estado;
 
-XVII- promover, no que couber, adequado ordenamento territo- rial, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano;
+XVII- promover, no que couber, adequado ordenamento territorial, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano;
 
 XVIII- elaborar e executar o plano diretor;
 
@@ -313,9 +313,9 @@ XXII- regulamentar a utilização de vias e logradouros públi- c Si
 
 XXIII- conceder licença para:
 
-a) localização, instalação e funcionamento de estabelecimen- tos industriais, comerciais e de serviços;
+a) localização, instalação e funcionamento de estabelecimentos industriais, comerciais e de serviços;
 
-b) afixação de cartazes, letreiros, anúncios, faixas, emble- mas e utilização de alto-falantes para fins de publicidade e prop~ ganda;
+b) afixação de cartazes, letreiros, anúncios, faixas, emblemas e utilização de alto-falantes para fins de publicidade e prop~ ganda;
 
 - 06 -
 
@@ -359,7 +359,7 @@ SEÇÃO 11
 
 DA POSSE
 
-**Art. 16** - A Câmara Municipal reunir-se-á em sessao prepara- tória, a partir de 19 de janeiro do primeiro ano da legislatura, p~ ra a posse de seus membros.
+**Art. 16** - A Câmara Municipal reunir-se-á em sessao preparatória, a partir de 19 de janeiro do primeiro ano da legislatura, p~ ra a posse de seus membros.
 
 **§ 19** - Sob a presidência do vereador mais votado entre os presentes, os demais vereadores prestarão compromisso e tomarão po~ se, cabendo ao Presidente prestar o seguinte compromisso:
 
@@ -371,7 +371,7 @@ DA POSSE
 
 **§ 39** - O Vereador que nao tomar posse na sessão prevista este artigo, deverá fazê-lo no prazo de quinze (15) dias, salvo mo tivo justo e aceito pela Câmara Municipal.
 
-**§ 49** - No ato da posse, os Vereadores deverão desincompati- bilizar-se e fazer declaração de seus bens, repetida quando do tér mino do mandato, sendo ambas transcritas em livro próprio, resumi 'as em ata e divulgadas para o conhecimento público.
+**§ 49** - No ato da posse, os Vereadores deverão desincompatibilizar-se e fazer declaração de seus bens, repetida quando do tér mino do mandato, sendo ambas transcritas em livro próprio, resumi 'as em ata e divulgadas para o conhecimento público.
 
 SEÇÃO 111 DAS ATRIBUIÇÕES DA CÃMARA MUNICIPAL
 
@@ -437,15 +437,15 @@ XVI - delimitar o perímetro urbano;
 
 XVII- organizaçao e prestação de serviços públicos.
 
-**Art. 18** - Compete à câmara Municipal, privativamente, en tre outras, as seguintes atribuições: I eleger sua Mesa Diretora, bem como destruí-Ia na for 3a desta Lei Orgânica e do Regimento Interno; 11 - elaborar e votar o seu Regimento Interno; 111 - fixar a remuneração do Prefeito, do Vice-Prefeito e dos Vereadores, observando-se o disposto no inciso V do artigo 29 da Constituição Federal e o estabelecido nesta Lei Orgânica. IV - exercer, com auxílio do Tribunal de Contas ou órgão' estadual competente, a fiscalização financeira, orçamentária, ope- racional e patrimonial do Município;
+**Art. 18** - Compete à câmara Municipal, privativamente, en tre outras, as seguintes atribuições: I eleger sua Mesa Diretora, bem como destruí-Ia na for 3a desta Lei Orgânica e do Regimento Interno; 11 - elaborar e votar o seu Regimento Interno; 111 - fixar a remuneração do Prefeito, do Vice-Prefeito e dos Vereadores, observando-se o disposto no inciso V do artigo 29 da Constituição Federal e o estabelecido nesta Lei Orgânica. IV - exercer, com auxílio do Tribunal de Contas ou órgão' estadual competente, a fiscalização financeira, orçamentária, operacional e patrimonial do Município;
 
 CASA VEREADOR CÍCERO (~INTRA
 
 P raça Presidente Kennedy, 126 Cacho e ir in ha - PE
 
-v - julgar as contas anuais do Município e apreciar os re- latórios sobre a execução dos planos de Governo;
+v - julgar as contas anuais do Município e apreciar os relatórios sobre a execução dos planos de Governo;
 
-VI - sustar os atos normativos do Poder Executivo que exor- bitem o poder regulamentar ou dos limites de delegação legislativa;
+VI - sustar os atos normativos do Poder Executivo que exorbitem o poder regulamentar ou dos limites de delegação legislativa;
 
 VII- dispor sobre sua organização, funcionamento, polícia,1 cria\_ão, transformação ou extinção de cargos, empregos e funções de se's serviços e fixação da respectiva remuneração, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias;
 
@@ -503,13 +503,13 @@ CASA VEREADOR CÍCERO CINTRA
 
 Praça Preaiden te Kennedy, 126 Cachot'irinha - PE
 
-**§ 49** - A anexaçao da segunda via, de que trata o inciso I~ do § 39 deste artigo, independerá do despacho de qualquer autorida- de e deverá ser feita no prazo de 48 (quarenta e oito) horas pelo ser "idor q e a tenha recebido no protocolo da Câmara, sob pena de s s\_e\_sao, se= ~e~cimentos, pelo prazo de 15 (quinze) dias. ==::. 2 r\_ cã..ara Municipal enviará ao reclamante cópia da r~es ~~ência q e e Cill inhou ao Tribunal de Contas.
+**§ 49** - A anexaçao da segunda via, de que trata o inciso I~ do § 39 deste artigo, independerá do despacho de qualquer autoridade e deverá ser feita no prazo de 48 (quarenta e oito) horas pelo ser "idor q e a tenha recebido no protocolo da Câmara, sob pena de s s\_e\_sao, se= ~e~cimentos, pelo prazo de 15 (quinze) dias. ==::. 2 r\_ cã..ara Municipal enviará ao reclamante cópia da r~es ~~ência q e e Cill inhou ao Tribunal de Contas.
 
 ##### SEÇÃO V
 
 DA ELEIÇÃO DA MESA
 
-**Art. 21** \_. Imediatamente apos a posse, os Vereadores reunir- se-ao ~ob a presidência do mais votado entre os presentes e, haven- do maioria absoluta dos membros da Câmara, elegerão os componentes' da Mesa, que ficarão automaticamente empossados.
+**Art. 21** \_. Imediatamente apos a posse, os Vereadores reunir-se-ao ~ob a presidência do mais votado entre os presentes e, havendo maioria absoluta dos membros da Câmara, elegerão os componentes' da Mesa, que ficarão automaticamente empossados.
 
 **§ 19** - O mandato da Mesa será de 02 (dois) anos, vedada a recondução para o mesmo cargo na eleição imediatamente subsequente.
 
@@ -523,7 +523,7 @@ DA ELEIÇÃO DA MESA
 
 **§ 69** - A Mesa da Câmara Municipal será composta de um Presi dente e dois Secretários.
 
-**§ 79** - Qualquer componente da Mesa poderá ser destituído p~ 10 voto de dois terços dos membros da Câmara Municipal, quando fal so, omisso ou ineficiente no desempenho de suas atribuições, deven- do o Regimento Interno da Câmara Municipal dispor sobre o processo' de destituição e sobre a substituição do membro destituído.
+**§ 79** - Qualquer componente da Mesa poderá ser destituído p~ 10 voto de dois terços dos membros da Câmara Municipal, quando fal so, omisso ou ineficiente no desempenho de suas atribuições, devendo o Regimento Interno da Câmara Municipal dispor sobre o processo' de destituição e sobre a substituição do membro destituído.
 
 - 13 -
 
@@ -543,7 +543,7 @@ II - propor ao plenário projeto de resolução que crie, trans forme ou extinga
 
 III- declarar a perda do mandato de Vereador, de ofício ou por provocação de qualquer dos membros da Cãmara, nos casos previsto nos incisos III, V e VIII do artigo 36, § 39 desta Lei Orgãnica, asse gurada ampla defesa, nos termos do Regimento Interno;
 
-IV - elaborar e encaminhar ao Prefeito, até o dia 31 de ago~ to, apos a aprovação pelo Plenário, a proposta parcial do orçamento' da Câmara, para ser incluída na proposta geral do Município, preval~ cendo, na hipótese de não aprovação pelõ Plenário, a proposta elabo- rada pela Mesa. Parágrafo Único - A Mesa decidirá sempre por maioria dos seus membros.
+IV - elaborar e encaminhar ao Prefeito, até o dia 31 de ago~ to, apos a aprovação pelo Plenário, a proposta parcial do orçamento' da Câmara, para ser incluída na proposta geral do Município, preval~ cendo, na hipótese de não aprovação pelõ Plenário, a proposta elaborada pela Mesa. Parágrafo Único - A Mesa decidirá sempre por maioria dos seus membros.
 
 ##### SEÇÃO VII
 
@@ -567,7 +567,7 @@ to Interno, e as remunerará de acordo com o estabelecido nesta Lei Orgânica e 
 
 **Art. 24** --As sessões da Câmara Municipal deverão ser reali- zadasno recinto destinado ao seu funcionamento, considerando-se nu ias as que se realizarem fora dele.
 
-**§ 19** - Comprovada a impossibilidade de acesso àquele recin- to ou outra causa que impeça a sua utilizaçâo, poderâo ser realiza- das em outro local, por decisão do Presidente da Câmara.
+**§ 19** - Comprovada a impossibilidade de acesso àquele recinto ou outra causa que impeça a sua utilizaçâo, poderâo ser realizadas em outro local, por decisão do Presidente da Câmara.
 
 **§ 29** - As sessões solenes poderão ser realizadas fora do re cinto da Câmara.
 
@@ -575,7 +575,7 @@ to Interno, e as remunerará de acordo com o estabelecido nesta Lei Orgânica e 
 
 **Art. 25** - As sessoes da Câmara serao públicas, salvo delib~ ração em contrário, tomada pela maioria absoluta de seus membros, quando ocorrer motivo relevante de preservação do decoro parlame~ , .•.. ar.
 
-**Art. 26** - A Câmara ~unicipal reunir-se-á extraordinariamen- te quando convocada pelo Prefeito, pela\_maioria absoluta de seus membros, ou pelo seu Presidente, quando houver matéria de interesse relevante e urgente a deliberar.
+**Art. 26** - A Câmara ~unicipal reunir-se-á extraordinariamente quando convocada pelo Prefeito, pela\_maioria absoluta de seus membros, ou pelo seu Presidente, quando houver matéria de interesse relevante e urgente a deliberar.
 
 **§ 19** - A convocação será levada ao conhecimento dos Vereado res pelo Presidente da Câmara, com antecedência mínima de setenta e ~as (72) horas, mediante comunicação direta, devidamente protocola ca, e edital, afixado à porta principal do edifício da Câmara.
 
@@ -595,7 +595,7 @@ CAMARA MlINICIPAL DE CACHOEIRINHA CA~A VEREADOR CÍCEI{<) CINTKA Praça Presiden
 
 **Art. 27** - A Câmara Municipal terá comissões permanentes e especiais, constituidas na forma e com as atribuições definidas no Regimento Interno ou no ato de que resultar a sua criação.
 
-**§ 19** - Em cada comissão será assegurada, tanto quanto pos- sivel, a representação proporcional dos partidos ou dos blocos pa~ lamentares que participam da Câmara.
+**§ 19** - Em cada comissão será assegurada, tanto quanto possivel, a representação proporcional dos partidos ou dos blocos pa~ lamentares que participam da Câmara.
 
 **§ 29** - Às comissões, em razão.da matéria de sua competê~ , cia, 'cabe: I -- r8alizar audiências públicas com entidades da socieda de civil; 11 - convocar Secretários Municipais ou ocupantes de car gos da mesma natureza para prestar informações sobre assuntos ine rentes às suas atribuições; 111- receber petições, reclamações, representações ou que~ xas de qualquer pessoa contra atos ou omissões das autoridades ou entidades públicas;
 
@@ -629,7 +629,7 @@ IV - promulgar as resoluções e os decretos legislativos, bem como as leis que 
 
 VI - declarar extinto o mandato do Prefeito, do Vice-Prefei to e dos Vereadores, nos casos previstos em lei;
 
-VII- apresentar ao Plenário, at~ o dia 20 (vinte) ue cada ' mes, o balanço relativo aos recursos recebidos e às despesas reali- zadas no mês anterior;
+VII- apresentar ao Plenário, at~ o dia 20 (vinte) ue cada ' mes, o balanço relativo aos recursos recebidos e às despesas realizadas no mês anterior;
 
 VIII- requisitar o numerário destinado às despesas da Câma rai
 
@@ -709,19 +709,19 @@ P raça Presidente Kennedy, 126 Cacho(·jrinha - PE
 
 **§ 29** - Nos casos dos incisos I, 11 e VII deste artigo, a p~ da do mandato será decidida pela Câmara, por voto escrito e por mai~ ria absoluta, mediante provocação da Mesa ou de partido político re presentado na Câmara, assegurada ampla defesa.
 
-**§ 39** - Nos casos dos incisos 111, V e VIII, a perda do mand~ to será declarada pela Mesa da Câmara, de ofício ou mediante provo- cação de qualquer Vereador ou de partido político representado na Câmara, assegurada ampla defesa.
+**§ 39** - Nos casos dos incisos 111, V e VIII, a perda do mand~ to será declarada pela Mesa da Câmara, de ofício ou mediante provocação de qualquer Vereador ou de partido político representado na Câmara, assegurada ampla defesa.
 
 SUBSEÇÃO 111
 
 DO VEREADOR SERVIDOR PÚBLICO
 
-**Art. 37** - O exercício de Vereador por servidor público se da ra de acordo com as determinações da Constituição Federal. Parágrafo Único - O Vereador ocupante de cargo, emprego ou função pública municipal e inamovível de ofício pelo tempo de dura- ção de seu mandato.
+**Art. 37** - O exercício de Vereador por servidor público se da ra de acordo com as determinações da Constituição Federal. Parágrafo Único - O Vereador ocupante de cargo, emprego ou função pública municipal e inamovível de ofício pelo tempo de duração de seu mandato.
 
 ###### SUBSEÇÃO IV DAS LICE.ÇAS
 
 **Art. 38** - O Vereador poderá licenciar-se:
 
-- ?or ~otiTo de saúde, devidamente comprovados; ?a~a ~~ata~ de interesse particular, desde que o perío- do de licença não se~a superior a 120 (cento e vinte) dias; por ses sao legislativa.
+- ?or ~otiTo de saúde, devidamente comprovados; ?a~a ~~ata~ de interesse particular, desde que o período de licença não se~a superior a 120 (cento e vinte) dias; por ses sao legislativa.
 
 **§ 19** - Nos casos dos incisos I e 11, nao poderá o Vereador I
 
@@ -785,7 +785,7 @@ SUBSEÇÃO 111
 
 DAS LEIS
 
-**Art. 42** - A iniciativa das leis complementares e ordinárias cabe a qualquer Vereador ou Comissão da Câmara, ao Prefeito Munici- pal e aos cidadãos, na forma e nos casos previstos nesta Lei Orgân~ ca. Parágrafo Único - Lei ordinária fixará os critérios para as denominaç6es referidas no inciso XIII do artigo 17 desta Lei Orgân~ ca.
+**Art. 42** - A iniciativa das leis complementares e ordinárias cabe a qualquer Vereador ou Comissão da Câmara, ao Prefeito Municipal e aos cidadãos, na forma e nos casos previstos nesta Lei Orgân~ ca. Parágrafo Único - Lei ordinária fixará os critérios para as denominaç6es referidas no inciso XIII do artigo 17 desta Lei Orgân~ ca.
 
 **Art. 43** - Compete privativamente ao Prefeito Municipal a iniciativa das leis que versem sobre: I - regime jurídico dos servidores; 11 - criação de cargos, empregos e funç6es na administração direta e autárquica do Município. 111- orçamento anual, diretrizes orçamentárias e plano pl~ rianualj
 
@@ -793,7 +793,7 @@ IV - criação, estruturação e atribuiç6es dos orgaos da admi nistração dir
 
 **Art. 44** - Caberá a iniciativa popular a apresentação de pr~ jeto de lei e/ou emenda a projeto de lei em tramitação de interesse específico da cidade, dos bairros ou ruas, do distrito, mediante a manifestação de, no mínimo, cinco por cento do eleitorado do Municí pio.
 
-**§ 19** - A proposta popular deverá ser articulàda, exigindo - se para o seu recebimento pela Câmara, a identificação dos assinan- tes, mediante identificação do número do respectivo título de elei tor dos assinantes, bem corno a certidão expedida pelo órgão eleito- ral competente, contendo a informação do número total de eleitores'
+**§ 19** - A proposta popular deverá ser articulàda, exigindo - se para o seu recebimento pela Câmara, a identificação dos assinantes, mediante identificação do número do respectivo título de elei tor dos assinantes, bem corno a certidão expedida pelo órgão eleitoral competente, contendo a informação do número total de eleitores'
 
 - 22 -
 
@@ -803,7 +803,7 @@ Praça Presidente Kennedy, 126 Cachoeirinha - PE
 
 do bairro, da cidade ou do Município.
 
-Parágrafo Único - A tramitação dos projetos de lei de ini- ciativa popular obedecerá as normas relativas ao processo legisla- tivo, cabendo ao Regimento Interno da Câmara assegurar e dispor so bre o modo pelo qual esses projetos serão defendidos na Tribuna da Câmara.
+Parágrafo Único - A tramitação dos projetos de lei de iniciativa popular obedecerá as normas relativas ao processo legislativo, cabendo ao Regimento Interno da Câmara assegurar e dispor so bre o modo pelo qual esses projetos serão defendidos na Tribuna da Câmara.
 
 **Art. 45** - são objetos de leis complementares as seguintes' ma térias: I - código tributário municipal; 11 - código de obras ou edificações; 111- código de posturas;
 
@@ -841,9 +841,9 @@ CASA VEREADOR CÍCERO CJNTRA Praça Presidente Kennedy, 126 Oachoeirinna - PE
 
 **Art. 49** - O projeto aprovado em 02 (dois) turnos de votação' sera, no prazo de 10 (dez) dias úteis, enviado pelo Presidente da C~ ara Municipal ao Prefeito que, concordando, o sancionará, no prazo' de 15 (quinze) dias úteis.
 
-**§ 19** - Decorrido o prazo de 15 (quinze) dias úteis, o silên- cio do Prefeito Municipal importará em sançao.
+**§ 19** - Decorrido o prazo de 15 (quinze) dias úteis, o silêncio do Prefeito Municipal importará em sançao.
 
-**§ 29** - Se o Prefeito Municipal considerar o projeto, no todo ou em parte, insconstitucional ou contrário ao interesse público, v~ ta-lo-á, total ou parcialmente, no prazo de 15 (quinze) dias úteis, contados da data do recebimento, e comunicará, dentro de 48 (quaren- ta e oito) horas, ao Presidente da Câmara, os motivos do veto.
+**§ 29** - Se o Prefeito Municipal considerar o projeto, no todo ou em parte, insconstitucional ou contrário ao interesse público, v~ ta-lo-á, total ou parcialmente, no prazo de 15 (quinze) dias úteis, contados da data do recebimento, e comunicará, dentro de 48 (quarenta e oito) horas, ao Presidente da Câmara, os motivos do veto.
 
 **§ 39** - O veto parcial somente abrangerá texto integral de ar tigo, de parágrafo, de inciso ou de alínea.
 
@@ -865,9 +865,9 @@ to) horas, caberá o 19 Secretário obrigatoriamente fazê-lo.
 
 **§ 99** - A manutenção do veto não restaura matéria suprimida ou modificada pela Câmara. Art. 50 - A matéria constante de projeto de lei rejeitado, somente poderá constituir de novo projeto, na mesma sessao legisl~ tiva, mediante proposta da maioria absoluta dos membros da Câmara.
 
-**Art. 51** - A resolução destina--se a regular matéria políti- co-a .inis~rativa da Câmara, dG sua competência exclusiva, nao de pendendo de sanção ou veto do Prefeito Municipal.
+**Art. 51** - A resolução destina--se a regular matéria político-a .inis~rativa da Câmara, dG sua competência exclusiva, nao de pendendo de sanção ou veto do Prefeito Municipal.
 
-**Art. 52** - O decreto legislativo destina-se a regular maté- ria de co.. petência exclusiva da Câmara que produza efeitos exter-' nos nao depe.dendo de sanção ou veto do Prefeito Municipal.
+**Art. 52** - O decreto legislativo destina-se a regular matéria de co.. petência exclusiva da Câmara que produza efeitos exter-' nos nao depe.dendo de sanção ou veto do Prefeito Municipal.
 
 **Art. 53** - O processo legislativo das resoluções e dos de eretos legislativos se dará conforme deterninado no Regimento In terno da Câmara, observado, no que couber, o disposto nesta Lei Or gânica.
 
@@ -917,7 +917,7 @@ P raça Presidente Kennedy, 126 CachOE'irinha - PE
 
 a posse, sob pena de perda do mandato:
 
-I - firmar ou manter contrato com o Município ou com suas autarquias, empresas públicas, sociedades de economia mista, funda ções ou empresa concessionária de serviço público municipal, salvo quando o contrato obedecer a cláusulas uniformes. 11 - aceitar ou exercer cargo, função ou emprego remunera- do, inclusive os de que seja demissível "ad nutum", na administr~ ção pública direta ou indireta, ressalvada a posse em virtude de concurso público, aplicando-se, nesta hipótese, o disposto no arti' go 38 da Constituição Federal.
+I - firmar ou manter contrato com o Município ou com suas autarquias, empresas públicas, sociedades de economia mista, funda ções ou empresa concessionária de serviço público municipal, salvo quando o contrato obedecer a cláusulas uniformes. 11 - aceitar ou exercer cargo, função ou emprego remunerado, inclusive os de que seja demissível "ad nutum", na administr~ ção pública direta ou indireta, ressalvada a posse em virtude de concurso público, aplicando-se, nesta hipótese, o disposto no arti' go 38 da Constituição Federal.
 
 III- ser titular de mais de um mandato eletivo;
 
@@ -939,7 +939,7 @@ DAS LICENÇAS
 
 **Art. 61** - O Prefeito não poderá ausentar-se do Município , sem licença da Câmara Municipal, sob pena de perda do mandato, sal vo período inferior a 15 (quinze) dias.
 
-**Art. 62** - O Prefeito poderá licenciar-·se quando impossibi- litado de exercer o cargo, por motivo de doença devidamente comprQ
+**Art. 62** - O Prefeito poderá licenciar-·se quando impossibilitado de exercer o cargo, por motivo de doença devidamente comprQ
 
 \_. 27 -
 
@@ -957,7 +957,7 @@ I - representar o Prefeito em juizo e fora dele; 11 - exercer a direção superi
 
 111- iniciar o processo legislativo, na forma e nos casos ' pre-istos nesta Lei orgânica;
 
-IV - sancionar, promulgar e fazer publicar as leis aprov~ ' ~as pela Câmara e expedir decretos e regulamentos para sua fiel execuçao; V - vetar projetos de lei, total ou parcialmente; VI enviar à câmara Municipal o plano plurianual, as dire- trizes orçamentárias e o orçamento anual do Municipio:
+IV - sancionar, promulgar e fazer publicar as leis aprov~ ' ~as pela Câmara e expedir decretos e regulamentos para sua fiel execuçao; V - vetar projetos de lei, total ou parcialmente; VI enviar à câmara Municipal o plano plurianual, as diretrizes orçamentárias e o orçamento anual do Municipio:
 
 VII- nomear e exonerar seus auxiliares diretos;
 
@@ -983,7 +983,7 @@ xv - publicar, até 30 (trinta) dias' apos o encerramento de cada bimestre, rela
 
 XVI- entregar à câmara Municipal, no prazo legal, os recur sos correspondentes as dotações orçamentárias;
 
-XVII- solicitar o auxílio das forças policiais para garan- tir o cumprimento de seus atos, bem como fazer uso da guarda muni cipal, na forma da lei;
+XVII- solicitar o auxílio das forças policiais para garantir o cumprimento de seus atos, bem como fazer uso da guarda muni cipal, na forma da lei;
 
 XVIII- decretar calamidade pública qeando ocorrerem fatos' que a justifiquem;
 
@@ -995,7 +995,7 @@ XXII- superintender a arrecadação dos tributos e preços bem como a guarda e a
 
 XXIII- aplicar as multas previstas na legislação e nos con tratos ou convênios, bem como relevá-ias quando for o caso;
 
-XXIV- realizar audiências públicas com entidades da socie- dade civil e com membros da comunidade;
+XXIV- realizar audiências públicas com entidades da sociedade civil e com membros da comunidade;
 
 XXv -resolver sobre os requerimentos, as reclamações ou as representações que lhe forem dirigidos.
 
@@ -1003,7 +1003,7 @@ XXv -resolver sobre os requerimentos, as reclamações ou as representações qu
 
 **§ 29** - O Prefeito Municipal poderá, a qualquer momento, se gundo seu único critério, avocar a si competência delegada.
 
-**Art. 64** - O preenchimento do cargo de Sub-Prefeito neste ' Aunicípio, será por indicação do Chefe do Poder Executivo e depen- era de prévia aprovação da Câmara Municipal, por maioria qualifi- cada de 2/3 (Jois terços) dos membros do Poder Legislativo, local. Parágrafo Único - O ocupante do cargo de Sub-Prefeito nes te Município, deverá obrigatoriamente residir na circuns~rição ter
+**Art. 64** - O preenchimento do cargo de Sub-Prefeito neste ' Aunicípio, será por indicação do Chefe do Poder Executivo e depen- era de prévia aprovação da Câmara Municipal, por maioria qualificada de 2/3 (Jois terços) dos membros do Poder Legislativo, local. Parágrafo Único - O ocupante do cargo de Sub-Prefeito nes te Município, deverá obrigatoriamente residir na circuns~rição ter
 
 - 29 -
 
@@ -1011,7 +1011,7 @@ CAMARA MUNICIPAL DE CACHOEIRINHA CASA VEREADOR CÍCERO CINTHA Praça Presidente 
 
 ##### SEÇÃO VI DA TRANSIÇÃO ADMINISTRATIVA
 
-**Art. 65** - Até 30 (trinta) dias antes das eleições municipais~ Prefeito Municipal deverá preparar, para entrega ao seu sucessor e ?ara publicação imediata, relatório da situação da administração muni cipal que conterá, entre outras, informações atualizadas sobre: I - dividas do Municipio, por credor, com as datas dos res- pectivos vencimentos, inclusive as dividas a longo prazo e encargos ' decorrentes de operações de credito, informando sobre a capacidade da administração municipal realizar operações de crédito de qualquer na tureza; 11 - medidas necessárias a regularização das contas munici ' pais perante o Tribunal de Contas ou órgão equivalente, se for o casq 111- prestação de contas de convênios celebrados com organi~ mos da União e do Estado, bem como do recebimento de subvenções ou au xilios; IV situação dos contratos com concessionárias de serviços' públicos; V situação dos contratos de obras e serviços de execução' ou apenas formalizados, informado sobre o que foi realizado e o que há por executar e pagar, com os respectivos prazos;
+**Art. 65** - Até 30 (trinta) dias antes das eleições municipais~ Prefeito Municipal deverá preparar, para entrega ao seu sucessor e ?ara publicação imediata, relatório da situação da administração muni cipal que conterá, entre outras, informações atualizadas sobre: I - dividas do Municipio, por credor, com as datas dos respectivos vencimentos, inclusive as dividas a longo prazo e encargos ' decorrentes de operações de credito, informando sobre a capacidade da administração municipal realizar operações de crédito de qualquer na tureza; 11 - medidas necessárias a regularização das contas munici ' pais perante o Tribunal de Contas ou órgão equivalente, se for o casq 111- prestação de contas de convênios celebrados com organi~ mos da União e do Estado, bem como do recebimento de subvenções ou au xilios; IV situação dos contratos com concessionárias de serviços' públicos; V situação dos contratos de obras e serviços de execução' ou apenas formalizados, informado sobre o que foi realizado e o que há por executar e pagar, com os respectivos prazos;
 
 VI - transferências a serem recebidas da União e do Estado ' por força de mandamento constitucional ou de convênios;
 
@@ -1067,15 +1067,15 @@ tado lhe tiver sido favorável pelo voto da maioria dos eleitores ' que comparec
 
 #### CAPÍTULO I DOS PRI CÍPIOS DA ADMINISTRAÇÃO
 
-**Art. 74** - A ad~inistração pública direta, indireta e funda- cional do Município obedecerá aos princípios de legalidade, impes- soalidade, moralidade, publicidade, além dos relacionados nos arti gos 37 e 38 da Constituição da Repúblrca e dos seguintes:
+**Art. 74** - A ad~inistração pública direta, indireta e fundacional do Município obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade, além dos relacionados nos arti gos 37 e 38 da Constituição da Repúblrca e dos seguintes:
 
 I - publicidade dos atos legislativos e administrativos que tenham vigência, eficácia e produzam seus efeitos jurídicos re guiares, mediante publicação:
 
-a) no órgão oficial do Município ou jornal local onde ho~ ' ver, ou em local bem visivel da Prefeitura Municipal e da Câmara' 1unicipal quando de autoria da administração pública direta, indi- reta ou fundacional do Município, podendo ser resumida nos casos ' de atos não-normativos;
+a) no órgão oficial do Município ou jornal local onde ho~ ' ver, ou em local bem visivel da Prefeitura Municipal e da Câmara' 1unicipal quando de autoria da administração pública direta, indireta ou fundacional do Município, podendo ser resumida nos casos ' de atos não-normativos;
 
 b) no órgão oficial do Estado, quando se tratar de edital ' de concorrência pública do Municipio, podendo ser resumida;
 
-c) a escolha do órgão de imprensa particular para divu19~ ' ção dos atos municipais será feita por meio de licitação em que se levarão em conta, além dos preços, as circunstâncias de periodici- dade, tiragem e distribuição.
+c) a escolha do órgão de imprensa particular para divu19~ ' ção dos atos municipais será feita por meio de licitação em que se levarão em conta, além dos preços, as circunstâncias de periodicidade, tiragem e distribuição.
 
 11 - estabelecimentos de prazos, por lei, para a prática de atos administrativos, com a especificação dos recursos adequados a
 
@@ -1087,7 +1087,7 @@ Praça Prellidente Kennedy, 126 Cachoeirinha - PE
 
 sua revisão e indicação de seus efeitos e formas de processamento; 111 obrigatoriedade, para todos os orgaos ou pessoas que recebam dinheiro ou valores públicos, da prestação de contas de sua aplicação ou utilização;
 
-IV - fornecimento obrigatório a qualquer interessado, no prazo máximo de 15 (quinze) dias, de certidão de atos, contratos, decisão ou pareceres, nos termos da alínea b do inciso XXXIV do ar tigo 59 da Constituição da República, sob pena de responsabilida- de da autoridade ou servidor que negar ou retardar a sua expedição; V - inexistência de limites de idade do servidor público' dO-Aunicipio, em atividade, para participação em concurso de pr~ -:as e ti tulos;
+IV - fornecimento obrigatório a qualquer interessado, no prazo máximo de 15 (quinze) dias, de certidão de atos, contratos, decisão ou pareceres, nos termos da alínea b do inciso XXXIV do ar tigo 59 da Constituição da República, sob pena de responsabilidade da autoridade ou servidor que negar ou retardar a sua expedição; V - inexistência de limites de idade do servidor público' dO-Aunicipio, em atividade, para participação em concurso de pr~ -:as e ti tulos;
 
 VI - previsão por lei de cargos e empregos públicos civis' para as pessoas portadoras de deficiências, mantidos os disposit~ ~os contidos neste artigo e seus incisos, observadas as seguintes' \_\_ ormas:
 
@@ -1107,7 +1107,7 @@ IX - vedação da participação de serviços públicos da admi- n~stração pú
 
 XI - pagamento pelo Município, com juros e correção monet~ ria, dos valores atrasados devidos, a qualquer título, aos seus servidores.
 
-**§ 19** - Somente por lei específica poderão ser criadas, fu~ didas, cindidas, incorporadas, transformadas ou extintas empresa ' pública, sociedade de economia mista, autarquia ou fundação públi- ca.
+**§ 19** - Somente por lei específica poderão ser criadas, fu~ didas, cindidas, incorporadas, transformadas ou extintas empresa ' pública, sociedade de economia mista, autarquia ou fundação pública.
 
 **§ 29** - Os concursos públicos realizar-se-ão exclusivamente nos periodos de domingo a-sexta-feira, das oito às dezoito horas.
 
@@ -1129,11 +1129,11 @@ Praça Pr eaiderrte Kennedy, 126 Cacho e ir in ha - PE
 
 CAPÍTULO 11 DOS SERVIDORES PÚBLICOS MUNICIPAIS
 
-**Art. 76** - O Município adotará regime jurídico único e pla- nos de carreira para os seus servidores, conferindo--Ihes os direi- tos estabelecidos nos artigos 9~~ seus parágrafos da Consti ' ~ - ------ tuição do Estado de Pernarnbuco e artigo(39, § 29 P Constituição' da República.
+**Art. 76** - O Município adotará regime jurídico único e planos de carreira para os seus servidores, conferindo--Ihes os direitos estabelecidos nos artigos 9~~ seus parágrafos da Consti ' ~ - ------ tuição do Estado de Pernarnbuco e artigo(39, § 29 P Constituição' da República.
 
 **Art. 77** - O Município prestará assistência previdenciária' social aos seus servidores, familiares e dependentes na forma que preceitua os artigos 171 e 172> seus parágrafos e incisos, da Cons '-- tituição do Estado de pernambuco.
 
-**Art. 78** - O Poder Executivo, através do órgão competente ' da Prefeitura, providenciará para que sejam cadastrados no progra- ma PIS PASEP os funcionários, servidores e ou trabalhadores que ainda não participem do programa, exceto os de cargo "ad nutum" até sessenta (60) dias apos a promulgação desta Lei.
+**Art. 78** - O Poder Executivo, através do órgão competente ' da Prefeitura, providenciará para que sejam cadastrados no programa PIS PASEP os funcionários, servidores e ou trabalhadores que ainda não participem do programa, exceto os de cargo "ad nutum" até sessenta (60) dias apos a promulgação desta Lei.
 
 CAPÍr:-'ULO
 
@@ -1211,7 +1211,7 @@ c) vendas a varejo de combustíveis líquidos e gasosos, exce to óleo diesel;
 
 d) serviços de qualquer natureza, definidos em lei compl~ I
 
-mentar. 11 - Taxas, em razao do exercício do poder de polícia ou p~ la utilização, efetiva ou potencial, de serviços públicos específi- cos ou divisíveis, prestados ao contribuinte ou postos a sua dispo- sição. 111- contribuição de melhoria, decorrente de obras ou servi ços públicos, considerando:
+mentar. 11 - Taxas, em razao do exercício do poder de polícia ou p~ la utilização, efetiva ou potencial, de serviços públicos específicos ou divisíveis, prestados ao contribuinte ou postos a sua disposição. 111- contribuição de melhoria, decorrente de obras ou servi ços públicos, considerando:
 
 a) a base de cálculo para a cobrànça da contribuição de me lhoria, decorrente de obras ou serviços públicos será 15% (quinze I
 
@@ -1229,13 +1229,13 @@ CAMARA MUNICIPAL DE CACHOEIRINHA CASA VEREADOR CíCERO CINTRA
 
 P raça Presidente Kennedy, 126 Cachot-irinha - PE
 
-nateriais necessários ao fiel exercício de suas atribuições, prin- cipalmente no que se refere a:
+nateriais necessários ao fiel exercício de suas atribuições, principalmente no que se refere a:
 
 I - cadastramento dos contribuintes e das atividades econo micas; 11 - lançamentos dos tributos; 111- fiscalização do cumprimento das obrigações tributárias;
 
 IV - inscrição dos inadimplentes em dívida ativa e respect~ va cobrança amigável ou encaminhamento para sua cobrança judicial.
 
-**Art. 84** - O Município poderá criar colegiado constituido p~ ritariamente por servidores designados pelo Prefeito Municipal e contribuintes indicados por entidades representativas de categori- as econômicas profissionais, com atribuições de decidir, em grau de recurso, as reclamações sobre lançamentos e demais questões tri butárias. parágrafo Onico - Enquanto nao for criado o orgao criado previsto neste artigo, os recursos serão decididos pelo Prefeito I
+**Art. 84** - O Município poderá criar colegiado constituido p~ ritariamente por servidores designados pelo Prefeito Municipal e contribuintes indicados por entidades representativas de categorias econômicas profissionais, com atribuições de decidir, em grau de recurso, as reclamações sobre lançamentos e demais questões tri butárias. parágrafo Onico - Enquanto nao for criado o orgao criado previsto neste artigo, os recursos serão decididos pelo Prefeito I
 
 Municipal.
 
@@ -1247,7 +1247,7 @@ urbano - IPTU será atualizada anualmente, antes do término do exer cício, pod
 
 **§ 29** - A atualização da base de cálculo do imposto munici pai sobre serviços de qualquer natureza, cobrado de autônomos e so ciedades civis, obedecerá aos índices oficiais de atualização mone tária e poderá ser realizada mensalmente.
 
-**§ 39** - A atualização da base de cálculo das taxas decorren- tes do exercício do poder de polícia municipal obedecerá aos índi- ces oficiais de atualização monetária e poderá ser realizada men salmente.
+**§ 39** - A atualização da base de cálculo das taxas decorrentes do exercício do poder de polícia municipal obedecerá aos índices oficiais de atualização monetária e poderá ser realizada men salmente.
 
 **§ 49** - A atualização da base de cálculo das taxas de servi-- ços levará em consideração a variação de custos dos serviços pres- ados ao contribuinte ou colocados a sua disposição, observados os seguintes criterios:
 
@@ -1277,7 +1277,7 @@ Praça Presidente Kennedy, 126 Cachoeirinha - PE
 
 inquérito administrativo para apurar as responsabilidades, na forma da lei. parágrafo Único - A autoridade municipal, qualquer que seja seu cargo, emprego ou função, e independente de vínculo que possuir o Município, responderá, criminal e administrativamente, cumprindo - lhe indenizar o Município do valor dos créditos prescritos ou nao lançados.
 
-**Art. 92** - O Município poderá instituir contribuição, cobra- da de seus servidores, para o custeio, em benefício destes, de sis temas de previdência e assistência social.
+**Art. 92** - O Município poderá instituir contribuição, cobrada de seus servidores, para o custeio, em benefício destes, de sis temas de previdência e assistência social.
 
 **Art. 93** - Concedido pelo Município, anistia ou remissão de crédito tributário ou previdenciário envolvendo principalmente mul tas e acessórios, fica assegurado aos contribuintes que tenham pago seus débitos regularmente, por ocasião dos respectivos vencimentos, o direito de obter o recebimento, a título de ressarcimento finan ' ceiro compensatório, dos valores correspondentes a atualização mon~ tária relativa a diferença entre o montante recolhido e do benefí ' cio financeiro que seja resultante de anistia ou remissão.
 
@@ -1287,7 +1287,7 @@ I exigir ou aumentar tributo sem lei que o estabeleça; 11 instituir tratamento 
 
 a) em relação a fatos geradores ocorridos antes do início' da vigência da lei que os houver instituído ou aumentado;
 
-b) no mesmo exercício financeiro em que haja sido publica- da a lei que os tenha instituído ou aumentado;
+b) no mesmo exercício financeiro em que haja sido publicada a lei que os tenha instituído ou aumentado;
 
 IV - instituir impostos sobre:
 
@@ -1317,7 +1317,7 @@ c) livros, jornais, periódicos e o papel destinado a sua i~ pressao.
 
 **§ 19** - O Plano plurianual compreenderá:
 
-I - diretrizes, objetivos e metas para as ações municipais' de execuçao plurianual; 11 - investimentos de execuçao plurianual; 111- gastos com a execução de programas de duração continua- da.
+I - diretrizes, objetivos e metas para as ações municipais' de execuçao plurianual; 11 - investimentos de execuçao plurianual; 111- gastos com a execução de programas de duração continuada.
 
 **§ 29** - As diretrizes orçamentárias compreenderão:
 
@@ -1331,21 +1331,21 @@ CASA VEREADOR CÍCERO CINTRA
 
 P raça Presidente Kennedy, 126 Cacho eir in ha - PE
 
-111 - alterações na legislação tributária; IV - autorização para a concessão de qualquer vantagem ou aumento de remuneração, criação de cargos ou alteração de estrutu- ra de carreiras, bem como a demissão de pessoal a qualquer título, pelas unidades governamentais da administração direta e indireta , inclusive as fundações instituídas e mantidas pelo Poder Público 1
+111 - alterações na legislação tributária; IV - autorização para a concessão de qualquer vantagem ou aumento de remuneração, criação de cargos ou alteração de estrutura de carreiras, bem como a demissão de pessoal a qualquer título, pelas unidades governamentais da administração direta e indireta , inclusive as fundações instituídas e mantidas pelo Poder Público 1
 
 Municipal, ressalvadas as empresas públicas e as sociedades de eco nomia mista.
 
 **§ 39** - O orçamento anual compreenderá:
 
-I - o orçamento fiscal da administração direta municipal incluindo os seus fundos especiais; 11 - os orçamentos das entidades da administração indire- ta, inclusive das fundações instituídas pelo Poder Público Munici- pal, se houver; 111 - o orçamento da seguridade social, abrangendo todas 1
+I - o orçamento fiscal da administração direta municipal incluindo os seus fundos especiais; 11 - os orçamentos das entidades da administração indireta, inclusive das fundações instituídas pelo Poder Público Municipal, se houver; 111 - o orçamento da seguridade social, abrangendo todas 1
 
 as entidades e órgãos a ela vinculados, da administração direta ou indireta, inclusive fundações instituídas e mantidas pelo Poder pú blico Municipal.
 
-**Art. 98** - Os planos e programas municipais de execuçao pl~ rianual serão elaborados em consonância com o Dlano plurianual e com as diretrizes orçamentárias, respectivamente, e apreciados p~ la Câmara Municipal. Art. 99 -- Os orçamentos previstos no § 39 do artigo 97 se rão contabilizados com o plano plurianual e as diretrizes orçamen- tárias, evidenciando os programas e políticas do Governo Municipal.
+**Art. 98** - Os planos e programas municipais de execuçao pl~ rianual serão elaborados em consonância com o Dlano plurianual e com as diretrizes orçamentárias, respectivamente, e apreciados p~ la Câmara Municipal. Art. 99 -- Os orçamentos previstos no § 39 do artigo 97 se rão contabilizados com o plano plurianual e as diretrizes orçamentárias, evidenciando os programas e políticas do Governo Municipal.
 
 SEÇÃO 11 DA FISCALIZAÇÃO FINANCEIRA DO MUNICÍPIO
 
-**Art. 100** - A fiscalização financeira e orçamentária do Mu nicípio é exercida mediante controle externo da Câmara Municipal e pelos sistemas de controle interno do Executivo ~unicipal e tudo o mais que estiver explicitado no artigo 86 da Constituição do Esta- do de pernambuco.
+**Art. 100** - A fiscalização financeira e orçamentária do Mu nicípio é exercida mediante controle externo da Câmara Municipal e pelos sistemas de controle interno do Executivo ~unicipal e tudo o mais que estiver explicitado no artigo 86 da Constituição do Estado de pernambuco.
 
 SEÇÃO 111 DAS VEDAÇÕES ORÇAMENTÁRIAS
 
@@ -1355,7 +1355,7 @@ CAMARA MUNICIPAL DE CACHOEIRINHA CASA VEREADOR CÍCERO CINTRA
 
 P raça Presidente Kennedy, 126 Cacho e ir in he - PE
 
-I - a inclusão de dispositivos estranhos a previsão da de~ pesa, excluindo-se as autorizações para abertura de créditos adi cionais suplementares e contratações de crédito de qualquer natu- reza e objetivo; 11 - o inIcio de programas ou projetos nao incluIdos no orQª mento anual; 111- a realização de despesas ou assunção de obrigações di retas que excedam os créditos orçamentários originais ou adicio • nais;
+I - a inclusão de dispositivos estranhos a previsão da de~ pesa, excluindo-se as autorizações para abertura de créditos adi cionais suplementares e contratações de crédito de qualquer natureza e objetivo; 11 - o inIcio de programas ou projetos nao incluIdos no orQª mento anual; 111- a realização de despesas ou assunção de obrigações di retas que excedam os créditos orçamentários originais ou adicio • nais;
 
 IV - as realizações de operaçoes de crédito que excedam o montante das despesas de capital, ressalvadas as autorizadas me diante créditos suplementares ou especiais, aprovados pela Câmara Municipal por maioria absoluta; V - a vinculação de receita de impostos a órgãos ou fundos especiais, ressalvada a que se destine a prestação de garantia às operações de crédito por antecipação da receita;
 
@@ -1363,7 +1363,7 @@ VI - a abertura de créditos adicionais suplementares ou es peciais sem prévia 
 
 VII- a concessão ou utilização ae créditos ilimitados;
 
-VIII- a utilização, sem autorização legislativa específica, de recursos do orçamento fiscal e da seguridade social para su prir necessidade ou cobrir déficit de empresas, fundações e fun dos especiais; IX - a instituição de fundos especiais de qualquer nature- za, sem prévia autorização legislativa.
+VIII- a utilização, sem autorização legislativa específica, de recursos do orçamento fiscal e da seguridade social para su prir necessidade ou cobrir déficit de empresas, fundações e fun dos especiais; IX - a instituição de fundos especiais de qualquer natureza, sem prévia autorização legislativa.
 
 **§ 19** - Os créditos adicionais, especiais e extraordinários' terão vigência no exercIcio financeiro em que foram autorizados salvo se o ato de autorização for promulgado nos últimos quatro • meses daquele exercício, caso em que, reabertos nos limites de seus saldos, serão incorporados ao orçamento do exercIcio finan • ceiro subsequente.
 
@@ -1387,13 +1387,13 @@ decorrentes de calamidade pública, observado o disposto no artigo' desta Lei Or
 
 I - examinar e emitir parecer sobre os projetos de plano' plurianual, diretrizes orçamentárias e orçamento anual e sobre as contas do Municipio apresentadas anualmente pelo Prefeito;
 
-II - examinar e emitir pareceres sobre os planos e progra- mas municipais, acompanhar e fiscalizar as operações resultantes ' ou não execução do orçamento, sem prejuizo das demais comissões criadas pela Câmara Municipal.
+II - examinar e emitir pareceres sobre os planos e programas municipais, acompanhar e fiscalizar as operações resultantes ' ou não execução do orçamento, sem prejuizo das demais comissões criadas pela Câmara Municipal.
 
 **§ 29** - As emendas serão apresentadas na Comissão de Orç~ mento e Finanças, que sobre elas emitirá parecer e apreciadas na forma do Regimento Interno pelo Plenário da Câmara Municipal.
 
 **§ 39** - As emendas ao projeto de lei do orçamento anual ou aos projetos que modifiquem, somente poderão ser aprovados caso: I - sejam compatíveis com o plano plurianual e com a lei de diretrizes orçamentárias;
 
-II - indiquem os recursos necessários, admitidos os provi- nientes de anulação de despesas, excluídas as que incidam sobre:
+II - indiquem os recursos necessários, admitidos os provinientes de anulação de despesas, excluídas as que incidam sobre:
 
 a) dotações para pessoal e seus encargos;
 
@@ -1419,13 +1419,13 @@ b) com os dispositivos do texto do projeto de lei.
 
 **§ 69** - Os projetos de lei do plano plurianual, de diretri ' zes orçamentárias e do orçamento anual serão enviados pelo Prefeito nos termos da lei municipal, enquanto não viger a lei complementar' de que trata o § 99 do artigo 165 da Constituição Federal.
 
-**§ 79** - Aplicam-se aos projetos referidos neste artigo, no que nao contrariar o disposto nesta seção, as demais normas relati- vas ao processo legislativo.
+**§ 79** - Aplicam-se aos projetos referidos neste artigo, no que nao contrariar o disposto nesta seção, as demais normas relativas ao processo legislativo.
 
 **§ 89** - Os recursos, que em decorrência de veto, emenda ou ' rejeição do projeto de lei orçamentária anual ficarem sem despesas' correspondentes, poderão ser utilizado~, conforme o caso, mediante' abertura de créditos adicionais suplementares ou especiais, com pr~ via e específica autorização legislativa.
 
 ##### SEÇÃO V DA EXECUÇÃO ORÇAMENTÁRIA
 
-**Art. 103** - A execução dos orçamentos do Município se refle- tirá na obtenção de suas receitas próprias, transferências e outras bem como na utilização das dotações consignadas as despesas para execuçao dos programas nele determinados, observado sempre o princi pio do equilíbrio. Art. 104 - O Prefeito Municipal fará publicar, até trinta' (30) dias após o encerramento de cada bimestre, relatório resumido' da execução orçamentária. Art. 105 - As alterações orçamentárias durante o exercício' se representarão: I - pelos créditos adicionais, suplementares, especiais e extraordinários;
+**Art. 103** - A execução dos orçamentos do Município se refletirá na obtenção de suas receitas próprias, transferências e outras bem como na utilização das dotações consignadas as despesas para execuçao dos programas nele determinados, observado sempre o princi pio do equilíbrio. Art. 104 - O Prefeito Municipal fará publicar, até trinta' (30) dias após o encerramento de cada bimestre, relatório resumido' da execução orçamentária. Art. 105 - As alterações orçamentárias durante o exercício' se representarão: I - pelos créditos adicionais, suplementares, especiais e extraordinários;
 
 - 45 -
 
@@ -1439,7 +1439,7 @@ parágrafo Único - O remanejamento, a transferªncia e a trans posição soment
 
 **Art. 106** - Na efetivação dos empenhos sobre as dotações fixa das para cada despesa será emitido o documento Nota de Empenho que conterá as características já determinadas nas normas gerais de Di reito Financeiro.
 
-**§ 19** - Fica dispensada a emissáo da Nota de Empenho nos se guintes casos: I despesas relativas a pessoal e seus encargos; 11 constribuições para o PASEP; 111- amortização,juros e serviços de empréstimos e financia- mentos obtidos;
+**§ 19** - Fica dispensada a emissáo da Nota de Empenho nos se guintes casos: I despesas relativas a pessoal e seus encargos; 11 constribuições para o PASEP; 111- amortização,juros e serviços de empréstimos e financiamentos obtidos;
 
 IV - despesas relativas a consumo de água, energia elétrica, utilização dos serviços de telefone, postais e telegráficos e ou tros que vierem a ser definidos por atos normativos próprios.
 
@@ -1449,7 +1449,7 @@ IV - despesas relativas a consumo de água, energia elétrica, utilização dos 
 
 **Art. 107** - As receitas e as despesas orçamentárias serao mo vimentadas através de caixa única, regularmente instituída.
 
-parágrafo Único - A Câmara Municipal terá sua própria tesou- raria, por onde movimentará os recursos que lhe forem liberados.
+parágrafo Único - A Câmara Municipal terá sua própria tesouraria, por onde movimentará os recursos que lhe forem liberados.
 
 **Art. 108** - As disposições de caixa do Município e de suas en tidades da administração indireta, inclusive dos fundos especiais e fundações instituídas e mantidas pelo Poder Público Municipal, se rao depositadas em instituições oficiais. Parágrafo Único - As arrecadações das receitas próprias do Município e de suas entidades da administração indireta, poderão
 
@@ -1467,7 +1467,7 @@ ser feitas através da rede bancária privada, mediante convênio.
 
 a) comprovadamente, os saldos de caixa e banco não tiverem' numerários suficientes;
 
-b) os diaristas receberão seus salários seus salários sema- nalmente;
+b) os diaristas receberão seus salários seus salários semanalmente;
 
 **§ 29** - As despesas com pessoal predominarão sobre as demais.
 
@@ -1477,7 +1477,7 @@ b) os diaristas receberão seus salários seus salários sema- nalmente;
 
 **Art. 111** - A contabilidade do Municipio obedecerá, na org~ nização do seu sistema administrativa e informativo e nos seus prQ cedimentos, aos principios fundamentais de contabilidade e as nor mas estabelecidas na legislação pertinente.
 
-**Art. 112** - A Câmara Municipal terá a sua própria contabili- dade.
+**Art. 112** - A Câmara Municipal terá a sua própria contabilidade.
 
 ##### SEÇÃO VIII DAS CONTAS MUNICIPAIS
 
@@ -1517,7 +1517,7 @@ parágrafo Único - A remuneraçao de que trata o caput deste artigo, será fixa
 
 **Art. 119** - A alienação de bens municipais se fará de con forrnidade com a legislação pertinente.
 
-**Art. 120** - O uso de bens municipais por terceiros poderá' ser feito mediante concessao, permiss~o ou autorização, conforme o interesse público o exigir. Parágrafo Único - O Município poderá ceder seus bens a ou tros entes públicos, inclusive os da administração indireta, des de que atendido o interesse público. Art. 121 - O Município poderá ceder a particulares, para serviços de caráter transitório, conforme regulamentação a ser ex- pedida pelo Prefeito Municipal, máquinas e operadores da Prefeitu- ra desde que os serviços da municipalidade não sofram prejuízos e o interessado recolha, previamente, a remuneraçao arbitrada e assi ne o termo de responsabilidade pela conservaçao e devolução dos bens cedidos. Art. 122 - A concessao administrativa dos bens municipais' de uso especial e dominiais dependerá de lei e de licitação e far- se-á mediante contrato por prazo determinado, sob pena de nulidade do ato.
+**Art. 120** - O uso de bens municipais por terceiros poderá' ser feito mediante concessao, permiss~o ou autorização, conforme o interesse público o exigir. Parágrafo Único - O Município poderá ceder seus bens a ou tros entes públicos, inclusive os da administração indireta, des de que atendido o interesse público. Art. 121 - O Município poderá ceder a particulares, para serviços de caráter transitório, conforme regulamentação a ser expedida pelo Prefeito Municipal, máquinas e operadores da Prefeitura desde que os serviços da municipalidade não sofram prejuízos e o interessado recolha, previamente, a remuneraçao arbitrada e assi ne o termo de responsabilidade pela conservaçao e devolução dos bens cedidos. Art. 122 - A concessao administrativa dos bens municipais' de uso especial e dominiais dependerá de lei e de licitação e far-se-á mediante contrato por prazo determinado, sob pena de nulidade do ato.
 
 **§ 19** - A licitação poderá ser dispensada nos casos permitl do na legislação aplicada.
 
@@ -1535,13 +1535,13 @@ Praça Preeidente Kennedy, 126 Cachoeirinha - PE
 
 **Art. 124** - O órgão competente do Municipio será obrigado, independentemente de despacho de qualquer autoridade, a abrir inquf rito administrativo e a propor, se for o caso, a competente ação c~ vil e penal contra qualquer servidor, sempre que forem apresentadas denúncias contra o extravio e os danos de bens municipais.
 
-**Art. 125** - O Municipio, preferentemente à venda ou à doação de bens imóveis, concederá direito real de uso, mediante concorrên- cia. Parágrafo Único - A concorrência poderá ser dispensada qua~ do o uso se destinar a concessionário do serviço público, entidades assistenciais ou verificar-se relevante interesse público na conces são, devidamente justificado.
+**Art. 125** - O Municipio, preferentemente à venda ou à doação de bens imóveis, concederá direito real de uso, mediante concorrência. Parágrafo Único - A concorrência poderá ser dispensada qua~ do o uso se destinar a concessionário do serviço público, entidades assistenciais ou verificar-se relevante interesse público na conces são, devidamente justificado.
 
 #### CAPíTULO VIII DAS OBRAS E SERVIÇOS-PÚBLICOS
 
 **Art. 126** - É de responsabilidade do Hunicipio, mediante li citação e de conformidade com os interesses e as necessidades da p~ pulação, prestar serviços públicos, diretamente ou sob regime de concessao ou permissão, bem como realizar obras públicas, podendo ' contratá-Ias com particulares através de processo licitatório.
 
-**Art. 127** - Nenhuma obra pública, salvo os casos de extrema' urgência devidamente justificados, será realizada sem que conste: I - o respectivo projeto; 11 o orçamento do seu custo; 111- a indicação dos recursos financeiros para o atendimen- to das respectivas despesas;
+**Art. 127** - Nenhuma obra pública, salvo os casos de extrema' urgência devidamente justificados, será realizada sem que conste: I - o respectivo projeto; 11 o orçamento do seu custo; 111- a indicação dos recursos financeiros para o atendimento das respectivas despesas;
 
 IV - a viabilidade do empreendimento, sua conveniência e oportunidade para o interesse público;
 
@@ -1559,11 +1559,11 @@ Praça Pr eaide n te Kennedy, 126 Cacho e ir irih.e - PE
 
 **§ 29** - Os serviços concedidos ou permitidos ficarão sempre sujeitos a regulamentação e a fiscalização da administração munici pal, cabendo ao Prefeito Municipal aprovar as tarifas respectivas.
 
-**Art. 129** - Os usuários estarão representados nas entidades prestadoras de serviços públicos na forma que dispuser a legisl~ ' çao municipal, assegurando-se sua participação em decisões relati- vas a: I planos e programas de expansao de serviços; 11 - revisão da base de cálculo dos custos operacionais; 111- política tarifária;
+**Art. 129** - Os usuários estarão representados nas entidades prestadoras de serviços públicos na forma que dispuser a legisl~ ' çao municipal, assegurando-se sua participação em decisões relativas a: I planos e programas de expansao de serviços; 11 - revisão da base de cálculo dos custos operacionais; 111- política tarifária;
 
 IV - nível de atendimento da população em termos da quantl dade e da qualidade; V - mecanismo para atenção de\_pedidos e reclamações dos usuários, inclusive para apuração de danos causados a terceiros.
 
-parágrafo Único - Em se tratando de empresas concessioná rias ou permissionárias de serviços públicos, a obrigatoriedade mencionada neste artigo deverá constar do contrato concessão ou permissão. Art. 130 - As entidades prestadoras de serviços públicos' são obrigadas, pelo menos uma vez por ano, a dar ampla publicidade de suas atividades, informando em especial, sobre planos de expan- são, aplicação de recursos financeiros e realização de programas ' de trabalho. Art. 131 '- Nos contratos de concessao ou permissão de ser iços públicos serão estabelecidos, entre outros:
+parágrafo Único - Em se tratando de empresas concessioná rias ou permissionárias de serviços públicos, a obrigatoriedade mencionada neste artigo deverá constar do contrato concessão ou permissão. Art. 130 - As entidades prestadoras de serviços públicos' são obrigadas, pelo menos uma vez por ano, a dar ampla publicidade de suas atividades, informando em especial, sobre planos de expansão, aplicação de recursos financeiros e realização de programas ' de trabalho. Art. 131 '- Nos contratos de concessao ou permissão de ser iços públicos serão estabelecidos, entre outros:
 
 I os direitos dàs usuários, inclusive as hipóteses de gratuidade; 11 - as regras para remuneraçao do capital e para garantir o equilíbrio econômico e financeiro do contrato;
 
@@ -1573,13 +1573,13 @@ CASA VEREADOR CÍCERO CINTRA
 
 Praça Pr eaide n te Kennedy, 126 CachOt'irinha - PE
 
-111 - as normas que possam comprovar eficiência no atendim~ to do interesse público, bem como permitir a fiscalização pelo Muni cípio, de modo a manter o serviço contínuo, adequado e acessível. IV - as regras para orientar a revisão periódica das bases' de cálculo dos custos operacionais e da remuneração do capital ain- da que estipuladas em contrato anterior; V - a remuneração dos serviços prestados aos usuários dire tos, assim como a responsabilidade de cobertura dos custos por co brança e outros agentes beneficiados pela existência dos serviços; VI - as condições de prorrogação, caducidade, rescisão e re versao da concessao ou permissão.
+111 - as normas que possam comprovar eficiência no atendim~ to do interesse público, bem como permitir a fiscalização pelo Muni cípio, de modo a manter o serviço contínuo, adequado e acessível. IV - as regras para orientar a revisão periódica das bases' de cálculo dos custos operacionais e da remuneração do capital ainda que estipuladas em contrato anterior; V - a remuneração dos serviços prestados aos usuários dire tos, assim como a responsabilidade de cobertura dos custos por co brança e outros agentes beneficiados pela existência dos serviços; VI - as condições de prorrogação, caducidade, rescisão e re versao da concessao ou permissão.
 
 Parágrafo Único - Na concessão ou permissão de serviços pQ blicos, o Município reprimirá qualquer forma de abuso do poder eco nômico, principalmente as que visem a dominação do mercado, a explQ raçao monopolística e ao aumento abusivo de lucros.
 
 **Art. 132** - O Município deverá revogar a concessão ou permis- sao dos serviços que forem executados em desconformidade com o con trato ou ato pertinente, bem como daqueles que se revelarem manifes tamente insatisfatórios para o atendimento dos usuários.
 
-**Art. 133** - As licitações para concessão ou permissão de ser -iços públicos deverão ser precedidas de ampla publicidade, inclusi ve jornais da capital do Estado, mediante edital de comunicado resu mido. Art. 134 - As tarifas dos serviços públicos prestados diret~ mente pelo Município ou por órgão de sua administração descentrali- zada serão fixadas pelo Prefeito Municipal, cabendo à câmara Munic~ pal definir os serviços que serao remunerados pelo custo, acima do custo e abaixo do custo, tendo em vista seu interesse econômico e social. Art. 135 - O Município poderá consorciar-se com outros Muni- cípios para a realização de obras e ou prestação de serviços públi- cos de interesse comum. parágrafo Único - O Município deverá propiciar meios para criação, nos consórcios, de órgãos consultivos constituídos por ci dadãos não pertencentes ao serviço público municipal.
+**Art. 133** - As licitações para concessão ou permissão de ser -iços públicos deverão ser precedidas de ampla publicidade, inclusi ve jornais da capital do Estado, mediante edital de comunicado resu mido. Art. 134 - As tarifas dos serviços públicos prestados diret~ mente pelo Município ou por órgão de sua administração descentralizada serão fixadas pelo Prefeito Municipal, cabendo à câmara Munic~ pal definir os serviços que serao remunerados pelo custo, acima do custo e abaixo do custo, tendo em vista seu interesse econômico e social. Art. 135 - O Município poderá consorciar-se com outros Municípios para a realização de obras e ou prestação de serviços públicos de interesse comum. parágrafo Único - O Município deverá propiciar meios para criação, nos consórcios, de órgãos consultivos constituídos por ci dadãos não pertencentes ao serviço público municipal.
 
 **Art. 136** - Ao Município é facultado conveniar com a União ou 52 --
 
@@ -1587,13 +1587,13 @@ CASA VEREADOR CíCERO CJNTRA
 
 Praça Pr eaide n te Kennedy, 126 CachOl:"irillha - PE
 
-com o Estado a prestação de serviços públicos de sua competência ' privativa, quando lhe faltarem recursos técnicos ou financeiros p~ ra a execuçao do serviço e, padrões adequados, ou quando houver in teresse mútuo para a celebração do convênio. Parágrafo Único - Na celebração de convênios de que trata' este artigo deverá o Município: I - propor os planos de expansao dos serviços públicos; 11 propor critérios para fixação de tarifas; 111 - realizar avaliação periódica da prestação de servi ços; Art. 137 - A criação pelo Município de entidade da admini~ tração indireta para execuçao de obras ou prestação de serviços p~ blicos só será permitida caso a entidade possa assegurar sua auto- sustentação financeira. Art. 138 - Os órgãos colegiados das entidades da admini~ , tração indireta do Município terão a participação obrigatória de um representante de seus servidores, eleito por estes mediante vo to direto e secreto, conforme regulamentação a ser expedida por ato do Prefeito Municipal.
+com o Estado a prestação de serviços públicos de sua competência ' privativa, quando lhe faltarem recursos técnicos ou financeiros p~ ra a execuçao do serviço e, padrões adequados, ou quando houver in teresse mútuo para a celebração do convênio. Parágrafo Único - Na celebração de convênios de que trata' este artigo deverá o Município: I - propor os planos de expansao dos serviços públicos; 11 propor critérios para fixação de tarifas; 111 - realizar avaliação periódica da prestação de servi ços; Art. 137 - A criação pelo Município de entidade da admini~ tração indireta para execuçao de obras ou prestação de serviços p~ blicos só será permitida caso a entidade possa assegurar sua auto-sustentação financeira. Art. 138 - Os órgãos colegiados das entidades da admini~ , tração indireta do Município terão a participação obrigatória de um representante de seus servidores, eleito por estes mediante vo to direto e secreto, conforme regulamentação a ser expedida por ato do Prefeito Municipal.
 
 #### CAPÍTULO IX DO PLANEJAMENTO MUNICIPAL
 
 ##### SEÇÃO I DISPOSIÇÕES GERAIS
 
-**Art. 139** - O Governo Municipal manterá processo permanente de planejamento, visando promover o desenvolvimento do Município, o bem-estar da população e a melhoria da prestação de serviços pu . licos municipais. parágrafo Único - O desenvolvimento do Município terá por objetivo a realização plena de seu potencial económico e a redução das desigualdades sociais no acesso aos bens e serviços, respeita- das as vocaçoes, as peculiaridades e a cultura locais e preservado o seu patrimõnio ambiental, natural e construído.
+**Art. 139** - O Governo Municipal manterá processo permanente de planejamento, visando promover o desenvolvimento do Município, o bem-estar da população e a melhoria da prestação de serviços pu . licos municipais. parágrafo Único - O desenvolvimento do Município terá por objetivo a realização plena de seu potencial económico e a redução das desigualdades sociais no acesso aos bens e serviços, respeitadas as vocaçoes, as peculiaridades e a cultura locais e preservado o seu patrimõnio ambiental, natural e construído.
 
 **Art. 140** - O processo de planejamento municipal deverá con siderar os aspectos técnicos e políticos envolvidos na fixação de objetivos, diretrizes e metas para a ação municipal, propiciando '
 
@@ -1603,7 +1603,7 @@ CAMARA MUNICIPAL DE CACHOEIRINHA CASA VEREADOR CÍCERO CINTRA
 
 P raça Presidente Kennedy, 126 Cacho<,iril1ha - PE
 
-que autoridades, técnicos de planejamento, executores e representa~ tes da sociedade civil participem do debate sobre os problemas I' cais e as alternativas para o seu enfrentamento, buscando conciliar interesses e solucionar conflitos. Art. 141 - O planejamento municipal deverá orientar-se p~ los seguintes princípios básicos: r democracia e transparência no acesso as informações ' disponíveis; rr - eficiência e eficácia na utilização dos recursos financeiros, técnicos e humanos disponíveis; rrr - complementariedade e integração de políticas, planos' e programas setoriais; rv - viabilidade técnica e econômica das proposições, ava liada a partir do interesse social da solução e dos benefícios p~ - blicos; v - respeito e adequação à realidade local e regional em consonância com os planos e programas estaduais e federais existen- tes. Art. 142 - A elaboração e a execuçao dos planos e dos pr~ , gramas do Governo Municipal obedecerão-às diretrizes do plano dire- tor e terão acompanhamento e ~valiação permanentes, de modo a gara~ tir o seu êxito e assegurar sua continuidade no horizonte de tempo' necessário. Art. 143 - O planejamento das atividades do Governo Munici- pal obedecerá as diretrizes deste capítulo e será feito por meio de elaboração e manutenção atualizada, entre outros, dos seguintes instrumentos: r - plano diretor; rr - plano de governo; rrr - lei de diretrizes orçamentárias; rv - orçamento anual; V - plano plurianual.
+que autoridades, técnicos de planejamento, executores e representa~ tes da sociedade civil participem do debate sobre os problemas I' cais e as alternativas para o seu enfrentamento, buscando conciliar interesses e solucionar conflitos. Art. 141 - O planejamento municipal deverá orientar-se p~ los seguintes princípios básicos: r democracia e transparência no acesso as informações ' disponíveis; rr - eficiência e eficácia na utilização dos recursos financeiros, técnicos e humanos disponíveis; rrr - complementariedade e integração de políticas, planos' e programas setoriais; rv - viabilidade técnica e econômica das proposições, ava liada a partir do interesse social da solução e dos benefícios p~ - blicos; v - respeito e adequação à realidade local e regional em consonância com os planos e programas estaduais e federais existentes. Art. 142 - A elaboração e a execuçao dos planos e dos pr~ , gramas do Governo Municipal obedecerão-às diretrizes do plano diretor e terão acompanhamento e ~valiação permanentes, de modo a gara~ tir o seu êxito e assegurar sua continuidade no horizonte de tempo' necessário. Art. 143 - O planejamento das atividades do Governo Municipal obedecerá as diretrizes deste capítulo e será feito por meio de elaboração e manutenção atualizada, entre outros, dos seguintes instrumentos: r - plano diretor; rr - plano de governo; rrr - lei de diretrizes orçamentárias; rv - orçamento anual; V - plano plurianual.
 
 **Art. 144** - Os instrumentos de planejamento municipal meneio nados no artigo anterior deverão incorporar as propostas constantes dos planos e dos programas setoriais do Município, dadas as suas im plicações para o desenvolvimento local.
 
@@ -1615,11 +1615,11 @@ Praça Peeaiderrte Kennedy, 126 Cacho eir in ha - PE
 
 SEÇÃO 11 DA COOPERAÇÃO DAS ASSOCIAÇÕES NO PLANEJAMENTO MUNICIPAL
 
-**Art. 145** - O Município buscará, por todos os meios ao seu' alcance, a cooperação das associações representativas no planejame~ to municipal. Parágrafo Único - Para fins deste artigo, entende-se como associação representativa qualquer grupo organizado, de fins líci ' tos, que tenha legitimidade para representar seus filiados indepen- dentemente de seus objetivos ou natureza jurídica.
+**Art. 145** - O Município buscará, por todos os meios ao seu' alcance, a cooperação das associações representativas no planejame~ to municipal. Parágrafo Único - Para fins deste artigo, entende-se como associação representativa qualquer grupo organizado, de fins líci ' tos, que tenha legitimidade para representar seus filiados independentemente de seus objetivos ou natureza jurídica.
 
 **Art. 146** - O Município submeterá à apreciação das associa çoes, antes de encaminhá-Io à câmara Municipal, os projetos de lei do plano plurianual, do orçamento anual e do plano diretor, a fim' de receber sugestões quanto à oportunidade e o estabelecimento de prioridades das medidas propostas. parágrafo Único - Os projetos de que trata este artigo fic~ rao a disposição das associações durante 30 (trinta) dias, antes das datas fixadas para a sua remessa à câmara Municipal.
 
-**Art. 147** - A convocação das en~idades mencionadas neste ca- pítulo, far-se-á por meio de ofício, devidamente protocolado.
+**Art. 147** - A convocação das en~idades mencionadas neste capítulo, far-se-á por meio de ofício, devidamente protocolado.
 
 #### CAPÍTULO X DAS POLÍTICAS MUNICIPAIS
 
@@ -1627,7 +1627,7 @@ SEÇÃO 11 DA COOPERAÇÃO DAS ASSOCIAÇÕES NO PLANEJAMENTO MUNICIPAL
 
 **Art. 148** - A saúde é direito de todos os munícipes e dever o Poder Público, assegurada mediante políticas sociais e econômi as que visem à eliminação do risco de doênças e outros ôgrôvos e a acesso universal e igualitário as ações e serviços para sua pr~ ~ çao, proteção e recuperaçao.
 
-**Art. 149** - Para atingir os objetivos estabelecidos no art~ g anterior, o Município promovera por todos os meios ao seu alcan- ce: I condições dígnas de trabalho, saneamento, moradia, alimentação, educação, transporte e lazer;
+**Art. 149** - Para atingir os objetivos estabelecidos no art~ g anterior, o Município promovera por todos os meios ao seu alcance: I condições dígnas de trabalho, saneamento, moradia, alimentação, educação, transporte e lazer;
 
 - 55 -
 
@@ -1639,7 +1639,7 @@ P raça Presidente Kennedy, 126 CachOt'irinha - PE
 
 **Art. 150** - As ações de saúde são de relevância pública, de vando sua execução ser feita através de serviços públicos e, compl~ mentarmente, através de serviços de terceiros. Parágrafo Único - É vedado ao Município cobrar do usuario p~ ia prestação de serviço de assistência à saúde mantidos pelo poder' Público ou contratados com terceiros.
 
-**Art. 151** - são atribuições do Município, no âmbito do siste- ma único de saúde:
+**Art. 151** - são atribuições do Município, no âmbito do sistema único de saúde:
 
 I - planejar, organizar, gerir, controlar e avaliar as açoes e os serviços de saúde; 11 - planejar, programar e organizar a rede regionalizada dos SUS, em articulação com a sua direção estadual; 111- gerir, executar, controlar e avaliar as ações referen ' tes as condições e aos ambientes de trãbalho;
 
@@ -1673,15 +1673,15 @@ XI - autorizar a instalação de serviços privados de saúde e fiscalizar-lhes 
 
 **Art. 152** - As ações e os serviços da saúde realizados no Mu nicípio integram urna rede regionalizada e hierarquizada constituin do o Sistema Único de Saúde no ãmbito do Município, organizado de acordo com as seguintes diretrizes:
 
-I - comando único exercido pela Secretaria Municipal de Saúde ou equivalente; 11 - integridade na prestação das ações de saúde; 111- participação, em nível de decisão, de entidades repre- sentativas dos usuários, dos trabalhadores de saúde e dos represe~ tantes governamentais na formulação, gestão e controle da política municipal e das ações de saúde através do Conselho Municipal de ca ráter deliberativo e paritário;
+I - comando único exercido pela Secretaria Municipal de Saúde ou equivalente; 11 - integridade na prestação das ações de saúde; 111- participação, em nível de decisão, de entidades representativas dos usuários, dos trabalhadores de saúde e dos represe~ tantes governamentais na formulação, gestão e controle da política municipal e das ações de saúde através do Conselho Municipal de ca ráter deliberativo e paritário;
 
-IV - direito do indivíduo de obter informações e esclareci- mentos sobre assuntos pertinentes a promoção, proteção e recupera- ção de sua saúde e da coletividade.
+IV - direito do indivíduo de obter informações e esclarecimentos sobre assuntos pertinentes a promoção, proteção e recuperação de sua saúde e da coletividade.
 
 **Art. 153** - O Prefeito convocará anualmente o Conselho Muni cipal de Saúde para avaliar a situação-do Município, com ampla pa~ ticipação da sociedade e fixar as diretrizes gerais da política de saúde do Município.
 
 **Art. 154** - A lei disporá sobre a organização e o funciona' mento do Conselho Municipal de Saúde, que terá as seguintes atri ' buições: I - formular a política municipal de saúde, a partir das diretrizes emanadas da Conferência Municipal de Saúde; 11 - planejar e fiscalizar a distribuição dos recursos a saúde;
 
-III- aprovar a instalação e o funcionamento de novos servi- ços públicos ou privados de saúde, atendidas as diretrizes do pl~ no Municioal de Saúde.
+III- aprovar a instalação e o funcionamento de novos serviços públicos ou privados de saúde, atendidas as diretrizes do pl~ no Municioal de Saúde.
 
 **Art. 155** - As instituições privadas poderão participar de forma complementar do Sistema Único de Saúde, mediante contrato de direito público ou convênio, tendo preferência as entidades filan- tr6picas e as sem fins lucrativos.
 
@@ -1695,7 +1695,7 @@ Praça Pr eaiderrte Kennedy, 126 Cecho e ir inbe - PE
 
 **§ 19** - Os recursos destinados as açoes e aos serviços de saúde no Município constituirão o Fundo Municipal de Saúde, confor e dispuser a lei.
 
-**§ 29** - É vedada a destinação de recursos públicos para au- xílios ou subvenções ãs instituições privadas com fins lucrativos.
+**§ 29** - É vedada a destinação de recursos públicos para auxílios ou subvenções ãs instituições privadas com fins lucrativos.
 
 **§ 39** - O montante das despesas de saúde não será inferior' a 10% (dez por cento) das despesas globais do orçamento anual do Município, computadas as transferências constitucionais.
 
@@ -1707,7 +1707,7 @@ I atendimento em creche e pr~-escolar as crianças de ze ro a seis anos de idade
 
 II - o ensino noturno regular, adequado as condições do educando.
 
-**Art. 159** - O Município promoverá, anualmente, o recensea ' mento da população escolar e fará a chamada dos educandos. Art. 160 - O calendário escolar municipal será flexível e adequado às peculiaridades climáticas e às condições sociais e eco nômicas dos alunos. Art. 161 - Os currículos escolares serao adequados às pec~ liaridades do Município e valorizarão sua cultura e seu patrimônio histórico, artístico, cultural e ambiental. Art. 162 - O Município promoverá a educação pr~-escolar e o ensino de 19 grau, com a colaboração da sociedade e a cooperação t~cnica e financeira da União e do Estado, visando ao pleno desen- volvimento a pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.
+**Art. 159** - O Município promoverá, anualmente, o recensea ' mento da população escolar e fará a chamada dos educandos. Art. 160 - O calendário escolar municipal será flexível e adequado às peculiaridades climáticas e às condições sociais e eco nômicas dos alunos. Art. 161 - Os currículos escolares serao adequados às pec~ liaridades do Município e valorizarão sua cultura e seu patrimônio histórico, artístico, cultural e ambiental. Art. 162 - O Município promoverá a educação pr~-escolar e o ensino de 19 grau, com a colaboração da sociedade e a cooperação t~cnica e financeira da União e do Estado, visando ao pleno desenvolvimento a pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.
 
 - 58 -
 
@@ -1715,9 +1715,9 @@ CASA VEREADOR CÍCERO CINTRA
 
 P raça Presidente Kennedy, 126 Cachoeirinha - PE
 
-**Art. 163** - O Poder Público Municipal assegurara, na promo- çao da educação pré-escolar e do ensino de 19 grau, a observância' dos seguintes priclpios:
+**Art. 163** - O Poder Público Municipal assegurara, na promoçao da educação pré-escolar e do ensino de 19 grau, a observância' dos seguintes priclpios:
 
-I - igualdade de condições para o acesso e permanência na escola; 11 - garantia de ensino fundamental, obrigat6rio e gratui- to, na rede escolar municipal, inclusive para os que a ela não ti- verem acesso na idade pr6pria; 111- garantia de padrão de qualidade;
+I - igualdade de condições para o acesso e permanência na escola; 11 - garantia de ensino fundamental, obrigat6rio e gratuito, na rede escolar municipal, inclusive para os que a ela não tiverem acesso na idade pr6pria; 111- garantia de padrão de qualidade;
 
 IV - gestão democrática do ensino; V pluralismo de idéias e de concepções pedag6gicas;
 
@@ -1729,7 +1729,7 @@ VIII- atendimento ao educando, no ensino fundamental, atra ves de programas supl
 
 ~ Art. 164 .- O Poder Executivo submeterá a aprovaçao da Câma ra, no prazo de cento e oitenta dias, contados da vigência desta ' lei, projeto de lei estruturando o sistema municipal de ensino, que conterá, obrigatoriamente, a organização administrativa e técnico- pedag6gica do 6rgão municipal de educação, bem como os projetos de leis complementares que instituam: I - o\_p~ano de carreira do magistério municipal; 11 - ? estatuto do magistério ~unicipal;). Ir- a~rganização da gestão democrática do ensino público municipal;
 
---.--- IV~ V~- "'-- o Conselho o plano municipal Municipal plurianual de Educação; de educação.- , Art. 165 - Ao membro do magistério municipal serão assegu- rados: I - plano de carreira, com promoçao horizontal e vertical, mediante critério justo de aferição do tempo de serviço efetivamen
+--.--- IV~ V~- "'-- o Conselho o plano municipal Municipal plurianual de Educação; de educação.- , Art. 165 - Ao membro do magistério municipal serão assegurados: I - plano de carreira, com promoçao horizontal e vertical, mediante critério justo de aferição do tempo de serviço efetivamen
 
 - 59 .-
 
@@ -1743,7 +1743,7 @@ IV - participação na gestão do ensino público municipal; r--y V - estatuto d
 
 **Art. 166** - A lei assegurara, na gestão das escolas da rede' municipal, a participação efetiva de todos os segmentos sociais en volvidos no processo educacional, podendo, para esse fim, instituir conselhos comunitários escolares em cada unidade educacional ou e leição da direção escolar.
 
-parágrafo Único - No caso de eleição da direção da escola a escolha recairá, obrigatoriamente, sobre membro efetivo do magisté- rio municipal, assegurado mandato de, pelo menos, um ano, admitida' a recondução.
+parágrafo Único - No caso de eleição da direção da escola a escolha recairá, obrigatoriamente, sobre membro efetivo do magistério municipal, assegurado mandato de, pelo menos, um ano, admitida' a recondução.
 
 **Art. 167** - Fica assegurada a particição do magistério muni cipal, mediante representações em comissões de trabal~ a serem re gulamentadas através de decreto do Poder Executivo, na elaboração ' dos projetos de lei complementares relativos a:
 
@@ -1765,9 +1765,9 @@ Praça Presidente Kennedy, 126 Cachoeirinba - PE
 
 **Art. 171** - O Municipio aplicará, anualmente, nunca menos de vinte e cinco (25%) por cento da receita resultante de impostos e de transferências governamentais na manutenção e desenvolvimento ' exclusivo do ensino público municipal.
 
-Parágrafo Único - Não se incluem no percentual previsto ne~ te artigo as verbas do orçamento municipal destinadas a atividades culturais, desportivas e recreativas promovidas pela Municipalida- de. Art. 172 - As verbas do orçamento municipal de educação se rao aplicadas, com exclusividade, na manutenção e ampliação de re de escolar mantida pelo Municipio, enquanto não for plenamente a tendida a demanda de vagas para o ensin9 público. Art. 173 - Fica assegurada a participação de todos os seg- mentos sociais envolvidos no processo educacional do Municipio, quando da elaboraçãodo orçamento municipal de educação.
+Parágrafo Único - Não se incluem no percentual previsto ne~ te artigo as verbas do orçamento municipal destinadas a atividades culturais, desportivas e recreativas promovidas pela Municipalidade. Art. 172 - As verbas do orçamento municipal de educação se rao aplicadas, com exclusividade, na manutenção e ampliação de re de escolar mantida pelo Municipio, enquanto não for plenamente a tendida a demanda de vagas para o ensin9 público. Art. 173 - Fica assegurada a participação de todos os segmentos sociais envolvidos no processo educacional do Municipio, quando da elaboraçãodo orçamento municipal de educação.
 
-parágrafo Único - A participação de que trata este artigo ' sera regulamentada através de decreto do Poder Executivo, no prazo de noventa dias contados da vigência desta lei . ./'--- Art. 174 - O plano municipal de educação, plurianual, refe- rir-se-á ao ensino de 19 grau e a educação pré-escolar, incluindo, obrigatoriamente, todos os estabelecimentos de ensino público se diados ~Municipio. parágrafo Único - O plano de que trata este artigo poderá ' ser elaborado em conjunto ou de comum acordo com a rede escolar mantida pelo Estado, na forma estabelecida pela legislação federaL
+parágrafo Único - A participação de que trata este artigo ' sera regulamentada através de decreto do Poder Executivo, no prazo de noventa dias contados da vigência desta lei . ./'--- Art. 174 - O plano municipal de educação, plurianual, referir-se-á ao ensino de 19 grau e a educação pré-escolar, incluindo, obrigatoriamente, todos os estabelecimentos de ensino público se diados ~Municipio. parágrafo Único - O plano de que trata este artigo poderá ' ser elaborado em conjunto ou de comum acordo com a rede escolar mantida pelo Estado, na forma estabelecida pela legislação federaL
 
 **Art. 175** - O Municipio, no exercicio de sua competência:
 
@@ -1785,7 +1785,7 @@ Praça Pr eaide n te Kennedy, 126 Cacho eir in ha - PE
 
 **Art. 178** - É vedada ao Município a subvenção de entidades' esportivas profissionais.
 
-**Art. 179** - Será subvencionada pelo Município a associação desportiva amadora que possua alvará concedido pelo Conselho Regio nal de Desportos, e que esteja filiada à Federação ou a uma Liga Desportiva. Art. 180 - O Poder Executivo re~peitará a autonomia das as sociações desportivas e entidades dirigentes do desporto, quanto a sua organização e funcionamento. Art. 181 - O Município incentivará o lazer como forma de promoção social. Art. 182 - O Município deverá estabelecer e implantar polí- ticas de educação para a ~segurança do trânsito, em articulação com O Estado. Art. 183 - O Município, quando da elaboração do plano dire- tor urbano, deverá observar a obrigatoriedade de constar em todos ' os edificios e praças p6blicas, com área igualou superior a mil me tros quadrados, obra de arte, escultura, mural ou relevo escultório de autor pernambucano ou radicado no Estado há, pelo menos, dois anos.
+**Art. 179** - Será subvencionada pelo Município a associação desportiva amadora que possua alvará concedido pelo Conselho Regio nal de Desportos, e que esteja filiada à Federação ou a uma Liga Desportiva. Art. 180 - O Poder Executivo re~peitará a autonomia das as sociações desportivas e entidades dirigentes do desporto, quanto a sua organização e funcionamento. Art. 181 - O Município incentivará o lazer como forma de promoção social. Art. 182 - O Município deverá estabelecer e implantar políticas de educação para a ~segurança do trânsito, em articulação com O Estado. Art. 183 - O Município, quando da elaboração do plano diretor urbano, deverá observar a obrigatoriedade de constar em todos ' os edificios e praças p6blicas, com área igualou superior a mil me tros quadrados, obra de arte, escultura, mural ou relevo escultório de autor pernambucano ou radicado no Estado há, pelo menos, dois anos.
 
 SEÇÃO 111 DA POLíTICA DE ASSISTÉNCIA E PREVIDÉCrA SOCIAL
 
@@ -1799,7 +1799,7 @@ de deficiªncias fisicas e sua integraç~o na sociedade.
 
 Art. 1B5 - Na formulaç~o e desenvolvimento dos programas de assistªncia sOCial, o Município de Cachoeirinha buscará a particip~ ç~o das associações representativas da comunidade, tendo por finali dade: I - executar ações de prevenç~o, tratamento e reabilitaç~o de deficiªncias fisicas, mentais e sensoriais; 11 - O Município, diretamente ou através de auxílio de enti dades privadas de caráter assistencial, regularmente constituídas ' em funcionamento e sem fins lucrativos, prestar~o assistªncia aos ' necessitados, ao menor abandonado ou desvalido, ao superdotado, p~ ranormal e a velhice desamparada; 111- Os auxilios às entidades referidos no inciso 11 deste' artigo somente ser~o concedidos apos a verificaç~o pelo Conselho Mu "'- nicipal dos Direitos da Criança e do Adolescente, que será órg~o técnico e competente do Poder Executivo Municipal, da idoneidade da instituiç~o, da sua capacidade de assistªncia e das necessidades dos assistidos;
 
-IV - Nenhum auxílio sera entregue sem a verificaç~o previs- ta no inciso anterior e, no caso de sUDvenç~o, será suspenso o pag~ mento, se o Tribunal de Contas do Estado n~o aprovar as aplicações' precedentes ou se o órg~o técnico competente verificar que n~o fo ram mantidas as necessidades assistenciais mínimas exigidas; V A . Çkjarª o Conselho Municipal de Defesa dos Direi- tps da Criança 'e do Adolescente, órg~o no~tivo~ deliberativo, co~ ~trolador e fiscalizador da política de atendimento à infância e a juventude, a ser presidido por membro eleito dentre os representan- tes desse conselho, ao qual incumbe a coordenaç~o da política muni cipal de pr~oç~o e defesa dos direitos da criança e do adolescente;
+IV - Nenhum auxílio sera entregue sem a verificaç~o prevista no inciso anterior e, no caso de sUDvenç~o, será suspenso o pag~ mento, se o Tribunal de Contas do Estado n~o aprovar as aplicações' precedentes ou se o órg~o técnico competente verificar que n~o fo ram mantidas as necessidades assistenciais mínimas exigidas; V A . Çkjarª o Conselho Municipal de Defesa dos Direi- tps da Criança 'e do Adolescente, órg~o no~tivo~ deliberativo, co~ ~trolador e fiscalizador da política de atendimento à infância e a juventude, a ser presidido por membro eleito dentre os representantes desse conselho, ao qual incumbe a coordenaç~o da política muni cipal de pr~oç~o e defesa dos direitos da criança e do adolescente;
 
 --
 
@@ -1821,7 +1821,7 @@ Praça Preaiderrte Kennedy, 126 Cachot'irinha - PE
 
 I fomentar a livre iniciativa; 11 privilegiar a geração de empregos; 111- utilizar tecnologias de uso intensivo de mão-de-obra; IV racionalizar a utilização de recursos naturais; V - proteger o meio-ambiente;
 
-VI - proteger os direitos dos usuários dos serviços públi- cos e dos consumidores;
+VI - proteger os direitos dos usuários dos serviços públicos e dos consumidores;
 
 VII- dar tratamento diferenciado a pequena produção artesa nal ou mercantil, as microempresas e as pequenas empresas locais , considerando sua contribuição a democratização de oportunidades e conômicas, inclusive para os grupos sociais mais carentes;
 
@@ -1845,7 +1845,7 @@ CASA VEREADOR CÍCERO CINTRA
 
 Praça Pr eaiderrte Kennedy, 126 Cachoeirinha - PE
 
-sua competência, a realização de investimentos para fomenar e manter a infra-estrutura básica capaz de atrair, apoiar ou incentivar o de senvolvimento das atividades produtivas, seja diretamente ou median- te delegação ao setor pr ivado para esse fim.
+sua competência, a realização de investimentos para fomenar e manter a infra-estrutura básica capaz de atrair, apoiar ou incentivar o de senvolvimento das atividades produtivas, seja diretamente ou mediante delegação ao setor pr ivado para esse fim.
 
 **Art. 189** - A situação do Municipio na zona rural terá corno principais objetivos: I - oferecer meios para assegurar ao pequeno produtor e tr~ balhador rural condições de trabalho e de mercado para os produtos , a rentabilidade dos empreendimentos e a melhoria do padrão de vida ' da familia rural; 11 - garantir o escoamento da produção, sobretudo o abasteci mento alimentar; 111- garantir a utilização racional dos recursos naturais.
 
@@ -1853,9 +1853,9 @@ sua competência, a realização de investimentos para fomenar e manter a infra-
 
 a) coordenar a elaboração e recomendar a aprovaçao do Plano' Municipal de Desenvolvimento Rural, devidamente compatibilizado com as politicas estaduais e federais.
 
-b) participar da elaboração e acomoanhar a execuçao dos pla- nos operativos anuais dos diferentes órgãos atuantes no meio rural ' do municipio, integrando as suas açoes;
+b) participar da elaboração e acomoanhar a execuçao dos planos operativos anuais dos diferentes órgãos atuantes no meio rural ' do municipio, integrando as suas açoes;
 
-c) acompanhar, avaliar e apoiar a execução dos planos e pr~ gramas agricolas em desenvolvimento no municipio, apresentando suge~ tões de medidas corretivas ou ações que possam aumentar a sua eficá- cia. Art. 191 - Todo produto agricola e artesanal produzido e co mercializado no Municipio de Cachoeirinha estará isento de impostos' e taxas municipais. Art. 192 - O Municipio poderá consorciar-se com outras muni cipalidades com vistas ao desenvolvimento de atividades econômicas '
+c) acompanhar, avaliar e apoiar a execução dos planos e pr~ gramas agricolas em desenvolvimento no municipio, apresentando suge~ tões de medidas corretivas ou ações que possam aumentar a sua eficácia. Art. 191 - Todo produto agricola e artesanal produzido e co mercializado no Municipio de Cachoeirinha estará isento de impostos' e taxas municipais. Art. 192 - O Municipio poderá consorciar-se com outras muni cipalidades com vistas ao desenvolvimento de atividades econômicas '
 
 - 65 -
 
@@ -1867,13 +1867,13 @@ de interesse comum, bem como integrar-se em programas de desenvolvi ento regiona
 
 **Art. 193** - O MunicIpio desenvolverá esforços para proteger' o consumidor através de: I orientação e gratuidade de assistência jurIdica, inde-, pendentemente da situação social e econômica do reclamante; 11 - criação de órgãos no âmbito da Prefeitura ou da Câmara Municipal para defesa do consumidor; 111- atuação coordenada com a União e o Estado.
 
-**Art. 194** - O MunicIpio dispensará tratamento jurIdico dife- renciado a microempresa de pequeno porte, assim definida em legisl~ çao municipal. Art. 195 - As microempresas e as empresas de pequeno porte' municipais serao concedidos os seguintes favores fiscais:
+**Art. 194** - O MunicIpio dispensará tratamento jurIdico diferenciado a microempresa de pequeno porte, assim definida em legisl~ çao municipal. Art. 195 - As microempresas e as empresas de pequeno porte' municipais serao concedidos os seguintes favores fiscais:
 
-I - isenção de impostos sobre serviços de qualquer nature- za - ISS; 11 - isenção da taxa de licença para localização de estabe- lecimento; 111- dispensar da escrituração dos livros fiscais estabele- cidos pela legislação tributária do MunicIpio, ficando obrigadas a manter arquivada a documentação relativa aos atos negociais que pr~ ticarem ou em que intervirem;
+I - isenção de impostos sobre serviços de qualquer natureza - ISS; 11 - isenção da taxa de licença para localização de estabelecimento; 111- dispensar da escrituração dos livros fiscais estabelecidos pela legislação tributária do MunicIpio, ficando obrigadas a manter arquivada a documentação relativa aos atos negociais que pr~ ticarem ou em que intervirem;
 
 IV - autorização para utilizarem modelo simplificado de no tas fiscais de serviços ou cupom de máquina registradora, na forma' definida por instrução do órção fazendário da Prefeitura. parágrafo Único - O tratamento diferenciado previsto neste' artigo será dado aos contribuintes citados, desde que atendam as condições estabelecidas na legislação especIfica.
 
-**Art. 196** - O MunicIpio, em caráter precário e por prazo li mitado e definido em ato do Prefeito, permitirá as microempresas se estabelecerem na residência de seus titulares, desde que não preju- diquem as normas ambientais de segurança, de silêncio, de trânsito' e de saúde pública. Parágrafo Único - As microem~resas, desde que trabalhadas ' exclusivamente pel~ famIlia, não terão seus bens ou os seus propri~
+**Art. 196** - O MunicIpio, em caráter precário e por prazo li mitado e definido em ato do Prefeito, permitirá as microempresas se estabelecerem na residência de seus titulares, desde que não prejudiquem as normas ambientais de segurança, de silêncio, de trânsito' e de saúde pública. Parágrafo Único - As microem~resas, desde que trabalhadas ' exclusivamente pel~ famIlia, não terão seus bens ou os seus propri~
 
 - 66 -
 
@@ -1917,15 +1917,15 @@ g) por delegação de competência, autuar os infratores apl! cando sançoes de 
 
 h) denunciar publicamente, através da imprensa, as empresas infratoras;
 
-i) buscar integração, por meios de convênios com os Munici- pios vizinhos, visando melhorar a consecuçao de seus objetivos;
+i) buscar integração, por meios de convênios com os Municipios vizinhos, visando melhorar a consecuçao de seus objetivos;
 
-j) orientar e educar os consumidores através de cartilhas , manuais, folhetos ilustrados, cartazes e de todos os meios de comu- nicaçao de massa; 1) incentivar a organização comunitária e estimular as enti dades existentes;
+j) orientar e educar os consumidores através de cartilhas , manuais, folhetos ilustrados, cartazes e de todos os meios de comunicaçao de massa; 1) incentivar a organização comunitária e estimular as enti dades existentes;
 
 m) pesquisar, informar e divulgar dados sobre o consumo, preços e qualidade de bens e serviços praticados no Municipio.
 
 **Art. 201** O Poder Executivo Municipal apoiará as ativid~ ' des da COMDECON, fornecendo-lhe meios materiais e pecuniários ao de senvolvimento funcional do Conselho.
 
-**Art. 202** - A COMDECON será dirigida por um Presidente esco- lhido pelos membros da Comissão de que trata o artigo 201 desta Lei Orgânica, com as seguintes atribuições: I - assessorar o Prefeito na formação e execuçao da polit~ ca global relacionada com a defesa do consumidor;
+**Art. 202** - A COMDECON será dirigida por um Presidente escolhido pelos membros da Comissão de que trata o artigo 201 desta Lei Orgânica, com as seguintes atribuições: I - assessorar o Prefeito na formação e execuçao da polit~ ca global relacionada com a defesa do consumidor;
 
 II - submeter ao Prefeito os programas de trabalho, medidas, proposições e sugestões objetivando a melhoria das atividades de sua competência;
 
@@ -1965,7 +1965,7 @@ da Adolescente. - O Fundo Municipal da Criança e do Adolescente mobili zara rec
 
 por cento) do seu orçamento municipal.
 
-**Art. 205** - O Município obriga-?e a implantar e a manter or- gao específico para tratar das questões relativas a mulher, que terá sua composição, organização e competência fixada em lei, garantida a participação de mulheres representantes da comunidade com atuação comprovada da defesa de seus direitos.
+**Art. 205** - O Município obriga-?e a implantar e a manter orgao específico para tratar das questões relativas a mulher, que terá sua composição, organização e competência fixada em lei, garantida a participação de mulheres representantes da comunidade com atuação comprovada da defesa de seus direitos.
 
 **Art. 206** - O Município atuará, em cooperaçao com a União e o Estado, visando coibir a exigência de atestado de esterelização e de teste de gravidez como condição para admissão ou permanência no trabalho.
 
@@ -1979,13 +1979,13 @@ Praça Presidente Kennedy, 126 Cacho e ir in ha - PE
 
 **Art. 208** - O Municipio concederá, conforme a lei dispu~er , licença remunerada aos servidores que fizerem adoção na forma da le gislação civil.
 
-**Art. 209** - O Municipio garantirá proteção especial a servi- dora pública gestante, adequando ou mudando temporariamente suas funções, nos tipos de trabalho comprovadamente prejudiciais a sua saúde e a do nascituro, sem que disso decorra qualquer ônus post~ , rio r para o Municipio.
+**Art. 209** - O Municipio garantirá proteção especial a servidora pública gestante, adequando ou mudando temporariamente suas funções, nos tipos de trabalho comprovadamente prejudiciais a sua saúde e a do nascituro, sem que disso decorra qualquer ônus post~ , rio r para o Municipio.
 
 **Art. 210** - Os Conselhos Municipais, inclusive os que contem com a participação comunitária, deverão ser integrados por represen tantes dos grupos ou organizações de mulheres, conforme regulament~ çao a ser expedida pelo Prefeito Municipal.
 
 **Art. 211** É vedado ao Municipio veicular propaganda que re sulte em prática discriminatória.
 
-**Art. 212** - O Municipiogarantirá a implantação, o acompanha- mento e a fiscalização da politica de assistência integral a saúde' da mulher em todas as fases de sua vida de acordo com suas especif! cidades, assegurando nos termos da lei. I - assistência ao pré-natal, parto ou puerpério, incenti- vo ao aleitamento e assistência clinico-ginecolôgica;
+**Art. 212** - O Municipiogarantirá a implantação, o acompanhamento e a fiscalização da politica de assistência integral a saúde' da mulher em todas as fases de sua vida de acordo com suas especif! cidades, assegurando nos termos da lei. I - assistência ao pré-natal, parto ou puerpério, incentivo ao aleitamento e assistência clinico-ginecolôgica;
 
 II - direito à auto-regulação da fertilidade, com livre de cisão da mulher, do homem ou do casal, para exercer a procriação ou para evitá-la, vedada qualquer forma coercitiva de indução; I1I- assistência a mulher em caso de aborto previsto em lei ou de sequelas de abortamento;
 
@@ -2013,7 +2013,7 @@ de orientação e atendimento jurídico, psicológico e social.
 
 **§ 19** - O plano diretor fixará os critérios que asseguram a função social da propriedade, cujo uso e ocu?ação deverão respeitar a legislação urbanística, a proteção do patrimônio ambiental natu ' ral e construído e o interesse da coletividade.
 
-**§ 29** - O plano diretor deverá ser elaborado com participa- ção das entidades representativas da comunidade diretamente interes sada.
+**§ 29** - O plano diretor deverá ser elaborado com participação das entidades representativas da comunidade diretamente interes sada.
 
 **§ 39** - O plano diretor definirá as areas especiais de inte resse social, urbanístico ou ambiental, para os quais será exigido' aproveitamento adequado nos termos previstos na Constituição Fede ' ralo Art. 217 - Para assegurar as funções da cidade, o Poder Exec tivo deverá utilizar instrumentos jurídicos, tributários, fi ~a~ceiros e de controle urbanístico existentes e a disposição do Mu ::i':"cipio.
 
@@ -2029,9 +2029,9 @@ Praça Pr eaide n te Kennedy, 126 Cachoelrinha - PE
 
 I ampliar o acesso a lotes mínimos dotados de infra-estru &- tura básica e serviços por transportes coletivos; 11 - estimular, assistir projetos comunitários e associati ' vos de construção de habitações e serviços; 111- urbanizar, regularizar e titular as areas ocupadas por população de baixa renda, possíveis de urbanização.
 
-**§ 29** - Na promoção de seu programa de habitação popular o Mu nicipio deverá articular-se com órgãos estaduais, regionais e fede- rais competentes e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas . e compati- ' veis com a capacidade econômica da população.
+**§ 29** - Na promoção de seu programa de habitação popular o Mu nicipio deverá articular-se com órgãos estaduais, regionais e federais competentes e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas . e compati- ' veis com a capacidade econômica da população.
 
-**Art. 219** - O Município, em consonância com a sua politica ur bana e segundo o dispoto em seu plano diretor, deverá promover pro- gramas de saneamento básico destinados a melhorar as condições sani tárias e ambientais das áreas urbanas e os níveis de saúde da pop~ lação. Parágrafo Único - A açao do Município deverá orientar-se p~ ra: I - ampliar progressivamente a responsabilidade local pela prestação de serviços de saneamento básico; 11 - executar programas de saneamento em areas pobres ate~ ' dendo a população de baixa renda, com soluções adequadas e de baixo custo para o abastecimento de água e esgoto sanitário; 111- executar programas de educação sanitária e melhorar o nivel de participação das comunidades na solução de seus problemas' de saneamento;
+**Art. 219** - O Município, em consonância com a sua politica ur bana e segundo o dispoto em seu plano diretor, deverá promover programas de saneamento básico destinados a melhorar as condições sani tárias e ambientais das áreas urbanas e os níveis de saúde da pop~ lação. Parágrafo Único - A açao do Município deverá orientar-se p~ ra: I - ampliar progressivamente a responsabilidade local pela prestação de serviços de saneamento básico; 11 - executar programas de saneamento em areas pobres ate~ ' dendo a população de baixa renda, com soluções adequadas e de baixo custo para o abastecimento de água e esgoto sanitário; 111- executar programas de educação sanitária e melhorar o nivel de participação das comunidades na solução de seus problemas' de saneamento;
 
 IV - levar à prática, pelas autoridades competentes, tarifas sociais para os serviços de água.
 
@@ -2047,7 +2047,7 @@ Praça Presidente Kennedy, 126 Cachoeirinha - PE
 
 deverá ser autorizado pelo Poder Executivo, segundo os critérios el tabelecidos em lei municipal.
 
-**§ 19** - O Município poderá exigir, em virtude de lei especí- fica e para as áreas determinadas em seu plano diretor, o adequado' aproveitamento do solo urbano não-edificado, subutilizado ou nao utilizado, nos termos e sob as penas constantes do § 49 do artigo ' 182 da Constituição da República.
+**§ 19** - O Município poderá exigir, em virtude de lei específica e para as áreas determinadas em seu plano diretor, o adequado' aproveitamento do solo urbano não-edificado, subutilizado ou nao utilizado, nos termos e sob as penas constantes do § 49 do artigo ' 182 da Constituição da República.
 
 **§ 29** - As propriedades urbanas que não cumprirem, nos pr~ zos e formas da lei, a exigência de que trata o parágrafo anterior, serao passíveis de desapropriação, com pagamento de indenização em
 
@@ -2061,7 +2061,7 @@ títulos da dívida pública, de emissão previamente autorizada pelo Senado Fed
 
 ##### SEÇÃO VIII DA POLÍTICA DO MEIO AMBIENTE
 
-**Art. 223** - O Município deverá atuar no sentido de assegurar todos os cidadãos o direito ao meio ambiente ecologicamente saud~ , vel e equilibrado, bem de uso comum do povo e essencial a qualidade de vida. Parágrafo Único - Para assegurar efetividade a esse direito o Município deverá articular-se com os órgãos estaduais, regionais' e federais competentes e ainda, quando for o caso, com outros muni- cípios, objetivando a solução de problemas comuns relativos à prot~ çao ambiental.
+**Art. 223** - O Município deverá atuar no sentido de assegurar todos os cidadãos o direito ao meio ambiente ecologicamente saud~ , vel e equilibrado, bem de uso comum do povo e essencial a qualidade de vida. Parágrafo Único - Para assegurar efetividade a esse direito o Município deverá articular-se com os órgãos estaduais, regionais' e federais competentes e ainda, quando for o caso, com outros municípios, objetivando a solução de problemas comuns relativos à prot~ çao ambiental.
 
 **Art. 224** - O Município deverá atuar mediante planejamento '
 
@@ -2073,11 +2073,11 @@ Praça Presidente Kennedy, 126 CachOt"irill ha - PE
 
 controle e fiscalização das atividades, públicas ou privadas, caus~ doras efetivas ou potenciais de alterações significativas no meio - a.: biente.
 
-**Art. 225** - O Municipio, ao promover a ordenação de seu ter- ritório, definirá zoneamento e diretrizes gerais de ocupação que a~ segurem a proteção dos recursos naturais, em consonância com o dis- posto na legislação estadual pertinente.
+**Art. 225** - O Municipio, ao promover a ordenação de seu território, definirá zoneamento e diretrizes gerais de ocupação que a~ segurem a proteção dos recursos naturais, em consonância com o disposto na legislação estadual pertinente.
 
 **Art. 226** - A politica urbana do Municipio e o seu plano di retor deverão contribuir para a proteção do meio ambiente, através' da doação de diretrizes adquadas de uso e ocupação do solo urbano.
 
-**Art. 227** - Nas licenças de parcelamento, loteamento e loca- lização o Municipio exigirá o cumprimento da legislação de proteção ambiental emanada da União e do Estado.
+**Art. 227** - Nas licenças de parcelamento, loteamento e localização o Municipio exigirá o cumprimento da legislação de proteção ambiental emanada da União e do Estado.
 
 **Art. 228** - As empresas concessionárias ou permissionárias de serviços públicos deverão atender aos dispositivos de proteção ' ambiental em vigor, sob pena de não ser renovada a concessão ou pe~ missão pelo Municipio.
 
@@ -2085,7 +2085,7 @@ controle e fiscalização das atividades, públicas ou privadas, caus~ doras efe
 
 **Art. 230** - O Estado e o Municipio estabelecerão programas ' conjuntos, visando ao tratamento dos despejos urbanos e industriais e de residuos sólidos, à proteção e a utilização racional da água ' assim como ao combate às inundações, à erosão e a seca.
 
-**Art. 231** - Fica proibido ao Municipio ou a qualquer pessoa' o entidade pública ou privada, depositar lixo de qualquer natureza n:....... raio de 1 (hum) quilômetro da :3ede do Municipio, das Vilas e PO voados de Cachoe ir inha . Parágrafo Único - Competirá ao Municipio através do Setor ' competente da Prefeitura deste Municipio, destinar local próprio p~ ra depósito de lixo, respeitando-se a distância constante deste ar- tigo.
+**Art. 231** - Fica proibido ao Municipio ou a qualquer pessoa' o entidade pública ou privada, depositar lixo de qualquer natureza n:....... raio de 1 (hum) quilômetro da :3ede do Municipio, das Vilas e PO voados de Cachoe ir inha . Parágrafo Único - Competirá ao Municipio através do Setor ' competente da Prefeitura deste Municipio, destinar local próprio p~ ra depósito de lixo, respeitando-se a distância constante deste artigo.
 
 - 74 -
 
@@ -2101,7 +2101,7 @@ Praça Presidente Kennedy, 126 Oacho eir io ha - PE
 
 **§ 19** - O tempo de serviço dos servidores referidos neste ar tigo será contado corno título quando se submeterem a concurso públl co, para fins de efetivação, na forma da lei.
 
-**§ 29** - Executar os servidores admitidos a outro título nao se aplica o disposto neste artigo aos nomeados para cargos em comis são ou admitidos para função de confiança, nem aos que a lei decla- re livre de exoneraçao.
+**§ 29** - Executar os servidores admitidos a outro título nao se aplica o disposto neste artigo aos nomeados para cargos em comis são ou admitidos para função de confiança, nem aos que a lei declare livre de exoneraçao.
 
 **Art. 234** - Os servidores do Município atualmente regidos p~ 10 regime da Consolidação da Leis do Trabalho (CLT) e que por força do artigo 98 da Constituição do Estado e 76 desta Lei, passarem a ser regidos pelo regime jurídico únicó, são assegurados todos os di reitos de que eram titulares no regime anterior.
 
@@ -2161,7 +2161,7 @@ parágrafo Único - Até sessenta dias após a promulgação des ta lei, o Prefe
 
 que já tiverem sido adquiridos àquela data, em relação a incentivos concedidos sob condição e com prazo.
 
-**Art. 59** - Os recursos correspondentes as dotações orçamentá rias destinadas a Câmara Municipal, inclusive os créditos suplemen- tares e especiais, ser-lhes-ão entregues até o dia 20 (vinte) de ca da mês, na forma da lei complementar a que se refere o artigo 168 ,
+**Art. 59** - Os recursos correspondentes as dotações orçamentá rias destinadas a Câmara Municipal, inclusive os créditos suplementares e especiais, ser-lhes-ão entregues até o dia 20 (vinte) de ca da mês, na forma da lei complementar a que se refere o artigo 168 ,
 
 **§ 99** da Constituição Federal.
 
@@ -2179,9 +2179,9 @@ dos as despesas de capital.
 
 **Art. 69** - O Poder Executivo enviara a Câmara Municipal a té o vigésimo (20) dia do mês, os balancetes mensais da Receita e Despesa do mês imediatamente anterior.
 
-**Art. 79** - Nos 10 primeiros anos da promulgaçâo da Consti- tuição Federal, O Municipio desenvolverá esforços, com a mobiliza çao de todos os setores organizados da sociedade e com a aplic~ I
+**Art. 79** - Nos 10 primeiros anos da promulgaçâo da Constituição Federal, O Municipio desenvolverá esforços, com a mobiliza çao de todos os setores organizados da sociedade e com a aplic~ I
 
-ção de, pelo menos, 50% (cinquenta por cento) dos recursos a que se refere o artigo 212 da Constituição Federal, para eliminar o analfabetismo e universalizar o ensino fundamental, como determi- na o artigo 60 do ato das Disposições Constitucionais Transitóri-
+ção de, pelo menos, 50% (cinquenta por cento) dos recursos a que se refere o artigo 212 da Constituição Federal, para eliminar o analfabetismo e universalizar o ensino fundamental, como determina o artigo 60 do ato das Disposições Constitucionais Transitóri-
 
 as.
 

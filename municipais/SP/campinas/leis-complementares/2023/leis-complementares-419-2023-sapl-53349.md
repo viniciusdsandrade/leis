@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/53349"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53349/53349_texto_integral.pdf"
 sha256_fonte: "7d0a7938a6c99c8c9c3e79f01c6b64163f22e227f9a1b314a4608f59c017aa51"
-sha256_texto: "fd8b4b97d52d2b494f83ec8d36b0e2461c9e442661e1bd1c024e78df36284caf"
+sha256_texto: "2a8eec4853fab305db5bf57210bfdd25592ffae55ddcb2798599f290e37ea10a"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-21"
 
 LEI COMPLEMENTAR Nº 419, DE 13 DE JUNHO DE 2023
 
-Dispõe sobre a concessão de auxílio- moradia aos médicos vinculados aos programas de residência médica da Secretaria Municipal de Saúde do Município de Campinas.
+Dispõe sobre a concessão de auxílio-moradia aos médicos vinculados aos programas de residência médica da Secretaria Municipal de Saúde do Município de Campinas.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:
 

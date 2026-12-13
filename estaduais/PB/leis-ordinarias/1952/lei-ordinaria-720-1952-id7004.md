@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 - 17 -
 
-O GOVERNADOR DO ESTADO DA PARAIRA: Faço saber que o Poder Legisletivo decreta e eu san- ciono a presente Lei:
+O GOVERNADOR DO ESTADO DA PARAIRA: Faço saber que o Poder Legisletivo decreta e eu sanciono a presente Lei:
 
-**Art. 1º** - Fica aberto o crédito de dez mil cruzeiros (G$ 10.000,00), a vigorar no exercício de 1952, destinado a auxili- ar a representação do Tabajara Esperanto Klubo no XIII Congresso Bre sileiro de Esperanto, a realizar-ne no Recife.
+**Art. 1º** - Fica aberto o crédito de dez mil cruzeiros (G$ 10.000,00), a vigorar no exercício de 1952, destinado a auxiliar a representação do Tabajara Esperanto Klubo no XIII Congresso Bre sileiro de Esperanto, a realizar-ne no Recife.
 
 **Art. 2º** - Revogam-se as disposições em contrário.
 
@@ -27,15 +27,15 @@ soa, 4 de jereiro de 1952; 64º da Proclamaçao da República. JOSÉ AMÉRICO Jo
 
 " " . " "
 
-LEI Nº 720, de 4 de janeiro de 1952 Transfere para esta Capital a Esco- la Profissional Presidente "João Pessoa", e dá outras providêncies. O GOVERLADOR DO ESTADO DA PARAIRA: Faço gaber que o Poder Legislativo decreta e eu san- cioro a seguinte Lei:
+LEI Nº 720, de 4 de janeiro de 1952 Transfere para esta Capital a Escola Profissional Presidente "João Pessoa", e dá outras providêncies. O GOVERLADOR DO ESTADO DA PARAIRA: Faço gaber que o Poder Legislativo decreta e eu san- cioro a seguinte Lei:
 
 **Art. 19** - A Escola Profissional "Presidente João Pes soa", instalada na Fazendo Pirdobal, do município de Mamanguape, pas sará a funcionar na Fazenda "Simons Tonea", de município da Capital, ou em outro imóvel do patrimôrio do Estado, considerado mais apro -
 
-- 18 - priado, com a denominação de INSTITUTO AGRÍCOLA PROFISSIONAL PRESI- DENTE JOAO PESSOA.
+- 18 - priado, com a denominação de INSTITUTO AGRÍCOLA PROFISSIONAL PRESIDENTE JOAO PESSOA.
 
 **Art. 2º** - Fica o Govêrno do Estado autorizado a re - formar o regimento da antiga Escola Profissioral "Presidente João Pessoa", adaptordo-a as suas rovas finalidades.
 
-**Art. 3º** - Para ocorrer às despesas com a transferên- cia e novas instalações do Instituto, previsto por esta Lei, fica o Poder Executivo autoriza o a abrir o crédito especial de oitocentos mil cruzeiros (Of 900.000,00).
+**Art. 3º** - Para ocorrer às despesas com a transferência e novas instalações do Instituto, previsto por esta Lei, fica o Poder Executivo autoriza o a abrir o crédito especial de oitocentos mil cruzeiros (Of 900.000,00).
 
 **Art. 4°** - Terá a vigência de três (3) exercícios o crédito aberto pela presente Lei, revogadas as disposições em contrá rio.
 

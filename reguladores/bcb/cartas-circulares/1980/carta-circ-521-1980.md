@@ -32,7 +32,7 @@ b) custeio de lavouras plantadas em áreas onde existam xerófilas (palmas forra
 
 Este texto não substitui o publicado no DOU e no Sisbacen. ATUALIZAÇÃO MCR n° 042 CRÉDITO RURAL Programa de Garantia da Atividade Agropecuária (PROAGRO) — 19 Enquadramento — 4 Item incluído 6 — A vedação da alínea ―i‖ do item 3 não se aplica aos financiamentos concedidos na região Nordeste para:
 
-a) custeio de culturas anuais, ou mesmo de pastagens, cultivadas nas ruas de es- pécies arbóreas a seguir relacionadas, na sua fase de implantação (nos dois primeiros anos):
+a) custeio de culturas anuais, ou mesmo de pastagens, cultivadas nas ruas de espécies arbóreas a seguir relacionadas, na sua fase de implantação (nos dois primeiros anos):
 
 I - — Algaroba (Prosópis juliflora);
 
@@ -42,4 +42,4 @@ III — Canalpistula (Cassis pístula);
 
 IV — Leucaena (Leucocephala)
 
-b) custeio de lavouras plantadas em áreas onde existam xerófilas (palmas forra- geiras), em qualquer fase destas espécies.
+b) custeio de lavouras plantadas em áreas onde existam xerófilas (palmas forrageiras), em qualquer fase destas espécies.

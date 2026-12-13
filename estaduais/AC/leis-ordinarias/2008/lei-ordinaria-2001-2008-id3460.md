@@ -117,7 +117,7 @@ ASSEMBLÉIA LEGISLATIVA
 
 ASSEMBLEIA LEGISLATIVA CAPITULO III Dos Órgãos de Apoio
 
-**Art. 14.** Os órgãos de apoio são os responsáveis pelas atividades- meio da Corporação. CAPITULO IV Dos Órgãos de Execução
+**Art. 14.** Os órgãos de apoio são os responsáveis pelas atividades-meio da Corporação. CAPITULO IV Dos Órgãos de Execução
 
 **Art. 15.** Os órgãos de execução das atividades policiais militares, subordinados aos órgãos de direção executiva da Polícia Militar do Estado do Acre, serão estruturados em Batalhão, Companhia Independente ou Esquadrão, Companhia, Pelotão e Grupo. CAPITULO V Das Comissões
 

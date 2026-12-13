@@ -21,7 +21,7 @@ LEI N.° 3.735 , de 12 de de 19 73 dezembro Concede o título de Cidadão Pa - r
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica concedido o título de Cidadão Parai bano ao Engenheiro Agrônomo Carlos Victor de Oliveira Faria, pe- los relevantes serviços prestados ao Estado da Paraiba.
+**Art. 1º** - Fica concedido o título de Cidadão Parai bano ao Engenheiro Agrônomo Carlos Victor de Oliveira Faria, pelos relevantes serviços prestados ao Estado da Paraiba.
 
 **Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 12 de dezembro de 1973; 85° da Proclamação da República. Онла
 

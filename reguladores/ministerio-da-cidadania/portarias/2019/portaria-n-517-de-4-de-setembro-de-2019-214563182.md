@@ -281,7 +281,7 @@ Valor Aprovado: R$ 198.209,99
 
 Prazo de Captação: 05/09/2019 à 31/12/2019
 
-Resumo do Projeto: O projeto consiste na montagem de diversas atividades e manifestações culturais, com a apresentação de um espetáculo teatral , incluindo peça de autor brasileiro renomado, encenado por jovens de comunidades carentes. Inclui toda a produção, treinamento e ensaios dos jovens, através de jogos teatrais, métodos e exercícios da dramaturgia com a voz, o corpo, o movimento e o gesto. Estimulados por palestras e workshops sobre criatividade, improvisação e interpretação, permeados por dinamicas de grupo, serão obtidas mudanças de comportamento, de linguagem e enriquecimento cultural, fortalecendo sua mobilidade social. Espera- se descobrir vocações e talentos para encaminhar os jovens ao mundo das artes cênicas.
+Resumo do Projeto: O projeto consiste na montagem de diversas atividades e manifestações culturais, com a apresentação de um espetáculo teatral , incluindo peça de autor brasileiro renomado, encenado por jovens de comunidades carentes. Inclui toda a produção, treinamento e ensaios dos jovens, através de jogos teatrais, métodos e exercícios da dramaturgia com a voz, o corpo, o movimento e o gesto. Estimulados por palestras e workshops sobre criatividade, improvisação e interpretação, permeados por dinamicas de grupo, serão obtidas mudanças de comportamento, de linguagem e enriquecimento cultural, fortalecendo sua mobilidade social. Espera-se descobrir vocações e talentos para encaminhar os jovens ao mundo das artes cênicas.
 
 191904 - Plano Bianual de Atividades da Casa da Cultura de Canaã dos Carajás - 2020-2021
 

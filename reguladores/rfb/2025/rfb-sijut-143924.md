@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143924
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143924/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143924"
-sha256_texto: "f2d98076c25e2745592eccbc39af4cbb6044b94810e67d44014195760fb2d54c"
+sha256_texto: "741b9fe72a9f729d45495f45231e6940142f5d94da38eac2c7eba76dae076da6"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98093, de 2 de abril de 2025
@@ -55,7 +55,7 @@ parcialmente por essa matéria. A classificação destes produtos misturados ou 
 
 a) A posição mais específica prevalece sobre as mais genéricas. Todavia, quando duas ou mais posições se refiram, cada uma delas, a apenas uma parte das matérias constitutivas de um produto misturado ou de um artigo composto, ou a apenas um dos componentes de sortidos acondicionados para venda a retalho, tais posições devem considerar-se, em relação a esses produtos ou artigos, como igualmente específicas, ainda que uma delas apresente uma descrição mais precisa ou completa da mercadoria.
 
-b) Os produtos misturados, as obras compostas de matérias diferentes ou constituídas pela reunião de artigos diferentes e as mercadorias apresentadas em sortidos acondicionados para venda a retalho, cuja classificação não se possa efetuar pela aplicação da Regra 3 a), classificam- se pela matéria ou artigo que lhes confira a característica essencial, quando for possível realizar esta determinação.
+b) Os produtos misturados, as obras compostas de matérias diferentes ou constituídas pela reunião de artigos diferentes e as mercadorias apresentadas em sortidos acondicionados para venda a retalho, cuja classificação não se possa efetuar pela aplicação da Regra 3 a), classificam-se pela matéria ou artigo que lhes confira a característica essencial, quando for possível realizar esta determinação.
 
 c) Nos casos em que as Regras 3 a) e 3 b) não permitam efetuar a classificação, a mercadoria classifica-se na posição situada em último lugar na ordem numérica, dentre as suscetíveis de validamente se tomarem em consideração. (grifou-se)
 

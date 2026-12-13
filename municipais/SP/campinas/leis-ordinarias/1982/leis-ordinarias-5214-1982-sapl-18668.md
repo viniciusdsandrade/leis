@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18668"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1982/18668/18668_texto_integral.pdf"
 sha256_fonte: "645e8aa3032409827d275f8c658482348769de11faef3307215ba96295b9b384"
-sha256_texto: "c508a5ebc02b98f30be6a7078b69a18be57d6d033ad0761a334d4a3a9220e4a2"
+sha256_texto: "c30f83932dcb2cfe61489822d434db85c05f17f41011e9812545b1c09d0684c8"
 baixado_em: "2026-10-30"
 ---
 
@@ -125,7 +125,7 @@ Normas de Aplicação de Adiantamento
 
 emendas, borrões e valor ilegível, não sendo admitido em hipótese alguma, segundas vias, ou outras vias, cópias xerox, fotocópias ou qualquer outra espécie de reprodução.
 
-**Artigo 23** - Cada pagamento será convenientemente justificado, esclarecendo- se a razão da despesa, o destino da mercadoria ou do serviço e ou trás informações que possam, melhor explicar a necessidade da operação.
+**Artigo 23** - Cada pagamento será convenientemente justificado, esclarecendo-se a razão da despesa, o destino da mercadoria ou do serviço e ou trás informações que possam, melhor explicar a necessidade da operação.
 
 **Artigo 24** - Em todos os comprovantes de despesa constará o atestado de recebimento do material ou da prestação do serviço.
 

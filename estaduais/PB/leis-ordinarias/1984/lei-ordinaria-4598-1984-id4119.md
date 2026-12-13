@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 84
 
-LEI N.° 4.598 , de 27 de junho Denomina de José Manoel de Abreu a Escola de 10 Grau no dis. trito de Divinopolis em Cajazei- ras- Pb, e dã outras providências.
+LEI N.° 4.598 , de 27 de junho Denomina de José Manoel de Abreu a Escola de 10 Grau no dis. trito de Divinopolis em Cajazeiras- Pb, e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** - Fica denominada de José Manoel de Abreu, a Escola de lọ Grau no distrito de Divinópolis em Cajazeiras -Pb.
 
-**Art. 29** - Esta Lei entrarã em vigor na data de sua ' publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes- soa, 27 de junho de 1984: 960 da Proclamação de República. JOSE CARrOS DA SILVA JONIOR GOVERNADOR EM EXERCICIO JOSE JACKSON CARNEIRO DE CARVALHO Secretário da Educação e Cultura
+**Art. 29** - Esta Lei entrarã em vigor na data de sua ' publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 27 de junho de 1984: 960 da Proclamação de República. JOSE CARrOS DA SILVA JONIOR GOVERNADOR EM EXERCICIO JOSE JACKSON CARNEIRO DE CARVALHO Secretário da Educação e Cultura
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 301 06 1 1984

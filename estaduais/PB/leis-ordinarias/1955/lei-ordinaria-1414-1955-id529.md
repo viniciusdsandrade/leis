@@ -23,9 +23,9 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - Fica elevado o número de cargos da Carreira de Dentista, do Quadro Permanente do Estado, que passa- ra a ter a seguinte estrutura: 3 cargos da classe Q 6 " " " P 12 " " " 0 15 " " " " " M
 
-**Art. 22** - Fica o Govêrno do Estado autorizado a abrir crédito da quantia de @ 652.800,00 (seiscentos e cinquen- ta e dois mil e oitocentos cruzeiros), para a dotação de 17 car - gos da classe inicial.
+**Art. 22** - Fica o Govêrno do Estado autorizado a abrir crédito da quantia de @ 652.800,00 (seiscentos e cinquenta e dois mil e oitocentos cruzeiros), para a dotação de 17 car - gos da classe inicial.
 
-**Parágrafo único** - O crédito a que se refere o artigo anterior, será aplicado no pagamento dos vencimentos rela- tivos aos meses de janeiro a dezembro de 1956.
+**Parágrafo único** - O crédito a que se refere o artigo anterior, será aplicado no pagamento dos vencimentos relativos aos meses de janeiro a dezembro de 1956.
 
 Publicado no DIÁTIC OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 28 dezembRo-1955 SECRETATTO DO GOVERNO
 

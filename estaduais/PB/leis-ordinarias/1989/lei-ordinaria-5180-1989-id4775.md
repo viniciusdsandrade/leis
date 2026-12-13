@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 10** - t concedido aos servidores do Tribunal de Contas ativos e inativos um abono provisório no valor de NCz$ 129,00 (cento e vinte e nove cruzados novos), para o mes de agosto.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação, retroagindo seus efeitos ao dia 10 de agosto de 1989.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia 10 de agosto de 1989.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 04 de setembro de 1989; 1010 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de setembro de 1989; 1010 da Proclamação da República.
 
 /nvs
 

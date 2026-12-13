@@ -51,7 +51,7 @@ III - O valor das Funções Gratificadas FG-1, e as Fun ções de Assessoramento
 
 IV - Os proventos dos inativos.
 
-V - Os salários dos servidores regidos pela Consoli- dação das Leis Trabalhistas - CLT.
+V - Os salários dos servidores regidos pela Consolidação das Leis Trabalhistas - CLT.
 
 A PA!A 24: /2 /1085 REFUB. RADO NO D. OFICIAL CESA DATA Em 91/24 … / 19c SECRETARA TO GOVERNO
 

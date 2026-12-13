@@ -27,7 +27,7 @@ Presidente – ALEX REDANO 1ª Vice-Presidente – LAERTE GOMES 2ª Vice-Preside
 
 PREÂMBULO
 
-Os Deputados Constituintes do Estado de Rondônia, afirmando o propósito de assegurar os princípios de liberdade e justiça, de favorecer o progresso socioeconômico e cultural, estabelecer o exercício dos direitos sociais e individuais, o império da lei, com fundamento nas tradições nacionais, estimulando os ideais de liberdade, de segurança, bem- estar, igualdade e fraternidade como valores supremos de uma sociedade pluralista e sem preconceitos, promulgam, sob a proteção de Deus, a seguinte CONSTITUIÇÃO DO ESTADO DE RONDÔNIA.
+Os Deputados Constituintes do Estado de Rondônia, afirmando o propósito de assegurar os princípios de liberdade e justiça, de favorecer o progresso socioeconômico e cultural, estabelecer o exercício dos direitos sociais e individuais, o império da lei, com fundamento nas tradições nacionais, estimulando os ideais de liberdade, de segurança, bem-estar, igualdade e fraternidade como valores supremos de uma sociedade pluralista e sem preconceitos, promulgam, sob a proteção de Deus, a seguinte CONSTITUIÇÃO DO ESTADO DE RONDÔNIA.
 
 ### TÍTULO I DA ORGANIZAÇÃO DO ESTADO
 
@@ -875,11 +875,11 @@ III - tenham suas contas relativas ao exercício de cargos ou funções pública
 
 IV - REVOGADO (Revogado pela EC nº 096, 08/04/2015 – DO-e-ALE nº 057, de 08/04/2015.) Dispositivo revogado: IV – tenham sido condenados a ressarcimento por dano ao erário, sofrido aplicação de multa ou tenham suas contas reprovadas por quaisquer dos Tribunais de Contas;
 
-V - aos detentores de cargo na administração pública direta, indireta, autárquica ou fundacional, que bene- ficiarem a si ou a terceiros, pelo abuso do poder econômico ou político, que forem condenados em decisão tran- sitada em julgado ou proferida por órgão judicial colegiado;
+V - aos detentores de cargo na administração pública direta, indireta, autárquica ou fundacional, que beneficiarem a si ou a terceiros, pelo abuso do poder econômico ou político, que forem condenados em decisão transitada em julgado ou proferida por órgão judicial colegiado;
 
-VI - tenham sido condenados à suspensão dos direitos políticos, em decisão transitada em julgado ou pro- ferida por órgão judicial colegiado, por ato doloso de improbidade administrativa que importe lesão ao patrimônio público e enriquecimento ilícito;
+VI - tenham sido condenados à suspensão dos direitos políticos, em decisão transitada em julgado ou proferida por órgão judicial colegiado, por ato doloso de improbidade administrativa que importe lesão ao patrimônio público e enriquecimento ilícito;
 
-VII - tenham sido excluídos do exercício da profissão por decisão sancionatória do órgão profissional com- petente, em decorrência de infração ético-profissional, pelo prazo de 8 (oito) anos, salvo se o ato houver sido anulado ou suspenso pelo Poder Judiciário; e
+VII - tenham sido excluídos do exercício da profissão por decisão sancionatória do órgão profissional competente, em decorrência de infração ético-profissional, pelo prazo de 8 (oito) anos, salvo se o ato houver sido anulado ou suspenso pelo Poder Judiciário; e
 
 VIII - tenham sido demitidos do serviço público em decorrência de processo administrativo ou judicial, pelo prazo de 8 (oito) anos, contado da decisão, salvo se o ato houver sido suspenso ou anulado pelo Poder Judiciário.
 
@@ -1383,7 +1383,7 @@ IV - a competência para o julgamento dos crimes dolosos contra a vida.
 
 ##### SEÇÃO I DO MINISTÉRIO PÚBLICO
 
-**Art. 97.** O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis. (NR dada pela EC nº 20, 04/06/2001 – D.O.E. nº 4753, de 07/06/2001) Redação anterior: Art. 97. O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo- lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis.
+**Art. 97.** O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis. (NR dada pela EC nº 20, 04/06/2001 – D.O.E. nº 4753, de 07/06/2001) Redação anterior: Art. 97. O Ministério Público é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrático e dos interesses sociais e individuais indisponíveis.
 
 **Parágrafo único.** São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independência funcional.
 
@@ -1407,7 +1407,7 @@ IV - instalar as Promotorias de Justiça e serviços auxiliares em locais sob su
 
 **§ 4º** REVOGADO (Revogado pela EC nº 083, 17/04/2013 – DO-e-ALE nº 057, de 22/04/2013.) Dispositivo revogado: § 4º É vedado aos membros do Ministério Público divulgar, sem justa causa, conteúdo de dados, documentos e informações fiscais, bancárias, financeiras e eleitorais, às quais tenha acesso e obtidas para fins de investigação de ilícitos penais e civis, sob pena de responsabilidade funcional, civil e criminal, as quais serão apuradas através de processos próprios, a funcionar na forma do inciso I, § 1º do artigo 38 da Lei Federal Orgânica da Carreira, garantida a ampla defesa e contraditório. (Acrescido pela EC nº 26, 05/07/2002 – D.O.E. nº 5030, de 25/07/2002)
 
-**Art. 99.** O Ministério Público do Estado tem por chefe o Procurador-Geral de Justiça, empossado pelo Colégio de Procuradores, dentre os membros vitalícios em exercício, eleitos em um único turno pelos integrantes de carreira que gozem de vitaliciedade, na forma prevista em lei complementar para o mandato de 2 (dois) anos, permitida uma recondução. (NR dada pela EC nº 80, de22/08/2012 – DO-e-ALE/RO nº 050, de 23/08/2012) (ADI 5.653. Inconstitucionais as ex- pressões “vitalícios”, “em único turno” e “que gozem de vitaliciedade”, – Acórdão: DJ 27/09/2019.) (Interpretação conforme § 3º do art. 128 da CF: “a nomeação do Procurador-Geral de Justiça deve ser feita pelo Governador do Estado, com base em lista tríplice encaminhada com o nome de integrantes de carreira”.) Redação anterior: Art. 99. O Ministério Público do Estado tem por chefe o Procurador-Geral de Justiça, nomeado pelo Governador, dentre os membros vitalícios em exercício, indicados em lista tríplice pelos integrantes de carreira que gozem de vitaliciedade, na forma prevista em lei complementar para o mandato de 2 (dois) anos, permitida a recondução. (Redação dada pela EC 49, de 22/12/2006 – D.O.E. nº 672, de 10/01/2007) (ADI 2.622. Conferir interpretação a expressão “ permitida a recondução” conforme a CF, que deve ser entendida “permitida uma recondução”. – Acórdão: DJe 16/02/2012.) Redação anterior: Art. 99. O Ministério Público do Estado tem por chefe o Procurador-Geral de Justiça, nomeado pelo Governador, dentre os Procuradores de Justiça em exercício, indicados em lista tríplice pelos integrantes de carreira que gozem de vitaliciedade, na forma prevista em lei complementar para o mandato de dois anos, permitida a recondução.
+**Art. 99.** O Ministério Público do Estado tem por chefe o Procurador-Geral de Justiça, empossado pelo Colégio de Procuradores, dentre os membros vitalícios em exercício, eleitos em um único turno pelos integrantes de carreira que gozem de vitaliciedade, na forma prevista em lei complementar para o mandato de 2 (dois) anos, permitida uma recondução. (NR dada pela EC nº 80, de22/08/2012 – DO-e-ALE/RO nº 050, de 23/08/2012) (ADI 5.653. Inconstitucionais as expressões “vitalícios”, “em único turno” e “que gozem de vitaliciedade”, – Acórdão: DJ 27/09/2019.) (Interpretação conforme § 3º do art. 128 da CF: “a nomeação do Procurador-Geral de Justiça deve ser feita pelo Governador do Estado, com base em lista tríplice encaminhada com o nome de integrantes de carreira”.) Redação anterior: Art. 99. O Ministério Público do Estado tem por chefe o Procurador-Geral de Justiça, nomeado pelo Governador, dentre os membros vitalícios em exercício, indicados em lista tríplice pelos integrantes de carreira que gozem de vitaliciedade, na forma prevista em lei complementar para o mandato de 2 (dois) anos, permitida a recondução. (Redação dada pela EC 49, de 22/12/2006 – D.O.E. nº 672, de 10/01/2007) (ADI 2.622. Conferir interpretação a expressão “ permitida a recondução” conforme a CF, que deve ser entendida “permitida uma recondução”. – Acórdão: DJe 16/02/2012.) Redação anterior: Art. 99. O Ministério Público do Estado tem por chefe o Procurador-Geral de Justiça, nomeado pelo Governador, dentre os Procuradores de Justiça em exercício, indicados em lista tríplice pelos integrantes de carreira que gozem de vitaliciedade, na forma prevista em lei complementar para o mandato de dois anos, permitida a recondução.
 
 **§ 1º** REVOGADO (Revogado pela EC nº 049, 22/12/2006 – DO nº672, de 10/01/2007.) Dispositivo revogado: § 1º A destituição do Procurador-Geral de Justiça, por iniciativa do Governador, deverá ser precedida de autorização da maioria absoluta da Assembleia Legislativa. (Redação dada pela EC nº 20, 04/06/2001 – D.O.E. nº 4753, de 07/06/2001) (ADI 2622. Prejudicado. – Acórdão: DJe 16/02/2012.)
 
@@ -1431,7 +1431,7 @@ lista tríplice pelos integrantes de carreira que gozem de vitaliciedade, na for
 
 **Parágrafo único.** Compete, exclusivamente, ao Procurador-Geral de Justiça promover o inquérito civil público e a ação civil pública para proteção do patrimônio público e social, do meio ambiente e de outros interesses difusos e coletivos quando praticados pelo Governador do Estado, pelos Membros do Legislativo, Judiciário, Tribunal de Contas, Ministério Público e da Defensoria Pública. (Acrescido pela EC nº 094, de 28/01/2015 – DO-e-ALE. nº 018, de 30/01/2015)
 
-**Art. 99-A** - REVOGADO (Revogado pela EC nº 101, de 10/09/2015 – DO-e-ALE. nº 149, de 10/09/2015) Dispositivo revogado: Art. 99-A. O Procurador-Geral de Justiça fará jus a segurança pessoal mantida pelo Estado através da Secre- taria de Segurança Pública, após encerramento do seu mandato pelo mesmo período que tenha exercido o respectivo cargo. (Acres- cido pela EC nº 100, de 13/05/2015 – DO-e-ALE. nº 077, de 14/05/2015)
+**Art. 99-A** - REVOGADO (Revogado pela EC nº 101, de 10/09/2015 – DO-e-ALE. nº 149, de 10/09/2015) Dispositivo revogado: Art. 99-A. O Procurador-Geral de Justiça fará jus a segurança pessoal mantida pelo Estado através da Secretaria de Segurança Pública, após encerramento do seu mandato pelo mesmo período que tenha exercido o respectivo cargo. (Acrescido pela EC nº 100, de 13/05/2015 – DO-e-ALE. nº 077, de 14/05/2015)
 
 **Parágrafo único.** Caso o Procurador-Geral tenha sido reconduzido ao cargo, este prazo terá seu início após o encerramento do último mandato, tendo o tempo de garantia de segurança somando os 2 (dois) períodos. (Acrescido pela EC nº 100, de 13/05/2015 – DO-e-ALE. nº 077, de 14/05/2015)
 
@@ -1639,7 +1639,7 @@ e) não forem cumpridos os prazos estabelecidos nesta Constituição. (Dispositi
 
 **§ 1°** O pedido de intervenção, referente a assunto de fiscalização financeira ou orçamentária, será encaminhado pelo Tribunal de Contas do Estado ou por representação da maioria dos membros da Câmara Municipal ao Governador do Estado, sendo anexada documentação que justifique o pedido em questão.
 
-**§ 2°** Quando o Tribunal de Justiça der provimento à representação do Procurador-Geral do Estado, com a finalidade de assegurar a observância dos princípios indicados nesta Constituição, o ato do Governador limitar- se-á ao cumprimento da resolução do Poder Judiciário, sendo posteriormente submetido ao Poder Legislativo, de acordo com as prescrições contidas nos §§ 1° e 2° do art. 36 da Constituição Federal.
+**§ 2°** Quando o Tribunal de Justiça der provimento à representação do Procurador-Geral do Estado, com a finalidade de assegurar a observância dos princípios indicados nesta Constituição, o ato do Governador limitar-se-á ao cumprimento da resolução do Poder Judiciário, sendo posteriormente submetido ao Poder Legislativo, de acordo com as prescrições contidas nos §§ 1° e 2° do art. 36 da Constituição Federal.
 
 **§ 3°** No caso do parágrafo anterior, se o decreto do Governador, suspensivo do ato impugnado, bastar ao restabelecimento da normalidade, ficará dispensada a apreciação por parte da Assembleia Legislativa.
 
@@ -1983,7 +1983,7 @@ V - demais receitas de natureza não orçamentária ou vinculadas a atividades f
 
 #### CAPÍTULO I DA LIBERDADE DE CONSCIÊNCIA
 
-**Art. 139.** É inviolável, nos termos da Constituição Federal, a liberdade de consciência e de crença, assegurando- se o livre exercício dos cultos religiosos de qualquer natureza e garantia, na forma da lei, a proteção aos locais de culto e liturgia.
+**Art. 139.** É inviolável, nos termos da Constituição Federal, a liberdade de consciência e de crença, assegurando-se o livre exercício dos cultos religiosos de qualquer natureza e garantia, na forma da lei, a proteção aos locais de culto e liturgia.
 
 **§ 1°** Será prestada, nos termos da lei, assistência religiosa nas entidades civis e militares de internação coletiva.
 
@@ -2379,7 +2379,7 @@ VI - a criação de áreas de especial interesse urbanístico, social, cultural,
 
 **§ 5°.** O patrimônio pertencente à EMATER/RO referido no § 3°, deste artigo, próprio e cedido pela Administração Pública Estadual, passa a compor o patrimônio da Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia – EMATER/RO. (NR dada pela EC nº 113, de 30/11/2016 – DO-e-ALE. nº 203, de 30/11/2016) Redação anterior: § 5º O patrimônio pertencente à EMATER-RO referida no § 3º Art. 161 da Constituição Estadual, próprio e cedido pela Administração Pública Estadual, passa a compor o patrimônio da Empresa Estadual de Assistência Técnica e Extensão Rural do Estado de Rondônia. (Acrescido pela EC nº 84, de 24/04/2013 – DO-e-ALE. nº061, de 30/04/2013)
 
-**§ 6°.** O Poder Executivo Estadual implantará por meio de Lei Estadual o Orçamento, o Quadro de Pessoal e o Plano de Cargos, Salários e Benefícios da Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER/RO, e integrarão o referido plano em quadro de extinção, os empregados que não optarem pelo plano de demissão voluntário a ser implementado pela autarquia. (NR dada pela EC nº 113, de 30/11/2016 – DO-e-ALE. nº 203, de 30/11/2016) Redação anterior: § 6° O Poder Executivo Estadual implantará através de lei estadual o orçamento, quadro de pessoal, plano de cargos, salários e benefícios da Empresa Estadual de Assistência Técnica e Extensão Rural do Estado de Rondônia – EMATER- RO. (Redação dada pela EC nº 88, de 17/12/2013 – DO-e-ALE. nº200, de 18/12/2013) Redação anterior: § 6º O Poder Executivo Estadual terá o prazo de até 1º de janeiro de 2014 para definir e implantar através de lei estadual a estrutura, orçamento, quadro de pessoal, plano de cargo, salários e benefícios da Empresa Estadual de Assistência Técnica e Extensão Rural do Estado de Rondônia – EMATER –RO. (Acrescido pela EC nº 84, de 24/04/2013 – DO-e-ALE. nº061, de 30/04/2013)
+**§ 6°.** O Poder Executivo Estadual implantará por meio de Lei Estadual o Orçamento, o Quadro de Pessoal e o Plano de Cargos, Salários e Benefícios da Entidade Autárquica de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER/RO, e integrarão o referido plano em quadro de extinção, os empregados que não optarem pelo plano de demissão voluntário a ser implementado pela autarquia. (NR dada pela EC nº 113, de 30/11/2016 – DO-e-ALE. nº 203, de 30/11/2016) Redação anterior: § 6° O Poder Executivo Estadual implantará através de lei estadual o orçamento, quadro de pessoal, plano de cargos, salários e benefícios da Empresa Estadual de Assistência Técnica e Extensão Rural do Estado de Rondônia – EMATER-RO. (Redação dada pela EC nº 88, de 17/12/2013 – DO-e-ALE. nº200, de 18/12/2013) Redação anterior: § 6º O Poder Executivo Estadual terá o prazo de até 1º de janeiro de 2014 para definir e implantar através de lei estadual a estrutura, orçamento, quadro de pessoal, plano de cargo, salários e benefícios da Empresa Estadual de Assistência Técnica e Extensão Rural do Estado de Rondônia – EMATER –RO. (Acrescido pela EC nº 84, de 24/04/2013 – DO-e-ALE. nº061, de 30/04/2013)
 
 **Art. 162.** A política rural será formulada conforme a regionalização adotada pelo Estado, observadas as peculiaridades locais, visando a desenvolver e consolidar a diversificação e especialização regionais, assegurando-se as seguintes medidas:
 
@@ -2425,7 +2425,7 @@ III - promoção de fiscalização mais efetiva.
 
 **Art. 167.** O Estado promoverá a justa distribuição da propriedade, atendendo ao interesse social, mediante a destinação de suas terras, respeitada a legislação federal, de modo a assegurar às famílias o acesso à terra e aos meios de produção.
 
-**Art. 168.** O Estado promoverá a fixação do homem ao campo, a fim de evitar o êxodo rural, estabelecendo plano de colonização, com o aproveitamento de terras públicas e particulares, nos termos da legislação federal, levando- se em conta:
+**Art. 168.** O Estado promoverá a fixação do homem ao campo, a fim de evitar o êxodo rural, estabelecendo plano de colonização, com o aproveitamento de terras públicas e particulares, nos termos da legislação federal, levando-se em conta:
 
 I - a democratização da propriedade rural;
 
@@ -2461,7 +2461,7 @@ VIII - a direção e controle dos assentamentos de agricultores, de acordo com a
 
 **§ 3°** O Estado facilitará a formação de cooperativas de pequenos e médios proprietários e de trabalhadores rurais.
 
-**Art. 173.** As terras devolvidas ao patrimônio público estadual, de conformidade com a legislação federal, destinar- se-ão ao Plano Estadual de Reforma Agrária.
+**Art. 173.** As terras devolvidas ao patrimônio público estadual, de conformidade com a legislação federal, destinar-se-ão ao Plano Estadual de Reforma Agrária.
 
 **Art. 174.** Na escolha e aprovação da área com vistas ao assentamento de colonos, para implantação de projetos de colonização e do Plano Regional de Reforma Agrária, será obrigatória a comprovação de níveis de fertilidade que garantam boa produtividade pela execução de levantamento socioeconômico e a respectiva análise e pesquisa do solo.
 
@@ -2633,7 +2633,7 @@ II - garantia de repasse de recursos técnicos e financeiros;
 
 **Art. 194.** O Estado poderá criar entidades de ensino superior com autonomia didático-científica, administrativa, financeira e patrimonial, obedecendo ao princípio da indissociabilidade entre ensino, pesquisa e extensão de seus serviços à comunidade.
 
-**Art. 195.** As instituições públicas de educação profissional e tecnológica, bem como as instituições públicas de educação profissional do Sistema Estadual de Ensino de Rondônia, consoante disposto nas respectivas leis de criação, poderão ser dotadas de autonomia administrativa, disciplinar, financeira, orçamentária e didático- pedagógica, nesta compreendida, a criação e extinção de suas unidades e de seus cursos, o registro dos respectivos diplomas e certificados, além da formulação da política de educação profissional e tecnológica no âmbito legal de sua atuação, com observância das normas emanadas pelo Conselho Estadual de Educação. (NR dada pela EC nº 134, de 5/06/2019 – DO-e-ALE nº 98, de 12/06/2019) Redação anterior: Art. 195. As instituições públicas de educação profissional e tecnológica, bem como as instituições públicas de educação tecnológica e as instituições públicas de educação profissional do Sistema Estadual de Ensino de Rondônia, consoante disposto nas respectivas leis de criação, poderão ser dotadas de autonomia administrativa, disciplinar, financeira, orçamentária, patrimonial e didático-pedagógica, nesta compreendida, inclusive a competência regulatória de criação e extinção de suas unidades e de seus cursos, o registro dos respectivos diplomas e certificados e a formulação da política de educação profissional e tecnológica no âmbito legal de sua atuação. (Redação dada pela EC nº 115, de 7/12/2016 – DO-e-ALE nº 209, de 8/12/2016) Redação anterior: Art. 195. O Estado poderá criar escolas técnicas, agrotécnicas e industriais, atendendo às necessidades regionais de desenvolvimento.
+**Art. 195.** As instituições públicas de educação profissional e tecnológica, bem como as instituições públicas de educação profissional do Sistema Estadual de Ensino de Rondônia, consoante disposto nas respectivas leis de criação, poderão ser dotadas de autonomia administrativa, disciplinar, financeira, orçamentária e didático-pedagógica, nesta compreendida, a criação e extinção de suas unidades e de seus cursos, o registro dos respectivos diplomas e certificados, além da formulação da política de educação profissional e tecnológica no âmbito legal de sua atuação, com observância das normas emanadas pelo Conselho Estadual de Educação. (NR dada pela EC nº 134, de 5/06/2019 – DO-e-ALE nº 98, de 12/06/2019) Redação anterior: Art. 195. As instituições públicas de educação profissional e tecnológica, bem como as instituições públicas de educação tecnológica e as instituições públicas de educação profissional do Sistema Estadual de Ensino de Rondônia, consoante disposto nas respectivas leis de criação, poderão ser dotadas de autonomia administrativa, disciplinar, financeira, orçamentária, patrimonial e didático-pedagógica, nesta compreendida, inclusive a competência regulatória de criação e extinção de suas unidades e de seus cursos, o registro dos respectivos diplomas e certificados e a formulação da política de educação profissional e tecnológica no âmbito legal de sua atuação. (Redação dada pela EC nº 115, de 7/12/2016 – DO-e-ALE nº 209, de 8/12/2016) Redação anterior: Art. 195. O Estado poderá criar escolas técnicas, agrotécnicas e industriais, atendendo às necessidades regionais de desenvolvimento.
 
 **Parágrafo único.** Na efetivação dos planos regionais de desenvolvimento, incluir-se-á a implantação das escolas previstas no caput deste artigo.
 
@@ -2755,7 +2755,7 @@ II - os modos de criar, fazer e viver;
 
 III - as criações científicas, tecnológicas e artísticas;
 
-IV - as obras, objetos, documentos, edificações e demais espaços destinados a manifestações artístico- culturais;
+IV - as obras, objetos, documentos, edificações e demais espaços destinados a manifestações artístico-culturais;
 
 V - os conjuntos urbanos e sítios de valor histórico, paisagístico, artístico, arqueológico, paleontológico, ecológico e científico.
 
@@ -3245,7 +3245,7 @@ III - de servidores cujas atividades sejam exercidas com efetiva exposição a a
 
 exercício das funções de magistério na educação infantil, no ensino fundamental e médio, fixado em Lei Complementar. (Acrescido pela EC nº 146, de 09/09/2021 – DO-e-ALE nº 163, de 14/09/2021)
 
-**§ 7°** Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma da Constituição Federal, é vedada a percepção de mais de uma aposentadoria à conta do Regime Próprio de Previdência Social, aplicando- se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social. (Acrescido pela EC nº 146, de 09/09/2021 – DO-e-ALE nº 163, de 14/09/2021)
+**§ 7°** Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma da Constituição Federal, é vedada a percepção de mais de uma aposentadoria à conta do Regime Próprio de Previdência Social, aplicando-se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social. (Acrescido pela EC nº 146, de 09/09/2021 – DO-e-ALE nº 163, de 14/09/2021)
 
 **§ 8°** Observado o disposto no § 2° do art. 201 da Constituição Federal, quando se tratar da única fonte de renda formal auferida pelo dependente, o benefício de pensão por morte será concedido nos termos da lei, a qual tratará de forma diferenciada a hipótese de morte dos servidores de que trata o inciso II do § 5° deste artigo, decorrente de agressão sofrida no exercício ou em razão da função. (Acrescido pela EC nº 146, de 09/09/2021 – DO-e-ALE nº 163, de 14/09/2021)
 
@@ -3405,7 +3405,7 @@ DAS DISPOSIÇÕES CONSTITUCIONAIS TRANSITÓRIAS
 
 **Parágrafo único.** Os servidores a que se refere o caput deste artigo terão o prazo de cento e vinte dias para fazer a opção. (Adin 97-7. Inconstitucional – Acórdão: DJ 22/10/93)
 
-**Art. 9°** Deverá o Ministério Público, no prazo de sessenta dias após a promulgação desta Constituição, manifestar- se sobre a responsabilidade civil ou criminal dos indiciados em processos oriundos das Comissões Parlamentares de Inquérito já concluídos e encaminhados àquele órgão pelo Poder Legislativo.
+**Art. 9°** Deverá o Ministério Público, no prazo de sessenta dias após a promulgação desta Constituição, manifestar-se sobre a responsabilidade civil ou criminal dos indiciados em processos oriundos das Comissões Parlamentares de Inquérito já concluídos e encaminhados àquele órgão pelo Poder Legislativo.
 
 **Art. 10.** Os atuais integrantes da Procuradoria-Geral da Assembleia Legislativa do Estado, concursados na forma da lei, passam a integrar a Advocacia-Geral da Assembleia Legislativa, sendo denominados, doravante, simplesmente Advogados. (NR dada pela EC nº 54, de 08/02/2007 – D.O.E. nº 701, de 23/02/2007) (ADI 94. Inconstitucional – Acórdão: DJe 16/12/2011) Redação anterior: Art. 10 - A Procuradoria-Geral da Assembleia Legislativa do Estado de Rondônia será composta pelos integrantes do Grupo Ocupacional Serviços Jurídicos, concursados na forma da lei, transformada numa classe única de Procuradores.
 
@@ -3705,7 +3705,7 @@ III - de servidores cujas atividades sejam exercidas com efetiva exposição a a
 
 **§ 7°** Ressalvadas as aposentadorias decorrentes dos cargos acumuláveis na forma da Constituição Federal, é
 
-vedada a percepção de mais de uma aposentadoria à conta do Regime Próprio de Previdência Social, aplicando- se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social.
+vedada a percepção de mais de uma aposentadoria à conta do Regime Próprio de Previdência Social, aplicando-se outras vedações, regras e condições para a acumulação de benefícios previdenciários estabelecidas no Regime Geral de Previdência Social.
 
 **§ 8°** Observado o disposto no § 2° do art. 201 da Constituição Federal, quando se tratar da única fonte de renda formal auferida pelo dependente, o benefício de pensão por morte será concedido nos termos da lei, a qual tratará de forma diferenciada a hipótese de morte dos servidores de que trata o inciso II do § 5° deste artigo, decorrente de agressão sofrida no exercício ou em razão da função.
 

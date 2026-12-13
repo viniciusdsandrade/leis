@@ -65,7 +65,7 @@ Judiciais, não onera o limite previsto no mencionado inciso.
 
 **Art. 6º** - Fica destacado no Orçamento da Secretaria de Estado dos Transportes e Obras no projeto 16885373.124.000 – Projetos a Cargo do Departamento de Estradas de Rodagem do Amazonas, a dotação no valor de NCz$ 30.000.000,00 (Trinta milhões de cruzados novos) para implantação da estrada ligando os municípios de Benjamin Constant e Atalaia do Norte, com 28 Km.
 
-**Art. 7º** - No Orçamento do Tribunal de Justiça, adiciona-se o valor de NCz$ 600.000.000,00 (Sessenta Milhões de Cruzados Novos), a fim de satisfazer despesas com os vencimentos e demais encargos dos novos 07 (sete) Desembargadores do Tribunal de Justi-ça do Estado. Para atender à disposição supra-citada, fica anulada igual importância na atividade 03070234.070.000 – Divulgação das Ações Governamentais vinculada à Unidade Orçamentária 11105 - Secretaria de Comunicação Social.
+**Art. 7º** - No Orçamento do Tribunal de Justiça, adiciona-se o valor de NCz$ 600.000.000,00 (Sessenta Milhões de Cruzados Novos), a fim de satisfazer despesas com os vencimentos e demais encargos dos novos 07 (sete) Desembargadores do Tribunal de Justiça do Estado. Para atender à disposição supra-citada, fica anulada igual importância na atividade 03070234.070.000 – Divulgação das Ações Governamentais vinculada à Unidade Orçamentária 11105 - Secretaria de Comunicação Social.
 
 **Art. 8º** - Fica incluído no Orçamento da Secretaria de Estado de Transportes e Obras, dotação no valor de NCz$ 3.000.000,00 (Três Milhões de Cruzados Novos), destinados ao asfaltamento de 8Km da estrada Tefé (Sede)/Agrovila (NCz$ 1.500.000,00) e asfaltamento de 8 Km de estrada de Alvarães (Sede)/ Nogueira (NCz$.
 

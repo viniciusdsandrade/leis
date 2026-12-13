@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.2.299 dz 15 de MAIO de 19 61 Dispoe sôbre a divisão de Esta- do em Regiões Fiscais e dá outras provi- dências.
+LEI N.2.299 dz 15 de MAIO de 19 61 Dispoe sôbre a divisão de Estado em Regiões Fiscais e dá outras providências.
 
-O Governador do Estado da Paraíba: Faço saber que • Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. ll - Para efeite de inspeças das rendas e Coletori- as Estaduais, fica • Estado dividide em seis (6) Regiões Fiscais, com as circunscrições que, segundo a conveniência do serviço, fe- rem determinadas pelo Chefe de Poder ixecutive, por preposta de Secretário das Finanças.
+O Governador do Estado da Paraíba: Faço saber que • Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. ll - Para efeite de inspeças das rendas e Coletori- as Estaduais, fica • Estado dividide em seis (6) Regiões Fiscais, com as circunscrições que, segundo a conveniência do serviço, ferem determinadas pelo Chefe de Poder ixecutive, por preposta de Secretário das Finanças.
 
 **Art. 2º** - As circunscrições das Recebedorias e Coletorias Estaduais constituirão, cada uma, uma Zona Fiscal integrante da respectiva Regiae Fiscal.
 
-**Art. 32** - Cada Região ficará a cargo de um Inspeter Fis- cal, nomeade pele Gevernador de Estado e suberdinado diretamente ao Secretário das Finanças.
+**Art. 32** - Cada Região ficará a cargo de um Inspeter Fiscal, nomeade pele Gevernador de Estado e suberdinado diretamente ao Secretário das Finanças.
 
 **Art. 49** - As instruções ass Inspeteres Fiscais sôbre fiscalização das rendas e inspeção das Coletorias serão baixadas pele Secretário das Finanças.
 

@@ -777,9 +777,9 @@ c) Unidades Médico-Legais Regionais; (Redação acrescentada pela Lei n° 6.447
 
 d) Instituto de Identificação. (Redação acrescentada pela Lei n° 6.447, de 2.01.2004).
 
-**§ 1º** São prerrogativas dos Peritos Criminais, Peritos Odonto-legais, Peritos Médico- legais, Papiloscopistas, Auxiliares de Necropsia e Peritos Policiais de Local, no desempenho de suas funções: (Redação acrescentada pela Lei n° 6.447, de 2.01.2004).
+**§ 1º** São prerrogativas dos Peritos Criminais, Peritos Odonto-legais, Peritos Médico-legais, Papiloscopistas, Auxiliares de Necropsia e Peritos Policiais de Local, no desempenho de suas funções: (Redação acrescentada pela Lei n° 6.447, de 2.01.2004).
 
-I – não ser constrangido por qualquer modo ou forma a agir em desconformidade com as regras técnicas e científicas de seu mister, bem como contra sua consciência ético- profissional; (Redação acrescentada pela Lei n° 6.447, de 2.01.2004).
+I – não ser constrangido por qualquer modo ou forma a agir em desconformidade com as regras técnicas e científicas de seu mister, bem como contra sua consciência ético-profissional; (Redação acrescentada pela Lei n° 6.447, de 2.01.2004).
 
 II – requisitar, sempre que necessário, auxílio e colaboração das autoridades públicas para o exercício de suas atribuições; (Redação acrescentada pela Lei n° 6.447, de 2.01.2004).
 
@@ -937,7 +937,7 @@ II – garantir os direitos da criança e do adolescente, desenvolvendo programa
 
 III - executar medidas sócio-educativas, nos termos da legislação específica; (Redação acrescentada pela Lei 6.465, de 26.03.2004).
 
-IV – fixar diretrizes para atendimento ao menor infrator sujeito a medida sócio- educativa, respeitando sua condição especial de pessoa em formação; (Redação acrescentada pela Lei 6.465, de 26.03.2004).
+IV – fixar diretrizes para atendimento ao menor infrator sujeito a medida sócio-educativa, respeitando sua condição especial de pessoa em formação; (Redação acrescentada pela Lei 6.465, de 26.03.2004).
 
 V - executar programas de apoio e proteção às vítimas de crimes e seus familiares; (Redação acrescentada pela Lei 6.465, de 26.03.2004).
 

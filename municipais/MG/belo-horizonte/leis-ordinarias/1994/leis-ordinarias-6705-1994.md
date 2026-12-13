@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei6705-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/6705/1994"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7695e83ab80195f1392fc1008f"
 sha256_fonte: "72a05a32f73679d06849cc3922069ab75b9700ded54c23ef5985f5772744c0a4"
-sha256_texto: "0a33cfa5dd2bd4d3d95f27e1301012e770bbcbffe96b6dab0b85b803fbe7cd6d"
+sha256_texto: "5cfcc8432986a97452047352c39ec19e79f7920b29ce5091fdbf634a5190d8db"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -39,7 +39,7 @@ O Povo do Município de Belo Horizonte, por seus representantes, decreta e eu sa
 
 #### CAPÍTULO II — DO EXERCÍCIO DA FUNÇÃO
 
-**Art. 4°** - O início do exercício da função far- se-á mediante ato e nomeação do Prefeito.
+**Art. 4°** - O início do exercício da função far-se-á mediante ato e nomeação do Prefeito.
 
 **§ 1°** - Ao iniciar o exercício da função, o conselheiro tutelar deverá assinar termo no qual constarão as suas responsabilidades, direitos e deveres.
 

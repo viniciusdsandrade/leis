@@ -684,9 +684,9 @@ XII - licença maternidade com a duração de cento e oitenta dias;
 
 ..........................................................
 
-XII - licença- maternidade com a duração de 120 (cento e vinte) dias;”
+XII - licença-maternidade com a duração de 120 (cento e vinte) dias;”
 
-XIII - licença- paternidade;
+XIII - licença-paternidade;
 
 XIV - licença para tratamento de saúde;
 

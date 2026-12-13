@@ -21,7 +21,7 @@ LEI N° 3.061 , de g de de 19 71 Eleva os vencimen tos dos Magistrados, dos mem 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Ficam elevados em 50% (cinquenta por cento) os atuais vencimentos dos Magistrados, dos membros do Minis- tério Público, dos Conselheiros, Procuradores e Auditores do Tribu- nal de Contas e dos membros da Procuradoria Geral do Estado, ativos e inativos, a partir de 18 de julho do corrente exercício.
+**Art. 18** - Ficam elevados em 50% (cinquenta por cento) os atuais vencimentos dos Magistrados, dos membros do Ministério Público, dos Conselheiros, Procuradores e Auditores do Tribunal de Contas e dos membros da Procuradoria Geral do Estado, ativos e inativos, a partir de 18 de julho do corrente exercício.
 
 **Art. 22** - Os vencimentos referidos no artigo an terior serão majorados em 1ª de janeiro de 1972, à base de 25 (vin te e cinco por cento), calculada a majoração sôbre os valores vigen tes em 30 de junho de 1971, na forma estabelecida nos anexos I e II desta lei.
 

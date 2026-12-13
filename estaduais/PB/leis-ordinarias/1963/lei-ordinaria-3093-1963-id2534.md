@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.' , de 30 de 3. 093 outubro de 19 63 Autoriza o Po der Executivo a abrir crédi- to especial, para a aquisiçao de perfuratrizes e maquinas de sondar.
+LEI N.' , de 30 de 3. 093 outubro de 19 63 Autoriza o Po der Executivo a abrir crédito especial, para a aquisiçao de perfuratrizes e maquinas de sondar.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir, pe- la Secretaria de Viação e Obras Públicas, o crédito especial de Cr$ .. 250. 000. 000, 00 (duzentos e cinquenta milhões de cruzeiros), destinado à aqui- sição de perfuratrizes e máquinas de sondar, da seguinte forma:
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria de Viação e Obras Públicas, o crédito especial de Cr$ .. 250. 000. 000, 00 (duzentos e cinquenta milhões de cruzeiros), destinado à aquisição de perfuratrizes e máquinas de sondar, da seguinte forma:
 
 a) Perfuratrizes Cr$ 225.000.000,00
 

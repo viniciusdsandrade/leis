@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.sertania.pe.leg.br/norma/79"
 fonte_texto: "https://sapl.sertania.pe.leg.br/media/sapl/public/normajuridica/2008/79/lo-1357-2008_1835.pdf"
 sha256_fonte: "3e81bfa13c38f27991b8cd6ff266cabd6e52798a59e03ce62a532949547d2e64"
-sha256_texto: "255ed2de70febbd5f862cb060c55fb59517d153c1c92e9c1ed0e52b706e95ad0"
+sha256_texto: "ce3b4aa9518d8e1ae2be1a32c21ce98b1fdcc871e0bb1b2066b910d45e83e0b9"
 baixado_em: "2026-10-16"
 ---
 
@@ -21,21 +21,21 @@ GABINETE DO PREFEITO
 
 LEI Nº 1.357/08
 
-EMENTA: Dispõe sobre a atualização de tri- butos municipais e dá outras providências.
+EMENTA: Dispõe sobre a atualização de tributos municipais e dá outras providências.
 
-O Prefeito Constitucional do Município de Sertânia, Estado de Pernambuco, da República Federativa do Brasil, no uso de suas atribui- ções legais.
+O Prefeito Constitucional do Município de Sertânia, Estado de Pernambuco, da República Federativa do Brasil, no uso de suas atribuições legais.
 
-Faço saber que a Câmara aprovou e eu sanciono a se- guinte Lei:
+Faço saber que a Câmara aprovou e eu sanciono a seguinte Lei:
 
 **Art. 1º** - O artigo abaixo indicado da Lei nº 1.075, de 11 de dezembro de 1997, passa a vigorar com as seguintes alterações:
 
 “ Art. 11 -
 
-Parágrafo Único – Quando não forem objeto da atualização prevista no caput, os valores venais dos imóveis serão obrigatoriamente a- tualizados pelo poder Executivo, com base no IPCA - Índice Nacional de Preços ao Consumidor Amplo, ou outro índice que venha a substituí-lo.”
+Parágrafo Único – Quando não forem objeto da atualização prevista no caput, os valores venais dos imóveis serão obrigatoriamente atualizados pelo poder Executivo, com base no IPCA - Índice Nacional de Preços ao Consumidor Amplo, ou outro índice que venha a substituí-lo.”
 
-**Art. 2º** -As tabelas II a XII da Lei nº 1.304/2006 não terão a respectiva incidência interrompida para o exercício de 2009, man- tendo-se, como base de cálculo, os mesmos valores vigentes no exercício de 2008.
+**Art. 2º** -As tabelas II a XII da Lei nº 1.304/2006 não terão a respectiva incidência interrompida para o exercício de 2009, mantendo-se, como base de cálculo, os mesmos valores vigentes no exercício de 2008.
 
-**Art. 3º** - Esta Lei entra em vigor na data de sua publi- cação.
+**Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 
 Gabinete do Prefeito, em 29 de dezembro de 2008.
 

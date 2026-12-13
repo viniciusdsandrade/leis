@@ -27,7 +27,7 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do qu
 
 DECRETO LEGISLATIVO:
 
-**Art. 1º** - Ficam aprovados os nomes que irão integrar o Conselho de Defesa da Criança e do Ado-lescente: Entidades Governamentais - Fundação Universidade do Amazonas/FUA
+**Art. 1º** - Ficam aprovados os nomes que irão integrar o Conselho de Defesa da Criança e do Adolescente: Entidades Governamentais - Fundação Universidade do Amazonas/FUA
 
 Maria Auxiliadora Gomes . . Suplente Rita de Cássia Monteconrado - Juizado da Infância e da Juventude
 

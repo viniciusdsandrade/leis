@@ -30,7 +30,7 @@ O GOVERNADOR DO ESTADO DA BAHIA, no uso de suas atribuições faço saber que a 
 
 **Art. 4º** - São excluídos do disposto nesta lei, os cargos em comissão de Diretor, Vice-Diretor e Delegado de Escola Primária e Inspetor Intinerante de Educação Primária, bem como a gratificação por aulas extraordinárias devidas ao pessoal do Ensino Médio e Superior, que serão objeto de legislação específica.
 
-**Art. 5º** - O valor do salário- família, por dependente é fixado em Cr$16,00 (dezesseis cruzeiros).
+**Art. 5º** - O valor do salário-família, por dependente é fixado em Cr$16,00 (dezesseis cruzeiros).
 
 **Art. 6º** - Ficam majorados na forma das tabelas e demais condições desta lei os vencimentos-base dos cargos de atribuições iguais ou assemelhadas dos Poderes Legislativos, incluíndo o Tribunal de Contas, e Judiciário, mencionados na Lei nº 2.992, de 09 de dezembro de l971 .
 

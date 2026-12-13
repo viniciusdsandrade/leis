@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - Fica o Poder Executivo autorizado a instituir a Fundação "ANDRÉ VIDAL DE NEGREIROS" entidade com personalidade jurídica mante de direito privado, sem fins lucrativos, para atuar como órgão nedor de instituições de ensino superior de administração.
 
-**Parágrafo único** - Para os efeitos do art. 63, da Lei 3.936, de 22 de novembro de 1977, a Fundação ficará vinculada à Secreta- ria da Educação e Cultura.
+**Parágrafo único** - Para os efeitos do art. 63, da Lei 3.936, de 22 de novembro de 1977, a Fundação ficará vinculada à Secretaria da Educação e Cultura.
 
 **Art. 20** - A estrutura, competência, atribuições dos diri gentes e normas gerais de funcionamento da Fundação constarão de seu Es tatuto, a ser aprovado por decreto do Chefe do Poder Executivo.
 
@@ -45,7 +45,7 @@ III - coordenar, orientar e realizar estudos e pesqui sas sobre recursos humanos
 
 IV - prestar, mediante convênios, ajustes, acordos e outros atos de mesma natureza, consultória técni ca e assessoramento a órgãos públicos ou priva dos, nas áreas de modernização administrativa e desenvolvimento de recursos humanos;
 
-V - promover e realizar estudos de natureza institu- cional com vistas a apoiar a administração públi ca, bem como a eliminar obstáculos à execução de programas governamentais;
+V - promover e realizar estudos de natureza institucional com vistas a apoiar a administração públi ca, bem como a eliminar obstáculos à execução de programas governamentais;
 
 VI - prestar assessoria aos orgãos da administração pú blica em programas e projetos especiais;
 
@@ -77,7 +77,7 @@ I - dotações, auxílios e subvenções que lhe forem des tinados em orçamento
 
 II - rendas, de qualquer espécie, de seus próprios ser viços, bens e atividades;
 
-III - contribuições provenientes de pessoas físicas, ou jurídicas, inclusive de entidades públicas ou pri- vadas - nacionais ou estrangeiras; IV'- outras rendas eventuais.
+III - contribuições provenientes de pessoas físicas, ou jurídicas, inclusive de entidades públicas ou privadas - nacionais ou estrangeiras; IV'- outras rendas eventuais.
 
 **Art. 89** - Os bens e direitos da Fundação serão utiliza dos, exclusivamente, na consecução de seus objetivos e finalidades.
 
@@ -87,9 +87,9 @@ III - contribuições provenientes de pessoas físicas, ou jurídicas, inclusive
 
 **§ 19** - O Quadro de Pessoal da Fundação, e suas altera ções, será aprovado mediante decreto do Chefe do Poder Executivo.
 
-**§ 29** - A Fundação fica autorizada a contratar servi- ços técnicos e especializados de pessoas de indiscutida capacidade - sem vínculo empreguício - para a realização de tarefas especi ais compreendidas no elenco de sua competência institucional.
+**§ 29** - A Fundação fica autorizada a contratar serviços técnicos e especializados de pessoas de indiscutida capacidade - sem vínculo empreguício - para a realização de tarefas especi ais compreendidas no elenco de sua competência institucional.
 
-**Art. 10** - Para o desempenho de suas atividades insti- tucionais, é a Fundação autorizada a firmar convênios, acordos, a- justes, contratos, e outros atos equivalentes, com entidades e ór gãos públicos ou privados, agências governamentais e outros orga - nismos de assistência técnica.
+**Art. 10** - Para o desempenho de suas atividades institucionais, é a Fundação autorizada a firmar convênios, acordos, ajustes, contratos, e outros atos equivalentes, com entidades e ór gãos públicos ou privados, agências governamentais e outros orga - nismos de assistência técnica.
 
 Art. 1l - As atividades a serem desenvolvidas pela Fundação, na forma desta Lei, operar-se-ão sem prejuízo da atuação e funcionamento regular da Escola de Serviço Público do Estado da Paraíba - ESPEP, Órgão de Regime Especial vinculado à Secretaria da Administração.
 

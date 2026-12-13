@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/6873"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1994/6873/6873_texto_integral.pdf"
 sha256_fonte: "4186777d17c02d0df0a3b5732c41dfc636a454ce2c040b70e3d476b96cd53030"
-sha256_texto: "544608f8e6ae6e1e48cf905d7dd40344c946d02b1812968bf4a893dd1d7f1da6"
+sha256_texto: "32fea08a3480d885496107fca4d37212cab5ffdf053ad2112ba7cb7717e6c176"
 baixado_em: "2026-10-30"
 ---
 
@@ -43,7 +43,7 @@ II - Passagem de pedestres pertencentes a quadra R do quarteirão 2526 do loteam
 
 **§ 2º** - Na hipótese de pagamento a prazo, o preço poderá ser parcelado em até 12 prestações mensais, iguais mensais, iguais e sucessivas, representadas por notas promissórias expressas em UFMC, devendo a primeira parcela ser satisfeita no ato da outorga da escritura, que será lavrada dentro do prazo de ate 30 ( trinta) dias, contados a partir da data da homologação da concorrência e, as demais, no mesmo dia dos meses subseqüentes, acrescidas de juros de 1% ao mês.
 
-**§ 3º** - No caso de pagamento parcelado observar- se -á o seguinte:
+**§ 3º** - No caso de pagamento parcelado observar-se -á o seguinte:
 
 a ) O preço de cada parcela será calculado e pago com base no valor da UFMC vigente por ocasião da satisfação de cada uma das prestações;
 

@@ -21,7 +21,7 @@ LEI N.° 4.846 , de 11 de de 1986 julho "Reconhece de Utilidade Pú blica a Asso
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de Utilidade Pública a As- sociação dos moradores e amigos do Bairro do Açude das Pedras AMABAP,com sede na cidade de Itabaiana - PB.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a Associação dos moradores e amigos do Bairro do Açude das Pedras AMABAP,com sede na cidade de Itabaiana - PB.
 
 **Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, I1 de julho de 1986; 989 da Proclamação da República. MILTON BEZERRA CABRAL GOVERNADOR Sindulfo Guedes Santiago Secretário do Interior e Justiça
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139463
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139463/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139463"
-sha256_texto: "454af8a8117c32f32f8f50d99deda004a283673168a658e4c447bfd83a79a9c8"
+sha256_texto: "90c6712f59fac32949c2a26db2ecbe860fda48da32fbf9b20ab32a945b6714e2"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 217, de 24 de julho de 2024
@@ -96,7 +96,7 @@ pode-se citar, por exemplo, o art. 2º da Lei nº 10.303, de 31 de outubro de 20
 
 **Parágrafo único.** Nas relações contratuais privadas, prevalecerão o princípio da intervenção mínima e a excepcionalidade da revisão contratual. (Incluído pela Lei nº 13.874, de 2019)
 
-18. No entanto, no caso específico das sociedades cooperativas, quanto ao tema capital social, essa liberdade encontra certos limites, no que se refere: i) ao valor unitário de cada quota- parte, que não poderá ser superior ao maior salário mínimo vigente no País; e ii) à remuneração
+18. No entanto, no caso específico das sociedades cooperativas, quanto ao tema capital social, essa liberdade encontra certos limites, no que se refere: i) ao valor unitário de cada quota-parte, que não poderá ser superior ao maior salário mínimo vigente no País; e ii) à remuneração
 
 das quotas-partes exclusivamente limitada à incidência de juros até o máximo de 12% (doze por cento) ao ano, que incidirão sobre a parte integralizada, vedada a distribuição de qualquer espécie de benefício às quotas-partes do capital ou o estabelecimento de outras vantagens ou privilégios, financeiros ou não, em favor de quaisquer associados ou terceiros, como preleciona o art. 24 da
 
@@ -106,7 +106,7 @@ Lei nº 5.764, de 1971, in verbis:
 
 **Art. 24.** O capital social será subdividido em quotas-partes, cujo valor unitário não poderá ser superior ao maior salário mínimo vigente no País. (...)
 
-**§ 3°** É vedado às cooperativas distribuírem qualquer espécie de benefício às quotas- partes do capital ou estabelecer outras vantagens ou privilégios, financeiros ou não, em
+**§ 3°** É vedado às cooperativas distribuírem qualquer espécie de benefício às quotas-partes do capital ou estabelecer outras vantagens ou privilégios, financeiros ou não, em
 
 favor de quaisquer associados ou terceiros excetuando-se os juros até o máximo de 12% (doze por cento) ao ano que incidirão sobre a parte integralizada. (...) (destacou-se)
 

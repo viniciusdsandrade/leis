@@ -323,7 +323,7 @@ b) auxiliar o Analista de Sistemas;
 
 VII - ao Telefonista compete o seguinte:
 
-a) garantir a adequada transmissão e recebimento de mensagens via telefone, fac- símile ou telex;
+a) garantir a adequada transmissão e recebimento de mensagens via telefone, fac-símile ou telex;
 
 b) verificar a manutenção e a utilização correta dos equipamentos e zelar por sua limpeza e conservação.
 

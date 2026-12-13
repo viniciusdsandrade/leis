@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 76
 
-LEI N.° 3.881 , de 28 de dezembro Reconhece de utilidade públi- ca e dá outras providências.
+LEI N.° 3.881 , de 28 de dezembro Reconhece de utilidade pública e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

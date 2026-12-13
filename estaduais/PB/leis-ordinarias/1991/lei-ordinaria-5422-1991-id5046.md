@@ -17,7 +17,7 @@ lt GOVERNO DA PARAÍBA
 
 LEI N.º 5.422 , de 16 de julho de 19 91
 
-Reconhe ce de Utilidad e Pública a As- sociação de Desenvo lvimento Comuni- tário de Juarez Távora, e dá outras providê ncias.
+Reconhe ce de Utilidad e Pública a Associação de Desenvo lvimento Comunitário de Juarez Távora, e dá outras providê ncias.
 
 O GOVEl~NADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 

@@ -25,8 +25,8 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 22** - É o Govêrno do Estado autorizado a conceder à Liga Proletária Beneficente "Sousa Rangel", a subvenção anual de C$ 24.000,00 (vinte e quatro mil cruzeiros).
 
-**Art. 38** - Fica, igualmente, o Govêro do Estado autoriza- do a abrir, no corrente exercício, o crédito especial necessário para o cumprimento da presente Lei.
+**Art. 38** - Fica, igualmente, o Govêro do Estado autorizado a abrir, no corrente exercício, o crédito especial necessário para o cumprimento da presente Lei.
 
-Art. 4ª - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, qm Joao Pessoa, da Proclamaçao da República 8 de Novembro de 1961; 722
+Art. 4ª - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, qm Joao Pessoa, da Proclamaçao da República 8 de Novembro de 1961; 722
 
 12 M

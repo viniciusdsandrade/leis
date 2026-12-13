@@ -25,7 +25,7 @@ I - Com o município de Novo Aripuanã: - começando na confluência do Rio Para
 
 II - Com o município de Borba: - começando na corredeira Terra Preta do Rio Camaiu, desta corredeira por uma linha para nordeste até alcançar a confluência do Igarapé Bom Futuro com a margem esquerda do Rio Sucunduri, desta confluência no sentido leste, até alcançar a margem esquerda do Rio Abacaxis;
 
-III - Com o Município de Maués: - na confluência do igarapé Jibóia com o Rio Abacaxis, subindo por sua linha mediana, ate alcançar suas cabeceiras na divisa de águas dos Rios Sucunduri-Tapajós; esta divisa para sudeste, até alcançar sua in-terseção com o paralelo da confluência do Rio Teles Pires ou São Manuel com o Rio Juruena, este paralelo, para leste até alcançar esta confluência;
+III - Com o Município de Maués: - na confluência do igarapé Jibóia com o Rio Abacaxis, subindo por sua linha mediana, ate alcançar suas cabeceiras na divisa de águas dos Rios Sucunduri-Tapajós; esta divisa para sudeste, até alcançar sua interseção com o paralelo da confluência do Rio Teles Pires ou São Manuel com o Rio Juruena, este paralelo, para leste até alcançar esta confluência;
 
 IV - Com o Estado do Mato Grosso: - começando na confluência do Rio Teles ou São Manuel com o Rio Juruena, este rio subindo por sua linha mediana, até alcançar sua interseção com o paralelo de 08º48” (oito graus e quarenta e oito minutos), este paralelo para oeste, até alcançar sua interseção com o Rio Guariba;
 

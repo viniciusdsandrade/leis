@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140366
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140366/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140366"
-sha256_texto: "fb76ea38636b76df2492af793fe3e39379673b5a50a10141e568060cb44e6003"
+sha256_texto: "c72b4394a42495987cfcdd9c2a4f9518a7c883ac8e498a91d9f75dc0e686bfe7"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98284, de 30 de agosto de 2024
@@ -44,7 +44,7 @@ FUNDAMENTOS
 
 Harmonizado da Organização Mundial das Aduanas (OMA) e nos ditames do Mercosul, e, subsidiariamente, nas Notas Explicativas do Sistema Harmonizado (Nesh). 4. A RGI 1 dispõe que os títulos das Seções, Capítulos e Subcapítulos têm apenas valor indicativo. Para os efeitos legais, a classificação é determinada pelos textos das posições e das Notas de Seção e de Capítulo e, desde que não sejam contrárias aos textos das referidas posições e Notas, pelas RGI 2 a 6. 5. O tubo em análise é constituído por dois materiais: plástico polietileno e alumínio. Desse modo, deve-se recorrer à RGI 3 b) que estabelece: 3. Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar-se da forma seguinte: (...)
 
-b) Os produtos misturados, as obras compostas de matérias diferentes ou constituídas pela reunião de artigos diferentes e as mercadorias apresentadas em sortidos acondicionados para venda a retalho, cuja classificação não se possa efetuar pela aplicação da Regra 3 a), classificam- se pela matéria ou artigo que lhes confira a característica essencial, quando for possível realizar esta determinação. (grifou-se)
+b) Os produtos misturados, as obras compostas de matérias diferentes ou constituídas pela reunião de artigos diferentes e as mercadorias apresentadas em sortidos acondicionados para venda a retalho, cuja classificação não se possa efetuar pela aplicação da Regra 3 a), classificam-se pela matéria ou artigo que lhes confira a característica essencial, quando for possível realizar esta determinação. (grifou-se)
 
 6. Considerando que o produto é constituído por duas camadas de plástico polietileno e uma camada de alumínio, com a predominância do plástico acima de 90%, esta é a matéria que confere a característica essencial ao tubo. A posição 39.17 abrange os Tubos e seus acessórios (por exemplo, juntas, cotovelos, flanges, uniões), de plástico. Preliminarmente à análise desta posição, cabe citar a Nota 8 do Capítulo 39 que estabelece: 8.- Na acepção da posição 39.17, o termo "tubos" aplica-se a artigos ocos, quer se trate de produtos intermediários, quer de produtos acabados (por exemplo, as mangueiras de rega com nervuras e os tubos perfurados) do tipo utilizado normalmente para conduzir ou distribuir gases ou líquidos. Esse termo aplica-se igualmente aos invólucros tubulares para enchidos e a outros tubos chatos. Todavia, com exclusão destes últimos, os tubos que apresentem uma seção transversal interna diferente da redonda, oval, retangular (o comprimento não excedendo 1,5 vezes a largura) ou em forma poligonal regular, não se consideram como tubos, mas sim como perfis. (grifou-se)
 

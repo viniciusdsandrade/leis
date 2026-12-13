@@ -269,7 +269,7 @@ V - produzir e difundir conhecimentos de interesse do policial civil.
 
 SECAO VI Dos Departamentos, das Delegacias de Policia Civil e dos Distritos Policiais Civis
 
-**Art. 20.** Aos Departamentos Policiais e Administrativos, orgaos diretamente subordinados ao Delegado-Geral de Policia Civil, competem a direcao, coordenacao, controle e supervisao administrativo- operacional em sua area especifica.
+**Art. 20.** Aos Departamentos Policiais e Administrativos, orgaos diretamente subordinados ao Delegado-Geral de Policia Civil, competem a direcao, coordenacao, controle e supervisao administrativo-operacional em sua area especifica.
 
 **Art. 21.** As Delegacias de Policia Civil, da capital e do interior, orgaos diretamente subordinados aos respectivos Departamentos, competem a direcao, coordenacao, controle, supervisao e correcao administrativo-operacional em suas areas de atuacao.
 
@@ -685,7 +685,7 @@ GABINETE DO GC■ VERNADOR PalOcio Senador Helio Campos - Praca do Centro Civico
 
 SEcit0 VI Do Estagio Probaterio
 
-**Art. 60.** O policial civil sera submetido a estagio probatorio de tres anos, durante os quais apurar- se-ao as condicaes de permanencia na carreira, atraves do seu trabalho e conduta pessoal.
+**Art. 60.** O policial civil sera submetido a estagio probatorio de tres anos, durante os quais apurar-se-ao as condicaes de permanencia na carreira, atraves do seu trabalho e conduta pessoal.
 
 **§ 1°** O policial civil submetido a estagio probatOrio podera exercer as funcoes em unidades policiais do interior do Estado.
 
@@ -973,7 +973,7 @@ II — Quadro Especifico de Provimento em Comissao.
 
 **Art. 87.** E assegurado ao policial civil nomeado para cargos de provimento em comissao optar pelo vencimento e vantagens de seu cargo efetivo, acrescido de cinquenta por cento incidentes sobre a remuneracao do cargo comissionado.
 
-Paragrafo unico. O disposto neste artigo aplica-se aos policiais civis aposentados, que podera.-o exercer o direito de opcao a qualquer tempo. xirKr o o „ GABINETE DO GOVERNADOR Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Br-asil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA ldry O curwco. e aqiu;
+Paragrafo unico. O disposto neste artigo aplica-se aos policiais civis aposentados, que podera.-o exercer o direito de opcao a qualquer tempo. xirKr o o „ GABINETE DO GOVERNADOR Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA ldry O curwco. e aqiu;
 
 **Art. 88.** O provimento inicial para os cargos ou funcaes dos Orgaos que compaem a Administracao Superior devera recair nos candidatos habilitados em concurso publico, observando-se a ordem de classificacao.
 

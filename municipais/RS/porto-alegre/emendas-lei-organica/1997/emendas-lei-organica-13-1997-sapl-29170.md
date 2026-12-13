@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 3154/1997 Norm
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/29170"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Emenda%2013.pdf"
 sha256_fonte: "fa5158289ca6c4f6e4a35c9e5c5776bb0b326745ba5c46e66c2695ece20a9379"
-sha256_texto: "43b61891189d6c1661679e6efd5f702fa30123628356e1b3c8fe742f99186f1c"
+sha256_texto: "8c4b6da046b1a74c9886c70e1870c7a341dad806915b13ebef44cc0623759a07"
 baixado_em: "2026-10-28"
 ---
 
@@ -25,17 +25,17 @@ AV. LOUREIRO DA SILVA, 255 — FONE 28-6055 PROC. Nº 3154/97 RIO GRANDE DO SUL 
 
 Altera o art. 82 da Lei Orgânica do Município de Porto Alegre (quorum de maioria qualificada para alteração de denominação de logradouros).
 
-A MESA DA CÂMARA MUNICIPAL DE PORTO ALE- GRE, no uso das atribuições que lhe confere o parágrafo 2º do artigo 73 da Lei Orgânica do Município de Porto Alegre e artigo 131 do Regimen- to da Câmara Municipal de Porto Alegre, promulga a seguinte
+A MESA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, no uso das atribuições que lhe confere o parágrafo 2º do artigo 73 da Lei Orgânica do Município de Porto Alegre e artigo 131 do Regimento da Câmara Municipal de Porto Alegre, promulga a seguinte
 
 EMENDA À LEI ORGÂNICA Nº 13
 
-**Art. 1º** Fica acrescido ao $ 2º, do art. 82, da Lei Orgânica do Município de Porto Alegre, novo inciso IV, renumerando-se o atual inci- so IV para inciso V, com o seguinte teor:
+**Art. 1º** Fica acrescido ao $ 2º, do art. 82, da Lei Orgânica do Município de Porto Alegre, novo inciso IV, renumerando-se o atual inciso IV para inciso V, com o seguinte teor:
 
 “Art. 82...
 
 82 e
 
-IV - Alteração de denominação oficial de próprios, vias e lo- gradouros.”
+IV - Alteração de denominação oficial de próprios, vias e logradouros.”
 
 **Art. 2º** Esta Emenda à Lei Orgânica entra em vigor na data de sua publicação.
 
@@ -47,9 +47,9 @@ CAMARA MUNICIPAL DE PORTO ALEGRE AV. LOUREIRO DA SILVA, 255 — FONE 28-6055 RIO
 
 **Art. 3º** Revogam-se as disposições em contrário, em especial
 
-o inc. IV do $ 1º do art. 82 da Lei Orgânica do Município de Porto Ale- gre.
+o inc. IV do $ 1º do art. 82 da Lei Orgânica do Município de Porto Alegre.
 
-CÂMARA MUNICIPAL DE PORTO ALEGRE, 12 de de- zembro de 1997.
+CÂMARA MUNICIPAL DE PORTO ALEGRE, 12 de dezembro de 1997.
 
 1º Vice-Presidente, no exercício da Presidência.
 

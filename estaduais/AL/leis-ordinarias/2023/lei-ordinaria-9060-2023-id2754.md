@@ -131,7 +131,7 @@ III – apresentar semestralmente ao órgão sanitário competente mapas de prod
 
 **Art. 9º** (VETADO).
 
-**§ 1º** As embalagens dos produtos artesanais, quando forem elaboradas com matérias- primas naturais, devem ser produzidas em condições de higiene, conforme boas práticas de produção.
+**§ 1º** As embalagens dos produtos artesanais, quando forem elaboradas com matérias-primas naturais, devem ser produzidas em condições de higiene, conforme boas práticas de produção.
 
 **§ 2º** As embalagens e os rótulos dos produtos artesanais devem conter:
 
@@ -209,7 +209,7 @@ XVI – dispor de fonte de energia compatível com a necessidade do estabelecime
 
 #### CAPÍTULO IV DO CONTROLE DE QUALIDADE DOS PRODUTOS
 
-**Art. 15.** O controle sanitário dos rebanhos e demais criações que geram matéria- prima para a produção artesanal de alimentos é obrigatório e deve seguir a legislação e as normas técnicas vigentes, bem como as orientações dos órgãos sanitários competentes.
+**Art. 15.** O controle sanitário dos rebanhos e demais criações que geram matéria-prima para a produção artesanal de alimentos é obrigatório e deve seguir a legislação e as normas técnicas vigentes, bem como as orientações dos órgãos sanitários competentes.
 
 **§ 1º** O controle de que trata o caput deste artigo compreende também a inspeção anterior e posterior ao abate dos animais e das demais matérias-primas.
 
@@ -217,7 +217,7 @@ XVI – dispor de fonte de energia compatível com a necessidade do estabelecime
 
 **§ 3º** Todo o rebanho destinado a produção de leite ou carne deve ser sadio, que não apresente sinais clínicos de doenças infectocontagiosas, mastite, brucelose e tuberculose e cujos testes oficiais de zoonoses sejam satisfatórios, e deve ter atestado de vacinação e atestado de sanidade, comprovando que não oferece risco a saúde humana.
 
-**Art. 16.** A produção de vegetais e micro-organismos ou fungos que geram matéria- prima para a elaboração artesanal de conservas e alimentos deve seguir as normas técnicas específicas quanto ao seu plantio, cultivo, controle de pragas, uso de agrotóxicos e afins, colheita e conservação.
+**Art. 16.** A produção de vegetais e micro-organismos ou fungos que geram matéria-prima para a elaboração artesanal de conservas e alimentos deve seguir as normas técnicas específicas quanto ao seu plantio, cultivo, controle de pragas, uso de agrotóxicos e afins, colheita e conservação.
 
 **Parágrafo único.** As conservas e demais produtos artesanais vegetais e de micro- organismos ou fungos, quando adicionadas de água, sal, óleo vegetal e condimentos, bem como de vinagre, limão e outros ácidos orgânicos, como cítrico, acético, lático, ainda que isentas de registro no órgão federal competente, só podem ser expostas à venda ou distribuídas após o seu registro no órgão sanitário competente, conforme estabelecido nesta
 
@@ -249,7 +249,7 @@ Lei será concedida por meio de alvará, selo, certificado ou qualquer documento
 
 **Art. 22.** Os infratores desta Lei ficam sujeitos às seguintes penalidades, aplicadas pelo órgão sanitário competente, sem prejuízo de outras sanções cabíveis:
 
-I – advertência por escrito, nos casos de primeira infração, com prazo de 15 (quinze) dias para a regularização da situação, desde que não haja risco iminente de natureza higiênico- sanitária;
+I – advertência por escrito, nos casos de primeira infração, com prazo de 15 (quinze) dias para a regularização da situação, desde que não haja risco iminente de natureza higiênico-sanitária;
 
 II – multa a ser fixada no regulamento desta Lei, nos casos não compreendidos no inciso anterior;
 
@@ -269,7 +269,7 @@ V – cancelamento do registro, quando os motivos da advertência ou da interdi�
 
 **Art. 24.** A elaboração de produtos comestíveis de origem animal e vegetal, pela micro agroindústria, será permitida exclusivamente aos produtores rurais que utilizarem matéria-prima de produção própria.
 
-**Parágrafo único.** Admitir-se-á, na elaboração dos produtos, a utilização de matéria- prima adquirida de terceiros até o limite de 50% (cinquenta por cento) da quantidade de matéria-prima da produção própria, desde que tenha comprovação de inspeção higiênico- sanitária por órgão oficial.
+**Parágrafo único.** Admitir-se-á, na elaboração dos produtos, a utilização de matéria-prima adquirida de terceiros até o limite de 50% (cinquenta por cento) da quantidade de matéria-prima da produção própria, desde que tenha comprovação de inspeção higiênico-sanitária por órgão oficial.
 
 **Art. 25.** São considerados passíveis de elaboração por micro agroindústria, nos termos desta Lei:
 

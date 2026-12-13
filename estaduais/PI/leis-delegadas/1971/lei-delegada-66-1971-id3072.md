@@ -183,15 +183,15 @@ VII - Os órgãos setoriais de execução, com subordinação direta, a saber, c
 
 **Art. 50** - Salvo expressa determinação legal em contrário, as entidades de Adninistração Indireta e as Fundações de natureza educacional, cultural ' ou desportivas estão sujeitas a supervisão de que trata o art. 99 da Lei nº 2.888, de 22 de julho de 1968, exercida por intermédio de órgãos da SEC, con forne estabelecido em ato do Secretário de Educação e Cultura.
 
-**Art. 50** - Os órgãos de assistência direta e inediata ao secretário, os de estudos, planejamento, avaliação e coordenação, os de execução de ativida des-neio na área administrativa da SEC e os órgãos de direção ligados à exe- cução de programas e planos específicos, terão sua competência e detalhamen- to de sua organização administrativa definidos em regulamento, com obediên - cia, no que couber, às diretrizes previstas no art. 5º da Lei nº 2.338, de 22 de julho de 1968.
+**Art. 50** - Os órgãos de assistência direta e inediata ao secretário, os de estudos, planejamento, avaliação e coordenação, os de execução de ativida des-neio na área administrativa da SEC e os órgãos de direção ligados à execução de programas e planos específicos, terão sua competência e detalhamento de sua organização administrativa definidos em regulamento, com obediên - cia, no que couber, às diretrizes previstas no art. 5º da Lei nº 2.338, de 22 de julho de 1968.
 
-**Art. 72** - O Conselho Estadual de Educação, o Conselho Estadual de Cul- tura e a Coordenação de Educação Moral e Cívica têm sua organização e atri - buições definidas en legislação própria.
+**Art. 72** - O Conselho Estadual de Educação, o Conselho Estadual de Cultura e a Coordenação de Educação Moral e Cívica têm sua organização e atri - buições definidas en legislação própria.
 
-**Art. 30** - Os Grupos-Tarefa terão sempre trabalho de natureza transitó- ria, ligado ao objetivo de projeto ou atividade determinada, e serão consti- tuídos mediante ato do Secretário ou de titulares dos órgãos competentes, de- vendo ser integrados por técnicos e pessoal especializado ou administrativo, recrutados, de preferência, dentre servidores da SEC.
+**Art. 30** - Os Grupos-Tarefa terão sempre trabalho de natureza transitória, ligado ao objetivo de projeto ou atividade determinada, e serão constituídos mediante ato do Secretário ou de titulares dos órgãos competentes, devendo ser integrados por técnicos e pessoal especializado ou administrativo, recrutados, de preferência, dentre servidores da SEC.
 
 **Art. 90** - Os órgãos regionais de Educação e Cultura reger-se-ão pelo ' que fôr disposto na legislação específica.
 
-**Art. 10** - Fica criado na estrutura da SEC, vinculado à Assessoria Téc- nica, o Centro de Treinamento e Aperfeiçoamento de Pessoal para a Educação e Cultura (CENTREPEC).
+**Art. 10** - Fica criado na estrutura da SEC, vinculado à Assessoria Técnica, o Centro de Treinamento e Aperfeiçoamento de Pessoal para a Educação e Cultura (CENTREPEC).
 
 **Parágrafo único** - O CENTREPEC, que terá sua estrutura, competência e a tribuições definidas em Regimento, será dirigido por um Diretor Geral.
 
@@ -205,15 +205,15 @@ VII - Os órgãos setoriais de execução, com subordinação direta, a saber, c
 
 **Art. 50** - Salvo expressa determinação legal em contrário, as entidades de Adninistração Indireta e as Fundações de natureza educacional, cultural ' ou desportivas estão sujeitas a supervisão de que trata o art. 99 da Lei nº 2.888, de 22 de julho de 1968, exercida por intermédio de órgãos da SEC, con forne estabelecido em ato do Secretário de Educação e Cultura.
 
-**Art. 50** - Os órgãos de assistência direta e inediata ao secretário, os de estudos, planejamento, avaliação e coordenação, os de execução de ativida des-neio na área administrativa da SEC e os órgãos de direção ligados à exe- cução de programas e planos específicos, terão sua competência e detalhamen- to de sua organização administrativa definidos em regulamento, com obediên - cia, no que couber, às diretrizes previstas no art. 5º da Lei nº 2.338, de 22 de julho de 1968.
+**Art. 50** - Os órgãos de assistência direta e inediata ao secretário, os de estudos, planejamento, avaliação e coordenação, os de execução de ativida des-neio na área administrativa da SEC e os órgãos de direção ligados à execução de programas e planos específicos, terão sua competência e detalhamento de sua organização administrativa definidos em regulamento, com obediên - cia, no que couber, às diretrizes previstas no art. 5º da Lei nº 2.338, de 22 de julho de 1968.
 
-**Art. 72** - O Conselho Estadual de Educação, o Conselho Estadual de Cul- tura e a Coordenação de Educação Moral e Cívica têm sua organização e atri - buições definidas en legislação própria.
+**Art. 72** - O Conselho Estadual de Educação, o Conselho Estadual de Cultura e a Coordenação de Educação Moral e Cívica têm sua organização e atri - buições definidas en legislação própria.
 
-**Art. 30** - Os Grupos-Tarefa terão sempre trabalho de natureza transitó- ria, ligado ao objetivo de projeto ou atividade determinada, e serão consti- tuídos mediante ato do Secretário ou de titulares dos órgãos competentes, de- vendo ser integrados por técnicos e pessoal especializado ou administrativo, recrutados, de preferência, dentre servidores da SEC.
+**Art. 30** - Os Grupos-Tarefa terão sempre trabalho de natureza transitória, ligado ao objetivo de projeto ou atividade determinada, e serão constituídos mediante ato do Secretário ou de titulares dos órgãos competentes, devendo ser integrados por técnicos e pessoal especializado ou administrativo, recrutados, de preferência, dentre servidores da SEC.
 
 **Art. 90** - Os órgãos regionais de Educação e Cultura reger-se-ão pelo ' que fôr disposto na legislação específica.
 
-**Art. 10** - Fica criado na estrutura da SEC, vinculado à Assessoria Téc- nica, o Centro de Treinamento e Aperfeiçoamento de Pessoal para a Educação e Cultura (CENTREPEC).
+**Art. 10** - Fica criado na estrutura da SEC, vinculado à Assessoria Técnica, o Centro de Treinamento e Aperfeiçoamento de Pessoal para a Educação e Cultura (CENTREPEC).
 
 **Parágrafo único** - O CENTREPEC, que terá sua estrutura, competência e a tribuições definidas em Regimento, será dirigido por um Diretor Geral.
 
@@ -227,41 +227,41 @@ VII - Os órgãos setoriais de execução, com subordinação direta, a saber, c
 
 **Art. 50** - Salvo expressa determinação legal em contrário, as entidades de Adninistração Indireta e as Fundações de natureza educacional, cultural ' ou desportivas estão sujeitas à supervisão de que trata o art. 99 da Lei nº 2.888, de 22 de julho de 1968, exercida por intermédio de órgãos da SEC, con forne estabelecido em ato do Secretário de Educação e Cultura.
 
-**Art. 50** - Os órgãos de assistência direta e inediata ao Secretário, os de estudos, planejamento, avaliação e coordenação, os de execução de ativida des-neio na área administrativa da SEC e os órgãos de direção ligados à exe- cução de progranas e planos específicos, terão sua competência e detalhamen- to de sua organização administrativa definidos en regulanento, con obediên - cia, no que couber, às diretrizes previstas no art. 5º da Lei ne 2.338, de 22 de julho de 1968.
+**Art. 50** - Os órgãos de assistência direta e inediata ao Secretário, os de estudos, planejamento, avaliação e coordenação, os de execução de ativida des-neio na área administrativa da SEC e os órgãos de direção ligados à execução de progranas e planos específicos, terão sua competência e detalhamento de sua organização administrativa definidos en regulanento, con obediên - cia, no que couber, às diretrizes previstas no art. 5º da Lei ne 2.338, de 22 de julho de 1968.
 
-**Art. 79** - O Conselho Estadual de Educação, o Conselho Estadual de Cul- tura e a Coordenação de Educação Moral e Cívica têm sua organização e atri - buições definidas en legislação própria.
+**Art. 79** - O Conselho Estadual de Educação, o Conselho Estadual de Cultura e a Coordenação de Educação Moral e Cívica têm sua organização e atri - buições definidas en legislação própria.
 
-**Art. 30** - Os Grupos-Tarefa terão sempre trabalho de natureza transitó- ria, ligado ao objetivo de projeto ou atividade determinada, e serão consti- tuídos mediante ato do Secretário ou de titulares dos órgãos competentes, de- vendo ser integrados por técnicos e pessoal especializado ou administrativo, recrutados, de preferência, dentre servidores da SEC.
+**Art. 30** - Os Grupos-Tarefa terão sempre trabalho de natureza transitória, ligado ao objetivo de projeto ou atividade determinada, e serão constituídos mediante ato do Secretário ou de titulares dos órgãos competentes, devendo ser integrados por técnicos e pessoal especializado ou administrativo, recrutados, de preferência, dentre servidores da SEC.
 
 **Art. 91** - Os órgãos regionais de Educação e Cultura reger-se-ão pelo ' que fôr disposto na legislação específica.
 
-**Art. 10** - Fica criado na estrutura da SEC, vinculado à Assessoria Téc- nica, o Centro de Treinamento e Aperfeiçoamento de Pessoal para a Educação e Cultura (CENTREPEC).
+**Art. 10** - Fica criado na estrutura da SEC, vinculado à Assessoria Técnica, o Centro de Treinamento e Aperfeiçoamento de Pessoal para a Educação e Cultura (CENTREPEC).
 
 **Parágrafo único** - O CENTREPEC, que terá sua estrutura, competência e a tribuições definidas em Regimento, será dirigido por um Diretor Geral.
 
 **Art. 11** - Fica técnicamente vinculado è Assessoria Técnica, o Serviço de Infornação e Estatística Educacional, com atribuições estabelecidas em re gulamento.
 
-**Art. 12** - As Unidades Orçamentárias da Secretaria de Educação e Cultu- ra constantes da Lei nº 3.044, de 03 de dezembro de 1970 (Lei do Orçamento) fican assin constituídas, no exercício de 1971: Gabinete do Secretário; As- sessoria Técnica (AT); CENTREPEC; Serviço de Informação e Estatística Educa- cional (SIEE); Serviço de Administração Geral (SAG); Departamento de Ensino de 12 grau (DEP); Departamento de Ensino de 22 grau (DES); Departamento de Educação Física, Desportos e Recreação (DED); Departamento Estadual de Cultu ra (DEC) e Departamento de Educação Especial e Complementar (DECOM).
+**Art. 12** - As Unidades Orçamentárias da Secretaria de Educação e Cultura constantes da Lei nº 3.044, de 03 de dezembro de 1970 (Lei do Orçamento) fican assin constituídas, no exercício de 1971: Gabinete do Secretário; Assessoria Técnica (AT); CENTREPEC; Serviço de Informação e Estatística Educacional (SIEE); Serviço de Administração Geral (SAG); Departamento de Ensino de 12 grau (DEP); Departamento de Ensino de 22 grau (DES); Departamento de Educação Física, Desportos e Recreação (DED); Departamento Estadual de Cultu ra (DEC) e Departamento de Educação Especial e Complementar (DECOM).
 
 **Parágrafo único** - Para efeito do cumprimento do disposto neste artigo, o Poder Executivo promoverá a necessária redistribuição das dotações.
 
-**Art. 13** - Os cargos em comissão constantes do Anexo que constitui par- te integrante desta lei, ficam transformados e reclassificados na forma nele indicada, com os respectivos valôres.
+**Art. 13** - Os cargos em comissão constantes do Anexo que constitui parte integrante desta lei, ficam transformados e reclassificados na forma nele indicada, com os respectivos valôres.
 
 **Art. 14** - Até que sejam instalados, implantados ou ajustados os órgãos de que trata o art. 28, ficam mantidos na SEC, com os respectivos quantitati vos, os cargos en comissão não extintos ou não transformados pela presente ' lei• Paragrafo único - Para efeito de implantação ou ajustamento dos órgãos de que trata éste artigo, ato do Secretário definirá a vinculação da estrutu ra anterior a esta lei aos órgãos ora criados ou transformados.
 
-**Art. 12** - As Unidades Orçamentárias da Secretaria de Educação e Cultu- ra constantes da Lei nº 3.044, de 03 de dezembro de 1970 (Lei do Orçamento) fican assin constituídas, no exercício de 1971: Gabinete do Secretário; As- sessoria Técnica (AT); CENTREPEC; Serviço de Informação e Estatística Educa- cional (SIEE); Serviço de Administração Geral (SAG); Departamento de Ensino de 12 grau (DEP); Departamento de Ensino de 22 grau (DES); Departamento de Educação Física, Desportos e Recreação (DED); Departamento Estadual de Cultu ra (DEC) e Departamento de Educação Especial e Complementar (DECOM).
+**Art. 12** - As Unidades Orçamentárias da Secretaria de Educação e Cultura constantes da Lei nº 3.044, de 03 de dezembro de 1970 (Lei do Orçamento) fican assin constituídas, no exercício de 1971: Gabinete do Secretário; Assessoria Técnica (AT); CENTREPEC; Serviço de Informação e Estatística Educacional (SIEE); Serviço de Administração Geral (SAG); Departamento de Ensino de 12 grau (DEP); Departamento de Ensino de 22 grau (DES); Departamento de Educação Física, Desportos e Recreação (DED); Departamento Estadual de Cultu ra (DEC) e Departamento de Educação Especial e Complementar (DECOM).
 
 **Parágrafo único** - Para efeito do cumprimento do disposto neste artigo, o Poder Executivo promoverá a necessária redistribuição das dotações.
 
-**Art. 13** - Os cargos em comissão constantes do Anexo que constitui par- te integrante desta lei, ficam transformados e reclassificados na forma nele indicada, com os respectivos valôres.
+**Art. 13** - Os cargos em comissão constantes do Anexo que constitui parte integrante desta lei, ficam transformados e reclassificados na forma nele indicada, com os respectivos valôres.
 
 **Art. 14** - Até que sejam instalados, implantados ou ajustados os órgãos de que trata o art. 28, ficam mantidos na SEC, com os respectivos quantitati vos, os cargos en comissão não extintos ou não transformados pela presente ' lei• Paragrafo único - Para efeito de implantação ou ajustamento dos órgãos de que trata éste artigo, ato do Secretário definirá a vinculação da estrutu ra anterior a esta lei aos órgãos ora criados ou transformados.
 
-**Art. 12** - As Unidades Orçamentárias da Secretaria de Educação e Cultu- ra constantes da Lei nº 3.044, de 03 de dezembro de 1970 (Lei do Orçamento) fican assin constituídas, no exercício de 1971: Gabinete do Secretário; As- sessoria Técnica (AT); CENTREPEC; Serviço de Informação e Estatística Educa- cional (SIEE); Serviço de Administração Geral (SAG); Departamento de Ensino de 12 grau (DEP); Departamento de Ensino de 20 grau (DES); Departamento Educação Física, Desportos e Recreação (DED); Departamento Estadual de Cultu ra (DEC) e Departamento de Educação Especial e Complementar (DECOM).
+**Art. 12** - As Unidades Orçamentárias da Secretaria de Educação e Cultura constantes da Lei nº 3.044, de 03 de dezembro de 1970 (Lei do Orçamento) fican assin constituídas, no exercício de 1971: Gabinete do Secretário; Assessoria Técnica (AT); CENTREPEC; Serviço de Informação e Estatística Educacional (SIEE); Serviço de Administração Geral (SAG); Departamento de Ensino de 12 grau (DEP); Departamento de Ensino de 20 grau (DES); Departamento Educação Física, Desportos e Recreação (DED); Departamento Estadual de Cultu ra (DEC) e Departamento de Educação Especial e Complementar (DECOM).
 
 **Parágrafo único** - Para efeito do cumprimento do disposto neste artigo, o Poder Executivo promoverá a necessária redistribuição das dotações.
 
-**Art. 13** - Os cargos em comissão constantes do Anexo que constitui par- te integrante desta lei, ficam transformados e reclassificados na forma nele indicada, con os respectivos valôres.
+**Art. 13** - Os cargos em comissão constantes do Anexo que constitui parte integrante desta lei, ficam transformados e reclassificados na forma nele indicada, con os respectivos valôres.
 
 **Art. 14** - Até que sejam instalados, implantados ou ajustados os órgãos de que trata o art. 22, ficam mantidos na SEC, com os respectivos quantitati vos, os cargos em comissão não extintos ou não transfornados pela presente ' lei.
 
@@ -295,18 +295,18 @@ Coordenador
 
 **Art. 15** - O Secretário de Educação propora ao Governador do Estado a clas sificação, reclassificação, transformação ou extinção dos cargos e funções da Secretaria
 
-**Art. 16** - Fica expressamente revogada a Lei-Delegada nº 17, de 28 de a- bril de 1969, bem como as disposições de leis gerais e especiais que regulem em contrário oude forma diversa a matéria contida na presente lei.
+**Art. 16** - Fica expressamente revogada a Lei-Delegada nº 17, de 28 de abril de 1969, bem como as disposições de leis gerais e especiais que regulem em contrário oude forma diversa a matéria contida na presente lei.
 
 **Art. 17** - Esta lei entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, ) / de Outubro de 1971. Lau
 
 **Art. 15** - O Secretário de Educação propora ao Governador do Estado a clas sificação, reclassificação, transformação ou extinção dos cargos e funções da Secretaria
 
-**Art. 16** - Fica expressamente revogada a Lei-Delegada nº 17, de 28 de a- bril de 1969, bem como as disposições de leis gerais e especiais que regulem em contrário oude forma diversa a matéria contida na presente lei.
+**Art. 16** - Fica expressamente revogada a Lei-Delegada nº 17, de 28 de abril de 1969, bem como as disposições de leis gerais e especiais que regulem em contrário oude forma diversa a matéria contida na presente lei.
 
 **Art. 17** - Esta lei entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, ) / de Outubro de 1971. Lau
 
 **Art. 15** - O Secretario de Educação propora ao Governador do Estado a clas sificação, reclassificação, transformação ou extinção dos cargos e funções da Secretaria
 
-**Art. 16** - Fica expressamente revogada a Lei-Delegada nº 17, de 28 de a- bril de 1969, bem como as disposições de leis gerais e especiais que regulem em contrário oude forma diversa a matéria contida na presente lei.
+**Art. 16** - Fica expressamente revogada a Lei-Delegada nº 17, de 28 de abril de 1969, bem como as disposições de leis gerais e especiais que regulem em contrário oude forma diversa a matéria contida na presente lei.
 
 **Art. 17** - Esta lei entrara em vigor na data de sua publicaçao. PALACIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, 2/ de Qulubro de 1971. Nau

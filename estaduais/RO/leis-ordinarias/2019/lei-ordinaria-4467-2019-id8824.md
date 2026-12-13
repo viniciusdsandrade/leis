@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 TERMINIO COELHO ¡Autor\_ ID.O. n° 75 0625/04/19 BERL
 
-LEI N° 4.467, DE 22 DE ABRIL DE 2019. Autoriza o Poder Executivo a contratar os serviços dos Bombeiros Civis, por meio de suas instituições, para prevenir acidentes e executar os primeiros socorros nas escolas es- taduais e dá outras providências.
+LEI N° 4.467, DE 22 DE ABRIL DE 2019. Autoriza o Poder Executivo a contratar os serviços dos Bombeiros Civis, por meio de suas instituições, para prevenir acidentes e executar os primeiros socorros nas escolas estaduais e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA:
 
 **Art. 1°.** Fica o Poder Executivo Estadual autorizado a contratar os serviços dos Bombeiros Civis, por meio de suas instituições, para prevenir acidentes e executar os primeiros socorros nas escolas estaduais.
 
-**Parágrafo único.** Além dos serviços descritos no caput deste artigo, o Bombeiro Ci- vil contratado deve executar na escola programas que capacitem alunos e funcionários sobre primeiros socorros e prevenção de acidentes, conciliando o ensino teórico com o prático.
+**Parágrafo único.** Além dos serviços descritos no caput deste artigo, o Bombeiro Civil contratado deve executar na escola programas que capacitem alunos e funcionários sobre primeiros socorros e prevenção de acidentes, conciliando o ensino teórico com o prático.
 
-**Art. 2°.** Aplica-se à esta Lei, subsidiariamente, a Lei Federal n° 11.901, de 12 de ja- neiro de 2009.
+**Art. 2°.** Aplica-se à esta Lei, subsidiariamente, a Lei Federal n° 11.901, de 12 de janeiro de 2009.
 
 **Art. 3°.** Além das competências descritas anteriormente, cabe ao Bombeiro Ci- vil/equipe escalado (a) para o serviço na escola:
 
@@ -39,15 +39,15 @@ IV - proteger pessoas e a escola de incêndios, explosões, vazamentos, afogamen
 
 Assembleia Legislativa de Rondonia
 
-V - prestar primeiros socorros, verificando o estado da vítima para realizar o proce- dimento adequado; e
+V - prestar primeiros socorros, verificando o estado da vítima para realizar o procedimento adequado; e
 
 VI - realizar cursos e campanhas educativas, formando e treinando equipes, briga- das e corpo voluntário de emergência.
 
-**Art. 4°.** A contratação, pelo Estado, dos serviços dos Bombeiros Civis, obrigatoria- mente, respeitará o certame licitatório, bem como as demais exigências da Lei n° 8.666, de 21 de junho de 1993, no que couber.
+**Art. 4°.** A contratação, pelo Estado, dos serviços dos Bombeiros Civis, obrigatoriamente, respeitará o certame licitatório, bem como as demais exigências da Lei n° 8.666, de 21 de junho de 1993, no que couber.
 
 **Art. 5°.** O Poder Executivo regulamentará a presente Lei num prazo de 180 (cento e oitenta) dias, contados da data de sua publicação.
 
-**Art. 6º.** As despesas decorrentes da execução do contrato dos serviços dos Bombei- ros Civis, objeto desta Lei, ocorrerão por conta de dotação orçamentária própria da Secre- taria Estadual da Educação - SEDUC.
+**Art. 6º.** As despesas decorrentes da execução do contrato dos serviços dos Bombeiros Civis, objeto desta Lei, ocorrerão por conta de dotação orçamentária própria da Secretaria Estadual da Educação - SEDUC.
 
 **Art. 7°.** Esta Lei entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 22 de abril de 2019. Deputado LAERTE GOMES Presidente - ALE/KO
 

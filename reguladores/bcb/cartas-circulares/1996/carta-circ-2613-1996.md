@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002613
 
-Estabelece procedimentos para remes- sa ou atualizacao de informacoes ca- dastrais relativas a membros de orgaos estatutarios de instituicoes autoriza- das a funcionar pelo Banco Central do Brasil e de empresas administradoras de consorcio.
+Estabelece procedimentos para remessa ou atualizacao de informacoes cadastrais relativas a membros de orgaos estatutarios de instituicoes autorizadas a funcionar pelo Banco Central do Brasil e de empresas administradoras de consorcio.
 
-Com a finalidade de racionalizar a remessa das informacoes cadastrais de que trata o art. 1. da Circular n. 1.958, de 10.05.91, bem como a sua atualizacao, foi disponibilizada, no Sistema de Infor- macoes Banco Central - SISBACEN, a transacao PCFJ750 - Dados Cadas- trais de Administradores, a ser utilizada no cadastramento das pesso- as fisicas eleitas ou nomeadas para exercer cargos em orgaos previs- tos nos estatutos ou contratos sociais das instituicoes autorizadas a funcionar pelo Banco Central e das administradoras de consorcio.
+Com a finalidade de racionalizar a remessa das informacoes cadastrais de que trata o art. 1. da Circular n. 1.958, de 10.05.91, bem como a sua atualizacao, foi disponibilizada, no Sistema de Informacoes Banco Central - SISBACEN, a transacao PCFJ750 - Dados Cadastrais de Administradores, a ser utilizada no cadastramento das pessoas fisicas eleitas ou nomeadas para exercer cargos em orgaos previstos nos estatutos ou contratos sociais das instituicoes autorizadas a funcionar pelo Banco Central e das administradoras de consorcio.
 
-2. Em decorrencia, ate 29.03.96, deverao ser fornecidos a este Orgao, por meio da referida transacao, os dados cadastrais de todas as pessoas abrangidas pelo presente normativo com mandato vigente ou exercido nos ultimos 12 (doze) meses. Periodicamente, sera solicita- da, via SISBACEN, declaracao de conformidade aos dados ja registra- dos.
+2. Em decorrencia, ate 29.03.96, deverao ser fornecidos a este Orgao, por meio da referida transacao, os dados cadastrais de todas as pessoas abrangidas pelo presente normativo com mandato vigente ou exercido nos ultimos 12 (doze) meses. Periodicamente, sera solicitada, via SISBACEN, declaracao de conformidade aos dados ja registrados.
 
 3. As instituicoes que ainda nao dispoem de credenciamento junto ao SISBACEN devem providencia-lo no Departamento de Informatica (DEINF), em Brasilia (DF), ou nas suas representacoes nas Delegacias Regionais deste Banco.
 

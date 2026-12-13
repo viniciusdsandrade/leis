@@ -539,7 +539,7 @@ II — o ocupante não pode ser proprietário ou concessionário, a qualquer tí
 
 **Art. 53.** A concessão de direito real de uso para fins de moradia e mista:
 
-I — será outorgada de forma gratuita quando a entidade familiar beneficiária classificar- se como sendo de baixa renda e, nos demais casos, o concessionário pagará à concedente valor mensal não superior a 20% (vinte por cento) da média aritmética da renda familiar, em contraprestação que corresponderá, quando possível, de 0,3% (três décimos por cento) a 0,8% (oito décimos por cento) do valor de avaliação do imóvel, devendo ser observados o zoneamento municipal e as perspectivas de valorização do imóvel, conforme a sua localização;
+I — será outorgada de forma gratuita quando a entidade familiar beneficiária classificar-se como sendo de baixa renda e, nos demais casos, o concessionário pagará à concedente valor mensal não superior a 20% (vinte por cento) da média aritmética da renda familiar, em contraprestação que corresponderá, quando possível, de 0,3% (três décimos por cento) a 0,8% (oito décimos por cento) do valor de avaliação do imóvel, devendo ser observados o zoneamento municipal e as perspectivas de valorização do imóvel, conforme a sua localização;
 
 II — não será conferida ao mesmo concessionário mais de uma vez.
 
@@ -609,7 +609,7 @@ II — conservar o bem, cujo uso lhe foi concedido;
 
 III — responder pelas tarifas dos serviços públicos e encargos tributários.
 
-**Art. 62.** O direito real de uso para fins comerciais, industriais ou de serviços extingue- se no caso de o concessionário:
+**Art. 62.** O direito real de uso para fins comerciais, industriais ou de serviços extingue-se no caso de o concessionário:
 
 I — dar ao imóvel destinação diversa daquele objeto da concessão;
 

@@ -21,11 +21,11 @@ Altera dispos itivo da Lei nQ 5.699, de 29 de dezemb ro de 1992 e dá outras pro
 
 O GOVER NADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - O art. 9Q da Lei nQ 5.699, de 29 de dezem- bro de 1992, passa a vigora r com a seguin te redaçã o.
+Art. lQ - O art. 9Q da Lei nQ 5.699, de 29 de dezembro de 1992, passa a vigora r com a seguin te redaçã o.
 
-"Art. 9Q - Em cumprim ento ao dispos to no art. 24, §§ 3Q e 4Q, da Lei de Diretr izes Orçam entária s - LDO - nQ 5.631, de 17 de julho de 1992, a Lei Orçam entária para o exercí cio de 1993, será atualiz ada median te a aplicaç ão da Unidad e de Referê ncia Or- çament ária - URO, incide nte sobre os recurso s ordiná rios (Fontes 00 e 01), devend o ser utiliza da para cobert ura de crédito s suple- mentar es no limite fixado no art. 7Q, inciso I, desta Lei".
+"Art. 9Q - Em cumprim ento ao dispos to no art. 24, §§ 3Q e 4Q, da Lei de Diretr izes Orçam entária s - LDO - nQ 5.631, de 17 de julho de 1992, a Lei Orçam entária para o exercí cio de 1993, será atualiz ada median te a aplicaç ão da Unidad e de Referê ncia Or- çament ária - URO, incide nte sobre os recurso s ordiná rios (Fontes 00 e 01), devend o ser utiliza da para cobert ura de crédito s suplementar es no limite fixado no art. 7Q, inciso I, desta Lei".
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicaçã o.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicaçã o.
 
 Art. 3Q - Revoga m-se as dispos ições em contrá rio.
 

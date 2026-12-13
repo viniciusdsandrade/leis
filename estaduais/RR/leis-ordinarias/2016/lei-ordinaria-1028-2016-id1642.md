@@ -429,11 +429,11 @@ I - 5% (cinco por cento) ao servidor que concluir curso de graduação, na modal
 
 II - 10% (dez por cento) ao servidor que concluir curso de graduação, na modalidade bacharelado ou licenciatura plena, comprovado por meio de diploma devidamente reconhecido pelo Ministério da Educação;
 
-III - 15% (quinze por cento) ao servidor que concluir, com aproveitamento, curso de pós- graduação em sentido amplo, comprovado por meio de certificado, devidamente reconhecido pelo Ministério da Educação e com carga horária mínima de 360 (trezentas e sessenta) horas-aula;
+III - 15% (quinze por cento) ao servidor que concluir, com aproveitamento, curso de pós-graduação em sentido amplo, comprovado por meio de certificado, devidamente reconhecido pelo Ministério da Educação e com carga horária mínima de 360 (trezentas e sessenta) horas-aula;
 
 IV - 20% (vinte por cento) ao servidor que concluir, com aproveitamento, pós-graduação em nível de mestrado, comprovado por meio de título ou certificado, devidamente reconhecido pelo Ministério da Educação; ^/p . Palácio Senador Hélio Campos y^^ Praça do Centro Cívico s/n" - CEP: 69.301-3S0 - Boa Vista-RR - Brasil E-mail.: gabinete («gabgov.rr.gov.br Fone/Fax: (95) 21217930 /21217932
 
-V - 25% (vinte e cinco por cento) ao servidor que concluir, com aproveitamento, pós- graduação em nível de doutorado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação.
+V - 25% (vinte e cinco por cento) ao servidor que concluir, com aproveitamento, pós-graduação em nível de doutorado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação.
 
 **§1°** Em nenhuma hipótese o servidor perceberá, cumulativamente, mais de um dentre os adicionais previstos neste artigo.
 

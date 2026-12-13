@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guadalupe.pi.leg.br/norma/258"
 fonte_texto: "https://sapl.guadalupe.pi.leg.br/ta/129/text"
 sha256_fonte: "e916c09c0c1d53ae9ba0db6dcfe52253f058585d7cc6e6f4a7526ac6329cd93a"
-sha256_texto: "426504f79228cdc2c7c76c432a000bf8e893f999335e854d315a33687a6cda29"
+sha256_texto: "22a2a40ec8e0aa496904f28ffa9bfc47b1a9ecae9e43e8ddf0fe2e817770beb9"
 capturado_em_fonte: "2026-10-28T12:47:10.209624-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -684,7 +684,7 @@ manter o suporte em bom estado de uso, realizando as manutenções e reparos que
 
 Art. 8º.
 
-Os resíduos sólidos domiciliares serão apresentados à coleta regular observando- se os dias, locais e horários fixados pela Secretaria Municipal responsável, definidos no regulamento desta lei e nas normas técnicas da entidade de regulação e fiscalização.
+Os resíduos sólidos domiciliares serão apresentados à coleta regular observando-se os dias, locais e horários fixados pela Secretaria Municipal responsável, definidos no regulamento desta lei e nas normas técnicas da entidade de regulação e fiscalização.
 
 
 Parágrafo único
@@ -904,7 +904,7 @@ O responsável por estabelecimento comercial e de prestação de serviços, com 
 
 I –
 
-zelar pela conservação da limpeza urbana, adotando, internamente e para uso público, recipientes para recolhimento de resíduos sólidos domiciliares, instalados em locais visíveis e em quantidade compatível com o porte do empreendimento, mantendo- os limpos e em perfeito estado de conservação;
+zelar pela conservação da limpeza urbana, adotando, internamente e para uso público, recipientes para recolhimento de resíduos sólidos domiciliares, instalados em locais visíveis e em quantidade compatível com o porte do empreendimento, mantendo-os limpos e em perfeito estado de conservação;
 
 
 II –

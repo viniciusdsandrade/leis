@@ -28,7 +28,7 @@ I - assegurar a conservação e/ou preservação dos atributos ambientais, carac
 
 II - promover e ordenar a crescente demanda por áreas com potencial ambiental e sócio-cultural para o desenvolvimento do turismo ecológico, rural e de aventura;
 
-III - preservar as características naturais da área abrangida, a exemplo dos remanescentes do bioma da Mata Atlântica, em especial por fragmentos de Floresta Estacional semi- decidual de extrema importância ecológica.
+III - preservar as características naturais da área abrangida, a exemplo dos remanescentes do bioma da Mata Atlântica, em especial por fragmentos de Floresta Estacional semidecidual de extrema importância ecológica.
 
 **Art. 3º** - A administração da Área de Proteção Ambiental da Serra do Ouro será exercida pela Secretaria de Meio Ambiente e Recursos Hídricos - SEMARH, por meio da Superintendência de Biodiversidade, Florestas e Unidades de Conservação - SFC, cabendo-lhe, dentre outras competências:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/15807"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/15807/15807_texto_integral.pdf"
 sha256_fonte: "b3d2f62ae35709a30057f675252461bbcad95bbbe455614bd0866f72df6d94c4"
-sha256_texto: "6edd1dd7d2c9d6f328b0016fd81d779721e6769bb75dc25b2e0a77e39e207ba7"
+sha256_texto: "47d02b0da5a820e0ce32d2d79fe8b7e8b8335e6345b9591c05b7d321f3e96fd9"
 baixado_em: "2026-10-22"
 ---
 
@@ -249,7 +249,7 @@ III - Efetivar os processos de evolução funcional.
 
 **§ 3º** A vaga rotativa referida no inciso V do caput deste artigo deverá ser composta por uma lista de profissionais especialistas em cada instrumento utilizado na Orquestra, devendo a Comissão convocar para a reunião o especialista correspondente ao objeto de deliberação.
 
-**Art. 15.** Das decisões da Comissão Técnica de Gestão de Carreiras da Orquestra Sinfônica Municipal cabe recurso para o Secretário Municipal de Cultura, Esportes e Lazer, observando- se:
+**Art. 15.** Das decisões da Comissão Técnica de Gestão de Carreiras da Orquestra Sinfônica Municipal cabe recurso para o Secretário Municipal de Cultura, Esportes e Lazer, observando-se:
 
 I - O recurso deve ser protocolizado em até 10 (dez) dias, contados da ciência da avaliação de desempenho pelo servidor da Orquestra;
 

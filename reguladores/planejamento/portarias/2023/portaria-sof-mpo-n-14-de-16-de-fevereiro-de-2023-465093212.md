@@ -581,7 +581,7 @@ II - no caso de "RP 7", por meio do tipo de alteração orçamentária "950" (Bl
 
 **§ 1º** A vedação de realização de empenho vigora a partir da data da perda de eficácia ou rejeição da correspondente medida provisória, e deve ser observada pelos órgãos setoriais do Sistema de Planejamento e de Orçamento Federal e suas respectivas unidades orçamentárias.
 
-**§ 2º** Após a perda de eficácia ou rejeição, eventuais cancelamentos de empenhos realizados durante a sua vigência não autorizam a reutilização do saldo para novo empenho, devendo- se atentar para o disposto no caput.
+**§ 2º** Após a perda de eficácia ou rejeição, eventuais cancelamentos de empenhos realizados durante a sua vigência não autorizam a reutilização do saldo para novo empenho, devendo-se atentar para o disposto no caput.
 
 **§ 3º** Caso tenha havido empenhos entre a data da perda de eficácia da medida provisória e a publicação do correspondente Ato Declaratório dessa perda pelo Congresso Nacional, os órgãos setoriais e suas respectivas unidades orçamentárias deverão cancelar os empenhos realizados nesse período.
 

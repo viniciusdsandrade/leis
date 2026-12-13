@@ -79,7 +79,7 @@ b) acesso aos recursos educacionais, culturais, espirituais e de laser da socied
 
 V – respeito à dignidade:
 
-a) direito de viver com dignidade e segurança sem ser objeto de exploração e maus- tratos físicos e/ou mentais;
+a) direito de viver com dignidade e segurança sem ser objeto de exploração e maus-tratos físicos e/ou mentais;
 
 b) garantia de tratamento prioritário nos serviços e políticas públicas, independentemente de sexo, raça, etnia, deficiências, condições econômicas ou outros fatores;
 

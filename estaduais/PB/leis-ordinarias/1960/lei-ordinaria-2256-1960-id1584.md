@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Paço saber que o Poder Legiolativo deoreta 
 
 art. 19 - Pica reconhecida como de utilidade pública a Associaçao dos Sub-Tenentes e Sargentos da darnição de João Pessoa
 
-**Art. 29** - Fica o Govirno do Estado altorizado a subven cionar con (d 24.000,00 (vinte e quatro mil cruzeiros) anuais a re- ferida desociação dos Sub-Tenentes e Sarrentos. Parágrafo ínico - A subvenção de que trata o present e artigo será para en duns prestações semestrais de l4 12.000,00(doze mil cruzeiros).
+**Art. 29** - Fica o Govirno do Estado altorizado a subven cionar con (d 24.000,00 (vinte e quatro mil cruzeiros) anuais a referida desociação dos Sub-Tenentes e Sarrentos. Parágrafo ínico - A subvenção de que trata o present e artigo será para en duns prestações semestrais de l4 12.000,00(doze mil cruzeiros).
 
 **Art. 3º** - Fica, iMinente, o Governo do Batado aucori pato a abrir o crédito cspecial necessírio ao cumprimento desta Lei, no corrente escrcício, dev ndo constar dos futros orçamentos, a do tagão orcaventíria própria so atendimento da presente subvenção.
 

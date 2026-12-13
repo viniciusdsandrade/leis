@@ -23,11 +23,11 @@ SUSPENDE o pedido de licença do Excelentíssimo Senhor Vice-Governador do Estad
 
 Texto:
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece o artigo 22 da Resolução Legislativa nº 181, de 15 de dezembro de 1991 - REGIMENTO INTERNO -, faz sa-ber aos que a presente virem que promulga o seguinte
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabelece o artigo 22 da Resolução Legislativa nº 181, de 15 de dezembro de 1991 - REGIMENTO INTERNO -, faz saber aos que a presente virem que promulga o seguinte
 
 DECRETO LEGISLATIVO:
 
-**Art. 1º** - Fica suspenso o pedido de licença do Exmº. Sr. Vice-Governador do Estado do Amazonas, Dr. FRANCISCO GARCIA, a partir do dia 10 de outu-bro de 1994.
+**Art. 1º** - Fica suspenso o pedido de licença do Exmº. Sr. Vice-Governador do Estado do Amazonas, Dr. FRANCISCO GARCIA, a partir do dia 10 de outubro de 1994.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua promulgação revogadas as disposições em contrário.
 

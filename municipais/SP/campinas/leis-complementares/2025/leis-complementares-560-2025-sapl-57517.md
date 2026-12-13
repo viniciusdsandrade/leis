@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/57517"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57517/lei_complementar_no_560_-_2025.pdf"
 sha256_fonte: "9f1c319fb28c3ae31676193bd4b0d73c0a0212922fb5747eed7ca553f194c687"
-sha256_texto: "c892a2757a5ff7eea305e0abe3cb1c2389814bc52893cfaa6c547097bc1616a6"
+sha256_texto: "ba5532330dd666789a74ad13eeb0a4fa167ca6f759e89b420647fedf9a056a44"
 baixado_em: "2026-10-21"
 ---
 
@@ -55,7 +55,7 @@ b) população flutuante: pessoas que frequentam o empreendimento e não se enca
 
 II - área diretamente afetada - ADA: limite espacial da implantação do empreendimento, atividade ou intervenção urbana, contemplando todos os lotes e glebas ocupados pelo empreendimento;
 
-III - área de influência: região que sofrerá os impactos positivos e/ou negativos causados pela implantação do empreendimento, atividade ou intervenção urbana, que deverá ser delimitada utilizando-se referências físicas ou naturais, como sistema viário, ferrovias, hidrografia e área de proteção permanente, entre outras, dividindo- se em:
+III - área de influência: região que sofrerá os impactos positivos e/ou negativos causados pela implantação do empreendimento, atividade ou intervenção urbana, que deverá ser delimitada utilizando-se referências físicas ou naturais, como sistema viário, ferrovias, hidrografia e área de proteção permanente, entre outras, dividindo-se em:
 
 a) Área de Influência Direta - AID: área que recebe influência direta gerada pela implantação do empreendimento, atividade ou intervenção urbana, caracterizada principalmente pelos lotes e quarteirões confrontantes ao imóvel objeto do Estudo de Impacto de Vizinhança - EIV;
 
@@ -309,7 +309,7 @@ IV - empreendimentos de obras novas, ampliações e regularizações, com criaç
 
 a) HMV-BG com mais de 50 (cinquenta) unidades habitacionais;
 
-b) HMH, HMH-A-BG, HMH-B-BG e HMH-C-BG com mais de 100 (cem) unidades habitacionais para lote e 60 (sessenta) unidades habitacionais para gleba, incluindo- se as de interesse social;
+b) HMH, HMH-A-BG, HMH-B-BG e HMH-C-BG com mais de 100 (cem) unidades habitacionais para lote e 60 (sessenta) unidades habitacionais para gleba, incluindo-se as de interesse social;
 
 c) HMV, HCSEI, HCSEI-A-BG e HCSEI-B-BG com mais de 200 (duzentas) unidades habitacionais para lote e 120 (cento e vinte) unidades habitacionais para gleba, incluindo-se as de interesse social;
 

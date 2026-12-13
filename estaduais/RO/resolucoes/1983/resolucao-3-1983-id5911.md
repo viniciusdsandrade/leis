@@ -23,13 +23,13 @@ RESOLUÇAO N9 03/83
 
 Cria Comissão Pa r La rnc n t u r- de Inquérito para dpurar possiveis .ir-r-e gu La r-i dn d cs: que estariam o cor r-o nd o com a destinacão dos ~(j
 
-los u~banos dos municípi- os do Estado de Ro nd on id .
+los u~banos dos municípios do Estado de Ro nd on id .
 
 ,
 
 A MESA DA ASSEMBLtIA LEGISLATIVA DO ESTADO DE RONDO NIA, nos termos do inciso XVII, do artj~o 30, da Cpnstituiç~o T Estadual, resolve:
 
-**Artigo 19** - Fica criada Comissão Parlamentar de 1;. que r-a t o , composta dos seguintes Deputados: Arnaldo Martins, I·i,.'] der-e do Paiva, Silvernani Santos, Amir Lando e Jerzy Badocha, p~; ra, no prazo de 120 dias, apurar possiveis irregularidades q\lP estariam ocorrendo com a despublicização das terras dos munici- pios do Estado, notadamente com as de Porto Velr.o, onde prolif~ ram loteamentos em terras de dominio pGblico. -
+**Artigo 19** - Fica criada Comissão Parlamentar de 1;. que r-a t o , composta dos seguintes Deputados: Arnaldo Martins, I·i,.'] der-e do Paiva, Silvernani Santos, Amir Lando e Jerzy Badocha, p~; ra, no prazo de 120 dias, apurar possiveis irregularidades q\lP estariam ocorrendo com a despublicização das terras dos municipios do Estado, notadamente com as de Porto Velr.o, onde prolif~ ram loteamentos em terras de dominio pGblico. -
 
 **Artigo 29** - Esta Resolução entrar~ em vlgor na data de sua publicação.
 

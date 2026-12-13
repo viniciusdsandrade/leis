@@ -71,11 +71,11 @@ c) - No nível 10 o cargo de Bibliotecário-Arquivista Padrao "M"
 
 d) - No nível 7 o cargo de Porteiro Padrão "I"
 
-e) - No nível 7 os cargos de Oficial de Justiça Pa- drão "I".
+e) - No nível 7 os cargos de Oficial de Justiça Padrão "I".
 
 **Art. 3º** - Ficam criados pela presente os cargos isola dos de provimento efetivo de Auxiliar de Arquivo e Documentação e de Motorista de níveis 8 e 7, respectivamente.
 
-**Art. 4º** - A atual carreira de Oficial Judiciário pas- sa a ter a seguinte estrutura: 2 cargos de nível "14" 2 cargos de nível "13" 2 cargos de nível "12" 3 cargos de nível "11" 5 cargos de nível "10" § lº - Os atuais integrantes da carreira de Oficial Judiciário ficam assim classificados:
+**Art. 4º** - A atual carreira de Oficial Judiciário passa a ter a seguinte estrutura: 2 cargos de nível "14" 2 cargos de nível "13" 2 cargos de nível "12" 3 cargos de nível "11" 5 cargos de nível "10" § lº - Os atuais integrantes da carreira de Oficial Judiciário ficam assim classificados:
 
 GOVÊRNO DA PARAÍBA
 
@@ -93,7 +93,7 @@ e) No nível "10" os titulares da classe "M".
 
 **Art. 5º** - A atual carreira de Auxiliar Judiciário passa a ter a seguinte constituição: 1 cargo de nível "o" 1 cargo de nível "8" 7 cargos de nivel "7". 9 18 - Os atuais ocupantes das classes "I", "K" e "J" da carroira de Auxiliar Judiciário, passam a integrar os ni veis "'o", "¿" e "'7", respectivamente.
 
-§ 2e - Os cargos vagos do nível "7", criados por eg ta Lei, e os demais decorrentes do acesso que se verificar e m virtude das modificações sofridas pela presente serão preenchi- dos por concursopublico, organizado pelo Iribunal de Justiça.
+§ 2e - Os cargos vagos do nível "7", criados por eg ta Lei, e os demais decorrentes do acesso que se verificar e m virtude das modificações sofridas pela presente serão preenchidos por concursopublico, organizado pelo Iribunal de Justiça.
 
 **Art. 62** - A atual carreira de Continuo passa a ser assim estruturada: 1 cargo de nível "5" 2 cargos de nivel "4".
 
@@ -105,7 +105,7 @@ DA PARAÍBA GOVÊRNO Sorvonte com a seguinte constituição: 1 cargo do nível "
 
 **Parágrafo único** - Os cargos da presente carreira se rão preenchidos mediante provas praticas realizadas por determi nação do Tribunal de Justiça.
 
-**Art. 80** - Ficam extintas as atuais funções gratifi- cadas, símbolos FG-3 referentes às Chefias das Secções Adminis- trativa e Judiciária, e criadas as seguintes funçõos gratifica- das: Chefe da Secção Administrativa, simbolo FG-8 Chofo da Socção Judiciária, símbolo FG-8 chofe do Serviço Pessoal, simbolo FG-4 Choro do Serviço de Protocolo, símbolo FG-4 Chofe do Serviço de Orçamento e Material, símbolo FG-4 Chefe do Serviço de Distribuição, simbolo FG-4 Chefe do Serviço de Publicidade, símbolo FG-4 Chefe do Serviço de Registro de Acórdãos, símbolo - FG-4 Escreventes do 12, 28 e 32 Expedientes, símbolo FG- 5.
+**Art. 80** - Ficam extintas as atuais funções gratificadas, símbolos FG-3 referentes às Chefias das Secções Administrativa e Judiciária, e criadas as seguintes funçõos gratificadas: Chefe da Secção Administrativa, simbolo FG-8 Chofo da Socção Judiciária, símbolo FG-8 chofe do Serviço Pessoal, simbolo FG-4 Choro do Serviço de Protocolo, símbolo FG-4 Chofe do Serviço de Orçamento e Material, símbolo FG-4 Chefe do Serviço de Distribuição, simbolo FG-4 Chefe do Serviço de Publicidade, símbolo FG-4 Chefe do Serviço de Registro de Acórdãos, símbolo - FG-4 Escreventes do 12, 28 e 32 Expedientes, símbolo FG- 5.
 
 **Art. 92** - As despêsas decorrentes da presente Le1, correrão à conta da VERBA PESSOAL consignada no Capítulo pró - prio da Secretaria do Tribunal de Justiça do Estado, no Orçamen to do Estado para o exercício de 1958.
 

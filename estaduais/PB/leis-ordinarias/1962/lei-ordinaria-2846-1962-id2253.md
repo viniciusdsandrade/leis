@@ -31,4 +31,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 8/ 6 / 1362
 
-Palácio do Govêrno do Estado da Paraíba, em João Pessos, 6 de junho de 1962; 74º da Proclamação da Re- publica. S eto sau
+Palácio do Govêrno do Estado da Paraíba, em João Pessos, 6 de junho de 1962; 74º da Proclamação da Republica. S eto sau

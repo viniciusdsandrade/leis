@@ -23,7 +23,7 @@ A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabel
 
 RESOLUÇÃO LEGISLATIVA:
 
-**Art. 1º** - A partir de 1º de maio de 1988, a gratificação mensal atribuída aos Jornalistas credenciados perante a Assembléia Legislativa do Estado do Amazonas, na forma da Resolu-ção Legislativa nº 135, de 14 de Junho de 1985, será paga de açordo com o valor estabelecido na tabela Anexa a essa Resolução Legislativa.
+**Art. 1º** - A partir de 1º de maio de 1988, a gratificação mensal atribuída aos Jornalistas credenciados perante a Assembléia Legislativa do Estado do Amazonas, na forma da Resolução Legislativa nº 135, de 14 de Junho de 1985, será paga de açordo com o valor estabelecido na tabela Anexa a essa Resolução Legislativa.
 
 **Art. 2º** - Continuam em pleno vigor as disposições da Resolução Legislativa nº 135, de 14 de Junho de 1985, no que não conflitarem com as normas desta Resolução.
 

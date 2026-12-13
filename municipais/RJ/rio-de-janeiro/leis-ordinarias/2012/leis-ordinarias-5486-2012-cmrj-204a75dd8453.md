@@ -13,7 +13,7 @@ versao_texto: "texto integral HTML da base de legislação da Câmara Municipal 
 fonte: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/204A75DD84534B4A03257A320065AB00?OpenDocument"
 fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/204A75DD84534B4A03257A320065AB00?OpenDocument"
 sha256_fonte: "87f82040009f0ae0bb362b693bb4e1148a5d2990314d2d3fb27e4d42aba678b3"
-sha256_texto: "a1f5385f8ee730c5da9dd889dbb7eb66e46b2b3796383c5c17bb7b7077795613"
+sha256_texto: "75f211943426df1fc95a37889db6931e4da64f4af86d3ad2c48ef9cae6d38536"
 baixado_em: "2026-10-29"
 revogada: null
 ---
@@ -25,7 +25,7 @@ LEI Nº 5.486, de 4 de julho de 2012 *Dispõe sobre a realização de exames oft
 Autor: Vereadora Cristiane Brasil  
 **O PREFEITO DA CIDADE DO RIO DE JANEIRO**, faço saber que a Câmara Municipal decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Serão submetidos a exames oftalmológicos os recém- nascidos em maternidades e hospitais públicos, quando nascerem prematuramente, sofrerem trauma no parto, forem portadores de infecção congênita ou doenças com transmissão genética.
+**Art. 1º** Serão submetidos a exames oftalmológicos os recém-nascidos em maternidades e hospitais públicos, quando nascerem prematuramente, sofrerem trauma no parto, forem portadores de infecção congênita ou doenças com transmissão genética.
 
 **Art. 2º** Para fins desta Lei, consideram-se maternidades ou hospitais públicos, além dos integrantes da rede própria do Município, os de caráter privado que prestem serviço ao Município mediante convênio.
 

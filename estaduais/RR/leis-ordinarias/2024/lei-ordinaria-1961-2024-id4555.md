@@ -25,7 +25,7 @@ Art. le Fica obrigada a afixação de cartazes mencionando a Lei Federal ne 14.1
 
 **Parágrafo único.** Os cartazes de que trata o caput deste artigo serão afixados no espaço interno dos estabelecimentos comerciais, agências bancárias e afins, em local visível, indicando o número dos órgãos públicos integrantes do Sistema Nacional de Defesa do Consumidor
 
-Art. 2e Conforme disposto na Lei Federaln9 14.181, de 2021, entende- se por superendividamento a impossibilidade manifesta do consumidor, pessoa natural, de boa-fé, pagar a totalidade de suas dividas de consumo, exigíveis e vincendas, sem comprometer seu mínimo existencial.
+Art. 2e Conforme disposto na Lei Federaln9 14.181, de 2021, entende-se por superendividamento a impossibilidade manifesta do consumidor, pessoa natural, de boa-fé, pagar a totalidade de suas dividas de consumo, exigíveis e vincendas, sem comprometer seu mínimo existencial.
 
 Art. 3e Não se aplicam as regras de proteção do superendividamento as doidas dos consumidores que:
 

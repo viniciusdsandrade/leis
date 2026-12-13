@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153394
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153394/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153394"
-sha256_texto: "51f63d3586a00025dd054e34fba9acdd2ce0b1ccf2056b5ba203f20e8421c8ee"
+sha256_texto: "6422c20d44a2e24bf864751bd76af7c51840938127a5309c252dca0908b5b276"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -40,7 +40,7 @@ Assunto: Imposto sobre a Renda Retido na Fonte - IRRF PAGAMENTOS DE VALORES ORIU
 
 ACUMULADAMENTE. Os valores do rateio dos recursos extraordinários previsto no art. 47-A, § 1º, da Lei nº 14.113, de 25 de dezembro de 2020, pagos aos profissionais do magistério em razão do efetivo exercício de suas atividades no ensino fundamental público no período de 1997 a 2006, sujeitam-se à incidência do imposto sobre a renda retido na fonte. Ao efetuar os pagamentos dos referidos valores, a fonte pagadora deverá observar, para fins de retenção do imposto sobre a renda na fonte, o disposto no art. 12-A da Lei nº 7.713, de 22 de dezembro de 1988, e nos arts. 36 a 42 da Instrução Normativa RFB nº 1.500, de 29 de outubro de 2014, haja vista tratar-se de “rendimentos recebidos acumuladamente e submetidos à incidência do imposto sobre a renda com base na tabela progressiva” (art. 7º, inciso I, da Lei nº 7.713, de 22 de dezembro de 1988;
 
-art. 1º da Lei nº 11.482, de 31 de maio de 2007), “correspondentes a anos- calendário anteriores ao do recebimento”. SOLUÇÃO DE CONSULTA PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA COSIT Nº 67, DE 28 DE MARÇO DE 2025. Dispositivos Legais: Constituição Federal de 1988, art. 153, § 2º, inciso I; Lei nº 5.172, de 25 de outubro de 1966, Código Tributário Nacional – CTN, art. 43; Lei nº 7.713, de 22 de dezembro de 1988, arts. 7º, inciso I, e 12-A; Lei nº 11.482, de 31 de maio de 2007, art. 1º; Lei nº 14.113, de 25 de dezembro de 2020, art. 47-A, § 1º; Regulamento do Imposto sobre a Renda - RIR/2018,
+art. 1º da Lei nº 11.482, de 31 de maio de 2007), “correspondentes a anos-calendário anteriores ao do recebimento”. SOLUÇÃO DE CONSULTA PARCIALMENTE VINCULADA À SOLUÇÃO DE CONSULTA COSIT Nº 67, DE 28 DE MARÇO DE 2025. Dispositivos Legais: Constituição Federal de 1988, art. 153, § 2º, inciso I; Lei nº 5.172, de 25 de outubro de 1966, Código Tributário Nacional – CTN, art. 43; Lei nº 7.713, de 22 de dezembro de 1988, arts. 7º, inciso I, e 12-A; Lei nº 11.482, de 31 de maio de 2007, art. 1º; Lei nº 14.113, de 25 de dezembro de 2020, art. 47-A, § 1º; Regulamento do Imposto sobre a Renda - RIR/2018,
 
 aprovado pelo Decreto nº 9.580, de 22 de novembro de 2018, arts. 33 e 34; Instrução Normativa nº 1.500, de 29 de outubro de 2014, arts. 3º e 36 a 42.
 
@@ -178,7 +178,7 @@ descreve abstratamente a hipótese de incidência, segundo, devido à expressão
 
 Imposto sobre a Renda da Pessoa Física - IRPF
 
-24. Quanto ao segundo aspecto da questão formulada pela consulente, destaca- se que, de acordo com o art. 153, §2º, inciso I, da Constituição Federal de 1988, o imposto sobre a renda, de competência da União, “será informado pelos critérios da generalidade, da universalidade e da progressividade, na forma da lei”.
+24. Quanto ao segundo aspecto da questão formulada pela consulente, destaca-se que, de acordo com o art. 153, §2º, inciso I, da Constituição Federal de 1988, o imposto sobre a renda, de competência da União, “será informado pelos critérios da generalidade, da universalidade e da progressividade, na forma da lei”.
 
 25. A generalidade significa que todos aqueles que auferirem renda devem contribuir aos cofres públicos. Em outras palavras, exprime a noção de que o imposto sobre a renda deve incidir sobre todos os contribuintes que realizem o ato
 

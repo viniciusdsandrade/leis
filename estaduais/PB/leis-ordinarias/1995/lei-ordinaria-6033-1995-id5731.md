@@ -21,13 +21,13 @@ REAJUSTA VENCIMENTOS DOS INTEGRANTES DOS QUADROS DO TRIBUNAL DE CONTAS DO ESTADO
 
 O GOVE!íNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - O venciment o básico dos cargos integrante s dos Quadros de Funcionár ios Permanent e, Suplement ar de Pessoal e de Servidore s Comission ados, do Tribunal de Contas do Estado da Pa raíba é reajustado em nove vírgula doze por cento (9,12%), a par- tir de lQ de janeiro de 1995.
+Art. lQ - O venciment o básico dos cargos integrante s dos Quadros de Funcionár ios Permanent e, Suplement ar de Pessoal e de Servidore s Comission ados, do Tribunal de Contas do Estado da Pa raíba é reajustado em nove vírgula doze por cento (9,12%), a partir de lQ de janeiro de 1995.
 
-Art. 2Q - A aplicação do reajuste estabelec ido no artigo anterior extingue a parcela a que se refere o § lQ, do ar- tigo lQ, da Lei 6.027, de 11/01/199 5.
+Art. 2Q - A aplicação do reajuste estabelec ido no artigo anterior extingue a parcela a que se refere o § lQ, do artigo lQ, da Lei 6.027, de 11/01/199 5.
 
-Art. 3Q - O valor do reajuste correspon dente ao mês de janeiro de 1995 será pago em duas (2) parcelas iguais, nos me- ses de fevereiro e março.
+Art. 3Q - O valor do reajuste correspon dente ao mês de janeiro de 1995 será pago em duas (2) parcelas iguais, nos meses de fevereiro e março.
 
-Art. 4Q - O disposto nesta Lei se aplica aos proven- tos da inatividad e e aos valores percebido s pelos pensionis tas.
+Art. 4Q - O disposto nesta Lei se aplica aos proventos da inatividad e e aos valores percebido s pelos pensionis tas.
 
 Art. SQ - As despesas resultante s da aplicação desta
 

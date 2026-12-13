@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 MENSAGEM N° 094/2016-ALE EXCELENTISSIMO SENHOR GOVERNADOR DO ESTADO,
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO comunica a Vossa Excelência que promulgou, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, a Lei n° 3.807, de 17 de maio de 2016, que "Declara de utilidade pública a As- sociação dos Universitários de Presidente Médici - UNIMÉDICI, com sede no Município de Presidente Médici" e encaminha cópia em anexo para a devida publicação no Diário Oficial do Estado.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO comunica a Vossa Excelência que promulgou, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, a Lei n° 3.807, de 17 de maio de 2016, que "Declara de utilidade pública a Associação dos Universitários de Presidente Médici - UNIMÉDICI, com sede no Município de Presidente Médici" e encaminha cópia em anexo para a devida publicação no Diário Oficial do Estado.
 
 Presidente - ALE/RO RECEBIDO NA DITEL Em 19/05 //6 \_: 45 Horas 03 Por: Dennis DEPUTADOS
 

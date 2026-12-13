@@ -423,7 +423,7 @@ XIII - no caso de servidor cedido, quanto este optar pelo recebimento do benefí
 
 **Parágrafo único.** O benefício será automaticamente restabelecido a partir da cessação do fato que deu motivo a sua suspensão.
 
-**Art. 42.** Quando do recebimento de diárias, o beneficiário sofrerá o desconto do auxílio- alimentação correspondente ao período respectivo.
+**Art. 42.** Quando do recebimento de diárias, o beneficiário sofrerá o desconto do auxílio-alimentação correspondente ao período respectivo.
 
 ###### SUBSEÇÃO II Do Auxílio-Creche
 

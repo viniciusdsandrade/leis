@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143307
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143307/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143307"
-sha256_texto: "4629504343194ebd0b8d5c3e95e54c7cf7826614e90fdb46a732674db294ac8c"
+sha256_texto: "b2ac944bec3b4673276c1c1c059bd35677495dc80948682f6c3c3af02c7ea329"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 36, de 14 de março de 2025
@@ -58,7 +58,7 @@ Dispositivos Legais: Lei nº 7.102, de 1983, arts. 5º, 10, 15 e 20; Lei nº 10.
 
 RELATÓRIO
 
-A consulente, acima identificada, pessoa jurídica de direito privado, dedicada à prestação de serviços atinentes à vigilância, segurança ou monitoramento de bens, pessoas e semoventes (item 11.02 da Lista de Serviços) e franchising (item 17.07 da Lista de Serviços), dirige- se à RFB para formular consulta acerca da interpretação da legislação tributária federal, relacionada com a “sistemática cumulativa do PIS e da Cofins”. 2. Destaca que os serviços que presta, referentes ao item 11.02, estão descritos na lista de serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003: 11.02 - Vigilância, segurança ou monitoramento de bens, pessoas e semoventes. 3. Especifica que tem por objeto oferecer serviços de vigilância e monitoramento contínuo para todos os tipos de veículos de terceiros, por meio de sistema integrado de segurança, possibilitando a ‘recuperação’1 de veículos furtados ou roubados. No contrato social, a atividade é
+A consulente, acima identificada, pessoa jurídica de direito privado, dedicada à prestação de serviços atinentes à vigilância, segurança ou monitoramento de bens, pessoas e semoventes (item 11.02 da Lista de Serviços) e franchising (item 17.07 da Lista de Serviços), dirige-se à RFB para formular consulta acerca da interpretação da legislação tributária federal, relacionada com a “sistemática cumulativa do PIS e da Cofins”. 2. Destaca que os serviços que presta, referentes ao item 11.02, estão descritos na lista de serviços anexa à Lei Complementar nº 116, de 31 de julho de 2003: 11.02 - Vigilância, segurança ou monitoramento de bens, pessoas e semoventes. 3. Especifica que tem por objeto oferecer serviços de vigilância e monitoramento contínuo para todos os tipos de veículos de terceiros, por meio de sistema integrado de segurança, possibilitando a ‘recuperação’1 de veículos furtados ou roubados. No contrato social, a atividade é
 
 A redação original é imprecisa: “de modo a garantir a segurança para seus clientes de forma a possibilitar e/ou facilitar, em regime de melhores esforços, destes veículos em situação de roubo ou furto”.
 

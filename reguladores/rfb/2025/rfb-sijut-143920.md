@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143920
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143920/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143920"
-sha256_texto: "090473559dc62d226476c4c734638c93a462dc0e2e951eb3e1c88d73e71d96a6"
+sha256_texto: "095ac93b984e0aa4739360bd3c1b28ba459c27dbb226734ae42705e80cdc5505"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98076, de 27 de março de 2025
@@ -91,7 +91,7 @@ Pastelaria:Conjunto de bolos, doces ou outras iguarias doces ou salgadas feitas 
 
 1905.90.20 Bolachas e biscoitos 1905.90.90 Outros
 
-21. Por não corresponder aos textos anteriores, a preparação alimentícia em exame classifica- se no item NCM 1905.90.90, em consonância com a RGC 1, que corresponde ao seu código NCM/SH.
+21. Por não corresponder aos textos anteriores, a preparação alimentícia em exame classifica-se no item NCM 1905.90.90, em consonância com a RGC 1, que corresponde ao seu código NCM/SH.
 
 22. Cabe esclarecer que o código NCM/SH 1905.90.90 possui o seguinte Ex do IPI : 01 Pão do tipo comum
 

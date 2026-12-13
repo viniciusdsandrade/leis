@@ -21,6 +21,6 @@ LEI N.° 3.103 , de 14 de de 19 63 novembro Abre crédito especi al para atender
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica aberto, pela Casa Civil do Governador, um crédito especial de Cr$ 1.000. 000, 00 (hum milhão de cruzeiros) a fim de aten- der aos socorros das vítimas dos incêndios do Estado do Paraná, com vigência exclusiva no corrente exercício.
+**Art. 1º** - Fica aberto, pela Casa Civil do Governador, um crédito especial de Cr$ 1.000. 000, 00 (hum milhão de cruzeiros) a fim de atender aos socorros das vítimas dos incêndios do Estado do Paraná, com vigência exclusiva no corrente exercício.
 
 **Art. 2º** - Revogadas as disposições em contrário, a pre - sente Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de novembro de 1963; 75° da Proclamação da Republica. охои

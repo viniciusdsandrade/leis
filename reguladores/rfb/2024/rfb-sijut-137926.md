@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137926
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137926/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137926"
-sha256_texto: "3be6872164f9809bbd8ac02b44eec2c9d674bf0b8d12fe5b5b669ecf0ce11b58"
+sha256_texto: "99a505bc4b4d53c3072ac6a39ed6e1575be69635f74c5a2ef60cf9850faf4c60"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98110, de 30 de abril de 2024
@@ -59,7 +59,7 @@ Mercosul, e, subsidiariamente, das Notas Explicativas do Sistema Harmonizado (Ne
 
 Capítulo 39, mais especificamente, pelo seu Subcapítulo II, visto que este cuida dos desperdícios, resíduos e aparas, dos produtos intermediários e das obras de plásticos, abrangendo as posições 39.15 a 39.26 da NCM/SH, que, a seguir, relacionam-se com os textos correspondentes.: 39.15 Desperdícios, resíduos e aparas, de plástico. 39.16 Monofilamentos cuja maior dimensão da seção transversal seja superior a 1 mm (monofios), varas, bastões e perfis, mesmo trabalhados à superfície, mas não trabalhados de outro modo, de plástico. 39.17 Tubos e seus acessórios (por exemplo, juntas, cotovelos, flanges, uniões), de plástico. 39.18 Revestimentos para pisos (pavimentos), de plástico, mesmo autoadesivos, em rolos ou em forma de ladrilhos ou de placas (lajes); revestimentos para paredes ou para tetos, de plástico, definidos na Nota 9 do presente Capítulo. 39.19 Chapas, folhas, tiras, fitas, películas e outras formas planas, autoadesivas, de plástico, mesmo em rolos. 39.20 Outras chapas, folhas, películas, tiras e lâminas, de plástico não alveolar, não reforçadas nem estratificadas, sem suporte, nem associadas de forma semelhante a outras matérias. 39.21 Outras chapas, folhas, películas, tiras e lâminas, de plástico. 39.22 Banheiras, boxes para chuveiros (polibãs\*), pias, lavatórios, bidés, sanitários e seus assentos e tampas, caixas de descarga (autoclismos\*) e artigos semelhantes para usos sanitários ou higiênicos, de plástico. 39.23 Artigos de transporte ou de embalagem, de plástico; rolhas, tampas, cápsulas e outros dispositivos para fechar recipientes, de plástico. 39.24 Serviços de mesa, artigos de cozinha, outros artigos de uso doméstico e artigos de higiene ou de toucador, de plástico. 39.25 Artigos para apetrechamento de construções, de plástico, não especificados nem compreendidos noutras posições. 39.26 Outras obras de plástico e obras de outras matérias das posições 39.01 a 39.14.
 
-11. Note-se que, em sintonia com a RGI 11, a embalagem de que aqui se cuida classifica- se na posição NCM/SH 39.23, em harmonia com as orientações das Nesh dessa posição, das quais transcreve-se o trecho a seguir:
+11. Note-se que, em sintonia com a RGI 11, a embalagem de que aqui se cuida classifica-se na posição NCM/SH 39.23, em harmonia com as orientações das Nesh dessa posição, das quais transcreve-se o trecho a seguir:
 
 A presente posição abrange os artigos de plástico que sirvam correntemente para embalagem ou transporte de qualquer tipo de produtos. Entre eles, podem citar-se:
 

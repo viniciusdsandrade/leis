@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/51953"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51953/51953_texto_integral.pdf"
 sha256_fonte: "a31b9c270c7ddec30b13513d7678ac60ac55469047bc2eeb0039a3b801bc380c"
-sha256_texto: "1df3325ca8ae2d9199676118eea3d857b5f9ce57049ae9c5f74429ecff35a1f9"
+sha256_texto: "fd3942ddf629567ee1636d6498ccffa8e02e5d1f2c1ff31dfcdba60dda17b99b"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-21"
 
 LEI Nº 16.281, DE 14 DE JULHO DE 2022
 
-Altera a Lei nº 10.442, de 16 de março de 2000, que “institui o Programa de Incentivo ao Estágio Remunerado no âmbito da Administração munici- pal”.
+Altera a Lei nº 10.442, de 16 de março de 2000, que “institui o Programa de Incentivo ao Estágio Remunerado no âmbito da Administração municipal”.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 

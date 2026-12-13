@@ -225,7 +225,7 @@ Parágrafo Único - Nos casos de suspeição ou impedimento em razão de interes
 
 DAS REUNIÕES
 
-**Art. 17** - As Reuniões Plenárias, que serão ordinárias ou extraordinárias, reger- se-ão por regulamento próprio, observados os princípios e as regras definidas nesta Deliberação.
+**Art. 17** - As Reuniões Plenárias, que serão ordinárias ou extraordinárias, reger-se-ão por regulamento próprio, observados os princípios e as regras definidas nesta Deliberação.
 
 **§ 1º** - As Reuniões Plenárias serão abertas à participação de qualquer farmacêutico interessado, assegurado o direito de voz desde que em assunto pertinente ao debatido ou em pauta, vedado quando se tratar de apreciação de matéria ético-disciplinar.
 

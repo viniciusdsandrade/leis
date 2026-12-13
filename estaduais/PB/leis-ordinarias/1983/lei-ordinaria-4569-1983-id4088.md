@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.569 , de 13 de de 19 83 dezembro Reajusta vencimentos, salários, soldos e proventos dos servidores ci- vis e militares do Estado, e dá ou- tras providências.
+LEI N.° 4.569 , de 13 de de 19 83 dezembro Reajusta vencimentos, salários, soldos e proventos dos servidores civis e militares do Estado, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -35,9 +35,9 @@ PECLICAD ND D. OFICIAL DESTA DATA -/ т9 83 551-00
 
 ESTADO DA PARAIBA missão que lhe são atinentes (Anexo X - Tabela 1, 2 e 3;
 
-V - o vencimento dos cargos que compõem as ca- tegorias funcionais do Grupo Ocupacional Tributação, Arrecadação e Fiscalização - TAF-500; dos cargos de provimento efetivo de Técnico de Controle Externo e Auxiliar de Controle Externo do Tribunal de Contas e de Técnico de Controle Interno e Auxiliar de Controle In - terno da Auditoria Geral do Estado (Anexo XI - Tabelas 1, 2 e 3);
+V - o vencimento dos cargos que compõem as categorias funcionais do Grupo Ocupacional Tributação, Arrecadação e Fiscalização - TAF-500; dos cargos de provimento efetivo de Técnico de Controle Externo e Auxiliar de Controle Externo do Tribunal de Contas e de Técnico de Controle Interno e Auxiliar de Controle In - terno da Auditoria Geral do Estado (Anexo XI - Tabelas 1, 2 e 3);
 
-VI - o vencimento dos cargos que compõem as ca- tegorias funcionais do Grupo Ocupacional Polícia Civil e Justiça - PCJ-600 (Anexo XII - Tabelas 1, 2 e 3) ;
+VI - o vencimento dos cargos que compõem as categorias funcionais do Grupo Ocupacional Polícia Civil e Justiça - PCJ-600 (Anexo XII - Tabelas 1, 2 e 3) ;
 
 VII - o vencimento dos cargos que compõem as ca tegorias funcionais do Grupo Ocupacional Outras Atividades de Ni - vel Superior da Administraçao Direta do Poder Executivo PE-ANS-900; da Secretaria do Tribunal de Justiça - TJ-ANS-400 e da Secretaria do Tribunal de Contas - TC-ANS-400 (Anexo XIII - Tabelas 1, 2 e 3);
 
@@ -45,9 +45,9 @@ VIII - o vencimento dos cargos que integram o Qua dro Suplementar do Poder Execu
 
 IX - o valor das funções gratificadas da Secre taria do Tribunal de Justiça (Anexo XV - Tabela Unica), e
 
-X - o salário dos servidores da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Contas, e do Quadro de Pessoal Civil da Polícia Militar, regidos pelo Direi- to de Trabalho (Anexo XVI - Tabelas 1 e 2).
+X - o salário dos servidores da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Contas, e do Quadro de Pessoal Civil da Polícia Militar, regidos pelo Direito de Trabalho (Anexo XVI - Tabelas 1 e 2).
 
-**Art. 28** - O soldo dos Policiais-Militares - a tivos ou reformados - fica reajustado na forma do Anexo XVII - Ta- bela Única, observados os índices do Escalonamento Vertical estabe lecido no artigo 112, e parágrafo único da Lei n° 4.410, de 12 de agosto de 1982.
+**Art. 28** - O soldo dos Policiais-Militares - a tivos ou reformados - fica reajustado na forma do Anexo XVII - Tabela Única, observados os índices do Escalonamento Vertical estabe lecido no artigo 112, e parágrafo único da Lei n° 4.410, de 12 de agosto de 1982.
 
 **Art. 38** - Os proventos e vantagens dos funcio nários civis e inativos são reajustados em obediência aos crité - rios estabelecidos no Anexo XVIII, Tabela Única.
 
@@ -55,13 +55,13 @@ X - o salário dos servidores da Administração Direta do Poder Executivo, da S
 
 ESTADO DA PARAÍBA são reajustadas para os valores constantes do Anexo XIX, Tabela O - nica.
 
-**Art. 59** - As gratificações de funções de asses soria especial são reajustadas em 30% (trinta por cento); as de re- presentação de gabinete em 50% (cinquenta por cento).
+**Art. 59** - As gratificações de funções de asses soria especial são reajustadas em 30% (trinta por cento); as de representação de gabinete em 50% (cinquenta por cento).
 
 **Art. 69** - É fixado em Cr$ 1.200,00 (hum mil e duzentos cruzeiros), por dependente, o valor do Salário-Familia.
 
 **Art. 78** - Esta Lei entrara em vigor na data de sua publicação, prevalecendo os seus benefícios econômicos, a par - tir de 10 de janeiro de 1984.
 
-**Art. 88** - Revogam-se as disposições em contrá- rio. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de dezembro de 1983; 959 da Proclamação da Repú- bloca. NIISON LEITE GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Adailton Coelho Costa Secretario da Administração Marcelo de Figueiredo Lopes Secretário do Planejamento e C. Geral
+**Art. 88** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de dezembro de 1983; 959 da Proclamação da Repú- bloca. NIISON LEITE GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Adailton Coelho Costa Secretario da Administração Marcelo de Figueiredo Lopes Secretário do Planejamento e C. Geral
 
 VENCIMENTO PROPOSTO 61.000,00 60.150,00 60.650,00 60.400,00 60.050,00 60.100,00 60.200,00 60.000,00 60.450,00 60.250,00 60.300,00 60.350,00 60.500,00 60.550,00 60.700,00 60.600,00 SERVIÇO CIVIL DA ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO VENCIMENTO ATUAL 27.552,00 27.132,00 27.288,00 27.346,00 28.008,00 28.400,00 27.128,00 27.136,00 27.112,00 27.126,00 27.154,00 27.144,00 27.196,00 27.244,00 27.414,00 27.442,00 QUADRO PERMANENTE DO ESTADO NIVEIS TABELA: 1
 

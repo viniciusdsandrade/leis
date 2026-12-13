@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabeceiragrande.mg.leg.br/norma/432"
 fonte_texto: "https://sapl.cabeceiragrande.mg.leg.br/ta/68/text"
 sha256_fonte: "82c4f47f470e893a21c784c401b9c9137a9a4848a207db2091581c5f262ab827"
-sha256_texto: "f5ff6cd1709204d25ee9c19caff5a4ba6cc15d574f298f0035cb20dd3859600d"
+sha256_texto: "ca9cc03e5f1f0faf79bac7a5af7f069d64f9fa989bbc0249d6665d1bb6e4a466"
 capturado_em_fonte: "2026-10-27T20:42:48.312030-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -341,7 +341,7 @@ aparelhamento das instalações físicas da Câmara Municipal;
 
 V –
 
-implementação das atividades de apoio à representação político- parlamentar;
+implementação das atividades de apoio à representação político-parlamentar;
 
 
 VI –

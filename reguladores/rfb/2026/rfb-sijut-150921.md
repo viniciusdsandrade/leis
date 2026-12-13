@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150921
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150921/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150921"
-sha256_texto: "09adaeba564add3d00689608d254bb50664945be5e25c2bf34fe580dd6e8e17f"
+sha256_texto: "e75a31556596bef557ff29a5e6404e2ce11efe36d1788662fcba7410a9b289f1"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 74, de 4 de maio de 2026
@@ -93,7 +93,7 @@ dependências da empresa contratante, nas de terceiros ou nas da empresa contrat
 
 **§ 2º** A caracterização da cessão de mão de obra independe da existência de poder de gerência ou direção do tomador do serviço sobre os trabalhadores colocados à sua disposição. (Solução de Consulta Interna Cosit nº 4, de 28 de maio de 2021)
 
-21. Sustentado no referido art. 108 da Instrução Normativa RFB nº 2.110, de 2022, tem- se que, para a configuração da cessão de mão de obra, a transferência ou não de qualquer poder
+21. Sustentado no referido art. 108 da Instrução Normativa RFB nº 2.110, de 2022, tem-se que, para a configuração da cessão de mão de obra, a transferência ou não de qualquer poder
 
 de comando/coordenação/supervisão, parcial ou total, sobre a mão de obra cedida é irrelevante. O elemento “colocação de mão de obra à disposição” se dá pelo estado de a mão de obra permanecer disponível para o contratante, nos termos pactuados, o que parece não ocorrer no caso descrito na consulta. 22. Sobre o tema “colocação à disposição”, a Solução de Consulta Interna (SCI) Cosit nº 04, de 28 de maio de 2021, fez um detalhado estudo, chegando à seguinte conclusão: (...) 8. Colocação à disposição prevista na Lei nº 8.212, de 1991, art. 31, § 3º, denota a condição de disponibilidade da mão de obra, ou seja, a mão de obra estará disponível, respeitados os limites do contrato. A única potestade nessa partícula é que o tomador terá ao seu dispor a mão de obra conforme contatado, o que poderá ser constatado pelo poder de requisitá-la, pelo cumprimento de jornadas, cumprimento de metas ou por outros eventos que, como esses, consubstanciem a disponibilidade da mão de obra. Portanto, não é necessário qualquer poder de gerência/direção do tomador do serviço sobre os trabalhadores que executam a tarefa prestada com cessão de mão de obra para sua caracterização, muito embora a existência de poder dessa natureza seja elemento indiciário de que há cessão de mão de obra, podendo, assim, ser levado em consideração para aferição de sua ocorrência. (...)
 

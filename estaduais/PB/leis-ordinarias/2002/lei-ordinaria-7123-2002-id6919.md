@@ -115,7 +115,7 @@ ir
 
 •
 
-**Art. 12** · No caso de opção pelo parcelamento, aplicar-se-á as disposições contidas no art. 15, da Lei Federal n.º 9.964, de 10 de abril de 2000, relativas à suspensão das pretensões punitivas do Estado, operando- se a extinção das ações ao término do pagamento dos débitos consolidados e a liberação dos respectivos gravames e garantias.
+**Art. 12** · No caso de opção pelo parcelamento, aplicar-se-á as disposições contidas no art. 15, da Lei Federal n.º 9.964, de 10 de abril de 2000, relativas à suspensão das pretensões punitivas do Estado, operando-se a extinção das ações ao término do pagamento dos débitos consolidados e a liberação dos respectivos gravames e garantias.
 
 **Art. 13** · Deferindo o parcelamento e inexistindo outros débitos para com a Fazenda Estadual, e desde que comprovado o efetivo pagamento das parcelas vencidas, deverão ser emitidas, sempre que solicitadas, as Certidões Negativas de Débito, sem qualquer ressalva e válidas para qualquer efeito.
 

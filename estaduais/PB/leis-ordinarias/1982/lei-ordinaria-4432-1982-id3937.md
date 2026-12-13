@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - E concedida a JOAQUIM MUNIZ DE ALMEIDA, ex-integrante da Polícia Militar do Estado, uma pensão mensal com o valor correspondente a um salário mínimo, a partir de janeiro do corrente ano.
 
-**Art. 2º** - Fica autorizada a abertura do necessá - rio crédito especial para a concessão do benefício, devendo cons- tar do Orçamento Geral do Estado, a partir do exercício de 1983 , a dotação para pagamento da pensão ora concedida.
+**Art. 2º** - Fica autorizada a abertura do necessá - rio crédito especial para a concessão do benefício, devendo constar do Orçamento Geral do Estado, a partir do exercício de 1983 , a dotação para pagamento da pensão ora concedida.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João de 1982; 94° da Proclamação da República. Pessoa, de ввол Вела CLÓVIS BEZERRA CAVALCANTI GOVERNADOR Milton de Sousa Venâncio Secretario das Finanças
 

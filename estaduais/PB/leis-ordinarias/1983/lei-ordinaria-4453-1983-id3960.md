@@ -19,7 +19,7 @@ ASSEMBLÉIA LEGISLATIVA
 
 João Pessom - Pb.
 
-LEI N° 4.453 DE 06 de Janeiro de 1983 Faz doação de terreno à Associação dos Servidores da Assembléia Legislativa do Es tado da Paraíba-Assal/PB, en cravado na propriedade "Manga beira", e dá outras providen- cias.
+LEI N° 4.453 DE 06 de Janeiro de 1983 Faz doação de terreno à Associação dos Servidores da Assembléia Legislativa do Es tado da Paraíba-Assal/PB, en cravado na propriedade "Manga beira", e dá outras providencias.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO DO ESTADO DECRETA E PROMULGA A SEGUINTE LEI:
 
@@ -27,7 +27,7 @@ Art. 1°- Fica doado à Associação dos Servidores da Assembleia Legislativa do
 
 Art. 29- É a Secretaria Extraordinária paraaâssun - tos de Habitação e Saneamento autorizada a proceder, dentro do prazo de 30(trinta) dias, a contar da vigência da presente Lei, à delimita ção e ao levantamento topográfico do terreno referido no artigo ante rior.
 
-Art. 3º- A área ora doada se destina à construção da sede campestre da Associação dos Servidores da Assembléia Legis- lativa do Estado da Paraíba- ASSAL/PB, que se obriga a preservar a faixa verde existente no terreno.
+Art. 3º- A área ora doada se destina à construção da sede campestre da Associação dos Servidores da Assembléia Legislativa do Estado da Paraíba- ASSAL/PB, que se obriga a preservar a faixa verde existente no terreno.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 29/ Janeira/ 1983 Marfica Aguial
 

@@ -21,7 +21,7 @@ CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL O INSTITUTO FOCO.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** Fica considerado de Utilidade Pública Estadual o Instituto Foco, inscrito no CNPJ sob o nº 09.329.855/0001-35, com sede e foro na Rua Salustiano Vieira de Melo, nº 490, Bom Sucesso, no município de Arapiraca, Alagoas, fundado em 3 de novembro de 2005, sociedade de natureza civil sem fins lucrativos, com personalidade jurídica própria e que rege- se por seu estatuto e pela legislação em vigor.
+**Art. 1º** Fica considerado de Utilidade Pública Estadual o Instituto Foco, inscrito no CNPJ sob o nº 09.329.855/0001-35, com sede e foro na Rua Salustiano Vieira de Melo, nº 490, Bom Sucesso, no município de Arapiraca, Alagoas, fundado em 3 de novembro de 2005, sociedade de natureza civil sem fins lucrativos, com personalidade jurídica própria e que rege-se por seu estatuto e pela legislação em vigor.
 
 **Art. 2º** Esta Lei entra em vigor na data de sua publicação.
 

@@ -21,7 +21,7 @@ LEI N. 1.095, de 29 de novembro de 1954 , Cria na Secretaria de Educaçao e Saud
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seruinte Lei:
 
-**Art. 18** - Fica criado na Secretaria de Educa- ção e Saúde a Divisão de Pesquisas e Orientação ¡ducacional, ór - ção subordinado diretamente ao Secretário de Educação e Saúde e destinado a realizar investigações dos processos finais de promo- ção e conclusão de curso, nos estabelecimentos que constituem o sistema escolar primário do Estado.
+**Art. 18** - Fica criado na Secretaria de Educação e Saúde a Divisão de Pesquisas e Orientação ¡ducacional, ór - ção subordinado diretamente ao Secretário de Educação e Saúde e destinado a realizar investigações dos processos finais de promoção e conclusão de curso, nos estabelecimentos que constituem o sistema escolar primário do Estado.
 
 **Art. 20** - A Divisão de Pesquisas e Orientação Educacional será constituida de 3 secções:
 
@@ -33,7 +33,7 @@ c) Secção de Orientação Educacional.
 
 **Art.30** - A Divisão de Pesquisas e Orientação Educacional será provida por professores portadores de diploma de aperfeiçoamento em Medidas e Orientação Educacionais, conferido pe 10 I.N.E.P. ou outra instituição técnico-pedagógica, reconhecida pelo Estado.
 
-**§ 10** - O cargo de Diretor da Divisão de Medi- das e Orientação Educacional será isolado e de provimento efetivo,
+**§ 10** - O cargo de Diretor da Divisão de Medidas e Orientação Educacional será isolado e de provimento efetivo,
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 3.12.1954 SECRETARIO DO GOVERNO
 

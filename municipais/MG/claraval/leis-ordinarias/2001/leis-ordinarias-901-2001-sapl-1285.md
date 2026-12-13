@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.claraval.mg.leg.br/norma/1285"
 fonte_texto: "https://sapl.claraval.mg.leg.br/ta/616/text"
 sha256_fonte: "d26f40bca71a084d83e93667d8f3f505d711a9d644d883c6cf2b577c5d3dec02"
-sha256_texto: "a8be5ab98c5eecd2e85493a0cb692cf6218feeb65465807375163c18ea167e5d"
+sha256_texto: "b6cd7064ab6f010b2f1140f3a6b7578097086e873abbc7760b8530f12c0c3883"
 capturado_em_fonte: "2026-10-27T23:05:02.247356-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,7 +24,7 @@ revogada: null
 "Dispõe sobre alteração de nomenclatura de cargo constante do Quadro Geral de Pessoal da Prefeitura Municipal de Claraval e dá outras providências."
 
 
-JUSCELINO BATISTA BORGES, Prefeito Municipal de Claraval, Esta- do de Minas Gerais, em pleno exercício do seu cargo e usando das atribuições que lhe são conferidas por lei, FAZ SABER que a Câmara Municipal local APROVOU e ele, em seu nome, PROMULGA e SANCIONA a seguinte Lei:
+JUSCELINO BATISTA BORGES, Prefeito Municipal de Claraval, Estado de Minas Gerais, em pleno exercício do seu cargo e usando das atribuições que lhe são conferidas por lei, FAZ SABER que a Câmara Municipal local APROVOU e ele, em seu nome, PROMULGA e SANCIONA a seguinte Lei:
 
 
 Art. 1º.

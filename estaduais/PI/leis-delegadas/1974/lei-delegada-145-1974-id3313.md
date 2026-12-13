@@ -21,13 +21,13 @@ Leite 4 e de le de sula de 193% ESTADO DO PAłą \* Despõe sobre a estrutura b�
 
 **Art. 29** - São órgãos de Administração Direta: I. o de assistência direta e imediata ao Presidente do SERSE, Gabinete: II. o de funções consultivas, o Conselho Estadual de Politica cial:
 
-III. o de estudos, planejamento, avaliação e coordenação, a Assessor ria Técnica; IV. os ligados às atividades-meio: a. o Serviço de Administração Geral; b. o Serviço de Informação e Estatística do Bem Estar Social; v. o de direção, ligado à execução de programas e planos específi- cos, a Coordenação Executiva; VI. os órgãos setoriais executivos, com subordinação direta, a sa aer, CEntros Sociais, Centros Materno-Infantis, asilos, albergues e outros diretamente subordinados ao SERSE.
+III. o de estudos, planejamento, avaliação e coordenação, a Assessor ria Técnica; IV. os ligados às atividades-meio: a. o Serviço de Administração Geral; b. o Serviço de Informação e Estatística do Bem Estar Social; v. o de direção, ligado à execução de programas e planos específicos, a Coordenação Executiva; VI. os órgãos setoriais executivos, com subordinação direta, a sa aer, CEntros Sociais, Centros Materno-Infantis, asilos, albergues e outros diretamente subordinados ao SERSE.
 
 **Art. 39** - São órgãos de Administração Indireta: as autarquias, em presas, cooperativas artesanais e outros que vierem a ser criados na área' de atuação do SERSE.
 
-**Art. 49** - São mecanismos especiais, de natureza transitória as Co- missões, Grupos-Tarefa, Campanhas, Programas e similares, constituidos pa ra fins específicos.
+**Art. 49** - São mecanismos especiais, de natureza transitória as Comissões, Grupos-Tarefa, Campanhas, Programas e similares, constituidos pa ra fins específicos.
 
-**Parágrafo único** - O assessoramento jurídico ao SERSE será presta do pela Procuradoria Geral do Estado, nos termos da legislação específi- ca.
+**Parágrafo único** - O assessoramento jurídico ao SERSE será presta do pela Procuradoria Geral do Estado, nos termos da legislação específica.
 
 **Art. 59** - Salvo expressa determinação legal em contrário, as enti dades de administração indireta estarão sujeitas à supervisão de que tra ta o art. 99 da Lei nº 2.888, de 24 de julho de 1968, exercida por inter médio de órgãosdo SERSE, conforme estabelecido em ato do Presidente des te Õrgão.
 
@@ -51,7 +51,7 @@ III. o de estudos, planejamento, avaliação e coordenação, a Assessor ria Té
 
 **Art. 10** - As linhas de promoção e acesso dos cargos do quadro de pessoal do SERSE e bem assim as especificações de classe, serão objeto ' de decreto do Governador do Estado.
 
-**Art. 11** - O acesso obedecerá sempre a critério seletivo, associa- do a um sistema prévio de treinamento e qualificação, destinado a assegu rar a permanente atualização das atividades do SERSE.
+**Art. 11** - O acesso obedecerá sempre a critério seletivo, associado a um sistema prévio de treinamento e qualificação, destinado a assegu rar a permanente atualização das atividades do SERSE.
 
 **Art. 12** - Sem prejuízo do que vier a dispor a regulamentação, ficam estabelecidos os seguintes principios:
 
@@ -385,7 +385,7 @@ V - Of.de Administração Técnico Auxiliar Assistente
 
 VI - Técnico Auxiliar "c" Técnico de Administração Assistente
 
-**Parágrafo único** - Sem prejuízo do que for estabelecido na regula - mentação, o acesso de Técnico Auxiliar "C" a Técnico de Administração Assisten te dependerá da exibição de registro no Conselho Regional de Técnicos de Admi- nistração Art. 14 - As unidades orçamentárias do Serviço Social do Estado ficam assim constituídas para o exercício de 1974: Conselho Estadual de Política Social (EPS); Gabinete do Presidente (GAB); Assessoria Técnica (AT); Serviço ' de Informação e Estatística do Bem Estar Social (SIES); SErviço de Administra- ção Geral (SAG) Coordenação Executiva (CE).
+**Parágrafo único** - Sem prejuízo do que for estabelecido na regula - mentação, o acesso de Técnico Auxiliar "C" a Técnico de Administração Assisten te dependerá da exibição de registro no Conselho Regional de Técnicos de Administração Art. 14 - As unidades orçamentárias do Serviço Social do Estado ficam assim constituídas para o exercício de 1974: Conselho Estadual de Política Social (EPS); Gabinete do Presidente (GAB); Assessoria Técnica (AT); Serviço ' de Informação e Estatística do Bem Estar Social (SIES); SErviço de Administração Geral (SAG) Coordenação Executiva (CE).
 
 **Parágrafo único** - Para efeito de cumprimento do presente artigo, o Poder Executivo promoverã a necessária redistribuição das dotações.
 

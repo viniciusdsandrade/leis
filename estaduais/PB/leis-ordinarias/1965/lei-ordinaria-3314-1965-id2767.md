@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica reconhecido de utilidade pública e autoriza - do o Govêrno do Estado a conceder uma subvenção anual de Cr$ 1.200, 000 ( um milhão e duzentos mil cruzeiros) ao Centro Artístico Operário e Beneficente de Esperança, da cidade de igual nome.
 
-**Art. 2º** - Fica, igualmente, o Govêrno do Estado autoriza- do a abrir o crédito especial necessário ao cumprimento do artigo anterior. no corrente exercício.
+**Art. 2º** - Fica, igualmente, o Govêrno do Estado autorizado a abrir o crédito especial necessário ao cumprimento do artigo anterior. no corrente exercício.
 
 **Art. 38** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de maio de 1965; ano 778 da Proclamação da Republica. e te
 

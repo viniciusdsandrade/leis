@@ -37,4 +37,4 @@ PUBLICADO NO D. OFICIAL DESTA DATA em 18112 / 1981 Apudes Ref. 07.0p￾32
 
 E:P. GABINETE CIVIL DO GOVERNADOR LEI Nº 4.332ł DE 14 de dezembro DE 1981
 
-**Art. 42** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de dezembro de 1981; 93º da Proclamação da Repu- blica. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 42** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de dezembro de 1981; 93º da Proclamação da Republica. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA

@@ -27,7 +27,7 @@ A Assembléia Legislativa do Estado de Rondô nia manteve, e eu, Silvernani Sant
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 3Q - RevogaipVse as disposições em con- trário.
+Art. 3Q - RevogaipVse as disposições em contrário.
 
 ASSEMBLÉIA LEGIS VA, 09 de outubro de 1993.
 

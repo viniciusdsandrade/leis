@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/38480"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/38480/38480_texto_integral.pdf"
 sha256_fonte: "7324e515cb8a77d32403c44bbbe8917d05c51931d503e71011e2049b11fd1492"
-sha256_texto: "6055e2c6b633c3e5b1f258830b7d11e1482f196b75e5f7266e5cd5d57ace41ab"
+sha256_texto: "0d49a19cb3ec29bc7fe21faa1e019147ba3f6bdaf4e39c84a6ec43dfbdc9996d"
 baixado_em: "2026-10-21"
 ---
 
@@ -33,7 +33,7 @@ A Câmara Municipal aprova e eu, Prefeita do município de Campinas, sanciono a 
 
 **Art. 2º** O CAMPREV atenderá aos seguintes objetivos:
 
-I - captação e formação de um patrimônio de ativos financeiros de co- participação entre os patrocinadores e os participantes;
+I - captação e formação de um patrimônio de ativos financeiros de co-participação entre os patrocinadores e os participantes;
 
 II- administração de recursos e sua aplicação visando ao incremento e à elevação das reservas técnicas;
 
@@ -457,7 +457,7 @@ IX - recursos garantidores integralizados: conjunto de bens e direitos integrali
 
 X - reservas por amortizar: parcela das reservas técnicas a integralizar através de um plano suplementar de amortização do Regime Próprio de Previdência Social, podendo ser por contribuição suplementar temporária;
 
-XI - remuneração de contribuição: estipêndio correspondente ao vencimento, ao subsídio, ao provento ou aos benefícios de salário maternidade e auxílio- doença, recebidos pelo participante ou beneficiário, acrescido, quando for o caso, das vantagens pecuniárias permanentes estabelecidas em lei, dos adicionais de caráter individual, ou demais vantagens de qualquer natureza, incorporadas ou incorporáveis, sobre o qual incide o percentual de contribuição ordinária para o plano de custeio;
+XI - remuneração de contribuição: estipêndio correspondente ao vencimento, ao subsídio, ao provento ou aos benefícios de salário maternidade e auxílio-doença, recebidos pelo participante ou beneficiário, acrescido, quando for o caso, das vantagens pecuniárias permanentes estabelecidas em lei, dos adicionais de caráter individual, ou demais vantagens de qualquer natureza, incorporadas ou incorporáveis, sobre o qual incide o percentual de contribuição ordinária para o plano de custeio;
 
 XII - percentual de remuneração de contribuição: expressão percentual, calculada atuarialmente, considerada necessária e suficiente ao custeio ordinário do plano de benefícios mediante a sua incidência sobre a remuneração de contribuição;
 
@@ -891,7 +891,7 @@ III - pela recuperação da capacidade do filho ou equiparado inválido, a conta
 
 **Art. 67.** O auxílio-maternidade consistirá em renda mensal correspondente a remuneração integral da participante.
 
-**Art. 68.** Compete ao serviço médico do CAMPREV ou a profissional por ele credenciado fornecer os atestados médicos necessários para o gozo de auxílio- maternidade.
+**Art. 68.** Compete ao serviço médico do CAMPREV ou a profissional por ele credenciado fornecer os atestados médicos necessários para o gozo de auxílio-maternidade.
 
 **Parágrafo único.** Quando o parto ocorrer sem acompanhamento médico, o atestado será fornecido pela perícia médica do CAMPREV.
 
@@ -1095,7 +1095,7 @@ Campinas, o tempo de contribuição em qualquer dos Poderes da Administração P
 
 **§ 1º** O tempo de serviço prestado até que lei discipline a matéria será considerado tempo de contribuição, exigível, em qualquer caso, a apresentação da respectiva certidão original expedida por instituição de previdência social oficial ou por órgão responsável da administração direta e indireta da União, Estados, Distrito Federal e Municípios.
 
-**§ 2º** No caso do trabalhador que tenha se vinculado a órgão da administração direta e indireta da União, Estados, Distrito Federal e Municípios, submetendo- se ao Regime da Consolidação das Leis do Trabalho, somente será aceita a certidão de tempo de serviço original que for expedida pelo órgão responsável pelo Regime Geral de Previdência Social.
+**§ 2º** No caso do trabalhador que tenha se vinculado a órgão da administração direta e indireta da União, Estados, Distrito Federal e Municípios, submetendo-se ao Regime da Consolidação das Leis do Trabalho, somente será aceita a certidão de tempo de serviço original que for expedida pelo órgão responsável pelo Regime Geral de Previdência Social.
 
 **Art. 116.** Para efeitos de concessão de aposentadoria ou qualquer outro benefício fica vedada contagem de tempo de contribuição fictício.
 
@@ -1427,7 +1427,7 @@ IV - dez anos de carreira e cinco anos de efetivo exercício no cargo em que se 
 
 **§ 1º** Fica o Departamento de Previdência dos Servidores, da Secretaria Municipal de Recursos Humanos, como o órgão responsável pela coordenação e realização das eleições, no prazo de 90 (noventa) dias.
 
-**§ 2º** Os Membros da Diretoria Executiva assim nomeados, em conjunto com o Presidente interino nomeado na forma do artigo 159 da presente lei, incumbir- se-ão de adotar as medidas necessárias visando à transição do Departamento de Previdência do Servidor e da Caixa de Previdência dos Servidores da Câmara Municipal de Campinas para o Instituto de Previdência Social do Município de Campinas - CAMPREV.
+**§ 2º** Os Membros da Diretoria Executiva assim nomeados, em conjunto com o Presidente interino nomeado na forma do artigo 159 da presente lei, incumbir-se-ão de adotar as medidas necessárias visando à transição do Departamento de Previdência do Servidor e da Caixa de Previdência dos Servidores da Câmara Municipal de Campinas para o Instituto de Previdência Social do Município de Campinas - CAMPREV.
 
 **§ 3º** Os atuais integrantes do Conselho de Supervisão Financeira e do Conselho de Orientação, criados pela Lei nº 8.442, de 15 de agosto de 1995, igualmente participarão da equipe de transição, respondendo no que couber, pelas atribuições do Conselho Municipal de Previdência e do Conselho Fiscal criados pela presente Lei.
 

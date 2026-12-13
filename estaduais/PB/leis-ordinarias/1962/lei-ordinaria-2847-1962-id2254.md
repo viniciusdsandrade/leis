@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 62
 
-LEI N.° 2.847 , de 6 de junho Cria o Conselho Esta- dual de Educaçao, fixa-lhe as atribuiçoes e dá outras pro- vidências.
+LEI N.° 2.847 , de 6 de junho Cria o Conselho Estadual de Educaçao, fixa-lhe as atribuiçoes e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -53,7 +53,7 @@ i) Nanter intercâmbio com o Conselho Federal de Educação;
 
 j) Conhecer dos recursos que lhe forem encami nhados pela adninistração do ensino local, no caso de inobservância do
 
-- 3 - disposto no art. 31, da Lei de Diretrizes e Bases da Educaçao Nacional e Iei estadual a que se refere o § 1º; 1) Completar o número de disciplinas indi- cadas pelo Conselho Federal de Educação para todos os siste - mas de Ensino Médio e relacionar as de caráter optativo, que podem ser adotadas pelos estabelecimentos de ensino;
+- 3 - disposto no art. 31, da Lei de Diretrizes e Bases da Educaçao Nacional e Iei estadual a que se refere o § 1º; 1) Completar o número de disciplinas indicadas pelo Conselho Federal de Educação para todos os siste - mas de Ensino Médio e relacionar as de caráter optativo, que podem ser adotadas pelos estabelecimentos de ensino;
 
 m) Definir a amplitude e desenvolvimento, em cada ciclo, dos programas das disciplinas obrigatórias, que lhe competir indicar;
 
@@ -77,13 +77,13 @@ t) Tendo em vista os recursos previstos no
 
 u) Organizar as provas de capacidade a serem prestadas pelos candidatos, sob condições de autenticidade e im - parcialidade, que assegurem oportunidades iguais para todos;
 
-v) Estabelecer as condições de renovação anual das bolsas de estudo, de acôrdo com o aproveitamento escolar de- monstrado pelos bolsistas;
+v) Estabelecer as condições de renovação anual das bolsas de estudo, de acôrdo com o aproveitamento escolar demonstrado pelos bolsistas;
 
 x) Deliberar sôbre a concessao de bolsas de es tudo a alunos de curso primário quando, por falta de vagas, não puderem ser matriculados em estabelecimentos oficiais;
 
 y) Na esfera da competência estadual, envidar esforços para melhorar a qualidade e elevar os índices de produti vidade do ensino, em relação ao seu custeio; 1) Promovendo a publicação anual das estatísti cas de ensino e dados complementares, que deverão ser utilizados na elaboração dos planos de aplicação de recursos para o ano sub sequente; 2) Estudando a composição de custos do ensino público e propondo medidas adequadas para ajusta-lo ao melhor ní vel de produtividade;
 
-z) Estabelecer os planos de aplicaçao dos re- cursos, a que se refere o art. 169, da Constituição Federal, na manutenção e desenvolvimento do sistema público de ensino, conso- ante o art. 93, §§ 1º e 2º da Lei de Diretrizes e Bases da Educa ção Nacional, de modo que se assegurem: 1 - O acesso, à escola, do maior número possí- vel de educandos; 2 - Melhoria progressiva do ensino e o aperfei goamento dos serviços de educação;
+z) Estabelecer os planos de aplicaçao dos recursos, a que se refere o art. 169, da Constituição Federal, na manutenção e desenvolvimento do sistema público de ensino, consoante o art. 93, §§ 1º e 2º da Lei de Diretrizes e Bases da Educa ção Nacional, de modo que se assegurem: 1 - O acesso, à escola, do maior número possível de educandos; 2 - Melhoria progressiva do ensino e o aperfei goamento dos serviços de educação;
 
 - 5 - 3 - O desenvolvimento do ensino Técnico-Cientí fico; 4 - O desenvolvimento das ciências, letras e artes.
 
@@ -91,11 +91,11 @@ z) Estabelecer os planos de aplicaçao dos re- cursos, a que se refere o art. 16
 
 a) Organizar a distribuição das disciplinas o brigatórias, fixadas para cada curso, dando especial relêvo ao eg tudo de Português;
 
-b) Permitir aos estabelecimentos de ensino es- colher livremente até duas disciplinas optativas para integrarem o currículo de cada curso;
+b) Permitir aos estabelecimentos de ensino escolher livremente até duas disciplinas optativas para integrarem o currículo de cada curso;
 
-c) Dar aos cursos que funcionarem à noite, partir das 18 horas, estruturação própria, inclusive a fixação do número de dias de trabalho escolar efetivo, segundo as peculiari- dades de cada curso.
+c) Dar aos cursos que funcionarem à noite, partir das 18 horas, estruturação própria, inclusive a fixação do número de dias de trabalho escolar efetivo, segundo as peculiaridades de cada curso.
 
-**Art. 59** - O Secretário de Educação e Cultura , purido o Conselho Estadual de Iducação, decidirá, no âmbito de sua competência, das questões suscitadas pela transição entre o regime escolar até agora vigente e o instituido pela lei de Dire- trizes e Bases da Educação Nacional, baixando, para isto, as ins truções necessárias.
+**Art. 59** - O Secretário de Educação e Cultura , purido o Conselho Estadual de Iducação, decidirá, no âmbito de sua competência, das questões suscitadas pela transição entre o regime escolar até agora vigente e o instituido pela lei de Diretrizes e Bases da Educação Nacional, baixando, para isto, as ins truções necessárias.
 
 **Art. 61** - De dois em dois anos cessará o manda to de um terço dos membros do Conselho Estadual de Educação, per mitida a reconduçao por uma só vez. Ao ser constituido o Conse - lho, um terço de seus membros terá mandato, apenas, de dois anos, e um terço de quatro anos.
 
@@ -109,8 +109,8 @@ c) Dar aos cursos que funcionarem à noite, partir das 18 horas, estruturação 
 
 **Art. 9º** - Dentro do prazo máximo de trinta (30) dias, a partir da publicação dos atos de nomeação, reunir-se-áo Conselho Estadual de Educação, por convocação do Secretário de Iducação e Cultura, para elaboração de seu Regimento Interno.
 
-**Art. 10** - O Conselho Estadual de Educação reu- nir-se-á em sala especial da Secretaria de Educação e Cultura , ordinàriamente na primeira quinzena de cada mês e, extraordinà- riamente, em qualquer tempo que fôr convocado.
+**Art. 10** - O Conselho Estadual de Educação reunir-se-á em sala especial da Secretaria de Educação e Cultura , ordinàriamente na primeira quinzena de cada mês e, extraordinàriamente, em qualquer tempo que fôr convocado.
 
-Art. 1l - Tanto as reuniões ordinárias como as extraordinárias terão as sessões que forem necessárias ao estu- do e solução dos assuntos em pauta.
+Art. 1l - Tanto as reuniões ordinárias como as extraordinárias terão as sessões que forem necessárias ao estudo e solução dos assuntos em pauta.
 
-**Art. 12** - Fica o Govêro do Estado autorizado a abrir no corrente exercício, pela Secretaria de Educação Cultura, o crédito especial até a importância de 0$ 1.000.000,00 (hum milhão de cruzeiros), para o cumprimento da presente Lei, que entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Fessoa, 6 de junho de 1962; 742 da Proclapação da Repú- blica. 0011
+**Art. 12** - Fica o Govêro do Estado autorizado a abrir no corrente exercício, pela Secretaria de Educação Cultura, o crédito especial até a importância de 0$ 1.000.000,00 (hum milhão de cruzeiros), para o cumprimento da presente Lei, que entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Fessoa, 6 de junho de 1962; 742 da Proclapação da República. 0011

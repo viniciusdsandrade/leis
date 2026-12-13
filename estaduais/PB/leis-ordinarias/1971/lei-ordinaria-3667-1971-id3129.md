@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.667 , de 23 de de 19 71 setembro Considera de utilidade pública a escola primária gratuita "IUZ NO CAMINHO", no bairro dos Expedicionários, nesta Capi- tal.
+LEI N.° 3.667 , de 23 de de 19 71 setembro Considera de utilidade pública a escola primária gratuita "IUZ NO CAMINHO", no bairro dos Expedicionários, nesta Capital.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

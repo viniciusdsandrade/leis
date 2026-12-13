@@ -57,7 +57,7 @@ XI – Nível: divisão da Carreira segundo a qualificação e/ou escolaridade, 
 
 XII – Evolução Funcional: crescimento do servidor na carreira, por meio de procedimentos de progressão;
 
-XIII – Hora-Aula: tempo reservado à regência de classe, com a participação efetiva do aluno, realizado em sala de aula ou em outros ambientes adequados ao processo ensino- aprendizagem;
+XIII – Hora-Aula: tempo reservado à regência de classe, com a participação efetiva do aluno, realizado em sala de aula ou em outros ambientes adequados ao processo ensino-aprendizagem;
 
 XIV – Hora-Atividade: tempo reservado ao Professor em exercício de docência, cumprido na escola ou fora dela, para estudo, planejamento, avaliação do trabalho didático, reunião, articulação com a comunidade e outras atividades de caráter pedagógico;
 
@@ -399,7 +399,7 @@ III – jornada parcial semanal de 30 (trinta) horas; e
 
 IV – jornada máxima semanal de 40 (quarenta) horas.
 
-**§ 1º** As jornadas previstas neste artigo serão distribuídas em horas-aula e horas- atividade, sendo que as horas-atividade se aplicam especificamente ao professor em atividade de docência.
+**§ 1º** As jornadas previstas neste artigo serão distribuídas em horas-aula e horas-atividade, sendo que as horas-atividade se aplicam especificamente ao professor em atividade de docência.
 
 **§ 2º** As horas-atividade correspondem ao percentual de no mínimo 1/3 (um terço) da jornada atribuída ao professor em atividade de docência e será definida sua regulamentação por Portaria do Secretário de Estado da Educação com sua execução de acordo com a proposta pedagógica da unidade escolar, respeitada as diretrizes a serem fixadas pelo projeto pedagógico do Estado.
 
@@ -595,7 +595,7 @@ DESCRIÇÃO DETALHADA EM ATIVIDADES DE DOCÊNCIA
 
 31. Contribui para a aplicação da política pedagógica do Estado e o cumprimento da legislação de ensino;
 
-32. Propõe a aquisição de equipamentos que venham favorecer às atividades de ensino- aprendizagem;
+32. Propõe a aquisição de equipamentos que venham favorecer às atividades de ensino-aprendizagem;
 
 33. Planeja e realiza atividades de recuperação para os alunos de menor rendimento;
 

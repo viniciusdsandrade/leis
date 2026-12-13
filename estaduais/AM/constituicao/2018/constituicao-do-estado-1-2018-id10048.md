@@ -288,7 +288,7 @@ g) realização de estudos e pesquisas envolvendo assuntos de interesse dos cons
 
 harmônicos entre si, o Legislativo, o Executivo e o Judiciário, não podendo o investido na função de um exercer a do outro ou delegar atribuições, salvo as exceções previstas nesta Constituição.
 
-**Art. 15.** No exercício de sua autonomia, o Estado editará leis, expedirá atos e adotará medidas pertinentes aos seus interesses, às necessidades da administração e ao bem- estar do povo.
+**Art. 15.** No exercício de sua autonomia, o Estado editará leis, expedirá atos e adotará medidas pertinentes aos seus interesses, às necessidades da administração e ao bem-estar do povo.
 
 #### CAPÍTULO II DA COMPETÊNCIA DO ESTADO
 
@@ -1946,7 +1946,7 @@ VII – o oficial condenado na justiça, comum ou militar a pena privativa de li
 
 transitada em julgado, será submetido ao julgamento previsto no inciso anterior; (Acrescentado pela EC nº 77, de 10.07.2013)
 
-VIII – o praça, com estabilidade assegurada, só perderá a graduação se for julgado indigno de pertencer à Corporação ou com ela incompatível, através de processo administrativo- disciplinar, a ser julgado pelo Tribunal de Justiça, nos termos do
+VIII – o praça, com estabilidade assegurada, só perderá a graduação se for julgado indigno de pertencer à Corporação ou com ela incompatível, através de processo administrativo-disciplinar, a ser julgado pelo Tribunal de Justiça, nos termos do
 
 art. 72, I, n; (Acrescentado pela EC nº 77, de 10.07.2013)
 
@@ -2190,7 +2190,7 @@ VII – prestar, prioritariamente, com a cooperação técnica e financeira da U
 
 VIII – promover, no que couber, adequado ordenamento territorial, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano, na forma do Plano Diretor Municipal;
 
-IX – promover a proteção do patrimônio histórico- cultural local, observada a legislação e a ação fiscalizadora federal e estadual;
+IX – promover a proteção do patrimônio histórico-cultural local, observada a legislação e a ação fiscalizadora federal e estadual;
 
 X – criar Conselhos populares com objetivo de auxiliar a administração pública, deliberando sobre planos e ações de trabalho.
 
@@ -2286,7 +2286,7 @@ IV – na hipótese do inciso IV, do artigo anterior, recebida a solicitação d
 
 **Art. 130.** O Estado, visando ao seu desenvolvimento urbano-regional, guardará obediência às seguintes diretrizes:
 
-I – articular sua ação para efeitos administrativos, programação e investimentos, considerando um mesmo contexto regional, tendo em conta seus aspectos geo- econômico-sociais;
+I – articular sua ação para efeitos administrativos, programação e investimentos, considerando um mesmo contexto regional, tendo em conta seus aspectos geo-econômico-sociais;
 
 II – desencadear, no âmbito do território estadual, um processo de transformação no Estado, de forma ordenada, compatível com padrões de racionalidade e adequado às condições excepcionais da realidade amazônica;
 
@@ -2298,7 +2298,7 @@ V – fortalecer os núcleos urbanos através de suas inter e intradependências
 
 **Parágrafo único.** Para efeito do que trata este artigo, o espaço territorial do Estado do Amazonas se integrará de nove sub-regiões, específicas do art. 26, do Ato das Disposições Constitucionais Transitórias, desta Constituição.
 
-**Art. 131.** O Estado, com a participação dos Municípios, efetivará, mediante lei, o zoneamento socioeconômico- ecológico do território estadual, que se constituirá no documento balizador do uso e ocupação do solo e da utilização racional dos recursos naturais.
+**Art. 131.** O Estado, com a participação dos Municípios, efetivará, mediante lei, o zoneamento socioeconômico-ecológico do território estadual, que se constituirá no documento balizador do uso e ocupação do solo e da utilização racional dos recursos naturais.
 
 **§ 1º** Respeitado o disposto no art. 231, da Constituição da República, deverão ser observadas, para execução do zoneamento de que trata o caput deste artigo, as seguintes alternativas:
 
@@ -2788,7 +2788,7 @@ VII – o resultado da remuneração dos recursos momentaneamente não aplicados
 
 VIII – outras fontes internas e externas.
 
-**§ 3º** É vedada a aplicação dos recursos do fundo para outras finalidades que não as previstas neste artigo, excetuando- se as estabelecidas no art. 168, § 2º, e no art. 170, § 4º, desta Constituição. (Redação dada pela EC nº 20, de 22.12.1995)
+**§ 3º** É vedada a aplicação dos recursos do fundo para outras finalidades que não as previstas neste artigo, excetuando-se as estabelecidas no art. 168, § 2º, e no art. 170, § 4º, desta Constituição. (Redação dada pela EC nº 20, de 22.12.1995)
 
 **§ 4º** O fundo, na parte do financiamento às pequenas e médias empresas e cooperativas será administrado por um Comitê de Administração, de composição paritária com representação dos setores privado e público, definida por lei, e terá como seu agente financeiro, o órgão oficial do Estado.
 
@@ -3048,7 +3048,7 @@ X – a transferência voluntária de recursos e a concessão de empréstimos, i
 
 **§ 4º** É permitida a vinculação de receitas próprias geradas pelos impostos a que se refere o art. 155, e dos recursos de que tratam os arts. 157, e 159, I, a, e II, para a prestação de garantia ou contragarantia à União e para pagamento de débitos para com esta. (Acrescentado pela EC nº 77, de 10.07.2013)
 
-**Art. 160.** Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados aos órgãos dos Poderes Legislativo e Judiciário, do Ministério Público e da Defensoria Pública, ser- lhes-ão entregues até o dia 20 de cada mês, em duodécimos, na forma da lei complementar a que se refere o art. 165, § 9º, da Constituição Federal. (Redação dada pela EC Nº 79, de 10.07.2013)
+**Art. 160.** Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados aos órgãos dos Poderes Legislativo e Judiciário, do Ministério Público e da Defensoria Pública, ser-lhes-ão entregues até o dia 20 de cada mês, em duodécimos, na forma da lei complementar a que se refere o art. 165, § 9º, da Constituição Federal. (Redação dada pela EC Nº 79, de 10.07.2013)
 
 **Art. 161.** A despesa com pessoal ativo e inativo do Estado e dos Municípios não poderá exceder os limites estabelecidos em lei complementar federal. (Redação dada pela EC nº 36, de 13.12.1999)
 
@@ -3160,7 +3160,7 @@ III – redução das disparidades sub-regionais, setoriais e municipais;
 
 IV – integração, consolidação e aumento da capacidade produtiva;
 
-V – utilização racional e não predatória da matéria- prima regional;
+V – utilização racional e não predatória da matéria-prima regional;
 
 VI – descentralização do processo de geração e distribuição de riquezas;
 
@@ -3574,7 +3574,7 @@ XIV – prestar serviços especializados para a prevenção e
 
 tratamento dos diversos tipos de deficiências físicas, sensoriais ou mentais.
 
-**Art. 186.** Será garantida à mulher livre opção pela maternidade, compreendendo-se como tal a assistência ao pré- natal, parto e pós-parto, a garantia do direito de evitar e, nos casos previstos em lei, interromper a gravidez sem prejuízo para a sua saúde.
+**Art. 186.** Será garantida à mulher livre opção pela maternidade, compreendendo-se como tal a assistência ao pré-natal, parto e pós-parto, a garantia do direito de evitar e, nos casos previstos em lei, interromper a gravidez sem prejuízo para a sua saúde.
 
 **§ 1º** Nos casos de interrupção de gravidez, previstos em lei, o Estado, através da rede pública de saúde e outros órgãos, prestará o atendimento clínico, judicial, psicológico e social imediato à mulher.
 
@@ -3802,7 +3802,7 @@ V – aprovar os planos de aplicação dos recursos públicos destinados à educ
 
 **Parágrafo único.** A organização, a competência e as diretrizes de funcionamento do Conselho serão estabelecidas em lei, observados os seguintes princípios:
 
-a) autonomia administrativa e funcional, constituindo- se em uma unidade orçamentária;
+a) autonomia administrativa e funcional, constituindo-se em uma unidade orçamentária;
 
 b) proporcionalidade na composição entre representantes do magistério público e privado e entidade da sociedade civil, inclusive as sindicais;
 
@@ -4374,7 +4374,7 @@ IV – a prevenção e o combate ao tráfico de crianças e adolescentes, com me
 
 V – a prevenção e o combate à exploração sexual de crianças e adolescentes, através de medidas de prevenção, proteção às vítimas e responsabilização dos agressores nos moldes da legislação vigente. (Redação dada pela EC nº 137, de 26.06.2024)
 
-**Art. 246.** A família, a sociedade e o Poder Público têm o dever de amparar as pessoas idosas, assegurando-lhes participação na comunidade, defendendo sua dignidade e bem- estar e garantindo-lhes o direito à vida.
+**Art. 246.** A família, a sociedade e o Poder Público têm o dever de amparar as pessoas idosas, assegurando-lhes participação na comunidade, defendendo sua dignidade e bem-estar e garantindo-lhes o direito à vida.
 
 **§ 1º** A assistência ao idoso deverá ser feita pela própria família, executada preferencialmente em seus lares e, somente na sua falta absoluta, pelos abrigos públicos ou subvencionados.
 
@@ -4388,7 +4388,7 @@ disporão sobre normas para a construção e adaptação dos logradouros e edifi
 
 I – emprego com salário e critérios de admissão não diferenciados;
 
-II – atendimento educacional especializado, preferencialmente na rede regular de ensino, respeitada a homogeneidade das classes especiais, a partir do nível pré- escolar;
+II – atendimento educacional especializado, preferencialmente na rede regular de ensino, respeitada a homogeneidade das classes especiais, a partir do nível pré-escolar;
 
 III – integração à vida comunitária através de programas de habilitação e reabilitação;
 
@@ -4660,7 +4660,7 @@ concessão. (Acrescentado pela EC nº 127 de 29.09.2021)
 
 **Art. 270.** É obrigatória a concessão de bolsa de estudos para alunos reconhecidamente carentes, pelas escolas particulares que tenham recebido, sob qualquer forma ou motivo, recursos de qualquer natureza, oriundos dos Poderes Públicos, em razão diretamente proporcional a esses recursos.
 
-**Art. 271.** Fica criada a Região de Aglomeração, envolvendo a capital e demais municípios que integram a sub- região do Rio Negro/Solimões e sub-região do Médio Amazonas, de que trata o art. 26, do Ato das Disposições Constitucionais Transitórias, desta Constituição, para atendimento precípuo do abastecimento alimentar.
+**Art. 271.** Fica criada a Região de Aglomeração, envolvendo a capital e demais municípios que integram a sub-região do Rio Negro/Solimões e sub-região do Médio Amazonas, de que trata o art. 26, do Ato das Disposições Constitucionais Transitórias, desta Constituição, para atendimento precípuo do abastecimento alimentar.
 
 **Art. 272.** O Estado e os Municípios disciplinarão por meio de lei os consórcios públicos e os convênios de cooperação entre os entes federados, autorizando a gestão associada de serviços públicos, bem como a transferência total ou parcial de encargos, serviços, pessoal e bens essenciais à continuidade dos serviços transferidos. (Redação dada pela EC nº 36, de 13.12.1999)
 

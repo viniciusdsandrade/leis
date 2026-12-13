@@ -92,7 +92,7 @@ atividade rurais, e como urbana no que tange às demais atividades
 desenvolvidas. 7. Sobre o tema, o Tribunal Superior do Trabalho firmou
 entendimento de que a atividade exercida pelo empregado é que define a
 condição deste como rural ou industriário, assentando, inclusive, que o
-cultivo de cana- de-açúcar para usina sucroalcooleira não constitui
+cultivo de cana-de-açúcar para usina sucroalcooleira não constitui
 atividade agroindustrial, mas sim rural. [...] 8. Assim, conclui-se que
 os empregados, que laboram no cultivo da cana-de-açúcar para empresa
 agroindustrial ligada ao setor alcooleiro, detém a qualidade de

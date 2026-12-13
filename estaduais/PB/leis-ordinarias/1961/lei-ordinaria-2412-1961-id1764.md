@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.412 de 12 de Cutuliro de 19 61 Autoriza o Govêrno do Esta do a conceder pensão a De Jose La Maria de Carvalho e da ou- tras providências.
+LEI N. 2.412 de 12 de Cutuliro de 19 61 Autoriza o Govêrno do Esta do a conceder pensão a De Jose La Maria de Carvalho e da outras providências.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a conce - der a Dª Josefa Maria de Carvalho, uma pensão mensal de G$ ... 3.000,00 (três mil cruzeiros).
 

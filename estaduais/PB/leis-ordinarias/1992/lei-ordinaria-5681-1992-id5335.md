@@ -25,7 +25,7 @@ Art. lQ - A partir de lQ de novembro de 1992, os vencimentos básicos e as grati
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de dezembro de 1992; 104Q da Proclamação da Repú- blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de dezembro de 1992; 104Q da Proclamação da República.
 
 0..:'2--- C!CERO GOVERNADOR
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.altoaraguaia.mt.leg.br/norma/3"
 fonte_texto: "https://sapl.altoaraguaia.mt.leg.br/media/sapl/public/normajuridica/2014/3/lei_organica_-_original_-_com_consolidacao.pdf"
 sha256_fonte: "1d17945974d8da4a29b8e517bede4a73d94189f5d4ad60a6ab9e5bcb3111a961"
-sha256_texto: "3ee8ef96e9682ed34152c26211fc735a40158573f70ad715de0a619ffb11ce69"
+sha256_texto: "3c97562abaaaa5479cdc90094af0f3ea40be419732a30c7ea146dcebae951227"
 baixado_em: "2026-10-15"
 ---
 
@@ -439,7 +439,7 @@ XIV – medidas de interesse local, mediante suplementação das legislações f
 
 **Art. 16.** Lei de iniciativa privativa da Câmara Municipal fixará o valor dos subsídios do Prefeito, do Vice-Prefeito e dos Secretários Municipais, em atenção ao art. 29, V, da Constituição Federal.
 
-**Parágrafo único** - A fixação do valor dos subsídios do Presidente e dos Vereadores far- se-á, também, por instrumento análogo ao previsto neste artigo. (Revogado pela Emenda à Lei Orgânica nº 01, de 2024).
+**Parágrafo único** - A fixação do valor dos subsídios do Presidente e dos Vereadores far-se-á, também, por instrumento análogo ao previsto neste artigo. (Revogado pela Emenda à Lei Orgânica nº 01, de 2024).
 
 **§ 1º** A fixação do valor dos subsídios do Presidente e dos Vereadores far-se-á por meio de Projeto de Resolução de iniciativa da Câmara Municipal. (Incluído pela Emenda à Lei Orgânica nº 01, de 2024).
 
@@ -673,7 +673,7 @@ II – pelo seu Presidente, ou a requerimento da maioria absoluta de seus membro
 
 **Parágrafo único** - Na sessão legislativa extraordinária, a Câmara Municipal somente deliberará sobre a matéria para a qual foi convocada, vedado o pagamento de parcela indenizatória em valor superior ao do subsídio.
 
-**Art. 25.** A convocação extraordinária da Câmara Municipal no período de recesso far- se-á: (Redação dada pela Emenda à Lei Orgânica nº 01, de 2024)
+**Art. 25.** A convocação extraordinária da Câmara Municipal no período de recesso far-se-á: (Redação dada pela Emenda à Lei Orgânica nº 01, de 2024)
 
 I - pelo Prefeito, em caso de urgência ou interesse público relevante, mediante pedido por ofício dirigido ao Presidente da Câmara; (Redação dada pela Emenda à Lei Orgânica nº 01, de 2024)
 
@@ -931,7 +931,7 @@ III – para tratar de interesse particular.
 
 **Art. 53.** Será declarado vago, pela Câmara Municipal, o cargo de Prefeito, quando:
 
-I – ocorrer falecimento, renúncia ou condenação do Prefeito, por crime de responsabilidade, sentença penal irrecorrível, crime eleitoral, ou ainda, infração político- administrativa;
+I – ocorrer falecimento, renúncia ou condenação do Prefeito, por crime de responsabilidade, sentença penal irrecorrível, crime eleitoral, ou ainda, infração político-administrativa;
 
 II – deixar de tomar posse, sem motivo justo, aceito pela Câmara Municipal, no prazo
 
@@ -1041,7 +1041,7 @@ d) o denunciado deverá ser intimado de todos os atos do processo, pessoalmente,
 
 e) concluída a instrução, será aberta vista do processo ao denunciado, para razões escritas, no prazo de cinco dias, e após, a Comissão processante emitirá parecer final, pela procedência ou improcedência da acusação, e solicitará ao Presidente da Câmara, a convocação de sessão para julgamento. Na sessão de julgamento, o processo será lido, integralmente, e, a seguir, os Vereadores que o desejarem poderão manifestar-se verbalmente, pelo tempo máximo de quinze minutos cada um, e, ao final, o denunciado, ou seu procurador, terá o prazo máximo de duas horas, para produzir sua defesa oral.
 
-e) concluída a instrução, será aberta vista do processo ao denunciado, para razões escritas, no prazo de 5 (cinco) dias, e, após, a Comissão processante emitirá parecer final, pela procedência ou improcedência da acusação, e solicitará ao Presidente da Câmara a convocação de sessão para julgamento. Na sessão de julgamento, serão lidas as peças requeridas por qualquer dos Vereadores e pelos denunciados, e, a seguir, os que desejarem poderão manifestar- se verbalmente, pelo tempo máximo de 15 (quinze) minutos cada um, e, ao final, o denunciado, ou seu procurador, terá o prazo máximo de 2 (duas) horas para produzir sua defesa oral; (Redação dada pela Emenda à Lei Orgânica nº 01, de 2024)
+e) concluída a instrução, será aberta vista do processo ao denunciado, para razões escritas, no prazo de 5 (cinco) dias, e, após, a Comissão processante emitirá parecer final, pela procedência ou improcedência da acusação, e solicitará ao Presidente da Câmara a convocação de sessão para julgamento. Na sessão de julgamento, serão lidas as peças requeridas por qualquer dos Vereadores e pelos denunciados, e, a seguir, os que desejarem poderão manifestar-se verbalmente, pelo tempo máximo de 15 (quinze) minutos cada um, e, ao final, o denunciado, ou seu procurador, terá o prazo máximo de 2 (duas) horas para produzir sua defesa oral; (Redação dada pela Emenda à Lei Orgânica nº 01, de 2024)
 
 f) concluída a defesa, proceder-se-á a tantas votações nominais, quantas forem às infrações articuladas na denúncia. Considerar-se-á afastado, definitivamente, do cargo, o denunciado que for declarado pelo voto de dois terços, pelo menos, dos membros da Câmara, em curso de qualquer das infrações especificadas na denúncia. Concluído o julgamento, o Presidente da Câmara proclamará imediatamente o resultado e fará lavrar ata que consigne a votação nominal sobre cada infração, e, se houver condenação, expedirá o competente decreto legislativo de cassação do mandato de Prefeito. Se o resultado da votação for absolutório, o Presidente determinará o arquivamento do processo. Em qualquer dos casos, o Presidente da Câmara comunicará à Justiça Eleitoral o resultado.
 
@@ -1911,7 +1911,7 @@ X – a fiscalização sanitária e do uso do solo;
 
 XI – o beneficiamento e a industrialização de produtos agropecuários;
 
-XII – a oferta de escolas, postos de saúde, centros de lazer e de treinamento de mão- de-obra rural;
+XII – a oferta de escolas, postos de saúde, centros de lazer e de treinamento de mão-de-obra rural;
 
 XIII – a organização de produtor e do trabalhador rural;
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA
 
-Decreto-Lei n. 152 de 13 de fevereiro de 19 41 REVOGA DISPOSIÇÕES DO DECRETO-LEI N° 83 de 19 de agosto de 1940. O Interventor Federal : NO Eg- TADO DA PARAIBA, usando das atribuições que lhe são conferidas no inc1- so IV do art.6°, do Decreto-lei n° 1.202, de 8 de abril de 1939, CONSIDERANDO que pelo Decreto-lei n$ 83 de 19 de agosto de 1940 foram extintos os cargos de Diretores das Repartições de Sane- amento de João Pessõa e de Campina Grande; CONSIDERANDO que no orçamento para o corrente exercicio foi incluida a dotação necessaria para o pagamento dos cargos de Enge- nheiro-chefe de cada um dos referidos serviços, DECRETA: Art. Unico-Ficam revogadas as disposições do art 20 do
+Decreto-Lei n. 152 de 13 de fevereiro de 19 41 REVOGA DISPOSIÇÕES DO DECRETO-LEI N° 83 de 19 de agosto de 1940. O Interventor Federal : NO Eg- TADO DA PARAIBA, usando das atribuições que lhe são conferidas no inc1- so IV do art.6°, do Decreto-lei n° 1.202, de 8 de abril de 1939, CONSIDERANDO que pelo Decreto-lei n$ 83 de 19 de agosto de 1940 foram extintos os cargos de Diretores das Repartições de Saneamento de João Pessõa e de Campina Grande; CONSIDERANDO que no orçamento para o corrente exercicio foi incluida a dotação necessaria para o pagamento dos cargos de Engenheiro-chefe de cada um dos referidos serviços, DECRETA: Art. Unico-Ficam revogadas as disposições do art 20 do
 
 Decreto-lei n° 83 de 19 de agosto de 1940. JOAO PESSOA, 15 de fevereiro de 1941, 58 da Proclamação da Republi Any Caseir ca. PU-
 

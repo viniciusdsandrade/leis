@@ -21,11 +21,11 @@ Cria o Jf!unicípio de A raçagí .... (V:;'rAD(; ) e dá outras- providencias.
 
 o Governador da Estado da Paralba I
 
-Faço saber que o Poder Le g islativo decreta e eu san- ciono a se \_u inte Lei: c\rt. 12 - Fica criado o município de Araçac í, tendo por sóde a atual vila do lIlesmo nome, elevada à c a te:;oria de cidade. Pará3r a fo único - O município de ArC',çagí compreende o territ6rio do distrito do mesmo nome, conforme li mites constantes da
+Faço saber que o Poder Le g islativo decreta e eu sanciono a se \_u inte Lei: c\rt. 12 - Fica criado o município de Araçac í, tendo por sóde a atual vila do lIlesmo nome, elevada à c a te:;oria de cidade. Pará3r a fo único - O município de ArC',çagí compreende o territ6rio do distrito do mesmo nome, conforme li mites constantes da
 
 Lei n2 318, de 7 de j a neiro de 1949.
 
-**Art. 22** - As eleições para Prefeito, Vice-Prefeito e Vereadores re a li z.ar-se-ao em data de signada pelo 'T ribunal Regional E- leitoral, observado o disposto no art. 17, da Lei n 9 321, de 8 de ja- neiro de 1949. Art. 3º • .• (VE'rADO )
+**Art. 22** - As eleições para Prefeito, Vice-Prefeito e Vereadores re a li z.ar-se-ao em data de signada pelo 'T ribunal Regional E- leitoral, observado o disposto no art. 17, da Lei n 9 321, de 8 de janeiro de 1949. Art. 3º • .• (VE'rADO )
 
 Art. 4Q • .• (VBTADO)
 

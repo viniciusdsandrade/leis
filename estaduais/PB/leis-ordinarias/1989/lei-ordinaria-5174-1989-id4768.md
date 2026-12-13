@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5 . 174 , de 28 de agosto de 1989
 
-Reconhece de Utilidade Pública o Gru- po Teatral Infantil Ernando Teixeira, e dá outras providênc ias.
+Reconhece de Utilidade Pública o Grupo Teatral Infantil Ernando Teixeira, e dá outras providênc ias.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei;
 
 Art. lQ - Fica reconhecid o de Utilidade Pública o Grupo Teatral Infantil Ernando Teixeira, com sede em Cabedelo-P B.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publica- ção.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-s e as disposiçõ es em contrário .
 

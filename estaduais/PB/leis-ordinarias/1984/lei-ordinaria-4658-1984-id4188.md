@@ -39,7 +39,7 @@ f1.2.
 
 LEI N° 4.658, de 06 de dezembro de 1984
 
-**Art. 2º** - Os cargos de Chefe e Subchefe do Ser viço de Saúde da Polícia Militar, são atribuidos aos postos de Tenente-Coronel QOSPM e Major QOSPM, respectivamente, por esco- lha do Comandante da Polícia Militar.
+**Art. 2º** - Os cargos de Chefe e Subchefe do Ser viço de Saúde da Polícia Militar, são atribuidos aos postos de Tenente-Coronel QOSPM e Major QOSPM, respectivamente, por escolha do Comandante da Polícia Militar.
 
 **Art. 38** - Os componentes do QOSPM concorrerão às promoções até ao último posto previsto no Quadro, obedecidos os critérios fixados na Lei de Promoções de Oficiais.
 

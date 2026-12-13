@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tapurah.mt.leg.br/norma/412"
 fonte_texto: "https://sapl.tapurah.mt.leg.br/media/sapl/public/normajuridica/2019/412/emenda_lei_organica_municipal_10.pdf"
 sha256_fonte: "6cc41451c279dd71430db9dcf086451084db8f190e9cfdf842d07ef9028d0e0b"
-sha256_texto: "df9506ac74f034eb308c232d124ffef3c5b8468ed44da895e3a17e0175cd7aa9"
+sha256_texto: "13e6097250285ebea9dd5c3df126a792cabf9e440c18619fe3a54d95dcce87d0"
 baixado_em: "2026-10-15"
 ---
 
@@ -19,13 +19,13 @@ baixado_em: "2026-10-15"
 
 Emenda à Lei Orgânica Municipal n° 010/2019 De 06 de novembro de 2019
 
-Emenda: Modifica os arts. 19, 20, 100 e 107 e Revo- ga o art. 78, ambos da Lei Orgânica do Município de Tapurah - MT.
+Emenda: Modifica os arts. 19, 20, 100 e 107 e Revoga o art. 78, ambos da Lei Orgânica do Município de Tapurah - MT.
 
-O Senhor Odair Cesar Nunes, Presidente da Câmara Munici- pal de Tapurah, Estado de Mato Grosso, no uso de suas atribuições legais e de con- formidade com a Lei, faz saber que a Câmara aprovou e ele promulga a seguinte
+O Senhor Odair Cesar Nunes, Presidente da Câmara Municipal de Tapurah, Estado de Mato Grosso, no uso de suas atribuições legais e de conformidade com a Lei, faz saber que a Câmara aprovou e ele promulga a seguinte
 
 Emenda a Lei Orgânica:
 
-**Artigo 1º** - Altera o §5° do artigo 19 da Lei Orgânica Municipal, pas- sando a viger com a seguinte redação:
+**Artigo 1º** - Altera o §5° do artigo 19 da Lei Orgânica Municipal, passando a viger com a seguinte redação:
 
 **Art. 19** (...)
 
@@ -33,7 +33,7 @@ Emenda a Lei Orgânica:
 
 **Artigo 2º** - Altera o artigo 20 da Lei Orgânica Municipal passando a viger com a seguinte a seguinte redação:
 
-**Art. 20.** O mandato da Mesa será de dois anos, vedada a recondução para o mesmo cargo na eleição imediatamente subsequente na mesma legisla- tura.
+**Art. 20.** O mandato da Mesa será de dois anos, vedada a recondução para o mesmo cargo na eleição imediatamente subsequente na mesma legislatura.
 
 **Parágrafo único.** A alteração do mandato da mesa diretora terá início a partir da próxima legislatura que se iniciará após as eleições gerais.
 
@@ -41,7 +41,7 @@ Emenda a Lei Orgânica:
 
 **Art. 100.** A Lei disporá sobre:
 
-I - o regime das empresas concessionárias de serviços públicos, o caráter especial de seu contrato e de sua prorrogação e as condições de caduci- dade, fiscalização, rescisão e reversão de concessão ou permissão;
+I - o regime das empresas concessionárias de serviços públicos, o caráter especial de seu contrato e de sua prorrogação e as condições de caducidade, fiscalização, rescisão e reversão de concessão ou permissão;
 
 II - os direitos dos usuários;
 
@@ -61,7 +61,7 @@ V - a reversão dos bens vinculados ao serviço público objeto de concessão ou
 
 **Artigo 5º** - Esta emenda à Lei Orgânica Municipal entrará em vigor na data de sua publicação.
 
-**Parágrafo único.** A alteração do mandado da mesa diretora, previs- to no art. 1° e 2° desta emenda entraram em vigor a partir de 01 de janeiro de 2021.
+**Parágrafo único.** A alteração do mandado da mesa diretora, previsto no art. 1° e 2° desta emenda entraram em vigor a partir de 01 de janeiro de 2021.
 
 **Art. 6º.** Revogadas as disposições em contrário.
 

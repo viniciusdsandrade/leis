@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.902 de 19 77 , de 14 de julho Concede o título de cidadão paraiba- no ao Sr. Olavo dos Guimarães Wanderley.
+LEI N.° 3.902 de 19 77 , de 14 de julho Concede o título de cidadão paraibano ao Sr. Olavo dos Guimarães Wanderley.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica concedido o título de cidadão paraibano ao Sr. Olavo dos Guimarães Wanderley, pelos relevantes serviços prestados a co- munidade paraibana no setor da empresa privada.
+**Art. 1°** - Fica concedido o título de cidadão paraibano ao Sr. Olavo dos Guimarães Wanderley, pelos relevantes serviços prestados a comunidade paraibana no setor da empresa privada.
 
 Art. 2% - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 14 de julho de 1977; 89° da Proclamação da República. S Прино вин Coutin
 

@@ -35,7 +35,7 @@ Ileces s (irio~ ao cumprimt'nLO do di spos to nesta Lei
 
 **Art. 2** 11 Os recursos con eroo à conta do Orçame mo do Poder J lI d i ('i~ rio do Estado da Paraíba do e.xcrde i" de 20 10.
 
-**Art. 3** Revogam- se as dispos içõe-$ em contdri o.
+**Art. 3** Revogam-se as dispos içõe-$ em contdri o.
 
 Art. 4" Esta Lei e nt ra em vigor na data de sua publ ica,flo. rctroagilldu us seus efeit os fin anceiros a pani r de I" de agosto de 20 10.
 

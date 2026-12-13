@@ -21,9 +21,9 @@ LEI N° 688, de 24 de dezembro de 1951. Abre o crédito especia] de C ẠCampa T
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autoriza- do a abrir, à Secretaria de Educação e Saúde, um crédito es- pecial de ( 1 000 000,00 (un milhão de cruzeiros) destinado a luta contra o câncer, na Paraíba.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, à Secretaria de Educação e Saúde, um crédito especial de ( 1 000 000,00 (un milhão de cruzeiros) destinado a luta contra o câncer, na Paraíba.
 
-**Art. 22** - Metade do crédito em aprêço será aplicada na construção e instalação do "Centro de Cancerolo- gia Napoleão Laureano", a ser construido nesta Capital, e o restante distribuido de acôrdo com os planos da Secretaria de Educação e Sa-ude.
+**Art. 22** - Metade do crédito em aprêço será aplicada na construção e instalação do "Centro de Cancerolo- gia Napoleão Laureano", a ser construido nesta Capital, e o restante distribuido de acôrdo com os planos da Secretaria de Educação e Saude.
 
 **Art. 32** - Revogam-se as disposições em con. trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 24 de dezembro de 1951; 630 da Proclamação da Republica. You Derucus delima
 

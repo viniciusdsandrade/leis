@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: COMISSAO PARA 
 fonte: "https://sapl.campinas.sp.leg.br/norma/39411"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/39411/39411_texto_integral.pdf"
 sha256_fonte: "710d1bf3458460ee20943f75216b75c1f0de4fcf0148f0f4e3a206b9fd3bca99"
-sha256_texto: "5082cfec8e1251c462fe22d6446c20de1713a10e58298f9f5ac7e56e6786e15f"
+sha256_texto: "2e8bca030c3c5383776828b501b85483c022cfba77cca55274f9f4d8d9cc1a11"
 baixado_em: "2026-10-21"
 ---
 
@@ -69,7 +69,7 @@ I - elaborar a pauta de cada reunião do Conselho Municipal de Segurança Públi
 
 **Art. 14** - Fica alterado o art. 25 da Lei Municipal nº 11.320, de 26 de julho de 2002, que passa a ter a seguinte redação: “Art. 25 - A Prefeitura Municipal de Campinas fornecerá a infraestrutura necessária à atuação do Conselho Municipal de Segurança Pública, ficando autorizados convênios com outros órgãos para o desenvolvimento dos trabalhos.” (NR)
 
-**Art. 15** - Fica alterado o art. 27 da Lei Municipal nº 11.320, de 26 de julho de 2002, que passa a ter a seguinte redação: “Art. 27 - O Conselho Municipal de Segurança Pública, bem como a sua Secreta- ria Executiva, poderão, sempre que for necessário, constituir grupos de trabalho para prestar apoio técnico operacional às suas atividades.” (NR)
+**Art. 15** - Fica alterado o art. 27 da Lei Municipal nº 11.320, de 26 de julho de 2002, que passa a ter a seguinte redação: “Art. 27 - O Conselho Municipal de Segurança Pública, bem como a sua Secretaria Executiva, poderão, sempre que for necessário, constituir grupos de trabalho para prestar apoio técnico operacional às suas atividades.” (NR)
 
 **Art. 16** - Fica alterado o art. 28 da Lei Municipal nº 11.320, de 26 de julho de 2002, que passa a ter a seguinte redação: “Art. 28 - Os membros do Conselho Municipal de Segurança Pública, sua Presidência e Vice-Presidência, sua Secretaria Executiva e os membros dos diversos grupos de trabalho de apoio técnico-operacional serão designados por portarias do Gabinete do Prefeito, respeitando os encaminhamentos da Presidência.” (NR)
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140361
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140361/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140361"
-sha256_texto: "14eb65f8e32c90fe3f7ec0d796f2d5e8aa323489921566b5e98bd1ca3ef97427"
+sha256_texto: "5401089d870d6468a3590119cb087558758ac3111a1bc42974274d250134ee67"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98279, de 30 de agosto de 2024
@@ -74,7 +74,7 @@ quente cede, durante o percurso, uma parte do seu calor ao fluido mais frio. Est
 
 10. De acordo com as informações apresentadas pelo consulente, o presente produto, além de possuir ventilador a motor, possui um sistema de aquecimento que é ativado automaticamente quando a temperatura cai abaixo do programado, a fim de evitar a condensação em seu interior, controlando assim, a umidade para não comprometer os componentes no interior do painel.
 
-11. Portanto, por aplicação da RGI 1, juntamente com a análise das informações instrutivas do processo, conclui-se que a função precípua do equipamento como um todo encontra- se contemplada pelo texto da posição 84.15.
+11. Portanto, por aplicação da RGI 1, juntamente com a análise das informações instrutivas do processo, conclui-se que a função precípua do equipamento como um todo encontra-se contemplada pelo texto da posição 84.15.
 
 12. Por sua vez, a RGI 6 determina que: A classificação de mercadorias nas subposições de uma mesma posição é determinada, para efeitos legais, pelos textos dessas subposições e das Notas de subposição respectivas, bem como, mutatis mutandis, pelas Regras precedentes, entendendo-se que apenas são comparáveis subposições do mesmo nível. Na acepção da presente Regra, as Notas de Seção e de Capítulo são também aplicáveis, salvo disposições em contrário.
 

@@ -371,7 +371,7 @@ X - comercializarprodutos e subprodutos de origem animalsem a passagem pelo entr
 
 XI - receber produtos, subprodutos e/ou matérias-primas provenientes de estabelecimentos que não cumprirem os pré-requisitos estabelecidos para o trânsito e comercialização de produtos de origem animal;
 
-Xll - expedir produtos de origem animalpara o comércio estadualsem apresentação de carimbos, rótulos, etiquetas e do certificado sanitário, identificando- os como oriundos de estabelecimentosregistrados no Serviço de Inspeção Estadual SIE/RR
+Xll - expedir produtos de origem animalpara o comércio estadualsem apresentação de carimbos, rótulos, etiquetas e do certificado sanitário, identificando-os como oriundos de estabelecimentosregistrados no Serviço de Inspeção Estadual SIE/RR
 
 Xlll - preparar produtos de origem animal novos e não padronizados cujas fórmulas não tenham sido previamente aprovadas pelo SIE/RR.
 
@@ -403,7 +403,7 @@ XXV - permitir a presença de pragas, insetos e roedores nas instalações onde 
 
 XXVI - manipular ou permitir a manipulação de resíduos capazes de contaminar os alimentos e produtos de origem animal beneficiados ou não;
 
-XXVll - não armazenar adequadamente nas instalações as matérias- primas, os ingredientes ou os produtos de origem animal acabados, de modo a evitar sua deterioração;
+XXVll - não armazenar adequadamente nas instalações as matérias-primas, os ingredientes ou os produtos de origem animal acabados, de modo a evitar sua deterioração;
 
 l! l não encaminhar no prazo determinado relatórios, mapas ou Loi Oi-í$ir]ér]aCASA CIVIL/DÂTL/LEGiSLATiVa 7:i] 2274 SEI 18:302.0{)1 553/2C)21 .8:3/ Í)g. 14
 
@@ -645,7 +645,7 @@ Art. 4e A inspeçãode produtos e subprodutosde origem animalde que trata a pres
 
 agrol:pecuáriado serviço oficial com poder de políciaadministrativa
 
-11- em caráter periódico, nos estabelecimentos registrados no SIE/RR que não realizem abate, mas exclusivamente a industrialização, somente por fiscais agrop-ecuários médicos veterinários do serviço oficial e técnico em fiscalização agrop-ecuária com poder de polícia administrativa.
+11- em caráter periódico, nos estabelecimentos registrados no SIE/RR que não realizem abate, mas exclusivamente a industrialização, somente por fiscais agropecuários médicos veterinários do serviço oficial e técnico em fiscalização agropecuária com poder de polícia administrativa.
 
 **Parágrafo único.** A inspeção permanente, compete exclusivamente ao fiscal agropecuária médico veterinário responsável:
 
@@ -919,7 +919,7 @@ X - comercializar produtos e subprodutos de origem animalsem a passagempelo.entr
 
 XI - receber produtos, subprodutos matérias-primas e/ou proven.lentes de estabelecimentos que não cumprirem os pré-req uisitos estabelecidospara o trânsito e comercializaçãode produtos de origem animal;
 
-Xll - expedir produtos de origem animal para o comércio estadual sem apresentação de carimbos, rótulos, etiquetas e do certif:icadosanitário, identificando- os como oriundos de estabelecimentosregistrados no Serviçode Inspeção Estadual
+Xll - expedir produtos de origem animal para o comércio estadual sem apresentação de carimbos, rótulos, etiquetas e do certif:icadosanitário, identificando-os como oriundos de estabelecimentosregistrados no Serviçode Inspeção Estadual
 
 Xlll - preparar produtos de origem animalnovos e não padronizados cujas fórmulas não tenham sido previamente aprovadas pelo SIE/RR.
 
@@ -951,7 +951,7 @@ XXV - permitir a presença de pragas, insetos e roedores nas instalações onde 
 
 XXVI - manipular ou permitir a manipulação de resíduos capazes de contaminar os alimentos e produtos de origem animal beneficiados ou não;
 
-XXVll - não armazenar adequadamente nas instalações as matérias- primas, os ingredientes ou os produtos de origem animal acabados, de modo a evitar sua deterioração;
+XXVll - não armazenar adequadamente nas instalações as matérias-primas, os ingredientes ou os produtos de origem animal acabados, de modo a evitar sua deterioração;
 
 XXVlll - não encaminhar no prazo determinado relatórios, mapas ou outros documentos solicitados pela ADERR e relacionado à sanidade animal ou à preservação da saúde pública;
 

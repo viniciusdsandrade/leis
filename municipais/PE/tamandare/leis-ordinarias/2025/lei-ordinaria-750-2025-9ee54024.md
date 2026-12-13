@@ -177,7 +177,7 @@ penalidades oriundas de ações de fiscalização de transporte;
 XXXIV - fiscalizar, seguindo a regulamentação que será definida
 mediante lei que será enviada pelo Chefe do Poder Executivo, sobre a
 exploração do Sistema de Transporte Público e Privado Urbano de
-Passageiros, por ônibus, por micro- ônibus, par táxi, par mototáxi, por
+Passageiros, por ônibus, por micro-ônibus, par táxi, par mototáxi, por
 fretamento, escolar e motofrete, promovendo ajustes e melhorias nas
 situações deficientes observadas, aplicando as penalidades e medidas
 administrativas especificas das infrações de transporte para cada

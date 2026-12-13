@@ -21,11 +21,11 @@ Concede T!TULO DE CIDADÃO PARAIBANO AO DR. GERALDO LUIZ DE AZEVEDO.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica concedido o Título de Cidadão Pa- raibano ao Dr. GERALDO LUIZ DE AZEVEDO.
+Art. lQ - Fica concedido o Título de Cidadão Paraibano ao Dr. GERALDO LUIZ DE AZEVEDO.
 
 Art. 2Q - Esta Lei entrará em vigor na data de sua publicaçã o.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 30 de outubro de 1992; 104Q da Proclamaç ão da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 30 de outubro de 1992; 104Q da Proclamaç ão da República.
 
 GOVERNADOR
 

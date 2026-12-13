@@ -873,7 +873,7 @@ f) atender advogados e partes interessadas no processo, SECRETÁRIO DO prestando
 
 g) controlar todas as fases dos processos judiciais, mantendo atualizadas as informações pertinentes ao mesmo;
 
-h) monitorar os processos através de lançamentos e baixa dos mesmos aos advogados, partes, peritos, dando- lhe vistas dos autos em livro próprio;
+h) monitorar os processos através de lançamentos e baixa dos mesmos aos advogados, partes, peritos, dando-lhe vistas dos autos em livro próprio;
 
 i) controlar despachos e sentenças, conferindo e remetendo para publicação no Diário da Justiça, a fim de intimação das partes, através de seus advogados.
 

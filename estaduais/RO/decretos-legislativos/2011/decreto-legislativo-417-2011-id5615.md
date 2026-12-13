@@ -19,8 +19,8 @@ Autor Kep. Adelino Follador D. 0.° 161 de 19/12 12011 Assembleia Legislativa do
 
 DECRETO LEGISLATIVO N° 417, DE 15 DE DEZEMBRO DE 2011. Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Osvaldo Daltiba.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor OSVALDO DALTIBA, pelos relevantes serviços prestados ao Estado de Ron- dônia. VO
+**Art. 1°.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor OSVALDO DALTIBA, pelos relevantes serviços prestados ao Estado de Rondônia. VO
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATY & 15 de dezembrg de 20U: VOCÊ Deputado HERMÍNIO COELHO ALE/RO Presidente em exe Rua Major Amarantes, 390 - Arigolândia - Porto Velho - RO CEP: 76.801-911 / Fone: 69 3216 - 2800/3216 - 2824 | Site: www.ale.ro.gov.br

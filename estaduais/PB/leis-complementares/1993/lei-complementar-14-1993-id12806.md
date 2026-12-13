@@ -25,9 +25,9 @@ Lei Orgânica do Ministério Público (Lei Complementar nO 28 de 06.07. 1982), e
 
 o Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1** 0 - Os dispositivos adiante indicados Lei Comple- mentar nO 28 de 06 de julho de 1982 (Lei Orgãnica do Ministério Públi- co) passam a vigorar com a seguinte redação:
+**Art. 1** 0 - Os dispositivos adiante indicados Lei Complementar nO 28 de 06 de julho de 1982 (Lei Orgãnica do Ministério Público) passam a vigorar com a seguinte redação:
 
-"Art. 17 - O Corregedor-Geral do ~Iinistério Público, de - signado pelo Procurador Geral de Justiça para um mandato de dois ano s , permitida em recondução, será escolhido dentre uma lista tríplice, in- tegrada por Procuradores de Justiça e elaborada, mediante votação s e - creta, pelo colégio de Procuradores, na primeira quinzena de dezembro dos anos pares.
+"Art. 17 - O Corregedor-Geral do ~Iinistério Público, de - signado pelo Procurador Geral de Justiça para um mandato de dois ano s , permitida em recondução, será escolhido dentre uma lista tríplice, integrada por Procuradores de Justiça e elaborada, mediante votação s e - creta, pelo colégio de Procuradores, na primeira quinzena de dezembro dos anos pares.
 
 S 10 - S 20 -
 
@@ -35,11 +35,11 @@ S 10 - S 20 -
 
 **§ 10** -
 
-**§ 20** - O ingresso na carreira do Ministério Público dar- se-á por concurso público de provas e titulos, para o cargo de Promo- tor de Justiça de l ~ entrância, compreendendo aquelas a preambular e s- crita, a escrita propriamente dita, oral e a de prática de Tribuna".
+**§ 20** - O ingresso na carreira do Ministério Público dar-se-á por concurso público de provas e titulos, para o cargo de Promotor de Justiça de l ~ entrância, compreendendo aquelas a preambular e s- crita, a escrita propriamente dita, oral e a de prática de Tribuna".
 
 "Art. 49 - ......... . .............. .
 
-Parágrafo Onico - O programa do concurso compreen- derá as matérias:
+Parágrafo Onico - O programa do concurso compreenderá as matérias:
 
 I - PRINCIPAIS:
 
@@ -67,7 +67,7 @@ f) Lei Orgânica do Ministério Público;
 
 g) Código de Organização Judiciária.
 
-"Art. 50 - A Comissão examinadora deverá ser cons- tituída do Procurador Geral de Justiça, que será seu Preside n- te , de três (03) membros indicados pelo Conselho Superior do Ml nistério Público , dentre os integrantes do Colégio de Procura - dores de Justiça e do Presidente da Ordem dos Advogados do Bra- sil. Seção da Paraíba, ou Advogado por ele indicado .
+"Art. 50 - A Comissão examinadora deverá ser constituída do Procurador Geral de Justiça, que será seu Preside n- te , de três (03) membros indicados pelo Conselho Superior do Ml nistério Público , dentre os integrantes do Colégio de Procura - dores de Justiça e do Presidente da Ordem dos Advogados do Brasil. Seção da Paraíba, ou Advogado por ele indicado .
 
 S 10 - • • . .. •. . ... ... . . . •. ••• . • .••..
 
@@ -77,9 +77,9 @@ S 20 - No impedimento do Procurador Geral de Jus - tiça, será este substituíd
 
 e com quatro (04) horas de duração, destina - se a verificar se o candidato tem conhecimento de princípios gerais e noções funda - mentais a respeito das matérias do programa, disciplinadas na regulamentação do concurso.
 
-**§ 20** - A prova escrita , que será eliminatória, com duração de quatro (04) horas, constará de formulação de ques- tões sobre as matérias principais do programa, disciplinadas no regulamento do concurso.
+**§ 20** - A prova escrita , que será eliminatória, com duração de quatro (04) horas, constará de formulação de questões sobre as matérias principais do programa, disciplinadas no regulamento do concurso.
 
-**§ 30** - A prova oral, que será eliminatória , cons- tará de argüição do candidato, por tempo não superior a dez(lO ) minutos, para cada examinador, sobre ponto das matérias princi- pais do programa, sorteado na hora.
+**§ 30** - A prova oral, que será eliminatória , constará de argüição do candidato, por tempo não superior a dez(lO ) minutos, para cada examinador, sobre ponto das matérias principais do programa, sorteado na hora.
 
 **§ 40** - A prova de prática de tribuna , também eli - minatória, constará de sustentação oral, com duração de quinze (15) minutos sobre caso prático de julgamento em plenário do Tribunal do Juri.
 
@@ -87,9 +87,9 @@ e com quatro (04) horas de duração, destina - se a verificar se o candidato te
 
 "Art. 52 - ........................... .
 
-**§ 10** - No julgamento das provas do concurso cada um dos membros da comissão examinadora atribuirá, separadamen- te, sua nota determinando-se a média da forma da regulamentação a que se refere este artigo, inclusive a média global.
+**§ 10** - No julgamento das provas do concurso cada um dos membros da comissão examinadora atribuirá, separadamente, sua nota determinando-se a média da forma da regulamentação a que se refere este artigo, inclusive a média global.
 
-S 20 - Somente poderá participar da prova oral o cand idato que obtiver aprovação nas provas preambular e escri- ta.
+S 20 - Somente poderá participar da prova oral o cand idato que obtiver aprovação nas provas preambular e escrita.
 
 S 3Q - Considerar-se-á aprovado o candidato que obt i ver em cada prova e na média global notas não inferiores a cinco (05), não sendo e liminatória a prova de título.
 
@@ -99,6 +99,6 @@ Art. 2Q - Revogam-s e as
 
 Art. 3Q - Esta Lei entra em vigor na data de sua publicação.
 
-PALAcIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pessoa, 08 de de 1993; 105Q da Proclamacão da Repúbli- ca .
+PALAcIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pessoa, 08 de de 1993; 105Q da Proclamacão da República .
 
 -~) () RO~DO CUNi ~ , GOVERNADOR

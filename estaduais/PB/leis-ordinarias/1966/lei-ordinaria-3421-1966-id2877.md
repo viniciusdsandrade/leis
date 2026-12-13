@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA
 
 LEI N. 3.421ł ‚ de 1º de de 1966 abril Autoriza o Govêrno do Estado a contrair empréstimo interno e/ou externo.
 
-O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Govêrno do Estado da Paraíba autorizado a con- trair empréstino interno, e/ou externo, até a quantia de () 10.000.000.000 (dez bilhões de cruzeiros), destinado a execução de obras e serviços constantes d e planos ou projetos.
+O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Govêrno do Estado da Paraíba autorizado a contrair empréstino interno, e/ou externo, até a quantia de () 10.000.000.000 (dez bilhões de cruzeiros), destinado a execução de obras e serviços constantes d e planos ou projetos.
 
 **§ 12** - O empréstimo de que trata esta Lei poderá ser contraído à União, através do Ministério da Fazenda, em Letras do Tesouro Macional, con resgate no prazo mínimo de 5 anos, e juros de 66 ao ano.
 
@@ -41,10 +41,10 @@ art. 62 - lara efetivação da garantia do empréstino a que se refere o art. 49
 
 **§ 19** - às apólices de poder liberatório a que se refere êste artico serão obrigatorianente recebidas pelo Istado, mediante simples apresen tação do respectivo título às repertições arrecadadoras independentemente de qualquer formalidade especial, procedinento adninistrativo ou judicial,
 
-§ 2% - As apólices terão valor nominal de () 1.000.000 (um mi lhão de cruzeiros) cada una e serão assinadas pelo Governador do Estado e pe- lo Secretário das Finanças, ou pelas autoridades designadas en decreto do Po- der Executivo.
+§ 2% - As apólices terão valor nominal de () 1.000.000 (um mi lhão de cruzeiros) cada una e serão assinadas pelo Governador do Estado e pelo Secretário das Finanças, ou pelas autoridades designadas en decreto do Poder Executivo.
 
-**§ 3º** - mando lançadas en circulação, na forma do disposto no artizo 4º, as apólices vencerão juros de 65 (seis por cento) ao ano, resgatá- veis senestralnente.
+**§ 3º** - mando lançadas en circulação, na forma do disposto no artizo 4º, as apólices vencerão juros de 65 (seis por cento) ao ano, resgatáveis senestralnente.
 
-**§ 4º** - O restate das apólices far-se-á de acôrdo com o que pre ceitua o § lº dêste artigo. As apólices não langadas em circulação serão de- volvidas ao roder Executivo quando da liquidação total da operação a que ga - rantem, irt. 79 - is apolices de que trata o artigo anterior serão cou cionadas nas entidades financeiras, ficando estas expressamente autorizadas a
+**§ 4º** - O restate das apólices far-se-á de acôrdo com o que pre ceitua o § lº dêste artigo. As apólices não langadas em circulação serão devolvidas ao roder Executivo quando da liquidação total da operação a que ga - rantem, irt. 79 - is apolices de que trata o artigo anterior serão cou cionadas nas entidades financeiras, ficando estas expressamente autorizadas a
 
 - 3 - lança-las en circulação, no caso de inadimplemento de obrigações decorrentes do empréstino referido no artigo 1º. Art. Se - Fica ainda o Poder Executivo autorizado a abrir, en cada exercício, crédito especial de até ]. 10.000.000.000 (dez bilhões de cru- selros), para ocorrer ao pagarento do principal, juros e acessórios, ben como das despesas com a confecção das apólices a que se refere esta lei. irt. 92 - Esta hei entrará en vigor na data de sua publica - ção, revogudas as disposições en contrário. Palácio do Govêrno do Estado de Paralha, en João Pessoa, 19 de Fril de 1066; 789 da Proclanação da República.

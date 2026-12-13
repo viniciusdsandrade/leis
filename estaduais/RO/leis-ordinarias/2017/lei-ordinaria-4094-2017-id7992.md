@@ -25,19 +25,19 @@ RECEBIDO NA DITEL Em 26 106 / 17 12:05 Horas\_ Dennis Por:
 
 Assembleia Legislativa de Rondonia
 
-LEI N° 4.094, DE 26 DE JUNHO DE 2017. Institui a Semana da Orientação Profissio- nal para o Primeiro Emprego nas Escolas públicas estaduais de Rondônia, e dá outras providências.
+LEI N° 4.094, DE 26 DE JUNHO DE 2017. Institui a Semana da Orientação Profissional para o Primeiro Emprego nas Escolas públicas estaduais de Rondônia, e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica instituída no âmbito da rede estadual de ensino, a Semana da Orienta- ção Profissional para o Primeiro Emprego, a ser realizada, anualmente, na última semana do mês de outubro.
+**Art. 1°.** Fica instituída no âmbito da rede estadual de ensino, a Semana da Orientação Profissional para o Primeiro Emprego, a ser realizada, anualmente, na última semana do mês de outubro.
 
-**Art. 2°.** Na Semana a que se refere o artigo 1° desta Lei, as escolas públicas estadu- ais deverão realizar atividades destinadas a orientação profissional dos alunos devida- mente matriculados no 9° ano do ensino fundamental.
+**Art. 2°.** Na Semana a que se refere o artigo 1° desta Lei, as escolas públicas estaduais deverão realizar atividades destinadas a orientação profissional dos alunos devidamente matriculados no 9° ano do ensino fundamental.
 
 **Art.3°.** O conjunto de atividades mencionadas no art. 2° desta Lei tem objetivo de:
 
 I - informar aos estudantes quais são as principais profissões existentes no mercado de trabalho e seus requisitos para ingresso;
 
-II - esclarecer os estudantes a respeito das atribuições e tarefas das principais profis- sões existentes no mercado de trabalho;
+II - esclarecer os estudantes a respeito das atribuições e tarefas das principais profissões existentes no mercado de trabalho;
 
 III - apresentar e esclarecer dúvidas acerca da Lei n° 10.097/2.000, conhecida como
 
@@ -49,9 +49,9 @@ V - informar sobre as agendas, associações profissionalizantes, programas, ór
 
 Viajor Amarante 390 Arigolândia Porto Velho|RO Cep.: 76.801-911 69 3216.2816-www.ale.fo.gov.br
 
-**Art. 4°.** As atividades consistirão em exposições durante as aulas, palestras, entre- vistas, discussões em grupos e demais recursos didáticos disponíveis.
+**Art. 4°.** As atividades consistirão em exposições durante as aulas, palestras, entrevistas, discussões em grupos e demais recursos didáticos disponíveis.
 
-**Art. 5º.** Para a melhor consecução dos objetivos da "Semana da Orientação Profis- sional para o Primeiro Empregoồi a Secretaria Estadual de Educação poderá convidar profissionais de várias áreas para proferirem palestras discorrendo sobre as suas experi- ências profissionais, bem como atividades pedagógicas em conjunto com os professores, alunos e demais convidados.
+**Art. 5º.** Para a melhor consecução dos objetivos da "Semana da Orientação Profissional para o Primeiro Empregoồi a Secretaria Estadual de Educação poderá convidar profissionais de várias áreas para proferirem palestras discorrendo sobre as suas experiências profissionais, bem como atividades pedagógicas em conjunto com os professores, alunos e demais convidados.
 
 **Art. 6°.** Para execução da presente Lei deve-se privilegiar ações que não impliquem ônus para o Poder Público Estadual.
 

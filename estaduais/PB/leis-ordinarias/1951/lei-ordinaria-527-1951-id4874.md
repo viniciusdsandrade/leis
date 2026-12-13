@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Fica reconhecido de ut111dade pu blica, para todos os efeitos legais, o Serviço de Assistên - cia aos Inválidos e Menores Abandonados (SAIMA), da cidade de Cajazeiras.
 
-**Art. 29** - Esta Lei entrará em vigor na da- ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 632 da Proclamação da RepubIca. More Americ V Opios na 1 =
+**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 632 da Proclamação da RepubIca. More Americ V Opios na 1 =
 
 Publicada no DIARIO OFICIAL desta data. SECHETARIA DO GOVERNO, 10-Fevreiro-1951 SECRETÁRIOS

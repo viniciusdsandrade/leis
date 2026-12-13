@@ -162,7 +162,7 @@ V - por 1 (um) representante dos Empregados.
 
 **Art. 13.** A Diretoria Executiva é órgão central de superintendência e coordenação das atividades da FUNDARON, composta por 1 (um) Diretor Presidente e 1 (um) Diretor Executivo, indicados pelo Presidente do Conselho de Administração e eleitos pelos membros deste Conselho, com mandatos de 4 (quatro) anos, permitida uma recondução, sendo suas atribuições disciplinadas na forma em que dispuser o Estatuto da Entidade.
 
-**§ 1°.** O Diretor Presidente representará a FUNDARON em juízo ou fora dele, ativa ou passivamente, podendo constituir mandatários ou delegar competências, permitindo, se for o caso, a sub- delegação às autoridades subordinadas.
+**§ 1°.** O Diretor Presidente representará a FUNDARON em juízo ou fora dele, ativa ou passivamente, podendo constituir mandatários ou delegar competências, permitindo, se for o caso, a subdelegação às autoridades subordinadas.
 
 **§ 2°.** O Diretor Presidente e o Diretor Executivo são responsáveis pelos atos praticados em desconformidade com a lei; com o Estatuto Social da FUNDARON; com o Contrato Estatal de Serviço, firmado com a entidade instituidora; e com as diretrizes institucionais emanadas do Conselho de Administração.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/28932/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28932/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "28932"
-sha256_texto: "1128a201e67fe1d8abde952d8e34e7fc35037a5ee33e57129838a1d40a869c3f"
+sha256_texto: "194c5a35550027701cbc1028a5f61f6638f76405ce7c5e8ca88dcd254891d1af"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 612, de 23 de novembro de 1994
@@ -27,7 +27,7 @@ O MINISTRO DE ESTADO DA FAZENDA, no uso da atribuição que lhe ê conferida pel
 
 CÓDIGO DA TAB MERCADORIA
 
-8461.40.0100 "Ex" 001 - Dentadora de engrenagens cilín- dricas, retas e helicoidais, com cabeçote para cortar tipo "hob" ("caracol") e cabe- çote para cortar tipo "shaper" ("sino").
+8461.40.0100 "Ex" 001 - Dentadora de engrenagens cilín- dricas, retas e helicoidais, com cabeçote para cortar tipo "hob" ("caracol") e cabeçote para cortar tipo "shaper" ("sino").
 
 8461.40.0100 "Ex" 002 - Dentadora de engrenagens tipo pfauter, para peças com diâmetro de até 250mm, com comando numêrico.
 
@@ -37,11 +37,11 @@ CÓDIGO DA TAB MERCADORIA
 
 Onde se lê:
 
-7226.92.0000 "Ex" 001 - Tiras de aço com 50% de espessura com 75% Fe, 22% Ni e 3% Cr e espessura res- tante com 64% Fe, 30% Ni.
+7226.92.0000 "Ex" 001 - Tiras de aço com 50% de espessura com 75% Fe, 22% Ni e 3% Cr e espessura restante com 64% Fe, 30% Ni.
 
 leia-se:
 
-7226.92.0000 "Ex" 001 - Tira de aço com 50% de espessura com 75% Fe, 22% Ni e 3% Cr e espessura res- tante com 64% Fe e 36% Ni.
+7226.92.0000 "Ex" 001 - Tira de aço com 50% de espessura com 75% Fe, 22% Ni e 3% Cr e espessura restante com 64% Fe e 36% Ni.
 
 **Art. 3º** Esta Portaria entra em vigor na data de sua publicação no Diário Oficial da União, podendo ser revogada a qualquer tempo, se assim o recomendar o interesse nacional.
 

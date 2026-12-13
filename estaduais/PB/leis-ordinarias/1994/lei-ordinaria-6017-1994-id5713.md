@@ -17,7 +17,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 6.017 ' de 29 de dezembro de 19 94
 
-Reconhece de Utilidade Pública a Asso- ciação dos Magistrados do Trabalho da 13ê Região AMATRA XIII.
+Reconhece de Utilidade Pública a Associação dos Magistrados do Trabalho da 13ê Região AMATRA XIII.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

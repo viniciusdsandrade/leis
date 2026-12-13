@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.ilhagrande.pi.leg.br/norma/1"
 fonte_texto: "https://sapl.ilhagrande.pi.leg.br/media/sapl/public/normajuridica/1997/1/lei_organica.pdf"
 sha256_fonte: "bc032f3d716a5b703df578b4e773e1f8eb72efcf0dde4574d9cf1017f2e66758"
-sha256_texto: "86d2be539b7ae34f4e80d9b0eeefcbd702830331d111879ecb0c04b280d8e247"
+sha256_texto: "ffe65e182e7ae44f7906e8dee3c49f37a5a616938bb6bcef14cf6023ab3d029e"
 baixado_em: "2026-10-15"
 ---
 
@@ -677,7 +677,7 @@ XII - somente por lei específica poderão ser criadas empresas públicas, socie
 
 XIII - depende de autorização legislativa, em cada caso, a criação de subsídio das entidades mencionadas no inciso anterior, assim como a participação delas em empresa privada;
 
-XVI - ressalvados os casos específicos na legislação, as obras, serviços, compras e alienações serão contratadas mediatamente processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleça obrigação de pagamento, mantidas as condições efetivas de proposta, nos termos da lei, exigindo- se a qualificação técnico-econômica indispensável à garantia do cumprimento das obrigações;
+XVI - ressalvados os casos específicos na legislação, as obras, serviços, compras e alienações serão contratadas mediatamente processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleça obrigação de pagamento, mantidas as condições efetivas de proposta, nos termos da lei, exigindo-se a qualificação técnico-econômica indispensável à garantia do cumprimento das obrigações;
 
 **§ 1º** Os atos de improbidade administrativa importarão a suspensão dos direitos políticos, a perda da função pública, a disponibilidade dos bens e o ressarcimento ao erário, na forma e gradação prevista em lei, sem prejuízo da ação cabível.
 
@@ -957,7 +957,7 @@ CAPÍTULO III . DA SAÚDE •\*. Art. 106 A saúde é direto de todos os muníci
 
 I - formação de consciência sanitária nas primeiras idades, através do ensino primário;
 
-II - combate a moléstias específicas, contagiosas e infecto- contagiosas;
+II - combate a moléstias específicas, contagiosas e infecto-contagiosas;
 
 III - combate ao uso de tóxicos;
 
@@ -1111,7 +1111,7 @@ f) educacionais para a produção agrícola e pecuária em projetos comunitário
 
 **§ 2º** As desapropriações de imóveis urbanos serão feitas com prévia e justa indenização.
 
-**Art. 128** Aquele que possuir como sua área urbana de até duzentos e cinquenta metros quadrados, por cinco anos ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirindo- lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano
+**Art. 128** Aquele que possuir como sua área urbana de até duzentos e cinquenta metros quadrados, por cinco anos ininterruptamente e sem oposição, utilizando-a para sua moradia ou de sua família, adquirindo-lhe-á o domínio, desde que não seja proprietário de outro imóvel urbano
 
 **§ 1º** O título de domínio e a concessão de uso serão conferidos ao homem ou a mulher, ou a ambos, independentemente do estado civil.
 
@@ -1175,7 +1175,7 @@ b) Dia da Emancipação Política do Município - 26 de janeiroằ 2° Secretár
 
 passa a vigorar com a seguinte redação: de sua publicação, revogadas as disposições em contrário.
 
-EMENDA À LEI ORGÂNCIA DO MUNICÍPIO DE ILHA GRAN- DE N° 002/2001
+EMENDA À LEI ORGÂNCIA DO MUNICÍPIO DE ILHA GRANDE N° 002/2001
 
 A MESA DIRETORA DA CÂMARA MUNICIPAL DE ILHA GRANDE, Estado do Piauí, no uso de suas atribuições legais, Faz saber que os Vereadores aprovaram e promulga a seguinte
 
@@ -1193,7 +1193,7 @@ A MESA DIRETORA DA CAMARA MUNICIPAL DE ILHA Faz saber que os Vereadores aprovara
 
 **Art. 2°** - Esta Emenda à Lei Orgânica entra em vigor na data Ilha Grande(PI),27 de Novembro de 2001 CARLOS JAIME NEVES MENESES Presidente da Câmara Municipal FRANCISCO DAS CHAGAS VAZ DOS SANTOS 1° Secretário ZACARIAS GASPAR DOS SANTOS Tesoureiro
 
-EMENDA À LEI ORGÂNICA DO MUNICÍPIO DE ILHA GRAN- DE N° 001/2006
+EMENDA À LEI ORGÂNICA DO MUNICÍPIO DE ILHA GRANDE N° 001/2006
 
 A MESA DIRETORA DA CAMARA MUNICIPAL DE ILHA GRANDE, Estado do Piauí, no uso de suas atribuições legais, Faz saber que os Vereadores aprovaram e promulga a seguinte
 

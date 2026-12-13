@@ -21,7 +21,7 @@ Correlações: · Revoga os artigos 26 a 34 da Resolução no 20/86 (revogada pe
 
 Define os critérios de balneabilidade em águas brasileiras.
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pela Lei no 6938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990, e tendo em vista o disposto na Resolução CO- NAMA no 20, de 18 de junho de 198659 e em seu Regimento Interno, e Considerando que a saúde e o bem-estar humano podem ser afetados pelas condições de balneabilidade; Considerando ser a classificação das águas doces, salobras e salinas essencial à defesa dos níveis de qualidade, avaliados por parâmetros e indicadores específicos, de modo a assegurar as condições de balneabilidade; Considerando a necessidade de serem criados instrumentos para avaliar a evolução da qualidade das águas, em relação aos níveis estabelecidos para a balneabilidade, de forma a assegurar as condições necessárias à recreação de contato primário; Considerando que a Política Nacional do Meio Ambiente, a Política Nacional de Re- cursos Hídricos e o Plano Nacional de Gerenciamento Costeiro (PNGC) recomendam a adoção de sistemáticas de avaliação da qualidade ambiental das águas, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pela Lei no 6938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990, e tendo em vista o disposto na Resolução CONAMA no 20, de 18 de junho de 198659 e em seu Regimento Interno, e Considerando que a saúde e o bem-estar humano podem ser afetados pelas condições de balneabilidade; Considerando ser a classificação das águas doces, salobras e salinas essencial à defesa dos níveis de qualidade, avaliados por parâmetros e indicadores específicos, de modo a assegurar as condições de balneabilidade; Considerando a necessidade de serem criados instrumentos para avaliar a evolução da qualidade das águas, em relação aos níveis estabelecidos para a balneabilidade, de forma a assegurar as condições necessárias à recreação de contato primário; Considerando que a Política Nacional do Meio Ambiente, a Política Nacional de Recursos Hídricos e o Plano Nacional de Gerenciamento Costeiro (PNGC) recomendam a adoção de sistemáticas de avaliação da qualidade ambiental das águas, resolve:
 
 **Art. 1o** Para efeito desta Resolução são adotadas as seguintes definições:
 
@@ -31,21 +31,21 @@ b) águas salobras: águas com salinidade compreendida entre 0,50%o e 30%o;
 
 c) águas salinas: águas com salinidade igual ou superior a 30%o;
 
-d) coliformes fecais (termotolerantes): bactérias pertencentes ao grupo dos colifor- mes totais caracterizadas pela presença da enzima ß-galactosidade e pela capacidade de fermentar a lactose com produção de gás em 24 horas à temperatura de 44-45°C em meios contendo sais biliares ou outros agentes tenso-ativos com propriedades inibidoras semelhantes. Além de presentes em fezes humanas e de animais podem, também, ser encontradas em solos, plantas ou quaisquer efluentes contendo matéria orgânica;
+d) coliformes fecais (termotolerantes): bactérias pertencentes ao grupo dos coliformes totais caracterizadas pela presença da enzima ß-galactosidade e pela capacidade de fermentar a lactose com produção de gás em 24 horas à temperatura de 44-45°C em meios contendo sais biliares ou outros agentes tenso-ativos com propriedades inibidoras semelhantes. Além de presentes em fezes humanas e de animais podem, também, ser encontradas em solos, plantas ou quaisquer efluentes contendo matéria orgânica;
 
-e) Escherichia coli: bactéria pertencente à família Enterobacteriaceae, caracterizada pela presença das enzimas ß-galactosidade e ß-glicuronidase. Cresce em meio comple- xo a 44-45°C, fermenta lactose e manitol com produção de ácido e gás e produz indol a partir do aminoácido triptofano. A Escherichia coli é abundante em fezes humanas e de animais, tendo, somente, sido encontrada em esgotos, efluentes, águas naturais e solos que tenham recebido contaminação fecal recente; f ) Enterococos: bactérias do grupo dos estreptococos fecais, pertencentes ao gênero Enterococcus (previamente considerado estreptococos do grupo D), o qual se caracteriza pela alta tolerância às condições adversas de crescimento, tais como: capacidade de cres- cer na presença de 6,5% de cloreto de sódio, a pH 9,6 e nas temperaturas de 10° e 45°C. A maioria das espécies dos Enterococcus são de origem fecal humana, embora possam ser isolados de fezes de animais;
+e) Escherichia coli: bactéria pertencente à família Enterobacteriaceae, caracterizada pela presença das enzimas ß-galactosidade e ß-glicuronidase. Cresce em meio complexo a 44-45°C, fermenta lactose e manitol com produção de ácido e gás e produz indol a partir do aminoácido triptofano. A Escherichia coli é abundante em fezes humanas e de animais, tendo, somente, sido encontrada em esgotos, efluentes, águas naturais e solos que tenham recebido contaminação fecal recente; f ) Enterococos: bactérias do grupo dos estreptococos fecais, pertencentes ao gênero Enterococcus (previamente considerado estreptococos do grupo D), o qual se caracteriza pela alta tolerância às condições adversas de crescimento, tais como: capacidade de crescer na presença de 6,5% de cloreto de sódio, a pH 9,6 e nas temperaturas de 10° e 45°C. A maioria das espécies dos Enterococcus são de origem fecal humana, embora possam ser isolados de fezes de animais;
 
 g) floração: proliferação excessiva de microorganismos aquáticos, principalmente algas, com predominância de uma espécie, decorrente do aparecimento de condições ambientais favoráveis, podendo causar mudança na coloração da água e/ou formação de uma camada espessa na superfície;
 
 h) isóbata: linha que une pontos de igual profundidade;
 
-i) recreação de contato primário: quando existir o contato direto do usuário com os cor- pos de água como, por exemplo, as atividades de natação, esqui aquático e mergulho.
+i) recreação de contato primário: quando existir o contato direto do usuário com os corpos de água como, por exemplo, as atividades de natação, esqui aquático e mergulho.
 
 59 Resolução revogada pela Resolução nº 357/05
 
 **Art. 2o** As águas doces, salobras e salinas destinadas à balneabilidade (recreação de contato primário) terão sua condição avaliada nas categorias própria e imprópria.
 
-§ 1o As águas consideradas próprias poderão ser subdivididas nas seguintes catego- rias:
+§ 1o As águas consideradas próprias poderão ser subdivididas nas seguintes categorias:
 
 a) Excelente: quando em 80% ou mais de um conjunto de amostras obtidas em cada uma das cinco semanas anteriores, colhidas no mesmo local, houver, no máximo, 250 coliformes fecais (termotolerantes) ou 200 Escherichia coli ou 25 enterococos por l00 mililitros;
 
@@ -75,11 +75,11 @@ g) outros fatores que contra-indiquem, temporária ou permanentemente, o exercí
 
 **Art. 3o** Os trechos das praias e dos balneários serão interditados se o órgão de controle ambiental, em quaisquer das suas instâncias (municipal, estadual ou federal), constatar que a má qualidade das águas de recreação de contato primário justifica a medida60.
 
-§ 1o Consideram-se61 como passíveis de interdição os trechos em que ocorram aci- dentes de médio e grande porte, tais como: derramamento de óleo e extravasamento de esgoto, a ocorrência de toxicidade ou formação de nata decorrente de floração de algas ou outros organismos e, no caso de águas doces, a presença de moluscos transmissores potenciais de esquistossomose e outras doenças de veiculação hídrica.
+§ 1o Consideram-se61 como passíveis de interdição os trechos em que ocorram acidentes de médio e grande porte, tais como: derramamento de óleo e extravasamento de esgoto, a ocorrência de toxicidade ou formação de nata decorrente de floração de algas ou outros organismos e, no caso de águas doces, a presença de moluscos transmissores potenciais de esquistossomose e outras doenças de veiculação hídrica.
 
-§ 2o A interdição e a sinalização, por qualquer um dos motivos mencionados no caput e no § 1o deste artigo, devem ser efetivadas, pelo órgão de controle ambiental compe- tente.
+§ 2o A interdição e a sinalização, por qualquer um dos motivos mencionados no caput e no § 1o deste artigo, devem ser efetivadas, pelo órgão de controle ambiental competente.
 
-**Art. 4o** Quando a deterioração da qualidade das praias ou balneários ficar caracterizada como decorrência da lavagem de vias públicas pelas águas da chuva, ou em conseqü- ência de outra causa qualquer, essa circunstância deverá ser mencionada no boletim de
+**Art. 4o** Quando a deterioração da qualidade das praias ou balneários ficar caracterizada como decorrência da lavagem de vias públicas pelas águas da chuva, ou em conseqüência de outra causa qualquer, essa circunstância deverá ser mencionada no boletim de
 
 60 Retificado no DOU nº 164-E, de 27 de agosto de 2001, pág. 172. 61 Retificado no DOU nº 164-E, de 27 de agosto de 2001, pág. 172.
 
@@ -95,11 +95,11 @@ condição das praias e balneários, assim como qualquer outra que o órgão de 
 
 **Art. 8o** Recomenda-se aos órgãos ambientais a avaliação das condições parasitológicas e microbiológicas da areia, para futuras padronizações.
 
-**Art. 9o** Aos órgãos de controle ambiental compete a aplicação desta Resolução, ca- bendo-lhes a divulgação das condições de balneabilidade das praias e dos balneários e a fiscalização para o cumprimento da legislação pertinente.
+**Art. 9o** Aos órgãos de controle ambiental compete a aplicação desta Resolução, cabendo-lhes a divulgação das condições de balneabilidade das praias e dos balneários e a fiscalização para o cumprimento da legislação pertinente.
 
 **Art. 10.** Na ausência ou omissão do órgão de controle ambiental, o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis-IBAMA atuará, diretamente, em caráter supletivo.
 
-**Art. 11.** Os órgãos de controle ambiental manterão o IBAMA informado sobre as con- dições de balneabilidade dos corpos de água.
+**Art. 11.** Os órgãos de controle ambiental manterão o IBAMA informado sobre as condições de balneabilidade dos corpos de água.
 
 **Art. 12.** A União, os Estados, o Distrito Federal e os Municípios articular-se-ão entre si e com a sociedade, para definir e implementar as ações decorrentes desta Resolução.
 

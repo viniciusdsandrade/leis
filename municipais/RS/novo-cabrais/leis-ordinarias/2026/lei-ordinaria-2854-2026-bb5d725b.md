@@ -29,7 +29,7 @@ www.diariomunicipal.com.br/famurs
 101
 
 Rio Grande do Sul , 23 de Janeiro de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Sul •
-Lei Orgânica do Municí-pio de Novo Cabrais, faz saber que a Câmara
+Lei Orgânica do Município de Novo Cabrais, faz saber que a Câmara
 Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 
 ANO XVII | Nº 4253

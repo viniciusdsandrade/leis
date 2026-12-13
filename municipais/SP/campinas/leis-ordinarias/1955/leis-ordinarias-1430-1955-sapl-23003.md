@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 4416 , PLO 113
 fonte: "https://sapl.campinas.sp.leg.br/norma/23003"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1955/23003/23003_texto_integral.pdf"
 sha256_fonte: "95de2a7bbbaf1ef3b9e5dfc513d6029e9d223a2788280b230b3b5740df00ff36"
-sha256_texto: "601c4d2309f682ee8a5a1842cafb39967c1f071c7cc7f0d350c0dc76e9d194f6"
+sha256_texto: "569acc15c9bb470093fe76b4f25883a8b88d2bce0d3965c2c025c53548e3f725"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,6 +27,6 @@ a) - As ruas compreendidas nas letras de "a" a "c" do artigo 9°. da Lei nº. 64
 
 b) - Os trechos de ruas em que o total da área atualmente ocupada, nas duas faces, para fins comerciais e industriais seja maior que a residencial;
 
-c) - As ruas cuja área construída seja menor que a área vaga destinada a construção. Artigo 2º. - Aos estabelecimentos referidos, localizados em desacordo com a presente Lei, só será permitido o funcionamento fora de horário habitual, quando ocorrer deficiências de energia elétrica ou outra circunstância de caráter geral que a isso obrigue, ficando sustadas e sem efeito as licenças para esse fim e alvarás para construções, não iniciadas, restituindo-se as importâncias cobradas a esses títulos. Artigo 3º. - Esta Lei entrará em vigor na data de sua publicação, revogadas as dis- posições em contrário.
+c) - As ruas cuja área construída seja menor que a área vaga destinada a construção. Artigo 2º. - Aos estabelecimentos referidos, localizados em desacordo com a presente Lei, só será permitido o funcionamento fora de horário habitual, quando ocorrer deficiências de energia elétrica ou outra circunstância de caráter geral que a isso obrigue, ficando sustadas e sem efeito as licenças para esse fim e alvarás para construções, não iniciadas, restituindo-se as importâncias cobradas a esses títulos. Artigo 3º. - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 23 de dezembro de 1955 A. MENDONÇA DE BARROS Prefeito Municipal Publicada no Departamento do Expediente da Prefeitura Municipal, em 23 de dezembro de 1955. O Diretor ADMAR MA IA

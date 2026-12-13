@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142920
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142920/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142920"
-sha256_texto: "2217eff0d3b5973b6029ad88e5b501bcd2a507b921419ea5bddc3ef7cb6300bf"
+sha256_texto: "b3e448b7ff12ae1e95ac0da53d614578d13cd530fc9e5aa7268e118f0ea423ee"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 13, de 19 de fevereiro de 2025
@@ -57,7 +57,7 @@ consulta, limitando-se, tão somente, a apresentar a interpretação que a Secre
 
 **Art. 50.** São tributáveis os resultados positivos provenientes da atividade rural exercida pelas pessoas físicas, apurados conforme o disposto nesta Seção (Lei nº 9.250, de 1995, art. 9º). ....................................................................................................................................
 
-**Art. 56.** Considera-se resultado da atividade rural a diferença entre o valor da receita bruta recebida e o das despesas de custeio e de investimentos pagos no ano- calendário, correspondentes a todos os imóveis da pessoa física, independentemente de localização (Lei nº 8.023, de 1990, art. 4º).
+**Art. 56.** Considera-se resultado da atividade rural a diferença entre o valor da receita bruta recebida e o das despesas de custeio e de investimentos pagos no ano-calendário, correspondentes a todos os imóveis da pessoa física, independentemente de localização (Lei nº 8.023, de 1990, art. 4º).
 
 11. A seu turno, o art. 53 do RIR/2018 determina a escrituração do livro caixa para apuração do resultado e dispõe sobre a comprovação das receitas e despesas (sublinhou-se):
 

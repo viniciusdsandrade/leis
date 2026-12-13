@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/19304"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1975/19304/19304_texto_integral.pdf"
 sha256_fonte: "7b73f1722583a37a5d8abd9dfc849cbb8cfa36749b4b852a26501ef0e18f97c1"
-sha256_texto: "6df930eeded1e515e2339fd04662117ae1d188ab24161a2238d0a62eceda8612"
+sha256_texto: "f531d4df8b438a340def8212d7fe0da0418dea334df009bd6721015f66e53f1f"
 baixado_em: "2026-10-30"
 ---
 
@@ -47,7 +47,7 @@ Artigo. 4º — O Gabinete do Diretor Geral é o órgão incumbido de prestar as
 
 solicitação de providências diversas.
 
-**Artigo 5º** — A Sub Diretoria Geral, órgão subordinado direta-mente à Diretoria Geral é o encarregado de centralizar a execução das atividades relacionadas com o expediente legislativo e administrativo da Câmara Municipal, e de auxiliar o Diretor Geral nas suas atribuições de supervisão e controle, mantendo-o permanentemente informado sobre a situação e o andamento dos trabalhos.
+**Artigo 5º** — A Sub Diretoria Geral, órgão subordinado diretamente à Diretoria Geral é o encarregado de centralizar a execução das atividades relacionadas com o expediente legislativo e administrativo da Câmara Municipal, e de auxiliar o Diretor Geral nas suas atribuições de supervisão e controle, mantendo-o permanentemente informado sobre a situação e o andamento dos trabalhos.
 
 **Artigo 6º** — A Procuradoria e Consultoria, órgão subordinado a Sub Diretoria Geral, é o incumbido de prestar assistência à Mesa da Câmara, à Presidência, ao Plenário e à Secretaria em assuntos de natureza jurídica e administrativa, bem como representar por designação da Presidência, a Câmara em Juízo e fora dele, requerendo nas causas em que ela for autora, ré, interveniente, ou, por qualquer outra forma, interessada.
 

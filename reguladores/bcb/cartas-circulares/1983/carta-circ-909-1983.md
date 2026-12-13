@@ -25,7 +25,7 @@ Comunicamos que foram fixados valores básicos de custeio para diversos produtos
 
 2. Fica vedada a concessão de crédito para custeio de lavoura de algodão em áreas de incidência de praga conhecida como ―bicudo do algodoeiro‖, conforme Portaria nº 121, de 13.05.83, do Ministério da Agricultura, publicada no D.O.U. de 17.05.83.
 
-3. O crédito para lavoura de guarani, castanha-do-brasil e menta deve subordinar- se aos critérios do MCR 9-2.
+3. O crédito para lavoura de guarani, castanha-do-brasil e menta deve subordinar-se aos critérios do MCR 9-2.
 
 Brasília (DF); 22 de julho de 1983.
 

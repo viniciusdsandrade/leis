@@ -19,7 +19,7 @@ LEI NO 25 DE 21 DE DEZEMBRO DE 1992.
 
 O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a Assembléia Legislativa do Estado aprovou e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica concedido crédito fiscal presumido do ICMS às mercadorias adquiridas em outras Unidades da Federação, por contribuintes localizados nas Áreas de Livre Comércio de Bonfim e Pa- caraima.
+**Art. 10** - Fica concedido crédito fiscal presumido do ICMS às mercadorias adquiridas em outras Unidades da Federação, por contribuintes localizados nas Áreas de Livre Comércio de Bonfim e Pacaraima.
 
 § 1Q - 0 crédito presumido de que trata este artigo será igual ao valor obtido pela aplicação da alíquota interestadual ca bível sobre o valor efetivamente pago pela mercadoria.
 

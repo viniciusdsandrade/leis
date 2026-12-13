@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 1481, DE 8 DE JUNHO DE 2005. Autoriza o Poder Executivo a abrir crédito suple- mentar até o montante de R$ 5.570.200,00, em favor da Coordenadoria Geral de Apoio à Governadoria - CGAG.
+LEI N° 1481, DE 8 DE JUNHO DE 2005. Autoriza o Poder Executivo a abrir crédito suplementar até o montante de R$ 5.570.200,00, em favor da Coordenadoria Geral de Apoio à Governadoria - CGAG.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito suplementar para o atendimento de despe- sas correntes e de capital, no presente exercício, até o montante de R$ 5.570.200,00 (cinco milhões, qui- nhentos e setenta mil e duzentos reais), em favor da Coordenadoria Geral de Apoio à Governadoria - CGAG, conforme disposto no Anexo I desta Lei.
+**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito suplementar para o atendimento de despesas correntes e de capital, no presente exercício, até o montante de R$ 5.570.200,00 (cinco milhões, quinhentos e setenta mil e duzentos reais), em favor da Coordenadoria Geral de Apoio à Governadoria - CGAG, conforme disposto no Anexo I desta Lei.
 
 **Art. 2°.** Os recursos necessários à execução do disposto no artigo anterior decorrerão de anulação parcial da dotação orçamentária indicada no Anexo II desta Lei, no montante especificado.
 

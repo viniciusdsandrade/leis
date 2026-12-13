@@ -17,11 +17,11 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 s. 689 , de 21 de dezembro de 19 92
 
-Denomina de Professora TEREZINHA LEAL, a Escola Estadual de 10 Grau do Mari- nho, no Município de Boqueirão, e dá outras providências .
+Denomina de Professora TEREZINHA LEAL, a Escola Estadual de 10 Grau do Marinho, no Município de Boqueirão, e dá outras providências .
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lo - Fica denominada de PROFESSORA TEREZINHA LE AL, a Escola Estadual de lo Grau do Marinho, no Município de Bo- queirão.
+Art. lo - Fica denominada de PROFESSORA TEREZINHA LE AL, a Escola Estadual de lo Grau do Marinho, no Município de Boqueirão.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
 

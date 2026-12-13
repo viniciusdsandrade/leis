@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.mandaguacu.pr.leg.br/norma/157"
 fonte_texto: "https://sapl.mandaguacu.pr.leg.br/media/sapl/public/normajuridica/2024/157/emenda_a_lei_organica_no_011-24.pdf"
 sha256_fonte: "d439fdb37624b132ec80c4c929f89439102f196870b314f7e097d52ce3d13161"
-sha256_texto: "3005811652af552205c4adbd3be3c4ad5f10bb8175f71cc178dc216f822da9c4"
+sha256_texto: "b5e259071e181e7023ac1df6aad17fa81bc8f811c73b0533a4bddb8e8e79caed"
 baixado_em: "2026-10-15"
 ---
 
@@ -143,7 +143,7 @@ VII - projetos de iniciativa do Executivo Municipal em curso na Câmara, para pe
 
 RUA BERNARDINO BOGO, 100 - CONDOMÍNIO GALERIA ITÁLIA - SL 08 CEP 87160-000
 
-www.mandaguacu.pr.leg.br contato@mandaguacu.pr.leg.br conveniencia de lhes dar prosseguimento, acelerar seu andamento ou retirá- los de pauta;
+www.mandaguacu.pr.leg.br contato@mandaguacu.pr.leg.br conveniencia de lhes dar prosseguimento, acelerar seu andamento ou retirá-los de pauta;
 
 VIII - os bens e patrimônios, que devem trazer relação atualizada dos bens patrimoniais e o levantamento dos bens de consumo existentes no almoxarifado;
 

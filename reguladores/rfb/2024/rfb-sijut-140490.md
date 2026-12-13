@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140490
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140490/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140490"
-sha256_texto: "0f77f8f2314992655a65622fe117a36c7b497d1bc86d034d84b7e1e2de71bc0b"
+sha256_texto: "afa6f2ea86720c033b345212213f4d3498001b40547a968a3687aa6434045553"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Disit/SRRF10 nº 10008, de 13 de setembro de 2024
@@ -111,7 +111,7 @@ c) art. 719: pagamentos a cooperativas de trabalho, associações de profissiona
 
 d) art. 723: prestação de serviços de assessoria creditícia, mercadológica, gestão de crédito, seleção e riscos, administração de contas a pagar e a receber – alíquota de 1,5% (um e meio por cento). 23. Por sua vez, o art. 64 da Lei nº 9.430, de 1996, considerando a decisão do STF já referida, estabelece a incidência do Imposto sobre a Renda na fonte nos pagamentos efetuados especificamente pelos Estados, pelo Distrito Federal e pelos Municípios e suas autarquias e fundações a pessoas jurídicas – pelo fornecimento de bens ou pela prestação de serviços.
 
-24. Consabidamente, adota-se no sistema jurídico brasileiro o princípio da especialidade, segundo o qual a norma especial prevalece sobre a norma geral, o que leva à conclusão de que, no presente caso – e nas outras hipóteses de incidência na fonte precedentemente arroladas –, aplica- se o art. 64 da Lei nº 9.430, de 1996, em vez do art. 714 do RIR/2018. A esse respeito, assim dispõe o art. 2º, § 1º da Instrução Normativa RFB nº 1.234, de 2012:
+24. Consabidamente, adota-se no sistema jurídico brasileiro o princípio da especialidade, segundo o qual a norma especial prevalece sobre a norma geral, o que leva à conclusão de que, no presente caso – e nas outras hipóteses de incidência na fonte precedentemente arroladas –, aplica-se o art. 64 da Lei nº 9.430, de 1996, em vez do art. 714 do RIR/2018. A esse respeito, assim dispõe o art. 2º, § 1º da Instrução Normativa RFB nº 1.234, de 2012:
 
 **Art. 2º** Os órgãos e entidades a que se refere o art. 1º ficam obrigados a efetuar a retenção, na fonte, do imposto sobre a renda, da Contribuição Social sobre o Lucro Líquido (CSLL), da Contribuição para o Financiamento da Seguridade Social (Cofins) e da Contribuição para o PIS/Pasep incidentes sobre os pagamentos que efetuarem a pessoas jurídicas pelo fornecimento de bens ou prestação de serviços em geral, inclusive obras de construção civil. (Redação dada pela Instrução Normativa RFB nº 2.145, de 26 de junho de 2023.)
 

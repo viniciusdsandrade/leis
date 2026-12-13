@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MESA DA CAMARA
 fonte: "https://sapl.campinas.sp.leg.br/norma/7490"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2004/7490/7490_texto_integral.pdf"
 sha256_fonte: "63c264a62257ffea4c8b605e0b60158ac28e441c142de61696cbae17ebcd679a"
-sha256_texto: "66350cb824b8b72353f2ebe60b8bd21b2c0ea069e30045cf13e9f79e815734f4"
+sha256_texto: "33555f3ebbae205200bd3299165122c5ed47d8cd8baa6fd3f52856af5f2082c6"
 baixado_em: "2026-10-30"
 ---
 
@@ -315,7 +315,7 @@ XIV - Dar conhecimento ao Plenário de despacho arquivando projeto que recebeu p
 
 **§ 3º** Competirá, ainda, ao 1º vice-presidente, desempenhar as atribuições do presidente, quando este lhe transmitir o exercício do cargo por estar licenciado.
 
-**§ 4º** Na falta ou impedimento do 1º vice-presidente, substitui-lo-á o 2º vice- presidente.
+**§ 4º** Na falta ou impedimento do 1º vice-presidente, substitui-lo-á o 2º vice-presidente.
 
 ##### Seção VI Dos secretários
 
@@ -467,7 +467,7 @@ III - Desincumbir-se de outras atribuições que lhe confere este regimento;
 
 **§ 3º** Apresentar projetos de decreto legislativo suspendendo efeitos de norma considerada inconstitucional por decisão trânsita do Superior Tribunal de Justiça do Estado.
 
-**§ 4º** Apresentar, após transcorrido o prazo previsto neste regimento, os projetos de lei fixando verba de representação do prefeito e do vice- prefeito, a remuneração dos vereadores e verba de representação do presidente, até o último dia útil de agosto do ano em que se findar a legislatura.
+**§ 4º** Apresentar, após transcorrido o prazo previsto neste regimento, os projetos de lei fixando verba de representação do prefeito e do vice-prefeito, a remuneração dos vereadores e verba de representação do presidente, até o último dia útil de agosto do ano em que se findar a legislatura.
 
 **§ 5º** E terminativo o parecer da Comissão de Constituição, Legalidade e Redação — embasado em manifestação da Consultoria Jurídica - sobre a admissibilidade das proposições quanto à constitucionalidade, juridicidade e legalidade, cabendo recurso ao Plenário, interposto por um terço dos vereadores. Assinado, inclusive, pelo autor, no prazo de cinco dias da data do despacho de arquivamento.
 
@@ -1093,7 +1093,7 @@ c) usar da palavra, por três minutos, para encaminhar votação e transmitir o 
 
 ##### Seção I Da divisão
 
-**Art. 101.** As reuniões ordinárias da Câmara serão realizadas às segundas e quartas- feiras e terão duração de quatro horas, com início às 18h00, e constarão de:
+**Art. 101.** As reuniões ordinárias da Câmara serão realizadas às segundas e quartas-feiras e terão duração de quatro horas, com início às 18h00, e constarão de:
 
 I - Pequeno expediente;
 
@@ -1255,7 +1255,7 @@ V - A nenhum vereador será permitido o uso da palavra sem que a tenha requerido
 
 o presidente autorizado;
 
-VI - Se o vereador pretender falar sem que lhe haja sido dada a palavra, ou permanecer na tribuna anti-regimentalmente, o presidente adverti-lo-á, convidando- o a sentar-se;
+VI - Se o vereador pretender falar sem que lhe haja sido dada a palavra, ou permanecer na tribuna anti-regimentalmente, o presidente adverti-lo-á, convidando-o a sentar-se;
 
 VII - Se, apesar da advertência e do convite, o vereador insistir em falar, o presidente dará o seu discurso por terminado;
 
@@ -1281,7 +1281,7 @@ III - Em parte do Pequeno Expediente, conforme requerimento aprovado em Plenári
 
 **§ 1º** Quando da suspensão da reunião, nos casos previstos nos incisos [e II deste artigo, a contagem do tempo do orador que estiver na tribuna será interrompida, sendo compensada após seu reinício.
 
-**§ 2º** O tempo de duração do Pequeno Expediente reservado para recebimento de autoridades ou realização de outro evento, conforme requerimento aprovado, poderá ser prorrogado, mediante requerimento verbal aprovado pelo Plenário, descontando- se do tempo do Grande Expediente o período utilizado na prorrogação.
+**§ 2º** O tempo de duração do Pequeno Expediente reservado para recebimento de autoridades ou realização de outro evento, conforme requerimento aprovado, poderá ser prorrogado, mediante requerimento verbal aprovado pelo Plenário, descontando-se do tempo do Grande Expediente o período utilizado na prorrogação.
 
 ##### Seção VIII Da ata
 
@@ -2101,7 +2101,7 @@ emendas aditivas nesse sentido.
 
 **§ 2º** Excepcionalmente, o presidente da Câmara poderá, atendendo a requerimento devidamente aprovado, fazer entrega de honrarias no expediente de reunião ordinária.
 
-**§ 3º** Estando presente algum chefe de Executivo, de qualquer esfera, poderá ser- lhe concedida a palavra.
+**§ 3º** Estando presente algum chefe de Executivo, de qualquer esfera, poderá ser-lhe concedida a palavra.
 
 **Art. 214.** Além dos títulos de Cidadão Campineiro e Cidadão Emérito, a Câmara Municipal concederá outras honrarias, estabelecidas em resolução própria.
 
@@ -2341,7 +2341,7 @@ III - requerer ou promover diligências e investigações, quando cabíveis.
 
 **Art. 245.** Toda iniciativa provocada ou implementada pela Ouvidoria da Câmara Municipal de Campinas será de domínio público, salvo os casos estabelecidos em Lei.
 
-**Art. 246.** As petições, reclamações, representações ou queixas apresentadas por pessoas físicas ou jurídicas contra atos ou omissões dos funcionários ou parlamentares, serão recebidas e examinadas pela Ouvidoria, que poderá repassá- las, caso assim entenda, às Comissões ou à Mesa, conforme o caso, desde que:
+**Art. 246.** As petições, reclamações, representações ou queixas apresentadas por pessoas físicas ou jurídicas contra atos ou omissões dos funcionários ou parlamentares, serão recebidas e examinadas pela Ouvidoria, que poderá repassá-las, caso assim entenda, às Comissões ou à Mesa, conforme o caso, desde que:
 
 I - encaminhadas por escrito ou por meio eletrônico, devidamente identificadas, ou por telefone, com identificação do autor;
 

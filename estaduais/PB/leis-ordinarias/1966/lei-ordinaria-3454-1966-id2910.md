@@ -35,13 +35,13 @@ III - a transmissão da propriedade de mercadoria, quando esta não transitar pe
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 311\_ 12 1 1266 Rep. ens 1 1.67
 
--2 - autor da encomenda a mercadoria que, pelo estabelecimento executor da in- dustrialização, fôr remetida diretamente a terceiros adquirentes ou a estabe- lecimento diferente daquele que a tiver mandado industrializar.
+-2 - autor da encomenda a mercadoria que, pelo estabelecimento executor da industrialização, fôr remetida diretamente a terceiros adquirentes ou a estabelecimento diferente daquele que a tiver mandado industrializar.
 
 **§ 30** - Para efeito desta lei, considera-se mercadoria qualquer bém móvel corpóreo, novo ou usado, inclusive comoventes.
 
 **Art. 28** - Não constitui fato gerador a saída:
 
-I - de mercadoria remetida a outro estabelecimento do mes mo contribuinte ou de terceiro, dentro do Estado, para fias de industrializa- ção, desde que o produto final tenha de retomar ao estabelecimento de origem no prazo e na forma estabelcidos no regulamento;
+I - de mercadoria remetida a outro estabelecimento do mes mo contribuinte ou de terceiro, dentro do Estado, para fias de industrialização, desde que o produto final tenha de retomar ao estabelecimento de origem no prazo e na forma estabelcidos no regulamento;
 
 II - de mercadoria destinada a amazém geral, dentro do ES tado;
 
@@ -55,9 +55,9 @@ b) da devolução do produto de que trata a alínea anterior ao estabelecimento 
 
 **Art. 30** - considera-se local da operação aquêle em que se encontrar a mercadoria no momento da ocorrência do fato gerador.
 
-**§ 19** - Nos casos de que trata o § 10 do art. 1°, conside- ra-se local da operação e do estabelecimento alienante.
+**§ 19** - Nos casos de que trata o § 10 do art. 1°, considera-se local da operação e do estabelecimento alienante.
 
-**§ 20** - Quando a mercadoria estiver depositada em armazém geral do Estado, o fato gerador considera-se ocorrido no lugar do estabeleci- mento remetente:
+**§ 20** - Quando a mercadoria estiver depositada em armazém geral do Estado, o fato gerador considera-se ocorrido no lugar do estabelecimento remetente:
 
 I - no momento da saída da mercadoria do armazém, salvo
 
@@ -77,9 +77,9 @@ III - a saída de produtos típicos do artesanato regional da residência de art
 
 IV - a saída de produtos confeccionados em casas residenciais sem utilização de tratalho assalariado, por encomenda direta do consumidor ou usuário;
 
-V - a saída de obra de arte, decorrente de operação efetua- da diretamente pelo autor;
+V - a saída de obra de arte, decorrente de operação efetuada diretamente pelo autor;
 
-VI - a saída de jornais, revistas, períodicos e livros, ex- cluídos os livros em branco ou para escrituração;
+VI - a saída de jornais, revistas, períodicos e livros, excluídos os livros em branco ou para escrituração;
 
 VII - a saída de vasilhames vazios em devolução ao estabeleci mento de origem, desde que não tenham constituído objeto de venda; VITI - a saída de amostras gratis, de diminuto oi nenhum valor comercial, em quantidade estritamente necessária para dar a conhecer sua natu reza, espécie e qualidade, observadas as disposições regulamentares.
 
@@ -101,7 +101,7 @@ I - o preço da mercadoria, inclusive despesas acessórias debitadas ao destinat
 
 II - 50% (cinquenta por cento) do valor da operação, no caso de fornecimento de mercadoria simultâneamente com a prestação de servi ços a usuários ou consumidores finais, caracterizável como atividade mista, na forma do $ 20 do art. 71 do Código Tributário Nacional;
 
-III - o preço ou valor da mercadoria, no pôrto de embarque ou no local da saída do território nacional, no caso de saída para o exte- rior;
+III - o preço ou valor da mercadoria, no pôrto de embarque ou no local da saída do território nacional, no caso de saída para o exterior;
 
 IV - o valor da industrialização, no caso de retôrno de mercadorias previsto no inciso I, do art. 20;
 
@@ -111,7 +111,7 @@ V - nos demais casos, o preço vigente para a mercadoria similar, no mercado ata
 
 - 5 - e incertos.
 
-**Art. 70** - O montante de impôsto sôbre produtos industria- lizados, de competência da União, são integra a base de cálculo definida no artigo anterior:
+**Art. 70** - O montante de impôsto sôbre produtos industrializados, de competência da União, são integra a base de cálculo definida no artigo anterior:
 
 I - quando a operação constitua fato gerador de: ambos os tributos; II . no caso previsto no art. 53, $ 10, inciso II, do Códi go Tributário Nacional.
 
@@ -121,13 +121,13 @@ I - o preço de venda no varejo, excluído o impôsto sôbre produtos industrial
 
 II - o preço de venda no varejo, no caso de mercadorias que tenham preços de venda fixados pelo fabricante ou através de medidas de contrôle eronâmico ou social;
 
-III - o preço de venda do industrial ou comerciante ataca - dista, acrescido de 30%, incluindo-se para efeito do cálculo, o impôsto sô- bre produtos industrializados, se incidente na operação.
+III - o preço de venda do industrial ou comerciante ataca - dista, acrescido de 30%, incluindo-se para efeito do cálculo, o impôsto sôbre produtos industrializados, se incidente na operação.
 
-**Parágrafo único** - As notas fiscais, para os efeitos deste artigo, consignarão, destacadamente, o valor tributável da operação do indus- trial ou comerciante atacadista e o da operação do contribuinte substituído.
+**Parágrafo único** - As notas fiscais, para os efeitos deste artigo, consignarão, destacadamente, o valor tributável da operação do industrial ou comerciante atacadista e o da operação do contribuinte substituído.
 
 **Art. 99** - O impôsto poderá ser calculado sôbre o valor es timado da venda do contribuinte quando:
 
-I - o estabelecimento realizar operações tributáveis em valor total mensal inferior a 10 vêzes o maior salário mínimo em vigor no Es- tado:
+I - o estabelecimento realizar operações tributáveis em valor total mensal inferior a 10 vêzes o maior salário mínimo em vigor no Estado:
 
 II - pela natureza das operações, pelo, valor das vendas, pe las quantidades vendidas ou pelas condições em que se realize o negócio, seja impraticável a emissão de Nota Fiscal;
 
@@ -143,13 +143,13 @@ II - o valor médio das mercadorias adquiridas para o empre go ou revenda, no pe
 
 III - a média das despesas fixas no período anterior;
 
-IV - o lucro estimado, calculado sôbre os valôres constan- tes dos incisos II e III.
+IV - o lucro estimado, calculado sôbre os valôres constantes dos incisos II e III.
 
-**§ 29** - O valor estimado das vendas constará de ato da au- toridade fiscal, para períocos determinados e servirá como limite mínimo de tributação ou como base definitva para o período, conforme esteja o contribu- inte obrigado ou dispensado da escrita fiscal.
+**§ 29** - O valor estimado das vendas constará de ato da autoridade fiscal, para períocos determinados e servirá como limite mínimo de tributação ou como base definitva para o período, conforme esteja o contribuinte obrigado ou dispensado da escrita fiscal.
 
 #### CAPÍTULO IV Do Recolhimento do Impôsto
 
-**Art. 10** - O impôsto será recohido por quia ao órgão arre- cadador da jurisdição do contribuinte, na forma que dispuser o regulamento.
+**Art. 10** - O impôsto será recohido por quia ao órgão arrecadador da jurisdição do contribuinte, na forma que dispuser o regulamento.
 
 **Art. 11** - A importância a recolher será o resultante do cálculo do impôsto incidente sôbre as operações de cada quinzena, abatidos os seguintes valôres:
 
@@ -159,13 +159,13 @@ II - impôsto relativo às matérias primas, produtos interme diários e embalag
 
 **§ 19** - Salvo nas vendas efetuadas pelos estabelecimentos comerciais varejistas, podera ser deduzido o impôsto relativo às mercadorias devolvidas, obedecidas as normas de contrôle fixadas no regulamento. $ 20 - Não será permitida a dedução de impôsto não desta-
 
-- 7 - cado na nota-fiscal ou calculado em desacôrdo com as normas desta lei e do có- digo Tributário Nacional.
+- 7 - cado na nota-fiscal ou calculado em desacôrdo com as normas desta lei e do código Tributário Nacional.
 
 **§ 39** - Ocorrendo saldo credor em um período, será \_ēle transferido para o período seguinte.
 
 **Art. 12** - Nos casos previstos no regulamento, o sistema a que se refere o artigo anterior poderá ser substituído pela dedução, em cada operação, do impôsto comprovadamente pago na operação anterior, relativamente a mesma mercadoria.
 
-**Art. 13** - O recolhimento do impôsto será efetuado na quin- zena subsequente à em que ocorrer o fato gerador, ressalvado o disposto no Ca- pitulo IX. $ 19 - quando a fixação do preço ou a apuraça do valor da mercadoria depender de fatos posteriores à respectiva saída, o impôsto será calculado e recolhido sôbre o valor da cotação do dia ou, na sua falta, o esti mado pelo Estado, sem prejuízo do recolhimento da diferença na quinzena em que fôr apurado o valor real da operação.
+**Art. 13** - O recolhimento do impôsto será efetuado na quinzena subsequente à em que ocorrer o fato gerador, ressalvado o disposto no Capitulo IX. $ 19 - quando a fixação do preço ou a apuraça do valor da mercadoria depender de fatos posteriores à respectiva saída, o impôsto será calculado e recolhido sôbre o valor da cotação do dia ou, na sua falta, o esti mado pelo Estado, sem prejuízo do recolhimento da diferença na quinzena em que fôr apurado o valor real da operação.
 
 **§ 29** - O impôsto devido sôbre o acréscimo de valor decor - rente de reajustamento de preço pactuado em contrato escrito sera recolhido juntamente com o impôsto devido na quinzena em que fôr apurado.
 
@@ -175,29 +175,29 @@ CAPÍTULO V Dos Contribuintes e Responsáveis Att. 14 - É contribuinte do impô
 
 **Parágrafo único** - Para os efeitos desta lei, considera-se:
 
-I - comerciante - a pessoa natural ou jurídica, de direi- to público a privado, que pratique a intermediação de mercadorias, incluido co mo tal o fomecimento destas nos casos de prestação de serviços de caráter mis
+I - comerciante - a pessoa natural ou jurídica, de direito público a privado, que pratique a intermediação de mercadorias, incluido co mo tal o fomecimento destas nos casos de prestação de serviços de caráter mis
 
 GOVERNO DA PARAÍBA - 8 - to, como definido no art. 71, $ 29, do Código Tributário Nacional;
 
-II - industrial - a pessoa natural ou jurídica, de direito publico ou privado, que realize operações de que resulte alteração da nature- za, funcionamento, utilização, acabamento ou apresentação do produto, tais co mo transformação, beneficiamento, montagem, acondicionamento ou recondiciona- mento, bem assim às de consêrto, reparo e restauração;
+II - industrial - a pessoa natural ou jurídica, de direito publico ou privado, que realize operações de que resulte alteração da natureza, funcionamento, utilização, acabamento ou apresentação do produto, tais co mo transformação, beneficiamento, montagem, acondicionamento ou recondicionamento, bem assim às de consêrto, reparo e restauração;
 
 III - produtor - a pessoa natural ou jurídica, de direito público ou privado, que se dedique à produção agrícola, animal ou extrativa, em estado natural ou com beneficiamento elementar.
 
-**Art. 15** - Considera-se contribuinte autônomo cada estabe- lecimento, permanente ou temporário, de comerciante, industrial ou produtor, inclusive, nos casos previstos no regulamento, os veículos utilizados por a- quêles no comércio ambulante.
+**Art. 15** - Considera-se contribuinte autônomo cada estabelecimento, permanente ou temporário, de comerciante, industrial ou produtor, inclusive, nos casos previstos no regulamento, os veículos utilizados por a- quêles no comércio ambulante.
 
 **§ 19** - Estabelecimento, para os efeitos desta lei, é local onde o contribuinte exercer a atividade geradora da obrigação tributá - ria.
 
 **§ 20** - Quando o imóvel rural estiver situado no territó - rio de mais de um município, considera-se o contribuinte como jurisdicionado ao município em que se encontrar localizada a sede da propriedade.
 
-**Art. 16** - Considera-se responsável pelo impôsto na quali- dade de contribuinte substituto:
+**Art. 16** - Considera-se responsável pelo impôsto na qualidade de contribuinte substituto:
 
-I - o transportador - com relação às mercadorias que transportar, desacompanhadas de documentação com probatória de sua procedên- cia;
+I - o transportador - com relação às mercadorias que transportar, desacompanhadas de documentação com probatória de sua procedência;
 
-II - qualquer possuidor com relação à mercadoria cuja pos- se mantiver para fins de venda ou industrialização, nas mesmas condições do inciso anterior;
+II - qualquer possuidor com relação à mercadoria cuja posse mantiver para fins de venda ou industrialização, nas mesmas condições do inciso anterior;
 
 III - o leiloeiro, com relação à mercadoria que vender por conta alheia.
 
-**§ 19** - Poderá, ainda, o Poder Executivo atribuir a condi- ção de contribuinte substituto aos industriais e comerciantes atacadistas, em
+**§ 19** - Poderá, ainda, o Poder Executivo atribuir a condição de contribuinte substituto aos industriais e comerciantes atacadistas, em
 
 -9 - relação as vendas efetuadas aos comerciantes varejistas, inclusive feirantes e ambulantes.
 
@@ -205,7 +205,7 @@ III - o leiloeiro, com relação à mercadoria que vender por conta alheia.
 
 #### CAPÍTULO VI Da Restituição
 
-**Art. 17** - As quantias indevidamente recolhidas aos co- fres do Estado serão restituídas a requerimento do contribuinte, desde que êste comprove que o respectivo valor não foi recebido de terceiro.
+**Art. 17** - As quantias indevidamente recolhidas aos cofres do Estado serão restituídas a requerimento do contribuinte, desde que êste comprove que o respectivo valor não foi recebido de terceiro.
 
 **Parágrafo único** - O terceiro, que fizer prova de haver pago o imposto ao contribuinte, nos têrmos dêste artigo, sub-roga-se no di - reito daquele à respectiva restituição.
 
@@ -217,7 +217,7 @@ III - o leiloeiro, com relação à mercadoria que vender por conta alheia.
 
 I - denominação "Nota-Fiscal" e número de ordem;
 
-II - nome, endereço, e número de inscrição do estabeleci- mento emitente;
+II - nome, endereço, e número de inscrição do estabelecimento emitente;
 
 III - natureza da operação (venda, consignação, transferên cia, beneficamento, industriação para terceiro, trânsito, etc.);
 
@@ -229,7 +229,7 @@ VI - data da saída real da mercadoria do estabelecimento
 
 - 10 - emitente;
 
-VII - discriminação da mercadoria, quantidade, marca, tipo, modêlo, número, espérie, qualidade e demais elementos que permitam a sua per- feita identificação, assim como o preço unitário e total da operação, o valor tributável ou o preço de venda;
+VII - discriminação da mercadoria, quantidade, marca, tipo, modêlo, número, espérie, qualidade e demais elementos que permitam a sua perfeita identificação, assim como o preço unitário e total da operação, o valor tributável ou o preço de venda;
 
 VIII - nome e endereço do transportador e forma de acondicio namento da mercadoria;
 
@@ -237,9 +237,9 @@ IX - valor do impôsto devido;
 
 x - nome do impressor, seu endereço, inscrição no Estado, quantidades de talões e de notas fiscais, série, número da primeira e da últi ma nota impressa, mês e ano da impressão, número e data da autorização para impressão e neme da repartição que a concedeu.
 
-**§ 19** - A utilização e autenticação das notas-fiscais obe- decerão as normas que forem estabelecidas em regulamento.
+**§ 19** - A utilização e autenticação das notas-fiscais obedecerão as normas que forem estabelecidas em regulamento.
 
-**§ 29** - As Notas-Fiscais constituirão talonário de no máxi mo 50 (cinquenta) exemplares de numeração contínua, que deverá ser reiniciada quando atingir 999.999. $ 39 - O Poder Executivo poderá permitir a emissão de no- tas-fiscais avulsas, nos casos e na forma estabelecidos no regulamento.
+**§ 29** - As Notas-Fiscais constituirão talonário de no máxi mo 50 (cinquenta) exemplares de numeração contínua, que deverá ser reiniciada quando atingir 999.999. $ 39 - O Poder Executivo poderá permitir a emissão de notas-fiscais avulsas, nos casos e na forma estabelecidos no regulamento.
 
 **§ 49** - Serão consideradas sem valor legal, para efeitos fiscais, servindo de prova apenas em favor do fisco, as notas fiscais que não satisfizerem os requisitos deste artigo.
 
@@ -247,35 +247,35 @@ x - nome do impressor, seu endereço, inscrição no Estado, quantidades de tal�
 
 **Parágrafo único** - quando, no interêsse do contribuinte, e nota-fiscal fôr emitida antes da saída real do produto, esta se considera ocor rida na data da emissão da nota.
 
-**Art. 21** - A impressão de Notas Fiscais só poderá ser efe- tuada mediante previa autorização da repartição estadual da jurisdição do contribuinte, atendidas as normas fixadas em regulamento. Paragrafo único - As emprêsas tipográficas que realizarem impressão de Notas Fiscais serão obrigadas a possuir um livro para registro das que houverem imprimido.
+**Art. 21** - A impressão de Notas Fiscais só poderá ser efetuada mediante previa autorização da repartição estadual da jurisdição do contribuinte, atendidas as normas fixadas em regulamento. Paragrafo único - As emprêsas tipográficas que realizarem impressão de Notas Fiscais serão obrigadas a possuir um livro para registro das que houverem imprimido.
 
 - 11 -
 
 **Art. 22** - Nas vendas à vista a consumidor, nos casos em que a mercadoria seja entregue ao comprador no ato da venda, o contribuinte poderá instituir séries especiais de Notas Fiscais que, em substituição às indicações exigidas nos incisos III, IV, VIII e IX do art. 19, contenham os dizeres "Venda a varejo a Consumidor".
 
-**Art. 23** - O regulamento poderá dispensar a emissão de No- ta Fiscal pelos estabelecimentos varejistas que utilizem sistemas de contrôle de seu movimento diário baseado em máquinas registradoras que emitam cupons numerados seguidamente, um para cada operação, e disponham de totalizadores, bem como determinar que o trânsito da mercadoria, no caso de substituição de contribuinte, se faça mediante expedição de documento fiscal diverso. Paragrafo único - A autoridade fiscal poderá estabele - cer a exigência de autenticação das fitas e de lacramento dos totalizadores e numeradores.
+**Art. 23** - O regulamento poderá dispensar a emissão de Nota Fiscal pelos estabelecimentos varejistas que utilizem sistemas de contrôle de seu movimento diário baseado em máquinas registradoras que emitam cupons numerados seguidamente, um para cada operação, e disponham de totalizadores, bem como determinar que o trânsito da mercadoria, no caso de substituição de contribuinte, se faça mediante expedição de documento fiscal diverso. Paragrafo único - A autoridade fiscal poderá estabele - cer a exigência de autenticação das fitas e de lacramento dos totalizadores e numeradores.
 
-**Art. 24** - Os contribuintes obrigados pela legislação fede ral à emissão de Nota Fiscal poderão utilizar os modelos estabelecidos pelos regulamentos específicos, desde que adaptados na forma desta lei e de seu re- gulamento.
+**Art. 24** - Os contribuintes obrigados pela legislação fede ral à emissão de Nota Fiscal poderão utilizar os modelos estabelecidos pelos regulamentos específicos, desde que adaptados na forma desta lei e de seu regulamento.
 
 **Art. 25** - Na remessa de mercadorias para fora do Estado, a Nota Fiscal obedecerá ao modêlo de que trata o art. 50 do código Tributário Nacional, observado o disposto nêste Capftulo.
 
 #### CAPÍTULO VIII Da Escrita Fiscal
 
-**Art. 26** - Os contribuintes do impôsto de circulação ficam obrigados a manter escrita fiscal destinada ao registro de suas operações, a- tendidas os modêlos e normas fixados em regulamento.
+**Art. 26** - Os contribuintes do impôsto de circulação ficam obrigados a manter escrita fiscal destinada ao registro de suas operações, atendidas os modêlos e normas fixados em regulamento.
 
 **Art. 27** - São livros de escrita fiscal: 1) Livro de Registro de Entrada de Mercadorias; 2) Livro de Registro de Saída de Mercadorias; 3) Livro de Registro de Inventário.
 
 GOVERNO DA PARAÍBA - 12 -
 
-**Art. 28** - Constituem instrumentos auxiliares da escrita fiscal os livros da contabilidade geral, o Copiador de Faturas, o livro Re- gistro de Duplicatas, as Notas Fiscais, guias de recolhimento de tributos e demais documementos, ainda que pertencentes a terceiros, que se relacionem com os lançamentos efetuados na escrita fiscal ou comercial do contribuina te
+**Art. 28** - Constituem instrumentos auxiliares da escrita fiscal os livros da contabilidade geral, o Copiador de Faturas, o livro Registro de Duplicatas, as Notas Fiscais, guias de recolhimento de tributos e demais documementos, ainda que pertencentes a terceiros, que se relacionem com os lançamentos efetuados na escrita fiscal ou comercial do contribuina te
 
-**Art. 29** - Cada estabelecimento, seja matriz, fifial, de- pósito, agência ou representante, terá escrituração fiscal propria, vedad a sua centralização, inclusive no estabelecimento matriz.
+**Art. 29** - Cada estabelecimento, seja matriz, fifial, depósito, agência ou representante, terá escrituração fiscal propria, vedad a sua centralização, inclusive no estabelecimento matriz.
 
-**§ 19** - Os livros e os documentos que serviram de base à sua escrituração serão conservados durante o prazo de cinco anos nos pró- prios estabelecimentos para serem exibidos à fiscalização, quando exigidos.
+**§ 19** - Os livros e os documentos que serviram de base à sua escrituração serão conservados durante o prazo de cinco anos nos próprios estabelecimentos para serem exibidos à fiscalização, quando exigidos.
 
 § 2¢ - Nos casos de transferência de firma ou local, fei tas as necessárias anotações, continuarão a ser usados os mesmos livros fis cais, salvo motivo especial, a critério da repartição fiscalizadora.
 
-**§ 30** - O prazo previsto no parágrafo primeiro dêste ar- tigo interrompe-se por qualquer exigência fiscal relacionada com as opera - ções a que se refiram os livros ou os documentos ou com os créditos tributá rios dêles decorrentes.
+**§ 30** - O prazo previsto no parágrafo primeiro dêste artigo interrompe-se por qualquer exigência fiscal relacionada com as opera - ções a que se refiram os livros ou os documentos ou com os créditos tributá rios dêles decorrentes.
 
 **Art. 30** - A escrituração dos livros será mantida rigoro samente em dia, devendo o lançamento de documentos fiscais relativos a en - trada ou à saída de mercadoria estar formalizada no prazo máximo de 3 (três) dias, contado da emissao do documento fiscal de saída ou do recebimento do documento fiscal de entrada.
 
@@ -307,23 +307,23 @@ d) nas vendas a consumidor;
 
 e) nas vendas a ambulante;
 
-f) em qualquer hipótese, quando o produtor fôr pessoa ju- rídica ou tiver organização administrativa e comercial considerada pela autoridade fiscal adequada ao atendi- mento das obrigações fiscais:
+f) em qualquer hipótese, quando o produtor fôr pessoa jurídica ou tiver organização administrativa e comercial considerada pela autoridade fiscal adequada ao atendimento das obrigações fiscais:
 
-II - Pelo adquirente ou destinatário, na qualidade de con- tribuinte substituto:
+II - Pelo adquirente ou destinatário, na qualidade de contribuinte substituto:
 
 a) quando o produto se destinar a cooperativas de produto res ;
 
-b) quando o produto se destinar a estabelecimento de co - merciante ou industrial, localizado no Estado, ressal- vado o disposto na alínea "f" do inciso I.
+b) quando o produto se destinar a estabelecimento de co - merciante ou industrial, localizado no Estado, ressalvado o disposto na alínea "f" do inciso I.
 
 - 14 -
 
 **Art. 35** - Quando o produtor não estiver enquadrado ha hipó tese da alínea "f" do inciso I, do artigo anterior, poderá deduzir do impôsto devido:
 
-I - O montante do impôsto pago na aquisição de mercado - rias para emprêgo na produção, desde que comprovado pela escrita fiscal ou por notas fiscais anexadas à quia de recolhimento para conferência pela repar- tição fiscal, ou
+I - O montante do impôsto pago na aquisição de mercado - rias para emprêgo na produção, desde que comprovado pela escrita fiscal ou por notas fiscais anexadas à quia de recolhimento para conferência pela repartição fiscal, ou
 
 II - Importância não superior a 20% da devida, a título de imposto pago nas mercadorias entradas em seu estabelecimento.
 
-**Art. 36** - O regulamento estabelecerá o morento da recolhi- mento do impôsto ę as demais obrigações do produtor, considerando as diversas modalidades de operações, a interveniência das cooperativas e instituições oficiais e o disposto nos $$ 19 e 20 do art. 13.
+**Art. 36** - O regulamento estabelecerá o morento da recolhimento do impôsto ę as demais obrigações do produtor, considerando as diversas modalidades de operações, a interveniência das cooperativas e instituições oficiais e o disposto nos $$ 19 e 20 do art. 13.
 
 #### CAPÍTULO X Disposições Especiais sôbre o Comércio Ambulante
 
@@ -343,21 +343,21 @@ III - Condusa mercadoria à ordem ou sem indicação de destina tario.
 
 **Art. 39** - A inscrição de ambulantes residentes ou domicili ados em outros Estados, sera cancelada sempre que deixarem o território do Es - tado, na forma que estabelecer o regulamento.
 
-**Art. 40** - Os ambulantes recolherão o impôsto no prazo do artigo 13, ou antes de sua saída do território do Estado, se esta ocorrer an- tes.
+**Art. 40** - Os ambulantes recolherão o impôsto no prazo do artigo 13, ou antes de sua saída do território do Estado, se esta ocorrer antes.
 
-**Art. 41** - Sempre que o ambulante inciar sua atividade no Estado deverá apresentar-se à repartição fiscal local a fim de comprovar o pa- gamento do impôsto relativo à mercadoria transportada. 5 19 - Quando o ambulante exercer sua atividade em mais de um município, fará, em cada um dêles, a comprovação a que se refere êste ar tigo.
+**Art. 41** - Sempre que o ambulante inciar sua atividade no Estado deverá apresentar-se à repartição fiscal local a fim de comprovar o pagamento do impôsto relativo à mercadoria transportada. 5 19 - Quando o ambulante exercer sua atividade em mais de um município, fará, em cada um dêles, a comprovação a que se refere êste ar tigo.
 
 **§ 20** - Nos casos dêste artigo os ambulantes apresentarão a prova de inscrição e as Notas Fiscais de aquisição da mercadoria transportada.
 
 #### CAPÍTULO XI Das Operações realizadas por intermédio de Armazéns Gerais e demais depositários e das Obrigações dos Transportadores
 
-**Art. 42** - Os Armazéns Gerais e demais depositários de mer- cadorias são obrigados a:
+**Art. 42** - Os Armazéns Gerais e demais depositários de mercadorias são obrigados a:
 
-I - Escriturar o "Livro de Registro de Mercadorias Deposi- tadas";
+I - Escriturar o "Livro de Registro de Mercadorias Depositadas";
 
 II - Expedii Nota Fiscal para acompanhar a mercadoria saída do estabelecimento.
 
-**Art. 43** - As emprêsas transportadoras entregarão as merca- dorias recebidas para transporte acompanhados da documentação originária e do conhecimento de transporte.
+**Art. 43** - As emprêsas transportadoras entregarão as mercadorias recebidas para transporte acompanhados da documentação originária e do conhecimento de transporte.
 
 **Parágrafo único** - Quando a entrega da mercadoria se fizer parceladamente a emprêsa transportadora ficará sujeita às origações previstas no artigo anterior.
 
@@ -373,9 +373,9 @@ II - Expedii Nota Fiscal para acompanhar a mercadoria saída do estabelecimento.
 
 #### CAPÍTULO XII Da Inscrição dos Contribuintes
 
-**Art. 46** - Os contribuintes definidos nesta lei, os Arma- zéns Gerais e as emprêsas de transporte são obrigados a inscrever seus esta- belecimentos na repartição fiscal de sua jurisdição.
+**Art. 46** - Os contribuintes definidos nesta lei, os Armazéns Gerais e as emprêsas de transporte são obrigados a inscrever seus estabelecimentos na repartição fiscal de sua jurisdição.
 
-**§ 19** - A inscrição consistira no preenchimento de formu- lário de modêlo próprio que será acompanhado da documentação exigida pelo regulamento.
+**§ 19** - A inscrição consistira no preenchimento de formulário de modêlo próprio que será acompanhado da documentação exigida pelo regulamento.
 
 § 2Q - Para identificação do contribuinte sera adotado sistema de numeração adequado, podendo ser utilizado o número de inscrição previsto no Cadastro Geral de Contribuintes instituído pelo Govêrno Federal nos termos da lei n° 4.503, de 30 de novembro de 1964.
 
@@ -385,7 +385,7 @@ GOVERNO DA PARAÍBA - 17 -
 
 **Art. 47** - os débitos decorrentes do não-recolhimento, no prazo legal, do impôsto e penalidades terão seu valor atualizado em função da variação do poder aquisitivo da moeda, segundo coeficientes fixados pelo Conselho Nacional de Economia, para atualização dos débitos fiscais para com o Covêrno Federal, nos têrmos da legislação que rege a matéria.
 
-**Art. 48** - A correção serã efetuada trimestralmente, cons- tituindo período inicial o trimestre civil sequinte ao em que houver expira- do o prazo fixado na lei para recolhimento do impôsto ou o fixado na decisão para pagamento das importâncias exigidas.
+**Art. 48** - A correção serã efetuada trimestralmente, constituindo período inicial o trimestre civil sequinte ao em que houver expirado o prazo fixado na lei para recolhimento do impôsto ou o fixado na decisão para pagamento das importâncias exigidas.
 
 **Art. 49** - A correção monetária será calculada na forma que estabelecer o regulamento.
 
@@ -395,23 +395,23 @@ GOVERNO DA PARAÍBA - 17 -
 
 ##### SEÇÃO I Das Infrações
 
-**Art. 50** - Constitui infração tôda ação ou omissão, volun tária ou involuntária, que importe em inobservância, por parte de pessoa na- tural ou jurídica, de norma estabelecida por esta lei, por seu regulamento ou pelos atos administrativos de caráter normativo destinados a complementa- -Ios. $ 19 - respondem pela infração:
+**Art. 50** - Constitui infração tôda ação ou omissão, volun tária ou involuntária, que importe em inobservância, por parte de pessoa natural ou jurídica, de norma estabelecida por esta lei, por seu regulamento ou pelos atos administrativos de caráter normativo destinados a complementa- -Ios. $ 19 - respondem pela infração:
 
-I - Conjunta ou isoladamente, todos os que de qualquer torma concorram para sua pratica, ou dela se benefi- ciem, ressalvado o disposto no inciso seguinte.
+I - Conjunta ou isoladamente, todos os que de qualquer torma concorram para sua pratica, ou dela se beneficiem, ressalvado o disposto no inciso seguinte.
 
 - 18 -
 
-II - Conjunta ou isáladamente, o dono do veículo, e seu res ponsável, quanto à que decorrer do exercício de ativi- dade própria do mesmo, ou de ação ou omissão de seus tripulantes.
+II - Conjunta ou isáladamente, o dono do veículo, e seu res ponsável, quanto à que decorrer do exercício de atividade própria do mesmo, ou de ação ou omissão de seus tripulantes.
 
 **§ 20** - O regulamento e os atos administrativos não poderão definir infrações ou cominar penalidades que não estejam autorizadas ou previs tas em lei.
 
-**§ 30** - Salvo disposição expressa em contrário, a responsa- bilidade por infrações independe da intenção do agente ou do responsável, e da efetividade, natureza e extensão dos efeitos do ato.
+**§ 30** - Salvo disposição expressa em contrário, a responsabilidade por infrações independe da intenção do agente ou do responsável, e da efetividade, natureza e extensão dos efeitos do ato.
 
-**Art. 51** - As infrações serão processadas e julgadas segun- do as normas processuais vigentes.
+**Art. 51** - As infrações serão processadas e julgadas segundo as normas processuais vigentes.
 
 **Art. 52** - O direito de impor penalidades extingue-se e m cinco anos, contados da data da infração. $ 10 - O prazo estabelecido neste artigo interrompe-se por qualquer notificação ou exigência administrativa feita ao sujeito passivo, com referência ao impôsto que tenha deixado de pagar ou à infração que haja cometi do, recomeçando a correr a partir da data da notificação ou exigência.
 
-**§ 20** - Não corre o prazo enquanto o processo de cobrança estiver pendente de decisão, inclusive nos casos de processos fiscais instaura- dos, ainda em fase de preparo ou de julgamento.
+**§ 20** - Não corre o prazo enquanto o processo de cobrança estiver pendente de decisão, inclusive nos casos de processos fiscais instaurados, ainda em fase de preparo ou de julgamento.
 
 ##### SEÇÃO II Das Penalidades
 
@@ -421,13 +421,13 @@ I - Multa;
 
 II - Proibição de transacionar com as repartições públicas autárquicas estaduais e com estabelecimentos bancários controlados pelo Esta - do ;
 
-III - Sujeição a sistemas especiais de contrôle e fiscaliza- ção.
+III - Sujeição a sistemas especiais de contrôle e fiscalização.
 
 - 19 -
 
 **Art. 54** - Serão punidos com multa:
 
-I - De valor igual ao da operção, não inferior ao maior sa lário mínimo mensal vigente no Estado, os que sujeitos ao pagamento do impôs- to por estimativa sonegarem documentos necessários à fixação do valor estimado do impôsto;
+I - De valor igual ao da operção, não inferior ao maior sa lário mínimo mensal vigente no Estado, os que sujeitos ao pagamento do impôsto por estimativa sonegarem documentos necessários à fixação do valor estimado do impôsto;
 
 II - Igual a 3 (três) vezes o valor do impôsto não inferior ao maior salário mínimo mensal vigente no Estado:
 
@@ -441,7 +441,7 @@ a) os que transportarem, tiverem em estoque ou em depósito mercadorias desacomp
 
 b) os que, no caso do inciso anterior, possuirem documen - tos sem a indicação do destinatário:
 
-c) os transportadores ainda que sejam os próprios remeten- tes, que entregarem mercadorias a destinatário diverso do indicado no documento fiscal.
+c) os transportadores ainda que sejam os próprios remetentes, que entregarem mercadorias a destinatário diverso do indicado no documento fiscal.
 
 IV - De 10% do vaior da mercadoria os que, não obrigados ao pagamento do imposto, deixarem de emitir Nota Fiscal ou outros documentos de controle exigidos por lei;
 
@@ -459,11 +459,11 @@ VII - De valor igual à metade até 5 (cinco) vezes o maior sa lário mínimo vi
 
 **Art. 55** - A reincidência punir-se-á com multa em dôbre e nas repetições subsequentes aplicar-se-á essa pena acrescida de 20% (vinte por cento), para cada reincidência não computada a primeira.
 
-**Parágrafo único** - Considera-se reincidência a nova infra - ção cometida pela mesma pessoa natural ou jurídica dentro de cinco anos da da- ta em que passar em julgado, administrativamente, a decisão condenatória refe- rente a infração anterior.
+**Parágrafo único** - Considera-se reincidência a nova infra - ção cometida pela mesma pessoa natural ou jurídica dentro de cinco anos da data em que passar em julgado, administrativamente, a decisão condenatória referente a infração anterior.
 
 **Art. 56** - Os devedores, inclusive os fiadores, declarados remissos, são proibidos de transacionar, a qualquer título, com as repartiçoes públicas du autárquicas estaduais e com os estabelecimentos bancários controla dos pelo Estado,
 
-**Parágrafo único** - A proibição de transacionar, constante dêste artigo, compreende o pagamento de quaisquer quantias ou créditos que os devedores tiverem a receber do Estado e suas autarquias, a participação em concorrência, coleta ou tomada de preços; o despacho de mercadorias nas repar tições fazendárias; a celebração de contratos de qualquer natureza, inclusive de abertura de crédito e levantamento de empréstimos nas Caixas Econômicas Es- taduais e nos demais estabelecimentos bancários constituídos em autarquias es- taduais ou controladas pelo Estado; e quaiaquer outros atos que importam em transação.
+**Parágrafo único** - A proibição de transacionar, constante dêste artigo, compreende o pagamento de quaisquer quantias ou créditos que os devedores tiverem a receber do Estado e suas autarquias, a participação em concorrência, coleta ou tomada de preços; o despacho de mercadorias nas repar tições fazendárias; a celebração de contratos de qualquer natureza, inclusive de abertura de crédito e levantamento de empréstimos nas Caixas Econômicas Estaduais e nos demais estabelecimentos bancários constituídos em autarquias estaduais ou controladas pelo Estado; e quaiaquer outros atos que importam em transação.
 
 **Art. 57** - O contribuinte que repetidamente reincidir em
 
@@ -493,31 +493,31 @@ VII - De valor igual à metade até 5 (cinco) vezes o maior sa lário mínimo vi
 
 **Art. 63** - Serão apreendidas e apresentadas à repartição competente, mediante as formalidades legais, as Mercadorias, Notas Fiscais e quias em contravenção as disposições da legislação do impôsto de circulação e tôdas as coisas móveis que forem necessárias à comprovação das infrações.
 
-**§ 19** - Se não fôr possível efetuar a remoção das mercado - rias ou objetos apreendidos, o apreensor, tomadas as necessárias cuatelas, in- cumbirá da sua guarda ou depósito pessoa idônea ou o próprio infrator, median- te têrmo de depósito.
+**§ 19** - Se não fôr possível efetuar a remoção das mercado - rias ou objetos apreendidos, o apreensor, tomadas as necessárias cuatelas, incumbirá da sua guarda ou depósito pessoa idônea ou o próprio infrator, mediante têrmo de depósito.
 
-**§ 29** - Se a prova das faltas existentes em livros ou docu- mentos, fiscais ou comerciais, ou verificadas através dêles, independer da ve- rificação da mercadoria, será feita a apreenção somente do documento que conte ver a infração ou que comprovar a sua existência.
+**§ 29** - Se a prova das faltas existentes em livros ou documentos, fiscais ou comerciais, ou verificadas através dêles, independer da verificação da mercadoria, será feita a apreenção somente do documento que conte ver a infração ou que comprovar a sua existência.
 
-**Art. 64** - Havendo prova ou suspeita fundada, de que as coi- sas a que se refere o artigo anterior se encontram em residência particular ou em dependência de estabelecimento comercial, industrial, profissional ou qual- quer outro utilizado como moradia, tomadas as necessárias cautelas para evi - tar a sua remoção clandestina será promovida a busca e apreensão judicial, se o morador ou detenter, pessoalmente intimado, recusar-se a fazer a sua entrega.
+**Art. 64** - Havendo prova ou suspeita fundada, de que as coisas a que se refere o artigo anterior se encontram em residência particular ou em dependência de estabelecimento comercial, industrial, profissional ou qualquer outro utilizado como moradia, tomadas as necessárias cautelas para evi - tar a sua remoção clandestina será promovida a busca e apreensão judicial, se o morador ou detenter, pessoalmente intimado, recusar-se a fazer a sua entrega.
 
-**Art. 65** - No caso de suspeita de estarem em situação irre- gular as mercadorias que devam ser expedidas nas estações de emprêsas ferroviá rias, fluviais, maritinas ou aéreas, serão tomadas, pela emprêsa transportado- ra, as medidas necessárias à retenção dos volumes na estação do destino.
+**Art. 65** - No caso de suspeita de estarem em situação irregular as mercadorias que devam ser expedidas nas estações de emprêsas ferroviá rias, fluviais, maritinas ou aéreas, serão tomadas, pela emprêsa transportadora, as medidas necessárias à retenção dos volumes na estação do destino.
 
 **§ 10** - As emprêsas a que se refere êste artigo farão imedi ata comunicação do fato ao órgão fiscalizador do lugar de destino e aquardarão
 
 - 23 - durente cinco dias úteis, as providências respectivas.
 
-**§ 20** - Se a suspeita ocorrer na ocasião da descarga, a em- prêsa transportadora agirá pela forma indicada no final dêste artigo e no seu parágrafo 10.
+**§ 20** - Se a suspeita ocorrer na ocasião da descarga, a emprêsa transportadora agirá pela forma indicada no final dêste artigo e no seu parágrafo 10.
 
-**Art. 66** - As mercadorias apreendidas poderão ser restitui das antes do julgamento definitivo do processo, a requerimento da parte, de- pois de sanadas as irregularidades que notivaram a apreensão e mediante depósi to, na repartição competente, do valor do impôsto e do máximo da multa aplicá vel, ou prestação de fiança idónea, quando cabível, ficando retidos os espéci mes necessários ao esclarecimento do processo.
+**Art. 66** - As mercadorias apreendidas poderão ser restitui das antes do julgamento definitivo do processo, a requerimento da parte, depois de sanadas as irregularidades que notivaram a apreensão e mediante depósi to, na repartição competente, do valor do impôsto e do máximo da multa aplicá vel, ou prestação de fiança idónea, quando cabível, ficando retidos os espéci mes necessários ao esclarecimento do processo.
 
-**§ 10** - Tratando-se de mercadoria de fácil deterioração, a retenção dos espécimes poderá ser dispensada, consignando-se minuciosamente no têro da entrega, com a assinatura do interessado, o estado da mercadoria e as faltas determinantes da apreensão. $ 20 - As mercadorias e os objetos que, depois do julga- mento definitivo do processo, não foram retirados dentro de trinta dias, con- tados da data da intimação do último despacho, considerar-se-ão abandonados e serão vendidos em leilão, recolhendo-se o produto dêste aos cofres públicos.
+**§ 10** - Tratando-se de mercadoria de fácil deterioração, a retenção dos espécimes poderá ser dispensada, consignando-se minuciosamente no têro da entrega, com a assinatura do interessado, o estado da mercadoria e as faltas determinantes da apreensão. $ 20 - As mercadorias e os objetos que, depois do julgamento definitivo do processo, não foram retirados dentro de trinta dias, contados da data da intimação do último despacho, considerar-se-ão abandonados e serão vendidos em leilão, recolhendo-se o produto dêste aos cofres públicos.
 
 **§ 30** - Os produtos falsificados, adulterados ou deteriora dos serão inutilizados logo que a decisão do processo tiver passado em julga do .
 
 **Art. 67** - Quando a mercadoria apreendida fôr de fácil de terioração, a repartição convidará o interessado a retirá-la, no prazo que fixar, observado o disposto no artigo anterior, sob penta de parda da mesma.
 
-**Parágrafo único** - Desatendida a intimação será a mercado- ria imediatamente arrolada para leilão, procedendo-se, posteriormente, ao pre- para e julgamento do processo, que tera andamento preferencial, e conservando -se em depósito as importâncias arrecadadas, até final decisão.
+**Parágrafo único** - Desatendida a intimação será a mercadoria imediatamente arrolada para leilão, procedendo-se, posteriormente, ao pre- para e julgamento do processo, que tera andamento preferencial, e conservando -se em depósito as importâncias arrecadadas, até final decisão.
 
-**Art. 68** - As mercadorias e os objetos apreendidos que es- tiverem depositados em poder de negociante que vier a falir não serão arreca- dados na massa, mas removidos para outro local e pedido do chefe da reparti - ção arrecadadora.
+**Art. 68** - As mercadorias e os objetos apreendidos que estiverem depositados em poder de negociante que vier a falir não serão arrecadados na massa, mas removidos para outro local e pedido do chefe da reparti - ção arrecadadora.
 
 \_ 24 \_
 
@@ -527,13 +527,13 @@ VII - De valor igual à metade até 5 (cinco) vezes o maior sa lário mínimo vi
 
 **Art. 70** - Para os efeitos do credito a que se referem os arts. 1l e 12, não será considerado o impôsto sôbre vendas e consignações que haja in cidido sôbre as mercadorias em estoque em 31 de dezembro de 1966.
 
-**§ 19** - Fica o Poder Executivo autorizado a estabelecer para o algodão e o sisal sistema de crédito em função do impôsto de vendas e consigna- ções pago sôbre as mercadorias em estoque em 31 de dezembro de 1966.
+**§ 19** - Fica o Poder Executivo autorizado a estabelecer para o algodão e o sisal sistema de crédito em função do impôsto de vendas e consignações pago sôbre as mercadorias em estoque em 31 de dezembro de 1966.
 
-**§ 20** - Durante o primeiro trimestre de 1967, o direito de cre- dito de imposto não podera resultar em recolhimento quinzenal inferior aquele que o contribuinte, em cada estabelecimento, estaria obrigado se aplicada a le- gislação relativa ao impôsto sôbre vendas e consignações vigente a 31 de dezem bro de 1966.
+**§ 20** - Durante o primeiro trimestre de 1967, o direito de credito de imposto não podera resultar em recolhimento quinzenal inferior aquele que o contribuinte, em cada estabelecimento, estaria obrigado se aplicada a legislação relativa ao impôsto sôbre vendas e consignações vigente a 31 de dezem bro de 1966.
 
-**§ 30** - O crédito que se acumular em decorrência da aplicação do parágrafo anterior, será utilizado, quinzenalmente, pelo estabelecimento, du- rante o segundo semestre de 1967, dividido em doze parcelas iguais.
+**§ 30** - O crédito que se acumular em decorrência da aplicação do parágrafo anterior, será utilizado, quinzenalmente, pelo estabelecimento, durante o segundo semestre de 1967, dividido em doze parcelas iguais.
 
-**Art. 71** - Revogadas as isenções de qualquer espécie não mencio nadas expressamente nesta lei, nos têrmos do Ato Complementar n° ¿4 e do artigo 177, inciso II, do Código Tributário Nacional, e Poder Executivo fica autoriza- do a estabelecer, em consonância com o disposto no mesmo código, sistema de in- centivos fiscais à indústria que, no tocante à matéria, situe o Estado em pé de igualdade com os demais Estados do Nordeste. Art: ½ - O Poder Executivo, no interêsse do contrôle da arre- cadação e da fiscalização do impôsto, poderá instituir, em substituição ou com- plementação aos previstos nesta lei, outros documentos e livros de escrita fis- cal, bem como estabelecer as medidas e adotar tôdas as providências necessárias a evitar a evasão do tributo.
+**Art. 71** - Revogadas as isenções de qualquer espécie não mencio nadas expressamente nesta lei, nos têrmos do Ato Complementar n° ¿4 e do artigo 177, inciso II, do Código Tributário Nacional, e Poder Executivo fica autorizado a estabelecer, em consonância com o disposto no mesmo código, sistema de incentivos fiscais à indústria que, no tocante à matéria, situe o Estado em pé de igualdade com os demais Estados do Nordeste. Art: ½ - O Poder Executivo, no interêsse do contrôle da arrecadação e da fiscalização do impôsto, poderá instituir, em substituição ou complementação aos previstos nesta lei, outros documentos e livros de escrita fiscal, bem como estabelecer as medidas e adotar tôdas as providências necessárias a evitar a evasão do tributo.
 
 **Art. 73** - Esta Lei entrará em vigor em 19 de janeiro de 1967,
 
@@ -541,4 +541,4 @@ VII - De valor igual à metade até 5 (cinco) vezes o maior sa lário mínimo vi
 
 VETO PARCIAL Veto parcialmente o art. 5º e seu parágrafo primeiro do an teprojeto de lei que institui o impôsto sôbre circulação de mercadorias e disciplina sua cobrança, por se acharen en desacordo com o art. 62 do Ato Complementar nº 31, de 29 de dezembro de 1966, que alterou os limites de fixa ção da alíquota, previstos no art. 12 do Decreto-lei n° 28, de 14 de noven - bro do mesmo ano, no cual se baseara o dispositivo vetado. Nego sanção, iqualnente, ao parágrafo 1l do art, 62, e ao
 
-art. 69 e seus parágrafos. No primeiro cago, a redação dada ao dispositivo inclui as operações internas, violando dessa forna o Códizo Tributário Na- cional (Lei nº 5.172, de 25 de outubro de 1966), em seu art. 53, § 22,inciso I, que prevê a exclusão das despesas de frete e seguro apenas para as opera ções interestaduais. No segundo caso, o veto encontra suas razões na revogação do art. 38 do Decreto-lei nº 28, de 14 de novembro de 1966, em decorrência do que ficou estabelecido no parágrafo 18 do art. 4º, do Ato Complementar nº 27, de 8 de dezembro de 1966, ficando sem efeito o disposto no art. 69 e seus parágrafos, ora vetados. Nos têrnos do que dispoe o art. 33, § 12, da Constituição do Estado, determino o encaminhamento do presente VETO PARCIAL à Assembléia Legislativa do Estado. Aoão GOVERNADOR
+art. 69 e seus parágrafos. No primeiro cago, a redação dada ao dispositivo inclui as operações internas, violando dessa forna o Códizo Tributário Nacional (Lei nº 5.172, de 25 de outubro de 1966), em seu art. 53, § 22,inciso I, que prevê a exclusão das despesas de frete e seguro apenas para as opera ções interestaduais. No segundo caso, o veto encontra suas razões na revogação do art. 38 do Decreto-lei nº 28, de 14 de novembro de 1966, em decorrência do que ficou estabelecido no parágrafo 18 do art. 4º, do Ato Complementar nº 27, de 8 de dezembro de 1966, ficando sem efeito o disposto no art. 69 e seus parágrafos, ora vetados. Nos têrnos do que dispoe o art. 33, § 12, da Constituição do Estado, determino o encaminhamento do presente VETO PARCIAL à Assembléia Legislativa do Estado. Aoão GOVERNADOR

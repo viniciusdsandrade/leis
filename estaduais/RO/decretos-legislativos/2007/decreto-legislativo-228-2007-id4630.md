@@ -17,13 +17,13 @@ l ~uto~C:C::XT~' D t6J.·.J.1.Q.de.ilh.J di I~j I ESTADO DE RONDÔNIA -- ASSEMBL
 
 DECRETO LEGISLATIVO N° 228, DE 14 DE SETEMBRO DE 2007.
 
-Concede o título honorífico de Cidadã do Estado de Rondônia à Senhora Minis- tra Dilma Rousseff.
+Concede o título honorífico de Cidadã do Estado de Rondônia à Senhora Ministra Dilma Rousseff.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RON- DÔNIA decreta:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta:
 
-Faço saber que a Assembléia Legislativa decretou, nos termos da alínea "j" do inciso I do parágrafo único do artigo 166 do Regimento Interno, e eu, Neodi Carlos, Presidente, pro- mulgo o seguinte Decreto Legislativo:
+Faço saber que a Assembléia Legislativa decretou, nos termos da alínea "j" do inciso I do parágrafo único do artigo 166 do Regimento Interno, e eu, Neodi Carlos, Presidente, promulgo o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedido o título honorífico de Cidadã do Estado de Rondônia à Ministra de Estado Dilma Rousseff, pelos relevantes serviços prestados ao Estado, em especial no tra- balho e luta pela construção das Usinas do Complexo do Rio Madeira.
+**Art. 1°.** Fica concedido o título honorífico de Cidadã do Estado de Rondônia à Ministra de Estado Dilma Rousseff, pelos relevantes serviços prestados ao Estado, em especial no trabalho e luta pela construção das Usinas do Complexo do Rio Madeira.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

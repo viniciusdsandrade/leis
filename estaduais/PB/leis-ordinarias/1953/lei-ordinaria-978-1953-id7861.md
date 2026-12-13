@@ -27,7 +27,7 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 Publicada no DIÁRIO OFICIAL desta data. SECREIARIA DO GOVERNO, 6-Dezembro-1953
 
-- 2 - o Poder Executivo sera exercido por um Prefeito nomeado pelo Gover- nador do Estado, o qual além das atribuições previstas em lei, pode rá elaborar o Orçamento e expedir decretos-leis "'ad-referendum" da Camara Municipal.
+- 2 - o Poder Executivo sera exercido por um Prefeito nomeado pelo Governador do Estado, o qual além das atribuições previstas em lei, pode rá elaborar o Orçamento e expedir decretos-leis "'ad-referendum" da Camara Municipal.
 
 **Art. 38** - As eleições para Prefeito, Vice-Prefeito e Vereadores realizar-se-ão em data designada pelo Tribunal Regional Eleitoral, de acôrdo com a lei em vigor.
 
@@ -35,12 +35,12 @@ Publicada no DIÁRIO OFICIAL desta data. SECREIARIA DO GOVERNO, 6-Dezembro-1953
 
 **Art. 40** - O município de pirpirituba constituirá tam bém comarca de la entrância, dom todos os cargos indispensáveis ao funcionamento da Justiça, previstos em Lei.
 
-**Art. 5º** - Fica criada na comarca de Pirpirituba e um cartório de Tabelião do Público e Notas, Oficial do Registro de Imó veis, Registro Facultativo de Títulos e Documentos, de Protestos de Letras e Escrivão do Cível, Órfãos e seus anexos, do crime e Execu- ções Criminais.
+**Art. 5º** - Fica criada na comarca de Pirpirituba e um cartório de Tabelião do Público e Notas, Oficial do Registro de Imó veis, Registro Facultativo de Títulos e Documentos, de Protestos de Letras e Escrivão do Cível, Órfãos e seus anexos, do crime e Execuções Criminais.
 
-**Art. 60** - Pertencerá à nova Comarca o Cartório do Re gistro Civil das Pessoas Naturais do extinto distrito de Pirpiritu- ba, respeitados os direitos do atual serventuario.
+**Art. 60** - Pertencerá à nova Comarca o Cartório do Re gistro Civil das Pessoas Naturais do extinto distrito de Pirpirituba, respeitados os direitos do atual serventuario.
 
 **Art. 7º** - Fica extinto o Sub-Comissariado de Polícia do antigo distrito de Pirpirituba e criado o Comissariado de Políci a do município da mesma denominação, com os respectivos suplentes , na forma da lei vigente.
 
 **Art. 82** - Para ocorrer às despesas com a execução da presente lei, fica o Poder Executivo autorizado a abrir o crédito especial até a importância de cem m1l cruzeiros (9 100.000,00).
 
-**Art. 98** - Esta lei entrará em vigor no dia 30 de De- zembro de 1953, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 2 de dezembro de 1953; 659 da Proclamação da República. Voastlinands de Lim Vies Macrofon
+**Art. 98** - Esta lei entrará em vigor no dia 30 de Dezembro de 1953, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 2 de dezembro de 1953; 659 da Proclamação da República. Voastlinands de Lim Vies Macrofon

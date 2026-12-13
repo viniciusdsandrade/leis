@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.626 , de 06 de julho de 19 92
 
-Reconhece de Utilidade Pública a Asso- ciação Comunitária dos Moradores do Jardim Coqueiral, com sede e foro na cidade de João Pessoa, e dá outras pr~ vidências.
+Reconhece de Utilidade Pública a Associação Comunitária dos Moradores do Jardim Coqueiral, com sede e foro na cidade de João Pessoa, e dá outras pr~ vidências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a As- sociação Comunitária dos Moradores do Jardim Coqueiral, com sede e foro na cidade de João Pessoa, neste Estado.
+**Art. 10** - Fica reconhecida de Utilidade Pública a Associação Comunitária dos Moradores do Jardim Coqueiral, com sede e foro na cidade de João Pessoa, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 06 de julho de 1992; 1040 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de julho de 1992; 1040 da Proclamação da República.
 
 Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 

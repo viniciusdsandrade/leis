@@ -19,11 +19,11 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 DECRETO LEGISLATIVO N° 223, DE 20 DE DEZEMBRO DE 2006.
 
-Concede o título honorífico de Cidadão do Estado de Rondônia ao médico veterinário Fernando José Soa- res Neto.
+Concede o título honorífico de Cidadão do Estado de Rondônia ao médico veterinário Fernando José Soares Neto.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA decreta:
 
-Faço saber que a Assembléia Legislativa decretou, nos termos da alínea 'j" do inciso I do parágrafo único do artigo 166 do Regimento Interno, e eu, Carlão de Oliveira, Presidente, promulgo o seguinte De- creto Legislativo:
+Faço saber que a Assembléia Legislativa decretou, nos termos da alínea 'j" do inciso I do parágrafo único do artigo 166 do Regimento Interno, e eu, Carlão de Oliveira, Presidente, promulgo o seguinte Decreto Legislativo:
 
 Art. 1°\_Fica concedido o título honorífico de Cidadão do Estado de Rondônia ao médico veterinário Fernando José Soares Neto, pelos relevantes serviços prestados ao Estado, em especial no trabalho de erradicação da febre aftosa.
 

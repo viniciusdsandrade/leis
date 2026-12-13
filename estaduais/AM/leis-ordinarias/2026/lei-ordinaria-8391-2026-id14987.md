@@ -25,7 +25,7 @@ DECRETA:
 
 **Art. 1º** Acrescente-se o Capítulo V ao Título I da Lei nº 6.670, de 22 de dezembro de 2023, com a seguinte redação: “CAPÍTULO V DA RESPONSABILIDADE AO AUTOR DE MAUS-TRATOS PELO CUSTEIO DO TRATAMENTO VETERINÁRIO E RECUPERAÇÃO DO ANIMAL
 
-**Art. 8º-T.** A pessoa ou entidade, no âmbito do Estado do Amazonas, praticante de crime caracterizado como maus-tratos a animais, arcará com os custos do tratamento veterinário e recuperação do animal vítima de maus- tratos.
+**Art. 8º-T.** A pessoa ou entidade, no âmbito do Estado do Amazonas, praticante de crime caracterizado como maus-tratos a animais, arcará com os custos do tratamento veterinário e recuperação do animal vítima de maus-tratos.
 
 **Parágrafo único.** Esta Lei abrange crimes realizados contra fauna silvestre e doméstica.
 
@@ -35,7 +35,7 @@ DECRETA:
 
 **Art. 8º-W.** A fiscalização e a aplicação de multas serão de responsabilidade de órgãos e instituições estaduais, determinados pelo Poder Executivo.
 
-**Art. 8º-X.** Para melhor utilização dos valores arrecadados com multas, o Poder Executivo poderá reverter parte de tais montantes para o custeio de programas e ações de prevenção e conscientização sobre este tema e apoio a entidades e projetos voltados para o bem- estar animal, com preferência para a cidade em que ocorreu o atropelamento.”(NR)
+**Art. 8º-X.** Para melhor utilização dos valores arrecadados com multas, o Poder Executivo poderá reverter parte de tais montantes para o custeio de programas e ações de prevenção e conscientização sobre este tema e apoio a entidades e projetos voltados para o bem-estar animal, com preferência para a cidade em que ocorreu o atropelamento.”(NR)
 
 **Art. 2º** Fica Revogada a Lei nº 5.408, de 24 de fevereiro de 2021.
 

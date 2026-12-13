@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137900
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137900/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137900"
-sha256_texto: "bc257f1d4dfcee2cf77a4e837a73503f0782ef41dc4ce7accb3aea9ad3bc72b5"
+sha256_texto: "cc8c076a0bb7007f7e8e9de4593ff3336738c0ba0a721a58e2bd3e9a3e3219a6"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98056, de 25 de março de 2024
@@ -60,7 +60,7 @@ A classificação de mercadorias nas subposições de uma mesma posição é det
 
 As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
-9. Sem ser concebida especificamente para uso em banheiras e cozinhas, nem ser utilizada em refrigeração ou em equipamentos a gás, a válvula em questão, por aplicação da RGC 1, classifica- se no item 8481.80.9, que possui as seguintes aberturas em subitens:
+9. Sem ser concebida especificamente para uso em banheiras e cozinhas, nem ser utilizada em refrigeração ou em equipamentos a gás, a válvula em questão, por aplicação da RGC 1, classifica-se no item 8481.80.9, que possui as seguintes aberturas em subitens:
 
 8481.80.9 Outros 8481.80.91 Válvulas tipo aerossol 8481.80.92 Válvulas solenoides 8481.80.93 Válvulas tipo gaveta 8481.80.94 Válvulas tipo globo 8481.80.95 Válvulas tipo esfera 8481.80.96 Válvulas tipo macho 8481.80.97 Válvulas tipo borboleta 8481.80.99 Outros
 

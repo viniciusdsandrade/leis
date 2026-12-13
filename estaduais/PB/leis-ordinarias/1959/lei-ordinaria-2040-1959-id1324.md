@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAÍBA LEl N. 2010 de 13 de Abril de 19 59 Revoga dispositivo de lei e dá outras pro- vidências.
+GOVÊRNO DA PARAÍBA LEl N. 2010 de 13 de Abril de 19 59 Revoga dispositivo de lei e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

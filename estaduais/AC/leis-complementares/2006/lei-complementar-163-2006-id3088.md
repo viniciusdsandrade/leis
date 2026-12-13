@@ -39,7 +39,7 @@ b) grupamento de classe de cargos de Funções Gratificadas - FG.
 
 funcional, de acordo com a formação inerente ao cargo, para os integrantes da alínea “b”.
 
-**§ 2º** Caberá ao presidente do Tribunal, mediante proposta dos respectivos titulares, a nomeação e exoneração dos detentores dos cargos em comissão existentes nos gabinetes dos conselheiros e do procurador- chefe do Ministério Público Especial junto ao Tribunal de Contas do Estado do Acre.
+**§ 2º** Caberá ao presidente do Tribunal, mediante proposta dos respectivos titulares, a nomeação e exoneração dos detentores dos cargos em comissão existentes nos gabinetes dos conselheiros e do procurador-chefe do Ministério Público Especial junto ao Tribunal de Contas do Estado do Acre.
 
 **§ 3º** Os servidores no exercício de cargos comissionados, de livre nomeação e exoneração, não poderão perceber quaisquer outras vantagens, sob qualquer título, além da remuneração estabelecida em lei própria.” (NR)
 

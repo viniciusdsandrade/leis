@@ -19,7 +19,7 @@ GOVBRNO DA PARA1BA
 
 LEI N. 0 s .139 , de 24 de maio de 19 89
 
-Reconhece de Utilidade Pública a Asso- ciação dos Moradores do Conjunto Residencial D. Glauce Burity e dá outras providências.
+Reconhece de Utilidade Pública a Associação dos Moradores do Conjunto Residencial D. Glauce Burity e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
@@ -27,7 +27,7 @@ Art. lQ - Fica reconhecida como entidade de Utilidade Pública a Associação do
 
 Art. 2Q - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 24 de maio de 1989; 101Q da Proclamação da República •
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 24 de maio de 1989; 101Q da Proclamação da República •
 
 . .\_ r; . .\_\_\_\_\_\_\_\_\_\_ rL --t TARC!SIO DE MIRANDÂ°BURITY Governador
 

@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta 
 
 **Art. 29** - Fica, de igual modo, autorizado o Go - vêrno do Estado a abrir o crédito especial para fazer face às des pesas decorrentes do auxílio pedido.
 
-**Art. 39** - 4 presente Lei entrará en vigor na da- ta de sua publicação, revocudas es disposições em contrário. Palácio do Covêrno do Estado da Paraiba, em João Pessoa, 31 de Joneiro de 1959, 719 de Froclamação da República. 2 caro 1or tue
+**Art. 39** - 4 presente Lei entrará en vigor na data de sua publicação, revocudas es disposições em contrário. Palácio do Covêrno do Estado da Paraiba, em João Pessoa, 31 de Joneiro de 1959, 719 de Froclamação da República. 2 caro 1or tue
 
 PUBLICADO NO D.O. TESTA LAIA Em 4/ 2/10 5-9

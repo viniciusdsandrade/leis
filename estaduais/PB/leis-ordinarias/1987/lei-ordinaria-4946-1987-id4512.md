@@ -21,15 +21,15 @@ LEI N. 4.946 Fixa valores dos níveis iniciais de vencimento das categorias func
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Os níveis iniciais de vencimento das Categorias Funcionais GPC-601 a GPC-612, integrantes do Grupo Ocupacional Policia Ci- vil, Código GPC-600, são os constantes das Tabelas 1 a 5 do ANEXO I a esta Lei.
+**Art. 18** - Os níveis iniciais de vencimento das Categorias Funcionais GPC-601 a GPC-612, integrantes do Grupo Ocupacional Policia Civil, Código GPC-600, são os constantes das Tabelas 1 a 5 do ANEXO I a esta Lei.
 
-**Art. 28** - Os niveis iniciais de vencimento das Categorias Funcionais CIPES-1101 a CIPES-1104, integrantes do Grupo Ocupacional Cien- cia, Pesquisa e Tecnologia, Código CIPES-1100, são os constantes da Tabela Única do ANEXO II a esta Lei.
+**Art. 28** - Os niveis iniciais de vencimento das Categorias Funcionais CIPES-1101 a CIPES-1104, integrantes do Grupo Ocupacional Ciencia, Pesquisa e Tecnologia, Código CIPES-1100, são os constantes da Tabela Única do ANEXO II a esta Lei.
 
 **Parágrafo único** - Decreto do Poder Executivo estabelecerá os critérios de ascensão funcional para os integrantes do Grupo Ocupacio - nal de que trata este artigo.
 
-**Art. 39** - Os niveis iniciais de vencimento da Categoria Funcional SAJ-1402, integrantes do Grupo Ocupacional Serviços de Assistên- cia Judiciária, Código SAJ-1400, são os constantes da Tabela Única, do A- NEXO III a esta Lei.
+**Art. 39** - Os niveis iniciais de vencimento da Categoria Funcional SAJ-1402, integrantes do Grupo Ocupacional Serviços de Assistência Judiciária, Código SAJ-1400, são os constantes da Tabela Única, do A- NEXO III a esta Lei.
 
-**Art. 48** - Fica criado no Serviço Civil da Administração Di reta do Poder Executivo o Grupo Ocupacional Outros Serviços Técnico-Cientí- ficos designado pelo Código STC-1900, que será composto das seguintes cate- gorias funcionais:
+**Art. 48** - Fica criado no Serviço Civil da Administração Di reta do Poder Executivo o Grupo Ocupacional Outros Serviços Técnico-Cientí- ficos designado pelo Código STC-1900, que será composto das seguintes categorias funcionais:
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 20 0811937 SECRETARIA DO GOVERNO
 
@@ -39,11 +39,11 @@ II - Arquiteto, Código STC-1902;
 
 III - Engenheiro, Código STC-1903.
 
-**§ 19** - O número de cargos e o valor do nivel ini- cial de vencimento das categorias funcionais ora criadas são constantes da Tabela Única do ANEXO IV a esta Lei.
+**§ 19** - O número de cargos e o valor do nivel inicial de vencimento das categorias funcionais ora criadas são constantes da Tabela Única do ANEXO IV a esta Lei.
 
 **§ 29** - Ao Grupo Ocupacional Outros Serviços Técni co-Científicos, Código STC-1900, é atribuída Gratificação de Ativi dade correspondente a 20% (vinte por cento) do valor do nível de vencimento a que pertencer o funcionário.
 
-**Art. 59** - Passarão a integrar as categorias fun - cionais referidas no artigo anterior, mediante enquadramento, por transposição, transformação ou acesso, os atuais ocupantes de car- gos ou funções de Agrônomo, Arquiteto, Engenheiro ...(VETADO) .... pertencentes ao Grupo Outras Atividades de Nivel Superior, Código ANS-900, e ao Quadro Especial, de que tratam a Lei n° 4.021/78, e a Lei Complementar n° 25/81 e, ainda, os servidores contratados pe lo regime da Consolidação das Leis do Trabalho, para as funções re feridas neste artigo.
+**Art. 59** - Passarão a integrar as categorias fun - cionais referidas no artigo anterior, mediante enquadramento, por transposição, transformação ou acesso, os atuais ocupantes de cargos ou funções de Agrônomo, Arquiteto, Engenheiro ...(VETADO) .... pertencentes ao Grupo Outras Atividades de Nivel Superior, Código ANS-900, e ao Quadro Especial, de que tratam a Lei n° 4.021/78, e a Lei Complementar n° 25/81 e, ainda, os servidores contratados pe lo regime da Consolidação das Leis do Trabalho, para as funções re feridas neste artigo.
 
 Parágrafo Único - O enquadramento no GRUPO STC-1900 será feito mediante requerimento dirigido ao Secretário da Adminis tração, devendo o pedido ser instruído com a documentação comproba tória da situação funcional do servidor ... (VETADO) ...
 
@@ -59,11 +59,11 @@ XO referido no artigo precedente.
 
 I - a partir de 19 de agosto de 1987, relativamen te aos valores fixados no artigo 69 e ANEXOS I a IV;
 
-II - a partir da data do deferimento do pedido, re lativamente às disposições do Parágrafo único do artigo 29 e Pará- grafo único do artigo 59 desta Lei.
+II - a partir da data do deferimento do pedido, re lativamente às disposições do Parágrafo único do artigo 29 e Parágrafo único do artigo 59 desta Lei.
 
-**Art. 10** - Revogados o art. 17, e seus incisos, da Lei n° 4.830/86 e demais disposições em contrário, esta Lei en- tra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de agosto de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário do Interior e Justiça Manoel Sales Sobrinho Secretário da Administração
+**Art. 10** - Revogados o art. 17, e seus incisos, da Lei n° 4.830/86 e demais disposições em contrário, esta Lei entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 19 de agosto de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário do Interior e Justiça Manoel Sales Sobrinho Secretário da Administração
 
-GOVERNO DO ESTADO DA PARAÍBA VETO PARCIAL Com base na atribuição que me é conferida no in- ciso IV- do Art. 60, da Constituição do Estado, veto, no Art. 5? da presente Lei, a introdução da categoria de Geólogo, como in- tegrante do Grupo Ocupacional outros Serviços Técnicos - Cienti ficos, Cód. STC - 1.900, não configurada no Art. 49 da mesma Lei, ao lado das categorias funcionais de Agrônomo, Arquiteto e Engenheiro. Por outro lado, fica vetada, no Parágrafo Único do mesmo Art. 5°, a sua parte final, que constem a expressão "cu jo deferimento não excederá os 30 dias úteis". Referida expres- são, ao estabelecer limite para o julgamento dos processos, re tira do administrador sua plena capacidade de bem decidir sobre a multiplicidade dos casos submetidos à sua apreciação. Palácio do Governo do Estado da Paraíba, em 11 de Agosto de 1987. TARCISIO DE MIRANDA BURITY GOVERNADOR Cód. 11000.001
+GOVERNO DO ESTADO DA PARAÍBA VETO PARCIAL Com base na atribuição que me é conferida no inciso IV- do Art. 60, da Constituição do Estado, veto, no Art. 5? da presente Lei, a introdução da categoria de Geólogo, como integrante do Grupo Ocupacional outros Serviços Técnicos - Cienti ficos, Cód. STC - 1.900, não configurada no Art. 49 da mesma Lei, ao lado das categorias funcionais de Agrônomo, Arquiteto e Engenheiro. Por outro lado, fica vetada, no Parágrafo Único do mesmo Art. 5°, a sua parte final, que constem a expressão "cu jo deferimento não excederá os 30 dias úteis". Referida expressão, ao estabelecer limite para o julgamento dos processos, re tira do administrador sua plena capacidade de bem decidir sobre a multiplicidade dos casos submetidos à sua apreciação. Palácio do Governo do Estado da Paraíba, em 11 de Agosto de 1987. TARCISIO DE MIRANDA BURITY GOVERNADOR Cód. 11000.001
 
 NÍVEL INICIAL DE VENCIMENTO (CZ$) 9.935,00 9.030,00 8.210,00 CLASSES CATEGORIA FUNCIONAL : DELECADO DE POLÍCIA GRUPO: POLÍCIA CIVIL
 
@@ -119,4 +119,4 @@ REPUBLICADO NO D. OFICIAL DESTA DATA \_/ 19
 
 LEI N° 4.946, de
 
-de agosto de 1987 SECRETARIA DO GOVERNO Fixa valores dos níveis inici - ais de vencimento das categorias fun - cionais que especifica, cria grupo o- cupacional e categorias funcionais, e dá outras providências. ... REPUBLICADO POR INCORREÇÃO D.O. de 20.08.87
+de agosto de 1987 SECRETARIA DO GOVERNO Fixa valores dos níveis inici - ais de vencimento das categorias fun - cionais que especifica, cria grupo ocupacional e categorias funcionais, e dá outras providências. ... REPUBLICADO POR INCORREÇÃO D.O. de 20.08.87

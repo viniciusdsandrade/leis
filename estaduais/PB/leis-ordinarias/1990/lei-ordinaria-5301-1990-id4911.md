@@ -17,7 +17,7 @@ GOV~RNO é DA PARA1BA
 
 LEI N.° 5.301 , de 18 de julho de 19 90
 
-Autoriza concessão de pensão e dá ou- tras providências.
+Autoriza concessão de pensão e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
@@ -25,7 +25,7 @@ Art. lQ - Fica o Poder Executivo autorizado a conceder uma pensão, no valor do 
 
 **Art. 20** - A presente Lei entrará em vigor na data da sua publicação, correndo as despesas por conta da verba orçamentária própria.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 18 de julho de 1990; 1020 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de julho de 1990; 1020 da Proclamação da República.
 
 ~ ,. fYf..,./ l-- TARC !S IO DE MIRANDA BURITY GOVERNADOR
 

@@ -107,7 +107,7 @@ V - as ações de impugnação de filiação, negatória de paternidade e outras
 
 VI - declarar ausência, arrecadar herança jacente e bens de ausentes ou vagos;
 
-VII - nomear curadores, tomar-lhes as contas, removê- los e destitui-los nos casos de interdição de incapazes, pródigos e toxicômanos;
+VII - nomear curadores, tomar-lhes as contas, removê-los e destitui-los nos casos de interdição de incapazes, pródigos e toxicômanos;
 
 VIII - dar curador a nascituro;
 
@@ -227,7 +227,7 @@ art. 274, cumpre ao servidor encarregado pela distribuição proceder à compens
 
 1-:.. em todo o Estado:
 
-a) os declarados em lei federal (1 º de janeiro, 21 de abril, 1° de maio, 7 de setembro, 2 de novembro, 15 de novembro, 25 de dezembro~ Lei Federal nº 10.607/2002); a terça-feira de carnaval, a sexta- feira da paixão, o dia 11 de agosto (fundação dos cursos jurídicos no Brasil), o dia 12 de outubro (culto público a Nossa Senhora Aparecida, padroeira do Brasil) e 8 de dezembro (Dia da Justiça);
+a) os declarados em lei federal (1 º de janeiro, 21 de abril, 1° de maio, 7 de setembro, 2 de novembro, 15 de novembro, 25 de dezembro~ Lei Federal nº 10.607/2002); a terça-feira de carnaval, a sexta-feira da paixão, o dia 11 de agosto (fundação dos cursos jurídicos no Brasil), o dia 12 de outubro (culto público a Nossa Senhora Aparecida, padroeira do Brasil) e 8 de dezembro (Dia da Justiça);
 
 b) a data magna do Estado fixada em lei estadual;
 

@@ -21,15 +21,15 @@ Dá nova redação ao Art. 10, da Lei nQ 5.201, de 24 de novembro de 1989.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - O Art. 10, da Lei nQ 5.201, de 24 de novem- bro de 1989, que define as Serventias Estatizadas do Foro Judicial do Estado e institui o seu Quadro Permanente de Pessoal, passa a vigorar com a seguinte redação:
+Art. lQ - O Art. 10, da Lei nQ 5.201, de 24 de novembro de 1989, que define as Serventias Estatizadas do Foro Judicial do Estado e institui o seu Quadro Permanente de Pessoal, passa a vigorar com a seguinte redação:
 
-"Art. 10 - Os Oficiais de Justiça e os Escrivães, que prestam serviços junto as Varas Criminais, Família, Juizado de Meno- res, Fazenda Pública, Registro Público e Comarcas de la e 2a Entrãn- cias, perceberão a gratificação a que se refere o artigo 3Q, inciso I e I I I da Lei nQ 5.072, de 23.08.88 acrescida de 1/3 (um terço), a tí- tulo de compensação."
+"Art. 10 - Os Oficiais de Justiça e os Escrivães, que prestam serviços junto as Varas Criminais, Família, Juizado de Menores, Fazenda Pública, Registro Público e Comarcas de la e 2a Entrãn- cias, perceberão a gratificação a que se refere o artigo 3Q, inciso I e I I I da Lei nQ 5.072, de 23.08.88 acrescida de 1/3 (um terço), a título de compensação."
 
 Art. 2Q - As despesas necessárias ao cumprimento desta
 
 Lei correrão por conta dos recursos orçamentários próprios do Poder Judiciário do Estado.
 
-Art. 3Q - Esta Lei entrará em vigor na data de sua pu- blicação.
+Art. 3Q - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. 4Q - Revogam-se as disposições em contrário.
 

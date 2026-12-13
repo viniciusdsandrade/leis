@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA LEl Nº 1.969 de 28 de Janeiro de 19 59 Retifica acôrdos celebrados en tre o Estado da Paraíba e a Uniao, e dá outras providências.
 
-O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei: Art. lº - Ficam aprovados e ratificados para todos OS efeitos os acôrdos celebrados entre o Govêrno do Estado da Paraíba e da União, em datas de 14 e 24 de Julho de 1958, para instalação de duas escolas de iniciação agrícola, nos municípios de Souza e Patos , resnectivamente.
+O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Ficam aprovados e ratificados para todos OS efeitos os acôrdos celebrados entre o Govêrno do Estado da Paraíba e da União, em datas de 14 e 24 de Julho de 1958, para instalação de duas escolas de iniciação agrícola, nos municípios de Souza e Patos , resnectivamente.
 
 **Art. 29** - Para cumprimento das obrigações assumidas nos referidos acôrdos, é o Executivo autorizado a abrir o crédito especial de cr$ 800.000,00 (oitocentos mil cruzeiros), com vigência em dois (2) exercícios, correspondente às cotas iniciais de sua execução.
 

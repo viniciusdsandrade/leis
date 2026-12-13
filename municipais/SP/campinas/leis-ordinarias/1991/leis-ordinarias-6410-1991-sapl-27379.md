@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/27379"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1991/27379/27379_texto_integral.pdf"
 sha256_fonte: "5a4e89d26d46b002fea39ee15baceef0b1e4c563c2c2f6b5a725e1dc2187de10"
-sha256_texto: "33be174765637a9b1d4fb024d0ce195e2628d10442b84d8e72c81c38305f3850"
+sha256_texto: "316b43f85d626e62e4352c601e23993813c815c0c75f13c0300ff9587b6c248a"
 baixado_em: "2026-10-30"
 ---
 
@@ -35,7 +35,7 @@ IV – opinar sobre os planos de incremento ao turismo, propostos por entidades 
 
 V – sugerir certames e festejos oficiais visando a difusão dos acontecimentos culturais, sociais e turísticos do Município;
 
-VI - propor aos órgãos competentes a programação e a execução de obras de infra- estrutura, visando aproveitar, para finalidades turísticas, os recursos históricos, paisagísticos, artísticos e materiais do município;
+VI - propor aos órgãos competentes a programação e a execução de obras de infra-estrutura, visando aproveitar, para finalidades turísticas, os recursos históricos, paisagísticos, artísticos e materiais do município;
 
 VII – opinar na elaboração do calendário turístico do Município;
 

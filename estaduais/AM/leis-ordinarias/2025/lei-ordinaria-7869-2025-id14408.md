@@ -39,7 +39,7 @@ V – fomentar campanhas de conscientização sobre os benefícios da Terapia RE
 
 VI – oferecer tratamentos inovadores e eficazes, proporcionando um ambiente mais favorável à recuperação dos pacientes.
 
-**Art. 4º** A implementação da Terapia REAC será realizada de forma gradativa observando- se:
+**Art. 4º** A implementação da Terapia REAC será realizada de forma gradativa observando-se:
 
 I – a definição de critérios técnicos e científicos para a sua aplicação;
 

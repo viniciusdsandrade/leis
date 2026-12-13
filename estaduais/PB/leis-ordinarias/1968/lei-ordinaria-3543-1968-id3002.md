@@ -33,7 +33,7 @@ NOD. PLIF DESTA DATA - 26/ 7 \_/ 1:68
 
 - 2 -
 
-**Art. 49** - O Diretor Geral será assistido por una Conda são de Controle Financeiro (C.C.F.) composta de 3 (trés) nembros, noneados polo Governador do Estado, sendo 1 (un) representante do Instituto Nacio- nal de Pôsos e Medidas, 1 (um) representante da Seoretaria Ixtraordinaria de Planajamento e Coordenação Boonômica • 1 (un) representante da Seoreta- ria das Finanças.
+**Art. 49** - O Diretor Geral será assistido por una Conda são de Controle Financeiro (C.C.F.) composta de 3 (trés) nembros, noneados polo Governador do Estado, sendo 1 (un) representante do Instituto Nacional de Pôsos e Medidas, 1 (um) representante da Seoretaria Ixtraordinaria de Planajamento e Coordenação Boonômica • 1 (un) representante da Seoreta- ria das Finanças.
 
 **Art. 50** - Compete è Comissão de Controle Financeiro:
 
@@ -43,9 +43,9 @@ b) examinar o relatório sobre as atividades do Órgão • o balanço anual con
 
 e) aprovar, sa últiza remião do ano, o plano de des- posas proposto pelo Diretor Geral do Órgão, para o exercício soguinta;
 
-d) propor ao Diretor Geral as medidas que julgar con- venientes • necessárias ao porfeito funcionamento do órgão • melhor con - trole de sua recoita e despesa.
+d) propor ao Diretor Geral as medidas que julgar convenientes • necessárias ao porfeito funcionamento do órgão • melhor con - trole de sua recoita e despesa.
 
-**Art. 68** - O mandato dos membros da Conlasão de Con- trole Financoiro será de dois anos • poderá sor renovado por mais un pe- riodo. $ 18 - À presença dos sombros da Comissão às reu miãos será obrigatória, perdendo o mandato aquele que faltar a 3 (tres) reimiõos consocutiras ou a 6 (Bois) alternadas, salvo notivo de fórça naior devidamente comprovada, ficando en qualquer dos casos, sem direito à gra- tificação.
+**Art. 68** - O mandato dos membros da Conlasão de Controle Financoiro será de dois anos • poderá sor renovado por mais un periodo. $ 18 - À presença dos sombros da Comissão às reu miãos será obrigatória, perdendo o mandato aquele que faltar a 3 (tres) reimiõos consocutiras ou a 6 (Bois) alternadas, salvo notivo de fórça naior devidamente comprovada, ficando en qualquer dos casos, sem direito à gratificação.
 
 **§ 29** - O Presidente da Condasão de Controle Financoi ro sorá escolhido pelos sous membros, por meio de votação, no infeio de cada ano.
 
@@ -63,23 +63,23 @@ a) dirigir, coordenar e fiscalizar as atividados do Instituto;
 
 b) admitir passoal, contratado na forma da legialação trabalhista, modiante previa autorização do Corernador do Retado;
 
-e) demitir os contratados que infrigirem as normas es- tabelecidas nos leis trabalhistas ou as regras disciplinares do IPEM-PB;
+e) demitir os contratados que infrigirem as normas estabelecidas nos leis trabalhistas ou as regras disciplinares do IPEM-PB;
 
-d) propor quaisquer proridencias que visem aprimorar a efloiência e o rendimento das atividades metrológicas desenvolvidas no Eg tado da Paraíba; •) autorizar despesas e determinar todos os pagamentos do pessoal, material • sorviços do Instituto; 1) apresentar, até o dia 30 (trinta) de novembro de eg da ano, à Comissão de Controle Financeiro, para exane • deliberação, a pro- posta orçamentária e o prograna de trabalho do exercício seguinte;
+d) propor quaisquer proridencias que visem aprimorar a efloiência e o rendimento das atividades metrológicas desenvolvidas no Eg tado da Paraíba; •) autorizar despesas e determinar todos os pagamentos do pessoal, material • sorviços do Instituto; 1) apresentar, até o dia 30 (trinta) de novembro de eg da ano, à Comissão de Controle Financeiro, para exane • deliberação, a proposta orçamentária e o prograna de trabalho do exercício seguinte;
 
 g) encarinhar à C.C.F. a prestação de contas anual do IPR4-FB;
 
-h) movimentar, juntamente con o Chafe do Setor de Con- tabilidade do Órgão, os depósitos bancários correspondentes aos recursos or gamentários, bon como os decorrentes de tributos arrecadados pelo IPEL-PB,
+h) movimentar, juntamente con o Chafe do Setor de Contabilidade do Órgão, os depósitos bancários correspondentes aos recursos or gamentários, bon como os decorrentes de tributos arrecadados pelo IPEL-PB,
 
 - 1 - atendidos os térmos da delegação e o acórdo dela decorrente e os recebidos de outros órgãos qua, no Estado, sejam autorizádos para o exercício das atl ridades metrológicas; 1) movimentar os recursos inscritos no Fundo Is- tadual de Metrologia;
 
 J) adquirir bons nóveis, imóveis e sonoventes • equipanentos técnicos e científicos, mediante aprovação da C.C.P., quando importarem valór superior a 50 (cinquenta) vezes o Salário Mínimo vigente na região; 1) assinar convénios relativos à netrologia, tanto com o INPM ou quaisquer outras entidades;
 
-n) elaborar o Regulamento do IPELPB, euja aprova- ção é da competência do Secretário Extraordinário do Planejanento • Coorde- nação Econômica;
+n) elaborar o Regulamento do IPELPB, euja aprovação é da competência do Secretário Extraordinário do Planejanento • Coordenação Econômica;
 
 n) fixar as atribuições das divisõos e respoctivos serviços, tendo en vista suas finalidados; •) homologar os autos de infração • fixar as penal1 dades correspondentes, de acórdo con a legialação metrológica en vigór}
 
-p) recorrer ex-ofício de sua decisão ao Diretor Ge- ral do IMPM, quando esta for contrária ao auto de infração,
+p) recorrer ex-ofício de sua decisão ao Diretor Geral do IMPM, quando esta for contrária ao auto de infração,
 
 q) receber os recursos interpostos contra decisões do IPELFE e dos denais orgãos a éste subordinados, encaminhando-os, devida nente informados, ao Diretor Geral do INPM.
 
@@ -101,13 +101,13 @@ b) o produto de juros de depósitos bancários, inclua1 ve os provenientes de re
 
 **Art. 13** - Os recursos do IPEL-PB serão depositados no Banco do Istado da Paraíba S/A e movimentados de acordo com o que precoitua o artigo 99, letra ht, da presente le1.
 
-**Art. 14** - Fica criado no IPRIPB, para os fins provis tos no artigo 68, itens na" e br, do Decreto-Lei ne 240, de 28 de forerei- ro de 1967, o Fundo Estadual de Metrologia (FEM), destinado a financiar su- pletivamente o aparelhamento, custeio e manutenção dos serviços metroló - gicos.
+**Art. 14** - Fica criado no IPRIPB, para os fins provis tos no artigo 68, itens na" e br, do Decreto-Lei ne 240, de 28 de forerei- ro de 1967, o Fundo Estadual de Metrologia (FEM), destinado a financiar supletivamente o aparelhamento, custeio e manutenção dos serviços metroló - gicos.
 
 **Parágrafo único** - Constituem recursos do Fundo Beta- dual de Metrologia:
 
-a) a percentagen das taxas • multas por infração às regras metrológicas, que lhe caiban nos térmos do ato de delegação • de a- côrdo assinado entre o IPRI-PB • o INPM}
+a) a percentagen das taxas • multas por infração às regras metrológicas, que lhe caiban nos térmos do ato de delegação • de acôrdo assinado entre o IPRI-PB • o INPM}
 
-b) quaisquer receitas provenientes de sorviços de na- tureza metrológica, seja por neio de convênios assinados ou de acordos pre- ristos em le1.
+b) quaisquer receitas provenientes de sorviços de natureza metrológica, seja por neio de convênios assinados ou de acordos pre- ristos em le1.
 
 **Art. 15** - O IPHL-PP terá a seguinte organização: •) Gabinata do Diretor Geral;
 
@@ -125,14 +125,14 @@ d) Divisão Técnica.
 
 **Parágrafo único** - O pessoal contratado trabalhará sob o regine da Legialação Trabalhista e em nenhuna hipótese poderá obter a condição de servidores públicos.
 
-**Art. 18** - É assegurada aos agentes netrológicos, no exercício de suas atribuições, garantia de litre acesso a todos os locais onde se fabriquem, usem ou exponham à renda nedidas ou instrumentos de me- dir, ou onde se acondicionem ou rendan mercadorias.
+**Art. 18** - É assegurada aos agentes netrológicos, no exercício de suas atribuições, garantia de litre acesso a todos os locais onde se fabriquem, usem ou exponham à renda nedidas ou instrumentos de medir, ou onde se acondicionem ou rendan mercadorias.
 
 **Art. 19** - Estabolocidas em Regimento Interno as atri- buiçõos dos orgãos nonores do IPEL-PB, poderá ser arbitrada gratificação aos Chefes de Divisão ou Serriço do IPEM-PB.
 
-**Parágrafo único** - Bosa gratificação será criada por ato do Diretor Geral e submetida ao Secretário Extraordinario do Planeja- mento e Coordenação Econónica, aprovada pelo Governador do Estado.
+**Parágrafo único** - Bosa gratificação será criada por ato do Diretor Geral e submetida ao Secretário Extraordinario do Planejamento e Coordenação Econónica, aprovada pelo Governador do Estado.
 
 **Art. 20** - Nomoado o Diretor Geral éste submeterá, atravás do Secretário do Planejanento e Coordenação Econônica, o quadro de pessoal da autarquia à aprovação do Gorernador do Estado.
 
 **Art. 21** - Fica o Foder Executivo autorizado a abrir crédito especial na quantia de até N$ 100.000,00 (com ni] cruzeiros novos) para atender às despesas com instalação e implantação do IPEM-PB.
 
-**Art. 22** - Esta Lei entrara en rigor na data de sua pu- blicação, revogadas as disposições en contrário. Palácio do Gorérno do Estado da Paraíba, en João Possoa 24 de Julhe de 1968; 80ª da Froclanação da República. paulaı
+**Art. 22** - Esta Lei entrara en rigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Gorérno do Estado da Paraíba, en João Possoa 24 de Julhe de 1968; 80ª da Froclanação da República. paulaı

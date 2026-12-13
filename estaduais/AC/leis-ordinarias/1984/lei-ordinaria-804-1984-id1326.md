@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 **LEI N. 804, DE 3 DE DEZEMBRO DE 1984**
 
-**“Considera de utilidade pública a Asso-ciação dos Moradores do Bairro Abraão Alab.”**
+**“Considera de utilidade pública a Associação dos Moradores do Bairro Abraão Alab.”**
 
 **O GOVERNADOR DO ESTADO DO ACRE**
 

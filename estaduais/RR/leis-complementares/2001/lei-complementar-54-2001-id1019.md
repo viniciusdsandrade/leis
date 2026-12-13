@@ -123,7 +123,7 @@ Paragrafo Unico. O inicio da contribuicao facultativa devera ser contemporaneo a
 
 Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-38 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA thds 0 fi,vvw. aqui,
 
-**Art. 10.** A gestao economico-financeira dos recursos garantidores sera realizada mediante atos e criterios que prestigiem a maxima seguranca, rentabilidade, solvencia e liquidez dos recursos, garantindo- se a permanente correspondencia entre as disponibilidades e exigibilidades do Regime Proprio de Previdencia Estadual.
+**Art. 10.** A gestao economico-financeira dos recursos garantidores sera realizada mediante atos e criterios que prestigiem a maxima seguranca, rentabilidade, solvencia e liquidez dos recursos, garantindo-se a permanente correspondencia entre as disponibilidades e exigibilidades do Regime Proprio de Previdencia Estadual.
 
 **§ 1°** Sera assegurado pleno acesso do participante as informacOes relativas a gestao do Regime Proprio de Previdencia Estadual.
 
@@ -701,7 +701,7 @@ I - orgao expedidor;
 
 II - nome do servidor e seu numero de matricula,
 
-A ) A Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vis-ta - Roraima - Brasil CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410
+A ) A Pal6cio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410
 
 0 kiruito- aqta.
 

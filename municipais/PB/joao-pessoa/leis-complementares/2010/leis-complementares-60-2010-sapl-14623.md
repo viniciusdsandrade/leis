@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Autor Executivo Municip
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/14623"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2010/14623/14623_texto_integral.pdf"
 sha256_fonte: "f5ce52eff22a5d1f350c747bc96b799d68b9ea00fcf3ba15162f799852e1cf1d"
-sha256_texto: "d0c27ecfc864f665ed998e044263dc9f0b40e9ea928515268e49c0184fa24cf5"
+sha256_texto: "0388983ed03f31bc4a5b267c604ff7624b4b81a085bd8e1cc6b34c4b8f6c22b2"
 baixado_em: "2026-12-07"
 ---
 
@@ -105,9 +105,9 @@ Il - ensino superior - classe A; Especialização - classe B; Mestrado - classe 
 
 ##### SEÇÃO II DA CLASSIFICAÇÃO DAS UNIDADES ESCOLARES
 
-**Art. 12.** A classificação das unidades escolares nos cargos criados na forma do artigo 9° obedecerá aos seguintes critérios: 1 - às unidades de ensino tipo Padrão A serão compostas por 01 (um) diretor e 03 (três) vice- diretores, assim consideradas as que tiverem a sua capacidade máxima instalada em número de alunos e funcionarem nos 03 (três) turnos, com turmas de Educação Infantil e do 1° (primeiro) ao 9° (nono) ano do Ensino Fundamental, Programas de Educação de Jovens e Adultos, ou, apenas, com turmas dos anos finais do Ensino Fundamental;
+**Art. 12.** A classificação das unidades escolares nos cargos criados na forma do artigo 9° obedecerá aos seguintes critérios: 1 - às unidades de ensino tipo Padrão A serão compostas por 01 (um) diretor e 03 (três) vice-diretores, assim consideradas as que tiverem a sua capacidade máxima instalada em número de alunos e funcionarem nos 03 (três) turnos, com turmas de Educação Infantil e do 1° (primeiro) ao 9° (nono) ano do Ensino Fundamental, Programas de Educação de Jovens e Adultos, ou, apenas, com turmas dos anos finais do Ensino Fundamental;
 
-Il - às unidades de ensino tipo Padrão B serão integradas por 01 (um) diretor e 02 (dois) vice- diretores, assim consideradas as que tiverem a sua capacidade máxima instalada em número de alunos e funcionarem nos 02 (dois) turnos, com turmas de Educação Infantil e do 1° (primeiro) ao 9° (nono) ano do Ensino Fundamental, Programas de Educação de Jovens e Adultos, ou, apenas, com turmas dos anos iniciais do Ensino Fundamental;
+Il - às unidades de ensino tipo Padrão B serão integradas por 01 (um) diretor e 02 (dois) vice-diretores, assim consideradas as que tiverem a sua capacidade máxima instalada em número de alunos e funcionarem nos 02 (dois) turnos, com turmas de Educação Infantil e do 1° (primeiro) ao 9° (nono) ano do Ensino Fundamental, Programas de Educação de Jovens e Adultos, ou, apenas, com turmas dos anos iniciais do Ensino Fundamental;
 
 III - serão também consideradas unidades de escolas tipo Padrão B, compostas por 01 (um) diretor e 02 (dois) vice-diretores, as que não tiverem a sua capacidade máxima instalada em número de alunos, mesmo que funcionem em três turnos, com turmas de Educação Infantil e do 1° (primeiro) ao 9°
 

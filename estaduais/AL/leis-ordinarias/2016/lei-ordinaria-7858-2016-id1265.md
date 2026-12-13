@@ -301,7 +301,7 @@ II – a adoção de critérios expressos e objetivos de pontuação e avaliaç�
 
 **Art. 26.** A legislação usada na formulação de questão das provas dos concursos públicos é a vigente na data da publicação do edital.
 
-**Art. 27.** A bibliografia eventualmente indicada vincula a banca examinadora e refere- se à edição indicada no edital normativo do concurso público.
+**Art. 27.** A bibliografia eventualmente indicada vincula a banca examinadora e refere-se à edição indicada no edital normativo do concurso público.
 
 **Parágrafo único.** É vedada a indicação de obra rara, inédita ou com edição esgotada.
 

@@ -31,7 +31,7 @@ Art. 2Q - Ao servidor investido em ca~o
 
 ESTADO DE ROND6NIA
 
-de provimento em comissão, integrante do Grupo - Direção e Assessoramento Superiores, ~ facultado optar pela re~ tribuição de seu cargo efetivo ou emprego pe rrnanent.e , a- crescido de 20% (vinte por cento), do vencimento fixado para o cargo de provimento em comissão.
+de provimento em comissão, integrante do Grupo - Direção e Assessoramento Superiores, ~ facultado optar pela re~ tribuição de seu cargo efetivo ou emprego pe rrnanent.e , acrescido de 20% (vinte por cento), do vencimento fixado para o cargo de provimento em comissão.
 
 Mesa Diretora, em 01 de novembro de 1984
 

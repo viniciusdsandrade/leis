@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **§ 2º** (VETADO).
 
-**Art. 3º** A inscrição da vítima no cadastro único do Sistema Único de Saúde – SUS deverá nortear a ordem de atendimento das vítimas no serviço público de saúde, ressalvando- se os casos de risco iminente de dano irreversível, que impliquem a necessidade de intervenção imediata dos profissionais responsáveis pelo atendimento.
+**Art. 3º** A inscrição da vítima no cadastro único do Sistema Único de Saúde – SUS deverá nortear a ordem de atendimento das vítimas no serviço público de saúde, ressalvando-se os casos de risco iminente de dano irreversível, que impliquem a necessidade de intervenção imediata dos profissionais responsáveis pelo atendimento.
 
 **Art. 4º** Para a aplicação efetiva e eficaz dos dispositivos contidos na presente Lei, poderá ser promovida a capacitação e o treinamento dos profissionais de saúde para o acolhimento e a assistência às mulheres vítimas de violência doméstica e familiar, de forma humanizada e ética.
 

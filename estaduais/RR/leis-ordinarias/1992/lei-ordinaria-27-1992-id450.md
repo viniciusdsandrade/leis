@@ -31,9 +31,9 @@ III - instituições financeiras estaduais;
 
 IV - hospitais, laboratórios de análises clínicas e unidades sanitárias estaduais ou conveniados.
 
-**Art. 2o** - o conteúdo do dispositivo anterior deverá, o- brigatoriamente, ser fixado nos estabelecimentos mencionados.
+**Art. 2o** - o conteúdo do dispositivo anterior deverá, obrigatoriamente, ser fixado nos estabelecimentos mencionados.
 
-**Art. 3o** - Esta Lei entrará em vigor na data de sua pu- blicação.
+**Art. 3o** - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. 4Q - Revogam-se as disposições em contrário.
 

@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N.1.352, de 29 de novembro de 1955 Autoriza a abertura de credito es pecial para pagamento de dividas reconhe- cidas. • Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+LEI N.1.352, de 29 de novembro de 1955 Autoriza a abertura de credito es pecial para pagamento de dividas reconhecidas. • Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica o Poder Executivo autorizado a abrir o crédito especial de 0$ 2.400.000,00 (dois milhões, qua - trocentos mil cruzeiros), para atender, no presente exercicio, ao pagamento de dívidas reconhecidas pelo Govêrno do Estadoe re lativas a fornecimento de mercadoria ou prestações de serviços por parte de pessoas estranhas aos quadros dos seus servidores públicos.
 
-**Art. 20** - Esta Lei entrará em vigor na datado sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1955, 679 da Proclamação da Re- publica. Grit
+**Art. 20** - Esta Lei entrará em vigor na datado sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1955, 679 da Proclamação da Republica. Grit
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DÓ GOVERNADOR; 12-dezembró-1955 'ERARIO DO COVERNO

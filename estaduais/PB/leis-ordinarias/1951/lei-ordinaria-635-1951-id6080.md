@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Fica considerada de ut1l1aade pú blica a "Sociedade Beneficente 2 de Setembro", desta Capital.
 
-**Art. 28** - Revogam-se as disposições em con- trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1951; 638 da Proclamação da República. Jair pum de de lino
+**Art. 28** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de novembro de 1951; 638 da Proclamação da República. Jair pum de de lino
 
 Publicada no DIÁRIO OFICIAL de 1° do corrente. SECRETARIA DO GOVERNO, 1°-Dezembro-192-

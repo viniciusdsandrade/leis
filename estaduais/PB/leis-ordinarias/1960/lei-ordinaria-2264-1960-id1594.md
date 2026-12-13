@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA de 1960
 
 LEI N. 2.264 do 9 de Julho Autoriza o Govêrno do Estado a assumir respon sabilidade solidaria de emprestimo a ser contraido pela Prefeitura Municipal de Itaporanga.
 
-O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Lei:
+O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica o Govêrno do Estado autorizado a assumir respon sabilidade solidária de empréstimo, até o montante de 0$ 8.000.000,00 (oito milhões de cruzeiros), a ser contraido pela Prefeitura do Município de Itapo ranga, com o Banco Nacional de Desenvolvimento Econômico, Caixa Econômica Fe deral ou com qualquer outro estabelecimento de crédito.
 

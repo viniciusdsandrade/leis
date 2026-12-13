@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/7225"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1994/7225/7225_texto_integral.pdf"
 sha256_fonte: "2d02248bcf133a047fee553a8b83d36571f4b5db84c08279d8d4fe9743d76efb"
-sha256_texto: "2a0a6f4c8ff342951ac697a7d37890c328eb48ab73b7c13889d547421564a92b"
+sha256_texto: "4c989a5d60a815589a67ef36b02c7704b9e9ca6f455002c244fb57336d213972"
 baixado_em: "2026-10-30"
 ---
 
@@ -193,9 +193,9 @@ II – 100% (cem por cento) da multa e juros moratórios simples de 1% (um por c
 
 **Artigo 20** – Sempre que sejam omissos ou não mereçam fé às declarações ou esclarecimentos prestados, ou os documentos expedidos pelo sujeito passivo ou pelo terceiro legalmente obrigado mediante processo regular, a Administração pública poderá arbitrar o valor referido no artigo 12.
 
-Parágrafo 1º - Para determinação do valor arbitrado e conseqüente cálculo do imposto, serão consideradas as informações obtidas através de laudo técnico- pericial, passado por Engenheiro Civil ou Arquiteto, registrado no CREA – 6ª região, com curso de especialização em Perícias e Avaliações de Imóveis, segundo a Norma Brasileira Registrada (NBR-5676/81) e Normas do Instituto Brasileiro de Avaliações e Perícias (IBAPE), cujo laudo deverá ser munido de plantas, croquis, quadros de áreas, especificações e Anotação de Responsabilidade Técnica (ART).
+Parágrafo 1º - Para determinação do valor arbitrado e conseqüente cálculo do imposto, serão consideradas as informações obtidas através de laudo técnico-pericial, passado por Engenheiro Civil ou Arquiteto, registrado no CREA – 6ª região, com curso de especialização em Perícias e Avaliações de Imóveis, segundo a Norma Brasileira Registrada (NBR-5676/81) e Normas do Instituto Brasileiro de Avaliações e Perícias (IBAPE), cujo laudo deverá ser munido de plantas, croquis, quadros de áreas, especificações e Anotação de Responsabilidade Técnica (ART).
 
-Parágrafo 2º - Não caberá arbitramento quando o valor venal do imóvel originar- se de avaliação contraditória, administrativa ou judicial.
+Parágrafo 2º - Não caberá arbitramento quando o valor venal do imóvel originar-se de avaliação contraditória, administrativa ou judicial.
 
 **Artigo 21** – Pela infringência das obrigações tributarias desta lei para os quais não estejam previstas multas especificas serão impostas as seguintes penalidades.
 

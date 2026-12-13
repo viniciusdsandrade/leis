@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/28944/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28944/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "28944"
-sha256_texto: "c7aa30660b390d60805dd5cf0b8b3d8499dfa6a450dd83b078f8990d2b405f4e"
+sha256_texto: "c62dd252f15457393a2a6db8da9c5c368476f84f940717129908eaa5e3f104f1"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 614, de 23 de novembro de 1994
@@ -27,7 +27,7 @@ O MINISTRO DE ESTADO DA FAZENDA, no uso da atribuição que lhe ê conferida pel
 
 CÓDIGO DA TAB MERCADORIA
 
-8422.40.0100 "Ex" 001 - Máquina de embalar tubos de vidro e encapar as pontas do conjunto com polieti- leno encolhível, com velocidade de até 300 tubos/minuto.
+8422.40.0100 "Ex" 001 - Máquina de embalar tubos de vidro e encapar as pontas do conjunto com polietileno encolhível, com velocidade de até 300 tubos/minuto.
 
 8427.90.0000 "Ex" 001 - Empilhadeira com transportador de arrastamento para carregamento automático , diretamente sobre caminhões ou plataforma móvel.
 

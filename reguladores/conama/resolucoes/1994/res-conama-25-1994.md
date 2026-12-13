@@ -17,13 +17,13 @@ baixado_em: 2026-11-21
 
 RESOLUÇÃO CONAMA nº 25, de 7 de dezembro de 1994 Publicada no DOU no 248, de 30 de dezembro de 1994, Seção 1, páginas 21346-21347
 
-Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONA- MA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006
+Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONAMA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006
 
-Define vegetação primária e secundária nos estágios ini- cial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado do Ceará
+Define vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado do Ceará
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada pela Lei no 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199246, e tendo em vista o disposto em seu Regimento Interno, e Considerando a necessidade de se definir vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica em cumprimento ao disposto no artigo 6o do Decreto no 750, de 10 de fevereiro de 1993, na Resolução CONAMA nº 10, de 1 de outubro de 1993, e a fim de orientar os procedimentos para licenciamento de atividades florestais no Estado do Ceará, resolve:
 
-**Art. 1o** Vegetação primária é aquela de máxima expressão local, com grande diversi- dade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies.
+**Art. 1o** Vegetação primária é aquela de máxima expressão local, com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies.
 
 **Art. 2o** Vegetação secundária ou em regeneração é aquela resultante dos processos naturais de sucessão, após supressão total ou parcial da vegetação primária por ações antrópicas ou causas naturais, podendo ocorrer árvores remanescentes da vegetação primária.
 
@@ -61,7 +61,7 @@ d) epífitas em maior número de indivíduos e diversidade de espécies em rela�
 
 e) trepadeiras, quando presentes, são predominantemente lenhosas;
 
-f) serapilheira presente, variando conforme a estação do ano e a inclinação das ver- tentes;
+f) serapilheira presente, variando conforme a estação do ano e a inclinação das vertentes;
 
 g) diversidade biológica significativa;
 
@@ -73,7 +73,7 @@ Biomas
 
 III - Estágio avançado de regeneração:
 
-a) fisionomia arbórea dominante sobre as demais, formando dossel contínuo e unifor- me no porte, podendo apresentar árvores emergentes. Apresenta copas horizontalmente amplas;
+a) fisionomia arbórea dominante sobre as demais, formando dossel contínuo e uniforme no porte, podendo apresentar árvores emergentes. Apresenta copas horizontalmente amplas;
 
 b) DAP médio superior a 14 cm, área basal média superior a 14 m²/ha e altura média superior a 10 m;
 
@@ -81,7 +81,7 @@ c) epífitas com grande número de espécies e indivíduos, especialmente na flo
 
 d) serapilheira abundante;
 
-e) grande diversidade biológica; f ) florestas neste estágio podem apresentar fisionomia semelhante à vegetação pri- mária;
+e) grande diversidade biológica; f ) florestas neste estágio podem apresentar fisionomia semelhante à vegetação primária;
 
 g) subosque geralmente menos expressivo do que em estágio médio;
 
@@ -91,7 +91,7 @@ h) espécies indicadoras: Manilkara rufula (massaranduba); Miroxylon peruiferum 
 
 para manguezais e restingas.
 
-**Parágrafo único.** Para os efeitos desta Resolução, as restingas serão objeto de regula- mentação específica.
+**Parágrafo único.** Para os efeitos desta Resolução, as restingas serão objeto de regulamentação específica.
 
 **Art. 5o** Esta Resolução entrará em vigor na data da sua publicação, revogadas as disposições em contrário.
 

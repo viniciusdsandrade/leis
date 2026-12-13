@@ -19,7 +19,7 @@ LEI Nº 1753 de 13/06/1986
 
 CRIA cargos comissionados que especifica no Quadro de Pessoal da Secretária de Estado da Saúde.
 
-**Art. 1º** - Ficam criados, no Quadro de Pessoal da Secretaria de Estado da Saúde, os cargos comissionados cons-tantes do Anexo desta Lei.
+**Art. 1º** - Ficam criados, no Quadro de Pessoal da Secretaria de Estado da Saúde, os cargos comissionados constantes do Anexo desta Lei.
 
 Parágrafo Único - Os cargos comissionados criados por este artigo destinam-se ao Pronto Socorro 28 de Agosto.
 

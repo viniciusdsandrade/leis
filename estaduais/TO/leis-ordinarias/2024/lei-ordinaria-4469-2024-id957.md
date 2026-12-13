@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DO TOCANTINS: Faço saber que a ASSEMBLEIA LEGISLATIVA DO
 
 **Art. 1º** A Lei nº 2001, de 17 de dezembro de 2008, passa a vigorar com as seguintes alterações: “...........................................................................................................................................
 
-**Art. 5º** No ato da solicitação da gratuidade ou do desconto no valor da passagem, o idoso deverá apresentar documento pessoal que comprove idade mínima de sessenta anos e renda igual ou inferior a dois salários- mínimos.
+**Art. 5º** No ato da solicitação da gratuidade ou do desconto no valor da passagem, o idoso deverá apresentar documento pessoal que comprove idade mínima de sessenta anos e renda igual ou inferior a dois salários-mínimos.
 
 **§1º** A prova de idade do idoso far-se-á mediante apresentação do original de qualquer documento pessoal, com fé pública, que contenha foto.
 

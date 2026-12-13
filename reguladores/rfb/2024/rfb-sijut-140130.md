@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140130
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140130/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140130"
-sha256_texto: "ab1d8029149e6ef49d517cd812440f428273a218b55ae74e1da9cc1fa5b78dec"
+sha256_texto: "39e54a9ac0059a07e47f07b79605d42d12d5fbcfddb542b734668edb6cd766d3"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98244, de 19 de agosto de 2024
@@ -98,7 +98,7 @@ l) As escovas que constituam elementos de veículos (posição 96.03).
 
 8716.10.00 - Reboques e semirreboques, para habitação ou para acampar, do tipo trailer (caravana\*) 8716.20.00 - Reboques e semirreboques, autocarregáveis ou autodescarregáveis, para usos agrícolas 8716.3 - Outros reboques e semirreboques, para transporte de mercadorias: 8716.40.00 - Outros reboques e semirreboques 8716.80.00 - Outros veículos 8716.90 - Partes
 
-13. Por tratar-se de uma parte de reboque ou de semirreboque, a mercadoria classifica- se, por aplicação da RGI 6, na subposição de primeiro nível 8716.90. A classificação nos desdobramentos regionais é comandada pela RGC 1, que determina que as Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar, dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente. A subposição 8716.90 apresenta as seguintes aberturas em itens:
+13. Por tratar-se de uma parte de reboque ou de semirreboque, a mercadoria classifica-se, por aplicação da RGI 6, na subposição de primeiro nível 8716.90. A classificação nos desdobramentos regionais é comandada pela RGC 1, que determina que as Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar, dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente. A subposição 8716.90 apresenta as seguintes aberturas em itens:
 
 8716.90 - Partes
 

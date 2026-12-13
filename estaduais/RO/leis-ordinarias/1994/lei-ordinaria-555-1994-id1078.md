@@ -21,7 +21,7 @@ Matéria vetada pelo Governador do Estado e mantida pela Assembléia Legislativa
 
 **Art. 15** - Fica concedido incentivo fiscal ã empresa com sede no Estado de Rondônia, que intensifique a produção cultural, através de doação ou patrocínio.
 
-§ 1Q - O in centivo fiscal de que trata o "caput" deste artigo corre sponde a 2% (dois por cento) de Imposto sobre operações re lativas à circulação de mercado- rias e sobre a prestação de serviços de transportes interes- tadual e intermunicipal e de comunicação - ICMS a recolher em cada período para doaçõe s ou patrocínio de produções cul- turais de autores e intér pretes nacionais, e 1% (um por cento) para patrocínios de produtos culturais estrangeiros.
+§ 1Q - O in centivo fiscal de que trata o "caput" deste artigo corre sponde a 2% (dois por cento) de Imposto sobre operações re lativas à circulação de mercadorias e sobre a prestação de serviços de transportes interestadual e intermunicipal e de comunicação - ICMS a recolher em cada período para doaçõe s ou patrocínio de produções culturais de autores e intér pretes nacionais, e 1% (um por cento) para patrocínios de produtos culturais estrangeiros.
 
 § 2Q - O desconto só terá início após o se gundo mês da data da realização do pagamento dos recursos empregados no projeto cultural pela empresa incentivada e findará quando o total dos abatimentos corresponder ao total investido.
 
@@ -63,6 +63,6 @@ Art. 5Q - A empresa que se aproveitar indevi damente do benefício de que trata 
 
 Art. 6Q - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 7Q - Revogam-se as disposições em contrá- rio.
+Art. 7Q - Revogam-se as disposições em contrário.
 
 ASSEMBLÉIA LEGISLATIVA, 08 de abril de 1994.

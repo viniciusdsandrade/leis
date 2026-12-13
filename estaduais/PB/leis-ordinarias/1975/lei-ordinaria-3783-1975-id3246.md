@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.783 , de 02 de julho de 19 75 Cria Departanentos na Secreta- ria da Adinistração e dá outras provi dências.
+LEI N.° 3.783 , de 02 de julho de 19 75 Cria Departanentos na Secretaria da Adinistração e dá outras provi dências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1°** - Fica criados, na estrutura da Secreta- ria da Adinistração, o Pepartanento Central de Patrimônio do Estado e o Departanento Central de Veículos de istado.
+**Art. 1°** - Fica criados, na estrutura da Secretaria da Adinistração, o Pepartanento Central de Patrimônio do Estado e o Departanento Central de Veículos de istado.
 
 **Art. 2°** - São declarados extintos os atuais Servi ço de Adainistração do Patrinôuio e Serviço de Nanutenção e A- quisição de Veículo do Estado (SIMVI) e o respectivo cargo el! comissão, símbolo C-4.
 
@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 4º** - A estrutura, competência e atribuições dos órgãos de que trata esta Lei serão definidas en Decreto do Chefe do Poder Executivo.
 
-**Art. 5°** - São declarados extintos o Serviço Cen- tral de Transportes da Casa Militar do Governador e o respecti- vo cargo de chefia, de provinento em comissão, símbolo C-4.
+**Art. 5°** - São declarados extintos o Serviço Central de Transportes da Casa Militar do Governador e o respectivo cargo de chefia, de provinento em comissão, símbolo C-4.
 
 04 07
 

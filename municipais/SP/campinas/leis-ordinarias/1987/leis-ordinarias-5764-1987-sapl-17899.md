@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17899"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/17899/17899_texto_integral.pdf"
 sha256_fonte: "69f91ba30608b41ca4211981dd811d3f2e9d81e237908e3d90096eac7e57535f"
-sha256_texto: "6a8e21433a173295878036f484766ec46e515d8986d1b866b5a87ba9ce1a5399"
+sha256_texto: "d6b8dfd5864dff98551121a45c60dc8088af4fcf983beb35582a4e08a4374ab6"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ A Câmara do Município aprovou e eu, Prefeito do Município de Campinas, sancio
 
 "Artigo 4º - O estagiário perceberá, a titulo de bolsa de complementação educacional, a importância máxima de Cz$2.000,00 (dois mil cruzados), quando aluno do curso superior, ou Cz$1.500,00 (hum mil e quinhentos cruzados), quando aluno do 2° grau, corrigida de acordo com o índice de reajuste geral aplicado aos servidores municipais."
 
-"Artigo 5º - Para fazer jus aos valores máximos da bolsa da bolsa de complementação educacional, estabelecidos neste artigo 4°, o estagiário obrigar- se-á ao cumprimento de uma carga de estagio de 08 (oito) horas diárias, a ser comprovada pela assinatura de ponto.
+"Artigo 5º - Para fazer jus aos valores máximos da bolsa da bolsa de complementação educacional, estabelecidos neste artigo 4°, o estagiário obrigar-se-á ao cumprimento de uma carga de estagio de 08 (oito) horas diárias, a ser comprovada pela assinatura de ponto.
 
 "§ 1º - O estagiário poderá cumprir carga horária menor, de no mínimo 04(quatro) horas diárias, desde que isto tenha sido previamente estabelecido no termo de compromisso, em decorrência percebendo uma bolsa de complementarão proporcional."
 

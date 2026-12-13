@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140343
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140343/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140343"
-sha256_texto: "91fc0cd62cb4e8f7fd2386bc9d940360dcf30e0db5fc8725db33129297044945"
+sha256_texto: "4bd2ff42c9b22a2c529da679e2f82af782e44861b6ba24d3dafe9b26480d0670"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98256, de 27 de agosto de 2024
@@ -94,7 +94,7 @@ Capítulo 38: Notas de subposições. 1.- As subposições 3808.52 e 3808.59 com
 
 em aplicações domissanitárias 3808.92.20 Apresentados de outro modo, que contenham bromometano (brometo de metila) ou bromoclorometano 3808.92.9 Outros
 
-15. Como o produto não se enquadra nos textos descritos nos itens 3808.92.1 e 3808.92.2, resta- lhe o residual, 3808.92.9, que possui desdobramentos em subitens: 3808.92.91 À base de hidróxido de cobre, de oxicloreto de cobre ou de óxido cuproso 3808.92.92 À base de enxofre ou de ziram 3808.92.93 À base de mancozeb ou de maneb 3808.92.94 À base de sulfiram À base de compostos de arsênio, cobre ou cromo, exceto os produtos do 3808.92.95 subitem 3808.92.91 3808.92.96 À base de thiram 3808.92.97 À base de propiconazol 3808.92.99 Outros
+15. Como o produto não se enquadra nos textos descritos nos itens 3808.92.1 e 3808.92.2, resta-lhe o residual, 3808.92.9, que possui desdobramentos em subitens: 3808.92.91 À base de hidróxido de cobre, de oxicloreto de cobre ou de óxido cuproso 3808.92.92 À base de enxofre ou de ziram 3808.92.93 À base de mancozeb ou de maneb 3808.92.94 À base de sulfiram À base de compostos de arsênio, cobre ou cromo, exceto os produtos do 3808.92.95 subitem 3808.92.91 3808.92.96 À base de thiram 3808.92.97 À base de propiconazol 3808.92.99 Outros
 
 16. A mercadoria não se enquadra em nenhum dos textos dos subitens precedentes, portanto, classifica-se no subitem 3808.92.99, resultando no código NCM 3808.92.99. 17. Por fim, cabe ressaltar que a Solução de Consulta não convalida informações apresentadas pelo consulente, conforme o art. 46, da IN RFB nº 2.057, de 2021. Portanto, para a adoção do código supracitado, é necessária a devida correlação das características determinantes da mercadoria com a descrição contida na respectiva ementa.
 

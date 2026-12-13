@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146415
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146415/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146415"
-sha256_texto: "41c8efef0be5753eca2ac04f6801024d06f424004f1cb0dd021d26b9ede40cd6"
+sha256_texto: "03a3e3a117e938ffc48b94d289cffd639355590910d4e1d476bc6bbb18fad9d2"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 164, de 9 de setembro de 2025
@@ -70,7 +70,7 @@ de dezembro de 1996, arts. 48 a 50; pelo Decreto nº 70.235, de 6 de março de 1
 
 de 1991, desde que atendidos os demais requisitos previstos em seu art. 55. 25. A Solução de Consulta Interna nº 4 – Cosit, de 7 de fevereiro de 2013, seguiu o mesmo racional. Houve apenas a alteração da indicação da legislação que tratava da isenção das contribuições previdenciárias na medida em que o art. 55 da Lei nº 8.212, de 1991, foi revogado pelo art. 44 da Lei nº 12.101, de 2009. 26. No entanto, cumpre salientar que o art. 55 da Lei nº 8.212, de 1991, e a Lei nº 12.101, de 2009, surgiram no mundo jurídico com o objetivo de conferir eficácia ao comando contido no
 
-art. 195, § 7º, da Constituição Federal de 1988, que conforme interpretação literal, aparenta tratar- se de uma isenção. Eis a reprodução do dispositivo constitucional:
+art. 195, § 7º, da Constituição Federal de 1988, que conforme interpretação literal, aparenta tratar-se de uma isenção. Eis a reprodução do dispositivo constitucional:
 
 **Art. 195.** A seguridade social será financiada por toda a sociedade, de forma direta e indireta, nos termos da lei, mediante recursos provenientes dos orçamentos da União, dos Estados, do Distrito Federal e dos Municípios, e das seguintes contribuições sociais: (Vide Emenda Constitucional nº 20, de 1998) (...)
 
@@ -106,7 +106,7 @@ V - zelar pelas normas de saúde, higiene e segurança no trabalho portuário av
 
 VI - submeter à administração do porto propostas para aprimoramento da operação portuária e valorização econômica do porto. (...)
 
-**Art. 39.** O órgão de gestão de mão de obra é reputado de utilidade pública, sendo- lhe vedado ter fins lucrativos, prestar serviços a terceiros ou exercer qualquer atividade não vinculada à gestão de mão de obra.
+**Art. 39.** O órgão de gestão de mão de obra é reputado de utilidade pública, sendo-lhe vedado ter fins lucrativos, prestar serviços a terceiros ou exercer qualquer atividade não vinculada à gestão de mão de obra.
 
 33. Ocorre que, para fins da imunidade em pauta, não basta que a entidade seja de utilidade pública e sem finalidade lucrativa. É preciso que a entidade comprove o cumprimento de diversos requisitos que caracterizam a beneficência, atuando especificamente em uma ou mais das três áreas previstas na Lei Complementar nº 187, de 2021: saúde, educação ou assistência social, certificada nos termos da mesma norma:
 

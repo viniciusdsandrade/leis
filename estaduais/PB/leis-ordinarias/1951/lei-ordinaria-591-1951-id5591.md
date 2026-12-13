@@ -21,8 +21,8 @@ LEI N. 591 de 25 de outubro Concede pensão. o VICE-Governador do Estado da Para
 
 **Art. 12** - Fica estabelecida a pensão mensal de I: 150,00 (cento e cinquenta cruzeiros) a Varia Ferreira Ii- ma, viuva do soldado Cícero Lones da Silva, e a seus filhos menores Haria do Carmo Lopes, Francisco de Assis Lopes e Lu iz Lopes da Silva Lopes.
 
-**Art. 22** - 0 Govêrno do Estado abrira o crédito necessário ao pagamento da pensão, no corrente ano, devendo, para tal fim, nos exercícios futuros, figurar verha nos or- camentos.
+**Art. 22** - 0 Govêrno do Estado abrira o crédito necessário ao pagamento da pensão, no corrente ano, devendo, para tal fim, nos exercícios futuros, figurar verha nos orcamentos.
 
-**Art. 3º** - A presente Lei entrará em vicôr na data de sua publicação, revoradas as disnosições en contrá- rio. Palácio do Govêrno do Estado da Paraíba, em Jo 638 da Proclamação da Re ão Pessoa, 25 de outubro de 1951; píblic sesa
+**Art. 3º** - A presente Lei entrará em vicôr na data de sua publicação, revoradas as disnosições en contrário. Palácio do Govêrno do Estado da Paraíba, em Jo 638 da Proclamação da Re ão Pessoa, 25 de outubro de 1951; píblic sesa
 
 Publicada no DIÁRIO OFICIAL de 28 do corrente.

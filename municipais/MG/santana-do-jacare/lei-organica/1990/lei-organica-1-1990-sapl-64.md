@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Versão atualizada de o
 fonte: "https://sapl.santanadojacare.mg.leg.br/norma/64"
 fonte_texto: "https://sapl.santanadojacare.mg.leg.br/media/sapl/public/normajuridica/1990/64/out._2025_-_lei_organica_do_municipio_de_santana_do_jacare.pdf"
 sha256_fonte: "349888e2de3b98b82d031af659475514cca012d4578191e748c3786b78810a82"
-sha256_texto: "589c89cb0f387e3c2ea0b03b63d5a18e1e6cd6cb6f53dfa177416ef291d65640"
+sha256_texto: "65e90a626e13a204204fdb8a5b7eeaf2d51a5e0d1a3e3bb087523d648087504f"
 baixado_em: "2026-10-15"
 ---
 
@@ -2017,7 +2017,7 @@ Parágrafo Único – O Proprietário dos bens referidos acima, para obter os be
 
 **§1º.** – O Município promoverá programas de assistenciais integral à saúde da criança e do adolescente, admitida a participação de entidades não governamentais e obedecendo aos seguintes preceitos:
 
-I – aplicação de percentual dos recursos públicos destinados à saúde na assistência materno- infantil;
+I – aplicação de percentual dos recursos públicos destinados à saúde na assistência materno-infantil;
 
 II – criação de programas de prevenção e atendimento especializado para os portadores de deficiência física, sensorial ou mental bem como de integração social do adolescente portador de deficiência, mediante o treinamento para o trabalho, a convivência e a facilitação do acesso aos bens e serviços coletivos com a eliminação de preconceitos e obstáculos arquitetônicos.
 

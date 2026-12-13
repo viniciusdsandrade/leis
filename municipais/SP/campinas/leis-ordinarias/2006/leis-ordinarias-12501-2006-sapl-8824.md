@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/8824"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2006/8824/8824_texto_integral.pdf"
 sha256_fonte: "c86dd9b1e310f1433f093faea4c2cb720f1d0a514d49c8a241c57f25ad4bf076"
-sha256_texto: "b7faa6d4c0dfe335d85584d233ad72cf04f7dff898b5755f4c498b780742fda3"
+sha256_texto: "1ebd8457239f6ab5c93eaca288f530cfb50bee74dd06032e5796e9389143c464"
 baixado_em: "2026-11-01"
 ---
 
@@ -109,7 +109,7 @@ II – oferecer o ensino fundamental, obrigatório e gratuito, inclusive para os
 
 III – oferecer atendimento educacional especializado gratuito aos educandos com necessidades especiais;
 
-IV – garantir padrões mínimos de qualidade de ensino, definidos como variedade e quantidade mínimas, por aluno, de insumos indispensáveis ao desenvolvimento do processo de ensino- aprendizagem;
+IV – garantir padrões mínimos de qualidade de ensino, definidos como variedade e quantidade mínimas, por aluno, de insumos indispensáveis ao desenvolvimento do processo de ensino-aprendizagem;
 
 V – assegurar formação, produção e a pesquisa cientifica que possibilite o direito à aprendizagem a todos os educandos;
 

@@ -31,7 +31,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
 3. Nivel de Atuação Instrumental 3. 1 Coordenadoria Administrativa e Financeira 3.1.1 Núcleo de Administração Geral 3.1.2 Núcleo de Controle de Pessoal 3.1.3 Núcleo de Orçamento 3.1.4 Núcleo Financeiro
 
-4. Nivel de Execução Programática 4.1 Coordenadoria de Planejamento, Gestão de Recursos Hídricos, de Outorga e Cobrança pelo uso de Recursos Hidricos. 4.2 Coordenadoria de Operação, manutenção de infra- estrutura hidrica, de Regulação e Fiscalização de Agricultura Irrigada.~
+4. Nivel de Execução Programática 4.1 Coordenadoria de Planejamento, Gestão de Recursos Hídricos, de Outorga e Cobrança pelo uso de Recursos Hidricos. 4.2 Coordenadoria de Operação, manutenção de infra-estrutura hidrica, de Regulação e Fiscalização de Agricultura Irrigada.~
 
 •
 

@@ -33,7 +33,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.427790/2014-01 / 8107431</p>
   <p class="dou-paragraph" >866 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - ENDEREÇO / 4300038228</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >cmd farmacia e drogaria ltda- me / 17.588.892/0001-96</p>
+  <p class="dou-paragraph" >cmd farmacia e drogaria ltda-me / 17.588.892/0001-96</p>
   <p class="dou-paragraph" >25351.261273/2013-01 / 0942002</p>
   <p class="dou-paragraph" >70798 - AFE - ALTERAÇÃO - MEDICAMENTOS E/OU INSUMOS FARMACÊUTICOS - ENDEREÇO MATRIZ / 4264382220</p>
   <p class="dou-paragraph" >--------------------------------------</p>

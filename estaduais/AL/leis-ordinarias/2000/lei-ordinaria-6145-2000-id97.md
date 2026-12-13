@@ -177,7 +177,7 @@ g) Órgãos Colegiados.
 
 **VII** – Secretaria de Estado da Indústria, do Comércio e Serviços;
 
-**VIII** – Secretaria de Estado da Agricultura, Abastecimento, Pesca e Desenvol-vimento Rural; **(1)**
+**VIII** – Secretaria de Estado da Agricultura, Abastecimento, Pesca e Desenvolvimento Rural; **(1)**
 
 **IX** – Secretaria de Estado de Turismo e Esportes;
 

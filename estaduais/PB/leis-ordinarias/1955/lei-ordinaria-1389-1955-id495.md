@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA LEl N. 1.389, de 21 de dezembro de 1955 Cria no Departament
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica criada, no Departamento de Educa- çao a Divisão de Ensino Rural, Profissional e Supletivo, (D.E.R.P.S.) órgão destinado à organização e orientação técnico-pedagógica désses setôres do ensino.
+**Art. 1º** - Fica criada, no Departamento de Educaçao a Divisão de Ensino Rural, Profissional e Supletivo, (D.E.R.P.S.) órgão destinado à organização e orientação técnico-pedagógica désses setôres do ensino.
 
 **Art. 22** - Ficarão, diretamente subordinadas à D.E.R.P.S., tôdas as unidades oficiais de ensino, enquadradas aos seus objetivos, podendo as particulares, igualmente, ser por ela assistidas.
 
@@ -35,13 +35,13 @@ d) Serviço Social Escolar (S.S.E.).
 
 **Art. 48** - VETADO
 
-**Art. 5º** - Ficam criados e incluidos no Quadro Per manente do Estado um cargo de Diretor de Divisão, Padrão J", iso- lado, de provimento efetivo e as funções gratificadas de: Chefe do
+**Art. 5º** - Ficam criados e incluidos no Quadro Per manente do Estado um cargo de Diretor de Divisão, Padrão J", isolado, de provimento efetivo e as funções gratificadas de: Chefe do
 
 Publicado no DIÁRIO OFICIAL desta data: GABINETE CIVIL DO GOVERNADOR, 24-dezembro+1955 SECRETÁRIO DO GOVÊRNO
 
 - 2- Serviço do Ensino Rural; Chefe do Serviço do Ensino Profissional e Supletivo e Chefe do Serviço Social Escolar enquadrados ao símbolo FG-4.
 
-**Art. 68** - O Diretor da D.E.R.P.S. sera subordina- do, diretamente, ao Diretor do Departamento de Educação.
+**Art. 68** - O Diretor da D.E.R.P.S. sera subordinado, diretamente, ao Diretor do Departamento de Educação.
 
 **Parágrafo único** - O cargo de Diretor do D.E.R.P.S. será provido, mediante concurso de títulos, realizado entre profes soras diplomada, que apresentem certificado de curso especializa - do, conferido pelo INEP ou outra instituição técnico-pedagógica,rg conhecida pelo Estado.
 

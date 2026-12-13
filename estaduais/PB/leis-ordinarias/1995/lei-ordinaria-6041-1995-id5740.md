@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica denominado de ASSIS PINHEIRO, o Posto Fiscal do Garrafão, no município de Uiraúna.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa 08 de maio de 1995; 107Q da Proclam
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 08 de maio de 1995; 107Q da Proclam
 
 CAE/mfxt
 

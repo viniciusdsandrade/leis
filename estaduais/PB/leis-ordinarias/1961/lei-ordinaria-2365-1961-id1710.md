@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI Nº 2.365, de 23 de Setembro de 19 51. Aytoriza o Govêrno do Estado a con- ceder pensao e dá outras providências.
+LEI Nº 2.365, de 23 de Setembro de 19 51. Aytoriza o Govêrno do Estado a conceder pensao e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a con ceder a Dona Maria Pereira da Silva, viúva do ex-servidor Manoel Pereira da Silva, uma pensão mensal de G$ 1.500,00 (hum mil qui- nhentos cruzeiros).
+**Art. 12** - Fica o Govêrno do Estado autorizado a con ceder a Dona Maria Pereira da Silva, viúva do ex-servidor Manoel Pereira da Silva, uma pensão mensal de G$ 1.500,00 (hum mil quinhentos cruzeiros).
 
 **Art. 22** - Para atender is despesas decorrentes do ar tigo anterior, fica o Govêrno do Estado autorizado a abrir o cré dito especial de ($ 13.500,00 (treze mil e quinhentos cruzeiros) no corrente exercício.
 

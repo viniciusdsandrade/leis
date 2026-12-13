@@ -305,7 +305,7 @@ execução das atividades de administração da contabilidade geral e dos recurs
 
 IV - promover estudos e pesquisas que possibilitem o aumento da receita própria;
 
-V - manter balcão de atendimento perma- nentemente para orientação dos contribuintes;
+V - manter balcão de atendimento permanentemente para orientação dos contribuintes;
 
 VI - promover estudos e/ou aperfeiçoamento constante da legislação tributária Estadual; i
 
@@ -407,7 +407,7 @@ V - promover a assistência e a pro teção às famílias, à maternidade, à in
 
 VI - coordenar a prestação de servi ços assistenciais, especialmente ao trabalhador, ao d esempregado, aos indigentes e aos menores carentes;
 
-VII - estimular a habilitação e a rea- bilitação das pessoas deficientes e promover a sua integração à vida comunitária;
+VII - estimular a habilitação e a reabilitação das pessoas deficientes e promover a sua integração à vida comunitária;
 
 VIII - exercer outras atividades correia tas.
 
@@ -465,7 +465,7 @@ VII - coordenar e controlar a política Estadual de colonização e cooperativis
 
 VIII - manter a vigilância e defesa sanitária animal e vegetal;
 
-•IX - desenvolver a política do meio- ambiente em harmonia com outros organismos congêneres; j
+•IX - desenvolver a política do meio-ambiente em harmonia com outros organismos congêneres; j
 
 X - exercer outras atividades : cor
 
@@ -477,7 +477,7 @@ relatas.
 
 **Art. 24** - A Secretaria de Estado de Obras e Serviços Públicos compete\*
 
-I - promover estudos para a implant a- ção e desenvolvimento da política Estadual de Obras e S erviços Pu blicos;
+I - promover estudos para a implant ação e desenvolvimento da política Estadual de Obras e S erviços Pu blicos;
 
 II - planejar, coordenar e controlar a execução de Obras e Serviços Públicos a cargo do Estado;
 
@@ -733,7 +733,7 @@ GOVERNO DO ESTADO ÜE RORAIMA
 
 Parágrafo Único - A gestão dos recursos financeiros, orçamentários se processará em nome do Governador do Estado, sob orientação centralizada da Secretaria de Estado da Fazenda, até ulterior deliberação.
 
-**Art. 38** - A administração do \ sistema financeiro a cargo da Secretaria de Estado da Fazenda, fundamenta- se nos seguintes processos operacionais:
+**Art. 38** - A administração do \ sistema financeiro a cargo da Secretaria de Estado da Fazenda, fundamenta-se nos seguintes processos operacionais:
 
 I - Contabilização; |
 

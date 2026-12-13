@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.conde.pb.leg.br/norma/1419"
 fonte_texto: "https://sapl.conde.pb.leg.br/media/sapl/public/normajuridica/2024/1419/lei_organica_municipio_de_conde_atualizada_a_emenda_001-2024.pdf"
 sha256_fonte: "c05dbf75e4c5c1f6dc3250a5fc39c172e96a928892420972ce9714d76da644ad"
-sha256_texto: "bdb0b04adbac910a67d8a49faab9186b92506c3ecf1f126629958cb81fb4e382"
+sha256_texto: "269b2d7414afd1fbe29bd1c152536ef8833cdee3c45967dfe122757ffed6becb"
 baixado_em: "2026-10-15"
 ---
 
@@ -291,7 +291,7 @@ XXVIII – dispor sobre os serviços funerários e de cemitérios;
 
 XXIX– regulamentar, licenciar, permitir, autorizar e fiscalizar a fixação de cartazes e anúncios, bem como a utilização de quaisquer outros meios de publicidade e propaganda, nos locais sujeitos ao poder de polícia municipal;
 
-XXX – prestar assistência nas emergências médico-hospitalares de pronto- socorro, por seus próprios serviços ou mediante convênio com instituição especializada;
+XXX – prestar assistência nas emergências médico-hospitalares de pronto-socorro, por seus próprios serviços ou mediante convênio com instituição especializada;
 
 XXXI – organizar e manter os serviços de fiscalização necessária ao exercício do seu poder de polícia administrativa;
 
@@ -553,7 +553,7 @@ XXII - Afastar o prefeito e vice-prefeito, no caso de crime de responsabilidade 
 
 a) A deliberação sobre esse afastamento dar-se-á tão logo seja comunicado do recebimento da denúncia, seja pela câmara dos vereadores, no caso de crime de responsabilidade, seja pelo Tribunal de Justiça, nos crimes comuns;
 
-b) O afastamento será de no máximo 180 (cento e oitenta) dias. Se, decorrido esse prazo, o julgamento não estiver concluído, cessará automaticamente o afastamento do prefeito e/ou do vice- prefeito, sem prejuízo do regular prosseguimento do processo.
+b) O afastamento será de no máximo 180 (cento e oitenta) dias. Se, decorrido esse prazo, o julgamento não estiver concluído, cessará automaticamente o afastamento do prefeito e/ou do vice-prefeito, sem prejuízo do regular prosseguimento do processo.
 
 XXIII - autorizar previamente convênio intermunicipal para modificação de limites;
 
@@ -679,7 +679,7 @@ III - para assumir cargo de Deputado ou mandato eletivo diverso ao da vereança,
 
 **§2º** O suplente será convocado nos casos de vaga, de investidura em funções previstas neste artigo, ou de licença superior a cento e vinte dias.
 
-**§3°** - Ocorrendo vaga, e não havendo suplente, far-se-à eleição para preenchê- la, se faltarem mais de quinze meses para o término do mandato.
+**§3°** - Ocorrendo vaga, e não havendo suplente, far-se-à eleição para preenchê-la, se faltarem mais de quinze meses para o término do mandato.
 
 **§4º** - Na hipótese de inciso I, o Vereador poderá optar pela remuneração do mandato.
 
@@ -699,7 +699,7 @@ V – incidir em qualquer dos impedimentos do Art.21 desta lei;
 
 **§1º** - O Regimento Interno da Câmara Municipal definirá os casos de incompatibilidade com o decoro parlamentar.
 
-**§2º** - A Câmara Municipal julgará os Vereadores nas infrações político- administrativas.
+**§2º** - A Câmara Municipal julgará os Vereadores nas infrações político-administrativas.
 
 ##### SEÇÃO IV DAS REUNIÕES
 
@@ -787,7 +787,7 @@ I – de um terço, no mínimo, dos membros da Câmara Municipal;
 
 II – do Prefeito Municipal;
 
-§1º- A proposta de emenda à Lei Orgânica Municipal será discutida e votada em dois turnos de discussão e votação, com interstício mínimo de 10 dias, considerando- se aprovada quando obtiver, em ambos, dois terços dos votos dos membros da Câmara.
+§1º- A proposta de emenda à Lei Orgânica Municipal será discutida e votada em dois turnos de discussão e votação, com interstício mínimo de 10 dias, considerando-se aprovada quando obtiver, em ambos, dois terços dos votos dos membros da Câmara.
 
 **§2º** - A emenda à Lei Orgânica Municipal será promulgada pela Mesa da Câmara com o respectivo número de ordem.
 
@@ -1113,7 +1113,7 @@ XII – deixar de repassar à Câmara Municipal até o dia vinte de cada mês os
 
 **§1º** - O Prefeito será julgado, pela prática de infrações político-administrativas, perante a Câmara.
 
-**§2º** - Sobre o Vice-Prefeito, ou quem vier substituir o Prefeito, incidem as infrações político- administrativas de que trata este artigo, sendo-lhe aplicável o processo pertinente, ainda que cessada a substituição.
+**§2º** - Sobre o Vice-Prefeito, ou quem vier substituir o Prefeito, incidem as infrações político-administrativas de que trata este artigo, sendo-lhe aplicável o processo pertinente, ainda que cessada a substituição.
 
 **Art.65** - O Prefeito perderá o mandato:
 
@@ -1133,7 +1133,7 @@ f) sentença definitiva o condenar por crime comum;
 
 g) incidir em infração político-administrativa, nos termos desta Lei.
 
-Parágrafo Único – Nos crimes comuns, nos de responsabilidade e nas infrações político- administrativas, é facultado à Câmara Municipal, uma vez recebida a denúncia pela autoridade competente, suspender o mandato do Prefeito, pelo voto de dois terços de seus membros.
+Parágrafo Único – Nos crimes comuns, nos de responsabilidade e nas infrações político-administrativas, é facultado à Câmara Municipal, uma vez recebida a denúncia pela autoridade competente, suspender o mandato do Prefeito, pelo voto de dois terços de seus membros.
 
 ##### SEÇÃO IV AUXILIARES DIRETOS DO PREFEITO MUNICIPAL
 
@@ -1251,7 +1251,7 @@ Parágrafo Único – No caso do inc. XXX, é necessária a comprovação prévi
 
 I – tratando-se de mandato eletivo federal ou estadual, ficará afastado do cargo, emprego ou função;
 
-II – investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo- lhe facultado optar pela sua remuneração;
+II – investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração;
 
 III – investido do mandato de Vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo, e, não havendo compatibilidade, será aplicada norma do inciso anterior;
 
@@ -2217,7 +2217,7 @@ b) nas áreas já urbanizadas ou loteadas, obedecer-se-á a um escalonamento de 
 
 c) constituir crime de responsabilidade a concessão de licença para construção ou reforma de prédios na orla marítima em desacordo com o disposto neste artigo.
 
-**§2º** - As construções referidas no Parágrafo anterior deverão obedecer ao critérios que garantam os aspectos de aeração, iluminação e a existência de infra- estrutura urbana, compatibilizando-os, em cada caso, com os referenciais de adensamento demográfico, taxas de ocupação e índice de aproveitamento.
+**§2º** - As construções referidas no Parágrafo anterior deverão obedecer ao critérios que garantam os aspectos de aeração, iluminação e a existência de infra-estrutura urbana, compatibilizando-os, em cada caso, com os referenciais de adensamento demográfico, taxas de ocupação e índice de aproveitamento.
 
 **Art. 165** – A conservação e a proteção dos componentes ecológicos e o controle da qualidade do meio ambiente serão atribuídos ao Conselho Municipal, de proteção ambiental, integrado, paritariamente, por representantes do Poder Público, e dos representantes de entidades cujas atividades estejam associadas ao controle ambiental, garantindo-se a efetiva participação dos representantes de Conselhos Técnicos e dos sindicatos da área.
 
@@ -2255,7 +2255,7 @@ Parágrafo Único – Para a consecução dos objetivos da política rural o Mun
 
 I - adotar, por meio de lei, plano integrado e permanente de desenvolvimento do turismo em seu território;
 
-II – desenvolvimento da infra- estrutura e a conservação dos parques, reservas biológicas, bem como todo potencial natural que venha a ser de interesse turístico;
+II – desenvolvimento da infra-estrutura e a conservação dos parques, reservas biológicas, bem como todo potencial natural que venha a ser de interesse turístico;
 
 III – estímulo à produção artesanal típica, mediante política de redução de tarifas devidas por serviços públicos;
 
@@ -2285,7 +2285,7 @@ II – ensino público gratuito nos estabelecimentos oficiais e igualdade de con
 
 III – atendimento educacional especializado aos portadores de deficiência físicas e mentais;
 
-IV – atendimento em creche e pré- escola às crianças de zero a cinco anos de idade; V – ensino noturno regular, adequado às condições do educando;
+IV – atendimento em creche e pré-escola às crianças de zero a cinco anos de idade; V – ensino noturno regular, adequado às condições do educando;
 
 VI – atendimento ao educando, no ensino fundamental, por meio de programas suplementares de fornecimento de material didático, alimentação, assistência à saúde e transporte;
 

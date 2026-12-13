@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.567 , de 06 de Dezembro de 19 83 Reconhece de utilidade pública a Asso ciação de Moradores do Conjunto Habitacional, Altiplano Cabo Branco, e dã outras providên- cias.
+LEI N.° 4.567 , de 06 de Dezembro de 19 83 Reconhece de utilidade pública a Asso ciação de Moradores do Conjunto Habitacional, Altiplano Cabo Branco, e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

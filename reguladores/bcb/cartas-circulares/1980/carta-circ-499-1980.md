@@ -16,7 +16,7 @@ baixado_em: 2026-11-21
 ---
 # Carta Circular nº 499, de 23 de setembro de 1980
 
-CARTA-CIRCULAR N° 499 Às Instituições Financeiras do Sistema Nacional de Crédito Rural PROGRAMA ESPECIAL DE REVIGORAMENTO DE CAFEZAIS GEADOS — 1979/ 80 — Em aditamento à Carta-Circular n° 356, de 02.10.79, comunicamos que os finan- ciamentos relativos à safra 1980/81, para aquisição de fertilizantes e defensivos, bem como para cobrir despesas com mão-de-obra e outros materiais, devem ser concedidos sob as normas do regulamento anexo à Carta-Circular n° 468, de 23.07.80, observadas, ainda, as seguintes condi- ções:
+CARTA-CIRCULAR N° 499 Às Instituições Financeiras do Sistema Nacional de Crédito Rural PROGRAMA ESPECIAL DE REVIGORAMENTO DE CAFEZAIS GEADOS — 1979/ 80 — Em aditamento à Carta-Circular n° 356, de 02.10.79, comunicamos que os financiamentos relativos à safra 1980/81, para aquisição de fertilizantes e defensivos, bem como para cobrir despesas com mão-de-obra e outros materiais, devem ser concedidos sob as normas do regulamento anexo à Carta-Circular n° 468, de 23.07.80, observadas, ainda, as seguintes condições:
 
 a) as amortizações devem ser fixadas em 40% (quarenta por cento) para 1983 e 60% (sessenta por cento) para 1984;
 

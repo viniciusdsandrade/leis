@@ -195,7 +195,7 @@ REFERÊNCIAS
 
 Al Habashneh, R., Alsalman, W. & Khader, Y. Ozone as an adjunct to conventional nonsurgical therapy in chronic periodontitis: a randomized controlled clinical trial. J Periodontal Res 50, 37-43 (2015).
 
-Albertini, F. & Bonetti, M. Intraforaminal O2-O3 infiltration: use of CT guidance in case of acci- dental puncture of the periganglionic venous plexus. Rev Ital Ossigeno Ozono Ter 5, 21-6 (2006).
+Albertini, F. & Bonetti, M. Intraforaminal O2-O3 infiltration: use of CT guidance in case of accidental puncture of the periganglionic venous plexus. Rev Ital Ossigeno Ozono Ter 5, 21-6 (2006).
 
 Andreula, C., Muto, M. & Leonardi, M. Interventional spinal procedures. Eur J Radiol 50, 112-9 (2004).
 
@@ -395,7 +395,7 @@ Viebahn-Hänsler, R. The use of ozone in medicine, 1-176 (ODREI, Germany, 2007).
 
 Viebahn-Hänsler, R., Fernández, O.S.L. & Fahmy, Z. Ozone in Medicine: The Low- Dose Ozone Concept. Guidelines and Treatment Strategies. Ozone Science & Engineering 34, 408-424 (2012).
 
-Viviana, C. & Gabriele, T. Exposure to low ozone concentrations induces cytoskeletal reorganization, mitochondrial activity and nuclear transcription in epithelial human cells. European Coope- ration of Medical Ozone Societies Congress (Zurich, 2014).
+Viviana, C. & Gabriele, T. Exposure to low ozone concentrations induces cytoskeletal reorganization, mitochondrial activity and nuclear transcription in epithelial human cells. European Cooperation of Medical Ozone Societies Congress (Zurich, 2014).
 
 Wallner, F. International Ozone Association (IO3A) Ozone News. www.io3a.com 33, 14-15 (2005).
 

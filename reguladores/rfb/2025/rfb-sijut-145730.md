@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145730
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145730/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145730"
-sha256_texto: "429d4f03c746cd28c4a8ed9a5edfbd3dc8df1bbde0e12b0264bee9bdafaa5cf6"
+sha256_texto: "4f99937a14c4aee3e7026cd83bac4201a59df27006c7e73c86e77ce47502dcbd"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 147, de 15 de agosto de 2025
@@ -135,7 +135,7 @@ CONCLUSÃO
 
 17. Diante do exposto, soluciona-se a presente consulta respondendo ao consulente que:
 
-17.1. o serviço de confecção da órtese pela prestadora dos serviços, não integra o serviço de fisioterapia e terapia ocupacional; 17.2. a receita dessa atividade de confecção de órtese sob medida para o paciente e para uso em tratamento específico, sendo descartável logo após a realização de seu propósito, sujeita- se ao percentual de presunção de 32% (trinta e dois por cento) para apuração tanto do lucro presumido quanto do resultado presumido. 18. Esta Solução de Consulta é parcialmente vinculada à Solução de Consulta nº 172, de 2014, nos termos dos arts. 29, III, e 34 da Instrução Normativa RFB nº 2.058, de 2021. É o entendimento. Encaminhe-se para procedimento próprio.
+17.1. o serviço de confecção da órtese pela prestadora dos serviços, não integra o serviço de fisioterapia e terapia ocupacional; 17.2. a receita dessa atividade de confecção de órtese sob medida para o paciente e para uso em tratamento específico, sendo descartável logo após a realização de seu propósito, sujeita-se ao percentual de presunção de 32% (trinta e dois por cento) para apuração tanto do lucro presumido quanto do resultado presumido. 18. Esta Solução de Consulta é parcialmente vinculada à Solução de Consulta nº 172, de 2014, nos termos dos arts. 29, III, e 34 da Instrução Normativa RFB nº 2.058, de 2021. É o entendimento. Encaminhe-se para procedimento próprio.
 
 Assinatura digital MÁRCIO A. A. VASQUES Auditor-Fiscal da Receita Federal do Brasil
 

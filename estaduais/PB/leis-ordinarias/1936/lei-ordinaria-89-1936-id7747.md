@@ -15,8 +15,8 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 89 Autoriza o Governo do Estado a conce- der um anO ne acença, sem vencimentos, no vidadio Aristides Viltar de Azeredo Filho. guarda sanitario do Posto de flygiene de Guarabira. A Assemblea Legislativa do Estado decreta + eu sancciono a lei seguinte :
+LEI N. 89 Autoriza o Governo do Estado a conceder um anO ne acença, sem vencimentos, no vidadio Aristides Viltar de Azeredo Filho. guarda sanitario do Posto de flygiene de Guarabira. A Assemblea Legislativa do Estado decreta + eu sancciono a lei seguinte :
 
-**Art. 1°** - Fica o Govérno do Estado antorizado a conceder um an- no de licença, sem vencinentos, ao cidadão Aristides Villar de Azevédo Filho, guarda sanitario do Pósto de Hyglene de Guarabira.
+**Art. 1°** - Fica o Govérno do Estado antorizado a conceder um anno de licença, sem vencinentos, ao cidadão Aristides Villar de Azevédo Filho, guarda sanitario do Pósto de Hyglene de Guarabira.
 
 **Art. 2.9** -- Revogam-se as disposições em contrario. PALACIO DA REDEMPÇÃO, em João Pessón, 14 de dezembro de 1936, 4B° da Proclamação da Republica. ARGEMIRO DE FIGUEIRÉDO José Marques da Silva Mariz

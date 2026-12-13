@@ -81,7 +81,7 @@ IV - incentivar projetos que apresentem atividades de extensão e parcerias com 
 
 I - induzir parcerias que visem captar recursos nacionais e internacionais para apoiar novos projetos;
 
-II - estimular a formação de redes de colaborações técnico- científicas nacionais e internacionais; e
+II - estimular a formação de redes de colaborações técnico-científicas nacionais e internacionais; e
 
 III - incentivar a permanência de mestres e doutores titulados no âmbito do ResidPG no Sistema Único de Saúde e no Sistema Nacional de Ciência, Tecnologia e Inovação.
 

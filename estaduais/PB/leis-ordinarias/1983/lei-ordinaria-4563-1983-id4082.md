@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA • PARAIBA
 
-LEI N.° 4.563 , de 05 de Dezembro de 19 83 Reconhece de Utilidade Pu- blica a Fundação de Apoio ao Traba - 1ho e Bem Estar Social (FUNDATE), da Cidade de Cajazeiras - Pb.
+LEI N.° 4.563 , de 05 de Dezembro de 19 83 Reconhece de Utilidade Publica a Fundação de Apoio ao Traba - 1ho e Bem Estar Social (FUNDATE), da Cidade de Cajazeiras - Pb.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

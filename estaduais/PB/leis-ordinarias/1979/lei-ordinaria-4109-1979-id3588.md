@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Poder Executivo autorizado a criar na cidade de Araruna uma Escola de 2° Grau de la. categoria.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pes - soa, 21 de novembro de 1979; 91° da Proclamação da República.
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pes - soa, 21 de novembro de 1979; 91° da Proclamação da República.
 
 \_ : 79 ... 20 /

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - Fica o Poder Executivo autorizado a contrair empréstimo junto ao Banco do Estado da Paraíba S/A, através de recursos do Banco Nacional de Habitação - BNH, até o montante de 5.745.000 UPC cor respondentes, nesta data, a Cr$ 76.148.079.150,00 (setenta e seis bilhões , cento e quarenta e oito milhões, setenta e nove mil e cento e cinquenta cruzeiros).
 
-**Art. 28** - Os recursos do empréstimo mencionado no ar- tigo anterior destinar-se-ão a investimentos em obras de abastecimento d'água e de esgoto sanitário em municípios do Estado, conforme definidos no Plano de Águas e Esgoto para o período 1984/86.
+**Art. 28** - Os recursos do empréstimo mencionado no artigo anterior destinar-se-ão a investimentos em obras de abastecimento d'água e de esgoto sanitário em municípios do Estado, conforme definidos no Plano de Águas e Esgoto para o período 1984/86.
 
 **Art. 39** - As condições de empréstimo no que diz respei to ao desembolso, prazos, amortização e forma de pagamento, serão negocia dos entre o Governo do Estado e o Banco do Estado da Paraíba S/A, de acor do com as normas estabelecidas pelo Banco Nacional de Habitação - BNH. Parágrafo Unico - Outras condições serão estabelecidas de conformidade com as disposições legais em vigor do Banco Central Brasil.
 

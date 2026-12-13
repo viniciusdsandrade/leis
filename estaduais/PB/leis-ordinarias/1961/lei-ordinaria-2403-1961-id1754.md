@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2°** - A despesa resultante desta Lei correrá à conta da dotação orçamentária própria, consignada à Secretaria das finanças.
 
-**Art. 38** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pes- soa, 1½ de outubro de 1961; 728 de Proclaração da República. ke dri umbt
+**Art. 38** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 1½ de outubro de 1961; 728 de Proclaração da República. ke dri umbt
 
 LO RO DO. PUDI! Em 151 10:10 61ł

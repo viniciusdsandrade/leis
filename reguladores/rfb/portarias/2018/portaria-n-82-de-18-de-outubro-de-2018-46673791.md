@@ -23049,7 +23049,7 @@ Especificações:
 
 Atributos e Especificações de Nível 'U'
 
-18.6.1. Atributo AA MATÉRIA- PRIMA
+18.6.1. Atributo AA MATÉRIA-PRIMA
 
 Especificações:
 
@@ -31789,7 +31789,7 @@ Especificações:
 
 Especificações:
 
-0001 Infanto- juvenil (até 34)
+0001 Infanto-juvenil (até 34)
 
 0002 Adulto (superior a 34)
 

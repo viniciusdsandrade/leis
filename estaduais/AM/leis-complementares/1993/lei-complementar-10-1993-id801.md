@@ -31,7 +31,7 @@ Texto:
 
 Parágrafo Único - A verba de representação, salvo quando concedida em razão do exercício do cargo ou função temporária, integrara os vencimentos para todos os efeitos legais.
 
-**Art. 3º** - A remuneração dos membros do Ministério Público observará como limite máximo, os valores percebidos como remuneração, em espécie, a qualquer título, pelos membros do Poder Judi-ciário local, de classificação correspondente, ressalvadas as vantagens de caráter pessoal.
+**Art. 3º** - A remuneração dos membros do Ministério Público observará como limite máximo, os valores percebidos como remuneração, em espécie, a qualquer título, pelos membros do Poder Judiciário local, de classificação correspondente, ressalvadas as vantagens de caráter pessoal.
 
 **Art. 4º** - O reajuste dos vencimentos dos membros do Ministério Público será feito nas mesmas datas e iguais índices do reajuste dos integrantes da Magistratura Estadual.
 

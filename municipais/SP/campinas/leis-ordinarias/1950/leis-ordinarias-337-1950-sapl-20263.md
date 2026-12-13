@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 1549 , PLO 14/
 fonte: "https://sapl.campinas.sp.leg.br/norma/20263"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1950/20263/20263_texto_integral.pdf"
 sha256_fonte: "4014993e2cae3d4b5f1377b1354a16126e1add95b823a7ff428e30641708fdc2"
-sha256_texto: "05695f74315be8f3df21193763f7e05065f70d3d8f9e35fba17e214a55f21ff7"
+sha256_texto: "016dea00127d2e0f635f3529baa2314c8f04f4c69bffb92aa9614482a19f8090"
 baixado_em: "2026-10-30"
 ---
 
@@ -51,4 +51,4 @@ I - Controlar mecanicamente a arrecadação e despesa municipal;
 
 II - Executar todos os serviços que lhe forem atribuídos pelo Diretor da Fazenda ou o Tesoureiro- Chefe.
 
-**Artigo 4º.** - A nomeação, para os cargos referidos nesta Lei, será de livre escolha do Prefeito, independentemente de concurso, devendo, entretanto, ser providos obrigatoriamente pelos funcionários atualmente em exercício nos cargos da Tesouraria e, por concurso, para os extra- numerários também em exercício nas funções da mesma Tesouraria. Artigo 5º. - Fica extinto o cargo de Tesoureiro-Geral, do Quadro Geral, Parte Permanente, (Q.G.P.P.), da Diretoria da Fazenda. Artigo 6º. - As despesas com a execução da presente Lei, correrão por conta da verba própria, consignada no orçamento de 1950, suplementada, se necessário. Artigo 7º. - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço Municipal de Campinas, aos 13 de junho de 1950. MIGUEL VICENTE CURY Prefeito Municipal Publicada na Diretoria do Expediente da Prefeitura Municipal, em 13 de junho de 1950. O Diretor, ADMAR MAIA
+**Artigo 4º.** - A nomeação, para os cargos referidos nesta Lei, será de livre escolha do Prefeito, independentemente de concurso, devendo, entretanto, ser providos obrigatoriamente pelos funcionários atualmente em exercício nos cargos da Tesouraria e, por concurso, para os extranumerários também em exercício nas funções da mesma Tesouraria. Artigo 5º. - Fica extinto o cargo de Tesoureiro-Geral, do Quadro Geral, Parte Permanente, (Q.G.P.P.), da Diretoria da Fazenda. Artigo 6º. - As despesas com a execução da presente Lei, correrão por conta da verba própria, consignada no orçamento de 1950, suplementada, se necessário. Artigo 7º. - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Paço Municipal de Campinas, aos 13 de junho de 1950. MIGUEL VICENTE CURY Prefeito Municipal Publicada na Diretoria do Expediente da Prefeitura Municipal, em 13 de junho de 1950. O Diretor, ADMAR MAIA

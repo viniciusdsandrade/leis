@@ -19,7 +19,7 @@ LEI Nº 2179 de 22/03/1993
 
 CONSIDERA utilidade pública a Associação de Moradores do Bairro de Floresta
 
-**Art. 1º** - Pica considerada de Utilidade Pública a ASSOCIAÇÃO DOS MORADORES DO BAIRRO DA FLORESTA, com sede nesta cidade de Ma-naus, capital do Estado do Amazonas.
+**Art. 1º** - Pica considerada de Utilidade Pública a ASSOCIAÇÃO DOS MORADORES DO BAIRRO DA FLORESTA, com sede nesta cidade de Manaus, capital do Estado do Amazonas.
 
 **Art. 2º** - Revogam-se as disposições em contrário.
 

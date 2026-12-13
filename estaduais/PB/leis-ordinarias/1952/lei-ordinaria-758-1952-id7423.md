@@ -21,4 +21,4 @@ LEI Nº 758, de 16 de agosto de 1952 Considera de utilidade pública a Associaç
 
 Art. 1s - Fica considerada como de utilidade pú blica a Associação de Culturn Franco-Brasileira, fundada a 17 de ... Maio de 1952 com fins de intercâmbio cultural entre o Brasil. e a Franga, furcionando, Atualmente, no Parque Solon de Lucero, ne 43 , nesta cidade.
 
-Art. 2ª - A premente Lei entrará em vicor a par tir de nus publicaçes, revogadas as disposições em contriic. Palácio do Govêrno do Datado de Paraíba, em Jo- ão Peraca, 16 de ngonto de 1952; 649 da Proclamação da República. JOSÉ AMÉRICO José Medeiros (Publicado no "Diário Oficial" de 1 18 9 1 29 11 1 01 19 13 99 11 99 13
+Art. 2ª - A premente Lei entrará em vicor a par tir de nus publicaçes, revogadas as disposições em contriic. Palácio do Govêrno do Datado de Paraíba, em João Peraca, 16 de ngonto de 1952; 649 da Proclamação da República. JOSÉ AMÉRICO José Medeiros (Publicado no "Diário Oficial" de 1 18 9 1 29 11 1 01 19 13 99 11 99 13

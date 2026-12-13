@@ -17,7 +17,7 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 5.659 , de 21 de outubro de 19 92
 
-Reconhece de Utilidade Pública o Clu- be Ferreomedeli sta da Paraíba e dá ou tras providências .
+Reconhece de Utilidade Pública o Clube Ferreomedeli sta da Paraíba e dá ou tras providências .
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

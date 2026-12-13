@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/52683"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52683/52683_texto_integral.pdf"
 sha256_fonte: "ddcee0909045139d17588c81140f804a572076b72c11b19715b90b55d5fa8b88"
-sha256_texto: "797439846a52d09968a849be269cf0823552a525852e75f7b9557bca030bec48"
+sha256_texto: "c39b4e1d9c46d2eae1d8b003c1a479146b26e2f3f0c2fadafb2db04738e5cb1c"
 baixado_em: "2026-10-21"
 ---
 
@@ -71,9 +71,9 @@ f) foto aérea ou levantamentos aerofotogramétricos oficiais; g) área lançada
 
 h) reconstituição realizada por profissional habilitado.
 
-**§ 1º** O Espaço de Fruição Pública - EFP, previsto no inciso III deste artigo, deve ter, no mínimo, 4,00m (quatro metros) de largura e, quando coberto, no mínimo, 4,00m (quatro metros) de pé- direito.
+**§ 1º** O Espaço de Fruição Pública - EFP, previsto no inciso III deste artigo, deve ter, no mínimo, 4,00m (quatro metros) de largura e, quando coberto, no mínimo, 4,00m (quatro metros) de pé-direito.
 
-**§ 2º** Nos casos em que houver impossibilidade técnica de se observar o disposto no § 1º deste artigo, decorrente da edificação já implantada, poderão ser excepcionalizados a largura e o pé- direito mínimos, mediante análise da Comissão Técnica de Análises Específicas de Projetos de Reabilitação.
+**§ 2º** Nos casos em que houver impossibilidade técnica de se observar o disposto no § 1º deste artigo, decorrente da edificação já implantada, poderão ser excepcionalizados a largura e o pé-direito mínimos, mediante análise da Comissão Técnica de Análises Específicas de Projetos de Reabilitação.
 
 **§ 3º** Quando de alargamento, o Espaço de Fruição Pública - EFP deverá ocupar a extensão de todo o alinhamento e inscrever, no mínimo, um círculo de diâmetro de 4,00m (quatro metros) a partir da guia do passeio.
 

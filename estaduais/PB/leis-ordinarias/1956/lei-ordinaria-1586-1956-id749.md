@@ -21,10 +21,10 @@ LEI N. 1.586 de 7 de novembro Permite o desconto em fg lha, a favor de Companhia
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica a Secretaria das Finanças auto rizada, mediante pedido dos funcionários públicos do Estado , a descontar en folha, até o limite máximo de 5% (cinco por ceg to) dos vencimentos, salários ou proventos, o valor dos débi- tos daqueles, referentes a premios de seguros de vida indivi- dual ou coletivo.
+**Art. 1°** - Fica a Secretaria das Finanças auto rizada, mediante pedido dos funcionários públicos do Estado , a descontar en folha, até o limite máximo de 5% (cinco por ceg to) dos vencimentos, salários ou proventos, o valor dos débitos daqueles, referentes a premios de seguros de vida individual ou coletivo.
 
-Art. 2ª - Feitos os descontos mensals, o to- tal das quantías deduzidas será pago ao representante legal da Companhia Seguradora, que firmará o respectivo recibo.
+Art. 2ª - Feitos os descontos mensals, o total das quantías deduzidas será pago ao representante legal da Companhia Seguradora, que firmará o respectivo recibo.
 
-Art. 3e - Esta Lei entrara en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 7 de novembro de 1956, 688 da Proclamação da Re- pública.
+Art. 3e - Esta Lei entrara en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 7 de novembro de 1956, 688 da Proclamação da República.
 
 PUBLICADA NO DIARIO OFICIAL DE 10-11-1956. GABINETE CIVIL, 10-NOVEMBRO-1956.

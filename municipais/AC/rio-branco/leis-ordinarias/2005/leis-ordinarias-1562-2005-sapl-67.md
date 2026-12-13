@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.riobranco.ac.leg.br/norma/67"
 fonte_texto: "https://sapl.riobranco.ac.leg.br/ta/42/text"
 sha256_fonte: "c26eefea23435d47763d3ecde5c99a3bd864ab07941ca8906edc146f1c370399"
-sha256_texto: "9ca50e768411cf9dfd4bca24fefbca0a39c25ae5ccc79cbc0598cca90250d648"
+sha256_texto: "4b5dec332cedafcbe716fbf0e3a25616fb5dc5ce5eeae369fef05065e0a870b6"
 capturado_em_fonte: "2026-10-21T04:04:12.770510-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -59,7 +59,7 @@ Fica vedada a expedição de precatório complementar ou suplementar de valor pa
 
 Art. 6º.
 
-As despesas decorrentes da execução da presente Lei correrão à conta das dotações do Orça-mento Geral do Município.
+As despesas decorrentes da execução da presente Lei correrão à conta das dotações do Orçamento Geral do Município.
 
 
 Art. 7º.

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 891, de 3 de de 19 53• março Autoriza a abertura de cre dito especial para fins que espe- cifica.
+LEI N. 891, de 3 de de 19 53• março Autoriza a abertura de cre dito especial para fins que especifica.
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

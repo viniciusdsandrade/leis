@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 18** - O artigo da Lei n° 4.502, de 22 de setembro de 1983, passa a ter a seguinte redação: "A área a que se refere o artigo anterior destina se à construção do edifício sede da agência do Banco Nacional da Habita ção-BNH, fixado o prazo de 3 (três) anos, a contar da vigência desta Lei; para a elaboração do projeto e início das obras de construção".
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu- blicação, e revoga as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de novembro de 1984; 960 da Proclamação da República. WILSON BRAGA ILITE covernadas Severino Judivan Cabral de Souza sedretário do Interior
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação, e revoga as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de novembro de 1984; 960 da Proclamação da República. WILSON BRAGA ILITE covernadas Severino Judivan Cabral de Souza sedretário do Interior
 
 PUBLICADO NO D. OFICIAL DESTA DATA —/ 19 ¿Ÿ

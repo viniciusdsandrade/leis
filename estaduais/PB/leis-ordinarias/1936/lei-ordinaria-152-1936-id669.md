@@ -15,6 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 152 Municipal Autoriza a Camara Prefeito de Princêsa a conceder av do mesmo municipio permissão para contrabir u emprestimo de cincoen- ta contos de réis (50:0005000). A Assemblea Lepislativa do Estado decreta e eu sancciono a lei seguinte:
+LEI N. 152 Municipal Autoriza a Camara Prefeito de Princêsa a conceder av do mesmo municipio permissão para contrabir u emprestimo de cincoenta contos de réis (50:0005000). A Assemblea Lepislativa do Estado decreta e eu sancciono a lei seguinte:
 
 **Art. 1.º** - Fica a Camara Municipal de Princésa autorizada a con- coder permissso so Prefeito do mesmo municipio para conaahir um em- (50:0005000). prestimo de cincoenta contos de réis 2. -- Revocam se as disposições en contrario. em João Pessõa 30 de dezembro de PALACIO DA REDEMPÇÃO. da Preclomacão da Repblica. 1936. 18" ARGEMIRO DE FIGUEIEEDO Isidro Gomes da Silva

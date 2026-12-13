@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/5751"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1996/5751/5751_texto_integral.pdf"
 sha256_fonte: "806ad1e5dfc5d701811c3c07ffe9949c8e56ce24e43307f7a8b49bfbd003df22"
-sha256_texto: "03dba01db3b005ee8a918ec457d95703994f41a9200374808ad0fad2d139e84e"
+sha256_texto: "c56373ce1fe3b36dceb7080fb8de6a9ccb5e951381ec0e6c13f3bac7b6492a3e"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ AUTORIZA A PREFEITURA MUNICIPAL DE CAMPINAS A CONTRAIR FINANCIAMENTO OU EMPRÉST
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1º** - O Poder Executivo fica autorizado a contratar financiamento ou empréstimo no exterior, ou repasse de recursos externos até o montante de R$ 20.000.000,00 (vinte milhões de reais), ou o equivalente em dólares norte- americanos, destinados ao Programa de Combate às Enchentes de Campinas - PROCEN, junto ao Banco Interamericano de Desenvolvimento, sendo vedada a utilização dos recursos para o pagamento de encargos ou compromissos já contratados, relativos a obras já executadas ou em fase de execução.
+**Artigo 1º** - O Poder Executivo fica autorizado a contratar financiamento ou empréstimo no exterior, ou repasse de recursos externos até o montante de R$ 20.000.000,00 (vinte milhões de reais), ou o equivalente em dólares norte-americanos, destinados ao Programa de Combate às Enchentes de Campinas - PROCEN, junto ao Banco Interamericano de Desenvolvimento, sendo vedada a utilização dos recursos para o pagamento de encargos ou compromissos já contratados, relativos a obras já executadas ou em fase de execução.
 
 **§ 1º** - Os recursos deste empréstimo serão utilizados exclusivamente na execução das obras necessárias á eliminação dos pontos críticos de inundação existentes nas bacias dos Ribeirões Piçarrão e Quilombo, bem como no reassentamento das famílias situadas em áreas consideradas de risco ao longo dessas bacias e à urbanização dos núcleos residenciais situados às margens desses córregos que apresentem condições técnicas para tal fim.
 

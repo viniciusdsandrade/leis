@@ -15,29 +15,29 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO N.° 335 de 19 89. de 29 de dezembro FIXA OS VENCIMENTOS DOS CARGOS DO QUADRO DE PESSOAL DA ASSEMBLEIA LEGISLATIVA ES- TADUAL.
+ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO N.° 335 de 19 89. de 29 de dezembro FIXA OS VENCIMENTOS DOS CARGOS DO QUADRO DE PESSOAL DA ASSEMBLEIA LEGISLATIVA ESTADUAL.
 
 O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Doder Legislativo decreta e promulga a seguinte resolução: Art. lº - Os vencimentos dos Cargos integrantes do Quadro de Pessoal da Secretaria da Assembléia Legislativa Estadual passam a ser os constantes dos Anexos I, Il e III.
 
-**Art. 2º** - Os valores vencimentais dos Cargos de Procura - dor do Poder Legislativo e dos Cargos Classificados no Nível Especi- al "NE", são os constantes dos Anexos IV e V desta Resolução.
+**Art. 2º** - Os valores vencimentais dos Cargos de Procura - dor do Poder Legislativo e dos Cargos Classificados no Nível Especial "NE", são os constantes dos Anexos IV e V desta Resolução.
 
 **Art. 3º** - A gratificação de representação dos cargos refe ridos no Artigo anterior de que trata a lei n° 4967, de 28.12.81, se rá calculada sobre o valor do vencimento base fixado na forma desta' Resolução, observando o percentual de um inteiro.
 
 **Art. 4º** - O Artigo 3º da Lei 4972 de 29 de abril de 1988 , passa a viger com a seguinte redação:
 
-**Art. 3º** - Fica instituído o reajuste bimestral de venci - mentos dos funcionários da Assembléia Legislativa Estadual a partir' do mês de janeiro de 1990. será • § lº - O reajuste referido no caput deste artigo de 30% (trinta por cento) do coeficiente do aumento nominal da Recei- ta Estadual ocorrido no bimestre anterior.
+**Art. 3º** - Fica instituído o reajuste bimestral de venci - mentos dos funcionários da Assembléia Legislativa Estadual a partir' do mês de janeiro de 1990. será • § lº - O reajuste referido no caput deste artigo de 30% (trinta por cento) do coeficiente do aumento nominal da Receita Estadual ocorrido no bimestre anterior.
 
 **§ 2º** - O percentual a que se refere o parágrafo anterior será aplicado a partir de lº de março de 1990.
 
 **§ 3º** - As vantagens decorrentes deste artigo aplica-se aos proventos dos servidores inativos.
 
-**Art. 5º** - O percentual da trimestralidade anterior, que for aplicada aos vencimentos dos servidores da Assembléia Legislativa Es- tadual no mês de janeiro de 1990, em nenhuma hipótese será adicionado aos novos valores estabelecidos por esta Resolução.
+**Art. 5º** - O percentual da trimestralidade anterior, que for aplicada aos vencimentos dos servidores da Assembléia Legislativa Estadual no mês de janeiro de 1990, em nenhuma hipótese será adicionado aos novos valores estabelecidos por esta Resolução.
 
 **Art. 6º** - Os benefícios constantes desta Resolução estendem-se aos proventos do pessoal inativo da Assembléia Le gislativa Estadual.
 
 **Art. 7º** - As despesas decorrentes desta Resolução ' correrão à conta de verba própria da Lei Orçamentária em vigor.
 
-**Art. 8º** - Esta Resolução entrará em vigor na data de sua publicação e seus efeitos financeiros a partir de lº de janeiro de 1990, revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA ESTADUAL , em Maceió, 29 de dezembro de 1989. DINEY TORRES PRESIDENTE EM EXERCÍCIO Publicado na Secretaria da Assembléia Legislativa Es- tadual, em Maceió, 29 de dezembro de 1989, JOSE CORREIA BARROS COPRETOR GERAL
+**Art. 8º** - Esta Resolução entrará em vigor na data de sua publicação e seus efeitos financeiros a partir de lº de janeiro de 1990, revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA ESTADUAL , em Maceió, 29 de dezembro de 1989. DINEY TORRES PRESIDENTE EM EXERCÍCIO Publicado na Secretaria da Assembléia Legislativa Estadual, em Maceió, 29 de dezembro de 1989, JOSE CORREIA BARROS COPRETOR GERAL
 
 ANEXO I TABELA DE VENCIMENTOS VALORES SÍMBOLO 2.093,00
 

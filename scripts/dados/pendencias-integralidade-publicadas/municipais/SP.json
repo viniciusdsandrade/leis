@@ -319,7 +319,7 @@
     },
     {
       "path": "municipais/SP/sao-paulo/leis-ordinarias/2026/lei-18583-2026.md",
-      "sha256_md": "4bab89efd68de650b5e47ee78c92e71fe5ec69794e55e9e67473df8e35600675",
+      "sha256_md": "fa81ce0eaa843b1f59b99345be2cd2ae4fa3c5c33269a175902b9416036e7c16",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {
@@ -2311,7 +2311,7 @@
     },
     {
       "path": "municipais/SP/sao-paulo/leis-ordinarias/2022/lei-17844-2022.md",
-      "sha256_md": "3819016653ffd8ad072303c9e08dbbc3b48dbd588537ec119ff50430b25fb908",
+      "sha256_md": "a2e8fb4840e5ba765a74e4254eb84e859034530bc4388f67d12d36909cd4f982",
       "estado": "anexo_em_arquivo_sem_transcricao",
       "motivo": "Anexo do ato em arquivo (PDF com página escaneada, imagem ou camada textual insuficiente, ou arquivo que não é PDF) sem transcrição fiel: o arquivo traz o texto do ato e identifica o anexo, sem o conteúdo dele.",
       "evidencia": {

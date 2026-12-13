@@ -23,11 +23,11 @@ Lei no 4.384, de 14 de maio de 1982, que institui, para us integrantes do Grupo 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - O artigo 20 da Lei no 4.384, de 14 de maio de 1982, passa a vigorar com a seguinte redação: "Art. 20 - Não farã jus ao incentivo previsto no ar- tigo anterior, o professor:
+**Art. 10** - O artigo 20 da Lei no 4.384, de 14 de maio de 1982, passa a vigorar com a seguinte redação: "Art. 20 - Não farã jus ao incentivo previsto no artigo anterior, o professor:
 
-a) em coordenação de área, orientação de Centro: Ci- vico ou Artístico e bibliotecas escolares;
+a) em coordenação de área, orientação de Centro: Civico ou Artístico e bibliotecas escolares;
 
-b) afastado em suas atividades específicas, no exer- cicio de cargo em comissão, realizando cursos de aperfeiçoamento ou em gozo de licença".
+b) afastado em suas atividades específicas, no exercicio de cargo em comissão, realizando cursos de aperfeiçoamento ou em gozo de licença".
 
 **Art. 20** - São consideradas de docência as aulas de - senvolvidas em Laboratórios, no Ensino Supletivo, Oficinas Profissio nalizantes e Centro de Formação, bem como as de treinamento em Educa ção Física.
 
@@ -37,4 +37,4 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 07/12 / 1989 stancoles
 
 f1.2. ESTADO DA PARAÍBA
 
-Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 05 de dezembro de 1983: 95 da Proclamação da re- publica. WILSON LEITE BRAGA GOVERNADOR Pedró Adelson Guedes dos Santos Secretário das Financas José Jackson Carneiro de Carvalho Secretário da Educação e Cultura
+Lei entra em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 05 de dezembro de 1983: 95 da Proclamação da republica. WILSON LEITE BRAGA GOVERNADOR Pedró Adelson Guedes dos Santos Secretário das Financas José Jackson Carneiro de Carvalho Secretário da Educação e Cultura

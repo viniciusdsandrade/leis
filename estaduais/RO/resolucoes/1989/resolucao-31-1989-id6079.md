@@ -141,7 +141,7 @@ Capítulo 111 DAS ATIVIDADES
 
 § 4Q - Somente os Deputados poderão assistir as reuniões secretas.
 
-§ 5Q - Sempre que a Comissão deliberar, em reu niões secretas, sobre a conveniência do seu objetivo ser apre ciado em sessao secreta da Assembléia, seu Presidente solici tará essa medida ao Presidente da Assembléia, encaminhando- lhe, sigilosamente, a documentação competente.
+§ 5Q - Sempre que a Comissão deliberar, em reu niões secretas, sobre a conveniência do seu objetivo ser apre ciado em sessao secreta da Assembléia, seu Presidente solici tará essa medida ao Presidente da Assembléia, encaminhando-lhe, sigilosamente, a documentação competente.
 
 ESTADO DE RONDÓNIA
 

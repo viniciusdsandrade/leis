@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 1955 outubro
 
-LEI N. 1.295, de 26 de Considera de ut 11.1dade públi ca a União Gráfica Beneficente Pa- raibana.
+LEI N. 1.295, de 26 de Considera de ut 11.1dade públi ca a União Gráfica Beneficente Paraibana.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Lerislativo decreta e eu sanciono a sepuinte Lei:
 

@@ -21,7 +21,7 @@ LEI N. 2.164 de 8 de Outubro de 19 59 Autoriza o Govêrno do Estado a elevar pen
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a ele - var para 0$ 5.000,00 (cinco mil cruzeiros) a pensão mensal concedi- da à viúva do ex-Interventor José de Borja Peregrino, pelo Decreto-
+**Art. 1º** - Fica o Govêrno do Estado autorizado a ele - var para 0$ 5.000,00 (cinco mil cruzeiros) a pensão mensal concedida à viúva do ex-Interventor José de Borja Peregrino, pelo Decreto-
 
 Lei n° 950, de 12 de Fevereiro de 1947.
 

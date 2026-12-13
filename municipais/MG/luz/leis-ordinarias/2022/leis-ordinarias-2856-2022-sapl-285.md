@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.luz.mg.leg.br/norma/285"
 fonte_texto: "https://sapl.luz.mg.leg.br/media/sapl/public/normajuridica/2022/285/lei_2856_-_institui_o_dia_municipal_do_doador_voluntario.pdf"
 sha256_fonte: "752f7ca55e5be71349c0579fbd688ee417afdc9881183603015b52d08dd17e8f"
-sha256_texto: "14b49c425ac5d5fcb22ba8ad115fd0dff3b39f29f8284e930958278a3a377b3a"
+sha256_texto: "13e58545251ec80535e8493988a570ba8a12a3a43021b5f6d1e6b94888fb65a7"
 baixado_em: "2026-10-16"
 ---
 
@@ -33,7 +33,7 @@ A Câmara Municipal de Luz, Estado de Minas Gerais, aprovou e eu, Prefeito Munic
 
 **Art. 5º.** Fica instituída a criação e implantação do Cadastro Municipal de Doadores de Sangue que englobará em sua base de dados todos os doadores regulares de sangue do município de Luz.
 
-**Art. 6º.** Aos doadores regulares de sangue fica assegurado o pagamento de meia- entrada em todos os locais públicos de cultura, esporte e lazer mantidos, ou que tenham parceria da Administração Pública do Município de Luz.
+**Art. 6º.** Aos doadores regulares de sangue fica assegurado o pagamento de meia-entrada em todos os locais públicos de cultura, esporte e lazer mantidos, ou que tenham parceria da Administração Pública do Município de Luz.
 
 **Parágrafo único.** Consideram-se locais públicos municipais, para efeito desta lei, os circos, as feiras e exposições, parques, campeonatos esportivos e quaisquer outros que proporcionem lazer, cultura e entretenimento.
 

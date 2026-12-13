@@ -21,8 +21,8 @@ LEI N. 1.237, de 25 de Autoriza o Chefe do Executivo a abrir o crédito especial
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Executivo autorizado a abrir o crédito especial de $ 30.000,00 (trinta mil cruzeiros), a títu 1o de contribuição destinada à ereção de uma herma, na Capital Fe- deral, em homenagem à memória de Raul Machado, poeta e magistra- do conterrâneo.
+**Art. 1°** - Fica o Executivo autorizado a abrir o crédito especial de $ 30.000,00 (trinta mil cruzeiros), a títu 1o de contribuição destinada à ereção de uma herma, na Capital Federal, em homenagem à memória de Raul Machado, poeta e magistrado conterrâneo.
 
-**Art. 2º** - A presente Lei terá a vigência de dois exercícios, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 25 de Julho de 1955, 672 da Proclamação da Repúbli- ca. nite
+**Art. 2º** - A presente Lei terá a vigência de dois exercícios, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 25 de Julho de 1955, 672 da Proclamação da República. nite
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 29-Julh6-1955 гоми -7 SECRETARIO DO GOVERNO

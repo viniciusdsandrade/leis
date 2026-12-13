@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **Art. 2º.** Os recursos necessários à execução do disposto no artigo anterior decorrerão de anulação parcial das dotações orçamentárias, indicadas no anexo Il desta Lei e nos montantes especificados.
 
-**Art. 3°.** Fica o Poder Executivo autorizado a abrir, no corrente exercício, um crédito suplementar no valor de R$ 790.000,00 (setenta e noventa mil reais), em favor da Secretaria de Estado da Educação - SEDUC e da Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC, conforme abaixo dis- criminado: R$ 1,00 VALOR A ELEMENTO UNIDADE ORÇAMENTARIA FT P/A SUPLEMENTAR DE DESPESA 740.000,00 44.90.51.00
+**Art. 3°.** Fica o Poder Executivo autorizado a abrir, no corrente exercício, um crédito suplementar no valor de R$ 790.000,00 (setenta e noventa mil reais), em favor da Secretaria de Estado da Educação - SEDUC e da Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC, conforme abaixo discriminado: R$ 1,00 VALOR A ELEMENTO UNIDADE ORÇAMENTARIA FT P/A SUPLEMENTAR DE DESPESA 740.000,00 44.90.51.00
 
 1247 Secretaria de Estado da Educação. Secretaria de Estado da Segurança, 44.90.51.00 50.000,00
 
@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 790.000,00
 
-**§ 1°.** Para a cobertura do crédito autorizado neste artigo, fica o Poder Executivo autorizado a anular as dotações orçamentárias de emendas parlamentares ao Orçamento Geral do Estado no corrente exercí- cio, conforme discriminado a seguir: R$ 1,00 VALOR A N° DA ELEMENTO UNIDADE ORÇAMENTÁRIA P/A FT DESPESA
+**§ 1°.** Para a cobertura do crédito autorizado neste artigo, fica o Poder Executivo autorizado a anular as dotações orçamentárias de emendas parlamentares ao Orçamento Geral do Estado no corrente exercício, conforme discriminado a seguir: R$ 1,00 VALOR A N° DA ELEMENTO UNIDADE ORÇAMENTÁRIA P/A FT DESPESA
 
 EMENDA DEDUZIR Departamento de Viação e Obras 0149
 

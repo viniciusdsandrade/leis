@@ -25,6 +25,6 @@ e) indicação dos typos de obras d'arte;
 
 d) estudos necessarios para determinar as providencias aconselhaveis á segurança do trafego nas estradas, tendo em vista as condiçoes technicas das mesmal. 3.9 - Ficam prolibidos cancellas e outros obstaculos no leito das estrart. 4.° - Sé será permitida construcção de mata-burros, depois de previa autorização da Directoria de Viução e Obras Publicas, ou de reparti- são competente.
 
-Art. 5." — As construções á murgen das estradas só serão permiti- das a 20 metros do eixo das mesmas. Art. é.º — O Govêrno regulamentará a presente lei, depois do pa- recer da commissão designada.
+Art. 5." — As construções á murgen das estradas só serão permitidas a 20 metros do eixo das mesmas. Art. é.º — O Govêrno regulamentará a presente lei, depois do parecer da commissão designada.
 
 **Art. 7.°** - Revogam-se as disposições em contrario. PALACIO DA REDEMPÇÃO, em João Pessõa, 29 de dezembro de 1936, 48º da Proclamação da Republica. ARGEMIRO DE FIGUEIREDO . Isidro Gomes da Silva

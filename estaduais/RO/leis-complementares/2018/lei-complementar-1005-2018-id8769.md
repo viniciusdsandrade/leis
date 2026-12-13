@@ -52,7 +52,7 @@ https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web
 
 **§ 3º.** Nos seus afastamentos e impedimentos, o Delegado-Geral da Polícia Civil será substituído pelo Delegado-Geral Adjunto e pelo Corregedor-Geral de Polícia, obedecida essa ordem.
 
-**§ 4º.** No caso de vacância definitiva do cargo durante o primeiro ano de mandato, proceder- se-á à nova eleição para composição de lista tríplice.
+**§ 4º.** No caso de vacância definitiva do cargo durante o primeiro ano de mandato, proceder-se-á à nova eleição para composição de lista tríplice.
 
 **Art. 5º.** O Delegado-Geral de Polícia Civil, no prazo máximo de 15 (quinze) dias da sua posse, nomeará e empossará o Corregedor-Geral de Polícia Civil, dentre os integrantes da lista tríplice formada por Delegados de Polícia em atividade da última classe, pertencente ao Quadro de Pessoal do Estado, indicados em lista nos termos de Resolução do CONSUPOL, para mandato de 2(dois) anos, permitida 1 (uma) recondução, mediante novo escrutínio.
 

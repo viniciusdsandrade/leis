@@ -25,7 +25,7 @@ Art. 1g - Fice o Jerôrno do astado anterizado e ecreeder à Loternidaño "Caçu
 
 **Art. 28** - ... (V CADC).
 
-**Art. 38** - Neta Lei entrerá en vicor na duta de sua publi- co Ão, rovocadas as disposições en contrário. Palácio do Govêrno do Estado, da Paraíba, em Jeão Pessoa, 23 de setmiro de 1061; 729 da Proalañação da República.
+**Art. 38** - Neta Lei entrerá en vicor na duta de sua publico Ão, rovocadas as disposições en contrário. Palácio do Govêrno do Estado, da Paraíba, em Jeão Pessoa, 23 de setmiro de 1061; 729 da Proalañação da República.
 
 PUBLICADO NO I.! LESTA 1A A Em 21/9
 

@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 AutoDep. Risamar Praijo 073 0e20/04/2018 D. O. n°\_ Assembleia Legislativa do Estado de Rondônia
 
-LEI N° 4.257, DE 20 DE ABRIL DE 2018. Declara de utilidade pública a Associação Gru- po de Voluntários Ajudar - GRUPO AJUDAR, com sede no Município de Porto Velho.
+LEI N° 4.257, DE 20 DE ABRIL DE 2018. Declara de utilidade pública a Associação Grupo de Voluntários Ajudar - GRUPO AJUDAR, com sede no Município de Porto Velho.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica declarada de utilidade pública a Associação Grupo de Voluntário Aju- dar - GRUPO AJUDAR, com sede no Município de Porto Velho.
+**Art. 1°.** Fica declarada de utilidade pública a Associação Grupo de Voluntário Ajudar - GRUPO AJUDAR, com sede no Município de Porto Velho.
 
 **Art. 2°.** Essa Lei entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 20 de abril de 2018. Deputado MAURÃO DE CARVALHO Presidente -/ALE/RO DEPUTADOS Major Amarante 390 Arigolândia Porto Velho|RO. Cep.: 76.801-911 69 3216.2816 www.ale.ro.gov.br ESTADUAIS Unidos com o Povo Assembleia Legislativa de Rondônia

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.524 de 19 83 , de 18 de Novembro Denomina Escola de 10 Grãu em Campina Grande e dã outras pro- vidências.
+LEI N.° 4.524 de 19 83 , de 18 de Novembro Denomina Escola de 10 Grãu em Campina Grande e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lQ - Fica denominada de Dr. Alvino Pimentel a Es cola de 10 Grau que esta sendo construída no Conjunto Habitacional Se verino Cabral na cidade de Campina Grande.
 

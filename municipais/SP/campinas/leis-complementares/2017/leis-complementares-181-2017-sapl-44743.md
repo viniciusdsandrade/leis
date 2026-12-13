@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/44743"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/44743/44743_texto_integral.pdf"
 sha256_fonte: "c329d58e6165d44cdd020edddc2e88626701d589d86b58a2d50a29ebfed331fb"
-sha256_texto: "ab600bd8008c35c923f0f6f6156934a4ded51b75b6b5a69f7a74aa891b6d06f7"
+sha256_texto: "d606fd9a9b5801e858014f9f77ce322922640b12648e1e6d22ca31a1e562933a"
 baixado_em: "2026-10-21"
 ---
 
@@ -403,7 +403,7 @@ acordo com o disposto nos §§ 3º a 7º deste artigo, conforme normas regulamen
 
 **§ 1º** Nos casos dos imóveis cadastrados com um padrão único de acabamento, a critério da administração tributária poderá ser adotado o mesmo padrão de acabamento da área existente para a área construída ampliada ou serão apurados os padrões de construção para a área total construída do imóvel estabelecidos pelo art. 18-C.
 
-**§ 2º** O valor venal parcial da área ampliada será determinado multiplicando- se a metragem da área construída pelo valor do metro quadrado de construção apurada e pelo fator de depreciação correspondente, e o valor venal total da construção, pelo somatório do valor venal parcial da área ampliada com os valores venais das demais áreas construídas constantes do Cadastro Imobiliário.
+**§ 2º** O valor venal parcial da área ampliada será determinado multiplicando-se a metragem da área construída pelo valor do metro quadrado de construção apurada e pelo fator de depreciação correspondente, e o valor venal total da construção, pelo somatório do valor venal parcial da área ampliada com os valores venais das demais áreas construídas constantes do Cadastro Imobiliário.
 
 **Art. 18-L.** Na hipótese de ampliação de área construída de imóveis Não Residenciais já enquadrados pelo art. 18-C com área construída superior a 500,00m² (quinhentos metros quadrados) em que a área ampliada seja superior a 500,00m2 (quinhentos metros quadrados) e não haja indícios de alteração nas áreas já lançadas, o padrão de classificação será apurado de acordo com o art. 18-C apenas para as áreas novas ampliadas.
 

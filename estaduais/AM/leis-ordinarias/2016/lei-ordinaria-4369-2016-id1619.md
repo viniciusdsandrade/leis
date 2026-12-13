@@ -369,7 +369,7 @@ VI - valor do precatório a ser pago.
 
 **Parágrafo único.** As despesas não contempladas no caput poderão ser executadas até o limite de um doze avos do valor previsto para cada órgão no Projeto de Lei Orçamentária de 2017, multiplicado pelo número de meses decorridos até a sanção da respectiva Lei.
 
-**Art. 33.** A elaboração do projeto, a aprovação e a execução da Lei Orçamentária de 2017 deverão ser realizadas de modo a evidenciar a transparência da gestão fiscal, observando- se o princípio da publicidade de forma a permitir o amplo acesso da sociedade a todas as informações relativas a cada uma dessas etapas.
+**Art. 33.** A elaboração do projeto, a aprovação e a execução da Lei Orçamentária de 2017 deverão ser realizadas de modo a evidenciar a transparência da gestão fiscal, observando-se o princípio da publicidade de forma a permitir o amplo acesso da sociedade a todas as informações relativas a cada uma dessas etapas.
 
 **Parágrafo único.** Serão divulgados na Internet, ao menos:
 

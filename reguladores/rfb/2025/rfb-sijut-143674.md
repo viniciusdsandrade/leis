@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143674
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143674/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143674"
-sha256_texto: "b3dee4dc56e2068036904a144956cf897adfb2a8fc39be7b5d12107e0ccf62c6"
+sha256_texto: "a95db9978039c5099df6eb82bf32020ffdcbaa72d8d2cdebe6b066c32fa1a993"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98088, de 31 de março de 2025
@@ -49,7 +49,7 @@ Em dados constantes na petição acostada aos autos e em respostas a Termo de In
 
 [INFORMAÇÕES SIGILOSAS]
 
-Portanto, pelos Fundamentos a seguir, com base no disposto no §1º do art. 50 da Lei nº 9.430, de 27 de dezembro de 1996; no artigo 40 da Instrução Normativa RFB nº 2.057, de 9 de dezembro de 2021, e no artigo 13, inciso II, da Portaria RFB nº 1.921, de 13 de abril de 2017, trata- se agora da Reforma de Ofício da Solução de Consulta Cosit nº 98.018, de 30 de janeiro de 2023.
+Portanto, pelos Fundamentos a seguir, com base no disposto no §1º do art. 50 da Lei nº 9.430, de 27 de dezembro de 1996; no artigo 40 da Instrução Normativa RFB nº 2.057, de 9 de dezembro de 2021, e no artigo 13, inciso II, da Portaria RFB nº 1.921, de 13 de abril de 2017, trata-se agora da Reforma de Ofício da Solução de Consulta Cosit nº 98.018, de 30 de janeiro de 2023.
 
 FUNDAMENTOS
 

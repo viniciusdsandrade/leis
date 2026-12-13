@@ -71,7 +71,7 @@ CÓDIGO DISCRIMINAÇÃO DO FATO GERADOR LICENCAS REG DIA MES ANO 1.00.00 REGISTR
 
 1.02.01 BANCO E SOCIEDADE DE INVESTIMENTO ou 20,00 2,00 CRÉDITO (POR ESTABELECIMENTO)
 
-1.02.02 AGÊNCIA CÂMBIO OU CORRETAGEM TiTULOS, VA 10,00 1,00 LORES, CONSTRUÇÃO CIVIL, AGÊNCIA PUBLICI- DADE, SEGUROS CAPITALIZAÇÃO (P/ESTAB.)
+1.02.02 AGÊNCIA CÂMBIO OU CORRETAGEM TiTULOS, VA 10,00 1,00 LORES, CONSTRUÇÃO CIVIL, AGÊNCIA PUBLICIDADE, SEGUROS CAPITALIZAÇÃO (P/ESTAB.)
 
 1.03.00 REGISTRO E PORTE DE ARMAS DE FOGO
 
@@ -79,7 +79,7 @@ CÓDIGO DISCRIMINAÇÃO DO FATO GERADOR LICENCAS REG DIA MES ANO 1.00.00 REGISTR
 
 1.03.02 REGISTRO DE ARMA DE FOGO PARA DEFESA DE 2,00 ENTIDADES DE SEGURANÇA BANCÁRIA (POR UNIDADE)
 
-1.03.03 REGISTRO DE ARMAS DE FOGO PARA DEFESA DE 3,00 OUTRAS ENTIDADES DE SEGURANÇA (POR UNI- DADE)
+1.03.03 REGISTRO DE ARMAS DE FOGO PARA DEFESA DE 3,00 OUTRAS ENTIDADES DE SEGURANÇA (POR UNIDADE)
 
 1.03.04 REGISTRO DE ARMAS DE FOGO PARA CAÇA - 1,50 TIPO COMUM (POR UNIDADE)
 
@@ -401,7 +401,7 @@ CÓDIGO DISCRIMINAÇÃO DO FATO GERADOR LICENCAS REGI DIA MES ANO 3.01.03 CERTID
 
 3.01.06 CERTIDÃO DE LAUDOS "MÉDICO-LEGAL" COM 5,00 FOTOS OU DESENHOS
 
-3.01.07 CERTIDÃO DE REGISTRO OU TERMO EM LIVRO, 0,50 ATOS ADMINISTRATIVOS, INQUÉRITOS OU PRO- CESSOS POLICIAIS (POR FOLHA)
+3.01.07 CERTIDÃO DE REGISTRO OU TERMO EM LIVRO, 0,50 ATOS ADMINISTRATIVOS, INQUÉRITOS OU PROCESSOS POLICIAIS (POR FOLHA)
 
 3.01.08 CERTIDÃO NEGATIVA DE REGISTRO DE FURTO 1,00 OU ROUBO DE VEICULO$
 
@@ -413,7 +413,7 @@ CÓDIGO DISCRIMINAÇÃO DO FATO GERADOR LICENCAS REGI DIA MES ANO 3.01.03 CERTID
 
 3.01.12 CURSO DE FORMAÇÃO DE VIGILANTES (POR VI- 20,00 GILANTE)
 
-3.01.13 CURSO DE FORMAÇÃO DE VIGILANTES EM 15,00 TRANSP. DE VALORES (EXTENSÃO) (POR VIGI- LANTE)
+3.01.13 CURSO DE FORMAÇÃO DE VIGILANTES EM 15,00 TRANSP. DE VALORES (EXTENSÃO) (POR VIGILANTE)
 
 3.01.14 CURSO DE FORMAÇÃO DE VIGILANTES EM SE- 17,00 GURANÇA PRIVADA (POR VIGILANTE)
 
@@ -433,7 +433,7 @@ CÓDIGO DISCRIMINAÇÃO DO FATO GERADOR LICENCAS REGI DIA ME:S ANO 3.02.04 REGIS
 
 3.02.05 PORTE DE ARMA DE FOGO 22,00
 
-3.03.00 PERICIA PARA CONSTATAÇÃO DE DANOS A PE- DIDO DO INTERESSADO (COM EXPEDIÇÃO DE LAUDO)
+3.03.00 PERICIA PARA CONSTATAÇÃO DE DANOS A PEDIDO DO INTERESSADO (COM EXPEDIÇÃO DE LAUDO)
 
 3.03.01 NOS MUNICÍPIOS SEDES DE SERVIÇOS OU POS- 6,00 TOS
 
@@ -469,7 +469,7 @@ CÓDIGO DISCRIMINAÇÃO DO FATO GERADOR LICENCAS REGI DIA ME:S ANO 3.02.04 REGIS
 
 3.06.07 EM ESTÁDIOS, GINÁSIOS DE ESPORTE, EMISSO- 1,00 RAS DE RÁDIO E TELEVISÃO
 
-CÓDIGO DISCRIMINAÇÃO DO FATO GERADOR LICENCAS REG DIA M~S ANO 3.06.08 EM PEDREIRAS, FABRICAS E DEPOSITO$ DE 1,00 PRODUTOS SUJEITOS À FISCALIZAÇÃO E CON- TROLE POLICIAL
+CÓDIGO DISCRIMINAÇÃO DO FATO GERADOR LICENCAS REG DIA M~S ANO 3.06.08 EM PEDREIRAS, FABRICAS E DEPOSITO$ DE 1,00 PRODUTOS SUJEITOS À FISCALIZAÇÃO E CONTROLE POLICIAL
 
 3.06.09 EM SISTEMA DE ALARME BANCÁRIO E SIMILARES 5,00
 
@@ -527,11 +527,11 @@ COMPETÊNCIA DO ÓRGÃO EXPEDIDOR
 
 FATOR X UFRIPB CÓDIGO DESCRIÇÃO DO FATO LICENCAS GERADOR POR POR POR REGISTRO DIA MÊS UNID 6.00.00 UTILIZAÇÃO DE SERVIÇOS DIVERSOS
 
-6.01.01 Assistência a Micro Empresa so- bre 80% (oitenta por cento ) do valor do equipamento efetuado pelo Estado decorrente de con- trato de obras públicas de servi- ços, de trabalhos artísticos e de fornecimentos. 1,00 6.01.02 Expedição de Edital de Licitação 4,00 6.01.03 Certidões 0,50
+6.01.01 Assistência a Micro Empresa sobre 80% (oitenta por cento ) do valor do equipamento efetuado pelo Estado decorrente de contrato de obras públicas de serviços, de trabalhos artísticos e de fornecimentos. 1,00 6.01.02 Expedição de Edital de Licitação 4,00 6.01.03 Certidões 0,50
 
 6.01.04 Termo lavrado de interesse de terceiro 0,50
 
-6.01.05 Inscrição em concurso público para os cargos dos níveis 01 a 18 do quadro permanente do ser- viço civil da administração direta do poder executivo 0,50
+6.01.05 Inscrição em concurso público para os cargos dos níveis 01 a 18 do quadro permanente do serviço civil da administração direta do poder executivo 0,50
 
 6.01.06 Inscrição em concurso público para o grupo magistério 0,50
 
@@ -563,7 +563,7 @@ CÔDIGO DISCRIMINAÇÃO DO FATO GERADOR LICENCAS POR REG. POR DIA UNID. 7.00.00 
 
 7.02.03 Anotação pela transferência de firma ou alteração na ra- 0,30 zão social
 
-7.02.04 Busca nos arquivos até 5 (cinco) anos e por ano que ex- ceder 0,50
+7.02.04 Busca nos arquivos até 5 (cinco) anos e por ano que exceder 0,50
 
 7.02.05 Emissão de Nota Fiscal Avulsa 0,30
 
@@ -585,9 +585,9 @@ BASE DE CÁLCULO • UFR/PB
 
 COMPETÊNCIA DA POLÍCIA MILITAR
 
-CODIGO DISCRIMINAÇÃO DO FATO GERADOR FATOR X UFR/PB LICENCAS ANUAL MENSAL POR VEZ 8 RELATIVO AO SERVIÇO OPERACIONAL EMGERAL 8.1 Serviços relativos à segurança preventiva por homem/hora 0,40 8.2 Segurança física de Estabelecimentos ban- cários da administração direta e indireta do Estado, fundações/autarquias, prestadores de serviços, indústria e comércio: 8.2.1 Um (01) Policial Militar: 8.2.2 Por seis (06) horas 734,00 62,00 2,00 8.2.3 Por oito (8) horas 978,00 82,00 3,00 8.2.4 Por doze (doze) horas 1.467,00 122,00 4,00 8.2.5 Por dezesseis (16) horas 1.956,00 163,00 6,00 8.2.6 Por vinte e quatro(24) horas 2.934,00 245,00 8,00 8.3 Segurança preventiva a eventos esportivos e de laser com fins lucrativos: Futebol, Show, Feira, Exposição, Festa,. Baile, Ro- deio, Vaquejada, Circo, Parque de Diver- sões, Teatro e Similares, por dia: 8.3.1 a) até 1.000 pessoas 43,00 8.3.2 b) de 1.001 até 3.000 pessoas 64,00 8.3.3 c) de 3.001 até 5.000 pessoas 102,00 8.3.4 d) de 5.001 até 8.000 pessoas 162,00 8.3.5 e) de 8.001 até 12.000 pessoas 204,00 8.3.6 f) de 12.001 até 20.000 pessoas 298,00 8.3.7 g) de 20.001 até 30.000 pessoas 382,00 8.3.8 h) de 30.001 até 40.000 pessoas 425,00 8.3.9 i) de 40.001 até 50.000 pessoas 467,00 8.3.10 j) a partir de 50.001 pessoas, para cada grupo de 1.000 pessoas 13,00 8.4 Preservação com equipamentos de alarmes, rastreamento ou similares: 8.4.1 Por empresa de comércio de jóias, pedras e metais preciosos 13,00 8.4.2 Por empresa fornecedora ou instaladora de alarmes de seguranca patrimonial 3,00
+CODIGO DISCRIMINAÇÃO DO FATO GERADOR FATOR X UFR/PB LICENCAS ANUAL MENSAL POR VEZ 8 RELATIVO AO SERVIÇO OPERACIONAL EMGERAL 8.1 Serviços relativos à segurança preventiva por homem/hora 0,40 8.2 Segurança física de Estabelecimentos bancários da administração direta e indireta do Estado, fundações/autarquias, prestadores de serviços, indústria e comércio: 8.2.1 Um (01) Policial Militar: 8.2.2 Por seis (06) horas 734,00 62,00 2,00 8.2.3 Por oito (8) horas 978,00 82,00 3,00 8.2.4 Por doze (doze) horas 1.467,00 122,00 4,00 8.2.5 Por dezesseis (16) horas 1.956,00 163,00 6,00 8.2.6 Por vinte e quatro(24) horas 2.934,00 245,00 8,00 8.3 Segurança preventiva a eventos esportivos e de laser com fins lucrativos: Futebol, Show, Feira, Exposição, Festa,. Baile, Rodeio, Vaquejada, Circo, Parque de Diversões, Teatro e Similares, por dia: 8.3.1 a) até 1.000 pessoas 43,00 8.3.2 b) de 1.001 até 3.000 pessoas 64,00 8.3.3 c) de 3.001 até 5.000 pessoas 102,00 8.3.4 d) de 5.001 até 8.000 pessoas 162,00 8.3.5 e) de 8.001 até 12.000 pessoas 204,00 8.3.6 f) de 12.001 até 20.000 pessoas 298,00 8.3.7 g) de 20.001 até 30.000 pessoas 382,00 8.3.8 h) de 30.001 até 40.000 pessoas 425,00 8.3.9 i) de 40.001 até 50.000 pessoas 467,00 8.3.10 j) a partir de 50.001 pessoas, para cada grupo de 1.000 pessoas 13,00 8.4 Preservação com equipamentos de alarmes, rastreamento ou similares: 8.4.1 Por empresa de comércio de jóias, pedras e metais preciosos 13,00 8.4.2 Por empresa fornecedora ou instaladora de alarmes de seguranca patrimonial 3,00
 
-CODIGO DISCRIMINAÇÃO DO FATO GERADOR FATOR X UFR/PB LICENCAS ANUAL MENSAL POR VEZ 8.4.3 Por empresa fornecedora ou instaladora de alarmes para veículos 2,00 8.4.4 Por alarme instalado em organização policial militar 7,00 8.4.5 Acionamento acidental de alarme bancário 10,00 9 Relativo ao serviço administrativo em ge- ral: 9.1 Certidões diversas, por folha (exceto certi- dões para defesa de direitos e esclareci- mentes de situações de interesse público 0,10 9.2 Cópia xerox autenticada, por folha 0,10 9.3 Atestados diversos, por folha 0,10 9.4 Diária de permanência de veículos apreen- didos, nas unidades policiais militares, após notificado o proprietário 0,40 9.5 Reboque de veículo, por quilômetro percor- rido 0,40 9.6 Expedição de certificados, certidões, bole- tins de acidentes de trânsito e documentos diversos ao público externo por folha 2,00 9.7 Retenção de veículo 1,00 9.8 Inscrição em curso de formação, por aluno 4,00 9.9 Inscrição em curso de atualização, treina- mento e preparo do público externo, por aluno 5,00 9.10 Fotografias por unidades: 9.10.1 Legendadas e autenticadas (10 x 15) 1ª via 0,23 9.10.2 Demais cópias 0,15 9.10.3 Ampliações fotográficas 0,55 9.11 Banda de música da Polícia Militar, por hora de apresentação: 9.11.1 Banda de música, completa 47,00 9.11.2 Fração da Banda de música 30,00 9.11.3 Orquestra 17,00 9.11.4 Conjunto musical 9,00 9.12 Praça de esportes da Polícia Militar: 9.12.1 Eventos por campo de futebol:
+CODIGO DISCRIMINAÇÃO DO FATO GERADOR FATOR X UFR/PB LICENCAS ANUAL MENSAL POR VEZ 8.4.3 Por empresa fornecedora ou instaladora de alarmes para veículos 2,00 8.4.4 Por alarme instalado em organização policial militar 7,00 8.4.5 Acionamento acidental de alarme bancário 10,00 9 Relativo ao serviço administrativo em geral: 9.1 Certidões diversas, por folha (exceto certidões para defesa de direitos e esclareci- mentes de situações de interesse público 0,10 9.2 Cópia xerox autenticada, por folha 0,10 9.3 Atestados diversos, por folha 0,10 9.4 Diária de permanência de veículos apreendidos, nas unidades policiais militares, após notificado o proprietário 0,40 9.5 Reboque de veículo, por quilômetro percorrido 0,40 9.6 Expedição de certificados, certidões, boletins de acidentes de trânsito e documentos diversos ao público externo por folha 2,00 9.7 Retenção de veículo 1,00 9.8 Inscrição em curso de formação, por aluno 4,00 9.9 Inscrição em curso de atualização, treinamento e preparo do público externo, por aluno 5,00 9.10 Fotografias por unidades: 9.10.1 Legendadas e autenticadas (10 x 15) 1ª via 0,23 9.10.2 Demais cópias 0,15 9.10.3 Ampliações fotográficas 0,55 9.11 Banda de música da Polícia Militar, por hora de apresentação: 9.11.1 Banda de música, completa 47,00 9.11.2 Fração da Banda de música 30,00 9.11.3 Orquestra 17,00 9.11.4 Conjunto musical 9,00 9.12 Praça de esportes da Polícia Militar: 9.12.1 Eventos por campo de futebol:
 
 a) diurno, por hora 3,00
 

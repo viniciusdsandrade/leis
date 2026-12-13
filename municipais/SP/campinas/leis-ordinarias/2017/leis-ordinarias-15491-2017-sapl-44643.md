@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MESA DA CAMARA
 fonte: "https://sapl.campinas.sp.leg.br/norma/44643"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/44643/44643_texto_integral.pdf"
 sha256_fonte: "05993654576437d67b54d21e0d17f3e3fd50e9efc10e9f1a5c6cec821660cab4"
-sha256_texto: "6cf903cd6ae09dbb0151aab37fd4eb31fdf719f71b3b32f233b8cfd59b1bbfcc"
+sha256_texto: "46516c8db2b0a6f863512b9f1df2988bf4b10f8a69f31e732753a4348dbbc594"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e 
 
 “Art. 3º As remunerações dos cargos em comissão integrantes da estrutura administrativa da Câmara Municipal são as estabelecidas no Anexo II desta Lei, o qual contém as denominações dos cargos, os símbolos e os valores das remunerações.
 
-**Parágrafo único.** Os valores referentes ao auxílio-transporte, ao vale- alimentação e ao vale-refeição estão inclusos nas remunerações dos cargos previstas no Anexo II desta Lei.” (NR)
+**Parágrafo único.** Os valores referentes ao auxílio-transporte, ao vale-alimentação e ao vale-refeição estão inclusos nas remunerações dos cargos previstas no Anexo II desta Lei.” (NR)
 
 **Art. 3º** Os recursos para o pagamento das remunerações dos cargos previstos nesta Lei provirão de dotações orçamentárias da Câmara Municipal, suplementadas se necessário.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.vilanovadosmartirios.ma.leg.br/norma/86"
 fonte_texto: "https://sapl.vilanovadosmartirios.ma.leg.br/media/sapl/public/normajuridica/2009/86/lei_organica_municipal__2009_0000001.pdf"
 sha256_fonte: "3e041bc9a42143eba56eb4702b766af19deb8234bb169b2ecf648e38a7214f06"
-sha256_texto: "808ad2d5ae9125bf081f1ab11376edea2072c43a68e4b3e4825e2a814490b707"
+sha256_texto: "f8f06dccb93fbc314e0d119e40cc0684060ffb10a6636e3a875752297c3ba0b3"
 baixado_em: "2026-10-15"
 ---
 
@@ -599,7 +599,7 @@ ESTADO DO MARANHAO-PODER LEGISLATIVO
 
 **§ 3º** Será responsabilizado civil e criminalmente quem efetuar o pagamento de qualquer retribuição a servidor sem prévia publicação do respectivo ato de nomeação, admissão, contratação ou designação.
 
-**§ 4º** A Prefeitura e a Câmara organizarão registros de seus documentos, de forma a preserva- lhes a inteireza e possibilitar-lhes a consulta e extração de cópias e certidões sempre que necessário.
+**§ 4º** A Prefeitura e a Câmara organizarão registros de seus documentos, de forma a preserva-lhes a inteireza e possibilitar-lhes a consulta e extração de cópias e certidões sempre que necessário.
 
 ###### SUBSEÇÃO III Das informações e Certidões
 
@@ -1295,7 +1295,7 @@ VIII - situação dos servidores municipais, seu custo, quantidade e órgão em 
 
 I - pelo Tribunal de Justiça do Estado, nos crimes comuns e nos de responsabilidade, nos termos da legislação federal aplicável.
 
-**Art. 112.** O prefeito está julgado perante o Tribunal de Justiça do Estado, nas infrações penais comuns, e perante a Câmara Municipal, nos crimes de responsabilidade e infrações político- administrativa, definidos nesta lei.
+**Art. 112.** O prefeito está julgado perante o Tribunal de Justiça do Estado, nas infrações penais comuns, e perante a Câmara Municipal, nos crimes de responsabilidade e infrações político-administrativa, definidos nesta lei.
 
 **Art. 113.** O Prefeito perderá o mandato:
 
@@ -2197,7 +2197,7 @@ LEI ORGÂNICA Competência para emendar - arts. 61, VII é 76. Das emendas - art
 
 ESTADO DO MARANHAO-PODER LEGISLATIVO
 
-CÂMARA MUNICIPAL DE VILA NOVA DOS MARTIRIOS Representação contra o prefeito - art. 107 Soberania popular - art. 8° PLANO DIRETOR URBANO Atribuição para elaboração e revisão - art. 165 Parcelamento compulsório e desapropriação - art. 166 PODER LEGISLATIVO Autonomia funcional, administrativa e financeira - art. 58, § 2° Número de representantes - art. 58 PROPOSTA URBANA Diretrizes e normas - art. 151 PRECATÓRIO Pagamento devido pela Fazenda Municipal -art: 144 Precatórios judiciários - art. 144, parágrafo úniço PREFEITO Atribuições privativas - art. 109 Ausência do município - art. 61, I : Comparecer quadrimestralmente à Câmara - art. 109, XIII Crimes de responsabilidade - art. 115 Decretar situação emergência ou calamidade pública - art. 109, XVI Fixação da remuneração - art. 108 Impedimentos - arts. 103 e 104 Infrações político- administrativas - art. 115 Posse do prefeito e vice-prefeito - art. 99 Prazo do mandato - art. 102 Prefeito solicita urgência para projetos de sua iniciativa - art. 78 Prestação de contas - art. 61, § 1°; art. 109, XIV Processo e julgamento - art. 115 Renuncia- art. 113, d Sanção e veto a projetos de lei - art. 79 Suspensão de suas funções - art. 116 PROCESSO LEGISLATIVO Tipos de normas - art. 74 PROJETOS Inclusão na ordem do dia - art. 85 Pareceres contrários de todas as comissões - art. 81 Prazo para votação - art. 84 Prefeito solicita urgência para projetos de sua iniciativa - art. 78 Quorum para apreciação - arts. 82 e 83 Sanção e veto - art. 79 Vedação de aumento da despesa - art. 77
+CÂMARA MUNICIPAL DE VILA NOVA DOS MARTIRIOS Representação contra o prefeito - art. 107 Soberania popular - art. 8° PLANO DIRETOR URBANO Atribuição para elaboração e revisão - art. 165 Parcelamento compulsório e desapropriação - art. 166 PODER LEGISLATIVO Autonomia funcional, administrativa e financeira - art. 58, § 2° Número de representantes - art. 58 PROPOSTA URBANA Diretrizes e normas - art. 151 PRECATÓRIO Pagamento devido pela Fazenda Municipal -art: 144 Precatórios judiciários - art. 144, parágrafo úniço PREFEITO Atribuições privativas - art. 109 Ausência do município - art. 61, I : Comparecer quadrimestralmente à Câmara - art. 109, XIII Crimes de responsabilidade - art. 115 Decretar situação emergência ou calamidade pública - art. 109, XVI Fixação da remuneração - art. 108 Impedimentos - arts. 103 e 104 Infrações político-administrativas - art. 115 Posse do prefeito e vice-prefeito - art. 99 Prazo do mandato - art. 102 Prefeito solicita urgência para projetos de sua iniciativa - art. 78 Prestação de contas - art. 61, § 1°; art. 109, XIV Processo e julgamento - art. 115 Renuncia- art. 113, d Sanção e veto a projetos de lei - art. 79 Suspensão de suas funções - art. 116 PROCESSO LEGISLATIVO Tipos de normas - art. 74 PROJETOS Inclusão na ordem do dia - art. 85 Pareceres contrários de todas as comissões - art. 81 Prazo para votação - art. 84 Prefeito solicita urgência para projetos de sua iniciativa - art. 78 Quorum para apreciação - arts. 82 e 83 Sanção e veto - art. 79 Vedação de aumento da despesa - art. 77
 
 PUBLICIDADE Forma - art. 31, § 6° Publicação dos atos oficiais - art. 50 QUORUM Quorum para apreciação de proposições - arts. 82 e 83 REMUNERAÇÃO Remuneração do prefeito, vice-prefeito e dos vereadores - art. 61, V REQUERIMENTO DE INFORMAÇÃO Prestar informações - art. 51 Solicitar informações por escrito - art. 63 Prazo para resposta pelo prefeito - art. 62, Parágrafo único SANÇÃO Competência - art. 109, III Prazo para sanção - art. 79, § 1° SAÚDE Atividades esportivas e de lazer especiais para os idosos - art. 233 Conselho pessoas portadoras de deficiência - art. 201 Conselho municipal - art. 180 Dependência de drogas - art. 185 Direitos de todos - art. 176 Esporte amador - pessoas portadoras de deficiência - art. 233 Idosos -art. 203 Incentivo ao atendimento especializado - art. 232 Mulher - art. 204 Recursos orçamentários - art. 177 Sistema único - arts. 178 SECRETÁRIOS Atribuições - art. 117 Provimento- art. 118 Impedimentos - art. 118 SERVIDOR PÚBLICO Associação sindical - art. 31, § 5°, VI Cargos de comissão e funções de confiança - art. 31, § 5º, V Contratação por tempo determinado - art. 31, § 5°, IX Direito de greve - art. 31, § 5° Estabilidade - art. 44 Filho portador de deficiência - art. 199 Irredutibilidade de vencimentos - art. 31, § 5°, XV Isonomia de vencimentos - art. 41 Licença remunerada e bolsas de estudo - art. 34, parágrafo único
 

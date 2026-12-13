@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.408 , de 26 de Janeiro de 1966 Reajusta os símbolos e ven- cimentos dos cargos da Magistratura, Ministério Público, Justiça Militar e dos a êles já equiparados por Lei, e dá outras providências.
+LEI N.° 3.408 , de 26 de Janeiro de 1966 Reajusta os símbolos e vencimentos dos cargos da Magistratura, Ministério Público, Justiça Militar e dos a êles já equiparados por Lei, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 PURUZAO NO D. OFCM DESTA DATA Em 81 / \_/ 1266 Rep em
 
-DA PARAÍBA GOVÈRNO - 2- Situação nova Situação anterior PJ-1 PJ-1 e PJ-2 PJ-2 PJ - 3 ..... PJ-3 PJ-4 e PJ-5 PJ-4 PJ-6 e PJ-7 ..... $ 2º - Em decorrência do parágrafo precedente, os atuais ocupantes dos cargos classificados nos símbolos PJ-2, PJ-3, PJ-5 e PJ-7, passam a ocupar, automática e respectivamente, os cargos vincula- dos aos símbolos PJ-1, PJ-2, PJ-3 e PJ-4, da nova escala.
+DA PARAÍBA GOVÈRNO - 2- Situação nova Situação anterior PJ-1 PJ-1 e PJ-2 PJ-2 PJ - 3 ..... PJ-3 PJ-4 e PJ-5 PJ-4 PJ-6 e PJ-7 ..... $ 2º - Em decorrência do parágrafo precedente, os atuais ocupantes dos cargos classificados nos símbolos PJ-2, PJ-3, PJ-5 e PJ-7, passam a ocupar, automática e respectivamente, os cargos vinculados aos símbolos PJ-1, PJ-2, PJ-3 e PJ-4, da nova escala.
 
 **Art. 2º** - O Suplente de Juiz de Direito e Adjunto de Promotor Público, quando no exercício do cargo, perceberão 1/3 dos venci mentos do titular substituido.
 

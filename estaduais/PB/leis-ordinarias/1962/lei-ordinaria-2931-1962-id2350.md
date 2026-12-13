@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 2.931, DE 29 DE AGOSTO DE 19 62. Autoriza o Gorerno de Estado a cog ceder pensão a Argentina Ponce Leon Tra- таввов.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei: Art, 18 - Fica o Governo do Estado autorizado a conceder a Argentina Ponco Loon Travandos, viúva do az-fusol onário público estadual João da Costa Travancos, una pensão neneal de 0$ 5.000,00 (oinco m11 cruzeires).
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: Art, 18 - Fica o Governo do Estado autorizado a conceder a Argentina Ponco Loon Travandos, viúva do az-fusol onário público estadual João da Costa Travancos, una pensão neneal de 0$ 5.000,00 (oinco m11 cruzeires).
 
 **Art. 28** - Para fazer face às dosposas com o artigo anterior, fica o Cheie do Exeoutivo autorisado a abrir o crédito espocial de 0$ 45.000,00 (quarenta e cinco n11 oru - zoiros), no corrente exercício.
 

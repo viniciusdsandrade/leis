@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA
 
-Decreto-Lei n. 220 de 29 DEZEMBRO de de 19 41. Reduz e suplementa dotações orçamentárias no total de ..... 20:000$000. O Interventor Federal: NO ESTADO DA PARAIBA, usando das atribuições que lhe são conferidas pelo art. 6º, inciso IV, do Decreto-lei federal n° 1.202, de 8 de a bril de 1939, e com aprovação do Departamento Administrativo do Es- tado, DECRETA :
+Decreto-Lei n. 220 de 29 DEZEMBRO de de 19 41. Reduz e suplementa dotações orçamentárias no total de ..... 20:000$000. O Interventor Federal: NO ESTADO DA PARAIBA, usando das atribuições que lhe são conferidas pelo art. 6º, inciso IV, do Decreto-lei federal n° 1.202, de 8 de a bril de 1939, e com aprovação do Departamento Administrativo do Estado, DECRETA :
 
 Art. 1l - Ficam reduzidas as seguintes dotações orçamentárias constantes do Decreto-lei n° 132, de 25 de novembro de 1940: 5 - SECRETARIA DA FAZENDA
 
@@ -25,7 +25,7 @@ II - Contadoria Geral do Estado 8070 - Pessoal Fixo 7 - Um escriturário classe 
 
 IX - Patrimônio do Estado 8090 - Pessoal Fixo 2 - Um engenheiro, padrão "S"
 
-**Art. 29** - E' aberto o crédito suplementar às seguintes dota- ções orçamentárias:
+**Art. 29** - E' aberto o crédito suplementar às seguintes dotações orçamentárias:
 
 4 - SECRETARIA DA AGRICULTURA, VIAÇÃO E OBRAS PÚBLICAS
 

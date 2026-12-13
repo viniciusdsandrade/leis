@@ -21,11 +21,11 @@ MODIFICA a Lei nº 1.402 de 29 de julho de 1980.
 
 **Art. 1º** - A alínea b do artigo 6º da Lei nº 1.402, de 29 de Julho de 1.980, modificada pelo artigo 1º da Lei nº 1.777, de 08 de Janeiro de 1.987, passa a vigorar com a seguinte redação: "Art. 68 -.......................................................................................................................
 
-b) contribuição da Assembléia Legislativa, corresponden-te aMLMF:. 20% (vinte por cento) do total previsto na alínea anterior;" ..........................................................................................................................................
+b) contribuição da Assembléia Legislativa, correspondente aMLMF:. 20% (vinte por cento) do total previsto na alínea anterior;" ..........................................................................................................................................
 
 **Art. 2º** - Fica revogado o artigo 1º da lei nº 1.777, de 08 de Janeiro de 1.987, na parte que modificou o "caput" e os parágrafos’ 1ºe 2º do artigo 8º da Lei nº 1.402, de 29 de Julho de 1.980, e restaurada a vigência da redação original dos referidos dispositivos.
 
-Parágrafo Único - Para os efeitos deste artigo, é revogado o artigo 3º da lei nº 1.777, de 08 de Janeiro de 1.987, e restabeleci-da a vigência da tabela anexa à Lei nº1.402, de 29 de Julho de 1.980, em sua redação original.
+Parágrafo Único - Para os efeitos deste artigo, é revogado o artigo 3º da lei nº 1.777, de 08 de Janeiro de 1.987, e restabelecida a vigência da tabela anexa à Lei nº1.402, de 29 de Julho de 1.980, em sua redação original.
 
 **Art. 3º** - Revogam-se as disposições em contrário.
 

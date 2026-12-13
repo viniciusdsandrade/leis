@@ -49,7 +49,7 @@ hajam contribuido para o custeio da previdência e queiram continuar a fazê-lo,
 
 **Art. 52** - Consideram-se beneficiários, na condição de dependentes para efeito desta Lei: A
 
-1 - conjuge do sexo feminino, ou do sexo masculino, este se inválido; 11 - companheira, com pelo menos 5 (cinco) anosde vida em comum com o titular e enquanto persistir o impedimento para o matrim~nio , ou, companheiro, se inválido; 111 - filho menor de 21 (vinte hum) anos, ou de qual- quer idade, se inválido;
+1 - conjuge do sexo feminino, ou do sexo masculino, este se inválido; 11 - companheira, com pelo menos 5 (cinco) anosde vida em comum com o titular e enquanto persistir o impedimento para o matrim~nio , ou, companheiro, se inválido; 111 - filho menor de 21 (vinte hum) anos, ou de qualquer idade, se inválido;
 
 IV - filho estudante, até 24 (vinte e quatro) anos, que frequentar curso regular em estabeleciment o oficial de ensino;
 
@@ -81,17 +81,17 @@ Capítulo 111 DOS BENEFÍCIOS
 
 Seção 1 Da Carência
 
-**Art. 62** - O período de carência, contado a partir da data em que o De- putado assume o exercício do mandato, consiste em um numero minimo de contribuiçÕes mensais indispensáveis para a concessão de benefício.
+**Art. 62** - O período de carência, contado a partir da data em que o Deputado assume o exercício do mandato, consiste em um numero minimo de contribuiçÕes mensais indispensáveis para a concessão de benefício.
 
-**Art. 72** - são exigidos os seguintes períodos de carência: 1 - De 12 (doze) contribuiçÕes mensais, para a conces sao de aposentadoria por invalidez ou pensão. 11 - De 96 (noventa e seis) contribuiçÕes mensais, pa- ra a concessao de aposentadoria voluntária ..
+**Art. 72** - são exigidos os seguintes períodos de carência: 1 - De 12 (doze) contribuiçÕes mensais, para a conces sao de aposentadoria por invalidez ou pensão. 11 - De 96 (noventa e seis) contribuiçÕes mensais, para a concessao de aposentadoria voluntária ..
 
-Ar!. 82 - 1ndependem de carenci a: - o auxílio-funera l. 11 a aposentadoria de segurado inválido por motivo de acidente em serviço, tuberculose ativa, lepra, alienação mental, neo- plasia maligna, cegueira, paralisia irreversível, cardiopatia grave, d~ ença de Parkinson, espondiloartro se anquilosante, nefropatia grave ou e~ tado avançado de Paget (osteite deformante), bem como ,no caso de mor- te por qualquer causa, a pensão a seus dependentes.
+Ar!. 82 - 1ndependem de carenci a: - o auxílio-funera l. 11 a aposentadoria de segurado inválido por motivo de acidente em serviço, tuberculose ativa, lepra, alienação mental, neoplasia maligna, cegueira, paralisia irreversível, cardiopatia grave, d~ ença de Parkinson, espondiloartro se anquilosante, nefropatia grave ou e~ tado avançado de Paget (osteite deformante), bem como ,no caso de morte por qualquer causa, a pensão a seus dependentes.
 
 Parágrafo Único - Se o segurado se invalida antes de completado o período de carência sem estar enquadrado no Inciso 11, a soma de suas contribuiçÕes deve ser restituida a ele ou a seus depende!:! tes, com correção monetária e juros de 6%(seis por cento) ao ano.
 
 **Art. 92** - O segurado que perde essa condição e reingressa no regime
 
-t1lr1Jo J., Pr1roibr1 Assemb léia /2egis/a lioa Casa de ~pilácio Pessoa - fl. 4 previde nciário desta Lei fica sujeito a novos perfodo s de carênci a, sal- vo quanto ao benefÍc io para o qual já havia, anterior mente, preench ido todos os requisit os legais.
+t1lr1Jo J., Pr1roibr1 Assemb léia /2egis/a lioa Casa de ~pilácio Pessoa - fl. 4 previde nciário desta Lei fica sujeito a novos perfodo s de carênci a, salvo quanto ao benefÍc io para o qual já havia, anterior mente, preench ido todos os requisit os legais.
 
 Seção 11 Da Aposen tadoria
 
@@ -103,7 +103,7 @@ Art. 10" - O segurad o tem direito a aposent adoria: - volunt& iria; 11 - por in
 
 § 3• - Se constata da a cessaçã o da invalid ez, perde o segurad o o direito ao benefic io, sendo-l he facultad o voltar a contrib uir com vistas a benefic io futuro.
 
-**Art. 11** - O valor da aposent adoria e proporc ional aos anos de contrib ui ção é calcula da a razão de 1/24 (hum vinte e quatro avos) por ano,não podendo , porem, ser inferior a 50% (cinque nta por cento) da remune ração definid a no artigo 18. Parágra fo Único - O valor do benefic io e reajusta do sempre que alterado o salário- de-cont ribuiçã o, respeita da a proporc iona- lidade previst a neste artigo.
+**Art. 11** - O valor da aposent adoria e proporc ional aos anos de contrib ui ção é calcula da a razão de 1/24 (hum vinte e quatro avos) por ano,não podendo , porem, ser inferior a 50% (cinque nta por cento) da remune ração definid a no artigo 18. Parágra fo Único - O valor do benefic io e reajusta do sempre que alterado o salário-de-cont ribuiçã o, respeita da a proporc iona- lidade previst a neste artigo.
 
 **Art. 12** - Além da hipÓtese do artigo 10, § 3", o direito à aposent adoria extingu e-se com a morte ou a renúnci a do segurad o, e suspend e-se qua!:! do de sua investid ura em novo mandat o legislat ivo estadua l ou federal .
 
@@ -113,9 +113,9 @@ Seção 111 Da Pensão -
 
 t1/0Jo Ja Par•íb a Assem bléia f2egis /aliva Casa de .(;pilá cio Pesso a - fl .5
 
-Parág rafo Único - O valor da pensã o é repar tido en- tre os depen dente s pela forma segui nte:
+Parág rafo Único - O valor da pensã o é repar tido entre os depen dente s pela forma segui nte:
 
-a) metad e para o cônju ge sobre viven te ou a compan he\_!\_ ra, ou em parte s iguais para cada um, se ambos ti- verem direit o ao benef icio; e metad e para divisã o en- tre os demai s depen dente s previs tos no Inciso 1 e no
+a) metad e para o cônju ge sobre viven te ou a compan he\_!\_ ra, ou em parte s iguais para cada um, se ambos tiverem direit o ao benef icio; e metad e para divisã o entre os demai s depen dente s previs tos no Inciso 1 e no
 
 **§ 1** ~ do artigo 5~ ;
 
@@ -143,9 +143,9 @@ V - em qualq uer caso, pela renun cia do benef iciári o civilm ente capaz . Par
 
 Capítu lo V DO CUSTE IO
 
-**Art. 17** - Os benefÍ cios previs tos nesta lei, sao custea dos, em parte , pe- lo Tesou ro do Estad o, atrav; ,s de dotaçã o orçam entári a prÓpr ia, em parte , pelas segui ntes contri buiçÕ es mensa is, incide ntes sobre o salári o de con- tribui ção: 1 - dos segur ados obriga tÓrios , no valor de 8% (oito por cento ); 11 - dos segur ados facult ativos , no valor de 12% (doze por cento ).
+**Art. 17** - Os benefÍ cios previs tos nesta lei, sao custea dos, em parte , pelo Tesou ro do Estad o, atrav; ,s de dotaçã o orçam entári a prÓpr ia, em parte , pelas segui ntes contri buiçÕ es mensa is, incide ntes sobre o salári o de contribui ção: 1 - dos segur ados obriga tÓrios , no valor de 8% (oito por cento ); 11 - dos segur ados facult ativos , no valor de 12% (doze por cento ).
 
-§ 1" - A contri buiçã o dos segur ados obrig atório s e desco ntada e retida por ocasiã o do pagam ento da remun eração dos Depu- tados transf erind o-se a sua totali dade ao IPEP.
+§ 1" - A contri buiçã o dos segur ados obrig atório s e desco ntada e retida por ocasiã o do pagam ento da remun eração dos Deputados transf erind o-se a sua totali dade ao IPEP.
 
 § 2" - A contri buiçã o dos segur ados facult ativos deve ser por ele recolh ida at;, o 10" (d;,cim o) dia ~til do mês segui nte ao ve!! cido, ao Tesou ro do Estad o em modêl o prÓpr io de acord o com instru çÕes do Secre tário das Finan ças.
 
@@ -153,13 +153,13 @@ Capítu lo V DO CUSTE IO
 
 t1/0Jo Jo Po•oibo ;::Jssemhléia f2 egislalioa Casa de f;pilácio Pessoa - fl. 7 -
 
-**Art. 18** - Entende- se por sal.irio de contribui ção, para os fins do "caput" - do artigo anterior, a soma das importan cias pagas aos Deputado s Estadu ais à título de: - remunera çao (subsÍdio s e represen tação); 11 - auxÍI io ou indeniza ção, desde que em car.iter per- manente e como parte integrant e da remunera ção mensal.
+**Art. 18** - Entende-se por sal.irio de contribui ção, para os fins do "caput" - do artigo anterior, a soma das importan cias pagas aos Deputado s Estadu ais à título de: - remunera çao (subsÍdio s e represen tação); 11 - auxÍI io ou indeniza ção, desde que em car.iter permanente e como parte integrant e da remunera ção mensal.
 
-**Art. 19** - O segurado obrigatór io que, em virtude de afastame nto tempor~ rio do exercício do mandato, deixar de receber a remunera ção mensal, ~ obrigado a recolher a contribui ção prevista no artigo 17, inciso 1, com observân cia do disposto nos §§ 2~ e 3~ do mesmo artigo. Par.igraf o Único - Voltando o segurado a receber a remunera ção, mas achando- se em débito de contribui çÕes por prazo igual ou superior a 6 (seis) meses, nenhum benefício lhe pode ser concedido enquanto não saldar este débito, como os encargos legais, facultado o respectiv o parcelam ento em até 12 (doze) prestaçÕe s mensais, para des- conto em folha.
+**Art. 19** - O segurado obrigatór io que, em virtude de afastame nto tempor~ rio do exercício do mandato, deixar de receber a remunera ção mensal, ~ obrigado a recolher a contribui ção prevista no artigo 17, inciso 1, com observân cia do disposto nos §§ 2~ e 3~ do mesmo artigo. Par.igraf o Único - Voltando o segurado a receber a remunera ção, mas achando-se em débito de contribui çÕes por prazo igual ou superior a 6 (seis) meses, nenhum benefício lhe pode ser concedido enquanto não saldar este débito, como os encargos legais, facultado o respectiv o parcelam ento em até 12 (doze) prestaçÕe s mensais, para desconto em folha.
 
 **Art. 20** - Não e permitida a antecipaç ao de contribui çÕes como forma de redução do período de carência .
 
-**Art. 21** - À cobrança das contribui çÕes previstas nesta Lei aplicam- se, no que couber, as normas sobre a arrecada ção tribut.iri a.
+**Art. 21** - À cobrança das contribui çÕes previstas nesta Lei aplicam-se, no que couber, as normas sobre a arrecada ção tribut.iri a.
 
 #### Capítulo VI DISPOSIÇ ÕES TRANSITÓ RIAS
 

@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a abrir pela Secretaria de Saúde e Assistência Social, o crédito especial de 0$ .... ... 300.000,00 (trezentos mil cruzeiros) para construção de um prédio para Posto de Saúde, no município de Tavares.
 
-**Art. 2º** - Esta Lel entrará em vigor na data de sua publica- ção, revogadas as disposições em contrario. Palácio do Governo do Estado da Paraíba, em João Pessoa, 11 de Novembro de 19591 71º da Proclamação da Republica. 2040
+**Art. 2º** - Esta Lel entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Governo do Estado da Paraíba, em João Pessoa, 11 de Novembro de 19591 71º da Proclamação da Republica. 2040
 
 PUBLICADO NO D.O. DESTA LATA Q

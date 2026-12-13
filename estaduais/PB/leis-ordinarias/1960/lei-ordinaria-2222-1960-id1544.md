@@ -23,13 +23,13 @@ O Governador do Estado da Paralba: Paço saber que o Poder Legislativo decreta e
 
 **Art. 12** - A carreiro de hédico, do Quadro Permanente do datado, passará a ter a seguinte estrutura: 8 cargos da classe "Z-3" 10 car os da chasse "2-2" 12 cargos d: classe "2-1" 20 cargos da classe " 1 " 35 cargos de classe " ¾ "
 
-**Parágrafo único** - Os cargos integrantes das atuais clas se "Q" até "U" e respectivos padrões de vencimentos são reclassi ficados, dentro da nova estrutura da Carreira, a partir da clas- se "X' até a classe "2-3", segundo a ordem correspondente.
+**Parágrafo único** - Os cargos integrantes das atuais clas se "Q" até "U" e respectivos padrões de vencimentos são reclassi ficados, dentro da nova estrutura da Carreira, a partir da classe "X' até a classe "2-3", segundo a ordem correspondente.
 
-**Art. 22** - Os médicos extranumerários contratados perce berão salário igual aos vencimentos da classe inicial da carrei- ra, na forma do artigo anterior.
+**Art. 22** - Os médicos extranumerários contratados perce berão salário igual aos vencimentos da classe inicial da carreira, na forma do artigo anterior.
 
 **Art. 3º** - Os ocumentes dos cargos e funções objeto da presente lei não terão direito à percepção do abono provisório instituido pela Lei nº 1.856, de 15 de setembro de 1958.
 
-**Art. 4º** - I estabelecida para os médicos de carreira ou extranum rários, a opção por tempo integral de serviço, con gra- tificação adicionada aos vencinentos ou salários, até somar a
+**Art. 4º** - I estabelecida para os médicos de carreira ou extranum rários, a opção por tempo integral de serviço, con gratificação adicionada aos vencinentos ou salários, até somar a
 
 -J NO D.(! Im 8 / 3 / 1960
 
@@ -37,7 +37,7 @@ importância equivalente ao salário de tempo integral, que será fixado anualme
 
 **§ 1º** - O decreto de fixação do salário de tempo inte - crel, limitará, imolmente, o número de médicos que, em ceda exer cício, poderão escolher essa forma de prestação de serviços ao Go vêrno do Estado.
 
-**§ 2º** - As condições para o exercício do cargo de médi- co em regime de tempo integral serão estabelecidas por Decreto, me diante proposta da Secreteria de Saúde e Assistência Social.
+**§ 2º** - As condições para o exercício do cargo de médico em regime de tempo integral serão estabelecidas por Decreto, me diante proposta da Secreteria de Saúde e Assistência Social.
 
 **§ 3º** - O médico em regime de tempo integral ficará vin culado por contrato especial, com vigência de um ano, firmado pe- rente o Secretário da Saúde e Assistência Social, cuja execução se rá rigorosemonte fiscalizada pela Secretaria.
 

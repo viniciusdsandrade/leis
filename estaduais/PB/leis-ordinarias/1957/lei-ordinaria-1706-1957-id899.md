@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 TEL ALO NO D.O. ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
-LEI N° 1.706, DE 23 DE ABRIL DE 1957. Reconhece de utilidade pu- blica e autoriza o Govêrno do Estado a conceder subvenção a Sociedade Beneficente Dr.Im ro Ganaiồi, desta Capital.
+LEI N° 1.706, DE 23 DE ABRIL DE 1957. Reconhece de utilidade publica e autoriza o Govêrno do Estado a conceder subvenção a Sociedade Beneficente Dr.Im ro Ganaiồi, desta Capital.
 
 O Presidente da Assembléia faz saber que o Poder Legig lativo do Estado decreta e promulga a seguinte lei:
 
-**Art. 10** - Fica considerada de utilidade pública a Soci edade Beneficente "Dr. Lauro Gana", sediada à rua Adolfo Cirne, 475, na Torrelândia, nesta Capital, e autorizado o Govêrno do Estado a conceder à mesma Sociedade, a subvenção mensal de li 400,00 (quatro- centos cruzeiros).
+**Art. 10** - Fica considerada de utilidade pública a Soci edade Beneficente "Dr. Lauro Gana", sediada à rua Adolfo Cirne, 475, na Torrelândia, nesta Capital, e autorizado o Govêrno do Estado a conceder à mesma Sociedade, a subvenção mensal de li 400,00 (quatrocentos cruzeiros).
 
 **Art. 20** - Para execução da presente lei, no corrent • exercício, fica aberto à Secretaria das Finanças, o crédito espe - cial de & 1.200,00 (hum n11 e duzentos cruzeiros).
 

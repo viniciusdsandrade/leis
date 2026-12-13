@@ -139,7 +139,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1998/dec-39388-1998.md",
-      "sha256_md": "4a0abfffd2400fcee79b8d6ea562dab85b1bd707a35cfb3ab253dfe813132a44",
+      "sha256_md": "6ddd6cac4c09b16b9f5dab62a52137e88fc73830949f396d8d37f5d650fa4257",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -154,7 +154,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1997/dec-39184-1997.md",
-      "sha256_md": "186d30154f6ee5b83ca98fd226c7ee973fc58a070a3a1c5824b221e40ddd6de7",
+      "sha256_md": "dce2bd6b7b28129b978ea4ee9dcb2a0f2f068a3a6611a1a898d7f2524b92d458",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -306,7 +306,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1994/dec-35502-1994.md",
-      "sha256_md": "20fa1959485449cc9cbf842dff1ba77f08db559ecc3e04247a3fb7b5ea22c98a",
+      "sha256_md": "5d23a61584e1c57e9eda80038fc5ec563bbbb75dd6190fa2753dd52ec282dca8",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -672,7 +672,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1984/dec-23926-1984.md",
-      "sha256_md": "d617b37f73adf1c9c54a482ad8097c90fc3dd025b178e9e7c76021b935609aa1",
+      "sha256_md": "9ac53330c7c3d17f4c41e760ceade351b18723ddf9affd09fa2e02d8d2ae8e12",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -1099,7 +1099,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2004/dec-43779-2004.md",
-      "sha256_md": "23e900a6d9fbb5e438a899726f690bb1f75c603cc910f48530a9559aa8a105a9",
+      "sha256_md": "ea1a21f53313486aaa1e811cbb54c2919b28d639f750deeb5ec88c0903bf98d6",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1195,7 +1195,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1999/dec-40838-1999.md",
-      "sha256_md": "0b02a04f7c172058cca955e0f21e7024b294231661cb79be5e20217ffdc16b5b",
+      "sha256_md": "4e77a9cdb5d0d9e966c594faed748867bf4b777506254a6caf228d2a077a62fa",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -1587,7 +1587,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4520-1988.md",
-      "sha256_md": "cb259d6e704364c7cec2d927d800d293e07434fb3a4fe4663d175512c9f4fe2c",
+      "sha256_md": "29565c03d3bfdd667484bf5147823945e50f10234d96fda30502c047274c716c",
       "estado": "suspeita_conservadora_nao_confirmada",
       "motivo": "Remissão a anexo próprio sem representação identificada; suspeita conservadora, exige revisão.",
       "evidencia": {
@@ -3389,7 +3389,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1980/dec-20710-1980.md",
-      "sha256_md": "f1fe2863383c443a2590f0dd83ad34f6d7f016a3d5e11c1388f503dd0740e404",
+      "sha256_md": "d8edc15444cd6af9c61461c8839d59ee5b88cc232a7ec0362a4f1d5e1ec32db9",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3600,7 +3600,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1984/dec-23476-1984.md",
-      "sha256_md": "d1fa8229c4d3d0a84c9bcd73dc7051318599ac4566a602c379b389c6bffd637b",
+      "sha256_md": "b591eb3524c263e448a3c47d7c9bf8a5ec9a6f9e8631bdb90cf777a86af9de79",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -3720,7 +3720,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1984/dec-24224-1984.md",
-      "sha256_md": "08f89bea11be61cea5d3bf3c930fd5caf48039df0fa6d6890ff91b2c940ee343",
+      "sha256_md": "0b0f764eaf274a07e1d69e4254893501c7ff8e9602d58ee71634443b954ea6f2",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4421,7 +4421,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1996/dec-38106-1996.md",
-      "sha256_md": "36115df9f919bc73f32ffae4d448350b23c66774c0da98cc65aa691dd4954b0f",
+      "sha256_md": "ee71e12c06cd9cb5636b83a55956b57c81621c060fdfd6ac483b3fd261a3126f",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4451,7 +4451,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1996/dec-38339-1996.md",
-      "sha256_md": "15d1fb48a852664b0cc3f26c8c06840db7367e933f5c592a870629f30085acb1",
+      "sha256_md": "caa1354feaa554509e825797750926082bc2cb8cd28906382b137916fda39ca4",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4528,7 +4528,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1997/dec-38639-1997.md",
-      "sha256_md": "eb1c22fd5da176239cf0f5c490fdcbad645ab1d9e5048a26fd7f7e7b2a9accc1",
+      "sha256_md": "1cf9d903e5aa632ead43c39a29b1022438d53d27ad80afca8909c983cf8c27bc",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4543,7 +4543,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1997/dec-38873-1997.md",
-      "sha256_md": "e2262bbf0cd22ba229fb0c95e8c2d81bcc5c1338997816561d90fe7ba92983cc",
+      "sha256_md": "cfa56b62d6c7c50d52a70d2e3f02412109eabbb19133ca009f4e39d75fb040af",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4588,7 +4588,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1998/dec-39529-1998.md",
-      "sha256_md": "81077930e7496965714c0fbcbcbe2f29eefda6535cb68b8c507b70c3d8fdf209",
+      "sha256_md": "ef6e58d722655acb5cb85273289a52e373c76777c31762b156852d3a97573bfc",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -4648,7 +4648,7 @@
     },
     {
       "path": "estaduais/MG/decretos/2001/dec-42145-2001.md",
-      "sha256_md": "fbb5e013a8819448d62c7f79d8d22a2c7c51e4f7b0dcb0fb2d76fb3204004627",
+      "sha256_md": "22962e26e5e86099bd13f9bd110f73eccd5d939870589e271a38944812541671",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "Aviso explícito de material não reproduzido na fonte textual.",
       "evidencia": {
@@ -5929,7 +5929,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1989/ral-4872-1989.md",
-      "sha256_md": "5741910ff4541ce39ad5fbce7e47bb42d39e55ab65459bbebb5d67e3a63caca2",
+      "sha256_md": "c125e82a73aaea58ea1e4e48160e7e8793d0b047e5f98c14dc02368b77f83bc0",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -5955,7 +5955,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1989/ral-4866-1989.md",
-      "sha256_md": "d4bdb33a720c7b5f32d8e051ebd8a0adca86e4ecff3604d2cfe82d5628b3e144",
+      "sha256_md": "109af7dea9207ca9d5c9e73cee9388bb5be1882966d59f56547b21f9bb3dee6f",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -5968,7 +5968,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1989/ral-4865-1989.md",
-      "sha256_md": "0526e00ba7536fe821fdd795456c675d3dc18554ac043c409a970d99ca8bd626",
+      "sha256_md": "abf8cb6067acdb98d240d84e30f90a81479e17397da6843d6acec1fcd7bd6ade",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -5981,7 +5981,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1989/ral-4860-1989.md",
-      "sha256_md": "8e9fe41cbb1f4c94512d70984f0bb77202661598eba21e28fe1e4cbb8f5b248e",
+      "sha256_md": "94ee4f1b494ba1b4a2764a42d605af85d562bb37e9fb974a1e48f99b3ca6c7b1",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -5994,7 +5994,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1989/ral-4859-1989.md",
-      "sha256_md": "b4c395c4d5ee8191d0eccc2103fa0a5a611e2456909506d3e4c65e96e81d1a6a",
+      "sha256_md": "838ea4c45c04545ba7557a6198d0a3208f472772ddc11a52f907009baee5ac14",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -6007,7 +6007,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1989/ral-4857-1989.md",
-      "sha256_md": "0b29e965070b252718a2b26f0736fb069e0fa989200d5eb03cc1c52edc175330",
+      "sha256_md": "16ca89c4f08e539acb0448648cee5ed565bac5bf860a11a2ca43312d648833fd",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -6020,7 +6020,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1989/ral-4856-1989.md",
-      "sha256_md": "6e4b1417d81c2dc68c94354bf1b3b3ac895225f7ae0959a86f01c1fd16511cbf",
+      "sha256_md": "00c691a839bdd78b1784376b660d5dfd0c4a9834125a289f1414d22bef6f7d0f",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -6033,7 +6033,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1989/ral-4855-1989.md",
-      "sha256_md": "b2db8766b81b51631081fd225e29b2b3b96190313f2a8f28f58aa20fdb0d7db4",
+      "sha256_md": "b308bc31c6eef0585835adbeafd7fbaf42278c92472d79f150d4e019ab6ecd7f",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -6280,7 +6280,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1989/ral-4834-1989.md",
-      "sha256_md": "b7648e7b929d65e2446165b359468ffb0e5c2752a2420510f8d284731f7cca7d",
+      "sha256_md": "3ac245a63c562ecd80c9dcf237d65ee68c1e7d3c0e2c88ed188dd5fd3892b233",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -6566,7 +6566,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1989/ral-4809-1989.md",
-      "sha256_md": "267e22599add7ad724ae1d7b492703cffee64017b0d0191f7fba622c4d6752f9",
+      "sha256_md": "a8ffcb6aaa0ed36be7f294a04bc61957bf0bc745ec1da5bb3805956f8880382e",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -6579,7 +6579,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1989/ral-4808-1989.md",
-      "sha256_md": "4caa9a17e8ed2d42d97495be97723795e34cc0df676ad306942b2cfab873e5d7",
+      "sha256_md": "083bc3949bbf23358cdaa53596b92021f72c4ed83a92c4be49c49c63bd818fc3",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -6683,7 +6683,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1989/ral-4793-1989.md",
-      "sha256_md": "02b694c3137bdf7632d1bfd4722d95d2a7bf40cd069dd0cce5b293c73ffab27f",
+      "sha256_md": "ac79bc8ced85f11a2d922f148c441b56c6b8ff2db465007f5a072059508f04b5",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7398,7 +7398,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4568-1988.md",
-      "sha256_md": "cb5fafaffaaf014ee57f7f1cbc4fb38c167f101c86f99526f1983f4606330e10",
+      "sha256_md": "08a90f729e3a65b9886ad11688a0ac4aa430af944855a79d0d9f7e2431d534fd",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7411,7 +7411,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4567-1988.md",
-      "sha256_md": "94596d869d509a97f263dc8fa6d599278edaddcc486358e811b1ac82f0239e0d",
+      "sha256_md": "0f98506e008b8f6f37c99a14e9a309b3df01bb91c9a5996de69e744e01166e75",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7424,7 +7424,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4566-1988.md",
-      "sha256_md": "e39c8d7cafcb434933d74a41c41057ba44a54e06ca95ff2de604eef183ceaa11",
+      "sha256_md": "507fccf25947c6dc482587056b585ae4d43b26375d2b453683130c33c5bce0d6",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7437,7 +7437,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4565-1988.md",
-      "sha256_md": "7e8c3ceb473a72b36c2ce3fea4a3d95af872ef3a79f4da13e61055347643f544",
+      "sha256_md": "96c0eca8e31890d34a9f6b9d32cf7c3942ea7d5e7a387b9bc3f09e54ba3bea29",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7502,7 +7502,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4558-1988.md",
-      "sha256_md": "0a7d5cd46513fec065167b53864d489d29ca5b2f6f11d1054371b4aa16fe8269",
+      "sha256_md": "5dfee98a6c2761b26c491b79b9151307589f668928a02023263c8162365c0872",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7515,7 +7515,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4556-1988.md",
-      "sha256_md": "a84a0ba06abc717237d56a4493ea551ed64502716be2f1dc147f0bbc68cafc89",
+      "sha256_md": "9592802c9e4b8475b50d7a5a8b68187a8e307db9a870705cb196efdc6c175808",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7528,7 +7528,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4555-1988.md",
-      "sha256_md": "d7b377e95511a5a39e68715e012ecfe09a054917ff89c8df9c9dd27cfbd99930",
+      "sha256_md": "950ec32a68a216c2b3473d600f4b94bc6e1693ffae796f6cfbb22c0f6be21971",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7541,7 +7541,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4554-1988.md",
-      "sha256_md": "d10a2d2d86370beb2ac8e626c7cfe9e608df58cb3aaa2f41ffbb52f5097e78dc",
+      "sha256_md": "4f421d51ce1e9e652f8aa0f1203540b86770c3f9017690c1468d81ebf4e77e85",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7554,7 +7554,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4551-1988.md",
-      "sha256_md": "67b10ed2aa36f29d5957d2d5e127ea206454de93afa4c22af2847f368f585bdd",
+      "sha256_md": "fc980013768cbd51d43ada91979cb5a21c9245b6e6cca2ba6fa564efe949cab3",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7567,7 +7567,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4550-1988.md",
-      "sha256_md": "c34edd25e5797edd499206f41ffafe0c060af6ee56701cddb80bac627a559486",
+      "sha256_md": "c2e2d8b9cea8560f2d9330e08a2590c3b3b4317404434bb208f71136dcf91d5c",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7580,7 +7580,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4549-1988.md",
-      "sha256_md": "3e86a77168894bf4c48fcda15d9f18ef69ac59f2f88652b2bfc909b7ad635d7b",
+      "sha256_md": "427e10c6227a6eb5d25a42e639e566c44a68ba42c157cb358da4ff294b6b92d7",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7593,7 +7593,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4548-1988.md",
-      "sha256_md": "b91a39d841d62b79253b33814e13c5eb1ac550b554c7867a2103cda82bd2a20f",
+      "sha256_md": "cc0763cfe29f6db3a2594fb4c98982dc608ef636fe157f83b271b39265164074",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7606,7 +7606,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4547-1988.md",
-      "sha256_md": "a1745e7c31834ad784160b36a5f08f200ae0d224a2536e79c25740ea27114bf0",
+      "sha256_md": "3e15fa45944412a9b29bc9b56e919f6574b7f27b9ab8aa139fda819881caa56a",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7619,7 +7619,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4545-1988.md",
-      "sha256_md": "64e4bf6e552a65dcd386f3cedfaeb7be12dfc3c38393f8c2ab587cbf3a5d2046",
+      "sha256_md": "b889cba66cd66104243f87eaae03c034d8d528d0a8ce0f1ef5044bc1339ccd91",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7723,7 +7723,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4535-1988.md",
-      "sha256_md": "a28716f24fb6649388d58e016611896d0b59a28aba9eeab8e99cce8746d763d6",
+      "sha256_md": "78231c5641cc37b8c5ebe30c27dcf6e1fa1586742295d5d8c33fc8b948aa6864",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7879,7 +7879,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4515-1988.md",
-      "sha256_md": "8f817b1094ecd2162c354b102da80084231bc3591beb34bb82fbeea9c90ec23b",
+      "sha256_md": "776f93810f7d2f6172e039ad5b2b0e7f08503da2f841bd1fab90285ff46209a9",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7892,7 +7892,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4514-1988.md",
-      "sha256_md": "3a3b2b8c1f0d7e88799fd127bfa9e4b0422b7412c46dd7c64caa60d7aaccf725",
+      "sha256_md": "5afe15addc91e38befc24e4069400b748b203a5f0b950eb0ed189a57278a6ff3",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7905,7 +7905,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4513-1988.md",
-      "sha256_md": "48f09afc2b5b9c27ee267973abc3da1839f62d66fa8fc853b85b4615ff712139",
+      "sha256_md": "4549affc79446ae2bd7c8a7a46c71f351d1713ced3b393ea9aa93804ed2444af",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7918,7 +7918,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4512-1988.md",
-      "sha256_md": "7c0968d4661431a4dad64aa6f73d26340a995498ce6a81fe578fd0444c964371",
+      "sha256_md": "016d0a6268c25f83129e6da9efb2ad4b11548a7e4938dc00541c6683bc9cc765",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7931,7 +7931,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4510-1988.md",
-      "sha256_md": "6b0857693349eba3a4320741448df67a7b7a3616c56d5816fae7f6878790fdff",
+      "sha256_md": "6fefb769bbb88423f56fc12a071c4d6e766d6b78b53eca3e0be4bd713eef691d",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7957,7 +7957,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4507-1988.md",
-      "sha256_md": "91260d0a162f0dca45c237a77298eded731963a815aa3d44333c158e39ad4466",
+      "sha256_md": "60348dc8fbec2eb49b863ef9bc5564cbcd94c2d285c2fa6b0a452c13b327a442",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7970,7 +7970,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4506-1988.md",
-      "sha256_md": "a13af7a498245c67a394cc622498eba32bd6d7e635017de3e751d996852c16be",
+      "sha256_md": "4c64e1e0d20e5ffbde5215a37ba236abdcc9df8a00c951274197a420fd10a103",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -7983,7 +7983,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1988/ral-4505-1988.md",
-      "sha256_md": "c1a671ce40038525fb2f6c3b185a14abd0e075eea6ea6e4a1302fb82be1fbe22",
+      "sha256_md": "7a8ae50d13c0ee62fc2f224899cbda16f6d9c714c2a9ce6d67d24aa9636a2963",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8503,7 +8503,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4382-1987.md",
-      "sha256_md": "3d7f2bdc0dcf31af3da7c2229df79d5d52fc7cfbd784aa8c0c867ef517b12f8d",
+      "sha256_md": "1ca2e3aad10f31a33254d82fc0df70dbeb45b3cc1591647555b675ca1bfaa2a4",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8529,7 +8529,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4378-1987.md",
-      "sha256_md": "0588676520130d5fd6bca0594d54c2f8b02ee0bb2bdeec499825bde763d31bbb",
+      "sha256_md": "7f3a6c733fc93c227dcbddafc9526d6fb09e0713b338fbc641ca9e6833fccf6a",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8542,7 +8542,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4376-1987.md",
-      "sha256_md": "c6033f2c8c45c42493d01c0583b0d9dc4ea124337aaa9a423e0c1eea652ae496",
+      "sha256_md": "e3c217c7059f4e7a8ade45efb3e20311dedab6aeeebee62e80aaa39050c456af",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8555,7 +8555,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4375-1987.md",
-      "sha256_md": "5bbb6208fe11c6517bf1f43fc02a5cc8e4bfc495bdf769e6d4afda157b33e0f4",
+      "sha256_md": "257be8abb6337afd955a72502868f3997116be84241f2f0f0891e0652341884b",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8568,7 +8568,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4374-1987.md",
-      "sha256_md": "5366944d8606024a9fe9bf062fe890580fcd22265e57d21a07848f60f6c82d3f",
+      "sha256_md": "2b64242bb5ea1574c0fd762cdaaa5622a0f3b191c0c9c73ea2d6853990b82b0d",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8581,7 +8581,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4373-1987.md",
-      "sha256_md": "6d1f18fb686180bc3030d0c5b1967826283f2225b0e48dec3f12340c00df84e1",
+      "sha256_md": "d816fa2fd170086d25b2ca52505ac7de81c9a78169ca424115767a8d407c6082",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8594,7 +8594,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4371-1987.md",
-      "sha256_md": "9f34cb768a99d02649a0eb8b1b70bfdd54246eb4ab9fccfe5443c410b1808562",
+      "sha256_md": "57f1924535d37ae2d7c25c15f355705a3bfb0ae42f3efa7a2428c2ef9f5f9ebe",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8620,7 +8620,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4369-1987.md",
-      "sha256_md": "4d673af0b30bf94d0944d66333ec64d05d65a6f221da9c69b86da4d171fe7ee7",
+      "sha256_md": "71b82c9d39a4c49d07696ebd787ea379bdb1c6994ed08079f644cd18e7dd39b5",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8633,7 +8633,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4368-1987.md",
-      "sha256_md": "f5fa322320d74900205e534f3af0ba4921cd3c43782e3e82388cbb052e574caf",
+      "sha256_md": "42e55f521f38c6c9f73b91efa9b057d1c34db056e2cf14525060462a253446a2",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8646,7 +8646,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4366-1987.md",
-      "sha256_md": "674693863fdf1fa82dcec6646ab4df5ae8ae59f00c9a9030c945ad210ad28b95",
+      "sha256_md": "0218fe02802162162da3a3448337c5ab4084cd0dfd53850f6356c5415bbbbee6",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8685,7 +8685,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4363-1987.md",
-      "sha256_md": "08c159f1ce804a2fd00f4d0c485ad88618995b397c48cc02fe7b85cb0f1ae93b",
+      "sha256_md": "e7dcc71b4a25cc642448497d8a327723fa230a110ea5a9cc159c69a59ba3ed8d",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8698,7 +8698,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4362-1987.md",
-      "sha256_md": "25386488ba082a82f3051a62f347853560abbd94ab0171836ad6891af35fced4",
+      "sha256_md": "6871783970f77b685860b1146e78529eb83d0c63c71a0375a8a9d023f796959d",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8750,7 +8750,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4352-1987.md",
-      "sha256_md": "e09e24c22a2672af0ff6aa59fbc480209779cb25f47f4a3c0788982e8cbafa79",
+      "sha256_md": "cb5ac3d2c69ed5582a2f69e6e29a0bf85858b0024f65083c597c24e46dd23749",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8776,7 +8776,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4350-1987.md",
-      "sha256_md": "1377d017642b47e23947cd8629e7924f00bcf0246e314c74ab427a843c73bfba",
+      "sha256_md": "fb9ed8a5e292ff5c37bf375f8fb668db734251588c9a0824606c45e9ba79ff8e",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8789,7 +8789,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4348-1987.md",
-      "sha256_md": "ab18cc2286793b2773eb1eb2b0238fa7235527c6b1372543e99c1ca91e9ca542",
+      "sha256_md": "b6a4053c26da629db82d3587046cf4726b0c35fb2bbe24169580fb06557bd7a1",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8854,7 +8854,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4340-1987.md",
-      "sha256_md": "37a0d56eedabf99babb5b97a84a984ba9dad04b8984ea2e425fdeb00a4620f62",
+      "sha256_md": "08815aac11c05553e0d60fcdca9acc1878ea810b2b825875a8f0625a203bc1ee",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8880,7 +8880,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4338-1987.md",
-      "sha256_md": "a5c643be7905852868d2a7f7f8d26345161382fbef071b7fdb3e29c8272074f4",
+      "sha256_md": "5f9d5cfbe5f6a49006cfeeced8fc278ad4ed4391cfe3732d9c086d6975ed7000",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8906,7 +8906,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4336-1987.md",
-      "sha256_md": "6a23b8000ae625553a49b1489b41f6f26ec635a78d60716717fa9af89d6ff3be",
+      "sha256_md": "67a27391274d811af2df87293e67ddf030ac1f37550d7788db4892d058b56012",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8919,7 +8919,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4335-1987.md",
-      "sha256_md": "57c5ba26b397a25689ee019c1b6916f3566741dd2b91de781e470563958e3caf",
+      "sha256_md": "0a432df8f6c75bfb19a617dd07735c5c6330d187d2f465fe93b09e90f7b65db9",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8932,7 +8932,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4333-1987.md",
-      "sha256_md": "bcaa75bef0e893d0a6bb4d7a0963f01e643397a7ce2c8fe7d4040d1e431f585b",
+      "sha256_md": "f31ccee6fc102a567cc27c285b5693ee028b62216f7e292b624efe41a47bfebd",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8945,7 +8945,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4332-1987.md",
-      "sha256_md": "361dbb3d012a807283ba497eb6cfa87a25590a5bcd0c266d1af1352064d5ca69",
+      "sha256_md": "8dda190d2c6c5afe12337d3023459fe2cc5cd75bbab8941b254d1fe4e412fe8a",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8958,7 +8958,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4331-1987.md",
-      "sha256_md": "98f39149ca23b80f2d9860d06c22eb52c04fd4fb864c0e2791d9130d4ed2fcdd",
+      "sha256_md": "e3e5ea25e7de700f7ea949f4c7ba94980483c1d0a898d072f5efd604863886bb",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8971,7 +8971,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4330-1987.md",
-      "sha256_md": "5c34b10ff7987fc192e325c9072aa298282a9fba093d7b9a26b203f9ba09abdc",
+      "sha256_md": "e28a2d55ba93079f8f2d9111bf78e84b8c91010296e09aa66c4853cd49f6c727",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -8997,7 +8997,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4328-1987.md",
-      "sha256_md": "23b23daf42c2e45700c6a6d2789ea90f300d80def5d09b10d73996154b33a1e4",
+      "sha256_md": "e6fd4b3b1a368e0cf29a5d3fbd43922f6d2a1ed6defeb2225e4a10b385e725d5",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9023,7 +9023,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4326-1987.md",
-      "sha256_md": "e4e7dff0180977729284ca40fdbfb9ea5bd97aae9a7a3599681bdc12dcb70201",
+      "sha256_md": "9ccb68c736dfb21c0313c0e8cf6f317fc201d493c5f0c40d5ff0ee9da7b3004f",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9036,7 +9036,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4325-1987.md",
-      "sha256_md": "6230a78679e70452eb90a4a266e8a88914b03f8f85a6a3bd7a04e544f5bd0d76",
+      "sha256_md": "bae0615631349383f39fe07722a415ada5546146b75fa42b6b9befaf975b172f",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9140,7 +9140,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4317-1987.md",
-      "sha256_md": "775293c730231398b38b045fd2d6fd7a8f9e526f7ea6685bc536e8c63e984808",
+      "sha256_md": "eb87a39511dfac08c7ecd2da370b8584bddfdd337566d9276e90e6d425e7e55c",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9257,7 +9257,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4305-1987.md",
-      "sha256_md": "8f9dae1f2d73dea4f159cde8a6c01e2edbcd93a89c949ee62c4b546307f2fe9c",
+      "sha256_md": "05a3e88703b610e340c4b09575b0c4fa9542c56a3a6b842aed8f7fad88f942ee",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9283,7 +9283,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4302-1987.md",
-      "sha256_md": "118959e14aced09931ed42a2f8cce973f8486813228601b8b36a383828beab41",
+      "sha256_md": "1cc2adf76aa44ae0cd78be6f1cd27938871db39e0c1d80c48e3104a703e2ec2a",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9296,7 +9296,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4301-1987.md",
-      "sha256_md": "6088b038c36ccc9ed7015f4918defd57e913ab0d1a106c85ec069dedbf230f7d",
+      "sha256_md": "c0108eecf89918028f413df8e88e8557a9bf4da6a81d59aab2f0f6a50c9d937a",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9309,7 +9309,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4300-1987.md",
-      "sha256_md": "f31d1e8cb68c6bd97ca94a93d607bcc97b3bb0438f4d19f9f3a47ad0dcb1eeaa",
+      "sha256_md": "e51cffa23c2269d4f5271b184614517c549bf6bde03d156f6625cfa2a325f055",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9322,7 +9322,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4299-1987.md",
-      "sha256_md": "64c37c6052e0602525f9ff72733e8621cb5d94de705e96d22610a6bfa11c4315",
+      "sha256_md": "2ebe18b488b33a94fef7753bc0efd0f8c60e19d1481df4328d8089fad9991d4e",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9335,7 +9335,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4298-1987.md",
-      "sha256_md": "f50c6896b84d48d9b18cdef5b1d35a6faa8ec21ab00e2434b199aa5e7dce1a58",
+      "sha256_md": "e621665d2fefc0f77d876a2ca383265f282952cc854d29dde1a66f04aa7a167f",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9348,7 +9348,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4297-1987.md",
-      "sha256_md": "ecc677ddacee218bd3f814ff4529967c37f506fdfa5ba9bfc3b193e9857402e6",
+      "sha256_md": "8964a216af64a55a540847585a7ed7e5088e4051a8236fb4e86ba6aa79290d93",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9361,7 +9361,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4295-1987.md",
-      "sha256_md": "82934690f4d089ed434a0456d4e715bac17f2bb812463ee050e0c3f4533b5149",
+      "sha256_md": "02232f0f23988f901e1ba3dd06635b9b167a7646d24c304d4a0c6adbe5a6a8ac",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9374,7 +9374,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4294-1987.md",
-      "sha256_md": "f16b0f80033a775f60f1f823b6dedb8396c1b4821ede53f6d1e0322ab41e2587",
+      "sha256_md": "65f88cf881bf899031eedcd5001f3a99d342a66818a9a59c62a4e31684abf9b3",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9400,7 +9400,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4292-1987.md",
-      "sha256_md": "c8355c04b5bc3b8e51ede45fb7f4f4a874ab86a40971eeeb5de51ff0032269fe",
+      "sha256_md": "583e33e729916dc8c13e184d6128c359060dd8b154a302fb41566ade0c3f1bfb",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9413,7 +9413,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4291-1987.md",
-      "sha256_md": "903ad395d84530619f8f9b579b8f077f4248546666a498d00f3d5cae5547111c",
+      "sha256_md": "fe60ac666b611fd2ad104c98226ff898010f0dd8aaca15d59f5de7889864048d",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9426,7 +9426,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4289-1987.md",
-      "sha256_md": "78c83c9cd17f89e88c3ab2ba9da1510f031ae9687518dd66753e7bcdd3b7b228",
+      "sha256_md": "f666223160703bfc56b14cec3c164bf2c5c633df39d839bb03ac70c6235265a3",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9452,7 +9452,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4287-1987.md",
-      "sha256_md": "b35d0f7186fcacd71ea8ce71bcbc4cd01f81bb5e3a94af8dcd2a4b6c4e0fa268",
+      "sha256_md": "20ef0f6e13d91237bbccefbbb074237823cb4dc353845e599255ecd4a80e4131",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -9478,7 +9478,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1987/ral-4285-1987.md",
-      "sha256_md": "08829151ea95e35e0203a00014a4d7f8e6225f5d8d6887bd564c756d5522cde1",
+      "sha256_md": "295b7ff8eefa8a123101d3550953cc739bfbe8b6cac81ffaf058c1ffb9b84cae",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -10128,7 +10128,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1986/ral-4071-1986.md",
-      "sha256_md": "410172e8f6d99fe6ef8895a7b4f81a3cdfded45b6e6285a74039b948579634ef",
+      "sha256_md": "4323f60732ba9dd6a83136243912120f77ed5576ce783b69399b194bc49f74b9",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -10206,7 +10206,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1986/ral-4025-1986.md",
-      "sha256_md": "f7631e4545c78aefeefcf64653740c76f3802b305b24170655fc79e087a30f20",
+      "sha256_md": "877979fcc680976cfadfbe92e16f133e9cf12b4e37878d1934a4f1ec4916b2bb",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -10323,7 +10323,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1986/ral-4007-1986.md",
-      "sha256_md": "17936f406c576f8b44922bf41fd61a847803d5dca78ac709aaa7dd3101a14e8a",
+      "sha256_md": "2625608ef6eaed54b2ab1f1b9be80ac9689c318e6131f05214e98a0cbe5ba9c6",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -11051,7 +11051,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1986/ral-3937-1986.md",
-      "sha256_md": "62adbd7e26803e1349ce729b09844ec8d2a22d596d9bd597bc2c44031553c054",
+      "sha256_md": "d5335059b681aa909f048dc81123cad10622f5e658ce608e37e828aeb5a4975f",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -12559,7 +12559,7 @@
     },
     {
       "path": "estaduais/MG/resolucoes/1985/ral-3685-1985.md",
-      "sha256_md": "dace3eae0931cbfc8ed8c5989d22bd85d667becd3356f433cf6fff440760aaab",
+      "sha256_md": "08b2652c5b821004780d101bcec1dddc45e04d17a210c83f5e1ab3acdfbe225d",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15159,7 +15159,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1998/dec-39489-1998.md",
-      "sha256_md": "c1bf9b1e750a585aec015662d7f167e40cc5486e938f09165195496a60ac9449",
+      "sha256_md": "3430a73fdb3e2d104518a4f3a1a96c7c0330fb7da5777efefccf756fbabc20f7",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15523,7 +15523,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1986/dec-26210-1986.md",
-      "sha256_md": "bed19c3ae240583d6dda45dd63461f782cc775120d13b3f42aad9c9ec980fe7e",
+      "sha256_md": "8cd29123978a3e524610cd1923ea51b16ff5217a540c93d62f4950e0b7faf8c9",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {
@@ -15575,7 +15575,7 @@
     },
     {
       "path": "estaduais/MG/decretos/1985/dec-24264-1985.md",
-      "sha256_md": "606012bc163642bb09b0d4ef73a363d934ffc5ad895f27d293ff3741d72d26be",
+      "sha256_md": "4a0784d56706d92e3e1fde70714661b26d7f482d347828aa80f1376c68ad9703",
       "estado": "suspeita_conservadora_objeto_aprovado_sem_representacao_comprovada",
       "motivo": "Objeto próprio aprovado: representação integral ainda não comprovada; suspeita conservadora, sem afirmar ausência definitiva",
       "evidencia": {

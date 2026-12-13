@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES BIL
 fonte: "https://sapl.campinas.sp.leg.br/norma/25800"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2009/25800/25800_texto_integral.pdf"
 sha256_fonte: "637ab7e592eff31dcf5962d7d17abd5b48457468d984e0990b04e4ef061e71b8"
-sha256_texto: "690690b59869bc604569bd467851ff9572260c516c8f39187bba6ae36bb52be7"
+sha256_texto: "059b9abed292b897e8296f4c2df9d9c560d0042822377bd535025e0a7bdf914c"
 baixado_em: "2026-10-22"
 ---
 
@@ -43,7 +43,7 @@ IV – Aos vinte anos, ecocardiograma e teste ergométrico;
 
 V – Aos trinta anos, exames para avaliação da dosagem de colesterol, triglicerídeos, glicemia e ácido úrico;
 
-VI – Aos quarenta anos, exame de próstata, exame para dosagem de testosterona e o check- up cardíaco de rotina, que incluirá eletrocardiograma, ecocardiograma, teste ergométrico e exames laboratoriais.
+VI – Aos quarenta anos, exame de próstata, exame para dosagem de testosterona e o check-up cardíaco de rotina, que incluirá eletrocardiograma, ecocardiograma, teste ergométrico e exames laboratoriais.
 
 VII – após os cinqüenta anos, exame clínico para avaliação da função erétil.
 

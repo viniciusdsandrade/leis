@@ -19,11 +19,11 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.694 de 28 de dezembro de 19 61 Reconhece como entida de de utilidade pública a "fun dação Coriolano de Medeiros" " com séde ne ta Capital e dá ou
 
-O Governador do Estafas darparaíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte lei:
+O Governador do Estafas darparaíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 1º** - Fica reconhecida como entidade de utilidade pública a "Fundação Coriolano de Medeiros", instituição educacio- nal de direito privado, de jurisdição em todo o Estado, com séde e fôro nesta Capital.
+**Art. 1º** - Fica reconhecida como entidade de utilidade pública a "Fundação Coriolano de Medeiros", instituição educacional de direito privado, de jurisdição em todo o Estado, com séde e fôro nesta Capital.
 
-**Art. 2º** - Os imóveis doados ou adquiridos para a Funda- ção "Coriolano de Medeiros", ficam isentos de pagamento de todos os impostos e taxas estaduais que incidan sôbre os mesmos.
+**Art. 2º** - Os imóveis doados ou adquiridos para a Fundação "Coriolano de Medeiros", ficam isentos de pagamento de todos os impostos e taxas estaduais que incidan sôbre os mesmos.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 28 de Dezembro de 1961; 728 da Progiamação da depúblico.
 

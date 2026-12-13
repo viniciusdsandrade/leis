@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.197 , de 23 de novembro de 19l9
 
-Reajusta vencimentos, salários, gratifica- çoes e representação dos servidores das Funda- çoes mantidas pelo Estado, e dá outras provi- dências.
+Reajusta vencimentos, salários, gratifica- çoes e representação dos servidores das Funda- çoes mantidas pelo Estado, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu s:inc10110 l seguinte l\_\_ei:
 
-**Art. 19** - Os níveis de vencimentos, salários, gratifica- ções e representação dos servidores da Fundação de Saúde do Estado da Paraíba, da Fundação do Bem Estar do Menor "Alice de Almeida", da Fun- dação Espaço Cultural, da Fundação Casa de José Américo e da Fundação de Ação Comunitária, são reajustados para os valores constantes dos
+**Art. 19** - Os níveis de vencimentos, salários, gratificações e representação dos servidores da Fundação de Saúde do Estado da Paraíba, da Fundação do Bem Estar do Menor "Alice de Almeida", da Fundação Espaço Cultural, da Fundação Casa de José Américo e da Fundação de Ação Comunitária, são reajustados para os valores constantes dos
 
 Anexos I a V, a esta Lei.
 
 **Art. 29** - t fixado em NCz$ 38,17 (trinta e oito cruzados novos e dezessete centavos) o valor de cada cota do Auxilio Familia.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publi- caçao, retroagindo seus efeitos financeiros ao dia 19 de outubro de 1989.
+**Art. 39** - Esta Lei entra em vigor na data de sua publicaçao, retroagindo seus efeitos financeiros ao dia 19 de outubro de 1989.
 
 **Art. 49** - Revogam-se as disposições em contrário.
 

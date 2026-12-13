@@ -17,7 +17,7 @@ GOVERNO DA PARA1BA
 
 LEI N. 0 s. 423 , de 16 de julho de 19 91
 
-Declara de Utilidade Pública a Asso- ciação Artístico Cultural de Cabede- lo, e dá outras providênc ias.
+Declara de Utilidade Pública a Associação Artístico Cultural de Cabedelo, e dá outras providênc ias.
 
 O GOVERNA DOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lri:
 

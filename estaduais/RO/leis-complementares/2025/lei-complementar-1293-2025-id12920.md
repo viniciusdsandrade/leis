@@ -115,7 +115,7 @@ Lei Complementar N° 1.293, DE 29 DE AGOSTO DE 2025. (0063556896) SEI 0020.00344
 
 **Art. 154-A.** Fica instituída a compensação por acumulação de acervo processual, procedimental ou administrativo, correspondente à atuação em feitos judiciais, extrajudiciais e administrativos, bem como ao exercício de função relevante singular, ainda que com exclusividade, que importem em sobrecarga ou acúmulo de trabalho, nos termos e condições previstas em ato do Chefe do Poder Executivo.
 
-**§ 1°** O reconhecimento da acumulação de acervo processual, procedimental ou administrativo, inclusive nos casos de exercício de função relevante singular, importará a concessão de licença compensatória na proporção de 1 (um) dia de licença para cada 3 (três) dias de trabalho, limitando- se à concessão de 10 (dez) dias por mês.
+**§ 1°** O reconhecimento da acumulação de acervo processual, procedimental ou administrativo, inclusive nos casos de exercício de função relevante singular, importará a concessão de licença compensatória na proporção de 1 (um) dia de licença para cada 3 (três) dias de trabalho, limitando-se à concessão de 10 (dez) dias por mês.
 
 **§ 2°** A Procuradoria Geral do Estado poderá indenizar os dias de licença compensatória adquiridos com base na aplicação desta Lei Complementar.
 

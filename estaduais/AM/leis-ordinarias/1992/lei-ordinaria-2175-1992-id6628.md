@@ -33,7 +33,7 @@ pelo Chefe do Poder Executivo.
 
 **Art. 6º** - O enquadramento dos servidores nos cargos policiais efetivos criados por esta Lei, far-se-á em obediência aos seguintes critérios:
 
-I - na classe de Delegado de Polícia de 1º Classe, os ex-integrantes da Classe Especial e da 1º Classe, respectivamen-te, de Delegados de Polícia da extinta SESEG;
+I - na classe de Delegado de Polícia de 1º Classe, os ex-integrantes da Classe Especial e da 1º Classe, respectivamente, de Delegados de Polícia da extinta SESEG;
 
 II - na Classe de Delegados de Polícia de 2º Classe, os ex-integrantes das 2º e 3º Classes, respectivamente, de Delegado de Polícia da extinta SESEG;
 

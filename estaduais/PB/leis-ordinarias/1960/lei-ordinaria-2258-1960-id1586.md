@@ -19,12 +19,12 @@ GOVÊRNO DA PARAIBA de 19 60 de Taio
 
 LEI N. 2.258 de ?7 Autoriza o Govêrno do Estado a ad- querir biblioteca.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Lei.
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei.
 
 **Art. 19** - Fica autorizado o Govêrno do Estado a abrir crédito especial até a quantia de 0$120.000,00 com o objetivo de adquirir a biblioteca que pertenceu ao falecido professor José Gomes Coêlho, para destiná-la à Biblio teca Pública.
 
-**Art. 2º** - O Secretario da Educação e Cultura designara uma co- missão de funcionários públicos, para proceder avaliação da mencionada bibliote ca, no prazo de vinte dias.
+**Art. 2º** - O Secretario da Educação e Cultura designara uma comissão de funcionários públicos, para proceder avaliação da mencionada bibliote ca, no prazo de vinte dias.
 
-**Art. 3º** - Fixada a avaliação, se fara o paganento aos herdei - ros do citado professor José Cones Coêlho, com observância das leis fiscal e ci- vil, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de Maio de 1960, 72º da Proclamação da República. I ne demon Провіс
+**Art. 3º** - Fixada a avaliação, se fara o paganento aos herdei - ros do citado professor José Cones Coêlho, com observância das leis fiscal e civil, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de Maio de 1960, 72º da Proclamação da República. I ne demon Провіс
 
 PUBLICADO NO LO.

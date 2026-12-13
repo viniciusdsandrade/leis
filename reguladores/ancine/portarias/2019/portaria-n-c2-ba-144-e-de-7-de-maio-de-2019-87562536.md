@@ -35,7 +35,7 @@ I -Pela inexecução parcial ou total de contrato - Lei n.º 8.666, de 1993:
 
 II - Pela prática de conduta vedada na Lei nº 10.520, de 2002:
 
-<table><tr></tr><tr><td><p>Sanção</p></td><td><p>Aplicação da Sanção</p></td><td><p>Julgamento do Recurso</p></td></tr><tr><td><p>Impedimento de licitar e contratar com a União, Estados, Distrito Federal ou Municípios e descre-denciamento no Sicaf ou nos sistemas de cadas- tramento de fornecedores, pelo prazo de até 5 anos. (Art. 7º)</p></td><td><p>Secretário de Gestão Interna</p></td><td><p>Diretor-Presidente</p></td></tr></table>
+<table><tr></tr><tr><td><p>Sanção</p></td><td><p>Aplicação da Sanção</p></td><td><p>Julgamento do Recurso</p></td></tr><tr><td><p>Impedimento de licitar e contratar com a União, Estados, Distrito Federal ou Municípios e descre-denciamento no Sicaf ou nos sistemas de cadastramento de fornecedores, pelo prazo de até 5 anos. (Art. 7º)</p></td><td><p>Secretário de Gestão Interna</p></td><td><p>Diretor-Presidente</p></td></tr></table>
 
 **§1º** Ficam atribuídas as seguintes responsabilidades pela instauração do processo sancionador:
 

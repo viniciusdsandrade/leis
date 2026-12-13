@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 631 de 29 de novembro de 1951 Concede auxílio à Escola Nor- mal "Monte Carmelo", de Princesa I sabel.
+LEI N. 631 de 29 de novembro de 1951 Concede auxílio à Escola Normal "Monte Carmelo", de Princesa I sabel.
 
-O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei :
+O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica concedido o auxílio de.. Q 150.000,00 (cento e cinquanta mil cruzeiros) a Escola Nor - mal "Monte Carmelo", da cidade de Princesa Isabel, destina- do aos trabalhos de construção de edifício onde funcionará o referido estabelecimento de ensino.
+**Art. 1º** - Fica concedido o auxílio de.. Q 150.000,00 (cento e cinquanta mil cruzeiros) a Escola Nor - mal "Monte Carmelo", da cidade de Princesa Isabel, destinado aos trabalhos de construção de edifício onde funcionará o referido estabelecimento de ensino.
 
 Art. 2ª - Esta Le1 entrará em vigor na da ta de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba , em João Pessoa, 29 de novembro de 1 951; 63ª da Proclamação da República. Jin tennes de liamo
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146520
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146520/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146520"
-sha256_texto: "13dc3643023c7b518a86e7e22dc21bb6adc88ea0baa64b61e46a955aaa92b07d"
+sha256_texto: "a36d456b6c1e06713c7a65066bc56dd86d5c84deb54439f2b45b58f1edfb8aa8"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 179, de 16 de setembro de 2025
@@ -128,7 +128,7 @@ d) para que se considere ocorrido o ingresso de divisas, é indispensável o cum
 
 e) considerando a notória flexibilização da legislação monetária e cambial acerca das operações disponibilizadas aos exportadores brasileiros para recebimento de suas exportações, considera-se cumprido o requisito de ingresso de divisas em qualquer modalidade de pagamento autorizada pela referida legislação que enseje conversão de moedas internacionais em momento anterior, concomitante ou posterior à operação de pagamento pela exportação, ainda que em valores líquidos, restando como matéria de prova a verificação da ocorrência da conversão de moedas no momento preconizado pela legislação;
 
-f) Sempre que, no caso concreto, houver dúvida sobre o cumprimento da legislação monetária e cambial, deve-se recorrer à autoridade competente para análise da regularidade da operação; (...) (grifou-se) 18. Conforme observado, as disposições da legislação da Contribuição para o PIS/Pasep e da Cofins que exigem o ingresso de divisas para a aplicação de desonerações tributárias devem ser interpretadas tendo em conta as simplificações operacionais permitidas pela legislação monetária e cambial. 19. Em que pese a análise contida na Solução de Divergência supracitada basear- se na já revogada Circular Bacen nº 3.691, de 16 de dezembro de 2013, a Resolução
+f) Sempre que, no caso concreto, houver dúvida sobre o cumprimento da legislação monetária e cambial, deve-se recorrer à autoridade competente para análise da regularidade da operação; (...) (grifou-se) 18. Conforme observado, as disposições da legislação da Contribuição para o PIS/Pasep e da Cofins que exigem o ingresso de divisas para a aplicação de desonerações tributárias devem ser interpretadas tendo em conta as simplificações operacionais permitidas pela legislação monetária e cambial. 19. Em que pese a análise contida na Solução de Divergência supracitada basear-se na já revogada Circular Bacen nº 3.691, de 16 de dezembro de 2013, a Resolução
 
 BCB nº 277, de 31 de dezembro de 2022, traz dispositivo que caracteriza o ingresso de receitas oriundas de exportação de maneira semelhante. (...): (...) Resolução BCB n º 277, de 31 de dezembro de 2022
 

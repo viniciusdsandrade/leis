@@ -51,7 +51,7 @@ II - deixar de freqüentar aescola, de forma injustificada, por período superio
 
 IV - não corresponder às finalidades do programa;
 
-V- apresentar conduta contrária às diretrizes emanadas da direção do DETRAN- RR, em consonância com oEstatuto da Criança e do Adolescente - ECA; e
+V- apresentar conduta contrária às diretrizes emanadas da direção do DETRAN-RR, em consonância com oEstatuto da Criança e do Adolescente - ECA; e
 
 VI - não obtiver freqüência escolar semestral mínima de 80% (oitenta por cento) e rendimento escolar igual ou superior a 60% (sessenta por cento).
 

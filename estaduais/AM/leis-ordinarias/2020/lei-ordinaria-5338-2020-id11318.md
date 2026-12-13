@@ -307,7 +307,7 @@ III – proveniente do próprio empreendimento aquícola.
 
 **Art. 20.** A aquicultura é declarada atividade econômica e social, sob as determinações desta Lei.
 
-**Art. 21.** Caberá às entidades públicas e privadas de apoio, promoção e incentivo à pesquisa e desenvolvimento científico, tecnológicos e de inovação, e ao Órgão ou Entidade do Estado de Ciência e Tecnologia, fomentar e difundir os estudos técnico- científicos que subsidiem a regulamentação desta Lei.
+**Art. 21.** Caberá às entidades públicas e privadas de apoio, promoção e incentivo à pesquisa e desenvolvimento científico, tecnológicos e de inovação, e ao Órgão ou Entidade do Estado de Ciência e Tecnologia, fomentar e difundir os estudos técnico-científicos que subsidiem a regulamentação desta Lei.
 
 **Parágrafo único.** Deverão ser criados editais específicos para a atividade aquícola, sendo demandadas pela classe representativa dos aquicultores, que participarão na definição do uso do recurso de cada edital, após a avaliação do mérito científico.
 

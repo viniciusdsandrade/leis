@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faz saber que a
 
 Assembléia Legislativa do Estado aprovou e eu sanciono a seguinte LEI:
 
-Art. 12-0 Ministério Publico, instituição permanente e essencial à função jurisdicional do Estado, é responsável pela de- fesa da ordem jurídica e dos interesses indispensáveis da sociedade
+Art. 12-0 Ministério Publico, instituição permanente e essencial à função jurisdicional do Estado, é responsável pela defesa da ordem jurídica e dos interesses indispensáveis da sociedade
 
 e pela fiel observância da Constituição e das Leis.
 
@@ -51,7 +51,7 @@ a) Promotores de Justiça;
 
 b) Promotores de Justiça Substitutos
 
-**Art. 42** - São criados 04 (quatro) cargos de Procurador de Justiça; 03 (três) cargos de Promotor de Justiça de Primeira En- trância; e 04 (quatro) cargos de Promotor de Justiça Substituto no quadro do Ministério Público do Estado de Roraima (anexo 1).
+**Art. 42** - São criados 04 (quatro) cargos de Procurador de Justiça; 03 (três) cargos de Promotor de Justiça de Primeira Entrância; e 04 (quatro) cargos de Promotor de Justiça Substituto no quadro do Ministério Público do Estado de Roraima (anexo 1).
 
 **Art. 52** - Responderão pelos cargos de Procuradores de Justiça, para os fins previstos na Lei Complementar n2 40, de 14 de dezembro de 1981, até a promulgação da Constituição Estadual e regula mentação do Ministério Público através de sua Lei Orgânica, por ato do Governador, advogados de notório saber, com mais de trinta e cinco anos, no mínimo, e demissíveis "ad nutum" (CF. Art. 235, Inciso VIII), indicados pelo Procurador Geral de Justiça.
 

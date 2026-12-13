@@ -21,9 +21,9 @@ LEI N. 117 de 6 de SETEMBRO Autoriza a construçao de Grupos Escolares no munici
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a construir pequenos Grupos Escolares nas vilas de Marizo polis, Nazarezinho, O1t1cicatuba, Aparecida, Sao Francis- co, Santa Cruz e Vieirópolis para nas mesmas serem locali zadas as escolas existentes nas referidas vilas, todas no Município de Souza.
+**Art. 19** - Fica o Govêrno do Estado autorizado a construir pequenos Grupos Escolares nas vilas de Marizo polis, Nazarezinho, O1t1cicatuba, Aparecida, Sao Francisco, Santa Cruz e Vieirópolis para nas mesmas serem locali zadas as escolas existentes nas referidas vilas, todas no Município de Souza.
 
-**Art. 20** - Para ocorrer às despesas dos servi- ços referidos no artigo 12, fica aberto o crédito especi- al de setecentos mil cruzeiros ($ 700.000,00).
+**Art. 20** - Para ocorrer às despesas dos serviços referidos no artigo 12, fica aberto o crédito especial de setecentos mil cruzeiros ($ 700.000,00).
 
 **Art. 30** - Para cada prédio fica estipulado e- quitativamente a quantia de cem mil cruzeiros (6100.000,00)
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/57889"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/57889/lei_no_16.883-2026.pdf"
 sha256_fonte: "d0c64fc280b8db05a6c6bdcb735add5ef00e2122b9ddc57ca7b3fc38f8550595"
-sha256_texto: "1a1c4f61964f7eb1b45d5f2c8ba86c5c98f58489141e78703d141d8158fc06d7"
+sha256_texto: "fd6503843333ee4fa0227ee824e5b4cfa662fb233511fdcb892b89ec07cf5cfe"
 baixado_em: "2026-10-22"
 ---
 
@@ -35,7 +35,7 @@ I - se o infrator for guardião, tutor, responsável ou agente que goze da confi
 
 II - se, em razão da prática infracional, o animal ou sua cria for a óbito, ficar enfermo ou sofrer lesão permanente.
 
-**§ 3º** A multa será aplicada em triplo se o infrator for reincidente, entendendo- se reincidência como o cometimento de qualquer das condutas consideradas maus- -tratos em período inferior a 5 (cinco) anos."
+**§ 3º** A multa será aplicada em triplo se o infrator for reincidente, entendendo-se reincidência como o cometimento de qualquer das condutas consideradas maus- -tratos em período inferior a 5 (cinco) anos."
 
 **Art. 2º** O caput do art. 14 da Lei nº 15.449, de 28 de junho de 2017, e o seu § 1º passam a vigorar com a seguinte redação:
 

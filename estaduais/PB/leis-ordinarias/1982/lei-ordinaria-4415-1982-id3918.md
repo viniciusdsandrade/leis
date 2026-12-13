@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 82 , de 26 de
 
-LEI N.° 4.415 agosto Reconhece de Utilidade Pública a Asso- ciação dos Servidores da Universidade Federal da Paraíba - ASUFEP e dã ou- tras providências.
+LEI N.° 4.415 agosto Reconhece de Utilidade Pública a Associação dos Servidores da Universidade Federal da Paraíba - ASUFEP e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

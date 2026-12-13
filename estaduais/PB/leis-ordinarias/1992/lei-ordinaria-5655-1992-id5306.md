@@ -17,11 +17,11 @@ lt GOVERNO DA PARAÍBA
 
 LEI N. 0 5.655 , de 25 de setembro de 19 92
 
-Reconhece de Utilidade Pública a Asso- ciação Rural Comunitária de Itapeciri- ca, Município de Mamanguape-P b.
+Reconhece de Utilidade Pública a Associação Rural Comunitária de Itapecirica, Município de Mamanguape-P b.
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Associação Rural Comunitária de Itapecirica no município de Maman- guape - PB., com foro e sede na cidade do mesmo nome.
+**Art. 10** - Fica reconhecida de Utilidade Pública a Associação Rural Comunitária de Itapecirica no município de Mamanguape - PB., com foro e sede na cidade do mesmo nome.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
 

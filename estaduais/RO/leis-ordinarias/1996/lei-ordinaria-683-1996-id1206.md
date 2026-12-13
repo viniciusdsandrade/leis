@@ -91,7 +91,7 @@ Art. 16-
 
 Art. 19-
 
-**Parágrafo único** - Os Oficiais da Reseiva de 2a Classe das For ças Armadas, das Forças Auxiliares e demais civis portadores de nível superior na área de saúde, aprovados em concurso público para inclusão na Coiporação, serão declarados Aspi- rantes-a-Oficial PM, por Ato do Comandante Geral, na forma estabelecida em Regulamento.
+**Parágrafo único** - Os Oficiais da Reseiva de 2a Classe das For ças Armadas, das Forças Auxiliares e demais civis portadores de nível superior na área de saúde, aprovados em concurso público para inclusão na Coiporação, serão declarados Aspirantes-a-Oficial PM, por Ato do Comandante Geral, na forma estabelecida em Regulamento.
 
 **Art. 20** -
 
@@ -159,7 +159,7 @@ a) pela cessação da invalidez;
 
 b) pelo falecimento.
 
-§ 8o - Para efeito do disposto nos § § 2o e 5o deste artigo, não serão considerados como remuneração os rendimentos provenientes de pensão alimentícia, ainda que recebidos dos cofres públicos ou a remuneração que, mesmo resultante de relação de trabalho, não enseja ao dependente do Policial-Militar qualquer direito à assistência pre- videnciária oficial.
+§ 8o - Para efeito do disposto nos § § 2o e 5o deste artigo, não serão considerados como remuneração os rendimentos provenientes de pensão alimentícia, ainda que recebidos dos cofres públicos ou a remuneração que, mesmo resultante de relação de trabalho, não enseja ao dependente do Policial-Militar qualquer direito à assistência previdenciária oficial.
 
 § 9o - O Policial Militar que não estando de serviço e se envol ver no atendimento de ocorrência policial-militar ou de bombeiro-militar, será considerado como se de serviço estivesse para todos os efeitos legais.
 
@@ -169,7 +169,7 @@ I - se candidato a cargo eletivo, será afastado temporariamente do serviço ati
 
 II - se eleito, e contar com menos de 10 (dez) anos de seiviço, será no ato da diplomação, excluído do serviço ativo, mediante demissão, ou licenciamento;
 
-III - se eleito e contar com mais de 10 (dez) anos de serviço, passará automaticamente, no ato de diplomação, para a Reserva Remunerada, percebendo a remuneração de que fizer jus em função do seu tempo de serviço computável para inativida- de;
+III - se eleito e contar com mais de 10 (dez) anos de serviço, passará automaticamente, no ato de diplomação, para a Reserva Remunerada, percebendo a remuneração de que fizer jus em função do seu tempo de serviço computável para inatividade;
 
 IV - não sendo eleito, cessará o afastamento temporário e será revertido às fileiras da Polícia Militar.
 
@@ -283,9 +283,9 @@ Art. 113-0 Aspirante-a Oficial PM e os demais Praças, em possados em cargo púb
 
 **Art. 125** -
 
-V - tempo de seiviço na iniciativa privada, desde que certifica- do pela Previdência Social;
+V - tempo de seiviço na iniciativa privada, desde que certificado pela Previdência Social;
 
-VI - 1/3 (um terço) para cada periodo, consecutivo ou não, de 02 (dois) anos de efetivo seiviço prestado pelo servidor militar, nas guarnições policiais- militares de Rondônia.
+VI - 1/3 (um terço) para cada periodo, consecutivo ou não, de 02 (dois) anos de efetivo seiviço prestado pelo servidor militar, nas guarnições policiais-militares de Rondônia.
 
 § Io - Os acréscimos a que se referem os incisos I, III, IV, V, e VI deste artigo só serão computados para fins de inatividade".
 

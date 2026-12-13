@@ -21,13 +21,13 @@ baixado_em: 2026-10-13
 
 LEI N° 711, de 3 de janeiro de 1952 Concede isençao de impoctos. O GOVERLADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a meguinte Lei:
 
-**Art. 1º** - Fica concedida isenção de imposto es- taduais à firma Irmaos Vilarim Meira, Itde., de Campina Grorde, pelo prazo de meis (6) aros, para a sua indústria de saltos de calçado.
+**Art. 1º** - Fica concedida isenção de imposto estaduais à firma Irmaos Vilarim Meira, Itde., de Campina Grorde, pelo prazo de meis (6) aros, para a sua indústria de saltos de calçado.
 
 - 9 -
 
 **Art. 2º** - O favor estabelecido na presente Lei depende do emprego, ra indústria, de matéria prima do Estado.
 
-**Art. 3º** - Revogam-se as disposições em contrá - rio. Palácio do Governo do Estado da Paraíba, em Jo- ao Pesgoa, 3 de janeiro de 1952; 64º da Proclamação de Repúbli- ca • JOSÉ AMERICO João Jureme
+**Art. 3º** - Revogam-se as disposições em contrá - rio. Palácio do Governo do Estado da Paraíba, em Joao Pesgoa, 3 de janeiro de 1952; 64º da Proclamação de República • JOSÉ AMERICO João Jureme
 
 """ " """ "" 11 11 11 1
 
@@ -35,4 +35,4 @@ LEI Nº 712, de 3 de janeiro de 1952. Autoriza abertura de crédito espe cial.
 
 O GOVERNADOR DO ESTADO DA FARAIBA Faço gaber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Ixecutivo autorizado a a- brir, pela Secretaria de Educação e Saúde, o crédito especial de Cr$ 90.000,00 (roventa mil cruzeiros) para aquisição de uma ambu - lância dentinada ao Hospitol Regiorel de I. B. A., da cidade de Patos. Art, 28 - A presente Lai terá a sua vigência pror rogada até o proximo exercicio de 1952, revoradas as disposições em contrário.
+**Art. 1º** - Fica o Poder Ixecutivo autorizado a abrir, pela Secretaria de Educação e Saúde, o crédito especial de Cr$ 90.000,00 (roventa mil cruzeiros) para aquisição de uma ambu - lância dentinada ao Hospitol Regiorel de I. B. A., da cidade de Patos. Art, 28 - A presente Lai terá a sua vigência pror rogada até o proximo exercicio de 1952, revoradas as disposições em contrário.

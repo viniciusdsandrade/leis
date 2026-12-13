@@ -21,7 +21,7 @@ LEI N° 188, DE 9 DE NOVEMBRO DE 1948 Cria um Posto de H1- giene na cidade de Se
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica criado um Posto de Higiene na ci- dade de Serraria.
+**Art. 18** - Fica criado um Posto de Higiene na cidade de Serraria.
 
 **Art. 28** - Para atender a esta Lei o Govêrno do Es tado, em colaboração com a Prefeitura de Serraria, ut1lizará o prédio por esta construído, com a mesma finalidade.
 

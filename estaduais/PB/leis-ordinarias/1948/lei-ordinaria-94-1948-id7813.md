@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DA PARAIBA
 
-LEI N. 94 de 25 de AGOSTO de 1948 Autoriza a aberty ra do crédito especial de @$ 1.000.000,00, que especi- fica•
+LEI N. 94 de 25 de AGOSTO de 1948 Autoriza a aberty ra do crédito especial de @$ 1.000.000,00, que especifica•
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1°** - Fica O Govêrno do Estado autorizado a abrir o crédito especial de um milhão de cruzeiros - (@$ 1.000.000,00), para ocorrer à despesa com a aquisição de material destinado à reparação e melhoramento das ins- talações do Saneamento de Campina Grande.
+**Art. 1°** - Fica O Govêrno do Estado autorizado a abrir o crédito especial de um milhão de cruzeiros - (@$ 1.000.000,00), para ocorrer à despesa com a aquisição de material destinado à reparação e melhoramento das instalações do Saneamento de Campina Grande.
 
 **Art. 2°** - Revogam-se as disposições em con - trario. Palacio do Govêrno do Estado da Paraíba em João Pessoa, 25 de Agôsto de 1948; 608 da Proclamação da Republica. - CCT -
 

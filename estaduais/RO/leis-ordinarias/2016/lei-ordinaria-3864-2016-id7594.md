@@ -325,7 +325,7 @@ XII - demonstrativo da Receita Corrente Líquida para receita estimada.
 
 **§ 3º.** A Comissão Permanente de Deputados prevista no § 1°, do artigo 135, da Constituição Estadual, terá acesso a todos os dados utilizados na elaboração da proposta orçamentária.
 
-**Art. 9º.** A modalidade de aplicação destina-se a indicar se os recursos serão aplicados diretamente pela unidade detentora do crédito orçamentário, ou transferidos, ainda que na forma de descentralização, a outras esferas de governo, órgãos ou entidades, de acordo com a especificação estabelecida observando- se, no mínimo, o seguinte detalhamento: 1 - transferências à união - 20;
+**Art. 9º.** A modalidade de aplicação destina-se a indicar se os recursos serão aplicados diretamente pela unidade detentora do crédito orçamentário, ou transferidos, ainda que na forma de descentralização, a outras esferas de governo, órgãos ou entidades, de acordo com a especificação estabelecida observando-se, no mínimo, o seguinte detalhamento: 1 - transferências à união - 20;
 
 II - transferências a municípios - 40;
 

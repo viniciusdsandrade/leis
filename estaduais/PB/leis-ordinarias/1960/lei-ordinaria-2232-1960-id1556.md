@@ -21,6 +21,6 @@ LEI N. 2.232 de 11 de Abril Autoriza o Govêrno do Betado crédito especial até
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei: Art. le - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria de Saúde e Assistência Social, crédito especialaté Cr$ 400.000,00 (quatrocentos mil cruzeiros), destinado à construção de un Posto de Saúde, na cidade de Araçagi, deste Estado.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pes- soa, 11 de Abril de 1960; 72º da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 11 de Abril de 1960; 72º da Proclamação da República.
 
 PUBLICADO NO D.O. TESTA PATA E. Fm 13/ 4 1960

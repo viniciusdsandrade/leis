@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 20 de de 19 83
 
-LEI N.° 4.490 julho Denomina Escola de 1° e 2° Graus e dã outras providên- cias.
+LEI N.° 4.490 julho Denomina Escola de 1° e 2° Graus e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

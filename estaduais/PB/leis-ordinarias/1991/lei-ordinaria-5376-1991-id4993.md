@@ -17,11 +17,11 @@ GOVÊRNO DA PARAÍBA
 
 LEI N.º 5.376 . de 24 de janeiro de 19.n
 
-Reconhece de Utilidade Pública a "Loja Simbólica Aroldo Cruz", e dá ou- tras providênc ias.
+Reconhece de Utilidade Pública a "Loja Simbólica Aroldo Cruz", e dá outras providênc ias.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o P o d e r L e g i s 1a ti v o decreta e eu sanc10no a seguinte Lei :
 
-**Art. 10** - Fica reconhecid a de Utilidade Pública a "Loja Simbólica Aroldo Cruz", com sede e fôro na cidade de Campi- na Grande, neste Estado.
+**Art. 10** - Fica reconhecid a de Utilidade Pública a "Loja Simbólica Aroldo Cruz", com sede e fôro na cidade de Campina Grande, neste Estado.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicaçã o.
 

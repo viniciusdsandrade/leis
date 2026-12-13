@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 - 20 - - 97 - correrá à conta da verba, do orçamento vigente.
 
-**Art. 728** - Dentro do prazo de cento e oitenta (180) dias, contados da vigência desta Lei, elaborarão as autar - quias, para exame do Poder Executivo • ulterior encaminhamento à Assembléia Legialativa do Estado, projetos ajustando sua legisla- ção às normas desta Lei.
+**Art. 728** - Dentro do prazo de cento e oitenta (180) dias, contados da vigência desta Lei, elaborarão as autar - quias, para exame do Poder Executivo • ulterior encaminhamento à Assembléia Legialativa do Estado, projetos ajustando sua legislação às normas desta Lei.
 
-**Art. 732** - As Comissões de Contas substitui - rão as Delegações de Contrôle ou órgãos semelhantes atulamente e- xistentes.
+**Art. 732** - As Comissões de Contas substitui - rão as Delegações de Contrôle ou órgãos semelhantes atulamente existentes.
 
 **Art. 748** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de setembro de 1952; 648 da Proclanação da Repúbli ca.
 
@@ -33,9 +33,9 @@ LEI N° 779 de 5 de setembro de 1952 Autoriza a concessao de auxilio.
 
 - 98 -
 
-**Art. 1º** - Fica o Poder Executivo autorizado a con ceder à representação paraibana aos II Jogos Universitários Brasilei- ros, a realizarem-se na cidade de Belo Horizonte, no período de 30 de agôsto a 7 de Setembro do corrente ano, um auxilio até 0$ 50.000,00 (cinquenta mil cruzeiros).
+**Art. 1º** - Fica o Poder Executivo autorizado a con ceder à representação paraibana aos II Jogos Universitários Brasileiros, a realizarem-se na cidade de Belo Horizonte, no período de 30 de agôsto a 7 de Setembro do corrente ano, um auxilio até 0$ 50.000,00 (cinquenta mil cruzeiros).
 
-**Art. 28** - Para atender ao pagamento do auxilio de que trata o artigo anterior, o Poder Executivo poderá abrir un crédi- to especial até aquela importância.
+**Art. 28** - Para atender ao pagamento do auxilio de que trata o artigo anterior, o Poder Executivo poderá abrir un crédito especial até aquela importância.
 
 **Art. 32** - Esta Lei entrará en vigor na data de sua publicaçao. Palácio do Govêrno do Betado da Paraíba, em João Pessoa, 5 de setembro de 1952; 642 da Proclanação da República.
 

@@ -17,7 +17,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 404 , de 06 de maio de 1991
 
-Dispõe sobre a nova Estrutura Orga- nizacional Básica do Poder Executi- vo; cria e extingue órgãos e cargos, e dá outras providências.
+Dispõe sobre a nova Estrutura Organizacional Básica do Poder Executivo; cria e extingue órgãos e cargos, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -55,7 +55,7 @@ c) Secretaria das Finanças.
 
 -2-
 
-III - SECRETARIAS DE ESTADO DE NATUREZA SUBSTAN- TIVA
+III - SECRETARIAS DE ESTADO DE NATUREZA SUBSTANTIVA
 
 a) Secretaria da Saúde;
 
@@ -71,9 +71,9 @@ f) Secretaria da Agricultura, Irrigação e Abastecimento;
 
 g) Secretaria do Trabalho e Ação Social;
 
-h) Secretaria da Indústria, Comércio, Tu- rismo, Ciência e Tecnologia.
+h) Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia.
 
-**Art. 20** - A estruturação, organização, regula- mentação e normas gerais de funcionamento dos órgãos que com- põem a Estrutura Organizacional Básica do Poder Executivo, se- rão estabelecidas por Decreto.
+**Art. 20** - A estruturação, organização, regulamentação e normas gerais de funcionamento dos órgãos que compõem a Estrutura Organizacional Básica do Poder Executivo, serão estabelecidas por Decreto.
 
 **Art. 30** - Passam a denominar-se:
 
@@ -81,9 +81,9 @@ I - Secretaria do Planejamento, o Gabinete do Planejamento e Ação Governamenta
 
 II - Secretaria da Infra-Estrutura, a Secretaria dos Transportes e Obras;
 
-III - Secretaria do Trabalho e Ação Social, a Se- cretaria do TRabalho e Serviços Sociais;
+III - Secretaria do Trabalho e Ação Social, a Secretaria do TRabalho e Serviços Sociais;
 
-IV - Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia, a Secretaria da In- dústria, Comércio e Turismo.
+IV - Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia, a Secretaria da Indústria, Comércio e Turismo.
 
 **Art. 40** - Para os efeitos do artigo anterior fi caro denominados de:
 
@@ -117,7 +117,7 @@ Téc nico jun to
 
 III - 03 (trê s) car gos de Ass ess or Gov erno , ao Esc ritó rio de Rep rese nta ção do sím bol o SE- 4.
 
-reg ime esp e- Art . SQ - As aut arq uia s, órg ãos de s de eco nom ia mis tas e fun - cia l, emp resa s púb lica s, soc ied ade ani zac ion al bás ica do Pod er daç ões que com põem a est rut ura org form a: Exe cut ivo vin cul am- se da seg uin te
+reg ime esp e- Art . SQ - As aut arq uia s, órg ãos de s de eco nom ia mis tas e fun - cia l, emp resa s púb lica s, soc ied ade ani zac ion al bás ica do Pod er daç ões que com põem a est rut ura org form a: Exe cut ivo vin cul am-se da seg uin te
 
 -4-
 
@@ -151,7 +151,7 @@ c) Fundação Casa do Estudante da Paraíba;
 
 d) Fundação Ernani Sátyro;
 
-e) Instituto do Patrimônio Histórico e Ar- tístico do Estado da Paraíba;
+e) Instituto do Patrimônio Histórico e Artístico do Estado da Paraíba;
 
 f) Universidade Estadual da Paraíba;
 
@@ -179,9 +179,9 @@ f) Serviço Estadual de Transportes Urbanos S/A.
 
 VIII - à Secretaria da Agricultura, Irrigação e Abasteciment o:
 
-a) Empresa de Assistência Técnica e Exten- são Rural:
+a) Empresa de Assistência Técnica e Extensão Rural:
 
-b) Empresa Estadual de Pesquisa Agropecuá- ria da Paraíba; ,~'i! Instituto de Terras e Planejamento Agrí- cola do Estado da Paraíba - INTERPA-PB; á) Unidade Técnica do Projeto Nordeste.
+b) Empresa Estadual de Pesquisa Agropecuária da Paraíba; ,~'i! Instituto de Terras e Planejamento Agrícola do Estado da Paraíba - INTERPA-PB; á) Unidade Técnica do Projeto Nordeste.
 
 IX - à Secretaria do Trabalho e Ação Social:
 
@@ -193,7 +193,7 @@ c) Companhia Estadual de Habitação Popular;
 
 d) Loteria do Estado da Paraíba.
 
-X - à Secretaria da Indústria, Comércio, Turis- mo, Ciência e Tecnologia:
+X - à Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia:
 
 a) Empresa Paraibana de Turismo S/A:
 
@@ -209,9 +209,9 @@ e) Companhia de Desenvolvimento de Recursos Minerais;
 
 f) Fundação Centro de Tecnologia Industrial da Paraíba.
 
-Art. 9Q - Ficam extintos na estrutura organiza- cional básica do Poder Executivo os seguintes órgãos e respec- tivos cargos de provimento em comissão e funções gratificadas que os integram:
+Art. 9Q - Ficam extintos na estrutura organizacional básica do Poder Executivo os seguintes órgãos e respectivos cargos de provimento em comissão e funções gratificadas que os integram:
 
-I - Secretaria de Desenvolvimento Urbano e Re- gional;
+I - Secretaria de Desenvolvimento Urbano e Regional;
 
 II - Escritório de Promoções de Exportações do Estado da Paraíba;
 
@@ -223,29 +223,29 @@ V - Fundação de Colonização e Desenvolvimento Agrário do Estado da Paraíba
 
 VI - Comissão Estadual de Planejamento Agrícola- CEPA.
 
-**Art. 10** - O patrimônio, o pessoal e as obriga- ções sociais das entidades extintas no artigo precedente, pas- sam a vincular-se da seguinte forma:
+**Art. 10** - O patrimônio, o pessoal e as obrigações sociais das entidades extintas no artigo precedente, passam a vincular-se da seguinte forma:
 
-a) o previsto no inciso I, à Secretaria da In- fra-Estrutura;
+a) o previsto no inciso I, à Secretaria da Infra-Estrutura;
 
-b) o previsto no inciso II, à Secretaria da In- dústria, Comércio, Turismo, Ciência e Tec- nologia;
+b) o previsto no inciso II, à Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia;
 
-c) os incisos III e IV, à Secretaria da Educa- ção e Cultura;
+c) os incisos III e IV, à Secretaria da Educação e Cultura;
 
 d) os incisos V e VI, ao Instituto de Terras e Planejamento Agrícola do Estado da Paraíba- INTERPA-PB.
 
-**Art. 11** - Junto ao Gabinete do Governador, fun- cionarão 03 (três) Assessores Técnicos, símbolo SE-3, nomeados em comissão.
+**Art. 11** - Junto ao Gabinete do Governador, funcionarão 03 (três) Assessores Técnicos, símbolo SE-3, nomeados em comissão.
 
 -7-
 
 **Art. 12** - Junto à Procu rador ia Geral da Defen - símbo lo soria Públi ca, funci onará um Procu rador -Gera l Adjun to, SE-2.
 
-**Art. 13** - As funçõ es de asses soria espec ial de o Gabi- que trata o art. 11, da lei nQ 4.914 /87 previ stas para de Gabi- nete do Gove rnado r serão subst ituíd os por Asses sores comis são, nete, class ifica dos no símbo lo SE-4 e nome ados, em pelo Chefe do Poder Exec utivo .
+**Art. 13** - As funçõ es de asses soria espec ial de o Gabi- que trata o art. 11, da lei nQ 4.914 /87 previ stas para de Gabinete do Gove rnado r serão subst ituíd os por Asses sores comis são, nete, class ifica dos no símbo lo SE-4 e nome ados, em pelo Chefe do Poder Exec utivo .
 
 **Art. 14** - Para os fins de imple menta ção desta
 
 lei fica o Chefe do Poder Execu tivo autor izado a:
 
-I - redis tribu ir os crédi tos consi gnado s no or- çamen to de 1991, com vista s a atend er o re- orden amen to de comp etênc ia insti tucio nal em órgão s da admi nistra ção estad ual;
+I - redis tribu ir os crédi tos consi gnado s no orçamen to de 1991, com vista s a atend er o re- orden amen to de comp etênc ia insti tucio nal em órgão s da admi nistra ção estad ual;
 
 II - redis tribu ir entre os órgão s da admi nistra - ção estad ual o pesso al e o patrim ônio das entid ades ora extin tas;
 

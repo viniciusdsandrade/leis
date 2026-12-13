@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLETA LEGISLATIVA
 
-LEI N° 168, DE 5 DE NOVEMBRO DE 1948 Restaura as antigas de- nominações das vilas de Ibura Andresa, do município de Pianco. "O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:"
+LEI N° 168, DE 5 DE NOVEMBRO DE 1948 Restaura as antigas denominações das vilas de Ibura Andresa, do município de Pianco. "O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:"
 
 **Art. 18** - As vilas de Ibura e Andresa, do my nicípio de Plancó, voltarão a ter as suas denominações de Olho Dágua e Nova Olinda.
 

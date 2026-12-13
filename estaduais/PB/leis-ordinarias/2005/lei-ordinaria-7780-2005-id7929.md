@@ -159,7 +159,7 @@ b) resumo da política econômica e social do governo.
 
 I - ao pagamento de precatórios judiciários, que constarão das unidades orçamentárias responsáveis pelos débitos; n - à participação em constituição ou aumento de capital social de empresas; m - às despesas com publicidade, propaganda e divulgação oficial;
 
-IV - às despesas com auxílio-alimentação, vale- refeição, assistência médico-odontológica para os servidores públicos, no âmbito dos Poderes Legislativo, Executivo e Judiciário, do Ministério Público e do Tribunal de Contas .do Estado, inclusive das entidades da administração indireta que recebam recursos à conta dos orçamentos fiscal e da seguridade soei~
+IV - às despesas com auxílio-alimentação, vale-refeição, assistência médico-odontológica para os servidores públicos, no âmbito dos Poderes Legislativo, Executivo e Judiciário, do Ministério Público e do Tribunal de Contas .do Estado, inclusive das entidades da administração indireta que recebam recursos à conta dos orçamentos fiscal e da seguridade soei~
 
 **Art. 13.** O Poder Executivo poderá incorporar, na elaboração dos orçamentos, as eventuais modificações na estrutura organizacional do Estado, ocorridas após o encaminhamento da LD0/2006 à Assembléia Legislativa.
 
@@ -625,7 +625,7 @@ TRANSFEiffiNCIAS A MUNICÍPIOS - Com base nas Receitas Projetadas de ICMS, IPVA 
 
 IV -DESPESAS DE CAPITAL
 
-INVESTIMENTOS E INVERSÕES FINANCEIRAS - Considerou- se a expectativa de inflação média projetada com base em índice oficial de 6,0% para 2006 sobre a Despesa Empenhada no exercfcio de 2004; 5,5% para 2007 sobre a Projetada para 2006 e 5,0% para 2008 sobre a projetada para 2007. - , AMORTIZAÇAO DA DIVIDA - De acordo com as Resoluções do Senado Federal. Fonte: Controladoria Geral do Estado/ Coordenadoria de Controle do Crédito Público EstadualQ?...,
+INVESTIMENTOS E INVERSÕES FINANCEIRAS - Considerou-se a expectativa de inflação média projetada com base em índice oficial de 6,0% para 2006 sobre a Despesa Empenhada no exercfcio de 2004; 5,5% para 2007 sobre a Projetada para 2006 e 5,0% para 2008 sobre a projetada para 2007. - , AMORTIZAÇAO DA DIVIDA - De acordo com as Resoluções do Senado Federal. Fonte: Controladoria Geral do Estado/ Coordenadoria de Controle do Crédito Público EstadualQ?...,
 
 ANEXO DE METAS FISCAIS
 
@@ -963,7 +963,7 @@ ESTADO DA PARAÚIA OBJETIVO: Melhorar a eficiência das vias de transporte, prop
 
 PROGRAMA: DEFESA CML OBJETIVO: Atender a população carente com projetos de infra-estrutura básica, a fim de proporcionar melhores condições de vida. AÇÃO: Abastecimento d'água através de Carro-Pipa.
 
-PROGRAMA: RECUPERAÇÃO, AMPLIAÇÃO DA INFRA- ESTRUTURA PORTUÁRIA. , OBJETIVO: Adequar o Porto de Cabedelo à nova política portuária brasileira, dotando-o de Ull) sistema operacional. AÇÃO: Modernização dos Armazéns, Equipamentos e Instalações Portuárias.
+PROGRAMA: RECUPERAÇÃO, AMPLIAÇÃO DA INFRA-ESTRUTURA PORTUÁRIA. , OBJETIVO: Adequar o Porto de Cabedelo à nova política portuária brasileira, dotando-o de Ull) sistema operacional. AÇÃO: Modernização dos Armazéns, Equipamentos e Instalações Portuárias.
 
 PROGRAMA: AMPLIAÇÃO DA REDE DE DISTRIBUIÇÃO DE GÁS NATURAL CANALIZADO NO ESTADO DA PARAÍBA OBJETIVO: Ampliar a distribuição do gás natural canalizado na Paraíba, estendendo a rede de gasoduto além da grande João Pessoa, atingindo a cidade de Campina Grande e as localizadas ao longo da BR - 230 (trecho João Pessoa/Campina Grande) e disponibilizar este energético para os setores comercial e residencial além do industrial e automotivo já atendidos. AÇÕES: · Interiorização do Gás Natural; Ampliação da Rede de Distribuição de Gás Natural na Grande João Pessoa.
 

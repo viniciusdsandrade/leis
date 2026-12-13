@@ -349,7 +349,7 @@ IX - Práticas relacionadas à Auditoria interna:
 
 a) estabelecer diretrizes e critérios para a execução das atividades de Auditoria interna;
 
-b) examinar a conformidade legal dos atos de gestão orçamentário- financeira, patrimonial, de pessoal e demais sistemas administrativos e operacionais;
+b) examinar a conformidade legal dos atos de gestão orçamentário-financeira, patrimonial, de pessoal e demais sistemas administrativos e operacionais;
 
 c) disponibilizar condições para independência e proficiência da Auditoria interna; e
 

@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N. °2,919, DE 20 DE AGOSTO DE 19 62. Concede pensão ao Professor Lindol fo Ramalho e da outras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei: Arte 18 - Fica o Governo do Estado autorizado a conceder ao Professor lindolfo Ramalho, veterano educador pa raibono, uma pensão mensal de 0$ 1.000,00 ( hum nil oruzeiros)
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: Arte 18 - Fica o Governo do Estado autorizado a conceder ao Professor lindolfo Ramalho, veterano educador pa raibono, uma pensão mensal de 0$ 1.000,00 ( hum nil oruzeiros)
 
 **Art. 29** - O Executivo Fatadual flos, 1gualnen te, autorizado a abrir o orbaito especial sufioiente para aten der às deppenas no corronte exercício.
 

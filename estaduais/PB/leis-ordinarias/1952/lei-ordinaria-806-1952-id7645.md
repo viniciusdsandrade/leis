@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 **Art. 1º** - Fica concedida a Laura Gomes da Silva, filha do falecido cabo da Polícia Militar do Estado da Paraíba, Jo sé Gomes da Silva, uma pensão mensal de 0$ 300,00 (trezentos cru - zeiros).
 
-**Art. 2º** - Para atender às despesas decorrentes - com a publicaçao da presente Lei, fica o Govêrno do Estado autori- zado a abrir, pela Secretaria das Finanças, o crédito especial que se tornar necessário.
+**Art. 2º** - Para atender às despesas decorrentes - com a publicaçao da presente Lei, fica o Govêrno do Estado autorizado a abrir, pela Secretaria das Finanças, o crédito especial que se tornar necessário.
 
 **Art. 3º** - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Para íba, 16 de outubro de 1952.
 
@@ -31,11 +31,11 @@ LEI Nº 806, de 16 de outubro de 1952. Concede pensao.
 
 **Art. 1º** - Fica concedida a D. Alexandrina Lucena
 
-- 127 - de Barros Passos, viúva do servidor público falecido, Cícero de Bar- ros Passos, uma pensão mensal na importância de G$ 300,00 (trezentos cruzeiros).
+- 127 - de Barros Passos, viúva do servidor público falecido, Cícero de Barros Passos, uma pensão mensal na importância de G$ 300,00 (trezentos cruzeiros).
 
 **Art. 2º** - Para ocorrer às despesas com a presente Lei, fica o Govêrno do Estado autorizado a abrir o crédito especial, pela Secretaria das Finanças, até G$ 3.000,00 (três mil cruzeiros).
 
-**Art. 3º** - Esta Lei entrará em vigor a partir de su a publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraí- ba, 16 de outubro de 1952.
+**Art. 3º** - Esta Lei entrará em vigor a partir de su a publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 16 de outubro de 1952.
 
 Tertuliano Corréa da Costa Brito
 

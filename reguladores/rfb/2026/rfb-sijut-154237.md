@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154237
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154237/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154237"
-sha256_texto: "6abcd9a05e6a06105da0671f7b5c3972d54178ea5e8da4380a1021602b00bbdf"
+sha256_texto: "f00fd408de64937f0eb8ff29123f1d00e6a2cee82fb0210fe7f854a84b6703ef"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 204, de 20 de outubro de 2026
@@ -156,7 +156,7 @@ II - o total pago a título de remuneração para dirigentes, pelo exercício da
 
 essa remuneração é para o “exercício das atribuições estatutárias”. Observe-se que há uma atecnia legislativa no dispositivo, ao referir-se “ao limite individual estabelecido neste parágrafo”, quando, na verdade, deveria se referir ao “limite individual do inciso II do § 4º” (tal questão fica bem esclarecida na redação do art. 10, § 6º, inciso II, da Instrução Normativa RFB nº 1.700, de 14 de março de 2017).
 
-12. Dessa forma, conjugando o limite individual previsto no § 4º, inciso II, com o limite global previsto no § 5º, inciso II, ambos do art. 12 da Lei nº 9.532, de 10 de dezembro de 1997, pode- se inferir que o limite individual da remuneração dos dirigentes estatutários também se refere à gestão executiva da entidade, ou seja, das atividades previstas para os dirigentes no estatuto da entidade.
+12. Dessa forma, conjugando o limite individual previsto no § 4º, inciso II, com o limite global previsto no § 5º, inciso II, ambos do art. 12 da Lei nº 9.532, de 10 de dezembro de 1997, pode-se inferir que o limite individual da remuneração dos dirigentes estatutários também se refere à gestão executiva da entidade, ou seja, das atividades previstas para os dirigentes no estatuto da entidade.
 
 13. Por fim, o § 6º do art. 12 da Lei nº 9.532, de 10 de dezembro de 1997, deixa claro que o dirigente estatutário pode acumular a remuneração desse cargo com outra decorrente de
 

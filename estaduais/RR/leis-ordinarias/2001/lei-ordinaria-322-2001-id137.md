@@ -99,7 +99,7 @@ seção m Da promoção
 
 ##### SEÇÃO IV Do Desenvolvimento Profissional Permanente
 
-**Art. 8o** O desenvolvimento profissional permanente será assegurado através de cursos de pós- graduação.
+**Art. 8o** O desenvolvimento profissional permanente será assegurado através de cursos de pós-graduação.
 
 **Art.9°** A licença para atividade de desenvolvimento consiste no afastamento do titular de emprego da Carreira de suas funções, computado o tempo de afastamento para todos os fins de direito, e será concedida para freqüência a cursos de pós-graduação.
 

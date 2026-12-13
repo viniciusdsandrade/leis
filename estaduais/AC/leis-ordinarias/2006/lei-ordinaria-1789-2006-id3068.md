@@ -435,7 +435,7 @@ Programa: Desenvolvimento Regional
 
 Objetivo: Fomentar o Desenvolvimento do Ecoturismo
 
-Promoção dos Pólos Turísticos de Projeto Xapuri e do PNSD – Parque Pólo consolidado Unidade 2 Nacional da Serra do Divisor Apoio à implantação de infra- estrutura turística em parceria com o setor público e privado, a Pousadas Projeto Unidade 2 partir de plano de construídas desenvolvimento turístico do Estado Apoio no estabelecimento de Circuitos Projeto Unidade 1 Circuito Interno de Turismo consolidados Apoio no estabelecimento de Circuitos Projeto Circuito Turístico Aéreo e Unidade 2 consolidados Terrestre com países fronteiriços. Apoio na implantação de programa efetivo de informação Programa Projeto Unidade 1 e marketing dos circuitos Implantado turísticos. Promoção da melhoria da qualidade de atendimento aos Trabalhadores do turistas nos hotéis, restaurantes, Projeto setor capacitados % 25 agências de viagens, e treinados transportadoras e realizadoras de eventos. Promoção da Produção, Aumento da Projeto divulgação e comercialização de comercialização % 25 artesanatos do artesanato Apoio a feiras, exposição e Eventos Projeto Unidade 04 intercambio cultural. consolidados
+Promoção dos Pólos Turísticos de Projeto Xapuri e do PNSD – Parque Pólo consolidado Unidade 2 Nacional da Serra do Divisor Apoio à implantação de infra-estrutura turística em parceria com o setor público e privado, a Pousadas Projeto Unidade 2 partir de plano de construídas desenvolvimento turístico do Estado Apoio no estabelecimento de Circuitos Projeto Unidade 1 Circuito Interno de Turismo consolidados Apoio no estabelecimento de Circuitos Projeto Circuito Turístico Aéreo e Unidade 2 consolidados Terrestre com países fronteiriços. Apoio na implantação de programa efetivo de informação Programa Projeto Unidade 1 e marketing dos circuitos Implantado turísticos. Promoção da melhoria da qualidade de atendimento aos Trabalhadores do turistas nos hotéis, restaurantes, Projeto setor capacitados % 25 agências de viagens, e treinados transportadoras e realizadoras de eventos. Promoção da Produção, Aumento da Projeto divulgação e comercialização de comercialização % 25 artesanatos do artesanato Apoio a feiras, exposição e Eventos Projeto Unidade 04 intercambio cultural. consolidados
 
 Gestão e Desenvolvimento Econômico Sustentável
 
@@ -583,7 +583,7 @@ Dispor de uma política fundiária e de ordenamento territorial que facilite e
 
 promova o desenvolvimento sustentável
 
-Manual técnico- operativo para Promoção da melhoria da normatização de Projeto qualidade dos serviços Unidade 1 procedimentos e prestados pelo ITERACRE regularização fundiária Apoio na redefinição do Perímetro urbano Projeto perímetro urbano do município Unidade 1 redefinido de Rio Branco
+Manual técnico-operativo para Promoção da melhoria da normatização de Projeto qualidade dos serviços Unidade 1 procedimentos e prestados pelo ITERACRE regularização fundiária Apoio na redefinição do Perímetro urbano Projeto perímetro urbano do município Unidade 1 redefinido de Rio Branco
 
 Gestão e Desenvolvimento Econômico Sustentável
 
@@ -975,7 +975,7 @@ Programa: Assistência Social Geral
 
 Objetivo: Reduzir os índices de violência e de exclusão social
 
-Apoio a programas de atendimento e reabilitação decorrente da violência intra- Demanda Projeto % 100 familiar e do analfabetismo nas atendida unidades de internação, semi- liberdade, Centros Dia e Abrigos Inclusão de portadores de necessidades especiais Casos de beneficiados da LOAS – Lei reabilitação Projeto Orgânica da Assistência Social % 100 incluídos nos e/ou familiares nos programas de programas reabilitação e inserção no mercado de trabalho Portadores de Apoio no atendimento aos HIV e doenças Projeto portadores de HIV e doenças % 100 crônicas crônicas atendidos Programas e Ações de proteção social básica, Atividade serviços % 100 de média e alta complexidade acompanhados Construção de uma casa de passagem para famílias Projeto Casa construída Unidade 01 migrantes e em situação vulnerável
+Apoio a programas de atendimento e reabilitação decorrente da violência intra- Demanda Projeto % 100 familiar e do analfabetismo nas atendida unidades de internação, semi-liberdade, Centros Dia e Abrigos Inclusão de portadores de necessidades especiais Casos de beneficiados da LOAS – Lei reabilitação Projeto Orgânica da Assistência Social % 100 incluídos nos e/ou familiares nos programas de programas reabilitação e inserção no mercado de trabalho Portadores de Apoio no atendimento aos HIV e doenças Projeto portadores de HIV e doenças % 100 crônicas crônicas atendidos Programas e Ações de proteção social básica, Atividade serviços % 100 de média e alta complexidade acompanhados Construção de uma casa de passagem para famílias Projeto Casa construída Unidade 01 migrantes e em situação vulnerável
 
 Desenvolvimento Humano e Inclusão Social
 
@@ -1193,7 +1193,7 @@ Atendimento das demandas por energia elétrica com fontes Comunidade Projeto alt
 
 Implantação de unidades piloto Unidade Projeto para pesquisa de energia Unidade 2 implantada alternativa Capacitação de técnicos para Técnico Projeto unidades piloto de energia Técnico 8 capacitado elétrica alternativa
 
-Infra- estrutura e Integração
+Infra-estrutura e Integração
 
 Programa: Distribuição de Energia Elétrica
 

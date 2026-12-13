@@ -233,7 +233,7 @@ VIII - os recursos previstos nas leis processuais.
 
 **Art. 18.** Compete, ainda, ao Tribunal de Justiça:
 
-I - eleger o seu Presidente, Vice-Presidente e Corregedor-Geral da Justiça, e dar- lhes posse;
+I - eleger o seu Presidente, Vice-Presidente e Corregedor-Geral da Justiça, e dar-lhes posse;
 
 II - elaborar seu Regimento Interno, dispondo sobre a competência e o funcionamento dos respectivos órgãos jurisdicionais e administrativos;
 
@@ -369,7 +369,7 @@ Redação dada pela LC n. º 038, de 14 de março de 2002.
 
 Redação dada pela LC n. 0 038, de 14 de março de 2002.
 
-**§ 2º.** Se o Corregedor-Geral deixar a função, por motivo previsto em lei, proceder- se-á à eleição de novo titular, que completará o mandato. Se o prazo que faltar for inferior a um ano, o novo Corregedor poderá ser reeleito para o período seguinte.
+**§ 2º.** Se o Corregedor-Geral deixar a função, por motivo previsto em lei, proceder-se-á à eleição de novo titular, que completará o mandato. Se o prazo que faltar for inferior a um ano, o novo Corregedor poderá ser reeleito para o período seguinte.
 
 **§ 4.º** Servirão na Corregedoria-Geral da Justiça quatro Corregedores Auxiliares, indicados ao Tribunal Pleno pelo Corregedor-Geral, dentre Juízes de 3.ª entrância, para um mandato de 2 (dois) anos, vedada a recondução para o período subseqüente. 58
 
@@ -1609,7 +1609,7 @@ Redaçilo dada pela LC n. º 038, de 14 de março de 2001
 
 - 47
 
-b) os dias do início e do término do ano do centenário de fundação do município- sede da Comarca, fixados em lei municipal;
+b) os dias do início e do término do ano do centenário de fundação do município-sede da Comarca, fixados em lei municipal;
 
 c) a Sexta-Feira da Paixão.
 
@@ -2029,7 +2029,7 @@ as normas do Estatuto dos Funcionários Civis do Estado, sem prejuízo do dispos
 
 #### CAPÍTULO III Das Diárias e Ajuda de Custo
 
-**Art. 191.** A concessão de diárias e ajuda de custo a servidores da Justiça regular- se-á pelo Estatuto dos Funcionários Públicos Civis do Estado e legislação complementar.
+**Art. 191.** A concessão de diárias e ajuda de custo a servidores da Justiça regular-se-á pelo Estatuto dos Funcionários Públicos Civis do Estado e legislação complementar.
 
 #### CAPÍTULO IV Da Aposentadoria e Disponibilidade
 

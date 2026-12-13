@@ -45,7 +45,7 @@ n
 
 **Art. 4o** - O Fundo Especial de Reequipamento Poli cial - FUNRESPOL será administrado por um Conselho Deliberativo.
 
-**Parágrafo único** - O Conselho contará com uma Coorde- nadoria Executiva, cujo titular será designado pelo Secretário de Estado da Seguran ça Pública - SSP/RO.
+**Parágrafo único** - O Conselho contará com uma Coordenadoria Executiva, cujo titular será designado pelo Secretário de Estado da Seguran ça Pública - SSP/RO.
 
 **Art. 5o** - O Fundo Especial de Reequipamento Policial - FUNRESPOL é dotado de personalidade contábil, orçamento próprio demonstrando a origem e aplicação dos recursos, com escrituração geral, clara e precisa, indepen dente de qualquer órgão da Secretaria de Estado da Segurança Pública - SSP/RO.
 
@@ -77,11 +77,11 @@ a) - aquisição de títulos representativos de capital já in tegral izados.
 
 **Parágrafo único** - As despesas correntes não poderão ul trapassar o limite de 10% (dez por cento) da receita líquida do Fundo Especial de Reequipamento Policial - FUNRESPOL.
 
-**Art. 9o** - O Fundo Especial de Reequipamento Poli cial - FUNRESPOL sujei tar-se-á, na aplicação dos recursos, às disposição desta Lei Complementar que o instituiu e regulamentou, assim como nas normas legais e regu- lamentares expedidas pela Administração Pública referentes a:
+**Art. 9o** - O Fundo Especial de Reequipamento Poli cial - FUNRESPOL sujei tar-se-á, na aplicação dos recursos, às disposição desta Lei Complementar que o instituiu e regulamentou, assim como nas normas legais e regulamentares expedidas pela Administração Pública referentes a:
 
 I - licitação e contratos administrativos relativos a obras, compras e alienações;
 
-II - execução e controle orçamentário, financeiro e patri- monial.
+II - execução e controle orçamentário, financeiro e patrimonial.
 
 § - Io Os recursos do Fundo Especial de Reequipamento Policial - FUNRESPOL, serão movimentados mediante emissão de ordem bancária assinada pelo Secretário de Estado da Segurança Pública e pelo Coordenador Exe cutivo do Fundo Especial de Reequipamento Policial - FUNRESPOL, podendo o primeiro delegar a sua competência.
 
@@ -115,7 +115,7 @@ III - deliberar quanto a proposta anual do Orçamento do Fundo, e suas alteraç�
 
 IV - fixar prioridade para aplicação dos recursos do Fundo:
 
-V - apreciar balanços e balancetes elaborados pela Coor- denadoria Executiva;
+V - apreciar balanços e balancetes elaborados pela Coordenadoria Executiva;
 
 VI - resolver casos omissos nesta Lei Complementar.
 
@@ -147,7 +147,7 @@ VIII - orientar, controlar através de mapas, elaborar e en caminhar ao Conselho
 
 IX - realizar outras atividades correlatas.
 
-**Art. 15** - A Coordenadoria Executiva tem a seguinte es- trutura:
+**Art. 15** - A Coordenadoria Executiva tem a seguinte estrutura:
 
 I - Seção Financeira;
 
@@ -195,7 +195,7 @@ VII - executar outras atividades correlatas.
 
 **Art. 18** - Compete à Seção de Fiscalização:
 
-I - coordenar e executar a fiscalização da atividade arre- cadadora do Fundo Especial de Reequipamento Policial - FUNRESPOL em todo o Estado;
+I - coordenar e executar a fiscalização da atividade arrecadadora do Fundo Especial de Reequipamento Policial - FUNRESPOL em todo o Estado;
 
 II - elaborar e propor a programação fiscal;
 
@@ -323,7 +323,7 @@ II - promover o acompanhamento e orientar a execução da programação estabele
 
 III - promover o controle e a avaliação do desempenho do pessoal de fiscalização;
 
-IV - reunir-se periodicamente com os Agentes Fiscalizado- res para a avaliação dos programas de fiscalização;
+IV - reunir-se periodicamente com os Agentes Fiscalizadores para a avaliação dos programas de fiscalização;
 
 V - analisar e opinar sobre relatórios de atividades dos Agentes Fiscalizadores;
 

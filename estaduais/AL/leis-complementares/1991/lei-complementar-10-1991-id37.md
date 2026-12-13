@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e 
 
 **Art. 19** Fica suprimido o § 29; os §§ 39, 59 e 89, do artigo 58 da Lei Complementar n° 06, de 27.07.91, passam a ter a seguinte redação: "Art. 58 .... Os candidatos ao Cargo de Administrador da lista tri
 
-**§ 39** plice de que trata o caput do artigo 59 da presente lei deve- rão preencher os mesmos requisitos estabelecidos pela Legisla ção Eleitoral para os candidatos a Prefeito nas eleições ge -
+**§ 39** plice de que trata o caput do artigo 59 da presente lei deverão preencher os mesmos requisitos estabelecidos pela Legisla ção Eleitoral para os candidatos a Prefeito nas eleições ge -
 
 **§ 59** A escolha e a posse do Administrador pelo Governador do Estado deverá ocorrer até 30 (trinta) dias após o envio da Lista Tríplice ao Governador do Estado.
 

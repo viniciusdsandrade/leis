@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 1.911, de 17 de Dezembro de 19 58 Reconheco De utilidae pú- blica a Aspoclução Hospitalar de- nericente de Campina Creme.
+LEI N. 1.911, de 17 de Dezembro de 19 58 Reconheco De utilidae pública a Aspoclução Hospitalar de- nericente de Campina Creme.
 
 O Governador do Estado da Paraíba:
 

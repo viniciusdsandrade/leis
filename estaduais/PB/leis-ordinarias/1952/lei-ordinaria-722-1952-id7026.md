@@ -33,7 +33,7 @@ LEI N° 722, de 4 de janeiro de 1952 Cria o cargo de superinterdente do Ensino N
 
 **Art. 1º** - Fica criado no Quadro Permanente do Estado, o cargo de Superintendente do Ensino Normal, de provimen t o em comissão, con o vencimento do padrão "Ni".
 
-**Art. 21** - O superintendente do Ensino Normal tem por atribuições a fiscalização do ensino normal em todo o Esta- do; a inspeçao permanente dos estabelecimentos oficiais e os parti- culares oficializados em que é o ensino ministrado, velardo pela fiel observância da Lei Orgânica do Ensino Normal, assim como opi - nar nos processos de outorga de mandato a estabelecimentos munici - pais e particulares.
+**Art. 21** - O superintendente do Ensino Normal tem por atribuições a fiscalização do ensino normal em todo o Estado; a inspeçao permanente dos estabelecimentos oficiais e os particulares oficializados em que é o ensino ministrado, velardo pela fiel observância da Lei Orgânica do Ensino Normal, assim como opi - nar nos processos de outorga de mandato a estabelecimentos munici - pais e particulares.
 
 **Art. 3º** - O Superintendente do Ensino Normal terá direito, quardo em viagem no desempenho das suas atribuições , a diária de G$ 50,00 (cinquenta cruzeiros).
 

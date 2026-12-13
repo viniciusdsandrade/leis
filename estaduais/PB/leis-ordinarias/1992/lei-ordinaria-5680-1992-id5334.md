@@ -17,17 +17,17 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 s.680 , de 17 de dezembro de 1992
 
-Autoriza o Poder Executivo a insti- tuir a Companhia Paraibana de GÃS- PBGÃS, e dá outras providências.
+Autoriza o Poder Executivo a instituir a Companhia Paraibana de GÃS- PBGÃS, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a ins- tituir, sob a forma de sociedade de economia mista, de capital au torizado, a COMPANHIA PARAIBANA DE GÃS-PBGÃS, vinculada à Secre- taria da Infra-Estrutura, que se regerá por esta Lei e legislação federal pertinente.
+**Art. 12** - Fica o Poder Executivo autorizado a instituir, sob a forma de sociedade de economia mista, de capital au torizado, a COMPANHIA PARAIBANA DE GÃS-PBGÃS, vinculada à Secretaria da Infra-Estrutura, que se regerá por esta Lei e legislação federal pertinente.
 
 Parágrafo Onico - A sociedade aludida no caput des te artigo terá sede e foro na cidade de João Pessoa, Capital do Estado da Paraíba.
 
-**Art. 22** - A Companhia Paraibana de Gás-PBGÃS, terá por objeto: promover a exploração, produção, aquisição, armazena- mento, transporte e distribuição do gás combustível e/ou canali- zado para todos os usos, observada a Legislação federal aplicável e de acordo com a evolução tecnológica, o desenvolvimento econô- mico e as necessidades sociais, integrando-se com as demais fon- tes de energia.
+**Art. 22** - A Companhia Paraibana de Gás-PBGÃS, terá por objeto: promover a exploração, produção, aquisição, armazenamento, transporte e distribuição do gás combustível e/ou canalizado para todos os usos, observada a Legislação federal aplicável e de acordo com a evolução tecnológica, o desenvolvimento econômico e as necessidades sociais, integrando-se com as demais fontes de energia.
 
-**Art. 32** - O Capital Social da Companhia será for- mado com a participação do Estado da Paraíba, associado, ou não, a ente da Administração Federal, por pessoas jurídicas de direito privado, cujos interesses empresariais e relativos à distribuição de gás canalizado não se conflitem com aqueles da entidade a se
+**Art. 32** - O Capital Social da Companhia será formado com a participação do Estado da Paraíba, associado, ou não, a ente da Administração Federal, por pessoas jurídicas de direito privado, cujos interesses empresariais e relativos à distribuição de gás canalizado não se conflitem com aqueles da entidade a se
 
 CAE/nvs
 

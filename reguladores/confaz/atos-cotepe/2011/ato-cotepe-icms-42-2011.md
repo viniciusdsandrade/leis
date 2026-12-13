@@ -626,7 +626,7 @@ O ECF deverá atender às seguintes normas relativas a testes de qualidade, conf
 
 2.1.6. Norma IEC 61.000-4-11, classe 30% de queda durante 50 ciclos, relativa a teste de variação na rede elétrica;
 
-2.1.7 Regulamento da ANATEL para certificação de equipamento de telecomu-nicações quantos aos aspectos de segurança elétrica aplicáveis a modem de mesa.
+2.1.7 Regulamento da ANATEL para certificação de equipamento de telecomunicações quantos aos aspectos de segurança elétrica aplicáveis a modem de mesa.
 
 2.2. DISPOSITIVOS LÓGICOS PROGRAMÁVEIS OU OUTRO HARDWARE CONFIGURÁVEL OU PROGRAMÁVEL
 

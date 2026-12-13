@@ -599,7 +599,7 @@ XXI - adentrar ou tentar adentrar, o militar, em alojamento de outra OM, depois 
 
 XXII - apresentar-se, em qualquer situação, mal uniformizado ou com o uniforme alterado, contrariando o Regulamento de Uniforme ou ato de autoridade competente;
 
-XXIII - comparecer uniformizado a manifestações ou reuniões de caráter político- partidário, salvo por motivo de serviço;
+XXIII - comparecer uniformizado a manifestações ou reuniões de caráter político-partidário, salvo por motivo de serviço;
 
 XXIV - sobrepor ao uniforme insígnia ou medalha não regulamentar, bem como, indevidamente, distintivo ou condecoração;
 
@@ -641,7 +641,7 @@ XLII - afastar-se do serviço para o qual tenha sido designado;
 
 XLIII - deixar o comandante da guarda, o permanência ou o sentinela de cumprir as prescrições regulamentares com respeito à entrada ou à permanência de civis ou militares estranhos ao serviço na OM;
 
-XLIV - deixar o Oficial ou Aspirante-a-Oficial, tão logo seus afazeres o permitam, de apresentar-se ao Oficial de maior posto, ou ao seu substituto legal, da OM onde serve, para cumprimentá- lo ou por ocasião da passagem do serviço, salvo ordem ou instrução em contrário;
+XLIV - deixar o Oficial ou Aspirante-a-Oficial, tão logo seus afazeres o permitam, de apresentar-se ao Oficial de maior posto, ou ao seu substituto legal, da OM onde serve, para cumprimentá-lo ou por ocasião da passagem do serviço, salvo ordem ou instrução em contrário;
 
 XLV - deixar o subordinado, quer uniformizado ou não, de cumprimentar superior, uniformizado ou não, desde que o conheça;
 

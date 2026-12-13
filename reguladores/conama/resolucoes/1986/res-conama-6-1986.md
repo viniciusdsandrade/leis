@@ -25,7 +25,7 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe 
 
 I - Aprovar os modelos de publicação de pedidos de licenciamento em quaisquer de suas modalidades, sua renovação e a respectiva concessão e aprova os novos modelos para publicação de licenças, conforme instruções abaixo especificadas:
 
-Instruções para publicação em periódicos A publicação dos pedidos de licenciamento, em quaisquer de suas modalidades, sua renovação e a respectiva concessão de licença deverá ser encaminhada para publicação, no primeiro caderno do jornal, em corpo 07 ou superior, no prazo de até 30 (trinta) dias corridos, subseqüentes à data do requerimento e/ou da con- cessão da licença.
+Instruções para publicação em periódicos A publicação dos pedidos de licenciamento, em quaisquer de suas modalidades, sua renovação e a respectiva concessão de licença deverá ser encaminhada para publicação, no primeiro caderno do jornal, em corpo 07 ou superior, no prazo de até 30 (trinta) dias corridos, subseqüentes à data do requerimento e/ou da concessão da licença.
 
 Instruções para publicação em Diário Oficial do Estado A publicação dos pedidos de licenciamento em quaisquer de suas modalidades, sua renovação e a respectiva concessão de licença, deverá ser feita no Diário Oficial do Estado ou no da União, obedecendo aos critérios constantes da Portaria nº 11/69, de 30 de junho de 1983, da Diretoria Geral do Departamento de Imprensa Nacional, e publicada até 30 (trinta) dias corridos, subseqüentes à data do requerimento e/ou da concessão da licença.
 
@@ -47,13 +47,13 @@ h) local de desenvolvimento da atividade
 
 162 Decreto revogado pelo Decreto no 99.274, de 6 de junho de 1990.
 
-2. Modelo para publicação de requerimento de licença em diário oficial (Nome da empresa - sigla) torna público que requereu à (nome do Órgão onde requereu a licença), a Licença (tipo de licença), para atividade e local. Foi determinado estudo de impacto am- biental e/ou não foi determinado estudo de impacto ambiental.
+2. Modelo para publicação de requerimento de licença em diário oficial (Nome da empresa - sigla) torna público que requereu à (nome do Órgão onde requereu a licença), a Licença (tipo de licença), para atividade e local. Foi determinado estudo de impacto ambiental e/ou não foi determinado estudo de impacto ambiental.
 
-3. Modelo para publicação de concessão de licença em periódico (Nome da empresa - sigla) torna público que recebeu do (a) (nome do órgão que concedeu a Licença), para (fi- nalidade de Licença), com validade de (prazo de validade) para (atividade e local).
+3. Modelo para publicação de concessão de licença em periódico (Nome da empresa - sigla) torna público que recebeu do (a) (nome do órgão que concedeu a Licença), para (finalidade de Licença), com validade de (prazo de validade) para (atividade e local).
 
 4. Modelo para publicação de concessão de licença em diário oficial (Nome da empresa - sigla) torna público que recebeu do (a) (nome do Órgão que concedeu a licença), a Licença (tipo da licença), com validade de (prazo de validade) para (atividade e local).
 
-5. Modelo para publicação de requerimento para renovação de licença em perió- dico
+5. Modelo para publicação de requerimento para renovação de licença em periódico
 
 (Nome da empresa - sigla) torna público que requereu à (nome do órgão que concedeu a licença) a renovação163 de sua Licença (tipo de Licença) até a data x, para (atividade e local).
 

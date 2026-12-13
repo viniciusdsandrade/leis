@@ -21,7 +21,7 @@ LEI N. 2.162 de 21 de Setembro de 1959 Eleva subvenção. Ö Governador do Estad
 
 **Art. 19** - Fica elevada para Cû 1.500.000,00 (hum milhão e qui nhentos mil cruzeiros) anuais, a subvenção concedida à Santa Casa de Miseri - córdia, para o Hospital Santa Isabel, pela Lei nº 1.784, de 18 de Dezembro de 1957.
 
-**Art. 2º** - O pagamento da despesa criada pela presente Lei de- verá constar dos orçamentos do Estado, a partir do próximo exercício financei ro •
+**Art. 2º** - O pagamento da despesa criada pela presente Lei deverá constar dos orçamentos do Estado, a partir do próximo exercício financei ro •
 
 **Art. 3º** - A presente Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de Setembro de 1959, 71º da Proclamação da República. троні
 

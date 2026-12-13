@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1243/2015 http
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42577"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2020/42577/lei_complementar_no_878.pdf"
 sha256_fonte: "0aa647797b53fb60a5a656cb44363234a2a8cf0722a2749faa11dd3363cdea49"
-sha256_texto: "bbe2b54fd94bd5012cbc1f72164013ba7309e8e5805afa2779889baa902da71e"
+sha256_texto: "7dcaea18f3d46701ff42e58a3f5b72820497b57e037f856a57e41265b915eb37"
 baixado_em: "2026-10-28"
 ---
 
@@ -209,7 +209,7 @@ V – incentivar as boas práticas da adoção consciente.
 
 I – investir na satisfação das necessidades físicas, psicológicas, ambientais e de saúde dos animais domésticos, bem como na prevenção de riscos causados por esses; e
 
-II – divulgar informações relativas a formas de minimização de abandonos, maus- tratos e superpopulação de animais domésticos.
+II – divulgar informações relativas a formas de minimização de abandonos, maus-tratos e superpopulação de animais domésticos.
 
 ##### Seção VI Dos Instrumentos Econômicos
 

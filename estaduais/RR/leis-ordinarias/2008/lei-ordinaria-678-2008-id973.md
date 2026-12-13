@@ -601,7 +601,7 @@ II - o Poder Executivo comunicará aos demais Poderes, ao Ministério Público e
 
 III - os Poderes Legislativo e Judiciário, o Ministério Público e a Defensoria Pública, com base na comunicação referida no inciso anterior, publicarão ato próprio, até o final do mês subseqüente ao encerramento do bimestre pertinente, fixando os montantes disponíveis para empenho e movimentação financeira, detalhado por grupo de despesa, de acordo coma definição do § 2°do art. 9°destaLei;
 
-IV - a limitação de empenho e a movimentação financeira deverão ser efetuadas observando- se a seguinte ordem decrescente:
+IV - a limitação de empenho e a movimentação financeira deverão ser efetuadas observando-se a seguinte ordem decrescente:
 
 a) investimentos e inversões financeiras;
 
@@ -985,7 +985,7 @@ PROGRAMA: Inovação tecnológica nas Telecomunicações sações METAS FÍSICAS
 
 "Amazônia: Patrimônio dos Brasileiros'
 
-PROGRAMA: Elaboração e Execução de Obras Públicas e Urbanismo METAS FÍSICAS Ações Unid. Tipo Unidade Produto Medida Tipo 2009 Executora => Reforma e Ampliação da Sede e SEINF Estacionamento da Secretaria de Infra- estrutura percentual PJ 1.000 => Manutenção e Recuperação de Prédios SEINF Públicos Prédio Recuperado m\* AT 5.000 => Elaboração e Gestãode Projetos de Obras SEINF Públicas Projeto Elaborado unidade PJ 2 => Desenvolvimento da Infra-estrutura Urbana SEINF Projeto Elaborado unidade PJ 8 s> Construção de Prédio Públicos SEINF Prédio Construído unidade PJ 1
+PROGRAMA: Elaboração e Execução de Obras Públicas e Urbanismo METAS FÍSICAS Ações Unid. Tipo Unidade Produto Medida Tipo 2009 Executora => Reforma e Ampliação da Sede e SEINF Estacionamento da Secretaria de Infra-estrutura percentual PJ 1.000 => Manutenção e Recuperação de Prédios SEINF Públicos Prédio Recuperado m\* AT 5.000 => Elaboração e Gestãode Projetos de Obras SEINF Públicas Projeto Elaborado unidade PJ 2 => Desenvolvimento da Infra-estrutura Urbana SEINF Projeto Elaborado unidade PJ 8 s> Construção de Prédio Públicos SEINF Prédio Construído unidade PJ 1
 
 PROGRAMA: Geração de Energia Elétrica METAS FÍSICAS Unid. Tipo Unidade Produto Medida Tipo 2009 Executora => Manutenção das Unidades de Geração de CER Energia porFontesAlternativas Unidades Geradora Mantidas mw/h AT 112 => Manutenção doParque Térmico CER ParqueMantido mw/h AT 28.608 => Revitalização e Expansão do Parque Térmico CER Parque Expandido e Revitalizado mw/h PJ 5.750 => Produção Independente de Energia Elétrica CER Energia Elétrica Gerada mw/h PJ 74.670 => Manutenção da UHE Alto Jatapu CER Hidrelétrica Mantida mw/h AT 10 => Revitalização e Expansão da UHE Alto Jatapú CER mw/h PJ 0 => Desenvolvimento da Política de Energética no CER Estado Política Implementada unidade AT 4 => Manutenção Administrativa da CER CER Unidade Mantida unidade PJ 1
 

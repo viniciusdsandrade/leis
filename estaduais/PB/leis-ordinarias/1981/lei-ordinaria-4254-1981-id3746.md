@@ -19,15 +19,15 @@ ESTADO DA PARAÍBA
 
 LEI N° 4.254,
 
-DE 1981 junho DE DE Autoriza o Poder Executivo a con- trair empréstimo junto ao Banco do Estado da Paraíba S/A e dá outras providências.
+DE 1981 junho DE DE Autoriza o Poder Executivo a contrair empréstimo junto ao Banco do Estado da Paraíba S/A e dá outras providências.
 
 O Governador do Estado da Paraíba : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a contratar oepração de crédito interno, junto ao Banco do Estado da Paraíba S/A , até o limite de 800 (oitocentas mil) Obrigações Reajustáveis do Tesouro Nacional - ORTN, destinado ao aumento de Capital da Companhia de Pro- cessamento de Dados da Paraíba - CODATA, e às obras de construção Ci- vil e aquisição de equipamentos para o Espaço Cultural da Paraíba projetos de natureza social.
+**Art. 1º** - Fica o Poder Executivo autorizado a contratar oepração de crédito interno, junto ao Banco do Estado da Paraíba S/A , até o limite de 800 (oitocentas mil) Obrigações Reajustáveis do Tesouro Nacional - ORTN, destinado ao aumento de Capital da Companhia de Processamento de Dados da Paraíba - CODATA, e às obras de construção Civil e aquisição de equipamentos para o Espaço Cultural da Paraíba projetos de natureza social.
 
-**Art. 2°** - Para garantia do principal e acessó- rios, fica o Poder Executivo autorizado a utilizar parcelas do Imposto sobre Circulação de Mercadorias - ICM, durante o prazo do contrato de que trata esta Lei.
+**Art. 2°** - Para garantia do principal e acessórios, fica o Poder Executivo autorizado a utilizar parcelas do Imposto sobre Circulação de Mercadorias - ICM, durante o prazo do contrato de que trata esta Lei.
 
-**Art. 3º** - O Poder Executivo consignará, nos orça mentos Anual e Plurianual do Estado, as dotações necessárias à amorti- zação do principal e acessórios resultantes do cumprimento da presente Lei.
+**Art. 3º** - O Poder Executivo consignará, nos orça mentos Anual e Plurianual do Estado, as dotações necessárias à amortização do principal e acessórios resultantes do cumprimento da presente Lei.
 
 **Art. 4°** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

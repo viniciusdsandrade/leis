@@ -193,7 +193,7 @@ Subseção:
 
 ##### Seção X Da Diretoria de Comunicação Institucional
 
-**Art. 52-C** A Diretoria de Comunicação Institucional tem por mlssao administrar os recursos de informação e padronizar métodos e práticas dos processos de trabalho a ela inerentes, incumbindo- lhe, especialmente:
+**Art. 52-C** A Diretoria de Comunicação Institucional tem por mlssao administrar os recursos de informação e padronizar métodos e práticas dos processos de trabalho a ela inerentes, incumbindo-lhe, especialmente:
 
 I - planejar, organizar e dirigir as atividades de gestão ele recu rsos de infonnação, inclusive a identificação de necessidades; 11 - normatizar os procedimentos para a gestão da informação na instituição;
 

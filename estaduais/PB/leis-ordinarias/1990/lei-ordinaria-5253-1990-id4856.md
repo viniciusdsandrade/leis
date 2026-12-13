@@ -19,11 +19,11 @@ GOVERNO DA PARAÍBA
 
 LEI N. 0 5. 253 , de 11 de abril de 1990
 
-Fica reconhecida de Utilidade Pública a As- sociação dos Moradores de Caldas Brandão.
+Fica reconhecida de Utilidade Pública a Associação dos Moradores de Caldas Brandão.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a Asso- ciação Comunitária dos Moradores de Caldas Brandão cujo Edital, foi pu- blicado no Diário Oficial de 01 de dezembro de 1989 e registrado no Car- tório Toscano de Brito sob número 54806.
+**Art. 19** - Fica reconhecida de Utilidade Pública a Associação Comunitária dos Moradores de Caldas Brandão cujo Edital, foi publicado no Diário Oficial de 01 de dezembro de 1989 e registrado no Cartório Toscano de Brito sob número 54806.
 
 **Art. 29** - Revogam-se as disposições em contrário.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144793
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144793/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144793"
-sha256_texto: "ebb3a51d58be19a40a2eb28172706a4a4b337d9edecefefd5b4c1d37918de9dc"
+sha256_texto: "5b0cf8ab29cb13a9d0f11df8c752e14cccba77ebb6cf14afe353c00e20a751e6"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Disit/SRRF02 nº 2005, de 16 de junho de 2025
@@ -122,7 +122,7 @@ Lei nº 11.116, de 2005.
 
 **Art. 16.** O saldo credor da Contribuição para o PIS/Pasep e da Cofins apurado na forma do art. 3º das Leis nos 10.637, de 30 de dezembro de 2002, e 10.833, de 29 de dezembro de 2003, e do art.
 
-15 da Lei nº 10.865, de 30 de abril de 2004, acumulado ao final de cada trimestre do ano- calendário em virtude do disposto no art. 17 da Lei nº 11.033, de 21 de dezembro de 2004, poderá ser objeto de:
+15 da Lei nº 10.865, de 30 de abril de 2004, acumulado ao final de cada trimestre do ano-calendário em virtude do disposto no art. 17 da Lei nº 11.033, de 21 de dezembro de 2004, poderá ser objeto de:
 
 I - compensação com débitos próprios, vencidos ou vincendos, relativos a tributos e contribuições administrados pela Secretaria da Receita Federal, observada a legislação específica aplicável à matéria; ou
 

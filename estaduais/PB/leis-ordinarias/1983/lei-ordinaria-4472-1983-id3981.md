@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.472 , de 22 de de 19 83 junho Reconhece de Utilidade Pública a Associação Cajazeirense de Estu- dos Jurídicos com sede na cidade de Cajazeiras-?B.
+LEI N.° 4.472 , de 22 de de 19 83 junho Reconhece de Utilidade Pública a Associação Cajazeirense de Estudos Jurídicos com sede na cidade de Cajazeiras-?B.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

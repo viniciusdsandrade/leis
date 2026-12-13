@@ -23,7 +23,7 @@ O GOVER NADOR DO ESTADO DA PARAÍB A: faço saber que o Poder Legislativo decret
 
 Art. lQ - Fica reconh ecido de utilida de públic a o Sindic ato dos Músico s do Estado da Paraíb a.
 
-Art. 2Q - Revoga das as dispos ições em contrá rio, es- ta Lei entrar á em vigor na data de sua publica ção.
+Art. 2Q - Revoga das as dispos ições em contrá rio, esta Lei entrar á em vigor na data de sua publica ção.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 11 de outubro de 1990; 102Q da Proclam ação da Repúbl ica.
 

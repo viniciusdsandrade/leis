@@ -17,14 +17,14 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.904 , de 9 de de 19 62 agosto Autoriza o Govêrno do Estado a assumir responsabilida de solidária de empréstimo a ser contraído pela Prefeitura Muni- cipal de Jericó.
+LEI N. 2.904 , de 9 de de 19 62 agosto Autoriza o Govêrno do Estado a assumir responsabilida de solidária de empréstimo a ser contraído pela Prefeitura Municipal de Jericó.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a assumir responsabilidade solidária de empréstimo até o montan- te de Cd 6.000.000,00 (seis milhões de cruzeiros), a ser con traido pela Prefeitura Municipal de Jericó, com o Banco do Nor deste do Brasil S.A., Caixa Econômica Federal ou com qualquer outro estabelecimento de crédito.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a assumir responsabilidade solidária de empréstimo até o montante de Cd 6.000.000,00 (seis milhões de cruzeiros), a ser con traido pela Prefeitura Municipal de Jericó, com o Banco do Nor deste do Brasil S.A., Caixa Econômica Federal ou com qualquer outro estabelecimento de crédito.
 
 Art. 2e - O empréstimo de que trata o artigo an terior terá aplicação exclusiva na execução do plano de eletri ficação do município de Jericó, séde e povoado de Bom Sucesso e Serrinha, e para o qual, por lei municipal, foi oferecido em garantia uma parcela a ser ajustada, da quota prevista no § 49 do art. 15, da Constituição da República.
 
-**Art. 3º** - Esta lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa- raíba, em João Pessoa, 9 de Agôeto de 1962; 74% da Proclama - ção da República. 2010008
+**Art. 3º** - Esta lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em João Pessoa, 9 de Agôeto de 1962; 74% da Proclama - ção da República. 2010008
 
 • PUBLICADO NO D. OFICIAL DESTA SATA \_/ 126-2 Em 111

@@ -149,7 +149,7 @@ f) prova oral para o cargo de Delegado de Polícia Civil de caráter eliminatór
 
 **Art. 12.** A Lei Complementar n° 55, de 2001, passa a vigorar acrescida do art. 67-A, com a seguinte redação:
 
-"Art 67-A. Não haverá óbice a remoção de Policial Civil aluno de curso de graduação ou pós- graduação de um Município para outro, desde que no outro Município exista o mesmo curso, observado o disposto no art.46, § 8odesta Lei." (AC)
+"Art 67-A. Não haverá óbice a remoção de Policial Civil aluno de curso de graduação ou pós-graduação de um Município para outro, desde que no outro Município exista o mesmo curso, observado o disposto no art.46, § 8odesta Lei." (AC)
 
 **Art. 13.** O art. 76 da Lei Complementar n° 55, de 2001, passa a vigorar acrescido do inciso V com a seguinte redação:
 

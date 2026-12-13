@@ -345,13 +345,13 @@ Classificam-se neste código as entradas referentes ao retorno de insumos não u
 
 1.456 - Entrada referente a remuneração do produtor no Sistema de Integração e Parceria Rural.
 
-Classificam-se neste código as entradas da parcela da produção do produtor realizadas em sistema de integração e produção animal, quando da entrega ao integrador ou parceiro. Também serão classificadas neste código as entradas decorrentes de “ato cooperativo”, inclu-sive as operações entre cooperativa singular e cooperativa central.
+Classificam-se neste código as entradas da parcela da produção do produtor realizadas em sistema de integração e produção animal, quando da entrega ao integrador ou parceiro. Também serão classificadas neste código as entradas decorrentes de “ato cooperativo”, inclusive as operações entre cooperativa singular e cooperativa central.
 
 1.500 ENTRADAS DE MERCADORIAS REMETIDAS PARA FORMAÇÃO DE LOTE OU COM FIM ESPECÍFICO DE EXPORTAÇÃO E EVENTUAIS DEVOLUÇÕES
 
 1.501 - Entrada de mercadoria recebida com fim específico de exportação.
 
-Classificam-se neste código as entradas de mercadorias em estabelecimento de trading com-pany, empresa comercial exportadora ou outro estabelecimento do remetente, com fim específico de exportação.
+Classificam-se neste código as entradas de mercadorias em estabelecimento de trading company, empresa comercial exportadora ou outro estabelecimento do remetente, com fim específico de exportação.
 
 1.503 - Entrada decorrente de devolução de produto remetido com fim específico de exportação, de produção do estabelecimento.
 
@@ -897,13 +897,13 @@ Classificam-se neste código as entradas referentes aos retornos de insumos não
 
 2.456 - Entrada referente a remuneração do produtor no Sistema de Integração e Parceria Rural.
 
-Classificam-se neste código as entradas da parcela da produção do produtor realizadas em sistema de integração e produção animal, quando da entrega ao integrador ou parceiro. Também serão classificadas neste código as entradas decorrentes de “ato cooperativo”, inclu-sive as operações entre cooperativa singular e cooperativa central.
+Classificam-se neste código as entradas da parcela da produção do produtor realizadas em sistema de integração e produção animal, quando da entrega ao integrador ou parceiro. Também serão classificadas neste código as entradas decorrentes de “ato cooperativo”, inclusive as operações entre cooperativa singular e cooperativa central.
 
 2.500 ENTRADAS DE MERCADORIAS REMETIDAS PARA FORMAÇÃO DE LOTE OU COM FIM ESPECÍFICO DE EXPORTAÇÃO E EVENTUAIS DEVOLUÇÕES
 
 2.501 - Entrada de mercadoria recebida com fim específico de exportação.
 
-Classificam-se neste código as entradas de mercadorias em estabelecimento de trading com-pany, empresa comercial exportadora ou outro estabelecimento do remetente, com fim específico de exportação.
+Classificam-se neste código as entradas de mercadorias em estabelecimento de trading company, empresa comercial exportadora ou outro estabelecimento do remetente, com fim específico de exportação.
 
 2.503 - Entrada decorrente de devolução de produto remetido com fim específico de exportação, de produção do estabelecimento.
 

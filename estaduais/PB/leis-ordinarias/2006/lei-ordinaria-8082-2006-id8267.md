@@ -55,7 +55,7 @@ li - Procedimentos na forma de processo administrativo para apuração das denú
 
 III - Critérios de punição inclusive quanto a fom1as a prazos de recolhimento e anúncio público das sanções;
 
-IV - Destinar o valor da multa para Organizações não- governamentais que tratem de questões relacionadas com a discriminação da \_vítima;
+IV - Destinar o valor da multa para Organizações não-governamentais que tratem de questões relacionadas com a discriminação da \_vítima;
 
 V - Garantia de ampla defesa aos acusados por denúncia;
 

@@ -119,7 +119,7 @@ IV - a soma das bolsas e retribuições pecuniarias não exceda o maior valor re
 
 **Art.14.** Na execução dos projetos poderá ser assegurado, quando for o caso, o recebimento de direitos autorais e sobre propriedade intelectual e industrial, consoante a Política de Inovação da Universidade Federal de Rondonópolis.
 
-**Art. 15.** As fundações de apoio poderão conceder bolsa de ensino, pesquisa, extensão e de estimulo à inovação para servidores docentes e técnico- administrativos da Universidade Federal de Rondonópolis, se a fonte de recursos assim permitir, com fundamento na Lei n° 8.958, de 20 de dezembro 1994 e Lei nº 10.973, de 2 de dezembro de 2004, observadas as seguintes finalidades:
+**Art. 15.** As fundações de apoio poderão conceder bolsa de ensino, pesquisa, extensão e de estimulo à inovação para servidores docentes e técnico-administrativos da Universidade Federal de Rondonópolis, se a fonte de recursos assim permitir, com fundamento na Lei n° 8.958, de 20 de dezembro 1994 e Lei nº 10.973, de 2 de dezembro de 2004, observadas as seguintes finalidades:
 
 I - atividades de ensino;
 

@@ -127,7 +127,7 @@ IV - falecimento.
 
 **§ 19** - No caso previsto neste artigo, decorrido seis (06) meses, far-se-á a habilitação dos beneficiários, na forma da lei, cessando o pagamento do soldo.
 
-**§ 29** - Verificando-se o reaparecimento do policial- militar, e apuradas as causas de seu afastamento, caber-lhe-a, se for o caso, o paga mento da diferença entre o soldo a que faria jus se tivesse permanecido serviço e a pensão recebida pelos beneficiários.
+**§ 29** - Verificando-se o reaparecimento do policial-militar, e apuradas as causas de seu afastamento, caber-lhe-a, se for o caso, o paga mento da diferença entre o soldo a que faria jus se tivesse permanecido serviço e a pensão recebida pelos beneficiários.
 
 **Art. 13** - O policial-militar no exercício de cargo ou comis são, cujo desempenho seja privativo de posto ou graduação superior ao seu, percebe o soldo daquele posto, ou graduação.
 
@@ -165,7 +165,7 @@ III - gratificação de risco de vida.
 
 **Art. 19** - Ao completar o primeiro quinquênio de tempo de efe serviço tivo serviço, o policial-militar percebe a gratificação de tempo de no valor de cinco por cento (5%) da Base de Cálculo.
 
-**§ 10** - A partir do primeiro quinquênio, o policial- militar percebe a Gratificação de Tempo de Serviço, cujo valor é de tantas quotas de um por cento (1%) da Base de Calculo, quantos forem os anos de tempo de efeti vo serviço.
+**§ 10** - A partir do primeiro quinquênio, o policial-militar percebe a Gratificação de Tempo de Serviço, cujo valor é de tantas quotas de um por cento (1%) da Base de Calculo, quantos forem os anos de tempo de efeti vo serviço.
 
 **§ 20** - O direito à gratificação começa no dia seguinte em que o policial-militar completar o primeiro quinquênio e, a partir daí, a ca da ano de efetivo serviço, computado na forma da legislação vigente e reconhe cido mediante publicação em Boletim da Corporação.
 
@@ -241,7 +241,7 @@ função de músico, motorista do Comandante-Geral, do Subcomandante e Chefe do 
 
 **§ 49** - No caso de cargo ou comissão, o direito à Indenização de Representação é devido ao policial-militar desde o dia em que o assume e cessa quando dele se afastar em caráter definitivo ou por prazo superior a trinta (30) dias, excetuadas as férias.
 
-**§ 50** - No caso de afastamento do ocupante efetivo de cargo ou comissão, por prazo superior a trinta (30) dias, o direito à Indenização de Representação é devido a partir desse limite, apenas ao policial- militar substituto.
+**§ 50** - No caso de afastamento do ocupante efetivo de cargo ou comissão, por prazo superior a trinta (30) dias, o direito à Indenização de Representação é devido a partir desse limite, apenas ao policial-militar substituto.
 
 **Art. 26** - Nos casos de representação especial e temporária, de caráter individual ou coletiva, as despesas correrão por conta de quantita tivos postos à disposição da Corporação ou do policial-militar (designado pa ra representação pessoal ou para chefiar delegação, grupo ou equipe) pelo Governo de Rondônia. condi
 
@@ -457,7 +457,7 @@ Seção.
 
 ##### SEÇÃO X DA COMPENSAÇÃO ORGÂNICA
 
-**Art. 53** - A Indenização de Compensação Orgânica, cujo valor correspondente a trinta por cento (30%) da Base de Cálculo, é destinada a com pensar os desgastes orgânicos, consequentes dos danos psicossomáticos, resul- tantes do desempenho continuado da atividade especial com Raio X ou substân- cias radioativas e de mergulho com escafandro ou com aparelho.
+**Art. 53** - A Indenização de Compensação Orgânica, cujo valor correspondente a trinta por cento (30%) da Base de Cálculo, é destinada a com pensar os desgastes orgânicos, consequentes dos danos psicossomáticos, resultantes do desempenho continuado da atividade especial com Raio X ou substâncias radioativas e de mergulho com escafandro ou com aparelho.
 
 **§ 19** - A atividade especial referida neste artigo deverá ser exercida em cumprimento de missão, plano de provas ou de exercícios deter minados e homologados pelo Comandante Geral.
 
@@ -607,7 +607,7 @@ IV - decorrido o prazo de trinta dias, sem reclamação do Auxilio-Funeral por q
 
 I - o policial-militar servindo ou a serviço em Organização Policial Militar com rancho próprio;
 
-II - o aluno de Centros e Escolas de Formação ou Aperfeiçoa- mento da Corporação;
+II - o aluno de Centros e Escolas de Formação ou Aperfeiçoamento da Corporação;
 
 III - o preso civil, militar ou policial-militar recolhido Organização Policial Militar;
 
@@ -629,7 +629,7 @@ IV - o voluntario a ingresso na Polícia Militar, a partir da data de sua aprese
 
 GOVERNO DO ESTADO DE RONDONIA
 
-**Art. 81** - O policial-militar, quando em férias regulamenta- res que não for alimentado por conta do Estado, receberá a indenização do va lor igual a etapa fixada.
+**Art. 81** - O policial-militar, quando em férias regulamentares que não for alimentado por conta do Estado, receberá a indenização do va lor igual a etapa fixada.
 
 **Art. 82** - O Poder Executivo regulamentará a aplicação desta
 
@@ -637,7 +637,7 @@ Seção.
 
 ##### SEÇÃO VI DOS SERVIÇOS REEMBOLSAVEIS
 
-**Art. 83** - A Corporação poderá assegurar serviços reembolsá- veis, sem prejuízo de sua atividade-fim, para o atendimento das necessidades em gêneros de alimentação, vestuário, utensílios, serviço de lavanderia, con fecção e outros que se relacionem com as necessidades do policial-militar, quan do for julgado de conveniência para seus integrantes.
+**Art. 83** - A Corporação poderá assegurar serviços reembolsáveis, sem prejuízo de sua atividade-fim, para o atendimento das necessidades em gêneros de alimentação, vestuário, utensílios, serviço de lavanderia, con fecção e outros que se relacionem com as necessidades do policial-militar, quan do for julgado de conveniência para seus integrantes.
 
 ### TÍTULO III DA REMUNERAÇÃO DO POLICIAL-MILITAR NA INATIVIDADE CAPITULO I DA REMUNERAÇÃO E OUTROS DIREITOS
 
@@ -755,7 +755,7 @@ II - necessitar de assistência ou de cuidado permanente de enfermagem.
 
 **§ 19** - Quando, por deficiência hospitalar ou prescrição mé dica, comprovada por Junta de Saúde, o policial militar nas condições acima tratamento na própria residência, também fará jus ao Auxílio- Invali receber dez •
 
-**§ 29** - Para continuidade do direito ao recebimento do Auxí- lio-Invalidez, o policial militar ficará sujeito a apresentar, anualmente, declaração de que não exerce nenhuma atividade remunerada, pública ou privada, e, a critério da administração, a submeter-se, periodicamente, à Inspeção de Saude de Controle, sendo que, no caso de Oficial mentalmente enfermo ou de
+**§ 29** - Para continuidade do direito ao recebimento do Auxílio-Invalidez, o policial militar ficará sujeito a apresentar, anualmente, declaração de que não exerce nenhuma atividade remunerada, pública ou privada, e, a critério da administração, a submeter-se, periodicamente, à Inspeção de Saude de Controle, sendo que, no caso de Oficial mentalmente enfermo ou de
 
 GOVERNO DO ESTADO DE RONDONIA
 
@@ -785,7 +785,7 @@ CAPITULO V DO ADICIONAL DE INATIVIDADE
 
 **Art. 102** - O Adicional de Inatividade mencionado no art. 84, devido ao policial militar da reserva ou reforma, é uma indenização calculada mensalmente sobre os respectivos proventos, acrescidos das indenizações incor poráveis, e em função da soma do tempo de efetivo serviço, com os acréscimos de tempo de serviço computáveis para todos os efeitos legais, nas seguintes condições:
 
-I - cinquenta e cinco por cento (55%) quando o tempo compu- tado for de trinta (30) anos;
+I - cinquenta e cinco por cento (55%) quando o tempo computado for de trinta (30) anos;
 
 II - cinquenta por cento (50%) quando o tempo computado for inferior a trinta (30) anos.
 
@@ -831,7 +831,7 @@ c) ao serviço de Assistência Médica e Hospitalar da: Corpo ração.
 
 III - consignações:
 
-a) para pagamento de mensalidade social a favor das entida- des consideradas consignatarias, estabelecidas na forma do art. 117;
+a) para pagamento de mensalidade social a favor das entidades consideradas consignatarias, estabelecidas na forma do art. 117;
 
 b) para cumprimento de solicitação ou sentença judicial pa ra pensão alimentícia;
 
@@ -841,7 +841,7 @@ d) para o pagamento da indenização prevista nos arts.29 e 30 ;
 
 e) para pagamento de aluguel de residencia do consignante;
 
-f) para outros fins de interesse da Corporação e determina- dos por ato do Comandante-Geral.
+f) para outros fins de interesse da Corporação e determinados por ato do Comandante-Geral.
 
 **Art. 110** - Os descontos em folha descritos no artigo ante rior sao ainda:
 
@@ -895,9 +895,9 @@ III - trinta por cento (30%), para os demais descontos não en quadrados nos inc
 
 **Parágrafo único** - O Salário-Família é sempre pago integral mente.
 
-**Art. 121** - A remuneração a que faria jus o policial- militar falecido é calculada até o dia do falecimento, inclusive, e paga às pessoas constantes da declarção de beneficiários habilitados.
+**Art. 121** - A remuneração a que faria jus o policial-militar falecido é calculada até o dia do falecimento, inclusive, e paga às pessoas constantes da declarção de beneficiários habilitados.
 
-**Art. 122** - São considerados dependentes do policial- militar, para todos os efeitos desta Lei, os descritos no Art. 50, $ 29 e 39, do Decre to-Lei Estadual n? 09-A, de 9 de março de 1982, observadas as restrições contidas nas Seções III e IX do Capítulo IV eIII e IV do Capítulo V, Título II, desta Lei.
+**Art. 122** - São considerados dependentes do policial-militar, para todos os efeitos desta Lei, os descritos no Art. 50, $ 29 e 39, do Decre to-Lei Estadual n? 09-A, de 9 de março de 1982, observadas as restrições contidas nas Seções III e IX do Capítulo IV eIII e IV do Capítulo V, Título II, desta Lei.
 
 **Art. 123** - A Polícia Militar do Estado efetuará o pagamento de seu pessoal pelo sistema de crédito em conta corrente bancária.
 

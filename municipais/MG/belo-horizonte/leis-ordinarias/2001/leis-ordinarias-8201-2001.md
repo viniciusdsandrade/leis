@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei8201-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/8201/2001"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7621687a160121c129351a0584"
 sha256_fonte: "e7e70baad6abd38a73057112caeb6f6b3b393fd32310859e93d72eb8e0700517"
-sha256_texto: "9ec38653e83cdc0b0c876bd8a95556a1a2f885c4f73bfa2729a3419b9ae8ad95"
+sha256_texto: "870eb5944737e55caf6c1d8aa7f1188c438fa4b5c91555f7711ae1dea88ca2a4"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -77,7 +77,7 @@ III - seja promovida a harmonização estética dos equipamentos de transmissão
 
 **Art. 9º** - O licenciamento ambiental será procedido em 3 (três) etapas seqüenciais destinadas, respectivamente, à apreciação dos requerimentos de LP, LI e LO.
 
-**§ 1º** - As licenças ambientais poderão ser expedidas isoladas ou conjunta- mente, de acordo com a natureza, características e fase da atividade, compatibilizando as etapas de planejamento, implantação e operação.
+**§ 1º** - As licenças ambientais poderão ser expedidas isoladas ou conjuntamente, de acordo com a natureza, características e fase da atividade, compatibilizando as etapas de planejamento, implantação e operação.
 
 **§ 2º** - A análise da LP dependerá de apresentação de Estudos de Impacto Ambiental - EIA - e respectivo Relatório de Impacto Ambiental - RIMA.
 

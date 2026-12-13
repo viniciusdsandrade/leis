@@ -141,7 +141,7 @@ k) Consórcio Estadual de Saneamento.
 
 I - coordenar e administrar o Programa, por meio da sua Coordenação-Geral; e
 
-II - celebrar convênios e contratos com outras instituições governamentais e/ou não- governamentais, no âmbito do Programa e na forma da legislação em vigor.
+II - celebrar convênios e contratos com outras instituições governamentais e/ou não-governamentais, no âmbito do Programa e na forma da legislação em vigor.
 
 **Art. 11.** Aos demais departamentos vinculados à SEAGRI: 1 - ao Serviço de Inspeção Estadual:
 
@@ -217,7 +217,7 @@ a) dar preferência aos produtos oriundos da agricultura familiar que estão env
 
 b) fornecer Assistência Técnica através de parcerias para a capacitação dos produtores;
 
-X - A IDARON, compete o controle de qualidade dos produtos processados, em especial das condições higiênico-sanitárias dos animais, das instalações de ordenha e do controle sanitário da matéria- prima destinada à UFPA. lul
+X - A IDARON, compete o controle de qualidade dos produtos processados, em especial das condições higiênico-sanitárias dos animais, das instalações de ordenha e do controle sanitário da matéria-prima destinada à UFPA. lul
 
 #### CAPÍTULO VI DAS DISPOSIÇÕES FINAIS
 

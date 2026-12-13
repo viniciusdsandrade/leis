@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saojoaodemeriti.rj.leg.br/norma/1272"
 fonte_texto: "https://sapl.saojoaodemeriti.rj.leg.br/media/sapl/public/normajuridica/1990/1272/leiorganica.pdf"
 sha256_fonte: "20d917d8efab6db86eaec3e65a8cf53839b7829dfda55a937a0f50a0aa84511e"
-sha256_texto: "e70e13faca10e52c54b2f41d03e5dd4948cf734bebffba8cd100dc242506bb22"
+sha256_texto: "887148f0c75de68a12f7b110d85d554ed63a59fe62dec7d82a19b3dc921518db"
 baixado_em: "2026-10-15"
 ---
 
@@ -299,7 +299,7 @@ Emenda 017)
 
 **Art. 7º** - É vedado ao Município:
 
-I. Estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar- lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público; II. Recusar fé aos documentos públicos; III. Criar distinções ou preferências entre brasileiros.
+I. Estabelecer cultos religiosos ou igrejas, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público; II. Recusar fé aos documentos públicos; III. Criar distinções ou preferências entre brasileiros.
 
 ##### SEÇÃO III DOS BENS PÚBLICOS
 
@@ -317,7 +317,7 @@ Parágrafo Único - Dispensa-se qualquer procedimento licitatório em caso de pe
 
 **Art. 13** - Os bens patrimoniais do Município deverão ser classificados: I. Pela sua natureza; II. Em relação a cada serviço.
 
-Parágrafo Único - Far-se-á, anualmente, a conferência da escrituração patrimonial com os bens existentes, e, na prestação de contas de cada exercício, incluir- se-á o inventário de todos os bens municipais.
+Parágrafo Único - Far-se-á, anualmente, a conferência da escrituração patrimonial com os bens existentes, e, na prestação de contas de cada exercício, incluir-se-á o inventário de todos os bens municipais.
 
 **Art. 14** - A alienação de bens municipais, subordinada à existência de interesse público devidamente justificada, será sempre precedido de avaliação e obedecerá às seguintes normas: I. Quando imóveis, dependerá de autorização legislativa e concorrência pública; II. Quando móveis, dependerá apenas de concorrência pública, dispensada esta nos casos de doação para fins assistenciais ou quando houver interesse público relevante, justificado pelo Executivo.
 
@@ -335,7 +335,7 @@ Parágrafo Único - Far-se-á, anualmente, a conferência da escrituração patr
 
 ##### SEÇÃO IV DA COMPETÊNCIA PRIVATIVA
 
-**Art. 17** - Compete ao Município: I. Legislar sobre assuntos de interesse local; II. Suplementar a legislação federal e estadual no que couber; III. Instituir e arrecadar os tributos de sua competência; IV. Aplicar suas rendas, prestando contas e publicando balancetes nos prazos da Lei; V. Organizar e preservar os serviços públicos de interesse local, incluindo o de transporte coletivo, que tem caráter essencial; VI. Manter, com cooperação técnica e financeira programas de educação pré- escolar e de ensino fundamental; VII. Prestar, com cooperação técnica e financeira serviço de atendimento à saúde da população; VIII. Promover, no que couber, adequado ordenamento territorial mediante planejamento e controle de uso, do parcelamento e da ocupação do solo urbano; IX. Promover a proteção do patrimônio histórico-cultural, observadas a legislação e a ação fiscalizadora estadual e federal; X. Elaborar e executar a política de desenvolvimento urbano com o objetivo de ordenar as funções sociais das áreas habitadas do Município e garantir o bem-estar de seus habitantes; XI. Elaborar e executar o plano diretor como instrumento básico da política de desenvolvimento e de expansão urbana; XII. Exigir do proprietário do solo urbano não edificado, subutilizado, ou não utilizado, que promova seu adequado aproveitamento, na forma do plano diretor, sob pena, sucessivamente, de parcelamento ou edificação compulsória, imposto progressivo no tempo sobre a propriedade e desapropriação, assegurado o valor de indenização e os juros legais; XIII. Constituir a Guarda Municipal para a proteção dos seus bens, serviços e instalações, conforme dispuser a Lei;
+**Art. 17** - Compete ao Município: I. Legislar sobre assuntos de interesse local; II. Suplementar a legislação federal e estadual no que couber; III. Instituir e arrecadar os tributos de sua competência; IV. Aplicar suas rendas, prestando contas e publicando balancetes nos prazos da Lei; V. Organizar e preservar os serviços públicos de interesse local, incluindo o de transporte coletivo, que tem caráter essencial; VI. Manter, com cooperação técnica e financeira programas de educação pré-escolar e de ensino fundamental; VII. Prestar, com cooperação técnica e financeira serviço de atendimento à saúde da população; VIII. Promover, no que couber, adequado ordenamento territorial mediante planejamento e controle de uso, do parcelamento e da ocupação do solo urbano; IX. Promover a proteção do patrimônio histórico-cultural, observadas a legislação e a ação fiscalizadora estadual e federal; X. Elaborar e executar a política de desenvolvimento urbano com o objetivo de ordenar as funções sociais das áreas habitadas do Município e garantir o bem-estar de seus habitantes; XI. Elaborar e executar o plano diretor como instrumento básico da política de desenvolvimento e de expansão urbana; XII. Exigir do proprietário do solo urbano não edificado, subutilizado, ou não utilizado, que promova seu adequado aproveitamento, na forma do plano diretor, sob pena, sucessivamente, de parcelamento ou edificação compulsória, imposto progressivo no tempo sobre a propriedade e desapropriação, assegurado o valor de indenização e os juros legais; XIII. Constituir a Guarda Municipal para a proteção dos seus bens, serviços e instalações, conforme dispuser a Lei;
 
 XIV. Planejar e promover a Defesa Civil permanente contra as calamidades públicas; XV. Legislar sobre a licitação e contratação em todas as modalidades, para a administração pública municipal, respeitadas as normas gerais da legislação federal.
 
@@ -969,7 +969,7 @@ II. Política tarifária a permitir a revisão periódica das tarifas sempre que
 
 **Art. 102** - O Município só poderá adquirir medicamentos e soros imunológicos produzidos pela rede privada, quando a rede pública não estiver capacitada a fornecê-los.
 
-**Art. 103** - O Poder Público, mediante ação conjunta de suas áreas, de Educação e Saúde, garantirá aos alunos da rede pública de ensino acompanhamento médico- odontológico.
+**Art. 103** - O Poder Público, mediante ação conjunta de suas áreas, de Educação e Saúde, garantirá aos alunos da rede pública de ensino acompanhamento médico-odontológico.
 
 **Art. 104** - As empresas privadas prestadoras de serviços de assistência médica, administradoras de planos de saúde, deverão ressarcir o Município das despesas
 
@@ -1043,7 +1043,7 @@ caixa escolar e o nível pedagógico da escola, segundo normas dos Conselhos Est
 
 **§ 4º** - Fica garantida a instalação de creches e escolas oficiais sempre que venham a ser concedidas licenças para construção de conjuntos habitacionais.
 
-**§ 5º** - Ao educando portador de deficiência, mental ou sensorial, assegura- se o direito de matrícula na escola pública mais próxima de sua residência.
+**§ 5º** - Ao educando portador de deficiência, mental ou sensorial, assegura-se o direito de matrícula na escola pública mais próxima de sua residência.
 
 **Art. 120** - O ensino é livre à iniciativa privada, atendidas as condições exigidas e estabelecidas no art. 309 da Constituição Federal.
 
@@ -1091,7 +1091,7 @@ Parágrafo Único - A composição da metade do Conselho a que se refere este ar
 
 **§ 1º** - O remanejamento e a criação de escolas pólos, bem como de complexos escolares serão admitidos conforme disposições legais específicas.
 
-**§ 2º** - Na rede municipal de ensino, nas escolas do 2º segmento do 1º grau far- se-á obrigatória a inclusão de atividade de iniciação e práticas profissionais nas oficinas objetivando promover o respeito dos valores e do primado do trabalho tendo em vista as características sócio-econômicas e culturais, e a carga curricular oficial.
+**§ 2º** - Na rede municipal de ensino, nas escolas do 2º segmento do 1º grau far-se-á obrigatória a inclusão de atividade de iniciação e práticas profissionais nas oficinas objetivando promover o respeito dos valores e do primado do trabalho tendo em vista as características sócio-econômicas e culturais, e a carga curricular oficial.
 
 **Art. 128** - O membro do magistério público municipal não poderá ser afastado do exercício de regência de turma, salvo para ocupar cargo ou função de diretoria ou chefia onde seja absolutamente indispensável
 
@@ -1121,7 +1121,7 @@ Parágrafo Único - A Lei disporá sobre a composição do Conselho Municipal de
 
 **Art. 135** - O Poder Público promoverá e incentivará a pesquisa e capacidade científica e tecnológica, bem como a difusão do conhecimento visando ao progresso da ciência e ao bem-estar da população.
 
-**§ 1º** - A pesquisa e a capacitação tecnológica voltar-se-ão preponderan- temente para o desenvolvimento econômico e social do Município de São João de Meriti.
+**§ 1º** - A pesquisa e a capacitação tecnológica voltar-se-ão preponderantemente para o desenvolvimento econômico e social do Município de São João de Meriti.
 
 **§ 2º** - O Poder Público, nos termos da Lei, apoiará e estimulará as empresas que invistam em pesquisa, criação de tecnologia adequada ao Município, formação de aperfeiçoamento de seus recursos humanos, que pratiquem sistemas de remuneração que assegurem ao empregado, desvinculada do salário, participação nos ganhos econômicos resultantes da produtividade de seu trabalho e relacionamento de recursos e produção de material ou equipamento especializado para pessoas de deficiência.
 
@@ -1139,7 +1139,7 @@ Parágrafo Único - A Lei disporá sobre a composição do Conselho Municipal de
 
 **Art. 139** - É dever do Município fomentar práticas desportivas, inclusive para pessoas portadoras de deficiência, como direito de cada um, observados:
 
-I. A destinação de recursos públicos à promoção prioritária do desporto educacional e, casos específicos, para a do desporto de alto rendimento; II. A autonomia das entidades desportivas, dirigentes e associações, quanto à sua organização e ao seu funcionamento; III. Tratamento diferenciado para o desporto profissional e não- profissional;
+I. A destinação de recursos públicos à promoção prioritária do desporto educacional e, casos específicos, para a do desporto de alto rendimento; II. A autonomia das entidades desportivas, dirigentes e associações, quanto à sua organização e ao seu funcionamento; III. Tratamento diferenciado para o desporto profissional e não-profissional;
 
 IV. A proteção e o incentivo a manifestações esportivas de criação nacional e olímpicas.
 

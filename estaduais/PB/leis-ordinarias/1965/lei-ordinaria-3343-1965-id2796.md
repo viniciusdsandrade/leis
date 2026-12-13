@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 ### TÍTULO I DA ESTRUYURA CAPITULO I DOS ÓRGÃOS
 
-**Art. 18** - 1 Secretaria de Educação e Cultur, sob o responsa- bilidade do Secretário de Educação e Cultura, compreende os seguintes órgãos: A - ÓRGÃOS DE ASSISSORAMENTO DIRETO DO SECRETÁRIO:
+**Art. 18** - 1 Secretaria de Educação e Cultur, sob o responsabilidade do Secretário de Educação e Cultura, compreende os seguintes órgãos: A - ÓRGÃOS DE ASSISSORAMENTO DIRETO DO SECRETÁRIO:
 
 I - Gabinete do Secretario
 
@@ -63,7 +63,7 @@ V - Setor Especial de Convenios
 
 **§ 10** - Os cargos de Chefia das Assessories de que trata éste artigo são de provimento em comissão e exercidos por pessoas de livre escolha do Secretário de Estado (Secretário de Educação e Cultura).
 
-**§ 29** - Responderá pelo expediente do Secretário, nas suas faltas ou impedimen,tos eventuais, um dos seus assessores por éle expressa- mente designado.
+**§ 29** - Responderá pelo expediente do Secretário, nas suas faltas ou impedimen,tos eventuais, um dos seus assessores por éle expressamente designado.
 
 #### CAPÍTULO II DOS ÓRGÃOS DE ASSESSORANENTO DIRETO DO GABINTE
 
@@ -81,11 +81,11 @@ IV - Serviço de Relações Públicas
 
 V - Portaria DA ROCURADORIA JURÍDICA
 
-**Art. 38** - A Procuradoria Jurídica é o orgão encarregado do assessoramento jurídico de Secretaria de Educação e Cultura, ben como do de- sempenho de tôdas as funções que lhe sejan pertinentes.
+**Art. 38** - A Procuradoria Jurídica é o orgão encarregado do assessoramento jurídico de Secretaria de Educação e Cultura, ben como do desempenho de tôdas as funções que lhe sejan pertinentes.
 
-**Art. 48** - A Procuradoria Jurídica, no desempenho de suas funções e para assegurar uniformidade de pensamento e ação jurídica no Esta- do, manterá os necessários contatos com a Procuradoria Geral do Estado.
+**Art. 48** - A Procuradoria Jurídica, no desempenho de suas funções e para assegurar uniformidade de pensamento e ação jurídica no Estado, manterá os necessários contatos com a Procuradoria Geral do Estado.
 
-**Art. 58** - A Procuradoria Jurídica será integrade de: 1 - Procurador Jurídico de Assuntos da Administração Geral da Secretaria; 1 - Procurador Jurídico dos Conselhos Consultivos da Secretaria de Educação e Cultura (Conselho Estady al de Educação; Conselho Estadual de Cultura; Con selho Regional de Desportos) e do Setor de Convé- nios de âmbito nacional:
+**Art. 58** - A Procuradoria Jurídica será integrade de: 1 - Procurador Jurídico de Assuntos da Administração Geral da Secretaria; 1 - Procurador Jurídico dos Conselhos Consultivos da Secretaria de Educação e Cultura (Conselho Estady al de Educação; Conselho Estadual de Cultura; Con selho Regional de Desportos) e do Setor de Convénios de âmbito nacional:
 
 a) - Plano Nacional de Educação, com o MEC;
 
@@ -105,17 +105,17 @@ h) - Bolsas de Estudo (1EC); 1) - Genso Escolar (NEC);
 
 j) - Outros Convênios. 1 - Procurador Jurídico do Setor de Convénios de âmbito internacional:
 
-a) - de educação alinentar (JAO - Secretaria de Sa- úde e Assistência Social - Secretaria da Agricultura, Indústria e Comércio);
+a) - de educação alinentar (JAO - Secretaria de Saúde e Assistência Social - Secretaria da Agricultura, Indústria e Comércio);
 
 b) - de aperfeiçoamento de magistério (LEC-FISI- UNESCO);
 
-e) - de desonvolvimento da educação elementar de ba- se (USAID SUDENE-HEC);
+e) - de desonvolvimento da educação elementar de base (USAID SUDENE-HEC);
 
 d) - outros convênios 1 - Secretario. Art. (2 - Os Procuradores Jurídicos da SEC deverão man ter unidade de atuação na solução dos problenas de natureza jurídica do Setor E- ducecional. DO CONSELHO DEPARTALENTAL
 
 **Art. 78** - Ao Consel:o Departamental, que se constitul de todos os Diretores de Departamento, sob a presidência do Secretário de Educa ção e Cultura, compete dismitir, serre po meterio, os resultados des ne dides administrativas adotadas, oferecer sugestões e traçar planos de ação para completo exito do Ensino. ASSESSORIA DE PLANEJA ENTO E COORDENAÇÃO
 
-**Art. 82** - À Assessoria de Planejamento e Coordenação com- pete prestar assistência técnica à elaboração do Prograna Geral de Educação e Cultura e coordenar as atividades dos vários setôres em que se divide a Se cretaria de Educação e Cultura, de modo a manter unidade de objetivos e atua-
+**Art. 82** - À Assessoria de Planejamento e Coordenação compete prestar assistência técnica à elaboração do Prograna Geral de Educação e Cultura e coordenar as atividades dos vários setôres em que se divide a Se cretaria de Educação e Cultura, de modo a manter unidade de objetivos e atua-
 
 - 5 - ção.
 
@@ -131,7 +131,7 @@ II - Coordenar, controlar e executar as atividades de Adni- nistração de essoa
 
 III - Colaborar en estudos sóbre a organização e metodos de trabalhos da Secretaria.
 
-**Art. 11** - O Departamento de Adninistração Geral, que é di- rigido por un Diretor de Departamento, auxiliado por um Assessor Técnico e um Secretario, compreende:
+**Art. 11** - O Departamento de Adninistração Geral, que é dirigido por un Diretor de Departamento, auxiliado por um Assessor Técnico e um Secretario, compreende:
 
 I - Cabinete do Diretor
 
@@ -163,7 +163,7 @@ IV - Mecanografia
 
 V - Pagadoria
 
-**Art. 14** - A Divisão de Prédio e Aparelha ento Escolar, di- rigida por un Diretor de Divisão, auxiliado por um Assistente Técnico, con preende os seguintes serviços e secções, dirigidos por chefes de Serviço e de Secções:
+**Art. 14** - A Divisão de Prédio e Aparelha ento Escolar, dirigida por un Diretor de Divisão, auxiliado por um Assistente Técnico, con preende os seguintes serviços e secções, dirigidos por chefes de Serviço e de Secções:
 
 I - Serviço de Construções Escolares, com as seguin - tes secções:
 
@@ -241,13 +241,13 @@ c) - Setor de Supervisão
 
 **Art. 22** - A Divisão do Ensino Rural, Profissional e Supletivo passa a denominar-se Divisão do Ensino Rural, transferi- B Ensino Supletivo e Profissional para o Departamento dos os encargos de Educação de Base.
 
-**Art. 23** - O Serviço de Assistência Dentária Esco- lar passa à categoria de Divisão de Saúde Escolar, dirigida por un Diretor de Divisão, con os seguintes serviços:
+**Art. 23** - O Serviço de Assistência Dentária Escolar passa à categoria de Divisão de Saúde Escolar, dirigida por un Diretor de Divisão, con os seguintes serviços:
 
 I - Serviço de Assistência Dentária Escolar
 
 II - Serviço de Assistência Médico-Escolar
 
-**Art. 24** - A Divisão do Ensino Primário pelas Em - prêsas (DEFE) dirigida por un Diretor de Divisão, auxiliado por um Assistente Técnico, compete fiscalizar e adotar nedidas para a fiel execução do disposto no Íten III, do art, 168, da Constituição Fede- ral e art. 31, da lei de Diretrizes e Bemos da Educação Nacional.
+**Art. 24** - A Divisão do Ensino Primário pelas Em - prêsas (DEFE) dirigida por un Diretor de Divisão, auxiliado por um Assistente Técnico, compete fiscalizar e adotar nedidas para a fiel execução do disposto no Íten III, do art, 168, da Constituição Federal e art. 31, da lei de Diretrizes e Bemos da Educação Nacional.
 
 **Art. 25** - Integram a DEPE os seguintes serviços , dirigidos por Chefes de Serviço:
 
@@ -257,7 +257,7 @@ II - Serviço de Inspeção e Contrôle
 
 III - Serviço de Administração
 
-**Art. 26** - A Divisão de Ensino Normal fica transferi- da para o Departamento de Educação Média.
+**Art. 26** - A Divisão de Ensino Normal fica transferida para o Departamento de Educação Média.
 
 **Art. 27** - O cargo de Diretor da Divisão de Aperfeiçoa mento do Magiatério será extinto quando vagar.
 
@@ -265,7 +265,7 @@ III - Serviço de Administração
 
 **Art. 29** - Os Inspetores Técnicos do Ensino Primário , prestarão serviços na DEPE e na DAE. DO CENTRO DE ORIENTAÇÃO E PESQUISAS EDUCACIONATS
 
-**Art. 30** - O Centro de Orientação e Pesquisas Educacio nais (COPE) elevado à categoria de Departamento, será dirigido por um Di- retor de Departamento, auxiliado por um Assessor Técnico e um Secretário, tendo a seguinte estrutura:
+**Art. 30** - O Centro de Orientação e Pesquisas Educacio nais (COPE) elevado à categoria de Departamento, será dirigido por um Diretor de Departamento, auxiliado por um Assessor Técnico e um Secretário, tendo a seguinte estrutura:
 
 I - Divisão de Currículo e Supervisão
 
@@ -275,7 +275,7 @@ III - Divisão de Pesquisas e Medidas Educacionais
 
 IV - Serviços Auxiliares
 
-**Art. 31** - A Divisão de Currículo e Supervisão compre- ende :
+**Art. 31** - A Divisão de Currículo e Supervisão compreende :
 
 a) - Áreas Metodológicas
 
@@ -313,7 +313,7 @@ III - Serviço de Mecanografia
 
 a) - Curso Pedagógico ou Normal
 
-b) - Especialização en currículo e Supervisão do En- sino Primário
+b) - Especialização en currículo e Supervisão do Ensino Primário
 
 c) - Prestação de serviço en tempo integral
 
@@ -331,11 +331,11 @@ c) - Prestação de serviço en tempo integral
 
 **Art. 43** - A suplementação de vendimentos para prestação de serviço en regine de tempo integral, será incorporada definitivanente aos vencimentos para efeito de adicionais e aposentadoria.
 
-**Parágrafo único** - É obrigatória, para a concessão das van- tagens déste artigo, a prova do exercício da função, no prazo mínimo de dez (10) anos.
+**Parágrafo único** - É obrigatória, para a concessão das vantagens déste artigo, a prova do exercício da função, no prazo mínimo de dez (10) anos.
 
-**Art. 44** - O professor designado para o exercício da super- visão somente poderá ser dispensado dessa função, a pedido, ou nos casos pre
+**Art. 44** - O professor designado para o exercício da supervisão somente poderá ser dispensado dessa função, a pedido, ou nos casos pre
 
-- 12 - vistos no art. 87, da Lei n° 952, de 5 de novembro de 1953 (Estatuto dos Fun cionários Públicos Civis do Estado). RO DEPARTAMENTO DE EDUCAÇÃO DE BASE Att. 45 - O Departamento de Educação de Base, que será di- rigido por un Diretor de Departamento, auxiliado por un Assessor Técnico e un Secretário, terá a seguinte estrutura:
+- 12 - vistos no art. 87, da Lei n° 952, de 5 de novembro de 1953 (Estatuto dos Fun cionários Públicos Civis do Estado). RO DEPARTAMENTO DE EDUCAÇÃO DE BASE Att. 45 - O Departamento de Educação de Base, que será dirigido por un Diretor de Departamento, auxiliado por un Assessor Técnico e un Secretário, terá a seguinte estrutura:
 
 I - Gabinete de Diretor
 
@@ -347,9 +347,9 @@ IV - Divisão de Consolidação de Aprendizagem
 
 V - Divisão de Iniciação Profissional
 
-**Art. 46** - Compete ao Departamento de Educação de Base a e- ducação primária de adolescentes e adultos.
+**Art. 46** - Compete ao Departamento de Educação de Base a educação primária de adolescentes e adultos.
 
-**Art. 47** - A Divisão de Alfabetização de Adolescentes e A- dultos, que será dirigida por um Diretor de Divisão, tem a seguinte estrutu- ra:
+**Art. 47** - A Divisão de Alfabetização de Adolescentes e A- dultos, que será dirigida por um Diretor de Divisão, tem a seguinte estrutura:
 
 a) - Cruzada Estudantil de Recuperação Educacional • Social (CERES)
 
@@ -375,7 +375,7 @@ d) - Serviço de Supervisão
 
 **Art. 52** - Aos Serviços de Supervisão, fican subordinados os seguintes setores: - Setor de Supervisão - Setor de Avaliação e contrôle das escolas radiofôni C88 - Setor de Treinamento de Monitores
 
-**Art. 53** - A Divisão de Consolidação de Aprendizagem, diri- gida por um Diretor de Divisão, compreende os seguintes serviços, dirigi dos por Chefes de Serviços:
+**Art. 53** - A Divisão de Consolidação de Aprendizagem, dirigida por um Diretor de Divisão, compreende os seguintes serviços, dirigi dos por Chefes de Serviços:
 
 a) - Serviço de Consolidação de Aprendizagem
 
@@ -383,15 +383,15 @@ b) - Serviço de Administração
 
 **Art. 54** - A Divisão de Iniciação Profissional dirigida por
 
-- 14 - un Diretor de Divisão, auxiliedo por un Assistente Técnico, terá como objeti- vo instalar, coordenar, fazer funcionar e supervisionar cursos de iniciação profissional aos adolescentes e adultos do programa de Educação de Base.
+- 14 - un Diretor de Divisão, auxiliedo por un Assistente Técnico, terá como objetivo instalar, coordenar, fazer funcionar e supervisionar cursos de iniciação profissional aos adolescentes e adultos do programa de Educação de Base.
 
-**Art. 55** - A Divisão de Iniciação Profissional compreenderá os se- guintes serviços, dirigidos por Chefes de Serviço:
+**Art. 55** - A Divisão de Iniciação Profissional compreenderá os seguintes serviços, dirigidos por Chefes de Serviço:
 
 I - Serviço de Administração
 
 II - Serviço de Cursos de Iniciação Profissional DO DEPARTAMENTO DE EDUCAÇÃO MÉDIA
 
-**Art. 56** - O Ensino Médio será ministrado em dois ciclos, o ginasi- al e o colegial, e abrangerá, entre outros, os cursos Secundário, Técnico e de Formação de Professores para o Ensino Primário e Prè-Primário.
+**Art. 56** - O Ensino Médio será ministrado em dois ciclos, o ginasial e o colegial, e abrangerá, entre outros, os cursos Secundário, Técnico e de Formação de Professores para o Ensino Primário e Prè-Primário.
 
 **Art. 57** - O Departamento de Educação Nédia será dirigido por um Di retor de Departamento, auxiliado por um Assessor e um Secretário, tendo a se - guinte estrutura:
 
@@ -433,9 +433,9 @@ III - Comissão Estadual de Bolsas de Estudo
 
 **Art. 62** - O Serviço Experimental de TV-Rádio Educação te rá a organização e competência previstas no Convenio assinado entre o Ministerio da Educação e Cultura e o Estado da Paraíba.
 
-**Art. 63** - A Inspetoria Técnica do Ensino Médio, que será dirigida por un Inspetor Geral, é integrada por Inspetores Regionais do Ensino Médio. Paragrafo único - São atribuições da Inspetoria Técnica do Ensino Médio as mosmas das Inspetorias Federais do Ensino Médio , no âmbito estadual, e ainda, a da fiscalização da obrigatoriedade es- colar. DO DEPARTAMENTO DE EXTENSÃO CULTURAL
+**Art. 63** - A Inspetoria Técnica do Ensino Médio, que será dirigida por un Inspetor Geral, é integrada por Inspetores Regionais do Ensino Médio. Paragrafo único - São atribuições da Inspetoria Técnica do Ensino Médio as mosmas das Inspetorias Federais do Ensino Médio , no âmbito estadual, e ainda, a da fiscalização da obrigatoriedade escolar. DO DEPARTAMENTO DE EXTENSÃO CULTURAL
 
-**Art. 64** - Fica criado o Departamento de Extensão Cultu - ral, dirigido por un Diretor de Departamento, auxiliado por un Assis- tente Cultural e un Secretario, tendo a seguinte estrutura:
+**Art. 64** - Fica criado o Departamento de Extensão Cultu - ral, dirigido por un Diretor de Departamento, auxiliado por un Assistente Cultural e un Secretario, tendo a seguinte estrutura:
 
 I - Gabinete do Diretor
 
@@ -475,7 +475,7 @@ I - Secção de F1lmoteca e Arquivo
 
 II - Secção de Filmagem e Confecção de Material para auxí- 1io Áudio Visual
 
-III - Secção de Classificação Pedagógica de Filmes e Elabo- ração de apostilas
+III - Secção de Classificação Pedagógica de Filmes e Elaboração de apostilas
 
 IV - Secção Técnica. Teatre Santa Rosa
 
@@ -517,19 +517,19 @@ c) - Piano Estadie Mimpice "Governador José Américe"
 
 **Art. 72** - O Conselho Estadual de Educação, como órgão as- sessorial-deliberativo, tem funções estabelecidas na lei n° 2•847 , de 6 de junho de 1962.
 
-**Art. 73** - O Consolho Estadual de Educação é órgão norma- tivo em materia de educação, competindo-lhe:
+**Art. 73** - O Consolho Estadual de Educação é órgão normativo em materia de educação, competindo-lhe:
 
 I - Sugerir medidas para a organização e funcionamento do sistema estadual de educação
 
 II - Propôr modificação e medidas que visem à expansão e ao aperfeiçoamento do ensino
 
-III - Emitir pareceres sobre assuntos e questões de nature- za pedagógica e educativa que lhes sejam submetidas pelo Governador do Estado ou pelo Secretário de Educa ção e Cultura
+III - Emitir pareceres sobre assuntos e questões de natureza pedagógica e educativa que lhes sejam submetidas pelo Governador do Estado ou pelo Secretário de Educa ção e Cultura
 
 IV - Manter intercâmbio com o Conselho Federal de Educação
 
 V - Envidar esfôrços para melhor qualidade e elevação dos índices de produtividade
 
-VI - Exercer as demais atribuições que lhes forem conferi- das por lei, regulamento ou convênio.
+VI - Exercer as demais atribuições que lhes forem conferidas por lei, regulamento ou convênio.
 
 **Art. 74** - O Conselho Estadual de Educação está dividido em Câmaras para deliberar sôbre assuntos pertinentes ao ensino prima rio, médio e superior e se reunirá em sessão plena para decidir sô - bre matéria de carater geral.
 
@@ -537,7 +537,7 @@ VI - Exercer as demais atribuições que lhes forem conferi- das por lei, regula
 
 SECÇÃO III Conselho Estadual de Cultura
 
-**Art. 76** - O Conselho Estadual de Cultura, cono órgão asses- sorial-deliberativo, terá a estrutura e as funções definidas em Decre- to do Poder Executivo.
+**Art. 76** - O Conselho Estadual de Cultura, cono órgão asses- sorial-deliberativo, terá a estrutura e as funções definidas em Decreto do Poder Executivo.
 
 **Art. 77** - O Conselho Estadual de Cultura é órgão normativo em natéria cultural, competindo-lhe:
 
@@ -545,11 +545,11 @@ a) - Discutir e votar o Plano Estadual de Cultura, apresen tado pelo Secretário
 
 b) - Sugerir as medidas tendentes a ampliar e aperfeiçoar os serviços públicos mantidos para realização de qualg quer atividades culturais;
 
-c) - Estudar a situação das instituições de caráter priva- do, para o fim de opinar quanto às subvenções e auxí- lios que lhe devan ser concedidas pelo Govêrno Estady al;
+c) - Estudar a situação das instituições de caráter privado, para o fim de opinar quanto às subvenções e auxílios que lhe devan ser concedidas pelo Govêrno Estady al;
 
 d) - Propor o que julgar conveniente para organização dos recursos disponíveis para a consecução dos objetivos das entidados culturais ligadas à SEC;
 
-e) - Estimular a criação de Conselhos Municipais de Cultu- ra e propor a cooperação dos poderes públicos no sen tido de maior expansão das entidades culturais de ini ciativa privada, mediante a celebração de convênios.
+e) - Estimular a criação de Conselhos Municipais de Cultura e propor a cooperação dos poderes públicos no sen tido de maior expansão das entidades culturais de ini ciativa privada, mediante a celebração de convênios.
 
 **Art. 78** - O Conselho Estadual de Cultura será composto de representantes de instituições culturais e assessorado por comissões especiais.
 
@@ -559,11 +559,11 @@ TE GES
 
 **Parágrafo único** - Substituirá o Presidente, nas suas faltas e impedimentos, o Vice-Presidente, eleito pelo Conselho Estadual de Cul tura, dentre seus membros. SECÇÃO IV Conselho Regional de Desportes
 
-**Art. 80** - O Conselho Regional de Desportos manterá sua atu- al organização. SECÇÃO Y Setor Especial de Convenios
+**Art. 80** - O Conselho Regional de Desportos manterá sua atual organização. SECÇÃO Y Setor Especial de Convenios
 
-**Art. 81** - O Setor Especial de Convênios, diretamente subor- dinado ao Secretário de Educação e Cultura, será o órgão responsável pe lo planejamento, execução e contrôle dos planos resultantes de convêni- os assinados com entidades públicas ou privadas, de âmbito municipal, eg tadual, federal ou internacional.
+**Art. 81** - O Setor Especial de Convênios, diretamente subordinado ao Secretário de Educação e Cultura, será o órgão responsável pe lo planejamento, execução e contrôle dos planos resultantes de convênios assinados com entidades públicas ou privadas, de âmbito municipal, eg tadual, federal ou internacional.
 
-**Art. 82** - O Setor Especial de Convênios terá a seguinte es- trutura:
+**Art. 82** - O Setor Especial de Convênios terá a seguinte estrutura:
 
 I - Assessoria de Programação e Contrôle
 
@@ -591,11 +591,11 @@ es pers das instalar, fazer funcionar, superviaionar e coordenar as Escolas Prim
 
 **Art. 87** - Ao Assistente de Administração e ao Coordenador será atribuida una gratificação correspondente a 40% (quarenta por conto) do nível inicial da carreira de Professor Primário.
 
-**Parágrafo único** - Ao Diretor, ao Assistente de Administra- ção e aos Coordenadores, são assegurados os direitos e vantagens deg critos no artigo 43.
+**Parágrafo único** - Ao Diretor, ao Assistente de Administração e aos Coordenadores, são assegurados os direitos e vantagens deg critos no artigo 43.
 
 **Art. 88** - Ao Serviço de Teatro Escolar compete coordenar e estimular as atividades de teatro, en função pedagógica. Paragrafo único - O Serviço de Teatro Escolar compreendera os cargos: 1 - Coordenador Geral 1 - Assistente Técnico de Coordenadoria Geral 1 - Auxiliar Técnico de Cenografia 1 - Auxiliar Técnico de Coreografia
 
-**Art. 89** - O Serviço de Educação Complementar terá atribui- goes de intermediário entre o Departamento de Educação Primária e o Departamento de Educação Média, cabendo-lhe instalar, fazer funcio- nar, supervisionar e coordenar a extensão da escolaridade primária (58 e 68 séries).
+**Art. 89** - O Serviço de Educação Complementar terá atribuigoes de intermediário entre o Departamento de Educação Primária e o Departamento de Educação Média, cabendo-lhe instalar, fazer funcionar, supervisionar e coordenar a extensão da escolaridade primária (58 e 68 séries).
 
 **Art. 90** - Divide-se o Serviço de Educação Complementar en duas secções:
 
@@ -605,15 +605,15 @@ II - Secção de Letras
 
 **Art. 91** - Ao Serviço de Escolarização de Energéncia compete
 
-instalar, fazer funcionar, coordenar e supervisionar as escolas de fun- cionamento em regime especial, fora do calendário escolar regular.
+instalar, fazer funcionar, coordenar e supervisionar as escolas de funcionamento em regime especial, fora do calendário escolar regular.
 
-**Art. 92** - O Serviço de Escolarização de Emergência se divi- dirá em duas áreas:
+**Art. 92** - O Serviço de Escolarização de Emergência se dividirá em duas áreas:
 
 I - Escolas de gratificação vinculada
 
 II - Escolas de Expansão de Emergência
 
-**Art. 93** - 1 Divisão de Currículo e Supervisão e a Divisão de Formação e Treinamento de Professores, do COPE, e a Divisão de Adminis - tração Escolar do Departamento de Educação Primária constituirão, pelos seus Diretores, sob a coordenação geral do Secretário de Educação e Cul- tura, o Serviço de Escolarização de Emergência.
+**Art. 93** - 1 Divisão de Currículo e Supervisão e a Divisão de Formação e Treinamento de Professores, do COPE, e a Divisão de Adminis - tração Escolar do Departamento de Educação Primária constituirão, pelos seus Diretores, sob a coordenação geral do Secretário de Educação e Cultura, o Serviço de Escolarização de Emergência.
 
 **Art. 94** - Ao Serviço Social Escolar Incumbe a promoção das medidas necessárias à perfeita articulação entre a escola, a família e o meio.
 
@@ -627,25 +627,25 @@ III - Secção de Administração
 
 ### TÍTULO II DOS CARGOS E FUNÇÕES GRATIFICADAS
 
-**Art. 96** - Ficam criados os cargos isolados ( de provimento e- fetivo e de Provimento em comissão ) constantes dos Anexos I e II, que passam a fazer parte integrante desta Le1.
+**Art. 96** - Ficam criados os cargos isolados ( de provimento efetivo e de Provimento em comissão ) constantes dos Anexos I e II, que passam a fazer parte integrante desta Le1.
 
 **Art. 97** - As funções gratificadas previstas nesta lei, serão classificadas por Decreto do Poder Executivo.
 
 199 3 TITULO III CRÉDITOS DOS
 
-**Art. 98** - Para atender às despesas decorrentes da execu- ção desta lei, no presente exercício financeiro, fica autorizada a utili zação dos saldos das dotações orçamentárias específicas consignadas à Se cretaria de Educação e Cultura e dos recursos financeiros previstos em convênios, ben como a abertura de créditos especiais, até a quantia de $ 82.000.000 ( oitenta e dois milhões de cruzeiros ).
+**Art. 98** - Para atender às despesas decorrentes da execução desta lei, no presente exercício financeiro, fica autorizada a utili zação dos saldos das dotações orçamentárias específicas consignadas à Se cretaria de Educação e Cultura e dos recursos financeiros previstos em convênios, ben como a abertura de créditos especiais, até a quantia de $ 82.000.000 ( oitenta e dois milhões de cruzeiros ).
 
 TÍTULO AV DISPOSIÇÕES GERAIS
 
-**Art. 99** - Poderão ser agrupadas ou desdobradas, por De - creto Executivo, segundo o requeiram as necessidades do serviço, as di- visões dos departamentos instituidos na presente Lei.
+**Art. 99** - Poderão ser agrupadas ou desdobradas, por De - creto Executivo, segundo o requeiram as necessidades do serviço, as divisões dos departamentos instituidos na presente Lei.
 
-**Art. 100** - A regulamentação dos órgãos competentes da Sg cretaria de Educação e Cultura será baixada no prazo de noventa (90) di- as seguintes ao da publicação desta Lei.
+**Art. 100** - A regulamentação dos órgãos competentes da Sg cretaria de Educação e Cultura será baixada no prazo de noventa (90) dias seguintes ao da publicação desta Lei.
 
-**Art. 101** - Serão funções gratificadas as Chefias de Ser- viço e de Secção.
+**Art. 101** - Serão funções gratificadas as Chefias de Serviço e de Secção.
 
 **Art. 102** - Revogadas as disposições en contrário, a pro- sente Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, 18 de julho de 1965, 778 da Proclanação de República: HL антано поминова HND
 
-ANEXO I (IEI N° 3.343 , DE 18 DE Junho DE 1965 ) CARGOS DE DIREÇÃO Provimento Efetivo (E) ÓRGÃOS CARGOS ou em Comig Simbolos sao (C) Assessoria de Planejamento e | 1 Assessor de Pla- Coordenação . nejamento e Coor - denação C CD-1 Departamento de Administração 1 Diretor de De - Geral .. partamento CD-3 Departamento de Administração 3 Diretor de Di - Geral .. visão CD-1 Departamento de Educação 4 Diretor de Primaria .. Divisão CD-1 Centro de Orientação e Pesqui 1 Diretor de sas Educacionais . Departamento C CD-3 Centro de Orientação e Pesqui sas Educacionais .. 3 Diretor de Di - visao GD-1 Departamento de Educação de 1 Diretor de De - Base •• partamento C CD-3 Departamento de Educação de 4 Diretor de Di - Base • visão E CD-1 Departamento de Educaçao 1 Diretor de De - Media • partamento ... CD-3 Departamento de Educação 2 Diretor de Di - Média • visão E Departamento de Extensao CD-1 1 Diretor de De- Cultural . partamento C CD-3 Departamento de Extensão 1 Diretor de Di- Cultural • risão CD-1 Cinema Educativo • 1 Diretor de Di- visão E CD-1
+ANEXO I (IEI N° 3.343 , DE 18 DE Junho DE 1965 ) CARGOS DE DIREÇÃO Provimento Efetivo (E) ÓRGÃOS CARGOS ou em Comig Simbolos sao (C) Assessoria de Planejamento e | 1 Assessor de Pla- Coordenação . nejamento e Coor - denação C CD-1 Departamento de Administração 1 Diretor de De - Geral .. partamento CD-3 Departamento de Administração 3 Diretor de Di - Geral .. visão CD-1 Departamento de Educação 4 Diretor de Primaria .. Divisão CD-1 Centro de Orientação e Pesqui 1 Diretor de sas Educacionais . Departamento C CD-3 Centro de Orientação e Pesqui sas Educacionais .. 3 Diretor de Di - visao GD-1 Departamento de Educação de 1 Diretor de De - Base •• partamento C CD-3 Departamento de Educação de 4 Diretor de Di - Base • visão E CD-1 Departamento de Educaçao 1 Diretor de De - Media • partamento ... CD-3 Departamento de Educação 2 Diretor de Di - Média • visão E Departamento de Extensao CD-1 1 Diretor de De- Cultural . partamento C CD-3 Departamento de Extensão 1 Diretor de Di- Cultural • risão CD-1 Cinema Educativo • 1 Diretor de Divisão E CD-1
 
 ANEXO II • DE 18 Junho DE DE 1965) CARGOS DE OUTRA NATUREZA (ISOLADOS, DE PROVIMENTO EFETIVO OU EM COMISSÃO ) Provimento Efetivo Símbolo CARGOS (E) ou em Comissão ou (c) Nivel Frocuredoria Jurídica: 1 Procurador Juríáico.. E PJ-5 1 Procurador Jurídico .... E PJ-5 Assessorias: 5 Assessor Técnico de Departamento .... E F-30 1 Assessor Técnico da Escola Experimental E F-28 Assistência Técnica: 1l Assistente Tecnico de Divisão F-26 1 Assistente Técnico de Coordenação .... E F-26 2 Assistente Técnico de Assessorla ..... E F-26 Coordenadoria: 5 Coordenador Geral ..... E F-28 ..... ... 3 Coordenador de Divisão.............. E F-24 1 Coordenador de Supervisão............ E F-24 Inapetorias: 1 Inspetor Técnico do Ensino Médio ..... E F-23 3 Inspetor Regional do Ensino Médio .... E F-20 Delegacias: 3 Delegado: de Ensino F-30 Cargos Diversos:
 

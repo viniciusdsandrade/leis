@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 10** - O Fundo de Apoio ao Desenvolvimento Indus trial da Paraíba - FAIN, instituído pela Lei no 4.856, de 29 de j~ lho de 1986, modificada pelas Leis nos 5.019, de 07 de abril de 1988 e 5.562, de 14 de janeiro de 1992, passa a ser regido pelas disposições constantes da presente Lei.
 
-**Art. 20** - O Fundo de Apoio ao Desenvolvimento In- dustrial da Paraíba - FAIN, destina-se à concessão de estímulos financeiros para a implantação, relocalização, ampliação e revitali- zação de empreendimentos industriais e turísticos que sejam decla- rados, por seu Conselho Deliberativo, de relevante interesse para o desenvolvimento do Estado.
+**Art. 20** - O Fundo de Apoio ao Desenvolvimento Industrial da Paraíba - FAIN, destina-se à concessão de estímulos financeiros para a implantação, relocalização, ampliação e revitalização de empreendimentos industriais e turísticos que sejam declarados, por seu Conselho Deliberativo, de relevante interesse para o desenvolvimento do Estado.
 
-Parágrafo Onico - Os incentivos a que se refere es- te artigo serão concedidos com subsídios financeiros, sob a forma de aquisição de debêntures, subscrição de ações, empréstimos e prestação de garantias •.
+Parágrafo Onico - Os incentivos a que se refere este artigo serão concedidos com subsídios financeiros, sob a forma de aquisição de debêntures, subscrição de ações, empréstimos e prestação de garantias •.
 
 **Art. 30** - Os benefícios serão concedidos mediante critérios e competências definidos no Decreto que regulamentará es ta Lei.
 
@@ -59,9 +59,9 @@ VI - ou tra s fo nt es de re cu rs os de or ig em te rn a. in te rn a ou ex -
 
 • GOVERNO DO ESTADO DA PARAIBA -3-
 
-s 20 - Na liberação mensal da participaç ão dos Munici- pios no ICMS, o Estado reterá, da parcela pertencen te ao Municipio convenent e, o percentua l definido no convênio, calculado sobre o ICMS recolhido pelas empresas incentiva das, depositand o o respecti- vo valor na conta do FAIN no PARAIBAN.
+s 20 - Na liberação mensal da participaç ão dos Municipios no ICMS, o Estado reterá, da parcela pertencen te ao Municipio convenent e, o percentua l definido no convênio, calculado sobre o ICMS recolhido pelas empresas incentiva das, depositand o o respectivo valor na conta do FAIN no PARAIBAN.
 
-Art. so - O Fundo de Apoio ao Desenvolv imento Indus- trial da Paraiba - FAIN, beneficia rá exclusivam ente as empresas com foro e domicilio fiscal no Estado da Paraiba através das seguintes modalidad es:
+Art. so - O Fundo de Apoio ao Desenvolv imento Industrial da Paraiba - FAIN, beneficia rá exclusivam ente as empresas com foro e domicilio fiscal no Estado da Paraiba através das seguintes modalidad es:
 
 I - aquisição , alienação de ações e debênture s conver- siveis ou não em ações;
 
@@ -77,21 +77,21 @@ Lei serão obrigatori amente, depositad os no Banco do Estado da Parai ba, que s
 
 **§ 10** - Os valores decorrent es dos recolhime ntos de que trata o inciso I, do referido artigo, serão pagos pelas empresas be neficiári as, incluidos no total do ICMS devido, e creditado s na Con ta única, devendo ser transferid os, ato-contin uo, para a conta do FAIN, mantida no mesmo Banco.
 
-**§ 20** - Para cumprimen to do disposto no parágrafo ante- rior, a parcela destinada ao Fundo no Documen- to de Arrecadaç ão Estadual - DAR.
+**§ 20** - Para cumprimen to do disposto no parágrafo anterior, a parcela destinada ao Fundo no Documento de Arrecadaç ão Estadual - DAR.
 
 • GOVERNO DO ESTADO DA PARAIBA -4-
 
-**§ 30** - Os recursos previstos nos incisos II a IV, do mesmo artigo 40, caso não haja disposição contratual ou convenial em contrário, serão, igualmEnte, depositados na aludida conta espe- cial.
+**§ 30** - Os recursos previstos nos incisos II a IV, do mesmo artigo 40, caso não haja disposição contratual ou convenial em contrário, serão, igualmEnte, depositados na aludida conta especial.
 
-**§ 40** - No caso de extinção do Fundo de Apoio ao Desen- volvimento Industrial da Paraíba - FAIN, seu patrimônio será incor- porado à conta de capital da Companhia de Industrializa ção do Esta- do da Paraíba - CINEP.
+**§ 40** - No caso de extinção do Fundo de Apoio ao Desenvolvimento Industrial da Paraíba - FAIN, seu patrimônio será incorporado à conta de capital da Companhia de Industrializa ção do Estado da Paraíba - CINEP.
 
-**Art. 70** - As condições para empréstimos, financiamen- tos e prestação de garantias, inclusive prazo e encargos financei- ros serão definidos no instrumento regulamentad or do Fundo.
+**Art. 70** - As condições para empréstimos, financiamentos e prestação de garantias, inclusive prazo e encargos financeiros serão definidos no instrumento regulamentad or do Fundo.
 
 **Parágrafo único** - O Agente Financeiro poderá cobra·r so bre o valor de cada operação, uma taxa de administraçã o de até 1% (hum por cento) e adicionalmen te o mesmo percentual de 1% (hum por cento) para formação de reserva destinada à promoção industrial a cargo da CINEP.
 
 **Art. 80** - A liberação de recursos do Fundo de Apoio ao Desenvolvime nto Industrial da Paraíba - FAIN, em nenhuma hipótese poderá ser realizada em favor de empresas inadimplente s com a Fazen da Estadual.
 
-**Art. 90** - O Fundo de Apoio ao Desenvolvime nto Indus- trial da Paraíba - FAIN, será administrado por um Conselho Delibe- rativo de 09 (nove) membros, indicados pelas entidades a seguir re- lacionadas, nomeadas pelo Chefe do Poder Executivo.
+**Art. 90** - O Fundo de Apoio ao Desenvolvime nto Industrial da Paraíba - FAIN, será administrado por um Conselho Deliberativo de 09 (nove) membros, indicados pelas entidades a seguir relacionadas, nomeadas pelo Chefe do Poder Executivo.
 
 a) Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia;
 
@@ -129,17 +129,17 @@ Ar t. 11 - O Fu nd o se rá ad m in ist ra do pe la In du st ria liz aç ão do 
 
 til GOVER NO DO ESTADO DA PARAISA -6-
 
-**Art. 12** - Decreto do Chefe do Poder Execut ivo, a ser expedid o no prazo de 30 (trinta ) dias, a contar da data de public a- ção desta Lei, estabe lecerá as normas regulam entado ras necess árias para a sua execuç ão.
+**Art. 12** - Decreto do Chefe do Poder Execut ivo, a ser expedid o no prazo de 30 (trinta ) dias, a contar da data de public ação desta Lei, estabe lecerá as normas regulam entado ras necess árias para a sua execuç ão.
 
 **Art. 13** - Os recurso s destina dos ao FAIN serão incluí - dos na Lei Orçam entária Anual e liberad os de acordo com a sistem á- tica previs ta nesta Lei, observ adas as normas atinen tes à execuç ão financ eira e orçame ntária estadu al.
 
-Parágr afo Onico - Para o Exercí cio de 1995, fica auto- rizada a abertu ra de um crédito especi al ao orçame nto da Secret aria da Indúst ria, Comérc io, Turism o, Ciênci a e Tecnol ogia, no valor de R$ 13.090 .000,00 (treze milhõe s e novent a mil reais) , destina do ao financi amento dos projeto s aprovad os pelo Conselh o Delibe rativo do FAIN.
+Parágr afo Onico - Para o Exercí cio de 1995, fica autorizada a abertu ra de um crédito especi al ao orçame nto da Secret aria da Indúst ria, Comérc io, Turism o, Ciênci a e Tecnol ogia, no valor de R$ 13.090 .000,00 (treze milhõe s e novent a mil reais) , destina do ao financi amento dos projeto s aprovad os pelo Conselh o Delibe rativo do FAIN.
 
 **Art. 14** - Esta Lei entra em vigor na data de sua publi cação.
 
 **Art. 15** - Revoga m-se as dispos ições em contrá rio.
 
-PAL!i.CIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 23 de dezemb ro de 1994; 106Q da Proclam ação da Repúbl ica.
+PAL!i.CIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 23 de dezemb ro de 1994; 106Q da Proclam ação da Repúbl ica.
 
 ' ..,,;;\_--e.- / C!CERO DE L CEo/IL HO GOVERNADO ( José Soares Nuto Secret ário das Finanç as
 

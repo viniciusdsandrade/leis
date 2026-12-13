@@ -43,7 +43,7 @@ VIII - a parcela percebida em decorrência do exercício de cargo em comissão o
 
 IX - o abono de permanência de que tratam o § 19 do artigo 40 da Constituição Federal, o § 5o do artigo 2o e o § Io do artigo 3o da Emenda Constitucional n° 41, de 19 de dezembro de 2003.
 
-§ 2o A contribuição previdenciária incidirá sobres os benefícios de salário-maternidade e auxílio- doença.
+§ 2o A contribuição previdenciária incidirá sobres os benefícios de salário-maternidade e auxílio-doença.
 
 **Art. 3o** Os servidores inativos e os pensionistas do Estado, incluídos suas autarquias e fundações, os militares da reserva ou reformados, os Magistrados, os Membros do Ministério Público e os Conselheiros do Tribunal de Contas, em gozo de benefícios na data da publicação da Emenda Constitucional n° 41, de 19 de dezembro de 2003, bem como os alcançados pelo disposto no seu artigo 3o, contribuirão para o custeio do regime de que trata o artigo 40 da Constituição Federal com percentual igual ao estabelecido para os servidores titulares de cargos efetivos na ativa, que incidirá apenas sobre a parcela dos proventos de aposentadorias e das pensões que supere o limite máximo estabelecido pelo Regime Geral de Previdência Social - RGPS, de que trata o artigo 201 da Constituição Federal.
 

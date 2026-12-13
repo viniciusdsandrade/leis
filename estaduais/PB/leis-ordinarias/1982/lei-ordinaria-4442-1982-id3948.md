@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.442 de 19 82 , de 1º de dezembro ALTERA DISPOSITIVOS DA LEI N° 4.125/79 - SISTEMA TRIBUTARIO ESTA- DUAL - E DÁ OUTRAS PROVIDÊNCIAS.
+LEI N.° 4.442 de 19 82 , de 1º de dezembro ALTERA DISPOSITIVOS DA LEI N° 4.125/79 - SISTEMA TRIBUTARIO ESTADUAL - E DÁ OUTRAS PROVIDÊNCIAS.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** - Os artigos 54 e 59, da Lei n° 4.125, de 27 de dezembro de 1979 (Sistema Tributário Estadual), passam a vigorar com as seguintes alterações: "'Art. 54 - ....... Parágrafo Onico - Do produto do imposto arrecadado na forma desta lei, 50% (cinquenta por cento) constituirão receita do muni cípio onde se localizar o imóvel objeto do contrato sobre o qual incide o tributo.
 
-**Art. 59** - ........ 1 - 0,5% (meio por cento) nas transmissões compreendi das no Sistema Financeiro da Habitação a que se refere a legislação fe- deral;
+**Art. 59** - ........ 1 - 0,5% (meio por cento) nas transmissões compreendi das no Sistema Financeiro da Habitação a que se refere a legislação federal;
 
 II - 28 (dois por cento), nas transmissões a título oneroso; e II1 - 48 (quatro por cento), nas transmissões a, título gratuitoỊồ.
 

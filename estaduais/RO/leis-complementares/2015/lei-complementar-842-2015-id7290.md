@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N. 842, DE 27 DE NOVEMBRO DE 2015. Institui o Fundo Estadual de Combate e Erradicação da Pobreza de Rondônia - FECOEP/RO, conforme disposto no artigo 82, do Ato das Disposições Consti- tucionais Transitórias - ADCT, da Constituição Fede- ral, e dá outras providências.
+LEI COMPLEMENTAR N. 842, DE 27 DE NOVEMBRO DE 2015. Institui o Fundo Estadual de Combate e Erradicação da Pobreza de Rondônia - FECOEP/RO, conforme disposto no artigo 82, do Ato das Disposições Constitucionais Transitórias - ADCT, da Constituição Federal, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 2°.** Constituem receitas do FECOEP/RO:
 
-I - o produto da arrecadação do adicional de 2% (dois por cento) sobre a alíquota do ICMS incidente sobre as operações internas e de importação, realizadas com os produtos, sujeitos ou não ao regime de subs- tituição tributária, relacionados no artigo 27-A da Lei n. 688, de 27 de dezembro de 1996, nos termos do
+I - o produto da arrecadação do adicional de 2% (dois por cento) sobre a alíquota do ICMS incidente sobre as operações internas e de importação, realizadas com os produtos, sujeitos ou não ao regime de substituição tributária, relacionados no artigo 27-A da Lei n. 688, de 27 de dezembro de 1996, nos termos do
 
 art. 82, § 1º, do Ato das Disposições Constitucionais Transitórias - ADCT da Constituição Federal;
 
@@ -35,7 +35,7 @@ IV - outras receitas que lhe venham a ser destinadas.
 
 **§1°.** Os recursos do FECOEP/RO deverão ser aplicados em:
 
-a) segurança alimentar e nutricional, através de aquisição de cestas básicas e apoio às cadeias pro- dutivas tais como as da apicultura, fruticultura, caprino e ovinocultura, pecuária de leite, agroindústria, floricultura, cafeicultura, avicultura e piscicultura;
+a) segurança alimentar e nutricional, através de aquisição de cestas básicas e apoio às cadeias produtivas tais como as da apicultura, fruticultura, caprino e ovinocultura, pecuária de leite, agroindústria, floricultura, cafeicultura, avicultura e piscicultura;
 
 b) segurança educacional, através de programas de alfabetização;
 
@@ -43,15 +43,15 @@ c) programas de atenção à saúde e defesa sanitária; e,
 
 d) ações, projetos ou programas de combate à pobreza definidos no Plano Plurianual do Estado;
 
-**§ 2º.** Os recursos do FECOEP/RO não poderão ser objeto de remanejamento, transposição ou trans- ferência de finalidade diversa daquela prevista nesta Lei, sendo vedada, inclusive, a utilização dos menci- onados recursos para remuneração de pessoal e encargos sociais.
+**§ 2º.** Os recursos do FECOEP/RO não poderão ser objeto de remanejamento, transposição ou transferência de finalidade diversa daquela prevista nesta Lei, sendo vedada, inclusive, a utilização dos mencionados recursos para remuneração de pessoal e encargos sociais.
 
 **§ 3º.** Não se aplica sobre o adicional do ICMS de que trata este artigo o disposto nos artigos 158, IV, e 167, IV, da Constituição Federal, bem como qualquer desvinculação orçamentária, conforme previsto no
 
 § 1°, do artigo 82, combinado com o § 1°, do artigo 80, ambos do ADCT da Constituição Federal.
 
-**§ 4º.** O recolhimento do imposto com o adicional a que se refere o inciso I, do caput, deste artigo deve ser efetuado em conta especifica e baseado em procedimentos definidos em Decreto do Poder Exe- cutivo.
+**§ 4º.** O recolhimento do imposto com o adicional a que se refere o inciso I, do caput, deste artigo deve ser efetuado em conta especifica e baseado em procedimentos definidos em Decreto do Poder Executivo.
 
-**§ 5º.** A parcela adicional do ICMS a que se refere o inciso I, do caput, deste artigo não pode ser uti- lizada nem considerada para efeito do cálculo de quaisquer benefícios ou incentivos fiscais, nas hipóteses previstas em decreto do Poder Executivo.
+**§ 5º.** A parcela adicional do ICMS a que se refere o inciso I, do caput, deste artigo não pode ser utilizada nem considerada para efeito do cálculo de quaisquer benefícios ou incentivos fiscais, nas hipóteses previstas em decreto do Poder Executivo.
 
 **§ 6º.** Deverá ser constituída fonte específica de recursos para a respectiva identificação nas ações, projetos ou programas contemplados pelos recursos do FECOEP/RO.
 
@@ -83,18 +83,18 @@ VII - 01 (um) representante da sociedade civil indicado pelo Governador do Estad
 
 I - deliberar sobre seu regimento interno;
 
-II - propor e deliberar sobre as propostas de programas e ações suplementares de nutrição, educa- ção, saúde e outros programas de relevante interesse social voltados para melhoria da qualidade de vida;
+II - propor e deliberar sobre as propostas de programas e ações suplementares de nutrição, educação, saúde e outros programas de relevante interesse social voltados para melhoria da qualidade de vida;
 
 III - aprovar o Plano Anual de Aplicação dos recursos do Fundo; e,
 
 IV - acompanhar e avaliar a execução dos programas do Fundo.
 
-**Art. 5°.** Fica o Poder Executivo autorizado a criar unidade orçamentária, programas, projetos, ativi- dades, operações especiais e elementos de despesas para o funcionamento do FECOEP/RO, vinculados à Secretaria de Estado da Assistência e do Desenvolvimento Social.
+**Art. 5°.** Fica o Poder Executivo autorizado a criar unidade orçamentária, programas, projetos, atividades, operações especiais e elementos de despesas para o funcionamento do FECOEP/RO, vinculados à Secretaria de Estado da Assistência e do Desenvolvimento Social.
 
-**Art. 6º.** Fica a Secretaria de Estado da Assistência e do Desenvolvimento Social, autorizada a dis- ponibilizar servidores do seu quadro para responderem pela Contabilidade, Assessoria Jurídica, Fiscaliza- ção, Convênios, Controle Interno e pelos demais setores que se verificam necessários à efetivação das ações do FECOEP/RO.
+**Art. 6º.** Fica a Secretaria de Estado da Assistência e do Desenvolvimento Social, autorizada a disponibilizar servidores do seu quadro para responderem pela Contabilidade, Assessoria Jurídica, Fiscalização, Convênios, Controle Interno e pelos demais setores que se verificam necessários à efetivação das ações do FECOEP/RO.
 
-**Art. 7°.** Em decorrência do disposto no art. 2°, I, desta Lei Complementar, a alíquota do ICMS inci- dente nas operações internas e de importação, com os produtos relacionados no artigo 27-A, da Lei n. 688, de 27 de dezembro de 1996, passa a vigorar acrescida do percentual de 2% (dois por cento).
+**Art. 7°.** Em decorrência do disposto no art. 2°, I, desta Lei Complementar, a alíquota do ICMS incidente nas operações internas e de importação, com os produtos relacionados no artigo 27-A, da Lei n. 688, de 27 de dezembro de 1996, passa a vigorar acrescida do percentual de 2% (dois por cento).
 
-**Art. 8°.** Decreto do Poder Executivo deve regulamentar esta Lei Complementar, definindo os proce- dimentos a ser observados pelos contribuintes do ICMS e pelo gestor do FECOEP/RO, bem como na composição do Conselho de que trata o art. 3° desta Lei.
+**Art. 8°.** Decreto do Poder Executivo deve regulamentar esta Lei Complementar, definindo os procedimentos a ser observados pelos contribuintes do ICMS e pelo gestor do FECOEP/RO, bem como na composição do Conselho de que trata o art. 3° desta Lei.
 
 **Art. 9°.** Esta Lei Complementar entra em vigor na data de sua publicação, produzindo seus efeitos a partir do prazo de 90 (noventa dias). Palácio do Governo do Estado de Rondônia, em 27 de novembro de 2015, 128° da República. Dure CONFÚCIO AIRES MOURA Governador

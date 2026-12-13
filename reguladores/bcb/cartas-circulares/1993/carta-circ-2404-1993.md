@@ -20,11 +20,11 @@ CARTA-CIRCULAR N. 002404
 
 As Instituicoes Financeiras Participantes do Servico de Compensacao de Cheques e Outros Papeis.
 
-Divulga alteracao no valor-limite dos cheques trocados nas sessoes especifi- cas.
+Divulga alteracao no valor-limite dos cheques trocados nas sessoes especificas.
 
 Tendo em conta as disposicoes contidas no artigo 6. da Circular n. 1.954, de 10.05.91, e no paragrafo unico do artigo 2. da Carta-Circular n. 2.172, de 22.05.91, comunicamos que:
 
-**Art. 1..** Fica alterado o valor-limite dos che- ques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis para CR! 8.999,99 (oito mil, novecentos e no- venta e nove cruzeiros reais e noventa e nove centavos), que passara a vigorar a partir de data a ser fixada pelo Executante.
+**Art. 1..** Fica alterado o valor-limite dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis para CR! 8.999,99 (oito mil, novecentos e noventa e nove cruzeiros reais e noventa e nove centavos), que passara a vigorar a partir de data a ser fixada pelo Executante.
 
 **Art. 2..** As faixas constantes da transacao PESP550 do SISBACEN serao ajustadas, a partir da data-base de 13.09.93, para os seguintes valores em CR!:
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.540 dz 8 de Novembro de 19 61 Autoriza a construção de Grupo Esco- lar•
+LEI N. 2.540 dz 8 de Novembro de 19 61 Autoriza a construção de Grupo Escolar•
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Govêrno do Estado autorizado a cons - truir um Grupo Escolar no lugar Riacho da Serra, do município de Santa Luzia.
 

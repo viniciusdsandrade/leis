@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002784
 
-Divulga relacao das institui- coes financeiras pertencentes aos grupos "A" e "B", para fins do recolhimento compulsorio e do encaixe obrigatorio sobre recursos a vista.
+Divulga relacao das instituicoes financeiras pertencentes aos grupos "A" e "B", para fins do recolhimento compulsorio e do encaixe obrigatorio sobre recursos a vista.
 
 Divulgamos, em anexo, as relacoes discriminando a com- posicao de cada grupo, conforme estabelecido no paragrafo unico do artigo 3. da Circular nr. 2.700, de 28.06.96.
 

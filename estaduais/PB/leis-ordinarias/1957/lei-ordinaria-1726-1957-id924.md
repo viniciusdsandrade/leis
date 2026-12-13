@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 AU N LU 2Д ТАД 15/5 10>7 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.726 de 17 de Ma1o de 19 57 Autoriza o Governo de Es- tado a conceder auxilio.
+LEI N. 1.726 de 17 de Ma1o de 19 57 Autoriza o Governo de Estado a conceder auxilio.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • ou sanciono a seguinte Lei;
 
@@ -25,4 +25,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2°** - Fica e Chefe do Executivo autorizad • a abrir à Secretaria de Viação e Obras Públicas o crédito espe elal de $ 100.000,00 (cen n11 cruzeiros), no corrente exerci- cle, para atender ao pagamento de auxílio constante do artige anterior.
 
-**Art. 39** - Esta Lei entrará em rigor na data de sua publicação, revogadas as disposições em contrário. Palácio de Govêrno do Estado da Paraíba, en Jo- ão Pessoa, 17 de Maio de 1957, 698 da Proclamação da República.
+**Art. 39** - Esta Lei entrará em rigor na data de sua publicação, revogadas as disposições em contrário. Palácio de Govêrno do Estado da Paraíba, en João Pessoa, 17 de Maio de 1957, 698 da Proclamação da República.

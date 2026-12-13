@@ -21,6 +21,6 @@ O Presidente da Assembléia faz saber que o Poder Legiala- tivo do Estado decret
 
 **Art. 20** - É c Governador do Estado autorizado a conceder uma subvenção anual de ( 24.000,00 (vinte e quatro m11 cruseiros) a referido Clube.
 
-**Art. 38** - A subvenção constante do artigo anterior, deve- rá figurar no Orçamento do Estado para os exercicios futuros.
+**Art. 38** - A subvenção constante do artigo anterior, deverá figurar no Orçamento do Estado para os exercicios futuros.
 
-**Art. 40** - Esta Lei entrara em vigor na data de sua publi- cação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, de Dezembro de 1957• Gain semana de fort PRESIDENTE • вонигікі Peduns 20 SECRETÁRIO
+**Art. 40** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, de Dezembro de 1957• Gain semana de fort PRESIDENTE • вонигікі Peduns 20 SECRETÁRIO

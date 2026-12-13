@@ -23,17 +23,17 @@ CRIA O MUNIC1PIO DE BOA VISTA E DÁ OUTRAS PROVIDENCIAS.
 
 o GOVERNADOR DO ESTADO DA PARAíI3A: Faço sober que o Poder Legislativo decreta c ell ~ :1nC\oIlO J "ieguinrc I ei:
 
-Art . 19 - Fica criado o Municipio de Boa Vista, d e smem- brado do Municíp i o de Campina Grande , tendo por sede o povoado de i- gual nome , e l evado à categoria de cidade .
+Art . 19 - Fica criado o Municipio de Boa Vista, d e smem- brado do Municíp i o de Campina Grande , tendo por sede o povoado de igual nome , e l evado à categoria de cidade .
 
-**Parágrafo único** - O Munic i pio de Boa Vista tem os se- gu i ntes limites :
+**Parágrafo único** - O Munic i pio de Boa Vista tem os segu i ntes limites :
 
-I - Ao Norte, com os ~junicipios de ' Soledade e p o ci- nhos , obedecidos os atuais limi tes do Município de Campina Grand e : 11 - A Oeste . com os Municípios de Gurjão e são João do Cariri, obedecidos os atuais lim ite s d estes com O Municipio de Cam- pina Grande ; 111 - AO Sul , com os Municípios de Cabaceiras e Bo - queirão , obedecidos os atuais limites destes com o Município de Campi - na Gr ande;
+I - Ao Norte, com os ~junicipios de ' Soledade e p o ci- nhos , obedecidos os atuais limi tes do Município de Campina Grand e : 11 - A Oeste . com os Municípios de Gurjão e são João do Cariri, obedecidos os atuais lim ite s d estes com O Municipio de Campina Grande ; 111 - AO Sul , com os Municípios de Cabaceiras e Bo - queirão , obedecidos os atuais limites destes com o Município de Campi - na Gr ande;
 
 IV - Ao Leste , com os Municípios de Campina Grande , partindo da bifurcação da Rodovia BR - 230 com a en tr ada da estrada vici nal de Olho D Água , seguindo em linha reta ati o Sitio Furninhas, dai pelo Riacho das Piabas, em linha marginal, até o encontro com O Rio Ca cimba Nova , e destes com o Rio são Ped ro, seguindo taniliém em l inha mar ginal até a Serra do Juã, no limite do Municipio de Boqueirão.
 
 Art . 29 - O Município de Boa Vis ta fica inte -
 
-Art . 39 - A instalação do Mun i c í pio dar- se - à
+Art . 39 - A instalação do Mun i c í pio dar-se - à
 
 **Art. 49** - Esta Lei entra em vigor na data de
 
@@ -41,7 +41,7 @@ Art . 39 - A instalação do Mun i c í pio dar- se - à
 
 Art . 29 - O Município de Boa Vis ta fica inte -
 
-Art . 39 - A instalação do Mun i c í pio dar- se - à
+Art . 39 - A instalação do Mun i c í pio dar-se - à
 
 **Art. 49** - Esta Lei entra em vigor na data de
 

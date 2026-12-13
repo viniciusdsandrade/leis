@@ -258,7 +258,7 @@ ALVEJANTE VIA VALE
 
 --------------------------------------
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 PRÁTICO 100
 

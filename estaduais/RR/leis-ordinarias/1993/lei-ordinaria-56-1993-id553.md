@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA, faço saber que a As sembléia Legislativa do
 
 I
 
-**Art. 12** - a pessoa nomeada para exercer cargo de confian ça na administração pública estadual direta, indireta e fundaci- onal, fará declaração pública de bens, no ato da nomeação e da exo neração. i
+**Art. 12** - a pessoa nomeada para exercer cargo de confian ça na administração pública estadual direta, indireta e fundacional, fará declaração pública de bens, no ato da nomeação e da exo neração. i
 
 **§ 12** - Aplica-se o disposto no Caput deste artigo aos seguintes servidores:
 

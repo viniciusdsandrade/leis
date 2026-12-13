@@ -21,7 +21,7 @@ LEI N.1.978 de 31 de Janeiro de 19 59 Autoriza a concesgão de auxílio e da out
 
 O Governador do Estado da Paraíba: Paço saber que o Foder Legislativo decreta e eu senciono a seguinte Lei:
 
-**Art. 1º** - Fica autorizado o Governador do Esta- do a concedor oe auxílios de C: 50.000,00 (cinquenta nil cruzeiros) e 6 20.000,00 (vinte nil crmeiros), respectivamente, às turmas concluintes, do corrente ano, do Ginásio Jalesiano "Pulre Rolim", de Cajazeiras e "Hossa Senhora do Pon Conselho", de Princesa Isa - hel.
+**Art. 1º** - Fica autorizado o Governador do Estado a concedor oe auxílios de C: 50.000,00 (cinquenta nil cruzeiros) e 6 20.000,00 (vinte nil crmeiros), respectivamente, às turmas concluintes, do corrente ano, do Ginásio Jalesiano "Pulre Rolim", de Cajazeiras e "Hossa Senhora do Pon Conselho", de Princesa Isa - hel.
 
 art. 29 - fica autorizado, ainda, o Govêrno d o Estado a abrir, pela Secretaria de Ducação e Cultura, no corrente exercício, prorrogavel para o exercício vindouro, o credito especi al destinado do cumprimento da presente Dei. iri. 3º - devoçar-se as disposições en contrá - rio. Palácio do Govêrno do Estado da Puraíba, em Jo- 2o Pessoa, 31 de Janeiro de 1959, 712 da Proclaração da Repimica. EN
 

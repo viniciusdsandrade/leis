@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.389 , de 27 de dezembro de 1965 Reconhece de utilidade pública e concede subvenção o Ins- tituto "João XXIII"' e da outras providências.
+LEI N.° 3.389 , de 27 de dezembro de 1965 Reconhece de utilidade pública e concede subvenção o Instituto "João XXIII"' e da outras providências.
 
 O GOVERNADOR DO ESTADO OA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a reconhecer de utilidade pública e subvencionar com a importância de $ 480.000 (quatrocentos e oitenta mil cruzeiros) anuais, o Instituto "João XXIII", com sede nesta ca- pital.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a reconhecer de utilidade pública e subvencionar com a importância de $ 480.000 (quatrocentos e oitenta mil cruzeiros) anuais, o Instituto "João XXIII", com sede nesta capital.
 
 **Art. 28** - Fica, igualmente, o Govêrno do Estado autorizado a abrir o crédito necessário para cumprimento desta Lei.
 

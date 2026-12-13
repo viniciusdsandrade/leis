@@ -41,7 +41,7 @@ ta e Sape per1'lanecem os mesmos limites discriminados na Leinv 1.198, de 2 de a
 
 o·, o Poder Executivo sera exarcido por um Prefeito, nomeado pelo Governador do Estado, o qual, além das atribuições defi-
 
-nidas em Lei, podcra elaborar o orçamento e expedir decretos leis ad-~erendum da Câmara Municipal. 4rt. UO - 4s eleições para Prefeito, Vice- Prefeito e Vereadore. se processarão c<:>m observância do dis - posto no art. 17, da Lei nO 321, de 8 ne janeiro de 1949. Par~grafo Único - Ser~ de sete (7) o nÚme- ro de Vereadores do Município de Rio Tinto.
+nidas em Lei, podcra elaborar o orçamento e expedir decretos leis ad-~erendum da Câmara Municipal. 4rt. UO - 4s eleições para Prefeito, Vice- Prefeito e Vereadore. se processarão c<:>m observância do dis - posto no art. 17, da Lei nO 321, de 8 ne janeiro de 1949. Par~grafo Único - Ser~ de sete (7) o nÚmero de Vereadores do Município de Rio Tinto.
 
 4rt. 50 - O atual Comissario da Vila de Rio , , Tinto tera a jurisdição policial do Municipio de Rio Tinto, d~ vendo ser nomeados os respectivos suplentes, na forma da leg~ lação em vigor. 4rt. 60 - Para ocorrer •as despesas com a execuçao da presente Lei, fiCa o Poder Executivo autor1zado a
 
@@ -49,7 +49,7 @@ abtir o credito especial ate, um milhao - de cruzeiros (I» lU ••••
 
 1.000.000,00 ).
 
-4rt. 70 - Es t a Lei en t r·ara em v i~or na ,lata de sua 1'l1bl ica ção e a inst a la c;ã o do 1.~lmic {pio ora cr iado far- se-á no segtmdo domingo se guinte , r .e vo gadas as disposições
+4rt. 70 - Es t a Lei en t r·ara em v i~or na ,lata de sua 1'l1bl ica ção e a inst a la c;ã o do 1.~lmic {pio ora cr iado far-se-á no segtmdo domingo se guinte , r .e vo gadas as disposições
 
 em contrario .
 

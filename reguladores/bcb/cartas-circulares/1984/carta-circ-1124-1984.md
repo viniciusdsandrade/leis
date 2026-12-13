@@ -88,6 +88,6 @@ e) as atividades financiadas e a aplicação do crédito devem ser obrigatoriame
 
 11 - A cooperativa de crédito rural deve observar, na condução de suas operações; as normas contidas no Manual de Crédito Rural (MCR).
 
-12 - Na prestação de assistência financeira a seus associados, a cooperativa de crédito rural pode utilizar recursos obtidos junto a instituições financeiras autorizadas a fornecer- lhe recursos para repasse.
+12 - Na prestação de assistência financeira a seus associados, a cooperativa de crédito rural pode utilizar recursos obtidos junto a instituições financeiras autorizadas a fornecer-lhe recursos para repasse.
 
 13 - A cooperativa de crédito rural deve abrir conta-gráfica vinculada a cada empréstimo, nela registrando as parcelas do crédito liberadas, os débitos de despesas e os reembolsos.

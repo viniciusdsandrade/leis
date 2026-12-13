@@ -40,7 +40,7 @@ O PRESIDENTE DO CONSELHO SUPERIOR DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E
 
 #### CAPÍTULO I - NATUREZA E FINALIDADES
 
-**Art. 3º** O IFMG, criado nos termos da Lei no 11.892, de 29 de dezembro de 2008, é uma instituição pública federal vinculada ao Ministério da Educação, com natureza jurídica de autarquia e autonomia administrativa, patrimonial, financeira, didático- pedagógica e disciplinar.
+**Art. 3º** O IFMG, criado nos termos da Lei no 11.892, de 29 de dezembro de 2008, é uma instituição pública federal vinculada ao Ministério da Educação, com natureza jurídica de autarquia e autonomia administrativa, patrimonial, financeira, didático-pedagógica e disciplinar.
 
 **§ 1º** O IFMG tem sede na Reitoria, situada na Avenida Professor Mário Werneck, no 2.590, Bairro Buritis, Belo Horizonte - MG, CEP 30575-180.
 
@@ -448,7 +448,7 @@ III - A Pró-Reitoria de Extensão, Esporte e Cultura é a unidade organizaciona
 
 IV - A Pró-Reitoria de Inovação, Pesquisa e Pós-Graduação é a unidade organizacional voltada à articulação das políticas institucionais de inovação, pesquisa e pós-graduação.
 
-V - A Pró-Reitoria de Gestão com Pessoas é a unidade organizacional voltada à articulação das políticas de gestão com pessoas, visando à capacitação, à valorização e ao desenvolvimento e qualidade de vida do corpo técnico- administrativo e docente.
+V - A Pró-Reitoria de Gestão com Pessoas é a unidade organizacional voltada à articulação das políticas de gestão com pessoas, visando à capacitação, à valorização e ao desenvolvimento e qualidade de vida do corpo técnico-administrativo e docente.
 
 1º As Pró-Reitorias atuam como instâncias de planejamento, coordenação e articulação nas diferentes dimensões da gestão institucional, contribuindo para o cumprimento da missão e o alcance dos objetivos estratégicos do IFMG, em conformidade com as políticas definidas pelo IFMG-Reitoria.
 

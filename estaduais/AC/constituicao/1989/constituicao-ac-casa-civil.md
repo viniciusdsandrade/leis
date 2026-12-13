@@ -245,7 +245,7 @@ Subchefia para Assuntos Jurídicos
 
 **XIX -** depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada;
 
-**XX -** ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam as obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, excetuando- se os casos de estado de emergência ou calamidade pública, os quais somente permitirão as exigências de qualificação técnico-econômica indispensáveis à garantia do cumprimento das obrigações;
+**XX -** ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam as obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, excetuando-se os casos de estado de emergência ou calamidade pública, os quais somente permitirão as exigências de qualificação técnico-econômica indispensáveis à garantia do cumprimento das obrigações;
 
 **XXI -** ficam obrigados a prestar, anualmente, declaração pública de bens, os Secretários de Estado, o Procurador-Geral do Estado, os Diretores de Departamentos, os Chefes de Serviços, os Presidentes, Superintendentes e Diretores de Autarquias, além dos servidores com atribuições fiscais;
 

@@ -33,7 +33,7 @@ PalácioSenador HélioCampos/RR, IQ de julho de 2024.
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 01/07/2024 as 20:28, conforme Art. 5e, Xlll, ''b'', do Decreto Ng 27.971-E/2019.
 
-W A autenticidade do documento pode ser conferida no endereço informando o có-digo verificador 13353840 e o código CRC6B261E83.
+W A autenticidade do documento pode ser conferida no endereço informando o código verificador 13353840 e o código CRC6B261E83.
 
 13101.0001465/2024.12 13478094v2
 

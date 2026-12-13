@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002669
 
-Dispoe sobre os encargos finan- ceiros aplicaveis aos financia- mentos do PRONAGRI no periodo de 01.07.96 a 31.12.96.
+Dispoe sobre os encargos financeiros aplicaveis aos financiamentos do PRONAGRI no periodo de 01.07.96 a 31.12.96.
 
-Comunicamos que as operacoes contratadas a partir de 01.09.87, com recursos do Programa Nacional de Assistencia a Agroin- dustria - PRONAGRI, ficam sujeitas, no periodo de 01.07.96 a 31.12.96, a remuneracao pela Taxa de Juros de Longo Prazo (TJLP) acrescida de taxa efetiva de juros de 7,47% a.a. (sete inteiros e quarenta e sete centesimos por cento ao ano).
+Comunicamos que as operacoes contratadas a partir de 01.09.87, com recursos do Programa Nacional de Assistencia a Agroindustria - PRONAGRI, ficam sujeitas, no periodo de 01.07.96 a 31.12.96, a remuneracao pela Taxa de Juros de Longo Prazo (TJLP) acrescida de taxa efetiva de juros de 7,47% a.a. (sete inteiros e quarenta e sete centesimos por cento ao ano).
 
-2. A remuneracao da instituicao financeira deve ser agregada a taxa de juros mencionada, observados os criterios in- dicados no item 3 do documento no 14 do MCA 16.
+2. A remuneracao da instituicao financeira deve ser agregada a taxa de juros mencionada, observados os criterios indicados no item 3 do documento no 14 do MCA 16.
 
 Brasilia, 16 de julho de 1996.
 

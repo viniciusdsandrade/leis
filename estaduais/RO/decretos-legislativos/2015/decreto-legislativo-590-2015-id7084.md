@@ -19,7 +19,7 @@ Autor Conissão Const. Justica D. O.7° 082 de 21 / 05. 12015 Assembléia Legisl
 
 DECRETO LEGISLATIVO N° 590, DE 20 DE MAIO DE 2015. Suspende a execução das Leis n° 2.386, de 28 de dezembro de 2010, e n° 2.515, de 11 de julho de 2011.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
 **Art. 1°.** Ficam suspensas, nos termos do inciso XX do artigo 29 da Constituição Estadual, a execução das Leis n° 2.386, de 28 de dezembro de 2010, e n° 2.515, de 11 de julho de 2011, por ter a norma originária sido declarada inconstitucional.
 

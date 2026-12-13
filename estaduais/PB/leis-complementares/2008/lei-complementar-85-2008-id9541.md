@@ -57,7 +57,7 @@ V - participação comunitária;
 
 VI - integração, com reciprocidade, com os demais órgãos e agentes públicos que compõem o sistema de segurança pública.
 
-**Parágrafo único.** Considera-se procedimento técnico-científico toda função de investigação da infração penal, levando- se em conta seus aspectos de autoria e materialidade, inclusive os atos de escrituração em inquérito policial ou quaisquer outros procedimentos, instrumentos e atos oficiais.
+**Parágrafo único.** Considera-se procedimento técnico-científico toda função de investigação da infração penal, levando-se em conta seus aspectos de autoria e materialidade, inclusive os atos de escrituração em inquérito policial ou quaisquer outros procedimentos, instrumentos e atos oficiais.
 
 **Art. 3°** As funções da Polícia Civil do Estado da Paraíba devem ser exercidas de acordo com os seguintes prece[:
 
@@ -679,7 +679,7 @@ II - em 03 (três) dias, quando envolver unidades sediadas em cidades contíguas
 
 **Parágrafo único.** Formalizada a remoção do policial civil, este deverá devolver todos os objetos e/ou armamento pertencente ao acervo patrimonial da unidade de origem, os quais estejam sob sua guarda.
 
-**Art. 66.** A iniciativa da proposta de remoção ex- officio, com ou sem mudança de município, caberá à chefia a que pertencer o servidor, submetida à proposição do Delegado-Geral da Polícia Civil do Estado da Paraíba.
+**Art. 66.** A iniciativa da proposta de remoção ex-officio, com ou sem mudança de município, caberá à chefia a que pertencer o servidor, submetida à proposição do Delegado-Geral da Polícia Civil do Estado da Paraíba.
 
 #### CAPÍTULO VI Dos Direitos e Vantagens
 
@@ -1011,7 +1011,7 @@ b) não havendo compatibilidade de horário, será afastado do cargo, sendo-lhe 
 
 Art. l 09. O servidor pode ausentar-se para o exterior ou para outros pontos do território nacional, sem perda da remuneração, para cumprimento de missão oficial, a critério da Administração, por prazo não superior a 4 (quatro) anos, mediante autorização do Governador do Estado.
 
-**Art. 11** O. O afastamento de servidor para atuar em organismo inte rnacional de que o Brasil participe ou com que coopere dar- se-á com perda total da remuneração.
+**Art. 11** O. O afastamento de servidor para atuar em organismo inte rnacional de que o Brasil participe ou com que coopere dar-se-á com perda total da remuneração.
 
 ##### Seção III Das Concessões
 
@@ -1259,7 +1259,7 @@ V - porte de arma, na forma da legislação;
 
 VI - 1ivre acesso a locais públicos ou particulares que necessitem de intervenção policial, na forma da legislação;
 
-VII - ingresso e trânsito livres em locais de acessibil idade pública, independentemente de prévia autorização ou de verificação de estar em serviço, uma vez que o exercício das funções policiais ocorre em tempo integral e exige dedicação exclusiva, devendo- se apurar a responsabilidade penal do eventual obstrutor da ação policial nesse caso;
+VII - ingresso e trânsito livres em locais de acessibil idade pública, independentemente de prévia autorização ou de verificação de estar em serviço, uma vez que o exercício das funções policiais ocorre em tempo integral e exige dedicação exclusiva, devendo-se apurar a responsabilidade penal do eventual obstrutor da ação policial nesse caso;
 
 VIII - ser recolhido, em razão de flagrante delito ou de decisão judic ial provisória ou definitiva, na presença de superior hierárquico, em unidade pris ional própria e especial, nos termos da legislação federal;~
 
@@ -1431,7 +1431,7 @@ A rt. 151 . J\ responsabi Iidade penal abrange as infrações penais imputadas a
 
 #### CAPÍTULO V Das Transgressões Disciplinares
 
-**Art. 156.** As transgressões disciplinares classificam- se em:
+**Art. 156.** As transgressões disciplinares classificam-se em:
 
 1 - leves;
 
@@ -2003,7 +2003,7 @@ d) realizar, com exclusividade, as correições ou procedime ntos similares de n
 
 e) rea lizar correições extraordinárias, gerais ou parciais;
 
-f) requisitar a realização de pesquisas técnico- científicas, estatísticas e exames técnicos relacionados com a atividade de polícia judiciária;
+f) requisitar a realização de pesquisas técnico-científicas, estatísticas e exames técnicos relacionados com a atividade de polícia judiciária;
 
 g) expedir licença para translado de cadáveres;
 
@@ -2263,7 +2263,7 @@ V 11 - executar o utras ativ idades correlatas.
 
 Subseção 1 Das Disposições Preliminares
 
-**Art. 239.** A Categoria de Apoio Técnico é integrada pelos cargos de Técnico em Pericia, Papiloscopista e Necrotomista, cujas atribuições estão vinculadas à fu nção instituciona l de polícia técnico- científica e de execução de tarefas de apoio operacional às áreas de criminalística, med ic ina e odo nto logia legal e de laboratório forense.
+**Art. 239.** A Categoria de Apoio Técnico é integrada pelos cargos de Técnico em Pericia, Papiloscopista e Necrotomista, cujas atribuições estão vinculadas à fu nção instituciona l de polícia técnico-científica e de execução de tarefas de apoio operacional às áreas de criminalística, med ic ina e odo nto logia legal e de laboratório forense.
 
 **§ 1º** Os integrantes das carreiras de Técnico em Perícia, Papiloscopista e Necrotomista são vinculados ao Instituto de Polícia C ientífica.
 

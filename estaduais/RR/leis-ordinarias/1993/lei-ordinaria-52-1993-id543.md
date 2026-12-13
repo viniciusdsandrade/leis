@@ -123,7 +123,7 @@ DAS DIRETRIZES PARA O ORÇAMENTO DE INVESTIGAMETOS DAS EMPRESAS ESTATAIS
 
 DAS PROPOSTAS RELATIVAS AO SERVIDOR PÚBLICO
 
-**Art. 13** - As despesas com pessoal e encargos previdenciá- rios serão fixadas observado o disposto neste artigo, respeita das as disposições do art. 235, XI, das Disposições Constitucio nais Gerais da Constituição Federal e os seguintes princípios:
+**Art. 13** - As despesas com pessoal e encargos previdenciários serão fixadas observado o disposto neste artigo, respeita das as disposições do art. 235, XI, das Disposições Constitucio nais Gerais da Constituição Federal e os seguintes princípios:
 
 I - observância da isonomia de vencimentos prevista no art. 27 de Constituição do Estado; e
 
@@ -281,7 +281,7 @@ b) despesas de capital: - Investimentos; - Inversões Financeiras; - Amortizaç�
 
 **§ 12** - A classificação a que se refere o inciso I,des te artigo, corresponde aos agrupamentos de elementos de despesa.
 
-**§ 22** - Endende-se por categoria de programação o sub- projeto e a subatividade.
+**§ 22** - Endende-se por categoria de programação o sub-projeto e a subatividade.
 
 **§ 32** - os projetos e atividades descreverão objetivos que caracterizem a ação pública esperada.
 

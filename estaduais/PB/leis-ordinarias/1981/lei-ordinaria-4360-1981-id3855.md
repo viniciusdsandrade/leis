@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Art. 1e - Fica reconhecida de Utilidade Pública a Añ0Q CIAÇÃO DE AMPARO A HATERNIDADE "TIBÚRCIO VALERIANO DE OLIVEIRA", na ci dade do Inga.
 
-**Art. 2º** - Esta Lei entrará en vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 18 de dezembro de 1981; 932 da Proclamação da República. . C (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2º** - Esta Lei entrará en vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de dezembro de 1981; 932 da Proclamação da República. . C (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DATA 50031 0/ 11082 amedes

@@ -21,11 +21,11 @@ Correlações: · Altera as Resoluções nos 8/93 e 226/97, passando os prazos p
 
 Dispõe sobre os prazos para o cumprimento das exigências relativas ao PROCONVE para os veículos importados.
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei nº 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto nº 99.274, de 06 de junho de 1990, e tendo em vista o disposto em seu Regimento Interno, e Considerando que a Lei nº 8.723, de 28 de outubro de 1993, em seu artigo 4o determi- na que “os veículos importados ficam obrigados a atender aos mesmos limites e demais exigências estabelecidos na totalidade de suas vendas no mercado nacional”; resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei nº 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto nº 99.274, de 06 de junho de 1990, e tendo em vista o disposto em seu Regimento Interno, e Considerando que a Lei nº 8.723, de 28 de outubro de 1993, em seu artigo 4o determina que “os veículos importados ficam obrigados a atender aos mesmos limites e demais exigências estabelecidos na totalidade de suas vendas no mercado nacional”; resolve:
 
 **Art. 1o** Os prazos para cumprimento das exigências relativas ao PROCONVE para os veículos importados, previstos em Resoluções do CONAMA, em especial as de nos 8, de 31 de agosto de 1993, e 226, de 20 de agosto de 1997, passam a ser os mesmos que os estabelecidos para os veículos nacionais.
 
-**Art. 2o** Esta Resolução entra em vigor na data de sua publicação, revogadas as dispo- sições em contrário.
+**Art. 2o** Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 GUSTAVO KRAUSE GONÇALVES SOBRINHO - Presidente do Conselho RAIMUNDO DEUSDARÁ FILHO - Secretário-Executivo
 

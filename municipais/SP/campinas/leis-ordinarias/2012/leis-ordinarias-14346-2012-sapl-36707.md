@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/36707"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36707/36707_texto_integral.pdf"
 sha256_fonte: "481126685beb4b980693f4afc68e53a705e1ba81ff37b17a691a99af460ba702"
-sha256_texto: "d1a7fb6b166e1eb5a15dcb267fe6b641dcf1e97ce4e38ba03b3a65c0e4d28c0b"
+sha256_texto: "9c8856145c99efa78374056a8f67ee001919a07d2957aa19dec0cd11eafda49f"
 baixado_em: "2026-10-21"
 ---
 
@@ -35,7 +35,7 @@ I - Não pode ultrapassar o limite de 30% (trinta por cento) do salário ou venc
 
 II - poderá atingir o limite de 40% (quarenta por cento) do salário ou vencimento líquido do servidor quando se tratar de financiamento habitacional; (NR)
 
-III - Ficam excluídas dos limites aludidos nos incisos anteriores as despesas contraí- das por intermédio de cartão de crédito, limitadas estas em no máximo 10% do salário ou vencimento líquido do servidor”. (NR)
+III - Ficam excluídas dos limites aludidos nos incisos anteriores as despesas contraídas por intermédio de cartão de crédito, limitadas estas em no máximo 10% do salário ou vencimento líquido do servidor”. (NR)
 
 **Art. 3º** Esta Lei entra em vigor na data de sua publicação.
 

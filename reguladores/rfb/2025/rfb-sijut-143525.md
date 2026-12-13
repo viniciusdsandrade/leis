@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143525
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143525/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143525"
-sha256_texto: "aa4bb0e7b8dfffaff0ba9430148afda1fa192caa7e6454d8628dd06c88dec80c"
+sha256_texto: "b64c12abe6935540ffee42bcf6bfd513e62af7b97b8ef5f40a0a4441528d7f35"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 57, de 26 de março de 2025
@@ -71,7 +71,7 @@ Solução de Consulta SRRF04/Disit nº 4.003, de 2023: Assunto: Contribuição p
 
 art. 1º, §§ 1º, 2º e 3º, inciso III; Lei nº 12.973, de 2014. Assunto: Contribuição para o Financiamento da Seguridade Social - Cofins APURAÇÃO CUMULATIVA E NÃO CUMULATIVA. EXCLUSÃO DA BASE DE CÁLCULO. RECEITA BRUTA. POSSIBILIDADE DE EXCLUSÃO DO ICMS-SUBSTITUIÇÃO
 
-2) É possível realizar a exclusão das bases de cálculo do PIS e da COFINS não- cumulativos considerando o valor pago das guias de recolhimento estaduais (DAEs da substituição tributária) pelas entradas para os casos específicos em que não há convênio/protocolo entre o Estado de origem e o de destino? 3) É possível realizar a exclusão das bases de cálculo do PIS e da COFINS não- cumulativos considerando o valor pago via GNRE (Guia Nacional de Recolhimento de Tributos Estaduais) pelo estabelecimento remetente em favor do Estado de destino, nos casos em que há protocolo/convênio entre o Estado de origem (em que está situado o CD) e o de destino? 4) Caso não seja possível, considerando que a Consulente está formalmente impedida de realizar o destaque do ICMS-ST nas Notas Fiscais de Saída em alguns Estados em que possui filiais, como Bahia, Paraíba, Ceará e Pernambuco, qual deve ser o procedimento adotado a fim de permitir a exclusão do valor do imposto da base de cálculo da Contribuição ao PIS e da COFINS, apurados pelo regime não- cumulativo?
+2) É possível realizar a exclusão das bases de cálculo do PIS e da COFINS não- cumulativos considerando o valor pago das guias de recolhimento estaduais (DAEs da substituição tributária) pelas entradas para os casos específicos em que não há convênio/protocolo entre o Estado de origem e o de destino? 3) É possível realizar a exclusão das bases de cálculo do PIS e da COFINS não- cumulativos considerando o valor pago via GNRE (Guia Nacional de Recolhimento de Tributos Estaduais) pelo estabelecimento remetente em favor do Estado de destino, nos casos em que há protocolo/convênio entre o Estado de origem (em que está situado o CD) e o de destino? 4) Caso não seja possível, considerando que a Consulente está formalmente impedida de realizar o destaque do ICMS-ST nas Notas Fiscais de Saída em alguns Estados em que possui filiais, como Bahia, Paraíba, Ceará e Pernambuco, qual deve ser o procedimento adotado a fim de permitir a exclusão do valor do imposto da base de cálculo da Contribuição ao PIS e da COFINS, apurados pelo regime não-cumulativo?
 
 4. Nos termos do art. 28 da Instrução Normativa RFB nº 2.058, de 9 de dezembro de 2021, foi anexado o Termo de Preparo de fl. 104, no qual consta declaração de que os requisitos
 

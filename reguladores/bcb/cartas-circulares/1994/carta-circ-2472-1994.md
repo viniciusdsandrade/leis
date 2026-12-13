@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002472
 
-Divulga o Demonstrativo do Saldo Exigi- vel - Depositos a Prazo de que trata a Circular n. 2.440, de 30.06.94.
+Divulga o Demonstrativo do Saldo Exigivel - Depositos a Prazo de que trata a Circular n. 2.440, de 30.06.94.
 
-As instituicoes financeiras discriminadas no art. 1. da Circular n. 2.440, de 30.06.94, para efeito do recolhimento com- pulsorio/encaixe obrigatorio previsto na referida Circular, deverao preencher o Demonstrativo do Saldo Exigivel - Depositos a Prazo, con- forme modelo anexo.
+As instituicoes financeiras discriminadas no art. 1. da Circular n. 2.440, de 30.06.94, para efeito do recolhimento com- pulsorio/encaixe obrigatorio previsto na referida Circular, deverao preencher o Demonstrativo do Saldo Exigivel - Depositos a Prazo, conforme modelo anexo.
 
 Brasilia, 01 de julho de 1994
 
@@ -108,38 +108,38 @@ Quadro - Identificacao da instituicao
 
 Campo 04 - Nome completo da instituicao.
 
-Campo 05 - Preencher com o numero de inscricao da instituicao no Ca- dastro Geral de Contribuintes do Ministerio da Fazenda
+Campo 05 - Preencher com o numero de inscricao da instituicao no Cadastro Geral de Contribuintes do Ministerio da Fazenda
 
 Quadro - Depositos a prazo
 
-Campo 06 - Preencher com a media dos saldos diarios dos depositos a prazo, no periodo de 27 a 30.06.94, deduzidas as respecti- vas despesas a apropriar.
+Campo 06 - Preencher com a media dos saldos diarios dos depositos a prazo, no periodo de 27 a 30.06.94, deduzidas as respectivas despesas a apropriar.
 
-Campo 07 - Preencher com os saldos diarios dos depositos a prazo re- lativos aos dias uteis do periodo de calculo, deduzidas as respectivas despesas a apropriar.
+Campo 07 - Preencher com os saldos diarios dos depositos a prazo relativos aos dias uteis do periodo de calculo, deduzidas as respectivas despesas a apropriar.
 
 Campo 08 - Preencher com a media dos saldos diarios registrados no campo 07.
 
-Campo 09 - Preencher com a diferenca entre a media registrada no cam- po 08 e a media informada no campo 06.
+Campo 09 - Preencher com a diferenca entre a media registrada no campo 08 e a media informada no campo 06.
 
 Quadro - Aceites cambiais
 
-Campo 10 - Preencher com a media dos saldos diarios dos aceites cam- biais, no periodo de 27 a 30.06.94, deduzidas as respecti- vas despesas a apropriar.
+Campo 10 - Preencher com a media dos saldos diarios dos aceites cambiais, no periodo de 27 a 30.06.94, deduzidas as respectivas despesas a apropriar.
 
-Campo 11 - Preencher com os saldos diarios dos aceites cambiais rela- tivos aos dias uteis do periodo de calculo, deduzidas as respectivas despesas a apropriar.
+Campo 11 - Preencher com os saldos diarios dos aceites cambiais relativos aos dias uteis do periodo de calculo, deduzidas as respectivas despesas a apropriar.
 
 Campo 12 - Preencher com a media dos saldos diarios registrados no campo 11.
 
-Campo 13 - Preencher com a diferenca entre a media registrada no cam- po 12 e a media informada no campo 10.
+Campo 13 - Preencher com a diferenca entre a media registrada no campo 12 e a media informada no campo 10.
 
 Quadro - Cedulas pignoraticias de debentures
 
-Campo 14 - Preencher com a media dos saldos diarios das cedulas pig- noraticias de debentures, no periodo de 27 a 30.06.94, de- duzidas as respectivas despesas a apropriar.
+Campo 14 - Preencher com a media dos saldos diarios das cedulas pig- noraticias de debentures, no periodo de 27 a 30.06.94, deduzidas as respectivas despesas a apropriar.
 
-Campo 15 - Preencher com os saldos diarios das cedulas pignoraticias de debentures relativos aos dias uteis do periodo de cal- culo, deduzidas as respectivas despesas a apropriar.
+Campo 15 - Preencher com os saldos diarios das cedulas pignoraticias de debentures relativos aos dias uteis do periodo de calculo, deduzidas as respectivas despesas a apropriar.
 
 Campo 16 - Preencher com a media dos saldos diarios registrados no campo 15.
 
-Campo 17 - Preencher com a diferenca entre a media registrada no cam- po 16 e a media informada no campo 14.
+Campo 17 - Preencher com a diferenca entre a media registrada no campo 16 e a media informada no campo 14.
 
 Quadro - Calculo da exigibilidade
 
-Campo 18 - Preencher com o valor relativo a aplicacao da aliquota de 20% (vinte por cento) sobre o somatorio dos valores regis- trados nos campos 09, 13 e 17, se positivo.
+Campo 18 - Preencher com o valor relativo a aplicacao da aliquota de 20% (vinte por cento) sobre o somatorio dos valores registrados nos campos 09, 13 e 17, se positivo.

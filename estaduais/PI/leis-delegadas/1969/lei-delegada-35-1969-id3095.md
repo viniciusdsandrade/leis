@@ -19,7 +19,7 @@ ESTADO NO PALM DELEGADA 35 de de outubro de 1969
 
 Lei n.
 
-Reorganiza o Serviço Social do Estado (SERSE) e dá outras provi- dências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições, com fundamento no que dispõem o Ato Institucio nal nº 08, de 02 de abril de 1968, a Resolução da assembléia Legislativa nº 90, de 22 de setembro de 1968, e a Lei nº 2.888, de 22 de julho de 1968, faz promulgar a seguinte Lei Delegada.
+Reorganiza o Serviço Social do Estado (SERSE) e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições, com fundamento no que dispõem o Ato Institucio nal nº 08, de 02 de abril de 1968, a Resolução da assembléia Legislativa nº 90, de 22 de setembro de 1968, e a Lei nº 2.888, de 22 de julho de 1968, faz promulgar a seguinte Lei Delegada.
 
 #### CAPÍTULO I FINALIDADES E COMPETÊNCIAS
 
@@ -45,7 +45,7 @@ VII - exercer outras competências necessárias ao cumprimen to de suas finalida
 
 Lei DELEGADA ESTADO PALA 23 de outubro de 1969 de \*
 
-Reorganiza o Serviço Social do Estado (SERSE) e dá outras provi- dências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições, com fundamento no que dispõem o Ato Institucio nal nº 08, de 02 de abril de 1968, a Resolução da Assembléia Legislativa nº 90, de 22 de setembro de 1968, e a Lei nº 2.888, de 22 de julho de 1968, faz promulgar a seguinte Lei Delegada.
+Reorganiza o Serviço Social do Estado (SERSE) e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições, com fundamento no que dispõem o Ato Institucio nal nº 08, de 02 de abril de 1968, a Resolução da Assembléia Legislativa nº 90, de 22 de setembro de 1968, e a Lei nº 2.888, de 22 de julho de 1968, faz promulgar a seguinte Lei Delegada.
 
 #### CAPÍTULO I PINALIDADES E COMPETÊNCIAS
 
@@ -73,7 +73,7 @@ VII - exercer outras competências necessárias ao cumprimen to de suas finalida
 
 Lei n.
 
-Reorganiza o Serviço Social do Estado (SERSE) e dá outras provi- dências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições, com fundamento no que dispõem o Ato Institucio nal nº 08, de 02 de abril de 1968, a Resolução da assembléia Legislativa nº 90, de 22 de setembro de 1968, e a Lei nº 2.888, de 22 de julho de 1968, faz promulgar a seguinte Lei Delegada.
+Reorganiza o Serviço Social do Estado (SERSE) e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições, com fundamento no que dispõem o Ato Institucio nal nº 08, de 02 de abril de 1968, a Resolução da assembléia Legislativa nº 90, de 22 de setembro de 1968, e a Lei nº 2.888, de 22 de julho de 1968, faz promulgar a seguinte Lei Delegada.
 
 #### CAPÍTULO I FINALIDADES E COMPETÊNCIAS
 
@@ -117,7 +117,7 @@ III - preparar e encaminhar o expediente do Presidente;
 
 IV - coordenar o fluxo de informações e as relações nú- blicas do interêsse do SERSE;
 
-V - coordenar as relações administrativas com os Pode- res do Estado.
+V - coordenar as relações administrativas com os Poderes do Estado.
 
 ##### SEÇÃO II DO SERVIÇO DE ADMINISTRAÇÃO GERAL(SAG)
 
@@ -133,11 +133,11 @@ II - Coordenação Executiva.
 
 **Art. 60** - A Assessoria Técnica compete:
 
-I - realizar ou promover a realização de estudos e le- vantamentos das necessidades e disponibilidades do Estado nos setores de assistê cia social, integração social, artesanato e mão-de-obra;
+I - realizar ou promover a realização de estudos e levantamentos das necessidades e disponibilidades do Estado nos setores de assistê cia social, integração social, artesanato e mão-de-obra;
 
 II - realizar ou promover à realização de estudos, sen articulação com a CODESE, sôbre os problemas dos grupos humanos em situação • de marginalidade social e possibilidades de sua incorporação efetiva à população e- conômicamente ativa;
 
-III - elaborar planos, programas e projetos ros setores' de assistência social, integração social, artesenato e mão-de-obra, em articula- ção com a CODESE promovendo sua revisão e avaliação;
+III - elaborar planos, programas e projetos ros setores' de assistência social, integração social, artesenato e mão-de-obra, em articulação com a CODESE promovendo sua revisão e avaliação;
 
 IV - promover a especialização e treinamento de pessoa técnico necessário is atividades do SEPSE. em articulação com a CODESEs
 
@@ -147,7 +147,7 @@ expedir normas e instruções sobre as materias de sua competência.
 
 I - coordenar e supervisionar as atividades atribuíãas aos órgãos executivos do SERSE;
 
-**Parágrafo único** - Os órgãos executores integrantes da estrutura da Coor denação serão definidos em Decreto do Poder Executivo que lhes atribuirá as com- petências definidas no art. 80 relacionadas segundo a sua área de atuação.
+**Parágrafo único** - Os órgãos executores integrantes da estrutura da Coor denação serão definidos em Decreto do Poder Executivo que lhes atribuirá as competências definidas no art. 80 relacionadas segundo a sua área de atuação.
 
 **Art. 80** - Aos órgãos executivos do SERSE compete:
 
@@ -163,7 +163,7 @@ III - Artesanato:
 
 a) reunir, classificar e divulgar irformações de interêsse do artesanato;
 
-b) pronover a aquisição e venda de produtos arte- sanais:
+b) pronover a aquisição e venda de produtos artesanais:
 
 c) assistir os artesãos técnica e financeiramente;
 
@@ -187,7 +187,7 @@ II - por um representante da Coordenação de Desenvolvi mento do Estado (CODESE
 
 III - por um representante da Legião Brasileira de Assis tência (IBA);
 
-IV - por um representante da Secretaria de Saúde, esco- lhido pelo titular da pasta dentre os que tenham exercício no Instituto de Assis tência Hospitalar (IAH);
+IV - por um representante da Secretaria de Saúde, escolhido pelo titular da pasta dentre os que tenham exercício no Instituto de Assis tência Hospitalar (IAH);
 
 V - por um representante da comunidade, escolhido pelas entidades sindicais de grau superior no Estado, vinculadas ao setor empresarial no comércio, na indústria e na agricultura;
 
@@ -211,9 +211,9 @@ II - coordenar a representação social e política do Pre sidente;
 
 III - preparar e encaminhar o expediente do Presidente;
 
-IV - coordenar o fluxo de informações e as relações pú- blicas do interêsse do SERSE;
+IV - coordenar o fluxo de informações e as relações públicas do interêsse do SERSE;
 
-V - coordenar as relações administrativas com os Pode- res do Estado.
+V - coordenar as relações administrativas com os Poderes do Estado.
 
 ##### SEÇÃO II DO SERVIÇO DE ADMINISTRAÇÃO GERAL (SAG)
 
@@ -277,7 +277,7 @@ III - Artesanato:
 
 a) reunir, classificar e divulgar informações de interêsse do artesanato;
 
-b) promover a aquisiçao e venda de produtos arte- sanais;
+b) promover a aquisiçao e venda de produtos artesanais;
 
 c) assistir os artesãos técnica e financeiramente
 
@@ -311,7 +311,7 @@ III - Artesanato:
 
 a) reunir, classificar e divulgar informações de interêsse do artesanato;
 
-b) promover a aquisiçao e venda de produtos arte- sanais;
+b) promover a aquisiçao e venda de produtos artesanais;
 
 c) assistir os artesãos técnica e financeiramente
 
@@ -335,7 +335,7 @@ II - por um representante da Coordenação de Desenvolvi mento do Estado (CODESE
 
 III - por um representante da Legião Brasileira de Assis tencia (IBA);
 
-IV - por um representante da Secretaria de Saúde, esco- lhido pelo titular da pasta dentre os que tenham exercício no Instituto de Assis tência Hospitalar (IAH);
+IV - por um representante da Secretaria de Saúde, escolhido pelo titular da pasta dentre os que tenham exercício no Instituto de Assis tência Hospitalar (IAH);
 
 V - por um representante da comunidade, escolhido pela entidades sindicais de grau superior no Estado, vinculadas ao setor empresarial no comércio, na indústria e na agricultura;
 
@@ -353,7 +353,7 @@ II - por um representante da Coordenação de Desenvolvi mento do Estado (CODESE
 
 III - por um representante da Legião Brasileira de Assis tencia (IBA);
 
-IV - por um representante da Secretaria de Saúde, esco- lhido pelo titular da pasta dentre os que tenham exercício no Instituto de Assis tência Hospitalar (IAH);
+IV - por um representante da Secretaria de Saúde, escolhido pelo titular da pasta dentre os que tenham exercício no Instituto de Assis tência Hospitalar (IAH);
 
 V - por um representante da comunidade, escolhido pela entidades sindicais de grau superior no Estado, vinculadas ao setor empresarial no comércio, na indústria e na agricultura;
 
@@ -439,11 +439,11 @@ DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 **Art. 13** - Ficam criados os cargos em comissão constantes do Anexo à presen te Lei, com os símbolos e valôres nele especificados.
 
-**Art. 14** - Ficam extintos os cargos em comissão e as funções gratificadas ' criados por Leis ou Decretos, atualmente existentes na estrutura do Serviço social do Estado (SERSE), não constantes do Anexo a que se refere o artigo anterior, e au- tomaticamente exonerados os atuais ocupantes•
+**Art. 14** - Ficam extintos os cargos em comissão e as funções gratificadas ' criados por Leis ou Decretos, atualmente existentes na estrutura do Serviço social do Estado (SERSE), não constantes do Anexo a que se refere o artigo anterior, e automaticamente exonerados os atuais ocupantes•
 
 **Art. 15** - Sem prejuízo das alterações que venham a ser regularmente efetua das, ficam automaticamente distribuídos ao Serviço Social do Estado, as ditações e os créditos orçamentários consignados no orçamento do presente exercício.
 
-**Art. 16** - A presente Lei entrarem vigor na data de sua publicação, revoga- das as disposições em contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 23 de outubro de 1969. sancionada e promulgada a presente lei na Secretaria de Govêr selada, numerada, no aos vinte e tres dias do mes de outubro do ano de 1969. AURINO FILHO NUNES SECRETÁRIO GOVÊRNO DO
+**Art. 16** - A presente Lei entrarem vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 23 de outubro de 1969. sancionada e promulgada a presente lei na Secretaria de Govêr selada, numerada, no aos vinte e tres dias do mes de outubro do ano de 1969. AURINO FILHO NUNES SECRETÁRIO GOVÊRNO DO
 
 DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
@@ -453,15 +453,15 @@ DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 **Art. 13** - Ficam criados os cargos em comissão constantes do Anexo à presen te Lei, com os símbolos e valôres nele especificados.
 
-**Art. 14** - Ficam extintos os cargos em comissão e as funções gratificadas ' criados por Leis ou Decretos, atualmente existentes na estrutura do Serviço Social do Estado (SERSE), não constantes do Anexo a que se refere o artigo anterior, e au- tomaticamente exonerados os atuais ocupantes.
+**Art. 14** - Ficam extintos os cargos em comissão e as funções gratificadas ' criados por Leis ou Decretos, atualmente existentes na estrutura do Serviço Social do Estado (SERSE), não constantes do Anexo a que se refere o artigo anterior, e automaticamente exonerados os atuais ocupantes.
 
 **Art. 15** - Sem prejuízo das alterações que venham a ser regularmente efetua das, ficam automaticamente distribuídos ao Serviço Social do Estado, as dótações e os créditos orçamentários consignados no orçamento do presente exercício.
 
-**Art. 16** - A presente Lei entratem vigor na data de sua publicação, revoga- das as disposições em contrário. PALÁCIO DO GOVARNO DO ESTADO DO PIAUÍ, em Teresina, 23 de outubro de 1969. sancionada e promulgada a presente lei na Secretaria de Govêr selada, numerada. no aos vinte e tres dias do mes de outubro do ano de 1969. FILHO NUNES AURINO GOVÊRNO SECRETÁRIO DO
+**Art. 16** - A presente Lei entratem vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVARNO DO ESTADO DO PIAUÍ, em Teresina, 23 de outubro de 1969. sancionada e promulgada a presente lei na Secretaria de Govêr selada, numerada. no aos vinte e tres dias do mes de outubro do ano de 1969. FILHO NUNES AURINO GOVÊRNO SECRETÁRIO DO
 
 Lei DELEGADA de outubro de 1969 de n. \_ 23
 
-Reorganiza o Serviço Social do Estado (SERSE) e dá outras provi- dências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições, com fundamento no que dispõem o Ato Institucio nal nº 08, de 02 de abril de 1968, a Resolução da Assembléia Legislativa nº 90, de 22 de setembro de 1968, e a Lei nº 2.888, de 22 de julho de 1968, faz promulgar a seguinte Lei Delegada.
+Reorganiza o Serviço Social do Estado (SERSE) e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições, com fundamento no que dispõem o Ato Institucio nal nº 08, de 02 de abril de 1968, a Resolução da Assembléia Legislativa nº 90, de 22 de setembro de 1968, e a Lei nº 2.888, de 22 de julho de 1968, faz promulgar a seguinte Lei Delegada.
 
 #### CAPÍTULO I FINALIDADES E COMPETÊNCIAS
 
@@ -489,7 +489,7 @@ Governador, tem a seguinte estrutura básica:
 
 Lei DELEGADA de 19 69 ESTADONO PRALM de 23 de outubro. \*
 
-Reorganiza o Serviço Social do Estado (SERSE) e dá outras provi- dências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições, com fundamento no que dispõem o Ato Instituci nal nº 08, de 02 de abril de 1968, a Resolução da Assembléia Legislativa nº 90, d 22 de setembro de 1968, e a lei nº 2.888, de 22 de julho de 1968, faz promulgar seguinte Lei Delegada.
+Reorganiza o Serviço Social do Estado (SERSE) e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições, com fundamento no que dispõem o Ato Instituci nal nº 08, de 02 de abril de 1968, a Resolução da Assembléia Legislativa nº 90, d 22 de setembro de 1968, e a lei nº 2.888, de 22 de julho de 1968, faz promulgar seguinte Lei Delegada.
 
 #### CAPÍTULO I FINALIDADES E COMPETÊNCIAS
 
@@ -515,7 +515,7 @@ VII - exercer outras competências necessárias ao cumprime to de suas finalidad
 
 Lei DELEGADA ESTADO PALA 23 de outubro de 1969 de \*
 
-Reorganiza o Serviço Social do Estado (SERSE) e dá outras provi- dências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições, com fundamento no que dispõem o Ato Institucio nal nº 08, de 02 de abril de 1968, a Resolução da Assembléia Legislativa nº 90, de 22 de setembro de 1968, e a Lei nº 2.888, de 22 de julho de 1968, faz promulgar a seguinte Lei Delegada.
+Reorganiza o Serviço Social do Estado (SERSE) e dá outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições, com fundamento no que dispõem o Ato Institucio nal nº 08, de 02 de abril de 1968, a Resolução da Assembléia Legislativa nº 90, de 22 de setembro de 1968, e a Lei nº 2.888, de 22 de julho de 1968, faz promulgar a seguinte Lei Delegada.
 
 #### CAPÍTULO I PINALIDADES E COMPETÊNCIAS
 
@@ -557,9 +557,9 @@ II - coordenar a representação social e política do Pre sidente;
 
 III - preparar e encaminhar o expediente do Presidente;
 
-IV - coordenar o fluxo de informações e as relações pú- blicas do interêsse do SERSE;
+IV - coordenar o fluxo de informações e as relações públicas do interêsse do SERSE;
 
-V - coordenar as relações administrativas com os Pode- res do Estado.
+V - coordenar as relações administrativas com os Poderes do Estado.
 
 ##### SEÇÃO II DO SERVIÇO DE ADMINISTRAÇÃO GERAL (SAG)
 
@@ -605,7 +605,7 @@ III - Artesanato:
 
 a) reunir, classificar e divulgar informações de interêsse do artesanato;
 
-b) promover a aquisiçao e venda de produtos arte- sanais;
+b) promover a aquisiçao e venda de produtos artesanais;
 
 c) assistir os artesãos técnica e financeiramente
 
@@ -629,7 +629,7 @@ II - por um representante da Coordenação de Desenvolvi mento do Estado (CODESE
 
 III - por um representante da Legião Brasileira de Assis tencia (IBA);
 
-IV - por um representante da Secretaria de Saúde, esco- lhido pelo titular da pasta dentre os que tenham exercício no Instituto de Assis tência Hospitalar (IAH);
+IV - por um representante da Secretaria de Saúde, escolhido pelo titular da pasta dentre os que tenham exercício no Instituto de Assis tência Hospitalar (IAH);
 
 V - por um representante da comunidade, escolhido pela entidades sindicais de grau superior no Estado, vinculadas ao setor empresarial no comércio, na indústria e na agricultura;
 

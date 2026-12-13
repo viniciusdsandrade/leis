@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI Nº 7.600, DE 3 DE ABRIL DE 2014.
 
-DISPÕE SOBRE A CARREIRA DOS PROFISSIONAIS DE APOIO TÉCNICO- ADMINISTRATIVO DA PROCURADORIA GERAL DO ESTADO, E DÁ OUTRAS PROVIDÊNCIAS.
+DISPÕE SOBRE A CARREIRA DOS PROFISSIONAIS DE APOIO TÉCNICO-ADMINISTRATIVO DA PROCURADORIA GERAL DO ESTADO, E DÁ OUTRAS PROVIDÊNCIAS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:
 
@@ -43,7 +43,7 @@ III – para o cargo de Agente Superior, diploma de conclusão de curso superior
 
 **Art. 7º** Os valores dos subsídios dos cargos que integram a Carreira dos Profissionais de Apoio Técnico-Administrativo da Procuradoria Geral do Estado, instituída por esta Lei, bem como a forma de progressão, serão fixados por lei específica, de iniciativa do Chefe do Poder Executivo, mediante proposta da Procuradoria Geral do Estado.
 
-**Art. 8º** O posicionamento na Carreira dos Profissionais de Apoio Técnico- Administrativo da Procuradoria Geral do Estado dos servidores em exercício na data da publicação desta Lei e lotados na Procuradoria Geral do Estado até 31 de dezembro de 2009, dar- se-á nas Classes em que se posicionam em suas Carreiras originárias, preservando-se os mesmos valores remuneratórios.
+**Art. 8º** O posicionamento na Carreira dos Profissionais de Apoio Técnico- Administrativo da Procuradoria Geral do Estado dos servidores em exercício na data da publicação desta Lei e lotados na Procuradoria Geral do Estado até 31 de dezembro de 2009, dar-se-á nas Classes em que se posicionam em suas Carreiras originárias, preservando-se os mesmos valores remuneratórios.
 
 **Art. 9º** O ingresso na Carreira dos Profissionais de Apoio Técnico-Administrativo da Procuradoria Geral do Estado dar-se-á mediante a opção irretratável do respectivo titular, a ser formalizada no prazo de 90 (noventa) dias a contar do início da vigência desta Lei, na forma do termo de opção constante do Anexo II.
 

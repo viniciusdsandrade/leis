@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta
 
 **Art. 29** - Independ entemen te do que já lhes foi assegura do no art. 19 desta Lei, aos ocupante s de cargos de provime nto em comissão é concedid o um abono de valor igual ao da gratific ação do cargo em cujo exercic io se encontre m.
 
-**Art. 39** - o benefic io constan te do art. 19 não sera conce- dido aos membros da Procura doria Geral da Assembl éia,cs quais incorpo rarão ao vencime nto do cargo o abono concedid o pela Lei n9 5.073, de 23/08/1~88.
+**Art. 39** - o benefic io constan te do art. 19 não sera concedido aos membros da Procura doria Geral da Assembl éia,cs quais incorpo rarão ao vencime nto do cargo o abono concedid o pela Lei n9 5.073, de 23/08/1~88.
 
 **Art. 49** - O abono concedid o nesta Lei não servirá para base
 
@@ -37,11 +37,11 @@ Rl&lCAJ:~) r::.10 D. OFICIAL 1 I:"\_\_ , ,·,\ DATA r-\_\_Ki:f1\_ - // / 19\_\_\
 
 de cál cul o na con ces são de qua lqu er out ra van tage m.
 
-Art . 59 - O car go de Che fe de Gab ine te da Pre sid ên- cia terá o sím bol o PL- SPL -2, nos term os da Lei n9 5. 073 , de 23 ·de ago~ to de 198 8.
+Art . 59 - O car go de Che fe de Gab ine te da Pre sid ência terá o sím bol o PL- SPL -2, nos term os da Lei n9 5. 073 , de 23 ·de ago~ to de 198 8.
 
 Art . 69 - Fic a ass egu rad a a par ida de sal ari al ent re os Gru pos Ocu pac ion ais SERVIÇOS TtC NIC OS, c-o dig o PL- GST -100 e SERVIÇ DE SAÚDE, cód igo PL- GSS -400 . OS
 
-Art . 79 - Est a Lei ent ra em vig or na dat a de sua pu- blic açã o, retr oag ind o os seu s efe ito s fin anc eiro s a 19 de nov emb ro 198 8. de
+Art . 79 - Est a Lei ent ra em vig or na dat a de sua public açã o, retr oag ind o os seu s efe ito s fin anc eiro s a 19 de nov emb ro 198 8. de
 
 Art . 89- Rev oga m-s e as dis pos içõ es em con trár io.
 

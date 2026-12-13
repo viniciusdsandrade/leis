@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 7629 ,PLO 166/
 fonte: "https://sapl.campinas.sp.leg.br/norma/22914"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1955/22914/22914_texto_integral.pdf"
 sha256_fonte: "a3cfaa9b2f98628394c5f91229895f1431aeee104c4adf2b15c9274afd766cdf"
-sha256_texto: "09ba14e20fabc0bacb31a55458eec6b7ed54c70d0cbe40e1bb740a352eebe0d2"
+sha256_texto: "39653771a908f3bac15fde88e10539d0d8f987bbb4195dfa90310e34a2fd06d8"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,6 +25,6 @@ I - Zelar, dentro do território municipal, pela fiel observância do Código Fl
 
 II - Emitir parecer sobre as questões relevantes de caráter florestal, sugerindo ao Poder Executivo medidas atinentes à proteção das florestas e matas, trabalhos e estudos de reflorestamento e, mais todas as que se relacionarem com a flora e a fauna do Município;
 
-III - Desempenhar todas as atribuições que lhe competem e venham a competir por força das leis estaduais e federais. Artigo 5º. - Os membros do Conselho criado por esta Lei, exercerão suas funções gra- tuitamente. Artigo 6º. - Esta Lei será regulamentada pelo Executivo dentro do prazo de 90 dias, a contar da data de sua publicação. Artigo 7º. - O Executivo Municipal tomará as providências que se tornarem necessárias à fiel execução da presente Lei, que entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
+III - Desempenhar todas as atribuições que lhe competem e venham a competir por força das leis estaduais e federais. Artigo 5º. - Os membros do Conselho criado por esta Lei, exercerão suas funções gratuitamente. Artigo 6º. - Esta Lei será regulamentada pelo Executivo dentro do prazo de 90 dias, a contar da data de sua publicação. Artigo 7º. - O Executivo Municipal tomará as providências que se tornarem necessárias à fiel execução da presente Lei, que entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 17 de setembro de 1955 MENDONÇA DE BARROS Prefeito Municipal Publicada no Departamento do Expediente da Prefeitura Municipal, em 17 de setembro de 1955 O Diretor ADMAR MAIA

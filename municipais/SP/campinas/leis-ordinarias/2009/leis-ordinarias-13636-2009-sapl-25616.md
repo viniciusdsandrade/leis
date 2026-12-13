@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/25616"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2009/25616/25616_texto_integral.pdf"
 sha256_fonte: "427b31610cf4d6ae388a0d7a73254238fc62df0a7c7dd59afe7de7ce0e82e436"
-sha256_texto: "71f4f0f9e159a09cd0aae28b3812ccbcb7e43f51ccb1b96d258dae4c3f31d5b6"
+sha256_texto: "c0506c348045e9ebb7c369c9c0604fb99621c67e11ef8670d6e5ae9675182f65"
 baixado_em: "2026-10-22"
 ---
 
@@ -59,7 +59,7 @@ III – para pagamento à vista, com 85% (oitenta e cinco por cento) de desconto
 
 **§ 2º** No caso de pessoas jurídicas constituídas após o dia 1º de junho de 2008, a condição prevista no §1º deste artigo referente ao ISS Digital, aplica-se desde o mês de competência da sua constituição.
 
-**§ 3º** Quando o pagamento parcelado ocorrer nos termos do inciso II deste artigo, a partir da 3ª (terceira) parcela, a liquidação deve se dar sob a forma de débito automático em conta- corrente mantida pelo contribuinte em qualquer das instituições bancárias credenciadas pela Secretaria de Finanças, exceto se o contribuinte não possuir conta corrente nessas instituições bancárias.
+**§ 3º** Quando o pagamento parcelado ocorrer nos termos do inciso II deste artigo, a partir da 3ª (terceira) parcela, a liquidação deve se dar sob a forma de débito automático em conta-corrente mantida pelo contribuinte em qualquer das instituições bancárias credenciadas pela Secretaria de Finanças, exceto se o contribuinte não possuir conta corrente nessas instituições bancárias.
 
 #### CAPÍTULO III
 

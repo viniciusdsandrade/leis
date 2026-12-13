@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 
 2400170
 
-ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO N.° 377 de 28 de dezembro de 1993. REAJUSTA OS VENCIMENTOS DOS SERVIDORES DO QUADRO DE PESSOAL DA ASSEMBLEIA LE- GISLATIVA E DA OUTRAS PROVIDÊNCIAS.
+ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO N.° 377 de 28 de dezembro de 1993. REAJUSTA OS VENCIMENTOS DOS SERVIDORES DO QUADRO DE PESSOAL DA ASSEMBLEIA LEGISLATIVA E DA OUTRAS PROVIDÊNCIAS.
 
 O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
@@ -25,15 +25,15 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 2º** - O art. 1º da Resolução 372 de 02 de julho de 1993, modificado pelo art. 3º da Resolução nº 374 de 15 de setembro de 1993, passa a ter a seguinte redação:
 
-**Art. 1º** - Aos titulares dos cargos de provimento em comissão que pertencem à estrutura dos Gabinetes da Assem- ' bléia Legislativa Estadual, de que trata o art. 1º da Lei Nº 4.549, de 12 de setembro de 1984, combinado com a Resolução' Nº 368 de 16 de dezembro de 1992, é assegurada gratificação' de Representação em valor obtido mediante aplicação dos mul- tiplicadores 1.3 (um ponto três) no mês de janeiro de 1994 , 1.6 (um ponto seis) no mês de fevereiro e 1.9 (um ponto no - ve) a partir do mês de março, não cumulativos, incidentes so bre a expressão do vencimento base atribuida ao cargo ocupa- do .
+**Art. 1º** - Aos titulares dos cargos de provimento em comissão que pertencem à estrutura dos Gabinetes da Assem- ' bléia Legislativa Estadual, de que trata o art. 1º da Lei Nº 4.549, de 12 de setembro de 1984, combinado com a Resolução' Nº 368 de 16 de dezembro de 1992, é assegurada gratificação' de Representação em valor obtido mediante aplicação dos multiplicadores 1.3 (um ponto três) no mês de janeiro de 1994 , 1.6 (um ponto seis) no mês de fevereiro e 1.9 (um ponto no - ve) a partir do mês de março, não cumulativos, incidentes so bre a expressão do vencimento base atribuida ao cargo ocupado .
 
 **Art. 3º** - O art. 4º da Resolução Nº 374 de 15 de setembro de 1993, passa a ter a seguinte redação:
 
-Art 4º - Aos cargos de provimento em comissão de Di- retor de Apoio Administrativo, Diretor de Recursos Humanos,
+Art 4º - Aos cargos de provimento em comissão de Diretor de Apoio Administrativo, Diretor de Recursos Humanos,
 
-ASSEMBLEIA LEGISLATIVA ESTADUAL Diretor de Apoio Legislativo e Diretor de Apoio Financeiro, é assegurada Gratificação de Representação em valor obtido' mediante aplicação dos multiplicadores 1.3 (um ponto três)' no mês de janeiro de 1994, 1.6 (um ponto seis) no mês de fe vereiro e 1.9 (um ponto nove) a partir do mês de março, não comulativos, incidentes sobre a expressão do vencimento ba- se atribuida ao cargo ocupado.
+ASSEMBLEIA LEGISLATIVA ESTADUAL Diretor de Apoio Legislativo e Diretor de Apoio Financeiro, é assegurada Gratificação de Representação em valor obtido' mediante aplicação dos multiplicadores 1.3 (um ponto três)' no mês de janeiro de 1994, 1.6 (um ponto seis) no mês de fe vereiro e 1.9 (um ponto nove) a partir do mês de março, não comulativos, incidentes sobre a expressão do vencimento base atribuida ao cargo ocupado.
 
-**Art. 4º** - O disposto nesta Resolução, aplica-se aos referi- dos Servidores, quando na inatividade, na forma do art. 40 §§ 4º e 5º da Constituição Federal.
+**Art. 4º** - O disposto nesta Resolução, aplica-se aos referidos Servidores, quando na inatividade, na forma do art. 40 §§ 4º e 5º da Constituição Federal.
 
 **Art. 5º** - As despesas decorrentes desta Resolução correrão' à conta de recursos próprios consignados na Lei Orçamentária.
 

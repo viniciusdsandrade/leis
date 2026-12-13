@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 22260 - PLO 80
 fonte: "https://sapl.campinas.sp.leg.br/norma/14815"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1967/14815/14815_texto_integral.pdf"
 sha256_fonte: "c72e3f0c70c6f6320adc91331063cf4676e0afb524ac47b8bd9f24f6fd4497cc"
-sha256_texto: "208a47261d53b449e3361ecb792e5969a0caffc0060390dadfdbaccfaa6107c4"
+sha256_texto: "d37eb9bdaa1e5682c46918fc15ee83dac3fe39839375565c21ede01c5a303b44"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A CAMARA MUNICIPAL DECRETA E EU PREFEITO DO MUNICÍPIO DE CAMPINAS, PROMULGO A S
 
 **Artigo 1º** - Fica o Executivo Municipal autorizado a conceder a terceiros, pessoas físicas ou jurídicas, o uso do imóvel de sua propriedade, localizado n o Bosque dos Jequitibás, para o fim de no mesmo ser explorado um restaurante.
 
-**Artigo 2º** - Para os fins previstos no artigo anterior será aberta concorrência pública, observadas as seguintes condições mínimas: 1 – o prazo da concessão é de 4 (quatro) anos, prorrogável por igual período, desde que não tenha havido denúncia por qualquer das partes; 2 – a retribuição da concessão a ser outorgada será fixada progressivamente, tornando-se como base o preço mínimo de NCr$ 500,00 (quinhentos cruzeiros novos) mensais para o primeiro ano, reajustável na mesma proporção de aumento do salário mínimo de Campinas nos anos subseqüentes, inclusive no período correspondente à prorrogação; 3 – terminado o prazo da concessão, o imóvel será restituído ao poder Concedente, no mesmo estado e condições em que foi entregue ao concessionário, independentemente de qualquer providencia judicial ou extra- judicial; 4 – Quaisquer benfeitorias introduzidas no imóvel dependerão de prévia autorização do Poder Concedente, revertendo sempre em favor deste sem direito à indenização por parte da concessionária;
+**Artigo 2º** - Para os fins previstos no artigo anterior será aberta concorrência pública, observadas as seguintes condições mínimas: 1 – o prazo da concessão é de 4 (quatro) anos, prorrogável por igual período, desde que não tenha havido denúncia por qualquer das partes; 2 – a retribuição da concessão a ser outorgada será fixada progressivamente, tornando-se como base o preço mínimo de NCr$ 500,00 (quinhentos cruzeiros novos) mensais para o primeiro ano, reajustável na mesma proporção de aumento do salário mínimo de Campinas nos anos subseqüentes, inclusive no período correspondente à prorrogação; 3 – terminado o prazo da concessão, o imóvel será restituído ao poder Concedente, no mesmo estado e condições em que foi entregue ao concessionário, independentemente de qualquer providencia judicial ou extra-judicial; 4 – Quaisquer benfeitorias introduzidas no imóvel dependerão de prévia autorização do Poder Concedente, revertendo sempre em favor deste sem direito à indenização por parte da concessionária;
 
 5 – a infração às disposições contidas nesta lei acarretará a imediata rescisão contratual incorrendo a concessionária nas penalidades a serem estabelecidas em regulamento próprio.
 

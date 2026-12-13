@@ -27,13 +27,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 28** - O Distrito ora instituido, passa a ter os seguintes limites:
 
-a) Ao Norte, partindo da foz do rio Mero, afluente do Rio Mamanguape, segue o curso desse rio até alcançar a foz do rio Ta- vares;
+a) Ao Norte, partindo da foz do rio Mero, afluente do Rio Mamanguape, segue o curso desse rio até alcançar a foz do rio Tavares;
 
 b) A Leste, com o Distrito de Barra de Mamanguape, co meçando na foz do rio Tavares segue numa tangente até atingir o povoado Tanques pertencente ao mesmo Distrito; dai prossegue pela estrada carro çavel rumo Sul até alcançar a barra do rio Miriri, no Oceano Atlântico.
 
 c) Ao Sul, partindo da barra do rio Miriri, segue rio acima até alcançar o povoado Pacaré, que fica para novo Distrito;
 
-d) A Oeste, começando no povoado Pacaré, segue pela estrada carroçavel até alcançar o lugar Tatu-Peba; deste ponto segue pe- la estrada em demanda do lugar Maria Angélica; deste local segue rumo Norte até chegar a foz do rio Tavares no rio Mamanguape.
+d) A Oeste, começando no povoado Pacaré, segue pela estrada carroçavel até alcançar o lugar Tatu-Peba; deste ponto segue pela estrada em demanda do lugar Maria Angélica; deste local segue rumo Norte até chegar a foz do rio Tavares no rio Mamanguape.
 
 1 DATA / 780 /₺ : 1:2 Salie
 

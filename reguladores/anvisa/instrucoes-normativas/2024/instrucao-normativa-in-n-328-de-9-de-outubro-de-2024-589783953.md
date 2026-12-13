@@ -29,7 +29,7 @@ A DIRETORIA COLEGIADA DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso da 
 
 #### CAPÍTULO II — ESTUDOS FARMACOCINÉTICOS
 
-**Art. 2º** O estudo farmacocinético deve seguir o previsto na Resolução da Diretoria Colegiada - RDC nº 742, de 10 de agosto de 2022, que dispõe sobre os critérios para a condução de estudos de biodisponibilidade relativa/bioequivalência (BD/BE) e estudos farmacocinéticos, ou outra que vier a substituí- la.
+**Art. 2º** O estudo farmacocinético deve seguir o previsto na Resolução da Diretoria Colegiada - RDC nº 742, de 10 de agosto de 2022, que dispõe sobre os critérios para a condução de estudos de biodisponibilidade relativa/bioequivalência (BD/BE) e estudos farmacocinéticos, ou outra que vier a substituí-la.
 
 **Art. 3º** A randomização deve considerar, além do período em que se recebe cada medicamento, o lado em que o adesivo será aplicado, tendo-se no mínimo 4 (quatro) sequências possíveis:
 

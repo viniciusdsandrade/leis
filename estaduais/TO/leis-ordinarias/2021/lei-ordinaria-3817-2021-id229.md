@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI Nº 3817, DE 31 DE AGOSTO DE 2021. Publicado no Diário Oficial nº 5.921 de 1º/09/2021.
 
-Autoriza a concessão e demais espécies de parcerias público- privadas dos Terminais Rodoviários do Estado do Tocantins, e adota outras providências.
+Autoriza a concessão e demais espécies de parcerias público-privadas dos Terminais Rodoviários do Estado do Tocantins, e adota outras providências.
 
 O Governador do Estado do Tocantins,
 

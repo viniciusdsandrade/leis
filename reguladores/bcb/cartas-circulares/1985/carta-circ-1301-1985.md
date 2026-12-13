@@ -715,9 +715,9 @@ b) compra de terra.
 
 a) liquidada, sem problemas, a operação anterior;
 
-b) cumpridas todas as condições da operação anterior, o novo crédito comportar- se em sua capacidade de pagamento.
+b) cumpridas todas as condições da operação anterior, o novo crédito comportar-se em sua capacidade de pagamento.
 
-10 - Em investimentos de valor superior ao equivalente a DES 200,000.00, deve- se aferir a taxa de rentabilidade financeira, que não pode ser inferior a 12%, a custos em cruzeiros constantes.
+10 - Em investimentos de valor superior ao equivalente a DES 200,000.00, deve-se aferir a taxa de rentabilidade financeira, que não pode ser inferior a 12%, a custos em cruzeiros constantes.
 
 CAPÍTULO: Programa Nacional de Aproveitamento de Várzeas Irrigáveis (PROVÁRZEAS) -
 
@@ -799,7 +799,7 @@ c) o devedor se obriga a proporcionar as informações que o agente financeiro, 
 
 d) durante a vigência da operação, o mutuário somente poder utilizar a área irrigada e drenada (sistematizada) para a fundação ou custeio de culturas preconizadas pelas Secretarias de Agricultura para os respectivos programas de aproveitamento de várzeas de cada Estado.
 
-17 - É vedado o uso da área beneficiada cosa culturas de café, cacau, cana-de- açúcar, mandioca para fins energéticos, seringueira, reflorestamento, guaraná, dendê, pimenta- do-reino e pastagens permanentes.
+17 - É vedado o uso da área beneficiada cosa culturas de café, cacau, cana-de- açúcar, mandioca para fins energéticos, seringueira, reflorestamento, guaraná, dendê, pimenta-do-reino e pastagens permanentes.
 
 18 - Nas várzeas apenas drenadas, admite-se o uso transitório da área com pastagens, desde que Conste do projeto técnico a impossibilidade de plantio de culturas anuais nos primeiros dois ou três anos.
 

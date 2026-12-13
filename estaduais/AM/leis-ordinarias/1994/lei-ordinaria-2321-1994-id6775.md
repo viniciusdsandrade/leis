@@ -19,7 +19,7 @@ LEI Nº 2321 de 28/12/1994
 
 ALTERA o Art. 3º da Lei nº 2.239 de 03/09/93, que cria a estrutura do Poder Judiciário, funções de Confiança, Fixa as respectivas Gratificações de Representação e dá outras providências.
 
-**Art. 1º** - O Art. 3º da Lei nº 2.239 de 03 de setem-bro de 1993 passa a vigorar com a seguinte redação: "Art. 3º - 0 Assistente Militar perceberá Gratificação de Representação, pelo exercício dessa Função de Confiança, em valor equivalente a 2,0 (dois) da verba da representação paga ao Secretário Geral do Tribunal de Justiça".
+**Art. 1º** - O Art. 3º da Lei nº 2.239 de 03 de setembro de 1993 passa a vigorar com a seguinte redação: "Art. 3º - 0 Assistente Militar perceberá Gratificação de Representação, pelo exercício dessa Função de Confiança, em valor equivalente a 2,0 (dois) da verba da representação paga ao Secretário Geral do Tribunal de Justiça".
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. MLMF:.
 

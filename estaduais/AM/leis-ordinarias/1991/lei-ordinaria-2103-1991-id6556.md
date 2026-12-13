@@ -19,7 +19,7 @@ LEI Nº 2103 de 26/12/1991
 
 CONSIDERA de Utilidade Pública a Associação de Desenvolvimento Comunitário “Nova Esperança – Lago do Josefa-Autazes-Am.
 
-**Art.1º** - Fica considerada de Utilidade Pública As-sociação de Desenvolvimento Comunitário "Nova Esperança" – Lago da Josefa -Autazes/Amazonas.
+**Art.1º** - Fica considerada de Utilidade Pública Associação de Desenvolvimento Comunitário "Nova Esperança" – Lago da Josefa -Autazes/Amazonas.
 
 Parágrafo Único - Incumbe á Secretaria de Estado da Justiça, nos termos da Lei nº 86, de 04 de dezembro de 1963, o exame da documentação a que se refere o citado Diploma Legal MLMF:. no seu artigo 1º alterado pela Lei nº 15, de 01 de agosto de 1966.
 

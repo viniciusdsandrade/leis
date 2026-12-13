@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica ratificada para todos os efeitos, espe cialmente os do parágrafo único, do art. 99, da Lei nº 2.031, de 8 de abril de 1959, a alienação feita pelo Fundo de Desenvolvimento Agrícola e Industrial (FA GRIN), sem concorrência pública, à Prefeitura Municipal de Campina Grande , de uma área do terreno destinado ao distrito industrial da mesma cidade, medin do 89. 298 m? (oitenta e nove mil, duzentos e noventa e oito metros quadrados), conforme escritura pública lavrada nas Notas do Tabelião Ivandro Moura Cunha Lima, Livro 136, fls. 158/159 v., registrada no Cartório do Registro de Imó - veis da mesma Comarca, sob o nº 57, 698, de 16 de junho de 1965.
 
-**Parágrafo único** - A ratificação de que trata êste ar- tigo representa autorização legislativa para a referida alienação, retroagindo à data da operação de compra e venda.
+**Parágrafo único** - A ratificação de que trata êste artigo representa autorização legislativa para a referida alienação, retroagindo à data da operação de compra e venda.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

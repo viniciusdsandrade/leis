@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3093/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3093/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3093"
-sha256_texto: "8da036b20a18423155a1ba243f1a3dc71033f2d945740be3cbd29a857e81b617"
+sha256_texto: "b3c0184ea16993b66d8e1b0785d8ffa55b6b4693e131cd934e625cae238f0432"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CCA nº 326, de 23 de setembro de 1991
@@ -37,7 +37,7 @@ embarque em contêiner com embarque direto com classi classificação de tipo fi
 
 1.4 - Os deslocamentos para atender verificações distantes mais de 50 km das localidades onde as entidades supervisoras habilitadas mantenham filiais supridas com técnicos credenciados, serão ressarcidos pelo valor das despesas de transporte, de hospedagem e de alimentação, acrescido de 25% (vinte e cinco por cento) de taxa de administração.
 
-1.5 - Os casos em que, em razão de necessidade, os desloca- mentos tenham de ser efetuados por via aérea ou com utilização de vei- culos próprios, serão submetidos ao Departamento da Receita Federal ou ao exportador, para autorização.
+1.5 - Os casos em que, em razão de necessidade, os deslocamentos tenham de ser efetuados por via aérea ou com utilização de veiculos próprios, serão submetidos ao Departamento da Receita Federal ou ao exportador, para autorização.
 
 2\. A forma de pagamento pelos serviços prestados será a prevista no subitem 9.1, da Instrução Normativa do DpRF nº 87, de 8/6/90, ou seja, a vista da apresentação de nota fiscal de serviços e recibo.
 

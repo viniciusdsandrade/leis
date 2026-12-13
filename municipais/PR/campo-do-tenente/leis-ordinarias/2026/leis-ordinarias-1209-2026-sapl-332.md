@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campodotenente.pr.leg.br/norma/332"
 fonte_texto: "https://sapl.campodotenente.pr.leg.br/media/sapl/public/normajuridica/2026/332/projeto_de_lei_010-2026.pdf"
 sha256_fonte: "32a292e4bf6e8bdd79930e44de5f3f6e6494aee584031d7c5c10736812cae83d"
-sha256_texto: "dcdb7a048693a35f702d966ace06a2936688d12ccbc3522522f9a8ab854997d7"
+sha256_texto: "3efc6762e31bb2c857d3aca2e707716af05aa95365ec35d43f387666ec0829a4"
 baixado_em: "2026-10-20"
 ---
 
@@ -59,7 +59,7 @@ DOS PRINCÍPIOS
 
 •o regime de colaboração entre os entes federativos;
 
-•a promoção da equidade educacional, considerando as diferenças sociais, culturais, econômicas, étnico- raciais, territoriais e de inclusão;
+•a promoção da equidade educacional, considerando as diferenças sociais, culturais, econômicas, étnico-raciais, territoriais e de inclusão;
 
 •a valorização da avaliação como instrumento de diagnóstico, acompanhamento e melhoria da aprendizagem;
 

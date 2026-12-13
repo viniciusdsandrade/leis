@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA LEl N.1.418, da 26 de dezembro de 1955 Autoriza o Governo d
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a abrir, no corrente exercício, o crédito especial de trinta mil cruzeiros ($ 30.000,00), destinado a ocorrer à despesa com o paga mento da gratificação, por aula, aos professores do Ginásio "Cas- tro Pinto", que funciona no prédio do Colégio Estadual de João Peg soa.
+**Art. 19** - Fica o Govêrno do Estado autorizado a abrir, no corrente exercício, o crédito especial de trinta mil cruzeiros ($ 30.000,00), destinado a ocorrer à despesa com o paga mento da gratificação, por aula, aos professores do Ginásio "Castro Pinto", que funciona no prédio do Colégio Estadual de João Peg soa.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de dezembro de 1955, 67ª da Proclamação da Repú - blica. nét
 

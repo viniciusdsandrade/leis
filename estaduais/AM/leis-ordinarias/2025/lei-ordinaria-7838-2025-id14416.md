@@ -21,7 +21,7 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 
 LEI:
 
-**Art. 1º** Fica vedada, nos estabelecimentos penais do Estado do Amazonas, geridos pelo Poder Público, por empresa terceirizada ou administrados por meio de parceria público- privada, a instalação de tomadas e de pontos de energia elétrica:
+**Art. 1º** Fica vedada, nos estabelecimentos penais do Estado do Amazonas, geridos pelo Poder Público, por empresa terceirizada ou administrados por meio de parceria público-privada, a instalação de tomadas e de pontos de energia elétrica:
 
 I – no interior das celas ou dependências em que sejam mantidos detentos em custódia temporária;
 

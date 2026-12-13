@@ -17,13 +17,13 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 5.686 , de 18 de dezembro de 19 92
 
-Reconhece de Utilidade Pública a Asso- ciação de Amigos do Bairro do Conjunto Habitacio nal Sebastião Vitorino no Mu- nicípio de Sumé-PB.
+Reconhece de Utilidade Pública a Associação de Amigos do Bairro do Conjunto Habitacio nal Sebastião Vitorino no Município de Sumé-PB.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecid a de Utilidade Pública a As sociação de Amigos do Bairro do Conjunto Habitacio nal Sebastião Vi torino, com forum no Município de Sumé-PB e sede à Rua Antonio Jo- sué de Lima, 06.
+**Art. 10** - Fica reconhecid a de Utilidade Pública a As sociação de Amigos do Bairro do Conjunto Habitacio nal Sebastião Vi torino, com forum no Município de Sumé-PB e sede à Rua Antonio Josué de Lima, 06.
 
-**Art. 20** - Esta Lei entra em vigor na data da sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data da sua publicação.
 
 **Art. 30** - Revogam-s e as disposiçõ es em contrário .
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.º 3.684 , de 20 de de 19 71 dezembro Reconhece de utilidade pública a Casa do Estudante de Ca- tolé do Rocha.
+LEI N.º 3.684 , de 20 de de 19 71 dezembro Reconhece de utilidade pública a Casa do Estudante de Catolé do Rocha.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

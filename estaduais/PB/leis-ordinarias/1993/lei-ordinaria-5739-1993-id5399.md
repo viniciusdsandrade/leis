@@ -21,7 +21,7 @@ Concede pensão à Srª MARIA JOS~ DANTAS DE MELO.
 
 O GOVERN ADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica concedid a a Srª MARIA JOS~ DANTAS DE MELO, viúva do Delegado EDVALDO PEREIRA DE MELO, morto em serviço , pensão ~special no valor correspo ndente ao cargo de Delegad o, Sím- bolo GPC-601 .1, nível 1.
+**Art. 10** - Fica concedid a a Srª MARIA JOS~ DANTAS DE MELO, viúva do Delegado EDVALDO PEREIRA DE MELO, morto em serviço , pensão ~special no valor correspo ndente ao cargo de Delegad o, Símbolo GPC-601 .1, nível 1.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua p~ blicação , revogada s as disposiç ões em contrár io.
 

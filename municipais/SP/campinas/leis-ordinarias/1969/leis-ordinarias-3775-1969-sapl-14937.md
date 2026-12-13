@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/14937"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1969/14937/14937_texto_integral.pdf"
 sha256_fonte: "b20b52dc17f0dc7b3da74c9add9a9b11eb099a9fab0b6f46230e97b35fa888ac"
-sha256_texto: "2d3befa42cc1ace1f04e41600ab812eaf3cac3c1b4e6efe8caed4c08a7016ea8"
+sha256_texto: "e7943ef5af7f6f44c051e188b5f83184960526694a872e1d83ba3dfc3013686b"
 baixado_em: "2026-10-30"
 ---
 
@@ -125,7 +125,7 @@ e.4) – haver, na parede corta-fogo, pelo lado da ante-sala, dois extintores de
 
 e.5) – no alto da parede corta-fogo, será colocado aviso, em letras não inferiores a 0.15 m, “PROIBIDO FUMAR”.
 
-f) se a entrada do prédio permitir poderão nele entrar caminhões ate a ante- sala, mas a porta corta-fogo só será aberta quando o motor dos mesmos estiverem desligadas.
+f) se a entrada do prédio permitir poderão nele entrar caminhões ate a ante-sala, mas a porta corta-fogo só será aberta quando o motor dos mesmos estiverem desligadas.
 
 g) O acesso de caminhões, em caso contrario, será feito lateralmente ao prédio ate a porta de material incombustível, de 1.20 m de largura, que funcionara sobre trilho pelo lado externo es e abra diretamente na sala de armazenamento.
 

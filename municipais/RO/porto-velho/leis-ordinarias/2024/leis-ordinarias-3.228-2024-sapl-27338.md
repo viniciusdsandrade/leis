@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/27338"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/4603/text"
 sha256_fonte: "d14954196df19c8654906f1fad0b184402ca38e2a4074ef3c7ddc8603b041dc0"
-sha256_texto: "0674e1afe234a190afef67e6c6604169f210dc11681e008d586df37e3dcfc509"
+sha256_texto: "b224acb660956018ae1eae701f92f77c783dbbfde3011efb807318c8646e5c23"
 capturado_em_fonte: "2026-10-21T03:45:15.367191-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -21,7 +21,7 @@ revogada: null
 
 # Lei Promulgada nº 3.228, de 19 de novembro de 2024
 
-Institui, no âmbito Municipal, o Programa Doa-dores do Futuro, e dá outras providências.
+Institui, no âmbito Municipal, o Programa Doadores do Futuro, e dá outras providências.
 
 
 **FAÇO SABER** que a **CÂMARA MUNICIPAL DE PORTO VELHO** aprovou, e eu, Vereador **MÁRCIO PACELE** , Presidente da Câmara Municipal, promulgo, nos termos do § 6º, doart. 72 da Lei Orgânica do Município, a seguinte:

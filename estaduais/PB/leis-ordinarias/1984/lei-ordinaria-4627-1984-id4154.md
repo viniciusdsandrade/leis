@@ -21,8 +21,8 @@ LEI N.° 4.627 , de 05 de de 19 84 setembro Altera o art. 19 da Lei n° 4.191, d
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O art. 18 da Lei n° 4.191, de 18 de novem - bro de 1980, passa a vigorar com a seguinte redação. "Art. 19 - As pensões pagas pelo Instituto de Previ - dência do Estado da Paraíba (IPEP) às viúvas de Ex-Governadores, Ex- Desembargadores, Ex-Deputados Estaduais, ficam complementadas para 50% (cinquenta por cento) do vencimento atribuído ao cargo de Desem - bargador e, sempre que se elevar o valor deste, serão reajustadas au- tomaticamente, e nas mesmas proporções, estendendo-se os mesmos bene- fícios às viúvas dos Ex-Juízes de Direito, sobre o respectivo venci - mento".
+**Art. 19** - O art. 18 da Lei n° 4.191, de 18 de novem - bro de 1980, passa a vigorar com a seguinte redação. "Art. 19 - As pensões pagas pelo Instituto de Previ - dência do Estado da Paraíba (IPEP) às viúvas de Ex-Governadores, Ex- Desembargadores, Ex-Deputados Estaduais, ficam complementadas para 50% (cinquenta por cento) do vencimento atribuído ao cargo de Desem - bargador e, sempre que se elevar o valor deste, serão reajustadas automaticamente, e nas mesmas proporções, estendendo-se os mesmos benefícios às viúvas dos Ex-Juízes de Direito, sobre o respectivo venci - mento".
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 06 de setembro de 1984; 968 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Adailton Coelho Costa Secretário da Administração
+**Art. 29** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de setembro de 1984; 968 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Adailton Coelho Costa Secretário da Administração
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 07 1 se timital 19.24 lera dávia

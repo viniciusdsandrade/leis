@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 10** - Fica criado, na Comarca de Rio Tinto, de 2a Entrância 01 (um) cargo de Promotor de Justiça, Símbolo MP-2.
 
-**Art. 20** - Fica extinto o cargo de Promotor de Jus- tiça, Símbolo MP-1 da Comarca de Rio Tinto.
+**Art. 20** - Fica extinto o cargo de Promotor de Justiça, Símbolo MP-1 da Comarca de Rio Tinto.
 
 **Art. 30** - As despesas decorrentes da aplicação de~ ta Lei correrão à conta da dotação orçamentária própria, consign~ da ao Ministério Público no orçamento estadual.
 

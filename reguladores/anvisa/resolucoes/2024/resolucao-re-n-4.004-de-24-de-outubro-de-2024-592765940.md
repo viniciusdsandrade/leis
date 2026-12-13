@@ -35,7 +35,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.374812/2024-15 /</p>
   <p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 0980599/24-5</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >URUCUM BRONZE FPS50</p>
   <p class="dou-paragraph" >25351.370922/2024-16 /</p>
   <p class="dou-paragraph" >287 - REG. COSMÉTICOS - Registro de Produto - Nacional / 0945558/24-4</p>

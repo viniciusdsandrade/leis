@@ -1115,7 +1115,7 @@ Garantir o pagamento decorrentes de sentenças e/ou acordos judiciais.
 
 1150 PROJETAR, EDIFICAR E APARELHAR O ANEXO II E A ESCOLA SUPERIOR Ficai 1.650.000,00 1.650.000,00 DE CONTAS DO TRIBUNAL DE CONTAS
 
-Projetar, edificar e aparelhar o Anexo II e, a Escola Superior de Conlas do TCE- RO, que se encontra definida como uma das prioridades da administração pública estadual para o período de 2016 a 2019 (Plano Plurianual). Escola Superior do Contas e Anexo II edilicados e aparelhados. 25 (Porcentagem): 1421 REFORMA E ADAPTAÇÃO DEIMÓVEIS DOTRIBUNAL DECONTAS Ficai 3.100.000,00 3.100.000,00
+Projetar, edificar e aparelhar o Anexo II e, a Escola Superior de Conlas do TCE-RO, que se encontra definida como uma das prioridades da administração pública estadual para o período de 2016 a 2019 (Plano Plurianual). Escola Superior do Contas e Anexo II edilicados e aparelhados. 25 (Porcentagem): 1421 REFORMA E ADAPTAÇÃO DEIMÓVEIS DOTRIBUNAL DECONTAS Ficai 3.100.000,00 3.100.000,00
 
 Reformar e Ampliar Imóveis do Tribunal do Contas do Estado de Rondônia.
 
@@ -2491,7 +2491,7 @@ Obras e Serviços Construídos (Porcentagem): 100
 
 1384 DESENVOLVIMENTO DA INFRAESTRUTURA URBANA 7.200.000,00 7.200.000,00
 
-Melhorar a qualidade de vida da população através da implantação de infra- estrutura urbana, visando dotar os municípios contemplados com sistema de drenagem para evitar enchentes e inundações, melhorando as condições de trafegabilidade. salubridade e conforto da população, além de promover a preservação do meio ambiente.Este programa guarda vinculo com Programa Rondônia Segura por meio de pactuação institucional. Infra-Estrura Executada (Kilometro): 8
+Melhorar a qualidade de vida da população através da implantação de infra-estrutura urbana, visando dotar os municípios contemplados com sistema de drenagem para evitar enchentes e inundações, melhorando as condições de trafegabilidade. salubridade e conforto da população, além de promover a preservação do meio ambiente.Este programa guarda vinculo com Programa Rondônia Segura por meio de pactuação institucional. Infra-Estrura Executada (Kilometro): 8
 
 781 Transporte Aéreo
 
@@ -7153,7 +7153,7 @@ Especificação Esfera Natureza FR Valor
 
 16.030.13.392.1132.4024 - GERENCIAR A FUNDAÇÃO PALÁCIO DAS ARTES DE RONDÔNIA - FUNPAR 454.204,00
 
-Garantir o funcionamento dos Teatros Palácio das Artes e Guaporé, em Porto Velho, com atividades artístico- culturais.
+Garantir o funcionamento dos Teatros Palácio das Artes e Guaporé, em Porto Velho, com atividades artístico-culturais.
 
 FISCAL 3.3.90 0100 454.204,00
 

@@ -25,7 +25,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inc
 
 Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelo Decreto Legislativo n" 627, de 30 de março de 2016, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedida Medalha do Mérito Legislativo ao 2° Sargento PM AMISTON GEREMIAS DE OLIVEIRA, pelos relevantes serviços prestados ao Es- tado de Rondônia.
+**Art. 1°.** Fica concedida Medalha do Mérito Legislativo ao 2° Sargento PM AMISTON GEREMIAS DE OLIVEIRA, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

@@ -25,6 +25,6 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 22** - Abre-ge o crédito especial de ( .... 45.500,00 (quarenta e cinco mil e quinhentos cruzeiros), destina do a ocorrer às despesas decorrentes da presente lei com vigên - cia de dois (2) exercícios.
 
-**Art. 30** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo- ao Pessoa, 12 de dezembro de 1955, 670 da Proclamação da Repúbli ca • ureA
+**Art. 30** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 12 de dezembro de 1955, 670 da Proclamação da Repúbli ca • ureA
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CRYLI DO GOVERNADOR, UI-dezembyo-1955

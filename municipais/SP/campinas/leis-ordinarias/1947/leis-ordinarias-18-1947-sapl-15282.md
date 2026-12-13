@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/15282"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1947/15282/15282_texto_integral.pdf"
 sha256_fonte: "d891a0d2f742107e2c36d92936c474a5517e05b31373a42498c1fa60719248c4"
-sha256_texto: "4363388d1274ba5a71cab38ceacf0a9d2f9cc1f14e5036d115d7da035518636b"
+sha256_texto: "f0608679c1fa7a5e3f2bee5efaaeab1f11781d1394b17b52f5beff73ee609dc0"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ O Prefeito Municipal de Campinas, nos termos do inciso II do art. 3 o, do Ato da
 
 **Art. 1º** – Fica declarada de utilidade pública, para ser desapropriada, amigável ou judicialmente, uma faixa de terreno, nesta cidade, na primeira circunscrição, de propriedade do Dr. Alcínio Augusto Sampaio e necessária à modificação do alinhamento da Rua Dr. Emílio Ribas, a saber: uma faixa de terreno com a área de 16,30m² (dezesseis metros e trinta decímetros quadrados), medindo 12,00m (doze metros) na frente da rua Dr. Emílio Ribas; 12,00m (doze metros), em curva, nos fundos, onde confronta com o terreno remanescente de propriedade do Dr. Alcínio Augusto Sampaio; 0,90m (noventa centímetros), no lado esquerdo, onde confronta com o lote nº 5, e, 1,85m (um metro e oitenta e cinco centímetros), no lado direito, onde confronta com o lote nº 3.
 
-**Art. 2o** – Havendo concordância quanto ao preço e a forma de pagamento, far- se-á a expropriação por acordo, uma vez satisfeitas as seguintes condições:
+**Art. 2o** – Havendo concordância quanto ao preço e a forma de pagamento, far-se-á a expropriação por acordo, uma vez satisfeitas as seguintes condições:
 
 a) – que o preço não ultrapasse o valor fixado no laudo de avaliação;
 

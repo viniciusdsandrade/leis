@@ -17,7 +17,7 @@ lt GOVERNO DA PARA1BA
 
 LEI N.º 5. 426 , de 16 de julho de 19 91
 
-Recon hece de Utilid ade Públic a o CEN- TRO EVANG~LICO MISSIONÃRIO e dá ou- tras provid ências .
+Recon hece de Utilid ade Públic a o CENTRO EVANG~LICO MISSIONÃRIO e dá outras provid ências .
 
 O GOVERNADOR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a scglJintc Lf'i:
 

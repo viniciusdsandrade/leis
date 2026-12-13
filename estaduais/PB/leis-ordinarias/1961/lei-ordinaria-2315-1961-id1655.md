@@ -23,7 +23,7 @@ O Governador do Esfado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica reconhecida de utilidade pública a "União Operária Beneficente Misael de Morais", da cidade de Souza.
 
-**Art. 2º** - E o Chefe do Executivo autorizado a subvencio- nar com C$ 50.000,00 (cinquenta mil cruzeiros) anuais a referi da entidade, ...(VETADO).
+**Art. 2º** - E o Chefe do Executivo autorizado a subvencionar com C$ 50.000,00 (cinquenta mil cruzeiros) anuais a referi da entidade, ...(VETADO).
 
 **Art. 38** - ... (VETADO).
 

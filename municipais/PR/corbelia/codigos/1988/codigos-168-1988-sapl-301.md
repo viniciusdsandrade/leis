@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.corbelia.pr.leg.br/norma/301"
 fonte_texto: "https://sapl.corbelia.pr.leg.br/ta/283/text"
 sha256_fonte: "e240a950dfdc8acbee8e3b1c3f1021f326dbda548cd8f3aa7e634364b9fe3705"
-sha256_texto: "6f4326e90ebfee23a9ed1630c778568d9518e78a234cbfb89394cfe698019bd7"
+sha256_texto: "2889747077021487f8ff97f472dbb4a3dc0171a6c7bb8d0989aab837c6c25e9d"
 capturado_em_fonte: "2026-10-28T08:24:44.879101-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -1646,7 +1646,7 @@ Nas arvores dos logradouros públicos não será permitida a colocação de cart
 
 Art. 135.
 
-Os postes telegráficos, de iluminação e força, as caixas postais, os aviadores de incêndio e de policia e as balanças para pesagem de veículos poderão ser colocados nos logradouros públicos mediante autorização da Prefei-tura que indicara as posições convenientes e as condições da respectiva instalação.
+Os postes telegráficos, de iluminação e força, as caixas postais, os aviadores de incêndio e de policia e as balanças para pesagem de veículos poderão ser colocados nos logradouros públicos mediante autorização da Prefeitura que indicara as posições convenientes e as condições da respectiva instalação.
 
 
 Art. 136.

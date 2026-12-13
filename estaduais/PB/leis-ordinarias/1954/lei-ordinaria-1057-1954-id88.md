@@ -21,9 +21,9 @@ LEI N. 1.057, de 10 de de 19 54 junho Eleva para T" o atual PA drão de vencimen
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica elevado para '"T" o atual pa- drão do cargo de Consultor Jurídico do Estado, criado pelo
+**Art. 1º** - Fica elevado para '"T" o atual padrão do cargo de Consultor Jurídico do Estado, criado pelo
 
-Decreto-Lei n° 816, de 9 de maio de 1946, incluido entre os isolados de provimento efetivo do Quadro Permanente do Es- tado.
+Decreto-Lei n° 816, de 9 de maio de 1946, incluido entre os isolados de provimento efetivo do Quadro Permanente do Estado.
 
 **Art. 22** - É o Govêrno autorizado a abrir o cré dito necessário para ocorrer à despesa com a elevação de pa drão prevista no artigo anterior, com vigência no exercí - cio de 1954.
 

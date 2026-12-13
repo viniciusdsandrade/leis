@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA
 
 LEI N.° 3.052 , de 27 de de 19 Junho
 
-Autoriza o Go vêrno do Estado a abrir cré- dito especial para o fim que menciona.
+Autoriza o Go vêrno do Estado a abrir crédito especial para o fim que menciona.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 

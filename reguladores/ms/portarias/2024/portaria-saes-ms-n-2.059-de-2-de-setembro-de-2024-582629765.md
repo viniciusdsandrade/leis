@@ -21,7 +21,7 @@ Defere, em grau de Reconsideração, a Concessão do CEBAS do Instituto Conexão
 
 O Secretário de Atenção Especializada à Saúde, no uso das atribuições que lhe confere o Decreto nº 11.798, de 28 de novembro de 2023, alterado pelo Decreto nº 12.036, de 28 de maio de 2024, resolve:
 
-Considerando a Lei Complementar n° 187, de 16 de dezembro de 2021, que dispõe sobre a certificação das entidades beneficentes de assistência social, que em seu § 2º do artigo 40, determina: "aos requerimentos de concessão ou de renovação de certificação pendentes de decisão na data de publicação desta Lei Complementar aplicam- se as regras e as condições vigentes à época de seu protocolo", regulamentada pelo Decreto nº 11.791, de 21 de novembro de 2023;
+Considerando a Lei Complementar n° 187, de 16 de dezembro de 2021, que dispõe sobre a certificação das entidades beneficentes de assistência social, que em seu § 2º do artigo 40, determina: "aos requerimentos de concessão ou de renovação de certificação pendentes de decisão na data de publicação desta Lei Complementar aplicam-se as regras e as condições vigentes à época de seu protocolo", regulamentada pelo Decreto nº 11.791, de 21 de novembro de 2023;
 
 Considerando a Portaria GM/MS nº 2.500, de 28 de setembro de 2017, que dispõe sobre a elaboração, a proposição, a tramitação e a consolidação de atos normativos no âmbito do Ministério da Saúde;
 

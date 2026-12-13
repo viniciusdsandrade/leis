@@ -65,7 +65,7 @@ VI - O atendimento à convocação do Governo Federal em caso de Guerra externa 
 
 **Art. 6º** Os Órgãos de Direção, responsáveis pelo comando e Administração da Corporação, incumbem-se do planejamento em geral, com vistas a atender as necessidades de pessoal e material para o cumprimento de suas missões, acionam por meio de diretrizes e ordens, os órgãos de apoio e os de execução, coordenando, controlando e fiscalizando a atuação dos mesmos.
 
-**Art. 7º** - Os órgãos de apoio, responsáveis pelo atendimento das necessi-dades de pessoal e de material da Corporação, atuam em cumprimento as diretrizes e ordens emanadas dos órgãos de direção.
+**Art. 7º** - Os órgãos de apoio, responsáveis pelo atendimento das necessidades de pessoal e de material da Corporação, atuam em cumprimento as diretrizes e ordens emanadas dos órgãos de direção.
 
 **Art. 8º** - Os órgãos de execução, constituídos pelos Comando de Policiamento da Capital ( CPC), Comando de Policiamento do Interior ( CPI ) e Comando do Corpo de Bombeiros ( CCB) e por suas unidades operacionais subordinados, incumbem-se do cumprimento das missões operacionais próprias que lhe são atribuídas pelas diretrizes e ordens emanadas dos órgãos de direção.
 
@@ -77,13 +77,13 @@ O Comandante Geral; O Estado-Maior Geral; As Diretorias; Ajudância Geral; Asses
 
 **Art. 10** - O Comandante Geral será um Oficial da Corporação, do posto de Coronel PM, da ativa, e do Quadro de Oficiais Policiais Militares (QOPM): § lº - O Comandante Geral tem honras e prerrogativas de Secretario de Estado.
 
-**§ 2º** - O Comandante Geral disporá de oficiais superiores assistentes e de oficiais intermediários ou subalternos Ajudantes-de-Ordens, em quantidade compa-tível com as necessidades e de acordo com o previsto no Quadro de Organização e Distribuição ( Q0D)
+**§ 2º** - O Comandante Geral disporá de oficiais superiores assistentes e de oficiais intermediários ou subalternos Ajudantes-de-Ordens, em quantidade compatível com as necessidades e de acordo com o previsto no Quadro de Organização e Distribuição ( Q0D)
 
 Art. 11- O Estado-Maior Geral é o órgão de direção responsável perante ao Comandante Geral, pelo estudo, planejamento, coordenação, fiscalização e controle de todas as atividades da Corporação.
 
 **§ 1º** - Compete ao Estado-Maior Geral, elaborar as diretrizes e ordens do Comando que acionam os órgãos de direção setorial e os de execução.
 
-**§ 2º** - O Estado-Maior Geral será assim organizado: 1ª Seção (PM/l) - encarregada de assuntos relativos a pessoal e legislação; 2ª Seção (PM/2) - encarregada de assuntos relativos a informações; 3ª Seção (PM/3) - encarregada de assuntos relativos a instrução, operações e ensino; 4ª Seção (PM/4) - encarregada de assuntos relativos a logística e Estatística; 5ª Seção (PM/5) - encarregada de assuntos relativos aos públicos in-terno e externo e do relacionamento com os meios de comunicação social ) 6ª Seção (PM/6) - encarregada de assuntos relativos ao planejamento e a orçamentação.
+**§ 2º** - O Estado-Maior Geral será assim organizado: 1ª Seção (PM/l) - encarregada de assuntos relativos a pessoal e legislação; 2ª Seção (PM/2) - encarregada de assuntos relativos a informações; 3ª Seção (PM/3) - encarregada de assuntos relativos a instrução, operações e ensino; 4ª Seção (PM/4) - encarregada de assuntos relativos a logística e Estatística; 5ª Seção (PM/5) - encarregada de assuntos relativos aos públicos interno e externo e do relacionamento com os meios de comunicação social ) 6ª Seção (PM/6) - encarregada de assuntos relativos ao planejamento e a orçamentação.
 
 **§ 3º** - O Estado-Maior Geral é chefiado por um Coronel PM da ativa e do Quadro de Oficiais Policiais Militares (QOPM), nomeado por livre escolha do Comandante Geral.
 
@@ -91,15 +91,15 @@ Art. 11- O Estado-Maior Geral é o órgão de direção responsável perante ao 
 
 **§ 5º** - O Chefe do Estado-Maior Geral tem honras e prerrogativas de Subsecretário de Estado.
 
-**§ 6º** - O Sub-Chefe do Estado-Maior é um Coronel PM da ativa e do Quadro de Oficiais Policiais Militares (QOPM) com a função de auxiliar diretamen-te o Chefe do Estado-Maior Geral, de acordo com os encargos que lhe forem atribuídos.
+**§ 6º** - O Sub-Chefe do Estado-Maior é um Coronel PM da ativa e do Quadro de Oficiais Policiais Militares (QOPM) com a função de auxiliar diretamente o Chefe do Estado-Maior Geral, de acordo com os encargos que lhe forem atribuídos.
 
 **§ 7º** - O substituto eventual do Chefe do Estado-Maior Geral é o Co-ronel PM mais antigo da ativa e do Quadro de Oficiais Policiais Militares (QOPM).
 
-**Art. 12** - Às diretorias constituem os órgãos de direção setorial orga-nizados sob forma de sistemas para as atividades de administração financeira, contabilidade e auditoria, de pessoal, de apoio logístico, de saúde e de ensino.
+**Art. 12** - Às diretorias constituem os órgãos de direção setorial organizados sob forma de sistemas para as atividades de administração financeira, contabilidade e auditoria, de pessoal, de apoio logístico, de saúde e de ensino.
 
 Parágrafo Único - Às diretorias são as seguintes: Diretoria de Pessoal; Diretoria de Finanças; Diretoria de Apoio Logístico; Diretoria de Saúde; Diretoria de Ensino e Instrução.
 
-**Art. 13** - A Diretoria de Pessoal e o órgão de direção setorial do sis-tema de pessoal incumbindo-se da execução, controle e fiscalização das atividades relacionadas com o pessoal.
+**Art. 13** - A Diretoria de Pessoal e o órgão de direção setorial do sistema de pessoal incumbindo-se da execução, controle e fiscalização das atividades relacionadas com o pessoal.
 
 **Parágrafo único** - À Diretoria de Pessoal está assim organizada:
 
@@ -135,7 +135,7 @@ Seção de Auditoria ( DAL/3);
 
 Seção de Expediente ( DAL/4))
 
-**Art. 15** - À Diretoria de Apoio Logístico e o órgão de direção setorial do sistema logístico incumbindo-se de coordenação, fiscalização e controle de ativi-dades de suprimento geral e manutenção de material.
+**Art. 15** - À Diretoria de Apoio Logístico e o órgão de direção setorial do sistema logístico incumbindo-se de coordenação, fiscalização e controle de atividades de suprimento geral e manutenção de material.
 
 **Parágrafo único** - À Diretoria de Apoio Logístico esta assim organizada: Diretor;
 
@@ -191,7 +191,7 @@ Companhia do Comando Geral; Banda de Música.
 
 **Art. 20** - As Assessorias são constituídas por elementos militares ou civis que se destinam a determinados estudos que escapam as atribuições normais e específicas dos órgãos de direção.
 
-Parágrafo Único - As funções de Assessor poderão ser atribuídas a ser-vidores do Estado à disposição da Corporação, militares da ativa ou da reserva ou civis contratados para tarefas específicas por tempo determinado.
+Parágrafo Único - As funções de Assessor poderão ser atribuídas a servidores do Estado à disposição da Corporação, militares da ativa ou da reserva ou civis contratados para tarefas específicas por tempo determinado.
 
 #### CAPÍTULO III CONSTITUIÇÃO E ATRIBUIÇÕES DOS ÓRGÃOS DE APOIO
 
@@ -205,9 +205,9 @@ c) Órgão de apoio logístico: O Centro de Suprimento e Manutenção (CSM);
 
 d) Órgãos de apoio de saúde: O Hospital da Polícia Militar, a Clínica Odontológica, Serviço Veterinário, Juntas de Inspeção de Saúde e Formações Sanitárias e Veterinárias Regimentais. § lº - O órgão de apoio de ensino (CFAP), subordinar-se à Diretoria de Ensino e Instrução e tem a seu cargo a formação, a especialização e o aperfeiçoamento de praças.
 
-**§ 2º** - A formação, a especialização e o aperfeiçoamento de ofi-ciais serão realizados em escolas de outras corporações, até que a necessidade recomende a criação de cursos próprios na Polícia Militar do Amazonas.
+**§ 2º** - A formação, a especialização e o aperfeiçoamento de oficiais serão realizados em escolas de outras corporações, até que a necessidade recomende a criação de cursos próprios na Polícia Militar do Amazonas.
 
-**§ 3º** - O órgão de apoio logístico (CSM) subordinasse a Direto-ria de Apoio Logístico e destinar-se ao recebimento, estocagem, distribuição do suprimento e manutenção de materiais, equipamentos e instalações.
+**§ 3º** - O órgão de apoio logístico (CSM) subordinasse a Diretoria de Apoio Logístico e destinar-se ao recebimento, estocagem, distribuição do suprimento e manutenção de materiais, equipamentos e instalações.
 
 **§ 4º** - Os órgãos de apoio de saúde subordinam-se à Diretoria de Saúde e destinam-se a execução das atividades de saúde relacionadas com o estado sanitário do pessoal e animais da Corporação.
 
@@ -217,17 +217,17 @@ d) Órgãos de apoio de saúde: O Hospital da Polícia Militar, a Clínica Odont
 
 ##### SEÇÃO I CONSTITUIÇÃO E ATRIBUIÇÕES DOS ÓRGÃOS DE EXECUÇÃO
 
-**Art. 22** - Os órgãos de execução da Polícia Militar são constituí-dos pelas Unidades Operacionais da Corporação.
+**Art. 22** - Os órgãos de execução da Polícia Militar são constituídos pelas Unidades Operacionais da Corporação.
 
 **Art. 23** - As Unidades Operacionais são de duas naturezas: Unidades de Polícia Militar Unidades de Bombeiros Militares
 
-**Art. 24** - As atribuições das Unidades Operacionais de Polícia Mili-tar são a polícia ostensiva de segurança, de trânsito urbano e rodoviário, de florestas e de mananciais, e as relacionadas coma prevenção criminal, preservação e restauração da ordem pública.
+**Art. 24** - As atribuições das Unidades Operacionais de Polícia Militar são a polícia ostensiva de segurança, de trânsito urbano e rodoviário, de florestas e de mananciais, e as relacionadas coma prevenção criminal, preservação e restauração da ordem pública.
 
-**Art. 25** - As atribuições das Unidades Operacionais de Bombeiros Mi-litares, são a prevenção e combate a incêndios, busca a salvamento e perícia de incêndios.
+**Art. 25** - As atribuições das Unidades Operacionais de Bombeiros Militares, são a prevenção e combate a incêndios, busca a salvamento e perícia de incêndios.
 
 **Art. 26** - As Unidades Operacionais de Polícia Militar, subordinam-se aos Comandos do Policiamento da Capital e do Interior e, as de Bombeiros Militares ao Comando do Corpo de Bombeiros.
 
-**Parágrafo único** - Os Comandos de Policiamento da Capital e do Interior e Comando do Corpo de Bombeiros, escalões intermediários do Comando são res-ponsáveis perante ao Comandante Geral pela coordenação e controle das ações de suas Unidades Operacionais subordinadas.
+**Parágrafo único** - Os Comandos de Policiamento da Capital e do Interior e Comando do Corpo de Bombeiros, escalões intermediários do Comando são responsáveis perante ao Comandante Geral pela coordenação e controle das ações de suas Unidades Operacionais subordinadas.
 
 **Art. 27** - O Comande de Policiamento da Capital - CPC, tem a seguinte organização: - Comandante - Estado-Maior composto por:
 
@@ -251,9 +251,9 @@ c) Seção de Assuntos Civis ( B/ 5) ; Centro de Operações de Bombeiros ( COB 
 
 **Art. 31** - Poderão ser criados, quando a situação exigir, na Capital e no interior, Comandos de Policiamento de
 
-áreas (CPA), como escalões intermediári-os, com atribuições semelhantes às do CPC e CPI em suas respectivas jurisdições.
+áreas (CPA), como escalões intermediários, com atribuições semelhantes às do CPC e CPI em suas respectivas jurisdições.
 
-**Parágrafo único** - Os CPA subordinam-se diretamente ao CPC e CPI con-forme for o caso.
+**Parágrafo único** - Os CPA subordinam-se diretamente ao CPC e CPI conforme for o caso.
 
 ##### SEÇÃO II DAS UNIDADES POLICIAIS MILITARES
 

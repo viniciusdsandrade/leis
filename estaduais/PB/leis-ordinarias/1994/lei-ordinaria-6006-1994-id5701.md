@@ -25,7 +25,7 @@ Art. lQ - O Valor das Gratificações das funções de que trata o
 
 art. 5Q, da Lei nQ 5.634, de 15 de agosto de 1992, para cumprim ento da isonom ia de que trata a Lei Comple mentar nQ 15/93, são os definid os no Anexo Onico desta Lei.
 
-Parágra fo Onico - Os valores pertine ntes as atribui ções de que trata o caput, perceb idas na forma do art. 54, do Regulam ento Admin istrativ o, e dispos itivos congên eres de outros diplom as legais, nos valore s atualm ente perce- bidos, sofrerã o reajust es nos mesmos percen tual e data dos aument os gerais dos servido res.
+Parágra fo Onico - Os valores pertine ntes as atribui ções de que trata o caput, perceb idas na forma do art. 54, do Regulam ento Admin istrativ o, e dispos itivos congên eres de outros diplom as legais, nos valore s atualm ente percebidos, sofrerã o reajust es nos mesmos percen tual e data dos aument os gerais dos servido res.
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publica ção.
 

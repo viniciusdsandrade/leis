@@ -21,7 +21,7 @@ Dá nova redação ao art. 10 da Lei no 5.239, de 24.01.1 990.
 
 O GOVER NADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-**Art. 10** - O artigo lQ da Lei nQ 5.239, de 24 de ja- neiro de 1990, passa a ter a seguin te redação :
+**Art. 10** - O artigo lQ da Lei nQ 5.239, de 24 de janeiro de 1990, passa a ter a seguin te redação :
 
 Art. lQ - Fica o Poder Execut ivo autoriz ado a doar ao CENTRO COMUNITÃRIO DO BAIRRO DOS NOVAIS, desta Ca pital, um terreno medind o 25,00m de frente para a rua Zul mira de Novais , 32,50m de fundos , 48,BOm ao Norte e 42,00m ao Sul, onde se encontr am dois casebr es de nQs: 546 e 526.
 

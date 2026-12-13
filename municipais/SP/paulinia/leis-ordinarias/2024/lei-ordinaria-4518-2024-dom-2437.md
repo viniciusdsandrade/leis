@@ -14,7 +14,7 @@ data_publicacao: "2024-12-20"
 fonte: "https://www.paulinia.sp.gov.br/portal/diario-oficial/ver/1513"
 fonte_texto: "https://www.paulinia.sp.gov.br/uploads/2437_20045149.pdf"
 sha256_fonte: "496ce44c2c31c06979117cf429e04e0378fd9ddbdc9dbf585909e83d81bb1c2b"
-sha256_texto: "456aea07d403e27a889a280cea5a3406293c7204cbb4ac3b39ebad2a09f8eaf4"
+sha256_texto: "650fdbf98018debf7e30ff55e05a1c29cdd27d2f34b6674041fd045a215103ef"
 baixado_em: "2026-11-15"
 ---
 
@@ -28,7 +28,7 @@ LEI Nº 4.518, DE 20 DE DEZEMBRO DE 2024
 
 A Câmara Municipal APROVOU e eu, Prefeito do Município de Paulínia, SANCIONO e PROMULGO a seguinte Lei:
 
-**Art. 1°** Fica denominada “EDISON NORBERTO DOIMO (DICÃO)”, a Delegacia de Polícia Civil, localizado no Anexo 6 do Complexo Rodoviária Shopping, na Aveni-da Prefeito José Lozano Araujo nº 1515, no bairro Nossa Senhora Aparecida, Paulínia-SP.
+**Art. 1°** Fica denominada “EDISON NORBERTO DOIMO (DICÃO)”, a Delegacia de Polícia Civil, localizado no Anexo 6 do Complexo Rodoviária Shopping, na Avenida Prefeito José Lozano Araujo nº 1515, no bairro Nossa Senhora Aparecida, Paulínia-SP.
 
 **Art. 2°** As despesas com a execução da presente Lei correrão por conta de verba própria do orçamento vigente, suplementada se necessário.
 

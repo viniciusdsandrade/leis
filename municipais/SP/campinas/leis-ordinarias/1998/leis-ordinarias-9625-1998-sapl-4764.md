@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORES ROM
 fonte: "https://sapl.campinas.sp.leg.br/norma/4764"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1998/4764/4764_texto_integral.pdf"
 sha256_fonte: "fbe8fdc4ee507ac087c32a6d6cefb97c050726eae3bd846b913ec88a2d1104d0"
-sha256_texto: "61aae90cd07b457b91191f61ef27d2b4636f4bba4d5b53ecda7d3bfb2dfb81aa"
+sha256_texto: "54c74d5883ed4c4089c39d22501a38e812b624dbab1858f271aedfbba6e4938c"
 baixado_em: "2026-10-30"
 ---
 
@@ -79,7 +79,7 @@ IX - solicitar, para conhecimento, cópias dos balancetes mensal e anual dos ór
 
 X - fiscalizar a locação de recursos econômicos, financeiros, operacionais e de recursos humanos dos órgãos institucionais integrantes do Sistema Único de Saúde;
 
-XI - ter acesso às informações de caráter técnico-administrativo, econômico- financeiro, orçamentário e operacional, recursos humanos, convênios, contratos e termos aditivos, de direito público, que digam respeito à estrutura e funcionamento dos órgãos públicos vinculados ao Sistema Único de Saúde;
+XI - ter acesso às informações de caráter técnico-administrativo, econômico-financeiro, orçamentário e operacional, recursos humanos, convênios, contratos e termos aditivos, de direito público, que digam respeito à estrutura e funcionamento dos órgãos públicos vinculados ao Sistema Único de Saúde;
 
 XII - manter audiências com dirigentes dos órgãos vinculados ao Sistema Único de Saúde, sempre que entender necessário o debate e encaminhamento de assuntos de interesse coletivo relacionados diretamente às suas atividades específicas;
 

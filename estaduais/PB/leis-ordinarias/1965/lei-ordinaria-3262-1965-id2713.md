@@ -21,13 +21,13 @@ LEI N.° 3.262 de , de 20 fevereiro de 1965 Cria na Secretaria das Fi nanças o 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica criado, no Quadro Especial da Secretaria de Finanças, o cargo isolado de provimento efetivo de Sub-Diretor da Divisão de Fiscalização e Inspeção, Nível F-24, lotado na Divisão de Fiscalização e Inspe- ção.
+**Art. 1º** - Fica criado, no Quadro Especial da Secretaria de Finanças, o cargo isolado de provimento efetivo de Sub-Diretor da Divisão de Fiscalização e Inspeção, Nível F-24, lotado na Divisão de Fiscalização e Inspeção.
 
 **Art. 2º** - As atribuições do ocupante do cargo ora criado são as mencionadas no Decreto nº 2.274, de 17 de fevereiro de 1961, e outras que forem determinadas pela Secretaria das Finanças.
 
 **Art. 3º** - O Poder Executivo fica autorizado a abrir o cré - dito necessário ao pagamento da despesa correspondente ao cargo criado.
 
-**Art. 4º** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de fevereiro de 1965; ano 779 da Proclamação da República. онімол
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de fevereiro de 1965; ano 779 da Proclamação da República. онімол
 
 PUBLICADO NO D. OFICIAL DESTA DATA \_/ 19.65
 

@@ -58,7 +58,7 @@ Redação original: "Art. 6º - Os cargos das classes iniciais da categoria func
 
 **Art. 7º** - Cada Grupo Ocupacional terá a sua própria escala de níveis, desvinculadas dos níveis dos demais grupos, e será aprovada pelo Poder Executivo, considerados, dentre outros, os seguintes fatores:
 
-I - importância da atividade no programa de desenvolvimento econômico- social do Estado;
+I - importância da atividade no programa de desenvolvimento econômico-social do Estado;
 
 II - complexidade e responsabilidade das atribuições exercidas;
 

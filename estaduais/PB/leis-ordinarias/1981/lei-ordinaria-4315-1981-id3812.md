@@ -23,11 +23,11 @@ LEI N.° 4.315 de 1981 , de 04 de dezembro Autoriza a instituição da FUN DAÇ�
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Poder Executivo autorizado a instituir a Funda ção Espaço Cultural da Paraíba - FUNESC, que terã por finalidade promo- ver, preservar e difundir a educação, a cultura e as artes, nas suas di ferentes formas de manifestação e expressão, de modo a contribuir para o desenvolvimento espiritual da população paraibana. de
+**Art. 1°** - Fica o Poder Executivo autorizado a instituir a Funda ção Espaço Cultural da Paraíba - FUNESC, que terã por finalidade promover, preservar e difundir a educação, a cultura e as artes, nas suas di ferentes formas de manifestação e expressão, de modo a contribuir para o desenvolvimento espiritual da população paraibana. de
 
-**Art. 29** - A Fundação, com sede e foro na cidade João Pessoa, Capital do Estado da Paraíba, terã patrimônio próprio, du- ração indeterminada, gozará de autonomia financeira e administrativa, e adquirirá personalidade jurídica a partir da inscrição dos seus atos constitutivos no Registro Civil das Pessoas Jurídicas. Parágrafo Unico - Nos atos constitutivos da Fundação, o Estado da Paraíba será representado pelo Secretário da Educação e Cultu ra.
+**Art. 29** - A Fundação, com sede e foro na cidade João Pessoa, Capital do Estado da Paraíba, terã patrimônio próprio, duração indeterminada, gozará de autonomia financeira e administrativa, e adquirirá personalidade jurídica a partir da inscrição dos seus atos constitutivos no Registro Civil das Pessoas Jurídicas. Parágrafo Unico - Nos atos constitutivos da Fundação, o Estado da Paraíba será representado pelo Secretário da Educação e Cultu ra.
 
-**Art. 3º** - A estrutura e o funcionamento da FUNESC re- ger-se-ão por estatuto aprovado pelo Governador do Estado e normas com- plementares.
+**Art. 3º** - A estrutura e o funcionamento da FUNESC reger-se-ão por estatuto aprovado pelo Governador do Estado e normas complementares.
 
 **Art. 4°** - O patrimônio da FUNESC será constituído de:
 
@@ -67,9 +67,9 @@ f1.3.
 
 LEI N° 4.315, DE 04 DE dezembro DE 1981
 
-**Art. 7°** - A FUNESC terá, prioritariamente, por âmbito físico de suas atividades, o território do Estado da Pa- raiba.
+**Art. 7°** - A FUNESC terá, prioritariamente, por âmbito físico de suas atividades, o território do Estado da Paraiba.
 
-**Art. 8º** - A FUNESC poderá, mediante autoriza- ção de seu Conselho Diretor e aprovação do Governo do Estado, con trair empréstimos no país ou no exterior, respeitadas as forma- lidades legais.
+**Art. 8º** - A FUNESC poderá, mediante autorização de seu Conselho Diretor e aprovação do Governo do Estado, con trair empréstimos no país ou no exterior, respeitadas as formalidades legais.
 
 **Art. 9°** - A FUNESC é declarada de utilidade publica e seus atos constitutivos e respectivas modificações ‚bem como seus bens, receitas, serviços, direitos e operações, serão isentos de quaisquer tributos estaduais.
 
@@ -81,11 +81,11 @@ I - Conselho Diretor;
 
 II - Conselho Curador;
 
-III - Presidência. Parágrafo Unico - O Estatuto definira os de- mais órgãos administrativos da FUNESC, especificando-lhes as respectivas funções.
+III - Presidência. Parágrafo Unico - O Estatuto definira os demais órgãos administrativos da FUNESC, especificando-lhes as respectivas funções.
 
 **Art. 11** - Cabe ao Conselho Diretor deliberar em matéria de política cultural da FUNESC, bem como sobre OS meios necessários para que a Fundação possa atingir os seus fins.
 
-**Art. 12** - O Conselho Diretor sera constituído por cinco membros designados pelo Governador do Estado, com man dato de 6 (seis) anos, assegurada a vitaliciedade aos primeiros in- tegrantes.
+**Art. 12** - O Conselho Diretor sera constituído por cinco membros designados pelo Governador do Estado, com man dato de 6 (seis) anos, assegurada a vitaliciedade aos primeiros integrantes.
 
 **Art. 13** - O Conselho Curador da FUNESC, órgão fiscal em assuntos econômicos e financeiros relativos à Funda -
 
@@ -95,12 +95,12 @@ LEI N° 4.315, DE
 
 ção, será constituído de 3 (três) membros e igual número de su plentes, com mandatos de 3 (três) anos, nomeados pelo Governador do Estado, entre pessoas estranhas ao quadro de servidores da FUNESC, vedada a recondução para períodos consecutivos.
 
-**Art. 14** - A Presidência, exercida pelo Presi- dente do Conselho Diretor, será o órgão executivo máximo que co ordenara, fiscalizará e superintenderá as atividades da FUNESC.
+**Art. 14** - A Presidência, exercida pelo Presidente do Conselho Diretor, será o órgão executivo máximo que co ordenara, fiscalizará e superintenderá as atividades da FUNESC.
 
 **Art. 15** - O Pessoal da FUNESC será admitido sob o regime da legislação trabalhista. Parágrafo Unico - O Estado e suas autarquias poderão ceder à FUNESC, com ônus ou sem eles, servidores que ela requisitar.
 
-**Art. 16** - O Governador do Estado baixará ato de- signando Comissão para elaborar o Estatuto da FUNESC, seu quadro de pessoal e tabelas de salários, gratificações e complementações salariais que serão aprovados por Decreto.
+**Art. 16** - O Governador do Estado baixará ato designando Comissão para elaborar o Estatuto da FUNESC, seu quadro de pessoal e tabelas de salários, gratificações e complementações salariais que serão aprovados por Decreto.
 
 **Art. 17** - Fica o Poder Executivo autorizado a abrir crédito especial de CR$ 120.000.000,00 (cento e vinte milhões de cruzei ros), para acorrer às despesas com a implantação da FUNESC.
 
-**Art. 18** - A presente lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes- soa, 04 de dezembro de 1981; 93º da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR relda Mavarro Dutra ( Giselda Navarro Dutra ) SECRETARIA DA EDUCAÇÃO E CULTURA ( Oswaldo Trigueiro do Valle ) SECRETARIO DA ADMINISTRAÇÃO ( Geraldo Medeiros ) SECRETARIO DAS FINANÇAS
+**Art. 18** - A presente lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 04 de dezembro de 1981; 93º da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR relda Mavarro Dutra ( Giselda Navarro Dutra ) SECRETARIA DA EDUCAÇÃO E CULTURA ( Oswaldo Trigueiro do Valle ) SECRETARIO DA ADMINISTRAÇÃO ( Geraldo Medeiros ) SECRETARIO DAS FINANÇAS

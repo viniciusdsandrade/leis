@@ -19,7 +19,7 @@ EMENDA CONSTITUCIONAL N° 021/2001
 
 Altera os artigos 10, 11, 22, 24, 29, 31, 49, 52, 76, 134, 135 e 240 da Constituição Estadual e acrescenta o artigo 136-A.
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3°, do artigo 38, da Constituição Estadual, promulga a seguinte Emenda ao texto consti- tucional:
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3°, do artigo 38, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 
 **Art. 1°.** Os artigos 10, 11, 22, 24, 29, 31, 52, 76, 134, 135 e 240 da Constituição Estadual, passam a vigorar com as seguintes alterações:
 
@@ -39,17 +39,17 @@ O parágrafo único passa a ser § 1°.
 
 I - a ordem cronológica somente poderá ser desobedecida ocorrendo relevantes razões de interesse público e mediante prévia autorização legislativa.
 
-**§ 3°.** O disposto no § 2° e inciso I, aplicam-se aos órgãos da administração direta, indireta e funda- cional de qualquer dos Poderes do Estado, inclusive às empresas públicas e às de economia mista em cujo quadro de acionistas o Estado de Rondônia tenha maioria das ações.
+**§ 3°.** O disposto no § 2° e inciso I, aplicam-se aos órgãos da administração direta, indireta e fundacional de qualquer dos Poderes do Estado, inclusive às empresas públicas e às de economia mista em cujo quadro de acionistas o Estado de Rondônia tenha maioria das ações.
 
 .. , t ••- •• ... ' •• t •
 
 "
 
-**Art. 22.** O servidor que for pai, mãe, tutor ou tutora, curador ou curadora, ou responsável pela cria- ção, educação e proteção de portadores de deficiência fisica e de excepcionais que estejam sob tratamento terapêutico, terá direito a ser dispensado do cumprimento de até cinqüenta por cento da carga horária se- manal, sem prejuízo de sua integral remuneração.
+**Art. 22.** O servidor que for pai, mãe, tutor ou tutora, curador ou curadora, ou responsável pela criação, educação e proteção de portadores de deficiência fisica e de excepcionais que estejam sob tratamento terapêutico, terá direito a ser dispensado do cumprimento de até cinqüenta por cento da carga horária semanal, sem prejuízo de sua integral remuneração.
 
 **§ 10** •.......•..•.........•••••......•.•.•••••.•••••••..•.•......••••••••••••.•..•.......•....................................................•..•............
 
-**§ 2°.** O ~ervidor beneficiado terá a concessão de que trata este artigo, pelo prazo de um ano, poden- do ser renovado.
+**§ 2°.** O ~ervidor beneficiado terá a concessão de que trata este artigo, pelo prazo de um ano, podendo ser renovado.
 
 **Art. 24** .
 
@@ -67,9 +67,9 @@ Art.49.
 
 - ....•.- , .~ "~" .'.,; ~
 
-IV - realizar inspeções e auditorias de natureza contábil, financeira, orçamentária, operacional e pa- trimonial nas unidades administrativas dos Poderes Executivo e Judiciário e demais entidades referidas no inciso lI, por iniciativa do próprio Tribunal de Contas, da Assembléia Legislativa e de Comissões Técni- cas ou de inquérito, e quando convocado pela Assembléia Legislativa, nas unidades do Poder Legislativo;
+IV - realizar inspeções e auditorias de natureza contábil, financeira, orçamentária, operacional e patrimonial nas unidades administrativas dos Poderes Executivo e Judiciário e demais entidades referidas no inciso lI, por iniciativa do próprio Tribunal de Contas, da Assembléia Legislativa e de Comissões Técnicas ou de inquérito, e quando convocado pela Assembléia Legislativa, nas unidades do Poder Legislativo;
 
-IX - rémeter à Assembléia Legislativa os atos de aposentadoria e pensões dos conselheiros e servi- dores do Tribunal de Contas para fins de apreciação da legalidade, inclusive melhorias posteriores,
+IX - rémeter à Assembléia Legislativa os atos de aposentadoria e pensões dos conselheiros e servidores do Tribunal de Contas para fins de apreciação da legalidade, inclusive melhorias posteriores,
 
 **Art. 52** , , " " " .
 
@@ -83,11 +83,11 @@ III - trinta dias, nos casos de inspeção, a contar da conclusão do respectivo
 
 **Art. 76** "."""""" """" """""" .."" .
 
-**§ 3°.** O governo do Estado fará publicar no Diário Oficial do Estado, até o dia 30 de dezembro de cada ano, a relação de todos os precatórios judiciários requisitados e pagos até aquela data, contendo o valor, o nome do credor, a origem da dívida e o número do respectivo processo judicial que lhe deu ori- gem.
+**§ 3°.** O governo do Estado fará publicar no Diário Oficial do Estado, até o dia 30 de dezembro de cada ano, a relação de todos os precatórios judiciários requisitados e pagos até aquela data, contendo o valor, o nome do credor, a origem da dívida e o número do respectivo processo judicial que lhe deu origem.
 
 **Art. 134.** Leis de iniciativa do Poder Executivo estabe mentárias e os orçamentos anuais, obedecendo os dispositiv tuição Federal.
 
-**§ 1°.** Os poderes Legislativo e Executivo promoverão a participação direta dos cidadãos ou de enti- dades civis legalmente constituídas no processo de elaboração, aprovação e controle da execução do pla- no plurianual, da lei de diretrizes orçamentárias e dos orçamentos anuais.
+**§ 1°.** Os poderes Legislativo e Executivo promoverão a participação direta dos cidadãos ou de entidades civis legalmente constituídas no processo de elaboração, aprovação e controle da execução do plano plurianual, da lei de diretrizes orçamentárias e dos orçamentos anuais.
 
 **§ 2°.** Lei complementar disporá sobre a forma de participação da população e de suas entidades no processo orçamentário.
 
@@ -107,7 +107,7 @@ Art.240.
 
 **Art. 2°.** A Constituição Estadual passa a vigorar acrescida do seguinte artigo:
 
-"Art.136-A. Programação constante da lei orçamentária anual, decorrentes de Emendas de parla- mentares é de execução obrigatória, até o limite estabelecido em lei.
+"Art.136-A. Programação constante da lei orçamentária anual, decorrentes de Emendas de parlamentares é de execução obrigatória, até o limite estabelecido em lei.
 
 **§ 10.** As dotações decorrentes de emendas de parlamentares serão identificadas na lei orçamentária anual.
 
@@ -115,7 +115,7 @@ Art.240.
 
 ..... ..
 
-**§ 3°.** A não execução da programação orçamentária decorrente de emendas de parlamentares, impli- ca crime de responsabilidade, previsto no artigo 66, inciso V."
+**§ 3°.** A não execução da programação orçamentária decorrente de emendas de parlamentares, implica crime de responsabilidade, previsto no artigo 66, inciso V."
 
 **Art.3°.** Esta Emenda Constitucional entra em vigor na data da sua publicação.
 

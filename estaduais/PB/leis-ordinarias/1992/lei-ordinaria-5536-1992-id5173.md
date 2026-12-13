@@ -21,11 +21,11 @@ Dispõe sobre o provimento inicial dos cargos de Analista de Controle Externo do
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-Art. lO - O provimento inicial dos cargos de Analista de Controle Externo do Tribunal de Contas do Estado far-se-á median- te concurso público de provas ou de provas e títulos, exigindo-se dos candidatos a conclusão de curso superior de Direito, Administra- ção, Economia, Contabilidad e, Engenharia, Arquitetura, E s ta tística, ou habilitação legal equivalente.
+Art. lO - O provimento inicial dos cargos de Analista de Controle Externo do Tribunal de Contas do Estado far-se-á mediante concurso público de provas ou de provas e títulos, exigindo-se dos candidatos a conclusão de curso superior de Direito, Administração, Economia, Contabilidad e, Engenharia, Arquitetura, E s ta tística, ou habilitação legal equivalente.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação, revogadas as disposições em contrário.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa,08 de janeiro de 1992; 1040 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa,08 de janeiro de 1992; 1040 da Proclamação da República.
 
 \
 

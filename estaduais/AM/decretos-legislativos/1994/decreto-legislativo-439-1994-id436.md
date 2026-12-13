@@ -29,6 +29,6 @@ DECRETO LEGISLATIVO:
 
 **Art. 1º** - Fica aprovada a prestação de Contas do Excelentíssimo Senhor Governador GILBERTO MESTRINHO DE MEDEIROS RAPOSO.
 
-**Art. 2º** - Revogadas as disposições em contrá-rio, este Decreto Legislativo, entrará, em vigor na data de sua publicação.
+**Art. 2º** - Revogadas as disposições em contrário, este Decreto Legislativo, entrará, em vigor na data de sua publicação.
 
 ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS Av. Mário Ypiranga Monteiro (antiga Recife) - nº 3.950,Edifício José de Jesus Lins de Albuquerque Parque Dez - Manaus - Amazonas CEP 69.050-030 Fone: (+55) (092) 3183-4444 CNPJ: 04.530.820/0001-46

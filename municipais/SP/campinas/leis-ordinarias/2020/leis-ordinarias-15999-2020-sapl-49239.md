@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/49239"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/49239/49239_texto_integral.pdf"
 sha256_fonte: "0378fed5bc6c9a96b18bb1d172da683e21c9c52cc894f9788934ec8fda45b539"
-sha256_texto: "8e25cd48a88fb4eb4c90574db5fdb11500c90e2c464dbb3f71be12c293820e25"
+sha256_texto: "633dc8aaf65158268d75d642fee7addfdff3cd5e60ad30be44e649b6e9a5c863"
 baixado_em: "2026-10-21"
 ---
 
@@ -45,7 +45,7 @@ II - administrativa, composta da Secretaria de Apoio.
 
 **§ 2º** A presidência e a vice-presidência do Conselho Municipal de Política Cultural serão exercidas alternadamente pelo secretário municipal de Cultura e por um representante da sociedade civil eleito entre seus pares.
 
-**§ 3º** Quando a presidência for exercida pelo secretário municipal de Cultura, a vice- presidência será exercida pelo representante da sociedade civil eleito e vice-versa.
+**§ 3º** Quando a presidência for exercida pelo secretário municipal de Cultura, a vice-presidência será exercida pelo representante da sociedade civil eleito e vice-versa.
 
 **§ 4º** A presidência e a vice-presidência serão exercidas em um mandato de um ano.
 
@@ -305,7 +305,7 @@ VI - 1 (um) representante de entidades de pesquisa.
 
 **Art. 41.** Os membros representantes da sociedade civil que pretendam participar de editais de chamamento público para desenvolvimento de projetos que utilizem recursos orçamentários e financeiros sobre os quais deliberem deverão solicitar seu afastamento temporário do Conselho Municipal de Política Cultural.
 
-**§ 1º** O pedido de afastamento deverá ser protocolado no Protocolo-Geral da Prefeitura Municipal de Campinas com antecedência de 10 (dez) dias da publicação do edital de chamamento público, devendo ser nomeado o suplente, obedecendo- se, para isto, os ritos estabelecidos no inciso I do parágrafo único do art. 6º desta Lei.
+**§ 1º** O pedido de afastamento deverá ser protocolado no Protocolo-Geral da Prefeitura Municipal de Campinas com antecedência de 10 (dez) dias da publicação do edital de chamamento público, devendo ser nomeado o suplente, obedecendo-se, para isto, os ritos estabelecidos no inciso I do parágrafo único do art. 6º desta Lei.
 
 **§ 2º** O representante poderá reassumir suas funções:
 

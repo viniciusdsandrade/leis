@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-CERTADO NO DO. 7 2 13A ESTADO DA PARAIBA : 10 ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. IEI N° 1.690, DE 10 DE ABRIL DE 1957• Autoriza a constru- ção e instalação de Grupo - Escolar no município de Ara runa; e da outras providen- cias.
+CERTADO NO DO. 7 2 13A ESTADO DA PARAIBA : 10 ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. IEI N° 1.690, DE 10 DE ABRIL DE 1957• Autoriza a construção e instalação de Grupo - Escolar no município de Ara runa; e da outras providencias.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Leis
 

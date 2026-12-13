@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002562
 
-Esclarece acerca da classifica- cao contabil de acoes adquiri- das de empresas privatizadas.
+Esclarece acerca da classificacao contabil de acoes adquiridas de empresas privatizadas.
 
-Tendo em vista o disposto na Resolucao n. 1.992, de 30.06.93, e com base no item 4 da Circular n. 1.540, de 06.10.89, esclarecemos que, na data em que completados 3 (tres) anos da reali- zacao do correspondente leilao, as acoes de empresas privatizadas adquiridas no ambito do Programa Nacional de Desestatizacao - PND devem ser reclassificadas do titulo Acoes de Empresas Privatizadas e identicos subtitulos para titulos e subtitulos adequados em que re- gistradas outras inversoes da especie.
+Tendo em vista o disposto na Resolucao n. 1.992, de 30.06.93, e com base no item 4 da Circular n. 1.540, de 06.10.89, esclarecemos que, na data em que completados 3 (tres) anos da realizacao do correspondente leilao, as acoes de empresas privatizadas adquiridas no ambito do Programa Nacional de Desestatizacao - PND devem ser reclassificadas do titulo Acoes de Empresas Privatizadas e identicos subtitulos para titulos e subtitulos adequados em que registradas outras inversoes da especie.
 
 Brasilia, 18 de julho de 1995
 

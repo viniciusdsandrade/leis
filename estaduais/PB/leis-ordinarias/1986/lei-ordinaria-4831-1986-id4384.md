@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.831 , de 14 de junho de 1986 Autoriza a doação do imóvel situa- do à rua Getúlio Vargas n° 344, na cidade de Campina Grande-Pb, de propriedade do Pa trimônio do Estado, para a Fundação "Seve- rino Cabral", e dá outras providências.
+LEI N.° 4.831 , de 14 de junho de 1986 Autoriza a doação do imóvel situado à rua Getúlio Vargas n° 344, na cidade de Campina Grande-Pb, de propriedade do Pa trimônio do Estado, para a Fundação "Severino Cabral", e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

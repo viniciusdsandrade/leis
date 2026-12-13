@@ -357,7 +357,7 @@ III - sejam estatutários..
 
 GOVERNO DO ESTADO DE RONDÔNIA
 
-**Art. 42** - O Chefe do Poder Executivo constitui rá a Comissão integrada, inclusive, por representantes dos Pode- res Legislativo e Judiciário, Tribunal de Contas do Estado e Mi nistério Público, para dentro de 60 (sessenta) dias, após a publi cação desta Lei Complementar, apresentar as respectivas propostas de planos de carreira, incluída a organização das Tabolas de Ven- cimentos de que tratam a Lei Complementar sobre o Plano de Remune ração dos Funcionários Públicos Civis do Poder Executivo e esta
+**Art. 42** - O Chefe do Poder Executivo constitui rá a Comissão integrada, inclusive, por representantes dos Poderes Legislativo e Judiciário, Tribunal de Contas do Estado e Mi nistério Público, para dentro de 60 (sessenta) dias, após a publi cação desta Lei Complementar, apresentar as respectivas propostas de planos de carreira, incluída a organização das Tabolas de Vencimentos de que tratam a Lei Complementar sobre o Plano de Remune ração dos Funcionários Públicos Civis do Poder Executivo e esta
 
 Lei Complementar, bem como os ajustes necessários no Anexo I, ve dado aumento do quantitativo de cargos das carreiras nele previs to • Parágrafo Onico - O Secretário de Estado da Ad ministração exercerá o encargo de Secretário-Executivo.
 
@@ -379,15 +379,15 @@ Parágrafo Onico - Os funcionários de que trata o "caput" deste artigo, possuid
 
 **Art. 50** - VETADO Parágrafo Onico - VETADO.
 
-**Art. 51** - As autarquias e as fundações em seus planos de carreira próprios utilizarão como parâmetros, para fixação dos vencimentos, os princípios estabelecidos nesta Lei Com plementar para os cargos com nivel de escolaridade corresponden- te. Parágrafo Onico - Fica autorizada a Secretaria funcioná de Estado da Administração a proceder a inclusão dos
+**Art. 51** - As autarquias e as fundações em seus planos de carreira próprios utilizarão como parâmetros, para fixação dos vencimentos, os princípios estabelecidos nesta Lei Com plementar para os cargos com nivel de escolaridade correspondente. Parágrafo Onico - Fica autorizada a Secretaria funcioná de Estado da Administração a proceder a inclusão dos
 
-rios do Quadro Permanente nas classes mencionadas no artigo desta Lei Complementar. Artigo 52 - Os efeitos financeiros desta Lei Complementar vigorarão a partir do mês da inclusão dos funcioná- rios por transposição nos respectivos planos de carreira.
+rios do Quadro Permanente nas classes mencionadas no artigo desta Lei Complementar. Artigo 52 - Os efeitos financeiros desta Lei Complementar vigorarão a partir do mês da inclusão dos funcionários por transposição nos respectivos planos de carreira.
 
 **Art. 53** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
 **Art. 54** - O Chefe do Poder Executivo regulamen tará a execução desta Lei Complementar no prazo de 120 (cento e vinte) dias, a partir da data de sua publicação.
 
-**Art. 55** - Revogam-se as disposições em contrá- rio. Palácio do Governo do Estado de Rondônia, em . 18 de julho de 1990, 1020 da Republica. JERONIMO GARCIA DE SANTANA Governador
+**Art. 55** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em . 18 de julho de 1990, 1020 da Republica. JERONIMO GARCIA DE SANTANA Governador
 
 GOVERNO DO ESTADO DE RONDONIA
 
@@ -543,7 +543,7 @@ TABAELA CLASSE COMINAÇÃO DO CARGO/FUNÇÃO fessor de Ensino
 
 • ÉFEITO
 
-ANEXO DE CLASSTFICAÇÃO DOS CARCOS GRADE a Lestelat PREVIDÊNCIA SOCIAL E DEFESA DA SAÚDE CARRETRA: SITUAÇÃO ANTERIOR SITUAÇÃO NOVA CLAS. NÍ REF. REF. CATEGORIA FUNCIONAL CARGO QUANT. PADRÃO PADRÃO SE VEL Medico, Médico Veterinário, Nutri- cionista, Odontólogo, Psi- cólogo, Químico, Biólogo, 27 a 39 pạ Terapeuta Ocupacional, As- 06 a 40 21 . "c" Analista de Saúde 1.150 sistente Social, Biomédico, "B" 15 A 20 Pública Bioquímico, Enfermeiro, Faăr 08 a 14 • "A" maceutico, Fisioterapêuta, Fonoaudiólogo, Sanitarista, Técnico em Sancamento, Toc- nico Químico, Técnico cm Enfermagem, Técnico em li- giêne Dental, Técnico E em Histologia, Tecnico em ci- cojogla, Tecnico em Labo- ratorio, Tecnico em Nutri-
+ANEXO DE CLASSTFICAÇÃO DOS CARCOS GRADE a Lestelat PREVIDÊNCIA SOCIAL E DEFESA DA SAÚDE CARRETRA: SITUAÇÃO ANTERIOR SITUAÇÃO NOVA CLAS. NÍ REF. REF. CATEGORIA FUNCIONAL CARGO QUANT. PADRÃO PADRÃO SE VEL Medico, Médico Veterinário, Nutricionista, Odontólogo, Psicólogo, Químico, Biólogo, 27 a 39 pạ Terapeuta Ocupacional, As- 06 a 40 21 . "c" Analista de Saúde 1.150 sistente Social, Biomédico, "B" 15 A 20 Pública Bioquímico, Enfermeiro, Faăr 08 a 14 • "A" maceutico, Fisioterapêuta, Fonoaudiólogo, Sanitarista, Técnico em Sancamento, Toc- nico Químico, Técnico cm Enfermagem, Técnico em li- giêne Dental, Técnico E em Histologia, Tecnico em ci- cojogla, Tecnico em Laboratorio, Tecnico em Nutri-
 
 "D"
 
@@ -555,7 +555,7 @@ a em Patologia Clinica, Tec- Pública 1 'B
 
 a nico em Radiologia, Técni- "A"
 
-a co em Reabilitaçao, Tecni- co em Fonoaudiologia, Tera- pia Ocupacional e Pisiote- rapia, Agente de Serviço Social, Piscal de Saúde. Auxiliar de Farmácia, Auxi- liar de Histologia, Auxi- liar de Laboratorio, Auxi-
+a co em Reabilitaçao, Tecnico em Fonoaudiologia, Terapia Ocupacional e Pisiote- rapia, Agente de Serviço Social, Piscal de Saúde. Auxiliar de Farmácia, Auxiliar de Histologia, Auxiliar de Laboratorio, Auxi-
 
 "D" Liar de Nutrição e 03 a 37 Diete-
 
@@ -567,11 +567,11 @@ a
 
 Publica gia, Auxiliar de Saneamen- "A"
 
-co, Auxiliar de Servicos de Saude, Auxiliar de Citolo- gia, Auxiliar de Enferma- gem. TOTA 3.780
+co, Auxiliar de Servicos de Saude, Auxiliar de Citologia, Auxiliar de Enfermagem. TOTA 3.780
 
 GOVERNO DO ESTADO DE RONDONIAgEM\*\*\*
 
-ANEXO • Kubrica CLASSIFICAÇÃO DOS CARGOS DE GRADE PROTEÇÃO AO MEIO AMBIENTE CARREIRA: SITUAÇÃO NOVA SITUAÇÃO ANTERIOR N.I QUANT RIE . CARGO PUNCIONAL VEL CATEGORIA PADRÃO PADRÃO Arquiteto, Assistente • So- cial, Sociólogo, Psicólogo, "D"
+ANEXO • Kubrica CLASSIFICAÇÃO DOS CARGOS DE GRADE PROTEÇÃO AO MEIO AMBIENTE CARREIRA: SITUAÇÃO NOVA SITUAÇÃO ANTERIOR N.I QUANT RIE . CARGO PUNCIONAL VEL CATEGORIA PADRÃO PADRÃO Arquiteto, Assistente • Social, Sociólogo, Psicólogo, "D"
 
 Especialista em Educação, E- "C"
 

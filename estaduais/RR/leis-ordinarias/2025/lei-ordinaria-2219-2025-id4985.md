@@ -85,7 +85,7 @@ desenvolvimentode sistema de gestão e monitoramento integrado que produzirá in
 
 11- pactuar com os municípiosa formação de profissionaisdas redes municipais, definindo responsabilidades compartilhadas, recursos e cronogramas para a implementação das ações formativas; 111- operacionalizar, de modo regionalizado, as ações de formação, garantindo o acesso e a participação de todos os profissionais, -considerandoas especificidades de cada região; IV - apoiar tecnicamente a produção de materiais didáticos/pedagógicos complementares, oferecendo recursos técnicos e financeiros para a elaboração e distribuição de materiais de alfabetização, (4ue atendam às necessidades da formação continuada.
 
-V - instituir o sistema estadual de avaliação e realiza-ção de avaliação externa anual censitária no Ensino Fundamental, através de avaliaçõcls diagnósticos e formativas, com participação dos municípios, de acordo com a organização de territo rio
+V - instituir o sistema estadual de avaliação e realização de avaliação externa anual censitária no Ensino Fundamental, através de avaliaçõcls diagnósticos e formativas, com participação dos municípios, de acordo com a organização de territo rio
 
 VI - fomentar programa, projeto ou ação institucionalda rede de ensino, designada a reconhecer boas práticas e resultados de aprendizagem na alfabetização.
 

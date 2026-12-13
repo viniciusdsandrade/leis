@@ -107,7 +107,7 @@ Supervisão e Coordenação do Planejamento Governa mental.
 
 150.000,00
 
-350.000,00 Atividades da Secretaria de Estado da Administra- ção-
+350.000,00 Atividades da Secretaria de Estado da Administração-
 
 50.000,00
 
@@ -137,7 +137,7 @@ Manutenção e Funcionamento das Delegacias de Educação e Cultura. 1.010.000,0
 
 860.000,00
 
-1.870.000,00 Atividades da Secretaria de Estado de Trabalho e Promo- ção Social.
+1.870.000,00 Atividades da Secretaria de Estado de Trabalho e Promoção Social.
 
 100.000,00 100.000,00
 

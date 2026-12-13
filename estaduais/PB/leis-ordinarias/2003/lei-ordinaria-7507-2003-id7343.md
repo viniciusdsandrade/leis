@@ -39,7 +39,7 @@ VI - Promoção da Educação Ambiental, condição básica para a sustentabilid
 
 **Art. 3°** - A Zona Costeira do Estado da Paraíba abrange uma faixa terrestre integrada pelos municípios indicados no artigo seguinte e uma faixa marítima de 6 (seis) milhas náuticas sobre uma perpendicular, contadas a partir da LPM definitiva, representadas nas cartas da Secretaria do Patrimônio da União em escala de 1:2000.
 
-**Art. 4°** - Para efe-itos desta Lei, a Zona Costeira do Estado da Paraíba divide-se nos seguintes setores:
+**Art. 4°** - Para efeitos desta Lei, a Zona Costeira do Estado da Paraíba divide-se nos seguintes setores:
 
 1 - O Setor Costeiro Sul (Litoral Sul) compõe-se pelos municípios de Pitimbu, Alhandra, Caaporã, Conde, Santa Rita, Bayeux, Cabedelo e João Pessoa;
 

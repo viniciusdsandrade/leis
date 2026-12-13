@@ -115,7 +115,7 @@ Parágrafo Único - O Gabinete será dirigido por um Chefe de Gabine te.
 
 **Art. 10** - A Escola de Polícia compete a formação, treinamento, a perfeiçoamento e especialização técnico-científica e cultural dos funcio nários policiais civis da Secretaria.
 
-**Art. 11** - A Escola de Polícia poderá instituir cursos de forma - ção, recrutamento e seleção de pessoal para provimento dos cargos técni- cos e especializados da Secretaria da Justiça e Segurança Pública.
+**Art. 11** - A Escola de Polícia poderá instituir cursos de forma - ção, recrutamento e seleção de pessoal para provimento dos cargos técnicos e especializados da Secretaria da Justiça e Segurança Pública.
 
 **Art. 12** - A Escola de Polícia reger-se-á por Estatuto próprio, a provado pelo Governador do Estado.
 
@@ -129,7 +129,7 @@ Parágrafo Único - O Gabinete será dirigido por um Chefe de Gabine te.
 
 **Art. 15** - O Serviço de Administração Geral compreende: I. Seção de Pessoal II. Seção de Material III. Seção de Finanças IV. Seção de Serviços Gerais
 
-Parágrafo Único - As seções integrantes do Serviço de Administra ção Geral terão as suas sub-unidades e atribuições fixadas no Regulamen- to.
+Parágrafo Único - As seções integrantes do Serviço de Administra ção Geral terão as suas sub-unidades e atribuições fixadas no Regulamento.
 
 ##### Seção II Da Corregedoria da Polícia
 
@@ -139,7 +139,7 @@ Parágrafo Único - As seções integrantes do Serviço de Administra ção Gera
 
 **Art. 10** - A Escola de Polícia compete a formação, treinamento, a perfeiçoamento e especialização técnico-científica e cultural dos funcio nários policiais civis da Secretaria.
 
-**Art. 11** - A Escola de Polícia poderá instituir cursos de forma - ção, recrutamento e seleção de pessoal para provimento dos cargos técni- cos e especializados da Secretaria da Justiça e Segurança Pública.
+**Art. 11** - A Escola de Polícia poderá instituir cursos de forma - ção, recrutamento e seleção de pessoal para provimento dos cargos técnicos e especializados da Secretaria da Justiça e Segurança Pública.
 
 **Art. 12** - A Escola de Polícia reger-se-á por Estatuto próprio, a provado pelo Governador do Estado.
 
@@ -153,11 +153,11 @@ Parágrafo Único - As seções integrantes do Serviço de Administra ção Gera
 
 **Art. 15** - O Serviço de Administração Geral compreende: I. Seção de Pessoal II. Seção de Material III. Seção de Finanças IV. Seção de Serviços Gerais
 
-Parágrafo Único - As seções integrantes do Serviço de Administra ção Geral terão as suas sub-unidades e atribuições fixadas no Regulamen- to.
+Parágrafo Único - As seções integrantes do Serviço de Administra ção Geral terão as suas sub-unidades e atribuições fixadas no Regulamento.
 
 ##### Seção VII Do Departamento de Ordem Política e Social
 
-**Art. 16** - O Departamento de Ordem Política e Social (DOPS) tem por finalidade planejar, orientar, supervisionar, coordenar, dirigir e - controlar as atividades e as medidas que visem a prevenir e reprimir os atos que atentam a segurança nacional, a ordem politica e social, as ins tituições públicas e a economia popular; exercer o controle e fiscaliza- ção de armas, explosivos e munições; e reprimir o tráfego de entorpecen- tes e drogas afins.
+**Art. 16** - O Departamento de Ordem Política e Social (DOPS) tem por finalidade planejar, orientar, supervisionar, coordenar, dirigir e - controlar as atividades e as medidas que visem a prevenir e reprimir os atos que atentam a segurança nacional, a ordem politica e social, as ins tituições públicas e a economia popular; exercer o controle e fiscalização de armas, explosivos e munições; e reprimir o tráfego de entorpecentes e drogas afins.
 
 **Art. 17** - O Departamento de Ordem Política e Social compreende: I. Seção de Informações II. Seção de Investigações e Segurança III. Seção de Armas e Munições IV. Seção de Tóxicos e Entorpecentes V. Cartório
 
@@ -165,11 +165,11 @@ Parágrafo Único - As seções integrantes do Serviço de Administra ção Gera
 
 ##### Seção VIII Da Superintendência de Polícia Civil
 
-**Art. 18** - A Superintendência de Polícia Civil é o órgão de dire- ção intermediária que tem por finalidade prover os meios indispensáveis' ao funcionamento dos órgãos que lhe são subordinados, competindo-lhe a
+**Art. 18** - A Superintendência de Polícia Civil é o órgão de direção intermediária que tem por finalidade prover os meios indispensáveis' ao funcionamento dos órgãos que lhe são subordinados, competindo-lhe a
 
 ##### Seção VII Do Departamento de Ordem Política e Social
 
-**Art. 16** - O Departamento de Ordem Política e Social (DOPS) tem por finalidade planejar, orientar, supervisionar, coordenar, dirigir e - controlar as atividades e as medidas que visem a prevenir e reprimir os atos que atentam a segurança nacional, a ordem política e social, as ins tituições públicas e a economia popular; exercer o controle e fiscaliza- ção de armas, explosivos e munições; e reprimir o tráfego de entorpecen- tes e drogas afins.
+**Art. 16** - O Departamento de Ordem Política e Social (DOPS) tem por finalidade planejar, orientar, supervisionar, coordenar, dirigir e - controlar as atividades e as medidas que visem a prevenir e reprimir os atos que atentam a segurança nacional, a ordem política e social, as ins tituições públicas e a economia popular; exercer o controle e fiscalização de armas, explosivos e munições; e reprimir o tráfego de entorpecentes e drogas afins.
 
 **Art. 17** - O Departamento de Ordem Política e Social compreende: I. Seção de Informações II. Seção de Investigações e Segurança III. Seção de Armas e Munições IV. Seção de Tóxicos e Entorpecentes V. Cartório
 
@@ -177,9 +177,9 @@ Parágrafo Único - As seções integrantes do Serviço de Administra ção Gera
 
 ##### Seção VIII Da Superintendência de Polícia Civil
 
-**Art. 18** - A Superintendência de Polícia Civil é o órgão de dire- ção intermediária que tem por finalidade prover os meios indispensáveis' ao funcionamento dos órgãos que lhe são subordinados, competindo-lhe
+**Art. 18** - A Superintendência de Polícia Civil é o órgão de direção intermediária que tem por finalidade prover os meios indispensáveis' ao funcionamento dos órgãos que lhe são subordinados, competindo-lhe
 
-coordenação, supervišão, orientação e controle das atividades de polícia em geral, de perícia e identificação e de administração de estabeleci- mentos penais.
+coordenação, supervišão, orientação e controle das atividades de polícia em geral, de perícia e identificação e de administração de estabelecimentos penais.
 
 Parágrafo Único - A Superintendência de Polícia Civil disporá, como órgão de apoio, de um Gabinete.
 
@@ -199,7 +199,7 @@ Subseção 1.1 Das Delegacias Distritais
 
 **§ 29** - Haverá 6 (seis) Delegacias Distritais, na Capital, com' área de jurisdição fixada por ato do Secretário da Justiça e Segurança Pública.
 
-coordenação, supervišão, orientação e controle das atividades de polícia em geral, de perícia e identificação e de administração de estabeleci- mentos penais.
+coordenação, supervišão, orientação e controle das atividades de polícia em geral, de perícia e identificação e de administração de estabelecimentos penais.
 
 Parágrafo Único - A Superintendência de Polícia Civil disporá, como órgão de apoio, de um Gabinete.
 
@@ -227,7 +227,7 @@ Subseção 1.2 Das Delegacias Especializadas
 
 **Art. 24** - As Delegacias Especializadas são as seguintes: I. Delegacias de Crimes Contra o Patrimônio II. Delegacia de Polícia Interestadual III. Delegacia de Investigações e Capturas IV. Delegacia de Acidentes Subseçao 1.2.1 Da Delegacia de Crimes Contra o Patrimônio
 
-**Art. 25** - A Delegacia de Crime Contra o Patrimônio compete pre- venir e reprimir os crimes de roubos e furtos, falsificações e defrauda ções, furtos de veículos, estelicnatos e danos contra o patrimônio.
+**Art. 25** - A Delegacia de Crime Contra o Patrimônio compete prevenir e reprimir os crimes de roubos e furtos, falsificações e defrauda ções, furtos de veículos, estelicnatos e danos contra o patrimônio.
 
 **Art. 26** - A Delegacia de Crimes Contra o Patrimônio compreende: I. Seção de Roubos e Furtos
 
@@ -239,7 +239,7 @@ Subseção 1.2 Das Delegacias Especializadas
 
 **Art. 24** - As Delegacias Especializadas são as seguintes: I. Delegacias de Crimes Contra o Patrimônio II. Delegacia de Polícia Interestadual III. Delegacia de Investigações e Capturas IV. Delegacia de Acidentes Subseçao 1.2.1 Da Delegacia de Crimes Contra o Patrimônio
 
-**Art. 25** - A Delegacia de Crime Contra o Patrimônio compete pre- venir e reprimir os crimes de roubos e furtos, falsificações e defrauda ções, furtos de veículos, estelionatos e danos contra o patrimônio.
+**Art. 25** - A Delegacia de Crime Contra o Patrimônio compete prevenir e reprimir os crimes de roubos e furtos, falsificações e defrauda ções, furtos de veículos, estelionatos e danos contra o patrimônio.
 
 **Art. 26** - A Delegacia de Crimes Contra o Patrimônio compreende: I. Seção de Roubos e Furtos
 
@@ -253,7 +253,7 @@ Subseção 1.2.2 Da Delegacia de Polícia Interestadual
 
 Subseção 1.2.3 Da Delegacia de Investigações e Capturas
 
-**Art. 29** - A Delegacia de Investigações e Capturas tem por fina lidade supervisionar, coordenar, dirigir e executar os serviços de in vestigação e capturas de desertores, insubmissos e foragidos da justi- ça; reprimir a vadiagem, a delinquência e a mendicância, por ociosidad de; e promover as medidas de amparo ao menor abandonado.
+**Art. 29** - A Delegacia de Investigações e Capturas tem por fina lidade supervisionar, coordenar, dirigir e executar os serviços de in vestigação e capturas de desertores, insubmissos e foragidos da justiça; reprimir a vadiagem, a delinquência e a mendicância, por ociosidad de; e promover as medidas de amparo ao menor abandonado.
 
 **Art. 30** - A Delegacia de Investigações e Capturas compreende: I. Seção de Capturas II. Seção de Mendicância e Vadiagem III. Seção de Menores IV. Cartório
 
@@ -273,7 +273,7 @@ Subseção 1.2.2 Da Delegacia de Polícia Interestadual
 
 Subseção 1.2.3 Da Delegacia de Investigações e Capturas
 
-**Art. 29** - A Delegacia de Investigações e Capturas tem por fina lidade supervisionar, coordenar, dirigir e executar os serviços de in vestigação e capturas de desertores, insubmissos e foragidos da justi- ça; reprimir a vadiagem, a delinquência e a mendicância, por ociosidad de; e promover as medidas de amparo ao menor abandonado.
+**Art. 29** - A Delegacia de Investigações e Capturas tem por fina lidade supervisionar, coordenar, dirigir e executar os serviços de in vestigação e capturas de desertores, insubmissos e foragidos da justiça; reprimir a vadiagem, a delinquência e a mendicância, por ociosidad de; e promover as medidas de amparo ao menor abandonado.
 
 **Art. 30** - A Delegacia de Investigações e Capturas compreende: I. Seção de Capturas II. Seção de Mendicância e Vadiagem III. Seção de Menores IV. Cartório
 
@@ -313,7 +313,7 @@ Subseção 3 Do Instituto de Criminalística
 
 Subseção 4 Do Instituto de Identificação
 
-**Art. 36** - O Instituto de Identificação tem por finalidade ofere - cer apoio e meios técnicos e cientifícos aos órgãos da Secretaria, compe- tindo-lhe a execução dos serviços de identificação civil e criminal.
+**Art. 36** - O Instituto de Identificação tem por finalidade ofere - cer apoio e meios técnicos e cientifícos aos órgãos da Secretaria, competindo-lhe a execução dos serviços de identificação civil e criminal.
 
 **Art. 37** - O Instituto de Identificação compreende: I. Serviço de Identificação II. Serviço de Datiloscopia III. Serviço de Arquivo Central
 
@@ -335,7 +335,7 @@ Subseção 5 Do Instituto de Medicina Legal
 
 Subseção 4 Do Instituto de Identificação
 
-**Art. 36** - O Instituto de Identificação tem por finalidade ofere - cer apoio e meios técnicos e cientifícos aos órgãos da Secretaria, compe- tindo-lhe a execução dos serviços de identificação civil e criminal.
+**Art. 36** - O Instituto de Identificação tem por finalidade ofere - cer apoio e meios técnicos e cientifícos aos órgãos da Secretaria, competindo-lhe a execução dos serviços de identificação civil e criminal.
 
 **Art. 37** - O Instituto de Identificação compreende: I. Serviço de Identificação II. Serviço de Datiloscopia III. Serviço de Arquivo Central
 
@@ -357,7 +357,7 @@ Subseção 5 Do Instituto de Medicina Legal
 
 Subseção 4 Do Instituto de Identificação
 
-**Art. 36** - O Instituto de Identificação tem por finalidade ofere - cer apoio e meios técnicos e cientifícos aos órgãos da Secretaria, compe- tindo-lhe a execução dos serviços de identificação civil e criminal.
+**Art. 36** - O Instituto de Identificação tem por finalidade ofere - cer apoio e meios técnicos e cientifícos aos órgãos da Secretaria, competindo-lhe a execução dos serviços de identificação civil e criminal.
 
 **Art. 37** - O Instituto de Identificação compreende: I. Serviço de Identificação II. Serviço de Datiloscopia III. Serviço de Arquivo Central
 
@@ -411,7 +411,7 @@ diretrizes do sistema policial do Piauí, competindo-lhe o estudo e plane' jamen
 
 Parágrafo Único - Os Delegados de Poliícia ou outra autoridade pot licial poderão ser convocados para compor o Conselho de Polícia, quando - necessário, e a critério do Secretário da Justiça e SegurançaPública.
 
-**Art. 45** - Os membros do Conselho de Polícia e os convocados perce- berão gratificação por reunião a que comperecerem, até o limite de 4 (qua tro) reuniões mensais.
+**Art. 45** - Os membros do Conselho de Polícia e os convocados perceberão gratificação por reunião a que comperecerem, até o limite de 4 (qua tro) reuniões mensais.
 
 ##### Seção II Do Conselho Estadual de Trânsito
 
@@ -431,7 +431,7 @@ diretrizes do sistema policial do Piauí, competindo-lhe o estudo e plane' jamen
 
 Parágrafo Único - Os Delegados de Poliícia ou outra autoridade pot licial poderão ser convocados para compor o Conselho de Polícia, quando - necessário, e a critério do Secretário da Justiça e SegurançaPública.
 
-**Art. 45** - Os membros do Conselho de Polícia e os convocados perce- berão gratificação por reunião a que comperecerem, até o limite de 4 (qua tro) reuniões mensais.
+**Art. 45** - Os membros do Conselho de Polícia e os convocados perceberão gratificação por reunião a que comperecerem, até o limite de 4 (qua tro) reuniões mensais.
 
 ##### Seção II Do Conselho Estadual de Trânsito
 
@@ -453,11 +453,11 @@ Capitulo IV Dos Órgãos Descentralizados
 
 ##### Seção II Do Departamento Estadual de Trânsito
 
-**Art. 50** - O Departamento Estadual de Trânsito está sujeito à super visão e controle programático da Secretaria da Justiça e Segurança Públi- ca, na forma da legislação que o instituiu como entidade autárquica.
+**Art. 50** - O Departamento Estadual de Trânsito está sujeito à super visão e controle programático da Secretaria da Justiça e Segurança Pública, na forma da legislação que o instituiu como entidade autárquica.
 
 #### Capítulo V Dos Funcionários Policiais Civis
 
-**Art. 51** - Consideram-se em função policial civil para os efeitos ( desta Lei-Delegada, os ocupantes de cargos em comissão ou função gratificada e os investidos em cargos com atribuições e responsabilidades de na- tureza policial.
+**Art. 51** - Consideram-se em função policial civil para os efeitos ( desta Lei-Delegada, os ocupantes de cargos em comissão ou função gratificada e os investidos em cargos com atribuições e responsabilidades de natureza policial.
 
 **Art. 52** - A função policial, fundada na hierarquia e na disciplina, é incompatível com quaiquer outra atividade.
 
@@ -473,11 +473,11 @@ Capitulo IV Dos Órgãos Descentralizados
 
 ##### Seção II Do Departamento Estadual de Trânsito
 
-**Art. 50** - O Departamento Estadual de Trânsito está sujeito à super visão e controle programático da Secretaria da Justiça e Segurança Públi- ca, na forma da legislação que o instituiu como entidade autárquica.
+**Art. 50** - O Departamento Estadual de Trânsito está sujeito à super visão e controle programático da Secretaria da Justiça e Segurança Pública, na forma da legislação que o instituiu como entidade autárquica.
 
 #### Capítulo V Dos Funcionários Policiais Civis
 
-**Art. 51** - Consideram-se em função policial civil para os efeitos ( desta Lei-Delegada, os ocupantes de cargos em comissão ou função gratificada e os investidos em cargos com atribuições e responsabilidades de na- tureza policial.
+**Art. 51** - Consideram-se em função policial civil para os efeitos ( desta Lei-Delegada, os ocupantes de cargos em comissão ou função gratificada e os investidos em cargos com atribuições e responsabilidades de natureza policial.
 
 **Art. 52** - A função policial, fundada na hierarquia e na disciplina, é incompatível com qualquer outra atividade.
 
@@ -557,7 +557,7 @@ Parágrafo Único - Os níveis de vencimento dos cargos de polícia' são os con
 
 **Art. 66** - Os titulares de cargos em comissão e funções gratifica das, observado o nível hierárquico, serão escolhidos dentre pessoas del reconhecida capacidade, comprovada mediante folha funcional e cuja form mação ou especialização profissional guarde estreita vinculação com as finalidades do órgão.
 
-**Art. 67** - Os cargos em comissão e os de Delegado, obedecida a - hierarquia militar, poderão ser exercidos por Policiais Militares, pos- tos à disposição da Secretaria da Justiça e Segurança Pública.
+**Art. 67** - Os cargos em comissão e os de Delegado, obedecida a - hierarquia militar, poderão ser exercidos por Policiais Militares, postos à disposição da Secretaria da Justiça e Segurança Pública.
 
 Parágrafo Único - O Oficial da Polícia Militar, quando no exercí cio da função de Delegado de Polícia, fará jus a uma gratificação de -
 
@@ -569,7 +569,7 @@ Parágrafo Único - Os níveis de vencimento dos cargos de polícia' são os con
 
 **Art. 66** - Os titulares de cargos em comissão e funções gratifica das, observado o nível hierárquico, serão escolhidos dentre pessoas del reconhecida capacidade, comprovada mediante folha funcional e cuja form mação ou especialização profissional guarde estreita vinculação com as finalidades do órgão.
 
-**Art. 67** - Os cargos em comissão e os de Delegado, obedecida a - hierarquia militar, poderão ser exercidos por Policiais Militares, pos- tos à disposição da Secretaria da Justiça e Segurança Pública.
+**Art. 67** - Os cargos em comissão e os de Delegado, obedecida a - hierarquia militar, poderão ser exercidos por Policiais Militares, postos à disposição da Secretaria da Justiça e Segurança Pública.
 
 Parágrafo Único - O Oficial da Polícia Militar, quando no exercí cio da função de Delegado de Polícia, fará jus a uma gratificação de -
 
@@ -747,7 +747,7 @@ Diretor da Escola de
 
 3 C mento 1 C Policia Superintendente de PO
 
-Diretor do Serviço de Adminis- tração Geral 1 C licia Civil
+Diretor do Serviço de Administração Geral 1 C licia Civil
 
 3 C Diretor do Departamen
 
@@ -775,7 +775,7 @@ de Aministração Geral 2 C Chefe da Secretaria do GAbinete
 
 5 C
 
-Vice-Diretor da Esco- la de Polícia 2 C Delegados Distritais
+Vice-Diretor da Escola de Polícia 2 C Delegados Distritais
 
 Chefe da Central de ° 5 C
 
@@ -1137,19 +1137,19 @@ função correspondente a 50% (cinquenta por cento) do símbolo 1-C, do Anexo I,
 
 **Art. 70** - A implantação dos órgãos da nova estrutura processar-se-á - gradativamente, de acordo com as conveniências da Administração e das disponi bilidades financeiras.
 
-**Art. 71** - Os atos que dispuserem sobre a organização interna da Secre- taria da Justiça e Segurança Pública compreenderão:
+**Art. 71** - Os atos que dispuserem sobre a organização interna da Secretaria da Justiça e Segurança Pública compreenderão:
 
 a) estrutura e competência genérica das diferente unidades e sub-unida des;
 
 b) descentralização e regionalização dos serviços;
 
-c) atribuições específicas dos ocupantes de funções de direção, super- visão e chefia;
+c) atribuições específicas dos ocupantes de funções de direção, supervisão e chefia;
 
 d) fixada de efetivos operacionais de acordo com as reais necessidades de funcionamento de cada órgão regional comprovadas em consonância com os ín dices de incidência criminal.
 
 **Art. 72** - Os ocupantes dos cargos extintos e em extinção serão enquadra dos e aproveitados nos novos cargos, de acordo com processo seletivo, habilita ção ou especialização profissional comprovada e correlação de função.
 
-**§ 19** - Os atuais ocupantes de cargos em comissão de natureza policial - poderão ser aproveitados, provisoriamente, a critério da comissão de enquadra- mento, em cargo de Delegado de Polícia até a respectiva habilitação na forma ' regulamentar.
+**§ 19** - Os atuais ocupantes de cargos em comissão de natureza policial - poderão ser aproveitados, provisoriamente, a critério da comissão de enquadramento, em cargo de Delegado de Polícia até a respectiva habilitação na forma ' regulamentar.
 
 **§ 28** - O enquadramento só se torna definitivo após aprovação do servidor em curso especial da Escola de Polícia.
 
@@ -1165,19 +1165,19 @@ função correspondente a 50% (cinquenta por cento) do símbolo 1-C, do Anexo I,
 
 **Art. 70** - A implantação dos órgãos da nova estrutura processar-se-á - gradativamente, de acordo com as conveniências da Administração e das disponi bilidades financeiras.
 
-**Art. 71** - Os atos que dispuserem sobre a organização interna da Secre- taria da Justiça e Segurança Pública compreenderão:
+**Art. 71** - Os atos que dispuserem sobre a organização interna da Secretaria da Justiça e Segurança Pública compreenderão:
 
 a) estrutura e competência genérica das diferente unidades e sub-unida des;
 
 b) descentralização e regionalização dos serviços;
 
-c) atribuições específicas dos ocupantes de funções de direção, super- visão e chefia;
+c) atribuições específicas dos ocupantes de funções de direção, supervisão e chefia;
 
 d) fixada de efetivos operacionais de acordo com as reais necessidades de funcionamento de cada órgão regional comprovadas em consonância com os ín dices de incidência criminal.
 
 **Art. 72** - Os ocupantes dos cargos extintos e em extinção serão enquadra dos e aproveitados nos novos cargos, de acordo com processo seletivo, habilita ção ou especialização profissional comprovada e correlação de função.
 
-**§ 19** - Os atuais ocupantes de cargos em comissão de natureza policial - poderão ser aproveitados, provisoriamente, a critério da comissão de enquadra- mento, em cargo de Delegado de Polícia até a respectiva habilitação na forma ' regulamentar.
+**§ 19** - Os atuais ocupantes de cargos em comissão de natureza policial - poderão ser aproveitados, provisoriamente, a critério da comissão de enquadramento, em cargo de Delegado de Polícia até a respectiva habilitação na forma ' regulamentar.
 
 **§ 29** - O enquadramento só se torna definitivo após aprovação do servidor em curso especial da Escola de Polícia.
 
@@ -1189,7 +1189,7 @@ d) fixada de efetivos operacionais de acordo com as reais necessidades de funcio
 
 **Art. 74** - Considerar-se-ão extintos todos os órgãos da anterior estrutu ra administrativa da Secretaria da Justiça e Segurança Pública não previstos n nesta Lei-Delegada.
 
-**Art. 74** - Enquanto não for aprovado o Regulamento, vigorará a organiza- ção administrativa atualmente existente.
+**Art. 74** - Enquanto não for aprovado o Regulamento, vigorará a organização administrativa atualmente existente.
 
 **Art. 76** - O POder Executivo expedirá, dentro de 60 (sessenta) dias, o - Regulamento da Secretaria da Justiça e Segurança Pública e o Estatuto da Escola de Polícia.
 
@@ -1199,7 +1199,7 @@ d) fixada de efetivos operacionais de acordo com as reais necessidades de funcio
 
 **Art. 74** - Considerar-se-ão extintos todos os órgãos da anterior estrutu ra administrativa da Secretaria da Justiça e Segurança Pública não previstos n nesta Lei-Delegada.
 
-**Art. 74** - Enquanto não for aprovado o Regulamento, vigorará a organiza- ção administrativa atualmente existente.
+**Art. 74** - Enquanto não for aprovado o Regulamento, vigorará a organização administrativa atualmente existente.
 
 **Art. 76** - O POder Executivo expedirá, dentro de 60 (sessenta) dias, o - Regulamento da Secretaria da Justiça e Segurança Pública e o Estatuto da Escola de Polícia.
 

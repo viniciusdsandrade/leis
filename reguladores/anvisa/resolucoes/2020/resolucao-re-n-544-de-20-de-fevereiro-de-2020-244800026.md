@@ -105,7 +105,7 @@ EM DESACORDO COM A LEGISLAÇÃO VIGENTE
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-NOME DA EMPRESA: bigclim fabricação material de limpeza ltda- me
+NOME DA EMPRESA: bigclim fabricação material de limpeza ltda-me
 
 AUTORIZAÇÃO: 3.06254-1
 

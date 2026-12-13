@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 627 de 28 de novembro de 19 51. Eleva subvenções de institui- ções hospitalares.
+LEI N. 627 de 28 de novembro de 19 51. Eleva subvenções de instituições hospitalares.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislati vo decreta e eu sanciono a seguinte Lei:
 

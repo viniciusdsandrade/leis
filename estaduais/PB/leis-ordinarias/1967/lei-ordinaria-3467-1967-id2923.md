@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - A Polícia Militar do Estado da Paraíba te - rá, para o exercício de 1967, o efetivo de 161 (cento e sessenta e um) oficiais e 3.195 (três mil, cento e noventa e cinco) praças, na forma do quadro anexo.
 
-**Art. 2º** - E assegurada ao militar, nas sedes de uni- dades, quando no exercício de funções de comando e serviço, e, em relação e cabos e soldados, quando em função burocrática, a seguinte gratificação:
+**Art. 2º** - E assegurada ao militar, nas sedes de unidades, quando no exercício de funções de comando e serviço, e, em relação e cabos e soldados, quando em função burocrática, a seguinte gratificação:
 
 a) oficial superior. NCr$ 80,00
 
@@ -43,7 +43,7 @@ f) cabos e soldados .. 4,00
 
 OLICADO NO D. OI . -/ 1267
 
-- 2 - comissariado de polícia, poderá fazer jús à gratificação de representação fi- xada em decreto do Poder Executivo, desde que não perceba, a qualquer títu- lo, outras vantagens estranhas à atividade militar.
+- 2 - comissariado de polícia, poderá fazer jús à gratificação de representação fixada em decreto do Poder Executivo, desde que não perceba, a qualquer título, outras vantagens estranhas à atividade militar.
 
 **Art. 3º** - É fixada em NCr$ 0,01 (um centavo novo) por quilômetro a ajuda de custo estabelecida pelo Decreto-Lei n° 428, de 4 de junho de 1943.
 
@@ -53,7 +53,7 @@ OLICADO NO D. OI . -/ 1267
 
 **Parágrafo único** - Os cabos e soldados receberão a gratificação de que trata êste artigo, em tecido adquirido por uma comissão designada pelo Comandante Geral.
 
-**Art. 69** - É fixada em NCr$ 1,60 (hum cruzeiro e sessenta centavos novos) para oficiais e praças, a etapa de alimentação cria- da pela Lei n° 1. 516, de 30 de agosto de 1956, e regulamentada pelo Decreto n° 1.109, de 2 de dezembro de 1956.
+**Art. 69** - É fixada em NCr$ 1,60 (hum cruzeiro e sessenta centavos novos) para oficiais e praças, a etapa de alimentação criada pela Lei n° 1. 516, de 30 de agosto de 1956, e regulamentada pelo Decreto n° 1.109, de 2 de dezembro de 1956.
 
 **Art. 79** - A família do militar que falecer conceder - -se-á, a título de funeral, a importância correspondente a um mês de venci - mentos, desde que não tenha idêntico direito pelo Montepio do Estado da Pa -
 

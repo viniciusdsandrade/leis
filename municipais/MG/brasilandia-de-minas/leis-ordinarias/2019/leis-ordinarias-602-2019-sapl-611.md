@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/611"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/541/text"
 sha256_fonte: "ae4663a710063fd7b2944569a15092849047976fffc8afdfcf6d3130b0c31638"
-sha256_texto: "ab0450b903fb1d580c53edc3d5494eac5f1e242c5a39cd5889992a6e0a8052a4"
+sha256_texto: "ec3bd2e913848dbab49080c6195ef3d722163c94e31689a9ee2183a55c5d5678"
 capturado_em_fonte: "2026-10-27T19:43:36.271868-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -44,7 +44,7 @@ O repasse dos recursos de que trata está lei fica condicionado a apresentação
 
 Art. 4º.
 
-Fica autorizado a abertura de crédito especial ou suplementar para os fins de que trata o art. 1º, até o limite do valor do repasse, mediante decreto, utilizando como fonte a anulação total ou parcial de dotações constantes do orça- mento vigente.
+Fica autorizado a abertura de crédito especial ou suplementar para os fins de que trata o art. 1º, até o limite do valor do repasse, mediante decreto, utilizando como fonte a anulação total ou parcial de dotações constantes do orçamento vigente.
 
 
 Art. 5º.

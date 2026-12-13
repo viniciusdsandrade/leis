@@ -23,6 +23,6 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Para cumprimento das obrigações decorrentes do arti go anterior autoriza-se o Governador do Estado a abrir o credito especial neces sario.
 
-**Art. 3º** - A prescute lei entrará em vigor no dia 1º de Janei- ro de 1958, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de Maio de 1959; 71º da Proc lamação da República. Забора
+**Art. 3º** - A prescute lei entrará em vigor no dia 1º de Janeiro de 1958, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de Maio de 1959; 71º da Proc lamação da República. Забора
 
 PUBLICADO NO D.O. FESTA DATA 5/1959

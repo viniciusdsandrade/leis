@@ -21,9 +21,9 @@ LEI N.° 3.066 , de 6 de Setembro de 1963 Autoriza a concessão de auxílio e d�
 
 O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado conceder ao Ginásio Diocesano de Itaporanga e ao Ginásio Comerci- al Professor Batista Leite, de Conceição, um auxílio, respectiva- mente, de $ 1.500.000,00 (hum milhão e quinhentos mil cruzeiros) e de ($ 600.000,00 (seiscentos mil cruzeiros), destinados à recu- peração dos prejuizos causados em seus prédios pelas chuvas recen temente caidas.
+**Art. 1º** - Fica o Govêrno do Estado autorizado conceder ao Ginásio Diocesano de Itaporanga e ao Ginásio Comercial Professor Batista Leite, de Conceição, um auxílio, respectivamente, de $ 1.500.000,00 (hum milhão e quinhentos mil cruzeiros) e de ($ 600.000,00 (seiscentos mil cruzeiros), destinados à recuperação dos prejuizos causados em seus prédios pelas chuvas recen temente caidas.
 
-**Art. 28** - O Chefe do Poder Executivo fica autoriza do a abrir, através da Secretaria de Educação e Cultura, no pre - sente exercício un crédito especial de 0$ 2.100.000,00 (dois mi- lhões e cem mil cruzeiros), para ocorrer às despesas criadas no artigo anterior.
+**Art. 28** - O Chefe do Poder Executivo fica autoriza do a abrir, através da Secretaria de Educação e Cultura, no pre - sente exercício un crédito especial de 0$ 2.100.000,00 (dois milhões e cem mil cruzeiros), para ocorrer às despesas criadas no artigo anterior.
 
 **Art. 32** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

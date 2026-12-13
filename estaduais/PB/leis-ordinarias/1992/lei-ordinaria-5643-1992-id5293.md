@@ -17,7 +17,7 @@ lt GOVERNO DA PARAÍBA
 
 LEI N.º 5. 643 , de 28 de agosto de 1992
 
-Autoriza o Poder Executivo Estadual a contratar, junto à União, operação de crédito interno, para saneamento fi- nanceiro do PARAIBAN - Banco do Esta- do da Paraíba, e dá outras providên- cias.
+Autoriza o Poder Executivo Estadual a contratar, junto à União, operação de crédito interno, para saneamento financeiro do PARAIBAN - Banco do Estado da Paraíba, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
@@ -27,7 +27,7 @@ I - Contratar, junto à União, operação de crédito até o montante de Cr$ 20
 
 II - Vincular, em garantia da operação de crédito e nos limites dos recursos envolvidos, a parcela, que lhe cabe, do Fundo de Participação dos Estados - FPE;
 
-III - Abrir crédito especial, no orçamento da Secre- taria das Finanças, no montante necessário à execução da presente Lei.
+III - Abrir crédito especial, no orçamento da Secretaria das Finanças, no montante necessário à execução da presente Lei.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

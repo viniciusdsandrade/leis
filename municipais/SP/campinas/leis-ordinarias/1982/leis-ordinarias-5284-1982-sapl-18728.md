@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18728"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1982/18728/18728_texto_integral.pdf"
 sha256_fonte: "88b02c9dd08d4d7543edccbc31312ed5af3a74900a1845ace405f75ecbb7e14d"
-sha256_texto: "23e305add76cac884d768d53acfcc318f0d32d9cef1138d05728d00ed09ff0a9"
+sha256_texto: "b76b25d93d1db8d5e9cfe752f11f4753ffe40d68cbe2110990d37cf98d75c445"
 baixado_em: "2026-10-30"
 ---
 
@@ -33,7 +33,7 @@ I - "Área de forma triangular, remanescente do antigo prédio nº 1269 da Rua �
 
 **Artigo 4º** - O pagamento a que se refere o artigo anterior deverá ser feito em
 
-até 5 (cinco) parcelas mensais iguais e sucessivas, a iniciarem-se no prazo de 30 (trinta) dias contados da data da homologação da concorrência, outorgando- se a escritura mediante pacto comissório nos termos do artigo 1.163 do Código Civil.
+até 5 (cinco) parcelas mensais iguais e sucessivas, a iniciarem-se no prazo de 30 (trinta) dias contados da data da homologação da concorrência, outorgando-se a escritura mediante pacto comissório nos termos do artigo 1.163 do Código Civil.
 
 **Parágrafo único** - Não sendo recolhido o preço devido no prazo estabelecido no "caput" deste artigo, poderá o Poder Executivo determinar a anulação da concorrência ou a reavaliação do imóvel, para efeito de atualização do respectivo preço, atendendo ao interesse público.
 

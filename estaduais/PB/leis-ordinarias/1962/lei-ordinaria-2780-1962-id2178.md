@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta 
 
 **Art. 12** - Fica criado no município de Con ceição, o distrito judiciário e administrativo do Cardoso com séde no povoado de igual nome, o qual será elevado à catego - ria de vila.
 
-**Art. 2º** - Os limites da unidade judiciá - ria acima instituída passarao a ser da seguinte maneira: ao Sul partindo da propriedade da Lagoa de Pedra passando pela Estrada Velha que liga ao Estado do Ceará, seguindo pelos sí- tios Malhada de Cobra, Cassiano, Canoas e Campos Verdes. Ao Norte partindo da propriedade Lagoa de Pedra seguindo pela Ro dagem que liga ao Município de Bonito de Santa Fé. Ao Leste com o Município de Bonito. E ao Oeste ainda com o município de Maurití no Ceará.
+**Art. 2º** - Os limites da unidade judiciá - ria acima instituída passarao a ser da seguinte maneira: ao Sul partindo da propriedade da Lagoa de Pedra passando pela Estrada Velha que liga ao Estado do Ceará, seguindo pelos sítios Malhada de Cobra, Cassiano, Canoas e Campos Verdes. Ao Norte partindo da propriedade Lagoa de Pedra seguindo pela Ro dagem que liga ao Município de Bonito de Santa Fé. Ao Leste com o Município de Bonito. E ao Oeste ainda com o município de Maurití no Ceará.
 
 **Art. 3º** - É criado ainda no distrito judi ciário do Cardoso um Cartório de Registro Civil de Pessoas Na
 
@@ -31,4 +31,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta 
 
 - 2 - turais, o qual reger-se-á pela Lei de Organização Judiciária em vigor.
 
-**Art. 4º** - A presente Lei entrará em vigor na da ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de Janeiro de 1962; 73º da Proclamação da Re- pública
+**Art. 4º** - A presente Lei entrará em vigor na da ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 18 de Janeiro de 1962; 73º da Proclamação da República

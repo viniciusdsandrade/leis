@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143658
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143658/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143658"
-sha256_texto: "bc5c1476bebd02f0374b50a3cf172b1efe5acffde8ff86f450883cbb4e50052f"
+sha256_texto: "9d88e3ee049f888a7e56d560aa58e1745222a9c3a2ff0b16ec4bdc327820afdb"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98067, de 27 de março de 2025
@@ -61,7 +61,7 @@ totalmente desengordurada, não especificadas nem compreendidas noutras posiçõ
 
 Nesh da posição 19.01 [...] II. Preparações alimentícias de farinhas, grumos, sêmolas, amidos, féculas ou de extratos de malte, que não contenham cacau ou que contenham menos de 40 %,
 
-em peso, de cacau, calculado sobre uma base totalmente desengordurada, não especificadas nem compreendidas noutras posições. Esta posição compreende um conjunto de preparações alimentícias, à base de farinhas, grumos, sêmolas, amidos, féculas ou de extratos de malte, cuja característica essencial provenha destes constituintes, quer eles predominem ou não em peso ou em volume. A estes diversos componentes principais podem adicionar-se outras substâncias, tais como leite, açúcar, ovos, caseína, albumina, gorduras, óleos, aromatizantes, glúten, corantes, vitaminas, fruta ou outras substâncias destinadas a aumentar- lhes as propriedades dietéticas, ou cacau desde que neste último caso, o teor, em peso, de cacau seja inferior a 40 % calculado sobre uma base totalmente desengordurada (ver as Considerações Gerais do presente Capítulo). [...] Independentemente das preparações excluídas deste Capítulo pelas Considerações Gerais, esta posição não compreende: [...]
+em peso, de cacau, calculado sobre uma base totalmente desengordurada, não especificadas nem compreendidas noutras posições. Esta posição compreende um conjunto de preparações alimentícias, à base de farinhas, grumos, sêmolas, amidos, féculas ou de extratos de malte, cuja característica essencial provenha destes constituintes, quer eles predominem ou não em peso ou em volume. A estes diversos componentes principais podem adicionar-se outras substâncias, tais como leite, açúcar, ovos, caseína, albumina, gorduras, óleos, aromatizantes, glúten, corantes, vitaminas, fruta ou outras substâncias destinadas a aumentar-lhes as propriedades dietéticas, ou cacau desde que neste último caso, o teor, em peso, de cacau seja inferior a 40 % calculado sobre uma base totalmente desengordurada (ver as Considerações Gerais do presente Capítulo). [...] Independentemente das preparações excluídas deste Capítulo pelas Considerações Gerais, esta posição não compreende: [...]
 
 e) Os produtos de padaria inteira ou parcialmente cozidos, necessitando estes últimos de um cozimento suplementar antes de serem consumidos (posição 19.05). [...] Nesh da posição 19.05
 

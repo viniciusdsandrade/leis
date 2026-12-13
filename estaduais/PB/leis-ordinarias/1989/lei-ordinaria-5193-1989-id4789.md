@@ -17,7 +17,7 @@ GOV ÊRNO DA PARAIBA
 
 LEI N.º 5.193 , de 08 de novembro de 19 89
 
-Reaj usta venc imen tos, repre senta ções , grati ficaç ões e prov entos dos serv idore s do Qua- dro de Pess oal da Secr etari a do Trib unal de Con- tas do Estad o da Para íba e dá outr as prov idên - cias .
+Reaj usta venc imen tos, repre senta ções , grati ficaç ões e prov entos dos serv idore s do Quadro de Pess oal da Secr etari a do Trib unal de Contas do Estad o da Para íba e dá outr as prov idên - cias .
 
 O GOV ERNA DOR DO ESTA DO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -41,11 +41,11 @@ o-9'
 
 **Art. 59** - Será concedido, mensalmente, anteci- paçao dos reajustes trimestrais, em índice correspondente a se tenta por cento (70%) do IPC do mês imediatamente anterior.
 
-**Art. 69** - Os mecanismos e processos de correção salarial aplicados em relação aos servidores da Secretaria Ge- ral do Tribunal de Contas do Estado, referidos nos Arts. 49 e 59, serão, no que couber, os mesmos estabelecidos pelo Poder Executivo para a remuneração dos seus servidores.
+**Art. 69** - Os mecanismos e processos de correção salarial aplicados em relação aos servidores da Secretaria Geral do Tribunal de Contas do Estado, referidos nos Arts. 49 e 59, serão, no que couber, os mesmos estabelecidos pelo Poder Executivo para a remuneração dos seus servidores.
 
 **Art. 79** - Esta Lei entrará em vigor na data de sua publicação, produzindo seus efeitos financeiros a partir de 19 de outubro do corrente ano.
 
-**Art. 89** - Revogam-se as disposições em contrá- rio.
+**Art. 89** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de novembro de 1989; 1019 da Proclamação da Re pública.
 

@@ -43,7 +43,7 @@ O GOVERNADOR
 
 -2-
 
-GPC-60 3 Perito de Trânsi to A B c Especi al GPC-60 4 Perito Médico -Legal A 30 B 20 c 10 Especi al 10 GPC-60 5 Perito Odonto -Legal A 15 B 5 c 5 Especi al 3 GPC-60 6 Perito Químic o-Lega l A 15 B 10 c 3 Especi al 2 GPC-60 7 Analis ta de Sistem a Poli- cial A 3 B 2 c 1 Especi al 1
+GPC-60 3 Perito de Trânsi to A B c Especi al GPC-60 4 Perito Médico -Legal A 30 B 20 c 10 Especi al 10 GPC-60 5 Perito Odonto -Legal A 15 B 5 c 5 Especi al 3 GPC-60 6 Perito Químic o-Lega l A 15 B 10 c 3 Especi al 2 GPC-60 7 Analis ta de Sistem a Policial A 3 B 2 c 1 Especi al 1
 
 II - N!VEL ~DIO
 
@@ -87,9 +87,9 @@ II - Perito Crimina l, graduaçã o em qualque r área de curso superio r de ens
 
 III - Perito Médico- Legal, graduaçã o em Mediei- na;
 
-IV - Perito Odonto- Legal, graduaçã o em Odonto- logia;
+IV - Perito Odonto- Legal, graduaçã o em Odontologia;
 
-V - Perito Químico -Legal, graduaçã o em Enge- nharia Química , Bioquím ica ou Farmáci a;
+V - Perito Químico -Legal, graduaçã o em Engenharia Química , Bioquím ica ou Farmáci a;
 
 VI - Analista de Sistema s Policia is, graduaçã o em Processa mento de Dados, Adminis tração ou Economi a.
 
@@ -103,9 +103,9 @@ a Nível de Apoio será exigido certific ado de conclusã o de curso de lQ grau 
 
 **Art. 32** - Esta Lei entra em vigor na data de sua publicaç ão.
 
-Art. 4Q - Revogam -se as disposiç ões em con- trário.
+Art. 4Q - Revogam -se as disposiç ões em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de janeiro de 1991; 1032 da Proclam a- ção da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de janeiro de 1991; 1032 da Proclam ação da Repúbli ca.
 
 rl ~<:;l1--- 'C- TARCf SI 0 DE MIRANDA BURITY GOVERNADOR
 

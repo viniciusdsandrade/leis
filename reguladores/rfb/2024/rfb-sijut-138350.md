@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138350
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138350/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138350"
-sha256_texto: "8f530e97faea0aabb95bbf57b13be79f252a9999a1806b2476f84ca072797d71"
+sha256_texto: "2ee506e0903aca0e0eab845dec77c94c8755808a436c0858564a6e89ef1b2c75"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98119, de 9 de maio de 2024
@@ -64,7 +64,7 @@ Aparelhos telefônicos, incluindo os telefones inteligentes (smartphones) e outr
 
 8517.14 -- Outros telefones para redes celulares ou para outras redes sem fio 8517.14.10 De radiotelefonia, analógicos 8517.14.3 De redes celulares, exceto por satélite 8517.14.4 De telecomunicações por satélite 8517.14.90 Outros
 
-10. A RGC-1 dispõe que as Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente. Por ser um aparelho de rede celular, o produto enquadra- se no item 8717.14.3, que se desdobra nos seguintes subitens:
+10. A RGC-1 dispõe que as Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente. Por ser um aparelho de rede celular, o produto enquadra-se no item 8717.14.3, que se desdobra nos seguintes subitens:
 
 8517.14.3 De redes celulares, exceto por satélite 8517.14.31 Portáteis 8517.14.32 Fixos, sem fonte própria de energia 8517.14.39 Outros
 

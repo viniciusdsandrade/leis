@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DE ALAGOAS
 
-LEI COMPLEMENTAR NO 06/91 ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR NO 01, de 27.03.90 E ADOTA OUTRAS PROVIDÊNCI- AS .
+LEI COMPLEMENTAR NO 06/91 ALTERA DISPOSITIVOS DA LEI COMPLEMENTAR NO 01, de 27.03.90 E ADOTA OUTRAS PROVIDÊNCIAS .
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei Complementar
 
@@ -35,25 +35,25 @@ IV - a arrecadação em pelo menos 01 (um) dos 05 (cinco) dos últimos exercíci
 
 **Art. 39** O Artigo 59 da Lei Complementar n° 01, de 27.03.
 
-"Art. 59 A eleição para Prefeito, Vice-Prefeito e Vereado res do novo Município, deverá ocorrer até 180 (cento e oitenta) dias a- pós a promulgação da lei que o criou e de acordo com Resolução a ser expedida pelo Tribunal Regional Eleitoral até 30 (trinta) dias após
+"Art. 59 A eleição para Prefeito, Vice-Prefeito e Vereado res do novo Município, deverá ocorrer até 180 (cento e oitenta) dias após a promulgação da lei que o criou e de acordo com Resolução a ser expedida pelo Tribunal Regional Eleitoral até 30 (trinta) dias após
 
-promulgação da referida Lei, exceto quando a data criando o novo Muni- cípio vier a ocorrer a menos de 150 (cento e cinquenta) dias da data que marca os 02 (dois) primeiros anos dos mandatos das demais Administrações Municipais em exercício, cabendo então à Assembléia Legislativa Estadu al encaminhar lista Tríplice para nomeação pelo Governador do Estado:
+promulgação da referida Lei, exceto quando a data criando o novo Município vier a ocorrer a menos de 150 (cento e cinquenta) dias da data que marca os 02 (dois) primeiros anos dos mandatos das demais Administrações Municipais em exercício, cabendo então à Assembléia Legislativa Estadu al encaminhar lista Tríplice para nomeação pelo Governador do Estado:
 
 No caso de ocorrer a eleição por Resolução do Tri
 
 **§ 19** bunal Regional Eleitoral, a instalação do Município se dará com
 
-posse conjunta do Prefeito, Vice-Prefeito e Vereadores, as quais de- verão ocorrer até 30 (trinta) dias após a diplomação dos eleitos pelo Juízo Eleitoral.
+posse conjunta do Prefeito, Vice-Prefeito e Vereadores, as quais deverão ocorrer até 30 (trinta) dias após a diplomação dos eleitos pelo Juízo Eleitoral.
 
-**§ 29** A eleição do Administrador Municipal deverá ocor- rer em Sessão Extraordinária 30 (trinta) dias após a promulgação da
+**§ 29** A eleição do Administrador Municipal deverá ocorrer em Sessão Extraordinária 30 (trinta) dias após a promulgação da
 
-Lei que criou o Município, através de escrutínio secreto, por meio de cédula eleitoral contendo os nomes dos candidatos indicados pelos Senhores Deputados, sendo eleito o candidato que obtiver o maior nú- mero de votos válidos.
+Lei que criou o Município, através de escrutínio secreto, por meio de cédula eleitoral contendo os nomes dos candidatos indicados pelos Senhores Deputados, sendo eleito o candidato que obtiver o maior número de votos válidos.
 
 **§ 39** Os candidatos indicados pelos Senhores Deputados de verão preencher os mesmos requisitos estabelecidos pela Legislação E leitoral para os candidatos a Prefeito nas eleições gerais.
 
-**§ 49** Aplica-se ao Administrador de Município e seus pa- rentes, o disposto no § 79 do artigo 14 da Constituição Federal.
+**§ 49** Aplica-se ao Administrador de Município e seus parentes, o disposto no § 79 do artigo 14 da Constituição Federal.
 
-**§ 59** A posse do Administrador eleito deverá ocorrer em sessão solene perante a Assembléia Legislativa Estadual até 30 (trin- ta) dias após sua eleição.
+**§ 59** A posse do Administrador eleito deverá ocorrer em sessão solene perante a Assembléia Legislativa Estadual até 30 (trinta) dias após sua eleição.
 
 **§ 69** O Administrador Municipal poderá ser destituído pe la maioria dos 2/3 (dois terços) da Assembléia Legislativa Estadual, resguardados os seguintes preceitos:
 
@@ -61,20 +61,20 @@ I - Por solicitação do Governador do Estado;
 
 II - Por representação de 2/3 ou mais Deputados;
 
-III - Por representação popular, assinada por 1/3 (um ter- ço) dos eleitores domiciliados ou residentes há mais de 01 (um) ano no Novo Município, com as assinaturas, dos signatários reconhecidas em Cartório Público.
+III - Por representação popular, assinada por 1/3 (um terço) dos eleitores domiciliados ou residentes há mais de 01 (um) ano no Novo Município, com as assinaturas, dos signatários reconhecidas em Cartório Público.
 
-**§ 79** Caso ocorra a solicitação ou representação para des tituição do administrador, a Assembléia Legislativa deverá se manifes tar em Sessão Extraordinária especialmente convocada com esta finali- dade, no prazo de 30 (trinta) dias a contar da data do recebimento da representação ou solicitação dos interessados.
+**§ 79** Caso ocorra a solicitação ou representação para des tituição do administrador, a Assembléia Legislativa deverá se manifes tar em Sessão Extraordinária especialmente convocada com esta finalidade, no prazo de 30 (trinta) dias a contar da data do recebimento da representação ou solicitação dos interessados.
 
-**§ 89** Caso seja destituído o Administrador Municipal, Presidente da Assembléia Legislativa na mesma sessão convocará Sessão Extraordinária para 30 (trinta) minutos após o encerramento da anteri- or para que seja procedida nova eleição de acordo com o que determina a presente lei."
+**§ 89** Caso seja destituído o Administrador Municipal, Presidente da Assembléia Legislativa na mesma sessão convocará Sessão Extraordinária para 30 (trinta) minutos após o encerramento da anterior para que seja procedida nova eleição de acordo com o que determina a presente lei."
 
 **Art. 49** O artigo 89 da Lei Complementar n° 01, de 27.03.
 
-"Art. 89 Os encargos, bem como todas as obrigações so- ciais e trabalhistas, inclusive quaisquer indenizações dos servidores Municipais que prestam seus serviços na área do novo Município, conti nuarão a ser de responsabilidade do novo Município somente a partir da data que o mesmo receber a primeira parcela dos Tributos Estaduais ou Federais, a ele devido.
+"Art. 89 Os encargos, bem como todas as obrigações sociais e trabalhistas, inclusive quaisquer indenizações dos servidores Municipais que prestam seus serviços na área do novo Município, conti nuarão a ser de responsabilidade do novo Município somente a partir da data que o mesmo receber a primeira parcela dos Tributos Estaduais ou Federais, a ele devido.
 
-Parágrafo Único - O Administrador Municipal poderá requi- sitar perante o Prefeito do Município ou dos Prefeitos dos Municípios de origem, para serviços imediatos no novo Município, quaisquer dos estiverem funcionários do Município ou dos Municípios de origem que prestando serviço na área do novo Município".
+Parágrafo Único - O Administrador Municipal poderá requisitar perante o Prefeito do Município ou dos Prefeitos dos Municípios de origem, para serviços imediatos no novo Município, quaisquer dos estiverem funcionários do Município ou dos Municípios de origem que prestando serviço na área do novo Município".
 
 **Art. 59** O artigo 99 da Lei Complementar n° 01, de 27.03.
 
-"Art. 99 Os prédios, utensílios e mobiliários de uso pú- blico do município ou dos municípios de origem que se situarem no no- vo município, passarão a pertencer sem ônus ou indenização devida ao novo município, a partir da data da sanção da Lei criando o mesmo".
+"Art. 99 Os prédios, utensílios e mobiliários de uso público do município ou dos municípios de origem que se situarem no novo município, passarão a pertencer sem ônus ou indenização devida ao novo município, a partir da data da sanção da Lei criando o mesmo".
 
 **Art. 69** Esta lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. PALACIO MARECHAL FLORIANO, em Maceió, 18 de de 1991, 1039 da República. навою видя GERALDO BULHOES Ival Peixoto ridião | /acn.

@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei7313.doc); promulgaçã
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/7313/1997"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761c9ec5b6011cbe819e1d050e"
 sha256_fonte: "e6256c8e1d8ac22326a4cb9f14509a93e424bc5072e284a69404b96f1efb5b62"
-sha256_texto: "9b86b4583babdc2c40b533e7105d8e880a40cfc06191a781957e0d2654f3441a"
+sha256_texto: "0974fa204d9668fd407a447400198371629e8dfb8f19ce379e91c9001a36e23e"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -25,7 +25,7 @@ revogada: null
 
 O Povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Passa a denominar- se Maria de Souza Alves a Rua Onze (cód. 123.448) do Bairro dos Manacas.
+**Art. 1°** - Passa a denominar-se Maria de Souza Alves a Rua Onze (cód. 123.448) do Bairro dos Manacas.
 
 **Art. 2°** - O Executivo providenciará a colocação de placas indicativas, bem como a devida comunicação à CEMIG, à COPASA, à ECT e à TELEMIG.
 

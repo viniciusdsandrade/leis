@@ -35,7 +35,7 @@ I- ........................................................................... .
 
 ll- ................................................................. .
 
-**Parágrafo único.** Considera-se organização policial- militar a Casa Militar do Governador, sendo os cargos vinculados às Gerências da Área Finalística ocupados exclusivamente por policial militar em serviço ativo, para fins do disposto na Lei nº 3.909, de 14 de julho de 1977, e suas alterações .
+**Parágrafo único.** Considera-se organização policial-militar a Casa Militar do Governador, sendo os cargos vinculados às Gerências da Área Finalística ocupados exclusivamente por policial militar em serviço ativo, para fins do disposto na Lei nº 3.909, de 14 de julho de 1977, e suas alterações .
 
 . .. .. .. . .. . . ........................... ............... ......... ······ V' ~··
 

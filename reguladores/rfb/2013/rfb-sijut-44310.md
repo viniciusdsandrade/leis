@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/44310/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/44310/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "44310"
-sha256_texto: "b1d6f8bad750b72276268828389223fc27a4f4498a6317179d29a4d17cdcbae2"
+sha256_texto: "f501be2d674e02908d52e975f85f1374f0f88cefd99594753899ad8827b65057"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/BSB nº 40, de 30 de julho de 2013
@@ -23,7 +23,7 @@ Declara Cancelada Inscrição no Cadastro de Imóveis Rurais da Receita Federal 
 
 O DELEGADO DA RECEITA FEDERAL DO BRASIL EM BRASÍLIA,, no uso das suas atribuições, definidas no Regimento Interno da Secretaria da Receita Federal do Brasil, aprovado pela Portaria MF nº 203, de 14.05.2012, e consoante os arts. 11, 12 e 18, da IN RFB nº 830, de 18 de março de 2008, declara:
 
-**Art. 1º.** Fica cancelada no Cadastro de Imóveis Rurais CAFIR a inscrição do imóvel rural de NIRF 6.517.0199, de nome “Chá-cara Campestre”, área de 5,6ha, localizada na entrada de Planaltina a Esq, município de Brasília/DF, em virtude de decisão administrativa fundamentada em duplicidade cadastral, conforme despacho proferido nos autos do processo administrativo nº 10166.001740/200971.
+**Art. 1º.** Fica cancelada no Cadastro de Imóveis Rurais CAFIR a inscrição do imóvel rural de NIRF 6.517.0199, de nome “Chácara Campestre”, área de 5,6ha, localizada na entrada de Planaltina a Esq, município de Brasília/DF, em virtude de decisão administrativa fundamentada em duplicidade cadastral, conforme despacho proferido nos autos do processo administrativo nº 10166.001740/200971.
 
 **Art.2º** O presente Ato Declaratório Executivo produz efeitos retroativos à data de 01/01/2008.
 

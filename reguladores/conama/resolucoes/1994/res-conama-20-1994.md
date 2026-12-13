@@ -25,13 +25,13 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe 
 
 **Parágrafo único.** Para efeito desta Resolução, aparelho eletrodoméstico é aparelho elétrico projetado para utilização residencial ou semelhante, conforme definição da NBR-6514.
 
-**Art. 2o** Os ensaios para medição dos níveis de potência sonora, para fins desta Resolu- ção, deverão ser realizados exclusivamente por laboratórios devidamente credenciados, conforme as normas internacionais da ISO 4871 e suas referências ou de acordo com normas nacionais que venham a ser adotadas.
+**Art. 2o** Os ensaios para medição dos níveis de potência sonora, para fins desta Resolução, deverão ser realizados exclusivamente por laboratórios devidamente credenciados, conforme as normas internacionais da ISO 4871 e suas referências ou de acordo com normas nacionais que venham a ser adotadas.
 
 **Art. 3o** O fabricante de eletrodoméstico ou seu representante legal e importador deverão solicitar ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA a obtenção do Selo Ruído para toda sua linha de fabricação, encaminhando, para tanto, a relação completa de seus modelos.
 
 **Art. 4o** O fabricante do eletrodoméstico, seu representante legal e importador são responsáveis pela realização dos ensaios exigidos, devendo manter arquivo atualizado e permanente com todas as medições dos aparelhos e modelos comercializados, em versão original ou modificados.
 
-**Art. 5o** O Ministério do Meio Ambiente e da Amazônia Legal - MMA84, com o assessora- mento do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBA
+**Art. 5o** O Ministério do Meio Ambiente e da Amazônia Legal - MMA84, com o assessoramento do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBA
 
 83 Decreto revogado pelo Decreto no 2.619, de 5 de julho de 1998. 84 O Ministério do Meio Ambiente e da Amazônia Legal passou a denominar-se Ministério do Meio Ambiente, dos Recursos Hídricos e da Amazônia Legal pela MPV nº 813, de 1º de janeiro de 1995, transformado em Lei no 9.649, de 26 de maio de 1998, sendo hoje denominado Ministério do Meio Ambiente pela Medida Provisória no 1.795, de 1º de janeiro de 1999, reeditada na MP nº 2.216-37, de 31 de agosto de 2001.
 

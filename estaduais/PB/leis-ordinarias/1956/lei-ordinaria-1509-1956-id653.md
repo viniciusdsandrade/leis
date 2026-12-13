@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA
 
 LEI N. 1.509 de 17 de de 1956 agosto Concede dilatação do prazo de Isenção de impostos e taxas estada
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei: Art. le - Fica dilatado de dez (10) para vin- te (20) anos, o prazo da isenção de impostos e taxas estaduais conceuida pela Le1 ne 993, de 17 de dezembro de 1953, à "Emprô- sa Teone Moinho do Bras1l S/A Comrecial Industrial Agrícolại
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei: Art. le - Fica dilatado de dez (10) para vinte (20) anos, o prazo da isenção de impostos e taxas estaduais conceuida pela Le1 ne 993, de 17 de dezembro de 1953, à "Emprô- sa Teone Moinho do Bras1l S/A Comrecial Industrial Agrícolại
 
 **Art. 20** - A presente Lei entrará em vigor na data de sua publicação, revogadas as dispesições em contrário. Palácio do Govêrno do Estado da Paraíba, em 17 de agosto de 1956, 682 da Proclamação da República.
 

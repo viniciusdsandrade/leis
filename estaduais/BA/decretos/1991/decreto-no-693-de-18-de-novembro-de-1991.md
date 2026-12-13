@@ -182,7 +182,7 @@ h) efetuar depósitos bancários dos recolhimentos pertinentes ao órgão;
 
 i) proceder à emissão e cancelamento de cheques e outros instrumentos de pagamento efetuados ou autorizados;
 
-j) elaborar e analisar boletins orçamentário- financeiros e demonstrativos de disponibilidade de caixa;
+j) elaborar e analisar boletins orçamentário-financeiros e demonstrativos de disponibilidade de caixa;
 
 l) analisar processos de prestação de contas referentes à convênios celebrados com as Prefeituras Municipais e outras entidades, com vistas à liberação das parcelas dos convênios;
 

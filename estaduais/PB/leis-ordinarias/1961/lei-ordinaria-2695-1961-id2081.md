@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.695 de 28 de dezembro de 1961 Autoriza o Govêrno do Estado a conceder uma pensao - mensal a D. Júlia Lira de Sou- za viúva do Agente Fiscal, Mano el de Oliveira Sousa. • Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+LEI N. 2.695 de 28 de dezembro de 1961 Autoriza o Govêrno do Estado a conceder uma pensao - mensal a D. Júlia Lira de Souza viúva do Agente Fiscal, Mano el de Oliveira Sousa. • Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - Fica o Poder Executivo autorizado a conceder a D. Júlia Lira de Sousa, viúva do Agente Fiscal, Manoel de Oliveira- Sousa, uma pensão mensal de (r$ 3.000,00 (três mil cruzeiros).
 

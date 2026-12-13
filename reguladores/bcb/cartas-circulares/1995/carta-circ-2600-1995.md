@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002600
 
-Esclarece a respeito da exigencia de certidao negativa perante o Fundo de Garantia de Tempo de Servico (FGTS) pa- ra fins de obtencao de assistencia fi- nanceira do Banco Central.
+Esclarece a respeito da exigencia de certidao negativa perante o Fundo de Garantia de Tempo de Servico (FGTS) para fins de obtencao de assistencia financeira do Banco Central.
 
-Esclarecemos que, nos termos do art. 27 da Lei n. 8.036, de 11.05.90, a exigencia de Certidao Negativa perante o Fundo de Garantia de Tempo de Servico (FGTS), quando da concessao de assis- tencia financeira por parte do Banco Central, e aplicavel exclusiva- mente as instituicoes financeiras oficiais.
+Esclarecemos que, nos termos do art. 27 da Lei n. 8.036, de 11.05.90, a exigencia de Certidao Negativa perante o Fundo de Garantia de Tempo de Servico (FGTS), quando da concessao de assistencia financeira por parte do Banco Central, e aplicavel exclusivamente as instituicoes financeiras oficiais.
 
 Brasilia, 29 de novembro de 1995
 

@@ -17,7 +17,7 @@ m GOVERNO DA PARA1BA
 
 LEIN. 0 5.759 , de 12 de julho de 1993
 
-Altera os artigos 49 e 50 da Lei nQ 5.701, de 08 de janeiro de 1993, que dispõe sobre a remuneração dos inte- grantes da Polícia Militar do Estado da Paraíba, e dá outras providências .
+Altera os artigos 49 e 50 da Lei nQ 5.701, de 08 de janeiro de 1993, que dispõe sobre a remuneração dos integrantes da Polícia Militar do Estado da Paraíba, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei;
 
@@ -31,7 +31,7 @@ II - Aquisição de Fardamentos para a Polícia Militar;
 
 **Art. 50** - t o Poder Executivo autorizado a abrir cre dito especial no orçamento do exercício de 1993, destinado a cobeE tura das despesas previstas nos itens I e II do artigo anterior,no valor de Cr$ 480.000.000.0 00,00 (quatrocentos e oitenta bilhões de cruzeiros)".
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogam-se as disposições em contrário.
 

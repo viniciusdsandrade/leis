@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica autorizado o Govêrno do Estado a conceder a subvenção anual de ($ 12.000,00 ao Centro de Saúde Pio XII, de São Mamede, abrindo para êsse fim no corrente exag cicio, na Secretaria da Saúde, crédito especial relativo àque la importância.
 
-**Art. 22** - O pagamento da mencionada quantia, far- se-á mediante prova do registro de pessoa juridica de direito privado beneficiada nesta lei.
+**Art. 22** - O pagamento da mencionada quantia, far-se-á mediante prova do registro de pessoa juridica de direito privado beneficiada nesta lei.
 
 Art. 3ª - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João MIL/.

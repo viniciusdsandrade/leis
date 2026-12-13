@@ -25,7 +25,7 @@ DECRETA:
 
 **Art. 2º** O Contrato de Impacto Social – CIS tem por finalidade o atingimento de metas de relevante interesse social, baseado na remuneração de uma ou mais pessoas jurídicas de direito público ou privado, com ou sem fins lucrativos, a fim de que entreguem resultados previamente fixados pela administração pública e verificados e avaliados por agente independente.
 
-**Art. 3º** A celebração do Contrato de Impacto Social – CIS será precedida de licitação na modalidade pregão ou concorrência e no tipo menor preço ou técnica e preço, observando- se as regras gerais dispostas na Lei nº 8.666, de 21 de junho de 1993, podendo haver a inversão das fases da licitação nos termos da legislação vigente.
+**Art. 3º** A celebração do Contrato de Impacto Social – CIS será precedida de licitação na modalidade pregão ou concorrência e no tipo menor preço ou técnica e preço, observando-se as regras gerais dispostas na Lei nº 8.666, de 21 de junho de 1993, podendo haver a inversão das fases da licitação nos termos da legislação vigente.
 
 **Parágrafo único.** Nos casos em que as soluções disponíveis no mercado necessitem de adaptação para o cumprimento do objeto do contrato ou que todas as especificações técnicas não possam ser previamente definidas pelo poder público, a administração pública poderá, a seu critério de oportunidade e conveniência, proceder à licitação através de diálogo competitivo, na qual os concorrentes poderão dialogar com o órgão licitante para que seja identificada a melhor solução que atenda à necessidade da administração, desde que estabelecidos critérios mínimos para participação no certame.
 

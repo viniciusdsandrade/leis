@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA
 
-Decreto - Lei n. 225 de 31 de DEZEMBRO de 1911 Abre um credito especial á Secretaria da Fazenda de 550:000$000 e dá outras providencias. O Interventor Federal: NO ESTADO DA PARAIBA, usando das atribuições que lhe são confe- ridas pelo art. 6º, inciso IV, do Decreto-lei Federal n° 1202 de 8 de abril de 1939, e com aprovação do Departamento Administrati- vo do Estado, DECRETA:
+Decreto - Lei n. 225 de 31 de DEZEMBRO de 1911 Abre um credito especial á Secretaria da Fazenda de 550:000$000 e dá outras providencias. O Interventor Federal: NO ESTADO DA PARAIBA, usando das atribuições que lhe são conferidas pelo art. 6º, inciso IV, do Decreto-lei Federal n° 1202 de 8 de abril de 1939, e com aprovação do Departamento Administrativo do Estado, DECRETA:
 
-ART. 1º - E aberto o crédito especial de Rs. 550:000$000 á Secretaria da Fazenda para ocorrer ao pagamento da restituição de impostos cobrados indevidamente a Cia. Paraiba de Cimento Por- tland S/½ e contas da mesma Companhia, as quais deixaram de ser empenhadas em exercicios anteriores e devidamente reconhecidas pe- lo Estado.
+ART. 1º - E aberto o crédito especial de Rs. 550:000$000 á Secretaria da Fazenda para ocorrer ao pagamento da restituição de impostos cobrados indevidamente a Cia. Paraiba de Cimento Portland S/½ e contas da mesma Companhia, as quais deixaram de ser empenhadas em exercicios anteriores e devidamente reconhecidas pelo Estado.
 
-ART. 28 - Considera se recursof para o presente crédito es- pecial o saldo das reduções constantes do decreto-lei nº 2 2 7 e parte do exeesso verificado na arrecadação deste emercicio.
+ART. 28 - Considera se recursof para o presente crédito especial o saldo das reduções constantes do decreto-lei nº 2 2 7 e parte do exeesso verificado na arrecadação deste emercicio.
 
 ART. 31 - Revogam-se as disposições em contrario, tendo êste decreto a vigência de dois exercicios.
 
-( Decreto-lei n° 225 de 31 de Dezembro de 1941 ) 2ª Folha JOAO FESSOA, 31 de Dezembro de 1941, 53º da Procla- mação da Republica. Puj bar nein Tig net Fica bater PUELICADO NO ORGÃO OFICIAL DE ONTEM DATADO.
+( Decreto-lei n° 225 de 31 de Dezembro de 1941 ) 2ª Folha JOAO FESSOA, 31 de Dezembro de 1941, 53º da Proclamação da Republica. Puj bar nein Tig net Fica bater PUELICADO NO ORGÃO OFICIAL DE ONTEM DATADO.

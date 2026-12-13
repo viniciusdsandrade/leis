@@ -18,7 +18,7 @@ baixado_em: 2026-11-21
 
 CARTA-CIRCULAR N°439
 
-Aos Bancos de Investimento, Sociedades de Crédito, Financiamento e Investimento Socie-dades de Arrendamento Mercantil
+Aos Bancos de Investimento, Sociedades de Crédito, Financiamento e Investimento Sociedades de Arrendamento Mercantil
 
 Comunicamos que o mapa contendo a relação dos vinte maiores devedores e a distribuição percentual das operações ativas da instituição deve ser encaminhado ao Banco Cen- tral/Departamento de Fiscalização do Mercado de Capitais.
 

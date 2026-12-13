@@ -21,7 +21,7 @@ CONSIDERA de utilidade pública a Fundação Rede Amazônica de Rádio e televis
 
 **Art. 1º** - Fica considerada de Utilidade pública a Fundação Rede Amazônica, com sede e foro na Cidade de Manaus, Capital do Estado do Amazonas.
 
-Parágrafo Único - Incumbe à Secretaria de Estado da Justi-ça, Segurança Publica e Cidadania, nos termos da Lei nº 86, de 04 de dezembro de 1963, o exame da documentação aMLMF:. que se refere o citado Di-ploma Legal no seu artigo 1º, Alterado pela Lei nº 15, de 01 de agosto de 1 966.
+Parágrafo Único - Incumbe à Secretaria de Estado da Justiça, Segurança Publica e Cidadania, nos termos da Lei nº 86, de 04 de dezembro de 1963, o exame da documentação aMLMF:. que se refere o citado Diploma Legal no seu artigo 1º, Alterado pela Lei nº 15, de 01 de agosto de 1 966.
 
 **Art. 2º** - Revogam-se as disposições em contrario.
 

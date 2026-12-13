@@ -21,10 +21,10 @@ LEI Nº 680, de 20 de dez embro de 1951. Autoriza a construção de açudes nos 
 
 O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinite Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autori- zado a construir açudes nos lugares denominados Sulapa e Gan- gorra, distrito de Queimadas, do Municipio de Campina Grande; Vaca Brava, distrito de Arueiras, municipio de Umbuzeiro, e São Francisco, municipio de Soledade, podendo estas constru - ções serem feitas em cooperação com o Govêrno Federal.
+**Art. 19** - Fica o Govêrno do Estado autorizado a construir açudes nos lugares denominados Sulapa e Gangorra, distrito de Queimadas, do Municipio de Campina Grande; Vaca Brava, distrito de Arueiras, municipio de Umbuzeiro, e São Francisco, municipio de Soledade, podendo estas constru - ções serem feitas em cooperação com o Govêrno Federal.
 
 **Art. 20** - Fica o Poder Exetutivo autorizado a abrir o crédito necessário para a execução da presente Lei.
 
-**Art. 30** - Es'a Le1 entrará em vigor na da- ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1951; 630 da Proclamação da Rerublica. Ini Femand мила
+**Art. 30** - Es'a Le1 entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1951; 630 da Proclamação da Rerublica. Ini Femand мила
 
 Publicada no DIARIO OFICIAL desta data. SECRETARIA DO GOVIANO, 82¿Dezembro-1951

@@ -19,7 +19,7 @@ LEI Nº 1863 de 06/09/1988
 
 AUTORIZA o Chefe do Poder Executivo a contratar empréstimo externo até o valor de 50.000,00, (Cinqüenta Mil Dólares Norte-Americanos)
 
-**Art. 1º** - É o Chefe do Poder Executivo autorizado a contratar, nos termos e condições estabelecidas pelo Banco Central do Brasil e mediante autorização do Sena-do Federal, empréstimo externo junto a agentes financeiros argentinos, até o valor de US$ 50.000,000.00 ( CINQUENTA MILHÕES DE DÓLARES NORTE-AMERICANOS ) ou o seu equivalente em outras moedas.
+**Art. 1º** - É o Chefe do Poder Executivo autorizado a contratar, nos termos e condições estabelecidas pelo Banco Central do Brasil e mediante autorização do Senado Federal, empréstimo externo junto a agentes financeiros argentinos, até o valor de US$ 50.000,000.00 ( CINQUENTA MILHÕES DE DÓLARES NORTE-AMERICANOS ) ou o seu equivalente em outras moedas.
 
 **Art. 2º** - Os recursos do empréstimo destinam-se à execução de obras e serviços na área de saúde do Estado do Amazonas.
 

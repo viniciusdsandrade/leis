@@ -21,7 +21,7 @@ LEI N° 4.636, DE 31 DE OUTUBRO DE 2019. Dispõe sobre a criação da "Semana da
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Institui no âmbito do Estado de Rondônia a "Semana da Mulher Rural"' que realizar- se-á na última semana do mês de maio de cada ano, com os seguintes objetivos:
+**Art. 1°.** Institui no âmbito do Estado de Rondônia a "Semana da Mulher Rural"' que realizar-se-á na última semana do mês de maio de cada ano, com os seguintes objetivos:
 
 I - promover debates, palestras e outros eventos acerca da importância da mulher na agricultura familiar;
 

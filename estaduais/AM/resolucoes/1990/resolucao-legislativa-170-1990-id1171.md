@@ -21,7 +21,7 @@ Ementa: CORRIGE valores dos cargos comissionados do Quadro de Pessoal do Poder L
 
 Texto:
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do estabelece a alínea “i”, do inciso I, do artigo 12, da Resolução Legislativa nº 103, de 10 de dezem-bro de 1980 - Regimento Interno - faz saber aos que a presente virem que promulga a seguinte
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do estabelece a alínea “i”, do inciso I, do artigo 12, da Resolução Legislativa nº 103, de 10 de dezembro de 1980 - Regimento Interno - faz saber aos que a presente virem que promulga a seguinte
 
 RESOLUÇÃO LEGISLATIVA
 

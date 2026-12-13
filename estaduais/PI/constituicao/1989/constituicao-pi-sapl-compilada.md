@@ -9067,7 +9067,7 @@ Parágrafo único
 
 Art. 237.
 
-Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo e de harmonizá-lo, racionalmente, com as necessidades do desenvolvimento socioe-conômico para as presentes e futuras gerações.
+Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à coletividade o dever de defendê-lo e preservá-lo e de harmonizá-lo, racionalmente, com as necessidades do desenvolvimento socioeconômico para as presentes e futuras gerações.
 
 § 1º
 

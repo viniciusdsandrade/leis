@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 95 Altera o decreto niạ 409, de 12 de agosto de 1933, que errou o Serri- co de Instruçao e Fiscalização A Assembléa Iegislativo do Estado decrela e eu suncciono a jei seguinte: suborduado á Sceretaria de Agriculara. Comercio. passando a ser Viação e Obras Pu- blicas.
+LEI N. 95 Altera o decreto niạ 409, de 12 de agosto de 1933, que errou o Serri- co de Instruçao e Fiscalização A Assembléa Iegislativo do Estado decrela e eu suncciono a jei seguinte: suborduado á Sceretaria de Agriculara. Comercio. passando a ser Viação e Obras Publicas.
 
-**Art. 2°** - O Serviço de Fumo será orientado officialmente em re- lação á produção, classificação e exportação do rioto
+**Art. 2°** - O Serviço de Fumo será orientado officialmente em relação á produção, classificação e exportação do rioto
 
-**Art. 3º** - Para os ententos do artigo precedente o Estado sera di adido em zonas funiculas, autendidas por instrutores fiscaes, que presta. rão assistencia technica aos agricultores, enfardadores e exportadores. 4° - O Serviço de Fano será provido de Campos de Experi- mentação e Selecção de Sementes e de esterilizadores para beneficiadoento de fumas de es - o serviço de classitiação de tumo em folha cidea ao standard americano.
+**Art. 3º** - Para os ententos do artigo precedente o Estado sera di adido em zonas funiculas, autendidas por instrutores fiscaes, que presta. rão assistencia technica aos agricultores, enfardadores e exportadores. 4° - O Serviço de Fano será provido de Campos de Experimentação e Selecção de Sementes e de esterilizadores para beneficiadoento de fumas de es - o serviço de classitiação de tumo em folha cidea ao standard americano.
 
 **Art. 6°** - O Govérno baixará o regulamento necessario à perfeta exccução desta lei.
 

@@ -159,7 +159,7 @@ a) organograma com a estrutura societária das partes diretamente envolvidas na 
 
 b) organograma com a estrutura societária do grupo econômico a que tais partes pertencem.
 
-II.5.1. Para fins de resposta a este e aos demais itens deste Anexo, considera- se grupo econômico, cumulativamente:
+II.5.1. Para fins de resposta a este e aos demais itens deste Anexo, considera-se grupo econômico, cumulativamente:
 
 a) As empresas que estejam sob controle comum, interno ou externo; e
 
@@ -409,7 +409,7 @@ ETAPA IX - ANÁLISE DAS CONDIÇÕES DE ENTRADA E RIVALIDADE
 
 IX.1. Considerando o(s) mercado(s) relevante(s) indicado(s) no item V.5, indique a existência de quaisquer barreiras legais ou regulamentares à entrada.
 
-IX.2. Considerando o(s) mercado(s) relevante(s) indicado(s) no item V.5, indique a existência de barreiras relativas ao acesso a insumos ou infra- estruturas ou, ainda, a necessidade de possuir experiência comprovada ou acesso a mão de obra especializada.
+IX.2. Considerando o(s) mercado(s) relevante(s) indicado(s) no item V.5, indique a existência de barreiras relativas ao acesso a insumos ou infra-estruturas ou, ainda, a necessidade de possuir experiência comprovada ou acesso a mão de obra especializada.
 
 IX.3. Considerando o(s) mercado(s) relevante(s) indicado(s) no item V.5, indique a existência de quaisquer restrições criadas pela existência de patentes, de "know how", e de outros direitos de propriedade intelectual, bem como quaisquer restrições criadas pela concessão de licenças relativas a tais direitos.
 
@@ -551,7 +551,7 @@ a) Organograma com a estrutura societária das partes diretamente envolvidas na 
 
 b) Organograma com a estrutura societária do grupo econômico a que tais partes pertencem.
 
-II.5.1. Para fins de resposta a este e aos demais itens deste Anexo, considera- se grupo econômico, cumulativamente:
+II.5.1. Para fins de resposta a este e aos demais itens deste Anexo, considera-se grupo econômico, cumulativamente:
 
 a) As empresas que estejam sob controle comum, interno ou externo; e
 

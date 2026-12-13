@@ -15,19 +15,19 @@ baixado_em: 2026-10-13
 
 LEI N!! 5.273 DE 31 DE MAIO DE 1990.
 
-Concede isenção do Imposto sobre Circulaçã o de Mercadori as e Ser- viços - ICMS - na aquisição d~
+Concede isenção do Imposto sobre Circulaçã o de Mercadori as e Serviços - ICMS - na aquisição d~
 
 autom~veis e dá outras providên-
 
 cias.
 
-Faço saber que o Poder Legislativ o decreta e eu pro- mulgo, nos termos do Art. 65 parágrafo 72 da Constitui ção Estadual, a seguinte Lei: Art. l!! - Ficam isentos do Imposto sobre Circulaçã o de Mercador• as e Serviços - ICMS - os autom~veis de passageir os de at~ 100 HP de potência bruta (SAE), quando adquirido por:
+Faço saber que o Poder Legislativ o decreta e eu promulgo, nos termos do Art. 65 parágrafo 72 da Constitui ção Estadual, a seguinte Lei: Art. l!! - Ficam isentos do Imposto sobre Circulaçã o de Mercador• as e Serviços - ICMS - os autom~veis de passageir os de at~ 100 HP de potência bruta (SAE), quando adquirido por:
 
-I - Motorista s profissio nais que, na data da public~ ção desta LE~ exerçam, comprovad amente, em veículo de sua propried~ de, a atividade de condutor autônomo de passageir os, na condição de titular de autorizaç ão do poder cencedent e, e desde que destinem o autom~vel à utilizaçã o nessa atividade ,na categoria de aluguel (ta- xi);
+I - Motorista s profissio nais que, na data da public~ ção desta LE~ exerçam, comprovad amente, em veículo de sua propried~ de, a atividade de condutor autônomo de passageir os, na condição de titular de autorizaç ão do poder cencedent e, e desde que destinem o autom~vel à utilizaçã o nessa atividade ,na categoria de aluguel (taxi);
 
-II - Motorista s profissio nais autônomos titulares de permissão ou cencessão para exploraçã o do serviço de transport e in- dividual de passageir os ( Taxi), impedidos de continuar exercendo essa atividade em virtude de destruiçã o completa, furto ou roubo do do veículo;
+II - Motorista s profissio nais autônomos titulares de permissão ou cencessão para exploraçã o do serviço de transport e individual de passageir os ( Taxi), impedidos de continuar exercendo essa atividade em virtude de destruiçã o completa, furto ou roubo do do veículo;
 
-III - Cooperati vas de trabalho que sejam permissio - nárias ou concessio nárias de transport es p~blicos de passageir os, , na categoria de aluguel (Taxi ), e desde que se destinem tais vei- culos à autorizaç ão nessa atividade .
+III - Cooperati vas de trabalho que sejam permissio - nárias ou concessio nárias de transport es p~blicos de passageir os, , na categoria de aluguel (Taxi ), e desde que se destinem tais veiculos à autorizaç ão nessa atividade .
 
 JIF.JCA I/. ) ;). OFICIAL DF::.: .).,TA 1-\_t?r r ,(/b\_ \_\_\_ j 19"'° QAJIINJ'.'i . ADOR
 

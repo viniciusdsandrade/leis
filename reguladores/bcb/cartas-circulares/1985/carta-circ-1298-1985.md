@@ -86,7 +86,7 @@ Circular n° 772, de 08.04.83 – At. MNI n° 672.
 
 13 - Os Participantes devem indicar ao Serviço seus representantes credenciados, podendo o Executante recusar o nome proposto ou pedir, a qualquer tempo, a substituição dos representantes indicados.
 
-14 - Os estabelecimentos que não possuam agências em praças centralizadoras de Sistemas Integrados Regionais, mas que as mantenham dentro da região integrada, devem fazer- se representar por portador seu ou, opcionalmente, por um dos Participantes do Serviço, apenas para efeito de encaminhamento e recebimento de documentos, ouvido previamente o Banco Central/Departamento de Operações Bancárias.
+14 - Os estabelecimentos que não possuam agências em praças centralizadoras de Sistemas Integrados Regionais, mas que as mantenham dentro da região integrada, devem fazer-se representar por portador seu ou, opcionalmente, por um dos Participantes do Serviço, apenas para efeito de encaminhamento e recebimento de documentos, ouvido previamente o Banco Central/Departamento de Operações Bancárias.
 
 15 - Também se sujeitam é representação, na forma do item anterior, em caso de interligação de sistemas, os Participantes que, mantendo agência numa praça centralizadora de Sistema Integrado Regional, não a mantêm na praça centralizadora do(s) outro(s) Sistema(s) Integrado(a).
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bananeiras.pb.leg.br/norma/1604"
 fonte_texto: "https://sapl.bananeiras.pb.leg.br/ta/146/text"
 sha256_fonte: "ca47dd5a5b7e539ced5fae2ef074bc5ab9594fd78cb638e61dcd4b54ab8b025b"
-sha256_texto: "7a7f84b102a0490a7c6f7845cfb3d1e6b3ee5051cb86640aaa5dd903c4d8554f"
+sha256_texto: "61af5a37ff2db66a6223b3169de969a336d5743217c2829da7708d3c5d821018"
 capturado_em_fonte: "2026-10-27T17:07:59.723472-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -134,7 +134,7 @@ Nos cursos de capacitação de jovens do Programa Jovem Monitor Cultural deverá
 
 Art. 4º.
 
-Para viabilizar os cursos e os estagios previstos nesta lei, poderá a Municipalidade celebrar convênios com a iniciativa privada, com entidades não- governamentais, com o Governo do Estado da Paraíba e com a União.
+Para viabilizar os cursos e os estagios previstos nesta lei, poderá a Municipalidade celebrar convênios com a iniciativa privada, com entidades não-governamentais, com o Governo do Estado da Paraíba e com a União.
 
 
 Art. 5º.

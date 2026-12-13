@@ -37,6 +37,6 @@ Lei n. Faz alteração na Lei Delegada n° 73,
 
 § 28...
 
-**§ 30** O.Aspirante-a-Oficial que obtiver o 19 lugar na sua turma de formação será promovido ao primeiro posto na data da declaração a Aspiran- te-a-Oficial.
+**§ 30** O.Aspirante-a-Oficial que obtiver o 19 lugar na sua turma de formação será promovido ao primeiro posto na data da declaração a Aspirante-a-Oficial.
 
 **Art.29** - Revogadas as disposições em contrário a presente Lei-Delee gada entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, IL de fUMO dok SECRETARIA DO GOVERNO ¡ Serviço de Administração Geral Prolicado D.O.29)2 de 07de 1913.

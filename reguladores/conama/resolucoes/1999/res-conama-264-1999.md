@@ -23,7 +23,7 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe s�
 
 CAPÍTULO 1 Das Disposições Gerais
 
-**Art. 1o** Esta Resolução aplica-se ao licenciamento de fornos rotativos de produção de clínquer para atividades de co-processamento de resíduos, excetuando-se os resíduos: domiciliares brutos, os resíduos de serviços de saúde, os radioativos, explosivos, organo- clorados, agrotóxicos e afins.
+**Art. 1o** Esta Resolução aplica-se ao licenciamento de fornos rotativos de produção de clínquer para atividades de co-processamento de resíduos, excetuando-se os resíduos: domiciliares brutos, os resíduos de serviços de saúde, os radioativos, explosivos, organoclorados, agrotóxicos e afins.
 
 **Art. 2o** O co-processamento de resíduos deverá atender aos critérios técnicos fixados nesta Resolução, complementados, sempre que necessário, pelos Órgãos Ambientais competentes, de modo a atender as peculiaridades regionais e locais.
 
@@ -33,7 +33,7 @@ CAPÍTULO 1 Das Disposições Gerais
 
 **Art. 5o** O co-processamento de resíduos em fornos de produção de clínquer deverá ser feito de modo a garantir a manutenção da qualidade ambiental, evitar danos e riscos à saúde e atender aos padrões de emissão fixados nesta Resolução.
 
-**Art. 6o** O produto final (cimento) resultante da utilização de resíduos no co-processa- mento em fornos de clínquer, não deverá agregar substâncias ou elementos em quanti- dades tais que possam afetar a saúde humana e o meio ambiente.
+**Art. 6o** O produto final (cimento) resultante da utilização de resíduos no co-processa- mento em fornos de clínquer, não deverá agregar substâncias ou elementos em quantidades tais que possam afetar a saúde humana e o meio ambiente.
 
 **Art. 7o** Os clínqueres e cimentos importados deverão obedecer ao disposto no caput do art. 5o e no inciso VIII do art. 15, desta Resolução.
 
@@ -43,19 +43,19 @@ CAPÍTULO 1 Das Disposições Gerais
 
 ##### Seção I Dos Critérios Básicos para a Utilização de Resíduos
 
-**Art. 8o** São considerados, para fins de co-processamento em fornos de produção de clínquer, resíduos passíveis de serem utilizados como substituto de matéria prima e ou de combustível, desde que as condições do processo assegurem o atendimento às exi- gências técnicas e aos parâmetros fixados na presente Resolução, comprovados a partir dos resultados práticos do plano do Teste de Queima proposto.
+**Art. 8o** São considerados, para fins de co-processamento em fornos de produção de clínquer, resíduos passíveis de serem utilizados como substituto de matéria prima e ou de combustível, desde que as condições do processo assegurem o atendimento às exigências técnicas e aos parâmetros fixados na presente Resolução, comprovados a partir dos resultados práticos do plano do Teste de Queima proposto.
 
 § 1o O resíduo pode ser utilizado como substituto matéria-prima desde que apresente características similares às dos componentes normalmente empregados na produção de clínquer. incluindo neste caso os materiais mineralizadores e/ou fundentes.
 
-§ 2o O resíduo pode ser utilizado como substituto de combustível, para fins de reapro- veitamento de energia, desde que o ganho de energia seja comprovado.
+§ 2o O resíduo pode ser utilizado como substituto de combustível, para fins de reaproveitamento de energia, desde que o ganho de energia seja comprovado.
 
 ##### Seção II Do Licenciamento Ambiental
 
 **Art. 9o** As Licenças Prévia, de Instalação e de Operação para o co-processamento de resíduos em fornos de produção de clínquer serão requeridas previamente aos Órgãos Ambientais competentes, obedecendo os critérios e procedimentos fixados na legislação vigente.
 
-§ 1o Para as fontes novas, poderão ser emitidas Licenças Prévias, de Instalação e Li- cença de Operação que englobem conjuntamente as atividades de produção de cimento e o co-processamento de resíduos nos fornos de produção de clínquer.
+§ 1o Para as fontes novas, poderão ser emitidas Licenças Prévias, de Instalação e Licença de Operação que englobem conjuntamente as atividades de produção de cimento e o co-processamento de resíduos nos fornos de produção de clínquer.
 
-§ 2o Para as fontes existentes, já licenciadas para a produção de cimento, o licencia- mento ambiental específico para o co-processamento somente será concedido quando a unidade industrial, onde se localizar o forno de clínquer, tiver executado todas as medidas de controle previstas na sua Licença de Operação.
+§ 2o Para as fontes existentes, já licenciadas para a produção de cimento, o licenciamento ambiental específico para o co-processamento somente será concedido quando a unidade industrial, onde se localizar o forno de clínquer, tiver executado todas as medidas de controle previstas na sua Licença de Operação.
 
 § 3o O processo de licenciamento será tecnicamente fundamentado com base nos estudos a seguir relacionados, que serão apresentados pelo interessado:
 
@@ -101,19 +101,19 @@ e) forno selecionado para a queima de resíduos;
 
 f) tempo de residência para gases e sólidos, com memória de cálculo;
 
-g) características e especificações dos equipamentos que serão modificados ou adi- cionados em relação aos inicialmente existentes; e
+g) características e especificações dos equipamentos que serão modificados ou adicionados em relação aos inicialmente existentes; e
 
-h) desenho esquemático incluindo modificações, com indicação dos pontos de amos- tragem e parâmetros a serem monitorados.
+h) desenho esquemático incluindo modificações, com indicação dos pontos de amostragem e parâmetros a serem monitorados.
 
 V - em relação à matéria-prima:
 
-a) relação das matérias-primas empregadas na produção do clínquer e suas caracte- rísticas físico-químicas;
+a) relação das matérias-primas empregadas na produção do clínquer e suas características físico-químicas;
 
 b) descrição dos sistemas de alimentação e homogeneização da matéria-prima;
 
 c) taxa de alimentação (t/h); e
 
-d) descrição do processo de realimentação/descarte do particulado retido nos equi- pamentos de controle da poluição atmosférica.
+d) descrição do processo de realimentação/descarte do particulado retido nos equipamentos de controle da poluição atmosférica.
 
 VI - em relação ao combustível:
 
@@ -127,15 +127,15 @@ a) descrição dos ECPs para efluentes gasosos;
 
 b) descrição do sistema de monitoramento das emissões gasosas; e
 
-c) descrição dos procedimentos de amostragem e monitoramento, incluindo freqüên- cia e listagem de todos os parâmetros monitorados.
+c) descrição dos procedimentos de amostragem e monitoramento, incluindo freqüência e listagem de todos os parâmetros monitorados.
 
 VIII - outras informações que forem consideradas necessárias.
 
 ##### Seção IV Do Teste em Branco
 
-**Art. 11.** Após a aprovação do Estudo de Viabilidade de Queima - EVQ, o Órgão Am- biental analisará o Plano de Teste em Branco e aprovará a realização do Teste em Branco visando avaliar o desempenho ambiental da fábrica de cimento sem o co-processamento de resíduos.
+**Art. 11.** Após a aprovação do Estudo de Viabilidade de Queima - EVQ, o Órgão Ambiental analisará o Plano de Teste em Branco e aprovará a realização do Teste em Branco visando avaliar o desempenho ambiental da fábrica de cimento sem o co-processamento de resíduos.
 
-**Art. 12.** Previamente à realização do Teste em Branco, a empresa interessada apresen- tará para aprovação do Órgão Ambiental, o Plano de Teste em Branco, contemplando os requisitos mínimos para execução do teste, abrangendo os seguintes itens:
+**Art. 12.** Previamente à realização do Teste em Branco, a empresa interessada apresentará para aprovação do Órgão Ambiental, o Plano de Teste em Branco, contemplando os requisitos mínimos para execução do teste, abrangendo os seguintes itens:
 
 I - período previsto para a realização do Teste em Branco, com o acompanhamento por parte dos técnicos do Órgão Ambiental;
 
@@ -147,17 +147,17 @@ periodicidade das amostragens;
 
 IV - metodologias de coleta de amostra e de análise a serem empregadas, com os respectivos limites de detecção: as coletas devem ser feitas em triplicata, sendo o tempo mínimo de coleta para material particulado de duas horas;
 
-V - capacidade de operação da unidade durante o teste: a planta deve operar na ca- pacidade prevista para o co-processamento, a qual deve ser mantida enquanto durar o Teste em Branco e, posteriormente, os de queima do resíduo, com uma variação aceitável de até dez por cento;
+V - capacidade de operação da unidade durante o teste: a planta deve operar na capacidade prevista para o co-processamento, a qual deve ser mantida enquanto durar o Teste em Branco e, posteriormente, os de queima do resíduo, com uma variação aceitável de até dez por cento;
 
-VI - parâmetros operacionais que serão monitorados no processo: inclui taxas de alimentação (de combustível, de matérias-primas e de material particulado recirculado), equipamentos de controle operacional, com os respectivos limites de detecção (monito- res contínuos de pressão e temperatura do sistema forno e temperatura na entrada dos equipamentos de controle de poluição atmosférica, emissões de CO e O2);
+VI - parâmetros operacionais que serão monitorados no processo: inclui taxas de alimentação (de combustível, de matérias-primas e de material particulado recirculado), equipamentos de controle operacional, com os respectivos limites de detecção (monitores contínuos de pressão e temperatura do sistema forno e temperatura na entrada dos equipamentos de controle de poluição atmosférica, emissões de CO e O2);
 
 VII - avaliação das emissões atmosféricas para os seguintes parâmetros: material par- ticulado, SOx, NOx, HCl/Cl2, HF e elementos e substâncias inorgânicas listadas nos arts. 28, 29 e 30 desta Resolução; e
 
 VIII - análise quali-quantitativa dos elementos e substâncias inorgânicas presentes no pó retido no equipamento de controle de poluição.
 
-**Art. 13.** Após a realização do Teste em Branco, a empresa apresentará ao Órgão Am- biental o relatório conclusivo do teste, contemplando a verificação dos itens previstos no Plano de Teste em Branco.
+**Art. 13.** Após a realização do Teste em Branco, a empresa apresentará ao Órgão Ambiental o relatório conclusivo do teste, contemplando a verificação dos itens previstos no Plano de Teste em Branco.
 
-**Parágrafo único.** A aprovação do Teste em Branco significa que a instalação atende às exigências do Órgão Ambiental, estando, apta a apresentar um Plano de Teste de Queima - PTQ não estando a empresa autorizada a queimar resíduos e nem mesmo a submeter- se a Testes de Queima.
+**Parágrafo único.** A aprovação do Teste em Branco significa que a instalação atende às exigências do Órgão Ambiental, estando, apta a apresentar um Plano de Teste de Queima - PTQ não estando a empresa autorizada a queimar resíduos e nem mesmo a submeter-se a Testes de Queima.
 
 **Art. 14.** Caso a instalação não atenda às exigências previstas no Teste em Branco, fica proibida a queima de qualquer resíduo.
 
@@ -167,7 +167,7 @@ VIII - análise quali-quantitativa dos elementos e substâncias inorgânicas pre
 
 I - o objetivo do teste;
 
-II - fluxogramas do processo produtivo, com indicação dos pontos de alimentação, descrição e capacidade dos sistemas de alimentação (matéria-prima, combustível e resí- duo), bem como o perfil de temperaturas do sistema;
+II - fluxogramas do processo produtivo, com indicação dos pontos de alimentação, descrição e capacidade dos sistemas de alimentação (matéria-prima, combustível e resíduo), bem como o perfil de temperaturas do sistema;
 
 III - descrição dos equipamentos do sistema forno:
 
@@ -181,7 +181,7 @@ IV - descrição de cada corrente de alimentação:
 
 a) matérias-primas: 1. relação das matérias-primas; 2. características físico-químicas; 3. composições básicas, constando teores de matéria orgânica e cinzas; e 4. taxas de alimentação
 
-b) resíduo: 1. origem, quantidade gerada e estocada; 2. poder calorífico inferior, composição provável, composição elementar e identifi- cação e quantificação das substâncias eventualmente presentes, avaliadas com base no processo gerador do resíduo e que constem das listagens quatro e cinco e seis da NBR- 10004 da ABNT;
+b) resíduo: 1. origem, quantidade gerada e estocada; 2. poder calorífico inferior, composição provável, composição elementar e identificação e quantificação das substâncias eventualmente presentes, avaliadas com base no processo gerador do resíduo e que constem das listagens quatro e cinco e seis da NBR- 10004 da ABNT;
 
 3. taxa de alimentação pretendida; 4. teores de metais; 5. teores de cloro total/cloreto; 6. teores de fluoretos, enxofre, cinzas e umidade; 7. seleção dos “Principais Compostos Orgânicos Perigosos - PCOPs”; e 8. descrição dos procedimentos de mistura de resíduos anteriores à queima.
 
@@ -191,23 +191,23 @@ V - condições operacionais propostas para o Teste de Queima, incluindo tempo d
 
 a) para o caso da alimentação de resíduos em ponto que não seja a extremidade de temperatura mais elevada do forno rotativo, deverá ser demonstrado que haverá condições adequadas e suficientes de tempo de residência, temperatura e concentração de O2, no percurso dos gases, a partir do ponto de alimentação do resíduo, para garantir o nível de eficiência de destruição do(s) PCOP(s) definido(s);
 
-b) para a alimentação de resíduos em regime de batelada (em latões, bombonas, pacotes, ou sem cominuição prévia de quantidades maiores - como, possivelmente, no caso de pneus), o volume de cada batelada e a freqüência de suas alimentações deverão ser estabelecidos de modo a garantir que a rápida volatilização dos compos- tos introduzidos no sistema não promova reduções das concentrações de O2, abaixo das quais seja comprometida a eficiência do processo de destruição térmica destes compostos.
+b) para a alimentação de resíduos em regime de batelada (em latões, bombonas, pacotes, ou sem cominuição prévia de quantidades maiores - como, possivelmente, no caso de pneus), o volume de cada batelada e a freqüência de suas alimentações deverão ser estabelecidos de modo a garantir que a rápida volatilização dos compostos introduzidos no sistema não promova reduções das concentrações de O2, abaixo das quais seja comprometida a eficiência do processo de destruição térmica destes compostos.
 
 VI - descrição do sistema de controle de emissões atmosféricas, de seus equipamentos e de suas condições operacionais;
 
-VII - descrição do destino final dos resíduos gerados no sistema de controle de emis- sões atmosféricas: no caso de existirem etapas de tratamento deste sistema que gerem efluentes líquidos, descrever seus equipamentos e operações, seus parâmetros e condi- ções operacionais e sua proposta de monitoramento para sistemas de tratamento destes efluentes. O mesmo se aplica para os efluentes líquidos gerados em operações de limpeza de pisos e equipamentos, bem como as águas pluviais contaminadas;
+VII - descrição do destino final dos resíduos gerados no sistema de controle de emissões atmosféricas: no caso de existirem etapas de tratamento deste sistema que gerem efluentes líquidos, descrever seus equipamentos e operações, seus parâmetros e condições operacionais e sua proposta de monitoramento para sistemas de tratamento destes efluentes. O mesmo se aplica para os efluentes líquidos gerados em operações de limpeza de pisos e equipamentos, bem como as águas pluviais contaminadas;
 
 VIII - descrição do sistema de análise e controle de qualidade do clínquer, sob o ponto de vista ambiental;
 
-IX - descrição e desenhos esquemáticos de localização de todos os pontos de medi- ção e coleta de amostras para monitoramento da unidade e dos sistemas de controle de emissões e descrição dos sistemas de gerenciamento destes dados;
+IX - descrição e desenhos esquemáticos de localização de todos os pontos de medição e coleta de amostras para monitoramento da unidade e dos sistemas de controle de emissões e descrição dos sistemas de gerenciamento destes dados;
 
-X - lista de parâmetros a serem monitorados na operação do sistema forno, em todas as etapas do co-processamento, relacionando equipamentos utilizados no mo- nitoramento;
+X - lista de parâmetros a serem monitorados na operação do sistema forno, em todas as etapas do co-processamento, relacionando equipamentos utilizados no monitoramento;
 
-XI - lista de parâmetros a serem monitorados em todas as etapas do processo, incluindo, entre outros, metodologias e equipamentos de coleta e análises, seus limites de detecção, freqüências de coletas de dados de amostragem e de medições para: combustíveis, ma- térias-primas, resíduo e correntes de reciclo e de descarte (material particulado, resíduos sólidos gerados, efluentes gasosos e efluentes líquidos);
+XI - lista de parâmetros a serem monitorados em todas as etapas do processo, incluindo, entre outros, metodologias e equipamentos de coleta e análises, seus limites de detecção, freqüências de coletas de dados de amostragem e de medições para: combustíveis, matérias-primas, resíduo e correntes de reciclo e de descarte (material particulado, resíduos sólidos gerados, efluentes gasosos e efluentes líquidos);
 
-XII - descrição do sistema de intertravamento, das condições em que ocorrem a in- terrupção e a retomada da alimentação dos resíduos;
+XII - descrição do sistema de intertravamento, das condições em que ocorrem a interrupção e a retomada da alimentação dos resíduos;
 
-XIII - estimativa dos níveis de emissão resultantes da adoção da taxa de alimentação pretendida, com base no balanço de massa, contemplando os dados de entrada (matéria- prima, combustível, resíduo e reciclos.) e de saída (clínquer, gases da exaustão, material particulado retido no ECP e particulado nos gases emitidos para atmosfera.);
+XIII - estimativa dos níveis de emissão resultantes da adoção da taxa de alimentação pretendida, com base no balanço de massa, contemplando os dados de entrada (matéria-prima, combustível, resíduo e reciclos.) e de saída (clínquer, gases da exaustão, material particulado retido no ECP e particulado nos gases emitidos para atmosfera.);
 
 XIV - cronograma do teste de queima;
 
@@ -215,9 +215,9 @@ XV - identificação dos técnicos envolvidos no teste, incluindo responsabilida
 
 assinados por profissional habilitado, indicando o número do registro no Conselho de Classe Profissional.
 
-**Art. 16.** Após a aprovação do PTQ o interessado fixará a data para o Teste de Queima, em comum acordo com o Órgão Ambiental, que acompanhará todas as operações do teste, bem como o controle e inspeção para a liberação dos lotes de resíduos e o trans- porte destes lotes .
+**Art. 16.** Após a aprovação do PTQ o interessado fixará a data para o Teste de Queima, em comum acordo com o Órgão Ambiental, que acompanhará todas as operações do teste, bem como o controle e inspeção para a liberação dos lotes de resíduos e o transporte destes lotes .
 
-**Art. 17.** Os resíduos não poderão ter sua composição e suas concentrações de conta- minantes alteradas, seja por acréscimo ou substituição de resíduo e / ou contaminante, quando for o caso, novos EVQ e PTQ, relativos à nova condição, deverão ser elaborados.
+**Art. 17.** Os resíduos não poderão ter sua composição e suas concentrações de contaminantes alteradas, seja por acréscimo ou substituição de resíduo e / ou contaminante, quando for o caso, novos EVQ e PTQ, relativos à nova condição, deverão ser elaborados.
 
 **Art. 18.** Poderá ser prevista a realização de um “pré-teste de queima”, que deverá ser aprovado pelo Órgão Ambiental, a fim de que sejam feitos os ajustes necessários referentes às condições de alimentação dos resíduos a serem testados.
 
@@ -261,7 +261,7 @@ V - ter instalado e em funcionamento um sistema de alimentação do resíduo, em
 
 **Art. 25.** A seleção dos PCOPs deverá ser baseada no grau de dificuldade de destruição de constituintes orgânicos do resíduo, sua toxicidade e concentração no resíduo.
 
-**Art. 26.** A Eficiência de Destruição e Remoção-EDR dos PCOPs, deverá ser de no mí- nimo, noventa e nove, noventa e nove por cento.
+**Art. 26.** A Eficiência de Destruição e Remoção-EDR dos PCOPs, deverá ser de no mínimo, noventa e nove, noventa e nove por cento.
 
 **Art. 27.** Para confirmação do EDR, a taxa de alimentação do(s) PCOP(s) selecionado(s) deverá ser compatível com os limites de detecção dos métodos de amostragem e análises das emissões atmosféricas.
 
@@ -291,7 +291,7 @@ II - a intensidade de ocupação industrial e os valores de qualidade de ar da r
 
 **Art. 31.** Os relatórios de auto-monitoramento serão encaminhados ao Órgão Ambiental competente de acordo com a freqüência solicitada.
 
-**Art. 32.** A taxa de alimentação do resíduo, definida no Teste de Queima, deve ser con- trolada através de avaliação sistemática do monitoramento das emissões provenientes dos fornos de produção de clínquer que utilizam resíduos, bem como da qualidade ambiental na área de influência do empreendimento.
+**Art. 32.** A taxa de alimentação do resíduo, definida no Teste de Queima, deve ser controlada através de avaliação sistemática do monitoramento das emissões provenientes dos fornos de produção de clínquer que utilizam resíduos, bem como da qualidade ambiental na área de influência do empreendimento.
 
 **Art. 33.** Deverão ser monitorados de forma contínua os seguintes parâmetros: pressão interna, temperatura dos gases do sistema forno e na entrada do precipitador eletrostático, vazão de alimentação do resíduo, material particulado (através de opacímetro), O2, CO, NOx e / ou THC quando necessário.
 
@@ -299,7 +299,7 @@ II - a intensidade de ocupação industrial e os valores de qualidade de ar da r
 
 **Art. 35.** O monitoramento de quaisquer outros poluentes com potencial de emissão poderá ser exigido, a critério do Órgão Ambiental competente.
 
-**Art. 36.** O controle das características dos resíduos deverá ser feito através de amostra- gem não contínua, fundamentado na análise dos seguintes parâmetros: PCOPs, elementos e substâncias inorgânicas, enxofre, flúor, série nitrogenada e cloro.
+**Art. 36.** O controle das características dos resíduos deverá ser feito através de amostragem não contínua, fundamentado na análise dos seguintes parâmetros: PCOPs, elementos e substâncias inorgânicas, enxofre, flúor, série nitrogenada e cloro.
 
 **Art. 37.** O monitoramento dos efluentes líquidos deverá obedecer os parâmetros fixados na legislação pertinente.
 
@@ -349,7 +349,7 @@ XII - plano de encerramento das atividades e, se aplicável, de pós-encerrament
 
 XIII - projetos dos sistemas de tratamento de efluentes líquidos, se aplicável.
 
-**Art. 40.** O responsável pela unidade deverá registrar toda anormalidade envolvendo der- ramamento ou vazamento de resíduos, bem como fornecer, a critério do Órgão Ambiental competente, estudo para avaliação de eventuais danos ocorridos ao meio ambiente.
+**Art. 40.** O responsável pela unidade deverá registrar toda anormalidade envolvendo derramamento ou vazamento de resíduos, bem como fornecer, a critério do Órgão Ambiental competente, estudo para avaliação de eventuais danos ocorridos ao meio ambiente.
 
 **Art. 41.** O recebimento de resíduos deverá ser documentado, mediante registros que serão disponibilizados para o Órgão Ambiental competente.
 
@@ -377,7 +377,7 @@ IV - incompatibilidade com outros resíduos.
 
 **Art. 46.** O transporte de resíduos ou de mistura de resíduos para as unidades de co- processamento, deverá ser realizado de acordo com os dispositivos legais vigentes.
 
-**Art. 47.** O Estudo de Análise de Risco integrará o processo de Licenciamento Ambiental e será realizado pelo empreendedor de acordo com os procedimentos e normas estabele- cidas pelo Órgão Ambiental competente, contemplando avaliação dos riscos decorrentes tanto de emissões acidentais como de emissões não acidentais.
+**Art. 47.** O Estudo de Análise de Risco integrará o processo de Licenciamento Ambiental e será realizado pelo empreendedor de acordo com os procedimentos e normas estabelecidas pelo Órgão Ambiental competente, contemplando avaliação dos riscos decorrentes tanto de emissões acidentais como de emissões não acidentais.
 
 ##### Seção XIV Das Disposições Finais
 
@@ -391,8 +391,8 @@ JOSÉ SARNEY FILHO - Presidente do Conselho JOSÉ CARLOS CARVALHO - Secretário-
 
 ANEXO I DEFINIÇÕES
 
-Clínquer: Componente básico do cimento, constituído principalmente de silicato tricálcico, silicato dicálcico, aluminato tricálcico e ferroaluminato tetracálcico. Combustível primário: Combustível alimentado pelo maçarico/queimador principal do forno na zona de combustão primária, sendo comumente utilizado carvão, óleo ou gás. Combustível secundário: Combustível alimentado na zona de combustão secundária, podendo ser utilizado, além dos combustíveis primários, outros alternativos, como: casca de arroz e serragem, entre outros. Co-processamento de resíduos em fornos de produção de clínquer: Técnica de uti- lização de resíduos sólidos industriais a partir do processamento desses como substituto parcial de matéria-prima e / ou de combustível no sistema forno de produção de clínquer, na fabricação de cimento. Equipamento de Controle de Poluição-ECP: Equipamentos destinados a controlar as emissões atmosféricas resultantes das operações industriais. Estudo de Viabilidade de Queima-EQV: estudo teórico que visa avaliar a compatibi- lidade do resíduo a ser co-processado com as características operacionais do processo e os impactos ambientais decorrentes desta prática. Farinha: Produto intermediário para a produção de clínquer, composto basicamente de carbonato de cálcio, sílica, alumina e óxido de ferro, obtidos a partir de matérias primas tais como, calcário, argila e outras. Forno rotativo de produção de clínquer: Cilindro rotativo, inclinado e revestido inter- namente de material refratário, com chama interna, utilizado para converter basicamente compostos de cálcio, sílica, alumínio e ferro, proporcionalmente misturados, num produto final denominado clínquer. Monitoramento Ambiental: Avaliação constante das emissões provenientes dos fornos
+Clínquer: Componente básico do cimento, constituído principalmente de silicato tricálcico, silicato dicálcico, aluminato tricálcico e ferroaluminato tetracálcico. Combustível primário: Combustível alimentado pelo maçarico/queimador principal do forno na zona de combustão primária, sendo comumente utilizado carvão, óleo ou gás. Combustível secundário: Combustível alimentado na zona de combustão secundária, podendo ser utilizado, além dos combustíveis primários, outros alternativos, como: casca de arroz e serragem, entre outros. Co-processamento de resíduos em fornos de produção de clínquer: Técnica de utilização de resíduos sólidos industriais a partir do processamento desses como substituto parcial de matéria-prima e / ou de combustível no sistema forno de produção de clínquer, na fabricação de cimento. Equipamento de Controle de Poluição-ECP: Equipamentos destinados a controlar as emissões atmosféricas resultantes das operações industriais. Estudo de Viabilidade de Queima-EQV: estudo teórico que visa avaliar a compatibilidade do resíduo a ser co-processado com as características operacionais do processo e os impactos ambientais decorrentes desta prática. Farinha: Produto intermediário para a produção de clínquer, composto basicamente de carbonato de cálcio, sílica, alumina e óxido de ferro, obtidos a partir de matérias primas tais como, calcário, argila e outras. Forno rotativo de produção de clínquer: Cilindro rotativo, inclinado e revestido internamente de material refratário, com chama interna, utilizado para converter basicamente compostos de cálcio, sílica, alumínio e ferro, proporcionalmente misturados, num produto final denominado clínquer. Monitoramento Ambiental: Avaliação constante das emissões provenientes dos fornos
 
-de produção de clínquer que co-processam resíduos, bem como da qualidade ambiental na área de influência do empreendimento. Plano do Teste de Queima-PTQ: Plano que contempla dados, cálculos e procedimentos relacionados com as operações de co-processamento propostas para o resíduo. Pré-aquecedor: Região do sistema forno constituída por um conjunto de ciclones, onde a farinha é alimentada, sendo pré-aquecida e parcialmente calcinada pelo fluxo de gases quentes provenientes do forno rotativo, em contra corrente. Pré-calcinador: Dispositivo secundário de queima onde ocorre uma pré-calcinação da matéria-prima. Principais compostos orgânicos perigosos-PCOPs: Substâncias orgânicas perigosas de difícil destruição térmica. Resíduos: Aqueles que se apresentem nos estados sólido, semi-sólido e os líquidos não passíveis de tratamento convencional, resultantes de atividades humanas. Fica também estabelecido que o termo resíduo compreende um único tipo de resíduo ou mistura de vários, para fins de co-processamento. Sistema forno: Sistema composto por um conjunto de equipamentos envolvendo as etapas de aquecimento, calcinação e produção final de clínquer, constituído basicamente de forno rotativo, pré-aquecedor, pré-calcinador e resfriador. Teste de Queima: Conjunto de medições realizadas na unidade operando com a alimentação de resíduos, para avaliar a compatibilidade das condições operacionais da instalação de produção de clínquer com o atendimento aos limites de emissões definidos na presente Resolução e com as exigências técnicas fixadas pelo Órgão Ambiental. Teste em Branco: Conjunto de medições realizadas no forno em funcionamento nor- mal, operando sem a alimentação de resíduos, para avaliação das condições operacionais da Unidade de produção de clínquer e do atendimento às exigências técnicas fixadas pelo Órgão Ambiental. Unidades de Mistura e pré-condicionamento de resíduos: Unidades onde se realiza o preparo e ou mistura de resíduos diversos, resultando num produto com determinadas características, para serem utilizados no co-processamento. Zona de combustão primária: Região do forno rotativo onde ocorre a queima do com- bustível primário, de forma a proporcionar a temperatura do material em clinquerização, na ordem de 1400°C-1500°C. Zona de combustão secundária: Região do sistema forno onde ocorre a queima do combustível secundário, na faixa de temperatura da ordem de 850°C a 1200°C, objetivando a pré-calcinação. Zona de Queima: Local do forno onde ocorrem as reações de clinquerização.
+de produção de clínquer que co-processam resíduos, bem como da qualidade ambiental na área de influência do empreendimento. Plano do Teste de Queima-PTQ: Plano que contempla dados, cálculos e procedimentos relacionados com as operações de co-processamento propostas para o resíduo. Pré-aquecedor: Região do sistema forno constituída por um conjunto de ciclones, onde a farinha é alimentada, sendo pré-aquecida e parcialmente calcinada pelo fluxo de gases quentes provenientes do forno rotativo, em contra corrente. Pré-calcinador: Dispositivo secundário de queima onde ocorre uma pré-calcinação da matéria-prima. Principais compostos orgânicos perigosos-PCOPs: Substâncias orgânicas perigosas de difícil destruição térmica. Resíduos: Aqueles que se apresentem nos estados sólido, semi-sólido e os líquidos não passíveis de tratamento convencional, resultantes de atividades humanas. Fica também estabelecido que o termo resíduo compreende um único tipo de resíduo ou mistura de vários, para fins de co-processamento. Sistema forno: Sistema composto por um conjunto de equipamentos envolvendo as etapas de aquecimento, calcinação e produção final de clínquer, constituído basicamente de forno rotativo, pré-aquecedor, pré-calcinador e resfriador. Teste de Queima: Conjunto de medições realizadas na unidade operando com a alimentação de resíduos, para avaliar a compatibilidade das condições operacionais da instalação de produção de clínquer com o atendimento aos limites de emissões definidos na presente Resolução e com as exigências técnicas fixadas pelo Órgão Ambiental. Teste em Branco: Conjunto de medições realizadas no forno em funcionamento normal, operando sem a alimentação de resíduos, para avaliação das condições operacionais da Unidade de produção de clínquer e do atendimento às exigências técnicas fixadas pelo Órgão Ambiental. Unidades de Mistura e pré-condicionamento de resíduos: Unidades onde se realiza o preparo e ou mistura de resíduos diversos, resultando num produto com determinadas características, para serem utilizados no co-processamento. Zona de combustão primária: Região do forno rotativo onde ocorre a queima do combustível primário, de forma a proporcionar a temperatura do material em clinquerização, na ordem de 1400°C-1500°C. Zona de combustão secundária: Região do sistema forno onde ocorre a queima do combustível secundário, na faixa de temperatura da ordem de 850°C a 1200°C, objetivando a pré-calcinação. Zona de Queima: Local do forno onde ocorrem as reações de clinquerização.
 
 Este texto não substitui o publicado no DOU, de 20 de março de 2000.

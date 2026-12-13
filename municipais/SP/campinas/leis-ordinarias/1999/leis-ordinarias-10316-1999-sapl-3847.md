@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/3847"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1999/3847/3847_texto_integral.pdf"
 sha256_fonte: "6e71df4f69da96994993d75adf8d8db0efb8facf4647f08e4dd5c8ca6190acf7"
-sha256_texto: "4c1ef09227fe442c17d72bce4b08386156fd16ec6ab1e32295cfe0edb6ea1841"
+sha256_texto: "34a54ee5cfcc64a7d1acaef089c11751a56ca3fb2cace7e9fdc06b6129822b09"
 baixado_em: "2026-10-30"
 ---
 
@@ -63,11 +63,11 @@ h) incentivo à implementação de programas de qualificação profissional para
 
 V - colaborar com as organizações governamentais e não-governamentais e com o governo municipal, para a obtenção de recursos técnicos e/ou financeiros, com vistas ao aprimoramento é à implementação de programas relacionados à pessoa com deficiência e com necessidades especiais e à sua qualidade de vida;
 
-VI - viabilizar a comunicação entre as organizações governamentais e não- governamentais, e forma a evitar, a duplicidade de serviços e facilitar as parcerias;
+VI - viabilizar a comunicação entre as organizações governamentais e não-governamentais, e forma a evitar, a duplicidade de serviços e facilitar as parcerias;
 
 VII - fornecer subsídios ao Conselho Municipal de Assistência Social - CMAS, a fim de aperfeiçoar a política municipal referente à pessoa com deficiência e com necessidades especiais;
 
-VIII - acompanhar as ações desenvolvidas pelas entidades governamentais e não- governamentais, no âmbito do atendimento da pessoa com deficiência e com necessidades especiais;
+VIII - acompanhar as ações desenvolvidas pelas entidades governamentais e não-governamentais, no âmbito do atendimento da pessoa com deficiência e com necessidades especiais;
 
 IX - acompanhar, conjuntamente com os conselhos municipais afins, os projetos e os programas desenvolvidos com recursos públicos.
 

@@ -69,7 +69,7 @@ GABINETE DO GOVERNADOR Palacio Senador Helio Campos - Proca do Centro Civico - C
 
 I — desenvolver suas potencialidades e habilidades necessarias ao eficaz desempenho de suas atividades profissionais; estimular o espirito de corpo, o amor u futuru carreira e a profissionalizacoo dos futuros integrantes dos orgilos do Sistema de Seguranca e Defesa Social do Estado, visando transmitir os conhecimentos tecnicos peculiares as suas atividades;
 
-III — proporcionar a formaccio profissional e humanistica aos integrantes dos cursos, habilitando-os para o exercicio dos diversos cargos e desenvolvendo- lhes o senso de respeito as Leis, de dedicacOo ao trabalho e de cumprimento do dever, de responsabilidade e de interesse pela comunidade.
+III — proporcionar a formaccio profissional e humanistica aos integrantes dos cursos, habilitando-os para o exercicio dos diversos cargos e desenvolvendo-lhes o senso de respeito as Leis, de dedicacOo ao trabalho e de cumprimento do dever, de responsabilidade e de interesse pela comunidade.
 
 **Art. 3°** E. Os cargos ocupados por Policiais Militares e Bombeiros Militares no ISSeC/API-RR, silo considerados, para todos os efeitos, como exercicio de funcilo de Interesse Policial Militar e Bombeiro Militar, sendo reconhecidos, nessa condicilo, desde a implantactio da Instituictio. (AC) Paragrafo anico. Os Policiais Militares, Bombeiros Militares, Policiais Civis e os Profissionais da area de Educactio lotados na FESUR ntio tertro quaisquer restricoes em suas carreiras enquanto nessa condiclio estiverem. (AC)
 

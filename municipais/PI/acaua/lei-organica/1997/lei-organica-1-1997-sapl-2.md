@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.acaua.pi.leg.br/norma/2"
 fonte_texto: "https://sapl.acaua.pi.leg.br/media/sapl/public/normajuridica/1997/2/lei_organica_municipal.pdf"
 sha256_fonte: "2836358f6626d83e09dfaf5cbe674b78b5133248910cc29a1eb8f953fbe8d3aa"
-sha256_texto: "565f8633c2deafc0c009c7236acc5b42c2159e618737aca1dc2fd473bf9d0573"
+sha256_texto: "2da4e1deeadc2d924e88beafbf35590d2b14747254a2ab246a7c93ec626a713b"
 baixado_em: "2026-10-15"
 ---
 
@@ -171,7 +171,7 @@ XXVIII - dispor sobre os serviços funerários e cemitérios;
 
 XXIX - regulamentar, licenciar, permitir, autorizar e fiscalizar a fixação de cartazes e anúncios, bem como a utilização de quaisquer outros meios de publicidade ou propaganda nos locais sujeitos ao poder de policia municipal;
 
-XXX - prestar assistência nas emergências médico - hospitalares de pronto- socorro, por seus próprios serviços ou mediante convênio com instituição especializada;
+XXX - prestar assistência nas emergências médico - hospitalares de pronto-socorro, por seus próprios serviços ou mediante convênio com instituição especializada;
 
 XXXI - organizar e manter os serviços de fiscalização necessários ao exercicio do seu poder de policia administrativa;
 
@@ -287,7 +287,7 @@ DAS VEDAÇÕES
 
 **Art. 21** - Ao Município é vedado
 
-I - estabelecer cultos religiosos ou igreja, subvencioná-los, embaraçar- lhes o funcionamento ou manter com eles ou seus representantes relações do dependência ou aliança, ressalvada, na forma da Lei, a colaboração do interesse público;
+I - estabelecer cultos religiosos ou igreja, subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações do dependência ou aliança, ressalvada, na forma da Lei, a colaboração do interesse público;
 
 II - recusar fé aos documentos públicos;
 
@@ -969,7 +969,7 @@ DAS INCOMPATIBILIDADE
 
 I - desde a expedição do diploma:
 
-a) firmar manter contrato com o Município, com suas autar- quias, fundações, empresas Públicas, sociedade de economia mista ou com suas empresas concessionárias de serviços públicos, salvo quando o contrato obedecer a cláusulas uniformes;
+a) firmar manter contrato com o Município, com suas autarquias, fundações, empresas Públicas, sociedade de economia mista ou com suas empresas concessionárias de serviços públicos, salvo quando o contrato obedecer a cláusulas uniformes;
 
 b) aceitar cargos, empregos ou função no âmbito da administração pública, direta ou indireta, municipal, salvo mediante aprovação em concurso público e observado o disposto no Art. 22, I, IV, e V, desta Lei Orgânica;
 
@@ -2087,7 +2087,7 @@ IX - gerir laboratoriais de saúde;
 
 X - avaliar e controlar a execução de convênios e contratos celebrados pelo município com entidades privadas prestadoras de serviços de saúde;
 
-XI - autorizar a instalação de serviços privados de saúde e fiscalizar- lhes o funcionamento.
+XI - autorizar a instalação de serviços privados de saúde e fiscalizar-lhes o funcionamento.
 
 XII - ordenar a formação de recursos humanos na área de saúde;
 
@@ -2149,7 +2149,7 @@ III - aprovar a instalação e o funcionamento de novos serviços públicos e pr
 
 I - formação de consciência sanitária individual nas primeiras idades, através do ensino primário;
 
-II - combate As moléstias especificas, contagiosas e infecto- contagiosas;
+II - combate As moléstias especificas, contagiosas e infecto-contagiosas;
 
 III - combate ao uso do tóxico;
 
@@ -2421,7 +2421,7 @@ d) aproveitamento de estudos concluídos com êxito;
 
 e) obrigatoriedade de estudos de recuperação, de preferência paralelos ao período letivo, para os casos de baixo rendimento escolar, a serem disciplinados pelas instituições de ensino em seus regimentos;
 
-VI - O controle de freqüência fica a cargo da escola, conforme o dis- posto no seu regimento e nas normas do respectivo sistema de ensino, exigida a freqüência mínima de setenta e cinco por cento do total de horas letivas para aprovação;
+VI - O controle de freqüência fica a cargo da escola, conforme o disposto no seu regimento e nas normas do respectivo sistema de ensino, exigida a freqüência mínima de setenta e cinco por cento do total de horas letivas para aprovação;
 
 VII - cabe a cada instituição de ensino expedir hist6ricos escolares, declarações de conclusão de série e diplomas ou certificados de conclusão de cursos, com as especificações cabíveis.
 
@@ -2431,7 +2431,7 @@ Parágrafo Único - Cabe ao respectivo sistema de ensino, a vista das condiçõe
 
 **Art. 213.** Os currículos do ensino fundamental e médio devem ter uma base nacional comum, a ser complementada, em cada sistema de ensino e estabelecimento escolar, por uma parte diversificada, exigida pelas características regionais e locais da sociedade, da cultura, da economia e da clientela.
 
-**§ 1º** - Os currículos a que se refere o caput devem abranger, obriga- toriamente, o estudo da língua portuguesa e da matemática, o conhecimento do mundo físico e natural e da realidade social e política, especialmente do Brasil.
+**§ 1º** - Os currículos a que se refere o caput devem abranger, obrigatoriamente, o estudo da língua portuguesa e da matemática, o conhecimento do mundo físico e natural e da realidade social e política, especialmente do Brasil.
 
 **§ 2º** - O ensino da arte constituirá componente curricular obrigatório, nos diversos níveis da educação básica, de forma a promover o desenvolvimento cultural dos alunos.
 
@@ -2439,7 +2439,7 @@ Parágrafo Único - Cabe ao respectivo sistema de ensino, a vista das condiçõe
 
 **§ 4º** - O ensino da Hist6ria do Brasil levará em conta as contribuições das diferentes culturas e etnias para a formação do povo brasileiro, especialmente das matrizes indígena, africana e européia.
 
-**§ 5º** - Na parte diversificada do currículo será incluído, obrigatoria- mente, a partir da quinta série, o ensino de pelo menos uma língua estrangeira moderna, cuja escolha ficara a cargo da comunidade escolar, dentro das possibilidades da instituição.
+**§ 5º** - Na parte diversificada do currículo será incluído, obrigatoriamente, a partir da quinta série, o ensino de pelo menos uma língua estrangeira moderna, cuja escolha ficara a cargo da comunidade escolar, dentro das possibilidades da instituição.
 
 **Art. 214** - Os conteúdos curriculares da educação básica observarão, ainda, as seguintes diretrizes:
 
@@ -2453,7 +2453,7 @@ IV - promoção do desporto educacional e apoio as praticas desportivas não - f
 
 **Art. 215** - Na oferta de educação básica para a população rural, os sistemas de ensino promoverão as adaptações necessárias a sua adequação as peculiaridades da vida rural e de cada região, especialmente:
 
-I - conteúdos curriculares e metodologias apropriadas as reais ne- cessidades e interesses dos alunos da zona rural;
+I - conteúdos curriculares e metodologias apropriadas as reais necessidades e interesses dos alunos da zona rural;
 
 II - organização escolar própria, incluindo adequação do calendário escolar as fases do ciclo agrícola e as condições climáticas;
 
@@ -2471,7 +2471,7 @@ I - creches, ou entidades equivalentes, para crianças de ate três anos de idad
 
 II - pré - escolas, para as crianças de quatro a seis anos de idade.
 
-**Art. 218** - Na educação infantil a avaliação far-se-á mediante acom- panhamento e registro do seu desenvolvimento, sem o objetivo de promoção, mesmo para o acesso ao ensino fundamental.
+**Art. 218** - Na educação infantil a avaliação far-se-á mediante acompanhamento e registro do seu desenvolvimento, sem o objetivo de promoção, mesmo para o acesso ao ensino fundamental.
 
 ##### SEÇÃO IV
 
@@ -2485,11 +2485,11 @@ II - a compreensão do ambiente natural e social, do sistema político, da tecno
 
 III - o desenvolvimento da capacidade de aprendizagem, tendo em vista a aquisição de conhecimentos e habilidades e a formação de atitudes e valores;
 
-IV - o fortalecimento dos vínculos de família, dos laços de solida- riedade humana e de toleram cia reciproca em que se assenta a vida social. § lº - É facultado aos sistemas de ensino desdobrar o ensino funda- mental em ciclos.
+IV - o fortalecimento dos vínculos de família, dos laços de solidariedade humana e de toleram cia reciproca em que se assenta a vida social. § lº - É facultado aos sistemas de ensino desdobrar o ensino fundamental em ciclos.
 
 **§ 2º** - Os estabelecimentos que utilizam progressão regular por série podem adotar no ensino fundamental o regime de progressão continuada, sem prejuízo da avaliação do processo de ensino - aprendizagem, observadas as normas do respectivo sistema de ensino.
 
-**§ 3º** - O ensino fundamental regular será ministrado em língua por- tuguesa, assegurada as comunidades indígenas a utilização de suas línguas maternas e processos próprios de aprendizagem.
+**§ 3º** - O ensino fundamental regular será ministrado em língua portuguesa, assegurada as comunidades indígenas a utilização de suas línguas maternas e processos próprios de aprendizagem.
 
 **§ 4º** - O ensino fundamental será presencial, sendo o ensino a distância utilizado como complementação da aprendizagem ou em situações emergências.
 
@@ -2501,7 +2501,7 @@ II - interconfessional, resultante de acordo entre as diversas entidades religio
 
 **Art. 221** - A Jornada escolar no ensino fundamental incluirá pelo menos quatro horas de trabalho efetivo em sala de aula, sendo progressivamente ampliado o período de permanência na escola.
 
-**§ 1º** - São ressalvados os casos do ensino noturno e das formas al- ternativas de organização autorizadas nesta lei.
+**§ 1º** - São ressalvados os casos do ensino noturno e das formas alternativas de organização autorizadas nesta lei.
 
 **§ 2º** - O ensino fundamental será ministrado progressivamente em tempo integral, a critério dos sistemas de ensino.
 
@@ -2531,7 +2531,7 @@ DA EDUCAÇÃO PROFISSIONAL
 
 **Art. 224** - A educação profissional, integrada as diferentes formas de educação, ao trabalho, a ciência e a tecnologia, conduz ao permanente desenvolvimento de aptidões para a vida produtiva.
 
-Parágrafo Único - O aluno matriculado ou egresso do ensino funda- mental, médio e superior, bem como o trabalhador em geral, Jovem ou adulto, contará com a possibilidade de acesso a educação profissional.
+Parágrafo Único - O aluno matriculado ou egresso do ensino fundamental, médio e superior, bem como o trabalhador em geral, Jovem ou adulto, contará com a possibilidade de acesso a educação profissional.
 
 **Art. 225** - A educação profissional será desenvolvida em articulação com o ensino regular ou por diferentes estratégias de educação continuada, em instituições especializadas ou no ambiente de trabalho.
 
@@ -2561,13 +2561,13 @@ II - terminalidade específica para aqueles que não puderem atingir o nível ex
 
 III - professores com especialização adequada em nível médio ou superior, para atendimento especializado, bem como professores do ensino regular capacitados para a integração desses educandos nas classes comuns;
 
-IV - educação especial para o trabalho, visando a sua efetiva inte- gração na vida em sociedade, inclusive condições adequadas para os que não revelarem capacidade de inserção no trabalho competitivo, mediante articulação com os órgãos oficiais afins, bem como para aqueles que apresentam uma habilidade superior nas áreas artística, intelectual ou psicomotora;
+IV - educação especial para o trabalho, visando a sua efetiva integração na vida em sociedade, inclusive condições adequadas para os que não revelarem capacidade de inserção no trabalho competitivo, mediante articulação com os órgãos oficiais afins, bem como para aqueles que apresentam uma habilidade superior nas áreas artística, intelectual ou psicomotora;
 
-V - acesso igualitário aos benefícios dos programas sociais suple- mentares disponíveis para o respectivo nível do ensino regular.
+V - acesso igualitário aos benefícios dos programas sociais suplementares disponíveis para o respectivo nível do ensino regular.
 
 **Art. 230** - Os órgãos normativos dos sistemas de ensino estabelecerão critérios de caracterização das instituições privadas sem fins lucrativos, especializadas e com atuação exclusiva em educação especial, para fins de apoio técnico e financeiro pelo Poder Público.
 
-Parágrafo Único - O Poder Público adotará, como alternativa prefe- rencial, a ampliação do atendimento aos educandos com necessidades especiais na pr6pria rede publica regular de ensino, independentemente do apoio as instituições previstas neste artigo.
+Parágrafo Único - O Poder Público adotará, como alternativa preferencial, a ampliação do atendimento aos educandos com necessidades especiais na pr6pria rede publica regular de ensino, independentemente do apoio as instituições previstas neste artigo.
 
 ##### SEÇÃO X
 
@@ -2575,7 +2575,7 @@ DOS PROFISSIONAIS DA EDUCAÇÃO
 
 **Art. 231** - A formação de profissionais da educação, de modo a atender aos objetivos dos diferentes níveis e modalidades de ensino e as características de cada fase do desenvolvimento do educando, terá como fundamentos:
 
-I - a associação entre teorias e praticas, inclusive mediante a ca- pacitação em serviço;
+I - a associação entre teorias e praticas, inclusive mediante a capacitação em serviço;
 
 II- aproveitamento da formação e experiências anteriores em
 
@@ -2585,13 +2585,13 @@ instituições de ensino e outras atividades.
 
 **Art. 233** - Os institutos superiores de educação manterão:
 
-I - cursos formadores de profissionais para a educação básica, in- clusive o curso normal superior, destinado a formação de docentes para a educação infantil e para as primeiras series do ensino fundamental;
+I - cursos formadores de profissionais para a educação básica, inclusive o curso normal superior, destinado a formação de docentes para a educação infantil e para as primeiras series do ensino fundamental;
 
 II - programas de formação pedagógica para portadores de diplomas de educação superior que queiram se dedicar a educação básica;
 
 III - programas de educação continuada para os profissionais de educação dos diversos níveis.
 
-**Art. 234** - A formação de profissionais de educação para administração, planejamento, inspeção, supervisão e orientação educacional para a educação básica, será feita em cursos de graduação em Pedagogia ou em nível de pós- graduação, a critério da instituição de ensino, garantida, nesta formatação, a base comum nacional.
+**Art. 234** - A formação de profissionais de educação para administração, planejamento, inspeção, supervisão e orientação educacional para a educação básica, será feita em cursos de graduação em Pedagogia ou em nível de pós-graduação, a critério da instituição de ensino, garantida, nesta formatação, a base comum nacional.
 
 **Art. 235** - A formação docente, exceto para a educação superior, incluirá pratica de ensino de, no mínimo, trezentas horas.
 
@@ -2603,7 +2603,7 @@ Parágrafo Único - O notório saber, reconhecido per universidade com curso de 
 
 I - ingresso exclusivamente por concurso público de provas e títulos,
 
-II - aperfeiçoamento profissional continuado, inclusive com licen- ciamento periódico remunerado para esse fim;
+II - aperfeiçoamento profissional continuado, inclusive com licenciamento periódico remunerado para esse fim;
 
 III - piso salarial profissional;
 
@@ -2745,7 +2745,7 @@ Parágrafo Único - É vedado ao Município a subvenção de entidades desportiv
 
 DA POLÍTICA URBANA
 
-**Art. 252** A política de desenvolvimento urbano, executada pelo Poder Público municipal, conforme diretrizes gerais fixadas por Lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem- estar de seus habitantes.
+**Art. 252** A política de desenvolvimento urbano, executada pelo Poder Público municipal, conforme diretrizes gerais fixadas por Lei, tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem-estar de seus habitantes.
 
 **§ 1º** - O plano diretor, aprovado pela Câmara Municipal, é o instrumento básico da política de desenvolvimento e de expansão urbana.
 
@@ -2879,7 +2879,7 @@ VI - proteger os direitos dos usuários dos serviços públicos e dos consumidor
 
 VII - dar tratamento diferenciado A pequena produQá0 artesanal ou mercantil, as micro-empresas e pequenas empresas locais, considerando-se sua contribuição para a democratização de oportunidades econômicas, inclusive para os grupos sociais mais carentes;
 
-VIII - estimular o associativismo, o cooperativismo e as micro- empresas;
+VIII - estimular o associativismo, o cooperativismo e as microempresas;
 
 IX - desenvolver ação direta reivindicativa junto a outras áreas do
 

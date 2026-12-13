@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAÍBA LEl N. 1.987 de 4 de Fevereiro de 19 59 Autoriza a abertura do crédi- to especial de Cr$ 6.500.000,00, para os fins que especifica.
+GOVERNO DA PARAÍBA LEl N. 1.987 de 4 de Fevereiro de 19 59 Autoriza a abertura do crédito especial de Cr$ 6.500.000,00, para os fins que especifica.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Chefe do Poder Executivo autorizado a a- brir o crédito especial da quantia de 0$ 6.500.000,00 (seis milhões e quinhentos mil cruzeiros) destinado ao custeio de obras não inclui da s no orçamento em vigor, assim especificadas: Serviço de Calçamento em Campina Grande ........... 3.000.000,00 Obras do Colégio Estadual de Jo- a0 Pessoa ........łą 800.000,00 Reparos e limpesa do prédio do Colégio Estadual de Campina Gran de......... 200.000,00 Obras da Faculdade de Filosofia. 1.000.000,00 Consertos de prédios estaduais.. 1.500.000,00
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Chefe do Poder Executivo autorizado a abrir o crédito especial da quantia de 0$ 6.500.000,00 (seis milhões e quinhentos mil cruzeiros) destinado ao custeio de obras não inclui da s no orçamento em vigor, assim especificadas: Serviço de Calçamento em Campina Grande ........... 3.000.000,00 Obras do Colégio Estadual de Jo- a0 Pessoa ........łą 800.000,00 Reparos e limpesa do prédio do Colégio Estadual de Campina Gran de......... 200.000,00 Obras da Faculdade de Filosofia. 1.000.000,00 Consertos de prédios estaduais.. 1.500.000,00
 
 **Art. 2º** - O crédito a que se refere esta Lei poderá ter a sua vigência condicionada a dois (2) exercícios consecutivos.
 

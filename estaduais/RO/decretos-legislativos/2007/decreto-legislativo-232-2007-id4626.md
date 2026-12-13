@@ -18,11 +18,11 @@ baixado_em: 2026-10-15
 
 DECRETO LEGISLATIVO N° 232, DE 8 DE ~OVEMBRO DE 2007.
 
-Concede Título Honorífico de Cidadão do Estado de Rondônia ao Deputado Fe- deral Bispo Doutor Manoel Ferreira.
+Concede Título Honorífico de Cidadão do Estado de Rondônia ao Deputado Federal Bispo Doutor Manoel Ferreira.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RON- DÔNIA decreta:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA decreta:
 
-Faço saber que a Assembléia Legislativa decretou, nos termos da alínea "j" do inciso I do artigo 166 do Regimento Interno, e eu, Neodi Carlos, Presidente, promulgo o seguinte De- creto Legislativo:
+Faço saber que a Assembléia Legislativa decretou, nos termos da alínea "j" do inciso I do artigo 166 do Regimento Interno, e eu, Neodi Carlos, Presidente, promulgo o seguinte Decreto Legislativo:
 
 **Art. 1°.** Fica concedido Título Honorífico de Cidadão do Estado de Rondônia ao Bispo Doutor Manoel Ferreira, pelos relevantes serviços prestados ao povo brasileiro e do Estado de Rondônia.
 

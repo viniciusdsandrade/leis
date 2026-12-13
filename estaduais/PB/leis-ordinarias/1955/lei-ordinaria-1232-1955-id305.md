@@ -21,7 +21,7 @@ LEI N1.232, de 21 de julho Concede subvenção ao Ginásio San to Antonio, de Gu
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1ª - Fica concedida ao Ginasio Santo An- tônio, da cidade de Guarabira, a subvenção mensal de (........ 0$ 2.000,00 (dois mil cruzeiros).
+Art. 1ª - Fica concedida ao Ginasio Santo Antônio, da cidade de Guarabira, a subvenção mensal de (........ 0$ 2.000,00 (dois mil cruzeiros).
 
 **Art. 20** - A subvenção em aprêço constará anual mente, da Lei Orçamentaria, a partir de 1956.
 

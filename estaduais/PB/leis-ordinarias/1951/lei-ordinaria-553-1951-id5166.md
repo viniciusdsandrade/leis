@@ -21,8 +21,8 @@ LEI N. Abre credito especial.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica aberto ao Governo do Esta - do, o crédito especial de ($ 10.000,00 (dez m11 cruzeiros), para atender ao pagamento da ajuda de custo criada pela Re- solução n° 25, de 24 de novembro de 1950.
+**Art. 18** - Fica aberto ao Governo do Esta - do, o crédito especial de ($ 10.000,00 (dez m11 cruzeiros), para atender ao pagamento da ajuda de custo criada pela Resolução n° 25, de 24 de novembro de 1950.
 
-**Art. 22** - A presente Lei entrará em vigôr na data de sua publicação, revogadas as disposições em con- trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de setembro de 1951; 63ª da Proclamação da República.
+**Art. 22** - A presente Lei entrará em vigôr na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de setembro de 1951; 63ª da Proclamação da República.
 
 Publicada no DIÁRIO OFICIAL de 23 do corrente. SECRETARIA DO GOVERVO, 24-Setembro-1951

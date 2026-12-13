@@ -29,7 +29,7 @@ I - densidade de frota: frota de ônibus, microônibus e vans do município, con
 
 II - índices locais de qualidade do ar-IQA: índices utilizados para classificar municípios quanto às médias anuais de concentrações de partículas inaláveis - MP10 e/ou fumaça - FMC, calculados conforme critério estabelecido no Anexo desta Resolução;
 
-III - local representativo de concentrações de poluentes da área urbana: local de po- sicionamento da estação de monitoramento da qualidade do ar situado a uma distância mínima de 20 m de indústrias ou outras fontes fixas, e de vias com volume de tráfego superior a 20.000 veículos por dia, incluindo veículos leves e pesados;
+III - local representativo de concentrações de poluentes da área urbana: local de posicionamento da estação de monitoramento da qualidade do ar situado a uma distância mínima de 20 m de indústrias ou outras fontes fixas, e de vias com volume de tráfego superior a 20.000 veículos por dia, incluindo veículos leves e pesados;
 
 IV - microrregião: divisão regional geográfica formada por um conjunto de municípios, conforme classificação do Instituto Brasileiro de Geografia e Estatística-IBGE; e
 
@@ -39,15 +39,15 @@ V - Óleo Diesel com o Menor Teor de Enxofre-DMTE: combustível de uso automotiv
 
 109 Portaria revogada pela Portaria MMA no 168, de 10 de junho de 2005.
 
-**Art. 4o** Atendidos os municípios e respectivas microrregiões de que trata o artigo an- terior, e havendo DMTE disponível, receberão em ordem de prioridade o DMTE:
+**Art. 4o** Atendidos os municípios e respectivas microrregiões de que trata o artigo anterior, e havendo DMTE disponível, receberão em ordem de prioridade o DMTE:
 
 I - os municípios que apresentarem os piores índices locais de qualidade do ar, ainda que não violem os padrões de qualidade do ar, conforme os critérios estabelecidos no Anexo desta Resolução;
 
 II - os municípios que não dispõem de monitoramento e de dados de qualidade do ar considerados válidos, selecionados segundo critério de maior densidade de frota.
 
-**Parágrafo único.** Para fins deste artigo, serão considerados os municípios com popu- lação superior a 200 mil habitantes.
+**Parágrafo único.** Para fins deste artigo, serão considerados os municípios com população superior a 200 mil habitantes.
 
-**Art. 5o** O Ministério do Meio Ambiente, com base nos dados de monitoramento envia- dos pelos órgãos ambientais competentes e nos critérios estabelecidos nesta Resolução, atualizará anualmente a lista dos municípios e microrregiões, conforme estabelecido no art. 3o, desta Resolução, bem como recomendará, na forma do art. 4o, aqueles que poderão receber o DMTE, encaminhando-a à ANP.
+**Art. 5o** O Ministério do Meio Ambiente, com base nos dados de monitoramento enviados pelos órgãos ambientais competentes e nos critérios estabelecidos nesta Resolução, atualizará anualmente a lista dos municípios e microrregiões, conforme estabelecido no art. 3o, desta Resolução, bem como recomendará, na forma do art. 4o, aqueles que poderão receber o DMTE, encaminhando-a à ANP.
 
 § 1o Os dados de monitoramento deverão ser aqueles existentes nos últimos três anos precedentes à avaliação.
 
@@ -61,6 +61,6 @@ BAZILEU ALVES MARGARIDO NETO - Presidente do Conselho, Interino
 
 ANEXO CRITÉRIO DE DETERMINAÇÃO DO ÍNDICE LOCAL DE QUALIDADE DO AR
 
-Para fins da comparação entre os níveis de comprometimento da qualidade do ar em diferentes municípios, as médias anuais das concentrações de partículas inaláveis - MP10 e/ou fumaça - FMC correspondentes aos locais onde é realizado o monitoramento, de- vem ser transformadas em índices locais de qualidade do ar - IQA, mediante o seguinte critério: 1. Selecionar a Maior Média Anual-MMA dos últimos três anos de monitoramento para MP10 (MMA(MP10) ) e FMC (MMA(FMC) ); 2. Calcular o índice de qualidade do ar para MP10 - (IQA(MP10) ), obtido da relação: IQA(MP10) = [MMA(MP10) / PQA(MP10)] x 100, onde PQA(MP10) é o padrão nacional anual se- cundário de qualidade do ar para partículas inaláveis, conforme Resolução CONAMA no 3, de 1990. 3. Calcular o índice de qualidade do ar para FMC - (IQA(FMC) ), obtido da relação: IQA(FMC) = [MMA(FMC) / PQA(FMC)] x 100, onde PQA(FMC) é o padrão nacional anual secun- dário de qualidade do ar para fumaça, conforme Resolução CONAMA no 3, de 1990. 4. O índice local de qualidade do ar - IQA será o maior valor entre os obtidos nos itens 2 e 3 acima.
+Para fins da comparação entre os níveis de comprometimento da qualidade do ar em diferentes municípios, as médias anuais das concentrações de partículas inaláveis - MP10 e/ou fumaça - FMC correspondentes aos locais onde é realizado o monitoramento, devem ser transformadas em índices locais de qualidade do ar - IQA, mediante o seguinte critério: 1. Selecionar a Maior Média Anual-MMA dos últimos três anos de monitoramento para MP10 (MMA(MP10) ) e FMC (MMA(FMC) ); 2. Calcular o índice de qualidade do ar para MP10 - (IQA(MP10) ), obtido da relação: IQA(MP10) = [MMA(MP10) / PQA(MP10)] x 100, onde PQA(MP10) é o padrão nacional anual secundário de qualidade do ar para partículas inaláveis, conforme Resolução CONAMA no 3, de 1990. 3. Calcular o índice de qualidade do ar para FMC - (IQA(FMC) ), obtido da relação: IQA(FMC) = [MMA(FMC) / PQA(FMC)] x 100, onde PQA(FMC) é o padrão nacional anual secundário de qualidade do ar para fumaça, conforme Resolução CONAMA no 3, de 1990. 4. O índice local de qualidade do ar - IQA será o maior valor entre os obtidos nos itens 2 e 3 acima.
 
 Este texto não substitui o publicado no DOU, de 10 de maio de 2006.

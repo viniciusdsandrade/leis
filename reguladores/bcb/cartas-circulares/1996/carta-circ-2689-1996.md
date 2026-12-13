@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002689
 
 Estabelece criterio de calculo dos indices e percentuais de remuneracao dos depositos de poupanca.
 
-Tendo em vista duvidas suscitadas pelo mercado finan- ceiro, esclarecemos que os indices e os percentuais de remuneracao dos depositos de poupanca devem sofrer arredondamento para a 6. (sex- ta) e a 4. (quarta) casas decimais, respectivamente, conforme exem- plo a seguir:
+Tendo em vista duvidas suscitadas pelo mercado financeiro, esclarecemos que os indices e os percentuais de remuneracao dos depositos de poupanca devem sofrer arredondamento para a 6. (sexta) e a 4. (quarta) casas decimais, respectivamente, conforme exemplo a seguir:
 
 I - no caso de arredondamento "para cima":
 
@@ -30,7 +30,7 @@ II - no caso de arredondamento "para baixo":
 
 TR a ser utilizada = 0,6489% Indice apurado: 1,006489 x 1,005 = 1,011521445 Indice arredondado = 1,011521 Percentual correspondente = 1,1521%
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 16 de outubro de 1996
 

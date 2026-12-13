@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA ESTE
 fonte: "https://sapl.campinas.sp.leg.br/norma/5058"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1998/5058/5058_texto_integral.pdf"
 sha256_fonte: "eed84ccdc69f3fcf62c3c9a08c8de58495f60973a19f4c451cf8e26b651244c1"
-sha256_texto: "1bd1690e90b1ae58a6d7ed8a4469e5b2bfd121c66a66e423bbc2a779ed309340"
+sha256_texto: "08605911540369bd11f8cde4c47e00c8065ad0734fe480cf78c199644dcac25a"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Artigo 3º** - A venda de jalecos ou bonés com a inscrição SEGURANÇA, além das exigências do artigo 1º, só poderá ser feita mediante autorização expressa por escrito da Autoridade Civil (Delegados).
 
-**Artigo 4º** - Os estabelecimentos infratores definidos no artigo 1º desta lei, sujeitar- se-ão às seguintes penalidades, a serem aplicadas progressivamente em caso de reincidência:
+**Artigo 4º** - Os estabelecimentos infratores definidos no artigo 1º desta lei, sujeitar-se-ão às seguintes penalidades, a serem aplicadas progressivamente em caso de reincidência:
 
 I - Advertência;
 

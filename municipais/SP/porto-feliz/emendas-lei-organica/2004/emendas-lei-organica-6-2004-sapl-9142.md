@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.portofeliz.sp.leg.br/norma/9142"
 fonte_texto: "https://sapl.portofeliz.sp.leg.br/media/sapl/public/normajuridica/2004/9142/elom_-_no_6.pdf"
 sha256_fonte: "0e67998e4d442d02fd95c9105f093d4cd322e3af920eae672c559321ca0548c2"
-sha256_texto: "46672d310d396c515af1cbd90d0c5dae4cbb7a4f2a3f3bffca8e7b2f61fe68b9"
+sha256_texto: "3e85bc654d10b1e302bea793aa5fa59f0bfa69693a5b49f825f01ff7edd342e3"
 baixado_em: "2026-10-15"
 ---
 
@@ -21,7 +21,7 @@ baixado_em: "2026-10-15"
 
 EMENDA N° 06 À LEI ORGÂNICA DO MUNICÍPIO DE PORTO FELIZ DISPÕE SOBRE REVISÃO DA LEI ORGÂNICA DO MUNICÍPIO DE PORTO FELIZ E DÁ OUTRAS PROVIDÊNCIAS.
 
-LEI ORGÂNICA DO MUNICÍPIO DE PORTO FELIZ PREÂMBULO POR SEUS REPRESENTANTES, SOBERANA E O POVO DE PORTO FELIZ, DEMOCRATICAMENTE ELEITOS, SOB A INSPIRAÇÃO DE SUAS TRADIÇÕES E SUA CULTURA, INVOCANDO A PROTEÇÃO DE DEUS E ORIENTADO PELOS PRINCÍPIOS CONSTITUCIONAIS DA REPÚBLICA FEDERATIVA DO BRASIL E DO ESTADO DE SÃO PAULO, NO OBJETIVO DE PROMOVER, NO NÍVEL LOCAL, A JUSTIÇA SOCIAL, O DESENVOLVIMENTO ECONÔMICO SUSTENTADO, A EDUCAÇÃO, A SAÚDE E O BEM- ESTAR GERAL DA COMUNIDADE QUE O INTEGRA, PROMULGA A LEI ORGÂNICA DO MUNICIPIO DE PORTO FELIZ. TITULO I DA ORGANIZAÇÃO DO MUNICÍPIO CAPITULO T DO MUNICÍPIO SECÇÃO I DISPOSIÇOES PRELIMINARES
+LEI ORGÂNICA DO MUNICÍPIO DE PORTO FELIZ PREÂMBULO POR SEUS REPRESENTANTES, SOBERANA E O POVO DE PORTO FELIZ, DEMOCRATICAMENTE ELEITOS, SOB A INSPIRAÇÃO DE SUAS TRADIÇÕES E SUA CULTURA, INVOCANDO A PROTEÇÃO DE DEUS E ORIENTADO PELOS PRINCÍPIOS CONSTITUCIONAIS DA REPÚBLICA FEDERATIVA DO BRASIL E DO ESTADO DE SÃO PAULO, NO OBJETIVO DE PROMOVER, NO NÍVEL LOCAL, A JUSTIÇA SOCIAL, O DESENVOLVIMENTO ECONÔMICO SUSTENTADO, A EDUCAÇÃO, A SAÚDE E O BEM-ESTAR GERAL DA COMUNIDADE QUE O INTEGRA, PROMULGA A LEI ORGÂNICA DO MUNICIPIO DE PORTO FELIZ. TITULO I DA ORGANIZAÇÃO DO MUNICÍPIO CAPITULO T DO MUNICÍPIO SECÇÃO I DISPOSIÇOES PRELIMINARES
 
 **Art. 1°** - O Município de Porto Feliz, pessoa jurídica de direito público, integra, com autonomia política, administrativa e financeira, a República Federativa do Brasil e o Estado de São Paulo, e. em suas relações com outros entes políticos e particulares, reger-se-á por esta Lei Orgânica, pelas demais leis que editar, pelas disposições estabelecidas nas Constituições Federal e Estadual e pelos princípios éticos voltados à construção de uma comunidade justa e democrática.
 
@@ -429,7 +429,7 @@ XIX - solicitar informações ao Prefeito sobre assuntos referentes à Administr
 
 a) firmar ou manter contrato com o Município, suas autarquias, fundações, empresas públicas, sociedades de economia mista ou empresas concessionárias de serviços públicos, salvo quando o contrato obedecer a cláusulas uniformes, determinadas pela contratante e aceitas pelo contratado;
 
-b) aceitar ou exercer cargo, função ou emprego remunerado, inclusive os de que seja demissível ad- nutum, nas entidades constantes da alinea anterior;
+b) aceitar ou exercer cargo, função ou emprego remunerado, inclusive os de que seja demissível adnutum, nas entidades constantes da alinea anterior;
 
 c) ser proprietário, controlador ou diretor de empresa que goze de favor decorrente de contrato celebrado com pessoa juridica de direito público municipal ou nela exerçer função remunerada:
 
@@ -1041,7 +1041,7 @@ Parágrafo Único - Os atos constantes dos itens II e III deste artigo poderão 
 
 **Art. 84** - Cabe ao Prefeito, diretamente, por delegação, ou designação, a guarda, manutenção e administração dos bens municipais, respeitada a competência da Câmara quanto àqueles utilizados em seus serviços ou alocados em sua sede.
 
-**Art. 85** - Todos os bens municipais deverão ser cadastrados com a identificação indelével, numerando- se os móveis segundo o que for estabelecido em regulamento, os quais ficarão sob a responsabilidade do chefe da secretaria ou diretoria a que forem distribuídos.
+**Art. 85** - Todos os bens municipais deverão ser cadastrados com a identificação indelével, numerando-se os móveis segundo o que for estabelecido em regulamento, os quais ficarão sob a responsabilidade do chefe da secretaria ou diretoria a que forem distribuídos.
 
 **Art. 86** - Os bens patrimoniais do Município deverão ser classificados:
 

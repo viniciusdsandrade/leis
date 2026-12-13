@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 **Art. 1º** - Fica o Govêrno do Estado suterizado a abrir o credito especial recessário, pera ocorrer às despesas cria - das pelo Lei n° 569, de 10 de Outubro de 1951.
 
-Art. 2ª - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio de Govêrno de Estado da Paraíba, em Jo- ao Pessoa 20 de agôsto de 1952; 641 da Proclamação da República.
+Art. 2ª - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio de Govêrno de Estado da Paraíba, em Joao Pessoa 20 de agôsto de 1952; 641 da Proclamação da República.
 
 Jeão Jurema
 
@@ -31,7 +31,7 @@ LEI Nº 766, de 20 de agôsto de 1952. Abre o crédito especial de ...... Cr$ 17
 
 - 68 - nanças, o crédito especial de Q$ 17.000,00 (dezessete mil cruzeiros), para ocorrer às despesas decorrentes da execução da Lei na 567, de 5 de Outubro de 1951.
 
-**Art. 22** - Revogan-se as disposições en contré - rio. Palácio do Govêrro do Estado da Paraíba, en Jo- ao Pessoa 20 de agosto de 1952; 642 da Proclamação da República.
+**Art. 22** - Revogan-se as disposições en contré - rio. Palácio do Govêrro do Estado da Paraíba, en Joao Pessoa 20 de agosto de 1952; 642 da Proclamação da República.
 
 João Jurema
 
@@ -41,6 +41,6 @@ O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta 
 
 **Art. 1°** - Fica concedida a Naria Barbosa Caval - canti de Albuquerque, viúva do funcionário público estadual, Bugênio Cavalcanti de Albuquerque, a pensao mensal de G$ 500,00 ( quinhentos cruzeiros), a partir de 18 de Janeiro de 1952.
 
-**Art. 28** - É o Govêrno do Estado autorizado a a- brir o crédito especial de G$ 6.000,00 (seis mil cruzeiros) para aten- der as despesas decorrentes desta Lei, no presente exercicio.
+**Art. 28** - É o Govêrno do Estado autorizado a abrir o crédito especial de G$ 6.000,00 (seis mil cruzeiros) para atender as despesas decorrentes desta Lei, no presente exercicio.
 
 Art. 3ª - Revogam-se as disposições en contrário. Paço da Assembléia Legislativa do Estado da Pa - raíba, 2l de agôsto de 1952.

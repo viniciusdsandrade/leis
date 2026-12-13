@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/51726"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51726/51726_texto_integral.pdf"
 sha256_fonte: "f7996ab9de0815a46b7be04046a78115025ff954c17fdd6bf8a4f65b1c09fe2c"
-sha256_texto: "c8072a3a31df6fafe618731d923848101743badef7f163416e1ab69a1bbb4b8b"
+sha256_texto: "7942868f39d41caa2a98afae4375d680e35f92b89184a8ec49600cbd5e581a3b"
 baixado_em: "2026-10-21"
 ---
 
@@ -149,7 +149,7 @@ I - atrair investimentos internacionais para Campinas, bem como firmar projetos 
 
 II - potencializar a imagem da cidade de Campinas no Brasil e no exterior como polo de realização de negócios;
 
-III - realizar ações de diplomacia descentralizada, como o estabelecimento de vínculos com cidades- irmãs, para promover interesses comuns e cooperação para ajuda humanitária;
+III - realizar ações de diplomacia descentralizada, como o estabelecimento de vínculos com cidades-irmãs, para promover interesses comuns e cooperação para ajuda humanitária;
 
 IV - sediar eventos internacionais, para promoção de comércio e atração de investimentos;
 

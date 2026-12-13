@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.108 , de 21 de novembro de 19 79 Cria o Distrito de Mimoso, no Município de Paulista e da outras pro- vidências.
+LEI N.° 4.108 , de 21 de novembro de 19 79 Cria o Distrito de Mimoso, no Município de Paulista e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica criado no Municipio de Paulista o Dis- trito Judiciário e Administrativo denominado Mimoso, com sede no povoado de igual nome, que é elevado à categoria de Vila.
+**Art. 1º** - Fica criado no Municipio de Paulista o Distrito Judiciário e Administrativo denominado Mimoso, com sede no povoado de igual nome, que é elevado à categoria de Vila.
 
 **Art. 2º** - O Distrito ora instituído tera os seguin - tes limites:
 
@@ -35,7 +35,7 @@ d) A Oeste, o Riacho dos Bálsamos, desde o limite do Município de Desterro de 
 
 **Art. 3º** - Fica o Poder Executivo autorizado a criar, no mencionado Distrito, um Subdelegacia de Polícia, na forma da Lei.
 
-**Art. 4º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pes- soa, 21 de novembro de 1979; 91º da Proclamação da República.
+**Art. 4º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 21 de novembro de 1979; 91º da Proclamação da República.
 
 ·9
 

@@ -24,7 +24,7 @@ Levamos ao conhecimento dos interessados que com base no artigo 4o das Circulare
 
 2. Encontram-se anexas as folhas necessarias a atualiza- cao do referido manual.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 22 de setembro de 1998.
 

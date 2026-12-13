@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.pedrocanario.es.leg.br/norma/1851"
 fonte_texto: "https://sapl.pedrocanario.es.leg.br/media/sapl/public/normajuridica/2009/1851/lei-organica-municipal.pdf"
 sha256_fonte: "30caf4641c525ab416f030294888f6144194ac56730906a6bdb742cb1300e819"
-sha256_texto: "b7440b7d9b54956c5c40f6dd7db282c8f21cab244f98a4cd20498af48108a223"
+sha256_texto: "e1062301a4499a1f42a985ae7c834fa6c551267cff0ced9d458aacaf6d5940fa"
 baixado_em: "2026-10-16"
 ---
 
@@ -993,7 +993,7 @@ Lei Orgânica do Município, observar as leis e promover o bem geral do povo do 
 
 Parágrafo Único – Se, decorridos dez dias da data fixada para a posse, o Prefeito Municipal e o Vice-Prefeito, salvo motivo de força maior, não tiver assumido o cargo, este será declarado vago.
 
-**Art. 64** – Substituirá o Prefeito Municipal, no caso de impedimento, e suceder- lhe-á no de vaga, o Vice-Prefeito.
+**Art. 64** – Substituirá o Prefeito Municipal, no caso de impedimento, e suceder-lhe-á no de vaga, o Vice-Prefeito.
 
 **Parágrafo único** – O vice-prefeito, além de outras atribuições que lhe forem conferidas por lei complementar, auxiliará o Prefeito Municipal sempre que por ele for convocado para missões especiais.
 
@@ -1097,11 +1097,11 @@ V – deixar de apresentar à Câmara Municipal, no devido tempo, em forma regul
 
 VI – descumprir a Lei de Diretrizes Orçamentárias, Plurianual e a Lei Orçamentária Anual;
 
-VII – praticar contra expressa disposição de lei, ato de sua competência ou omitir- se na sua prática;
+VII – praticar contra expressa disposição de lei, ato de sua competência ou omitir-se na sua prática;
 
 VIII – omitir-se ou negligenciar na defesa de bens, rendas, direitos ou interesses do Município sujeitos a administração da Prefeitura;
 
-IX – ausentar-se do Município por tempo superior ao permitido em lei, ou afastar- se da Prefeitura sem autorização da Câmara Municipal;
+IX – ausentar-se do Município por tempo superior ao permitido em lei, ou afastar-se da Prefeitura sem autorização da Câmara Municipal;
 
 X – proceder de modo incompatível com a dignidade e o decoro do cargo;
 
@@ -1123,7 +1123,7 @@ IV – votado e acatado pela Câmara Municipal o pedido de afastamento liminar d
 
 V – o parecer opinando pelo prosseguimento ou arquivamento da Denúncia será submetido ao Plenário. Se a comissão opinar pelo prosseguimento, o Presidente designará, desde logo, o início da instrução, e determinará os atos, diligências e audiências que se fizerem necessários, para o depoimento do denunciado e inquirição das testemunhas;
 
-VI – o denunciado deverá ser intimado de todos os atos do processo, pessoalmente ou na pessoa de seu procurador, com a antecedência, pelo menos de vinte e quatro horas, sendo- lhe permitido assistir às diligências e audiências, bem como formular perguntas e reperguntas às testemunhas e requerer o que for de interesse da defesa;
+VI – o denunciado deverá ser intimado de todos os atos do processo, pessoalmente ou na pessoa de seu procurador, com a antecedência, pelo menos de vinte e quatro horas, sendo-lhe permitido assistir às diligências e audiências, bem como formular perguntas e reperguntas às testemunhas e requerer o que for de interesse da defesa;
 
 VII – concluída a instrução, será aberta vista do processo ao denunciado, para razões escritas, no prazo de cinco dias, e, após, a Comissão processante emitirá parecer final, pela procedência ou improcedência da acusação, e solicitará ao Presidente da Câmara a convocação de sessão para julgamento, que deverá ocorrer no prazo máximo de quinze dias. Na sessão de julgamento, o processo será lido, integralmente, e, a seguir, os Vereadores que o desejarem poderão manifestar-se verbalmente, pelo tempo máximo de quinze minutos cada um, e, ao final, o denunciado, ou seu procurador, terá o prazo máximo de duas horas, para produzir sua defesa oral;
 
@@ -1377,7 +1377,7 @@ VIII – a instituição de fundos de qualquer natureza sem prévia autorizaçã
 
 **§ 3º** - A abertura de crédito extraordinário somente será admitida para atender a despesas impresíveis e urgentes, como as decorrentes de comoção interna ou calamidade pública.
 
-**Art. 93** - Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados ao Poder Legislativo ser- lhes-ão entregues até o dia 20 de cada mês, em duodécimos, na forma da lei complementar a que se refere o art. 165, § 9º da Constituição Federal. (alterado pela Emenda Revisional nº 004/09)
+**Art. 93** - Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados ao Poder Legislativo ser-lhes-ão entregues até o dia 20 de cada mês, em duodécimos, na forma da lei complementar a que se refere o art. 165, § 9º da Constituição Federal. (alterado pela Emenda Revisional nº 004/09)
 
 **Art. 94** – A despesa com pessoal ativo e inativo do Município não poderá exceder os limites estabelecidos em lei complementar.
 
@@ -1479,7 +1479,7 @@ X – a formulação e implementação da política de recursos humanos na esfer
 
 XI – a implementação do sistema de informação em saúde no âmbito municipal;
 
-XII – o acompanhamento, avaliação e divulgação dos indicadores de morbi- mortalidade;
+XII – o acompanhamento, avaliação e divulgação dos indicadores de morbimortalidade;
 
 XIII – o planejamento e execução das ações de vigilância sanitária e epidemiológica e de saúde do trabalhador;
 
@@ -1705,7 +1705,7 @@ IV – o lançamento de esgoto in natura nos corpos d’água.
 
 ##### SEÇÃO V DA CIÊNCIA E DA TECNOLOGIA
 
-**Art. 130** – O Município promoverá e incentivará o desenvolvimento cientifico e tecnológico, a pesquisa cientifica, a autonomia e a capacitação tecnológicas e a difusão dos conhecimentos, tendo em vista o bem-estar da população, o aproveitamento racional e não- predatório dos recursos naturais, a preservação e a recuperação do meio ambiente, o desenvolvimento do sistema produtivo, o respeito aos valores culturais do povo, a solução dos problemas sociais e o progresso das ciências.
+**Art. 130** – O Município promoverá e incentivará o desenvolvimento cientifico e tecnológico, a pesquisa cientifica, a autonomia e a capacitação tecnológicas e a difusão dos conhecimentos, tendo em vista o bem-estar da população, o aproveitamento racional e não-predatório dos recursos naturais, a preservação e a recuperação do meio ambiente, o desenvolvimento do sistema produtivo, o respeito aos valores culturais do povo, a solução dos problemas sociais e o progresso das ciências.
 
 **§ 1º** - O Município apoiará a formação de recursos humanos nas áreas de ciência, pesquisa, tecnologia, extensão rural e informática e concederá aos que dela se ocupem, meios e condições especiais de trabalho, nelas incluídas as necessidades de recursos financeiros, materiais, de infra-estrutura e humanas, e salários e vencimentos compatíveis com os de mercado de trabalho correspondente.
 
@@ -1727,7 +1727,7 @@ convivência familiar e comunitária, além de colocá-los a salvo de toda forma
 
 Parágrafo Único – São inaceitáveis, por atentarem contra a vida humana, o aborto diretamente provocado, genocídio, o suicídio, psicológica ou moral que venham a atingir a dignidade e a integridade da pessoa humana.
 
-**Art. 133** – O Poder Público promoverá, juntamente com entidades não- governamentais, programas de assistência integral à saúde da criança e do adolescente, obedecidos os seguintes preceitos:
+**Art. 133** – O Poder Público promoverá, juntamente com entidades não-governamentais, programas de assistência integral à saúde da criança e do adolescente, obedecidos os seguintes preceitos:
 
 I – aplicação de percentual dos recursos públicos destinados à saúde na assistência materno-infantil;
 
@@ -1739,7 +1739,7 @@ III – criação de programas de prevenção e atendimento especializado para o
 
 **§ 2º** - O Poder Público incentivará e financiará programas e projetos de atendimento e tratamento à criança e ao adolescente dependentes de entorpecentes, drogas e afins.
 
-**Art. 134** – A família, a sociedade e o Poder Público têm o dever de amparar a pessoa idosa, assegurando a sua participação na comunidade, defendendo a sua dignidade, bem- estar e o direito à vida.
+**Art. 134** – A família, a sociedade e o Poder Público têm o dever de amparar a pessoa idosa, assegurando a sua participação na comunidade, defendendo a sua dignidade, bem-estar e o direito à vida.
 
 Parágrafo Único – Os programas de amparo ao idoso, neles incluída a assistência geriátrica, serão executados, preferencialmente, em seu lar.
 
@@ -1769,7 +1769,7 @@ Parágrafo Único – A concessão e a permissão de serviço de transporte cole
 
 #### CAPÍTULO I DOS PRINCÍPIOS GERAIS
 
-**Art. 138** – A ordem econômica e financeira do Município inspirar-se-á nos princípios da Constituição Estadual e em leis federais e estaduais, tendo por fim assegurar a todos existência digna, prestigiando o primado do trabalho e das atividades produtivas, o bem- estar econômico, a elevação do nível de vida e a justiça social.
+**Art. 138** – A ordem econômica e financeira do Município inspirar-se-á nos princípios da Constituição Estadual e em leis federais e estaduais, tendo por fim assegurar a todos existência digna, prestigiando o primado do trabalho e das atividades produtivas, o bem-estar econômico, a elevação do nível de vida e a justiça social.
 
 **Art. 139** – O Município exercerá, no âmbito de sua atuação e na forma da lei, as funções de fiscalização, incentivo e planejamento da atividade econômica, livre à iniciativa privada, desde que não contrarie o interesse coletivo.
 
@@ -2477,7 +2477,7 @@ III – cujas atividades sejam exercidas sob condições especiais que prejudiqu
 
 **§ 7º** - Lei disporá sobre a concessão do benefício de pensão por morte, que será igual ao valor da totalidade dos proventos do servidor falecido ou ao valor da totalidade da remuneração do servidor no cargo efetivo em que se deu o falecimento, observado o disposto no § 3º.
 
-**§ 8º** - É assegurado o reajustamento dos benefícios para preservar- lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em lei.
+**§ 8º** - É assegurado o reajustamento dos benefícios para preservar-lhes, em caráter permanente, o valor real, conforme critérios estabelecidos em lei.
 
 **§ 9º** - O tempo de contribuição federal, estadual ou municipal será contado para efeito de aposentadoria e o tempo de serviço correspondente para efeito de disponibilidade.
 

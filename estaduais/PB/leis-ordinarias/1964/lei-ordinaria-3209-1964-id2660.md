@@ -21,7 +21,7 @@ LEI N.° 3.209 , de 16 de de 19 64 novembro Autoriza o Govêrno do Estado a elev
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica autorizado o Govêrno do Estado a elevar pa- ra Cr$ 6.000.000,00 (seis milhões de cruzeiros) anuais, a subvenção concedi- da à Casa do Estudante da Paraíba.
+**Art. 19** - Fica autorizado o Govêrno do Estado a elevar para Cr$ 6.000.000,00 (seis milhões de cruzeiros) anuais, a subvenção concedida à Casa do Estudante da Paraíba.
 
 **Art. 2º** - A presente Lei entrará em vigor a partir de janei ro do próximo ano, devendo no Orçamento do Estado para 1965, ser consigna - da verba para pagamento da despesa ora criada.
 

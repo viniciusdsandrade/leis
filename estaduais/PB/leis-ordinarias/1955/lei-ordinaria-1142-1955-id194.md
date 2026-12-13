@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Lericlativo decreta 
 
 **Art. 18** - Fica revorado o art. 22 da Lei nº 1.000, de 23 de dezembro de 1953, que criou a Bolsa de Valoresda Paraíba.
 
-**Art. 20** - 0 art. 32 da referida Lei pasca a ter a seguinte redação: "Bienalmente, no dia 10 de janeiro, os corretores, constituintes da Bolsa instituida nesta Lei, reuni - dos em assembleia ceral, elegerão a Câmara Sindical, que se com- porá do Síndico e mais dois membros - um vice-presidente com fun ção de Secretário e um Tesoureiro - e a Comissão de Contabilida- de, que se compora de dois membros.
+**Art. 20** - 0 art. 32 da referida Lei pasca a ter a seguinte redação: "Bienalmente, no dia 10 de janeiro, os corretores, constituintes da Bolsa instituida nesta Lei, reuni - dos em assembleia ceral, elegerão a Câmara Sindical, que se comporá do Síndico e mais dois membros - um vice-presidente com fun ção de Secretário e um Tesoureiro - e a Comissão de Contabilidade, que se compora de dois membros.
 
 **Art. 38** - São acrescentados à Lei alterada, como arts. 8e, 99, 10 e 11, os seruintes dispositivos, ficando co mo undécimo art. o remanescente art. 82: "Art. 80 - Anualmente, a 10 de janeiro, os cor tores reunir-se-ão em Assembléia Geral, para a tomada de contas da Câmara Sindical, fixação do prcamento de recel ta e despêsa e dos fundos de Garantia e de Previdência.
 
@@ -49,4 +49,4 @@ b) - o de previdência, na proporção de 70%;
 
 **Art. 11** - A Bolsa Oficial de Valôiạes noderá pa
 
-trocinar, sem nenhum carater privativo ou obrigatório, nem de privilégio ou exclusividade, a instalação de uma Bolsa de Valôres Imobiliários, que poderá fazer as suas reuniões, em seu próprio recinto, fóra do horário dos pregões de tí- tulos • § único - As desnesas da Bolsa de Valôres Imo- biliários serão atendidas com os emolumentos e tazas, que forem estabelecidos em tabela anexa aos pespectivos estatu tos e será administrada pela Câmara Sindical da Bolsa Of1- cial da ParaíbaẠồạ Art. Hº - Revoram-se as disposições em contra- rio. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 3 de fevereiro de 1955, 672 da Proclamação da República. Josete
+trocinar, sem nenhum carater privativo ou obrigatório, nem de privilégio ou exclusividade, a instalação de uma Bolsa de Valôres Imobiliários, que poderá fazer as suas reuniões, em seu próprio recinto, fóra do horário dos pregões de títulos • § único - As desnesas da Bolsa de Valôres Imobiliários serão atendidas com os emolumentos e tazas, que forem estabelecidos em tabela anexa aos pespectivos estatu tos e será administrada pela Câmara Sindical da Bolsa Of1- cial da ParaíbaẠồạ Art. Hº - Revoram-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 3 de fevereiro de 1955, 672 da Proclamação da República. Josete

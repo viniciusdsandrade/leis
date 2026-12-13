@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144116
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144116/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144116"
-sha256_texto: "7c91a0fd4fc8ffd2d85e4541168637c73a7fba1e7bbc8d64d7c8b11480c77970"
+sha256_texto: "d4a7b6cccb001617637c5c84b1ca4ad6c5595d05b106682de98c16254098fa46"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98124, de 30 de abril de 2025
@@ -73,7 +73,7 @@ levedura e o sal, embora possam conter igualmente outros ingredientes, tais como
 
 1905.90.10 Pão de forma 1905.90.20 Bolachas e biscoitos 1905.90.90 Outros
 
-17. Por não corresponder aos textos anteriores, a preparação alimentícia em exame classifica- se no item NCM 1905.90.90, em consonância com a RGC 1, que corresponde ao seu código NCM/SH. 18. O código NCM/SH 1905.90.90 possui o seguinte Ex-tarifário do IPI: 01 Pão do tipo comum
+17. Por não corresponder aos textos anteriores, a preparação alimentícia em exame classifica-se no item NCM 1905.90.90, em consonância com a RGC 1, que corresponde ao seu código NCM/SH. 18. O código NCM/SH 1905.90.90 possui o seguinte Ex-tarifário do IPI: 01 Pão do tipo comum
 
 19. Não sendo pão do tipo comum, o joelho recheado não possui enquadramento em Ex da Tipi vinculado ao código 1905.90.90.
 

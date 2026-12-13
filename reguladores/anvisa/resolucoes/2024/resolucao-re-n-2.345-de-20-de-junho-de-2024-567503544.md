@@ -142,7 +142,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.523683/2020-71 /</p>
   <p class="dou-paragraph" >3199 - Cancelamento de Notificação de Produto de Risco 1 por ato de ofício. / 0769348246</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >ALCOMAX GEL 65º INPM</p>
   <p class="dou-paragraph" >25351.222385/2011-76 /</p>
   <p class="dou-paragraph" >3199 - Cancelamento de Notificação de Produto de Risco 1 por ato de ofício. / 0779931244</p>

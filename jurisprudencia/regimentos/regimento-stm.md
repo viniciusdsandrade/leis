@@ -1590,7 +1590,7 @@ Diário da Justiça Eletrônico e da ciência ou intimação às partes, nos cas
 em lei ou neste Regimento, não se interrompendo por férias, finais de semana,
 recesso ou feriado.
 § 1º Quando a intimação se efetivar na sexta-feira, ou a publicação para
-efeito de intimação for feita nesse dia, o prazo terá início na segunda- feira imediata,
+efeito de intimação for feita nesse dia, o prazo terá início na segunda-feira imediata,
 salvo se não houver expediente, caso em que começará a correr no primeiro dia útil
 que se seguir.
 § 2º Considera-se prorrogado o prazo até o primeiro dia útil imediato, se
@@ -4433,10 +4433,10 @@ Regimento Interno
 SÚMULA Nº 7
 
 “O crime de insubmissão, capitulado no art. 183 do CPM,
-caracteriza- se quando provado de maneira inconteste o conhecimento pelo
+caracteriza-se quando provado de maneira inconteste o conhecimento pelo
 conscrito da data e local de sua apresentação para incorporação, através de
 documento hábil constante dos autos. A confissão do indigitado insubmisso
-deverá ser considera- da no quadro do conjunto probatório.” (DJ 1 Nº 77, de
+deverá ser considerada no quadro do conjunto probatório.” (DJ 1 Nº 77, de
 24.04.95)
 
 SÚMULA Nº 8

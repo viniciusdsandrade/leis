@@ -13,7 +13,7 @@ versao_texto: "texto integral HTML da base de legislação da Câmara Municipal 
 fonte: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/75F32BACF526B1E7032576AC0072E8E9?OpenDocument"
 fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/75F32BACF526B1E7032576AC0072E8E9?OpenDocument"
 sha256_fonte: "73a12fbe21504a676b232f988f0adc83bef0d62cf66da13d78b3c168106f1793"
-sha256_texto: "e879c43027fd8b9612afef2284f9b03935f8f6658902faefac2664cf77842826"
+sha256_texto: "3044a4e3ecc7b39a298340002bb1e1a3efcfdb62f5d6f201cdc2847701d7a715"
 baixado_em: "2026-10-29"
 revogada: null
 ---
@@ -76,7 +76,7 @@ Compatibilizar criteriosamente os interesses econômicos e sociais com a preserv
   
 Introduzir os valores urbanísticos da cidade formal nas favelas e assentamentos de baixa renda, promovendo a regularização fundiária, elevando a níveis adequados aos padrões de salubridade e fomentando do desenvolvimento sustentável da localidade.  
   
-Revitalizar o Centro, a área de Teleporto e a zona Portuária requalificando o espaço urbano já infraestruturado, viabilizando a ocupação residencial e incentivando as atividades sócio- culturais.  
+Revitalizar o Centro, a área de Teleporto e a zona Portuária requalificando o espaço urbano já infraestruturado, viabilizando a ocupação residencial e incentivando as atividades sócio-culturais.  
   
 Desenvolver, com a participação da sociedade, legislação e normas específicas para favelas.  
   
@@ -191,7 +191,7 @@ Atuar prioritariamente nas ações preventivas à dependência química, aprimor
   
 Focalizar e valorizar o papel da mulher na implantação de políticas e empreendimentos públicos, aproveitando o conjunto mais numeroso de relações que a mulher mantém com a cidade e potencializando a sua atuação social.  
   
-Possibilitar à mulher melhor desempenho profissional e maior atuação no desenvolvimento da sociedade através do amparo jurídico, da expansão de creches e de matriculas na pré- escola e da prevenção da gravidez na adolescência.  
+Possibilitar à mulher melhor desempenho profissional e maior atuação no desenvolvimento da sociedade através do amparo jurídico, da expansão de creches e de matriculas na pré-escola e da prevenção da gravidez na adolescência.  
   
 Desenvolver ações de assistência de famílias carentes priorizando a atendimento de crianças de 0 a 6 anos, o acesso e a permanência na escola de crianças de 7 a 14 anos e a formação profissional dos jovens.  
   

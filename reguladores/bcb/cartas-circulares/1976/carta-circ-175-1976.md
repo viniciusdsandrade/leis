@@ -90,7 +90,7 @@ Títulos Vinculados a Revendas ou Vendas.
 
 títulos admitidos no Regulamento baixado com a Resolução nº 366.
 
-3. As operações previstas nos itens V e VI do art. 1º, do aludido Regulamento, em que não há obrigação definida de revenda pelo comprador, serão também registrada no sistema de compensação, admitindo-se como efetivo o compromisso do comprador em revender os títulos negociados. Vencido o prazo pactuado e não exercitado o direito do comprador, proceder- se-á à baixa competente.
+3. As operações previstas nos itens V e VI do art. 1º, do aludido Regulamento, em que não há obrigação definida de revenda pelo comprador, serão também registrada no sistema de compensação, admitindo-se como efetivo o compromisso do comprador em revender os títulos negociados. Vencido o prazo pactuado e não exercitado o direito do comprador, proceder-se-á à baixa competente.
 
 4. Esclarecemos, finalmente, que dos balanços e balancetes analíticos da Sociedade, deverão constar todos os subtítulos previstos nos anexos I II e V, que acusem saldos, na conformidade do que preceitua o Regulamento anexo à Resolução nº 366.
 

@@ -35,7 +35,7 @@ IV – criação de ambientes adequados para a amamentação em espaços públic
 
 V – profissionais de saúde devem ser preparados para incentivar e oferecer suporte ao aleitamento materno, com a oferta de orientações e acompanhamento contínuo às mães, e
 
-VI – fortalecimento dos Bancos de Leite Humano no Estado do Amazonas, com ampliação da rede de coleta, armazenamento e distribuição de leite materno para recém- nascidos que necessitam de cuidados especiais.
+VI – fortalecimento dos Bancos de Leite Humano no Estado do Amazonas, com ampliação da rede de coleta, armazenamento e distribuição de leite materno para recém-nascidos que necessitam de cuidados especiais.
 
 **Art. 3º** A Política Estadual de Aleitamento Materno poderá desenvolver articulação com os seguintes órgãos e entidades:
 

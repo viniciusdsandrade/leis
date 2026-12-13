@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica o Govêrno do Estado autorizado a conceder a Severina Marinho Falcão Moreira, viúva do ex-Tabelião da Comar c a de Sapé, Severino Alves Moreira, e suas filhas Lenita de Maria Mo - reira, Maria da Conceição Alves Moreira, Maria da Conceição Moreira Pontes e Tereza Moreira, uma pensão mensal de Cr$ 6.000,00 (seis mil cruzeiros).
 
-**Art. 22** - A pensão a que se refere o artigo anterior se- rá dividida em 2 (duas) partes, sendo Cr$ 3.000,00 (três mil cruzei ros) para a viúva e Cr$ 3.000,00 (três mil cruzeiros) para as f1 - lhas.
+**Art. 22** - A pensão a que se refere o artigo anterior será dividida em 2 (duas) partes, sendo Cr$ 3.000,00 (três mil cruzei ros) para a viúva e Cr$ 3.000,00 (três mil cruzeiros) para as f1 - lhas.
 
 **Art. 3º** - Para fazer face ao cumprimento da presente Lei no corrente exercício, fica o Chefe do Executivo autorizado a abrir o crédito especial de Cr$ 36.000,00 (trinta e seis mil cruzeiros) .
 

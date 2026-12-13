@@ -51,9 +51,9 @@ d) - os expedidos para hanseanos, suas fami lias e respectivas Caixas Beneficent
 
 **Art. 30** - A aposição do sêlo adesivo a que se refere o artigo 29, será feita 1ogo após a dos selos federais , e sua inutilização seguirá as normas estabelecidas para as de mais estampilhas estaduais.
 
-Art. 4e - As distribuições, vendas, revalida- ções, multas, fiscalização geral e casos omissos serão regulados, no que fôr aplicável pelo Código Tributario do Estado.
+Art. 4e - As distribuições, vendas, revalidações, multas, fiscalização geral e casos omissos serão regulados, no que fôr aplicável pelo Código Tributario do Estado.
 
-**Parágrafo único** - Sem prejuizo do disposto nes te artigo incumbe também a fiscalização da taxa na parte que lhes fôr atinente, aos chefes e demais funcionários das Reparti- ções Esteduais, às autoridades policiais e judiciárias e aos só cios da Associação Médica Paraibana, sem que, porém, percebam qualquer percentagem por éste ato.
+**Parágrafo único** - Sem prejuizo do disposto nes te artigo incumbe também a fiscalização da taxa na parte que lhes fôr atinente, aos chefes e demais funcionários das Repartições Esteduais, às autoridades policiais e judiciárias e aos só cios da Associação Médica Paraibana, sem que, porém, percebam qualquer percentagem por éste ato.
 
 **Art. 59** - Os selos serão vendidos nas reparti ções arrecadadoras pela forma adotada para os demais selos esta duais, cabendo aos funcionários das coletorias as percentagens a que têm direito.
 
@@ -71,6 +71,6 @@ Art. 4e - As distribuições, vendas, revalida- ções, multas, fiscalização g
 
 **Art. 11** - O Poder Executivo mandará confeccio nar os selos num prazo mínimo de noventa (90) dias, a contar da data da publicação da presente Lei.
 
-**Art. 12** - A presente Lei deverá entrar em vi- gor no prazo de noventa (90) dias, depois de publicada no Diári o Oficial e sua inobservância implicará em pena de responsabil1 dade e indenização pecuniária.
+**Art. 12** - A presente Lei deverá entrar em vigor no prazo de noventa (90) dias, depois de publicada no Diári o Oficial e sua inobservância implicará em pena de responsabil1 dade e indenização pecuniária.
 
 **Art. 13** - Revogam-se as disposições em contrá rio• Palácio do Govêrno do Estado de Paraíba, em João Pessoa, 2 de abri1 de 1954; 660 da Proclamacão da Repúb11 ca. 2:02 1000 - - pm. 5 Sanit ri temar 1a

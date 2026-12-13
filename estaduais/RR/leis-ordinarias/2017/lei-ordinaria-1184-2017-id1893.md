@@ -265,7 +265,7 @@ Papel A4 branco 75g1m2(resma) 60 14,00 840,00 Formulário Contínuo 240x280 120g
 
 Toner HP (modelo: HP LaserJet P4014n), Tecnologia de Impressão: Laser, Cor do cartucho: Preto, Tecnologia de resolução de impressão: Smart, 12 120,00 1.440,00 Rendimento: 10000 páginas standard. Dimensões com embalagem: 391 x 193 x 300 mm Peso com embalagem: 2.47 kg.
 
-Grampeador de mesa para grampo 2616, estrutura em aço,para grampear 2 25,00 50,00 até 25 folhas simultaneamente(tamanho médio). Grampeador de mesa para grampo 2616, estrutura em aço, para grampear 2 35,00 70,00 até 50 folhas simultaneamente. Grampo para grampeador2616, cobreado, de i a qualidade, embalagem com 10 5,00 50,00 5.000 unidades. Prendedor de papel (clipes) n° 1, em aço niquelado, de P qualidade, com 10 6,00 60,00 tratamento anti- ferrugem, embalagem com 100 unidades Prendedor de papel (clipes) n° 2, em aço niquelado, de P qualidade, com 10 6,00 60,00 tratamento anti- ferrugem, embalagem com 100 unidades
+Grampeador de mesa para grampo 2616, estrutura em aço,para grampear 2 25,00 50,00 até 25 folhas simultaneamente(tamanho médio). Grampeador de mesa para grampo 2616, estrutura em aço, para grampear 2 35,00 70,00 até 50 folhas simultaneamente. Grampo para grampeador2616, cobreado, de i a qualidade, embalagem com 10 5,00 50,00 5.000 unidades. Prendedor de papel (clipes) n° 1, em aço niquelado, de P qualidade, com 10 6,00 60,00 tratamento antiferrugem, embalagem com 100 unidades Prendedor de papel (clipes) n° 2, em aço niquelado, de P qualidade, com 10 6,00 60,00 tratamento antiferrugem, embalagem com 100 unidades
 
 Prendedor de papel (clipe) n° 6, em aço niquelado, de 1' qualidade, com 10 6,00 60,00 tratamento anti-ferrugem, embalagem com 100 unidades.
 

@@ -18,15 +18,15 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002800
 
-Divulga instrucoes relativas ao cadas- tramento das operacoes de Desconto de Duplicata Rural (DR) e de Nota Promis- soria Rural (NPR) no sistema Registro Comum de Operacoes Rurais (RECOR).
+Divulga instrucoes relativas ao cadastramento das operacoes de Desconto de Duplicata Rural (DR) e de Nota Promis- soria Rural (NPR) no sistema Registro Comum de Operacoes Rurais (RECOR).
 
-Tendo em vista o disposto no art. 4., inciso I, da Re- solucao n. 2.494, de 07.05.98, comunicamos que as operacoes de des- conto de Duplicata Rural (DR) e de Nota Promissoria Rural (NPR) devem ser cadastradas no sistema Registro Comum de Operacoes Rurais (RE- COR), na forma do MCR 3-5, observando-se os seguintes criterios para efeito de preenchimento do documento n. 5 do Manual de Credito Rural (MCR):
+Tendo em vista o disposto no art. 4., inciso I, da Resolucao n. 2.494, de 07.05.98, comunicamos que as operacoes de desconto de Duplicata Rural (DR) e de Nota Promissoria Rural (NPR) devem ser cadastradas no sistema Registro Comum de Operacoes Rurais (RE- COR), na forma do MCR 3-5, observando-se os seguintes criterios para efeito de preenchimento do documento n. 5 do Manual de Credito Rural (MCR):
 
-I - categoria do emitente (campo 09): informar o co- digo 9908;
+I - categoria do emitente (campo 09): informar o codigo 9908;
 
 II - CGC/CPF do(s) emitente(s) (campo 10): informar o CGC/CPF do adquirente do produto;
 
-III - municipio (campo 17): informar o codigo do muni- cipio do adquirente do produto;
+III - municipio (campo 17): informar o codigo do municipio do adquirente do produto;
 
 IV - campos de numeros 02, 03, 04, 05, 06, 08, 12, 14, 20, 21, 24, 27 e 29: preencher conforme instrucoes em vigor;
 

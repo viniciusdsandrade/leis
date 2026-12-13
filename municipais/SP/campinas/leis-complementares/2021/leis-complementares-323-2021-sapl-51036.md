@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/51036"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2021/51036/51036_texto_integral.pdf"
 sha256_fonte: "2d4c497079272279d98e356deafa8850e555625b3cd7e1e3092bb38d3250d16f"
-sha256_texto: "dbe551d6ed7e91e58b338715d1c39cf49fbd41f996775f84d8a589bd9e97c524"
+sha256_texto: "c81a8b50ffa5ed469bdaad9c6b594fce428ed87f7c1933b56519576016d30a9a"
 baixado_em: "2026-10-21"
 ---
 
@@ -31,7 +31,7 @@ I - planejar, gerenciar, coordenar e implementar, através de seus órgãos subo
 
 II - planejar, coordenar e implementar a manutenção e executar obras do viário pavimentado e não pavimentado;
 
-III - planejar, coordenar e implementar a manutenção e executar obras do sistema hidropluvioescoador, compreendendo-se como tal o subsistema artificial de escoamento pluvial, com sua malha de canais, dutos, tubulações e galerias, assim como o subsiste- ma natural, com sua malha de córregos, riachos, ribeirões e microbacias;
+III - planejar, coordenar e implementar a manutenção e executar obras do sistema hidropluvioescoador, compreendendo-se como tal o subsistema artificial de escoamento pluvial, com sua malha de canais, dutos, tubulações e galerias, assim como o subsistema natural, com sua malha de córregos, riachos, ribeirões e microbacias;
 
 IV - planejar, coordenar e implementar as ações e a política e executar obras do verde paisagístico, compreendendo-se como tais a manutenção e a expansão das áreas de verde paisagístico, bosques, jardins e praças, visando à qualidade de vida e ao bem- -estar da população;
 
@@ -97,7 +97,7 @@ I - o recebimento, o controle e a expedição de processos em trâmite no Gabine
 
 II - a instrução de processos e 156 em trâmite no Gabinete do Subprefeito, assessoran- do nos diversos assuntos pertinentes à subprefeitura.
 
-**§ 2º** Competem ao Setor Operacional o atendimento a emergências; capinação; colocação e retirada de faixas, placas e cartazes; construção e pavimentação de vielas; construção e manutenção de pisos de bloquete e de paralelepípedo; construção e re- forma de galerias de drenagem; construção e reparo de drenagem rural; construção e reparo de guias e sarjetas; construção e reparo de alambrados, cercas e muros; con strução e reparo de passeios públicos; construção e reparo do revestimento primário do viário não pavimentado; construção de obras civis em próprios públicos municipais; demolição e destinação de entulhos e resíduos de construção civil; limpeza de bocas de lobo; limpeza e desassoreamento de córregos; limpeza de calçadas; limpeza de córregos; limpeza de guias e sarjetas; limpeza de próprios públicos municipais; limpeza de terrenos; limpeza e hidrojateamento de galerias e tubulações; limpeza e pintura de muros; obras de contenção; operação de transporte; pavimentação asfáltica; remoção de entulhos e galhos; remoção e destinação de animais mortos; roçada.
+**§ 2º** Competem ao Setor Operacional o atendimento a emergências; capinação; colocação e retirada de faixas, placas e cartazes; construção e pavimentação de vielas; construção e manutenção de pisos de bloquete e de paralelepípedo; construção e reforma de galerias de drenagem; construção e reparo de drenagem rural; construção e reparo de guias e sarjetas; construção e reparo de alambrados, cercas e muros; con strução e reparo de passeios públicos; construção e reparo do revestimento primário do viário não pavimentado; construção de obras civis em próprios públicos municipais; demolição e destinação de entulhos e resíduos de construção civil; limpeza de bocas de lobo; limpeza e desassoreamento de córregos; limpeza de calçadas; limpeza de córregos; limpeza de guias e sarjetas; limpeza de próprios públicos municipais; limpeza de terrenos; limpeza e hidrojateamento de galerias e tubulações; limpeza e pintura de muros; obras de contenção; operação de transporte; pavimentação asfáltica; remoção de entulhos e galhos; remoção e destinação de animais mortos; roçada.
 
 **Art. 4º** A Administração Regional Central é responsável pela orientação acerca do correto uso do solo e das calçadas na área central da cidade de Campinas, bem como pela orientação acerca dos corretos padrões de limpeza urbana e sanitária e de fixação e distribuição de cartazes, faixas, fôlderes e similares, para diminuição e controle da poluição visual e ambiental, e também pelo auxílio na orientação de problemas de trânsito decorrentes do fluxo de pessoas e das demais atividades regulares de comércio.
 
@@ -187,7 +187,7 @@ IV - assessorar os demais órgãos na área de sua competência;
 
 V - fiscalizar, acompanhar e controlar a execução e vigência de contratos e convênios e outras formas de parceria;
 
-VI - executar outras tarefas correlatas determinadas pela Secretaria Municipal de Ser- viços Públicos.
+VI - executar outras tarefas correlatas determinadas pela Secretaria Municipal de Serviços Públicos.
 
 **§ 3º** Compete ao Setor de Máquinas e Equipamentos:
 
@@ -205,11 +205,11 @@ II - receber as demandas provenientes dos departamentos da Secretaria Municipal 
 
 III - confeccionar os artefatos de cimento e pré-moldados.
 
-**§ 5º** Compete à Coordenadoria Departamental de Fiscalização de Vielas e Terrenos a fiscalização de terrenos particulares ou públicos do município de Campinas no que tange à limpeza, conservação, construção de muros e passeios, nos termos da legisla- ção aplicável, especialmente a Lei nº 11.455, de 30 de dezembro de 2002.
+**§ 5º** Compete à Coordenadoria Departamental de Fiscalização de Vielas e Terrenos a fiscalização de terrenos particulares ou públicos do município de Campinas no que tange à limpeza, conservação, construção de muros e passeios, nos termos da legislação aplicável, especialmente a Lei nº 11.455, de 30 de dezembro de 2002.
 
 **§ 6º** Competem à Coordenadoria Departamental de Gestão de Trabalhos Operacionais de Reeducandos:
 
-I - realização de vistorias solicitadas por 156, protocolos, chefias e respostas destes; planejamento de atividades; verificação dos materiais necessários; supervisionamento durante a execução de atividades de manutenção e pinturas de próprios, áreas públi- cas, ruas e avenidas;
+I - realização de vistorias solicitadas por 156, protocolos, chefias e respostas destes; planejamento de atividades; verificação dos materiais necessários; supervisionamento durante a execução de atividades de manutenção e pinturas de próprios, áreas públicas, ruas e avenidas;
 
 II - supervisionamento das atividades de contenção dos mosquitos transmissores da dengue e chikungunya; direcionamento da equipe mais adequada para a atividade; fiscalização da execução das atividades; planejamento do cronograma diário; avaliação dos servidores; supervisionamento, controle e correção das rotinas do Setor de Controle e Administração; supervisionamento e controle da prestação de serviços de terceirizados (vigilância e transportes);
 
@@ -227,7 +227,7 @@ IV - conferir e encaminhar as planilhas para pagamento.
 
 **§ 8º** Compete à Coordenadoria Departamental de Obras e Manutenção Urbana:
 
-I - prestar assistência direta à Secretaria Municipal de Serviços Públicos no desempe-nho de suas atribuições;
+I - prestar assistência direta à Secretaria Municipal de Serviços Públicos no desempenho de suas atribuições;
 
 II - manter a rede de galerias pluviais e fiscalizar a limpeza dos cursos d’água;
 
@@ -283,7 +283,7 @@ III - atender aos diversos tipos de reclamação dos usuários, procedendo ao de
 
 IV - fiscalizar descargas clandestinas de resíduos e comunicá-las à coordenadoria;
 
-V - fiscalizar e emitir relatórios operacionais do transporte dos diversos tipos de resí- duos dos Ecopontos, Pontos Verdes e SubLevs aos seus respectivos destinos.
+V - fiscalizar e emitir relatórios operacionais do transporte dos diversos tipos de resíduos dos Ecopontos, Pontos Verdes e SubLevs aos seus respectivos destinos.
 
 **§ 3º** Compete ao Setor de Educação Ambiental:
 
@@ -419,7 +419,7 @@ III - elaborar relatórios mensais, semestrais e anuais das atividades e serviç
 
 IV - planejar programa de arborização de vias e áreas públicas, compatibilizando-a com outros serviços públicos implantados ou a serem implantados na mesma área (energia elétrica, telefonia, água/esgoto etc.), considerando também as dimensões das vias de circulação para a definição do porte das espécies;
 
-V - coordenar o plantio e a manutenção de mudas de espécies vegetais em vias públi-cas e áreas públicas e de preservação permanente;
+V - coordenar o plantio e a manutenção de mudas de espécies vegetais em vias públicas e áreas públicas e de preservação permanente;
 
 VI - coordenar os serviços de irrigação, bem como a coleta de resíduos provenientes de suas atividades;
 
@@ -505,7 +505,7 @@ VI - desenvolver estudos para produção e plantio de espécies naturais, para i
 
 **§ 1º** Competem à Coordenadoria Departamental Financeira:
 
-I - a execução das atividades financeiras necessárias à implementação do Plano de Ações e Metas estabelecido pelo governo municipal, viabilizando a execução das de- mandas oriundas das diversas áreas da Secretaria;
+I - a execução das atividades financeiras necessárias à implementação do Plano de Ações e Metas estabelecido pelo governo municipal, viabilizando a execução das demandas oriundas das diversas áreas da Secretaria;
 
 II - a elaboração do Plano Plurianual da Secretaria;
 
@@ -641,7 +641,7 @@ III - propor normas e diretrizes voltadas a fomentar a sustentabilidade ambienta
 
 IV - propor instrumentos de melhoria da qualidade socioambiental das áreas públicas afetas à gestão da Secretaria Municipal de Serviços Públicos;
 
-V - propor a celebração de convênios para as ações da Secretaria Municipal de Ser- viços Públicos;
+V - propor a celebração de convênios para as ações da Secretaria Municipal de Serviços Públicos;
 
 VI - promover a execução de projetos no âmbito da Secretaria Municipal de Serviços Públicos;
 

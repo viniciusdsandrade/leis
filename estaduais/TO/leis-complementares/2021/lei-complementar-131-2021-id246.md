@@ -243,7 +243,7 @@ IV - Assessoria Parlamentar, subordinada ao Comandante-Geral.
 
 **Parágrafo único.** Poderão ser criadas outras assessorias, por ato do Chefe do Poder Executivo, conforme necessidade institucional.
 
-**Art. 22.** Para os serviços das Unidades Administrativas de Apoio, pode ser utilizada mão- de-obra civil especializada dos quadros efetivos do Estado, de acordo com a legislação própria, lotados na Corporação.
+**Art. 22.** Para os serviços das Unidades Administrativas de Apoio, pode ser utilizada mão-de-obra civil especializada dos quadros efetivos do Estado, de acordo com a legislação própria, lotados na Corporação.
 
 ##### Seção V Das Unidades Administrativas de Execução
 
@@ -281,7 +281,7 @@ I - QOBM: realizar o comando, a chefia e a direção das unidades que compõem a
 
 II - QOBM/A: sem prejuízo da atividade operacional, exercer as atividades administrativas, além de outros encargos próprios da carreira militar, podendo atuar na respectiva área de formação superior do Oficial;
 
-III - QOBM/E: exercer as atividades de assessoria, coordenação e técnico- administrativas inerentes à habilitação específica, além de outros encargos próprios da carreira militar;
+III - QOBM/E: exercer as atividades de assessoria, coordenação e técnico-administrativas inerentes à habilitação específica, além de outros encargos próprios da carreira militar;
 
 IV - QOBM/S: realizar os serviços respectivos de cada habilitação na área da saúde, além de outros encargos próprios da carreira militar;
 

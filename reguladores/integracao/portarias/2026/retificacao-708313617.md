@@ -20,4 +20,4 @@ Na Portaria SEDEC/MIDR n° 1657, de 18 de maio de 2026, publicada no Diário Ofi
 
 **Art. 1º** Renovar o prazo de execução das ações de Proteção e Defesa Civil no Município de Igarassu/PE até 09/08/2026.
 
-Leia- se: Art. 1º Renovar o prazo de execução das ações de Proteção e Defesa Civil no Município de Igarassu/PE até 03/08/2026.
+Leia-se: Art. 1º Renovar o prazo de execução das ações de Proteção e Defesa Civil no Município de Igarassu/PE até 03/08/2026.

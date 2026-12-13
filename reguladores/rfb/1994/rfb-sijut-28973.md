@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/28973/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28973/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "28973"
-sha256_texto: "2afad1270b7c8d77348d9ef798fee7bbbcea79d86b24283625c6422a80642d2a"
+sha256_texto: "fba3ea89421691ed2df124dbf419e4995af659ae6c65e0f3081659ca6593f4fd"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 620, de 25 de novembro de 1994
@@ -29,11 +29,11 @@ CÓDIGO DA TAB MERCADORIA
 
 8443.19.0000 "Ex" 001 - Máquina para impressão "dry offset" para embalagens não planas.
 
-9027.80.9900 "Ex" 001 - Analisador automático de "Ex" capi- laridade, capacidade de absorção de reservatórios de fibras para cane- tas, com impressora e balança ana- lítica incorporadas.
+9027.80.9900 "Ex" 001 - Analisador automático de "Ex" capilaridade, capacidade de absorção de reservatórios de fibras para canetas, com impressora e balança analítica incorporadas.
 
-9031.80.9999 "Ex" 001 - Medidor automático de comprimento de reservatório de fibra para cane- ta, de alta sensibilidade, com im- pressora incorporada.
+9031.80.9999 "Ex" 001 - Medidor automático de comprimento de reservatório de fibra para caneta, de alta sensibilidade, com impressora incorporada.
 
-9031.80.9999 "Ex" 002 - Central automática para medir cir- cunferência, diâmetro, ventilação e queda de pressão de cigarros e fil- tros.
+9031.80.9999 "Ex" 002 - Central automática para medir circunferência, diâmetro, ventilação e queda de pressão de cigarros e filtros.
 
 **Art. 2º** A Portaria nº 290, de 19 de maio de 1994, publicada no Diário Oficial da União de 20 de maio de 1994, fica assim retificada:
 

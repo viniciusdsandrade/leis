@@ -14,7 +14,7 @@ data_publicacao: "2023-09-13"
 fonte: "https://www.paulinia.sp.gov.br/portal/diario-oficial/ver/1106"
 fonte_texto: "https://www.paulinia.sp.gov.br/uploads/0e54d13c4a53fb3cc72fb9d145d9a5972023.pdf"
 sha256_fonte: "a164fbb0a8db3d5b282f42bac864299551094d65359dd2c07185110f293a70be"
-sha256_texto: "a480ae9fde9500247a778df8320f0fb59b1d6f6a3c2c3c86b90de671668c8467"
+sha256_texto: "c04172a147fd515cbef8f279a6df05d4d52b87753f2558f848b1269a3f215bb8"
 baixado_em: "2026-11-15"
 ---
 
@@ -28,7 +28,7 @@ LEI Nº 4.346, DE 06 DE SETEMBRO DE 2023
 
 A Câmara Municipal APROVOU e eu, Prefeito do Município de Paulínia, SANCIONO e PROMULGO a seguinte Lei:
 
-**Art. 1º** - Fica instituída a ‘Semana Municipal do Brincar’ no município de Paulí-nia.
+**Art. 1º** - Fica instituída a ‘Semana Municipal do Brincar’ no município de Paulínia.
 
 **Parágrafo único** - A data a que se refere este artigo será comemorada na última semana do mês de maio, integrando-se às comemorações do Dia Mundial do Brincar, em 28 de maio, data instituída pela International Toy Library Association.
 

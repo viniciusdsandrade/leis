@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/19391"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1975/19391/19391_texto_integral.pdf"
 sha256_fonte: "740271d836fffb05626ddf0ea890122d09b8e9f0a8d125213c06e428e26e5b83"
-sha256_texto: "d1b164c537c2936c1db179439d7e46adaf726269417d8f69b7243ac0b20d4e18"
+sha256_texto: "0369ab099dd6936a45d017bcad22ad34f9c87955335105398d45cb302a1e3f08"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou, e eu, Prefeito do Município de Campinas de acordo 
 
 **Artigo 1º** - Fica desincorporada da classe de bens públicos de uso comum do povo e transferida para a de bens patrimoniais, à área de terreno abaixo descrita de propriedade da Prefeitura Municipal de Campinas, a saber: “Sistema de recreio nº 1, localizado no Jardim Eulina, gleba A, quarteirão 3225 do Cadastro Municipal, medindo: 206,00m em reta, mais 80,00m em curva, mais 118,60m em reta, pelo alinhamento da Rua Alexandre Batista de Toledo,; 7,20m em curva de concordância da citada Rua Projetada; 60,50m em reta, mais 92,50m em curva, mais 194,00m em reta, pelo alinhamento da Rua Projetada e 246,00m em curva reversa, mais 145,50m em reta mais 188,00m em curva apelo alinhamento da Rua 1, com 85.010,00m² de área”.
 
-**Artigo 2º** - Fica a Prefeitura Municipal de Campinas autorizada a doar à Associação Atlética Ponte Preta, para construção de um estádio e um clube poli- esportivo, a área de terreno descrita no artigo anterior, conforme elementos constantes de protocolo nº 1472, de 17 de janeiro de 1975, em nome da donatária.
+**Artigo 2º** - Fica a Prefeitura Municipal de Campinas autorizada a doar à Associação Atlética Ponte Preta, para construção de um estádio e um clube poliesportivo, a área de terreno descrita no artigo anterior, conforme elementos constantes de protocolo nº 1472, de 17 de janeiro de 1975, em nome da donatária.
 
 **Artigo 3º** - A donatária fica obrigada a executar no prazo de 10 (dez) anos, a ser contado da data da publicação desta lei, a construção mencionada no artigo anterior.
 

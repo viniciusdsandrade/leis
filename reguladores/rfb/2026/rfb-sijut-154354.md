@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154354
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154354/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154354"
-sha256_texto: "3cc72eba2ef337a9446099121388a2c9ff5ddf6e1aaf8e0896c275b910f41400"
+sha256_texto: "1ec28c2ccfe7a02ac34af2e6b129e79097995ffe42f60df31e073df14b94e3ac"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 98370, de 23 de outubro de 2026
@@ -74,7 +74,7 @@ DOCUMENTO VALIDADO para a Interpretação do Sistema Harmonizado (RGI) da Conven
 
 DOCUMENTO VALIDADO [...]
 
-e) Tubos Os produtos ocos, mesmo em rolos, de seção transversal constante em todo o comprimento, podendo apresentar uma única cavidade fechada, em forma circular, oval, quadrada, retangular, de triângulo equilátero ou de polígono convexo regular e com paredes de espessura constante. Também se consideram tubos os produtos de seção transversal quadrada, retangular, de triângulo equilátero ou de polígono convexo regular, mesmo com ângulos arredondados ao longo de todo o comprimento, desde que as seções transversais interior e exterior tenham a mesma forma, a mesma disposição e o mesmo centro. Os tubos que tenham as seções transversais acima referidas podem apresentar- se polidos, revestidos, curvados, roscados, perfurados, estrangulados, dilatados, cônicos ou providos de flanges, aros, anéis. (Negritou-se)
+e) Tubos Os produtos ocos, mesmo em rolos, de seção transversal constante em todo o comprimento, podendo apresentar uma única cavidade fechada, em forma circular, oval, quadrada, retangular, de triângulo equilátero ou de polígono convexo regular e com paredes de espessura constante. Também se consideram tubos os produtos de seção transversal quadrada, retangular, de triângulo equilátero ou de polígono convexo regular, mesmo com ângulos arredondados ao longo de todo o comprimento, desde que as seções transversais interior e exterior tenham a mesma forma, a mesma disposição e o mesmo centro. Os tubos que tenham as seções transversais acima referidas podem apresentar-se polidos, revestidos, curvados, roscados, perfurados, estrangulados, dilatados, cônicos ou providos de flanges, aros, anéis. (Negritou-se)
 
 9. Diante das considerações anteriores, e tendo em vista que o produto é destinado a ser conectado diretamente à extremidade de uma tubulação, verifica-se que, dentre as posições do Capítulo 76 (“Alumínio e suas obras”), a posição 76.09 (“Acessórios para tubos (por exemplo, uniões, cotovelos, luvas (mangas\*)), de alumínio.”) mostra-se condizente com as características da mercadoria. As Nesh da mencionada posição assim orientam:
 

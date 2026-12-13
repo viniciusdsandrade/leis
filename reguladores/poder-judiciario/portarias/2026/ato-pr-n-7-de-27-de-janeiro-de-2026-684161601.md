@@ -47,7 +47,7 @@ JANEIRO A DEZEMBRO DE 2025
 |  | DESPESAS EXECUTADAS |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | (Últimos 12 Meses) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | DESPESA COM PESSOAL | LIQUIDADAS | Inscritas Em Restos a Pagar |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Jan/25 | Fev/25 | Mar/25 | Abr/25 | Mai/25 | Jun/25 | Jul/25 | Ago/25 | Set/25 | Out/25 | Nov/25 | Dez/25 | TOTAL (ÚLTIMOS 12 MESES) (a) | Não Proces-sados 1 (b) |
+|  | Jan/25 | Fev/25 | Mar/25 | Abr/25 | Mai/25 | Jun/25 | Jul/25 | Ago/25 | Set/25 | Out/25 | Nov/25 | Dez/25 | TOTAL (ÚLTIMOS 12 MESES) (a) | Não Processados 1 (b) |
 | DESPESA BRUTA COM PESSOAL (I) | 57.945.001 | 44.431.983 | 44.793.798 | 43.735.417 | 43.821.149 | 41.586.254 | 45.073.306 | 43.358.628 | 43.304.207 | 43.826.834 | 67.471.411 | 44.365.916 | 563.713.905 | 4.491.631 |
 | Pessoal Ativo | 40.455.295 | 31.920.559 | 32.270.410 | 31.298.503 | 31.424.601 | 29.237.492 | 32.784.833 | 30.933.656 | 30.984.370 | 31.562.819 | 48.745.263 | 32.157.326 | 403.775.127 | 4.484.631 |
 | Vencimentos, Vantagens e Outras Despesas Variáveis | 35.459.611 | 26.620.999 | 26.994.209 | 26.043.094 | 26.151.478 | 23.978.125 | 27.548.168 | 25.704.198 | 25.748.467 | 26.262.342 | 38.290.853 | 26.851.378 | 335.652.922 | 4.417.853 |

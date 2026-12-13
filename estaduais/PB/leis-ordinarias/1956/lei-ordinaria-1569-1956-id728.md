@@ -21,6 +21,6 @@ LEI N. 1.569 de 31 de de 19 56 outubro considera de utilidade\_pu- blica à Asso
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • en sanciono a seguinte Lei:
 
-**Art. 1°** - É considerada de utilidade pública a Associação de Proteção e Assistência à Maternidade e à In- fância "Venceslau Lopes", de Plancó.
+**Art. 1°** - É considerada de utilidade pública a Associação de Proteção e Assistência à Maternidade e à Infância "Venceslau Lopes", de Plancó.
 
-**Art. 28** - Revogam-se as disposições em contra r 10. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 31 de outubro de 1956, 688 da Proclamação da Re- publica.
+**Art. 28** - Revogam-se as disposições em contra r 10. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 31 de outubro de 1956, 688 da Proclamação da Republica.

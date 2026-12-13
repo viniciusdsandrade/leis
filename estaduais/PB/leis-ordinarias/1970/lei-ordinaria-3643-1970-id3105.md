@@ -43,11 +43,11 @@ I - contratar técnicos pelo regine de legislação tre balhiste;
 
 II - colocar à disposição do DETELPA servidores a a administração direta ou indireta do Estado.
 
-**Art. 48** - Por proposta do DETELPA, através da Secre- taria dos Transportes, Comicações e Obras, o Poder Executivo pode rá constituir emprésa ou participar de emprésas existentes, objeti- vando maior eficiência das telecomunicações no Estado. Parágrafo Unico - Terão preferência, para efeito de participação do Estado em seu capital social, as empresas de teleco municações de que a União, o Estaño ou os Municípios detenham a mai oria do capital com direito a voto.
+**Art. 48** - Por proposta do DETELPA, através da Secretaria dos Transportes, Comicações e Obras, o Poder Executivo pode rá constituir emprésa ou participar de emprésas existentes, objetivando maior eficiência das telecomunicações no Estado. Parágrafo Unico - Terão preferência, para efeito de participação do Estado em seu capital social, as empresas de teleco municações de que a União, o Estaño ou os Municípios detenham a mai oria do capital com direito a voto.
 
 **Art. 59** - As despesas decorrentes da execução desta
 
-lei correrão à conta de dotações orçamentárias próprias da Secreta- ria dos Transportes, Comunicações e Obras.
+lei correrão à conta de dotações orçamentárias próprias da Secretaria dos Transportes, Comunicações e Obras.
 
 **Art. 69** - 0 Poder Executivo regulamentara esta lei dentro de 60 (sessenta) dias, a partir de sua vigência.
 

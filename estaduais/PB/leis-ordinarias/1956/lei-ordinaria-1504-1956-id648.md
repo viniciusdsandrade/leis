@@ -17,8 +17,8 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. II NO 1.504, DE 1L DE AGOSTO DE 1956. Reconhege de utilidade pública o Educandário Santa Tere zinha, da cidade de Cajazeiras.
 
-O Presidente da Assembléia faz saber que o Poder Le- gislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - É reconhecido de ut1l1dade publica o esta- belecimento de ensino pré-primário e primário, denominado "Educandá rio tanta Perezinha", com séde na cidade de Cajazeiras,
+**Art. 18** - É reconhecido de ut1l1dade publica o estabelecimento de ensino pré-primário e primário, denominado "Educandá rio tanta Perezinha", com séde na cidade de Cajazeiras,
 
 **Art. 28** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembiéia Legislativa do Estado da Paraíba. L4 de Agosto de 1956. PRESIDENTE Celisesseforatant 18 SEGRETÁRIO duas tenen 20 SECRETÁRIO PUBLICADA NO DIÁRIO DA ASSEMBIEIA LEGISLATIVA DE 17-AGOSTO-1956

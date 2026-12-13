@@ -21,7 +21,7 @@ LEI N° 115, de 4 de setembro de 1948 Concede nensão mensal. "O Presidente da A
 
 **Art. 18** - Fica concedida a Otília Freire Maranhão, viuva de Joaquim Cavalcanti de Albuquerque Maranhão, a nen - são mensal de $ 200,00 (Duzentos cruzeiros).
 
-**Art. 28** - Para atender à prosento lei, fica aber- to, à Secretaria do Interior e Seguranca Pública, o créditoes pecial de 3 1.200,00 (M11 e duzentos cruzeiros), correspon - dente ao exercício em curso.
+**Art. 28** - Para atender à prosento lei, fica aberto, à Secretaria do Interior e Seguranca Pública, o créditoes pecial de 3 1.200,00 (M11 e duzentos cruzeiros), correspon - dente ao exercício em curso.
 
 **Art. 38** - Esta le1 entrará em vizor na data de sua publicação, revogadas as disposições em contrário. PAÇO DA ASSEMBLEIA LEGISIATIVA DO ESTADO DA PARAÍ BA, EM 4 DE SETEMBRO DE 1943. blouisegena baus PU -
 

@@ -129,7 +129,7 @@ Assinatura
 
 ANEXO II - TERMO DE CONFIDENCIALIDADE
 
-Eu,\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, portador do CPF nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ e da cédula de identidade nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, comprometo- me a manter confidencialidade com relação a toda documentação e informação técnica obtida por meio do Ministério da Saúde, concordando em não divulgar a terceiros informações e dados sigilosos e sujeitos a restrição de acesso, nos termos da legislação vigente.
+Eu,\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, portador do CPF nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ e da cédula de identidade nº \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_, comprometo-me a manter confidencialidade com relação a toda documentação e informação técnica obtida por meio do Ministério da Saúde, concordando em não divulgar a terceiros informações e dados sigilosos e sujeitos a restrição de acesso, nos termos da legislação vigente.
 
 Declaro ter ciência de que a inobservância me sujeitará às penalidades previstas na legislação.
 

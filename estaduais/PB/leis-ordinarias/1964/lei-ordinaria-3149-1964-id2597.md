@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.149 , de 24 de de 19 64 março Autoriza o Govêrno do Esado a conceder pensão e dá ou- tras providências.
+LEI N.° 3.149 , de 24 de de 19 64 março Autoriza o Govêrno do Esado a conceder pensão e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a conoeder a D. Adalgiza Pessoa da Silva, viúva do Sargento da Polícia Militar do Estado, Ag cendino Pessoa da Silva, uma pensão mensal de Cr$ 10.000,00 (dez mil cruzei- ros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conoeder a D. Adalgiza Pessoa da Silva, viúva do Sargento da Polícia Militar do Estado, Ag cendino Pessoa da Silva, uma pensão mensal de Cr$ 10.000,00 (dez mil cruzeiros).
 
 **Art. 2º** - Para ocorrer às despesas com a execução desta Lei, no corrente exercício, fica o Poder Executivo autorizado a abrir o crédito especial de Cr $ 24.000,00 (vinte e quatro mil cruzeiros).
 

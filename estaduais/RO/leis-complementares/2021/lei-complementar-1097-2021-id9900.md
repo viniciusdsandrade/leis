@@ -43,7 +43,7 @@ reconhecidos pelo MEC, em: Ciências da Computação/ Informática/Análise de S
 
 NÍVEL SUPERIOR AUXILIAR
 
-Agente de Criminalística: compete auxiliar o perito criminal nas atividades periciais externas e internas, de âmbito geral e específico, visando subsidiar os trabalhos de Polícia Técnico- Científica, dar suporte técnico- administrativo nas áreas de recursos humanos, administração, orçamento, finanças e logística, conduzir veículo oficial, entre outras atividades de interesse institucional. Trata-se de
+Agente de Criminalística: compete auxiliar o perito criminal nas atividades periciais externas e internas, de âmbito geral e específico, visando subsidiar os trabalhos de Polícia Técnico- Científica, dar suporte técnico-administrativo nas áreas de recursos humanos, administração, orçamento, finanças e logística, conduzir veículo oficial, entre outras atividades de interesse institucional. Trata-se de
 
 reconhecido pelo MEC. Jornada de trabalho de 40h (quarenta horas) semanais, em regime de tempo integral e dedicação exclusiva, podendo ser convocado a qualquer tempo, a critério da administração.” (NR)
 

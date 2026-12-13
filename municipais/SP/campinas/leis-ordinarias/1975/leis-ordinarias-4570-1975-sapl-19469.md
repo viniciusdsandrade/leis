@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/19469"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1975/19469/19469_texto_integral.pdf"
 sha256_fonte: "a70bcd98836835f5799710f34a8dad113e02d343bc083219587d8ec5b3350fed"
-sha256_texto: "92af6631b903b741db18b29cad55cf45b1b0d375412a1d3d3601147c035ace44"
+sha256_texto: "a9b78fa04d5dab8366114e5ad5bfeedd5470845aebbe2869ec4bb737e65852b3"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ DA NOVA DENOMINAÇÃO E FINALIDADES:
 
 **Artigo 1º** — A atual Secretaria da Fazenda passa a denominar-se Secretaria das Finanças.
 
-**Artigo 2º** — A Secretaria das Finanças é o órgão que tem por finalidade básica a execução das atividades relacionadas com a administração econômico- financeira da Prefeitura, tais como:
+**Artigo 2º** — A Secretaria das Finanças é o órgão que tem por finalidade básica a execução das atividades relacionadas com a administração econômico-financeira da Prefeitura, tais como:
 
 I — controle das entradas de recursos, bem como sua guarda e destinação;
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.660 , de 6 de de 19 71 agôsto Concede o título de cidadão parai- bano ao Professor Guilardo Martins Alves e da outras providências.
+LEI N.° 3.660 , de 6 de de 19 71 agôsto Concede o título de cidadão paraibano ao Professor Guilardo Martins Alves e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

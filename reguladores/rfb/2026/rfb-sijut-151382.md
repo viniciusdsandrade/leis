@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151382
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151382/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "151382"
-sha256_texto: "26e712fe8154bbd5369e5065ae8a996cb35a9abe59b475ee6e0da56f024a5d50"
+sha256_texto: "808af7a72064e6a4dc66618851ce174a4eb99f4c21ec6d3a11b0fc70933b9511"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -119,7 +119,7 @@ conjunto com os móveis (desmontados ou não) a que manifestamente se destinam, 
 
 As obras de pedras de cantaria ou de construção obtêm-se, em geral, a partir das pedras das posições 25.15 ou 25.16, mas podem também obter-se a partir de quaisquer outras pedras naturais (exceto as de ardósia), tais como a dolomita, quartzito, sílex e esteatita. Em virtude da sua resistência ao calor e à corrosão, esta última variedade de pedras é principalmente utilizada para a construção de fornos de recuperação. Também se utiliza nos aparelhos utilizados na fabricação de pasta de papel, nas indústrias químicas, etc.
 
-Também se incluem nesta posição os pequenos cubos, pastilhas e artigos semelhantes, de mármore e de outras pedras naturais (incluindo a ardósia), preparados, para mosaicos, revestimentos diversos, etc., fixados ou não em papel ou outras matérias, entendendo-se que os grânulos e os fragmentos, sem destino especial, bem como as areias naturais coradas, se incluem no Capítulo 25. Porém, os grânulos, fragmentos e pós, de pedra natural, corados artificialmente, incluindo a ardósia (para a decoração de vitrines, por exemplo), classificam- se nesta posição.
+Também se incluem nesta posição os pequenos cubos, pastilhas e artigos semelhantes, de mármore e de outras pedras naturais (incluindo a ardósia), preparados, para mosaicos, revestimentos diversos, etc., fixados ou não em papel ou outras matérias, entendendo-se que os grânulos e os fragmentos, sem destino especial, bem como as areias naturais coradas, se incluem no Capítulo 25. Porém, os grânulos, fragmentos e pós, de pedra natural, corados artificialmente, incluindo a ardósia (para a decoração de vitrines, por exemplo), classificam-se nesta posição.
 
 Pelo contrário, as obras tais como placas, lajes, ladrilhos, obtidas por aglomeração de fragmentos de pedra natural com cimento ou outro aglutinante (principalmente plástico) e
 

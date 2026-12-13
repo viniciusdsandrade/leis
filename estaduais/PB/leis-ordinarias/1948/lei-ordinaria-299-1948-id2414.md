@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLEIA LEGISLATIVA JOÃO PESSOA, P. B.
 
-LEI Nº 299 DE 27 DE DEZEMBRO DE 1948 Autoriza o Poder Executivo a rografico do Estado da ParaI ba e § abertura do respecti- vo credito.
+LEI Nº 299 DE 27 DE DEZEMBRO DE 1948 Autoriza o Poder Executivo a rografico do Estado da ParaI ba e § abertura do respectivo credito.
 
 O Presidente da Assembleia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 10** - Fica o Poder Executivo autorizado a adquirir os direitos autorais do livro intitulado Dicio- nário Corográfico do Estado da Paraiba, do prof.João Rodri gues Coriolano de Medeiros, com os acrescimos e
+**Art. 10** - Fica o Poder Executivo autorizado a adquirir os direitos autorais do livro intitulado Dicionário Corográfico do Estado da Paraiba, do prof.João Rodri gues Coriolano de Medeiros, com os acrescimos e
 
 emendas que lhe fizer o Autor.
 

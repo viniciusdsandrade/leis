@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N.º s .133 , de 31 de março de 19 89
 
-Autoriza o pagamento dos ser- vidores e dá outras providências.
+Autoriza o pagamento dos servidores e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica o Poder Executivo autorizado, excepcional- mente, a efetivar o pagamento dos servidores públicos estaduais,referen- te ao mês de março do corrente, constantes dos anexos desta Lei.
+Art. lQ - Fica o Poder Executivo autorizado, excepcionalmente, a efetivar o pagamento dos servidores públicos estaduais,referente ao mês de março do corrente, constantes dos anexos desta Lei.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua publi- cação.
+Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 

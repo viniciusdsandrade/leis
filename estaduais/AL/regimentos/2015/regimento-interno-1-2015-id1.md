@@ -417,7 +417,7 @@ Disposições Preliminares
 
 **Art. 26.** As Comissões da Assembleia serão: I I- Permanentes as que subsistem através das legislaturas;
 
-II- Temporárias, as que serão constituídas com finalidades especiais ou de repre-sentação e se extinguem com o término da legislatura ou antes dela, quando preenchido o fim a que se destinam, ou, ainda, nos casos previstos na Seção III deste Capítulo.
+II- Temporárias, as que serão constituídas com finalidades especiais ou de representação e se extinguem com o término da legislatura ou antes dela, quando preenchido o fim a que se destinam, ou, ainda, nos casos previstos na Seção III deste Capítulo.
 
 **Parágrafo único.** Na constituição das Comissões Permanentes, necessariamente, será incluindo-se sempre um Membro da minoria, ainda que pela proporcionalidade não lhe caiba lugar.
 
@@ -441,7 +441,7 @@ quantitativo obtido por cada legenda partidária nas eleições para aquela legi
 
 **§ 3º** Não será admitida a formação de Bloco Parlamentar com número de integrantes inferior a 1/5 (um quinto) dos Membros da Assembleia Legislativa.
 
-**§ 4º** Se o desligamento de uma bancada implicar a perda do quórum fixado no parágrafo anterior, extingue- se o Bloco Parlamentar.
+**§ 4º** Se o desligamento de uma bancada implicar a perda do quórum fixado no parágrafo anterior, extingue-se o Bloco Parlamentar.
 
 **§ 5º** O Bloco Parlamentar tem existência circunscrita na legislatura, devendo o ato de sua criação e alteração posterior serem apresentados à Mesa Diretora para registro e publicação.
 
@@ -465,7 +465,7 @@ exclusivamente em decorrência da participação do Bloco Parlamentar, na compos
 
 Do Órgão Diretivo das Comissões
 
-**Art. 30.** As Comissões Permanentes e Especiais, dentro dos cinco dias seguintes à sua constituição, reunir- se-ão para eleger o Presidente e o Vice-Presidente.
+**Art. 30.** As Comissões Permanentes e Especiais, dentro dos cinco dias seguintes à sua constituição, reunir-se-ão para eleger o Presidente e o Vice-Presidente.
 
 **§ 1º** A eleição nas Comissões Permanentes será convocada e presidida:
 
@@ -1041,7 +1041,7 @@ XI – qualquer Deputado, ao falar, dirigirá a palavra ao Presidente ou à Asse
 
 XII – referindo-se, em discurso, a colega, o Deputado deverá preceder seu nome do tratamento de senhor ou de Deputado;
 
-XIII – dirigindo-se a qualquer colega, o Deputado dar- lhe-á o tratamento de Excelência;
+XIII – dirigindo-se a qualquer colega, o Deputado dar-lhe-á o tratamento de Excelência;
 
 XIV – nenhum Deputado poderá referir-se à Assembleia ou a qualquer de seus membros, e de modo geral, a qualquer representante do Poder Público, em forma descortês ou injuriosa;
 
@@ -1179,7 +1179,7 @@ Da Explicação Pessoal
 
 Das Atas
 
-**Art. 113.** De cada sessão da Assembleia lavrar- se-á Ata resumida contendo os nomes dos Deputados presentes, bem assim, exposição sucinta dos trabalhos, a fim de ser lida na sessão seguinte.
+**Art. 113.** De cada sessão da Assembleia lavrar-se-á Ata resumida contendo os nomes dos Deputados presentes, bem assim, exposição sucinta dos trabalhos, a fim de ser lida na sessão seguinte.
 
 **Art. 114.** Não havendo sessão por falta de número, será lavrada e publicada Ata de reunião que conterá os nomes do Presidente e dos Deputados que compareceram e o expediente despachado.
 
@@ -1553,7 +1553,7 @@ Das Comissões Externas
 
 **Art. 132.** As Comissões Externas poderão ser instituídas pelo Presidente da Assembleia, de ofício ou a requerimento de qualquer Deputado, para cumprir missão temporária autorizada, sujeita à deliberação do Plenário quando importar em ônus para a Casa.
 
-**Parágrafo único.** Para os fins deste artigo, considera- se missão autorizada aquela que implicar o afastamento do Parlamentar pelo prazo máximo de oito sessões, se exercida no país, e de trinta, se desempenhada no exterior, para representar a Assembleia nos atos a que tenha sido convidada ou a que deva assistir.
+**Parágrafo único.** Para os fins deste artigo, considera-se missão autorizada aquela que implicar o afastamento do Parlamentar pelo prazo máximo de oito sessões, se exercida no país, e de trinta, se desempenhada no exterior, para representar a Assembleia nos atos a que tenha sido convidada ou a que deva assistir.
 
 ### TÍTULO VI
 
@@ -1929,11 +1929,11 @@ XV – manifestação, por motivo de luto nacional ou pesar pelo falecimento de 
 
 **§ 3º** Encaminhado um requerimento de informação, se esta não for prestada dentro de 30 dias, o Presidente da Assembleia, sempre que solicitado pelo autor, fará reiterar o pedido através de ofício, em que acentuará aquela circunstância.
 
-**§ 4º** O recebimento de resposta a pedido de informações será referido no expediente, encaminhando- se ao Deputado requerente o processo respectivo.
+**§ 4º** O recebimento de resposta a pedido de informações será referido no expediente, encaminhando-se ao Deputado requerente o processo respectivo.
 
 **§ 5º** O Presidente deixará de encaminhar requerimento de informação que contenha expressões pouco corteses, assim como deixará de receber resposta que esteja vazada em termos tais, que possam ferir a
 
-dignidade de algum Deputado ou da Assembleia, dando- se ciência de tal ato ao interessado.
+dignidade de algum Deputado ou da Assembleia, dando-se ciência de tal ato ao interessado.
 
 #### CAPÍTULO V
 
@@ -1947,7 +1947,7 @@ Das emendas
 
 **§ 2º** Emenda Aglutinativa é a que resulta da fusão de outras emendas ou destas com o texto, por transação tendente à aproximação dos respectivos objetivos (Resol. 417/99).
 
-**§ 3º** Emenda Substitutiva é a apresentada como sucedânea à parte de outra proposição, denominando-se “ substitutivo “ quando alterar, substancial ou formalmente, em seu conjunto; considera- se formal a alteração que vise exclusivamente ao aperfeiçoamento da técnica legislativa (Resol. 417/99).
+**§ 3º** Emenda Substitutiva é a apresentada como sucedânea à parte de outra proposição, denominando-se “ substitutivo “ quando alterar, substancial ou formalmente, em seu conjunto; considera-se formal a alteração que vise exclusivamente ao aperfeiçoamento da técnica legislativa (Resol. 417/99).
 
 **§ 4º** Emenda modificativa é a que altera a proposição sem a modificar substancialmente (Resol. 417/99).
 
@@ -2231,7 +2231,7 @@ III – por escrutínio secreto.
 
 **Art. 204.** O requerimento verbal não admitirá votação nominal.
 
-**Art. 205.** A votação por escrutínio secreto praticar- se-á, mediante cédula impressa ou digitada, recolhida em urna, à vista do Plenário.
+**Art. 205.** A votação por escrutínio secreto praticar-se-á, mediante cédula impressa ou digitada, recolhida em urna, à vista do Plenário.
 
 **Art. 206.** A votação será por escrutínio secreto quando assim o exigirem a Constituição do Estado e este Regimento Interno.
 
@@ -2687,7 +2687,7 @@ V – concluída a votação do projeto e das emendas, o Relator Geral terá cin
 
 **Art. 265.** Aprovados o projeto e as emendas, a matéria voltará à Comissão Especial, que terá cinco sessões para elaborar a redação final.
 
-**§ 1º** Publicada e distribuída em avulsos, a redação final será votada independente-mente de discussão, obedecido o interstício regimental.
+**§ 1º** Publicada e distribuída em avulsos, a redação final será votada independentemente de discussão, obedecido o interstício regimental.
 
 **§ 2º** As emendas à redação final serão apresentadas na própria sessão e votadas, imediatamente, após parecer oral do Relator Geral ou Relator Parcial.
 
@@ -2977,7 +2977,7 @@ DA POSSE E DA RENÚNCIA DO GOVERNADOR
 
 **§ 6º** Satisfeitas as formalidades do parágrafo anterior,
 
-o Presidente da Assembleia declarará em voz alta achar- se empossado o Governador.
+o Presidente da Assembleia declarará em voz alta achar-se empossado o Governador.
 
 **§ 7º** Finda a sessão, o Governador será acompanhado, até a entrada do edifício, com o mesmo cerimonial da chegada.
 

@@ -85,7 +85,7 @@ S 50 - Quando por determinação legal o imposto tiver que ser devolvido no todo
 
 S 60 - o valor adicionado será apurado com base nos li vros e documentos fiscais do contribuinte ainda que estes tenham sido emitidos por repartição fazendária ou terceiros por ela autorizados.
 
-**Art. 40** - Na apuração do valor adicionado não serão con- siderados os valores relativos ãs:
+**Art. 40** - Na apuração do valor adicionado não serão considerados os valores relativos ãs:
 
 I - entradas de bens ou mercadorias para integrar o ativo imobilizado do adquirente; e
 

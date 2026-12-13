@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bicas.mg.leg.br/norma/1890"
 fonte_texto: "https://sapl.bicas.mg.leg.br/ta/494/text"
 sha256_fonte: "aec1b8e73088b4714f0d60db87dd1cda131e4be7ea5302e7a137bdc293b2c414"
-sha256_texto: "cb1bc4797d8a32d04f9e3f4ef54047120b039302f99caea23241b9fe5a32480d"
+sha256_texto: "b1f2c7675989906aa2e65f63246ba4cf406deabe58e063d5447d66098a51cbe4"
 capturado_em_fonte: "2026-10-27T17:26:04.816647-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -222,7 +222,7 @@ O serviço de energia elétrica é o órgão encarregado de operar montes, conse
 
 Art. 12.
 
-As sub- prefeituras são órgãos de descontração territorial encarregados nos Distritos de representar a administração municipal executando ou fazendo executar as leis, posturas e atos de acordo com as instruções recebidas do Prefeito; de arrecadar os tributos e rendas municipais dentro dos limites de sua jurisdição de superintender a construção e conservação de obras públicas, estradas e caminhos municipais sob a orientação técnica controle e fiscalização dos órgãos centralizadas da Prefeitura de executar os serviços públicos distritais e de coordenar as atividades locais executadas pelos diferentes órgãos da Prefeitura.
+As subprefeituras são órgãos de descontração territorial encarregados nos Distritos de representar a administração municipal executando ou fazendo executar as leis, posturas e atos de acordo com as instruções recebidas do Prefeito; de arrecadar os tributos e rendas municipais dentro dos limites de sua jurisdição de superintender a construção e conservação de obras públicas, estradas e caminhos municipais sob a orientação técnica controle e fiscalização dos órgãos centralizadas da Prefeitura de executar os serviços públicos distritais e de coordenar as atividades locais executadas pelos diferentes órgãos da Prefeitura.
 
 
 #### CAPÍTULO III — Das disposições gerais

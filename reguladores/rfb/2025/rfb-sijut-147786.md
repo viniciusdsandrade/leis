@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147786
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147786/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147786"
-sha256_texto: "cf33c244ae23ffcb4ab2b022e75250359d048efa0ff5eb2e79aa7b293a01fe8f"
+sha256_texto: "4a06b9a149f59d281005f74474c0d7bda51844c7617ac12295269a3d45ae0d92"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98369, de 12 de novembro de 2025
@@ -64,7 +64,7 @@ B) Entre os utensílios de cozinha: tigelas, cântaros de cozinha, frascos para 
 
 CONCLUSÃO
 
-14. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1 (texto da posição 39.24) e RGI 6 (texto da subposição de primeiro nível 3924.10.00) da NCM constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 2022; e em subsídios extraídos das Notas Explicativas do Sistema Harmonizado (Nesh), aprovadas pelo Decreto nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, a mercadoria CLASSIFICA- SE no código NCM 3924.10.00.
+14. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1 (texto da posição 39.24) e RGI 6 (texto da subposição de primeiro nível 3924.10.00) da NCM constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex nº 272, de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto nº 11.158, de 2022; e em subsídios extraídos das Notas Explicativas do Sistema Harmonizado (Nesh), aprovadas pelo Decreto nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, a mercadoria CLASSIFICA-SE no código NCM 3924.10.00.
 
 ORDEM DE INTIMAÇÃO
 

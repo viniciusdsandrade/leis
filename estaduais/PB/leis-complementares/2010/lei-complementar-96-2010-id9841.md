@@ -139,7 +139,7 @@ b) três desembargadores suplentes.
 
 ###### Subseção I Das Disposições Gerais
 
-**Art. 17.** A direção do Tribunal de Justiça é exercida pelo presidente. vice- presidente e corregedor-geral de Justiça, eleitos dentre os desembargadores mais antigos do Tribunal de Justiça, pelo voto da maioria absoluta de seus membros, por votação secreta, para um mandato de dois anos, proibida a reeleição.
+**Art. 17.** A direção do Tribunal de Justiça é exercida pelo presidente. vice-presidente e corregedor-geral de Justiça, eleitos dentre os desembargadores mais antigos do Tribunal de Justiça, pelo voto da maioria absoluta de seus membros, por votação secreta, para um mandato de dois anos, proibida a reeleição.
 
 **§ 10** O desembargador que houver exercido quaisquer cargos de direção por quatro anos, consecutivos ou alternados, ou o de presidente, não figurará mais entre os elegíveis, até que se esgotem todos os nomes, na ordem de antiguidade.
 
@@ -583,7 +583,7 @@ VII - estiver inscrito em concurso de promoção ou remoção.
 
 **Art. 96.** A permuta somente poderá ser realizada uma única vez na entrância, vedada a reversão entre os permutantes.
 
-Ar!. 97. O pedido de permuta será publicado através de edital. consignando- se prazo de dez dias para eventuais impugnações pelos juízes interessados.
+Ar!. 97. O pedido de permuta será publicado através de edital. consignando-se prazo de dez dias para eventuais impugnações pelos juízes interessados.
 
 **Parágrafo único.** Havendo impugnação, os juízes permutantes sobre ela serão ouvidos no prazo de dez dias.
 

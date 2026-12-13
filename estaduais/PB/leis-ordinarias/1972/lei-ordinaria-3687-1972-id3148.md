@@ -21,9 +21,9 @@ LEI N. 3.687 , de 9 de maio de 19 72 Autoriza a abertura de Crédito Espe cial p
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l2 - Fica o Poder Executivo autorizado a abrir à Secretaria da Educação e Cultura o crédito especial de Cr$.... 50.000,00 (cinquenta mil cruzeiros) para atender as despesas com as comemorações do Sesquicentenário da Independência do Brasil.
 
-**Art. 22** - As despesas a que se refere esta lei pode rão ser atendidas pelo regime de adiantamentos sujeitos à presta- ção de contas na forma da legislação em vigor.
+**Art. 22** - As despesas a que se refere esta lei pode rão ser atendidas pelo regime de adiantamentos sujeitos à prestação de contas na forma da legislação em vigor.
 
-**Art. 3º** - Os recursos necessários à execução desta lei, decorrerão da anulação parcial de dotação consignada no vi - gente Orçamento Administrativo dos Orgãos da Administração Dire- ta do Poder Executivo (anexo VIII), a saber: 4.6 - Secretaria da Educação e Cultura 3.0.00 - Despesas Correntes 3.1.4.0 - Encargos Diversos 08 - Outros encargos diversos Cr$ 50.000,00
+**Art. 3º** - Os recursos necessários à execução desta lei, decorrerão da anulação parcial de dotação consignada no vi - gente Orçamento Administrativo dos Orgãos da Administração Direta do Poder Executivo (anexo VIII), a saber: 4.6 - Secretaria da Educação e Cultura 3.0.00 - Despesas Correntes 3.1.4.0 - Encargos Diversos 08 - Outros encargos diversos Cr$ 50.000,00
 
 **Art. 42** - Esta lei entrará em vigor na data de sua
 

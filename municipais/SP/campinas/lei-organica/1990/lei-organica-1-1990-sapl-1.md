@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/1"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1990/1/lom_emenda_no_55_07052025.pdf"
 sha256_fonte: "b1221cd88113b3fe223a0d371e829773bc16c38a185d28817ac8ee4390aab3cd"
-sha256_texto: "0545a4f63d81f1546dd85c224772ce4ba527ae4b3b2be8297fcbc4bb482dcdca"
+sha256_texto: "710ff29e17a7b21050017b3d7b74f52434ad5fd5e27f7c34d7543c0a784cf976"
 baixado_em: "2026-10-21"
 ---
 
@@ -327,7 +327,7 @@ a) de sua propriedade dispor sobre administração, utilização e alienação;
 
 b) de terceiros: adquirir, inclusive através de desapropriação, instituir servidão administrativa ou efetuar ocupação temporária;
 
-VII- manter, com a cooperação técnica e financeira da União e do Estado, programas de educação pré- escolar e de ensino fundamental;
+VII- manter, com a cooperação técnica e financeira da União e do Estado, programas de educação pré-escolar e de ensino fundamental;
 
 VIII- prestar, com a cooperação técnica e financeira da União e do Estado, serviços de atendimento a saúde da população;
 
@@ -789,7 +789,7 @@ III - solenes ou comemorativas, as convocadas pelo Presidente para se realizarem
 
 ###### Subseção III Da Sessão Legislativa Extraordinária
 
-**Art. 33.** A convocação extraordinária da Câmara Municipal, somente possível no período de recesso, far- se-á:
+**Art. 33.** A convocação extraordinária da Câmara Municipal, somente possível no período de recesso, far-se-á:
 
 I - pela maioria absoluta dos membros da Câmara Municipal;
 
@@ -1521,7 +1521,7 @@ título, pertençam ao Município.
 
 **Art. 124.** Pertencem ao patrimônio municipal as terras devolutas que se localizem dentro de seus limites.
 
-**Art. 125.** Todos os bens municipais deverão ser cadastrados, com a identificação respectiva, numerando- se os móveis, segundo o que for estabelecido em regulamento.
+**Art. 125.** Todos os bens municipais deverão ser cadastrados, com a identificação respectiva, numerando-se os móveis, segundo o que for estabelecido em regulamento.
 
 **Art.126.** A administração dos bens municipais cabe ao Prefeito, ressalvada a competência da Câmara quanto aqueles utilizados em seus serviços e sob sua guarda.
 

@@ -121,7 +121,7 @@ Art. 95..
 
 II - comparecer as sessões do Pleno e das Câmaras e dizer do direito, verbalmente ou por escrito, em todos os processos que versem sobre fiscalização contábil, financeira, orçamentária, operacional e patrimonial exercida pelo Tribunal.
 
-**Parágrafo único.** Os membros do Ministério Público de Contas poderão requerer sustentação oral ou vista dos autos, conforme o caso, após o apregoamento do processo e antes da fase de discussão, seguindo os prazos e procedimentos definidos no Regimento Interno, aplicando- se, caso necessário, o disposto nos §§ 2° e 3º do Art. 95-A desta Lei.
+**Parágrafo único.** Os membros do Ministério Público de Contas poderão requerer sustentação oral ou vista dos autos, conforme o caso, após o apregoamento do processo e antes da fase de discussão, seguindo os prazos e procedimentos definidos no Regimento Interno, aplicando-se, caso necessário, o disposto nos §§ 2° e 3º do Art. 95-A desta Lei.
 
 **Art. 16.** A Lei Complementar n° 006/1994, passa a vigorar acrescida dos Arts. 95-A, §§ 1°, 2°, 3° e 4° e 95-B, com a seguinte redação:
 
@@ -143,7 +143,7 @@ Subseção 1 - Da Estrutura Organizacional e alterando-se a Seção II - Pessoal
 
 **Art. 18.** O Art. 98, da Lei Complementar n° 006/1994, passa a vigorar com a seguinte
 
-**Art. 98.** Para o exercício de suas atividades institucionais, o Tribunal disporá, por meio de ato normativo, sobre a sua estrutura organizacional e as competências das unidades técnico- administrativas.
+**Art. 98.** Para o exercício de suas atividades institucionais, o Tribunal disporá, por meio de ato normativo, sobre a sua estrutura organizacional e as competências das unidades técnico-administrativas.
 
 **Art. 19.** O Art. 117, da Lei Complementar n° 006/1994, passa a vigorar com a seguinte
 

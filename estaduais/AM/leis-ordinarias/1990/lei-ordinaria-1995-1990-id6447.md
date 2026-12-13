@@ -19,7 +19,7 @@ LEI Nº 1995 de 16/11/1990
 
 CONSIDERA de Utilidade Pública a Fundação Vitória Amazônica
 
-**Art.1º** - Fica considerada de utilidade pública a Fundação Vitória Amazônica, localizada à Avenida Darcy Vargas nº 520, Bairro da Chapa-da e foro na cidade de Manaus, Capital do Estado do Amazonas.
+**Art.1º** - Fica considerada de utilidade pública a Fundação Vitória Amazônica, localizada à Avenida Darcy Vargas nº 520, Bairro da Chapada e foro na cidade de Manaus, Capital do Estado do Amazonas.
 
 **Art. 2º** - Revogam-se as disposições era contrário.
 

@@ -21,7 +21,7 @@ LEI N. 239 de 3 de DEZEMBRO Eleva padrões de vencimen tos.
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Ficam elevadas, respectivamente, pa- ra os padrões I e L, os vencimentos:
+**Art. 1º** - Ficam elevadas, respectivamente, para os padrões I e L, os vencimentos:
 
 I - de dois cargos de Ajudante de Tesoureiro- Geral, lotados no Departamento da Fazenda;
 

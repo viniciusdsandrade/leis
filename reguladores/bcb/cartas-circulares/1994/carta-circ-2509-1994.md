@@ -22,13 +22,13 @@ Divulga novo Demonstrativo do Saldo Exigivel - Recursos de Depositos e de Garant
 
 Tendo em conta a edicao da Circular n. 2.498, de 20.10.94, que instituiu recolhimento compulsorio/encaixe obrigatorio sobre os recursos inscritos na rubrica "Contratos de Assuncao de Obrigacoes", esclarecemos que, para fins de apuracao da exigibilidade de recolhimento, deve ser observado o seguinte:
 
-I - as instituicoes financeiras discriminadas no art. 1. da Circular n. 2.476, de 08.09.94, deverao preencher o "De- monstrativo do Saldo Exigivel - Recursos de Depositos e de Garantias Realizadas", conforme modelo anexo.
+I - as instituicoes financeiras discriminadas no art. 1. da Circular n. 2.476, de 08.09.94, deverao preencher o "Demonstrativo do Saldo Exigivel - Recursos de Depositos e de Garantias Realizadas", conforme modelo anexo.
 
-II - as instituicoes financeiras sujeitas ao disposto na Circular n. 2.377, de 10.11.93, deverao prestar as informacoes re- lativas aos saldos diarios dos recursos de que se trata por interme- dio da transacao PRES520 do Sistema de Informacoes Banco Central (SISBACEN), obedecidos os prazos estabelecidos na referida Circular.
+II - as instituicoes financeiras sujeitas ao disposto na Circular n. 2.377, de 10.11.93, deverao prestar as informacoes relativas aos saldos diarios dos recursos de que se trata por intermedio da transacao PRES520 do Sistema de Informacoes Banco Central (SISBACEN), obedecidos os prazos estabelecidos na referida Circular.
 
-2. A exigibilidade de recolhimento apurada para os re- cursos de "Contratos de Assuncao de Obrigacoes" sera um dos componen- tes do exigivel sobre recursos a vista, objeto da Circular n. 2.377, e do exigivel sobre depositos e garantias realizadas, de que trata a Circular n. 2.476, devendo, pois, ser observadas as regras estabele- cidas nos normativos mencionados, para fins de cumprimento daquela exigibilidade.
+2. A exigibilidade de recolhimento apurada para os recursos de "Contratos de Assuncao de Obrigacoes" sera um dos componentes do exigivel sobre recursos a vista, objeto da Circular n. 2.377, e do exigivel sobre depositos e garantias realizadas, de que trata a Circular n. 2.476, devendo, pois, ser observadas as regras estabelecidas nos normativos mencionados, para fins de cumprimento daquela exigibilidade.
 
-3. O recolhimento compulsorio/encaixe obrigatorio de que trata a Circular n. 2.498 incide apenas sobre os valores inscri- tos na rubrica "4.9.9.12.00-1 CONTRATOS DE ASSUNCAO DE OBRIGACOES".
+3. O recolhimento compulsorio/encaixe obrigatorio de que trata a Circular n. 2.498 incide apenas sobre os valores inscritos na rubrica "4.9.9.12.00-1 CONTRATOS DE ASSUNCAO DE OBRIGACOES".
 
 Brasilia, 10 de novembro de 1994
 
@@ -76,13 +76,13 @@ QUADRO - PERIODO DE CALCULO
 
 Campo 03 - Preencher com a data do primeiro dia util do periodo de calculo.
 
-Campo 04 - Preencher com a data do ultimo dia util do periodo de cal- culo. As datas devem ser expressas numericamente em dia, mes e ano.
+Campo 04 - Preencher com a data do ultimo dia util do periodo de calculo. As datas devem ser expressas numericamente em dia, mes e ano.
 
 QUADRO - IDENTIFICACAO DA INSTITUICAO
 
 Campo 05 - Nome completo da instituicao.
 
-Campo 06 - Preencher com o numero de inscricao da instituicao no Ca- dastro Geral de Contribuintes do Ministerio da Fazenda.
+Campo 06 - Preencher com o numero de inscricao da instituicao no Cadastro Geral de Contribuintes do Ministerio da Fazenda.
 
 QUADRO - VALORES SUJEITOS A RECOLHIMENTO
 
@@ -100,7 +100,7 @@ Campo 12 - Preencher, para os dias uteis constantes do Campo 07, com os valores,
 
 Campos 13 a 17 - Preencher com a soma dos valores inscritos em cada um dos Campos de 08 a 12, respectivamente.
 
-Campos 18 a 22 - Preencher com o valor de cada uma das medias aritme- ticas apuradas, tomando-se por base, respectivamen- te, os valores correspondentes aos Campos 13 a 17 e o numero de dias uteis do periodo de calculo.
+Campos 18 a 22 - Preencher com o valor de cada uma das medias aritme- ticas apuradas, tomando-se por base, respectivamente, os valores correspondentes aos Campos 13 a 17 e o numero de dias uteis do periodo de calculo.
 
 Campo 23 - Preencher com o valor correspondente a media apurada, no "periodo-base" (31.10.94 a 04.11.94), dos saldos diarios do titulo "4.9.9.12.00-1 - CONTRATOS DE ASSUNCAO DE OBRI- GACOES".
 
@@ -108,7 +108,7 @@ QUADRO - CALCULO DA EXIGIBILIDADE
 
 Campos 24 e 25 - Preencher conforme indicado no demonstrativo.
 
-Campo 26 - Preencher com o valor resultante da aplicacao da aliquota minima prevista para cada periodo de calculo (Art. 3., In- ciso II, da Circular n. 2.498) sobre o valor do Campo 22.
+Campo 26 - Preencher com o valor resultante da aplicacao da aliquota minima prevista para cada periodo de calculo (Art. 3., Inciso II, da Circular n. 2.498) sobre o valor do Campo 22.
 
 Campos 27 a 31 - Preencher conforme indicado no demonstrativo.
 

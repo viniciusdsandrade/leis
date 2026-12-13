@@ -265,7 +265,7 @@ IX - aperfeiçoar-se por seus meios e por aqueles que o Estado propiciar, para s
 
 **Art. 22.** O Poder Executivo baixará os atos que se fizerem necessários à aplicação desta Lei.
 
-**Art. 23.** Os servidores contratados pelo regime celetista pertencente aos cargos de assistente administrativo e auxiliar administrativo farão jus a progressão salarial constante do anexo III, utilizando- se os grupos ocupacionais de nível médio e nível fundamental respectivamente.
+**Art. 23.** Os servidores contratados pelo regime celetista pertencente aos cargos de assistente administrativo e auxiliar administrativo farão jus a progressão salarial constante do anexo III, utilizando-se os grupos ocupacionais de nível médio e nível fundamental respectivamente.
 
 **Parágrafo único.** Serão consideradas, para efeito de enquadramento na classe e referência do anexo III, dos servidores citados no caput, as mesmas condições dos servidores estatutários de nível médio e fundamental, tendo como referência, para efeito de progressão, a data de posse do primeiro servidor estatutário ingresso na JUCER no ano de 2004, respectivamente.
 

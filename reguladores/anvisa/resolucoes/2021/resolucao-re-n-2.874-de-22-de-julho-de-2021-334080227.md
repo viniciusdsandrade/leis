@@ -30,7 +30,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >NÚMERO DO PROCESSO / REGISTRO</p>
   <p class="dou-paragraph" >PETIÇÃO(ÕES) / EXPEDIENTE(S)</p>
   <p class="dou-paragraph" >_______________________________________________________________________</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >ALCOMAX ESPUMA - PLUS</p>
   <p class="dou-paragraph" >25351.598280/2013-91 / 251160022</p>
   <p class="dou-paragraph" >289 - REG. COSMÉTICOS - Alteração de Rotulagem de Produto Registrado / 0824551/21-4</p>

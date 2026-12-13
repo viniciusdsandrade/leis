@@ -21,7 +21,7 @@ Concede Título Honorífico de Cidadão do Estado de Rondônia ao Pastor Abraão
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE
 
-RONDÔNIA, nos termos do inciso IX do § 1 do artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto' Legislativo:
+RONDÔNIA, nos termos do inciso IX do § 1 do artigo 14 do Regimento Interno, promulga o seguinte Decreto' Legislativo:
 
 Art. 10• Fica concedido o Título Honorífico de/Cidadão do Estado de Rondônia ao I \ - r i \ Pastor ABRAAO \_JULIO DE OLIVEliR.A;:pelos- relevantes serviços nrestados ao Estado de Rondônia. /~ / O Art. z: Este Decreto Legislativo entra em ~ a ata de sua publicação. ~
 

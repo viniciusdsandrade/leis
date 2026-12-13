@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 2.399 de 12 de outubro de 19 61 Autoriza o Chefe do Poder Executi- vo a abrir crédito especial, para fins que especifica.
+LEI N. 2.399 de 12 de outubro de 19 61 Autoriza o Chefe do Poder Executivo a abrir crédito especial, para fins que especifica.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 18** - É o Chefe do Poder Executivo autorizado a abrir, adicional ao corrente exercício, o crédito especial de 0$10.000,000,00 (dez milhões de cruzeiros), destinado ao pagamen- to da contribuição estadual, no corrente ano, en razão no Convê - nio celebrado entre o Govêrno do Estado, a Associação Nordestina de Crédito e Assistência Rural (ANCAR) e outros participantes, pa ra a execução de um PROGRAMA DE EXTEISÃO RURAL, nos termos da
+**Art. 18** - É o Chefe do Poder Executivo autorizado a abrir, adicional ao corrente exercício, o crédito especial de 0$10.000,000,00 (dez milhões de cruzeiros), destinado ao pagamento da contribuição estadual, no corrente ano, en razão no Convê - nio celebrado entre o Govêrno do Estado, a Associação Nordestina de Crédito e Assistência Rural (ANCAR) e outros participantes, pa ra a execução de um PROGRAMA DE EXTEISÃO RURAL, nos termos da
 
 Lei n° 1.934, de 30 de dezembro de 1958.
 

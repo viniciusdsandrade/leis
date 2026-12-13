@@ -26,13 +26,13 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe 
 
 Art 1º - Instituir o Calendário de Reuniões Ordinárias do Conselho Nacional do Meio Ambiente-CONAMA no exercício de 1990, de acordo com as seguintes datas:
 
-. 23a. Reunião Ordinária do CONAMA - 08/03/90 - Quinta- feira;
+. 23a. Reunião Ordinária do CONAMA - 08/03/90 - Quinta-feira;
 
 . 24a. Reunião Ordinária do CONAMA - 13/06/90 - Quarta-feira;
 
-. 25a. Reunião Ordinária do CONAMA - 13/09/90 - Quinta- feira;
+. 25a. Reunião Ordinária do CONAMA - 13/09/90 - Quinta-feira;
 
-. 26a. Reunião Ordinária do CO NAMA - 06/12/90 - Quinta- feira;
+. 26a. Reunião Ordinária do CO NAMA - 06/12/90 - Quinta-feira;
 
 **Art. 39** - Esta Resolução entrará era vigor na data de sua publicação.
 

@@ -17,15 +17,15 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 6. 023 , de 29 de dezembro de 19 94
 
-Dispõe sobre o uso de equipamentos pesados públicos em obras e servi- ços em Unidades Produtivas Priva- das.
+Dispõe sobre o uso de equipamentos pesados públicos em obras e serviços em Unidades Produtivas Privadas.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lO - Fica o Executivo Estadual autorizado a pro- mover obras de infra-estrutu ra econõmica e social em Unidade Produti- va Privada em consonância com a Lei de Diretrizes Orçamentária s e de- mais instrumentos legais.
+Art. lO - Fica o Executivo Estadual autorizado a promover obras de infra-estrutu ra econõmica e social em Unidade Produtiva Privada em consonância com a Lei de Diretrizes Orçamentária s e demais instrumentos legais.
 
-Parágrafo Onico - Toda e qualquer iniciativa govername.n tal de promover obras de infra-estrutu ra econômica e social, na forma deste artigo, deverá ser precedida de ESCRITURA DE CESSÃO DE USO PÚ- BLICO da obra beneficiada com equipamento do patrimônio estadual.
+Parágrafo Onico - Toda e qualquer iniciativa govername.n tal de promover obras de infra-estrutu ra econômica e social, na forma deste artigo, deverá ser precedida de ESCRITURA DE CESSÃO DE USO PÚBLICO da obra beneficiada com equipamento do patrimônio estadual.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publi- cação, revogadas as disposições em contrário.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em Joãó Pessoa, 29 de dezembro de 1994; 1060 da Proclamação da República .
 

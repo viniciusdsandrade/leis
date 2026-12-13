@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.claraval.mg.leg.br/norma/799"
 fonte_texto: "https://sapl.claraval.mg.leg.br/ta/128/text"
 sha256_fonte: "200abbc10506c440c933c5d4deed53730291d4f643d9b3915cb12e2f4bed7777"
-sha256_texto: "98b118d4696b4dfd83b11e901547f86ab323ffdce99f9822e3e9804eed07647e"
+sha256_texto: "10dd5851a0fc244498be1cef2d15059d1ca6b6fe687270cbac4795ccd43e3329"
 capturado_em_fonte: "2026-10-27T22:48:11.867122-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -151,7 +151,7 @@ As transferências de recursos do Município, consignadas na lei orçamentária 
 
 Art. 9º.
 
-Fica o Executivo Municipal autorizado a conceder auxílio-funeral, auxílio- moradia, auxílio-transporte, auxílios de assistência médica e hospitalar e auxílio de medicamentos a indigentes e desvalidos até o limite das dotações orçamentárias e seus respectivos créditos adicionais.
+Fica o Executivo Municipal autorizado a conceder auxílio-funeral, auxílio-moradia, auxílio-transporte, auxílios de assistência médica e hospitalar e auxílio de medicamentos a indigentes e desvalidos até o limite das dotações orçamentárias e seus respectivos créditos adicionais.
 
 
 Art. 10.

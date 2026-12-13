@@ -37,7 +37,7 @@ III – exclusão do registro de atividade, no caso de reincidência.
 
 **Parágrafo único.** As penalidades previstas nos incisos I e II serão aplicadas cumulativamente na primeira infração e, no caso de reincidência, haverá cumulação dos incisos I, II e III.
 
-**Art. 3.º** Os valores recolhidos em função das multas previstas por esta Lei serão revertidos ao Fundo Estadual de Meio Ambiente - FEMA, criado pela Lei Complementar n. 187, de 25 de abril de 2018, para o custeio das ações, publicações, fiscalizações e conscientização da população sobre direitos dos animais, bem como programas que visem à sua proteção e bem- estar.
+**Art. 3.º** Os valores recolhidos em função das multas previstas por esta Lei serão revertidos ao Fundo Estadual de Meio Ambiente - FEMA, criado pela Lei Complementar n. 187, de 25 de abril de 2018, para o custeio das ações, publicações, fiscalizações e conscientização da população sobre direitos dos animais, bem como programas que visem à sua proteção e bem-estar.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação.
 

@@ -185,7 +185,7 @@ a) conferência e acertos no balanço de abertura do exercício financeiro;
 
 b) conferência do orçamento geral do estado;
 
-c) registro, controle e análise das despesas e receitas orçamentárias e extra- orçamentárias do Estado;
+c) registro, controle e análise das despesas e receitas orçamentárias e extra-orçamentárias do Estado;
 
 d) registro e atualização da dividida pública estadual;
 
@@ -293,15 +293,15 @@ VI – nos últimos doze meses, não tenha faltado injustificadamente ao serviç
 
 I – cumprimento do interstício mínimo de 2 (dois) anos de exercício efetivo na referência ocupada.
 
-II – conclusão de curso na área de atuação com no mínimo 40 (quarenta) horas- aula.
+II – conclusão de curso na área de atuação com no mínimo 40 (quarenta) horas-aula.
 
 **Art. 20.** A promoção dependerá também do preenchimento simultâneo das seguintes condições:
 
 I – cumprimento do interstício mínimo de 2 (dois) anos de efetivo exercício no nível ocupado;
 
-II – conclusão de curso na respectiva área de atuação com no mínimo 100 horas- aulas;
+II – conclusão de curso na respectiva área de atuação com no mínimo 100 horas-aulas;
 
-**Parágrafo único.** Nos cargos em que for exigida escolaridade de nível superior, a promoção para última classe da carreira fica ainda condicionada a conclusão de pós- graduação lato sensu na respectiva área fim.
+**Parágrafo único.** Nos cargos em que for exigida escolaridade de nível superior, a promoção para última classe da carreira fica ainda condicionada a conclusão de pós-graduação lato sensu na respectiva área fim.
 
 **Art. 21.** Os processos de desenvolvimento funcional serão realizados anualmente por comissão de avaliação, na forma prevista em regulamento.
 
@@ -559,7 +559,7 @@ II – em dezembro de 2006 os valores referentes ao enquadramento realizado na C
 
 **Art. 54.** O artigo 66 da Lei Complementar nº 13, de 03 de janeiro de 1994, passa a viger com a seguinte redação:
 
-“Art. 66. O serviço noturno, prestado em horário compreendido entre 22 (vinte e duas) horas de um dia e 5 (cinco) horas do dia seguinte, terá o valor- hora acrescido de 20% (vinte por cento), incidindo exclusivamente sobre o vencimento.” (NR).
+“Art. 66. O serviço noturno, prestado em horário compreendido entre 22 (vinte e duas) horas de um dia e 5 (cinco) horas do dia seguinte, terá o valor-hora acrescido de 20% (vinte por cento), incidindo exclusivamente sobre o vencimento.” (NR).
 
 **Art. 55.** O art. 1º, § 4º, da Lei Complementar nº 33, de 15 de agosto de 2003, passa a viger com a seguinte redação:
 
@@ -569,7 +569,7 @@ II – em dezembro de 2006 os valores referentes ao enquadramento realizado na C
 
 **Art. 56.** O artigo 45 da Lei Complementar nº. 37, 09 de março de 2004, passa a viger com a seguinte redação:
 
-“Art. 45. O serviço noturno, prestado em horário compreendido entre 22 (vinte e duas) horas de um dia e 5 (cinco) horas do dia seguinte, terá o valor- hora acrescido de 20 % (vinte por cento), incidindo exclusivamente sobre o vencimento.” (NR).
+“Art. 45. O serviço noturno, prestado em horário compreendido entre 22 (vinte e duas) horas de um dia e 5 (cinco) horas do dia seguinte, terá o valor-hora acrescido de 20 % (vinte por cento), incidindo exclusivamente sobre o vencimento.” (NR).
 
 **Art. 57.** O artigo 37 da Lei nº 5.377, de 10 de fevereiro de 2004, passa a viger com a seguinte redação: “Art. 37. O serviço noturno, prestado em horário compreendido entre vinte e duas horas de um dia e cinco horas do dia seguinte, terá o valor-hora acrescido de vinte por cento, incidindo exclusivamente sobre o vencimento.” (NR).
 

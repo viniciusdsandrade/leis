@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - A falta no pagamento do imposto sôbre vendas e consigaações dentro dos prazos regulamentares, será punida com a multa de 10% além da móra sôbre o total do tributo, mediante notificação dos Fiscais de Renda, Agentes Fiscais ou Inspetores Fiscais, salvo quando o contribuinte antes de ser notificado se apresentar, expontanêamente, à repartição respectiva, para regularizar a sua situação, nos termos do art. 18, parágrafo único, do Decreto-lei ne 617, de 30 de outubro de 1941.
 
-**Art. 22** - A notificação será feita em três vias, relatando com clareza o fato e a importância dos 1m- postos devidos, inclusive a multa de que trata o artigo an- terior.
+**Art. 22** - A notificação será feita em três vias, relatando com clareza o fato e a importância dos 1m- postos devidos, inclusive a multa de que trata o artigo anterior.
 
 **Art. 32** - A primeira via da notificação 11 cará em poñer do notificado para efeito do pagamento dos im postos e multa; a segunda, será entregue à exatoria, fican do a terceira em poder do fiscal notificante.
 
@@ -31,8 +31,8 @@ Publicada no DIÁRIO OFICIAL desta data. SECRETARIJ DO GOVERNO, 30-Norenbro-1951
 
 2•
 
-**Art. 42** - O contribuinte notificado deverá fazer o recolhimento dos impostos, mora e multa, dentro de prazo de quinze (15) dias, sob pena de ser autuado nos ter- mos do art. 84 do citado Decreto-lei nº 617.
+**Art. 42** - O contribuinte notificado deverá fazer o recolhimento dos impostos, mora e multa, dentro de prazo de quinze (15) dias, sob pena de ser autuado nos termos do art. 84 do citado Decreto-lei nº 617.
 
 **Art. 5°** - A multa de 10% de que trata o art 10 abrangerá todos os impostos devidos e caberá aos funcioná rios que tenham procedido a notificação. Paragrafo unico - Em caso de notificação repetida, dentro do exercício, a multa de que trata a pre - sente Lei sera aplicada em dôbro.
 
-**Art. 62** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em con- trário. Palácio do Govêrno do Estado da Paraíba, e João Pessoa, 27 de novembro de 1951; 630 da Proclamação da Republica. You recada de tima
+**Art. 62** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, e João Pessoa, 27 de novembro de 1951; 630 da Proclamação da Republica. You recada de tima

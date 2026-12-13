@@ -627,7 +627,7 @@ h) executar atividades de apoio técnico relacionadas à manutenção e funciona
 
 i) colaborar na execução de programas, projetos, ações estratégicas, metas institucionais, inspeções, correições, auditorias e demais atividades de interesse da Administração Judiciária;
 
-j) prestar apoio técnico às audiências, sessões, eventos institucionais, mutirões, forças- tarefa e demais atividades desenvolvidas pelas unidades do Poder Judiciário;
+j) prestar apoio técnico às audiências, sessões, eventos institucionais, mutirões, forças-tarefa e demais atividades desenvolvidas pelas unidades do Poder Judiciário;
 
 k) executar outras atividades de natureza técnica, administrativa, operacional ou processual compatíveis com o grau de
 

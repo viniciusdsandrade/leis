@@ -23,7 +23,7 @@ FAÇO saber que o Poder Legislativo decreta e eu sanciono a seguinte
 
 Lei Complementar:
 
-**Art. 1o** Os Escrivães de Polícia, Agentes de Polícia, Peritos Médico- legais, Peritos Odonto-legais, Peritos Criminais, Peritos Papiloscopistas Policiais e Agentes Penitenciários ativos e inativos do Estado do Piauí, bem como os seus pensionistas, serão remunerados pelo regime de subsídio, fixado em parcela única, nos termos desta Lei.
+**Art. 1o** Os Escrivães de Polícia, Agentes de Polícia, Peritos Médico-legais, Peritos Odonto-legais, Peritos Criminais, Peritos Papiloscopistas Policiais e Agentes Penitenciários ativos e inativos do Estado do Piauí, bem como os seus pensionistas, serão remunerados pelo regime de subsídio, fixado em parcela única, nos termos desta Lei.
 
 §1o Observada a situação pessoal de cada servidor ou pensionista quando da entrada em vigor desta Lei, o subsídio compreende e absorve as seguintes verbas remuneratórias que atualmente sejam percebidas:
 

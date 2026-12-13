@@ -509,7 +509,7 @@ ANEXO II – FUNÇÕES GRATIFICADAS Reajuste de 8% sobre os valores do Anexo VII
 
 ANEXO IV DA LEI Nº ......../2023 REQUISITOS PARA O REENQUADRAMENTO FUNCIONAL – POR ANOS nos termos do art. 10 desta Lei. (CLASSE ESPECIAL SOMENTE PARA OS CARGOS DE NÍVEL SUPERIOR) NÍVEL/CLASSE I II III IV V A 0 1 2 3 4 B 5 6 7 8 9 C 10 11 12 13 14 D 15 16 17 18 ou mais e, obrigatoriamente, possuir ESPECIAL certificado de pós-graduação stricto sensu de Mestrado ou Doutorado
 
-CLASSE ESPECIAL: Ter 18 anos ou mais de tempo de serviço prestado, exclusivamente, no Tribunal de Contas do Estado do Amazonas e, obrigatoriamente, possuir certificado de pós- graduação stricto sensu de Mestrado ou Doutorado.
+CLASSE ESPECIAL: Ter 18 anos ou mais de tempo de serviço prestado, exclusivamente, no Tribunal de Contas do Estado do Amazonas e, obrigatoriamente, possuir certificado de pós-graduação stricto sensu de Mestrado ou Doutorado.
 
 **Art. 28.** Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a partir de 1º de junho de 2023. PAÇO DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, em Manaus, 27 de junho de 2023.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 26007 , PLO 40
 fonte: "https://sapl.campinas.sp.leg.br/norma/14274"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1970/14274/14274_texto_integral.pdf"
 sha256_fonte: "94c9ed6640e3fbb78c1303c6530616d329e84cdadc0b05dd8d24ca8062c943f5"
-sha256_texto: "dab1c142928447b2b96b8750ff5dd4dff1a8464962b1a67308310e9705867ef4"
+sha256_texto: "c83bfcd63a0c2eb7bb2025f57a91232ac10ecd31f1342e6183582ea69c943437"
 baixado_em: "2026-10-30"
 ---
 
@@ -51,7 +51,7 @@ I – TAXA DE LICENÇA PARA EXERCÍCIO DE COMÉRCIO EVENTUAL OU AMBULANTE 1–
 
 a) Alimentos preparados, inclusive refrigerantes, para venda em carrinho....................................................... 0,25 6 50
 
-b) Alimentos preparados, inclusive refrigerantes, para venda em balcões, barracas ou mesas; frutas nacionais e estrangeiras; gêneros e produtos alimentícios, ovos, doces, frutas, queijos, peixe e carne etc.......................... 0,4 9 75 2 – Aparelhos elétricos de uso doméstico, armarinhos e miudezas; artefatos de couro; artigos de papelaria ; artigos de toucador, brinquedos e artigos ornamentais para presentes; louças, ferragens, artefatos de plásticos e borracha, vassouras, escovas, palha de aço e seme - lhantes, tecidos e roupas................................................ 0,75 15 110 3 – Artigos carnavalescos (máscaras, confetes, serpen– tinas, lança-perfumes e congêneres) ; artigos para fu- mantes; baralhos e outros artigos de jogos considerados de azar; fogos de artifícios; jóias e relógios; peles, peli- ças, plumas e confecções de luxo..................................... 1,0 30 300 4 – Revistas, livros e jornais............................................0,4 9 110
+b) Alimentos preparados, inclusive refrigerantes, para venda em balcões, barracas ou mesas; frutas nacionais e estrangeiras; gêneros e produtos alimentícios, ovos, doces, frutas, queijos, peixe e carne etc.......................... 0,4 9 75 2 – Aparelhos elétricos de uso doméstico, armarinhos e miudezas; artefatos de couro; artigos de papelaria ; artigos de toucador, brinquedos e artigos ornamentais para presentes; louças, ferragens, artefatos de plásticos e borracha, vassouras, escovas, palha de aço e seme - lhantes, tecidos e roupas................................................ 0,75 15 110 3 – Artigos carnavalescos (máscaras, confetes, serpen– tinas, lança-perfumes e congêneres) ; artigos para fumantes; baralhos e outros artigos de jogos considerados de azar; fogos de artifícios; jóias e relógios; peles, peli- ças, plumas e confecções de luxo..................................... 1,0 30 300 4 – Revistas, livros e jornais............................................0,4 9 110
 
 5 – Artigos não especificados nesta tabela.....................0,75 15 110 ALÍQUOTA % sobre o salário mínimo
 

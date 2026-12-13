@@ -25,13 +25,13 @@ EMENDA CONSTITUCIONAL N° 023/2001
 
 Acrescenta dispositivos à Constituição Estadual.
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38, da Constituição do Estado, promulga a seguinte emenda ao texto consti- tucional:
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38, da Constituição do Estado, promulga a seguinte emenda ao texto constitucional:
 
 **Art. 1°** Fica acrescentado o § 11, ao artigo 20 da Constituição Estadual, com a seguinte redação:
 
 " Art. 20 .
 
-§'11' Fica assegurado ao servidor público que, na forma da lei, passar para a inatividade, a conver- são em pecúnia dos períodos de licença especial não gozados por necessidade do serviço." ,
+§'11' Fica assegurado ao servidor público que, na forma da lei, passar para a inatividade, a conversão em pecúnia dos períodos de licença especial não gozados por necessidade do serviço." ,
 
 **Art. 2°** Ficam acrescidos os §§ 11 e 12 ao artigo 24 da Constituição Estadual, com a seguinte redação:
 

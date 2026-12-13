@@ -633,7 +633,7 @@ I - a identificação do infrator, observado o disposto no § 4° do artigo 83;
 
 Eletrônico Tributário - DET, conforme normas procedimentais estabelecidas em decreto do Poder Executivo.
 
-**Art. 110.** Na hipótese do sujeito passivo não possuir Domicílio Eletrônico Tributário - DET, ser- lhe-á entregue ou remetida:
+**Art. 110.** Na hipótese do sujeito passivo não possuir Domicílio Eletrônico Tributário - DET, ser-lhe-á entregue ou remetida:
 
 I - a consulta ao PAT impressa, quando por meio eletrônico, na forma definida em decreto do Poder Executivo; ou
 
@@ -1153,7 +1153,7 @@ e) multa de 100% (cem por cento) do valor do imposto incidente sobre o valor da 
 
 f) multa de 85% (oitenta e cinco por cento) do valor do imposto incidente sobre: 1. o valor das mercadorias na remessa ou recebimento destas sob condição de retorno, sem que este se efetive no prazo estabelecido, salvo se regularizada a situação de acordo com o disposto em decreto do Poder Executivo; e 2. o valor das mercadorias na remessa ou recebimento destas com o fim de exportação, sem que esta se verifique no prazo estabelecido, salvo se regularizada a situação, observadas as normas regulamentares;
 
-g) multa de 20% (vinte por cento) do valor da operação ou da prestação: 1. pela emissão de documento fiscal, no qual se consignem valor, quantidade, qualidade, espécie, origem ou destino diferentes em suas vias, para acobertar operação ou prestação; 2. pela emissão de documento fiscal, inclusive eletrônico, no qual se consigne valor ou quantidade inferior ao que efetivamente corresponder ao da operação ou da prestação, aplicando-se a multa sobre o valor da diferença apurada; 3. pela emissão de documento fiscal, no qual se consigne declaração falsa quanto à origem ou destino das mercadorias ou serviços; 4. por desviar de seu destino ou entregá-la, sem prévia autorização do órgão público competente a destinatário diverso do indicado no documento fiscal; 5. pela entrega de mercadoria depositada em seu estabelecimento a pessoa ou estabelecimento diverso do depositante, quando este não tenha emitido o documento fiscal correspondente; e 6. por promover a saída ou transportar mercadoria, cujo imposto fora recolhido antecipadamente à operação, acompanhada de documento fiscal com prazo de validade expirado, ou emitido após a data- limite para utilização, ou com data de emissão omitida, rasurada ou posterior ao início da ação fiscal, ou acompanhada de documento auxiliar de documento fiscal eletrônico que não possua autorização de uso ou com autorização de uso posterior à constatação da infração;
+g) multa de 20% (vinte por cento) do valor da operação ou da prestação: 1. pela emissão de documento fiscal, no qual se consignem valor, quantidade, qualidade, espécie, origem ou destino diferentes em suas vias, para acobertar operação ou prestação; 2. pela emissão de documento fiscal, inclusive eletrônico, no qual se consigne valor ou quantidade inferior ao que efetivamente corresponder ao da operação ou da prestação, aplicando-se a multa sobre o valor da diferença apurada; 3. pela emissão de documento fiscal, no qual se consigne declaração falsa quanto à origem ou destino das mercadorias ou serviços; 4. por desviar de seu destino ou entregá-la, sem prévia autorização do órgão público competente a destinatário diverso do indicado no documento fiscal; 5. pela entrega de mercadoria depositada em seu estabelecimento a pessoa ou estabelecimento diverso do depositante, quando este não tenha emitido o documento fiscal correspondente; e 6. por promover a saída ou transportar mercadoria, cujo imposto fora recolhido antecipadamente à operação, acompanhada de documento fiscal com prazo de validade expirado, ou emitido após a data-limite para utilização, ou com data de emissão omitida, rasurada ou posterior ao início da ação fiscal, ou acompanhada de documento auxiliar de documento fiscal eletrônico que não possua autorização de uso ou com autorização de uso posterior à constatação da infração;
 
 h) emitir ou utilizar, inclusive ao transportar mercadoria por ele acobertada, documento fiscal com omissões, incorreções, rasuras ou de forma ilegível, quando tais vícios não impeçam a identificação do remetente ou do destinatário, ou dos valores que servem à apuração do imposto, excetuadas as hipóteses prevista no item 1 da alínea "e" e item 6 da alínea "g", ambos deste inciso - multa de 10 (dez) UPF/RO por documento; e
 
@@ -1277,7 +1277,7 @@ b) deixar de usar Emissor de Cupom Fiscal - ECF quando obrigado pela legislaçã
 
 c) utilizar máquina registradora, terminal ponto de venda - PDV ou equipamento emissor de cupom fiscal - ECF em desacordo com a legislação tributária, sem prejuízo do imposto e da multa eventualmente devidos sobre operações ou prestações - multa de 100 (cem) UPF/RO por equipamento;
 
-d) utilizar, sem autorização, máquina registradora, terminal ponto de venda - PDV ou equipamento emissor de cupom fiscal - ECF, que emitam nota fiscal ou documento que a substitua, bem como utilizá- los em estabelecimentos diversos daquele para o qual tenham sido autorizados - multa de 100 (cem) UPF/RO por equipamento;
+d) utilizar, sem autorização, máquina registradora, terminal ponto de venda - PDV ou equipamento emissor de cupom fiscal - ECF, que emitam nota fiscal ou documento que a substitua, bem como utilizá-los em estabelecimentos diversos daquele para o qual tenham sido autorizados - multa de 100 (cem) UPF/RO por equipamento;
 
 e) utilizar máquina registradora, terminal ponto de venda - PDV, equipamento emissor de cupom fiscal - ECF, bomba medidora de combustível ou qualquer outro equipamento de controle fiscal, com o lacre de segurança violado, rompido ou retirado sem observância da legislação tributária - multa de 100 (cem) UPF/RO por equipamento;
 
@@ -1409,7 +1409,7 @@ Art. 119.
 
 **§ 1º.** A defesa apresentada tempestivamente suspende a exigibilidade do crédito tributário constituído.
 
-**§ 2º.** A exigibilidade do crédito tributário será igualmente suspensa se houver impugnação tempestiva por apenas um dos sujeitos passivos qualificados em um mesmo Processo Administrativo Tributário - PAT, e, quanto aos demais que não observaram o prazo estabelecido no artigo 121 considera- se que estes renunciaram ao seu direito de defesa, lavrando-se o termo de revelia previsto no artigo 127.
+**§ 2º.** A exigibilidade do crédito tributário será igualmente suspensa se houver impugnação tempestiva por apenas um dos sujeitos passivos qualificados em um mesmo Processo Administrativo Tributário - PAT, e, quanto aos demais que não observaram o prazo estabelecido no artigo 121 considera-se que estes renunciaram ao seu direito de defesa, lavrando-se o termo de revelia previsto no artigo 127.
 
 Art. 127.
 
@@ -1627,6 +1627,6 @@ parágrafo único; os artigos 155 e 156; o artigo 157 e seus parágrafos; o arti
 
 I - 1° de janeiro de 2016, em relação: XIII, XIV e XV; os §§ 1° e 3º, todos do artigo 11-A e o artigo 11-B; e
 
-b) ao item 3 da alínea "a" do inciso I; itens 3, 4 e 5 da alínea "b" do inciso I; a alí-nea "f"' do inciso I; alíneas "g", "h" e "¡" do inciso II, todos do artigo 15;
+b) ao item 3 da alínea "a" do inciso I; itens 3, 4 e 5 da alínea "b" do inciso I; a alínea "f"' do inciso I; alíneas "g", "h" e "¡" do inciso II, todos do artigo 15;
 
 II - 1° de julho de 2015, em relação aos demais dispositivos. Palácio do Governo do Estado de Rondônia, em 9 de julho de 2015, 127° da República. CONFÚCIO AIRES MOURA Governador

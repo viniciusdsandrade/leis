@@ -53,7 +53,7 @@ VIII - dois representantes dos diretores das escolas públicas estaduais.
 
 - 22/3/2007 13:05:55
 
-**§3°** Os conselheiros de que trata o caput deste artigo deverão guardar vínculo formal com os segmentos que representam, devendo esta condição constituir-se como pré- requisito à participação no processo eletivo previsto no § Io.
+**§3°** Os conselheiros de que trata o caput deste artigo deverão guardar vínculo formal com os segmentos que representam, devendo esta condição constituir-se como pré-requisito à participação no processo eletivo previsto no § Io.
 
 § 4o O mandato dos membros do Conselho será de 2 anos, vedada a recondução para mandato subseqüente.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARA BA de 1941
 
-Decreto-lei nº169 de 18 de junho Abre à Secretaria da Agricultura, Viação e Obras Pú- blicas o crédito especial de 1.400:000$000. O Interventor Federal: NO ES- TADO DA PARAIBO, tendo em vista o disposto no art. 6°, item IV,do Do- creto-lei Federal n° 1.202, de 8 de abril de 1939, INTERVENTORIA FEDERAL DECRETA:
+Decreto-lei nº169 de 18 de junho Abre à Secretaria da Agricultura, Viação e Obras Públicas o crédito especial de 1.400:000$000. O Interventor Federal: NO ESTADO DA PARAIBO, tendo em vista o disposto no art. 6°, item IV,do Do- creto-lei Federal n° 1.202, de 8 de abril de 1939, INTERVENTORIA FEDERAL DECRETA:
 
 Art. 1°-f aberto à Secretaria da Agricultura, Viação e Obras Públicas o CREDITO ESPECIAL de mil e quatrocentos contos de reis (1.400:000$000), destinado aos serviços de pavimentação da estrada de JOÃO PESSOA-CABEDELO.
 

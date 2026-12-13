@@ -39,7 +39,7 @@ f) Conselho de Desenvolvimento Estadual-CDE &) Procuradoria Geral do Estado
 
 h) Procuradoria Geral da Justiça
 
-i) Secretaria Extraordinária p/Assuntos de Co- municação
+i) Secretaria Extraordinária p/Assuntos de Comunicação
 
 j) Gabinete do Vice-Governador Coordenação 1) Secretaria Extraordinária p/ a dos Escritórios do Governo nos Estados.
 
@@ -95,7 +95,7 @@ IV - organizar e administrar as atividades de cerimonial;
 
 V - promover as relações públicas internas geral e externas e de natureza protocolar, com autoridades em e organizações representativas da comunidade;
 
-VI - supervisionar as atividades dos órgãos da Casa Civil e coordenar a promoção dos serviços administrati- vos, de âmbito irterno;
+VI - supervisionar as atividades dos órgãos da Casa Civil e coordenar a promoção dos serviços administrativos, de âmbito irterno;
 
 VII - Administrar os Palácios da Redenção, d
 
@@ -103,17 +103,17 @@ VII - Administrar os Palácios da Redenção, d
 
 VIII - exercer outras atividades correlatas".
 
-**Art. 52** - 0 art. 47 da Lei nº 3.936/77, passa a ter a seguinte redação: "Art. 47 - São atribuições de Diretores Ge- rais de Secretaria, Sub-Secretário Chefe da Casa Civil e Sub- -Secretário Chefe do Gabinete Militar".
+**Art. 52** - 0 art. 47 da Lei nº 3.936/77, passa a ter a seguinte redação: "Art. 47 - São atribuições de Diretores Gerais de Secretaria, Sub-Secretário Chefe da Casa Civil e Sub- -Secretário Chefe do Gabinete Militar".
 
 **Art. 60** - Compete à Secretaria do Governo:
 
-I - assessorar direta e pessoalmente o Gover- nador no desempenho de suas atribuições, na área técnico-admi - nistrativo;
+I - assessorar direta e pessoalmente o Governador no desempenho de suas atribuições, na área técnico-admi - nistrativo;
 
 II - encaminhar e acompanhar a tramitação de projetos de lei na Assembléia Legislativa ou nas esferas Federal e Municipal, quando for o caso;
 
 III - coordenar e controlar a elaboração de pro Chefe jetos de lei, decretos e atos oficiais de interesse do do Poder Executivo;
 
-IV - controlar as atividades que envolvam as- suntos da área técnico-administrativa do Chefe do Poder Executi VO ;
+IV - controlar as atividades que envolvam assuntos da área técnico-administrativa do Chefe do Poder Executi VO ;
 
 V - executar outras tarefas correlatas.
 
@@ -129,4 +129,4 @@ ESTADO DA PARAÍBA TEI N° 4.455, de 14 de março de 1983 rizado a abrir, no cor
 
 1983 de
 
-LEI N° 4.455, de 14 de março Modifica a estrutura or ganizacional básica da Adminis- tração Direta do Poder Executi va e dá outras providências. .... REPUBLICADO POR INCORREÇÃO. PUBLICADO NO DIARIO OFICIAL DE 15.3.1983
+LEI N° 4.455, de 14 de março Modifica a estrutura or ganizacional básica da Administração Direta do Poder Executi va e dá outras providências. .... REPUBLICADO POR INCORREÇÃO. PUBLICADO NO DIARIO OFICIAL DE 15.3.1983

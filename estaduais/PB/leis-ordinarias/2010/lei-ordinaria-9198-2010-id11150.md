@@ -29,7 +29,7 @@ Faço saber que o Poder Legislativo decreta c cu sanciono li seguinte Lei:
 
 **Art. 1°** Fica o Governador do Estado au torizado a efetivar remanejamento de dotações orçamentárias até o valor de R$ 7.447.600,00 (sete milhões, quatrocentos e quarenta e qu atro mil e seiscentos reais).
 
-Art. 2" O remanej amento far- se-á para suplementar as dotações consignadas no Anexo l, desta Lei,
+Art. 2" O remanej amento far-se-á para suplementar as dotações consignadas no Anexo l, desta Lei,
 
 **Art. 3°** O remanej amento ocon erá dentro do mesmo Órgão e entre Órgãos, nos valores e IUbricas indicados no Anexo n, desta Lei,
 

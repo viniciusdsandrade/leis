@@ -19,7 +19,7 @@ PUBLICADO NO D. EMITE. DESTA DATA Em 181\_ / 126zął ESTADO DA PARAÍBA ASSEMBL
 
 LEI N.° 2.949, DE 4, DE DESBO Reconhece de utilidade pública • autoriza e Govêrno do Estado a subven cionar e Oiube de Paraquedimme de Cam pina Grendo.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fies reconhecido como de ut111dado pública e Clube de Parequediano de Oampina Grande.
 

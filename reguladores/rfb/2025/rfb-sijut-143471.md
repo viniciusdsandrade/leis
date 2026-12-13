@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143471
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143471/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143471"
-sha256_texto: "d2aa039a75f178497f34939eca9b19b6fa09f11154df971463178789e31f8f2f"
+sha256_texto: "d598a69bf54e3f7e3146edc802ea61b14af40680a49439e8045240bc3ffdf86c"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 47, de 20 de março de 2025
@@ -170,7 +170,7 @@ II - ser efetuado pelo saldo credor remanescente, líquido das utilizações por
 
 **Parágrafo único.** Na hipótese a que se refere o art. 54, a restrição de que trata o caput será aplicada somente depois do encerramento do respectivo trimestre calendário.
 
-**Art. 56.** É vedado o ressarcimento ou a compensação do crédito do trimestre- calendário que possa ter seu valor alterado, total ou parcialmente, por decisão definitiva em processo judicial ou administrativo fiscal de determinação e exigência de crédito da Contribuição para o PIS/Pasep e da Cofins.
+**Art. 56.** É vedado o ressarcimento ou a compensação do crédito do trimestre-calendário que possa ter seu valor alterado, total ou parcialmente, por decisão definitiva em processo judicial ou administrativo fiscal de determinação e exigência de crédito da Contribuição para o PIS/Pasep e da Cofins.
 
 **Parágrafo único.** O representante legal da pessoa jurídica, ao formalizar pedido de ressarcimento ou declaração de compensação, deverá prestar declaração, sob as penas da lei, de que o crédito requerido não se encontra na situação referida no caput.
 

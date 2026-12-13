@@ -55,7 +55,7 @@ XVl11 - 3' SGT QPCBM Yuri Andrey da SalvaLopes;
 
 XIX - CB QEPBM Evandson Edimar Correia da Salva
 
-Art. 2' A Mesa Diretora adotará as providências necessárias à realiza-ção de Sessão Especial para entrega da comenda constante do presente instrumento normativo. Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista-- Roraima Brasil. Fine (95) 40o9-5500/5501 ALE-RR na intemet: https://al.rr.lea:br/
+Art. 2' A Mesa Diretora adotará as providências necessárias à realização de Sessão Especial para entrega da comenda constante do presente instrumento normativo. Praçado Centro Cívico, 202 Centro CEP 69301-380 Boa Vista-- Roraima Brasil. Fine (95) 40o9-5500/5501 ALE-RR na intemet: https://al.rr.lea:br/
 
 ãgXI ASSEMBLEIA LEGiSLATivA oo ESTADODE RORAiMA R4181 j11?raima
 

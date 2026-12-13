@@ -273,7 +273,7 @@ i) de Tecnologia da Informação - EM/8.
 
 ##### Seção V Da Corregedoria
 
-**Art. 18.** A Corregedoria da Polícia Militar tem a finalidade de correição das infrações penais militares e do regime ético- disciplinar, apurando, acompanhando, fiscalizando e orientando os serviços da Corporação, em articulação com as Corregedorias Setoriais.
+**Art. 18.** A Corregedoria da Polícia Militar tem a finalidade de correição das infrações penais militares e do regime ético-disciplinar, apurando, acompanhando, fiscalizando e orientando os serviços da Corporação, em articulação com as Corregedorias Setoriais.
 
 **Parágrafo único.** A Corregedoria é constituída de:
 
@@ -599,7 +599,7 @@ k) Música.
 
 #### Capítulo IV Dos Órgãos de Execução
 
-**Art. 35.** Os órgãos de execução da Polícia Militar constituem as Organizações Policiais Militares que executam a atividade- fim da Corporação, com atribuição de realizar os seguintes tipos policiamento ou missões policiais militares:
+**Art. 35.** Os órgãos de execução da Polícia Militar constituem as Organizações Policiais Militares que executam a atividade-fim da Corporação, com atribuição de realizar os seguintes tipos policiamento ou missões policiais militares:
 
 I - policiamento ostensivo geral em seus processos a pé, montado, motorizado, aéreo, em embarcação e em bicicleta, nas zonas urbanas e rurais;
 
@@ -805,7 +805,7 @@ e) Suprimentos e Manutenção - SSM;
 
 f) Apoio Administrativo - SAA.
 
-**Art. 45.** O Regimento de Polícia Montada - RPMont e os Batalhões de Polícia de Trânsito Urbano e Rodoviário - BPTran e de Polícia Ambiental - BPAmb, com atuação em todo o Estado, subordinam- se aos Comandos Regionais, realizando. as missões especiais e tendo a mesma estrutura orgânica de um Batalhão de Polícia Militar, acrescidos de suas Subunidades Especiais.
+**Art. 45.** O Regimento de Polícia Montada - RPMont e os Batalhões de Polícia de Trânsito Urbano e Rodoviário - BPTran e de Polícia Ambiental - BPAmb, com atuação em todo o Estado, subordinam-se aos Comandos Regionais, realizando. as missões especiais e tendo a mesma estrutura orgânica de um Batalhão de Polícia Militar, acrescidos de suas Subunidades Especiais.
 
 #### CAPÍTULO V Dos Órgãos Vinculados
 

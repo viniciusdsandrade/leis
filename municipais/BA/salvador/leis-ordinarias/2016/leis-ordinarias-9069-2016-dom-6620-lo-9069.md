@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "6cf26a689176938aded93d511088d1ee5f3f7649bff3f48b48677400a7c635a2"
-sha256_texto: "7f16f23c4ed24bbd658b6680421bf3b3c5d8a8e3c0e5c9b52f1af5acb32c9b8c"
+sha256_texto: "bd3007b848814944abd75425c3d80e5b1d5331650981a956735924b9900029cb"
 publicacao: "DOM nº 6620 de 30/06/2016"
 data_publicacao: 2016-06-30
 codigo_identificador: "DOM-6620-LO-9069"
@@ -624,7 +624,7 @@ II - internalização de tendências, movimentos e inovações observados mundia
 
 III - promoção da produção cultural de caráter local, incentivando a expressão cultural dos diferentes grupos sociais, inclusive por meio da definição de espaços públicos para livre manifestação artística;
 
-IV - estímulo à criação de novas iniciativas culturais e à produção artístico- cultural, em articulação com o setor privado;
+IV - estímulo à criação de novas iniciativas culturais e à produção artístico-cultural, em articulação com o setor privado;
 
 V - promoção de concursos e exposições municipais, fomentando a produção e possibilitando a divulgação pública de trabalhos;
 
@@ -2704,7 +2704,7 @@ b) coibir a implantação de empreendimentos de pequeno porte, que contribuem pa
 
 c) possibilitar remembramentos, tendo em vista a renovação urbana, o exercício da função social da propriedade e o estímulo a usos mistos e fachadas ativas, em áreas com potencial de transformação e conformadora de centralidades;
 
-IV - incentivar, nas zonas centralidades lineares, a ocupação de uso não- residencial no entorno das estações do transporte de massa ou terminais de transporte coletivo;
+IV - incentivar, nas zonas centralidades lineares, a ocupação de uso não-residencial no entorno das estações do transporte de massa ou terminais de transporte coletivo;
 
 **Art. 181.** As Zonas Centralidade Linear Metropolitana (ZCLMe) são porções do território lindeiras às vias estruturais contidas na macroárea de integração metropolitana e na macroárea de estruturação urbana, apresentando características multifuncionais, com atividades comerciais e de prestação de serviços diversificados, instituições públicas e privadas de educação, saúde, cultura, esporte e lazer, com atendimento metropolitano, municipal e para áreas que atravessam, admitindo também o uso residencial.
 
@@ -5768,7 +5768,7 @@ II - regularização fundiária;
 
 III - urbanização de assentamentos precários e aquisição de imóveis para implantação de Habitação de Interesse Social - HIS;
 
-IV - ordenamento e direcionamento da expansão urbana, incluindo infra- estrutura, drenagem e saneamento;
+IV - ordenamento e direcionamento da expansão urbana, incluindo infra-estrutura, drenagem e saneamento;
 
 V - implantação de equipamentos urbanos e comunitários;
 
@@ -6194,7 +6194,7 @@ III - recuo de fundo, será no mínimo de 3,0 m (três metros).
 
 I - nos lotes voltados para as vias enquadradas por esta Lei como Vias Locais - VL e Coletora II - VCII, não classificadas como Corredores Locais, somente será permitido o subgrupo de Uso Residencial R-1, constante da Tabela IV.1 do Anexo 4 da Lei n° 3.377/84 e suas modificações posteriores; ”
 
-II - nos lotes voltados para a via enquadrada como Coletora I - VCI, somente serão permitidos os seguintes subgrupos de uso, constantes das Tabelas IV.1, IV.3, IV.4 e IV.5, do Anexo 4 da Lei n° 3.377/84, excetuando- se destes as subcategorias de atividades relacionadas no
+II - nos lotes voltados para a via enquadrada como Coletora I - VCI, somente serão permitidos os seguintes subgrupos de uso, constantes das Tabelas IV.1, IV.3, IV.4 e IV.5, do Anexo 4 da Lei n° 3.377/84, excetuando-se destes as subcategorias de atividades relacionadas no
 
 Anexo I, parte integrante desta Lei.” “d - institucional: IN-1, IN-2, IN-4 e IN-10.1”.
 

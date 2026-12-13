@@ -25,7 +25,7 @@ Art. Io Fica proibida a exigência do depósito prévio de quantias de qualquer 
 
 **Parágrafo único.** Comprovada a exigência do depósito prévio, a título de caução, ficam os estabele cimentos infratores obrigados a restituir integralmente o valor depositado.
 
-**Art. 2o** A recusa ao atendimento emergencial, motivada pelo não pagamento do depósito prévio, tornará os estabelecimentos infratores penal e civilmente responsáveis por eventuais ocorrências de inva- lidez ou morte que dela venham a decorrer.
+**Art. 2o** A recusa ao atendimento emergencial, motivada pelo não pagamento do depósito prévio, tornará os estabelecimentos infratores penal e civilmente responsáveis por eventuais ocorrências de invalidez ou morte que dela venham a decorrer.
 
 **Art. 3o** Esta Lei entra em vigor na data de sua publicação.
 

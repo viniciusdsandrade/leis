@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.317 , de 25 de de 19 75 novembro Concede o titulo de "Cidadão Paraibano" e da outras providen- cias.
+LEI N.° 3.317 , de 25 de de 19 75 novembro Concede o titulo de "Cidadão Paraibano" e da outras providencias.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -17,13 +17,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 6. 053 , de 10 de maio de 19 95
 
-Reconhece de utilidade pública a FUNDAÇÃO DE ASSIST~NCIA AO TRA- BALHO E BEM ESTAR SOCIAL ADAUTO ELIAS CAVALCANTE, na cidade de Itabaiana-PS .
+Reconhece de utilidade pública a FUNDAÇÃO DE ASSIST~NCIA AO TRABALHO E BEM ESTAR SOCIAL ADAUTO ELIAS CAVALCANTE, na cidade de Itabaiana-PS .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu s:mc1ono a seguinte Lei:
 
 Art. lQ - Fica reconhecida de Utilidade Pública a Fundação de Assistência ao Trabalho e Bem Estar Social "Adauto E- lias Cavalcante"n a cidade de Itabaiana, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Regovam-se as disposições em contrário.
 

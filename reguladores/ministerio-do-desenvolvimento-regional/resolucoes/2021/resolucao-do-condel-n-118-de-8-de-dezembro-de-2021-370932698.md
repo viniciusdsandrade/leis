@@ -249,7 +249,7 @@ II - apresentar relatórios e pareceres dentro dos prazos fixados;
 
 III - reexaminar resolução aprovada em reunião anterior, quando esta contiver imprecisões ou inadequações técnicas;
 
-IV - proferir declarações de voto e mencioná- las em ata, registrando suas posições, caso julgue necessário;
+IV - proferir declarações de voto e mencioná-las em ata, registrando suas posições, caso julgue necessário;
 
 V - solicitar vista de assunto constante da pauta ou extrapauta;
 
@@ -559,7 +559,7 @@ III - em questões de ordem.
 
 **Art. 50.** As sessões do Conselho serão gravadas, devendo-se extrair da referida gravação, de forma concisa, compreensível e completa o conteúdo das discussões.
 
-**Parágrafo único.** As gravações não serão transcritas na íntegra para registro em ata, prestando- se apenas para dirimir eventuais dúvidas de interpretação, salvo quando houver solicitação para transcrição de tema específico.
+**Parágrafo único.** As gravações não serão transcritas na íntegra para registro em ata, prestando-se apenas para dirimir eventuais dúvidas de interpretação, salvo quando houver solicitação para transcrição de tema específico.
 
 ##### Seção VIII — Das Atas das Reuniões
 

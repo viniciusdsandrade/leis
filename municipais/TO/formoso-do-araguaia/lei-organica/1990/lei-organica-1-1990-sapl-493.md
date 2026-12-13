@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.formosodoaraguaia.to.leg.br/norma/493"
 fonte_texto: "https://sapl.formosodoaraguaia.to.leg.br/media/sapl/public/normajuridica/2023/493/lei_organica_municipio_de_formoso_do_araguaia_ano_de_1990.pdf"
 sha256_fonte: "823935fe51877a8042fcb6c4ec5acf0e73e39bd918dd7d6c51b9fbfbb41882e5"
-sha256_texto: "20ded6388c9890cf41b9e1b27bf09758f2e6ed066ebfa59c7599f420f0fd90a3"
+sha256_texto: "817023fb9742d5e1653afc111dbd0eda1eea29545a787579a24276cdf89caf73"
 baixado_em: "2026-10-16"
 ---
 
@@ -179,7 +179,7 @@ L – colocar as contas do Município durante sessenta dias, anualmente à dispo
 
 LIII - aplicar penalidades, por infração de suas Leis e Regulamentos; LIV \*\* - exercer o poder de polícia administrativa nas matérias acima enumeradas, inclusive quanto à funcionalidade e estética urbana, dispondo sobre as penalidades comináveis a infrações a tais normas.
 
-**Art. 13** \*\* - O Município poderá associar-se a outros municípios do mesmo complexo geo- econômico e social, com o Estado e com a União, mediante convênio ou consórcio público, para a gestão e execução, sob planejamento e(ou) regime de colaboração, de funções públicas ou serviços e atividades de interesse comum, de caráter permanente ou transitório, e ainda, contrair empréstimos interno e externo e efetuar operações de crédito visando ao seu desenvolvimento econômico, científico, tecnológico, cultural e artístico.
+**Art. 13** \*\* - O Município poderá associar-se a outros municípios do mesmo complexo geo-econômico e social, com o Estado e com a União, mediante convênio ou consórcio público, para a gestão e execução, sob planejamento e(ou) regime de colaboração, de funções públicas ou serviços e atividades de interesse comum, de caráter permanente ou transitório, e ainda, contrair empréstimos interno e externo e efetuar operações de crédito visando ao seu desenvolvimento econômico, científico, tecnológico, cultural e artístico.
 
 **Parágrafo único** - O Município pode, ainda, através de consórcios aprovados por Lei municipal, criar autarquias ou entidades intermunicipais para realização de obras, atividades ou serviços de interesse comum.
 
@@ -933,7 +933,7 @@ Lei Orgânica do Município de Formoso do Araguaia, Estado do Tocantins fl. 25
 
 **§ 4º** \*\* - Esta Comissão deverá analisar os termos da denúncia e os documentos que a instruem no prazo máximo de dez (10) dias, contados a partir de sua instalação, concluindo por Parecer recomendando, ou não, a instauração do procedimento processante, que deverá ser deliberado pela maioria qualificada da Edilidade, em votação aberta e em Sessão convocada especialmente para tal fim.
 
-**§ 5º** \*\* - Aprovado o parecer favorável ao prosseguimento do processo o Presidente da Comissão determinará, desde logo, a abertura da instrução, notificando o denunciado, com remessa de cópia da denúncia e documentos que a instruem e parecer da Comissão, informando- o de que terá o prazo de dez (10) dias para oferecer defesa, indicar as provas que pretenda produzir e arrolar testemunhas, no máximo, cinco (5).
+**§ 5º** \*\* - Aprovado o parecer favorável ao prosseguimento do processo o Presidente da Comissão determinará, desde logo, a abertura da instrução, notificando o denunciado, com remessa de cópia da denúncia e documentos que a instruem e parecer da Comissão, informando-o de que terá o prazo de dez (10) dias para oferecer defesa, indicar as provas que pretenda produzir e arrolar testemunhas, no máximo, cinco (5).
 
 **§ 6º** \*\* - Constatando-se a ausência, ou havendo recusa de recebimento da notificação tais fatos deverão ser consignados em certidão circunstanciada exarada pelo agente competente, contendo dia, hora, local da diligência, qualificação do emissor da mesma, bem como que efetivou, neste desiderato, três diligências distintas, far-se-á notificação do Prefeito através de edital a ser publicado em jornal local de grande circulação, em espaço reservado a publicações oficiais, contendo o inteiro teor da denúncia, sua fundamentação, o procedimento a ser adotado, prazo para defesa prévia, sob pena de aplicação dos efeitos da revelia e confissão;
 
@@ -1077,7 +1077,7 @@ c) a de dois cargos ou empregos privativos de profissionais da saúde, com profi
 
 XVII - a proibição de acumular estende-se a empregos e funções e abrange autarquias, empresas públicas, sociedades de economia mista e fundações mantidas pelo Poder Público; XVIII \*\* - a administração fazendária e seus servidores fiscais terão, dentro de suas áreas de competência e jurisdição, precedência sobre os demais setores administrativos, na forma da lei; XIX \*\* - somente por lei específica poderá ser criada autarquia e autorizada a instituição de empresas públicas, fundações, limitando-se a área de atuação desta às atividades definidas em
 
-lei complementar federal específica; XX \*\* - depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada; XXI \*\* - ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, exigida a qualificação técnico- econômica indispensável à garantia das obrigações.
+lei complementar federal específica; XX \*\* - depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada; XXI \*\* - ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, exigida a qualificação técnico-econômica indispensável à garantia das obrigações.
 
 **§ 1º** - A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.
 
@@ -1103,7 +1103,7 @@ art. 40 ou dos artigos 42 e 142 da Constituição Federal com a remuneração de
 
 I - tratando-se de mandato eletivo federal, ou estadual, ficará afastado de seu cargo, emprego ou função;
 
-II - investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo- lhe facultado optar pela sua remuneração;
+II - investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela sua remuneração;
 
 III - investido no mandato de Vereador, havendo compatibilidade de horários, perceberá as vantagens de seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo e, não havendo compatibilidade, será aplicada a norma do inciso anterior;
 
@@ -1601,7 +1601,7 @@ que visem a este objetivo, promovendo a cidadania em conformidade com os artigos
 
 **Art. 156** - Compete ao Município, suplementar, se for o caso, os planos de previdência social, estabelecidos na Lei Federal.
 
-**Art. 156-A** \*\* - Às entidades filantrópicas de assistência social que amparem crianças, adolescentes, idosos, deficientes e portadores de doenças graves, será dado todo apoio técnico- financeiro de acordo com a avaliação do setor competente.
+**Art. 156-A** \*\* - Às entidades filantrópicas de assistência social que amparem crianças, adolescentes, idosos, deficientes e portadores de doenças graves, será dado todo apoio técnico-financeiro de acordo com a avaliação do setor competente.
 
 #### CAPÍTULO III DA SAÚDE
 
@@ -1725,7 +1725,7 @@ VI - oferta de ensino noturno regular, adequado às condições do educando; VII
 
 **§ 2º** - O não oferecimento do ensino obrigatório pelo Município, ou sua oferta irregular, importa responsabilidade da autoridade competente.
 
-**§ 3º** - Compete ao Poder Público de recensear os educandos no ensino fundamental, fazer- lhes a chamada e zelar, junto aos pais ou responsáveis, pela freqüência à escola.
+**§ 3º** - Compete ao Poder Público de recensear os educandos no ensino fundamental, fazer-lhes a chamada e zelar, junto aos pais ou responsáveis, pela freqüência à escola.
 
 **Art. 169** \*\* - O sistema de ensino municipal observará em sua estruturação e funcionamento as diretrizes da legislação constitucional e infraconstitucional pertinente, principalmente da Lei de Diretrizes e Bases vigente, e assegurará, aos necessitados, condições de efetiva aprendizagem, preparação para o exercício pleno da cidadania e eficiência escolar.
 

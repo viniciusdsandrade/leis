@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 4.730 , de 17 de setembro de 19 85 Reconhece de Utilidade Pública e dá outras providên- cias.
+LEI N. 4.730 , de 17 de setembro de 19 85 Reconhece de Utilidade Pública e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

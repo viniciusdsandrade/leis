@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; CÓDIGO DE ÉTICA PARLA
 fonte: "https://sapl.cuitegi.pb.leg.br/norma/32"
 fonte_texto: "https://sapl.cuitegi.pb.leg.br/media/sapl/public/normajuridica/2017/32/lei_organica._para_diarioassinado_assinado.pdf"
 sha256_fonte: "4128b442944cedaf4798fc7c345b468e9ba06dd4b674c39c2401e9ea580081a0"
-sha256_texto: "8f482382bd87a2061f8f8db9bacfb31d45f88bc12c382833c4e976c708d4c38c"
+sha256_texto: "ceaba2d6a3271f60f42b39e722c0a9fd03992ea4a06ae704fdc4c69971b7655b"
 baixado_em: "2026-10-15"
 ---
 
@@ -577,7 +577,7 @@ e) aceitar cargo, emprego ou função no âmbito da administração direta ou in
 
 I - Que infringir qualquer das proibições estabelecidas no artigo anterior;
 
-II - Cujo procedimento for incompatível com o de- coro parlamentar;
+II - Cujo procedimento for incompatível com o decoro parlamentar;
 
 III - Deixar de comparecer, em cada sessão legislativa anual, à terça parte das sessões ordinárias da Câmara de Vereadores, salvo licença ou missão por esta autorizada;
 
@@ -769,7 +769,7 @@ II - nos projetos sobre organização dos serviços administrativos da Câmara M
 
 **§ 2°** Se o Prefeito Municipal considerar o projeto, no todo ou em parte, inconstitucional ou contrário ao interesse público, vetá-lo-á total ou parcialmente, no prazo de 15 (quinze) dias úteis, contados da data do recebimento e comunicará, dentro de 48 (quarenta e oito) horas, ao Presidente da Câmara os motivos do veto.
 
-**§ 3°** O veto parcial somente abrange- rá texto integral de artigo, de parágrafo, de inciso ou de alínea.
+**§ 3°** O veto parcial somente abrangerá texto integral de artigo, de parágrafo, de inciso ou de alínea.
 
 **§ 4°** O veto será apreciado no prazo de 15 (quinze) dias úteis contados do seu recebimento, com parecer ou sem ele, em uma discussão e votação.
 
@@ -829,7 +829,7 @@ Parágrafo Único. As contas do Prefeito enviadas apreciação do Tribunal de Co
 
 **§ 1°** O tesouro do Município fica obrigado' à apresentação de boletim diário de tesouraria, que será afixado em local próprio na sede da Prefeitura Municipal.
 
-**§ 2°** Os demais agentes municipais apresentarão as suas respectivas prestações de contas até o dia 15(quinze) do mês subsequente aquela em que o valor tenha sido recebi- do.
+**§ 2°** Os demais agentes municipais apresentarão as suas respectivas prestações de contas até o dia 15(quinze) do mês subsequente aquela em que o valor tenha sido recebido.
 
 **Art. 46.** As contas da Prefeitura e da Câmara Municipal prestada anualmente serão julgadas pela Câmara dentro de 60 (sessenta) dias após o recebimento do parecer prévio do Tribunal de Contas, considerando-se julgadas nos termos das conclusões desse parecer, se não houver deliberação dentro desse prazo.
 
@@ -911,7 +911,7 @@ Parágrafo Único. Aplica-se à elegibilidade para Prefeito e Vice-Prefeito o di
 
 prefeito, observar-se-á o seguinte:
 
-I - ocorrendo a vacância nos dois primeiros anos do mandato, dar- se-á eleição noventa dias após a sua, abertura, cabendo aos eleitos completar o período dos seus antecessores;
+I - ocorrendo a vacância nos dois primeiros anos do mandato, dar-se-á eleição noventa dias após a sua, abertura, cabendo aos eleitos completar o período dos seus antecessores;
 
 II - ocorrendo a vacância nos dois últimos anos do mandato, a eleição para ambos os cargos será feita trinta dias depois da última vaga, pela Câmara Municipal, na forma da lei.
 
@@ -969,7 +969,7 @@ XIV - superintender a arrecadação dos tributos, bem como a guarda e aplicaçã
 
 XV - Colocar à disposição da Câmara, dentro de 10 (dez) dias de sua requisição, as quantias que devam ser despendidas de uma só vez e até o dia 20 de cada mês, os recursos correspondentes às suas dotações orçamentárias, compreendendo os créditos suplementares e especiais e duodécimo;
 
-XVI - Aplicar multas previstas em leis e contratos, bem como revê- las quando impostas regularmente;
+XVI - Aplicar multas previstas em leis e contratos, bem como revê-las quando impostas regularmente;
 
 XVII - Resolver sobre os requerimentos, reclamações ou representações que lhe forem dirigidas;
 
@@ -1091,7 +1091,7 @@ XI - os vencimentos dos cargos do Poder Legislativo não poderão ser superiores
 
 XII - é vedada a vinculação ou equiparação de vencimentos, para efeito de remuneração de pessoal do serviço público ressalvado o disposto no inciso anterior e no art. 68, parágrafo 1º desta Lei Orgânica;
 
-XIII - a revisão geral da remuneração dos servidores públicos far- se-á sempre na mesma data;
+XIII - a revisão geral da remuneração dos servidores públicos far-se-á sempre na mesma data;
 
 XIV - os acréscimos pecuniários percebidos pelo servidor público não serão computados nem acumulados, para fins de concessão de acréscimos ulteriores, sob o mesmo título ou idêntico fundamento;
 
@@ -1291,7 +1291,7 @@ lei, a regulamentação e o controle sobre prestação dos serviços delegados, 
 
 I - no exercício de suas atribuições, os servidores públicos investidos de poder de polícia terão livre acesso a todos os serviços e instalações das empresas concessionarias ou permissionárias;
 
-II - estabelecimento de hipótese de penalização pecuniária, de intervenção por prazo certo e de cassação, impositiva está em caso de contumácia no descumprimento de normas protetoras de saúde e do meio- ambiente.
+II - estabelecimento de hipótese de penalização pecuniária, de intervenção por prazo certo e de cassação, impositiva está em caso de contumácia no descumprimento de normas protetoras de saúde e do meio-ambiente.
 
 #### CAPÍTULO VI Dos preços públicos
 

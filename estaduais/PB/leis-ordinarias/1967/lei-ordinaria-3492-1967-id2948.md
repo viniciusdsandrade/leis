@@ -21,13 +21,13 @@ LEI NO 3.492, de 6 de outubro de 1967. Cria o Ginásio Estadual de Princesa e d�
 
 **Art. 20** - O Govêro do Estado, através dos órgãos técni cos da Secretaria de Educação e Cultura, tomará as providências junto à Direto ria do Ensino Secundário, no sentido de autorizar a instalação e funcionamento do mencionado estabelecimento no proximo ano de 1962.
 
-**Art. 30** - Ficam criados treze (13) cargos de Professores Catedráticos interinos, respectivos às cátedras de que serão fundadores Pa- drão "N", e correspondentes as cadeiras das diversas séries, devendo o Poder Executivo fazer as nomeações à medida que funcionem os mesmos.
+**Art. 30** - Ficam criados treze (13) cargos de Professores Catedráticos interinos, respectivos às cátedras de que serão fundadores Padrão "N", e correspondentes as cadeiras das diversas séries, devendo o Poder Executivo fazer as nomeações à medida que funcionem os mesmos.
 
-**§ 19** - Para o ato de nomeação serãoerigidos dos candida- tos os requisitos indispensáveis estabelecidos na lei Orgânica do Ensino Secun dario.
+**§ 19** - Para o ato de nomeação serãoerigidos dos candidatos os requisitos indispensáveis estabelecidos na lei Orgânica do Ensino Secun dario.
 
 **§ 20** - Os catedráticos serão obrigados a ministrar nove (9) aulas semanais, sendo paga cada aula excedente à razão de Cr$ 60,00 (ses - senta cruzeiros).
 
-**Art. 40** - O Corpo Administrativo compor-se-á de um Di- retor, cargo en comissão, padrão "o", de um Secretário, cargo de provimento
+**Art. 40** - O Corpo Administrativo compor-se-á de um Diretor, cargo en comissão, padrão "o", de um Secretário, cargo de provimento
 
 PUBLICADO NO D. OFICIAL DESTA DATA Ent /\_10 / 19 CE 0-LF
 
@@ -37,4 +37,4 @@ PUBLICADO NO D. OFICIAL DESTA DATA Ent /\_10 / 19 CE 0-LF
 
 **Art. 50** - O Ginasio Estadual de Princesa funcionara no • Grupo Escolar "na e Malo".
 
-**Art. 60** - Fica o Poder Executivo autorizado a abrir crôdito especial até a importância de Cr$1.000.000,00 (hum milhão de cruzei - ros), com vigência em dois exercícios, para a necessária cobertura das despe- sas previstas na execução da presente lei, revogadas as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 6 de outubro de 1967; 790 da Proclamação da República.
+**Art. 60** - Fica o Poder Executivo autorizado a abrir crôdito especial até a importância de Cr$1.000.000,00 (hum milhão de cruzei - ros), com vigência em dois exercícios, para a necessária cobertura das despesas previstas na execução da presente lei, revogadas as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 6 de outubro de 1967; 790 da Proclamação da República.

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s.879 , de 22 de abril de 19 94
 
-Reconhece de Utilidade Pública a As- sociação Comunitár ia dos Moradores da Imaculada Conceição - A.C.M.I.C ., com sede e foro na cidade de Bayeux e dá outras providênc ias.
+Reconhece de Utilidade Pública a Associação Comunitár ia dos Moradores da Imaculada Conceição - A.C.M.I.C ., com sede e foro na cidade de Bayeux e dá outras providênc ias.
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

@@ -95,7 +95,7 @@ Art. 10\* - A gratificaçao de cargo devida aos Chefes dos Poderes do Estado, do
 
 **Art. 11** - A inobservância do disposto nesta
 
-Lei Complementar configura falta grave, punível com a pena de demissão, destituição de função ou rescisão de contrato de trabalho, sem prejuízo da responsabilida- de civil ou penal que couber.
+Lei Complementar configura falta grave, punível com a pena de demissão, destituição de função ou rescisão de contrato de trabalho, sem prejuízo da responsabilidade civil ou penal que couber.
 
 **Art. 12** - Aos órgãos integrantes do sistema de controle interno dos Poderes do Estado e ao Tribunal de Contas do Estado incumbem a fiscalização de medidas previstas nesta Lei Complementar, promovendo a apura - ção da responsabilidade.
 

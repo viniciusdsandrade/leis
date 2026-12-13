@@ -17,7 +17,7 @@ baixado_em: 2026-10-20
 
 RESOLUÇÃO CONSUNI Nº 3, DE 6 DE ABRIL DE 2020
 
-Dispõe sobre a alteração da data de início do período letivo 2020/1 para os cursos de graduação presenciais da Universidade Federal de Rondonópolis e sobre a suspensão das atividades de ensino presenciais dos cursos de pós- graduação, aprovados pela Resolução Consepe nº 4, de 27 de janeiro de 2020.
+Dispõe sobre a alteração da data de início do período letivo 2020/1 para os cursos de graduação presenciais da Universidade Federal de Rondonópolis e sobre a suspensão das atividades de ensino presenciais dos cursos de pós-graduação, aprovados pela Resolução Consepe nº 4, de 27 de janeiro de 2020.
 
 O Conselho Universitário da Universidade Federal de Rondonópolis, no uso de suas atribuições que lhe confere a RESOLUÇÃO CONSUNI Nº 01, DE 26 DE FEVEREIRO DE 2020, e,
 

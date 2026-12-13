@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Promulgada em 05-04-199
 fonte: "https://sapl.ivaipora.pr.leg.br/norma/3010"
 fonte_texto: "https://sapl.ivaipora.pr.leg.br/media/sapl/public/normajuridica/1990/3010/lom_-_sapl_-_camara_municipal_de_ivaipora.pdf"
 sha256_fonte: "d0e00266af80c92d9b30ce895b430e4fc198be6727e1762ee86ef9a1b1739a5b"
-sha256_texto: "b13ac11d3763cccc0268b4544429a51df68b27f3c76bab79a199ab6d83529253"
+sha256_texto: "0585435e4db2c28e45ea4c6129bd28b0a7daaf09a86dcdca2f416c77eaed7a7c"
 baixado_em: "2026-10-15"
 ---
 
@@ -1433,7 +1433,7 @@ emenda não descaracterize os seus objetivos.
 
 **Art. 51.** (Revogado) Revogado pelo Art. 1º. - Emenda a Lei Orgânica nº 4, de 05 de março de 1997.
 
-**Parágrafo único** A medida provisoria perderá a eficácia, desde a edição, se não for convertida em lei no prazo de 30 (trinta) dias, a partir de sua publicação, devendo a Câmara Municipal disci-plinar as relações jurídicas dela decorrentes.
+**Parágrafo único** A medida provisoria perderá a eficácia, desde a edição, se não for convertida em lei no prazo de 30 (trinta) dias, a partir de sua publicação, devendo a Câmara Municipal disciplinar as relações jurídicas dela decorrentes.
 
 **Parágrafo único** (Revogado) Revogado pelo Art. 1º. - Emenda a Lei Orgânica nº 4, de 05 de março de 1997.
 
@@ -1975,7 +1975,7 @@ e) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 a) ao perderão o cargo nas seguintes situações:
 
-a) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005. 1 através de processo administrativo ro qual lhe seja asseguada ampla e total defesa; 1 (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005. 2 mediante sentença judicial transitada em julgado; 2 (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005. 3 invalidada por sentença judicial a Comissão do servidor estável, será ele reintegrado e o eventual ocupante da sua vaga reconduzido ao cargo de origem, sem direito a indeni-zação, aproveitado em outro cargo eqlivalente ou posto em disponibilidade; 3 (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
+a) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005. 1 através de processo administrativo ro qual lhe seja asseguada ampla e total defesa; 1 (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005. 2 mediante sentença judicial transitada em julgado; 2 (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005. 3 invalidada por sentença judicial a Comissão do servidor estável, será ele reintegrado e o eventual ocupante da sua vaga reconduzido ao cargo de origem, sem direito a indenização, aproveitado em outro cargo eqlivalente ou posto em disponibilidade; 3 (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
 b) deixará de exercer o cargo nos seguintes casos:
 
@@ -2321,7 +2321,7 @@ II – quando a variação de custos for superior àqueles índices, a atualiza�
 
 **Art. 106.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
-**Art. 106.** A remissão de créditos tributários somente poderá ocorrer nos ca- sos de calamidade pública ou notOria pobreza do contribuinte, de-vendo a lei que a autorize ser aprovada por maioria de dois terços da Camara Municipal.
+**Art. 106.** A remissão de créditos tributários somente poderá ocorrer nos casos de calamidade pública ou notOria pobreza do contribuinte, devendo a lei que a autorize ser aprovada por maioria de dois terços da Camara Municipal.
 
 **Art. 106.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3529,7 +3529,7 @@ d) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 **Art. 190.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
-**Parágrafo único** A atuação do Município dar-seá, inclusive, no meio rural, para a fixação de contingentes populacionais, possibilitando-lhes acesso aos meios de produção e geração de renda e estabelecendo a necessária infra- estrutura destinada a viabilizar esse propósito.
+**Parágrafo único** A atuação do Município dar-seá, inclusive, no meio rural, para a fixação de contingentes populacionais, possibilitando-lhes acesso aos meios de produção e geração de renda e estabelecendo a necessária infra-estrutura destinada a viabilizar esse propósito.
 
 **Art. 191.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
@@ -3537,7 +3537,7 @@ d) (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de d
 
 **Art. 191.** (Revogado) Revogado pelo Art. 247. - Emenda a Lei Orgânica nº 2, de 12 de dezembro de 2005.
 
-I – Oferecer meios para assegurar ao pequeno produtor e trabalhador rural condições de trabalho e de mercado para os produtos, a rentabilidade dos empreendimentos e a me-lhoria do padrao de vida da família rural;
+I – Oferecer meios para assegurar ao pequeno produtor e trabalhador rural condições de trabalho e de mercado para os produtos, a rentabilidade dos empreendimentos e a melhoria do padrao de vida da família rural;
 
 II – garantir o escoamento da produção, obretudo o abastecimento alimentar, mantendo para isso em boas condições de tráfego as estradas principais, dos espigões e sempre que possível as vicinais e carreadores;
 

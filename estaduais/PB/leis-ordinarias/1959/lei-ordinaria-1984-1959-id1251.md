@@ -17,16 +17,16 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 1.984 de 4 de Fevereiro de 19 59 Autoriza o Govêrno do Estado a assumir responsabilidade solidária de empréstimo a ser contraido pelo municí- pio de Umbuzeiro.
+LEI N. 1.984 de 4 de Fevereiro de 19 59 Autoriza o Govêrno do Estado a assumir responsabilidade solidária de empréstimo a ser contraido pelo município de Umbuzeiro.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a assu- mir responsabilidade solidária de empréstimo, até o montante de Cr$ 2.500.000,00 (dois milhões e quinhentos mil cruzeiros), a ser contrai do pelo município de Umbuzeiro, com o Banco de Desenvolvimento Econô- mico, ou outra organização de crédito.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a assumir responsabilidade solidária de empréstimo, até o montante de Cr$ 2.500.000,00 (dois milhões e quinhentos mil cruzeiros), a ser contrai do pelo município de Umbuzeiro, com o Banco de Desenvolvimento Econômico, ou outra organização de crédito.
 
-**Art. 2º** - O empréstimo referido no artigo anterior te rá o fim exclusivo de atender o plano de eletrificação do municí pi o de Umbuzeiro, e para o qual, por lei municinal, foi oferecido em ga - rantia, a metade de quota prevista no § 4º, do art. 15, da Constitui- ção da República.
+**Art. 2º** - O empréstimo referido no artigo anterior te rá o fim exclusivo de atender o plano de eletrificação do municí pi o de Umbuzeiro, e para o qual, por lei municinal, foi oferecido em ga - rantia, a metade de quota prevista no § 4º, do art. 15, da Constituição da República.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta
 
-Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 4 de Fevereiro de 1959; 71º da Proclamação da República
+Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de Fevereiro de 1959; 71º da Proclamação da República
 
 ADO NO D. O. TA CATA "/ / 2 - 1959

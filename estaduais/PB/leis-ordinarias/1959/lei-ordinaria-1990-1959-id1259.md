@@ -15,17 +15,17 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAÍBA de 19 59 LEl N. 1.990 de 4 de Fevereiro cria, no municipio de Cai çara, o distrito de Lagoa de Den- tro, e dá outras providências.
+GOVÊRNO DA PARAÍBA de 19 59 LEl N. 1.990 de 4 de Fevereiro cria, no municipio de Cai çara, o distrito de Lagoa de Dentro, e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado, no município de Caiçara, o distri to de Lagoa de Dentro, com séde no povoado de igual nome, que é e- levado à categoria de vila, cujos limites são os seguintes:
+**Art. 19** - Fica criado, no município de Caiçara, o distri to de Lagoa de Dentro, com séde no povoado de igual nome, que é elevado à categoria de vila, cujos limites são os seguintes:
 
-a) - ao Norte, pela estrada de "Gravatá", com a proprie- dade "P6 de Serra";
+a) - ao Norte, pela estrada de "Gravatá", com a propriedade "P6 de Serra";
 
 b) - ao Sul, pela estrada de "Piabas", até a propriedade "Maria Cruzi;
 
-c) - a Leste, pelas propriedades de "Taumat&", nas divi- sas com o município de Mamanguape, até a estrada do "Gravatá";
+c) - a Leste, pelas propriedades de "Taumat&", nas divisas com o município de Mamanguape, até a estrada do "Gravatá";
 
 d) - a Oeste, pelas propriedades "Maria Cruz" e "Califór nia".
 

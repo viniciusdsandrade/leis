@@ -19,7 +19,7 @@ A PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, no uso das atribui�
 
 LEI Nº 6.120, de 22 de setembro de 1999. AUTORIZA O PODER EXECUTIVO A INSTITUIR O QUADRO ESPECIAL PECULIAR NA POLICIA MILI TAR NO CORPO DE BOMBEIROS MILITAR DE ALA GOAS E ADOTA PROVIDÊNCIAS CORRELATAS.
 
-**Art. 10** - Fica o Poder Executivo autorizado a ins tituir o "Quadro Especial Peculiar" para a promoção de cabos e sol dados - PM/BM, por tempo de serviço que estejam no comportamento "ótimo", não se encontrem com prisão preventiva ou provisória de- cretada e que preencham as seguintes condições: - Para a graduação de cabo: ser Soldado com 10 (dez) anos, ou mais, de efetivo serviço;
+**Art. 10** - Fica o Poder Executivo autorizado a ins tituir o "Quadro Especial Peculiar" para a promoção de cabos e sol dados - PM/BM, por tempo de serviço que estejam no comportamento "ótimo", não se encontrem com prisão preventiva ou provisória decretada e que preencham as seguintes condições: - Para a graduação de cabo: ser Soldado com 10 (dez) anos, ou mais, de efetivo serviço;
 
 II - Para a graduação de 39 Sargento: ser Cabo com 15 (quinze) anos, ou mais, de efetivo serviço;
 
@@ -27,7 +27,7 @@ III- Para a graduação de 29 Sargento: ser 30 Sar gento com 20 (vinte) anos, ou
 
 IV - Para a graduação de 10 Sargento: ser 20 Sar gento com 25 (vinte e cinco) anos, ou mais, de efetivo serviço.
 
-**§ 19** - Os Praças que, na data da publicação des- ta Lei, já ultrapassaram o tempo de efetivo serviço para a promo- ção correspondente, terão que cumprir um interstício de 02 (dois) anos entre uma promoção e outra. $ 29 - Os Praças, promovidos por esta Lei, estão isentos de cursos de aperfeiçoamento como requisito para a promo- ção que ocorrerá automaticamente a partir do dia em que completar o tempo e apresentar as condições exigidas por esta Lei.
+**§ 19** - Os Praças que, na data da publicação desta Lei, já ultrapassaram o tempo de efetivo serviço para a promoção correspondente, terão que cumprir um interstício de 02 (dois) anos entre uma promoção e outra. $ 29 - Os Praças, promovidos por esta Lei, estão isentos de cursos de aperfeiçoamento como requisito para a promoção que ocorrerá automaticamente a partir do dia em que completar o tempo e apresentar as condições exigidas por esta Lei.
 
 **Art. 39** - Os Praças do Quadro Especial Peculiar não terão acesso a qualquer outro Quadro, nem poderão participar
 

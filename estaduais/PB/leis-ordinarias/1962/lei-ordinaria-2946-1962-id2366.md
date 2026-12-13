@@ -23,13 +23,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 12** - Fica criado, neste Estado, o Ginásio Es tadual de Bananeiras, situado na cidade do mesmo nome.
 
-**Art. 22** - O Govêrno do Estado, através da Secre- taria da Educação e Cultura e de seus órgãos técnicos, providen ciará todos os meios necessários, perante a Diretoria do Engino Secundário, no sentido da autorização para o seu funcionament o e de sua instalação, para o próximo ano de 1963.
+**Art. 22** - O Govêrno do Estado, através da Secretaria da Educação e Cultura e de seus órgãos técnicos, providen ciará todos os meios necessários, perante a Diretoria do Engino Secundário, no sentido da autorização para o seu funcionament o e de sua instalação, para o próximo ano de 1963.
 
 **Art. 32** - Ficam criados treze (13) cargos de Pro fessor Catedrático, de provimento efetivo, respectivos às cáte aras de que são fundadores, padrão "N", e correspondentes às ca deiras das diversas séries, devendo o Poder Público fazer as no meações à medida que funcionem as mesmas.
 
 **§ 1º** - Para o ato de nomeação, serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do Ensino Se cundário.
 
-**§ 2º** - Os catedráticos estão obrigados a minis- trar 9 (nove) aulas semanais, sendo paga a aula excedente à ra
+**§ 2º** - Os catedráticos estão obrigados a ministrar 9 (nove) aulas semanais, sendo paga a aula excedente à ra
 
 PUBLIQUE-SE Em 8//2/1962
 

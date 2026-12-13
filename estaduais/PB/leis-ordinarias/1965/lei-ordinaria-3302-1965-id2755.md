@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a construir um campo de aviação no município de Teixeira.
 
-**Art. 2º** - Fica o Govêrno do Estado igualmente autorizado a abrir o crédito especial necessário para ocorrer com as despesas da constru ção do campo acima referido, inclusive proceder a indenização do terreno ade- quado à construção, objeto desta Lei.
+**Art. 2º** - Fica o Govêrno do Estado igualmente autorizado a abrir o crédito especial necessário para ocorrer com as despesas da constru ção do campo acima referido, inclusive proceder a indenização do terreno adequado à construção, objeto desta Lei.
 
 **Art. 3º** - Esta Lei entrará em vigor a partir da data de sua publicação, ficando revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de abril de 1965; ano 779 da Proclamação da República.
 

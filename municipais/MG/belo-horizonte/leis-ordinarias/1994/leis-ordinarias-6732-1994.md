@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei6732-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/6732/1994"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76515d93b101516d86407a00fe"
 sha256_fonte: "4cbf0b38434d1cf0342b9c39146d986666c6a5bd6ccb7e7ee9212d37801971a1"
-sha256_texto: "056ada1a4848d298b99c57a99f1a046a6814e77cf488f7eaccf6bc61ec520af3"
+sha256_texto: "795595abfbcfbc703a1578e69932a47841de2efd6e4e530d02b232cf3312ac1f"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -91,7 +91,7 @@ IV - mediante sinalização com, pelo menos, três cones refletores, demarcando 
 
 a) nos dias úteis, das 20:00 h às 7:00 h;
 
-b) das 14:00 h de sábado às 7:00 h de segunda- feira;
+b) das 14:00 h de sábado às 7:00 h de segunda-feira;
 
 c) livre nos feriados.
 

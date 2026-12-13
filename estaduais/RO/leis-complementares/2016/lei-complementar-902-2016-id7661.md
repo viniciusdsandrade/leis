@@ -33,7 +33,7 @@ III - Gratificação pelo exercício da função temporária de Diretor de Centr
 
 **Art. 3°.** Fica o Ministério Público do Estado de Rondônia autorizado, na forma do art. 50, XII da
 
-Lei n° 8.625, de 12 de fevereiro de 1993, a conceder a seus membros: auxílio-alimentação, auxílio- transporte, auxílio-saúde, auxílio-odontológico, auxílio-creche, auxílio-escola e auxílio-funeral, em valores definidos em regulamento expedido pelo Procurador-Geral de Justiça.
+Lei n° 8.625, de 12 de fevereiro de 1993, a conceder a seus membros: auxílio-alimentação, auxílio-transporte, auxílio-saúde, auxílio-odontológico, auxílio-creche, auxílio-escola e auxílio-funeral, em valores definidos em regulamento expedido pelo Procurador-Geral de Justiça.
 
 **Art. 4º.** Sempre que ocorrer alteração do valor dos subsídios e se mostrar inviável financeira ou orçamentariamente a revisão automática, no mesmo percentual, das verbas previstas nos artigos anteriores, o Procurador-Geral de Justiça poderá, motivadamente, manter seu valor nominal ou até mesmo
 

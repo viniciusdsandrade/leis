@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 1409, DE 20 DE SETEMBRO DE 2004. Autoriza o Poder Executivo a abrir crédito suple- mentar até o montante de R$ 2.500.000,00 (dois mi- lhões e quinhentos mil reais), no corrente exercício financeiro, em favor da Secretaria de Estado da Se- gurança, Defesa e Cidadania - SESDEC.
+LEI N° 1409, DE 20 DE SETEMBRO DE 2004. Autoriza o Poder Executivo a abrir crédito suplementar até o montante de R$ 2.500.000,00 (dois milhões e quinhentos mil reais), no corrente exercício financeiro, em favor da Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito suplementar até o montante de R$ 2.500.000,00 (dois milhões e quinhentos mil reais), no corrente exercício financeiro, em favor da Secreta- ria de Estado da Segurança, Defesa e Cidadania - SESDEC, em conformidade com os Anexos Il e III desta Lei.
+**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito suplementar até o montante de R$ 2.500.000,00 (dois milhões e quinhentos mil reais), no corrente exercício financeiro, em favor da Secretaria de Estado da Segurança, Defesa e Cidadania - SESDEC, em conformidade com os Anexos Il e III desta Lei.
 
 **Art. 2°.** Os recursos necessários à cobertura do crédito autorizado no artigo anterior decorrerão de anulação parcial de dotação orçamentária, indicada no Anexo I desta Lei, e de excesso de arrecadação, indicada no Anexo III, nos montantes especificados.
 
@@ -37,8 +37,8 @@ ANEXO I REDUZ NATUREZA F CÓDIGO ESPECIFICAÇÃO VALOR DA N DESPESA T Recursos s
 
 ANEXO II NATUREZA F CÓDIGO ESPECIFICAÇÃO DA VALOR N DESPESA IT Secretaria de Estado da Segurança, Defesa e Cidadania. 4490.5100 250.000,00 Construção, reforma e ampli-
 
-1501.061811251.1275 ação das unidades de seguran- ça 250.000,00 TOTAL CRÉDITO SUPLEMENTAR EXCESSO
+1501.061811251.1275 ação das unidades de segurança 250.000,00 TOTAL CRÉDITO SUPLEMENTAR EXCESSO
 
 ANEXO III NATUREZA CÓDIGO ESPECIFICAÇÃO VALOR DA N DESPESA T da Secretaria de Estado Segurança, Defesa e Cidadania. 4490.5100 Construção, reforma e ampli-
 
-2.250.000,00 1501.061811251.1275 ação das unidades de seguran- ça 2.250.000,00 TOTAL
+2.250.000,00 1501.061811251.1275 ação das unidades de segurança 2.250.000,00 TOTAL

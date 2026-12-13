@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 ASSEMBLEIA LEGISLATIVA
 
-LEI N 1176, DE 23 DE JANEIRO DE 2003. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 3.350.000,00 (três milhões, trezentos e cinqüenta mil reais), em favor do Tribunal de Justiça do Estado e Fundo de Aperfeiço- amento dos Serviços Judiciários.
+LEI N 1176, DE 23 DE JANEIRO DE 2003. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 3.350.000,00 (três milhões, trezentos e cinqüenta mil reais), em favor do Tribunal de Justiça do Estado e Fundo de Aperfeiçoamento dos Serviços Judiciários.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decretou, o Governador do Estado sancionou, e eu, Nata- nael Silva, Presidente da Assembléia, nos termos dos §$ 3° e 7°, do Art. 42 da Constituição Estadual. promulgo a seguinte Lei:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decretou, o Governador do Estado sancionou, e eu, Natanael Silva, Presidente da Assembléia, nos termos dos §$ 3° e 7°, do Art. 42 da Constituição Estadual. promulgo a seguinte Lei:
 
-**Art. 1°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar, para o atendimen- to de despesas correntes no presente exercício até o montante de R$ 3.350.000.00 (três milhões, trezentos e cinqüenta mil reais), em favor do Tribunal de Justiça do Estado e Fundo de Aperfeiçoamento dos Servi- ços Judiciários - FUJU, nos montantes indicados no anexo I desta Lei.
+**Art. 1°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar, para o atendimento de despesas correntes no presente exercício até o montante de R$ 3.350.000.00 (três milhões, trezentos e cinqüenta mil reais), em favor do Tribunal de Justiça do Estado e Fundo de Aperfeiçoamento dos Serviços Judiciários - FUJU, nos montantes indicados no anexo I desta Lei.
 
-**Art. 2°** Para cobertura ao crédito autorizado no artigo antenor. será utilizado o excesso de arreca- dação, em conformidade com o inciso II, parágrafo 1°, artigo 43 da Lei Federal n° 4.320, de 17 de março de 1964.
+**Art. 2°** Para cobertura ao crédito autorizado no artigo antenor. será utilizado o excesso de arrecadação, em conformidade com o inciso II, parágrafo 1°, artigo 43 da Lei Federal n° 4.320, de 17 de março de 1964.
 
 **Art. 3°** Esta Lei entra em vigor na data de sua publicação. ASSEMBLÉIA LEGISLATIVA. 23 de janeiro de 2803. Deputado Natatael Silva Presidente -
 
@@ -33,7 +33,7 @@ ASSEMBLÉIA LEGISLATIVA
 
 ANEXO I CRÉDITO SUPLEMENTAR EXECESSO F NATUREZA CÓDIGO ESPECIFICAÇÃO VALOR DA N DESPESA TRIBUNAL DE JUSTIÇA PAGAMENTO DE DESPESAS DE EXER- 0301.028460000.0101 2.000.00 CÍCIOS ANTERIORES 3390.920ą
 
-0301.021221111.2070 MANUTENÇÃO DAS ATIVIDADES ADMINISTRATIVAS DO PODER JUDI- CIÁRIO 3390.1400 15.000,0ł
+0301.021221111.2070 MANUTENÇÃO DAS ATIVIDADES ADMINISTRATIVAS DO PODER JUDICIÁRIO 3390.1400 15.000,0ł
 
 275.142,30 3390.3000
 
@@ -91,6 +91,6 @@ ANEXO I Cont. CREDITO SUPLEMENTAR EXECESSO NATUREZA F CÓDIGO VALOR ESPECIFICAÇ
 
 3390.390ęŚ 2.000,00
 
-20.000.00 0301.023061111.2431 AUXILIO ALIMENTAÇÃO AOS SERVI- DORES 3390.4600 870.000.00
+20.000.00 0301.023061111.2431 AUXILIO ALIMENTAÇÃO AOS SERVIDORES 3390.4600 870.000.00
 
 FUNDO DE APERF. DOS SERVIÇOS JUDICIÁRIOS APERFEIÇOAMENTO DOS SERVIÇOS 0311.021221112.1042 JUDICIÁRIOS 4490.5200 150.000.00 TOTAL 3.350.000.00

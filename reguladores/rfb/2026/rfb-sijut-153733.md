@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153733
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153733/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153733"
-sha256_texto: "d4351530bf8c1edb309c44da984e03a94acfa0888f9d73f52e2c75822af3f079"
+sha256_texto: "0c24be3742f70aac1843add341a2834b58e9fa0ddc17700500749f3b555e9c12"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -76,7 +76,7 @@ A.- MÁQUINAS-FERRAMENTAS OPERANDO POR LASER OU POR OUTRO FEIXE DE LUZ OU DE FÓ
 
 A usinagem (fabricação\*) por laser (usinagem (fabricação\*) fotônica) consiste em bombardear um alvo por meio de fótons. Este grupo compreende, principalmente, as máquinas de perfurar (metais, rubis para relógios, etc.), as máquinas de cortar metais ou outras matérias duras e as máquinas de gravar (números, letras, linhas, etc.) em diversos materiais muito resistentes.
 
-O princípio das máquinas-ferramentas que operem por laser é a remoção de material por meio de fusão, combustão ou vaporização (também referido como "ablação"), que é causada por um feixe de laser intenso e focado dirigido à peça a trabalhar. Em certas máquinas- ferramentas deste tipo, o feixe de laser pode ser acoplado a um jato de água a baixa pressão, que é utilizado para guiar o feixe de laser, e para remover detritos e arrefecer o material.
+O princípio das máquinas-ferramentas que operem por laser é a remoção de material por meio de fusão, combustão ou vaporização (também referido como "ablação"), que é causada por um feixe de laser intenso e focado dirigido à peça a trabalhar. Em certas máquinas-ferramentas deste tipo, o feixe de laser pode ser acoplado a um jato de água a baixa pressão, que é utilizado para guiar o feixe de laser, e para remover detritos e arrefecer o material.
 
 [...]
 

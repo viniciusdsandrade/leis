@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; ANEXOS NO D.O.M. DE 14/
 fonte: "https://sapl.campinas.sp.leg.br/norma/37985"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/37985/res._885-2014_-_vs.12_res._1044.pdf"
 sha256_fonte: "ef1d62ba8d4e5711e7d4be4358f4871a70387b6ae27628c9b7078895a5bb3dd2"
-sha256_texto: "d7e3b643c260b99b54e13f0a3922d0bcc5b7a816efd3d4f46c069709c43afcc3"
+sha256_texto: "c5173f13453bdb18cb149bde2cce1ea09a951bc9e106ff6ff228c09b80395620"
 baixado_em: "2026-10-30"
 ---
 
@@ -497,7 +497,7 @@ implantação deste Plano de Cargos e Carreiras será estabelecida em lei espec�
 
 **Art. 68.** Os vencimentos aprovados pela lei prevista no artigo anterior serão devidos a partir da data de publicação dos atos de enquadramento referidos no art.60, II desta Resolução.
 
-**Art. 69.** A cada ano, para fins de elaboração da proposta orçamentária da Câmara Municipal de Campinas, será encaminhada à Central de Planejamento e Desenvolvimento Institucional da Câmara lista proposta pela Comissão Técnica de Gestão de Carreiras com a relação dos servidores a serem contemplados com a progressão vertical, considerando- se os critérios de concessão das progressões verticais definidos em regulamento próprio. (Nova Redação dada pela Resolução nº 928/2017.)
+**Art. 69.** A cada ano, para fins de elaboração da proposta orçamentária da Câmara Municipal de Campinas, será encaminhada à Central de Planejamento e Desenvolvimento Institucional da Câmara lista proposta pela Comissão Técnica de Gestão de Carreiras com a relação dos servidores a serem contemplados com a progressão vertical, considerando-se os critérios de concessão das progressões verticais definidos em regulamento próprio. (Nova Redação dada pela Resolução nº 928/2017.)
 
 **Art. 70.** As despesas decorrentes da implantação da presente Resolução correrão à conta de dotação própria do orçamento vigente, suplementada se necessário.
 
@@ -1013,7 +1013,7 @@ técnicos de arquitetura, visando dar o suporte necessário à engenharia em ser
 
 - orientar e encaminhar, através da unidade de administração de pessoal, servidores doentes e acidentados no trabalho ao órgão de assistência médica municipal;
 
-- acompanhar a evolução psicofísica de servidores em convalescença, proporcionando- lhes os recursos assistenciais necessários, para ajudar em sua reintegração ao serviço;
+- acompanhar a evolução psicofísica de servidores em convalescença, proporcionando-lhes os recursos assistenciais necessários, para ajudar em sua reintegração ao serviço;
 
 - assistir o servidor com problemas referentes à readaptação ou reabilitação profissional e social por diminuição da capacidade de trabalho, inclusive orientando-o sobre suas relações empregatícias;
 
@@ -1347,7 +1347,7 @@ bancárias, para possibilitar a administração dos recursos financeiros da Câm
 
 - avaliar políticas de impacto coletivo de propostas municipais, gerando parâmetros de avaliação, aferindo a adequação das ações ao problema, verificando a execução das ações propostas e mensurando suas consequências, confrontando custos alternativos e recomendando políticas a serem adotadas;
 
-- participar da elaboração e acompanhamento do orçamento e de sua execução físico- financeira, efetuando comparações entre as metas programadas e os resultados atingidos, desenvolvendo e aplicando critérios, normas e instrumentos de avaliação e definindo as intervenções necessárias;
+- participar da elaboração e acompanhamento do orçamento e de sua execução físico-financeira, efetuando comparações entre as metas programadas e os resultados atingidos, desenvolvendo e aplicando critérios, normas e instrumentos de avaliação e definindo as intervenções necessárias;
 
 - analisar os impactos de planos voltados para a solução de problemas econômicos gerais ou setoriais do Município;
 

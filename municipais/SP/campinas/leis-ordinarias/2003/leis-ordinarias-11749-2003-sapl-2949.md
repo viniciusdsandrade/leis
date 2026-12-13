@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CAMPO
 fonte: "https://sapl.campinas.sp.leg.br/norma/2949"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/2949/2949_texto_integral.pdf"
 sha256_fonte: "48d948f9f077318ea2f30db79654c392fd77f905ba89145be34e31ec144b32b7"
-sha256_texto: "fc3c34e23d9bf4b7ad0064d9f3057285e9ac6a5ac7acf25381df8cd0952850ee"
+sha256_texto: "f3b0fe830ebf71ab10a63cfc52fb412ae5909dd7870079dbf06798b14145bb88"
 baixado_em: "2026-10-22"
 ---
 
@@ -85,7 +85,7 @@ e) Não perturbe o sossego público, com sons ou ruído acima dos limites estabe
 
 **Parágrafo único** - O cumprimento das exigências deste artigo não desobriga, quando for o caso, do cumprimento das demais exigências contidas nesta Lei.
 
-**Art. 6º** - Por ocasião do Carnaval, disputas esportivas dentro dos limites de estádios ou ginásios, nas comemorações do Na tal e Passagem de Ano, serão tolerados os ruídos acima dos limites pré- estabelecidos na alínea “e” do artigo anterior.
+**Art. 6º** - Por ocasião do Carnaval, disputas esportivas dentro dos limites de estádios ou ginásios, nas comemorações do Na tal e Passagem de Ano, serão tolerados os ruídos acima dos limites pré-estabelecidos na alínea “e” do artigo anterior.
 
 **Art. 7º** - Ficam isento das exigências da alínea “d” do artigo 5º os estabelecimentos varejistas com área útil de até 50 m².
 

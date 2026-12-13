@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 55
 
-LEI N. 1.357, de 29 de novembro Autoriza o Govêrno do Estado a sus- pender descontos do MBP, em fôlha de venci mentos dos servidores estaduais.
+LEI N. 1.357, de 29 de novembro Autoriza o Govêrno do Estado a suspender descontos do MBP, em fôlha de venci mentos dos servidores estaduais.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a suspender, nos meses de novembro e dezembro do corrente exer- cício, com exceção do relativo ao prêmio de seguro, os descon - tos em fôlhas de pagamento de vencimentos dos servidores públi- cos estaduais, destinados ao Montepio do Estado da Paraíba.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a suspender, nos meses de novembro e dezembro do corrente exercício, com exceção do relativo ao prêmio de seguro, os descon - tos em fôlhas de pagamento de vencimentos dos servidores públicos estaduais, destinados ao Montepio do Estado da Paraíba.
 
-**Art. 2º** - No mês de Janeiro de 1956, os refe- ridos descontos serão restabelecidos, não podendo o MEP cobrar sôbre os mesmos nenhuma majoração, inclusive proveniente de Ju- ros de móra.
+**Art. 2º** - No mês de Janeiro de 1956, os referidos descontos serão restabelecidos, não podendo o MEP cobrar sôbre os mesmos nenhuma majoração, inclusive proveniente de Juros de móra.
 
 **Art. 30** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em Je ao Pessoa, 29 de novembro de 1955, 678 da Proclamação da Repúbli ca.
 

@@ -21,9 +21,9 @@ LEI N. 1.435, de 27 de fevereiro Altera o Decrêto-lei n° 443, de 18 de junho d
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Passa a denominar-se Tesouro do Es tado da Paraíba o atual Departamento da Fazenda, ficando corri- gido o nome do cargo de Diretor do referido Departamento para o de Diretor do I, souro do Estado da Paraíba, elevado o seu padrão para iU'". § Único - Ficam elevados ao padrão iri", os car gos de diretores das Divisões da "Recei #', "Despesa" e "Fisca- 11zação e Inspeção" do mesmo Tesouro.
+**Art. 19** - Passa a denominar-se Tesouro do Es tado da Paraíba o atual Departamento da Fazenda, ficando corrigido o nome do cargo de Diretor do referido Departamento para o de Diretor do I, souro do Estado da Paraíba, elevado o seu padrão para iU'". § Único - Ficam elevados ao padrão iri", os car gos de diretores das Divisões da "Recei #', "Despesa" e "Fisca- 11zação e Inspeção" do mesmo Tesouro.
 
-**Art. 22** - Dentro de vinte (20) dias após a pu blicação da presente lei, os ocupantes dos aludidos cargos deve rão apresentar os respectivos títulos no Departamento do Servi- ço Público, para a devida apostila.
+**Art. 22** - Dentro de vinte (20) dias após a pu blicação da presente lei, os ocupantes dos aludidos cargos deve rão apresentar os respectivos títulos no Departamento do Serviço Público, para a devida apostila.
 
 **Art. 30** - Esta lei entrara em vigor em 1º de janeiro de 1956.
 

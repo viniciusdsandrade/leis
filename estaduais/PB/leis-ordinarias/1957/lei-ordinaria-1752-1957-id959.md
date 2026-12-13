@@ -43,11 +43,11 @@ também comarca de primeira entrância, com todos os cargos indis-
 
 pensaveis ao funcionamento da Justiça, previstos em lei, a qual será instalada em 10 de janeiro de 1959.
 
-**Art. 50** - ~ criado, na Comarca de Belém,um Cartório de Tabelião do Público e Notas, Oficial do Registro de Imóveis, Registro Facultativo de Titulos e Doc ume ntos, de Prote~ tos de Le tras e Escrivão do C1vel, Órgãos e seus anexos, do Cri- me e Execuções Criminai5.
+**Art. 50** - ~ criado, na Comarca de Belém,um Cartório de Tabelião do Público e Notas, Oficial do Registro de Imóveis, Registro Facultativo de Titulos e Doc ume ntos, de Prote~ tos de Le tras e Escrivão do C1vel, Órgãos e seus anexos, do Crime e Execuções Criminai5.
 
-**Art. 60** - Pertencerá à nova comarca o Car- tório do Registro Civil das Pessoas Nat urais do extinto Di stri to de Belém, respeitados os direitos do atual Serventuário.
+**Art. 60** - Pertencerá à nova comarca o Cartório do Registro Civil das Pessoas Nat urais do extinto Di stri to de Belém, respeitados os direitos do atual Serventuário.
 
-**Art. 1** 0 - Fico criado, no municí pio de Be- lém, uma Coletori a de ua classe e criados, também, os cargos de COletor, Tes oureir o e Es crivão da mesma Coletoria, com a remu ne - ração prev ist a em lei autorizado o Chefe do Govêrno o abrir o ~ cessário crédito especial, destinado ao pagamento dos vencimen - tos correspondentes aos r efe rido s cargos, no corr e nt e exe rcí cio .
+**Art. 1** 0 - Fico criado, no municí pio de Belém, uma Coletori a de ua classe e criados, também, os cargos de COletor, Tes oureir o e Es crivão da mesma Coletoria, com a remu ne - ração prev ist a em lei autorizado o Chefe do Govêrno o abrir o ~ cessário crédito especial, destinado ao pagamento dos vencimen - tos correspondentes aos r efe rido s cargos, no corr e nt e exe rcí cio .
 
 **Art. 80** - Fica extinto o Sub-Comissariado de Policia do ant i go Distrito de Belém e criRdo o Comi ssariado de
 

@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.590 , de 20 de de 19 84 junho Institui a semestralidade para a concessão de reajustamento geral dos servidores da Secretaria do Poder Le- gislativo, reajusta vencimentos, salá- rios, gratificações e proventos, e dá outras providências.
+LEI N.° 4.590 , de 20 de de 19 84 junho Institui a semestralidade para a concessão de reajustamento geral dos servidores da Secretaria do Poder Legislativo, reajusta vencimentos, salários, gratificações e proventos, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os valores dos padrões, referências, símbo- los de vencimentos, gratificações, salários, proventos, salário-famí lia e encargos de gabinete e de assessoramento, dos servidores da Se cretaria do Poder Legislativo, serão reajustados semestralmente, nos meses de janeiro e julho, de cada ano.
+**Art. 19** - Os valores dos padrões, referências, símbolos de vencimentos, gratificações, salários, proventos, salário-famí lia e encargos de gabinete e de assessoramento, dos servidores da Se cretaria do Poder Legislativo, serão reajustados semestralmente, nos meses de janeiro e julho, de cada ano.
 
 **Art. 28** - São reajustados os níveis de retribuição dos funcionários - ativos e inativos - do Quadro Permanente da Secre taria do Poder Legislativo, de acordo com os valores mensais fixados nos Anexos I, Tabelas 1, 2 e 3; II, III, IV, V, VI, VII, Tabelas Uni cas; e VIII, Tabelas 1 e 2.
 
 **Art. 39** - Os proventos dos funcionarios inativos são reajustados de acordo com os critérios do Anexo IX.
 
-**Art. 49** - São reajustados, de conformidade com o Ane xo X, Tabela Unica, os salários dos servidores pertencentes ao Qua- dro de Empregos e Funções da Secretaria do Poder Legislstivo (CLT) a que se refere o artigo 12, da Lei n° 4.582, de 21 de dezembro de 1983.
+**Art. 49** - São reajustados, de conformidade com o Ane xo X, Tabela Unica, os salários dos servidores pertencentes ao Quadro de Empregos e Funções da Secretaria do Poder Legislstivo (CLT) a que se refere o artigo 12, da Lei n° 4.582, de 21 de dezembro de 1983.
 
 **Art. 59** - Os servidores contratados pelo regime da CLT que não lograram enquadramento no Quadro de Empregos e Funções da Secretaria do Poder Legislativo, e agrupados em Quadro Suplemen - tar, terão os seus salários reajustados de acordo com o Anexo XI, Ta
 
@@ -35,29 +35,29 @@ PUBLICADO NO D. OFICIAL DESTA DATA Em 24: 06 / 1984
 
 E.P. GABINETE DO GOVERNADOR F1.02 bela Única, obedecido o piso salarial mínimo de Cr$ 100.000,00.
 
-Art. 69- É fixado em Cr$ 2.000,00 por dependen- te o valor da quota do salário-família.
+Art. 69- É fixado em Cr$ 2.000,00 por dependente o valor da quota do salário-família.
 
 **Art. 79** - Fica extinta, a partir da vigência desta Lei a Gratificação de Apoio Parlamentar (GAP) ora concedi da, na forma do artigo 78, da Lei n° 4.582, de 21 de dezembro de 1983, aos integrantes dos Grupos Ocupacionais DIREÇÃO E ASSES SORAMENTO SUPERIOR - PL-DAS-100; ATIVIDADES DE APOIO ADMINISTRA TIVO - GAA-200 e DIREÇÃO ESPECIAL - PL-DE-300.
 
-**Art. 89** - A partir da vigência desta Lei, a ad- missão de servidores para a Secretaria do Poder Legislativo só se efetivará se observadas, cumulativamente, as seguintes exi- gências:
+**Art. 89** - A partir da vigência desta Lei, a admissão de servidores para a Secretaria do Poder Legislativo só se efetivará se observadas, cumulativamente, as seguintes exigências:
 
 I - existência de vaga;
 
 II - demonstração da existência de recursos orça mentários suficientes nas dotações respecti vas, inclusive encargos sociais;
 
-III - assinatura conjunta dos integrantes da Mesa Diretora da Assembleia Legislativa (Presiden- te; 19 e 29 Secretários) nos atos de nomea- ção, designação, ou contratação;
+III - assinatura conjunta dos integrantes da Mesa Diretora da Assembleia Legislativa (Presidente; 19 e 29 Secretários) nos atos de nomeação, designação, ou contratação;
 
 IV - publicação, obrigatória, no Diário do Poder Legislativo, dos atos de nomeação, designação ou contratação.
 
-**Art. 99** - Aos servidores públicos colocados à disposição da Assembléia Legislativa é vedado perceber comple- mentação salarial, ou vantagens a qualquer título deferidas, por
+**Art. 99** - Aos servidores públicos colocados à disposição da Assembléia Legislativa é vedado perceber complementação salarial, ou vantagens a qualquer título deferidas, por
 
 lei aos integrantes do seu Quadro de Pessoal, salvo o exercício de cargo em comissão ou de função gratificada ou de assessora - mento e assistência.
 
-Parágrafo Único - Os servidores postos à dis- posição da Assembléia Legislativa não poderão, ainda, serem be- neficiados por atos que impliquem aproveitá-los no seu Quadro de Pessoal, seja por enquadramento, ou por qualquer forma de provimento, exceto os à disposição antes da vigência da Lei n° 4.582, de 21 de dezembro de 1983.
+Parágrafo Único - Os servidores postos à disposição da Assembléia Legislativa não poderão, ainda, serem beneficiados por atos que impliquem aproveitá-los no seu Quadro de Pessoal, seja por enquadramento, ou por qualquer forma de provimento, exceto os à disposição antes da vigência da Lei n° 4.582, de 21 de dezembro de 1983.
 
 E.P. GABINETE DO GOVERNADOR F1.03
 
-**Art. 10** - Para atender aos encargos decorren- tes da execução desta Lei, fica o Governador do Estado autori- zado a abrir, no corrente exercício, crédito suplementar de até, Cr$ 741.000.000,00 (setecentos e quarenta e hum milhões de cruzeiros) ao Orçamento do Poder Legislativo.
+**Art. 10** - Para atender aos encargos decorrentes da execução desta Lei, fica o Governador do Estado autorizado a abrir, no corrente exercício, crédito suplementar de até, Cr$ 741.000.000,00 (setecentos e quarenta e hum milhões de cruzeiros) ao Orçamento do Poder Legislativo.
 
 Art. 1l - Os valores e niveis mensais de retri buição dos servidores da Secretaria do Poder Legislativo - Ati vos e inativos - resultantes da aplicação dos critérios estabe lecidos nesta lei, são reajustados, a partir de 18 de janeiro de 1985, em 60% (sessenta por cento).
 

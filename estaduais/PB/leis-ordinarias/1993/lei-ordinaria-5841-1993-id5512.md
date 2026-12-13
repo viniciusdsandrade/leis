@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.841 , de 28 de dezembro de 19 93
 
-Autoriza a reabertura, sob a forma de banco múltiplo, do PARAIBAN - Banco do Estado da Paraíba S.A., em liquidação extrajudicia l, e dá outras providên- cias.
+Autoriza a reabertura, sob a forma de banco múltiplo, do PARAIBAN - Banco do Estado da Paraíba S.A., em liquidação extrajudicia l, e dá outras providências.
 
 O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica o Poder Executivo autorizado a ado- tar todas as providências necessárias à imediata reabertura,so b a forma de banco múltiplo, do PARAIBAN - Banco do Estado da Paraíba S.A. - Em liquidação extrajudicia l, incluindo especificame nte as seguintes:
+Art. lQ - Fica o Poder Executivo autorizado a adotar todas as providências necessárias à imediata reabertura,so b a forma de banco múltiplo, do PARAIBAN - Banco do Estado da Paraíba S.A. - Em liquidação extrajudicia l, incluindo especificame nte as seguintes:
 
-I. converter em aumento de capital do Banco, ou re- nunciar parcialmente , o excedente entre o valor total das dívidas do PARAIBAN e de sua contro- lada, PARAIBAN - Crédito Imobiliário S.A., assu- midas pelo Tesouro Estadual, de acordo com auto- rizações legislativas específicas, e os débitos junto ao Sistema Financeiro PARAIBAN, de respon- sabilidades, direta ou indireta, do Estado, suas Autarquias, Fundações e Empresas Públicas.
+I. converter em aumento de capital do Banco, ou renunciar parcialmente , o excedente entre o valor total das dívidas do PARAIBAN e de sua controlada, PARAIBAN - Crédito Imobiliário S.A., assumidas pelo Tesouro Estadual, de acordo com autorizações legislativas específicas, e os débitos junto ao Sistema Financeiro PARAIBAN, de responsabilidades, direta ou indireta, do Estado, suas Autarquias, Fundações e Empresas Públicas.
 
-II. aportar recursos adicionais, se necessários, des tinados à capitalizaçã o do Banco, no montante s~ ficiente à complementaç ão dos limites normativos de capital e patrimônio líquido, bem como ao sa- neamento financeiro da Instituição.
+II. aportar recursos adicionais, se necessários, des tinados à capitalizaçã o do Banco, no montante s~ ficiente à complementaç ão dos limites normativos de capital e patrimônio líquido, bem como ao saneamento financeiro da Instituição.
 
 Art. 2Q - Ao Banco a ser reaberto nao será
 
@@ -37,15 +37,15 @@ CAE/nvs
 
 -2-
 
-I. realizar operações de crédito, a qual- quer título, com o Estado, suas Autar- quias, Fundações, Sociedades de Economia Mista e Empresas Públicas, bem assim com acionistas detentores, direta ou indire- tamente, de mais de 5% (cinco por cento) do capital social da instituição.
+I. realizar operações de crédito, a qualquer título, com o Estado, suas Autarquias, Fundações, Sociedades de Economia Mista e Empresas Públicas, bem assim com acionistas detentores, direta ou indiretamente, de mais de 5% (cinco por cento) do capital social da instituição.
 
-II. conceder garantias, de quaisquer nature- za, em operações realizada pelo Estado, suas Autarquias, Fundações, Sociedades de Economia Mista e Empresas Públicas,in clusive para efeito de lançamento de no- vos títulos da dívida pública estadual.
+II. conceder garantias, de quaisquer natureza, em operações realizada pelo Estado, suas Autarquias, Fundações, Sociedades de Economia Mista e Empresas Públicas,in clusive para efeito de lançamento de novos títulos da dívida pública estadual.
 
-**Art. 30** - Os orçamentos anuais da Secreta- ria das Finanças consignarão as dotações necessárias ao atendimen to dos desembolsos previstos nesta Lei.
+**Art. 30** - Os orçamentos anuais da Secretaria das Finanças consignarão as dotações necessárias ao atendimen to dos desembolsos previstos nesta Lei.
 
 **Art. 40** - Esta Lei entra em vigor na data da sua publicação.
 
-**Art. 50** - Revogam-se as disposições em con- trário.
+**Art. 50** - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 28 de dezembro de 1993; 105 o da Proclamação da República.
 

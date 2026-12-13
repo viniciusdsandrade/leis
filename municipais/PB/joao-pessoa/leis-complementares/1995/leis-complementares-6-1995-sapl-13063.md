@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Autor Executivo Municip
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/13063"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/1995/13063/13063_texto_integral.pdf"
 sha256_fonte: "42dc3b6128078322de2973d6bbc59bbf61a22232cfb7fdd62e5ae52ee7fcd597"
-sha256_texto: "ae2e79faca2cd49cab683864a48fbc7063460e07fadb0b3d93b0a18d92877920"
+sha256_texto: "f2edc2c9970f25b726709657c5761c77c74540ed64224f5644102922058ef3a6"
 baixado_em: "2026-12-07"
 ---
 
@@ -71,7 +71,7 @@ VIII- as instituições financeiras, em relação ao pagamento dos serviços de 
 
 IX- as empresas seguradoras, em relação às comissões pagas pelas corretagens de seguro e sobre os pagamentos de serviços de consertos de bens sinistrados;
 
-X- as empresas, inclusive cooperativas, que explorarem serviços de planos de saúde ou de assistência médica, hospitalar e congêneres, ou de seguros, através de planos de medicina de grupo e convênios, em relação aos serviços de agência de corretagem dos referidos planos de seguro, remoção de doentes, serviços hospitalares, clínicas, sanatórios, ambulatórios, prontos-socorros, manicômios, casas de saúde, de repouso e de recuperação, clínicas de fisioterapia, eletricidade médica, ultra- sonografia, radiologia, topografia e congêneres;
+X- as empresas, inclusive cooperativas, que explorarem serviços de planos de saúde ou de assistência médica, hospitalar e congêneres, ou de seguros, através de planos de medicina de grupo e convênios, em relação aos serviços de agência de corretagem dos referidos planos de seguro, remoção de doentes, serviços hospitalares, clínicas, sanatórios, ambulatórios, prontos-socorros, manicômios, casas de saúde, de repouso e de recuperação, clínicas de fisioterapia, eletricidade médica, ultra-sonografia, radiologia, topografia e congêneres;
 
 XI- as operadoras de cartões de crédito, em relação aos serviços prestados por empresas locadoras de bens móveis estabelecidas no Município;
 

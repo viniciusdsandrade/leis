@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 15.0.000012059
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/40447"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%20Complementar%20787.pdf"
 sha256_fonte: "5df809859327072548701b9b4ad2e00fe85199abc691eca7fca96c989f9d4d51"
-sha256_texto: "5f3b051de44a2a861e5de97c645a4586912da690a82251eb4e51a666f6399890"
+sha256_texto: "31a50a6666bbf64b4deacbcbb0e98e9527f3deac632448e874a2c14791f34f2c"
 baixado_em: "2026-10-28"
 ---
 
@@ -27,7 +27,7 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 **Parágrafo único.** Para o fim do disposto no caput deste artigo, entende-se por conta única a concentração dos recursos financeiros do Executivo Municipal, nesse compreendidos seus órgãos, suas autarquias, suas fundações, suas empresas públicas e suas sociedades de economia mista, inclusive fundos especiais por esses administrados, independentemente de sua origem, em uma conta-corrente bancária, titulada pela Secretaria Municipal da Fazenda (SMF), aberta em banco oficial de que tratam o art. 164, § 3º, da Constituição Federal e o art. 114 da Lei Orgânica do Município de Porto Alegre.
 
-**Art. 2º** A adesão ao Sifac dar-se-á por meio de termo de convênio entre o Muni- cípio de Porto Alegre e os órgãos participantes.
+**Art. 2º** A adesão ao Sifac dar-se-á por meio de termo de convênio entre o Município de Porto Alegre e os órgãos participantes.
 
 **Art. 3º** Excetuam-se ao disposto no art. 1º desta Lei Complementar os recursos:
 

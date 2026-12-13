@@ -833,7 +833,7 @@ As receitas do Estado, projetadas com base no PIB e IPCA (Anexo I) para os anos 
 
 Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/2007 1728:41
 
-Poroutro lado, o Estado deve buscaruma política de expansão da arrecadação própria, por incremento do esforço de arrecadação e do crescimento econômico. Por fim, as metas fiscais podem ser afetadas por vários fato epo momento evidenciam- se as mais coerentes. Em suma, as metas fixadas confirmam o comprometimento Governo Estadual com a responsabilidade fiscal, contribuindo para a estabilidade das contas públic propiciando a criação das condições necessárias para o crescimento sustentado com inclusão social
+Poroutro lado, o Estado deve buscaruma política de expansão da arrecadação própria, por incremento do esforço de arrecadação e do crescimento econômico. Por fim, as metas fiscais podem ser afetadas por vários fato epo momento evidenciam-se as mais coerentes. Em suma, as metas fixadas confirmam o comprometimento Governo Estadual com a responsabilidade fiscal, contribuindo para a estabilidade das contas públic propiciando a criação das condições necessárias para o crescimento sustentado com inclusão social
 
 Praça do Centro Cívico s/n° - CEP: 69.301-380 • Boa Vista-RR - Brasil PABX: 0\*\*(95) 3623-1410 • Fax: 0\*\*(95) 3623-2344/3623-9945 -13/7/20071728:41
 

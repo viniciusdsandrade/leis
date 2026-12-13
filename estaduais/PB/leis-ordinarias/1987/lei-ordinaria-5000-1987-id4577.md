@@ -309,13 +309,13 @@ Fls. 13 2 - certidão negativa de pedido de falência ou concordata, ou execuç�
 
 **§ 49** - A documentação relativa à fiscal, conforme o caso, consistirá em: 1 - prova de inscrição no Cadastro de Pessoas Físicas (CPF) ou no Cadastro Geral de Con tribuintes do Ministerio da Fazenda e no Ca dastro de Contribuintes do ICM do Estado se for o caso; 2 - prova de quitação com a Fazenda Federal, Es tadual e Municipal ou outra equivalente, na forma da Lei.
 
-**§ 50** - Os documentos referidos nos parágrafos anteriores poderão ser apresentados em original, por qualquer pro cesso de cópia autenticada ou publicação em órgão de imprensa oficial. $ 60 - Em cada licitação poderá ser exigida ainda, a relação de compromissos assumidos pelo interessado, que im portem diminuição de capacidade operativa ou absorção de disponibi- lidade financeira.
+**§ 50** - Os documentos referidos nos parágrafos anteriores poderão ser apresentados em original, por qualquer pro cesso de cópia autenticada ou publicação em órgão de imprensa oficial. $ 60 - Em cada licitação poderá ser exigida ainda, a relação de compromissos assumidos pelo interessado, que im portem diminuição de capacidade operativa ou absorção de disponibilidade financeira.
 
 **§ 70** - A documentação de que trata este artigo podera ser dispensada nos casos de convite, leilão e concurso. $ 80 - 0 certificado de registro cadastral que se refere o § 10 do art. 29, desta Lei, substitui os documentos enumerados neste artigo, obrigada a parte a declarar, sob as penali dades cabíveis, a superveniência de fato impeditivo da habilitação.
 
 **§ 90** - A Administração poderá aceitar certifica do de registro cadastral emitido por órgão ou entidade federal desde que previsto no edital.
 
-**§ 10** - As empresas estrangeiras que não funcio nem no país atenderão, nas concorrências internacionais, as exigên cias dos parágrafos anteriores mediante documentos equivalentes, au tenticados pelos respectivos Consulados e traduzidos por tradutor juramentado, devendo estar consorciadas com empresas nacionais ou ter representação legal no Brasil, com poderes expressos para rece ber citação e responder administrativamente ou judicialmente, hipó tese em que será exigido, ainda, um índice de nacionalização do ob jeto do contrato, de percentual a critério da autoridade contratan- te.
+**§ 10** - As empresas estrangeiras que não funcio nem no país atenderão, nas concorrências internacionais, as exigên cias dos parágrafos anteriores mediante documentos equivalentes, au tenticados pelos respectivos Consulados e traduzidos por tradutor juramentado, devendo estar consorciadas com empresas nacionais ou ter representação legal no Brasil, com poderes expressos para rece ber citação e responder administrativamente ou judicialmente, hipó tese em que será exigido, ainda, um índice de nacionalização do ob jeto do contrato, de percentual a critério da autoridade contratante.
 
 Fls. 14
 
@@ -351,7 +351,7 @@ Fls. 15
 
 **§ 20** - A atuação do licitante no cumprimento de obrigações assumidas será anotada no respectivo registro cadastral.
 
-**Art. 30** - A qualquer tempo poderá ser alterado, suspenso ou cancelado o registro do inscrito que deixar de satisfa- zer as exigências do art. 25, desta lei, ou as estabelecidas para a classificação cadastral.
+**Art. 30** - A qualquer tempo poderá ser alterado, suspenso ou cancelado o registro do inscrito que deixar de satisfazer as exigências do art. 25, desta lei, ou as estabelecidas para a classificação cadastral.
 
 ##### SEÇÃO IV PROCEDIMENTO E JULGAMENTO
 
@@ -549,7 +549,7 @@ VII - as responsabilidades das partes, penalidades e valor da multa;
 
 VIII - os casos de rescisão;
 
-IX - o reconhecimento dos direitos da Administra- ção, em caso de rescisão administrativa, pre vistos no art. 67;
+IX - o reconhecimento dos direitos da Administração, em caso de rescisão administrativa, pre vistos no art. 67;
 
 x - as condições de importação, a data e a taxa de câmbio para conversão, quando for o caso.
 

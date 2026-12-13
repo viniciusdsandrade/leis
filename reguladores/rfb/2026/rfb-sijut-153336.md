@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153336
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153336/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153336"
-sha256_texto: "316f05bc49d67dc01be5f31a5875ce49819b512433df0bf27427b1a4477cfa66"
+sha256_texto: "9b2413ce2cd8d2c99e618195e5d67838e60943a8217b0992479bd6aaaffb6a95"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -48,7 +48,7 @@ O percentual mínimo de 35% (trinta e cinco por cento) previsto no art. 118, inc
 
 Estando o fornecimento dos materiais previsto no contrato, embora sem discriminação dos respectivos valores, e estando esses valores discriminados na nota fiscal ou fatura e devidamente comprovados, aplica-se o art. 117 da Instrução Normativa RFB nº 2.110, de 2022, de modo que os valores dos materiais não integram a base de cálculo da retenção, observado, na hipótese de seu inciso IV, o piso de 50% (cinquenta por cento) do valor bruto do documento fiscal.
 
-Quanto à parcela individualizada relativa aos serviços de construção civil executados com utilização inerente de equipamentos não manuais, aplica- se o percentual mínimo de 35% (trinta e cinco por cento) previsto no art.
+Quanto à parcela individualizada relativa aos serviços de construção civil executados com utilização inerente de equipamentos não manuais, aplica-se o percentual mínimo de 35% (trinta e cinco por cento) previsto no art.
 
 118, inciso II, alínea “b”, item 5, da Instrução Normativa RFB nº 2.110, de 2022.
 
@@ -216,7 +216,7 @@ inicialmente a parcela correspondente ao serviço executado com utilização ine
 
 18. No caso analisado, se o fornecimento dos materiais estiver previsto no contrato, embora sem discriminação dos respectivos valores, e esses valores estiverem discriminados na nota fiscal ou fatura e devidamente comprovados, aplica-se o art. 117 da IN RFB nº 2.110, de 2022.
 
-18.1. Se o mesmo documento fiscal compreender parcela individualizada referente a serviço de construção civil executado com utilização inerente de equipamentos não manuais, aplica- se inicialmente a essa parcela o percentual mínimo previsto no art. 118, inciso II, alínea “b”, item 5.
+18.1. Se o mesmo documento fiscal compreender parcela individualizada referente a serviço de construção civil executado com utilização inerente de equipamentos não manuais, aplica-se inicialmente a essa parcela o percentual mínimo previsto no art. 118, inciso II, alínea “b”, item 5.
 
 18.2. A base de cálculo total corresponderá ao maior valor entre: (i) 35% (trinta e cinco por cento) da parcela relativa ao serviço de construção civil executado com utilização inerente de equipamentos não manuais, acrescido das parcelas que devam integrar integralmente a base; e (ii) 50% (cinquenta por cento) do valor bruto da nota fiscal ou fatura, na hipótese do art. 117, inciso IV.
 

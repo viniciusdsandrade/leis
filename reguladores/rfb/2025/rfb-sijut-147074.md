@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147074
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147074/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147074"
-sha256_texto: "efff3d2b432f7284e7f5fe1d7175d6907d950375f20a1357ae3c90eed95e3b1c"
+sha256_texto: "91565cb90fd2a922c2256a1360f63932023ffa389292dabb888ee30395167f0d"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98333, de 13 de outubro de 2025
@@ -177,7 +177,7 @@ A Resolução ANP nº 804 de 2019, inciso IV, art. 4º, afirma que lubrificante:
 
 29. Por falta de enquadramento específico a mercadoria está enquadrada no código NCM de caráter residual 2710.19.99.
 
-30. Com base na RGC/Tipi nº 1, que determina que as Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, será definido o "Ex" aplicável, entendendo- se que apenas são comparáveis "Ex" de um mesmo código.
+30. Com base na RGC/Tipi nº 1, que determina que as Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, será definido o "Ex" aplicável, entendendo-se que apenas são comparáveis "Ex" de um mesmo código.
 
 31. O código NCM 2710.19.99 possui Ex-tarifários do IPI, entretanto, em razão das características do produto em análise, não existe enquadramento nas respectivas excepcionalidades à tarifação do IPI:
 

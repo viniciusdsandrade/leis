@@ -43,9 +43,9 @@ comprovados por meio de títulos, diplomas ou certificados de cursos de graduaç
 
 **Art. 4°** O Adicional de Qualificação — AQ — incidirá sobre vencimento efetivo do servidor como retribuição pela participação com aproveitamento em curso de graduação e pós-graduação. em sentido amplo ou estrito, observados os seguintes percentuais e limites: 1 — 5% (cinco por cento) ao servidor que concluir curso de graduação, na modalidade Tecnólogo Superior, comprovado por meio de diploma devidamente reconhecido pelo Ministério da Educação e Cultura;
 
-II — 10% (dez por cento) ao servidor que concluir curso de graduação, na modalidade Bacharelado ou Licenciatura Plena, comprovado por meio de diploma devidamente reconhecido pelo Ministério da Educação e Cultura; ❑1 — 15% (quinze por cento) ao servidor que concluir, com aproveitamento, curso de pós- graduação em sentido amplo, comprovado por meio de certificado devidamente reconhecido pelo Ministério da Educação e Cultura, e com carga horária mínima de 360 (trezentas e sessenta) horas aula:
+II — 10% (dez por cento) ao servidor que concluir curso de graduação, na modalidade Bacharelado ou Licenciatura Plena, comprovado por meio de diploma devidamente reconhecido pelo Ministério da Educação e Cultura; ❑1 — 15% (quinze por cento) ao servidor que concluir, com aproveitamento, curso de pós-graduação em sentido amplo, comprovado por meio de certificado devidamente reconhecido pelo Ministério da Educação e Cultura, e com carga horária mínima de 360 (trezentas e sessenta) horas aula:
 
-IV — 20% (vinte por cento) ao servidor que concluir, com aproveitamento, curso de pós- graduação em nível de Mestrado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação e Cultura;
+IV — 20% (vinte por cento) ao servidor que concluir, com aproveitamento, curso de pós-graduação em nível de Mestrado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação e Cultura;
 
 V — 25% (vinte e cinco por cento) ao servidor que concluir, com aproveitamento, curso de pós-graduação em nível de Doutorado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação e Cultura.
 

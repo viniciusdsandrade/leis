@@ -33,7 +33,7 @@ livros;
 
 II – patrocínio à construção, à manutenção, à conservação, à reforma e à ampliação da estrutura física das escolas estaduais;
 
-III – disponibilização de sistemas de internet por banda larga, equipamentos de rede wi-fi e de informática, tais como computadores, notebooks, tablets, roteadores, antenas de wi- fi, entre outros;
+III – disponibilização de sistemas de internet por banda larga, equipamentos de rede wi-fi e de informática, tais como computadores, notebooks, tablets, roteadores, antenas de wi-fi, entre outros;
 
 IV – outras ações indicadas pela direção do estabelecimento, considerando as orientações da Secretaria de Estado de Educação.
 

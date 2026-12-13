@@ -23,7 +23,7 @@ O Presidenteda ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROlIAIMA promulga, nos termos
 
 Art. I' Fica proibido, no âmbito do estado de Roraima, o reboque de veículos de propriedade de pessoa com deHlciência ou de propriedade de pessoa idosa.
 
-Art. 2' As disposições contidas no artigo I' desta lei, somente serão aplicadas aos veículos identificados com a credencial de pessoa com deficiência ou de pessoa idos;a,afixada no para- brisa dianteiro do veículo, ou quando verificada a propriedade do veículo no banco de dados do Departamento de Trânsito do Estado de Roraima.
+Art. 2' As disposições contidas no artigo I' desta lei, somente serão aplicadas aos veículos identificados com a credencial de pessoa com deficiência ou de pessoa idos;a,afixada no para-brisa dianteiro do veículo, ou quando verificada a propriedade do veículo no banco de dados do Departamento de Trânsito do Estado de Roraima.
 
 Art. 3' O Departamento de Trânsito do Estado de Roraíma fará constar no Certiülcado de Registro e Licenciamento de Veículos, no campo observação, a expre:ssãoveículo de propriedade de pessoacom deficiência ou veículo de propriedade de pessoaidosa.
 

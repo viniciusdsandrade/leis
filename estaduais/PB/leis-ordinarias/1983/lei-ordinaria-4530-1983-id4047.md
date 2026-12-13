@@ -21,6 +21,6 @@ LEI N.° 4.530 novembro Reconhece de utilidade pú blica a ASSOCIAÇÃO DOS MUNI
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l0 - Fica reconhecida de Utilidade Publica a As sociação dos Municípios do Piemonte da Borborema-AMPIB, com sede na ci dade de Guarabira, neste Estado.
 
-**Art. 20** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes- soa, 18 de novembro de 1983; 950 da Proclamação da República. WILSON LESTE BRADA Governador Luiz Silvio Ramalho Secretário do Interior e Justiça
+**Art. 20** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 18 de novembro de 1983; 950 da Proclamação da República. WILSON LESTE BRADA Governador Luiz Silvio Ramalho Secretário do Interior e Justiça
 
 PUBLICADO NO D. OFICIAL DESTA DATA —/ 7083 Em22/ 11 Zuleide

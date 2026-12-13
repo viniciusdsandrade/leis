@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Atualizada pelas Emenda
 fonte: "https://sapl.uruanademinas.mg.leg.br/norma/628"
 fonte_texto: "https://sapl.uruanademinas.mg.leg.br/media/sapl/public/normajuridica/1997/628/lei_organica_atualizada.pdf"
 sha256_fonte: "d7caee0843398e378cd016c18095ecc04094ade8a5988f743b0bcb76b83bbead"
-sha256_texto: "b1fa59157fc0e0fb8cb65a112967c56ccb562c48e589cae36e348329279a7c3b"
+sha256_texto: "aaef9daed1ac1fe2f6dc1860e48d9f10bcc7a2f60a3486ee8a28898339d638e6"
 baixado_em: "2026-10-16"
 ---
 
@@ -677,7 +677,7 @@ IX - apreciar programas de obras, planos regionais e setoriais de desenvolviment
 
 **Parágrafo único.** As Comissões Parlamentares de Inquérito, no interesse da investigação, além das atribuições previstas nos incisos II, IV e VIII do artigo anterior, na legislação federal aplicável e no Regimento Interno, poderão:
 
-I - tomar depoimento de autoridade municipal, intimar testemunhas e inquiri- las sob compromisso, nos termos da lei;
+I - tomar depoimento de autoridade municipal, intimar testemunhas e inquiri-las sob compromisso, nos termos da lei;
 
 II - proceder a verificações contábeis em livros, papéis e documentos de órgãos da Administração Direta, Indireta e Fundacional.
 
@@ -1085,7 +1085,7 @@ II - perder ou tiver suspensos os direitos políticos;
 
 III - o decretar a Justiça Eleitoral, nos casos previstos na Constituição da República;
 
-IV - renunciar por escrito, considerando também como tal o não- comparecimento para a posse no prazo previsto nesta Lei Orgânica.
+IV - renunciar por escrito, considerando também como tal o não-comparecimento para a posse no prazo previsto nesta Lei Orgânica.
 
 ##### SEÇÃO V DOS AUXILIARES DO PREFEITO
 
@@ -2031,7 +2031,7 @@ que objetivem a qualidade de ensino, a preparação para o trabalho e a plena in
 
 **Art. 199.** O Município aplicará, anualmente, no mínimo, 25% (vinte e cinco por cento) da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino fundamental e da educação infantil, nos termos do art. 212, parágrafo 5º, da Constituição da República.
 
-**§ 1º.** O Município desenvolverá planos e diligenciará para o recebimento e aplicação dos recursos adicionais, provenientes da contribuição social e do salário- educação de que trata o art. 212, parágrafo 5º, assim como de outros recursos, conforme o art. 211, § 1º, da Constituição da República.
+**§ 1º.** O Município desenvolverá planos e diligenciará para o recebimento e aplicação dos recursos adicionais, provenientes da contribuição social e do salário-educação de que trata o art. 212, parágrafo 5º, assim como de outros recursos, conforme o art. 211, § 1º, da Constituição da República.
 
 **§ 2º.** O atendimento ao educando se dará também através de programas de transportes, alimentação e assistência à saúde, nos termos dos arts. 208, VII, e 212,
 

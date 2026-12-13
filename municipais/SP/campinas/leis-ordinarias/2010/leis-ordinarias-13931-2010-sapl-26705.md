@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/26705"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2010/26705/26705_texto_integral.pdf"
 sha256_fonte: "fa4150696f9a414e7c41b0f81e947cf7f0fd9905f6127c597919e343195a3a0a"
-sha256_texto: "dc1aeb99f0b822f620a53580cd0c49bb4a5721fac56a7364a4d4063daf286f91"
+sha256_texto: "88e84a0c89f3d56b93037410ab69fda4e8ab4f58abb9fe98a743a967e146fd6a"
 baixado_em: "2026-10-21"
 ---
 
@@ -59,7 +59,7 @@ III - para os créditos municipais que se encontram em discussão judicial: com 
 
 IV - para os créditos municipais que se encontram em discussão administrativa, garantidos por depósito administrativo: com assinatura do termo de acordo, apresentação do comprovante do depósito legível ou original, comprovante de pagamento à vista ou da primeira parcela do saldo calculado pela Secretaria de Finanças e termo de desistência;
 
-V - para os créditos municipais que se encontram em discussão judicial, garantidos por depósito judicial: com assinatura do termo de acordo, apresentação do comprovante do depósito legível ou original, cujos valores serão automaticamente convertidos em renda do Município, cópia do protocolo de desistência da ação e comprovante de pagamento das custas processuais, emolumentos e honorários advocatícios, concedendo- se o parcelamento sobre o saldo remanescente.
+V - para os créditos municipais que se encontram em discussão judicial, garantidos por depósito judicial: com assinatura do termo de acordo, apresentação do comprovante do depósito legível ou original, cujos valores serão automaticamente convertidos em renda do Município, cópia do protocolo de desistência da ação e comprovante de pagamento das custas processuais, emolumentos e honorários advocatícios, concedendo-se o parcelamento sobre o saldo remanescente.
 
 **Parágrafo único** - Feita a formalização prevista neste artigo, em caso de existência de execução fiscal em andamento, a Secretaria Municipal de Finanças oficiará a Secretaria Municipal de Assuntos Jurídicos para as providências de suspensão da ação, sem baixa definitiva de distribuição, até que sejam pagos integralmente os montantes parcelados, inclusive custas processuais, emolumentos e honorários advocatícios fixados pelo juízo da execução.
 

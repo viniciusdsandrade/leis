@@ -57,7 +57,7 @@ II - em parcelas mensais, segundo cronograma de desembolso definido na regulamen
 
 **Art. 6°.** Os pedidos de adesão ao Programa de Aposentadoria Incentivada serão classificados pelo recebimento cronológico, segundo listagem formada a partir de análise do órgão gerenciador, e nesta ordem decididos pelo Presidente do Tribunal.
 
-**Art. 7º.** Cabe ao Presidente do Tribunal de Contas definir a margem dos recursos orçamentário- financeiros destinados ao custeio do Programa de Aposentadoria Incentivada instituído por esta Lei.
+**Art. 7º.** Cabe ao Presidente do Tribunal de Contas definir a margem dos recursos orçamentário-financeiros destinados ao custeio do Programa de Aposentadoria Incentivada instituído por esta Lei.
 
 Art. 8". Incumbe ao Tribunal de Contas: 1 - receber os pedidos de aposentadoria de que trata esta Lei, instruí-los, em procedimento sumário, e promover-lhes a análise técnico-jurídica;
 

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2°** - A entidade de que trata o artigo anterior ficam assegurados os direitos ou vantagens existentes ou que venham ser inseridos na Lei vigente.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA; em João Pessoa, 15 de janeiro de 1980; 9g° da Proclamação da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA; em João Pessoa, 15 de janeiro de 1980; 9g° da Proclamação da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 A DATA
 
@@ -35,6 +35,6 @@ LEI N° 4,225 DE 30 DE JANEIRO DE 1981.
 
 O Presidente da Assembléia Legislativa faz saber que ó Poder Legislativo do Estado decreta e promulga a seguinte Lei: uneração dos Presidentes,
 
-**Art. 19** • Diretores ou Administradores de Empresas Públicas, Sociedades de Economia Mis- ta, serã estabelecida pelas Assembléias Gerais respectivas, não po- dendo, em hipótese alguma, ultrapassar os vencimentos de Secretario de Estado.
+**Art. 19** • Diretores ou Administradores de Empresas Públicas, Sociedades de Economia Mista, serã estabelecida pelas Assembléias Gerais respectivas, não podendo, em hipótese alguma, ultrapassar os vencimentos de Secretario de Estado.
 
 **§ 19** - A Assembleia Geral poderá conceder gratiff. cação aos Diretores ou Administradores quando o balanço acusar sal dos sùperiores devidamente comprovados aos do ano anterior. exceder a 1/3 (um terço) da em vigor na data de publicação, revogadas as disposições em contrario. ve do Estado da Paral Paço da Assembleia L ba, em Joño Pes soa, 30 de janeiro de

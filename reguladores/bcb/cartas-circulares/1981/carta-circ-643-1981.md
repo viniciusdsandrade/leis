@@ -16,7 +16,7 @@ baixado_em: 2026-11-21
 ---
 # Carta Circular nº 643, de 17 de agosto de 1981
 
-CARTA-CIRCULAR N° 643 Às Instituições Financeiras do Sistema Nacional de Crédito Rural Comunicamos a inclusão da suinocultura entre as prioridades selecionadas para o Estado de Santa Catarina no Programa de Aplicações Seletivas (PROASE). 2. Os financiamentos destinam-se exclusivamente ao custeio da atividade, sendo- lhes aplicáveis as condições especiais estabelecidas para o programa e as normas gerais do crédito rural. D.O.U. 19.08.81 Brasília (DF), 17 de agosto de 1981 DEPARTAMENTO DO CRÉDITO RURAL Geraldo Martins Teixeira – Chefe
+CARTA-CIRCULAR N° 643 Às Instituições Financeiras do Sistema Nacional de Crédito Rural Comunicamos a inclusão da suinocultura entre as prioridades selecionadas para o Estado de Santa Catarina no Programa de Aplicações Seletivas (PROASE). 2. Os financiamentos destinam-se exclusivamente ao custeio da atividade, sendo-lhes aplicáveis as condições especiais estabelecidas para o programa e as normas gerais do crédito rural. D.O.U. 19.08.81 Brasília (DF), 17 de agosto de 1981 DEPARTAMENTO DO CRÉDITO RURAL Geraldo Martins Teixeira – Chefe
 
 Este texto não substitui o publicado no DOU e no Sisbacen.
 

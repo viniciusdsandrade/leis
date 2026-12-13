@@ -21,7 +21,7 @@ LEI N. 2.624 de 15 de dezembro de 1961 Transforma cargos de carreira em car gos 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1ª - Ficam transformados dois (2) cargos da classe final da carreira de Estatístico, do Quadro Permanente do Estado , em dois (2) cargos de Assessor Técnico de Estatística, padrão "¿" , isolados, de provimento efetivo, com a sua lotação fixada no Depar- tamento Estadual de Estatística.
+Art. 1ª - Ficam transformados dois (2) cargos da classe final da carreira de Estatístico, do Quadro Permanente do Estado , em dois (2) cargos de Assessor Técnico de Estatística, padrão "¿" , isolados, de provimento efetivo, com a sua lotação fixada no Departamento Estadual de Estatística.
 
 **Art. 22** - Esta Lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de 1961; 72ª da Proclamação da República. 15 de dezembro e ato
 

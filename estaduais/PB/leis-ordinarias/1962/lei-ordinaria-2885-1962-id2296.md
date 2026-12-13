@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 Art. 1ª - É concedido à Liga de Amadores Brasilei ros de Rádio Emissão (LABRE) o auxílio de G$ 300.000,00 (trezen tos mil cruzeiros), para construção de sua séde própria.
 
-**Art. 28** - Fica aberto o crédito especial na impor tância acima especificada pela Secretaria da Viação e Obras Pú- blicas.
+**Art. 28** - Fica aberto o crédito especial na impor tância acima especificada pela Secretaria da Viação e Obras Públicas.
 
-**Art. 3º** - O ato de pagamento verificar-se-á medi- ante a apresentação do projeto de construção do aludido prédio bem como do contrato com a firma construtora.
+**Art. 3º** - O ato de pagamento verificar-se-á mediante a apresentação do projeto de construção do aludido prédio bem como do contrato com a firma construtora.
 
 **Art. 42** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paçaíba, em João Pessoa, 2 de agosto de 1962; 74º da Proclamação da República.
 

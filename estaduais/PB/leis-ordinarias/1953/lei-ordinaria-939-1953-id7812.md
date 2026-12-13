@@ -23,6 +23,6 @@ O Governador do Estado da Paraíbal Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - As Inspetorias Regionais, criadas pe la Lei nº 567, de 5 de Outubro de 1951, poderão ser providas tam bém por Coletores Efetivos do Quadro Permanente do Estado, os quais, como funcionários da Fazenda, gozarão das mesmas vantagens atribuidas aos funcionários de que trata o artigo 28 da referida Lei.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de outubro de 1953; 650 da Proclamação da Repú- blica. Joao temente de him
+**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de outubro de 1953; 650 da Proclamação da República. Joao temente de him
 
 Publicada no DIÁRIO OFICIAL de 25 do corrente SECHEARIA DO GOvERNO, 26-Putgbro-1935

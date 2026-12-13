@@ -21,7 +21,7 @@ Dá denominação à Praça de Esporte lo calizada no Distrito de Riachão, no M
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
-Art. lQ - Denomina de "OSCAR MOURA", a Praça de Es- porte localizada no Distrito de Riachão, no Município de Araruna.
+Art. lQ - Denomina de "OSCAR MOURA", a Praça de Esporte localizada no Distrito de Riachão, no Município de Araruna.
 
 Art. 2Q - Esta Lei entra em vigor na data de sua p~ blicação.
 

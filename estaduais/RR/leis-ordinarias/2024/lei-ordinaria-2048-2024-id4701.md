@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N' 2.048,DE 04 DE SETEMBRO DE 2024
 
-])ispõe sobre o atendimento prioritário a ser dispensado aos advogados que, no exercício da profissão, estiverem representando os interess-es de seus clientes.
+])ispõe sobre o atendimento prioritário a ser dispensado aos advogados que, no exercício da profissão, estiverem representando os interesses de seus clientes.
 
 Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAllWA aprovou, o Governador do Estado de Roraima, nos termos do $ 4' do art. 43 da Constituição Estadual sancionou, e eu, Soldado Sampaio, Presidente da Assembleia Legislativa, promlilgo a seguinte ei
 

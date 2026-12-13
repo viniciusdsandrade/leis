@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.736 , de 12 de de 19 73 dezembro Reconhece de Utilidade Pública a Fundação Médico-Hospitalar de Serra- ria.
+LEI N.° 3.736 , de 12 de de 19 73 dezembro Reconhece de Utilidade Pública a Fundação Médico-Hospitalar de Serraria.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -25,13 +25,13 @@ LEI N° 1614, DE 25 DE ABRIL DE 2006. Matéria vetada pelo Governador do Estado 
 
 II - eliminar a prostituição de menores no Estado;
 
-III - eliminar ou reduzir a índice insignificante, a evasão escolar dos menores cadastrados no progra- ma; e
+III - eliminar ou reduzir a índice insignificante, a evasão escolar dos menores cadastrados no programa; e
 
-IV - prestar atendimento psicológico e social aos alunos menores e às respectivas famílias, que so- fram, ou sofreram, exploração sexual.
+IV - prestar atendimento psicológico e social aos alunos menores e às respectivas famílias, que sofram, ou sofreram, exploração sexual.
 
 **Art. 3°.** O Poder Executivo desenvolverá, em conjunto com organismos públicos e privados, ações para identificar e cadastrar no PROCASEX os alunos menores submetidos à exploração sexual.
 
-**§ 1º.** O cadastro de que trata o caput deverá ser mantido em sigilo absoluto, a fim de preservar a iden- tidade do menor e da família.
+**§ 1º.** O cadastro de que trata o caput deverá ser mantido em sigilo absoluto, a fim de preservar a identidade do menor e da família.
 
 **§ 2º.** O fornecimento de informações sigilosas sobre o cadastro do PROCASEX sujeita o infrator às penas previstas em lei. de assistência social e educação, promoverá as
 
@@ -47,17 +47,17 @@ IV - acompanhar cada um dos menores incluídos no PROCASEX, fornecendo o necess�
 
 V - acompanhar mensalmente a freqüência e o rendimento escolar dos menores inscritos no PROCA- SEX;
 
-VI - promover visitas regulares mensais, objetivando acompanhar e orientar a família e o menor ins- crito no programa;
+VI - promover visitas regulares mensais, objetivando acompanhar e orientar a família e o menor inscrito no programa;
 
 VII - encaminhar à autoridade competente denúncias contra as pessoas, inclusive os pais, que venham a ser apontados como suspeitos de exploração sexual de menores;
 
-VIII - encaminhar à autoridade competente denúncias contra os estabelecimentos comerciais que fa- cilitam ou exploram a prostituição de menores, visando o fechamento dos mesmos;
+VIII - encaminhar à autoridade competente denúncias contra os estabelecimentos comerciais que facilitam ou exploram a prostituição de menores, visando o fechamento dos mesmos;
 
 IX - abrir conta bancária e efetuar os depósitos mensais das quantias destinadas aos alunos menores regulamente inscritos;
 
 X - colocar nas cidades, em local visível, cartazes com os dizeres "Diga não à exploração sexual de crianças e adolescentesẠạ e
 
-XI - administrar o PROCASEX, em consonância com as disposições contidas nesta Lei e na sua re- gulamentação.
+XI - administrar o PROCASEX, em consonância com as disposições contidas nesta Lei e na sua regulamentação.
 
 **Art. 5°.** As despesas decorrentes da aplicação do disposto nesta Lei correrão por conta de dotação própria do Poder Executivo.
 

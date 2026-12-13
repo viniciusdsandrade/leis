@@ -879,7 +879,7 @@ CAPITULO: Operações e Serviços - 9
 
 SEÇÃO: Depósitos à vista - 4
 
-35 - O pedido de exclusão de registro no Cadastro de Emitentes de Cheques sem Fundos, (\*) formulado nos termos da alínea “c” do item anterior, sujeita- o interessado ao pagamento de taxa de serviço à instituição sacada, correspondente a 50% (cinqüenta por cento) do maior valor de referência vigente, por ocorrência, arredondada, para mais, a fração de dezena de cruzeiros.
+35 - O pedido de exclusão de registro no Cadastro de Emitentes de Cheques sem Fundos, (\*) formulado nos termos da alínea “c” do item anterior, sujeita-o interessado ao pagamento de taxa de serviço à instituição sacada, correspondente a 50% (cinqüenta por cento) do maior valor de referência vigente, por ocorrência, arredondada, para mais, a fração de dezena de cruzeiros.
 
 36 - A taxa prevista no item 24 reverterá em favor de fundo gerido pelo Banco Central (\*) destinado a patrocinar campanhas de divulgação do uso do cheque.
 
@@ -997,7 +997,7 @@ CAPITULO: Disposições Finais - 13
 
 SEÇÃO: Seção de Crédito - 1
 
-1 - Somente a cooperativa agrícola mista pode manter e criar seção de crédito, (\*) subordinando- se, no caso, ~s normas reguladoras das atividades das cooperativas de crédito e às normas especificas estabelecidas pelo Conselho Monetário Nacional e pelo Banco Central.
+1 - Somente a cooperativa agrícola mista pode manter e criar seção de crédito, (\*) subordinando-se, no caso, ~s normas reguladoras das atividades das cooperativas de crédito e às normas especificas estabelecidas pelo Conselho Monetário Nacional e pelo Banco Central.
 
 2 - Não se consideram como sendo operações de seção de crédito as vendas a prazo, realizadas pelas cooperativas agropastoris a seus associados, de bens e produtos destinados às suas atividades econômicas,
 

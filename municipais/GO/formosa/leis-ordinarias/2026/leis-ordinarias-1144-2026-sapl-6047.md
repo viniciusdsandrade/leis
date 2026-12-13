@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.formosa.go.leg.br/norma/6047"
 fonte_texto: "https://sapl.formosa.go.leg.br/ta/2542/text"
 sha256_fonte: "70bf71c7144d63b8e1bd41a665f48ad9f20a64f2f632c77b73114a86999af42d"
-sha256_texto: "8558f1e79d0e848cc9724e1080bf6b538a22b79a4a0e9843bb745093db1f05d5"
+sha256_texto: "c221dab3284439dec1be296017b3de0bcb63446462636943e84013c494294647"
 capturado_em_fonte: "2026-10-28T11:02:23.448814-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -156,7 +156,7 @@ Fica autorizado ao Poder Executivo regulamentar, por meio de decreto, a forma e 
 
 § 3º
 
-Será permitido o uso de um pequeno espaço no totem para fins de identificação das empresas ou instituições parceiras, vedada qualquer forma de publicidade comercial, político- partidária ou religiosa que descaracterize o interesse público do projeto.
+Será permitido o uso de um pequeno espaço no totem para fins de identificação das empresas ou instituições parceiras, vedada qualquer forma de publicidade comercial, político-partidária ou religiosa que descaracterize o interesse público do projeto.
 
 
 § 4º

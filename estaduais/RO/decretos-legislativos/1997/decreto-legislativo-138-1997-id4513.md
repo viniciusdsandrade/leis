@@ -19,9 +19,9 @@ DECRETO LEGISLATIVO N° 138, DE 11 DEZEMBRO DE 1997 ..
 
 Concede o título de Cidadão do Estado de Rondônia ao Bispo Dom José Martins da Silva.
 
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RON- DÔNIA, decreta:
+A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, decreta:
 
-Faço saber que a Assembléia L islativa decretou, nos termos da alínea ')" do inciso I do Art. 166 do Regiment Inte o, e eu, Marcos Donadon, pro- mulgo o seguinte Decreto Legislativo:
+Faço saber que a Assembléia L islativa decretou, nos termos da alínea ')" do inciso I do Art. 166 do Regiment Inte o, e eu, Marcos Donadon, promulgo o seguinte Decreto Legislativo:
 
 'fico de Cidadão do Esta-
 

@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003029
 
-Divulga recomendação referente a operações ou propostas envolvendo paises nao cooperantes quanto a pre- vencao e repressao a lavagem de di- nheiro
+Divulga recomendação referente a operações ou propostas envolvendo paises nao cooperantes quanto a prevencao e repressao a lavagem de dinheiro
 
 O Conselho de Controle de Atividades Financeiras - COAF, em cumprimento à recomendação n. 21 do Grupo de Ação Financeira contra a Lavagem de Dinheiro - GAFI/FATF, organismo intergovernamental no âmbito da OCDE (Organização para a Cooperação e Desenvolvimento Econômico), do qual o Brasil é membro efetivo, emitiu a Carta-Circular n. 005/02, de 03.07.2002, alterando a lista de países e territórios considerados não cooperantes quanto à prevenção e repressão à lavagem de dinheiro, excluindo Hungria, Israel, Líbano e Saint Kitts e Nevis.
 

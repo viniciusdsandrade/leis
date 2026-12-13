@@ -45,7 +45,7 @@ Art . 3º - A instalação do Munir.Jpio da r - se - á em 1 2 de Janeiro , com 
 
 Ar t . 4' - Esta Le i entra em vigor na data de sua pUblicaçio.
 
-Art. 5' Revogam- se as Di spos i ções em contrá - rio.
+Art. 5' Revogam-se as Di spos i ções em contrá - rio.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAISA . em J oio Pesso,"! , em 29 de a b ril de 1 994 ; 106' da Proclamaç~o da Re públi - ca .
 

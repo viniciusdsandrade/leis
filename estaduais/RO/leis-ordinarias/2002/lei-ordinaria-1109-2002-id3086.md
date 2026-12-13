@@ -29,11 +29,11 @@ c) possuir concessão e alvará municipal de condutor autônomo de passageiros (
 
 d) o veículo moto seja novo na condição de zero km de uso.
 
-§ Io O beneficiário somente poderá fazer novo uso da prerrogativa após o decurso de 02 (dois) a- nos da primeira operação de compra.
+§ Io O beneficiário somente poderá fazer novo uso da prerrogativa após o decurso de 02 (dois) anos da primeira operação de compra.
 
 § 2o O imposto incidirá, normalmente, sobre quaisquer acessórios opcionais, que não sejam equi pamentos originais do veículo moto adquirido.
 
-**Art. 2o** Fica proibidaa alienação ou transferência do veículo moto pelo prazo de 03 (três) anos para pessoas que não satisfaçamos requisitos e as condições estabelecidas no artigo anterior, ficando o alie- nante sujeito ao pagamento/io tributo dispensado, monetariamente corrigido, salvo em caso de morte do adquirente.
+**Art. 2o** Fica proibidaa alienação ou transferência do veículo moto pelo prazo de 03 (três) anos para pessoas que não satisfaçamos requisitos e as condições estabelecidas no artigo anterior, ficando o alienante sujeito ao pagamento/io tributo dispensado, monetariamente corrigido, salvo em caso de morte do adquirente.
 
 r 2.0/ %I ^ip°p^p9oU ,\*PUO 0,-J?'-a ou °PeDHSnd
 
@@ -43,7 +43,7 @@ r 2.0/ %I ^ip°p^p9oU ,\*PUO 0,-J?'-a ou °PeDHSnd
 
 **Art. 4o** Na expedição do Certificado de Propriedade, o Departamento de Trânsito - DETRAN regis trará no documento que o veículo está enquadrado na presente Lei.
 
-**Art. 5o** O Chefe do Poder Executivo determinará à Secretaria de Estado de Finanças e à Coordena- doria da Receita Estadual providências, para que no prazo de 60 (sessenta) dias, operacionalize a isenção do imposto previsto nesta Lei.
+**Art. 5o** O Chefe do Poder Executivo determinará à Secretaria de Estado de Finanças e à Coordenadoria da Receita Estadual providências, para que no prazo de 60 (sessenta) dias, operacionalize a isenção do imposto previsto nesta Lei.
 
 **Art. 6o** Esta Lei entra em vigor na data de sua publicação.
 

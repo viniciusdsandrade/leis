@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Autor Wep. esuno Boabaid D. O. n° 27 59 de 12 / 08/2015 Assembleia Legislativa do Estado de Rondônia LEIN° 3.601, DE 12 DE AGOSTO DE 2015. Ficam obrigados os supermercados, hiper- mercados e estabelecimentos similares, a di- vulgarem a data de validade dos alimentos e mercadorias postos em promoção em seus estabelecimentos.
+Autor Wep. esuno Boabaid D. O. n° 27 59 de 12 / 08/2015 Assembleia Legislativa do Estado de Rondônia LEIN° 3.601, DE 12 DE AGOSTO DE 2015. Ficam obrigados os supermercados, hipermercados e estabelecimentos similares, a divulgarem a data de validade dos alimentos e mercadorias postos em promoção em seus estabelecimentos.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Os estabelecimentos comerciais, incluindo os supermercados, hipermerca- dos e similares, ao divulgarem promoções de alimentos obedecerão às seguintes disposi- çÕes:
+**Art. 1°.** Os estabelecimentos comerciais, incluindo os supermercados, hipermerca- dos e similares, ao divulgarem promoções de alimentos obedecerão às seguintes disposiçÕes:
 
 **§ 1º.** Os alimentos e mercadorias expostas em promoção deverão informar o prazo de validade.
 

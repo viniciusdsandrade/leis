@@ -27,10 +27,10 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 3º** - As obras mencionadas no presente pro jeto deverão ser concluídas no prazo máximo de dois (2) anos, sen do o seu paganento feito em regime de financiamento, em quatro pres tações anuais.
 
-**Art. 42** - Fica o Govêrno autorizado a dar ga- rantias que se fizerem necessárias para efetivação do empréstimo de que trata a presente Lei.
+**Art. 42** - Fica o Govêrno autorizado a dar garantias que se fizerem necessárias para efetivação do empréstimo de que trata a presente Lei.
 
 **Art. 58** - A presente Lei terá sua vigência prorroga da, se necessário, até o exercício de 1958, entrando em vigor na
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 15/Dezembro/1954 lint SECRETÁRIO DO GOVÊRNO
 
-- 2 - data de sua publicação, revogadas as disposições em contrário. Palício do Govêrno do Estado da Paraíba em Jg ao Pessoa, 10 de dezembro de 1?54, 668 da Proclamação da Repúbli- ca • Datem taga
+- 2 - data de sua publicação, revogadas as disposições em contrário. Palício do Govêrno do Estado da Paraíba em Jg ao Pessoa, 10 de dezembro de 1?54, 668 da Proclamação da República • Datem taga

@@ -21,6 +21,6 @@ LEI N.° 3.816 de 19 75 , de 25 de novembro Concede título de Cida dão Paraiba
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É concedido o Título de Cidadão Pa- raibano ao Cel. Stanley Portes Batista, atual Diretor do Departa- mento Nacional de Estradas de Rodagem.
+**Art. 12** - É concedido o Título de Cidadão Paraibano ao Cel. Stanley Portes Batista, atual Diretor do Departamento Nacional de Estradas de Rodagem.
 
-**Art. 2º** - Revogadas as disposições em contrá- rio, esta lei entra em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, 25 de novembro de 1975; 87º da Proclamação da Repú blica.
+**Art. 2º** - Revogadas as disposições em contrário, esta lei entra em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, 25 de novembro de 1975; 87º da Proclamação da Repú blica.

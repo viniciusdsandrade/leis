@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152788
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152788/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152788"
-sha256_texto: "0d9ac19f40926d3cacc21e3bfb99693617ac33c31a2a611102099331b8602451"
+sha256_texto: "f96e1c74de3343833a18a1242c275cfb69adc0fb4fae505eef68d47131488f8f"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -79,7 +79,7 @@ cálculo das estimativas mensais do Imposto sobre a Renda da Pessoa Jurídica �
 
 art. 26 da Lei nº 9.249/1995 – quando da apuração do IRPJ incidente sobre o lucro apurado em 31 de dezembro de cada ano calendário”. A partir da situação exposta, apresenta quatro dúvidas a respeito da interpretação da legislação tributária federal relativa ao tema.
 
-4. A primeira dúvida “recai sobre o alcance da expressão ‘operações efetuadas diretamente pela pessoa jurídica domiciliada no Brasil’, constante no art. 9º, caput, da Instrução Normativa SRF nº 213/2002”. Defende que o referido dispositivo “determina que os rendimentos auferidos no exterior que decorram de ‘operações efetuadas diretamente pela pessoa jurídica domiciliada no Brasil’ tenham o seu reconhecimento diferido para o dia 31 de dezembro do ano- calendário em que tiverem sido auferidos”. Argumenta que no vocábulo “operações” está incluída
+4. A primeira dúvida “recai sobre o alcance da expressão ‘operações efetuadas diretamente pela pessoa jurídica domiciliada no Brasil’, constante no art. 9º, caput, da Instrução Normativa SRF nº 213/2002”. Defende que o referido dispositivo “determina que os rendimentos auferidos no exterior que decorram de ‘operações efetuadas diretamente pela pessoa jurídica domiciliada no Brasil’ tenham o seu reconhecimento diferido para o dia 31 de dezembro do ano-calendário em que tiverem sido auferidos”. Argumenta que no vocábulo “operações” está incluída
 
 “a locação de bens, inclusive na modalidade de cessão de capacidade satelital”. Em relação à expressão “efetuadas diretamente pela pessoa jurídica domiciliada no Brasil”, entende que “se refere às operações realizadas de forma direta pela própria pessoa jurídica domiciliada no Brasil, sem intermediação de terceiros domiciliados no exterior”. Conclui, assim, que a atividade por ela desenvolvida estaria abarcada pela regra constante do dispositivo mencionado, “que difere o reconhecimento de tais receitas para o dia 31 de dezembro do ano-calendário em que houverem sido auferidas”.
 
@@ -121,7 +121,7 @@ ano-calendário em virtude de a pessoa jurídica no Brasil (i) não ter apurado 
 
 saldo negativo de IRPJ ao final do ano-calendário, tal saldo negativo, passível de compensação nos termos do art. 74 da Lei nº 9.430/96 c/c art. 165 do Código Tributário Nacional, será composto pela parcela das estimativas quitadas mediante a compensação do IRRF estrangeiro?
 
-4) Sendo positiva a resposta à segunda pergunta – ou seja, caso a RFB não considere possível compensar as estimativas com o IRRF estrangeiro –, se a Consulente, tendo incluído os rendimentos decorrentes da prestação de serviços a não-residentes na apuração das estimativas mensais, apurar saldo negativo de IRPJ ao final do ano- calendário, (i) será aplicável a regra do art. 15 da Lei nº 9.430/96 c/c art. 26 da Lei nº 9.249/95, que autoriza a compensação do IRRF estrangeiro com o IRPJ brasileiro apurado no mesmo ano-calendário; ou (ii) serão aplicáveis as regras do art. 14, §§ 15 a 18, da Instrução Normativa SRF nº 213/02, que exigem o controle dos créditos de IRRF estrangeiro na parte B do LaLur, para serem utilizados em anos subsequentes?
+4) Sendo positiva a resposta à segunda pergunta – ou seja, caso a RFB não considere possível compensar as estimativas com o IRRF estrangeiro –, se a Consulente, tendo incluído os rendimentos decorrentes da prestação de serviços a não-residentes na apuração das estimativas mensais, apurar saldo negativo de IRPJ ao final do ano-calendário, (i) será aplicável a regra do art. 15 da Lei nº 9.430/96 c/c art. 26 da Lei nº 9.249/95, que autoriza a compensação do IRRF estrangeiro com o IRPJ brasileiro apurado no mesmo ano-calendário; ou (ii) serão aplicáveis as regras do art. 14, §§ 15 a 18, da Instrução Normativa SRF nº 213/02, que exigem o controle dos créditos de IRRF estrangeiro na parte B do LaLur, para serem utilizados em anos subsequentes?
 
 FUNDAMENTOS
 
@@ -155,7 +155,7 @@ RENDIMENTOS E GANHOS DE CAPTAL
 
 15. O caput do art. 9º da Instrução Normativa SRF nº 213, de 7 de outubro de 2002, tem como base legal o art. 25 da Lei nº 9.249, de 26 de dezembro de 1995, segundo o qual os rendimentos e ganhos de capital auferidos no exterior diretamente por pessoa jurídica domiciliada
 
-no Brasil serão computados nos resultados correspondentes ao balanço de 31 de dezembro do ano- calendário em que auferidos. Isso significa que, para tais rendimentos, a legislação prevê que a sua tributação pelo IRPJ e pela CSLL ocorra apenas em 31 de dezembro do ano-calendário, como regra geral.
+no Brasil serão computados nos resultados correspondentes ao balanço de 31 de dezembro do ano-calendário em que auferidos. Isso significa que, para tais rendimentos, a legislação prevê que a sua tributação pelo IRPJ e pela CSLL ocorra apenas em 31 de dezembro do ano-calendário, como regra geral.
 
 16. Com isso, os lucros, rendimentos e ganhos de capital auferidos no exterior não devem ser computados na base de cálculo das estimativas mensais de IRPJ e CSLL. As receitas auferidas ao longo do ano-calendário deverão ser computadas na base de cálculo dos referidos tributos somente no encerramento do ano-calendário, ressalvadas situações especiais previstas na legislação.
 
@@ -195,7 +195,7 @@ pelo IRPJ e pela CSLL acontecendo apenas no encerramento do ano-calendário, o a
 
 18.1. A esse respeito, cabe ressaltar que a efetivação da compensação requer a existência de um valor de imposto efetivamente pago e submetido aos limites estabelecidos. Com efeito, observa-se dentre as disposições transcritas anteriormente, em especial o art. 26, § 3º da Lei nº 9.249, de 1995, que a apuração do valor compensável tem como ponto de partida um pagamento, com os seguintes elementos: data do pagamento, valor em moeda estrangeira, e resultado da conversão para moeda nacional.
 
-18.2. Assim, o direito à compensação em tela surge no momento da apuração do lucro real correspondente ao balanço levantado em 31 de dezembro do ano- calendário a que se referirem as receitas relacionadas ao imposto a ser compensado. O valor a ser compensado deverá ser definido conforme as regras anteriormente explanadas, quanto aos limites e condições.
+18.2. Assim, o direito à compensação em tela surge no momento da apuração do lucro real correspondente ao balanço levantado em 31 de dezembro do ano-calendário a que se referirem as receitas relacionadas ao imposto a ser compensado. O valor a ser compensado deverá ser definido conforme as regras anteriormente explanadas, quanto aos limites e condições.
 
 27. Dessa forma, tem razão a consulente quando “entende ser regular a compensação do IRRF estrangeiro com o IRPJ brasileiro apurado na forma de estimativas mensais, no mesmo mês em que essas receitas tenham sido reconhecidas e tributadas pelas estimativas”.
 

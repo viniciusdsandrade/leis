@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146494
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146494/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146494"
-sha256_texto: "a28fe76e7929c1a9d0b97031eb0d47aa0076de35de917270ba0243a1a7ae0966"
+sha256_texto: "58704013970a2dd07947d18d9435362f7b0bbafac54f0ce6e2cc239047dbbb93"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 174, de 12 de setembro de 2025
@@ -171,7 +171,7 @@ III - um, para o biodiesel fabricado a partir de matérias-primas produzidas nas
 
 § 1o Com a utilização dos coeficientes determinados nos incisos I, II e III do caput deste artigo, as alíquotas da Contribuição para o PIS/PASEP e da COFINS incidentes sobre a receita bruta auferida pelo produtor, na venda de biodiesel, ficam reduzidas para: (...)
 
-III - R$ 0,00 (zero), por metro cúbico de biodiesel fabricado a partir de matérias- primas produzidas nas regiões norte, nordeste e semi-árido, adquiridas de agricultor familiar enquadrado no PRONAF. (Redação dada pelo Decreto nº 6.458, de 2008) (Grifos nossos)
+III - R$ 0,00 (zero), por metro cúbico de biodiesel fabricado a partir de matérias-primas produzidas nas regiões norte, nordeste e semi-árido, adquiridas de agricultor familiar enquadrado no PRONAF. (Redação dada pelo Decreto nº 6.458, de 2008) (Grifos nossos)
 
 14 Cabe mencionar que o Decreto nº 5.297, de 2004, foi revogado pelo Decreto nº 10.527, de 22 de outubro de 2020, que institui o Selo Biocombustível Social e dispõe sobre os coeficientes de redução das alíquotas da Contribuição para o Programa de Integração Social e para o Programa de Formação do Patrimônio do Servidor Público e da Contribuição Social para o Financiamento da Seguridade Social, incidentes na produção e na comercialização de biodiesel, e sobre os termos e as condições para a utilização das alíquotas diferenciadas. 15 Sobre o questionamento da interessada, que trata do alcance da expressão “produtos derivados de petróleo”, importa mencionar que se sabe ser praticamente impossível viver no mundo atual sem que se utilize algum produto derivado de petróleo, já que estão em todo lugar, como em roupas, embalagens, medicamentos, brinquedos, carros, aviões, xampus, pavimentação de ruas etc. 15.1 Não obstante, a legislação tributária, ao mencionar “demais derivados de petróleo”, certamente não pretendeu alcançar todo e qualquer produto que tenha se originado de alguma fração do petróleo ao longo de toda e qualquer cadeia produtiva. Observa-se que essa expressão vem sempre acompanhada de algum produto diretamente derivado de petróleo, como gasolina, óleo diesel, gás liquefeito de petróleo e querosene de aviação, todos produtos obtidos diretamente do petróleo bruto em sua essência, o que permite inferir que os “demais produtos derivados de petróleo”, da mesma forma, devem ter a mesma origem. 15.2 Diante disso, torna-se oportuno reproduzir o que diz o Ministério de Minas e Energia sobre o petróleo e sobre seu refino1.
 
@@ -193,7 +193,7 @@ gás de petróleo: gás residual com 1 a 2 átomos de carbono, usado para aqueci
 
 https://nossaenergia.petrobras.com.br/w/nossas-atividades/produtos-do-dia-a-dia-e-petroquimicos-conheca-os- principais-derivados-do-petroleo
 
-Os intermediários são usados, por sua vez, para dar base aos produtos petroquímicos finais, como os plásticos, borrachas sintéticas, detergentes, solventes, fios e fibras sintéticos, fertilizantes, etc. (...) Conheça os principais petroquímicos básicos e suas aplicações Eteno (...) Propeno (...) Butadieno (...) Aromáticos (...) Metanol (...) Amônia (...) (...) Os petroquímicos citados anteriormente são derivados usados como matéria- prima, mas existem diversos produtos da Petrobras que também são originados no refino do petróleo e do gás natural. Conheça os principais! Gasolina (...) Óleo Diesel (...)
+Os intermediários são usados, por sua vez, para dar base aos produtos petroquímicos finais, como os plásticos, borrachas sintéticas, detergentes, solventes, fios e fibras sintéticos, fertilizantes, etc. (...) Conheça os principais petroquímicos básicos e suas aplicações Eteno (...) Propeno (...) Butadieno (...) Aromáticos (...) Metanol (...) Amônia (...) (...) Os petroquímicos citados anteriormente são derivados usados como matéria-prima, mas existem diversos produtos da Petrobras que também são originados no refino do petróleo e do gás natural. Conheça os principais! Gasolina (...) Óleo Diesel (...)
 
 Gás Liquefeito de Petróleo (GLP) (...) Parafina (...) Produtos Asfálticos Não é só com os combustíveis que o petróleo nos leva mais longe, já que os próprios produtos asfálticos também são derivados do petróleo. Esse uso do óleo, inclusive, é bem mais antigo do que se imagina: os povos pré-colombianos já usavam o petróleo como asfalto de estradas! (...)
 

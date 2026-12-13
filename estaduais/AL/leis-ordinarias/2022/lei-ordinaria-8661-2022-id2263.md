@@ -141,7 +141,7 @@ I – prestar assessoramento às unidades relacionadas às atividades fim e meio
 
 I – prestar assessoramento técnico às unidades relacionadas às atividades-fim e meio e outras tarefas que sejam determinadas de acordo com as necessidades do TCE/AL.
 
-**Art. 21.** Ficam criados, no âmbito do TCE/AL, 25 (vinte e cinco) cargos de provimento em comissão de Assistente Técnico a serem lotados: 15 (quinze) nas unidades de atividade- meio e 10 (dez) nas unidades de atividade-fim, sendo a lotação específica promovida pela Presidência por meio da Diretoria-Geral do TCE/AL.
+**Art. 21.** Ficam criados, no âmbito do TCE/AL, 25 (vinte e cinco) cargos de provimento em comissão de Assistente Técnico a serem lotados: 15 (quinze) nas unidades de atividade-meio e 10 (dez) nas unidades de atividade-fim, sendo a lotação específica promovida pela Presidência por meio da Diretoria-Geral do TCE/AL.
 
 **Parágrafo único.** São competências do Assistente Técnico:
 

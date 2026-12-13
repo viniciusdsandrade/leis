@@ -67,9 +67,9 @@ LEI N° 1071, DE 07 DE MAIO DE 2002 Partes vetadas pelo Governador do Estado e m
 
 **§ 3º** O Chefe do Poder Executivo poderá, por decreto, reajustar o valor da ajuda de custo previsto no caput, no mesmo porcentual do reajuste da mensalidade do curso.
 
-**Art. 3º** Os servidores beneficiados por esta Lei, após concluírem o curso de graduação permanece- rão com vínculo empregatício com o Estado, pelo mesmo período que receberam o beneficio.
+**Art. 3º** Os servidores beneficiados por esta Lei, após concluírem o curso de graduação permanecerão com vínculo empregatício com o Estado, pelo mesmo período que receberam o beneficio.
 
-**Parágrafo único.** Poderá se desvincular do serviço público o servidor que ressarcir ao Estado o va- lor que recebeuỊẠại ASSEMBLEIA LEGISLATIVA, 04 de dezembro de 2002 Deputado Natanael Silva Presidente
+**Parágrafo único.** Poderá se desvincular do serviço público o servidor que ressarcir ao Estado o valor que recebeuỊẠại ASSEMBLEIA LEGISLATIVA, 04 de dezembro de 2002 Deputado Natanael Silva Presidente
 
 Publicado no Ddo Oficial 0°512810 dia 13/12 / 02
 
@@ -81,8 +81,8 @@ LEI N° 1071, DE 07 DE MAIO DE 2002 Partes vetadas pelo Governador do Estado e m
 
 **§ 3°** O Chefe do Poder Executivo poderá, por decreto, reajustar o valor da ajuda de custo previsto no caput, no mesmo porcentual do reajuste da mensalidade do curso.
 
-**Art. 3º** Os servidores beneficiados por esta Lei, após concluírem o curso de graduação permanece- rão com vínculo empregatício com o Estado, pelo mesmo período que receberam o beneficio.
+**Art. 3º** Os servidores beneficiados por esta Lei, após concluírem o curso de graduação permanecerão com vínculo empregatício com o Estado, pelo mesmo período que receberam o beneficio.
 
-**Parágrafo único.** Poderá se desvincular do serviço público o servidor que ressarcir ao Estado o va- lor que recebeuồẠạ ASSEMBLÉIA LEGISLATIVA, 17 de dezembro de 2002. Deputado Natanael Silva Presidente na
+**Parágrafo único.** Poderá se desvincular do serviço público o servidor que ressarcir ao Estado o valor que recebeuồẠạ ASSEMBLÉIA LEGISLATIVA, 17 de dezembro de 2002. Deputado Natanael Silva Presidente na
 
 Pubicado no Diário Oficial n° 5147 do dia 13 / 1. 103

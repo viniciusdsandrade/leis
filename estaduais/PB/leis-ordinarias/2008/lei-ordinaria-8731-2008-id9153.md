@@ -41,7 +41,7 @@ anterior à sua publicação, ressalvado o disposto no parágrafo único do arti
 
 **Art. 4º** Aos Notários, Registradores e Escreventes que optarem pela mudança de faixa de contribuição, são asseguradas as seguintes garantias :
 
-I - se para faixa de menor valor básico, o ressarcimento, em forma de redução do valor das novas contribuições, do que houver sido recolhido a maior na faixa anterior, apurado até a data da alteração, reduzindo- se em cada parcela vincenda o valor pago a maior nas parcelas anteriores;
+I - se para faixa de menor valor básico, o ressarcimento, em forma de redução do valor das novas contribuições, do que houver sido recolhido a maior na faixa anterior, apurado até a data da alteração, reduzindo-se em cada parcela vincenda o valor pago a maior nas parcelas anteriores;
 
 II - se para faixa de maior va lor básico, o pagamento parcelado da diferença das contribuições vencidas, em tantas parcelas quantas faltarem para completar o número de contribuições mínima para obtenção da aposentaria.
 

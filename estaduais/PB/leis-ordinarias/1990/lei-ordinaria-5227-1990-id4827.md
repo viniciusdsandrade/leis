@@ -21,9 +21,9 @@ Reconhece de Utilidade Pública,a Associação Beneficente Cônego Manoel Vieira
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública, a Asso- ciação Beneficente cônego Vieira da Costa, no Município de Uiraúna, e dá outras providências.
+Art. lQ - Fica reconhecida de Utilidade Pública, a Associação Beneficente cônego Vieira da Costa, no Município de Uiraúna, e dá outras providências.
 
-**Art. 20** - Esta Lei entra em vigor na data da sua publi- cação, revogadas as disposições em contrário.
+**Art. 20** - Esta Lei entra em vigor na data da sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 17 de janeiro de 1990; 1020 da Proclamação da República.
 

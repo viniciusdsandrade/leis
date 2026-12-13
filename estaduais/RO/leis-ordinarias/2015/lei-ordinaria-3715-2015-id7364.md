@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 2°.** O imóvel de que trata o artigo 1° desta Lei, permanecerá com destinação ao Município de Vilhena, que se encontra inscrito no Livro 2 de Registro Geral do Serviço de Registro de Imóveis e
 
-anexos da Comarca de Vilhena, sob a Matrícula n° 12.954, possuindo as seguintes con-frontações: ao Norte com Avenida 622 com 55,00m; ao Sul com o Lote 8 com 55,00m; a Leste com o Lote 2 com 45,00m e a Oeste com a Avenida 673, com 45,00m, uma área total de 2.475,00 m2 (dois mil quatrocentos e setenta e cinco metros quadrados).
+anexos da Comarca de Vilhena, sob a Matrícula n° 12.954, possuindo as seguintes confrontações: ao Norte com Avenida 622 com 55,00m; ao Sul com o Lote 8 com 55,00m; a Leste com o Lote 2 com 45,00m e a Oeste com a Avenida 673, com 45,00m, uma área total de 2.475,00 m2 (dois mil quatrocentos e setenta e cinco metros quadrados).
 
 **Art. 3°.** A doação será efetuada sob a condição de ser o referido bem, utilizado exclusivamente para atender à necessidade e ao interesse público, especialmente para fins de regularização fundiária.
 

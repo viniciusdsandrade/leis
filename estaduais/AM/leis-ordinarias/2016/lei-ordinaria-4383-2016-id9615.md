@@ -119,7 +119,7 @@ IX - apoiar os órgãos da Administração Pública Estadual, na elaboração e 
 
 **§2.º** A Processamento de Dados Amazonas S.A. - PRODAM, no âmbito de atuação do Programa Estadual de Informações Integradas - Amazonas - PEII-AM, poderá:
 
-I - acessar todas as bases de dados, alfanuméricas, cartográficas e geoespaciais, no âmbito da Administração Pública Estadual, para prover informações estratégicas ao Governo, ficando pré- estabelecida a autorização do titular do órgão, preservadas as situações de confidencialidade ou de características legalmente restritas;
+I - acessar todas as bases de dados, alfanuméricas, cartográficas e geoespaciais, no âmbito da Administração Pública Estadual, para prover informações estratégicas ao Governo, ficando pré-estabelecida a autorização do titular do órgão, preservadas as situações de confidencialidade ou de características legalmente restritas;
 
 II - administrar os componentes técnicos especializados do Programa Estadual de Informações Integradas - Amazonas - PEII-AM, subsidiando o planejamento e execução das ações governamentais;
 

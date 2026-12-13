@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.485 , de 20 de julho de 19 83 Reconhece de utilidade pública o Clube de Radioamadores de Campi- na Grande, e dá outras providências
+LEI N.° 4.485 , de 20 de julho de 19 83 Reconhece de utilidade pública o Clube de Radioamadores de Campina Grande, e dá outras providências
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -19,11 +19,11 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 3067, DE 10 DE SETEMBRO DE 19 63 Concede anistia fiscal dá outras providâncias.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica concedida anistia fiscal aos con tribuintes em atraso para com a lazenda Estadual, resultantes de impostos e multas até a importância de 0$ 50.000,00 (cinquenta - mil cruzeiros).
 
-Art. 2ª - Os contribuintes em atremo para com a Tazenda Estadual, proveniente de impostos e multas de importan - ela superior a 0$ 50.000,00 (cinquenta nil cruzeiros), poderão - liquidar seus débitos com um abatimento de 50% (cinquenta por ceg to), caso sejam pagos dentro do prazo de trinta (30) dias, quan- do da publicação desta Lei.
+Art. 2ª - Os contribuintes em atremo para com a Tazenda Estadual, proveniente de impostos e multas de importan - ela superior a 0$ 50.000,00 (cinquenta nil cruzeiros), poderão - liquidar seus débitos com um abatimento de 50% (cinquenta por ceg to), caso sejam pagos dentro do prazo de trinta (30) dias, quando da publicação desta Lei.
 
 **Art. 38** - Decorrido o prazo a que se refere o artigo anterior, oe débitos integraia serão recebidos pela Fazen da Estadual, desdobredos em vinte (20) prestações, pagas dentro de dois (2) exercícios, a contar da publicação da presente Lei. Parágrafo Unico - A falta de pagamento de tres (3) prestações coneecutivas, acarretará a suspensão do beneffoio ora concedido, devendo o débito ser recebido duma só vez, nos têrmos da Legislação em vigor.
 

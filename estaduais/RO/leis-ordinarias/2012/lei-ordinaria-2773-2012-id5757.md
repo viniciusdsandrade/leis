@@ -27,7 +27,7 @@ P PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO,
 
 Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do artigo 42 da Constituição do Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a celebrar contrato de parceria público- privado com clínicas e hospitais privados com objetivo de propiciar o tratamento de dependência química.
+**Art. 1°.** Fica o Poder Executivo autorizado a celebrar contrato de parceria público-privado com clínicas e hospitais privados com objetivo de propiciar o tratamento de dependência química.
 
 **§ 1°.** Considera-se dependência química ~ substância que tenha a capacidade de alterar o comportamento individual e comprov:~dameI!t~"pQ,ssa provocar dependência. ""''>'''~;;f"' " ;,;"Y,fl1.~~~~~.~
 
@@ -39,7 +39,7 @@ Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do
 
 **§ 1°.** Entende-se como concessão administrativa as parcerias público-privadas nas modalidades patrocinada ou administrativa.
 
-**Art. 3°.** Deverá o Estado de Rondônia realizar audiências públicas com especialistas em saúde pública e dependência química antes da implantação das parcerias público- privadas a que se refere o caput do art. 1° desta Lei. \
+**Art. 3°.** Deverá o Estado de Rondônia realizar audiências públicas com especialistas em saúde pública e dependência química antes da implantação das parcerias público-privadas a que se refere o caput do art. 1° desta Lei. \
 
 **Art. 4°.** Esta Lei entra em vigor na data de sua publicação.
 

@@ -259,7 +259,7 @@ g) fluxo de caixa, destacando na sua composição, as atividades operacionais, i
 
 10\. Nos investimentos, deverão ser considerados os serviços de terceiros, caso seja necessária a contratação de mão de obra adicional para realização de serviços especificados.
 
-11\. O programa de investimentos deverá ser consistente com o diagnóstico efetuado, com relação à infraestrutura de trans- porte ferroviário apresentado anteriormente e, com as necessidades da demanda de transporte ferroviário possível de ser captada no futuro.
+11\. O programa de investimentos deverá ser consistente com o diagnóstico efetuado, com relação à infraestrutura de transporte ferroviário apresentado anteriormente e, com as necessidades da demanda de transporte ferroviário possível de ser captada no futuro.
 
 12\. O programa de investimentos deverá ser apresentado, também, em termos de cronograma físico-financeiro.
 
@@ -307,7 +307,7 @@ g) fluxo de caixa, destacando na sua composição, as atividades operacionais, i
 
 30\. No caso de supressão de determinado serviço, deverão ser utilizados os custos variáveis de logo prazo como base indicativa dos custos incorridos.
 
-31\. Caso o requerimento envolva a desativação de de- terminado trecho ferroviário, deverá ser utilizado o conceito de custos evitáveis como base dos custos incorridos.
+31\. Caso o requerimento envolva a desativação de determinado trecho ferroviário, deverá ser utilizado o conceito de custos evitáveis como base dos custos incorridos.
 
 32\. Os custos variáveis de longo prazo deverão ser determinados para as condições operacionais e as específicas dos serviços ofertados no trecho ferroviário em questão, compreendendo:
 

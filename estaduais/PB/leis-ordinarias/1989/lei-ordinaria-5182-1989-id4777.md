@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s.102 , de 18 de setembro de 1909
 
-Reconhece de Utilidade Pública o Instituto Comunitário dos Moradores do Município do Junco do Seridó, e dá ou- tras providências .
+Reconhece de Utilidade Pública o Instituto Comunitário dos Moradores do Município do Junco do Seridó, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública o Institu- to Comunitário dos Moradores do Município do Junco do Seridó e dá outras providências .
+Art. lQ - Fica reconhecida de Utilidade Pública o Instituto Comunitário dos Moradores do Município do Junco do Seridó e dá outras providências .
 
 Art. 2Q - Esta Lei entrará em vigor na data de sua public~ cão.
 

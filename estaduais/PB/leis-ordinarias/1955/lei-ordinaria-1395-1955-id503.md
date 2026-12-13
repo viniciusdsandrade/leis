@@ -25,10 +25,10 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 I - Conclusão de Unidades Escolares e Cadelas 1.000.000,00 Publicas ............@
 
-II - Conclusão e reequipa- mento dos Hoteis Brejo das Freiras e 300.000,00 Monteiro ............
+II - Conclusão e reequipamento dos Hoteis Brejo das Freiras e 300.000,00 Monteiro ............
 
 III - Realização da 3ª Expo siçao Paraibana de A- 200.000,00ł nimais .... 1.500.000,00 Total
 
-**Art. 28** - Revogam-se as disposições em contrá ri0. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de dezembro de 1955, 678 da Proclamação da Re- publica. tanches
+**Art. 28** - Revogam-se as disposições em contrá ri0. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de dezembro de 1955, 678 da Proclamação da Republica. tanches
 
 Publicado no, DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 23-dezefbro-1955

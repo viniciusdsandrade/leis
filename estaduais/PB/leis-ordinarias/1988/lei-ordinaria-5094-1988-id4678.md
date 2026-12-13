@@ -25,7 +25,7 @@ Dispõe sobre o limite de abertura de créditos suplementares.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Fica o Poder Executivo autorizado a elevar de 25% para 60% o limite de abertura de créditos suplementares autorizados nos ar- tigos 59 e 29, das Leis n9 4.989 de 15.12.1987 e n9 5.036, 20.06.1988.
+**Art. 19** - Fica o Poder Executivo autorizado a elevar de 25% para 60% o limite de abertura de créditos suplementares autorizados nos artigos 59 e 29, das Leis n9 4.989 de 15.12.1987 e n9 5.036, 20.06.1988.
 
 **Art. 29** - Não se inclui neste limite, o disciplinado pelo ?arágrafo 19, do artigo 107, da Lei Estadual n9 3.654/71.
 

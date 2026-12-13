@@ -23,7 +23,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decret
 
 **Art. 1º** - Ficam instituídos os prêmios Guimarães Passos e Costa Rego, no valor de 6 2.000,00 (dois mil cruzeiros), cada.
 
-**Art. 2º** - O prêmio Guimarães Passos será concedido anual- mente ao melhor conto de autor alagoano, assim declarado pela Aca demia Alagoana de Letras.
+**Art. 2º** - O prêmio Guimarães Passos será concedido anualmente ao melhor conto de autor alagoano, assim declarado pela Aca demia Alagoana de Letras.
 
 **Art. 3º** - O prêmio Costa Rego será concedido, anualmente, ao autor domelhor ensaio histórico sobre tema de Alagoas, assim ' declarado pela Academia Alagoana de Letras.
 

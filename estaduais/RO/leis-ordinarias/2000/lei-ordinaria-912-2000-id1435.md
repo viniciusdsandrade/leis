@@ -27,7 +27,7 @@ Dispõe sobre a estrutura administrativa do Tribunal Administrativo de Tributos 
 
 o GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa do Estado decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - O Tribunal Administrativo de Tributos Estaduais - TA TE, órgão colegiado integrante da estrutura básica da Secretaria de Estado de Finanças, tem por finalidade a distribuição da justiça fisco-administrativa, julgando em Primei- ra e Segunda Instâncias as questões tributárias entre contribuintes e o Fisco Estadu- al, tendo sede na Capital e jurisdição em todo o território do Estado de Rondônia.
+**Art. 1°** - O Tribunal Administrativo de Tributos Estaduais - TA TE, órgão colegiado integrante da estrutura básica da Secretaria de Estado de Finanças, tem por finalidade a distribuição da justiça fisco-administrativa, julgando em Primeira e Segunda Instâncias as questões tributárias entre contribuintes e o Fisco Estadual, tendo sede na Capital e jurisdição em todo o território do Estado de Rondônia.
 
 CAPÍTULO J DA COMPOSIÇÃO E ORGANIZAÇÃO ,
 
@@ -49,11 +49,11 @@ V - Unidade de Julgamento de Primeir~Cia. ~/"
 
 GOVERNO DO ESJ:ADO DE RONDÔNIA
 
-**§ 1°** - A Câmara Plena será composta pelos julgadores integrantes das Câmaras de Segunda Instância Administrativa, desde que devidamente constitu- ídas e em atividade.
+**§ 1°** - A Câmara Plena será composta pelos julgadores integrantes das Câmaras de Segunda Instância Administrativa, desde que devidamente constituídas e em atividade.
 
-**§ 2°** - A Câmara Plena, a Primeira e a Segunda Câmara são de cará- ter permanente e a terceira, quando o número de processos pendentes de julgamento o exigir, será criada pelo Secretário de Estado de Finanças, a pedido justificado do Presidente do Tribunal.
+**§ 2°** - A Câmara Plena, a Primeira e a Segunda Câmara são de caráter permanente e a terceira, quando o número de processos pendentes de julgamento o exigir, será criada pelo Secretário de Estado de Finanças, a pedido justificado do Presidente do Tribunal.
 
-**Art. 3°** - Cada Câmara terá 04 (quatro) julgadores efetivos, de reco- nhecida competência e detentores de conhecimentos especializados em assuntos tributários.
+**Art. 3°** - Cada Câmara terá 04 (quatro) julgadores efetivos, de reconhecida competência e detentores de conhecimentos especializados em assuntos tributários.
 
 **Parágrafo único** - Serão nomeados 04 (quatro) julgadores suplentes, sendo 02 (dois) representantes da Fazenda Pública Estadual e 02 (dois) dos setores produtivos, a fim de atender as faltas ou impedimentos dos julgadores titulares de todas as Câmaras de Julgamento.
 
@@ -71,7 +71,7 @@ IV - Secretaria Geral.
 
 **Art. 6°** - O Tribunal será dirigido por um Presidente nomeado pelo Chefe do Poder Executivo, dentre os Auditores Fiscais de Tributos Estaduais - AFTEs, com mandato igual ao dos julgadores.
 
-**§ 1°** - A Secretaria do Tribunal será dirigida por um Secretário Geral nomeado pelo Chefe do Poder Executivo; de~ servidores da Secretaria de Es- tado de Fmanças, com mandato de 03 (tres) ~
+**§ 1°** - A Secretaria do Tribunal será dirigida por um Secretário Geral nomeado pelo Chefe do Poder Executivo; de~ servidores da Secretaria de Estado de Fmanças, com mandato de 03 (tres) ~
 
 -- Fu
 
@@ -85,17 +85,17 @@ GOVERNO DO ESTADO DE RONDÔNIA
 
 **Art. 7°** - Junto a cada Câmara de Julgamento atuará, durante cada sessão:
 
-I - um Representante Fiscal nos Processos Administrativos Tributá- rios - PATs cujo crédito tributário original exigido seja igual ou inferior a 700 (se- tecentas) Unidades Padrão Fiscal do Estado de Rondônia - UPFs/RO;
+I - um Representante Fiscal nos Processos Administrativos Tributários - PATs cujo crédito tributário original exigido seja igual ou inferior a 700 (setecentas) Unidades Padrão Fiscal do Estado de Rondônia - UPFs/RO;
 
 II - um Procurador do Estado, designado pelo Procurador Geral do Estado nos Processos Administrativos Tributários - PATs cujo crédito tributário original exigido seja superior a 700 (setecentas) Unidades Padrão Fiscal do Estado de Rondônia- UPFsIRO.
 
 **Parágrafo único** - No caso de faltas ou impedimentos legais:
 
-I - do Procurador do Estado será designado um substituto pelo Pro- curador Geral do Estado;
+I - do Procurador do Estado será designado um substituto pelo Procurador Geral do Estado;
 
-II - do Representante Fiscal será designado um substituto pelo Presi- dente do Tribunal.
+II - do Representante Fiscal será designado um substituto pelo Presidente do Tribunal.
 
-**Art. 8°** - Metade dos julgadores e dos suplentes das Câmaras repre- sentará a Fazenda Pública Estadual, e será constituída de Auditores Fiscais de Tri- butos Estaduais - AFTEs ativos ou inativos, com pelo menos 03 (três) anos de efe- tivo exercício no cargo, e a outra metade, que deverá ser composta por pessoal graduado em nível superior de escolaridade e com conhecimentos na área tributária, representará os setores produtivos, sendo estes indicados em lista tríplice pela Fede- ração do Comércio e pela Federação das ~as do Estado de Rondônia porsoli- citação do Secretário de Estado de Finançàv
+**Art. 8°** - Metade dos julgadores e dos suplentes das Câmaras representará a Fazenda Pública Estadual, e será constituída de Auditores Fiscais de Tributos Estaduais - AFTEs ativos ou inativos, com pelo menos 03 (três) anos de efetivo exercício no cargo, e a outra metade, que deverá ser composta por pessoal graduado em nível superior de escolaridade e com conhecimentos na área tributária, representará os setores produtivos, sendo estes indicados em lista tríplice pela Federação do Comércio e pela Federação das ~as do Estado de Rondônia porsoli- citação do Secretário de Estado de Finançàv
 
 ,i
 
@@ -103,25 +103,25 @@ II - do Representante Fiscal será designado um substituto pelo Presi- dente do 
 
 GOVERNO DO ESTADO DE RONDÔNIA
 
-**Art. 9°** - A Unidade de Julgamento de Primeira Instância será consti- tuída de 06 (seis) julgadores, Auditores Fiscais de Tributos Estaduais - AFTEs, com pelo menos 02 ( dois) anos de efetivo exercício no cargo, nomeados pelo Chefe do Poder Executivo.
+**Art. 9°** - A Unidade de Julgamento de Primeira Instância será constituída de 06 (seis) julgadores, Auditores Fiscais de Tributos Estaduais - AFTEs, com pelo menos 02 ( dois) anos de efetivo exercício no cargo, nomeados pelo Chefe do Poder Executivo.
 
-**Parágrafo único** - Mediante justificada recomendação do Presidente do Tribunal, o Chefe do Poder Executivo poderá, em caráter extraordinário, nomear julgadores suplentes para a unidade de que trata este artigo, por tempo determina- do.
+**Parágrafo único** - Mediante justificada recomendação do Presidente do Tribunal, o Chefe do Poder Executivo poderá, em caráter extraordinário, nomear julgadores suplentes para a unidade de que trata este artigo, por tempo determinado.
 
-**Art. 10** - Os julgadores e suplentes terão um mandato de 03 (três) anos, todos designados e nomeados por decreto do Chefe do Poder Executivo, ve- dada a recondução.
+**Art. 10** - Os julgadores e suplentes terão um mandato de 03 (três) anos, todos designados e nomeados por decreto do Chefe do Poder Executivo, vedada a recondução.
 
-**§ 1°** - Os mandatos dos julgadores nomeados para compor as Câma- ras Suplementares, quando já iniciado o período a que se refere este artigo, termina- rão juntamente com os dos demais julgadores.
+**§ 1°** - Os mandatos dos julgadores nomeados para compor as Câmaras Suplementares, quando já iniciado o período a que se refere este artigo, terminarão juntamente com os dos demais julgadores.
 
 **§ 2°** - Perderá o mandato o julgador que:
 
-I - retiver processo por mais de 15 (quinze) dias, além do prazo pre- visto para relatar ou para redigir o acórdão do respectivo julgamento, sem motivo justificado;
+I - retiver processo por mais de 15 (quinze) dias, além do prazo previsto para relatar ou para redigir o acórdão do respectivo julgamento, sem motivo justificado;
 
-II - procrastinar o julgamento ou outros atos processuais, ou prati- car no exercício da função, quaisquer atos de favorecimentos;
+II - procrastinar o julgamento ou outros atos processuais, ou praticar no exercício da função, quaisquer atos de favorecimentos;
 
 III - deixar de comparecer, sem justificação, a 03 (três) sessões consecutivas, ou acumular mais de 06 (seis) faltas no período de um ano;
 
 IV - perder a qualidade de servidor.
 
-**Art. 11** - Os julgadores funcionários da Secretaria de Estado de Fi- nanças exercerão seu mandato no Tribuna~~ejuizo de suas atividades funcio- nais, com garantia de todos os direitos e V u inerentes ao seu cargo, inclusive
+**Art. 11** - Os julgadores funcionários da Secretaria de Estado de Finanças exercerão seu mandato no Tribuna~~ejuizo de suas atividades funcionais, com garantia de todos os direitos e V u inerentes ao seu cargo, inclusive
 
 .' I • f
 
@@ -139,7 +139,7 @@ I - à Unidade de julgamento de Primeira Instância cabe, além do que dispuser 
 
 II - às Câmaras de Segunda Instância cabe, além do que dispuser o Regimento Interno, julgar os recursos voluntários e de oficio em Segunda Instância na forma do Regimento Interno do TATE;
 
-III - à Câmara Plena cabe, além do que dispuser o Regimento In- terno, julgar os recursos de revisão.
+III - à Câmara Plena cabe, além do que dispuser o Regimento Interno, julgar os recursos de revisão.
 
 **Art. 13** - Não se compreendem na competência do Tribunal: ••
 
@@ -149,7 +149,7 @@ Il- VET AD O.
 
 SEÇÃO 111 DOS TRABALHOS
 
-**Art. 14** - O funcionamento do Ttfflal obedecerá o disposto rio Re- gimento Interno previsto no artigo 22, observand@:
+**Art. 14** - O funcionamento do Ttfflal obedecerá o disposto rio Regimento Interno previsto no artigo 22, observand@:
 
 I
 
@@ -165,11 +165,11 @@ II - poderão ser realizadas até 04 (quatro) sessões extraordinárias, mensalm
 
 ##### SEÇÃO IV DAS DECISÕES
 
-**Art. 16** - São definitivas, na área administrativa, as decisões previs- tas nos incisos I e II do artigo 145 da Lei n? 688, de 27 de dezembro de 1996 e alte- rações posteriores.
+**Art. 16** - São definitivas, na área administrativa, as decisões previstas nos incisos I e II do artigo 145 da Lei n? 688, de 27 de dezembro de 1996 e alterações posteriores.
 
-**Art. 17** - As decisões das Câmaras de Segunda Instância serão escri- tas em forma de acórdãos e publicadas no Diário Oficial do Estado até 15 (quinze) dias após o julgamento.
+**Art. 17** - As decisões das Câmaras de Segunda Instância serão escritas em forma de acórdãos e publicadas no Diário Oficial do Estado até 15 (quinze) dias após o julgamento.
 
-**Art. 18** - As decisões reiteradas e uniformes do Tribunal serão con- substanciadas em súmula, de aplicação obrigatória a partir do trigésimo dia de sua publicação no Diário Oficial do Estado.
+**Art. 18** - As decisões reiteradas e uniformes do Tribunal serão consubstanciadas em súmula, de aplicação obrigatória a partir do trigésimo dia de sua publicação no Diário Oficial do Estado.
 
 CAPÍTULO 11 DA GRATIFICAÇÃO POR PARTICIPAÇÃO EM JULGAMENTO
 
@@ -181,9 +181,9 @@ I - o Representante Fiscal, ~~ador do Estado e os Julgadores das Câmaras de Seg
 
 GOVERNO DO ESTADO DE RONDÔNIA
 
-(oito) Unidades Padrão Fiscal do Estado de Rondônia - UPFs/RO ou outro indexa- dor que venha substituí-lo, por sessão a que comparecerem;
+(oito) Unidades Padrão Fiscal do Estado de Rondônia - UPFs/RO ou outro indexador que venha substituí-lo, por sessão a que comparecerem;
 
-11- os Julgadores de Primeira Instância farão jus à gratificação men- sal correspondente a 50 (cinqüenta) Unidades Padrão Fiscal do Estado de Rondônia - UPFs/RO ou outro indexador que venha substituí-lo.
+11- os Julgadores de Primeira Instância farão jus à gratificação mensal correspondente a 50 (cinqüenta) Unidades Padrão Fiscal do Estado de Rondônia - UPFs/RO ou outro indexador que venha substituí-lo.
 
 **Parágrafo único** - Os julgadores de Primeira Instância, deverão comprovar o julgamento de, pelo menos, 10 (dez) processos mensais para fazerem jus à gratificação mensal.
 
@@ -199,9 +199,9 @@ I - sido autuantes nos processos;
 
 111 - interesse econômico ou financeiro, direto ou indireto;
 
-IV - parentes, consangüíneos ou afins, até o terceiro grau, interessa- do no litígio.
+IV - parentes, consangüíneos ou afins, até o terceiro grau, interessado no litígio.
 
-**§ 20** - O impedimento deverá ser declarado pelo julgador ou pelo Procurador, podendo também ser argüido. por qualquer interessado, cabendo à Câ- mara, neste caso, decidir sobre a procedência da argüição.
+**§ 20** - O impedimento deverá ser declarado pelo julgador ou pelo Procurador, podendo também ser argüido. por qualquer interessado, cabendo à Câmara, neste caso, decidir sobre a procedência da argüição.
 
 **Art. 21** - No prazo de 30 (trinta) dias, a cq regulamentação desta Lei, a Secretaria de Estado de Finanças deverá fom~~utura para que o
 
@@ -209,11 +209,11 @@ IV - parentes, consangüíneos ou afins, até o terceiro grau, interessa- do no 
 
 GOVERNO DO ESTÀDO DE RONDÔNIA
 
-Tribunal possa atender a demanda de Processos Administrativos Tributários e expe- dir os atos necessários para o seu regular funcionamento.
+Tribunal possa atender a demanda de Processos Administrativos Tributários e expedir os atos necessários para o seu regular funcionamento.
 
-**Art. 22** - A organização e o funcionamento do Tribunal serão regu- lamentados em Regimento Interno aprovado por Decreto do Poder Executivo.
+**Art. 22** - A organização e o funcionamento do Tribunal serão regulamentados em Regimento Interno aprovado por Decreto do Poder Executivo.
 
-**Art. 23** - Esta Lei entra em vigor na data de sua publicação, retroa- gindo seus efeitos a 10 de fevereiro de 2000.
+**Art. 23** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 10 de fevereiro de 2000.
 
 **Art. 24** - Revogam-se as disposições em contrário.
 
@@ -235,7 +235,7 @@ ASSEMBLÉIA LEGISLATIVA
 
 LEI N° 912, DE 12 DE JULHO DE 2000.
 
-Parte vetada pelo Governador do Estado e mantida ao texto pela Assembléia Legislativa, do Projeto transformado na Lei n? 912, de 12 de julho de 2000, que "Dispõe sobre a estrutura administrativa do Tribunal Adnúnistrativo de Tributos Esta- duais - TATE", na parte referente ao ineiso n do artigo 13:
+Parte vetada pelo Governador do Estado e mantida ao texto pela Assembléia Legislativa, do Projeto transformado na Lei n? 912, de 12 de julho de 2000, que "Dispõe sobre a estrutura administrativa do Tribunal Adnúnistrativo de Tributos Estaduais - TATE", na parte referente ao ineiso n do artigo 13:
 
 A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Silvernani Santos, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte parte da Lei n° 912, de 12 de julho de 2000.
 

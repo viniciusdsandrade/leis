@@ -818,7 +818,7 @@ b) os empréstimos têm o prazo mínimo de 60 (sessenta) dia, e máximo de 5 (ci
 
 a (Res. 18-XXIX; Res. 1.113-I)
 
-c) os prazo, de carência e amortização devem ser compatíveis com a capacidade de pagamento da empresa mutuaria, apurada mediante análise de sua situação econômico- financeira;(Res. 18-XXX) (\*)
+c) os prazo, de carência e amortização devem ser compatíveis com a capacidade de pagamento da empresa mutuaria, apurada mediante análise de sua situação econômico-financeira;(Res. 18-XXX) (\*)
 
 d) os empréstimos são garantidos por direitos reais de garantia, reserva de domínio, alienação fiduciária ou outras garantias a juízo do Banco Central, ressalvado o contido em 18-7-2-10. (Res. 18-XXXI)
 
@@ -1454,7 +1454,7 @@ e) empresa. transportadoras ou encarregadas de serviços de comunicação, (Circ
 
 f) empresas de notório interesse econômico ou público, criadas pelos governos federal, estadual ou municipal, (Circ. 126-I-f)
 
-g) empresas de segures (uma única) em funcionamento ou que venham a instalar- se no País; (Circ. 126-I-g)
+g) empresas de segures (uma única) em funcionamento ou que venham a instalar-se no País; (Circ. 126-I-g)
 
 h) armazéns gerais e silos; (Circ. 126-I-h)
 

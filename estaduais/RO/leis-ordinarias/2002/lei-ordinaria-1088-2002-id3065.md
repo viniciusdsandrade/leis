@@ -21,7 +21,7 @@ LEI N° 1088 , DE 10 DE 2002. DE JULHO Autoriza o Poder Executivo a alienar, atr
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica o Poder Executivo autorizado a alienar, através de doação, em favor do município de Ouro Preto do Oeste, o imóvel urbano cadastrado no patrimônio imobiliário do Estado sob o n° 788, loca- lizado naquele município.
+**Art. 1°** Fica o Poder Executivo autorizado a alienar, através de doação, em favor do município de Ouro Preto do Oeste, o imóvel urbano cadastrado no patrimônio imobiliário do Estado sob o n° 788, localizado naquele município.
 
 **§ 1º** O imóvel de que trata a presente Lei localiza-se na av. Sílvio Gonçalves de Farias, Setor 02, quadra 95, lote 200, com área de 3.896,79 m2 (três mil oitocentos e noventa e seis metros quadrados e setenta e nove centimetros).
 

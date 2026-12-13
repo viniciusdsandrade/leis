@@ -21,6 +21,6 @@ LEI N.1.150, de 3 de março de 19 55 , Autoriza o Frecutivo a abrir o credito ar
 
 O Governador do Estado da Paraíba, Paço sabor que o Poder Lerislativo decreta e eu sanciono a seruinte Tei:
 
-**Art. 1°** - Fica o Brecrtivo autorizado a alrir o crédito especial de hun milhão de crericos ( 1.000.000,00) , con vicância de dois exercícios, destinado a auriliar a constru- ção Aos Casas do Esturante da Paraíba e de Campina Grande, sendo quinhentos mil conzeiros ( 500.000,00), para cada u a. dri. 22 - Revoram-se as disposições en con - trario. Polício do loreno do Estado da Paraíha, em João Persos, 3 de itarço de 1955, 678 da Proclanação da Repúbli- ca • рентоізватаня
+**Art. 1°** - Fica o Brecrtivo autorizado a alrir o crédito especial de hun milhão de crericos ( 1.000.000,00) , con vicância de dois exercícios, destinado a auriliar a construção Aos Casas do Esturante da Paraíba e de Campina Grande, sendo quinhentos mil conzeiros ( 500.000,00), para cada u a. dri. 22 - Revoram-se as disposições en con - trario. Polício do loreno do Estado da Paraíha, em João Persos, 3 de itarço de 1955, 678 da Proclanação da República • рентоізватаня
 
 ....... .....

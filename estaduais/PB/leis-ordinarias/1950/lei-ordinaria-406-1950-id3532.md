@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA SEGRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P. B.
 
-LEI N° 406 DE 3 DE JANEIRO DE 1950. Isenta do pagamento de transmissao causa-mortis o espolio deixado p e l o Professor Genesio de An- drade.
+LEI N° 406 DE 3 DE JANEIRO DE 1950. Isenta do pagamento de transmissao causa-mortis o espolio deixado p e l o Professor Genesio de Andrade.
 
-O Presidente da Assembléia Legislativa faz saber que o Poder Legislativo do Estado decreta e promulga a seguintelei: Artigo 18 - Fica isento do pagamento do imposto de transmissão causa-nortis o espólio deixado pelo Professor Gené sio de Andrade, inclusive Juros de mora. Artigo 28 - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraí- ba, em 3 de Janeiro de 1950. João Fumand, de hina PRESIDENTE 18 SEOHEJAATO 20 SECRETÁRIO (Publicado no DIÁRIO OFICIAL de 4 de Janeiro de 1950)
+O Presidente da Assembléia Legislativa faz saber que o Poder Legislativo do Estado decreta e promulga a seguintelei: Artigo 18 - Fica isento do pagamento do imposto de transmissão causa-nortis o espólio deixado pelo Professor Gené sio de Andrade, inclusive Juros de mora. Artigo 28 - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 3 de Janeiro de 1950. João Fumand, de hina PRESIDENTE 18 SEOHEJAATO 20 SECRETÁRIO (Publicado no DIÁRIO OFICIAL de 4 de Janeiro de 1950)

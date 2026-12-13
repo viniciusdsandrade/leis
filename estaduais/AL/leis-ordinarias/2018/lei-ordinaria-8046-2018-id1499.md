@@ -43,6 +43,6 @@ c) Possuir veículo destinado exclusivamente ao serviço de taxi, contendo pintu
 
 **Art. 7º** O serviço de taxi intermunicipal será fiscalizado exclusivamente pelos órgãos de trânsito.
 
-**Art. 8º** Revogam- se as disposições em contrário.
+**Art. 8º** Revogam-se as disposições em contrário.
 
 **Art. 9°** Esta lei entra em vigor na data de sua publicação. GABINETE DA PRESIDÊNCIA DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 06 de novembro de 2018. caso Dep. LÚIZ DANTAS Presidente PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 06 de novembro de 2018. IGOR DMITRIDE SENA BITAR Diretor Geral

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 59
 
-LEI N. 2.183 de 29 de Outubro Abre credito oppecial para pagamento do juros de a- pólices da Divida Publica do Pstado •
+LEI N. 2.183 de 29 de Outubro Abre credito oppecial para pagamento do juros de apólices da Divida Publica do Pstado •
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo tecreta e eu sanciono seguinte Lei: Art. le - Fica aberto pela Secretaria das Finançao, o crédito especial de ( 150.000,00 (conto e cinquenta mil cruzei ros), destinado ao pagamento dos juros de exercicios anteriores die apólicos da Dívida Pública do Intado de Pareíba, enitidas de acôrão con autorização constante da Lei nº 43, do 24 de Hovembro ce 1947•
 

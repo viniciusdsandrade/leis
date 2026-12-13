@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.ourofino.mg.leg.br/norma/1"
 fonte_texto: "https://sapl.ourofino.mg.leg.br/media/sapl/public/normajuridica/1990/1/lom_com_emenda_001_e_002_de_2015_1.pdf"
 sha256_fonte: "05eb86774c27691c3c811cd4ab846f5e9492d85855cca87e2332bda51fe7f7c1"
-sha256_texto: "06d5dfdd140dc921ea434cc6ba5377d60da3f867be074379356f983b92702fe4"
+sha256_texto: "d6efdaeb0b5afb37b4682a652e3d5c32b726d0a2bc84d0098ac1811dd5c6ba39"
 baixado_em: "2026-10-15"
 ---
 
@@ -487,7 +487,7 @@ XXIII – conceder licença para:
 
 a) localização, instalação e funcionamento de estabelecimentos comerciais e de serviços;
 
-b) afixação de cartazes, letreiros, anúncios, faixas, emblemas e utilização de alto- falantes para fins de publicidade e propaganda;
+b) afixação de cartazes, letreiros, anúncios, faixas, emblemas e utilização de alto-falantes para fins de publicidade e propaganda;
 
 c) realização de jogos, espetáculos e divertimentos públicos, observadas as prescrições legais;
 
@@ -1153,7 +1153,7 @@ DO PREFEITO MUNICIPAL
 
 **§ 3º** - O Prefeito e o Vice-Prefeito deverão desincompatibilizar-se no ato da posse e, nessa oportunidade e ao término do mandato, farão declaração pública de seus bens, em cartório de título e documentos, sob pena de responsabilidade e de impedimento para o exercício futuro de qualquer outro cargo no Município.
 
-§. 4º - O Vice-Prefeito, além de outras atribuições que lhe forem conferidas pela legislação local, auxiliará o Prefeito sempre que por ele convocado para missões especiais, substitui- lo-á nos casos de licença e o sucederá no caso de vacância do cargo.
+§. 4º - O Vice-Prefeito, além de outras atribuições que lhe forem conferidas pela legislação local, auxiliará o Prefeito sempre que por ele convocado para missões especiais, substitui-lo-á nos casos de licença e o sucederá no caso de vacância do cargo.
 
 **Art. 65** - No caso de impedimento do Prefeito e do Vice-Prefeito ou na vacância dos respectivos cargos, será chamado o Presidente da Câmara
 
@@ -1351,7 +1351,7 @@ X – proceder de modo incompatível com a dignidade e decoro do cargo.
 
 **§ 5º** - A Comissão, no prazo de dez dias, emitirá parecer que será submetido ao Plenário, opinando pelo prosseguimento ou arquivamento da denúncia, podendo proceder às diligências que julgar necessárias.
 
-**§ 6º** - Aprovado o parecer favorável ao prosseguimento do processo, o Presidente determinará, desde logo, a abertura da instrução, citando o denunciado, com a remessa de cópia da denúncia , dos documentos que a instruem e do parecer da comissão, informando- lhe o prazo de vinte dias para o oferecimento da contestação e indicação dos meios de prova com que pretenda demonstrar a verdade do alegado.
+**§ 6º** - Aprovado o parecer favorável ao prosseguimento do processo, o Presidente determinará, desde logo, a abertura da instrução, citando o denunciado, com a remessa de cópia da denúncia , dos documentos que a instruem e do parecer da comissão, informando-lhe o prazo de vinte dias para o oferecimento da contestação e indicação dos meios de prova com que pretenda demonstrar a verdade do alegado.
 
 **§ 7º** - Findo o prazo estipulado no parágrafo anterior, com ou sem contestação, a comissão processante determinará as diligências requeridas ou que julgar convenientes, e realizará as audiências necessárias para a tomada do depoimento das testemunhas de ambas as partes, podendo ouvir o denunciante e o denunciado, que poderá assistir pessoalmente ou por seu procurados a todas as reuniões e diligências da comissão, interrogando e contraditando as testemunhas e requerendo a reinquirição ou acareação das mesmas.
 
@@ -2367,7 +2367,7 @@ II – estimular e assistir, tecnicamente, projetos comunitários e associativos
 
 III – urbanizar, regularizar e titular as áreas ocupadas por população de baixa renda, passíveis de urbanização.
 
-**§ 2º** - Na promoção de seus programas de habitação popular, o Município deverá articular- se com os órgãos estaduais, regionais e federais competentes e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas e compatíveis com a capacidade econômica da população.
+**§ 2º** - Na promoção de seus programas de habitação popular, o Município deverá articular-se com os órgãos estaduais, regionais e federais competentes e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas e compatíveis com a capacidade econômica da população.
 
 **Art. 213** – O Município, em consonância com a sua política urbana e segundo o disposto no seu plano diretor, deverá promover programas de saneamento básico destinados a melhorar as condições sanitárias e ambientais das áreas urbanas e os níveis de saúde da população.
 

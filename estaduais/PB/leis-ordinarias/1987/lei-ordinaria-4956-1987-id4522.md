@@ -21,7 +21,7 @@ LEI N.° 4.956 , de 21 de agosto de 1987 Altera dispositivos da Lei nº3.909, de
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os dispositivos da Lei n° 3.909, de 14 de ju - lho de 1977, adiante mencionados, passam a vigorar com a seguinte reda- ção : "Art. 75.
+**Art. 19** - Os dispositivos da Lei n° 3.909, de 14 de ju - lho de 1977, adiante mencionados, passam a vigorar com a seguinte redação : "Art. 75.
 
 **§ 18** ............... c)
 
@@ -37,8 +37,8 @@ PUA CO HO D. OFICIAL DESTA DATA 48 / 1587 m 221. SECRETARIA DO GOVERNO
 
 30 (trinta) anos de serviço;
 
-b) o Oficial Intermediário, 6 (seis) anos de permanên- cia no posto, quando este for o último da hierarquia do seu Quadro, ou 30 (trinta) anos de serviço".
+b) o Oficial Intermediário, 6 (seis) anos de permanência no posto, quando este for o último da hierarquia do seu Quadro, ou 30 (trinta) anos de serviço".
 
 **Art. 29** - Decorrendo abertura de vagas nos diferentes postos, a partir da aplicação da presente Lei, as mesmas poderão ser preenchidas na data de promoção imediatamente subsequente. "Art. 39 - O Policial Militar que conte 30 (trinta) ou mais anos de efetivo serviço, na data da publicação desta Lei, e que esteja no exercício de cargo comissionado ou função gratificada ou os tenha exercido, terá direito de incorporar aos proventos da inativi - dade o valor da gratificação de representação atribuida ao nível ou símbolo do cargo ou função exercidos".
 
-**Art. 49** - Esta Lei entra em vigor na data de sua pu- blicação, revogadas as disposições em contrario. PALáCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 21 de agosto de 1987; 999 da Proclamação da República. Jann! TARCÍSIO DE MIRANDA BURITY Governador MARDEN ALVES DA COSTA Comandante Geral da Polícia Militar LUCIANO MARIZ MAIA Secretario do Governo
+**Art. 49** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrario. PALáCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 21 de agosto de 1987; 999 da Proclamação da República. Jann! TARCÍSIO DE MIRANDA BURITY Governador MARDEN ALVES DA COSTA Comandante Geral da Polícia Militar LUCIANO MARIZ MAIA Secretario do Governo

@@ -307,7 +307,7 @@ Categoria “B” - quinze por cento.
 
 **2.** a duas vezes o valor do soldo do posto ou graduação, quando possuir dependentes expressamente declarados.
 
-**Art. 45.** Não terá direito de ajuda de austo o policial- militar:
+**Art. 45.** Não terá direito de ajuda de austo o policial-militar:
 
 **1.** movimentado por interesse próprio ou em operações de manutenção da ordem pública; e
 

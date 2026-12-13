@@ -23,10 +23,10 @@ seus filhos menores.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de Cr$ 13.000 (treze mil cruzeiros), a D. Maria Nóbrega Montenegro e aos filhos menores Romildo Coêlho Montenegro, Roberto Coelho Montenegro, Humberto Coelho Montenegro e Francisco Peregrino de Albuquer- que Montenegro Neto, viúva e filhos do ex-servidor público estadual, João Nó - brega Montenegro.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de Cr$ 13.000 (treze mil cruzeiros), a D. Maria Nóbrega Montenegro e aos filhos menores Romildo Coêlho Montenegro, Roberto Coelho Montenegro, Humberto Coelho Montenegro e Francisco Peregrino de Albuquerque Montenegro Neto, viúva e filhos do ex-servidor público estadual, João Nó - brega Montenegro.
 
-**Art. 2º** - É Igualmente o Chefe do Poder Executivo autori- zado a abrir o crédito especial necessário ao cumprimento da presente Lei.
+**Art. 2º** - É Igualmente o Chefe do Poder Executivo autorizado a abrir o crédito especial necessário ao cumprimento da presente Lei.
 
-**Art. 3º** - Esta Lei entrará em vigor a partir de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado de Paraíba, em João Passos, 4 de Junho de 1865; ano 779 da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado de Paraíba, em João Passos, 4 de Junho de 1865; ano 779 da Proclamação da República.
 
 18: 6 : 65 Const.

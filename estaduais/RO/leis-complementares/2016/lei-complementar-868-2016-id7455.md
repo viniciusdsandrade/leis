@@ -165,7 +165,7 @@ IV - 21% (vinte e um por cento) em se tratando de título, de diploma ou de cert
 
 V - 25% (vinte e cinco por cento) em se tratando de título, de diploma ou de certificado de conclusão de curso de pós-graduação em sentido estrito, doutorado, relacionado à área de atuação do servidor.
 
-**§ 3º.** Para fins de concessão dos percentuais estabelecidos nos incisos II a V, do § anterior, considerar- se-á apenas um diploma ou certificado.
+**§ 3º.** Para fins de concessão dos percentuais estabelecidos nos incisos II a V, do § anterior, considerar-se-á apenas um diploma ou certificado.
 
 **§ 4º.** Em nenhuma hipótese o servidor perceberá cumulativamente os coeficientes previstos nos incisos Il a V, deste artigo, sendo que perceberá o percentual referente à maior qualificação que tiver obtido.
 

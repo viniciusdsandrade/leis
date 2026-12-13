@@ -21,7 +21,7 @@ LEI N. 996, de 17 de dezembro de 19 53 Cria o distrito de Campo Gran de, no muni
 
 O Governador do Estado da Paralba; Faço saber que o Poder Lerislativo decreta e eu sanciono a presente lei:
 
-**Art. 18** - Fica criado no nunicípio e Comarca de Itabaiana, o distrito de Campo Grande, com os limites coinci- dentes com os discriminados na Lei 'unicipal n° 122, de 10 de no vembro de 1952.
+**Art. 18** - Fica criado no nunicípio e Comarca de Itabaiana, o distrito de Campo Grande, com os limites coincidentes com os discriminados na Lei 'unicipal n° 122, de 10 de no vembro de 1952.
 
 **Art. 20** - Fica o Poder Executivo autorizado au torizado a dar execução a lei nº 940, de 22 de outubro de 1953, que cria o Cartório Distrital e Sub-Conissariado de Polícia, do nesmo distrito.
 

@@ -43,7 +43,7 @@ VII - Unidade de Assistência Religiosa.
 
 Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
 
-Art. 5Q - Revogam-se as disposições em con- trário.
+Art. 5Q - Revogam-se as disposições em contrário.
 
 ASSEMBLÉIA LEGISlWiVA, 08 de abril de 1994.
 

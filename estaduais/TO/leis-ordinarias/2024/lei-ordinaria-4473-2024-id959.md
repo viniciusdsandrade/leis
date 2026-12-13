@@ -51,7 +51,7 @@ III - realizar campanhas de sensibilização em relação à fome e à necessida
 
 **§1º** As agências públicas implicadas nas áreas de saúde e de assistência social deverão cuidar para que os dados e informações produzidos no âmbito de suas respectivas atribuições sejam encaminhadas ao Observatório Estadual de Combate à Fome.
 
-**§ 2º** O conhecimento produzido pelo Observatório Estadual de Combate à Fome destina- se:
+**§ 2º** O conhecimento produzido pelo Observatório Estadual de Combate à Fome destina-se:
 
 I - ao assessoramento do nível estratégico do poder público;
 

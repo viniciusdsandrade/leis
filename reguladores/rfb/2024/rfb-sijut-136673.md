@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136673
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136673/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136673"
-sha256_texto: "b84687ca02af273d1ca1233b83a2bf656f9dbe881741c3182b971fb8d90516c5"
+sha256_texto: "27f2c812d58e500d7e0bd2023dc8e16a33945544c3095537e5740601dee67f3a"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 22, de 14 de março de 2024
@@ -138,7 +138,7 @@ II - da Contribuição para o PIS/Pasep-Importação e da Cofins-Importação qu
 
 2014)
 
-**Art. 4º** No caso de venda ou importação de serviços destinados a obras de infra- estrutura para incorporação ao ativo imobilizado, fica suspensa a exigência:
+**Art. 4º** No caso de venda ou importação de serviços destinados a obras de infra-estrutura para incorporação ao ativo imobilizado, fica suspensa a exigência:
 
 I - da Contribuição para o PIS/Pasep e da Cofins incidentes sobre a prestação de serviços efetuada por pessoa jurídica estabelecida no País quando os referidos serviços forem prestados à pessoa jurídica beneficiária do Reidi; ou
 

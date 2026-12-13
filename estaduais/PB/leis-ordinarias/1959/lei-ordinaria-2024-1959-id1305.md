@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAIBA LEl Nº2.024 de 3 de Abri1 de 1959 Abre o crédito especial de 0$ 105.000,00, para os fins que espe- cifica.
+GOVERNO DA PARAIBA LEl Nº2.024 de 3 de Abri1 de 1959 Abre o crédito especial de 0$ 105.000,00, para os fins que especifica.
 
 O Governador do Estado da Parafba: Faço saber que o Poder Legislativo decreta e eu sanciono a se guinte Lei:
 

@@ -48,4 +48,4 @@ Clube de Paris
 
 OBSERVACOES 1/Registra os fechamentos simultaneos de compra e de venda de moeda estrangeira , sem expedicao de ordem de pagamento do ou para o exterior, relativos a conversoes de creditos externos amparados em ROF/RDE. Deve ser observada a correta utilizacao da natureza-fato correspondente ao tipo de credito empregado e ao tipo de conversao realizada, vinculando-se a cada contrato de cambio tipo 4 ou 2, conforme a situacao, um contrato de cambio tipo 3. (NR)
 
-Obs.: retransmissao por ter saido com incorrecao no codigo 12 - Ven- cimentos 1986 Fase II.
+Obs.: retransmissao por ter saido com incorrecao no codigo 12 - Vencimentos 1986 Fase II.

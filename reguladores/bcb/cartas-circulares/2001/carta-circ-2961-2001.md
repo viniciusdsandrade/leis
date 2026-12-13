@@ -20,15 +20,15 @@ CARTA-CIRCULAR N. 002961
 
 Efetua ajustes nos anexos a Carta-Circular n. 2.959, de 2001.
 
-Tendo em vista o disposto na Circular n. 2.990, de 28 de ju- nho de 2000, e com base no item 4 da Circular n. 1.540, de 6 de outu- bro de 1989, comunicamos que devem ser efetuados os seguintes ajustes nos anexos a Carta-Circular n. 2.959, de 15 de marco de 2001:
+Tendo em vista o disposto na Circular n. 2.990, de 28 de junho de 2000, e com base no item 4 da Circular n. 1.540, de 6 de outubro de 1989, comunicamos que devem ser efetuados os seguintes ajustes nos anexos a Carta-Circular n. 2.959, de 15 de marco de 2001:
 
-I - incluir, no quadro 7006 - Balanco Patrimonial - Consoli- dado Societario, do Anexo I, a linha:
+I - incluir, no quadro 7006 - Balanco Patrimonial - Consolidado Societario, do Anexo I, a linha:
 
 40.9.0.00.00.00 PARTICIPACAO MINORITARIA NAS CONTROLADAS; II - incluir, no quadro 7007 - Demonstracao do Resultado - Consolidado Societario, do Anexo I, a linha:
 
 40.0.0.00.00.00 PARTICIPACAO MINORITARIA NAS CONTROLADAS;
 
-III - alterar, nos quadros 7002 - Balanco Patrimonial e 7006 - Balanco Patrimonial - Consolidado Societario, do Anexo I, os codi- gos:
+III - alterar, nos quadros 7002 - Balanco Patrimonial e 7006 - Balanco Patrimonial - Consolidado Societario, do Anexo I, os codigos:
 
 10.2.4.10.10.00 Creditos Vinculados para 10.2.4.20.00.00 Creditos Vinculados
 
@@ -38,7 +38,7 @@ III - alterar, nos quadros 7002 - Balanco Patrimonial e 7006 - Balanco Patrimoni
 
 10.2.4.20.30.00 SFH - Sistema Financeiro da Habitacao para 10.2.4.20.40.00 SFH - Sistema Financeiro da Habitacao;
 
-IV - alterar, no quadro 7010 - Balanco Patrimonial - Conglo- merado Financeiro, do Anexo I, os codigos:
+IV - alterar, no quadro 7010 - Balanco Patrimonial - Conglomerado Financeiro, do Anexo I, os codigos:
 
 10.1.4.10.10.00 Creditos Vinculados para 10.1.4.20.00.00 Creditos Vinculados 10.1.4.20.00.00 Depositos no Banco Central para 10.1.4.20.10.00 Depositos no Banco Central
 
@@ -48,9 +48,9 @@ IV - alterar, no quadro 7010 - Balanco Patrimonial - Conglo- merado Financeiro, 
 
 10.1.4.20.30.00 SFH - Sistema Financeiro da Habitacao para 10.1.4.20.40.00 SFH - Sistema Financeiro da Habitacao;
 
-V - excluir, do quadro 7034 - Provisoes, do Anexo I, a li- nha: 00.0.0.01.01.00 Titulos e Valores Mobiliarios;
+V - excluir, do quadro 7034 - Provisoes, do Anexo I, a linha: 00.0.0.01.01.00 Titulos e Valores Mobiliarios;
 
-VI - alterar, no quadro 7034 - Provisoes, do Anexo I, a li- nha:
+VI - alterar, no quadro 7034 - Provisoes, do Anexo I, a linha:
 
 00.0.0.01.05.00 Outros para 00.0.0.01.05.00 Outros Titulos e Valores Mobiliarios;
 
@@ -58,7 +58,7 @@ VII - substituir, no Anexo II, a segunda e a quarta instru- coes referentes ao q
 
 VIII - acrescentar, nas excecoes do item 3.1.4.d, do Anexo II, o campo Lucro por Acao (quadros 7003, 7007 e 7011), cujos ultimos 15 digitos serao considerados decimais.
 
-2. Esta Carta-Circular entra em vigor na data de sua publica- cao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 12 de abril de 2001.
 

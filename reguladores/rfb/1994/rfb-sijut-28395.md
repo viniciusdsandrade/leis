@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/28395/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28395/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "28395"
-sha256_texto: "97c331e885a9c28ebbd4f43d41d2bc79051d1dcd61cd61052ae429260c02ee17"
+sha256_texto: "5faec7bbf2c564c719f07a727cc0dd2b86dc9db5509c2856d2633ed2d43dd38a"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 511, de 29 de setembro de 1994
@@ -25,7 +25,7 @@ O MINISTRO DE ESTADO DA FAZENDA, no uso da atribuição que lhe ê conferida pel
 
 **Art. 1º** Ficam alteradas, para 0% (zero por cento), as alíquotas "ad valorem" do imposto de importação incidentes sobre os seguintes produtos:
 
-CÓDIGO DA TAB MERCADORIA 8445.90.0100 "Ex" 001 - Máquina para confecção de amostras de urdume, com tambor cilíndrico enrolador, com CLP, sem gaiola de fios. 8451.50.0000 "Ex" 001 - Máquina enroladora de fitas de te- cido e cintas rígidas e/ou elásticas, com dis- positivo de enrolamento de cartões planos e de carretêis, prê-ajustamento e parada automá- tica. 8452.29.0200 "Ex" 001 - Máquina de costura industrial para costurar passante de calça, com ciclo automá- tico. CÓDIGO DA TAB MERCADORIA 8445.90.0100 "Ex" 001 - Máquina para confecção de amostras de urdume, com tambor cilíndrico enrolador, com CLP, sem gaiola de fios. 8451.50.0000 "Ex" 001 - Máquina enroladora de fitas de te- cido e cintas rígidas e/ou elásticas, com dis- positivo de enrolamento de cartões planos e de carretêis, prê-ajustamento e parada automá- tica. 8452.29.0200 "Ex" 001 - Máquina de costura industrial para costurar passante de calça, com ciclo automá- tico.
+CÓDIGO DA TAB MERCADORIA 8445.90.0100 "Ex" 001 - Máquina para confecção de amostras de urdume, com tambor cilíndrico enrolador, com CLP, sem gaiola de fios. 8451.50.0000 "Ex" 001 - Máquina enroladora de fitas de tecido e cintas rígidas e/ou elásticas, com dispositivo de enrolamento de cartões planos e de carretêis, prê-ajustamento e parada automática. 8452.29.0200 "Ex" 001 - Máquina de costura industrial para costurar passante de calça, com ciclo automático. CÓDIGO DA TAB MERCADORIA 8445.90.0100 "Ex" 001 - Máquina para confecção de amostras de urdume, com tambor cilíndrico enrolador, com CLP, sem gaiola de fios. 8451.50.0000 "Ex" 001 - Máquina enroladora de fitas de tecido e cintas rígidas e/ou elásticas, com dispositivo de enrolamento de cartões planos e de carretêis, prê-ajustamento e parada automática. 8452.29.0200 "Ex" 001 - Máquina de costura industrial para costurar passante de calça, com ciclo automático.
 
 **Art. 2º** Esta Portaria entra em vigor na data da sua publicação no Diário Oficial da União e terá vigência até 31 de dezembro de 1994, podendo ser revogada, a qualquer momento, se assim o recomendar o interesse nacional.
 

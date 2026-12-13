@@ -31,7 +31,7 @@ III – leitos ou unidades de internação psiquiátrica em hospitais públicos 
 
 **Art. 3.º** O caput e o § 1.º do art. 9.º, da Lei n. 3.177, de 11 de outubro de 2007, passam a vigorar com a seguinte redação: “Art. 9.º A restrição terapêutica ao portador de dano e sofrimento psíquico será utilizada como recurso terapêutico, pautado por procedimento de consenso da comunidade de profissionais da área após o esgotamento de todas as outras formas e possibilidades prévias e deverá objetivar a mais breve recuperação, suficiente para determinar a imediata ressocialização do cidadão em sofrimento psíquico, realizando-se sob regime institucional. (NR)
 
-**§ 1.º** A internação psiquiátrica, nos termos deste artigo, deverá ter encaminhamento dos serviços de emergências psiquiátricas dos prontos- socorros gerais, de outros serviços de referência de saúde mental, e ocorrer preferencialmente em leitos de saúde mental em hospitais gerais, oferecendo- se aos cidadãos com sofrimento psíquico a salvaguarda de transporte adequado. (NR)
+**§ 1.º** A internação psiquiátrica, nos termos deste artigo, deverá ter encaminhamento dos serviços de emergências psiquiátricas dos prontos-socorros gerais, de outros serviços de referência de saúde mental, e ocorrer preferencialmente em leitos de saúde mental em hospitais gerais, oferecendo-se aos cidadãos com sofrimento psíquico a salvaguarda de transporte adequado. (NR)
 
 **§ 2.º** .............................................................................................................. ”
 

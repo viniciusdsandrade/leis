@@ -165,7 +165,7 @@ DA PRESIDÊNCIA, DAS VICE-PRESIDÊNCIAS E DAS SECRETARIAS DA MESA DIRETORA
 
 DOS GABINETES PARLAMENTARES
 
-**Art. 11.** Aos Gabinetes Parlamentares compete exercer atividades de natureza político- administrativa próprias, cuidando da organização dos trabalhos, do expediente e das audiências, da participação nas Sessões da Assembleia Legislativa e de suas Comissões, bem assim da representação política dos Deputados, além de desenvolver todas as tarefas que lhes sejam atribuídas e que não exorbitem dos limites de sua atividade fim.
+**Art. 11.** Aos Gabinetes Parlamentares compete exercer atividades de natureza político-administrativa próprias, cuidando da organização dos trabalhos, do expediente e das audiências, da participação nas Sessões da Assembleia Legislativa e de suas Comissões, bem assim da representação política dos Deputados, além de desenvolver todas as tarefas que lhes sejam atribuídas e que não exorbitem dos limites de sua atividade fim.
 
 ##### Seção III
 

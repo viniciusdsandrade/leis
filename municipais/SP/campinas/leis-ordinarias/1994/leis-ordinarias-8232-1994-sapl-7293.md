@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/7293"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1994/7293/7293_texto_integral.pdf"
 sha256_fonte: "e86c57ccc27f9d4540f0589d43ecd6f9e54c54712d6839fe7847c7576c3f0618"
-sha256_texto: "840f87f1c34a56f412c69763feb2d66ba77e697fadb62680a3a45b187d93467f"
+sha256_texto: "71007eea9a267600984c074c587e79cda551b431eadfffaf3ca917f6ca5d2546"
 baixado_em: "2026-10-30"
 ---
 
@@ -85,7 +85,7 @@ III - o trecho rebaixado não poderá exceder a 4,0 m (quatro metros) no caso de
 
 IV - no caso de acesso direto a vagas, o trecho rebaixado não poderá ser superior a 8,0 m (oito metros) devendo haver um mínimo de 5,0 m (cinco metros) de trecho de guia elevada, protegido por vedação física no imóvel, entre cada trecho rebaixado. A vedação física pode ser feita por muro, floreira de alvenaria ou gradil fixo. (Ver Deliberação n° 05, de 13/06/2000 - Seplama)
 
-**Artigo 10** - Os imóveis já em funcionamento na data da promulgação desta lei, comprovado através do respectivo alvará, terão prazo de 90 (noventa) dias para atender as condições do artigo 9º, quando notificado pela Prefeitura, salvo quando a área a ser acessada situar- se em pavimento diferente daquele em que se faz o acesso.
+**Artigo 10** - Os imóveis já em funcionamento na data da promulgação desta lei, comprovado através do respectivo alvará, terão prazo de 90 (noventa) dias para atender as condições do artigo 9º, quando notificado pela Prefeitura, salvo quando a área a ser acessada situar-se em pavimento diferente daquele em que se faz o acesso.
 
 **Artigo 11** - A modificação do rebaixamento de guias, que deixe de atender ao artigo 9º após a obtenção do alvará de funcionamento ou do habite-se, ou que não atenda o prazo estipulado no artigo 10, acarretará aplicação de multa de 10 (dez) UFMC (Unidade Fiscal do Município de Campinas) por metro linear que esteja em situação irregular e prazo de 30 (trinta) dias para regularização a partir da notificação pela Prefeitura Municipal de Campinas.
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica o Poder Executivo autorizado a doar a ASSOCIAÇÃO DOS SERVIDORES CIVIS DO BRASIL (ASCB), para construção de sua Séde Social, um terreno de 1 (um) hectare pertencente ao Estado, a ser desmembrado da propriedade 'FAZENDA MAN- GABEIRAiỊại situado no Município de João Pessoa.
 
-**Art. 2°** - Caso não seja utilizado para o fim indicado no Art. 1°, dentro do prazo de 2 (dois) anos, contados a partir da data da assinatura da escri- tura de doação, o imóvel de que trata Lei reverterá ao patrimônio do Estado.
+**Art. 2°** - Caso não seja utilizado para o fim indicado no Art. 1°, dentro do prazo de 2 (dois) anos, contados a partir da data da assinatura da escritura de doação, o imóvel de que trata Lei reverterá ao patrimônio do Estado.
 
 **Art. 3°** - A Procuradoria Geral do Estado e a Diretoria Adjunta do Patrimonio e Material, órgão da Secretaria da Administração, promoverão a elaboração dos atos necessários à efetivação da doação ora prevista.
 

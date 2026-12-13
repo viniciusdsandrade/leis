@@ -17,13 +17,13 @@ li GOVERNO DA PAR AÍB A
 
 LEI N. 0 5.85 6 , de 07 de jane iro de 1934
 
-Reco nhec e de Util idad e Púb lica o Grêm io Estu dan til da Esc ola Pro- fess or Pedr o Aug usto Port o Ca- minh a - GEPAC, e dá outr as pro- vidê ncia s.
+Reco nhec e de Util idad e Púb lica o Grêm io Estu dan til da Esc ola Pro- fess or Pedr o Aug usto Port o Ca- minh a - GEPAC, e dá outr as providê ncia s.
 
 O GOVEI<NADOR DO EST ADO DA PAR AÍB A: Faço sabe r que o Pode r Legislativo decreta e eu sanc10no a seguinte Lei:
 
 Art. lQ - Fica reco nhe cida de util idad e púb lica o G~MIO ESTUDANTIL DA ESCOLA PROF ESSOR PEDRO AUGUSTO PORTO CAMINHA - GEPAC, com sede e foro na cida de de João Pess oa, Esta do da Para i ba.
 
-Art. 2Q - Esta Lei entr a em vigo r na data de sua pu- blic ação .
+Art. 2Q - Esta Lei entr a em vigo r na data de sua public ação .
 
 Art. JQ - Revo gam -se as disp osiç ões em con trár io.
 

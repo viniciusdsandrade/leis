@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DA PARAIBA
 
-LEI N. 102 de 25 de AGOSTO de 1948 abre crédito para cong trução de um prédio na cida- de de Souza.
+LEI N. 102 de 25 de AGOSTO de 1948 abre crédito para cong trução de um prédio na cidade de Souza.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

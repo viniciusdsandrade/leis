@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/14510"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1974/14510/14510_texto_integral.pdf"
 sha256_fonte: "12a1423c478a0a84269675d0584851d7abb17dff6ff19afb9b6cbaedf4166253"
-sha256_texto: "cb250ff3eecb10eafd2cb82c86eb19585436e29b7ab2f78e19018f3780f62c03"
+sha256_texto: "a46e64183613c29c8bdc8cc7d1abc10f7f7bc0dc65b91bc56aad08af754914de"
 baixado_em: "2026-10-30"
 ---
 
@@ -85,7 +85,7 @@ X) movimentar o pessoal da autarquia dentro dos vários setores; XI) aplicar pen
 
 **Artigo 9º** - O Presidente da Setec será substituído nas faltas e nos impedimentos por um dos Diretores, designado pelo Prefeito Municipal.
 
-**Artigo 10** – O Presidente da Setec será nomeado pelo Prefeito e demissível “ad- nutum”.
+**Artigo 10** – O Presidente da Setec será nomeado pelo Prefeito e demissível “adnutum”.
 
 ##### SEÇÃO III
 

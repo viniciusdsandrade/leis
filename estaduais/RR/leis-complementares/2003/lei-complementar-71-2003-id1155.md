@@ -773,7 +773,7 @@ Paragrafo unico. O prazo de que trata este artigo podera ser prorrogado por igua
 
 PalPcio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima Brosil - CEP 69.301-380
 
-**Art.58.** A intimacao do indiciado para os atos do processo, posteriores ao interrogatorio, far- se-a pessoalmente ou, sendo revel, na pessoa de seu defensor.
+**Art.58.** A intimacao do indiciado para os atos do processo, posteriores ao interrogatorio, far-se-a pessoalmente ou, sendo revel, na pessoa de seu defensor.
 
 **Art. 59.** A comissao elaborara relatorio conclusivo, aduzindo toda a materia do fato e indicando as disposicoes legais que entender transgredidas, recomendando a pena aplicavel, se for o caso, e remetendo o processo, em seguida, ao Corregedor.
 

@@ -21,9 +21,9 @@ LEI N. 1.915,de 17 de Dezembro de 19 58 Autoriza o Govêrno do Estado a conceder
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Govêrno do Estado autorizado a conceder a Dona Adelina Rocha Coelho, viúva do funcionário público estadual, Og car de Moraie Coolho, uma pensão mensal de l$ 2.000,00 (dois m1] cru- zeiros).
+**Art. 19** - Fica o Govêrno do Estado autorizado a conceder a Dona Adelina Rocha Coelho, viúva do funcionário público estadual, Og car de Moraie Coolho, uma pensão mensal de l$ 2.000,00 (dois m1] cruzeiros).
 
-**Art. 22** - Para ocorrer as despesas decorrentes desta Lei, no presente exercício, fica autorizado o Governador do Estado a a- brir o crédito especial de ($ 8.000,00 (oito mil cruzeiros), pela Se- cretaria das Finanças.
+**Art. 22** - Para ocorrer as despesas decorrentes desta Lei, no presente exercício, fica autorizado o Governador do Estado a abrir o crédito especial de ($ 8.000,00 (oito mil cruzeiros), pela Secretaria das Finanças.
 
 **Art. 38** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 17 de Dezembro de 1958, 70º da Proclamação da República. хемора
 

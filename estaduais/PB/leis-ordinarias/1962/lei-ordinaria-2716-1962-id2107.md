@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.716 de 2 de Janeiro de 1962 Autoriza abertura de crédito especial.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica autorizado o Poder Executivo a abfir crédito especial até a importância de quinhentos mil cruzei - ros (0$500.000,00), com o fim de construir um Pôsto de Higiene na cidade de Pocinhos.
 

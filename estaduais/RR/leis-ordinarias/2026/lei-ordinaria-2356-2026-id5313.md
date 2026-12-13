@@ -33,7 +33,7 @@ Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governa
 
 **Art. 3º** A administração pública deverá preservar os documentos não digitais avaliados e destinados à guarda permanente, conforme previsto na Lei Federal n. 8.159, de 8 de janeiro de 1991, ainda que também armazenados em meio eletrônico, óptico ou equivalente.
 
-**§1º** Os documentos, mesmo em tramitação, poderão ser digitalizados para inserção em siste- mas informatizados de produção e tramitação de documentos digitais.
+**§1º** Os documentos, mesmo em tramitação, poderão ser digitalizados para inserção em sistemas informatizados de produção e tramitação de documentos digitais.
 
 **§2º** Os documentos digitalizados deverão ser inseridos e armazenados em sistemas informatizados de produção e tramitação que garantam de forma contínua sua preservação e integridade e o acesso a eles.
 
@@ -53,9 +53,9 @@ Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA aprovou, o Governa
 
 **§2º** Os procedimentos de segurança, armazenamento e preservação do documento digitalizado deverão ser realizados de acordo com regulamento.
 
-**§3º** O formato de arquivo do documento digitalizado deverá ser interoperável, salvo disposi- ção em contrário em regulamento, independente de plataforma tecnológica, e permitir a in- serção de metadados.
+**§3º** O formato de arquivo do documento digitalizado deverá ser interoperável, salvo disposição em contrário em regulamento, independente de plataforma tecnológica, e permitir a inserção de metadados.
 
-**§4º** Dar-se-á o mesmo valor do original à fotografia autenticada do documento e ao docu- mento digital produzido conforme processo de digitalização.
+**§4º** Dar-se-á o mesmo valor do original à fotografia autenticada do documento e ao documento digital produzido conforme processo de digitalização.
 
 **Art. 6º** Após a data estabelecida nesta lei, os interessados poderão solicitar seus certificados de conclusão de série, transferências e demais documentos.
 

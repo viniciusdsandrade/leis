@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.joaquimtavora.pr.leg.br/norma/737"
 fonte_texto: "https://sapl.joaquimtavora.pr.leg.br/media/sapl/public/normajuridica/2010/737/lei_1.171_-_programa_habitacional.pdf"
 sha256_fonte: "3b7213c01ad514b929cdff68a1a9733a5c24b5eba98c42978a4f85a4f71b108b"
-sha256_texto: "6958bc0178e46e0ac6603c764170df135a6c99fafc1141ac9ea4f3113acbdaad"
+sha256_texto: "91e9fd0015bad4854d29cf12be0575120f1a5d60df23d0015a6edecc7991ec5d"
 baixado_em: "2026-10-20"
 ---
 
@@ -45,7 +45,7 @@ a- Número de pessoas beneficiadas na unidade familiar; b- Menor renda familiar,
 
 c- Sorteio.
 
-**Art. 2º.** O donatário após a análise e aprovação do cadastro sócio- econômico realizado pela Caixa Econômica Federal terá o prazo máximo e improrrogável de sessenta dias a contar da doação para efetuar os atos necessários à escrituração e registro do terreno.
+**Art. 2º.** O donatário após a análise e aprovação do cadastro sócio-econômico realizado pela Caixa Econômica Federal terá o prazo máximo e improrrogável de sessenta dias a contar da doação para efetuar os atos necessários à escrituração e registro do terreno.
 
 **Art. 3º.** O donatário deverá utilizar o terreno recebido em doação, exclusivamente para fins residenciais sendo vedada a alienação pelo prazo de duração do financiamento, vedação esta que exclui o órgão financiador.
 

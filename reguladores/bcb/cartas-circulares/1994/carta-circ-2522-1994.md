@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002522
 
-Cria codigo de classificacao para mar- cas e patentes - registro, deposito ou manutencao.
+Cria codigo de classificacao para marcas e patentes - registro, deposito ou manutencao.
 
-Tendo em vista o contido no Paragrafo unico do art. 37 do Decreto n. 949, de 05.10.93, comunicamos que fica criado o co- digo "45821 - MARCAS E PATENTES - REGISTRO, DEPOSITO OU MANUTEN- CAO".
+Tendo em vista o contido no Paragrafo unico do art. 37 do Decreto n. 949, de 05.10.93, comunicamos que fica criado o codigo "45821 - MARCAS E PATENTES - REGISTRO, DEPOSITO OU MANUTENCAO".
 
-2. Encontra-se anexa a folha destinada a atualizacao do Regulamento sobre Contratos de Cambio e Classificacao de Operacoes instituido pela Circular n. 2.231, de 25.09.92 (Consolidacao das Nor- mas Cambiais - CNC, capitulo 1)
+2. Encontra-se anexa a folha destinada a atualizacao do Regulamento sobre Contratos de Cambio e Classificacao de Operacoes instituido pela Circular n. 2.231, de 25.09.92 (Consolidacao das Normas Cambiais - CNC, capitulo 1)
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 26 de dezembro de 1994.
 

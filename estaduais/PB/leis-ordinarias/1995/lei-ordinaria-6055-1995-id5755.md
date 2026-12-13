@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 LEI N. 0 6. 055 , de 16 de maio de 19 95
 
-Concede antecipação de aumento aos ser vidores do Poder Executivo, e dá ou- tras providências.
+Concede antecipação de aumento aos ser vidores do Poder Executivo, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica concedido aos servidores civis e mi- litares do Poder Executivo, antecipação de aumento em índice cor- respondente a 4,18 (quatro vírgula dezoito por cento), retroativo a lQ de abril de 1995.
+Art. lQ - Fica concedido aos servidores civis e militares do Poder Executivo, antecipação de aumento em índice correspondente a 4,18 (quatro vírgula dezoito por cento), retroativo a lQ de abril de 1995.
 
 Parágrafo Onico - Estendem-se os efeitos desta lei aos proventos de aposentadoria e reforma e às pensões.
 
 Art. 2Q - O índice de antecipação ora concedido será deduzido quando da concessão do reajuste geral para os servidores estaduais.
 
-Art. 3Q - O disposto nesta lei aplica-se aos servi- dores das autarquias, órgãos de origem especial e fundações.
+Art. 3Q - O disposto nesta lei aplica-se aos servidores das autarquias, órgãos de origem especial e fundações.
 
 Publlcarlo Diário Ofiicial DESTA DATA \c: Em, A 31 \_\_\_Q5\_ -~º- ~~~ Gnbinete Civil do Governuúo1
 
@@ -35,8 +35,8 @@ Publlcarlo Diário Ofiicial DESTA DATA \c: Em, A 31 \_\_\_Q5\_ -~º- ~~~ Gnbinet
 
 Art. 4Q - Esta lei entra em vigor na data de sua publicação.
 
-Art. SQ - Revogam-se as disposições em contrá- rio.
+Art. SQ - Revogam-se as disposições em contrário.
 
-PALACIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa 16 de maio de 1995; 107Q da Proclamação da Repú- blica.
+PALACIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa 16 de maio de 1995; 107Q da Proclamação da República.
 
 ARTHUR PAREDES CUNHA LIMA SECRETARIO DA ADMINISTRAÇÃO

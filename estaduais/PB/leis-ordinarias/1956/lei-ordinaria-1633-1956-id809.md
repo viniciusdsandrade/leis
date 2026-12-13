@@ -23,6 +23,6 @@ O Presidente da Assembléia faz saber que o Poder Legisla tivo do Estado decreta
 
 **Art. 1º** - Fica autorizado o Governo do Estado a conceder aos escrivães distritais, quando no exercicio cumulativo da função de Escrivães de Sub-Comissóriado de Policia, una gratificação mensal de E 400,00 (quatrocentos cruzeiros)•
 
-**Art. 2º** - É o Govêrno do Estado igualmente autorizado a abrir, no presente exercicio, o crédito especial de 0$ 260.000,00 (du- zentos e sessenta mil cruzeiros), para fazer face à respectiva despê- sa, que, inclusive, constará dos futuros orçamentos do Estado, a partir do exercício de 1957.
+**Art. 2º** - É o Govêrno do Estado igualmente autorizado a abrir, no presente exercicio, o crédito especial de 0$ 260.000,00 (duzentos e sessenta mil cruzeiros), para fazer face à respectiva despêsa, que, inclusive, constará dos futuros orçamentos do Estado, a partir do exercício de 1957.
 
 Art. 3ª - Esta lei entrará em vigôr na data de sua publi cação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paralba, 12 de dezembro de 1956. Reis Armous de Part PRESIDENTE евнізумава 10 SECEBIÅRIO pitomo pou 2ª SECRETARIO

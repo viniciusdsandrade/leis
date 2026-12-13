@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta
 
 **Art. 12** - Ficam criados, no Quadro Unico do Es tado, os seguintes cargos de provimento efetivo : um Sub- Contador, padrão M, e dois Mecanógrafos, padrão E, com a lotação dos seus ocupantes fixada na Contadoria Geral, da Secretaria das Finanças.
 
-**Art. 2º** - Revogam-se as disposições em contrá- rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de novembro de 1948; 602 da Proclamação da República. Fui tantas & diff
+**Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de novembro de 1948; 602 da Proclamação da República. Fui tantas & diff
 
 Publicado no dia 14 de novembro corrente, no.. DIARIO OFICIAL do Estado. secretaria de orno e отт i0 1942. SECRETIRYO

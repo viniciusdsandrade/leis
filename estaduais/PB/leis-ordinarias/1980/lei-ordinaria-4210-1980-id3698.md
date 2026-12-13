@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4,210 , de 15 de de 1980 dezembro Dã denominação ao Conjunto Resi dencial em construção na cidade de Pa- tos, pela Companhia Estadual de Habita- ção Popular - CEHAP.
+LEI N.° 4,210 , de 15 de de 1980 dezembro Dã denominação ao Conjunto Resi dencial em construção na cidade de Patos, pela Companhia Estadual de Habitação Popular - CEHAP.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

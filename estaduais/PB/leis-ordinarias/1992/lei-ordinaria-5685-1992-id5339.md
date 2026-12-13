@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 10** - Fica reconhecida de Utilidade Pública o LAR DOS IDOSOS GRUPO ESP!RITA KARDECISTA O REENCONTRO, com sede e foro na cidade de Cajazeiras-PB.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 Art. JQ - Revogam-se as disposições em contrário.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 18
 
-LEI N.° 3.996 , de 28 de junho Autoriza o Poder Executivo abrir crédito es pecial para os fins que es pecifica e dá outras pro- vidências.
+LEI N.° 3.996 , de 28 de junho Autoriza o Poder Executivo abrir crédito es pecial para os fins que es pecifica e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

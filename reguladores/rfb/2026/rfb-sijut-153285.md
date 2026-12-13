@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153285
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153285/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153285"
-sha256_texto: "533d10ddfbf86fe6eb8850ca6851b3f129057f2849c3c99fbdf6e4f6e69a671a"
+sha256_texto: "0c2310d4e5cb4ed4a7341c1b05cb826e5002c83b19e5855439d4b6612a1c94dd"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -114,7 +114,7 @@ II - educação profissional técnica de nível médio; e
 
 Assim, se os treinamentos da consulente são ministradas em regime de cursos técnicos, cursos gerenciais e escola livre, é permitida a opção pelo Simples Nacional, tendo em vista que a vedação foi excepcionada pelo § 1º do art. 17 da Lei Complementar nº 123, de 2006. Caso contrário, é vedada a opção, porque constituem serviço de instrutor e/ou atividade intelectual, de natureza técnica, científica, desportiva, artística ou cultural, prevista no inciso XI do art. 17.
 
-9. Adaptando-se o entendimento supracitado à legislação vigente, depreende-se que a atividade de treinamento em desenvolvimento profissional e gerencial, outrora impeditiva ao regime do Simples Nacional, é considerada atividade de natureza intelectual. Dessa forma, sujeita- se, em regra, à tributação pelo Anexo V do Simples Nacional, nos termos do art. 18, § 5º-I, inciso XII, da Lei Complementar nº 123, de 14 de dezembro de 2006, ressalvadas as hipóteses em que o serviço seja prestado sob a modalidade de curso técnico gerencial ou escola livre, situações enquadradas no Anexo III (art. 18, § 5º-B, inciso I).
+9. Adaptando-se o entendimento supracitado à legislação vigente, depreende-se que a atividade de treinamento em desenvolvimento profissional e gerencial, outrora impeditiva ao regime do Simples Nacional, é considerada atividade de natureza intelectual. Dessa forma, sujeita-se, em regra, à tributação pelo Anexo V do Simples Nacional, nos termos do art. 18, § 5º-I, inciso XII, da Lei Complementar nº 123, de 14 de dezembro de 2006, ressalvadas as hipóteses em que o serviço seja prestado sob a modalidade de curso técnico gerencial ou escola livre, situações enquadradas no Anexo III (art. 18, § 5º-B, inciso I).
 
 10. Vide, a propósito, a redação atual dos dispositivos pertinentes da referida Lei Complementar:
 

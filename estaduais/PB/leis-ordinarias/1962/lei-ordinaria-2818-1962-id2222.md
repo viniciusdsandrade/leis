@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 1962 , de 17 de
 
-LEI N. 2.818 fevereiro Autoriza o Govêrno do Estado a elevar para 0$3.000,00 mensais a pen- sao de D. Maria Alves Diniz.
+LEI N. 2.818 fevereiro Autoriza o Govêrno do Estado a elevar para 0$3.000,00 mensais a pensao de D. Maria Alves Diniz.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 22** - Para ocorrer às despesas decorrentes do artigo anterior, fica igualmente, o Poder Executivo autori zado a abrir o crédito especial de G$6.000,00(seis mil cruzei ros) para o corrente exercício e de 0$36.000,00 (trinta e seis mil cruzeiros) para o exercício do próximo ano.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo- ão Pessoa, 17 de fevereiro de 1962; 73ª de Proclamaçao da Repú blica. nr due
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de fevereiro de 1962; 73ª de Proclamaçao da Repú blica. nr due
 
 PUBLICADO NO D.O. TESTA CAIA im 20/ 2 / 1062

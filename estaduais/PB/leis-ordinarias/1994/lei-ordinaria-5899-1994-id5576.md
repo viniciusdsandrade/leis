@@ -51,7 +51,7 @@ ro , com a posse do Pref ei t o, Vice-Prefeito e Vereadores . eleitos em pleito 
 
 Art . 49 - Esta Le i entra em v i gor na data de sua public!! çao.
 
-**Art. 52** - Revogam- se os di5poBiç~es elO contr~rio .
+**Art. 52** - Revogam-se os di5poBiç~es elO contr~rio .
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARArM , em João Pessoa , 29 de abril de 1 99~ . 1069 da Proclamaç io da Rep~blica .
 

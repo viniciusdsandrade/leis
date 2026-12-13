@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.615 , de 21 de de 19 70 maio Reconhece de utilidade pública, a SOCIE DADE DE AMIGOS DO BAIRRO DE SANTO ANTÔNIO, da cidade de Campina Grande e da outras providên- cias.
+LEI N.° 3.615 , de 21 de de 19 70 maio Reconhece de utilidade pública, a SOCIE DADE DE AMIGOS DO BAIRRO DE SANTO ANTÔNIO, da cidade de Campina Grande e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17902"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/17902/17902_texto_integral.pdf"
 sha256_fonte: "a9aa99fd0af21fc655c8fc240ae478c91da50fec3682a94ba1596e706b57abd2"
-sha256_texto: "cc5ec1438aca05c36939b00f759c097cb1623b4623006888ed427f7b65276da5"
+sha256_texto: "1990b6a5b503572ab7a6b332a0d034f324b9d600e4ede7d89b7354576884cd8b"
 baixado_em: "2026-10-30"
 ---
 
@@ -43,7 +43,7 @@ VI - SISTEMA DE CLASSIFICAÇÃO DE CARGOS E EMPREGOS: O método que permite aval
 
 VII - FAMÍLIA OCUPACIONAL: O agrupamento de carreiras com atribuições correlatas e afins, segundo a natureza do trabalho ou grau de conhecimento exigível para o seu desempenho;
 
-VIII - CARREIRA: O conjunto de cargos e empregos de idênticas atribuições e da mesma denominação, diferenciados pelo nível de vencimento-padrão ou salário- base;
+VIII - CARREIRA: O conjunto de cargos e empregos de idênticas atribuições e da mesma denominação, diferenciados pelo nível de vencimento-padrão ou salário-base;
 
 IX - VALORIZAÇÃO: A movimentação do servidor dentro do sistema instituído pelo Plano de Cargos e Empregos, compreendendo:
 
@@ -273,7 +273,7 @@ ARTIGO 33 - Fica fixado em Cz$ 12.500,00 (Doze mil e quinhentos cruzados), a par
 
 ARTIGO 34 - O teto remuneratório do servidor municipal e do inativo, calculado na forma do artigo anterior e acrescido do adicional por tempo de serviço, poderá atingir Cz$ 13.750,00 (Treze mil, setecentos e cinqüenta cruzados) a partir de 01 de maio de 1986.
 
-PARÁGRAFO ÚNICO - Os valores pagos acima de Cz$ 12.500,00 e até o limite de Cz$ 13.750,00 , na forma deste artigo e do artigo anterior, só poderão originar- se da parcela referente ao adicional por tempo de serviço a que o servidor tiver direito.
+PARÁGRAFO ÚNICO - Os valores pagos acima de Cz$ 12.500,00 e até o limite de Cz$ 13.750,00 , na forma deste artigo e do artigo anterior, só poderão originar-se da parcela referente ao adicional por tempo de serviço a que o servidor tiver direito.
 
 ARTIGO 35 - Sobre os valores fixados como teto nos artigos 33 e 34; incidirão todos os acréscimos gerais concedidos ao servidor municipal, tais como aumento, abono e reposição salarial.
 
@@ -285,7 +285,7 @@ ARTIGO 38 - O servidor municipal nomeado para exercer o cargo de Secretário Mun
 
 PARÁGRAFO ÚNICO - Na hipótese de o servidor nomeado para o cargo referido neste artigo optar pela situação estipendiária do seu cargo efetivo ou emprego, o total remuneratório não poderá ultrapassar a importância prevista no artigo anterior, salvo decisão judicial definitiva em contrário.
 
-ARTIGO 39 - O Diretor de Departamento, em exercício, perceberá mensalmente o vencimento-padrão previsto no Anexo VI - Tabela B, acrescido de verba de representação, correspondente à diferença entre o valor do referido vencimento- padrão e a importância de Cz$ 14.040,00 (quatorze mil e quarenta cruzados).
+ARTIGO 39 - O Diretor de Departamento, em exercício, perceberá mensalmente o vencimento-padrão previsto no Anexo VI - Tabela B, acrescido de verba de representação, correspondente à diferença entre o valor do referido vencimento-padrão e a importância de Cz$ 14.040,00 (quatorze mil e quarenta cruzados).
 
 **§ 1º** - O vencimento-padrão e a verba de representação a que se refere este artigo não serão devidos ao servidor não optante pelo Plano.
 
@@ -2263,7 +2263,7 @@ ANEXO IX - C
 
 TABELA DE VENCIMENTO-PADRÃO/SALÁRIO-BASE DA FAMÍLIA OCUPACIONAL UNIVERSITÁRIA - ORQUESTRA SINFÔNICA DENOMINAÇÃO C FAIXAS DE AMPLITUDE /NÍVEL L A PERÍODO S EXPERIÊ- ESTAGIO ESTAGIO ESTAGIO ESTAGIO ESTAGIO ESTAGIO ESTAGIO ESTAGIO ESTAGIO S NCIA (Cz$) A (Cz$) B (Cz$) C (Cz$) D (Cz$) E (Cz$) F (Cz$) G (Cz$) H (Cz$) I (Cz$) E
 
-ASSESSOR TEC- NICO ARTISTICO DE ORQUESTRAI 7 8759,00 9197,00 9474,00 9758,00 0,00 0,00 0,00 0,00 0,00 0,00 ASSESSOR TEC- NICO ARTISTICO DE 8 8970,00 9418,00 9701,00 9992,00 0,00 0,00 0,00 0,00 0,00 0,00 ORQUESTRAII ASSESSOR TEC- NICO ARTISTICO DE 9 9185,00 9644,00 9933,00 10231,00 0,00 0,00 0,00 0,00 0,00 0,00 ORQUESTRAIII ASSISTENTE DE PRINCIPAL 3 6746,00 7084,00 7347,00 7621,00 7905,00 8198,00 8503,00 8819,00 9147,00 9487,00 CONCERTINO INSTRUMEN- TISTA A 5 7778,00 8167,00 8471,00 8786,00 9114,00 9453,00 9805,00 10169,00 10547,00 10940,00 INSTRUMEN- 2 6283,00 6597,00 6843,00 7097,00 7361,00 7635,00 7918,00 8213,00 8518,00 8835,00
+ASSESSOR TECNICO ARTISTICO DE ORQUESTRAI 7 8759,00 9197,00 9474,00 9758,00 0,00 0,00 0,00 0,00 0,00 0,00 ASSESSOR TECNICO ARTISTICO DE 8 8970,00 9418,00 9701,00 9992,00 0,00 0,00 0,00 0,00 0,00 0,00 ORQUESTRAII ASSESSOR TECNICO ARTISTICO DE 9 9185,00 9644,00 9933,00 10231,00 0,00 0,00 0,00 0,00 0,00 0,00 ORQUESTRAIII ASSISTENTE DE PRINCIPAL 3 6746,00 7084,00 7347,00 7621,00 7905,00 8198,00 8503,00 8819,00 9147,00 9487,00 CONCERTINO INSTRUMENTISTA A 5 7778,00 8167,00 8471,00 8786,00 9114,00 9453,00 9805,00 10169,00 10547,00 10940,00 INSTRUMEN- 2 6283,00 6597,00 6843,00 7097,00 7361,00 7635,00 7918,00 8213,00 8518,00 8835,00
 
 TISTA B 1 5851,00 6144,00 6372,00 6609,00 6855,00 7109,00 7374,00 7648,00 7933,00 8228,00 PRINCICIPAL 4 7245,00 7606,00 7889,00 8183,00 8487,00 8803,00 9130,00 9470,00 9823,00 10188,00 SPALLA 6 8352,00 8769,00 9095,00 9434,00 9785,00 10148,00 10525,00 10917,00 11324,00 11745,00
 
@@ -2303,7 +2303,7 @@ SUPLENTE 21.02 21.80 22.61 23.45 24.32 25.23 26.17 27.14 28.15
 
 OBSERVAÇÃO :
 
-A REMUNERAÇÃO MENSAL DO SUPLENTE SERÁ APURADA MULTIPLICANDO-SE O VALOR FIXADO NESTE ANEXO PELO NÚMERO DE HORAS-AULAS E HORAS- ATIVIDADE DO MÊS E, SOBRE ESTE VALOR SERÁ ACRESCIDO 1/6 (UM SEXTO) A TÍTULO DE REPOUSO SEMANAL REMUNERADO (RSR).
+A REMUNERAÇÃO MENSAL DO SUPLENTE SERÁ APURADA MULTIPLICANDO-SE O VALOR FIXADO NESTE ANEXO PELO NÚMERO DE HORAS-AULAS E HORAS-ATIVIDADE DO MÊS E, SOBRE ESTE VALOR SERÁ ACRESCIDO 1/6 (UM SEXTO) A TÍTULO DE REPOUSO SEMANAL REMUNERADO (RSR).
 
 ## ANEXO XI
 
@@ -2325,7 +2325,7 @@ CRITÉRIOS PARA ENQUADRAMENTO DA FAMÍLIA OCUPACIONAL UNIVERSITÁRIA.
 
 PARÂMETRO (\*) ESPECIFICAÇÃO NÍVEL CURVA DE 90 A 270 PONTOS I MATURIDADE DE 271 A 450 II PONTOS MAIS DE 450 III PONTOS OBS:.
 
-1 - O SERVIDOR ENQUADRADO EM CARGO OU EMPREGO DAS DIVERSAS CARREIRAS DA FAMÍLIA OCUPACIONAL UNIVERSITÁRIA, SERÁ POSICIONADO NO ESTÁGIO "A" DO RESPECTIVO NÍVEL DE VENCIMENTO- PADRÃO OU SALÁRIO-BASE.
+1 - O SERVIDOR ENQUADRADO EM CARGO OU EMPREGO DAS DIVERSAS CARREIRAS DA FAMÍLIA OCUPACIONAL UNIVERSITÁRIA, SERÁ POSICIONADO NO ESTÁGIO "A" DO RESPECTIVO NÍVEL DE VENCIMENTO-PADRÃO OU SALÁRIO-BASE.
 
 2 - O SERVIDOR ENQUADRADO EM EMPREGO DA ORQUESTRA SINFÔNICA, EXCETUADO O DE ASSESSOR TÉCNICO ARTÍSTICO, SERÁ POSICIONADO NO ESTÁGIO "A" DA FUNÇÃO DESEMPENHADA.
 

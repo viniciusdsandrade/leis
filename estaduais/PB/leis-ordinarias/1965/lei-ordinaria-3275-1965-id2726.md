@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.º 3.275 MARÇO de 1965 , de 25 de Autoriza a conceder pen- são a viúva de servidor estadual.
+LEI N.º 3.275 MARÇO de 1965 , de 25 de Autoriza a conceder pensão a viúva de servidor estadual.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. le - O Poder Executivo fica autorizado a conce der una pensão mensal a senhora Isaura de Oliveira Correia, viúva do servidor estadual Sebastião Gomes Correia, na importância d e C 10.000 (dez mil cruzeiros).
 

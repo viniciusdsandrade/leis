@@ -25,18 +25,18 @@ LEI Nº 798, de 13 de outubro de 1952. Aumenta a pensão de D. Silvi- na Rodrigu
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica elevada, para G$ 700,00 (setecen- tos cruzeiros), a pensão mensal concedida a D. Silvina Rodrigues - Sobreira.
+**Art. 18** - Fica elevada, para G$ 700,00 (setecentos cruzeiros), a pensão mensal concedida a D. Silvina Rodrigues - Sobreira.
 
-**Art. 28** - Para atender às despesas decorrentes da presente Lei, o Poder Executivo abrira o crédito especial necessá- rio.
+**Art. 28** - Para atender às despesas decorrentes da presente Lei, o Poder Executivo abrira o crédito especial necessário.
 
 - 120 -
 
 **Art. 38** - Revogam-se as disposiçoes em contrário. Paço da Assembléia Legislativa do Estado da Paraí ba, 13 de outubro de 1952. Ivan Bichara Sobreira PRESIDENTE Tertuliano Corrêa da Costa Brito 12 SECRETÁRIO Fernando Paulo Carrilho Nilanes 2° SECRETÁRIO (Publicada no "Diário Oficial" de 22.10.52).
 
-LEI Nº 799, de 14 de outubro de 1952. Autoriza abertura de credito es- pecial.
+LEI Nº 799, de 14 de outubro de 1952. Autoriza abertura de credito especial.
 
 O GOVERNADOR DO ESTADO DA PARAIBA:
 
-**Art. 12** - Fica o Govêrnp do Estado autorizado a abrir o crédito de G$ 200.000,00 (duzentos mil cruzeiros), para in denizaçao de um terreno de propriedade do "13 Futebol Clube" de Campina Grande, ocupado pelo Estado, com a construçao de um Hospi- tal Regional, naquela cidade.
+**Art. 12** - Fica o Govêrnp do Estado autorizado a abrir o crédito de G$ 200.000,00 (duzentos mil cruzeiros), para in denizaçao de um terreno de propriedade do "13 Futebol Clube" de Campina Grande, ocupado pelo Estado, com a construçao de um Hospital Regional, naquela cidade.
 
 **Art. 28** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de outubro de 1952; 642 da Proclamaçao da República. JOSE AMÉRICO João Jurem

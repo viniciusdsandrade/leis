@@ -17,11 +17,11 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 468 , de 04 de outubro de 19 91
 
-Define os venciment os básicos de Con- selheiros , Auditores e Procurado res do Tribunal de Contas e dá outras provi- dências.
+Define os venciment os básicos de Conselheiros , Auditores e Procurado res do Tribunal de Contas e dá outras providências.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** - o vencimento básico mensal dos Conselhei ros do Tribunal de Contas é fixado em Cr$ 675.000,00 (seiscento s e seten- ta e cinco mil cruzeiros ).
+**Art. 19** - o vencimento básico mensal dos Conselhei ros do Tribunal de Contas é fixado em Cr$ 675.000,00 (seiscento s e setenta e cinco mil cruzeiros ).
 
 **Art. 29** - O venciment o básico mensal dos Auditores e Procurado res do Tribunal de Contas é fixado em 607.500,00 (seiscento s e sete mil e quinhento s cruzeiros ).
 

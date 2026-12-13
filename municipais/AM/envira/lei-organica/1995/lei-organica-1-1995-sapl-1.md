@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.envira.am.leg.br/norma/1"
 fonte_texto: "https://sapl.envira.am.leg.br/media/sapl/public/normajuridica/1995/1/lei_organica_do_municipio_de_envira_-_1995.pdf"
 sha256_fonte: "f7279c2998eb041e95073601045ced5c448c56693057624e7c8a39c966acf2aa"
-sha256_texto: "59bf0bebd1450de618b874af5c6d5c5172132ecc5e74aa91afadcc74b4d2c22b"
+sha256_texto: "7dd413125e00822e838956d2fbda802b79cdd7201dffe17ad363fb4ba570f040"
 baixado_em: "2026-10-15"
 ---
 
@@ -1929,7 +1929,7 @@ II - Promoção de programas de prevenção e atendimento especializado aos usu�
 
 III - Atendimento prioritário às crianças e adolescentes, à gestante, ao idoso, ao deficiente, em situação de risco, definidos em lei e observadas as características culturais e socioeconômicas locais;
 
-IV - Implantação progressiva de 08 (oito) horas diárias nas creches, no pré- escolar e 1º grau.
+IV - Implantação progressiva de 08 (oito) horas diárias nas creches, no pré-escolar e 1º grau.
 
 **Art. 184º** - O Município atuará completamente ao Estado no amparo e formação psicológica, social, e profissionalizante de criança e do adolescente a que for atribuído ato infracional.
 
@@ -2309,7 +2309,7 @@ Parágrafo Único - Para assegurar a efetividade a esse direito, o Município de
 
 Disposições Finais e Transitórias
 
-**Art. 235º** - Os recursos correspondentes às dotações orçamentárias destinadas à Câmara Município, inclusive os créditos suplementares e especiais ser- lhe-ão entregue até o dia 20 (vinte) de cada mês, na forma que dispuser a lei complementar a que se refere o artigo 165º, § 9º. da Constituição Federal.
+**Art. 235º** - Os recursos correspondentes às dotações orçamentárias destinadas à Câmara Município, inclusive os créditos suplementares e especiais ser-lhe-ão entregue até o dia 20 (vinte) de cada mês, na forma que dispuser a lei complementar a que se refere o artigo 165º, § 9º. da Constituição Federal.
 
 Parágrafo Único - Até que seja editada a lei complementar referida nesse artigo, os recursos da Câmara Municipal ser-lhe-ão entregue:
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138104
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138104/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138104"
-sha256_texto: "73440e556a824510a046602d1c8f62198292b38430bd0145c3c0768a48c69d3d"
+sha256_texto: "e0fd8d98cb9a8bf779bb624e45975f4e481c98bb2aa38492a522e64ef6a55114"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 133, de 16 de maio de 2024
@@ -94,7 +94,7 @@ II - que se retire em caráter permanente do território nacional, na data da sa
 
 **Art. 11-A.** A pessoa física residente no Brasil que se retire do território nacional deve apresentar a Comunicação de Saída Definitiva do País: (Incluído(a) pelo(a) Instrução Normativa RFB nº 1008, de 09 de fevereiro de 2010)
 
-I - a partir da data da saída e até o último dia do mês de fevereiro do ano- calendário subsequente, se esta ocorreu em caráter permanente; ou (Incluído(a) pelo(a) Instrução Normativa RFB nº 1008, de 09 de fevereiro de 2010)
+I - a partir da data da saída e até o último dia do mês de fevereiro do ano-calendário subsequente, se esta ocorreu em caráter permanente; ou (Incluído(a) pelo(a) Instrução Normativa RFB nº 1008, de 09 de fevereiro de 2010)
 
 II - a partir da data da caracterização da condição de não-residente e até o último dia do mês de fevereiro do ano-calendário subsequente, se a saída ocorreu em
 

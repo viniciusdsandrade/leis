@@ -20,16 +20,16 @@ CARTA-CIRCULAR N. 002640
 
 Institui codigos de "Empreendimentos" para registro no RECOR de operacoes de credito rural alongadas ou renegociadas ao amparo da Lei n. 9.138, de 29.11.95 e da Resolucao n. 2.238, de 31.01.96.
 
-Ficam instituidos os seguintes codigos de "Empreendi- mentos" a serem utilizados para registro, no sistema Registro Comum de Operacoes Rurais (RECOR), das operacoes de credito rural alongadas ou renegociadas ao amparo da Lei n. 9.138, de 29.11.95, e da Resolu- cao n. 2.238, de 31.01.96:
+Ficam instituidos os seguintes codigos de "Empreendimentos" a serem utilizados para registro, no sistema Registro Comum de Operacoes Rurais (RECOR), das operacoes de credito rural alongadas ou renegociadas ao amparo da Lei n. 9.138, de 29.11.95, e da Resolucao n. 2.238, de 31.01.96:
 
 CODIGOS EMPREENDIMENTOS 93030331 Algodao em Pluma - Alongamento (todo o territorio nacional) 93045333 Arroz Sequeiro - Alongamento (Sul, Sudeste, Nordeste e Centro-Oeste, exceto Mato Grosso) 93045443 Arroz Sequeiro - Alongamento (Norte, exceto Tocantins) 93045467 Arroz Sequeiro - Alongamento (Mato Grosso e Tocantins 93045539 Arroz Irrigado - Alongamento (todo o territorio nacional) 93270335 Milho - Alongamento (Nordeste, exceto Sul da Bahia e Norte, exceto Tocantins, Acre e Rondonia) 93270445 Milho - Alongamento (Sul, Sudeste, Sul da Bahia e Centro- Oeste, exceto Mato Grosso) 93270469 Milho - Alongamento (Mato Grosso e Tocantins) 93270483 Milho - Alongamento (Acre e Rondonia) 93310336 Soja - Alongamento (Sul, Sudeste e Centro-Oeste, exceto Mato Grosso)
 
-93310446 Soja - Alongamento (Nordeste, Mato Grosso, Para e Tocan- tins) 93310460 Soja - Alongamento (Acre e Rondonia) 93325338 Trigo - Alongamento (todo o territorio nacional) 92422005 - Operacao renegociada com base no art. 1., inciso IX, da Resolucao n. 2.238/96.
+93310446 Soja - Alongamento (Nordeste, Mato Grosso, Para e Tocantins) 93310460 Soja - Alongamento (Acre e Rondonia) 93325338 Trigo - Alongamento (todo o territorio nacional) 92422005 - Operacao renegociada com base no art. 1., inciso IX, da Resolucao n. 2.238/96.
 
 2. A regiao sul do Estado da Bahia e compreendida pelos municipios relacionados no Manual de Operacoes de Precos Minimos (MOPM), Titulo 5, Documento 10, item 1, da Companhia Nacional de Abastecimento (CONAB).
 
 Brasilia, 19 de abril de 1996.
 
-DEPARTAMENTO DE NORMAS DO DEPARTAMENTO DE CADASTRO E SIS- TEMA FINANCEIRO INFORMACOES
+DEPARTAMENTO DE NORMAS DO DEPARTAMENTO DE CADASTRO E SISTEMA FINANCEIRO INFORMACOES
 
 Sergio Darcy da Silva Alves Jose Joviniano Melo Chefe Chefe

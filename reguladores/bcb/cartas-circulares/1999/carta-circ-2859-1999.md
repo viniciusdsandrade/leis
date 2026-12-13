@@ -22,9 +22,9 @@ CARTA-CIRCULAR N. 002859
 
 Cria subtitulos contabeis no COSIF.
 
-Tendo em vista o disposto na Resolucao n. 2.614, de 30 de junho de 1999, e na Circular n. 2.896, de 9 de junho de 1999, e com base no item 4 da Circular n. 1.540, de 6 de outubro de 1989, ficam criados, no Plano Contabil das Instituicoes do Sistema Financeiro Na- cional - COSIF, os seguintes subtitulos:
+Tendo em vista o disposto na Resolucao n. 2.614, de 30 de junho de 1999, e na Circular n. 2.896, de 9 de junho de 1999, e com base no item 4 da Circular n. 1.540, de 6 de outubro de 1989, ficam criados, no Plano Contabil das Instituicoes do Sistema Financeiro Nacional - COSIF, os seguintes subtitulos:
 
-I - com os codigos ESTBAN e de publicacao, 172 e 182, res- pectivamente:
+I - com os codigos ESTBAN e de publicacao, 172 e 182, respectivamente:
 
 a) com atributos UBILMNZ:
 
@@ -34,7 +34,7 @@ b) com os atributos UBIFCTLMNZ:
 
 1.8.2.13.60-7 Interbancario para Liquidacao Pronta 1.8.2.13.70-0 Interbancario para Liquidacao Futura 1.8.2.13.80-3 Interdepartamental e Arbitragem 1.8.2.33.40-5 Interbancario para Liquidacao Pronta 1.8.2.33.50-8 Interbancario para Liquidacao Futura 1.8.2.33.60-1 Interdepartamental e Arbitragem;
 
-II - com os codigos ESTBAN e de publicacao, 500 e 492, res- pectivamente:
+II - com os codigos ESTBAN e de publicacao, 500 e 492, respectivamente:
 
 a) com os atributos UBILMNZ:
 
@@ -44,12 +44,12 @@ b) com os atributos UBIFCTLMNZ:
 
 4.9.2.13.60-7 Interbancario para Liquidacao Pronta 4.9.2.13.70-0 Interbancario para Liquidacao Futura 4.9.2.13.80-3 Interdepartamental e Arbitragem 4.9.2.44.40-1 Interbancario para Liquidacao Pronta 4.9.2.44.50-4 Interbancario para Liquidacao Futura 4.9.2.44.60-7 Interdepartamental e Arbitragem 4.9.2.48.50-0 Operacoes de Cambio Financeiras de Liquidacao Futura.
 
-2. Em consequencia do disposto no item anterior, os saldos existentes no subtitulo Financeiro dos respectivos titulos contabeis devem ser reclassificados, de modo a espelhar, adequadamente, as ope- racoes de cambio realizadas com clientes, com outros bancos, com de- partamentos do mesmo banco e as de arbitragem.
+2. Em consequencia do disposto no item anterior, os saldos existentes no subtitulo Financeiro dos respectivos titulos contabeis devem ser reclassificados, de modo a espelhar, adequadamente, as operacoes de cambio realizadas com clientes, com outros bancos, com departamentos do mesmo banco e as de arbitragem.
 
-3. Esta Carta-Circular entra em vigor na data de sua publica- cao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 7 de julho de 1999.
 
 DEPARTAMENTO DE NORMAS DO DEPARTAMENTO DE CAMBIO SISTEMA FINANCEIRO
 
-Antonio Francisco Bernardes de Assis Jose Maria Ferreira de Carva- lho Chefe, em exercicio Chefe
+Antonio Francisco Bernardes de Assis Jose Maria Ferreira de Carvalho Chefe, em exercicio Chefe

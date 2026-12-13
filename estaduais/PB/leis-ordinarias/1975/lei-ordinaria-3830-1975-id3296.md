@@ -21,7 +21,7 @@ LEI N.° 3.830 , de 22 de de 19 75 Dezembro Aprova o Orçamento Geral do Estado 
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - O Orçamento Geral do Estado para o Exerci cio Financeiro de 1976, discriminado nos Anexos I, II e III, des- ta Lei, estima a RECEITA e fixa a DESPESA em Cr$ 913.526.000,00 (novecentos e treze milhões, quinhentos e vinte e seis mil cruzei ros).
+**Art. 1°** - O Orçamento Geral do Estado para o Exerci cio Financeiro de 1976, discriminado nos Anexos I, II e III, desta Lei, estima a RECEITA e fixa a DESPESA em Cr$ 913.526.000,00 (novecentos e treze milhões, quinhentos e vinte e seis mil cruzei ros).
 
 **Art. 2°** - A RECEITA discriminada no Anexo I, sera realizada mediante a arrecadação dos tributos, contribuições e ou tras receitas correntes e de capital, na forma da legislação em vigor, com o seguinte desdobramento: (Em Cr$ 1,00)
 
@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Podar Legislativo decreta e
 
 - 5 - ções atribuídas às Unidades Orçamentarias, nos termos do art. 74, da Lei n° 3.654, de 10 de fevereiro de 1971.
 
-**Art. 99** - Ficam aprovados, nos termos da Constitui ção do Estado, os orçamentos globais das autarquias DEPARTAMENTO DE ESTRADAS DE RODAGEM (DER), INSTITUTO DE PREVIDENCIA DO ESTADO DA PARAIBA (IPEP), SUPERINTENDENCIA DE OBRAS DO PLANO DE DESEN - VOLVIMENTO DO ESTADO (SUPLAN), ADMINISTRAÇÃO DO PORTO DE CABEDE- LO (APC), JUNTA COMERCIAL DO ESTADO DA PARAIBA (JCEP), INSTITUTO DE PESOS E MEDIDAS (IPEM), SUPERINTENDENCIA DOS ESTÁDIOS DA PA - RAÍBA (SUDEPAR), CENTRO DE RECUPERAÇÃO DOS PRESIDIARIOS DO ESTA- DO (CEREPE), e da FUNDAÇÃO DE SAÚDE DO ESTADO DA PARAÍBA (FUSEP), constantes do Anexo III desta Lei.
+**Art. 99** - Ficam aprovados, nos termos da Constitui ção do Estado, os orçamentos globais das autarquias DEPARTAMENTO DE ESTRADAS DE RODAGEM (DER), INSTITUTO DE PREVIDENCIA DO ESTADO DA PARAIBA (IPEP), SUPERINTENDENCIA DE OBRAS DO PLANO DE DESEN - VOLVIMENTO DO ESTADO (SUPLAN), ADMINISTRAÇÃO DO PORTO DE CABEDELO (APC), JUNTA COMERCIAL DO ESTADO DA PARAIBA (JCEP), INSTITUTO DE PESOS E MEDIDAS (IPEM), SUPERINTENDENCIA DOS ESTÁDIOS DA PA - RAÍBA (SUDEPAR), CENTRO DE RECUPERAÇÃO DOS PRESIDIARIOS DO ESTADO (CEREPE), e da FUNDAÇÃO DE SAÚDE DO ESTADO DA PARAÍBA (FUSEP), constantes do Anexo III desta Lei.
 
 **Art. 10** - Revogam-se as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 22 de dezembro de 1975; 87º da Proclamação da República.
 
@@ -37,7 +37,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Podar Legislativo decreta e
 
 **Art. 4°** - A execução da Despesa é condicionada a existência de recursos financeiros suficientes, cabendo ao Poder Executivo tomar as medidas necessárias para ajustar o fluxo dos dispêndios ao dos ingressos.
 
-**Art. 5º** - As dotações destinadas à aquisição de i- móveis ou a serviços em regime de programação especial que impli quem na execução de obras poderão ser, a juízo do Chefe do Poder Executivo, creditadas diretamente ao FEOPE, para aplicação pela SUPLAN.
+**Art. 5º** - As dotações destinadas à aquisição de imóveis ou a serviços em regime de programação especial que impli quem na execução de obras poderão ser, a juízo do Chefe do Poder Executivo, creditadas diretamente ao FEOPE, para aplicação pela SUPLAN.
 
 **Art. 6°** - Para a execução deste Orçamento, fica o Poder Executivo autorizado a:
 
@@ -47,9 +47,9 @@ b) firmar convênios e contratos com entidades pú - blicas ou privadas, sediada
 
 c) contratar, mediante as garantias que ajustar, o perações de crédito por antecipação de receita, até o limite pre visto no art. 46 da Constituição Estadual.
 
-**Art. 7°** - O Poder Executivo é autorizado a abrir creditos suplementares até o limite de 40% (quarenta por cento) da Receita Tributária orçada, utilizando como recursos os defini de dos nos arts. 43, da Lei Federal n° 4,320, de 17 de março 1964, e 108, da Lei Estadual n° 3.654, de 10 de fevereiro de 1971. Parágrafo Onico - Serão suplementadas, pelo valor do excesso de arrecadação sobre a previsão orçamentária, os cré- ditos orçamentários que correspondam à aplicação do produto das receitas vinculadas.
+**Art. 7°** - O Poder Executivo é autorizado a abrir creditos suplementares até o limite de 40% (quarenta por cento) da Receita Tributária orçada, utilizando como recursos os defini de dos nos arts. 43, da Lei Federal n° 4,320, de 17 de março 1964, e 108, da Lei Estadual n° 3.654, de 10 de fevereiro de 1971. Parágrafo Onico - Serão suplementadas, pelo valor do excesso de arrecadação sobre a previsão orçamentária, os créditos orçamentários que correspondam à aplicação do produto das receitas vinculadas.
 
-**Art. 8°** - O Poder Executivo, no interesse da Admi- nistração, poderá designar órgãos centrais para movimentar dota-
+**Art. 8°** - O Poder Executivo, no interesse da Administração, poderá designar órgãos centrais para movimentar dota-
 
 - 3 - PROGRAMAÇÃO A CONTA DE RECURSOS DO TESOURO, 3.
 

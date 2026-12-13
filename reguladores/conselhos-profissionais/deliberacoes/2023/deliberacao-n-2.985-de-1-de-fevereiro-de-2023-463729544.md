@@ -203,7 +203,7 @@ Parágrafo único: O Serviço Financeiro deverá informar a Diretoria do CRF/RJ,
 
 <table>    <tbody>     <tr></tr>     <tr>      <td rowspan="1" colspan="1"><p>Belford Roxo</p><p>Cachoeiras de Macacu</p><p>Duque de Caxias</p><p>Guapimirim</p><p>Itaboraí</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Itaguaí</p><p>Japeri</p><p>Magé</p><p>Maricá</p><p>Mesquita</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Nilópolis</p><p>Niterói</p><p>Nova Iguaçu</p><p>Paracambi</p><p>Petrópolis</p></td>     </tr>     <tr>      <td rowspan="1" colspan="1"><p>Queimados</p><p>Rio Bonito</p><p>São Gonçalo</p><p>São João de Meriti</p><p>Seropédica</p><p>Tanguá</p></td>     </tr>    </tbody>   </table>
 
-Art. 27- Esta Deliberação entrará em vigor na data de sua publicação, revogando- se as disposições em contrário, em especial a deliberação nº 2706/2022.
+Art. 27- Esta Deliberação entrará em vigor na data de sua publicação, revogando-se as disposições em contrário, em especial a deliberação nº 2706/2022.
 
 Camilo Antonio Alves de Carvalho
 

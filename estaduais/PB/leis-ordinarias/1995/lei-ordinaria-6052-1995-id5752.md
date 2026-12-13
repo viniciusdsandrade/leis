@@ -17,13 +17,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 6.052 , de 10 de maio de 19 95
 
-Denomina de Monsenhor Manoel Viei- ra a Escola Estadual de lQ e 2Q Graus Pedro Aleixo, localizada em Patos-Pb, e dá outras providên- cias.
+Denomina de Monsenhor Manoel Vieira a Escola Estadual de lQ e 2Q Graus Pedro Aleixo, localizada em Patos-Pb, e dá outras providências.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
 Art. lQ - Fica denominad a de Monsenhor Manoel Vieira a Escola Estadual de lQ e 2Q Graus Pedro Aleixo, localizad a na cidade de Patos, neste Estado.
 
-Art. 2Q - Esta lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta lei entra em vigor na data de sua publicação.
 
 Art. 3Q- Revogam-s e as disposiçõ es em contrário .
 

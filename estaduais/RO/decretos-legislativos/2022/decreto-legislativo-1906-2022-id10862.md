@@ -29,25 +29,25 @@ Av. Faquar n° 2562, Bairro: Olaria - Porto Velho/RO CEP: 76.801-189 - Fone: (69
 
 DO-e-ALE/RO ANO XI - N° 114
 
-DECRETO LEGISLATIVO N° 1.906, DE 29 DE JU- NHO DE 2022. Concede o Título Honorífico de Cidadão do Estado de Rondô- nia ao Desembargador Paulo Kiyochi Mori.
+DECRETO LEGISLATIVO N° 1.906, DE 29 DE JUNHO DE 2022. Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Desembargador Paulo Kiyochi Mori.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLA- TIVA DO ESTADO DE RONDONIA, nos termos do in- ciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDONIA, nos termos do inciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte
 
 Decreto Legislativo:
 
-**Art. 1°** Fica concedido o Título Honorífico de Cida- dão do Estado de Rondônia ao Desembargador PAULO KIYOCHI MORI, pelos relevantes serviços prestados ao
+**Art. 1°** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Desembargador PAULO KIYOCHI MORI, pelos relevantes serviços prestados ao
 
 **Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-DECRETO LEGISLATIVO N° 1.907, DE 29 DE JU- NHO DE 2022. Concede o Título Honorífico de Cidadão do Estado de Rondô- nia ao Juiz de Direito Rinaldo Forti Silva.
+DECRETO LEGISLATIVO N° 1.907, DE 29 DE JUNHO DE 2022. Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Juiz de Direito Rinaldo Forti Silva.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLA- TIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°** Fica concedido o Título Honorífico de Cida- dão do Estado de Rondônia ao Juiz de Direito RI- NALDO FORTI SILVA, pelos relevantes serviços prestados ao Estado de Rondônia.
+**Art. 1°** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Juiz de Direito RINALDO FORTI SILVA, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°** Este Decreto Legislativo entra em vigor na data de sua publicação.
 
-Autenticidade, integridade e interoperalidade - ICP BRASIL 29/06/2022 Concede o Título Honorífico de Ci- dadão do Estado de Rondônia ao Desembargador José Jorge Ri- beiro da Luz.
+Autenticidade, integridade e interoperalidade - ICP BRASIL 29/06/2022 Concede o Título Honorífico de Cidadão do Estado de Rondônia ao Desembargador José Jorge Ribeiro da Luz.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLA-
 
@@ -55,7 +55,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLA-
 
 **Art. 2°** Este Decreto Legislativo entra em vigor na
 
-Concede a Medalha do Mérito Le- gislativo à Senhora Maria Rejane Sampaio dos Santos Vieira.
+Concede a Medalha do Mérito Legislativo à Senhora Maria Rejane Sampaio dos Santos Vieira.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLA-
 

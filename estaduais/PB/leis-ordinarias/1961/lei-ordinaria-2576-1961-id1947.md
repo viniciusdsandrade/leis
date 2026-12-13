@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAIBA MEEI N. 2.576 de 8 de Autoriza o Govêrno do Estado abrir o crédito especial de Cr$ 500.000,00 para construção do prédio do Grupo Esco- lar da Povoação de Barra do Juá, no muni cípio de Antenor Navarro.
+GOVÊRNO DA PARAIBA MEEI N. 2.576 de 8 de Autoriza o Govêrno do Estado abrir o crédito especial de Cr$ 500.000,00 para construção do prédio do Grupo Escolar da Povoação de Barra do Juá, no muni cípio de Antenor Navarro.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono •guinte Lei:
 

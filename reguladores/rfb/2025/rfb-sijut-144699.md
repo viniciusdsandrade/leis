@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144699
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144699/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144699"
-sha256_texto: "5fd40c49cf512df075f44858ce30e798ca2f79a00baefe17840c2b5137eae7f3"
+sha256_texto: "ed618fb9de6205c9bcf2ef5804807d7c36d5c853481b0d8bf39f14ae0fa73800"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Disit/SRRF06 nº 6012, de 17 de junho de 2025
@@ -150,7 +150,7 @@ documentos fiscais referentes a receitas de vendas efetuadas com suspensão, ise
 
 ORDEM DE INTIMAÇÃO
 
-Aprovo a Solução de Consulta, vinculando-a à Solução de Consulta Cosit nº 131, de 16 de maio de 2024, nos termos do art. 34 da Instrução Normativa RFB nº 2.058, de 2021. Publique- se na forma do art. 43 da referida Instrução Normativa. Dê-se ciência à consulente. Assinado digitalmente HELDER GERALDO MIRANDA DE OLIVEIRA Auditor-Fiscal da Receita Federal do Brasil Chefe da Divisão de Tributação da SRRF06
+Aprovo a Solução de Consulta, vinculando-a à Solução de Consulta Cosit nº 131, de 16 de maio de 2024, nos termos do art. 34 da Instrução Normativa RFB nº 2.058, de 2021. Publique-se na forma do art. 43 da referida Instrução Normativa. Dê-se ciência à consulente. Assinado digitalmente HELDER GERALDO MIRANDA DE OLIVEIRA Auditor-Fiscal da Receita Federal do Brasil Chefe da Divisão de Tributação da SRRF06
 
 
 HELDER GERALDO MIRANDA DE OLIVEIRA  

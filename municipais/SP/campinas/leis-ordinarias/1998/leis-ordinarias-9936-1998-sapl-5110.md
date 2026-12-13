@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/5110"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1998/5110/5110_texto_integral.pdf"
 sha256_fonte: "04a1465cadcee14d1df8f2aa5f961c5f5b2e47b3975176d0932254e329120a6a"
-sha256_texto: "ce47c0f8baebbcdafc6fff0ffe80abe9a9e8ded0f2459a8c101d23cf971b10bb"
+sha256_texto: "c71d89328fc53a18f7f8959f9453036eb781da3d272ff8f759db479f1bd5dc65"
 baixado_em: "2026-10-30"
 ---
 
@@ -67,7 +67,7 @@ X - solicitar à Câmara Municipal a realização de audiências públicas para 
 
 XI - examinar e encaminhar às autoridades competentes, quando for o caso, propostas, denúncias e queixas de usuários, sobre assuntos relativos às ações e serviços públicos de energia.
 
-**Artigo 4º** - Para realização de seus objetivos e competências, o CMSPEC, valer- se-á dos seguintes instrumentos:
+**Artigo 4º** - Para realização de seus objetivos e competências, o CMSPEC, valer-se-á dos seguintes instrumentos:
 
 I - convênios com órgãos e entidades técnicas e de pesquisas;
 

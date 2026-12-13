@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150622
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150622/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150622"
-sha256_texto: "df7556539e111d59234b65473be848202d395a7fd90ed2fd3cd980700775b7df"
+sha256_texto: "6365c88871161a54e7db9b370638f68696865674b7688dfa7a132e6e05be13a2"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98120, de 14 de abril de 2026
@@ -48,7 +48,7 @@ FUNDAMENTOS
 
 Identificação da mercadoria:
 
-3. A mercadoria objeto da consulta é um copolímero (CAS 131649-91-71) de acetato de vinila (motivo comonomérico que predomina em peso), maleato de monobutila e metacrilato de isobornila, dissolvido em solventes orgânicos (43,5 %, em peso), sem carga, utilizado como matéria- prima na fabricação de cosméticos para cuidados com a pele e para proteção solar, apresentado no estado líquido, acondicionado em tambores com capacidade de 181,4 kg.
+3. A mercadoria objeto da consulta é um copolímero (CAS 131649-91-71) de acetato de vinila (motivo comonomérico que predomina em peso), maleato de monobutila e metacrilato de isobornila, dissolvido em solventes orgânicos (43,5 %, em peso), sem carga, utilizado como matéria-prima na fabricação de cosméticos para cuidados com a pele e para proteção solar, apresentado no estado líquido, acondicionado em tambores com capacidade de 181,4 kg.
 
 Classificação da mercadoria:
 

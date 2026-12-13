@@ -21,13 +21,13 @@ LEI N.° 4.369 , de 18 de de 19 81 Cria o Distrito de São João Bosco, no Lunic
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica criado o Distrito Adninistrativo e Ju- diciário de São João Bosco, com sede no povoado de igual nome, que é elevado à categoria de Vila, no Município de Viraúna.
+**Art. 1º** - Fica criado o Distrito Adninistrativo e Judiciário de São João Bosco, com sede no povoado de igual nome, que é elevado à categoria de Vila, no Município de Viraúna.
 
 **Art. 2º** - O Distrito ora criado terá os seguintes li mites:
 
 a) - jo Nascente - Limita-se com o Distrito de Foço Dantas seguindo a linha divisionária do Município de Luiz Gomes no Rio Grande do Norte.
 
-b) - Ao Loentem- Com a linha divisionária do Estado da Paraíba com o Ceara no povoado de Tanques, e distritos de Pedri- nhas tambén no limite do Ceará.
+b) - Ao Loentem- Com a linha divisionária do Estado da Paraíba com o Ceara no povoado de Tanques, e distritos de Pedrinhas tambén no limite do Ceará.
 
 c) - Ao Norte - Com a linha divisionária do Estado da Paraíba con o Riogrande do Norte, à altura do Município de São guel-RF.
 

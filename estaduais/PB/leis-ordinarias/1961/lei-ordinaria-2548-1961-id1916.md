@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.548 dz 8 de Novembro de 1961 Autoriza o Govêrno do Estado a ele- var pensão e dá outras providências.
+LEI N. 2.548 dz 8 de Novembro de 1961 Autoriza o Govêrno do Estado a elevar pensão e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Chefe do Executivo autorizado a elevar de Cr$ 1.000,00 (hun mil cruzeiros) para Cr$ 5.000,00 (cinco mil cruzeiros) mensais, a pensão concedida a D. Francisca Marques de Carvalho, viúva do ex-Presidente Alvaro de Carvalho, conforme Lei nº 946, de 31 de outubro de 1953.
 
-**Art. 2º** - Para ocorrer à elevação das despesas decorren- tes desta Lei, fica o Poder Executivo autorizado a abrir o crédito necessário durante o segundo semestre dêste exercício.
+**Art. 2º** - Para ocorrer à elevação das despesas decorrentes desta Lei, fica o Poder Executivo autorizado a abrir o crédito necessário durante o segundo semestre dêste exercício.
 
 **Art. 3º** - Esta Lei entrará em vigor a partir de 1º de ju lho de 1961, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de 1961; 72ª da Proclamação da República. 8 de Novembro АРк

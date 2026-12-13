@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/25112"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/25112/25112_texto_integral.pdf"
 sha256_fonte: "4b77df2c1d33765bb34563f5570fece68f9cb05ba577563983d5252e70a20ee7"
-sha256_texto: "8c12e6e1f11bff3a8f056ff66541d00133990cd46245453a41c472a441377778"
+sha256_texto: "76270974cbd65898f7c2fc0a2b75fc7f1f97e3f970db6d0aa3b71790f88eeb44"
 baixado_em: "2026-10-22"
 ---
 
@@ -115,7 +115,7 @@ III – aplicar as penas previstas nesta Lei quando relacionadas ao número de b
 
 **Art. 9º** - Após a assinatura do Termo de Adesão e deferido o requerimento, cumpre à instituição fornecer, no mínimo, o equivalente a uma bolsa integral para cada 42 (quarenta e dois) estudantes regularmente pagantes e matriculados em seus cursos de graduação ou cursos seqüenciais de formação específica, o que constituirá o número de vagas a serem oferecidas aos interessados, sob a forma de bolsas integrais ou parciais.
 
-**§ 1º** Aplica-se o disposto neste artigo às turmas iniciais de cada curso e turno, considerando- se os ingressantes no 1° (primeiro) semestre letivo de 2009.
+**§ 1º** Aplica-se o disposto neste artigo às turmas iniciais de cada curso e turno, considerando-se os ingressantes no 1° (primeiro) semestre letivo de 2009.
 
 **§ 2º** Gradativamente, a cada período letivo, serão incorporados os estudantes ingressantes nas séries iniciais seqüenciais, até atingir a proporção estabelecida para o conjunto dos estudantes de cursos de graduação e seqüencial de formação específica da instituição, nos termos do caput deste artigo.
 

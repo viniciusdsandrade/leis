@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.igrapiuna.ba.leg.br/norma/1"
 fonte_texto: "https://sapl.igrapiuna.ba.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica_05_04_1990.pdf"
 sha256_fonte: "565e02ae427548f982ac8a8eec0003a97c873a01028d2cc8f34559a31d7130e6"
-sha256_texto: "fc7b7cd662e4068849a89918a91f9990d4c9d2c3717ab8e7447dcae207825244"
+sha256_texto: "3d0df75d7dad38022287ef8c480129ca5db6160eb428c209ccb8ba0a35950633"
 baixado_em: "2026-10-16"
 ---
 
@@ -423,7 +423,7 @@ o não atendimento no prazo de trinta dias, bem como a prestação de informaç�
 
 **§ 3°** - A Câmara Municipal reunir-se-á em sessão de legislativa a 1° de janeiro do ano subseqüente às eleições para a posse de seus membros, do ano subseqüente às eleições para a posse de seus membros, do prefeito e do Vice Prefeito e eleição da Mesa e das Comissões.
 
-**§ 4°** - A convocação extraordinária de Câmara Municipal far- se-á pelo seu Presidente, pelo Prefeito ou a requerimento da maioria dos Vereadores, em caso de urgência ou de interesse público relevante.
+**§ 4°** - A convocação extraordinária de Câmara Municipal far-se-á pelo seu Presidente, pelo Prefeito ou a requerimento da maioria dos Vereadores, em caso de urgência ou de interesse público relevante.
 
 **§ 5°** - Na sessão legislativa extraordinária, a Câmara somente deliberará sobre a matéria para a qual for convocada.
 
@@ -793,7 +793,7 @@ IV – praticar os atos pertinentes às atribuições que lhe forem outorgados o
 
 **§ 2°** - A destituição do Procurador Geral do Município, pelo Prefeito, deverá ser procedida de autorização da maioria absoluta da Câmara Municipal.
 
-**Art. 64°** - O ingresso na carreira de Procurador Municipal far- se-á mediante concurso público de provas e títulos,
+**Art. 64°** - O ingresso na carreira de Procurador Municipal far-se-á mediante concurso público de provas e títulos,
 
 assegurada a participação de sub-sessão, da Ordem dos Advogados do Brasil em sua realização, inclusive na elaboração do programa e quesitos das provas observadas, nas nomeações, a ordem de classificação.
 

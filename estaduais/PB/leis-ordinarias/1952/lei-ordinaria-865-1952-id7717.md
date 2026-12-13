@@ -35,7 +35,7 @@ LEI Nº 866, de 30 de dezembro de 1952. Regonhece de utilidade pública Assocja�
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder legislativo decreta e eu san ciono a seguinte lei:
 
-**Art. 19** - Fica reconhedida de utilidade pública a As- sociação Beneficente dos Funcionários do Trânsito e Guarda Civil, fun- dada a 21 de Junho de 1931, nesta Capital.
+**Art. 19** - Fica reconhedida de utilidade pública a Associação Beneficente dos Funcionários do Trânsito e Guarda Civil, fundada a 21 de Junho de 1931, nesta Capital.
 
 Art. 2e - Esta Lei entrará en vigor na data de sua pu blicação, revogados as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes son, 30 de derembro de 1952; 64º da Proclamação da República. JOSE AMÉRICO Osías Nacre Gones
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/16399"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/16399/16399_texto_integral.pdf"
 sha256_fonte: "24b45578788b6bbf3212118867bc5f87db441b2ff7d74b8a9475bde84750c2c3"
-sha256_texto: "505ec9b2a1fd1fcf6af76d4e6f1f86735b76f9fdac2a59c4a6e18ea2f4002793"
+sha256_texto: "bc4e73bc9f95a764a67dff49c0b26764c1bac79f2a25fa2af532c6d16f47f3f8"
 baixado_em: "2026-10-22"
 ---
 
@@ -201,7 +201,7 @@ III - Atividade: instrumento de programação para alcançar o objetivo de um pr
 
 IV - Projeto: instrumento de programação para alcançar o objetivo de um programa, envolvendo um conjunto de operações, limitadas no tempo, das quais resultam produtos que concorrem para a expansão ou aperfeiçoamento da ação de governo; e V - Operação Especial: despesas que não contribuem para a manutenção das ações de governo, das quais não resulta um produto, e não geram contraprestação direta sob a forma de bens ou serviços.
 
-**Parágrafo único.** Cada atividade, projeto e operação especial identificará a função e a sub- função às quais se vinculam.
+**Parágrafo único.** Cada atividade, projeto e operação especial identificará a função e a sub-função às quais se vinculam.
 
 **Art. 12.** Os orçamentos das entidades autárquicas, fundacionais e fundos municipais compreenderão:
 

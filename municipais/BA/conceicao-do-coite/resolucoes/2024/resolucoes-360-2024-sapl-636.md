@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.conceicaodocoite.ba.leg.br/norma/636"
 fonte_texto: "https://sapl.conceicaodocoite.ba.leg.br/ta/295/text"
 sha256_fonte: "76439d55ba1373480c961846e3b0fc73ce36fd9a28f9a179183b2dda48675a2e"
-sha256_texto: "c5dc69907e2780d619698e3d1ccbdc0bb336267eb40532ad66eb4c0f8793270e"
+sha256_texto: "95bf117a222e2ab5c9ae2f5b8373f37e4be99f3bc98f86ee9af7c9eb6c26839e"
 capturado_em_fonte: "2026-10-27T23:12:50.938208-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -39,7 +39,7 @@ Esta Resolução estabelece o dia e horário das Sessões Ordinárias nos termos
 
 Art. 2º.
 
-As Sessões Ordinárias da Câmara Municipal de Conceição do Coité, realizar-se-ão nos dias de segunda- feira, às 9h00m.
+As Sessões Ordinárias da Câmara Municipal de Conceição do Coité, realizar-se-ão nos dias de segunda-feira, às 9h00m.
 
 
 Parágrafo único

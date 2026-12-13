@@ -35,6 +35,6 @@ Art. 3e São diretrizes de implementação e execução da política ora institu
 
 IV - proporcionar o desenvolvimento económico e soc:ial sustentável dos estabelecimentos rurais chefiados por mulheres, com a melhoria cla qualidade de vida das famílias e a redução das desigualdades de gênero;
 
-V - fomentar ações preventivas e de combate à viol($nciacontra a mulher do campo e garantir o acesso às informações sobre seus direit-os;
+V - fomentar ações preventivas e de combate à viol($nciacontra a mulher do campo e garantir o acesso às informações sobre seus direitos;
 
 L;eíO}($1nâria CASA CIVIL/DÂT{./LEGl$LÂTIV<) 14297924 SEI }3101.00020cR2/21);14.61/ í)g. l

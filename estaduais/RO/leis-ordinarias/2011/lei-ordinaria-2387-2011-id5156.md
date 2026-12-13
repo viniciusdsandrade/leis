@@ -113,7 +113,7 @@ VI - comprovação de experiência técnica para desempenho da atividade objeto 
 
 T"
 
-§ Io. A comprovação da boa situação financeira da entidade, prevista no inciso V deste artigo, far- se-á através do cálculo de índices contábeis usualmente aceitos.
+§ Io. A comprovação da boa situação financeira da entidade, prevista no inciso V deste artigo, far-se-á através do cálculo de índices contábeis usualmente aceitos.
 
 § 2o. A exigência do inciso VI, deste artigo limitar-se-á à demonstração, pela entidade, de sua experiência gerencial na área relativa ao serviço a ser transferido, bem como da capacidade técnica do seu corpo funcional, podendo o edital estabelecer, conforme recomende o interesse público, e considerando a natureza dos serviços a serem transferidos, tempo mínimo de existência prévia das entidades interessadas a participar do procedimento de seleção.
 

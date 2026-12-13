@@ -93,7 +93,7 @@ ESTADO DE RONDÓNIA ASSEMBLÉIA LEGISLA-(r n
 
 LEI COMPLEMENTAR N° 130 DE 19 DE JUNHO DE b ./:;
 
-Partes vetadas pelo Governandor do Es~"~be mantidas ao texto pela Assembléia Legislativa, do Projeto que se transformou na Lei Complementar nO 130, de 19 de junho de 1995, que "Institui a Gratificação de Produtivxitde de Regência de Sala de Aula para servidores ocupantes dos cargos efetivos do Gruio Ocupacional - Magistério, altera dispositivo da Lei Complementar n" 67, de 09 de de:» il.ro de 1992, e dá outras providências", nas partes referentes aos §§ 1°,2° e 3° do Art. )C, § único do Art. 3°, ineisos IV, V e.parágrafo único do Art:-5°, § 1° do Art. 6° e inciso fI .lo Art. 34 da Lei Comple- mentar nO;67, de 09 de dezembro de 1992, alterado pela Lei ;:~tu •. ) ementar nO78, de 25 de maio de 1993,-disposto no Art. 9° desta Lei Complementar.
+Partes vetadas pelo Governandor do Es~"~be mantidas ao texto pela Assembléia Legislativa, do Projeto que se transformou na Lei Complementar nO 130, de 19 de junho de 1995, que "Institui a Gratificação de Produtivxitde de Regência de Sala de Aula para servidores ocupantes dos cargos efetivos do Gruio Ocupacional - Magistério, altera dispositivo da Lei Complementar n" 67, de 09 de de:» il.ro de 1992, e dá outras providências", nas partes referentes aos §§ 1°,2° e 3° do Art. )C, § único do Art. 3°, ineisos IV, V e.parágrafo único do Art:-5°, § 1° do Art. 6° e inciso fI .lo Art. 34 da Lei Complementar nO;67, de 09 de dezembro de 1992, alterado pela Lei ;:~tu •. ) ementar nO78, de 25 de maio de 1993,-disposto no Art. 9° desta Lei Complementar.
 
 A Assembléia Legislativa do Estado (~0:::-.:..ondônia· manteve, e eu, Marcos Donadon, Presidente da Assembléia, nos termos do § 7 t~J Art. 42 da Constituição j
 
@@ -105,11 +105,11 @@ Estadual, promulgo as seguintes partes da Lei Complementa, !lO 130, de 19 de jun
 
 **§ 2°** - A gratificação de que trata o "capt.t" deste artigo, fica excepci- '..~ onalmente estendida aos servidores e/ou funcionários do Grupo Ocupacional Atividades de Nível Superior - ANS 300, em efetivo exercício nas unidades escolares e demais órgãos da Secretaria'de Estado da Educação.
 
-**§ 3°** - Os servidores e/ou funcionários eb quadro de pessoal civil do Estado, exercendo magistério em sala de aula à disposição G.(,:~ raunicípios com até no má- ximo cinco anos de emancipação, farão jus à Gratificação d') ; :\'C ('utividade instituída por esta Lei. ~A •• \_~\_
+**§ 3°** - Os servidores e/ou funcionários eb quadro de pessoal civil do Estado, exercendo magistério em sala de aula à disposição G.(,:~ raunicípios com até no máximo cinco anos de emancipação, farão jus à Gratificação d') ; :\'C ('utividade instituída por esta Lei. ~A •• \_~\_
 
 **Art. 3°** - .
 
-**Parágrafo único** - Terá direito à percepção dos beneficios do "caput" deste artigo, a mãe ou tutora responsável pela c .ação, educação de portadores de deficiên- cia física e de excepcionais que estejam sob trat . nto terapêu 'ico nos termos do Art. 22 da Constituição Estadual.
+**Parágrafo único** - Terá direito à percepção dos beneficios do "caput" deste artigo, a mãe ou tutora responsável pela c .ação, educação de portadores de deficiência física e de excepcionais que estejam sob trat . nto terapêu 'ico nos termos do Art. 22 da Constituição Estadual.
 
 I
 
@@ -123,9 +123,9 @@ v ~156 (cento e cinqüenta e seis) pontos para os servidores ou fun- h ' :"'.- c
 
 **Art. 6°** - .
 
-§ XC - Até a regulamentação da presente Lei Complementar, os servi- dores farão jus a e1".'i~:fic~ção correspondente à pontuação máxima .
+§ XC - Até a regulamentação da presente Lei Complementar, os servidores farão jus a e1".'i~:fic~ção correspondente à pontuação máxima .
 
-.A.II. 9° - O incis ,IV do artigo 34 da. Lei Complementar n° 67, de 09 de dezembro de l~)X~) ühc lado pela Lei mplementar nO.78, dJ 25 de maio de '1993, pas- sa a vigorar confc ,T~.-~ -1..v.•.-. I~.J ("!C·'j'1"'· u .•.... ~ .•. v . . \ \ \
+.A.II. 9° - O incis ,IV do artigo 34 da. Lei Complementar n° 67, de 09 de dezembro de l~)X~) ühc lado pela Lei mplementar nO.78, dJ 25 de maio de '1993, passa a vigorar confc ,T~.-~ -1..v.•.-. I~.J ("!C·'j'1"'· u .•.... ~ .•. v . . \ \ \
 
 c .dade de Regência de Sala de Aula e de l\poio à'Educação; "
 

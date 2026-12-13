@@ -21,6 +21,6 @@ LEI N.° 3.989 , de 29 de maio Reconhece de Utilidade Pú blica a Sociedade Esp�
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecido de utilidade pública a So- ciedade Espírita Sapeense "Seis", Instituição Cultural e Beneficien te com sede na cidade de Sapé.
+**Art. 1º** - Fica reconhecido de utilidade pública a Sociedade Espírita Sapeense "Seis", Instituição Cultural e Beneficien te com sede na cidade de Sapé.
 
 **Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João maio de 1978; 900 da Proclamação da República. Pessoa, 29 de feition Culpa Cate

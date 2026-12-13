@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA LEl N. 2.178 de 20 de Outubro de 19 59 Autoriza o Chefe do E xecutivo a conceder um auxílio de Cr$- 600.000,00 à Sociedade Mantenedora do Hospital Geral de Catole do Rocha.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei: Art. l2 - Fica o Chefe do Executivo autorizado a con- ceder à Sociedade Mantenedora do Hospital Geral de Catolé do Rocha, um auxílio de ($ 600.000,00 (seiscentos mil cruzeiros), para cons - trução do referido Hospital.
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei: Art. l2 - Fica o Chefe do Executivo autorizado a conceder à Sociedade Mantenedora do Hospital Geral de Catolé do Rocha, um auxílio de ($ 600.000,00 (seiscentos mil cruzeiros), para cons - trução do referido Hospital.
 
 **Art. 29** - Fica ainda o Chefe do ixecutivo autorizado a abrir o crédito especial necessário ao cumprimento desta lei, o qual terá vigência en dois (2) exercícios.
 
-**Art. 3º** - Ista Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba em João Pes- soa, 20 de Outubro de 1959, 71º da Proclamação da República.
+**Art. 3º** - Ista Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba em João Pessoa, 20 de Outubro de 1959, 71º da Proclamação da República.
 
 PUBL! LO 1J D.O EM 23. 19.59

@@ -19,9 +19,9 @@ GOVERNO DA PARAIBA de 1959
 
 LEI N. 2.092 de 5 de Maio Autoriza abertura de crédito.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Chefe do Executivo autorizado a a- brir, no presente exércício, crédito especial até a importância de O$ 1.000.000,00 (hum milhão de cruzeiros) destinado a ocorrer às despesas com a ultimação da construção da Escola Normal "Monte Car melo", da cidade de Princesa Isabel, dêste Estado.
+**Art. 1º** - Fica o Chefe do Executivo autorizado a abrir, no presente exércício, crédito especial até a importância de O$ 1.000.000,00 (hum milhão de cruzeiros) destinado a ocorrer às despesas com a ultimação da construção da Escola Normal "Monte Car melo", da cidade de Princesa Isabel, dêste Estado.
 
 **Art. 22** - O crédito especificado no artigo anterior- terá a sua vigência durante dois (2) exercícios financeiros.
 

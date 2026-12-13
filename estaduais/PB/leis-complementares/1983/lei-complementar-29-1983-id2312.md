@@ -37,12 +37,12 @@ LEI COMPLEMENTAR N° 29/83 Altera a redação de dispositivo da Lei Orgânica do
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço caber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art.1º** - O § 2º do art. 61 da Lei Complementar n° 26, de 4 de dezembro de 1981, passa a vigorar a seguinte redação: " § 2º - A verba de representação dos prefeitos de muni- cípios com população superior a duzentos mil habitantes será fixada, anualmente, pela Câmara Municipal, no ini - cio de cada sessão legislativa, e correspondera a 80% ' (oitenta por cento) da remuneração do Secretário de Esta do, não podendo ultrapassar, no fim da legislatura, o sub sídio do prefeito".
+**Art.1º** - O § 2º do art. 61 da Lei Complementar n° 26, de 4 de dezembro de 1981, passa a vigorar a seguinte redação: " § 2º - A verba de representação dos prefeitos de municípios com população superior a duzentos mil habitantes será fixada, anualmente, pela Câmara Municipal, no ini - cio de cada sessão legislativa, e correspondera a 80% ' (oitenta por cento) da remuneração do Secretário de Esta do, não podendo ultrapassar, no fim da legislatura, o sub sídio do prefeito".
 
 **Art. 2º** - Fica acrescido ao art. 61 da Lei Orgânica dos Municípios (Lei Complementar nº 26, de 4 de dezembro de 1981) seguinte parágrafo: "Parágrafo Único - Aos Vice-Prefeitos dos Municípios com mais de duzentos mil habitantes será concedida uma repre sentação correspondente a 50% (cinquenta por cento) da que percebe o prefeito".
 
-**Art. 3º** - As Câmaras Municipais dos Municípios com mais de duzentos mil habitantes que na presente sessão Legislativa já fixaram a verba de representação dos Prefeitos e Vice-Prefeitos , poderão corrigir a referida verba nos termos da presente Lei Com- plementar.
+**Art. 3º** - As Câmaras Municipais dos Municípios com mais de duzentos mil habitantes que na presente sessão Legislativa já fixaram a verba de representação dos Prefeitos e Vice-Prefeitos , poderão corrigir a referida verba nos termos da presente Lei Complementar.
 
-**Art. 4º** - Esta Lei entra em vigor nadata de sua publica- ção, revogadas as disposiçoes em contrario.
+**Art. 4º** - Esta Lei entra em vigor nadata de sua publicação, revogadas as disposiçoes em contrario.
 
 PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em 18 de maio de 1983; 95º da Proclamação da República. LUIZ SILVIO RAMALHO Secretário do Interior e Justiça REPUBLICADA POR INCORREÇÃO Publicada no D.O. de 19.05.1983

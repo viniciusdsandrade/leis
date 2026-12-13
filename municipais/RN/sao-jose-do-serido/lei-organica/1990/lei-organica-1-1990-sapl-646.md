@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROMULGAÇÃO: Promulga
 fonte: "https://sapl.saojosedoserido.rn.leg.br/norma/646"
 fonte_texto: "https://sapl.saojosedoserido.rn.leg.br/media/sapl/public/normajuridica/1990/646/lei_organica.pdf"
 sha256_fonte: "2394f84e02c4fd4651e304fd959f63dc0bd217d2ae0482a8a91d9619e203e348"
-sha256_texto: "07c30f4f03bb43f12330648acc6f15e345025ce8fe6c0254a6c08dac17ec0b50"
+sha256_texto: "5b2061cf9aa87d0103cb72f439942030aba59c24c6a6c148c05c1d65269ad94f"
 baixado_em: "2026-10-15"
 ---
 
@@ -23,7 +23,7 @@ Estabelece a Lei Orgânica do Município. A Câmara Municipal de São José do S
 
 ### TÍTULO I DISPOSIÇÕES PRELIMINARES
 
-**Art. 1** – O Município de São José do Seridó-RN, pessoa jurídica de direito público interno, é unidade territorial que integra a organização político- administrativa da República Federativa do Brasil,dotada de autonomia política, administrativa, financeira e legislativa nos termos assegurados pela Constituição da República, pela Constituição do Estado e por essa Lei Orgânica.
+**Art. 1** – O Município de São José do Seridó-RN, pessoa jurídica de direito público interno, é unidade territorial que integra a organização político-administrativa da República Federativa do Brasil,dotada de autonomia política, administrativa, financeira e legislativa nos termos assegurados pela Constituição da República, pela Constituição do Estado e por essa Lei Orgânica.
 
 **Art. 2** – O território do Município poderá ser dividido em distritos, criados, organizados e suprimidos por lei municipal, observada a legislação estadual, a consulta plebiscitária e o disposto nesta Lei Orgânica.
 

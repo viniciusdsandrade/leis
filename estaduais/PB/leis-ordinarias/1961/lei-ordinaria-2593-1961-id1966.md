@@ -23,4 +23,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Fica o Govêro do Estado autorizado a construir um Lactário e Pôsto de Puericultura no Baifro de Mandacarú, nesta ci dade.
 
-**Art. 22** - É autorizado o Govêrno do Estado a abrir pela Secretaria de Saúde e Assistência Social, um crédito especial até a importância de C$ 1.000.000,00 (hum milhão de cruzeiros) para ocor - rer às despesas com a presente lei, revogadas as disposições em con- trário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 72º da Proclamação da República. Tedio e e coll PASCOA
+**Art. 22** - É autorizado o Govêrno do Estado a abrir pela Secretaria de Saúde e Assistência Social, um crédito especial até a importância de C$ 1.000.000,00 (hum milhão de cruzeiros) para ocor - rer às despesas com a presente lei, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de novembro de 1961; 72º da Proclamação da República. Tedio e e coll PASCOA

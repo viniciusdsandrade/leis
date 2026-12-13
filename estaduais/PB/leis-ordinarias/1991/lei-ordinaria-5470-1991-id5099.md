@@ -21,9 +21,9 @@ Dispõe sobre conces são de remissã o de Crédito Tribut ário e de Anisti a d
 
 O GOVER NADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-**Art. 19** - Fica conced ida às empres as conces sionári as de energi a elétric a, estabe lecidas no Estado da Paraíb a,remi ssão to tal do crédito tributá rio, consti tuído até esta data, decorr ente do Imposto sobre Operaç ões Relativ as à Circula ção de Mercad orias e so- bre Prestaç ões de Serviço s de Transp orte Interes tadual e Interm uni- cipal e de Comuni cação - ICMS.
+**Art. 19** - Fica conced ida às empres as conces sionári as de energi a elétric a, estabe lecidas no Estado da Paraíb a,remi ssão to tal do crédito tributá rio, consti tuído até esta data, decorr ente do Imposto sobre Operaç ões Relativ as à Circula ção de Mercad orias e sobre Prestaç ões de Serviço s de Transp orte Interes tadual e Interm unicipal e de Comuni cação - ICMS.
 
-**Art. 29** - Aos débito s resulta ntes do ICMS, das empr~ sas de que trata o artigo anteri or, que não foram objeto de lança- mento oficia l até esta data, fica conced ida anistia de multa e de- mais acrésci mos legais .
+**Art. 29** - Aos débito s resulta ntes do ICMS, das empr~ sas de que trata o artigo anteri or, que não foram objeto de lançamento oficia l até esta data, fica conced ida anistia de multa e demais acrésci mos legais .
 
 **Art. 39** - Para os efeito s do art. 19, consid era-se crédito tributá rio o somató rio dos valore s atualiz ados do imposto e da multa, bem como dos demais acrésci mos legais .
 
@@ -35,7 +35,7 @@ CAE/nv s
 
 -2-
 
-**Art. 69** - Esta Lei entra em vigo r na data de sua pu- blica ção.
+**Art. 69** - Esta Lei entra em vigo r na data de sua publica ção.
 
 **Art. 79** - Revo gam- se as disp osiçõ es em cont rário .
 

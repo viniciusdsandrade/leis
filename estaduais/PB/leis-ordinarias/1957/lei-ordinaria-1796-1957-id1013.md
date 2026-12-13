@@ -19,7 +19,7 @@ ESTADO DA PARAIBA
 
 LEI N$ 1,796, DE 26 DE DEZEMBRO de 1957. Reestrutura o Quadro do Pessoal đo dos Gabinetes Çivil e M1l1tar Governador e da outras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legisla- tivo do Estado decreta e promulga a seguinte Leis
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Leis
 
 **Art. 10** - O Quadro do Pessoal dos Gabinetes Civil • M111- tar do Governador passa a constituir o Quadro do Pessoal da Secreta- •ig ria do Govêrno, com os seguintes cargos isolados, de provimento tivo e respectivos padrões de vencimentos: Padrão zo 1 Diretor da Secretaria, 1 Chefe de Cerimonial, 1 Assistente Administrativo, 1 Assistente Administrativo, • pr 1 Assistente Administrativo, 1 Mordomo, ồạL\* 3 Datilografos, •K™ 1 Ajudante de Mordomo, 1 Motorista, 1 B1bliotecário, ẠỊẠT 1 Arquivista, nja 1 Fotógrafo, nju 1 Motorista, 2 Porteiros, 5 Contínuos, 1 Jardineiro, 3 Zeladores,
 
@@ -45,7 +45,7 @@ c) Diretoria da Secretaria.
 
 **Art. 88** - Ficam criadas as funções gratificadas (FG-7) de Chefe das Secções de Orçamento e Despesa, e de Publicidade • Correspondência.
 
-**Art. 98** - Ficam elevadas aos simbolos FQ-10 e F0-15,eg ta última com remumeração correspondente a l) 1.500,00 (hum n11 • quinhentos cruzeiros), as atuais funções gratificadas de Ajudante de Ordens e de Chefe do Gabinete Militar do Govornador, respecti- vamente.
+**Art. 98** - Ficam elevadas aos simbolos FQ-10 e F0-15,eg ta última com remumeração correspondente a l) 1.500,00 (hum n11 • quinhentos cruzeiros), as atuais funções gratificadas de Ajudante de Ordens e de Chefe do Gabinete Militar do Govornador, respectivamente.
 
 **Art. 100** - São extintos os cargos de Oficial de Gabina te, de Assessor Técnico de Estatística, de Amanuense (2), de Che fe de Garage e de Sub-Chefe de Garage. Art. l1 - O atual Oficial de Gabinete passa a ocupar o cargo de Secretário Particular do Governador.
 

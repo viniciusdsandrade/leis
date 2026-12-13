@@ -245,7 +245,7 @@ I – deliberar sobre a compatibilização de recursos de distintas fontes desti
 
 II – deliberar pela delegação de serviços públicos de interesse comum;
 
-III – deliberar pela celebração de consórcios públicos, acordos, parcerias público- privadas, convênios e outros instrumentos com pessoas jurídicas de direito público, empresas públicas ou sociedades de economia mista, universidades e fundações, tendo como objeto a execução conjunta, ou por delegação, das funções públicas de interesse comum;
+III – deliberar pela celebração de consórcios públicos, acordos, parcerias público-privadas, convênios e outros instrumentos com pessoas jurídicas de direito público, empresas públicas ou sociedades de economia mista, universidades e fundações, tendo como objeto a execução conjunta, ou por delegação, das funções públicas de interesse comum;
 
 IV – aprovar o cronograma de desembolso dos recursos do FUNDERM, bem como sua prestação de contas;
 

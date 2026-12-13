@@ -21,13 +21,13 @@ Reconhece de Utilidade Pública a In~ tituição Filantrópica CIRILA PEREIRA de
 
 O GOVEHNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei;
 
-Art. lQ - Fica reconhecida de utilidade pública, a Instituição Filantrópica CIRILA PEREIRA de Assistência à Gestan- te, à Criança e ao Adolescente, com sede e foro na cidade de Su- mé-Pb.
+Art. lQ - Fica reconhecida de utilidade pública, a Instituição Filantrópica CIRILA PEREIRA de Assistência à Gestante, à Criança e ao Adolescente, com sede e foro na cidade de Sumé-Pb.
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, :os de janeiro de 1993 i 105Q da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, :os de janeiro de 1993 i 105Q da Proclamação da República.
 
 ( ,?~ GOVERNADO
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137904
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137904/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137904"
-sha256_texto: "efa5c2198aeab1c368d9abe44060877d1b67a01227c2ff29721236585164c37a"
+sha256_texto: "9e5f4c6a6f10bb474846ff10a8827d9b75ada3e396e89a305adf3f6d3dbfe629"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98087, de 9 de abril de 2024
@@ -64,7 +64,7 @@ Do transformador 30. O transformador elétrico a seco inclui-se, pela RGI 1, na 
 
 CONCLUSÃO
 
-35. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1 (textos das posições 85.02 e 85.04), RGI 2 a) e RGI 6 (textos das subposições de primeiro nível 8502.3 e 8504.3 e das subposições de segundo nível 8502.31.00 e 8504.34.00) da Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Res. Gecex nº 272, de 2021, e da Tipi, aprovada pelo Dec. nº 11.158, de 2022, e em subsídios extraídos das Nesh, aprovadas pelo Dec. nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, e alterações posteriores, a mercadoria classifica- se da seguinte forma:
+35. Com base nas Regras Gerais para Interpretação do Sistema Harmonizado RGI 1 (textos das posições 85.02 e 85.04), RGI 2 a) e RGI 6 (textos das subposições de primeiro nível 8502.3 e 8504.3 e das subposições de segundo nível 8502.31.00 e 8504.34.00) da Nomenclatura Comum do Mercosul (NCM) constante da Tarifa Externa Comum (TEC), aprovada pela Res. Gecex nº 272, de 2021, e da Tipi, aprovada pelo Dec. nº 11.158, de 2022, e em subsídios extraídos das Nesh, aprovadas pelo Dec. nº 435, de 1992, e atualizadas pela IN RFB nº 2.169, de 2023, e alterações posteriores, a mercadoria classifica-se da seguinte forma:
 
 a) no código NCM 8502.31.00: Grupo eletrogêneo para geração de energia elétrica a partir de energia eólica (gerador eólico ou aerogerador), com potência nominal de 5.000 kVA, formado por três pás, hub, nacele e torre de sustentação em aço com seção circular e altura de 95 m, 110 m ou 140 m, apresentado por montar. O hub e a nacele abrigam o rotor e o estator do gerador, o sistema de resfriamento, sensores de vento, guindaste, sistema de guinada (yaw), sistema pitch e LIDAR. O transformador, apresentado com o grupo eletrogêneo e a ser assentado ao solo, classifica-se à parte, em seu próprio código NCM.
 

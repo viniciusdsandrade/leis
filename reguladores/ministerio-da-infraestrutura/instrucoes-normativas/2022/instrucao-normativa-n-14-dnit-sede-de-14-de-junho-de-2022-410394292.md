@@ -289,7 +289,7 @@ A empresa supervisora deverá emitir parecer quanto à adequabilidade das equipe
 
 Este item aplica-se somente para obras lineares, caso se trata de uma obra pontual este item não deve ser incluído no relatório.
 
-De acordo com o modelo RM-11, indicar através de diagrama unifilar as frentes de execução dos serviços relevantes, e informando o período em que foram realizados. É importante seguir a escala existente no modelo RM-11 para facilitar a informação do período de execução ou ataque do serviço. Caso seja necessário, o diagrama unifilar pode conter mais de uma página em função da extensão da obra. Para facilitar a localização dos serviços executados, o unifilar deve apresentar a escala em quilômetros e estacas. É necessária a quantificação do total executado dos serviços controlados neste gráfico. Complementar ao Gráfico de Avanço Físico das Obras, deve- se enviar o Avanço Físico Acumulado de maneira tabular, conforme o modelo RM-12.
+De acordo com o modelo RM-11, indicar através de diagrama unifilar as frentes de execução dos serviços relevantes, e informando o período em que foram realizados. É importante seguir a escala existente no modelo RM-11 para facilitar a informação do período de execução ou ataque do serviço. Caso seja necessário, o diagrama unifilar pode conter mais de uma página em função da extensão da obra. Para facilitar a localização dos serviços executados, o unifilar deve apresentar a escala em quilômetros e estacas. É necessária a quantificação do total executado dos serviços controlados neste gráfico. Complementar ao Gráfico de Avanço Físico das Obras, deve-se enviar o Avanço Físico Acumulado de maneira tabular, conforme o modelo RM-12.
 
 Para Obra em Eclusas e IP4 utilizar os RM-13 e RM-14 respectivamente.
 
@@ -303,7 +303,7 @@ Devem ser relatadas todas as interferências que podem atrasar o cronograma fís
 
 5.12. REGISTROS DE NÃO CONFORMIDADES - RNC
 
-Devem ser registradas as fichas de ocorrências de campo seguindo o modelo RM- 16, identificando todas as ocorrências de não conformidades encontradas pela empresa supervisora em relação aos serviços das empresas executoras, seja pelo não cumprimento do Projeto Executivo ou pelas normas técnicas vigentes, sugerindo soluções. Deve-se ater ao registro fotográfico no campo apropriado, além de sua localização. Quando a empresa executora sanar o problema, deve- se alterar o status do RNC, registrando-se no campo apropriado as fotos da solução do RNC.
+Devem ser registradas as fichas de ocorrências de campo seguindo o modelo RM- 16, identificando todas as ocorrências de não conformidades encontradas pela empresa supervisora em relação aos serviços das empresas executoras, seja pelo não cumprimento do Projeto Executivo ou pelas normas técnicas vigentes, sugerindo soluções. Deve-se ater ao registro fotográfico no campo apropriado, além de sua localização. Quando a empresa executora sanar o problema, deve-se alterar o status do RNC, registrando-se no campo apropriado as fotos da solução do RNC.
 
 5.13. DOCUMENTAÇÃO FOTOGRÁFICA
 

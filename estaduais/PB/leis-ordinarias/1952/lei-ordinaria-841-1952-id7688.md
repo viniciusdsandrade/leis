@@ -35,9 +35,9 @@ LEI Nº 841, de 29 de novembro de 1952. Concede pensão.
 
 LEI Nº 842, de 29 de novembro de 1952. Autoriza\_o Govêrno do Estado a conceder pensao.
 
-**Art. 1º** - Em favor de Iara Azevêdo, filha do ex- sargento reformado da Polícia Militar do Estado, José Sabino de A- zevêdo, fica o Govêrho do Estado autorizado a conceder a pensão de Cr$ 400,00 (quatrocentos cruzeiros) mensais, que será entregue a D. Maria Senhorinha Azevédo, enquanto o pátrio poder.
+**Art. 1º** - Em favor de Iara Azevêdo, filha do ex-sargento reformado da Polícia Militar do Estado, José Sabino de A- zevêdo, fica o Govêrho do Estado autorizado a conceder a pensão de Cr$ 400,00 (quatrocentos cruzeiros) mensais, que será entregue a D. Maria Senhorinha Azevédo, enquanto o pátrio poder.
 
-**Art. 2º** - O Governador do Estado abrirá, no cor- rente exercicio, o crédito necessario ao cumprimento desta Lei.
+**Art. 2º** - O Governador do Estado abrirá, no corrente exercicio, o crédito necessario ao cumprimento desta Lei.
 
 **Art. 38** - Revogam-se as disposições em contrário.
 

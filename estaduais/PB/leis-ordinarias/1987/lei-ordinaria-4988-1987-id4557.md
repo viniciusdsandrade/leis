@@ -75,7 +75,7 @@ II - DIREÇÃO E ASSESSORAMENTO ESPECIAL - DAE, constituído dos cargos de dire�
 
 III - FUNÇÕES DE ASSESSORAMENTO DE GABINETE - FAG, os que tem a seu cargo a atividade de assessoramento parla mentar e administrativo; inte
 
-IV - SERVIÇOS JURÍDICOS - SEJ, Os que gram os cargos responsáveis pela representação judicial e extra- judicial e assessoria jurídica, inclusive a nivel administrati vo; e
+IV - SERVIÇOS JURÍDICOS - SEJ, Os que gram os cargos responsáveis pela representação judicial e extra-judicial e assessoria jurídica, inclusive a nivel administrati vo; e
 
 V - Os demais cargos que integram os grupos de PROVIMENTO EFETIVO (itens IV a IX) para cujo preenchimento são exigidas escolaridade a ser definida em Regulamento, bem co mo experiência de serviço público.
 
@@ -103,7 +103,7 @@ Parágrafo Único - Na avaliação a que alude este artigo serão consideradas p
 
 **Art. 70** disciplinará também o funcionamento, a competência dos órgãos e as atribuições dos titulares dos cargos criados no Pará grafo Unico, do artigo 89.
 
-**Art. 11** - Terão seus contratos extintos data da publicação desta Lei, os servidores a que se refere item III, do art. 20, desta mesma Lei, mantidas as situações fun cionais atualmente existentes e aquelas decorrentes da transfor- mação de nomenclatura dos cargos. Parágrafo Unico - O cargo efetivo de Adminis trador do Prédio será extinto quando vagar, passando doravante as suas atribuições a serem exercidas pelo coupante do cargo, em comissão, de Diretor da Divisão de Conservação e Limpeza, criado por esta Lei, e que vier a ser nomeado pela Mesa. inte
+**Art. 11** - Terão seus contratos extintos data da publicação desta Lei, os servidores a que se refere item III, do art. 20, desta mesma Lei, mantidas as situações fun cionais atualmente existentes e aquelas decorrentes da transformação de nomenclatura dos cargos. Parágrafo Unico - O cargo efetivo de Adminis trador do Prédio será extinto quando vagar, passando doravante as suas atribuições a serem exercidas pelo coupante do cargo, em comissão, de Diretor da Divisão de Conservação e Limpeza, criado por esta Lei, e que vier a ser nomeado pela Mesa. inte
 
 **Art. 12** - Os cargos criados nesta Lei grantes de Grupos Ocupacionais ja existentes, serão providos por funcionários da Assembléia Legislativa, dentro do prazo improrro gável de 60 (ssenta) dias a partir da vigência desta Lei, segun do critério de avaliação de desempenho a ser definido em próprio da Mesa.
 
@@ -141,7 +141,7 @@ PUBLICADO NO D. OFICIAL DE TA ERA Fm 15112 SECRETARIA DO GOVERNO REP: 16-122-87 
 
 Lei N° 4.988, de 11 de dezembro de 1987. Dispõe sobre a reestruturação do Quadro de Pessoal da Secretaria' da Assmbléia Legislativa do Esta do da Paraíba, reajusta vencimen tos, gratificações, proventos e adota outras providências.
 
-**Art. 15** - Aos servidores do Quadro Permanente inte- grantes dos Grupos Ocupacionais PL-GST, PL-GSS e PL-STA, bem co mo aqueles que compõem os Grupos Ocupacionais PL-GSA e PL-SAS,' será concedida uma Representação de 70% (setenta por cento) e 100% (cem por cento), respectivamente, incidente sobre o venci- mento básico do cargo ocupado, com base no que dispõe o artigo' 163, da Lei Complementar n° 39, de 26.12.85 (Estatuto dos Funci onários Públicos Civis do Estado). PUBLICADO NO D.O. de 15.12.87 REPUBLICADO POR INCORREÇÃO ASSEMBLEIA LEGISLATIVA DA PARAIBA
+**Art. 15** - Aos servidores do Quadro Permanente integrantes dos Grupos Ocupacionais PL-GST, PL-GSS e PL-STA, bem co mo aqueles que compõem os Grupos Ocupacionais PL-GSA e PL-SAS,' será concedida uma Representação de 70% (setenta por cento) e 100% (cem por cento), respectivamente, incidente sobre o vencimento básico do cargo ocupado, com base no que dispõe o artigo' 163, da Lei Complementar n° 39, de 26.12.85 (Estatuto dos Funci onários Públicos Civis do Estado). PUBLICADO NO D.O. de 15.12.87 REPUBLICADO POR INCORREÇÃO ASSEMBLEIA LEGISLATIVA DA PARAIBA
 
 PUBLICADO NO D. OFICIAL LTA CITA 1: 15/12 / 1:87
 

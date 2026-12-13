@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.557 , de 10 de de 19 68 DEZEMBRO Dispensa exigências de reconhe- cimento de firmas.
+LEI N.° 3.557 , de 10 de de 19 68 DEZEMBRO Dispensa exigências de reconhecimento de firmas.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 

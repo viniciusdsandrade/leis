@@ -21,7 +21,7 @@ LEI N.° 3.410 , de 26 de de 19 66 janeiro Altera nível de vencimen tos de carg
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Aos cargos integrantes do grupo técnico-profis sional enumerados no art. 13, da Lei nº 3.347, de 21 de junho de 1965, fi - cam acrescentados os de Auxiliar Intinerante, lotados no Serviço Estadual de Defesa Sanitária Animal, passando a denominar-se Auxiliar Itinerante de Vete- rinário, com o mesmo nível de vencimentos estipulados naquêle artigo.
+**Art. 1º** - Aos cargos integrantes do grupo técnico-profis sional enumerados no art. 13, da Lei nº 3.347, de 21 de junho de 1965, fi - cam acrescentados os de Auxiliar Intinerante, lotados no Serviço Estadual de Defesa Sanitária Animal, passando a denominar-se Auxiliar Itinerante de Veterinário, com o mesmo nível de vencimentos estipulados naquêle artigo.
 
 **Art. 2º** - As funções de Auxiliar de Veterinário, ora exercidas em regime de contrato, também lotados no Serviço Estadual de Defe sa Sanitária AnimalạiỊterão os seus salários reajustados nos têrmos do art. 1? desta Lei.
 

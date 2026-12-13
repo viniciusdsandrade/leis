@@ -23,8 +23,8 @@ Homologa o Resultado Final do Processo Seletivo para Professor Substituto na ár
 
 O Diretor do Campus Senador Helvídio Nunes de Barros, no uso de suas atribuições legais, considerando o Processo N° 23111.007772/2023-21, o Edital n° 04/2023, publicado Extrato no Diário Oficial da União n° 49, Seção 3, página 85, de 13 de Março de 2023, resolve:
 
-**Art. 1º** - Homologar o resultado final do Processo Seletivo para a contratação de Profes-sor Substituto, Classe Auxiliar, Nível I, em regime de Tempo Integral-40h, com lotação na Coordenação do Curso de Sistemas de Informação do Campus Senador Helvídio Nunes de Barros, na cidade de Picos-PI, da forma como segue:
+**Art. 1º** - Homologar o resultado final do Processo Seletivo para a contratação de Professor Substituto, Classe Auxiliar, Nível I, em regime de Tempo Integral-40h, com lotação na Coordenação do Curso de Sistemas de Informação do Campus Senador Helvídio Nunes de Barros, na cidade de Picos-PI, da forma como segue:
 
-Área de Sistemas de Informação - habilitar os candidatos: ALAN RAFAEL FERREIRA DOS SANTOS (1º lugar); ELINEIDE SILVA DOS SANTOS (2º lugar); ALYSSON RAMIREZ DE FREITAS SANTOS (3º lugar); ALEXANDRE RIBEIRO CAJAZEIRA RAMOS (4º lugar); JULIO VITOR MONTEIRO MARQUES (5º lu-gar); GEOVÁ JUNIO DA SILVA TAVARES (6º lugar); e classificar para contratação o primeiro, o segundo e o terceiro colocados.
+Área de Sistemas de Informação - habilitar os candidatos: ALAN RAFAEL FERREIRA DOS SANTOS (1º lugar); ELINEIDE SILVA DOS SANTOS (2º lugar); ALYSSON RAMIREZ DE FREITAS SANTOS (3º lugar); ALEXANDRE RIBEIRO CAJAZEIRA RAMOS (4º lugar); JULIO VITOR MONTEIRO MARQUES (5º lugar); GEOVÁ JUNIO DA SILVA TAVARES (6º lugar); e classificar para contratação o primeiro, o segundo e o terceiro colocados.
 
 Juscelino Francisco do Nascimento

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143126
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143126/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143126"
-sha256_texto: "6ef76acf3c43fd893f22028e9c49b6edafb556f953d246b02f47f367e583f187"
+sha256_texto: "66ec563f54680a55d2a46ed3d9b7c39b0d215ad7e26d3212af45ccabd049db0a"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 25, de 27 de fevereiro de 2025
@@ -80,7 +80,7 @@ a) quantia paga periodicamente, cujo total é indeterminável previamente (desco
 
 recebimento e na declaração. Podem ser deduzidas as despesas judiciais ou extrajudiciais suportadas pelo contribuinte ou por seu beneficiário para a obtenção dos rendimentos pagos acumuladamente, desde que não ressarcidas;
 
-b) quantia certa paga de uma vez ou dividida em um número certo de parcelas — referindo-se ao ressarcimento dos danos anteriormente causados e guardando com eles equivalência — caracteriza-se como indenização. Esses valores não sofrem incidência do imposto sobre a renda. Na hipótese do item 2, as quantias recebidas para cobrir despesas médico- hospitalares necessárias ao restabelecimento da vítima, inclusive próteses de qualquer espécie, estão fora do campo de incidência do imposto sobre a renda. (Regulamento do Imposto sobre a Renda - RIR/2018, art. 35, inciso III, alínea “h”, aprovado pelo Decreto nº 9.580, de 22 de novembro de 2018; Instrução Normativa RFB nº 1.500, de 29 de outubro de 2014, art. 7º, inciso VIII; e Ato Declaratório Normativo Cosit nº 20, de 1989)
+b) quantia certa paga de uma vez ou dividida em um número certo de parcelas — referindo-se ao ressarcimento dos danos anteriormente causados e guardando com eles equivalência — caracteriza-se como indenização. Esses valores não sofrem incidência do imposto sobre a renda. Na hipótese do item 2, as quantias recebidas para cobrir despesas médico-hospitalares necessárias ao restabelecimento da vítima, inclusive próteses de qualquer espécie, estão fora do campo de incidência do imposto sobre a renda. (Regulamento do Imposto sobre a Renda - RIR/2018, art. 35, inciso III, alínea “h”, aprovado pelo Decreto nº 9.580, de 22 de novembro de 2018; Instrução Normativa RFB nº 1.500, de 29 de outubro de 2014, art. 7º, inciso VIII; e Ato Declaratório Normativo Cosit nº 20, de 1989)
 
 16. Reforçamos tal entendimento apresentando outros pronunciamentos emitidos em soluções de consultas da Cosit que tratam do tema e estão apresentadas conforme ementas abaixo
 

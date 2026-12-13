@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lo - Os valores iniciais dos vencimentos dos cargos efetivos, comissionados e gratificações das funções de con finaça dos servidores da Secretaria do Tribunal de Justiça e das Serventias do Foro Judicial, nos meses de janeiro a junho,são os constantes do Anexo Onico desta Lei.
 
-**Art. 20** - O disposto nesta lei aplica-se aos pro- ventos e pensões.
+**Art. 20** - O disposto nesta lei aplica-se aos proventos e pensões.
 
-**Art. 30** - Os cargos efetivos das serventias do Foro Judicial fazem jus a uma representação da ordem de dois in- teiros e quarenta e um centésimos do respectivo vencimento.
+**Art. 30** - Os cargos efetivos das serventias do Foro Judicial fazem jus a uma representação da ordem de dois inteiros e quarenta e um centésimos do respectivo vencimento.
 
-**Art. 40** - As despesas decorrentes desta Lei corre- rão à conta de recursos orçamentários consignados em favor do Po- der Judiciário.
+**Art. 40** - As despesas decorrentes desta Lei correrão à conta de recursos orçamentários consignados em favor do Poder Judiciário.
 
 **Art. 50** - Esta Lei entra em vigor na data de sua publicação retroagindo seus efeitos a lO de janeiro de 1994.
 

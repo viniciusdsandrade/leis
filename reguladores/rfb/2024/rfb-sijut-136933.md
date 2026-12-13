@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136933
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136933/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136933"
-sha256_texto: "4176a4320696bf1a9874c0af189640ca8eaad6af31d6feeb52ee4c79f8977f55"
+sha256_texto: "fec1019c2a998c929e1ada56d8d364f1013082fa9a2e7689194ff603e4666d65"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 43, de 20 de março de 2024
@@ -94,7 +94,7 @@ Dispositivos Legais: Lei nº 9.532, de 1997, arts. 12 e 15; Lei nº 9.615, de 19
 
 dentro dos limites estabelecidos nos §§ 4º a 6º do art. 12 da Lei nº 9.532, de 1997. Dispositivos Legais: MP nº 2.158-35, de 2001, art. 14, X, e art. 13, IV; Lei nº 9.532, de 1997, arts. 12 e 15; Lei nº 9.615, de 1998, art. 18-A Assunto: Contribuição para o PIS/Pasep INCIDÊNICA (sic) SOBRE A FOLHA DE SALÁRIOS. ASSOCIAÇÕES CIVIS SEM FINS LUCRATIVOS. ENTIDADES DESPORTIVAS. REMUNERAÇÃO DE DIRIGENTES. Entidade sem fins lucrativos componente do Sistema Nacional do Desporto, para sofrer a incidência da Contribuição para o PIS/Pasep com base na folha de salários prevista no art. 13, IV, da MP nº 2.158-35, de 2001, deve atender a todos os requisitos legais, inclusive a limitação à remuneração dos dirigentes pelos serviços prestados, de que trata o art. 12, § 2º, a, da
 
-Lei nº 9.532, de 1997. Assim, para enquadramento na incidência sobre a folha de salários, a entidade deve remunerar seus dirigentes dentro dos limites estabelecidos nos §§ 4º a 6º do art. 12 da Lei nº 9.532, de 1997. Dispositivos Legais: MP nº 2.158-35, de 2001, art. 13, IV; Lei nº 9.532, de 1997, arts. 12 e 15; Lei nº 9.615, de 1998, art. 18-A 18. Ressalve-se que, por não ter sido objeto de questionamento específico da consulente, a Solução de Consulta Cosit nº 94, de 2016, não examinou se os valores pagos a título de terço constitucional de férias e gratificação natalina aos diretores e dirigentes estatutários das associações civis sem fins lucrativos que compõem o Sistema Nacional do Desporto caracterizam- se como remuneração, para fins de verificação do limite previsto no art. 12, § 2º, ‘a’, da Lei nº 9.532, de 1997 (uma das questões que são objeto da presente consulta).
+Lei nº 9.532, de 1997. Assim, para enquadramento na incidência sobre a folha de salários, a entidade deve remunerar seus dirigentes dentro dos limites estabelecidos nos §§ 4º a 6º do art. 12 da Lei nº 9.532, de 1997. Dispositivos Legais: MP nº 2.158-35, de 2001, art. 13, IV; Lei nº 9.532, de 1997, arts. 12 e 15; Lei nº 9.615, de 1998, art. 18-A 18. Ressalve-se que, por não ter sido objeto de questionamento específico da consulente, a Solução de Consulta Cosit nº 94, de 2016, não examinou se os valores pagos a título de terço constitucional de férias e gratificação natalina aos diretores e dirigentes estatutários das associações civis sem fins lucrativos que compõem o Sistema Nacional do Desporto caracterizam-se como remuneração, para fins de verificação do limite previsto no art. 12, § 2º, ‘a’, da Lei nº 9.532, de 1997 (uma das questões que são objeto da presente consulta).
 
 19. Por adotar o mesmo entendimento que a Solução de Consulta Cosit nº 94, de 2016, a presente solução de consulta encontra-se parcialmente vinculada ao referido ato, nos termos do
 

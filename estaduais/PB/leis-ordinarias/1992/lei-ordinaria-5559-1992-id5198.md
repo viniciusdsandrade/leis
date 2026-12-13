@@ -17,13 +17,13 @@ GOV~RNO OA PARAISA
 
 LEI N.º 5.559 , de 14 de janeiro de 1992
 
-CONCEDE O T!TULO DE CIDADÃO PARAIBANO AO DR. ÁLVARO FI- GUEIREDO MAIA DE MENDONÇA.
+CONCEDE O T!TULO DE CIDADÃO PARAIBANO AO DR. ÁLVARO FIGUEIREDO MAIA DE MENDONÇA.
 
 O GOVERNADOR DO ESTADO DA PARAISA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Art. lQ - ~ concedido o Título de Cidadão Paraibano ao Dr. Ãlvaro Figueiredo Maia de Mendonça.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 

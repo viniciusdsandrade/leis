@@ -21,7 +21,7 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-**Art. 1.º** Institui a realização de exame de ecocardiograma fetal nos exames do pré- natal da gestante e na rotina das maternidades pública e privada, no Estado do Amazonas.
+**Art. 1.º** Institui a realização de exame de ecocardiograma fetal nos exames do pré-natal da gestante e na rotina das maternidades pública e privada, no Estado do Amazonas.
 
 **§ 1.º** Havendo a suspeita de malformações, no nascituro, a gestante é encaminhada para a realização do ecocardiograma fetal.
 
@@ -51,7 +51,7 @@ d) antecipação dos sintomas cardíacos, evitando que eles se manifestem;
 
 VI – ajudar a gestante a se preparar emocionalmente para o nascimento de uma criança com defeito no coração.
 
-**Art. 3.º** Fica garantida a realização do referido exame em todas as unidades de saúde públicas ou privadas, credenciadas pelo Sistema Único de Saúde-SUS, que atendam ao público- alvo.
+**Art. 3.º** Fica garantida a realização do referido exame em todas as unidades de saúde públicas ou privadas, credenciadas pelo Sistema Único de Saúde-SUS, que atendam ao público-alvo.
 
 **Art. 4.º** As despesas decorrentes da aplicação desta Lei correrão a cargo do Poder Executivo Estadual, suplementadas se necessário.
 

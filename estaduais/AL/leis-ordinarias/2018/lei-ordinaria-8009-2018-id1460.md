@@ -31,7 +31,7 @@ Art. 1º- A unidades de saúde hospitalares das redes públicas e privadas do Es
 
 Art. 3º- O cirurgião-dentista deverá estar habilitado em odontologia hospitalar com registro no respectivo Conselho de Classe, para executar ou coordenar a assistência odontológica a pacientes internados ou pacientes crônicos em regime ambulatorial.
 
-Art. 4º- Para o cumprimento do disposto nesta Lei, o Poder Público deverá aproveitar mão- de-obra já existente em seus quadros, desde que atendidos os requisitos do artigo 3º, sem que haja prejuízo ao atendimento de pacientes nos serviços de urgência e emergência das Unidades Hospitalares a que se refere esta Lei.
+Art. 4º- Para o cumprimento do disposto nesta Lei, o Poder Público deverá aproveitar mão-de-obra já existente em seus quadros, desde que atendidos os requisitos do artigo 3º, sem que haja prejuízo ao atendimento de pacientes nos serviços de urgência e emergência das Unidades Hospitalares a que se refere esta Lei.
 
 Art. 5º- Regulamento disporá sobre a aplicação de penalidade em virtude do descumprimento desta Lei.
 

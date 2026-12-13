@@ -297,7 +297,7 @@ IV - 2% (dois por cento) para os cargos de nível médio e básico portadores de
 
 ##### Seção VI Do Auxílio-Alimentação
 
-**Art. 39.** O Tribunal pagará aos servidores efetivos, comissionados, cedidos, auxílio- alimentação correspondente a até 40% (quarenta por cento) incidente sobre o vencimento básico do cargo TC/AAD, Classe "B", Padrão 6, por dia trabalhado, com caráter indenizatório e em pecúnia, para custeio de despesas com alimentação, desde que efetivamente no exercício do cargo.
+**Art. 39.** O Tribunal pagará aos servidores efetivos, comissionados, cedidos, auxílio-alimentação correspondente a até 40% (quarenta por cento) incidente sobre o vencimento básico do cargo TC/AAD, Classe "B", Padrão 6, por dia trabalhado, com caráter indenizatório e em pecúnia, para custeio de despesas com alimentação, desde que efetivamente no exercício do cargo.
 
 **§ 1°** O valor do auxílio-alimentação será fixado por meio de Resolução do Tribunal.
 
@@ -949,7 +949,7 @@ VIII - exercer outras atividades correlatas.
 
 I - planejar, promover, coordenar e avaliar atividades e projetos e programas de recrutamento, seleção, formação, capacitação e aperfeiçoamento dos servidores e jurisdicionados, desenvolvidos pela Escola de Contas;.
 
-II - propor atos e instruções normativas, SECRETÁRIO DA DIPLOMA DE TC/DA regulamentando os serviços desenvolvidos. ESCOLA DE ' CONCLUSÃO DE S-2 III - propor a realização e promoção de CONTAS CURSO SUPERIOR cursos de especialização em nível de pós- graduação lato-sensu e stricto-sensu, quando devidamente autorizados;
+II - propor atos e instruções normativas, SECRETÁRIO DA DIPLOMA DE TC/DA regulamentando os serviços desenvolvidos. ESCOLA DE ' CONCLUSÃO DE S-2 III - propor a realização e promoção de CONTAS CURSO SUPERIOR cursos de especialização em nível de pós-graduação lato-sensu e stricto-sensu, quando devidamente autorizados;
 
 IV - propor cursos e treinamentos de curta e média duração, para os servidores do Tribunal e da Administração Estadual e Municipal;
 

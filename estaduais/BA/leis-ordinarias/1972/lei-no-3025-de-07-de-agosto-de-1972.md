@@ -41,7 +41,7 @@ O GOVERNADOR DO ESTADO DA BAHIA, no uso de suas atribuições, faço saber que a
 | 1. DESPESAS POR PROGRAMAS | 1972 | 1973 | 1974 |  |
 | --- | --- | --- | --- | --- |
 | 1. | Administração | 96.363.000 | 125.669.000 | 137.855.000 |
-| 2. | Agricultura e Abasteci-mento | 10.903.000 | 15.024.000 | 16.957.000 |
+| 2. | Agricultura e Abastecimento | 10.903.000 | 15.024.000 | 16.957.000 |
 | 3. | Bem-Estar Social | 1.523.000 | 1.451.000 | 1.170.000 |
 | 4. | Comunicações | 13.000.000 | 9.900.000 | 1.461.000 |
 | 5. | Educação e Cultura | 47.697.500 | 46.895.000 | 52.585.000 |
@@ -61,7 +61,7 @@ O GOVERNADOR DO ESTADO DA BAHIA, no uso de suas atribuições, faço saber que a
 | 1. | Assembléia Legislativa | 150.000 | 180.000 | 210.000 |
 | 2. | Tribunal de Contas | 491.000 | 100.000 | 120.000 |
 | 3. | Poder Judiciário | 1.600.000 | 150.000 | 180.000 |
-| 4. | Conselho de Contas dos Muni-cípios | 20.000 |  |  |
+| 4. | Conselho de Contas dos Municípios | 20.000 |  |  |
 | 5. | Poder Executivo | 457.985.000 | 530.638.000 | 573.603.000 |
 |  | 1. Gabinete do Governador | 280.000 | 330.000 | 360.000 |
 |  | 2. Governadoria do Estado | 5.535.000 | 7.880.000 | 10.120.000 |

@@ -31,7 +31,7 @@ S E~CRETA!\ IA DO GOvtRNO , 22 - A to - 1953
 
 SEcne-TÁRIO
 
-e s trnda de rodng en PEões - Arara ; daí , pela pedestre chã de TabocBs a sã o Ger a ldo, o bedece ndo os l iMites entre os enge - n hos Pint uras de Cima e Lar:oa do l·jato até at in g ir os limi - te s da propr i edlJrle Sent o Antônio com a !"·esr'a Pj. ntur~s de Cl ma ; e ' pro sseguindo pelos limites de Santo Antônio com Pin- turas de Bai::-:o, e da í rWPD1".cl0 pe l n 11nh.1 divisória 011tre PQ ções e Santo Antônio at~ , atravessando o r io Ar aça gy- Mirim, encontrar a e~tracl" de rod 3r,em PilÕe s - P.orbol'e ma ; dêsse pOl} to , respei tar.do se:rpre os 1 i", 1 tes dj visórios e'1tre Po ções e A , \_
+e s trnda de rodng en PEões - Arara ; daí , pela pedestre chã de TabocBs a sã o Ger a ldo, o bedece ndo os l iMites entre os enge - n hos Pint uras de Cima e Lar:oa do l·jato até at in g ir os limi - te s da propr i edlJrle Sent o Antônio com a !"·esr'a Pj. ntur~s de Cl ma ; e ' pro sseguindo pelos limites de Santo Antônio com Pinturas de Bai::-:o, e da í rWPD1".cl0 pe l n 11nh.1 divisória 011tre PQ ções e Santo Antônio at~ , atravessando o r io Ar aça gy- Mirim, encontrar a e~tracl" de rod 3r,em PilÕe s - P.orbol'e ma ; dêsse pOl} to , respei tar.do se:rpre os 1 i", 1 tes dj visórios e'1tre Po ções e A , \_
 
 San to Antonio , ate ntj.ngir o cal,,1nho pedestre de Cha de Co-
 
@@ -51,7 +51,7 @@ de v e r eador es do Munic í pi o .
 
 Ar t . LI Q - O municípi o do Pilõ es constitu ir i A também c omarca de la entrancia , com todos os c Drr,os i ndis - pens~veis ao flmcion ame nto da ju st i ça , previstos em lei .
 
-Paráerafo úni.c o - Em vi gor esta le i, os f ei t os p endentes, quer civei s , quer crim i.na is do extinto dis \_ trito, l nic~odos na Comarca de Ser rari a , seri o rernetidos BO cartório da Co~arc~ de Pilões serpm processados e jul gado s , de acôrdo com a lei. Art . 50 - É cr lado na c omarca ne Pilões um cartóri o de TobeUio do Públi co e Notas , Oficial do Reg i s - tr o dp. Imóveis , Regist r o Facultativo de Titulos e Documen- tos , de Prot es tos de Le tras c Escrivio do cíve l, órfios e seus anexos , do Cr i me e Execuç5es Criwlnais . Ar t . 60 - !"ic a pertence l~ do ;; Comarca o Car - t ório do R<'{;istro CIvil r1 ElS Pecsoas NaturAis do ext into di-ª. trito de Pilões , respeitados OA dirp.ltos do atual serven -
+Paráerafo úni.c o - Em vi gor esta le i, os f ei t os p endentes, quer civei s , quer crim i.na is do extinto dis \_ trito, l nic~odos na Comarca de Ser rari a , seri o rernetidos BO cartório da Co~arc~ de Pilões serpm processados e jul gado s , de acôrdo com a lei. Art . 50 - É cr lado na c omarca ne Pilões um cartóri o de TobeUio do Públi co e Notas , Oficial do Reg i s - tr o dp. Imóveis , Regist r o Facultativo de Titulos e Documentos , de Prot es tos de Le tras c Escrivio do cíve l, órfios e seus anexos , do Cr i me e Execuç5es Criwlnais . Ar t . 60 - !"ic a pertence l~ do ;; Comarca o Car - t ório do R<'{;istro CIvil r1 ElS Pecsoas NaturAis do ext into di-ª. trito de Pilões , respeitados OA dirp.ltos do atual serven -
 
 tuor i o . Art . 70 - Fic? e):tinto o Sub- ComJ..<;sari adode Polícia do antigo di.str l.t c e cri.ac1o o Comissariado de Poli cia do munic í pio de Pilões , com os r espectivos supl ent es , na forma da l ec is1açio vi mente .
 

@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 59
 
-LEI N. 1.942 de 10 de Janeiro Cria, no município de Maman- guape, o distrito de Cuité de Mamangua- pe, e dá outras providências.
+LEI N. 1.942 de 10 de Janeiro Cria, no município de Mamanguape, o distrito de Cuité de Mamanguape, e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica criado no município de Mamanguape, o distri to de Cuité de Mamanguape, com séde no povoado de igual nome, que terá os seguintes limites:
 
-a) AO NORTE, partindo do lugar em que o rio Ribeiro despê- ja no rio Mamanguape, na propriedade denominada "Telha", segue dêste ponto até atingir os limites da propriedade "Angico" com a Fazenda "I- tapiticaba"; daí prossegue pelos limites referidos até alcançar os li- mites com o Município de Guarabira;
+a) AO NORTE, partindo do lugar em que o rio Ribeiro despê- ja no rio Mamanguape, na propriedade denominada "Telha", segue dêste ponto até atingir os limites da propriedade "Angico" com a Fazenda "I- tapiticaba"; daí prossegue pelos limites referidos até alcançar os limites com o Município de Guarabira;
 
-b) A OESTE, partindo dos limites com o Município de Guara- bira referidos; daí prossegue até o :arco nº 1, em Lagôa do Felix;dês- te lugar, segue os limites com o Município de Sapé pela estrada de Inhauá, até a ponte sôbre o rio Miriri, na rodovia Mamanguape-Sapé;
+b) A OESTE, partindo dos limites com o Município de Guarabira referidos; daí prossegue até o :arco nº 1, em Lagôa do Felix;dêste lugar, segue os limites com o Município de Sapé pela estrada de Inhauá, até a ponte sôbre o rio Miriri, na rodovia Mamanguape-Sapé;
 
 c) AO SUL, a começar na ponte sôbre o rio Miriri, na estra da Mamanguape-Sapé, daí, se ue em linha reta até alcançar as nascentes do rio Ribeiro;
 
@@ -39,4 +39,4 @@ PUBLICADO NO D.O. DESTA DATA et- Em 14/1 / 1999
 
 a jurisdição policial do Distrito de Cuité de Mananguape, devendo ser nomeados os respectivos suplentes, na forma da legislação em vigor
 
-**Art. 5º** - Esta Lei entrará em vigor no dia 1º de Ja - neiro de 1959, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 10 de Janeiro de 1959; 71º da Proclamação da República. • cries
+**Art. 5º** - Esta Lei entrará em vigor no dia 1º de Ja - neiro de 1959, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Janeiro de 1959; 71º da Proclamação da República. • cries

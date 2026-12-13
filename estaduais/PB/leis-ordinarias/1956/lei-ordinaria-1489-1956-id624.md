@@ -21,7 +21,7 @@ LEI N° 1.489, DE 17 DE ABRIL DE 1956 Abre un crédito especial de 20 a Policia 
 
 O Presidente da Assembleia faz saber que o Poder Legig lativo do Estado decreta e promulga a seguinte Lei:
 
-Art. 1ª - Fica aberto a Secretaria de Viação e Obras Publicas um crédito especial de & 1.000.000,00 ( hum allhão de cruzeiros ), destinado à construção de un prédio para a Cadeia Publica • Comissariado de Polícia da cidade de Quarabira, dês- te Estado.
+Art. 1ª - Fica aberto a Secretaria de Viação e Obras Publicas um crédito especial de & 1.000.000,00 ( hum allhão de cruzeiros ), destinado à construção de un prédio para a Cadeia Publica • Comissariado de Polícia da cidade de Quarabira, dêste Estado.
 
 Art. 2ª - A presente Lei entrara en vigor a partirda data de sua publicação.
 

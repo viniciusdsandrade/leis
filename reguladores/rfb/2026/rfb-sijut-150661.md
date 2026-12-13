@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150661
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150661/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150661"
-sha256_texto: "8833002bb33eda82a82dca4d25d0c08b715f9d1a435ba789248b1f4c963bbcaa"
+sha256_texto: "c7bb0420ee8e2bd16c8c165da22ee0531441e5b75ac8aec0f562fd87f4fc785b"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Disit/SRRF04 nº 4010, de 15 de abril de 2026
@@ -121,7 +121,7 @@ CONCLUSÃO
 
 11. Em face do exposto, no que tange à primeira questão formulada (6.1), forte na orientação vinculante firmada pela Solução de Consulta Cosit nº 130, de 16 de maio de 2024, insista-se em que, para ser considerado como não residente, o contribuinte deve retirar-se do Brasil com «animus» definitivo, conforme os elementos definidos pela legislação.
 
-12. A mera saída do território nacional não é condição suficiente para caracterizar a perda do estatuto de residente fiscal no Brasil, exigindo-se que o afastamento seja acompanhado de um elemento de caráter subjetivo, é dizer, a intenção do contribuinte, consistente na vontade de fixar- se no estrangeiro de modo permanente, cuja apreciação deve ser realizada à luz das condições objetivas em que se encontra o contribuinte e do contexto legal.
+12. A mera saída do território nacional não é condição suficiente para caracterizar a perda do estatuto de residente fiscal no Brasil, exigindo-se que o afastamento seja acompanhado de um elemento de caráter subjetivo, é dizer, a intenção do contribuinte, consistente na vontade de fixar-se no estrangeiro de modo permanente, cuja apreciação deve ser realizada à luz das condições objetivas em que se encontra o contribuinte e do contexto legal.
 
 13. O contribuinte que se retirar em caráter permanente deverá apresentar à Administração Tributária a CSDP, que possui natureza meramente declaratória, não sendo capaz de caracterizar, de per si, a condição de não residente do declarante.
 

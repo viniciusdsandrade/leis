@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Fica concedido o título de Cidadão Paraíbano ao Engenheiro Agrônomo Raimundo Pimentel Gomes, pelos relevantes servi ços prestados ao Estado da Paraíba:
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraiba, em João Pes - soa, 17 de dezembro de 1973; 85° da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraiba, em João Pes - soa, 17 de dezembro de 1973; 85° da Proclamação da República.
 
 27: 1173

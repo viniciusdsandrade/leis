@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 1.860 de 18 de setembro de 19 58 Autoriza a abertura do cre- dito especial de @$ 500.000,00, pa ra os fins que especifica.
+LEI N. 1.860 de 18 de setembro de 19 58 Autoriza a abertura do credito especial de @$ 500.000,00, pa ra os fins que especifica.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci- ono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Governador do Estado autorizado a a- brir o crédito especial da quantia de C 500.000,00 (quinhentos mil cruzeiros), destinado ao pagamento de indenizações de aforamentos dos terrenos compreendidos no projetado aterro dos alagados situados ao lado esquerdo da rodovia João Pessoa - Santa Rita.
+**Art. 1º** - Fica o Governador do Estado autorizado a abrir o crédito especial da quantia de C 500.000,00 (quinhentos mil cruzeiros), destinado ao pagamento de indenizações de aforamentos dos terrenos compreendidos no projetado aterro dos alagados situados ao lado esquerdo da rodovia João Pessoa - Santa Rita.
 
 **Art. 2º** - A presente Lei, que terá vigência em dois e xercícios, entrará em vigor na data da sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pesso a, 18 de setembro de 1958, 70º da Proclamação da República. Jeano

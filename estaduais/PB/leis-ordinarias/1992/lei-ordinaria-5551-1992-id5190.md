@@ -37,13 +37,13 @@ VESTA T'.'. - r '· Jr ;\_\_\_ o/ \_\_/ , , "! :L •'·'DOR
 
 -2-
 
-**Art. 20** - O Conselho Estadual de Defesa dos Di- reitos do Homem e do Cidadão compor-se-á dos seguintes membros:
+**Art. 20** - O Conselho Estadual de Defesa dos Direitos do Homem e do Cidadão compor-se-á dos seguintes membros:
 
-I - Um (01) representante da Secretaria da Ci- dadania e Justiça do Governo do Estado;
+I - Um (01) representante da Secretaria da Cidadania e Justiça do Governo do Estado;
 
-II - Um (01) representante da Secretaria de Se- gurança Pública do Governo do Estado;
+II - Um (01) representante da Secretaria de Segurança Pública do Governo do Estado;
 
-III - Um (01) representante da Assembléia Legis- la tiva;
+III - Um (01) representante da Assembléia Legisla tiva;
 
 IV - Um (01) representante da Corregedoria Geral de Justiça;
 
@@ -53,9 +53,9 @@ VI - Um (01) representante da Procuradoria Geral de Justiça;
 
 VII - Um (01) representante da Procuradoria. Geral da Defensoria Pública;
 
-VIII - Um (01) representante da Universidade Fede- ral da Paraíba UFPB (Comissão de Direitos Humanos);
+VIII - Um (01) representante da Universidade Federal da Paraíba UFPB (Comissão de Direitos Humanos);
 
-IX - Um (01) representante da Ordem dos Advoga- dos do Brasil (OAB - Seção Paraíba);
+IX - Um (01) representante da Ordem dos Advogados do Brasil (OAB - Seção Paraíba);
 
 X - Um (01) representante da Sociedade de Asses seria ao Movimento Popular e Sindical (SAMOPS);
 
@@ -63,7 +63,7 @@ XI - Um (01) representante do Centro de Defesa dos Direitos Humanos da Arquidioc
 
 XII - Um (01) representante do Centro de Defesa dos Direitos Humanos - Assessoria e Educação Popular;
 
-XIII - Um (01) representante da Associação Parai- bana de Imprensa (API);
+XIII - Um (01) representante da Associação Paraibana de Imprensa (API);
 
 XIV - Um (01) representante do Centro de Defesa dos Direitos João Pedro Teixeira;
 
@@ -71,19 +71,19 @@ XIV - Um (01) representante do Centro de Defesa dos Direitos João Pedro Teixeir
 
 XV - Um (01) representante da Fundação Universo e Vida (UNIDA).
 
-§lO - Cada membro do Conselho terá um suplen- te, indicado, com o respectivo titular, pela entidade à qual es- tão vinculados.
+§lO - Cada membro do Conselho terá um suplente, indicado, com o respectivo titular, pela entidade à qual estão vinculados.
 
 **§20** - O suplente substituirá o titular em suas faltas e impedimentos, e o sucederá para lhe completar o mandato, em caso de vacância deste.
 
-**§30** - Os membros do Conselho (titulares e su- plentes) terão um mandato de dois (02) anos, podendo ser recondu- zidos apenas uma vez para um mandato consecutivo.
+**§30** - Os membros do Conselho (titulares e suplentes) terão um mandato de dois (02) anos, podendo ser reconduzidos apenas uma vez para um mandato consecutivo.
 
 **§ 40** - O membro do Conselho perderá o mandato:
 
 I - se ocorrer sua desvinculação da entidade que representa ou se a mesma sair do Conselho;
 
-II - se faltar, sem motivo justificado, a três reuniões consecutivas ou a cinco alternadas no período de 1 (um) ano; ou se tiver conduta incompatível com os objetivos do Conse- lho, a juízo deste, conforme seu regime.
+II - se faltar, sem motivo justificado, a três reuniões consecutivas ou a cinco alternadas no período de 1 (um) ano; ou se tiver conduta incompatível com os objetivos do Conselho, a juízo deste, conforme seu regime.
 
-**§ 50** - Na hipótese do inciso I, do Parágrafo ag terior, a perda do mandato se dará automaticamente; no inciso II, mediante deliberação do plenário, efetuada através de voto secre- to de 2/3 (dois terços) dos seus membros.
+**§ 50** - Na hipótese do inciso I, do Parágrafo ag terior, a perda do mandato se dará automaticamente; no inciso II, mediante deliberação do plenário, efetuada através de voto secreto de 2/3 (dois terços) dos seus membros.
 
 **Art. 30** - O CEDDHC estabelecerá, pelo voto da maioria absoluta de seus membros, as condições para o ingresso de órgãos públicos e entidades privadas não mencionadas na presente Lei.
 
@@ -97,19 +97,19 @@ I - elaborar seu Regimento;
 
 II - propor as diretrize s para o poder público estadual atuar nas questões dos direitos do homem e do cidadão;
 
-III - auxiliar o poder público estadual a desen- volver suas atividade s dentro do respeito aos direitos fundamen- tais da pessoa humana;
+III - auxiliar o poder público estadual a desenvolver suas atividade s dentro do respeito aos direitos fundamentais da pessoa humana;
 
 IV - propor mecanismo s legais que permitam a institucio nalização da promoção e defesa dos direitos do homem e do cidadão, como missão primordia l do poder público estadual;
 
-V - estimular e promover a reaqualiza ção de es- tudos, pesquisas e eventos que incentivem o debate sobre os direi tos do homem e do cidadão;
+V - estimular e promover a reaqualiza ção de estudos, pesquisas e eventos que incentivem o debate sobre os direi tos do homem e do cidadão;
 
 VI - estimular e promover programas educativo s para a conscient ização sobre os direitos humanos e da cidadania ;
 
-VII - denunciar e investiga r violações dos direi- tos humanos ocorridos no Estado da Paraíba;
+VII - denunciar e investiga r violações dos direitos humanos ocorridos no Estado da Paraíba;
 
-VIII - receber e encaminha r as autoridad es compe- tentes petições, representa ções, denúncias ou queixas de qualquer pessoa ou entidades por desrespei to aos direitos individua is e coletivos assegurad os na legislação em vigor;
+VIII - receber e encaminha r as autoridad es competentes petições, representa ções, denúncias ou queixas de qualquer pessoa ou entidades por desrespei to aos direitos individua is e coletivos assegurad os na legislação em vigor;
 
-IX - manter intercãmb io e cooperaçã o com as en- tidades e órgãos públicos ou privados, nacionais ou internacio - nais de defesa dos direitos humanos e do cidadão;
+IX - manter intercãmb io e cooperaçã o com as entidades e órgãos públicos ou privados, nacionais ou internacio - nais de defesa dos direitos humanos e do cidadão;
 
 X - instituir e manter atualizado um centro de documenta ção, onde sejam sistematiz ados dados e informaçõ es sobre as denúncias recebidas ;
 
@@ -117,29 +117,29 @@ XI - editar boletim ou revista com periodicid ade no mínimo semestral ;
 
 XII - instalar comissões e grupos de trabalho nas formas previstas no Regimento ;
 
-XIII - solicitar as diligênci as que reputar neces- sárias para a apuração de fatos considerad os lesivos aos dir os fundament ais do homem e do cidadão;
+XIII - solicitar as diligênci as que reputar necessárias para a apuração de fatos considerad os lesivos aos dir os fundament ais do homem e do cidadão;
 
 -5-
 
 XIV - elaborar e apresentar, anualmente, ao públ! co e aos chefes dos Poderes Executivo, Legislativo e Judiciário do Estado, relatório circunstanciado das atividades desenvolvidas no período;
 
-XV - solicitar às autoridades competentes a de- signação dos servidores públicos para o exercício de atividades específicas.
+XV - solicitar às autoridades competentes a designação dos servidores públicos para o exercício de atividades específicas.
 
 Art. 6Q - Compete ao conselho ou a qualquer um de seus membros:
 
-I - solicitar dos órgãos públicos estaduais ceE tidões, atestados, informações, cópias de documentos e de expedi- entes ou processos administrativos;
+I - solicitar dos órgãos públicos estaduais ceE tidões, atestados, informações, cópias de documentos e de expedientes ou processos administrativos;
 
 II - solicitar aos órgãos públicos federais e mu nicipais os elementos referidos no inciso anterior;
 
-III - propor a autoridades de qualquer nível a instauração de sindicâncias, inquéritos e processos administrati- vos ou judiciais para a apuração de responsabilidade pela viola- ção dos direitos do homem e do cidadão;
+III - propor a autoridades de qualquer nível a instauração de sindicâncias, inquéritos e processos administrativos ou judiciais para a apuração de responsabilidade pela violação dos direitos do homem e do cidadão;
 
-IV - ter acesso a qualquer unidade ou instalação pública estadual para o acompanhamento de diligências ou a reali- zação de vistorias, exames e inspeções;
+IV - ter acesso a qualquer unidade ou instalação pública estadual para o acompanhamento de diligências ou a realização de vistorias, exames e inspeções;
 
 V - acompanhar a lavratura de autos de prisões em flagrante.
 
 Parágrafo Onico - Os pedidos de informações ou providências por membros do Conselho ou pela Diretoria deste dev~
 
-rão ser respondidos pelas autoridades estaduais no prazo de trin- ta dias.
+rão ser respondidos pelas autoridades estaduais no prazo de trinta dias.
 
 Art. 7Q - O Regimento do Conselho definirá, nos termos da presente Lei, a competência do Plenário, da Diretoria e de seus membros e dos grupos de trabalho e comissões que vierem a ser formados.
 
@@ -147,9 +147,9 @@ Art. SQ - O CEDDHC nao poderá ter mais de vinte e um e menos de quinze membros 
 
 -6-
 
-**Art. 90** - Os órgãos e entidade s mencion ados na presente Lei indicarã o seus represe ntantes, titulare s e suplen- tes, até trinta dias após a publicaç ão da mesma.
+**Art. 90** - Os órgãos e entidade s mencion ados na presente Lei indicarã o seus represe ntantes, titulare s e suplentes, até trinta dias após a publicaç ão da mesma.
 
-**Art. 10** - O Poder Executiv o Estadua l assegur ará as condiçõe s de funciona mento do Conselho 1 garantin do dotação or- çamentá ria, e proporc ionará as garantia s necessá rias para o pleno exercíc io de suas funções.
+**Art. 10** - O Poder Executiv o Estadua l assegur ará as condiçõe s de funciona mento do Conselho 1 garantin do dotação orçamentá ria, e proporc ionará as garantia s necessá rias para o pleno exercíc io de suas funções.
 
 **Art. 11** - Os services prestado s pelos membros do Conselho nao serão remuner ados, sendo consider ados relevan tes ao Estado da Paraíba e tendo priorida de sobre atividad es dos Con selheiro s no serviço público .
 

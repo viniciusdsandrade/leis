@@ -19,13 +19,13 @@ RESOLUÇÃO CONAMA nº 4, de 4 de maio de 1994 Publicada no DOU no 114, de 17 de
 
 Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONAMA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006
 
-Define vegetação primária e secundária nos estágios ini- cial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no estado de Santa Catarina.
+Define vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no estado de Santa Catarina.
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições
 
 Biomas que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada pela Lei no 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199242, e tendo em vista o disposto em seu Regimento Interno, e Considerando a necessidade de se definir vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica em cumprimento ao disposto no artigo 6o do Decreto no 750, de 10 de fevereiro de 1993, na Resolução CONAMA no 10, de 1 de outubro de 1993, e a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado de Santa Catarina, resolve:
 
-**Art. 1o** Vegetação primária é aquela de máxima expressão local, com grande diversi- dade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies, onde são ob- servadas área basal média superior a 20,00 m2/ha, DAP médio superior a 25 cm e altura total média superior a 20 m.
+**Art. 1o** Vegetação primária é aquela de máxima expressão local, com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies, onde são observadas área basal média superior a 20,00 m2/ha, DAP médio superior a 25 cm e altura total média superior a 20 m.
 
 **Art. 2o** Vegetação secundária ou em regeneração é aquela resultante dos processos naturais de sucessão, após supressão total ou parcial da vegetação primária por ações antrópicas ou causas naturais, podendo ocorrer árvores remanescentes da vegetação primária.
 
@@ -83,7 +83,7 @@ c) Espécies emergentes ocorrendo com diferentes graus de intensidade;
 
 d) Copas superiores horizontalmente amplas;
 
-e) Epífitas presentes em grande número de espécies e com grande abundância, prin- cipalmente na floresta ombrófila; f ) Distribuição diamétrica de grande amplitude: DAP médio de até 25 cm;
+e) Epífitas presentes em grande número de espécies e com grande abundância, principalmente na floresta ombrófila; f ) Distribuição diamétrica de grande amplitude: DAP médio de até 25 cm;
 
 g) Trepadeiras geralmente lenhosas, sendo mais abundantes e ricas em espécies na floresta estacional;
 
@@ -99,7 +99,7 @@ l) Subosque normalmente menos expressivo do que no estágio médio;
 
 m) Dependendo da formação florestal pode haver espécies dominantes;
 
-n) Espécies indicadoras: n.1) Floresta Ombrófila Densa: Miconia cinnamomifolia, (Jacatirão -açu), árvore de 15,00 a 20,00 m de altura, formando agrupamentos bastante densos, com copas arredon- dadas e folhagem verde oliva, sendo seu limite austral a região de Tubarão, Psychotria longipes (Caxeta), Cecropia adenopus (Embaúba), que formarão os primeiros elementos da vegetação secundária, começando a aparecer Euterpe edulis (palmiteiro), Schizolobium parahiba (Guapuruvu), Bathiza meridionalis (Macuqueiro), Piptadenia gonoacantha (pau- jacaré) e Hieronyma alchorneoides (licurana), Hieronyma alchorneoides (licurana) começa a substituir a Miconia cinnamomifolia (Jacutirão-açu), aparecendo também Alchornea triplinervia (Tanheiro), Nectandra leucothyrsus (Canela-branca), Ocotea catharinensis (Canela-preta), Euterpe-edulis (Palmiteiro), Talauma ovata (Baguaçu), Chrysophylum
+n) Espécies indicadoras: n.1) Floresta Ombrófila Densa: Miconia cinnamomifolia, (Jacatirão -açu), árvore de 15,00 a 20,00 m de altura, formando agrupamentos bastante densos, com copas arredondadas e folhagem verde oliva, sendo seu limite austral a região de Tubarão, Psychotria longipes (Caxeta), Cecropia adenopus (Embaúba), que formarão os primeiros elementos da vegetação secundária, começando a aparecer Euterpe edulis (palmiteiro), Schizolobium parahiba (Guapuruvu), Bathiza meridionalis (Macuqueiro), Piptadenia gonoacantha (pau- jacaré) e Hieronyma alchorneoides (licurana), Hieronyma alchorneoides (licurana) começa a substituir a Miconia cinnamomifolia (Jacutirão-açu), aparecendo também Alchornea triplinervia (Tanheiro), Nectandra leucothyrsus (Canela-branca), Ocotea catharinensis (Canela-preta), Euterpe-edulis (Palmiteiro), Talauma ovata (Baguaçu), Chrysophylum
 
 Biomas viride (Aguai) e Aspidosperma olivaceum (peroba-vermelha), entre outras. n.2) Floresta Ombrófila Mista: Ocotea puberula (Canela guaica), Piptocarpa angustifolia (Vassourão-branco), Vernonia discolor (Vassourão-preto), Mimosa scabrella (Bracatinga). n.3) Floresta Estacional Decidual: Ocotea puberula (Canela-guacá), Alchornea tri- plinervia (Tanheiro), Parapiptadenia rigida (Angico-vermelho), Patagonula americana (Guajuvirá), Enterolobium contortisiliguum (Timbauva).
 

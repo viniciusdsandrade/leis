@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 15.0.000001730
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/39977"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lei%20complementar%20761.pdf"
 sha256_fonte: "a48761f04567d3cbb408638673db9e7fe51603f3fd001018e5527f5c8d7b899a"
-sha256_texto: "58c183378a4de25357b65bbf266e1698ac17eb9f41f33527e328c292510c9efa"
+sha256_texto: "4f89660b0ee6dd330afac0ac50f554542172a22582526860f9da03d7744493eb"
 baixado_em: "2026-10-28"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-28"
 
 LEI COMPLEMENTAR Nº 761, DE 9 DE ABRIL DE 2015.
 
-Inclui § 4º no art. 8º da Lei Complemen- tar nº 320, de 2 de maio de 1994 – que dispõe sobre denominação de logradouros públicos e dá outras providências –, e al- terações posteriores, estabelecendo que as placas denominativas de logradouros cujas denominações consagradas pelo uso forem objeto de alteração possam conter, ao serem identificadas com a nova no- menclatura, a denominação anterior logo abaixo da nova.
+Inclui § 4º no art. 8º da Lei Complementar nº 320, de 2 de maio de 1994 – que dispõe sobre denominação de logradouros públicos e dá outras providências –, e alterações posteriores, estabelecendo que as placas denominativas de logradouros cujas denominações consagradas pelo uso forem objeto de alteração possam conter, ao serem identificadas com a nova nomenclatura, a denominação anterior logo abaixo da nova.
 
 O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei Complementar:
 
@@ -31,7 +31,7 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 **§ 4º** As placas denominativas de logradouros cujas denominações consagradas pelo uso forem objeto de alteração nos termos do caput deste artigo poderão conter, ao serem identificadas com a nova nomenclatura, a denominação anterior logo abaixo da nova.” (NR)
 
-**Art. 2º** Esta Lei Complementar entra em vigor na data de sua pu- blicação.
+**Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
 PREFEITURA MUNIC IPAL DE PORTO ALEGRE, de 9 de abril de 2015.
 

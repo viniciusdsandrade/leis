@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 3.527 , de 25 de de 1968 março Autoriza o Poder Executi- vo a adquirir ações do Banco do Nor deste do Brasil S/A, e dá outras pg videncias.
+LEI N. 3.527 , de 25 de de 1968 março Autoriza o Poder Executivo a adquirir ações do Banco do Nor deste do Brasil S/A, e dá outras pg videncias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - É o Poder Executivo autorizado a adquirir para o Estado, 13.500 (treze mil e quinhentas) ações do Banco do Nordeste do Brasil S/A., resultantes do aumento de capital autori zado pela Assembléia Geral Extraordinária da mencionada institui- ção, do valor de Ncr$ 1,00 (hum cruzeiro novo) cada uma.
+**Art. 19** - É o Poder Executivo autorizado a adquirir para o Estado, 13.500 (treze mil e quinhentas) ações do Banco do Nordeste do Brasil S/A., resultantes do aumento de capital autori zado pela Assembléia Geral Extraordinária da mencionada instituição, do valor de Ncr$ 1,00 (hum cruzeiro novo) cada uma.
 
-**Art. 20** - Para os fins previstos no artigo anterior fica o Poder Executivo autorizado a abrir pela Secretaria das Fi- nanças crédito especial de Nor$ 13.500,00 (treze mil e quinhentos cruzeiros novos), com vigência no corrente exercício financeiro.
+**Art. 20** - Para os fins previstos no artigo anterior fica o Poder Executivo autorizado a abrir pela Secretaria das Finanças crédito especial de Nor$ 13.500,00 (treze mil e quinhentos cruzeiros novos), com vigência no corrente exercício financeiro.
 
 **Art. 30** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba¡/ em João Pessoa, 25 de março de 1968; 80º da Proclamação/da República.
 

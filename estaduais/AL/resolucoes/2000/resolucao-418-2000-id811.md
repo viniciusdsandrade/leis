@@ -23,4 +23,4 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 10** - Fica revogada a Resolução Nº 404, de 16 de outubro de 1997.
 
-**Art. 29** - Esta Resolução entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALA- GOAS, em Maceió, 30 de novembro de 1999. COSTA ZIANB Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 30 de, novembr • de 1999. JOF BUARTE Diretor-Geral
+**Art. 29** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 30 de novembro de 1999. COSTA ZIANB Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 30 de, novembr • de 1999. JOF BUARTE Diretor-Geral

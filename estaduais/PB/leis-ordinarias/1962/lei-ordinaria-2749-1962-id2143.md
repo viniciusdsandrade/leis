@@ -27,7 +27,7 @@ o GOVERNADOR DO ESTADo" DA PARAIBA. Faço saber que o Pod~r Legislativo decrlita
 
 § l!ni co - C mun icí pio de são -Joã o do Tigre com preende os territórios e os limites dos atuais distritos de são João do Ticre e Santa };aria.
 
-Art . 2 2 - Enquanto não se ve r ificarem as el~ições para Pr8feito, Vice-Prefeito e Vereadores, o Poder Executivo ~~ nici l,al será exercido por um Prefei to nomeado pelo Governador do Estado , o qual, além das atribuíções definid as em Lei, pode- rá elaborar o Orçamento e expedir decretos e Leis ad-referendum da Câmara Municipal.
+Art . 2 2 - Enquanto não se ve r ificarem as el~ições para Pr8feito, Vice-Prefeito e Vereadores, o Poder Executivo ~~ nici l,al será exercido por um Prefei to nomeado pelo Governador do Estado , o qual, além das atribuíções definid as em Lei, poderá elaborar o Orçamento e expedir decretos e Leis ad-referendum da Câmara Municipal.
 
 **Art. 32** - As eleições para Prefeito, Vice-Prefei- to e Vereadores r ealizar-se-ão em data designada pelo Tribunal Hag ional Eiei toral , (le acôrdo com a Legislação eJ':l vigôr.
 
@@ -35,7 +35,7 @@ Art . 2 2 - Enquanto não se ve r ificarem as el~ições para Pr8feito, Vice-Pre
 
 **Art. 4** 2 - Fica extinto o Subcomissariado de Poli - cia do a ntiGo distrito de S;o Joio do Tigre, e criado o Comissa ri'l.do de Polícia do município de igue.l denominação com 08 seus re spect ivos Supl ent e!) e UP.la Coletoria de 4" classe com os res - pectivos carg os, na forma da Legisl~.ção vigente.
 
-**Art. 59** - P a r a ocorrer ls despesas com a execuçao da pre"ente L,~ i, fi c a o Govih-no do Est,,,do autorizado a abrir o c ré cli to a SIJeci ',l a té a im portrm ci a d,~ Cr;:: 200.000,00 ( duzentos mil cruzeiro!'!). Art. GQ - Fica c ri a do no municí p io de são João do Tigre, o diGtrito juclicinrio de Santa I.:e ria, com sede n o povoa- do de i g ucl nome, o qual s e rá elevado à c a tegoria de vila.
+**Art. 59** - P a r a ocorrer ls despesas com a execuçao da pre"ente L,~ i, fi c a o Govih-no do Est,,,do autorizado a abrir o c ré cli to a SIJeci ',l a té a im portrm ci a d,~ Cr;:: 200.000,00 ( duzentos mil cruzeiro!'!). Art. GQ - Fica c ri a do no municí p io de são João do Tigre, o diGtrito juclicinrio de Santa I.:e ria, com sede n o povoado de i g ucl nome, o qual s e rá elevado à c a tegoria de vila.
 
 **Art. 7º** - Os 1 imi t(~S da ,mid ad e judiciária acima insti tuida serao O f): rnem'l IOS j á especif i cados na IJei que o consi-
 

@@ -23,7 +23,7 @@ O PRESIDENTE DA ASSEMBLEIA , LEGISLATIV A DO ESTADO,
 
 Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 10.** Fica declarada de utilidade pública a Associação de Ensino Musical e Artís- tico - PreparARTE, com sede no Município de Rolim de Moura.
+**Art. 10.** Fica declarada de utilidade pública a Associação de Ensino Musical e Artístico - PreparARTE, com sede no Município de Rolim de Moura.
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação.
 

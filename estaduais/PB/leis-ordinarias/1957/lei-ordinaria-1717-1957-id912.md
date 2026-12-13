@@ -23,6 +23,6 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - Fica o Governo do Estado autorizado a conceder um auxilio de @$ 400.000,00 (quatrocentos m11 cruzeiros) destinad o a auxiliar à construção do edifício já iniciado do Centro Social Santa Júlia, desta Capital.
 
-art. 20 - Para atender o encargo a que se refere o arti- go anterior, fica o Poder Executivo autorizado a abrir, com vigên- cia em três (3) exercícios, o crédito especial correspondente.
+art. 20 - Para atender o encargo a que se refere o artigo anterior, fica o Poder Executivo autorizado a abrir, com vigência em três (3) exercícios, o crédito especial correspondente.
 
 **Art. 30** - Revogan-se as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de abril de 1957, 690 da Proclamação da República. Haris Atu

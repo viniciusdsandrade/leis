@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber qua o Poder Legislativo decreta e
 
 CAPÍTULO I DISPOSIÇÕES PRELIMINARES Artigo 10 - Esta lei estabelece o Quadro Permanente de Pessoal do Serviço Civil da Administração Direta do Poder Executivo, disciplina o seu provimento e dispõe sôbre o aproveitamento dos atuais servidores. Artigo 29 - Para os efeitos desta lei:
 
-I - Cargo é o conjunto de atribuições e responsabilidades come tidas ao funcionário, criado por lei, com denominação pró- pria, número certo e pagamento pelos cofres do Estado.
+I - Cargo é o conjunto de atribuições e responsabilidades come tidas ao funcionário, criado por lei, com denominação própria, número certo e pagamento pelos cofres do Estado.
 
 II - Classe é o conjunto de cargos de denominação igual e com iguais atribuições e responsabilidades.
 
@@ -37,13 +37,13 @@ IV - Grupo Ocupacional é o conjunto de classes e séries de clas ses referentes
 
 V - Serviço é o conjunto de grupos ocupacionais que apresen - tam identidade, similaridade ou conexão nas respectivas a tividades.
 
-VI - Promoção é a elevação do funcionário, por merecimento ou antiguidade, à classe imediatamente superior da mesma sé- rie de classes.
+VI - Promoção é a elevação do funcionário, por merecimento ou antiguidade, à classe imediatamente superior da mesma série de classes.
 
 VII - Acesso é o ingresso do servidor, mediante concura de to vas ou de provas e títulos, em classe isolada su classe i nicial de nível mais elevado. Artigo 30 - O Serviço Civil da Administração Mireta do Poder Ixecutivo compreende, a partir desta lei, os seguintes quadros:
 
-I - Permanente, integrado pelos cargos efetivos e em comissão previstos nos Anexos I e IIIdesta lei, bem como pelos car- gos fixados em lei especial, para os serviços da Procura - doria Ceral do Estado, da Procur abria Geral da Justiça, do Fisco e das Escrivanias, Tabel hatos e Ofícios de Justiça.
+I - Permanente, integrado pelos cargos efetivos e em comissão previstos nos Anexos I e IIIdesta lei, bem como pelos cargos fixados em lei especial, para os serviços da Procura - doria Ceral do Estado, da Procur abria Geral da Justiça, do Fisco e das Escrivanias, Tabel hatos e Ofícios de Justiça.
 
-II - Suplementar, integrado pelos atuais cargos e funções, con- siderados automaticamente extintos os cargos vagos à data desta lei e os que vagarem posteriormente.
+II - Suplementar, integrado pelos atuais cargos e funções, considerados automaticamente extintos os cargos vagos à data desta lei e os que vagarem posteriormente.
 
 #### CAPÍTULO II CARGOS, FUNÇÕES GRATTFECIDAS E FORMAS DE PROVIMENTO Artigo 49 - Os cargos são de provimento efetivo ou em comissão.
 
@@ -57,11 +57,11 @@ II - Suplementar, integrado pelos atuais cargos e funções, con- siderados auto
 
 **§ 49** - O anexo III enumera os cargos em comissão, os símbolos e a retribuição que lhes corresponde. Artigo 59 - O provimento dos cargos efetivos do Quadro Pemanen te de classe única ou inicial de séries de classes, será feito mediante concurso público de provas ou de provas e títulos, ressalvado o disposto nesta lei.
 
-**§ 19** - Além de concurso público, é qualificação essepcral para provimento dos cargos de que trata êste artigo a estabe- lecida no Anexo I. $ 29 - Os demais requisitos para provimento dos cargos e as a - tribuições, responsabilidades e características de cada classe serão fixados em Decreto. Artigo 69 - Os cargos em comissão gerão providos por ato do Go- vernador do Estado e exercidos em tempo integral, Paragrafo Único - As atribuições, responsabilidades e denomina- ção específica dos cargos em comissão serão defínidas nas leis orgânicas ou nos regimentos das respectivas repartições. Artigo 79 - Para atender aos encargos de chefia, assessoramento, secretariado e outros previstos em lei ou regulamento, o Poder Executivo, obedeci- dos os níveis fixados no Anexo IV, criará funções gratificadas, cujo exercício se- ra privativo de servidores do Estado e não conștituirá emprego. $ 19 - O valor da função gratificada será somado aos vencimentos do servidor, enquanto êste exercê-la.
+**§ 19** - Além de concurso público, é qualificação essepcral para provimento dos cargos de que trata êste artigo a estabelecida no Anexo I. $ 29 - Os demais requisitos para provimento dos cargos e as a - tribuições, responsabilidades e características de cada classe serão fixados em Decreto. Artigo 69 - Os cargos em comissão gerão providos por ato do Governador do Estado e exercidos em tempo integral, Paragrafo Único - As atribuições, responsabilidades e denominação específica dos cargos em comissão serão defínidas nas leis orgânicas ou nos regimentos das respectivas repartições. Artigo 79 - Para atender aos encargos de chefia, assessoramento, secretariado e outros previstos em lei ou regulamento, o Poder Executivo, obedecidos os níveis fixados no Anexo IV, criará funções gratificadas, cujo exercício sera privativo de servidores do Estado e não conștituirá emprego. $ 19 - O valor da função gratificada será somado aos vencimentos do servidor, enquanto êste exercê-la.
 
 **§ 28** - O Poder Executivo regulamentará a classificação das fun - ções gratificadas, om base nos princípios da hierarquia funcional, atribuições, responsabilidades e volume de trabalho. Artigo 89 - A promoção obedecerá aos critérios de merecimento e antiguidade
 
-**§ 19** - As vagas a serem providas mediante promoção serão distri- buidas, em cada caso, na razão de un têrço por antiguida-
+**§ 19** - As vagas a serem providas mediante promoção serão distribuidas, em cada caso, na razão de un têrço por antiguida-
 
 - 4 - de e dois têrços por merecimento. $ 29 - O funcionário somente poderá ser promovido, por mereci - mento ou antiguidade, após o interstício mínimo de dois anos na classe.
 
@@ -69,7 +69,7 @@ II - Suplementar, integrado pelos atuais cargos e funções, con- siderados auto
 
 **§ 49** - Sem prejuizo do disposto no parágrafo anterior, serão es pecificados também em Decreto os casos em que devam ser realizadas provas para aferição objetiva do mérito de servido - res que concorram à promoção por merecimento.
 
-**§ 59** - Para promoção por merecimento, sămente poderão concorrer os funcionários colocados nos dois primeiros têrços d a classe, por ordem de antiguidade. Artigo 90 - É assegurado o acesso ao funcionário que reunir a qualificação essencial prevista no Anexo I e fôr aprovado em concurso de provas ou de provas e títulos. $ 19 - Metade das vagas existentes nas classes únicas ou nas i- niciais de séries de classes serão reservadas para provi mento por acesso.
+**§ 59** - Para promoção por merecimento, sămente poderão concorrer os funcionários colocados nos dois primeiros têrços d a classe, por ordem de antiguidade. Artigo 90 - É assegurado o acesso ao funcionário que reunir a qualificação essencial prevista no Anexo I e fôr aprovado em concurso de provas ou de provas e títulos. $ 19 - Metade das vagas existentes nas classes únicas ou nas iniciais de séries de classes serão reservadas para provi mento por acesso.
 
 **§ 29** - Para efeito de acesso, o funcionário deverá ter, no míni mo, três anos de serviço na classe a que pertencer. $ 30 - Serão estabelecidas em Decreto as demais normas para o provimento por acesso.
 
@@ -79,15 +79,15 @@ II - Suplementar, integrado pelos atuais cargos e funções, con- siderados auto
 
 - 5 - qual satisfaçam os níveis mínimos de qualificação estabelecidos no Anexo I. Paragrafo Unico - 0 enquadramento só podera ocorrer em classe cujo nível de vencimento não exceda de 200% (duzentos por cento) o vencimento ou salário, acrescido de abono e gratificação de magistério, quando fôr o caso, que o servidor perceber à data da publicação desta lei. Artigo 11 - Na concorrência para o mesmo cargo, os servidores serão classificados com observância dos sequintes critérios de prioridade, pela ordem indicada:
 
-I - tempo de serviço efetivamente prestado à administração di- reta do Estado em cargo, função ou emprêgo da mesma nature za do cargo pleiteado.
+I - tempo de serviço efetivamente prestado à administração direta do Estado em cargo, função ou emprêgo da mesma nature za do cargo pleiteado.
 
-II - tempo de serviço efetivamente prestado à administração di- reta do Estado.
+II - tempo de serviço efetivamente prestado à administração direta do Estado.
 
 III - assiduidade, apurada pelo percentual de faltas sóbre o tem po de serviço.
 
-IV - disciplina, aferida pelo número e grau das penalidades so- fridas, no serviço efetivo do Estado.
+IV - disciplina, aferida pelo número e grau das penalidades sofridas, no serviço efetivo do Estado.
 
-**§ 19** - Consideram-se cargos, funções ou emprêgo da mesma natu- reza, para os fins do inciso I, os que reunam, simultâneamente, atribuições e de nominações semelhantes ou afins às do cargo pleiteado no Quadro Permanente.
+**§ 19** - Consideram-se cargos, funções ou emprêgo da mesma natureza, para os fins do inciso I, os que reunam, simultâneamente, atribuições e de nominações semelhantes ou afins às do cargo pleiteado no Quadro Permanente.
 
 **§ 20** - Aplicados os critérios de classificação estabelecidos neste artigo e havendo empate, a classificação será feita através de provas. Artigo 12 - Depende de prestação de prova o enquadramento nas seguintes classes:
 
@@ -145,13 +145,13 @@ XX - Guarda de Presídio
 
 XXI - Investigador
 
-XXII - Comissário de Vigilância Artigo 14 - O enquadramento nas séries de classes que constitu- em os grupos ocupacionais do Serviço EDUCAÇÃO somente será permitido aos que a ê- les estiverem vinculados efetivamente à data da publicação desta lei, vedado:
+XXII - Comissário de Vigilância Artigo 14 - O enquadramento nas séries de classes que constituem os grupos ocupacionais do Serviço EDUCAÇÃO somente será permitido aos que a êles estiverem vinculados efetivamente à data da publicação desta lei, vedado:
 
 I - O enquadramento nos grupos ocupacionais de outros serviços.
 
 II - O enquadramento em classe de grupos ocupacionais do Serviço EDUCAÇÃO que abranjam ramo de ensino diversos do em que se encontrarem à data da publicação desta lei.
 
-**§ 19** - Para efeito de enquadramento, assemelham-se ao Professor de Ensino Médio os que, à data da publicação desta lei, tí verem mais de dez anos de serviço no magistério do ensino médio, na qualidade de Catedrático ou de Professor com exame de sufici- ência.
+**§ 19** - Para efeito de enquadramento, assemelham-se ao Professor de Ensino Médio os que, à data da publicação desta lei, tí verem mais de dez anos de serviço no magistério do ensino médio, na qualidade de Catedrático ou de Professor com exame de suficiência.
 
 **§ 29** - Os atuais ocupantes de cargos e funções de magistério que não lograrem enquadramento terão direito, independentemen te de concurso, a ingresso em vaga existente na classe única ou
 
@@ -181,27 +181,27 @@ III - Nas séries constituídas de mais de quatro (4) classes, sò - mente serã
 
 **§ 39** - Aos servidores julgados habilitados ao enquadramento, mas considerados excedentes, é assegurado, pelo prazo de dois (2) anos, independentemente de nova prova, quando fôr o ca so, o enquadramento em vagas que se verifiquem na classe a que hajam concorrido.
 
-- 8 - Artigo 17 - O enquadramento nos têmos dos artigos anteriores deverá ser requerido dentro de trinta (30) dias a partir da vigência do Decreto que fixar as normas respectivas, o qual será baixado no prazo de quinze (15) di- as, c ontados da publicação desta lei. Artigo 18 - O enquadramento de todos os servidores habilitados deverá ser concluído até 31 de janeiro de 1971.
+- 8 - Artigo 17 - O enquadramento nos têmos dos artigos anteriores deverá ser requerido dentro de trinta (30) dias a partir da vigência do Decreto que fixar as normas respectivas, o qual será baixado no prazo de quinze (15) dias, c ontados da publicação desta lei. Artigo 18 - O enquadramento de todos os servidores habilitados deverá ser concluído até 31 de janeiro de 1971.
 
 **§ 18** - As vantagens decorrentes do enquadramento serão devidas aos servidores enquadrados a partir de 10 de janeiro de 1971.
 
-**§ 20** - A contar da vigência desta lei, os atuais servidores ci vis da Administração Direta do Poder Executivo, salvo os integrantes da Procuradoria Geral da Justiça e da Procuradoria Geral do Estado, terão direito a majoração de 20% ( vinte por cento ), calculada sôbre seus salários ou vencimentos, respei- tado o disposto nos paragrafos 19 e 20 do artigo 79 da lei n° 3.600, de 14 de novembro de 1969. $ 39 - Os abonos anteriormente concedidos e a gratificação de magistério atualmente percebidos, são incorporados aos salários ou vencimentos, para efeito do cálculo da majoração ' de 20% de que trata o parágrafo anterior e para todos os fins legais, ficando extintos, a partir da vigência desta lei.
+**§ 20** - A contar da vigência desta lei, os atuais servidores ci vis da Administração Direta do Poder Executivo, salvo os integrantes da Procuradoria Geral da Justiça e da Procuradoria Geral do Estado, terão direito a majoração de 20% ( vinte por cento ), calculada sôbre seus salários ou vencimentos, respeitado o disposto nos paragrafos 19 e 20 do artigo 79 da lei n° 3.600, de 14 de novembro de 1969. $ 39 - Os abonos anteriormente concedidos e a gratificação de magistério atualmente percebidos, são incorporados aos salários ou vencimentos, para efeito do cálculo da majoração ' de 20% de que trata o parágrafo anterior e para todos os fins legais, ficando extintos, a partir da vigência desta lei.
 
-**§ 49** - A majoração de que trata o paragrafo 29 cessa, para os funcionários enquadrados, na data em que começaren perceber as vantagens do enquadramento subsistindo para o S servidores que não o lograrem. Artigo 19 - Os servidores integrantes do Quadro Suplementar que não requererem ou não lograrem enquadramento, poderão pleitear, a partir de 19 de fevereiro de 1971 e mediante concurso de provas ou de provas e títulos, enquadra- mento em qualquer classe única ou inicial de séries de classes do Quadro Permanen te em que haja vaga, se satisfizerem os requisitos minimos estabelecidos no Anexo I.
+**§ 49** - A majoração de que trata o paragrafo 29 cessa, para os funcionários enquadrados, na data em que começaren perceber as vantagens do enquadramento subsistindo para o S servidores que não o lograrem. Artigo 19 - Os servidores integrantes do Quadro Suplementar que não requererem ou não lograrem enquadramento, poderão pleitear, a partir de 19 de fevereiro de 1971 e mediante concurso de provas ou de provas e títulos, enquadramento em qualquer classe única ou inicial de séries de classes do Quadro Permanen te em que haja vaga, se satisfizerem os requisitos minimos estabelecidos no Anexo I.
 
 Parágrafo Único - O disposto neste artigo aplica-se aos inte - grantes do Quadro Pemanente, no período compreendido entre 10 e 28 de fevereiro
 
 - 9 - de 1971, independentemente do disposto no parágrafo único do artigo 10. Artigo 20 - O servidor enquadrado nos têmos dos artigos ante - riores adquire a condição de funcionário e terá estabilidade, observado o prazo fixado no artigo 71 da Constituição do Estado.
 
-CAPÍTULO IV DISPOSIÇÕES GERAIS Artigo 21 - Estende-se aos servidores civis inativos da Adminis tração Direta do Poder Executivo, salvo os integrantes da Procuradoria Geral d a Justiça e da Procuradoria Geral do Estado, a majoração de 20% (vinte por cento) de que trata o parágrafo 2 do artigo 18, calculada sôbre a parte dos proventos cor- respondentes ao padrão de vencimentos vigente para o cargo à data da publicação desta lei, observado o disposto no artigo 102 da Constituição Federal. Artigo 22 - São majorados en 50% (cinquenta por cento) o salã - rio-família e o salário espôsa devidos a todos os servidores civis e militares da Adninistração Direta do Estado. Artigo 23 - Quando o estabelecimento de ensino médio funcionar em mais de un tumo, o respectivo diretor fará jús a gratificação calculada sôbre a retribuição total do cargo em comissão, na razão de 50% (cinquenta por cento) pa ra o caso de 3 (três) turos. Artigo 24 - Até que sejam reestruturadas as Secretarias de Esta do, as atuais funções gratificadas símbolos FG-1, PG-2, PG-3 e FG-4, serão retri- buídas pelos valores correspondentes aos símbolos I-1, F-2, F-3 e F-4, respectiva mente, do Anexo IV. Artigo 25 - Poderá ser instituído, por Decreto, sistema de pres tação de serviço em regime de tempo integral, mediante gratificação de até 100% (cem por cento) sôbre os vencimentos dos cargos do Quadro Permanente, nos casos de absoluta necessidade.
+CAPÍTULO IV DISPOSIÇÕES GERAIS Artigo 21 - Estende-se aos servidores civis inativos da Adminis tração Direta do Poder Executivo, salvo os integrantes da Procuradoria Geral d a Justiça e da Procuradoria Geral do Estado, a majoração de 20% (vinte por cento) de que trata o parágrafo 2 do artigo 18, calculada sôbre a parte dos proventos correspondentes ao padrão de vencimentos vigente para o cargo à data da publicação desta lei, observado o disposto no artigo 102 da Constituição Federal. Artigo 22 - São majorados en 50% (cinquenta por cento) o salã - rio-família e o salário espôsa devidos a todos os servidores civis e militares da Adninistração Direta do Estado. Artigo 23 - Quando o estabelecimento de ensino médio funcionar em mais de un tumo, o respectivo diretor fará jús a gratificação calculada sôbre a retribuição total do cargo em comissão, na razão de 50% (cinquenta por cento) pa ra o caso de 3 (três) turos. Artigo 24 - Até que sejam reestruturadas as Secretarias de Esta do, as atuais funções gratificadas símbolos FG-1, PG-2, PG-3 e FG-4, serão retribuídas pelos valores correspondentes aos símbolos I-1, F-2, F-3 e F-4, respectiva mente, do Anexo IV. Artigo 25 - Poderá ser instituído, por Decreto, sistema de pres tação de serviço em regime de tempo integral, mediante gratificação de até 100% (cem por cento) sôbre os vencimentos dos cargos do Quadro Permanente, nos casos de absoluta necessidade.
 
 Parágrafo Único - o regime de tempo integral compreenderá, obri
 
-- 10 - gatoriamente, prestação de serviço durante expediente superior em, pelo menos, un têrço ao expediente normal das repartições estaduais. Artigo 26 - Os proventos de aposentadoria ou disponibilidade correspondentes a cargos extintos pela Constituição do Estado, serão calculados sóbre os vencimentos atribuídos ao cargo que absorveu as/ funções do cargo extin- to. Artigo 27 - Os serviços das representações do Estado fora a o seu território serão atendidos por servidores contratados pelo regime da Consoli dação das leis do Trabalho, fixados em Decreto o número de empregos e respecti - vos salários.
+- 10 - gatoriamente, prestação de serviço durante expediente superior em, pelo menos, un têrço ao expediente normal das repartições estaduais. Artigo 26 - Os proventos de aposentadoria ou disponibilidade correspondentes a cargos extintos pela Constituição do Estado, serão calculados sóbre os vencimentos atribuídos ao cargo que absorveu as/ funções do cargo extinto. Artigo 27 - Os serviços das representações do Estado fora a o seu território serão atendidos por servidores contratados pelo regime da Consoli dação das leis do Trabalho, fixados em Decreto o número de empregos e respecti - vos salários.
 
-Parágrafo Único - Os servidores do quadro Pemanente ou do Qua dro Suplementar designados para prestar serviços en qualquer das representações terão direito, segundo a complexidade das tarefas que lhes forem atribuídas, a gratificação, cujo valor, somado ao dos vencimentos, não ultrapasse o salário fixado para emprêgo correspondente, na forma do "caput" dêste artigo. Artigo 28 - f facultada a contratação, pelo regime da Consoli- dação das leis do Trabalho, de pessoal técnico e peritido o seu aproveitamento no exercício de cargos em comissão, com a gratificação da representação corres - pondente. Parágrafo Unico - o funcionário do Quadro Permanente poderá ser contratado, no regime da legislação trabalhista, assegurado seu retômo a o cargo e permitida a contagen de tempo de serviço, durante o afastamento, apenas para efeito de aposentadoria e disponibilidade. Artigo 29 - O vencimento dos integrantes do Grupo Ocupacional ENSINO ¡EDIo será pago na proporção do número de aulas efetivamente ministradas, exigido o mínimo de dezoito (18) horas-aulas semanais, três (3) das quais pode- rão compreender atividades extra classe.
+Parágrafo Único - Os servidores do quadro Pemanente ou do Qua dro Suplementar designados para prestar serviços en qualquer das representações terão direito, segundo a complexidade das tarefas que lhes forem atribuídas, a gratificação, cujo valor, somado ao dos vencimentos, não ultrapasse o salário fixado para emprêgo correspondente, na forma do "caput" dêste artigo. Artigo 28 - f facultada a contratação, pelo regime da Consolidação das leis do Trabalho, de pessoal técnico e peritido o seu aproveitamento no exercício de cargos em comissão, com a gratificação da representação corres - pondente. Parágrafo Unico - o funcionário do Quadro Permanente poderá ser contratado, no regime da legislação trabalhista, assegurado seu retômo a o cargo e permitida a contagen de tempo de serviço, durante o afastamento, apenas para efeito de aposentadoria e disponibilidade. Artigo 29 - O vencimento dos integrantes do Grupo Ocupacional ENSINO ¡EDIo será pago na proporção do número de aulas efetivamente ministradas, exigido o mínimo de dezoito (18) horas-aulas semanais, três (3) das quais poderão compreender atividades extra classe.
 
-Parágrafo Único - Para os fins dêste artigo, o valor da hora- aula será estabelecido mediante a divisão do vencinento pelo número mínino a e hora-aula mensais.
+Parágrafo Único - Para os fins dêste artigo, o valor da hora-aula será estabelecido mediante a divisão do vencinento pelo número mínino a e hora-aula mensais.
 
 - 11 - Artigo 30 - Durante os afastamentos legalmente remunerados, o ocupante de cargo do Serviço EDUCAÇÃO perderá 25% (vinte e cinco por cento) ¿ o respectivo vencimento, ressalvados os casos de:
 
@@ -219,7 +219,7 @@ VI - participação em cursos de treinamento ou aperfeiçoamento
 
 VII - exercício de atividades extra-curriculares definidas em
 
-Decreto. Artigo 31 - O disposto nos artigos 29 e 30 aplica-se, no que couber, aos membros do magistério primário, profissional e médio integrantes do Quadro Suplementar. Artigo 32 - Os cargos criados de acôrdo com esta lei serão distribuidos por Decreto aos órgãos da Administração Direta. Artigo 33 - A apresentação de documento falso, para fins de enquadranento, será considerada falta grave e punida com a pena de demissão a bem do serviço público. Artigo 34 - É autorizada a abertura de créditos suplementares até o linite de Cr$5.000.000,00 (cinco milhões de cruzeiros) para atender às des pesas decorrentes da execução desta lei. Artigo 35 - Esta lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de agôsto de 1970; 829 da Proclamação da República 55 Zem hos.
+Decreto. Artigo 31 - O disposto nos artigos 29 e 30 aplica-se, no que couber, aos membros do magistério primário, profissional e médio integrantes do Quadro Suplementar. Artigo 32 - Os cargos criados de acôrdo com esta lei serão distribuidos por Decreto aos órgãos da Administração Direta. Artigo 33 - A apresentação de documento falso, para fins de enquadranento, será considerada falta grave e punida com a pena de demissão a bem do serviço público. Artigo 34 - É autorizada a abertura de créditos suplementares até o linite de Cr$5.000.000,00 (cinco milhões de cruzeiros) para atender às des pesas decorrentes da execução desta lei. Artigo 35 - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de agôsto de 1970; 829 da Proclamação da República 55 Zem hos.
 
 - 12 - 10:53 2mma
 
@@ -527,7 +527,7 @@ Técnico de Administração 3.1.18.17 -
 
 (b)
 
-- 5 - CARGOS SERVIÇOS, GRUPOS OCUPACIONAIS E CÓDIGOS QUALIFICA- ÇÃO ESSEN- ¡NÚMERO INIVEI CLASSES CIAL (a) 3.1.18.16 - Técnico de Administração
+- 5 - CARGOS SERVIÇOS, GRUPOS OCUPACIONAIS E CÓDIGOS QUALIFICAÇÃO ESSEN- ¡NÚMERO INIVEI CLASSES CIAL (a) 3.1.18.16 - Técnico de Administração
 
 (b) 3.1.18.15 Técnico de Administração
 
@@ -683,7 +683,7 @@ BeN - Visitador Social ...... 3.3.06.13
 
 (b)
 
-- 7 - CARGOS QUALIFICA- ÇÃO ESSEN- SERVIÇOS, GRUPOS OCUPACIONAIS E CÓDIGOS ¡NÚMERO ¡NIVEL CLASSES CIAL (a) 3:3.06.11ồi Visitador Social ....
+- 7 - CARGOS QUALIFICAÇÃO ESSEN- SERVIÇOS, GRUPOS OCUPACIONAIS E CÓDIGOS ¡NÚMERO ¡NIVEL CLASSES CIAL (a) 3:3.06.11ồi Visitador Social ....
 
 (10) 3.3.06.10 - Visitador Social .......
 
@@ -881,11 +881,11 @@ FeN
 
 - 10 - CARGOS QUALIFICA SERVIÇOS, GRUPOS OCUPACIONAIS E ÇÃO ESSEN - CÓDICOS ¡NÚMERO 'NÍVEL CLASSES CIAL (a) 6.3.00 Grupo Ocupacional: AUXILIARES FORENSES
 
-6.3.01.09 - Oficial de Justiça de Comarca de la. En- trancia .....
+6.3.01.09 - Oficial de Justiça de Comarca de la. Entrancia .....
 
-6.3.02.10 - Oficial de Justiça de Comarca de 2a. En- trância .......
+6.3.02.10 - Oficial de Justiça de Comarca de 2a. Entrância .......
 
-B 6.3.03.11 - Oficial de Justiça de Comarca de 3a. En- trância...
+B 6.3.03.11 - Oficial de Justiça de Comarca de 3a. Entrância...
 
 C 6.3.04.09 - Comissário de Vigilância.
 
@@ -991,13 +991,13 @@ C-4 Chefe de Gabinete de Secre tério .......... 500,00
 
 1.000,00 500,00 ....
 
-C-4 Assessor Chefe de Planeja- mento e Coordenação ...... 500,00ł 500,0ął 1.000,00
+C-4 Assessor Chefe de Planejamento e Coordenação ...... 500,00ł 500,0ął 1.000,00
 
 C-4 Chefe de Serviço Central ' de Sistema ...............
 
 500,0ął 500,00 1.000,00 ·.5
 
-!!! - 2 RETRIBUIÇÃO MENSAL - CA SIM- NUMERO VENCI- GRATIFICA DE DITOMINAÇÃO BOLO IÇÃO DE RE| TOTAL MENDO CARGOS PRESENTA- ÇÃO Assessor Técnico
+!!! - 2 RETRIBUIÇÃO MENSAL - CA SIM- NUMERO VENCI- GRATIFICA DE DITOMINAÇÃO BOLO IÇÃO DE RE| TOTAL MENDO CARGOS PRESENTAÇÃO Assessor Técnico
 
 C-5 de Planejanento e Jeorder nação ... 800,00ł 400,00 400,00ł
 
@@ -1043,7 +1043,7 @@ C-6 Diretor da Bibliote ca 700,0ął 350,00 Central..... 350,00
 
 C-6 Diretor do Museu do Es tado ...... • • • 350,00 350,0ą 700,00
 
-C-6 Diretor do Teatro San- ta Rosa . • • • • • •• 350,00 700,0zł 350,00
+C-6 Diretor do Teatro Santa Rosa . • • • • • •• 350,00 700,0zł 350,00
 
 C-6 Corregedor de Polícia
 
@@ -1057,7 +1057,7 @@ dio . .
 
 = 3 RETRIBUIÇÃO MENSAL - Cr$ INOMERO SIM- DE VENCI- GRATIFT- DENOMINAÇÃO BOLO | ¡CAÇAO DE TOTAL CARGOS MENTO REPRESEN TAÇÃO
 
-C-6 Vice-Presidente da Lo- teria do Estado ...... 350,00 350,00
+C-6 Vice-Presidente da Loteria do Estado ...... 350,00 350,00
 
 700,00
 
@@ -1089,7 +1089,7 @@ C-8 Diretor de Centro de • Saude 250,00ł 250,00ł
 
 500,00 ..
 
-C-8 Diretor da Escola de Auxiliares de Enferma- gem de Campina Grande.
+C-8 Diretor da Escola de Auxiliares de Enfermagem de Campina Grande.
 
 250,00 250,00 500,00
 

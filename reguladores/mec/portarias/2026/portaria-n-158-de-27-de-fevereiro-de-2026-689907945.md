@@ -86,7 +86,7 @@ A REITORA DA UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO, nomeada pelo Decreto de 1
 | ------ | ----------------------------------------- | ------ | Coordenação Pós Graduação em Ensino de Computação - PROFCOMP.CPPGSC |
 | ------ | Coordenação Pós-Graduação em Estudos da Linguagem - CELIN.COPPGSC | ------ | Coordenação Pós-Graduação em Estudos da Linguagem - CELIN.COPPGSC |
 | FCC | Coordenação Pós- Graduação em Física Aplicada - CFAPLI.COPPGSC | FCC | Coordenação Pós- Graduação em Física Aplicada - CFAPLI.COPPGSC |
-| ------ | Coordenação Pós- graduação em Engenharia de Sistemas de Energia - CCESE.COPPGSC | ------ | Coordenação Pós- graduação em Engenharia de Sistemas de Energia - CCESE.COPPGSC |
+| ------ | Coordenação Pós-graduação em Engenharia de Sistemas de Energia - CCESE.COPPGSC | ------ | Coordenação Pós-graduação em Engenharia de Sistemas de Energia - CCESE.COPPGSC |
 | FCC | Coordenação Pós- Graduação em História - CHIST.COPPGSC | FCC | Coordenação Pós- Graduação em História - CHIST.COPPGSC |
 | FCC | Coordenação Pós-Graduação em Informática Aplicada - CIAPL.COPPGSC | FCC | Coordenação Pós-Graduação em Informática Aplicada - CIAPL.COPPGSC |
 | FCC | Coordenação Pós- Graduação em Medicina Veterinária - CMVET.COPPGSC | FCC | Coordenação Pós- Graduação em Medicina Veterinária - CMVET.COPPGSC |

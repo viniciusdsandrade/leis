@@ -25,15 +25,15 @@ Major Amarante 390 Arigolândia Porto Velho|RO.
 
 Assembleia Legislativa de Rondónia
 
-LEI N° 4.082, DE 19 DE JUNHO DE 2017. Dispõe sobre a obrigatoriedade da presença de profissionais de odontologia na equipe multiprofissional das Unidades hospitala- res privadas no Estado de Rondônia.
+LEI N° 4.082, DE 19 DE JUNHO DE 2017. Dispõe sobre a obrigatoriedade da presença de profissionais de odontologia na equipe multiprofissional das Unidades hospitalares privadas no Estado de Rondônia.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1º.** Torna obrigatória a presença de profissionais de odontologia na equipe mul- tiprofissional hospitalar nas Unidades de Terapia Intensiva de todos os hospitais privados do Estado de Rondônia, para cuidados da saúde bucal dos pacientes internados.
+**Art. 1º.** Torna obrigatória a presença de profissionais de odontologia na equipe multiprofissional hospitalar nas Unidades de Terapia Intensiva de todos os hospitais privados do Estado de Rondônia, para cuidados da saúde bucal dos pacientes internados.
 
-**Art. 2°.** Nas Unidades de Terapia Intensiva -UTIs, o profissional será cirurgião den- tista habilitado e devidamente inscrito no Conselho Regional de Odontologia de Rondô- nia - CRO, cabendo ao mesmo o atendimento preventivo, eletivo e de emergência aos pacientes internos.
+**Art. 2°.** Nas Unidades de Terapia Intensiva -UTIs, o profissional será cirurgião dentista habilitado e devidamente inscrito no Conselho Regional de Odontologia de Rondônia - CRO, cabendo ao mesmo o atendimento preventivo, eletivo e de emergência aos pacientes internos.
 
-**Art. 3°.** O descumprimento desta Lei implicará nas penalidades legais aplicáveis pe- los órgãos e entidades de fiscalização dessas atividades, todas já previstos em Lei.
+**Art. 3°.** O descumprimento desta Lei implicará nas penalidades legais aplicáveis pelos órgãos e entidades de fiscalização dessas atividades, todas já previstos em Lei.
 
 **Art. 4°.** Esta Lei entra em vigor 180 (cento e oitenta) dias após a sua publicação.
 

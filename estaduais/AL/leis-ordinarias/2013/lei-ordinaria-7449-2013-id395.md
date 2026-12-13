@@ -153,7 +153,7 @@ X – aprovar propostas de contratação de empréstimos e outras operações qu
 
 XI – aprovar propostas de aquisição e alienação de bens imóveis;
 
-XII – apreciar e aprovar as modificações no presente Regulamento e submetê- las ao Governador do Estado;
+XII – apreciar e aprovar as modificações no presente Regulamento e submetê-las ao Governador do Estado;
 
 XIII – apreciar e aprovar o Regimento Interno da EMATER e suas modificações;
 

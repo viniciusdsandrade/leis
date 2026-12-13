@@ -21,11 +21,11 @@ LEI N.° 3,689 , de 07 de julho de 19 72 Reajusta os vencimentos de servi dores 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Os vencimentos dos cargos de provimento e fetivo dos Quadros Suplementares, da Administração Direta do Bata - do, ficam agrupados e reajustados de acordo com os níveis e valores da Tabela constante do Anexo I desta Lei. Parágrafo Unico - Os cargos dos integrantes dos Qua dros Suplementares agrupados, por força deste artigo, conservarão a mesma denominação, acrescida dos símbolos QSE para o Poder Executi- vo, QSL pera os do Poder Legislativo e QSJ para os do Poder Judiciá rio, seguida do respectivo nível.
+**Art. 12** - Os vencimentos dos cargos de provimento e fetivo dos Quadros Suplementares, da Administração Direta do Bata - do, ficam agrupados e reajustados de acordo com os níveis e valores da Tabela constante do Anexo I desta Lei. Parágrafo Unico - Os cargos dos integrantes dos Qua dros Suplementares agrupados, por força deste artigo, conservarão a mesma denominação, acrescida dos símbolos QSE para o Poder Executivo, QSL pera os do Poder Legislativo e QSJ para os do Poder Judiciá rio, seguida do respectivo nível.
 
 **Art. 20** - Os cargos da série de classe de Agente Fiscal da Fazenda Estadual serão redistribuídos e terão os seus ven cimentos reajustados de acordo com a Tabela constante do Anexo II desta Lei.
 
-Art. 3ª - E fixado para Cr$ 10,00 (dez cruzeiros) por dependente, e pago sob a denominação única de salário-família, o valor mensal do salário-familia e do salário-esposa devidos a to- dos os servidores ativos e inativos do Estado, observada a legisla- ção pertinente.
+Art. 3ª - E fixado para Cr$ 10,00 (dez cruzeiros) por dependente, e pago sob a denominação única de salário-família, o valor mensal do salário-familia e do salário-esposa devidos a todos os servidores ativos e inativos do Estado, observada a legislação pertinente.
 
 **Art. 42** - Os salários dos servidores contratados pa
 
@@ -33,13 +33,13 @@ Art. 3ª - E fixado para Cr$ 10,00 (dez cruzeiros) por dependente, e pago sob a 
 
 - 2 - ra a Administração Direta do Poder Executivo, sob o regime da Con solidação das Leis do Trabalho, poderão ser reajustados, até o l1 mite de 20% (vinte por cento), mediante autorização expressa do Governador do Estado.
 
-Art. 5ª - Os vencimentos dos cargos de provimento efetivo dos Quadros Permanentes, da Adminiatração Direta do Esta- do, ficam reajustados, de acordo com a Tabela constante do Anexo III desta Lei.
+Art. 5ª - Os vencimentos dos cargos de provimento efetivo dos Quadros Permanentes, da Adminiatração Direta do Estado, ficam reajustados, de acordo com a Tabela constante do Anexo III desta Lei.
 
-**Art. 68** - Os vencimentos dos cargos em comissão dos Quadros Permanentes, os valores das respectivas gratificações de representação, e os valores das funções gratificadas, da Admi- nistração Direta do Betado, ficam reajustados de acordo com as Ta belas constantes do Anexo IV desta Lei. Parágrafo Unico - Os cargos de direção de Departa mento Central de Sistema ficam classificados no símbolo C-2.
+**Art. 68** - Os vencimentos dos cargos em comissão dos Quadros Permanentes, os valores das respectivas gratificações de representação, e os valores das funções gratificadas, da Administração Direta do Betado, ficam reajustados de acordo com as Ta belas constantes do Anexo IV desta Lei. Parágrafo Unico - Os cargos de direção de Departa mento Central de Sistema ficam classificados no símbolo C-2.
 
 **Art. 7º** - Aos servidores civis inativos da Admi - nistração Direta do Estado é concedido um reajustamento de 20% (vinte por cento), calculado sobre a parte dos proventos relati - vos ao padrão de vencimento vigorante para o cargo à data desta Lei, e adicionaia de tempo de serviço, observado ainda o disposto no Art. 102 da Constituição Federal.
 
-**Art. 80** - Ficam excluídos dos benefícios desta Lei, salvo o disposto no art. 3ª os ocupantes dos cargos de Pro - fessor, Professor Auxiliar e Supervisores do Ensino, assim como os servidores ativos e inativos que tiveram seus vencimentos rea- justados por força da Lei ne 3.661, de 09 de agosto de 1971, e os militares ativos ou reformados.
+**Art. 80** - Ficam excluídos dos benefícios desta Lei, salvo o disposto no art. 3ª os ocupantes dos cargos de Pro - fessor, Professor Auxiliar e Supervisores do Ensino, assim como os servidores ativos e inativos que tiveram seus vencimentos reajustados por força da Lei ne 3.661, de 09 de agosto de 1971, e os militares ativos ou reformados.
 
 **Art. 92** - A absorção da diferença de que trata o inciso III, do art. 7, da Lei n° 3.600, de 14 de novembro de 1969, será apenas de 50% (cincoenta por cento) do valor do reajustamen to resultante da aplicação desta Iei.
 
@@ -47,9 +47,9 @@ Art. 5ª - Os vencimentos dos cargos de provimento efetivo dos Quadros Permanent
 
 - 3 - relação àe gratificações, vantagens e adicionais calculados com ba se no vencimento ou salário.
 
-**Art. 11** - O disposto nesta Lei poderd, no que cou- ber, ser estendido, por Decreto, aos servidores das Autarquias e Fundações.
+**Art. 11** - O disposto nesta Lei poderd, no que couber, ser estendido, por Decreto, aos servidores das Autarquias e Fundações.
 
-**Art. 12** - Para atender à despesa decorrente da exe cução desta lei, o Poder Executivo fica autorizado a abrir crédito suplementar até a importância de Cr$ 5.000.000,00 (cinco milhões de cruzeiros), para reforço das dotações próprias do orçamento vi- gente.
+**Art. 12** - Para atender à despesa decorrente da exe cução desta lei, o Poder Executivo fica autorizado a abrir crédito suplementar até a importância de Cr$ 5.000.000,00 (cinco milhões de cruzeiros), para reforço das dotações próprias do orçamento vigente.
 
 Parágrafo Único - Os recursos necessários para a suplementação autorizada neste artigo serão indicados nos respecti vos Decretos.
 

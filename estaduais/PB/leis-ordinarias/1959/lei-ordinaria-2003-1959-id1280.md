@@ -19,7 +19,7 @@ PUBLICA DO NO "DIARIO DA ASSEMBLEIA" DESTA DATA. EM 17/ 3/ 1959 P/DIRETOR DA SEC
 
 LEI N.° 2,003, DE 16 DE MARÇO DE 1959• Autoriza g aquisiçat e doaçao de imovel,
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica o Obefe do Executivo autorixa do a adquirir um terreno na cidade de Cabedêlo, e fazer doação do mesmo ao Sindicato dos Estivadores de Cabedêlo, para constru ção de residências destinadas a seus associados.
 

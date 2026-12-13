@@ -440,7 +440,7 @@ Revogado pelo art. 19 da Lei nº 2.853, de 19 de novembro de 1969 .
 
 26-dar normas para o funcionamento da 6º série primária e de outras que venham a ser instituidas nos diversos graus e ciclos de ensino;
 
-27-conhecer dos recursos interpostos pelos candidatos ao magistério estadual e opinar sobre eles, submetendo- os ao Secretário de Educação e Cultura;
+27-conhecer dos recursos interpostos pelos candidatos ao magistério estadual e opinar sobre eles, submetendo-os ao Secretário de Educação e Cultura;
 
 28-dar parecer sobre matéria pedagógica, mediante solicitação de estabelecimentos de ensino ou autoridade educacional do Estado;
 

@@ -187,7 +187,7 @@ b) que caracterizem proselitismo partidário, intimidação, hostilidade, ameaç
 
 c) de assédio moral ou sexual.
 
-II - utilizar recursos, espaço ou imagem do Ministério da Cultura, inclusive nas mídias sociais, sob qualquer hipótese, para atender a interesses pessoais, político- partidários;
+II - utilizar recursos, espaço ou imagem do Ministério da Cultura, inclusive nas mídias sociais, sob qualquer hipótese, para atender a interesses pessoais, político-partidários;
 
 III - prejudicar, deliberadamente, a reputação de outras pessoas que exerçam suas atividades no Ministério da Cultura ou de cidadãos com quem tenha se relacionado em razão de suas atividades no Órgão;
 

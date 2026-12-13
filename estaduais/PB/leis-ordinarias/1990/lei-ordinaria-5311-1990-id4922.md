@@ -17,17 +17,17 @@ GOVÊ RNO DA PARAIBA
 
 LEI N.º 5. 311 , de 14 de setemb ro de 1990
 
-Modif ica denom inação do grupo ocupa - ciona l Outra s Ativid ades de Nível Super ior das autarq uias estad uais; fixa valor do ní- vel inicia l de vencim ento, e dá outras pro- vidên cias.
+Modif ica denom inação do grupo ocupa - ciona l Outra s Ativid ades de Nível Super ior das autarq uias estad uais; fixa valor do nível inicia l de vencim ento, e dá outras providên cias.
 
 O GOVE RNAD OR DO ESTAD O DA PARAÍ BA: Paço saber que o Poder Legislativo decreta e cu sanciono a seguinte lei:
 
-**Art. 10** - Passa a denom inar-s e Grupo Ocupa cional Ati- vidade s Técnic as de Nível Super ior, código ATNS- 1800, o atual Grupo Ocupa cional outras Ativid ades de Nível Super ior integr ante do quadro de pesso al das autarq uias estad uais.
+**Art. 10** - Passa a denom inar-s e Grupo Ocupa cional Atividade s Técnic as de Nível Super ior, código ATNS- 1800, o atual Grupo Ocupa cional outras Ativid ades de Nível Super ior integr ante do quadro de pesso al das autarq uias estad uais.
 
-**Art. 20** - As categ orias funcio nais e respe ctivos ní- veis de vencim ento do Grupo Ocupa cional Ativid ades Técnic as de Nível Super ior são os consta ntes dos Anexo s I a VI, a esta lei.
+**Art. 20** - As categ orias funcio nais e respe ctivos níveis de vencim ento do Grupo Ocupa cional Ativid ades Técnic as de Nível Super ior são os consta ntes dos Anexo s I a VI, a esta lei.
 
-**Art. 30** - Os atuais titula res de cargo s do grupo ocu- pacio nal Outras Ativid ades de Nível Super ior que guarde m identi dade de nomen clatur a e/ou formaç ão acadêm ica com as categ orias funcio nais do grupo ocupa cional Ativid ades Técnic as de Nível Super ior, passar ão a integ rar autom aticam ente este grupo media nte simple s apost ila nos respe ctivos título s de admis são.
+**Art. 30** - Os atuais titula res de cargo s do grupo ocupacio nal Outras Ativid ades de Nível Super ior que guarde m identi dade de nomen clatur a e/ou formaç ão acadêm ica com as categ orias funcio nais do grupo ocupa cional Ativid ades Técnic as de Nível Super ior, passar ão a integ rar autom aticam ente este grupo media nte simple s apost ila nos respe ctivos título s de admis são.
 
-**Art. 40** - A categ oria funcio nal Geólo go, do Grupo Ou- tras Ativid ades de Nível Super ior do quadro perma nente estatu tário da Super intend ência de Obras do Plano de Desen volvim ento do Estad o, fica transp osta para o grupo ocupa cional Outro s Serviç os Técni co-Ci - entífi cos, sob o código SUPLA N-STC -1904, com nível inicia l de venci - mento idênti co ao das demai s categ orias funcio nais deste grupo .
+**Art. 40** - A categ oria funcio nal Geólo go, do Grupo Outras Ativid ades de Nível Super ior do quadro perma nente estatu tário da Super intend ência de Obras do Plano de Desen volvim ento do Estad o, fica transp osta para o grupo ocupa cional Outro s Serviç os Técni co-Ci - entífi cos, sob o código SUPLA N-STC -1904, com nível inicia l de venci - mento idênti co ao das demai s categ orias funcio nais deste grupo .
 
 ~ /nvs
 
@@ -35,25 +35,25 @@ O GOVE RNAD OR DO ESTAD O DA PARAÍ BA: Paço saber que o Poder Legislativo decr
 
 -2-
 
-Art. 5Q - ~ criada no grupo ocupacion al Ati- vidades Técnicas de Nível Superior, do quadro permanent e e~ tatutário do Departame nto de Estradas de Rodagem, a catego- ria funcional Dentista, designada pelo código DER-ATNS- 1807, integrada de dois (02) cargos de proviment o efetivo, com ní vel inicial de venciment o fixado no Anexo I, a esta lei.
+Art. 5Q - ~ criada no grupo ocupacion al Atividades Técnicas de Nível Superior, do quadro permanent e e~ tatutário do Departame nto de Estradas de Rodagem, a categoria funcional Dentista, designada pelo código DER-ATNS- 1807, integrada de dois (02) cargos de proviment o efetivo, com ní vel inicial de venciment o fixado no Anexo I, a esta lei.
 
 **Parágrafo único** - A composiçã o inicial da ca tegoria funcional Dentista, código DER-ATNS -1807, dar-se-á pela inclusão automátic a dos servidore s do quadro especial do DER, estatutár ios, regidos pela Consolida ção das Leis do Trabalho ou vinculado s à Lei Complemen tar nQ 25/81,que , até 31 de maio de 1990, ocupem cargo de idêntica denominaç ão.
 
-Art. 6Q - Fica transpost a para o grupo ocu- pacional Outros Serviços Técnico-C ientíficos , sob o código DER-STC-1 904, a categoria funcional Geólogo, do grupo ocu- pacional Outras Atividade s de Nível Superior do quadro per- manente estatutár io do Departame nto de Estradas de Rodagem, com nível inicial de venciment o idêntico ao das demais ca- tegorias funcionais deste grupo.
+Art. 6Q - Fica transpost a para o grupo ocupacional Outros Serviços Técnico-C ientíficos , sob o código DER-STC-1 904, a categoria funcional Geólogo, do grupo ocupacional Outras Atividade s de Nível Superior do quadro permanente estatutár io do Departame nto de Estradas de Rodagem, com nível inicial de venciment o idêntico ao das demais categorias funcionais deste grupo.
 
 Art. 7Q - extinto o grupo ocupacion al Ser- ~
 
-viços de Saúde, código DER-SSA-1 200, passando, em conseqttê~ eia, a categoria funcional Médico a integrar o grupo ocupa- cional Atividade s Técnicas de Nível Superior, sob o código DER-ATNS -1809.
+viços de Saúde, código DER-SSA-1 200, passando, em conseqttê~ eia, a categoria funcional Médico a integrar o grupo ocupacional Atividade s Técnicas de Nível Superior, sob o código DER-ATNS -1809.
 
-Art. 8Q - Ficam transpost as para o grupo oc~ pacional Atividade s Técnicas de Nível Superior do quadro permanent e de pessoal da Junta Comercial do Estado da Parai ba, as categoria s funcionais Técnico de Registro do Comér- cio e Assessor Técnico, sob os códigos JUCEP-ATN S-1804 e JUCEP-ATN S-1805, respectiva mente, com o nível inicial de venciment o previsto no Anexo V, a esta lei.
+Art. 8Q - Ficam transpost as para o grupo oc~ pacional Atividade s Técnicas de Nível Superior do quadro permanent e de pessoal da Junta Comercial do Estado da Parai ba, as categoria s funcionais Técnico de Registro do Comércio e Assessor Técnico, sob os códigos JUCEP-ATN S-1804 e JUCEP-ATN S-1805, respectiva mente, com o nível inicial de venciment o previsto no Anexo V, a esta lei.
 
-Art. 9Q - Esta lei entra em vigor na data de sua publicaçã o, retroagind o seus efeitos ao dia lQ de agos- to de 1990.
+Art. 9Q - Esta lei entra em vigor na data de sua publicaçã o, retroagind o seus efeitos ao dia lQ de agosto de 1990.
 
 -3-
 
-**Art. 10** - Revogam -se as disposiç ões em con- trário.
+**Art. 10** - Revogam -se as disposiç ões em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de setembro de 1990; 102Q da Proclam a- ção da Repúblic a.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de setembro de 1990; 102Q da Proclam ação da Repúblic a.
 
 '/~0L-- TARC1SIO DE MIRANDA BURITY GOVERNADOR
 

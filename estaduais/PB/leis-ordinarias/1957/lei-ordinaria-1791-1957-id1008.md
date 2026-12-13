@@ -19,9 +19,9 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Ph IBI N° 1.791, DE 23
 
 reenfardado ou negociado nesté Estado,
 
-O Presidente da Assembléia faz saber que o Poder Legisla- tivo do Estado decreta e promulga a seguinte lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei:
 
-**Art. 12** - O algodão em pluma procedente de outros Estados, desde que venham da origem despachado para fabricas ou firmas de ou- tros pontos do País, poderá ser reenfardado nas prensas dêste Batado, para posterior embarque no Pôrto de Cabedêlo, independente de parama to do imposto sôbre vendas e consignações e taxas conexas, à exceção das laxas de fiscalização e classificação, no ato do prensamento.
+**Art. 12** - O algodão em pluma procedente de outros Estados, desde que venham da origem despachado para fabricas ou firmas de outros pontos do País, poderá ser reenfardado nas prensas dêste Batado, para posterior embarque no Pôrto de Cabedêlo, independente de parama to do imposto sôbre vendas e consignações e taxas conexas, à exceção das laxas de fiscalização e classificação, no ato do prensamento.
 
 **Art. 20** - Quando o algodão em pluma procedente de outros Estado fôr negociado por firmas exportadoras neste Estado, f1ca a oRI ração sujeita ao pagamento do impôsto sóbre vendas e consignações na razão de 0,6% (seis décimos por cento), pelo valor da venda en contra to•
 
@@ -29,7 +29,7 @@ O Presidente da Assembléia faz saber que o Poder Legisla- tivo do Estado decret
 
 **Art. 40** - A fiscalização, para efeito de aproveitamente de guias, nas hipóteses dos artigos 18 e 28 désta Lei, sera falta, Juntamente, por funcionários da Famenda e do Departamento de Glaseiti cação de Produtos Agro-Pecuários, de acôrdo com as instrações a serem expedidas.
 
-**Art. 58** - Fica o Governador do Estado autorizado a regula- mentar a presente lei.
+**Art. 58** - Fica o Governador do Estado autorizado a regulamentar a presente lei.
 
 - 2-
 

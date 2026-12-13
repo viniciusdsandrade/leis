@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barradopirai.rj.leg.br/norma/4237"
 fonte_texto: "https://sapl.barradopirai.rj.leg.br/ta/188/text"
 sha256_fonte: "ed016af5ca05bc132a643e6565d81c2029c070271a335df8c86f34447fb88373"
-sha256_texto: "13e52835704d4ad985ce44f4137e15d43ac5c1ce783217bb7e700a68b769785a"
+sha256_texto: "d845c99d91ffdc6225880656123fce0fa6cc9d7c4aca80b04ca64f3c30e7acae"
 capturado_em_fonte: "2026-10-27T17:14:22.954856-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -32,7 +32,7 @@ Art. 1º.
 O artigo 149 da Resolução 05 de 19 de novembro de 1992, já com a redação consequente às alterações introduzidas pela Resolução 003/2010, com a seguinte redação:
 
 
-*Art. 149. As sessões ordinárias serão realizadas as terças e quintas- feiras, instalando-se às 15:00 horas e com duração de três horas.*
+*Art. 149. As sessões ordinárias serão realizadas as terças e quintas-feiras, instalando-se às 15:00 horas e com duração de três horas.*
 
 
 Passa a vigorar com a redação que se segue:

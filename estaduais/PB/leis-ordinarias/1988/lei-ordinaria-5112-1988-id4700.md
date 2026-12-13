@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Fica reconhecido de Utilidade Pública, o GRt- MIO PARAIBANO DE FUTEBOL DE MESA, localizado na quadra 530 Lote 05 n2 168 Mangabeira I - João Pessoa - Pb.
 
-22 - Esta Lei entra em vigor na data de sua publi- cação. 32 - Revogam-se as disposições em contrário.
+22 - Esta Lei entra em vigor na data de sua publicação. 32 - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, O2 de dezembro de 19881 1000 da Proclamação da República.
 

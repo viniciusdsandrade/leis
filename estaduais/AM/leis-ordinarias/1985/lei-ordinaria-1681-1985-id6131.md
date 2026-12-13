@@ -19,7 +19,7 @@ LEI Nº 1681 de 10/05/1985
 
 AUTORIZA o Poder Executivo a contrair operação de crédito que menciona e dá outras providências.
 
-**Art. 1º** - Fica o Poder Executivo autorizado a contrair, com a Financeira de Estudos e Projetos - FINEP, empresa pública federal, operação de crédito interna, através de Contrato de Mútuo, até o valor de Cr$ 1.725.000,000 (Hum bilhão e setecentos e vinte e cinco milhões de cruzeiros), vinculada ao Protocolo Financeiro celebrado no dia 07 de agosto de 1984, entre a República Federativa do Brasil e a República da França, e destinada à aquisição de equipa-mentos médico-hospitalares.
+**Art. 1º** - Fica o Poder Executivo autorizado a contrair, com a Financeira de Estudos e Projetos - FINEP, empresa pública federal, operação de crédito interna, através de Contrato de Mútuo, até o valor de Cr$ 1.725.000,000 (Hum bilhão e setecentos e vinte e cinco milhões de cruzeiros), vinculada ao Protocolo Financeiro celebrado no dia 07 de agosto de 1984, entre a República Federativa do Brasil e a República da França, e destinada à aquisição de equipamentos médico-hospitalares.
 
 **Art. 2º** - O Poder Executivo fica autorizado a oferecer os recursos provenientes do Fundo de Participação dos Estados do Distrito Federal e dos Territórios (FPE), como garantia à operação de crédito que venha a ser contraída nos termos das disposições do artigo anterior.
 

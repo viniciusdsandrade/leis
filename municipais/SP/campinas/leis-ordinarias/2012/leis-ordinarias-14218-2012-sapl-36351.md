@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SEBA 
 fonte: "https://sapl.campinas.sp.leg.br/norma/36351"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/36351/36351_texto_integral.pdf"
 sha256_fonte: "946eb927db3b341c493a03cdeab318b95f1cef63e7e437ca8db1d33c4ad44673"
-sha256_texto: "d6309f6670cf67aa3cc42b93683ae8bd3a8f9b46bb7e262d698d6e91eaae4b35"
+sha256_texto: "5d83740ed16f85c34e46f85389ee95fff2e05d15aee19f7a3603634b931dc3da"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos t
 
 **Art. 1º** - Fica o Município de Campinas obrigado a realizar o censo municipal das pessoas com algum tipo de deficiência física e cognitiva, residentes em Campinas.
 
-**Art. 2º** - A coleta dos dados que alimentarão o censo municipal de que trata esta lei, dar- se-á segundo critérios próprios que serão criados pela municipalidade via Decreto.
+**Art. 2º** - A coleta dos dados que alimentarão o censo municipal de que trata esta lei, dar-se-á segundo critérios próprios que serão criados pela municipalidade via Decreto.
 
 **Art. 3º** - O censo municipal será realizado a cada três anos, e as informações obtidas pertencerão exclusivamente ao Executivo, sendo vedada expressamente a comercialização dos mesmos.
 

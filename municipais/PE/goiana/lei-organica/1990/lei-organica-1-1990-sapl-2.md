@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.goiana.pe.leg.br/norma/2"
 fonte_texto: "https://sapl.goiana.pe.leg.br/media/sapl/public/normajuridica/1990/2/1613507456_leiorganica.pdf"
 sha256_fonte: "2e9631fab5945492025a0d38271b108f6ff396bee47a350d2d0e7a892e3cf792"
-sha256_texto: "96a17b590f21fd4daf70fd3109458b5d179867ebb440cc94b897aee75286d1b4"
+sha256_texto: "8aaf90202277002ce39184640d62e42f9bce1d097e0f333d728ac5954a7fcd32"
 baixado_em: "2026-10-15"
 ---
 
@@ -41,7 +41,7 @@ Disposições Gerais
 
 ##### Seção II Da Divisão Administrativa do Município
 
-**Art. 5º** - É mantida a integridade do Território do Município, podendo, no entanto, dividir- se, para fins administrativos, em Distritos a serem criados, organizados, suprimidos ou fundidos por lei municipal, após consulta plebiscitária às populações diretamente interessadas, observada a legislação Estadual.
+**Art. 5º** - É mantida a integridade do Território do Município, podendo, no entanto, dividir-se, para fins administrativos, em Distritos a serem criados, organizados, suprimidos ou fundidos por lei municipal, após consulta plebiscitária às populações diretamente interessadas, observada a legislação Estadual.
 
 #### Capítulo II DA COMPETÊNCIA DO MUNICÍPIO
 
@@ -391,7 +391,7 @@ IV – Além do limite previsto no Inciso, imediatamente, anterior, mais 01 (um)
 
 **§ 1º** - A posse ocorrerá, em sessão solene, que se realizará independente de número, sob a presidência do mais votado entre os presentes.
 
-**§ 2º** – O Vereador que não tomar posse na sessão prevista no parágrafo anterior deverá fazê- lo, dentro do prazo de 15 dias do início do funcionamento normal da Câmara, sob pena de perda do mandato, salvo motivo justo, aceito pela Câmara Municipal.
+**§ 2º** – O Vereador que não tomar posse na sessão prevista no parágrafo anterior deverá fazê-lo, dentro do prazo de 15 dias do início do funcionamento normal da Câmara, sob pena de perda do mandato, salvo motivo justo, aceito pela Câmara Municipal.
 
 **§ 3º** - Imediatamente após a posse, os Vereadores reunir-se-ão sob a presidência do mais votado dentre os presentes, e, havendo maioria absoluta dos Membros da Câmara, elegerão os componentes da Mesa que serão, automaticamente, empossados.
 
@@ -1563,7 +1563,7 @@ III – Mediante procedimento de avaliação periódica de desempenho, na forma 
 
 **§ 1º** - A Advocacia-Geral do município tem por chefe o Advogado-Geral do Município, de livre nomeação pelo chefe do Poder Executivo Municipal, dentre cidadãos maiores de trinta e cinco anos, de notável saber jurídico e reputação ilibada.
 
-**§ 2º** - O ingresso nas classes iniciais das carreiras da instituição, de que trata este artigo, far- se-á mediante concurso público.
+**§ 2º** - O ingresso nas classes iniciais das carreiras da instituição, de que trata este artigo, far-se-á mediante concurso público.
 
 **Art. 91** - O Município criará a Defensoria Pública, incumbido-lhe a orientação jurídica e a defesa, em todos os graus dos necessitados, prestando-lhe assistência jurídica integral, desde que comprovem a insuficiência de recursos.
 

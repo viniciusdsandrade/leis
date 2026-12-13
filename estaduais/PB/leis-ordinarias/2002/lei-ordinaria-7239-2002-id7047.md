@@ -165,7 +165,7 @@ Seção 1 DisposiçdifGerais
 
 **Art. 12** O processo administrativo para apuração de alo ofensivo as normas desta lei compreende três fases: instauração, instrução e decisão.
 
-**Art. 13** Os procedimentos administrativos advindos da presente lei serão impulsionados e instruídos de oficio e observarão os princípios da igualdade, do devido processo legal, do contraditório, da ampla defesa, da celeridade, da economia, da proporcionalidade dos meios aos fins, da razoabilidade e da boa- fé.
+**Art. 13** Os procedimentos administrativos advindos da presente lei serão impulsionados e instruídos de oficio e observarão os princípios da igualdade, do devido processo legal, do contraditório, da ampla defesa, da celeridade, da economia, da proporcionalidade dos meios aos fins, da razoabilidade e da boa-fé.
 
 **Art. 14** Todos os atos administrativos do processo terão forma escrita, com registro em banco de dados próprios, indicando a data e o local de sua emissão e contendo a assinatura do agente público responsável.
 
@@ -229,11 +229,11 @@ f Seção Ili ln~trução
 
 **Parágrafo único.** Os atos de instrução que exijam a atuação do interessado devem realizar-se do modo menos oneroso para este.
 
-**Art. 23** Serão assegurados o contraditório e a ampla defesa, admitindo- se toda e qualquer forma de prova, salvo as obtidas por meios ilícitos:
+**Art. 23** Serão assegurados o contraditório e a ampla defesa, admitindo-se toda e qualquer forma de prova, salvo as obtidas por meios ilícitos:
 
 **Art. 24.** Ao interessado e ao seu procurador é assegurado o direito de retirar os autos da repartição ou unidade administrativa, mediante a assinatura de recibo, durante o prazo para manifestação, salvo na hipótese de prazo comum.
 
-**Art. 25.** Quando for necessana a prestação de informações ou a apresentação de provas pelos interessados ou terceiros, estes serão intimados para esse fim, com antecedência mínima de 3 (três) dias úteis, mencionando- se data, prazo, forma e condições de atendimento.
+**Art. 25.** Quando for necessana a prestação de informações ou a apresentação de provas pelos interessados ou terceiros, estes serão intimados para esse fim, com antecedência mínima de 3 (três) dias úteis, mencionando-se data, prazo, forma e condições de atendimento.
 
 **Parágrafo único.** Quando a intimação for feita ao denunciante para fornecimento de informações ou de documentos necessários à apreciação e apuração da denúncia, o não atendimento implicará no arquivamento do processo, se de outro modo o órgão responsável pelo processo não puder obter os dados solicitados,
 

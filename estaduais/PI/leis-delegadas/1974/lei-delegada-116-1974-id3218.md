@@ -371,7 +371,7 @@ Of. Administração I Oficial de Administração II Of. Administração II Técn
 
 **Art. 89** - As despesas com a aplicação desta Lei, correrão à conta das dotações orçamentárias próprias.
 
-**Art. 99** - Revogadas as disposições em contrârio, a presente Lei Dele- gada entrará em vigor aspartir de 19 de maio de 1974. PALACIO DO GOVERTO DO ESTADO DO PIAUI, em TEresina, 02 de abril. de 1974. Mole
+**Art. 99** - Revogadas as disposições em contrârio, a presente Lei Delegada entrará em vigor aspartir de 19 de maio de 1974. PALACIO DO GOVERTO DO ESTADO DO PIAUI, em TEresina, 02 de abril. de 1974. Mole
 
 19 - Auxiliar de Serviço Servente Auxiliar de Serviço
 
@@ -381,4 +381,4 @@ Of. Administração I Oficial de Administração II Têcnico Auxiliar I Of. Admi
 
 **Art. 89** - As despesas com a aplicação desta Lei, correrão à conta das dotações orçamentârias próprias.
 
-**Art. 99** - Revogadas as disposições em contrário, a presente Lei Dele- gada entrará em vigor a partir de 19 de maio de 1974. PALACIO DO GOVERNO DO ESTADO DO PLAU, em TEresina, 1 2 dE Afril de 1974. Mole Pe 4 cri
+**Art. 99** - Revogadas as disposições em contrário, a presente Lei Delegada entrará em vigor a partir de 19 de maio de 1974. PALACIO DO GOVERNO DO ESTADO DO PLAU, em TEresina, 1 2 dE Afril de 1974. Mole Pe 4 cri

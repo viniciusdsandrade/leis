@@ -135,7 +135,7 @@ V – elaborar anualmente o Plano Geral de Ensino em acordo com a Matriz Curricu
 
 **Art. 7º** A Escola de Administração Penitenciária será administrada pela Gerência da Escola Penitenciária a qual estará vinculada a Supervisão de Ensino, Planejamento e Pesquisa.
 
-**Art. 8º** O Conselho de Ensino é um órgão colegiado de caráter exclusivamente técnico- consultivo, cuja finalidade é assessorar, quando necessário, o Secretário de Estado de Ressocialização e Inclusão Social em assuntos pedagógicos.
+**Art. 8º** O Conselho de Ensino é um órgão colegiado de caráter exclusivamente técnico-consultivo, cuja finalidade é assessorar, quando necessário, o Secretário de Estado de Ressocialização e Inclusão Social em assuntos pedagógicos.
 
 **Art. 9º** Compõem o Conselho de Ensino:
 

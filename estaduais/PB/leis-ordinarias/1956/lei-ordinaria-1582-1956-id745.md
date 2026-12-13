@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI N$ 1.582, DE 7 DE NOVEMBRO DE 1956. Autoriza concessão de pen são a d. Teresa da Costa Ser- pa•
+ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IEI N$ 1.582, DE 7 DE NOVEMBRO DE 1956. Autoriza concessão de pen são a d. Teresa da Costa Serpa•
 
-O Presidente da Assembléia faz saber que o Poder le- gislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica o Govêrno do Estado autorizado a conce der a d. Teresa da Costa Serpa, viúva do ex-sargento reformado da Pe lícia !!1l1tar do katado, José Salustiano Serpa, a pensão mensal de C: 600,00 (seiscentos cruzeiros).
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 82
 
-LEI N.º 4.433 , de 05 de novembro Concede gratificação de Nível Superior aos ocupan- tes de cargos do Grupo Magis- tério, e da outras providen- cias.
+LEI N.º 4.433 , de 05 de novembro Concede gratificação de Nível Superior aos ocupantes de cargos do Grupo Magistério, e da outras providencias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica concedida aos ocupantes de cargos de classe do Grupo Magistério (MAG), para cujo ingresso se exija diploma de curso superior em Licenciatura Plena, uma gratificação de nível universitário, cujos critérios e valores financeiros são os fixados de acordo com as tabelas em anexo.
 

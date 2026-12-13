@@ -57,7 +57,7 @@ Fls. 03 gos anteriores são calculadas à razão de um trinta avos do padrão do
 
 **Art. 80** - O art. 103 passa a vigorar com a rese quinte redação: "Art. 103 - Aos membros do Ministério Público , nomeados ou designados para cargo de chefia ou assessoramento se rá atribuida gratificação de exercício, fixada por decreto do GO vernador do Estado".
 
-**Art. 99** - 0 art. 104 passa a vigorar com a se guinte redação: "Art. 104 -Ao membro do Ministério Público de signado para o exercício de substituição cumulativa será atribui da gratificação mensal, correspondente a20% (vinte por cento) do vencimento do cargo substituído acrescido da respectiva represen- tação".
+**Art. 99** - 0 art. 104 passa a vigorar com a se guinte redação: "Art. 104 -Ao membro do Ministério Público de signado para o exercício de substituição cumulativa será atribui da gratificação mensal, correspondente a20% (vinte por cento) do vencimento do cargo substituído acrescido da respectiva representação".
 
 **Art. 10** - Para os efeitos desta lei ficam extin tos no quadro do Ministério Público quinze (15) cargos de Promo tor de Justiça Substituto, Símbolo MP-S.
 

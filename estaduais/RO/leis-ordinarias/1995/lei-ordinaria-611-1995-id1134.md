@@ -15,13 +15,13 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEIN° 611 DE 14 DE JULHO DE 1995. Abre ao Poder Legislativo o Crédito Adicio- nal Suplementar no montante de R$ 2.590.000,00.
+LEIN° 611 DE 14 DE JULHO DE 1995. Abre ao Poder Legislativo o Crédito Adicional Suplementar no montante de R$ 2.590.000,00.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia, decretou,
 
-o Governador do Estado de Rondônia, sancionou e eu, Marcos Donadon, Presidente da Assem- bléia, nos termos do § 7º do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+o Governador do Estado de Rondônia, sancionou e eu, Marcos Donadon, Presidente da Assembléia, nos termos do § 7º do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°** - Fica aberto ao Poder Legislativo, o Crédito Adicional para suple- mentar as seguintes dotações:
+**Art. 1°** - Fica aberto ao Poder Legislativo, o Crédito Adicional para suplementar as seguintes dotações:
 
 2637 3490.30 100.000,00 2637 3490.33 500.000,00 2637 3490.34 1.640.000,00 2637 3490.36 100.000,00 2637 3490.39 250.000,00
 

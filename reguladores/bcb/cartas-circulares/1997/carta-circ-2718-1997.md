@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002718
 
 Institui codigos de "Fonte de Recursos" para registro no RECOR de operacoes de credito rural contratadas ao amparo do art. 1., inciso II, da Resolucao n. 2.353, de 23.01.97.
 
-Comunicamos que as operacoes contratadas ao amparo do art. 1., inciso II, da Resolucao n. 2.353, de 23.01.97, devem ser ca- dastradas no Sistema RECOR - Registro Comum de Operacoes Rurais com os seguintes codigos de "Fonte de Recursos":
+Comunicamos que as operacoes contratadas ao amparo do art. 1., inciso II, da Resolucao n. 2.353, de 23.01.97, devem ser cadastradas no Sistema RECOR - Registro Comum de Operacoes Rurais com os seguintes codigos de "Fonte de Recursos":
 
 CODIGOS FONTE DE RECURSOS
 

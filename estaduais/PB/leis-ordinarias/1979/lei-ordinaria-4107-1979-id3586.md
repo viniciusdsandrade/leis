@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.107 de 19 79. , de 20 de novembro Cria o Distrito de Mulunguzinho e da outras pro- vidências.
+LEI N.° 4.107 de 19 79. , de 20 de novembro Cria o Distrito de Mulunguzinho e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Os limites do Distrito ora criado são os seguintes:
 
-a) Ao Norte, com o Distrito sede de Araçagy, par- tindo do sítio denominado Lagoa Grande, limites com o Município de Mamanguape, daí segue em linha reta até a Fazenda Gravatá, des te ponto prossegue em linha reta até atingir a fazenda "Paraízo", deste ponto segue pela estrada carroçável até os limites com Município de Guarabira;
+a) Ao Norte, com o Distrito sede de Araçagy, partindo do sítio denominado Lagoa Grande, limites com o Município de Mamanguape, daí segue em linha reta até a Fazenda Gravatá, des te ponto prossegue em linha reta até atingir a fazenda "Paraízo", deste ponto segue pela estrada carroçável até os limites com Município de Guarabira;
 
 b) Ao Sul, pelos limites de Mari e Mulungu;
 
@@ -33,9 +33,9 @@ c) A Leste pelos limites naturais do Município de Mamanguape ;
 
 d) A Oeste, com os Municípios de Mulungu e Guarabi ra.
 
-**Art. 3°** - O Distrito policial de Mulunguzinho pas- sara a ter os limites estabelecidos nesta Lei.
+**Art. 3°** - O Distrito policial de Mulunguzinho passara a ter os limites estabelecidos nesta Lei.
 
-**Art. 4º** - Fica o Poder Judiciário, nos termos do Parágrado Unico do Artigo 106 da Constituição Estadual, autoriza- do a criar no Distrito ora instituído, um Cartório de Registro Ci vil de nascimento e óbitos.
+**Art. 4º** - Fica o Poder Judiciário, nos termos do Parágrado Unico do Artigo 106 da Constituição Estadual, autorizado a criar no Distrito ora instituído, um Cartório de Registro Ci vil de nascimento e óbitos.
 
 PES / 049 5- 21/ 12
 

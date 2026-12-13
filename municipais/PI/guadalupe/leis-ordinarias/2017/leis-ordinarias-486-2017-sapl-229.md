@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guadalupe.pi.leg.br/norma/229"
 fonte_texto: "https://sapl.guadalupe.pi.leg.br/ta/163/text"
 sha256_fonte: "bdf9c8cee42ae39a4eda40675d1e6127f59dff90bbe0da964ef5bf17ea25c6a3"
-sha256_texto: "0dea83b887857232ebfc20030319d4b06dbe6b04ecaabbf9b30397190098aca4"
+sha256_texto: "fa750f01eb32844e9e91f27804e9b84b72393b30557618d06730d4c66f419ca1"
 capturado_em_fonte: "2026-10-28T12:48:06.705209-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -391,7 +391,7 @@ promover ampla divulgação dos direitos socioassistenciais nos territórios, be
 
 VII –
 
-realizar a busca ativa de famílias e indivíduos sempre que necessário visando assegurar- lhes o acesso aos direitos socioassistenciais e à cidadania;
+realizar a busca ativa de famílias e indivíduos sempre que necessário visando assegurar-lhes o acesso aos direitos socioassistenciais e à cidadania;
 
 
 VIII –
@@ -544,7 +544,7 @@ apreciar e aprovar a proposta orçamentária do Fundo Municipal de Assistência 
 
 IX –
 
-aprovar critérios para o repasse de recursos financeiros às entidades não- governamentais de Assistência Social;
+aprovar critérios para o repasse de recursos financeiros às entidades não-governamentais de Assistência Social;
 
 
 X –

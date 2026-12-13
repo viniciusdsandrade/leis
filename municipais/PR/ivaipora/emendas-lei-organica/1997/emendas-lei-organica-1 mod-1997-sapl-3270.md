@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.ivaipora.pr.leg.br/norma/3270"
 fonte_texto: "https://sapl.ivaipora.pr.leg.br/media/sapl/public/normajuridica/1997/3270/emenda_a_lei_organica_municipal_no_01-1997-modificativa.pdf"
 sha256_fonte: "371d3453e9ad7fc2b09e9e702be3d06faf7562747af53764bb97ed6f51c31701"
-sha256_texto: "f2437a4a951b3a40e37d97e6e1bb18e52cd26f2fbb55bec50cf3f67addbc85a2"
+sha256_texto: "f3af4a8965c033d4279fdfd7af42badd546d6e80410ed3a0e680b51fd827de4c"
 baixado_em: "2026-10-15"
 ---
 
@@ -129,7 +129,7 @@ II - eleição do Prefeito e do Vice-Prefeito, noventa dias antes do término do
 
 III - posse do Prefeito e do Vice-Prefeito no dia 1 janeiro do ano subseqüente ao da eleição;
 
-IV - número de Vereadores proporcional 'a população, do Mu- nicípio, obedecidos os seguintes limites: ate quinze mil habitantes, nove Vereadores; de quinze mil e um a trinta mil habitantes, onze Ve-
+IV - número de Vereadores proporcional 'a população, do Município, obedecidos os seguintes limites: ate quinze mil habitantes, nove Vereadores; de quinze mil e um a trinta mil habitantes, onze Ve-
 
 readores; treze de trinta mil e um a cinqüenta mil habitantes,
 

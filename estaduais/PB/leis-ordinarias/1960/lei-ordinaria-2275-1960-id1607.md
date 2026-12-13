@@ -21,7 +21,7 @@ LEI N. 2.275 de 25 de Novembro de 19 60 Abre crédito suplementar para pagamento
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica aberto à Secretaria de Educação e Cultura o crédito suplementar de Cr$ 1.500.000,00 (hum milhão e quinhentos mil cruzeiros), para pagamento de aulas exceden- tes do Colégio Estadual de Campina Grande.
+**Art. 12** - Fica aberto à Secretaria de Educação e Cultura o crédito suplementar de Cr$ 1.500.000,00 (hum milhão e quinhentos mil cruzeiros), para pagamento de aulas excedentes do Colégio Estadual de Campina Grande.
 
 **Art. 22** - Revogam-se as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 25 de Novembro de 1960, 722 da Proclamação da Re pública.
 

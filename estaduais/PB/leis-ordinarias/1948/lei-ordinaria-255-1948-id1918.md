@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLEIA LEGISLATIVA JOÃO PESSOA P. E.
 
-LEI N° 255, DE 10 DE DEZEMBRO DE 1948 Restaura a antiga denomina- ção da vila e distrito de Arius, do municipio de Esperança.
+LEI N° 255, DE 10 DE DEZEMBRO DE 1948 Restaura a antiga denominação da vila e distrito de Arius, do municipio de Esperança.
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica restabelecida a antiga denomina ção de Areal da atual vila e distrito de Ariús, do município de Esperança•
 
-**Art. 28** - Esta Lei entrará em vigor no dia 18 de Janeiro de 1949, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Pa- raíba, em 10 de Dezembro de 1948. Havia Atirabant, Jao Grileme Frente
+**Art. 28** - Esta Lei entrará em vigor no dia 18 de Janeiro de 1949, revogadas as disposições em contrário. Paço da Assembleia Legislativa do Estado da Paraíba, em 10 de Dezembro de 1948. Havia Atirabant, Jao Grileme Frente
 
 Publicada no DIÁRIO OFICIAL de 15 de dezembro corrente. SECRETARIA DE ASSIMBLÉIA, 15-DeZeMbTO-1948. 10 Socrutario

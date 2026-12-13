@@ -69,7 +69,7 @@ Serviços e Transferência de Renda no âmbito do SUAS.
 
 **Parágrafo único.** A critério desta Comissão, convidados poderão participar das referidas reuniões.
 
-**Art. 8º** A Comissão de Acompanhamento de Benefícios e Transferência de Renda instalar- se-á e discutirá as matérias que lhes forem pertinentes com a presença de metade mais um de seus membros.
+**Art. 8º** A Comissão de Acompanhamento de Benefícios e Transferência de Renda instalar-se-á e discutirá as matérias que lhes forem pertinentes com a presença de metade mais um de seus membros.
 
 **§ 1º** O Conselheiro, quando convocado, deverá confirmar a sua participação na reunião com até 10 (dez) dias de antecedência da data marcada para a referida reunião.
 

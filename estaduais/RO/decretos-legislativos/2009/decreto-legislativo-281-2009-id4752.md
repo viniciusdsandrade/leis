@@ -17,9 +17,9 @@ baixado_em: 2026-10-15
 
 DECRETO LEGISLATIVO N° 281, 27 DE AGOSTO DE 2009.
 
-Concede a Medalha do Mérito Legis- lativo ao Coronel PM João Moreira Bonfim.
+Concede a Medalha do Mérito Legislativo ao Coronel PM João Moreira Bonfim.
 
-. O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔ- NIA decreta:
+. O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta:
 
 Faço saber que a Assembléia Legislativa, com fulcro no Decreto Legislativo n° 155, de 27 de setembro de 2001, alterado pelo Decreto n° 165, de 28 de julho de 2003, decretou, e eu, Neodi, Carlos Francisco de Oliveira, Presidente, promulgo o seguinte Decreto Legislativo:
 

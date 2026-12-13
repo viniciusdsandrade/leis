@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002582
 
 Altera os anexos I e III da Circular n. 2.466, de 18.08.94.
 
-Tendo em vista a edicao da Resolucao n. 2.173, de 30 de junho de 1994, modificada pela Resolucao n. 2.199, de 5 de setem- bro de 1995, que autorizou as entidades integrantes do Sistema Brasi- leiro de Poupanca e Emprestimo - SBPE - a acolherem depositos de poupanca na modalidade vinculada, esclarecemos que os formularios: DEPOSITOS DE POUPANCA - RECURSOS DO PUBLICO - DADOS MENSAIS e DEPO- SITOS DE POUPANCA - CENSO NACIONAL - DADOS SEMESTRAIS, respectivamen- te anexos I e III da Circular n. 2.466, de 18 de agosto de 1994, pas- sarao a ter a forma estabelecida nos modelos anexos.
+Tendo em vista a edicao da Resolucao n. 2.173, de 30 de junho de 1994, modificada pela Resolucao n. 2.199, de 5 de setembro de 1995, que autorizou as entidades integrantes do Sistema Brasileiro de Poupanca e Emprestimo - SBPE - a acolherem depositos de poupanca na modalidade vinculada, esclarecemos que os formularios: DEPOSITOS DE POUPANCA - RECURSOS DO PUBLICO - DADOS MENSAIS e DEPOSITOS DE POUPANCA - CENSO NACIONAL - DADOS SEMESTRAIS, respectivamente anexos I e III da Circular n. 2.466, de 18 de agosto de 1994, pas- sarao a ter a forma estabelecida nos modelos anexos.
 
 Brasilia, 19 de setembro de 1995
 

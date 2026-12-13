@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Autor Executivo Municip
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/10808"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2000/10808/10808_texto_integral.pdf"
 sha256_fonte: "3a6426509b09d8233b4c1b5f1e82421e565a503e16dafea4b66af50642766d57"
-sha256_texto: "a2d91849887b288d0dd2f55ffdcd26e0cc9baa285d686258b75db5893b45b1e1"
+sha256_texto: "0656f9d61a39f2d81a865a60df78dde28fc37f3464543bb23f084d32778e721c"
 baixado_em: "2026-12-07"
 ---
 
@@ -25,7 +25,7 @@ O PREFEITO DO MUNICÍPIO DE JOÃO PESSOA, ESTADO DA PARAÍBA, FAÇO SABER QUE O 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a compensar créditos tributários relativos ao Imposto Sobre a Propriedade Predial e Territorial Urbana – IPTU, e à Taxa de Coleta de Resíduos – TCR, vencidos ou vincendos, com créditos líquidos e certos contra a Fazenda Pública Municipal, adquiridos por proprietários de imóveis urbanos, residenciais ou não.
 
-Parágrafo Único – Consideram-se créditos líquidos e certos contra a Fazenda Pública Municipal o valor das despesas realizadas por proprietários de imóveis, no custeio de projetos de infra- estrutura de seu interesse e no da comunidade executados nas áreas de localização dos respectivos imóveis e integrantes do programa de governo denominado “IPTU CIDADÃO“, e, para os efeitos desta Lei Complementar, simplesmente, “ PROGRAMA “.
+Parágrafo Único – Consideram-se créditos líquidos e certos contra a Fazenda Pública Municipal o valor das despesas realizadas por proprietários de imóveis, no custeio de projetos de infra-estrutura de seu interesse e no da comunidade executados nas áreas de localização dos respectivos imóveis e integrantes do programa de governo denominado “IPTU CIDADÃO“, e, para os efeitos desta Lei Complementar, simplesmente, “ PROGRAMA “.
 
 02.
 

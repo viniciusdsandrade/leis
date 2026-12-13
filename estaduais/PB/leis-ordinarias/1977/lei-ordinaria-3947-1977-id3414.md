@@ -19,11 +19,11 @@ ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 3.947, DE 08 de DEZEMBRO DE 19/7 Reconhece de Ut111deda Pública • CENTRO ESPÍRITA UMEANDA \*PAI TERTULINO", • dé outras provI denodas.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 19** - Fica reconhecido de Ut11ldade Púbilos o CEN TRO ESPIRITA UMEANCA "PAI TERTULIANO", con sédo e foro nesta Capital à Av. da Fraternidade, SM - Cristo Redentos.
 
-**Art. 20** - Este Lei entreré en vigor na data de sua pu- blicação, revogados de diaposições en contrário. Paço de Assembléle Legialative do Estado da Pereibo, em João Pessoa, 06 de Dezembrode 1877. ANTONTO L DINIZ IL BUQUERQUE EDNE TAVAR retarlo LAÉRCIO PIRES DE SOUZA 2° Socrotário
+**Art. 20** - Este Lei entreré en vigor na data de sua publicação, revogados de diaposições en contrário. Paço de Assembléle Legialative do Estado da Pereibo, em João Pessoa, 06 de Dezembrode 1877. ANTONTO L DINIZ IL BUQUERQUE EDNE TAVAR retarlo LAÉRCIO PIRES DE SOUZA 2° Socrotário
 
 E. P. - CASA CIVIL DO GOVERNADOR
 

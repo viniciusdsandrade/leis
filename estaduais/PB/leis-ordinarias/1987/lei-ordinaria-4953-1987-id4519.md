@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 19 de
 
-LEI N.° 4.953 de 19 8 7 agosto Dá nome de "JOCELYN VELLOSO BOR GES", a Escola Estadual de 19 Grau, com sede no Distrito Administrativo e Judi- ciário de "São José" situado no Municí- pio de Pilar, neste Estado.
+LEI N.° 4.953 de 19 8 7 agosto Dá nome de "JOCELYN VELLOSO BOR GES", a Escola Estadual de 19 Grau, com sede no Distrito Administrativo e Judiciário de "São José" situado no Município de Pilar, neste Estado.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

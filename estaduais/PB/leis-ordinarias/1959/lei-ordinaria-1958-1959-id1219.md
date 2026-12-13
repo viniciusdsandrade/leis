@@ -19,8 +19,8 @@ GOVÊRNO DA PARAIBA de 1959 LEl N. 1.958, de 20 de Janeiro Abre crédito especia
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Tei:
 
-**Art. 1º** - Fica aberto o crédito especial da importân- cia de E 400.000,00 (quatrocentos mil cruzeiros), destinado a custe ar as despesas com as solenidades de recepção e homenagem ao Presi- dente da República durante sua visita à Paraíba a fim de inaugurar o novo Abastecimento d'Água de Campina Grande.
+**Art. 1º** - Fica aberto o crédito especial da importância de E 400.000,00 (quatrocentos mil cruzeiros), destinado a custe ar as despesas com as solenidades de recepção e homenagem ao Presidente da República durante sua visita à Paraíba a fim de inaugurar o novo Abastecimento d'Água de Campina Grande.
 
-**Art. 2º** - Revogaa-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 20 de Janeiro, de 1959, 71º da Proclamação da Repúblico. Dedo rdeu
+**Art. 2º** - Revogaa-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de Janeiro, de 1959, 71º da Proclamação da Repúblico. Dedo rdeu
 
 CBLICADO NO LA BESTA TAMA 1959

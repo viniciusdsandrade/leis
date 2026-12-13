@@ -19,17 +19,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 502 , de 18 de novembro de 19 91
 
-Reconhece de utilidade pública a Asso- ciação Comunitária Beneficente de Mo- radores e Amigos de Duas Estradas-Pb.
+Reconhece de utilidade pública a Associação Comunitária Beneficente de Moradores e Amigos de Duas Estradas-Pb.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecida de utilidade pública a As- sociação Comunitária Beneficente de Moradores e Amigos de Duas Es- tradas, situado à Rua do Sol, nQ 19, Centro, com sede na cidade de Duas Estradas e foro na Comarca de Caiçara.
+Art. lQ - Fica reconhecida de utilidade pública a Associação Comunitária Beneficente de Moradores e Amigos de Duas Estradas, situado à Rua do Sol, nQ 19, Centro, com sede na cidade de Duas Estradas e foro na Comarca de Caiçara.
 
 Art. 2Q - Esta Lei entrará em vigor na data de sua pu blicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes- soa, 18 de novembro de 1991; 103Q da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 18 de novembro de 1991; 103Q da Proclamação da República.
 
 e-\_..\_\_ C!CERO DE FILHO GOVERNADOR EM EXERC!CIO
 

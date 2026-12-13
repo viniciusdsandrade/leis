@@ -19,13 +19,13 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 EMENDA CONSTITUCIONAL N° 027/2002
 
-Acrescenta parágrafos ao artigo 136 da Constitui- ção Estadual.
+Acrescenta parágrafos ao artigo 136 da Constituição Estadual.
 
 t, "
 
-A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDO- NIA, nos termos do § 30 do artigo 38 da Constituição do Estado, promulga a seguinte emenda ao texto constitucional:
+A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDONIA, nos termos do § 30 do artigo 38 da Constituição do Estado, promulga a seguinte emenda ao texto constitucional:
 
-**Art. 10** Ficam acrescentados os' § § 10 e 20 ao artigo 136 da Constituição Estadual com a seguin- te redação:
+**Art. 10** Ficam acrescentados os' § § 10 e 20 ao artigo 136 da Constituição Estadual com a seguinte redação:
 
 "Art, 136 .
 

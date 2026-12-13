@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147799
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147799/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147799"
-sha256_texto: "272dee6f8d9ba9dabe8fe476327b4d691303804911a4c96acc8f6601956e00d9"
+sha256_texto: "6f9f5696fd1683a1d6bbdbbca25bd9c220401d95181845c310e0f6a447495ae7"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 237, de 18 de novembro de 2025
@@ -238,7 +238,7 @@ somente será desqualificada caso, em momento subsequente, haja a comprovação 
 
 termos dos §§ 3º e 4º do art. 1º do Decreto nº 4.940, de 2003.
 
-25. Ainda, ressalta-se que a produção residual de gasolina ou óleo diesel por central petroquímica também não tem o condão de desconfigurar o benefício. De acordo com os §§ 1º e 3º do art. 1º do Decreto nº 4.940, de 2003, se a produção residual limitar- se a volume igual ou inferior a 12% do volume total de produção, não há a caracterização de destinação para a formulação desses combustíveis.
+25. Ainda, ressalta-se que a produção residual de gasolina ou óleo diesel por central petroquímica também não tem o condão de desconfigurar o benefício. De acordo com os §§ 1º e 3º do art. 1º do Decreto nº 4.940, de 2003, se a produção residual limitar-se a volume igual ou inferior a 12% do volume total de produção, não há a caracterização de destinação para a formulação desses combustíveis.
 
 Conclusão 29. Em face do exposto, e com o respaldo de diversos acórdãos recentemente publicados pelo CARF, conclui-se:
 

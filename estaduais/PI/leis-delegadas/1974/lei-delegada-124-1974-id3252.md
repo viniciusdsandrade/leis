@@ -19,7 +19,7 @@ Delegada ESTADO DO PIAŁY Lein. 124 de 93 de maio de 1974 Reestrutura o Departam
 
 #### CAPÍTULO I DA FINALIDADE E COMPETÊNCIA
 
-**Art. 19** - O Departamento Estadual de Estatística - D.E.E. , órgão di retamente subordinado ao Governador do Estado e tecnicamente vinculado à Se cretaria de Planejamento, tem por finalidade prover a base estatística neces sária à formulação racional de decisões na daministração pública e nas ati vidades de setor privado, em articulação com o sistema nacional de estatísti ca, competindo-lhe planejar, coordenar, orientar, controlar, executar e di vulgar, em todo o Estado, as atividades concernentes à sub-função Estatísti- ca.
+**Art. 19** - O Departamento Estadual de Estatística - D.E.E. , órgão di retamente subordinado ao Governador do Estado e tecnicamente vinculado à Se cretaria de Planejamento, tem por finalidade prover a base estatística neces sária à formulação racional de decisões na daministração pública e nas ati vidades de setor privado, em articulação com o sistema nacional de estatísti ca, competindo-lhe planejar, coordenar, orientar, controlar, executar e di vulgar, em todo o Estado, as atividades concernentes à sub-função Estatística.
 
 CAPITULO II DA ORGANIZAÇÃO ADMINISTRATIVA
 
@@ -39,7 +39,7 @@ CAPITULO II DA ORGANIZAÇÃO ADMINISTRATIVA
 
 I - coletar e manter toda a documentação e informações de interesse estatístico do Estado.
 
-II - elaborar e executar plano de divulgação estatística de documen- tação e divulgação estatística.
+II - elaborar e executar plano de divulgação estatística de documentação e divulgação estatística.
 
 #### CAPÍTULO IV DO PESSOAL DO DEPARTAMENTO
 
@@ -85,7 +85,7 @@ Seção DO GABINETE DO DIRETOR GERAL
 
 **Art. 89** - O Gabinete do Diretor é o órgão de assistência imediata ao Diretor Geral, competindo-lhe:
 
-I - prestar assistência ao titular do Departamento em suas ativi- dades administrativas.
+I - prestar assistência ao titular do Departamento em suas atividades administrativas.
 
 II - coordenar a representação social e política do Diretor do Or gão
 
@@ -97,7 +97,7 @@ V - coordenar as relações administrativas do Departamento com os poderes do Es
 
 ##### Seção II DA SECRETARIA EXECUTIVA
 
-**Art. 99** - A Secretaria Executiva terá as duas atribuições defini- das no Regimento Interno.
+**Art. 99** - A Secretaria Executiva terá as duas atribuições definidas no Regimento Interno.
 
 ##### Seção III DA ASSESSORIA DE PROGRAMAÇÃO E ORÇAMENTO
 
@@ -107,7 +107,7 @@ V - coordenar as relações administrativas do Departamento com os poderes do Es
 
 ARt. 11 - A Divisão de Coleta compete:
 
-I - planejar, em articulação d com o sistema nacional de estatís- tica, inquéritos, pesquisas e levantamentos
+I - planejar, em articulação d com o sistema nacional de estatística, inquéritos, pesquisas e levantamentos
 
 II - elaborar instrumentos de coleta de dados do interesse do Esta do
 
@@ -151,7 +151,7 @@ Seção DO GABINETE DO DIRETOR GERAL
 
 **Art. 89** - O Gabinete do Diretor é o órgão de assistência imediata ao'Diretor Geral, competindo-lhe:
 
-I - prestar assistência ao titular do Departamento em suas ativi- dades administrativas.
+I - prestar assistência ao titular do Departamento em suas atividades administrativas.
 
 II - coordenar a representação social e política do Diretor do Or gão
 
@@ -161,7 +161,7 @@ IV - coordenar o fluxo de informações e as relações públicas do in teresse 
 
 V - coordenar as relações administrativas do Departamento com OS tercol rosação 11 poderes do Estado e com terceiros. DA SECRETARIA EXECUTIVA
 
-**Art. 98** - A Secretaria Executiva terá as duas atribuições defini- das no Regimento Interno.
+**Art. 98** - A Secretaria Executiva terá as duas atribuições definidas no Regimento Interno.
 
 ##### Seção III DA ASSESSORIA DE PROGRAMAÇÃO E ORÇAMENTO
 
@@ -171,7 +171,7 @@ V - coordenar as relações administrativas do Departamento com OS tercol rosaç
 
 ARt. 11 - A Divisão de Coleta compete:
 
-I - planejar, em articulação d com o sistema nacional de estatís- tica, inquéritos, pesquisas e levantamentos
+I - planejar, em articulação d com o sistema nacional de estatística, inquéritos, pesquisas e levantamentos
 
 II - elaborar instrumentos de coleta de dados do interesse do Esta do
 
@@ -185,7 +185,7 @@ IV - exercer outras atividades necessárias à coleta estatística
 
 I - apurar e analisar dados coletados ou recebidos
 
-II - elaborar tabulações destinadas ao uso da administração públi- ca du do setor privado.
+II - elaborar tabulações destinadas ao uso da administração pública du do setor privado.
 
 ANEXO I QUADRO DE PESSOAL ADMINISTRATIVO Cargo Quantidade Nível Oficial de Administração
 
@@ -273,7 +273,7 @@ Seção DO GABINETE DO DIRETOR GERAL
 
 **Art. 89** - O Gabinete do Diretor é o órgão de assistência imediata ao'Diretor Geral, competindo-lhe:
 
-I - prestar assistência ao titular do Departamento em suas ativi- dades administrativas.
+I - prestar assistência ao titular do Departamento em suas atividades administrativas.
 
 II - coordenar a representação social e política do Diretor do Or gão
 
@@ -283,7 +283,7 @@ IV - coordenar o fluxo de informações e as relações públicas do in teresse 
 
 V - coordenar as relações administrativas do Departamento com OS tercol rosação 11 poderes do Estado e com terceiros. DA SECRETARIA EXECUTIVA
 
-**Art. 98** - A Secretaria Executiva terá as duas atribuições defini- das no Regimento Interno.
+**Art. 98** - A Secretaria Executiva terá as duas atribuições definidas no Regimento Interno.
 
 ##### Seção III DA ASSESSORIA DE PROGRAMAÇÃO E ORÇAMENTO
 
@@ -293,7 +293,7 @@ V - coordenar as relações administrativas do Departamento com OS tercol rosaç
 
 ARt. 11 - A Divisão de Coleta compete:
 
-I - planejar, em articulação d com o sistema nacional de estatís- tica, inquéritos, pesquisas e levantamentos
+I - planejar, em articulação d com o sistema nacional de estatística, inquéritos, pesquisas e levantamentos
 
 II - elaborar instrumentos de coleta de dados do interesse do Esta do
 
@@ -307,9 +307,9 @@ IV - exercer outras atividades necessárias à coleta estatística
 
 I - apurar e analisar dados coletados ou recebidos
 
-II - elaborar tabulações destinadas ao uso da administração públi- ca du do setor privado.
+II - elaborar tabulações destinadas ao uso da administração pública du do setor privado.
 
-**§ 29** - São condiderados técnicos auxiliares os portadores de diplo ma em qualquer escola de nível médio, profissionalizante ou não, e que ocu - pem cargos de auxiliar de atividades técnicas, incluído as de desenho, esta- tistica, biblioteca e administração.
+**§ 29** - São condiderados técnicos auxiliares os portadores de diplo ma em qualquer escola de nível médio, profissionalizante ou não, e que ocu - pem cargos de auxiliar de atividades técnicas, incluído as de desenho, estatistica, biblioteca e administração.
 
 **Art. 19** - O provimento inicial dos cargos criados nesta Lei Delega da será feito mediante concurso de provas, salvo as exceções previstas nesta
 

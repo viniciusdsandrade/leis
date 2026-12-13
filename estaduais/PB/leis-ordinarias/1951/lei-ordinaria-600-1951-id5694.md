@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 22** - Para atorder às despesas decor - rentes da presente Lei, fica o Poder Executivo autorizado a abrir o crédito que se fizer necessário.
 
-**Art. 3º** - As prestações mensais a que alu- de o artigo primeiro serão devidas à partir da data da publi cação desta Lei. Art. le - A subvenção de que trata esta Lei fierará nos futuros orçamentos, revogadas as disposições em contrário. Palácio do Govôr o do Estado da Praíba, em João Pessoa, 7 de novembro de 1951; 650 da Proclamarão da le publica. Jacă Fermando de Lima
+**Art. 3º** - As prestações mensais a que alude o artigo primeiro serão devidas à partir da data da publi cação desta Lei. Art. le - A subvenção de que trata esta Lei fierará nos futuros orçamentos, revogadas as disposições em contrário. Palácio do Govôr o do Estado da Praíba, em João Pessoa, 7 de novembro de 1951; 650 da Proclamarão da le publica. Jacă Fermando de Lima
 
 Publicada no DIARIO OFICIAL deste data. SECRETANLA JO GOVERNO, 10-NO embro-1951 de tijar a

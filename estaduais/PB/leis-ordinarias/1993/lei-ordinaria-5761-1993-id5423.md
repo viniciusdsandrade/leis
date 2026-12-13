@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.761 , de 12 de julho de 19 93
 
-Concede Título de Cidadão Paraibano ao DR. JOÃO ALVES DE MELO, e dá ou- tras providências.
+Concede Título de Cidadão Paraibano ao DR. JOÃO ALVES DE MELO, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica concedido o Título de Cidadão Parai- bano ao DR. JOÃO ALVES DE MELO.
+Art. lQ - Fica concedido o Título de Cidadão Paraibano ao DR. JOÃO ALVES DE MELO.
 
 Art. 2Q - Esta Lei entra em vigor na data de sua p~ blicação.
 

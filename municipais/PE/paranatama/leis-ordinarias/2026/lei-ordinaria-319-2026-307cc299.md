@@ -921,7 +921,7 @@ interesse da Instituição, bem como pleitear a aquisição de bens e execução
 representar a Guarda Municipal nas solenidades de caráter civil, militar e eclesiástica; representar o Chefe do Executivo (cem por cento), podendo haver a complementação para
 Municipal em solenidades, conforme delegação do mesmo; tomar as decisões finais das questões decorrentes de deliberações dos o valor do cargo comissionado quando mesmo com a
 Guardas Municipais de acordo com a previsão legal; designar integrantes da Instituição para execução de atividades concessão do percentual máximo a remuneração total
-administrativas; integrar- se com as autoridades policiais do Estado, no sentido de oferecer e obter a necessária e indispensável
+administrativas; integrar-se com as autoridades policiais do Estado, no sentido de oferecer e obter a necessária e indispensável
 não
 colaboração mútua, bem como atuar em conjunto com
 
@@ -1138,7 +1138,7 @@ Fonte: Recurso Próprio
 12.000,00
 
 OBRIGAÇÕES
-PATRONAIS – INTRA- ORÇAMENTÁRIO
+PATRONAIS – INTRA-ORÇAMENTÁRIO
 
 Fonte: Recurso Próprio
 
@@ -1596,7 +1596,7 @@ CONTRATAÇÃO POR TEMPO DETERMINADO
 VENCIMENTOS E VANTAGENS FIXAS – PESSOAL CIVIL
 OBRIGAÇÕES PATRONAIS
 OBRIGAÇÕES
-PATRONAIS – INTRA- ORÇAMENTÁRIO
+PATRONAIS – INTRA-ORÇAMENTÁRIO
 MATERIAL DE CONSUMO
 
 OUTROS SERVIÇOS TERCEIROS – PESSOA FISICA
@@ -1707,7 +1707,7 @@ VENCIMENTOS E VANTAGENS FIXAS
 – PESSOAL CIVIL
 OBRIGAÇÕES PATRONAIS
 OBRIGAÇÕES
-PATRONAIS – INTRA- ORÇAMENTÁRIO
+PATRONAIS – INTRA-ORÇAMENTÁRIO
 DIÁRIAS – CIVIL
 
 3.3.90.30.00

@@ -131,17 +131,17 @@ b) os §§ 1º e 3º: “§ 1º O valor venal do bem transmitido, declarado pelo
 
 IX - os incisos III, IV e VI do art. 125: “III - nas aquisições por escritura ou instrumento particular lavrados fora do Estado ou em virtude de adjudicação,
 
-ou de qualquer sentença judicial, dentro de 60 (sessenta) dias, conta-dos do ato ou contrato, cujo instrumento deverá ser apresentado à Fazenda Pública Estadual para cálculo do impos-to devido;
+ou de qualquer sentença judicial, dentro de 60 (sessenta) dias, conta-dos do ato ou contrato, cujo instrumento deverá ser apresentado à Fazenda Pública Estadual para cálculo do imposto devido;
 
-IV - nas aquisições de terras devolutas ou de direitos a elas relativos, 60 (sessenta) dias após as-sinado o respectivo
+IV - nas aquisições de terras devolutas ou de direitos a elas relativos, 60 (sessenta) dias após assinado o respectivo
 
 título que será apresenta-do à Fazenda Pública Estadual para cálculo do imposto devido;”; “VI - nas transmissões causa mortis, dentro de 180 (cento e oitenta) dias a contar da abertura da sucessão;”;
 
-X - o caput do art. 134: “Art. 134. O adquirente ou transmitente, bem como os seus procuradores que assinarem escritu-ras ou procuração e substabelecimentos em causa própria, de propriedade de imóvel dos quais conste preço da operação diverso daquele efetivamente praticado ficam sujeitos cada um a multa de 20% (vinte por cento) da diferença entre esses preços.”;
+X - o caput do art. 134: “Art. 134. O adquirente ou transmitente, bem como os seus procuradores que assinarem escrituras ou procuração e substabelecimentos em causa própria, de propriedade de imóvel dos quais conste preço da operação diverso daquele efetivamente praticado ficam sujeitos cada um a multa de 20% (vinte por cento) da diferença entre esses preços.”;
 
 XI - do art. 141:
 
-a) o caput, mantidos os seus incisos: “Art. 141. Sem a transcrição do documento comprobatório do pagamento do im-posto e da certidão de quitação geral para com a Fazenda Pública Estadual, não poderá:”;
+a) o caput, mantidos os seus incisos: “Art. 141. Sem a transcrição do documento comprobatório do pagamento do imposto e da certidão de quitação geral para com a Fazenda Pública Estadual, não poderá:”;
 
 b) o parágrafo único: “Parágrafo único. O documento comprobatório de pagamento do imposto será visado pela Procuradoria Geral do Estado, exceto no caso do inciso I deste artigo, que será de competência da Secretaria de Estado da Fazenda.”;
 
@@ -235,7 +235,7 @@ V - ao art. 118:
 
 a) o inciso IV: “IV - a transmissão por doação:
 
-a) a Estado estrangeiro, de imóvel exclusivamente desti-nado a uso de sua missão diplomática ou consular;
+a) a Estado estrangeiro, de imóvel exclusivamente destinado a uso de sua missão diplomática ou consular;
 
 b) de bem imóvel doado pelo Poder Público a particular no âmbito de programa habitacional destinado a pessoas de baixa renda, para implantar programa de reforma agrária ou em decorrência de calamidade pública;
 

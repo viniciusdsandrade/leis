@@ -29,7 +29,7 @@ I - PRAÇAS - os Soldados, Cabos, Sargentos e Subtenentes;
 
 II - PRAÇAS GRADUADOS - os Cabos, Sargentos e Subtenentes;
 
-III - PRAÇAS ESPECIAIS - os Alunos dos Cursos de Formação e os Aspirantes- a-Oficial.
+III - PRAÇAS ESPECIAIS - os Alunos dos Cursos de Formação e os Aspirantes-a-Oficial.
 
 #### CAPÍTULO II DA PROMOÇÃO
 

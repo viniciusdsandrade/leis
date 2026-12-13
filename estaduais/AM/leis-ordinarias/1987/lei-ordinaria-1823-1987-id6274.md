@@ -51,7 +51,7 @@ docente.
 
 **Art. 6º** - O docente da carreira poderá ser redistribuído de um para outro Departamento, a seu requerimento ou por solicitação dos Departamentos envolvidos, atendidas a respectiva formação e/ou especialização e a necessidade do serviço.
 
-**Parágrafo único** - A movimentação do pessoal do-cente de um Departamento para outro compete ao Diretor Geral, após parecer favorável do Conselho Departamental.
+**Parágrafo único** - A movimentação do pessoal docente de um Departamento para outro compete ao Diretor Geral, após parecer favorável do Conselho Departamental.
 
 #### CAPÍTULO IV Da Carreira do Magistério Superior
 
@@ -251,7 +251,7 @@ b) - Quando o Membro do Magistério não entrar em exercício dentro do prazo le
 
 #### CAPÍTULO IV Do Tempo de Serviço
 
-**Art. 38** - Aos membros ocupantes do Magistério Superior do UTAM, quanto ao tempo de serviço, aplicam-se as dis-posições do Título I, Cap. V do Estatuto do Magistério do Estado do Amazonas, disposto na Lei nº 1778 de 08 de janeiro de 1987.
+**Art. 38** - Aos membros ocupantes do Magistério Superior do UTAM, quanto ao tempo de serviço, aplicam-se as disposições do Título I, Cap. V do Estatuto do Magistério do Estado do Amazonas, disposto na Lei nº 1778 de 08 de janeiro de 1987.
 
 TITULO III Do Regime De Trabalho
 
@@ -261,7 +261,7 @@ I - De 20 horas semanais;
 
 II - Dedicação exclusiva, com obrigação de prestar 40 (quarenta) horas semanais de trabalho em dois turnos diários, integrais e impedimento do exercício de outra atividade remunerada, pública ou privada.
 
-**Art. 40** - A jornada correspondente a cada regime de trabalho destinar-se-á ao desempenho de atividades ine-rentes ao ensino, à pesquisa, à extensão e à administração universitária, conforme o plano de trabalho aprovado pelo Departamento em que o Professor tenha exercício, pela administração superior da instituição ou outro órgão responsável por atividade de ensino, pesquisa ou extensão.
+**Art. 40** - A jornada correspondente a cada regime de trabalho destinar-se-á ao desempenho de atividades inerentes ao ensino, à pesquisa, à extensão e à administração universitária, conforme o plano de trabalho aprovado pelo Departamento em que o Professor tenha exercício, pela administração superior da instituição ou outro órgão responsável por atividade de ensino, pesquisa ou extensão.
 
 **Parágrafo único** - Desde que haja manifestação de aquiescência do professor em regime de 20 horas, poder-se-á atribuir-lhe outros encargos de Magistério.
 
@@ -271,7 +271,7 @@ TITULO IV Dos Direitos e Vantagens
 
 **Art. 41** - Os integrantes da carreira do Magistério Superior serão remunerados segundo o regime de trabalho.
 
-**Art. 42** - O vencimento ou salário para o docente em regime de dedicação exclusiva será fixado com o acrés-cimo: - de 40% do salário básico correspondente ao regime de quarenta horas semanais de trabalho, para o docente de ensino superior.
+**Art. 42** - O vencimento ou salário para o docente em regime de dedicação exclusiva será fixado com o acréscimo: - de 40% do salário básico correspondente ao regime de quarenta horas semanais de trabalho, para o docente de ensino superior.
 
 **Art. 43** - O professor do UTAM investido em direção ou coordenação ficará afastado de suas funções na sala de aula na forma regulamentar.
 
@@ -279,7 +279,7 @@ TITULO IV Dos Direitos e Vantagens
 
 #### CAPÍTULO II Das Gratificações
 
-**Art. 44** - O integrante da carreira do Magis-tério Superior fará jus às seguintes gratificações:
+**Art. 44** - O integrante da carreira do Magistério Superior fará jus às seguintes gratificações:
 
 I - Adicional por Tempo de Serviço;
 
@@ -305,7 +305,7 @@ III - Gratificação pela execução de trabalhos de natureza especial com risco
 
 a) - 25% (vinte e cinco por cento) para os detentores de título de Doutor;
 
-b) - 15% (quinze por cento) para os detento-res de grau de Mestre;
+b) - 15% (quinze por cento) para os detentores de grau de Mestre;
 
 c) - 10% (dez por cento) para os detentores de especialização ou aperfeiçoamento ministrado por instituição oficial de ensino superior, nos termos da legislação específica.
 
@@ -323,7 +323,7 @@ c) - 10% (dez por cento) para os detentores de especialização ou aperfeiçoame
 
 #### CAPÍTULO IV Das Licenças
 
-**Art. 56** - Aos ocupantes do cargo do Magistério Superior da UTAM, conceder-se-á licença nos termos e condi-ções do Capítulo IV, do Título V, do Estatuto do Magistério do Estado do Amazonas, disposto na Lei nº 1778 de 08 de janeiro de 1987.
+**Art. 56** - Aos ocupantes do cargo do Magistério Superior da UTAM, conceder-se-á licença nos termos e condições do Capítulo IV, do Título V, do Estatuto do Magistério do Estado do Amazonas, disposto na Lei nº 1778 de 08 de janeiro de 1987.
 
 #### CAPÍTULO V DO AFASTAMENTO
 
@@ -353,7 +353,7 @@ ser prorrogado por mais de 01 (um) ano, mediante proposta do Departamento.
 
 **Art. 58** - O membro do Magistério Superior será aposentado:
 
-I - Compulsoriamente, aos setenta anos de ida-de;
+I - Compulsoriamente, aos setenta anos de idade;
 
 II - Voluntariamente:
 
@@ -371,25 +371,25 @@ I - integrais, quando o membro do Magistério Superior:
 
 a) Aposentar-se voluntariamente por tempo de serviço;
 
-b) Invalidar-se por acidente ocorrido em serviço, por moléstia profissional, ou quando acometido de tuberculose ativa, alienação mental, neoplasia maligna, doença dos órgãos da visão, com diminuição de acuidade de um décimo, lepra, leucemia, cardiopatia grave, doença de Parkinson, e ou-tras moléstias que a lei indicar com base nas conclusões de medicina especializada;
+b) Invalidar-se por acidente ocorrido em serviço, por moléstia profissional, ou quando acometido de tuberculose ativa, alienação mental, neoplasia maligna, doença dos órgãos da visão, com diminuição de acuidade de um décimo, lepra, leucemia, cardiopatia grave, doença de Parkinson, e outras moléstias que a lei indicar com base nas conclusões de medicina especializada;
 
 II - Proporcionais, fora das hipóteses previstas no item anterior.
 
-**Parágrafo único** - Os proventos proporcionais não serão inferiores a cinqüenta por cento do vencimento e van-tagens percebidas na atividade, e, em caso algum, inferiores ao salário-mínimo.
+**Parágrafo único** - Os proventos proporcionais não serão inferiores a cinqüenta por cento do vencimento e vantagens percebidas na atividade, e, em caso algum, inferiores ao salário-mínimo.
 
 **Art. 60** - Para efeitos deste Estatuto, considera-se acidente em serviço o evento danoso que tiver como causa imediata o exercício das atribuições inerentes ao cargo.
 
-**§ 1º** - Equipara-se ao acidente em serviço a agressão física sofrida e não provocada pelo membro do Magisté-rio Superior, no exercício de suas atribuições.
+**§ 1º** - Equipara-se ao acidente em serviço a agressão física sofrida e não provocada pelo membro do Magistério Superior, no exercício de suas atribuições.
 
-**§ 2º** - A prova do acidente será formalizada em processo especial, no prazo de oito dias, prorrogável, quando as circunstâncias o exigirem, por período que a autoridade com-petente considerar necessária.
+**§ 2º** - A prova do acidente será formalizada em processo especial, no prazo de oito dias, prorrogável, quando as circunstâncias o exigirem, por período que a autoridade competente considerar necessária.
 
 **Art. 61** - Entende-se por doença profissional a proveniente das condições do serviço ou de fatos nele ocorridos,
 
 devendo o laudo médico estabelecer-lhes rigorosa caracterização.
 
-**Art. 62** - A aposentadoria compulsória será au-tomática, e o membro do Magistério Superior deixará o exercício do cargo no dia em que atingir a idade limite, devendo o ato retroagir àquela data.
+**Art. 62** - A aposentadoria compulsória será automática, e o membro do Magistério Superior deixará o exercício do cargo no dia em que atingir a idade limite, devendo o ato retroagir àquela data.
 
-**Art. 63** - A aposentadoria por invalidez será precedida de licença para tratamento de saúde por não inferior a vinte e quatro meses, salvo quando o laudo médico expedido por Junta de Saúde declarar logo a incapacidade defini-tiva para o serviço público.
+**Art. 63** - A aposentadoria por invalidez será precedida de licença para tratamento de saúde por não inferior a vinte e quatro meses, salvo quando o laudo médico expedido por Junta de Saúde declarar logo a incapacidade definitiva para o serviço público.
 
 **Art. 64** - A aposentadoria produzirá efeito com a publicação do ato no órgão oficial.
 
@@ -403,7 +403,7 @@ II - A proventos acrescidos de vinte por cento quando ocupante da última classe
 
 **Parágrafo único** - O disposto neste artigo aplicar-se-á às aposentadorias decretadas a partir da data da vigência deste Estatuto.
 
-**Art. 67** - O membro do Magistério Superior, ao se aposentar, passa à inatividade com vencimento do cargo em comissão, da função de confiança ou função gratificada que hou-ver exercido sem interrupção, por, no mínimo, cinco anos.
+**Art. 67** - O membro do Magistério Superior, ao se aposentar, passa à inatividade com vencimento do cargo em comissão, da função de confiança ou função gratificada que houver exercido sem interrupção, por, no mínimo, cinco anos.
 
 TITULO V Do Regime Disciplinar
 
@@ -433,7 +433,7 @@ d) no nível “4”, quando o tempo de exercício na classe for superior a 06 (
 
 **§ 1º** - O prazo de contratação de Professor Substituto não será superior a um ano.
 
-**§ 2º** - Para os efeitos deste artigo, consideram-se substituições eventuais àquelas realizações para suprir a falta de docen-te de carreira, decorrente de exoneração ou demissão, falecimento, aposentadoria, afastamento de saúde, ou licença à gestante.
+**§ 2º** - Para os efeitos deste artigo, consideram-se substituições eventuais àquelas realizações para suprir a falta de docente de carreira, decorrente de exoneração ou demissão, falecimento, aposentadoria, afastamento de saúde, ou licença à gestante.
 
 **§ 39** - Na hipótese de afastamento definitivo do docente, após a admissão de Professor Substituto, será realizado concurso público para provimento da respectiva vaga.
 
@@ -449,7 +449,7 @@ d) no nível “4”, quando o tempo de exercício na classe for superior a 06 (
 
 **Parágrafo único** - Os empregos de que trata este artigo serão extintos, à medida que vagarem.
 
-**Art. 78** - O professor efetivo da rede estadual de ensino poderá ser relotado na UTAM, desde que tenha exercido no mínimo 20 (vinte) anos o Magisté-rio Superior, em qualquer Universidade do País.
+**Art. 78** - O professor efetivo da rede estadual de ensino poderá ser relotado na UTAM, desde que tenha exercido no mínimo 20 (vinte) anos o Magistério Superior, em qualquer Universidade do País.
 
 **Parágrafo único** - A redação de que trata este artigo será efetivada de acordo com o disposto no parágrafo 1º do Art. 5º desta Lei, mediante solicitação do interessado, desde que haja disponibilidade de vaga.
 

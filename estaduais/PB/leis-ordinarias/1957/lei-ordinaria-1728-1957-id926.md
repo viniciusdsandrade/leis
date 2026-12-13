@@ -23,4 +23,4 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 Art. 1ª - Fica o Chefe do Executivo autorizadoa construir um Grupo Escolar na Vila de São Sebastião do Umbuzel ro, Distrito do Municipio de Monteiro.
 
-**Art. 2°** - Fica o Chefe do Govêrno Estadual, 1- gualmente autorizado a abrir o crédito especial até @ ......... 1.000.000,00 (um milhão de cruzeiros), com vigência em três (3) exercíolos, para dar execução à presente Lei, que entrará em vi gor na data de sua publicação, revogadas as disposições em con- trario. Palácio do Govêrno do Estado da Paraíba, em Jo- ão Pessoa, 17 de Maio de 1957, 69% da Proclamação da República. Baris Ast
+**Art. 2°** - Fica o Chefe do Govêrno Estadual, 1- gualmente autorizado a abrir o crédito especial até @ ......... 1.000.000,00 (um milhão de cruzeiros), com vigência em três (3) exercíolos, para dar execução à presente Lei, que entrará em vi gor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de Maio de 1957, 69% da Proclamação da República. Baris Ast

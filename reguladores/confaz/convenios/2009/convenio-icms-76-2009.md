@@ -4,7 +4,7 @@ orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
 tipo: "Convênio ICMS"
 numero: "76"
 data: 2009-07-03
-ementa: "Autoriza os Estados do Amapá e Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins de substituição de equipamento sem requisito de MFD."
+ementa: "Autoriza os Estados do Amapá e Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins de substituição de equipamento sem requisito de MFD."
 revogada: null
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 09.07.09, pelo Despacho 171/09."
@@ -47,11 +47,11 @@ Prorrogado, até 30.04.24, pelo Conv. ICMS 178/21.
 
 Nova redação dada à ementa pelo Conv. ICMS 36/12, efeitos a partir de 26.04.12.
 
-Autoriza as unidades federadas que menciona a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins de substituição de equipamento sem requisito de MFD.
+Autoriza as unidades federadas que menciona a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins de substituição de equipamento sem requisito de MFD.
 
 Redação original, efeitos até 25.04.12.
 
-Autoriza os Estados do Amapá e Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins de substituição de equipamento sem requisito de MFD.
+Autoriza os Estados do Amapá e Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins de substituição de equipamento sem requisito de MFD.
 
 **O Conselho Nacional de Política Fazendária - CONFAZ,** na sua 134ª reunião ordinária, realizada em Manaus, AM, no dia 3 de julho de 2009, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte
 

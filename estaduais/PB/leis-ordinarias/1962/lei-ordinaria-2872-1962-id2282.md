@@ -21,6 +21,6 @@ LEI N.° 2.872 Autoriza o Poder Executivo abrir credito especial de Q$3.000.000,
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir um crédito especial de 0$ 3.000.000,00 (três milhões de cruzeiros), neces- sário a aquisição do acêrvo artístico de Pedro Américo. Art, 29 - O Govêrno do Estado, fará posteriormente doa çao do referido acêrvo artístico, à Universidade da Paraba, obedecidas as prescrições legais. Art, 3º - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Betado da Paraíba, em João Pes - soa, 19 de julho de 1962; 74½ da Proclamação da República. Redio
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir um crédito especial de 0$ 3.000.000,00 (três milhões de cruzeiros), necessário a aquisição do acêrvo artístico de Pedro Américo. Art, 29 - O Govêrno do Estado, fará posteriormente doa çao do referido acêrvo artístico, à Universidade da Paraba, obedecidas as prescrições legais. Art, 3º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Betado da Paraíba, em João Pes - soa, 19 de julho de 1962; 74½ da Proclamação da República. Redio
 
 PUBLICADO NO D. OFICIAL DESTA DATA \_/ 19:633 Em 2117 c).

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAIBA de 1959 LI N. 1.960, de 20 de Janeiro Autoriza a abertura do crédi to especial de 0$509.717,70, pa- ra fins que especifica.
+GOVÊRNO DA PARAIBA de 1959 LI N. 1.960, de 20 de Janeiro Autoriza a abertura do crédi to especial de 0$509.717,70, para fins que especifica.
 
 O Governador do Estado da Paraba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguin te Lei:
 

@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002841
 
-Elimina subtitulo contabil do COSIF e estabelece proce- dimentos contabeis relativos as operacoes de compra ou recompra de titulos de emissao ou aceite proprio.
+Elimina subtitulo contabil do COSIF e estabelece procedimentos contabeis relativos as operacoes de compra ou recompra de titulos de emissao ou aceite proprio.
 
 Tendo em vista o disposto na Carta-Circular n. 2.835, de 5 de fevereiro de 1999, e com fundamento no item 4 da Circular n. 1.540, de 6 de outubro de 1989, fica eliminado, no Plano Contabil das Instituicoes do Sistema Financeiro Nacional - COSIF, o subtitulo Titulos de Emissao Propria, do titulo RECOMPRAS A LIQUIDAR - CARTEIRA PROPRIA, codigo 4.2.1.10.80-0.
 

@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.836 , de 01 de de 19 86 julho Faz adequação da legislação de pes- soal da Secretaria da Assembléia, ao novo sistema monetário, instituído pelo Decre- to-Lei n° 2,284, de 10 de março de 1986, e dá outras providências.
+LEI N.° 4.836 , de 01 de de 19 86 julho Faz adequação da legislação de pessoal da Secretaria da Assembléia, ao novo sistema monetário, instituído pelo Decreto-Lei n° 2,284, de 10 de março de 1986, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os níveis de vencimentos, salários, proven- tos e demais formas de retribuição dos servidores do Poder Legislati - vo, serão expressos em cruzados (Cz$), de acordo com os valores fixados nos Anexos I a X, em obediência ao disposto no Decreto-Lei n° 2.284, de 10 de março de 1986. Art. - ...VETADO.
+**Art. 19** - Os níveis de vencimentos, salários, proventos e demais formas de retribuição dos servidores do Poder Legislati - vo, serão expressos em cruzados (Cz$), de acordo com os valores fixados nos Anexos I a X, em obediência ao disposto no Decreto-Lei n° 2.284, de 10 de março de 1986. Art. - ...VETADO.
 
 **Art. 38** - Em face da aplicação uniforme de dispositi - vos do Decreto-Lei n° 2,284/86, os proventos dos servidores inativos da Secretaria do Poder Legislativo, expressos em cruzados, obedecerão aos mesmos índices de conversão aplicados aos servidores em atividade e respeitados, quando for o caso, os critérios de identidade de catego ria e/ou equivalência de funções estabelecidas no § 18 do art. 73 da Constituição do Estado da Paraíba.
 
-**Art. 49** - Fica estabelecida a anualidade para os rea - justes dos vencimentos, salários, proventos e outras retribuições dos servidores do Poder Legislativo ressalvados os reajustamentos extraor- dinários instituídos no artigo 50 e mantida a atual data-base para os тя
+**Art. 49** - Fica estabelecida a anualidade para os rea - justes dos vencimentos, salários, proventos e outras retribuições dos servidores do Poder Legislativo ressalvados os reajustamentos extraordinários instituídos no artigo 50 e mantida a atual data-base para os тя
 
 Pub! / 3,86
 
@@ -33,15 +33,15 @@ Pu?:!! Cm, 02.
 
 GOVERNO DA PARAIBA de 19 86
 
-LEI N.° 4.836 , de 01 de julho Faz adequação da legislação de pes- soal da Secretaria da Assembléia, ao novo sistema monetário, instituído pelo Decre- to-Lei n° 2,284, de 10 de março de 1986, e dá outras providências.
+LEI N.° 4.836 , de 01 de julho Faz adequação da legislação de pessoal da Secretaria da Assembléia, ao novo sistema monetário, instituído pelo Decreto-Lei n° 2,284, de 10 de março de 1986, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Os niveis de vencimentos, salrios, proven- tos e demais formas de retribuição dos servidores do Poder Legislati - vo, serão expressos em cruzados (Cz$) ‚de acordo com os valores fixados nos Anexos I a X, em obediência ao disposto no Decreto-Lei n° 2.284, de 10 de março de 1986. Art. - ...VETADO.
+**Art. 18** - Os niveis de vencimentos, salrios, proventos e demais formas de retribuição dos servidores do Poder Legislati - vo, serão expressos em cruzados (Cz$) ‚de acordo com os valores fixados nos Anexos I a X, em obediência ao disposto no Decreto-Lei n° 2.284, de 10 de março de 1986. Art. - ...VETADO.
 
 **Art. 39** - Em face da aplicação uniforme de dispositi - vos do Decreto-Lei n° 2,284/86, os proventos dos servidores inativos da Secretaria do Poder Legislativo, expressos em cruzados, obedecerão aos mesmos índices de conversão aplicados aos servidores em atividade e respeitados, quando for o caso, os critérios de identidade de catego ria e/ou equivalência de funções estabelecidas no § 19 do art. 73 da Constituição do Estado da Paraiba.
 
-**Art. 49** - Fica estabelecida a anualidade para os rea - justes dos vencimentos, salários, proventos e outras retribuições dos servidores do Poder Legislativo ressalvados os reajustamentos extraor- dinários instituídos no artigo 59 e mantida a atual data-base para os
+**Art. 49** - Fica estabelecida a anualidade para os rea - justes dos vencimentos, salários, proventos e outras retribuições dos servidores do Poder Legislativo ressalvados os reajustamentos extraordinários instituídos no artigo 59 e mantida a atual data-base para os
 
 Fls. 02 de reajustamentos automáticos no mês de maio de cada ano, a partir 1987.
 
@@ -69,7 +69,7 @@ Fls. 03 nos termos do Decreto-Lei n° 2.284/86, os seus valores - em relação �
 
 Art. 1l - Revogadas as disposições em contrá rio, esta Lei entrara em vigor a partir de 19 de junho de 1986. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de julho de 1986; 989 da Proclamação da Repúbli ca. MILTON BEZERRA CABRAL GOVERNADOR Carlos Alberto Pinto Mangueira Secretário da Administração
 
-VETO PARCIAL O Projeto de Lei n° 45/86, que "faz adequação da legislação de pessoal da Secretaria da Assembléia ao novo siste- ma monetário brasileiro, instituído pelo Decreto-lei n° 2.284, de 10 de março de 1986, e dá outras providências", no seu artigo 29, modifica, em parte, o critério adotado pelo Poder Executivo com re lação ao valor do Auxílio-Família dentro do propósito da adequa- ção pretendida. Procedimento semelhante foi adotado pelo Poder Legislativo no projeto de lei que fez a mesma adequação no âmbito do Executivo, o que, da mesma forma, motivou o Veto ali aposto. o fundamento da inconstitucionalidade argüido, na ocasião, prevalece para o artigo 20 do projeto de lei sob exame, por se tratar de materia financeira, principalmente no tocante a vencimentos e vantagens dos servidores públicos que é da exclusi- va competência do Governador do Estado (Art. 44, da Carta Magna estadual). Assim sendo, Veto o art. 28 do Projeto de Lei n° 45/86, o que faço com apoio no inciso IV, do art. 60, da Constitu ição do Estado, determinando o seu encaminhamento à Assembléia Le gislativa para os fins previstos. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de julho de 1986. MILTON BEZERRA ÇABRAL GOVERNADOR
+VETO PARCIAL O Projeto de Lei n° 45/86, que "faz adequação da legislação de pessoal da Secretaria da Assembléia ao novo sistema monetário brasileiro, instituído pelo Decreto-lei n° 2.284, de 10 de março de 1986, e dá outras providências", no seu artigo 29, modifica, em parte, o critério adotado pelo Poder Executivo com re lação ao valor do Auxílio-Família dentro do propósito da adequação pretendida. Procedimento semelhante foi adotado pelo Poder Legislativo no projeto de lei que fez a mesma adequação no âmbito do Executivo, o que, da mesma forma, motivou o Veto ali aposto. o fundamento da inconstitucionalidade argüido, na ocasião, prevalece para o artigo 20 do projeto de lei sob exame, por se tratar de materia financeira, principalmente no tocante a vencimentos e vantagens dos servidores públicos que é da exclusiva competência do Governador do Estado (Art. 44, da Carta Magna estadual). Assim sendo, Veto o art. 28 do Projeto de Lei n° 45/86, o que faço com apoio no inciso IV, do art. 60, da Constitu ição do Estado, determinando o seu encaminhamento à Assembléia Le gislativa para os fins previstos. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 01 de julho de 1986. MILTON BEZERRA ÇABRAL GOVERNADOR
 
 5.031,00 5.616,00 4.329,00 6.786,00 8.424,00 TOTAL GRATIFICAÇÃO DE EXERCICIO RETRIBUIÇAO 6.084,00 1.989,00 3.276.00 4.446,00 2.691,00 DIREÇÃO E ASSESSORAMENTO SUPERIOR VENCIMENTO 2.340,00 2.340,00 2.340,00 2.340,00 2.340,00 IVEIS
 

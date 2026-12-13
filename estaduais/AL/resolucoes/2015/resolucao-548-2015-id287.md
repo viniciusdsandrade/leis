@@ -29,7 +29,7 @@ III - proceder à realocação de atividades e programas no âmbito do Poder Exe
 
 IV - alterar as vinculações das entidades da administração indireta.
 
-**Art. 2º** - A delegação de atribuição constante nesta resolução estende- se por um período de 06 (seis) meses, a contar de sua vigência, e não abrange as empresas públicas e as sociedades de economia mista integrantes da administração indireta estadual.
+**Art. 2º** - A delegação de atribuição constante nesta resolução estende-se por um período de 06 (seis) meses, a contar de sua vigência, e não abrange as empresas públicas e as sociedades de economia mista integrantes da administração indireta estadual.
 
 **Art. 3º** - Após a promulgação das Leis Delegadas e no prazo máximo de 10 (dez) dias, as Comissões de Constituição, Justiça e Redação e Fiscalização e Controle, em reunião conjunta, emitirão, se for o caso, Projeto de Decreto Legislativo, sustando os atos que exorbitarem dos limites da delegação ora concedido, de acordo com o art. 79, XV da Constituição do Estado de Alagoas.
 

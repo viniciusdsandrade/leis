@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 art. 1º - Fica o Poder Executivo autorizado a abrir à SCORTARIA DA AGRICUITURA E ABASTECIMENTO, o crédito espe cial de Cr# 800.000,00 (oitocentos mil cruzeiros), para cobertura da despesa abaixo discriminada: 11.00.04140801.098 - DISTRIBUIÇÃO DE SEMENTES SELECIONADAS 3.0.0.0 - DESPESAS CORRENTES 3.2.0.0 - TRANSFERÊNCIAS CORRENTES 3.2.2.0 - SUBVENÇOES ECONOMICAS 3.2.2.2 - EMPRESAS ESTADUAIS
 
-DESEOLVIMENTO AGRO- PECUARIO DA PARAÍBA - ..... Cr$ 800.000,00 CIDAGRO ......
+DESEOLVIMENTO AGROPECUARIO DA PARAÍBA - ..... Cr$ 800.000,00 CIDAGRO ......
 
-**Art. 22** - Os recursos necessários execução desta lei, correrão por conta do auxílio Geral da União, concedi- do ao istado da Paraíba, de acordo com o art. 43, da Lei nº 4.320, de 17 de março de 1964, combinado com o art. 107, § 18, da Lei n° 3.654, de 10 de fevereiro de 1971.
+**Art. 22** - Os recursos necessários execução desta lei, correrão por conta do auxílio Geral da União, concedido ao istado da Paraíba, de acordo com o art. 43, da Lei nº 4.320, de 17 de março de 1964, combinado com o art. 107, § 18, da Lei n° 3.654, de 10 de fevereiro de 1971.
 
 - 2-
 
@@ -35,8 +35,8 @@ GOVERNO DA PARAIBA PROJETO DE LEI Autoriza a abertura de crédito especial para 
 
 **Art. 1º** - Fica o Poder Executivo autorizado a abrir à ScOtTARIA DA AGRICUIFURA A ABASTECIMENTO, o crédito especial de Cr$ 800.000,00 (oitocentos mil cruzeiros), para cobertura da despesa abaixo discriminada: 11.00.04140801.098 - DISTRIBUIÇÃO DE SE ENTES SEIECIONADAS 3.0.0.0 - DESPESAS COMENTES 3.2.0.0 - TRANSFERENCIAS CORRENTES 3.2.2.0 - SUBVENÇÕES ECONONICAS 3.2.2.2 - EMP.SAS ESTADUAIS
 
-DESENVOLVIMENTO AGRO- PECUÁRIO DA PARAÍBA - CIDAGRO .... ... Cr. 800.000,00
+DESENVOLVIMENTO AGROPECUÁRIO DA PARAÍBA - CIDAGRO .... ... Cr. 800.000,00
 
-**Art. 28** - Os recursos necessários à execução des- ta Lei, correrão por conta do auxílio Geral da União, concedido ao Estado da Paraíba, de acordo con o art. 43, da Lei n° 4.320, de 17 de março de 1964, combinado com o art. 107, § 12, da lei nº 3.654, de 10 de fevereiro de 1971.
+**Art. 28** - Os recursos necessários à execução desta Lei, correrão por conta do auxílio Geral da União, concedido ao Estado da Paraíba, de acordo con o art. 43, da Lei n° 4.320, de 17 de março de 1964, combinado com o art. 107, § 12, da lei nº 3.654, de 10 de fevereiro de 1971.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Tiran Bachara sobreira ) 3 home GOVERNADOR

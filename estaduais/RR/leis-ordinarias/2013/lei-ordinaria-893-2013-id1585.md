@@ -483,7 +483,7 @@ XIII - no caso de servidor cedido, quanto este optar pelo recebimento do benefí
 
 **Parágrafo único.** O benefício será automaticamente restabelecido a partir da cessação do fato que deu motivo à sua suspensão.
 
-**Art. 69.** Quando do recebimento de diárias, o beneficiário sofrerá o desconto do auxílio- alimentação correspondente ao período respectivo.
+**Art. 69.** Quando do recebimento de diárias, o beneficiário sofrerá o desconto do auxílio-alimentação correspondente ao período respectivo.
 
 ###### Subseção II Do Auxílio-Creche
 
@@ -785,7 +785,7 @@ c) assessorar o superior hierárquico, emitindo pareceres, elaborando relatório
 
 d) assessorar as unidades organizacionais do TCE sobre assuntos relativos a planejamento, organização, controle de recursos humanos, informações financeiras, patrimônio e materiais ;
 
-e) pesquisar, analisar e propormétodos e rotinas de simplificações e racionalização dos procedimentos técnicos- administrativos, e seus respectivos planos de implantações;
+e) pesquisar, analisar e propormétodos e rotinas de simplificações e racionalização dos procedimentos técnicos-administrativos, e seus respectivos planos de implantações;
 
 f) tomar as medidas necessárias no que tange ao cumprimento de regulamento, normas e padrões de caráter interno;
 
@@ -1177,7 +1177,7 @@ CARGOS DE PROVIMENTO EFETIVO POR ESPECIALIDADE GRUPO DE ATIVIDADE DE NÍVEL MÉD
 
 UtoLKlVj-AU C5U1VI/\IY1/Y
 
-O exercício do cargo de Técnico Administrativo (TC/TAD) consiste em executar atividades de apoio técnico- administrativo e operacional em assuntos referentes à sua área de formação.
+O exercício do cargo de Técnico Administrativo (TC/TAD) consiste em executar atividades de apoio técnico-administrativo e operacional em assuntos referentes à sua área de formação.
 
 DESCRIÇAO DETALHADA
 

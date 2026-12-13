@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149553
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149553/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149553"
-sha256_texto: "29ac61b3df7aeb01ea501df5b98b4c6c054cea0f6690f56b2c4fee3b409db674"
+sha256_texto: "020163cd0523e7e97b994629b80bc6e36ad4b11ea6f26b2bad2a3b6a0a141878"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 27, de 25 de fevereiro de 2026
@@ -190,7 +190,7 @@ art. 5º). (g.n.) 5. Referidos comandos legais foram operacionalizados pelas Ins
 
 I - a agricultura; (...)
 
-V - a transformação de produtos decorrentes da atividade rural, desde que não sejam alteradas a composição e as características do produto in natura, feita pelo próprio agricultor ou pelo criador, com equipamentos e utensílios usualmente empregados nas atividades rurais, com uso exclusivo de matéria- prima produzida na área rural explorada, tais como a pasteurização e o acondicionamento do leite e o acondicionamento do mel e do suco de laranja em embalagem de apresentação; e (...)
+V - a transformação de produtos decorrentes da atividade rural, desde que não sejam alteradas a composição e as características do produto in natura, feita pelo próprio agricultor ou pelo criador, com equipamentos e utensílios usualmente empregados nas atividades rurais, com uso exclusivo de matéria-prima produzida na área rural explorada, tais como a pasteurização e o acondicionamento do leite e o acondicionamento do mel e do suco de laranja em embalagem de apresentação; e (...)
 
 **Art. 325.** Os bens do ativo não circulante imobilizado, exceto a terra nua, adquiridos por pessoa jurídica que explore a atividade rural, de que trata o
 

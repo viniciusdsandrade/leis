@@ -21,15 +21,15 @@ LEI N. 211 de 18 de NOVEMBRO Regulamenta o artigo 52 da Constituição do Estado
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - 0 Estado entregará, em cada exercí - cio, em prestações trimestrais, o que couber aos municípi- os, em virtude do disposto no art. 5º, da Constituição Es- tadual.
+**Art. 19** - 0 Estado entregará, em cada exercí - cio, em prestações trimestrais, o que couber aos municípios, em virtude do disposto no art. 5º, da Constituição Estadual.
 
-**Art. 2º** - Será tomada como base, para distri - bição em cada exercício, a arrecadação estadual e munici- pal roalizada no ano imediatamente anterior.
+**Art. 2º** - Será tomada como base, para distri - bição em cada exercício, a arrecadação estadual e municipal roalizada no ano imediatamente anterior.
 
-**Parágrafo único** - Para os efeitos do presen te artigo, não será computado o obtido no imposto de exporta- ção, em cada município.
+**Parágrafo único** - Para os efeitos do presen te artigo, não será computado o obtido no imposto de exportação, em cada município.
 
 **Art. 38** - No exercício de 1948, cada município, exceto o da Copital, receberá 3% do excesso de arrecadação estadual de 1947, realizada dentro dos seus limites, sobre a sua propria, no mesmo ano.
 
-**Art. 40** - Nos exercícios subsequentes, o Esta- do entrorerá a cada município, e ceto o da Capital, tantas vezes a percentagen estabelecida no artigo anterior, quan-
+**Art. 40** - Nos exercícios subsequentes, o Estado entrorerá a cada município, e ceto o da Capital, tantas vezes a percentagen estabelecida no artigo anterior, quan-
 
 Publicado no dia 19 de novembro corrente no DIÁRIO OFICIAL.
 

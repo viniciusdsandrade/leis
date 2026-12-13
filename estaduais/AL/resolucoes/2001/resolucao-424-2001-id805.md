@@ -23,10 +23,10 @@ O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta
 
 **Art. 19** - O Art. 87 da resolução nº 369 de 11 de janeiro de de 1993 passa a vigorar com a seguinte redação: "Art. 87 - As sessões ordinárias, extraordinárias, solènes ou especiais da Assembléia Legislativa terão a duração de três horas, com início às quinze horas de segundas-feiras às quintas-feiras às nove horas as sextas-feiras.
 
-**Art. 29** - O parágrafo 19 do Art. 87 da resolução 369 de 11 de janeiro de 1993 passa a vigorar com a seguinte redação: "O Art. 87 $ 19- As sextas-feiras a sessão terá início às no- ve horas, com a mesma duração de três horas."
+**Art. 29** - O parágrafo 19 do Art. 87 da resolução 369 de 11 de janeiro de 1993 passa a vigorar com a seguinte redação: "O Art. 87 $ 19- As sextas-feiras a sessão terá início às nove horas, com a mesma duração de três horas."
 
 **Art. 30** - 0 Art. 105 da resolução 369 de 11 de janeiro de 1993 passa a vigorar com a seguinte redação:
 
-**Art. 105** - As dezesseis horas, ou antes, se esgotada a maté- ria do expediente, dar-se-á início a ordem do dia.
+**Art. 105** - As dezesseis horas, ou antes, se esgotada a matéria do expediente, dar-se-á início a ordem do dia.
 
-**Art. 49** - Esta resolução entrará em vigor na data de sua pu- blicação, ressalvadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 08 de março de 2001. ANTONIO ALBUQUERQUE Presidente PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 08 de março de 2001. JOTAN DUARTE \*REPRODUZIDO Diretor-Geral
+**Art. 49** - Esta resolução entrará em vigor na data de sua publicação, ressalvadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 08 de março de 2001. ANTONIO ALBUQUERQUE Presidente PUBLICADO NA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 08 de março de 2001. JOTAN DUARTE \*REPRODUZIDO Diretor-Geral

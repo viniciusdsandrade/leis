@@ -21,8 +21,8 @@ LEI N. 1.589 de 7 de novembro de 19 56. Eleva subvenção.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 1°.** - Fica elevada de 0$ 3.000,00 (três mil cruzeiros) para ($ 6.000,00 (seis mil cruzeiros) mensais, a sub- venção concedida ao Instituto dos Cégos, de João Pessoa.
+**Art. 1°.** - Fica elevada de 0$ 3.000,00 (três mil cruzeiros) para ($ 6.000,00 (seis mil cruzeiros) mensais, a subvenção concedida ao Instituto dos Cégos, de João Pessoa.
 
-**Art. 2°** - É aberto, pela Secretaria das Finan- ças, o crédito especial de @$ 12.000,00 (doze mil cruzeiros), pa ra atender às despesas da presente lei, no corrente exercício, a qual entrará em vigor no dia 1e de Setembro do corrente ano, il vogadas as disposições em contrário.
+**Art. 2°** - É aberto, pela Secretaria das Finanças, o crédito especial de @$ 12.000,00 (doze mil cruzeiros), pa ra atender às despesas da presente lei, no corrente exercício, a qual entrará em vigor no dia 1e de Setembro do corrente ano, il vogadas as disposições em contrário.
 
 PUBLICADA NO DIARIO OFICIAL DE 10-11-1956. GABINETE CIVIL, 10-NOVEMBRO-1956. (Joacil de Brito Pereira) SEGRETARIO DO GOVÊRNO

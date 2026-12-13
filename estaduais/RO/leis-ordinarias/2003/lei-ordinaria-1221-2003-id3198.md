@@ -15,21 +15,21 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEIN° 1221 , DE 22 DE SETEMBRO DE 2003. Cria o Fundo para o Desenvolvimento do Turismo do Estado de Rondônia, estabelecendo as providên- cias pertinentes ao seu funcionamento.
+LEIN° 1221 , DE 22 DE SETEMBRO DE 2003. Cria o Fundo para o Desenvolvimento do Turismo do Estado de Rondônia, estabelecendo as providências pertinentes ao seu funcionamento.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica criado o Fundo para o Desenvolvimento do Turismo de Rondônia, conforme o artigo 185, inciso VII, da Constituição do Estado de Rondônia, cuja sigla traduzirá a sua designação completa, especialmente mantido na forma desta Lei e regido segundo normas e diretrizes estabelecidas pelo Conse- lho Estadual de Turismo, com a finalidade de complementar o custeio da execução da política estadual de turismo, mediante o financiamento dos seguintes serviços, atividades e obras de interesse do desenvolvi- mento do turismo sustentável do Estado de Rondônia:
+**Art. 1°** Fica criado o Fundo para o Desenvolvimento do Turismo de Rondônia, conforme o artigo 185, inciso VII, da Constituição do Estado de Rondônia, cuja sigla traduzirá a sua designação completa, especialmente mantido na forma desta Lei e regido segundo normas e diretrizes estabelecidas pelo Conselho Estadual de Turismo, com a finalidade de complementar o custeio da execução da política estadual de turismo, mediante o financiamento dos seguintes serviços, atividades e obras de interesse do desenvolvimento do turismo sustentável do Estado de Rondônia:
 
 I - conservação dos monumentos históricos do Estado e dos Municípios;
 
 II - obras de infra-estrutura de apoio ao Turismo;
 
-III - aparelhamento técnico e institucional do Órgão Estadual de Turismo, compreendendo a aquisi- ção de material permanente e de consumo, até o limite de 30% (trinta por cento) do seu orçamento anual;
+III - aparelhamento técnico e institucional do Órgão Estadual de Turismo, compreendendo a aquisição de material permanente e de consumo, até o limite de 30% (trinta por cento) do seu orçamento anual;
 
 IV - apoio à elaboração de projetos do Estado de Rondônia ou da iniciativa privada, relacionados com o desenvolvimento do Turismo sustentável;
 
-V - apoio a projetos de marketing e veiculação da divulgação turística do Estado, inclusive a reali- zação de eventos de interesse do Turismo;
+V - apoio a projetos de marketing e veiculação da divulgação turística do Estado, inclusive a realização de eventos de interesse do Turismo;
 
 VI - apoio ao treinamento de recursos humanos na área de Turismo;
 
@@ -47,7 +47,7 @@ II - dotações específicas do Orçamento Estadual;
 
 Oficial Diário 5/fdo dia. Publicado
 
-III - resultados das aplicações dos recursos do Fundo para o Desenvolvimento do Turismo no mer- cado financeiro, preferencialmente por intermédio dos Bancos Oficiais: Banco do Brasil S/A, Banco da Amazônia S/A e Caixa Econômica Federal;
+III - resultados das aplicações dos recursos do Fundo para o Desenvolvimento do Turismo no mercado financeiro, preferencialmente por intermédio dos Bancos Oficiais: Banco do Brasil S/A, Banco da Amazônia S/A e Caixa Econômica Federal;
 
 IV - recursos decorrentes de acordos, convênios, contratos, consórcios e participação na receita de eventos planejados pela Superintendência Estadual de Turismo - SETUR, cuja execução for terceirizada à iniciativa privada;
 
@@ -55,9 +55,9 @@ V - doações, transferências, créditos, contribuições e subvenções, inclu
 
 VII - taxas e/ou recursos de convênios ou de operação turística dos parques estaduais, monumentos históricos e outros de uso turístico como museu e afins.
 
-**Art. 3°** O Fundo para o Desenvolvimento do Turismo será dotado de conta própria com movimen- tação descentralizada, vinculado orçamentariamente à Secretaria de Estado da Agricultura, Produção e do Desenvolvimento Econômico e Social - SEAPES.
+**Art. 3°** O Fundo para o Desenvolvimento do Turismo será dotado de conta própria com movimentação descentralizada, vinculado orçamentariamente à Secretaria de Estado da Agricultura, Produção e do Desenvolvimento Econômico e Social - SEAPES.
 
-**Art. 4°** As operações e todo o movimento econômico e financeiro do Fundo para o Desenvolvimen- to do Turismo serão acompanhados por uma Comissão de Contas, integrada por três membros titulares, três suplentes, indicados pelo Conselho Estadual de Turismo, entre servidores do Estado, que se dispo- nham a prestar esses serviços igualmente de forma voluntária, sem prejuízo das funções e remunerações que percebam em seus órgãos de origem.
+**Art. 4°** As operações e todo o movimento econômico e financeiro do Fundo para o Desenvolvimento do Turismo serão acompanhados por uma Comissão de Contas, integrada por três membros titulares, três suplentes, indicados pelo Conselho Estadual de Turismo, entre servidores do Estado, que se disponham a prestar esses serviços igualmente de forma voluntária, sem prejuízo das funções e remunerações que percebam em seus órgãos de origem.
 
 **Art. 5°** Caberá à SETUR, por intermédio da Gerência Administrativa Financeira, oferecer o suporte material e técnico pertinentes à viabilização do funcionamento do Fundo.
 

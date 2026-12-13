@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.ipueiras.ce.leg.br/norma/2"
 fonte_texto: "https://sapl.ipueiras.ce.leg.br/media/sapl/public/normajuridica/1990/2/lei_organica_01_1990_0000001.pdf"
 sha256_fonte: "30d22e601d8f0589ce58d87a1da6446a27f267a3cabed3963fc9b1ba0523aa72"
-sha256_texto: "fba0945760839578d39b2598c0fc285e132f7876eb048e2a24d716d2eeaaf96e"
+sha256_texto: "2fb2eefabc24fc6770e777c3bcb91ad2091e593af97b61f3cfd30523582a008f"
 baixado_em: "2026-10-16"
 ---
 
@@ -171,7 +171,7 @@ XVIII – instituir e manter em cooperação com a União dos Estados, programas
 
 a) saúde e assistência pública, proteção e garantia ás pessoas portadoras de deficiências;
 
-b) educação, com prioridade para o ensino fundamental e a pré- escola;
+b) educação, com prioridade para o ensino fundamental e a pré-escola;
 
 c) proteger o meio ambiente;
 
@@ -261,7 +261,7 @@ VIII – atribuir nome de pessoa viva a ruas, praças, logradouros públicos, po
 
 **Art. 15.** O governo municipal é exercido pela Câmara, com funções legislativas e, pelo Prefeito, com funções executivas.
 
-**Art. 16.** A eleição do Prefeito. E do Vice-Prefeito e dos Vereadores realizar- se-á mediante sufrágio direto, secreto e universal, em pleito simultâneo em todo o País, até noventa dias antes do término do mandato daqueles a que devam suceder, obedecido o mandamento federal (Art. 29 e incisos, C.F.).
+**Art. 16.** A eleição do Prefeito. E do Vice-Prefeito e dos Vereadores realizar-se-á mediante sufrágio direto, secreto e universal, em pleito simultâneo em todo o País, até noventa dias antes do término do mandato daqueles a que devam suceder, obedecido o mandamento federal (Art. 29 e incisos, C.F.).
 
 **§ 1º** - O mandato de Prefeito, Vice-Prefeito e Vereadores, terá duração de quatro anos e a posse dos mesmos se efetivará no dia 1º de janeiro do ano subsequente ao da eleição (Art.29, C.P.).
 
@@ -573,7 +573,7 @@ II – Só receberá a parcela indenizatória aquele Vereador que estiver presen
 
 III- De acordo com a emenda Constitucional de nº 32 é vedado o pagamento de parcela indenizatória na Sessão Legislativa Extraordinária em valor superior ao subsidio mensal, dentro do mês.
 
-**Art. 38.** Excepcionalmente, nos termos desta Lei Orgânica, a Câmara reunir- se-á a 1º de janeiro para posse do Prefeito, Vice-Prefeito e Vereadores e eleição da respectiva Mesa, cujo mandato será renovado em igual data na terceira Sessão Legislativa.
+**Art. 38.** Excepcionalmente, nos termos desta Lei Orgânica, a Câmara reunir-se-á a 1º de janeiro para posse do Prefeito, Vice-Prefeito e Vereadores e eleição da respectiva Mesa, cujo mandato será renovado em igual data na terceira Sessão Legislativa.
 
 **Parágrafo único.** Após cumpridas as formalidades previstas neste artigo, a Câmara entrará em recesso, reabrindo na data prevista no artigo anterior para o período normal de funcionamento.
 
@@ -1061,7 +1061,7 @@ XIII – o servidor que contar tempo igual ou superior ao fixado para aposentado
 
 XIV – a gratificação natalina do aposentado ou pensionista terá por base o valor dos proventos do mês de dezembro de cada ano.
 
-**§ 1º** - Aplicam- se ainda, aos Servidores Municipais, o disposto no Art. 7º, incisos IV,VI,VII,XIX,XX,XII,XXIII e XXX da Constituição Federal.
+**§ 1º** - Aplicam-se ainda, aos Servidores Municipais, o disposto no Art. 7º, incisos IV,VI,VII,XIX,XX,XII,XXIII e XXX da Constituição Federal.
 
 **§ 2º** - O servidor que contar tempo de serviço igual ao fixado para aposentadoria voluntária com proventos integrais ou aos setenta anos de idade, aposentar-se-á com as vantagens do cargo em comissão em cujo exercício se encontrar, desde que haja ocupado, durante cinco anos ininterruptos, ou que tenha incorporado.
 
@@ -1739,7 +1739,7 @@ b) em integração com o sistema educacional, desenvolver ações educativas ou 
 
 c) implantar e garantir as ações do programa de assistência integral á saúde da mulher, que atenda ás especialidades da população feminina do Município, em todas as fases da vida feminina, desde o nascimento á terceira idade;
 
-d) criar, na área de saúde, programas de assistência médico- odontológico ás crianças de até seis (6) anos e aos jovens. (Art. 248, inciso XXIV da C.E.).
+d) criar, na área de saúde, programas de assistência médico-odontológico ás crianças de até seis (6) anos e aos jovens. (Art. 248, inciso XXIV da C.E.).
 
 **§ 1º** - Os sindicatos, as entidades filantrópicas ou assistenciais, legalmente constituídas, poderão participar do Sistema Único de Saúde, mediante convênios, acordo ou contratos de direito público.
 

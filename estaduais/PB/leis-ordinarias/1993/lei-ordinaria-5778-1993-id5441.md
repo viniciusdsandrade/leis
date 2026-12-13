@@ -23,21 +23,21 @@ O GOVEH.NADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decre
 
 Art. lQ - Os vencim entos básico s dos cargos de pro- viment o efetivo dos servido res da Secret aria do Tribun al de Contas são reajust ados nas formas e valore s consta ntes do Anexo desta Lei.
 
-Parágr afo único - Ficam mantid as as vantag ens pecu- niária s adicion adas aos vencim entos de cada servid or, nos meses de maio e junho, obedec idos os valore s e/ou índice s consta ntes dos
+Parágr afo único - Ficam mantid as as vantag ens pecuniária s adicion adas aos vencim entos de cada servid or, nos meses de maio e junho, obedec idos os valore s e/ou índice s consta ntes dos
 
 Anexos .
 
 Art. 2Q - Ficam reajust adas as remune rações dos car gos de provim ento em comiss ão em oitent a e cinco por cento (85%), sendo a majora ção paga em duas parcel as iguais , não cumula tivas, nos meses de julho e agosto .
 
-Art. 3Q - O dispos to nesta Lei aplica -se aos pro- ventos de aposen tadoria e pensõe s na forma do art. 34, § 3Q da Consti tuição Estadu al.
+Art. 3Q - O dispos to nesta Lei aplica -se aos proventos de aposen tadoria e pensõe s na forma do art. 34, § 3Q da Consti tuição Estadu al.
 
-Art. 4Q - As despes as decorr entes da aplicaç ão des- ta Lei correrã o à conta das dotaçõ es própri as, consign adas no Or- çament o do Tribun al de Contas , ficando o Poder Execut ivo autoriz a- do a abrir, no corren te exercí cio financ eiro, crédito s suplem enta- res de até Cr$ 10.000 .000.00 0,00 (dez bilhõe s de cruzei ros).
+Art. 4Q - As despes as decorr entes da aplicaç ão desta Lei correrã o à conta das dotaçõ es própri as, consign adas no Or- çament o do Tribun al de Contas , ficando o Poder Execut ivo autoriz a- do a abrir, no corren te exercí cio financ eiro, crédito s suplem enta- res de até Cr$ 10.000 .000.00 0,00 (dez bilhõe s de cruzei ros).
 
 CAE/nv s
 
 -02-
 
-Art. SQ - Esta Lei entra em vigor na da- ta de sua publicação, retroagindo seus efeitos a lQ de julho de 1993.
+Art. SQ - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a lQ de julho de 1993.
 
 Art. 6Q - Revogam-se as disposições em contrário.
 

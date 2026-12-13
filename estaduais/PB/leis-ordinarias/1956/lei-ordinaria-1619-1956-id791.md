@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1°** - Fica criado na Divisão de Proteçãó à Maternidade e à Infância do Departamento de Saúde, um Lactari. o que funcionara anexo ao Posto de Saude de Conceição.
 
-**Art. 2°** - A Secretaria de Saúde dentro do pra zo de sessenta (60) dias fará o necessário fichário e providen- ciará sua instalação e funcionamento.
+**Art. 2°** - A Secretaria de Saúde dentro do pra zo de sessenta (60) dias fará o necessário fichário e providenciará sua instalação e funcionamento.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 2º** O recurso necessário à execução do disposto no artigo anterior, decorrerá de anulação parcial de dotação orçamentária, indicado no Anexo I, no valor especificado.
 
-**Art. 3º** Fica alterada a classificação funcional da Ação Orçamentária 9999 - Reserva de Contingência, pertencente ao programa 1019 - Previdência Social Estatutária, a qual será consignada com a Função 99 - Reservas e Subfunção 997 - Reservas do RPPS, passando a ter a classificação funcional- programática: 13.012.99.997.1019.9999, conforme o Anexo II.
+**Art. 3º** Fica alterada a classificação funcional da Ação Orçamentária 9999 - Reserva de Contingência, pertencente ao programa 1019 - Previdência Social Estatutária, a qual será consignada com a Função 99 - Reservas e Subfunção 997 - Reservas do RPPS, passando a ter a classificação funcional-programática: 13.012.99.997.1019.9999, conforme o Anexo II.
 
 **Art. 4º** Esta Lei entra em vigor na data de sua publicação.
 

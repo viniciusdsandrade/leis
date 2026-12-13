@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N.º s. 254 , de 11 de abril de 1990
 
-Reconhece de Utilidade Pública a Associação Comunitária de Santa Luzia do Cariri no Mu- nicípio de Serra Branca e dá outras provi- dências.
+Reconhece de Utilidade Pública a Associação Comunitária de Santa Luzia do Cariri no Município de Serra Branca e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei;
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a Asso- ciação Comunitária de Santa Luzia do Cariri, com sede e fôro no distri- to de Santa Luzia do Cariri, município de Serra Branca, deste Estado.
+**Art. 19** - Fica reconhecida de Utilidade Pública a Associação Comunitária de Santa Luzia do Cariri, com sede e fôro no distrito de Santa Luzia do Cariri, município de Serra Branca, deste Estado.
 
-**Art. 29** - Esta Lei entrará em vigor na data da sua publi- caçao, revogadas as disposições em contrário.
+**Art. 29** - Esta Lei entrará em vigor na data da sua publicaçao, revogadas as disposições em contrário.
 
 PALÂCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 11 de abril de 1990; 1029 da Proclamação da República.
 

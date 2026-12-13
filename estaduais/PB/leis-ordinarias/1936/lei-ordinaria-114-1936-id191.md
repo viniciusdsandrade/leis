@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 11% Considera de utilidade pablica aạiocle- dude Unido Beneficente dos Artistas r Ope- rarios" da cidade de Prtos. decreta e eu sancciono a lei do Estado A Assembléa Legislativa seguinte :
+LEI N. 11% Considera de utilidade pablica aạiocle- dude Unido Beneficente dos Artistas r Operarios" da cidade de Prtos. decreta e eu sancciono a lei do Estado A Assembléa Legislativa seguinte :
 
 **Art. 1°** - Considera de utilidade publica a "Sociedade União Bone- ficente dos Artistas e OperariosẠạ da cidade de Patos.
 

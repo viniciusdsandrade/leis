@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140826
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140826/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140826"
-sha256_texto: "b6ef1f818d67dbcb8a55732d16194d5d5f243a0b5ad3318beb54823cd590e777"
+sha256_texto: "75ed416a120f52777486a7c7e194bd769758611c5e000bd9fcff6f5d87779c45"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Interna Cosit nº 5, de 26 de setembro de 2024
@@ -46,7 +46,7 @@ A postulante formula consulta interna para esclarecer se “existe limite de val
 
 Decreto-Lei nº 5.452, de 1º de maio de 1943 –, os valores pagos a título de auxílio-alimentação, exceto quando efetuados em dinheiro, não constituem base de incidência das contribuições sociais previdenciárias.
 
-3. Nesse diapasão, a interessada cita a decisão proferida pela Receita Federal do Brasil (RFB) por meio da Solução de Consulta (SC) Cosit nº 35, de 23 de janeiro de 2019, a qual, com base no referido dispositivo da CLT, concluiu que, “a partir de 11 de novembro de 2017, o auxílio- alimentação pago mediante tíquetes-alimentação ou cartão-alimentação não integra a base de cálculo das contribuições sociais previdenciárias a cargo da empresa e dos segurados empregados”.
+3. Nesse diapasão, a interessada cita a decisão proferida pela Receita Federal do Brasil (RFB) por meio da Solução de Consulta (SC) Cosit nº 35, de 23 de janeiro de 2019, a qual, com base no referido dispositivo da CLT, concluiu que, “a partir de 11 de novembro de 2017, o auxílio-alimentação pago mediante tíquetes-alimentação ou cartão-alimentação não integra a base de cálculo das contribuições sociais previdenciárias a cargo da empresa e dos segurados empregados”.
 
 4. Todavia, a norma é silente acerca de eventual limite ou proporção que a importância paga a título de auxílio-alimentação deve guardar para não sofrer a incidência da contribuição previdenciária incidente sobre a folha de salários. Desse silêncio da lei, emana a consulta.
 
@@ -60,9 +60,9 @@ título de “auxílio-alimentação, vedado seu pagamento em dinheiro”, “n�
 
 **Art. 457** - Compreendem-se na remuneração do empregado, para todos os efeitos legais, além do salário devido e pago diretamente pelo empregador, como contraprestação do serviço, as gorjetas que receber. [...]
 
-**§ 2º** As importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio- alimentação, vedado seu pagamento em dinheiro, diárias para viagem, prêmios e abonos não integram a remuneração do empregado, não se incorporam ao contrato de trabalho e não constituem base de incidência de qualquer encargo trabalhista e previdenciário.
+**§ 2º** As importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio-alimentação, vedado seu pagamento em dinheiro, diárias para viagem, prêmios e abonos não integram a remuneração do empregado, não se incorporam ao contrato de trabalho e não constituem base de incidência de qualquer encargo trabalhista e previdenciário.
 
-7. O referido art. 457, § 2º, da CLT, qualifica indiscriminadamente todo auxílio- alimentação, exceto se pago em dinheiro, como importância que não integra a remuneração do empregado, não se incorpora ao contrato de trabalho e não constitui base de incidência de qualquer contribuição previdenciária.
+7. O referido art. 457, § 2º, da CLT, qualifica indiscriminadamente todo auxílio-alimentação, exceto se pago em dinheiro, como importância que não integra a remuneração do empregado, não se incorpora ao contrato de trabalho e não constitui base de incidência de qualquer contribuição previdenciária.
 
 8. Logo, é notório que a lei não impôs qualquer limite para o usufruto da referida benesse fiscal.
 
@@ -92,13 +92,13 @@ O Tribunal a quo concluiu "Eventual participação do empregado, por si só, no 
 
 17. Quanto ao tema, há de se alertar que a RFB se submete ao entendimento posto no Parecer AGU/BBL nº 4, de 16 de fevereiro de 2022, que é vinculante para a Administração Tributária Federal, uma vez que obedeceu ao rito previsto no art. 19-A, inciso II, da Lei nº 10.522, de 19 de julho de 2002, conforme Despacho do Presidente da República, publicado em 23 de fevereiro de 2022, no Diário Oficial da União, edição nº 38, seção 1, página 15.
 
-18. Dito tudo isso, em suma, observa-se que a distinção entre o referido auxílio- alimentação e o salário-utilidade prestado em alimentação restou esmaecida, criando, inclusive, zona de interseção entre os dispositivos mencionados – isto é, é plausível que a concessão de alimentação in natura ocorra tanto a título de auxílio-alimentação como a título de salário-utilidade. Contudo, em sua dimensão conceitual, a distinção está preservada e positivada. Enfim, apesar da dissipação da característica principal do auxílio-alimentação – o seu caráter oneroso em razão da coparticipação –, ainda permanece a dessemelhança legal entre essa importância – de natureza não salarial – e o salário- utilidade – de natureza salarial.
+18. Dito tudo isso, em suma, observa-se que a distinção entre o referido auxílio-alimentação e o salário-utilidade prestado em alimentação restou esmaecida, criando, inclusive, zona de interseção entre os dispositivos mencionados – isto é, é plausível que a concessão de alimentação in natura ocorra tanto a título de auxílio-alimentação como a título de salário-utilidade. Contudo, em sua dimensão conceitual, a distinção está preservada e positivada. Enfim, apesar da dissipação da característica principal do auxílio-alimentação – o seu caráter oneroso em razão da coparticipação –, ainda permanece a dessemelhança legal entre essa importância – de natureza não salarial – e o salário- utilidade – de natureza salarial.
 
 19. Destarte, o auxílio-alimentação, ainda que habitual, não constitui base de incidência de qualquer tributo previdenciário, vedado o seu pagamento em dinheiro; à medida que, sobre o salário-utilidade, incidem todas as contribuições previdenciárias cuja base de cálculo inclui o salário.
 
 CONCLUSÃO
 
-20. Diante do exposto, conclui-se que a importância paga a título de auxílio- alimentação, independentemente do valor, não integra a base de incidência das contribuições sociais previdenciárias, vedado apenas o seu pagamento em dinheiro.
+20. Diante do exposto, conclui-se que a importância paga a título de auxílio-alimentação, independentemente do valor, não integra a base de incidência das contribuições sociais previdenciárias, vedado apenas o seu pagamento em dinheiro.
 
 Ao Coordenador de Contribuições Previdenciárias e Normas Gerais.
 

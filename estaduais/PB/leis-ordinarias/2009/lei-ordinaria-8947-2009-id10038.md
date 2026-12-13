@@ -57,7 +57,7 @@ Art. 3" O vencimento dos cargos criados nesta I.ei sào os constantes no Anexo
 
 Art. Y' Esta Lei entra em vigor na data de sua publicação
 
-**Art. 6°** Revogam- se as disposições em contrário.
+**Art. 6°** Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PARAiBA, em João Pessoa..?9 de outubro de 2009: 121" da ProcJwnação da República. ..)
 

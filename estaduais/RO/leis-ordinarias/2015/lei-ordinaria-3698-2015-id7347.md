@@ -31,7 +31,7 @@ I - Unidade de Atenção Psicossocial à Pessoa com Transtorno Mental em Conflit
 
 II - Unidade de Atenção Psicossocial à Pessoa com Transtorno Mental em Conflito com a Lei Egressas de Medida de Segurança, denominada Serviço Residencial Terapêutico - SRT, destinada exclusivamente aos indivíduos referidos no artigo 2°, Il desta Lei.
 
-**§ 1º.** O ingresso de indivíduos na Unidade definida no inciso I, do caput deste artigo, dar-se-á ex- clusivamente em cumprimento à decisão do Juízo da Execução Penal da Comarca de Porto Velho, mediante a correspondente Guia de Execução de Medida de Segurança.
+**§ 1º.** O ingresso de indivíduos na Unidade definida no inciso I, do caput deste artigo, dar-se-á exclusivamente em cumprimento à decisão do Juízo da Execução Penal da Comarca de Porto Velho, mediante a correspondente Guia de Execução de Medida de Segurança.
 
 **§ 2º.** O ingresso de indivíduos na Unidade definida no inciso II, do caput deste artigo, dar-se-á exclusivamente dentre egressos da Unidade definida no inciso I, do caput deste artigo, objetivando a respectiva reinserção socioeconômica, quando parecer técnico multidisciplinar indicar a inexistência de vínculos familiares.
 

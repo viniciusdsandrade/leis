@@ -35,9 +35,9 @@ GOVERNO DA PARAÍBA - 2 -
 
 **Art. 3º** - São inalteráveis a Divisão e Organização Judici aria dentro de cinco (5) anos, a contar da lei que as estabelecer, salvo exceçã o prevista na Constituição Federal.
 
-**§ 10** - Nenhuma alteração ou mudança será feita na classi- ficação ou nas sedes das Comarcas sem prévia consulta ao Tribunal de Justiça.
+**§ 10** - Nenhuma alteração ou mudança será feita na classificação ou nas sedes das Comarcas sem prévia consulta ao Tribunal de Justiça.
 
-**§ 22** - A supressão de Comarca e o rebaixamento de entrân- cia somente se tornarão efetivos quando se verificar o afastamento dos respectivos juizes togados.
+**§ 22** - A supressão de Comarca e o rebaixamento de entrância somente se tornarão efetivos quando se verificar o afastamento dos respectivos juizes togados.
 
 **§ 3º** - A elevação de entrância não implica na promoção au tomatica do juiz ou promotor. Contudo, a pronoção ocorrerá independentemente d e vaga, na hipótese do juiz ou promotor atingir o lugar mais antigo na respectiva lig ta e a promoção imediatamente anterior ter sido por merecimento.
 
@@ -47,7 +47,7 @@ a) possuir, na séde, edifício destinado ao forum, con ing talações e mobili�
 
 b) cadeia publica, que ofereça satisfatórias condições de higiene e segurança;
 
-c) as comarcas criadas pela presente Lei somente serão ing taladas se, além do preenchimento dos requisitos do art. 4°, tiverem popula- ção superior a 15.000 (quinze mil) habitantes mediante, provas fornecidas pe 10 I.B.G.E.
+c) as comarcas criadas pela presente Lei somente serão ing taladas se, além do preenchimento dos requisitos do art. 4°, tiverem população superior a 15.000 (quinze mil) habitantes mediante, provas fornecidas pe 10 I.B.G.E.
 
 **Art. 5º** - As comarcas são classificadas em 3 (três) en - trâncias, para efeito de investidura, promoção e vencimentos dos juízes.
 
@@ -95,7 +95,7 @@ GOVERNO DA PARAIBA - 4 -
 
 VIII - O Conselho Penitenciário;
 
-IX - Os Diretores de Penitenciárias e Estabelecimentos a- fins.
+IX - Os Diretores de Penitenciárias e Estabelecimentos afins.
 
 X - Os Serventuários da Justiça;
 
@@ -109,11 +109,11 @@ XII - Os Peritos, Tradutores e Intérpretes.
 
 **Art. 13** - Aos Juizes Substitutos compete substituir os titulares das Varas da respectiva comarca, mediante designação do Presidente do Tribunal de Justiça.
 
-**Parágrafo único** - Ainda por designação, poderão os subs- titutos responder pelas Comarcas vizinhas da Capital e Campina Crande.
+**Parágrafo único** - Ainda por designação, poderão os substitutos responder pelas Comarcas vizinhas da Capital e Campina Crande.
 
 #### CAPÍTULO III DO TRIBUNAL DE JUSTIÇA SECÇÃO I COMPOSIÇÃO E V TENTO
 
-**Art. 14** - O Tribunal de Justiça, com sede na Capital do Estado, constituído na forma da legislação em vigôr, compõem-se de onze (11) juí- zes denominados Desembargadores, e exercerá a sua jurisdição em todo o Estador por
+**Art. 14** - O Tribunal de Justiça, com sede na Capital do Estado, constituído na forma da legislação em vigôr, compõem-se de onze (11) juízes denominados Desembargadores, e exercerá a sua jurisdição em todo o Estador por
 
 GOVÊRNO DA PARAIBA - 5 - meio do seu Tribunal Pleno, do Consêlho Superior de Justiça e de Câmaras Isoladas, duas (2) cíveis e uma (1) criminal.
 
@@ -121,13 +121,13 @@ GOVÊRNO DA PARAIBA - 5 - meio do seu Tribunal Pleno, do Consêlho Superior de J
 
 **Parágrafo único** - As indicações para o cargo de Desembar gador serão feitas por antiquidade e merecimento, alternadamente, e, na segunda hipótese, mediante lista tríplice organizada pelo Tribunal.
 
-**Art. 16** - Se o Juiz indicado por merecimento ou antigui- dade estiver impedido de servir no Tribuna], ser-lhe-á dado acesso, não obstante, ato contínuo será declarado em disponibilidade durante o tempo em que durar o im- pedimento.
+**Art. 16** - Se o Juiz indicado por merecimento ou antiguidade estiver impedido de servir no Tribuna], ser-lhe-á dado acesso, não obstante, ato contínuo será declarado em disponibilidade durante o tempo em que durar o impedimento.
 
-**Art. 17** - No caso de promoção por merecimento, a lista tríplice compor-se-á de nomes escolhidos entre os Juízes de qualquer entrância e a indicação será feita em escrutínio secreto, votando cada Desembargador em três (3) nomes. Apurada a votação, será organizada a lista com os nomes dos candida- tos e enviada ao Chefe do Executivo, para os devidos fins.
+**Art. 17** - No caso de promoção por merecimento, a lista tríplice compor-se-á de nomes escolhidos entre os Juízes de qualquer entrância e a indicação será feita em escrutínio secreto, votando cada Desembargador em três (3) nomes. Apurada a votação, será organizada a lista com os nomes dos candidatos e enviada ao Chefe do Executivo, para os devidos fins.
 
 **Parágrafo único** - No caso de empate na votação por três (3) vêzes, a escôlha obedecerá à preferência estabelecida na Legislação Estadual, referente à promoção dos funcionários públicos civis.
 
-**Art. 18** - Na composição do Tribunal de Justiça, um quin to (1/5) dos lugares será preenchido por advogado ou membro do Ministério Público, de notório merecimento e reputação ilibada, dentre brasileiros natos, de prática forense, no Estado, escolhido em lista triplice, na conformidade do disposto no artigo 124, nºa IV e V, da Constituição Federal, Escolhido o Membro do Ministé- rio Público a vaga seguinte sera preencuida por um advogado.
+**Art. 18** - Na composição do Tribunal de Justiça, um quin to (1/5) dos lugares será preenchido por advogado ou membro do Ministério Público, de notório merecimento e reputação ilibada, dentre brasileiros natos, de prática forense, no Estado, escolhido em lista triplice, na conformidade do disposto no artigo 124, nºa IV e V, da Constituição Federal, Escolhido o Membro do Ministério Público a vaga seguinte sera preencuida por um advogado.
 
 **Art. 19** - O Tribunal de Justiça atuará como Tribunal Ple no, integrado pela totalidade dos Desembargadores e pelos modos previstos na pre-
 
@@ -135,13 +135,13 @@ GOVÊRNO DA PARAÍBA - 6 - sente lei e no seu Regulamento Interno com as atribui
 
 **Art. 20** - Cada Câmara Cívil compõe-se de três (3) Desem - bargadores e só se reunirá con o número integral de seus membros. A Câmara Crimi nal compõe-se de quatro (4) Desembargadores e poderá funcionar eventualmente com três (3) dentre eles.
 
-**Parágrafo único** - As Câmaras isoladas funcionarão sob a presidência do Desembargador mais antițo, duas (2) vêzes por semana, ordinariamen- te, ou em sessão extraordinaria, quando houver necessidade.
+**Parágrafo único** - As Câmaras isoladas funcionarão sob a presidência do Desembargador mais antițo, duas (2) vêzes por semana, ordinariamente, ou em sessão extraordinaria, quando houver necessidade.
 
 **Art. 21** - O Presidente do Tribunal presidirá às sessões do Tribunal Pleno e do Consêlho Superior de Justiça e terá as atribuições que lhe fôrem conferidas por lei e pelo Regimento Interno, SECÇAO II DAS ATRIBUIÇÕES DO TRIBUNAL, DE JUSTIÇA
 
-**Art. 22** - Compete ao Tribunal de Justiça, em Câmaras reu- nidas: 1 - eleger o seu Presidente e Vice-Presidente por período de dois (2) anos, e dar-lhes posse; 2 - elaborar o seu Regimento Interno, reformá-lo e resol- ver as dúvidas suscitadas com a sua aplicação; 3 - organizar a sua Secretaria, cartórios e demais servi- ços auxiliares e propor ao Poder Legislativo a criação ou supressão de cargos e a fixação dos respectivos vencimentos; 4 - regulamentar e organizar o concurso para a investidy ra do primeiro grau da carreira judiciaria, procedendo ao julgamento dos respecti- vos candidatos; 5 - organizar a lista tríplice para a nomeação de Juiz
+**Art. 22** - Compete ao Tribunal de Justiça, em Câmaras reunidas: 1 - eleger o seu Presidente e Vice-Presidente por período de dois (2) anos, e dar-lhes posse; 2 - elaborar o seu Regimento Interno, reformá-lo e resolver as dúvidas suscitadas com a sua aplicação; 3 - organizar a sua Secretaria, cartórios e demais serviços auxiliares e propor ao Poder Legislativo a criação ou supressão de cargos e a fixação dos respectivos vencimentos; 4 - regulamentar e organizar o concurso para a investidy ra do primeiro grau da carreira judiciaria, procedendo ao julgamento dos respectivos candidatos; 5 - organizar a lista tríplice para a nomeação de Juiz
 
-GOVÊRNO DA PARAIBA - 7 - Corregedor; 6 - Indicar em lista tríplice os Juizes de Direito subs titutos dos desembargadores, nos têrmos desta Lei; 7 - aprovar a lista de antiquidade dos juizes de direito e decidir as reclamações dos interessados; 8 - representar junto ao Poder Legislativo sôbre a conve niência de modificar-se a divisão e organização judiciária do Estado; 9 - organizar e modificar a tabela de substituições dos juizes de direito; 10 - propôr a alteração do número dos seus juizes (Consti tuição Federal, art. 124, n° VIII); 11 - organizar a lista para a nomeação de Desembargador e para nomeação, remoção ou promoção de Juiz de Direito; 12 - propor remoção compulsória de Juiz de Direito e apo- sentadoria compulsória de juiz ou desembargador, nos casos previstos na Constitui ção Federal ou em Lei; 13 - conhecer e julgar as questões que envolvem a inscong titucionalidade da lei ou de ato do Poder Público; 14 - decidir as reclamações e recursos interpostos dos atos e decisões do Presidente, dos Relatorios e do Conselho Superior de Justiça; 15 - declarar o abandono ou a perda de cargo em que incor rer juiz ou desembargador; 16 - processar e julgar, orizinariamente:
+GOVÊRNO DA PARAIBA - 7 - Corregedor; 6 - Indicar em lista tríplice os Juizes de Direito subs titutos dos desembargadores, nos têrmos desta Lei; 7 - aprovar a lista de antiquidade dos juizes de direito e decidir as reclamações dos interessados; 8 - representar junto ao Poder Legislativo sôbre a conve niência de modificar-se a divisão e organização judiciária do Estado; 9 - organizar e modificar a tabela de substituições dos juizes de direito; 10 - propôr a alteração do número dos seus juizes (Consti tuição Federal, art. 124, n° VIII); 11 - organizar a lista para a nomeação de Desembargador e para nomeação, remoção ou promoção de Juiz de Direito; 12 - propor remoção compulsória de Juiz de Direito e aposentadoria compulsória de juiz ou desembargador, nos casos previstos na Constitui ção Federal ou em Lei; 13 - conhecer e julgar as questões que envolvem a inscong titucionalidade da lei ou de ato do Poder Público; 14 - decidir as reclamações e recursos interpostos dos atos e decisões do Presidente, dos Relatorios e do Conselho Superior de Justiça; 15 - declarar o abandono ou a perda de cargo em que incor rer juiz ou desembargador; 16 - processar e julgar, orizinariamente:
 
 a) - as suspeições opostas aos desembargadores, juizes substitutos do Tribunal ou convocados e membros da Procuradoria Geral;
 
@@ -161,7 +161,7 @@ g) - a reclamação de juiz contra pena idade prevista em
 
 lei processual, civil ou pena];
 
-h) - os mandados de segurança em que a autoridade coatora fôr o próprio Tribunal, qualcuer de suas Câmaras ou o Conselho Superior de Justiça; 1) - os pedidos de "habeas corpus" em que a autorida d e coatora for o Governador do Estado; o Presidente, a Mesa ou o Plenário da Assem- bléia Legislativa; o Presidente ou membro do Tribunal de Justiça; e o Procurador ou Sub-Procurador Geral do Estado;
+h) - os mandados de segurança em que a autoridade coatora fôr o próprio Tribunal, qualcuer de suas Câmaras ou o Conselho Superior de Justiça; 1) - os pedidos de "habeas corpus" em que a autorida d e coatora for o Governador do Estado; o Presidente, a Mesa ou o Plenário da Assembléia Legislativa; o Presidente ou membro do Tribunal de Justiça; e o Procurador ou Sub-Procurador Geral do Estado;
 
 j) - O Governador do Estado e os Secretarios de Estado , nos crimes comuns, e os Juizes de instância inferior e os membros do Ministério Pú blico por crime comum ou de responsabilidade; 17 - exercer as demais atribuições que lhe são cometidas por lei ou pelo Regimento Interno. SECÇÃO DAS ATRIBUIÇÕES DAS CAMARAS
 
@@ -179,11 +179,11 @@ IV - Decidir, en matéria cível, conflitos de jurisdição entre autoridades ju
 
 V - Conhecer e julgar os recursos dos despachos proferi- dos por seus membros exceto no caso de não recebimento de embargos infringentes , em que permanecerá a competência do Tribunal Pleno;
 
-VI - Conhecer e julgar quaisquer outros feitos ou recur- sos cíveis, que não se enquadrem na competência do Tribunal Pleno ou do Consêlh o Superior de Justiça.
+VI - Conhecer e julgar quaisquer outros feitos ou recursos cíveis, que não se enquadrem na competência do Tribunal Pleno ou do Consêlh o Superior de Justiça.
 
 **Art. 24** - Compete à Câmara Criminal:
 
-I - O processo e julgamento de pedido de "habeas corpus", em cue a autoridade coatora fôr Secretário de Estado, ou juiz de primeira instân- cia;
+I - O processo e julgamento de pedido de "habeas corpus", em cue a autoridade coatora fôr Secretário de Estado, ou juiz de primeira instância;
 
 II - Julgar todos os recursos criminais e seus incidentes, que não sejam da competência do Tribunal Pleno;
 
@@ -191,17 +191,17 @@ III - Decidir, en matéria criminal, conflito de jurisdição entre autoridades 
 
 IV - Julgar embargos de declaração, restauração de autos perdidos e os incidentes que ocorrerem nos feitos de sua competência;
 
-V - Conhecer e julgar os recursos dos despachos proferi- dos por seus membros, salvo na hipótese de não recebimento de embargos infringen- tes, em que prevalecera a competência do Tribunal Pleno;
+V - Conhecer e julgar os recursos dos despachos proferi- dos por seus membros, salvo na hipótese de não recebimento de embargos infringentes, em que prevalecera a competência do Tribunal Pleno;
 
-VI - Conhecer e julgar quaisquer outros feitos ou recur- sos criminais, que não se enquadrem na competência do Tribunal Pleno ou do Consê- lho Superior de Justiça.
+VI - Conhecer e julgar quaisquer outros feitos ou recursos criminais, que não se enquadrem na competência do Tribunal Pleno ou do Consê- lho Superior de Justiça.
 
 **Art. 25** - As Câmaras Isoladas serão integradas pelos de sembargadores, na forma prevista no Regimento Interno. É admissível a permuta ou transferência, de uma para outra Câmara.
 
 GOVÊRNO DA PARAÍBA - 10 - Parágrafo unico - O Presidente do Tribunal, cessado o seu mandato, ocupara a vaga do sucessor na respectiva Câmara.
 
-**Art. 26** - A distribuição dos processos sujeitos a sor- teio, no Tribunal Pleno ou nas Câmaras, far-se-á pelo Presidente do Tribunal, em audiências semanais previamente designadas.
+**Art. 26** - A distribuição dos processos sujeitos a sorteio, no Tribunal Pleno ou nas Câmaras, far-se-á pelo Presidente do Tribunal, em audiências semanais previamente designadas.
 
-**Art. 27** - A requerimento de qualquer dos seus juizes, a Câmara poderá promover o pronunciamento prévio do Tribunal Pleno sôbre o entendi- mento de alguma norma jurídica, se reconhecer que sôbre ela ocorre, ou poderá e correr, divergência de interpretação entre as Câmaras. SECÇÃO IV DAS ATRIBUIÇÕES DO PRESIDENTE E VICE PRESIDENTE DO TRIBUNAL DE JUSTIÇA Art, 28 - Compete ao Presidente do Tribunal de Justiça : 1 - Presidir às sessões do Tribunal Pleno e do Conselho Superior de Justiça; 2 - Abonar ou justificar as faltas de comparecimento dos Desembargadores e seus substitutos, não podendo aquelas exceder de duas, em cada mês ; 3 - Dar posse aos Desembargadores, Juizes de Direito, Cor regedores, Procurador e Sub-Procurador Geral e Secretário e demais funcionários do Tribunal de Justiça; 4 - Conceder licenças aos desembargadores, férias e 11- cenças aos juízes e funcionários da Justiça que lhes forem imediatamente subordi- nados, bem como revogá-los se irregularmente concedidas: 5 - Conceder licenças para casamentos, nos casos previs tos no art. 183, nº 16, do Códizo Civil; 6 -, Presidir a concurso para incresso na Magistratura; 7 - Funcionar, como relator, com direito a voto, nas ge-
+**Art. 27** - A requerimento de qualquer dos seus juizes, a Câmara poderá promover o pronunciamento prévio do Tribunal Pleno sôbre o entendimento de alguma norma jurídica, se reconhecer que sôbre ela ocorre, ou poderá e correr, divergência de interpretação entre as Câmaras. SECÇÃO IV DAS ATRIBUIÇÕES DO PRESIDENTE E VICE PRESIDENTE DO TRIBUNAL DE JUSTIÇA Art, 28 - Compete ao Presidente do Tribunal de Justiça : 1 - Presidir às sessões do Tribunal Pleno e do Conselho Superior de Justiça; 2 - Abonar ou justificar as faltas de comparecimento dos Desembargadores e seus substitutos, não podendo aquelas exceder de duas, em cada mês ; 3 - Dar posse aos Desembargadores, Juizes de Direito, Cor regedores, Procurador e Sub-Procurador Geral e Secretário e demais funcionários do Tribunal de Justiça; 4 - Conceder licenças aos desembargadores, férias e 11- cenças aos juízes e funcionários da Justiça que lhes forem imediatamente subordinados, bem como revogá-los se irregularmente concedidas: 5 - Conceder licenças para casamentos, nos casos previs tos no art. 183, nº 16, do Códizo Civil; 6 -, Presidir a concurso para incresso na Magistratura; 7 - Funcionar, como relator, com direito a voto, nas ge-
 
 GOVERNO DA PARAIBA - 11 - guintes hipóteses:
 
@@ -225,7 +225,7 @@ b) - representar o Tribunal em solenidades e atos públi cos ;
 
 #### CAPÍTULO I DO TRIBUNAL, DO JURI, DO JURI POPULAR E DO JURI DE IMPRENSA
 
-**Art. 32** - Em cada comarca do Estado funcionará um Tribu nal do Juri que, em sua organização, composição e competência, obedecerá ao dis- posto no Código de Processo Penal e Leis complementares.
+**Art. 32** - Em cada comarca do Estado funcionará um Tribu nal do Juri que, em sua organização, composição e competência, obedecerá ao disposto no Código de Processo Penal e Leis complementares.
 
 **Art. 33** - O Tribunal do Juri da Comarca da Capital e de Campina Grande realizará, ordinariamente, seis (6) sessões anuais, de dois em
 
@@ -233,11 +233,11 @@ GOVÊRNO DA PARAÍBA - 12 - dois meses, e nas comarcas do interior, cuatro (4) s
 
 **§ 1º** - Será dispensada a instalação da reunião ordinária do Tribunal do Juri, se até cinco (5) dias antes do início da mesma, não houver processo preparado para julzamento.
 
-**§ 2º** - Verificada a hipótese do parágrafo anterior, man- dará o Juiz Presidente do Tribuna). do Juri afixar edital, tornando público que o Tribuna] do Juri deixa de se reunir, e, a seguir no dia em que a sessão deveria se realizar, fará lavrar têrmo especial que assinará com o representante do Minig tério Público e o Porteiro dos Auditórios.
+**§ 2º** - Verificada a hipótese do parágrafo anterior, mandará o Juiz Presidente do Tribuna). do Juri afixar edital, tornando público que o Tribuna] do Juri deixa de se reunir, e, a seguir no dia em que a sessão deveria se realizar, fará lavrar têrmo especial que assinará com o representante do Minig tério Público e o Porteiro dos Auditórios.
 
 **Art. 34** - Os Tribunais para julgamento dos crimes contra a economia popular (Juri Popular) e dos delitos de imprensa (Juri de Imprensa) te rão sua constituição e funcionamento regulados pelo que fôr estabelecido na legia lação federal.
 
-**Parágrafo único** - São seus auxiliares o Escrivão, o Por- teiro e os oficiais de Justiça do Tribunal do Juri.
+**Parágrafo único** - São seus auxiliares o Escrivão, o Porteiro e os oficiais de Justiça do Tribunal do Juri.
 
 #### CAPÍTULO V DO CONSELHO SUPERIOR DE JUSTIÇA
 
@@ -245,7 +245,7 @@ GOVÊRNO DA PARAÍBA - 12 - dois meses, e nas comarcas do interior, cuatro (4) s
 
 **Parágrafo único** • Só pode escusar-se da função de conge- lheiro o desembargador que a tiver exercido de modo efetivo, por mais de um ano , no periodo anterior.
 
-**Art. 36** - São atribuições do Conselho Superior de Justi- ça:
+**Art. 36** - São atribuições do Conselho Superior de Justiça:
 
 GOVÊRNO DA PARAÍBA - 13 -
 
@@ -253,7 +253,7 @@ I - Exercer vigilância, sôbre os membros da Magistratu ra, cabendo-lhe, nessa 
 
 a) residam fora da séde da comarca ou delas se ausen- tem sem passar o exercicio das suas funções ao seu substituto legal;
 
-b) cometam êrros que, pela sua reiteração ou gravida- de, revelem rebeldia ou inaptidão para o exercício das funções (Art. 22 n. 12);
+b) cometam êrros que, pela sua reiteração ou gravidade, revelem rebeldia ou inaptidão para o exercício das funções (Art. 22 n. 12);
 
 c) tenham no exercício de suas funções ou fora delas vida irregular que comprometa a dignidade do seu cargo ou a eficiência do serviço público.
 
@@ -263,27 +263,27 @@ III - Impôr pena disciplinar aos juizes de Direito;
 
 IV - Mandar proceder a correições;
 
-V - Determinar a instauração de processos e inquéri- tos contra juizes de direito e auxiliares da Justiça;
+V - Determinar a instauração de processos e inquéritos contra juizes de direito e auxiliares da Justiça;
 
 VI - Propor ao Chefe do Executivo o afastamento ou a demiasão dos auxiliares da administração da Justiça, nas hipóteses previstas em lei;
 
-VII - Processar e julgar as suspeições opostas a juí- zes de direito e substitutos;
+VII - Processar e julgar as suspeições opostas a juízes de direito e substitutos;
 
 VIII - Conhecer dos motivos da suspeição de natureza in tima alegados pelos juízes de direito (Código de Processo Civil, art. 119, ne 1);
 
-IX -,Julgar os recursos interpostos aos atos e deci sões dos corregedores e dos juizes de direito, em matéria disciplinar ou de administração; - Conhecer e determinar tudo mais que diretamen- te se relacione com a inspeção geral da magistratura e medidas acautelado r a s
+IX -,Julgar os recursos interpostos aos atos e deci sões dos corregedores e dos juizes de direito, em matéria disciplinar ou de administração; - Conhecer e determinar tudo mais que diretamente se relacione com a inspeção geral da magistratura e medidas acautelado r a s
 
 GOVERNO DA PARAÍBA - 14 - do desempenho das junções judiciais.
 
 #### CAPÍTULO VI DOS JUIZES DE DIREITO SECÇÃO I DA INVESTIDURA
 
-**Art. 37** - O ingresso na cadeira de Juiz de Direito depende r á de concurso de provas e se fará na primeira entrância. O concurso obedece r á ao disposto no art. 124, n. III, da Constituição Federal e regulamento expedi- do pelo Tribunal de Justiça.
+**Art. 37** - O ingresso na cadeira de Juiz de Direito depende r á de concurso de provas e se fará na primeira entrância. O concurso obedece r á ao disposto no art. 124, n. III, da Constituição Federal e regulamento expedido pelo Tribunal de Justiça.
 
 § 1e - A nomeação será feita pelo Governador do Estado, medi - ante lista tríplice, sempre que fôr possível, organizada pelo Tribunal, que de liberara com os seus membros.
 
 **§ 28** - Recebida a lista tríplice, o Governador do Estado, terá (10) dias úteis para a lavratura do ato. Esgotado êsse prazo, considerar-se - a nomeado o primeiro da lista.
 
-**Art. 38** - Para inscrição no concurso o candidato preencherá os seguintes requisitos: 1 - ser brasileiro nato, estar no gozo dos seus direitos polí- ticos e quite com os serviços militar e eleitoral; 2 - ser bacharel ou doutor em direito, por Faculdade ofici a 1 ou reconhecida; 3 - ter mais de vinte e cinco (25) anos e menos de cinquen t a (50) anos de idade, salvo os membros do Ministério Público do Estado; 4 - não sofrer de enfermidade mental ou de moléstia infecto contagiosa e possuir aptidão física para o exercício das funções, tudo comprovado por inspeção de saúde feita no Departamento de Saúde do Esta- do ; 5 - ter aptidão vocacional, comprovada por exame psicoténico, feito de acordo com o rogulamento expedido pelo fribunal; 6 - apresentar provas de idoneidade moral.
+**Art. 38** - Para inscrição no concurso o candidato preencherá os seguintes requisitos: 1 - ser brasileiro nato, estar no gozo dos seus direitos políticos e quite com os serviços militar e eleitoral; 2 - ser bacharel ou doutor em direito, por Faculdade ofici a 1 ou reconhecida; 3 - ter mais de vinte e cinco (25) anos e menos de cinquen t a (50) anos de idade, salvo os membros do Ministério Público do Estado; 4 - não sofrer de enfermidade mental ou de moléstia infecto contagiosa e possuir aptidão física para o exercício das funções, tudo comprovado por inspeção de saúde feita no Departamento de Saúde do Estado ; 5 - ter aptidão vocacional, comprovada por exame psicoténico, feito de acordo com o rogulamento expedido pelo fribunal; 6 - apresentar provas de idoneidade moral.
 
 **Art. 39** - O Magistrado exonerado ou aposentado a pedido pode-
 
@@ -291,11 +291,11 @@ GOVERNO DA PARAÍBA - 14 - do desempenho das junções judiciais.
 
 **Parágrafo único** - Para a readmissão, o interessado fará as provas dos requisitos exigidos nos ns. 4, 5 e 6, do artigo anterior. SECÇÃO II DA REMOÇÃO E DA PROMOÇÃO
 
-**Art. 40** - A remoção do Juiz de Direito somente se dará a pedido, para comarca vaga ou mediante permuta, salvo a hipótese de transferên- cia compulsória, prevista na Constituição Federal e regulada nesta lei.
+**Art. 40** - A remoção do Juiz de Direito somente se dará a pedido, para comarca vaga ou mediante permuta, salvo a hipótese de transferência compulsória, prevista na Constituição Federal e regulada nesta lei.
 
-Art. 4l - Criada uma comarca ou verificada a sua vacân - cia, o Presidente do Tribunal fará publicar no órgão oficial edital para ciên- cia dos interessados. O edital será expedido com prazo de dez (10) dias, partir de sua publicação.
+Art. 4l - Criada uma comarca ou verificada a sua vacân - cia, o Presidente do Tribunal fará publicar no órgão oficial edital para ciência dos interessados. O edital será expedido com prazo de dez (10) dias, partir de sua publicação.
 
-**Art. 42** - Encerrado o prazo, o Tribunal de Justiça orga- nizará uma lista tríplice, sempre que possível, dos candidatos à remoção, in- cluindo na lista, obrigatoriamente, aquêle mais antigo na entrância, remeten - do-a, em seguida, ao Chefe do Executivo.
+**Art. 42** - Encerrado o prazo, o Tribunal de Justiça organizará uma lista tríplice, sempre que possível, dos candidatos à remoção, incluindo na lista, obrigatoriamente, aquêle mais antigo na entrância, remeten - do-a, em seguida, ao Chefe do Executivo.
 
 **Parágrafo único** - Fica vedada a inclusão na lista trípli ce, de Juiz que tiver menos de um (1) ano de exercício na sua Conarca, salvo se para a constituição da mesma não concorrer magistrado com mais de um ano de exercício.
 
@@ -311,27 +311,27 @@ GOVÊRNO DA PARAIBA - 16 = a Juiz que estiver em condição de ser o primeiro pr
 
 § 2e - É facultado ao juiz aceitar ou não o acesso , sem que a renúncia ou não aceitação da promoção, importe em alteração da sua situação na respectiva lista de antiguidade. Recusando o juiz a promoção, será promovido o imediato, se a vaga fôr por antiguidade, completando-se a lista tri plice, caso o preenchimento tenha de ser feito por merecimento. SECÇÃO III \_ ATRIBUIÇO E S DAS
 
-**Art. 45** - Compete ao Juiz de Direito, na esfera admi- nistrativa: 1 - Abrir, numerar, rubricar e encerrar os livros dos escrivães, tabeliães e demais serventuários subordinados à sua autori- dade; 2 - aplicar aos funcionários do Juizo penas discipli- nares; 3 - proceder a correições com as atribuições cometi - das aos Corrgedores, no que fôr aplicável; 4 - requisitar da autoridade competente fôrça necessá ria ao cumprimento das suas decisões e atos de sua autoridade; 5 - nomear "'ad hoc" ou en caráter interino, até ses - senta (60) dias, promotor público e demais gerventuários da Justig a ou seus substitutos legais, na falta ou no impedimento de titular efe- tivo; 6 - organizar, anualmente, a estatística civil e cri- minal da comarca a seu cargo, remetendo-se com o relatório, ao Presi - dente do Tribunal de Justiça;
+**Art. 45** - Compete ao Juiz de Direito, na esfera administrativa: 1 - Abrir, numerar, rubricar e encerrar os livros dos escrivães, tabeliães e demais serventuários subordinados à sua autoridade; 2 - aplicar aos funcionários do Juizo penas disciplinares; 3 - proceder a correições com as atribuições cometi - das aos Corrgedores, no que fôr aplicável; 4 - requisitar da autoridade competente fôrça necessá ria ao cumprimento das suas decisões e atos de sua autoridade; 5 - nomear "'ad hoc" ou en caráter interino, até ses - senta (60) dias, promotor público e demais gerventuários da Justig a ou seus substitutos legais, na falta ou no impedimento de titular efetivo; 6 - organizar, anualmente, a estatística civil e criminal da comarca a seu cargo, remetendo-se com o relatório, ao Presi - dente do Tribunal de Justiça;
 
-GOVERNO DA PARAIBA -17- 7 - exercer as funções de Diretor do Fôro; 8 - praticar todos os atos que lhe são impostos ou autoriza dos por lei; 9 - 0g Juizes de Direito deverão remeter mensalmente à Cor- regedoria e à Secretaria do Interior, boletim de frequência com a indica- ção nominal dos escreventes e auxiliares de Cartório nomeados e não remu- nerados, com exercício na respectiva Comarca.
+GOVERNO DA PARAIBA -17- 7 - exercer as funções de Diretor do Fôro; 8 - praticar todos os atos que lhe são impostos ou autoriza dos por lei; 9 - 0g Juizes de Direito deverão remeter mensalmente à Corregedoria e à Secretaria do Interior, boletim de frequência com a indicação nominal dos escreventes e auxiliares de Cartório nomeados e não remunerados, com exercício na respectiva Comarca.
 
 **Art. 46** - Compete ao Juiz de Direito, no cível e no crime :
 
 a) - o processo e julzamento de todos os feitos cíveis, cri minais ou adninistrativos, cue, pela Constituição ou por lei, não sejam da compe - tência específica de outro órgão do Poder Judiciário;
 
-b) - exercer as funções de Juiz de Menores, de Juiz do Tra- balho e de Juiz Eleitoral, de acôrdo com a lei. SECÇÃO IV DA CORREGEDORIA DA JUSTIÇA
+b) - exercer as funções de Juiz de Menores, de Juiz do Trabalho e de Juiz Eleitoral, de acôrdo com a lei. SECÇÃO IV DA CORREGEDORIA DA JUSTIÇA
 
-**Art. 47** - A Corregedoria da Justiça do Estado gera exercida por dois Juizes de Direito de 2ª entrância, escolhidos em listas tríplices organi- zadas pelo Tribunal de Justiça, e designados pela ordem numérica.
+**Art. 47** - A Corregedoria da Justiça do Estado gera exercida por dois Juizes de Direito de 2ª entrância, escolhidos em listas tríplices organizadas pelo Tribunal de Justiça, e designados pela ordem numérica.
 
 **Art. 48** - Os Corregedores serão nomeados pelo Chefe do Executivo. Aceita a nomeação pelo Juiz, considerar-se-á vago o respectivo juizado, devendo o Tribunal providenciar cuanto ao seu provimento.
 
-**Art. 49** - Após três (3) anos de exercício poderão os Corre- gedores requerer dispensa da comissão e designação para comarca de igual entrância a que ocupava. Se tôdas as comarca. em preenchidas, a dispensa e designa - ção serão atendidas quando ocorrer vaza na entrância.
+**Art. 49** - Após três (3) anos de exercício poderão os Corregedores requerer dispensa da comissão e designação para comarca de igual entrância a que ocupava. Se tôdas as comarca. em preenchidas, a dispensa e designa - ção serão atendidas quando ocorrer vaza na entrância.
 
-**Parágrafo único** - Em qualquer tempo, porem, será o Correge- dor dispensado se o Tribunal, pela maioria de seus membros efetivos, propuzer ao
+**Parágrafo único** - Em qualquer tempo, porem, será o Corregedor dispensado se o Tribunal, pela maioria de seus membros efetivos, propuzer ao
 
 GOVÊRNO DA PARAÍBA - 18 - Governador a sua destituiçao.
 
-**Art. 50** - A Corregedoria terá uma sede na Capital do Estado no edificio do Tribunal de Justiça e uma outra na cidade de Campina Grande no fo- rum local; as respectivas secretarias serão organizadas com funcionários da Secre taria do Tribunal e do Forum de Campina Grande.
+**Art. 50** - A Corregedoria terá uma sede na Capital do Estado no edificio do Tribunal de Justiça e uma outra na cidade de Campina Grande no forum local; as respectivas secretarias serão organizadas com funcionários da Secre taria do Tribunal e do Forum de Campina Grande.
 
 Art. 5l - Os Corregedores, quando convocados, prestarão peg soalmente ao Conselho Superior da Justiça, as informações que lhes fôr solicitadas. SECÇÃO Y DAS ATRIBUICÕES DOS CORREGEDORES
 
@@ -345,13 +345,13 @@ c) - se praticam no exercício da função ou fora dela atos que comprometam a d
 
 d) - se os juizes, membros do Ministério Público, serventuá rios e auxiliares da Justiça residen fora da sede da comarca ou dela se ausent e m sem passar o exercício;
 
-e) - punir disciplinarmente os que se encontrarem em falta e providenciar sôbre a instauração de processo de responsabilidade contra os preva ricadores ou indiciados em rualquer delito funcional, levando os fatos ao conheci- mento do Conselho Superior de Justiça, cuando se tratar de Juiz, e ao Pr o curador -Minta tério Público; Geral do Estado, quando se trate
+e) - punir disciplinarmente os que se encontrarem em falta e providenciar sôbre a instauração de processo de responsabilidade contra os preva ricadores ou indiciados em rualquer delito funcional, levando os fatos ao conhecimento do Conselho Superior de Justiça, cuando se tratar de Juiz, e ao Pr o curador -Minta tério Público; Geral do Estado, quando se trate
 
 f) - instaurar incuerito administrativo ou diligenciar sua instauração, nos casos de abandono de cargo pelo serventuario da Justiça;
 
 g) - encaminhar ao Conselho Superior da Justiça, ao Conse-
 
-GOVÊRNO DA PARAIBA - 19 - lho Superior do Ministério Público, ao Conselho Regional da Orden dos Advogados, ou ao Juiz competente, conforme o caso, cueixa ou reclamação contra magistrado, mem - bro do Ministério Público, advogado de ofício, advogado, provisionado ou solicita- dor, auxiliar e serventuario da Justiça, que venham a receber quando fora de cor- reição;
+GOVÊRNO DA PARAIBA - 19 - lho Superior do Ministério Público, ao Conselho Regional da Orden dos Advogados, ou ao Juiz competente, conforme o caso, cueixa ou reclamação contra magistrado, mem - bro do Ministério Público, advogado de ofício, advogado, provisionado ou solicitador, auxiliar e serventuario da Justiça, que venham a receber quando fora de correição;
 
 h) - representar ao Conselho Superior de Justiça, sôbre a conveniência de remoção de Juiz, cuando ocorrer motivo comprovado de interêsse pú blico;
 
@@ -363,7 +363,7 @@ b) - se os livros, autos ou papeis estão escriturados em forma irregular;
 
 c) - se há feitos irregularmente processados ou paralizados e se os prazos judiciais são obedecidos pelos juizes, órgãos do Ministério Público e serventuários; 3 - Quanto a cobrança das custas, verificar:
 
-a) - se as custas são contadas e cobradas nos estritos têr mos do Regimento, determinando, em caso contrário, a sua devolução, cuando recebi das a mais por serventuário da justiça, ou comunicando ao órgão disciplinar compe tente, cuando se tratar de juiz, órgão do Ministério Público ou advogado de ofí- cio;
+a) - se as custas são contadas e cobradas nos estritos têr mos do Regimento, determinando, em caso contrário, a sua devolução, cuando recebi das a mais por serventuário da justiça, ou comunicando ao órgão disciplinar compe tente, cuando se tratar de juiz, órgão do Ministério Público ou advogado de ofício;
 
 b) - se são demorados, por falta de pagamento de custas , processos em que sejam interessados incapazes, vítimas de acidente do trabalho ou a Fazenda Pública, 4 - Quanto aos estabelecimentos sufeitos à correição, veri ficar:
 
@@ -381,7 +381,7 @@ b) - se os edifícios e suas dependências oferecem satisfató rias condições 
 
 a) - sejam prontamente restaurados os processos de ação pú blica anulados, destruidos ou extraviados;
 
-b) - sejam nomeados aos órfãos, menores abandonados, inter- ditos ou ausente, e às heranças jacentes, respectivamente, tutores e curadores, bem assim sejam removidos os irregularmente nomeados ou que não tenham prestado as ga- rantias legais, ou cue se tenham tornado negligentes ou suspeitos de má administra ção;
+b) - sejam nomeados aos órfãos, menores abandonados, interditos ou ausente, e às heranças jacentes, respectivamente, tutores e curadores, bem assim sejam removidos os irregularmente nomeados ou que não tenham prestado as garantias legais, ou cue se tenham tornado negligentes ou suspeitos de má administra ção;
 
 c) - sejam tomadas, de tutores, curadores, administradores, testamenteiros e demais pessoas obrigadas, as contas não prestadas;
 
@@ -397,13 +397,13 @@ GOVERNO DA PARAIBA - 21 -
 
 c) - organização dos arquivos, tombamento dos moveis e utensílios e reparação dos edifícios dos cartórios; SECÇÃO VI DAS CORREIÇÕES
 
-**Art. 54** - As correições têm por f1n fiscalizar a ad- ministração da Justiça e verificar a regularidade de seus serviços e a exata aplica- ção das leis e requlamentos. Serão exercidas pelos juizes corregedores bem como pe- los juizes de direito, em suas respectivas comarcas.
+**Art. 54** - As correições têm por f1n fiscalizar a administração da Justiça e verificar a regularidade de seus serviços e a exata aplicação das leis e requlamentos. Serão exercidas pelos juizes corregedores bem como pelos juizes de direito, em suas respectivas comarcas.
 
 **Art. 55** - São sujeitos à correição, ou a seus efei - tos, todos os serviços relacionados com a Justiça, seus serventuários e auxiliares, membros do Ministério Público, juizes e respectivos substitutos e suplentes.
 
 **Art. 56** - Os corregedores farão correição geral ordi naria em doze (12) comarcas, anualmente, pelo menos, de acôrdo com a escala organiza da pelo Conselho Superior de Justiça. Extraordinàriamente, serão feitas correi - ções gerais ou parciais, se determinadas pelo Conselho ou pelo Tribunal Pleno.
 
-**Art. 57** - Três dias antes de instalar a correição, mandará o Corregedor afixar edital na séde da comarca e publica-lo pela imprensa, on de houver, anunciando o dia, hora e lugar da audiência geral da abertura, mencionan- do os funcionários que devem comparecer, os títulos, livros, autos e papeis a serem examinados, as penas aplicáveis em caso de desobediência e chamando os que se senti- rem agravados pelas autoridades e auxiliares da Justiça. § l0 - O edital será remetido ao Juiz de Direito da Comarca, para a devida afixação e possivel publicação, devendo o magistrado preparar a l1sta de chamada dos funcionánios suieitos à correição e mandar notificá-los, com as cominagões da lei.
+**Art. 57** - Três dias antes de instalar a correição, mandará o Corregedor afixar edital na séde da comarca e publica-lo pela imprensa, on de houver, anunciando o dia, hora e lugar da audiência geral da abertura, mencionando os funcionários que devem comparecer, os títulos, livros, autos e papeis a serem examinados, as penas aplicáveis em caso de desobediência e chamando os que se sentirem agravados pelas autoridades e auxiliares da Justiça. § l0 - O edital será remetido ao Juiz de Direito da Comarca, para a devida afixação e possivel publicação, devendo o magistrado preparar a l1sta de chamada dos funcionánios suieitos à correição e mandar notificá-los, com as cominagões da lei.
 
 **§ 2º** - Nas comarcas providas de mais de um juiz, o
 
@@ -417,7 +417,7 @@ GOVERNO DA PARAIBA - 22 - edital será remetido ao que exercer as funções de D
 
 **Art. 60** - A abertura e o encerramento da correição re alizar-ge-á em audiência pública, na séde da comarca.
 
-**Art. 61** - Ficam sujeitos à inspeção do Corregedor as penitenciárias, delegacias e postos policiais, manicônios judiciários, casas de custé dia e tratamento, colônias arrícolas, institutos de trabalho, reeducação ou ensino profissional, abrigos, escolas de reforma, e, enfim, todos os estabelecinentos desti- nados a menores abandonados ou delincuentes ou ao cumprimento de penas e medidas d e segurança, Art, 62 - Aos serventuários e empregados da Justiça poderá o corregedor impor as penas de advertência, repreensão e suspensão, ou deter - minar-lhes o afastamento temporarios das rungões, nos casos previstos nesta ou em ou tras leis ou regulamentos. Paragrafo único - Quando a falta ou abuso fôr de ou - tra pessoa, o fato será levado ao conhecimento do orgão ou autoridade competente para
+**Art. 61** - Ficam sujeitos à inspeção do Corregedor as penitenciárias, delegacias e postos policiais, manicônios judiciários, casas de custé dia e tratamento, colônias arrícolas, institutos de trabalho, reeducação ou ensino profissional, abrigos, escolas de reforma, e, enfim, todos os estabelecinentos destinados a menores abandonados ou delincuentes ou ao cumprimento de penas e medidas d e segurança, Art, 62 - Aos serventuários e empregados da Justiça poderá o corregedor impor as penas de advertência, repreensão e suspensão, ou deter - minar-lhes o afastamento temporarios das rungões, nos casos previstos nesta ou em ou tras leis ou regulamentos. Paragrafo único - Quando a falta ou abuso fôr de ou - tra pessoa, o fato será levado ao conhecimento do orgão ou autoridade competente para
 
 GOVERNO DA PARAÍBA - 23 - a imposição da pena disciplinar ou apuração da responsabilidade do infrator.
 
@@ -427,9 +427,9 @@ GOVERNO DA PARAÍBA - 23 - a imposição da pena disciplinar ou apuração da re
 
 **Art. 65** - Os funcionarios e auxiliares da Justiça que notificados deixarem de comparecer, sem justa causa, às audiências da correição, in - correrão na multa de cinco a dez mil cruzeiros, aplicadas pelo Corregedor. Tratando- -se de juiz ou membro do Ministério Público, a multa será aplicada pelo Conselho Supe rior de Justiça ou pelo Conselho Superior do Ministério Público, conforme a hipótese.
 
-**Art. 66** - Quando o Corregedor, em serviço de correl - ção, encontrar falta punível de funcionário já em exercício em outra conarca, aplica- rá não obstante as penas a que o mesmo estiver sujeito, dando-lhe ciência por ofício, sob registro postal.
+**Art. 66** - Quando o Corregedor, em serviço de correl - ção, encontrar falta punível de funcionário já em exercício em outra conarca, aplicará não obstante as penas a que o mesmo estiver sujeito, dando-lhe ciência por ofício, sob registro postal.
 
-**Art. 67** - Encerrada a correição, o Corregedor remete- rá cópia dos provimentos às autoridades ou funcionários que devam ter conhecimento, e aqueles aos quais cumpra a sua execução, e apresentará ao Conselho Superior de Justi- ça, dentro de dez (10) dias, circunstanciado relatório, em que mencionará as visitas e inspeções realizadas, as irregularidades encontradas, as providências adotadas, e os cargos vagos, bem como sugerirá as medidas que excederem de sua competência.
+**Art. 67** - Encerrada a correição, o Corregedor remeterá cópia dos provimentos às autoridades ou funcionários que devam ter conhecimento, e aqueles aos quais cumpra a sua execução, e apresentará ao Conselho Superior de Justiça, dentro de dez (10) dias, circunstanciado relatório, em que mencionará as visitas e inspeções realizadas, as irregularidades encontradas, as providências adotadas, e os cargos vagos, bem como sugerirá as medidas que excederem de sua competência.
 
 **Art. 68** - Dentro do prazo de trinta (30) dias do en - cerramento da correição, os serventuarios da justiça comunicarão ao Juiz da comarca o cumprimento das determinações do Corregedor, sob pena de multa até trinta (30) dias do galário mínimo local.
 
@@ -441,11 +441,11 @@ GOVERNO DA PARAÍBA - 23 - a imposição da pena disciplinar ou apuração da re
 
 **Art. 70** - Ficam sujeitos à correição permanente do Pre sidente do Tribunal de Justiça os funcionários da respectiva Secretaria, cartórios e serviços auxiliares. SECÇÃO VII DAS ATRIBUIÇÕES PRIVATIVAS DOS JUIZES DA CAPITAL E DE CAMPINA GRANDE
 
-**Art. 71** - Compete ao Juiz de Direito da 1ª Vara da Co- marca da Capital processar e julgar:
+**Art. 71** - Compete ao Juiz de Direito da 1ª Vara da Comarca da Capital processar e julgar:
 
 I - Em todo o Estado:
 
-a) - as ações em que a União e qualquer de suas autar- quias figurem como autores, réus, opoentes ou assistentes (art. 143, do Código do Processo Civil);
+a) - as ações em que a União e qualquer de suas autarquias figurem como autores, réus, opoentes ou assistentes (art. 143, do Código do Processo Civil);
 
 b) - as ações sôbre privilégio de invenção ou marca de industria e comércio e as cue versarem sôbre direito marítimo ou aeronáutico.
 
@@ -459,7 +459,7 @@ lei federal nº 1.890, de 13 de junho de 1953, contra a União e suas autarquias
 
 c) - os acidentes de trabalho, exceto aqueles em que o Estado, os municípios da comarca da Cu • respectivas autarquias, figurem como empregadores ou seguradores.
 
-**Art. 72** - Compete ao Juiz de Direito da 2ª Vara da co- marca da Capital processar e julgar:
+**Art. 72** - Compete ao Juiz de Direito da 2ª Vara da comarca da Capital processar e julgar:
 
 - 25 - GOVERNO DA PARAÍBA
 
@@ -473,9 +473,9 @@ b) - os pedidos de descuite, de anulação de casamento, de outorga judicial, de
 
 c) - como juiz de casamento: 1 - celebrar o casamento e proceder à ratificação do ca samento nuncupativo; 2 - dispensar a publicação de proclamas, suprir o consem timento, decidir impedimento e tudo nais que se relacionar com o processo de habilita ção de casamento;
 
-d) - como juiz do registro público: 1 - processar e julgar os pedidos de loteamento de imó - veis, bem de família, Registro Torrens e de hipoteca legal, exceto a que interessar à Fazenda Federal e suas autarquias; 2 - mandar suprir, restaurar, retificar, anotar ou aver- bar registro público; 3 - decidir as dúvidas suscitadas pelos oficiais do Re - gistro Publico e do Protesto, e processar e julgar as suspeições arguidas contra os mesmos serventuarios; 4 - processar e julgar os pedidos de cancelamento de pro testo.
+d) - como juiz do registro público: 1 - processar e julgar os pedidos de loteamento de imó - veis, bem de família, Registro Torrens e de hipoteca legal, exceto a que interessar à Fazenda Federal e suas autarquias; 2 - mandar suprir, restaurar, retificar, anotar ou averbar registro público; 3 - decidir as dúvidas suscitadas pelos oficiais do Re - gistro Publico e do Protesto, e processar e julgar as suspeições arguidas contra os mesmos serventuarios; 4 - processar e julgar os pedidos de cancelamento de pro testo.
 
-**Art. 73** - Compete aos Juizes de Direito das terceira , quarta e quinta varas da comarca da Capital processar e julzar, por distribuição, to- dos os feitos cíveis e administrativos não compreendidos na competência privativa dos
+**Art. 73** - Compete aos Juizes de Direito das terceira , quarta e quinta varas da comarca da Capital processar e julzar, por distribuição, todos os feitos cíveis e administrativos não compreendidos na competência privativa dos
 
 GOVÊRNO DA PARAÍBA - 26 - juizes das primeira, segunda e sexta varas.
 
@@ -483,7 +483,7 @@ GOVÊRNO DA PARAÍBA - 26 - juizes das primeira, segunda e sexta varas.
 
 I - Como juiz da provedoria, resíduos e fundações:
 
-a) - abrir, mandarregistrar, fazer cumprir e executar os testamentos; nomear e remover testamenteiro, arbitrar-lhe a vintens e julgar as con- tas da testamentária;
+a) - abrir, mandarregistrar, fazer cumprir e executar os testamentos; nomear e remover testamenteiro, arbitrar-lhe a vintens e julgar as contas da testamentária;
 
 b) - processar e julgar tôdas as ações relativas ao fun cionamento e extinção das fundações;
 
@@ -513,7 +513,7 @@ j) - processar e julgar os feitos relativos a menores abandonados ou infratores;
 
 - 27 - GOVERNO DA PARAIBA 1) - processar e julgar inventários e arrolamentos.
 
-**Parágrafo único** - As disposições precedentes, n° I, le- tras "a" e "c", e II, letras "a", "c" e "¿", ficam excluidas quando requeridas no cur so de qualcuer processo já distribuido a juiz civel.
+**Parágrafo único** - As disposições precedentes, n° I, letras "a" e "c", e II, letras "a", "c" e "¿", ficam excluidas quando requeridas no cur so de qualcuer processo já distribuido a juiz civel.
 
 **Art. 75** - Ao Juiz da 7ª Vara da conarca da Capital cabe, privativamente:
 
@@ -521,11 +521,11 @@ I - processar os feitos da competência do Tribunal do Ju ri e do Juri de Impren
 
 II - funcionar nas execuções criminais do sentenciado que cumprir pena na comarca da Capital;
 
-III - fiscalizar os estabelecimentos destinados ao cumpri- mento de penas ou medidas de segurança, de sua jurisdição, com as atribuições do art. 52, nº 4, letras "a" e "b" e respectivos parágrafos 18 e 20, desta Lei;
+III - fiscalizar os estabelecimentos destinados ao cumprimento de penas ou medidas de segurança, de sua jurisdição, com as atribuições do art. 52, nº 4, letras "a" e "b" e respectivos parágrafos 18 e 20, desta Lei;
 
-IV - processar e julgar os pedidos de habeas-corpus, sal- vo cuando a coação ou violência resultar de inquérito já distribuido a outro juiz de vara criminal.
+IV - processar e julgar os pedidos de habeas-corpus, salvo cuando a coação ou violência resultar de inquérito já distribuido a outro juiz de vara criminal.
 
-**Parágrafo único** - Aos Juizes das 8ª e 9ª Varas da comar- ca da Capital compete o processo e julgamento, por distribuição, dos feitos criminais não compreendidos nas atribuições do Juiz da 7ª Vara.
+**Parágrafo único** - Aos Juizes das 8ª e 9ª Varas da comarca da Capital compete o processo e julgamento, por distribuição, dos feitos criminais não compreendidos nas atribuições do Juiz da 7ª Vara.
 
 **Art. 76** - Compete, privativamente, aos Juizes de Direito da comarca de Campina Grande:
 
@@ -535,9 +535,9 @@ II - Ao Juiz da 2ª Vara, o processo e julgamento dos exe- Fo • suas autarquia
 
 III - Ao Juiz da 3ª Vara, processar e julgar os executivos fiscais e demais feitos, cue, por lei, o Estado da Paraíba e suas autarquias possam
 
-GOVERNO DA PARAIBA - 28 - promover no Fôro da comarca de Campina Grande, bem como os mandados de segurança em que fôr coatora autoridade estadual com exercício ou atribuição no território da co- marca:
+GOVERNO DA PARAIBA - 28 - promover no Fôro da comarca de Campina Grande, bem como os mandados de segurança em que fôr coatora autoridade estadual com exercício ou atribuição no território da comarca:
 
-IV - Ao Juiz da 4ª Vara, tôdas as atribuições conferi- das ao Juiz da 6t Vara da comarca da Capital, com as mesmas restrições, cabendo- lhe ainda o Registro Público (art. 72, letra "d").
+IV - Ao Juiz da 4ª Vara, tôdas as atribuições conferidas ao Juiz da 6t Vara da comarca da Capital, com as mesmas restrições, cabendo-lhe ainda o Registro Público (art. 72, letra "d").
 
 **Parágrafo único** - A competência para celebração de ca samento, na comarca de Campina Grande, fica dividida entre os Juizes de Direito das 2ª e 4ª Varas, funcionando aquêle com o lº Cartório do Registro Civil de Cagamentos, Nascimentos e Óbitos, e o último com o 2l Cartório, ficando ambos com as atribuições do art. 72, letra "c", desta lei, dentro das respectivas zonas (Lei n° 2.067, de 29 de abril de 1959, art. 145).
 
@@ -545,9 +545,9 @@ IV - Ao Juiz da 4ª Vara, tôdas as atribuições conferi- das ao Juiz da 6t Var
 
 **Art. 78** - Ao Juiz da 5ª Vara da comarca de Campina Grande cabem, dentro do seu território, as mesmas privatividades atribuidas ao Juiz da 7a Vara da comarca da Capital (art. 75).
 
-**Parágrafo único** - Aos Juizes das 64 e 7ª Varas da co- marca de Campina Grande compete o processo e julgamento, por distribuição, dos fei- tos criminais não compreendidos nas atribuições do Juiz da 5ª Vara.
+**Parágrafo único** - Aos Juizes das 64 e 7ª Varas da comarca de Campina Grande compete o processo e julgamento, por distribuição, dos feitos criminais não compreendidos nas atribuições do Juiz da 5ª Vara.
 
-**Art. 79** - Não se compreendem na competência privativa de Juiz da Fazenda Pública, da Capital ou Campina Grande, os processos de falência , concordata, inventário, demarcação e divisão, ou quaisquer outros en que a interven- ção ou audiência da Fazenda Pública seja incidental e secundária, correndo êsses pro cessos nos juizos competentes, de acordo com a Jei.
+**Art. 79** - Não se compreendem na competência privativa de Juiz da Fazenda Pública, da Capital ou Campina Grande, os processos de falência , concordata, inventário, demarcação e divisão, ou quaisquer outros en que a intervenção ou audiência da Fazenda Pública seja incidental e secundária, correndo êsses pro cessos nos juizos competentes, de acordo com a Jei.
 
 **Art. 80** - No concurso de competência entre os Juizes da Fazenda Pública, prevalecerá a do Juiz da Fazenda Federal sobre a dos demais, e a do Juiz da Fazenda Estadual sôbre a do Juiz da Fazenda Municipal.
 
@@ -567,7 +567,7 @@ Art. 8] - Os Juizes de Direito da Capital e de Campina Grande se substituem, rec
 
 **§ 4º** - Terminado o plantão, na situação anterior, Juiz poderá zozar o período de férias correspondente, dentro do prazo de seis (6) meses, ou adicioná-lo ao seu tempo de serviço. a Foro, da Capital e Campina
 
-**Art. 82** -\* Grande, sera exercida pelo respectivo Juiz de Direito da la Vara, que será substi- tuido pelo titular mais anti¡o da entrância, em exercicio na comarca,
+**Art. 82** -\* Grande, sera exercida pelo respectivo Juiz de Direito da la Vara, que será substituido pelo titular mais anti¡o da entrância, em exercicio na comarca,
 
 **Parágrafo único** - Além de outras atribuições que lhe forem conferidas por lei, compete ao Diretor do Fôro:
 
@@ -577,11 +577,11 @@ a) - deferir o compromisso e dar posse aos funcionários e auxiliares da adninis
 
 b) - nomear serventuario da Justiça em carater interino, até sessenta (60) dias, na falta de serventuario efetivo ou de substituto legal;
 
-c) - abrir, numerar, rubricar e encerrar os livros dos cartórios e serviços judiciários que não estejam subordinados, direta ou privativa- mente, a outro juiz, proceder à correição permanente nos mesmos cartórios e servi - ços e impôr penas disciplinares aos respectivos serventuários;
+c) - abrir, numerar, rubricar e encerrar os livros dos cartórios e serviços judiciários que não estejam subordinados, direta ou privativamente, a outro juiz, proceder à correição permanente nos mesmos cartórios e servi - ços e impôr penas disciplinares aos respectivos serventuários;
 
 d) - administrar o edificio do Forum e dispor sôbre a sua disciplina e funcionanento;
 
-e) - visar os livros dos comerciantes e sociedades co- merciais, nos têrnos da lei:
+e) - visar os livros dos comerciantes e sociedades comerciais, nos têrnos da lei:
 
 f) - atestar a existência e funcionamento de sociedades civis, para efeito de recebimento de subvenção, auxilio ou qualquer outro benefício ou vantagen do Poder Público;
 
@@ -595,19 +595,19 @@ g) - dispor sôbre a ordem dos trabalhos e a disciplina do Forum e desinar as va
 
 GOVÊRNO DA PARAIBA - 31 - exercício, compete: 1 - conceder fianças criminais; 2 - funcionar como preparador nos feitos criminais; 3 - executar as sentenças criminais e receber os recur gos delas interpostos; 4 - processar os feitos civeis até o despacho saneador, exclusive; 5 - processar os feitos de jurisdição administrativa; 6 - celebrar casamentos
 
-**Art. 86** - Não se incluem na sua competência; 1 - proferir sentenças; 2 - conceder ou denegar "habeas-corpus" e medidas limi- nares ou preventivas; 3 - arcuivar incuéritos policiais; 4 - decidir os incidentes suscitados nos processos de habilitação de casamento.
+**Art. 86** - Não se incluem na sua competência; 1 - proferir sentenças; 2 - conceder ou denegar "habeas-corpus" e medidas liminares ou preventivas; 3 - arcuivar incuéritos policiais; 4 - decidir os incidentes suscitados nos processos de habilitação de casamento.
 
-**Art. 87** - Compete, ainda, ao Suplente de Juiz, nas esfe ras judicial e administrativas; 1 - prover ao registro de infantes e expostos; 2 - arrecadar, provisoriamente, bens de ausentes de de- funtos ou varos, comunicando o ocorrido e as diligências realizadas ao jui z de di reito que substituir o titular da comarxa; 3 - praticar átos necessários a conservação de direitos, tais como depositos, arrecadações, protestos e interpelações; 4 - abrir, numerar, rubricar e encerrar, gratuitamente, os livros do juizo e dos cartórios, exceto os de notas e do registro público; 5 - exercer vigilância discinlinar sôbre os funcioná- rios da Justiça, conunicando ao juiz de direito que substituir o titular da comarca as irrerularidades cue encontrar;
+**Art. 87** - Compete, ainda, ao Suplente de Juiz, nas esfe ras judicial e administrativas; 1 - prover ao registro de infantes e expostos; 2 - arrecadar, provisoriamente, bens de ausentes de defuntos ou varos, comunicando o ocorrido e as diligências realizadas ao jui z de di reito que substituir o titular da comarxa; 3 - praticar átos necessários a conservação de direitos, tais como depositos, arrecadações, protestos e interpelações; 4 - abrir, numerar, rubricar e encerrar, gratuitamente, os livros do juizo e dos cartórios, exceto os de notas e do registro público; 5 - exercer vigilância discinlinar sôbre os funcionários da Justiça, conunicando ao juiz de direito que substituir o titular da comarca as irrerularidades cue encontrar;
 
 GOVERNO DA PARAÍBA - 32 - 6 - deferir compromissos às autoridades policiais; 7 - conhecer das reclamações das partes e encaminha - a quem de direito. 8 - deferir ou indeferir os pedidos de registro de peg soas naturais.
 
-**Art. 88** - O Suplente graduado em direito exercerá tô- das as funções do juiz substituto, exceto as privativas do juiz que tiver as raran tias de vitaliciedade, inamovibilidade e irredutivilidade de vencimentos.
+**Art. 88** - O Suplente graduado em direito exercerá tôdas as funções do juiz substituto, exceto as privativas do juiz que tiver as raran tias de vitaliciedade, inamovibilidade e irredutivilidade de vencimentos.
 
 #### CAPÍTULO VII DA JUSTIÇA MILITAR
 
-**Art. 89** - A Justiça Militar do Estado, instituída para o processo e julgamento dos delitos militares de oficiais e praças da Polícia Mili tar, e seus assemelhados, nos têrmos do artico 19, da lei federal n° 192, de 17 de janeiro de 1936, regulamentar-se-á pelo decreto-lei estadual. nº 447, de 29 de se- tembro de 1943, e leis subsecuentes.
+**Art. 89** - A Justiça Militar do Estado, instituída para o processo e julgamento dos delitos militares de oficiais e praças da Polícia Mili tar, e seus assemelhados, nos têrmos do artico 19, da lei federal n° 192, de 17 de janeiro de 1936, regulamentar-se-á pelo decreto-lei estadual. nº 447, de 29 de setembro de 1943, e leis subsecuentes.
 
-**Parágrafo único** - Os membros da Justiça Militar Audi- tor, Promotor e Advogado de Ofício - São equiparados en vencimentos, prerrogativas, direitos e vantagens, o primeiro aos Juizes de 3ª entrância e os dois últimos aos Promotores Públicos de iqual entrância.
+**Parágrafo único** - Os membros da Justiça Militar Auditor, Promotor e Advogado de Ofício - São equiparados en vencimentos, prerrogativas, direitos e vantagens, o primeiro aos Juizes de 3ª entrância e os dois últimos aos Promotores Públicos de iqual entrância.
 
 **Art. 90** - Nas suas faltas e impedimentos, os membros da Justiça Militar serão substituidos:
 
@@ -657,7 +657,7 @@ V - Os Advogados de Ofício.
 
 **Art. 94** - O Procurador Geral será nomeado pelo Chefe do Executivo, dentre brasileiros natos, graduados em direito, de notável. saber jurídico e ilibada reputação.
 
-**Art. 95** - Como auxiliares da Procuradoria Geral fun- cionarão dois (2) Promotores de 3ª entrância, com desempenho de funções e tare - fas que lhe fôrem atribuídas pelo Procurador Geral.
+**Art. 95** - Como auxiliares da Procuradoria Geral funcionarão dois (2) Promotores de 3ª entrância, com desempenho de funções e tare - fas que lhe fôrem atribuídas pelo Procurador Geral.
 
 **Art. 96** - São atribuições do Procurador Geral:
 
@@ -669,15 +669,15 @@ II - Designar, sempre que o interêsse da Justiça o exi gir, promotor para func
 
 III - Promover, ou funcionar nos respectivos procedimen tos, a decretação da perda de caro ou a demissão; a verificação da incapacidade física, mental ou moral; e a remoção e aposentadoria compulsória, de matistrado , membro do Ministério Público, advogado de ofício e serventuário público, nas hipó teses estabelecidas na lei;
 
-IV - Representar ao Presidente do Tribunal de Justiça ou ao Conselho Superior de Justiça, conforne o caso, sôbre prevaricações, omis - sões, negligências, erros, abusos ou praxes, contrárias à lei ou ao interesse pú- blico, de funcionários da Secretaria do Tribunal e dos serventuários da Justiça ;
+IV - Representar ao Presidente do Tribunal de Justiça ou ao Conselho Superior de Justiça, conforne o caso, sôbre prevaricações, omis - sões, negligências, erros, abusos ou praxes, contrárias à lei ou ao interesse público, de funcionários da Secretaria do Tribunal e dos serventuários da Justiça ;
 
 V - Assistir is sessões do Tribunal de Justiça e de suas Câmaras Cíveis e do Conselho Superior de Justiça, podendo intervir nas discussões, para sustentar, desenvolver ou modificar o seu parecer, após o relatório do fei - to ou a defesa da parte;
 
-VI - Requerer convocação de sessão extraordinária ou prorrogação da hora regimental e pedir preferência, para o julgamento dos proces- sos que não possam sofrer demora;
+VI - Requerer convocação de sessão extraordinária ou prorrogação da hora regimental e pedir preferência, para o julgamento dos processos que não possam sofrer demora;
 
-VII - Pronover, nos casos de competência originária do Tribunal de Justiça, a ação penal, e, quanto à ação privada, aditar a queixa, re- pudiá-la ou oferecer denúncia substitutiva, intervindo em todos os têrmos do pro- cesso;
+VII - Pronover, nos casos de competência originária do Tribunal de Justiça, a ação penal, e, quanto à ação privada, aditar a queixa, re- pudiá-la ou oferecer denúncia substitutiva, intervindo em todos os têrmos do processo;
 
-VIII - Funcionar nos recursos e feitos criminais da com- petência do Tribunal Pleno ou do Conselho Superior de Justiça, que não sejam das atribuições do Sub-Procurador;
+VIII - Funcionar nos recursos e feitos criminais da competência do Tribunal Pleno ou do Conselho Superior de Justiça, que não sejam das atribuições do Sub-Procurador;
 
 IX - Requerer "habeas-corpus", nos casos de competên - cia originária do Tribunal de Justiça ou de suas Câmaras, sempre que o exigirem os interêsses da Justiça;
 
@@ -689,7 +689,7 @@ XI - Providenciar, nos casos em que houver interês s e do Ministério Público,
 
 XII - Oficiar nas reclamações sôbre antiguidade dos ma gistrados e organizar a lista de antiguidade dos promotores públicos;
 
-XIII - Oficiar nas suspeições opostas a juizes e desem- bargadores;
+XIII - Oficiar nas suspeições opostas a juizes e desembargadores;
 
 XIV - Suscitar conflitos de jurisdição ou de atribui - ção;
 
@@ -709,7 +709,7 @@ XXI - Designar os substitutos dos promotores auxiliares da Procuradoria Geral, e
 
 XXII - Promover a execução das decisões do Consêlho Supe rior do Ministério Público;
 
-XXIII - Designar os promotores que devam servir junto as respectivas zonas eleitorais, nas comarcas da Capital e de Campina Grande, nos ca- sos previstos na lei eleitoral;
+XXIII - Designar os promotores que devam servir junto as respectivas zonas eleitorais, nas comarcas da Capital e de Campina Grande, nos casos previstos na lei eleitoral;
 
 XXIV - Exercer qualquer outra função, mesmo não especificada em lei, mas inerente ao Ministério Público ou que decorra implicitamente das atribuições acima referidas. CAPITULO III DO SUB PROCURADCE GERAL E SUAS ATRIBUIÇÕES
 
@@ -723,13 +723,13 @@ II - Oficiar perante o Tribunal Plêno, nas revisões cri minais pedidos de desa
 
 III - Assistir às sessões do Tribunal de Justiça e da Câ mara Criminal, podendo intervir na discussão dos feitos em que funcionar, para sug tentar, desenvolver ou modificar o seu parecer;
 
-IV - Representar ao Procurador Geral, por escrito ou ver balmente, sôbre irreqularidades ou falhas observadas, propondo medidas convenien- tes ao aperfeiçoamento do serviço do linistério Público;
+IV - Representar ao Procurador Geral, por escrito ou ver balmente, sôbre irreqularidades ou falhas observadas, propondo medidas convenientes ao aperfeiçoamento do serviço do linistério Público;
 
-V - Desempenhar ás funções e tarefas que lhe forem de- legadas pelo Procurador Ceral, inclusive a de representá-lo junto ao Tribunal de Justiça e qualquer de suas Câmaras;
+V - Desempenhar ás funções e tarefas que lhe forem delegadas pelo Procurador Ceral, inclusive a de representá-lo junto ao Tribunal de Justiça e qualquer de suas Câmaras;
 
 - 37 -
 
-VI - Exercer qualquer outra função que lhe for expres- samente conferida em lei ou que decorra implicitamente das atribuições acima.
+VI - Exercer qualquer outra função que lhe for expressamente conferida em lei ou que decorra implicitamente das atribuições acima.
 
 #### CAPÍTULO IV DOS PROMOTORES PÚBLICOS SECÇÃO I DA CLASSIFICAÇÃO E DA INVESTIDURA
 
@@ -739,7 +739,7 @@ VI - Exercer qualquer outra função que lhe for expres- samente conferida em le
 
 **Art.101** - Os Promotores Públicos serão nomeados pe 1 o Chefe do Executivo entre os bachareis em direito, mediante o concurso de títulose provas.
 
-Art. 10? - Verificada a vaza, o Procurador Geral fará publicar no órgão oficial, para conhecimento dos interessados editais de inscri- ção no concurso, pelo prazo de vinte (20) dias. O pedido de inscrição, que deve- rá ser dirizido ao Procurador Geral, será instruido com a prova dos seguintes re quisitos:
+Art. 10? - Verificada a vaza, o Procurador Geral fará publicar no órgão oficial, para conhecimento dos interessados editais de inscrição no concurso, pelo prazo de vinte (20) dias. O pedido de inscrição, que deverá ser dirizido ao Procurador Geral, será instruido com a prova dos seguintes re quisitos:
 
 a) ser brasileiro nato;
 
@@ -769,7 +769,7 @@ a) Organização Judiciária.
 
 **Art. 106** - Realizado o concurso, e julgadas as provas pelo Consêlho Superior do Ministério Público, o Procurador Geral remeterá ao Chefe do Executivo a relação dos classificados, pela ordem de notas obtidas e em lista tríplice para cada vaga, sempre que possível para efeito de nomeação.
 
-**Art. 107** - Os Promotores Públicos só poderão ser remo- vidos nos seguintes casos:
+**Art. 107** - Os Promotores Públicos só poderão ser removidos nos seguintes casos:
 
 a) a pedido;
 
@@ -777,7 +777,7 @@ b) em virtude de permuta;
 
 c) por motivo de interêsse publico, mediante proposta do Consêlho Superior do Ministério Publico, que açirá de ofício ou provocado.
 
-**Art. 108** - Os promotores serão promovidos por mereci - mento e antiquidado, altornadamente. Quando se tratar de promoção por merecimen- to, o Consêlo Superior do Ministério Público enviará ao Chefe do Executivo lista triplice, na qual não se incluirá Promotor que contar menos de dois (2) anos de exercicio efetivo nas suas funções. A antiguidade será apurada na entrância.
+**Art. 108** - Os promotores serão promovidos por mereci - mento e antiquidado, altornadamente. Quando se tratar de promoção por merecimento, o Consêlo Superior do Ministério Público enviará ao Chefe do Executivo lista triplice, na qual não se incluirá Promotor que contar menos de dois (2) anos de exercicio efetivo nas suas funções. A antiguidade será apurada na entrância.
 
 **Parágrafo único** - Recebida a lista tríplice, o Governa dor do Estado terá dez (10) dias úteis para a lavratura, do ato. Esgotado ésse prazo, considerar-se-á noneado o primeiro da lista.
 
@@ -785,11 +785,11 @@ c) por motivo de interêsse publico, mediante proposta do Consêlho Superior do 
 
 - 39 -
 
-**Art. 110** - É lícito ao representante do Ministério Pú- blico o exercício da advocacia, exceto na comarca onde êle está lotado ou exerce a sua função, respeitadas as proibições legais.
+**Art. 110** - É lícito ao representante do Ministério Público o exercício da advocacia, exceto na comarca onde êle está lotado ou exerce a sua função, respeitadas as proibições legais.
 
 **Parágrafo único** - "O promotor, nesmo estando afastado de suas funções, não poderá, na Comarca para a qual foi nomeado, funcionar como defensor em processos criminais".
 
-**Art. 111** - É permitido aos promotores desempenhar ou- tros carros públicos, modiante designação ou autorização do Chefe do Govêrno, ou por eleição, sen prejuizo das vantagens inerentes à função efetiva, inclusiva pro- moção e contagem de tempo, vara efeito de antiquidade na classe e aposentadoria.
+**Art. 111** - É permitido aos promotores desempenhar outros carros públicos, modiante designação ou autorização do Chefe do Govêrno, ou por eleição, sen prejuizo das vantagens inerentes à função efetiva, inclusiva promoção e contagem de tempo, vara efeito de antiquidade na classe e aposentadoria.
 
 **Parágrafo único** - Nessa situação, perderá o promotor os vencimentos do carro efetivo, salvo opção se a nova função exercida for remune rada pelo Tesouro do Estado. SECÇAO II DAS ATRIBUIÇÕES DOS PROMOTORES PÚBLICOS
 
@@ -797,7 +797,7 @@ c) por motivo de interêsse publico, mediante proposta do Consêlho Superior do 
 
 II - Aditar queixa, repudiá-la ou oferecer denúncia subg titutiva, oficiando em todos os têrmos dos processos por crime de ação privada ou em que esta fôr admitida;
 
-III - Requerer ao Juiz expedição de portaria para ins - tauração de processo de contravenção e promover o de aplicação de medida de segu- rança, acompanhando-o en todos os têrmos;
+III - Requerer ao Juiz expedição de portaria para ins - tauração de processo de contravenção e promover o de aplicação de medida de segurança, acompanhando-o en todos os têrmos;
 
 IV - Assistir ao sorteio e à revisão da lista dos jura dos;
 
@@ -813,41 +813,41 @@ VIII - Requerer a extinção da punibilidade e aplicação de lei mais benígna 
 
 IX - Promover a restauração de autos extraviados ou destruidos, quando houver interêsse do Ministério Público;
 
-X - Interpor e arrazoar os recursos legais, nos ca- sos em que lhes caiba intervir;
+X - Interpor e arrazoar os recursos legais, nos casos em que lhes caiba intervir;
 
-XI - Requisitar das autoridades e repartições publi- cas documentos, certidões ou informações indispensáveis ao desempenho de suas funções;
+XI - Requisitar das autoridades e repartições publicas documentos, certidões ou informações indispensáveis ao desempenho de suas funções;
 
 XII - Fiscalizar a escrituração do registro público e dos demais oficios de justiça;
 
 XIII - Suscitar conflitos de jurisdição e atribuição;
 
-XIV- Visitar todos os meses os estabelecimentos refe- ridos no art. 6l desta lei, informando ao Juiz competente, bem como ao Consêlho Superior de Justiço, sôbre as irregularidades encontradas, e promovendo a respon sabilidade penal dos cue foren encontrados em culpa;
+XIV- Visitar todos os meses os estabelecimentos referidos no art. 6l desta lei, informando ao Juiz competente, bem como ao Consêlho Superior de Justiço, sôbre as irregularidades encontradas, e promovendo a respon sabilidade penal dos cue foren encontrados em culpa;
 
 XV - Promover a ação de nulidade de casamento nor têr mos da lei;
 
-XVI - Cumprir as instruções do Procurador Geral do Es- tado e desempenhar as funções que o mesmo lhes delegar, bem como substituir o Sub-Procurador Geral, na forna da lei;
+XVI - Cumprir as instruções do Procurador Geral do Estado e desempenhar as funções que o mesmo lhes delegar, bem como substituir o Sub-Procurador Geral, na forna da lei;
 
-XVII - Prestar assistência judiciária a empregados pe- rante a Justiça do frabalho, salvo nas comarcas sujeitas a jurisdição de Junta
+XVII - Prestar assistência judiciária a empregados perante a Justiça do frabalho, salvo nas comarcas sujeitas a jurisdição de Junta
 
 - 41 - de Conciliação e Julgamento.
 
-XVIII - Exercer as atribuições de representante judicial da União e do Estado, exceto onde houver representante específico dessas entida- des;
+XVIII - Exercer as atribuições de representante judicial da União e do Estado, exceto onde houver representante específico dessas entidades;
 
-XIX - Apresentar ao Procurador Geral, até o fim de ja- neiro, relatório anual circunstanciado dos trabalhos da Promotoria durante o ano anterior, mencionando as dificuldades encontradas e sugerindo as medidas conve - nientes para sana-las;
+XIX - Apresentar ao Procurador Geral, até o fim de janeiro, relatório anual circunstanciado dos trabalhos da Promotoria durante o ano anterior, mencionando as dificuldades encontradas e sugerindo as medidas conve - nientes para sana-las;
 
 XX - Remeter ao Procurador Rezional da República, até 3l de janeiro de cadaano, relatório de suas atividades como representante da União;
 
 XXI - Exercer as funções que lhes são cometidas pela le gislação eleitoral;
 
-XXII - Exercer qualquer outra função que lhes fôr confe- rida en lei ou que resulte implicitamente das atribuições acima.
+XXII - Exercer qualquer outra função que lhes fôr conferida en lei ou que resulte implicitamente das atribuições acima.
 
-**Art. 113** - Em cada comarca, o Promotor exercerá cumu- lativamente, as funções de curador geral da incapazes, menores abandonados e in- fratores, família, provedoria, resíduos, fundações, acidentes do trabalho e mas- sas falidas, oficiando, en geral, em todos os casos em que a lei obriga a inter- venção do Ministério Público. III SECÇÃO DAS ATRIBUIÇÕES DOS PROMOTORES DA CAPITAL E CAMPINA GRANDE
+**Art. 113** - Em cada comarca, o Promotor exercerá cumulativamente, as funções de curador geral da incapazes, menores abandonados e infratores, família, provedoria, resíduos, fundações, acidentes do trabalho e massas falidas, oficiando, en geral, em todos os casos em que a lei obriga a intervenção do Ministério Público. III SECÇÃO DAS ATRIBUIÇÕES DOS PROMOTORES DA CAPITAL E CAMPINA GRANDE
 
 **Art. 114** - Na Comarca da Capital compete:
 
 I - Ao 1º Pronotor, funcionar como Curador de Massas Falidas e nos feitos distribuidos aos Juizes das 3ª, 4ª e 5ª Varas, quando se fizer obrigatória a intervenção de representante do Ministério Público, nos têrmos da le-islação processual en vigôr;
 
-II - Ao 2ª Promotor, funcionar como Curador de Aciden- tes do Trabalho e de l'amilia e representar o Hinistério Público nos feitos atri- buidos aos Juizes das lª e 29, na forma da lei processual;
+II - Ao 2ª Promotor, funcionar como Curador de Acidentes do Trabalho e de l'amilia e representar o Hinistério Público nos feitos atribuidos aos Juizes das lª e 29, na forma da lei processual;
 
 III - Ao 38 Promotor, funcionar como Curador da Provedo ria, Resíduos e Fundações, de O'rfãos, Ausentes e Interditos, e de Menores aban-
 
@@ -861,13 +861,13 @@ I - Ao 18 Promotor, servir cono Curador de Acidente s do Trabalho e das Massas F
 
 II - Ao 28 Promotor, servir cono Curador de Família e representar o Ministério Público junto às 2ª e 3ª Varas, de acórdo com a lei pro cessual;
 
-III - Ao 3º Promotor, funcionar como Curador da Provedo ria, Resíduos e Fundações, de O'rfãos, Ausentes e Interditos, e de Menores Aban- donados e Infratores, e nos denais feitos privativos do Juiz da 4ª Vara;
+III - Ao 3º Promotor, funcionar como Curador da Provedo ria, Resíduos e Fundações, de O'rfãos, Ausentes e Interditos, e de Menores Abandonados e Infratores, e nos denais feitos privativos do Juiz da 4ª Vara;
 
 IV - Aos 49, 5ª e 6ª Promotores, funcionar nos atos e feitos atribuidos aos Juizes das 5ª, 6ª e 7ª Varas, respectivamente.
 
 **Art. 116** - Os Promotores da Capital e Campina Grande exercerão tôdas as atribuições conferidas nesta lei aos Promotores Públicos e Cu radores em geral, que lhe possam ser cabiveis em decorrência de suas funções.
 
-**Art. 117** - Aos Promotores Substitutos da Capital e Campina Grande compete atender à substituição dos titulares da respectiva comar- ca e das comarcas vizinhas, mediante designação do Procurador Geral.
+**Art. 117** - Aos Promotores Substitutos da Capital e Campina Grande compete atender à substituição dos titulares da respectiva comarca e das comarcas vizinhas, mediante designação do Procurador Geral.
 
 **Parágrafo único** - Os Promotores da Capital e de Campi na Grande se substituem reciprocamente, segundo a orden numérica das Pronotorias, quando ocorrer impedimento, suspeição, proibição ou afastamento eventual de qual quer dêles ou falta do Promotor Substituto. SECÇÃO IV DO ADJUNTO DE PROMOTOR
 
@@ -875,13 +875,13 @@ IV - Aos 49, 5ª e 6ª Promotores, funcionar nos atos e feitos atribuidos aos Ju
 
 - 43 -
 
-**§ 10** - O adjunto exercerá as mesmas atribuições do Pro motor, menos representar a União, oferecer libelo, funcionar em juri, promover e funcionar nas ações de nulidade de casamento, funcionar nos pedidos de venda ou oneração de bens de incapazes e exercer as Curadorias, Resíduos, Fundações e Has- sas Falidas. $ 20 - Nos casos que excederam das atribuições dos ad- juntos, funcionará o Promotor de comarca próxina, de acôrdo con a orden de substi tuição organizada pelo Tribunal de Justiça,
+**§ 10** - O adjunto exercerá as mesmas atribuições do Pro motor, menos representar a União, oferecer libelo, funcionar em juri, promover e funcionar nas ações de nulidade de casamento, funcionar nos pedidos de venda ou oneração de bens de incapazes e exercer as Curadorias, Resíduos, Fundações e Has- sas Falidas. $ 20 - Nos casos que excederam das atribuições dos adjuntos, funcionará o Promotor de comarca próxina, de acôrdo con a orden de substi tuição organizada pelo Tribunal de Justiça,
 
 **Art. 119** - Quando titulados em Direito, ou acadêmicos dos 4º e 58 anos, os adjuntos desempenharão tôdas as funções do Promotor,menos a de representante da União.
 
 #### CAPÍTULO V DOS CURADORES GERAIS Y SUAS ATRIBUIÇÕES
 
-**Art. 120** - Os Curadores Gerais terão as seguintes de- signações: Curadores de Menores Abandonados e Infratores; Curador de O'rfãos, Me nores e Interditos Curador de Provedoria, Resíduos e Fundações; Curador de Aciden tes de Trabalho; Curador das Hassas Falidas e Curador de Família.
+**Art. 120** - Os Curadores Gerais terão as seguintes designações: Curadores de Menores Abandonados e Infratores; Curador de O'rfãos, Me nores e Interditos Curador de Provedoria, Resíduos e Fundações; Curador de Aciden tes de Trabalho; Curador das Hassas Falidas e Curador de Família.
 
 **Art. 121** - Incumbe aos Curadores de Menores Abandona - dos e Infratores:
 
@@ -889,11 +889,11 @@ I - Funcionar, na forna da lei processual, en todos os têrmos dos inventarios a
 
 II - Requerer ao juizo competente a remessa de peças ne cessárias à promoção de tutela e nomeação de tutor, quando fôr o caso;
 
-III - Defender, como seu advogado, os direitos dos inca- pazes, nos casos de revelia ou de defêsa insuficiente por parte dos respectivos re presentantes legais.
+III - Defender, como seu advogado, os direitos dos incapazes, nos casos de revelia ou de defêsa insuficiente por parte dos respectivos re presentantes legais.
 
-IV - Recorrer, quando fôr o caso, das sentenças ou de- cisões proferidas nos processos em que funciona e promover a execução;
+IV - Recorrer, quando fôr o caso, das sentenças ou decisões proferidas nos processos em que funciona e promover a execução;
 
-V - Pronover, em benefício dos incapazes, as medidas e providências cuja iniciativa competir ao Ministério Público, principalmente a no- meação e remoção de tutores e curadores e a inscrição de hipoteca legal;
+V - Pronover, em benefício dos incapazes, as medidas e providências cuja iniciativa competir ao Ministério Público, principalmente a nomeação e remoção de tutores e curadores e a inscrição de hipoteca legal;
 
 - 44 -
 
@@ -901,25 +901,25 @@ VI - Promover a prestação de contas dos tutores e cura dores, e dos inventaria
 
 VII - Inspecionar, seis (6) vêzes por ano, no mínimo, os hospitais de doenças nervosas e mentais, orfanatos e estabelecimentos congêneres, públicos ou particulares requerendo o que fôr de direito a bens dos incapazes nê le recolhidos;
 
-VIII - Fiscalizar os cartórios em que transitam feitos de interêsse de incapaz, observando o servico e tomando as providências que jul- gar necessárias ao seu bom andamento.
+VIII - Fiscalizar os cartórios em que transitam feitos de interêsse de incapaz, observando o servico e tomando as providências que julgar necessárias ao seu bom andamento.
 
-**Art. 123** - Incumbe aos Curadores de Ausentes cumprir e promover o cumprimento do disposto na legislação civil no interêsse dos ausen- tes, especialmente:
+**Art. 123** - Incumbe aos Curadores de Ausentes cumprir e promover o cumprimento do disposto na legislação civil no interêsse dos ausentes, especialmente:
 
 I - Funcionar en todas as causas que, se moverem con - tra ausentes, ou em que fôrem êstes interessado, ou quando se houver de nomear curador à lide;
 
 II - Requerer a arrecadação de bens de ausentes, assig tindo pessoalmente as diligências;
 
-III - Requerer a abertura da sucessão provisória ou de- finitiva do ausente e promover o respectivo processo até final;
+III - Requerer a abertura da sucessão provisória ou definitiva do ausente e promover o respectivo processo até final;
 
-IV - Funcionar em todos os têrmos de inventário ou ar- rolamento dos bens de ausente, e das habilitações de herdeiros e justificação e s de dívidas que nêles se fizerem;
+IV - Funcionar em todos os têrmos de inventário ou arrolamento dos bens de ausente, e das habilitações de herdeiros e justificação e s de dívidas que nêles se fizerem;
 
 V - Promover a cobrança das dívidas ativas do ausente e interromper-lhes a prescrição;
 
-VI - Representar a herança do ausente em juizo, defen- dendo-a nas causas contra ela movidas, ou, mediante autorização do Juiz, propor as que se tornarem necessarias;
+VI - Representar a herança do ausente em juizo, defendendo-a nas causas contra ela movidas, ou, mediante autorização do Juiz, propor as que se tornarem necessarias;
 
-VII - entregar aos depositarios judiciais os bens arre- cadados e tê-los sob sua vizilância;
+VII - entregar aos depositarios judiciais os bens arrecadados e tê-los sob sua vizilância;
 
-VIII - promover, mediante autorização do Juiz, a venda em hasta pública dos bens de fácil deterioração ou de quarda ou conservação dis- pendiosa ou arriscada, bem como a venda e o arrendamento dos bens imóveis do au-
+VIII - promover, mediante autorização do Juiz, a venda em hasta pública dos bens de fácil deterioração ou de quarda ou conservação dispendiosa ou arriscada, bem como a venda e o arrendamento dos bens imóveis do au-
 
 - 45 - sente, nos casos legais;
 
@@ -929,7 +929,7 @@ X - Promover o recolhimento ao Banco do Brasil ou à Caixa Econômica, de dinhei
 
 XI - Prestar contas em juizo da administração dos valô res recebidos, e apresentar, em anéxo ao seu relatório anual, relação dos valôres arrecadados e respectiva aplicação, sob pena de sor considerado em falta grave;
 
-XII - Representar os presos e os que, citados por edi- tal, ou com hora serta, não comparecerem en juizo cívil, inclusive nos executi - vos fiscais.
+XII - Representar os presos e os que, citados por edital, ou com hora serta, não comparecerem en juizo cívil, inclusive nos executi - vos fiscais.
 
 **Art. 124** - Aos Curadores da Provedoria, Resíduos e Fundações incumbe:
 
@@ -937,7 +937,7 @@ I - Funcionar nos processos de sub-rogação de bens inalienáveis, nos de extin
 
 II - Promover a exibição e o registro dos testamentos em juizo e a intimação do testamenteiro para dar-lhe cumprimeito:
 
-III - Opinar sôbre a interpretação de verba testamentá- ria e promover as medidas necessárias à execução dos testanentos e à conservação dos bens do testador;
+III - Opinar sôbre a interpretação de verba testamentária e promover as medidas necessárias à execução dos testanentos e à conservação dos bens do testador;
 
 IV - Funcionar nas ações de nulidade ou anulação de testamento e demais feitos contenciosos que interessem à sua execução:
 
@@ -1009,7 +1009,7 @@ VIII - 'ropor a remoção e a aposentadoria compulsória, a de- crotação de po
 
 IX - Deliberar, de modo geral, sôbre os assuntos diretamen te ligados à carreira do ¡inistério Público. TITULO III DA REPRESEITAÇÃO JUDFCIAL, DO ESTADO E DE SUAS AUTARQUIAS CAPITULO I DO PROCURADOR E DO SUB-PROCURADOR FISCAL
 
-**Art. 136** - 0 Procurador Fiscal é o representante judicia I do Estado em todas as questões rue envolvem bens, serviços ou interesses da Fazen- da Estadual. irt. 137 - O Procurador Fiscal será nomeado pelo Chefe do covêrno entre os bachareis en direito que reunam os requisitos exigidos para o pre enchinento do car o de Procurador Geral do Estado.
+**Art. 136** - 0 Procurador Fiscal é o representante judicia I do Estado em todas as questões rue envolvem bens, serviços ou interesses da Fazenda Estadual. irt. 137 - O Procurador Fiscal será nomeado pelo Chefe do covêrno entre os bachareis en direito que reunam os requisitos exigidos para o pre enchinento do car o de Procurador Geral do Estado.
 
 **Art. 138** - Cumpre ao Procurador Fiscal advorar o Estado, ou a sua fazenda, em qualquer instância, e exercer suas funções fiscalizadoras de or-ãos da Secretaria das Finanças, con atribuições, direitos e vantagens definidas nas leis, decretos e re ulamentos fiscais e fazendários, no que se referem à Procu radoria Fiscal e seus Procuradores. Parávraño único - Incumbe ainda ac Procurador Fiscal;
 
@@ -1025,7 +1025,7 @@ IV - Requisitar das autoridades, repartições, arquivos e cartórios os decunen
 
 V - Representer ao orgão disciplinar competente contra as faltas, irre ularidades ou abusos cometidos por juiz e gerventuário da Justi ça;
 
-VI - Designar os feitos ou processos em que devam fun - cionar os Sub-Procuradores Fiscais, o Procurador do Domínio do. Estado e os Pro- curadores de Secretaria.
+VI - Designar os feitos ou processos em que devam fun - cionar os Sub-Procuradores Fiscais, o Procurador do Domínio do. Estado e os Procuradores de Secretaria.
 
 **Art. 139** - Os Sub-Procuradores Fiscais serão nomeados pelo Governador do Estado entre bachareis em direito de notória competência e reputação ilibada, e terão os vencimentos, direitos, garantias e vantagens que por hei Thes forem asse urados.
 
@@ -1033,19 +1033,19 @@ VI - Designar os feitos ou processos em que devam fun - cionar os Sub-Procurador
 
 I - Oficiar nas causas em que o Estado fôr autor ou réu, por indicação do Procurador Fiscal ou na ausência dêste;
 
-II - Puncionor em qualcuer processo ou instância adminis trativa com as atribições que lhe forem conferidas por lei ou regulamento fa- zendário;
+II - Puncionor em qualcuer processo ou instância adminis trativa com as atribições que lhe forem conferidas por lei ou regulamento fazendário;
 
 III - Substituir o Procurador Fiscal nas suas faltas e in
 
 GOVERNO DA PARAÍBA - 52 -
 
-**Art. 141** - Compete aos Pronotores Públicos, na quali- dade de Adjunto do Procurador Fiscal, nas conarcas do interior, excetuada a de Campina Crende, promover a cobrança da divida ativa do Estado e funcionar nos processca e agões en rua o Estado fôr interessado. CAPITULO II DE PROCURADOR DE DOMÉITC E DOS PROCURADORES DE SCORTAVA E DAS AUTAR UIAS Art. I? - Alén das atribuições cue lhe são específi- cas, compete ao Procurador do Domínio do Estado:
+**Art. 141** - Compete aos Pronotores Públicos, na qualidade de Adjunto do Procurador Fiscal, nas conarcas do interior, excetuada a de Campina Crende, promover a cobrança da divida ativa do Estado e funcionar nos processca e agões en rua o Estado fôr interessado. CAPITULO II DE PROCURADOR DE DOMÉITC E DOS PROCURADORES DE SCORTAVA E DAS AUTAR UIAS Art. I? - Alén das atribuições cue lhe são específicas, compete ao Procurador do Domínio do Estado:
 
 I - Substituir o Procurador Fiscal, na ausência dos Sub-Procuradores;
 
 II - Funcionar nos processos cue envolvam interê s a e s de ordem patrinonial do istado, en qualquer instância, mediante desienação do Procurador viscal e con os poderes a êste conferidos. Pararafo unico - O carro de Procurador do Domínio do Estado inclui-se entro os isolados de provimento efetivo com os direitos e pa rantias de membro do Ministério Publico.
 
-Art. 1/3 - Os Procuradores de Secretaria de Estado e de autarquias nozarão dos meshos direitos, vantarens e garantias atribuid a s aos membros do Ministério Pubico, e serso nomeados pelo Chefe do Govêrno den tre os bacharcis em Direito, cue reunan os re uisitos exigidos para o preen - chinento do cargo de Procurador 'iscal. § le - Além de suas atribuições especificas, compet e ao Procurador de Secreté ador Fiscal os elementos neces- sários à defesa dos interesses do Estado no setor en que servir e representar judicialnente o Estado, ruando para êsse fim designado por aquela autoridade.
+Art. 1/3 - Os Procuradores de Secretaria de Estado e de autarquias nozarão dos meshos direitos, vantarens e garantias atribuid a s aos membros do Ministério Pubico, e serso nomeados pelo Chefe do Govêrno den tre os bacharcis em Direito, cue reunan os re uisitos exigidos para o preen - chinento do cargo de Procurador 'iscal. § le - Além de suas atribuições especificas, compet e ao Procurador de Secreté ador Fiscal os elementos necessários à defesa dos interesses do Estado no setor en que servir e representar judicialnente o Estado, ruando para êsse fim designado por aquela autoridade.
 
 **§ 2º** - Os Procuradores de Secretarias se substituem
 
@@ -1081,7 +1081,7 @@ II - O Secretário e denais servidores da Diretoria do Foro, da Capital e de Cam
 
 GOVÈRNO DA PARAÍBA - 54 -
 
-**Parágrafo único** - Nas comarcas de menos de trinta e cinco mil habitantes haverá um só cartório. Nas comarcas de mais de um cartó- rio, os feitos serão distribuidos entre os mesmos, respeitados os dispositivos deste lei. Picam mantidas as privatividades existentos dos atuais cartórios , salvo os cue tiverem os seus ofícios divididos. ¡rt. 16 - Haverá, ainda, em cada série de conarca:
+**Parágrafo único** - Nas comarcas de menos de trinta e cinco mil habitantes haverá um só cartório. Nas comarcas de mais de um cartório, os feitos serão distribuidos entre os mesmos, respeitados os dispositivos deste lei. Picam mantidas as privatividades existentos dos atuais cartórios , salvo os cue tiverem os seus ofícios divididos. ¡rt. 16 - Haverá, ainda, em cada série de conarca:
 
 I - Um cartório do reristro civil das pessoas naturais (nascimentos, casamentos, óbitos, enencipação, interdições, ausências e opções de nacionalidade), exceto em Campina Grande, onde haverá dois, e na Capital on de haverá un cartório do registro civil das pessoas naturais e quatro cartó - rios de registro de nascimentos e óbitos, na forma da organização atual;
 
@@ -1125,7 +1125,7 @@ II - CARTÓRIO DO 22 OFÍCIO, cujo titular sera o 20 Tabelião, Oficial do Regis
 
 III - CarATO DO 32 OFÍCIO, cujo titular será o 30 Tabelião e Escrivão do 39 Ofício Cível, mivativo dos feitos da Fazenda Federal e suas autarcias e dos denais procersos da jurisdição da le Vara;
 
-IV - CARTÓRIO DE 49 OFÍCIO, cujo titular será o 4º Tabelião e Escrivão do 4ª Ofício (ível, funcionando exclusivanente nos feitos distribui- dos ao Juizo da 5ª Vara;
+IV - CARTÓRIO DE 49 OFÍCIO, cujo titular será o 4º Tabelião e Escrivão do 4ª Ofício (ível, funcionando exclusivanente nos feitos distribuidos ao Juizo da 5ª Vara;
 
 V - CARTÓRIO DO 5ª OFÍCIO, cujo titular será o 52 Pabelião e Escrivão do 5e Ofício Civol, privativo dos Feitos dus Vazendas do Estado e dos municínios da conarca da Gapital, e suas autarcuias, e dos demais feitos de Juizo da ?n Vara, que não forem de atribuições dos Oficiais do Registro Público
 
@@ -1141,7 +1141,7 @@ GOVÊRNO DA PARAIBA - 56 -
 
 II - CARTÓRIO DO 22 OFÍCIO, cujo titular será o 22 Tabe- nião e Escrivão do le ofício vível, funcionando exclusivamente nos feitos dis tribuidos no Juizo da li Vara, inciusive como Escrivão da Fazenda hunicipal. e suas autarquias;
 
-III - CARTÓRIO DO 32 OFÍCIO, cujo titular será o 3ª Tabe- lião e Escrivão do Ofício Cível, funcionando exclusivanente nos feitos distri buidos ao Juizo da 2E Vara, inc usive como escrivão da Fazenda Federal e suas autormadas;
+III - CARTÓRIO DO 32 OFÍCIO, cujo titular será o 3ª Tabelião e Escrivão do Ofício Cível, funcionando exclusivanente nos feitos distri buidos ao Juizo da 2E Vara, inc usive como escrivão da Fazenda Federal e suas autormadas;
 
 IV - CAríaro DO 49 OFÍCTO, cujo títular será o 49 Tabe lião e Escrivão do Juri, execuções criminais "habeas-corpus" e demis feitos da competência do Juizo da 5: Vara;
 
@@ -1169,9 +1169,9 @@ I - Un Porteiro dos Auditórios e um Contínuo, Auxiliar de Portaria;
 
 II - Três Serventes;
 
-III - Dezesseis oficiais de justiça, sendo seis para as va- ras cíveis, seis para as varas crininais, dois para a vara de menores e dois suba titutos;
+III - Dezesseis oficiais de justiça, sendo seis para as varas cíveis, seis para as varas crininais, dois para a vara de menores e dois suba titutos;
 
-IV - Un distribaidor, acunulando as funções de contador e partidór; um avalindor da Fazenda Istadual; un depositario judicial; e dois ofi- ciais do re istro civil das prosoas natareia, tudo de acôrdo com a organização atual. CAPTTULO III DAS ATRIBUIÇÕES DOS SENTE TUÁRIOS DA JUSTIÇA 3E0ÇAO I DOS ESCRIVAES
+IV - Un distribaidor, acunulando as funções de contador e partidór; um avalindor da Fazenda Istadual; un depositario judicial; e dois oficiais do re istro civil das prosoas natareia, tudo de acôrdo com a organização atual. CAPTTULO III DAS ATRIBUIÇÕES DOS SENTE TUÁRIOS DA JUSTIÇA 3E0ÇAO I DOS ESCRIVAES
 
 **Art. 157** - Aos escrivães em geral, além das atribuições e deveres que lhes são impostos pela legislação processual, compete: -procuração "apud-acta" e lavrar caução "de ra- toồẠỊị:
 
@@ -1199,7 +1199,7 @@ X - Propor a nomeação de escreventes;
 
 XI - Recietrar as sentenças;
 
-XII - Apresentar, ao Consêlho Superior de Justiça, em janei- ro de cada ano, una relação en dupticata das causas en andamento, com as razoes de paralização de processo e indicando o autos retidos em poder do juiz partes , serventuários ou auxiliares da Justica; irt. 158 - Salvo às partes cue houverem funcionado nores - pectivo processo, o Escrivão não poderá nem despacho do Juiz, fornecer certidão dos semintes feitos;
+XII - Apresentar, ao Consêlho Superior de Justiça, em janeiro de cada ano, una relação en dupticata das causas en andamento, com as razoes de paralização de processo e indicando o autos retidos em poder do juiz partes , serventuários ou auxiliares da Justica; irt. 158 - Salvo às partes cue houverem funcionado nores - pectivo processo, o Escrivão não poderá nem despacho do Juiz, fornecer certidão dos semintes feitos;
 
 I - suprinento de permissão para casumentos;
 
@@ -1209,7 +1209,7 @@ III - Interdição por prodigalidade ou demência antes de pu - blicada a senten
 
 IV - Processos que corram en sorredo de justiça.
 
-Art. 15% - Os escrivães, sob pena de multa de um a cinco dias do salário mínimo local, não entregarão autos a juizes, pertes e auxiliares da Justico, sol me conste do livro de car m a res cctiva assinatura. Parágralo único - na mesma pena incorrerá o Escrivão, quan- do deimar de connicar so Juiz a não devolugão de autos bojo que escotados os pra
+Art. 15% - Os escrivães, sob pena de multa de um a cinco dias do salário mínimo local, não entregarão autos a juizes, pertes e auxiliares da Justico, sol me conste do livro de car m a res cctiva assinatura. Parágralo único - na mesma pena incorrerá o Escrivão, quando deimar de connicar so Juiz a não devolugão de autos bojo que escotados os pra
 
 - 59 - zos estabelecidos para a sua devolurão, pelas partes ou auxiliares de Justiça. SECÇÃO TI DOS 2A39LIS
 
@@ -1217,7 +1217,7 @@ art. 160 - 4os Tabeliães incumbe;
 
 I - lavrar en suas notas os contratos, testanentos e codi cilos, com as formalidades da jei, e aprovar os cerrados;
 
-II - lançar em suas notas as procurações e mais documentos a que fizerem referência as escrituras e transcrever nestas certidões de quita- ção e os alvarás, conforne o caso;
+II - lançar em suas notas as procurações e mais documentos a que fizerem referência as escrituras e transcrever nestas certidões de quitação e os alvarás, conforne o caso;
 
 III - Reconhecer letra, firna e sinais públicos;
 
@@ -1229,7 +1229,7 @@ IV - Remeter ao oficial do registro de imóveis certidão das escrituras de dote
 
 VII - Reneter às Prefeituras municipais, quando requigitado, quadro demonstrativo das transmissões de inóveis realizadas em seu cartório, a tí tulo oneroso ou gratuito,
 
-VIII - Reneter a repartição arrecadadora competente, quando lavrar escritura de hipoteca ou antecrese, a quia relativa ao paganento dos ju- ros convencionados no contrato;
+VIII - Reneter a repartição arrecadadora competente, quando lavrar escritura de hipoteca ou antecrese, a quia relativa ao paganento dos juros convencionados no contrato;
 
 IX - Autenticar, com o sinal público, as declarações de vontade de quaisquer contratos ou convenções privadas, não defesas en direito;
 
@@ -1241,13 +1241,13 @@ GOVÊRNO DA PARAIBA - 60 - rios para bem servir. SECÇÃO III DOS OFICIAIS DO RE
 
 I - lavrar, registrar, transcrever, inscrever e averbar os competentes atos enumerados na legislação federal que regula o Registro Público;
 
-II - Ter e escriturar os livros de ofício, conforne as dis- posicões de referida repislação;
+II - Ter e escriturar os livros de ofício, conforne as disposicões de referida repislação;
 
 III - Dar as certidões devidos;
 
 IV - Obgervar o Regimentos de Custas e cumprir as demais prescrições lemia.
 
-**Parágrafo único** - Nas comarcas do Estado, onde não houver serventuário privativo, o regimento das Pessoas Jurídicas será exercido pelo Ofi- cial do Registro de Títulos e Documentos.
+**Parágrafo único** - Nas comarcas do Estado, onde não houver serventuário privativo, o regimento das Pessoas Jurídicas será exercido pelo Oficial do Registro de Títulos e Documentos.
 
 **Art. 102** - Aos Oficiais de Protestos incumbe exercer as funções que les são atribuidas pela lepislação cambiária e outras leis do País, tendo os livros próprios do Ofício, devidamente autenticado e escriturados. SECÇÃO IV DO CONTADOR E PARTIDOR
 
@@ -1255,7 +1255,7 @@ IV - Obgervar o Regimentos de Custas e cumprir as demais prescrições lemia.
 
 I - Contar as custas e emolumentos nos processos e atos judiciais, de acôrdo con o respectivo regimento;
 
-II - Procedor à contaren do principal e juros nas ações re- ferentes à divida de quantia certa e aos cálculos aritnéticos que se fizerem ne - cessários sôbre qualruer direito ou obrigação;
+II - Procedor à contaren do principal e juros nas ações referentes à divida de quantia certa e aos cálculos aritnéticos que se fizerem ne - cessários sôbre qualruer direito ou obrigação;
 
 III - Verificar a receita e a desposa nas prestações de con-
 
@@ -1265,19 +1265,19 @@ V - Proceder ao cálculo de innôsto de tranamissão "causo mortis";
 
 VI - Ratenr entre as artes o paramento das custas ou emo- Tumentos;
 
-VII - Registrar en livro próprio, aberto, numerado e rubri- cado polo Juin, ac contas des custas. irt. 164 - Ho fribunal de Justiça, servirá de contador o secretário ou funcionário por ê e desi nado.
+VII - Registrar en livro próprio, aberto, numerado e rubricado polo Juin, ac contas des custas. irt. 164 - Ho fribunal de Justiça, servirá de contador o secretário ou funcionário por ê e desi nado.
 
 **Art. 165** - Aos partidores incumbe organizar as partilhas judiciais quer no ‚juízo conum, cuer no de órgãos ou da provedoria. SECÇÃO V DO DESPAIBUIDOR
 
 **Art. 166** - Aos distribuidores incumbe fazer a distribui - ção obrigatória e alternada de todos os processos e atos entre os juizes e escri- vãro, observando es sequintes regres;
 
-I - lotão sujeitos à distribuição, únicamente, os proces- sos e atos pertinentes a competência de dois ou mais juizes, ou de dois ou mais escrivãen;
+I - lotão sujeitos à distribuição, únicamente, os processos e atos pertinentes a competência de dois ou mais juizes, ou de dois ou mais escrivãen;
 
 II - No coso de incompatibilidade ou suspeição daquêle a quem fôr distribuido algun processo ou ato, far-se-lhe-á, em tempo a compensação;
 
 III - Distribuição, por dependência, os feitos de qualquer natureza cue se ro acionarem con outros já distribuidos e ajuizados;
 
-IV - A distribuição das escrituras e mais atos das atribui ções dos tabeliães será feita nediante indicação da parte, mas nenhuma será la- vrada sem que nela seja trangcrito o bilhete de distribuição, sob pena de multa, em sêlo do Patado, de hum a cinco mil crusetros.
+IV - A distribuição das escrituras e mais atos das atribui ções dos tabeliães será feita nediante indicação da parte, mas nenhuma será lavrada sem que nela seja trangcrito o bilhete de distribuição, sob pena de multa, em sêlo do Patado, de hum a cinco mil crusetros.
 
 V - Ca antos e processos que não estiverem majeitos distribição, por não pertenceren à competência de dois cu iria juizes, ou de dois ou mais escrivães, perão não obstante prévia o obrigatòriatente registra
 
@@ -1297,7 +1297,7 @@ V - Inventários e arrolamentos;
 
 VI - Inquéritos policiais sôbre acidentes no trahalho e as ações a êles relativas;
 
-VII - Cutros feitos administrativos. Farágrafo único - A distribuição dos feitos em que a par te cozer do beneficio da justiça gratuita, obedecerá à mesma classificação, fa- zendo-se, poren a devida compensação.
+VII - Cutros feitos administrativos. Farágrafo único - A distribuição dos feitos em que a par te cozer do beneficio da justiça gratuita, obedecerá à mesma classificação, fazendo-se, poren a devida compensação.
 
 **Art. 168** - A distribiçao será feita;
 
@@ -1309,13 +1309,13 @@ III - Nos inqueritos policiais.
 
 **Art. 169** - Pela distribuição a Juiz e Escrivão, sinultâ- neanento, m unico emolunento será devido. A falta e o êrro de distribuição se rão compensadas "ex-oficio" ou a recuerinento do interessado.
 
-**Art. 170** - A escritura dos livros da distribuição será organizada con indicações referentes no núnero de orden, data da entrada, natu- reza do feito, none des nartos, numero da vara a mue tocou e outras que se fi-
+**Art. 170** - A escritura dos livros da distribuição será organizada con indicações referentes no núnero de orden, data da entrada, natureza do feito, none des nartos, numero da vara a mue tocou e outras que se fi-
 
 GOVÊRNO DA PARAIBA - 63 - zerem necessarias, podendo o distribuidor, de acôrdo con as instruções do Corre sedor o: o Juiz, o para maior cuidade na distribuição, abrir, em cada livro , sub-classes, atento à natureza especial e ao valor do feito.
 
 **Art. 171** - A distribuição e o registro dos feitos traba - lhistas obolecerão as normas estabelecidas na legislação especial.
 
-Art. 17? - Qualquer infração aos dispositivos desta Sec- ção sujeita o distrimidor à pena de multa de un a cinco dias do salário mínimo Jocal. SECÇÃO VI DO DEPOSITARTO PUBLICO E DOS AVALIADORES
+Art. 17? - Qualquer infração aos dispositivos desta Secção sujeita o distrimidor à pena de multa de un a cinco dias do salário mínimo Jocal. SECÇÃO VI DO DEPOSITARTO PUBLICO E DOS AVALIADORES
 
 **Art. 173** - Aos depositários publicos compete:
 
@@ -1327,7 +1327,7 @@ III - Promover, sob pena de responsabilidade, a venda em hasta publica dos bens 
 
 **Parágrafo único** - Os depositários "ad-hoc" terão as mes- nas atribuicões e responsabilidades dos depositários efetivos. irt. 174 - 4o avaliador judicial, aten das atribuições cue lhes são conferidas na legislação processual, incumbe fixar o valor dos bens, rendimentos, direitos e ações.
 
-**Parágrafo único** - Nas comarcas em que não houver avalia- dor judicial serão as funções dêste exercidas nelo denositário Público. SEOÇÃO VII DOS FORVALOS DES AUDITÓRIOS
+**Parágrafo único** - Nas comarcas em que não houver avaliador judicial serão as funções dêste exercidas nelo denositário Público. SEOÇÃO VII DOS FORVALOS DES AUDITÓRIOS
 
 **Art. 175** - dos Porteiros dos daiitórios incumbe:
 
@@ -1339,17 +1339,17 @@ II - Fazer pregações nas audiências, nas hastas públicas e outros atos judic
 
 III - Afixar editais;
 
-IV - Passar certidões de pregões, editais, praças e arre- matações ou de ruais uer atos cue praticarem;
+IV - Passar certidões de pregões, editais, praças e arrematações ou de ruais uer atos cue praticarem;
 
 V - Prover aos serviços dos auditórios, velando pelas sa las das sessios e audiéncias e ter sob a sua guarda os utensílios do Forum;
 
-VI - Receber e distribuir a correspondência e outros pa- peis entre ques nas colos dos auditórios, mediante recibo, nos casos em que o de va passer;
+VI - Receber e distribuir a correspondência e outros papeis entre ques nas colos dos auditórios, mediante recibo, nos casos em que o de va passer;
 
 VII - Funcionar como Porteiro do Tribunal do Juri. SECÇÃO VIII DOS ISCERVENTES COMPROUISSADOS
 
 I - Substituir o serventuario dos respectivos cartorio s nos seus inpedimentos, ferios e licenças;
 
-II - Executar os encarros que lhe forem determinados pe- los Escriväes ou serventuarios titulares a que estiverem subordinados;
+II - Executar os encarros que lhe forem determinados pelos Escriväes ou serventuarios titulares a que estiverem subordinados;
 
 III - lavrar, por desinação do respectivo notario, as es- critras ruo não conten am disposições testamentarias e as que não tenham de ser lavradas fora de cartório;
 
@@ -1377,7 +1377,7 @@ VI - Exercer, quando designados pelo Juiz, as funções de Comtasário de Vigân
 
 I - Proceder a tôdas as investizações relativas aos meno- ros, seus puis, tutores, ou encarregados de sua quarda e cumprir as instruções que Ches forem dadas pelo Juiz;
 
-II - Deter e apresentar os menores abandonados ou infrato- res, levando-os à presença do Juiz;
+II - Deter e apresentar os menores abandonados ou infratores, levando-os à presença do Juiz;
 
 III - Vigiar os menores que lhes forem indicados e desempe- nuar os demais serviços ordenados pelo Juiz;
 
@@ -1387,27 +1387,27 @@ III - Vigiar os menores que lhes forem indicados e desempe- nuar os demais servi
 
 GOVÊRNO DA PARAIBA - 66 - tador serão exercidas en confornidade con o dispôsto no Estatuto da Ordem do s idvo c'os do praci? e heis subrenuentes.
 
-**Art. 181** - A inscrição de alvorado, provisionado ou soli- citador sera comprovada pela carteira de identidade profissional, suja exibição poderá, en qualquer oportunidade, ser exigida pelo Juiz ou qualquer outro inte - ressado.
+**Art. 181** - A inscrição de alvorado, provisionado ou solicitador sera comprovada pela carteira de identidade profissional, suja exibição poderá, en qualquer oportunidade, ser exigida pelo Juiz ou qualquer outro inte - ressado.
 
-**Art. 182** - Aos intérpretes e tradutores compete o exercí- cio das atribuições que lhes são conferidas no Decreto Federal n. 13.609, de 21 de outubro de 1943 e na legislação em vigor.
+**Art. 182** - Aos intérpretes e tradutores compete o exercício das atribuições que lhes são conferidas no Decreto Federal n. 13.609, de 21 de outubro de 1943 e na legislação em vigor.
 
 **Parágrafo único** - Na falta de Tradutor ou Intérprete, as traduçios serão feitas por nem o Juiz desizar.
 
 art. 103 - A competência da Polícia Judiciária será esta- bolecida na loi de sua organizaçuo e no que dispor o Código de Processo Penal.
 
-**Art. 104** - Os auxiliares da adninistração da Justiça, cujas atribuições não se encontrem definidas nesta hei, exorcerão os encargos cue lhes ois de procegno ou afins. forem conetidos nas TITULO V DA DIVISEIDIRA, DAS CONDIÇÕES DE IEERCÍCIO E DOS DI- RITOS 2 DNERS DAS ASTORIDADES JUDICIÁ- RIAS E SEUS AURTIARES CAPITULO I IVESTIDURA E DE EXTROÍCIO DA
+**Art. 104** - Os auxiliares da adninistração da Justiça, cujas atribuições não se encontrem definidas nesta hei, exorcerão os encargos cue lhes ois de procegno ou afins. forem conetidos nas TITULO V DA DIVISEIDIRA, DAS CONDIÇÕES DE IEERCÍCIO E DOS DI- RITOS 2 DNERS DAS ASTORIDADES JUDICIÁRIAS E SEUS AURTIARES CAPITULO I IVESTIDURA E DE EXTROÍCIO DA
 
 **Art. 185** - As nomeações para os carmos da nazistratura , Ministerio Ai ico, funcionarios e serventuários da Justiça, são da competência do Govêrno do Estado, salvo os da Jecretaria do fribunal de Justiça, Cartórios e denais serviços auxiliares, que se inchui na competência do Tribunal de Justiça, nos têrnos da Constituição Federal e na forma do resncetivo Reginento. Pararrafo único - as noncacões dos Escreventes dependerão
 
 GOVÈRNO DA PARAIBA - 67 - de indicação do titular efetivo do respectivo Cartório.
 
-**Art. 186** - à noneação para Secretário e Sub-Secrotário do Tribunal de Juntiça recaira en bacharel em direito, titulado por escola o- ficial ou reconhecido. Pariraño único - Para efeito de vencimentos, os cargos de Secretario e Sub-Secretario do Tribunal de Justica, ficam equiparados aos cor os do Juiz de Diroito de 3u entrância e 2ª entrância, respectivamente.
+**Art. 186** - à noneação para Secretário e Sub-Secrotário do Tribunal de Juntiça recaira en bacharel em direito, titulado por escola oficial ou reconhecido. Pariraño único - Para efeito de vencimentos, os cargos de Secretario e Sub-Secretario do Tribunal de Justica, ficam equiparados aos cor os do Juiz de Diroito de 3u entrância e 2ª entrância, respectivamente.
 
-**Art. 167** - As pessoas noneadas para cualquer carzo, o- ficio ou cmrêro de Justiça, deverao prestar compronisso de ben cumprir seus deveres o assumir o exercicio de certo, dentro de trinta dias contados da pubicação do ato no órgão oficia e prorrogável até 60 dias, mediante reque- rimento do interestedo.
+**Art. 167** - As pessoas noneadas para cualquer carzo, oficio ou cmrêro de Justiça, deverao prestar compronisso de ben cumprir seus deveres o assumir o exercicio de certo, dentro de trinta dias contados da pubicação do ato no órgão oficia e prorrogável até 60 dias, mediante requerimento do interestedo.
 
-**§ 19** - A competência para concoder prorrogação do pra- so será da antoridade que houver feito a nomeação ou desimação.
+**§ 19** - A competência para concoder prorrogação do praso será da antoridade que houver feito a nomeação ou desimação.
 
-**§ 20** - O compromisso poderá ser prestado por procura- dor, con poderes especiais, mas a posce, en cualquer caso, somente se comple- tará pelo enercício.
+**§ 20** - O compromisso poderá ser prestado por procurador, con poderes especiais, mas a posce, en cualquer caso, somente se completará pelo enercício.
 
 **§ 3º** - Ficará sen: efeito a noneação se o noncado não entrar no crorcicio dentro do prazo legal ou da prorrozação que lhe fôr conce dida. ! 4º - Para prestar compromisso e tomar posse do cargo devera o nomeado ou seu procurador judicial cribir o titulo de sua nonenção , devidamente formalizaro e apresentar a prova de caitação con o serviço mini - ter. Art., 108 - los cocos de remoção, permuta ou promoção de Juiz, obrirado a julgar as causas cuja instrução se tenha iniciado em au- ciência, nos tômos de lei Processual Givil, não se computara no prazo marca do para assumir o encicio des povos funeres,o tempo necessario para acuel e fin.
 
@@ -1415,7 +1415,7 @@ GOVÊRNO DA PARAIBA - 68 -
 
 **§ 19** - O exercicio se congidera comp'eto, pra os efeitos lereia, a portir do die de sua comunicação.
 
-§ 2e - O Juiz ou funcionário promovido, transferido ou re- movido, rue estiver em gôzo do licença, férias ou no desempenho de qualquer comis são, na época da promoção, transferência ou remoção, o prazo para assunir o exer- cicio des novas funções será contado da data em que terminarem as licenças, fé- rias ou comiasões. irt. 189 - 0 compromisso será tomado mediante têrmo lavra- do en livro próprio e assinado pelo funcionario que lavrar o têrno.
+§ 2e - O Juiz ou funcionário promovido, transferido ou removido, rue estiver em gôzo do licença, férias ou no desempenho de qualquer comis são, na época da promoção, transferência ou remoção, o prazo para assunir o exercicio des novas funções será contado da data em que terminarem as licenças, férias ou comiasões. irt. 189 - 0 compromisso será tomado mediante têrmo lavrado en livro próprio e assinado pelo funcionario que lavrar o têrno.
 
 **Art. 100** - Os funcionários interinos cue forem noneados e fetivos, deverno mates novo coproniaso, dentro do prazo legal.
 
@@ -1435,7 +1435,7 @@ IV - O Procurador, dos corros do linistério Púbico e advo
 
 GOVÊRNO DA PARAÍBA - 69 - advogados de ofício.
 
-**Parágrafo único** - Nas comarcas onie houvor muda de um Juiz, perá compotente para receber o compromisso e dar posse, acuête que exercer as fun- ções de Diretor do Forun.
+**Parágrafo único** - Nas comarcas onie houvor muda de um Juiz, perá compotente para receber o compromisso e dar posse, acuête que exercer as funções de Diretor do Forun.
 
 art. 194 - Todos os funcionários deverão conunicar no Presi dente do frianal de Justiça, ao jecretério do Interior e às autoridades da conar- co, a data en rue tonarem posse e entraren no exercicio para que foren nomeados,re movidos ou promovidos, dentro de cinco dias, e autoridades a que se encontrem su - bordinados. rt. 195 - Nenhun funcionário tomará posse encuanto exercer carro, ofício, ourêgo ou ministério incompativel con ce novas funções ou se achar impolido de partir, conjuntanente, com funcionários já en exercício.
 
@@ -1443,7 +1443,7 @@ art. 194 - Todos os funcionários deverão conunicar no Presi dente do frianal d
 
 **Art. 197** - Aos Magistrados serão contados cono de efet iv o exercício, por tolos os clottos, inclusive aposentadoria, disponibilidade e licen ce prênio, os secadates períodos:
 
-I - O tempo decorrido entro a exoneração do cargo e o exer- cicio de outro, una ves cuo não exceda de trinto dias;
+I - O tempo decorrido entro a exoneração do cargo e o exercicio de outro, una ves cuo não exceda de trinto dias;
 
 II - O tempo de Suplente de Juiz, quando no exercicio da ju- dientura, e de ijunto de pronotor;
 
@@ -1455,17 +1455,17 @@ V - C tenno es cue, antes de in ressor na funçio pública ,
 
 GOVÊRNO DA PARAÍBA - 70 - contribuiu para outruer dos institutos de previdência, ou autarquias, federal, es tedral ou municina];
 
-**Art. 198** - Aos advogados noneados Desembargadores computar- se-á como de sorviço efetivo, para efeito de aposentadoria, metade do tempo duran- te o cual exercera a advocacia.
+**Art. 198** - Aos advogados noneados Desembargadores computar-se-á como de sorviço efetivo, para efeito de aposentadoria, metade do tempo durante o cual exercera a advocacia.
 
-**Parágrafo único** - A prova de exercício da advocacia sorá feita por meio de certidões do Juiz e cartório ou pelo pagamento anual dos respec- tivos impostos de industria e profissão.
+**Parágrafo único** - A prova de exercício da advocacia sorá feita por meio de certidões do Juiz e cartório ou pelo pagamento anual dos respectivos impostos de industria e profissão.
 
 **Art. 199** - ... (VETADO)
 
 **Parágrafo único** - ... (VETADO). CAPITULO II DA MATRÍCULA
 
-**Art. 200** - Os Desembargadores nomeados dentre os advogados ou monbros do Ministerio Publico, os Juizes de Direito e os Juizes Substitatos se- rão matriculados en livro especial na Secretaria do Tribunal de Justiça.
+**Art. 200** - Os Desembargadores nomeados dentre os advogados ou monbros do Ministerio Publico, os Juizes de Direito e os Juizes Substitatos serão matriculados en livro especial na Secretaria do Tribunal de Justiça.
 
-**Art. 207** - A matrícula será feita após o compromisso e o exorcicio do carto e neta serno anotadas as remoções, promoções, licenças, inter - rubções de crorcicio, imponição de penas, elogios e outras quaisquer occrrênci as que possan interessar co "curriculun vitae" do matriculado. CAPITULO III DOS VACIANTOS E CUSTAS irt. 202 - Os vencimentos dos Magistrados, membro do Minis- tério Público e dos funcionários e serventuários da Justiça serão fixados em Lei , observadas as disposições constite meDeito.
+**Art. 207** - A matrícula será feita após o compromisso e o exorcicio do carto e neta serno anotadas as remoções, promoções, licenças, inter - rubções de crorcicio, imponição de penas, elogios e outras quaisquer occrrênci as que possan interessar co "curriculun vitae" do matriculado. CAPITULO III DOS VACIANTOS E CUSTAS irt. 202 - Os vencimentos dos Magistrados, membro do Ministério Público e dos funcionários e serventuários da Justiça serão fixados em Lei , observadas as disposições constite meDeito.
 
 art. 203 - Serão renunerados pelos cofres do Estado:
 
@@ -1487,7 +1487,7 @@ VIII - Ce Oficiais de Justiça, Porteiro dos Auditórios, Ser- ventos e 'ontinuo
 
 IX - O Secretario da Diretoria do Forum da Capital e Campi na Grande. Parácrafo único - Os demais funcionários e serventuários da Justiça, perceberão sonente, os emolumentos e custas a cue pelo Regimento e leis esveciais, tiveron direito.
 
-**Art. 204** - O Presidente do Tribunal de Justiça e Procura- dor Geral do Istado, além do ue porceben por lei, perceberão uma representaçã o mensal correspondente a un sexto (1/6) dos seus vencimentos. Essa representação não se incorpora, para rutrer efeito, aos vencimentos.
+**Art. 204** - O Presidente do Tribunal de Justiça e Procurador Geral do Istado, além do ue porceben por lei, perceberão uma representaçã o mensal correspondente a un sexto (1/6) dos seus vencimentos. Essa representação não se incorpora, para rutrer efeito, aos vencimentos.
 
 **Art. 205** - Os membros do Ministério Público e auxiliares da adninistroção da Matica, mando afastados do exercicio dos seus cargos, sofre rão redução ou perda dos vencimentos de acôrdo com as disposições aplicadas aos funcionários públicos civis, respeitadas, porem as modificações constantes da pre sente Jei.
 
@@ -1503,9 +1503,9 @@ art. 207 - Nenhuna percentagem será percebida por cual- quer Juiz en virtude de
 
 art. 208 - Os Juizes de Direito, substitutos do Tribunal, da Capital e de Cina frande, manterão todos os direitos e vantagens do cargo , nas não terão direito à diferença de vencinentos pelas substituições a que atende rem, o mesmo ocorvendo com os Pronotores Auxiliares da Procuradoria e Substitutos das meanas conarcas.
 
-**§ 12** - O Suplente de Juiz e o adjunto de Promotor, quando en exercicio, torto direito à percepção das custas e emolumentos contados no pro- cesso en ue funcionar e ama pratificação...(VETADO).
+**§ 12** - O Suplente de Juiz e o adjunto de Promotor, quando en exercicio, torto direito à percepção das custas e emolumentos contados no processo en ue funcionar e ama pratificação...(VETADO).
 
-**§ 2º** - Sendo graduado em direito o Suplente e o Adjunto terão metade dos vencinentos dos substituidos e, quando acadêmicos, essa gratifi- cação será de un tôrço (1/3).
+**§ 2º** - Sendo graduado em direito o Suplente e o Adjunto terão metade dos vencinentos dos substituidos e, quando acadêmicos, essa gratificação será de un tôrço (1/3).
 
 art. 209 - Os advogados de Ofício terão vencimentos cor - respondentes nos dos Pronotores de ... (VETADO), entrância.
 
@@ -1519,11 +1519,11 @@ GOVÊRNO DA PARAÍBA - 73 - funções de Diretor do Forum e os dos Juizes do int
 
 III - Os dos membros do Ministério Público, por êles pró - prios, mediante afirnação escrita de que não interromperam o exercício das fun - ções;
 
-IV - Os dos funcionários, inclusive Serventuarios do in- terior, se o Juis da conarca e, se houver mais de um, pelo Diretor do Foro.
+IV - Os dos funcionários, inclusive Serventuarios do interior, se o Juis da conarca e, se houver mais de um, pelo Diretor do Foro.
 
-V - Não se exi irá atestado de exercício no caso de fal- tas abonadas, licenças, ausências a serviço público, disponibilidade ou interrup- ção ou de vara por efeito de remoção ou suspensão revogadas.
+V - Não se exi irá atestado de exercício no caso de faltas abonadas, licenças, ausências a serviço público, disponibilidade ou interrupção ou de vara por efeito de remoção ou suspensão revogadas.
 
-Art. 2ll - Considerar-se-á ausência por notivo de servi- co público, a rue se der:
+Art. 2ll - Considerar-se-á ausência por notivo de servico público, a rue se der:
 
 I - Chamado do Presidente do Tribunal de Justiça;
 
@@ -1533,19 +1533,19 @@ III - substituição;
 
 IV - Desempenho de função pública. Parárraño único - los casos acima mencionados, a ausên - cia será contada pelo necessário à execução do ato rue a motivou, inchuindo - se também a rue se 'izor necessária do ida e volta do Juiz à sua sede.
 
-**Art. 212** - Anlicam-se aos maristrados, Hembros do ¡linis- terio Púbico, perventuários e Puncionários da Justiça, no que não colidir con os dispositivos desta el, as disposições do Estatuto dos Funcionários Públicos Ci- vis do dstado..
+**Art. 212** - Anlicam-se aos maristrados, Hembros do ¡linis- terio Púbico, perventuários e Puncionários da Justiça, no que não colidir con os dispositivos desta el, as disposições do Estatuto dos Funcionários Públicos Civis do dstado..
 
-**Art. 213** - nos Descmbargadores, Juizes, Membros do Minis tério Público, serventuários e Nuncionários da Justiça, inclusive os da Secreta - ria do frinal o de Corregedoria, serão abonadas as custas e emolunentos estabe- lecidos no res cetivo Repinento, netos atos cue praticaren en rasão dos seus ofí- cies• Perfarafo único - As custas atribuídos sos Desembargado-
+**Art. 213** - nos Descmbargadores, Juizes, Membros do Minis tério Público, serventuários e Nuncionários da Justiça, inclusive os da Secreta - ria do frinal o de Corregedoria, serão abonadas as custas e emolunentos estabelecidos no res cetivo Repinento, netos atos cue praticaren en rasão dos seus ofí- cies• Perfarafo único - As custas atribuídos sos Desembargado-
 
 GOVÊRNO DA PARAÍBA - 74 - res e Presidente do Tribunal de Justiça constituírão renda do Estado e serão cobra das en sêlos adesivos. CAPITULO IV DAS DIÁRIAS, CRATIFICAÇÕES E AJUDA DE CUSTO
 
-**Art. 214** - A concessão de diárias, gratificações e ajudas de custo aos latistrados, Membros do Ministério Público, Funcionários e serventuá- rios de Justiça, re mlar-se a pelo Estatuto dos Funcionários Públicos Civis do Es- tado, con na modificações constantes desta bei.
+**Art. 214** - A concessão de diárias, gratificações e ajudas de custo aos latistrados, Membros do Ministério Público, Funcionários e serventuários de Justiça, re mlar-se a pelo Estatuto dos Funcionários Públicos Civis do Estado, con na modificações constantes desta bei.
 
 **Art. 215** - As diárias do Desembargador, Juiz Corregedor , Jais de Direito e Pronotor Publico, comissionados ou em substituição, serão fixa - das polo Prosiûerte de Tribunal de Justiça, não podendo una diária exceder de cin co por conto (5") dos vencimentos fixados en lei para os respectivos cargos. § lº - Os Escrivães quando comissionados ou desiznados de re servir fora de suas comercos, terão direito a 3/4 da diária de Juiz a que servi rea.
 
 **§ 2º** - A diária dos denais serventuários ou funcionários de Justiça, nos caros, em ruo devida, será de un trinta avos (1/30) dos seus venci mentos. $ 3º - ... (VETADO). CAPITULO V DAS FERIAS
 
-**Art. 236** - Os líagistrados e os Serventuários da Justiç a terão direito, rosnectivonente, a sessenta e trinta dias de férias individuais, a- nualmente. § le > mo sor concedidas ferias individuais a quem con tar menos de m ano de crercício en carro ou lupão.
+**Art. 236** - Os líagistrados e os Serventuários da Justiç a terão direito, rosnectivonente, a sessenta e trinta dias de férias individuais, anualmente. § le > mo sor concedidas ferias individuais a quem con tar menos de m ano de crercício en carro ou lupão.
 
 **§ 29** - não é pernitida a acumulaçao de férias.
 
@@ -1559,7 +1559,7 @@ art. 218 - Os pedidos e concessões independem de sêlos , tuzas e enolumentos.
 
 **Art. 220** - As férias serão requeridas às autoridades com petentes para conceder licenças. O Reginento Interno no Tribunal de Justiça, re- qulará as férias dos Desembargadores, Procurador Geral do Estado e Sub-Procurador. As dos Tuncionários da Secretaria do Tribunal reger-se-ão pelo respectivo Regimen to.
 
-**Art. 221** - Serão de férias coletivas no Tribunal de Jus- tiça os periodos de 15 a 30 de junho de 1º de dezembro a 14 de janeiro.
+**Art. 221** - Serão de férias coletivas no Tribunal de Justiça os periodos de 15 a 30 de junho de 1º de dezembro a 14 de janeiro.
 
 Art. 22? - São feriados os dominros e dias de festa na- cionaa, os que forem especialme te decretados, 5e 6ª feira e sábado da Semana San ta.
 
@@ -1567,9 +1567,9 @@ art. 2?3 - Não poderão cozar férias, simultâneamente, mais de um Desembarqud
 
 **Art. 224** - Não poderão entrar simuitâneamente en gôzo de férias Juizes e Pronotores que se substituan imediatamente.
 
-**§ 1º** - Nas comarcas da Capital e Campina Grande as fé- rias dos Juizes serão escaladas pelo Presidente do Tribunal, na lª quinzena de de zembro do ano anterior.
+**§ 1º** - Nas comarcas da Capital e Campina Grande as férias dos Juizes serão escaladas pelo Presidente do Tribunal, na lª quinzena de de zembro do ano anterior.
 
-**§ 20** - Exceto nas comarcas da Capital e de Campina Gran- de, não poderno entrar en çôzo de férias, sinu tâneamente, Juizes, Promotores e Escriväo da nessa conarca, ou dois ou mais serventuarios de idênticas atribuições
+**§ 20** - Exceto nas comarcas da Capital e de Campina Grande, não poderno entrar en çôzo de férias, sinu tâneamente, Juizes, Promotores e Escriväo da nessa conarca, ou dois ou mais serventuarios de idênticas atribuições
 
 **Art. 225** - Em nenhuna hipótese os cartórios deixarão de dar expediente e atender ao sorviço mublico, sendo ressectivos serventuários suba
 
@@ -1583,7 +1583,7 @@ I - Inventários e partilhas;
 
 II - Falências, concordatas, dissoluções e licuidações de sociedade; ITI - Atos preparatórios "'ad perpetuam rei memoriam";
 
-IV - Atos de jurisdição voluntária e, em geral todos aque les cue forem necessários à conservação de direito ou que ficarian prejudicados pe la demora, teis cono arrestos, sequestros, penboras, apreensões, arrecadações, de tenção pessoal, neparação de corpos, abertura e execuçao de testementos e protes- tos;
+IV - Atos de jurisdição voluntária e, em geral todos aque les cue forem necessários à conservação de direito ou que ficarian prejudicados pe la demora, teis cono arrestos, sequestros, penboras, apreensões, arrecadações, de tenção pessoal, neparação de corpos, abertura e execuçao de testementos e protestos;
 
 V - Ações de remoção de tutores e curadores;
 
@@ -1621,11 +1621,11 @@ III - Pelo Chefe do Executivo, aos demais funcionários da Justiça, e membros d
 
 GOVÊRNO DA PARAÍBA - 78 - rão sempre concedidas com vencimentos integrais, serão obtidas até trinta (30) dias, mediante simples atestado médico, fornecido por médico da Saúde Pública do Estado.
 
-**Art. 237** - Se a licença exceder de trinta (30) dias, ou se o requerente já houver gozado de licença para tratamento de saúde ou por moti- vo de doença em pessoa de sua família, por êsse período ou por período superior, no mesmo ano, a sua concessão dependerá de inspeção médica, feita por facultati- vos do Departamento Estadual de Saùde, ou que se acharem a serviço do Estado.
+**Art. 237** - Se a licença exceder de trinta (30) dias, ou se o requerente já houver gozado de licença para tratamento de saúde ou por motivo de doença em pessoa de sua família, por êsse período ou por período superior, no mesmo ano, a sua concessão dependerá de inspeção médica, feita por facultativos do Departamento Estadual de Saùde, ou que se acharem a serviço do Estado.
 
-**Parágrafo único** - A prorrogação de licença fica subordi- nada as mesmas provas devidas para os casos de sua concessão.
+**Parágrafo único** - A prorrogação de licença fica subordinada as mesmas provas devidas para os casos de sua concessão.
 
-**Art. 238** - O magistrado, o membro do Ministério Público, o serventuário ou o funcionário da Justiça que se encontrar fóra do Estado ou do País, obterá a licença ou a prorrogação mediante o atestado de três (3) médicos , com as firmas reconhecidas, ou com o visto da autoridade consular, ficando reser- vada a autoridade a quem competir a concessão, ou a prorrogação, a faculdade de exigir a inspeção por outro nédico.
+**Art. 238** - O magistrado, o membro do Ministério Público, o serventuário ou o funcionário da Justiça que se encontrar fóra do Estado ou do País, obterá a licença ou a prorrogação mediante o atestado de três (3) médicos , com as firmas reconhecidas, ou com o visto da autoridade consular, ficando reservada a autoridade a quem competir a concessão, ou a prorrogação, a faculdade de exigir a inspeção por outro nédico.
 
 **Art. 239** - O magistrado, o membro do Ministério Público, o serventuário, o funcionário da Justiça, poderão obter licença, por motivo de doença en pessoa de sua família, cumpridas as exigências estabelecidas nesta Lei para obtenção de licenças para tratamento de saúde.
 
@@ -1645,15 +1645,15 @@ Art. 24l - O Tribunal de Justiça verificará e julgará a antiguidade dos magis
 
 **Parágrafo único** - A revisão terá por fim:
 
-I - A inclusão dos novos Desembargadores e Juizes de Di- reito;
+I - A inclusão dos novos Desembargadores e Juizes de Direito;
 
 II - A exclusão dos que devam ser eliminados em virtude de promoção, aposentadoria, falecimento e perdas de lugar;
 
 III - Apurar o tempo de serviço.
 
-**Art. 242** - Por antiguidade na carreira se entende o tem- po que o magistrado contar na magistratura do Estado, deduzidas as perdas de tem- po ordenadas pelas leis processuais e qualquer interrupção, exceto:
+**Art. 242** - Por antiguidade na carreira se entende o tempo que o magistrado contar na magistratura do Estado, deduzidas as perdas de tempo ordenadas pelas leis processuais e qualquer interrupção, exceto:
 
-I - O tempo de licença por motivo de moléstia, não exce- dendo de trinta (30) dias em cada período de um ano, o tempo de licença prémio ou especial e o de férias;
+I - O tempo de licença por motivo de moléstia, não excedendo de trinta (30) dias em cada período de um ano, o tempo de licença prémio ou especial e o de férias;
 
 II - O período de sete (7) dias, por motivo de casamento ou luto, sendo êste por falecimento do cônjuge, filhos, paia e irmãos.
 
@@ -1671,15 +1671,15 @@ VII - O tempo de disponibilidade a que o magistrado não houver dado causa.
 
 **Art. 243** - Haverá duas 11stas de antiguidade relativa s aos Desembargadores e Juizes de Direito.
 
-**Art. 244** - O Secretário do Tribunal organizará no princí pio de cada ano, de acôrdo com o modêlo adotado pelo Tribunal, as listas de anti- guidade dos Juizes de Direito, apresentando-as até o dia 15 de março ao Presiden- te e ôste, feitas as alterações ou corrigendas necessárias, submeterá as listas ao conhecimento e aprovação do Tribunal Pleno:
+**Art. 244** - O Secretário do Tribunal organizará no princí pio de cada ano, de acôrdo com o modêlo adotado pelo Tribunal, as listas de antiguidade dos Juizes de Direito, apresentando-as até o dia 15 de março ao Presidente e ôste, feitas as alterações ou corrigendas necessárias, submeterá as listas ao conhecimento e aprovação do Tribunal Pleno:
 
 **§ 18** - Para dar inteiro cumprimento às disposições dêste artigo, o Presidente do Tribunal poderá requisitar das repartições do Estado quaia quer informações ou esclarecimentos; '
 
-**§ 20** - Uma vez aprovada pelo Tribunal, a lista será lan- gada no livro competente e publicada no Órgão Oficial até o dia 18 de abril, vi- gorando enquanto não fôr substituida pela que se organizar na revisão seguinte , ressalvadas, porém, as alterações que resultarem de julgamento das reclamações.
+**§ 20** - Uma vez aprovada pelo Tribunal, a lista será lan- gada no livro competente e publicada no Órgão Oficial até o dia 18 de abril, vigorando enquanto não fôr substituida pela que se organizar na revisão seguinte , ressalvadas, porém, as alterações que resultarem de julgamento das reclamações.
 
-**Art. 245** - Contra a lista de antiguidade poderão os Ju1- zes que se julgarem prejudicados apresentarreclamações no prazo de trinta (30)diss, a contar de sua publicação no Orgão Oficial. O processo para o julganento das re- clamações será regulado pelo Regulamento Interno do Tribunal.
+**Art. 245** - Contra a lista de antiguidade poderão os Ju1- zes que se julgarem prejudicados apresentarreclamações no prazo de trinta (30)diss, a contar de sua publicação no Orgão Oficial. O processo para o julganento das reclamações será regulado pelo Regulamento Interno do Tribunal.
 
-**Art. 246** - A lista de antiguidade dos desembargadores , organizada e revista anualmente pelo Presidente do Tribunal de Justiça, será lan- gada en livro próprio pelo Secretário, até o dia 19 de março, podendo os interes- sados examiná-la e apresentar reclamações até o dia 12 de abril, que serão julga- das segundo o dispôsto para o processo e julgamento das reclanações dos Juizes.
+**Art. 246** - A lista de antiguidade dos desembargadores , organizada e revista anualmente pelo Presidente do Tribunal de Justiça, será lan- gada en livro próprio pelo Secretário, até o dia 19 de março, podendo os interessados examiná-la e apresentar reclamações até o dia 12 de abril, que serão julgadas segundo o dispôsto para o processo e julgamento das reclanações dos Juizes.
 
 **Art. 247** - Por antiguidade de classe, entende-ge o tempo de efetivo exercício em cargo da mesma categoria ou entrância, que se conta da da ta de efetivo exercício, prevalecendo, em igualdade de condições, sucessivamente:
 
@@ -1699,7 +1699,7 @@ IV - A idade.
 
 **Parágrafo único** - Para efeito de promoção, a antiguidade ge conta na classe e não na carreira. Art, 250 - Aplicam-se aos membros do Ministério Público as mesmas regras para apuração da antiguidade e merecimento dos magistrados, no que lhes fôr cabivel. CAPITULO VIII DA APOSENTADORIA, DISPONIBILIDADE E PERDA DO CARGO
 
-**Art. 251** - Dá-se a aposentadoria dos magistrados e men- bros do Ministério Público:
+**Art. 251** - Dá-se a aposentadoria dos magistrados e menbros do Ministério Público:
 
 I - Compulsòriamente;
 
@@ -1715,7 +1715,7 @@ III - ... (VETADO).
 
 **Parágrafo único** - ... (VETADO)
 
-**Art. 252** - O magistrado perderá o cargo en razão de sen- tença criminal, transitada em julgado ou por abandono, nos seguintes casos:
+**Art. 252** - O magistrado perderá o cargo en razão de sentença criminal, transitada em julgado ou por abandono, nos seguintes casos:
 
 GOVERNO DA PARAÍBA - 82 -
 
@@ -1723,17 +1723,17 @@ I - Exercício de qualquer outra função, ressalvado o dig pôsto no art. 96, i
 
 II - Quando removido compulsòriamente e cessado o motivo da disponibilidade a que não deu causa, não assumiu o exercício de suas funções na comarca para que for designado, no prazo de trinta (30) dias.
 
-**Parágrafo único** - O processo para perda de cargo, nas hi- póteses previstas neste artigo, será de iniciativa do Procurador Geral do Estado.
+**Parágrafo único** - O processo para perda de cargo, nas hipóteses previstas neste artigo, será de iniciativa do Procurador Geral do Estado.
 
 **Art. 253** - A perda do cargo em relação aos membros do Mi nistério Público, serventuários e funcionários da Justiça, dar-se-á nos mesmos ca sos estabelecidos para os funcionários públicos civis em geral.
 
-**Art. 254** - Os Juizes, Promotores Públicos, serventuários e funcionários da Justiça são obrigados, salvo motivo de fôrça maior, a ter resi- dência na lécalidade, sede de seus cargos e não poderão se afastar de suas fun - ções por nais de setenta e duas (72), horas, sem passar o exercício, salvo licen- ça, férias ou outro motivo devidamente comprovado.
+**Art. 254** - Os Juizes, Promotores Públicos, serventuários e funcionários da Justiça são obrigados, salvo motivo de fôrça maior, a ter residência na lécalidade, sede de seus cargos e não poderão se afastar de suas fun - ções por nais de setenta e duas (72), horas, sem passar o exercício, salvo licença, férias ou outro motivo devidamente comprovado.
 
 **Parágrafo único** - Se o afastamento se prolongar além de trinta (30) dias, sem motivo justo, o cargo será considerado vago por abandono, o que será apurado em processo regular.
 
 **Art. 255** - Sempre que se afastar do cargo, os juizes, mem bros do Ministério Público, serventuários e funcionários da Justiça, comunicarão o fato aos seus superiores hierárquicos.
 
-**Art. 256** - Os Desembargadores, Procurador Geral do Esta- do, Corregedores e funcionários da Secretaria do Tribunal de Justiça e da Correga doria terão residência obrigatória na Capital do Estado,
+**Art. 256** - Os Desembargadores, Procurador Geral do Estado, Corregedores e funcionários da Secretaria do Tribunal de Justiça e da Correga doria terão residência obrigatória na Capital do Estado,
 
 **Parágrafo único** - O Desembargador, o Procurador Geral e • (2) sessões en cada mãs, son que sejam o Sub-Procurador pou Para obrigados a justificar as faltas.
 
@@ -1759,23 +1759,23 @@ III - Os Juizes, funcionários e serventuários, a despachar e exercer, mesmo en
 
 GOVÊRNO DA PARAÍBA - 84 -
 
-**Parágrafo único** - Ficam sujeitos as mesmas incompatibili- dades o Procurador Geral, o Sub-Procurador e os Promotores auxiliares da Procura- doria, quer entre sí quer em relação aos desembargadores e juizes substitutos do Tribunal.
+**Parágrafo único** - Ficam sujeitos as mesmas incompatibilidades o Procurador Geral, o Sub-Procurador e os Promotores auxiliares da Procuradoria, quer entre sí quer em relação aos desembargadores e juizes substitutos do Tribunal.
 
 **Art. 262** - Ainda são incompatíveis, na mesma comarca nas situações previstas no artigo anterior, o juiz, os suplentes, o promotor, o adjunto de promotor, os serventuarios e os funcionários da Justiça excetuando escrivão em relação ao escrevente de geu cartório,
 
-**Art. 263** - Não poderá exercer ofício ou emprêgo na Secre- taria do Tribunal de Justiça o cônjuge ou parente de qualquer Desembargador nos graus referidos no art. 261.
+**Art. 263** - Não poderá exercer ofício ou emprêgo na Secretaria do Tribunal de Justiça o cônjuge ou parente de qualquer Desembargador nos graus referidos no art. 261.
 
-**Art. 264** - A incompatibilidade que se verificar nos têr- mos desta Lei resolver-se-á pela disponibilidade, se tratar de Desembargador ou Juiz. Pela permuta ou transferência para cargo idêntico, se ge tratar de funcio- nários ou serventuário da Justiça ou membro do Ministério Público.
+**Art. 264** - A incompatibilidade que se verificar nos têrmos desta Lei resolver-se-á pela disponibilidade, se tratar de Desembargador ou Juiz. Pela permuta ou transferência para cargo idêntico, se ge tratar de funcionários ou serventuário da Justiça ou membro do Ministério Público.
 
-**Art. 267** - Verificada a coexistência de juizes, promotores, serventuários ou funcionários da Justiça impedidos de servirem conjuntamente, te- rão preferência:
+**Art. 267** - Verificada a coexistência de juizes, promotores, serventuários ou funcionários da Justiça impedidos de servirem conjuntamente, terão preferência:
 
 I - O vitalício;
 
 II - Se ambos fôrem vitalícios, o mais antigo;
 
-III - Se ambos tiverem igual tempo de serviço, o nais anti- go no serviço público do Estado ou o mais idoso.
+III - Se ambos tiverem igual tempo de serviço, o nais antigo no serviço público do Estado ou o mais idoso.
 
-**Art. 266** - Nenhum juiz, promotor, serventuario e funcioná rio da Justiça, suplente ou adjunto, poderá ser nomeado, promovido por merecimen- to, removido ou transferido para comarca ou vara em que se verificar qualquer das incompatibilidades acima previstas. Identica proibição se observará no nomeação do Procurador Geral e de Desembargador, nas hipóteses do art. 134, n°s IV e V da Constituição Federal.
+**Art. 266** - Nenhum juiz, promotor, serventuario e funcioná rio da Justiça, suplente ou adjunto, poderá ser nomeado, promovido por merecimento, removido ou transferido para comarca ou vara em que se verificar qualquer das incompatibilidades acima previstas. Identica proibição se observará no nomeação do Procurador Geral e de Desembargador, nas hipóteses do art. 134, n°s IV e V da Constituição Federal.
 
 **§ 18** - A inobservância do preceito, além de acarretar a
 
@@ -1785,9 +1785,9 @@ GOVERNO DA PARAÍBA - 85 - ineficácia do ato, importará em pena de responsabil
 
 **Art. 267** - Não poderão requerer nem funcionar como advo- fado, curador a lide ou serventuário "ad-hoc", os que fôrem cônjuges, parentes ou afins do juiz, nas condições do art, 261.
 
-**§ 18** - Ficará o juiz impedido, se a intervenção do advo- gado se der em virtude de distribuição obrigatória ou de ter sido constituido pro curador do réu, salvo se a incompatibilidade tiver sido procurada naliciosamenta
+**§ 18** - Ficará o juiz impedido, se a intervenção do advogado se der em virtude de distribuição obrigatória ou de ter sido constituido pro curador do réu, salvo se a incompatibilidade tiver sido procurada naliciosamenta
 
-**§ 28** - A incompatibilidade se resolverá contra o advoga- do, se a sua intervenção ocorrer no curgo da causa.
+**§ 28** - A incompatibilidade se resolverá contra o advogado, se a sua intervenção ocorrer no curgo da causa.
 
 **Art. 268** - Os magistrados, membros do Ministério Público, serventuários, funcionários e auxiliares da Justiça devem declarar-se impedido ou suspeito, nos casos previstos na legislação processual, sob pena de responsabili dade •
 
@@ -1813,13 +1813,13 @@ II - Contrair dívidas com funcionários da Justiça em ge - ral, advogados mili
 
 **Art. 272** - O Desembargador que se afastar do exercício, por qualquer motivo será subatituido pelos juízes substitutos do Tribuna] e, na falta dêstes, pelos juizes da Capital e de Campina Grande, na ordem numéri e a das vagas.
 
-**Art. 273** - Nos demais casos, a subetituição far-se- á nos têrmos do Regimento Interno do Tribunal. Art, 274 - Os Corregedores serão substituidos por juí- zes de direito, designados pelo Conselho Superior de direito, designados pelo Conselho Superior de Justiça.
+**Art. 273** - Nos demais casos, a subetituição far-se- á nos têrmos do Regimento Interno do Tribunal. Art, 274 - Os Corregedores serão substituidos por juízes de direito, designados pelo Conselho Superior de direito, designados pelo Conselho Superior de Justiça.
 
 **Art. 275** - Os Juizes de direito das comarcas da Capital
 
 GOVÊRNO DA PARAIBA - 87 - e de Campina Grande gerão substituidos pelos respectivos juizes substitutos ou por juiz de outra vara (arts. 13 e 81), e, na falta dêstes, por juiz de comarca próxima, designado pelo Presidente do Tribunal.
 
-**Art. 276** - Os juizes de direito das demais comarcas se- rão substituidos pelos respectivos suplentes, e por juiz de comarca próxima, de acôrdo com a tabela de substituições, organizada pelo Tribunal de Justiça.
+**Art. 276** - Os juizes de direito das demais comarcas serão substituidos pelos respectivos suplentes, e por juiz de comarca próxima, de acôrdo com a tabela de substituições, organizada pelo Tribunal de Justiça.
 
 **Art. 277** - O Procurador Geral do Estado será substituido pelo Sub-Procurador e êste pelos promotores da Capital e de Campina Grande, segun do a ordem numérica de suas designaçoes. Na falta dêstes, por promotor de comar ca próxima, designado pelo Procurador Geral.
 
@@ -1827,7 +1827,7 @@ GOVÊRNO DA PARAIBA - 87 - e de Campina Grande gerão substituidos pelos respect
 
 **Art. 279** - Nas demais comarcas, o promotor será subati - tuido pelo adjunto e por promotor de comarca próxima (art. 119), ou por promotor "'ad-hoc", conforme o caso.
 
-**Art. 280** - A substituição do Secretário e demais funcio- nários do Tribunal de Justiça far-se-á de acôrdo com o respectivo Regimento. Art, 281 - Os tabeliães, oficiais do registro público e do protesto, os escrivães, que não tiverem substitutos, nomeados e os distribui- dores serão substituidos pelos escreventes que indicarem ou na falta dêstes, por quem o juiz designar.
+**Art. 280** - A substituição do Secretário e demais funcionários do Tribunal de Justiça far-se-á de acôrdo com o respectivo Regimento. Art, 281 - Os tabeliães, oficiais do registro público e do protesto, os escrivães, que não tiverem substitutos, nomeados e os distribuidores serão substituidos pelos escreventes que indicarem ou na falta dêstes, por quem o juiz designar.
 
 **Art. 282** - Em hipótese alguna, o juiz ou promotor substi tuirá mais de una comarca ou vara, simultâneamente.
 
@@ -1845,9 +1845,9 @@ III - Os Promotores, beca simples com faixa amarela.
 
 **Art. 285** - Durante as sessões e audiências, o Secretário do Tribunal de Justiça usará capa preta e o Escrivão Judiciário, meia capa danes ma côr.
 
-**Art. 286** - Continua em vigor o que, a respeito do trata- mento devido às autoridades forenses e serventuários da Justiça, dispõe o Decre- to nº 25, de 30 de novembro de 1889. TITULO VI DA DISCIPLINA DO FORO CAPITULO ÚNICO DAS PENAS DISCIPLINARES
+**Art. 286** - Continua em vigor o que, a respeito do tratamento devido às autoridades forenses e serventuários da Justiça, dispõe o Decreto nº 25, de 30 de novembro de 1889. TITULO VI DA DISCIPLINA DO FORO CAPITULO ÚNICO DAS PENAS DISCIPLINARES
 
-**Art. 287** - As irregularidades e faltas cometidas pelas autoridades judiciárias, membros do Ministério Público, serventuários, funcioná- rios e auxiliares da Justiça, no exercício de suas funções, quando não previstas e punidas por disposições específicas, são passíveis, conforne a sua natureza e extensão, das seguintes penas disciplinares:
+**Art. 287** - As irregularidades e faltas cometidas pelas autoridades judiciárias, membros do Ministério Público, serventuários, funcionários e auxiliares da Justiça, no exercício de suas funções, quando não previstas e punidas por disposições específicas, são passíveis, conforne a sua natureza e extensão, das seguintes penas disciplinares:
 
 I - Advertência;
 
@@ -1893,7 +1893,7 @@ GOVÊRNO DA PARAÍBA - 90 -
 
 **Art. 290** - A multa será aplicada nas seguintes hipóte ses:
 
-a) afastamento da sede do trabalho, sem passar o exer, cício, se tratar de Juiz, Promotor Público, Suplente de Juiz ou Adjunto de Pre motor, ou sen autorização do superior hierárquico, quando se tratar de serven- tuário ou funcionário da Justiça;
+a) afastamento da sede do trabalho, sem passar o exer, cício, se tratar de Juiz, Promotor Público, Suplente de Juiz ou Adjunto de Pre motor, ou sen autorização do superior hierárquico, quando se tratar de serventuário ou funcionário da Justiça;
 
 b) indevida retenção de dinheiro que tenha recebido pe ra outrem, a qualquer título, inclusive para pagamento de custas e impostos ou para depósito em estabelecimento de crédito:
 
@@ -1907,7 +1907,7 @@ b) desvio de dinheiro e outros valores alheios, que tenha recebido em razão do 
 
 c) destruição ou desvio de livros, autos e papéis que tenha en sua guarda ou poder;
 
-d) quebra do sigilo funcional, nos casos devidos, in- clusive para assegurar a eficiência do cumprinento dos mandados judiciais;
+d) quebra do sigilo funcional, nos casos devidos, inclusive para assegurar a eficiência do cumprinento dos mandados judiciais;
 
 e) desigualdade de tratamento com as partes, de modo a prejudicar-lhes a defesa en juizo;
 
@@ -1929,23 +1929,23 @@ c) incapacidade para as funções do cargo.
 
 **Parágrafo único** - Nos demais casos, a remoção de serven tuário ou funcionário da Justiça será feita de acôrdo com a legislação estatuá- ria.
 
-**Art. 294** - As penas serão impostas "ex-officio" ou me- diante representação de autoridade ou pessoas interessadas, e constarão dos as- sentamentos do infrator, para os fins de direito.
+**Art. 294** - As penas serão impostas "ex-officio" ou mediante representação de autoridade ou pessoas interessadas, e constarão dos assentamentos do infrator, para os fins de direito.
 
-**Art. 295** - Quando houver conveniência para o serviço, a pena de suspensão poderá ser convertida em multa, permanecendo o infrator no exercício de seu cargo, com direito à percepção apenas de metade de seus venci- mentos, no tempo correspondente e suspensão.
+**Art. 295** - Quando houver conveniência para o serviço, a pena de suspensão poderá ser convertida em multa, permanecendo o infrator no exercício de seu cargo, com direito à percepção apenas de metade de seus vencimentos, no tempo correspondente e suspensão.
 
 **Art. 296** - No caso do art. 290, letra "'a", a multa cor responderá ao tempo do afastamento, se se tratar de infrator remunerado pelo Es tado.
 
-**Art. 297** - Nos denais casos, a nulta gerá de três (3) a trinta (30) dias dos vencimentos, se o faltoso fôr remunerado pelo Estado, ou de três (3) a trinta (30) dias do salário mínimo local, caso contrário, e pode- rá ser paga até em cinco (5) prestações mensais.
+**Art. 297** - Nos denais casos, a nulta gerá de três (3) a trinta (30) dias dos vencimentos, se o faltoso fôr remunerado pelo Estado, ou de três (3) a trinta (30) dias do salário mínimo local, caso contrário, e poderá ser paga até em cinco (5) prestações mensais.
 
 **Art. 298** - O não pagamento da multa, dentro do prazo
 
-- 92- GOVÊRNO DA PARAIBA de trinta (30) dias após transitar em julgado o ato, de sua imposição ou dentro do prazo de (10) dez dias após o vencimento de cada prestação, importará na sus- pensão, do infrator, por (10) a sessenta (60) dias, independentemente de novo procedimento.
+- 92- GOVÊRNO DA PARAIBA de trinta (30) dias após transitar em julgado o ato, de sua imposição ou dentro do prazo de (10) dez dias após o vencimento de cada prestação, importará na suspensão, do infrator, por (10) a sessenta (60) dias, independentemente de novo procedimento.
 
 **Parágrafo único** - Nessa situação, a importância da nu] ta será descontada dos vencimentos mensais do faltoso, ou cobrada executivamente, mediante inscrição na dívida ativa, conforne o caso.
 
 **Art. 299** - A advertência independe de procedimento pré vio e sera imposta em caréter sigiloso, mediante simples portaria anotada no l1- vro competente.
 
-**Art. 300** - As penas de repreensão e multa dependerão de de sindicâncias sumarias, facultando-se ao infrator o prazo de três (3) dias pa- ra apresentação de defesa, quando poderá juntar provas e arrolar testemunhas, até três (3).
+**Art. 300** - As penas de repreensão e multa dependerão de de sindicâncias sumarias, facultando-se ao infrator o prazo de três (3) dias para apresentação de defesa, quando poderá juntar provas e arrolar testemunhas, até três (3).
 
 **Art. 301** - Nos demais casos, a imposição de pena disci plinar observara o seguinte processo:
 
@@ -1953,13 +1953,13 @@ I - O infrator será notificado, por ofício, para defen der-se da acusação, n
 
 II - Oferecida a defesa, ou sem ela, findo o prazo que correrá do recebimento do ofício, serão ouvidas as testemunhas porventura arro - ladas e se procederão às diligências requeridas, ou que se tornem necessárias, a critério da autoridade competente para o processo;
 
-III - Em seguida, será aberto ao Ministério Público e ao infrator, sucessivamente, o prazo de quarenta e oito (48) horas para ofereci- mento de razões, subindo os autos em seguida para julgamento.
+III - Em seguida, será aberto ao Ministério Público e ao infrator, sucessivamente, o prazo de quarenta e oito (48) horas para oferecimento de razões, subindo os autos em seguida para julgamento.
 
 **Parágrafo único** - No Conselho Superior de Justiça e no Conselho Superior do Ministério Público, o relator, dentro do prazo de três (3) dias, examinará os autos e os passará ao Presidente, que convocará seggão para
 
 GOVERNO DA PARAIBA - 93 - julgamento. Não haverá defesa oral.
 
-**Art. 302** - O infrator será obrigado, sob pena de deso- bediência, a comparecer ao julgamento, quando para ésse fim notificado.
+**Art. 302** - O infrator será obrigado, sob pena de desobediência, a comparecer ao julgamento, quando para ésse fim notificado.
 
 **Art. 303** - Das decisões que impuserem ou deixarem de impor pena disciplinar, cabera recurso, com efeito suspensivo, para o Conselho Superior de Justiça, e das decisões dêste, em primeira instância, caberá recurso, com o mesmo efeito, para o Tribunal Pleno.
 
@@ -1971,9 +1971,9 @@ GOVERNO DA PARAIBA - 93 - julgamento. Não haverá defesa oral.
 
 **Art. 306** - A pena de suspensão acarretará a perda de tôdas as vantagens do cargo e aplicar-se-á desde o momento em que terminar as férias ou licenças, em cujo gôzo estêja, porventura, o faltoso.
 
-**Art. 307** - Quando o tabelião, escrivão oficial ou ou- tro serventuário, demorar ou recursar a fornecer certidão pedida, o interessad o poderá recorrer ao Juiz ou Diretor do Fôro, onde houver, o qual o compelirá a fornecê-la, dentro de vinte e cuatro (24) horas, sob pena de suspensão até trin- ta (30) dias.
+**Art. 307** - Quando o tabelião, escrivão oficial ou outro serventuário, demorar ou recursar a fornecer certidão pedida, o interessad o poderá recorrer ao Juiz ou Diretor do Fôro, onde houver, o qual o compelirá a fornecê-la, dentro de vinte e cuatro (24) horas, sob pena de suspensão até trinta (30) dias.
 
-**Art. 308** - Independentemente da aplicação de qualquer pena, o Juiz de Direito, o Promotor, o Advogado de Ofício, os Serventuários, fun- cionários e auxiliares da justiça poderão ser afastados do exercício do cargo , nas seguintes hipoteses:
+**Art. 308** - Independentemente da aplicação de qualquer pena, o Juiz de Direito, o Promotor, o Advogado de Ofício, os Serventuários, funcionários e auxiliares da justiça poderão ser afastados do exercício do cargo , nas seguintes hipoteses:
 
 GOVÊRNO DA PARAIBA -94-
 
@@ -1983,7 +1983,7 @@ b) pelo tempo da prisão preventiva, pronúncia ou conde nação de que se inter
 
 c) pelo tempo da condenação passada em julgado, de que não resulta a perda do cargo ou função.
 
-**Art. 309** - A imposição de penas disciplinares e do a- fastamento, previstas nesta Lei ou en disciplina específica, exceto a demissão , compete:
+**Art. 309** - A imposição de penas disciplinares e do afastamento, previstas nesta Lei ou en disciplina específica, exceto a demissão , compete:
 
 I - Ao Congelho Superior de Justiça, quanto aos Juizes de Direito, Substitutos e Suplentes;
 
@@ -1995,7 +1995,7 @@ IV - Ao Conselho Superior do Ministério Público, quanto aos Promotores, Adjunt
 
 V - Ao Procurador Geral do Estado, quanto aos funcioná rios da Procuradoria.
 
-**Art. 310** - Salvo nos casos de remoção e demissão, cance la-se a pena disciplinar dos assentamentos do faltoso, se êste não vier a incor- rer em nova falta, dentro de cinco (5) anos, contados da imposição. TITULO VII
+**Art. 310** - Salvo nos casos de remoção e demissão, cance la-se a pena disciplinar dos assentamentos do faltoso, se êste não vier a incorrer em nova falta, dentro de cinco (5) anos, contados da imposição. TITULO VII
 
 CAPÍTULO ÚNICO DA COMISSÃO JUDICIÁRIA
 
@@ -2003,7 +2003,7 @@ CAPÍTULO ÚNICO DA COMISSÃO JUDICIÁRIA
 
 GOVÊRNO DA PARAIBA - 95 - qualquer comarca, poderá ser conissionado un Juiz de Direito de outra comarca, pa ra presidir a instrução criminal e apurar a responsabilidade dos fatos.
 
-**Art. 312** - A Comissão recairá no Juiz que fôr designa- do pelo Tribunal de Justiça, mediante representação do Governador do Estado, de- vidamente motivada.
+**Art. 312** - A Comissão recairá no Juiz que fôr designado pelo Tribunal de Justiça, mediante representação do Governador do Estado, devidamente motivada.
 
 **Art. 313** - Cabe ao Juiz Comissionado indicar ao Chefe do Executivo um dos Promotores do Estado para servir ma Comissão e nomearạad- hoc" o Escrivão. Ao Juiz, Promotor e Escrivão serão asseguradas, além dos venci mentos próprios, diárias pelo tempo em que estiverem afastados das respectiv a s sedes.
 
@@ -2013,7 +2013,7 @@ GOVÊRNO DA PARAIBA - 95 - qualquer comarca, poderá ser conissionado un Juiz de
 
 I - O traslado dos autos, das escrituras e procurações, as cartas de sentença, adjudicação e renissão, os alvarás, mandados, precatórias, as certidões e publicas-formas;
 
-II - As petições e alegações dos advogados provisiona- dos e solicitadores, e as denúncias, libelos, requerimentos e pareceres dos re- presentantes do Ministério Público;
+II - As petições e alegações dos advogados provisiona- dos e solicitadores, e as denúncias, libelos, requerimentos e pareceres dos representantes do Ministério Público;
 
 GOVÊRNO DA PARAIBA - 96 -
 
@@ -2021,13 +2021,13 @@ III - As inquirições de testemunhas e quaisquer atos e têrmos do processo.
 
 **Parágrafo único** - As emendas, entrelinhas e rasuras se rão ressalvadas antes da assinatura, sendo também rubricadas à margem do papel - todas as fôlhas datilografadas ou impressas que não contiveren a assinatura do próprio punho. Nos acórdãos, as ressalvas, e rubricas serão feitas pelo relator.
 
-**Art. 316** - Fica expressamente proíbida a remessa de autos, por particulares. Os autos devem ser enviados pelo correio, em qualquer caso, convenientemente protocolados sob registro, ou por Oficial de Justiça, me- diante carga.
+**Art. 316** - Fica expressamente proíbida a remessa de autos, por particulares. Os autos devem ser enviados pelo correio, em qualquer caso, convenientemente protocolados sob registro, ou por Oficial de Justiça, mediante carga.
 
-**Art. 317** - O Secretário do Tribunal de Justiça, escri- vães e Oficiais do Registro de Casamento, terão, sob pena de responsabilidade, um
+**Art. 317** - O Secretário do Tribunal de Justiça, escrivães e Oficiais do Registro de Casamento, terão, sob pena de responsabilidade, um
 
-livro especial para o lançamento das custas pagas em gêlos do Estado. Dêsse l1- vro, que será devidamente aberto, rubricado e encerrado, serão extraídos os da- dos para as comunicações a serem feitas ao Secretário do Interior e Justiça.
+livro especial para o lançamento das custas pagas em gêlos do Estado. Dêsse l1- vro, que será devidamente aberto, rubricado e encerrado, serão extraídos os dados para as comunicações a serem feitas ao Secretário do Interior e Justiça.
 
-**Art. 318** - Quando se verificar a supressão de comarc a ou distrito, o arquivo do cartório ou cartórios respectivos será entregue ao ti- tular do cartório correspondente da unidade a que ficar pertencendo, indenizados os livros em andamento que não tenham sido pagas pelo Estado.
+**Art. 318** - Quando se verificar a supressão de comarc a ou distrito, o arquivo do cartório ou cartórios respectivos será entregue ao titular do cartório correspondente da unidade a que ficar pertencendo, indenizados os livros em andamento que não tenham sido pagas pelo Estado.
 
 **Art. 319** - Quando se der a criação de comarca os autos,
 
@@ -2051,7 +2051,7 @@ a) - Quatro (4) Juizes de Direito de 3ª entrância;dois (2) Juizes de Direito d
 
 b) - dois (2) escrivães do crime, com vencimentos fixa dos em dois têrços (2/3) dos percebidos pelos juízes com os quais servirêm; sete (7) escrivaes substitutos, com vencimentos classificados no nível F-20; e um (1) porteiro dos auditórios, no vível F-28;
 
-c) - Oito (8) Oficiais de Justiça, nível F-25, que ser- virão nas varas criminais e de menores, e dois (2) Oficiais de Justiça, nível F-15, que servirão como substitutos:
+c) - Oito (8) Oficiais de Justiça, nível F-25, que servirão nas varas criminais e de menores, e dois (2) Oficiais de Justiça, nível F-15, que servirão como substitutos:
 
 d) - Dois (2) Contínuos, nível F-12, e três (3) Serven tes, nível F-8, os quais servirão na Diretoria do Fôro.
 
@@ -2075,11 +2075,11 @@ b) Quatorze (14) Oficiais de Justiça nível F-4 e sete (7) Carcereiros nível "
 
 V - Ficam ainda:
 
-a) 4 Juizes de 2ª entrância que funcionarão nas comar- cas de Patos, Souza, Piancó e Guarabira;
+a) 4 Juizes de 2ª entrância que funcionarão nas comarcas de Patos, Souza, Piancó e Guarabira;
 
 b) 6 Advogados de Ofício que funcionarão nas comarca s de Patos, Souza, Pianco, Cajazeiras, Guarabira e Santa Rita;
 
-c) 4 Promotores de 2ª entrância nas Comarcas referidas na letra "a". § le - Os atuais cartórios distritais, das sedes dos municípios elevados a comarcas, ficas considerados como Cartório do Registro Ci- vil das Pessoas Naturais, cujos titulares passarão a ser oficiais do Registro Ci vil das Pessoas Naturais, . (VETADO).
+c) 4 Promotores de 2ª entrância nas Comarcas referidas na letra "a". § le - Os atuais cartórios distritais, das sedes dos municípios elevados a comarcas, ficas considerados como Cartório do Registro Civil das Pessoas Naturais, cujos titulares passarão a ser oficiais do Registro Ci vil das Pessoas Naturais, . (VETADO).
 
 **§ 28** - Havera, ainda, em cada comarca criada, os se - guintes oficiais de Justiça, não remunerados pelo Estado:
 
@@ -2101,7 +2101,7 @@ c) Um (1) Depositário Público, acumulando as funções de Avaliador Judicial.
 
 **Parágrafo único** - ... (VETADO).
 
-**Art. 235** - Excetuando-se os cargos da Magistratura e Mi nistério Público, os cargos criados nesta Lei serão isolados de provimento efeti- vo de livre nomeação do Governador do Estado.
+**Art. 235** - Excetuando-se os cargos da Magistratura e Mi nistério Público, os cargos criados nesta Lei serão isolados de provimento efetivo de livre nomeação do Governador do Estado.
 
 **Parágrafo único** - Não será recebido o compromisso de pessoa nomeada para o carço de Oficial de Justiça que não comprove ter conclui do o curso primário.
 
@@ -2109,7 +2109,7 @@ c) Um (1) Depositário Público, acumulando as funções de Avaliador Judicial.
 
 I - Cartório do 18 Ofício, cujo titular será o 1l Tabe- l1ão Oficial do Registro de Imóveis da 1ª Zona e do Registro de Títulos e Documen tos, das Pessoas Jurídicas, e dos Protestos, de Comércio, Órfãos e Ausentes e Es-
 
-GOVÊRNO DA PARAIBA - 100 - crivão do le Ofício Cível, funcionando nos feitos que lhe couberem por distribui- ção;
+GOVÊRNO DA PARAIBA - 100 - crivão do le Ofício Cível, funcionando nos feitos que lhe couberem por distribuição;
 
 II - Cartório do 28 Ofício, cujo Titular, será o 28 Tabe 11ão Oficial do Registro de Imóveis da 2ª Zona, e do Registro de Títulos e documen tos, das Pessoas Jurídicas, e dos Protestos, e Escrivão do 2ª Ofício Cível, Es - crivão do Juri, Execuções Criminais, "Habeas-Corpus", e denais, feitos que lhe couberem por distribuição.
 
@@ -2117,9 +2117,9 @@ II - Cartório do 28 Ofício, cujo Titular, será o 28 Tabe 11ão Oficial do Reg
 
 **Parágrafo único** - O Cartório atualmente existente terá cono Titular o Tabelião do Único Ofício da Comarca de Cuité, que passará a ser o 1º Tabelião.
 
-**Art. 328** - A lª Zona do Registro de Imóveis terá os se guintes limites: "tôda a área da Comarca de Cuité, que fica ao Norte da Rodovia , em construção, pelo D.N.O.C.S., Temígio-Carnauba dos Dantas; partindo do local on de a Rodovia intercepta os limites dos Municípios de Barra de Santa Rosa e Rení - gio, até o local onde ela encontra a Estrada carroçável municipal que liga o Dis- trito de Sossêgo à séde da Comarca de Cuité, seguindo daí até a Rodovia do D.E.Rạ nas proximidades do Povoado Jacú, estrada esta que servirá de limite Norte-Sul até a sua entrada na Avenida 15 de Novembro, da Cidade de Cuité, inclusive o lei- to desta artéria (largo do antigo mercado), ben como o leito da travessa Pedro Viana, e ainda as Ruas João Pessoa, Epitácio Pessoa e 25 de Janeiro, continuando pela Rodovia do D.E.R. até os limites do Município de Nova Floresta-Picui, passan do, na Cidade de Nova Floresta, pelo leito da Rua Prefeito Felinto Florentino de Azevedo".
+**Art. 328** - A lª Zona do Registro de Imóveis terá os se guintes limites: "tôda a área da Comarca de Cuité, que fica ao Norte da Rodovia , em construção, pelo D.N.O.C.S., Temígio-Carnauba dos Dantas; partindo do local on de a Rodovia intercepta os limites dos Municípios de Barra de Santa Rosa e Rení - gio, até o local onde ela encontra a Estrada carroçável municipal que liga o Distrito de Sossêgo à séde da Comarca de Cuité, seguindo daí até a Rodovia do D.E.Rạ nas proximidades do Povoado Jacú, estrada esta que servirá de limite Norte-Sul até a sua entrada na Avenida 15 de Novembro, da Cidade de Cuité, inclusive o leito desta artéria (largo do antigo mercado), ben como o leito da travessa Pedro Viana, e ainda as Ruas João Pessoa, Epitácio Pessoa e 25 de Janeiro, continuando pela Rodovia do D.E.R. até os limites do Município de Nova Floresta-Picui, passan do, na Cidade de Nova Floresta, pelo leito da Rua Prefeito Felinto Florentino de Azevedo".
 
-**Art. 329** - A 2ª Zona do Registro de Imóveis tera os se- guintes limites: " observados os limites estabelecidos no Artigo anterior, compre endem tôda a área da Comarca de Cuité, que fica situada ao Sul".
+**Art. 329** - A 2ª Zona do Registro de Imóveis tera os seguintes limites: " observados os limites estabelecidos no Artigo anterior, compre endem tôda a área da Comarca de Cuité, que fica situada ao Sul".
 
 **Art. 330** - Os Juizes darão audiências ordinárias e ex -
 
@@ -2127,11 +2127,11 @@ GOVÊRNO DA PARAIBA - 101- traordinárias, de acôrdo com as necessidades do rá
 
 **§ 20** - Nenhum feito sentencioso poderá ser retirado da "Pauta de Audiências", senão por despacho motivado ou a requerimento das partes, havendo acôrdoa
 
-**§ 32** - As audiências serão contínuas e não sendo possí vel se concluir de uma so vêz a instrução e julgamento, por motivo justificado e declarado no têrmo de audiência, o juiz marcará outra de continuação para o pri- meiro dia desempedido, ficando logo intimados as partes, procuradores, testemu - nhas e peritos (CPC, art. 270).
+**§ 32** - As audiências serão contínuas e não sendo possí vel se concluir de uma so vêz a instrução e julgamento, por motivo justificado e declarado no têrmo de audiência, o juiz marcará outra de continuação para o primeiro dia desempedido, ficando logo intimados as partes, procuradores, testemu - nhas e peritos (CPC, art. 270).
 
 **§ 4º** - O não cumprimento da obrigação funcional do pre sente artigo e seus parágrafos, provocará uma correição especial ex-ofício, ou a requerinento das partes ou seus procuradores, prejudicados.
 
-**Art. 331** - Os Juizes poderão ordenar, por tempo deter- minado, o estagio de serventuários para que se habilitem devidamente nos servi - ços cartorarios, denunciando os recalcitrantes ou irrecuperáveis.
+**Art. 331** - Os Juizes poderão ordenar, por tempo determinado, o estagio de serventuários para que se habilitem devidamente nos servi - ços cartorarios, denunciando os recalcitrantes ou irrecuperáveis.
 
 **Art. 332** - Os juizes não poderão devolver requerimen - tos ou petições das partes ou seus procuradores sem proferir despacho escrito ,
 
@@ -2139,9 +2139,9 @@ GOVÊRNO DA PARAIBA - 102 - nem tão pouco retardar ou protocolar decisões alé
 
 **Art. 333** - O escrivão do feito, em gráu de recurso pode rá receber o preparo respectivo, remetendo-o a Secretaria do Tribunal de Justiça, com certidão de tal fato nos autos (CPC, arts. 827 e870.)
 
-**Art. 334** - Petições requerimentos, representações, memo riais, reclamações ou denúncias contra atos abusivos de autoridades, serventuá - rios ou auxiliares do Poder Judiciário estão isentos de sêlos, custas e emolumen- tos •
+**Art. 334** - Petições requerimentos, representações, memo riais, reclamações ou denúncias contra atos abusivos de autoridades, serventuá - rios ou auxiliares do Poder Judiciário estão isentos de sêlos, custas e emolumentos •
 
-**Art. 335** - O Magistrado que se ausentar da sede sem trans mitir o exercicio do cargo ao substituto legal, perderá os vencimentos correspon- dentes aos dias afastados e incorrerá na multa de cinco (5) mil e vinte (20) mil cruzeiros, imposta pelo Consêlho Disciplinar da Magistratura.
+**Art. 335** - O Magistrado que se ausentar da sede sem trans mitir o exercicio do cargo ao substituto legal, perderá os vencimentos correspondentes aos dias afastados e incorrerá na multa de cinco (5) mil e vinte (20) mil cruzeiros, imposta pelo Consêlho Disciplinar da Magistratura.
 
 **Art. 336** - O Cartório do 1° Ofício da Comarca de Caba - ceiras passará a ser o Cartório do único ofício da Comarca de Boqueirão, respeita das as suas privatividades e acrescidas mais das de Oficial de Registro Geral de Imóveis, Escrivão Privativo do Juri e Protestos.
 
@@ -2153,15 +2153,15 @@ GOVÊRNO DA PARAIBA - 102 - nem tão pouco retardar ou protocolar decisões alé
 
 GOVÊRNO DA PARAIBA - 103 -
 
-**Art. 339** - A partir da instalação das varas criadas na Capital e en Campina Grande, os feitos en andamento, que pasgarem à competência privativa de outro juiz, ou em que o juiz processante perca a sua privatividade, gerão remetidos ao juiz competente, ou distribuidos, conforme o caso. Paragrafo 1º - Não se incluem na determinação acima, os feitos cíveis, cuja instrução tenha sido iniciada em audiência, e os feitos cri- minais conclusos para julgamento ou para êsse fim convertidos en diligência. Parágrafo 29 - Nas comarcas de Patos, Piancó, Souza e Guarabira os feitos en andamento permanecerão sob a competência do juiz proces - sante dos mesmos, devendo as novas demandas serem distribuidas para ambas as Va- ras.
+**Art. 339** - A partir da instalação das varas criadas na Capital e en Campina Grande, os feitos en andamento, que pasgarem à competência privativa de outro juiz, ou em que o juiz processante perca a sua privatividade, gerão remetidos ao juiz competente, ou distribuidos, conforme o caso. Paragrafo 1º - Não se incluem na determinação acima, os feitos cíveis, cuja instrução tenha sido iniciada em audiência, e os feitos criminais conclusos para julgamento ou para êsse fim convertidos en diligência. Parágrafo 29 - Nas comarcas de Patos, Piancó, Souza e Guarabira os feitos en andamento permanecerão sob a competência do juiz proces - sante dos mesmos, devendo as novas demandas serem distribuidas para ambas as Varas.
 
 **Art. 340** - ... (VETADO).
 
-**Art. 341** - Os Juizes de Diretto deverão enviar, dentro de 1?0 dias a contar da vigência desta lei, à Corregedoria e à Secretaria do In- terior e Justiça, relações nominais dos Escreventes e auxiliares de Cartório não remunerados em exercício na Comarca e de que constem o carço, data de nomeação ou admissão, posse e exercício.
+**Art. 341** - Os Juizes de Diretto deverão enviar, dentro de 1?0 dias a contar da vigência desta lei, à Corregedoria e à Secretaria do Interior e Justiça, relações nominais dos Escreventes e auxiliares de Cartório não remunerados em exercício na Comarca e de que constem o carço, data de nomeação ou admissão, posse e exercício.
 
 **Art. 342** - É facultado aos atuais titulares das varas da Capital e de Campina Grande o direito de opção pelas varas recén-criadas, o que deverá ser recuerido ao Tribunal de Justiça, dentro do prazo de dez (10) dias contados da data da publicação da presente Lei. Havendo mais de un recuerimento no mesmo sentido, terá preferência o Juiz mais antigo na comarca.
 
-**Art. 343** - Dentro de igual prazo cabe o direito de opção aos Oficiais de Justiça para a classificação nas varas criminais e de me- nores, respeitado idêntico critério de preferência.
+**Art. 343** - Dentro de igual prazo cabe o direito de opção aos Oficiais de Justiça para a classificação nas varas criminais e de menores, respeitado idêntico critério de preferência.
 
 **Art. 344** - Os casos omissos nesta Lei serão regulados pelas leis processuais, Estatuto dos Funcionários Públicos Civis do Estado, Regis mentos Internos do Tribunal de Justiça e da Procuradoria Geral do Estado, e das suas respectivas secretarias.
 
@@ -2169,15 +2169,15 @@ GOVÊRNO DA PARAIBA ~ 104 -
 
 **Art. 345** - É o Chefe do Poder Executivo autorizado a abrir crédito especial até a importância de Q$ 250.000.000 (duzentos e cincoenta milhões de cruzeiros), para atender às despêsas com a execução desta Lei que en trará en vigôr na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 4 de Junho de 1965. 772 da Proclanação da República.
 
-GOVERNO DA PARAIBA VETO PARCIAL No uso das atribuições que me confere o Artigo 52, inciso II, da Constituição do Estado, e na forma do § 18, do Art. 33, da Carta Magna Esta- dual, veto parcialmente o Decreto Legislativo nº 74, de 3 do corrente mês, origi nário do Anteprojeto de Lei nº 92/65, que dispõe sôbre a Organização Judiciar 1 a do Estado. Veto, no Art. 8º, a elevação a 2ª entrância das Comarcas de Cuité, Pilar, Cruz do Espírito Santo, Cabedêlo, Pedras de Fôgo e Solânea. O An- teprojeto, oriundo do Poder Executivo, recomendava a promoção à 2ª entrância as Comarcas de Ingá, Sapé e Araruna. O Poder Legislativo, preservando um direito que lhe é peculiar, entendeu que outras Comarcas mereciam igual tratamento. No entanto, os estudos promovidos quando da elaboração da Men sagem referida, testemunham que o movimento forense das Comarcas acrescidas não justificam a elevação pleiteada. O têrmo "3", iserto no § 1º, do Art. 128, imprimiria uma in- disfarçavel injustiça se sobrelevasse, uma vez que, o advogado de ofício de en- trância inferior teria a percepção de vencimentos e vantágens inerentes à 3ª en trância. O parágrafo único do Art. 149 que atribui Escrivanias ao Re- gistro de Imóveis colide frontalmente con as sugestões do Poder Judiciário, pres- tigiadas pelo Poder Executivo, consubstanciando-as no Anteprojeto. O parágrafo único do Art. 154 disciplina a indicação, por par te do titular do Escrivão Substituto, adiantando-se que a aludida indicação deve ria ser feita com o aproveitamento dos Escreventes já existentes. Ora, o Escri- vão Substituto é antes de tudo um cargo de confiança do titular, não podendo o mesmo ficar cerceado no seu direito de escolher.
+GOVERNO DA PARAIBA VETO PARCIAL No uso das atribuições que me confere o Artigo 52, inciso II, da Constituição do Estado, e na forma do § 18, do Art. 33, da Carta Magna Estadual, veto parcialmente o Decreto Legislativo nº 74, de 3 do corrente mês, origi nário do Anteprojeto de Lei nº 92/65, que dispõe sôbre a Organização Judiciar 1 a do Estado. Veto, no Art. 8º, a elevação a 2ª entrância das Comarcas de Cuité, Pilar, Cruz do Espírito Santo, Cabedêlo, Pedras de Fôgo e Solânea. O Anteprojeto, oriundo do Poder Executivo, recomendava a promoção à 2ª entrância as Comarcas de Ingá, Sapé e Araruna. O Poder Legislativo, preservando um direito que lhe é peculiar, entendeu que outras Comarcas mereciam igual tratamento. No entanto, os estudos promovidos quando da elaboração da Men sagem referida, testemunham que o movimento forense das Comarcas acrescidas não justificam a elevação pleiteada. O têrmo "3", iserto no § 1º, do Art. 128, imprimiria uma in- disfarçavel injustiça se sobrelevasse, uma vez que, o advogado de ofício de entrância inferior teria a percepção de vencimentos e vantágens inerentes à 3ª en trância. O parágrafo único do Art. 149 que atribui Escrivanias ao Registro de Imóveis colide frontalmente con as sugestões do Poder Judiciário, pres- tigiadas pelo Poder Executivo, consubstanciando-as no Anteprojeto. O parágrafo único do Art. 154 disciplina a indicação, por par te do titular do Escrivão Substituto, adiantando-se que a aludida indicação deve ria ser feita com o aproveitamento dos Escreventes já existentes. Ora, o Escrivão Substituto é antes de tudo um cargo de confiança do titular, não podendo o mesmo ficar cerceado no seu direito de escolher.
 
-GOVÊRNO DA PARAIBA - 2 - Frente ao expôsto, a matéria não merece sanção. A expressão "federal ou"' informativa do Artigo 196, cria uma situação de evidente desvantágem para o Erário Estadual. Na verdade, impossível se me afiçura vincular os direitos da Justiça Estadual às vantágens conferidas pe la União, em face dos profundos desníveis financeiros que apresenta o Erário Fede- ral em relação aos Estados Membros. O Art. 199 - confere privilégios que não consultam ao interêg se público. Os capítulos da Aposentadoria e Disponíbilidade já se encontram, nêg te mesmo Estatuto, exaustivamente disciplinados. A expressão 'equivalente a 2/3 do titular do cargo", do § 12
+GOVÊRNO DA PARAIBA - 2 - Frente ao expôsto, a matéria não merece sanção. A expressão "federal ou"' informativa do Artigo 196, cria uma situação de evidente desvantágem para o Erário Estadual. Na verdade, impossível se me afiçura vincular os direitos da Justiça Estadual às vantágens conferidas pe la União, em face dos profundos desníveis financeiros que apresenta o Erário Federal em relação aos Estados Membros. O Art. 199 - confere privilégios que não consultam ao interêg se público. Os capítulos da Aposentadoria e Disponíbilidade já se encontram, nêg te mesmo Estatuto, exaustivamente disciplinados. A expressão 'equivalente a 2/3 do titular do cargo", do § 12
 
-Art. 208, expressa un equívoco grosseiro. Com efeito, os Suplentes de Juiz e Ad- juntos de Promotores Leiços, desfrutam de umagituação privilegiada em relação a titulados e acadêmicos, quando no exercício das mesmas funções. O têrmo "za" do Art. 209, não merece aprovação pelos mesmos no tivos que informaram o veto ao § 12, do Artigo 128. Veto o § 32, do Art. 215, e o n° III, do Artigo 251 e seu pará grafo único por contrariarem o interêsse público. O símbolo atribuído aos Oficiais do Registro Civil das Comar - cas recém-criadas - Nível F-2 - autorizado pelo § 12, do Art. 323, representa um privilégio em relação aos titulares dos mesmos cartórios nas Comarcas de la en- trância, que desfrutam apenas das vantagens do símbolo F-1. Deixo de dar sanção em todos os seus têrmos ao parágrafo único do Art. 324, que equipara para todos os efeitos,o cargo de Diretor da Secretaria da Ordem dos Advogados, ao de Sub-Secretario do Tribunal de Justiça. Em primeiro lugar, trata-se de matéria estranha ao Anteprojeto encaminhado a apreciaçao da Colenda Assembléia Legislativa. Além disso, não há absoluta equivalência de atribuições nem mesmo quanto ao vulto e ao gráu de responsabilidade do cargo de Diretor da Secre- taria da Ordem dos Advogados, con o de Sub-Secretario do Tribunal de Justiça do
+Art. 208, expressa un equívoco grosseiro. Com efeito, os Suplentes de Juiz e Adjuntos de Promotores Leiços, desfrutam de umagituação privilegiada em relação a titulados e acadêmicos, quando no exercício das mesmas funções. O têrmo "za" do Art. 209, não merece aprovação pelos mesmos no tivos que informaram o veto ao § 12, do Artigo 128. Veto o § 32, do Art. 215, e o n° III, do Artigo 251 e seu pará grafo único por contrariarem o interêsse público. O símbolo atribuído aos Oficiais do Registro Civil das Comar - cas recém-criadas - Nível F-2 - autorizado pelo § 12, do Art. 323, representa um privilégio em relação aos titulares dos mesmos cartórios nas Comarcas de la entrância, que desfrutam apenas das vantagens do símbolo F-1. Deixo de dar sanção em todos os seus têrmos ao parágrafo único do Art. 324, que equipara para todos os efeitos,o cargo de Diretor da Secretaria da Ordem dos Advogados, ao de Sub-Secretario do Tribunal de Justiça. Em primeiro lugar, trata-se de matéria estranha ao Anteprojeto encaminhado a apreciaçao da Colenda Assembléia Legislativa. Além disso, não há absoluta equivalência de atribuições nem mesmo quanto ao vulto e ao gráu de responsabilidade do cargo de Diretor da Secretaria da Ordem dos Advogados, con o de Sub-Secretario do Tribunal de Justiça do
 
-GOVÊRNO DA PARAIBA - 3 - do Estado, agora privativo de bacharel em direito e equiparado ao cargo de Juiz de Direito de 2ª entrância, (Parágrafo unico do Art. 186, do mesmo Decreto Le- gislativo). Não se obtém efeitos análogos de funções diferentes. O veto ao Art. 337 se impõe, porque atribui salário de fanf lia a Serventuário não remunerado pelo Estado. Oponho ainda meu veto ao Art. 340, que confere aos titulares de cartorios distritais vencimentos correspondentes ao nível F-l, por já perce- berem remuneração por lei anteriormente fixada. Devolva-se o Decreto em análise ao Poder Legislativo acompa- nhado das razões do veto parcial para os fins constitucionais. Palácio da Redenção, 4 de Junho de 1965, 772 da Proclamação da República.
+GOVÊRNO DA PARAIBA - 3 - do Estado, agora privativo de bacharel em direito e equiparado ao cargo de Juiz de Direito de 2ª entrância, (Parágrafo unico do Art. 186, do mesmo Decreto Legislativo). Não se obtém efeitos análogos de funções diferentes. O veto ao Art. 337 se impõe, porque atribui salário de fanf lia a Serventuário não remunerado pelo Estado. Oponho ainda meu veto ao Art. 340, que confere aos titulares de cartorios distritais vencimentos correspondentes ao nível F-l, por já perceberem remuneração por lei anteriormente fixada. Devolva-se o Decreto em análise ao Poder Legislativo acompanhado das razões do veto parcial para os fins constitucionais. Palácio da Redenção, 4 de Junho de 1965, 772 da Proclamação da República.
 
-GOVÊRNO DA PARAIBA TABELA A QUE SE REFERE O ARTIGO 22, DA LEI Nº 3322, DE 4 DE JUNHO DE 1965 CLASSIFICAÇÃO DAS COMARCAS TERCEIRA ENTRÂNCIA: 1 - João Pessoa, compreendendo os municípios de Alhandra, Pitimbú e Conde. 2 - Campina Grande, compreendendo os municípios de Laçoa Sêca e Massaranduba. SEGUNDA ENTRANCIA: 1 - Santa Rita, compreendendo o Municipio de Lucena 2 - Sapé, compreendendo Mari 3 - Araruna, compreendendo Tavima e Cacimba de Dentro 4 - Cuité, compreendendo Nova Floresta e Barra de Santa Rosa 5 - Pilar, compreendendo Gurinhen, Juripiranga, São Miguel de Taipu e Caldas Brandão. 6 - Cruz do Espírito Santo 7 - Cabedêlo 8 - Pedras de Fôgo, compreendendo Caaporã 9 - Solânea 10 - Itabaiana, compreendendo Salgado de São Félix e Mogeiro 11 - Mamanguape, compreendendo Itapororoca, Mataraca e Baía da Traição 12 - Alagoa Grande, compreendendo Juarez Tavora 13 - Guarabira, compreendendo Araçagí, Cuitegí e Pilõesinho 14 - Areia, compreendendo Renígio 15 - Bananeiras, compreendendo Borborema e Dona Inêz; 16 - Umbuzeiro, compreendendo Natuba; 17 - São João do Garirí, compreendendo Congo, São José dos Cordeiros, e Gurjão; 18 - Picuí, compreendendo Cubati, Pedra Lavrada, Frei Martinho e Nova Palmeira; 19 - Patos, compreendendo Salgadinho, Santa Terezinha, Passagem, São José de Pi- ranhas, Cacinba de Areia, São Jose do Bonfim e Quixaba; 20 - Monteiro, compreendendo São Sebastião do Umbuzeiro, Canalaú e São João do Tigre;
+GOVÊRNO DA PARAIBA TABELA A QUE SE REFERE O ARTIGO 22, DA LEI Nº 3322, DE 4 DE JUNHO DE 1965 CLASSIFICAÇÃO DAS COMARCAS TERCEIRA ENTRÂNCIA: 1 - João Pessoa, compreendendo os municípios de Alhandra, Pitimbú e Conde. 2 - Campina Grande, compreendendo os municípios de Laçoa Sêca e Massaranduba. SEGUNDA ENTRANCIA: 1 - Santa Rita, compreendendo o Municipio de Lucena 2 - Sapé, compreendendo Mari 3 - Araruna, compreendendo Tavima e Cacimba de Dentro 4 - Cuité, compreendendo Nova Floresta e Barra de Santa Rosa 5 - Pilar, compreendendo Gurinhen, Juripiranga, São Miguel de Taipu e Caldas Brandão. 6 - Cruz do Espírito Santo 7 - Cabedêlo 8 - Pedras de Fôgo, compreendendo Caaporã 9 - Solânea 10 - Itabaiana, compreendendo Salgado de São Félix e Mogeiro 11 - Mamanguape, compreendendo Itapororoca, Mataraca e Baía da Traição 12 - Alagoa Grande, compreendendo Juarez Tavora 13 - Guarabira, compreendendo Araçagí, Cuitegí e Pilõesinho 14 - Areia, compreendendo Renígio 15 - Bananeiras, compreendendo Borborema e Dona Inêz; 16 - Umbuzeiro, compreendendo Natuba; 17 - São João do Garirí, compreendendo Congo, São José dos Cordeiros, e Gurjão; 18 - Picuí, compreendendo Cubati, Pedra Lavrada, Frei Martinho e Nova Palmeira; 19 - Patos, compreendendo Salgadinho, Santa Terezinha, Passagem, São José de Piranhas, Cacinba de Areia, São Jose do Bonfim e Quixaba; 20 - Monteiro, compreendendo São Sebastião do Umbuzeiro, Canalaú e São João do Tigre;
 
 - 2- GOVÊRNO DA PARAIBA 21 - Pombal, compreendendo Lagoa e Paulista; 22 - Piancó, compreendendo Santana dos Garrotes, Nova Olinda, Boqueirão dos Cô chos e Aguiar; 23 - Itaporanga, compreendendo Serra Grande, São José de Caiana e Pedra Branca; 24 - Princesa Isabel, compreendendo Manaíra; 25 - Sousa, compreendendo São José da Lagoa Tapada, Nazarezinho, Santa Cruz e Lag tro; 26 - Catolé do Rocha, compreendendo Bom Sucesso, Jericó e Riacho dos Cavalos; 27 - Cajazeiras, compreendendo Cachoeira dos Indios e Bom Jesus. PRIMEIRA ENTRANCIA: 1 - São Mamede 2 - São Bento 3 - São Boa Ventura, compreendendo Diamante e Curral Velho; 4 - Boqueirão 5 - Prata 6 - Mulungu 7 - Bayeux 8 - Serraria, compreendendo Arara 9 - Alagoa Nova, compreendendo São Sebastião da Lagoa de Roça; 10 - Caiçara, compreendendo Serra da Raiz, Lagoa de Dentro e Duas Estradas;
 

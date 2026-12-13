@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOAO PESSOA, P.B.
 
-LEI N° 189, DE 9 DE NOVEMBRO DE 1948 AutorIza o Govêrno do Estado a abrir um credito especial de...... A 200.000,00 (Duzentos mil cruzeiros) destinado a construçao de um predio, na cidade de Monteiro, para instala- çao do Posto de Higiene.
+LEI N° 189, DE 9 DE NOVEMBRO DE 1948 AutorIza o Govêrno do Estado a abrir um credito especial de...... A 200.000,00 (Duzentos mil cruzeiros) destinado a construçao de um predio, na cidade de Monteiro, para instalaçao do Posto de Higiene.
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a abrir o credito especial de @ 200.000,00 ( Duzentos m11 cru- zeiros ), para construção de um prédio, destinado ao Posto de Higiene na cidade de Monteiro, em terreno a ser doado pêla Pre feitura do mesmo Município.
+**Art. 18** - Fica o Govêrno do Estado autorizado a abrir o credito especial de @ 200.000,00 ( Duzentos m11 cruzeiros ), para construção de um prédio, destinado ao Posto de Higiene na cidade de Monteiro, em terreno a ser doado pêla Pre feitura do mesmo Município.
 
-**Art. 28** - Revogam-se as disposições em contrá - rio• Paço da Assembléia Legislativa do Estado da Pa- raiba, em 9 de Novembro de 1948. Huie de isolant, Jero Gritana Frang
+**Art. 28** - Revogam-se as disposições em contrá - rio• Paço da Assembléia Legislativa do Estado da Paraiba, em 9 de Novembro de 1948. Huie de isolant, Jero Gritana Frang
 
 PUBLICADA No Diário DESeStI de de MP9aitro se 1948. Dra do 2243- T SecretaFie

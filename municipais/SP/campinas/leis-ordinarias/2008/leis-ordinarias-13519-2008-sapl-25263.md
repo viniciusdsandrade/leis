@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/25263"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/25263/25263_texto_integral.pdf"
 sha256_fonte: "e14986672a4cb3139c84c96bccd938a58ff0ef021976ff67932d9b5d76297a22"
-sha256_texto: "c598e4320cc43c9877820e1d784ea3636e4709eb4a35e433dc7bbf4564934a17"
+sha256_texto: "ae60d99901d77e550b2d8e2b448142e73a5f0ff459e49b8f76e97c9a9ec3fc85"
 baixado_em: "2026-10-22"
 ---
 
@@ -81,7 +81,7 @@ b) saúde dos subitens 4.01, 4.02 e 4.03 da lista anexa; .......................
 
 **§ 1º** – Os serviços de que trata a alínea “b” do inciso II do caput são todos aqueles relativos à saúde, assistência médica e congêneres, prestados pelos hospitais, clínicas, laboratórios, sanatórios, manicômios, casas de saúde, prontos-socorros, ambulatórios e congêneres, exceto os serviços previstos nos subitens 4.22 e 4.23 da lista anexa.
 
-**§ 2º** – Para fins de aplicação da alíquota prevista na alínea “b” do inciso Ii do caput, considera- se:
+**§ 2º** – Para fins de aplicação da alíquota prevista na alínea “b” do inciso Ii do caput, considera-se:
 
 I – clínica, o estabelecimento que possui estrutura material e de pessoal destinada a atender à internação de pacientes, licenciado pelo órgão de vigilância sanitária competente para prestação de serviços de atividades de atendimento hospitalar;
 

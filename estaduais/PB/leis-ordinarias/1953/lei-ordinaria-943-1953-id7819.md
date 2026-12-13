@@ -25,9 +25,9 @@ O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e
 
 **Parágrafo único** - Os cargos provisórios serão extintos à medida que se verificarem promoção da classe inicial para a imediata.
 
-**Art. 20** - Consideram-se dotados os cargos pro visórios criados por esta Lei com a dotação dos cargos sem ocu - pante que integram as classes superiores da carreira de Estatís- tico-Auxiliar.
+**Art. 20** - Consideram-se dotados os cargos pro visórios criados por esta Lei com a dotação dos cargos sem ocu - pante que integram as classes superiores da carreira de Estatístico-Auxiliar.
 
-**Art. 3º** - Com o preenchimento dos cargos pro- visórios da classe C, na forma do previsto no art1go 78 da Lein° 556, ficam extintas as correspondentes funções de extranumerári- os lotados no Departamento Estadual de Estatística.
+**Art. 3º** - Com o preenchimento dos cargos provisórios da classe C, na forma do previsto no art1go 78 da Lein° 556, ficam extintas as correspondentes funções de extranumerários lotados no Departamento Estadual de Estatística.
 
 **Art. 40** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 26 de outubro de 1953; 659 da Proclamação da Repú-
 

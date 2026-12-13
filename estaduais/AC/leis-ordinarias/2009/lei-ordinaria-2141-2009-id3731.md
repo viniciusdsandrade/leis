@@ -23,7 +23,7 @@ Altera a Lei n° 1.693, de 21 de dezembro de 2005. GOVERNADOR DO ESTADO DO ACRE 
 
 **Art. 1°** Os arts. 4°, 6°, 7° e 8° da Lei n° 1.693, de 21 de dezembro de 2005, passam a vigorar com a seguinte redação: "Art. 4º Os Polos e Quintais Agroflorestais poderão ser criados e implantados tanto em áreas de propriedade do Estado do Acre quanto de terceiros, pessoas jurídicas, de direito público ou de direito privado..
 
-**§ 1°** A implantação de Polos e Quintais Agroflorestais em imóveis de propriedade de terceiros dependerá da comprovação de que os mesmos encontram- se livres e desembaraçados e de prévia cessão ou concessão de direito real de uso em favor do Estado do Acre, devidamente registrada junto à respectiva matricula imobiliária, com expressa autorização para outorga do direito real de uso em favor dos beneficiários dos referidos programas.
+**§ 1°** A implantação de Polos e Quintais Agroflorestais em imóveis de propriedade de terceiros dependerá da comprovação de que os mesmos encontram-se livres e desembaraçados e de prévia cessão ou concessão de direito real de uso em favor do Estado do Acre, devidamente registrada junto à respectiva matricula imobiliária, com expressa autorização para outorga do direito real de uso em favor dos beneficiários dos referidos programas.
 
 **§ 2º** A concessão de direito real de uso em favor dos beneficiários dos programas de Polos e Quintais Agroflorestais, cujos imóveis sejam de propriedade de terceiros, não poderá ultrapassar o prazo da cessão ou concessão outorgada por estes em favor do Estado do Acre.
 

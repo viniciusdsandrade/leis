@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143656
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143656/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143656"
-sha256_texto: "f1e7fc2f963273621f704de39df5d7c583f9e4d501014a87743b31ea4ebc8e9b"
+sha256_texto: "1cec351d15ef4c7e1d10940f2c4551e320c0f29e1a385a4b7c802e9c461ca19a"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98065, de 20 de março de 2025
@@ -75,7 +75,7 @@ Produtos e preparações à base de elementos químicos ou de seus 3824.99.7 com
 
 3824.99.74 cádmio ou de óxido ferroso férrico, próprios para a fabricação de acumuladores alcalinos Preparações utilizadas na elaboração de meios de cultura; trocadores de 3824.99.75 íons para o tratamento de águas; preparações à base de zeólitas artificiais Compostos absorventes à base de metais para aperfeiçoar o vácuo nos 3824.99.76 tubos ou válvulas elétricas 3824.99.77 Adubos (fertilizantes) foliares que contenham zinco ou manganês Preparações à base de óxido de alumínio e óxido de zircônio, com um 3824.99.78 conteúdo de óxido de zircônio igual ou superior a 20 %, em peso; preparações de óxido de alumínio com óxido de lantânio 3824.99.79 Outros
 
-16. Por não estar contemplado em nenhum dos textos demais dos subitens, o produto insere- se no subitem residual “Outros”, classificando-se no código NCM 3824.99.79. 17. O código NCM 3824.99.79 apresenta um Ex-Tarifário da Tipi:
+16. Por não estar contemplado em nenhum dos textos demais dos subitens, o produto insere-se no subitem residual “Outros”, classificando-se no código NCM 3824.99.79. 17. O código NCM 3824.99.79 apresenta um Ex-Tarifário da Tipi:
 
 3824.99.79 Outros Ex 01 - Micronutrientes
 

@@ -25,7 +25,7 @@ CAPITULOU DAS DISPOSIÇÕES PRELIMINARES Art. I' Fica implantadoo Programade Reg
 
 Art. 2' Para os efeitos desta Lei, entende-se por
 
-1 - Á.rea de PreservaçãoPemlanente: área protegida, coberta ou não por vegetaçãonativa, com a ftlnção ambiental de preservar os recursos hídricos, a paisagem, a estabilidade geológica e a biodiversidade, facilitar o fluxo gênico de fauna e flora, proteger o solo e assegurar o bem- estar das populações humanas;
+1 - Á.rea de PreservaçãoPemlanente: área protegida, coberta ou não por vegetaçãonativa, com a ftlnção ambiental de preservar os recursos hídricos, a paisagem, a estabilidade geológica e a biodiversidade, facilitar o fluxo gênico de fauna e flora, proteger o solo e assegurar o bem-estar das populações humanas;
 
 11- Área de ReservaLegal: árealocalizada no interior de uma propriedade:ou posserural, delimitada nos termos do art. 12 da Lei n. 12.651, de 25 de maio de 2012, com a função de asseguraro uso económicode modo sustentáveldos recursosnaturais(llo imóvel rural. auxiliar a conservação e a reabilitação dos processos ecológicos e promover êtconservação da biodiversidade, bem como o abrigo e a proteção de fauna silvestre e da flora nativa;
 

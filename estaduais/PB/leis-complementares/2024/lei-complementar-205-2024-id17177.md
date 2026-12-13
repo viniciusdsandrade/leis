@@ -57,7 +57,7 @@ II - O enquadramento de que trata o inciso III do caput deste artigo não afetar
 
 #### CAPÍTULO III DO INGRESSO, POSSE E EXERCÍCIO NA CARREIRA
 
-**Art. 4o** O ingresso nas Carreiras do PCCRDP de forma efetiva dar- se-á por meio de concurso público de provas ou de provas e títulos, observando-se os requisitos de escolaridade as demais disposições desta lei complementar.
+**Art. 4o** O ingresso nas Carreiras do PCCRDP de forma efetiva dar-se-á por meio de concurso público de provas ou de provas e títulos, observando-se os requisitos de escolaridade as demais disposições desta lei complementar.
 
 § I o O concurso público poderá ser realizado por áreas de especialização ou habilitação, organizado em uma ou mais fases, conforme dispuser o edital de abertura do certame e observada a legislação específica vigente.
 
@@ -363,7 +363,7 @@ d) a aposentadoria tenha ocorrido nos cinco anos anteriores à solicitação; e)
 
 § 2o Encontrando-se provido o cargo, o seu eventual ocupante será reconduzido ao cargo de origem, sem direito à indenização ou aproveitado em outro cargo, ou, aproveitado em outro, e, em último caso, posto em disponibilidade.
 
-**Art. 28.** O retorno à atividade de servidor em disponibilidade far- se-á mediante aproveitamento obrigatório em cargo de atribuições e vencimentos compatíveis com o anteriormente ocupado.
+**Art. 28.** O retorno à atividade de servidor em disponibilidade far-se-á mediante aproveitamento obrigatório em cargo de atribuições e vencimentos compatíveis com o anteriormente ocupado.
 
 **Art. 29.** O órgão central de controle de pessoal determinará o imediato aproveitamento de servidor em disponibilidade em vaga que vier a ocorrer nos órgãos da Defensoria Pública da Paraíba.
 
@@ -637,7 +637,7 @@ remuneração e sem contagem de tempo de serviço, podendo ser renovado o pedido
 
 **Art. 63.** Ao servidor da Defensoria Pública que contar com mais de 03 (três) anos de efetivo exercício, poderá ser concedida pelo Defensor Público-Geral, licença, sem prejuízo da remuneração, para afastamento pelo prazo máximo de 02 (dois) anos, para fins de estudo ou missão, no interesse da Defensoria Pública do Estado, inclusive para frequentar, no país ou no exterior, cursos ou seminários de aperfeiçoamento jurídico que tenham pertinência temática com o exercício de suas funções.
 
-**Parágrafo único.** O afastamento para frequentar curso de pós- graduação ou empreender pesquisa será autorizado pelo Defensor Público-Geral após disciplinado pelo Conselho Superior, devendo o interessado:
+**Parágrafo único.** O afastamento para frequentar curso de pós-graduação ou empreender pesquisa será autorizado pelo Defensor Público-Geral após disciplinado pelo Conselho Superior, devendo o interessado:
 
 I - comprovar proficiência no idioma do país onde pretenda frequentar o curso ou empreender pesquisa, juntando certificado expedido por entidade idônea, especializada em exame para pós-graduação no exterior;
 

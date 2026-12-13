@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guaira.pr.leg.br/norma/2174"
 fonte_texto: "https://sapl.guaira.pr.leg.br/ta/692/text"
 sha256_fonte: "a5ce2471aabe01bf8e108e4b14298bbb7aa95acddc25bad3b359f7933296a6de"
-sha256_texto: "d24ada3b62998775f9a002f61416db4fd06c6e02d89899246e79a065793b44b9"
+sha256_texto: "be08b2477fef2041c772777d2a2da108fb871f115bbc0b460e70d7b979843649"
 capturado_em_fonte: "2026-10-28T13:30:25.562679-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -208,7 +208,7 @@ preparar relatórios de acompanhamento da realização das ações para serem su
 
 XII –
 
-providenciar, junto à contabilidade geral do Município, as demonstrações que indiquem a situação econômico- financeira geral do Fundo, submetendo-a aos interessados;
+providenciar, junto à contabilidade geral do Município, as demonstrações que indiquem a situação econômico-financeira geral do Fundo, submetendo-a aos interessados;
 
 
 XIII –

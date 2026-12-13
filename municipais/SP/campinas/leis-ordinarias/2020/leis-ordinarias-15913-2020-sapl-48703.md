@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; REPUBLICADA POR CONTER 
 fonte: "https://sapl.campinas.sp.leg.br/norma/48703"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48703/48703_texto_integral.pdf"
 sha256_fonte: "6545b4c2d7bfc28407a517f893a783af303546d0895e2d8ec62ceafb25281611"
-sha256_texto: "b380fa866af56ff080f01def9e751817652a6cbd543eac4cefc333e34a685a63"
+sha256_texto: "b63973fc33099e6d3df0dc8c592521d2e0fa11a1b80a258a0cf52ade0eff5d20"
 baixado_em: "2026-10-21"
 ---
 
@@ -325,7 +325,7 @@ II - despesa compromissada apenas o montante cujo pagamento deva se verificar no
 
 **Art. 41.** Se o projeto de lei orçamentária anual não for sancionado pelo prefeito até o primeiro dia útil de janeiro de 2021, a programação constante desse projeto encaminhado pelo Poder Executivo poderá ser executada em cada mês até o limite de 1/12 (um doze avos) do total de cada dotação, enquanto não se completar o ato sancionatório.
 
-**Art. 42.** Para efeito do disposto no § 3º do art. 16 da Lei Complementar Federal nº 101, de 2000, consideram- se irrelevantes, desde que consignadas no orçamento, as despesas cujos valores não ultrapassem o limite estabelecido para a dispensa de licitação de outros serviços e compras a que se refere o inciso II do art. 24 da Lei Federal nº 8.666, de 1993.
+**Art. 42.** Para efeito do disposto no § 3º do art. 16 da Lei Complementar Federal nº 101, de 2000, consideram-se irrelevantes, desde que consignadas no orçamento, as despesas cujos valores não ultrapassem o limite estabelecido para a dispensa de licitação de outros serviços e compras a que se refere o inciso II do art. 24 da Lei Federal nº 8.666, de 1993.
 
 **Art. 43.** No projeto de lei orçamentária referente ao exercício de 2021, as receitas e despesas serão orçadas segundo os preços vigentes em junho de 2020, atualizados com base na projeção do Índice Nacional de Preços ao Consumidor Amplo - IPCA e do crescimento do Produto Interno Bruto - PIB do estado de São Paulo.
 

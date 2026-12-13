@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17580"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1985/17580/17580_texto_integral.pdf"
 sha256_fonte: "3fed62f0ca9764b1e06d7d90f647bbba2c5b579ce5e07f715df97cf7c84c6bdb"
-sha256_texto: "bf33eea71a84186c17c409e9ce4e0131c7e20309e75f184d076c220746373f2e"
+sha256_texto: "b40f0c44f35c895461ea5e630820b3da954997a1c0b277797d39aa769babd671"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A CÂMARA MUNICIPAL APROVOU E EU, PREFEITO DO MUNICÍPIO DE CAMPINAS, SANCIONO E
 
 “Artigo 1º -.......................................................
 
-Parágrafo Único – No local previsto no “caput” deste artigo, os proprietários ficarão obrigados à construção de “play- ground” com três brinquedos, no mínimo.
+Parágrafo Único – No local previsto no “caput” deste artigo, os proprietários ficarão obrigados à construção de “playground” com três brinquedos, no mínimo.
 
 **Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

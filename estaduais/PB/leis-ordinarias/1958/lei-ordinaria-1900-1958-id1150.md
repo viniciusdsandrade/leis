@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 1.900 de 9 de Dezembro de 19 58 Autoriza o Fouer Executi vo a constrar aga rodovia en- tre a cilude de ananeiras e Vila de V. Ines, e da outras pro videncias.
+LEI N. 1.900 de 9 de Dezembro de 19 58 Autoriza o Fouer Executi vo a constrar aga rodovia entre a cilude de ananeiras e Vila de V. Ines, e da outras pro videncias.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

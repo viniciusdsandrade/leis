@@ -281,7 +281,7 @@ II – à carga horária de 40 (quarenta) horas semanais, para a Carreira de Té
 
 **Parágrafo único.** Para fins do requisito de Progressão de que trata o inciso I, do art. 19 desta Lei o servidor de que trata o caput deste artigo poderá contabilizar o tempo de serviço na Classe em que se encontra, mesmo que anterior a data da publicação desta Lei.
 
-**Art. 29.** O enquadramento no Quadro Suplementar de que trata o art. 4º desta Lei, dar- se-á nas Classes em que se posicionam em suas Carreiras originárias, Nível I, imediatamente a opção irretratável do respectivo titular, a ser formalizada, a qualquer tempo, na forma do termo de opção constante do Anexo V desta Lei e a indispensável comprovação de escolaridade mínima necessária.
+**Art. 29.** O enquadramento no Quadro Suplementar de que trata o art. 4º desta Lei, dar-se-á nas Classes em que se posicionam em suas Carreiras originárias, Nível I, imediatamente a opção irretratável do respectivo titular, a ser formalizada, a qualquer tempo, na forma do termo de opção constante do Anexo V desta Lei e a indispensável comprovação de escolaridade mínima necessária.
 
 **Parágrafo único.** O servidor que não formalizar a opção pelo enquadramento continuará a compor as Carreiras dos Profissionais de Nível Elementar, de Nível Médio e de Nível Superior do Quadro do Serviço Civil do Poder Executivo, ficando-lhe assegurados todos os direitos adquiridos com base na legislação que lhe corresponde.
 

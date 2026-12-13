@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bofete.sp.leg.br/norma/2324"
 fonte_texto: "https://sapl.bofete.sp.leg.br/ta/58/text"
 sha256_fonte: "3d05c1a11fccbb854a499f81943524b0f3da8debc3fbd1eb79bfda876fade128"
-sha256_texto: "b604db3d33c3cc060466690e61d6c138f778124760738a31ab395885182aa130"
+sha256_texto: "883d083298f360d0d64412ec10003952a3207b2e29915ea79e67774c2684d20d"
 capturado_em_fonte: "2026-10-27T19:11:52.181057-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -204,7 +204,7 @@ Acarretará conforme o caso:
 
 a)
 
-O vencimento antecipado e total do saldo devedor que será cobrado com os acréscimos legais sobre o remanescente devidamente atualizado, vedando- se novo parcelamento quanto ao referido débito;
+O vencimento antecipado e total do saldo devedor que será cobrado com os acréscimos legais sobre o remanescente devidamente atualizado, vedando-se novo parcelamento quanto ao referido débito;
 
 
 b)

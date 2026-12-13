@@ -27,14 +27,14 @@ LEI N° 750 de 4 de agosto de 1952 Autoriza abertura de crédito, des tinado à 
 
 **Art. 2º** - Revogam-se na disposições em contrá -
 
-- 55 - Palácio do Govêrno do Estado da Paraíba, em Jo- ao Pessoa, 4 de agosto de 1952, 64° de Proclamação de República.
+- 55 - Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 4 de agosto de 1952, 64° de Proclamação de República.
 
 José Medeiro» João Jurema (Publicado no "Diário Oficial" de 7.8.52). " " " " " " 18 19 01 99 89 99 99
 
-LEI N° 751 de 4 de agôsto de 1952 Autoriza abertura de crédito, des- tinado a Escola Normal Nonte Carmelo de Princesa Isabel. O GOVERMADOR DO ESTADO DA PARAIRA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
+LEI N° 751 de 4 de agôsto de 1952 Autoriza abertura de crédito, destinado a Escola Normal Nonte Carmelo de Princesa Isabel. O GOVERMADOR DO ESTADO DA PARAIRA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica o Govêrro do Estado autorizado a abrir no corrente exercício; à Secretaria de Educação e Saúde, o cré dito de G$ 150.000,00 (cento e cinquenta mil cruzeiros) afim de aten der à execução da lei nº 631, de 20 de Novembro de 1951.
 
 **Art. 2º** - Revogam-se as disposições em contrá -
 
-Palácio do Govêrno do Estado da Paraíba, em Jo- ao Pesaoa, 4 de agôsto de 1952; 64° da Proclamação da República. JOSÉ AMERICO José Medeiros João Jurema
+Palácio do Govêrno do Estado da Paraíba, em Joao Pesaoa, 4 de agôsto de 1952; 64° da Proclamação da República. JOSÉ AMERICO José Medeiros João Jurema

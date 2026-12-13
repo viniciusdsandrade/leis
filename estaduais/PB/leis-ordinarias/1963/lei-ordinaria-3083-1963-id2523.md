@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Ficam equiparados, aos do Colégio Estadual de João Pessoa, os vencimentos dos professôres e dos funcionários dos Ginásios Estaduais de Bananeiras e Itabaiana.
 
-**Parágrafo único** - Os beneficiados pela presente lei deve - rão, dentro de trinta dias de sua vigência, apostilar os seus títulos no Departa- mento do Serviço Público.
+**Parágrafo único** - Os beneficiados pela presente lei deve - rão, dentro de trinta dias de sua vigência, apostilar os seus títulos no Departamento do Serviço Público.
 
 **Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 8 de 1963; 75° da Proclamação da República. de outubro

@@ -53,7 +53,7 @@ V - exercer outras competências necessárias ao cumprimen to de sua finalidade.
 
 ##### SEÇÃO I ESTRUTURA BÁSICA
 
-**Art.2°** - O Departamento de Administração Geral tem a se guinte estrutura básica: Órgão da Administração Direta; 1 - Gabinete do Diretor Geral 1.1 - Secretaria Executiva; 1.2 - Assessoria de Programação e Orçamento; 1.3 - Assessoria Financeira; 2 - Serviço Médico; 3 - Divisão de Pessoal; 4 - Divisão de Material, Patrimônio Móvel e Servi- ços Auxiliares; 5 - Serviço de Administração Geral.
+**Art.2°** - O Departamento de Administração Geral tem a se guinte estrutura básica: Órgão da Administração Direta; 1 - Gabinete do Diretor Geral 1.1 - Secretaria Executiva; 1.2 - Assessoria de Programação e Orçamento; 1.3 - Assessoria Financeira; 2 - Serviço Médico; 3 - Divisão de Pessoal; 4 - Divisão de Material, Patrimônio Móvel e Serviços Auxiliares; 5 - Serviço de Administração Geral.
 
 **Art. 3º** - O Departamento de Administração Geral será di rigido por um Diretor Geral, nomeado em comissão, de livre esco lha do Governador do Estado, cabendo ao seu titular as competên-' cias e prerrogativas deferidas aos Secretários de Estado.
 
@@ -93,7 +93,7 @@ VI - Seção de Abastecimento de Veículos.
 
 ##### SEÇÃO I DO GABINETE DO DIRETOR
 
-**Art.8º** - O Gabinete do Diretor é o órgão de assistên- cia imediata ao Diretor Geral competindo-lhe:
+**Art.8º** - O Gabinete do Diretor é o órgão de assistência imediata ao Diretor Geral competindo-lhe:
 
 **Art.5º** - A Divisão de Pessoal - terá a seguinte estrutu ra:
 
@@ -123,7 +123,7 @@ VI - Seção de Abastecimento de Veículos.
 
 ##### SEÇÃO I DO GABINETE DO DIRETOR
 
-**Art.8º** - O Gabinete do Diretor é o órgão de assistên- cia imediata ao Diretor Geral competindo-lhe:
+**Art.8º** - O Gabinete do Diretor é o órgão de assistência imediata ao Diretor Geral competindo-lhe:
 
 I - prestar assistência ao titular do Departamento em suas atividades administrativas;
 
@@ -203,7 +203,7 @@ IV - planejar e executar a política de recrutamento seleção, colocação, cla
 
 ##### SEÇÃO V DA DIVISÃO DE MATERIAL, PATRIMÔNIO MÓVEL E SERVIÇOS AUXILIARES
 
-**Art. 13°** - A Divisão de Material, Patrimônio Móvel e Serviços Auxiliares - tem por finalidade geral assessorar o Dire tor Geral do DAG na formulação da política de material, patrimo nio móvel e serviços auxiliares do Estado, emitir normas, instru ções e pareceres na área de sua competência e coordenar, contro- lar e fiscalizar a sua execução, competindo-lhe:
+**Art. 13°** - A Divisão de Material, Patrimônio Móvel e Serviços Auxiliares - tem por finalidade geral assessorar o Dire tor Geral do DAG na formulação da política de material, patrimo nio móvel e serviços auxiliares do Estado, emitir normas, instru ções e pareceres na área de sua competência e coordenar, controlar e fiscalizar a sua execução, competindo-lhe:
 
 I - orientar e controlar a aquisição de material;
 
@@ -215,9 +215,9 @@ IV - manter estoque de material de uso comum desti nado ao suprimento das unidad
 
 V - promover o registro, da utilização e recupera ção, reparos ou consertos dos bens móveis do Estado;
 
-VI - elaborar instrumentos de controle para execu- ção da política de gestão do patrimônio móvel do Estado;
+VI - elaborar instrumentos de controle para execução da política de gestão do patrimônio móvel do Estado;
 
-VII - expedir normas e instruções sobre o plano de distribuição e entrega do expediente, e supervisionar a respec- tiva execução;
+VII - expedir normas e instruções sobre o plano de distribuição e entrega do expediente, e supervisionar a respectiva execução;
 
 VIII - coordenar, orientar, controlar e fiscalizar a execução do plano de arquivamento, incineração e transferência' de documentos de todos os órgãos do Estado;
 
@@ -225,11 +225,11 @@ IX - coletar e manter toda a documentação e os da dos informativos de interês
 
 X - executar, total ou parcialmente, os serviços' de mecanografia e duplicação ou centralizar o controle de sua execução delegada e/ ou contratada;
 
-XI - controlar, orientar e fiscalizar a distribui- ção e consumo de combustiveis e lubrificantes de acordo com a programação estabelecida.
+XI - controlar, orientar e fiscalizar a distribuição e consumo de combustiveis e lubrificantes de acordo com a programação estabelecida.
 
 ##### SEÇÃO V DA DIVISÃO DE MATERIAL, PATRIMÔNIO MÓVEL E SERVIÇOS AUXILIARES
 
-**Art. 13°** - A Divisão de Material, Patrimônio Móvel e Serviços Auxiliares - tem por finalidade geral assessorar o Dire tor Geral do DAG na formulação da política de material, patrimo nio móvel e serviços auxiliares do Estado, emitir normas, instru ções e pareceres na área de sua competência e coordenar, contro- lar e fiscalizar a sua execução, competindo-lhe:
+**Art. 13°** - A Divisão de Material, Patrimônio Móvel e Serviços Auxiliares - tem por finalidade geral assessorar o Dire tor Geral do DAG na formulação da política de material, patrimo nio móvel e serviços auxiliares do Estado, emitir normas, instru ções e pareceres na área de sua competência e coordenar, controlar e fiscalizar a sua execução, competindo-lhe:
 
 I - orientar e controlar a aquisição de material;
 
@@ -241,9 +241,9 @@ IV - manter estoque de material de uso comum desti nado ao suprimento das unidad
 
 V - promover o registro, da utilização e recupera ção, reparos ou consertos dos bens móveis do Estado;
 
-VI - elaborar instrumentos de controle para execu- ção da política de gestão do patrimônio móvel do Estado;
+VI - elaborar instrumentos de controle para execução da política de gestão do patrimônio móvel do Estado;
 
-VII - expedir normas e instruções sobre o plano de distribuição e entrega do expediente, e supervisionar a respec- tiva execução;
+VII - expedir normas e instruções sobre o plano de distribuição e entrega do expediente, e supervisionar a respectiva execução;
 
 VIII - coordenar, orientar, controlar e fiscalizar a execução do plano de arquivamento, incineração e transferência' de documentos de todos os órgãos do Estado;
 
@@ -251,7 +251,7 @@ IX - coletar e manter toda a documentação e os da dos informativos de interês
 
 X - executar, total ou parcialmente, os serviços' de mecanografia e duplicação ou centralizar o controle de sua execução delegada e/ ou contratada;
 
-XI - controlar, orientar e fiscalizar a distribui- ção e consumo de combustiveis e lubrificantes de acordo com a programação estabelecida.
+XI - controlar, orientar e fiscalizar a distribuição e consumo de combustiveis e lubrificantes de acordo com a programação estabelecida.
 
 ##### SEÇÃO VI DO SERVIÇO DE ADMINISTRAÇÃO GERAL
 
@@ -303,7 +303,7 @@ XI - efetuar o controle dos bens móveis do DAG;
 
 XII - controlar a utilização dos bens imóveis ocupados pe 10 DAG;
 
-XIII - executar as atividades relativas à coleta, tramita- ção e distribuição do expediente da unidade;
+XIII - executar as atividades relativas à coleta, tramitação e distribuição do expediente da unidade;
 
 XIV - manter o arquivo do Departamento;
 
@@ -331,7 +331,7 @@ XI - efetuar o controle dos bens móveis do DAG;
 
 XII - controlar a utilização dos bens imóveis ocupados pe 10 DAG;
 
-XIII - executar as atividades relativas à coleta, tramita- ção e distribuição do expediente da unidade;
+XIII - executar as atividades relativas à coleta, tramitação e distribuição do expediente da unidade;
 
 XIV - manter o arquivo do Departamento;
 

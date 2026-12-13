@@ -27,7 +27,7 @@ DECRETA:
 
 **Art. 2º** O imóvel descrito no artigo anterior tem destinação para a construção de um centro de assistência social que funcionará como sede do Conselho Tutelar e Secretaria de Assistência Social do Município de Anori/AM.
 
-**Art. 3º** A doação de que trata esta Lei, devidamente precedida de avaliação do imóvel, dar-se-á nos termos exigidos pelo artigo 52 da Lei Estadual nº 2.754/2002, não cabendo ao Ministério Público do Estado do Amazonas o pagamento de qualquer diferença ou ônus, fixando- se o prazo de 04 (quatro) anos para a execução da finalidade prevista no artigo 2º desta Lei.
+**Art. 3º** A doação de que trata esta Lei, devidamente precedida de avaliação do imóvel, dar-se-á nos termos exigidos pelo artigo 52 da Lei Estadual nº 2.754/2002, não cabendo ao Ministério Público do Estado do Amazonas o pagamento de qualquer diferença ou ônus, fixando-se o prazo de 04 (quatro) anos para a execução da finalidade prevista no artigo 2º desta Lei.
 
 **Art. 4º** O donatário obriga-se a realizar os atos necessários à regularização do imóvel citado nesta Lei e arcar com os ônus destas medidas, notadamente quanto aos correspondentes registros cartoriais.
 

@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica aberto à Superintendência de Obras do Plano de Desenvolvimento do Estado - SUPLAN, o crédito especial de Cr$ 34.187,00 (trinta e quatro mil cento e oitenta e sete cruzei ros), para indenização das despesas com a desapropriação de uma gle ba de terra localizada na cidade de Teixeira, cuja área e destinada a construção de um hospital.
 
-**Parágrafo único.** O art. 3º do Decreto n° 7.201, de 18 de fevereiro de 1977, que declarou de utilidade pública o referi do imóvel, credenciou a SUPLAN para resolver as questões administra tivas e judiciais, com vistas à efetivação da desapropriação, a que é atribuído caráter de urgência, para os efeitos no art. 15 do De- creto-Lei Federal n° 3.365, de 21 de junho de 1941.
+**Parágrafo único.** O art. 3º do Decreto n° 7.201, de 18 de fevereiro de 1977, que declarou de utilidade pública o referi do imóvel, credenciou a SUPLAN para resolver as questões administra tivas e judiciais, com vistas à efetivação da desapropriação, a que é atribuído caráter de urgência, para os efeitos no art. 15 do Decreto-Lei Federal n° 3.365, de 21 de junho de 1941.
 
 **Art. 2°** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário- Palácio do Governo do Estado da Paraíba, em João Pessoa, 02 de junho de 1977; 89° da Proclamação da República. Que Calo S

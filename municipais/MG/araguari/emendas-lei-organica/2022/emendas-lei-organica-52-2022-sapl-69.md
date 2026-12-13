@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.araguari.mg.leg.br/norma/69"
 fonte_texto: "https://sapl.araguari.mg.leg.br/media/sapl/public/normajuridica/2022/69/eo-52-2022-araguari-mg.pdf"
 sha256_fonte: "885ac1e135ac7f32b55a2f9fdce53aa0f8b34e7fc05fe06a269e996085078d49"
-sha256_texto: "b5fb93c3703cd6107ae1edd090013eafa93e327d331e961e022251bde2b95934"
+sha256_texto: "5c12e579afc934774ef37e47068486834383e683657b8c7b3b6901df3d8492dd"
 baixado_em: "2026-10-16"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal de Araguari, Estado de Minas Gerais, aprova e a Mesa Diretor
 
 **§ 1º** O Prefeito considerando a proposição, no todo ou em parte, inconstitucional ou contrária ao interesse público, vetá-la-á, total ou parcialmente, no prazo de quinze dias úteis, contados da data do recebimento, só podendo ser rejeitado pelo voto da maioria absoluta dos Vereadores, por meio do processo de votação nominal. ...
 
-**§ 4º** A apreciação do veto pelo Plenário da Câmara será, dentro de trinta dias, a contar do seu recebimento, em uma só discussão e votação, com parecer ou sem ele, considerando- se rejeitado pelo voto da maioria absoluta dos Vereadores. ...”
+**§ 4º** A apreciação do veto pelo Plenário da Câmara será, dentro de trinta dias, a contar do seu recebimento, em uma só discussão e votação, com parecer ou sem ele, considerando-se rejeitado pelo voto da maioria absoluta dos Vereadores. ...”
 
 **Art. 2º** Revogadas as disposições em contrário, a presente Emenda à Lei Orgânica do Município entra em vigor na data da sua publicação.
 

@@ -21,7 +21,7 @@ O Governador do Estado do Piauí FAÇO saber que o Poder Legislalivo decreta c e
 
 ### TÍTULO I DAS DISPOSIÇÕES GERAIS
 
-**Art. 19** - A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, com fundamento na dignidade da pessoa humana, prestar integral e gra tuita assistencia juridica judicial e extrajudicial, em todas as esferas administrativas e instâncias judiciais, àqueles que, na forma da lei, sejam considerados necessitados. Parágrafo Unico - A Defensoria Pública tem poderes para representar a parte em sede administrativa e judicial, cumprindo do aos seus órgãos praticar todos os atos do procedimento ou processo, inclusive os recursos, ressalvados apenas os casos pa- ra os quais a lei exige poderes especiais.
+**Art. 19** - A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, com fundamento na dignidade da pessoa humana, prestar integral e gra tuita assistencia juridica judicial e extrajudicial, em todas as esferas administrativas e instâncias judiciais, àqueles que, na forma da lei, sejam considerados necessitados. Parágrafo Unico - A Defensoria Pública tem poderes para representar a parte em sede administrativa e judicial, cumprindo do aos seus órgãos praticar todos os atos do procedimento ou processo, inclusive os recursos, ressalvados apenas os casos para os quais a lei exige poderes especiais.
 
 **Art. 29** - São princípios institucionais da Defensoria Pú blica a unidade, a indivisibilidade, a impessoalidade e a autono mia funcional.
 
@@ -43,7 +43,7 @@ O Governador do Estado do Piauí FAÇO saber que o Poder Legislativo decreta e e
 
 **Art. 19** - A Defensoria Pública é instituição permanente, essencial à função jurisdicional do Estado, incumbindo-lhe, com fundamento na dignidade da pessoa humana, prestar integral e gra tuíta assistência jurídica judicial e extrajudicial, em todas as esferas administrativas e instâncias judiciais, àqueles que, na forma da lei, sejam considerados necessitados.
 
-Parágrafo Único - A Defensoria Pública tem poderes para representar a parte em sede administrativa e judicial, cumprindo aos seus órgãos praticar todos os atos do procedimento ou do processo, inclusive os recursos, ressalvados apenas os casos pa- ra os quais a lei exige poderes especiais.
+Parágrafo Único - A Defensoria Pública tem poderes para representar a parte em sede administrativa e judicial, cumprindo aos seus órgãos praticar todos os atos do procedimento ou do processo, inclusive os recursos, ressalvados apenas os casos para os quais a lei exige poderes especiais.
 
 **Art. 29** - São princípios institucionais da Defensoria Pú blica a unidade, a indivisibilidade, a impessoalidade e a autono mia funcional.
 
@@ -59,15 +59,15 @@ IV - promover defesa em ação penal;
 
 V - promover defesa em ação civil;
 
-VI - atuar junto aos estabelecimentos policiais e peni- tenciários, visando assegurar à pessoa, sob quaisquer circunstân cias, o exercício dos direitos e garantias individuais;
+VI - atuar junto aos estabelecimentos policiais e penitenciários, visando assegurar à pessoa, sob quaisquer circunstân cias, o exercício dos direitos e garantias individuais;
 
 VII - assegurar aos seus assistidos, em processo judi - cial ou administrativo, e aos acusados em geral, o contraditório e ampla defesa, com os recursos e meios a ele inerentes.
 
-**Art. 49** - A Defensoria Pública tem por chefe o Procura - dor Geral da Defensoria Pública, indicado em lista tríplice apro vada por maioria simples de votos dos membros do Conselho Supe- rior, dentre os integrantes da carreira, com no mínimo, 05 (cinco) anos de exercício no cargo, nomeado pelo Chefe do Poder Executi- vo, para mandato de dois (2) anos, vedada a recondução:
+**Art. 49** - A Defensoria Pública tem por chefe o Procura - dor Geral da Defensoria Pública, indicado em lista tríplice apro vada por maioria simples de votos dos membros do Conselho Superior, dentre os integrantes da carreira, com no mínimo, 05 (cinco) anos de exercício no cargo, nomeado pelo Chefe do Poder Executivo, para mandato de dois (2) anos, vedada a recondução:
 
-**§ 19** - O Chefe do Poder Executivo, nos quinze (15) dias subsequentes ao recebimento da lista tríplice nomeará um dos in- dicados e lhe dará posse.
+**§ 19** - O Chefe do Poder Executivo, nos quinze (15) dias subsequentes ao recebimento da lista tríplice nomeará um dos indicados e lhe dará posse.
 
-**§ 29** - 0 Procurador Geral da Defensoria Pública terá prer rogativas e remuneração de Secretário de Estado, e será substi- tuído, nos seus afastamentos e impedimentos, pelo Subprocurador' Geral, escolhido e nomeado na forma estabelecida nesta artigo.
+**§ 29** - 0 Procurador Geral da Defensoria Pública terá prer rogativas e remuneração de Secretário de Estado, e será substituído, nos seus afastamentos e impedimentos, pelo Subprocurador' Geral, escolhido e nomeado na forma estabelecida nesta artigo.
 
 **Art. 59** - A Defensoria Pública elaborará sua proposta or çamentaria, dentro dos limites estabelecidos na respectiva lei de diretrizes orçamentárias.
 
@@ -89,9 +89,9 @@ d) Corregedorias Geral da Defensoria Pública.
 
 II - de execução:
 
-a) Procuradorias da Defensoria Pública, junto à ins- tância superior;
+a) Procuradorias da Defensoria Pública, junto à instância superior;
 
-b) Defensorias Públicas, junto aos órgãos administra- tivos e judiciais de primeira instância.
+b) Defensorias Públicas, junto aos órgãos administrativos e judiciais de primeira instância.
 
 III - de execução administrati
 
@@ -99,15 +99,15 @@ a) Serviços Auxiliares.
 
 V - promover defesa em ação civil;
 
-VI - atuar junto aos estabelecimentos policiais e peni- tenciários, visando assegurar à pessoa, sob quaisquer circunstân cias, o exercício dos direitos e garantias individuais;
+VI - atuar junto aos estabelecimentos policiais e penitenciários, visando assegurar à pessoa, sob quaisquer circunstân cias, o exercício dos direitos e garantias individuais;
 
 VII - assegurar aos seus assistidos, em processo judi - cial ou administrativo, e aos acusados em geral, o contraditório e ampla defesa, com os recursos e meios a ele inerentes.
 
-**Art. 49** - A Defensoria Pública tem por chefe o Procura - dor Geral da Defensoria Pública, indicado em lista tríplice apro vada por maioria simples de votos dos membros do Conselho Supe- rior, dentre os integrantes da carreira, com no mínimo, 05 (cinco) anos de exercício no cargo, nomeado pelo Chefe do Poder Executi- vo, para mandato de dois (2) anos, vedada a recondução:
+**Art. 49** - A Defensoria Pública tem por chefe o Procura - dor Geral da Defensoria Pública, indicado em lista tríplice apro vada por maioria simples de votos dos membros do Conselho Superior, dentre os integrantes da carreira, com no mínimo, 05 (cinco) anos de exercício no cargo, nomeado pelo Chefe do Poder Executivo, para mandato de dois (2) anos, vedada a recondução:
 
-**§ 19** - O Chefe do Poder Executivo, nos quinze (15) dias subsequentes ao recebimento da lista tríplice nomeará um dos in- dicados e lhe dará posse.
+**§ 19** - O Chefe do Poder Executivo, nos quinze (15) dias subsequentes ao recebimento da lista tríplice nomeará um dos indicados e lhe dará posse.
 
-**§ 29** - 0 Procurador Geral da Defensoria Pública terá prer rogativas e remuneração de Secretário de Estado, e será substi- tuído, nos seus afastamentos e impedimentos, pelo Subprocurador' Geral, escolhido e nomeado na forma estabelecida nesta artigo.
+**§ 29** - 0 Procurador Geral da Defensoria Pública terá prer rogativas e remuneração de Secretário de Estado, e será substituído, nos seus afastamentos e impedimentos, pelo Subprocurador' Geral, escolhido e nomeado na forma estabelecida nesta artigo.
 
 **Art. 59** - A Defensoria Pública elaborará sua proposta or çamentaria, dentro dos limites estabelecidos na respectiva lei de diretrizes orçamentárias.
 
@@ -129,9 +129,9 @@ d) Corregedorias Geral da Defensoria Pública.
 
 II - de execução:
 
-a) Procuradorias da Defensoria Pública, junto à ins- tância superior;
+a) Procuradorias da Defensoria Pública, junto à instância superior;
 
-b) Defensorias Públicas, junto aos órgãos administra- tivos e judiciais de primeira instância.
+b) Defensorias Públicas, junto aos órgãos administrativos e judiciais de primeira instância.
 
 III - de execução administrati
 
@@ -141,27 +141,27 @@ a) Serviços Auxiliares.
 
 ##### SEÇÃO I DA PROCURADORIA GERAL
 
-**Art. 79** - A Procuradoria Geral da Defensoria Pública, ór- gão de direção e representação da Instituição, tem por chefe Procurador Geral, indicado e nomeado na forma estabelecida no ar- tigo 49 desta lei.
+**Art. 79** - A Procuradoria Geral da Defensoria Pública, órgão de direção e representação da Instituição, tem por chefe Procurador Geral, indicado e nomeado na forma estabelecida no artigo 49 desta lei.
 
 ##### SEÇÃO II DA SUBPROCURADORIA GERAL
 
-**Art. 89** - A Subprocuradoria Geral da Defensoria Pública , órgão auxiliar da Procuradoria Geral, tem por chefe o Subprocura- dor Geral, indicado e nomeado na forma estabelecida para o Procu- rador Geral.
+**Art. 89** - A Subprocuradoria Geral da Defensoria Pública , órgão auxiliar da Procuradoria Geral, tem por chefe o Subprocurador Geral, indicado e nomeado na forma estabelecida para o Procurador Geral.
 
 ##### SEÇÃO III DO CONSELHO SUPERIOR
 
-**Art. 99** - O Conselho Superior da Defensoria Pública, ór- gão consultivo e deliberativo, compõe-se:
+**Art. 99** - O Conselho Superior da Defensoria Pública, órgão consultivo e deliberativo, compõe-se:
 
 I - do Procurador Geral da Defensoria Pública, na condi ção de membro nato, que o presidirá;
 
 II - do Corregedor Geral da Defensoria Pública, na condi çao de membro nato;
 
-III - de dois Procuradores da Defensoria Pública, que es- tejam no efetivo exercício de suas funções, eleitos por maioria simples de votos de seus pares, para mandato de dois anos, vedada a recondução;
+III - de dois Procuradores da Defensoria Pública, que estejam no efetivo exercício de suas funções, eleitos por maioria simples de votos de seus pares, para mandato de dois anos, vedada a recondução;
 
-IV - de três Defensores Públicos, que estejam no efeti- vo exercício de suas funções, eleitos por maioria simples de vo- recondu tos de seus pares, para mandato de dois anos, vedada a ção.
+IV - de três Defensores Públicos, que estejam no efetivo exercício de suas funções, eleitos por maioria simples de vo- recondu tos de seus pares, para mandato de dois anos, vedada a ção.
 
 ##### SEÇÃO IV DACORREGEDORIA GERAL
 
-**Art. 10** - A Corregedoria Geral da Defensoria Pública, ór- gão de orientação e fiscalização das atividades funcionais de De- fensoria Pública, tem por chefe o Corregedor Geral, eleito pelo Conselho Superior, por maioria simples de votos, dentre os Procu- radores da Defensoria Pública, que estejam no efetivo exercício das funções institucionais, para mandato de dois anos, vedada a recondução.
+**Art. 10** - A Corregedoria Geral da Defensoria Pública, órgão de orientação e fiscalização das atividades funcionais de Defensoria Pública, tem por chefe o Corregedor Geral, eleito pelo Conselho Superior, por maioria simples de votos, dentre os Procuradores da Defensoria Pública, que estejam no efetivo exercício das funções institucionais, para mandato de dois anos, vedada a recondução.
 
 ##### SEÇÃO V DAS PROCURADORIAS
 
@@ -171,27 +171,27 @@ IV - de três Defensores Públicos, que estejam no efeti- vo exercício de suas 
 
 ##### SEÇÃO I DA PROCURADORIA GERAL
 
-**Art. 79** - A Procuradoria Geral da Defensoria Pública, ór- gão de direção e representação da Instituição, tem por chefe Procurador Geral, indicado e nomeado na forma estabelecida no ar- tigo 49 desta lei.
+**Art. 79** - A Procuradoria Geral da Defensoria Pública, órgão de direção e representação da Instituição, tem por chefe Procurador Geral, indicado e nomeado na forma estabelecida no artigo 49 desta lei.
 
 ##### SEÇÃO II DA SUBPROCURADORIA GERAL
 
-**Art. 89** - A Subprocuradoria Geral da Defensoria Pública , órgão auxiliar da Procuradoria Geral, tem por chefe o Subprocura- dor Geral, indicado e nomeado na forma estabelecida para o Procu- rador Geral.
+**Art. 89** - A Subprocuradoria Geral da Defensoria Pública , órgão auxiliar da Procuradoria Geral, tem por chefe o Subprocurador Geral, indicado e nomeado na forma estabelecida para o Procurador Geral.
 
 ##### SEÇÃO III DO CONSELHO SUPERIOR
 
-**Art. 99** - O Conselho Superior da Defensoria Pública, ór- gão consultivo e deliberativo, compõe-se:
+**Art. 99** - O Conselho Superior da Defensoria Pública, órgão consultivo e deliberativo, compõe-se:
 
 I - do Procurador Geral da Defensoria Pública, na condi ção de membro nato, que o presidira;
 
 II - do Corregedor Geral da Defensoria Pública, na condi ção de membro nato;
 
-III - de dois Procuradores da Defensoria Pública, que es- tejam no efetivo exercicio de suas funções, eleitos por maioria simples de votos de seus pares, para mandato de dois anos, vedada a recondução;
+III - de dois Procuradores da Defensoria Pública, que estejam no efetivo exercicio de suas funções, eleitos por maioria simples de votos de seus pares, para mandato de dois anos, vedada a recondução;
 
-IV - de três Defensores Públicos, que estejam no efeti- vo exercício de suas funções, eleitos por maioria simples de vo- tos de seus pares, para mandato de dois anos, vedada a recondu ção.
+IV - de três Defensores Públicos, que estejam no efetivo exercício de suas funções, eleitos por maioria simples de votos de seus pares, para mandato de dois anos, vedada a recondu ção.
 
 ##### SEÇÃO IV DA CORREGEDORIA GERAL
 
-**Art. 10** - A Corregedoria Geral da Defensoria Pública, ór- gão de orientação e fiscalização das atividades funcionais de De- fensoria Pública, tem por chefe o Corregedor Geral, eleito pelo Conselho Superior, por maioria simples de votos, dentre os Procu- radores da Defensoria Pública, que estejam no efetivo exercício das funções institucionais, para mandato de dois anos, vedada recondução.
+**Art. 10** - A Corregedoria Geral da Defensoria Pública, órgão de orientação e fiscalização das atividades funcionais de Defensoria Pública, tem por chefe o Corregedor Geral, eleito pelo Conselho Superior, por maioria simples de votos, dentre os Procuradores da Defensoria Pública, que estejam no efetivo exercício das funções institucionais, para mandato de dois anos, vedada recondução.
 
 ##### SEÇÃO V DAS PROCURADORIAS
 
@@ -199,7 +199,7 @@ IV - de três Defensores Públicos, que estejam no efeti- vo exercício de suas 
 
 ##### SEÇÃO VI DAS DEFENSORIAS
 
-**Art. 12** - As Defensorias Públicas, órgãos de execução das funções institucionais junto às esferas administrativas e judi- ciais de primeira instância, serão composta da seguinte forma:
+**Art. 12** - As Defensorias Públicas, órgãos de execução das funções institucionais junto às esferas administrativas e judiciais de primeira instância, serão composta da seguinte forma:
 
 I - de trinta Defensores Públicos de 4ª Entrância, na Comarca da Capital;
 
@@ -213,7 +213,7 @@ III - de 1 (um) Defensor Público, de 4ª Entrância, para a tuar junto à Justi
 
 ##### SEÇÃO I DA PROCURADORIA GERAL
 
-**Art. 14** - Compete ao Procurador Geral da Defensoria Pú- blica, além de outras atribuições que lhe sejam conferidas por
+**Art. 14** - Compete ao Procurador Geral da Defensoria Pública, além de outras atribuições que lhe sejam conferidas por
 
 lei ou que forem inerentes ao seu cargo:
 
@@ -231,7 +231,7 @@ VI - convocar o Conselho Superior da Defensoria Pública, presidindo-lhe as sess
 
 ##### SEÇÃO VI DAS DEFENSORIAS
 
-**Art. 12** - As Defensorias Públicas, órgãos de execução das funções institucionais junto às esferas administrativas e judi- ciais de primeira instancia, serão composta da seguinte forma:
+**Art. 12** - As Defensorias Públicas, órgãos de execução das funções institucionais junto às esferas administrativas e judiciais de primeira instancia, serão composta da seguinte forma:
 
 I - de trinta Defensores Públicos de 4ª Entrância, na Comarca da Capital;
 
@@ -245,7 +245,7 @@ III - de 1 (um) Defensor Público, de 4ª Entrancia, para a tuar junto à Justi�
 
 ##### SEÇÃO I DA PROCURADORIA GERAL
 
-**Art. 14** - Compete ao Procurador Geral da Defensoria Pú- blica, além de outras atribuições que lhe sejam conferidas por
+**Art. 14** - Compete ao Procurador Geral da Defensoria Pública, além de outras atribuições que lhe sejam conferidas por
 
 lei ou que forem inerentes ao seu cargo:
 
@@ -263,9 +263,9 @@ VI - convocar o Conselho Superior da Defensoria Pública, presidindo-lhe as sess
 
 VII - promover a abertura de concurso, para provimento de cargos efetivos da Defensoria Pública, presidindo sua realização;
 
-VIII - dirimir conflitos e dúvidas de atribuição, entre ór- gãos de execução da Defensoria Pública, ouvido o Conselho Supe - rior;
+VIII - dirimir conflitos e dúvidas de atribuição, entre órgãos de execução da Defensoria Pública, ouvido o Conselho Supe - rior;
 
-IX - requisitar da Administração Pública e de seus agen - tes, ou de entidades particular, certidões, exames, perícias, vis- torias, diligências, processos, documentos, informações, esclareci mentos e demais providências necessárias à atuação da Defensoria ' Pública;
+IX - requisitar da Administração Pública e de seus agen - tes, ou de entidades particular, certidões, exames, perícias, vistorias, diligências, processos, documentos, informações, esclareci mentos e demais providências necessárias à atuação da Defensoria ' Pública;
 
 X - avocar, fundamentadamente, atribuição específica de qualquer membro da Defensoria Pública, "ad referendum" do Conselho Superior;
 
@@ -277,17 +277,17 @@ XIII - determinar o apostilamento de títulos e a publicação de trabalhos jur�
 
 XIV - aplicar sanções disciplinares aos membros da Defenso ria Pública, na forma da lei;
 
-XV - indicar, quando solicitado pela autoridade competen- te, membro da Defensoria Pública para integrar comissão de proces- so disciplinar no âmbito do Poder Judiciário;
+XV - indicar, quando solicitado pela autoridade competente, membro da Defensoria Pública para integrar comissão de processo disciplinar no âmbito do Poder Judiciário;
 
-XVI - diligenciar, visando a propositura de ação de incons titucionalidade de lei, ou ato normativo, federal, estadual ou mu- nicipal, se for o caso;
+XVI - diligenciar, visando a propositura de ação de incons titucionalidade de lei, ou ato normativo, federal, estadual ou municipal, se for o caso;
 
-XVII - diligenciar no sentido do provimento dos cargos efe- tivos da Defensoria Pública;
+XVII - diligenciar no sentido do provimento dos cargos efetivos da Defensoria Pública;
 
 XVIII - praticar os atos de administração financeira da De - fensoria Pública;
 
 XIX - propor ao Chefe do Poder Executivo ou aos titulares de Órgãos e Entes da Administração Pública Estadual providências de teor jurídico, que lhe pareçam reclamadas pelo interesse público;
 
-XX - delegar competência à autoridade que lhe seja subordi- nada, na forma da lei.
+XX - delegar competência à autoridade que lhe seja subordinada, na forma da lei.
 
 ##### SEÇÃO II DA SUBPROCURADORIA GERAL
 
@@ -295,9 +295,9 @@ XX - delegar competência à autoridade que lhe seja subordi- nada, na forma da 
 
 VII - promover a abertura de concurso, para provimento de cargos efetivos da Defensoria Pública, presidindo sua realização;
 
-VIII - dirimir conflitos e dúvidas de atribuição, entre ór- gãos de execução da Defensoria Pública, ouvido o Conselho Supe - rior;
+VIII - dirimir conflitos e dúvidas de atribuição, entre órgãos de execução da Defensoria Pública, ouvido o Conselho Supe - rior;
 
-IX - requisitar da Administração Pública e de seus agen - tes, ou de entidades particular, certidões, exames, perícias, vis- torias, diligências, processos, documentos, informações, esclareci mentos e demais providências necessárias à atuação da Defensoria ' Pública;
+IX - requisitar da Administração Pública e de seus agen - tes, ou de entidades particular, certidões, exames, perícias, vistorias, diligências, processos, documentos, informações, esclareci mentos e demais providências necessárias à atuação da Defensoria ' Pública;
 
 X - avocar, fundamentadamente, atribuição específica de qualquer membro da Defensoria Pública, "ad referendum" do Conselho Superior;
 
@@ -309,17 +309,17 @@ XIII - determinar o apostilamento de títulos e a publicação de trabalhos jur�
 
 XIV - aplicar sanções disciplinares aos membros da Defenso ria Pública, na forma da lei;
 
-XV - indicar, quando solicitado pela autoridade competen- te, membro da Defensoria Pública para integrar comissão de proces- so disciplinar no âmbito do Poder Judiciário;
+XV - indicar, quando solicitado pela autoridade competente, membro da Defensoria Pública para integrar comissão de processo disciplinar no âmbito do Poder Judiciário;
 
-XVI - diligenciar, visando a propositura de ação de incons titucionalidade de lei, ou ato normativo, federal, estadual ou mu- nicipal, se for o caso;
+XVI - diligenciar, visando a propositura de ação de incons titucionalidade de lei, ou ato normativo, federal, estadual ou municipal, se for o caso;
 
-XVII - diligenciar no sentido do provimento dos cargos efe- tivos da Defensoria Pública;
+XVII - diligenciar no sentido do provimento dos cargos efetivos da Defensoria Pública;
 
 XVIII - praticar os atos de administração financeira da De - fensoria Pública;
 
 XIX - propor ao Chefe do Poder Executivo ou aos titulares de Órgãos e Entes da Administração Pública Estadual providências de teor jurídico, que lhe pareçam reclamadas pelo interesse público;
 
-XX - delegar competência à autoridade que lhe seja subordi- nada, na forma da lei.
+XX - delegar competência à autoridade que lhe seja subordinada, na forma da lei.
 
 ##### SEÇÃO II DA SUBPROCURADORIA GERAL
 
@@ -327,7 +327,7 @@ XX - delegar competência à autoridade que lhe seja subordi- nada, na forma da 
 
 I - auxiliar o Procurador Geral no desempenho das suas atribuições;
 
-II - substituir o Procurador Geral nas suas faltas e im- pedimentos.
+II - substituir o Procurador Geral nas suas faltas e impedimentos.
 
 ##### SEÇÃO III DO CONSELHO SUPERIOR
 
@@ -349,19 +349,19 @@ VII - desempenhar outros encargos conferidos por lei.
 
 ##### SEÇÃO IV DA CORREGEDORIA GERAL
 
-**Art. 17** - Compete ao Corregedor Geral, além de outras a- tribuições que lhe sejam conferidas por lei ou que forem ineren - tes ao seu cargo:
+**Art. 17** - Compete ao Corregedor Geral, além de outras atribuições que lhe sejam conferidas por lei ou que forem ineren - tes ao seu cargo:
 
 I - inspecionar, em caráter permanente, a atividade dos membros da Defensoria Pública, recomendando correições julgadas ne cessárias;
 
-II - instaurar processo disciplinar, para apurar irregula ridades praticadas por membro da Defensoria Pública, das quais te- nha conhecimento de ofício ou mediante representação;
+II - instaurar processo disciplinar, para apurar irregula ridades praticadas por membro da Defensoria Pública, das quais tenha conhecimento de ofício ou mediante representação;
 
 III - sugerir ao Procurador Geral, se for o caso, a aplica ção de sanção disciplinar ou o afastamento do membro da Defensoria Pública sujeito a correição ou processo disciplinar;
 
-IV - requisitar da Administração Pública e de seus agen - tes, ou de entidades privadas, certidões, exames, perícias, visto- rias, diligências, processos, documentos, informações, esclareci - mentos e outras providências necessárias à atuação da Corregedoria
+IV - requisitar da Administração Pública e de seus agen - tes, ou de entidades privadas, certidões, exames, perícias, vistorias, diligências, processos, documentos, informações, esclareci - mentos e outras providências necessárias à atuação da Corregedoria
 
 I - auxiliar o Procurador Geral no desempenho das suas atribuições;
 
-II - substituir o Procurador Geral nas suas faltas e im- pedimentos.
+II - substituir o Procurador Geral nas suas faltas e impedimentos.
 
 ##### SEÇÃO III DO CONSELHO SUPERIOR
 
@@ -383,19 +383,19 @@ VII - desempenhar outros encargos conferidos por lei.
 
 ##### SEÇÃO IV DA CORREGEDORIA GERAL
 
-**Art. 17** - Compete ao Corregedor Geral, além de outras a- tribuições que lhe sejam conferidas por lei ou que forem ineren - tes ao seu cargo:
+**Art. 17** - Compete ao Corregedor Geral, além de outras atribuições que lhe sejam conferidas por lei ou que forem ineren - tes ao seu cargo:
 
 I - inspecionar, em caráter permanente, a atividade dos membros da Defensoria Pública, recomendando correições julgadas ne cessárias;
 
-II - instaurar processo disciplinar, para apurar irregula ridades praticadas por membro da Defensoria Pública, das quais te- nha conhecimento de ofício ou mediante representação;
+II - instaurar processo disciplinar, para apurar irregula ridades praticadas por membro da Defensoria Pública, das quais tenha conhecimento de ofício ou mediante representação;
 
 III - sugerir ao Procurador Geral, se for o caso, a aplica ção de sanção disciplinar ou o afastamento do membro da Defensoria Pública sujeito a correição ou processo disciplinar;
 
-IV - requisitar da Administração Pública e de seus agen - tes, ou de entidades privadas, certidões, exames, perícias, visto- rias, diligências, processos, documentos, informações, esclareci - mentos e outras providências necessárias à atuação da Corregedoria
+IV - requisitar da Administração Pública e de seus agen - tes, ou de entidades privadas, certidões, exames, perícias, vistorias, diligências, processos, documentos, informações, esclareci - mentos e outras providências necessárias à atuação da Corregedoria
 
 Geral;
 
-V - Manter atualizados, na Corregedoria Ceral, registro estatístico de produção dos membros da Defensoria Pública e pasta de assentamentos, referentes a cada um deles, para os fins conve- nientes, inclusive o de apuração de merecimento;
+V - Manter atualizados, na Corregedoria Ceral, registro estatístico de produção dos membros da Defensoria Pública e pasta de assentamentos, referentes a cada um deles, para os fins convenientes, inclusive o de apuração de merecimento;
 
 VI - superintender e acompanhar os trabalhos de estagios probatórios;
 
@@ -421,15 +421,15 @@ II - tentar conciliar as partes, antes de propor a ação, quando julgar conveni
 
 III - propor ações cíveis e especiais perante os juízos de primeira instância;
 
-IV - propor ação penal privada e a subsidiária da públi- ca perante os juízos de primeira instância;
+IV - propor ação penal privada e a subsidiária da pública perante os juízos de primeira instância;
 
-V - acompanhar e impulsionar os processos, providencian do para que tenham tramitação normal, utilizando-se dos meios ju- diciais cabíveis;
+V - acompanhar e impulsionar os processos, providencian do para que tenham tramitação normal, utilizando-se dos meios judiciais cabíveis;
 
 VI - defender no processo penal, perante os juízos de primeira instância, os réus que não tenham defensor constituido, inclusive os revéis;
 
 VII - impetrar habeas-corpus;
 
-VIII - interpor os recursos cabíveis das decisões de pri- meira instância;
+VIII - interpor os recursos cabíveis das decisões de primeira instância;
 
 IX - requerer a transferência de presos para local ade - quado, quando necessário;
 
@@ -437,7 +437,7 @@ X - representar ao Ministério Público em casos de sevi- cia e maus tratos à p
 
 Geral;
 
-V - Manter atualizados, na Corregedoria Geral, registro estatístico de produção dos membros da Defensoria Pública e pasta de assentamentos, referentes a cada um deles, para os fins conve- nientes, inclusive o de apuração de merecimento;
+V - Manter atualizados, na Corregedoria Geral, registro estatístico de produção dos membros da Defensoria Pública e pasta de assentamentos, referentes a cada um deles, para os fins convenientes, inclusive o de apuração de merecimento;
 
 VI - superintender e acompanhar os trabalhos de estágios probatórios;
 
@@ -463,15 +463,15 @@ II - tentar conciliar as partes, antes de propor a ação, quando julgar conveni
 
 III - propor ações cíveis e especiais perante os juízos de primeira instância;
 
-IV - propor ação penal privada e a subsidiária da públi- ca perante os juízos de primeira instância;
+IV - propor ação penal privada e a subsidiária da pública perante os juízos de primeira instância;
 
-V - acompanhar e impulsionar os processos, providencian do para que tenham tramitação normal, utilizando-se dos meios ju- diciais cabiveis;
+V - acompanhar e impulsionar os processos, providencian do para que tenham tramitação normal, utilizando-se dos meios judiciais cabiveis;
 
 VI - defender no processo penal, perante os juízos de primeira instância, os réus que não tenham defensor constituído, inclusive os revéis;
 
 VII - impetrar habeas-corpus;
 
-VIII - interpor os recursos cabíveis das decisões de pri- meira instância;
+VIII - interpor os recursos cabíveis das decisões de primeira instância;
 
 IX - requerer a transferência de presos para local ade - quado, quando necessário;
 
@@ -491,9 +491,9 @@ I - Defensor Público de 1ª, 2ª, 3e e 4ª Entrâncias;
 
 II - Procurador da Defensoria Pública.
 
-**Art. 22** - O ingresso na carreira far-se-á no cargo de De- fensor Público de lª Entrância, através de concurso público de provas e títulos, promovido pela Procuradoria Geral, com a parti- cipação da Ordem dos Advogados do Brasil, em todas as fases, obe- decendo-se, nas nomeações, à ordem de classificação.
+**Art. 22** - O ingresso na carreira far-se-á no cargo de Defensor Público de lª Entrância, através de concurso público de provas e títulos, promovido pela Procuradoria Geral, com a participação da Ordem dos Advogados do Brasil, em todas as fases, obedecendo-se, nas nomeações, à ordem de classificação.
 
-**Art. 23** - O concurso público para o ingresso no cargo ini- cial da carreira terá o seu Regulamento elaborado pelo Conselho Superior e publicado no Diário da Justiça e no Diário Oficial do Estado.
+**Art. 23** - O concurso público para o ingresso no cargo inicial da carreira terá o seu Regulamento elaborado pelo Conselho Superior e publicado no Diário da Justiça e no Diário Oficial do Estado.
 
 **§ 19** - Publicado o Regulamento, o Conselho Superior, no prazo de quinze (15) dias, constituirá as Bancas Examinadoras.
 
@@ -521,9 +521,9 @@ I - Defensor Público de 1ª, 2ª, 3ª e 4ª Entrâncias;
 
 II - Procurador da Defensoria Pública.
 
-**Art. 22** - O ingresso na carreira far-se-á no cargo de De- fensor Público de la Entrância, através de concurso público de provas e títulos, promovido pela Procuradoria Geral, com a parti- cipação da Ordem dos Advogados do Brasil, em todas as fases, obe- decendo-se, nas nomeações, à ordem de classificação.
+**Art. 22** - O ingresso na carreira far-se-á no cargo de Defensor Público de la Entrância, através de concurso público de provas e títulos, promovido pela Procuradoria Geral, com a participação da Ordem dos Advogados do Brasil, em todas as fases, obedecendo-se, nas nomeações, à ordem de classificação.
 
-**Art. 23** - O concurso público para o ingresso no cargo ini- cial da carreira terá o seu Regulamento elaborado pelo Conselho Superior e publicado no Diário da Justiça e no Diário Oficial do Estado.
+**Art. 23** - O concurso público para o ingresso no cargo inicial da carreira terá o seu Regulamento elaborado pelo Conselho Superior e publicado no Diário da Justiça e no Diário Oficial do Estado.
 
 **§ 19** - Publicado o Regulamento, o Conselho Superior, no prazo de quinze (15) dias, constituirá as Bancas Examinadoras.
 
@@ -541,7 +541,7 @@ IV - gozar de perfeita saúde física e mental.
 
 **Art. 25** - O Procurador Geral da Defensoria Pública dará posse ao Defensor Público, no prazo de 30 (trinta) dias, contados da data da publicação do ato de nomeação.
 
-**§ 19** - O prazo previsto neste artigo poderá ser prorroga- do pelo Procurador Geral, até 60 (sessenta) dias, a requerimento' do interessado, havendo motivo justo.
+**§ 19** - O prazo previsto neste artigo poderá ser prorrogado pelo Procurador Geral, até 60 (sessenta) dias, a requerimento' do interessado, havendo motivo justo.
 
 **§ 29** - A nomeação tornar-se-á sem efeito se a posse não se der dentro dos prazos previstos neste artigo.
 
@@ -551,15 +551,15 @@ I - declaração de bens;
 
 II - declaração de não ocupação de outro cargo, função ou emprego público, salvo os casos permitidos em lei.
 
-**Art. 27** - A posse será precedida da prestação de compro - misso de fiel cumprimento dos deveres inerentes ao cargo, nos se guintes termos: "Prometo prestar integral e gratuita assistência juridi- ca judicial e extrajudicial, àqueles que, na forma lei, sejam considerados necessitados".
+**Art. 27** - A posse será precedida da prestação de compro - misso de fiel cumprimento dos deveres inerentes ao cargo, nos se guintes termos: "Prometo prestar integral e gratuita assistência juridica judicial e extrajudicial, àqueles que, na forma lei, sejam considerados necessitados".
 
-**Art. 28** - O preenchimento dos órgãos de atuação da Defen- soria Pública é feito por lotação ou designação, através de ato do Procurador Geral.
+**Art. 28** - O preenchimento dos órgãos de atuação da Defensoria Pública é feito por lotação ou designação, através de ato do Procurador Geral.
 
-**Art. 29** - Os membros da Defensoria Pública exercerão fun- ções nos órgãos de atuação, como titular ou em substituição do titular.
+**Art. 29** - Os membros da Defensoria Pública exercerão funções nos órgãos de atuação, como titular ou em substituição do titular.
 
 **Art. 30** - O Defensor Público deverá entrar no exercício do cargo no prazo de 10 (dez) dias, a contar da data da posse, poden do este prazo ser prorrogado por mais 10 (dez), a critério do Pro curador Geral.
 
-**Art. 31** - A contar do dia em que o Defensor Público hou- ver entrado no exercício do cargo, e durante o período de 18 (de- zoito) meses, será apurado o preenchimento ou não dos requisi- tos necessários à sua confirmação na função.
+**Art. 31** - A contar do dia em que o Defensor Público houver entrado no exercício do cargo, e durante o período de 18 (dezoito) meses, será apurado o preenchimento ou não dos requisitos necessários à sua confirmação na função.
 
 Parágrafo Único - Os requisitos de que trata este artigo são os seguintes:
 
@@ -573,7 +573,7 @@ III - eficiência.
 
 **Art. 25** - O Procurador Geral da Defensoria Pública dará posse ao Defensor Público, no prazo de 30 (trinta) dias, contados da data da publicação do ato de nomeação.
 
-**§ 10** - 0 prazo previsto neste artigo poderá ser prorroga- do pelo Procurador Geral, até 60 (sessenta) dias, a requerimento' do interessado, havendo motivo justo.
+**§ 10** - 0 prazo previsto neste artigo poderá ser prorrogado pelo Procurador Geral, até 60 (sessenta) dias, a requerimento' do interessado, havendo motivo justo.
 
 **§ 29** - A nomeação tornar-se-á sem efeito se a posse não se der dentro dos prazos previstos neste artigo.
 
@@ -583,15 +583,15 @@ I - declaração de bens;
 
 II - declaração de não ocupação de outro cargo, função ou emprego público, salvo os casos permitidos em lei.
 
-**Art. 27** - A posse será precedida da prestação de compro - misso de fiel cumprimento dos deveres inerentes ao cargo, nos se guintes termos: "Prometo prestar integral e gratuita assistência jurídi- ca judicial e extrajudicial, àqueles que, na forma lei, sejam considerados necessitados".
+**Art. 27** - A posse será precedida da prestação de compro - misso de fiel cumprimento dos deveres inerentes ao cargo, nos se guintes termos: "Prometo prestar integral e gratuita assistência jurídica judicial e extrajudicial, àqueles que, na forma lei, sejam considerados necessitados".
 
-**Art. 28** - O preenchimento dos órgãos de atuação da Defen- soria Pública é feito por lotação ou designação, através de ato do Procurador Geral.
+**Art. 28** - O preenchimento dos órgãos de atuação da Defensoria Pública é feito por lotação ou designação, através de ato do Procurador Geral.
 
-**Art. 29** - Os membros da Defensoria Pública exercerão fun- ções nos órgãos de atuação, como titular ou em substituição titular.
+**Art. 29** - Os membros da Defensoria Pública exercerão funções nos órgãos de atuação, como titular ou em substituição titular.
 
 **Art. 30** - O Defensor Público deverá entrar no exercício do cargo no prazo de 10 (dez) dias, a contar da data da posse, poden do este prazo ser prorrogado por mais 10 (dez), a critério do Pro curador Geral.
 
-**Art. 31** - A contar do dia em que o Defensor Público hou- ver entrado no exercício do cargo, e durante o periodo de 18 (de- zoito) meses, será apurado o preenchimento ou não dos requisi- tos necessários à sua confirmação na função.
+**Art. 31** - A contar do dia em que o Defensor Público houver entrado no exercício do cargo, e durante o periodo de 18 (dezoito) meses, será apurado o preenchimento ou não dos requisitos necessários à sua confirmação na função.
 
 Parágrafo Único - Os requisitos de que trata este artigo são os seguintes:
 
@@ -603,113 +603,113 @@ III - eficiência.
 
 **Art. 32** - Decorridos dois (2) anos do início do exercício; o Defensor Público estará confirmado na função, automaticamente.
 
-**Art. 33** - As promoções na carreira da Defensoria Pública serão feitas de entrância para entrância e da última entrân - cia para o cargo de Procurador, por antiguidade e por merecimen- to alternadamente.
+**Art. 33** - As promoções na carreira da Defensoria Pública serão feitas de entrância para entrância e da última entrân - cia para o cargo de Procurador, por antiguidade e por merecimento alternadamente.
 
 **Art. 34** - A antiguidade será apurada na entrância e deter minada pelo tempo de efetivo exercício na mesma.
 
-**§ 19** - O eventual empate na classificação por antiguida- de resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço publico estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrancia o empate resol ver-se-á pela ordem de classificação no concurso.
+**§ 19** - O eventual empate na classificação por antiguidade resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço publico estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrancia o empate resol ver-se-á pela ordem de classificação no concurso.
 
-**§ 29** - Em janeiro de cada ano, o chefe da Defensoria Pú- blica mandará publicar, no Órgão Oficial, a lista de antiguida- de dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
+**§ 29** - Em janeiro de cada ano, o chefe da Defensoria Pública mandará publicar, no Órgão Oficial, a lista de antiguidade dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
 
-**§ 39** - As reclamações contra a lista deverão ser apresen- tadas no prazo de 30 (trinta) dias da respectiva publicação, ca- bendo ao Conselho Superior o seu julgamento.
+**§ 39** - As reclamações contra a lista deverão ser apresentadas no prazo de 30 (trinta) dias da respectiva publicação, cabendo ao Conselho Superior o seu julgamento.
 
 **Art. 35** - A promoção por antiguidade recairá no mais anti go da entrância.
 
-**Art. 36** - O merecimento, também apurado na entrância, se- rá aferido pelo Conselho Superior, que levará em conta o seguinte:
+**Art. 36** - O merecimento, também apurado na entrância, será aferido pelo Conselho Superior, que levará em conta o seguinte:
 
-I - o procedimento do membro da Defensoria Pública em sua vida funcional, o conceito de que goza na comarca, segun- do observações feitas em correições e em visitás de inspeção, e o mais que conste de seus assentamentos funcionais.
+I - o procedimento do membro da Defensoria Pública em sua vida funcional, o conceito de que goza na comarca, segundo observações feitas em correições e em visitás de inspeção, e o mais que conste de seus assentamentos funcionais.
 
-II - a pontualidade e o zelo no cumprimento dos deveres funcionais, a atenção às instruções emanadas da Chefia da Defen- soria Pública e da Corregedoria Geral, aquilatadas pelo relató - rio de suas atividades e pelas observações feitas nas correi- ções e visitas de inspeção;
+II - a pontualidade e o zelo no cumprimento dos deveres funcionais, a atenção às instruções emanadas da Chefia da Defensoria Pública e da Corregedoria Geral, aquilatadas pelo relató - rio de suas atividades e pelas observações feitas nas correições e visitas de inspeção;
 
-III - a eficiência no desempenho de suas funções verifi- cadas através dos trabalhos produzidos;
+III - a eficiência no desempenho de suas funções verificadas através dos trabalhos produzidos;
 
 IV - a contribuição, à organização e à melhoria dos ser viços judiciarios e correlatos;
 
-V - o aprimoramento de sua cultura jurídica, através de cursos especializados, publicação de livros, teses, estudos e ar tigos e obtenção de prêmios, tudo relacionado com a sua ativida- de funcional;
+V - o aprimoramento de sua cultura jurídica, através de cursos especializados, publicação de livros, teses, estudos e ar tigos e obtenção de prêmios, tudo relacionado com a sua atividade funcional;
 
 VI - atuação em comarca que apresente particular difi -
 
-**Art. 33** - As promoções na carreira da Defensoria Pública serão feitas de entrância para entrância e da última entrân - cia para o cargo de Procurador, por antiguidade e por merecimen- to alternadamente.
+**Art. 33** - As promoções na carreira da Defensoria Pública serão feitas de entrância para entrância e da última entrân - cia para o cargo de Procurador, por antiguidade e por merecimento alternadamente.
 
 **Art. 34** - A antiguidade será apurada na entrância e deter minada pelo tempo de efetivo exercício na mesma.
 
-**§ 19** - O eventual empate na classificação por antiguida- de resolver-se-a pelo maior tempo de serviço na Defensoria pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
+**§ 19** - O eventual empate na classificação por antiguidade resolver-se-a pelo maior tempo de serviço na Defensoria pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
 
-**§ 29** - Em janeiro de cada ano, o chefe da Defensoria Pú- blica mandará publicar, no Órgão Oficial, a lista de antiguida- de dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
+**§ 29** - Em janeiro de cada ano, o chefe da Defensoria Pública mandará publicar, no Órgão Oficial, a lista de antiguidade dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
 
-**§ 39** - As reclamações contra a lista deverão ser apresen- tadas no prazo de 30 (trinta) dias da respectiva publicação, ca- bendo ao Conselho Superior o seu julgamento.
+**§ 39** - As reclamações contra a lista deverão ser apresentadas no prazo de 30 (trinta) dias da respectiva publicação, cabendo ao Conselho Superior o seu julgamento.
 
 **Art. 35** - A promoção por antiguidade recairá no mais anti go da entrância.
 
-**Art. 36** - O merecimento, também apurado na entrância, se- rá aferido pelo Conselho Superior, que levara em conta o seguinte:
+**Art. 36** - O merecimento, também apurado na entrância, será aferido pelo Conselho Superior, que levara em conta o seguinte:
 
-I - o procedimento do membro da Defensoria Pública em sua vida funcional, o conceito de que goza na comarca, segun- do observações feitas em correições e em visitás de inspeção, e o mais que conste de seus assentamentos funcionais.
+I - o procedimento do membro da Defensoria Pública em sua vida funcional, o conceito de que goza na comarca, segundo observações feitas em correições e em visitás de inspeção, e o mais que conste de seus assentamentos funcionais.
 
-II - a pontualidade e o zelo no cumprimento dos deveres funcionais, a atenção às instruções emanadas da Chefia da Defen- soria Pública e da Corregedoria Geral, aquilatadas pelo relató - rio de suas atividades e pelas observações feitas nas correi- ções e visitas de inspeção;
+II - a pontualidade e o zelo no cumprimento dos deveres funcionais, a atenção às instruções emanadas da Chefia da Defensoria Pública e da Corregedoria Geral, aquilatadas pelo relató - rio de suas atividades e pelas observações feitas nas correições e visitas de inspeção;
 
-III - a eficiência no desempenho de suas funções verifi- cadas através dos trabalhos produzidos;
+III - a eficiência no desempenho de suas funções verificadas através dos trabalhos produzidos;
 
 IV - a contribuição, à organização e à melhoria dos ser viços judiciários e correlatos;
 
-V - o aprimoramento de sua cultura jurídica, através de cursos especializados, publicação de livros, teses, estudos e ar tigos e obtenção de prêmios, tudo relacionado com a sua ativida- de funcional;
+V - o aprimoramento de sua cultura jurídica, através de cursos especializados, publicação de livros, teses, estudos e ar tigos e obtenção de prêmios, tudo relacionado com a sua atividade funcional;
 
 VI - atuação em comarca que apresente particular difi -
 
-**Art. 33** - As promoções na carreira da Defensoria Pública serão feitas de entrância para entrância e da última entrân - cia para o cargo de Procurador, por antiguidade e por merecimen- to alternadamente.
+**Art. 33** - As promoções na carreira da Defensoria Pública serão feitas de entrância para entrância e da última entrân - cia para o cargo de Procurador, por antiguidade e por merecimento alternadamente.
 
 **Art. 34** - A antiguidade será apurada na entrância e deter minada pelo tempo de efetivo exercício na mesma.
 
-**§ 19** - O eventual empate na classificação por antiguida- de resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
+**§ 19** - O eventual empate na classificação por antiguidade resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
 
-**§ 29** - Em janeiro de cada ano, o chefe da Defensoria Pú- blica mandará publicar, no Órgão Oficial, a lista de antiguida- de dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
+**§ 29** - Em janeiro de cada ano, o chefe da Defensoria Pública mandará publicar, no Órgão Oficial, a lista de antiguidade dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
 
-**§ 39** - As reclamações contra a lista deverão ser apresen- tadas no prazo de 30 (trinta) dias da respectiva publicação, ca- bendo ao Conselho Superior o seu julgamento.
+**§ 39** - As reclamações contra a lista deverão ser apresentadas no prazo de 30 (trinta) dias da respectiva publicação, cabendo ao Conselho Superior o seu julgamento.
 
 **Art. 35** - A promoção por antiguidade recairá no mais anti go da entrância.
 
-**Art. 36** - O merecimento, também apurado na entrância, se- ra aferido pelo Conselho Superior, que levara em conta o seguinte:
+**Art. 36** - O merecimento, também apurado na entrância, sera aferido pelo Conselho Superior, que levara em conta o seguinte:
 
-I - o procedimento do membro da Defensoria Pública em sua vida funcional, o conceito de que goza na comarca, segun- do observações feitas em correições e em visitas de inspeção, e o mais que conste de seus assentamentos funcionais.
+I - o procedimento do membro da Defensoria Pública em sua vida funcional, o conceito de que goza na comarca, segundo observações feitas em correições e em visitas de inspeção, e o mais que conste de seus assentamentos funcionais.
 
-Il - a pontualidade e o zelo no cumprimento dos deveres funcionais, a atenção às instruções emanadas da Chefia da Defen- soria Pública e da Corregedoria Geral, aquilatadas pelo relató - rio de suas atividades e pelas observações feitas nas correi- ções e visitas de inspeção;
+Il - a pontualidade e o zelo no cumprimento dos deveres funcionais, a atenção às instruções emanadas da Chefia da Defensoria Pública e da Corregedoria Geral, aquilatadas pelo relató - rio de suas atividades e pelas observações feitas nas correições e visitas de inspeção;
 
-III - a eficiência no desempenho de suas funções verifi- cadas através dos trabalhos produzidos;
+III - a eficiência no desempenho de suas funções verificadas através dos trabalhos produzidos;
 
 IV - a contribuição, à organização e à melhoria dos ser viços judiciários e correlatos;
 
-V - o aprimoramento de sua cultura jurídica, através de cursos especializados, publicação de livros, teses, estudos e ar tigos e obtenção de prêmios, tudo relacionado com a sua ativida- de funcional;
+V - o aprimoramento de sua cultura jurídica, através de cursos especializados, publicação de livros, teses, estudos e ar tigos e obtenção de prêmios, tudo relacionado com a sua atividade funcional;
 
 VI - atuação em comarca que apresente particular difi -
 
-**Art. 33** - As promoções na carreira da Defensoria Pública serão feitas de entrância para entrância e da última entrân - cia para o cargo de Procurador, por antiguidade e por merecimen- to alternadamente.
+**Art. 33** - As promoções na carreira da Defensoria Pública serão feitas de entrância para entrância e da última entrân - cia para o cargo de Procurador, por antiguidade e por merecimento alternadamente.
 
 **Art. 34** - A antiguidade será apurada na entrância e deter minada pelo tempo de efetivo exercício na mesma.
 
-**§ 19** - O eventual empate na classificação por antiguida- de resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
+**§ 19** - O eventual empate na classificação por antiguidade resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
 
-**§ 29** - Em janeiro de cada ano, o chefe da Defensoria Pú- blica mandará publicar, no Órgão Oficial, a lista de antiguida- de dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
+**§ 29** - Em janeiro de cada ano, o chefe da Defensoria Pública mandará publicar, no Órgão Oficial, a lista de antiguidade dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
 
-**§ 39** - As reclamações contra a lista deverão ser apresen- tadas no prazo de 30 (trinta) dias da respectiva publicação, ca- bendo ao Conselho Superior o seu julgamento.
+**§ 39** - As reclamações contra a lista deverão ser apresentadas no prazo de 30 (trinta) dias da respectiva publicação, cabendo ao Conselho Superior o seu julgamento.
 
 **Art. 35** - A promoção por antiguidade recaira no mais anti go da entrância.
 
-**Art. 36** - O merecimento, também apurado na entrância, se- rá aferido pelo Conselho Superior, que levara em conta o seguinte:
+**Art. 36** - O merecimento, também apurado na entrância, será aferido pelo Conselho Superior, que levara em conta o seguinte:
 
-I - o procedimento do membro da Defensoria Pública em sua vida funcional, o conceito de que goza na comarca, segun- do observações feitas em correições e em visitas de inspeção, e o mais que conste de seus assentamentos funcionais.
+I - o procedimento do membro da Defensoria Pública em sua vida funcional, o conceito de que goza na comarca, segundo observações feitas em correições e em visitas de inspeção, e o mais que conste de seus assentamentos funcionais.
 
-II - a pontualidade e o zelo no cumprimento dos deveres funcionais, a atenção às instruções emanadas da Chefia da Defen- soria Pública e da Corregedoria Geral, aquilatadas pelo relató - rio de suas atividades e pelas observações feitas nas correi- ções e visitas de inspeção;
+II - a pontualidade e o zelo no cumprimento dos deveres funcionais, a atenção às instruções emanadas da Chefia da Defensoria Pública e da Corregedoria Geral, aquilatadas pelo relató - rio de suas atividades e pelas observações feitas nas correições e visitas de inspeção;
 
-III - a eficiência no desempenho de suas funções verifi- cadas através dos trabalhos produzidos;
+III - a eficiência no desempenho de suas funções verificadas através dos trabalhos produzidos;
 
 IV - a contribuição, à organização e à melhoria dos ser viços judiciários e correlatos;
 
-V - o aprimoramento de sua cultura jurídica, através de cursos especializados, publicação de livros, teses, estudos e ar tigos e obtenção de prêmios, tudo relacionado com a sua ativida- de funcional;
+V - o aprimoramento de sua cultura jurídica, através de cursos especializados, publicação de livros, teses, estudos e ar tigos e obtenção de prêmios, tudo relacionado com a sua atividade funcional;
 
 VI - atuação em comarca que apresente particular difi -
 
 culdade para o exercício das funções.
 
-Parágrafo Único - Para os efeitos da promoção de que tra- ta este artigo, o Corregedor Geral fará presente à sessão do Con selho Superior as pastas de assentamentos dos membros da Defenso ria Pública que possam ser votados para compor a lista a que alu de o artigo 37.
+Parágrafo Único - Para os efeitos da promoção de que trata este artigo, o Corregedor Geral fará presente à sessão do Con selho Superior as pastas de assentamentos dos membros da Defenso ria Pública que possam ser votados para compor a lista a que alu de o artigo 37.
 
 **Art. 37** - A promoção por merecimento dependerá de lista' tríplice para cada vaga, organizada pelo Conselho Superior, em sessão secreta.
 
@@ -717,7 +717,7 @@ Parágrafo Único - Para os efeitos da promoção de que tra- ta este artigo, o 
 
 **§ 29** - A lista de promoção por merecimento poderá conter menos de três (3) nomes, se os remanescentes da entrância com requisito do interstício forem em número inferior a três (3);
 
-**Art. 38** - O Defensor Público somente podera ser promovido após confirmado no cargo. Parágrafo Unico - Dispensar-se-á a condição estabelecida' neste artigo se não houver quem a preencha ou se quem a preen- cher recusar a promoção.
+**Art. 38** - O Defensor Público somente podera ser promovido após confirmado no cargo. Parágrafo Unico - Dispensar-se-á a condição estabelecida' neste artigo se não houver quem a preencha ou se quem a preencher recusar a promoção.
 
 **Art. 39** - O Chefe da Defensoria Pública, ao encaminhar ao Chefe do Poder Executivo a lista de promoção por merecimento, comunicar-lhe-a a ordem de escrutinios, o número de votos obti - dos e quantas vezes os indicados tenham entrado em listas ante -
 
@@ -727,13 +727,13 @@ Parágrafo Único - Para os efeitos da promoção de que tra- ta este artigo, o 
 
 Parágrafo Único - Quando se tratar de recusa à promoção ' por antiguidade, a indicação recairá no Defensor Público que se seguir na lista.
 
-**Art. 42** - As vagas serão providas uma a uma, ainda que e- xistam várias a serem preenchidas na mesma entrância. Pública
+**Art. 42** - As vagas serão providas uma a uma, ainda que existam várias a serem preenchidas na mesma entrância. Pública
 
 **Art. 43** - O reingresso no Quadro da Defensoria dar-se-á em virtude de reintegração ou aproveitamento.
 
 culdade para o exercício das funções.
 
-Parágrafo Único - Para os efeitos da promoção de que tra- ta este artigo, o Corregedor Geral fará presente à sessão do Con selho Superior as pastas de assentamentos dos membros da Defenso ria Pública que possam ser votados para compor a lista a que alu de o artigo 37.
+Parágrafo Único - Para os efeitos da promoção de que trata este artigo, o Corregedor Geral fará presente à sessão do Con selho Superior as pastas de assentamentos dos membros da Defenso ria Pública que possam ser votados para compor a lista a que alu de o artigo 37.
 
 **Art. 37** - A promoção por merecimento dependerá de lista' tríplice para cada vaga, organizada pelo Conselho Superior, em sessão secreta.
 
@@ -741,7 +741,7 @@ Parágrafo Único - Para os efeitos da promoção de que tra- ta este artigo, o 
 
 **§ 29** - A lista de promoção por merecimento poderá conter menos de três (3) nomes, se os remanescentes da entrância com requisito do interstício forem em número inferior a três (3);
 
-**Art. 38** - O Defensor Público somente podera ser promovido após confirmado no cargo. Parágrafo Unico - Dispensar-se-á a condição estabelecida' neste artigo se não houver quem a preencha ou se quem a preen- cher recusar a promoção.
+**Art. 38** - O Defensor Público somente podera ser promovido após confirmado no cargo. Parágrafo Unico - Dispensar-se-á a condição estabelecida' neste artigo se não houver quem a preencha ou se quem a preencher recusar a promoção.
 
 **Art. 39** - O Chefe da Defensoria Pública, ao encaminhar ao Chefe do Poder Executivo a lista de promoção por merecimento, comunicar-lhe-a a ordem de escrutinios, o número de votos obti - dos e quantas vezes os indicados tenham entrado em listas ante -
 
@@ -751,13 +751,13 @@ Parágrafo Único - Para os efeitos da promoção de que tra- ta este artigo, o 
 
 Parágrafo Único - Quando se tratar de recusa à promoção ' por antiguidade, a indicação recairá no Defensor Público que se seguir na lista.
 
-**Art. 42** - As vagas serão providas uma a uma, ainda que e- xistam várias a serem preenchidas na mesma entrância. Pública
+**Art. 42** - As vagas serão providas uma a uma, ainda que existam várias a serem preenchidas na mesma entrância. Pública
 
 **Art. 43** - O reingresso no Quadro da Defensoria dar-se-á em virtude de reintegração ou aproveitamento.
 
 culdade para o exercício das funções.
 
-Parágrafo Único - Para os efeitos da promoção de que tra- ta este artigo, o Corregedor Geral fará presente à sessão do Con selho Superior as pastas de assentamentos dos membros da Defenso ria Pública que possam ser votados para compor a lista a que alu de o artigo 37.
+Parágrafo Único - Para os efeitos da promoção de que trata este artigo, o Corregedor Geral fará presente à sessão do Con selho Superior as pastas de assentamentos dos membros da Defenso ria Pública que possam ser votados para compor a lista a que alu de o artigo 37.
 
 **Art. 37** - A promoção por merecimento dependerá de lista' tríplice para cada vaga, organizada pelo Conselho Superior, em sessão secreta.
 
@@ -767,7 +767,7 @@ Parágrafo Único - Para os efeitos da promoção de que tra- ta este artigo, o 
 
 **Art. 38** - O Defensor Público somente poderá ser promovido após confirmado no cargo.
 
-Parágrafo Único - Dispensar-se-á a condição estabelecida' neste artigo se não houver quem a preencha ou se quem a preen- cher recusar a promoção.
+Parágrafo Único - Dispensar-se-á a condição estabelecida' neste artigo se não houver quem a preencha ou se quem a preencher recusar a promoção.
 
 **Art. 39** - O Chefe da Defensoria Pública, ao encaminhar ao Chefe do Poder Executivo a lista de promoção por merecimento, comunicar-lhe-á a ordem de escrutínios, o número de votos obti - dos e quantas vezes os indicados tenham entrado em listas ante - riores.
 
@@ -779,7 +779,7 @@ Parágrafo Único - É obrigatória a promoção do Defensor Pú blico que figur
 
 Parágrafo Único - Quando se tratar de recusa à promoção ' por antiguidade, a indicação recairá no Defensor Público que se seguir na lista.
 
-**Art. 42** - As vagas serão providas uma a uma, ainda que e- xistam várias a serem preenchidas na mesma entrância.
+**Art. 42** - As vagas serão providas uma a uma, ainda que existam várias a serem preenchidas na mesma entrância.
 
 **Art. 43** - O reingresso no Quadro da Defensoria Pública dar-se-á em virtude de reintegração ou aproveitamento.
 
@@ -791,17 +791,17 @@ II - se, no exame médico, for considerado incapaz, reintegrado sera aposentado 
 
 **Art. 45** - Aproveitamento e o retorno ao cargo, do membro da Defensoria Pública posto em disponibilidade.
 
-**Art. 46** - O aproveitamento terá preferência sobre as de- mais formas de provimento.
+**Art. 46** - O aproveitamento terá preferência sobre as demais formas de provimento.
 
 **Art. 47** - Havendo mais de um concorrente à mesma vaga, te rá preferência o de maior tempo de disponibilidade e, no caso de empate, o de maior tempo na Defensoria Pública.
 
-**Art. 48** - Será tornado sem efeito o aproveitamento e cas- sada a disponibilidade se o membro da Defensoria Pública, cienti ficado expressamente do ato de aproveitamento, não tomar posse no prazo de 30 (trinta) dias, salvo motivo justo.
+**Art. 48** - Será tornado sem efeito o aproveitamento e cassada a disponibilidade se o membro da Defensoria Pública, cienti ficado expressamente do ato de aproveitamento, não tomar posse no prazo de 30 (trinta) dias, salvo motivo justo.
 
 **Art. 49** - O reingresso far-se-á por ato do Chefe do Poder Executivo, aplicando-se à posse e ao exercício consequente disposições desta lei.
 
-**Art. 50** - A remoção de membro da Defensoria Pública de um órgão de atuação para outro, é voluntária, ou por permuta, sem- pre a critério do Procurador Geral.
+**Art. 50** - A remoção de membro da Defensoria Pública de um órgão de atuação para outro, é voluntária, ou por permuta, sempre a critério do Procurador Geral.
 
-**Art. 51** - O pedido de remoção voluntária deverá ser diri- gido ao Chefe da Defensoria Pública quando houver vagas nos ór- gãos de atuação dando-se preferência ao membro que se ache no e- xercício do cargo a ser provido.
+**Art. 51** - O pedido de remoção voluntária deverá ser dirigido ao Chefe da Defensoria Pública quando houver vagas nos órgãos de atuação dando-se preferência ao membro que se ache no exercício do cargo a ser provido.
 
 Parágrafo Único - O pedido de remoção será apreciado pelo Procurador Geral, em função da conveniência do serviço, do tempo de exercício nos órgãos de atuação em que se encontra lotado e da posição ocupada pelo interessado.
 
@@ -827,17 +827,17 @@ II - se, no exame médico, for considerado incapaz, reintegrado será aposentado
 
 **Art. 45** - Aproveitamento é o retorno ao cargo, do membro da Defensoria Pública posto em disponibilidade.
 
-**Art. 46** - O aproveitamento terá preferência sobre as de- mais formas de provimento.
+**Art. 46** - O aproveitamento terá preferência sobre as demais formas de provimento.
 
 **Art. 47** - Havendo mais de um concorrente à mesma vaga, te rá preferência o de maior tempo de disponibilidade e, no caso de empate, o de maior tempo na Defensoria Pública.
 
-**Art. 48** - Será tornado sem efeito o aproveitamento e cas- sada a disponibilidade se o membro da Defensoria Pública, cienti ficado expressamente do ato de aproveitamento, não tomar posse no prazo de 30 (trinta) dias, salvo motivo justo.
+**Art. 48** - Será tornado sem efeito o aproveitamento e cassada a disponibilidade se o membro da Defensoria Pública, cienti ficado expressamente do ato de aproveitamento, não tomar posse no prazo de 30 (trinta) dias, salvo motivo justo.
 
 **Art. 49** - O reingresso far-se-á por ato do Chefe do Poder Executivo, aplicando-se à posse e ao exercício consequente as disposições desta lei.
 
-**Art. 50** - A remoção de membro da Defensoria Pública de um órgão de atuação para outro, é voluntária, ou por permuta, sem- pre a critério do Procurador Geral.
+**Art. 50** - A remoção de membro da Defensoria Pública de um órgão de atuação para outro, é voluntária, ou por permuta, sempre a critério do Procurador Geral.
 
-**Art. 51** - O pedido de remoção voluntária deverá ser diri- gido ao Chefe da Defensoria Pública quando houver vagas nos ór- gãos de atuação dando-se preferência ao membro que se ache no e- xercício do cargo a ser provido.
+**Art. 51** - O pedido de remoção voluntária deverá ser dirigido ao Chefe da Defensoria Pública quando houver vagas nos órgãos de atuação dando-se preferência ao membro que se ache no exercício do cargo a ser provido.
 
 Parágrafo Único - O pedido de remoção será apreciado pelo Procurador Geral, em função da conveniência do serviço, do tempo de exercício nos órgãos de atuação em que se encontra lotado da posição ocupada pelo interessado.
 
@@ -859,9 +859,9 @@ V - falecimento;
 
 I - não satisfação dos requisitos do Estágio Probató - rio;
 
-II - posse em outro cargo público efetivo, salvo os ca- sos permitidos em lei.
+II - posse em outro cargo público efetivo, salvo os casos permitidos em lei.
 
-**Art. 55** - Ocorrerá a vacância na data do fato ou da publi- cação do ato que lhe der causa.
+**Art. 55** - Ocorrerá a vacância na data do fato ou da publicação do ato que lhe der causa.
 
 #### CAPÍTULO II DOS DIREITOS E VANTAGENS
 
@@ -879,17 +879,17 @@ Parágrafo Único - São ressalvadas as vantagens de caráter individual e as re
 
 **Art. 59** - Será devido salário-família aos membros da Defen soria Pública, na proporção e critério que a lei estabelecer.
 
-**Art. 60** - É assegurada ao cônjuge superstite ou, na sua falta, a dos herdeiros necessários, o direito, por falecimento do servidor, a dois meses de vencimentos, a titulo de despesas fune- rárias, pagas pelos cofres do Estado, bastando, apenas, o requeri mento instruído com a certidão de óbito.
+**Art. 60** - É assegurada ao cônjuge superstite ou, na sua falta, a dos herdeiros necessários, o direito, por falecimento do servidor, a dois meses de vencimentos, a titulo de despesas funerárias, pagas pelos cofres do Estado, bastando, apenas, o requeri mento instruído com a certidão de óbito.
 
-**Art. 61** - Ás viúvas e viúvos dos membros da Defensoria Pú- blica, enquanto não contraírem novas núpcias, e, na falta, aos her deiros necessários, menores de vinte e um anos ou inválidos, Estado assegurará pensão vitalícia mensal, correspondente ao ven- cimento basico do cargo respectivo, que percebia o (a) servidor (a) ao falecer, em atividade ou não, sem prejuízo de pensão ou pecúlio instituído em qualquer organização previdenciária.
+**Art. 61** - Ás viúvas e viúvos dos membros da Defensoria Pública, enquanto não contraírem novas núpcias, e, na falta, aos her deiros necessários, menores de vinte e um anos ou inválidos, Estado assegurará pensão vitalícia mensal, correspondente ao vencimento basico do cargo respectivo, que percebia o (a) servidor (a) ao falecer, em atividade ou não, sem prejuízo de pensão ou pecúlio instituído em qualquer organização previdenciária.
 
 **Art. 54** - Será expedido ato de exoneração de ofício, no ca so de:
 
 I - não satisfação dos requisitos do Estágio Probató - rio;
 
-II - posse em outro cargo público efetivo, salvo os ca- sos permitidos em lei.
+II - posse em outro cargo público efetivo, salvo os casos permitidos em lei.
 
-**Art. 55** - Ocorrerá a vacância na data do fato ou da publi- cação do ato que lhe der causa.
+**Art. 55** - Ocorrerá a vacância na data do fato ou da publicação do ato que lhe der causa.
 
 #### CAPÍTULO II DOS DIREITOS E VANTAGENS
 
@@ -907,9 +907,9 @@ Parágrafo Único - São ressalvadas as vantagens de caráter individual e as re
 
 **Art. 59** - Será devido salário-família aos membros da Defen soria Pública, na proporção e critério que a lei estabelecer.
 
-**Art. 60** - É assegurada ao cônjuge superstite ou, na sua falta, a dos herdeiros necessários, o direito, por falecimento do servidor, a dois meses de vencimentos, a titulo de despesas fune- rárias, pagas pelos cofres do Estado, bastando, apenas, o requeri mento instruído com a certidão de óbito.
+**Art. 60** - É assegurada ao cônjuge superstite ou, na sua falta, a dos herdeiros necessários, o direito, por falecimento do servidor, a dois meses de vencimentos, a titulo de despesas funerárias, pagas pelos cofres do Estado, bastando, apenas, o requeri mento instruído com a certidão de óbito.
 
-**Art. 61** - Ás viúvas e viúvos dos membros da Defensoria Pú- blica, enquanto não contraírem novas núpcias, e, na falta, aos her deiros necessários, menores de vinte e um anos ou inválidos, Estado assegurará pensão vitalícia mensal, correspondente ao ven- cimento basico do cargo respectivo, que percebia o (a) servidor (a) ao falecer, em atividade ou não, sem prejuízo de pensão ou pecúlio instituído em qualquer organização previdenciária.
+**Art. 61** - Ás viúvas e viúvos dos membros da Defensoria Pública, enquanto não contraírem novas núpcias, e, na falta, aos her deiros necessários, menores de vinte e um anos ou inválidos, Estado assegurará pensão vitalícia mensal, correspondente ao vencimento basico do cargo respectivo, que percebia o (a) servidor (a) ao falecer, em atividade ou não, sem prejuízo de pensão ou pecúlio instituído em qualquer organização previdenciária.
 
 Parágrafo Único - A pensão de que trata este artigo será atribuida da seguinte forma:
 
@@ -917,25 +917,25 @@ I - 100% (cem por cento) ao cônjuge supérstite, caso não exista descendentes;
 
 II - 50% (cinquenta por cento) ao cônjuge supérstite e 50% (cinquenta por cento) dividido, em partes iguais, entre OS descendentes.
 
-**Art. 62** - A pensão vitalícia será reajustada nos períodos e índices dos reajustes dos membros da Defensoria Pública em ati- vidade.
+**Art. 62** - A pensão vitalícia será reajustada nos períodos e índices dos reajustes dos membros da Defensoria Pública em atividade.
 
 **Art. 63** - Falecendo o cônjuge beneficiado ou contraindo no vas núpcias, a pensão reverterá, em partes iguais, em favor dos herdeiros necessários na forma do artigo 61.
 
 **Art. 64** - O pagamento da pensão instituída nesta lei corre rá pela dotação orçamentária destinada aos pensionistas do Esta - do .
 
-**Art. 65** - O tempo de serviço público federal, estadual ou municipal será computado para todos os efeitos legais, até o má- ximo de cinco (5) anos, ao tempo de exercício de advocacia, desde que não desempenhado cumulativamente com qualquer outra função.
+**Art. 65** - O tempo de serviço público federal, estadual ou municipal será computado para todos os efeitos legais, até o máximo de cinco (5) anos, ao tempo de exercício de advocacia, desde que não desempenhado cumulativamente com qualquer outra função.
 
 **Art. 66** - Considerar-se-á em efetivo exercício do cargo o membro da Defensoria Pública afastado em virtude de:
 
 I - casamento até oito dias;
 
-II - luto por falecimento de cônjuge, pais, filho ou ir- mão, até oito dias;
+II - luto por falecimento de cônjuge, pais, filho ou irmão, até oito dias;
 
 III - missão oficial;
 
 IV - convocação para serviços obrigatórios por lei;
 
-V - desempenho de cargo ou função de confiança, no ser- viço público federal, estadual ou municipal;
+V - desempenho de cargo ou função de confiança, no serviço público federal, estadual ou municipal;
 
 VI - férias;
 
@@ -959,25 +959,25 @@ I - 100% (cem por cento) ao cônjuge supérstite, caso não exista descendentes;
 
 I - 50% (cinquenta por cento) ao conguais, entre 50% (cinquenta por cento) dividido, em partes iguais, entre descendentes.
 
-**Art. 62** - A pensão vitalícia será reajustada nos períodos e indices dos reajustes dos membros da Defensoria Pública em ati- vidade.
+**Art. 62** - A pensão vitalícia será reajustada nos períodos e indices dos reajustes dos membros da Defensoria Pública em atividade.
 
 **Art. 63** - Falecendo o cônjuge beneficiado ou contraindo no vas núpcias, a pensão reverterá, em partes iguais, em favor dos herdeiros necessários na forma do artigo 61.
 
 **Art. 64** - O pagamento da pensão instituída nesta lei corre rá pela dotação orçamentária destinada aos pensionistas do Esta - do .
 
-**Art. 65** - O tempo de serviço público federal, estadual ou municipal será computado para todos os efeitos legais, até o má- ximo de cinco (5) anos, ao tempo de exercício de advocacia, desde que não desempenhado cumulativamente com qualquer outra função.
+**Art. 65** - O tempo de serviço público federal, estadual ou municipal será computado para todos os efeitos legais, até o máximo de cinco (5) anos, ao tempo de exercício de advocacia, desde que não desempenhado cumulativamente com qualquer outra função.
 
 **Art. 66** - Considerar-se-á em efetivo exercício do cargo o membro da Defensoria Pública afastado em virtude de:
 
 I - casamento até oito dias;
 
-II - luto por falecimento de cônjuge, pais, filho ou ir- mão, até oito dias;
+II - luto por falecimento de cônjuge, pais, filho ou irmão, até oito dias;
 
 III - missão oficial;
 
 IV - convocação para serviços obrigatórios por lei;
 
-V - desempenho de cargo ou função de confiança, no ser- viço público federal, estadual ou municipal;
+V - desempenho de cargo ou função de confiança, no serviço público federal, estadual ou municipal;
 
 VI - ferias;
 
@@ -997,7 +997,7 @@ XI - outras causas legalmente previstas.
 
 **§ 19** - As férias não gozadas no período por necessidade do serviço poderão ser acumuladas no ano seguinte.
 
-**§ 29** - Na impossibilidade de gozo de férias acumuladas, ou no caso de sua interrupção no interesse do serviço, os membros da Defensoria Pública contarão em dobro, para todos os efeitos le- gais, o período não gozado.
+**§ 29** - Na impossibilidade de gozo de férias acumuladas, ou no caso de sua interrupção no interesse do serviço, os membros da Defensoria Pública contarão em dobro, para todos os efeitos legais, o período não gozado.
 
 **§ 39** - As férias poderão ser gozadas por períodos de
 
@@ -1037,11 +1037,11 @@ II - ao cônjuge;
 
 III - aos filhos.
 
-Parágrafo Único - A licença de que trata este artigo será concedida nos termos da legislação aplicável aos Funcionários Pú- blicos Civis do Poder Executivo.
+Parágrafo Único - A licença de que trata este artigo será concedida nos termos da legislação aplicável aos Funcionários Públicos Civis do Poder Executivo.
 
 **§ 19** - As férias não gozadas no período por necessidade do serviço poderão ser acumuladas no ano seguinte.
 
-**§ 29** - Na impossibilidade de gozo de férias acumuladas, ou no caso de sua interrupção no interesse do serviço, os membros da Defensoria Pública contarão em dobro, para todos os efeitos le- gais, o período não gozado.
+**§ 29** - Na impossibilidade de gozo de férias acumuladas, ou no caso de sua interrupção no interesse do serviço, os membros da Defensoria Pública contarão em dobro, para todos os efeitos legais, o período não gozado.
 
 **§ 39** - As férias poderão ser gozadas por períodos de (trinta) dias, ou não, de acordo com o interesse do serviço.
 
@@ -1077,23 +1077,23 @@ I - aos pais;
 
 II - ao cônjuge;
 
-III - aos filhos. Parágrafo Unico - A licença de que trata este artigo será concedida nos termos da legislação aplicável aos Funcionários Pú- blicos Civis do Poder Executivo.
+III - aos filhos. Parágrafo Unico - A licença de que trata este artigo será concedida nos termos da legislação aplicável aos Funcionários Públicos Civis do Poder Executivo.
 
-**Art. 75** - A gestante será concedida, mediante inspeção mé dica, licença pelo prazo de 120 (cento e vinte) dias, sem prejuí- zo de seus vencimentos e vantagens.
+**Art. 75** - A gestante será concedida, mediante inspeção mé dica, licença pelo prazo de 120 (cento e vinte) dias, sem prejuízo de seus vencimentos e vantagens.
 
-**Art. 76** - Após cada quinquênio ininterrupto de efetivo e- xercício no cargo, o membro da Defensoria Pública terá direito ao gozo de licença-prêmio de 3 (três) meses, com todos os direi tos e vantagens de seu cargo.
+**Art. 76** - Após cada quinquênio ininterrupto de efetivo exercício no cargo, o membro da Defensoria Pública terá direito ao gozo de licença-prêmio de 3 (três) meses, com todos os direi tos e vantagens de seu cargo.
 
 **§ 19** - O período de licença-prêmio não gozado contar-se-à em dobro para todos efeitos legais.
 
-**§ 29** - A licença-prémio podera ser gozada parcialmente, em periodos não inferiores a 30 (trinta) dias, atendida a conveniên- cia do serviço.
+**§ 29** - A licença-prémio podera ser gozada parcialmente, em periodos não inferiores a 30 (trinta) dias, atendida a conveniência do serviço.
 
 **§ 39** - 0 direito à licença-prêmio não terá prazo fixado para ser exercitado.
 
-**Art. 77** - O membro da Defensoria Pública, após 2 (dois) anos de efetivo exercício, poderá requerer licença sem vencimen- tos para tratar de interesses particulares.
+**Art. 77** - O membro da Defensoria Pública, após 2 (dois) anos de efetivo exercício, poderá requerer licença sem vencimentos para tratar de interesses particulares.
 
 **Art. 78** - Será concedida ao membro da Defensoria Pública licença para acompanhar o cônjuge no desempenho de mandato eleti vo ou de missão oficial em outra localidade.
 
-Parágrafo Único - A concessão da licença dependerá de pe- dido devidamente instruido.
+Parágrafo Único - A concessão da licença dependerá de pedido devidamente instruido.
 
 **Art. 79** - O membro da Defensoria Pública será aposentado:
 
@@ -1105,9 +1105,9 @@ III - por invalidez.
 
 **Art. 80** - A aposentadoria compulsória vigorará a partir' do dia em que for atingida a idade-limite.
 
-**Art. 81** - A aposentadoria por invalidez será concedida a pedido ou decretada de oficio, dependendo, em qualquer caso, de verificação médica, que venha determinar, ou que haja determina- do o afastamento contínuo da função por mais de dois anos.
+**Art. 81** - A aposentadoria por invalidez será concedida a pedido ou decretada de oficio, dependendo, em qualquer caso, de verificação médica, que venha determinar, ou que haja determinado o afastamento contínuo da função por mais de dois anos.
 
-Parágrafo Único - A inspeção de saúde para os fins da apo sentadoria tratada neste artigo podera ser determinada pelo Pro- curador Geral, de ofício, ou mediante proposta do Conselho Supe- rior.
+Parágrafo Único - A inspeção de saúde para os fins da apo sentadoria tratada neste artigo podera ser determinada pelo Procurador Geral, de ofício, ou mediante proposta do Conselho Superior.
 
 **Art. 82** - Para efeito de aposentadoria serão computados:
 
@@ -1117,21 +1117,21 @@ II - o tempo de serviço público, nos casos previstos em lei;
 
 III - o tempo de serviço comprovado por órgão de Previ
 
-**Art. 75** - A gestante será concedida, mediante inspeção mé dica, licença pelo prazo de 120 (cento e vinte) dias, sem prejui- zo de seus vencimentos e vantagens.
+**Art. 75** - A gestante será concedida, mediante inspeção mé dica, licença pelo prazo de 120 (cento e vinte) dias, sem prejuizo de seus vencimentos e vantagens.
 
-**Art. 76** - Após cada quinquênio ininterrupto de efetivo e- xercício no cargo, o membro da Defensoria Pública terá direito ao gozo de licença-prêmio de 3 (três) meses, com todos os direi tos e vantagens de seu cargo.
+**Art. 76** - Após cada quinquênio ininterrupto de efetivo exercício no cargo, o membro da Defensoria Pública terá direito ao gozo de licença-prêmio de 3 (três) meses, com todos os direi tos e vantagens de seu cargo.
 
 **§ 10** - O período de licença-prêmio não gozado contar-se-à em dobro para todos efeitos legais.
 
-**§ 29** - A licença-prêmio poderá ser gozada parcialmente, em períodos não inferiores a 30 (trinta) dias, atendida a conveniên- cia do serviço.
+**§ 29** - A licença-prêmio poderá ser gozada parcialmente, em períodos não inferiores a 30 (trinta) dias, atendida a conveniência do serviço.
 
 **§ 39** - O direito à licença-prêmio não terá prazo fixado para ser exercitado.
 
-**Art. 77** - O membro da Defensoria Pública, após 2 (dois) anos de efetivo exercício, poderá requerer licença sem vencimen- tos para tratar de interesses particulares.
+**Art. 77** - O membro da Defensoria Pública, após 2 (dois) anos de efetivo exercício, poderá requerer licença sem vencimentos para tratar de interesses particulares.
 
 **Art. 78** - Será concedida ao membro da Defensoria Pública licença para acompanhar o cônjuge no desempenho de mandato eleti vo ou de missão oficial em outra localidade.
 
-Parágrafo Único - A concessão da licença dependera de pe- dido devidamente instruído.
+Parágrafo Único - A concessão da licença dependera de pedido devidamente instruído.
 
 **Art. 79** - O membro da Defensoria Pública será aposentado:
 
@@ -1143,9 +1143,9 @@ III - por invalidez.
 
 **Art. 80** - A aposentadoria compulsória vigorará a partir' do dia em que for atingida a idade-limite.
 
-**Art. 81** - A aposentadoria por invalidez será concedida a pedido ou decretada de ofício, dependendo, em qualquer caso, de verificação médica, que venha determinar, ou que haja determina- do o afastamento contínuo da função por mais de dois anos.
+**Art. 81** - A aposentadoria por invalidez será concedida a pedido ou decretada de ofício, dependendo, em qualquer caso, de verificação médica, que venha determinar, ou que haja determinado o afastamento contínuo da função por mais de dois anos.
 
-Parágrafo Único - A inspeção de saúde para os fins da apo sentadoria tratada neste artigo poderá ser determinada pelo Pro- curador Geral, de oficio, ou mediante proposta do Conselho Supe- rior.
+Parágrafo Único - A inspeção de saúde para os fins da apo sentadoria tratada neste artigo poderá ser determinada pelo Procurador Geral, de oficio, ou mediante proposta do Conselho Superior.
 
 **Art. 82** - Para efeito de aposentadoria serão computados:
 
@@ -1155,19 +1155,19 @@ II - o tempo de serviço público, nos casos previstos em lei;
 
 III - o tempo de serviço comprovado por órgão de Previ
 
-**Art. 75** - À gestante sera concedida, mediante inspeção mé dica, licença pelo prazo de 120 (cento e vinte) dias, sem prejuí- zo de seus vencimentos e vantagens.
+**Art. 75** - À gestante sera concedida, mediante inspeção mé dica, licença pelo prazo de 120 (cento e vinte) dias, sem prejuízo de seus vencimentos e vantagens.
 
-**Art. 76** - Após cada quinquênio ininterrupto de efetivo e- xercício no cargo, o membro da Defensoria Pública terá direito ao gozo de licença-prêmio de 3 (três) meses, com todos os direi tos e vantagens de seu cargo.
+**Art. 76** - Após cada quinquênio ininterrupto de efetivo exercício no cargo, o membro da Defensoria Pública terá direito ao gozo de licença-prêmio de 3 (três) meses, com todos os direi tos e vantagens de seu cargo.
 
 **§ 19** - O período de licença-prêmio não gozado contar-se-à em dobro para todos efeitos legais.
 
-**§ 29** - A licença-prêmio poderá ser gozada parcialmente, em períodos não inferiores a 30 (trinta) dias, atendida a conveniên- cia do serviço.
+**§ 29** - A licença-prêmio poderá ser gozada parcialmente, em períodos não inferiores a 30 (trinta) dias, atendida a conveniência do serviço.
 
 **§ 30** - O direito à licença-prêmio não terá prazo fixado para ser exercitado.
 
-**Art. 77** - O membro da Defensoria Pública, após 2 (dois) anos de efetivo exercício, poderá requerer licença sem vencimen- tos para tratar de interesses particulares.
+**Art. 77** - O membro da Defensoria Pública, após 2 (dois) anos de efetivo exercício, poderá requerer licença sem vencimentos para tratar de interesses particulares.
 
-**Art. 78** - Será concedida ao membro da Defensoria Pública licença para acompanhar o cônjuge no desempenho de mandato eleti vo ou de missão oficial em outra localidade. Parágrafo Unico - A concessão da licença dependerá de pe- dido devidamente instruído.
+**Art. 78** - Será concedida ao membro da Defensoria Pública licença para acompanhar o cônjuge no desempenho de mandato eleti vo ou de missão oficial em outra localidade. Parágrafo Unico - A concessão da licença dependerá de pedido devidamente instruído.
 
 **Art. 79** - O membro da Defensoria Pública será aposentado:
 
@@ -1179,9 +1179,9 @@ III - por invalidez.
 
 **Art. 80** - A aposentadoria compulsória vigorará a partir' do dia em que for atingida a idade-limite.
 
-**Art. 81** - A aposentadoria por invalidez será concedida a pedido ou decretada de ofício, dependendo, em qualquer caso, de verificação médica, que venha determinar, ou que haja determina- do o afastamento contínuo da função por mais de dois anos.
+**Art. 81** - A aposentadoria por invalidez será concedida a pedido ou decretada de ofício, dependendo, em qualquer caso, de verificação médica, que venha determinar, ou que haja determinado o afastamento contínuo da função por mais de dois anos.
 
-Parágrafo Único - A inspeção de saúde para os fins da apo sentadoria tratada neste artigo poderá ser determinada pelo Pro- curador Geral, de oficio, ou mediante proposta do Conselho Supe- rior.
+Parágrafo Único - A inspeção de saúde para os fins da apo sentadoria tratada neste artigo poderá ser determinada pelo Procurador Geral, de oficio, ou mediante proposta do Conselho Superior.
 
 **Art. 82** - Para efeito de aposentadoria serão computados:
 
@@ -1193,19 +1193,19 @@ III - o tempo de serviço comprovado por órgão de Previ/
 
 dência Social.
 
-**Art. 83** - Será colocado em disponibilidade o membro da De- fensoria Pública cujo cargo tenha sido extinto e o que se encon- trar na situação prevista no artigo 44.
+**Art. 83** - Será colocado em disponibilidade o membro da Defensoria Pública cujo cargo tenha sido extinto e o que se encontrar na situação prevista no artigo 44.
 
-Parágrafo Único - Ao membro da Defensoria Pública em dis- ponibilidade serão assegurados os direitos e vantagens previstos nesta lei.
+Parágrafo Único - Ao membro da Defensoria Pública em disponibilidade serão assegurados os direitos e vantagens previstos nesta lei.
 
 **Art. 84** - VE TA DO
 
-**Art. 85** - Os proventos da aposentadoria serão reajustados na mesma proporção dos aumentos e reajustes concedidos, a qual- quer título, aos membros da Defensoria Pública em atividade.
+**Art. 85** - Os proventos da aposentadoria serão reajustados na mesma proporção dos aumentos e reajustes concedidos, a qualquer título, aos membros da Defensoria Pública em atividade.
 
-**Art. 86** - Os membros da Defensoria Pública substituir-se- -ão nas férias, licenças, faltas ou impedimentos, de acordo com tabela elaborada pela Chefia dos órgãos que integrarem, perceben- do, durante o período de substituição, 1/3 (um terço) do vencimen to básico do cargo ocupado pelo substituído.
+**Art. 86** - Os membros da Defensoria Pública substituir-se- -ão nas férias, licenças, faltas ou impedimentos, de acordo com tabela elaborada pela Chefia dos órgãos que integrarem, percebendo, durante o período de substituição, 1/3 (um terço) do vencimen to básico do cargo ocupado pelo substituído.
 
-**Art. 87** - O membro da Defensoria Pública fará jus a grati ficação adicional por tempo de serviço correspondente ao percen- tual de 58 (cinco por cento) por quinquênio, até o limite de 35% (trinta e cinco por cento). Paragrafo Único - A gratificação de que trata este artigo e devida a partir do dia imediato àquele em que o membro da De- fensoria Pública completar o quinquênio.
+**Art. 87** - O membro da Defensoria Pública fará jus a grati ficação adicional por tempo de serviço correspondente ao percentual de 58 (cinco por cento) por quinquênio, até o limite de 35% (trinta e cinco por cento). Paragrafo Único - A gratificação de que trata este artigo e devida a partir do dia imediato àquele em que o membro da Defensoria Pública completar o quinquênio.
 
-**Art. 88** - Ao membro da Defensoria Pública que se deslocar , temporariamente, da sede de seu órgão de atuação, em objeto de serviço público, estudos especializados, participação em congres- so, simpósio, seminários e outros conclaves, fará jus a diárias, a títulos de indenização para despesas de alimentação e pousada.
+**Art. 88** - Ao membro da Defensoria Pública que se deslocar , temporariamente, da sede de seu órgão de atuação, em objeto de serviço público, estudos especializados, participação em congresso, simpósio, seminários e outros conclaves, fará jus a diárias, a títulos de indenização para despesas de alimentação e pousada.
 
 **Art. 89** - Ao membro da Defensoria Pública que se deslocar de seu órgão de atuação, em decorrência de promoção, conceder-se -á ajuda de custo, a título de indenização, para despesas transporte e mudança.
 
@@ -1215,23 +1215,23 @@ Parágrafo Único - Ao membro da Defensoria Pública em dis- ponibilidade serão
 
 I - zelar pelo prestígio da justiça e pela dignidade de suas funções, bem como pelo respeito aos magistrados, advogados e membros do Ministério Público;
 
-II - obedecer, nos autos em que oficiar, os prazos pro- cessuais e às formalidades exigidas pelos julgadores nas deci- sões;
+II - obedecer, nos autos em que oficiar, os prazos processuais e às formalidades exigidas pelos julgadores nas decisões;
 
 dência Social.
 
-**Art. 83** - Será colocado em disponibilidade o membro da De- fensoria Pública cujo cargo tenha sido extinto e o que se encon- trar na situação prevista no artigo 44.
+**Art. 83** - Será colocado em disponibilidade o membro da Defensoria Pública cujo cargo tenha sido extinto e o que se encontrar na situação prevista no artigo 44.
 
-Parágrafo Único - Ao membro da Defensoria Pública em dis- ponibilidade serão assegurados os direitos e vantagens previstos nesta lei.
+Parágrafo Único - Ao membro da Defensoria Pública em disponibilidade serão assegurados os direitos e vantagens previstos nesta lei.
 
 **Art. 84** - VE TA DO
 
-**Art. 85** - Os proventos da aposentadoria serão reajustados na mesma proporção dos aumentos e reajustes concedidos, a qual- quer título, aos membros da Defensoria Pública em atividade.
+**Art. 85** - Os proventos da aposentadoria serão reajustados na mesma proporção dos aumentos e reajustes concedidos, a qualquer título, aos membros da Defensoria Pública em atividade.
 
-**Art. 86** - Os membros da Defensoria Pública substituir-se- -ão nas férias, licenças, faltas ou impedimentos, de acordo com tabela elaborada pela Chefia dos órgãos que integrarem, perceben- do, durante o período de substituição, 1/3 (um terço) do vencimen to básico do cargo ocupado pelo substituído.
+**Art. 86** - Os membros da Defensoria Pública substituir-se- -ão nas férias, licenças, faltas ou impedimentos, de acordo com tabela elaborada pela Chefia dos órgãos que integrarem, percebendo, durante o período de substituição, 1/3 (um terço) do vencimen to básico do cargo ocupado pelo substituído.
 
-**Art. 87** - O membro da Defensoria Pública fará jus a grati ficação adicional por tempo de serviço correspondente ao percen- tual de 58 (cinco por cento) por quinquênio, até o limite de 35% (trinta e cinco por cento). Paragrafo Único - A gratificação de que trata este artigo e devida a partir do dia imediato àquele em que o membro da De- fensoria Pública completar o quinquênio.
+**Art. 87** - O membro da Defensoria Pública fará jus a grati ficação adicional por tempo de serviço correspondente ao percentual de 58 (cinco por cento) por quinquênio, até o limite de 35% (trinta e cinco por cento). Paragrafo Único - A gratificação de que trata este artigo e devida a partir do dia imediato àquele em que o membro da Defensoria Pública completar o quinquênio.
 
-**Art. 88** - Ao membro da Defensoria Pública que se deslocar , temporariamente, da sede de seu órgão de atuação, em objeto de serviço público, estudos especializados, participação em congres- so, simpósio, seminários e outros conclaves, fará jus a diárias, a títulos de indenização para despesas de alimentação e pousada.
+**Art. 88** - Ao membro da Defensoria Pública que se deslocar , temporariamente, da sede de seu órgão de atuação, em objeto de serviço público, estudos especializados, participação em congresso, simpósio, seminários e outros conclaves, fará jus a diárias, a títulos de indenização para despesas de alimentação e pousada.
 
 **Art. 89** - Ao membro da Defensoria Pública que se deslocar de seu órgão de atuação, em decorrência de promoção, conceder-se -á ajuda de custo, a título de indenização, para despesas transporte e mudança.
 
@@ -1241,25 +1241,25 @@ Parágrafo Único - Ao membro da Defensoria Pública em dis- ponibilidade serão
 
 I - zelar pelo prestígio da justiça e pela dignidade de suas funções, bem como pelo respeito aos magistrados, advogados e membros do Ministério Público;
 
-II - obedecer, nos autos em que oficiar, os prazos pro- cessuais e às formalidades exigidas pelos julgadores nas deci- sões;
+II - obedecer, nos autos em que oficiar, os prazos processuais e às formalidades exigidas pelos julgadores nas decisões;
 
 dência Social.
 
-**Art. 83** - Será colocado em disponibilidade o membro da De- fensoria Pública cujo cargo tenha sido extinto e o que se encon- trar na situação prevista no artigo 44.
+**Art. 83** - Será colocado em disponibilidade o membro da Defensoria Pública cujo cargo tenha sido extinto e o que se encontrar na situação prevista no artigo 44.
 
-Parágrafo Único - Ao membro da Defensoria Pública em dis- ponibilidade serão assegurados os direitos e vantagens previstos nesta lei.
+Parágrafo Único - Ao membro da Defensoria Pública em disponibilidade serão assegurados os direitos e vantagens previstos nesta lei.
 
 **Art. 84** - VE TA D O
 
-**Art. 85** - Os proventos da aposentadoria serão reajustados na mesma proporção dos aumentos e reajustes concedidos, a qual- quer titulo, aos membros da Defensoria Pública em atividade.
+**Art. 85** - Os proventos da aposentadoria serão reajustados na mesma proporção dos aumentos e reajustes concedidos, a qualquer titulo, aos membros da Defensoria Pública em atividade.
 
-**Art. 86** - Os membros da Defensoria Pública substituir-se- -ão nas férias, licenças, faltas ou impedimentos, de acordo com tabela elaborada pela Chefia dos órgãos que integrarem, perceben- do, durante o período de substituição, 1/3 (um terço) do vencimen to básico do cargo ocupado pelo substituído.
+**Art. 86** - Os membros da Defensoria Pública substituir-se- -ão nas férias, licenças, faltas ou impedimentos, de acordo com tabela elaborada pela Chefia dos órgãos que integrarem, percebendo, durante o período de substituição, 1/3 (um terço) do vencimen to básico do cargo ocupado pelo substituído.
 
-**Art. 87** - O membro da Defensoria Pública fará jus a grati ficação adicional por tempo de serviço correspondente ao percen- tual de 5% (cinco por cento) por quinquênio, até o limite de 35% (trinta e cinco por cento).
+**Art. 87** - O membro da Defensoria Pública fará jus a grati ficação adicional por tempo de serviço correspondente ao percentual de 5% (cinco por cento) por quinquênio, até o limite de 35% (trinta e cinco por cento).
 
-Parágrafo Único - A gratificação de que trata este artigo é devida a partir do dia imediato àquele em que o membro da De- fensoria Pública completar o quinquênio.
+Parágrafo Único - A gratificação de que trata este artigo é devida a partir do dia imediato àquele em que o membro da Defensoria Pública completar o quinquênio.
 
-**Art. 88** - Ao membro da Defensoria Pública que se deslocar, temporariamente, da sede de seu órgão de atuação, em objeto de serviço público, estudos especializados, participação em congres- so, simpósio, seminários e outros conclaves, fará jus a diárias, a títulos de indenização para despesas de alimentação e pousada.
+**Art. 88** - Ao membro da Defensoria Pública que se deslocar, temporariamente, da sede de seu órgão de atuação, em objeto de serviço público, estudos especializados, participação em congresso, simpósio, seminários e outros conclaves, fará jus a diárias, a títulos de indenização para despesas de alimentação e pousada.
 
 **Art. 89** - Ao membro da Defensoria Pública que se deslocar de seu órgão de atuação, em decorrência de promoção, conceder-se -á ajuda de custo, a título de indenização, para despesas de transporte e mudança.
 
@@ -1269,7 +1269,7 @@ Parágrafo Único - A gratificação de que trata este artigo é devida a partir
 
 I - zelar pelo prestígio da justiça e pela dignidade de suas funções, bem como pelo respeito aos magistrados, advogados e membros do Ministério Público;
 
-II - obedecer, nos autos em que oficiar, os prazos pro- cessuais e às formalidades exigidas pelos julgadores nas deci- sões ;
+II - obedecer, nos autos em que oficiar, os prazos processuais e às formalidades exigidas pelos julgadores nas decisões ;
 
 III - atender ao expediente forense e assistir aos atos judiciais, quando obrigatória ou conveniente a sua presença;
 
@@ -1277,11 +1277,11 @@ IV - desempenhar, com zelo e presteza, as suas funções;
 
 V - representar sobre as irregularidades de que tenham conhecimento ou que ocorram nos serviços a seu cargo;
 
-VI - tratar com urbanidade as partes, testemunhas, fun- cionários e auxiliares da Justiça;
+VI - tratar com urbanidade as partes, testemunhas, funcionários e auxiliares da Justiça;
 
-VII - residir na sede da comarca de seu órgão de atua- ção ;
+VII - residir na sede da comarca de seu órgão de atuação ;
 
-VIII - atender com presteza à solicitação de outros mem- bros da Defensoria Pública, para acompanhar atos judiciais diligências que devem realizar-se na área em que exerçam suas a- tribuições;
+VIII - atender com presteza à solicitação de outros membros da Defensoria Pública, para acompanhar atos judiciais diligências que devem realizar-se na área em que exerçam suas atribuições;
 
 IX - prestar informações requisitadas pelos órgãos da Instituição.
 
@@ -1293,9 +1293,9 @@ II - abandonar seu cargo ou função;
 
 III - revelar segredo que conheça em razão do cargo ou função
 
-IV - exercer o comércio ou participar de sociedade co- mercial, salvo como quotista ou acionista;
+IV - exercer o comércio ou participar de sociedade comercial, salvo como quotista ou acionista;
 
-V - o exercício da advocacia, fora das atribuições ins titucionais, ex-vi do disposto no artigo 154, item VI da Consti- tuição Estadual.
+V - o exercício da advocacia, fora das atribuições ins titucionais, ex-vi do disposto no artigo 154, item VI da Constituição Estadual.
 
 **Art. 92** - É defeso ao membro da Defensoria Pública exer - cer as suas funções em processo ou procedimento:
 
@@ -1321,11 +1321,11 @@ IV - desempenhar, com zelo e presteza, as suas funções;
 
 V - representar sobre as irregularidades de que tenham conhecimento ou que ocorram nos serviços a seu cargo;
 
-VI - tratar com urbanidade as partes, testemunhas, fun- cionários e auxiliares da Justiça;
+VI - tratar com urbanidade as partes, testemunhas, funcionários e auxiliares da Justiça;
 
-VII - residir na sede da comarca de seu órgão de atua- ção ;
+VII - residir na sede da comarca de seu órgão de atuação ;
 
-VIII - atender com presteza à solicitação de outros mem- bros da Defensoria Pública, para acompanhar atos judiciais diligências que devem realizar-se na área em que exerçam suas a- tribuições;
+VIII - atender com presteza à solicitação de outros membros da Defensoria Pública, para acompanhar atos judiciais diligências que devem realizar-se na área em que exerçam suas atribuições;
 
 IX - prestar informações requisitadas pelos órgãos da Instituição.
 
@@ -1337,9 +1337,9 @@ II - abandonar seu cargo ou função;
 
 III - revelar segredo que conheça em razão do cargo ou função
 
-IV - exercer o comércio ou participar de sociedade co- mercial, salvo como quotista ou acionista;
+IV - exercer o comércio ou participar de sociedade comercial, salvo como quotista ou acionista;
 
-V - o exercício da advocacia, fora das atribuições ins titucionais, ex-vi do disposto no artigo 154, item VI da Consti- tuição Estadual.
+V - o exercício da advocacia, fora das atribuições ins titucionais, ex-vi do disposto no artigo 154, item VI da Constituição Estadual.
 
 **Art. 92** - É defeso ao membro da Defensoria Pública exer - cer as suas funções em processo ou procedimento:
 
@@ -1365,11 +1365,11 @@ IV - desempenhar, com zelo e presteza, as suas funções;
 
 V - representar sobre as irregularidades de que tenham conhecimento ou que ocorram nos serviços a seu cargo;
 
-VI - tratar com urbanidade as partes, testemunhas, fun- cionários e auxiliares da Justiça;
+VI - tratar com urbanidade as partes, testemunhas, funcionários e auxiliares da Justiça;
 
-VII - residir na sede da comarca de seu órgão de atua- ção ;
+VII - residir na sede da comarca de seu órgão de atuação ;
 
-VIII - atender com presteza à solicitação de outros mem- bros da Defensoria Pública, para acompanhar atos judiciais ou diligências que devem realizar-se na área em que exerçam suas a- tribuições;
+VIII - atender com presteza à solicitação de outros membros da Defensoria Pública, para acompanhar atos judiciais ou diligências que devem realizar-se na área em que exerçam suas atribuições;
 
 IX - prestar informações requisitadas pelos órgãos da Instituição.
 
@@ -1381,9 +1381,9 @@ II - abandonar seu cargo ou função;
 
 III - revelar segredo que conheça em razão do cargo função;
 
-IV - exercer o comércio ou participar de sociedade co- mercial, salvo como quotista ou acionista;
+IV - exercer o comércio ou participar de sociedade comercial, salvo como quotista ou acionista;
 
-V - o exercício da advocacia, fora das atribuições ins titucionais, ex-vi do disposto no artigo 154, item VI da Consti- tuição Estadual.
+V - o exercício da advocacia, fora das atribuições ins titucionais, ex-vi do disposto no artigo 154, item VI da Constituição Estadual.
 
 **Art. 92** - É defeso ao membro da Defensoria Pública exer - cer as suas funções em processo ou procedimento:
 
@@ -1407,13 +1407,13 @@ III - ocorrer qualquer dos casos previstos na legislação processual.
 
 **Art. 94** - O membro da Defensoria Pública está sujeito a regime juridico especial e gozo de inamovibilidade e de indepen - dência, no exercício de suas funções.
 
-**Art. 95** - O membro da Defensoria Pública representa a parte, exercendo a advocacia em feito administrativo ou judi- cial, independente de qualquer condição e de instrumento de man dato, estando habilitado à prática de qualquer ato decorrente do exercício de suas funções institucionais, ressalvados os casos para os quais a lei exija poderes especiais.
+**Art. 95** - O membro da Defensoria Pública representa a parte, exercendo a advocacia em feito administrativo ou judicial, independente de qualquer condição e de instrumento de man dato, estando habilitado à prática de qualquer ato decorrente do exercício de suas funções institucionais, ressalvados os casos para os quais a lei exija poderes especiais.
 
-**Art. 96** - O membro da Defensoria Pública, após 2 (dois) a nos de efetivo exercício, somente poderá ser demitido por senten ça judicial, transitada em julgado, ou em razão de processo ad- ministrativo, no qual se lhe faculte ampla defesa.
+**Art. 96** - O membro da Defensoria Pública, após 2 (dois) a nos de efetivo exercício, somente poderá ser demitido por senten ça judicial, transitada em julgado, ou em razão de processo administrativo, no qual se lhe faculte ampla defesa.
 
 **Art. 97** - A prisão ou detenção de membro da Defensoria Pú blica, em qualquer circunstância, será imediatamente comunicada ao Procurador Geral, sob pena de responsabilidade de quem não o fizer, e só será efetuada em sala especial, à disposição de autoridade judiciária competente.
 
-**Art. 98** - São prerrogativas do membro da Defensoria Pú- blica, dentre outras que lhe sejam conferidas por lei ou que forem inerentes ao seu cargo, as seguintes:
+**Art. 98** - São prerrogativas do membro da Defensoria Pública, dentre outras que lhe sejam conferidas por lei ou que forem inerentes ao seu cargo, as seguintes:
 
 I - usar distintivos e vestes talares, de acordo com os modelos oficiais;
 
@@ -1421,9 +1421,9 @@ II - receber o tratamento dispensado aos membros Poder Judiciário, junto aos qu
 
 III - possuir carteira funcional, expedida pela própria Instituição, na forma da lei, valendo em todo o território na - cional como cédula de Identidade e permissão para porte de arma;
 
-IV - requisitar da Administração Pública e de seus a- gentes, ou de entidade privada, certidões, documentos, informa ções e quaiquer esclarecimentos, necessários à defesa do inte - resse que patrocinar;
+IV - requisitar da Administração Pública e de seus agentes, ou de entidade privada, certidões, documentos, informa ções e quaiquer esclarecimentos, necessários à defesa do inte - resse que patrocinar;
 
-V - requisitar de órgãos ou entes públicos, da sua área de governo, a prestação de serviços especializados impres- cindíveis ao regular desenvolvimento de suas funções institucio nais;
+V - requisitar de órgãos ou entes públicos, da sua área de governo, a prestação de serviços especializados imprescindíveis ao regular desenvolvimento de suas funções institucio nais;
 
 VI - dispor, nos prédios dos Tribunais e outros locais onde funcione órgão judiciário, de instalações compatíveis com a relevância do seu cargo, mantendo e usando, efetivamente, as dependências que lhe deverão ser asseguradas, das quais somente poderá ser removido com a prévia anuência do Procurador Geral;
 
@@ -1431,13 +1431,13 @@ CAPITULO IV DAS GARANTIAS E PRERROGATIVAS
 
 **Art. 94** - O membro da Defensoria Pública está sujeito a regime jurídico especial e gozo de inamovibilidade e de indepen - dencia, no exercício de suas funções.
 
-**Art. 95** - O membro da Defensoria Pública representa parte, exercendo a advocacia em feito administrativo ou judi- cial, independente de qualquer condição e de instrumento de man dato, estando habilitado à prática de qualquer ato decorrente do exercício de suas funções institucionais, ressalvados os casos para os quais a lei exija poderes especiais.
+**Art. 95** - O membro da Defensoria Pública representa parte, exercendo a advocacia em feito administrativo ou judicial, independente de qualquer condição e de instrumento de man dato, estando habilitado à prática de qualquer ato decorrente do exercício de suas funções institucionais, ressalvados os casos para os quais a lei exija poderes especiais.
 
-**Art. 96** - O membro da Defensoria Pública, após 2 (dois) a nos de efetivo exercício, somente poderá ser demitido por senten ça judicial, transitada em julgado, ou em razão de processo ad- ministrativo, no qual se lhe faculte ampla defesa.
+**Art. 96** - O membro da Defensoria Pública, após 2 (dois) a nos de efetivo exercício, somente poderá ser demitido por senten ça judicial, transitada em julgado, ou em razão de processo administrativo, no qual se lhe faculte ampla defesa.
 
 **Art. 97** - A prisão ou detenção de membro da Defensoria Pú blica, em qualquer circunstância, será imediatamente comunicada ao Procurador Geral, sob pena de responsabilidade de quem não o fizer, e só será efetuada em sala especial, à disposição de autoridade judiciária competente.
 
-**Art. 98** - São prerrogativas do membro da Defensoria Pú- blica, dentre outras que lhe sejam conferidas por lei ou que forem inerentes ao seu cargo, as seguintes:
+**Art. 98** - São prerrogativas do membro da Defensoria Pública, dentre outras que lhe sejam conferidas por lei ou que forem inerentes ao seu cargo, as seguintes:
 
 I - usar distintivos e vestes talares, de acordo com os modelos oficiais;
 
@@ -1445,9 +1445,9 @@ II - receber o tratamento dispensado aos membros Poder Judiciário, junto aos qu
 
 III - possuir carteira funcional, expedida pela própria Instituição, na forma da lei, valendo em todo o território na - cional como Cédula de Identidade e permissão para porte de arma;
 
-IV - requisitar da Administração Pública e de seus a- gentes, ou de entidade privada, certidões, documentos, informa ções e quaiquer esclarecimentos, necessários à defesa do inte - resse que patrocinar;
+IV - requisitar da Administração Pública e de seus agentes, ou de entidade privada, certidões, documentos, informa ções e quaiquer esclarecimentos, necessários à defesa do inte - resse que patrocinar;
 
-V - requisitar de órgãos ou entes públicos, da sua área de governo, a prestação de serviços especializados impres- cindíveis ao regular desenvolvimento de suas funções institucio nais;
+V - requisitar de órgãos ou entes públicos, da sua área de governo, a prestação de serviços especializados imprescindíveis ao regular desenvolvimento de suas funções institucio nais;
 
 VI - dispor, nos prédios dos Tribunais e outros locais onde funcione órgão judiciário, de instalações compatíveis com a relevância do seu cargo, mantendo e usando, efetivamente, as dependências que lhe deverão ser asseguradas, das quais somente podera ser removido com a prévia anuência do Procurador Geral;
 
@@ -1455,9 +1455,9 @@ VI - dispor, nos prédios dos Tribunais e outros locais onde funcione órgão ju
 
 **Art. 94** - O membro da Defensoria Pública está sujeito a regime jurídico especial e gozo de inamovibilidade e de indepen - dência, no exercício de suas funções.
 
-**Art. 95** - O membro da Defensoria Pública representa a parte, exercendo a advocacia em feito administrativo ou judi- cial, independente de qualquer condição e de instrumento de man dato, estando habilitado à prática de qualquer ato decorrente do exercício de suas funções institucionais, ressalvados os casos para os quais a lei exija poderes especiais.
+**Art. 95** - O membro da Defensoria Pública representa a parte, exercendo a advocacia em feito administrativo ou judicial, independente de qualquer condição e de instrumento de man dato, estando habilitado à prática de qualquer ato decorrente do exercício de suas funções institucionais, ressalvados os casos para os quais a lei exija poderes especiais.
 
-**Art. 96** - O membro da Defensoria Pública, após 2 (dois) a nos de efetivo exercício, somente poderá ser demitido por senten ça judicial, transitada em julgado, ou em razão de processo ad- ministrativo, no qual se lhe faculte ampla defesa.
+**Art. 96** - O membro da Defensoria Pública, após 2 (dois) a nos de efetivo exercício, somente poderá ser demitido por senten ça judicial, transitada em julgado, ou em razão de processo administrativo, no qual se lhe faculte ampla defesa.
 
 **Art. 97** - A prisão ou detenção de membro da Defensoria Pú blica, em qualquer circunstância, será imediatamente comunicada ao Procurador Geral, sob pena de responsabilidade de quem não o fizer, e só será efetuada em sala especial, à disposição de autoridade judiciária competente.
 
@@ -1469,23 +1469,23 @@ II - receber o tratamento dispensado aos membros do Poder Judiciário, junto aos
 
 III - possuir carteira funcional, expedida pela própria Instituição, na forma da lei, valendo em todo o território na - cional como Cédula de Identidade e permissão para porte de arma;
 
-IV - requisitar da Administração Pública e de seus a- gentes, ou de entidade privada, certidões, documentos, informa ções e quaiquer esclarecimentos, necessários à defesa do inte - resse que patrocinar;
+IV - requisitar da Administração Pública e de seus agentes, ou de entidade privada, certidões, documentos, informa ções e quaiquer esclarecimentos, necessários à defesa do inte - resse que patrocinar;
 
-V - requisitar de órgãos ou entes públicos, da sua área de governo, a prestação de serviços especializados impres- cindíveis ao regular desenvolvimento de suas funções institucio nais;
+V - requisitar de órgãos ou entes públicos, da sua área de governo, a prestação de serviços especializados imprescindíveis ao regular desenvolvimento de suas funções institucio nais;
 
 VI - dispor, nos prédios dos Tribunais e outros locais onde funcione órgão judiciário, de instalações compatíveis com a relevância do seu cargo, mantendo e usando, efetivamente, as dependências que lhe deverão ser asseguradas, das quais somente poderá ser removido com a prévia anuência do Procurador Geral;
 
-VII - fazer respeitar, em nome da liberdade, do direito de defesa e do sigilo funcional, a inviolabilidade de seu gabi- nete. e de seus arquivos;
+VII - fazer respeitar, em nome da liberdade, do direito de defesa e do sigilo funcional, a inviolabilidade de seu gabinete. e de seus arquivos;
 
-VIII - ter vista dos autos após sua distribuição às Tur- mas ou Seções especializadas, às Câmaras, ao Tribunal Pleno ou a seu Órgão Especial e intervir nas sessões de julgamento, para sustentação oral ou esclarecimento sobre matéria de fato, nos processos que a Defensoria Pública patrocinar;
+VIII - ter vista dos autos após sua distribuição às Turmas ou Seções especializadas, às Câmaras, ao Tribunal Pleno ou a seu Órgão Especial e intervir nas sessões de julgamento, para sustentação oral ou esclarecimento sobre matéria de fato, nos processos que a Defensoria Pública patrocinar;
 
-IX - agir, em Juízo ou fora dele, com dispensa de emo- lumentos, além de isenções previstas em lei;
+IX - agir, em Juízo ou fora dele, com dispensa de emolumentos, além de isenções previstas em lei;
 
 X - ter vista dos autos fora dos cartórios e secreta rias, ressalvadas as vedações legais;
 
 XI - comunicar-se, pessoal e reservadamente, com o pre so, tendo livre acesso e trânsito em qualquer dependência onde se encontrar em especial nos estabelecimentos penais, policiais, civis ou militares;
 
-XII - examinar, em qualquer repartição pública, inclusi ve policial ou judicial, autos de flagrante e inquéritos, quan- do necessário à coleta de provas ou de informações, úteis ao e- xercício de suas funções;
+XII - examinar, em qualquer repartição pública, inclusi ve policial ou judicial, autos de flagrante e inquéritos, quando necessário à coleta de provas ou de informações, úteis ao exercício de suas funções;
 
 XIII - ajustar, previamente, com a autoridade competente, dia e hora em que será ouvido como testemunha;
 
@@ -1493,29 +1493,29 @@ XIV - recusar-se a depor e a ser ouvido como testemunha, em processo no qual fun
 
 XV - ter acesso a estabelecimento públicosou particula res destinados ao público, e livre trânsito neles, no exercício de suas funções;
 
-XVI - manifestar-se, em autos administrativos ou judi- ciais, por meio de cota, dispondo para isto de prazos espe - ciais;
+XVI - manifestar-se, em autos administrativos ou judiciais, por meio de cota, dispondo para isto de prazos espe - ciais;
 
-XVII - dispor de franquia postal e telegráfica, no exer- cício de suas funções;
+XVII - dispor de franquia postal e telegráfica, no exercício de suas funções;
 
-XVIII - exercer as atribuições de Defensor Público, inde- pendente de ter que comprovar a inscrição na Ordem dos Advoga - dos do Brasil;
+XVIII - exercer as atribuições de Defensor Público, independente de ter que comprovar a inscrição na Ordem dos Advoga - dos do Brasil;
 
 XIX - não ser constrangido, por qualquer modo ou forma, a agir em desconformidade com a sua consciência ético-profissi- onal;
 
 XX - ser originariamente processado e julgado pelo Tribunal de Justiça do Estado nos crimes comuns e nos de respon sabilidade.
 
-**§ 19** - O membro da Defensoria Pública será intimado pes- soalmente, em relação a todos os atos e termos dos processos em
+**§ 19** - O membro da Defensoria Pública será intimado pessoalmente, em relação a todos os atos e termos dos processos em
 
-VII - fazer respeitar, em nome da liberdade, do direito de defesa e do sigilo funcional, a inviolabilidade de seu gabi- nete. e de seus arquivos;
+VII - fazer respeitar, em nome da liberdade, do direito de defesa e do sigilo funcional, a inviolabilidade de seu gabinete. e de seus arquivos;
 
-VIII - ter vista dos autos após sua distribuição às Tur- mas ou Seções especializadas, às Câmaras, ao Tribunal Pleno ou a seu Órgão Especial e intervir nas sessões de julgamento, para sustentação oral ou esclarecimento sobre matéria de fato, nos processos que a Defensoria Pública patrocinar;
+VIII - ter vista dos autos após sua distribuição às Turmas ou Seções especializadas, às Câmaras, ao Tribunal Pleno ou a seu Órgão Especial e intervir nas sessões de julgamento, para sustentação oral ou esclarecimento sobre matéria de fato, nos processos que a Defensoria Pública patrocinar;
 
-IX - agir, em Juízo ou fora dele, com dispensa de emo- lumentos, além de isenções previstas em lei;
+IX - agir, em Juízo ou fora dele, com dispensa de emolumentos, além de isenções previstas em lei;
 
 X - ter vista dos autos fora dos cartórios e secreta rias, ressalvadas as vedações legais;
 
 XI - comunicar-se, pessoal e reservadamente, com o pre so, tendo livre acesso e trânsito em qualquer dependência onde se encontrar em especial nos estabelecimentos penais, policiais, civis ou militares;
 
-XII - examinar, em qualquer repartição pública, inclusi ve policial ou judicial, autos de flagrante e inquéritos, quan- do necessário à coleta de provas ou de informações, úteis ao e- xercício de suas funções;
+XII - examinar, em qualquer repartição pública, inclusi ve policial ou judicial, autos de flagrante e inquéritos, quando necessário à coleta de provas ou de informações, úteis ao exercício de suas funções;
 
 XIII - ajustar, previamente, com a autoridade competente, dia e hora em que será ouvido como testemunha;
 
@@ -1523,29 +1523,29 @@ XIV - recusar-se a depor e a ser ouvido como testemunha, em processo no qual fun
 
 XV - ter acesso a estabelecimento públicosou particula res destinados ao público, e livre trânsito neles, no exercício de suas funções;
 
-XVI - manifestar-se, em autos administrativos ou judi- ciais, por meio de cota, dispondo para isto de prazos espe - ciais;
+XVI - manifestar-se, em autos administrativos ou judiciais, por meio de cota, dispondo para isto de prazos espe - ciais;
 
-XVII - dispor de franquia postal e telegráfica, no exer- cício de suas funções;
+XVII - dispor de franquia postal e telegráfica, no exercício de suas funções;
 
-XVIII - exercer as atribuições de Defensor Público, inde- pendente de ter que comprovar a inscrição na Ordem dos Advoga - dos do Brasil;
+XVIII - exercer as atribuições de Defensor Público, independente de ter que comprovar a inscrição na Ordem dos Advoga - dos do Brasil;
 
 XIX - não ser constrangido, por qualquer modo ou forma, a agir em desconformidade com a sua consciência ético-profissi- onal;
 
 XX - ser originariamente processado e julgado pelo Tribunal de Justiça do Estado nos crimes comuns e nos de respon sabilidade.
 
-**§ 19** - O membro da Defensoria Pública será intimado pes- soalmente, em relação a todos os atos e termos dos processos em
+**§ 19** - O membro da Defensoria Pública será intimado pessoalmente, em relação a todos os atos e termos dos processos em
 
-VII - fazer respeitar, em nome da liberdade, do direito de defesa e do sigilo funcional, a inviolabilidade de seu gabi- nete. e de seus arquivos;
+VII - fazer respeitar, em nome da liberdade, do direito de defesa e do sigilo funcional, a inviolabilidade de seu gabinete. e de seus arquivos;
 
-VIII - ter vista dos autos após sua distribuição às Tur- mas ou Seções especializadas, às Câmaras, ao Tribunal Pleno ou a seu Órgão Especial e intervir nas sessões de julgamento, para sustentação oral ou esclarecimento sobre matéria de fato, nos processos que a Defensoria Pública patrocinar;
+VIII - ter vista dos autos após sua distribuição às Turmas ou Seções especializadas, às Câmaras, ao Tribunal Pleno ou a seu Órgão Especial e intervir nas sessões de julgamento, para sustentação oral ou esclarecimento sobre matéria de fato, nos processos que a Defensoria Pública patrocinar;
 
-IX - agir, em Juízo ou fora dele, com dispensa de emo- lumentos, além de isenções previstas em lei;
+IX - agir, em Juízo ou fora dele, com dispensa de emolumentos, além de isenções previstas em lei;
 
 X - ter vista dos autos fora dos cartórios e secreta rias, ressalvadas as vedações legais;
 
 XI - comunicar-se, pessoal e reservadamente, com o pre so, tendo livre acesso e trânsito em qualquer dependência onde se encontrar em especial nos estabelecimentos penais, policiais, civis ou militares;
 
-XII - examinar, em qualquer repartição pública, inclusi ve policial ou judicial, autos de flagrante e inquéritos, quan- do necessário à coleta de provas ou de informações, úteis ao e- xercício de suas funções;
+XII - examinar, em qualquer repartição pública, inclusi ve policial ou judicial, autos de flagrante e inquéritos, quando necessário à coleta de provas ou de informações, úteis ao exercício de suas funções;
 
 XIII - ajustar, previamente, com a autoridade competente, dia e hora em que será ouvido como testemunha;
 
@@ -1553,17 +1553,17 @@ XIV - recusar-se a depor e a ser ouvido como testemunha, em processo no qual fun
 
 XV - ter acesso a estabelecimento públicosou particula res destinados ao público, e livre trânsito neles, no exercício de suas funções;
 
-XVI - manifestar-se, em autos administrativos ou judi- ciais, por meio de cota, dispondo para isto de prazos espe - ciais;
+XVI - manifestar-se, em autos administrativos ou judiciais, por meio de cota, dispondo para isto de prazos espe - ciais;
 
-XVII - dispor de franquia postal e telegráfica, no exer- cício de suas funções;
+XVII - dispor de franquia postal e telegráfica, no exercício de suas funções;
 
-XVIII - exercer as atribuições de Defensor Público, inde- pendente de ter que comprovar a inscrição na Ordem dos Advoga - dos do Brasil;
+XVIII - exercer as atribuições de Defensor Público, independente de ter que comprovar a inscrição na Ordem dos Advoga - dos do Brasil;
 
 XIX - não ser constrangido, por qualquer modo ou forma, a agir em desconformidade com a sua consciência ético-profissi- onal;
 
 XX - ser originariamente processado e julgado pelo Tribunal de Justiça do Estado nos crimes comuns e nos de respon sabilidade.
 
-**§ 19** - O membro da Defensoria Pública será intimado pes- soalmente, em relação a todos os atos e termos dos processos em
+**§ 19** - O membro da Defensoria Pública será intimado pessoalmente, em relação a todos os atos e termos dos processos em
 
 que funcionar, administrativos ou judiciais;
 
@@ -1585,7 +1585,7 @@ que funcionar, administrativos ou judiciais;
 
 **Art. 103** - A Comissão para promover o processo discipli nar será composta de 3 (três) membros da Defensoria Pública, de signados pelo Corregedor Geral, integrada por, pelo menos, (um) Procurador da Defensoria Pública, que a presidirá.
 
-**Art. 104** - À Comissão serão assegurados todos os meios necessários ao desempenho de suas funções. Parágrafo Unico - Os órgãos federais, estaduais e muni- cipais deverão atender, com a máxima presteza, às solicitações da comissão, inclusive requisição de técnicos e peritos.
+**Art. 104** - À Comissão serão assegurados todos os meios necessários ao desempenho de suas funções. Parágrafo Unico - Os órgãos federais, estaduais e municipais deverão atender, com a máxima presteza, às solicitações da comissão, inclusive requisição de técnicos e peritos.
 
 **Art. 105** - A Comissão deverá iniciar os trabalhos den - tro do prazo de 5 (cinco) dias, contados da data da ciência do ato de sua constituição.
 
@@ -1611,7 +1611,7 @@ que funcionar, administrativos ou judiciais;
 
 **Art. 104** - À Comissão serão assegurados todos os meios necessários ao desempenho de suas funções.
 
-Parágrafo Único - Os órgãos federais, estaduais e muni- cipais deverão atender, com a máxima presteza, às solicitações da comissão, inclusive requisição de técnicos e peritos.
+Parágrafo Único - Os órgãos federais, estaduais e municipais deverão atender, com a máxima presteza, às solicitações da comissão, inclusive requisição de técnicos e peritos.
 
 **Art. 105** - A Comissão deverá iniciar os trabalhos den - tro do prazo de 5 (cinco) dias, contados da data da ciência do ato de sua constituição.
 
@@ -1637,69 +1637,69 @@ que funcionar, administrativos ou judiciais;
 
 **Art. 104** - À Comissão serão assegurados todos os meios necessários ao desempenho de suas funções.
 
-Parágrafo Único - Os órgãos federais, estaduais e muni- cipais deverão atender, com a máxima presteza, às solicitações da comissão, inclusive requisição de técnicos e peritos.
+Parágrafo Único - Os órgãos federais, estaduais e municipais deverão atender, com a máxima presteza, às solicitações da comissão, inclusive requisição de técnicos e peritos.
 
 **Art. 105** - A Comissão deverá iniciar os trabalhos den - tro do prazo de 5 (cinco) dias, contados da data da ciência do ato de sua constituição.
 
 **§ 19** - O processo deverá estar concluído no prazo de 60 (sessenta) dias, a contar da data de instalação dos trabalhos, prorrogável por mais 30 (trinta) dias, a critério do Corregedor Geral.
 
-**§ 29** - A inobservância dos prazos estabelecidos no para- grafo anterior não acarretará em nulidade do processo, podendo importar, contudo, em falta funcional dos integrantes da Comis- são.
+**§ 29** - A inobservância dos prazos estabelecidos no paragrafo anterior não acarretará em nulidade do processo, podendo importar, contudo, em falta funcional dos integrantes da Comissão.
 
 **Art. 106** - Instalados os trabalhos, a Comissão iniciará' a instrução do processo, com a citação do indiciado para ser ouvido no prazo de 10 (dez) dias.
 
 **§ 19** - A citação será feita pessoalmente ao indiciado, en tregando-se-lhe, na ocasião, cópia do ato referido no artigo 102 desta lei.
 
-**§ 29** - Não sendo encontrado o indiciado, a citação será feita por edital, publicado por 3(três) vezes no Diário da Jus- tiça, com prazo de 10 (dez) dias, para comparecimento perante a Comissão, a contar da terceira (3₴) publicação, a fim de ser ou vido.
+**§ 29** - Não sendo encontrado o indiciado, a citação será feita por edital, publicado por 3(três) vezes no Diário da Justiça, com prazo de 10 (dez) dias, para comparecimento perante a Comissão, a contar da terceira (3₴) publicação, a fim de ser ou vido.
 
-**§ 39** - Em caso de revelia, o presidente da Comissão de- signará defensor do indiciado um membro da Defensoria Pública , ao qual cabera apresentar defesa, por escrito, e acompanhar processo até final;
+**§ 39** - Em caso de revelia, o presidente da Comissão designará defensor do indiciado um membro da Defensoria Pública , ao qual cabera apresentar defesa, por escrito, e acompanhar processo até final;
 
 **§ 49** - Da data marcada para o interrogatório do indicia- do, correra o prazo de 5 (cinco) dias para o oferecimento de sua defesa preliminar.
 
 **§ 59** - Em qualquer fase do processo será assegurada a in tervenção do defensor constituído pelo indiciado.
 
-**Art. 107** - A Comissão processante procederá a todos os atos e diligências necessários ao completo esclarecimento dos fatos, inclusive ouvindo testemunhas, promovendo perícias, rea- lizando inspeções locais e examinando documentos e autos, sem- pre com intimações ao indiciado e seu defensor, facultando-lhes requerer provas, contraditar, reinquirir testemunhas, oferecer quesitos e indicar assistente técnico.
+**Art. 107** - A Comissão processante procederá a todos os atos e diligências necessários ao completo esclarecimento dos fatos, inclusive ouvindo testemunhas, promovendo perícias, realizando inspeções locais e examinando documentos e autos, sempre com intimações ao indiciado e seu defensor, facultando-lhes requerer provas, contraditar, reinquirir testemunhas, oferecer quesitos e indicar assistente técnico.
 
-Parágrafo Único - No caso de revelia, as intimações ao indiciado para os atos procedimentais ser-lhe-ão feitas pessoal mente ao seu defensor, sempre com antecedência mínima de 5 (cin- co) dias.
+Parágrafo Único - No caso de revelia, as intimações ao indiciado para os atos procedimentais ser-lhe-ão feitas pessoal mente ao seu defensor, sempre com antecedência mínima de 5 (cinco) dias.
 
 **Art. 108** - Terminada a instrução, abrir-se-a o prazo de 3 (três) dias para a especificação de diligências necessárias ao esclarecimento dos fatos mediante requerimento do indiciado ou deliberação da Comissão.
 
-Parágrafo Único - A Comissão poderá indeferir as dili- gencias requeridas pelo indiciado quando revelarem o propósito de procrastinar o processo ou quando não tiverem relação direta com os fatos objeto da apuração.
+Parágrafo Único - A Comissão poderá indeferir as diligencias requeridas pelo indiciado quando revelarem o propósito de procrastinar o processo ou quando não tiverem relação direta com os fatos objeto da apuração.
 
-**§ 29** - A inobservância dos prazos estabelecidos no pará- grafo anterior não acarretará em nulidade do processo, podendo importar, contudo, em falta funcional dos integrantes da Comis- são.
+**§ 29** - A inobservância dos prazos estabelecidos no parágrafo anterior não acarretará em nulidade do processo, podendo importar, contudo, em falta funcional dos integrantes da Comissão.
 
 **Art. 106** - Instalados os trabalhos, a Comissão iniciará' a instrução do processo, com a citação do indiciado para ser ouvido no prazo de 10 (dez) dias.
 
 **§ 19** - A citação será feita pessoalmente ao indiciado, en tregando-se-lhe, na ocasião, cópia do ato referido no artigo 102 desta lei.
 
-**§ 29** - Não sendo encontrado o indiciado, a citação será feita por edital, publicado por 3(três) vezes no Diário da Jus- tiça, com prazo de 10 (dez) dias, para comparecimento perante a Comissão, a contar da terceira (39) publicação, a fim de ser ou vido.
+**§ 29** - Não sendo encontrado o indiciado, a citação será feita por edital, publicado por 3(três) vezes no Diário da Justiça, com prazo de 10 (dez) dias, para comparecimento perante a Comissão, a contar da terceira (39) publicação, a fim de ser ou vido.
 
-**§ 39** - Em caso de revelia, o presidente da Comissão de- signará defensor do indiciado um membro da Defensoria Pública , ao qual cabera apresentar defesa, por escrito, e acompanhar processo até final;
+**§ 39** - Em caso de revelia, o presidente da Comissão designará defensor do indiciado um membro da Defensoria Pública , ao qual cabera apresentar defesa, por escrito, e acompanhar processo até final;
 
 **§ 49** - Da data marcada para o interrogatório do indicia- do, correrá o prazo de 5 (cinco) dias para o oferecimento de sua defesa preliminar.
 
 **§ 50** - Em qualquer fase do processo será assegurada a in tervenção do defensor constituído pelo indiciado.
 
-**Art. 107** - A Comissão processante procederá a todos atos e diligências necessários ao completo esclarecimento dos fatos, inclusive ouvindo testemunhas, promovendo perícias, rea- lizando inspeções locais e examinando documentos e autos, sem- pre com intimações ao indiciado e seu defensor, facultando-lhes requerer provas, contraditar, reinquirir testemunhas, oferecer quesitos e indicar assistente técnico.
+**Art. 107** - A Comissão processante procederá a todos atos e diligências necessários ao completo esclarecimento dos fatos, inclusive ouvindo testemunhas, promovendo perícias, realizando inspeções locais e examinando documentos e autos, sempre com intimações ao indiciado e seu defensor, facultando-lhes requerer provas, contraditar, reinquirir testemunhas, oferecer quesitos e indicar assistente técnico.
 
-Parágrafo Único - No caso de revelia, as intimações ao indiciado para os atos procedimentais ser-lhe-ão feitas pessoal mente ao seu defensor, sempre com antecedência mínima de 5 (cin- co) dias.
+Parágrafo Único - No caso de revelia, as intimações ao indiciado para os atos procedimentais ser-lhe-ão feitas pessoal mente ao seu defensor, sempre com antecedência mínima de 5 (cinco) dias.
 
 **Art. 108** - Terminada a instrução, abrir-se-a o prazo de 3 (três) dias para a especificação de diligências necessárias ao esclarecimento dos fatos mediante requerimento do indiciado ou deliberação da Comissão.
 
-Parágrafo Único - A Comissão poderá indeferir as dili- gências requeridas pelo indiciado quando revelarem o propósito de procrastinar o processo ou quando não tiverem relação direta com os fatos objeto da apuração.
+Parágrafo Único - A Comissão poderá indeferir as diligências requeridas pelo indiciado quando revelarem o propósito de procrastinar o processo ou quando não tiverem relação direta com os fatos objeto da apuração.
 
 **Art. 109** - Decorrido o prazo estabelecido no artigo ante rior, a Comissão, em 15 (quinze) dias, remeterá ao Corregedor Ge ral o Processo, com relatório conclusivo, no qual especificará as disposições legais transgredidas e as sanções aplicáveis.
 
 Parágrafo Único - Divergindo os membros da Comissão quan to aos termos do relatório, deverão apresentar suas razões em separado.
 
-**Art. 110** - Concluído o Processo Disciplinar, o Correge - dor Geral encaminhará os autos ao Procurador Geral que, no pra- zo de 5 (cinco) dias, procederá da seguinte forma, se for o caso:
+**Art. 110** - Concluído o Processo Disciplinar, o Correge - dor Geral encaminhará os autos ao Procurador Geral que, no prazo de 5 (cinco) dias, procederá da seguinte forma, se for o caso:
 
 I - julgará improcedente a imputação feita ao indicia do, determinando o arquivamento do processo;
 
-II - aplicará ao indiciado a sanção que entender cabí- vel, quando de sua competência;
+II - aplicará ao indiciado a sanção que entender cabível, quando de sua competência;
 
-III - encaminhará o processo ao Chefe do Poder Executi- vo, se a sanção cabível for demissão ou cassação da aposentado- ria.
+III - encaminhará o processo ao Chefe do Poder Executivo, se a sanção cabível for demissão ou cassação da aposentadoria.
 
-**Art. 111** - Da decisão proferida pelo Procurador Geral ca berá recurso, em última instância administrativa, para o Conse- lho Superior, em 15 (quinze) dias.
+**Art. 111** - Da decisão proferida pelo Procurador Geral ca berá recurso, em última instância administrativa, para o Conselho Superior, em 15 (quinze) dias.
 
 **Art. 112** - Aplicam-se, subsidiariamente, ao processo dis ciplinar de que cuida este Capítulo, no que couber, as normas da legislação processual penal e as da legislação atinente funcionários públicos civis do Poder Executivo do Estado.
 
@@ -1719,7 +1719,7 @@ IV - demiação da aposentadoria.
 
 **Art. 114** - A decisão que imputar sanção disciplinar será sempre motivada e levará em conta a natureza, as circunstâncias, a gravidade e as consequências da falta, bem como os anteceden tes do faltoso.
 
-Parágrafo Único - Nenhuma sanção será aplicada ao bro da Defensoria Pública sem que lhe seja assegurada ampla de- fesa.
+Parágrafo Único - Nenhuma sanção será aplicada ao bro da Defensoria Pública sem que lhe seja assegurada ampla defesa.
 
 **Art. 115** - A sanção de advertência, feita verbalmente ou por escrito, será aplicada no caso de:
 
@@ -1727,15 +1727,15 @@ Parágrafo Único - Nenhuma sanção será aplicada ao bro da Defensoria Públic
 
 Parágrafo Único - Divergindo os membros da Comissão quan to aos termos do relatório, deverão apresentar suas razões em separado.
 
-**Art. 110** - Concluído o Processo Disciplinar, o Correge - dor Geral encaminhará os autos ao Procurador Geral que, no pra- zo de 5 (cinco) dias, procedera da seguinte forma, se for o caso:
+**Art. 110** - Concluído o Processo Disciplinar, o Correge - dor Geral encaminhará os autos ao Procurador Geral que, no prazo de 5 (cinco) dias, procedera da seguinte forma, se for o caso:
 
 I - julgará improcedente a imputação feita ao indicia do, determinando o arquivamento do processo;
 
-II - aplicara ao indiciado a sanção que entender cabí- vel, quando de sua competência;
+II - aplicara ao indiciado a sanção que entender cabível, quando de sua competência;
 
-III - encaminhará o processo ao Chefe do Poder Executi- vo, se a sanção cabível for demissão ou cassação da aposentado- ria.
+III - encaminhará o processo ao Chefe do Poder Executivo, se a sanção cabível for demissão ou cassação da aposentadoria.
 
-**Art. 111** - Da decisão proferida pelo Procurador Geral ca berá recurso, em última instância administrativa, para o Conse- lho Superior, em 15 (quinze) dias.
+**Art. 111** - Da decisão proferida pelo Procurador Geral ca berá recurso, em última instância administrativa, para o Conselho Superior, em 15 (quinze) dias.
 
 **Art. 112** - Aplicam-se, subsidiariamente, ao processo dis ciplinar de que cuida este Capítulo, no que couber, as normas da legislação processual penal e as da legislação atinente aos funcionários públicos civis do Poder Executivo do Estado.
 
@@ -1755,7 +1755,7 @@ V - cassação da aposentadoria.
 
 **Art. 114** - A decisão que imputar sanção disciplinar será sempre motivada e levará em conta a natureza, as circunstâncias, a gravidade e as consequências da falta, bem como os anteceden tes do faltoso.
 
-Parágrafo Único - Nenhuma sanção será aplicada ao bro da Defensoria Publica sem que lhe seja assegurada ampla de- fesa.
+Parágrafo Único - Nenhuma sanção será aplicada ao bro da Defensoria Publica sem que lhe seja assegurada ampla defesa.
 
 **Art. 115** - A sanção de advertência, feita verbalmente ou por escrito, será aplicada no caso de:
 
@@ -1763,15 +1763,15 @@ Parágrafo Único - Nenhuma sanção será aplicada ao bro da Defensoria Publica
 
 Parágrafo Único - Divergindo os membros da Comissão quan to aos termos do relatório, deverão apresentar suas razões em separado.
 
-**Art. 110** - Concluído o Processo Disciplinar, o Correge - dor Geral encaminhará os autos ao Procurador Geral que, no pra- zo de 5 (cinco) dias, procederá da seguinte forma, se for o caso:
+**Art. 110** - Concluído o Processo Disciplinar, o Correge - dor Geral encaminhará os autos ao Procurador Geral que, no prazo de 5 (cinco) dias, procederá da seguinte forma, se for o caso:
 
 I - julgará improcedente a imputação feita ao indicia do, determinando o arquivamento do processo;
 
-II - aplicará ao indiciado a sanção que entender cabí- vel, quando de sua competência;
+II - aplicará ao indiciado a sanção que entender cabível, quando de sua competência;
 
-III - encaminhara o processo ao Chefe do Poder Executi- vo, se a sanção cabível for demissão ou cassação da aposentado- ria.
+III - encaminhara o processo ao Chefe do Poder Executivo, se a sanção cabível for demissão ou cassação da aposentadoria.
 
-**Art. 111** - Da decisão proferida pelo Procurador Geral ca berá recurso, em última instância administrativa, para o Conse- lho Superior, em 15 (quinze) dias.
+**Art. 111** - Da decisão proferida pelo Procurador Geral ca berá recurso, em última instância administrativa, para o Conselho Superior, em 15 (quinze) dias.
 
 **Art. 112** - Aplicam-se, subsidiariamente, ao processo dis ciplinar de que cuida este Capitulo, no que couber, as normas da legislação processual penal e as da legislação atinente aos funcionários públicos civis do Poder Executivo do Estado.
 
@@ -1791,7 +1791,7 @@ V - cassação da aposentadoria.
 
 **Art. 114** - A decisão que imputar sanção disciplinar será sempre motivada e levará em conta a natureza, as circunstâncias, a gravidade e as consequências da falta, bem como os anteceden tes do faltoso.
 
-Parágrafo Único - Nenhuma sanção será aplicada ao mem- bro da Defensoria Pública sem que lhe seja assegurada ampla de- fesa.
+Parágrafo Único - Nenhuma sanção será aplicada ao membro da Defensoria Pública sem que lhe seja assegurada ampla defesa.
 
 **Art. 115** - A sanção de advertência, feita verbalmente ou por escrito, será aplicada no caso de:
 
@@ -1799,7 +1799,7 @@ I - negligência no exercício das funções;
 
 II - faltas leves em geral.
 
-**Art. 116** - A sanção de censura, feita por escrito e re- servadamente, caberá nas hipóteses de:
+**Art. 116** - A sanção de censura, feita por escrito e reservadamente, caberá nas hipóteses de:
 
 I - falta de cumprimento do dever funcional;
 
@@ -1807,15 +1807,15 @@ II - procedimento reprovavel;
 
 III - desobediência à determinação dos órgãos de adminis tração superior da Defensoria Pública;
 
-IV - reincidências em falta punida com sanção de adver- tencia.
+IV - reincidências em falta punida com sanção de advertencia.
 
-**Art. 117** - A sanção de suspensão será aplicada nos se- guintes casos:
+**Art. 117** - A sanção de suspensão será aplicada nos seguintes casos:
 
 I - violação dolosa do dever funcional;
 
 II - prática de ato incompatível com a dignidade e com o decoro da função;
 
-III - reincidência em falta punida com sanção de censu- ra.
+III - reincidência em falta punida com sanção de censura.
 
 Parágrafo Único - A sanção de suspensão não excederá de 90 (noventa) dias e acarretará a perda dos direitos e vantagens de correntes do exercicio do cargo, não podendo ter inicio durante o período de férias ou licença.
 
@@ -1829,7 +1829,7 @@ III - perda da nacionalidade brasileira.
 
 Parágrafo Único - De acordo com a gravidade da falta, demissão será aplicada com a nota "a bem do serviço público".
 
-**Art. 119** - A sanção da cassação da aposentadoria terá lu- gar quando ficar comprovado que o aposentado tenha praticado, ain da no exercício da função, falta prevista no artigo anterior.
+**Art. 119** - A sanção da cassação da aposentadoria terá lugar quando ficar comprovado que o aposentado tenha praticado, ain da no exercício da função, falta prevista no artigo anterior.
 
 **Art. 120** - Ocorrerá a prescrição da sanção:
 
@@ -1847,7 +1847,7 @@ I - negligência no exercício das funções;
 
 II - faltas leves em geral.
 
-**Art. 116** - A sanção de censura, feita por escrito e re- servadamente, cabera nas hipóteses de:
+**Art. 116** - A sanção de censura, feita por escrito e reservadamente, cabera nas hipóteses de:
 
 I - falta de cumprimento do dever funcional;
 
@@ -1855,15 +1855,15 @@ II - procedimento reprovável;
 
 III - desobediência à determinação dos órgãos de adminis tração superior da Defensoria Pública;
 
-IV - reincidências em falta punida com sanção de adver- tência.
+IV - reincidências em falta punida com sanção de advertência.
 
-**Art. 117** - A sanção de suspensão será aplicada nos se- guintes casos:
+**Art. 117** - A sanção de suspensão será aplicada nos seguintes casos:
 
 I - violação dolosa do dever funcional;
 
 II - prática de ato incompatível com a dignidade e com o decoro da função;
 
-III - reincidência em falta punida com sanção de censu- ra. Parágrafo Unico - A sanção de suspensão não excederá de 90 (noventa) dias e acarretará a perda dos direitos e vantagens de correntes do exercicio do cargo, não podendo ter início durante o período de férias ou licença.
+III - reincidência em falta punida com sanção de censura. Parágrafo Unico - A sanção de suspensão não excederá de 90 (noventa) dias e acarretará a perda dos direitos e vantagens de correntes do exercicio do cargo, não podendo ter início durante o período de férias ou licença.
 
 **Art. 118** - Aplicar-se-á a sanção de demissão nos casos de:
 
@@ -1875,7 +1875,7 @@ III - perda da nacionalidade brasileira.
 
 Parágrafo Único - De acordo com a gravidade da falta, demissão será aplicada com a nota "a bem do serviço público".
 
-**Art. 119** - A sanção da cassação da aposentadoria terá lu- gar quando ficar comprovado que o aposentado tenha praticado, ain da no exercício da função, falta prevista no artigo anterior.
+**Art. 119** - A sanção da cassação da aposentadoria terá lugar quando ficar comprovado que o aposentado tenha praticado, ain da no exercício da função, falta prevista no artigo anterior.
 
 **Art. 120** - Ocorrerá a prescrição da sanção:
 
@@ -1893,7 +1893,7 @@ I - negligência no exercício das funções;
 
 II - faltas leves em geral.
 
-**Art. 116** - A sanção de censura, feita por escrito e re- servadamente, cabera nas hipóteses de:
+**Art. 116** - A sanção de censura, feita por escrito e reservadamente, cabera nas hipóteses de:
 
 I - falta de cumprimento do dever funcional;
 
@@ -1901,15 +1901,15 @@ II - procedimento reprovável;
 
 III - desobediência à determinação dos órgãos de adminis tração superior da Defensoria Pública;
 
-IV - reincidências em falta punida com sanção de adver- tência.
+IV - reincidências em falta punida com sanção de advertência.
 
-**Art. 117** - A sanção de suspensão será aplicada nos se- guintes casos:
+**Art. 117** - A sanção de suspensão será aplicada nos seguintes casos:
 
 I - violação dolosa do dever funcional;
 
 II - prática de ato incompatível com a dignidade e com o decoro da função;
 
-III - reincidência em falta punida com sanção de censu- ra.
+III - reincidência em falta punida com sanção de censura.
 
 Parágrafo Único - A sanção de suspensão não excederá de 90 (noventa) dias e acarretará a perda dos direitos e vantagens de correntes do exercício do cargo, não podendo ter início durante o período de férias ou licença.
 
@@ -1921,7 +1921,7 @@ II - improbidade funcional;
 
 III - perda da nacionalidade brasileira. Parágrafo Unico - De acordo com a gravidade da falta, a demissão será aplicada com a nota "a bem do serviço público".
 
-**Art. 119** - A sanção da cassação da aposentadoria terá lu- gar quando ficar comprovado que o aposentado tenha praticado, ain da no exercício da função, falta prevista no artigo anterior.
+**Art. 119** - A sanção da cassação da aposentadoria terá lugar quando ficar comprovado que o aposentado tenha praticado, ain da no exercício da função, falta prevista no artigo anterior.
 
 **Art. 120** - Ocorrerá a prescrição da sanção:
 
@@ -1937,17 +1937,17 @@ lei penal.
 
 #### CAPÍTULO IV DA REVISÃO DO PROCESSO DISCIPLINAR E DO CANCELAMENTO DA SANÇÃO
 
-**Art. 121** - Admitir-se-á, a qualquer tempo, a revisão do processo disciplinar de que tenha resultado imposição de san- ção, sempre que forem alegados vícios insanáveis no procedimen- to ou fatos e provas, ainda não apreciados, que possam justifi- car nova decisão.
+**Art. 121** - Admitir-se-á, a qualquer tempo, a revisão do processo disciplinar de que tenha resultado imposição de sanção, sempre que forem alegados vícios insanáveis no procedimento ou fatos e provas, ainda não apreciados, que possam justificar nova decisão.
 
 Parágrafo Único - Não será admitida a reiteração do pedi do de revisão pelo mesmo motivo.
 
 **Art. 122** - A revisão poderá ser pleiteada pelo punido ou, em caso de sua morte, desaparecimento ou incapacidade, pelo côn juge, filhos, pais ou irmãos.
 
-**Art. 123** - O pedido de revisão será dirigido à autorida- de que houver aplicado a sanção, que determinara o seu encami - nhamento ao Conselho Superior, para conhecimento e julgamento.
+**Art. 123** - O pedido de revisão será dirigido à autoridade que houver aplicado a sanção, que determinara o seu encami - nhamento ao Conselho Superior, para conhecimento e julgamento.
 
 **§ 19** - O pedido de revisão será autuado e processado em apenso aos autos principais.
 
-**§ 29** - A petição será instruída com as provas de que o requerente dispuser e indicará as que pretenda que sejam produ- zidas.
+**§ 29** - A petição será instruída com as provas de que o requerente dispuser e indicará as que pretenda que sejam produzidas.
 
 **Art. 124** - Concluída a instrução, no prazo de 30 (trinta) . dias, o Conselho Superior, no prazo de 10 (dez) dias, decidirá.
 
@@ -1957,25 +1957,25 @@ Parágrafo Único - Não será admitida a reiteração do pedi do de revisão pe
 
 **§ 29** - Procedente a revisão, o requerente será ressarci- do dos prejuízos que tiver sofrido e terá restabelecidos todos os direitos atingidos pela sanção imposta. TITULO V DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-**Art. 126** - Ficam criados os cargos públicos de provimen- to efetivo de carreira, que integram o Quadro de Pessoal da De- fensoria Pública, constantes do Anexo I desta Lei.
+**Art. 126** - Ficam criados os cargos públicos de provimento efetivo de carreira, que integram o Quadro de Pessoal da Defensoria Pública, constantes do Anexo I desta Lei.
 
-**Art. 127** - Ficam criados os cargos públicos de provimen- to em comissão, que integram o Quadro de Pessoal da Defensoria Pública, constantes do Anexo II desta Lei.
+**Art. 127** - Ficam criados os cargos públicos de provimento em comissão, que integram o Quadro de Pessoal da Defensoria Pública, constantes do Anexo II desta Lei.
 
 **Art. 128** - Os atuais Defensores Públicos de 3ª e 4ª Cate - = gorias, do Quadro de Pessoal da Secretaria de Justiça, passam
 
 #### CAPÍTULO IV DA REVISÃO DO PROCESSO DISCIPLINAR E DO CANCELAMENTO DA SANÇÃO
 
-**Art. 121** - Admitir-se-á, a qualquer tempo, a revisão do processo disciplinar de que tenha resultado imposição de san- ção, sempre que forem alegados vícios insanáveis no procedimen- to ou fatos e provas, ainda não apreciados, que possam justifi- car nova decisão.
+**Art. 121** - Admitir-se-á, a qualquer tempo, a revisão do processo disciplinar de que tenha resultado imposição de sanção, sempre que forem alegados vícios insanáveis no procedimento ou fatos e provas, ainda não apreciados, que possam justificar nova decisão.
 
 Parágrafo Único - Não será admitida a reiteração do pedi do de revisão pelo mesmo motivo.
 
 **Art. 122** - A revisão poderá ser pleiteada pelo punido ou, em caso de sua morte, desaparecimento ou incapacidade, pelo côn juge, filhos, pais ou irmãos.
 
-**Art. 123** - O pedido de revisão será dirigido à autorida- de que houver aplicado a sanção, que determinara o seu encami - nhamento ao Conselho Superior, para conhecimento e julgamento.
+**Art. 123** - O pedido de revisão será dirigido à autoridade que houver aplicado a sanção, que determinara o seu encami - nhamento ao Conselho Superior, para conhecimento e julgamento.
 
 **§ 19** - O pedido de revisão será autuado e processado em apenso aos autos principais.
 
-**§ 29** - A petição será instruída com as provas de que o requerente dispuser e indicará as que pretenda que sejam produ- zidas.
+**§ 29** - A petição será instruída com as provas de que o requerente dispuser e indicará as que pretenda que sejam produzidas.
 
 **Art. 124** - Concluída a instrução, no prazo de 30 (trinta) . dias, o Conselho Superior, no prazo de 10 (dez) dias, decidirá.
 
@@ -1985,25 +1985,25 @@ Parágrafo Único - Não será admitida a reiteração do pedi do de revisão pe
 
 **§ 29** - Procedente a revisão, o requerente será ressarci- do dos prejuízos que tiver sofrido e terá restabelecidos todos os direitos atingidos pela sanção imposta. TITULO V DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-**Art. 126** - Ficam criados os cargos públicos de provimen- to efetivo de carreira, que integram o Quadro de Pessoal da De- fensoria Pública, constantes do Anexo I desta Lei.
+**Art. 126** - Ficam criados os cargos públicos de provimento efetivo de carreira, que integram o Quadro de Pessoal da Defensoria Pública, constantes do Anexo I desta Lei.
 
-**Art. 127** - Ficam criados os cargos públicos de provimen- to em comissão, que integram o Quadro de Pessoal da Defensoria Pública, constantes do Anexo II desta Lei.
+**Art. 127** - Ficam criados os cargos públicos de provimento em comissão, que integram o Quadro de Pessoal da Defensoria Pública, constantes do Anexo II desta Lei.
 
 **Art. 128** - Os atuais Defensores Públicos de 3ª e 4ª Cate - = gorias, do Quadro de Pessoal da Secretaria de Justiça, passam
 
 #### CAPÍTULO IV DA REVISÃO DO PROCESSO DISCIPLINAR E DO CANCELAMENTO DA SANÇÃO
 
-**Art. 121** - Admitir-se-á, a qualquer tempo, a revisão do processo disciplinar de que tenha resultado imposição de san- ção, sempre que forem alegados vícios insanáveis no procedimen- to ou fatos e provas, ainda não apreciados, que possam justifi- car nova decisão.
+**Art. 121** - Admitir-se-á, a qualquer tempo, a revisão do processo disciplinar de que tenha resultado imposição de sanção, sempre que forem alegados vícios insanáveis no procedimento ou fatos e provas, ainda não apreciados, que possam justificar nova decisão.
 
 Parágrafo Único - Não será admitida a reiteração do pedi do de revisão pelo mesmo motivo.
 
 **Art. 122** - A revisão poderá ser pleiteada pelo punido ou, em caso de sua morte, desaparecimento ou incapacidade, pelo côn juge, filhos, pais ou irmãos.
 
-**Art. 123** - O pedido de revisão será dirigido à autorida- de que houver aplicado a sanção, que determinará o seu encami - nhamento ao Conselho Superior, para conhecimento e julgamento.
+**Art. 123** - O pedido de revisão será dirigido à autoridade que houver aplicado a sanção, que determinará o seu encami - nhamento ao Conselho Superior, para conhecimento e julgamento.
 
 **§ 19** - O pedido de revisão será autuado e processado em apenso aos autos principais.
 
-**§ 29** - A petição será instruída com as provas de que o requerente dispuser e indicará as que pretenda que sejam produ- zidas.
+**§ 29** - A petição será instruída com as provas de que o requerente dispuser e indicará as que pretenda que sejam produzidas.
 
 **Art. 124** - Concluída a instrução, no prazo de 30 (trinta) dias, o Conselho Superior, no prazo de 10 (dez) dias, decidirá.
 
@@ -2013,9 +2013,9 @@ Parágrafo Único - Não será admitida a reiteração do pedi do de revisão pe
 
 **§ 29** - Procedente a revisão, o requerente será ressarci- do dos prejuízos que tiver sofrido e terá restabelecidos todos os direitos atingidos pela sanção imposta. TITULO V DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-**Art. 126** - Ficam criados os cargos públicos de provimen- to efetivo de carreira, que integram o Quadro de Pessoal da De- fensoria Pública, constantes do Anexo I desta Lei.
+**Art. 126** - Ficam criados os cargos públicos de provimento efetivo de carreira, que integram o Quadro de Pessoal da Defensoria Pública, constantes do Anexo I desta Lei.
 
-**Art. 127** - Ficam criados os cargos públicos de provimen- to em comissão, que integram o Quadro de Pessoal da Defensoria Pública, constantes do Anexo II desta Lei.
+**Art. 127** - Ficam criados os cargos públicos de provimento em comissão, que integram o Quadro de Pessoal da Defensoria Pública, constantes do Anexo II desta Lei.
 
 **Art. 128** - Os atuais Defensores Públicos de 3ę e 4ª Cate gorias, do Quadro de Pessoal da Secretaria de Justiça, passam :!
 
@@ -2071,7 +2071,7 @@ a integrar o Quadro de Pessoal permanente da Defensoria Pública, com a denomina
 
 Parágrafo Único - Enquanto não houver o recrutamento de que trata este artigo, ficarão à disposição da Instituição os atuais servidores estaduais lotados na Coordenadoria da Defensoria Pú - blica da Secretaria de Justiça.
 
-**Art. 134** - Aplicam-se, subsidiariamente, aos membros da De fensoria Pública, as disposições do Estatuto dos Funcionários Pú- blico Civis do Estado do Piauí.
+**Art. 134** - Aplicam-se, subsidiariamente, aos membros da De fensoria Pública, as disposições do Estatuto dos Funcionários Público Civis do Estado do Piauí.
 
 **Art. 135** - Fica o Poder Executivo autorizado a abrir crédi to suplementar no valor de até Cr$ 8.000.000,00 (oito milhões de cruzeiros) para fazer face às despesas decorrentes da presente Lei.
 
@@ -2089,7 +2089,7 @@ a integrar o Quadro de Pessoal permanente da Defensoria Pública, com a denomina
 
 **Art. 133** - A Procuradoria Geral da Defensoria Pública, no prazo de 180 (cento e oitenta) dias, contados da data da publicação desta Lei, promoverá a realização de concurso público de provas ou de provas e títulos, para recrutamento de pessoal de serviços auxi liares. Parágrafo Unico - Enquanto não houver o recrutamento de que trata este artigo, ficarão à disposição da Instituição os atuais servidores estaduais lotados na Coordenadoria da Defensoria Pú - blica da Secretaria de Justiça.
 
-**Art. 134** - Aplicam-se, subsidiariamente, aos membros da De fensoria Pública, as disposições do Estatuto dos Funcionários Pú- blico Civis do Estado do Piauí.
+**Art. 134** - Aplicam-se, subsidiariamente, aos membros da De fensoria Pública, as disposições do Estatuto dos Funcionários Público Civis do Estado do Piauí.
 
 **Art. 135** - Fica o Poder Executivo autorizado a abrir crédi to suplementar no valor de até Cr$ 8.000.000,00 (oito milhões de cruzeiros) para fazer face às despesas decorrentes da presente Lei.
 
@@ -2109,41 +2109,41 @@ a integrar o Quadro de Pessoal permanente da Defensoria Pública, com a denomina
 
 Parágrafo Único - Enquanto não houver o recrutamento de que trata este artigo, ficarão à disposição da Instituição os atuais servidores estaduais lotados na Coordenadoria da Defensoria Pú - blica da Secretaria de Justiça.
 
-**Art. 134** - Aplicam-se, subsidiariamente, aos membros da De fensoria Pública, as disposições do Estatuto dos Funcionários Pú- blico Civis do Estado do Piauí.
+**Art. 134** - Aplicam-se, subsidiariamente, aos membros da De fensoria Pública, as disposições do Estatuto dos Funcionários Público Civis do Estado do Piauí.
 
 **Art. 135** - Fica o Poder Executivo autorizado a abrir crédi to suplementar no valor de até Cr$ 8.000.000,00 (oito milhões de cruzeiros) para fazer face às despesas decorrentes da presente Lei.
 
 **Art. 136** - Revogadas as disposições em contrário, esta Lei entrara em vigor na data de sua publicação. PALACIO DE KARNAK, em Teresina-Piauí, 13 de DEZEMBRO de 1990. RETARIO DE JUSTIÇA ADMINISTRAÇÃO ECRFIARIO
 
-**Art. 33** - As promoções na carreira da Defensoria Pública serão feitas de entrância para entrância e da última entrân - cia para o cargo de Procurador, por antiguidade e por merecimen- to alternadamente.
+**Art. 33** - As promoções na carreira da Defensoria Pública serão feitas de entrância para entrância e da última entrân - cia para o cargo de Procurador, por antiguidade e por merecimento alternadamente.
 
 **Art. 34** - A antiguidade será apurada na entrância e deter minada pelo tempo de efetivo exercício na mesma.
 
-**§ 19** - O eventual empate na classificação por antiguida- de resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
+**§ 19** - O eventual empate na classificação por antiguidade resolver-se-á pelo maior tempo de serviço na Defensoria Pú - blica e, se persistir o empate, pelos critérios de maior tempo de serviço público estadual, maior tempo de serviço público em geral e o de mais idade. Na primeira entrância o empate resol ver-se-á pela ordem de classificação no concurso.
 
-**§ 29** - Em janeiro de cada ano, o chefe da Defensoria Pú- blica mandará publicar, no Órgão Oficial, a lista de antiguida- de dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
+**§ 29** - Em janeiro de cada ano, o chefe da Defensoria Pública mandará publicar, no Órgão Oficial, a lista de antiguidade dos membros da Instituição em cada entrância, a qual conterá, em anos, meses e dias, o tempo de serviço na entrância, no servi ço público estadual e no serviço público em geral e o cômputo pa ra efeito de aposentadoria.
 
-**§ 39** - As reclamações contra a lista deverão ser apresen- tadas no prazo de 30 (trinta) dias da respectiva publicação, ca- bendo ao Conselho Superior o seu julgamento.
+**§ 39** - As reclamações contra a lista deverão ser apresentadas no prazo de 30 (trinta) dias da respectiva publicação, cabendo ao Conselho Superior o seu julgamento.
 
 **Art. 35** - A promoção por antiguidade recaira no mais anti go da entrância.
 
-**Art. 36** - O merecimento, também apurado na entrância, se- rá aferido pelo Conselho Superior, que levara em conta o seguinte:
+**Art. 36** - O merecimento, também apurado na entrância, será aferido pelo Conselho Superior, que levara em conta o seguinte:
 
-I - o procedimento do membro da Defensoria Pública em sua vida funcional, o conceito de que goza na comarca, segun- do observações feitas em correições e em visitas de inspeção, e o mais que conste de seus assentamentos funcionais.
+I - o procedimento do membro da Defensoria Pública em sua vida funcional, o conceito de que goza na comarca, segundo observações feitas em correições e em visitas de inspeção, e o mais que conste de seus assentamentos funcionais.
 
-II - a pontualidade e o zelo no cumprimento dos deveres funcionais, a atenção às instruções emanadas da Chefia da Defen- soria Pública e da Corregedoria Geral, aquilatadas pelo relató - rio de suas atividades e pelas observações feitas nas correi- ções e visitas de inspeção;
+II - a pontualidade e o zelo no cumprimento dos deveres funcionais, a atenção às instruções emanadas da Chefia da Defensoria Pública e da Corregedoria Geral, aquilatadas pelo relató - rio de suas atividades e pelas observações feitas nas correições e visitas de inspeção;
 
-III - a eficiência no desempenho de suas funções verifi- cadas através dos trabalhos produzidos;
+III - a eficiência no desempenho de suas funções verificadas através dos trabalhos produzidos;
 
 IV - a contribuição, à organização e à melhoria dos ser viços judiciários e correlatos;
 
-V - o aprimoramento de sua cultura jurídica, através de cursos especializados, publicação de livros, teses, estudos e ar tigos e obtenção de prêmios, tudo relacionado com a sua ativida- de funcional;
+V - o aprimoramento de sua cultura jurídica, através de cursos especializados, publicação de livros, teses, estudos e ar tigos e obtenção de prêmios, tudo relacionado com a sua atividade funcional;
 
 VI - atuação em comarca que apresente particular difi -
 
 culdade para o exercício das funções.
 
-Parágrafo Único - Para os efeitos da promoção de que tra- ta este artigo, o Corregedor Geral fará presente à sessão do Con selho Superior as pastas de assentamentos dos membros da Defenso ria Pública que possam ser votados para compor a lista a que alu de o artigo 37.
+Parágrafo Único - Para os efeitos da promoção de que trata este artigo, o Corregedor Geral fará presente à sessão do Con selho Superior as pastas de assentamentos dos membros da Defenso ria Pública que possam ser votados para compor a lista a que alu de o artigo 37.
 
 **Art. 37** - A promoção por merecimento dependerá de lista' tríplice para cada vaga, organizada pelo Conselho Superior, em sessão secreta.
 
@@ -2153,7 +2153,7 @@ Parágrafo Único - Para os efeitos da promoção de que tra- ta este artigo, o 
 
 **Art. 38** - O Defensor Público somente poderá ser promovido após confirmado no cargo.
 
-Parágrafo Único - Dispensar-se-á a condição estabelecida' neste artigo se não houver quem a preencha ou se quem a preen- cher recusar a promoção.
+Parágrafo Único - Dispensar-se-á a condição estabelecida' neste artigo se não houver quem a preencha ou se quem a preencher recusar a promoção.
 
 **Art. 39** - O Chefe da Defensoria Pública, ao encaminhar ao Chefe do Poder Executivo a lista de promoção por merecimento, comunicar-lhe-á a ordem de escrutínios, o número de votos obti - dos e quantas vezes os indicados tenham entrado em listas ante - riores.
 
@@ -2165,6 +2165,6 @@ Parágrafo Único - É obrigatória a promoção do Defensor Pú blico que figur
 
 Parágrafo Único - Quando se tratar de recusa à promoção ' por antiguidade, a indicação recairá no Defensor Público que se seguir na lista.
 
-**Art. 42** - As vagas serão providas uma a uma, ainda que e- xistam várias a serem preenchidas na mesma entrância.
+**Art. 42** - As vagas serão providas uma a uma, ainda que existam várias a serem preenchidas na mesma entrância.
 
 **Art. 43** - O reingresso no Quadro da Defensoria Pública dar-se-á em virtude de reintegração ou aproveitamento.

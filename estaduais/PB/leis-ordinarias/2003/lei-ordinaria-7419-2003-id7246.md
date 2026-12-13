@@ -237,7 +237,7 @@ li - para os que. em fevereiro de 2<XY/, ainda nõo tenham completado o intersll
 
 Ili - ocorrendo afastamento sem remuneraçõo. quando do retomo da proflsslonal da educaçõo, a progressõo ocorrerá no mês de fevereiro seguinte O conclusõo do inlerstlclo de 05 (cinco) anos de efetivo exercfclo.
 
-Ar!. 20 - A definiçõo dos critérios e parõmetras, bem como dos procedimentos a serem adotados paro a progressõo hatzonlal, far- se-6 em regulamentaçõo pr6pria. num prazo móximo de 06 [seis) meses a pa1ir da entrada em vigor da presente Lei, em cuja elaboraçõo deverá ser garantida a partldpaçõo dos profissionais da educaçõo e entidades representativas da categoria.
+Ar!. 20 - A definiçõo dos critérios e parõmetras, bem como dos procedimentos a serem adotados paro a progressõo hatzonlal, far-se-6 em regulamentaçõo pr6pria. num prazo móximo de 06 [seis) meses a pa1ir da entrada em vigor da presente Lei, em cuja elaboraçõo deverá ser garantida a partldpaçõo dos profissionais da educaçõo e entidades representativas da categoria.
 
 #### CAPÍTULO V DA REMUNERAÇÃO~
 

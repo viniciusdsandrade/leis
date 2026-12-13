@@ -21,9 +21,9 @@ LEI COMPIEMENTAR N° 3, de 15 de julho de 1972 Aprova o Orçamento Plurianual de
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O Orçamento Plurianual de Investimentos pa ra o triênio 1972 - 1973 - 1974, constituído pelos Anexos Integran tes desta lei, estima, para o período, Despesas de Capital no va - lor global de Cr$ 413.062.000,00 (quatrocentos e treze milhões e sessenta e dois mil cruzeiros) sendo Cr$ 336.681.000,00 (trezentos e trinta e seis milhões seiscentos e oitenta e um mil cruzeiros) pa ra a administração direta e Cr$ 76.381.000,00 (setenta e seis mi- lhoes trezentos e oitenta e um mil cruzeiros) para a administração indireta.
+**Art. 18** - O Orçamento Plurianual de Investimentos pa ra o triênio 1972 - 1973 - 1974, constituído pelos Anexos Integran tes desta lei, estima, para o período, Despesas de Capital no va - lor global de Cr$ 413.062.000,00 (quatrocentos e treze milhões e sessenta e dois mil cruzeiros) sendo Cr$ 336.681.000,00 (trezentos e trinta e seis milhões seiscentos e oitenta e um mil cruzeiros) pa ra a administração direta e Cr$ 76.381.000,00 (setenta e seis milhoes trezentos e oitenta e um mil cruzeiros) para a administração indireta.
 
-**Art. 28** - Os recursos destinados ao financiamento do Orçamento Plurianual de Investimentos para o triênio 1972 - 1973 - 1974 são estimados em Cr$ 413.062.000,00 (quatrocentos e treze mi- 1hões e sessenta e dois mil cruzeiros), sendo Cr$ 362.853.000,00 (trezentos e sessenta e dois milhões oitocentos e cincoenta e três mil cruzeiros) de recursos orçamentários e Cr$ 50.209.000,00 (cin- coenta milhões duzentos e nove mil cruzeiros) de recursos extra or gamentários.
+**Art. 28** - Os recursos destinados ao financiamento do Orçamento Plurianual de Investimentos para o triênio 1972 - 1973 - 1974 são estimados em Cr$ 413.062.000,00 (quatrocentos e treze mi- 1hões e sessenta e dois mil cruzeiros), sendo Cr$ 362.853.000,00 (trezentos e sessenta e dois milhões oitocentos e cincoenta e três mil cruzeiros) de recursos orçamentários e Cr$ 50.209.000,00 (cincoenta milhões duzentos e nove mil cruzeiros) de recursos extra or gamentários.
 
 **Art. 38** - A programação setorial das Despesas de Ca-
 
@@ -43,13 +43,13 @@ Indústria e Comércio
 
 **Art. 42** - Os valores referentes ao Exercício de 1972 correspondem aos constantes da Iei n° 3.674, de 14 de dezembro d e 1971, que estima a Receita e fixa a Despesa do Estado da Paraíba pa ra o exercicio financeiro.
 
-**Art. 52** - Os valores referentes aos Exercícios à e 1973 e 1974, estimados a preços de 1972, serão convenientemente a- justados por ocasião da elaboração das respectivas Propostas Orça - mentárias.
+**Art. 52** - Os valores referentes aos Exercícios à e 1973 e 1974, estimados a preços de 1972, serão convenientemente ajustados por ocasião da elaboração das respectivas Propostas Orça - mentárias.
 
 **Art. 62** - No transcurso de cada exercício, as impor - tâncias consignadas aos projetos constantes dos Anexos, poderão ser alteradas em decorrência de créditos adicionais abertos em conformi dade com leis autorizativas.
 
 **Art. 72** - Revogadas as disposições em contrário, esta
 
-Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 25 de julho de 1972; 842 da proclanação da República. =
+Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de julho de 1972; 842 da proclanação da República. =
 
 CODIFICAÇÃO DOS PROGRAMAS E SUB-PROGRAMAS 01 - ADMINISTRAÇÃO GERAL 01 - Administração 02 - Treinamento e Aperfeicoamento de Pessoal 03 - Planejamento e Organização 04 - Administração Superior (LEGISLATIVO) 05 - Administração Superior (JUDICIÁRIO) 06 - Administração Superior (EXECUTIVO) 07 - Assistência aos Municípios 08 - Planos Especiais 02 - ADMINISTRAÇÃO FINANCEIRA 01 - Administração 02 - Administração Fiscal 03 - Dívida Interna 03 - SEGURANÇA 01 - Administração 02 - Segurança Pública 03 - Segurança de Trânsito 04 - Polícia Técnica e Medicina Legal 05 - Defesa Contra Sinistros 04 - ASSISTÊNCIA E PREVIDÊNCIA 01 - Administração 02 - Treinamento e Aperfeiçoamento de Pessoal 03 - Assistência Social 04 - Assistência ao Trabalho 05 - Assistência Farmacêutica 05 - AGRICULTURA E ABASTECIMENTO 01 - Administração 02 - Incentivo ao Desenvolvimento Agropecuario 03 - Defesa e Inspeção 04 - Abastecimento 06 - SAODE E SANEAMENTO 01 - Administração 02 - Assistência Médica 03 - Abastecimento D'Água e Sistema de Esgotos 04 - Planos Especiais 07 - EDUCAÇÃO 0l - Administração 02 - Ensino do 19 Grau 03 - Ensino do 28 Grau - Assistência a Educandos
 
@@ -641,7 +641,7 @@ Fontes de Financiamento DESPESAS POR PROJETOS E FONTES DE FINANCIMMENTO
 
 Extra
 
-Aquisição de Equipamentos e Mate- rial Permanente para as Institui- SECRETARIA DO TRABALHO E SERVIÇOS Construção do Albergue do Estado 04 - ASSISTENCIA E PREVIDENCIA
+Aquisição de Equipamentos e Material Permanente para as Institui- SECRETARIA DO TRABALHO E SERVIÇOS Construção do Albergue do Estado 04 - ASSISTENCIA E PREVIDENCIA
 
 ções de Assistencia Social Projetos SUB-PROGRAMA: 03 - ASSISTENCIA SOCIAL Construção de Creches Ação Comunitária SOCIAIS código PROGRAMA: 04.03.063 04.03.060 04.03.062 01.03.061 /EA. &
 
@@ -657,7 +657,7 @@ Fontes
 
 1972 1973
 
-Aquisição de Equipamentos e Mate- rial Permanente para o Departamen Qualificação e Aperfeiçoamento de SECRETARIA DO TRABALHO E SERVIÇOS Construção da sede do Departamen- 04 - ASSISTÊNCIA E PREVIDÊNCIA SUB-PROGRAMA: 04 - ASSISTÊNCIA AO TRABALHO
+Aquisição de Equipamentos e Material Permanente para o Departamen Qualificação e Aperfeiçoamento de SECRETARIA DO TRABALHO E SERVIÇOS Construção da sede do Departamen- 04 - ASSISTÊNCIA E PREVIDÊNCIA SUB-PROGRAMA: 04 - ASSISTÊNCIA AO TRABALHO
 
 projetos to do Trabalho to do Trabalho Mão de Obra SOCIAIS 04.04.065 PROGRAMA: 04.04.066 04.04.064 código /EA.
 

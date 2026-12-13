@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/148446
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148446/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "148446"
-sha256_texto: "dd943cfd870800b9505a7d8fdeaf5addd3ecb3caea728b65d584d7f937ba0a66"
+sha256_texto: "c7825b1cac121bd52238192b0bc02227c39c0c900e2550bd5ebae4e2bf45d0ee"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 257, de 18 de dezembro de 2025
@@ -194,7 +194,7 @@ art. 11 da Lei º 13.988, de 14 de abril de 2020, por meio da Lei nº 14.375, de
 
 Lei entrou em vigor na data de sua publicação, ocorrida em 22 de junho de 2022. Ademais, a norma tributária de índole interpretativa deve ser expressa nesse sentido, por exigência do art. 106, inciso I, da Lei nº 5.172, de 25 de outubro de 1966, o Código Tributário Nacional – CTN, o que não se verifica com a Lei nº 14.375, de 21 de junho de 2022.
 
-20.1. A respeito do citado RE nº 566621, este não decidiu sobre a desnecessidade de manifestação expressa para fins de validade da lei interpretativa, como aventado pela consulente. O STF decidiu que a aplicação retroativa da Lei Complementar nº 118, de 9 de fevereiro de 2005, é inconstitucional, por resultar em inovação normativa ao reduzir o prazo para repetição ou compensação de indébito de 10 (dez) anos para 5 (cinco) anos, a despeito da Lei Complementar ter- se autoproclamada interpretativa.
+20.1. A respeito do citado RE nº 566621, este não decidiu sobre a desnecessidade de manifestação expressa para fins de validade da lei interpretativa, como aventado pela consulente. O STF decidiu que a aplicação retroativa da Lei Complementar nº 118, de 9 de fevereiro de 2005, é inconstitucional, por resultar em inovação normativa ao reduzir o prazo para repetição ou compensação de indébito de 10 (dez) anos para 5 (cinco) anos, a despeito da Lei Complementar ter-se autoproclamada interpretativa.
 
 20.2. Por fim, argumentos sobre quebra de isonomia não podem ser levados em consideração para fins de aplicação da legislação tributária, posto que as normas tributárias devem estrita obediência à legalidade e a rígido sistema de regras estabelecidas no Código Tributário Nacional, com destaque para o seu art. 108, § 2º.
 

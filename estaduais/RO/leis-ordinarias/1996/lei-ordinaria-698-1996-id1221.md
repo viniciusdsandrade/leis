@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 3°** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 27 de dezem- bro de 1996, 108° da República. VALDIR RAYPP/DEMATOS / Governador
+**Art. 3°** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondônia, em 27 de dezembro de 1996, 108° da República. VALDIR RAYPP/DEMATOS / Governador
 
 Publicado no Diarlo • Offctal 8° do do dia 27 / P6

@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5 .825 , de 26 de novembro de 19 93
 
-Modifica a denominação de cargo do Qu~ dro de Servidores Auxiliares do Minis- tério Público.
+Modifica a denominação de cargo do Qu~ dro de Servidores Auxiliares do Ministério Público.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-Art. lº - O cargo de Chefe de Gabinete do Procura- dor-Geral, símbolo MP-NAGB-801, de que trata o anexo II da Lei nº 5.700, de 07 de janeiro de 1993 passa a denominar-se Assessor de Gabinete do Procurador-Geral, de igual símbolo.
+Art. lº - O cargo de Chefe de Gabinete do Procurador-Geral, símbolo MP-NAGB-801, de que trata o anexo II da Lei nº 5.700, de 07 de janeiro de 1993 passa a denominar-se Assessor de Gabinete do Procurador-Geral, de igual símbolo.
 
 **Art. 22** - Esta Lei entrará em vigor na data de sua publicação.
 

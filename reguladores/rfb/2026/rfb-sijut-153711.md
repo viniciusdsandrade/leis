@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153711
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153711/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153711"
-sha256_texto: "def089466391d673eff01d516d041a270ec9427ac8b402515aa5f27979d4898e"
+sha256_texto: "783133686f6bcaf97fcfa4f77dd06b3738aaaebcb69caf438003300ddcbd4cb5"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -43,7 +43,7 @@ Ex Tipi: sem enquadramento
 
 Mercadoria: Preparação em pó, à base de membrana de casca de ovo
 
-parcialmente hidrolisada para alimentação de animais, constituída por proteínas, cálcio, colágeno, ácido hialurônico, glicosaminoglicanos sulfatados, aminoácidos sulfurados e glucosamina, utilizada como matéria- prima na produção de alimentos, petiscos ou suplementos para cães, gatos e cavalos com distúrbios articulares, apresentada em caixas com capacidade de 15 kg.
+parcialmente hidrolisada para alimentação de animais, constituída por proteínas, cálcio, colágeno, ácido hialurônico, glicosaminoglicanos sulfatados, aminoácidos sulfurados e glucosamina, utilizada como matéria-prima na produção de alimentos, petiscos ou suplementos para cães, gatos e cavalos com distúrbios articulares, apresentada em caixas com capacidade de 15 kg.
 
 Dispositivos Legais: RGI/SH 1 (Nota 1 do Capítulo 23), RGI/SH 6 e RGC 1 da Nomenclatura Comum do Mercosul – NCM, constante da Tarifa Externa Comum – TEC, aprovada pela Resolução Gecex nº 272, de 19 de novembro de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados – Tipi, aprovada pelo Decreto nº 11.158, de 29 de julho de 2022, e subsídios extraídos das Nesh, aprovadas pelo Decreto nº 435, de 27 de janeiro de 1992 e atualizadas pela Instrução Normativa RFB nº 2.169, de 29 de dezembro de 2023.
 
@@ -183,7 +183,7 @@ análise é uma matéria-prima utilizada na produção de alimentos, petiscos ou
 
 20. Com base na RGI/SH nº 6, que estabelece que a classificação de mercadorias nas subposições de uma mesma posição é determinada, para efeitos legais, pelos textos dessas subposições e das Notas de subposição respectivas, será definida a correta subposição no âmbito da posição supracitada.
 
-21. Isso posto, uma vez que a mercadoria apresentada pelo consulente é uma matéria- prima utilizada na produção de alimentos, ela se classifica na subposição 2309.90. Essa subposição se desdobra nos seguintes itens:
+21. Isso posto, uma vez que a mercadoria apresentada pelo consulente é uma matéria-prima utilizada na produção de alimentos, ela se classifica na subposição 2309.90. Essa subposição se desdobra nos seguintes itens:
 
 2309.90.10 Preparações destinadas a fornecer ao animal a totalidade dos elementos nutritivos necessários para uma alimentação diária racional e equilibrada (alimentos compostos completos) 2309.90.20 Preparações à base de sal iodado, farinha de ossos, farinha de concha, cobre e cobalto 2309.90.30 Bolachas e biscoitos 2309.90.40 Preparações que contenham diclazuril 2309.90.50 Preparações com um teor de cloridrato de ractopamina igual ou superior a 2 %, em peso, com suporte de farelo de soja 2309.90.60 Preparações que contenham xilanase e betagluconase, com suporte de farinha de trigo 2309.90.70 Preparações com um teor de vitamina B12 igual ou superior a 0,1 %, mas não superior a 1 %, em peso, com suporte à base de carbonato de cálcio 2309.90.90 - Outras
 

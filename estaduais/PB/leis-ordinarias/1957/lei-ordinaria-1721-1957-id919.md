@@ -19,6 +19,6 @@ IRDE ALO NO D.O. 100 14 ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, P
 
 O Presidente da Assembléia fas saber que o Poder legia lativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a cones- der a Bailia Batista da Cruz, viúva do ex-fluarda Fiscal Francis- co leodegário da Cruz, a pensão mensal de 0$ 700,00 (setecentos cri zeiros).
+**Art. 18** - Fica o Govêrno do Estado autorizado a cones- der a Bailia Batista da Cruz, viúva do ex-fluarda Fiscal Francisco leodegário da Cruz, a pensão mensal de 0$ 700,00 (setecentos cri zeiros).
 
-**Art. 28** - Para ocorrer à despesa decorrente da presen- te Lei, fica aberto o crédito especial de @ 7.000,00 (sete mil cm zeiros), revogando-ge as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, IB de Maio de 1957• Racia mano de Conta PRESIDENTE cert 18 SECRETÁRIO inteira Omnico de Afeitar. 20 SECRETÁRIO
+**Art. 28** - Para ocorrer à despesa decorrente da presente Lei, fica aberto o crédito especial de @ 7.000,00 (sete mil cm zeiros), revogando-ge as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, IB de Maio de 1957• Racia mano de Conta PRESIDENTE cert 18 SECRETÁRIO inteira Omnico de Afeitar. 20 SECRETÁRIO

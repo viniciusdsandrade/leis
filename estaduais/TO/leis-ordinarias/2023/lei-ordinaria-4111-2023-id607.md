@@ -169,7 +169,7 @@ XV - intergeracionalidade;
 
 XVI -da cooperação nacional e internacional, consistente na promoção por parte da Administração Pública Estadual Direta e Indireta, na realização de projetos bilaterais nos âmbitos externo, interno e subnacional, de forma a alcançar os objetivos da PEPSA, especialmente da Política Nacional sobre Mudança do Clima (PNMC), e da Convenção-Quadro das Nações Unidas sobre Mudança do Clima (UNFCCC) e demais em sinergia, respeitadas as necessidades de desenvolvimento econômico e de equilíbrio ecológico, em particular com vistas à intergeracionalidade e ao reconhecimento das atividades, das ações, dos serviços, dos produtos e dos créditos resultantes da PEPSA;
 
-XVII- da cooperação entre o Estado do Tocantins e os municípios que o integram, e desses entre si, assim como do Tocantins para com outros estados- membros e para com a União, consistente na promoção, pela Administração Pública Estadual, da realização de ações de implementação da PEPSA;
+XVII- da cooperação entre o Estado do Tocantins e os municípios que o integram, e desses entre si, assim como do Tocantins para com outros estados-membros e para com a União, consistente na promoção, pela Administração Pública Estadual, da realização de ações de implementação da PEPSA;
 
 XVIII- observância da Lei Federal no 12.187, de 29 de dezembro de 2009, que instituiu a PNMC, assim como das políticas nacionais e normas gerais que venham a regular os incentivos e pagamentos por serviços ambientais.
 
@@ -351,7 +351,7 @@ II - gerir a PEPSA;
 
 III - administrar e alimentar, direta ou indiretamente, o Banco de Dados PEPSA;
 
-IV - instaurar processo administrativo simplificado quando protocolizada consulta prévia de apresentação de motivos de demandas por serviços ambientais, submetê- la à análise do Comitê Científico e responder oficialmente ao interessado, acatando o pedido caso o parecer técnico seja favorável;
+IV - instaurar processo administrativo simplificado quando protocolizada consulta prévia de apresentação de motivos de demandas por serviços ambientais, submetê-la à análise do Comitê Científico e responder oficialmente ao interessado, acatando o pedido caso o parecer técnico seja favorável;
 
 V - apreciar, após consulta e manifestação do Comitê Científico, nos termos do regulamento, as metodologias dos programas e subprogramas apresentados por provedores e desenvolvedores de projetos ambientais que estejam inseridos em algum programa estadual;
 

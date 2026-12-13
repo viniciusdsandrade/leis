@@ -115,9 +115,9 @@ III- cinco anos, nos cursos de pós-graduação, a nível de mestrado e doutorad
 
 ASSEMBLÉIA LEGISLATIVA
 
-**Art. 16.** Os beneficiários do Auxílio Bolsa de Estudos em cursos de graduação e de pós- graduação deverão encaminhar cópia do trabalho de conclusão do curso, da monografia ou tese defendida, conforme o caso, à Secretaria Executiva, que o disponibilizará às unidades da Assembléia Legislativa do Estado do Acre que entender conveniente, para subsidiar outros trabalhos cientificos ou de pesquisa, resguardados os direitos autorais.
+**Art. 16.** Os beneficiários do Auxílio Bolsa de Estudos em cursos de graduação e de pós-graduação deverão encaminhar cópia do trabalho de conclusão do curso, da monografia ou tese defendida, conforme o caso, à Secretaria Executiva, que o disponibilizará às unidades da Assembléia Legislativa do Estado do Acre que entender conveniente, para subsidiar outros trabalhos cientificos ou de pesquisa, resguardados os direitos autorais.
 
-**Art. 17.** Os servidores que não obtiverem aprovação ao final dos cursos de pós- graduação, deverão restituir à Assembléia Legislativa do Estado do Acre todos os valores percebidos e ficarão proibidos de obter novamente o benefício.
+**Art. 17.** Os servidores que não obtiverem aprovação ao final dos cursos de pós-graduação, deverão restituir à Assembléia Legislativa do Estado do Acre todos os valores percebidos e ficarão proibidos de obter novamente o benefício.
 
 **Art. 18.** Ao início de cada ano letivo, a Escola do Legislativo realizará estudos com vistas a definir o quantitativo de servidores a serem beneficiados pelo Auxílio Bolsa de Estudos naquele exercicio, face ao disposto nesta resolução.
 

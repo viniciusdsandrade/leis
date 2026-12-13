@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.281 , de 14 de de 19 81 setembro Concede o título de Ci dadão Benemérito da Paraíba, ao Cô- nego Joaquim de Assis Ferreira.
+LEI N.° 4.281 , de 14 de de 19 81 setembro Concede o título de Ci dadão Benemérito da Paraíba, ao Cônego Joaquim de Assis Ferreira.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

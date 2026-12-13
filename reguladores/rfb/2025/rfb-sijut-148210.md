@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/148210
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148210/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "148210"
-sha256_texto: "be998d7d0c8ca45126f498523305745a97ecb40e912a0c41dc7fff7050d9e604"
+sha256_texto: "5d84e7f51ced84ed10abbf4dfb79675bdb2437aa06af8ad0c4c41943f68eeb44"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98402, de 5 de dezembro de 2025
@@ -75,7 +75,7 @@ b) Outros aparelhos de peso máximo de 20 kg, excluindo os ventiladores e coifas
 
 8. Para melhor entendimento da mercadoria em análise, recorre-se às Notas Explicativas do Sistema Harmonizado (Nesh), que constituem elemento subsidiário de caráter fundamental para a correta interpretação do Sistema Harmonizado, aprovadas pelo Decreto nº 435, de 27 de janeiro de 1992, e atualizadas pela Instrução Normativa RFB nº 2.169, de 29 de dezembro de 2023, que trazem os seguintes esclarecimentos na posição 85.16:
 
-E.- OUTROS APARELHOS ELETROTÉRMICOS DE USO DOMÉSTICO Este grupo compreende os aparelhos que se utilizam normalmente em trabalhos caseiros. Alguns deles (por exemplo, aquecedores de água, aparelhos para aquecimento de ambientes, secadores de cabelo e ferros de passar) já foram citados acima com os aparelhos industriais correspondentes. Entre os outros, podem citar- se: 1) Os fornos de micro-ondas. 2) Os outros fornos e fogões de cozinha, fogareiros (incluindo as chapas de cocção),
+E.- OUTROS APARELHOS ELETROTÉRMICOS DE USO DOMÉSTICO Este grupo compreende os aparelhos que se utilizam normalmente em trabalhos caseiros. Alguns deles (por exemplo, aquecedores de água, aparelhos para aquecimento de ambientes, secadores de cabelo e ferros de passar) já foram citados acima com os aparelhos industriais correspondentes. Entre os outros, podem citar-se: 1) Os fornos de micro-ondas. 2) Os outros fornos e fogões de cozinha, fogareiros (incluindo as chapas de cocção),
 
 grelhas e assadeiras (por exemplo, aparelhos de resistência, de convecção, de raios infravermelhos ou de indução de alta frequência e aparelhos mistos gás- eletricidade). 3) Os aparelhos para preparação de café ou de chá (cafeteiras, incluindo as de grandes dimensões, por exemplo). 4) As torradeiras de pão, incluindo os fornos para grelhar pão capazes também de cozer produtos alimentícios de pequenas dimensões, tais como as batatas. 5) As chaleiras, panelas, panelas de pressão, caçarolas, tachos, recipientes para banho-maria, recipientes de parede dupla para aquecer leite ou sopas e artigos semelhantes. 6) As máquinas de fazer crepes. 7) Os aparelhos de fazer produtos de pastelaria. 8) Os aquecedores de pratos e caixas aquecedoras para alimentos. 9) As fritadoras. 10) Os aparelhos de torrar café. 11) Os aquecedores de mamadeiras (biberões). 12) As iogurteiras e as queijeiras. 13) Os aparelhos de esterilização para preparação de conservas. 14) Os aparelhos para fazer pipocas. 15) Os secadores de rosto, de mãos e aparelhos semelhantes.
 

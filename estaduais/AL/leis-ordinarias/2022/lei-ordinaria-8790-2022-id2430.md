@@ -597,7 +597,7 @@ III – tomada de contas especial: a ação desempenhada diretamente pelo TCE/AL
 
 **Parágrafo único.** Na tomada ou prestação de contas devem ser incluídos todos os recursos, orçamentários e extraorçamentários, geridos ou não pela unidade ou entidade.
 
-**Art. 82.** A Secretaria de Estado da Fazenda – SEFAZ, ou órgão equivalente na esfera municipal, deve manter atualizada a relação dos ordenadores de despesas, dos responsáveis por dinheiro, valores e bens públicos, a qual deverá ser remetida anualmente ao TCE/AL, comunicando- lhe, imediatamente, as alterações porventura ocorridas.
+**Art. 82.** A Secretaria de Estado da Fazenda – SEFAZ, ou órgão equivalente na esfera municipal, deve manter atualizada a relação dos ordenadores de despesas, dos responsáveis por dinheiro, valores e bens públicos, a qual deverá ser remetida anualmente ao TCE/AL, comunicando-lhe, imediatamente, as alterações porventura ocorridas.
 
 **Art. 83.** O TCE/AL disciplinará, em ato normativo, procedimentos de análise técnica simplificada, entre os quais o diferimento da instrução de processos de tomada e prestação de contas que contenham parecer do controle interno pela regularidade ou regularidade com ressalva, observados, ainda, critérios de materialidade, relevância e risco.
 

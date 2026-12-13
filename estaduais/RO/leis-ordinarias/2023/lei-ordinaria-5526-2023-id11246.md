@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 1°** O art. 9° e o § 1° do art. 10 da Lei n° 4.929, de 17 de dezembro de 2020, que “Dispõe sobre a estrutura administrativa do Tribunal Administrativo de Tributos Estaduais - TATE e revoga a Lei n° 912, de 12 de julho de 2000.”, passam a vigorar com as seguintes alterações:
 
-“Art. 9° A Unidade de Julgamento de Primeira Instância será constituída por 12 (doze) Julgadores, sendo AFTEs ativos, com pelo menos 3 (três) anos de efetivo exercício no cargo, escolhidos em processo seletivo interno aberto a todos os Auditores Fiscais que preencherem os requisitos legais, cabendo ao Secretário de Finanças definir lista tríplice dentre os aprovados e considerados habilitados e encaminhá- la para indicação final e nomeação pelo Chefe do Poder Executivo, incumbindo-lhes o cumprimento das atividades, conforme dispuser esta Lei e o Regimento Interno do TATE.
+“Art. 9° A Unidade de Julgamento de Primeira Instância será constituída por 12 (doze) Julgadores, sendo AFTEs ativos, com pelo menos 3 (três) anos de efetivo exercício no cargo, escolhidos em processo seletivo interno aberto a todos os Auditores Fiscais que preencherem os requisitos legais, cabendo ao Secretário de Finanças definir lista tríplice dentre os aprovados e considerados habilitados e encaminhá-la para indicação final e nomeação pelo Chefe do Poder Executivo, incumbindo-lhes o cumprimento das atividades, conforme dispuser esta Lei e o Regimento Interno do TATE.
 
 ...................................................................................................................................................
 

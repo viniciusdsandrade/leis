@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 001.015770.13.
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/40312"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/R%20Lei%20Complementar%20778.pdf"
 sha256_fonte: "87e11c8d9e89d30dfbd29254c6737aaeff5804fdbd18c9996e7da6f55e399456"
-sha256_texto: "664f9015a7db640f27dc82656cfa051ec3f65be8872349df73005350706df68b"
+sha256_texto: "139d3fc134f29a535fdde70db7b336d0ea3e40e28000a246a15d625f031ab863"
 baixado_em: "2026-10-28"
 ---
 
@@ -21,7 +21,7 @@ REPUBLICAÇÃO
 
 LEI COMPLEMENTAR Nº 778, DE 28 DE OUTUBRO DE 2015.
 
-Extingue a Subunidade 10 da Unidade de Estru- turação Urbana (UEU) 10 da MZ 07, definida como AEIS I; altera os limites, os regimes urba- nísticos e as subunidades 01 e 05 da UEU 10 da Macrozona (MZ) 7, revogando a Lei Complemen- tar nº 621, de 23 de junho de 2009.
+Extingue a Subunidade 10 da Unidade de Estruturação Urbana (UEU) 10 da MZ 07, definida como AEIS I; altera os limites, os regimes urbanísticos e as subunidades 01 e 05 da UEU 10 da Macrozona (MZ) 7, revogando a Lei Complementar nº 621, de 23 de junho de 2009.
 
 O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 
@@ -29,7 +29,7 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou
 
 **Art. 2º** Ficam alterados os limites das Subunidades 01 e 05 da UEU 10 da MZ 7, conforme croqui anexo.
 
-**Parágrafo único.** Nas Subunidades 01 e 05, com seus novos limites, serão ob- servados os regimes urbanísticos já definidos para as respectivamente subunidades, a saber:
+**Parágrafo único.** Nas Subunidades 01 e 05, com seus novos limites, serão observados os regimes urbanísticos já definidos para as respectivamente subunidades, a saber:
 
 I – Subunidade 01: Densidade Bruta: Código 03. Regime de atividade: Código 01. Índice de Aproveitamento: Código 03. Regime Volumétrico: Código 05.
 

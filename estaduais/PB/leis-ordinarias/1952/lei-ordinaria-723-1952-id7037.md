@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 - 23 - Art. lº - Fica criado no Quadro Permanente do Estado, o cargo de Superintendente do Ensino Normal, de provimen t o em comissão, com o vencimento do padrão "N".
 
-Art. 2ª - O superintendente do Ensino Normal tem por atribuições a fiscalização do ensino normal em todo o Esta- do; a inspeção permanente dos estabelecimentos oficiais e os parti- culares oficializados em que é o ensino ministrado, velardo pela fiel observância da lei Orgánica do Ensino Normal, assim como opi - nar nos processos de outorga de mandato a estabelecimentos munici - pais e particulares.
+Art. 2ª - O superintendente do Ensino Normal tem por atribuições a fiscalização do ensino normal em todo o Estado; a inspeção permanente dos estabelecimentos oficiais e os particulares oficializados em que é o ensino ministrado, velardo pela fiel observância da lei Orgánica do Ensino Normal, assim como opi - nar nos processos de outorga de mandato a estabelecimentos munici - pais e particulares.
 
 **Art. 3º** - O Superintendente do Ensino Normal terá direito, quardo em viagem ro desempenho das suas atribuições , a diária de C$ 50,00 (cinquenta cruzeiros).
 
@@ -35,7 +35,7 @@ LEI N° 723, de 4 de janeiro de 1951 Aumenta pensão.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica aumentada para Cr$ 241,50 (duzen- tos e quarente e um cruzeiros e cinquenta centavos) a pengão de D. A- mazile Brandão de Lima, viúva do Capitão José Vicente de Lima.
+**Art. 1º** - Fica aumentada para Cr$ 241,50 (duzentos e quarente e um cruzeiros e cinquenta centavos) a pengão de D. A- mazile Brandão de Lima, viúva do Capitão José Vicente de Lima.
 
 Art. 2ª - A presente Lei entrará em vigor na da ta de sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo- no Pessoa, 4 de janeiro de 1952; 641 da Proclamação da República.
 

@@ -37,7 +37,7 @@ gue numa tangente até a propriedade tabuleirinho desse ponto segue pelos limite
 
 manguape.
 
-**Art. 39** - Fica o Poder Executivo autorizado a criar uma Sub-Delegaci a de Pol!cia e o Poder Judiciário um Cartó- rio de Registro de Nascimento e Obitos na forma prevista da Consti- tuição Federal e na Lei de Organização Judiciária.
+**Art. 39** - Fica o Poder Executivo autorizado a criar uma Sub-Delegaci a de Pol!cia e o Poder Judiciário um Cartório de Registro de Nascimento e Obitos na forma prevista da Constituição Federal e na Lei de Organização Judiciária.
 
 ESTADO DA PARA!BA ASSEMBLJ!:IA LEGISLATIVA
 

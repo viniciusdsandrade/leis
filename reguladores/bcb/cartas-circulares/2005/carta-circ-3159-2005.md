@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003159
 
-Define procedimentos para o registro das operações a termo no Sistema Es- pecial de Liquidação e de Custódia (Selic).
+Define procedimentos para o registro das operações a termo no Sistema Especial de Liquidação e de Custódia (Selic).
 
 Em conformidade com o disposto no item 6.3.10.8 do Regulamento do Selic, aprovado pela Circular 3.237, de 7 de maio de 2004, informamos que os comandos das operações a termo devem ser instruídos, para fins de liquidação financeira, com:
 

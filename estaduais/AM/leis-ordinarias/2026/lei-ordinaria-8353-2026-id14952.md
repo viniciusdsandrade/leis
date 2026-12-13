@@ -21,7 +21,7 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-**Art. 1º** Fica declarada a Utilidade Pública da Associação Hospital Padre Colombo, no âmbito do Estado do Amazonas com a sede na Rua Oneldes Martins, nº 3515, Bairro São José, CEP 69.151585, Município de Parintins/AM. Fundada em 16 de dezembro de 2021, com CNPJ nº 45.503.533/0001-24, exercendo atividades de atendimento hospitalar, exceto pronto- socorro e unidades para atendimento a urgências e atividade médica ambulatorial com recursos para realização de procedimentos cirúrgicos.
+**Art. 1º** Fica declarada a Utilidade Pública da Associação Hospital Padre Colombo, no âmbito do Estado do Amazonas com a sede na Rua Oneldes Martins, nº 3515, Bairro São José, CEP 69.151585, Município de Parintins/AM. Fundada em 16 de dezembro de 2021, com CNPJ nº 45.503.533/0001-24, exercendo atividades de atendimento hospitalar, exceto pronto-socorro e unidades para atendimento a urgências e atividade médica ambulatorial com recursos para realização de procedimentos cirúrgicos.
 
 **Parágrafo único.** A Utilidade Pública prevista no caput aplica-se, no que couber, no âmbito do Estado do Amazonas, responsabilizando o Poder Executivo pelas providências necessárias ao cumprimento da presente legislação.
 

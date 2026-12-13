@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cacu.go.leg.br/norma/1468"
 fonte_texto: "https://sapl.cacu.go.leg.br/ta/216/text"
 sha256_fonte: "d2bef8be70bbed5c81e165e7ad4aa858938bf3f2d69e34573ae8ae310d319270"
-sha256_texto: "b6cda2e925a286c51eb64d9bcefc65393ac7c0b0e7ec8d98c6310138726431fb"
+sha256_texto: "7ef822041fbd286b877a29693b2ce5daa7420da961eee763ab7b6a469d816a58"
 capturado_em_fonte: "2026-10-27T21:39:46.320476-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -21,7 +21,7 @@ revogada: null
 
 # Lei Ordinária nº 1.091, de 20 de março de 1997
 
-Dispõe sobre a instituição do Conselho Muni- cipal de Desenvolvimento Rural - CMDR e dá outras providências.
+Dispõe sobre a instituição do Conselho Municipal de Desenvolvimento Rural - CMDR e dá outras providências.
 
 
 O PREFEITO MUNICIPAL DE CAÇU: Faço saber que a Câmara Municipal de Caçu, Estado de Goiás, aprovou e eu sanciono a seguinte lei:

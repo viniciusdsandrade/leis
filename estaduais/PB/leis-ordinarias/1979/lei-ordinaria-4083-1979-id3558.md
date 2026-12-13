@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 4.083, DE 30 DE JULHO DE 19 79. Autoriza criar Escola de 1° Grau e dá outras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 1°** - Fica o Poder Executivo autorizado a criar na cidade de Alagoinha uma Escola de 1° Grau, de primeira categoria.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saosebastiaodaboavista.pa.leg.br/norma/5"
 fonte_texto: "https://sapl.saosebastiaodaboavista.pa.leg.br/media/sapl/public/normajuridica/1990/5/lom-atualizada-com-inclusao-da-emenda-005-2022-de-01-de-abril-de-2022.pdf"
 sha256_fonte: "9adea38981a7e21ba00f5d3ca3accac55e10c61f1cc2b37ae93ad8636651a19e"
-sha256_texto: "301e6b900f37d3f40a336b9862a96ed843a1c29b72ef320d9d501a0896b74a40"
+sha256_texto: "cace58f3eb212d38446feed5074a03ecdbda9ba91d3e79c098a46c9ab21164d6"
 baixado_em: "2026-10-15"
 ---
 
@@ -651,7 +651,7 @@ b) – na eleição dos membros da Mesa e dos substitutos bem como no preenchime
 
 ##### SEÇÃO V DA SESSÃO LEGISLATIVA EXTRAORDINÁRIA
 
-**Art. 53** – A convocação extraordinária da Câmara Municipal, no período de recesso, far- se-á, em caso de urgência ou interesse público relevante:
+**Art. 53** – A convocação extraordinária da Câmara Municipal, no período de recesso, far-se-á, em caso de urgência ou interesse público relevante:
 
 I – pelo Prefeito, quando este entender necessária;
 
@@ -2041,7 +2041,7 @@ V – O Município criará programa de incentivo à perfuração de poços artez
 
 **Art. 220** – A educação, direito e dever do Estado e da família é baseada nos princípios da Democracia, do respeito aos direitos humanos, da liberdade de expressão, objetivando o desenvolvimento integral da pessoa, seu preparo para o exercício consciente da sociedade e sua qualificação para o trabalho.
 
-**Art. 221** – O Poder Público Municipal atuará prioritariamente no ensino fundamental e pré- escolar, não lhe sendo permitido ampliar a sua oferta em níveis posteriores de ensino, enquanto não atendida plenamente em qualidade e quantidade, a demanda nos níveis iniciais.
+**Art. 221** – O Poder Público Municipal atuará prioritariamente no ensino fundamental e pré-escolar, não lhe sendo permitido ampliar a sua oferta em níveis posteriores de ensino, enquanto não atendida plenamente em qualidade e quantidade, a demanda nos níveis iniciais.
 
 **Art. 222** – O ensino municipal será ministrado com base nos princípios estabelecidos na Constituição Federal e mais os seguintes:
 
@@ -2081,7 +2081,7 @@ II – normas e procedimentos que assegurem unidades e coerência interna a essa
 
 III – órgãos e serviços por meios dos quais se promoverá à ação educativa.
 
-**Art. 229** – O Sistema de Ensino Municipal será instituída por Lei, e constituído pelo órgão executivo, representado pela Secretaria Municipal de Educação com seus órgãos de apoio técnico- pedagógico e órgão normativo, representado pelo Conselho Municipal de Educação que também exercerá a ação fiscalizadora do sistema. § Único – Ao Poder Público Municipal competirá organizar, administrar e manter o Sistema de Ensino Municipal.
+**Art. 229** – O Sistema de Ensino Municipal será instituída por Lei, e constituído pelo órgão executivo, representado pela Secretaria Municipal de Educação com seus órgãos de apoio técnico-pedagógico e órgão normativo, representado pelo Conselho Municipal de Educação que também exercerá a ação fiscalizadora do sistema. § Único – Ao Poder Público Municipal competirá organizar, administrar e manter o Sistema de Ensino Municipal.
 
 **Art. 230** – Compõe, como integrante do Sistema de Ensino Municipal:
 
@@ -2237,11 +2237,11 @@ III – o Município promoverá a criação e manutenção de uma entidade de at
 
 **Art. 265** – Quaisquer autoridades ou agentes públicos dos poderes Legislativo e Executivo, como requisito para suas posses, deverão apresentar cópia de declaração de seus bens, devidamente assinada pelo órgão competente inclusive a dos respectivos cônjuges ou das respectivas pessoas com quem mantenham união estável, como entidade familiares ficando as declarações arquivadas na Câmara Municipal.
 
-**Art. 266** – A ordem econômica do Município se norteará pelo respeito a propriedade privada, e pela função social da propriedade a livre concorrência, a defesa do consumidor e do meio ambiente, a redução das desigualdades sociais e a busca do pleno emprego, com tratamento privilegiado das micro- empresas e pequenas indústrias, principalmente de caráter artesanal.
+**Art. 266** – A ordem econômica do Município se norteará pelo respeito a propriedade privada, e pela função social da propriedade a livre concorrência, a defesa do consumidor e do meio ambiente, a redução das desigualdades sociais e a busca do pleno emprego, com tratamento privilegiado das microempresas e pequenas indústrias, principalmente de caráter artesanal.
 
 **Art. 267** – Plano Diretor aprovado pela Câmara Municipal será instrumento Básico da política de desenvolvimento e expansão urbana, feita as desapropriações de imóveis urbanos com prévia e justa indenização em dinheiro.
 
-**Art. 268** – Pode a Lei Municipal exigir do proprietário do dolo urbano não edificado, sub- utilizado ou não utilizado que promova seu adequado aproveitamento, sob pena de parcelamento, edificação compulsória, impostos progressivos ou desapropriação com pagamento em título da divida pública de emissão previamente aprovada pelo Senado Federal com prazo de resgate de até 10 (dez) anos, em parcelas anuais iguais e sucessivas assegurados o valor real de indenização e os juros legais.
+**Art. 268** – Pode a Lei Municipal exigir do proprietário do dolo urbano não edificado, sub-utilizado ou não utilizado que promova seu adequado aproveitamento, sob pena de parcelamento, edificação compulsória, impostos progressivos ou desapropriação com pagamento em título da divida pública de emissão previamente aprovada pelo Senado Federal com prazo de resgate de até 10 (dez) anos, em parcelas anuais iguais e sucessivas assegurados o valor real de indenização e os juros legais.
 
 **Art. 269** – A guarda municipal será criada, para ser empregada na defesa, da ordem e segurança do patrimônio público e da propriedade dos cidadãos.
 

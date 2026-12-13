@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/68775/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/68775/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "68775"
-sha256_texto: "8732253a588436b9fd693c23cec7ebb4ee1989669392e135ef26b61acac2b5f0"
+sha256_texto: "9238e5a065388144db17b7bc948fddece7c3b942d86ab0455f117653dc5f8d11"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/REC nº 145, de 15 de outubro de 2015
@@ -25,7 +25,7 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribuições q
 
 **Art. 1º.** HABILITADA a operar como beneficiária do Regime Especial de Incentivo para o Desenvolvimento da Infra-Estrutura (REIDI), a empresa COMPANHIA HIDRO ELÉTRICA DO SÃO FRANCISCO - CNPJ nº 33.541.368/0001-16, sita à Rua Delmiro Gouveia, 333 - San Martim Recife/PE - CEP 50761-901, na forma da Instrução Normativa RFB nº 758, de 25/07/2007, conforme Portaria nº 264, de 06 de agosto de 2015, do Ministério de Minas e Energia, e, ainda, pelo que consta do processo administrativo fiscal nº 10480.728544/2015-22.
 
-**Art. 2º.** O benefício no REIDI poderá ser usufruído nas aquisições e importações realizadas no período de 5 (cinco) anos contado da data da habilitação da pessoa jurídica, titular do projeto de infra- estrutura. (Lei nº 11.488/2007, art. 5º).
+**Art. 2º.** O benefício no REIDI poderá ser usufruído nas aquisições e importações realizadas no período de 5 (cinco) anos contado da data da habilitação da pessoa jurídica, titular do projeto de infra-estrutura. (Lei nº 11.488/2007, art. 5º).
 
 **Art. 3º.** A referida habilitação é específica para Projeto de Reforços em Subestações de Energia Elétrica, detalhado no Anexo da Portaria nº 264, de 06 de agosto de 2015, expedida pelo MME, cujo prazo estimado para conclusão da obra é de 24 (vinte e quatro) meses.
 

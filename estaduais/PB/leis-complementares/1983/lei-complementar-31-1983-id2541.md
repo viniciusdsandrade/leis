@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 31 DE 21 DE DEZEMBRO DE 1983 Modifica redação do artigo 6
 
 **§ 29** da Lei Complementar n° 26 de 04 de dezembro de 1981 (Lei Orgânica dos Municípios).
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - O artigo 61, § 29 da Lei Complementar n° 26 de 04 de dezembro de 1981 (Lei Orgânica dos Municipios) passa a vigorar com a seguinte redação. "§ 29 - A verba de representação correspondera a 100% (cem por cento) do subsídio do Prefeito".
 

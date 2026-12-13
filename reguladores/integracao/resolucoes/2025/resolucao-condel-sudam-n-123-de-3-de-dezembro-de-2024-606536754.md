@@ -116,7 +116,7 @@ II - a partilha do acervo líquido da sociedade dissolvida, até o valor do sald
 
 #### CAPÍTULO III — DA REDUÇÃO FIXA DE 75% E ISENÇÃO DO IMPOSTO SOBRE A RENDA E ADICIONAIS NÃO RESTITUÍVEIS
 
-**Art. 13.** Sem prejuízo das demais normas em vigor aplicáveis à matéria, a partir do ano- calendário de 2000, as pessoas jurídicas que tenham projeto protocolizado e aprovado até 31 de dezembro de 2028, para instalação, ampliação, modernização ou diversificação enquadrado em setores da economia considerados, em ato do Poder Executivo, prioritários para o desenvolvimento regional, na área de atuação da Sudam, terão direito à redução de 75% (setenta e cinco por cento) do imposto sobre a renda e adicionais calculados com base no lucro da exploração.
+**Art. 13.** Sem prejuízo das demais normas em vigor aplicáveis à matéria, a partir do ano-calendário de 2000, as pessoas jurídicas que tenham projeto protocolizado e aprovado até 31 de dezembro de 2028, para instalação, ampliação, modernização ou diversificação enquadrado em setores da economia considerados, em ato do Poder Executivo, prioritários para o desenvolvimento regional, na área de atuação da Sudam, terão direito à redução de 75% (setenta e cinco por cento) do imposto sobre a renda e adicionais calculados com base no lucro da exploração.
 
 **§ 1º** O disposto no caput não se aplica aos pleitos aprovados ou protocolizados no órgão competente e na forma da legislação anterior, até 24 de agosto de 2000, para os quais prevalece a disciplina introduzida pelo caput do art. 3º da Lei n. 9.532, de 10 de dezembro de 1997 (art. 1º, § 6º, da Medida Provisória n. 2.199-14, de 24 de agosto de 2001).
 
@@ -126,7 +126,7 @@ II - a partilha do acervo líquido da sociedade dissolvida, até o valor do sald
 
 **§ 4º** Na hipótese de expedição de laudo constitutivo após a data referida no § 2º, a fruição do benefício dar-se-á a partir do ano-calendário da sua expedição.
 
-**§ 5º** O prazo de fruição do benefício fiscal será de 10 (dez) anos, contado a partir do ano- calendário de início de sua fruição.
+**§ 5º** O prazo de fruição do benefício fiscal será de 10 (dez) anos, contado a partir do ano-calendário de início de sua fruição.
 
 **§ 6º** O benefício previsto no caput concedido a projetos de modernização parcial, ampliação ou diversificação não atribui ou amplia benefícios a resultados correspondentes à produção anterior.
 

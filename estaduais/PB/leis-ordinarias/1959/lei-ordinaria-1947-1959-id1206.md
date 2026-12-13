@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica elevada para C$ 700,00 (setecentos cru - zeiros) mensais, a atual gratificação atribuida aos escrivães dis - tritais, pela Lei n° 1.633, de 12 de Dezembro de 1956.
 
-**Art. 2** - As despesas decorrentes do aumento ora conce- dido, correrão pela verba própria do Orçamento do Estado.
+**Art. 2** - As despesas decorrentes do aumento ora concedido, correrão pela verba própria do Orçamento do Estado.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 13 de Janeiro de 1959; 718 da Proclamação da Republiea GECEL ENM
 

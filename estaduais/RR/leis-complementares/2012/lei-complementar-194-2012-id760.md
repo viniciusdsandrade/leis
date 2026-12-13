@@ -1185,7 +1185,7 @@ GOVERNO DE RORA I NI At "Amazônia: Património dos Brasileiros"
 
 **§7°** São também equiparados às paralisias os casos de afecções ósteo-músculo-articulares graves e crônicas (reumatismos graves e crônicos ou progressivos e doenças similares), nos quais esgotados os meios habituais de tratamento, permaneçam distúrbios extensos e definitivos, quer ósteo-músculo- articulares residuais, quer secundários das funções nervosas, motilidade, troficidade ou demais funções que tornem o indivíduo total e permanentemente impossibilitado para qualquer trabalho.
 
-**§8°** São equiparados à perda total da visão, não só os casos de afecções crônicas progressivas e incuráveis que conduzirão a esta perda, como também os de visão rudimentar que apenas permitam a percepção de vultos, não susceptíveis de correção por lentes, nem removíveis por tratamento médico- cirúrgico.
+**§8°** São equiparados à perda total da visão, não só os casos de afecções crônicas progressivas e incuráveis que conduzirão a esta perda, como também os de visão rudimentar que apenas permitam a percepção de vultos, não susceptíveis de correção por lentes, nem removíveis por tratamento médico-cirúrgico.
 
 **§9°** Nos casos que tratam os incisos IV e V deste artigo, deverá ser comprovado, através de Inquérito Sanitário de Origem, que a doença ocorreu após o ingresso na Instituição Militar.
 

@@ -17,7 +17,7 @@ GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
 LEI N° 1654, DE ll\ DE JULHO DE 2006.
 
-Autoriza o Poder Executivo a abrir crédito adicio nal suplementar para atender, exclusivamente, as a- dequações das emendas parlamentares do presente exercício.
+Autoriza o Poder Executivo a abrir crédito adicio nal suplementar para atender, exclusivamente, as adequações das emendas parlamentares do presente exercício.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

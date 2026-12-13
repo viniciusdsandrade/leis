@@ -111,7 +111,7 @@ SEÇÃO H Dos Conceitos
 
 I - Quadro de Pessoal: conjunto de cargos efetivos e cargos em comissão necessários à realização das finalidades da CEHAP, estruturado segundo o Plano de Cargos, Carreiras e Remuneração; 11 - Cargo: unidade criada por Lei, em quantidade determinada, com denominação própria e agrupamento de atividades correlatas que envolvem o mesmo grau de complexidade e responsabilidade, escalonada em níveis salariais, para ocupação em caráter permanente;
 
-III - Classe: agrupamento de cargos da mesma natureza e com idênticas atribuições, responsabilidade e vencimentos, constituindo- se os degraus de acesso na carreira;
+III - Classe: agrupamento de cargos da mesma natureza e com idênticas atribuições, responsabilidade e vencimentos, constituindo-se os degraus de acesso na carreira;
 
 IV - Carreira: agrupamento de classes da mesma série, escalonado segundo critérios estabelecidos em Lei, que possibilita o desenvolvimento individual por meio de progressão funcional;
 
@@ -257,7 +257,7 @@ c) Requisitos para Provimento: Diploma de curso técnico profissionalizante; reg
 
 a) Área de Trabalho: Desempenho na área de atividade meio da empresa, relacionada aos serviços de engenharia e arquitetura.
 
-b) Atribuições: Prestar serviços colaborando com o engenheiro e o arquiteto em suas áreas de trabalho; proceder a vistorias técnicas em obras e serviços; fiscalizar a realização de obras de construção civil e infra- estrutura; elaborar relatórios e cadastros; executar outras tarefas correlatas.
+b) Atribuições: Prestar serviços colaborando com o engenheiro e o arquiteto em suas áreas de trabalho; proceder a vistorias técnicas em obras e serviços; fiscalizar a realização de obras de construção civil e infra-estrutura; elaborar relatórios e cadastros; executar outras tarefas correlatas.
 
 c) Requisitos para Provimento: Diploma de curso técnico ou de niyel médio; registro profissional; aprovação em concurso público.
 

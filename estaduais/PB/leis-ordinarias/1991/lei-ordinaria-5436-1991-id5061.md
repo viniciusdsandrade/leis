@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lO - Fica denominada Escola Estadual de lo Grau "MARIA MOREIRA PINTO" a Escola Estadual de lo grau do Distrito de Vieirópolis, em Souza-Pb.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 

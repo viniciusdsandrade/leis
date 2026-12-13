@@ -23,8 +23,8 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a elevar pa ra 0$ 3.000,00 (três mil cruzeiros) mensais a pensão concedida pe la Lei nº 1.809, de 3 de janeiro de 1958, à viúva do ex-Capita o Joao Oliveira Sales, Sra. Joaquina Freire Sales.
 
-**Art. 28** - O aumento das obrigações financeiras determina- do pela presente Lei será levado a débito da verba própria no or gamento em vigor.
+**Art. 28** - O aumento das obrigações financeiras determinado pela presente Lei será levado a débito da verba própria no or gamento em vigor.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa , 8 de Novembro de 1967ª 72° da Proclamaçao. da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa , 8 de Novembro de 1967ª 72° da Proclamaçao. da República.
 
 AHI

@@ -18,7 +18,7 @@ baixado_em: 2026-11-21
 
 CARTA-CIRCULAR N° 431 Às Instituições Financeiras do Sistema Nacional de Crédito Rural Com referência à alínea “d” do item 1 da Carta-Circular n° 406, de 06.02.80, comunicamos que:
 
-a) fica dispensada a obrigatoriedade do plantio de feijão pelo tomador de financia- mento de custeio de cana-de-açúcar;
+a) fica dispensada a obrigatoriedade do plantio de feijão pelo tomador de financiamento de custeio de cana-de-açúcar;
 
 b) será admissível a concessão de crédito para formação ou renovação de lavouras de cana-de-açúcar ou de café, bem como para o custeio de café, a proponente que não houver efetuado o plantio de feijão das secas, nos limites exigidos (5%), desde que se comprometa a promovê-lo em dobro (l0%) no período das águas, mediante inserção de cláusula especial na cédula;
 

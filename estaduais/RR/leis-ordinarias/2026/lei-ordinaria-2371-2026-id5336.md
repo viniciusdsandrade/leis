@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 Estado de Roraima "Amazõnia: património dos brasileiros" LE[ Ne 2.371, DE ].9 DE ABRIL DE 2026.
 
-Altera o art. 19 da Lei ne 1.475, de 18 de maio de 2021, que di-spõe sobre o Plano de Cargos, Cerrei.ras e Remunerações (PCCR) dos servi.dores, profissi.onai.s e trabalhadores de saúde do Estado de Roraima e dá outras pr-evidências.
+Altera o art. 19 da Lei ne 1.475, de 18 de maio de 2021, que dispõe sobre o Plano de Cargos, Cerrei.ras e Remunerações (PCCR) dos servi.dores, profissi.onai.s e trabalhadores de saúde do Estado de Roraima e dá outras pr-evidências.
 
 O GOVERNADOR DO ESTADO DE RORAIMA Faço saber que a AssembleiaLegislati.va aprovou e eu sanciono a seguinte Lei
 

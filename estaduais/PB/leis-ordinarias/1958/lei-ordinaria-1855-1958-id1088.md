@@ -21,7 +21,7 @@ LEI N. 1 855, de 12 de Setembro de 1958 Autoriza a abertura de crédi to supleme
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci ono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a abrir créditos, até a importância de @ 25.000.000,00 (vinte e cinco mi- lhões de cruzeiros), suplementares às dotações constantes da Lei ne 1 780, de 30 de novembro de 1957, que orça a receita e fixa a despesa para o exercicio financeiro de 1958.
+**Art. 18** - Fica o Poder Executivo autorizado a abrir créditos, até a importância de @ 25.000.000,00 (vinte e cinco milhões de cruzeiros), suplementares às dotações constantes da Lei ne 1 780, de 30 de novembro de 1957, que orça a receita e fixa a despesa para o exercicio financeiro de 1958.
 
 **Art. 22** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 12 de setembro de 1958; 70g da Proclamação da República. Vedio - RDE F
 

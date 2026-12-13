@@ -283,7 +283,7 @@ I \
 
 **Art. 24.** É instituído no Estado de Roraima o uso do "Rifle Sanitário" para os casos em que o sacrificio de animais for imprescindível para a debelação e erradicação de doenças ou para evitar sua propagação e a disseminação de seus agentes causadores, nos termos do estabelecido em regulamento.
 
-**Art. 25.** É restrito o ingresso e o trânsito, no Território do Estado de Roraima, de animais, produtos e subprodutos de origem animal, e de materiais biológico, provenientes de outros Estados da Federação, que não estejam, pelo menos, no mesmo estágio sanitário alcançado pelo rebanho roraimense, no que concerne à erradicação da febre aftosa e das demais doenças infecto- contagiosas e infecciosas.
+**Art. 25.** É restrito o ingresso e o trânsito, no Território do Estado de Roraima, de animais, produtos e subprodutos de origem animal, e de materiais biológico, provenientes de outros Estados da Federação, que não estejam, pelo menos, no mesmo estágio sanitário alcançado pelo rebanho roraimense, no que concerne à erradicação da febre aftosa e das demais doenças infecto-contagiosas e infecciosas.
 
 **Art. 26.** O controle e o combate aos endo e ectoparasitas e a outros agentescausadores das doenças que acometem os animais domésticos e selvagens, com a utilização de substancias proibidas ou nocivas à saúde humana, especificadas em regulamento, implicarão, obrigatoriamente, no sacrifício dos animais contaminados e os seus proprietários, sem prejuízos das sanções civis e penais cabíveis, não terão direito a indenizações de quaisquer espécies.
 

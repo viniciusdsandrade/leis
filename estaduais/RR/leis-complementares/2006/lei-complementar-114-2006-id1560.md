@@ -63,9 +63,9 @@ Art. 1" A Bolsa de Estudos é uma prestação pecuniária concedida pelo Governo
 
 **Art. 2°** A Bolsa de Estudo será destinada aos estudantes de baixa renda, cuja família resida no Estado de Roraima, regularmente matriculados em curso de graduação e pós-graduação, ofertados de forma presencial, semi-presencial ou à distância, por instituições de ensino superior privadas, no âmbito do Estado de Roraima. (NR)
 
-**Art. 6°** O candidato regularmente matriculado em mais de um curso superior de graduação e pós- graduação, ofertados de forma presencial, semi-presencial ou à distância, por instituição de ensino superior devidamente credenciada, concorrerá à concessão de Bolsa de Estudo por apenas um deles.(NR)
+**Art. 6°** O candidato regularmente matriculado em mais de um curso superior de graduação e pós-graduação, ofertados de forma presencial, semi-presencial ou à distância, por instituição de ensino superior devidamente credenciada, concorrerá à concessão de Bolsa de Estudo por apenas um deles.(NR)
 
-**Art. 15.** Será concedida Bolsa de Estudo aos candidatos matriculados em cursos de graduação e pós- graduação ofertados de forma presencial, semi-presencial ou à distância. (NR)"
+**Art. 15.** Será concedida Bolsa de Estudo aos candidatos matriculados em cursos de graduação e pós-graduação ofertados de forma presencial, semi-presencial ou à distância. (NR)"
 
 **Art. 3** ° Esta Lei entra em vigor na data de sua publicação.
 
@@ -115,7 +115,7 @@ Art.r O Programa Bolsa de Estudo, instituído pela Lei Complementar n" 86, de T 
 
 Art. 2" Em razão da inclusão do ensino semi-presencial e a distância a redação dos artigos 1°, 2®, 6° e 15 da Lei Complementar n® 86, de 1® de agosto de 2005, passa a vigorar da seguinte forma;
 
-"Art. I' A Bolsa de Estudos é uma prestação pecuniária concedida pelo Governo do Estado para compartilhamento nos encargos referentes à Jreqüência em curso de ensino superior de ff-aduação ou pós-graduação, ofertados deforma presencial, semi- presencial ou a distância, visando contribuir para custear, entre outras, as despesas com mensalidades escolares, alojamento, alimentação, transporte e material escolar. (NR)
+"Art. I' A Bolsa de Estudos é uma prestação pecuniária concedida pelo Governo do Estado para compartilhamento nos encargos referentes à Jreqüência em curso de ensino superior de ff-aduação ou pós-graduação, ofertados deforma presencial, semipresencial ou a distância, visando contribuir para custear, entre outras, as despesas com mensalidades escolares, alojamento, alimentação, transporte e material escolar. (NR)
 
 Art. 2" A Bolsa de Estudo será destinada aos estudantes de baixa renda, cuja famüia resida no Estado de Roraima, regularmente matriculados em curso de graduação e pós-graduação, ofertados de forma presencial, semi-presencial ou a distância, por instituições de ensino superior privadas, no âmbito do Estado de Roraima. (NR)
 

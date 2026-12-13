@@ -51,7 +51,7 @@ baixado_em: 2026-10-13
 
 **§ 1º** Na percepção da gratificação prevista no inciso VIII deste artigo, a apresentação do título da alínea “b” exclui o da alínea “a” e a apresentação do título da alínea “c” exclui os das alíneas “a” e “b”.
 
-**§ 2º** O defensor público no exercício do cargo de defensor público- geral terá remuneração igual ao de secretário de Estado, podendo fazer opção pela remuneração de seu cargo efetivo.
+**§ 2º** O defensor público no exercício do cargo de defensor público-geral terá remuneração igual ao de secretário de Estado, podendo fazer opção pela remuneração de seu cargo efetivo.
 
 **§ 3º** O defensor público no exercício do cargo de subdefensor público-geral ou no de corregedor terá remuneração igual ao de secretário Adjunto de Estado, podendo fazer opção pela remuneração de seu cargo efetivo.
 

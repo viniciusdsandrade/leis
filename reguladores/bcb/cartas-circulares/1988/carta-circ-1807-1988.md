@@ -476,7 +476,7 @@ P = valor creditado;
 
 X = 0,45 (quarenta e cinco centésimos) ou 0,55 (cinqüenta e cinco centésimos), em conformidade com o disposto inciso II, alínea “f” do item 12;
 
-SD1, SD2, SD3, SD4, SD5, SD6 = saldo deve-dor ao final, respectivamente, do 1o., 2o., 3o., 4o., 5o. e 6o. mês;
+SD1, SD2, SD3, SD4, SD5, SD6 = saldo devedor ao final, respectivamente, do 1o., 2o., 3o., 4o., 5o. e 6o. mês;
 
 Fcm = FLBC, para as operações contratadas com data anterior ao dia 01.10.87,ou
 

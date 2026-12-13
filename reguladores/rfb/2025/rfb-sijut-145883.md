@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145883
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145883/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145883"
-sha256_texto: "7f89cecd698fe1db7d67f9a00122b4208990604f0a45cd03cb7b8cc2be03da6a"
+sha256_texto: "24af9fa5bf840bb8a66887ac2ed00a9e0a3240121897c1c32c5c8c8768c94504"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 153, de 21 de agosto de 2025
@@ -39,7 +39,7 @@ CNPJ/CPF
 
 Assunto: Simples Nacional CORRETAGEM. RECEITA BRUTA. O preço pelo serviço de corretagem de seguros de saúde e/ou planos de saúde é o valor da comissão paga. Por decorrer de operação própria, estão incluídos na base de cálculo do
 
-Simples Nacional todos os valores recebidos a título de comissão pagos por operadora de saúde à empresa corretora por serviços prestados em seu próprio nome. Ainda que a empresa corretora utilize-se de corretor autônomo para auxiliá- la, a receita bruta da empresa corretora será todo o valor da comissão paga em seu nome, sem possibilidade de ser deduzido o valor repassado ao corretor autônomo. No entanto, estão excluídos da base de cálculo do Simples Nacional os valores recebidos por empresa corretora para mero repasse a corretores parceiros, caso o negócio jurídico, previsto em contrato com todas as partes, contemple tanto a empresa corretora como o corretor autônomo como destinatários de direitos próprios, caracterizando uma atuação em conjunto, de fato e de direito. Dispositivos Legais: Lei Complementar nº 123, de 2006, art. 3º, § 1º.
+Simples Nacional todos os valores recebidos a título de comissão pagos por operadora de saúde à empresa corretora por serviços prestados em seu próprio nome. Ainda que a empresa corretora utilize-se de corretor autônomo para auxiliá-la, a receita bruta da empresa corretora será todo o valor da comissão paga em seu nome, sem possibilidade de ser deduzido o valor repassado ao corretor autônomo. No entanto, estão excluídos da base de cálculo do Simples Nacional os valores recebidos por empresa corretora para mero repasse a corretores parceiros, caso o negócio jurídico, previsto em contrato com todas as partes, contemple tanto a empresa corretora como o corretor autônomo como destinatários de direitos próprios, caracterizando uma atuação em conjunto, de fato e de direito. Dispositivos Legais: Lei Complementar nº 123, de 2006, art. 3º, § 1º.
 
 RELATÓRIO
 

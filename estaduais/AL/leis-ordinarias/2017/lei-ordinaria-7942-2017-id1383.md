@@ -27,7 +27,7 @@ Art. 1º- O subsídio do Deputado Estadual fica fixado em R$ 25.322,25 (vinte e 
 
 § 1º- Ao Deputado Estadual, no mês de dezembro, será devido 1 (um) 13º (décimo terceiro) subsídio em valor idêntico ao subsídio mensal.
 
-§ 2º- No subsídio do Deputado Estadual é vedada a inclusão de qualquer gratificação, adicional, abono, prêmio, verba de representação, ajuda de custo, auxílio- moradia ou outra qualquer espécie remuneratória, na forma do artigo 39, § 4º da Constituição Federal.
+§ 2º- No subsídio do Deputado Estadual é vedada a inclusão de qualquer gratificação, adicional, abono, prêmio, verba de representação, ajuda de custo, auxílio-moradia ou outra qualquer espécie remuneratória, na forma do artigo 39, § 4º da Constituição Federal.
 
 Art. 2º- O “caput” e o § 1º do art. 2º da Lei nº 7.348, de 08 de maio de 2012, passam a ter a seguinte redação:
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATI João Pessoa, Pl IFI N° 1.809, DE 3 DE JANEIRO DE 1958, Concede pensão a d. Jos quina Freire de Sales.
 
-O Presidente da Assenbléia faz saber que o Poder Legis- lativo do Estado decreta e pronulga a seguinte Lei:
+O Presidente da Assenbléia faz saber que o Poder Legislativo do Estado decreta e pronulga a seguinte Lei:
 
 **Art. 18** - Fica conccûida a d. Joaquina Freire de Sales, viúva do ex-Capitão da Polícia lillitar do Estado, João de Oliveir a Sales, a pensão de (; 800,00 (oitocentos cruzeiros) nonsais.
 

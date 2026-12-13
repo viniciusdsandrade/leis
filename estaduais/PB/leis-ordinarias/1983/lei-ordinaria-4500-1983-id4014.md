@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 45:00 , de 01 de de 1983. setembro Dispõe sobre terras públicas e particulares, disciplina sua ocupa- ção e dã outras providências.
+LEI N.° 45:00 , de 01 de de 1983. setembro Dispõe sobre terras públicas e particulares, disciplina sua ocupação e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: CAPITULO I DAS DISPOSIÇOES PRELIMINARES
 
 **Art. 10** - Esta Lei regula as terras públicas e parti culares, disciplina sua ocupação e dã outras providências.
 
-**Art. 20** - A Fundação de Colonização e Desenvolvimen- to Agrario do Estado da Parałba - FUNDAP, órgão estadual criado pela
+**Art. 20** - A Fundação de Colonização e Desenvolvimento Agrario do Estado da Parałba - FUNDAP, órgão estadual criado pela
 
 Lei no 4.311 de 30 de novembro de 1981, fica investida dos poderes ' de representação do Estado, para fins de execução da política agrã- ria. CAPITULO II DAS TERRAS POBLICAS E DAS RESERVADAS
 
@@ -37,7 +37,7 @@ LEI NO 4500 1983. DE 01 DE setembro DE
 
 a) transferidas de conformidade com o art. 64 da Constituição Federal de 24 de fevereiro de 1981;
 
-b) incorporadas através de desapropriação, permu- ta compra, doação, ou por qualquer outra aquisição legal;
+b) incorporadas através de desapropriação, permuta compra, doação, ou por qualquer outra aquisição legal;
 
 c) que sob o domínio particular encontrarem-se a- bandonadas pelos seus proprietários e as que forem arrecadadas ' como herança jacente.
 
@@ -51,7 +51,7 @@ b) ã preservação da flora e fauna nativa;
 
 c) à construção de estradas de rodagem, ferrovias, portos, campos de pouso, aeroportos e barragens;
 
-d) a fundação ou incremento de povoação; e] ao estabelecimento de núcleos coloniais; f] ã implantação de distritos industriais ou agro- industriais;
+d) a fundação ou incremento de povoação; e] ao estabelecimento de núcleos coloniais; f] ã implantação de distritos industriais ou agro-industriais;
 
 g) a exploração de minas;
 
@@ -67,19 +67,19 @@ LEI No 4500 setembro DE 1983. DE interessado que mencionara a localização, dim
 
 a) adquiridas legalmente;
 
-b) assim declaradas por sentença judicial transi- tado em julgado. Parágrafo Unico - O Estado reconhecera o dominio de quem comprove cadeia sucessõria interrupta por 15 (quinze) a- nos, devidamente registrada no Cartório de Registro Imobiliário competente.
+b) assim declaradas por sentença judicial transitado em julgado. Parágrafo Unico - O Estado reconhecera o dominio de quem comprove cadeia sucessõria interrupta por 15 (quinze) anos, devidamente registrada no Cartório de Registro Imobiliário competente.
 
 **Art. 60** - Quando um imóvel de dominio particular não estiver devidamente meterializado no solo, ou quando a demar cação apresentar irregularidades, deverá o seu titular requerer ã FUNDAP a correção topografica que serã executada as suas expen sas, por profissional ou firma credenciada, obedecendo as normas e critérios instituidos pelo orgão.
 
-**§ 10** - Ocorrendo uma das hipoteses previstas neste artigo, o interessado deverã promover a respectiva retifi- cação cartorial nos termos da legislação pertinente.
+**§ 10** - Ocorrendo uma das hipoteses previstas neste artigo, o interessado deverã promover a respectiva retificação cartorial nos termos da legislação pertinente.
 
 F1.04.
 
 LEI NỌ 4500 DE 01 DE setembro DE 1983
 
-**§ 20** - A critério da FUNDAP, observada a convenien cia administrativa, ou a capacidade econômica do titular do domi- nio, poderã a correção topográfica ser feita por iniciativa do or gão que fixarã critérios para a cobertura das despesas com a medi ção.
+**§ 20** - A critério da FUNDAP, observada a convenien cia administrativa, ou a capacidade econômica do titular do dominio, poderã a correção topográfica ser feita por iniciativa do or gão que fixarã critérios para a cobertura das despesas com a medi ção.
 
-**§ 30** - Após à aprovação dos trabalhos topográficos, uma vez promovida a retificação de que trata o § 19, a FUNDAP ex- pedira Termo de Reconhecimento ao requerente.
+**§ 30** - Após à aprovação dos trabalhos topográficos, uma vez promovida a retificação de que trata o § 19, a FUNDAP expedira Termo de Reconhecimento ao requerente.
 
 **Art. 70** - Sempre que solicitado, todo proprietario de terras e obrigado a exibir o título respectivo ao Estado, para fins de exame sobre a sua regularidade e legitimidade. CAPITULO IV DAS TERRAS DEVOLUTAS
 
@@ -117,7 +117,7 @@ LEI NỌ 4500 DE 01 DE setembro DE 1983 que julgar necessário, a celebração d
 
 ##### Seção III - Da Arrecadação Sumária
 
-**Art. 14** - Sempre que se apurar a inexistência de domînio particular sobre ăreas rurais, o Estado as arrecadara me diante ato do Presidente da FUNDAP, do qual constarão a situação do imovel, suas características, confrontações e eventual denomi- nação.
+**Art. 14** - Sempre que se apurar a inexistência de domînio particular sobre ăreas rurais, o Estado as arrecadara me diante ato do Presidente da FUNDAP, do qual constarão a situação do imovel, suas características, confrontações e eventual denominação.
 
 § 1Q - 0 processo de arrecadação será instruído com certidões que comprovem a inexistência de domínio privado, ex pedidas pelo Cartório do Registro de Imóveis competente, pelo Ser viço de Patrimônio da União, pelo órgão estadual específico e pe TO INCRA.
 
@@ -181,11 +181,11 @@ LEI NO 4500 DE O1 DE setembro DE • 1983 Parágrafo Unico - A aquisição de te
 
 **Art. 24** - Salvo nos casos de doação, independem de autorização legislativa as alienações dispostas na presente Lei.
 
-**Art. 25** - 0 valor da terra nua serã fixado por de- creto do Poder Executivo, atualizado anualmente.
+**Art. 25** - 0 valor da terra nua serã fixado por decreto do Poder Executivo, atualizado anualmente.
 
 **Art. 26** - Compete a FUNDAP promover a colonização oficial em terras publicas do Estado. Paragrafo Dnico - A FUNDAP estabelecerã critérios normativos visando a efetivação deste artigo.
 
-**Art. 27** - Fica a FUNDAP investida de poderes de revisão dos atos do Presidente das Comissões Especiais de Discri minação de Terras Devolutas do Estado, quando praticados em de- sacordo com a legislação vigente.
+**Art. 27** - Fica a FUNDAP investida de poderes de revisão dos atos do Presidente das Comissões Especiais de Discri minação de Terras Devolutas do Estado, quando praticados em desacordo com a legislação vigente.
 
 **Art. 28** - Compete a FUNDAP, de conformidade com esta Leï, regularizar os imóveis caracterizados como rurais situ ados em areas urbanas de patrimonio municipal.
 

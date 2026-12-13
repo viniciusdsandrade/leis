@@ -1297,7 +1297,7 @@ III - concedam autorização formal para ressarcimento dos valores reembolsados 
 
 **Art. 34.** As gratificações e representações de cargos e funções devidas aos membros do Tribunal de Contas e Ministério Público de Contas do Estado poderão ser substituídas por folgas compensatórias, nos termos e condições previstos em ato próprio.
 
-**Art. 35.** O Presidente do Tribunal de Contas poderá constituir comitês, comissões e grupos técnicos especiais de trabalho, e, ouvido o Conselho Superior de Administração, relatorias temáticas e mesas técnicas, cujas presidências, coordenações ou supervisões ficarão a cargo de Conselheiros, aplicando- se, para todos os efeitos, as disposições do art. 34, em especial a forma de composição, compensação indenizatória, atribuições e competências que serão previstas em ato próprio.
+**Art. 35.** O Presidente do Tribunal de Contas poderá constituir comitês, comissões e grupos técnicos especiais de trabalho, e, ouvido o Conselho Superior de Administração, relatorias temáticas e mesas técnicas, cujas presidências, coordenações ou supervisões ficarão a cargo de Conselheiros, aplicando-se, para todos os efeitos, as disposições do art. 34, em especial a forma de composição, compensação indenizatória, atribuições e competências que serão previstas em ato próprio.
 
 **§ 1°** As relatorias temáticas visam fortalecer a articulação e a colaboração com a gestão pública, com o objetivo de aperfeiçoar as políticas públicas priorizadas pela instituição, cujos temas a serem priorizados, as competências, as atribuições e as regras de escolha do relator serão disciplinadas em ato próprio do Tribunal de Contas.
 

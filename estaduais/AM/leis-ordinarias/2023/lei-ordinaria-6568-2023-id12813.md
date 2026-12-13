@@ -25,7 +25,7 @@ DECRETA:
 
 **Art. 1º** O inciso II do art. 4º da Lei Promulgada nº 241, de 31 de março de 2015, passa a vigorar com a seguinte redação: “Art. 4º....................................................................................................................
 
-II – deficiência física: alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando o comprometimento da função física, apresentando- se sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, ostomia, amputação ou ausência de membro, paralisia cerebral, nanismo, membros com deformidade ou incapacidade físico motora congênita, adquirida, ou ainda incapacidade motora decorrente de fibromialgia, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções;” (NR)
+II – deficiência física: alteração completa ou parcial de um ou mais segmentos do corpo humano, acarretando o comprometimento da função física, apresentando-se sob a forma de paraplegia, paraparesia, monoplegia, monoparesia, tetraplegia, tetraparesia, triplegia, triparesia, hemiplegia, hemiparesia, ostomia, amputação ou ausência de membro, paralisia cerebral, nanismo, membros com deformidade ou incapacidade físico motora congênita, adquirida, ou ainda incapacidade motora decorrente de fibromialgia, exceto as deformidades estéticas e as que não produzam dificuldades para o desempenho de funções;” (NR)
 
 **Art. 2º** A Lei Promulgada nº 241, de 31 de março de 2015, passa a vigorar acrescida do
 

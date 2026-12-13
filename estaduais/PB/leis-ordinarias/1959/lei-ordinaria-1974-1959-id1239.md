@@ -21,7 +21,7 @@ LEI N. 1.974 de 30 de Janeiro de 1959 Autoriza a concessao de uma pensão a viú
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Governo do Estado autorizado a conceder una pensão mensal de 0 3.000,00 (três mil cruzeiros) a dª Miriam Cam- pos Leal, viúva do ex-servidor público Dr. Aquiles Leal, e de ......ae A 2.000,00 (dois mil cruzeiros), aos seus filhos Maria e Aquiles, quanto subsistir a menoridade deste.
+**Art. 1º** - Fica o Governo do Estado autorizado a conceder una pensão mensal de 0 3.000,00 (três mil cruzeiros) a dª Miriam Campos Leal, viúva do ex-servidor público Dr. Aquiles Leal, e de ......ae A 2.000,00 (dois mil cruzeiros), aos seus filhos Maria e Aquiles, quanto subsistir a menoridade deste.
 
 **Parágrafo único** - As beneficiárias, de Miriam Campos e sua filha Maria, somente perderão o direito à pensão prevista neste artigo, se vierem a contrair núpcias.
 

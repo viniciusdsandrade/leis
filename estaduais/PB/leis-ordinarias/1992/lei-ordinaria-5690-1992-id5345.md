@@ -23,7 +23,7 @@ O GOVERNADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 **Art. 10** - Fica denominada de Escola Estadual de 10 Grau "Joaquim Viriato de Sousa", à atual Escola Estadual de 10 Grau do sítio Cardoso dos Viriatos, no município de Itaporanga(PB )
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 
 DECRETOLEGISLATIVON.028/2025
 
-Concede a Comenda História Viva de Roraima às pessoas que in-dica e dá outras providências.
+Concede a Comenda História Viva de Roraima às pessoas que indica e dá outras providências.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMIA faz saberqueo Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo c} seguinte decreto legislativo: Art. I' Fica concedida a Comenda História Viva de Roraima, instituída pelo Decreto Legislativo n. 009, de 23 de novembro de 1999, às pessoasabaixo relacionadas, que atuaram ou atuam na imprensa roraimense, como forma de reconhecimento pela role unte contribuição dessespro6lssionais para a sociedade e o estado de Roraima:
 

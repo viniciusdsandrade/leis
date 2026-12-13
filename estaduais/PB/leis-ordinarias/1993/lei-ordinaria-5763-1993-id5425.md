@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.763 , de 12 de julho de 19 93
 
-Reconhece de Utilidade Pública a As- sistência Social Santa Terezinha - ASSTA, com sede e foro na cidade de Campina Grande, e dá outras providên- cias.
+Reconhece de Utilidade Pública a Assistência Social Santa Terezinha - ASSTA, com sede e foro na cidade de Campina Grande, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte LC'i:
 
-Art. lO - Fica reconhecida de utilidade pública a Assistência Social Santa Terezinha - ASSTA, com sede e foro na ci- dade de Campina Grande - Paraíba.
+Art. lO - Fica reconhecida de utilidade pública a Assistência Social Santa Terezinha - ASSTA, com sede e foro na cidade de Campina Grande - Paraíba.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

@@ -21,8 +21,8 @@ LEI N.º 4.308 , de 18 de novembro de 19 81 Reconhece de Utilidade Pú blica a E
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica reconhecida de Utilidade Pública a EQUI pe FAMILIAR DE OLIVEDOS, em funcionamento na cidade de Olivedos, Parai- ba, e com foro Jurídico nas cidades de João Pessoa e Soledade.
+**Art. 1°** - Fica reconhecida de Utilidade Pública a EQUI pe FAMILIAR DE OLIVEDOS, em funcionamento na cidade de Olivedos, Paraiba, e com foro Jurídico nas cidades de João Pessoa e Soledade.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de novembro de 1981; 93º da Proclamação da República. Tan ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 18 de novembro de 1981; 93º da Proclamação da República. Tan ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 251 /// 19 8L

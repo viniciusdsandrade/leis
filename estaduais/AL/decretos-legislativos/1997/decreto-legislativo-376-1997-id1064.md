@@ -21,4 +21,4 @@ DECRETO LEGISLATIVO N: 376 de 17 de julho de 1997. AUTORIZA LICENÇA DO GOVERNAD
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo: Art. lº - Fica o Governador do Estado de Alagoas, Divaldo Su- fuagy, licenciado pelo período de seis (06) meses, em decorrência do seu pedido de licença.
 
-**Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGO- AS, em Maceó, 17 de julho de 1997. \_ PRESIDENTE \_ 1º VICE-PRESIDENTE mala 29 VICE-PRESIDENTE 39 VICE-PRESIDENTE \_ 1º SECRETÁRIO \_ 2º SECRETARIO DeCe \_ 3º SECRETARIO Buifa Taleda \_ 4° SECRETARIO
+**Art. 2º** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceó, 17 de julho de 1997. \_ PRESIDENTE \_ 1º VICE-PRESIDENTE mala 29 VICE-PRESIDENTE 39 VICE-PRESIDENTE \_ 1º SECRETÁRIO \_ 2º SECRETARIO DeCe \_ 3º SECRETARIO Buifa Taleda \_ 4° SECRETARIO

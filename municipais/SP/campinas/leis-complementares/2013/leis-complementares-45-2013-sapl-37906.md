@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37906"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37906/37906_texto_integral.pdf"
 sha256_fonte: "a7a977ee892cbd7a3d3a0992f1e7ecbffab574fd7978d8f55778682bcd9dfc47"
-sha256_texto: "5c76e0f691cf5fab59202e8b0dee8d62eacb01970c1b57ae4866575385e77b6c"
+sha256_texto: "04df2b086ad9e74074c4bcd900d94c01a2bb51f089af7ec7f137d1b2edbf0783"
 baixado_em: "2026-10-21"
 ---
 
@@ -65,7 +65,7 @@ I - utilizar recursos provenientes do ônus das concessões das infra-estruturas
 
 II - explorar diretamente, ou através do concessionário, com exclusividade a publicidade nas infra-estruturas de mobilidade urbana previstas nesta Lei;
 
-III - explorar diretamente, ou através do concessionário, a locação de espaços ou equipamentos instalados de forma permanente ou temporária no interior das infra- estruturas de mobilidade urbana pertencentes ao sistema de transportes do Município sob sua gestão;
+III - explorar diretamente, ou através do concessionário, a locação de espaços ou equipamentos instalados de forma permanente ou temporária no interior das infra-estruturas de mobilidade urbana pertencentes ao sistema de transportes do Município sob sua gestão;
 
 IV - utilizar recursos oriundos de convênios, contrapartidas, doações, transferências do Município ou de outros entes da federação, e de organismos de financiamento privados ou públicos;
 

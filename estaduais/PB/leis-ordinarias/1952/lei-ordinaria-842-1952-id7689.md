@@ -21,9 +21,9 @@ baixado_em: 2026-10-13
 
 LEI Nº 842, de 29 de novembro de 1952. Autoriza o Govêrno do Estado a conceder pensao.
 
-**Art. 1º** - Em favor de Iara Azevêdo, filha do ex- sargento reformado da Polícia Militar do Estado, José Sabino de A- zevêdo, fica o Govêrno do Estado autorizado a conceder a pensão de Cr$ 400,00 (quatrocentos cruzeiros) mensais, que será entregue a D. Maria Senhorinha Azevêdo, enquanto o pátrio poder.
+**Art. 1º** - Em favor de Iara Azevêdo, filha do ex-sargento reformado da Polícia Militar do Estado, José Sabino de A- zevêdo, fica o Govêrno do Estado autorizado a conceder a pensão de Cr$ 400,00 (quatrocentos cruzeiros) mensais, que será entregue a D. Maria Senhorinha Azevêdo, enquanto o pátrio poder.
 
-**Art. 2º** - O Governador do Estado abrirá, no cor- rente exercicio, o crédito necessario ao cumprimento desta Lei.
+**Art. 2º** - O Governador do Estado abrirá, no corrente exercicio, o crédito necessario ao cumprimento desta Lei.
 
 **Art. 3º** - Revogam-se as disposições em contrário. Paço da Assembleia Legislativa do Estado da Para íba, 29 de novembro de 1952.
 

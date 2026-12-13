@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002815
 
-Divulga instrucoes relativas ao meca- nismo destinado ao acompanhamento de recursos captados no mercado externo para aplicacao nas finalidades previs- tas na Resolucao n. 2.483, de 26.03.98.
+Divulga instrucoes relativas ao mecanismo destinado ao acompanhamento de recursos captados no mercado externo para aplicacao nas finalidades previstas na Resolucao n. 2.483, de 26.03.98.
 
-Tendo em vista o disposto no art. 1. da Circular n. 2.822, de 03.06.98, comunicamos que as informacoes ali previstas de- vem ser prestadas por meio da transacao PESP565 do Sistema de Infor- macoes Banco Central (SISBACEN), observado que:
+Tendo em vista o disposto no art. 1. da Circular n. 2.822, de 03.06.98, comunicamos que as informacoes ali previstas devem ser prestadas por meio da transacao PESP565 do Sistema de Informacoes Banco Central (SISBACEN), observado que:
 
 I - a primeira informacao tera por base a posicao do dia 30.06.98;
 
@@ -30,9 +30,9 @@ III - caso a data-base coincida com dia nao util, deve ser informada a posicao d
 
 IV - na primeira informacao devem ser registrados, no Campo FLUXO DE RECURSOS, apenas os valores referentes ao periodo de 16.06 a 30.06.98;
 
-V - nao havendo mais saldo de captacao (externa e de- corrente de repasse), os subcampos do Campo ORIGEM DOS RECURSOS/SALDO devem ser preenchidos com "Zero", encerrando-se a prestacao de infor- macoes a partir dessa posicao;
+V - nao havendo mais saldo de captacao (externa e decorrente de repasse), os subcampos do Campo ORIGEM DOS RECURSOS/SALDO devem ser preenchidos com "Zero", encerrando-se a prestacao de informacoes a partir dessa posicao;
 
-VI - eventuais alteracoes ou correcoes dos dados, apos o prazo regulamentar, devem ser solicitadas ao Departamento de Cadas- tro e Informacoes (DECAD).
+VI - eventuais alteracoes ou correcoes dos dados, apos o prazo regulamentar, devem ser solicitadas ao Departamento de Cadastro e Informacoes (DECAD).
 
 Brasilia, 01 de setembro de 1998.
 

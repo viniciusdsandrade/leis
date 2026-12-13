@@ -19,7 +19,7 @@ LEI N. 20 Crêa na comarca de Campina Grande a 2Ạồạ Vara de Direito, e dá
 
 **Art. 1°** -- Fica creada na comarca de Campina Grande a 2ª Vara 1ª Vara. a denominar-se de Direito, passando a existente A primeira Vara será privativa de Orphãos, Menores, Art. segunda será privaliva Ausentes, Interdictos, Inventarios e Arrolamentos; a das Fazendas Estadual e Municipal. Fica creada na mesma Comarca a 2ª Promotoria Pu- Feitos dos Casamentos e Me Art. blica, denominando-se de 1ại a já existente,
 
-Art. 4." - Para as duas varas de Direito ficam creados três sup- plentes. Art. 5°.. Compele ao 1° Promotor Publico de Campina Gran di
+Art. 4." - Para as duas varas de Direito ficam creados três supplentes. Art. 5°.. Compele ao 1° Promotor Publico de Campina Gran di
 
 a) funcciona: nos processos crimes distribuidos à primelra vara e nos de privativa desta Ansentes as eduos de eranças Jacentes. competencaa el funcionar em quaesquer ostros pentessos e diligencia, em que, por lel, Residuos e Interdictos, seja exigida a intervenção cu procedimento do Ministerio Publico, e que não nas atribuições definidas nas alineas seguintes. estejam compreendidos
 

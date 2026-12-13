@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.canoinhas.sc.leg.br/norma/225"
 fonte_texto: "https://sapl.canoinhas.sc.leg.br/media/sapl/public/normajuridica/2000/225/225_texto_integral.pdf"
 sha256_fonte: "867a5204ebd98a8eaae8798658507797519f3890d2f81329908e0ad09a95b7bd"
-sha256_texto: "7f48e96fa70d66f9f124e03fbe5da2cfe460894cf5e0be960ce8d83a0ab4ca14"
+sha256_texto: "5c571cea226bc1c24bb5d0ddb79f464ab71a01438f1a96b4d47fcf16363e2d04"
 baixado_em: "2026-10-15"
 ---
 
@@ -411,7 +411,7 @@ V - para efeito de benefício previdenciário, no caso de afastamento, os valore
 
 ##### SEÇÃO I DA CÂMARA MUNICIPAL
 
-**Art. 21.** O Poder Legislativo é exercido pela Câmara Municipal, que compõe- se de Vereadores eleitos pelo sistema proporcional, como representantes do povo e com mandato de quatro anos.
+**Art. 21.** O Poder Legislativo é exercido pela Câmara Municipal, que compõe-se de Vereadores eleitos pelo sistema proporcional, como representantes do povo e com mandato de quatro anos.
 
 **§ 1º** Cada legislatura tem a duração igual ao mandato, correspondendo cada ano a uma sessão legislativa.
 
@@ -1219,7 +1219,7 @@ I - o serviço autônomo, criado por lei, com personalidade jurídica, patrimôn
 
 II - empresa pública - a entidade dotada de personalidade jurídica de direito privado, com patrimônio e capital exclusivo do Município, criada por lei, para exploração de atividades econômicas que o governo municipal seja levado a
 
-exercer, por força de contingência ou conveniência administrativa, podendo revestir- se de qualquer das formas admitidas em direito;
+exercer, por força de contingência ou conveniência administrativa, podendo revestir-se de qualquer das formas admitidas em direito;
 
 III - sociedade de economia mista - a entidade dotada de personalidade jurídica de direito privado, criada por lei, para exploração de atividades econômicas, sob a forma de sociedade anônima, cujas ações com direito a voto pertençam, em sua maioria, ao Município ou à entidade da administração indireta;
 
@@ -1577,7 +1577,7 @@ b) obrigação, lançamento, crédito, prescrição e decadência tributários;
 
 c) adequado tratamento tributário ao ato cooperativo praticado pelas sociedades cooperativas.
 
-**Art. 112.** O município dispensará às microempresas e empresas de pequeno porte, assim definidas em lei, tratamento jurídico diferenciado, visando a incentivá- las pela simplificação de suas obrigações administrativas e tributárias ou pela eliminação ou redução destas por meio de lei.
+**Art. 112.** O município dispensará às microempresas e empresas de pequeno porte, assim definidas em lei, tratamento jurídico diferenciado, visando a incentivá-las pela simplificação de suas obrigações administrativas e tributárias ou pela eliminação ou redução destas por meio de lei.
 
 #### CAPÍTULO III DA RECEITA E DA DESPESA
 
@@ -1853,7 +1853,7 @@ II - consulta médica aos educandos, através do SUS.
 
 **Art. 148.** O Município aplicará, anualmente, nunca menos de 25% (vinte e cinco por cento) da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento do ensino.
 
-**§ 1º** Do montante dos recursos de que trata o "caput" deste artigo, aplicar- se-á, no mínimo, 5% (cinco por cento) em escolas de nível superior do Município, desde que estritamente observado pelos educandários os procedimentos da legislação federal de licitações.
+**§ 1º** Do montante dos recursos de que trata o "caput" deste artigo, aplicar-se-á, no mínimo, 5% (cinco por cento) em escolas de nível superior do Município, desde que estritamente observado pelos educandários os procedimentos da legislação federal de licitações.
 
 **§ 2º** Do montante dos recursos constantes do parágrafo anterior, 20% (vinte por cento) será destinado exclusivamente para pagamento de bolsas de estudo para alunos carentes do Município, reconhecidos por comissão de julgamento da entidade.
 
@@ -1935,7 +1935,7 @@ IX - a administração e execução das ações e serviços de saúde e de promo
 
 X - a implantação do sistema de informação em saúde, no âmbito municipal, em conformidade com o estadual;
 
-XI - o acompanhamento, avaliação e divulgação dos indicadores de morbi- mortalidade no âmbito do Município;
+XI - o acompanhamento, avaliação e divulgação dos indicadores de morbimortalidade no âmbito do Município;
 
 XII - o planejamento e a execução das ações de vigilância sanitária e epidemiológica no âmbito do Município, em articulação com o nível estadual;
 

@@ -87,7 +87,7 @@ Lal Grdlnérla CASA CIVIL/DATL/LEGi$LÂTlyO ] ] Q$] 887 $EI 23101 .008334/2923.9
 
 V - um membro titular e um membro suplente representando o eixo judeus;
 
-VI - um membro titular e um membro suplente representandoo eixo minorias étnico- raciais;
+VI - um membro titular e um membro suplente representandoo eixo minorias étnico-raciais;
 
 Vll - um membro titular e um membro suplente representando o eixo imigração;
 
@@ -135,7 +135,7 @@ $ 8Q A função de conselheiro será consideradade caráter público relevante e
 
 Art. 6e A estrutura, organização e funcionamento do Conselho Estadual de Promoção da Igualdade Racial serão disciplinados em regimento interno, a ser elaboradoe aprovado por ato próprio, no prazo de 90 (noventa) dias após a posse de seus membros eleitos e indicados para a primeira gestão.
 
-Art. 7e O Conselho Estadual de Promoção da Igualdade Racial reunir- se-á ordinariamente a cada bimestre e, extraordinariamente, por convocação de seu presidente ou a requerimento da maioria absoluta de seus membros.
+Art. 7e O Conselho Estadual de Promoção da Igualdade Racial reunir-se-á ordinariamente a cada bimestre e, extraordinariamente, por convocação de seu presidente ou a requerimento da maioria absoluta de seus membros.
 
 Art. 8Q As deliberações do Conselho Estadual de Promoção da Igualdade Racial serão tomadas por maioria simples, estando presente a maioria absoluta dos seus membros.
 

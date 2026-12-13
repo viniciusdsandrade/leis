@@ -19,7 +19,7 @@ ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 2.001, DE 16 DE MARÇO DE 1959. Eleva subvenções.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Ficam elevadas para $ 600.000,00 ( seiscentos mil cruzeiros), as subvenções anuais concedidas sos Hospitais Regionais de Cajazeiras, Patos, Guarabira e aos Hospi tala "DI. Sá Andrade", de Sapé e "São Vicente de Paulo", Princesa Isabel.
 

@@ -45,7 +45,7 @@ c) supervisão, controle e avaliação da eficácia da ação pública metropoli
 
 I – no estabelecimento de políticas e diretrizes de desenvolvimento e de referenciais de desempenho dos serviços;
 
-II – na ordenação territorial de atividades, compreendendo o planejamento físico- territorial, a estruturação urbana, o movimento de terras, o parcelamento, o uso e a ocupação do solo;
+II – na ordenação territorial de atividades, compreendendo o planejamento físico-territorial, a estruturação urbana, o movimento de terras, o parcelamento, o uso e a ocupação do solo;
 
 III – no desenvolvimento econômico e social, com ênfase na produção e na geração de emprego e distribuição de renda;
 
@@ -69,7 +69,7 @@ XII – na saúde e na nutrição; e
 
 XIII – na segurança pública.
 
-**Art. 4º** Declarado o interesse comum de dois ou mais Municípios integrantes da Região Metropolitana de Palmeira dos Índios – RMPI, a execução das funções públicas dar- se-á de forma compartilhada pelos respectivos Municípios e com interveniência/cooperação do Estado.
+**Art. 4º** Declarado o interesse comum de dois ou mais Municípios integrantes da Região Metropolitana de Palmeira dos Índios – RMPI, a execução das funções públicas dar-se-á de forma compartilhada pelos respectivos Municípios e com interveniência/cooperação do Estado.
 
 **Art. 5º** Fica criado o Conselho de Desenvolvimento e Integração da Região Metropolitana de Palmeira dos Índios – CRMPI para adequação administrativa dos interesses metropolitanos e do apoio aos agentes responsáveis pela execução das funções públicas de interesse comum, que será regulado mediante decreto do Chefe do Poder Executivo, competindo-lhe:
 

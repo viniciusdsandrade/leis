@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 IsbitC GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-LEI N° 1359, DE 14 DE JULHO DE 2004. Autoriza o Poder Executivo a abrir crédito suple- mentar e criar elemento de despesa no exercício de 2004, em favor da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON, da Secretaria de Estado da Agricultura, Produção e do Desenvolvimento Econômico e Soci- al - SEAPES e de Recursos sob a Supervisão da SEPLAD, até o montante de R$ 2.243.000,00 (dois milhões, duzentos e quarenta e três mil reais).
+LEI N° 1359, DE 14 DE JULHO DE 2004. Autoriza o Poder Executivo a abrir crédito suplementar e criar elemento de despesa no exercício de 2004, em favor da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON, da Secretaria de Estado da Agricultura, Produção e do Desenvolvimento Econômico e Social - SEAPES e de Recursos sob a Supervisão da SEPLAD, até o montante de R$ 2.243.000,00 (dois milhões, duzentos e quarenta e três mil reais).
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito suplementar e criar elemento de despesa para o atendimento de despesas correntes no presente exercício, até o montante de R$ 953.000,00 (nove- centos e cinqüenta e três mil reais), em favor da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON.
+**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito suplementar e criar elemento de despesa para o atendimento de despesas correntes no presente exercício, até o montante de R$ 953.000,00 (novecentos e cinqüenta e três mil reais), em favor da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON.
 
 **Art. 2°.** Os recursos necessários à cobertura do crédito autorizado no artigo anterior decorrerão de anulação parcial das dotações orçamentárias e de superávit financeiro, indicados nos Anexos I e Il desta Lei, nos montantes especificados.
 
-**Art. 3º.** Fica o Poder Executivo autorizado a abrir crédito suplementar no valor de R$ 800.000,00 (oitocentos mil reais), em favor da Secretaria de Estado da Agricultura, Produção e Desenvolvimento Econômico e Social - SEAPES e Recursos Sob a Supervisão da SEPLAD, para o atendimento das despe- sas abaixo discriminadas: R$ 1,00 VALOR A ELEMENTO UNIDADE ORÇAMENTÁRIA FT P/A DE DESPESA
+**Art. 3º.** Fica o Poder Executivo autorizado a abrir crédito suplementar no valor de R$ 800.000,00 (oitocentos mil reais), em favor da Secretaria de Estado da Agricultura, Produção e Desenvolvimento Econômico e Social - SEAPES e Recursos Sob a Supervisão da SEPLAD, para o atendimento das despesas abaixo discriminadas: R$ 1,00 VALOR A ELEMENTO UNIDADE ORÇAMENTÁRIA FT P/A DE DESPESA
 
 Secretaria de Estado da Agricultura, 744.000,00 Produção e Desenvolvimento Econô- 44.90.52.00
 
@@ -35,7 +35,7 @@ Secretaria de Estado da Agricultura, 744.000,00 Produção e Desenvolvimento Eco
 
 800.000,00
 
-**§ 1º.** Para a cobertura do crédito autorizado neste artigo, fica o Poder Executivo autorizado a pro- cessar a anulação parcial de dotações orçamentárias de emendas parlamentares ao Orçamento Geral do Estado no corrente exercício, conforme discriminado a seguir:
+**§ 1º.** Para a cobertura do crédito autorizado neste artigo, fica o Poder Executivo autorizado a processar a anulação parcial de dotações orçamentárias de emendas parlamentares ao Orçamento Geral do Estado no corrente exercício, conforme discriminado a seguir:
 
 PUBLICADO NO DIARIO OFICIAL 1066 • DO DIA 16' JUL 2004 Publicado ..o Diário Oficial n° 150 do dia /8/11/04 010001702
 
@@ -95,15 +95,15 @@ Cultura e do Lazer 800.000,00
 
 **§ 2º.** Os créditos autorizados neste artigo em favor de Recursos sob a Supervisão da SEPLAD e da SEAPES serão utilizados, respectiva e exclusivamente, na realização de convênio com a Universidade Federal de Rondônia - Campus de Guajará-Mirim e na aquisição de tratores para mecanização agrícola.
 
-**Art. 4°.** Fica o Poder Executivo autorizado a abrir crédito suplementar no valor de R$ 490.000,00 (quatrocentos e noventa mil reais), em favor da SEAPES, para o atendimento da despesa abaixo discrimi- nada: R$ 1,00 VALOR A ELEMENTO UNIDADE ORÇAMENTARIA FT P/A DE DESPESA
+**Art. 4°.** Fica o Poder Executivo autorizado a abrir crédito suplementar no valor de R$ 490.000,00 (quatrocentos e noventa mil reais), em favor da SEAPES, para o atendimento da despesa abaixo discriminada: R$ 1,00 VALOR A ELEMENTO UNIDADE ORÇAMENTARIA FT P/A DE DESPESA
 
 Secretaria de Estado da Agricultura,
 
-490.000,00 44.90.52.00 2700 Produção e Desenvolvimento Econô- mico e Social 490.000,00
+490.000,00 44.90.52.00 2700 Produção e Desenvolvimento Econômico e Social 490.000,00
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-**§ 1°.** Para a cobertura do crédito autorizado neste artigo, fica o Poder Executivo autorizado a pro- cessar a anulação parcial de dotações orçamentárias de emendas parlamentares ao Orçamento Geral do Estado no corrente exercício, conforme discriminado a seguir: R$ 1,00 ELEMENTO VALOR A N° DA UNIDADE ORÇAMENTÁRIA FT - P/A
+**§ 1°.** Para a cobertura do crédito autorizado neste artigo, fica o Poder Executivo autorizado a processar a anulação parcial de dotações orçamentárias de emendas parlamentares ao Orçamento Geral do Estado no corrente exercício, conforme discriminado a seguir: R$ 1,00 ELEMENTO VALOR A N° DA UNIDADE ORÇAMENTÁRIA FT - P/A
 
 EMENDA
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/57503"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57503/lei_complementar_no_556_-_2025.pdf"
 sha256_fonte: "949f8a54079911a372bc7a1ee07cb87ac49f5b9128f5f13e64929eaf13322061"
-sha256_texto: "44bd0dd3ccbecec3929ece6bcf71541e35e5f4e1917c0e3555a509718cc7f31c"
+sha256_texto: "ec4afa1c7634974b2f561c4c96e37abd2ed33b5b0b672ae5aa0cc919fd1d1dd0"
 baixado_em: "2026-10-21"
 ---
 
@@ -155,7 +155,7 @@ II - quando for constatada informação incorreta ou inidônea na declaração a
 
 I - serão discriminados as multas e os tributos exigidos, de forma a permitir a respectiva e adequada identificação;
 
-II - o eventual cancelamento ou a suspensão da exigibilidade de algum deles não aproveita aos demais, cabendo ao sujeito passivo tributário a iniciativa de efetuar- lhes o pagamento.
+II - o eventual cancelamento ou a suspensão da exigibilidade de algum deles não aproveita aos demais, cabendo ao sujeito passivo tributário a iniciativa de efetuar-lhes o pagamento.
 
 #### CAPÍTULO IV DAS DISPOSIÇÕES FINAIS
 

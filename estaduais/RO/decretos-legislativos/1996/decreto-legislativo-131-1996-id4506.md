@@ -25,8 +25,8 @@ Concede o título de Cidadão do Estado de Rondônia ao Senhor Ministro Adib Dom
 
 A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, decreta:
 
-Faço saber que a Assembléia Legislativa decretou, nos termos da alínea "]" do inciso I do Art. 166 do Regimento Inte o, e eu, Marcos Donadon, Presidente, pro- mulgo o seguinte Decreto Legislativo:
+Faço saber que a Assembléia Legislativa decretou, nos termos da alínea "]" do inciso I do Art. 166 do Regimento Inte o, e eu, Marcos Donadon, Presidente, promulgo o seguinte Decreto Legislativo:
 
 **Art. 10** - Fica c n Rondônia ao Senhor Ministro Adib o
 
-tra em vigor na data de sua publi- cação.
+tra em vigor na data de sua publicação.

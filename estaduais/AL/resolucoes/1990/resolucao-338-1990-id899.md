@@ -17,11 +17,11 @@ baixado_em: 2026-10-15
 
 0.0. 30- 05 90
 
-ASSEMBLEIA LEGISLATIVA ESTADUAL PESOLUÇÃO N.° 338 de 29 de de 19 90. mato REAJUSTA O VALOR DOS VENCIMENTOS DOS CAFGOS E FUN ÇÕES DO QUADRO DE PESSOAL DA SECRETARIA DA ASSEM- BLÉIA LEGISLATIVA ESTADUAL E DA OUTRAS PROVIDÊN - CIAS.
+ASSEMBLEIA LEGISLATIVA ESTADUAL PESOLUÇÃO N.° 338 de 29 de de 19 90. mato REAJUSTA O VALOR DOS VENCIMENTOS DOS CAFGOS E FUN ÇÕES DO QUADRO DE PESSOAL DA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA ESTADUAL E DA OUTRAS PROVIDÊN - CIAS.
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Doder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 1º** - Os valores dos vencimentos dos cargos classificados nos Sím- bolos de I a XX e ALS do Quadro de Pessoal da Secretaria da Assembléia Legisla- tiva Estadual, serão o constante dos Anexos I e II desta Resolução a partir de 1º de maio de 1990, respectivamente.
+**Art. 1º** - Os valores dos vencimentos dos cargos classificados nos Símbolos de I a XX e ALS do Quadro de Pessoal da Secretaria da Assembléia Legislativa Estadual, serão o constante dos Anexos I e II desta Resolução a partir de 1º de maio de 1990, respectivamente.
 
 **Art. 2º** - Os valores dos vencimentos dos cargos de provimento em comis são e Funções Gratificadas serão os constantes do Anexo III desta Resolução.
 

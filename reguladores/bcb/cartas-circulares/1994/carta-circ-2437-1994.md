@@ -20,87 +20,87 @@ CARTA-CIRCULAR N. 002437
 
 Cria e elimina titulos e subtitulos no COSIF.
 
-Tendo em vista o disposto na Circular n. 2.406, de 10.02.94, e com fundamento no item 4 da Circular n. 1.540, de 06.10.89, comunicamos que ficam criados no Plano Contabil das Insti- tuicoes do Sistema Financeiro Nacional - COSIF:
+Tendo em vista o disposto na Circular n. 2.406, de 10.02.94, e com fundamento no item 4 da Circular n. 1.540, de 06.10.89, comunicamos que ficam criados no Plano Contabil das Instituicoes do Sistema Financeiro Nacional - COSIF:
 
 I - os seguintes subtitulos, com os atributos UBDIFACTSER-LMNHZ e codigos ESTBAN 172 e de publicacao 187:
 
-a) 1.8.8.40.10-4 Para Interposicao de Recursos Fis- cais, para registrar os depositos decorrentes de exigencias legais ou contratuais, realizados para interposicao de recursos em reparticoes ou juizos, relativos a impostos e contribuicoes;
+a) 1.8.8.40.10-4 Para Interposicao de Recursos Fiscais, para registrar os depositos decorrentes de exigencias legais ou contratuais, realizados para interposicao de recursos em reparticoes ou juizos, relativos a impostos e contribuicoes;
 
-b) 1.8.8.40.20-7 Para Interposicao de Recursos Traba- lhistas, para registrar os depositos decorrentes de exigencias legais ou contratuais, realizados para interposicao de recursos em reparti- coes ou juizos, relativos a causas trabalhistas;
+b) 1.8.8.40.20-7 Para Interposicao de Recursos Trabalhistas, para registrar os depositos decorrentes de exigencias legais ou contratuais, realizados para interposicao de recursos em reparti- coes ou juizos, relativos a causas trabalhistas;
 
-c) 1.8.8.40.90-8 Outros, para registrar outros deposi- tos decorrentes de exigencias legais ou contratuais, realizados para interposicao de recursos em reparticoes ou juizos, assim como os ne- cessarios para garantir a prestacao de servicos de qualquer natureza;
+c) 1.8.8.40.90-8 Outros, para registrar outros depositos decorrentes de exigencias legais ou contratuais, realizados para interposicao de recursos em reparticoes ou juizos, assim como os necessarios para garantir a prestacao de servicos de qualquer natureza;
 
 II - o subtitulo 1.8.9.95.10-7 Creditos por Avais e Fiancas Honrados, com os atributos UBDI-----E--LMN-Z e codigos EST- BAN 173 e de publicacao 188, para registrar as rendas a apropriar de creditos por avais e fiancas honrados em liquidacao;
 
 III - o subtitulo 1.8.9.95.20-0 Adiantamentos sobre Contratos de Cambio, com os atributos UB-I L---Z e codigos ESTBAN 173 e de publicacao 188, para registrar as rendas a apropriar de adiantamentos sobre contratos de cambio em liquidacao;
 
-IV - o subtitulo 1.8.9.95.90-1 Outros, com os atribu- tos UBDIFACTSER-LMNHZ e codigos ESTBAN 173 e de publicacao 188, para registrar as rendas a apropriar de outros creditos em liquidacao;
+IV - o subtitulo 1.8.9.95.90-1 Outros, com os atributos UBDIFACTSER-LMNHZ e codigos ESTBAN 173 e de publicacao 188, para registrar as rendas a apropriar de outros creditos em liquidacao;
 
 V - os seguintes subtitulos, com os atributos UB------SER-LM--Z e codigos ESTBAN 432 e de publicacao 414:
 
-a) 4.1.5.50.10-0 Para Interposicao de Recursos Fis- cais, para registrar os depositos sujeitos a custodia judicial ou a previa concordancia de juizes ou tribunais, relativos a impostos e contribuicoes;
+a) 4.1.5.50.10-0 Para Interposicao de Recursos Fiscais, para registrar os depositos sujeitos a custodia judicial ou a previa concordancia de juizes ou tribunais, relativos a impostos e contribuicoes;
 
-b) 4.1.5.50.90-4 Outros, para registrar outros deposi- tos sujeitos a custodia judicial ou a previa concordancia de juizes ou tribunais;
+b) 4.1.5.50.90-4 Outros, para registrar outros depositos sujeitos a custodia judicial ou a previa concordancia de juizes ou tribunais;
 
 VI - os seguintes subtitulos, com os atributos UBDIFACTSEROLMNHZ e codigos ESTBAN 500 e de publicacao 494:
 
-a) 4.9.4.20.10-8 Impostos e Contribuicoes sobre Ser- vicos de Terceiros, para registrar os impostos e contribuicoes inci- dentes sobre servicos prestados por terceiros retidos pela institui- cao ou entidade e ainda nao recolhidos;
+a) 4.9.4.20.10-8 Impostos e Contribuicoes sobre Servicos de Terceiros, para registrar os impostos e contribuicoes incidentes sobre servicos prestados por terceiros retidos pela institui- cao ou entidade e ainda nao recolhidos;
 
-b) 4.9.4.20.20-1 Impostos e Contribuicoes sobre Sala- rios, para registrar os impostos e contribuicoes incidentes sobre os salarios retidos pela instituicao ou entidade ou de sua responsabili- dade e ainda nao recolhidos;
+b) 4.9.4.20.20-1 Impostos e Contribuicoes sobre Salarios, para registrar os impostos e contribuicoes incidentes sobre os salarios retidos pela instituicao ou entidade ou de sua responsabilidade e ainda nao recolhidos;
 
-c) 4.9.4.20.90-2 Outros, para registrar outros impos- tos e contribuicoes devidos pela instituicao ou entidade e ainda nao recolhidos;
+c) 4.9.4.20.90-2 Outros, para registrar outros impostos e contribuicoes devidos pela instituicao ou entidade e ainda nao recolhidos;
 
 VII - os seguintes subtitulos, com os atributos UBDIFACTSER-LMNHZ e codigos ESTBAN 500 e de publicacao 494:
 
-a) 4.9.4.50.10-9 Impostos e Contribuicoes sobre Lu- cros, para registrar o provisionamento de perdas contingentes deriva- das de impostos e contribuicoes incidentes sobre o lucro da institui- cao ou entidade;
+a) 4.9.4.50.10-9 Impostos e Contribuicoes sobre Lucros, para registrar o provisionamento de perdas contingentes derivadas de impostos e contribuicoes incidentes sobre o lucro da institui- cao ou entidade;
 
-b) 4.9.4.50.20-2 Impostos e Contribuicoes sobre Sala- rios, para registrar o provisionamento de perdas contingentes deriva- das de impostos e contribuicoes incidentes sobre as despesas de sala- rio da instituicao ou entidade;
+b) 4.9.4.50.20-2 Impostos e Contribuicoes sobre Salarios, para registrar o provisionamento de perdas contingentes derivadas de impostos e contribuicoes incidentes sobre as despesas de salario da instituicao ou entidade;
 
-c) 4.9.4.50.90-3 Outros, para registrar o provisiona- mento de perdas contingentes derivadas de outros impostos e contri- buicoes;
+c) 4.9.4.50.90-3 Outros, para registrar o provisionamento de perdas contingentes derivadas de outros impostos e contribuicoes;
 
 VIII - os seguintes subtitulos, com os atributos UBDIFACTSEROLMNHZ e codigos ESTBAN 500 e de publicacao 503:
 
 a) 4.9.9.30.10-0 Despesas de Pessoal, para registrar o provisionamento de pagamentos a efetuar, relativos a despesas de salario e encargos sociais da instituicao ou entidade;
 
-b) 4.9.9.30.50-2 Outras Despesas Administrativas, para registrar o provisionamento de pagamentos a efetuar, relativos a ou- tras despesas administrativas da instituicao ou entidade;
+b) 4.9.9.30.50-2 Outras Despesas Administrativas, para registrar o provisionamento de pagamentos a efetuar, relativos a outras despesas administrativas da instituicao ou entidade;
 
 c) 4.9.9.30.90-4 Outros Pagamentos, para registrar o provisionamento de outros pagamentos a efetuar pela instituicao ou entidade;
 
 IX - os seguintes subtitulos, com os atributos UBDIFACTSER-LMNHZ e codigos ESTBAN 500 e de publicacao 503:
 
-a) 4.9.9.35.10-5 Passivos Trabalhistas, para regis- trar o provisionamento de perdas contingentes derivadas de salarios pela instituicao ou entidade;
+a) 4.9.9.35.10-5 Passivos Trabalhistas, para registrar o provisionamento de perdas contingentes derivadas de salarios pela instituicao ou entidade;
 
-b) 4.9.9.35.90-9 Outros Passivos, para registrar o provisionamento de outras perdas contingentes da instituicao ou enti- dade;
+b) 4.9.9.35.90-9 Outros Passivos, para registrar o provisionamento de outras perdas contingentes da instituicao ou entidade;
 
 X - o titulo 7.1.1.23.00-2 RENDAS DE FINANCIAMENTOS DE MOEDAS ESTRANGEIRAS, com os atributos UBDIF-------LMN-Z e codigo ESTBAN 711, para registrar as rendas decorrentes de financiamentos em moedas estrangeiras;
 
 XI - os seguintes subtitulos, com os atributos UBDIFACTSEROLMNHZ e codigo ESTBAN 711:
 
-a) 7.1.9.90.12-5 Desvalorizacao de Creditos Vincula- dos, para registrar a reversao da provisao para desvalorizacao das aplicacoes ou creditos de carater obrigatorio;
+a) 7.1.9.90.12-5 Desvalorizacao de Creditos Vinculados, para registrar a reversao da provisao para desvalorizacao das aplicacoes ou creditos de carater obrigatorio;
 
 b) 7.6.1.10.50-8 Titulos e Valores Mobiliarios, para registrar os ajustes da correcao monetaria que incidir sobre o custo de aquisicao da carteira de titulos de renda variavel;
 
-c) 7.6.1.10.60-1 Outros Valores e Bens, para regis- trar os ajustes da correcao monetaria que incidir sobre o custo de aquisicao de outros valores e bens;
+c) 7.6.1.10.60-1 Outros Valores e Bens, para registrar os ajustes da correcao monetaria que incidir sobre o custo de aquisicao de outros valores e bens;
 
-XII - o titulo 8.1.2.35.00-7 DESPESAS DE OBRIGACOES POR EMPRESTIMOS DE OURO, com os atributos UBDIFACTSER-LMNHZ e codigo EST- BAN 712, para registrar as despesas com ajustes dos contratos de mu- tuo de ouro, assim como os encargos decorrentes desses contratos apropriaveis ao periodo em curso;
+XII - o titulo 8.1.2.35.00-7 DESPESAS DE OBRIGACOES POR EMPRESTIMOS DE OURO, com os atributos UBDIFACTSER-LMNHZ e codigo EST- BAN 712, para registrar as despesas com ajustes dos contratos de mutuo de ouro, assim como os encargos decorrentes desses contratos apropriaveis ao periodo em curso;
 
-XIII - o titulo 8.1.7.37.00-0 DESPESAS DE REMUNERACAO DE ESTAGIARIOS, com os atributos UBDIFACTSER-LMNHZ e codigo ESTBAN 712, para registrar as despesas com remuneracao de estagiarios que execu- tam servicos para a instituicao ou entidade;
+XIII - o titulo 8.1.7.37.00-0 DESPESAS DE REMUNERACAO DE ESTAGIARIOS, com os atributos UBDIFACTSER-LMNHZ e codigo ESTBAN 712, para registrar as despesas com remuneracao de estagiarios que executam servicos para a instituicao ou entidade;
 
-XIV - o subtitulo 8.1.8.30.12-7 Desvalorizacao de Cre- ditos Vinculados, com os atributos UBDIFACTSEROLMNHZ e codigo ESTBAN 712, para registrar a constituicao da provisao para desvalorizacao das aplicacoes ou creditos de carater obrigatorio;
+XIV - o subtitulo 8.1.8.30.12-7 Desvalorizacao de Creditos Vinculados, com os atributos UBDIFACTSEROLMNHZ e codigo ESTBAN 712, para registrar a constituicao da provisao para desvalorizacao das aplicacoes ou creditos de carater obrigatorio;
 
-XV - o titulo 8.1.9.25.00-1 DESPESAS DE IMPOSTO SOBRE SERVICOS DE QUALQUER NATUREZA - ISS, com os atributos UBDIFACTSER-LM- NHZ e codigo ESTBAN 712, para registrar as despesas com o imposto so- bre servicos de qualquer natureza que incidir sobre os servicos pres- tados pela instituicao ou entidade;
+XV - o titulo 8.1.9.25.00-1 DESPESAS DE IMPOSTO SOBRE SERVICOS DE QUALQUER NATUREZA - ISS, com os atributos UBDIFACTSER-LM- NHZ e codigo ESTBAN 712, para registrar as despesas com o imposto sobre servicos de qualquer natureza que incidir sobre os servicos prestados pela instituicao ou entidade;
 
-XVI - o titulo 8.1.9.90.00-5 DESPESAS DE ATUALIZACAO MONETARIA DE IMPOSTOS E CONTRIBUICOES SOBRE LUCROS, com os atributos UBDIFACTSEROLMNHZ e codigo ESTBAN 712, para registrar os montantes correspondentes as atualizacoes monetarias da provisao para impostos e contribuicoes sobre os lucros, observada a variacao do(s) indice(s) oficial(is) pertinente(s), que constituam despesa do periodo em cur- so.
+XVI - o titulo 8.1.9.90.00-5 DESPESAS DE ATUALIZACAO MONETARIA DE IMPOSTOS E CONTRIBUICOES SOBRE LUCROS, com os atributos UBDIFACTSEROLMNHZ e codigo ESTBAN 712, para registrar os montantes correspondentes as atualizacoes monetarias da provisao para impostos e contribuicoes sobre os lucros, observada a variacao do(s) indice(s) oficial(is) pertinente(s), que constituam despesa do periodo em curso.
 
-2. Ficam eliminados do COSIF, os seguintes titulos conta- beis:
+2. Ficam eliminados do COSIF, os seguintes titulos contabeis:
 
 I - 1.8.8.55.00-3 NOTAS DE VENDA DE LETRAS DE CAMBIO A RECEBER;
 
-II - 8.1.5.90.00-3 DESPESAS DE OBRIGACOES POR EMPRES- TIMOS DE OURO;
+II - 8.1.5.90.00-3 DESPESAS DE OBRIGACOES POR EMPRESTIMOS DE OURO;
 
 III - 8.1.9.70.00-1 PREJUIZOS EM CESSAO DE CREDITOS.
 
-3. Os saldos porventura existentes nos titulos contabeis referidos nos incisos II e III do item anterior devem ser registra- dos, respectivamente:
+3. Os saldos porventura existentes nos titulos contabeis referidos nos incisos II e III do item anterior devem ser registrados, respectivamente:
 
 I - no titulo 8.1.2.35.00-7 DESPESAS DE OBRIGACOES POR EMPRESTIMOS DE OURO;
 
@@ -108,15 +108,15 @@ II - de acordo com a modalidade de credito que gerou o prejuizo verificado, nos 
 
 4. O preenchimento da Demonstracao do Resultado do Tri- mestre/Semestre/Exercicio deve ser efetuado de acordo com o sistema de aglutinacao estabelecido no Anexo desta Carta-Circular.
 
-5. A coluna "Legislacao Societaria" da Demonstracao do Resultado do Trimestre/Semestre/Exercicio deve ser preenchida consi- derando somente os saldos obtidos nas Contas de Resultado Credoras (GRUPO 7) e nas Contas de Resultado Devedoras (GRUPO 8).
+5. A coluna "Legislacao Societaria" da Demonstracao do Resultado do Trimestre/Semestre/Exercicio deve ser preenchida considerando somente os saldos obtidos nas Contas de Resultado Credoras (GRUPO 7) e nas Contas de Resultado Devedoras (GRUPO 8).
 
-6. Nao devem ser incluidas na apuracao do resultado da instituicao ou entidade, para fins de elaboracao da Demonstracao do Resultado do Trimestre/Semestre/Exercicio em moeda de poder aquisiti- vo constante:
+6. Nao devem ser incluidas na apuracao do resultado da instituicao ou entidade, para fins de elaboracao da Demonstracao do Resultado do Trimestre/Semestre/Exercicio em moeda de poder aquisitivo constante:
 
-I - as perdas e os ganhos decorrentes de contas su- jeitas a correcao monetaria, na forma da legislacao societaria;
+I - as perdas e os ganhos decorrentes de contas sujeitas a correcao monetaria, na forma da legislacao societaria;
 
-II - as perdas e os ganhos decorrentes de itens patri- moniais nao monetarios nao sujeitos a correcao monetaria, na forma da legislacao societaria.
+II - as perdas e os ganhos decorrentes de itens patrimoniais nao monetarios nao sujeitos a correcao monetaria, na forma da legislacao societaria.
 
-7. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+7. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 8. Ficam revogados o art. 5. da Carta-Circular n. 2.379, de 12.07.93, e o art. 5. da Carta-Circular n. 2.380, de 13.07.93.
 
@@ -146,7 +146,7 @@ SISTEMA DE AGLUTINACAO PARA PREENCHIMENTO DA DEMONSTRACAO DO RESULTADO DO TRIMES
 
 10.40.2 - Perdas com Operacoes de Arrendamento Mercantil 1.7.1.00.00-3 1.7.3.00.00-9 1.7.5.00.00-5 1.7.7.00.00-1 1.7.8.00.00-4 1.7.9.10.00-4 1.7.9.95.00-5 4.9.9.08.00-8
 
-10.50 - RESULTADO DE OPERACOES COM TITULOS E VALORES MOBILIA- RIOS
+10.50 - RESULTADO DE OPERACOES COM TITULOS E VALORES MOBILIARIOS
 
 10.50.1 - Rendas Brutas Deduzidas das Perdas com Titulos e Valores Mobiliarios
 
@@ -206,7 +206,7 @@ SISTEMA DE AGLUTINACAO PARA PREENCHIMENTO DA DEMONSTRACAO DO RESULTADO DO TRIMES
 
 15.30.1 - Despesas 8.1.2.00.00-1 8.1.9.60.00-4
 
-15.30.2 - Ganhos com Obrigacoes por Emprestimos, Cessoes e Re- passes 4.4.3.00.00-3 4.6.0.00.00-2 4.9.5.58.00-1 4.9.5.80.00-0 4.9.5.85.00-5 4.9.5.88.00-2 4.9.6.30.00-8 4.9.6.50.00-2
+15.30.2 - Ganhos com Obrigacoes por Emprestimos, Cessoes e Repasses 4.4.3.00.00-3 4.6.0.00.00-2 4.9.5.58.00-1 4.9.5.80.00-0 4.9.5.85.00-5 4.9.5.88.00-2 4.9.6.30.00-8 4.9.6.50.00-2
 
 15.40 - OPERACOES DE ARRENDAMENTO MERCANTIL
 
@@ -240,13 +240,13 @@ SISTEMA DE AGLUTINACAO PARA PREENCHIMENTO DA DEMONSTRACAO DO RESULTADO DO TRIMES
 
 50.20.2 - Ganhos com Passivos Relacionados as Despesas de Pessoal 4.9.4.20.20-1 4.9.4.50.20-2 4.9.9.30.10-0 4.9.9.35.10-5
 
-50.20.3 - Perdas com Ativos Relacionados as Despesas de Pes- soal 1.8.8.03.00-0
+50.20.3 - Perdas com Ativos Relacionados as Despesas de Pessoal 1.8.8.03.00-0
 
 50.30 - OUTRAS DESPESAS ADMINISTRATIVAS
 
 50.30.1 - Despesas 8.1.7.03.00-3 8.1.7.06.00-0 8.1.7.09.00-7 8.1.7.12.00-1 8.1.7.15.00-8 8.1.7.21.00-9 8.1.7.24.00-6 8.1.7.39.00-8 8.1.7.42.00-2 8.1.7.45.00-9 8.1.7.48.00-6 8.1.7.51.00-0 8.1.7.54.00-7 8.1.7.57.00-4 8.1.7.60.00-8 8.1.7.63.00-5 8.1.7.66.00-2 8.1.7.72.00-3 8.1.7.75.00-0 8.1.7.81.00-1 8.1.7.99.00-0 8.1.8.10.00-6 8.1.8.20.00-3
 
-50.30.2 - Ganhos com Passivos Relacionados com Outras Des- pesas Administrativas 4.9.4.20.10-8 4.9.9.30.50-2
+50.30.2 - Ganhos com Passivos Relacionados com Outras Despesas Administrativas 4.9.4.20.10-8 4.9.9.30.50-2
 
 50.30.3 - Perdas com Ativos Relacionados com Outras Despesas Administrativas 1.8.8.05.00-8
 
@@ -254,7 +254,7 @@ SISTEMA DE AGLUTINACAO PARA PREENCHIMENTO DA DEMONSTRACAO DO RESULTADO DO TRIMES
 
 50.40.1 - Despesas 8.1.7.69.00-9 8.1.9.25.00-1 8.1.9.30.00-3 8.1.9.33.00-0
 
-50.40.2 - Ganhos com Passivos Relacionados as Despesas Tri- butarias 4.9.4.20.90-2 4.9.4.50.90-3
+50.40.2 - Ganhos com Passivos Relacionados as Despesas Tributarias 4.9.4.20.90-2 4.9.4.50.90-3
 
 50.70 - RESULTADO DE PARTICIPACOES EM COLIGADAS E CONTROLADAS
 
@@ -282,7 +282,7 @@ SISTEMA DE AGLUTINACAO PARA PREENCHIMENTO DA DEMONSTRACAO DO RESULTADO DO TRIMES
 
 65.10.1 - Rendas Brutas 7.3.0.00.00-6
 
-65.10.2 - Perdas com Ativos Relacionados as Rendas Nao Ope- racionais 1.8.8.35.00-9
+65.10.2 - Perdas com Ativos Relacionados as Rendas Nao Operacionais 1.8.8.35.00-9
 
 65.20 - DESPESAS NAO OPERACIONAIS BRUTAS DEDUZIDAS DOS GANHOS COM PASSIVOS RELACIONADOS AS DESPESAS NAO OPERACIONAIS
 
@@ -304,7 +304,7 @@ SISTEMA DE AGLUTINACAO PARA PREENCHIMENTO DA DEMONSTRACAO DO RESULTADO DO TRIMES
 
 80.10 - DESPESAS BRUTAS 8.9.4.00.00-9 8.1.9.90.00-5
 
-80.20 - GANHOS NAS PROVISOES PARA IMPOSTO DE RENDA E CONTRIBUI- CAO SOCIAL 4.9.4.10.00-8 4.9.4.15.00-3 4.9.4.30.00-2 4.9.4.50.10-9
+80.20 - GANHOS NAS PROVISOES PARA IMPOSTO DE RENDA E CONTRIBUICAO SOCIAL 4.9.4.10.00-8 4.9.4.15.00-3 4.9.4.30.00-2 4.9.4.50.10-9
 
 85. PARTICIPACOES ESTATUTARIAS NO LUCRO
 
@@ -320,4 +320,4 @@ SISTEMA DE AGLUTINACAO PARA PREENCHIMENTO DA DEMONSTRACAO DO RESULTADO DO TRIMES
 
 (\*\*) Somente devem ser utilizadas no caso de obtencao de resultado negativo.
 
-(\*\*\*) Utilizar somente na Demonstracao de Resultado elaborada na for- ma da Legislacao Societaria.
+(\*\*\*) Utilizar somente na Demonstracao de Resultado elaborada na forma da Legislacao Societaria.

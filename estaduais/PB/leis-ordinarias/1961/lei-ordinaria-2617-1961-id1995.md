@@ -63,7 +63,7 @@ novo mu nicípio sera exercido p or um Prefeito nomeado pe lo GoveE
 
 nadar do Es tado , o qual , a l~m das atr j blliç6ea pr~vjstas 9~ ~ei ,
 
-poder~ e l a b orar o Cr ç nm ~nto e exped i r decretos- leis " ad - ref ~ ren
+poder~ e l a b orar o Cr ç nm ~nto e exped i r decretos-leis " ad - ref ~ ren
 
 dum " da Cimara Municipal . Art . )2 - As eleições para Prefeito , Vice-Pre"eito
 

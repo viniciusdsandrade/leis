@@ -27,7 +27,7 @@ sanc10no a seguinte Lei:
 
 Art. lQ - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO COMUNITÃRIA DOS MORADORES DA IMACULADA CONCEIÇÃO, da cidade de Bayeux, Estado da Paraíba,
 
-Parágrafo Onico - A Associação de que trata o artigo ante- rior, fundada em 14 de dezembro de 1992, é uma Sociedade Civil, sem fins lucra tivos, de caráter Social, Assistencial e Educativa, de duração indeterminada.
+Parágrafo Onico - A Associação de que trata o artigo anterior, fundada em 14 de dezembro de 1992, é uma Sociedade Civil, sem fins lucra tivos, de caráter Social, Assistencial e Educativa, de duração indeterminada.
 
 Art, 2Q - Esta Lei entrará em vigor na data de sua publica-· çao.
 
@@ -43,7 +43,7 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 5. 994 , de 06 de dezembro de 19 94
 
-Imaculada Conceição, e dá outras pro- vidências.
+Imaculada Conceição, e dá outras providências.
 
 O GOVERNADO R DO ESTADO DA PARAÍBA:
 

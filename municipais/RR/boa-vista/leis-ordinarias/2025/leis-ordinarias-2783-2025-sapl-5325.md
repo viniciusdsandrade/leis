@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.boavista.rr.leg.br/norma/5325"
 fonte_texto: "https://sapl.boavista.rr.leg.br/ta/711/text"
 sha256_fonte: "a4f0a77dfe4637afeb9ae1deed347d9a1dea1e2b539c49c209ec337a10ab641c"
-sha256_texto: "4cca6602cebf6744e87183910e129883ffd82a20558c08f0b47a4acbf7934029"
+sha256_texto: "5193f26ecc107d14c943fe104f0ed89f713550ba52ff743aa23cb2b6ab433157"
 capturado_em_fonte: "2026-10-20T23:32:32.096639"
 fuso_dia_captura: "não informado no timestamp original; dia literal preservado"
 baixado_em: "2026-10-20"
@@ -54,7 +54,7 @@ Organização de palestras, seminários e eventos educativos, visando informar a
 
 II –
 
-Promoção de campanhas de conscientização sobre a importância do exame do pezinho, com destaque para sua relevância na detecção precoce de doenças raras em recém- nascidos, enfatizando a importância da prevenção e do diagnóstico inicial;
+Promoção de campanhas de conscientização sobre a importância do exame do pezinho, com destaque para sua relevância na detecção precoce de doenças raras em recém-nascidos, enfatizando a importância da prevenção e do diagnóstico inicial;
 
 
 III –

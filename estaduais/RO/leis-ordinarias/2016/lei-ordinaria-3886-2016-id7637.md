@@ -23,7 +23,7 @@ Depufado MAURÃO DE CARVALHO -ALE/ROT Presidente- RECEBIDO NA DITEL Em 24 / 08 /
 
 Assembleia Legislativa de Rondonia
 
-LEI N° 3.886, DE 23 DE AGOSTO DE 2016. Declara de utilidade pública a Liga Inde- pendente de Motocross do Estado de Ron- dônia - LIMERO, com sede no Município de Porto Velho.
+LEI N° 3.886, DE 23 DE AGOSTO DE 2016. Declara de utilidade pública a Liga Independente de Motocross do Estado de Rondônia - LIMERO, com sede no Município de Porto Velho.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 

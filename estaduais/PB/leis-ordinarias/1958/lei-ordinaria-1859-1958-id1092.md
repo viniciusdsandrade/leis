@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA
 
 LEI N. 1.859 de 17 de setembro de 1958 Autoriza a abertura do cré dito especial de @ 119.900,00, para os fins que especifica.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei: Art. lº - Fica o Governador do Estado autorizado a a- brir o crédito especial da quantia de C 119.900,00 (cento e dezeno ve mil e novecentos cruzeiros), destinado a ocorrer a despesa com a instalação de telefones de intercomunicação no Palácio do Govêr- по •
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Governador do Estado autorizado a abrir o crédito especial da quantia de C 119.900,00 (cento e dezeno ve mil e novecentos cruzeiros), destinado a ocorrer a despesa com a instalação de telefones de intercomunicação no Palácio do Govêr- по •
 
 **Art. 2º** - Esta Lei entrara em vigor na data de sua pu - blicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pesso a, 17 de setembro de 1958, 70º da Proclamação da República. tedio
 

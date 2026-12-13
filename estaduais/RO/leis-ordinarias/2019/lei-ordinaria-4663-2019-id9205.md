@@ -163,7 +163,7 @@ IV - zelar pelo bem-estar animal durante a realização da prova ou evento, coib
 
 **§ 1º** A proteção e a integridade física dos animais compreendem todas as etapas, desde o transporte dos locais de origem ao destino, o ingresso, o recebimento, as acomodações, o trato, o manejo, a montaria e o egresso. https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_visualizar&acao\_origem=protocolo\_pesquisa\_rapida&id\_documento=10241... 4/11
 
-**§ 2º** Em todas as etapas de preparação e apresentação dos animais para competição, o bem- estar do animal será prioridade.
+**§ 2º** Em todas as etapas de preparação e apresentação dos animais para competição, o bem-estar do animal será prioridade.
 
 **Art. 17.** Todo evento de concentração que envolva equídeos e bovídeos obedecerá diretrizes e normas constantes nesta Lei de forma a garantir o atendimento aos princípios do bem-estar animal.
 
@@ -225,7 +225,7 @@ XVII - tratamento intencional ou negligente que resulte em qualquer sangramento;
 
 XVIII - quaisquer outros consideradas abusivas pelo inspetor da prova.
 
-**Art. 26.** As regras previstas no Regulamento de Competições e Provas que visem o bem- estar, dentre elas as que definem os equipamentos proibidos, proibição de alteração de função da cauda, claudicação, utilização de substâncias proibidas, também deverão ser observadas.
+**Art. 26.** As regras previstas no Regulamento de Competições e Provas que visem o bem-estar, dentre elas as que definem os equipamentos proibidos, proibição de alteração de função da cauda, claudicação, utilização de substâncias proibidas, também deverão ser observadas.
 
 Seção !!!I Do Controle Antidoping
 
@@ -321,7 +321,7 @@ I - o transporte dos animais até o local do evento será feito em veículo apro
 
 II - o veículo de transporte deverá oferecer conforto aos animais, não sendo permitido superlotação para evitar que os animais cheguem estressados;
 
-III - o transporte deverá ser efetuado sem demora ao local de destino e as condições de bem- estar dos animais deverão ser verificadas regularmente e mantidas de forma adequada;
+III - o transporte deverá ser efetuado sem demora ao local de destino e as condições de bem-estar dos animais deverão ser verificadas regularmente e mantidas de forma adequada;
 
 IV - o agente responsável pelo manuseio dos animais deverá desempenhar as suas tarefas sem violência ou a qualquer método susceptível de provocar medo, lesões ou sofrimentos desnecessários;
 

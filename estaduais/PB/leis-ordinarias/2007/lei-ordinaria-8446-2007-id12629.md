@@ -87,7 +87,7 @@ e) Associaçâo Brasileira de Engenharia Sanitária ABES;
 
 VII - um representante de cada um dos Comitês de Bacia Hidrográfica de rios de domínio estadual;
 
-VIII - um representante das organizações não- governamentais com objetivos, interesses e atuação comprovada na área de recursos lúdricos, com mais de um ano dc existência legal, e seu suplente, escolhido em processo seletivo a ser coordenado pelo Conselho Estadual de Recursos Hídricos - CERH.
+VIII - um representante das organizações não-governamentais com objetivos, interesses e atuação comprovada na área de recursos lúdricos, com mais de um ano dc existência legal, e seu suplente, escolhido em processo seletivo a ser coordenado pelo Conselho Estadual de Recursos Hídricos - CERH.
 
 **§ 1°** Os representantes de que tratam os incisos UI, V e VI do caput deste artigo e seus suplentes serâo indicados pelos titulares dos respectivos órgãos e entidades.
 

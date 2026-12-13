@@ -107,7 +107,7 @@ li - Adicional de representação; 111 - Gratificação de produtividade de cont
 
 **Art. 11.** A remuneração dos cargos em comissão será constituída de vencimento, gratificação de representação e gratificação de produtividade de controle externo - GPCEX, à exceção dos cargos de Diretor Executivo Geral, Diretor de Apoio Interno, Consultor Jurídico e Assessor Técnico Chefe que possuirão apenas as parcelas de vencimento e gratificação de representação.
 
-§ 1o Os Vencimentos dos cargos em comissão (TC- COM) serão os constantes do Anexo V da presente Lei, implantados nas datas ali estabelecidas.
+§ 1o Os Vencimentos dos cargos em comissão (TC-COM) serão os constantes do Anexo V da presente Lei, implantados nas datas ali estabelecidas.
 
 **§ 2°** A gratificação de representação de que trata o caput deste artigo corresponderá a dois inteiros do respectivo vencimento.
 
@@ -139,7 +139,7 @@ li - Adicional de representação; 111 - Gratificação de produtividade de cont
 
 ##### SEÇÃO li Da Promoção
 
-**Art. 20.** Para cumprimento do disposto no artigo 16, conceder-se-á promoção ao servidor de uma classe para outra, observando- se o seu merecimento, mediante avaliação de desempenho funcional e tempo de serviço prestado ao Tribunal.
+**Art. 20.** Para cumprimento do disposto no artigo 16, conceder-se-á promoção ao servidor de uma classe para outra, observando-se o seu merecimento, mediante avaliação de desempenho funcional e tempo de serviço prestado ao Tribunal.
 
 **Parágrafo único.** Em nenhuma hipótese, será concedida promoção da classe atual para outra que não a classe seguinte.
 
@@ -169,7 +169,7 @@ I - obtenção de mais uma graduação de nível superior em Contabilidade, Dire
 
 IV - conclusão de curso de pós-graduação ao nível de doutorado, em uma das áreas indicadas no§ 2°, inciso I, deste artigo.
 
-**§ 3°** A promoção prevista no caput deste artigo não obedecerá ao interstício exigido no artigo 21, devendo, no entanto, atender ao intervalo mínimo de 01 (um) ano, após a última promoção, obedecendo- se, porém, em qualquer caso, ao cumprimento do estágio probatório.
+**§ 3°** A promoção prevista no caput deste artigo não obedecerá ao interstício exigido no artigo 21, devendo, no entanto, atender ao intervalo mínimo de 01 (um) ano, após a última promoção, obedecendo-se, porém, em qualquer caso, ao cumprimento do estágio probatório.
 
 **Art. 23.** Para os efeitos de promoção por merecimento em virtude de conclusão de estudos ou da obtenção de títulos acadêmicos, ressalvado o disposto no art. 22, § 1°, 11, não será permitido o aproveitamento de outro curso ou título, de idêntica natureza ou grau, mesmo em área diversa ao daquele já considerado para fins de promoção anterior.
 
@@ -373,7 +373,7 @@ Di retor E:\ecutivo Geral OI TC -COM-0 1-A No ta OI Consultor Jurldico 02 TC-COM
 
 Oficial de Regi tros, Notificações e 15 T C-COM-06-A Nota 17 Expediente Secretá rio de Ca rtório do Ministério OI T C-COM-06- B Nota 18 Público j unto a o Tribunal Agente Condutor de Velculos de 09 TC-CO M-07-A Nota 19 Representação Assistente de Serviso Internos 02 T C-COM-07- B Nota 20
 
-DESCRIÇÃO DOS REQUISITOS DE PROVIMENTO E SUMÁRIO DAS ATRIBUIÇÕES BÁSICAS: CARGOS EM COMISSÃO (TC- COM)
+DESCRIÇÃO DOS REQUISITOS DE PROVIMENTO E SUMÁRIO DAS ATRIBUIÇÕES BÁSICAS: CARGOS EM COMISSÃO (TC-COM)
 
 Nota 01
 

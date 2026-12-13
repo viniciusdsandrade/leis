@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002595
 
-Retifica a data estabelecida para aplicacao da Taxa de Juros de Longo Prazo (TJLP) em finan- ciamentos de credito agroindus- trial contratados com recursos das Operacoes Oficiais de Cre- dito.
+Retifica a data estabelecida para aplicacao da Taxa de Juros de Longo Prazo (TJLP) em financiamentos de credito agroindustrial contratados com recursos das Operacoes Oficiais de Credito.
 
 A vista do disposto no art. 14 e seu paragrafo unico da Lei n. 9.126, de 10.11.95, retificamos os termos dos incisos I e II da Carta-Circular n. 2.592, de 25.10.95, esclarecendo que:
 
-I - os financiamentos para investimentos agroindus- triais contratados ao amparo de recursos das Operacoes Oficiais de Credito tem como custo basico, a partir de 01.07.95, a Taxa de Juros de Longo Prazo (TJLP);
+I - os financiamentos para investimentos agroindustriais contratados ao amparo de recursos das Operacoes Oficiais de Credito tem como custo basico, a partir de 01.07.95, a Taxa de Juros de Longo Prazo (TJLP);
 
 II - os financiamentos de que trata o inciso anterior, formalizados ate 30.06.95, com base na Taxa Referencial (TR), terao mencionada taxa substituida pela TJLP a partir de 01.07.95, observado o criterio "pro rata tempore".
 

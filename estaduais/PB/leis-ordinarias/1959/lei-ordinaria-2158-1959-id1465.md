@@ -27,7 +27,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 28** - ... (VETADO)
 
-**Art. 39** - I o Poder Executivo autorizado a abrir no corrente exercício o crédito necessário ao atendimento das despe- sas decorrentes da presente Lei.
+**Art. 39** - I o Poder Executivo autorizado a abrir no corrente exercício o crédito necessário ao atendimento das despesas decorrentes da presente Lei.
 
 Art. 4ª - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 16 de setembro de 1959; 71º da Proclamação da República. foi timon e fun
 
@@ -37,4 +37,4 @@ PUDICADO NO D.O. im 20/9 / 1959 VETO PARCIAL Usando das atribuições que me con
 
 O Projeto de Lei ora enviado à sanção foi encami nhado à Assembléia através de Menságem do Executivo provo c ada por solicitação da Ordem dos Advogados do Brasil, Secção do Fe-
 
-Em circunstanciada exposição de motivos, assina- lou a Ordem, por seu Presidente, a disparidade encontrada entre os níveis de remuneração dos Auxiliáres da Justiça e o do Chefe da Secretaria daquele Orgão. A emenda transformada no art. 22 desvirtua o obje tivo e alcance da proposta de Lei. O cargo cuja classificação era colimada pelo art. 29 faz parte de um plano de ordem mais geral em elaboração pelos Órgãos Técnicos do Executivo, segundo critérios de equidade pa- ra fixação das escalas de valores na retribuição ao pessoal. São as razões do VETO PARCIAL ao Projeto de Lei nº 266/59. Palácio do Govêrno do intado da Paraíba, em João Pessoa, 16 de setembro de 1959; 71º da Proclamação da República. José Fernandes de Lima GOVERNADOR
+Em circunstanciada exposição de motivos, assina- lou a Ordem, por seu Presidente, a disparidade encontrada entre os níveis de remuneração dos Auxiliáres da Justiça e o do Chefe da Secretaria daquele Orgão. A emenda transformada no art. 22 desvirtua o obje tivo e alcance da proposta de Lei. O cargo cuja classificação era colimada pelo art. 29 faz parte de um plano de ordem mais geral em elaboração pelos Órgãos Técnicos do Executivo, segundo critérios de equidade para fixação das escalas de valores na retribuição ao pessoal. São as razões do VETO PARCIAL ao Projeto de Lei nº 266/59. Palácio do Govêrno do intado da Paraíba, em João Pessoa, 16 de setembro de 1959; 71º da Proclamação da República. José Fernandes de Lima GOVERNADOR

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 **LEI N. 551, DE 10 DE DEZEMBRO DE 1974**
 
-**“Concede aumento de vencimento aos servidores estaduais e dá outras provi-dências.”**
+**“Concede aumento de vencimento aos servidores estaduais e dá outras providências.”**
 
 **O GOVERNADOR DO ESTADO DO ACRE**
 

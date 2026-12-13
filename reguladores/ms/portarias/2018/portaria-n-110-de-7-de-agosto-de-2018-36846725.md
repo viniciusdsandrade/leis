@@ -209,7 +209,7 @@ I - utilização de Contrato, Convênio, Acordo ou Ajuste para arrecadação de 
 
 II - utilização de fundos de apoio institucional na Fundação de Apoio ou mecanismos similares para execução de projetos;
 
-III - concessão de bolsas de ensino para cumprimento de atividades regulares da pós- graduação de programas do IEC;
+III - concessão de bolsas de ensino para cumprimento de atividades regulares da pós-graduação de programas do IEC;
 
 IV - concessão de bolsas a servidores a título de retribuição pelo desempenho de funções comissionadas;
 

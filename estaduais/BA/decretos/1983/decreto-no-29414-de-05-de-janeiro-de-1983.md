@@ -974,7 +974,7 @@ V – outras que a tecnologia e controle venham a exigir.
 
 **Art.189º** - Para os efeitos da Lei nº 3.982, de 29 de dezembro de 1981, deste Regulamento e suas Normas Técnicas Especiais, considera-se:
 
-**I -** empresa - pessoa física ou jurídica, de direito publico ou privado; que exerça como atividade principal ou subsidiária o comercio, venda, fornecimento e distribuição de drogas, medicamentos, insumos farmacêuticos e correlatos, equipar ando- se ã mesma, para os é feitos legais, as unidades dos órgãos da administração direta ou indireta, federal, do Estado da Bahia e dos seus Municípios, incumbidas de serviços correspondentes.
+**I -** empresa - pessoa física ou jurídica, de direito publico ou privado; que exerça como atividade principal ou subsidiária o comercio, venda, fornecimento e distribuição de drogas, medicamentos, insumos farmacêuticos e correlatos, equipar ando-se ã mesma, para os é feitos legais, as unidades dos órgãos da administração direta ou indireta, federal, do Estado da Bahia e dos seus Municípios, incumbidas de serviços correspondentes.
 
 **II -** estabelecimento - unidade da empresa destinada ao comércio de drogas, medicamentos, insumos farmacêuticos e correlatos.
 

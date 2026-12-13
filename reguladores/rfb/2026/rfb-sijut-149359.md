@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149359
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149359/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149359"
-sha256_texto: "04166aab6bd0c4f93bcac5922b6be33747ba5837aa02a089300c8dd2bcdc7e99"
+sha256_texto: "c5686da3aa16c65fbe921520822d329625bcd06d0f27dbcf533ab19f3a2fda7b"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98017, de 27 de janeiro de 2026
@@ -132,7 +132,7 @@ c) Classificados noutras posições mais específicas do presente Capítulo por:
 
 [...]
 
-Ainda que com características técnicas muito diferentes, os numerosos aparelhos e máquinas da presente posição podem, todavia, do ponto de vista formal, agrupar- se da seguinte maneira:
+Ainda que com características técnicas muito diferentes, os numerosos aparelhos e máquinas da presente posição podem, todavia, do ponto de vista formal, agrupar-se da seguinte maneira:
 
 [...]
 

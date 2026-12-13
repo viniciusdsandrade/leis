@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei5492-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/5492/1988"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769ce168e2019cfb90325a0033"
 sha256_fonte: "30914c0ffc313f2a6764b9e3407bc184f3a2f9548a8a3f9a9c03caf4be76252b"
-sha256_texto: "ffc55851549df9fd492fee1b8aec9e3a4ce0cbd97eab15b460f3cbb810bb285c"
+sha256_texto: "ed288b1c488cfbbaa420a2b7afea82a71023d85f1435496df0aa49a9c5433808"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -209,7 +209,7 @@ I - Na transmissão do domínio útil, 1/3 (um terço)do valor venal do imóvel;
 
 II - Na transmissão do domínio direto, 2/3 (dois terços) do valor venal do imóvel;
 
-III - Na instituição ou venda do direito real de usufruto, uso ou habitação, inclusive a transferência onerosa ao nu- proprietário, 1/3 (um terço) do valor venal do imóvel;
+III - Na instituição ou venda do direito real de usufruto, uso ou habitação, inclusive a transferência onerosa ao nu-proprietário, 1/3 (um terço) do valor venal do imóvel;
 
 IV - Na transmissão da nua propriedade, 2/3 (dois terços) do valor venal do imóvel;
 

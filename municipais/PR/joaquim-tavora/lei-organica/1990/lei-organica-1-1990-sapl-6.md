@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.joaquimtavora.pr.leg.br/norma/6"
 fonte_texto: "https://sapl.joaquimtavora.pr.leg.br/media/sapl/public/normajuridica/1990/6/leiorganicajoaquimtavora_.pdf"
 sha256_fonte: "0cdfe20449d38c17b571807b1edb2b04a42fd71366894ab84307d26d32c4b613"
-sha256_texto: "24efdb823cca58086f839caa8b5c12abc76a81f866f55df4ed186db6f00f4874"
+sha256_texto: "6c85bd1334c38c91b9057db984037c6780846f38b80c1911d85a9c83fdff91cd"
 baixado_em: "2026-10-15"
 ---
 
@@ -69,7 +69,7 @@ Página 3
 
 ##### Seção I Da Competência Privativa
 
-Art. 7º— Compete ao Município prover tudo quanto respeite ao seu peculiar interesse e ao bem- estar de sua população, cabendo-lhe privativamente, entre outras, as seguintes atribuições:
+Art. 7º— Compete ao Município prover tudo quanto respeite ao seu peculiar interesse e ao bem-estar de sua população, cabendo-lhe privativamente, entre outras, as seguintes atribuições:
 
 I – Legislar sobre assunto de interesse local;
 
@@ -79,7 +79,7 @@ III – Instituir e arrecadar os tributos de sua competência, bem como aplicar 
 
 IV – Organizar e prestar, diretamente ou sob o regime de concessão ou permissão, os serviços públicos de interesse local, incluído o de transporte coletivo, que tem caráter essencial;
 
-V – Manter, com a cooperação técnica e financeira da União e do Estado, programa de educação pré- escolar, de educação especial e de ensino fundamental;
+V – Manter, com a cooperação técnica e financeira da União e do Estado, programa de educação pré-escolar, de educação especial e de ensino fundamental;
 
 VI – Prestar, com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população;
 
@@ -133,7 +133,7 @@ XXIV – Quanto aos estabelecimentos industriais, comerciais e de prestação de
 
 a) conceder ou renovar a licença para sua abertura e funcionamento;
 
-b) revogar a licença daqueles cuja atividades se tornarem prejudiciais à saúde, à higiene, ao bem- estar, à recreação, ao sossego público e aos bons costumes;
+b) revogar a licença daqueles cuja atividades se tornarem prejudiciais à saúde, à higiene, ao bem-estar, à recreação, ao sossego público e aos bons costumes;
 
 c) promover o fechamento daqueles que funcionarem sem licença ou depois da revogação desta;
 
@@ -423,7 +423,7 @@ Página 12
 
 **§ 1º** – O número de Vereadores obedecerá aos limites fixados de acordo com o Art. 29, inciso IV da Constituição Federal.
 
-**§ 2º** – A população do Município que servirá de base para o cálculo do número de Vereadores, será aquela estimada pela Fundação IBGE, que a fornecerá, por escrito, à Câmara Municipal, procedendo- se ao ajuste no ano anterior às eleições.
+**§ 2º** – A população do Município que servirá de base para o cálculo do número de Vereadores, será aquela estimada pela Fundação IBGE, que a fornecerá, por escrito, à Câmara Municipal, procedendo-se ao ajuste no ano anterior às eleições.
 
 **Art. 24** – Os Vereadores são invioláveis por suas opiniões, votos e palavras no exercício do seu mandato e na circunscrição do Município.
 
@@ -1795,7 +1795,7 @@ Parágrafo Único – Cabe ao Poder Público manter, a nível municipal, órgão
 
 Do Meio Ambiente
 
-**Art. 193** – Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Município e a coletividade dever defende- lo e preservá-lo para a presente e futuras gerações, garantindo-se a proteção dos ecossistemas e o uso racional dos recursos ambientais.
+**Art. 193** – Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Município e a coletividade dever defende-lo e preservá-lo para a presente e futuras gerações, garantindo-se a proteção dos ecossistemas e o uso racional dos recursos ambientais.
 
 **§ 1º** - Para assegurar a efetividade desse direito, incumbe ao Poder Público Municipal, cumprir e fazer cumprir os preceitos e normas enumeradas no § 1º do artigo 207 da Constituição Estadual.
 
@@ -1811,7 +1811,7 @@ Página 49
 
 **Art. 194** – A família, base da sociedade, tem especial proteção do Município, na forma da Constituição Federal e Estadual.
 
-**Art. 195** – A família, a sociedade e o Município, têm o dever de amparar as pessoas idosas, assegurando sua participação na comunidade, defendendo sua dignidade e bem-estar e garantindo- lhes o direito a vida digna.
+**Art. 195** – A família, a sociedade e o Município, têm o dever de amparar as pessoas idosas, assegurando sua participação na comunidade, defendendo sua dignidade e bem-estar e garantindo-lhes o direito a vida digna.
 
 **Art. 196** – O Município incentivará as entidades particulares sem fins lucrativos atuantes na política do bem-estar da criança, do adolescente, das pessoas portadoras de deficiência e do idoso, e devidamente registradas nos órgãos competentes, subvencionando-as com auxílio financeiro e amparo técnico.
 

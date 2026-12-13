@@ -23,7 +23,7 @@ LEI NO 1.689, DE 10 DE ABRIL DE 1957. Maternidade "Aga Bezerra- Paraguay"; e da 
 
 O Presidente da Assembléia faz saber que o Poder - Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 1°** - Pica concedida a subrenção anual de ( ... 120.000,00 (cento e vinte m11 cruzeiros) à Maternidade ạAna Bezer- ra Paraguayi da cidade de Monteiro, deste Estado.
+**Art. 1°** - Pica concedida a subrenção anual de ( ... 120.000,00 (cento e vinte m11 cruzeiros) à Maternidade ạAna Bezerra Paraguayi da cidade de Monteiro, deste Estado.
 
 Art. 2ª - Fica o Governo do Eatado autorizado a abri no presente exercíco, o crédito necessário ao atendimento da respeg tiva despêsa.
 

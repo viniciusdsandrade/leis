@@ -31,7 +31,7 @@ I - Ao Norte , com o Munic ípio de Itapor oroca com~ çando no ponto em que o R
 
 II - Ao Sul começ ando no lugar Varjo ta, limita -se com o Munic ípio de Sapé, segue o curso do Rio Mirir i até ating ir a ponte sobre o mesmo rio na estrad a Maman guape/ Sapé;
 
-III - A Leste , com o Munic ípio de Maman guape, par- tindo da confro ntação da foz do Rio Itape cirica ; daí, segue em li nha reta até alcan çar o lugar Varjo ta nos limite s com o Munic ípio de Sapé;
+III - A Leste , com o Munic ípio de Maman guape, partindo da confro ntação da foz do Rio Itape cirica ; daí, segue em li nha reta até alcan çar o lugar Varjo ta nos limite s com o Munic ípio de Sapé;
 
 IV - Ao Oeste , com o Distr ito de Cuité de Mamangu!!\_ pe, partin do da ponte do Rio Mirir i, menci onada , segue em linha reta até alcan çar as nasce ntes do Rio Ribei ro; daí segue o curso
 
@@ -41,9 +41,9 @@ Fl.02
 
 do aludido rio até a sua foz no Rio Mamangu ape.
 
-Art. 2Q - O Municíp io de Capim fica inte- grado à Comarca de Mamangu ape.
+Art. 2Q - O Municíp io de Capim fica integrado à Comarca de Mamangu ape.
 
-Art. JQ - A instalaç ão do Municíp io dar- se-á em lQ de janeiro, com a posse do Prefeito , Vice-Pr efeito, Vereado res, eleitos em pleito direto e simultân eo com os demais municíp ios do Pais.
+Art. JQ - A instalaç ão do Municíp io dar-se-á em lQ de janeiro, com a posse do Prefeito , Vice-Pr efeito, Vereado res, eleitos em pleito direto e simultân eo com os demais municíp ios do Pais.
 
 Art. 4Q - Esta Lei entra em vigor na data de sua publicaç ão.
 

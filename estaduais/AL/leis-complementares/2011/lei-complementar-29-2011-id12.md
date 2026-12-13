@@ -349,7 +349,7 @@ V – cinco membros da carreira de Defensor Público do Estado de Alagoas.
 
 **§ 3º** Os membros eleitos do Conselho Superior terão mandato de 2 (dois) anos, permitida uma reeleição.
 
-**§ 4°** Os conselheiros eleitos permanecerão lotados em seus órgãos de origem, sendo- lhes reservadas as seguintes prerrogativas:
+**§ 4°** Os conselheiros eleitos permanecerão lotados em seus órgãos de origem, sendo-lhes reservadas as seguintes prerrogativas:
 
 I – dispensa das atividades ordinárias para comparecimento às sessões e aos eventos do Conselho Superior; e
 
@@ -967,7 +967,7 @@ sogros, padrasto ou madrasta, enteado ou menor sob sua guarda ou tutela, contado
 
 **Parágrafo único.** A licença de que trata este artigo independe de requerimento e será concedida à vista da respectiva certidão.
 
-#### CAPÍTULO VII DA LICENÇA-MATERNIDADE, DA LICENÇA-ADOÇÃO E DA LICENÇA- PATERNIDADE
+#### CAPÍTULO VII DA LICENÇA-MATERNIDADE, DA LICENÇA-ADOÇÃO E DA LICENÇA-PATERNIDADE
 
 **Art. 91.** Será concedida à Defensora Pública gestante licença pelo prazo de 180 (cento e oitenta) dias, mediante inspeção médica.
 

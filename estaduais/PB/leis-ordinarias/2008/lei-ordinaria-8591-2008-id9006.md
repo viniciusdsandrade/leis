@@ -235,7 +235,7 @@ e
 
 § 2" Será constituída uma comissão formada por servidores do INTERPA, para proceder à implementação do disposto neste artigo.
 
-**Art. 23.** A implementação do Plano ora instituído dar- se-á de forma gradativa, em duas etapas, na forma disposta nos Anexos III e IV.
+**Art. 23.** A implementação do Plano ora instituído dar-se-á de forma gradativa, em duas etapas, na forma disposta nos Anexos III e IV.
 
 **Art. 24.** As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias próprias do INTERPA, que serão suplementadas, se insuficientes.
 
@@ -259,7 +259,7 @@ Organizacional
 
 **§ 2°** Será constituída uma comissão formada por servidores do INTERP A, para proceder à implementação do disposto neste artigo.
 
-**Art. 23.** A implementação do Plano ora instituído dar- se-á de forma gradativa, em duas etapas, na forma disposta nos Anexos III e IV.
+**Art. 23.** A implementação do Plano ora instituído dar-se-á de forma gradativa, em duas etapas, na forma disposta nos Anexos III e IV.
 
 **Art. 24.** As despesas decorrentes desta Lei correrão por conta das dotações orçamentárias próprias do INTERPA, que serão suplementadas, se insuficientes.
 
@@ -413,7 +413,7 @@ Biblioteconomia: - Processar, catalogar e organizar os materiais bibliográficos
 
 - Atender e orientar usuários do acervo bibliográfico; - Receber e organizar material técnico produzido no ámbito da Instituição, adotando as providências necessárias à composição, editoração e publicação; - Manter atualizado o cadastro dos órgãos federais, estaduais e municipais, órgãos de imprensa, universidades, biblioteca e outros de interesse da Instituição; - Participar de atividades de planejamento, elaboração, coordenação, acompanhamento, assessoramento, pesquisa e execução de programas, relativos à sua área; - Realizar treinamentos na área de sua especialidade, sempre que solicitado.
 
-Contabilidade: - Planejar e coordenar as atividades da contabilidade, efetuando registros e operações, atendendo as necessidades técnico-administrativas e as exigências legais, para possibilitar o controle contábil e orçamentário; - Supervisionar os trabalhos de contabilização dos documentos, analisando- os e orientando seu processamento, para assegurar a observância do plano de ç,ontas adotado; - Inspecionar regularmente a escrituração dos livros contábeis, verificando se os registros efetuados correspondem aos documentos que lhes deram origem, para fazer cumprir as exigências legais e administrativas; - Controlar e participar dos trabalhos de análise e conciliação de contas, conferindo os saldos apresentados, localizando e corrigindo possíveis erros, para assegurar as corretas operações contábeis; - Proceder ou orientar a classificação e avaliação de despesas, examinando sua:natureza, para apropriar custos de bens e serviços; - Emitir relatórios de encerramento financeiro do exercício, contendo prestação de contas, balancete fmanceiro, conciliação bancária, recolhimento de encargos, organizar e assinar balanços e balancetes; Assessorar a Diretoria em problemas financeiros, contábeis, administrativos e orçamentários, dando pareceres à luz da legislação e das
+Contabilidade: - Planejar e coordenar as atividades da contabilidade, efetuando registros e operações, atendendo as necessidades técnico-administrativas e as exigências legais, para possibilitar o controle contábil e orçamentário; - Supervisionar os trabalhos de contabilização dos documentos, analisando-os e orientando seu processamento, para assegurar a observância do plano de ç,ontas adotado; - Inspecionar regularmente a escrituração dos livros contábeis, verificando se os registros efetuados correspondem aos documentos que lhes deram origem, para fazer cumprir as exigências legais e administrativas; - Controlar e participar dos trabalhos de análise e conciliação de contas, conferindo os saldos apresentados, localizando e corrigindo possíveis erros, para assegurar as corretas operações contábeis; - Proceder ou orientar a classificação e avaliação de despesas, examinando sua:natureza, para apropriar custos de bens e serviços; - Emitir relatórios de encerramento financeiro do exercício, contendo prestação de contas, balancete fmanceiro, conciliação bancária, recolhimento de encargos, organizar e assinar balanços e balancetes; Assessorar a Diretoria em problemas financeiros, contábeis, administrativos e orçamentários, dando pareceres à luz da legislação e das
 
 práticas contábeis, a fim de contribuir para a correta elaboração de políticas e instrumentos de ação nos referidos setores; - Assessorar toda e qualquer auditoria financeira e orçamentária que ocorra na Empresa, prestando as informações necessárias, para o pronto atendimento das mesmas; - Acompanhar a elaboração de Convênios (de recursos) entre a Empresa e outros órgãos, observando a data de início e vencimento dos mesmos, verificando o valor de cada um, para controle financeiro da Empresa; - Manter contatos com entidades bancárias, efetuando abertura de contas e tomando as medidas necessárias quanto à formalização e cumprimento dos convênios celebrados, para possibilitar o controle e a movimentação fiilanceira; - Realizar treinamentos na área de sua especialidade, sempre que solicitado.
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Poder Executivo autorizado a doar à Campanha Nacional de Escolas da Comunidade - CNEC, para construção de um centro de treinamento de pessoal, uma faixa de terra a ser desmembrada da propriedade "Fazenda Mangabeira", situado no município de João Pessoa.
 
-**Art. 2º** - A área de que trata o artigo anterior pos - sui os seguintes limites e confrontações: ao norte numa extensão de 140,00m com a av. Projetada limitando-se com o loteamento Cidade Univer- sitária; ao sul, numa extensão de 162,00m com a Av. Wilson Braga; a les- te numa extensão de 268,00m que limita com área destinada à localização do futuro Centro Administrativo Municipal; a oeste numa extensão 268,00m com área da Aldeia S.0.S. perfazendo uma área total de 4,0 ha.
+**Art. 2º** - A área de que trata o artigo anterior pos - sui os seguintes limites e confrontações: ao norte numa extensão de 140,00m com a av. Projetada limitando-se com o loteamento Cidade Universitária; ao sul, numa extensão de 162,00m com a Av. Wilson Braga; a leste numa extensão de 268,00m que limita com área destinada à localização do futuro Centro Administrativo Municipal; a oeste numa extensão 268,00m com área da Aldeia S.0.S. perfazendo uma área total de 4,0 ha.
 
 **Art. 3º** - Fica fixado o prazo de dois (02) anos para a utilização da faixa de terra a que se reporta a presente Lei, contado a partir da data da assinatura da escritura de doação, revertendo o imo vel ao patrimônio do Estado, caso não seja cumprida essa condição.
 

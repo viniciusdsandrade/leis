@@ -19,7 +19,7 @@ T DO. n~~ de.cJ.J.- 1.<:>3 ~ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATlVA n.Uk 'Y
 
 DECRETO LEGISLATIVO N° 215, DE 15 DE MARÇO DE 2005.
 
-Autoriza instauração de processo contra o Excelen- tíssimo Senhor Governador do Estado Ivo Narciso Cassol.
+Autoriza instauração de processo contra o Excelentíssimo Senhor Governador do Estado Ivo Narciso Cassol.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA decreta:
 

@@ -6441,7 +6441,7 @@ O Estado elaborará uma política para o setor pesqueiro, sobre a qual disporá 
 
 Art. 131.
 
-A Lei disporá sobre a participação do Estado nos recursos resultantes da exploração das riquezas minerais e potenciais de energia hidráulica, com vistas ao aproveitamento racional, consideradas as peculiaridades e necessidades econômico- sociais locais e a autonomia político-administrativa do Estado.
+A Lei disporá sobre a participação do Estado nos recursos resultantes da exploração das riquezas minerais e potenciais de energia hidráulica, com vistas ao aproveitamento racional, consideradas as peculiaridades e necessidades econômico-sociais locais e a autonomia político-administrativa do Estado.
 
 Parágrafo único
 

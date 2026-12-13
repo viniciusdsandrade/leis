@@ -381,7 +381,7 @@ Art. 60
 
 **Art. 62** A fim de ajustar a respectiva remune ração aos níveis fixados para seu próprio pessoal, poderá a Admi nistração Estadual conceder, em caráter temporário, gratificações, vantagens ou complementação salarial, aos servidores da União ou de outros Estados, postos à sua disposição, obedecida a legisla ção específica.
 
-**Art. 63** A presente Lei Complementar aplica- se, no que couber, aos órgãos do Poder Legislativo e Judiciário, assim como ao Tribunal de Contas e ao Ministério Público.
+**Art. 63** A presente Lei Complementar aplica-se, no que couber, aos órgãos do Poder Legislativo e Judiciário, assim como ao Tribunal de Contas e ao Ministério Público.
 
 **Art. 64** O salário mínimo profissional não poderá ser inferior ao que a legislação federal pagar aos seus servidores.
 

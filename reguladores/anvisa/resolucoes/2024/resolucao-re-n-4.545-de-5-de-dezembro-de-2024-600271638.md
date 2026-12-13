@@ -105,7 +105,7 @@ PROTETOR SOLAR FPS 30 RED APPLE
 
 2112 - REG. COSMÉTICOS - Inclusão de apresentação / 0785198/24-5
 
-Cosmoderma industria e com. ltda- me / 09.601.610/0001-15
+Cosmoderma industria e com. ltda-me / 09.601.610/0001-15
 
 ÁLCOOL EM GEL SANCARE
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.manicore.am.leg.br/norma/101"
 fonte_texto: "https://sapl.manicore.am.leg.br/media/sapl/public/normajuridica/2022/101/lei-organica-1-2022.pdf"
 sha256_fonte: "ee064d73333f94122d5b8cffb3fd1f1b086cb8a89206bdf238903ce5216233b8"
-sha256_texto: "25353c31e3b2c25e4e4cf1c1d527412e3bcc0a7d2865e79afd4ec3cd291418f3"
+sha256_texto: "bcbcc2101cbb9a756aa4d8429ddac02a284502e0a32a4a53e24b376f7ab7a270"
 baixado_em: "2026-10-15"
 ---
 
@@ -383,7 +383,7 @@ XXVI – estabelecer penalidade por infração de suas leis e regulamentos;
 
 XXVII – assegurar a expedição de certidões requeridas às repartições administrativas municipais, para defesa de direitos e esclarecimentos de situações, estabelecendo os prazos de atendimentos;
 
-XXVIII – proteger documentos, obras e outros bens considerados patrimônios de valor artístico e histórico- cultural, observada a legislação e a ação fiscalizadora federal e estadual;
+XXVIII – proteger documentos, obras e outros bens considerados patrimônios de valor artístico e histórico-cultural, observada a legislação e a ação fiscalizadora federal e estadual;
 
 XXIX – criar conselhos municipais com objetivo de auxiliar a Administração Pública, deliberando sobre sua organização, competência, planos e ações de trabalho;
 
@@ -1999,7 +1999,7 @@ moralidade, publicidade, igualdade, do julgamento por critérios objetivos e da 
 
 **Art. 162** As licitações para a concessão ou permissão de serviços públicos deverão ser precedida de ampla publicidade, na forma do que dispõe a legislação federal.
 
-**Art. 163** Os usuários estarão representados nas entidades prestadoras de serviços públicos, assegurando- se sua participação em decisões relativas a:
+**Art. 163** Os usuários estarão representados nas entidades prestadoras de serviços públicos, assegurando-se sua participação em decisões relativas a:
 
 I – planos e programas de expansão dos serviços;
 
@@ -2183,7 +2183,7 @@ IV – Orçamento Anual.
 
 #### CAPÍTULO I DAS DISPOSIÇÕES GERAIS
 
-**Art. 184** A ordem econômica e social do Município, observados os princípios estabelecidos na Constituição Federal e Constituição Estadual, terá como finalidade precípua assegurar que as atividades econômicas realizadas em seu território contribuirão prioritariamente para elevar o nível de vida e o bem- estar da população local, bem como para valorizar o trabalho humano.
+**Art. 184** A ordem econômica e social do Município, observados os princípios estabelecidos na Constituição Federal e Constituição Estadual, terá como finalidade precípua assegurar que as atividades econômicas realizadas em seu território contribuirão prioritariamente para elevar o nível de vida e o bem-estar da população local, bem como para valorizar o trabalho humano.
 
 **§1º** O Município apoiará e estimulará a criação, a organização e o desenvolvimento de cooperativas e consórcios de produção e outras formas de associação, concedendo-lhe a assistência técnica e, em casos excepcionais, a serem definidos em Lei, incentivos financeiros, anistia ou remissão tributária.
 
@@ -2391,7 +2391,7 @@ V – prestar toda a assistência necessária às comunidades e às vítimas de 
 
 VI – viabilizar junto ao órgão competente a expedição de registros, certidões e outros documentos necessários aos necessitados financeiramente, para o exercício da cidadania;
 
-VII – contribuir com a União e o Estado no que se relaciona à destinação das áreas e obras de infra- estrutura no âmbito de sua competência para viabilizar o acesso à moradia da população de baixa renda;
+VII – contribuir com a União e o Estado no que se relaciona à destinação das áreas e obras de infra-estrutura no âmbito de sua competência para viabilizar o acesso à moradia da população de baixa renda;
 
 VIII – garantir, gratuitamente a integração do indivíduo ao mercado de trabalho e ao meio social;
 

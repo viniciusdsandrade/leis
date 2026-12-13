@@ -31,7 +31,7 @@ Emenda Constitucional n° 45, de 8 de dezembro de 2004. . 4
 
 **Art. 3o** A Ouvidoria detém independência funcional em relação a todos os demais órgãos do Ministério Público, atuando em regime de cooperação com eles, sem vínculo de hierarquia funcional.
 
-**Art. 4o** A Ouvidoria do Ministério Público será chefiada pelo Ouvidor do Ministério Público, eleito, em votação secreta, pelo Colégio de Procuradores de Justiça, entre os membros com mais de 10 (dez) anos de carreira, para mandato de 2 (dois) anos, permitida uma reeleição, aplicando- se, no que couber, as normas legais e regimentais que regulam a eleição do Corregedor-Geral do Ministério Público.
+**Art. 4o** A Ouvidoria do Ministério Público será chefiada pelo Ouvidor do Ministério Público, eleito, em votação secreta, pelo Colégio de Procuradores de Justiça, entre os membros com mais de 10 (dez) anos de carreira, para mandato de 2 (dois) anos, permitida uma reeleição, aplicando-se, no que couber, as normas legais e regimentais que regulam a eleição do Corregedor-Geral do Ministério Público.
 
 **§1°** O Ouvidor do Ministério Público será substituído, nas faltas, férias, licenças e afastamentos pelo Ouvidor do Ministério Público Substituto, indicado pelo titular, exceto na\> hipóteses
 

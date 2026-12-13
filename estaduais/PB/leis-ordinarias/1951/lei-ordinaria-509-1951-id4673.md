@@ -19,9 +19,9 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 509, de 22 de janeiro de 1951 Abre o credito especial de (i 3.000,00.
 
-O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica aberto è Secretaria de Edu caçao e Saude o credito de $ 3.000,00 (tres mil cruzeiros) pa ra ocorrer ao pagamento da subvenção concedida à "Escola San ta Terezinha", desta Capital, pela Lei nº 453, de 10 de Mar- ço de 1950, e correspondente ao exercício de 1950.
+**Art. 10** - Fica aberto è Secretaria de Edu caçao e Saude o credito de $ 3.000,00 (tres mil cruzeiros) pa ra ocorrer ao pagamento da subvenção concedida à "Escola San ta Terezinha", desta Capital, pela Lei nº 453, de 10 de Março de 1950, e correspondente ao exercício de 1950.
 
 **Art. 20** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de Janeiro de 1951; 630 da Proclamação da Republica. Lasé Targin інсторму
 

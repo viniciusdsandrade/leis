@@ -353,7 +353,7 @@ IV - 20% (vinte por cento) ao servidor que concluir ou tiver concluído, com apr
 
 V - 25% (vinte e cinco por cento) ao servidor que concluir ou tiver concluído. com aproveitamento, pós-graduação em nível de doutorado, comprovado por meio de título ou certificado devidamente reconhecido pelo Ministério da Educação. § I° Em nenhuma hipótese o servidor perceberá, cumulativamente, mais de um dentre os adicionais previstos neste artigo.
 
-**§ 2°** Só será contado como título, para efeito do Adicional de Qualificação — AQ a que se refere este artigo, o diploma ou certificado de conclusão de curso de graduação, pós- graduação, mestrado ou doutorado emitido por instituição credenciada e reconhecida pelo Ministério da Educação.
+**§ 2°** Só será contado como título, para efeito do Adicional de Qualificação — AQ a que se refere este artigo, o diploma ou certificado de conclusão de curso de graduação, pós-graduação, mestrado ou doutorado emitido por instituição credenciada e reconhecida pelo Ministério da Educação.
 
 **§ 3°** O Adicional de Qualificação - AQ será requerido pelo servidor no setor de Recursos Humanos do órgão no qual esteja lotado, com apresentação de diploma, certificado ou título reconhecido pelo Ministério da Educação e devidamente autenticado em cartório.
 

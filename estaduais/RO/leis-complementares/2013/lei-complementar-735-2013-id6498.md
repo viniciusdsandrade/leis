@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 735, DE 28 DE OUTUBRO DE 2013 Acrescenta dispositivos à Le
 
 **Art. 1°.** Ficam acrescentados os arts. 55-A e 55-B à Lei Complementar n° 68, de 9 de dezembro de 1992, com a seguinte redação: "Art. 55-A. Todos os servidores do Estado, que operam diretamente com Raio A e substâncias radioativas e ou próximo as fontes de irradiação, terão direito a:
 
-I - salário compatível com o risco de vida, penosidade e complexidade do traba- lho, e nunca inferior ao piso salarial nacional da categoria;
+I - salário compatível com o risco de vida, penosidade e complexidade do trabalho, e nunca inferior ao piso salarial nacional da categoria;
 
 II - jornada de trabalho de 24 (vinte e quatro) horas semanais; e
 

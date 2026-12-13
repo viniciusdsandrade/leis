@@ -21,7 +21,7 @@ LEI N.1.362, de 30 de novembro Autoriza o Govêrno do Estado a auxiliar a quinta
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art.1º** - Fica o Govêrno do Estado autorizado a abrir, no corrente exercício, o crédito especial de @$ ....... 70.000,00 (setenta mil cruzeiros), destinado a auxiliar a quin- ta turma de bachareis em Ciências Econômica da Faculdade de Ciên cias Econômicas da Paraíba, en excursão científica e despesas de conclusão de curso.
+**Art.1º** - Fica o Govêrno do Estado autorizado a abrir, no corrente exercício, o crédito especial de @$ ....... 70.000,00 (setenta mil cruzeiros), destinado a auxiliar a quinta turma de bachareis em Ciências Econômica da Faculdade de Ciên cias Econômicas da Paraíba, en excursão científica e despesas de conclusão de curso.
 
 **Art. 20** - Esta lei entrará em vigor, na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 30 de novembro de 1955, 67º da Proclamação da Repú blica. anita
 

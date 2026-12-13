@@ -21,7 +21,7 @@ LEI N.° 4.77ł de 19 85 dezembro Reconhece de Utilidade Pu blica e Associação
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de Utilidade Pública a As sociação dos Moradores do Conjunto Tibiri I (AMCT), com sede na cida- de de Santa Rita, neste Estado.
+**Art. 1º** - Fica reconhecida de Utilidade Pública a As sociação dos Moradores do Conjunto Tibiri I (AMCT), com sede na cidade de Santa Rita, neste Estado.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 03 de dezembro de 1985; 978 da Proclamação da República. essoa, 03 de dezembro de 1985; 979 da proclamação de República. JOSE CARLOS DA SILVA JUNIOR GOVERNADOR EM EXERCÍCIO Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 

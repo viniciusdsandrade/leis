@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 LEI N°
 
-Dispõe sobre a criação de car- gos de Juiz Substituto, altera a Organização Judiciária do Es tado, e dá outras providências.
+Dispõe sobre a criação de cargos de Juiz Substituto, altera a Organização Judiciária do Es tado, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA , faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
@@ -59,9 +59,9 @@ VI - dois (2) para a 5ª Seção (Vilhena);
 
 VII - dois (2) para a 6ª Seção (Guajará - Mi rim).
 
-**Art. 3º** - O Juiz Substituto, cargo inicial da carreira (Constituição Federal, art.93, inc.I), exercerá jurisdi- ção na Seção Judiciária para a qual for nomeado e residirá na respec tiva sede, competindo-lhe efetuar a prestação jurisdicional, por de signação:
+**Art. 3º** - O Juiz Substituto, cargo inicial da carreira (Constituição Federal, art.93, inc.I), exercerá jurisdição na Seção Judiciária para a qual for nomeado e residirá na respec tiva sede, competindo-lhe efetuar a prestação jurisdicional, por de signação:
 
-I - como substituto dos juízes de direito e/ou titulares em suas férias, licenças, impedimentos, faltas, remo- ções e promoções;
+I - como substituto dos juízes de direito e/ou titulares em suas férias, licenças, impedimentos, faltas, remoções e promoções;
 
 II - como juiz auxiliar dos titulares;
 
@@ -87,7 +87,7 @@ III - como juiz substituto, em qualquer Vara ou Comarca, em caso de vacância ou
 
 **Art. 7º** - As despesas decorrentes
 
-Lei correrão por conta da dotação orçamentária do Tribunal de Justi- ça •
+Lei correrão por conta da dotação orçamentária do Tribunal de Justiça •
 
 **Art. 8º** - Esta Lei entra em vigor na data de sua publicação.
 

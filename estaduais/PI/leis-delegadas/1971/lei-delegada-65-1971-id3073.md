@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 DEISCADA 65 de 22 de autubro de 1971
 
-Lei n. Dispõe sobre o quadro de cargos em comissão de funções gratificadas,do Insti tuto de Assistência e Previdência do Es- tado do Piauí - IAPEP.
+Lei n. Dispõe sobre o quadro de cargos em comissão de funções gratificadas,do Insti tuto de Assistência e Previdência do Estado do Piauí - IAPEP.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: No uso de suas atribuições, com fundamento no Ato Institucional nº 08, de 02.04.69, Art. 21, da Constituição do Piaui e Resolução n° 108, de 22.06.71, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ: No uso de suas atribuições, com fundamento n
 
 DEISCADA 65 de 22 de autubro de 1971
 
-Lei n. Dispõe sobre o quadro de cargos em comissão de funções gratificadas,do Insti tuto de Assistência e Previdência do Es- tado do Piauí - IAPEP.
+Lei n. Dispõe sobre o quadro de cargos em comissão de funções gratificadas,do Insti tuto de Assistência e Previdência do Estado do Piauí - IAPEP.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: No uso de suas atribuições, com fundamento no Ato Institucional nº 08, de 02.04.69, Art. 21, da Constituição do Piaui e Resolução n° 108, de 22.06.71, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
@@ -37,7 +37,7 @@ O GOVERNADOR DO ESTADO DO PIAUÍ: No uso de suas atribuições, com fundamento n
 
 DEIOGADA 05. de 22 de alubro de 1971
 
-Lei n Dispõe sôbre o quadro de cargos em comissão de funções gratificadas do Insti tuto de Assistência e Previdência do Es- tado do Piauí - IAPEP.
+Lei n Dispõe sôbre o quadro de cargos em comissão de funções gratificadas do Insti tuto de Assistência e Previdência do Estado do Piauí - IAPEP.
 
 O GOVERNADOR DO ESTADO DO PIAUÍ: No uso de suas atribuições, com fundamento no Ato Institucional nº 08, de 02.04.69, Art. 21, da Constituição do Piauí e Resolução n° 108, de 22.06.71, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
@@ -191,7 +191,7 @@ Chefe do Serviço de Contabilidade FUNÇÕES GRATIFICADAS Chefe da Secretaria da
 
 Chefe da Assessoria de Relações Públicas . 7-F
 
-Chefe da Seção de Legislação, Jurisprudên- cia e Documentação .
+Chefe da Seção de Legislação, Jurisprudência e Documentação .
 
 Chefe do Serviço de Tesouraria ..
 

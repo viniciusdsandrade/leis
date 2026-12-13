@@ -24,7 +24,7 @@ A Comissão Deliberativa do Programa de Pós-Graduação em Engenharia Ambiental
 
 **Art. 2°** Para fazer jus ao disposto no Art. 1°, o(a) estudante deverá encaminhar solicitação e atender aos seguintes requisitos:
 
-I- Possuir um coeficiente de rendimento acumulado (CRA) igual ou superior a 2,5 (dois e meio), após a conclusão, com aproveitamento, das 360 (trezentas e sessenta) horas- aula em disciplinas constantes na grade curricular do curso de Mestrado Acadêmico, no prazo regulamentado pelo Programa;
+I- Possuir um coeficiente de rendimento acumulado (CRA) igual ou superior a 2,5 (dois e meio), após a conclusão, com aproveitamento, das 360 (trezentas e sessenta) horas-aula em disciplinas constantes na grade curricular do curso de Mestrado Acadêmico, no prazo regulamentado pelo Programa;
 
 II- Apresentar plano de trabalho compatível com o nível de Doutorado;
 

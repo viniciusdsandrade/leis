@@ -21,7 +21,7 @@ LEI N.° 3.135 , de 7 de Autoriza a elevação de subvenção.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar pa- ra Cr$ 1.800.000, 00 (hum milhão e oitocentos mil cruzeiros), a subvenção a - nual concedida pela Lei n° 2.914, de 9/8/1962, à Fundação Coriolano de Medei- ros.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para Cr$ 1.800.000, 00 (hum milhão e oitocentos mil cruzeiros), a subvenção a - nual concedida pela Lei n° 2.914, de 9/8/1962, à Fundação Coriolano de Medeiros.
 
 **Art. 2º** - Para fazer face à despesa criada no artigo anteri or, o Chefe do Poder Executivo fica autorizado a abrir pela Secretaria de Edu - cação e Cultura, no corrente exercício, o crédito especial de Cr$ 1.200.000,00 (hum milhão e duzentos mil cruzeiros).
 

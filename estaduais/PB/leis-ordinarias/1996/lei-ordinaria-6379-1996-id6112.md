@@ -1067,7 +1067,7 @@ DA FISCALIZAÇÃO
 
 **Art. 72** - A fiscalização do imposto compete à Secretaria das Finanças, através dos órgãos próprios, pelos seus funcionários para isso credenciados.
 
-**Art. 73** - As pessoas físicas ou jurídicas domiciliadas no Estado, contribuintes do imposto ou intermediários de negócios, não poderão escusar- se de exibir à fiscalização os livros e documentos das escritas fiscal e contábil, bem como todos os papéis relacionados com a sua escrituração.
+**Art. 73** - As pessoas físicas ou jurídicas domiciliadas no Estado, contribuintes do imposto ou intermediários de negócios, não poderão escusar-se de exibir à fiscalização os livros e documentos das escritas fiscal e contábil, bem como todos os papéis relacionados com a sua escrituração.
 
 **Parágrafo único** - No caso de recusa, a fiscalização poderá lacrar os móveis ou depósitos onde possivelmente estejam os documentos exigidos, lavrando termo desse procedimento, do qual deixará cópia com o contribuinte, solicitando de imediato, à autoridade administrativa a que estiver subordinada, providências para que se faça a exibição judicial.
 
@@ -1253,7 +1253,7 @@ b) não emissão de atestado de intervenção ou emissão com vícios que o torn
 
 c) emissão de atestado de intervenção com irregularidades que não importem nulidade do documento - 5 (cinco) UFR-PB por documento;
 
-d) atuação sem prévio credenciamento fazendário - 10 (dez) UFR- PB por mês;
+d) atuação sem prévio credenciamento fazendário - 10 (dez) UFR-PB por mês;
 
 e) atuação durante o período de suspensão do credenciamento - 10 (dez) UFR-PB por mês;
 
@@ -1275,7 +1275,7 @@ d) utilização do processamento de dados em desacordo com a respectiva autoriza
 
 $//}
 
-e) falta de numeração tipográfica dos formulários - 1 (uma) UFR- PB por formulário;
+e) falta de numeração tipográfica dos formulários - 1 (uma) UFR-PB por formulário;
 
 f) falta de enfeixamento de vias de formulário contínuo, após sua utilização - 1 (uma) UFR-PB por bloco previsto na legislação tributária;
 
@@ -1621,7 +1621,7 @@ V!lt
 
 **Parágrafo único** - A presunção a que se refere este artigo é relativa, ficando a cargo do sujeito passivo ou de terceiros, a que aproveite, o ônus de ilidi-la por prova inequívoca.
 
-**Art. 143** - No caso de apreensão de mercadorias, a execução far- se-á pela venda do produto em leilão, na forma regulamentar.
+**Art. 143** - No caso de apreensão de mercadorias, a execução far-se-á pela venda do produto em leilão, na forma regulamentar.
 
 **Art. 144** - Executada a decisão, o processo considerar-se-á findo administrativamente.
 
@@ -1923,7 +1923,7 @@ VIII - na transmissão "causa mortis" e doação de quaisquer bens e direitos.
 
 DAS DISPOSIÇÕES GERAIS, FINAIS E TRANSITÓRIAS
 
-**Art. 184** - As importâncias fixas correspondentes a multas, limites para fixação de multas ou a limites de faixas para efeito de tributação serão expressas por meio da unidade denominada "Unidade Fiscal de Referência do Estado da Paraíba" que figurará na legislação sob a forma abreviada de UFR- PB.
+**Art. 184** - As importâncias fixas correspondentes a multas, limites para fixação de multas ou a limites de faixas para efeito de tributação serão expressas por meio da unidade denominada "Unidade Fiscal de Referência do Estado da Paraíba" que figurará na legislação sob a forma abreviada de UFR-PB.
 
 Parãgrafo único - A UFR-PB será atualizada por ato da autoridade indicada no regulamento, segundo coeficientes fixados pelo órgão federal competente.
 

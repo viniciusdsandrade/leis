@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17946"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1987/17946/17946_texto_integral.pdf"
 sha256_fonte: "94d6a305abafbb452f12e33af5b11bef7e5f422c4f32ca529baed305cae17f97"
-sha256_texto: "e1b443abaedfc2fea343740a917829605a8301362fd27f1e5ba593a6c2c4708d"
+sha256_texto: "73877e8724fa94e2513967651da5464f088cff67d13bc5e4aa40fda142f3d9c0"
 baixado_em: "2026-10-30"
 ---
 
@@ -89,7 +89,7 @@ III – Na hipótese prevista no item anterior, o servidor, após o exercício i
 
 a) a diferença entre o seu vencimento-padrão ou salário-base e o valor apurado na forma estabelecida no caput deste artigo;
 
-b) a diferença não incorporável, apurada entre seu vencimento-padrão ou salário- base acrescido da parcela de que trata a alínea “a” e o valor da remuneração percebida pelo exercício da Assessoria, excluídas as vantagens pessoais previstas nos artigos 23 e 24 da Lei nº 5.767/87.
+b) a diferença não incorporável, apurada entre seu vencimento-padrão ou salário-base acrescido da parcela de que trata a alínea “a” e o valor da remuneração percebida pelo exercício da Assessoria, excluídas as vantagens pessoais previstas nos artigos 23 e 24 da Lei nº 5.767/87.
 
 **§ 2º** - Sobre referidas parcelas incidirão apenas os acréscimos gerais concedidos, observado o teto remuneratório estabelecido no artigo 41 desta lei.
 
@@ -97,7 +97,7 @@ b) a diferença não incorporável, apurada entre seu vencimento-padrão ou sal�
 
 **Artigo 18** – O servidor optante pelo Plano de Cargos e Empregos, após o exercício ininterrupto da função de Assessor Especial por prazo igual ou superior a 20 (vinte) meses, será posicionado definitivamente no nível de sua carreira, na forma do disposto no artigo 16 desta lei, absorvida a parcela anteriormente destacada de que trata a alínea “a” do § 1º do referido artigo.
 
-**Parágrafo único** – Para efeito de aplicação do disposto neste artigo, considerar- se-á o nível de Assessoria Especial exercida à data em que o servidor completar 20 (vinte) meses.
+**Parágrafo único** – Para efeito de aplicação do disposto neste artigo, considerar-se-á o nível de Assessoria Especial exercida à data em que o servidor completar 20 (vinte) meses.
 
 **Artigo 19** – O servidor que, após o posicionamento definitivo de que trata o artigo anterior, continuar exercendo a função de Assessor Especial perceberá, em cruzados, em parcela destacada, não incorporável, a diferença apurada entre o valor desse seu posicionamento e a remuneração anteriormente percebida.
 
@@ -129,7 +129,7 @@ b) a diferença, não incorporável, apurada entre o seu vencimento-padrão ou s
 
 **Artigo 24** – O servidor, após o exercício ininterrupto de função gratificada prevista na tabela “C”, do anexo VI da Lei nº 5.767/87, por prazo igual ou superior a 20 (vinte) meses, será posicionado definitivamente no nível de sua carreira, na forma do disposto no artigo 22 desta lei, absorvida a parcela anteriormente destacada de que trata a alínea “a” do § 1º do referido artigo.
 
-**Parágrafo único** – Para efeito de aplicação do disposto neste artigo, considerar- se-à a função gratificada exercida à data em que o servidor completar 20 (vinte) meses.
+**Parágrafo único** – Para efeito de aplicação do disposto neste artigo, considerar-se-à a função gratificada exercida à data em que o servidor completar 20 (vinte) meses.
 
 **Artigo 25** - O servidor que, após o posicionamento definitivo de que trata o artigo anterior, continuar exercendo a função gratificada, perceberá, em cruzados, em
 

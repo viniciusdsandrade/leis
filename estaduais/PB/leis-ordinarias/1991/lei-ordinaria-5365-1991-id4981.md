@@ -25,7 +25,7 @@ Art. lQ - Fica o Gover no do Estad o autor izado a perm utar, com a Prefe itura 
 
 Art. 2Q - Os imóve is a que se refer e o artig o anter ior são os atual ment e ocupa dos pela Escol a de Prime iro Grau Profe ssor Odilo n Fi- gueir edo e Escol a Muni cipal Cine cista Deoli nda Araú jo, local izado s naque le muni cípio .
 
-Art. 3Q - Caso não seja utiliz ado, para a final idade indi- cada no art. lQ dentr o do prazo de seis (06) meses . conta dos da data de assin a- tura da escri tura da perm uta, o imóve l rever terá ao patrim ônio do Estad o.
+Art. 3Q - Caso não seja utiliz ado, para a final idade indicada no art. lQ dentr o do prazo de seis (06) meses . conta dos da data de assin a- tura da escri tura da perm uta, o imóve l rever terá ao patrim ônio do Estad o.
 
 Art. 4Q - A Procu rador ia Geral do Estad o, atrav és da Proc~ rador ia do Domí nio, promo verá a elabo ração dos atos neces sário s à efeti vaçã o da permu ta ora autor izada .
 

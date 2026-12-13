@@ -37,11 +37,11 @@ Parágrafo Único - O suplente de Deputado, quando em exercício do mandato por 
 
 TABELA DE CARGOS COMISSIONADOS E FUNÇÃO GRATIFICADA GABINETE DA PRESIDÊNCIA
 
-Nº DE ORDEM QUANT. DENOMINAÇÃO SÍMBOLO VENCIMENTO REPRESENTAÇÃO 01 02 03 04 05 04 05 01 01 01 10 01 01 01 Chefe de Gabinete Redator Sub Chefe de Gabinete Secretário de Gabinete Assistente Militar Assistente Militar Adjunto Chefe do Corpo de Segurança - ALC-5 ALC-4 ALC- 4 - - - 1.400.000 800.000 740.000 740.000 750.000 700.000 700.000 1.400.000 800.000 740.000 740.000 750.000 700.000 700.000 08 09 06 02 Assistente de Gabine-te Auxiliar de Gabinete GPL-3 GPL-4 700.000 600.000 - - 1ª VICE-PRESIDÊNCIA
+Nº DE ORDEM QUANT. DENOMINAÇÃO SÍMBOLO VENCIMENTO REPRESENTAÇÃO 01 02 03 04 05 04 05 01 01 01 10 01 01 01 Chefe de Gabinete Redator Sub Chefe de Gabinete Secretário de Gabinete Assistente Militar Assistente Militar Adjunto Chefe do Corpo de Segurança - ALC-5 ALC-4 ALC- 4 - - - 1.400.000 800.000 740.000 740.000 750.000 700.000 700.000 1.400.000 800.000 740.000 740.000 750.000 700.000 700.000 08 09 06 02 Assistente de Gabinete Auxiliar de Gabinete GPL-3 GPL-4 700.000 600.000 - - 1ª VICE-PRESIDÊNCIA
 
-01 02 01 02 Chefe de Gabinete Secretário de Gabine-te ALC-4 ALC-3 740.000 700.000 740.000 700.000
+01 02 01 02 Chefe de Gabinete Secretário de Gabinete ALC-4 ALC-3 740.000 700.000 740.000 700.000
 
-01 02 02 02 Assistente de Gabine-te Auxiliar de Gabinete GPL-3 GPL-4 700.000 600.000 - - 2º e 3ª VICE-PRESIDÊNCIAS, SECRETARIAS E LIDERANÇAS 01 02 01 02 Chefe de Gabinete Secretário de Gabine-te ALC-4 ALC-3 740.000 700.000 740.000 700.000
+01 02 02 02 Assistente de Gabinete Auxiliar de Gabinete GPL-3 GPL-4 700.000 600.000 - - 2º e 3ª VICE-PRESIDÊNCIAS, SECRETARIAS E LIDERANÇAS 01 02 01 02 Chefe de Gabinete Secretário de Gabinete ALC-4 ALC-3 740.000 700.000 740.000 700.000
 
 03 01 Auxiliar de Gabinete GPL-3 600.000 - GABINETE DE DEPUTADO 01 02 03 01 04 04 Chefe de Gabinete Assistente Técnico Parlamentar Assessor Parlamentar ALC-4 ALC-5 ALC-4 740.000 800.000 740.000 740.000 800.000 740.000 04 02 Auxiliar de Gabinete GPL-4 600.000 -
 

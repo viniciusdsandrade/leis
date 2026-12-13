@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Autor Executivo Municip
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/15115"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2011/15115/15115_texto_integral.pdf"
 sha256_fonte: "904dae076173b2ff1ab7604ef91162404b52ab6886a3c791180f57e402c8674a"
-sha256_texto: "24f99e288bead9076defdb9bb4b02b7601c87eaa9b412092adf2eb6e1acc71f9"
+sha256_texto: "a592bef006e6266a5dd18fe25a64ed64343d34212dc9c32022bc8d109def2975"
 baixado_em: "2026-12-07"
 ---
 
@@ -73,7 +73,7 @@ I- Guarda Civil Municipal 3ª Categoria - ensino médio
 
 II- Guarda Civil Municipal 2ª Categoria - ensino superior completo
 
-III- Guarda Civil Municipal 1ª Categoria - ensino superior completo com pós- graduação a título de especialização; e Guarda Civil Municipal Especial - ensino superior completo com pós-graduação a IV-
+III- Guarda Civil Municipal 1ª Categoria - ensino superior completo com pós-graduação a título de especialização; e Guarda Civil Municipal Especial - ensino superior completo com pós-graduação a IV-
 
 título de mestrado e/ou doutorado.
 

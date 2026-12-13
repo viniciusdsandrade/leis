@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149368
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149368/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149368"
-sha256_texto: "66bb80c49cd978884682dd28b2045e1b6b6bf98a06b1c05e9ceed2ead86b0fb7"
+sha256_texto: "63569454bc580f2dc0f474cf703e97da1ee8fc482675aa2fc5948b298d504c3e"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98025, de 3 de fevereiro de 2026
@@ -65,7 +65,7 @@ abaixo:
 
 Nesh da posição 19.01 [...] II. Preparações alimentícias de farinhas, grumos, sêmolas, amidos, féculas ou de extratos de malte, que não contenham cacau ou que contenham menos de 40 %, em peso, de cacau, calculado sobre uma base totalmente desengordurada, não especificadas nem compreendidas noutras posições.
 
-Esta posição compreende um conjunto de preparações alimentícias, à base de farinhas, grumos, sêmolas, amidos, féculas ou de extratos de malte, cuja característica essencial provenha destes constituintes, quer eles predominem ou não em peso ou em volume. A estes diversos componentes principais podem adicionar-se outras substâncias, tais como leite, açúcar, ovos, caseína, albumina, gorduras, óleos, aromatizantes, glúten, corantes, vitaminas, fruta ou outras substâncias destinadas a aumentar- lhes as propriedades dietéticas, ou cacau desde que neste último caso, o teor, em peso, de cacau seja inferior a 40 % calculado sobre uma base totalmente desengordurada (ver as Considerações Gerais do presente Capítulo). [...] Independentemente das preparações excluídas deste Capítulo pelas Considerações Gerais, esta posição não compreende: [...]
+Esta posição compreende um conjunto de preparações alimentícias, à base de farinhas, grumos, sêmolas, amidos, féculas ou de extratos de malte, cuja característica essencial provenha destes constituintes, quer eles predominem ou não em peso ou em volume. A estes diversos componentes principais podem adicionar-se outras substâncias, tais como leite, açúcar, ovos, caseína, albumina, gorduras, óleos, aromatizantes, glúten, corantes, vitaminas, fruta ou outras substâncias destinadas a aumentar-lhes as propriedades dietéticas, ou cacau desde que neste último caso, o teor, em peso, de cacau seja inferior a 40 % calculado sobre uma base totalmente desengordurada (ver as Considerações Gerais do presente Capítulo). [...] Independentemente das preparações excluídas deste Capítulo pelas Considerações Gerais, esta posição não compreende: [...]
 
 e) Os produtos de padaria inteira ou parcialmente cozidos, necessitando estes últimos de um cozimento suplementar antes de serem consumidos (posição 19.05).
 

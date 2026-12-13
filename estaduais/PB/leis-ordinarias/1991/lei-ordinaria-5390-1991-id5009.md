@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N.0 5.390 , de 18 de fevere iro de 1991
 
-Dispõe sobre o admini strador , nos termos da Lei Federa l nQ 4.769/6 5 , quando assumi r funçõe s especí ficas pe- rante a admini stração direta e indire ta do Estado .
+Dispõe sobre o admini strador , nos termos da Lei Federa l nQ 4.769/6 5 , quando assumi r funçõe s especí ficas perante a admini stração direta e indire ta do Estado .
 
 O GOVER NADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legisla tivo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ Art. lQ - O Admin istrado r, nos termos da Lei Federa l nQ 4.769/6 5, quando ass
 
 Art. 2Q - A partir da publica ção da presen te Lei, será nula de pleno direito , a investi dura em desaco rdo com as exigên cias do artigo anterio r.
 
-Art. JQ - Esta Lei entrar á em vigor na data de sua pu- blicaçã o, revoga das as dispos ições em contrá rio.
+Art. JQ - Esta Lei entrar á em vigor na data de sua publicaçã o, revoga das as dispos ições em contrá rio.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa , 18 de fevereir o de 1991; 103Q da Proclam ação da Repúbl ica •
 

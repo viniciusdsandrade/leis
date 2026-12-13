@@ -25,7 +25,7 @@ Emenda ao Texto Constitucional :
 
 Art. I' O $ 4' do art. 30 da Constituição do Estado de Roraima passa a vigorar com a seguinte redação:
 
-$ 4' No primeiro ano da Legislatura, a Assembleia Legislativa reunir- se-á em sessões preparatórias, no dia 5 (cinco) de janeiro, para a posse
+$ 4' No primeiro ano da Legislatura, a Assembleia Legislativa reunir-se-á em sessões preparatórias, no dia 5 (cinco) de janeiro, para a posse
 
 dos deputados estaduaise eleição da Mesa, e no dia 6 (seis) de janeiro, para a posse do govemador e do vice-govemador. (NR)
 

@@ -21,7 +21,7 @@ LEI N. 609 de 13 de novembro Abro crédito especial de .. [} riri.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autori- zado a construir um açude na vila de Gurjão, um na Vila de Cordeiros e outro na Vila de Coxixola, do Hunicipio de São João do Cariri, nêste Estado, para serventia pública das po- pulações daquelas vilas.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a construir um açude na vila de Gurjão, um na Vila de Cordeiros e outro na Vila de Coxixola, do Hunicipio de São João do Cariri, nêste Estado, para serventia pública das populações daquelas vilas.
 
 **Art. 29** - Para execução dos serviços a que se rifere o artigo le desta Lei, fica aberto à Secretaria da Agricultura, Viação e Obras Píblicas, o crédito especial de 1) 300 000,00 (trezentos mil cruzeiros), com vigência em três exercícios.
 

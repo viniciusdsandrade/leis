@@ -433,7 +433,7 @@ IV - a permanência e ou passeio do pássaro em ambiente natural, tanto em área
 
 #### CAPÍTULO XI DAS ENTIDADES ASSOCIATIVAS, TORNEIOS DE CANTO E EXPOSIÇÕES
 
-**Art. 44.** É facultado aos criadores amadores e comerciais de passeriformes organizarem- se em clubes, federações e confederações.
+**Art. 44.** É facultado aos criadores amadores e comerciais de passeriformes organizarem-se em clubes, federações e confederações.
 
 **§ 1º** As entidades associativas de que trata este artigo têm legitimidade para répresentar seus filiados perante o órgão Ambiental.
 

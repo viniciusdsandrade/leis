@@ -19,11 +19,11 @@ baixado_em: 2026-10-13
 
 Cr 1 a o Hun 1 e ( p 1 Q. d• Hont• Hor cl••· • d' outra• provldAn-
 
-O PRESIDENTE DA ASBEHBL~IA LEOIBLA~IUA DO ESTADO DA PA- RA:fBA
+O PRESIDENTE DA ASBEHBL~IA LEOIBLA~IUA DO ESTADO DA PARA:fBA
 
-FACO SABER quw a A••••blála Lwalelatlva dwcrwta • wu, com ba- •• na Par•arafa 7Q, da art. 6D, da Canatltulcla da Eetada da Paral- ba, promulga a aa11ulnt• L•I•
+FACO SABER quw a A••••blála Lwalelatlva dwcrwta • wu, com ba- •• na Par•arafa 7Q, da art. 6D, da Canatltulcla da Eetada da Paralba, promulga a aa11ulnt• L•I•
 
-Art. lQ - Fica criada a Hunlclpla dwnamlnada de Monte Mor, com ••d• na atual vila d• laual nom• quw 4 •lavada ao predlcamento d• cldadw. cuJoe llmlt•• ela o• ••11ulntee1 ao Norte - camacando na Rio Veraelha limita-•• com o Munl- clPla de Haman11uaP• •m Rio Tinto, aeaue ruma leete atá a• limite• com o Dlatrlto de Jacará em Blo Daalnaa•t ao Bul - Partindo da tacai ande a Ria Vermelho atinge o Ria Haman11uaPe, dai praaaeau• pato refwrlda rio atá alcancar a loca- l Idade Oamelelra• • ao Lwete - partindo da antiao Parta de Oaruelelra eegue pe- las limites naturais doa Distritos de Harcaclo • Jacará de Bio do- n1lnaos1 ao Oeste - comwcando na naecente da R lo Vern1wlho .t11ue o curso do masmo ria atá sua desembocadura na Ria Haman11uapw.
+Art. lQ - Fica criada a Hunlclpla dwnamlnada de Monte Mor, com ••d• na atual vila d• laual nom• quw 4 •lavada ao predlcamento d• cldadw. cuJoe llmlt•• ela o• ••11ulntee1 ao Norte - camacando na Rio Veraelha limita-•• com o Munl- clPla de Haman11uaP• •m Rio Tinto, aeaue ruma leete atá a• limite• com o Dlatrlto de Jacará em Blo Daalnaa•t ao Bul - Partindo da tacai ande a Ria Vermelho atinge o Ria Haman11uaPe, dai praaaeau• pato refwrlda rio atá alcancar a local Idade Oamelelra• • ao Lwete - partindo da antiao Parta de Oaruelelra eegue pelas limites naturais doa Distritos de Harcaclo • Jacará de Bio do- n1lnaos1 ao Oeste - comwcando na naecente da R lo Vern1wlho .t11ue o curso do masmo ria atá sua desembocadura na Ria Haman11uapw.
 
 Art. 2Q - Fica a Poder EHwcutlva autorizada a criar uma Dele11acla d• Policia na forma da le11lslacla em vl11ar.
 

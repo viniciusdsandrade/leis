@@ -33,7 +33,7 @@ Fago saber que o Poder Legislativo decreta • ou sanci
 
 - 102 -
 
-**Art. 28** - Esta Lei entrara em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en Joso Pes- soa, 12 de setem ro de 1952; 649 da Proclamação da República. JOSÉ AMÉRICO José Medeiros (Publicada no "Diário Oficial" de 14.9.52). ..........
+**Art. 28** - Esta Lei entrara em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en Joso Pessoa, 12 de setem ro de 1952; 649 da Proclamação da República. JOSÉ AMÉRICO José Medeiros (Publicada no "Diário Oficial" de 14.9.52). ..........
 
 LEI Nº 782, de 12 de setembro de 1952. Institue o Prênio Epitácio Pessoa.
 
@@ -41,6 +41,6 @@ Faço saber que o Poder Legislativo decreta e eu sanci
 
 **Art. 12** - Fica instituido o Prêmio Epitácio Pessoa , no valor de 0$ 10.000,00 (dez mil cruzeiros), concedido anualmente , ao estudante que, após o término do curso colegial, houver obtido a mais elevada média, durante tóda a sua vida escolar, inclusive a do curso primário.
 
-**Art. 28** - O prênio de que trata a presente Lei, será conferido por uma Comissão, composta do Secretário de Educação, Dire- tor do Departamento de Educação e Diretor do Instituto de Educação , mediante designaçao do Governador do Batado.
+**Art. 28** - O prênio de que trata a presente Lei, será conferido por uma Comissão, composta do Secretário de Educação, Diretor do Departamento de Educação e Diretor do Instituto de Educação , mediante designaçao do Governador do Batado.
 
 **Art. 38** - A Comissao, tendo em vista os certificados escolares, concederá, solenemente, aquele prêmio, ao estudante que

@@ -19,8 +19,8 @@ baixado_em: 2026-10-15
 
 DECRETO LEGISLATIVO N: 332 de 19 de outubro de 1993. DETERMINA A REALIZAÇÃO DE SESSÃO ORDINARIA DO PODER LEGISLATIVO DO ESTADO DE ALAGOAS' NO MUNICIPIO DE ARAPIRACA.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo: Art. lº - A Assembléia Legislativa Estadual realizará Sessão Ordinária dia 26 de outubro de 1993, na Câmara Municipal de Ara- piraca.
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo: Art. lº - A Assembléia Legislativa Estadual realizará Sessão Ordinária dia 26 de outubro de 1993, na Câmara Municipal de Arapiraca.
 
 **Art. 2º** - O lº Secretário adotará providências necessárias à realização do evento.
 
-**Art. 3º** - Este Decreto Legislativo entrará em vigor na data de sua publicação,revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA- GOAS, em Maceió, 19 de outubro de 1993. TALVANE ALBUQUERQUE Presidente em Exercício PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO' DE ALAGOAS, em Maceió, 19 de outubro de 1993. ENIO BARBOSA LIMA Dr • Geral Diretor
+**Art. 3º** - Este Decreto Legislativo entrará em vigor na data de sua publicação,revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 19 de outubro de 1993. TALVANE ALBUQUERQUE Presidente em Exercício PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO' DE ALAGOAS, em Maceió, 19 de outubro de 1993. ENIO BARBOSA LIMA Dr • Geral Diretor

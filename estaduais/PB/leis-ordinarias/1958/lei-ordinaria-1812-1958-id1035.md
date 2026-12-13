@@ -21,6 +21,6 @@ LEI N° 1.812, DE 3 DE JANEIRO DE 1958. Concede isençao de impos os estaduais e
 
 o Presidente da Assembléla faz saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Ici:
 
-**Art. 18** - Ficam isentos de todos os impostos cobrados pa lo Estado às Associações nurais extatentes no sou território. Purugrafo único - A iscnção acina é extensiva aos produ tos a serem vendidos nos Postos das Associações Rurais. Art. ¿u - Para que gozen dos favores concedidos por •g ta lei, as Asscciações Rurais deverão fazer prova de que foram legalmente reconhecidas por portaria do Ministério da Agricultu- ra•
+**Art. 18** - Ficam isentos de todos os impostos cobrados pa lo Estado às Associações nurais extatentes no sou território. Purugrafo único - A iscnção acina é extensiva aos produ tos a serem vendidos nos Postos das Associações Rurais. Art. ¿u - Para que gozen dos favores concedidos por •g ta lei, as Asscciações Rurais deverão fazer prova de que foram legalmente reconhecidas por portaria do Ministério da Agricultura•
 
 **Art. 30** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições en cortrário. Paço da Assembléia Legislativa do Estado da Paraíba, 3 de Janeiro de 1950• Famin tigre e dareM PRESIDENTE -вая delas 10 SECHST RIO 28 SECRETÁRIO

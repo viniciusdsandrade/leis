@@ -299,7 +299,7 @@ Federal reconhece e confere aos brasileiros e aos estrangeiros residentes no pa�
 
 **§3º** Ninguém será discriminado ou, de qualquer forma, prejudicado pelo fato de litigar com órgão estadual, no âmbito administrativo ou judicial.
 
-**§4º** Nos processos administrativos, qualquer que seja o objeto e o procedimento, observar- se-ão, entre outros requisitos de validade, a publicidade, o contraditório, a defesa ampla e o despacho ou decisão motivados.
+**§4º** Nos processos administrativos, qualquer que seja o objeto e o procedimento, observar-se-ão, entre outros requisitos de validade, a publicidade, o contraditório, a defesa ampla e o despacho ou decisão motivados.
 
 **§5º** Todos têm o direito de requerer e obter, em prazo razoável, infonnações sobre projetos do Poder Público, ressalvados os casos cujo sigilo seja comprovadamente imprescindível à segurança da sociedade e do Estado.
 
@@ -1741,7 +1741,7 @@ IV - apoiar o controle externo no exercício de sua missão institucional.
 
 procederá no prazo máximo de sessenta dias à apuração, enviando relatório conclusivo à Assembleia Legislativa e ao denunciante.
 
-**Art. 77.** É vedado ao Conselheiro, sob pena de perda do cargo, ainda que em disponibilidade, o exercício de outra função , salvo de um cargo de magistério, bem como receber, a qualquer título, custas ou participação nos processos ou ainda dedicar-se à atividade político- partidária.
+**Art. 77.** É vedado ao Conselheiro, sob pena de perda do cargo, ainda que em disponibilidade, o exercício de outra função , salvo de um cargo de magistério, bem como receber, a qualquer título, custas ou participação nos processos ou ainda dedicar-se à atividade político-partidária.
 
 #### CAPÍTULO II
 
@@ -2743,7 +2743,7 @@ III - o orçamento da seguridade social, abrangendo todas as entidades e órgão
 
 **§1** º O projeto de lei orçamentária será acompanhado de demonstrativo regionalizado do efeito, sobre as receitas e despesas, decorrente de isenções, remissões, subsídios e benefícios de natureza financeira, tributária e creditícia.
 
-**§2º** O orçamento fiscal e o orçamento de investimento das empresas estatais, compatibilizados com o plano plurianual, terão entre suas funções a de reduzir desigualdades inter- regionais, segundo o critério populacional.
+**§2º** O orçamento fiscal e o orçamento de investimento das empresas estatais, compatibilizados com o plano plurianual, terão entre suas funções a de reduzir desigualdades inter-regionais, segundo o critério populacional.
 
 **Art. 168.** Observados os princípios estabelecidos na Constituição Federal e em lei complementar federal, o Estado legislará, também por lei complementar, para:
 
@@ -4097,7 +4097,7 @@ EMENDA CONSTITUCIONAL Nº 44, DE 12 DE NOVEMBRO DE 2019. CAPÍTULO I DOS DIREITO
 
 A MESA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DA PARAÍBA, nos quaisquer decorrentes do regime e dos princípios adotados. termos do § 3º do art. 62, da Constituição Estadual, promulga a seguinte Emenda Constitucional: §1º Incide na penalidade de destituição de mandato administrativo ou de cargo ou
 
-**Art. 1º** Fica aprovada a Consolidação do texto da Constituição do Estado da Paraíba, função de direção, em órgão de administração direta ou indireta, o agente público que, dentro de noven- que a esta Emenda Constitucional acompanha, com as alterações efetuadas pela emendas constitucio- ta dias do requerimento do interessado deixar, injustificadamente, de sanar omissão inviabilizadora do nais aprovadas desde a promulgação do seu texto original, de acordo com a publicação do Diário Oficial exercício de direito constitucional. do Poder Legislativo de 06 de outubro de 1989. §2º Independe do pagamento de taxa ou emolumento ou garantia de instância o exer- cício do direito de petição ou representação, bem como a obtenção de certidão para a defesa de direito CONSTITUIÇÃO DO ESTADO DA PARAÍBA ou esclarecimento de situação de interesse pessoal. Promulgada em 05 de outubro de 1989 §3º Ninguém será discriminado ou, de qualquer forma, prejudicado pelo fato de litigar com órgão estadual, no âmbito administrativo ou judicial. PREÂMBULO §4º Nos processos administrativos, qualquer que seja o objeto e o procedimento, ob- servar-se-ão, entre outros requisitos de validade, a publicidade, o contraditório, a defesa ampla e o Nós, os representantes do povo paraibano, reunidos em Assembleia Estadual Consti- despacho ou decisão motivados. tuinte, conforme os princípios da Constituição Federal de 05 de outubro de 1988, objetivando instituir §5º Todos têm o direito de requerer e obter, em prazo razoável, informações sobre uma ordem jurídica autônoma, para uma democracia social participativa, legitimada pela vontade po- projetos do Poder Público, ressalvados os casos cujo sigilo seja comprovadamente imprescindível à pular, que assegure o respeito à liberdade e à justiça, o progresso social, econômico e cultural, e o bem segurança da sociedade e do Estado. estar de todos os cidadãos, numa sociedade pluralista e sem preconceitos, decretamos e promulgamos, §6º A força pública garantirá o exercício do direito de reunião e de outras liberdades invocando a proteção de Deus, a seguinte Constituição do Estado da Paraíba. constitucionais, a defesa da ordem pública e da segurança pessoal, bem como do patrimônio público e privado, sob pena de responsabilidade pelos excessos que cometer.
+**Art. 1º** Fica aprovada a Consolidação do texto da Constituição do Estado da Paraíba, função de direção, em órgão de administração direta ou indireta, o agente público que, dentro de noven- que a esta Emenda Constitucional acompanha, com as alterações efetuadas pela emendas constitucio- ta dias do requerimento do interessado deixar, injustificadamente, de sanar omissão inviabilizadora do nais aprovadas desde a promulgação do seu texto original, de acordo com a publicação do Diário Oficial exercício de direito constitucional. do Poder Legislativo de 06 de outubro de 1989. §2º Independe do pagamento de taxa ou emolumento ou garantia de instância o exercício do direito de petição ou representação, bem como a obtenção de certidão para a defesa de direito CONSTITUIÇÃO DO ESTADO DA PARAÍBA ou esclarecimento de situação de interesse pessoal. Promulgada em 05 de outubro de 1989 §3º Ninguém será discriminado ou, de qualquer forma, prejudicado pelo fato de litigar com órgão estadual, no âmbito administrativo ou judicial. PREÂMBULO §4º Nos processos administrativos, qualquer que seja o objeto e o procedimento, observar-se-ão, entre outros requisitos de validade, a publicidade, o contraditório, a defesa ampla e o Nós, os representantes do povo paraibano, reunidos em Assembleia Estadual Consti- despacho ou decisão motivados. tuinte, conforme os princípios da Constituição Federal de 05 de outubro de 1988, objetivando instituir §5º Todos têm o direito de requerer e obter, em prazo razoável, informações sobre uma ordem jurídica autônoma, para uma democracia social participativa, legitimada pela vontade po- projetos do Poder Público, ressalvados os casos cujo sigilo seja comprovadamente imprescindível à pular, que assegure o respeito à liberdade e à justiça, o progresso social, econômico e cultural, e o bem segurança da sociedade e do Estado. estar de todos os cidadãos, numa sociedade pluralista e sem preconceitos, decretamos e promulgamos, §6º A força pública garantirá o exercício do direito de reunião e de outras liberdades invocando a proteção de Deus, a seguinte Constituição do Estado da Paraíba. constitucionais, a defesa da ordem pública e da segurança pessoal, bem como do patrimônio público e privado, sob pena de responsabilidade pelos excessos que cometer.
 
 ### TÍTULO I §7º Obriga-se: DOS PRINCÍPIOS FUNDAMENTAIS a) a autoridade competente a especificar área ou áreas de fácil acesso, abertas ao povo,
 
@@ -4117,7 +4117,7 @@ II - garantia da efetividade dos mecanismos de controle, pelo cidadão e segment
 
 III - preservação dos valores éticos; §9º Todo preso, qualquer que seja sua condição, sem prejuízo do disposto na alínea a
 
-IV - regionalização das ações administrativas, em busca do equilíbrio no desenvolvi- do parágrafo anterior, será submetido a exame completo e periódico de saúde, com intervalo não supe- mento das coletividades; rior a seis meses, adotando-se de imediato as providências que couberem, sob pena de responsabilidade
+IV - regionalização das ações administrativas, em busca do equilíbrio no desenvolvido parágrafo anterior, será submetido a exame completo e periódico de saúde, com intervalo não supe- mento das coletividades; rior a seis meses, adotando-se de imediato as providências que couberem, sob pena de responsabilidade
 
 V - segurança pública; do órgão competente.
 
@@ -4271,7 +4271,7 @@ g) nos Municípios com mais de cento e sessenta mil habitantes - vinte e um Vere
 
 V - remuneração do Prefeito, do Vice-Prefeito e dos Vereadores fixada pela Câmara dos Municípios terá o prazo de um ano para emitir parecer. (Redação dada pela Emenda Constitucional Municipal em cada legislatura para a subsequente, observados os arts. 37, XI; 150, II; 153, III; e 153, § nº 05, de 1994) 2º, I, da Constituição Federal; §8º As contas do Prefeito, enviadas à apreciação do Tribunal de Contas dos Municí-
 
-VI - inviolabilidade dos Vereadores por suas opiniões, palavras e votos, no exercício pios, na forma e prazo descritos no § 3º deste artigo, também o serão à respectiva Câmara, acompanha- do mandato e na circunscrição do Município; das dos devidos comprovantes de despesas a que elas se refiram, sempre através de recibos, faturas ou
+VI - inviolabilidade dos Vereadores por suas opiniões, palavras e votos, no exercício pios, na forma e prazo descritos no § 3º deste artigo, também o serão à respectiva Câmara, acompanhado mandato e na circunscrição do Município; das dos devidos comprovantes de despesas a que elas se refiram, sempre através de recibos, faturas ou
 
 VII - proibições e incompatibilidades no exercício da vereança, similares, no que documento fiscal. (Redação dada pela Emenda Constitucional nº 05, de 1994) couber, ao disposto nesta Constituição, para os membros da Assembleia Legislativa;
 
@@ -4285,7 +4285,7 @@ XI - iniciativa popular de projeto de lei de interesse específico do Município
 
 XII - perda do mandato do Prefeito nos termos do art. 28, parágrafo único, da Cons- dos Estudos de Viabilidade Municipal, apresentados e publicados na forma da lei. (Redação dada pela tituição Federal; Emenda Constitucional nº 11, de 1999)
 
-XIII - obrigatoriedade do Plano Diretor, aprovado pela Câmara Municipal, nos Muni- cípios com mais de vinte mil habitantes; SEÇÃO IV
+XIII - obrigatoriedade do Plano Diretor, aprovado pela Câmara Municipal, nos Municípios com mais de vinte mil habitantes; SEÇÃO IV
 
 XIV - obrigatoriedade de aplicação de, pelo menos, vinte e cinco por cento da receita DA INTERVENÇÃO DO ESTADO NOS MUNICÍPIOS resultante de impostos, compreendida a proveniente de transferência, na manutenção e desenvolvimen- Art. 15. O Estado não intervirá nos Municípios, exceto quando: to do ensino. I - deixar de ser paga, sem motivo de força maior, por dois anos consecutivos, a
 
@@ -4337,7 +4337,7 @@ V - o domicílio eleitoral no Município pelo prazo fixado em lei; Art. 16. O Po
 
 VI - o alistamento eleitoral. compõe de Vereadores, em número proporcional à população do Município, observados os limites pre-
 
-**§2º** A Lei Orgânica Municipal poderá estabelecer proibições e incompatibilidades re- vistos no art. 29 da Constituição Federal e no art. 13 desta Constituição. lativas aos cargos de Prefeito, Vice-Prefeito e Vereador observado o disposto na Constituição Federal Parágrafo único. O número de Vereadores em cada Município será fixado em lei para membros do Congresso Nacional e, nesta Constituição, para Deputados da Assembleia Legislativa. estadual, para cada legislatura, de acordo com a população existente, apurada pelo órgão federal com- petente, até o último dia do ano anterior à eleição.
+**§2º** A Lei Orgânica Municipal poderá estabelecer proibições e incompatibilidades revistos no art. 29 da Constituição Federal e no art. 13 desta Constituição. lativas aos cargos de Prefeito, Vice-Prefeito e Vereador observado o disposto na Constituição Federal Parágrafo único. O número de Vereadores em cada Município será fixado em lei para membros do Congresso Nacional e, nesta Constituição, para Deputados da Assembleia Legislativa. estadual, para cada legislatura, de acordo com a população existente, apurada pelo órgão federal competente, até o último dia do ano anterior à eleição.
 
 SEÇÃO II Art. 17. Os Vereadores serão eleitos juntamente com o Prefeito e o Vice-Prefeito em DA FISCALIZAÇÃO FINANCEIRA E ORÇAMENTÁRIA DOS MUNICÍPIOS pleito direto e simultâneo realizado em todo o país.
 
@@ -4397,7 +4397,7 @@ III – investido, interinamente, nos cargos de Deputado Federal, Deputado Estad
 
 I - havendo compatibilidade de horário, perceberá as vantagens de seu cargo, emprego regional, para organizar, planejar e executar as ações públicas de interesse comum. ou função, sem prejuízo dos subsídios a que faz jus; Art. 26. A lei complementar que instituir as regiões metropolitanas, aglomerações
 
-II - não havendo compatibilidade, ficará afastado do seu cargo, emprego ou função, urbanas e microrregiões disporá sobre as questões públicas de interesse comum. contando-se-lhe o tempo de serviço para todos os efeitos legais, exceto para promoção por merecimento. Art. 27. Para a organização, planejamento e execução das funções públicas de in- teresse comum, no âmbito das regiões metropolitanas, aglomerações urbanas e microrregiões, serão
+II - não havendo compatibilidade, ficará afastado do seu cargo, emprego ou função, urbanas e microrregiões disporá sobre as questões públicas de interesse comum. contando-se-lhe o tempo de serviço para todos os efeitos legais, exceto para promoção por merecimento. Art. 27. Para a organização, planejamento e execução das funções públicas de interesse comum, no âmbito das regiões metropolitanas, aglomerações urbanas e microrregiões, serão
 
 SEÇÃO VI destinados recursos financeiros do Estado, previstos nos respectivos orçamentos anuais. DO PROCESSO LEGISLATIVO MUNICIPAL Art. 28. Será instituído por lei complementar, mecanismo de compensação financeira
 
@@ -4405,7 +4405,7 @@ SEÇÃO VI destinados recursos financeiros do Estado, previstos nos respectivos 
 
 **§1º** A iniciativa dos projetos de lei cabe aos cidadãos, a qualquer Vereador ou Comis- Art. 29. Lei complementar estadual disporá sobre: são da Câmara Municipal e ao Prefeito, sendo privativa deste a do plano plurianual, da lei de diretrizes I - as condições para integração das regiões em desenvolvimento; orçamentárias, dos orçamentos anuais, da criação de cargos, funções ou empregos públicos, nas admi- II - a composição dos organismos regionais, integrantes dos planos estaduais e muni- nistrações direta, indireta e autárquica ou do aumento de sua remuneração, da organização administra- cipais de desenvolvimento econômico e social, que deverão ser devidamente aprovados. tiva, do regime jurídico do servidor, do provimento de cargos, estabilidade e aposentadoria, da criação, estruturação e atribuições dos órgãos da administração pública, do plano diretor e da delimitação da TÍTULO IV zona urbana. DA ADMINISTRAÇÃO PÚBLICA
 
-**§2º** A iniciativa popular das leis pode ser exercida pela apresentação à Câmara Muni- cipal, de projeto de lei devidamente articulado e subscrito por, no mínimo, cinco por cento do eleitorado. CAPÍTULO I
+**§2º** A iniciativa popular das leis pode ser exercida pela apresentação à Câmara Municipal, de projeto de lei devidamente articulado e subscrito por, no mínimo, cinco por cento do eleitorado. CAPÍTULO I
 
 **§3º** A Lei Orgânica do Município assegurará a participação da comunidade e de suas DISPOSIÇÕES GERAIS entidades representativas na formulação do seu plano diretor, na gestão da cidade, na elaboração e exe- Art. 30. A administração pública direta, indireta ou fundacional de qualquer dos cução de planos, orçamentos e diretrizes municipais, mediante audiências públicas, direito a informa- Poderes do Estado obedecerá aos princípios da legalidade, impessoalidade, moralidade, publicidade, ções, plebiscito e diversas formas de consultas populares como o referendo e iniciativa popular de leis. eficiência, segurança jurídica e, também, ao seguinte: (Redação dada pela Emenda Constitucional nº 23, de 2007)
 
@@ -4477,13 +4477,13 @@ XXI - a proibição de acumular estende-se a empregos e funções e abrange auta
 
 XXII - a administração fazendária e seus servidores fiscais terão, dentro de suas áreas obedecido, em qualquer caso, o disposto no art. 30, XIV e XV. (Incluído pela Emenda Constitucional de competência e jurisdição, precedência sobre os demais setores administrativos, na forma da lei; (Re- nº 18, de 2003) dação dada pela Emenda Constitucional nº 18, de 2003) §4º A lei poderá estabelecer a relação entre a maior e a menor remuneração dos servi-
 
-XXIII - somente por lei específica poderá ser criada autarquia e autorizada a institui- dores públicos, obedecido, em qualquer caso, o disposto no art. 30, XV. (Incluído pela Emenda Cons- ção de empresa pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, titucional nº 18, de 2003) neste último caso, definir as áreas de sua atuação, aplicando-se o disposto neste inciso à criação de §5º Os Poderes Executivo, Legislativo e Judiciário publicarão anualmente os valores subsidiárias das entidades mencionadas e à participação destas em empresas privadas; (Redação dada do subsídio e da remuneração dos cargos e empregos públicos. (Incluído pela Emenda Constitucional pela Emenda Constitucional nº 18, de 2003) nº 18, de 2003)
+XXIII - somente por lei específica poderá ser criada autarquia e autorizada a instituidores públicos, obedecido, em qualquer caso, o disposto no art. 30, XV. (Incluído pela Emenda Cons- ção de empresa pública, de sociedade de economia mista e de fundação, cabendo à lei complementar, titucional nº 18, de 2003) neste último caso, definir as áreas de sua atuação, aplicando-se o disposto neste inciso à criação de §5º Os Poderes Executivo, Legislativo e Judiciário publicarão anualmente os valores subsidiárias das entidades mencionadas e à participação destas em empresas privadas; (Redação dada do subsídio e da remuneração dos cargos e empregos públicos. (Incluído pela Emenda Constitucional pela Emenda Constitucional nº 18, de 2003) nº 18, de 2003)
 
 XXIV - as obras, serviços, compras e alienações do Estado serão contratados de §6º Lei disciplinará a aplicação de recursos orçamentários provenientes da economia acordo com o estabelecido na legislação federal específica; (Redação dada pela Emenda Constitucio- com despesas correntes em cada órgão, autarquia e fundação, para aplicação no desenvolvimento de nal nº 18, de 2003) programas de qualidade e produtividade, treinamento e desenvolvimento, modernização, reaparelha-
 
 XXV - as funções de confiança, exercidas exclusivamente por servidores ocupantes mento e racionalização do serviço público, inclusive sob a forma de adicional ou prêmio de produtivi- de cargo efetivo, e os cargos em comissão, a serem preenchidos por servidores de carreira nos casos, dade. (Incluído pela Emenda Constitucional nº 18, de 2003) condições e percentuais mínimos previstos em lei, destinam-se apenas às atribuições de direção, chefia §7º A remuneração dos servidores públicos organizados em carreira poderá ser fixada e assessoramento. (Redação dada pela Emenda Constitucional nº 18, de 2003) nos termos do § 3º deste artigo. (Incluído pela Emenda Constitucional nº 18, de 2003)
 
-**§1º** A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públi- Art. 33. São direitos dos servidores públicos: (Redação dada pela Emenda Constitu- cos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, cional nº 18, de 2003) símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos. (Reda- I – vencimento fixado em lei, sendo vedada sua vinculação para qualquer fim; (Reda- ção dada pela Emenda Constitucional nº 18, de 2003) ção dada pela Emenda Constitucional nº 18, de 2003)
+**§1º** A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públi- Art. 33. São direitos dos servidores públicos: (Redação dada pela Emenda Constitu- cos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, cional nº 18, de 2003) símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos. (Reda- I – vencimento fixado em lei, sendo vedada sua vinculação para qualquer fim; (Redação dada pela Emenda Constitucional nº 18, de 2003) ção dada pela Emenda Constitucional nº 18, de 2003)
 
 **§2º** A não observância do disposto nos incisos VIII e IX implicará a nulidade do ato II – garantia de remuneração não inferior ao salário mínimo; (Redação dada pela e a punição da autoridade responsável, nos termos da lei. (Redação dada pela Emenda Constitucional Emenda Constitucional nº 18, de 2003) nº 18, de 2003) III - gratificação natalina com base na remuneração integral ou no valor dos proventos
 
@@ -4529,7 +4529,7 @@ III - mediante procedimento de avaliação periódica de desempenho, na forma de
 
 **§2º** Invalidada por sentença judicial a demissão do servidor estável, será ele reintegra- Constitucional nº 25, de 2007) do, e o eventual ocupante da vaga, se estável, reconduzido ao cargo de origem, sem direito à indeniza- Art. 43. Integram o Sistema Organizacional da Segurança e da Defesa Social, sendo, ção, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo funcional e operacionalmente vinculados à orientação e ao planejamento da Secretaria de Estado da Segu- de serviço. (Redação dada pela Emenda Constitucional nº 18, de 2003) rança e da Defesa Social, os seguintes Órgãos: (Redação dada pela Emenda Constitucional nº 25, de 2007)
 
-**§3º** Extinto o cargo ou declarado a sua desnecessidade, o servidor estável ficará em I - Conselho Estadual da Segurança e da Defesa Social; (Incluído pela Emenda Cons- titucional nº 25, de 2007) disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento
+**§3º** Extinto o cargo ou declarado a sua desnecessidade, o servidor estável ficará em I - Conselho Estadual da Segurança e da Defesa Social; (Incluído pela Emenda Constitucional nº 25, de 2007) disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento
 
 II - Conselho Estadual de Trânsito; (Incluído pela Emenda Constitucional nº em outro cargo. (Redação dada pela Emenda Constitucional nº 18, de 2003) 25, de 2007)
 
@@ -4605,7 +4605,7 @@ IV - a assistência e o auxílio às pessoas que necessitem de socorro e orienta
 
 V - a segurança pessoal do Governador e do Vice-Governador, bem como de seus sistema proporcional, em escrutínio secreto e direto. familiares e dos locais de trabalho e de residência por eles utilizados; (Incluído pela Emenda Constitu- Art. 51. Salvo disposição constitucional em contrário, as deliberações da Casa e de cional nº 25, de 2007) suas Comissões serão tomadas por maioria de votos, presente a maioria absoluta de seus membros.
 
-VI - a assessoria militar às Presidências dos Poderes Legislativo e Judiciário, do Tri- bunal de Contas do Estado, do Ministério Público Estadual, da Defensoria Pública, bem como, à Prefei- SEÇÃO II tura Municipal da Capital do Estado; (Incluído pela Emenda Constitucional nº 25, de 2007, e com nova DAS ATRIBUIÇÕES DO PODER LEGISLATIVO redação dada pela Emenda Constitucional nº 38, de 2014) Art. 52. Cabe à Assembleia Legislativa, com a sanção do Governador do Estado, dispor sobre todas as matérias de competência do Estado especialmente sobre:
+VI - a assessoria militar às Presidências dos Poderes Legislativo e Judiciário, do Tribunal de Contas do Estado, do Ministério Público Estadual, da Defensoria Pública, bem como, à Prefei- SEÇÃO II tura Municipal da Capital do Estado; (Incluído pela Emenda Constitucional nº 25, de 2007, e com nova DAS ATRIBUIÇÕES DO PODER LEGISLATIVO redação dada pela Emenda Constitucional nº 38, de 2014) Art. 52. Cabe à Assembleia Legislativa, com a sanção do Governador do Estado, dispor sobre todas as matérias de competência do Estado especialmente sobre:
 
 VII - outras atividades compatíveis com seus objetivos, constantes em lei. (Incluído
 
@@ -4689,7 +4689,7 @@ XXII - autorizar e resolver definitivamente sobre empréstimos, acordos e convê
 
 XXIII - deliberar sobre intervenção nos Municípios, na forma prevista nesta Constituição; § 3º Na hipótese do inciso I, o Deputado poderá optar pela remuneração do mandato.
 
-XXIV - elaborar o seu plano plurianual, os dispositivos de suas diretrizes orçamen- tárias, para inclusão no Projeto de lei de diretrizes dos três Poderes e sua proposta de orçamento anual. SEÇÃO IV
+XXIV - elaborar o seu plano plurianual, os dispositivos de suas diretrizes orçamentárias, para inclusão no Projeto de lei de diretrizes dos três Poderes e sua proposta de orçamento anual. SEÇÃO IV
 
 **§1º** Nos casos previstos nos incisos V e VI, funcionará como Presidente o do Tribunal DAS REUNIÕES de Justiça, limitando-se a condenação, que somente será proferida por dois terços dos votos da Assem- Art. 59. A Assembleia Legislativa reunir-se-á, na Capital do Estado, anualmente, de bleia, à perda do cargo, com inabilitação, por oito anos, para o exercício de função pública, sem prejuízo 1º de fevereiro a 30 de junho e de 1º de agosto a 20 de dezembro, podendo neste ínterim, se reunir de das demais sanções judiciais cabíveis. forma itinerante em ponto diverso do território paraibano, por deliberação da maioria absoluta dos seus
 
@@ -4809,7 +4809,7 @@ Emenda Constitucional nº 06, de 1994) §1º Resolução de iniciativa da Mesa d
 
 **§4º** As Medidas Provisórias, ressalvado o disposto nos §§ 11 e 12, perderão eficácia, o funcionamento da Procuradoria, estendendo-se aos seus integrantes os direitos, deveres e vedações desde a edição, se não forem convertidas em lei no prazo de 60 (sessenta) dias, prorrogável, nos termos atinentes aos Procuradores do Estado. do § 8°, uma vez por igual período, devendo a Assembleia Legislativa disciplinar, por decreto legislati- §2º A Procuradoria é dirigida por um Procurador-Chefe, com posicionamento hierár- vo, as relações jurídicas delas decorrentes. (Redação dada pela Emenda Constitucional nº 36, de 2014) quico de Secretário do Poder Legislativo, nomeado em Comissão pela Mesa Diretora.(Redação dada
 
-**§5º** O prazo a que se refere o §4° contar-se-á da publicação da Medida Provisória, sus- pela Emenda Constitucional nº 17, de 2003) pendendo-se durante os períodos de recesso da Assembleia Legislativa. (Incluído pela Emenda Consti- tucional nº 36, de 2014) SEÇÃO VIII
+**§5º** O prazo a que se refere o §4° contar-se-á da publicação da Medida Provisória, sus- pela Emenda Constitucional nº 17, de 2003) pendendo-se durante os períodos de recesso da Assembleia Legislativa. (Incluído pela Emenda Constitucional nº 36, de 2014) SEÇÃO VIII
 
 **§6º** A deliberação da Comissão de Constituição, Justiça e Redação sobre o mérito das DA FISCALIZAÇÃO CONTÁBIL, FINANCEIRA E ORÇAMENTÁRIA Medidas Provisórias dependerá de juízo prévio sobre o atendimento de seus pressupostos constitucio- Art. 70. A fiscalização contábil, financeira, orçamentária, operacional e patrimonial nais. (Incluído pela Emenda Constitucional nº 36, de 2014) do Estado e das entidades da administração direta e indireta, quanto à legalidade, legitimidade, econo-
 
@@ -5025,7 +5025,7 @@ a) os Secretários de Estado, o Procurador-Geral do Estado, o Defensor Público-
 
 b) nos crimes comuns e de responsabilidade, o Vice-Governador, os Deputados Es- que couber, o disposto na lei penal, orgânica e processual militar da União. taduais, os Juízes Estaduais, os membros do Ministério Público, da Procuradoria-Geral do Estado, da Parágrafo único. Qualquer modificação na constituição e organização da Justiça Mi- Defensoria Pública e os Prefeitos, ressalvada a competência da Justiça Eleitoral; (VIDE ADIn nº 469) litar dependerá de proposta do Tribunal de Justiça.
 
-c) os “habeas-corpus” quando o coator ou o paciente for juiz de primeiro grau, Depu- tado Estadual, Vice-Governador, membros da Procuradoria-Geral de Justiça, do Estado ou da Defensoria SEÇÃO VIII Pública, Prefeitos Municipais, Auditor e Juízes do Conselho Especial ou Permanente da Justiça Militar; DAS FINANÇAS
+c) os “habeas-corpus” quando o coator ou o paciente for juiz de primeiro grau, Deputado Estadual, Vice-Governador, membros da Procuradoria-Geral de Justiça, do Estado ou da Defensoria SEÇÃO VIII Pública, Prefeitos Municipais, Auditor e Juízes do Conselho Especial ou Permanente da Justiça Militar; DAS FINANÇAS
 
 d) os mandados de segurança e “habeas-data” contra atos e omissões do Governador Art. 116. O Tribunal de Justiça elaborará sua proposta orçamentária dentro dos limites do Estado, dos Secretários de Estado, da Assembleia Legislativa e de seus órgãos, do Tribunal de Con- estipulados conjuntamente com os demais Poderes, observando a lei de diretrizes orçamentárias. tas e de seus órgãos, do Tribunal de Contas dos Municípios e de órgãos; (Redação dada pela Emenda Art. 117. Os recursos correspondentes às dotações orçamentárias, compreendidos os cré- Constitucional nº 05, de 1994) ditos suplementares e especiais destinados aos órgãos do Poder Judiciário, serão colocados à sua disposição,
 
@@ -5105,7 +5105,7 @@ d) aposentadoria com proventos integrais, sendo compulsória, por invalidez ou a
 
 e) pensão integral por morte, reajustável sempre que forem elevados os vencimentos Art. 134. A competência, atribuições e encargos conferidos por esta Constituição e por e proventos dos membros ativos e inativos e na mesma base. lei à Procuradoria-Geral do Estado serão exercidos privativamente pelos Procuradores do Estado sub-
 
-II – elaboração da lista tríplice dentre integrantes da carreira para a escolha do Pro- metidos a regime jurídico especial e organizados em carreira composta exclusivamente por cargos de curador-Geral de Justiça pelo Governador do Estado, para mandato de dois anos, permitida uma recon- provimento efetivo, observado o disposto nos arts. 37, XII; 39, §1º; 132 e 135, da Constituição Federal. dução por igual período; Art. 135. A estrutura organizacional, a competência, as atribuições e o funcionamento
+II – elaboração da lista tríplice dentre integrantes da carreira para a escolha do Prometidos a regime jurídico especial e organizados em carreira composta exclusivamente por cargos de curador-Geral de Justiça pelo Governador do Estado, para mandato de dois anos, permitida uma recon- provimento efetivo, observado o disposto nos arts. 37, XII; 39, §1º; 132 e 135, da Constituição Federal. dução por igual período; Art. 135. A estrutura organizacional, a competência, as atribuições e o funcionamento
 
 III – destituição do Procurador-Geral de Justiça por deliberação da maioria absoluta e da Procuradoria-Geral do Estado e o Estatuto próprio dos Procuradores do Estado serão dispostos em por voto secreto da Assembleia Legislativa; lei complementar, obedecendo aos seguintes princípios:
 
@@ -5207,7 +5207,7 @@ III - dois membros indicados pela ASPAS, nomeados pelo Governador do Estado para
 
 ##### SEÇÃO III §2º Lei complementar definirá a organização e o funcionamento do Conselho Estadu- DA DEFENSORIA PÚBLICA al de Justiça. (VIDE ADIn nº 185)
 
-**Art. 140.** A Defensoria Pública é instituição permanente e essencial à função jurisdi- cional do Estado, incumbindo-lhe a orientação e a prestação da assistência jurídica integral e gratuita SEÇÃO V aos necessitados na forma da lei, em todos os graus de jurisdição. PARTE GERAL
+**Art. 140.** A Defensoria Pública é instituição permanente e essencial à função jurisdicional do Estado, incumbindo-lhe a orientação e a prestação da assistência jurídica integral e gratuita SEÇÃO V aos necessitados na forma da lei, em todos os graus de jurisdição. PARTE GERAL
 
 **Parágrafo único.** Lei complementar organizará a Defensoria Pública e prescreverá Art. 148. Às carreiras disciplinadas no Capítulo IV deste Título aplica-se o princípio normas gerais para sua organização em cargos de carreira, com prerrogativas e deveres adequados, da isonomia salarial e terão os seus reajustes fixados na mesma época, atribuindo-se idênticos índices provida a classe inicial, mediante concurso público de provas e títulos, assegurada a seus integrantes percentuais. a garantia da inamovibilidade e vedado o exercício da advocacia fora das atribuições institucionais. Art. 149. O advogado é indispensável à administração da justiça, sendo inviolável por
 
@@ -5285,7 +5285,7 @@ d) livros, jornais, periódicos e o papel destinado a sua impressão. ocorrênci
 
 **§4º** Qualquer anistia ou remissão que envolva matéria tributária ou previdenciária só Federal, a lei orientará a seletividade do imposto de que trata o inciso II deste artigo, aos fins de baratea- poderá ser concedida através de lei específica, estadual ou municipal. mento das substâncias alimentícias, de flexibilidade de funcionamento da microempresa e da facilidade
 
-**§5º** As normas do processo administrativo fiscal subordinam-se ao princípio da re- de consumo energético das populações carentes. serva legal. §7º Com exceção dos impostos de que tratam o inciso II deste artigo e os arts. 153, I e
+**§5º** As normas do processo administrativo fiscal subordinam-se ao princípio da rede consumo energético das populações carentes. serva legal. §7º Com exceção dos impostos de que tratam o inciso II deste artigo e os arts. 153, I e
 
 **Art. 158.** A concessão de isenção fiscal ou qualquer outro benefício por dispositivo II, e 156, III, da Constituição Federal, nenhum outro tributo incidirá sobre operações relativas a energia legal, ressalvada a concedida por prazo certo ou sob condição, terá os seus efeitos avaliados durante o elétrica, combustíveis líquidos e gasosos, lubrificantes e minerais do país. primeiro ano de cada legislatura, pela Assembleia Legislativa ou pelas Câmaras Municipais, nos termos Art. 160. Cabe a lei complementar federal, relativamente ao imposto de que trata o de lei complementar federal. inciso II do art. 164:
 
@@ -5471,7 +5471,7 @@ d) estímulo à propriedade familiar e à associação comunitária para fins de
 
 **Art. 182.** O Estado isentará de tributos as máquinas e implementos agrícolas do pe- Art. 191. O Estado apoiará e incentivará o turismo, como atividade econômica, reco- queno produtor rural e da micro e pequena empresa, inclusive, veículos utilizados no transporte de sua nhecendo-o como forma de promoção e desenvolvimento social e cultural. produção. Art. 192. O Estado, juntamente com os segmentos envolvidos no setor, definirá a
 
-**Art. 183.** O Estado dispensará às micro e pequenas empresas tratamento diferenciado, política estadual de turismo, observadas as seguintes diretrizes e ações: favorecido e simplificado, referente a obrigações tributárias, creditícias e desenvolvimento empresarial. I - adoção de plano integrado e permanente, estabelecido em lei, para o desenvolvi- mento do turismo no Estado, observado o princípio da regionalização;
+**Art. 183.** O Estado dispensará às micro e pequenas empresas tratamento diferenciado, política estadual de turismo, observadas as seguintes diretrizes e ações: favorecido e simplificado, referente a obrigações tributárias, creditícias e desenvolvimento empresarial. I - adoção de plano integrado e permanente, estabelecido em lei, para o desenvolvimento do turismo no Estado, observado o princípio da regionalização;
 
 CAPÍTULO II II - desenvolvimento da infraestrutura e a conservação dos parques estaduais, reservas DA POLÍTICA URBANA biológicas, inscrições e pegadas rupestres, cavernas, bem como todo potencial natural que venha a ser
 
@@ -5687,7 +5687,7 @@ V - os conjuntos urbanos e sítios de valor histórico, paisagístico, artístic
 
 **Art. 219.** Caberá ao Estado utilizar-se do seu sistema de comunicação e do seu sistema dades potencialmente causadoras de degradação do meio ambiente. estadual de educação como meios de preservação, dinamização e divulgação da cultura estadual e nacional. Art. 229. A zona costeira, no território do Estado da Paraíba, é patrimônio ambiental,
 
-**Art. 220.** Os danos e as ameaças ao patrimônio cultural serão punidos, na forma da lei. cultural, paisagístico, histórico e ecológico, na faixa de quinhentos metros de largura, a partir da pre- amar de sizígia para o interior do continente, cabendo ao órgão estadual de proteção ao meio ambiente
+**Art. 220.** Os danos e as ameaças ao patrimônio cultural serão punidos, na forma da lei. cultural, paisagístico, histórico e ecológico, na faixa de quinhentos metros de largura, a partir da preamar de sizígia para o interior do continente, cabendo ao órgão estadual de proteção ao meio ambiente
 
 ##### SEÇÃO III sua defesa e preservação, na forma da lei. DO DESPORTO §1º O Plano Diretor dos Municípios da faixa costeira disciplinará as construções,
 
@@ -5709,7 +5709,7 @@ CAPÍTULO III d) excetua-se do disposto nas alíneas anteriores, a área do port
 
 **§3º** O Estado destinará dotação mínima de dois e meio por cento de sua receita or- Art. 231. O Estado estabelecerá plano de proteção ao meio ambiente, adotando medidas çamentária anual como renda de sua privativa administração para o fomento ao ensino, à pesquisa indispensáveis à utilização racional da natureza e à redução da poluição causada pela atividade humana. científica e tecnológica. Art. 232. É vedado o depósito de lixo atômico não produzido no Estado e a instalação
 
-**Art. 225.** O Governo do Estado promoverá e apoiará programas de formação de re- de usinas nucleares no território paraibano.
+**Art. 225.** O Governo do Estado promoverá e apoiará programas de formação de rede usinas nucleares no território paraibano.
 
 20 João Pessoa - Quarta-feira, 13 de Novembro de 2019 Diário Oficial
 
@@ -5749,7 +5749,7 @@ III - respeito aos valores éticos e sociais da pessoa e da família. §3º A pr
 
 **§1º** O Conselho de Comunicação Social será regulamentado por lei complementar. das entidades não governamentais.
 
-**§2º** A criação e funcionamento do Conselho de Comunicação Social serão instituídos, §2º A lei disporá acerca da organização, composição e funcionamento do Conselho, nos termos da lei. garantindo a participação de representantes do Poder Judiciário, Ministério Público, Ordem dos Ad- vogados do Brasil – Seccional Paraíba, da Procuradoria da Defensoria Pública, dos Órgãos Públicos
+**§2º** A criação e funcionamento do Conselho de Comunicação Social serão instituídos, §2º A lei disporá acerca da organização, composição e funcionamento do Conselho, nos termos da lei. garantindo a participação de representantes do Poder Judiciário, Ministério Público, Ordem dos Advogados do Brasil – Seccional Paraíba, da Procuradoria da Defensoria Pública, dos Órgãos Públicos
 
 CAPÍTULO VI responsáveis pela política social relacionada à infância à adolescência, assim como, e com igual núme- DOS RECURSOS HÍDRICOS E MINERAIS ro, de representantes dos movimentos populares de defesa dos direitos da criança e do adolescente em
 
@@ -5849,7 +5849,7 @@ Emenda Constitucional nº 19, de 2006) Art. 266. O Estado manterá suas atuais i
 
 **Art. 259.** Incumbe ao Estado, conjuntamente com os Municípios, realizar censo para Executivo em caráter permanente, ou em caráter de substituição por período superior a 1 (um) ano. levantamento do número de deficientes, de suas condições socioeconômicas, culturais e profissionais e Art. 276. Integram o Conselho Consultivo, na condição de membros efetivos, para o das causas das deficiências, para orientação de planejamento de ações públicas. exercício de um mandato de 3 (três) anos, permitida a recondução uma só vez, sete cidadãos brasileiros
 
-**Art. 260.** A lei disporá sobre a adaptação dos logradouros, dos edifícios de uso públi- com mais de 35 (trinta e cinco) anos de idade e de notório saber, assim indicados: (Redação dada pela co e dos veículos de transporte coletivo, a fim de se garantir o acesso adequado às pessoas portadoras de Emenda Constitucional nº 38, de 2014) deficiência, conforme o disposto no art. 23 da Constituição Federal, num prazo máximo de cinco anos, I- 1 (um) pelo Ministério Público do Estado; (Redação dada pela Emenda Constitu- a partir da promulgação desta Constituição. cional nº 38, de 2014)
+**Art. 260.** A lei disporá sobre a adaptação dos logradouros, dos edifícios de uso públi- com mais de 35 (trinta e cinco) anos de idade e de notório saber, assim indicados: (Redação dada pela co e dos veículos de transporte coletivo, a fim de se garantir o acesso adequado às pessoas portadoras de Emenda Constitucional nº 38, de 2014) deficiência, conforme o disposto no art. 23 da Constituição Federal, num prazo máximo de cinco anos, I- 1 (um) pelo Ministério Público do Estado; (Redação dada pela Emenda Constitua partir da promulgação desta Constituição. cional nº 38, de 2014)
 
 **Art. 261.** O provimento dos cargos das unidades policiais especializadas relativas à II - 1 (um) pela Defensoria Pública do Estado; (Redação dada pela Emenda Consti- mulher dar-se-á, preferencialmente, por servidores do sexo feminino. tucional nº 38, de 2014)
 
@@ -5873,7 +5873,7 @@ Emenda Constitucional nº 38, de 2014) pelo Tribunal de Justiça do Estado.
 
 **Art. 281.** Ficam asseguradas as vantagens de que tratam as Leis nº 4.650 de 29 de no- serviço prestado ao Poder Público, fará jus à transferência ou transposição para cargo, emprego vembro de 1984, e 4.835 de 01 de julho de 1986, independentemente de outros benefícios que venham ou função, correspondente ou compatível com sua graduação e capacitação, de nível médio ou a ser estabelecidos. superior. (VIDE ADIn nº 469)
 
-**Art. 282.** As Comissões de Licitação de obras e serviços de órgãos da Administra- Art. 8º Os servidores públicos civis do Estado, da administração direta, autárquica e fun- ção Estadual terão como membro um representante indicado pelo Sindicato da Construção Civil, na dacional, em exercício na data da promulgação da Constituição Federal, há pelo menos cinco anos, e que sua jurisdição. não tenham sido admitidos na forma regulada no seu art. 37, são considerados estáveis no serviço público.
+**Art. 282.** As Comissões de Licitação de obras e serviços de órgãos da Administra- Art. 8º Os servidores públicos civis do Estado, da administração direta, autárquica e função Estadual terão como membro um representante indicado pelo Sindicato da Construção Civil, na dacional, em exercício na data da promulgação da Constituição Federal, há pelo menos cinco anos, e que sua jurisdição. não tenham sido admitidos na forma regulada no seu art. 37, são considerados estáveis no serviço público.
 
 **§1º** Fica proibido, para efeito de licitação, a junção de várias obras num mesmo pro- §1º O disposto neste artigo não se aplica aos ocupantes de cargos, funções e empregos cesso licitatório. de confiança ou em comissão, nem aos que a lei declare de livre exoneração, cujo tempo de serviço não
 
@@ -5925,9 +5925,9 @@ Diário Oficial João Pessoa - Quarta-feira, 13 de Novembro de 2019 23
 
 **§2º** Os Assistentes Jurídicos, Advogados do Quadro Especial e do Quadro Permanen- Art. 44. Procedida à atualização de que tratam os artigos anteriores, e até a data da te que, na data acima, tenham lotação ou prestem serviços junto à Procuradoria de Assistência Judiciá- publicação de lei complementar estadual que dispuser sobre o sistema de remuneração do servidor ria, integram a Defensoria Pública. público, os salários, vencimentos, soldos e proventos dos servidores civis e militares da administração
 
-**Art. 25.** As obras e projetos em fase de implantação pelo Poder Público estadual na direta, das autarquias e das fundações públicas estaduais, serão reajustados, trimestralmente, em per- orla marítima e áreas de preservação ambiental, diretamente ou sob sua delegação, concessão ou per- centual igual à variação acumulada do índice de Preços ao Consumidor (IPC) verificada nos três meses missão, feitos sem autorização legislativa e em desacordo com os princípios desta Constituição, terão o anteriores, deduzidas as antecipações a que se refere o art. 34, XVIII, desta Constituição. prazo de noventa dias, a contar da data da promulgação desta, para promover a sua efetiva regulariza- Art. 45. Sempre que a variação do IPC verificada no mês anterior for superior a 5% ção, sob pena de nulidade das licenças concedidas e o consequente embargo da obra, sem indenização (cinco por cento), os vencimentos de que tratam o artigo antecedente serão reajustados, a título de ante- de qualquer benfeitoria realizada. cipação, pelo percentual correspondente a este excedente.
+**Art. 25.** As obras e projetos em fase de implantação pelo Poder Público estadual na direta, das autarquias e das fundações públicas estaduais, serão reajustados, trimestralmente, em per- orla marítima e áreas de preservação ambiental, diretamente ou sob sua delegação, concessão ou percentual igual à variação acumulada do índice de Preços ao Consumidor (IPC) verificada nos três meses missão, feitos sem autorização legislativa e em desacordo com os princípios desta Constituição, terão o anteriores, deduzidas as antecipações a que se refere o art. 34, XVIII, desta Constituição. prazo de noventa dias, a contar da data da promulgação desta, para promover a sua efetiva regulariza- Art. 45. Sempre que a variação do IPC verificada no mês anterior for superior a 5% ção, sob pena de nulidade das licenças concedidas e o consequente embargo da obra, sem indenização (cinco por cento), os vencimentos de que tratam o artigo antecedente serão reajustados, a título de ante- de qualquer benfeitoria realizada. cipação, pelo percentual correspondente a este excedente.
 
-**Art. 26.** O Tribunal de Justiça proporá a alteração da organização e da divisão judi- ciárias, no prazo máximo de cento e vinte dias, contado da promulgação desta Constituição, cabendo Parágrafo único. O disposto neste artigo aplicar-se-á a partir da promulgação à Assembleia Legislativa sobre ela deliberar em prazo não superior a cento e vinte dias, contado do desta Constituição. recebimento da mensagem. ( VIDE ADIn nº 469) Art. 46. O Poder Executivo promoverá, automática e imediatamente, a revisão e ni-
+**Art. 26.** O Tribunal de Justiça proporá a alteração da organização e da divisão judiciárias, no prazo máximo de cento e vinte dias, contado da promulgação desta Constituição, cabendo Parágrafo único. O disposto neste artigo aplicar-se-á a partir da promulgação à Assembleia Legislativa sobre ela deliberar em prazo não superior a cento e vinte dias, contado do desta Constituição. recebimento da mensagem. ( VIDE ADIn nº 469) Art. 46. O Poder Executivo promoverá, automática e imediatamente, a revisão e ni-
 
 **Art. 27.** (Revogado pela Emenda Constitucional nº 39, de 2014) velamento de vencimentos das categorias funcionais indicadas no TÍTULO IV da Constituição Federal,
 
@@ -5957,7 +5957,7 @@ II - cinquenta por cento para as regiões do Semiárido e do Sertão.
 
 **§2º** Serão beneficiárias desta concessão as microempresas, cujos débitos fiscais, ins-
 
-**Art. 35.** Aos servidores ocupantes de cargos na administração direta, indireta, autár- quica ou fundacional, até a data da instalação da Assembleia Estadual Constituinte, são assegurados critos ou não na dívida ativa, incidam sobre o período entre vinte e sete de junho de 1985 e vinte e quatro todos os direitos e vantagens constantes de seus Planos de Classificação de Cargos e Salários, bem como de agosto de 1989. aqueles decorrentes de decisão judicial. §3º Os benefícios de que trata este artigo não se estendem aos débitos quitados e aos
+**Art. 35.** Aos servidores ocupantes de cargos na administração direta, indireta, autárquica ou fundacional, até a data da instalação da Assembleia Estadual Constituinte, são assegurados critos ou não na dívida ativa, incidam sobre o período entre vinte e sete de junho de 1985 e vinte e quatro todos os direitos e vantagens constantes de seus Planos de Classificação de Cargos e Salários, bem como de agosto de 1989. aqueles decorrentes de decisão judicial. §3º Os benefícios de que trata este artigo não se estendem aos débitos quitados e aos
 
 **Parágrafo único.** Os direitos e vantagens a que se refere o caput deste artigo não devedores que sejam Deputados Estaduais Constituintes. poderão ser cumulativos com direitos e vantagens assemelhados, outorgados por esta Constituição, Art. 51. Os limites do Município do Conde, criados pela Lei nº 3.107, de 18 de no- ressalvado o direito de opção do interessado mediante requerimento encaminhado ao setor de pessoal vembro de 1963, passam a figurar na forma adiante descrita: do órgão ao qual esteja vinculado o servidor. Ao Norte: divisa de Conde com o Município de João Pessoa, que tem início com a
 
@@ -6051,6 +6051,6 @@ VIII - passe livre em linhas municipais e intermunicipais regulares de ônibus o
 
 **§3º** A partir da data do reingresso no cargo anterior, o funcionário passará a figurar em último lugar na lista para promoção por antiguidade, não importando o tempo de serviço prestado, e só poderá ser promovido por merecimento, após decorridos dois anos de exercício no cargo.
 
-**§4º** Aos servidores aposentados, que tenham sido prejudicados por fatos assemelha- dos, cabe também o direito de recorrer.
+**§4º** Aos servidores aposentados, que tenham sido prejudicados por fatos assemelhados, cabe também o direito de recorrer.
 
-**Art. 71.** Ficam assegurados ao funcionário ativo e inativo da Secretaria das Finan- ças que, na conformidade da legislação então vigente, tenha exercido as funções de Tesoureiro ou de
+**Art. 71.** Ficam assegurados ao funcionário ativo e inativo da Secretaria das Finanças que, na conformidade da legislação então vigente, tenha exercido as funções de Tesoureiro ou de

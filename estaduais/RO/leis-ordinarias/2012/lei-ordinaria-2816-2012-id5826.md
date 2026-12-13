@@ -175,11 +175,11 @@ IV - a obrigação do concedente de prorrogar de ofício a vigência do convemo,
 
 V - a prerrogativa do Estado, exercida pelo órgão ou entidade responsável pelo programa, de conservar a autoridade normativa e exercer controle e fiscalização sobre a execução, bem como de assumir ou transferir a responsabilidade pelo mesmo, no caso de paralisação ou de fato relevante que venha a ocorrer, de modo a evitar a descontinuidade do serviço;
 
-VI - a classificação funcional-programática e econômica da despesa, mencionando- se o número e data da Nota de Empenho ou Nota de Movimentação de Crédito;
+VI - a classificação funcional-programática e econômica da despesa, mencionando-se o número e data da Nota de Empenho ou Nota de Movimentação de Crédito;
 
 VII - a liberação de recursos, obedecendo ao cronograma de desembolso constante do Plano de Trabalho; '- -,
 
-VIII - a obrigatoriedade de o convenente apresentar relatórios de execução físico- financeira e prestar contas dos recursos recebiços, no pI:,azo,máximo de sessenta dias, contados da data do-término da vigência, observada' a forintprevista nesta Lei; 1//
+VIII - a obrigatoriedade de o convenente apresentar relatórios de execução físico-financeira e prestar contas dos recursos recebiços, no pI:,azo,máximo de sessenta dias, contados da data do-término da vigência, observada' a forintprevista nesta Lei; 1//
 
 IX - a definição do direito de propriedade dos bens remanescentes na data da conclusão ou extinção do instrumento, e que, em razão deste, tenham sido adquiridos, produzidos, transformados ou construídos, respeitado o disposto na legislação pertinente;
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/33544"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1983/33544/33544_texto_integral.pdf"
 sha256_fonte: "f0501c2f41512e4e16a5854cbadce1b0d06baeb73a4bbdb64a8d61d1b81eb3b0"
-sha256_texto: "148e8f30a4727317e27f738937084d75bce93d5f3a63b0687d566f80e71f37ee"
+sha256_texto: "46584f387caecb3a7f95fa9f0ec09425427cd59ef19ae86a7ea2b9843b4f7e9f"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Artigo 3º** – Para a aquisição da faixa, o preço mínimo será o constante do protocolado nº 35.711, de 25 de novembro de 1981, em nome de Jorge Arantes Bastos, que deverá ser atualizado, antes da lavratura da escritura.
 
-**Artigo 4º** – O pagamento do preço a que se refere o artigo anterior deverá ser feito à vista, dentro de até 30 (trinta) dias, contados da data da publicação desta lei, outorgando- se em seguida, a respectiva escritura.
+**Artigo 4º** – O pagamento do preço a que se refere o artigo anterior deverá ser feito à vista, dentro de até 30 (trinta) dias, contados da data da publicação desta lei, outorgando-se em seguida, a respectiva escritura.
 
 Parágrafo Único – Não sendo recolhido o preço devido no prazo estabelecido no “caput” deste artigo, o terreno será reavaliado para atualização do preço.
 

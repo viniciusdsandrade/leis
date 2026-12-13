@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.itapetinga.ba.leg.br/norma/3450"
 fonte_texto: "https://sapl.itapetinga.ba.leg.br/media/sapl/public/normajuridica/1990/3450/lei_organica_-_atualizada_ate_jan-2025.pdf"
 sha256_fonte: "00185e58b115c61d0c49ca20494c1a7e18309ee0556813a0c7d96d066bf8bf6c"
-sha256_texto: "3dae78bc96a4ccb97109c3eb84caa3774711724d361c280c14ab820ccfeaf354"
+sha256_texto: "673e8f03279e8ebb15cd5949e96379d30044e96b8bf6e05601602f85aaed54b5"
 baixado_em: "2026-10-15"
 ---
 
@@ -203,7 +203,7 @@ XII – o combate a violência contra a mulher terá caráter permanente.
 
 **§ 4º** - A criação, a organização e a supressão de distritos dar-se-á por Lei Municipal, observada a Legislação Estadual.
 
-**§ 5º** - Qualquer alteração territorial só poderá ser feita na forma da lei complementar estadual, preservando-se a continuidade e a unidade histórico- cultural do ambiente urbano, dependente de consulta prévia às populações interessadas, mediante plebiscito.
+**§ 5º** - Qualquer alteração territorial só poderá ser feita na forma da lei complementar estadual, preservando-se a continuidade e a unidade histórico-cultural do ambiente urbano, dependente de consulta prévia às populações interessadas, mediante plebiscito.
 
 #### CAPÍTULO II DA COMPETÊNCIA DO MUNICÍPIO
 
@@ -297,7 +297,7 @@ Parágrafo Único – A cooperação do Município com a União e o Estado, tend
 
 **Art. 8º** - É vedado ao Município:
 
-I – estabelecer cultos religiosos ou igrejas, subvenciona-las, embaraçar- lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público;
+I – estabelecer cultos religiosos ou igrejas, subvenciona-las, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público;
 
 II – recusar fé aos documentos públicos;
 
@@ -1145,7 +1145,7 @@ XXXI – estabelecer a divisão administrativa do Município de acordo com a lei
 
 XXXII – solicitar o auxílio das autoridades policiais do Estado para garantia do cumprimento dos seus atos;
 
-XXXIII – solicitar obrigatoriamente autorização à Câmara para ausentar- se do Município por tempo superior a 15 (quinze) dias;
+XXXIII – solicitar obrigatoriamente autorização à Câmara para ausentar-se do Município por tempo superior a 15 (quinze) dias;
 
 XXXIV – adotar providencias para a conservação e salvaguarda do patrimônio municipal;
 
@@ -1961,7 +1961,7 @@ II – valorização dos vínculos familiares e comunitários;
 
 III – participação da sociedade, mediante organizações representativas, na formulação de políticas e programas, bem como no acompanhamento e fiscalização de sua execução.
 
-**§ 2º** - O Município estimulará, por meio de apoio técnico, programas sócio- educativos destinados aos carentes, de responsabilidade de entidades beneficentes.
+**§ 2º** - O Município estimulará, por meio de apoio técnico, programas sócio-educativos destinados aos carentes, de responsabilidade de entidades beneficentes.
 
 Art.146- Fica criado o Conselho Municipal da Criança e do Adolescente, que será responsável pela formulação da política de ação municipal no setor.
 

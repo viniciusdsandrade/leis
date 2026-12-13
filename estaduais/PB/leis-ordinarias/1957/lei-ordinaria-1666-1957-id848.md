@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 1.666 de 13 de de 19 57 março a cargo e funções publi - cas e da outras providencias.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l0 - Fica criado o cargo de Administra- dor do Estádio Padrão piẠạ do Quadro Único do Estado, com lota ção fixada na Secretaria de Educação e Cultura.
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l0 - Fica criado o cargo de Administrador do Estádio Padrão piẠạ do Quadro Único do Estado, com lota ção fixada na Secretaria de Educação e Cultura.
 
 **Art. 20** - Ficam criadas as funções de Serven te, referência 1, e de Vigia, referência 2, con lotação fixada na Secretaria de Educação e Cultura.
 

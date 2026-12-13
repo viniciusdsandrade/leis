@@ -21,9 +21,9 @@ LEI N. 2.444 de 12 de Outubro de 19 61 Autoriza g Govêrno do Estado a elevar a 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 
-**Art. 1º** - Fica o Governo do Estado autorizado a elevar de C$ 21.000,00 (vinte e um mi1 cruzeiros) para C$ 50.000,00 (cin- quenta mil cruzeiros), a subvenção anual da Escola Normal Regional, de Santa Luzia.
+**Art. 1º** - Fica o Governo do Estado autorizado a elevar de C$ 21.000,00 (vinte e um mi1 cruzeiros) para C$ 50.000,00 (cinquenta mil cruzeiros), a subvenção anual da Escola Normal Regional, de Santa Luzia.
 
-**Art. 22** - É autorizado ainda o Govêrno do Estado a a- brir crédito especial de ($ 29.000,00 (vinte e nove mil cruzeiros), para o cumprimento da presente Lei no corrente exercício financeiro.
+**Art. 22** - É autorizado ainda o Govêrno do Estado a abrir crédito especial de ($ 29.000,00 (vinte e nove mil cruzeiros), para o cumprimento da presente Lei no corrente exercício financeiro.
 
 **Art. 3º** - A presente Lei entrará em vigor a partir de 1º de Janeiro do corrente ano, revogadas as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraípa, em João Pes - soa, 12 de outubro de 1961; 722 da Proclamação da República. Ma do tua d. 00.
 

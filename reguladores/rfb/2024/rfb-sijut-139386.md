@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139386
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139386/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139386"
-sha256_texto: "0e88e60df44989de7bec6c3e8dd64276504d1fd3c8fca260fcceddd0c16acd6d"
+sha256_texto: "43fff071ceaeb10eb88eef10fb2ce0429412882ad522f505a15ac8b17508f7d3"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98212, de 18 de julho de 2024
@@ -71,7 +71,7 @@ a) A posição mais específica prevalece sobre as mais genéricas. Todavia, qua
 
 sortidos acondicionados para venda a retalho, tais posições devem considerar-se, em relação a esses produtos ou artigos, como igualmente específicas, ainda que uma delas apresente uma descrição mais precisa ou completa da mercadoria. [...] (grifou-se) 16. As Nesh referentes à RGI 3 a) fornecem subsídios importantes para a interpretação do critério da “posição mais específica”: III) O primeiro método de classificação é expresso pela Regra 3 a), em virtude da qual a posição mais específica deve prevalecer sobre as posições de alcance mais geral. IV) Não é possível estabelecer princípios rigorosos que permitam determinar se uma posição é mais específica que uma outra em relação às mercadorias apresentadas; pode, contudo, dizer-se de modo geral:
 
-a) Que uma posição que designa nominalmente um artigo em particular é mais específica que uma posição que compreenda uma família de artigos: por exemplo, os aparelhos ou máquinas de barbear e as máquinas de tosquiar, com motor elétrico incorporado, classificam- se na posição 85.10 e não na 84.67 (ferramentas com motor elétrico incorporado, de uso manual) ou na posição 85.09 (aparelhos eletromecânicos com motor elétrico incorporado, de uso doméstico).
+a) Que uma posição que designa nominalmente um artigo em particular é mais específica que uma posição que compreenda uma família de artigos: por exemplo, os aparelhos ou máquinas de barbear e as máquinas de tosquiar, com motor elétrico incorporado, classificam-se na posição 85.10 e não na 84.67 (ferramentas com motor elétrico incorporado, de uso manual) ou na posição 85.09 (aparelhos eletromecânicos com motor elétrico incorporado, de uso doméstico).
 
 b) Que deve considerar-se como mais específica a posição que identifique mais claramente, e com uma descrição mais precisa e completa, a mercadoria considerada. Podem citar-se como exemplos deste último tipo de mercadorias: 1) Os tapetes tufados de matérias têxteis reconhecíveis como próprios para automóveis devem ser classificados não como acessórios de automóveis da posição 87.08, mas na posição 57.03, onde se incluem mais especificamente. 2) Os vidros de segurança não emoldurados que consistam em vidros temperados ou formados por folhas contracoladas, reconhecíveis para serem utilizados em veículos aéreos, mas que não tenham sido trabalhados para além da forma apropriada, devem ser
 

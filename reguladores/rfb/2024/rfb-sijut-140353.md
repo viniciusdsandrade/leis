@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140353
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140353/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140353"
-sha256_texto: "d82ab3029fc7dca7aaacf156252100dd0afd6fd1170e8002c0de04cf3ecfcb99"
+sha256_texto: "e6b2ce8e78b9e03eb5d9e8290d3a7112f686b9215a2211fb0ec37cd1532c0994"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98271, de 30 de agosto de 2024
@@ -140,7 +140,7 @@ Regra Geral Interpretativa 3.
 
 25. Isso posto, segue-se a análise do enquadramento na NCM com base nas diretrizes estabelecidas na RGI/SH nº 3:
 
-REGRA 3 Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar- se da forma seguinte:
+REGRA 3 Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar-se da forma seguinte:
 
 a) A posição mais específica prevalece sobre as mais genéricas. Todavia, quando duas ou mais posições se refiram, cada uma delas, a apenas uma parte das matérias constitutivas de um produto misturado ou de um artigo composto, ou a apenas um dos componentes de sortidos acondicionados para venda a retalho, tais posições devem considerar-se, em relação a esses produtos ou artigos, como igualmente específicas, ainda que uma delas apresente uma descrição mais precisa ou completa da mercadoria.
 

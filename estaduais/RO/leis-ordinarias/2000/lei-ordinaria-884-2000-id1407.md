@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
-LEI N° 884, DE 03 DE JANEIRO DE 2000. Acrescenta Parágrafo único ao ar- tigo 2° da Lei n° 846, de 10 de no- vembro de 1999.
+LEI N° 884, DE 03 DE JANEIRO DE 2000. Acrescenta Parágrafo único ao artigo 2° da Lei n° 846, de 10 de novembro de 1999.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTA- DO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia decre- tou, o Governador do Estado de Rondônia sancionou, e eu Silvernani Santos, Presidente da Assembléia, nos termos dos §§ 3° e 7º, do Art. 42 da Constituição Estadual, promulgo a se- guinte Lei:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembléia Legislativa do Estado de Rondônia decretou, o Governador do Estado de Rondônia sancionou, e eu Silvernani Santos, Presidente da Assembléia, nos termos dos §§ 3° e 7º, do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** - Acrescenta Parágrafo único ao artigo 2° da Lei n° 846, de 10 de novembro de 1999, com a seguinte redação: "Art. 2° - .
 
-**Parágrafo único** - Os servidores que não tiverem vínculo empregatício com o Estado, perceberão a gratificação de que trata esta Lei à Conta do Orçamento da Secre- taria Estadual de Saúde"
+**Parágrafo único** - Os servidores que não tiverem vínculo empregatício com o Estado, perceberão a gratificação de que trata esta Lei à Conta do Orçamento da Secretaria Estadual de Saúde"
 
 **Art. 2°** - Esta Lei entra em vigor na data de sua publicação.
 

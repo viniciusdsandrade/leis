@@ -1740,7 +1740,7 @@ Abastecimento nacional
 
 capacidade de atendimento, pela indústria doméstica, da totalidade da demanda nacional. Isso porque a aplicação de direito antidumping não visa impedir as importações do produto objeto da investigação, mas neutralizar os efeitos da prática desleal que causa dano à indústria nacional." "Já quanto
 
-às manifestações de 23 de agosto de 2019 do governo de Taipé Chinês, da Têxtil Farbe, da Diklatex e das exportadoras Taekwang, Hyosung, Zig Sheng, Lealea e Li Peng a respeito de oferta doméstica de fios de náilon insuficiente para abastecer o mercado brasileiro, ressalte- se que a não é necessário que a
+às manifestações de 23 de agosto de 2019 do governo de Taipé Chinês, da Têxtil Farbe, da Diklatex e das exportadoras Taekwang, Hyosung, Zig Sheng, Lealea e Li Peng a respeito de oferta doméstica de fios de náilon insuficiente para abastecer o mercado brasileiro, ressalte-se que a não é necessário que a
 
 indústria nacional seja capaz de suprir completamente a demanda para que uma medida antidumping seja aplicada ou prorrogada. A aplicação do direito antidumping visa a sanar uma prática desleal de comércio, e não a impedir que o produto
 

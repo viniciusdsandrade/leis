@@ -21,7 +21,7 @@ Dispõe sobre a conces são de anistia de crédito s tributá rios e dá outras 
 
 O GOVER NADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lri:
 
-Art. lQ - Os crédito s tributá rios do Imposto sobre Operaç ões Relativ as à Circula ção de Mercad orias - ICM ou do Im- posto sobre Operaç ões Relativ as à Circula ção de Mercad orias e so- bre Prestaç ões de Serviço s de Transp orte Interes tadual e Interm u- nicipa l e de Comuni cação - ICMS, relativ os às operaç ões realiza - das até 30 de junho de 1992, constit uídos ou não, inclus ive com cobran ça ajuizad a, atualiz ados moneta riamen te, poderã o ser pagos:
+Art. lQ - Os crédito s tributá rios do Imposto sobre Operaç ões Relativ as à Circula ção de Mercad orias - ICM ou do Imposto sobre Operaç ões Relativ as à Circula ção de Mercad orias e sobre Prestaç ões de Serviço s de Transp orte Interes tadual e Interm u- nicipa l e de Comuni cação - ICMS, relativ os às operaç ões realiza - das até 30 de junho de 1992, constit uídos ou não, inclus ive com cobran ça ajuizad a, atualiz ados moneta riamen te, poderã o ser pagos:
 
 I - integra lmente , com dispen sa de multas e juros e demais acrésci mos legais , se recolh idos até o lOQ dia do mês subseq uente à publica ção desta Lei;
 
@@ -39,17 +39,17 @@ ll\lllLJCAOO N O D . OFICIAL DESTA D A TA ". ...-'!.?J ...... Cl~ !9 ~ ~TE Ct v'
 
 **§ 20** - O parcelame nto de que trata o inci-
 
-so II sera requerido pelo contribui nte, através da repartição ªE recadador a de seu domicílio fiscal, observada a faculdade con- cessiva disposta no art. 810 do Regulamen to do ICMS - RICMS,apr~
+so II sera requerido pelo contribui nte, através da repartição ªE recadador a de seu domicílio fiscal, observada a faculdade concessiva disposta no art. 810 do Regulamen to do ICMS - RICMS,apr~
 
 vado pelo Decreto 14.100, de 27 de setembro de 1991.
 
-**§ 30** - t indispens ável, para acolhimen to do pedido de parcelame nto, que a solicitaçã o seja formulada até 60 (sessenta) dias após a publicaçã o desta Lei, e que o contri- buinte anexe, ao requerime nto, comprovan te do recolhime nto do ICMS relativo as operações realizada s após 30 de junho de 1992 e o de parcela correspon dente, no mínimo, a 5% (cinco por cento) do tributo atualizado monetariam ente.
+**§ 30** - t indispens ável, para acolhimen to do pedido de parcelame nto, que a solicitaçã o seja formulada até 60 (sessenta) dias após a publicaçã o desta Lei, e que o contribuinte anexe, ao requerime nto, comprovan te do recolhime nto do ICMS relativo as operações realizada s após 30 de junho de 1992 e o de parcela correspon dente, no mínimo, a 5% (cinco por cento) do tributo atualizado monetariam ente.
 
-**§40** - Os prazos de recolhime nto serão os previstos no art. 813, do Regulamen to do ICMS, aprovado pelo De- creto no 14.100, de 27-09-91.
+**§40** - Os prazos de recolhime nto serão os previstos no art. 813, do Regulamen to do ICMS, aprovado pelo Decreto no 14.100, de 27-09-91.
 
-§So - A apresentaç ão do requerime nto im- plica em confissão irretratáv el do débito fiscal e expressa re- núncia a qualquer defesa ou recurso administr ativo, bem como de- sistência dos já interposto s.
+§So - A apresentaç ão do requerime nto implica em confissão irretratáv el do débito fiscal e expressa renúncia a qualquer defesa ou recurso administr ativo, bem como desistência dos já interposto s.
 
-**§60** - Aplicam-s e as disposiçõ es deste ar- tigo, no que couber, aos saldos devedores dos processos de par- celamento inscritos ou não na Dívida Ativa do Estado.
+**§60** - Aplicam-s e as disposiçõ es deste artigo, no que couber, aos saldos devedores dos processos de parcelamento inscritos ou não na Dívida Ativa do Estado.
 
 §7o - O não pagamento no prazo previsto, de qualquer das parcelas, na forma indicada desta Lei, implica- ra na cessação do benefício concedido e providênc ias com vistas a execução judicial.
 

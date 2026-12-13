@@ -310,7 +310,7 @@ f) o cargo de Chefe de Gabinete do Ministério Público de Contas, cujo ocupante
 
 **Art. 25** - Fica incluído o art. 3º-A à Lei nº 10.547, de 27 de dezembro de 2006, com a seguinte redação:
 
-"Art. 3º-A - A Corregedoria de Contas é o órgão orientador e fiscalizador das atividades funcionais e da conduta dos membros do Ministério Público de Contas, incumbindo- lhe, dentre outras atribuições:
+"Art. 3º-A - A Corregedoria de Contas é o órgão orientador e fiscalizador das atividades funcionais e da conduta dos membros do Ministério Público de Contas, incumbindo-lhe, dentre outras atribuições:
 
 I - realizar correições e inspeções, remetendo relatório reservado ao Colégio de Procuradores de Contas;
 

@@ -19,7 +19,7 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLEIA LEGISLATIVA JOÃO PESSOA P. B.
 
 LEI N° 244, DE 3 DE DEZEMBRO DE 1948 a Posite Forne polo Botal,
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** Fica o Govêrno do Estado autorizado a fazer contrato com a "Revista Forense", S/A. do Rio de Janei ro, para assinaturas anuais da "Revista Forense", afim de ser a mesma distribuida gratuitamente aos membros do Tribunal de Justiça, Juizes de Direito e Promotores Públicos do Estado.
 

@@ -27,7 +27,7 @@ DECRETA:
 
 **Art. 2º** A manutenção de profissionais treinados e capacitados para atender e incluir as pessoas com transtorno de espectro autista, conforme dispõe esta Lei, passa a ser obrigatória em todos os locais de atendimento ao público, entre eles, os pertencentes aos órgãos públicos, escolas, clínicas de saúde, laboratórios e consultórios, restaurantes, hotéis, rodoviárias, portos e aeroportos, e instituições culturais e de lazer.
 
-**Art. 3º** Os profissionais de que trata esta Lei serão responsáveis pelo atendimento prioritário garantido por Lei às pessoas com transtorno de espectro autista, a fim de assegurar- lhes tratamento diferenciado e atendimento imediato, de acordo com o que determina o artigo 2º da Lei nº 10.048, de 8 de novembro de 2000, e o § 3º do artigo 1º da Lei nº 12.764, de 27 de dezembro de 2012.
+**Art. 3º** Os profissionais de que trata esta Lei serão responsáveis pelo atendimento prioritário garantido por Lei às pessoas com transtorno de espectro autista, a fim de assegurar-lhes tratamento diferenciado e atendimento imediato, de acordo com o que determina o artigo 2º da Lei nº 10.048, de 8 de novembro de 2000, e o § 3º do artigo 1º da Lei nº 12.764, de 27 de dezembro de 2012.
 
 **Art. 4º** O atendimento a ser realizado pelo profissional deve envolver todas as etapas do serviço, desde o contato inicial com o autista, até o momento da finalização do serviço, garantida a acessibilidade e o respeito aos direitos da pessoa com TEA.
 

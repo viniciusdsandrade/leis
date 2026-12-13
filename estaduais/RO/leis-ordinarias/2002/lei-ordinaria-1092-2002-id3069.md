@@ -77,7 +77,7 @@ IV - prazo: até dez anos, acrescidos ao prazo final da operação, estabelecend
 
 § 3o As operações originariamente contratadas ao amparo dos Fundos FIDER e FUNDAGRI que se enquadrarem no disposto neste artigo e tenham sido recompostas com recursos de outras fontes dos agen tes financeiros poderão ser renegociadas com base nesta Lei, a critério dos bancos operadores.
 
-§ 4o Os saldos devedores das operações de que trata o parágrafo anterior, para efeito de reversão aos Fundos FIDER e FUNDAGRI, serão atualizados, a partir da data da exclusão dos financiamentos das contas dos Fundos, com encargos financeiros não superiores à TJLP e sem imputar encargos por inadim- plemento e honorários de advogados.
+§ 4o Os saldos devedores das operações de que trata o parágrafo anterior, para efeito de reversão aos Fundos FIDER e FUNDAGRI, serão atualizados, a partir da data da exclusão dos financiamentos das contas dos Fundos, com encargos financeiros não superiores à TJLP e sem imputar encargos por inadimplemento e honorários de advogados.
 
 § 5o O disposto neste artigo não se aplica às operações em que tenham sido constatados desvios de recursos.
 

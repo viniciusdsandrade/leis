@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 04 de
 
-LEI N.° 4.278 de 19 81 Setembro Concede o Título de Cida dão Paraibano ao Professor Or- lando Gomes.
+LEI N.° 4.278 de 19 81 Setembro Concede o Título de Cida dão Paraibano ao Professor Orlando Gomes.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

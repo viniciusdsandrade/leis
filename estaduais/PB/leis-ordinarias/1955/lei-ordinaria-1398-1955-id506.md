@@ -15,12 +15,12 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-nEur GOVERNO DA PARAÍBA LE N.1.398, de 23 de dezembro de 1955 Autoriza o Govêrno do Esta- do a abrir o credito especial de 30.000,00 para concessão de auxilio
+nEur GOVERNO DA PARAÍBA LE N.1.398, de 23 de dezembro de 1955 Autoriza o Govêrno do Estado a abrir o credito especial de 30.000,00 para concessão de auxilio
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1ª - Fica autorizado o Govêrno do Esta- do a abrir um crédito especial de @$ 30.000,00 (trinta m11 cru- zeiros), destinado a auxiliar à 3ª Semana de Estudos da Juven- tude Independente Católica Feminina (JICF), a realizar-se nes- ta Capital, de 4 a 8 de fevereiro de 1956.
+Art. 1ª - Fica autorizado o Govêrno do Estado a abrir um crédito especial de @$ 30.000,00 (trinta m11 cruzeiros), destinado a auxiliar à 3ª Semana de Estudos da Juventude Independente Católica Feminina (JICF), a realizar-se nesta Capital, de 4 a 8 de fevereiro de 1956.
 
-**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de dezembro de 1955, 678 da Proclamação da Re- pública.
+**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de dezembro de 1955, 678 da Proclamação da República.
 
 Publicado no DIÁRIO OFICIAL adsta data.

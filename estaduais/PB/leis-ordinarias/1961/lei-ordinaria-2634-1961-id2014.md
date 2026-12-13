@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a conceder um auxílio na importância de dez milhões de cruzeiros .......... (Cr$10.000.000,00) aos municípios de Catolé do Rocha, Brejo do Cruz, Jericó e Sao Bento.
 
-**Parágrafo único** - Osuxílio de que trata êste artigo deg tina-se ao custeio das despesas com a elaboração do projeto e a aquisição de material necessário ao serviço de distribuição de e nergia elétrica as referidas comunas e o seu pagamento será efe- tuado, em partes iguais, aos Prefeitos de cada município benefici ado, a requerimento dêstes e mediante a apresentação dos documen tos comprobatórios das despesas realizadas.
+**Parágrafo único** - Osuxílio de que trata êste artigo deg tina-se ao custeio das despesas com a elaboração do projeto e a aquisição de material necessário ao serviço de distribuição de e nergia elétrica as referidas comunas e o seu pagamento será efetuado, em partes iguais, aos Prefeitos de cada município benefici ado, a requerimento dêstes e mediante a apresentação dos documen tos comprobatórios das despesas realizadas.
 
 **Art. 29** - Para ocorrer as despesas da presente Lei, que entrará em vigor na data de sua publicação, e que terá vigência em třes exercícios, fica o Govêrno do Estado autorizado a abrir, o crédito especial necessário, revogadas as disposições em con - trario. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 20 de dezembro de 1961; 72º da Proclamação da Republica. 20002
 

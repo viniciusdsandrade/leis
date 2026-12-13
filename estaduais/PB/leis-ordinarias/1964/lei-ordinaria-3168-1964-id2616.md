@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3,168 , de 27 de de 1964 Abril Autoriza o Poder Execu tivo a doar terreno à LABRE, nes- ta Capital.
+LEI N.° 3,168 , de 27 de de 1964 Abril Autoriza o Poder Execu tivo a doar terreno à LABRE, nesta Capital.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica autorizado o Govêrno do Estado a doar à "Li ga Amadorista Brasileira de Radioemissãoi (LABRE), nesta Capital, para o fim exclusivo de construção da sede própria da entidade, uma área de três mil me - tros quadrados (3.000 m"), sendo cinquenta metros de comprimento por sessen- ta de largura, situada na esquina das ruas Leonardo da Silveira e Geraldo von Shosten, nos terrenos onde se acha localizado o Hospital-Colônia'Juliano Morena!!
+**Art. 19** - Fica autorizado o Govêrno do Estado a doar à "Li ga Amadorista Brasileira de Radioemissãoi (LABRE), nesta Capital, para o fim exclusivo de construção da sede própria da entidade, uma área de três mil me - tros quadrados (3.000 m"), sendo cinquenta metros de comprimento por sessenta de largura, situada na esquina das ruas Leonardo da Silveira e Geraldo von Shosten, nos terrenos onde se acha localizado o Hospital-Colônia'Juliano Morena!!
 
 **Art. 2º** - A área ora doada reverterá automàticamente ao Patrimônio do Estado se, no prazo de três (3) anos, não for iniciada a constru - ção a que alude o artigo anterior, não cabendo à entidade beneficiada qualquer direito a indenização ou reclamação-.
 

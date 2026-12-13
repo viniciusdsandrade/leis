@@ -21,7 +21,7 @@ LEI N. 3.639 , de 20 de Reconhece de utilidade publica a Agsociação Metropolit
 
 O GOVERNADOR DO ESTADO DA PARAIBA i Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecido de utilidade pública, a Associação Metropolitana de Erradicação da Mendicância desta Ca- pital.
+**Art. 12** - Fica reconhecido de utilidade pública, a Associação Metropolitana de Erradicação da Mendicância desta Capital.
 
 **Art. 22** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1971; 83º da Proclamação da Repúbli ca.
 

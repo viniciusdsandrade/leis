@@ -24,7 +24,7 @@ Dispõe sobre critérios básicos e diretrizes gerais para a avaliação de impa
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o artigo 48 do Decreto nº 88.351, de 1º de junho de 1983, 156para efetivo exercício das responsabilidades que lhe são atribuídas pelo artigo 18 do mesmo decreto, e Considerando a necessidade de se estabelecerem as definições, as responsabilidades, os critérios básicos e as diretrizes gerais para uso e implementação da Avaliação de Impacto Ambiental como um dos instrumentos da Política Nacional do Meio Ambiente, resolve:
 
-**Art. 1o** Para efeito desta Resolução, considera-se impacto ambiental qualquer alteração das propriedades físicas, químicas e biológicas do meio ambiente, causada por qualquer forma de matéria ou energia resultante das atividades humanas que, direta ou indireta- mente, afetam:
+**Art. 1o** Para efeito desta Resolução, considera-se impacto ambiental qualquer alteração das propriedades físicas, químicas e biológicas do meio ambiente, causada por qualquer forma de matéria ou energia resultante das atividades humanas que, direta ou indiretamente, afetam:
 
 I - a saúde, a segurança e o bem-estar da população;
 
@@ -36,7 +36,7 @@ IV - as condições estéticas e sanitárias do meio ambiente;
 
 V - a qualidade dos recursos ambientais.
 
-**Art. 2o** Dependerá de elaboração de estudo de impacto ambiental e respectivo rela- tório de impacto ambiental - RIMA, a serem submetidos à aprovação do órgão estadual competente, e da Secretaria Especial do Meio Ambiente - SEMA157 em caráter supletivo, o licenciamento de atividades modificadoras do meio ambiente, tais como:
+**Art. 2o** Dependerá de elaboração de estudo de impacto ambiental e respectivo relatório de impacto ambiental - RIMA, a serem submetidos à aprovação do órgão estadual competente, e da Secretaria Especial do Meio Ambiente - SEMA157 em caráter supletivo, o licenciamento de atividades modificadoras do meio ambiente, tais como:
 
 I - Estradas de rodagem com duas ou mais faixas de rolamento;
 
@@ -54,15 +54,15 @@ VII - Obras hidráulicas para exploração de recursos hídricos, tais como: bar
 
 VIII - Extração de combustível fóssil (petróleo, xisto, carvão);
 
-IX - Extração de minério, inclusive os da classe II, definidas no Código de Minera- ção;
+IX - Extração de minério, inclusive os da classe II, definidas no Código de Mineração;
 
 X - Aterros sanitários, processamento e destino final de resíduos tóxicos ou perigosos;
 
-156 Decreto revogado pelo Decreto no 99.274, de 6 de junho de 1990. 157 A Secretaria Especial do Meio Ambiente – SEMA, vinculada ao Ministério do Interior, foi extinta pela Lei nº 7.735, de 22 de fevereiro de 1989, que criou o Instituto Brasileiro do Meio Ambiente e dos Recur- sos Naturais Renováveis – IBAMA. As atribuições em matéria ambiental são atualmente do Ministério do Meio Ambiente. 158 Decreto-Lei revogado pela Lei no 7.565, de 19 de dezembro de 1986. 159 Retificado no Boletim de Serviço do MIN, de 7 de março de 1986
+156 Decreto revogado pelo Decreto no 99.274, de 6 de junho de 1990. 157 A Secretaria Especial do Meio Ambiente – SEMA, vinculada ao Ministério do Interior, foi extinta pela Lei nº 7.735, de 22 de fevereiro de 1989, que criou o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis – IBAMA. As atribuições em matéria ambiental são atualmente do Ministério do Meio Ambiente. 158 Decreto-Lei revogado pela Lei no 7.565, de 19 de dezembro de 1986. 159 Retificado no Boletim de Serviço do MIN, de 7 de março de 1986
 
 Xl - Usinas de geração de eletricidade, qualquer que seja a fonte de energia primária, acima de 10MW;
 
-XII - Complexo e unidades industriais e agro-industriais (petroquímicos, siderúrgi- cos, cloroquímicos, destilarias de álcool, hulha, extração e cultivo de recursos hídricos hidróbios?)160;
+XII - Complexo e unidades industriais e agro-industriais (petroquímicos, siderúrgicos, cloroquímicos, destilarias de álcool, hulha, extração e cultivo de recursos hídricos hidróbios?)160;
 
 XIII - Distritos industriais e zonas estritamente industriais - ZEI;
 
@@ -74,17 +74,17 @@ XVI - Qualquer atividade que utilizar carvão vegetal, em quantidade superior a 
 
 XVI - Qualquer atividade que utilizar carvão vegetal, derivados ou produtos similares, em quantidade superior a dez toneladas por dia. (nova redação dada pela Resolução n° 11/86)
 
-XVII - Projetos Agropecuários que contemplem áreas acima de 1.000 ha. ou menores, neste caso, quando se tratar de áreas significativas em termos percentuais ou de impor- tância do ponto de vista ambiental, inclusive nas áreas de proteção ambiental. (inciso acrescentado pela Resolução n° 11/86)
+XVII - Projetos Agropecuários que contemplem áreas acima de 1.000 ha. ou menores, neste caso, quando se tratar de áreas significativas em termos percentuais ou de importância do ponto de vista ambiental, inclusive nas áreas de proteção ambiental. (inciso acrescentado pela Resolução n° 11/86)
 
-XVIII - Empreendimentso potencialmente lesivos ao patrimônio espeleológico nacio- nal. (inciso acrescentado pela Resolução n° 5/87)
+XVIII - Empreendimentso potencialmente lesivos ao patrimônio espeleológico nacional. (inciso acrescentado pela Resolução n° 5/87)
 
 **Art. 3o** Dependerá de elaboração de estudo de impacto ambiental e respectivo RIMA, a serem submetidos à aprovação da SEMA, o licenciamento de atividades que, por lei, seja de competência federal. (Revogado pela Resolução n° 237/97)
 
-**Art. 4o** Os órgãos ambientais competentes e os órgãos setoriais do SISNAMA deverão compatibilizar os processos de licenciamento com as etapas de planejamento e implan- tação das atividades modificadoras do meio ambiente, respeitados os critérios e diretrizes estabelecidos por esta Resolução e tendo por base a natureza o porte e as peculiaridades de cada atividade.
+**Art. 4o** Os órgãos ambientais competentes e os órgãos setoriais do SISNAMA deverão compatibilizar os processos de licenciamento com as etapas de planejamento e implantação das atividades modificadoras do meio ambiente, respeitados os critérios e diretrizes estabelecidos por esta Resolução e tendo por base a natureza o porte e as peculiaridades de cada atividade.
 
 **Art. 5o** O estudo de impacto ambiental, além de atender à legislação, em especial os princípios e objetivos expressos na Lei de Política Nacional do Meio Ambiente, obedecerá às seguintes diretrizes gerais:
 
-I - Contemplar todas as alternativas tecnológicas e de localização do projeto, confron- tando-as com a hipótese de não execução do projeto;
+I - Contemplar todas as alternativas tecnológicas e de localização do projeto, confrontando-as com a hipótese de não execução do projeto;
 
 II - Identificar e avaliar sistematicamente os impactos ambientais gerados nas fases de implantação e operação da atividade;
 
@@ -94,21 +94,21 @@ lV - Considerar os planos e programas governamentais, propostos e em implantaç�
 
 **Parágrafo único.** Ao determinar a execução do estudo de impacto ambiental o órgão estadual competente, ou a SEMA ou, no que couber ao Município 161, fixará as diretrizes adicionais que, pelas peculiaridades do projeto e características ambientais da área, forem julgadas necessárias, inclusive os prazos para conclusão e análise dos estudos.
 
-**Art. 6o** O estudo de impacto ambiental desenvolverá, no mínimo, as seguintes ativi- dades técnicas:
+**Art. 6o** O estudo de impacto ambiental desenvolverá, no mínimo, as seguintes atividades técnicas:
 
 160 Retificado no Boletim de Serviço do MIN, de 7 de março de 1986 161 Retificado no Boletim de Serviço do MIN, de 7 de março de 1986
 
 I - Diagnóstico ambiental da área de influência do projeto completa descrição e análise dos recursos ambientais e suas interações, tal como existem, de modo a caracterizar a situação ambiental da área, antes da implantação do projeto, considerando:
 
-a) o meio físico - o subsolo, as águas, o ar e o clima, destacando os recursos minerais, a topografia, os tipos e aptidões do solo, os corpos d’água, o regime hidrológico, as cor- rentes marinhas, as correntes atmosféricas;
+a) o meio físico - o subsolo, as águas, o ar e o clima, destacando os recursos minerais, a topografia, os tipos e aptidões do solo, os corpos d’água, o regime hidrológico, as correntes marinhas, as correntes atmosféricas;
 
 b) o meio biológico e os ecossistemas naturais - a fauna e a flora, destacando as espécies indicadoras da qualidade ambiental, de valor científico e econômico, raras e ameaçadas de extinção e as áreas de preservação permanente;
 
-c) o meio sócio-econômico - o uso e ocupação do solo, os usos da água e a sócio- economia, destacando os sítios e monumentos arqueológicos, históricos e culturais da comunidade, as relações de dependência entre a sociedade local, os recursos ambientais e a potencial utilização futura desses recursos.
+c) o meio sócio-econômico - o uso e ocupação do solo, os usos da água e a sócio-economia, destacando os sítios e monumentos arqueológicos, históricos e culturais da comunidade, as relações de dependência entre a sociedade local, os recursos ambientais e a potencial utilização futura desses recursos.
 
-II - Análise dos impactos ambientais do projeto e de suas alternativas, através de iden- tificação, previsão da magnitude e interpretação da importância dos prováveis impactos relevantes, discriminando: os impactos positivos e negativos (benéficos e adversos), diretos e indiretos, imediatos e a médio e longo prazos, temporários e permanentes; seu grau de reversibilidade; suas propriedades cumulativas e sinérgicas; a distribuição dos ônus e benefícios sociais.
+II - Análise dos impactos ambientais do projeto e de suas alternativas, através de identificação, previsão da magnitude e interpretação da importância dos prováveis impactos relevantes, discriminando: os impactos positivos e negativos (benéficos e adversos), diretos e indiretos, imediatos e a médio e longo prazos, temporários e permanentes; seu grau de reversibilidade; suas propriedades cumulativas e sinérgicas; a distribuição dos ônus e benefícios sociais.
 
-III - Definição das medidas mitigadoras dos impactos negativos, entre elas os equi- pamentos de controle e sistemas de tratamento de despejos, avaliando a eficiência de cada uma delas.
+III - Definição das medidas mitigadoras dos impactos negativos, entre elas os equipamentos de controle e sistemas de tratamento de despejos, avaliando a eficiência de cada uma delas.
 
 IV - Elaboração do programa de acompanhamento e monitoramento dos impactos positivos e negativos, indicando os fatores e parâmetros a serem considerados.
 
@@ -116,15 +116,15 @@ IV - Elaboração do programa de acompanhamento e monitoramento dos impactos pos
 
 **Art. 7o** O estudo de impacto ambiental será realizado por equipe multidisciplinar habilitada, não dependente direta ou indiretamente do proponente do projeto e que será responsável tecnicamente pelo resultados apresentados. (Revogado pela Resolução n° 237/97)
 
-**Art. 8o** Correrão por conta do proponente do projeto todas as despesas e custos re- ferentes à realização do estudo de impacto ambiental, tais como: coleta e aquisição dos dados e informações, trabalhos e inspeções de campo, análises de laboratório, estudos técnicos e científicos e acompanhamento e monitoramento dos impactos, elaboração do RIMA e fornecimento de pelo menos 5 (cinco) cópias.
+**Art. 8o** Correrão por conta do proponente do projeto todas as despesas e custos referentes à realização do estudo de impacto ambiental, tais como: coleta e aquisição dos dados e informações, trabalhos e inspeções de campo, análises de laboratório, estudos técnicos e científicos e acompanhamento e monitoramento dos impactos, elaboração do RIMA e fornecimento de pelo menos 5 (cinco) cópias.
 
 **Art. 9o** O relatório de impacto ambiental - RIMA refletirá as conclusões do estudo de impacto ambiental e conterá, no mínimo:
 
-I - Os objetivos e justificativas do projeto, sua relação e compatibilidade com as polí- ticas setoriais, planos e programas governamentais;
+I - Os objetivos e justificativas do projeto, sua relação e compatibilidade com as políticas setoriais, planos e programas governamentais;
 
 II - A descrição do projeto e suas alternativas tecnológicas e locacionais, especificando para cada um deles, nas fases de construção e operação a área de influência, as matérias primas, e mão-de-obra, as fontes de energia, os processos e técnicas operacionais, os prováveis efluentes, emissões, resíduos e perdas de energia, os empregos diretos e indiretos a serem gerados;
 
-III - A síntese dos resultados dos estudos de diagnósticos ambiental da área de influ- ência do projeto;
+III - A síntese dos resultados dos estudos de diagnósticos ambiental da área de influência do projeto;
 
 IV - A descrição dos prováveis impactos ambientais da implantação e operação da atividade, considerando o projeto, suas alternativas, os horizontes de tempo de incidência dos impactos e indicando os métodos, técnicas e critérios adotados para sua identificação, quantificação e interpretação;
 
@@ -144,7 +144,7 @@ VIII - Recomendação quanto à alternativa mais favorável (conclusões e comen
 
 **Parágrafo único.** O prazo a que se refere o caput deste artigo terá o seu termo inicial na data do recebimento pelo órgão estadual competente ou pela SEMA do estudo do impacto ambiental e seu respectivo RIMA.
 
-**Art. 11.** Respeitado o sigilo industrial, assim solicitando e demonstrando pelo inte- ressado o RIMA será acessível ao público. Suas cópias permanecerão à disposição dos interessados, nos centros de documentação ou bibliotecas da SEMA e do órgão estadual de controle ambiental correspondente, inclusive durante o período de análise técnica.
+**Art. 11.** Respeitado o sigilo industrial, assim solicitando e demonstrando pelo interessado o RIMA será acessível ao público. Suas cópias permanecerão à disposição dos interessados, nos centros de documentação ou bibliotecas da SEMA e do órgão estadual de controle ambiental correspondente, inclusive durante o período de análise técnica.
 
 § 1o Os órgãos públicos que manifestarem interesse, ou tiverem relação direta com o projeto, receberão cópia do RIMA, para conhecimento e manifestação.
 

@@ -21,6 +21,6 @@ Decreto-Lei n. 174 de 3 de Julho de 19 41. Extingue, crea cargos e trang fere ve
 
 **Art. 18** - Ficam extintos 13 cargos de professor, sendo tramas de 5e entrância, um de 48, um de 3a e oito de classe únios, do Dessita partamento de Educação, que se acham vagos presentemente, e ores e dos vinte e três outros de professor de la entrância, padrão B.
 
-**Art. 20** - Para ocorrer con a despesa correspondente à cres ção dos vinte e três cargos ora creados, durante o 29 semestre do corrente ano, é transferida do saldo de m 37:440$000 das sub-con nações 22, 23, 24 e 27, da consignação 8.330 - Pessoal Fixo - Doo tes dos Grupos Escolares, Jardim de Infância e Escolas Isoladas ra a sub-consignação no 26, da mesma consignação, a quantia de B 87:600$000. JOÃO PESSOA, 3 de Julho de 9941, 532 da Proclanação da Repú- blica.
+**Art. 20** - Para ocorrer con a despesa correspondente à cres ção dos vinte e três cargos ora creados, durante o 29 semestre do corrente ano, é transferida do saldo de m 37:440$000 das sub-con nações 22, 23, 24 e 27, da consignação 8.330 - Pessoal Fixo - Doo tes dos Grupos Escolares, Jardim de Infância e Escolas Isoladas ra a sub-consignação no 26, da mesma consignação, a quantia de B 87:600$000. JOÃO PESSOA, 3 de Julho de 9941, 532 da Proclanação da República.
 
 PUBLICADO NO ÓRGÃO OFICIAL DESTA DATA. BECRETARIA DE INTERVENTORIA, 4 de julho de 1941.

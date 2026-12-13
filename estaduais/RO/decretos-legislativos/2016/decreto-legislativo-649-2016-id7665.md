@@ -17,11 +17,11 @@ As.semblcia kgislatira clo Estado de Rondônia
 
 DECRETO LEGISLATIVO N'649, DE 21 DE SETEMBRO DE 2016.
 
-Concede o Título de Cidadão do Estado de Rondônia ao Doutor Zorando Morei- ra de Oliveira.
+Concede o Título de Cidadão do Estado de Rondônia ao Doutor Zorando Moreira de Oliveira.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1" do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1o.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Doutor ZORANDO MOREIRA DE OLIVEIRA, pelos relevantes serviços presta- dos ao Estado de Rondônia.
+**Art. 1o.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Doutor ZORANDO MOREIRA DE OLIVEIRA, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art.2o.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

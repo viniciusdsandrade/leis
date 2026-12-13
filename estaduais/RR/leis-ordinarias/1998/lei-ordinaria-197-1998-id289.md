@@ -213,7 +213,7 @@ Governodo Estadode Roraima- Palácio Senaderflélio Campos Praça do Centro Chic
 
 Art. 27-0 beneficiário da Autorização de Ocupação - AO ou Título Definitivo - TD, disciplinados nos artigos 15 e 17 desta Lei, não poderá ser contemplado numa segunda vez à aquisição de terras de domínio estadual, em procedimento análogo.
 
-**Art. 28** - Ficam vedadas quaisquer concessões ou alienações de terras rurais de domínio estadual, destinadas à atividade agrícola, pecuária, extrativa ou agro- industrial, em área inferior à fração mínima de parcelamento fixada para o Município da situação do Imóvel.
+**Art. 28** - Ficam vedadas quaisquer concessões ou alienações de terras rurais de domínio estadual, destinadas à atividade agrícola, pecuária, extrativa ou agro-industrial, em área inferior à fração mínima de parcelamento fixada para o Município da situação do Imóvel.
 
 Art. 29-0 ato de arrecadação ou incorporação das terras devolutas expedido pelo Estado, através do ITERAIMA, após sua publicação no Diário Oficial do Estado, terá efeito e força da escritura pública, observado o devido processo legal, o contraditório e a ampla defesa.
 

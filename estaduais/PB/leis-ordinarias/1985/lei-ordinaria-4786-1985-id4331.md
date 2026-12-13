@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 10 de
 
-LEI N.° 4.786 de 19 85 DEZEMBRO Reconhece de Utilidade Pública Associação de Pais e Amigos dos Excep- cionais de Campina Grande.
+LEI N.° 4.786 de 19 85 DEZEMBRO Reconhece de Utilidade Pública Associação de Pais e Amigos dos Excepcionais de Campina Grande.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

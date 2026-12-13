@@ -777,7 +777,7 @@ VIII - no caso de perda de objeto do pedido.
 
 **§ 1º** O não conhecimento do recurso não impede a Agência de rever de oficio o ato ilegal, desde que não ocorrida preclusão administrativa.
 
-**§ 2º** Na hipótese do inciso II, será indicada ao recorrente a autoridade competente, sendo- lhe devolvido o prazo para recurso.
+**§ 2º** Na hipótese do inciso II, será indicada ao recorrente a autoridade competente, sendo-lhe devolvido o prazo para recurso.
 
 **§ 3º** As petições apresentadas contra decisões de última instância da Diretoria serão dirigidas ao último Diretor-Relator.
 

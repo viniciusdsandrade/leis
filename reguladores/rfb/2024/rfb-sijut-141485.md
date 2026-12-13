@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141485
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141485/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141485"
-sha256_texto: "ed60370fdbd0e55ab178edcfcdbc2f104c7854afe66ca77886c9944385dd67a8"
+sha256_texto: "9b9d84ec8e517d106573afaf29f63cb71212a947360dfc38679ca7a46d63414c"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo Cofis nº 34, de 7 de novembro de 2024
@@ -113,15 +113,15 @@ com o titular DTOP associados ao TOP.
 
 3.6 Registro de informação de reembolso do titular do plano (identificador RTOP)
 
-Deve estar classificado em ordem crescente por CPF/CNPJ do prestador de serviço (primeiro os CPF e depois os CNPJ); Deve estar associado ao registro do tipo TOP; Só deverá constar o registro se houver valor de reembolso do ano-calendário ou de anos- calendário anteriores.
+Deve estar classificado em ordem crescente por CPF/CNPJ do prestador de serviço (primeiro os CPF e depois os CNPJ); Deve estar associado ao registro do tipo TOP; Só deverá constar o registro se houver valor de reembolso do ano-calendário ou de anos-calendário anteriores.
 
 1 C Fixo 4 RTOP Sim
 
 2 CPF/CNPJ do N Variável 14 CPF com 11 Sim prestador de dígitos; serviço CNPJ com 14 dígitos. 3 Nome/Nome C Variável 150 Nome da Sim empresarial do pessoa prestador de física até 60 serviço posições. Nome empresarial da pessoa jurídica até
 
-posições. 4 Valor do N Variável 9 - Não reembolso do ano- calendário Valor do reembolso - 5 N Variável 9 Não de anos anteriores
+posições. 4 Valor do N Variável 9 - Não reembolso do ano-calendário Valor do reembolso - 5 N Variável 9 Não de anos anteriores
 
-Valor do reembolso do ano- Valores reembolsados no ano-calendário, referentes 4 calendário a pagamentos de serviços prestados no ano- calendário. Valor do reembolso de anos Valores reembolsados no ano-calendário referentes 5 anteriores a pagamentos de serviços prestados em anos anteriores.
+Valor do reembolso do ano- Valores reembolsados no ano-calendário, referentes 4 calendário a pagamentos de serviços prestados no ano-calendário. Valor do reembolso de anos Valores reembolsados no ano-calendário referentes 5 anteriores a pagamentos de serviços prestados em anos anteriores.
 
 3.7 Registro de informação de dependente do titular (identificador DTOP)
 
@@ -137,7 +137,7 @@ dependente de dezembro do ano-calendário da declaração. Data de Preenchimento
 
 3.8. Registro de informação de reembolso do dependente (identificador RDTOP)
 
-Deve estar classificado em ordem crescente por CPF/CNPJ do prestador de serviço (primeiro os CPF e depois os CNPJ); Deve estar associado ao registro do tipo DTOP; Só deverá constar o registro se houver valor de reembolso do ano-calendário e de anos- calendário anteriores.
+Deve estar classificado em ordem crescente por CPF/CNPJ do prestador de serviço (primeiro os CPF e depois os CNPJ); Deve estar associado ao registro do tipo DTOP; Só deverá constar o registro se houver valor de reembolso do ano-calendário e de anos-calendário anteriores.
 
 1 Identificador de registro C Fixo 5 RDTOP Sim 2 CPF/CNPJ do N Variável 14 CPF com 11 Sim prestador de serviço dígitos; CNPJ com 14 dígitos. 3 Nome/Nome C Variável 150 Nome da Sim Empresarial do pessoa prestador de serviço física até 60 posições; Nome empresarial da pessoa jurídica até
 

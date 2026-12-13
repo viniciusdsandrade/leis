@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 11 de de 19 81
 
-LEI N.° 4.230 Maio Dã denominação ao conjunto residen cial recém-construído pela Cehap na cida- de de Sousa, e dã outras providências.
+LEI N.° 4.230 Maio Dã denominação ao conjunto residen cial recém-construído pela Cehap na cidade de Sousa, e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-/ 10 57 21: 7 ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IBI NO 1.745, DE 17 DE JULHO DE 1957• Autorize o Poder Executi vo a aumentar a pensao conce- dida a d. Maria Gertrudes de Andrade Sa:
+/ 10 57 21: 7 ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb. IBI NO 1.745, DE 17 DE JULHO DE 1957• Autorize o Poder Executi vo a aumentar a pensao concedida a d. Maria Gertrudes de Andrade Sa:
 
-O Presidente da Assembléia fas saber que o Poder Le- gislativo do Estado decreta e promulga a seguinte Lei;
+O Presidente da Assembléia fas saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei;
 
-**Art. 10** - Fica o Poder Executivo autorizado a aumen- tar para (l 1.000,00 (hum mil cruzeiros), a pensão concedida a d. Ma ria Gertrudes de Andrade Sá, pela Lei n$ 1.015, de 8 de Janeiro de 1954.
+**Art. 10** - Fica o Poder Executivo autorizado a aumentar para (l 1.000,00 (hum mil cruzeiros), a pensão concedida a d. Ma ria Gertrudes de Andrade Sá, pela Lei n$ 1.015, de 8 de Janeiro de 1954.
 
 **Art. 28** - Para ocorrer às despesas com o pagamento do aumento de que trata o artigo anterior, fica o Chefe do Executivo a torizado a abrir o crédito especial, até a importância de @ ....... 3.200,00 (três mil e duzentos cruzeiros), no presente exercielo.
 

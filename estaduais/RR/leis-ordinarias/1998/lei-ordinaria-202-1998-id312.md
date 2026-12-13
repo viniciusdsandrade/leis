@@ -153,7 +153,7 @@ Art 13. O limite de cobertura de garantias concedidos, pelo Fundo Estadual de Av
 
 #### CAPÍTULO VII DA ADMINISTRAÇÃO
 
-**Art. 14.** A administração e gestão do Fundo Estadual de Aval será a mesma do FUNDER, Lei n° 023, de 21.12.92, Arts. 4oe 5o, e Decreto n° 578, de 16.08.92, substituindo- se a instituição participativa do Banco do Estado de Roraima - BANER pela Agência de Fomento do Estado de Roraima - AFERR.
+**Art. 14.** A administração e gestão do Fundo Estadual de Aval será a mesma do FUNDER, Lei n° 023, de 21.12.92, Arts. 4oe 5o, e Decreto n° 578, de 16.08.92, substituindo-se a instituição participativa do Banco do Estado de Roraima - BANER pela Agência de Fomento do Estado de Roraima - AFERR.
 
 CAPITULO VIII DO CONTROLE
 

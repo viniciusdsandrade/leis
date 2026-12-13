@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-- 55 - Palácio do Govêrno do Estado da Paraiba, em Jo- ao Pessoa, 4 de agosto de 1952, 64º de Proclamação da República. JOSÉ AMÉRICO José Medeiros
+- 55 - Palácio do Govêrno do Estado da Paraiba, em Joao Pessoa, 4 de agosto de 1952, 64º de Proclamação da República. JOSÉ AMÉRICO José Medeiros
 
 19 11 89 99 91 99 19 11 15
 
-LEI Nº 751 de 4 de agôsto de 1952 Autoriza abertura de crédito, des- tinado à Escola Normal Monte Carmelo de Princesa Isabel.
+LEI Nº 751 de 4 de agôsto de 1952 Autoriza abertura de crédito, destinado à Escola Normal Monte Carmelo de Princesa Isabel.
 
 O GOVERNADOR DO ESTADO DA PARAIBA:
 
@@ -35,7 +35,7 @@ LEI N° 752 de 4 de agõsto de 1952 Autoriza a construçao de Grupos Escolares n
 
 **Art. 19** - Fica o Poder Executivo autorizado a construir admiristrativamente ou em cooperação com o Ministério de Educação e Saúde, três (3) Grupos Escolares, de quatro salões cada , com capecidade para 320 aluros, nos bairros de Oitizeiro, Mandacarú e Tôrre, na capital do Estado.
 
-**Art. 2º** - É o Govêrno do Estado autorizado a a- brir um crédito especial até f$ 1.500.000,00 (um milhao e quinhen - tos mil cruzeiros), para ocorrer às despesas com a construção dos Grupos Escolores de que trata o art. 19 desta Lei, com vigência doiz exercícios.
+**Art. 2º** - É o Govêrno do Estado autorizado a abrir um crédito especial até f$ 1.500.000,00 (um milhao e quinhen - tos mil cruzeiros), para ocorrer às despesas com a construção dos Grupos Escolores de que trata o art. 19 desta Lei, com vigência doiz exercícios.
 
 Art. 3ª - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

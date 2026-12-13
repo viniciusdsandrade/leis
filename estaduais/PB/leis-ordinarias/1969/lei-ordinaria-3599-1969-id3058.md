@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.599 , de 14 de de 19 69 novembro Confere o título de cidadão pa- raibano ao General Octaviano Massa.
+LEI N.° 3.599 , de 14 de de 19 69 novembro Confere o título de cidadão paraibano ao General Octaviano Massa.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA
 
 Decreto-Lei n. 167 de 30 de MAIO de 19 41 Desapropria, por utilidade pública, casas e terrenos necessários á construção da Maternidade, nesta Capital. O Interventor Federal: no Estado da Paraiba, tendo em vista o disposto no art. 68, item IV, do decreto-lei federal n° 1.202, de 8 de Abril de 1939, DECRETA:
 
-**Art. 1°** - Ficam desapropriados, por utilidade pública, as casas e terrenos necessários á construção da Maternidade, nesta Capi- tal, conforme discriminação abaixo: PARQUE SOLON DE LUCENA Casa n° 313, com terreno medindo 640m, 40, per- tencente a Januncio Brandão; casa n° 327, com terreno medindo 155mº,80, pertencente a Ademar Vanderlei; casa n$... 335, con terreno medindo 47m, 40, pertencente a d. Joana M. Soares. RUA SANTO ELIAS Terreno nos fundos do prédio n° 243, pertencente a d. Zita Barbosa, medindo 179m°, 20; terreno nos fundos do prédio n° 261, pertencente a Aristides Fantini, medindo 101m?, 92.
+**Art. 1°** - Ficam desapropriados, por utilidade pública, as casas e terrenos necessários á construção da Maternidade, nesta Capital, conforme discriminação abaixo: PARQUE SOLON DE LUCENA Casa n° 313, com terreno medindo 640m, 40, pertencente a Januncio Brandão; casa n° 327, com terreno medindo 155mº,80, pertencente a Ademar Vanderlei; casa n$... 335, con terreno medindo 47m, 40, pertencente a d. Joana M. Soares. RUA SANTO ELIAS Terreno nos fundos do prédio n° 243, pertencente a d. Zita Barbosa, medindo 179m°, 20; terreno nos fundos do prédio n° 261, pertencente a Aristides Fantini, medindo 101m?, 92.
 
 **Art. 2°** - as despesas com essas desapropriações correrão por conta da dotação constante do orçamento em vigôr - 6 - Encargos Diversos - XIII - Desapropriações.
 

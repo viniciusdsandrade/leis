@@ -17,13 +17,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 6.051 , de 10 de maio de 19 95
 
-Reconhece de Utilidade Pública a Associação de Desenvolvimento Co- munitário de Cabaças - ADECOC, e dá outras providências.
+Reconhece de Utilidade Pública a Associação de Desenvolvimento Comunitário de Cabaças - ADECOC, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica reconhecida de utilidade pública a As- sociação de Desenvolvimento Comunitário de Cabaças - ADECOC, no muni- cipio de Barra de Santa Rosa e foro na cidade de Cuité, neste Estado.
+Art. lQ - Fica reconhecida de utilidade pública a Associação de Desenvolvimento Comunitário de Cabaças - ADECOC, no municipio de Barra de Santa Rosa e foro na cidade de Cuité, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 

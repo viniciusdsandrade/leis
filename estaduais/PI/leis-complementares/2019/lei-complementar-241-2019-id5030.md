@@ -111,7 +111,7 @@ III - presidir os processos administrativos disciplinares, sindicâncias e demai
 
 I - coordenar as atividades do sistema de controle interno do Poder Executivo estadual, incluindo as funções de controladoria, ouvidoria, auditoria e corregedoria;
 
-II - avaliar riscos e desenvolver atividades de controle nos processos de planejamento, orçamento, licitações, contratações, celebração de parcerias, parcerias público- privadas, convênios, pagamentos e prestação de contas dos órgãos e entidades do Poder Executivo estadual;
+II - avaliar riscos e desenvolver atividades de controle nos processos de planejamento, orçamento, licitações, contratações, celebração de parcerias, parcerias público-privadas, convênios, pagamentos e prestação de contas dos órgãos e entidades do Poder Executivo estadual;
 
 III - analisar, tecnicamente, o quantitativo, preço e funcionalidade das demandas dos órgãos e entidades do Poder Executivo quando da contratação de pessoal, obras, bens e serviços em geral, bem como celebração de parcerias, parcerias público-privadas, contratos de gestão e convênios, expedindo as recomendações necessárias para garantir a eficiência, eficácia e efetividade dos gastos públicos;
 

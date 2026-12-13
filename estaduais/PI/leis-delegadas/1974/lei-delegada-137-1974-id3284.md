@@ -39,13 +39,13 @@ a) Procurador do Estado da JC Assistente; b) Procurador do Estado da JC classe A
 
 **Art. 5º** - O provimento dos cargos constantes desta Lei-De legada dependerá de aprovação em concurso público de provas ou provas e títulos.
 
-**Art. 6º** - Os atuais ocupantes dos cargos do Quadro de Pessoal da Junta Comercial serão enquadrados nos cargos constantes do Anexo I , mantida, para os que já tenham sido anteriormente enquadrados, a nature- za do seu enquadramento.
+**Art. 6º** - Os atuais ocupantes dos cargos do Quadro de Pessoal da Junta Comercial serão enquadrados nos cargos constantes do Anexo I , mantida, para os que já tenham sido anteriormente enquadrados, a natureza do seu enquadramento.
 
-**Parágrafo único** - Os atuais ocupantes dos cargos de Técnico ' Auxiliar serão enquadrados nas classes A, B e C, se tiverem tempo de ex ercício nesses cargos, superior a dois, quadro e seis anos, respectiva- mente, mantida a natureza de seu enquadramento anteiior.
+**Parágrafo único** - Os atuais ocupantes dos cargos de Técnico ' Auxiliar serão enquadrados nas classes A, B e C, se tiverem tempo de ex ercício nesses cargos, superior a dois, quadro e seis anos, respectivamente, mantida a natureza de seu enquadramento anteiior.
 
 **Art. 7º** - A Junta diligenciara no sentido de realizar dentro da brevidade possivel, concurso público para provimento dos cargos cons tantes do Anexo I, cabendo ao Departamento de Administração Geral essa' responsabilidade, sob forma subsidiária, se o órgão não dispuser dos meios para faze-lo.
 
-**Parágrafo único** : Os funcionários ocupantes de cargos em ceráter de enquadramento provisório, são inscritos "ex-officio" no pri meiro concurso público que se realizar, implicando em perda de cargo a sua reprovação ou não-participação, sob qualquer pretexto, salvo molés- tia grave que o prive da capacidade de locomição ou exeeríício mental e motot.
+**Parágrafo único** : Os funcionários ocupantes de cargos em ceráter de enquadramento provisório, são inscritos "ex-officio" no pri meiro concurso público que se realizar, implicando em perda de cargo a sua reprovação ou não-participação, sob qualquer pretexto, salvo moléstia grave que o prive da capacidade de locomição ou exeeríício mental e motot.
 
 **Art. 8º** - Fica criada, na Zona Um, com sede no Município de Parnaíba, segundo o zoneamento estabelecido na Resolução da Junta Comer cial do Estado, nº 02, de 20 de maio de 1974, uma Delegacia da mesma - Junta, a esta subordinada na forma da legislação vigente.
 

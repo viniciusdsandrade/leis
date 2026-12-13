@@ -29,9 +29,9 @@ Parágrafo Único - Os Secretários de Estado, o Procurador' Geral de Justiça e
 
 **Art. 2º** - Os benefícios deste Decreto são extensivos a os inativos e pensionistas na forma das Constituições Federal e Esta dual.
 
-**Art. 3º** - O valor do vencimento de que trata o artigo 1º deste Decreto será alterado à época e na mesma proporção dos au- mentos gerais atribuidos aos funcionários Públicos do Estado de Alagoas.
+**Art. 3º** - O valor do vencimento de que trata o artigo 1º deste Decreto será alterado à época e na mesma proporção dos aumentos gerais atribuidos aos funcionários Públicos do Estado de Alagoas.
 
-**Art. 4º** - As despesas resultantes da aplicação deste De- creto correrão à conta de recursos próprios consignados no orça-' mento para o emercício de 1992.
+**Art. 4º** - As despesas resultantes da aplicação deste Decreto correrão à conta de recursos próprios consignados no orça-' mento para o emercício de 1992.
 
 **Art. 5º** - Este Decreto entrará em vigor na data de s ua publicação e seus efeitos financeiros a partir de lº de janeiro ' de 1992, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em
 

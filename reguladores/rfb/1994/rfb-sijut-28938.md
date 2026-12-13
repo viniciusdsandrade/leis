@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/28938/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/28938/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "28938"
-sha256_texto: "ea266c31762fcf31e775ced7eed9788e4e82403f694e13e92e9d3fce33cf60a0"
+sha256_texto: "0fb11650514cd22bef3fe33fbbd4ed34341c871276e792abc8de72f6ed2cb9f9"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 613, de 23 de novembro de 1994
@@ -35,7 +35,7 @@ CÓDIGO DA TAB MERCADORIA
 
 8479.89.1300 "Ex" 002 - Máquina para colocar espoleta em cartucho.
 
-8479.89.9900 "Ex" 001 - Máquina de engraxar projêteis de cartuchos, com respectivos "Kits" conver- sores para diversos calibres.
+8479.89.9900 "Ex" 001 - Máquina de engraxar projêteis de cartuchos, com respectivos "Kits" conversores para diversos calibres.
 
 9506.99.9900 "Ex" 001 - Trampolim em alumínio ou liga de alumínio com comprimento igual ou superior a 4 metros e igual ou inferior a 5 metros, largura igual ou superior a 0,40 metros e igual ou inferior a 0,60 metros, em peça única nervurada e extrudada e resistência de até 50.000 PSI.
 

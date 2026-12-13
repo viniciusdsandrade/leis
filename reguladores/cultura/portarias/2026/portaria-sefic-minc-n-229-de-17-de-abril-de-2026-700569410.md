@@ -158,7 +158,7 @@ Redução: R$
 
 DAS LIMA PRODUCAO E PROMOCOES DE EVENTOS LTDA
 
-Resumo do Projeto: Um encontro entre música, poesia e meio ambiente. Itinerância de exposição móvel dentro de um caminhão baú que se transforma em galeria de arte. Exposição dirigida ao público infanto- juvenil homenageando ANTONIO CARLOS JOBIM, que percorrerá estados brasileiros.Vídeos registros da exposição e oficinas de arte, música e meio-ambiente para alunos da rede pública.
+Resumo do Projeto: Um encontro entre música, poesia e meio ambiente. Itinerância de exposição móvel dentro de um caminhão baú que se transforma em galeria de arte. Exposição dirigida ao público infanto-juvenil homenageando ANTONIO CARLOS JOBIM, que percorrerá estados brasileiros.Vídeos registros da exposição e oficinas de arte, música e meio-ambiente para alunos da rede pública.
 
 Redução: R$
 

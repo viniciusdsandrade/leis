@@ -19,7 +19,7 @@ LEI COMPLEMENTAR N° 402, DE 20 DE DEZEMBRO DE 2007. Altera a redação do artig
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°.** O § 1° do artigo 3° da Lei Complementar n° 303, de 26 de julho de 2004, passa a vigorar com a seguinte redação: "§ 1°. O Gabinete do Procurador-Geral de Justiça é composto das seguintes unidades adminis- trativas:
+**Art. 1°.** O § 1° do artigo 3° da Lei Complementar n° 303, de 26 de julho de 2004, passa a vigorar com a seguinte redação: "§ 1°. O Gabinete do Procurador-Geral de Justiça é composto das seguintes unidades administrativas:
 
 I - Coordenadoria de Planejamento e Gestão;
 

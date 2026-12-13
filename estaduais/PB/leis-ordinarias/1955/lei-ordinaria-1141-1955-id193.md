@@ -21,6 +21,6 @@ LEI N.1.1l!l, de 3 de fevereiro de 1955 Autoriza fazer doarão.
 
 O Governador do Estado da Paraíbai Faço caber que o Poder Lerislativo decreta e eu sanciono a serninte Lei:
 
-**Art. 18** - Vica o Govêrno do Estado autorizado a doar à Companhia Vidro-Ilétrica do São Francisco um terreno me A1nho 10.000º, encravado no próprio do Estado denominado "Bura - quinho", para a instalação de una sub-estação abaixadora de heli cóntero. Art. ?0 - Erta Lei entrará em Vigôr na datade sua nublicação, revoradas as disposições em contrário. Palácio do Govêrno do Estado da Paraína, em João Pessos, 3 de fevereiro de 1955, 672 da Proclamação da Repú- blica.
+**Art. 18** - Vica o Govêrno do Estado autorizado a doar à Companhia Vidro-Ilétrica do São Francisco um terreno me A1nho 10.000º, encravado no próprio do Estado denominado "Bura - quinho", para a instalação de una sub-estação abaixadora de heli cóntero. Art. ?0 - Erta Lei entrará em Vigôr na datade sua nublicação, revoradas as disposições em contrário. Palácio do Govêrno do Estado da Paraína, em João Pessos, 3 de fevereiro de 1955, 672 da Proclamação da República.
 
 Publicado no OTÁRTO OFICIAL desta data. ro ₫₴ 1955

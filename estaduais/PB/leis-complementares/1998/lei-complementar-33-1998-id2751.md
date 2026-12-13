@@ -233,7 +233,7 @@ II - em caso de varas ou comarcas instaladas na mesma data, sorteio em sessão d
 
 § Iº - . ························
 
-**§ 2°** - Quando o afastamento for por prazo superior a trinta dias, feita a convocação de Juiz da Comarca da Capital, para a substituição, por indicação do Desembargador afastado, não haverá redistribuição, e o substituto receberá os processos que lhe forem distribuídos e os do substituído, nesta última hipótese, renova- se, se for o caso, o pedido de data para julgamento ou relatório.
+**§ 2°** - Quando o afastamento for por prazo superior a trinta dias, feita a convocação de Juiz da Comarca da Capital, para a substituição, por indicação do Desembargador afastado, não haverá redistribuição, e o substituto receberá os processos que lhe forem distribuídos e os do substituído, nesta última hipótese, renova-se, se for o caso, o pedido de data para julgamento ou relatório.
 
 **Art. 220** - ......................... . ........................................ .
 

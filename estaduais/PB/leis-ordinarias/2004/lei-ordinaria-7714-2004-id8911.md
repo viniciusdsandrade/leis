@@ -119,7 +119,7 @@ CAPiTuLo VII Da Acessibilidade nos Sistemas de Comunicação e Sinalização
 
 **Art. 16.** O Poder Público promoverá a eliminação de barreiras na comunicação e estabelecerá mecanismos e alternativas técnicas que tomem acessíveis os sistemas de comunicação e sinalimção h pessoas portadoras de deficiência sensorial e com dificuldade de comunicação, para garantir-lhes o direito de acesso à informação, comunicação, trabalho, educação, transporte, cultura, esporte e laz.er.
 
-**Art. 17.** O Poder Público implementará a formação de profissionais intérpretes de escrita Braille, linguagem de sinais e de guias- intérpretes, para facilitar qualquer tipo de comunicação direta à pessoa portadora de deficiência sensorial e com dificuldade de comunicação.
+**Art. 17.** O Poder Público implementará a formação de profissionais intérpretes de escrita Braille, linguagem de sinais e de guias-intérpretes, para facilitar qualquer tipo de comunicação direta à pessoa portadora de deficiência sensorial e com dificuldade de comunicação.
 
 **Art. 18.** Os serviços de radiodifusão sonora e de sons e imagens adotarão plano de medidas técnicas com o objetivo de permitir o uso da linguagem de sinais ou outra subtitulação, para garantir o direito de acesso à informação das pessoas portadoras de deficiência auditiva, na forma e no prazo previstos em regulamento.
 

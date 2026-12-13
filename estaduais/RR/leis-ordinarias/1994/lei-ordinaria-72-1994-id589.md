@@ -119,7 +119,7 @@ título de representação, uma gratificação mensal equivalente à de Diretor 
 
 I - substituir o Presidente do Contencioso Administrativo Fiscal em seus impedimentos, afastamentos, morte ou renúncia, na forma como se dispuser em Regulamento;
 
-II - assessorar o Presidente do Contencioso Administrativo Fiscal em assuntos de interesse do órgão, especialmente os de natureza técnico- tributária;
+II - assessorar o Presidente do Contencioso Administrativo Fiscal em assuntos de interesse do órgão, especialmente os de natureza técnico-tributária;
 
 III - praticar demais atos e exercitar atribuições inerentes às funções de seus cargos, na forma como se dispuser em regulamento;
 
@@ -737,7 +737,7 @@ b) número de inscrição no CGC, CGF, CPF ou de outra a que estiver obrigada.
 
 II - exposição completa e circunstanciada da matéria consultada, indicando de modo sucinto e claro, a dúvida a ser dirimida.
 
-**§ 29** - Cada consulta deverá referir-se a uma matéria, admitindo- se acumulação, numa mesma petição, apenas quando se tratar de questões conexas.
+**§ 29** - Cada consulta deverá referir-se a uma matéria, admitindo-se acumulação, numa mesma petição, apenas quando se tratar de questões conexas.
 
 **Art. 76** - A consulta carateriza a espontaneidade do sujeito passivo, em relação à espécie consultada, exceto quando:
 
@@ -843,7 +843,7 @@ Art. 94-0 Presidente, o Vice-Presidente e os Conselheiros ficam reconduzidos em 
 
 Art. 95-0 Conselho de Recursos Fiscais do Estado de Roraima, instituído pelo Decreto-Lei n9 001 de 31 de dezembro de 1990, passa a denominar-se Contencioso Administrativo Fiscal do Estado de Roraima, na forma disposta nesta Lei.
 
-**§ 19** - O Corpo Deliberativo do Conselho denominar- se-á Conselho de Recursos Fiscais.
+**§ 19** - O Corpo Deliberativo do Conselho denominar-se-á Conselho de Recursos Fiscais.
 
 **§ 29** - Os vogais que integram o Corpo Deliberativo do Conselho de Recursos Fiscais denominar-se-ão Conselheiros.
 

@@ -21,7 +21,7 @@ LEI N.º 3.880, , de 28 de dezembro Reconhece de utilidade pública a SOCIEDADE 
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de utilidade públi- ca a SOCIEDADE PARAIBANA DE PEDIATRIA, com sede nesta Capital e com Estatutos publicados no Diario Oficial do dia 08 de março de 1969.
+**Art. 1º** - Fica reconhecida de utilidade pública a SOCIEDADE PARAIBANA DE PEDIATRIA, com sede nesta Capital e com Estatutos publicados no Diario Oficial do dia 08 de março de 1969.
 
 **Art. 2º** - Revogadas as disposições em contrá - rio, esta lei entra em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1976; 88º da Proclamação da Repú - blica. → Saber S
 

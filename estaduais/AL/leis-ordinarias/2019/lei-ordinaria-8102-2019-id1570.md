@@ -25,4 +25,4 @@ Art. 1°- Fica denominada Rodovia Leonita Vieira Cavalcanti Mello a AL - 220, no
 
 Art. 2°- O Governo do Estado de Alagoas, por intermédio do Departamento de Estradas e Rodagem - DER/ AL, providenciara a sinalização de placas para a indicação do nome da Rodovia.
 
-Art. 3°- Esta Lei entra em vigor na data de sua publicação, revogando- se as disposições em contrário. GABINETE DA PRESIDÊNCIA DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 02 de abril de 2019. MARCELO VICTOR CORREIA DOS SANTOS Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 02 de abril de 2019. PAULO VALTER GONDIM Diretor Geral
+Art. 3°- Esta Lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário. GABINETE DA PRESIDÊNCIA DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 02 de abril de 2019. MARCELO VICTOR CORREIA DOS SANTOS Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 02 de abril de 2019. PAULO VALTER GONDIM Diretor Geral

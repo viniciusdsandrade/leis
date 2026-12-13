@@ -144,7 +144,7 @@ II - pelas instituições envolvidas na negociação, a partir da data-base de 3
 
 I - gtbho.desig@bcb.gov.br, preenchendo o campo assunto com a expressão "SCR - Estatísticas de Crédito", quando relacionadas ao documento de código 2211;
 
-II - gtspa.desig@bcb.gov.br, preenchendo o campo assunto com a expressão "SCR - Informações Detalhadas sobre Créditos - GTSPA", quando relacionadas ao envio, recepção, substituição, vali- dação, erros e aplicação de penalidades, entre outros de natureza similar, relativas à remessa dos documetnos de códigos 3020, 3026 e 3030; e
+II - gtspa.desig@bcb.gov.br, preenchendo o campo assunto com a expressão "SCR - Informações Detalhadas sobre Créditos - GTSPA", quando relacionadas ao envio, recepção, substituição, validação, erros e aplicação de penalidades, entre outros de natureza similar, relativas à remessa dos documetnos de códigos 3020, 3026 e 3030; e
 
 III - scr.mesasp@bcb.gov.br, preenchendo o campo assunto com a expressão "SCR -Informações Detalhadas sobre Crédito - MESASP", quando relacionadas à estrutura do SCR, inclusive sua regulamentação.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2.074469.11.8/
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/38217"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20693.pdf"
 sha256_fonte: "0a5a17dd781cba5f742814a58adbcee44eb9f6a84b9cddb309cc4226d7f36131"
-sha256_texto: "db43ee8540dc7888b9a6226e7bcf6a6e20126fa9341ca6eb0ba1b2d4d9c5ce9a"
+sha256_texto: "97b40f484d552269c761c8acef4cb991efd3f67f3f82cfe7f435ac540ef30011"
 baixado_em: "2026-10-28"
 ---
 
@@ -19,13 +19,13 @@ baixado_em: "2026-10-28"
 
 LEI COMPLEMENTAR Nº 693, DE 8 DE MAIO DE 2012.
 
-Altera a tabela referida no art. 51 da Lei Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, dispondo sobre lançamento da taxa de aprovação e licença de parcelamento do solo, edifica- ções e obras.
+Altera a tabela referida no art. 51 da Lei Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, dispondo sobre lançamento da taxa de aprovação e licença de parcelamento do solo, edificações e obras.
 
 O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei Complementar:
 
 **Art. 1º** Fica alterada, conforme Anexo a esta Lei Complementar, a tabela referida no art. 51 da Lei Complementar nº 7, de 7 de dezembro de 1973.
 
-**Art. 2º** Esta Lei Complementar entra em vigor na data de sua pu- blicação, produzindo efeitos a partir de 26 de junho de 2012.
+**Art. 2º** Esta Lei Complementar entra em vigor na data de sua publicação, produzindo efeitos a partir de 26 de junho de 2012.
 
 PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 8 de maio de 2012.
 
@@ -131,11 +131,11 @@ h) Com mais de 700 m2 de área, até 800m2 750
 
 i) Com mais de 800 m2 de área 1.300+VF\*
 
-j) Reconsideração de aprovação de projeto por arquivamento ou indefe- rimento 30
+j) Reconsideração de aprovação de projeto por arquivamento ou indeferimento 30
 
 k) Modificação de projeto MQM\*
 
-(\*) VF = 100 UFMs para cada 500m2 de área ou fração; MQM = me- tro quadrado modificado, a maior ou menor, conforme valor (em UFM) do metro quadrado deste item.
+(\*) VF = 100 UFMs para cada 500m2 de área ou fração; MQM = metro quadrado modificado, a maior ou menor, conforme valor (em UFM) do metro quadrado deste item.
 
 VI - Vistoria de projeto de edificação:
 
@@ -241,7 +241,7 @@ a) Aprovação de estudo de viabilidade urbanística (sem tramitação em comiss
 
 b) Aprovação de projeto urbanístico da Gerência de Regularização de Loteamentos (GRL) 500
 
-XI – Análise, aprovação e licenciamento de parcelamento do solo e edifi- cação pela Comissão de Análise e Aprovação de Demanda Habitacional Prioritária (Caadhap):
+XI – Análise, aprovação e licenciamento de parcelamento do solo e edificação pela Comissão de Análise e Aprovação de Demanda Habitacional Prioritária (Caadhap):
 
 a) Elaboração e emissão de diretrizes para áreas com até 5.000m² 150
 
@@ -295,7 +295,7 @@ y) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 40.000
 
 z) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 100.000m2, até 200.000m² 100 aa) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 200.000m2, até 300.000m² 120 bb) Aprovação de projeto urbanístico, 2ª fase, para áreas com mais de 300.000m² 140 cc) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 22.500m2, até 40.000m² 40 dd) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 40.000m2, até 100.000m² 60 ee) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 100.000m2, até 200.000m² 80 ff) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 200.000m2, até 300.000m² 100 gg) Aprovação de projeto urbanístico, 3ª fase, para áreas com mais de 300.000m² 120 hh) Licenciamento urbanístico para áreas de até 40.000m² 40 ii) Licenciamento urbanístico para áreas com mais de 40.000m2, até 100.000m² 60 jj) Licenciamento urbanístico para áreas com mais de 100.000m2, até 200.000m² 80 kk) Licenciamento urbanístico para áreas com mais de 200.000m2, até 300.000m² 100 ll) Licenciamento urbanístico para áreas com mais de 300.000m² 120
 
-Obs.: São isentos das taxas deste item os empreendimentos destina- dos a famílias com renda familiar de até 3 (três) salários mínimos; bem como é reduzida, em 50% (cinquenta por cento), a taxa em casos de empreendimentos destinados a famílias com renda familiar acima
+Obs.: São isentos das taxas deste item os empreendimentos destinados a famílias com renda familiar de até 3 (três) salários mínimos; bem como é reduzida, em 50% (cinquenta por cento), a taxa em casos de empreendimentos destinados a famílias com renda familiar acima
 
 de 3 (três) salários mínimos, até 6 (seis) salários mínimos.
 
@@ -343,7 +343,7 @@ t) Emissão do protocolo de TR para áreas com até 1.000.000m² 3.000
 
 u) Reconsideração do TR isento
 
-XIII – Análise e aprovação de EVU de parcelamento do solo pela Comis- são de Análise e Aprovação de Parcelamento de Solo (CAAPS):
+XIII – Análise e aprovação de EVU de parcelamento do solo pela Comissão de Análise e Aprovação de Parcelamento de Solo (CAAPS):
 
 a) Elaboração e emissão de diretrizes para áreas com até 5.000m2 150
 
@@ -407,13 +407,13 @@ a) Estudo e autorização por meio de emissão de parecer 250
 
 b) Reconsideração de parecer 125
 
-XV– Estudo e autorização pela Comissão de Análise Urbanística e Am- biental das Estações de Rádio Base (CAUAE):
+XV– Estudo e autorização pela Comissão de Análise Urbanística e Ambiental das Estações de Rádio Base (CAUAE):
 
 a) Estudo e autorização por meio de emissão de parecer 2.500
 
 b) Reconsideração de parecer 500
 
-XVI – Estudo e autorização pela Comissão Consultiva do Código de Edi- ficações (CCCE):
+XVI – Estudo e autorização pela Comissão Consultiva do Código de Edificações (CCCE):
 
 a) Estudo e autorização por meio de emissão de parecer isento
 

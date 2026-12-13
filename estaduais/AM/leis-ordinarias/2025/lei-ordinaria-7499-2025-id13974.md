@@ -21,7 +21,7 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-**Art. 1º** Fica instituído o Certificado Empresa Promotora da Saúde Mental no âmbito do Estado do Amazonas, concedido a empresas que atendam aos critérios de promoção da saúde mental e do bem- estar de seus colaboradores estabelecidos por esta Lei.
+**Art. 1º** Fica instituído o Certificado Empresa Promotora da Saúde Mental no âmbito do Estado do Amazonas, concedido a empresas que atendam aos critérios de promoção da saúde mental e do bem-estar de seus colaboradores estabelecidos por esta Lei.
 
 **Art. 2º** As empresas interessadas em obter o Certificado Empresa Promotora da Saúde Mental devem cumprir as seguintes diretrizes:
 

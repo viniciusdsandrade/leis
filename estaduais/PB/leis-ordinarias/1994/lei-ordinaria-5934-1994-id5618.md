@@ -27,7 +27,7 @@ O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 **Parágrafo único** - omissis 7 - O pagamento diferencia do à mulher, quando executa tarefas iguais ou assemelha das às pr~ ticadas por homens".
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogam-s e as disposiçõ es em contrário . PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes soa, 29 de abril de 1994; 1069 da Proclamaç ão da República .
 

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAÍBA L.El N. 956, de 13 de novembro de 1953 Autoriza o Govêrno do Esta- do a construir um Posto Nedicom cias.
+GOVÊRNO DA PARAÍBA L.El N. 956, de 13 de novembro de 1953 Autoriza o Govêrno do Estado a construir um Posto Nedicom cias.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e em sanciono a seguinte Lei:
 
@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 28** - Para ocorrer às despesas decorren - tes desta Lei, o Govêrno poderá abrir crédito especial até o montante de ($ 150.000,00 (cento e cinquenta mil cruzeiros).
 
-**Art. 30** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de novembro de 1953, 650 da Proclamação da Re- publica. lie
+**Art. 30** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 13 de novembro de 1953, 650 da Proclamação da Republica. lie
 
 Publicada no DIÁRIC OFICIAL de 15 do corrente. SECRETARIA DO GOVÉRIO, 16-Novembro-1953

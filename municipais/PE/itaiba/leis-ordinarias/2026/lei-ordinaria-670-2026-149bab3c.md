@@ -25,7 +25,7 @@ O PREFEITO DO MUNICÍPIO DE ITAÍBA, Estado de
 Pernambuco, no uso das atribuições conferidas pela Lei Orgânica
 Municipal, Faz saber que a Câmara Municipal, apresentou, aprovou e
 Eu sanciono a seguinte Lei:
-Art. 1º. Passa a denominar- se PRAÇA SINÉZIO SEBASTIÃO DA
+Art. 1º. Passa a denominar-se PRAÇA SINÉZIO SEBASTIÃO DA
 SILVA, à área pública situada no Povoado Lagoinha, nesta cidade,
 ainda sem denominação fixada em Lei.
 Art. 2º. A identificação da referida Praça será realizada por meio de

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 1.93ade 30 de Desembro de 19 58 Reconhece de utilidade pú- blica e subvenciona a Ordem dos Economistas da Paraíba.
+LEI N. 1.93ade 30 de Desembro de 19 58 Reconhece de utilidade pública e subvenciona a Ordem dos Economistas da Paraíba.
 
 O Governador do Estado da Paraíba: Faço saber: que o Poder Legislativo decreta e eu san ciono a seguinte LEI:
 
@@ -29,4 +29,4 @@ O Governador do Estado da Paraíba: Faço saber: que o Poder Legislativo decreta
 
 PUBLICADO NO ESTA LARe Em 31 / 12
 
-VEIO PARCIAL No uso das atribuições que me confere o art. 52, inciso II, da Constituição do Estado, VITO PARCIALENE o decreto legislativo o riginário do Projeto de Lei n° 219/57, que reconhece de utilidade públi- ca e subvenciona a Ordem dos Economistas du Paraíba. À concessão de subvenções através de leis que criam o- brigações imediatas ao Tesouro tem sido repelida por contrária ao interes se pública num momento em que a situação financeira do Estado é grave. Dentro desses critérios não há considerar siquer o méri to da entidade beneficiada ou a extensão de seu prestígio como órgão de classe. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de Dezembro de 1958, 70º da 'roclamação da República. Pedro Moreno Condim GOVERNADOR
+VEIO PARCIAL No uso das atribuições que me confere o art. 52, inciso II, da Constituição do Estado, VITO PARCIALENE o decreto legislativo o riginário do Projeto de Lei n° 219/57, que reconhece de utilidade pública e subvenciona a Ordem dos Economistas du Paraíba. À concessão de subvenções através de leis que criam obrigações imediatas ao Tesouro tem sido repelida por contrária ao interes se pública num momento em que a situação financeira do Estado é grave. Dentro desses critérios não há considerar siquer o méri to da entidade beneficiada ou a extensão de seu prestígio como órgão de classe. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de Dezembro de 1958, 70º da 'roclamação da República. Pedro Moreno Condim GOVERNADOR

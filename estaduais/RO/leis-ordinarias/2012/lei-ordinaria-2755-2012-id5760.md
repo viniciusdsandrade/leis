@@ -23,7 +23,7 @@ Art. Io. Nos termos da Lei n. 1.184, de 27 de março de 2003 e Lei n. 2.614, de 
 
 **Parágrafo único.** A remuneração dos profissionais médicos será a mesma que foi estabelecida na Lei n. 1.993, de 2 de dezembro de 2008.
 
-**Art. 2o.** O exercício das atividades para as quais ora se contrata pessoal em caráter emergencial iniciar- se-á imediatamente após a contratação de que trata esta Lei.
+**Art. 2o.** O exercício das atividades para as quais ora se contrata pessoal em caráter emergencial iniciar-se-á imediatamente após a contratação de que trata esta Lei.
 
 § Io. As atividades na área da saúde de que trata o capuí deste artigo não poderá sofrer solução de continuidade, em razão do caráter permanente na prestação de serviços relativos à saúde humana.
 

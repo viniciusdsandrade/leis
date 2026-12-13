@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba: Paço caber que o Poder Legislativo decreta 
 
 **Art. 1º** Fica o Corêmo do Totalo autorizado a con ceder a d. Mictilde dlres da Silva, viuva do ex-servidor nubli co José Alves da Jilva, a pensão mensal de ' 600,00 (seiscentos cruzeiros).
 
-**Art. 2º** - 2 o Cotêrro de Tetudo autorizado a a- brir o crédito especial necessario ao cumprinento desta hei.
+**Art. 2º** - 2 o Cotêrro de Tetudo autorizado a abrir o crédito especial necessario ao cumprinento desta hei.
 
 Art. 3: - A presente Tei entrara en vigor ra da ta de sua publicação, revogadas as disposições er contrário. Talácio do Covêrno do Estalo da Paraíba, em João Pessos, 7 de Jonciro de 1958, 702 da Proclamação da Republica. олол vraa
 

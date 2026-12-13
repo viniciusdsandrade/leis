@@ -21,13 +21,13 @@ LEI N. 309 de 31 de DEZEMBRO de 1948 Autoriza a abertura de crédi to especial p
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica o Governador do Estado autori- zado a abrir crédito especial até a quantia de tresentos mil cruzeiros ($ 300.000,00), destinado a aquisição de um terreno nesta capital, para a instalação dos serviços do Instituto São José.
+**Art. 19** - Fica o Governador do Estado autorizado a abrir crédito especial até a quantia de tresentos mil cruzeiros ($ 300.000,00), destinado a aquisição de um terreno nesta capital, para a instalação dos serviços do Instituto São José.
 
-**Parágrafo único** - O referido crédito terá vi- gência até o exercício de 1949.
+**Parágrafo único** - O referido crédito terá vigência até o exercício de 1949.
 
 **Art. 20** - O Instituto ora beneficiado, inicia rá, dentro de um ano, a construção do prédio que se propõe e- rigir, satisfeitas as exigências impostas pelo Poder Público às obras destinadas a fins educacionais.
 
-**Art. 3º** - Em caso de não cumprimento do dis - posto no artigo 2º ou de dissolução ou extinção do aludido e- ducandário, o terreno adquirido voltará automaticamente a fa- zer parte do Patrimônio do •
+**Art. 3º** - Em caso de não cumprimento do dis - posto no artigo 2º ou de dissolução ou extinção do aludido educandário, o terreno adquirido voltará automaticamente a fazer parte do Patrimônio do •
 
 **Art. 4º** - Revogam-se as disposições em contrá
 

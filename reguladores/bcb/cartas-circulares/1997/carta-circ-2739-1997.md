@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002739
 
-Altera o demonstrativo "SFH - CONTRATOS COM COBERTURA DO FCVS", instituido pela Circular n. 2.649, de 27.12.95 - desti- nado a avaliar e acompanhar a divida vencida e vincenda do Fundo de Compen- sacao de Variacoes Salariais.
+Altera o demonstrativo "SFH - CONTRATOS COM COBERTURA DO FCVS", instituido pela Circular n. 2.649, de 27.12.95 - destinado a avaliar e acompanhar a divida vencida e vincenda do Fundo de Compensacao de Variacoes Salariais.
 
 Tendo em vista a edicao da Medida Provisoria n.1.520, de 24.09.96, que dispos sobre novacao de dividas e responsabilidades do FCVS - Fundo de Compensacao de Variacoes Salariais, comunicamos que o formulario "SFH - CONTRATOS COM COBERTURA DO FCVS", instituido pela Circular n. 2.649, de 27.12.95, passa a ter a forma do modelo
 
 anexo.
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 11 de junho de 1997.
 

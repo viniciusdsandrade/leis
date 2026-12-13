@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s. 707 , de 08 de janeiro de 19 93
 
-Reconhece de Utilidade Pública a Lo- ja Maçônica 5 de Agosto "Oriente de João Pessoa-PB", e dá outras provi- dências.
+Reconhece de Utilidade Pública a Loja Maçônica 5 de Agosto "Oriente de João Pessoa-PB", e dá outras providências.
 
 O GOVEH.NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -27,7 +27,7 @@ Art. 2Q - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, .U.8 de janeiro de 1993 i l05Q da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, .U.8 de janeiro de 1993 i l05Q da Proclamação da República.
 
 .···~ / . foALDO CU HA GOVERNADO
 

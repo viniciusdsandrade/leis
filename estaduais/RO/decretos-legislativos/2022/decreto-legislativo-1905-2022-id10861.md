@@ -31,9 +31,9 @@ DO-e-ALE/RO ANO XI - N° 114 29/06/2022
 
 DECRETO LEGISLATIVO N° 1.902, DE 29 DE JU-
 
-DECRETO LEGISLATIVO N° 1.904, DE 29 DE JU- NHO DE 2022. NHO DE 2022. Concede a Medalha do Mérito Le- Concede o Título Honorífico de gislativo ao Policial Penal Aldair Cidadão do Estado de Rondô- Luiz Machado. nia ao Senhor Luís Fernando Pereira da Silva.
+DECRETO LEGISLATIVO N° 1.904, DE 29 DE JUNHO DE 2022. NHO DE 2022. Concede a Medalha do Mérito Le- Concede o Título Honorífico de gislativo ao Policial Penal Aldair Cidadão do Estado de Rondô- Luiz Machado. nia ao Senhor Luís Fernando Pereira da Silva.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLA- TIVA DO ESTADO DE RONDÔNIA, nos termos do in-
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do in-
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLA- ciso IX do § 1° do artigo 14, do Regimento Interno e do TIVA DO ESTADO DE RONDÔNIA, nos termos do in-
 
@@ -41,7 +41,7 @@ Decreto Legislativo n° 591, de 20 de maio de 2015, alte- ciso IX do § 1° do a
 
 Decreto Legislativo: 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°** Fica concedido o Título Honorífico de Cida- dão do Estado de Rondônia ao Senhor LUÍS FERNANDO
+**Art. 1°** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor LUÍS FERNANDO
 
 **Art. 1°** Fica concedida a Medalha do Mérito Legis- PEREIRA DA SILVA, pelos relevantes serviços presta- lativo ao Policial Penal ALDAIR LUIZ MACHADO, pelos dos ao Estado de Rondônia. relevantes serviços prestados ao Estado de Rondônia.
 
@@ -53,17 +53,17 @@ Presidente - ALE/ RO
 
 DECRETO LEGISLATIVO N° 1.905, DE 29 DE JU-
 
-DECRETO LEGISLATIVO N° 1.903, DE 29 DE JU- NHO DE 2022. NHO DE 2022. Concede o Título Honorífico de Ci- Concede a Medalha do Méri- dadão do Estado de Rondônia ao to Legislativo ao Senhor Luís Cláudio Carratte. Desembargador Marcos Alaor Diniz Grangeia.
+DECRETO LEGISLATIVO N° 1.903, DE 29 DE JUNHO DE 2022. NHO DE 2022. Concede o Título Honorífico de Ci- Concede a Medalha do Méri- dadão do Estado de Rondônia ao to Legislativo ao Senhor Luís Cláudio Carratte. Desembargador Marcos Alaor Diniz Grangeia.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLA- TIVA DO ESTADO DE RONDÔNIA, nos termos do in-
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do in-
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLA- TIVA DO ESTADO DE RONDÔNIA, nos termos do in- ciso IX do § 1° do artigo 14, do Regimento Interno e do
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, do Regimento Interno e do
 
 Decreto Legislativo n° 591, de 20 de maio de 2015, alte- ciso IX do § 1° do artigo 14, combinado com os artigos rado pelos Decretos Legislativos n° 627, de 30 de março 166 e 167 do Regimento Interno, promulga o seguinte de 2016, n° 647, de 24 de agosto de 2016, n° 1.124, de
 
 Decreto Legislativo: 23 de outubro de 2019 e n° 1.503, de 23 de novembro de 2021, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°** Fica concedido o Título Honorífico de Cida- dão do Estado de Rondônia ao Desembargador MARCOS
+**Art. 1°** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Desembargador MARCOS
 
 **Art. 1°** Fica concedida a Medalha do Mérito Le- ALAOR DINIZ GRANGEIA, pelos relevantes serviços gislativo ao Senhor LUÍS CLÁUDIO CARRATTE, pelos prestados ao Estado de Rondônia. relevantes serviços prestados ao Estado de Rondônia.
 

@@ -27,7 +27,7 @@ Art. Io - O parágrafo 2o do artigo Io da Lei Complementar nG 152. de 24 de junh
 
 § 2o - Excluídas as unidades de conservação, o Instituto Nacional de Colonização e Reforma Agrária - INCRA, poderá promover trabalhos relativos a legitima ção de ocupação, nos termos do art. 29, I, II e parágrafos Io, 2o e 3o, da Lei Federal n° 6383, 07 de dezembro de 1976 e a regularização fundiária, conforme Instrução Normativa n° 03' de 08 de setembro de 1992, permitindo ainda as tarefas inerentes à demarcação topo gráfica, proporcionando a apuração das áreas ocupadas objetivando a destinação daquelas vagas".
 
-**Art. 2o** - Esta Lei Complementar entra em vigor na data de sua publi- cação.
+**Art. 2o** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
 **Art. 3o** - Revogam-se as disposições em contrário
 

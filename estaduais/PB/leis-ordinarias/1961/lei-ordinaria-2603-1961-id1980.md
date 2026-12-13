@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N. 2.603 d< 12 de Dezembro d. 19 61
 
-Cria o município de Ita tu- ba e dá out r as providªncias.
+Cria o município de Ita tuba e dá out r as providªncias.
 
 o Governador do Estado da Parafba: Faço saber que o Poder ~eeislativo decreta e eu sanciono a seguinte Lei: Art. lQ - Fica criado o município de Itatuba, desmembrado - do territ6rio do município de Ingá , tendo por séde a atual vila de I , tatuba que ~ica eleva da a categoria de cidade.
 
-Art. 2Q - O município de Itatuba terá os mcsmos limite a do atual distrito de igual nome, ~ixados na última Lei de Divisão Admi- nistrativa e Judiciária do Es tado.
+Art. 2Q - O município de Itatuba terá os mcsmos limite a do atual distrito de igual nome, ~ixados na última Lei de Divisão Administrativa e Judiciária do Es tado.
 
-**Art. 3** Q - Enquanto não ae v erificc rem as ele i ções para Pre- feito, Vice-Pr e ~eito e Vereado r es , o Poder Executivo se rá exercido - por um Pre~ e ito, de livre nomeação do Governador do Estado, que, a- lém das atribuiçõe~ definidas em Le i, poderá elaborar o orçamento e expedir Decretos-Le is " a d-referen dum" da ~utura Câmara Municipal. Art. ~Q - As eleições para Prefeito, Vice-Prefeito e Verea- dore s, realizar- se-ão em data designada pelo Tribunal Regional Elei- toral, de acôrdo com a Legif;lação em vigôr.
+**Art. 3** Q - Enquanto não ae v erificc rem as ele i ções para Prefeito, Vice-Pr e ~eito e Vereado r es , o Poder Executivo se rá exercido - por um Pre~ e ito, de livre nomeação do Governador do Estado, que, além das atribuiçõe~ definidas em Le i, poderá elaborar o orçamento e expedir Decretos-Le is " a d-referen dum" da ~utura Câmara Municipal. Art. ~Q - As eleições para Prefeito, Vice-Prefeito e Verea- dore s, realizar-se-ão em data designada pelo Tribunal Regional Eleitoral, de acôrdo com a Legif;lação em vigôr.
 
 **Parágrafo único** - Será de sete (7) o número de Vereadores - do município.
 
@@ -43,7 +43,7 @@ PrtIU, AL u . ,,; V. O, I :"~T:'\ i .: ..\ ªf- rm .....9... I./d.. . , (,/ ....
 
 Art. 8g - Ficu criado um Comissariado de Polícia com os rG "pG ctivos suplentGs, na forma da lei em .,.igôr.
 
-**Art. 9** 2 - Para ocorrer ~a despesas com a execuçao da prGsGnte LGi, fica o PodGr EX8cutivo autorizado a abrir um crédi- to espGcial na importância de C,S 200.000,00 (duzentos mil cruzei- ron) •
+**Art. 9** 2 - Para ocorrer ~a despesas com a execuçao da prGsGnte LGi, fica o PodGr EX8cutivo autorizado a abrir um crédito espGcial na importância de C,S 200.000,00 (duzentos mil cruzei- ron) •
 
 **Art. 102** - Esta Lei entrará em "'1gôr no dia 17 dG d~ zGmbro do corrcn tG ano, '1uanrlo sG rá instalado o município, revoga
 

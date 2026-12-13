@@ -26,6 +26,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **Art. 2°.** O comprovante do exame realizado será recolhido pelo órgão público e devidamente arquivado.
 
-**Art. 3°.** O direito-dever estabelecido no art. 1°, bem como o disposto no art. 2° desta Lei, estender- se-á à iniciativa privada.
+**Art. 3°.** O direito-dever estabelecido no art. 1°, bem como o disposto no art. 2° desta Lei, estender-se-á à iniciativa privada.
 
 **Art. 4º.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 21 de dezembro de 2009, 121° da República. dando IVO NARCISO CASSOL Governador

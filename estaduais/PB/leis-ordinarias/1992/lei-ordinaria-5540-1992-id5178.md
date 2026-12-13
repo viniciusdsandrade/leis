@@ -17,17 +17,17 @@ GOVÊ RNO DA PARAIBA
 
 LEI N. 0 5.540 , de 09 de janeir o de 1992
 
-Recon hece de utilid ade públic a a Asso- ciação Comu nitária de Bairro do Cru- zeiro e dá outras provid ências .
+Recon hece de utilid ade públic a a Associação Comu nitária de Bairro do Cruzeiro e dá outras provid ências .
 
 O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lO - Fica reconh ecida de utilid ade públic a a As- sociaç ão Comu nitária do Bairro do Cruze iro, com sede e foro no muni- cípio de Itapor oroca .
+Art. lO - Fica reconh ecida de utilid ade públic a a Associaç ão Comu nitária do Bairro do Cruze iro, com sede e foro no município de Itapor oroca .
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicaç ão.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicaç ão.
 
 Art. Jo - Revog am-se as dispo sições em contr ário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 09 de janeir o de 1992; 1040 da Procla mação da Repúb lica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de janeir o de 1992; 1040 da Procla mação da Repúb lica.
 
 ' ~ Inaldo Rocha Leitão Secre tário da Cidad ania e Justiç a
 

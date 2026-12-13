@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003189
 
-Estabelece os requisitos para prestação de serviços de tecno- logia no âmbito do Sistema de Pagamentos Brasileiro.
+Estabelece os requisitos para prestação de serviços de tecnologia no âmbito do Sistema de Pagamentos Brasileiro.
 
 Esclarecemos que os Provedores de Serviços de Tecnologia da Informação - PSTI podem prestar serviços para uma ou mais instituições financeiras detentoras de conta Reservas Bancárias, desde que observados os requisitos e as definições referentes à topologia "n x 2", estabelecidos nesta carta-circular, bem como o disposto nos documentos Catálogo de Mensagens do Sistema de Pagamentos Brasileiro, Manual Técnico da Rede do Sistema Financeiro Nacional e Manual de Segurança de Mensagens do Sistema de Pagamentos Brasileiro, instituídos pela Circular 3.104, de 28 de março de 2002, e disponíveis na página do Banco Central do Brasil na internet (www.bcb.gov.br) e na página da Rede do Sistema Financeiro Nacional - RSFN (www.bcb.rsfn.net.br).
 
-2. Considera-se PSTI a entidade que proporciona o encaminha- mento das mensagens originadas das instituições financeiras por ela servidas ou a elas destinadas, observado que:
+2. Considera-se PSTI a entidade que proporciona o encaminhamento das mensagens originadas das instituições financeiras por ela servidas ou a elas destinadas, observado que:
 
 I - uma instituição financeira somente pode ser PSTI para instituições do conglomerado a que pertencer; e
 
@@ -46,7 +46,7 @@ I - manter inalterado o conteúdo das mensagens por ele cursadas;
 
 II - assegurar e preservar o sigilo das informações processadas por seu intermédio;
 
-III- oferecer nível de serviços indiferenciado às insti- tuições financeiras que utilizem seus serviços;
+III- oferecer nível de serviços indiferenciado às instituições financeiras que utilizem seus serviços;
 
 IV - ter disponível, para supervisão pelo Banco Central do Brasil, os programas-fonte de seus programas de acesso ao STR, os diagramas de conexão ao STR e os diagramas de programas, de máquinas e de telecomunicações, envolvendo a instituição e o PSTI, caso os aplicativos sejam providos aos aglomerados;
 
@@ -60,13 +60,13 @@ VII - possuir, no mínimo, dois CSI independentes e interligados, de modo a ofer
 
 I - garantir, caso os aplicativos sejam por ele providos, o sigilo das informações processadas, quando as instituições compartilharem os servidores de aplicação e infra-estrutura;
 
-II - prover elementos computacionais independentes para cada instituição, assim definidos todas as máquinas e a infra- estrutura necessárias à aplicação, caso os aplicativos sejam providos pelas instituições.
+II - prover elementos computacionais independentes para cada instituição, assim definidos todas as máquinas e a infra-estrutura necessárias à aplicação, caso os aplicativos sejam providos pelas instituições.
 
-8. A instituição financeira participante de Aglomerado, con- forme definido no inciso I do item 5, deve:
+8. A instituição financeira participante de Aglomerado, conforme definido no inciso I do item 5, deve:
 
 I - zelar pela guarda e integridade de sua chave cripto- gráfica secreta para assinatura digital, que não pode, em nenhuma hipótese, estar localizada nas máquinas servidoras do PSTI;
 
-II - possuir máquinas e programas apropriados para prepa- rar, assinar digitalmente, cifrar e encaminhar suas mensagens;
+II - possuir máquinas e programas apropriados para preparar, assinar digitalmente, cifrar e encaminhar suas mensagens;
 
 III - possuir máquinas e programas apropriados para receber, conferir a assinatura digital, decifrar e processar as mensagens que lhe forem encaminhadas;
 
@@ -76,13 +76,13 @@ V - ter disponível, para supervisão pelo Banco Central do Brasil, os programas
 
 9. No caso de Conglomerado, conforme definido no inciso II do item 5:
 
-I - os serviços de processamento de dados das institui- ções financeiras participantes devem ser executados em um único CSI;
+I - os serviços de processamento de dados das instituições financeiras participantes devem ser executados em um único CSI;
 
 II - o PSTI do Conglomerado não pode utilizar CSI de terceiros, hipótese em que passa a atuar sujeito às condições previstas para Aglomerado;
 
 III - cada instituição financeira participante deve possuir seu próprio certificado digital e suas mensagens devem ser assinadas com as chaves privadas relativas ao seu certificado;
 
-10. A instituição financeira que, independentemente da topolo- gia adotada, não puder encaminhar as mensagens relativas à movimenta- ção de sua conta Reservas Bancárias, deve utilizar o serviço de inserção de mensagens em contingência disponibilizado pelo Banco Central do Brasil.
+10. A instituição financeira que, independentemente da topologia adotada, não puder encaminhar as mensagens relativas à movimentação de sua conta Reservas Bancárias, deve utilizar o serviço de inserção de mensagens em contingência disponibilizado pelo Banco Central do Brasil.
 
 11. O PSTI, ao aderir à RSFN, deve submeter ao Banco Central do Brasil a topologia que pretende utilizar e manter atualizadas as informações pertinentes, as quais estarão sujeitas, assim como os programas-fonte e os diagramas já mencionados e as suas dependências, à fiscalização do Banco Central do Brasil.
 
@@ -92,7 +92,7 @@ III - cada instituição financeira participante deve possuir seu próprio certi
 
 14. Só é permitido o trânsito de mensagens entre o PSTI e as instituições que dele se utilizam e entre o PSTI e os demais participantes por meio da RSFN.
 
-15. Esta carta-circular entra em vigor na data de sua publica- ção.
+15. Esta carta-circular entra em vigor na data de sua publicação.
 
 16. Fica revogada a Carta-Circular 3.012, de 19 de abril de 2002.
 

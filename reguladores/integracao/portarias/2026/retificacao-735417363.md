@@ -22,6 +22,6 @@ Onde se lê :
 
 **Art. 2º** Para tanto, altera-se o art. 3° da Portaria n.º 637, de 27 de fevereiro de 2026, que autorizou a transferência de recursos ao município, contida no processo administrativo n.º 59052.038610/2026-61.
 
-Leia- se:
+Leia-se:
 
 **Art. 2º** Para tanto, altera-se o art. 3° da Portaria n.º 1407, de 29 de abril de 2026, que autorizou a transferência de recursos ao município, contida no processo administrativo n.º 59052.038853/2026-07.

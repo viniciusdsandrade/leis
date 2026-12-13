@@ -19,9 +19,9 @@ PUBLICADO NO DIARIO DA ASSEMBLEIA EM 8/4/1959 ESTADO DA PARAÍBA ASSEMBLKIA LEGI
 
 LEI N.° 2.029, DE 7 DE ABRIL Eleva pensão.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 19** - Fica elevada para 0$ 800,00 (oitocen- tos cruzeiros), a pensão mensal concedida ao ex-Guarda Notumo 3g verino Severo Junior, da Guarda Noturna de João Pessoa, Pela Lei n° 1.129, de ll de Janeiro de 1955.
+**Art. 19** - Fica elevada para 0$ 800,00 (oitocentos cruzeiros), a pensão mensal concedida ao ex-Guarda Notumo 3g verino Severo Junior, da Guarda Noturna de João Pessoa, Pela Lei n° 1.129, de ll de Janeiro de 1955.
 
 **Art. 28** - É Autorizado o Govêrno do Estado a abrir, no presente exercício, o crédito especial de €$ 900,00 (ng vecentos cruzeiros), para fazer face à despesa ora criadas
 

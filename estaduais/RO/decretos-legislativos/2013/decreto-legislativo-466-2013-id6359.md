@@ -21,9 +21,9 @@ DECRETO LEGISLATIVO N° 466, DE· 29 DE MAIO DE 2013
 
 Susta o andamento de Ação Penal contra o Deputado Zequinha Araújo.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica sustado, nos termos do § 3° do artigo 53 da Constituição Federal, o an- damento da Ação Penal n° 0013075-40.2011.8.22.0000, em trâmite no Tribunal de Justi- ça do Estado de Rondônia, em desfavor do Senhor Deputado Zequinha Araújo.
+**Art. 1°.** Fica sustado, nos termos do § 3° do artigo 53 da Constituição Federal, o andamento da Ação Penal n° 0013075-40.2011.8.22.0000, em trâmite no Tribunal de Justiça do Estado de Rondônia, em desfavor do Senhor Deputado Zequinha Araújo.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

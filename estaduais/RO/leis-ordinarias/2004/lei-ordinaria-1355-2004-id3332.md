@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 1355, DE 14 DE JULHO DE 2004. Autoriza o Poder Executivo a abrir crédito adicional suplementar e criar elemento de despesa até o mon- tante de R$ 2.783.525,62, em favor da Secretaria de Estado da Educação - SEDUC.
+LEI N° 1355, DE 14 DE JULHO DE 2004. Autoriza o Poder Executivo a abrir crédito adicional suplementar e criar elemento de despesa até o montante de R$ 2.783.525,62, em favor da Secretaria de Estado da Educação - SEDUC.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **Art. 2º.** Os recursos necessários à execução do disposto no artigo anterior decorrerão de anulação parcial das dotações orçamentárias, indicadas no Anexo II desta Lei e nos montantes especificados e de excesso de arrecadação.
 
-**Parágrafo único.** O excesso de arrecadação indicado no caput deste artigo é proveniente do Conve- nio n° 160/2001-MEC - Projeto Alvorada IDH-14, Convênio n° 064/MEC e Convênio n° 816075/2003.
+**Parágrafo único.** O excesso de arrecadação indicado no caput deste artigo é proveniente do Convenio n° 160/2001-MEC - Projeto Alvorada IDH-14, Convênio n° 064/MEC e Convênio n° 816075/2003.
 
-**Art. 3°.** Fica o Poder Executivo autorizado a abrir um crédito suplementar no valor de R$ 500.000,00 (Quinhentos mil reais) em favor da Secretaria de Estado da Educação - SEDUC, para o aten- dimento de despesas de capital, conforme discriminado a seguir: R$ 1,00
+**Art. 3°.** Fica o Poder Executivo autorizado a abrir um crédito suplementar no valor de R$ 500.000,00 (Quinhentos mil reais) em favor da Secretaria de Estado da Educação - SEDUC, para o atendimento de despesas de capital, conforme discriminado a seguir: R$ 1,00
 
 NATUREZA
 
@@ -33,7 +33,7 @@ FT DA DESPESA 1601.12.361.1071.1343 500.000,00 Apoio ao Ensino Fundamental 44.90
 
 500.000,00
 
-**§ 1º.** Para a cobertura do crédito autorizado neste artigo, fica o Poder Executivo autorizado a pro- cessar a anulação parcial de dotações orçamentárias referentes às emendas parlamentares ao Orçamento Geral do Estado no corrente exercício, conforme discriminado a seguir:
+**§ 1º.** Para a cobertura do crédito autorizado neste artigo, fica o Poder Executivo autorizado a processar a anulação parcial de dotações orçamentárias referentes às emendas parlamentares ao Orçamento Geral do Estado no corrente exercício, conforme discriminado a seguir:
 
 R$ 1,00 N° DA VALOR A ELEMENTO UNIDADE ORÇAMENTÁRIA P/A FT
 

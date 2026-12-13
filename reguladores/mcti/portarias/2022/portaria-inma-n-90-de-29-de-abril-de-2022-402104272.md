@@ -57,7 +57,7 @@ g - Lei Federal 10.973/2004 - Dispõe sobre incentivos à inovação e à pesqui
 
 científica e tecnológica no ambiente produtivo e dá outras providências.
 
-**Art. 2º** - "Para os efeitos desta Lei, considera- se:"
+**Art. 2º** - "Para os efeitos desta Lei, considera-se:"
 
 V - "Instituição Científica, Tecnológica e de Inovação (ICT): órgão ou entidade da administração pública direta ou indireta ou pessoa jurídica de direito privado sem fins lucrativos legalmente constituída sob as leis brasileiras, com sede e foro no País, que inclua em sua missão institucional ou em seu objetivo social ou estatutário a pesquisa básica ou aplicada de caráter científico ou tecnológico ou o desenvolvimento de novos produtos, serviços ou processos."
 

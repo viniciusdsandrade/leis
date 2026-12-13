@@ -57,7 +57,7 @@ A/C do Deputado Georgiano Neto
 
 Senhor Fernando Marques de Freitas Aragão,
 
-Ao cumprimentá-lo, comunico a Vossa Senhoria, que acolhendo proposição do Deputado Georgiano Neto, o Plenário da Assembleia Legislativa do Estado do Piauí, aprovou nos termos da Resolução nº 175, de 04 de dezembro de 1991, e em consonância com o Regimento Interno desta Casa Legislativa, conceder- lhe a Medalha do Mérito Legislativo do Piauí, materializada através do Decreto Legislativo nº 928, de 26 de novembro de 2024, via original anexa.
+Ao cumprimentá-lo, comunico a Vossa Senhoria, que acolhendo proposição do Deputado Georgiano Neto, o Plenário da Assembleia Legislativa do Estado do Piauí, aprovou nos termos da Resolução nº 175, de 04 de dezembro de 1991, e em consonância com o Regimento Interno desta Casa Legislativa, conceder-lhe a Medalha do Mérito Legislativo do Piauí, materializada através do Decreto Legislativo nº 928, de 26 de novembro de 2024, via original anexa.
 
 Assim, a fim de que possa o Cerimonial desta Casa Legislativa agendar a solenidade de entrega do respectivo documento, solicito se digne de informar a esta Assembleia Legislativa, a data em que, a seu critério, poderá receber aquela homenagem.
 

@@ -21,9 +21,9 @@ Reconhece de Utilidade Pú blica a FEDERAÇÃO DAS ASSOCIAÇÕES COMERCIAIS, IND
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o P o d e r L e g i s l a t i v o decreta e eu sanc10no a segumtc Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública a Federa- çao das Associações Comerciais, Industriais e Agro-Pastoris do Estado da Paraí- ba- FACIAPEPb.
+Art. lQ - Fica reconhecida de Utilidade Pública a Federa- çao das Associações Comerciais, Industriais e Agro-Pastoris do Estado da Paraíba- FACIAPEPb.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publica- cão.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicacão.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 

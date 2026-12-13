@@ -21,7 +21,7 @@ LEI N° 1.499, DE 21 DE JULHO DE 1956. Concede pensão a Regina viuva de Raimun-
 
 O Presidente da Assembléia fas saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Leis
 
-**Art. 18** - É concedida a Regina Alves da Costa, viúvade Raimundo Cabral de Almeida, ex-servidor do Departamento de Estra- das de Rodagem, bem como aos seus filhos menores Ruston • Raimunda uma pensão mensal de ( 1.500,00 (hum mil e quinhentos cruzeiros).
+**Art. 18** - É concedida a Regina Alves da Costa, viúvade Raimundo Cabral de Almeida, ex-servidor do Departamento de Estradas de Rodagem, bem como aos seus filhos menores Ruston • Raimunda uma pensão mensal de ( 1.500,00 (hum mil e quinhentos cruzeiros).
 
 **Art. 28** - A pensão de que se ocupa o artigo anterior , será dividida em partes iguais entre mãe e filhos, e vigorara, • relação a êstes, enquanto não completarem a maiorifade.
 

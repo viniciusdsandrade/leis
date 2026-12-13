@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 1º.** O caput do artigo 98 da Lei Complementar nº 965, de 20 de dezembro de 2017, que “Dispõe sobre a organização e estrutura do Poder Executivo do Estado de Rondônia e dá outras providências.”, passa a vigorar com a seguinte redação:
 
-“Art. 98. O Departamento Estadual de Estradas de Rodagem e Transportes - DER, vinculado à Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI, tem por finalidade promover, administrar, supervisionar e fiscalizar as obras rodoviárias e os transportes do Estado de Rondônia, além do Programa de Aceleração do Crescimento - PAC, competindo- lhe:”
+“Art. 98. O Departamento Estadual de Estradas de Rodagem e Transportes - DER, vinculado à Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI, tem por finalidade promover, administrar, supervisionar e fiscalizar as obras rodoviárias e os transportes do Estado de Rondônia, além do Programa de Aceleração do Crescimento - PAC, competindo-lhe:”
 
 **Art. 2º.** Ficam acrescidos os artigos 98-A, 98-B e 98-C à Lei Complementar nº 965, de 2017, com a seguinte redação:
 
@@ -809,7 +809,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 1º.** O caput do artigo 98 da Lei Complementar nº 965, de 20 de dezembro de 2017, que “Dispõe sobre a organização e estrutura do Poder Executivo do Estado de Rondônia e dá outras providências.”, passa a vigorar com a seguinte redação:
 
-“Art. 98. O Departamento Estadual de Estradas de Rodagem e Transportes - DER, vinculado à Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI, tem por finalidade promover, administrar, supervisionar e fiscalizar as obras rodoviárias e os transportes do Estado de Rondônia, além do Programa de Aceleração do Crescimento - PAC, competindo- lhe:”
+“Art. 98. O Departamento Estadual de Estradas de Rodagem e Transportes - DER, vinculado à Superintendência Estadual de Desenvolvimento Econômico e Infraestrutura - SEDI, tem por finalidade promover, administrar, supervisionar e fiscalizar as obras rodoviárias e os transportes do Estado de Rondônia, além do Programa de Aceleração do Crescimento - PAC, competindo-lhe:”
 
 **Art. 2º.** Ficam acrescidos os artigos 98-A, 98-B e 98-C à Lei Complementar nº 965, de 2017, com a seguinte redação:
 

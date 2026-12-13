@@ -27,7 +27,7 @@ O Governador do Estado da Paralba: Paço saber que o Poter Legiolativo decreta e
 
 Art. 3e - Caso venhã o detado, cono fiedor, a pagor alcurso dos prestações do empréntino, ficará sub-rogado no recobimento da notade dos quotas do Imposto de Rondas que por lei fores atribuidas Profelturo, até o completo ressarcimo to de quantia dispendida.
 
-**Art. 49** - Revogadas no disposições en contrário, es- tu lei entrará en vigor na data de sua publicação. Palácio de Govêrno do Estado da Paraíba, em João Peg soa, 14 de agosto de 1958,70% da Přoclamação da República. цани
+**Art. 49** - Revogadas no disposições en contrário, estu lei entrará en vigor na data de sua publicação. Palácio de Govêrno do Estado da Paraíba, em João Peg soa, 14 de agosto de 1958,70% da Přoclamação da República. цани
 
 LU • сф
 

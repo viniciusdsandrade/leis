@@ -487,7 +487,7 @@ XXII - exercer outras atribuições previstas nesta Lei Complementar.
 
 elevada da Carreira, em lista tríplice formada pelo Conselho Superior, para mandato de 2 (dois) anos, permitida 1 (uma) recondução.
 
-**§ 10** Caso não haja nomeação no prazo de 15 (quinze) dias, será investido no cargo de Corregedor Geral, por ato do Conselho Superior, o mais votado da lista, e, no caso de empate, observar- se-á o disposto no Art. 23 desta Lei Complementar.
+**§ 10** Caso não haja nomeação no prazo de 15 (quinze) dias, será investido no cargo de Corregedor Geral, por ato do Conselho Superior, o mais votado da lista, e, no caso de empate, observar-se-á o disposto no Art. 23 desta Lei Complementar.
 
 § 2" Compete ao Conselho Superior da Defensoria Pública deliberar, por maioria de 2/3 (dois terços) de seus membros, sobre a destituição do Corregedor-Geral, assegurados o contraditório e a ampla defesa, mediante proposta do Defensor Público-Geral, especialmente nos seguintes casos:
 
@@ -1395,7 +1395,7 @@ indenizatório, e se dará no percentual máximo de 20% (vinte por cento) do sub
 
 ##### SEÇÃO VIII Do Auxílio-Saúde
 
-**Art. 114** O auxílio-saúde será devido aos Defensores Públicos, considerando a faixa etária, e o valor médio mensal de um seguro de saúde, de sua livre escolha, no valor máximo equivalente a um salário- mínimo vigente à época da sua concessão e enquanto perdurar. t:\/J
+**Art. 114** O auxílio-saúde será devido aos Defensores Públicos, considerando a faixa etária, e o valor médio mensal de um seguro de saúde, de sua livre escolha, no valor máximo equivalente a um salário-mínimo vigente à época da sua concessão e enquanto perdurar. t:\/J
 
 **Parágrafo único.** Fica o Defensor Público obrigado ~ a comprovar a cada três meses o efetivo gasto com a contratação de seguro t de saúde, sob pena de suspensão da concessão do auxílio, e reembolso dos valores recebidos durante o período que não tiver efetivamente comprovado o pagamento da mensalidade estipulada no contrato.
 
@@ -1463,13 +1463,13 @@ IV -licença por casamento;
 
 V -licença por luto;
 
-VI - licença-maternidade, licença-adoção e licença- paternidade;
+VI - licença-maternidade, licença-adoção e licença-paternidade;
 
 VII - licença para tratar de interesses particulares;
 
 VIII - licença para assistência ao filho portador de deficiência fisica, sensorial ou mental;
 
-IX - licença para concorrer a cargo eletivo e exercê- lo',
+IX - licença para concorrer a cargo eletivo e exercê-lo',
 
 X - licença para o desempenho de mandato classista;
 
@@ -1547,11 +1547,11 @@ companheiro, pais, filhos, innãos, avós, netos, sogros, padrasto ou madrasta, 
 
 § 1" A licença de que trata este artigo será também concedida ao Defensor Público, caso este seja o único adotante.
 
-§ 2" Ocorrendo a cessação da guarda, o fato deverá ser imediatamente comunicado à autoridade competente, interrompendo- se, então, a fruição da licença.
+§ 2" Ocorrendo a cessação da guarda, o fato deverá ser imediatamente comunicado à autoridade competente, interrompendo-se, então, a fruição da licença.
 
 § 3" Somente poderá ser concedida nova licença- adoção I (um) ano após a data da concessão da licença anterior.
 
-**Art. 137** Será concedida ao Defensor Público, em virtude de nascimento de filho ou adoção conjunta de menor, licença- paternidade de 5 (cinco) dias, contados da data do nascimento ou da expedição do termo de guarda para fim de adoção ou do termo de adoção.
+**Art. 137** Será concedida ao Defensor Público, em virtude de nascimento de filho ou adoção conjunta de menor, licença-paternidade de 5 (cinco) dias, contados da data do nascimento ou da expedição do termo de guarda para fim de adoção ou do termo de adoção.
 
 **Parágrafo único.** A mesma licença tratada neste artigo será concedida ao Defensor Público ou à Defensora Pública que· obtiver a guarda judicial de menor de até 7 (sete) anos de idade, contada da expedição do termo de guarda.
 
@@ -1595,7 +1595,7 @@ companheiro, pais, filhos, innãos, avós, netos, sogros, padrasto ou madrasta, 
 
 **Art. 144** Ao Defensor Público que contar com mais de 03 (três) anos de efetivo exercício, poderá ser concedida licença, sem prejuízo da remuneração, para afastamento pelo prazo máximo de 02 (dois) anos, para fins de estudo ou missão, no interesse da Defensoria Pública do Estado, inclusive para frequentar, no país ou no exterior, cursos ou seminários de aperfeiçoamento jurídico.
 
-**§ 10** O afastamento para frequentar curso de pós- graduação ou empreender pesquisa será disciplinado pelo Conselho Superior, devendo o interessado:
+**§ 10** O afastamento para frequentar curso de pós-graduação ou empreender pesquisa será disciplinado pelo Conselho Superior, devendo o interessado:
 
 I - comprovar proficiência no idioma do país onde pretenda frequentar o curso ou empreender pesquisa, juntando certificado expedido por entidade idônea, especializada em exame para pós-graduação no exterior;
 
@@ -1679,7 +1679,7 @@ VIII - prestação de concurso ou prova de habilitação para concorrer a cargo 
 
 IX -licença especial para fins de aposentadoria;
 
-X - licença-maternidade, licença-adoção e licença- paternidade;
+X - licença-maternidade, licença-adoção e licença-paternidade;
 
 XI - serviços obrigatórios por lei;
 

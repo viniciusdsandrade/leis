@@ -57,7 +57,7 @@ XIII - celebrar ou firmar Termo de Ajustamento de Conduta Disciplinar nos casos 
 
 "Art. 143..............................................................................................................
 
-**Parágrafo único.** O Corregedor-Geral do Ministério Público, à vista das informações enviadas pelos Procuradores de Justiça, fará aos Promotores de Justiça, por escrito, em caráter reservado, as determinações, orientações ou observações que julgar cabíveis, dando- lhes ciência dos elogios." (NR)
+**Parágrafo único.** O Corregedor-Geral do Ministério Público, à vista das informações enviadas pelos Procuradores de Justiça, fará aos Promotores de Justiça, por escrito, em caráter reservado, as determinações, orientações ou observações que julgar cabíveis, dando-lhes ciência dos elogios." (NR)
 
 "Art. 144. As visitas de inspeção serão realizadas em caráter informal, pelo Corregedor- Geral ou por delegação deste ao Corregedor-Geral Substituto ou a um de seus Assessores, lotados na Corregedoria-Geral, sendo procedimento eventual de verificação específica do funcionamento eficiente dos órgãos, unidades, cargos ou serviços do Ministério Público, nas hipóteses de evidências de irregularidades, tais como: (NR)
 
@@ -559,7 +559,7 @@ LEI COMPLEMENTAR 295 (012607841) SEI 00010.005082/2024-45 / pg. 20
 
 **§ 3º** O julgamento poderá acatar parcialmente ou integralmente o relatório da comissão processante, adotando-o como fundamentação, salvo quando for manifestamente contrário às provas dos autos ou ao ordenamento jurídico. (NR)
 
-**Art. 188.** O acusado, em qualquer caso, será intimado da decisão, pessoalmente ou via e- mail institucional, ou se for revel, através do Diário Oficial eletrônico da instituição. (NR)
+**Art. 188.** O acusado, em qualquer caso, será intimado da decisão, pessoalmente ou via email institucional, ou se for revel, através do Diário Oficial eletrônico da instituição. (NR)
 
 **Art. 189.** Somente será declarada a nulidade de ato processual se houver prova inequívoca de prejuízo à defesa. (NR)
 

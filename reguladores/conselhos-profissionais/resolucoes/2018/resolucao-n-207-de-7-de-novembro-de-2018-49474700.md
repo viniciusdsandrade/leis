@@ -69,7 +69,7 @@ l) informar sempre ao CRB no qual está registrado quando assumir e deixar cargo
 
 m) citar seu número de registro do respectivo CRB, após sua assinatura em documentos referentes ao exercício profissional;
 
-**Art. 6º** - O bibliotecário deve, em relação aos colegas, à categoria e aos usuários, orientar- se pelos princípios de justiça e respeito e observar as seguintes normas de conduta:
+**Art. 6º** - O bibliotecário deve, em relação aos colegas, à categoria e aos usuários, orientar-se pelos princípios de justiça e respeito e observar as seguintes normas de conduta:
 
 **§ 1º** - Em relação aos colegas:
 

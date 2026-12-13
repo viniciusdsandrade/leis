@@ -20,13 +20,13 @@ CARTA-CIRCULAR N. 002920
 
 Altera subtitulos no COSIF destinados ao registro de creditos baixados como prejuizo e despesas de provisoes operacionais.
 
-Com base no item 4 da Circular n. 1.540, de 6 de outubro de 1989, ficam alteradas, a partir de 1. de julho de 2000, no Plano Con- tabil das Instituicoes do Sistema Financeiro Nacional - COSIF, as de- nominacoes dos seguintes subtitulos contabeis:
+Com base no item 4 da Circular n. 1.540, de 6 de outubro de 1989, ficam alteradas, a partir de 1. de julho de 2000, no Plano Contabil das Instituicoes do Sistema Financeiro Nacional - COSIF, as de- nominacoes dos seguintes subtitulos contabeis:
 
 I - de: 9.0.9.60.10-5 Exercicio Corrente para: 9.0.9.60.10-5 Creditos Baixados nos ultimos 12 meses;
 
 II - de: 9.0.9.60.20-8 Exercicio Anterior para: 9.0.9.60.20-8 Creditos Baixados ha mais de 12 meses;
 
-III - de: 8.1.8.30.30-9 Operacoes de Credito de Liquidacao Du- vidosa para:8.1.8.30.30-9 Provisoes para Operacoes de Credito;
+III - de: 8.1.8.30.30-9 Operacoes de Credito de Liquidacao Duvidosa para:8.1.8.30.30-9 Provisoes para Operacoes de Credito;
 
 IV - de: 8.1.8.30.40-2 Creditos de Arrendamento de Liquidacao Duvidosa para: 8.1.8.30.40-2 Provisoes para Arrendamento Mercantil;
 

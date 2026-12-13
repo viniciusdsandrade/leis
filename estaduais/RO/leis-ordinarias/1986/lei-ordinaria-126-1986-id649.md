@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 2º** - Entende-se para efeito do art. 1º desta Lei como órgãos do Sistema Penitenciário, as unidades da Prisão Albergue, Colônia Agrícola Ênio Pinheiro, Complexo Agro-In- dustrial e demais estabelecimentos ligados ao Sistema Penitencia rio que venham a ser criados.
 
-**Art. 3º** - O Fundo Penitenciário destina- se especificamente a:
+**Art. 3º** - O Fundo Penitenciário destina-se especificamente a:
 
 I - promover o trabalho agricola-industrial, pastoril e artesanal nos estabelecimentos penais, mantendo para is so pessoal especializado para orientação ou direção, objetivando a
 

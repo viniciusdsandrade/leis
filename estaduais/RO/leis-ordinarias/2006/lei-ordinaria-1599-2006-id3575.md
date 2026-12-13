@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
 
-LEI N° 1599, DE 20 DE ABRIL DE 2006. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Proje- to de Lei que "Autoriza o Poder Executivo a criar o Concurso Cultural Escolar no âmbito da rede pública estadual de ensinoạ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+LEI N° 1599, DE 20 DE ABRIL DE 2006. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Autoriza o Poder Executivo a criar o Concurso Cultural Escolar no âmbito da rede pública estadual de ensinoạ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a criar, no âmbito da rede pública estadual de ensino o Concurso Cultural Escolar, nos termos desta Lei, com o objetivo de incentivar os educandos a desenvol- verem suas aptidões em práticas culturais.
+**Art. 1°.** Fica o Poder Executivo autorizado a criar, no âmbito da rede pública estadual de ensino o Concurso Cultural Escolar, nos termos desta Lei, com o objetivo de incentivar os educandos a desenvolverem suas aptidões em práticas culturais.
 
-**§ 1º.** O Concurso Cultural Escolar será facultado aos alunos de todas as séries, que concorrerão en- tre si nas modalidades de poesia, conto, romance, crônica, teatro, música e pintura.
+**§ 1º.** O Concurso Cultural Escolar será facultado aos alunos de todas as séries, que concorrerão entre si nas modalidades de poesia, conto, romance, crônica, teatro, música e pintura.
 
-**§ 2º.** Cada modalidade premiará os 3 (três) primeiros colocados por série do respectivo estabeleci- mento de ensino.
+**§ 2º.** Cada modalidade premiará os 3 (três) primeiros colocados por série do respectivo estabelecimento de ensino.
 
 **§ 3º.** No caso das modalidades de teatro e música, deverão ser providenciadas apresentações para classificação e premiação dos trabalhos apresentados.
 

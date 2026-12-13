@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 586 de 19 51. outubro de 20 de Autoriza o, Governo a adquirir terreno ou edificio para doaçao ac Governo Federal. o VICE - Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autoriza- do a adquirir terreno ou edifício, usar tambén de desapropri ação, de modo a contar, na zona central desta cidade de João Pessoa, com uma área de 3410 metros quadrados, aproximadamen- te, que doará ao Govêrno Federal, sob a condição de se cons- truir nela repartição que comporte todos os órgãos regionais dependentes do Ministério do Trabalho, Indústria e Comércio.
+**Art. 19** - Fica o Poder Executivo autorizado a adquirir terreno ou edifício, usar tambén de desapropri ação, de modo a contar, na zona central desta cidade de João Pessoa, com uma área de 3410 metros quadrados, aproximadamente, que doará ao Govêrno Federal, sob a condição de se construir nela repartição que comporte todos os órgãos regionais dependentes do Ministério do Trabalho, Indústria e Comércio.
 
 Art. 2e - Para tal fim, o Poder Executivo abrirá crédito especial até !) 500 000,00 (quinhentos mil cru zeiros), com a vigência de três exercícios.
 

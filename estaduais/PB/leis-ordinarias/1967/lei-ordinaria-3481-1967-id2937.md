@@ -21,8 +21,8 @@ LEI N.° 3.481 , de 21 de agosto de 19 67 Reconhece de utilidade pública a Soci
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de utilidade pública, a So- ciedade Beneficente Betel, com séde na cidade de Campina Grande.
+**Art. 1º** - Fica reconhecida de utilidade pública, a Sociedade Beneficente Betel, com séde na cidade de Campina Grande.
 
-**Art. 2º** - Esta lei entrara em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 21 de agôsto de 1967; 790 da Proclamação da República.
+**Art. 2º** - Esta lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 21 de agôsto de 1967; 790 da Proclamação da República.
 
 U. OFICIAL PURI / 13-67

@@ -21,7 +21,7 @@ LEI N.º 3.359 , de 2 de Agôsto de 19 65 Reestrutura as carreiras de Guar da Sa
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1l - A carreira de Guarda Sanitário, privativa do Departa mento de Saúde e integrante do Quadro Permanente do Estado, fica assim reestru- turada: 20 cargos do nível F-18 30 cargos do nível F-17 40 cargos do nível F-16 60 cargos do nível F-15
+Art. 1l - A carreira de Guarda Sanitário, privativa do Departa mento de Saúde e integrante do Quadro Permanente do Estado, fica assim reestruturada: 20 cargos do nível F-18 30 cargos do nível F-17 40 cargos do nível F-16 60 cargos do nível F-15
 
 **Parágrafo único** - Os atuais titulares dos cargos dos níveisF-5, F-6, F-7 e F-8, passam a ocupar, autonática e respectivamente, os cargos dos níveia F-15, F-16, F-17 e F-18.
 
@@ -43,4 +43,4 @@ I-9, F-10 e F-11, da carreira ora reestruturada, passarão a ocupar, autonática
 
 **Art. 72** - Para atender às despesas decorrentes desta Lei, no presente exercicio, fica o Poder Ixecutivo autorizado a abrir pela Secretaria de Saúde e Assistência Social, crédito especial até a importância de M...... 22.000.000 (vinte e dois milhões de cruzeiros).
 
-Art. 8e - A presente Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de Agôsto de 1965; 77% da Proclamação da República
+Art. 8e - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de Agôsto de 1965; 77% da Proclamação da República

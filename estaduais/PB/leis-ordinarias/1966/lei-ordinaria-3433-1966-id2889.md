@@ -25,11 +25,11 @@ Emenda Constitucional n° 1, de 22 de dezembro de 1965, sanciona e promulga a se
 
 **Art. 2º** - O empréstimo objeto da presente lei vencerá ju - ros de até 128 a.a. (doze por cento ao ano) e será resgatado no prazo máximo de 10 (dez) anos.
 
-**Art. 3º** - Constituirá garantia do mútuo a hipoteca conven- cional do Hotel e respectivo terreno.
+**Art. 3º** - Constituirá garantia do mútuo a hipoteca convencional do Hotel e respectivo terreno.
 
 **Parágrafo único** - No respectivo contrato de mútuo hipoteca rio, o Poder Executivo e a Caixa Econômica Federal da Paraíba estipularão a s cláusulas e condições que devam disciplinar a operação.
 
-**Art. 4º** - O Govêrno do Estado consignará, obrigatóriamen - te, no orçamento do Eștado, durante o prazo do contrato de mútuo, verba desti- nada ao cumprimento das obrigações assumidas no referido contrato.
+**Art. 4º** - O Govêrno do Estado consignará, obrigatóriamen - te, no orçamento do Eștado, durante o prazo do contrato de mútuo, verba destinada ao cumprimento das obrigações assumidas no referido contrato.
 
 **Art. 5º** - Esta lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrario. Palácio do Govêro do Estado da Paraíba, em João Pessoa, 26 de 1966; ano 789 da Proclamação da República. de agôsto
 

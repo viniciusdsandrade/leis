@@ -21,7 +21,7 @@ Concede o Título Honorífico de Honra ao Mérito ao ex-Parlamentar e Médico Dr
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedido o Título Honorífico de Honra ao Mérito ao ex-Parlamentar e Médico Dr. JOÃO BATISTA DE LIMA, pelos relevantes serviços prestados ao Es- tado de Rondônia.
+**Art. 1°.** Fica concedido o Título Honorífico de Honra ao Mérito ao ex-Parlamentar e Médico Dr. JOÃO BATISTA DE LIMA, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

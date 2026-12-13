@@ -17,11 +17,11 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 s. 770 , de 12 de julho de 19 93
 
-Reconhece de Utilidade Pública a Asso ciação Evangélica Semeadores de Cris- to - ASSEC e dá outras providências.
+Reconhece de Utilidade Pública a Asso ciação Evangélica Semeadores de Cristo - ASSEC e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica reconhecida de utilidade pública a ASSOCIAÇÃO EVANGtLICA SEMEADORES DE CRISTO e dá outras providên- cias.
+Art. lQ - Fica reconhecida de utilidade pública a ASSOCIAÇÃO EVANGtLICA SEMEADORES DE CRISTO e dá outras providências.
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 

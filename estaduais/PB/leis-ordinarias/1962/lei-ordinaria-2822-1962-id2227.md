@@ -57,7 +57,7 @@ Auxiliar Judiciário S.f.
 
 Auxiliares Judiciários S.T. 4
 
-**Art. 4º** - A escala de níveis numéricos dos funcioná- rios da Secretaria do Tribunal de Justiça, com os respectivos valo- res, passa a constituir-se da seguinte forma: NIVEL VALOR MENSAL S T
+**Art. 4º** - A escala de níveis numéricos dos funcionários da Secretaria do Tribunal de Justiça, com os respectivos valores, passa a constituir-se da seguinte forma: NIVEL VALOR MENSAL S T
 
 35.000,00 S T
 
@@ -99,9 +99,9 @@ d) No nível S.I. 9: Os cargos de Bibliotecário-Ar quivista (antigo nível 11) 
 
 e) No nível S.I. 8: O cargo de Porteiro ( antigo nível 8);
 
-f) No nível S.I. 7: Os cargos de Motorista (anti- go nível 8);
+f) No nível S.I. 7: Os cargos de Motorista (antigo nível 8);
 
-g) No nível S.T. 6: O cargo de auxiliar de Arqui- vo e Documentação (antigo nível 9);
+g) No nível S.T. 6: O cargo de auxiliar de Arquivo e Documentação (antigo nível 9);
 
 h) No nível S.T. 3: Os cargos de Auxiliares-Dati- lógrafos, criados por esta lei, e os de Oficial de Justiça (antigo nível 8);
 
@@ -111,7 +111,7 @@ j) No nível S.T. 1: Os cargos de Serventes (anti-
 
 - 4 - go nível 3).
 
-**Art. 6º** - Os atuais integrantes do escalão de Ofi- cial Judiciário ficam assim classificados:
+**Art. 6º** - Os atuais integrantes do escalão de Oficial Judiciário ficam assim classificados:
 
 a) No nível S.I. 12 os titulares do nível 16 os titulares do nível 15
 
@@ -133,7 +133,7 @@ do escalão de Auxiliar Judiciário passam a integrar os níveis S.T. 4, S.I. 5 
 
 **Art. 8º** - Ficam criados por esta Lei um cargo de Ag sistente Técnico, nível S.I. 13, dois cargos de Motorista, nível S.I. 7, quatro cargos de Auxiliar-Datilógrafo, nível S.I. 3, dois cargos de Contínuo, nível S.I. 2 e dois cargos de Servente, nível S.T. 1, todos isolados, de provimento efetivo.
 
-**Art. 9º** - Ficam mantidas as atuais funções gratifi- cadas de Chefe da Divisão Administrativa, FG-18; Chefe da Divisão Judiciária, FG-18; Chefe da Seção de Orgamento e Contabilidade, FG- 15; Secretário da Corregedoria Geral da Justiça; FG-15; Chefe da Seçao de Pessoal, nível FG-15; Chefe da Seção de Arquivo e Documen tação, nível FG-15; Chefe do Serviço de Legislação e Jurisprudên - cia, FG-15; Chefe do Serviço de Material e Compras, FG-12; Chefe do Serviço de Protocolo, FG-12; Chefe do Serviço de Publicidade , FG-12; Chefe do Serviço de Estatística, FG-12; Chefe do Serviço de Publicidade e Expediente, TG-12; Escrevente do Primeiro Expediente, FG-10; Iscrevente do 2% Expediente, FG-10; Escrevente do 3º Expedi ente, FG-10; Porteiro, FG-10 e Chefe do Serviço de Distribuíçao , FG-15; Pagador, FG-10.
+**Art. 9º** - Ficam mantidas as atuais funções gratificadas de Chefe da Divisão Administrativa, FG-18; Chefe da Divisão Judiciária, FG-18; Chefe da Seção de Orgamento e Contabilidade, FG- 15; Secretário da Corregedoria Geral da Justiça; FG-15; Chefe da Seçao de Pessoal, nível FG-15; Chefe da Seção de Arquivo e Documen tação, nível FG-15; Chefe do Serviço de Legislação e Jurisprudên - cia, FG-15; Chefe do Serviço de Material e Compras, FG-12; Chefe do Serviço de Protocolo, FG-12; Chefe do Serviço de Publicidade , FG-12; Chefe do Serviço de Estatística, FG-12; Chefe do Serviço de Publicidade e Expediente, TG-12; Escrevente do Primeiro Expediente, FG-10; Iscrevente do 2% Expediente, FG-10; Escrevente do 3º Expedi ente, FG-10; Porteiro, FG-10 e Chefe do Serviço de Distribuíçao , FG-15; Pagador, FG-10.
 
 **Parágrafo único** - Ficam criadas as funções gratifi-
 
@@ -141,6 +141,6 @@ do escalão de Auxiliar Judiciário passam a integrar os níveis S.T. 4, S.I. 5 
 
 Seção de Orçamento e Contabilidade.
 
-**Art. 10º** - Fica mantida a gratificaçao adicional por tempo de serviço concedida aos funcionários do Quadro de Pes- soal da Secretaria do Tribunal pelo artigo 8º da Lei nº 2.219 de 23 de fevereiro de 1960.
+**Art. 10º** - Fica mantida a gratificaçao adicional por tempo de serviço concedida aos funcionários do Quadro de Pessoal da Secretaria do Tribunal pelo artigo 8º da Lei nº 2.219 de 23 de fevereiro de 1960.
 
-Art. 1lº - A presente Lei entrará em vigor a par - tir de 19 de janeiro de 1962, revogadas as disposições em contrá- ri. Palácio do Govêrno do Estado da Paraíba, em Joao de 1962; 742 da Proclamação da Repúbli Pessoa, ll abril de ca. aute
+Art. 1lº - A presente Lei entrará em vigor a par - tir de 19 de janeiro de 1962, revogadas as disposições em contrári. Palácio do Govêrno do Estado da Paraíba, em Joao de 1962; 742 da Proclamação da Repúbli Pessoa, ll abril de ca. aute

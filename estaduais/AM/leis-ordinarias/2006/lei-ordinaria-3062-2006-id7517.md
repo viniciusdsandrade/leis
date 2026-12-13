@@ -19,7 +19,7 @@ LEI Nº 3062 de 06/07/2006
 
 DISPÕE sobre a extinção de créditos tributários mediante compensação, nos casos que especifica.
 
-**Art. 1º** - Fica o Poder Executivo autorizado a aceitar a compensação extintiva de créditos tributários de Imposto sobre Operações Relativas à Circulação de Mercadorias e so-bre Prestações de Serviços de Transporte Interestadual e Inter-muni-cipal e de Comunicação - ICMS, prevista no artigo 311 da Lei Complementar n.? 19, de 29 de dezembro de 1997, nos casos e sob as condições definidos nesta Lei.
+**Art. 1º** - Fica o Poder Executivo autorizado a aceitar a compensação extintiva de créditos tributários de Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Inter-muni-cipal e de Comunicação - ICMS, prevista no artigo 311 da Lei Complementar n.? 19, de 29 de dezembro de 1997, nos casos e sob as condições definidos nesta Lei.
 
 **Art. 2º** - Os titulares originais ou cessionários de créditos líquidos e certos, decorrentes de ações judiciais contra o Estado do Amazonas, ajuizadas até 31 de dezembro de 1999, poderão utilizá-los na compensação de débito próprio, relativo a saldos devedores de ICMS correspondentes a períodos subseqüentes.
 

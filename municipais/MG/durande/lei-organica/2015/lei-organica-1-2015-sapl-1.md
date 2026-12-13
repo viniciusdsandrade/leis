@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.durande.mg.leg.br/norma/1"
 fonte_texto: "https://sapl.durande.mg.leg.br/media/sapl/public/normajuridica/1993/1/lei_organica.pdf"
 sha256_fonte: "7a9ce62bbb95ee3050737c39e623cda9c51707d141cdfc7e6ba4a3116d3ad183"
-sha256_texto: "db9cedb918dd7a23115b22132d4647a9502286771e5d2dda9d5ec7b31cf314a7"
+sha256_texto: "efcdb6ca141466d42df04ca41f4b85dc5223cd33f1acb5278d270ce619438027"
 baixado_em: "2026-10-15"
 ---
 
@@ -297,7 +297,7 @@ g) promover e incentivar o turismo como fator de desenvolvimento social e econô
 
 h) executar política de desenvolvimento urbano, conforme diretrizes gerais fixadas em lei, tendo por objetivo, ordenar o pleno desenvolvimento das funções sociais da Cidade e garantir o bem-estar social de seus habitantes;
 
-II - dentro da ordem social, tendo como base o primado do trabalho e como objetivo o bem- estar e a justiça social;
+II - dentro da ordem social, tendo como base o primado do trabalho e como objetivo o bem-estar e a justiça social;
 
 a) participar do conjunto integrado de ações do Poder Público e da sociedade, destinado a assegurar os direitos à saúde, à previdência e à assistência social;
 
@@ -449,7 +449,7 @@ VI - imediatamente após a posse, os Vereadores apresentarão declaração de be
 
 **§2.º** Aos demais membros da mesa será permitida a recondução. (Acrescentado pela Emenda nº 01 de 2015).
 
-**Art. 34.** A Mesa da Câmara compõe-se do Presidente, 1º Vice-Presidente, 2º Vice- presidente, primeiro Secretário e segundo Secretário. (Alterado pela Emenda nº 01 de 2015).
+**Art. 34.** A Mesa da Câmara compõe-se do Presidente, 1º Vice-Presidente, 2º Vice-presidente, primeiro Secretário e segundo Secretário. (Alterado pela Emenda nº 01 de 2015).
 
 **§1.º** Antes de iniciar-se determinada sessão ordinária ou extraordinária, verificando-se a ausência dos membros efetivos da Mesa, assumirá a Presidência o 2º Vice-presidente. Caso este também não tenha comparecido, o primeiro secretário assumirá a presidência e será substituído pelo segundo secretário. Em caso de ausência à reunião do primeiro e do segundo secretário será nomeado secretário "ad doc”. (Alterado pela Emenda nº 01 de 2015).
 
@@ -1487,7 +1487,7 @@ por entidades privadas, deverá ter caráter educativo, informativo, ou de orien
 
 **§6.º** O não cumprimento do disposto neste artigo implicará em crime de responsabilidade, sem prejuízo da suspensão da propaganda ou da publicidade e da instauração de procedimento administrativo para sua apuração.
 
-**§7.º** A escolha do órgão de imprensa para a divulgação das Leis e atos administrativos, far- se-á através de licitação, em que se levarão em conta não só as condições de preço, como as circunstâncias de frequência, horário, tiragem e distribuição.
+**§7.º** A escolha do órgão de imprensa para a divulgação das Leis e atos administrativos, far-se-á através de licitação, em que se levarão em conta não só as condições de preço, como as circunstâncias de frequência, horário, tiragem e distribuição.
 
 **§8.º** Nenhum ato produzirá efeito antes de sua publicação.
 
@@ -1889,7 +1889,7 @@ I - tratando-se de mandato eletivo federal, estadual ou distrital, ficará afast
 
 II - investido no mandato de Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela maior remuneração;
 
-III - investido no mandato de Vereador, havendo compatibilidade de horários, percebe-rá as vantagens de cargo, função ou emprego, sem prejuízo da remuneração do cargo eletivo, e, não havendo compatibilidade, será aplicada a norma do inciso anterior;
+III - investido no mandato de Vereador, havendo compatibilidade de horários, perceberá as vantagens de cargo, função ou emprego, sem prejuízo da remuneração do cargo eletivo, e, não havendo compatibilidade, será aplicada a norma do inciso anterior;
 
 IV - em qualquer caso que exija o afastamento para o exercício do mandato eletivo, seu tempo de serviço será contado para todos os efeitos legais, exceto para promoção por merecimento;
 
@@ -2055,7 +2055,7 @@ I - imposto sobre:
 
 a) propriedade predial e territorial urbana;
 
-b) transmissão "Inter- vivos", a qualquer título, por ato oneroso, bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos e sua aquisição;
+b) transmissão "Inter-vivos", a qualquer título, por ato oneroso, bens imóveis, por natureza ou acessão física, e de direitos reais sobre imóveis, exceto os de garantia, bem como cessão de direitos e sua aquisição;
 
 c) venda a varejo de combustíveis líquidos e gasosos, exceto óleo diesel e gás dc cozinha;
 
@@ -2407,7 +2407,7 @@ público de acordo com o padrão estabelecido pelo Ministério da Saúde, sem pr
 
 **Parágrafo único.** O regime de cogestão importa a constituição de um colegiado de administração comum, com atribuição de planejamento, elaboração e acompanhamento das atividades.
 
-**Art. 241.** As cláusulas essenciais de convênios e de contratos, os critérios e valores para remuneração de serviços, os parâmetros de cobertura assistencial e a forma de realização de co- gestão, serão estabelecidos pela direção nacional do SUS.
+**Art. 241.** As cláusulas essenciais de convênios e de contratos, os critérios e valores para remuneração de serviços, os parâmetros de cobertura assistencial e a forma de realização de co-gestão, serão estabelecidos pela direção nacional do SUS.
 
 **§1.º** Em qualquer caso, as entidades contratadas submeter-se-ão às normas técnicas e organizacionais e aos princípios fundamentais do SUS.
 
@@ -2571,7 +2571,7 @@ IX - passe escolar gratuito aos alunos do sistema público municipal, que não c
 
 X - expansão e manutenção da rede de estabelecimento oficial que ofereça cursos gratuitos de ensino técnico-agrícola, industrial e comercial;
 
-XI - oferta de ensino médio gratuito de forma progressiva e sem prejuízo da educação pré- escolar e de ensino fundamental.
+XI - oferta de ensino médio gratuito de forma progressiva e sem prejuízo da educação pré-escolar e de ensino fundamental.
 
 **Art. 261.** A contribuição social do salário educação será adicional ao financiamento para o ensino fundamental público.
 
@@ -3061,7 +3061,7 @@ V - na democratização da atividade econômica.
 
 **§2.º** As empresas públicas e as sociedades de economia mista, não poderão gozar de privilégios fiscais não extensivos às do setor privado.
 
-**Art. 339.** Como agente normativo e regulador da atividade econômica, o Muni-cípio exercerá, na forma da Lei, as funções de fiscalização, incentivo e planejamento, sendo este determinante para o Setor Público Municipal e indicativo para o Setor Privado.
+**Art. 339.** Como agente normativo e regulador da atividade econômica, o Município exercerá, na forma da Lei, as funções de fiscalização, incentivo e planejamento, sendo este determinante para o Setor Público Municipal e indicativo para o Setor Privado.
 
 **§1.º** O Município, por lei, apoiará e estimulará o cooperativismo e outras formas de associativismo.
 

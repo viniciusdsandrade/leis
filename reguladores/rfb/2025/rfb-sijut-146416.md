@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146416
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146416/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146416"
-sha256_texto: "89ad50ddae83862f6c5386a7bd30ca72bccf36472f54efb29bf9c9ec1ebeb639"
+sha256_texto: "9e8fdb05d3a3d5e2bdbe60a0af225bd47d3616b68baebdf27303441e0105789a"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 168, de 10 de setembro de 2025
@@ -42,7 +42,7 @@ RELATÓRIO
 
 A presente consulta foi protocolada pelo interessado para solucionar dúvidas a respeito dos benefícios fiscais da Lei da Informática, Lei nº 8.248, de 23 de outubro de 1991, sujeitos à aprovação do Ministério da Ciência, Tecnologia e Inovação (MCTI). 2. Afirmou-se que em consulta ao MCTI, este teria solicitado ao consulente que submetesse consulta a respeito da interpretação da legislação tributária, a fim de fundamentar a análise da concessão do benefício. 3. Trata-se de aparelho de videoconferência com técnica digital, que tem por finalidade a comunicação entre dois ou mais usuários, independentemente de sua localização, com transmissão e conteúdo de áudio e vídeo em tempo real, com recursos para comunicação, trabalho e aprendizagem remotos. 4. Segundo o consulente, a Nomenclatura Comum do Mercosul (NCM) para esse tipo de mercadoria foi definida através da Solução de Consulta Cosit nº 98147, de 29 de junho de 2023.
 
-5. Informa que a dúvida consiste em saber se o produto se enquadra como um produto de telecomunicações, fora da lista constante do art. 16-A, § 1º, da Lei nº 8.248, de 1991, que elenca uma série de produtos não incentivados. Defende que o produto em questão não estaria enquadrado em tal lista, além de cumprir os requisitos do art. 16-A, caput, inciso II, da referida Lei, por ser dispositivo baseado em técnica digital com funções de coleta, tratamento e transmissão de informações, possibilitando a comunicação entre o usuário e outras pessoas. 6. Por fim, foram formulados os seguintes questionamentos: 1) O sistema de videoconferência classificado na NCM 8517.62.59 enquadra- se no inciso II do caput do art. 16-A da Lei nº 8.248, de 1991? 2) O sistema de videoconferência classificado na NCM 8517.62.59 pode ser beneficiado pela Lei de Informática?
+5. Informa que a dúvida consiste em saber se o produto se enquadra como um produto de telecomunicações, fora da lista constante do art. 16-A, § 1º, da Lei nº 8.248, de 1991, que elenca uma série de produtos não incentivados. Defende que o produto em questão não estaria enquadrado em tal lista, além de cumprir os requisitos do art. 16-A, caput, inciso II, da referida Lei, por ser dispositivo baseado em técnica digital com funções de coleta, tratamento e transmissão de informações, possibilitando a comunicação entre o usuário e outras pessoas. 6. Por fim, foram formulados os seguintes questionamentos: 1) O sistema de videoconferência classificado na NCM 8517.62.59 enquadra-se no inciso II do caput do art. 16-A da Lei nº 8.248, de 1991? 2) O sistema de videoconferência classificado na NCM 8517.62.59 pode ser beneficiado pela Lei de Informática?
 
 FUNDAMENTOS
 

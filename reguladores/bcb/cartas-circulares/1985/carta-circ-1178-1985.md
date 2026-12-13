@@ -74,7 +74,7 @@ a) a pessoas físicas brasileiras residentes e domiciliadas no Pais; e/ou
 
 b) a pessoas jurídicas cuja maioria de capital votante pertença também, direta ou indiretamente, a pessoas físicas brasileiras residentes e domiciliadas no País.
 
-8 - Para efeito do contido no item 5 e alínea "a" do item anterior, as pessoas físicas estrangeiras que residam e trabalhem no Brasil e apresentem condições de estabilidade, caracterizada pela fixação permanente, com vínculo de família e patrimônio constituído, equiparam- se às pessoas físicas brasileiras. (\*)
+8 - Para efeito do contido no item 5 e alínea "a" do item anterior, as pessoas físicas estrangeiras que residam e trabalhem no Brasil e apresentem condições de estabilidade, caracterizada pela fixação permanente, com vínculo de família e patrimônio constituído, equiparam-se às pessoas físicas brasileiras. (\*)
 
 9 - Nas firmas cujo capital esteja em maioria representado por ações ao portador, a nacionalidade dos acionistas é apurada pela identificação, na última assembléia, sem prejuízo de outras comprovações.
 

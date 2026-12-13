@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 2.485 de 23 de outubro de 19 01 Autoriza o Govêrno do Estado a abrir crédito especial para constru- ção de prédio na cidade de Cuité.
+LEI N. 2.485 de 23 de outubro de 19 01 Autoriza o Govêrno do Estado a abrir crédito especial para construção de prédio na cidade de Cuité.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sancio no a meguinte Lei:
 

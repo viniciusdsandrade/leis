@@ -151,7 +151,7 @@ Texto anterior: **“Da Chefia da Casa Militar”**
 
 ► Texto anterior: “O Subchefe da Casa Militar exerce atividades funcionais previstas para Subcomandantes de Organização Militar, com todos os direitos e deveres inerentes ao cargo.”
 
-**Art. 6°** O Adjunto ao Secretário do Gabinete Militar do Governador é o coordena-dor das atividades de relações públicas e de documentação do Secretário do Gabinete Militar do Governador.
+**Art. 6°** O Adjunto ao Secretário do Gabinete Militar do Governador é o coordenador das atividades de relações públicas e de documentação do Secretário do Gabinete Militar do Governador.
 
 ► Art. 6º, caput, com a redação dada pelo art. 1º da Lei Delegada nº 38, de 23 de abril de 2003.
 

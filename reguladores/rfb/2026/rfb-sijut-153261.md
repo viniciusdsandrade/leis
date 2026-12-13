@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153261
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153261/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153261"
-sha256_texto: "b188dab7f04123704aefe552ee6490c834d0f79e20f488964a71f6d447ef42da"
+sha256_texto: "c0fe03d6d61ec2441978d422709517837d47aeb78756bd58e33ad7231bdb0c7e"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -86,7 +86,7 @@ C) Ressalvadas as disposições das alíneas D) e E), abaixo, considera-se como 
 
 8. O dispositivo consultado é principalmente utilizado em sistema automático para processamento de dados, a fim de proporcionar segurança ao usuário para acesso a contas online, é conectável à unidade central de processamento e é capaz de receber e fornecer dados em forma utilizável pelo sistema. Satisfaz, portanto, às condições determinadas na Nota 6 C) e é considerado,
 
-para a Nomenclatura, uma unidade de sistema automático para processamento de dados. Classifica- se, pela RGI 1, na posição 84.71:
+para a Nomenclatura, uma unidade de sistema automático para processamento de dados. Classifica-se, pela RGI 1, na posição 84.71:
 
 84.71 Máquinas automáticas para processamento de dados e suas unidades; leitores magnéticos ou ópticos, máquinas para registrar dados em suporte sob forma codificada, e máquinas para processamento desses dados, não especificadas nem compreendidas noutras posições. (negritou-se)
 
@@ -116,7 +116,7 @@ podendo conter, no mesmo corpo, um ou dois dos seguintes tipos de unidades: unid
 
 12. Tal classificação é corroborada por parecer de classificação do Comitê do Sistema Harmonizado (CSH) da Organização Mundial das Alfândegas (OMA), internalizado pela Instrução Normativa nº 2.171, de 2 de janeiro de 2024:
 
-8471.80 1. Processador criptográfico dotado de algoritmo de criptografia conforme à norma norte- americana de criptografia de dados (DES), ligado como dispositivo periférico a uma ou várias máquina(s) automática(s) para processamento de dados da qual (das quais) recebe instruções que lhe encarregam de efetuar as operações pré-programadas. Tem por função prover a necessária proteção dos dados (validação e criptografia) que, sem ele, deveria ser efetuada por programa instalado na máquina para processamento de dados hospedeira (central), o que permite evitar a conservação em memória na(s) máquina(s) automática(s) de processamento das bases de dados de proteção. As funções do aparelho são regidas por microprograma nele instalado quando de sua fabricação. O aparelho é equipado com
+8471.80 1. Processador criptográfico dotado de algoritmo de criptografia conforme à norma norte-americana de criptografia de dados (DES), ligado como dispositivo periférico a uma ou várias máquina(s) automática(s) para processamento de dados da qual (das quais) recebe instruções que lhe encarregam de efetuar as operações pré-programadas. Tem por função prover a necessária proteção dos dados (validação e criptografia) que, sem ele, deveria ser efetuada por programa instalado na máquina para processamento de dados hospedeira (central), o que permite evitar a conservação em memória na(s) máquina(s) automática(s) de processamento das bases de dados de proteção. As funções do aparelho são regidas por microprograma nele instalado quando de sua fabricação. O aparelho é equipado com
 
 interface do tipo RS 232C. Com adequada modificação do microprograma, o aparelho pode ser utilizado por diferentes instituições financeiras para estabelecer valores criptográficos utilizados nos cartões de crédito ou débito ou para prover proteção de dados em transações financeiras.
 

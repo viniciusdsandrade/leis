@@ -19,7 +19,7 @@ LO 1S L.C. .... GOVERNO DA PARAÍBA
 
 LEI N. 1.682 de 29 de março de 19 57 Cria, na Secretaria do Interior Segurança Publica, o cargo de Chefe do sa viço de Registro de Estrangeiros, padrao
 
-O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica criado na Secretaria do Interior e Segurança Pública do Estado, o cargo isolado de Chefe do Ser- viço de Registro de Estrangeiros, Padrão it, de provimento efe tivo, e com lotação de seu ocupante no Departamento da Polícia Civil.
+O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica criado na Secretaria do Interior e Segurança Pública do Estado, o cargo isolado de Chefe do Serviço de Registro de Estrangeiros, Padrão it, de provimento efe tivo, e com lotação de seu ocupante no Departamento da Polícia Civil.
 
 **Art. 20** - Fica aberto a Secretaria do Interior e Segurança Pública o crédito especial de Q$ 63.000,00 (sessenta e três mil cruzeiros), com vigência em dois exercícios, para ocor rer às despesas decorrentes desta Lei.
 

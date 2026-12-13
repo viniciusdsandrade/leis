@@ -17,23 +17,23 @@ baixado_em: 2026-10-13
 
 elejada ESTLOOD PRALY de 22 demorentade 1971
 
-Lei n. 68 Dispõe sôbre o Quadro de Cargos em Co- missão da Secretaria da Agricultura. GOVERNADOR DO ESTADO DO PIAUI АТИ ХОХ ХІХ: ХОХ ХАХАХ No uso de suas atribuições legais, e com fundamento no Ato Institucional nº ¿ de 02 de abril de 1969 e Resolução nº 90, de 02.09.68, prorrogada na sua vigência pela Resolução nº 108, de 22.06.71, da Assembléia Legislativa do Estado, faz pro- mulgar a seguinte Lei-Delegada: Art. lº - O Quadro de Cargos em Comissão da Secretaria da Agricultura passa a vigorar de acôrdo com o Anexo a esta Lei-Delegada.
+Lei n. 68 Dispõe sôbre o Quadro de Cargos em Comissão da Secretaria da Agricultura. GOVERNADOR DO ESTADO DO PIAUI АТИ ХОХ ХІХ: ХОХ ХАХАХ No uso de suas atribuições legais, e com fundamento no Ato Institucional nº ¿ de 02 de abril de 1969 e Resolução nº 90, de 02.09.68, prorrogada na sua vigência pela Resolução nº 108, de 22.06.71, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada: Art. lº - O Quadro de Cargos em Comissão da Secretaria da Agricultura passa a vigorar de acôrdo com o Anexo a esta Lei-Delegada.
 
-**Art. 29** - Revogadas as disposições em contrário, a presente Lei-Delegada en- trará em vigor na datá de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, Jo de VoLta de 1971 cons
+**Art. 29** - Revogadas as disposições em contrário, a presente Lei-Delegada entrará em vigor na datá de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, Jo de VoLta de 1971 cons
 
 elejada ESTLOOD PRALY de 22 demorentade 1971
 
-Lei n. 68 Dispõe sôbre o Quadro de Cargos em Co- missão da Secretaria da Agricultura. GOVERNADOR DO ESTADO DO PIAUI АТИ ХОХ ХІХ: ХОХ ХАХАХ No uso de suas atribuições legais, e com fundamento no Ato Institucional nº ¿ de 02 de abril de 1969 e Resolução nº 90, de 02.09.68, prorrogada na sua vigência pela Resolução nº 108, de 22.06.71, da Assembléia Legislativa do Estado, faz pro- mulgar a seguinte Lei-Delegada: Art. lº - O Quadro de Cargos em Comissão da Secretaria da Agricultura passa a vigorar de acôrdo com o Anexo a esta Lei-Delegada.
+Lei n. 68 Dispõe sôbre o Quadro de Cargos em Comissão da Secretaria da Agricultura. GOVERNADOR DO ESTADO DO PIAUI АТИ ХОХ ХІХ: ХОХ ХАХАХ No uso de suas atribuições legais, e com fundamento no Ato Institucional nº ¿ de 02 de abril de 1969 e Resolução nº 90, de 02.09.68, prorrogada na sua vigência pela Resolução nº 108, de 22.06.71, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada: Art. lº - O Quadro de Cargos em Comissão da Secretaria da Agricultura passa a vigorar de acôrdo com o Anexo a esta Lei-Delegada.
 
-**Art. 29** - Revogadas as disposições em contrário, a presente Lei-Delegada en- trará em vigor na datá de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, Jo de VoLta de 1971 cons
+**Art. 29** - Revogadas as disposições em contrário, a presente Lei-Delegada entrará em vigor na datá de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, Jo de VoLta de 1971 cons
 
 Delejada ESTADODO PAŁE
 
-Lei n. 68 de 22 demorenbade 1971 Dispõe sôbre o Quadro de Cargos em Co- missão da Secretaria da Agricultura. GOVERNADOR DO ESTADO DO PIAUI Хихот ххх хоних хох порека хет асто ехроти No uso de suas atribuições legais, e com fundamento no Ato Institucional nº ¿ de 02 de abril de 1969 e Resolução nº 90, de 02.09.68, prorrogada na sua vigência pela Resolução nº 108, de 22.06.71, da Assembléia Legislativa do Estado, faz pro- mulgar a seguinte Lei-Delegada:
+Lei n. 68 de 22 demorenbade 1971 Dispõe sôbre o Quadro de Cargos em Comissão da Secretaria da Agricultura. GOVERNADOR DO ESTADO DO PIAUI Хихот ххх хоних хох порека хет асто ехроти No uso de suas atribuições legais, e com fundamento no Ato Institucional nº ¿ de 02 de abril de 1969 e Resolução nº 90, de 02.09.68, prorrogada na sua vigência pela Resolução nº 108, de 22.06.71, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
 **Art. 1º** - O Quadro de Cargos em Comissão da Secretaria da Agricultura passa a vigorar de acôrdo com o Anexo a esta Lei-Delegada.
 
-**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada en- trará em vigor na datá de sua publicação. PALACIO DO GOVÊRNO DO ESTADO DO PIAUI, em Teresina, Jo de Webro de 1971 Sang
+**Art. 2º** - Revogadas as disposições em contrário, a presente Lei-Delegada entrará em vigor na datá de sua publicação. PALACIO DO GOVÊRNO DO ESTADO DO PIAUI, em Teresina, Jo de Webro de 1971 Sang
 
 DA SECRETARIA AGRICULTURA QUADRO DE CARGOS EM COMISSÃO SIMBOLO CARGOS QUANT Chefe de Gabinete
 

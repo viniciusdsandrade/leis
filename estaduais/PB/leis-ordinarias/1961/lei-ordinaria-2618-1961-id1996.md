@@ -21,13 +21,13 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica criado o município de Mogeiro tendo por séde a atual vila do mesmo nome, elevada à categoria de cidade.
 
-**Parágrafo único** - O município de Mogeiro compreende território do distrito do mesmo nome, conforme limites constan- tes da Lei nº 1.198, de 2 de abril de 1955.
+**Parágrafo único** - O município de Mogeiro compreende território do distrito do mesmo nome, conforme limites constantes da Lei nº 1.198, de 2 de abril de 1955.
 
 **Art. 22** - Fica extinto o Sub-Comissariado de Polícia do antigo distrito de Mogeiro e criado no seu lugar o Comissariado de Polícia do município de igual denominação, com os respecti - vos suplentes, na forma estabelecida pela Lei Estadual em vigor.
 
 **Art. 32** - Para fazer face às despesas decorrentes da exe cução da presente Lei, fica, desde logo, o Poder Executivò auto rizado a abrir um crédito especial da importância de cem mil cruzeiros(G$100.000,00).
 
-**Art. 42** - As eleições para Prefeito, Vice-Prefeito e Ve- readores realizar-ge-ão em data designada pelo Tribunal Regio - nal Eleitoral.
+**Art. 42** - As eleições para Prefeito, Vice-Prefeito e Vereadores realizar-ge-ão em data designada pelo Tribunal Regio - nal Eleitoral.
 
 **Art. 58** - ... (VETADO)
 
@@ -35,4 +35,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 PUDITADO L) D.C. Im/3//2
 
-VETO PARCIAL Usando da faculdade que me condede o art. 52, inci so II, da Constituição do Estado, VETO PARCIALMENTE, o Decreto Legisla tivo nº 388, de 30 de novembro p. passado, originário do Projeto de Lei nº 256/59, que cria o município de Mogeiro e determina outras providências. No momento em que, por fôrça de emenda constitu- cional, é deferida maior participação dos municípios na receita federal, sen- do transferidos para êstes, tributos até então pertencentes ao Estado, torna - -se evidente que o interêsse público reclama a imediata instalação das novas comunas. Decorre, adenais, dessa providência que, logo no próximo exerci- cio, poderão essas unidades administrativas fruir os benefícios da nova dis - tribuição de rendas. Dessa forma, nego sanção ao art. 5º do Decreto em tela. Devolva-se à Assembléia Legislativa, para os fins previstos no art. 33, $ 3º da Constituição Estadual. Palácio do Govêrno do Estado da Pararba, eni João Pessoa, 12 de dezembro de 1961; 72º da Proclamação da Republica. GOVERNADOR
+VETO PARCIAL Usando da faculdade que me condede o art. 52, inci so II, da Constituição do Estado, VETO PARCIALMENTE, o Decreto Legisla tivo nº 388, de 30 de novembro p. passado, originário do Projeto de Lei nº 256/59, que cria o município de Mogeiro e determina outras providências. No momento em que, por fôrça de emenda constitucional, é deferida maior participação dos municípios na receita federal, sendo transferidos para êstes, tributos até então pertencentes ao Estado, torna - -se evidente que o interêsse público reclama a imediata instalação das novas comunas. Decorre, adenais, dessa providência que, logo no próximo exercicio, poderão essas unidades administrativas fruir os benefícios da nova dis - tribuição de rendas. Dessa forma, nego sanção ao art. 5º do Decreto em tela. Devolva-se à Assembléia Legislativa, para os fins previstos no art. 33, $ 3º da Constituição Estadual. Palácio do Govêrno do Estado da Pararba, eni João Pessoa, 12 de dezembro de 1961; 72º da Proclamação da Republica. GOVERNADOR

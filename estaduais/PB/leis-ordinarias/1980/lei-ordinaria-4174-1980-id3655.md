@@ -21,9 +21,9 @@ LEI N.° 4.174 de de 19 80 setembro Concede Título de Cidadania.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - E concedido ao professor RUBENS LIMONGI FRAN- ÇA o título de Cidadão Paraibano, em reconhecimento aos relevantes serviços prestados ao nosso Estado, no setor cultural.
+**Art. 1º** - E concedido ao professor RUBENS LIMONGI FRANÇA o título de Cidadão Paraibano, em reconhecimento aos relevantes serviços prestados ao nosso Estado, no setor cultural.
 
-**Art. 2º** - Esta lei entrara em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 16 de de 1980; 929 da Proclamação da República. setenbro ( Tarcísio de Miranda Burity ) GOYERNADOR SECRETÁRIO DO INTERIOR E JUSTIÇA ( Marçon Ubiretan Guedes Pereira ) SECRETÁRIO D NA ( José de Oliveira Costa ) SECRETÁRIO DA AGRICULIURA E ABASTECIMENTO
+**Art. 2º** - Esta lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 16 de de 1980; 929 da Proclamação da República. setenbro ( Tarcísio de Miranda Burity ) GOYERNADOR SECRETÁRIO DO INTERIOR E JUSTIÇA ( Marçon Ubiretan Guedes Pereira ) SECRETÁRIO D NA ( José de Oliveira Costa ) SECRETÁRIO DA AGRICULIURA E ABASTECIMENTO
 
 TA DATA 80\*
 

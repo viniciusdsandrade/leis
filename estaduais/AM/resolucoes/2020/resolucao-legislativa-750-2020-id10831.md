@@ -99,7 +99,7 @@ IV – apurar as denúncias apresentadas e encaminhar ao superior hierárquico p
 
 **Parágrafo único.** Fica o Procon Legislativo autorizado a celebrar convênios destinados à implementação de programas de defesa do consumidor nos municípios do Estado com vistas ao cumprimento da legislação pertinente, abrangendo a cooperação técnica entre o Procon Legislativo e os entes municipais.
 
-**Art. 12.** O consumidor poderá apresentar sua reclamação pessoalmente, por carta, por e- mail ou qualquer meio de comunicação por escrito do Procon Legislativo.
+**Art. 12.** O consumidor poderá apresentar sua reclamação pessoalmente, por carta, por email ou qualquer meio de comunicação por escrito do Procon Legislativo.
 
 **Parágrafo único.** O consumidor poderá se fazer representar por procurador.
 

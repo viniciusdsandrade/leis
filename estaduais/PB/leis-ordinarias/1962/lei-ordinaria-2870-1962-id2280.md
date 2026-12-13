@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 2.870 , de 7 de de 1962 julho Fica elevado para 16 dezesseis o nú- mero de Despachantes Estaduais, junto à Re cebedoria de Campina Grande, ficando as -- sim, equiparada ao quadro junto & Recebedo ria da Capital do Estado.
+LEI N.° 2.870 , de 7 de de 1962 julho Fica elevado para 16 dezesseis o número de Despachantes Estaduais, junto à Re cebedoria de Campina Grande, ficando as -- sim, equiparada ao quadro junto & Recebedo ria da Capital do Estado.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 

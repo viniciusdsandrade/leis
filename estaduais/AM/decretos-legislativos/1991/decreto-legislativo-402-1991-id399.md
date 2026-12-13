@@ -27,9 +27,9 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do qu
 
 DECRETO LEGISLATIVO
 
-**Art. 1º** - Fica autorizado, o Governador GILBERTO MESTRINHO DE MEDEIROS RAPÔSO, a ausentar-se do país, até quinze (15) dias, sem ônus, em caso particu-lar, durante o presente quatriênio.
+**Art. 1º** - Fica autorizado, o Governador GILBERTO MESTRINHO DE MEDEIROS RAPÔSO, a ausentar-se do país, até quinze (15) dias, sem ônus, em caso particular, durante o presente quatriênio.
 
-Parágrafo Único - O prazo será prorrogado em dobro, mediante autori-zação do Poder Legislativo.
+Parágrafo Único - O prazo será prorrogado em dobro, mediante autorização do Poder Legislativo.
 
 **Art. 2º** - Este Decreto Legislativo entrará em vigor, na data da sua publicação.
 

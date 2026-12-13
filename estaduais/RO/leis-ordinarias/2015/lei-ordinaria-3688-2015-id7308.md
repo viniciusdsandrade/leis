@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 3.688, DE 11 DE DEZEMBRO DE 2015. Dá nova redação a dispositivos da Lei n° 2.447, de 8 de abril de 2011, e da Lei n° 2.635, de 22 de novembro de 2011, e revo- ga a Lei n° 2.658, de 20 de dezembro de 2011, e dá outras providências.
+LEI N° 3.688, DE 11 DE DEZEMBRO DE 2015. Dá nova redação a dispositivos da Lei n° 2.447, de 8 de abril de 2011, e da Lei n° 2.635, de 22 de novembro de 2011, e revoga a Lei n° 2.658, de 20 de dezembro de 2011, e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Os artigos 7° e 8° da Lei n° 2.447, de 8 de abril de 2011, que "Institui o Pla- no de Empregos, Funções, Classificações e Salários da Sociedade de Portos e Hidrovias do Estado de Rondônia - SOPH cria empregos permanentes e funções em comissãoiạ passam a vigorar com as seguintes redações: "Art. 7º. Os cargos em comissão e funções gratificadas, que se destinam a atender aos encargos de direção, chefia ou assessoramento, por constituírem atividades de confi- ança, terão livre indicação, nomeação e exoneração pelo Presidente da SOPH/RO, sendo exigida habilitação profissional específica para a respectiva investidura, quando o cargo exigir.
+**Art. 1°.** Os artigos 7° e 8° da Lei n° 2.447, de 8 de abril de 2011, que "Institui o Plano de Empregos, Funções, Classificações e Salários da Sociedade de Portos e Hidrovias do Estado de Rondônia - SOPH cria empregos permanentes e funções em comissãoiạ passam a vigorar com as seguintes redações: "Art. 7º. Os cargos em comissão e funções gratificadas, que se destinam a atender aos encargos de direção, chefia ou assessoramento, por constituírem atividades de confiança, terão livre indicação, nomeação e exoneração pelo Presidente da SOPH/RO, sendo exigida habilitação profissional específica para a respectiva investidura, quando o cargo exigir.
 
 **Art. 8°.** Ficam criados os (as) cargos/funções na estrutura da SOPH/RO constantes do Anexo VII desta Leiạồạ
 
@@ -29,7 +29,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia L
 
 STADUAS
 
-**Art. 3°.** O artigo 2° da Lei n° 2.635, de 2011, passa a vigorar com a seguinte reda- ção: "Art. 2°. Os Anexos I, II, III, IV, V e VII da lei n° 2.447, de 2011, passam a vigorar nos termos dos Anexos I, II, III, IV, V e VII desta Lei, respectivamenteại
+**Art. 3°.** O artigo 2° da Lei n° 2.635, de 2011, passa a vigorar com a seguinte redação: "Art. 2°. Os Anexos I, II, III, IV, V e VII da lei n° 2.447, de 2011, passam a vigorar nos termos dos Anexos I, II, III, IV, V e VII desta Lei, respectivamenteại
 
 **Art. 4°.** Os Anexos VI e VII da Lei n° 2.447, de 2011, com as alterações promovidas pela Lei n° 2.635, de 2011, e pela Lei n° 2.658, de 2011, passam a vigorar de acordo com os Anexos I e II desta Lei.
 

@@ -30,7 +30,7 @@ II - depósito em espécie, retirada em espécie ou pedido de provisionamento pa
 
 I - o nome e o número do Cadastro de Pessoas Físicas (CPF) ou do Cadastro Nacional de Pessoa Jurídica (CNPJ), conforme o caso, do proprietário ou beneficiário do dinheiro e da pessoa que estiver efetuando o depósito, a retirada ou o pedido de provisionamento para saque;
 
-II - o número da instituição, da agência e da conta- corrente de depósitos à vista ou da conta de poupança a que se destinam os valores ou de onde o valor será retirado, conforme o caso;
+II - o número da instituição, da agência e da conta-corrente de depósitos à vista ou da conta de poupança a que se destinam os valores ou de onde o valor será retirado, conforme o caso;
 
 III - o nome e o número do CPF ou do CNPJ, conforme o caso, dos titulares das contas referidas no inciso II, se na mesma instituição;
 

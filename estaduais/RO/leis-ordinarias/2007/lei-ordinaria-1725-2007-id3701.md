@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI N° 1725, DE 9 DE ABRIL DE 2007.
 
-Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 2.000.000,00 em favor da Coordenadoria Geral de Apoio à Governa- doria - CGAG e dá outras providências.
+Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 2.000.000,00 em favor da Coordenadoria Geral de Apoio à Governadoria - CGAG e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

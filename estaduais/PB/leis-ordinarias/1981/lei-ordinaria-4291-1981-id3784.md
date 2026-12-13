@@ -21,8 +21,8 @@ LEI N.° 4.291 , de 13 de de 1981 Reconhece de utilidade pú blica a Fundação 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica reconhecida de utilidade pública a Fun- dação Assistencial ạNestorina Abrantes-FAENA" da cidade de Sousa, neste Es tado, entidade filantrópica, sem fins lucrativos.
+**Art. 1°** - Fica reconhecida de utilidade pública a Fundação Assistencial ạNestorina Abrantes-FAENA" da cidade de Sousa, neste Es tado, entidade filantrópica, sem fins lucrativos.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, \* 13 de outubro de 1981; 93ª da Proclamação da República. V12- ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA мини Adailton Coelho Costa. SECRETARIO DO TRABALHO E SERVIÇOS SOCIAIS
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, \* 13 de outubro de 1981; 93ª da Proclamação da República. V12- ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA мини Adailton Coelho Costa. SECRETARIO DO TRABALHO E SERVIÇOS SOCIAIS
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 241 10 / 1281

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/19253"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1975/19253/19253_texto_integral.pdf"
 sha256_fonte: "f331079569764e70c1bd5bf8b84ac905e3f558d3920ca809c53a5f0d44c1a244"
-sha256_texto: "cbf76ca868e3f8a294bd3e2670b6310a11fa42bda20bdfe7baa038b36e40acfc"
+sha256_texto: "229b59a462cd392d084c601e27f6af1ddd74d17492125e0cb834aaf2cb7d21d6"
 baixado_em: "2026-10-30"
 ---
 
@@ -37,7 +37,7 @@ Paço Municipal de Campinas, aos 09 de abril de 1975.
 
 DR. LAURO PÉRICLES GONÇALVES Prefeito Municipal
 
-PUBLICADA NO DEPARTAMENTO DO EXPEDIENTE DO GABINETE DO PRE- FEITO, NA DATA SUPRA.
+PUBLICADA NO DEPARTAMENTO DO EXPEDIENTE DO GABINETE DO PREFEITO, NA DATA SUPRA.
 
 DR. ARMANDO PAOLINELI Chefe do Gabinete
 

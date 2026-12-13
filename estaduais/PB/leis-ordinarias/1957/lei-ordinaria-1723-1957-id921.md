@@ -25,4 +25,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2°** - Para atender às despesas decorrentes do artigo anterior, fica o Govêrno autorizado a abrir o crédito especial de @$ 800.000,00 (oitocentos mil cruzeiros), pela Secrg taria da Viação e Obras Públicas.
 
-**Art. 3°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo- ão Pessoa, 17 de Maio de 1957, 698 da Proclamação da República. Harietilina
+**Art. 3°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de Maio de 1957, 698 da Proclamação da República. Harietilina

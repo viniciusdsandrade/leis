@@ -973,7 +973,7 @@ IV - adequação da licença e retificação administrativa do CAR para a renova
 
 **§ 2º** VETADO.
 
-**§ 3º** Cumpridas integralmente as obrigações assumidas no TCA, as multas suspensas serão convertidas em serviços de preservação, melhoria e recuperação da qualidade do meio ambiente, declarando- se extinta a punibilidade administrativa relativa ao fato regularizado.
+**§ 3º** Cumpridas integralmente as obrigações assumidas no TCA, as multas suspensas serão convertidas em serviços de preservação, melhoria e recuperação da qualidade do meio ambiente, declarando-se extinta a punibilidade administrativa relativa ao fato regularizado.
 
 **Art. 99.** O Termo de Compromisso Ambiental deverá conter no mínimo, sob pena de nulidade:
 
@@ -1845,7 +1845,7 @@ II - registro, transporte, estocagem, tratamento e disposição final dos resíd
 
 **§ 1º** Qualquer pessoa legalmente identificada pode, e o servidor público deve, ao constatar infração ambiental decorrente de empreendimento ou atividades utilizadoras de recursos ambientais, efetiva ou potencialmente poluidores, dirigir representação ao órgão a que se refere o caput, para efeito do exercício de seu poder de polícia. https://sei.rr.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=23791306&infra\_siste… 50/59
 
-**§ 2º** Nos casos de iminência ou ocorrência de degradação da qualidade ambiental, o ente federativo que tiver conhecimento do fato deverá determinar medidas para evitá-la, fazer cessá-la ou mitigá- la, comunicando imediatamente ao órgão competente para as providências cabíveis.
+**§ 2º** Nos casos de iminência ou ocorrência de degradação da qualidade ambiental, o ente federativo que tiver conhecimento do fato deverá determinar medidas para evitá-la, fazer cessá-la ou mitigá-la, comunicando imediatamente ao órgão competente para as providências cabíveis.
 
 **§ 3º** O disposto no caput deste artigo não impede o exercício, pelos entes federativos, da atribuição comum de fiscalizar a conformidade de empreendimentos e atividades efetiva ou potencialmente poluidores ou utilizadores de recursos naturais com a legislação ambiental vigente, prevalecendo o auto de infração lavrado pelo órgão competente para o respectivo licenciamento ou autorização.
 
@@ -2189,7 +2189,7 @@ Art. I' A Lei Complementar n. 374, de 25 de março de 2026, passaa vigorar com a
 
 "Art. 37. Em caso de sucessão de propriedade, o licenciamento ambiental em favor do novo proprietário não poderá ser negado ou retido em virtude de multas ou embargos aplicados ao antigo proprietário, devendo proceder nos termos do art. 35 e parágrafos desta lei.
 
-**Art. 65.** A metodologia de cálculo para definição da Élreade Reserva Legal a ser averbadaou preservadaobedeceráe:stritamente ao princípio da não cumulatividade entre as áreas protegidas, adotando- se a seguinte fórmula de composição.
+**Art. 65.** A metodologia de cálculo para definição da Élreade Reserva Legal a ser averbadaou preservadaobedeceráe:stritamente ao princípio da não cumulatividade entre as áreas protegidas, adotando-se a seguinte fórmula de composição.
 
 $l' Nos imóveis situados em áreas do bioma floresta onde o ZEE permite a supressãode até 50% (cinquenta por cento) da vegetação nativa, a área destinada à Reserva Legal será o resulta-Jo da subtração entre o percentual exigido por lei e a área de APP exi:;tente, de modo que o somatórioda reservalegal e da APP não exceda50% (cinquenta por cento) da áreatotal do imóvel.
 

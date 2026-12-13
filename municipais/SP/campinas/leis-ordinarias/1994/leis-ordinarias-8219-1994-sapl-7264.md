@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/7264"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1994/7264/7264_texto_integral.pdf"
 sha256_fonte: "a8f9253eba6c9bfc4a223a75c96872fb0af7ea16ae40ea466d33d76859c2727d"
-sha256_texto: "b5963e19eafb41da6141248f633d607529294dd83d2b3c769c85fc730892dca7"
+sha256_texto: "96e2bd87c40014ddfe54af711974b5a6e40cf6a2b1e61eed293aab3b997b3f5a"
 baixado_em: "2026-10-30"
 ---
 
@@ -331,7 +331,7 @@ I – quanto ao segurado, a cobertura dos eventos resultantes de acidente do tra
 
 II – quanto ao dependente, a cobertura dos eventos decorrentes de reclusão e morte do segurado.
 
-Parágrafo Único – É assegurado o reajustamento dos benefícios para preserva- lhes, em caráter permanente, o valor real, na forma da lei.
+Parágrafo Único – É assegurado o reajustamento dos benefícios para preserva-lhes, em caráter permanente, o valor real, na forma da lei.
 
 **Artigo 63** – Os benefícios previdenciários obrigatórios de que trata o artigo anterior serão concedidos e mantidos pelo Instituto de Previdência dos Municipiários de Campinas – IPMC, após transcorridos 90 (noventa) dias da criação do fundo de Custeio dos Benefícios Previdenciários de que trata este
 

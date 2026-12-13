@@ -23,6 +23,6 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inc
 
 Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelo Decreto Legislativo n° 627, de 30 de março de 2016, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedida Medalha do Mérito Legislativo ao 2° SGT. BM LIVAL- DO BARROZO MEDEIROS, pelos relevantes serviços prestados ao Corpo de Bom- beiros Militar e Corpo de Bombeiros Mirim no Município de Guajará-Mirim.
+**Art. 1°.** Fica concedida Medalha do Mérito Legislativo ao 2° SGT. BM LIVAL- DO BARROZO MEDEIROS, pelos relevantes serviços prestados ao Corpo de Bombeiros Militar e Corpo de Bombeiros Mirim no Município de Guajará-Mirim.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 19 de outubro de 2016. Deputado MAURÃO DE CARVALHO Presidente -ALE/RO DEPUTADOS Major Amarante 390 Arigolândia Porto Velho|RO ESTADUAIS Cep.: 76.801-911 69 3216.2816 www.ale.ro.gov.br Unidos com o PovO

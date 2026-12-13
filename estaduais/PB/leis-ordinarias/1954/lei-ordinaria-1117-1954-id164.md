@@ -21,7 +21,7 @@ LEI N. 1.117, de 27 de dezembro de 1954
 
 O Governador do Estado da Paralba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de ut1l1dade púb11- ca o Artesanato Dom Adauto", da cidade de Areia, do Estado da Pa- raíba.
+**Art. 10** - Fica reconhecida de ut1l1dade púb11- ca o Artesanato Dom Adauto", da cidade de Areia, do Estado da Paraíba.
 
 **Art. 20** - A presente Lei entrerá em vigor na d-ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de dezembro de 1954, 662 da Proclamação da Repú - blica.
 

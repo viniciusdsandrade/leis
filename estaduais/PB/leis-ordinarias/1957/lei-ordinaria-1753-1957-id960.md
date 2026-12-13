@@ -21,6 +21,6 @@ LEI N.1.753 de 10 de de 19 57 setembro Abre crédito especial para o fim que esp
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica aberto, pela Secretaria da Via- ção e Obras Públicas, con vigência en dois exercícios, o crédit o especial de um milhão e duzentos mil cruzeiros (61.200.000,00), des tinado às obras de iluminação elétrica do Estádio "Governador José Américo".
+**Art. 19** - Fica aberto, pela Secretaria da Viação e Obras Públicas, con vigência en dois exercícios, o crédit o especial de um milhão e duzentos mil cruzeiros (61.200.000,00), des tinado às obras de iluminação elétrica do Estádio "Governador José Américo".
 
 **Art. 2º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Fessoa, 10 de setembro de 1957. Borishitsica

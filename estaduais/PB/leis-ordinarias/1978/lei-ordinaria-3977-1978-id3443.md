@@ -23,11 +23,11 @@ O Presidente de Assemblêia Paz saber que o Poder Legialativo do Estado decreta 
 
 **Art. 1°** - Fica oriedo o Dietrito Administrativo e Judiciário denominado Tiabo, parte integrante do Munsolpio de Jacareú.
 
-**Art. 2°** - O Distrito de Timbó ore orledo terá por sede o po- voado de jeual nome que é elevado e categoria de Vila, e oujos limites ' são os seguintes: •) Ao Sul, pertindo do ponto pa que o riacho Timbó desague no rio Comeratuba, dal, segue o curso do meeno rio até o marco n° 9, na pro - priedado Imbiribeira, limites com o Muniolpio de Mamanguape;
+**Art. 2°** - O Distrito de Timbó ore orledo terá por sede o povoado de jeual nome que é elevado e categoria de Vila, e oujos limites ' são os seguintes: •) Ao Sul, pertindo do ponto pa que o riacho Timbó desague no rio Comeratuba, dal, segue o curso do meeno rio até o marco n° 9, na pro - priedado Imbiribeira, limites com o Muniolpio de Mamanguape;
 
-b) Ao Morta, começendo na Igraje da povoado Macêdo, del pros- seguindo pala estrada até a sua bifurcação com e estrada para jacerei , deste ponto segue en direção e propriedade Salvador Gomes, daí prossagual em linha rate até a Lagoa Seca; linitos com o Município de Mamanguapo,
+b) Ao Morta, começendo na Igraje da povoado Macêdo, del prosseguindo pala estrada até a sua bifurcação com e estrada para jacerei , deste ponto segue en direção e propriedade Salvador Gomes, daí prossagual em linha rate até a Lagoa Seca; linitos com o Município de Mamanguapo,
 
-o) A Leste, conaçando no marco n° 9, de Imbiribeira, Já refe- rido, prossegue rumo Norte até alcançar e Case de Padro Alves, en Lagoa ' Seca:
+o) A Leste, conaçando no marco n° 9, de Imbiribeira, Já referido, prossegue rumo Norte até alcançar e Case de Padro Alves, en Lagoa ' Seca:
 
 d) Ao Oeete, partindo de foz do Mecho Timbo no rio Comeratu- Da, segue en linha rota até atingir e Israje do povoado Macêdo, que Plea' para o Distrito ora ofiado.
 

@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153936
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153936/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153936"
-sha256_texto: "29967cb724889391275625c9d7b18608fda25c2bd646fae08123e9a8b69b974a"
+sha256_texto: "56d112ae0a099a1f70c2a2bbb22c1dedc9b37c2d91523f06797f0150c9fe9474"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -226,7 +226,7 @@ O artigo 60 aplica-se, mutatis mutandis, às ilhas artificiais, instalações e 
 
 13. Ao examinar a Lei nº 8.617, de 4 de janeiro de 1993, que dispõe sobre o mar
 
-territorial, a zona contígua, a zona econômica exclusiva e a plataforma continental brasileiros, nota- se que o art. 33 da CNUDM está reproduzido em seu art. 5º, que dispõe que, na zona contígua, o Brasil poderá tomar as medidas de fiscalização necessárias para evitar e reprimir as infrações às leis e aos regulamentos aduaneiros, no seu território, ou no seu mar territorial.
+territorial, a zona contígua, a zona econômica exclusiva e a plataforma continental brasileiros, nota-se que o art. 33 da CNUDM está reproduzido em seu art. 5º, que dispõe que, na zona contígua, o Brasil poderá tomar as medidas de fiscalização necessárias para evitar e reprimir as infrações às leis e aos regulamentos aduaneiros, no seu território, ou no seu mar territorial.
 
 13.1 No que se refere à zona econômica exclusiva e à plataforma continental, os arts. 8º e 13 da Lei nº 8.617, de 1993, dispõem que o Brasil, no exercício de sua jurisdição, tem o direito exclusivo de regulamentar a construção, operação e uso de todos os tipos de ilhas artificiais, instalações e estruturas, todavia, sem fazer referência expressa à jurisdição em matéria aduaneira previstas nos arts. 60.2 e 80 da CNUDM.
 
@@ -280,7 +280,7 @@ IV - apuração de infrações por descumprimento de medidas de controle estabel
 
 (grifos nossos)
 
-18.1 No que concerne ao disposto no caput do art. 34 do Decreto-Lei nº 37, de 1966, nota- se que houve por parte do Legislativo a percepção de que caberia ao Poder Executivo dispor, por meio de regulamento, sobre os assuntos elencados nos incisos I a IV, com vistas a assegurar o controle aduaneiro sem depender de um novo processo legislativo.
+18.1 No que concerne ao disposto no caput do art. 34 do Decreto-Lei nº 37, de 1966, nota-se que houve por parte do Legislativo a percepção de que caberia ao Poder Executivo dispor, por meio de regulamento, sobre os assuntos elencados nos incisos I a IV, com vistas a assegurar o controle aduaneiro sem depender de um novo processo legislativo.
 
 19. Com base nos incisos II e III do art. 34 do Decreto-Lei nº 37, de 1966, o Regulamento Aduaneiro, dispõe da seguinte forma:
 

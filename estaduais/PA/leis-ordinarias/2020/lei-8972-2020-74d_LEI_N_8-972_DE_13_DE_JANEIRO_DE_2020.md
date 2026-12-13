@@ -372,7 +372,7 @@ VII - indicação dos fatos e fundamentos legais pertinentes.
 
 **Art. 49.** O interessado poderá, na fase instrutória e antes da tomada da decisão final, juntar documentos e pareceres, requerer diligências e perícias, bem como aduzir alegações referentes à matéria objeto do processo.
 
-**Art. 50.** Quando for necessária a prestação de informações ou a apresentação de provas pelos interessados ou terceiros, serão expedidas intimações para esse fim, mencionando- se data, prazo, forma e condições de atendimento.
+**Art. 50.** Quando for necessária a prestação de informações ou a apresentação de provas pelos interessados ou terceiros, serão expedidas intimações para esse fim, mencionando-se data, prazo, forma e condições de atendimento.
 
 **Parágrafo único.** Não sendo atendida a intimação, poderá o órgão competente, se entender relevante a matéria, suprir de ofício a omissão, não se eximindo de proferir a decisão.
 
@@ -756,7 +756,7 @@ III - advertência quanto à faculdade de o acusado constituir advogado.
 
 **Art. 124.** Quando do procedimento sancionatório resultar a aplicação de multa, deverá o acusado ser intimado para efetuar o seu pagamento no prazo de quinze dias úteis, ou impugnar o seu valor no prazo de dez dias úteis, ressalvada disciplina prevista em lei específica.
 
-**§ 1º** Decorrido o prazo fixado para quitação do débito sem que tenha sido efetuado o respectivo pagamento ou impugnado o seu valor, considera-se constituído o crédito não- tributário, devendo os autos ser encaminhados para inscrição em Dívida Ativa, na forma prevista em regulamento.
+**§ 1º** Decorrido o prazo fixado para quitação do débito sem que tenha sido efetuado o respectivo pagamento ou impugnado o seu valor, considera-se constituído o crédito não-tributário, devendo os autos ser encaminhados para inscrição em Dívida Ativa, na forma prevista em regulamento.
 
 **§ 2º** Os índices de atualização monetária e acréscimos moratórios serão fixados em regulamento.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/52271"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/52271/lei_no_16.297_-_30-09-2022.pdf"
 sha256_fonte: "7441d45faa819b6f8b4beb3c08394242a430f9fb4cd54d4e4842eb1af995f750"
-sha256_texto: "32673adedbb6403cd3f72e4d4f9d6c2ba5fdea3e6edfb23d38ed3b1361d5702d"
+sha256_texto: "432080ade1db71ffb9e0db4f73d179db3eda8aaa566c171e7a0061c810fbc8c4"
 baixado_em: "2026-10-21"
 ---
 
@@ -191,7 +191,7 @@ equipe técnica do Serviço de Acolhimento em Família Acolhedora, o valor previ
 
 **§ 3º** Nos casos em que o acolhimento familiar for inferior a 1 (um) mês, a família acolhedora receberá bolsa-auxílio proporcionalmente ao tempo do acolhimento, não sendo inferior a 68 (sessenta e oito) UFICs.
 
-**Art. 17.** O valor da bolsa-auxílio será repassado através de depósito em estabelecimento bancário, em conta de titularidade do membro designado no Termo de Guarda e Responsabilidade. Parágrafo único. Considerando a natureza da bolsa- auxílio, os valores são declarados à Receita Federal do Brasil pelo Município em nome do Serviço de Acolhimento em Família Acolhedora.
+**Art. 17.** O valor da bolsa-auxílio será repassado através de depósito em estabelecimento bancário, em conta de titularidade do membro designado no Termo de Guarda e Responsabilidade. Parágrafo único. Considerando a natureza da bolsa-auxílio, os valores são declarados à Receita Federal do Brasil pelo Município em nome do Serviço de Acolhimento em Família Acolhedora.
 
 **Art. 18.** A família acolhedora que tenha recebido a bolsa-auxílio e não tenha observado as disposições do art. 13 ou perder os requisitos previstos no art. 7º desta Lei fica obrigada ao ressarcimento da importância recebida durante o período da irregularidade.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.adamantina.sp.leg.br/norma/943"
 fonte_texto: "https://sapl.adamantina.sp.leg.br/media/sapl/public/normajuridica/2006/943/943_texto_integral.pdf"
 sha256_fonte: "96e88d4410fd0bf7a04f840ce6eacb36ab1381bf372029b417099be1f51ef2f6"
-sha256_texto: "73da9e29171f273d47450ef68dd67d93daad5d30a62f427ca3a7bd38351dfab0"
+sha256_texto: "284ecd65f17bf7f4680aa545d585f0351d22cfad5aeb476c310460e69c3dcb36"
 baixado_em: "2026-10-16"
 ---
 
@@ -35,7 +35,7 @@ FÁBIO ROBERTO AMADIO MARIA DE LOURDES SANTOS GIL 1º Secretário 2ª Secretári
 
 JUSTIFICATIVA
 
-O recesso parlamentar em 90 (noventa) dias é demasiadamente extenso e desnecessário, vez que a Câmara Municipal de Adamantina, reúne-se, ordinariamente, a cada 15 (quinze) dias. Ademais, 03 (três) meses de recesso representam 02 (dois) meses a mais ao tempo normal gozado por todos os brasileiros, assim, injustificável perante a população adamantinense. Ressalte-se que a reforma do Poder Judiciário já contempla também o fim do recesso para este Poder, de modo que os juizes terão tão- somente os 30 (trinta) dias de quaisquer trabalhadores brasileiros. Por fim, sob o aspecto legal, o funcionamento da Câmara é matéria de autonomia deste Poder Legislativo, não se vinculando a qualquer ordenamento jurídico nacional.
+O recesso parlamentar em 90 (noventa) dias é demasiadamente extenso e desnecessário, vez que a Câmara Municipal de Adamantina, reúne-se, ordinariamente, a cada 15 (quinze) dias. Ademais, 03 (três) meses de recesso representam 02 (dois) meses a mais ao tempo normal gozado por todos os brasileiros, assim, injustificável perante a população adamantinense. Ressalte-se que a reforma do Poder Judiciário já contempla também o fim do recesso para este Poder, de modo que os juizes terão tão-somente os 30 (trinta) dias de quaisquer trabalhadores brasileiros. Por fim, sob o aspecto legal, o funcionamento da Câmara é matéria de autonomia deste Poder Legislativo, não se vinculando a qualquer ordenamento jurídico nacional.
 
 Sala das Sessões, em 03 de fevereiro de 2006.
 

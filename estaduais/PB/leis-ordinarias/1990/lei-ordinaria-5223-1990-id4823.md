@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.223 , de 17 de janeiro de 19 90
 
-Reconhece de Utilidade Pública a Asso- ciação de Surdos da Paraíba e dá outras provi- dências.
+Reconhece de Utilidade Pública a Associação de Surdos da Paraíba e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanciono a seguinte J\_ei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a As- sociação de Surdos da Paraíba, estabelecida nesta Capital.
+**Art. 19** - Fica reconhecida de Utilidade Pública a Associação de Surdos da Paraíba, estabelecida nesta Capital.
 
 **Art. 29** - A Associação de Surdos da Paraíba tem os seus estatutos devidamente registrados no Cartório de Registro Civil de pessoas jurídicas na forma da Lei.
 
-**Art. 39** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário.
+**Art. 39** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PALACIO DO GOVERNO DO ESTADO DA PAHAÍBA, em João Pes- soa, 17 de janeiro de 1990; 1029 da Proclamação da República.
+PALACIO DO GOVERNO DO ESTADO DA PAHAÍBA, em João Pessoa, 17 de janeiro de 1990; 1029 da Proclamação da República.
 
 r .\_: . . . ~ )- :rARCÍSIO DE MIRANDA BURI'ÍY GOVERNADOR
 

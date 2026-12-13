@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2594/1997 Norm
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/29169"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Emenda%2012.pdf"
 sha256_fonte: "b37ca717c3d6d2f4da051464ed9a5328188eeb82481f85b73989b6637c868692"
-sha256_texto: "0514083870843d3dcd4fcfab364f0185ef64062b93bc228a325142fd6beda369"
+sha256_texto: "b377b74ff0a271de14b4ea478add3b3e30e69e9aa00bc0cfdc46a42cdfba7302"
 baixado_em: "2026-10-28"
 ---
 
@@ -31,7 +31,7 @@ Acrescenta Seção IX ao
 
 Capítulo | do Título IV - Da Ordem Social e Cidadania - da Lei Orgânica do Município de Porto Alegre.
 
-A MESA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, no uso das atribuições que lhe confere o parágrafo 2º do artigo 73 da Lei Orgânica do Mu- nicípio de Porto Alegre e artigo 131 do Regimento da Câmara Municipal de Por- to Alegre, promulga a seguinte
+A MESA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, no uso das atribuições que lhe confere o parágrafo 2º do artigo 73 da Lei Orgânica do Município de Porto Alegre e artigo 131 do Regimento da Câmara Municipal de Porto Alegre, promulga a seguinte
 
 EMENDA À LEI ORGÂNICA Nº 12
 
@@ -39,9 +39,9 @@ EMENDA À LEI ORGÂNICA Nº 12
 
 “Seção IX - Da Questão Indígena
 
-**Art. 200.** O Município promoverá e incentivará formas de valorização e proteção da cultura indígena, de suas tradições, dos usos, dos costumes e da religiosidade, assegurando-lhes o direito a sua autonomia e organização so- cial.
+**Art. 200.** O Município promoverá e incentivará formas de valorização e proteção da cultura indígena, de suas tradições, dos usos, dos costumes e da religiosidade, assegurando-lhes o direito a sua autonomia e organização social.
 
-$ 1º. O Poder Público estabelecerá projetos especiais com vista a va- lorizar a cultura indígena como parte da vida cultural do Município.
+$ 1º. O Poder Público estabelecerá projetos especiais com vista a valorizar a cultura indígena como parte da vida cultural do Município.
 
 DOPA: 16-12-97 PÁG.: 06
 
@@ -49,11 +49,11 @@ DOPA: 16-12-97 PÁG.: 06
 
 -02-
 
-$ 2º. Cabe ao Poder Público e à coletividade apoiar as sociedades indígenas na organização de programas de estudos e pesquisas de suas formas de expressão cultural, de acordo com os interesses dessas socie- dades e garantindo-lhes a propriedade do seu patrimônio cultural.
+$ 2º. Cabe ao Poder Público e à coletividade apoiar as sociedades indígenas na organização de programas de estudos e pesquisas de suas formas de expressão cultural, de acordo com os interesses dessas sociedades e garantindo-lhes a propriedade do seu patrimônio cultural.
 
 $3º. Fica vedada, no Município de Porto Alegre, qualquer forma de deturpação externa da cultura indígena, violência às comunidades ou a seus membros, bem como sua utilização para fins de exploração.
 
-$ 4º. Ficam asseguradas às comunidades indígenas, proteção e as- sistência social, sócio-econômica e de saúde prestadas pelo Poder Público Municipal, através de políticas públicas adequadas às suas especificidades culturais.
+$ 4º. Ficam asseguradas às comunidades indígenas, proteção e assistência social, sócio-econômica e de saúde prestadas pelo Poder Público Municipal, através de políticas públicas adequadas às suas especificidades culturais.
 
 5 5º. O Município garantirá às comunidades indígenas o ensino regular,
 

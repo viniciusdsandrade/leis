@@ -17,7 +17,7 @@ lt GOVERNO DA PARAÍ BA
 
 LEI N.º 5.951 , de 23 de junho de 19 94
 
-Reconh ece de Utilida de Públic a Esta dual o Grupo Artísti co-Cu ltural ACAUÃ PRODUÇÕES CULTURAIS e dá outras provi- dência s.
+Reconh ece de Utilida de Públic a Esta dual o Grupo Artísti co-Cu ltural ACAUÃ PRODUÇÕES CULTURAIS e dá outras providência s.
 
 O GOVERNADOR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

@@ -177,7 +177,7 @@ II - interstício mínimo de cinco anos, para a primeira progressão e dois anos
 
 ##### Seção II Do Ingresso Nas Carreiras
 
-**Art. 7º** O ingresso nas Carreiras que compõem o Plano de Cargos, Carreira e Remuneração dos Servidores da FUNAD far- se-á na Classe "A", mediante concurso público de provas ou provas e
+**Art. 7º** O ingresso nas Carreiras que compõem o Plano de Cargos, Carreira e Remuneração dos Servidores da FUNAD far-se-á na Classe "A", mediante concurso público de provas ou provas e
 
 títulos, observados os critérios de habilitação e/ou de qualificação exigidos para cada cargo definidos no art. 8° desta Lei.
 
@@ -431,7 +431,7 @@ VI - ao Economista:
 
 a) participar da elaboração. do orçamento -anual, bem como acompanhá-lo;
 
-b) elaborar pareceres sobre assuntos · econômico- financeiros;
+b) elaborar pareceres sobre assuntos · econômico-financeiros;
 
 c) elaborar análises estatísticas;
 

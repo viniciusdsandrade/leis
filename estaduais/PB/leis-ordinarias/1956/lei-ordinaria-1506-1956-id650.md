@@ -21,7 +21,7 @@ LEI N° 1.506, DE 14 DE AGOSTO DE 1956. Autoriza a aquisição e doação de imo
 
 O Presidente da Assembléia faz saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a adqui- rir um terreno na vila de Cabedêlo e a fazer doação do mesmo Sindicato dos Portuários de Cabedêlo, para a construção de residen cias destinadas a seus associados.
+**Art. 18** - Fica o Govêrno do Estado autorizado a adquirir um terreno na vila de Cabedêlo e a fazer doação do mesmo Sindicato dos Portuários de Cabedêlo, para a construção de residen cias destinadas a seus associados.
 
 **Art. 28** - Para ocorrer à despesa decorrente da, aquis1- ção, fica o Poder Executivo autorizado a abrir um crédito especial até l 100.000,00 (cem mil cruzeiros).
 

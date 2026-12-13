@@ -19,9 +19,9 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 2.403, de 12 de de 1961 cutubro Autoriza a concessão de pensão em favor de d. Antônia Ma - ria de Oliveira e dá outras provi dências.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É o Governador do Estado autorizado a con- ceder a D. Antônia Maria de Oliveira, viúva do sargento Clemen tino José Furtado, uma pensão de C$ 1.200,00 (hum mi1 e duzen- tos cruzeiros) mensais.
+**Art. 12** - É o Governador do Estado autorizado a conceder a D. Antônia Maria de Oliveira, viúva do sargento Clemen tino José Furtado, uma pensão de C$ 1.200,00 (hum mi1 e duzentos cruzeiros) mensais.
 
 **Art. 22** - Fica o Poder Executivo igualmente autoriza do a abrir o crédito especial necessário ao cumprimento da pre sente lei.
 

@@ -75,7 +75,7 @@ Art. 9Q - A Lei Orçamentária incluirá, na previsão da receita e sua aplicaç
 
 DA ELABORAÇÃO DA PROPOSTA ORÇAMENTÁRIA
 
-**Art. 10** - A proposta orçamentária a ser encaminhada pelo Poder Executivo ao Poder Legislativo compor- se-á de:
+**Art. 10** - A proposta orçamentária a ser encaminhada pelo Poder Executivo ao Poder Legislativo compor-se-á de:
 
 I - Mensagem;
 

@@ -49,7 +49,7 @@ d) Os demais campos serão preenchidos pelo Banco Central.
 
 ANEXO III Ref.: (local e data) Ao
 
-BANCO CENTRAL DO BRASIL Departamento do Crédito Rural ou sua Representação Regional (Endereço) Senhor Chefe, REFINANCIAMENTOS – Esquema de reembolso – Autorizamos esse Banco Central a levar a nosso débito, mediante lançamentos na conta ―6.115-9 – RESERVAS BANCÁRIAS‖, do ....................................................., os valores discriminados no verso e nas datas ali indicadas, referentes aos esquemas de reembolso de operações de crédito rural cuja libe- ração da última parcela de refinanciamento ocorreu no mês de (AGENTE FINANCEIRO) (assinaturas autorizadas)
+BANCO CENTRAL DO BRASIL Departamento do Crédito Rural ou sua Representação Regional (Endereço) Senhor Chefe, REFINANCIAMENTOS – Esquema de reembolso – Autorizamos esse Banco Central a levar a nosso débito, mediante lançamentos na conta ―6.115-9 – RESERVAS BANCÁRIAS‖, do ....................................................., os valores discriminados no verso e nas datas ali indicadas, referentes aos esquemas de reembolso de operações de crédito rural cuja liberação da última parcela de refinanciamento ocorreu no mês de (AGENTE FINANCEIRO) (assinaturas autorizadas)
 
 DE ACORDO COM A EFETIVAÇÃO DOS LANÇAMENTOS
 

@@ -274,7 +274,7 @@ Data PUs ida PUs volta Valor Devido IV V VI 27/06/2001 974,06997666 974,06997666
 
 I = (1+TaxaSelic/100)^(1/252), arredondado para 8 casas decimais; II =(1+4,00/100)^(1/252), arredondado para 8 casas decimais; III = I x II, arredondado para 8 casas decimais; IV = V do dia anterior; V = IV x III, arredondado para 8 casas decimais; VI = 139238 x V, truncado em duas casas decimais.
 
-A coluna "Valor Devido" indica o saldo devedor da operação em cada dia, os quais correspondem ao valor pelo qual a operação pode ser quitada antecipadamente, a exclusivo critério da instituição fi- nanceira que solicitou a operação. Caso a quitação ocorresse no dia 2/7/2001, o valor a ser pago seria de R$ 135.962.817,77.
+A coluna "Valor Devido" indica o saldo devedor da operação em cada dia, os quais correspondem ao valor pelo qual a operação pode ser quitada antecipadamente, a exclusivo critério da instituição financeira que solicitou a operação. Caso a quitação ocorresse no dia 2/7/2001, o valor a ser pago seria de R$ 135.962.817,77.
 
 IV - Observação:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.icapui.ce.leg.br/norma/1373"
 fonte_texto: "https://sapl.icapui.ce.leg.br/media/sapl/public/normajuridica/1990/1373/lei_organica_municipal___0000001.pdf"
 sha256_fonte: "07de6ea6598eb3edfcda353a98a5a2603b13b1fb6792a9bd06cdf31d06d56585"
-sha256_texto: "9c3780dd4aebf096f8dac1c62b2be0bc94a7954fc2406ce21bb53a39d3302d19"
+sha256_texto: "d0ba9305d4d6bd139d42ca49c5765c1db9e58a64a310ff8bae4e7e6a27e8cded"
 baixado_em: "2026-10-16"
 ---
 
@@ -79,7 +79,7 @@ Parágrafo Único - As divisas distritais serão descritas trecho a trecho, salv
 
 #### CAPÍTULO III Da Competência Do Município
 
-**Art. 11** – Compete ao Município: Ia. Prover tudo quanto diz respeito ao seu interesse local, tendo como objetivo o pleno desenvolvimento de suas funções sociais e garantindo o bem-estar de seus habitantes, cabendo, privativamente, dentre outras, as seguintes atividades: Ib. elaborar o Orçamento, prevendo a receita e fixando a despesa, com base em planejamento adequado; II. instituir e arrecadar os tributos de sua competência, fixar e cobrar preços, bem como aplicar suas rendas, sem prejuízo da obrigatoriedade de prestar contas e publicar balancetes nos prazos fixados em lei; III. organizar e prestar, prioritariamente, por administração direta ou sob regime de concessão ou permissão os serviços públicos de interesse local, inclusive o de transporte coletivo; IV. manter, com a cooperação técnica e financeira da União e do Estado, programas de educação pré- escolar; Vereador Antonio Carlos Reis da Silva 16
+**Art. 11** – Compete ao Município: Ia. Prover tudo quanto diz respeito ao seu interesse local, tendo como objetivo o pleno desenvolvimento de suas funções sociais e garantindo o bem-estar de seus habitantes, cabendo, privativamente, dentre outras, as seguintes atividades: Ib. elaborar o Orçamento, prevendo a receita e fixando a despesa, com base em planejamento adequado; II. instituir e arrecadar os tributos de sua competência, fixar e cobrar preços, bem como aplicar suas rendas, sem prejuízo da obrigatoriedade de prestar contas e publicar balancetes nos prazos fixados em lei; III. organizar e prestar, prioritariamente, por administração direta ou sob regime de concessão ou permissão os serviços públicos de interesse local, inclusive o de transporte coletivo; IV. manter, com a cooperação técnica e financeira da União e do Estado, programas de educação pré-escolar; Vereador Antonio Carlos Reis da Silva 16
 
 V. organizar o quadro e estabelecer o regime de seus servidores; VI. dispor sobre a administração, utilização e alienação de seus bens; VII. adquirir bens, inclusive mediante desapropriação por necessidade ou utilidade pública ou por interesse social; VIII. elaborar o Plano Diretor de Desenvolvimento Integrado; IX. estabelecer normas de edificação, de loteamento, de arruamento e de zoneamento urbano bem como as limitações urbanísticas conveniente à ordenação de seu território; X. estabelecer servidões necessárias aos seus serviços; XI. promover adequado ordenamento territorial, mediante planejamento e controle do uso, do parcelamento e da ocupação do solo urbano; XII. criar, organizar e suprimir distritos, observando a legislação estadual e os artigos 7, 8 e 10 desta Lei Orgânica; XIII. participar de entidade que congregue outros municípios integrados à mesma região metropolitana, aglomeração urbana ou microregião, na forma estabelecida em lei; XIV. integrar consórcio com outros municípios para solução de problemas comuns; XV. regulamentar a utilização de logradouros públicos e, especialmente, o perímetro urbano.
 
@@ -243,7 +243,7 @@ Parágrafo Único - Nos projetos de competência exclusiva da Mesa da Câmara n�
 
 **§ 1º** - A Mesa será eleita no início de cada legislatura, presidida pelo vereador mais votado dentre os presentes, e sua renovação dar-se-á no último ano em curso. O dia da realização da eleição será decidida pela maioria absoluta dos vereadores, através de projeto de resolução solicitado por qualquer vereador.
 
-**§ 2º** - A Mesa será composta de um presidente, um vice- presidente e um secretário, sendo permitida a reeleição para os mesmos cargos.
+**§ 2º** - A Mesa será composta de um presidente, um vice-presidente e um secretário, sendo permitida a reeleição para os mesmos cargos.
 
 **§ 3º** - Na composição da Mesa é, tanto quanto possível, respeitada a proporcionalidade dos partidos com representação na Câmara.
 
@@ -423,7 +423,7 @@ Parágrafo Único – É assegurada a participação popular nas decisões do Po
 
 **§ 2º** - Aplicam-se ao Prefeito ou ao Vice-prefeito as restrições ao mandato dos vereadores.
 
-**Art. 70** – Substituirá o prefeito no caso de impedimento e suceder- lhe-á, o Vice-prefeito.
+**Art. 70** – Substituirá o prefeito no caso de impedimento e suceder-lhe-á, o Vice-prefeito.
 
 **Art. 71** – Em caso de impedimento do Prefeito e do Vice-prefeito ou vacância dos respectivos cargos, serão sucessivamente chamados ao exercício da Prefeitura o presidente da Câmara e seus sucessores imediatos. Vereador Antonio Carlos Reis da Silva 36
 
@@ -517,7 +517,7 @@ Parágrafo Único – Aplica-se aos servidores, no que se refere este artigo, o 
 
 **Art. 90** – É assegurada à servidora pública a licença-maternidade de 180 (cento e oitenta) dias.
 
-**Art. 91** – O Município concederá aos servidores públicos licença- paternidade de 08 (oito) dias.
+**Art. 91** – O Município concederá aos servidores públicos licença-paternidade de 08 (oito) dias.
 
 **Art. 92** – O Município concederá licença especial de 30 (trinta) dias para os adotantes servidores públicos municipais, a partir do ato da adoção, sem prejuízo de empregos e salários, quando o adotado tiver menos de dez anos.
 
@@ -875,7 +875,7 @@ Vereador Antonio Carlos Reis da Silva 55
 
 do Tribunal ou, estando a Câmara em recesso, durante o primeiro mês da sessão legislativa imediata, observados os seguintes preceitos: I. decorrido o prazo para deliberação, sem que tenham sido tomadas, as contas serão tidas como aprovadas ou rejeitadas conforme a conclusão do parecer do Tribunal; II. rejeitadas as contas, com ou sem apreciação da Câmara, serão elas remetidas ao Ministério Público, para os fins da Lei.
 
-**§ 3º** - As contas anuais do Município, poderes Executivo e Legislativo serão apresentados à Câmara Municipal até o dia 31 de janeiro do ano subseqüente, ficando durante sessenta (60) dias à disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar- lhe a legitimidade, nos termos da Lei e, decorrido este prazo, as contas serão, até o dia 10 de abril de cada ano, enviadas pela presidência da Câmara Municipal ao Tribunal de Contas dos Municípios, para que este emita o competente parecer prévio.
+**§ 3º** - As contas anuais do Município, poderes Executivo e Legislativo serão apresentados à Câmara Municipal até o dia 31 de janeiro do ano subseqüente, ficando durante sessenta (60) dias à disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar-lhe a legitimidade, nos termos da Lei e, decorrido este prazo, as contas serão, até o dia 10 de abril de cada ano, enviadas pela presidência da Câmara Municipal ao Tribunal de Contas dos Municípios, para que este emita o competente parecer prévio.
 
 **Art. 144** – O Município divulgará, até o último dia do mês subseqüente ao da arrecadação, os montantes de cada um dos tributos arrecadados, os recursos recebidos, os valores tributários entregues e a entregar e os certificados oficiais da aplicação e destinação do rateio.
 
@@ -935,7 +935,7 @@ Parágrafo Único – É facultado ao Município: I. firmar convênios de interc
 
 Vereador Antonio Carlos Reis da Silva 59
 
-**Art. 161** – O poder público desenvolverá, em convênio técnico- financeiro com a União e o Estado, programas de amparo e promoção social aos idosos.
+**Art. 161** – O poder público desenvolverá, em convênio técnico-financeiro com a União e o Estado, programas de amparo e promoção social aos idosos.
 
 **Art. 162** – É dever indelegável do Município assegurar os direitos fundamentais da criança e do adolescente, quais sejam: I. direito à saúde; II. direito à educação; III. direito à moradia, a crescer em clima de solidariedade, não ser discriminada e socorrida em primeiro lugar, garantindo a participação da sociedade civil na elaboração e fiscalização dos recursos destinados a esse fim, observados os princípios contidos na Constituição Federal.
 

@@ -55,7 +55,7 @@ V Para consultores/assessores e empregados do CRM-TO fora do estado do Tocantins
 
 § Único
 
-a) Quando o convocado utilizar meio próprio de locomoção, entendendo- se como tal veículo particular automotor utilizado por sua conta e risco, o ressarcimento de despesas com combustível observará o valor de R$ 1,35 (um real e dezessete centavos) por quilometro rodado, conforme planilha de custo operacional de veículo anexa.
+a) Quando o convocado utilizar meio próprio de locomoção, entendendo-se como tal veículo particular automotor utilizado por sua conta e risco, o ressarcimento de despesas com combustível observará o valor de R$ 1,35 (um real e dezessete centavos) por quilometro rodado, conforme planilha de custo operacional de veículo anexa.
 
 **Art. 3º** O art. 3º da Resolução CRM/TO nº 96/2018 passa a vigorar com a seguinte redação:
 

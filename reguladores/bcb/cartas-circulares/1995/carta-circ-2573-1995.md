@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002573
 
-Esclarece sobre o enquadramento das operacoes no ambito do Sistema Finan- ceiro da Habitacao - SFH.
+Esclarece sobre o enquadramento das operacoes no ambito do Sistema Financeiro da Habitacao - SFH.
 
-Com base no disposto no art. 2. da Resolucao n. 1.980, de 30.04.93, esclarecemos que as operacoes efetuadas no ambito do Sistema Financeiro da Habitacao (SFH) com recursos do Sistema Brasi- leiro de Poupanca e Emprestimo (SBPE), tendo por objeto unidades pro- duzidas para comercializacao tanto a preco de custo quanto a preco de mercado, devem, por ocasiao dos repasses aos mutuarios finais, ser enquadradas nos limites operacionais de que trata o art. 4. do Regu- lamento anexo a Resolucao n. 1.980, de 30.04.94, com a nova redacao dada pela Resolucao n. 2.130, de 21.12.94, levando-se em conta a si- tuacao vigente no ato da contratacao do empreendimento, independente- mente da evolucao do saldo devedor a ser financiado.
+Com base no disposto no art. 2. da Resolucao n. 1.980, de 30.04.93, esclarecemos que as operacoes efetuadas no ambito do Sistema Financeiro da Habitacao (SFH) com recursos do Sistema Brasileiro de Poupanca e Emprestimo (SBPE), tendo por objeto unidades produzidas para comercializacao tanto a preco de custo quanto a preco de mercado, devem, por ocasiao dos repasses aos mutuarios finais, ser enquadradas nos limites operacionais de que trata o art. 4. do Regulamento anexo a Resolucao n. 1.980, de 30.04.94, com a nova redacao dada pela Resolucao n. 2.130, de 21.12.94, levando-se em conta a situacao vigente no ato da contratacao do empreendimento, independentemente da evolucao do saldo devedor a ser financiado.
 
-2. Na eventualidade de o projeto de construcao sofrer alteracoes no curso de sua execucao, devera ser submetido a nova ava- liacao, para fins de verificacao de seu enquadramento nos limites operacionais mencionados no item anterior.
+2. Na eventualidade de o projeto de construcao sofrer alteracoes no curso de sua execucao, devera ser submetido a nova avaliacao, para fins de verificacao de seu enquadramento nos limites operacionais mencionados no item anterior.
 
 Brasilia, 28 de agosto de 1995.
 

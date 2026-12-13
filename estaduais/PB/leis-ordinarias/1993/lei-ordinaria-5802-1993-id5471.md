@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s. 802 , de 24 de setembro de 19 93
 
-Reconhece de Utilidade Pública a Associaçã o dos Moradores do Bom Samaritan o e dá outras providên- cias.
+Reconhece de Utilidade Pública a Associaçã o dos Moradores do Bom Samaritan o e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-Art. lO - Fica reconhecid a de utilidade pública a Associaçã o dos Moradores do Bom Samaritan o, com sede e foro na ci- dade de João Pessoa, Estado da Paraíba.
+Art. lO - Fica reconhecid a de utilidade pública a Associaçã o dos Moradores do Bom Samaritan o, com sede e foro na cidade de João Pessoa, Estado da Paraíba.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o.
 

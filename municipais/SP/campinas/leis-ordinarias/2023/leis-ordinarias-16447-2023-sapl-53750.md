@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/53750"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53750/53750_texto_integral.pdf"
 sha256_fonte: "f74316e464d4562df45d2d8b252662475f0c659e455ff3199b11ae52d9294642"
-sha256_texto: "0b026ecda2555c63d142bed82fab2f6481775bae7e2c0b7df28115e5af17627b"
+sha256_texto: "9c1b8b7688078877842933daebaa66def84a35e31406463cb6d5ae75b3d9bf1b"
 baixado_em: "2026-10-21"
 ---
 
@@ -45,7 +45,7 @@ II - o fortalecimento, a ampliação e o desenvolvimento da produção local nas
 
 III - a implantação de mecanismos de educação ambiental e incentivo a empreendimentos turísticos;
 
-IV - o incentivo à organização produtiva das comunidades locais relacionada ao turis- mo, ao artesanato e à geração de novas fontes de emprego e renda.
+IV - o incentivo à organização produtiva das comunidades locais relacionada ao turismo, ao artesanato e à geração de novas fontes de emprego e renda.
 
 **Art. 3º** Fica o Poder Público autorizado a firmar parcerias com universidades, com entidades do terceiro setor e com a iniciativa privada a fim de apoiar atividades da Rota Turística das Águas, na forma da lei.
 

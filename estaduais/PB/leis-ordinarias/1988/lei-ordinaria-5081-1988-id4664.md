@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 19 de de 19 88
 
-LEI N.° 5.081 setembro Autoriza o Poder Executivo a consti tuir uma empresa de transportes coleti- vos urbanos, e dá outras providências.
+LEI N.° 5.081 setembro Autoriza o Poder Executivo a consti tuir uma empresa de transportes coletivos urbanos, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Poder Executivo autorizado a constituir u ma sociedade por ações, a se denominar SERVIÇO ESTADUAL DE TRANSPORTES URBA NOS S/A - SETUSA, com personalidade jurídica de direito privado, patrimônio próprio, autonomia administrativa e financeira, vinculada à Secretaria dos Transportes e Obras.
 
-Parágrafo Único - A Companhia terá por finalidade a explo- ração de linhas de transporte coletivo urbano.
+Parágrafo Único - A Companhia terá por finalidade a exploração de linhas de transporte coletivo urbano.
 
 **Art. 2º** - A Companhia terá sede e foro na cidade de João Pessoa e atuação em todos os municípios do Estado.
 
@@ -33,7 +33,7 @@ Parágrafo Único - A Companhia terá por finalidade a explo- ração de linhas 
 
 **§ 20** - As ações representativas do capital social da empre sa deverão pertencer majoritariamente ao Estado.
 
-**§ 38** - É defeso ao Estado vender ou transferir sem autori- zação expressa da Assembléia Legislativa as ações que subscrever do capital da empresa.
+**§ 38** - É defeso ao Estado vender ou transferir sem autorização expressa da Assembléia Legislativa as ações que subscrever do capital da empresa.
 
 FEICADO NO D. OFICIAL DESTA DATA Em 0221 09 / 1988 GABINETE ‹ IVIL DO GOVERNADOR
 
@@ -41,7 +41,7 @@ GOVERNO DO ESTADO DA PARAÍBA
 
 **§ 49** - Nos atos constitutivos e nas assembleias gerais da empresa, o Estado será representado pelo Secretário dos Transportes e Obras.
 
-**Art. 4º** - O Estatuto Social da empresa será a- provado por decreto do Poder Executivo e obedecerá às normas da
+**Art. 4º** - O Estatuto Social da empresa será aprovado por decreto do Poder Executivo e obedecerá às normas da
 
 Lei das Sociedades Anônimas.
 
@@ -55,7 +55,7 @@ II - elaborar o Estatuto Social da empresa;
 
 III - subscrever as ações correspondentes a aumen tos do capital social da empresa;
 
-IV - transferir recursos financeiros e bens mó- veis e imóveis de propriedade do Estado destina dos à integralização do capital inicial da em - presa.
+IV - transferir recursos financeiros e bens móveis e imóveis de propriedade do Estado destina dos à integralização do capital inicial da em - presa.
 
 **Art. 7º** - Extinta a empresa, o seu acervo será transferido para o patrimônio do Estado e dos Acionistas, propor cionalmente à respectiva participação.
 

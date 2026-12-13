@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 0307/2012 Norm
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/40168"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Emenda%2036.pdf"
 sha256_fonte: "8494c01b06586cc564055c4d208a0a8055cb908ab301dfa67b04eed2edde4dde"
-sha256_texto: "0d8930ab63d1ffea21b147e14255caade1fed330b2b9f9205ba7fad4fc374060"
+sha256_texto: "ef241ea507a55fae91fd7ef189c9c7bf51aaae598cbed082d0c5629156498a8e"
 baixado_em: "2026-10-28"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-28"
 
 EMENDA À LEI ORGÂNICA Nº 36, DE 12 DE AGOSTO DE 2015.
 
-Inclui inc. XXII no caput e §§ 1º a 6º no art. 94 e § 6º no art. 116 da Lei Orgânica do Município de Porto Alegre, incluindo o Programa de Metas (Prometa) no rol de competências privativas do prefeito e determinando que as leis orçamentá- rias incorporem as prioridades, os indicadores de desempenho e as metas quantitativas e qualitati- vas desse Programa.
+Inclui inc. XXII no caput e §§ 1º a 6º no art. 94 e § 6º no art. 116 da Lei Orgânica do Município de Porto Alegre, incluindo o Programa de Metas (Prometa) no rol de competências privativas do prefeito e determinando que as leis orçamentárias incorporem as prioridades, os indicadores de desempenho e as metas quantitativas e qualitativas desse Programa.
 
 A MESA DIRETORA DA CÂMARA MUNICIPAL DE PORTO ALEGRE, no uso das atribuições que lhe confere o § 2º do art. 73 da Lei Orgânica do Município de Porto Alegre (LOMPA) e o art. 131 do Regimento da Câmara Municipal de Porto Alegre, promulga a seguinte Emenda à Lei Orgânica:
 

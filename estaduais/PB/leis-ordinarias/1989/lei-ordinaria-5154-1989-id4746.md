@@ -25,9 +25,9 @@ Artigo 12 - Está o Poder Execut ivo autori zado a criar a Compan hia de Investi
 
 Artigo 2º - A CINPAR terá sede e foro na cidade de João Pessoa , Capita l do Estado da Paraíb a, e ficará vincula da à Secret aria da Indúst ria, Comérc io e Turis mo.
 
-Artigo 3º - A compan hia terá por princip al objetiv o apoiar as Zonas de Process amento de Exporta ção (ZPE's) que forem instala das na Paraíb a, como agente ge~ tor, cabend o-lhe, ainda, atuar como instrum ento de indu- ção, apoio e promoç ão de investi mentos no Estado median te a execuçã o de ativida des de incorpo ração admini stração de bens, partici pação societ ária em empres as, planeja mento e implan tação de projeto s estrutu radore s e outras· ações cor- relatas .
+Artigo 3º - A compan hia terá por princip al objetiv o apoiar as Zonas de Process amento de Exporta ção (ZPE's) que forem instala das na Paraíb a, como agente ge~ tor, cabend o-lhe, ainda, atuar como instrum ento de indução, apoio e promoç ão de investi mentos no Estado median te a execuçã o de ativida des de incorpo ração admini stração de bens, partici pação societ ária em empres as, planeja mento e implan tação de projeto s estrutu radore s e outras· ações correlatas .
 
-Parágr afo Único - Inicial mente, a Compa- nhia desenv olverá, priorit ariame nte, ativida des voltad as para a implan tação da Zona de Process amento de Export ação de João Pessoa, ZPE-JP ,
+Parágr afo Único - Inicial mente, a Companhia desenv olverá, priorit ariame nte, ativida des voltad as para a implan tação da Zona de Process amento de Export ação de João Pessoa, ZPE-JP ,
 
 ICIAL ' ICBLICADO N O D. OF DE ST ."'- D.'\ TA Em\_ Q4 I . \_9\_\_7\_\_/ \_11 19
 

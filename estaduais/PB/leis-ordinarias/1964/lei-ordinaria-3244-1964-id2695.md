@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.24: , de 25 de de 1964 dezembro Institui escala espe- cial de simboles e valeres men sais para os carges integran - tes de Quadre Especial da Casa Civil de Governador e da outras providencias
+LEI N.° 3.24: , de 25 de de 1964 dezembro Institui escala especial de simboles e valeres men sais para os carges integran - tes de Quadre Especial da Casa Civil de Governador e da outras providencias
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** - O Quadro Especial da Casa Civil de Gever- nador fica constituído des cargos discriminados, segundo os respec- tives Serviços e Grupes Ocupacionais, na forma de Anexe II, e vincy lados, aos símbolos e valores mensais estabelecidos no Anexo I.
 
-**Parágrafo único** - Para es efeites dèste artigo, es- tabelecem-se os seguintes conceitos:
+**Parágrafo único** - Para es efeites dèste artigo, estabelecem-se os seguintes conceitos:
 
-I - Grupe Ocupacional é o conjunto de cargos que di zem respeito a atividades profissionais correlatas ou afins, quanto à natureza dos respectivos trabalhos ou ao ramo de conhecimentos a- plicados no seu desempenhe.
+I - Grupe Ocupacional é o conjunto de cargos que di zem respeito a atividades profissionais correlatas ou afins, quanto à natureza dos respectivos trabalhos ou ao ramo de conhecimentos aplicados no seu desempenhe.
 
 II - Serviço é a justaposição de grupos ocupacionais tendo em vista a identidade, a similaridade ou a conexidade das reg pectivas atividades profissionais.
 
@@ -39,7 +39,7 @@ NO D. ORGIAL DESTA DATA / 1364 Em 25; 12 Rep em 10 1:65
 
 Art. 4e - Para atender a encargos de Chefia Auxi - liar, de assessoramento, de secretariade e outros decorrentes das exigências e peculiaridades do serviço, não previstos, explicita - mente, em Lei ou Regulamento, a Chefia da Casa Civil do Governador poderá atribuir, mediante ato expresso, gratificação especial, prè viamente arbitrada pelo Chefe do Executivo, a quem, servidor públi co ou não, fôr designado para o respectivo desempenho.
 
-**Parágrafo único** - A gratificação a que alude êste artigo não constitui emprego, mas uma forma especial de retribui - ção financeira pela execução de determinadas tarefas, inclusive as de natureza técnico-especializada, podendo a despesa respectiva o- correr à conta da dotação "Gratificações Diversas de Pessoal", cong tante do Orçamento da C.C.G.
+**Parágrafo único** - A gratificação a que alude êste artigo não constitui emprego, mas uma forma especial de retribui - ção financeira pela execução de determinadas tarefas, inclusive as de natureza técnico-especializada, podendo a despesa respectiva ocorrer à conta da dotação "Gratificações Diversas de Pessoal", cong tante do Orçamento da C.C.G.
 
 **Art. 5º** - As gratificações de representação do pes soal da Casa Civil e Militar do Governador, passam a ser fixadas da seguinte maneira:
 
@@ -49,7 +49,7 @@ b) De (1 100.000,00 para o Sub-Chefe da Casa C1v11 e o Sub-Chefe da Casa Militar
 
 c) De ( 70.000,00 para e Diretor Geral de Expedien te e e Ajudante de Órdem;
 
-d) De $ 60.000,00 para • Chefe do Serviço de Rela- ções Públicas, o Chefe do Serviço de Imprensa e o Coordenador dos Serviços de Convênio com
+d) De $ 60.000,00 para • Chefe do Serviço de Relações Públicas, o Chefe do Serviço de Imprensa e o Coordenador dos Serviços de Convênio com
 
 - 3 - "UNIÃO";
 
@@ -57,9 +57,9 @@ e) De (1 40.000,00 para o Secretário Particular do Governador;
 
 f) De R$ 35.000,00 para • Oficial de Gabinete;
 
-g) De ( 30.000,00 para os funcienários classifica- dos nos Serviços "Administrativos', "Documenta- ção e Cultura" e nos Grupos Ocupacionais "Esta- tist1 ', "Mordomia", "Fotografia", "Gravaçãode Som' e "'Transportes Aeroviários";
+g) De ( 30.000,00 para os funcienários classificados nos Serviços "Administrativos', "Documentação e Cultura" e nos Grupos Ocupacionais "Esta- tist1 ', "Mordomia", "Fotografia", "Gravaçãode Som' e "'Transportes Aeroviários";
 
-h) De a 20.000,00 para os funcionários classifica- dos no Serviço "Artífice" e no Grupo Ocupacio - nal "Transportes Rodoviários"; 1) De ( 15.000,00 para os funcionários classifica- dos nos Grupos Ocupacionais "Conservação e Lim- peza" e Serviço de Portaria.
+h) De a 20.000,00 para os funcionários classificados no Serviço "Artífice" e no Grupo Ocupacio - nal "Transportes Rodoviários"; 1) De ( 15.000,00 para os funcionários classificados nos Grupos Ocupacionais "Conservação e Limpeza" e Serviço de Portaria.
 
 **Art. 60** - Fica equiparado, para efeito de vencimen tos e vantagens, ao cargo de Chefe do Serviço de Imprensa • cargo de Fotógrafo Chefe.
 
@@ -125,7 +125,7 @@ CC - 12 15 Datilógrafo (2)
 
 CC - 8 1.5 - Serviços em Convenio 1 Coordenador dos Serviços en Con on Lito
 
-CC - 14 1.6 - Técnica de Administração 1 Assistente Técnico de Adminis- tração (3)
+CC - 14 1.6 - Técnica de Administração 1 Assistente Técnico de Administração (3)
 
 CC - 14
 
@@ -207,4 +207,4 @@ art. 2º, da Jei 3.218, de 24 de novembro decorrencia da observação anterior. 
 
 a pesembles
 
-ANEXO III ESCALA DAS FUNÇÕES GRATIFICADAS DA C. C. G. SÍMBOLOS VALORES MENSAIS 10.000,00 FG - 1 20.000,00 FG - 2 30.000,00 FG - 3 FG - 4 50.000,00 Observação: O enquadramento das Funções Gratificadas, na es- cala acima estabelecida, far-se-á, dentro do prazo de trinta (30) dias, por Decreto do Poder Executivo, adotando-se como critérios fundamentais: a posição - dos respectivos níveis hierarquicos, a analogia das 'unções, a importancia, vulto e complexidade das res pectivas atribuições e, ainda, o grau de responsabi- lidade de cada una.
+ANEXO III ESCALA DAS FUNÇÕES GRATIFICADAS DA C. C. G. SÍMBOLOS VALORES MENSAIS 10.000,00 FG - 1 20.000,00 FG - 2 30.000,00 FG - 3 FG - 4 50.000,00 Observação: O enquadramento das Funções Gratificadas, na escala acima estabelecida, far-se-á, dentro do prazo de trinta (30) dias, por Decreto do Poder Executivo, adotando-se como critérios fundamentais: a posição - dos respectivos níveis hierarquicos, a analogia das 'unções, a importancia, vulto e complexidade das res pectivas atribuições e, ainda, o grau de responsabilidade de cada una.

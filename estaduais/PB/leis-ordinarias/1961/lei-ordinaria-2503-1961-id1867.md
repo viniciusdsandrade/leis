@@ -19,10 +19,10 @@ baixado_em: 2026-10-13
 
 LEI N.° 2.503, DE 21 de Outubro DE 1961 Reconhece de utilidade publica • Artesanato de Pux: nana, concede, subvenção e de outras providencias,
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica reconhecido de ut111dade publi os o Artesanato Pe. João Coutinho", da VIla de Putinana, nêste Estedo, ao qual dá uma subvenção anual de trinta e seis mail ory reiros ($ 36.000,00).
 
-**Art. 20** - Pica o Poder Executivo autorizado a abrir o orédito especial necessário para fazer face, no corren- te exercicio, ao pagamento da subvenção concedida no artigo an- terior.
+**Art. 20** - Pica o Poder Executivo autorizado a abrir o orédito especial necessário para fazer face, no corrente exercicio, ao pagamento da subvenção concedida no artigo anterior.
 
 Art. 3e - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em Joño Pessoa, 24 de Outubro de 1961. avelaanti 2ª SECRETÁRIO

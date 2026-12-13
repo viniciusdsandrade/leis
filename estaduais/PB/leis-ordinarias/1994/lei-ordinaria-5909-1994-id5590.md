@@ -27,21 +27,21 @@ Parágrafo Único - Os limites do Município de Santarém sao os seguintes:
 
 I Ao Norte :com o Distrito de Poço Dantas; começando - na Serra do Cabeço, segue pelas cumeadas desta serra e da Serra da Miranda até o cruzamento c om o Rio do Peixe com rodovia Poço Dantas/Fazenda Nova; daJ vai por uma linha reta a ponta sul da Serra da Ovelha, nas coordenadas 9289,5 KMN e 557,6 KME.
 
-11 - A Leste e Sul:com o MunicJpio de Uiraúna : começa~ na ponta sul da Serra da Ovelha nas coordenadas 9289,5 KMN e 557,6 KME , por uma linha reta vai ao Pico do Serrote de Montanha, ainda em linha reta vai a foz do Riacho Caititu no Riacho do pé da Serra, a mont a n te pelo Riacho Caititu até sua nascente, dai por uma linha reta vai até ao pico da Serra zé 8atista segue pela cumeada desta serra até sua ponta sudoeste, nas coordenadas 9280,1 KMN e 559,6 KME, e por uma .linha re ta vai a nascente do Riacho da Cruz, dai à jusante por este riacho até sua foz no Riacho do Pei- xe.
+11 - A Leste e Sul:com o MunicJpio de Uiraúna : começa~ na ponta sul da Serra da Ovelha nas coordenadas 9289,5 KMN e 557,6 KME , por uma linha reta vai ao Pico do Serrote de Montanha, ainda em linha reta vai a foz do Riacho Caititu no Riacho do pé da Serra, a mont a n te pelo Riacho Caititu até sua nascente, dai por uma linha reta vai até ao pico da Serra zé 8atista segue pela cumeada desta serra até sua ponta sudoeste, nas coordenadas 9280,1 KMN e 559,6 KME, e por uma .linha re ta vai a nascente do Riacho da Cruz, dai à jusante por este riacho até sua foz no Riacho do Peixe.
 
 p
 
-lI! - A Oeste : com O Municipio de S~o Jo~o do Rio do Pei xe; começando na foz do Riacho da Cruz do Rio do Peixe, dai segue por uma linha reta ao Centro da Lagoa do Bartolomeu; ainda a Oeste com o Munic1pio de Triunfo; começando no centro da Lagoa do Barto- lomeu, daí por uma linha reta até o pico da Serra do Cabeço.
+lI! - A Oeste : com O Municipio de S~o Jo~o do Rio do Pei xe; começando na foz do Riacho da Cruz do Rio do Peixe, dai segue por uma linha reta ao Centro da Lagoa do Bartolomeu; ainda a Oeste com o Munic1pio de Triunfo; começando no centro da Lagoa do Bartolomeu, daí por uma linha reta até o pico da Serra do Cabeço.
 
 **Art. 2** Q - O Município de Santarém fica integrado a Comarca de Ui. raúna.
 
-Art. 3' - A instalação do Municipio dar-se-á Verea- em l ' de Janeiro, com a posse do Prefei to, Vice-Prefei to e dores, eleitos em pleito direto e simultâneo com os demais muni- cipios do PaIs.
+Art. 3' - A instalação do Municipio dar-se-á Verea- em l ' de Janeiro, com a posse do Prefei to, Vice-Prefei to e dores, eleitos em pleito direto e simultâneo com os demais municipios do PaIs.
 
 Art. 4' - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 52** Revogam-se as Disposições em contrá- rio.
+**Art. 52** Revogam-se as Disposições em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, em 29 de abril de 1994; 106 2 da Proclamação da Repúbli- ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, em 29 de abril de 1994; 106 2 da Proclamação da República.
 
 . ' :\ ; ~ . '.
 

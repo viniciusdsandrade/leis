@@ -21,7 +21,7 @@ LEI N. 523 de 8 de fevereiro de 1951. Abre credito para os fins que especifica.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica aberto à Secretaria de Edu- cação e Saúde o crédito de 0$ 200.000,00 (duzentos mil cruze1 ros) destinado a ocorrer, no exercício de 1951, ao pagamento do auxílio concedido ao Seminario Diocesano de Cajazeiras, pe la Lei nº 491, de 20 de Dezembro de 1949.
+**Art. 18** - Fica aberto à Secretaria de Educação e Saúde o crédito de 0$ 200.000,00 (duzentos mil cruze1 ros) destinado a ocorrer, no exercício de 1951, ao pagamento do auxílio concedido ao Seminario Diocesano de Cajazeiras, pe la Lei nº 491, de 20 de Dezembro de 1949.
 
 **Art. 29** - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 630 da Proclamação da República.
 

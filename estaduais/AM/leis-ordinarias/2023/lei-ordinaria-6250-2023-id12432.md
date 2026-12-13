@@ -81,7 +81,7 @@ IV – nos casos dos débitos não ajuizados, no direito da Superintendência Es
 
 **Art. 14.** O Plano de Regularização de Titularidade de Imóveis, ora denominado Programa de Recuperação de Titularidade dos Imóveis – PRTI, pertencentes ou incorporados à carteira imobiliária da Superintendência Estadual de Habitação, objetiva possibilitar a transferência a terceiros dos direitos e obrigações decorrentes do contrato de financiamento que, até a data desta Lei, tenha sido celebrado entre o mutuário e o adquirente, sem a interveniência da SUHAB.
 
-**Art. 15.** A mudança de titularidade do contrato de financiamento ocorrerá por sub- rogação pessoal, nos casos em que não houver prestação em atraso.
+**Art. 15.** A mudança de titularidade do contrato de financiamento ocorrerá por sub-rogação pessoal, nos casos em que não houver prestação em atraso.
 
 **§ 1º** A sub-rogação implica na transferência da titularidade do contrato de financiamento para um novo mutuário, na forma prevista na Lei Federal nº 8.004, de 14 de março de 1990.
 

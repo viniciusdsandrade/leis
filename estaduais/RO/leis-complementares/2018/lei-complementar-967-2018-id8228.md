@@ -947,7 +947,7 @@ IV - registrar os candidatos do partido ou bloco parlamentar para concorrer aos 
 
 V - encaminhar a votação de qualquer proposição sujeita à deliberação do plenário, para orientar sua bancada, por tempo não superior a um minuto;
 
-VI - indicar à Mesa os membros da bancada para compor as Comissões, e, a qualquer tempo, substituí- los; e
+VI - indicar à Mesa os membros da bancada para compor as Comissões, e, a qualquer tempo, substituí-los; e
 
 VII - usar da palavra por tempo não superior a cinco minutos, improrrogáveis, para fazer comunicações inadiáveis e urgentes. IX. CORREGEDORIA PARLAMENTAR A Corregedoria Parlamentar é responsável pela manutenção do decoro e disciplina parlamentar, a qual compete:
 
@@ -1071,7 +1071,7 @@ VI - publicar trimestralmente, no site oficial da ALE, os preços registrados, a
 
 VII - indicar os fornecedores, sempre que solicitado, obedecendo à ordem de classificação;
 
-VIII - receber, instruir e encaminhar à autoridade competente as solicitações de equilíbrio econômico- financeiro, reajuste e repactuação das atas de registro de preços de serviços e fornecimento de bens e materiais;
+VIII - receber, instruir e encaminhar à autoridade competente as solicitações de equilíbrio econômico-financeiro, reajuste e repactuação das atas de registro de preços de serviços e fornecimento de bens e materiais;
 
 IX - controlar os prazos de vigência das atas, notificando os setores requisitantes para instrução de novo processo licitatório, e propondo melhorias, com antecedência de 04 (quatro) meses do seu termo final;
 

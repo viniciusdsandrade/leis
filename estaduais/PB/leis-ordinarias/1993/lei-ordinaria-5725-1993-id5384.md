@@ -17,11 +17,11 @@ lt GOVERNO DA P ARA1BA
 
 LEI N. 0 s. 725 , de 22 de abril de 19 93
 
-Reconhe ce de Utilidad e Pública a Fun- dação de Caridade Irmã Dulce, com sede e foro nesta Capital e dá outras pro- vidênci as.
+Reconhe ce de Utilidad e Pública a Fundação de Caridade Irmã Dulce, com sede e foro nesta Capital e dá outras providênci as.
 
 O GOVERN ADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei;
 
-Art. lQ - Fica reconhe cida de utilidad e pública a Fundação de Caridade Maria Rita de Souza Brito Lopes - 11 Irmã Dul- ce 11 com sede e foro nesta Capital .
+Art. lQ - Fica reconhe cida de utilidad e pública a Fundação de Caridade Maria Rita de Souza Brito Lopes - 11 Irmã Dulce 11 com sede e foro nesta Capital .
 
 Art. 2Q - Esta Lei entra em vigor na data de sua p~ blicação .
 

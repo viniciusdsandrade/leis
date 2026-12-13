@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141259
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141259/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141259"
-sha256_texto: "4a0ebadaa6da81020be03ad95b99f452d6517c3ae8cd20166fad96792ca2e30c"
+sha256_texto: "028df31a8614459e6443999b3579bbc323dd312c60ea920cdae75c95cb122201"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98354, de 16 de outubro de 2024
@@ -56,7 +56,7 @@ Silva, L. A. et al., in: Perpectivas e aplicações de agentes surfactantes, Ana
 
 Arora, P. et al., in: Synthesis, Properties and Applications of anionic phosphate ester surfactants: a review, Tenside Surf. Det. 55 (2018), disponível em (PDF) Synthesis, Properties and Applications of Anionic Phosphate Ester Surfactants: A Review (researchgate.net), acessado em 07/10/2024.
 
-estabilidade em uma ampla gama de pH, boa solubilidade e propriedades de inibição de corrosão. Os ésteres de fosfato são altamente adequados para uso como emulsificantes, agentes umectantes, agentes antiestáticos, inibidores de corrosão, lubrificantes, retardantes de fogo, fluidos hidráulicos, tintas e revestimentos, plastificantes e hidrótropos em formulações de limpeza. (...) Os ésteres de fosfato são surfactantes aniônicos produzidos por fosfatação de álcoois alifáticos ou aromáticos (etoxilados). A reação de álcoois com agentes fosfatizantes está representada na Fig. 1. As propriedades dos ésteres de fosfato podem ser alteradas pelo tipo de álcool utilizado como matéria- prima e pelo grau de etoxilação do álcool.” (tradução livre)
+estabilidade em uma ampla gama de pH, boa solubilidade e propriedades de inibição de corrosão. Os ésteres de fosfato são altamente adequados para uso como emulsificantes, agentes umectantes, agentes antiestáticos, inibidores de corrosão, lubrificantes, retardantes de fogo, fluidos hidráulicos, tintas e revestimentos, plastificantes e hidrótropos em formulações de limpeza. (...) Os ésteres de fosfato são surfactantes aniônicos produzidos por fosfatação de álcoois alifáticos ou aromáticos (etoxilados). A reação de álcoois com agentes fosfatizantes está representada na Fig. 1. As propriedades dos ésteres de fosfato podem ser alteradas pelo tipo de álcool utilizado como matéria-prima e pelo grau de etoxilação do álcool.” (tradução livre)
 
 7. A posição 34.02 da Nomenclatura abrange “Agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluindo as preparações auxiliares
 

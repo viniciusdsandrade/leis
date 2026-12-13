@@ -23,7 +23,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Fica estabelecido que em todos os estabelecimentos comerciais que prestam serviço de acesso a internet, no âmbito do Estado da Paraíba, deverão ter fixado cartazes e mantidos avisos informando a nova redação dos arts. 240 e 241 da Lei Federal nº. 8.069/1990, qq~ aprimora o combate à produção, venda e distribuição !de pornografia infantil, bem como criminaliza a aquisição e a posse de tal material e outras condutas relacionadas à pedofilia na Internet. ·
 
-**Parágrafo único** - Para efeitos desta Lei,:compreendem- se como estabelecimentos comerciais que prestam serviços de acesso à · Internet, as "lan houses", os cyber "cafés" e similares.
+**Parágrafo único** - Para efeitos desta Lei,:compreendem-se como estabelecimentos comerciais que prestam serviços de acesso à · Internet, as "lan houses", os cyber "cafés" e similares.
 
 CfirtHkc.l, para os devidos fins, qm:.: f..:sta
 

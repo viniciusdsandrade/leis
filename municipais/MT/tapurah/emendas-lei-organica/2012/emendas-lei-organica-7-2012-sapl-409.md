@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tapurah.mt.leg.br/norma/409"
 fonte_texto: "https://sapl.tapurah.mt.leg.br/media/sapl/public/normajuridica/2012/409/emenda_lei_organica_municipal_07.pdf"
 sha256_fonte: "2dfd165b8c4a925515fe038a52eae735996314d43c1cd226694f0f5038419499"
-sha256_texto: "672b370a01159bfc309593a36d736279cbbd796167cae263f64d5bfa8ff5402f"
+sha256_texto: "7e1f2d0123a640ce50d0326592fbd79eb6425739b9dd4294f883cca9909529f0"
 baixado_em: "2026-10-15"
 ---
 
@@ -21,7 +21,7 @@ CÂMARA MUNICIPAL DE TAPURAH ESTADO DE MATO GROSSO Avenida Paraná, 1.725 – CE
 
 EMENDA A LEI ORGÂNICA N.º007 DATA: 27 DE MARÇO DE 2.012 SÚMULA: ALTERA A LEI ORGÂNICA DO MUNICÍPIO DE TAPURAH E DÁ OUTRAS PROVIDÊNCIAS.
 
-O Senhor Anilson Antônio Martins, Presidente da Câma- ra Municipal de Tapurah, Estado de Mato Grosso, no uso de suas atribuições legais e de con- formidade com a Lei, faz saber que a Câmara aprovou e ele promulga a seguinte Emenda a
+O Senhor Anilson Antônio Martins, Presidente da Câmara Municipal de Tapurah, Estado de Mato Grosso, no uso de suas atribuições legais e de conformidade com a Lei, faz saber que a Câmara aprovou e ele promulga a seguinte Emenda a
 
 Lei Orgânica:
 
@@ -33,7 +33,7 @@ Lei Orgânica:
 
 I. em virtude de sentença judicial transitado em julgado; II. mediante processo administrativo em que lhe seja assegurada ampla defesa; III. mediante procedimento de avaliação periódica de desempenho, assegurada ampla defesa.
 
-**§ 2º.** Invalidada por sentença judicial a exoneração do servidor estável, será ele reinte- grado e o eventual ocupante da vaga reconduzido ao cargo de origem, sem direito à indeniza- ção, aproveitado em outro cargo ou colocado em disponibilidade com remuneração proporci- onal ao tempo de serviço”.
+**§ 2º.** Invalidada por sentença judicial a exoneração do servidor estável, será ele reintegrado e o eventual ocupante da vaga reconduzido ao cargo de origem, sem direito à indenização, aproveitado em outro cargo ou colocado em disponibilidade com remuneração proporcional ao tempo de serviço”.
 
 **Art. 2º.** Esta Lei entra em vigor na data da sua publicação.
 

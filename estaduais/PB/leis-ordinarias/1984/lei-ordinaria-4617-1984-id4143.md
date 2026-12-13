@@ -35,4 +35,4 @@ II- no Quadro de Funções de Assessoramento de Gabinete: 39 (trinta e nove) fun
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 051 jilho / 1984 Zuleide.
 
-ESTADO DA PARAIBA GABINETE DO GOVERNADOR PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de julho de 1984; 969 da Proclamação da Re- pública. WILSON LEIZE BRAGA GOVERNADOR Adailton Coelho Costa Secretário da Administração
+ESTADO DA PARAIBA GABINETE DO GOVERNADOR PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 04 de julho de 1984; 969 da Proclamação da República. WILSON LEIZE BRAGA GOVERNADOR Adailton Coelho Costa Secretário da Administração

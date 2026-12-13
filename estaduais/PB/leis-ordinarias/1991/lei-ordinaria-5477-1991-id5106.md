@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.477 , de 07 de outubro de 19 91
 
-Reconhece de Utilidade Pública a As- sociação Comunitária Padre Anacleto do Distrito de Fazenda Nova, no Muni- cípio de Uiraúna.
+Reconhece de Utilidade Pública a Associação Comunitária Padre Anacleto do Distrito de Fazenda Nova, no Município de Uiraúna.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanctono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de Utilidade Pública a As- sociação Comunitária Padre Anacleto do Distrito de Fazenda Nova, no Município de Uiraúna, neste Estado.
+**Art. 19** - Fica reconhecida de Utilidade Pública a Associação Comunitária Padre Anacleto do Distrito de Fazenda Nova, no Município de Uiraúna, neste Estado.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa,07 de outubro de 1991; 1039 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,07 de outubro de 1991; 1039 da Proclamação da República.
 
 rnaldo Rocha Leitão Secretário da Cidadania e Justiça
 

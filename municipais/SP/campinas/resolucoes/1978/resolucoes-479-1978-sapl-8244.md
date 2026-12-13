@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: ADAUTO RIBEIRO
 fonte: "https://sapl.campinas.sp.leg.br/norma/8244"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1978/8244/8244_texto_integral.pdf"
 sha256_fonte: "98ded3cbb9573b3b252f094256226a0334ff62efdfb2cf539a62188fcc8d8b3d"
-sha256_texto: "8161127de9685a83a735b380936df46f27882feb543d606fe051d60a6aea3caa"
+sha256_texto: "4f8d803dc5e796a6ec314eee0fda2fcc5dc6acb8f0e7057053ed58a0c7385248"
 baixado_em: "2026-10-30"
 ---
 
@@ -363,7 +363,7 @@ XI - nomear, exonerar, promover, comissionar, demitir, remover, transferir, conc
 
 **§ 2º.** - Ao Presidente da Câmara, caberá nomear ou demitir, por sua livre iniciativa, os elementos que irão ocupar cargos em Comissão, integrantes de seu Gabinete.
 
-SEÇÃO II DO PRESIDENTE Artigo 31. - O Presidente é o representante legal da Câmara e nas suas relações externas, cabendo-lhe as funções administrativas e diretivas de todas as atividades internas, competindo- lhe privativamente, além das atribuições previstas pela Lei Orgânica dos Municípios, as seguintes:
+SEÇÃO II DO PRESIDENTE Artigo 31. - O Presidente é o representante legal da Câmara e nas suas relações externas, cabendo-lhe as funções administrativas e diretivas de todas as atividades internas, competindo-lhe privativamente, além das atribuições previstas pela Lei Orgânica dos Municípios, as seguintes:
 
 I - velar pelo respeito às prerrogativas e honorabilidade da Câmara Municipal e dos Vereadores;
 
@@ -465,7 +465,7 @@ CAPÍTULO III DA ELEIÇÃO Artigo 37. - A Mesa da Câmara Municipal será eleita
 
 **§ 4º.** - É proibida a reeleição de qualquer dos membros da Mesa para o mesmo cargo. Artigo 38. - Na hipótese de não se realizar a seção ou a eleição, por falta de número legal, quando do início da legislatura, o Vereador mais votado dentre os presentes permanecerá na Presidência e convocará seções diárias, até que seja eleita a Mesa. § único - Na eleição da Mesa, para o segundo biênio da legislatura, ocorrendo a hipótese a que se refere este artigo, caberá ao Presidente ou seu substituto legal, cujos mandatos se findam, a convocação de seções diárias. Artigo 39. - Na hipótese de ocorrer empate, será considerado eleito, o Vereador mais idoso, desde que apenas dois tenham disputado. § único - Caso haja mais de dois disputantes, será realizado o segundo escrutínio com a participação de apenas dos que obtiveram o mesmo número de votos em primeiro escrutínio, prevalecendo o empate, aplicar-se-á o disposto no presente artigo.
 
-CAPÍTULO IV DA RENÚNCIA E DA DESTITUIÇÃO DA MESA Artigo 40. - A renúncia do Vereador ao cargo que ocupa na Mesa, ou dos Vice-Presidentes, dar- se-á por ofício a ela dirigido e se efetivará, independentemente de deliberação do Plenário, a partir do momento em que for lido em seção.
+CAPÍTULO IV DA RENÚNCIA E DA DESTITUIÇÃO DA MESA Artigo 40. - A renúncia do Vereador ao cargo que ocupa na Mesa, ou dos Vice-Presidentes, dar-se-á por ofício a ela dirigido e se efetivará, independentemente de deliberação do Plenário, a partir do momento em que for lido em seção.
 
 § único - Em caso de renúncia total da Mesa e dos Vice-Presidentes, o ofício respectivo será levado ao conhecimento do Plenário pelo Vereador mais idoso dentre os presentes, exercendo o mesmo as funções de Presidente.
 
@@ -611,7 +611,7 @@ SEÇÃO III ESPECIAIS DE INQUÉRITO Artigo 62. - As Comissões Especiais de Inqu
 
 I - apurar infrações político-administrativas do Prefeito e dos Vereadores, no desempenho de suas funções, e nos termos fixados na legislação federal pertinente;
 
-II - destituição dos membros da Mesa nos termos deste Regimento; § único - Para os efeitos de extinção e cassação de mandatos de Vereadores e Prefeito, aplicar- se-á o disposto na legislação federal.
+II - destituição dos membros da Mesa nos termos deste Regimento; § único - Para os efeitos de extinção e cassação de mandatos de Vereadores e Prefeito, aplicar-se-á o disposto na legislação federal.
 
 CAPÍTULO III DA DIREÇÃO Artigo 65. - As Comissões Permanentes, logo que constituídas, reunir-se-ão para eleger os respectivos Presidentes e Vice-Presidentes, sob a presidência do mais idoso de seus membros. Artigo 66. - Compete aos Presidentes das Confissões:
 
@@ -943,7 +943,7 @@ SEÇÃO III DA EXPLICAÇÃO PESSOAL Artigo 135. - Não havendo mais matéria suj
 
 **§ 1º.** - A Explicação Pessoal é destinada a manifestação de Vereadores sobre atitudes pessoais assumidas durante a seção, sendo permitido apartes;
 
-**§ 2º.** - Quando o Vereador for criticado por outro durante a Explicação Pessoal, poderá inscrever- se independente das normas previstas no presente artigo.
+**§ 2º.** - Quando o Vereador for criticado por outro durante a Explicação Pessoal, poderá inscrever-se independente das normas previstas no presente artigo.
 
 **§ 3º.** - A seção não poderá ser prorrogada para uso da palavra em Explicação Pessoal.
 
@@ -983,7 +983,7 @@ CAPÍTULO VI DAS ATAS Artigo 143. - De cada seção da Câmara, lavrar-se-á ata
 
 **§ 2º.** - A transcrição de declaração de voto, feita por escrito e em termos concisos e regimentais, deverá ser requerida ao Presidente.
 
-**§ 3º.** - Cada Vereador poderá falar uma vez sobre a ata para pedir a sua retificação ou impugná- la.
+**§ 3º.** - Cada Vereador poderá falar uma vez sobre a ata para pedir a sua retificação ou impugná-la.
 
 **§ 4º.** - Feita a impugnação ou solicitada a retificação da ata, o Plenário deliberará a respeito. Aceita a impugnação será lavrada nova ata e se aprovada a retificação, a mesma será incluiria na ata da seção em que ocorrer a sua votação. Artigo 144. - As atas serão encadernadas por seção legislativa e recolhidas ao arquivo da Câmara. Artigo 145. - A ata da última seção de cada legislatura, será redigida e submetida à aprovação com qualquer número, antes de encerrar a seção.
 
@@ -1067,7 +1067,7 @@ VIII - Demais atos que independam da sanção do Prefeito e como tais, definidos
 
 **§ 2º.** - Será de exclusiva competência da Mesa, a apresentação de projetos de decretos legislativos para os itens "IV" e "V" do parágrafo anterior. Os demais poderão ser de iniciativa da Mesa, das Comissões e dos Vereadores.
 
-**Artigo 164.** - Projeto de Resolução é a proposição destinada a regular matéria político- administrativa da Câmara.
+**Artigo 164.** - Projeto de Resolução é a proposição destinada a regular matéria político-administrativa da Câmara.
 
 **§ 1º.** - Constitui matéria de projeto de resolução, entre outras:
 
@@ -1095,7 +1095,7 @@ X - Organização dos serviços administrativos, sem criação de cargos.
 
 **§ 3º.** - Respeitado o disposto no parágrafo anterior, a iniciativa dos projetos de resolução poderá ser da Mesa, das Comissões e dos Vereadores, conforme dispõe o presente Regimento.
 
-**§ 4º.** - Os projetos de resolução e de decreto-legislativo, elaborados pelas Comissões Permanentes, Especiais ou Especiais de Inquérito, em assuntos de sua competência, serão incluídos na Ordem do Dia da seção imediata à sua apresentação, independentemente de pa- recer, salvo requerimento de Vereador, para que seja ouvida outra Comissão, discutido e aprovado em Plenário. Artigo 165. - São requisitos indispensáveis dos projetos:
+**§ 4º.** - Os projetos de resolução e de decreto-legislativo, elaborados pelas Comissões Permanentes, Especiais ou Especiais de Inquérito, em assuntos de sua competência, serão incluídos na Ordem do Dia da seção imediata à sua apresentação, independentemente de parecer, salvo requerimento de Vereador, para que seja ouvida outra Comissão, discutido e aprovado em Plenário. Artigo 165. - São requisitos indispensáveis dos projetos:
 
 I - Ementa de seu objetivo;
 
@@ -1591,7 +1591,7 @@ CAPÍTULO I DA SANÇÃO, DO VETO E DA PROMULGAÇÃO Artigo 262. - O projeto, apr
 
 **§ 1º.** - O membro da Mesa não poderá, sob pena de destituição, recusar-se a assinar o autógrafo;
 
-**§ 2º.** - Os autógrafos de lei, antes de serem remetidos ao Prefeito, serão registrados em livro próprio, assinados pelos membros da Mesa e arquivados na Secretaria da Câmara, procedendo- se da mesma forma com os processos de decretos legislativos e de resoluções. Artigo 263. - Se o Prefeito julgar o processo, no todo ou em parte inconstitucional, ilegal ou contrário ao interesse público, vetando-o total ou parcialmente, dentro de 15 (quinze) dias úteis, contados daquele em que o receber, comunicará, dentro de 48 (quarenta e oito) horas, ao Presidente da Câmara os motivos do veto.
+**§ 2º.** - Os autógrafos de lei, antes de serem remetidos ao Prefeito, serão registrados em livro próprio, assinados pelos membros da Mesa e arquivados na Secretaria da Câmara, procedendo-se da mesma forma com os processos de decretos legislativos e de resoluções. Artigo 263. - Se o Prefeito julgar o processo, no todo ou em parte inconstitucional, ilegal ou contrário ao interesse público, vetando-o total ou parcialmente, dentro de 15 (quinze) dias úteis, contados daquele em que o receber, comunicará, dentro de 48 (quarenta e oito) horas, ao Presidente da Câmara os motivos do veto.
 
 **§ 1º.** - Decorrido o prazo, o silêncio do Prefeito, será considerado como sanção, sendo obrigatória à sua imediata promulgação pelo Presidente da Câmara;
 
@@ -1671,7 +1671,7 @@ c) - abertura de sindicância e processo administrativo, aplicação de penalida
 
 d) - outros casos determinados em lei ou resolução. § único - A numeração de atos da Mesa e da Presidência; bem como das Portarias, obedecerá ao período de legislatura. Artigo 284. - As determinações do Presidente aos servidores da Câmara serão expedidas por meio de instruções, observado o critério do parágrafo único do artigo anterior.
 
-SEÇÃO III DAS ATRIBUIÇÕES DA SECRETARIA Artigo 285. - A Diretoria Geral, mediante autorização expressa do Presidente, fornecerá a qualquer munícipe que tenha legítimo interesse, no prazo de 15 (quinze) dias, certidões de atos, contratos e decisões, sob pena de responsabilidade da autoridade ou servidor que negar ou re- tardar a sua expedição. No mesmo prazo deverá atender às requisições judiciais, se outro não for fixado pelo Juiz. Artigo 286. - A Diretoria Geral terá os livros e fichas necessárias ao seu serviço e especialmente os de:
+SEÇÃO III DAS ATRIBUIÇÕES DA SECRETARIA Artigo 285. - A Diretoria Geral, mediante autorização expressa do Presidente, fornecerá a qualquer munícipe que tenha legítimo interesse, no prazo de 15 (quinze) dias, certidões de atos, contratos e decisões, sob pena de responsabilidade da autoridade ou servidor que negar ou retardar a sua expedição. No mesmo prazo deverá atender às requisições judiciais, se outro não for fixado pelo Juiz. Artigo 286. - A Diretoria Geral terá os livros e fichas necessárias ao seu serviço e especialmente os de:
 
 I - Termo de compromisso e posse do Prefeito, Vice-Prefeito, Vereadores e da Mesa;
 

@@ -21,7 +21,7 @@ Dispõe sobre a obrigatoriedade de divulgação, pelos meios que especifica, de 
 
 Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DE ROjiAIMA aprovou,o Governadordo Estadode Roraima, nostermos do $ 4' do art. 43 da Constituição Estadual,sancionou,e eu, Soldado Sampaio, Presidenteda AssembleiaLegislativa, nos termos do $ 8' do ]nesmoartigo, promulga a seguinte lei:
 
-Art. l ' Torna-se obrigatória a divulgação de mensagem relativa às penas cominadas ao crime de maus- tratos aos animais quando se tratar de cão ou gato, com indicação de como proceder à denúncia.
+Art. l ' Torna-se obrigatória a divulgação de mensagem relativa às penas cominadas ao crime de maus-tratos aos animais quando se tratar de cão ou gato, com indicação de como proceder à denúncia.
 
 Art. 2' E obrigatória a afixação de letreiro, nos termos dispostos nesta lei, nos seguintes estabelecimentos:
 

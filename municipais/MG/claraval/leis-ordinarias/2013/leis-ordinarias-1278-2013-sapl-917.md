@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.claraval.mg.leg.br/norma/917"
 fonte_texto: "https://sapl.claraval.mg.leg.br/ta/249/text"
 sha256_fonte: "628e327411b0fbf0d69e027d38bd60868eac472c5ec5781c60486ce3b9b69676"
-sha256_texto: "58478ca06376dbff63378062279eb74b6bdef2ddac97f9af3db78e8d3f52fd0f"
+sha256_texto: "49a25e434b3bb26c0eab105f85dbcad7baf23df98d18bfa2b0c126f5631a673d"
 capturado_em_fonte: "2026-10-27T22:52:25.719881-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -364,7 +364,7 @@ A execução dos projetos fomentados pelo Fundo Municipal de Esportes e Lazer se
 
 § 1º
 
-O projeto deverá conter plano de trabalho e respectivo cronograma físico- financeiro, nos termos da legislação de licitação e contratos.
+O projeto deverá conter plano de trabalho e respectivo cronograma físico-financeiro, nos termos da legislação de licitação e contratos.
 
 
 § 2º

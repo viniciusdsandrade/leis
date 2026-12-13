@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/51386"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51386/51386_texto_integral.pdf"
 sha256_fonte: "dab1c4e99da0f44126caf76b729994b14d9c6234078ad2b4bbc95888692acdc6"
-sha256_texto: "2658f3fd941e66f16d4a3827dd8b5886a0f3806560dbb86269877084625320ac"
+sha256_texto: "f7aa53a0a6ad263a8a66f51bbe613dc30f8c0de87560f39a6444a581d79bf98e"
 baixado_em: "2026-10-21"
 ---
 
@@ -23,7 +23,7 @@ Dispõe sobre o reajuste do auxílio-refeição e auxílio nutricional, institui
 
 **Art. 1º** Fica reajustado em 20% (vinte por cento) o valor do auxílio-refeição para os servidores públicos municipais da ativa, com jornada de trabalho igual ou superior a 20 (vinte) horas semanais, a partir de março de 2022.
 
-**Art. 2º** Fica reajustado em 20% (vinte por cento) o valor do auxílio nutricional devido aos servidores aposentados e aos pensionistas, a partir de março de 2022, concedido àqueles com proventos e pensões não superiores a 3 (três) vezes o piso dos servidores públicos municipais, correspondente ao menor vencimento- padrão fixado no quadro geral de cargos do ANEXO I - A - QUADRO GERAL da Lei nº 12.985, de 28 de junho de 2007.
+**Art. 2º** Fica reajustado em 20% (vinte por cento) o valor do auxílio nutricional devido aos servidores aposentados e aos pensionistas, a partir de março de 2022, concedido àqueles com proventos e pensões não superiores a 3 (três) vezes o piso dos servidores públicos municipais, correspondente ao menor vencimento-padrão fixado no quadro geral de cargos do ANEXO I - A - QUADRO GERAL da Lei nº 12.985, de 28 de junho de 2007.
 
 **Art. 3º** Fica instituída uma bonificação, não incorporável, a todos os servidores públicos municipais, ativos, inativos e pensionistas, no valor de R$ 800,00 (oitocentos reais), a ser paga em 2 (duas) parcelas mensais de R$ 400,00 (quatrocentos reais), sendo a primeira parcela paga em março e a segunda em abril de 2022.
 

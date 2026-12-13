@@ -19,9 +19,9 @@ GOVERNO DA PARAIBA
 
 LEI Nº2.329, dée 1ª de Agosto de 19 61 Reconhece de utilidade públi ca\_o Hospital da Fundação Napo - lego laureano, e da outras provi dencias.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei: Art. l2 - Fica reconhecido de utilidade pública o Hos- pital do Câncer, da Fundação Napoleão Laureano, com séde nesta Ca- pital.
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei: Art. l2 - Fica reconhecido de utilidade pública o Hospital do Câncer, da Fundação Napoleão Laureano, com séde nesta Capital.
 
-**Art. 28** - O Govêrno do Estado fica autorizado a conce- der ao referido Hospital uma subvenção anual de Cr$ 2.000.000,00 - (dois milhões de cruzeiros), paga em duas prestações semestrais, es tando o Governador do Estado autorizado, igualmente, a abrir o cré dito de que dispõe o presente artigo, pela Secretaria de Saúde Assistência Social.
+**Art. 28** - O Govêrno do Estado fica autorizado a conceder ao referido Hospital uma subvenção anual de Cr$ 2.000.000,00 - (dois milhões de cruzeiros), paga em duas prestações semestrais, es tando o Governador do Estado autorizado, igualmente, a abrir o cré dito de que dispõe o presente artigo, pela Secretaria de Saúde Assistência Social.
 
 **Art. 38** - Revogadas as disposições em contrário, esta
 

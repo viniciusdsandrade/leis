@@ -611,7 +611,7 @@ a) processar e julgar inventário, arrolamento ou partilha, que interesse a órf
 
 b) processar e julgar as causas sobre interdição e ausência;
 
-c) nomear tutores, em caso de falecimento, ausência ou interdição dos pais, e curadores ou administrador provisórios, exigir-lhes garantias legais, conceder-lhes autorizações quando necessárias, suprir-lhes o consentimento, tomar-lhes as contas, removê-los ou restituí- los;
+c) nomear tutores, em caso de falecimento, ausência ou interdição dos pais, e curadores ou administrador provisórios, exigir-lhes garantias legais, conceder-lhes autorizações quando necessárias, suprir-lhes o consentimento, tomar-lhes as contas, removê-los ou restituí-los;
 
 d) conceder emancipação a menores sob tutela, nos casos previstos na letra c;
 
@@ -737,7 +737,7 @@ I - exercer as atribuições previstas na legislação do trabalho;
 
 II - nomear, na ausência do titular efetivo, promotor público ad hoc ou interino e dar-lhe posse, permanecente o nomeado no cargo enquanto não for designado substituto pelo Procurador-Geral do Estado;
 
-III - deferir compromissos e dar posse aos funcionários da Justiça local e nomear- lhes substitutos, interinamente ou ad hoc;
+III - deferir compromissos e dar posse aos funcionários da Justiça local e nomear-lhes substitutos, interinamente ou ad hoc;
 
 IV - nomear, interinamente ou ad-hoc, avaliadores judiciais, escreventes juramentados, datilógrafos, porteiros de auditórios, oficiais de justiça, comissários de menores e serventes;
 
@@ -1113,7 +1113,7 @@ CAPÍTULO ÚNICO Organização, Funcionamento e Competência
 
 **Art. 82.** A nomeação ficará automaticamente sem efeito se o nomeado não entrar em exercício dentro de sessenta dias, prorrogáveis na forma e condições do art. 78, § 2º desta lei.
 
-**Art. 83.** Em caso de mudança da sede do juízo, é facultado ao seu titular remover- se para a nova sede ou para Comarca de igual entrância, ou pedir disponibilidade com vencimentos integrais.
+**Art. 83.** Em caso de mudança da sede do juízo, é facultado ao seu titular remover-se para a nova sede ou para Comarca de igual entrância, ou pedir disponibilidade com vencimentos integrais.
 
 **Parágrafo único.** Quando a Comarca for classificada em entrância mais elevada, terá o respectivo Juiz as mesmas faculdades deste artigo, no que lhe forem aplicáveis.
 
@@ -2757,7 +2757,7 @@ VIII - fase em que se acha o feito não concluso.
 
 **Art. 331.** As audiências dos Juízes e Tribunais se efetuarão durante todo o ano, sem outra interrupção que a resultante das férias forenses, salvo as hipóteses previstas em lei.
 
-**Art. 332.** As sessões ou audiências e o expediente do Tribunal de Justiça regular- se-ão pelo seu Regimento Interno.
+**Art. 332.** As sessões ou audiências e o expediente do Tribunal de Justiça regular-se-ão pelo seu Regimento Interno.
 
 **Art. 333.** Após a distribuição na segunda instância e nas audiências cíveis de instrução e julgamento, é facultado às partes a apresentação de memoriais, em desenvolvimento dos pontos que hajam sido sumariamente expostos nas peças escritas ou orais, fazendo-se a juntada por linha.
 

@@ -361,7 +361,7 @@ g) um representante da 4ª Companhia de Fronteiras.
 
 I - deliberar, para decisão final do Governador do Estado, sobre: regulamentação do DERACRE, elaboração e modificações do Plano Rodoviário do Estado, operações de crédito necessárias à execução dos programas de trabalho, aprovação do orçamento do Departamento e abertura de créditos adicionais, criação e modificações nos quadros de pessoal permanente e variável;
 
-II - deliberar ad referendum do Secretário de Obras e Serviços Públicos sobre: condições Técnicas mínimas a que deve obedecer os projetos de estradas de rodagem; aprovação dos relatórios e prestações de contas do Diretor Geral; as normas e os contratos- padrão para adjudicação de serviços; o programa anual de aquisição de máquinas, veículos e equipamentos após proposta do Diretor Geral; e
+II - deliberar ad referendum do Secretário de Obras e Serviços Públicos sobre: condições Técnicas mínimas a que deve obedecer os projetos de estradas de rodagem; aprovação dos relatórios e prestações de contas do Diretor Geral; as normas e os contratos-padrão para adjudicação de serviços; o programa anual de aquisição de máquinas, veículos e equipamentos após proposta do Diretor Geral; e
 
 III - deliberar, em ultima instância, sobre: recursos interpostos pelos concorrentes à execução de serviços e fornecimento de materiais e equipamentos; contratação de serviços nos casos especiais previstos nas “Normas para Adjudicação de Serviços a Cargos do DERACRE”, tarifas dos serviços de transportes coletivos de passageiros nas estradas estaduais e, quando interessarem a mais de um município, nas estradas municipais.
 

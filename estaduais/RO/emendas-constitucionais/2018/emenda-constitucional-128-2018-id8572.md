@@ -25,9 +25,9 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do 
 
 **Parágrafo único.** Entende-se como Bombeiros Civis a sociedade civil, privada, sem fins lucrativos, constituída para a atividade de bombeiros.
 
-**Art. 115-B.** No atendimento a sinistros em que atuem, em conjunto com os Bombei- ros Civis e o Corpo de Bombeiros Militar, a coordenação e a direção das ações caberão, com exclusividade e em qualquer hipótese, à corporação militar.
+**Art. 115-B.** No atendimento a sinistros em que atuem, em conjunto com os Bombeiros Civis e o Corpo de Bombeiros Militar, a coordenação e a direção das ações caberão, com exclusividade e em qualquer hipótese, à corporação militar.
 
-**Art. 115-C.** As empresas e demais entidades que se utilizem dos serviços de Bom- beiro Civil poderão firmar convênios com os Corpos de Bombeiros Militares dos Esta- dos, para assistência técnica a seus profissionaisiẠạ
+**Art. 115-C.** As empresas e demais entidades que se utilizem dos serviços de Bombeiro Civil poderão firmar convênios com os Corpos de Bombeiros Militares dos Estados, para assistência técnica a seus profissionaisiẠạ
 
 **Art. 2°.** Esta Emenda Constitucional entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 19 de setembro de 2018. Deputado MAURÃO DE CARVALHO Presidente -ALE/RO Majer Amarante 390 Arigolândia Porto Velho|RO.
 

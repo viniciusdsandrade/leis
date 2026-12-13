@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002576
 
-Divulga inclusao de codigos no Regula- mento sobre Contratos de Cambio e Clas- sificacao de Operacoes, instituido pela Circular n. 2.231, de 25.09.92.
+Divulga inclusao de codigos no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes, instituido pela Circular n. 2.231, de 25.09.92.
 
 Tendo em vista o disposto no artigo 4. da Circular n. 2.231, de 25.09.92, estamos procedendo a alteracoes no titulo 14 do Regulamento sobre Contratos de Cambio e Classificacao de Operacoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC), contemplando o registro das operacoes de captacao de recursos externos destinados ao financiamento, construcao ou aquisicao de imoveis novos.
 
 2. Encontram-se anexas as folhas necessarias a atualiza- cao do citado Regulamento.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 05 de setembro de 1995.
 
@@ -32,7 +32,7 @@ DEPARTAMENTO DE CAMBIO
 
 Jose Maria Ferreira de Carvalho Chefe
 
-Nota: as folhas anexas a que se refere esta Carta-Circular serao dis- tribuidas aos assinantes da Consolidacao das Normas Cambiais - CNC. Publicam-se a seguir as partes alteradas do Manual.
+Nota: as folhas anexas a que se refere esta Carta-Circular serao distribuidas aos assinantes da Consolidacao das Normas Cambiais - CNC. Publicam-se a seguir as partes alteradas do Manual.
 
 CONSOLIDACAO DAS NORMAS CAMBIAIS CAPITULO: Contrato de Cambio - 1 TITULO : Natureza de Operacao - 14
 

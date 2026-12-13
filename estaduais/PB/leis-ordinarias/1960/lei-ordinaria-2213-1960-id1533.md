@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA
 
 LEI N. 2.213 de 3 de Fevereiro de 19 69 Autoriza a abertura de credito eg pecial até ($1.000.000,00, para o Tim que especifica.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial de quantia até ($1.000.000,00 (hum milhão de cruzeiros), destinado à recuperação do "Teatro Mincrva", da cidade de Areia.
 

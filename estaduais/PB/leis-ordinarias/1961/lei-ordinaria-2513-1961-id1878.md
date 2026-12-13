@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 22** - Para cumprimento da presente lei, no corrente exercício, fica igualmente o Govêrno do Estado autorizado a abrir pela Secretaria das Finanças, o crédito especial de ($2.000,00( dois mil cruzeiros).
 
-**Art. 3º** - Esta lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em Joao Pesso, 24 de outubro de 1961; 72ª da Proclamação da República.
+**Art. 3º** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em Joao Pesso, 24 de outubro de 1961; 72ª da Proclamação da República.
 
 PUDLICADO NO L.O ПЕУТА ІДІА Fm 28/ 10/19 61

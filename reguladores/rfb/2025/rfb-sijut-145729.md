@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/145729
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/145729/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "145729"
-sha256_texto: "610520b7bc6d5f31a7ec19ab6e8345e8e49b230b92e89416355cafd81dc68c78"
+sha256_texto: "60ceee06cfae49447825db39824995a25f2e78db62092f663ea653fe9a0002d3"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 145, de 15 de agosto de 2025
@@ -43,7 +43,7 @@ art. 2º e art. 3º, § 2º; Decreto nº 9.580, de 22 de novembro de 2018 – Re
 
 RELATÓRIO
 
-A pessoa física acima identificada protocolizou, em 31/10/2023, a presente consulta na forma da Instrução Normativa RFB nº 2.058, de 9 de dezembro de 2021, visando dirimir, em tese, dúvidas sobre a legislação tributária relativa a tributo administrado pela Secretaria Especial da Receita Federal do Brasil (RFB). 2. Informou que em setembro de 2023 recebeu rendimentos relativos à sua quota- parte como coproprietário de um imóvel rural que foi objeto de alienação judicial, no contexto de um processo de execução de título extrajudicial, movido exclusivamente contra o outro coproprietário, conforme documentos de fls. 16 a 39. 3. Conjecturou sobre a não aplicação do art. 128 do Decreto nº 9.580, de 22 de novembro de 2018, que aprovou o Regulamento do Imposto sobre a Renda/2018, ao ganho de
+A pessoa física acima identificada protocolizou, em 31/10/2023, a presente consulta na forma da Instrução Normativa RFB nº 2.058, de 9 de dezembro de 2021, visando dirimir, em tese, dúvidas sobre a legislação tributária relativa a tributo administrado pela Secretaria Especial da Receita Federal do Brasil (RFB). 2. Informou que em setembro de 2023 recebeu rendimentos relativos à sua quota-parte como coproprietário de um imóvel rural que foi objeto de alienação judicial, no contexto de um processo de execução de título extrajudicial, movido exclusivamente contra o outro coproprietário, conforme documentos de fls. 16 a 39. 3. Conjecturou sobre a não aplicação do art. 128 do Decreto nº 9.580, de 22 de novembro de 2018, que aprovou o Regulamento do Imposto sobre a Renda/2018, ao ganho de
 
 capital decorrente da alienação judicial retromencionada, por entender não ter havido uma alienação voluntária, mas a perda da sua copropriedade em razão da expropriação decorrente da execução judicial contra um outro coproprietário, o que conferiria a natureza de indenização aos valores recebidos a título de sua quota-parte. 4. Na fase de preparo do presente feito, nos termos do inciso II do art. 28 da IN RFB nº 2.058, de 2021, a consulente foi intimada a atender ao requisito previsto no art. 12 daquela norma, às fls. 40 e 41, o que foi satisfeito, conforme certificado às fls. 42. 5. Por fim, formulou os seguintes questionamentos: a. Está correto o entendimento adotado pelo Consulente de que recolhimento do Imposto de Renda – Pessoa Física (IRPF) sobre os valores recebidos em razão da arrematação judicial do imóvel de matrícula (...), do qual detinha a copropriedade, é indevido, uma vez que o montante percebido possui natureza indenizatória, o que, por consequência, desnatura eventual ocorrência de ganho de capital e, por decorrência logica (sic) e jurídica, renda ou provento de qualquer natureza? b. Caso contrário, qual o fundamento legal do entendimento adotado?
 

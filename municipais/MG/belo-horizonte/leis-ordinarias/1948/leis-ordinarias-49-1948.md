@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei49-atual.doc); promulga
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/49/1948"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76203a66b301205d6c10130270"
 sha256_fonte: "987f90cf4eefb8d35aaedd270811b5e816c080a03f890db4b308ffc04d6eea55"
-sha256_texto: "f308b69920b98bffab681fbd06f61ce5a14c616f4fea54f6a93bf84f20db459d"
+sha256_texto: "e0062e234c18d999207ba4e26ec861c390f60a3ebd62ed8db99a59f29c0ffe18"
 baixado_em: "2026-12-09"
 revogada: null
 ---
@@ -297,7 +297,7 @@ DISPOSIÇÕES GERAIS
 
 **Art. 67** - Fica expressamente proibido no Mercado pertubar o sossego público com ruídos ou sons excessivo e evitáveis.
 
-**Parágrafo único** - Compreende-se na proibição do artigo anterior a instalação de campainhas, alto- falantes, rádios, sinetas, usados como meio de propaganda, mesmo no interior dos cômodos, assim como pregões de jornais ou mercadorias em vozes estridentes
+**Parágrafo único** - Compreende-se na proibição do artigo anterior a instalação de campainhas, alto-falantes, rádios, sinetas, usados como meio de propaganda, mesmo no interior dos cômodos, assim como pregões de jornais ou mercadorias em vozes estridentes
 
 **Art. 68** - A autorização de que cogita o art 31, a, só valerá depois de averbada cobrando-se pela averbação a taxa de Cr$ 500,00, se se tratar de sociedade será de Cr$ 2.000,00 a taxa de averbação de entrada ou retirada do sócio.
 

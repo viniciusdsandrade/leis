@@ -47,7 +47,7 @@ X – planejamento estratégico: instrumento quinquenal de planejamento da ARSAL
 
 XI – reajuste tarifário: atualização das tarifas em relação aos efeitos da inflação sobre os custos do prestador, sabendo-se que o procedimento de reajuste anual envolve também compensações referentes a componentes financeiros e aplicação de prêmios e punições em função de regras estabelecidas para o ciclo na revisão tarifária anterior;
 
-XII – revisão tarifária: reconstrução das tarifas com a reavaliação total das condições da prestação dos serviços e do mercado atendido, visando garantir o equilíbrio econômico- financeiro dos contratos e com o estabelecimento de regras e mecanismos tarifários de indução à eficiência, à continuidade e à qualidade;
+XII – revisão tarifária: reconstrução das tarifas com a reavaliação total das condições da prestação dos serviços e do mercado atendido, visando garantir o equilíbrio econômico-financeiro dos contratos e com o estabelecimento de regras e mecanismos tarifários de indução à eficiência, à continuidade e à qualidade;
 
 XIII – Serviço de Transporte Intermunicipal de Passageiros do Estado de Alagoas, Modalidade Complementar – SECOMP: é o serviço público regular e contínuo de transporte de passageiros em veículos que percorram linhas situadas entre pontos perfeitamente delimitados segundo itinerários, seccionamentos e horários, previamente estabelecidos, com pagamento individual de passagens determinadas pela ARSAL, operados por veículos com características de Ônibus ou Micro-ônibus, para uso exclusivo de passageiros ou para transporte de mercadorias e passageiros, por meio da exploração, mediante permissão ou autorização;
 

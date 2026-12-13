@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - É declarado de utilidade pública para efeito de desapropriação, um prédio em alvenaria, situado na Rua Capitão Manoel Araújo, S/A, da cidade de São José da Lagoa Tapada, onde funcionou até pouco tempo a Maternidade Cacilda Braga.
 
-**§ 1º** - O imóvel é constituído das seguintes peças: um (1) terraço, uma (1) ârea interna, duas (02) salas, três (3) apartamen- tos, uma (1) farmácia, uma (1) cozinha, um (1) banheiro, uma (1) lavan- derla, dois (2) quartos, duas (2) enfermarias, uma (1) sala de cirurgia, uma (1) sala de partos, uma (1) sala de esterilização, um (1) berçário, além de área de circulação interna.
+**§ 1º** - O imóvel é constituído das seguintes peças: um (1) terraço, uma (1) ârea interna, duas (02) salas, três (3) apartamentos, uma (1) farmácia, uma (1) cozinha, um (1) banheiro, uma (1) lavan- derla, dois (2) quartos, duas (2) enfermarias, uma (1) sala de cirurgia, uma (1) sala de partos, uma (1) sala de esterilização, um (1) berçário, além de área de circulação interna.
 
 **§ 2°** - O bem ora declarado de utilidade pública perten ce ao município de São José da Lagoa Tapada, por força de decisão recen te do Poder Judiciário, se bem que construído em terreno de propriedade do Estado da Paraíba, conforme escritura pública n° 14.300, registrada no livro 3-R, do Cartório do Registro Civil e Notas do Município de São José da Lagoa Tapada.
 
@@ -35,10 +35,10 @@ de novembro de 1981
 
 LEI N° 4.309, de 27
 
-**Art. 3°** - E declarado o caráter de urgência do procedimento expropriatório, considerando-se a conveniên- cia pública de imediata prestação de serviços de saúde.
+**Art. 3°** - E declarado o caráter de urgência do procedimento expropriatório, considerando-se a conveniência pública de imediata prestação de serviços de saúde.
 
-**Art. 4°** - O Poder Executivo é autorizado a abrir crédito suplementar de CR$ 1.000.000,00 (hum milhão de cruzeiros) para cobertura das despesas decorrentes do cumpri- mento da presente Lei.
+**Art. 4°** - O Poder Executivo é autorizado a abrir crédito suplementar de CR$ 1.000.000,00 (hum milhão de cruzeiros) para cobertura das despesas decorrentes do cumprimento da presente Lei.
 
 **Art. 5°** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 6°** - Revogam-se as disposições em con- trário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 27 de novembro de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA ( Aloysio Pereira Lima ) SECRETÁRIO DA SAUDE ( Geraldo Medeiros ) SECRETÁRIO DAS FINANÇAS
+**Art. 6°** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 27 de novembro de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA ( Aloysio Pereira Lima ) SECRETÁRIO DA SAUDE ( Geraldo Medeiros ) SECRETÁRIO DAS FINANÇAS

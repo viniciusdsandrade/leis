@@ -21,6 +21,6 @@ O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Dod Regislativo decreta e
 
 **Art. 2º** - O Procurador Geral da Assembléia Legislativa, te rá acrescido em seus vencimentos base,'o percentual de 6% em março de 1991.
 
-**Art. 3º** - As despesas com a execução desta Resolução cor- rerão à conta dos recursos próprios consignados no Orçamento para o exercício de 1991.
+**Art. 3º** - As despesas com a execução desta Resolução correrão à conta dos recursos próprios consignados no Orçamento para o exercício de 1991.
 
 **Art. 4º** - Esta Resolução entrará em vigor na data de sua' publicação e seus efeitos financeiros a partir de janeiro de ' 1991, revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, em Maceió, 02 de Janeiro de JOTA DUARTE Presidente Publicado na Secretaria da Assembléia Legislativa Esta - dual, em Maceió, 02 de Janeir de 1991' OSÉ BAR CORREIA Gel: al Diretor

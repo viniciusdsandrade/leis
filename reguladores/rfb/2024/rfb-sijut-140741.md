@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140741
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140741/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140741"
-sha256_texto: "fe1183de36de09ad4fed610201575fdfdf3552681195e6b887084e1dba655905"
+sha256_texto: "32c4c98ba4ab7aa0e8b34a316f1ae00877be81b3215ab312ff2d3f90f12fea8c"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 268, de 27 de setembro de 2024
@@ -83,7 +83,7 @@ anexo da Resolução RDC Anvisa nº 50, de 21 de fevereiro de 2002, mas listou a
 
 **Art. 6º** Compete ao cirurgião-dentista:
 
-I - praticar todos os atos pertinentes a Odontologia, decorrentes de conhecimentos adquiridos em curso regular ou em cursos de pós- graduação;
+I - praticar todos os atos pertinentes a Odontologia, decorrentes de conhecimentos adquiridos em curso regular ou em cursos de pós-graduação;
 
 II - prescrever e aplicar especialidades farmacêuticas de uso interno e externo, indicadas em Odontologia;
 

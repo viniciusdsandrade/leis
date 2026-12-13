@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.339 de 23 de Setembro de 19 61 Autoriza a abertura de crédito espocial de 0211.447.768,00, par: fim que especifica.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legisletivo decrete e eu sanciono a seguinte Dei: Art. lº - Fica o Poder Executivo autorizado a abrir o cré- dito espectal de quantia de C211.447.768,00 (onze milnões quatro centos e quarenta e sete mil e setecentos e sessenta e oito cru- zeiros) para pagamento & Companhia Hidro Elétrica do São Pran - cisco, polo fornecimento de energia elétrica referente a exercí- cios encerrudos e correspondentes à importância complenentar dos
+O Governador do Estado da Paraíba: Faço saber que o Poder Legisletivo decrete e eu sanciono a seguinte Dei: Art. lº - Fica o Poder Executivo autorizado a abrir o crédito espectal de quantia de C211.447.768,00 (onze milnões quatro centos e quarenta e sete mil e setecentos e sessenta e oito cruzeiros) para pagamento & Companhia Hidro Elétrica do São Pran - cisco, polo fornecimento de energia elétrica referente a exercícios encerrudos e correspondentes à importância complenentar dos
 
 títulos emitidos pelo Departamento dos Serviços alétricos.
 

@@ -19,9 +19,9 @@ GOVÊRNO DA PARAÍBA
 
 LEI N. 1.266, de 15 de setembro de 19 55• Autoriza a abertura de crédito pa ra equipamento do Instituto de Policia Tecnica.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir, pela Secretaria do Interior e Segurança Pública, o crédito especi- al de @$ 220.000,00 (duzentos e vinte mil cruzeiros), destinado ao aparelhamento do Instituto de Polícia Técnica do Departamento da Polícia Civil.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, pela Secretaria do Interior e Segurança Pública, o crédito especial de @$ 220.000,00 (duzentos e vinte mil cruzeiros), destinado ao aparelhamento do Instituto de Polícia Técnica do Departamento da Polícia Civil.
 
 **Art. 2º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíha, em João Pes soa, 15 de setembro de 1955; 670 da Proclamação da República. ve A
 

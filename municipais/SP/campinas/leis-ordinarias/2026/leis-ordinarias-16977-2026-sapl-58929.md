@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/58929"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58929/lei_no_16.977-2026.pdf"
 sha256_fonte: "5d8ed2ada99b3080830f29826bdfd295f4fb996f0cfda26af290bd1d67174b72"
-sha256_texto: "71d967b78df44a141af5f6e105634aac6bb429a72d8187c8ef13a187860737f1"
+sha256_texto: "1fa7facf8bab0fa8bbcc50a3b1e262d6c1afa3613fa1d9f22b124ebe63d0ddcd"
 baixado_em: "2026-10-22"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-22"
 
 LEI Nº 16.977, DE 8 DE OUTUBRO DE 2026
 
-Institui o Dia do Juiz de Paz no calendário oficial do município de Campi- nas e dá outras providências.
+Institui o Dia do Juiz de Paz no calendário oficial do município de Campinas e dá outras providências.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 

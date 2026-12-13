@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 87
 
-LEI N.° 4.947 , de 19 de agosto Concede abono provisório a servido- res estaduais e dá outras providências.
+LEI N.° 4.947 , de 19 de agosto Concede abono provisório a servidores estaduais e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Aos servidores civis, ativos ou inativos, da Administração Direta do Poder Executivo, dos Poderes Legislativo e Judi- ciário e do Tribunal de Contas do Estado, que percebam vencimento, salá- rio ou provento igual ou inferior à quantia de 2.435,00 (dois mil e qua- trocentos e trinta e cinco cruzados) é concedido abono provisório corres pondente a 20% (vinte por cento) do respectivo vencimento, salário ou pro vento.
+**Art. 10** - Aos servidores civis, ativos ou inativos, da Administração Direta do Poder Executivo, dos Poderes Legislativo e Judiciário e do Tribunal de Contas do Estado, que percebam vencimento, salário ou provento igual ou inferior à quantia de 2.435,00 (dois mil e quatrocentos e trinta e cinco cruzados) é concedido abono provisório corres pondente a 20% (vinte por cento) do respectivo vencimento, salário ou pro vento.
 
 Parágrafo Único - Aos servidores que percebam vencimento, salário ou provento superior à quantia mencionada no "caput" deste artigo é concedida uma complementação, sob a forma de abono provisório, até atin gir o valor de CZ$ 2.922,00 (dois mil e novecentos e vinte e dois cruza - dos) a soma do respectivo vencimento, salário ou provento e do abono de que trata esta Lei.
 
-**Art. 29** - O abono ora concedido não servirá de base para o cálculo de nenhuma outra vantagem percebida pelo servidor e será absor- vido quando do reajuste geral dos servidores do Estado.
+**Art. 29** - O abono ora concedido não servirá de base para o cálculo de nenhuma outra vantagem percebida pelo servidor e será absorvido quando do reajuste geral dos servidores do Estado.
 
 **Art. 39** - Os efeitos financeiros desta Lei serão devidos a partir de 19 de agosto de 1987.
 

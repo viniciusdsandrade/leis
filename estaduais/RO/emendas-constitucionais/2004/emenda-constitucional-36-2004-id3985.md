@@ -23,7 +23,7 @@ Acrescenta dispositivo à Constituição do Estado.
 
 • , A
 
-A MESA DIRETORA DA ASSEMBLEIA LEGISLATIV A DO ESTADO DE RONDONIA, nos termos do § 3° do artigo 38, da Constituição Estadual, promulga a seguinte emenda ao texto constitu- cional:
+A MESA DIRETORA DA ASSEMBLEIA LEGISLATIV A DO ESTADO DE RONDONIA, nos termos do § 3° do artigo 38, da Constituição Estadual, promulga a seguinte emenda ao texto constitucional:
 
 **Art. 1°.** Fica acrescentado o artigo 20-A na Constituição do Estado, com a seguinte redação:
 

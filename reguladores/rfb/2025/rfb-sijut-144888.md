@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144888
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144888/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144888"
-sha256_texto: "ae435764fb28a6e1913066c5794b0ca3b0a59a9908f9f34d9056f38517085d30"
+sha256_texto: "9c05c66f78973aaff1cc2f3ac69376f868d7c693126747e9cc643fb55aa19739"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 113, de 30 de junho de 2025
@@ -162,7 +162,7 @@ Decreto-Lei nº 828, de 5 de setembro de 1969;
 
 IV - o Instituto Nacional de Colonização e Reforma Agrária (Incra), criado pelo
 
-Decreto-Lei nº 1.110, de 9 de julho de 1970; e V - o Fundo Nacional de Desenvolvimento da Educação (FNDE), gestor da contribuição social do salário- educação, instituída pela Lei nº 9.424, de 24 de dezembro de 1996.
+Decreto-Lei nº 1.110, de 9 de julho de 1970; e V - o Fundo Nacional de Desenvolvimento da Educação (FNDE), gestor da contribuição social do salário-educação, instituída pela Lei nº 9.424, de 24 de dezembro de 1996.
 
 **§ 6º** A contribuição de que trata este artigo é devida:
 
@@ -188,7 +188,7 @@ V - as instituições públicas de ensino de qualquer grau;
 
 VI - as serventias notariais e de registro, exceto quanto à contribuição social do salário-educação;
 
-VII - as entidades a que se refere o inciso I do § 1º do art. 81, constituídas sob a forma de serviço social autônomo, exceto quanto à contribuição social do salário- educação e à contribuição devida ao Incra; e VIII - as entidades beneficentes de assistência social certificadas na forma da lei específica e que cumpram os requisitos legais.
+VII - as entidades a que se refere o inciso I do § 1º do art. 81, constituídas sob a forma de serviço social autônomo, exceto quanto à contribuição social do salário-educação e à contribuição devida ao Incra; e VIII - as entidades beneficentes de assistência social certificadas na forma da lei específica e que cumpram os requisitos legais.
 
 ##### Seção III Da Classificação da Atividade para Fins de Atribuição do Código FPAS
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE Nº 006/26;\r\n23.
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/51463"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2026/51463/lc1074.pdf"
 sha256_fonte: "5b536361cb45e8078cdca1bbc6c0c392c64e57f638bb2a7ed73a2459db4e2f45"
-sha256_texto: "851870ca914417a64fb071209c4139aad9393176a7540d3d2697105c831ee857"
+sha256_texto: "b1922a8fe22ea4048e9d46b4390b084e9c881f93b719942c8d1b4f51b33c33bd"
 baixado_em: "2026-10-28"
 ---
 
@@ -135,7 +135,7 @@ VII – encontrar-se em serviço, motorista ou cobrador, sem estar devidamente a
 
 VIII – permitir o transporte de animais em desacordo com a legislação vigente, sujeitando-se à multa de 20 (vinte) UFMs e à medida administrativa de retenção do veículo;
 
-IX – permitir o transporte de bagagem de grandes proporções ou em condições de armazenamento, odor ou segurança que causem incômodo ou perigo aos passageiros, sujeitando- se à multa de 20 (vinte) UFMs e à medida administrativa de retenção do veículo;
+IX – permitir o transporte de bagagem de grandes proporções ou em condições de armazenamento, odor ou segurança que causem incômodo ou perigo aos passageiros, sujeitando-se à multa de 20 (vinte) UFMs e à medida administrativa de retenção do veículo;
 
 X – embarcar ou desembarcar passageiros pela porta que não seja operacionalmente destinada para tanto, sujeitando-se à multa de 20 (vinte) UFMs;
 
@@ -145,7 +145,7 @@ XII – ausência ou insuficiência de informações nas áreas internas e exter
 
 XIII – trabalhar, o motorista, cobrador, fiscal ou largador de ônibus, sem portar a identidade funcional da transportadora, sujeitando-se à multa de 20 (vinte) UFMs;
 
-XIV – recusar-se a exibir documentos à fiscalização, quando exigido, sujeitando- se à multa de 20 (vinte) UFMs e às medidas administrativas de retenção do veículo, nas abordagens operacionais, e de bloqueio de serviços administrativos, nas demandas cadastrais;
+XIV – recusar-se a exibir documentos à fiscalização, quando exigido, sujeitando-se à multa de 20 (vinte) UFMs e às medidas administrativas de retenção do veículo, nas abordagens operacionais, e de bloqueio de serviços administrativos, nas demandas cadastrais;
 
 XV – negar troco ao passageiro, observada a proporcionalidade fixada na legislação, ou impedir seu transporte em virtude de inoperância dos sistemas de bilhetagem eletrônica ou de pagamento, sujeitando-se à multa de 45 (quarenta e cinco) UFMs;
 
@@ -199,13 +199,13 @@ XXXIX – descumprir a tabela horária oficial da viagem, sujeitando-se à multa
 
 XL – abastecer veículos de transporte coletivo durante a viagem ou com passageiros embarcados, sujeitando-se à multa de 340 (trezentas e quarenta) UFMs;
 
-XLI – trafegar com o selo de vistoria vencido, rasurado ou recolhido, sujeitando- se à multa de 340 (trezentas e quarenta) UFMs e à medida administrativa de colocação na condição de Fora de Operação;
+XLI – trafegar com o selo de vistoria vencido, rasurado ou recolhido, sujeitando-se à multa de 340 (trezentas e quarenta) UFMs e à medida administrativa de colocação na condição de Fora de Operação;
 
 XLII – praticar ou tentar ato de agressão física contra servidor da EPTC ou, ainda, contra servidor da Administração Pública Municipal que se encontre no exercício de atribuição funcional, sujeitando-se à multa de 340 (trezentas e quarenta) UFMs;
 
 XLIII – portar alteração indevida no eixo do veículo, sendo vedados o embuchamento do olhal de viga, a reconstituição por solda de qualquer parte do eixo dianteiro, a aquisição de eixos dianteiros usados junto a terceiros fora do sistema de transporte coletivo do Município, ainda que os eixos reaproveitados tenham vida útil superior à do veículo operante, sujeitando-se à multa de 340 (trezentas e quarenta) UFMs e às medidas administrativas de retenção do veículo e colocação na condição de Fora de Operação;
 
-XLIV – trafegar com inoperância ou mau funcionamento do sistema de ar- condicionado, sujeitando-se à multa de 100 (cem) UFMs e à medida administrativa de retenção do veículo;
+XLIV – trafegar com inoperância ou mau funcionamento do sistema de ar-condicionado, sujeitando-se à multa de 100 (cem) UFMs e à medida administrativa de retenção do veículo;
 
 XLV – recusar, sem justificativa, a realização de parada segura regularmente solicitada pelo passageiro quando presentes as condições previstas na regulamentação do serviço, sujeitando-se à multa de 85 (oitenta e cinco) UFMs;
 

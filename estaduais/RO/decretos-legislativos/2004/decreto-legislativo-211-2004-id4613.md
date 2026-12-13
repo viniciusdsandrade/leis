@@ -17,9 +17,9 @@ Comissão Finanças E. F. Autor F. Orçamentária D O. n~1.i.~;-d·~·::º§·~�
 
 DECRETO LEGISLATIVO N° 211, DE 30 DE DEZEMBRO DE 2004.
 
-Aprova as contas do Governador do Estado, referen- te ao exercício financeiro de 1998.
+Aprova as contas do Governador do Estado, referente ao exercício financeiro de 1998.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA decreta: • Faço saber que a Assembléia Legislativa decretou, nos termos do inciso XVII do art. 29 da Consti- tuição Estadual, combinado com a alínea "i", do inciso I do art. 166 do Regimento Interno, e eu promulgo o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA decreta: • Faço saber que a Assembléia Legislativa decretou, nos termos do inciso XVII do art. 29 da Constituição Estadual, combinado com a alínea "i", do inciso I do art. 166 do Regimento Interno, e eu promulgo o seguinte Decreto Legislativo:
 
 **Art. 1°.** Ficam aprovadas as contas do Governador do Estado referente ao exercício de 1998.
 

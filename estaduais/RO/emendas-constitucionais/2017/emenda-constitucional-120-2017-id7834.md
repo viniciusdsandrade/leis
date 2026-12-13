@@ -17,11 +17,11 @@ Assembleia Legislativa do Estado de Rondônia
 
 EMENDA CONSTITUCIONAL N° 120/2017
 
-Altera o § 7°, do artigo 136-A da Constitui- ção do Estado de Rondônia.
+Altera o § 7°, do artigo 136-A da Constituição do Estado de Rondônia.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3°':do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto Constitucional:
 
-**Art. 1°.** O § 7° do artigo 136-A da Constituição do Estado de Rondônia, passa a vi- gorar com a seguinte redação:
+**Art. 1°.** O § 7° do artigo 136-A da Constituição do Estado de Rondônia, passa a vigorar com a seguinte redação:
 
 "Art. 136-A .
 

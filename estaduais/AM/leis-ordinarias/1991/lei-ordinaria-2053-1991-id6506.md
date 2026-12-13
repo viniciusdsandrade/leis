@@ -19,7 +19,7 @@ LEI Nº 2053 de 05/07/1991
 
 CORRIGE a Tabela de Vencimentos dos Funcionários da Assembléia Legislativa (\*) Reproduzida o anexo IV no D. Of. nº 27.278 16.08.91
 
-**Art. 1º** - Os níveis de vencimentos dos cargos de provimen-to efetivo do Quadro de Pessoal da Assembléia Legislativa ficam modificados de conformidade com a correspondência estabelecida no Anexo I, corrigidos os respectivos valores, a partir de 1º de julho de 1.991, na forma do Anexo II desta Lei.
+**Art. 1º** - Os níveis de vencimentos dos cargos de provimento efetivo do Quadro de Pessoal da Assembléia Legislativa ficam modificados de conformidade com a correspondência estabelecida no Anexo I, corrigidos os respectivos valores, a partir de 1º de julho de 1.991, na forma do Anexo II desta Lei.
 
 **Art. 2º** - Mantidos os valores atuais dos vencimentos e representações MLMF:. dos cargos de Diretor Geral, Procurador Geral, Assessor Chefe e dos cargos vinculados ao símbolo ALC-6, os vencimentos e representações dos cargos comissionados da Assembléia Legislativa ficam corrigidos, a partir de 1º de julho de 1.991, de acordo com o
 

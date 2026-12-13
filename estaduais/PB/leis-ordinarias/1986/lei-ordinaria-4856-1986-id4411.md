@@ -73,7 +73,7 @@ Parágrafo Único - Em caráter de excepcionalidade e, de acordo com as condiç�
 
 Parágrafo Único - O Banco do Estado da Paraíba S/A - PARAIBAN, poderá cobrar, sobre o valor de cada operação , uma taxa de administração de até 1% (um por cento) e, adicional mente, um mesmo percentual de 1% (um por cento) para a formação de reservas destinada à promoção industrial a cargo da SINEP.
 
-**Art. 7º** - A liberação de recursos do Fundo de Apoio ao Desenvolvimento Industrial da Paraíba - FAIN, em nenhu ma hipótese poderá ser realizada em favor de empresa inadimplen- te com a Fazenda Estadual.
+**Art. 7º** - A liberação de recursos do Fundo de Apoio ao Desenvolvimento Industrial da Paraíba - FAIN, em nenhu ma hipótese poderá ser realizada em favor de empresa inadimplente com a Fazenda Estadual.
 
 **Art. 8º** - O Fundo de Apoio ao Desenvolvimento In dustrial - FAIN será administrado por um Conselho Deliberativode 7 (sete) membros e por uma Diretoria de 3 (três) membros, de mire
 

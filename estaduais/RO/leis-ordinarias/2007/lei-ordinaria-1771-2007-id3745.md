@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-LEI N° 1771, DE 8 DE AGOSTO DE 2007. Concede remissão de crédito tributário e anistia de multas relativas à contribuição ao Fundo para Infra- estrutura de Transporte e Habitação - FITHA.
+LEI N° 1771, DE 8 DE AGOSTO DE 2007. Concede remissão de crédito tributário e anistia de multas relativas à contribuição ao Fundo para Infra-estrutura de Transporte e Habitação - FITHA.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

@@ -25,7 +25,7 @@ O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta
 
 **Art. 4º** 0 valor do vencimento de que trata o artigo lº ' desta Resolução será alterado à época e na mesma proporção dos au - mentos gerais atribuidos aos funcionários públicos do Estado de Ala goas.
 
-**Art. 5º** - As despesas resultantes da aplicação desta Re- solução correrão à conta de recursos próprios consignados no orça- mento para o exercício de 1992.
+**Art. 5º** - As despesas resultantes da aplicação desta Resolução correrão à conta de recursos próprios consignados no orçamento para o exercício de 1992.
 
 **Art. 6º** - Esta Resolução entrará em vigor na data de sua publicação e seus efeitos financeiros a partir de lº de janeiro: de de 1992, revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA ESTADUAL em Maceió 12 de dezembro de 1991 OSCAR FONTES LIMA PRESIDENTE Publicado na Secretaria da Assembléia Legislativa Es-
 

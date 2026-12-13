@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barramansa.rj.leg.br/norma/1686"
 fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/2849/text"
 sha256_fonte: "52c86af8cd5b18529705bcb424d138f84a2e73e9b2da0306cdbed1d33823f35b"
-sha256_texto: "a78e82127e1e642b2d3e020a0173303c3d85c64c24c999b08532aa1760472e1b"
+sha256_texto: "6304e18b9f80073fd013848937fc53c3d4fa33b6a315d8121c048b846fcb80da"
 capturado_em_fonte: "2026-10-27T18:47:25.354644-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -32,7 +32,7 @@ Prorroga prazo constante da Lei Municipal nº 2.453/92.
 
 Art. 1º.
 
-Fica prorrogado por mais 45 (quarenta e cinco) dias, o prazo para regularização de construções esta- belecido pela Lei nº 2453/92.
+Fica prorrogado por mais 45 (quarenta e cinco) dias, o prazo para regularização de construções estabelecido pela Lei nº 2453/92.
 
 
 Art. 2º.

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; A numeração 1/1990 co
 fonte: "https://sapl.agudo.rs.leg.br/norma/2541"
 fonte_texto: "https://sapl.agudo.rs.leg.br/media/sapl/public/normajuridica/1990/2541/lom_tBuwJfU.pdf"
 sha256_fonte: "e3477e6745e9853b5d951a92ccbc1d658ccbbf1df8871a436a305482a8f37cdc"
-sha256_texto: "3bf6decfe06e915f90328e22938158432715ac962fa64f64f3da96b3631473b8"
+sha256_texto: "1fcf0eb16bb2a5a1854aa4c7076ef3ea184f5a6aef4bcb6faf5eb2485f2d6c2e"
 baixado_em: "2026-10-16"
 ---
 
@@ -1139,7 +1139,7 @@ II – definir os espaços territoriais a serem protegidos pela criação de uni
 
 III – fiscalizar e normatizar, no que couber, a pesquisa, produção, armazenamento, uso de embalagens e o destino final de produtos e substâncias potencialmente perigosas à saúde e ao meio ambiente, disciplinando o emprego de métodos e técnicas de uso dessas substâncias;
 
-IV – promover e assegurar a educação ambiental em todos os níveis de ensino, buscando a conscientização pública, para a preservação do meio ambiente, com ênfase aos jovens em idade pré- escolar;
+IV – promover e assegurar a educação ambiental em todos os níveis de ensino, buscando a conscientização pública, para a preservação do meio ambiente, com ênfase aos jovens em idade pré-escolar;
 
 V – informar a população sobre os níveis de poluição e situações de risco e desequilíbrio ecológico, indicando as medidas preventivas e/ ou corretivas possíveis de serem adotadas;
 

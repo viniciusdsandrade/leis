@@ -29,7 +29,7 @@ Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
 Art. 1" O Plano Estadual de Turismo, observado o disposto no Capítulo IV - Do Turismo - artigos 191 e 192 da Constituição do Estado, reger-se-á pelos seguintes princípios:
 
-I - valorização e preservação do patrimônio histórico- cultural e natural;
+I - valorização e preservação do patrimônio histórico-cultural e natural;
 
 II - integração e desenvolvimento econômico e social das diversas regiões do Estado;
 

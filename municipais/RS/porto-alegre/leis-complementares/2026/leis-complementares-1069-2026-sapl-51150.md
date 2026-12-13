@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE Nº 024/25;"
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/51150"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2026/51150/lc1069.pdf"
 sha256_fonte: "ea1fc55973075986c429c97902cad7eb38cf2ae43728ddbff6c883b36f2a1af5"
-sha256_texto: "e7a4662454f86e442250afb080a39097b0101175b8f6b248a3fd75f5786ffee9"
+sha256_texto: "d43803d92128616adfd8d3b80c770d1085cebd19bf533e7c9ff9f89e22bddf01"
 baixado_em: "2026-12-07"
 ---
 
@@ -611,7 +611,7 @@ II – ocupantes dos cargos de Agente de Fiscalização, código FV - 3.01.07, d
 
 III – ocupantes dos cargos de Agente de Fiscalização, código FV - 4.01.07, do Quadro de Cargos de Provimento Efetivo do DEMHAB, constante na letra “a” do Anexo I da Lei nº 6.310, de 28 de dezembro de 1988.
 
-**§ 1º** O enquadramento na carreira de Agente de Fiscalização Municipal estende- se aos servidores inativos com direito à paridade constitucional e que tenham sido aposentados nos cargos referidos nos incisos do caput deste artigo.
+**§ 1º** O enquadramento na carreira de Agente de Fiscalização Municipal estende-se aos servidores inativos com direito à paridade constitucional e que tenham sido aposentados nos cargos referidos nos incisos do caput deste artigo.
 
 **§ 2º** O enquadramento na carreira de Agente de Fiscalização Municipal não se estende aos servidores que tenham ocupado cargos de Agente de Fiscalização nos órgãos municipais e que tenham sido readaptados para outro cargo de provimento efetivo.
 

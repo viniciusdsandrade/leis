@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6881"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1994/6881/6881_texto_integral.pdf"
 sha256_fonte: "3b4ff6ad36cb348f7e48ed4339129228da629c587db3f118bff111fe03dffb72"
-sha256_texto: "62a8cb8ce5414519250482137db27c5ff568055a5aff164378608ff71b0f43a1"
+sha256_texto: "1037174da199cb358cc222c66a17be533f4d8c1a9da6460c3deb73b9d1af6539"
 baixado_em: "2026-10-30"
 ---
 
@@ -43,7 +43,7 @@ Artigo 4º- O pagamento dos preços referidos no artigo anterior poderá ser fei
 
 **§ 2º** - Na hipótese de pagamento a prazo, o preço poderá ser parcelado em até 12 prestações mensais, iguais mensais, iguais e sucessivas, representadas por notas promissórias expressas em UFMC, devendo a primeira parcela ser satisfeita no ato da outorga da escritura, que será lavrada dentro do prazo de ate 30 (trinta) dias, contados a partir da data da homologação da concorrência e, as demais, no mesmo dia dos meses subseqüentes, acrescidas de juros de 1% ao mês.
 
-**§ 3º** - No caso de pagamento parcelado observar- se -á o seguinte:
+**§ 3º** - No caso de pagamento parcelado observar-se -á o seguinte:
 
 a ) O preço de cada parcela será calculado e pago com base no valor da UFMC vigente por ocasião da satisfação de cada uma das prestações;
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/779"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/626/text"
 sha256_fonte: "ba563b07f7556996b39ada7ec1dd2b551123dbe78f16d52e2486ad0eca333573"
-sha256_texto: "9ce96d0b563f697067f258f7c6b1f063f5d109cb98760c4f5ba95c5e6d66bada"
+sha256_texto: "f46f453c4c93bdd4184bf03b304ab11066bcf5360094d8db7013ec2aaa1ef60e"
 capturado_em_fonte: "2026-10-27T19:40:15.013941-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,7 +24,7 @@ revogada: null
 "Autoriza a transferência de recursos financeiros em favor da Mitra Diocesana de Paracatu MG e da outra providência,"
 
 
-O PREFEITO DO MUNICÍPIO DE BRASILÂNDIA DE MINAS, Estado de Mi- nas Gerais, no uso da atribuição que lhe confere o artigo 86, inciso VII da Lei Orgânica, faz saber que a Câmara Municipal decreta e ele, em seu nome, sanciona e promulga a seguinte Lei:
+O PREFEITO DO MUNICÍPIO DE BRASILÂNDIA DE MINAS, Estado de Minas Gerais, no uso da atribuição que lhe confere o artigo 86, inciso VII da Lei Orgânica, faz saber que a Câmara Municipal decreta e ele, em seu nome, sanciona e promulga a seguinte Lei:
 
 
 Art. 1º.
@@ -44,12 +44,12 @@ Da quantia mencionada no caput deste artigo, R$ 10.000,00 (dez mil reais), será
 
 Art. 2º.
 
-O repasse financeiro mencionado no artigo anterior, deverá ser depo- sitado em conta bancária específica do ente favorecido de titularidade da Mitra Dioce- sana de Paracatu/MG, mediante formalização de convênio.
+O repasse financeiro mencionado no artigo anterior, deverá ser depositado em conta bancária específica do ente favorecido de titularidade da Mitra Diocesana de Paracatu/MG, mediante formalização de convênio.
 
 
 Art. 3º.
 
-Fica autorizada a abertura de crédito adicional especial ao orça- mento vigente, até o montante de R$ 20.000,00 (vinte mil reais), para fazer face à despesa decorrente desta Lei, mediante a utilização de recursos disponíveis a que se refere o §1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964.
+Fica autorizada a abertura de crédito adicional especial ao orçamento vigente, até o montante de R$ 20.000,00 (vinte mil reais), para fazer face à despesa decorrente desta Lei, mediante a utilização de recursos disponíveis a que se refere o §1º do artigo 43 da Lei nº 4.320, de 17 de março de 1964.
 
 
 Art. 4º.

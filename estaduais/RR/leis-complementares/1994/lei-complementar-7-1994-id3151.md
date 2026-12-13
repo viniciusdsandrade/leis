@@ -159,7 +159,7 @@ I - definir, implantar e controlar a política estadual do meio ambiente, compat
 
 II - planejar e desenvolver ações de vigilância e melhoria da qualidade ambiental;
 
-III - elaborar e/ou coordenar estudos para o zoneamento ecológico- econômico, estabelecendo parâmetros ambientais para o planejamento e ocupação territorial do Estado;
+III - elaborar e/ou coordenar estudos para o zoneamento ecológico-econômico, estabelecendo parâmetros ambientais para o planejamento e ocupação territorial do Estado;
 
 IV - exercer o controle da poluição ambiental;
 
@@ -1029,7 +1029,7 @@ DO PROCESSO ADMINISTRATIVO
 
 **§ 19** - O Auto de Infração é o documento hábil para aplicação das penalidades de que trata o art. 71.
 
-**§ 29** - Em caso de infração leve, o agente deverá apenas advertir o infrator, lavrando o Auto de Notificação, concedendo prazo para regularizar- se, conforme o disposto no art. 72.
+**§ 29** - Em caso de infração leve, o agente deverá apenas advertir o infrator, lavrando o Auto de Notificação, concedendo prazo para regularizar-se, conforme o disposto no art. 72.
 
 **§ 39** - Decorrido o prazo que trata o parágrafo or e verificado o não cumprimento da determinação perante o órgão competente, o agente lavrará o Auto de Infração com as penalidades cabíveis.
 
@@ -1317,7 +1317,7 @@ VII - procedimentos para recuperar, manter e melhorar as caraterísticas física
 
 VIII - adequação aos princípios conservacionistas na construção e manutenção de barragens, estradas e canais de irrigação.
 
-**§ 112** - O parcelamento do solo urbano levará em consideração a natureza da ocupação, mantendo o equilíbrio da sua utilização com a infra- estrutura a ser instalada, especialmente no que diz respeito às condições de saneamento básico e do escoamento das águas pluviais.
+**§ 112** - O parcelamento do solo urbano levará em consideração a natureza da ocupação, mantendo o equilíbrio da sua utilização com a infra-estrutura a ser instalada, especialmente no que diz respeito às condições de saneamento básico e do escoamento das águas pluviais.
 
 **§ 20** - Os loteamentos rurais serão feitos de forma a permitir o apropriado manejo das águas de escoamento, sem prejuízo da conservação do solo e das bacias hidrográficas envolvidas.
 
@@ -1523,7 +1523,7 @@ Parágrafo Único - As medidas exigidas pelo órgão ambiental ao agente degrada
 
 DA INFRA-ESTRUTURA DE TRANSPORTE
 
-**Art. 159** - A execucão, ampliação, reforma ou recuperação de infra- estrutura, quer rodoviária quer aeroviária, deverá obedecer as seguintes normas gerais:
+**Art. 159** - A execucão, ampliação, reforma ou recuperação de infra-estrutura, quer rodoviária quer aeroviária, deverá obedecer as seguintes normas gerais:
 
 I - a drenagem das águas pluviais deverão ser lançadas de forma a não provocar erosão;
 

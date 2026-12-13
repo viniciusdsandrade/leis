@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149121
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149121/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149121"
-sha256_texto: "ee2470370365980b30b7f2accb4b8c13a86c5acdfaf72a3b9ba4926f41bb25ba"
+sha256_texto: "99c7e8b8e1f78929b77cdd730aacff2f3d3f2fad464653dde0fd5be3eb55945e"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 10, de 30 de janeiro de 2026
@@ -101,7 +101,7 @@ Decreto-Lei nº 5.452, de 1943.
 
 **Art. 457** - Compreendem-se na remuneração do empregado, para todos os efeitos legais, além do salário devido e pago diretamente pelo empregador, como contraprestação do serviço, as gorjetas que receber. (...)
 
-**§ 2º** As importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio- alimentação, vedado seu pagamento em dinheiro, diárias para viagem, prêmios e abonos não integram a remuneração do empregado, não se incorporam ao contrato de trabalho e não constituem base de incidência de qualquer encargo trabalhista e previdenciário. (Redação dada pela Lei nº 13.467, de 2017) (...)
+**§ 2º** As importâncias, ainda que habituais, pagas a título de ajuda de custo, auxílio-alimentação, vedado seu pagamento em dinheiro, diárias para viagem, prêmios e abonos não integram a remuneração do empregado, não se incorporam ao contrato de trabalho e não constituem base de incidência de qualquer encargo trabalhista e previdenciário. (Redação dada pela Lei nº 13.467, de 2017) (...)
 
 **§ 4º** Consideram-se prêmios as liberalidades concedidas pelo empregador em forma de bens, serviços ou valor em dinheiro a empregado ou a grupo de empregados, em razão de desempenho superior ao ordinariamente esperado no exercício de suas atividades. (Redação dada pela Lei nº 13.467, de 2017) (grifado)
 

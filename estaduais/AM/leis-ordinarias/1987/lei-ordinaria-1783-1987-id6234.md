@@ -61,7 +61,7 @@ II - Casa Civil - Assistência direta e imediata e assessoramento ao Chefe do Po
 
 III - Casa Militar - Assistência direta e imediata e assessoramento ao Chefe do Poder Executivo nos assuntos militares de natureza protocolar; Coordenação da segurança pessoal do Governador, de sua família e do Palácio do Governo.
 
-IV - Secretaria de Planejamento e Coordenação Geral - Assessoramento ao Chefe do Poder Execu-tivo nos assuntos referentes aos planos globais, regionais e setoriais; nos estudos e pesquisas sócio-econômicas, na programação e elaboração do orçamento anual e plurianual; e no acompanhamento e avaliação dos planos de governo.
+IV - Secretaria de Planejamento e Coordenação Geral - Assessoramento ao Chefe do Poder Executivo nos assuntos referentes aos planos globais, regionais e setoriais; nos estudos e pesquisas sócio-econômicas, na programação e elaboração do orçamento anual e plurianual; e no acompanhamento e avaliação dos planos de governo.
 
 V- Secretaria de Comunicação Social - Divulgação das atividades governamentais; Comunicação Social; Integração das Comunidades e atividades públicas;
 
@@ -69,7 +69,7 @@ VI - Secretaria para Assuntos Especiais - Atribuições que lhe forem conferidas
 
 VII - Secretaria Particular do Governador - Assistência e assessoramento ao Chefe do Poder Executivo no trato de questões, providências e iniciativas do seu expediente particular.
 
-VIII - Conselho de Desenvolvimento do Estado do Amazonas - Assessoramento ao Chefe do Poder Executivo nos assuntos referentes ao desenvolvimento econômico e social e na formulação da política finan-ceira e de incentivos fiscais.
+VIII - Conselho de Desenvolvimento do Estado do Amazonas - Assessoramento ao Chefe do Poder Executivo nos assuntos referentes ao desenvolvimento econômico e social e na formulação da política financeira e de incentivos fiscais.
 
 IX - Secretaria de Apoio do Governo do Estado do Amazonas em Brasília - Representação dos interesses governamentais fora da área territorial do Esta-do.
 
@@ -89,7 +89,7 @@ II - Secretaria da Educação e Cultura - Educação; Cultura, Patrimônio hist�
 
 III - Secretaria da Fazenda - Administração Tributária; Administração Financeira; Processamento de Dados;
 
-IV- Secretaria da Indústria, Comércio e Turismo - In-centivos Fiscais, Registro de Comércio, Turismo; Desenvolvimento Industrial e Comercial.
+IV- Secretaria da Indústria, Comércio e Turismo - Incentivos Fiscais, Registro de Comércio, Turismo; Desenvolvimento Industrial e Comercial.
 
 V- Secretaria da Justiça - Assistência Judiciária Gratuita; Sistema Penitenciário; Imprensa Oficial.
 
@@ -99,13 +99,13 @@ VII - Secretaria da Segurança - Polícia Civil; Polícia Militar; trânsito.
 
 VIII - Secretaria da Produção Rural e Abastecimento - Agricultura; pecuária.
 
-IX - Secretaria do Trabalho e Bem Estar Social - Servi-ços de Assistência, Trabalho e Promoção Social.
+IX - Secretaria do Trabalho e Bem Estar Social - Serviços de Assistência, Trabalho e Promoção Social.
 
 X- Secretaria dos Transportes e Obras - Sistema Viário; Política de Transportes e Obras Públicas;
 
 XI - Secretaria para Promoção do Desenvolvimento do Setor Primário - Política de atração de investimentos no Setor Primário.”
 
-**Art. 2º** - São fixados em 17 (dezessete) os cargos de Secretário de Estado, com denominações correspondentes às respec-tivas Secretarias, na forma do artigo 5º da Lei nº 1336, de 13 de julho de 1979, com a redação determinada por esta Lei.
+**Art. 2º** - São fixados em 17 (dezessete) os cargos de Secretário de Estado, com denominações correspondentes às respectivas Secretarias, na forma do artigo 5º da Lei nº 1336, de 13 de julho de 1979, com a redação determinada por esta Lei.
 
 **Art. 3º** - Ficam criados os cargos de Chefe da Casa Civil e de Subchefe da Casa Civil, e mantidos os cargos de Chefe da Casa Militar, de Subchefe da Casa Militar, de Subsecretário Executivo de Governo e de Subsecretário de Governo para Assuntos Técnicos e Legislativos este com a denominação alterada para Subsecretário de Governo para Assuntos Técnicos.
 
@@ -115,13 +115,13 @@ XI - Secretaria para Promoção do Desenvolvimento do Setor Primário - Polític
 
 **§ 2º** - Os Subchefes da Casa Civil e da Casa Militar são Subsecretários de Estado.
 
-**Art. 5º** - Fica transformado em Secretário do Gabine-te do Vice- Governador o atual cargo de Secretário Executivo do Vice-Governador, e criado o cargo de Secretário Particular do Vice-Governador, ambos de provimento em comissão e com remuneração igual à de Subsecretário de Estado.
+**Art. 5º** - Fica transformado em Secretário do Gabinete do Vice- Governador o atual cargo de Secretário Executivo do Vice-Governador, e criado o cargo de Secretário Particular do Vice-Governador, ambos de provimento em comissão e com remuneração igual à de Subsecretário de Estado.
 
 **Art. 6º** - Os servidores e os orçamentos dos órgãos extintos ou alterados por esta Lei serão redistribuídos por
 
 Decreto do Chefe do Poder Executivo.
 
-**Art. 7º** - Os encargos financeiros decorrentes da execução desta Lei correrão a conta das dotações próprias, consigna-das no orçamento do Poder Executivo.
+**Art. 7º** - Os encargos financeiros decorrentes da execução desta Lei correrão a conta das dotações próprias, consignadas no orçamento do Poder Executivo.
 
 **Art. 8º** - Revogam-se as disposições em contrário.
 

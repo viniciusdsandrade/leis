@@ -87,7 +87,7 @@ Art. 7e Os projetos esportivos deverão se enquadrar nas seguintes áreas
 
 11- desporto de lazer: voltado para o atendimento à população na prática voluntária de qualquer modalidade esportiva de recreação ou lazer, visando à ocupação do tempo livre e à melhoria da qualidade de vida, da saúde e da educação do cidadão;
 
-111- desporto de formação: votado para o desenvolvimento da motricidade básica geral e para a iniciação esportiva de crianças e adolescentes, por meio de atividades desportivas direcionadas, praticadas com orientação técnico- pedagógica;
+111- desporto de formação: votado para o desenvolvimento da motricidade básica geral e para a iniciação esportiva de crianças e adolescentes, por meio de atividades desportivas direcionadas, praticadas com orientação técnico-pedagógica;
 
 IV - desporto de rendimento: praticado de modo profissional ou não profissional, voltado à especializaçãoe ao rendimento esportivo, com orientação técnico-pedagógica, para atendimento a equipes ou atletas filiados a entidades de administração do desporto, visando ao aprimoramento técnico e à prática esportiva de alto nível;
 

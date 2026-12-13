@@ -11,7 +11,7 @@ fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/le
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f767c5f60f7017c79ac98120097"
 data_publicacao: "1967-01-03"
 sha256_fonte: "469e75eea5bcfc0966ab0b80c1516c3fd8179aa8bc353fbc498cfd8fda181a9e"
-sha256_texto: "f92a2a29d2692359be1be6b814cc02c6bc4e9d3e438719ae6a45b1d471811589"
+sha256_texto: "5d5e7ea5dd0a3a4fcf508f777867d40904efb63f11b5bcbe3a2a8cc540de0025"
 baixado_em: "2026-10-28"
 revogada: null
 ---
@@ -270,7 +270,7 @@ III - mediante ação executiva.
 
 **Art. 29** - Após o término do prazo para o pagamento à boca do cofre, proceder-se-á à cobrança amigável, pela fiscalização de rendas antes de inscrito o débito como dívida ativa desde que dentro do exercício.
 
-**Parágrafo único** - Sendo infrutífera a cobrança amigável, proceder- se-á, oportunamente, à cobrança judicial da dívida.
+**Parágrafo único** - Sendo infrutífera a cobrança amigável, proceder-se-á, oportunamente, à cobrança judicial da dívida.
 
 **Art. 29** revogado pela Lei nº 11.209, de 19/12/2019 (Art. 34, I)
 

@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/138"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/136/text"
 sha256_fonte: "499083e60cf2877d4bc5f0760168dc049f02c23654a4d8b64e6f961f18f7db39"
-sha256_texto: "678f30c47c76ebc39a7335c4a0a90a93113d4696676de24d63a873b992db7829"
+sha256_texto: "a0f220294ddfc4ecd898fff374cfe3f3f44641a2ade63ae4d8fe5a79e64702d1"
 capturado_em_fonte: "2026-10-27T20:02:03.931640-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -766,7 +766,7 @@ Nos fins de semana e feriados será realizado plantão em horário pré-estabele
 
 Art. 40.
 
-O Conselho Tutelar manterá uma secretaria geral destinada ao suporte administrativo necessário ao seu funcionamento, utilizando- se de instalações e funcionários que serão cedidos pela Prefeitura Municipal.
+O Conselho Tutelar manterá uma secretaria geral destinada ao suporte administrativo necessário ao seu funcionamento, utilizando-se de instalações e funcionários que serão cedidos pela Prefeitura Municipal.
 
 
 #### CAPÍTULO VIII — DA COMPETÊNCIA

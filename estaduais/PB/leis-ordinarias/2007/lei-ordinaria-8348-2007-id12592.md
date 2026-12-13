@@ -43,9 +43,9 @@ Art. r A adequação dos postos destinados ao uso coletivo deverá ser executada
 
 • ESTADO DA PARAÍBA equipamentos e acessórios de maneira a que possam ser utilizados por pessoa com deficiência ou com mobilidade reduzida.
 
-**Art. 6°** Os locais de atendimento deverão ser acessíveis às pessoas com deficiência ou com mobilidade reduzida, dispor de espaços reservados para pessoas que utilizam cadeira de rodas, levando- se em conta a adequação de balcões ou guichês com a altura padrão do cadeirante, e de lugares específicos para pessoas com deficiência auditiva e visual, inclusive acompanhante, de acordo com a NBR 9050 da ABNT (Associação Brasileira de Normas Técnicas) - que estabelece normas de acessibilidade e edificações, mobiliários, espaços e equipamentos urbanos - de modo a facilitar-lhes as condições de acesso, circulação e çomunicação.
+**Art. 6°** Os locais de atendimento deverão ser acessíveis às pessoas com deficiência ou com mobilidade reduzida, dispor de espaços reservados para pessoas que utilizam cadeira de rodas, levando-se em conta a adequação de balcões ou guichês com a altura padrão do cadeirante, e de lugares específicos para pessoas com deficiência auditiva e visual, inclusive acompanhante, de acordo com a NBR 9050 da ABNT (Associação Brasileira de Normas Técnicas) - que estabelece normas de acessibilidade e edificações, mobiliários, espaços e equipamentos urbanos - de modo a facilitar-lhes as condições de acesso, circulação e çomunicação.
 
-**Art. 7°** O Poder Público promoverá a eliminação de barreiras na comunicação e estabelecerá mecanismos e alternativas técnicas que tornem acessíveis os sistemas de comunicação e sinalização às pessoas com deficiência sensorial e com dificu ldade de comunicação, para garantir- lhes o direito de acesso à informação e comunicação.
+**Art. 7°** O Poder Público promoverá a eliminação de barreiras na comunicação e estabelecerá mecanismos e alternativas técnicas que tornem acessíveis os sistemas de comunicação e sinalização às pessoas com deficiência sensorial e com dificu ldade de comunicação, para garantir-lhes o direito de acesso à informação e comunicação.
 
 **Art. 8°** Esta Lei entra em vigor na data de sua publicação.
 

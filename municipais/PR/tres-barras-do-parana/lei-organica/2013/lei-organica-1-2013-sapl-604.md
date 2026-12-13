@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tresbarrasdoparana.pr.leg.br/norma/604"
 fonte_texto: "https://sapl.tresbarrasdoparana.pr.leg.br/media/sapl/public/normajuridica/2013/604/lei_organica_2013.pdf"
 sha256_fonte: "d8ada17c291dd7ba7768aa73e82517eb4ae08b33b2cbd4d03b4715f6810faba0"
-sha256_texto: "3a47025c4c9a54ca8a1f5b46a4a166d38cdccc9752f366025bdeeef99e89894b"
+sha256_texto: "0bdd9619c55a75aa944771d48abce0a4cdfbfe8fb8855c5de987c778e0f9bf94"
 baixado_em: "2026-10-15"
 ---
 
@@ -349,7 +349,7 @@ I – posse dos vereadores;
 
 II – eleição da mesa para mandato de dois anos, vedada a recondução para o mesmo cargo, na eleição subseqüente.
 
-**§ 4º** - A eleição para renovação da Mesa da Câmara realizar- se-á sempre no segundo sábado do mês de dezembro do segundo ano da legislatura, e a posse dar-se-á, automaticamente, no primeiro dia útil do ano subsequente. (redação dada pela resolução n.º 06/2002).
+**§ 4º** - A eleição para renovação da Mesa da Câmara realizar-se-á sempre no segundo sábado do mês de dezembro do segundo ano da legislatura, e a posse dar-se-á, automaticamente, no primeiro dia útil do ano subsequente. (redação dada pela resolução n.º 06/2002).
 
 **§ 5º** - A convocação extraordinária da Câmara far-se-á, em caso de urgência ou de interesse público relevante, na forma de seu Regimento Interno:
 
@@ -609,7 +609,7 @@ Parágrafo Único - O Vice-Prefeito, além de outras atribuições, que lhe fore
 
 Parágrafo Único – O Presidente da Câmara que substituir o Prefeito no caso previsto no “caput” deste artigo permanecerá no cargo até o retorno do Prefeito ou do Vice-Prefeito, ainda que aconteçam alterações na Mesa da Câmara.
 
-**Art. 53** – Vagando os cargos de Prefeito e Vice-Prefeito, far- se-á eleição, noventa dias após a abertura da última vaga.
+**Art. 53** – Vagando os cargos de Prefeito e Vice-Prefeito, far-se-á eleição, noventa dias após a abertura da última vaga.
 
 **§ 1º** – Ocorrendo a vacância no último ano do mandato, a eleição para ambos os cargos será feita trinta dias após a última vaga, pela Câmara, na forma do seu Regimento Interno.
 
@@ -667,7 +667,7 @@ XIV – colocar à disposição da Câmara os recursos a que se refere o artigo 
 
 XV – decretar, nos termos legais, desapropriação por necessidade ou utilidade pública ou, por interesse social;
 
-XVI – prestar à Câmara as informações requeridas e enviar- lhe os documentos solicitados, no prazo de quinze dias;
+XVI – prestar à Câmara as informações requeridas e enviar-lhe os documentos solicitados, no prazo de quinze dias;
 
 XVII – publicar, até trinta dias do encerramento de cada bimestre, relatório resumido da execução orçamentária;
 
@@ -703,7 +703,7 @@ IV – exercer outro mandato eletivo.
 
 I – pelo Tribunal de Justiça do Estado, nos crimes comuns e de responsabilidade, nos termos da legislação federal aplicável;
 
-II – pela Câmara Municipal, nas infrações político- administrativas, assegurados, entre outros requisitos de validade, o contraditório, a publicidade, ampla defesa, com os meios e recursos inerentes, e a decisão motivada, que se limitará a decretar a cassação do mandato do Prefeito.
+II – pela Câmara Municipal, nas infrações político-administrativas, assegurados, entre outros requisitos de validade, o contraditório, a publicidade, ampla defesa, com os meios e recursos inerentes, e a decisão motivada, que se limitará a decretar a cassação do mandato do Prefeito.
 
 **§ 1º** - São infrações político-administrativas do Prefeito, sujeitas ao julgamento pela Câmara Municipal e sancionadas com a cassação do mandato:
 
@@ -749,7 +749,7 @@ VII - se a Comissão ou o Plenário decidirem pelo prosseguimento, o Presidente 
 
 VIII - o denunciado deverá ser intimado de todos os atos do processo pessoalmente, ou na pessoa de seu procurador, com antecedência, pelo menos, de vinte e quatro horas, sendo-lhe permitido assistir às diligências e audiências, bem como formular perguntas e reperguntas às testemunhas e requerer o que for de interesse da defesa;
 
-IX - concluída a instrução, será aberta vista do processo ao denunciado, para razões escritas, no prazo de 5 (cinco) dias, e, após, a Comissão Processante emitirá parecer final, pela procedência ou improcedência da acusação, e solicitará ao Presidente da Câmara a convocação de sessão para julgamento. Na sessão de julgamento, o processo será lido, integralmente, salvo decisão em contrário da Câmara e do Prefeito e, a seguir, os Vereadores que o desejarem poderão manifestar- se verbalmente, pelo tempo máximo de quinze minutos cada um, e, ao final, o denunciado, ou seu procurador, terá o prazo máximo de duas horas, para produzir sua defesa oral;
+IX - concluída a instrução, será aberta vista do processo ao denunciado, para razões escritas, no prazo de 5 (cinco) dias, e, após, a Comissão Processante emitirá parecer final, pela procedência ou improcedência da acusação, e solicitará ao Presidente da Câmara a convocação de sessão para julgamento. Na sessão de julgamento, o processo será lido, integralmente, salvo decisão em contrário da Câmara e do Prefeito e, a seguir, os Vereadores que o desejarem poderão manifestar-se verbalmente, pelo tempo máximo de quinze minutos cada um, e, ao final, o denunciado, ou seu procurador, terá o prazo máximo de duas horas, para produzir sua defesa oral;
 
 X - concluída a defesa, proceder-se-á a tantas votações quantas forem as infrações articuladas na denúncia, em votação secreta, considerando-se afastado, definitivamente, do cargo, o denunciado que for declarado, pelo voto de dois terços, pelo menos, dos membros da Câmara, incurso em qualquer das infrações especificadas na denúncia;
 
@@ -1197,7 +1197,7 @@ II – zoneamento do uso do solo, impedindo que seja gerado tráfego excessivo n
 
 III – delimitação da área da unidade de vizinhança de forma a gerar uma demanda por equipamentos sociais públicos compatível com a sua capacidade de atendimento;
 
-IV – localização dos equipamentos sociais públicos, de for- ma a eliminar, para acesso de seus usuários e, especialmente crianças, gestantes e idosos, a travessia de ruas de tráfego intenso.
+IV – localização dos equipamentos sociais públicos, de forma a eliminar, para acesso de seus usuários e, especialmente crianças, gestantes e idosos, a travessia de ruas de tráfego intenso.
 
 **Art. 88** – Aplicam-se no que couber, às sedes distritais e às demais localidade situadas no meio rural do município o disposto nesta
 
@@ -1379,7 +1379,7 @@ Parágrafo Único: Para cumprimento do disposto no inciso II do caput deste arti
 
 ##### SEÇÃO III DA EDUCAÇÃO
 
-**Art. 103** – A educação, direito de todos e dever do Municí- pio, juntamente com o Estado e a União, e da família, será promovida e incentivada com a colaboração da sociedade, visando o pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.
+**Art. 103** – A educação, direito de todos e dever do Município, juntamente com o Estado e a União, e da família, será promovida e incentivada com a colaboração da sociedade, visando o pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.
 
 **Art. 104** – O ensino público municipal será ministrado com base nos seguintes princípios:
 
@@ -1457,7 +1457,7 @@ III – obras de infra-estrutura e de edificação, ainda quando realizadas para
 
 I – comprovem finalidade não lucrativa e apliquem seus excedentes financeiros em educação;
 
-II – apliquem tais recursos em programas de educação pré- escolar e de ensino fundamental;
+II – apliquem tais recursos em programas de educação pré-escolar e de ensino fundamental;
 
 III – assegurem a destinação de seu patrimônio a outra escola comunitária, filantrópica ou confessional, ou ao poder público, em caso de encerramento de suas atividades.
 
@@ -2007,7 +2007,7 @@ I – estabelecer um processo de planejamento democrático, participativo, multi
 
 II – fixar as prioridades a serem realizadas pelo município, observado o interesse público e o disposto no parágrafo único, do artigo 10 desta Lei Orgânica;
 
-III – promover o desenvolvimento do município, nos ter-mos do artigo 8º desta Lei Orgânica;
+III – promover o desenvolvimento do município, nos termos do artigo 8º desta Lei Orgânica;
 
 IV – buscar reduzir as desigualdades sociais e setoriais existentes no município;
 

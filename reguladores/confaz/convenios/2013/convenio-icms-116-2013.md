@@ -33,7 +33,7 @@ CONVÊNIO
 
 I - Convênio ICMS 26/09 , de 3 de abril de 2009, que estabelece disciplina em relação às operações com partes e peças substituídas em virtude de garantia, por empresa nacional da indústria aeronáutica, por estabelecimento de rede de comercialização de produtos aeronáuticos, por oficina reparadora ou de conserto e manutenção de aeronaves;
 
-II - Convênio ICMS 76/09 , de 3 de julho de 2009, que autoriza as unidades federadas que menciona a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins de substituição de equipamento sem requisito de MFD;
+II - Convênio ICMS 76/09 , de 3 de julho de 2009, que autoriza as unidades federadas que menciona a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins de substituição de equipamento sem requisito de MFD;
 
 III - Convênio ICMS 147/12 , de 17 de dezembro de 2012, que autoriza o Estado do Acre a conceder isenção do ICMS nas saídas internas de geladeiras, decorrentes de doação efetuada pela Companhia de Eletricidade do Acre - ELETROACRE no âmbito do Programa Eletrobrás na Comunidade.
 

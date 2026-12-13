@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 46 de 06 de julho de 1988 Modifica o artigo 10 da Lei Compl
 
 O Governador do Estado da Paraíba : Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - O artigo 10 passa a ter a seguinte re- dação: A criação de município ou distrito dependerá da
+**Art. 1º** - O artigo 10 passa a ter a seguinte redação: A criação de município ou distrito dependerá da
 
 Lei Estadual, precedida de comprovação dos requi sitos estabelecidos nas legislações federal e estadual.
 

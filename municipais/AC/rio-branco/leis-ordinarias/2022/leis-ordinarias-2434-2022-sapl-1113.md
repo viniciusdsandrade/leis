@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.riobranco.ac.leg.br/norma/1113"
 fonte_texto: "https://sapl.riobranco.ac.leg.br/ta/373/text"
 sha256_fonte: "7ade438a42cd23541103b7e916d8fa62868324a9c20d77ad6a39417e1dd82b00"
-sha256_texto: "ebb8b2a608a7526a86f6a0ebf89a93ed8550003a0d0b123fd5838af3195b8baa"
+sha256_texto: "c5a76110cdef580b04616a58beb75cb4c754fa37f519953041a922d3438e2c5b"
 capturado_em_fonte: "2026-10-21T03:40:41.382197-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -50,7 +50,7 @@ Não estão sujeitos as prescrições previstas nesta Lei as infraestruturas par
 
 Art. 3º.
 
-Para os fins de aplicação desta lei, nos termos da legislação federal vigente, observam- se as seguintes definições:
+Para os fins de aplicação desta lei, nos termos da legislação federal vigente, observam-se as seguintes definições:
 
 
 I –

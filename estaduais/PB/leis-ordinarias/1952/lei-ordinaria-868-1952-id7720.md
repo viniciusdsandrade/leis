@@ -23,7 +23,7 @@ Art. lº - Fica considerado de utilidade pública "Instituto Alice de Azevêdo",
 
 **Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes son, 30 de dezembro de 1952; 64º da Proclamação da República. JOSE AMERICO
 
-(Publicada no "Diário Oficial" de 3.1.53). ISI N° 868, de 30 de dezembro de 1952. rebennece de utilidade publica Associação dos Fientadores de Cena da Paraí- ba.
+(Publicada no "Diário Oficial" de 3.1.53). ISI N° 868, de 30 de dezembro de 1952. rebennece de utilidade publica Associação dos Fientadores de Cena da Paraíba.
 
 - 247 -
 
@@ -33,4 +33,4 @@ O GOVERNADOR DO ESTADO DA FAMAIBA:
 
 **Art. 2º** - Esta lei entrará em vigor na data de sua publicação, revogades as disposições en contrário. Palácio do Govêrno do Estado da Paraíba, em Joño Peg son, 30 de dezembro de 1952; 61º da Proclanaçno da República. JOSÉ AMORICO
 
-(Publicada no "Diário Oficinl" de 3.1.53). IEI Nº 869, de 30 de dezembro de 1952. Autoriza o Poder Executivo a ad- quirir o "Grande Hotel" de Brejo das Frei ras e dá outras providências. O COVEMMADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Dei:
+(Publicada no "Diário Oficinl" de 3.1.53). IEI Nº 869, de 30 de dezembro de 1952. Autoriza o Poder Executivo a adquirir o "Grande Hotel" de Brejo das Frei ras e dá outras providências. O COVEMMADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Dei:

@@ -21,7 +21,7 @@ DECRETO LEGISLATIVO N° 121 DE 26 DE MAIO DE 1995.
 
 Aprova o nome do Senhor Xisto 0,- 1andini para o cargo de Administrador do Município de Vale do Anari.
 
-A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔ- NIA, decreta:
+A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, decreta:
 
 **Art. 10** - Fica aprovado o nome do Senhor Xist« o,londini para o cargo de Administradordo Município de Vale do Anari.
 

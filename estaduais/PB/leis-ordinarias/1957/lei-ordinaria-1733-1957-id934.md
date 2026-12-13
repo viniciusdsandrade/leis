@@ -19,6 +19,6 @@ PEDI ALO NO D.A. 1m 151 6 ESTADO DA PARAIBA
 
 ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb. IBI N° 1.733, DE 12 DE JUNHO DE 1957. Auforisa a abertura de credito« O Bresidente da Assembléia fas saber que o Poder Legia lativo do Estado decreta e promulga a seguinte leis
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir • crédito especial de la 12.000,00 (doze nil cruzeiros) para pagamen- to, no corrente exercício, da subvenção concedida ao Diretório Aog dêmico da Faculdade de Odontologia, da Universidade da Parafba, P$ la lei n$ 1.370, de 7 de Dezembro de 1955.
+**Art. 19** - Fica o Poder Executivo autorizado a abrir • crédito especial de la 12.000,00 (doze nil cruzeiros) para pagamento, no corrente exercício, da subvenção concedida ao Diretório Aog dêmico da Faculdade de Odontologia, da Universidade da Parafba, P$ la lei n$ 1.370, de 7 de Dezembro de 1955.
 
 **Art. 20** - Esta Lei entrara en vigor na data de sua M blicação, revogadas as disposições em contrário. \* Paço da Assembléia Legislativa do Estado da Paraíba, 12 de Junho de 1957• PRESIDENHE 19 SECRETÁRIO Etanico de Opacit Ino pia 20 SECRETÁRIO

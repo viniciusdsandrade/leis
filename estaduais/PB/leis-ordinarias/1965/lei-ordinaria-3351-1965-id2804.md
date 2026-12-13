@@ -21,13 +21,13 @@ LEI N.º 3.353 , de 27 de Julho de 1965 Concede pensão à viúva e filhos de Fe
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a con ceder à viúva, dona Maria do Socôrro Donetles Araújo, e filhos me- nores Tamar e Felix Araújo Filho, do ex-vereador campinense Felix de Sousa Araújo, tragicanente desaparecido, na cidade de Campina Grande, em 1954, a pensão mensal de @ 15.000 (quinze mil cruzeiros).
+**Art. 1º** - Fica o Govêrno do Estado autorizado a con ceder à viúva, dona Maria do Socôrro Donetles Araújo, e filhos menores Tamar e Felix Araújo Filho, do ex-vereador campinense Felix de Sousa Araújo, tragicanente desaparecido, na cidade de Campina Grande, em 1954, a pensão mensal de @ 15.000 (quinze mil cruzeiros).
 
 **§ 10** - O benefício de que trata êste artigo será di vidido, metade para a viúva e metade para os filhos, em partes iguais, os quais perderão o direi to à pensão quando atingirem maioridade.
 
 **§ 20** - Ao atingirem a maioridade as partes referen tes aos filhos, reverterão, automaticamente, em favor da viúva.
 
-**Art. 2º** - Para atender ao encargo ora criado, fica, igualmente, o Chefe do Poder Executivo autorizado a abrir crédito especial até à quantia de C) 180.000 (cento e oitenta mil cruzei- ros) .
+**Art. 2º** - Para atender ao encargo ora criado, fica, igualmente, o Chefe do Poder Executivo autorizado a abrir crédito especial até à quantia de C) 180.000 (cento e oitenta mil cruzeiros) .
 
 PUBLICADO NO D. OFICIA! DESTA DATA Em 30/+\_ / 1265 cors. 30. 3.66 .w..
 

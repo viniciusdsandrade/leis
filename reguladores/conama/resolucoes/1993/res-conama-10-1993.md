@@ -24,7 +24,7 @@ Estabelece os parâmetros básicos para análise dos estágios de sucessão de M
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições
 
-Biomas que lhe são conferidas pela Lei nº 6.938, de 31 de agosto de 1981, com as alterações in- troduzidas pela Lei nº 8.028, de 12 de abril de 1990, Lei nº 8.490, de 19 de novembro de 199237, e pela Medida Provisória nº 350, de 14 de setembro de 1993, e com base no De- creto nº 99.274, de 6 de junho de 1990, e no Regimento Interno aprovado pela Resolução CONAMA nº 25, de 3 de dezembro de 198638, Considerando a deliberação contida na Resolução CONAMA nº 3, de 15 de junho de 1993, resolve:
+Biomas que lhe são conferidas pela Lei nº 6.938, de 31 de agosto de 1981, com as alterações introduzidas pela Lei nº 8.028, de 12 de abril de 1990, Lei nº 8.490, de 19 de novembro de 199237, e pela Medida Provisória nº 350, de 14 de setembro de 1993, e com base no Decreto nº 99.274, de 6 de junho de 1990, e no Regimento Interno aprovado pela Resolução CONAMA nº 25, de 3 de dezembro de 198638, Considerando a deliberação contida na Resolução CONAMA nº 3, de 15 de junho de 1993, resolve:
 
 **Art. 1o** Para efeito desta Resolução e considerando o que dispõem os artigos 3o, 6o e 7o do Decreto nº 750, de 10 de fevereiro de 1993, são estabelecidos os seguintes parâmetros básicos para análise dos estágios de sucessão da Mata Atlântica:
 
@@ -46,13 +46,13 @@ VIII - diversidade e dominância de espécies;
 
 IX - espécies vegetais indicadoras.
 
-§ 1o O detalhamento dos parâmetros estabelecidos neste artigo, bem como a defini- ção dos valores mensuráveis, tais como altura e diâmetro, serão definidos pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA e pelo Órgão estadual integrante do SISNAMA, no prazo de 30 dias, contados da publicação desta Resolução e submetidos à aprovação do Presidente do CONAMA, “ad referendum” do Plenário que se pronunciará na reunião ordinária subseqüente. (prazo prorrogado por 30 dias pelo art 1o da Resolução CONAMA no 11/93)
+§ 1o O detalhamento dos parâmetros estabelecidos neste artigo, bem como a definição dos valores mensuráveis, tais como altura e diâmetro, serão definidos pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA e pelo Órgão estadual integrante do SISNAMA, no prazo de 30 dias, contados da publicação desta Resolução e submetidos à aprovação do Presidente do CONAMA, “ad referendum” do Plenário que se pronunciará na reunião ordinária subseqüente. (prazo prorrogado por 30 dias pelo art 1o da Resolução CONAMA no 11/93)
 
-§ 2o Poderão também ser estabelecidos parâmetros complementares aos definidos neste artigo, notadamente a área basal e outros, desde que justificados técnica e cienti- ficamente.
+§ 2o Poderão também ser estabelecidos parâmetros complementares aos definidos neste artigo, notadamente a área basal e outros, desde que justificados técnica e cientificamente.
 
 **Art. 2o** Com base nos parâmetros indicados no artigo 1o desta Resolução, ficam definidos os seguintes conceitos:
 
-I - Vegetação Primária - vegetação de máxima expressão local, com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar signifi- cativamente suas características originais de estrutura e de espécies.
+I - Vegetação Primária - vegetação de máxima expressão local, com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies.
 
 II - Vegetação Secundária ou em Regeneração - vegetação resultante dos processos naturais de sucessão, após supressão total ou parcial da vegetação primária por ações
 
@@ -104,7 +104,7 @@ c) copas superiores, horizontalmente amplas;
 
 d) distribuição diamétrica de grande amplitude;
 
-e) epífitas, presentes em grande número de espécies e com grande abundância, prin- cipalmente na floresta ombrófila; f ) trepadeiras, geralmente lenhosas, sendo mais abundantes e ricas em espécies na floresta estacional;
+e) epífitas, presentes em grande número de espécies e com grande abundância, principalmente na floresta ombrófila; f ) trepadeiras, geralmente lenhosas, sendo mais abundantes e ricas em espécies na floresta estacional;
 
 g) serapilheira abundante;
 
@@ -120,31 +120,31 @@ m) dependendo da formação florestal, pode haver espécies dominantes.
 
 **Art. 4o** A caracterização dos estágios de regeneração da vegetação, definidos no artigo 3o, desta Resolução, não é aplicável aos ecossistemas associados às formações vegetais do domínio da Mata Atlântica, tais como manguezal, restinga, campo de altitude, brejo interiorano e encrave florestal do nordeste.
 
-**Parágrafo único.** Para as formações vegetais, referidas no caput deste artigo, à exce- ção de manguezal, aplicam-se as disposições contidas nos parágrafos 1o e 2o do artigo 1o
+**Parágrafo único.** Para as formações vegetais, referidas no caput deste artigo, à exceção de manguezal, aplicam-se as disposições contidas nos parágrafos 1o e 2o do artigo 1o
 
 desta Resolução, respeitada a legislação protetora pertinente em especial a Lei nº 4.771, de 15 de setembro de 1965, a Lei nº 5.197, de 3 de janeiro de 1967, a Lei nº 6.902, de 27 de abril de 1981, a Lei nº 6.938, de 31 de agosto de 1981, e a Resolução CONAMA nº 4, de 18 de setembro de 198539.
 
 **Art. 5o** As definições adotadas para as formações vegetais de que trata o artigo 4o, para efeito desta Resolução, são as seguintes:
 
-I - Manguezal - vegetação com influência flúvio-marinha, típica de solos limosos de regiões estuarinas e dispersão descontínua ao longo da costa brasileira, entre os Estados do Amapá e Santa Catarina. Nesse ambiente halófito, desenvolve-se uma flora especiali- zada, ora dominada por gramíneas (Spartina) e amarilidáceas (Crinum), que lhe conferem uma fisionomia herbácea, ora dominada por espécies arbóreas dos gêneros Rhizophora, Laguncularia e Avicennia. De acordo com a dominância de cada gênero, o manguezal pode ser classificado em mangue vermelho (Rhizophora), mangue branco (Laguncularia) e mangue siriúba (Avicennia), os dois primeiros colonizando os locais mais baixos e o
+I - Manguezal - vegetação com influência flúvio-marinha, típica de solos limosos de regiões estuarinas e dispersão descontínua ao longo da costa brasileira, entre os Estados do Amapá e Santa Catarina. Nesse ambiente halófito, desenvolve-se uma flora especializada, ora dominada por gramíneas (Spartina) e amarilidáceas (Crinum), que lhe conferem uma fisionomia herbácea, ora dominada por espécies arbóreas dos gêneros Rhizophora, Laguncularia e Avicennia. De acordo com a dominância de cada gênero, o manguezal pode ser classificado em mangue vermelho (Rhizophora), mangue branco (Laguncularia) e mangue siriúba (Avicennia), os dois primeiros colonizando os locais mais baixos e o
 
 Biomas terceiro os locais mais altos e mais afastados da influência das marés. Quando o mangue penetra em locais arenosos denomina-se mangue seco.
 
 II - Restinga - vegetação que recebe influência marinha, presente ao longo do litoral brasileiro, também considerada comunidade edáfica, por depender mais da natureza do solo do que do clima. Ocorre em mosaico e encontra-se em praias, cordões arenosos, dunas e depressões, apresentando de acordo com o estágio sucessional, estrato herbáceo, arbustivo e arbóreo, este último mais interiorizado.
 
-III - Campo de Altitude - vegetação típica de ambientes montano e alto-montano, com estrutura arbustiva e/ou herbácea, que ocorre geralmente nos cumes litólicos das serras com altitudes elevadas, predominando em clima subtropical ou temperado. Ca- racteriza-se por uma ruptura na seqüência natural das espécies presentes nas formações fisionômicas circunvizinhas. As comunidades florísticas próprias dessa vegetação são caracterizadas por endemismos.
+III - Campo de Altitude - vegetação típica de ambientes montano e alto-montano, com estrutura arbustiva e/ou herbácea, que ocorre geralmente nos cumes litólicos das serras com altitudes elevadas, predominando em clima subtropical ou temperado. Caracteriza-se por uma ruptura na seqüência natural das espécies presentes nas formações fisionômicas circunvizinhas. As comunidades florísticas próprias dessa vegetação são caracterizadas por endemismos.
 
-IV - Brejo Interiorano - mancha de floresta que ocorre no nordeste do País, em eleva- ções e platôs onde ventos úmidos condensam o excesso de vapor e criam um ambiente de maior umidade. É também chamado de brejo de altitude.
+IV - Brejo Interiorano - mancha de floresta que ocorre no nordeste do País, em elevações e platôs onde ventos úmidos condensam o excesso de vapor e criam um ambiente de maior umidade. É também chamado de brejo de altitude.
 
-V - Encrave Florestal do Nordeste - floresta tropical baixa, xerófita, latifoliada e decídua, que ocorre em caatinga florestal, ou mata semi-úmida decídua, higrófila e mesófila com camada arbórea fechada, constituída devido à maior umidade do ar e à maior quanti- dade de chuvas nas encostas das montanhas. Constitui uma transição para o agreste. No ecótono com a caatinga são encontradas com mais freqüência palmeiras e algumas cactáceas arbóreas.
+V - Encrave Florestal do Nordeste - floresta tropical baixa, xerófita, latifoliada e decídua, que ocorre em caatinga florestal, ou mata semi-úmida decídua, higrófila e mesófila com camada arbórea fechada, constituída devido à maior umidade do ar e à maior quantidade de chuvas nas encostas das montanhas. Constitui uma transição para o agreste. No ecótono com a caatinga são encontradas com mais freqüência palmeiras e algumas cactáceas arbóreas.
 
 **Art. 6o** Para efeito desta Resolução, e tendo em vista o disposto nos artigos 5o e 7o do Decreto no 750/93, são definidos:
 
 I - Flora e Fauna Silvestres Ameaçadas de Extinção - espécies constantes das listas oficiais do IBAMA, acrescidas de outras indicadas nas listas eventualmente elaboradas pelos órgãos ambientais dos Estados, referentes as suas respectivas biotas.
 
-II - Vegetação de Excepcional Valor Paisagístico - vegetação existente nos sítios con- siderados de excepcional valor paisagístico em legislação do Poder Público Federal, Estadual ou Municipal.
+II - Vegetação de Excepcional Valor Paisagístico - vegetação existente nos sítios considerados de excepcional valor paisagístico em legislação do Poder Público Federal, Estadual ou Municipal.
 
-III - Corredor entre Remanescentes - faixa de cobertura vegetal existente entre rema- nescentes de vegetação primária ou em estágio médio e avançado de regeneração, capaz de propiciar habitat ou servir de área de trânsito para a fauna residente nos remanescen- tes, sendo que a largura do corredor e suas demais características, serão estudadas pela Câmara Técnica Temporária para Assuntos de Mata Atlântica e sua definição se dará no prazo de 90 (noventa) dias.
+III - Corredor entre Remanescentes - faixa de cobertura vegetal existente entre remanescentes de vegetação primária ou em estágio médio e avançado de regeneração, capaz de propiciar habitat ou servir de área de trânsito para a fauna residente nos remanescentes, sendo que a largura do corredor e suas demais características, serão estudadas pela Câmara Técnica Temporária para Assuntos de Mata Atlântica e sua definição se dará no prazo de 90 (noventa) dias.
 
 IV - Entorno de Unidades de Conservação - área de cobertura vegetal contígua aos limites de Unidade de Conservação, que for proposta em seu respectivo Plano de Mane- 39 Resolução revogada pela resolução no 303/02.
 

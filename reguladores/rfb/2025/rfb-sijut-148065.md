@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/148065
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148065/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "148065"
-sha256_texto: "9247505541379913d3151d2db1218a6e9c821bda7547874be26f3c4e9f1c3ac0"
+sha256_texto: "4f135ce362c753c739189f3d657f1be2f4ccde62ac2356a510138c8b57ad5a34"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 249, de 2 de dezembro de 2025
@@ -76,7 +76,7 @@ II - de proventos de qualquer natureza, assim entendidos os acréscimos patrimon
 
 18. Em síntese, constitui fato gerador do Imposto sobre a Renda a aquisição de disponibilidade econômica ou jurídica de todo acréscimo patrimonial, de qualquer origem, independentemente da denominação que se atribua à receita ou ao rendimento – e qualquer das duas hipóteses (disponibilidade econômica ou jurídica) é bastante para configurar o fato gerador do imposto. 19. Em se tratando de tributação das pessoas físicas, como regra geral, a legislação ordinária identifica os acréscimos patrimoniais como rendimento bruto e dispõe que sobre ele incide o Imposto sobre a Renda de Pessoa Física - IRPF, à medida do recebimento – admitidas determinadas deduções, expressamente previstas (arts. 2º e 3º, § 1º, da Lei nº 7.713, de 22 de dezembro de 1988; arts. 3º, 4º e 8º da Lei nº 9.250, de 26 de dezembro de 1995; arts. 33, 34 e 66 a 76 do RIR/2018).
 
-20. Essas disposições, cabe assinalar, seguem os princípios da universalidade e da generalidade que orientam o Imposto sobre a Renda (art. 153, inciso III, e § 2º, inciso I, da Constituição Federal), os quais indicam que todas as rendas auferidas e todas as pessoas sujeitam- se ao imposto – à exceção dos casos de imunidade, isenção ou não incidência.
+20. Essas disposições, cabe assinalar, seguem os princípios da universalidade e da generalidade que orientam o Imposto sobre a Renda (art. 153, inciso III, e § 2º, inciso I, da Constituição Federal), os quais indicam que todas as rendas auferidas e todas as pessoas sujeitam-se ao imposto – à exceção dos casos de imunidade, isenção ou não incidência.
 
 21. Nos termos do acordo homologado judicialmente de que trata o presente processo (folhas 26 a 28 – item 8), a consulente e seu ex-sócio “se outorgam reciprocamente a mais ampla, irrevogável, irretratável e irrestrita quitação em relação aos direitos e obrigações decorrentes da sociedade e da sua administração, notadamente no que se refere à apuração de haveres e percebimento de honorários advocatícios contratuais, sucumbenciais, presentes e futuros” (destacou-se).
 

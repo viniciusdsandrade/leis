@@ -23,15 +23,15 @@ na, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica o Poder Executivo, através da Companhia de Habitação Popular - CEHAP, autorizado a conceder o direito real de uso, resolúvel, aos atuais ocupantes dos imóveis residenciais cons- truídos pela referida Companhia de Habitação Popular, constantes do
+Art. lQ - Fica o Poder Executivo, através da Companhia de Habitação Popular - CEHAP, autorizado a conceder o direito real de uso, resolúvel, aos atuais ocupantes dos imóveis residenciais construídos pela referida Companhia de Habitação Popular, constantes do
 
 anexo Único a esta lei.
 
-**Parágrafo único** - Uma vez levantadas as hipotecas que oneram os respectivos terrenos, constituídas em favor da Caixa Econô- mica Federal, os imóveis residenciais de que trata este artigo serão doados aos seus legítimos ocupantes.
+**Parágrafo único** - Uma vez levantadas as hipotecas que oneram os respectivos terrenos, constituídas em favor da Caixa Econômica Federal, os imóveis residenciais de que trata este artigo serão doados aos seus legítimos ocupantes.
 
-Art. 2Q - ~ o Poder Executivo autorizado a adotar as providências legais cabíveis, objetivando a doação, pela Companhia de Habitação Popular - CEHAP, aos atuais ocupantes de lotes de terre- nos dos Conjuntos Residenciais Ramadinha I, II e III, localizados na cidade de Campina Grande, neste Estado.
+Art. 2Q - ~ o Poder Executivo autorizado a adotar as providências legais cabíveis, objetivando a doação, pela Companhia de Habitação Popular - CEHAP, aos atuais ocupantes de lotes de terrenos dos Conjuntos Residenciais Ramadinha I, II e III, localizados na cidade de Campina Grande, neste Estado.
 
-Art. 3Q - O direito real de uso, concedido a título precário, e as doações autorizadas por esta lei independem de licita- ção (art. SQ, § 4Q, da Constituição Estadual).
+Art. 3Q - O direito real de uso, concedido a título precário, e as doações autorizadas por esta lei independem de licitação (art. SQ, § 4Q, da Constituição Estadual).
 
 CAE/nvs
 

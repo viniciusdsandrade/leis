@@ -17,7 +17,7 @@ GOVÊR NO DA PARAIBA
 
 LEI N. 0 5. 290 , de 17 de julho de 19 90
 
-Reconh ece de Utilida de Públic a a Comu- nidade DOCE MÃE DE DEUS, localiz ada no Conjun to Ernest o Geisel , nesta Capi- tal.
+Reconh ece de Utilida de Públic a a Comunidade DOCE MÃE DE DEUS, localiz ada no Conjun to Ernest o Geisel , nesta Capital.
 
 O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ Art. lQ - Fica reconh ecida de utilida de públic a a Co- munida de "DOCE MÃE D
 
 Art. 2Q - Esta lei entrar á em vigor na data de sua publica ção, revoga das as dispos ições em contrá rio.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 17 de julho de 1990; 102Q da Proclam ação da Repúbl ica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 17 de julho de 1990; 102Q da Proclam ação da Repúbl ica.
 
 7~r~L TARC!S IO DE MIRANDA BURITY GOVERNADOR
 

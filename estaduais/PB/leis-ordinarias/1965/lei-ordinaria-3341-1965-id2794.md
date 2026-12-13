@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.341 , de 18 de Junho de 19 65 Eleva a subvenção concedida à Associação dos Subtenentes e Sargentos da Guarnição de João Pessoa, e dá outras pro- vidências.
+LEI N.° 3.341 , de 18 de Junho de 19 65 Eleva a subvenção concedida à Associação dos Subtenentes e Sargentos da Guarnição de João Pessoa, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

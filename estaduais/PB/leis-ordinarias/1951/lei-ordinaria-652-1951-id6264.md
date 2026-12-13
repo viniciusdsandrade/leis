@@ -21,14 +21,14 @@ LEI Nº 652, de 5 de dezembro de 1951. Cria, no municipio de Guarabira, o Distri
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo dedre- ta e eu sanciono a seguinte Lei:
 
-Art. 1e - Fica criado, no municipio de Guarabi- ra, o distrito de Piloeszinho, com sede no Povoado deste nome que será elevado à categoria de Vila.
+Art. 1e - Fica criado, no municipio de Guarabira, o distrito de Piloeszinho, com sede no Povoado deste nome que será elevado à categoria de Vila.
 
-**Parágrafo único** - Ficam criados no Distrito de Pilõeszinho um cartório de registro civil de nascimentos e óbi tos e uma Sub-Delegacia de Polícia com os respectivos suplen- tes.
+**Parágrafo único** - Ficam criados no Distrito de Pilõeszinho um cartório de registro civil de nascimentos e óbi tos e uma Sub-Delegacia de Polícia com os respectivos suplentes.
 
-**Art. 29** - O distrito de Pilõeszinho terá a se- guinte delimitação: começa, ao nascente, na Serra de Pedra d' Água, no limite do distrito de Pirpirituba, e segue pelo cami- nho até a estrada que comunica Guarabira àquela cidade, daí, por um alinhamento reto até Lage de Cima, onde o rio Guarabira recebe o riacho que vem de Várzea de Cobras e continúa pelo velo dêste até Camará, no ponto em que corta a estrada, prosse guindo por esta até encontrar a divisa do distrito de Cultegi; ao sul, estender-se-á até l1mites com o distrito de Cuitegí;ao poente, até dar nas divisas do municipio de Serraria e ao nor- te com os limites do distrito de Pirpirituba, até o seu ponto de partida, na Serra "Pedra d'Água".
+**Art. 29** - O distrito de Pilõeszinho terá a seguinte delimitação: começa, ao nascente, na Serra de Pedra d' Água, no limite do distrito de Pirpirituba, e segue pelo caminho até a estrada que comunica Guarabira àquela cidade, daí, por um alinhamento reto até Lage de Cima, onde o rio Guarabira recebe o riacho que vem de Várzea de Cobras e continúa pelo velo dêste até Camará, no ponto em que corta a estrada, prosse guindo por esta até encontrar a divisa do distrito de Cultegi; ao sul, estender-se-á até l1mites com o distrito de Cuitegí;ao poente, até dar nas divisas do municipio de Serraria e ao norte com os limites do distrito de Pirpirituba, até o seu ponto de partida, na Serra "Pedra d'Água".
 
 **Art. 30** - A presente Lei entrara em vigôr a par
 
 Publicada no DIARTO OFICIAI de 8 do corrente. SECTARIA DO GOVARIO, /10-Dezembro-1951
 
-tir de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em Jo- ao Pessoa, 5 de dezembro de 1951; 630 da Proclamação da Repú- blica. Ja tens e Lima
+tir de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 5 de dezembro de 1951; 630 da Proclamação da República. Ja tens e Lima

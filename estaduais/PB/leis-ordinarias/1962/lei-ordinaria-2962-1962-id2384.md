@@ -21,9 +21,9 @@ LEI N. 2.962 , de 13 de Autoriza o Poder Executivo a subscrever o aumento de cap
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica o Poder Executivo autorizado a subs- crever o aumento de capital do Banco do Estado da Paraíba S/A , até a importância de û$ 60.000.000,00 (sessenta milhões de cru- zeiros) e abrir o crédito especial da mesma importância, com vi gência em dois exercícios.
+**Art. 1º** - Fica o Poder Executivo autorizado a subscrever o aumento de capital do Banco do Estado da Paraíba S/A , até a importância de û$ 60.000.000,00 (sessenta milhões de cruzeiros) e abrir o crédito especial da mesma importância, com vi gência em dois exercícios.
 
-**Art. 29** - Constitui disponibilidade para a abertura do crédito a que se refere o artigo anterior a proveniente do excesso de arrecadação, podendo, entretanto, o Executivo, se ne cessário, para êsse fin, contrair empréstimo ou realizar opera- ções de crédito, até a importância fixada nesta Loi.
+**Art. 29** - Constitui disponibilidade para a abertura do crédito a que se refere o artigo anterior a proveniente do excesso de arrecadação, podendo, entretanto, o Executivo, se ne cessário, para êsse fin, contrair empréstimo ou realizar operações de crédito, até a importância fixada nesta Loi.
 
 **Art. 32** - A presente lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 13 de Dezembro de 1962; 742 da Proclapação da República.
 

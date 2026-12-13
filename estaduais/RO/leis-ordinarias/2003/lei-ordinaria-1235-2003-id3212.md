@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-DE 2003. LEIN° 1235 , DE 13 DE OUTUBRO Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 822.000,00 (oito- centos e vinte e dois mil reais), no exercício corren- te.
+DE 2003. LEIN° 1235 , DE 13 DE OUTUBRO Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 822.000,00 (oitocentos e vinte e dois mil reais), no exercício corrente.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar, para o atendimento de despesas com pessoal e despesas correntes no presente exercício até o montante de R$ 822.000,00 (oi- tocentos e vinte e dois mil reais), em favor da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON, em conformidade com o Anexo I Excesso, desta Lei.
+**Art. 1°** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar, para o atendimento de despesas com pessoal e despesas correntes no presente exercício até o montante de R$ 822.000,00 (oitocentos e vinte e dois mil reais), em favor da Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia - IDARON, em conformidade com o Anexo I Excesso, desta Lei.
 
 **Art. 2°** Os recursos necessários à execução do disposto no artigo anterior decorrerão de excesso de arrecadação.
 
@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 CRÉDITO SUPLEMENTAR
 
-ANEXO I EXCESSO NATUREZA F CÓDIGO ESPECIFICAÇÃO VALOR DA N DESPESA T Agência de Defesa Sanitária Agrosilvopas- toril do Estado de Rondônia 1923.041221015.2261 Manutenção dos serviços administrativos 240.000,00 3390.3000
+ANEXO I EXCESSO NATUREZA F CÓDIGO ESPECIFICAÇÃO VALOR DA N DESPESA T Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia 1923.041221015.2261 Manutenção dos serviços administrativos 240.000,00 3390.3000
 
 300.000,0ął 3390.3900
 

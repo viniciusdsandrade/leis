@@ -51,7 +51,7 @@ V – orçamentos e documentos que atestem danos materiais;
 
 VI – quaisquer outros meios idôneos de prova que permitam a demonstração do gasto ou da necessidade decorrente da violência sofrida.
 
-**§ 1º** Os órgãos públicos que prestarem atendimento inicial à vítima deverão informá- la, de imediato, sobre a importância de manter e organizar a documentação comprobatória.
+**§ 1º** Os órgãos públicos que prestarem atendimento inicial à vítima deverão informá-la, de imediato, sobre a importância de manter e organizar a documentação comprobatória.
 
 **§ 2º** A ausência de documentação específica poderá ser suprida por outros meios de provas lícitas.
 

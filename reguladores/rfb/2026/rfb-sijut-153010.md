@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153010
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153010/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153010"
-sha256_texto: "82ed4d7af482e1a9cb8bcfa42061753d5e1c58441ff4af38f4059f47dd799291"
+sha256_texto: "e9be124dac644921d863921aa44258aa98b66c8039ca83b91226c57810430209"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -107,7 +107,7 @@ entendendo-se que apenas são comparáveis subposições do mesmo nível. Para o
 
 Seção e de Capítulo são também aplicáveis, salvo disposições em contrário.
 
-As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo- se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
+As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
 Ex 10 - Bolsas para coleta de sangue e seus componentes e bolsas de diálise peritoneal (infusão e drenagem)
 

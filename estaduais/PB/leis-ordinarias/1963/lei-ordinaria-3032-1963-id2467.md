@@ -23,8 +23,8 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica criado o Grupo Escolar do Município de Boqueirão dos Côchos.
 
-**Art. 2º** - Para a construção do referido Grupo Escolar, fica o Govêrno do Estado autorizado a abrir um crédito especial, pela Secreta- ria de Educação e Cultura, de Cr$ 700. 000, 00 (setecentos mil cruzeiros).
+**Art. 2º** - Para a construção do referido Grupo Escolar, fica o Govêrno do Estado autorizado a abrir um crédito especial, pela Secretaria de Educação e Cultura, de Cr$ 700. 000, 00 (setecentos mil cruzeiros).
 
 **Art. 3º** - O crédito a que se refere o artigo anterior te rá a vigência em dois exercícios.
 
-**Art. 4º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 23 de Abril de 1963; 759 da Proclamação da Repúbíica. cañ
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de Abril de 1963; 759 da Proclamação da Repúbíica. cañ

@@ -15,23 +15,23 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N° 220, DE 28 DE DEZEMBRO DE 1999. Cria o Conselho Estadual de Desen- volvimento Rural de Rondônia e dá outras providências.
+LEI COMPLEMENTAR N° 220, DE 28 DE DEZEMBRO DE 1999. Cria o Conselho Estadual de Desenvolvimento Rural de Rondônia e dá outras providências.
 
-O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Com- plementar:
+O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°** - Fica criado o Conselho Estadual de Desenvol- vimento Rural de Rondônia - CEDR/RO, vinculado à Secretaria de Estado da Agri- cultura e Reforma Agrária ou equivalente, integrado pelos titulares ou substitutos le- gais, dos seguintes órgãos públicos ou os que lhes vierem suceder e entidades civis:
+**Art. 1°** - Fica criado o Conselho Estadual de Desenvolvimento Rural de Rondônia - CEDR/RO, vinculado à Secretaria de Estado da Agricultura e Reforma Agrária ou equivalente, integrado pelos titulares ou substitutos legais, dos seguintes órgãos públicos ou os que lhes vierem suceder e entidades civis:
 
-I - Secretaria de Estado da Agricultura e Reforma Agrá- ria;
+I - Secretaria de Estado da Agricultura e Reforma Agrária;
 
 II - Secretaria de Estado do Desenvolvimento Ambiental;
 
-III - Secretaria de Estado do Planejamento e Coordena- ção Geral;
+III - Secretaria de Estado do Planejamento e Coordenação Geral;
 
 IV - Secretaria de Estado da Fazenda;
 
 V-VETADO;
 
-VI - Associação das Escolas Famílias Agrícolas no Esta- do de Rondônia;
+VI - Associação das Escolas Famílias Agrícolas no Estado de Rondônia;
 
 VII - Articulação Central das Associação Rurais de Ajuda Mútua;
 
@@ -41,7 +41,7 @@ Publicado no Diário Oficial n°4402 do dia 30 ' 12 199
 
 IX - Comissão Pastoral da Terra;
 
-X - Instituto Nacional de Colonização e Reforma Agrá- ria;
+X - Instituto Nacional de Colonização e Reforma Agrária;
 
 XI - Empresa Brasileira de Pesquisa Agropecuária;
 
@@ -49,19 +49,19 @@ XII - Companhia Nacional de Abastecimento - CONAB;
 
 XIII - Delegacia Federal da Agricultura e Reforma Agrária;
 
-XIV - Comissão Executiva do Plano da Lavoura Ca- caueira
+XIV - Comissão Executiva do Plano da Lavoura Cacaueira
 
-XV - Associação de Assistência Técnica e Extensão Ru- ral;
+XV - Associação de Assistência Técnica e Extensão Rural;
 
 XVI - Federação dos Trabalhadores na Agricultura do Estado de Rondônia;
 
 XVII - Federação da Agricultura do Estado de Rondônia;
 
-XVIII - Movimento dos Pequenos Agricultores do Esta- do de Rondônia;
+XVIII - Movimento dos Pequenos Agricultores do Estado de Rondônia;
 
 XIX - Organização dos Seringueiros de Rondônia;
 
-XX - Organização das Cooperativas do Estado de Ron- dônia;
+XX - Organização das Cooperativas do Estado de Rondônia;
 
 XXI - Banco do Brasil S/A;
 
@@ -73,31 +73,31 @@ XXIV - Assembléia Legislativa do Estado de Rondônia.
 
 **Art. 2°** - O Conselho Estadual de Desenvolvimento Rural de Rondônia - CEDR/RO, deliberará, por meio de Resoluções e por maioria simples dos integrantes presentes a cada reunião, tendo o Presidente voto de qualidade, em caso de empate.
 
-**Art. 3°** - O Conselho Estadual de Desenvolvimento Rural de Rondônia - CEDR/RO reunir-se-á, mensalmente, no 5° dia útil e, extraordinaria- mente, sempre que necessário, mediante convocação a ser feita pelo seu Presidente ou por 2/3 (dois terços) dos seus membros, com antecedência de 5 (cinco) dias úteis.
+**Art. 3°** - O Conselho Estadual de Desenvolvimento Rural de Rondônia - CEDR/RO reunir-se-á, mensalmente, no 5° dia útil e, extraordinariamente, sempre que necessário, mediante convocação a ser feita pelo seu Presidente ou por 2/3 (dois terços) dos seus membros, com antecedência de 5 (cinco) dias úteis.
 
 **Art. 4°** - O Conselho Estadual de Desenvolvimento Rural de Rondônia - CEDR/RO tem os seguintes objetivos gerais e específicos:
 
 I - objetivos gerais:
 
-a) promover a desconcentração da econômia e a melho- ria da qualidade de vida da população rural, interiorizando o progresso e o desenvol- vimento econômico e social;
+a) promover a desconcentração da econômia e a melhoria da qualidade de vida da população rural, interiorizando o progresso e o desenvolvimento econômico e social;
 
-b) gerar estímulos para a dinamização da vida econômi- ca, social, política e cultural dos espaços rurais, inclusive pequenos e médios centros urbanos aumentando a qualidade de vida da população;
+b) gerar estímulos para a dinamização da vida econômica, social, política e cultural dos espaços rurais, inclusive pequenos e médios centros urbanos aumentando a qualidade de vida da população;
 
 c) contribuir para a erradicação da pobreza rural;
 
 d) estimular a mudança educacional no meio rural de Rondônia, ampliando sua dotação de capital humano e social;
 
-e) estabelecer medidas que contribuam para o aumento da produção e da produtividade, de forma eficiente e competitiva, nas atividades rela- cionadas à agricultura familiar.
+e) estabelecer medidas que contribuam para o aumento da produção e da produtividade, de forma eficiente e competitiva, nas atividades relacionadas à agricultura familiar.
 
 II - Objetivos específicos:
 
 a) contribuir para a formação de novas bases políticas e institucionais, em nível local, regional e estadual, para o desenvolvimento rural do Estado;
 
-b) estabelecer ações relacionadas à criação e ampliação das oportunidades de renda das famílias na agricultura familiar dentro e fora dos as- sentamentos da reforma agrária, inclusive com atividades não-agrícolas;
+b) estabelecer ações relacionadas à criação e ampliação das oportunidades de renda das famílias na agricultura familiar dentro e fora dos assentamentos da reforma agrária, inclusive com atividades não-agrícolas;
 
 c) promover a expansão e o fortalecimento da agricultura familiar;
 
-d) estabelecer ações que assegurem a sustentabilidade social e ambiental e a viabilidade econômica das unidades familiares de produção ru- ral, com foco particular nas questões da mulher e do jovem;
+d) estabelecer ações que assegurem a sustentabilidade social e ambiental e a viabilidade econômica das unidades familiares de produção rural, com foco particular nas questões da mulher e do jovem;
 
 e) apoiar os agricultores familiares e suas organizações na formação e consolidação de mercados de qualidade, com marcas de distinção e valorização locais, regionais e estadual;
 
@@ -111,9 +111,9 @@ h) estabelecer ações para o incremento da capacidade técnico governamental e 
 
 I - elaborar e aprovar o seu Regimento Interno;
 
-II - aprovar os Planos Municipais e Regionais de Desen- volvimento Sustentável;
+II - aprovar os Planos Municipais e Regionais de Desenvolvimento Sustentável;
 
-III - elaborar e aprovar o Plano Estadual de Desenvolvi- mento Rural, integrado, principalmente, pelas ações contidas nos Planos Municipais e Regionais, envolvendo os seguintes instrumentos:
+III - elaborar e aprovar o Plano Estadual de Desenvolvimento Rural, integrado, principalmente, pelas ações contidas nos Planos Municipais e Regionais, envolvendo os seguintes instrumentos:
 
 a) créditos para a agricultura familiar;
 
@@ -133,7 +133,7 @@ h) sistema de informações para agricultura familiar; 1) proteção e gestão a
 
 j) educação, saúde, cultura e lazer;
 
-k) fortalecimento da cidadania; 1) oportunidades de negócios familiares rurais, não agrí- colas;
+k) fortalecimento da cidadania; 1) oportunidades de negócios familiares rurais, não agrícolas;
 
 m) alternativas de negócios familiares rurais, agrícolas ou não agrícolas, com focos dirigidos para a mulher e os jovens do campo;
 
@@ -141,21 +141,21 @@ n) educação ambiental.
 
 IV - aprovar os projetos relativos ao Programa Nacional de Agricultura Familiar - PRONAF-infra-estrutura e Programa Nacional de Agricultura Familiar - PRONAF - Agroindústria;
 
-V - apoiar e estimular a organização dos Conselhos Mu- nicipais e Regionais de Desenvolvimento Sustentável, bem como a capacitação dos seus membros;
+V - apoiar e estimular a organização dos Conselhos Municipais e Regionais de Desenvolvimento Sustentável, bem como a capacitação dos seus membros;
 
-VI - aprovar os projetos de obtenção de terras para a re- forma agrária;
+VI - aprovar os projetos de obtenção de terras para a reforma agrária;
 
 VII - elaborar e aprovar o Programa Estadual de Reor- denação Fundiária;
 
-VIII - examinar e aprovar os projetos vinculados ao Fun- do de Reordenação Fundiária - Banco da Terra;
+VIII - examinar e aprovar os projetos vinculados ao Fundo de Reordenação Fundiária - Banco da Terra;
 
 IX - aprovar o Programa Estadual de Regularização Fundiária, a ser apresentado pelo INCRA - Superintendência Regional de Rondônia (SR-17);
 
-X - deliberar sobre outros assuntos, matérias ou proposi- ções, apresentadas por qualquer um dos seus membros.
+X - deliberar sobre outros assuntos, matérias ou proposições, apresentadas por qualquer um dos seus membros.
 
-**Art. 6°** - O Conselho Estadual de Desenvolvimento Rural de Rondônia - CEDR/RO, para sua operacionalização, dispõe de uma Secretaria Exe- cutiva de Desenvolvimento Rural, com as seguintes atribuições:
+**Art. 6°** - O Conselho Estadual de Desenvolvimento Rural de Rondônia - CEDR/RO, para sua operacionalização, dispõe de uma Secretaria Executiva de Desenvolvimento Rural, com as seguintes atribuições:
 
-I - apoiar administrativa e operacionalmente o funciona- mento do CEDR/RO;
+I - apoiar administrativa e operacionalmente o funcionamento do CEDR/RO;
 
 II - organizar as reuniões do CEDR/RO, registrar os seus conteúdos em atas próprias, e elaborar os seus projetos de Resoluções;
 
@@ -163,13 +163,13 @@ III - mobilizar e articular as ações institucionais, públicas e privadas, rel
 
 IV - formular propostas relacionadas aos objetivos e competências do Conselho, submetendo-as à sua aprovação;
 
-V - acompanhar e avaliar a execução dos Planos, Pro- gramas e Projetos relativos à Agricultura Familiar, à Reforma Agrária e à Reordenação Fundiária, sob os enfoques da viabilidade econômica, sustentabilidade ambiental e eqüidade social;
+V - acompanhar e avaliar a execução dos Planos, Programas e Projetos relativos à Agricultura Familiar, à Reforma Agrária e à Reordenação Fundiária, sob os enfoques da viabilidade econômica, sustentabilidade ambiental e eqüidade social;
 
-VI - exercer outras atribuições assemelhadas, sob a ori- entação do Conselho.
+VI - exercer outras atribuições assemelhadas, sob a orientação do Conselho.
 
 **Art. 7°** - O apoio para o funcionamento da Secretaria Executiva de Desenvolvimento Rural é de responsabilidade da Secretaria de Estado da Agricultura e Reforma Agrária, ou o órgão que lhe vier sugeder.
 
-**Art. 8°** - O Poder Executivo regulamentará esta Lei Complementar, no prazo de 60 (sessenta) dias, após a sua publicação, inclusive quanto à remuneração dos membros da Secretaria Executiva de Desenvolvimento Ru- ral.
+**Art. 8°** - O Poder Executivo regulamentará esta Lei Complementar, no prazo de 60 (sessenta) dias, após a sua publicação, inclusive quanto à remuneração dos membros da Secretaria Executiva de Desenvolvimento Rural.
 
 **Art. 9°** - Esta Lei Complementar entra em vigor na data de sua publicação.
 

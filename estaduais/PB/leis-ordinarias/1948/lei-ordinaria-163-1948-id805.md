@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DO ESTADO DA PARAIBA
 
-LEI N. 163 de 25 de de 194 8 OUTUBRO Eleva para ($ 36.000,00 subvenção concedida ao Institu- to de Proteçao e Assistencia a infancia, da Paraíba.
+LEI N. 163 de 25 de de 194 8 OUTUBRO Eleva para ($ 36.000,00 subvenção concedida ao Instituto de Proteçao e Assistencia a infancia, da Paraíba.
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta
 
 **Art. 28** - Fica o Govêrno do Estado autoriza do a abrir o respectivo crédito, por intermédio da Secretar 1a de Educação e Saúde.
 
-**Art. 3º** - A presente lei entrará em vigor na data de sua publicação, revogadas as disposições em contrá- rio• Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de outubro de 1948; 60% da Proclamação da República. Cruel Ligueiro uttramp shaha Haci/jo Guimaraes pur pe CCT-
+**Art. 3º** - A presente lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário• Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de outubro de 1948; 60% da Proclamação da República. Cruel Ligueiro uttramp shaha Haci/jo Guimaraes pur pe CCT-
 
 Publicado no diario oficial desta data. Secretaria do Govêrno, 27 de outubro.... de 1948, SECRETARIO DO GOVERNO

@@ -371,7 +371,7 @@ II - Unidade Orçamentária 22102 - Operações Especiais, nos demais casos de e
 
 I - início de construção, ampliação, reforma, aquisição e locações ou arrendamentos de imóveis residenciais;
 
-II - aquisição de mobiliário e equipamento para unidades residenciais de representação funcional, exceto para as ocupadas pelo governador e pelo vice- governador do estado, e dos titulares dos demais Poderes, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas;
+II - aquisição de mobiliário e equipamento para unidades residenciais de representação funcional, exceto para as ocupadas pelo governador e pelo vice-governador do estado, e dos titulares dos demais Poderes, do Tribunal de Contas, do Ministério Público, da Defensoria Pública e do Ministério Público de Contas;
 
 III - clubes e associações de servidores ou quaisquer outras entidades congêneres, excetuadas creches e escolas para o atendimento pré-escolar, bem como as entidades de utilidade pública estadual com finalidade voltada ao amparo dos trabalhadores da defesa social;
 
@@ -483,7 +483,7 @@ Lei Ordinária CASA CIVIL/DATL/LEGISLATIVO 14104285 SEI 16101.000640/2024.05 / p
 
 regulamentada pelo Decreto Estadual n. 32.112 de 26 de abril de 2022, que dispõe sobre o regime jurídico das parcerias entre a administração pública e as Organizações da Sociedade Civil.
 
-**Parágrafo único.** Para fins do disposto no caput deste artigo, entende- se por:
+**Parágrafo único.** Para fins do disposto no caput deste artigo, entende-se por:
 
 I - subvenções sociais: nos termos do art. 16 da Lei n. 4.320, de 1964, atenderá as entidades privadas sem fins lucrativos que exerçam atividades de natureza continuada nas áreas de assistência social, saúde ou educação, observado o disposto no artigo 26 da Lei Complementar Federal n. 101, de 2000;
 
@@ -903,7 +903,7 @@ Já o Imposto sobre Transmissão Causa Mortis e Doação (ITCD) apresentou um ac
 
 Fonte: FIP 729 - Demonstrativo da Receita Orçada e Arrecadada /Fiplan.
 
-2. CONJUNTURA ECONÔMICA, POPULACIONAL E DE DESENVOLVIMENTO DO ESTADO DE RORAIMA Roraima é o estado mais ao norte do Brasil, sendo a única unidade federativa que possui a capital localizada totalmente no hemisfério norte. Possui a segunda maior fronteira internacional do Brasil, 1.907 Km, tendo como vizinhas a Venezuela e a Guiana, países que passam por enormes transformações econômico- sociais, motivando, nos últimos anos, importantes modificações na relação com o estado de Roraima.
+2. CONJUNTURA ECONÔMICA, POPULACIONAL E DE DESENVOLVIMENTO DO ESTADO DE RORAIMA Roraima é o estado mais ao norte do Brasil, sendo a única unidade federativa que possui a capital localizada totalmente no hemisfério norte. Possui a segunda maior fronteira internacional do Brasil, 1.907 Km, tendo como vizinhas a Venezuela e a Guiana, países que passam por enormes transformações econômico-sociais, motivando, nos últimos anos, importantes modificações na relação com o estado de Roraima.
 
 Por um lado, a Venezuela passa por um processo de crise humanitária, em setembro de 2023 a ACNUR (2023) estimou que mais de 7,7 milhões de refugiados e migrantes fugiram do seu país natal e estão espalhados pelo mundo, sendo o Brasil, e mais especificamente o estado de Roraima, um dos principais destinos dessa população. Por outro lado, a Guiana, ao encontrar petróleo em seu território, se tornou o país com maior taxa de crescimento econômico do mundo nos últimos anos. As taxas de crescimento desse país foram de 43,5% em 2020, 20,1% em 2021 e 63,4% em 2022, o que corresponde a um crescimento acumulado de 181,4%, de acordo com o Banco Mundial (2023). Para se ter a magnitude correta desse número, a Irlanda é a segunda nação que mais cresceu no acumulado do período e sua taxa de crescimento foi de 34,3%.
 
@@ -3707,7 +3707,7 @@ Anexo RELATÓRIO DO IPER (14104366) SEI 16101.000640/2024.05 / pg. 177
 
 SPSM Relatório Avaliação Atuarial Anual Fevereiro/2024.
 
-Através da experiência verificada, ano a ano, e das consequentes constatações tomar- se-ão as devidas providências para acertar quaisquer desvios de percurso ocorridos neste Plano.
+Através da experiência verificada, ano a ano, e das consequentes constatações tomar-se-ão as devidas providências para acertar quaisquer desvios de percurso ocorridos neste Plano.
 
 A presente Avaliação tomou por base os dados cadastrais e outras informações fornecidas pela administração técnica do Instituto objeto desta avaliação.
 

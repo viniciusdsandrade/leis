@@ -23,13 +23,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica criado no Município de Salgado de São Félix o Distrito de FEIRA NOVA, com sede no povoado de igual nome.
 
-**Art. 29** - O Distrito ora instituído terá os seguin- tes limites:
+**Art. 29** - O Distrito ora instituído terá os seguintes limites:
 
-a) - Ao Norte, com as Serras do Serrote Verme- lho, Serra do Baixio e Serra do Bode no Município Sede;
+a) - Ao Norte, com as Serras do Serrote Vermelho, Serra do Baixio e Serra do Bode no Município Sede;
 
 b) - Ao Sul, pelos municípios de Macaparana e Timbaúba, no estado de Pernambuco;
 
-c) - ao Leste, com a Serra do Aburã e o Municí- pio de S. de São Felix;
+c) - ao Leste, com a Serra do Aburã e o Município de S. de São Felix;
 
 d) - A Oeste, com a Serra do Bico no município de Natuba.
 

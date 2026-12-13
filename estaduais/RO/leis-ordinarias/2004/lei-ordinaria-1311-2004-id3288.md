@@ -17,8 +17,8 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
-LEI N° 1311, DE 01 DE ABRIL DE 2004. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Proje- to de Lei que "Institui os dias do Policial Militar e do Bombeiro Militar do Estado de Rondônia". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7º do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+LEI N° 1311, DE 01 DE ABRIL DE 2004. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Institui os dias do Policial Militar e do Bombeiro Militar do Estado de Rondônia". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7º do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Ficam instituídos, no âmbito do Estado de Rondônia, os dias do Policial Militar e do Bom- beiro Militar, que serão comemorados, anualmente, em 11 de fevereiro e 02 de dezembro, respectivamen- te.
+**Art. 1°.** Ficam instituídos, no âmbito do Estado de Rondônia, os dias do Policial Militar e do Bombeiro Militar, que serão comemorados, anualmente, em 11 de fevereiro e 02 de dezembro, respectivamente.
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação. ASSEMBLÉIA LEGISLATIVA, 01 de abril de 2004. Deputadoce altat Oliveira Presidente

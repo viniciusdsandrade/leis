@@ -20,7 +20,7 @@ DECRETO LEGISLATIVO N° 457, DE 21 DE FEVEREIRO DE 2013.
 
 Concede Medalha do Mérito Legislativo a Senhora Virna Valéria de Paula Ribeiro.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
 **Art. 1°.** Fica concedida Medalha do Mérito Legislativo a Senhora VIRNA V ALÉ- RIA DE P AULA RIBEIRO, pelos relevantes serviços prestados ao Estado de Rondônia.
 

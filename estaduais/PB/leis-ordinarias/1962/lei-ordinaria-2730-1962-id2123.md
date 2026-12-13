@@ -21,7 +21,7 @@ LEI N.° 2.730 , de 2 de JANEIRO de 19 62 Autorza o Govêrno do Estado a ele var
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para ($36.000,00(trinta e seis mil cruzeiros) a sub- vençao concedida anteriormente ao "Gremio Artístico Cajazei rense", da cidade de Cajazeiras.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar para ($36.000,00(trinta e seis mil cruzeiros) a subvençao concedida anteriormente ao "Gremio Artístico Cajazei rense", da cidade de Cajazeiras.
 
 **Art. 2º** - As despesas decorrentes da presente Lei, constarão do Orçamento do Estado, para o exercício de 1962.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144102
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144102/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144102"
-sha256_texto: "d0bf18036fffaf95e85343a29a612d89e1af08a7de551708612a8ff530b10f41"
+sha256_texto: "27950b8ae6d8d67fae73ab4aa821b287ab3bd39eecd61aef229303c97a60f018"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98056, de 28 de fevereiro de 2025
@@ -74,7 +74,7 @@ b) As molas e folhas de molas, de metais comuns, exceto molas de relojoaria (pos
 
 c) Os artigos das posições 83.01, 83.02, 83.08 ou 83.10, bem como as molduras e espelhos, de metais comuns, da posição 83.06. Nos Capítulos 73 a 76 e 78 a 82 (exceto a posição 73.15), a referência às partes não compreende as partes de uso geral acima definidas. Ressalvadas as disposições do parágrafo precedente e da Nota 1 do Capítulo 83, as obras dos Capítulos 82 ou 83 estão excluídas dos Capítulos 72 a 76 e 78 a 81. (grifou-se)
 
-11. Assim, afastada a possibilidade de classificação do produto objeto desta consulta na Seção XVII, direciona-se a investigação classificatória para a Seção XV e, neste ponto, cumpre notar que, considerando que o latão é uma liga metálica de cobre e zinco e que aço, níquel, cobre e zinco são metais comuns, conforme Nota 3 da Seção XV da NCM/SH, abaixo reproduzida, o produto em questão é constituído, majoritariamente, por metais comuns. Por conseguinte, inicia- se a investigação classificatória pela referida Seção XV, que reúne os Capítulos 72 a 83 para tratar dos metais comuns e de suas obras.
+11. Assim, afastada a possibilidade de classificação do produto objeto desta consulta na Seção XVII, direciona-se a investigação classificatória para a Seção XV e, neste ponto, cumpre notar que, considerando que o latão é uma liga metálica de cobre e zinco e que aço, níquel, cobre e zinco são metais comuns, conforme Nota 3 da Seção XV da NCM/SH, abaixo reproduzida, o produto em questão é constituído, majoritariamente, por metais comuns. Por conseguinte, inicia-se a investigação classificatória pela referida Seção XV, que reúne os Capítulos 72 a 83 para tratar dos metais comuns e de suas obras.
 
 Nota 3 da Seção XV da NCM/SH: Na Nomenclatura, consideram-se "metais comuns": ferro fundido, ferro e aço, cobre, níquel, alumínio, chumbo, zinco, estanho, tungstênio (volfrâmio), molibdênio, tântalo, magnésio, cobalto, bismuto, cádmio, titânio, zircônio, antimônio, manganês, berílio, cromo, germânio, vanádio, gálio, háfnio (céltio), índio, nióbio (colômbio), rênio e o tálio.
 

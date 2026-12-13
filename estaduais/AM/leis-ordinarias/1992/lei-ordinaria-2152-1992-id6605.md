@@ -21,9 +21,9 @@ CONCEDE pensão especial às das viúvas dos Índios Tikunas
 
 **Art. 1º** - Fica concedida pensão especial no valor de meio salário mínimo às viúvas dos seguintes índios Tikunas falecidos no epi-sódio ocorrido em 1988: MARCUS ANÍSIOS ALBERTO, VALENTINO ERNESTO JU-LIÃO, RAIMUNDO VITORINO MARIANO, NATALINO LUCINDA JOAQUIM, JORDÃO LOU-RENÇO, ANGELITO LUCIANO MOÇAMBITE, AGRIPINO CRUZ NICANOE MLMF:. e DAVI LUCIANO MOÇAMBITE.
 
-Parágrafo Único - Para percepção do benefício de que tra-ta o “caput” deste artigo fica a viúva obrigada a comprovar essa condi-ção, junto à Secretaria de Estado da Administração, órgão responsável pelo pagamento.
+Parágrafo Único - Para percepção do benefício de que trata o “caput” deste artigo fica a viúva obrigada a comprovar essa condição, junto à Secretaria de Estado da Administração, órgão responsável pelo pagamento.
 
-**Art. 2º** - Esta Lei entrará em vigor na data da sua publi-cação.
+**Art. 2º** - Esta Lei entrará em vigor na data da sua publicação.
 
 **Art. 3º** - Revogam-se as disposições em contrário.
 

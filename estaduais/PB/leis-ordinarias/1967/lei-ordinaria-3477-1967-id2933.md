@@ -21,7 +21,7 @@ LEI N.° 3.477 , de 6 de de 19 julho Reconhece de utilidade pública e dá outra
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecido de utilidade pública o "Con tinental Esporte Clube", sociedade desportista, com sede em Varzea Nova, muni- cípio de Santa Rita.
+**Art. 19** - Fica reconhecido de utilidade pública o "Con tinental Esporte Clube", sociedade desportista, com sede em Varzea Nova, município de Santa Rita.
 
 **Parágrafo único** - A Associação de que trata êste artigo, será concedido todos os direitos, vantagens e deveres das demais entidades con gêneres existentes no território do Estado.
 

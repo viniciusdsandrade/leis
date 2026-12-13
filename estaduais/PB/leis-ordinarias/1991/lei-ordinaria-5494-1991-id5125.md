@@ -21,7 +21,7 @@ Dispõe sobre a divulgação de mensagens anti-drogas nos transportes coletivos 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte lei:
 
-**Art. 10** - Os transportes coletivos urbanos e intermu- nicipal ficam obrigados a colocar, no seu interior, em local visível, mensagens de caráter educativo, alertando a população sobre o perigo das drogas.
+**Art. 10** - Os transportes coletivos urbanos e intermunicipal ficam obrigados a colocar, no seu interior, em local visível, mensagens de caráter educativo, alertando a população sobre o perigo das drogas.
 
 **Art. 20** - Caberá à Secretaria de Segurança Pública o cumprimento do que dispõe o artigo anterior.
 
@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 30** - Caberá ao Conselho Estadual de Entorpecentes a elaboração das mensagens anti-drogas de que trata esta Lei.
 
-**Art. 4o** - Esta Lei entrará em vigor na data de sua pu- blicação.
+**Art. 4o** - Esta Lei entrará em vigor na data de sua publicação.
 
 Art. so - Revogam-se as disposições em contrário.
 

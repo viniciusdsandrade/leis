@@ -10,7 +10,7 @@ versao_texto: "compilação oficial da Câmara Municipal de Salvador, edição c
 fonte: "https://www.cms.ba.gov.br/lei-organica"
 fonte_texto: "https://www.cms.ba.gov.br/uploads/3bdae368d1a3e255c81b7f262ba1bbf6_1709038424.pdf"
 sha256_fonte: "b98d10caff6d3f9ef053b101622f6d107b4ceda01c3a0cae9f187d3ca85f9598"
-sha256_texto: "b696f7a839fafe53f507c5dc8d0e4215c5acc7e5eb985dd0998b198546a990f4"
+sha256_texto: "b3f68a6aeafa7dcabab983779b8716c4d9b3bc1a3e6a3b92a5ce2ed2363025b6"
 baixado_em: "2026-10-28"
 revogada: null
 ---
@@ -183,7 +183,7 @@ III - instituir e arrecadar tributos, fixar tarifas, estabelecer e cobrar preço
 
 IV - criar, organizar e suprimir unidades administrativas regionais, observada a legislação pertinente;
 
-V - dispor, mediante plebiscito popular, sobre qualquer alteração territorial, na forma de lei estadual, preservando sempre a continuidade e a unidade histórico- cultural do ambiente urbano;
+V - dispor, mediante plebiscito popular, sobre qualquer alteração territorial, na forma de lei estadual, preservando sempre a continuidade e a unidade histórico-cultural do ambiente urbano;
 
 VI - organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços públicos de interesse local;
 
@@ -363,7 +363,7 @@ II - ato administrativo, gratuitamente ou em condições especiais, independente
 
 **Art. 17.** Os bens objeto de concessão, permissão, cessão e autorização de uso terão atualizadas, permanentemente, suas condições contratuais, de forma que reflitam, objetivamente, remuneração ou encargo compatível com os resultados econômicos auferidos pelos respectivos beneficiários.
 
-**Art. 18.** É vedado ao Município a constituição de enfiteuse, subordinando- se às existentes, até sua extinção, as disposições da legislação federal pertinente, inclusive no tocante ao direito de resgate do aforamento.
+**Art. 18.** É vedado ao Município a constituição de enfiteuse, subordinando-se às existentes, até sua extinção, as disposições da legislação federal pertinente, inclusive no tocante ao direito de resgate do aforamento.
 
 **Art. 19.** O Município, considerado o interesse público, poderá admitir à iniciativa privada, a título oneroso, conforme o caso, o uso do subsolo ou do espaço aéreo de logradouros públicos, para a construção de passagens ou equipamentos destinados a segurança ou conforto dos transeuntes e usuários, ou para outros fins de interesse urbanístico.
 
@@ -661,7 +661,7 @@ votação for secreta, nos casos estabelecidos na Constituição da República F
 
 **Art. 41.** O Presidente, com aprovação do Plenário, poderá requisitar policiamento, que deverá ficar à sua disposição para garantir a ordem no recinto das sessões.
 
-**Art. 42.** Dependerá de proposta escrita qualquer alteração ao Regimento Interno, em 02 (duas) discussões, com interstício de 02 (dois) dias, considerando- se a matéria aprovada pelo voto da maioria absoluta da Câmara.
+**Art. 42.** Dependerá de proposta escrita qualquer alteração ao Regimento Interno, em 02 (duas) discussões, com interstício de 02 (dois) dias, considerando-se a matéria aprovada pelo voto da maioria absoluta da Câmara.
 
 **Art. 43.** A Câmara poderá ser convocada, extraordinariamente, pelo seu Presidente, nos casos de decretação de estado de sítio, estado de emergência e de intervenção federal, ou a requerimento de 2/3 (dois terços) de seus membros, ou ainda por solicitação do chefe do Poder Executivo Municipal.
 
@@ -945,7 +945,7 @@ I - a representação judicial do Município e a sua defesa extrajudicial, bem c
 
 II - dirigir e supervisionar os serviços da Procuradoria;
 
-III - avocar a defesa do Município em qualquer ação ou processo, ou atribuí- la a Procurador especialmente designado;
+III - avocar a defesa do Município em qualquer ação ou processo, ou atribuí-la a Procurador especialmente designado;
 
 IV - dirigir, supervisionar e orientar os serviços de assistência jurídica das autarquias, fundações, empresas públicas e sociedades de economia mista municipais, nas áreas de sua competência;
 
@@ -1015,7 +1015,7 @@ XII - adequação da política fiscal e financeira aos objetivos do desenvolvime
 
 XIII - recuperação dos investimentos públicos municipais, mediante contribuição de melhoria e outras cobranças que o Plano Diretor determinar, pagos diretamente ao Município pelos proprietários dos imóveis beneficiados;
 
-XIV - proteção, preservação e recuperação do meio ambiente e do patrimônio cultural, de modo a privilegiar os investimentos geradores do bem- estar geral e a fruição de bens pelos diferentes segmentos sociais;
+XIV - proteção, preservação e recuperação do meio ambiente e do patrimônio cultural, de modo a privilegiar os investimentos geradores do bem-estar geral e a fruição de bens pelos diferentes segmentos sociais;
 
 XV - adequação dos investimentos públicos aos objetivos do desenvolvimento urbano, notadamente quanto ao sistema viário, de transporte, habitação e saneamento;
 
@@ -1119,7 +1119,7 @@ m) usucapião coletivo, nos termos do § 3º do art. 169 da Constituição Estad
 
 **§ 2º** A utilização dos instrumentos de caráter tributário e financeiro se fará na forma da lei. (16) Emenda à LOM nº 16
 
-**Art. 82.** A desapropriação, a servidão administrativa, a limitação administrativa, o tombamento de bens e o direito real de concessão de uso regem- se pela legislação federal que lhes é própria.
+**Art. 82.** A desapropriação, a servidão administrativa, a limitação administrativa, o tombamento de bens e o direito real de concessão de uso regem-se pela legislação federal que lhes é própria.
 
 **§ 1º** As desapropriações poderão abranger as áreas contíguas necessárias ao desenvolvimento da obra a que se destina e as zonas que se valorizarem extraordinariamente em conseqüência da realização do serviço, devendo a declaração de utilidade pública compreendê-las, mencionando quais as indispensáveis à realização das obras e as que se destinam a posterior revenda.
 
@@ -2009,7 +2009,7 @@ II - programas de prevenção, atendimento especializado e treinamento para o tr
 
 III - facilitação do acesso aos bens e serviços coletivos, com a eliminação de preconceitos e obstáculos arquitetônicos.
 
-**Art. 181.** Compete ao Município valorizar a presença da comunidade afro- brasileira em seu território, coibindo a prática do racismo.
+**Art. 181.** Compete ao Município valorizar a presença da comunidade afro-brasileira em seu território, coibindo a prática do racismo.
 
 **Parágrafo único.** A rede municipal de ensino e os cursos de formação e aperfeiçoamento do servidor público municipal incluirão, nos seus programas, conteúdos que valorizem a participação do negro na formação histórica da cidade e da sociedade brasileira.
 
@@ -2083,7 +2083,7 @@ III - 2/4 (dois quartos) indicados, proporcionalmente, pelas entidades represent
 
 **Art. 191.** Fica criado o Fundo Municipal de Educação, sendo-lhe destinados os recursos previstos na Constituição Federal e os provenientes de outras fontes definidas em lei.
 
-**§ 1º** As verbas públicas destinadas à educação municipal nunca serão inferiores a 25% (vinte e cinco por cento) da receita de impostos, compreendidas neste percentual as verbas provenientes de transferências. Esses recursos devem voltar- se para garantir a plena satisfação da demanda de vagas e o desenvolvimento do ensino.
+**§ 1º** As verbas públicas destinadas à educação municipal nunca serão inferiores a 25% (vinte e cinco por cento) da receita de impostos, compreendidas neste percentual as verbas provenientes de transferências. Esses recursos devem voltar-se para garantir a plena satisfação da demanda de vagas e o desenvolvimento do ensino.
 
 **§ 2º** Às escolas filantrópicas, confessionais ou comunitárias, comprovadamente sem fins lucrativos e que ofereçam ensino gratuito, poderá ser destinado um percentual máximo de 3% (três por cento) dos recursos de que trata este artigo, quando a oferta de vagas na rede pública oficial for insuficiente.
 
@@ -2659,7 +2659,7 @@ DO NEGRO
 
 **Art. 282.** A rede municipal de ensino incluirá em seus programas conteúdo de valorização e participação do negro na formação histórica da sociedade brasileira.
 
-**Art. 283.** Caberá ao Município dar apoio às pesquisas sobre a cultura afro- brasileira.
+**Art. 283.** Caberá ao Município dar apoio às pesquisas sobre a cultura afro-brasileira.
 
 **Art. 284.** Sempre que for veiculada publicidade institucional, no âmbito deste
 
@@ -2701,7 +2701,7 @@ em Direito, que tenham exercido em órgão colegiado, como membros titulares, at
 
 Lei Orgânica Municipal, isonomia de remuneração e vantagens com os atuais titulares.
 
-**Art. 12.** Até que seja aprovada a Lei de Diretrizes Orçamentárias, 30% (trinta por cento), no mínimo, do orçamento da seguridade social, excluído o seguro- desemprego, serão destinados ao setor de saúde.
+**Art. 12.** Até que seja aprovada a Lei de Diretrizes Orçamentárias, 30% (trinta por cento), no mínimo, do orçamento da seguridade social, excluído o seguro-desemprego, serão destinados ao setor de saúde.
 
 **Art. 13.** Dentro de 180 (cento e oitenta) dias, a contar da promulgação desta Lei, o Município promoverá a revisão dos direitos dos servidores públicos inativos e pensionistas e a atualização dos proventos e pensões a eles devidos, a fim de ajustá-los ao disposto nesta Lei e na Constituição Federal. (36)Art. 14. REVOGADO. (36) Emenda à LOM nº 36
 

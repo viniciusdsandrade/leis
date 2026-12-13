@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/47071"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47071/47071_texto_integral.pdf"
 sha256_fonte: "8757752b709356afbdb6ea5eaf3505c63e48bb4447ff6c1821a71fbda0d9be83"
-sha256_texto: "acbc2a631071ccb09ff6918c11584cb4f2a7941a4b5b62d5281bac828b680281"
+sha256_texto: "690a1aee845050ec50f18bad5d7f49a60358c15a48354f1391b9463ab245d111"
 baixado_em: "2026-10-21"
 ---
 
@@ -25,7 +25,7 @@ O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e 
 
 **Art. 1º** A partir de 1º de abril de 2019, o valor do vale-alimentação e vale-refeição pago aos servidores da Câmara Municipal de Campinas será revisto em 7,6% (sete inteiros e seis décimos por cento), de acordo com o Índice Geral de Preços - Mercado da Fundação Getulio Vargas - IGP-M/FGV apurado no período de fevereiro de 2018 a fevereiro de 2019.
 
-**Art. 2º** A partir da competência de agosto de 2019, o vale-alimentação e o vale- refeição serão devidos também aos servidores ocupantes de cargos em comissão da Câmara Municipal de Campinas, no mesmo valor pago aos servidores efetivos.
+**Art. 2º** A partir da competência de agosto de 2019, o vale-alimentação e o vale-refeição serão devidos também aos servidores ocupantes de cargos em comissão da Câmara Municipal de Campinas, no mesmo valor pago aos servidores efetivos.
 
 **Parágrafo único.** O valor previsto no caput será pago a partir de setembro de 2019.
 

@@ -19,8 +19,8 @@ GOVÊRNO DA PARAÍBA de 19 56 LEl N. 1127 de 10 de janeiro ‚Concede auxílio a
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica concedido ao Posto de Saúde da cidade de Piancó, o auxílio de () 60.000,00 (sessenta m11 cru- zeiros), destinado à aquisição de material de instalação. Art. ?º - Fica o Governo do Estado autorizado a abrir o necessário crédito para atender à despesa desta Lei.
+**Art. 18** - Fica concedido ao Posto de Saúde da cidade de Piancó, o auxílio de () 60.000,00 (sessenta m11 cruzeiros), destinado à aquisição de material de instalação. Art. ?º - Fica o Governo do Estado autorizado a abrir o necessário crédito para atender à despesa desta Lei.
 
-**Art. 3º** - Revogam-se as disposições em contrá- rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de janeiro de 1956, 68ª da Proclamação da Re- publica.
+**Art. 3º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de janeiro de 1956, 68ª da Proclamação da Republica.
 
 PUBLICADA NO DIÁRIO DFICIAL DE 13-FEVEREIRO-1956. GABINETE CIVIL DO GOVERNADOR, 15-FEVEREIRO-1956. SECRETÁRIO DO GOVÊRNO

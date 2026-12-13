@@ -21,9 +21,9 @@ LEI N. 2.120 de 11 de Maio de 1959 Autoriza o Govêrno do Estado a conceder pens
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estada autorizado a conceder a dona Celina de Paiva Brito, viúva do ex-servidor publico esta- dual Manoel Gualberto de Brito, a pensão mensal de hum mil • qui nhentos cruzeiros (G$ 1.500,00) mensais.
+**Art. 1º** - Fica o Govêrno do Estada autorizado a conceder a dona Celina de Paiva Brito, viúva do ex-servidor publico estadual Manoel Gualberto de Brito, a pensão mensal de hum mil • qui nhentos cruzeiros (G$ 1.500,00) mensais.
 
-Art. 2ª - E, igualmente, o Govêrno do Estado autorizad o a abrir o crédito especial necessário até a importância de treze mil • quinhentos cruzeiros (0$ 13.500,00) para ocorrer às despe- sas decorrentes desta lei.
+Art. 2ª - E, igualmente, o Govêrno do Estado autorizad o a abrir o crédito especial necessário até a importância de treze mil • quinhentos cruzeiros (0$ 13.500,00) para ocorrer às despesas decorrentes desta lei.
 
 **Art. 32** - A despesa criada nesta lei constará do Orçamen to do Estado, para o exercício financeiro de 1960.
 

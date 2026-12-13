@@ -21,9 +21,9 @@ Reconhece de Utilidade Pública o Centro Livre de Arte Popular (C.L.A.P.) e dá 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder L e g is 1ativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública o Centro Livre de Arte Popular (C.L.A.P.), com sede e fÔro na cida- de de Pombal, neste Estado.
+Art. lQ - Fica reconhecida de Utilidade Pública o Centro Livre de Arte Popular (C.L.A.P.), com sede e fÔro na cidade de Pombal, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 

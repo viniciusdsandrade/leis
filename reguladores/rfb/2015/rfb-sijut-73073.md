@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/73073/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/73073/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "73073"
-sha256_texto: "c3f5df25b3631128669eb9c57831d835b2cdf8e99a0caad67a964fd2c2e9d62d"
+sha256_texto: "778f63193b8faae53df4f164898d7caf8033069f7a85cbe54870f6d505642111"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 34, de 9 de março de 2015
@@ -25,7 +25,7 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribuições q
 
 Art. 1~~º~~. HABILITADA a operar como beneficiária do Regime Especial de Incentivo para o Desenvolvimento da Infra-Estrutura (REIDI), a empresa COMPANHIA HIDRO ELÉTRICA DO SÃO FRANCISCO – CNPJ n~~º~~ 33.541.368/0001-16, domiciliada à Rua Delmiro Gouveia, 333 – San Martin – Recife/PE – 50761-901, na forma da Instrução Normativa RFB n~~º~~ 758, de 25/07/2007, conforme Portaria n~~º~~ 195, de 29 de julho de 2014, do Ministério de Minas e Energia, e, ainda, pelo que consta do processo administrativo fiscal n~~º~~ 10480.721284/2015-64.
 
-Art. 2~~º~~. O benefício no REIDI poderá ser usufruído nas aquisições e importações realizadas no período de 5 (cinco) anos contados da data da habilitação da pessoa jurídica, titular do projeto de infra- estrutura. (Lei n~~º~~ 11.488/2007, art. 5~~º~~).
+Art. 2~~º~~. O benefício no REIDI poderá ser usufruído nas aquisições e importações realizadas no período de 5 (cinco) anos contados da data da habilitação da pessoa jurídica, titular do projeto de infra-estrutura. (Lei n~~º~~ 11.488/2007, art. 5~~º~~).
 
 Art. 3~~º~~. A referida habilitação é específica para Projeto de Reforços e Melhorias em instalações de Transmissão de Energia Elétrica, compostas por: I – Linha de Transmissão, em 230 KV, Bom Jesus da Lapa II – Igaporã II: a) Recapacitação da Linha de Transmissão, em 230 KV, Bom Jesus da Lapa II – Igaporã II, com aumento da Capacidade Operativa de Longa Duração de 438 MVA para 645 MVA e da Capacidade Operativa de Curta Duração de 617 MVA para 753 MVA, discriminados no Anexo da Portaria MME n~~º~~ 415, de 10 de Julho de 2012, cujo prazo estimado para execução da obra é de 13 (treze) meses.
 

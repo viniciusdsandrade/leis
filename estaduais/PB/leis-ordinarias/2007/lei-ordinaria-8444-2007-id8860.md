@@ -35,7 +35,7 @@ li - executar as atividades de defesa civil e de mobilização previstas na Cons
 
 III - realizar perícias técnicas e perícia de incêndio e explosão em casos de sinistro;
 
-IV - prover socorro de urgência e atendimento pré- hospitalar;
+IV - prover socorro de urgência e atendimento pré-hospitalar;
 
 V - estudar, analisar, planejar, exigir e fiscalizar todos os serviços de segurança contra incêndio e pânico;
 
@@ -467,7 +467,7 @@ IV - Pelotão de Busca t ' S ah amen to.
 
 I - C'omil.IH.lo:
 
-li - Se<\_:ào tk Educ-ação Ffs il a: 111- 1° Pdol~il de r~) lll d lld o c Se rvi~'() (Guarda);
+li - Se<\_:ào tk Educação Ffs il a: 111- 1° Pdol~il de r~) lll d lld o c Se rvi~'() (Guarda);
 
 IV- 2n Pe lotão de Conut1do c Serviço (Expediente).
 

@@ -31,7 +31,7 @@ O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta
 
 **Art. 5º** - As despesas decorrentes da execução desta Resolu-' ção correrão a conta de dotação próprio consignada no orçamento vi - gente.
 
-**Art. 6º** - Esta Resolução entrará em vigor na data de sua pu- blicação e seus efeitos financeiros retroagirão a lº de setembro de - 1992, revogando-se as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA-
+**Art. 6º** - Esta Resolução entrará em vigor na data de sua publicação e seus efeitos financeiros retroagirão a lº de setembro de - 1992, revogando-se as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA-
 
 GOAS, em Maceió, 18 de setembro de 1992. MANOEL LINS PINHEIRO Presidente em Exercí cio PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA ESTA - DUAL, em Maceió, 18 de setembro de 1992. GILBERTO VILLAR TORRES Diretor Geral
 

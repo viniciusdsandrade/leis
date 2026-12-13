@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cabeceiragrande.mg.leg.br/norma/793"
 fonte_texto: "https://sapl.cabeceiragrande.mg.leg.br/ta/416/text"
 sha256_fonte: "2d3b09722dc336608a88e1a74794fc18e64db4ae231f32bf73394cebe504c02c"
-sha256_texto: "0919106966c8f5acf5ea1a12c921353ca0e59d15ed4d183a2486f5e56de5ebbd"
+sha256_texto: "2a44eb1aa83bd725c24946d1738933c9c9dd03d09cb5cd360e55e24383f89367"
 capturado_em_fonte: "2026-10-27T20:17:25.282240-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -49,7 +49,7 @@ arcar com as despesas oriundas de impostos, taxas, seguros e multas inerentes ao
 
 IV –
 
-responsabilizar- se por eventuais danos, inclusive os porventura causados a terceiros, ocorrências policiais, perícias e tudo mais, na forma do previsto no Código de Trânsito Brasileiro e legislação vigente;
+responsabilizar-se por eventuais danos, inclusive os porventura causados a terceiros, ocorrências policiais, perícias e tudo mais, na forma do previsto no Código de Trânsito Brasileiro e legislação vigente;
 
 
 V –

@@ -25,7 +25,7 @@ Cria o Distrito de São Bento e dá outras providê ncias.
 
 O Preside nte da Assemb léia Legisla tiva promulg a, nos termos do Art. 66, § ~-1, da Constit uição Federal e 35, § :!' da Constit uição Estadua l, a Lei n' 5.165, de 09 de agosto de 1989.
 
-Art. lt - Fica criado no Municíp io de Pombal, o Dis- trito Admini strativo e Judiciá rio denomin ado são Bento, cujos limi- tes são os seguint es:
+Art. lt - Fica criado no Municíp io de Pombal, o Distrito Admini strativo e Judiciá rio denomin ado são Bento, cujos limites são os seguint es:
 
 a - Ao Norte, começan do pelo MunicÍp io de Pombal e pelas propried ades "Capuch u", "Serrar ia", "Povoad o de Arruda Câmara•: "Alagad iço", "SÍtio Algodoe s" e Municíp io de Condado .
 
@@ -41,7 +41,7 @@ ASS EMB Lll:I A LEG ISLA TIV A CASA DE EPITACIO PESSOA
 
 Joãn P•~•oa · Pb.
 
-**Art. 31** - A inst alaç ão do novo Dis trito , dar- se-á a . trin ta dias após a publ icaç ão dest a Lei, pera nte o Juiz de Dire ito' da Com arca, do qual faça part e.
+**Art. 31** - A inst alaç ão do novo Dis trito , dar-se-á a . trin ta dias após a publ icaç ão dest a Lei, pera nte o Juiz de Dire ito' da Com arca, do qual faça part e.
 
 Art. 4e - Esta lei entr ará em vigo r na data de sua publ icaç ão, revo gada s as disp osiç oes em con trár io.
 

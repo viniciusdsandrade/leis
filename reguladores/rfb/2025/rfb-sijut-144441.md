@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144441
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144441/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144441"
-sha256_texto: "661803b08278ec6a00aa0d49187e5c4f2650fe42e7a5079d3b72723a72f2b490"
+sha256_texto: "03519dce5ba33dcf339606c3dd332988f990e6e1d8ec8ffa5e30282381da2514"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98133, de 19 de maio de 2025
@@ -128,7 +128,7 @@ e) Os móveis aquecidos eletricamente, do Capítulo 94.
 
 Capítulos 84 ou 85 classificam-se nestas posições. Em não havendo posição específica nestes
 
-Capítulos para o artigo em tela, passa-se para o item b) da Nota 2 da Seção XVI, especialmente o trecho que diz “Quando se possam identificar como exclusiva ou principalmente destinadas a uma máquina determinada ou a várias máquinas compreendidas numa mesma posição (mesmo nas posições 84.79 ou 85.43), as partes que não sejam as consideradas na alínea a) anterior classificam- se na posição correspondente a esta ou a estas máquinas...”, o que é exatamente o caso em estudo. As antenas são partes destinadas a equipamentos da posição 85.17. E, portanto, se classificam, naquela posição, por força da RGI 1 combinada com a Nota 2 da Seção XVI. A subposição 8517.7 – “Partes”, enquadra as partes de equipamentos da posição 85.17, e sua estrutura é a seguinte:
+Capítulos para o artigo em tela, passa-se para o item b) da Nota 2 da Seção XVI, especialmente o trecho que diz “Quando se possam identificar como exclusiva ou principalmente destinadas a uma máquina determinada ou a várias máquinas compreendidas numa mesma posição (mesmo nas posições 84.79 ou 85.43), as partes que não sejam as consideradas na alínea a) anterior classificam-se na posição correspondente a esta ou a estas máquinas...”, o que é exatamente o caso em estudo. As antenas são partes destinadas a equipamentos da posição 85.17. E, portanto, se classificam, naquela posição, por força da RGI 1 combinada com a Nota 2 da Seção XVI. A subposição 8517.7 – “Partes”, enquadra as partes de equipamentos da posição 85.17, e sua estrutura é a seguinte:
 
 8517.7 - Partes: 8517.71 -- Antenas e refletores de antenas de qualquer tipo; partes reconhecíveis como de utilização conjunta com esses artigos 8517.79.00 – Outras
 

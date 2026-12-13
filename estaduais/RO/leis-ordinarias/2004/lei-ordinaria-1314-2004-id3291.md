@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
 
-LEI N° 1314, DE 01 DE ABRIL DE 2004. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Pro- jeto de Lei que "Determina que as empresas de construção civil forneçam alimentação matinal (café da manhã) a seus trabalhadores". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7" do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+LEI N° 1314, DE 01 DE ABRIL DE 2004. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Determina que as empresas de construção civil forneçam alimentação matinal (café da manhã) a seus trabalhadores". A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7" do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Ficam as empresas de construção civil, com obras no Estado de Rondônia, obrigadas a for- necer leite, café e pão com manteiga aos trabalhadores que comparecerem com antecedência de 15 (quin- ze) minutos, ao seu primeiro turno de trabalho.
+**Art. 1°.** Ficam as empresas de construção civil, com obras no Estado de Rondônia, obrigadas a fornecer leite, café e pão com manteiga aos trabalhadores que comparecerem com antecedência de 15 (quinze) minutos, ao seu primeiro turno de trabalho.
 
 **Parágrafo único.** A presente Lei se aplica independentemente do fornecimento de vale-refeição.
 

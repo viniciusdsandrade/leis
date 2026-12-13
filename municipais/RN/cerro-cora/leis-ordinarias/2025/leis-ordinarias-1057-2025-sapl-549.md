@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cerrocora.rn.leg.br/norma/549"
 fonte_texto: "https://sapl.cerrocora.rn.leg.br/media/sapl/public/normajuridica/2025/549/lei_municipal_1057.2023.pdf"
 sha256_fonte: "32420260f80653a5bd628173a5a8fb30d08f3e2facb6251515f40f232f39d8fb"
-sha256_texto: "542c1fc3e5cfdb0c903d814dfa85b03dea4759be472f92c4693e38d152dbde6c"
+sha256_texto: "2efad2326dd484b38ad3becbad464392ca8c822fa61d313bcf15784ae0843ec8"
 baixado_em: "2026-10-16"
 ---
 
@@ -31,7 +31,7 @@ O Prefeito Municipal de Cerro Corá/RN, no uso das suas atribuições legais, fa
 
 **Art. 1º.** Fica criado o Programa MORAR MELHOR, de Habitação de Interesse Social e Regularização Fundiária, destinado as ações de construção, reconstrução, conclusão, reforma, ampliação, melhorias de unidades habitacionais e promoção de regularização fundiária e titulação das unidades e das áreas ocupadas pela população que esteja em situação de vulnerabilidade social, com abrangência em todo território do município.
 
-**Art. 2º.** Cabe ao Órgão Gestor da Política Municipal de Assistência Social coordenar, gerir e operacionalizar o Programa Morar Melhor e, em especial, executar as seguintes atividades: - cadastrar, selecionar e organizar dossiê individual das famílias a serem beneficiadas com o Programa; - supervisionar o cumprimento das exigências e promover a oferta de ações complementares, em articulação com outros órgãos públicos; - acompanhar e fiscalizar a execução do Programa, podendo utilizar- se, para tanto, de mecanismos intersetoriais; - realizar a gestão orçamentária e financeira dos benefícios concedidos pelo Programa;
+**Art. 2º.** Cabe ao Órgão Gestor da Política Municipal de Assistência Social coordenar, gerir e operacionalizar o Programa Morar Melhor e, em especial, executar as seguintes atividades: - cadastrar, selecionar e organizar dossiê individual das famílias a serem beneficiadas com o Programa; - supervisionar o cumprimento das exigências e promover a oferta de ações complementares, em articulação com outros órgãos públicos; - acompanhar e fiscalizar a execução do Programa, podendo utilizar-se, para tanto, de mecanismos intersetoriais; - realizar a gestão orçamentária e financeira dos benefícios concedidos pelo Programa;
 
 #### CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 

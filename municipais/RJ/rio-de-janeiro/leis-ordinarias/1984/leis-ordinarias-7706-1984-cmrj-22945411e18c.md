@@ -13,7 +13,7 @@ versao_texto: "texto integral HTML da base de legislação da Câmara Municipal 
 fonte: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/22945411E18CBEE703258919005F0A50?OpenDocument"
 fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/22945411E18CBEE703258919005F0A50?OpenDocument"
 sha256_fonte: "3fc16e14e460a4fcaf50f01752bebfad7a05080f4c0c985d59d500fb115133b7"
-sha256_texto: "66ec3d828e3d9afd16f631af7c30a8e560e99a74f7cc4307d0cda820b882e957"
+sha256_texto: "f061e28cb24f7753bec2d16ed8abd8986ad5cc48f1d43a6af4f5297c94d817fe"
 baixado_em: "2026-10-29"
 revogada: null
 ---
@@ -64,7 +64,7 @@ II - (...)
 
 **Art. 5º** Com o fim de atender ao disposto no art. 14 da Lei nº 7.000, de 23 de julho de 2021, a redução de alíquota estabelecida pelo artigo anterior fica condicionada ao crescimento da base de cálculo do ISSQN devido, em relação aos serviços de franquia (*franchising*) prestados pelas empresas do setor como um todo, na ordem de 10% (dez por cento) a cada cinco anos, nos vinte anos seguintes à publicação da presente Lei.
 
-**§ 1º** A verificação do adimplemento ou não da condição descrita no *caput* far- se-á por meio da comparação do período compreendido entre 1º de setembro de 2021 e 31 de agosto de 2022 (período base), devidamente corrigido pelo IPCA-e, e os períodos posteriores.
+**§ 1º** A verificação do adimplemento ou não da condição descrita no *caput* far-se-á por meio da comparação do período compreendido entre 1º de setembro de 2021 e 31 de agosto de 2022 (período base), devidamente corrigido pelo IPCA-e, e os períodos posteriores.
 
 **§ 2º** O Poder Público aferirá o cumprimento da obrigação estipulada pelo *caput* em períodos de 5 (cinco) anos, até o atingimento do prazo de vinte anos.
 

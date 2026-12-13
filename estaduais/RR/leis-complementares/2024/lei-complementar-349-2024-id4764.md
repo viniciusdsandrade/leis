@@ -255,7 +255,7 @@ IV - expedir atos de nomeação, admissão, exoneração, remoção, dispensa e 
 
 “Art. 84. [...]
 
-**§ 4º** Aos membros do Tribunal de Contas do Estado de Roraima é garantido o direito à percepção de auxílio-alimentação, auxílio-transporte e auxílio- creche, de natureza indenizatória, cuja regulamentação será reestabelecida por meio de resolução.” (NR)
+**§ 4º** Aos membros do Tribunal de Contas do Estado de Roraima é garantido o direito à percepção de auxílio-alimentação, auxílio-transporte e auxílio-creche, de natureza indenizatória, cuja regulamentação será reestabelecida por meio de resolução.” (NR)
 
 **Art. 36.** O parágrafo único, do art. 95, da Lei complementar nº 006/1994, passa a vigorar com a seguinte redação:
 

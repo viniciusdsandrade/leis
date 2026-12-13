@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guaira.pr.leg.br/norma/2062"
 fonte_texto: "https://sapl.guaira.pr.leg.br/ta/623/text"
 sha256_fonte: "58c9034fd75ec89c1aef00345d34e19b797b6e2d56181da83d9ecb0e71517eea"
-sha256_texto: "1b47bd35c0328fb1e9473f10824d0f2af9cbe2b091a197c408d67a56b6278131"
+sha256_texto: "043434c623fd2761e4b93086bef317a0f682fbe8ee7a5cecb729ea29fa24cb38"
 capturado_em_fonte: "2026-10-28T13:07:40.643141-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -641,7 +641,7 @@ haverá prioridade de acesso aos incentivos estabelecidos por esta lei, o requer
 
 § 2º
 
-a informação sistêmica de dados cadastrais e socioeconômicos, conforme regulamento estabelecido pela Câmara Técnica de Ciência, Tecnologia e Inovação é pré- requisito para participar de Arranjo Promotor de Inovação (APIs) credenciado;
+a informação sistêmica de dados cadastrais e socioeconômicos, conforme regulamento estabelecido pela Câmara Técnica de Ciência, Tecnologia e Inovação é pré-requisito para participar de Arranjo Promotor de Inovação (APIs) credenciado;
 
 
 § 3º

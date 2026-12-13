@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/17604"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2016/17604/17604_texto_integral.pdf"
 sha256_fonte: "89525693568af177bc3fed3baf25de283ed6d3da32f84479d3aba32f8e9fd0ce"
-sha256_texto: "cf351a38c394c21a6fdf548dd2700ed91ebc80591b9e477f7ce8a0542118ebfe"
+sha256_texto: "e33652cf42847f54e3f090dd14affda204fc64a20808366f66241578411f2454"
 baixado_em: "2026-12-07"
 ---
 
@@ -27,7 +27,7 @@ I-.
 
 II - GSHU - Gratificação de Serviços Hospitalares de Urgência, RAM - Representação por Atividade Médica e GTDS - Gratificação de Trabalho Diario Sequencial, para os profissionais médicos;
 
-II - GSHU - Gratificação de Serviços Hospitalares de Urgência e GDP - Gratificação de Desempenho de Produção, para os profissionais cirurgiões buco- maxilo. "
+II - GSHU - Gratificação de Serviços Hospitalares de Urgência e GDP - Gratificação de Desempenho de Produção, para os profissionais cirurgiões buco-maxilo. "
 
 **Art. 2°** Fica acrescido à Lei Complementar n° 51/2008 o parágrafo único ao artigo 55 da Lei Complementar n° 58/2008, com a seguinte redação: "Art. 55.
 

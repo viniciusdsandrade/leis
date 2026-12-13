@@ -20,13 +20,13 @@ CARTA-CIRCULAR N. 002808
 
 Dispoe sobre os encargos financeiros aplicaveis aos financiamentos do PRO- NAGRI nos periodos de 01.07.98 a 31.12.98 e 01.01.99 a 30.06.99.
 
-Comunicamos que as operacoes contratadas a partir de 01.09.87, com recursos do Programa Nacional de Assistencia a Agroin- dustria - PRONAGRI, ficam sujeitas a remuneracao pela Taxa de Juros de Longo Prazo (TJLP) acrescida de taxa efetiva de juros de:
+Comunicamos que as operacoes contratadas a partir de 01.09.87, com recursos do Programa Nacional de Assistencia a Agroindustria - PRONAGRI, ficam sujeitas a remuneracao pela Taxa de Juros de Longo Prazo (TJLP) acrescida de taxa efetiva de juros de:
 
 I - 7,04% a.a (sete inteiros e quatro centesimos por cento ao ano), no periodo de 01.07.98 a 31.12.98;
 
-II - 6,94% a.a. (seis inteiros e noventa e quatro cen- tesimos por cento ao ano), no periodo de 01.01.99 a 30.06.99.
+II - 6,94% a.a. (seis inteiros e noventa e quatro centesimos por cento ao ano), no periodo de 01.01.99 a 30.06.99.
 
-2. A remuneracao da instituicao financeira deve ser agre- gada as taxas de juros mencionadas, observados os criterios indicados no item 3 do documento n. 14 do MCA 16.
+2. A remuneracao da instituicao financeira deve ser agregada as taxas de juros mencionadas, observados os criterios indicados no item 3 do documento n. 14 do MCA 16.
 
 Brasilia, 10 de agosto de 1998.
 

@@ -21,16 +21,16 @@ LEI N.° 3.047, DE 17 DE JUNHO Cria o municipio de Mataraca e da outram pro vide
 
 O Presidente da Assembléia faz saber lativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 11** - É criado o mmicípio de Mataraca , com séde na vila do nesmo nome, que fica olevada à oategoria de cidado. Parágralo único - O município de Mataraca é cons- tituido na sua totalidade pelo território do etual distrito, que terá os memos linites.
+**Art. 11** - É criado o mmicípio de Mataraca , com séde na vila do nesmo nome, que fica olevada à oategoria de cidado. Parágralo único - O município de Mataraca é constituido na sua totalidade pelo território do etual distrito, que terá os memos linites.
 
 **Art. 20** - As eleiçoes para Prefeito, Vico-Prefei- to e Vereadores do munioipio, realizar-co-ão em data designe- da pelo Tribunal Regional Sleitoral, de acôrdo com a legisla- sao em vigor.
 
 **Parágrafo único** - Será de sete (7) o numero de Ve readores do mumicípio.
 
-**Art. 3°** - Fica extinto o Suboomiesariado de Polí- cia do antigo distrito e criado o Comissariado de Policia do municipio de Mataraca com os respectivos suplentes, na forma da legialação em vigori
+**Art. 3°** - Fica extinto o Suboomiesariado de Polícia do antigo distrito e criado o Comissariado de Policia do municipio de Mataraca com os respectivos suplentes, na forma da legialação em vigori
 
 Art. 4ª - Para ocorrer às despesas com a execução da presente Lei, fica o Poder Executivo autorizado a abrir o crédito especial necessário de 0$ 200.000,00 (duzentos mil ay zeiros).
 
 - 2-
 
-**Art. 58** - A instalação do novo mumieípio se daré com a posse dos eleitos, Prefeito, Vice-Prefeito e Vereado - res, de acórdo com o art. 88 da Ie1 Estadual n° 321, de 8 de Janeiro de 1949, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Pa- raíba, en João Possos, 17 de Junho de 196}. PRESIDENTE 1° SECRETÁRIO 28 SECRETÁRT (DECRETO LEGISTATIVO N° 542, DE 15 DE DEZEMBRO DE 1963)
+**Art. 58** - A instalação do novo mumieípio se daré com a posse dos eleitos, Prefeito, Vice-Prefeito e Vereado - res, de acórdo com o art. 88 da Ie1 Estadual n° 321, de 8 de Janeiro de 1949, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, en João Possos, 17 de Junho de 196}. PRESIDENTE 1° SECRETÁRIO 28 SECRETÁRT (DECRETO LEGISTATIVO N° 542, DE 15 DE DEZEMBRO DE 1963)

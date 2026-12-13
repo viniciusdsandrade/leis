@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; NOVA REDAÇÃO CONFORME
 fonte: "https://sapl.muriae.mg.leg.br/norma/2"
 fonte_texto: "https://sapl.muriae.mg.leg.br/media/sapl/public/normajuridica/1990/2/lei_organica_atualizada_com_emenda_48.pdf"
 sha256_fonte: "4ea1d1a9b7efec54199f7ac694562cbc124b8f3555e7d8904f888c83e0e6155f"
-sha256_texto: "574d4c8313453ee3b794777b72f0b3026921e7754be7885e565e17640531bc36"
+sha256_texto: "c70a0e919351bbb9966c919576dfa4ff9ae07e2141f38483c26e3f807f18641f"
 baixado_em: "2026-10-16"
 ---
 
@@ -577,7 +577,7 @@ Emenda 48, de 2025)
 
 I – adicionais por tempo de serviço;
 
-II – férias-prêmio, com duração de seis meses, adquiridas a cada período de dez anos de efetivo exercício público, admitida a sua conversão em espécie, por opção do servidor, ou, para efeito de aposentadoria, a contagem em dobro das não- gozadas; (NR - ADIN 1.0000.09.505501-8/000(2))⟦FIM DO TRECHO TACHADO NA FONTE⟧
+II – férias-prêmio, com duração de seis meses, adquiridas a cada período de dez anos de efetivo exercício público, admitida a sua conversão em espécie, por opção do servidor, ou, para efeito de aposentadoria, a contagem em dobro das não-gozadas; (NR - ADIN 1.0000.09.505501-8/000(2))⟦FIM DO TRECHO TACHADO NA FONTE⟧
 
 ⟦INÍCIO DO TRECHO TACHADO NA FONTE, página 16, grupo 1⟧III – assistência e previdência sociais, extensivas ao cônjuge ou companheiro e aos dependentes;
 
@@ -1725,7 +1725,7 @@ VIII - programas especiais para a recuperação da criança e de adolescentes de
 
 **Art. 133** – A educação, direito de todos, dever do Poder Público e da família, será promovido e incentivado com a colaboração da sociedade, visando o pleno desenvolvimento do cidadão, tornando-o capaz de refletir criticamente sobre a realidade e qualificando-o para o trabalho.
 
-**§ 1º** – É dever do Município promover prioritariamente o atendimento pedagógico em creches, a educação pré- escolar e o ensino fundamental, além de expandir o ensino médio com a participação da sociedade e cooperação técnica e financeira da União e do Estado.
+**§ 1º** – É dever do Município promover prioritariamente o atendimento pedagógico em creches, a educação pré-escolar e o ensino fundamental, além de expandir o ensino médio com a participação da sociedade e cooperação técnica e financeira da União e do Estado.
 
 **§ 2** – Compete ao Poder Público criar e manter creches para atendimento aos filhos menores de seus servidores, bem como subvencionar creches comunitária, em percentual proporcional ao atendimento deles.
 
@@ -2105,7 +2105,7 @@ I – formulação e execução do planejamento urbano;
 
 II – cumprimento da função social de propriedades;
 
-III – distribuição especial adequada da população, das atividades sócio- econômicos, da infra-estrutura básica e dos equipamentos urbanos e comunitários;
+III – distribuição especial adequada da população, das atividades sócio-econômicos, da infra-estrutura básica e dos equipamentos urbanos e comunitários;
 
 IV – integração e complementaridade das atividades urbanas e rurais;
 
@@ -2177,7 +2177,7 @@ V – estimativa preliminar do montante de investimentos e dotações financeira
 
 **§ 2º** - Os orçamentos, as diretrizes orçamentárias e o plano plurianual serão compatibilizados com as prioridades e metas estabelecidas no Plano Diretor.
 
-**Art. 176** – Os serviços de utilidades pública, principalmente os de infra- estrutura, transporte e saneamento básico, mesmo de abrangência supra-municipal, deverão estar em consonância com o Plano Diretor.
+**Art. 176** – Os serviços de utilidades pública, principalmente os de infra-estrutura, transporte e saneamento básico, mesmo de abrangência supra-municipal, deverão estar em consonância com o Plano Diretor.
 
 **Art. 177** – O Plano Diretor estabelecerá áreas específicas conforme suas características, tais como:
 
@@ -2285,7 +2285,7 @@ IV – projeto de energia alternativa e capitação e armazenamento das precipit
 
 **§ 2º** - Na desapropriação de área habitacional, decorrente de obra pública ou na desocupação da área de risco, o Poder Público é obrigado a promover reassentamento da população desalojada.
 
-**§ 3º** - Na implantação de conjunto habitacional com mais de duzentas unidades é obrigatória a apresentação de relatório de impacto ambiental e econômico- social, e assegurada a sua discussão em audiências públicas.
+**§ 3º** - Na implantação de conjunto habitacional com mais de duzentas unidades é obrigatória a apresentação de relatório de impacto ambiental e econômico-social, e assegurada a sua discussão em audiências públicas.
 
 **Art. 185** – O Município deverá discriminar e manter cadastro atualizado de habitações em áreas de risco, efetuando trabalho permanente de preservação.
 

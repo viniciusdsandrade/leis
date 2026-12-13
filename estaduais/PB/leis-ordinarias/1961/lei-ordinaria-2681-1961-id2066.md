@@ -25,7 +25,7 @@ tendo. por séde a atual vila do mesmo nome, élevada à oategoria oidade.
 
 **Parágrafo único** - O municípiO de, ~queirão dos Cochos. preende o terri t6rio do distrito do mesmo Dome e terá os 11mi tes - constantes da Lei na 318, de 7 de janeiro de 1949. . -
 
-**Art. 21** \_ As eleiçoes para Prefeito, Vice-Plefeit~. readores do novomunic!pio realizar-se-ão em data fixada pelo Tri- bunal Eleitoral de ac8rdo oom o art. 17, da Lei Estadual nl! 321,de
+**Art. 21** \_ As eleiçoes para Prefeito, Vice-Plefeit~. readores do novomunic!pio realizar-se-ão em data fixada pelo Tribunal Eleitoral de ac8rdo oom o art. 17, da Lei Estadual nl! 321,de
 
 e de Janeiro de 1949. - Parágrafo únioo - Será de sete (7) o número de Vereade - rea 1 Câmara Munioipal do munioípio ora ori«ao.
 

@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - Fica reconhecida de Utilidade Pública a FUNDAÇÃO MENINO DE ENGENHO, com sede e foro na Cidade de Pilar, deste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publica- ção.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , de julho de 1988; 1000 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Lira dos Santos Lima waldyr Secretario da Justiça Solon Henriques de sá e Benevides Secretário Chefe do Gabinete Civil
 

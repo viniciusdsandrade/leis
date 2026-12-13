@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 
 Aprova a apresentação de Proposta de
 
-Emenda à Constituição Fe-Eleral,a fim de alterar os artigos 22 e 24 cla Constituição Federal, para descentralizar competências legislativas em favor dos estados e do Dis- trito Federal.
+Emenda à Constituição Fe-Eleral,a fim de alterar os artigos 22 e 24 cla Constituição Federal, para descentralizar competências legislativas em favor dos estados e do Distrito Federal.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIMA faz saberque o Plenário aprovou e eu, presidente da Assembleia Legislativa, promulgo a seguinte Resolução Legislativa:
 

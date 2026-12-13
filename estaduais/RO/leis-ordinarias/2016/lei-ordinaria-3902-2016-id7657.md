@@ -21,7 +21,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO comunica a Vossa Excelência qu
 
 Presidente ALE/RO / RECEBIDO NA DITEL Em 08/09/2016 Horas\_ 12 : 30 Por: Dennis DEPUTADOS Major Amarante 390 Arigolândia Porto Velho/RO.
 
-LEI N° 3.902, DE 6 DE SETEMBRO DE 2016. Declara de utilidade pública a Associação Comunitária da Rádio FM dos Amigos de Alto Paraíso - ACAAP, com sede no Mu- nicípio de Alto Paraíso.
+LEI N° 3.902, DE 6 DE SETEMBRO DE 2016. Declara de utilidade pública a Associação Comunitária da Rádio FM dos Amigos de Alto Paraíso - ACAAP, com sede no Município de Alto Paraíso.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 

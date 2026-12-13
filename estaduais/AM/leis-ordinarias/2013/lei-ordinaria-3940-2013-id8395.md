@@ -27,7 +27,7 @@ ALTERA, na forma que especifica, a Lei n. 3.060, de 26 de maio de 2006, que “I
 
 **Art. 3.º** A alínea a do inciso II do artigo 6.º da Lei n. 3.060, de 26 de maio de 2006, passa a vigorar com a seguinte redação: “Art.6.º
 
-.................................................................................... (...) II - ............................................................................................. a) responsabilizar- se, junto aos Organismos Nacionais ou Internacionais, pelos expedientes e documentos necessários à movimentação da conta específica vinculada ao Programa;”
+.................................................................................... (...) II - ............................................................................................. a) responsabilizar-se, junto aos Organismos Nacionais ou Internacionais, pelos expedientes e documentos necessários à movimentação da conta específica vinculada ao Programa;”
 
 **Art. 4.º** O artigo 7.º da Lei n. 3.060, de 26 de maio de 2006, passa a vigorar com a seguinte redação: “Art.7.º As informações referentes à Unidade de Gestão do Programa dos Igarapés financiados por Organismos Financeiros Nacionais ou Internacionais somente serão divulgadas mediante autorização do Secretário de Estado de Infraestrutura ou do Coordenador Executivo da Unidade.”
 

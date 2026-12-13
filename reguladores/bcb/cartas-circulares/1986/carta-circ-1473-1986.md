@@ -48,7 +48,7 @@ b) depósitos com prazo de 12 meses ou mais: 8% a.a.
 
 4 - A rescisão de contratos de depósitos a prazo, admitida em caráter de excepcionalidade e por iniciativa do depositante, através da apresentação de motivos prementes e irrecusáveis, á decidida pela caixa econômica depositária. (Res. 909-1)
 
-5 - Nos casos de concordância da caixa econômica às rescisões nos termos do item anterior, não pode ser abonada qualquer remuneração, desde a data do contrato, cabendo- lhe abater do principal a devolver quaisquer parcelas eventualmente pagas àquele titulo. (Res. 909-11) (\*)
+5 - Nos casos de concordância da caixa econômica às rescisões nos termos do item anterior, não pode ser abonada qualquer remuneração, desde a data do contrato, cabendo-lhe abater do principal a devolver quaisquer parcelas eventualmente pagas àquele titulo. (Res. 909-11) (\*)
 
 6 - A documentação referente à rescisão de contratos de que trata o item 4 será mantida, pela caixa econômica depositária, à disposição do Banco Central, para eventual consulta. (\*)
 

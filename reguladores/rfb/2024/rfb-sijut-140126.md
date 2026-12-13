@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140126
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140126/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140126"
-sha256_texto: "82fc6aa9034a53603755fc05463520fc732f8a534599c9b5b4449ee987a23e68"
+sha256_texto: "620a8bff46914ee90bc88226690a159841d799775e6116aa294c434bbc4a2dcc"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98239, de 16 de agosto de 2024
@@ -48,7 +48,7 @@ FUNDAMENTOS
 
 Identificação da mercadoria: 2. A análise das informações prestadas e dos documentos apresentados evidencia que a mercadoria sob consulta é uma estação inteligente, comercialmente denominada “dock station”,
 
-que possibilita a comunicação em tempo real entre um drone e uma plataforma em nuvem proprietária, para controle e monitoramento remotos de missões aéreas automatizadas, com função secundária de recarga da bateria do drone após o pouso. 3. A mercadoria apresenta dimensões de 570 x 583 x 465 mm e peso de 34 kg, e contém invólucro para drone com tampa retrátil resistente a intempéries, plataforma de pouso, módulo RTK, bateria reserva, câmera de segurança, sensores ambientais diversos e sistema de ar- condicionado. 4. A dock station comunica-se com o drone via Wi-Fi (2,4 GHz, 5,1 GHz ou 5,8 GHz, com taxas de transmissão de dados entre 54 Mbit/s e 1,73 Gbit/s) e com a plataforma em nuvem via cabo Ethernet ou rede 4G.
+que possibilita a comunicação em tempo real entre um drone e uma plataforma em nuvem proprietária, para controle e monitoramento remotos de missões aéreas automatizadas, com função secundária de recarga da bateria do drone após o pouso. 3. A mercadoria apresenta dimensões de 570 x 583 x 465 mm e peso de 34 kg, e contém invólucro para drone com tampa retrátil resistente a intempéries, plataforma de pouso, módulo RTK, bateria reserva, câmera de segurança, sensores ambientais diversos e sistema de ar-condicionado. 4. A dock station comunica-se com o drone via Wi-Fi (2,4 GHz, 5,1 GHz ou 5,8 GHz, com taxas de transmissão de dados entre 54 Mbit/s e 1,73 Gbit/s) e com a plataforma em nuvem via cabo Ethernet ou rede 4G.
 
 Classificação da mercadoria: 5. A classificação fiscal de mercadorias fundamenta-se, conforme o caso, nas Regras Gerais para a Interpretação do Sistema Harmonizado (RGI) da Convenção Internacional sobre o Sistema Harmonizado de Designação e de Codificação de Mercadorias, nas Regras Gerais Complementares do Mercosul (RGC/NCM), nas Regras Gerais Complementares da Tipi (RGC/Tipi), nos pareceres de classificação do Comitê do Sistema Harmonizado da Organização Mundial das
 

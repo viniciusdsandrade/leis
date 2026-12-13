@@ -21,8 +21,8 @@ LEI NO 1,648, DE 27 DE DEZEMBRO DE 1956. sutoriza concessac de auxilio.
 
 o Presidente da Assembléia faz saber que o Poder Legia lativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conce- der um auxilio de E 50.000,00 (cinquenta m1l cruzeiros), para a cona trução do "Artezanato D. Adauto", na cidade de Areia.
+**Art. 18** - Fica o Govêrno do Estado autorizado a conceder um auxilio de E 50.000,00 (cinquenta m1l cruzeiros), para a cona trução do "Artezanato D. Adauto", na cidade de Areia.
 
 **Art. 28** - É o Govêrno do Estado autorizado a abrir, com vigência em dois exercícios, o crédito especial de C] 50.000,00 (ein quenta mil cruzeiros), destinado a cobrir a despesa ora criada.
 
-**Art. 30** - Esta lei entrara em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, ZI de Dezembro de 1956. Ram traman a Parach PRESIDENTE 18 SECRITARIO amadeir 20 SECRETÁRIO PUBLICADA NO DIARIO DO PODER LEGISLATIVO DE 1-JANEIRO-19570
+**Art. 30** - Esta lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, ZI de Dezembro de 1956. Ram traman a Parach PRESIDENTE 18 SECRITARIO amadeir 20 SECRETÁRIO PUBLICADA NO DIARIO DO PODER LEGISLATIVO DE 1-JANEIRO-19570

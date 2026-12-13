@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/27539"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/27539/27539_texto_integral.pdf"
 sha256_fonte: "0c4f9ec166c8357c9a99f9c6c552e0af413885375facfab40e3be925a796306d"
-sha256_texto: "3a012a1ca5d735abaf316de1aa2ec7d767cbb8d59a6186c3332d00fbc3e34f12"
+sha256_texto: "5cf2c6b62f7a2215123c9e6a5c360725c62f22882dd8e34e704fd236872d43c1"
 baixado_em: "2026-10-21"
 ---
 
@@ -101,7 +101,7 @@ a) aos coordenadores, 38,10% (trinta e oito vírgula dez por cento) sobre o valo
 
 b) aos preceptores de campo de estágio 23,81% (vinte e três vírgula oitenta e um por cento) sobre o valor vigente estabelecido neste artigo, incisos I e V.
 
-**§ 3º** - O pagamento a título de contribuição científica aos coordenadores de subprogramas e preceptores de campo de estágio estabelecido no parágrafo anterior condiciona- se ao exercício das atividades de coordenadoria e preceptoria não concomitantes com o horário regular de trabalho, ao cumprimento de metas de ensino e pesquisa e demais obrigações regulamentadas através de Resolução específica para tal fim, emitida pela Diretoria do Hospital Municipal Dr. Mário Gatti.
+**§ 3º** - O pagamento a título de contribuição científica aos coordenadores de subprogramas e preceptores de campo de estágio estabelecido no parágrafo anterior condiciona-se ao exercício das atividades de coordenadoria e preceptoria não concomitantes com o horário regular de trabalho, ao cumprimento de metas de ensino e pesquisa e demais obrigações regulamentadas através de Resolução específica para tal fim, emitida pela Diretoria do Hospital Municipal Dr. Mário Gatti.
 
 **§ 4º** - Os coordenadores de subprogramas e preceptores de campo de estágio serão selecionados através de processo seletivo interno, sendo o critério de escolha fundado em formação acadêmica, produção científica e experiência profissional, conforme regulamentação através de Resolução específica para tal fim, emitida pela Diretoria do Hospital Municipal Dr. Mário Gatti.
 

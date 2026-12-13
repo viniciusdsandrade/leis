@@ -18,25 +18,25 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002478
 
-Divulga o Demonstrativo do Saldo Exigi- vel - Depositos a Prazo de que trata a Circular n. 2.447, de 13.07.94, e es- clarece sobre os procedimentos a serem observados na apuracao dos saldos dia- rios.
+Divulga o Demonstrativo do Saldo Exigivel - Depositos a Prazo de que trata a Circular n. 2.447, de 13.07.94, e esclarece sobre os procedimentos a serem observados na apuracao dos saldos diarios.
 
-As instituicoes financeiras discriminadas no art. 1. da Circular n. 2.447, de 13.07.94, para efeito do recolhimento com- pulsorio/encaixe obrigatorio sobre depositos a prazo, recursos de aceites cambiais e de cedulas pignoraticias de debentures, deverao preencher o Demonstrativo do Saldo Exigivel - Depositos a Prazo, con- forme modelo anexo, cuja codificacao no Catalogo de Documentos (CA- DOC) e a seguinte:.
+As instituicoes financeiras discriminadas no art. 1. da Circular n. 2.447, de 13.07.94, para efeito do recolhimento com- pulsorio/encaixe obrigatorio sobre depositos a prazo, recursos de aceites cambiais e de cedulas pignoraticias de debentures, deverao preencher o Demonstrativo do Saldo Exigivel - Depositos a Prazo, conforme modelo anexo, cuja codificacao no Catalogo de Documentos (CA- DOC) e a seguinte:.
 
 SEGMENTO CODIGO CADOC
 
 Bancos Comerciais .................................. 20.1.1.061-9 Bancos Multiplos ................................... 26.1.1.401-1 Bancos de Desenvolvimento .......................... 22.1.1.071-0 Bancos de Investimento ............................. 24.1.1.401-3 Caixas Economicas Estaduais ........................ 36.1.1.071-3 Caixa Economica Federal ............................ 38.0.1.071-8 Sociedades de Credito, Financ. e Investimento ...... 81.1.1.401-8
 
-2. Alternativamente, as instituicoes financeiras poderao informar os dados por intermedio de correio eletronico, diretamente a Delegacia Regional a que estiver jurisdicionada, na forma do demons- trativo citado no paragrafo anterior, observada a periodicidade defi- nida no paragrafo 1. do art. 5. da referida Circular.
+2. Alternativamente, as instituicoes financeiras poderao informar os dados por intermedio de correio eletronico, diretamente a Delegacia Regional a que estiver jurisdicionada, na forma do demonstrativo citado no paragrafo anterior, observada a periodicidade definida no paragrafo 1. do art. 5. da referida Circular.
 
 3. Para efeito de apuracao dos saldos a serem informados ao Banco Central do Brasil, as despesas a apropriar de que trata o art. 2. do citado normativo deverao ser calculadas diariamente.
 
-4. Os saldos relativos as captacoes realizadas com clau- sula de rendimento pos-fixado, na hipotese de desconhecimento do in- dexador, em bases diarias, deverao ser apurados com a utilizacao do indice de remuneracao media de que trata a Resolucao n. 2.075, de 26.05.94, tanto para o periodo base quanto para todos os periodos subsequentes, ressalvado o dado referente ao ultimo dia util do mes, para o qual prevalecera o saldo do balanco/balancete.
+4. Os saldos relativos as captacoes realizadas com clausula de rendimento pos-fixado, na hipotese de desconhecimento do indexador, em bases diarias, deverao ser apurados com a utilizacao do indice de remuneracao media de que trata a Resolucao n. 2.075, de 26.05.94, tanto para o periodo base quanto para todos os periodos subsequentes, ressalvado o dado referente ao ultimo dia util do mes, para o qual prevalecera o saldo do balanco/balancete.
 
-5. O saldo diario relativo ao subtitulo 4.2.1.10.80-0 TI- TULOS DE EMISSAO PROPRIA devera ser calculado com a observancia do criterio estabelecido no paragrafo anterior, quando for o caso.
+5. O saldo diario relativo ao subtitulo 4.2.1.10.80-0 TITULOS DE EMISSAO PROPRIA devera ser calculado com a observancia do criterio estabelecido no paragrafo anterior, quando for o caso.
 
-6. A instituicao financeira cujo valor do recolhimento for igual ou inferior a R! 5.000,00 (cinco mil reais) fica isenta do recolhimento compulsorio de que se trata, estando, entretanto, obri- gada a apresentar o demonstrativo referido no paragrafo 1. desta Car- ta-Circular.
+6. A instituicao financeira cujo valor do recolhimento for igual ou inferior a R! 5.000,00 (cinco mil reais) fica isenta do recolhimento compulsorio de que se trata, estando, entretanto, obrigada a apresentar o demonstrativo referido no paragrafo 1. desta Carta-Circular.
 
-7. A instituicao financeira cujo saldo em todas as rubri- cas for igual a zero fica dispensada da apresentacao do citado de- monstrativo, permanecendo nesta condicao enquanto perdurar tal situa- cao.
+7. A instituicao financeira cujo saldo em todas as rubricas for igual a zero fica dispensada da apresentacao do citado demonstrativo, permanecendo nesta condicao enquanto perdurar tal situacao.
 
 8. Fica revogada a Carta-Circular n. 2.472, de 01.07.94.
 
@@ -106,37 +106,37 @@ Quadro - Identificacao da instituicao
 
 Campo 04 - Nome completo da instituicao.
 
-Campo 05 - Preencher com o numero de inscricao da instituicao no Ca- dastro Geral de Contribuintes do Ministerio da Fazenda
+Campo 05 - Preencher com o numero de inscricao da instituicao no Cadastro Geral de Contribuintes do Ministerio da Fazenda
 
 Quadro - Depositos a prazo
 
-Campo 06 - Preencher com a media dos saldos diarios dos depositos a prazo, no periodo de 27 a 30.06.94, deduzidas as respecti- vas despesas a apropriar.
+Campo 06 - Preencher com a media dos saldos diarios dos depositos a prazo, no periodo de 27 a 30.06.94, deduzidas as respectivas despesas a apropriar.
 
-Campo 07 - Preencher com os saldos diarios dos depositos a prazo re- lativos aos dias uteis do periodo de calculo, deduzidas as respectivas despesas a apropriar.
+Campo 07 - Preencher com os saldos diarios dos depositos a prazo relativos aos dias uteis do periodo de calculo, deduzidas as respectivas despesas a apropriar.
 
 Campo 08 - Preencher com a media dos saldos diarios registrados no campo 07.
 
-Campo 09 - Preencher com a diferenca entre a media registrada no cam- po 08 e a media informada no campo 06.
+Campo 09 - Preencher com a diferenca entre a media registrada no campo 08 e a media informada no campo 06.
 
 Quadro - Recursos de aceites cambiais
 
-Campo 10 - Preencher com a media dos saldos diarios dos aceites cam- biais, no periodo de 27 a 30.06.94, deduzidas as respecti- vas despesas a apropriar.
+Campo 10 - Preencher com a media dos saldos diarios dos aceites cambiais, no periodo de 27 a 30.06.94, deduzidas as respectivas despesas a apropriar.
 
-Campo 11 - Preencher com os saldos diarios dos aceites cambiais rela- tivos aos dias uteis do periodo de calculo, deduzidas as respectivas despesas a apropriar.
+Campo 11 - Preencher com os saldos diarios dos aceites cambiais relativos aos dias uteis do periodo de calculo, deduzidas as respectivas despesas a apropriar.
 
 Campo 12 - Preencher com a media dos saldos diarios registrados no campo 11.
 
-Campo 13 - Preencher com a diferenca entre a media registrada no cam- po 12 e a media informada no campo 10.
+Campo 13 - Preencher com a diferenca entre a media registrada no campo 12 e a media informada no campo 10.
 
 Quadro - Cedulas pignoraticias de debentures
 
-Campo 14 - Preencher com a media dos saldos diarios das cedulas pig- noraticias de debentures, no periodo de 27 a 30.06.94, de- duzidas as respectivas despesas a apropriar.
+Campo 14 - Preencher com a media dos saldos diarios das cedulas pig- noraticias de debentures, no periodo de 27 a 30.06.94, deduzidas as respectivas despesas a apropriar.
 
-Campo 15 - Preencher com os saldos diarios das cedulas pignoraticias de debentures relativos aos dias uteis do periodo de cal- culo, deduzidas as respectivas despesas a apropriar.
+Campo 15 - Preencher com os saldos diarios das cedulas pignoraticias de debentures relativos aos dias uteis do periodo de calculo, deduzidas as respectivas despesas a apropriar.
 
 Campo 16 - Preencher com a media dos saldos diarios registrados no campo 15.
 
-Campo 17 - Preencher com a diferenca entre a media registrada no cam- po 16 e a media informada no campo 14.
+Campo 17 - Preencher com a diferenca entre a media registrada no campo 16 e a media informada no campo 14.
 
 Quadro - Titulos de emissao propria
 
@@ -146,8 +146,8 @@ Campo 19 - Preencher com os saldos diarios dos titulos de emissao propria relati
 
 Campo 20 - Preencher com a media dos saldos diarios registrados no campo 19.
 
-Campo 21 - Preencher com a diferenca entre a media registrada no cam- po 20 e a media informada no campo 18.
+Campo 21 - Preencher com a diferenca entre a media registrada no campo 20 e a media informada no campo 18.
 
 Quadro - Calculo da exigibilidade
 
-Campo 22 - Preencher com o valor relativo a aplicacao da aliquota de 20% (vinte por cento) sobre o somatorio dos valores regis- trados nos campos 09, 13, 17 e 21, se positivo.
+Campo 22 - Preencher com o valor relativo a aplicacao da aliquota de 20% (vinte por cento) sobre o somatorio dos valores registrados nos campos 09, 13, 17 e 21, se positivo.

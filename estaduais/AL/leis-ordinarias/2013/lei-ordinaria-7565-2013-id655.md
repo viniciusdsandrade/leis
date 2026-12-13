@@ -19,7 +19,7 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 **Art. 1º** Fica instituído o “PLANO ESTADUAL DE ENFRENTAMENTO À VIOLÊNCIA SEXUAL INFANTO-JUVENIL”, constituído por um conjunto de princípios, objetivos e eixos estratégicos consubstanciados em metas e ações para serem implementadas no período de 2013-2016, no Estado de Alagoas, com o objetivo de prevenir a violência sexual contra crianças e adolescentes, bem como de assisti-los quando forem vitimados sexualmente, na forma dos Anexos I e II desta Lei.
 
-**Art. 2º** O Estado celebrará convênios com Municípios e entidades não- governamentais para a consecução do Plano de Enfrentamento à Violência Sexual Infanto- Juvenil, competindo:
+**Art. 2º** O Estado celebrará convênios com Municípios e entidades não-governamentais para a consecução do Plano de Enfrentamento à Violência Sexual Infanto- Juvenil, competindo:
 
 I – aos Municípios:
 
@@ -41,7 +41,7 @@ LEI Nº 7.565, DE 9 DE DEZEMBRO DE 2013.
 
 ## ANEXO I
 
-PLANO ESTADUAL DE ENFRENTAMENTO À VIOLÊNCIA SEXUAL INFANTO- JUVENIL (2013/2016)
+PLANO ESTADUAL DE ENFRENTAMENTO À VIOLÊNCIA SEXUAL INFANTO-JUVENIL (2013/2016)
 
 1. DOS PRINCÍPIOS ESTRATÉGICOS:
 

@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 - 116 -
 
-Artigo Unico - Fica o Executivo autorizado a a- brir o crédito especial até a importância de C$ 2.000.000,00 ( dois milhões de cruzeiros), com vigência em três exercícios, destinado a auxiliar a construção das Casas do Estudante de João Pessoa e Campi na Grande. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 6 de outubro de 1952; 642 da Proclamação da República.
+Artigo Unico - Fica o Executivo autorizado a abrir o crédito especial até a importância de C$ 2.000.000,00 ( dois milhões de cruzeiros), com vigência em três exercícios, destinado a auxiliar a construção das Casas do Estudante de João Pessoa e Campi na Grande. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 6 de outubro de 1952; 642 da Proclamação da República.
 
 João Jurema (Publicada no "Diário Oficial" de 9.10.52).
 
-LEI Nº 794, de 7 de outubro de 1952 Abre o crédito de G$ 300.000,00 pa- ra fins que especifica.
+LEI Nº 794, de 7 de outubro de 1952 Abre o crédito de G$ 300.000,00 para fins que especifica.
 
 Façò saber que o Poder Legislativo decreta e eu
 
-Art. lº - Fica aberto pela Secretaria da Agricul- tura, un crédito de G$ 300.000,00 (trezentos mil cruzeiros) para o pagamento dos funcionários beneficiados pela Lei n° 473, de 2 de maio de 1950, cujo quadro e relação nominal foram publicados em o Diário Oficial de 22 de setembro de 1950, em obediência ao Art. 6º da aludi da Lei.
+Art. lº - Fica aberto pela Secretaria da Agricultura, un crédito de G$ 300.000,00 (trezentos mil cruzeiros) para o pagamento dos funcionários beneficiados pela Lei n° 473, de 2 de maio de 1950, cujo quadro e relação nominal foram publicados em o Diário Oficial de 22 de setembro de 1950, em obediência ao Art. 6º da aludi da Lei.
 
 - 117 -
 
@@ -35,7 +35,7 @@ Art. lº - Fica aberto pela Secretaria da Agricul- tura, un crédito de G$ 300.0
 
 LEI N° 795 de 10 de outubro de 1952 Reconhece de utilidade pública a Escola "Abel da Silva", desta Capital.
 
-**Art. 18** - Fica reconhecida de utilidade públicaa escola denominada "Abel da Silva", situada à Avenida Cruz das Ar- mas, nesta Capital.
+**Art. 18** - Fica reconhecida de utilidade públicaa escola denominada "Abel da Silva", situada à Avenida Cruz das Armas, nesta Capital.
 
 **Art. 22** - Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de outubro de 1952; 642 da Proclamação da República.
 

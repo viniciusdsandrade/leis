@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 21 Autoriza indemnização por accidente de tra- balho. A Assembléa Legislativa do Estado decrela e eu saneciono a lei seguinte:
+LEI N. 21 Autoriza indemnização por accidente de trabalho. A Assembléa Legislativa do Estado decrela e eu saneciono a lei seguinte:
 
 **Art. 19** - Fica o Governo de atado autorizado inteiro por acol- um conto e stiscentos mil réis (1:600/000), a Antonio Umbelino por dente de trabalho em serviço do Estado.
 

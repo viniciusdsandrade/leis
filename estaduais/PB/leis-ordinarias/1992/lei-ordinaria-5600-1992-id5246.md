@@ -17,7 +17,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5. 600 , de 05 de junho de 19 92
 
-Autoriza o Poder Executivo à doar imó- vel que menciona e dá outras providên- cias.
+Autoriza o Poder Executivo à doar imóvel que menciona e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,13 +25,13 @@ Art. lQ - Fica o Poder Executivo autorizado a doar à ASSOCIAÇÃO COMUNITÃRIA 
 
 Art. 2Q - O terreno descrito no artigo precedente des tina-se a construção, pela donatária·, de um Posto de Polícia, uma creche, um ambulatório médico e um centro comunitário.
 
-Parágrafo Onico - Caso não seja dado ao terreno obje- to da doação a finalidade prevista neste artigo, no prazo máximo de 02 (dois) anos, o mesmo reverterá ao patrimônio do Estado.
+Parágrafo Onico - Caso não seja dado ao terreno objeto da doação a finalidade prevista neste artigo, no prazo máximo de 02 (dois) anos, o mesmo reverterá ao patrimônio do Estado.
 
 CAE/nvs
 
 -.i <: :A DO NO D. OFICIAL DESTA DATA la~} aJ / l'
 
--2- Art . 3Q - Fic a a Pro cur ado ria Ger al do Est ado ,atr a- ves da Pro cur ado ria do Dom ínio , aut oriz ada a ado tar as pro vid ên- cia s jud icia is e ext ra- jud icia is nec ess ária s a efe tiva ção da doa ção . -
+-2- Art . 3Q - Fic a a Pro cur ado ria Ger al do Est ado ,atr aves da Pro cur ado ria do Dom ínio , aut oriz ada a ado tar as pro vid ência s jud icia is e ext ra- jud icia is nec ess ária s a efe tiva ção da doa ção . -
 
 Art . 4Q - Est a Lei ent rar á em vig or na dat a de sua pub lica ção , rev oga das as dis pos içõ es em con trár io.
 

@@ -49,7 +49,7 @@ VI - Os Promotores de Justiça Substitutos; e
 
 VII - Mantidas as respectivas autonomias, o Procurador Geral e os Procuradores do Tribunal de Contas do Estado.
 
-**Art. 3º** - O Ministério Público é organizado em car- reira, constituída na primeira instância, pelos Promotores de Jus- tiça e na segunda, pelos Procuradores da Justiça, havendo, porém, um quadro especial integrado pelos Promotores de Justiça Substitu- tos.
+**Art. 3º** - O Ministério Público é organizado em carreira, constituída na primeira instância, pelos Promotores de Justiça e na segunda, pelos Procuradores da Justiça, havendo, porém, um quadro especial integrado pelos Promotores de Justiça Substitutos.
 
 2.
 
@@ -61,7 +61,7 @@ VII - Mantidas as respectivas autonomias, o Procurador Geral e os Procuradores d
 
 Art. 7°
 
-**§ 1º** - A nomeação em caráter efetivo para o cargo de Promotor Substituto ou inicial de carreira, dar-se-á após apro- vação em concurso público de títulos e provas, homologado pelo Con selho Superior do Ministério Público, e por ato do Governador do Estado, a quem será encaminhada lista tríplice para cada vaga, ob- servando-se o disposto no art. 96, § 2° - Constituição do Estado, em relação a Juízes, cabendo ao Conselho Superior do Ministério Pú blico promover novo concurso se solicitado pelo Governador do Esta do • $ 2°
+**§ 1º** - A nomeação em caráter efetivo para o cargo de Promotor Substituto ou inicial de carreira, dar-se-á após aprovação em concurso público de títulos e provas, homologado pelo Con selho Superior do Ministério Público, e por ato do Governador do Estado, a quem será encaminhada lista tríplice para cada vaga, observando-se o disposto no art. 96, § 2° - Constituição do Estado, em relação a Juízes, cabendo ao Conselho Superior do Ministério Pú blico promover novo concurso se solicitado pelo Governador do Esta do • $ 2°
 
 Art. 9°
 
@@ -85,7 +85,7 @@ IV - Ter menos de 40 anos de idade, salvo se o candi dato já tiver a condição
 
 3. co que, comprovadamente, residir na sede de sua Comarca, no lugar onde esteja exercendo funções não estranhas aos seus misteres, car go em comissão ou mandato legislativo.
 
-**Art. 20** - A escolha para promoção é feita dentre os titulares da entrância imediatamente inferior a do cargo vago, re- crutando-se os Procuradores dentre os membros do Ministério Públi- co de terceira entrância. Parágrafo Onico
+**Art. 20** - A escolha para promoção é feita dentre os titulares da entrância imediatamente inferior a do cargo vago, re- crutando-se os Procuradores dentre os membros do Ministério Público de terceira entrância. Parágrafo Onico
 
 **Art. 25** -
 
@@ -93,23 +93,23 @@ IV - Ter menos de 40 anos de idade, salvo se o candi dato já tiver a condição
 
 § 2°
 
-**§ 3º** - Sob pena de nulidade do respectivo ato, so - mente pode ser incluído em lista de remoção a pedido o membro do Ministério Público que, comprovadamente, residir na sede da Comar- ca, no lugar onde esteja exercendo funções não estranhas aos seus misteres, cargo em comissão ou mandato legislativo.
+**§ 3º** - Sob pena de nulidade do respectivo ato, so - mente pode ser incluído em lista de remoção a pedido o membro do Ministério Público que, comprovadamente, residir na sede da Comarca, no lugar onde esteja exercendo funções não estranhas aos seus misteres, cargo em comissão ou mandato legislativo.
 
 **Art. 45** - A Secretaria será estruturada por Decreto do Governador do Estado.
 
 **§ 1º** - Poderão ser aproveitados na Secretaria OS funcionários que nela já prestam serviços, completando-se o Quadro com funcionarios requisitados de outras repartições do Estado, e, na falta destes, por pessoal contratado em regime da CLT, até a re alização de concurso.
 
-**§ 2°** - O Secretário da Procuradoria Geral da Justi- ça e os assessores técnicos farão jus à gratificação pelo exerci- cio da função, fixada em Decreto pelo Chefe do Poder Executivo.
+**§ 2°** - O Secretário da Procuradoria Geral da Justiça e os assessores técnicos farão jus à gratificação pelo exercicio da função, fixada em Decreto pelo Chefe do Poder Executivo.
 
 **Art. 57** - Nas comarcas da Capital e de Campina Gran de, incumbe:
 
-I - Ao 1° Promotor de Justiça, funcionar como Cura- dor de Menores Abandonados e Infratores, de conformidade com
+I - Ao 1° Promotor de Justiça, funcionar como Curador de Menores Abandonados e Infratores, de conformidade com
 
 art. 50 desta Lei, exceto o inciso III.
 
 II - Ao 2º Promotor de Justiça, funcionar como Cura-
 
-4 . dor da Familia: - desquite, casamento e anulação de casamento; me- nores órfãos, interditos e ausentes, de conformidade com os arti - gos 51, 52 e 56, e, representar o Ministério Público no Conselho Penitenciário.
+4 . dor da Familia: - desquite, casamento e anulação de casamento; menores órfãos, interditos e ausentes, de conformidade com os arti - gos 51, 52 e 56, e, representar o Ministério Público no Conselho Penitenciário.
 
 III - Ao 3° Promotor de Justiça: A - Funcionar como Curador de Provedoria, resíduo, fundações, Acidentes de Trabalho, Massas Falidas e Registros Públi cos, nos termos dos artigos 53, 54 e 55. B - Como Curador de Registros Públicos:
 
@@ -121,13 +121,13 @@ c) opinar sobre dúvidas e reclamações dos serventua rios;
 
 d) exercer fiscalização permanente sobre os cartó - rios sujeitos à jurisdição do Juízo;
 
-e) promover, pelos meios judiciais próprios, anota- ções, averbações e retificações, bem como cancelamento ou restabe- lecimentos dos atos do estado civil;
+e) promover, pelos meios judiciais próprios, anotações, averbações e retificações, bem como cancelamento ou restabe- lecimentos dos atos do estado civil;
 
-f) funcionar e requerer o que for a bem da Justiça, em todos os feitos de competência dos Juizos do Registro Civil, as sistindo à tomada de novas provas, notadamente a testemunhal e re- correr, quando for o caso, das decisões neles proferidas;
+f) funcionar e requerer o que for a bem da Justiça, em todos os feitos de competência dos Juizos do Registro Civil, as sistindo à tomada de novas provas, notadamente a testemunhal e recorrer, quando for o caso, das decisões neles proferidas;
 
 IV - Ao 4° Promotor de Justiça, promover e funcionar nas ações cíveis especificadas em lei e não previstas nas competên cias anteriores e funcionar nas ações de alimentos e mandados de segurança.
 
-V - Ao 5º Promotor de Justiça, funcionar privativa- mente, nos feitos da competência do Tribunal do Júri, de conformi- dade com o art. 49, incisos I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XIII e XIV desta Lei, no que couber, e nos 'HABEAS CORPUS", quando solicitado.
+V - Ao 5º Promotor de Justiça, funcionar privativamente, nos feitos da competência do Tribunal do Júri, de conformidade com o art. 49, incisos I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XIII e XIV desta Lei, no que couber, e nos 'HABEAS CORPUS", quando solicitado.
 
 S.
 
@@ -135,13 +135,13 @@ VI - Aos 6° e 7° Promotores de Justiça, funcionarem nos demais feitos crimina
 
 **Parágrafo único** - As atribuições administrativas, pr vistas nesta Lei, tambem se estendem aos Promotores de Justiça da Capital e de Campina Grande.
 
-**Art. 58** - As Comarcas da Capital e de Campina Gran- de terão tantos Promotores de Justiça, com as competências previs- tas no inciso VI, do artigo anterior, quantas forem as varas crimi nais existentes, previstas na Organização Judiciária do Estado.
+**Art. 58** - As Comarcas da Capital e de Campina Grande terão tantos Promotores de Justiça, com as competências previstas no inciso VI, do artigo anterior, quantas forem as varas crimi nais existentes, previstas na Organização Judiciária do Estado.
 
-**Art. 65** - Os Promotores de Justiça Substitutos se - rão classificados no simbolo MP-S, com vencimentos de Cr$ 3.000,00 (três mil cruzeiros) mensais, e, quando no exercício pleno, terão as mesmas atribuições e farão jus aos mesmos vencimentos dos subs- tituidos.
+**Art. 65** - Os Promotores de Justiça Substitutos se - rão classificados no simbolo MP-S, com vencimentos de Cr$ 3.000,00 (três mil cruzeiros) mensais, e, quando no exercício pleno, terão as mesmas atribuições e farão jus aos mesmos vencimentos dos substituidos.
 
-**§ 1°** - Ficam ressalvados os direitos adquiridos dos Promotores de Justiça Substitutos efetivos, de 2a. entrância, da Capital e de Campina Grande, de que trata a Lei n° 3.322, de 04 de junho de 1965, aos quais compete atender a substituição dos titula res das respectivas Comarcas e das Comarcas visinhas, mediante de- signação do Procurador Geral da Justiça.
+**§ 1°** - Ficam ressalvados os direitos adquiridos dos Promotores de Justiça Substitutos efetivos, de 2a. entrância, da Capital e de Campina Grande, de que trata a Lei n° 3.322, de 04 de junho de 1965, aos quais compete atender a substituição dos titula res das respectivas Comarcas e das Comarcas visinhas, mediante designação do Procurador Geral da Justiça.
 
-**§ 2º** - Ficam extintos, à medida que vagarem, os car gos de Promotores de Justiça Substitutos efetivos, de segunda en- trância, de que trata o § anterior.
+**§ 2º** - Ficam extintos, à medida que vagarem, os car gos de Promotores de Justiça Substitutos efetivos, de segunda entrância, de que trata o § anterior.
 
 **Art. 66** - Nas comarcas de primeira entrância os Pro motores, serão substituídos pelos Promotores Substitutos e, na fal Justiça ta destes, pelos Adjuntos de Promotor ou por Promotor de de outra comarca de igual entrância.
 
@@ -165,11 +165,11 @@ II -
 
 **§ 1º** - Na substituição automática, será obedecida a ordem crescente da numeração dos Promotores de Justiça, sendo primeiro substituído pelo último.
 
-**§ 2º** - A substituição por designação será feita por ato do Procurador Geral da Justiça, de preferência entre Promoto - res de Justiça da mesma entrância e na impossibilidade, por Promo- tores de Justiça de entrância imediatamente inferior.
+**§ 2º** - A substituição por designação será feita por ato do Procurador Geral da Justiça, de preferência entre Promoto - res de Justiça da mesma entrância e na impossibilidade, por Promotores de Justiça de entrância imediatamente inferior.
 
-**Art. 80** - Nas Comarcas de segunda entrância em que houver apenas uma Promotoria, o Promotor será substituído por ou- tro de Comarca de igual entrância quando possível, ou por Promotor de outra entrância, tendo sempre em consideração a maior facilida- de de transporte e de comunicação. Na falta de ambos a substitui- ção será por Promotor Substituto.
+**Art. 80** - Nas Comarcas de segunda entrância em que houver apenas uma Promotoria, o Promotor será substituído por outro de Comarca de igual entrância quando possível, ou por Promotor de outra entrância, tendo sempre em consideração a maior facilidade de transporte e de comunicação. Na falta de ambos a substituição será por Promotor Substituto.
 
-**Art. 81** - O membro do Ministério Público não poderã exercer substituição plena de mais de uma Promotoria, assim como, a substituição cumulativa não poderá ultrapassar 120 (cento e vin- te) dias.
+**Art. 81** - O membro do Ministério Público não poderã exercer substituição plena de mais de uma Promotoria, assim como, a substituição cumulativa não poderá ultrapassar 120 (cento e vinte) dias.
 
 **Art. 82** - As substituições dos Advogados de Oficio serão feitas pelo Procurador Geral da Justiça.
 
@@ -187,7 +187,7 @@ II -
 
 **Parágrafo único** -
 
-**Art. 96** - Salvo para trato de interesse particular ou para a realização de cursos e estudos e licença prêmio, todas as licenças serão concedidas pelo Procurador Geral da Justiça à vista de atestado passado por medico oficial quando não exceder trinta (30) dias e à vista de laudo de Junta Médica Oficial do Es- tado, quando superior a este período. Estando o membro do Ministé rio Publico em outro Estado, o laudo médico deverá ser procedido por Junta Médica Oficial do Estado em que se encontra.
+**Art. 96** - Salvo para trato de interesse particular ou para a realização de cursos e estudos e licença prêmio, todas as licenças serão concedidas pelo Procurador Geral da Justiça à vista de atestado passado por medico oficial quando não exceder trinta (30) dias e à vista de laudo de Junta Médica Oficial do Estado, quando superior a este período. Estando o membro do Ministé rio Publico em outro Estado, o laudo médico deverá ser procedido por Junta Médica Oficial do Estado em que se encontra.
 
 **Parágrafo único** - .
 
@@ -225,7 +225,7 @@ I - infração à ética funcional;
 
 II - desrespeito para com os órgãos do Ministério Pú blico da superior instância;
 
-III - desobediência às determinações especiais emana- das dos órgãos superiores;
+III - desobediência às determinações especiais emanadas dos órgãos superiores;
 
 IV - reincidência em falta passível da pena de adver tência.
 
@@ -233,13 +233,13 @@ IV - reincidência em falta passível da pena de adver tência.
 
 I - reincidência em falta passivel da pena de censu ra;
 
-II - desobediência ao disposto no inciso II do arti- go 103, desta Lei;
+II - desobediência ao disposto no inciso II do artigo 103, desta Lei;
 
-III - prática reiterada de falta punível com pena de advertência. Parágrafo unico - A suspensão não pode exceder trin ta dias e acarreta, enquanto durar, a perda dos direitos e vanta - gens do exercício do cargo, não podendo iniciar-se no curso de fé- rias e licenças.
+III - prática reiterada de falta punível com pena de advertência. Parágrafo unico - A suspensão não pode exceder trin ta dias e acarreta, enquanto durar, a perda dos direitos e vanta - gens do exercício do cargo, não podendo iniciar-se no curso de férias e licenças.
 
 **Art. 114** - A pena de remoção compulsória é aplicada nos casos em que a permanência do membro do Ministério Público, na comarca ou no cargo, for contraria aos interesses do serviço ou da Instituição.
 
-**Parágrafo único** - A remoção compulsória do estável somente se dará quando precedida de processo administrativo e apro vada por 2/3 (dois terços) dos Membros do Conselho Superior do Mi- nistério Público.
+**Parágrafo único** - A remoção compulsória do estável somente se dará quando precedida de processo administrativo e apro vada por 2/3 (dois terços) dos Membros do Conselho Superior do Ministério Público.
 
 **Art. 122** - .....
 
@@ -253,7 +253,7 @@ III - prática reiterada de falta punível com pena de advertência. Parágrafo 
 
 **Art. 129** - O inquérito administrativo é procedido por uma comissão especial, constituída de três Promotores de Justi ça, efetivos, designados pelo Procurador Geral da Justiça.
 
-**§ 1º** - O presidente da comissão requisitará funcio- nários públicos estaduaiscom estabilidade para servir como secretá rio.
+**§ 1º** - O presidente da comissão requisitará funcionários públicos estaduaiscom estabilidade para servir como secretá rio.
 
 **§ 2°** - Os integrantes da comissão processante bem como seu secretário, não serão dispensados de suas funções normais.
 
@@ -269,21 +269,21 @@ III - prática reiterada de falta punível com pena de advertência. Parágrafo 
 
 **§ 3º** - Terá direito à pensão o filho do membro Ministério Público que, por defeito físico ou moléstia incuravel ,
 
-10 . não possa prover a própria subsistência e não tenha condições eco- nômicas de fazê-lo.
+10 . não possa prover a própria subsistência e não tenha condições econômicas de fazê-lo.
 
-**§ 4°** - Perderá o direito à pensão, a viúva que con- trair novas nupcias ou o menor cuja incapacidade cessar.
+**§ 4°** - Perderá o direito à pensão, a viúva que contrair novas nupcias ou o menor cuja incapacidade cessar.
 
-**Art. 151** - No Ministério Público criminal da Segun- da Instância, poderão funcionar Assessores Técnicos, que serão re- quisitados dentre os Promotores de Justiça da inferior instância, pelo titular da Procuradoria da Justiça e designado pelo Procura- dor Geral da Justiça.
+**Art. 151** - No Ministério Público criminal da Segunda Instância, poderão funcionar Assessores Técnicos, que serão requisitados dentre os Promotores de Justiça da inferior instância, pelo titular da Procuradoria da Justiça e designado pelo Procurador Geral da Justiça.
 
 **Art. 152** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-**Art. 153** - Para os efeitos desta Lei, os atuais ocu pantes da la. 2a. e 3a. Promotoria de Justiça da Capital e de Cam- pina Grande permanecerão com a atual numeração; os da 4a, 5a, 6a, passarão a ocupar respectivamente a 5a, 6a e 7a. Promotoria de Justiça.
+**Art. 153** - Para os efeitos desta Lei, os atuais ocu pantes da la. 2a. e 3a. Promotoria de Justiça da Capital e de Campina Grande permanecerão com a atual numeração; os da 4a, 5a, 6a, passarão a ocupar respectivamente a 5a, 6a e 7a. Promotoria de Justiça.
 
 **Art. 2º** - Ficam revogados o § 3º do art. 45, os in cisos I, II, III e IV do art. 58, o parágrafo único do art. 79 e os incisos I e II do art. 81, da Lei Complementar n° 1, de 17 de fevereiro de 1971.
 
-**Art. 3°** - Para atendimento do disposto nesta Lei, ficam criados 30 (trinta) cargos de Promotores de Justiça Substitu- tos e 2 (dois) de Promotores de Justiça de terceira entrância, com funções especificadas nas comarcas da Capital e de Campina Grande.
+**Art. 3°** - Para atendimento do disposto nesta Lei, ficam criados 30 (trinta) cargos de Promotores de Justiça Substitutos e 2 (dois) de Promotores de Justiça de terceira entrância, com funções especificadas nas comarcas da Capital e de Campina Grande.
 
-**Art. 4º** - As despesas com a execução desta Lei cor- rerão à conta das dotações próprias do orçamento vigente, suplemen tadas, oportunamente, se houver insuficiência.
+**Art. 4º** - As despesas com a execução desta Lei correrão à conta das dotações próprias do orçamento vigente, suplemen tadas, oportunamente, se houver insuficiência.
 
 **Art. 5°** - Esta Lei, que será regulamentada, no que couber, no prazo de 30 dias, entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palacio do Governo do Estado da Paraíba, em João
 

@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI Nº 4.063, DE 26 DE DEZEMBRO DE 2022. Publicado no Diário Oficial nº 6.236 de 26/12/2022.
 
-Prorroga prazos da Lei nº 3.577, de 12 de dezembro de 2019, que estabelece a remissão, a anistia e a reinstituição dos incentivos, das isenções e dos benefícios fiscais ou financeiro- fiscais, na forma prevista no Convênio ICMS nº 190, de 15 de dezembro de 2017.
+Prorroga prazos da Lei nº 3.577, de 12 de dezembro de 2019, que estabelece a remissão, a anistia e a reinstituição dos incentivos, das isenções e dos benefícios fiscais ou financeiro-fiscais, na forma prevista no Convênio ICMS nº 190, de 15 de dezembro de 2017.
 
 O GOVERNADOR DO ESTADO DO TOCANTINS,
 

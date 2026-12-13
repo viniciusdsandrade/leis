@@ -23,7 +23,7 @@ Acrescenta dispositivos ao § 1° do
 
 art. 33 da Resolução n? 32, de 21 de agosto de 1990.
 
-A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RON- DÔNIA, aprovou e eu promulgo a seguinte .ResoLução:
+A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, aprovou e eu promulgo a seguinte .ResoLução:
 
 **Art. 1°** - O § 1° do art. 33 do Regimento Interno fica acrescido do inciso Ill, com a seguinte redação:
 
@@ -35,7 +35,7 @@ I- .
 
 II - .
 
-m - caso a prorrogação prevista no inciso anterior não seja sufi- ciente para a conclusão dos trabalhos, a Comissão poderá solicitar a prorrogação em igual período, desde que devidamente fundamentada".
+m - caso a prorrogação prevista no inciso anterior não seja suficiente para a conclusão dos trabalhos, a Comissão poderá solicitar a prorrogação em igual período, desde que devidamente fundamentada".
 
 **Art. 2°** - Esta Resolução entra em vigor na data de sua assinatura.
 

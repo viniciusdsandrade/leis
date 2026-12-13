@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.º 2.151de 10 de Setembro de 19 59 reajusta os vencimentos do pes- soal da Polícia Militar do Estado e dá outras providências.
+LEI N.º 2.151de 10 de Setembro de 19 59 reajusta os vencimentos do pessoal da Polícia Militar do Estado e dá outras providências.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanci- ono a seguinte Iei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Iei:
 
 **Art. 1º** - Fica concedido, indistintamente, o aumento de sessenta por cento (60%) sôbre os vencimentos do pessoal da Polícia Militar do Estado.
 
 **Art. 2º** - Fica extinto o abôno provisório de trinta por cento (30%) instituido em favor do pessoal da Polícia Militar do Es tado, concedido pela Lei n° 1.856, de 15 de Setembro de 1958.
 
-**Art. 3º** - Para ocorrer às despesas decorrentes da exe- cução desta Lei, no presente exercício, fica o Poder Executivo auto rizado a abrir o crédito especial na importância de 0$ 3.700.000,00 (três milhões e setecentos mil cruzeiros).
+**Art. 3º** - Para ocorrer às despesas decorrentes da execução desta Lei, no presente exercício, fica o Poder Executivo auto rizado a abrir o crédito especial na importância de 0$ 3.700.000,00 (três milhões e setecentos mil cruzeiros).
 
 **Art. 42** - Esta Lei entrará em vigor no dia 18 de Setem bro do corrente ano, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pesso a, 10 de setembro de 1959; 71ª da Proclamação da República. Ini temais
 

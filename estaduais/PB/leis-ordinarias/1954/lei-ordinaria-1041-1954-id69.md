@@ -35,7 +35,7 @@ reira de auxiliar de sacritório fiona transferidas para iguala clas 205, respon
 
 **Art. 30** - & assegurado o ingresso na classe iniadal das carrairas de hssessor administrativo, Oflolal doministrativo o Escriturário son coupantos de cargos da classe final das sarreiras de Ofiodal Administrativo, Bacriturário e Auxiliar de Sacritório respetivamento, mediante pronção pelo eritério de nerecimento, la dependente de concurso de provas, respeitado em todos os casos disposto no art, 18 da Le1 ne 641, de 29 de Novembro de 1952.
 
-**Art. 40** - As carreiras de basassor Aduinistrativo, I ficial Adninistrativo, Escriturario e Auxiliar de Escritório, rees- truturadas por esta Lei, integram o serviço de aduinistração de es- critório, constituindo uma só profiesão e o seu ingresso far-se-ása classe inicial de carreira de Auxillar de Isoritório, mediente oce- curso de provas, realizado pelo Departamento do Serviço Público, na forma da lei.
+**Art. 40** - As carreiras de basassor Aduinistrativo, I ficial Adninistrativo, Escriturario e Auxiliar de Escritório, reestruturadas por esta Lei, integram o serviço de aduinistração de escritório, constituindo uma só profiesão e o seu ingresso far-se-ása classe inicial de carreira de Auxillar de Isoritório, mediente oce- curso de provas, realizado pelo Departamento do Serviço Público, na forma da lei.
 
 **Art. 58** - As carreiras de Hédico, de Guarde-Senité - rio, de Atendente, de Educadora Sanitária e Témico de Laboratório, do quadro Permanente do Estado, passarão e ter as seguiates estrata rass
 

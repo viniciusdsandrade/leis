@@ -284,7 +284,7 @@ III - Participação em atividades político-representativas que consistem no co
 
 **Art. 31.** É vedado o pagamento de diária cumulativamente com outra retribuição de caráter indenizatório de despesa em datas coincidentes, excetuado a indenização pelo uso de transporte próprio.
 
-**Art. 32.** A aquisição de passagem aérea, bem como o pagamento das demais concessões condiciona-se à disponibilidade orçamentária- financeira do CRCDF, respeitando ainda os limites necessários ao cumprimento das demais obrigações financeiras do CRCDF.
+**Art. 32.** A aquisição de passagem aérea, bem como o pagamento das demais concessões condiciona-se à disponibilidade orçamentária-financeira do CRCDF, respeitando ainda os limites necessários ao cumprimento das demais obrigações financeiras do CRCDF.
 
 **Art.33.** Em situações de calamidade pública oficialmente reconhecidas pelo poder público, que afetem significativamente questões de deslocamento, ficam dispensados os prazos e condições estabelecidos nesta Resolução.
 

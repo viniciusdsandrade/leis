@@ -135,7 +135,7 @@ I - implantar um sistema de avaliação externa de desempenho dos alunos do ensi
 
 II - compor, a partir das taxas de aprovação verificadas pelo Censo Escolar e demais indicadores mensurados no processo avaliativo, o Índice de Desenvolvimento da Educação Básica de Rondônia - IDERO, considerado no cálculo da repartição do produto da arrecadação do Imposto sobre Circulação de Mercadorias e Serviços - ICMS aos municípios;
 
-III - verificar o desempenho dos alunos do ensino fundamental e do ensino médio, nos diferentes componentes curriculares, de modo a fornecer ao sistema de ensino, às equipes técnico- pedagógicas e às unidades escolares, informações que subsidiem a formação continuada dos profissionais da educação;
+III - verificar o desempenho dos alunos do ensino fundamental e do ensino médio, nos diferentes componentes curriculares, de modo a fornecer ao sistema de ensino, às equipes técnico-pedagógicas e às unidades escolares, informações que subsidiem a formação continuada dos profissionais da educação;
 
 IV - monitorar a implementação do referencial curricular alinhado à Base Nacional Comum Curricular - BNCC, bem como a reorientação da proposta pedagógica, de modo a aprimorá-la de forma constante; e
 

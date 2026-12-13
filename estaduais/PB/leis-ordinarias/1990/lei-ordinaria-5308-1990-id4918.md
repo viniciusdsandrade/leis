@@ -23,11 +23,11 @@ O GOVE RNAD OR DO ESTAD O DA PARAÍBA-:- Faço saber que o Poder Legislativo dec
 
 Art. lO - O valor do nível inicia l de vencim ento das categ orias funcio nais Agente de Segura nça Penit enciá ria, código GAJ- 1701 a 1703, e GAJ-1 707.1 a 1707.3 , passa a ser o consta nte dos Anexo s I e II, a esta lei.
 
-**Art. 20** - Esta lei entra em vigor na data de sua pu- blicaç ão, retroa gindo seus efeito s financ eiros ao dia 10 de agosto de 1990.
+**Art. 20** - Esta lei entra em vigor na data de sua publicaç ão, retroa gindo seus efeito s financ eiros ao dia 10 de agosto de 1990.
 
 **Art. 30** - Revog am-se as dispo sições em contr ário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 14 de setem bro de 1990; 1020 da Procla mação da Repúb lica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 14 de setem bro de 1990; 1020 da Procla mação da Repúb lica.
 
 7 ~- <> '-..,. /fl---J--- TARC! SIO DE MIRANDA BURITY GOVERNADOR
 

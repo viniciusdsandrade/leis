@@ -21,7 +21,7 @@ INSTITUI o “Cheque Moradia” e autoriza a concessão de crédito outorgado do
 
 **Art. 1º** Fica instituído o “Cheque Moradia”, que consiste num instrumento destinado à aquisição de mercadorias a serem utilizadas na construção, reforma ou melhoria de habitação pertencente à família com renda mensal igual ou inferior a três vezes o valor fixado nacionalmente para o salário mínimo.
 
-**Art. 2º** Fica o Poder Executivo autorizado a conceder crédito outorgado a contribuintes do Imposto sobre Operações Relativas à Circulação de Mercadorias e so-bre Prestações de Serviços de Transporte Interestadual e Inter-muni-cipal e de Comunicação – ICMS, nas operações de saídas internas com mercadorias adquiridas com “Cheque Moradia” de que trata esta Lei.
+**Art. 2º** Fica o Poder Executivo autorizado a conceder crédito outorgado a contribuintes do Imposto sobre Operações Relativas à Circulação de Mercadorias e sobre Prestações de Serviços de Transporte Interestadual e Inter-muni-cipal e de Comunicação – ICMS, nas operações de saídas internas com mercadorias adquiridas com “Cheque Moradia” de que trata esta Lei.
 
 **Art. 3.º** O Poder Executivo estabelecerá a forma e as condições de fruição do “Cheque Moradia” e expedirá normas complementares, que se fizerem necessárias à execução da presente Lei.
 

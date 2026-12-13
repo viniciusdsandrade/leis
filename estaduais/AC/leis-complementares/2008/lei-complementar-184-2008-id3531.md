@@ -41,7 +41,7 @@ III - diárias, por serviço fora da sede, no valor correspondente ao atribuído
 
 IV - abono de permanência; e
 
-V - gratificação pelo exercício da função de defensor público- geral, subdefensor público- geral e corregedor-geral, calculada sobre o subsídio do nível I, respectivamente, nos percentuais de dezesseis por cento, doze por cento e doze por cento.
+V - gratificação pelo exercício da função de defensor público-geral, subdefensor público-geral e corregedor-geral, calculada sobre o subsídio do nível I, respectivamente, nos percentuais de dezesseis por cento, doze por cento e doze por cento.
 
 **§ 1°** O defensor público, no exercício do cargo de defensor público-geral, terá remuneração igual ao de secretário de Estado, podendo fazer opção pela remuneração de seu cargo efetivo.
 

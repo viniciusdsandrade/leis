@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 2,235 de 11 de Abril de 19 60 Autoriza o Govêrno do Estado a construir um Posto de Saúde na vi- la de Cuitegí, do município de Guar bira e dá outras providências.
+LEI N. 2,235 de 11 de Abril de 19 60 Autoriza o Govêrno do Estado a construir um Posto de Saúde na vila de Cuitegí, do município de Guar bira e dá outras providências.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decrete e eu sancio no a seguinte Lei:
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a abrir, pela Secretaria de Saúde e Assistência Social, crédito especial a- té a importância de ($ 400.000,00 (quatrocentos mil cruzeiros), des tinado à construção de um Posto de Saúde, na vila de Cuitegí, do mu nicípio de Guarabira, neste Estado.
 
-Art. 2e - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 11 de Abril de 1960; 72º da Proclamação da República. Sui teman
+Art. 2e - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Abril de 1960; 72º da Proclamação da República. Sui teman
 
 PUBLICADO NO D.O. Im //3/ 4 19 60

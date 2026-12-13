@@ -17,11 +17,11 @@ ASSEMBLÉIA LEGISLATIVA
 
 EMENDA CONSTITUICIONAL N° 063/2008
 
-Altera e acrescenta dispositivo ao § 4° e § 5 do Art. 20 da Cons- tituição Estadual.
+Altera e acrescenta dispositivo ao § 4° e § 5 do Art. 20 da Constituição Estadual.
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO, nos termos do § 3° do artigo 38 da Constituição Estadual, promulga a seguinte Emenda ao texto Constitucio- nal.
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO, nos termos do § 3° do artigo 38 da Constituição Estadual, promulga a seguinte Emenda ao texto Constitucional.
 
-**Art. 1°.** O § 4° acrescido dos incisos 11,III e IV e o § 5° do artigo 20 da Constituição Esta- dual, passam a vigorar com a seguinte redação:
+**Art. 1°.** O § 4° acrescido dos incisos 11,III e IV e o § 5° do artigo 20 da Constituição Estadual, passam a vigorar com a seguinte redação:
 
 "Art. 20 .
 
@@ -35,11 +35,11 @@ III - a categoria profissional cujo montante de servidores na base sindical seja
 
 IV - considera-se base sindical o total de servidores efetivos numa categoria profissional.
 
-**§ 5°.** Os servidores eleitos para dirigentes das associações de classes de servidores estaduais ou militares estaduais ficam à disposição das mesmas, com ônus para o órgão de origem, na se- guinte proporção:
+**§ 5°.** Os servidores eleitos para dirigentes das associações de classes de servidores estaduais ou militares estaduais ficam à disposição das mesmas, com ônus para o órgão de origem, na seguinte proporção:
 
-I- a categoria profissional cujo montante de servidores estaduais ou militares estaduais le- galmente associados na associação, com a finalidade de prestação de assistência médica e social a seus quadros, seja igualou superior a 3000 (três mil) servidores estaduais ou militares estaduais associados, terá direito a disponibilizar até 3 (três) servidores;
+I- a categoria profissional cujo montante de servidores estaduais ou militares estaduais legalmente associados na associação, com a finalidade de prestação de assistência médica e social a seus quadros, seja igualou superior a 3000 (três mil) servidores estaduais ou militares estaduais associados, terá direito a disponibilizar até 3 (três) servidores;
 
-II - considera-se associados, o total de servidores efetivos da mesma categoria profissio- nal."
+II - considera-se associados, o total de servidores efetivos da mesma categoria profissional."
 
 ASSEMBLÉIA LEGISLA TIVA
 

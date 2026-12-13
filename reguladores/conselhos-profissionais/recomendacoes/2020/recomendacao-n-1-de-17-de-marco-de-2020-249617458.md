@@ -81,7 +81,7 @@ Suspensão das visitas hospitalares.
 
 12\. Acompanhantes
 
-Restrição de permanência de acompanhantes, excetuando a garantia de um acompanhante para pacientes menores de 18 anos, acima de 60, pacientes com necessidades especiais, gestantes/puérperas e os pacientes com recomendação do médico assistente na conformidade da lei. Não recomenda que pessoas acima de 60 anos, com imunossupressão e/ou doenças pré- existentes sejam acompanhantes, devendo-se observar a redução da alternância de acompanhantes.
+Restrição de permanência de acompanhantes, excetuando a garantia de um acompanhante para pacientes menores de 18 anos, acima de 60, pacientes com necessidades especiais, gestantes/puérperas e os pacientes com recomendação do médico assistente na conformidade da lei. Não recomenda que pessoas acima de 60 anos, com imunossupressão e/ou doenças pré-existentes sejam acompanhantes, devendo-se observar a redução da alternância de acompanhantes.
 
 13\. Internato
 

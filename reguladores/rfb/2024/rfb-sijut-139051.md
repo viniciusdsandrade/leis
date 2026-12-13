@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139051
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139051/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139051"
-sha256_texto: "71f1482c50205b545919a7b1f55ec6949a80232483f227619427baf55c2d44cf"
+sha256_texto: "418b78a6ab3f52d3a39c0f2c2d1a1bbe7b0bc02fa037fed86ca8af7ad1dde5fb"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 197, de 28 de junho de 2024
@@ -237,7 +237,7 @@ receita bruta que lhe foi atribuída, seguindo obrigatoriamente o regime de comp
 
 [consorciada líder]: 81,09% (oitenta e um vírgula zero por cento) [consorciada estrangeira]: 18,91% (dezoito vírgula noventa e um por cento) 4.2. Nos termos do presente instrumento, especificamente no âmbito das responsabilidades e obrigações das CONSORCIADAS, o faturamento da execução do EMPREENDIMENTO será feito pelo próprio CONSÓRCIO, exceto se de outra forma for estabelecido no CONTRATO.
 
-DA RETENÇÃO DE TRIBUTOS NO PAGAMENTO À CONSORCIADA ESTRANGEIRA 25. Sobre a importação, o consulente esclarece, inicialmente, que o faturamento dos equipamentos fornecidos pela consorciada estrangeira serão, como previsto no contrato, destinados ao ativo imobilizado da contratante, e o consórcio seria o responsável pelo desembaraço aduaneiro e, consequentemente, recolhimento dos tributos incidentes. Questiona se haveria retenção relativa ao IRPJ, à CSLL, à Contribuição para o PIS/Pasep e Cofins no momento do pagamento dos equipamentos e ativos importados, ou se não haveria essa retenção, equiparando- se à situação em que a contratante (sociedade de economia mista) estivesse pagando a importação de maneira indireta.
+DA RETENÇÃO DE TRIBUTOS NO PAGAMENTO À CONSORCIADA ESTRANGEIRA 25. Sobre a importação, o consulente esclarece, inicialmente, que o faturamento dos equipamentos fornecidos pela consorciada estrangeira serão, como previsto no contrato, destinados ao ativo imobilizado da contratante, e o consórcio seria o responsável pelo desembaraço aduaneiro e, consequentemente, recolhimento dos tributos incidentes. Questiona se haveria retenção relativa ao IRPJ, à CSLL, à Contribuição para o PIS/Pasep e Cofins no momento do pagamento dos equipamentos e ativos importados, ou se não haveria essa retenção, equiparando-se à situação em que a contratante (sociedade de economia mista) estivesse pagando a importação de maneira indireta.
 
 26. A Solução de Consulta Cosit nº 14, de 2021, mencionada pelo consulente e parcialmente reproduzida abaixo, trata da retenção na fonte dos tributos administrados pela RFB. Indica, com fundamento na Instrução Normativa RFB nº 1.455, de 6 de março de 2014, e lastro na Solução de Consulta Cosit n º 136, de 2 de junho de 2014, que, na retenção na fonte relativa aos recebimentos decorrentes das operações do consórcio, o responsável pela retenção dos tributos é o contratante do serviço, na condição de fonte pagadora ainda que os referidos valores sejam recebidos por intermédio da empresa líder, que irá repassá-los a cada empresa consorciada. 26.1. Sua conclusão esclarece que:
 

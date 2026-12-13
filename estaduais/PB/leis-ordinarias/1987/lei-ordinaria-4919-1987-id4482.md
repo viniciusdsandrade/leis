@@ -35,8 +35,8 @@ Fis. 02
 
 **Art. 49** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de maio de 1987; 998 da Proclamação da Repú blica. TARCÍSIO DE MIRANDA BURITY GOVERNADOR Quero nas Monith ac Secretário do Governo Jovani Paulo Neto Secretário Especial de Controle Interno
 
-LEI N° 4.919, de 30 de maio de 1987 Dispõe sobre a restauração de po- deres de fiscalização do Tribunal de Contas do Estado, e dá outras provi- dencias. ...............
+LEI N° 4.919, de 30 de maio de 1987 Dispõe sobre a restauração de poderes de fiscalização do Tribunal de Contas do Estado, e dá outras providencias. ...............
 
-**Art. 38** - Os artigos das leis n°s 3.654, de 10 de feve- reiro de 1971, e n° 3.627, de 31 de agosto de 1970, cuja redação foi alterada pelas Leis n°s 4.877 e 4.878, de 26 de outubro de 1986 e 4.906, de 22 de dezembro de 1986, voltam a vigorar com sua redação original. ................ ..... REPUBLICADO POR INCORREÇÃO DIARIO OFICIAL DE 12.06.1987
+**Art. 38** - Os artigos das leis n°s 3.654, de 10 de fevereiro de 1971, e n° 3.627, de 31 de agosto de 1970, cuja redação foi alterada pelas Leis n°s 4.877 e 4.878, de 26 de outubro de 1986 e 4.906, de 22 de dezembro de 1986, voltam a vigorar com sua redação original. ................ ..... REPUBLICADO POR INCORREÇÃO DIARIO OFICIAL DE 12.06.1987
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em /21 06/19 P7 SECRETARIA DO GOVERNO RCP. 25/03/88

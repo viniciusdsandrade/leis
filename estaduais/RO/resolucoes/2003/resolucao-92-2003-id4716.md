@@ -19,11 +19,11 @@ baixado_em: 2026-10-15
 
 RESOLUÇÃO N° 092/03
 
-Cria a Escola do Legislativo no âmbito da Assem- bléia Legislativa e dá outras providências.
+Cria a Escola do Legislativo no âmbito da Assembléia Legislativa e dá outras providências.
 
 A ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA. aprovou e eu promulgo a seguinte Resolução:
 
-**Art. 10** Fica criada a Escola do Legislativo, órgão diretamente vinculado e subordinado à Mesa Di- retora, competindo-lhe:
+**Art. 10** Fica criada a Escola do Legislativo, órgão diretamente vinculado e subordinado à Mesa Diretora, competindo-lhe:
 
 I - oferecer aos servidores do Poder Legislativo os recursos necessários, através de programas de formação, aperfeiçoamento e especialização, para assegurar a qualidade de suas atividades, ampliando sua formação em assuntos técnicos, administrativos e legislativos, junto aos parlamentares e a sociedade;
 
@@ -33,13 +33,13 @@ III - oferecer aos parlamentares e aos servidores a oportunidade de melhor se id
 
 IV - fomentar pesquisas técnico-acadêmicas voltadas ao Poder Legislativo, em cooperação com outras instituições de ensino médio e superior;
 
-V - oferecer aos servidores possibilidade de complementarem ou continuarem seus estudos em to- dos os níveis de escolaridade;
+V - oferecer aos servidores possibilidade de complementarem ou continuarem seus estudos em todos os níveis de escolaridade;
 
 VI - promover seminários e ciclos de palestras sobre témas atuais da realidade político-brasileira;
 
 VII - integrar o programa INTERLEGIS do Senado Federal, por intermédio da participação em vídeo-conferência e capacitação à distância;
 
-VIII - aproximar o Poder Legislativo da sociedade, através de projetos de educação e política e me- canismos de participação popular, visando o fortalecimento do Poder como instrumento essencial ao de- mocrático exercício da cidadania;
+VIII - aproximar o Poder Legislativo da sociedade, através de projetos de educação e política e mecanismos de participação popular, visando o fortalecimento do Poder como instrumento essencial ao democrático exercício da cidadania;
 
 IX - realizar cursos, palestras, debates e seminários em parcerias ou convênios com instituições educacionais e científicas;
 
@@ -49,7 +49,7 @@ X - promover intercâmbio de informações e experiências com instituições to
 
 XI - planejar, coordenar e executar programas de qualidade total; e
 
-XII - oferecer a profissionalização e capacitação para servidores de Câmaras e Prefeituras Munici- pais e comunidades, obedecendo ao disposto no artigo 3° desta Resolução.
+XII - oferecer a profissionalização e capacitação para servidores de Câmaras e Prefeituras Municipais e comunidades, obedecendo ao disposto no artigo 3° desta Resolução.
 
 **Art. 2°** A Escola do Legislativo é integrada pelos seguintes órgãos:
 
@@ -87,9 +87,9 @@ VII - Representante da Procuradoria Geral do Poder Legislativo Estadual.
 
 **§ 3°** O Presidente do Conselho Deliberativo será o Diretor da Escola.
 
-**Art. 3** ° A Escola do Legislativo poderá celebrar convênios e termos de parceria para a realização de cursos e seminários, intercâmbio de informações, experiências, conhecimentos e demais interesses perti- nentes ao Poder Legislativo, com órgãos públicos e/ou entidades privadas no País ou no exterior, com a devida anuência da Mesa Diretora.
+**Art. 3** ° A Escola do Legislativo poderá celebrar convênios e termos de parceria para a realização de cursos e seminários, intercâmbio de informações, experiências, conhecimentos e demais interesses pertinentes ao Poder Legislativo, com órgãos públicos e/ou entidades privadas no País ou no exterior, com a devida anuência da Mesa Diretora.
 
-**Art. 4°** A Mesa da Assembléia Legislativa disporá sobre o Regimento Interno da Escola do Legisla- tivo, no prazo de 60 (sessenta) dias, a contar da pu 'c ão desta Resolução.
+**Art. 4°** A Mesa da Assembléia Legislativa disporá sobre o Regimento Interno da Escola do Legislativo, no prazo de 60 (sessenta) dias, a contar da pu 'c ão desta Resolução.
 
 **Art. 5°** Esta Resolução entra em vigor na ata d sua publicação.
 

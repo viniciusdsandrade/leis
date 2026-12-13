@@ -23,6 +23,6 @@ O Presidente da Assembléia faz saber que o Poder Le gislativo do Estado decreta
 
 **Art. 18** - Fica o Governo do Estado autorizado a con ceder a Joana Henriques de Lyra, viúva do 12 Sargento da Polícia litar do Estado, Pedro José Henriques, uma pensão mensal de (... 1.000,00 (hum mil cruzeiros).
 
-**Art. 22** - É o Poder Executivo autorizado, no corren- te exercício, a abrir o crédito especial de @ 5.000,00 (cinco m11 cruzeiros), destinado ao cumprimento desta lei.
+**Art. 22** - É o Poder Executivo autorizado, no corrente exercício, a abrir o crédito especial de @ 5.000,00 (cinco m11 cruzeiros), destinado ao cumprimento desta lei.
 
 **Art. 38** - A pensão a que alude o art. 12, fará parte do Orçamento do Estado, a partir de 1957, ficando revogadas as dia posições em contrário. Pago da Assembléia Legislativa doiẠstado da Paraíba, 23 de Abril de 1957• Patria tomanos de Carrad PRESIDENTE de recif пом 20 SECRETÁRIO

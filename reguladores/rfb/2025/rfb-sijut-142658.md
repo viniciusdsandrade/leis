@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142658
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142658/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142658"
-sha256_texto: "9e1f2377b7bee3f605aba89328d571ce8b2da35cc15ecbfad6974a754c95bee0"
+sha256_texto: "8b83988ee00e99a8fff9fdbe5f1b75f9805f6cd12366e7f204f8c78d84985cd6"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98009, de 30 de janeiro de 2025
@@ -139,7 +139,7 @@ Nota Explicativa de subposições. Subposições 3808.91 a 3808.99 Quando um pro
 
 REGRA 3
 
-Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar- se da forma seguinte:
+Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar-se da forma seguinte:
 
 a) A posição mais específica prevalece sobre as mais genéricas. Todavia, quando duas ou mais posições se refiram, cada uma delas, a apenas uma parte das matérias constitutivas de um produto misturado ou de um artigo composto, ou a apenas um dos componentes de sortidos acondicionados para venda a retalho, tais posições devem considerar-se, em relação a esses produtos ou artigos, como igualmente específicas, ainda que uma delas apresente uma descrição mais precisa ou completa da mercadoria.
 

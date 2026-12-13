@@ -18,15 +18,15 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002407
 
-Divulga demonstrativo de acompanhamento das aplicacoes das instituicoes finan- ceiras nos setores agropecuario e agroindustrial dos recursos captados pelos Fundos de Investimento em "Commo- dities".
+Divulga demonstrativo de acompanhamento das aplicacoes das instituicoes financeiras nos setores agropecuario e agroindustrial dos recursos captados pelos Fundos de Investimento em "Commodities".
 
-**Art. 1.** - Tendo em vista as disposicoes da Circular n. 2.325, de 30.06.93, e objetivando o acompanhamento das aplicacoes das instituicoes financeiras nos setores agropecuario e agroindustrial dos recursos captados junto aos Fundos de Investimento em "Commodi- ties", comunicamos que a posicao das aplicacoes no final de cada mes, deve ser informada ao Departamento de Organizacao do Sistema Finan- ceiro (DEORF) do Banco Central na forma do modelo de demonstrativo
+**Art. 1.** - Tendo em vista as disposicoes da Circular n. 2.325, de 30.06.93, e objetivando o acompanhamento das aplicacoes das instituicoes financeiras nos setores agropecuario e agroindustrial dos recursos captados junto aos Fundos de Investimento em "Commodities", comunicamos que a posicao das aplicacoes no final de cada mes, deve ser informada ao Departamento de Organizacao do Sistema Financeiro (DEORF) do Banco Central na forma do modelo de demonstrativo
 
-anexo, cuja codificacao no Catalogo de Documentos (CADOC) e a seguin- te:
+anexo, cuja codificacao no Catalogo de Documentos (CADOC) e a seguinte:
 
 SEGMENTO CODIGO CADOC Bancos Comerciais ..................................... 20.5.3.065-3 Bancos Multiplos ...................................... 26.5.3.065-7 Caixas Economicas Estaduais ........................... 36.5.3.005-6
 
-**Art. 2.** - Fica estabelecido que os mapas acima mencio- nados devem ser encaminhados ate o 5. dia util do mes subsequente ao da posicao levantada.
+**Art. 2.** - Fica estabelecido que os mapas acima mencionados devem ser encaminhados ate o 5. dia util do mes subsequente ao da posicao levantada.
 
 Paragrafo Unico - As instituicoes financeiras que nao operam na modalidade poderao, alternativamente, informar a ocorrencia por intermedio de mensagem dirigida ao DEORF.
 
@@ -58,7 +58,7 @@ CR! 1,00
 
 | INVESTIMENTO | | | |CONST.ARMAZENS | (93)|MAQ.EQUIPAMENTOS | (94)| |PROT.CONS.REC.SOLO | (95)|REN.CANA-DE-ACUCAR | (96)| |OUTROS INVEST. | (97)|TOTAL INVESTIMENTO | (98)| | | | COMERCIALIZACAO | | | |PRE-COMERCIALIZ. | (99)|////////////////////////////////| |DESCONTO DE NPR | |ALGODAO | (100)|ARROZ | (101)| |FEIJAO | (102)|MANDIOCA | (103)| |MILHO | (104)|SOJA | (105)| |TRIGO/TRITICALE | (106)|OUTROS PRODUTOS | (107)| |SUBTOTAL | (108)|////////////////////////////////| |EGF | |ALGODAO | (109)|ARROZ | (110)| |FEIJAO | (111)|MANDIOCA | (112)| |MILHO | (113)|SOJA | (114)| |TRIGO/TRITICALE | (115)|OUTROS PROD.AGRIC. | (116)| |CARNE BOVINA | (117)|CARNE SUINA | (118)| |FRANGO | (119)|PESCADO | (120)| |PROD. LACTEOS | (121)|OUTROS PROD.PEC. | (122)| |SUBTOTAL | (123)|////////////////////////////////| |ADIANT.COOPERADOS | (124)|////////////////////////////////| |OUT.OPER.COMERC. | (125)|////////////////////////////////| |TOTAL COMERC. | (126)|////////////////////////////////| | | | AGROINDUSTRIA | | | |LARANJA (SUCO) | (127)|MANDIOCA (FARINHA)| (128)| |SOJA (OLEO) | (129)|TRIGO (FARINHA) | (130)| |CARNES | (131)|COUROS E PELES | (132)| |LA | (133)|LACTICINIOS | (134)| |PESCADOS | (135)|SUINOS | (136)| |OUT.APLC.AGROIND. | (137)|TOTAL AGROIND. | (138)|
 
-Os signatarios deste mapa se responsabilizam pela veracida- de dos dados nele contidos e pela total compatibilidade das posicoes com os registros contabeis desta Instituicao.
+Os signatarios deste mapa se responsabilizam pela veracidade dos dados nele contidos e pela total compatibilidade das posicoes com os registros contabeis desta Instituicao.
 
 |Local, Data e Assinaturas Autorizadas | | | | |
 
@@ -66,8 +66,8 @@ FUNDOS DE INVESTIMENTO EM "COMMODITIES" APLICACOES DAS INSTITUICOES FINANCEIRAS 
 
 Instrucoes de Preenchimento
 
-Campo 01 - informar o nome da instituicao financeira; Campo 02 - informar no formato MM.AA a posicao do demonstrativo; Campos 03 a 18 - informar o montante efetivamente liberado aos mu- tuarios, nas atividades indicadas, no mes da posi- cao do mapa; Campos 19 a 34 - informar o montante efetivamente recolhido pelos mutuarios, nas atividades indicadas, no mes da po- sicao do mapa; Campos 35 a 50 - informar o montante dos saldos devedores, nas ati- vidades indicadas, no ultimo dia util do mes da po- sicao do mapa;
+Campo 01 - informar o nome da instituicao financeira; Campo 02 - informar no formato MM.AA a posicao do demonstrativo; Campos 03 a 18 - informar o montante efetivamente liberado aos mutuarios, nas atividades indicadas, no mes da posi- cao do mapa; Campos 19 a 34 - informar o montante efetivamente recolhido pelos mutuarios, nas atividades indicadas, no mes da po- sicao do mapa; Campos 35 a 50 - informar o montante dos saldos devedores, nas atividades indicadas, no ultimo dia util do mes da po- sicao do mapa;
 
-Campos 51 a 55 - informar o montante efetivamente liberado aos mu- tuarios, nas finalidades indicadas, no mes da posi- cao do mapa ; Campos 56 a 60 - informar o montante efetivamente recolhido pelos mutuarios, nas finalidades indicadas, no mes da po- sicao do mapa ; Campos 61 a 65 - informar o montante dos saldos devedores, nas fina- lidades, finalidades indicadas, no ultimo dia util do mes da posicao do mapa ;
+Campos 51 a 55 - informar o montante efetivamente liberado aos mutuarios, nas finalidades indicadas, no mes da posi- cao do mapa ; Campos 56 a 60 - informar o montante efetivamente recolhido pelos mutuarios, nas finalidades indicadas, no mes da po- sicao do mapa ; Campos 61 a 65 - informar o montante dos saldos devedores, nas finalidades, finalidades indicadas, no ultimo dia util do mes da posicao do mapa ;
 
-Campos 66 a 92 - informar o montante das liberacoes, por produto, destinadas a custeio, no mes da posicao do mapa; Campos 93 a 98 - informar o montante das liberacoes, por produto, destinadas a investimento, no mes da posicao do ma- pa; Campos 99 a 126 - informar o montante das liberacoes, por produto, destinadas a comercializacao, no mes da posicao do mapa; Campos 127 a 138 -informar o montante das liberacoes, por produto, destinadas a agroindustria, no mes da posicao do mapa;
+Campos 66 a 92 - informar o montante das liberacoes, por produto, destinadas a custeio, no mes da posicao do mapa; Campos 93 a 98 - informar o montante das liberacoes, por produto, destinadas a investimento, no mes da posicao do mapa; Campos 99 a 126 - informar o montante das liberacoes, por produto, destinadas a comercializacao, no mes da posicao do mapa; Campos 127 a 138 -informar o montante das liberacoes, por produto, destinadas a agroindustria, no mes da posicao do mapa;

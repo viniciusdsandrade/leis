@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 **Art. 1º** - Fica concedida a subvenção anual de ....... Cr$ 24.000,00 (vinte e quatro mil cruzeiros), à "Associação da Prote - ção e Assistência à Maternidade e à Infância de Santa Luzia", situada na cidade do mesmo nome.
 
-**Art. 2º** - A despesa decorrente da presente Lei figura rá no orçamento de 1953 e nos que lhe forem subsequentes, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 11 de novembro de 1952; 642 da Proclamação da República. JOSE AMERICO JOão Jurema (Publicada no "Diário Oficial" de 13.11.52).
+**Art. 2º** - A despesa decorrente da presente Lei figura rá no orçamento de 1953 e nos que lhe forem subsequentes, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de novembro de 1952; 642 da Proclamação da República. JOSE AMERICO JOão Jurema (Publicada no "Diário Oficial" de 13.11.52).
 
 LEI Nº 823 de 14 de novembro de 1952. Autoriza o Executivo a vender ou arrendar prédios e terrenos do Estado pa ra a construçao de Armazens Gerais.
 
@@ -29,9 +29,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA:
 
 - 159 -
 
-**Art. 22** - Caso nãomareçam licitantes, poderá o Exe- cutivo arrendar os imóveis aludidos no artigo anterior desde que arrendatário s comprometa a instalar ou construir nos mesmos, Arma- zens Gerais para a serventia do comércio e da indústria.
+**Art. 22** - Caso nãomareçam licitantes, poderá o Executivo arrendar os imóveis aludidos no artigo anterior desde que arrendatário s comprometa a instalar ou construir nos mesmos, Armazens Gerais para a serventia do comércio e da indústria.
 
-**Art. 38** - Em igualdade de condições, será dado prefe rência a quem se propuzer a adquirir ao mesmo tempo o material cons- tante das instalações da indústria que funcionou nos imóveis referi- dos nesta lei.
+**Art. 38** - Em igualdade de condições, será dado prefe rência a quem se propuzer a adquirir ao mesmo tempo o material constante das instalações da indústria que funcionou nos imóveis referidos nesta lei.
 
 **Art. 4°** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes soa, 14 de novembro de 1952; 64% da Proclamaçao da República. JOSÉ AMÉRICO Joao Jurema (Publicade no "Diário Oficial" de 19.11.52). ....
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140344
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140344/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140344"
-sha256_texto: "9a16e1545a11520a2c3ca16508b2c32dbe39d751b46b8bad55478943f49c1cba"
+sha256_texto: "5ee7898693f89bc8a151fe30f8224d36165b75daae09b78ae8aa406fb36f55d7"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98257, de 27 de agosto de 2024
@@ -56,7 +56,7 @@ D) O gelo e a neve. Os nomes gelo e neve abrangem também a água gelada artific
 
 11. Conforme se observa das explicações das Nesh acima, as águas, quando acrescidas de açúcar ou edulcorantes, são excluídas da posição 22.01 e são enquadradas na posição 22.02. No entanto, como o produto não se trata de uma bebida, tampouco cabe a posição 22.02. Portanto, como no presente caso não se trata de gelo propriamente dito, devido ao acréscimo de açúcar e saborizantes, e sim de um produto congelado semelhante a um picolé, a mercadoria pode ser enquadrada na posição 21.05, já adotada pelo consulente, conforme informado no processo. 12. A respeito do produto em tela, note-se que este se adequa ao conceito do que se convencionou chamar de "picolé": Um picolé (português brasileiro) ou gelado de gelo (português europeu), é uma variedade de sorvete que consiste em um bloco doce congelado (que pode ser feito de suco de fruta ou outra bebida doce), geralmente na forma retangular ou cilíndrica, possuindo um palito que o atravessa verticalmente e com uma extensão livre, do bloco solidificado, em uma das suas pontas, destinado ao manuseio de degustação. - Picolé – Wikipédia, a enciclopédia livre (wikipedia.org)
 
-13. A posição NCM 21.05 possui o seguinte texto: “Sorvetes (gelados\*), mesmo que contenham cacau”. Por sua vez, as respectivas Nesh elucidam o seu alcance da seguinte forma: A presente posição compreende os sorvetes (gelados\*) preparados, geralmente, com leite ou creme de leite (nata) e os produtos gelados semelhantes (picolés, por exemplo), mesmo que contenham cacau em qualquer proporção. Todavia, excluem- se desta posição as misturas e preparações para a fabricação de sorvetes (gelados\*), que se classificam conforme a natureza do ingrediente essencial que contêm (por exemplo, posições 18.06, 19.01 ou 21.06). (grifos do original, sublinhados acrescidos)
+13. A posição NCM 21.05 possui o seguinte texto: “Sorvetes (gelados\*), mesmo que contenham cacau”. Por sua vez, as respectivas Nesh elucidam o seu alcance da seguinte forma: A presente posição compreende os sorvetes (gelados\*) preparados, geralmente, com leite ou creme de leite (nata) e os produtos gelados semelhantes (picolés, por exemplo), mesmo que contenham cacau em qualquer proporção. Todavia, excluem-se desta posição as misturas e preparações para a fabricação de sorvetes (gelados\*), que se classificam conforme a natureza do ingrediente essencial que contêm (por exemplo, posições 18.06, 19.01 ou 21.06). (grifos do original, sublinhados acrescidos)
 
 14. Portanto, de acordo com a RGI 1, e subsidiariamente com os esclarecimentos fornecidos pelas Nesh retromencionadas e todo o exposto anteriormente, o produto em tela classifica-se na posição NCM 21.05, que não se desdobra em subposições.
 

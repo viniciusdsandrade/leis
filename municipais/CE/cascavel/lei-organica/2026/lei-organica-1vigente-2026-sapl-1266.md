@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.cascavel.ce.leg.br/norma/1266"
 fonte_texto: "https://sapl.cascavel.ce.leg.br/media/sapl/public/normajuridica/2026/1266/nova_lei_organica.pdf"
 sha256_fonte: "1cede9078102962e36535e692afe653e48f72d1229a12340983e50465132b4fc"
-sha256_texto: "e0af3f5edaf0dd992050ad673b7709b4d03039ead73eb6a03c37eac563d49889"
+sha256_texto: "9d5b8437179aa980911a921c6519877f06340fe0c8cecea27807dbaa82800346"
 baixado_em: "2026-10-15"
 ---
 
@@ -1477,7 +1477,7 @@ A” NM CAPÍTULO IH DA POLÍTICA URBANA
 
 DISPOSIÇÕES GERAIS
 
-**Art. 165.** A Política de Desenvolvimento Urbano executada pelo município de Cascavel tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem- estar de seus habitantes, mediante as seguintes diretrizes:
+**Art. 165.** A Política de Desenvolvimento Urbano executada pelo município de Cascavel tem por objetivo ordenar o pleno desenvolvimento das funções sociais da cidade e garantir o bem-estar de seus habitantes, mediante as seguintes diretrizes:
 
 Av. Prefeito Vitoriano Antunes, 2459 — CEP 62.850-000 — Cascavel — Ceará Fone: 2180-8085 — E-mail: cmcQemeascavel.ce.gov.br
 
@@ -1527,7 +1527,7 @@ V — previsão de implantação e operação de equipamentos urbanos de grande 
 
 VI — necessidade de preservação ou criação de condições para produção de hortas e pomares.
 
-**Art. 168.** Para a execução da Política Urbana no Município de Cascavel será utilizado, entre outros instrumentos, o de planejamento municipal através do Plano Diretor, parcelamento, uso e ocupação do solo urbano, zoneamento ambiental, plano pluria nual, diretrizes orçame ntárias e orçamento anual, gestão orçamentária participativa e plano de desenvolvimento econômico- social.
+**Art. 168.** Para a execução da Política Urbana no Município de Cascavel será utilizado, entre outros instrumentos, o de planejamento municipal através do Plano Diretor, parcelamento, uso e ocupação do solo urbano, zoneamento ambiental, plano pluria nual, diretrizes orçame ntárias e orçamento anual, gestão orçamentária participativa e plano de desenvolvimento econômico-social.
 
 x Art. 169. O poder público considerará que a propriedade cumpr e sua função social, quando ela: W I— atender às exigências fundamentais de ordenação da cidade expressas no plano diretor;
 
@@ -2141,7 +2141,7 @@ XIII — garantia de padrão de qualidade.
 
 II — atendimento à educação fundamental obrigatória, inclus ive àqueles que não tiveram acesso na idade própria;
 
-HI — atendimento às pessoas com deficiência pelo Sistema Municipal de Educação, na rede regular de ensino da 1º e 2º etapas da Educação Básica , sempre que demandado por suas famílias ou responsáveis, respeitadas as suas peculiaridad es, adaptada a proposta didático- pedagógica da instituição e observadas as condições apropriadas determinadas pela legislação em vigor;
+HI — atendimento às pessoas com deficiência pelo Sistema Municipal de Educação, na rede regular de ensino da 1º e 2º etapas da Educação Básica , sempre que demandado por suas famílias ou responsáveis, respeitadas as suas peculiaridad es, adaptada a proposta didático-pedagógica da instituição e observadas as condições apropriadas determinadas pela legislação em vigor;
 
 N IV — atendimento especializado aos alunos com defici ência, matriculados na rede pública VE ensino, sempre que demandado por profissional legalmente habilitado, através da rede social de apoio;
 
@@ -2419,7 +2419,7 @@ Av. Prefeito Vitoriano Antunes, 2459 — CEP 62.850-000 — Cascavel — Ceará 
 
 CAMARA MUNICIPAL DE CASCAVEL ESTADO DO CEARA
 
-**Art. 274** O Município se dividirá em distritos sanitários que reunirão condições técnico- administrativas e operacionais para o exercício de ações de saúde.
+**Art. 274** O Município se dividirá em distritos sanitários que reunirão condições técnico-administrativas e operacionais para o exercício de ações de saúde.
 
 $ 1º O distrito sanitário é uma área geográfica delimitada com população definida, contando com uma rede de serviços de saúde regionalizada e hierarquizada, de forma a atender as necessidades da população com atendimento integral nas clínicas básicas.
 

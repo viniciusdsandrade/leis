@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.bomprincipiodopiaui.pi.leg.br/norma/3"
 fonte_texto: "https://sapl.bomprincipiodopiaui.pi.leg.br/media/sapl/public/normajuridica/2024/3/lei_organica.pdf"
 sha256_fonte: "6dc7109c2f707123a10c0cbff4b6f8476455abcd419319af92ca9b6dcfd8641d"
-sha256_texto: "6859364fc5b7dca64618570be7f052eb0cd7a765e1f1244ac4743edc3592b235"
+sha256_texto: "4814f851453984fe872cc4a6fe31cdc2fb01253ebce516ef636a71b35949e3dd"
 baixado_em: "2026-10-15"
 ---
 
@@ -1124,7 +1124,7 @@ li - atendimento em seu próprio ambiente e modo d e vida ; Art. 148 - O Municí
 
 Ili - atendime nto e m período integral à c ria nça de O à 6 anos , com ê nfase para públicos de qualquer natureza . a nutrição, a saúde, o san eam e nto e a ed u cação;
 
-IV - aplicação de p e rcentu al de recursos d esti nados à saú de na assistência Art. 149 - As atividades municipais de defesa civil serão disciplinadas em lei e materno- infantil ; exercidas em articulação com o Estado e a Uniã o .
+IV - aplicação de p e rcentu al de recursos d esti nados à saú de na assistência Art. 149 - As atividades municipais de defesa civil serão disciplinadas em lei e materno-infantil ; exercidas em articulação com o Estado e a Uniã o .
 
 V - programas educacionais aos ca ren tes, favorecido o acesso do menor trabalhador a escola em turno compatível com o seu interesse ;
 

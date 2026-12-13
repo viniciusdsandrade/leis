@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002719
 
-Cria no COSIF titulos para o registro de rendas e despesas de titulos e valo- res mobiliarios, no exterior.
+Cria no COSIF titulos para o registro de rendas e despesas de titulos e valores mobiliarios, no exterior.
 
 Tendo em vista o disposto no item 4 da Circular n. 1.540, de 06.10.89, ficam criados no Plano Contabil das Instituicoes do Sistema Financeiro Nacional - COSIF, os seguintes titulos:
 
@@ -28,7 +28,7 @@ Tendo em vista o disposto no item 4 da Circular n. 1.540, de 06.10.89, ficam cri
 
 3. O titulo DESPESAS DE TITULOS E VALORES MOBILIARIOS NO EXTERIOR, com os atributos UBIL, codigos ESTBAN 712 e de publicacao 812, destina-se ao registro de despesas de obrigacoes por titulos e valores mobiliarios, no exterior.
 
-4. Esta Carta-Circular entra em vigor na data da sua pu- blicacao.
+4. Esta Carta-Circular entra em vigor na data da sua publicacao.
 
 Brasilia, 06 de fevereiro de 1997.
 

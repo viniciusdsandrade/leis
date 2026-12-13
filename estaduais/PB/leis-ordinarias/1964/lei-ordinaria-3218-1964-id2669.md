@@ -91,25 +91,25 @@ D - 9 1.080,00 D - 10 1.090,00 1.100,00 D - 11 1,110,00 D - 12 D - 13 1.120,00 D
 
 **Parágrafo único** - O atual salário do contratado compreendido entre dois valôres consecutivos, na sequência ascendente, estabelecida neste artigo e que nela não figura explícitamente deverá ser reajustado para a mé - dia aritmética entre os dois novos valôres correspondentes.
 
-**Art. 6º** - Os extranumerários estáveis, mensalistas e diaris- tas, com regalias de funcionário, na forma da legislação em vigor, terão o s seus salários assim reajustados : Correspondência (F) Mensalistas e Diaristas M-1 a M-4 e D-1 a D-7 F - 1 F - 2 M -5 e D-8 a D-10 . ... M -6, M-7 e D-11 F - ął .......... M -8, M-9 e D-12 a D-17 F -ął ..... M -10 ......... F - 5 M -11 e D-18 . F -îłŚł
+**Art. 6º** - Os extranumerários estáveis, mensalistas e diaristas, com regalias de funcionário, na forma da legislação em vigor, terão o s seus salários assim reajustados : Correspondência (F) Mensalistas e Diaristas M-1 a M-4 e D-1 a D-7 F - 1 F - 2 M -5 e D-8 a D-10 . ... M -6, M-7 e D-11 F - ął .......... M -8, M-9 e D-12 a D-17 F -ął ..... M -10 ......... F - 5 M -11 e D-18 . F -îłŚł
 
 **Art. 7º** - O servidor contratado estável, cujo salário não es - tá vinculado a níveis ou símbolos convencionais, terá reajustado o seu salário ao vencimento cujo valor lhe é imediatamente superior, na escala fixada pelo artigo 19 da presente Lei.
 
-**Art. 8º** - A gratificação de representação dos Secretários de Estado e Chefe da Casa Civil do Governador é fixada em Cr$ 150. 000, 00 (cen- to e cinquenta mil cruzeiros) mensais; a do Subchefe da Casa Civil do Gover- nador, em Cr$ 100. 000, 00 (cem mil cruzeiros) mensais; e a dos Diretores de Departamentos em Cr$ 70. 000,00 (setenta mil cruzeiros) mensais, nos têr - mos da conceituação estabelecida pelo Decreto nº 3. 421, de 8 de novembro de 1963.
+**Art. 8º** - A gratificação de representação dos Secretários de Estado e Chefe da Casa Civil do Governador é fixada em Cr$ 150. 000, 00 (cento e cinquenta mil cruzeiros) mensais; a do Subchefe da Casa Civil do Governador, em Cr$ 100. 000, 00 (cem mil cruzeiros) mensais; e a dos Diretores de Departamentos em Cr$ 70. 000,00 (setenta mil cruzeiros) mensais, nos têr - mos da conceituação estabelecida pelo Decreto nº 3. 421, de 8 de novembro de 1963.
 
 **Art. 9º** - Fica atribuída aos Diretores e Vice-Diretores de es
 
-- 6 - 28513 tabelecimentos de ensino de nível secundário (19 e 29 ciclos), a gratificação de representaçao, de respectivamente, Cr$ 70.000,00 e Cr$ 50.000,00 men- sais .
+- 6 - 28513 tabelecimentos de ensino de nível secundário (19 e 29 ciclos), a gratificação de representaçao, de respectivamente, Cr$ 70.000,00 e Cr$ 50.000,00 mensais .
 
-**Parágrafo único** - É todavia, vedada por fôrça da legislação a tinente à espécie, a percepção cumulativa da referida gratificação com os ven- cimentos dos cargos, em comissão, de Diretor e Vice-Diretor dos menciona - dos estabelecimentos.
+**Parágrafo único** - É todavia, vedada por fôrça da legislação a tinente à espécie, a percepção cumulativa da referida gratificação com os vencimentos dos cargos, em comissão, de Diretor e Vice-Diretor dos menciona - dos estabelecimentos.
 
 **Art. 10** - As gratificações de função atribuídas a servidores estaduais, passam a ficar vinculadas aos seguintes símbolos e valores men - sais : FG - 1 Cr$ 10.000,00 FG - 2 20.000,00 FG - 3 30.000,00 FG - 4 50. 000, 00ł
 
 **§ 19** - O enquadramento das funções gratificadas, a que alude êste artigo, na escala ora estabelecida, far-se-á dentro do prazo de sessenta (60) dias, por Decreto do Poder Executivo, através de estudo da Secretaria de Estado da Administração Geral, ouvidos, necessàriamente, os setôres com petentes.
 
-**§ 29** - O critério de enquadramento fundamentar-se-á, preci- puamente, na hierarquização das funções, tendo em vista a soma de atribui - ções e o grau de responsabilidade de cada uma.
+**§ 29** - O critério de enquadramento fundamentar-se-á, precipuamente, na hierarquização das funções, tendo em vista a soma de atribui - ções e o grau de responsabilidade de cada uma.
 
-**Art. 11** - Os oficiais e Praças da Polícia Militar do Estado pas- sarão a ter os seus vencimentos escalonados de conformidade com os seguintes símbolos e valores mensais: Simbolos Postos e graduações Vencimentos mensais (Cr$) Coronel .... PM -14 225.000,00 Tenente Coronel.... 200. 000, 0ął PM -13
+**Art. 11** - Os oficiais e Praças da Polícia Militar do Estado passarão a ter os seus vencimentos escalonados de conformidade com os seguintes símbolos e valores mensais: Simbolos Postos e graduações Vencimentos mensais (Cr$) Coronel .... PM -14 225.000,00 Tenente Coronel.... 200. 000, 0ął PM -13
 
 - 7 - 170. 000, 00 PM -12 Major. 133.000,00 Capitão. PM-11 121. 000, 00 PM -10 19 Tenente 109. 000, 00 29 Tenente PM - 9 97.000,00 Aspirante a Oficial. PM - 8 86.000,00 PM - 7 Subtenente. 77.500,00 PM - 6 1° Sargento.... 68.500,00 PM - 5 29 Sargento .... 60.000,00 39 Sargento .... PM - 4 40.000,00 Cabo especialista. PM - 3 Cabo de fileira, solda.- do especialista e solda- 36.000,00 PM - 2 do de la. classe.. Soldado de fileira e Bom 32.000,00 beiro de 2a. classe... PM - 1
 
@@ -117,9 +117,9 @@ D - 9 1.080,00 D - 10 1.090,00 1.100,00 D - 11 1,110,00 D - 12 D - 13 1.120,00 D
 
 **Art. 13** - A carreira de Professor, integrante do Quadro Per manente do Estado, passa a ser reestruturada da seguinte forma; De F-6, F-7, F-8, F-9, F-10 Para F-9, F-10, F-11, F-12, F-13.
 
-**Parágrafo único** - Os atuais ocupantes dos cargos dos níveis F-6, F-7, F-8, F-9 e F-10, inclusive excedentes, da carreira ora rees- truturada, passam a ocupar, automática e respectivamente, os cargos dos níveis F-9, F-10, F-l1, F-12 e F-13.
+**Parágrafo único** - Os atuais ocupantes dos cargos dos níveis F-6, F-7, F-8, F-9 e F-10, inclusive excedentes, da carreira ora reestruturada, passam a ocupar, automática e respectivamente, os cargos dos níveis F-9, F-10, F-l1, F-12 e F-13.
 
-**Art. 14** - As autarquias estaduais concederão aos seus servid res reajustamento salarial, em bases não inferiores a 60%(sessenta por cen- to).
+**Art. 14** - As autarquias estaduais concederão aos seus servid res reajustamento salarial, em bases não inferiores a 60%(sessenta por cento).
 
 **Parágrafo único** - Os efeitos dêste artigo não se aplicam às au tarquias que tiverem levado a efeito qualquer majoração de vencimentos ou sa lários, de caráter geral posterior, à decorrente do artigo 15, da Lei 3.084 , de 1l de outubro de 1963.
 
@@ -127,7 +127,7 @@ D - 9 1.080,00 D - 10 1.090,00 1.100,00 D - 11 1,110,00 D - 12 D - 13 1.120,00 D
 
 **Art. 16** - Por fôrça do art. 39 (caputi, da Lei nº 3.190, de 18 de novembro de 1963, ficam reajustados, na base de trinta por cento (30), os valores das pensões, de qualquer natureza, já concedidas pelo Estado, respei tado o disposto no parágrafo único do mencionado artigo.
 
-**Art. 17** - É o Chefe do Poder Executivo autorizado a abrir cré- ditos especiais até às importâncias de Cr$ 500. 000.000,00 (quinhentos mi- lhões de cruzeiros e Cr$ 6.000. 000. 000, 00 ( seis bilhões de cruzeiros), para
+**Art. 17** - É o Chefe do Poder Executivo autorizado a abrir créditos especiais até às importâncias de Cr$ 500. 000.000,00 (quinhentos milhões de cruzeiros e Cr$ 6.000. 000. 000, 00 ( seis bilhões de cruzeiros), para
 
 - 9 - atender às despesas com a execução desta Lei, respectivamente, no corrente exercício e no de 1965.
 
@@ -137,6 +137,6 @@ Lei entrará em vigor a 19 de Dezembro de corrente ano. Palácio do Govêrno do 
 
 VETO PARCIAL Por contraditório e esdrúxulo que pareça, deíxo de sancio - nar alguns dispositivos do Decreto Legislativo n° 105, de 19 do corrente mês, oriundo da Mensagem Governamental GG/491, de 15 dêste. É que, já agora, examinando-se a matéria com mais acurada reflexão e senso de objetividade , vislumbram-se, na redação dada àqueles dispositivos, certas expressões que, na execução da Lei, poderiam dar margem a interpretações equívocas ou en - ganosas. A restrição do Poder Executivo, neste momento, atinge, sò mente, no art. 29, as alíneas c) e d), do seu parágrafo único. É bem verdade que a escala especial de símbolos e venci - mentos mensais, estabelecida no citado artigo, únicamente, para cargos de Direção, de provimento efetivo ou em comissão, representa nao apenas uma gradação quantitativa de valores, mas ainda, e paralelamente, uma gradação qualitativa de atribuições e responsabilidades, dentro dos preceitos básicos da hierarquia funcional. Com efeito, o mencionado artigo 29 há que ser in - terpretado, sobretudo em respeito ao seu espírito, quer dizer, levando-se em linha de conta a intenção legítima do redator do texto. Todavia, na prática efetiva, no que tange ao enquadrament o propriamente dito dos cargos, ou seja, à sua vinculação aos símbolos estabe - lecidos, poderíam surgir certas discrepâncias de interpretação, o que cum - pre evitar, desde logo. Assim, Veto, no art. 2º, alínea c), a expressão: " ... e Chefe de Serviços ... , uma vez que essa categoria de servidor embora lògi-
 
-- 2 - camente equivalente, no caso, aos Diretores de Repartição, isto é, na mesma linha de autoridade, poderá ser mal interpretada, abrangendo chefes de servi- ços, de autoridade inferior ou auxiliar, inclusive alguns déles ora subordina - dos a Diretores de Divisão. Veto, também, na mesma alínea, a expressão: " ... bem as sim os diretores de estabelecimentos de ensino de nível médio.", em virtude do estabelecido no art. 99, do Decreto em análise. Afinal, nego sanção na alínea d), ainda do art. 29, à expres- são: ii ... e de orgãos assemelhadosi que tem, sem dúvida alguma, sentido muito genérico e vago. É que, na prática do enquadramento, ocorreria, fa- talmente, o risco de inclusões indevidas, à base de argumentos subjetivos, ou o contrário: a omissão injusta de certos órgãos "assemelhados". Em sendo assim, oponho o meu VETO PARCIAL, ao Decreto Legislativo de que se trata, usando da prerrogativa que me é conferida pelo
+- 2 - camente equivalente, no caso, aos Diretores de Repartição, isto é, na mesma linha de autoridade, poderá ser mal interpretada, abrangendo chefes de serviços, de autoridade inferior ou auxiliar, inclusive alguns déles ora subordina - dos a Diretores de Divisão. Veto, também, na mesma alínea, a expressão: " ... bem as sim os diretores de estabelecimentos de ensino de nível médio.", em virtude do estabelecido no art. 99, do Decreto em análise. Afinal, nego sanção na alínea d), ainda do art. 29, à expressão: ii ... e de orgãos assemelhadosi que tem, sem dúvida alguma, sentido muito genérico e vago. É que, na prática do enquadramento, ocorreria, fa- talmente, o risco de inclusões indevidas, à base de argumentos subjetivos, ou o contrário: a omissão injusta de certos órgãos "assemelhados". Em sendo assim, oponho o meu VETO PARCIAL, ao Decreto Legislativo de que se trata, usando da prerrogativa que me é conferida pelo
 
 art. 33, § 39, da Constituição do Estado. Devolva-se, com estas razões, ao Egrégio Poder Legislati - vo, para os efeitos previstos na Carta Estadual. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 24 de novembro de 1964; ano 76º da Proclamação da República. (Pedro Gondim OVERNADOF

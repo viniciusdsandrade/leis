@@ -31,7 +31,7 @@ Art . 3 Q - Eni~u.J.nto n3.O se v'2rific :lrem as e l eiçõ es p .§...
 
 ra Frefei to , Vice - Prefeito e 'iere8.dorcc , o Podc~' Lxecuti"'/o " e rt~
 
-exerci do ~}or um Prefeito de li 'rre :lO;:t:;ação do Governr!c1or do ;C"ta- do , o \lua l , além délS ,,~ ri 'ou içõ' , s defi niuas em Le i , pode rá elabo -
+exerci do ~}or um Prefeito de li 'rre :lO;:t:;ação do Governr!c1or do ;C"tado , o \lua l , além délS ,,~ ri 'ou içõ' , s defi niuas em Le i , pode rá elabo -
 
 rar o Orçamento e expedir decretos - leis "ad- r,:,fc r cndum " da futura Câmarz. hlunicipal .
 

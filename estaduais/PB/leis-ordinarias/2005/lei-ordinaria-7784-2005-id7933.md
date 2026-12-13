@@ -29,13 +29,13 @@ F aço saber que o Poder Legislativo decreta e eu saneio- no a seguinte Lei:
 
 **Art. 2°** A área de terra apontada no artigo precedente limita-se, ao norte, ao sul, a leste e a oeste, com áreas remanescentes da Fazenda Pindobal, e destina-se à construção de uma Estação de Tratamento de Esgotos- ETE.
 
-**Art. 3°** É estipulado o prazo de 03: (três) anos, a con- tar da publicação da presente Lei, para a conclusão da ·E stação de Trata- mento de Esgoto, sob pena de reversão da área de terra ora concedida ao patrimônio estadual, independentemente de notificação judicial.
+**Art. 3°** É estipulado o prazo de 03: (três) anos, a contar da publicação da presente Lei, para a conclusão da ·E stação de Tratamento de Esgoto, sob pena de reversão da área de terra ora concedida ao patrimônio estadual, independentemente de notificação judicial.
 
 **Art. 4°** A Procuradoria Geral do Estado, através da Procuradoria do Domínio, promoverá a elaboração dos!atos necessários à efetivação da concessão de uso autorizada por esta Lei:
 
 • ESTADO DA PARAÍBA
 
-Art. so Esta Lei entrará em vigor na data de sua pu- blicação.
+Art. so Esta Lei entrará em vigor na data de sua publicação.
 
 **Art. 6°** Revoga-se a Lei n° 7 .698, de 22 de dezembro de 2004, e demais providências em contrário.
 

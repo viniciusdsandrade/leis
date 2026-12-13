@@ -25,19 +25,19 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 I - custear programas de modernização institucional e de investimento no aperfeiçoamento da máquina Fazendária;
 
-II - promover a formação e o treinamento de recursos huma- nos;
+II - promover a formação e o treinamento de recursos humanos;
 
 III - promover outras ações voltadas para o aprimoramento da arrecadação tributária e da administração financei ra.
 
 **Art. 2º** - Constituem recursos do FADEF:
 
-I - os oriundos de convênios, acordos ou ajustes celebra- dos com organismos internacionais e nacionais;
+I - os oriundos de convênios, acordos ou ajustes celebrados com organismos internacionais e nacionais;
 
 II - as dotações consignadas no orçamento;
 
 III - parcela de até 30% (trinta por cento) da recuperação da Dívida Ativa;
 
-IV - as rendas provenientes de aplicações em mercado aber- to das receitas do Tesouro do Estado;
+IV - as rendas provenientes de aplicações em mercado aberto das receitas do Tesouro do Estado;
 
 V - outras receitas eventuais.
 
@@ -49,7 +49,7 @@ GOVERNO DO ESTADO DA PARAIBA Fls. 02
 
 I - até 80% (oitenta por cento) em investimentos;
 
-II - até 10% (dez por cento) em treinamento e ca- pacitação de recursos humanos;
+II - até 10% (dez por cento) em treinamento e capacitação de recursos humanos;
 
 III - até 10% (dez por cento) em aquisição de mate rial de consumo e de expediente.
 

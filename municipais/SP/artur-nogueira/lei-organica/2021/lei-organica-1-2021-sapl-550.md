@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.arturnogueira.sp.leg.br/norma/550"
 fonte_texto: "https://sapl.arturnogueira.sp.leg.br/media/sapl/public/normajuridica/2021/550/nova_lei_organica_-_vigencia_jan-2022.pdf"
 sha256_fonte: "9cd3d1a96b8196afd4f7447b4739b178f7786d2b598317d5d527dc9f2f6a8abd"
-sha256_texto: "b7bf05763e8ebc27dcfac7e58cefc4c87dce6d9836e92fc0d1529bcec28fe5e3"
+sha256_texto: "e60ad4ec00f6ab1cc7be3cd5f23e7b7bb8cd123fbc4ec5e87457cf3beeeea951"
 baixado_em: "2026-10-15"
 ---
 
@@ -1185,7 +1185,7 @@ E-mail: secretaria(O)camaraarturnogueira.sp.gov.br
 
 & 1º. É igualmente vedado ao Prefeito e ao Vice-Prefeito desempenhar funções de administração em qualquer empresa privada. 8 2º. A infringência ao disposto neste artigo e em seu $ 1º importará em perda do mandato. $ 3º. É vedado ao Vice-Prefeito desempenhar função na Administração Municipal, salvo se nomeado para tanto.
 
-**Art. 68.** As incompatibilidades declaradas nos termos desta Lei Orgânica estendem- se, no que forem aplicáveis, ao Prefeito e aos Secretários Municipais ou Diretores equivalentes.
+**Art. 68.** As incompatibilidades declaradas nos termos desta Lei Orgânica estendem-se, no que forem aplicáveis, ao Prefeito e aos Secretários Municipais ou Diretores equivalentes.
 
 **Art. 69.** São crimes de responsabilidade do Prefeito os previstos em Lei Federal.
 
@@ -1975,7 +1975,7 @@ XII - criar o Fundo Municipal para Recuperação Ambiental do Município, para o
 
 XIV - autorizar o Município a criar ou participar de Consórcios Nacionais e Internacionais de Proteção Ambiental, com a finalidade de realização ou participação em estudos regionais, visando a manutenção, recuperação e conservação da natureza, assegurando-se para tanto do CONDEMA, ou delegando ao referido Conselho tais atribuições;
 
-XV - criar dispositivos ou instrumentos que regulem e proporcionem a ocupação e o uso operacional do solo urbano e rural, bem como sua recuperação, destacando- se:
+XV - criar dispositivos ou instrumentos que regulem e proporcionem a ocupação e o uso operacional do solo urbano e rural, bem como sua recuperação, destacando-se:
 
 a) a limpeza e sua manutenção, dos terrenos baldios da zona urbana, exigindo-se de seus proprietários tais providências, sob pena da Lei;
 
@@ -2305,7 +2305,7 @@ ll - proceder a estudos para elaboração de aperfeiçoamento de recursos instit
 
 IV - sugerir aos Poderes Públicos, Estadual e Federal medidas para o cumprimento das exigências decorrentes da execução dessa política, inclusive a modificação da legislação em vigor.
 
-V- efetuar, sempre que necessário, gestões junto a entidades privadas, solicitando- lhes a colaboração na execução da política cultural do Município.
+V- efetuar, sempre que necessário, gestões junto a entidades privadas, solicitando-lhes a colaboração na execução da política cultural do Município.
 
 VI - elaborar o seu Regimento Interno.
 

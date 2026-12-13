@@ -322,7 +322,7 @@ a) Os recursos serão deferidos à vista de plano técnico que evidencie a capac
 
 b) cada revenda a cooperado deverá efetuar-se mediante apresentação de plano simples e aplicação, na forma dos itens II-1-4,II-2-4, II-3-2 E II-5-5;
 
-c) o cooperado subscreverá o plano simples, em conjunto com o engenheiro- agrônomo, dele declarando sua concordância em que a Instituição Financeira fiscalize a utilização dos bens revendidos pela cooperativa;
+c) o cooperado subscreverá o plano simples, em conjunto com o engenheiro-agrônomo, dele declarando sua concordância em que a Instituição Financeira fiscalize a utilização dos bens revendidos pela cooperativa;
 
 d) o fornecimento dos bens aos cooperados far-se-á contra a emissão de nota promissória rural, a prazo compatível com o vencimento do empréstimo à cooperativa;
 

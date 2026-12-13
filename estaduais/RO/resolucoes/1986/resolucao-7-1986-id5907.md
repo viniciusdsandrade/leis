@@ -25,11 +25,11 @@ ti .~
 
 A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, NO USO DE SUAS ATRIBUIÇÕES REGIMENTAIS;
 
-Considerando as constantes interrupçoes no fornecimento de ener- gia elétrica que prejudica o andamento dos trabalhos legislativos e admi - nistrativos desta Casa,
+Considerando as constantes interrupçoes no fornecimento de energia elétrica que prejudica o andamento dos trabalhos legislativos e admi - nistrativos desta Casa,
 
 R E S O L V E: -- ====
 
-Adquirir um grupo gerador diesel, composto dos seguintes elemen- tos:
+Adquirir um grupo gerador diesel, composto dos seguintes elementos:
 
 - Motor diesel estacionácio, com potência líquida a 1800 RPM, de 287 KW de força contínua e 317 Kw de força intermitente;
 
@@ -43,7 +43,7 @@ Adquirir um grupo gerador diesel, composto dos seguintes elemen- tos:
 
 ACEss6RIOS:
 
-Conjunto de baterias (2 x 12 Vcc - 135 A/H), tipo chumbo-ácidas, comple- tas de cabos e terminais.
+Conjunto de baterias (2 x 12 Vcc - 135 A/H), tipo chumbo-ácidas, completas de cabos e terminais.
 
 Carregador de baterias, instalado internamente ao Quadro de Comando.
 

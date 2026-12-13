@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 Autor Milsa Diretora D.O. n° 126 de 13/07/18
 
-LEI N° 4.333, DE 12 DE JULHO DE 2018. Dispõe sobre a recomposição salarial dos servidores públicos efetivos do Poder Legis- lativo do Estado de Rondônia.
+LEI N° 4.333, DE 12 DE JULHO DE 2018. Dispõe sobre a recomposição salarial dos servidores públicos efetivos do Poder Legislativo do Estado de Rondônia.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
@@ -27,13 +27,13 @@ I - 2,0 (dois por cento) a partir de 1° de outubro de 2018; e
 
 II - 2,0 (dois por cento) a partir de 1° de dezembro de 2018.
 
-**§ 1º.** A base de cálculo dos percentuais a que se referem os incisos I e II deste arti- go, será o valor da remuneração do mês de setembro de 2018 e novembro de 2018, res- pectivamente.
+**§ 1º.** A base de cálculo dos percentuais a que se referem os incisos I e II deste artigo, será o valor da remuneração do mês de setembro de 2018 e novembro de 2018, respectivamente.
 
 **§ 2º.** O percentual disposto neste artigo será integrado à remuneração dos servidores referidos, observadas a disponibilidade financeira e a Lei de Responsabilidade Fiscal.
 
 **§ 3º.** A revisão concedida por esta Lei absorve futura e eventual revisão geral anual de que trata o inciso X do artigo 37 da Constituição Federal, relativa ao exercício de 2018.
 
-**§ 4º.** A recomposição salarial de que trata este artigo é extensiva aos servidores ina- tivos e pensionistas do Pode Legislativo
+**§ 4º.** A recomposição salarial de que trata este artigo é extensiva aos servidores inativos e pensionistas do Pode Legislativo
 
 **Art. 2°.** As despesas resultantes da execução desta Lei correrão à conta das dotações orçamentárias consignadas ao Poder Legislativo.
 

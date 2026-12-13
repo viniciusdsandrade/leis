@@ -101,16 +101,16 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 LEI N° 918, DE 20 DE SETEl\lBRO DE 2000.
 
-Partes vetadas pelo Governador do Estado e mantidas ao texto pela Assembléia Legislativa, do Projeto transformado na Lei n? 918, de 20 de setembro de 2000, que "Instituí, no âmbito estadual, o Selo de Fiscalização, dispõe sobre a gratuidade do registro de nascimento, assentos de óbitos e das primeiras certidões, bem como das subseqüentes relativas a estes atos àqueles reconhecidamente pobres e dá outras providên- cias", nas partes referentes ao Art. 4°, § 2° e Art. 6°, § 2°:
+Partes vetadas pelo Governador do Estado e mantidas ao texto pela Assembléia Legislativa, do Projeto transformado na Lei n? 918, de 20 de setembro de 2000, que "Instituí, no âmbito estadual, o Selo de Fiscalização, dispõe sobre a gratuidade do registro de nascimento, assentos de óbitos e das primeiras certidões, bem como das subseqüentes relativas a estes atos àqueles reconhecidamente pobres e dá outras providências", nas partes referentes ao Art. 4°, § 2° e Art. 6°, § 2°:
 
 A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Silvernani Santos, Presidente da Assembléia Legislativa, nos termos do § 7° do Ali. 42 da Constituição Estadual, promulgo as seguintes partes da Lei n? 918; de 20 de setembro de 2000.
 
 " Art. 4° - .
 
-**§ 2°** - Nos casos de reconhecimento de firmas será exigido somente um Selo de Fiscalização por folha, independente do número de firmas a serem reconheci- das.
+**§ 2°** - Nos casos de reconhecimento de firmas será exigido somente um Selo de Fiscalização por folha, independente do número de firmas a serem reconhecidas.
 
 **Art. 6°** - .
 
-**§ 2°** - Ficam isentos da cobrança do Selo de Fiscalização os usuários com mais de 65 (sessenta e cinco) anos e que comprovem uma renda máxima de dois sa- lários mínimos mensais".
+**§ 2°** - Ficam isentos da cobrança do Selo de Fiscalização os usuários com mais de 65 (sessenta e cinco) anos e que comprovem uma renda máxima de dois salários mínimos mensais".
 
 ASSElvffiLÉIA LEGISLAT A,· O de novembro de 2000.

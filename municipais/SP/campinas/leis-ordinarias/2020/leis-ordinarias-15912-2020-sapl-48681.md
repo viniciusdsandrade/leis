@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/48681"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/48681/48681_texto_integral.pdf"
 sha256_fonte: "6033b543ab73b9526db205b7711a34569951c79faeedf151adc39d14837c1cb6"
-sha256_texto: "d937e1931b2642727f17611db44494c7800f1ff7062506ab2fdfd101f88e4db2"
+sha256_texto: "7cdba23a640be4352ad3d03d34c34a4d8146176096accf5959d3308bce0d1626"
 baixado_em: "2026-10-21"
 ---
 
@@ -123,7 +123,7 @@ IV - os órgãos e entidades de segurança alimentar e nutricional do Município
 
 V - as instituições privadas, com ou sem fins lucrativos, que manifestem interesse na adesão e que respeitem os critérios, princípios e diretrizes do Sisan.
 
-**§ 1º** A Câmara Intersecretarial de Segurança Alimentar e Nutricional - Caisan, sua composição e estrutura, rege- se nos termos de decreto municipal.
+**§ 1º** A Câmara Intersecretarial de Segurança Alimentar e Nutricional - Caisan, sua composição e estrutura, rege-se nos termos de decreto municipal.
 
 **§ 2º** Os órgãos e entidades de segurança alimentar e nutricional do Município, bem como as instituições privadas, deverão solicitar adesão ao Sisan do Município de Campinas, através dos trâmites normatizados pela Caisan.
 

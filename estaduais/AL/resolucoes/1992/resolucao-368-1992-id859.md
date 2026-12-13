@@ -25,6 +25,6 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 1º** - Os Gabinetes de que tratam os artigos 1º,2º da Lei nº 4549, de 12 de setembro de 1984, com a publicação desta resolução, te rão a seguinte estrutura, respectivamente: Os do art. lº : PLDAS - 1 4 - Assessor Parlamentar de Gabinete PLDAS-2 4 - Assistente Legislativo de Gabinete PLDAS - 6 2 - Assessor Especial de Gabinete PLDAI - 1 4 - Assessor Auxiliar de Gabinete PLDAI - 2 4 - Oficial de Gabinete PLDAI-4 2 - Motorista de Gabinete Os do art. 2º - Diretoria Geral PLDAI-1 2 - Assessor Auxiliar de Gabinete 4 - Oficial de Gabinete PLDAI-2 Da Procuradoria Geral PLDAI - 1 2 - Assessor Auxiliar de Gabinete PLDAI - 2 4 - Oficial de Gabinete PLDAS - 2 1 - Secretário
 
-Art. 2ºEsta Resolução entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA-
+Art. 2ºEsta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA-
 
-GOAS, em Maceió, 16 de dezembro de 1992. MANOEL LINS PINHEIRO Presidente em Exercício PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTA- DO DE ALAGOAS, em Maceió, 16 de dezembro de 1992. яши GILBERTO VILLAR TORRES Diretor Geral
+GOAS, em Maceió, 16 de dezembro de 1992. MANOEL LINS PINHEIRO Presidente em Exercício PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 16 de dezembro de 1992. яши GILBERTO VILLAR TORRES Diretor Geral

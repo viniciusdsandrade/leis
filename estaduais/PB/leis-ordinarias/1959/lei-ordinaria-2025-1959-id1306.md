@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N° 2.025 de 3 de Abr11 de 19 59 Autoriza a abertura do crédi- to de Cr$ 17.200.000,00, para os fins que especifica, e dá outras providências.
+LEI N° 2.025 de 3 de Abr11 de 19 59 Autoriza a abertura do crédito de Cr$ 17.200.000,00, para os fins que especifica, e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir o cré- dito especial de 0$ 17.200.000,00 (dezessete milhões e duzentos mil cruzeiros) destinado à execução de obras públicas a seguir especifica das:
+**Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial de 0$ 17.200.000,00 (dezessete milhões e duzentos mil cruzeiros) destinado à execução de obras públicas a seguir especifica das:
 
-a) construção do reservatório de água no cruzamento das Aveni- das Princesa Isabel e D. Pe - dro I ...................... Cc$ 12.000.000,00
+a) construção do reservatório de água no cruzamento das Avenidas Princesa Isabel e D. Pe - dro I ...................... Cc$ 12.000.000,00
 
-b) construção da rêde elétrica l1 gando a Capital à Colônia Pe- nal de Mangabeira .......... 1.200.000,00
+b) construção da rêde elétrica l1 gando a Capital à Colônia Penal de Mangabeira .......... 1.200.000,00
 
 c) construção da rêde elétrica li gando a Capital ao povoado de Gramame ........• 2.000.000,00 .......
 

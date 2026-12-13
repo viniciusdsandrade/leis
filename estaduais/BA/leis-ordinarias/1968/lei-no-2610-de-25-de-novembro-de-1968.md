@@ -210,7 +210,7 @@ II - na base de 25% (vinte e cinco por cento):
 
 \- Chefe de Serviços do Estado Maior Especial;
 
-\- Comandante e Diretor de Corpo, Estabelecimento ou Unidade Adminis-trativa;
+\- Comandante e Diretor de Corpo, Estabelecimento ou Unidade Administrativa;
 
 \- Oficiais em função nos órgãos do Estado Maior Geral ou do Gabinete do Comando Geral;
 

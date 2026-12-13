@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR MARCO
 fonte: "https://sapl.campinas.sp.leg.br/norma/38178"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38178/38178_texto_integral.pdf"
 sha256_fonte: "c76cd15aeed4f4bb15d04dc766e4639253af8cf2ba4e3631287d83ad8acf54dd"
-sha256_texto: "8b050862fc7c284a441226628508a7b34caeacda7ed3d91f8e98fac6d9b65448"
+sha256_texto: "5a4fd6fc12fd9b429e40aa57b9370870102d1b912b41c78615f870428180938a"
 baixado_em: "2026-10-21"
 ---
 
@@ -61,7 +61,7 @@ VI - a critério da Administração Municipal, outros documentos comprobatórios
 
 **Parágrafo único** - Será dada publicidade da encampação mediante a publicação da íntegra do Decreto previsto no caput no Diário Oficial do Município, bem como pela afixação de edital de intimação do proprietário, seus herdeiros ou sucessores, junto ao imóvel encampado, em local visível, possibilitando desde então o contraditório e a ampla defesa.
 
-**Art. 6º** - Decretada a encampação o Município será imitido na posse do imóvel, elaborando-se o respectivo auto para ser juntado no processo administrativo, competindo- lhe, desde então, a guarda, limpeza e manutenção do imóvel, sem prejuízo da responsabilidade do proprietário no pagamento das taxas e impostos incidentes sobre a propriedade do bem encampado.
+**Art. 6º** - Decretada a encampação o Município será imitido na posse do imóvel, elaborando-se o respectivo auto para ser juntado no processo administrativo, competindo-lhe, desde então, a guarda, limpeza e manutenção do imóvel, sem prejuízo da responsabilidade do proprietário no pagamento das taxas e impostos incidentes sobre a propriedade do bem encampado.
 
 **§ 1º** - Cópia do auto de imissão na posse deverá ser afixada no imóvel, juntamente com o edital de intimação previsto no parágrafo único do artigo anterior.
 

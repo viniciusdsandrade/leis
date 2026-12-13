@@ -37,7 +37,7 @@ d e Eetado , o qu a l a lim da s atribui çoee def eri das em Lei, poderá 2 l a
 
 ma r.a Munici pal.
 
-**Art. 3** Q - As e leiç oes paJ~ Pref eit o , Vice-Prereit o e Ve reador e s do Município , realizar- se- ao em data designada p elo
+**Art. 3** Q - As e leiç oes paJ~ Pref eit o , Vice-Prereit o e Ve reador e s do Município , realizar-se- ao em data designada p elo
 
 T:"'"".bunal Regional El eitoral de acordo com a Legi slaçao vi g ente .
 

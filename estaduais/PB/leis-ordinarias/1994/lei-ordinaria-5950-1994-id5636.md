@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 li GOVERNO DA PARAÍBA
 
-LEI N. 0 s. 950 , de 23 de junho de 19 94 Reconhece de Utilidade Públi- ca a Casa de Caridade Padre.l'biapina,e dá outras providências.
+LEI N. 0 s. 950 , de 23 de junho de 19 94 Reconhece de Utilidade Pública a Casa de Caridade Padre.l'biapina,e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc1ono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a CASA DE CARIDADE PADRE IBIAPINA, situada à Rua Sargento Edson Sa- les, n9 627, bairro de José Pinheiro, com sede e foro na cidade de Campina Grande, neste Estado.
+**Art. 19** - Fica reconhecida de utilidade pública a CASA DE CARIDADE PADRE IBIAPINA, situada à Rua Sargento Edson Sales, n9 627, bairro de José Pinheiro, com sede e foro na cidade de Campina Grande, neste Estado.
 
 **Art. 29** - Esta Lei entra em vigor na data de sua p~ blicação.
 

@@ -16,7 +16,7 @@ baixado_em: 2026-11-21
 ---
 # Carta Circular nº 535, de 24 de dezembro de 1980
 
-CARTA-CIRCULAR N° 535 Às Instituições Financeiras Públicas e Privadas Comunicamos que o Programa de Desenvolvimento Agroindustrial (PROAGRI), instituído pela Circular n° 593, desta data, ficará restrito a projetos não enquadráveis no Progra- ma Agroindústria (PAGRI). D.O.U. 29.12.80 Brasília (DF), 24 de dezembro de 1980 DEPARTAMENTO DO CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS Hélio Ribeiro de Oliveira – Chefe
+CARTA-CIRCULAR N° 535 Às Instituições Financeiras Públicas e Privadas Comunicamos que o Programa de Desenvolvimento Agroindustrial (PROAGRI), instituído pela Circular n° 593, desta data, ficará restrito a projetos não enquadráveis no Programa Agroindústria (PAGRI). D.O.U. 29.12.80 Brasília (DF), 24 de dezembro de 1980 DEPARTAMENTO DO CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS Hélio Ribeiro de Oliveira – Chefe
 
 Este texto não substitui o publicado no DOU e no Sisbacen.
 

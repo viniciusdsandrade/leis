@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 Delegada
 
-Lei n. 79 de 10 defevereirode 1972 Cria a Assessoria de Acompanhamento e Comu- nicação do Governo do Estado do Piauí (AGE), e dá outras providencias. D. O. n= 31. de 21.02.72 GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições e com fundamento no Ato Institucional nº 8, de 02 de abril de 1969 e Resolução nº 108 de 22 de junho de 1971, faz promulgar a seguinte Lei-Delegada:
+Lei n. 79 de 10 defevereirode 1972 Cria a Assessoria de Acompanhamento e Comunicação do Governo do Estado do Piauí (AGE), e dá outras providencias. D. O. n= 31. de 21.02.72 GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições e com fundamento no Ato Institucional nº 8, de 02 de abril de 1969 e Resolução nº 108 de 22 de junho de 1971, faz promulgar a seguinte Lei-Delegada:
 
 **Art. 19** - Fica criada a Assessoria de Acompanhamento e Comunicação do Gover no do Estado do Piauí (AGE),órgão diretamente subordinado ao Chefe do Executivo.
 
@@ -43,7 +43,7 @@ III - Assessoria Adjunta para Assuntos de Comunicação. Tv - Secretaria. Da Com
 
 **Art. 4º** - A Coordenação da Assessoria compete:
 
-I - coordenar, superintender, dirigir e ezecutar as atividades ati- nentes à Assessoria, assegurando, na esfera de sua competência, eficiente assistência ao Governador do Estado;
+I - coordenar, superintender, dirigir e ezecutar as atividades atinentes à Assessoria, assegurando, na esfera de sua competência, eficiente assistência ao Governador do Estado;
 
 II - estebelecer ou promover as relações do Govern dor do ist do com os órgãos de Comunicação no îmbito estadual e fora dele;
 
@@ -55,7 +55,7 @@ V - autorizar publicações de interesse da administração estadual;
 
 VI - informar e dar parecer consultivo nos processos decorrentes de autorizações concedidas de scordo com o item enterior, enceni - nhando-os, quando for o caso, ao setor competente, a fim de que sejam empenhados pora posterior pagemento;
 
-VII - coordenar as informações e dedos a serem fornecidos pela Asses- soria;
+VII - coordenar as informações e dedos a serem fornecidos pela Assessoria;
 
 VIII - fornecer sugestões acerca de Planos, Projetos ou Progrenes base ados nes informações obtides;
 
@@ -65,13 +65,13 @@ X - supervisionar, coordenar e executar a representação sócial e I protocoler
 
 **Art. 59** - N Assessoria Adjunto para Assuntos Técnicos compete:
 
-I - receber periodicamente os relatórios dos diversos órgãos da ad- ministração direta e indireta, contendo os registros relativos à execução das metas do Governo;
+I - receber periodicamente os relatórios dos diversos órgãos da administração direta e indireta, contendo os registros relativos à execução das metas do Governo;
 
-II - promover, obedecendo determinação do Goverador, verificações ' através de exame documental ou averiguação "'in loco", das rea- lizações dos vários órgãos de administração;
+II - promover, obedecendo determinação do Goverador, verificações ' através de exame documental ou averiguação "'in loco", das realizações dos vários órgãos de administração;
 
 III - manter atualizados os gráficos representativos do undamento des diferentes metas do Governo.
 
-I - coordenar, superintender, dirigir e executar as atividades ati- nentes à Assessoria, assegurando, na esfera de sua competência,, eficiente assistência ao Governador do Estado;
+I - coordenar, superintender, dirigir e executar as atividades atinentes à Assessoria, assegurando, na esfera de sua competência,, eficiente assistência ao Governador do Estado;
 
 II - estabelecer ou promover as relações do Govern dor do Estado com os órgãos de Comunicação no âmbito estadual e fora dele;
 
@@ -83,7 +83,7 @@ V - autorizar publicações de interesse da administração estadual;
 
 VI - informar e dar parecer consultivo nos processos decorrentes de autorizações concedidas de acordo com o item anterior, encami - nhando-os, quendo for o caso, ao setor competente, a fim de que sejam empenhados para posterior pagamento;
 
-VII - coordenar as informações e dados a serem fornecidos pela Asses- soria;
+VII - coordenar as informações e dados a serem fornecidos pela Assessoria;
 
 VIII - fornecer sugestões acerca de Plenos, Projetos ou Programas base ados nas informações obtidas;
 
@@ -93,13 +93,13 @@ X - supervision r, coordenar e executar a representação sócial e ' protocolar
 
 **Art. 59** - A Assessoria Adjunta para Assuntos Técnicos compete:
 
-I - receber periodicamente os relatórios dos diversos órgãos da ad- ministração direta e indireta, contendo os registros relativos à execução das metas do Governo;
+I - receber periodicamente os relatórios dos diversos órgãos da administração direta e indireta, contendo os registros relativos à execução das metas do Governo;
 
-II - promover, obedecendo determinação do Governador, verificações ' através de exame documental ou averizuação "'in loco", das rea- lizações dos vários órgãos da administração;
+II - promover, obedecendo determinação do Governador, verificações ' através de exame documental ou averizuação "'in loco", das realizações dos vários órgãos da administração;
 
 III - manter atualizados os gráficos representativos do andamento das diferentes metas do Governo.
 
-I - coordenar, superintender, dirigir e executar as atividades ati- nentes à Assessoria, assegurando, na esfera de sua competência,, eficiente assistência ao Governador do Estado;
+I - coordenar, superintender, dirigir e executar as atividades atinentes à Assessoria, assegurando, na esfera de sua competência,, eficiente assistência ao Governador do Estado;
 
 II - estabelecer ou promover as relações do Govern dor do Estado com os órgãos de Comunicação no âmbito estadual e fora dele;
 
@@ -111,7 +111,7 @@ V - autorizar publicações de interesse da administração estadual;
 
 VI - informar e dar parecer consultivo nos processos decorrentes de autorizações concedidas de acordo com o item anterior, encani - nhando-os, quendo for o caso, ao setor competente, a fim de que sejam empenhados para posterior pagamento;
 
-VII - coordenar as informações e dados a serem fornecidos pela Asses- soria;
+VII - coordenar as informações e dados a serem fornecidos pela Assessoria;
 
 VIII - fornecer sugestões acerca de Plenos, Projetos ou Programas base ados nas informações obtidas;
 
@@ -121,9 +121,9 @@ X - supervisionar, coordenar e executar a representação sócial e ' protocolar
 
 **Art. 59** - A Assessoria Adjunta para Assuntos Técnicos compete:
 
-I - receber periodicamente os relatórios dos diversos órgãos da ad- ministração direta e indireta, contendo os registros relativos à execução das metas do Governo;
+I - receber periodicamente os relatórios dos diversos órgãos da administração direta e indireta, contendo os registros relativos à execução das metas do Governo;
 
-II - promover, obedecendo determinação do Governador, verificações ' através de exame documental ou averiguação "'in loco", das rea- lizações dos vérios órgãos da administração;
+II - promover, obedecendo determinação do Governador, verificações ' através de exame documental ou averiguação "'in loco", das realizações dos vérios órgãos da administração;
 
 III - manter atualizados os gráficos representativos do andamento das diferentes metas do Governo.
 
@@ -133,7 +133,7 @@ I - sugerir ao Coordenador diretrizes para promoções institucionais do Governo
 
 II - planejar, por determinação do Coordenador, ios trabalhos de re- 'lações públicas inerentes ao Estado;
 
-III - fornecer ao Coordenador tempestivamente informações sôbre rea- lizações e/ ou Planos do Governo;
+III - fornecer ao Coordenador tempestivamente informações sôbre realizações e/ ou Planos do Governo;
 
 IV - coordenar e avaliar os programas que visem a esclarecer a opini ão pública sôbre os objetivos e realizações do Governo;
 
@@ -161,7 +161,7 @@ Auxiliar de Secretária
 
 • 60
 
-**Art. 99** - A Assessoria de Acompanhamento e Comunicação do Governo do Esta- do do Piauí (ACE), no presente exercício, terá vínculo orçamentário à Secreta - ria do Governo.
+**Art. 99** - A Assessoria de Acompanhamento e Comunicação do Governo do Estado do Piauí (ACE), no presente exercício, terá vínculo orçamentário à Secreta - ria do Governo.
 
 **Art. 10** - Revogadas as disposições em contrário, a presente Lei-Delegada entrará em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 10 de flverero de ofe 1972. CARGO QUANTIDADE SIMBOLO Coordenador
 

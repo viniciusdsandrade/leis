@@ -25,7 +25,7 @@ Art. lO - Os níveis iniciais de vencime nto das Categor ias Funcion ais do Grup
 
 **Art. 20** - Os níveis de vencime nto estabele cidos no Artigo lO, desta Lei, serão corrigid os, a partir de lO de outubro de 1990, de acordo com os Artigos 43 a 45 do Ato das Disposiç ões Constitu cionais Transit órias da Constitu ição do Estado.
 
-**Art. 30** - Os critério s de reajusta mento determin ados pelo Artigo anterio r vigorarã o até o mês de abril de 1991, não se aplicand o, nesse interreg no, aos integran tes do Grupo Ocupaci onal Ciência , Pesquisa e Tecnolo - gia - CIPES - 1100, a Sistemá tica de correção salaria l instituí da pelos Arti- gos 90 a 13 da Lei no 5.189,.d e 07 de novembro de 1989.
+**Art. 30** - Os critério s de reajusta mento determin ados pelo Artigo anterio r vigorarã o até o mês de abril de 1991, não se aplicand o, nesse interreg no, aos integran tes do Grupo Ocupaci onal Ciência , Pesquisa e Tecnolo - gia - CIPES - 1100, a Sistemá tica de correção salaria l instituí da pelos Artigos 90 a 13 da Lei no 5.189,.d e 07 de novembro de 1989.
 
 **Art. 40** - Esta Lei entra em vigor na data de sua publica - cão.
 

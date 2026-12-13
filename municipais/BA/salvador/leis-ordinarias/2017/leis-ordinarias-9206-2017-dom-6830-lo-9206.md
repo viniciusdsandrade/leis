@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "5a3daf9d1f1e250ac71d48c3829906843d142494653a3daf5ad42d124d0297e0"
-sha256_texto: "6c9c27a1cb86672e5287ff4660c863cfb11547b811ed474f029336ea8f06ed90"
+sha256_texto: "76a944fd410fdc35629e286ffd7a9073cb08cf6565919666b6f42aa2a8133dc7"
 publicacao: "DOM nº 6830 de 28/04/2017"
 data_publicacao: 2017-04-28
 codigo_identificador: "DOM-6830-LO-9206"
@@ -502,7 +502,7 @@ VIII -maior idade.
 
 **Parágrafo único.** Adicional por Titulação é o percentual incidente sobre o vencimento, decorrente dos conhecimentos adicionais adquiridos pelo servidor ocupante de cargo de provimento efetivo, que tenha obtido graduação universitária ou titulação em nível pós-graduação.
 
-**Art. 78.** O Adicional por Titulação terá por base percentual calculado sobre o vencimento- base percebido pelo servidor, observados os seguintes percentuais:
+**Art. 78.** O Adicional por Titulação terá por base percentual calculado sobre o vencimento-base percebido pelo servidor, observados os seguintes percentuais:
 
 I -50% (cinquenta por cento) aos detentores do título de Doutor;
 

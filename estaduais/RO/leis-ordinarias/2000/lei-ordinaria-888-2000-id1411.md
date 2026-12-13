@@ -37,7 +37,7 @@ IV - nos entrepostos de ovos e nas fábricas de produtos derivados;
 
 V - nos entrepostos que, de modo geral, recebam, manipulem, armazenem ou acondicionem produtos de origem animal.
 
-**Parágrafo único** - Os estabelecimentos constantes dos incisos 1, II, III, IV e V ficam obrigados a manter profissionais habilitados, que serão co- responsáveis com a direção do estabelecimento pela qualidade dos produtos elaborados.
+**Parágrafo único** - Os estabelecimentos constantes dos incisos 1, II, III, IV e V ficam obrigados a manter profissionais habilitados, que serão co-responsáveis com a direção do estabelecimento pela qualidade dos produtos elaborados.
 
 **Art. 4°** - Serão objeto de inspeção e fiscalização prevista nesta Lei: 1 - os animais destinados ao abate, seus produtos, seus subprodutos e matérias-primas;
 

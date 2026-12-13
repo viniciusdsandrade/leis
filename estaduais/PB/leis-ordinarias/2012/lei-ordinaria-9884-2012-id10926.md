@@ -111,7 +111,7 @@ Al't. 61. Somente o depósito em dinheiro da importância exigida, a partir de q
 
 **§ 2** 0 A espontaneidade de que cuida o "caput" deste artigo não se aplica aos casos em que o contribuinte esteja obrigado a apresentar documentos de controle e informações econômico-fiscais, nos prazos estabelecidos em regulamento.
 
-**§ 30** Os débitos, cujos fatos geradores tenham ocorrido até 31 de dezembro de 2012, deverão ser atualizados por oulJ:os Índices anterionl1ente utilizados e, a partir da vigência desta Lei , submeter- se-ão às regras estabelecidas neste artigo."
+**§ 30** Os débitos, cujos fatos geradores tenham ocorrido até 31 de dezembro de 2012, deverão ser atualizados por oulJ:os Índices anterionl1ente utilizados e, a partir da vigência desta Lei , submeter-se-ão às regras estabelecidas neste artigo."
 
 **Art. 2°** A tem1inologia da Seção II do Capítulo VII do Livro Primeiro da Lei na 6.379, de 2 de dezembro de 1996, passa a vigorar com a seguinte redação:
 

@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo, decreta 
 
 **Art. 2º** - O município de Lagôa, terá os mesmos limites fixa dos atualmente na Lei de Divisão Administrativa e Judiciaria do Estado.
 
-**Art. 3º** - Enquanto não se verificarem as eleições para Pre- feito, Vice-Prefeito e Vercadores, o Poder Executivo sera exercido, por um Prefcito nomeado, que, além das atribuições definidas em Lei, poderá elabo rar o Orçamento e expedir decretos-leis "ad-referendum" da Futura Câmara Municipal.
+**Art. 3º** - Enquanto não se verificarem as eleições para Prefeito, Vice-Prefeito e Vercadores, o Poder Executivo sera exercido, por um Prefcito nomeado, que, além das atribuições definidas em Lei, poderá elabo rar o Orçamento e expedir decretos-leis "ad-referendum" da Futura Câmara Municipal.
 
-**Art. 4º** - As eleições para Prefeito, Vice-Prefeito e Verea- dores, realizar-se-ão em data designada pelo Tribunal Regional Eleitoral , de acôrdo com a Legislação em vigor.
+**Art. 4º** - As eleições para Prefeito, Vice-Prefeito e Vereadores, realizar-se-ão em data designada pelo Tribunal Regional Eleitoral , de acôrdo com a Legislação em vigor.
 
 **Parágrafo único** - Será de sete (7) o número de Vereadores do municipio.
 

@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N.º 5.814 , de 04 de novembro de 1993
 
-Denomina de Deputado Soares Madruga o Complexo de Irrigação Saco de Nova Olinda-Gravatá, e dá outras providên- cias.
+Denomina de Deputado Soares Madruga o Complexo de Irrigação Saco de Nova Olinda-Gravatá, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-Art. lQ - Fica denominado de Deputado Soares Madru- ga o Complexo de Irrigação Saco de Nova Olinda-Gravatá, no Municí- pio de Nova Olinda, neste Estado.
+Art. lQ - Fica denominado de Deputado Soares Madruga o Complexo de Irrigação Saco de Nova Olinda-Gravatá, no Município de Nova Olinda, neste Estado.
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 

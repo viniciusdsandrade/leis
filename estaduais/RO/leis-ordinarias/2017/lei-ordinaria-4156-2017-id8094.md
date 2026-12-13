@@ -17,7 +17,7 @@ Assemb1eiaLegislativa do Estado de Rondônia
 
 LEI N° 4.156, DE 16 DE OUTUBRO DE 2017.
 
-Declara de utilidade pública a Associação dos Servidores Sócios Educativos e Sistema Penitenciário de Ariquemes e Região - ASEAP A, com sede no Município de Ari- quemes.
+Declara de utilidade pública a Associação dos Servidores Sócios Educativos e Sistema Penitenciário de Ariquemes e Região - ASEAP A, com sede no Município de Ariquemes.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO,
 

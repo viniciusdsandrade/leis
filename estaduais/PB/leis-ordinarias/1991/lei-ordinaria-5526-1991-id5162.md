@@ -19,7 +19,7 @@ GOVÊ RNO DA PARAÍBA
 
 LEI N.0 5.526
 
-Recon hece de Utili dade Públi ca o Sin- dicat o dos Cabe leire iros, Barb eiros , Mani cures , Este ticis tas e Maqu iadore s do Estad o da Paraí ba, e dá outra s pro- vidên cias.
+Recon hece de Utili dade Públi ca o Sin- dicat o dos Cabe leire iros, Barb eiros , Mani cures , Este ticis tas e Maqu iadore s do Estad o da Paraí ba, e dá outra s providên cias.
 
 O GOVE RNAD OR DO ESTA DO DA PARAÍBA: Faço saber que o Pode r Legis lativo decreta e eu sanc10no a seguinte Lei :
 

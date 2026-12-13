@@ -23,11 +23,11 @@ O GOVEHNADOR DO ESTADO DA PARAíBA: Faço sa ber que o Poder Legislativo decreta
 
 **Art. 10** - Fica criado o Município de Retiro, desmem brado do Município de Jacaraú, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
-**Parágrafo único** - O Município de Retiro tem os se- guintes limites:
+**Parágrafo único** - O Município de Retiro tem os seguintes limites:
 
 I - Ao Norte, partindo do Rio Pitomba, divisa com o Município de Lagoa de Dentro, segue em linha reta até alcançar o Riacho Canabrava dai prossegue uma tangente até atingir o Engeg ho Sapucaia, que fica para o novo Município, deste ponto parte em linha reta até encontrar o lugar Pedrinhas na estrada de rodágem PB/71;
 
-11 - Ao Sul, começando na foz do Riacho Timbó so- bre o Rio Camaratuba, segue este Rio acima até atingir os limites com o Município de Lagoa de Dentro, no Marco nO 10, em Taumatá;
+11 - Ao Sul, começando na foz do Riacho Timbó sobre o Rio Camaratuba, segue este Rio acima até atingir os limites com o Município de Lagoa de Dentro, no Marco nO 10, em Taumatá;
 
 111 - A Leste, iniciando na foz do Riacho Timbó, s~
 
@@ -35,11 +35,11 @@ gue pelos limites do Distrito de Timbó em linha reta até atingir a Igreja de M
 
 Engenho Sapucaia,
 
-IV - A Oeste, começando no marco nO 10, em Taumatá, já referido, prossegue pelos limites naturais, com o Município de Lagoa de Dentro até alcançar o Rio Pitomba, no pon- to de partida.
+IV - A Oeste, começando no marco nO 10, em Taumatá, já referido, prossegue pelos limites naturais, com o Município de Lagoa de Dentro até alcançar o Rio Pitomba, no ponto de partida.
 
-**Art. 20** - O Município de Retiro fica in- tegrado a Comarca de Jacaraú.
+**Art. 20** - O Município de Retiro fica integrado a Comarca de Jacaraú.
 
-**Art. 30** - A instalação do Município dar- se-á em 10 de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultãneo com os demais municípios do País.
+**Art. 30** - A instalação do Município dar-se-á em 10 de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultãneo com os demais municípios do País.
 
 **Art. 40** - Esta Lei entra em vigor na data de sua publicação.
 

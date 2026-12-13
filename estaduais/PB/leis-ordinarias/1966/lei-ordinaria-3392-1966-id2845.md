@@ -21,7 +21,7 @@ LEI N.º 3.392 Autoriza o Governo do Es Mate a eleve "Ana bezerra paraduay, e d�
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art 19- Fica o Chefe do Pode r Executivo autorizado a ele - var de Cr$ 300. 000 (trezentos mil cruzeiros) para Cr$ 3.000. 000 (três milhões de cruzeiros) a subvenção concedida pela Lei n? 3.046, à Maternidade "Ana Be- zerra ParaguayỊị da cidade de Monteiro.
+Art 19- Fica o Chefe do Pode r Executivo autorizado a ele - var de Cr$ 300. 000 (trezentos mil cruzeiros) para Cr$ 3.000. 000 (três milhões de cruzeiros) a subvenção concedida pela Lei n? 3.046, à Maternidade "Ana Bezerra ParaguayỊị da cidade de Monteiro.
 
 Art 29 - Fica ainda, o Chefe do Poder Executivo autorizado a abrir o crédito especial necessário para cumprimento da presente Lei, no cor - rente exercício.
 

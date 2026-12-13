@@ -27,7 +27,7 @@ Parágrafo Onico - Os limites do Município de Cacimbas sao os seguintes:
 
 I - Ao Norte, com o Município de Cacimba de Areia;
 
-II - Ao Sul, com o Município de Desterro, iniciando- se no denominado "Mata Burro de Cícero Amélia", e aí seguindo em frente marg~ ando a rodovia asfaltada que dá acesso às cidades Desterro/Tapero á, até o sítio denominado "Gaucho" daí em diante prossegue numa linha reta inclinada até atingir o riacho denominado "Riachão" até sua desembocadura no Rio Des terro, até os limites com o Município de Taperoá;
+II - Ao Sul, com o Município de Desterro, iniciando-se no denominado "Mata Burro de Cícero Amélia", e aí seguindo em frente marg~ ando a rodovia asfaltada que dá acesso às cidades Desterro/Tapero á, até o sítio denominado "Gaucho" daí em diante prossegue numa linha reta inclinada até atingir o riacho denominado "Riachão" até sua desembocadura no Rio Des terro, até os limites com o Município de Taperoá;
 
 III - Ao Leste, com o Município de Taperoá;
 

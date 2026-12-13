@@ -17,17 +17,17 @@ GOVÊRN O DA PARAIBA
 
 LEI N. 0 5.544 , de 10 de janeiro de 19 92
 
-Denomin a de Malaqui as Batista Feitosa , a Escola Estadua l de 10 Grau de São Se bastião do Umbuzei ro e dá outras pro- vidência s.
+Denomin a de Malaqui as Batista Feitosa , a Escola Estadua l de 10 Grau de São Se bastião do Umbuzei ro e dá outras providência s.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA : Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
-Art. lO - Fica denomin ada de Malaqui as Batista Feito- sa, a Escola Estadua l de lo Grau de São Sebastiã o do Umbuzei ro, no municíp io do mesmo nome.
+Art. lO - Fica denomin ada de Malaqui as Batista Feitosa, a Escola Estadua l de lo Grau de São Sebastiã o do Umbuzei ro, no municíp io do mesmo nome.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicaç ão.
 
 **Art. 30** - Revogam -se as disposiç ões em contrár io.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 10 de janeiro de 1992; 1040 da Proclam ação da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 10 de janeiro de 1992; 1040 da Proclam ação da Repúbli ca.
 
 ::AE/nvs
 

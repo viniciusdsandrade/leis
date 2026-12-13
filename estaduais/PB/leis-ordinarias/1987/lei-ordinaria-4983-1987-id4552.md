@@ -21,7 +21,7 @@ LEI N.° 4.983 Concede Abono Provisório a Servidores Estaduais e dá outras pro
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Aos servidores civis, ativos e inativos, da Admi nistração Direta do Poder Executivo, do Tribunal de Contas e aos Membros da Magistratura e do Ministério Público, fica concedido um Abono Provisório, de- vido, apenas, durante o mês de dezembro de 1987 nos percentuais e/ou valores constantes dos ANEXOS I a IX, a esta Lei.
+**Art. 1º** - Aos servidores civis, ativos e inativos, da Admi nistração Direta do Poder Executivo, do Tribunal de Contas e aos Membros da Magistratura e do Ministério Público, fica concedido um Abono Provisório, devido, apenas, durante o mês de dezembro de 1987 nos percentuais e/ou valores constantes dos ANEXOS I a IX, a esta Lei.
 
 Parágrafo Único - Respeitados os índices ou valores cons - tantes dos anexos a esta Lei, o abono não poderá ser inferior, em qualquer hi potese, ao valor do vencimento atribuído ao nível 1 do Quadro Permanente do Serviço Civil da Administração Direta do Poder Executivo.
 

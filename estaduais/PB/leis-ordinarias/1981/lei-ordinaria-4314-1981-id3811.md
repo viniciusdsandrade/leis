@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19g1 , de 04 de dezembro
 
-LEI N.° 4.314 Altera e consolida a estru tura orgânica da Secretaria da Educa- ção e Cultura e da outras providências.
+LEI N.° 4.314 Altera e consolida a estru tura orgânica da Secretaria da Educação e Cultura e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: TITULO I FINALIDADES
 
-**Art. 1º** - A Secretaria da Educação e Cultura constitui da, nos termos da Lei n° 3.936/77, em órgão de primeiro nível hierár- quico estadual, de natureza substantiva, tem por finalidade elaborar, coordenar, executar e avaliar, em conformidade com as diretrizes e me- tas governamentais, os planos, programas, projetos e atividades educa- cionais, culturais e desportivas, exercendo a sua administração, por intermédio das unidades orgânicas e mecanismos integrantes de sua es- trutura. TITULO 11 ESTRUTURA ORGÂNICA
+**Art. 1º** - A Secretaria da Educação e Cultura constitui da, nos termos da Lei n° 3.936/77, em órgão de primeiro nível hierárquico estadual, de natureza substantiva, tem por finalidade elaborar, coordenar, executar e avaliar, em conformidade com as diretrizes e metas governamentais, os planos, programas, projetos e atividades educacionais, culturais e desportivas, exercendo a sua administração, por intermédio das unidades orgânicas e mecanismos integrantes de sua estrutura. TITULO 11 ESTRUTURA ORGÂNICA
 
-**Art. 2°** - A Secretaria da Educação e Cultura tem a se- guinte estrutura orgânica:
+**Art. 2°** - A Secretaria da Educação e Cultura tem a seguinte estrutura orgânica:
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 251 12/ 181 Tpudes
 
@@ -33,17 +33,17 @@ I - Órgãos de Deliberação Superior 1 - Conselho Estadual de Educação 2 - C
 
 II - Órgãos de Assistência Direta e Ime diata ao Secretário. 4 - Gabinete do Secretãrio 5 - Procuradoria Jurídica
 
-III - Orgãos de Planejamento e Coordena - ção Superior. 6 - Coordenadoria Geral de Pleneja- mento Superior 6.1 - Assessoria de Recursos Humanos 6.2 - Assessoria de Planejamento, Co ordenação e Anãlise 6.3 - Assessoria de Programação e E- xecução Orçamentária 6.4 - Assessoria de Modernização Ad- ministrativa 6.5 - Assessoria de Convênios e Estu dos Especiais 6.6 - Assessoria de Informatica e Es tatística
+III - Orgãos de Planejamento e Coordena - ção Superior. 6 - Coordenadoria Geral de Pleneja- mento Superior 6.1 - Assessoria de Recursos Humanos 6.2 - Assessoria de Planejamento, Co ordenação e Anãlise 6.3 - Assessoria de Programação e E- xecução Orçamentária 6.4 - Assessoria de Modernização Administrativa 6.5 - Assessoria de Convênios e Estu dos Especiais 6.6 - Assessoria de Informatica e Es tatística
 
 IV - Orgãos de Instrumentação 7 - Coordenadomia Setorial das Unida des de Apoio 7.1 - Unidade Setorial de Administra- Ção 7.1.1. Divisão de Pessoal
 
 F1.03 7.1.2 - Divisão de Material 7.1.3 - Divisão de Patrimônio 7.1.4 - Divisão de Serviços Gerais 7.1.5 - Divisão de Reprografia 7.2 - Unidade Setorial de Finanças 7.2.1 - Divisão de Administração Finan ceira 7.2.2 - Divisão de Contabilidade 7.2.3 - Divisão de Revisão e Tomada de Contag Orgão de Execução Programãtica
 
-V - 8. Diretoria Geral de Educação 8.1 - Coordenadoria de Educação Pré-Es colar 8,2 - Coordenadoria de Ensino de 19 Grau 8,3 - Coordenadoria de Ensino de 29 Grau e Superior 8,4 - Coordenadoria de Ensino Supletivo 8.5 - Coordenadoria de Educação Física , Desportos e Recreação 8.6 - Coordenadoria de Educação Especial 8.7 - Coordenadoria de Currículo, Super- visão e Orientação Educacional 8.8 - Coordenadoria de Assistência ao E- ducando 8.9 - Inspetoria Técnica de Ensino 9. Diretoria Geral de Cultura 9.1 - Coordenadoria de Bibliotecas 9.2 - Coordenadoria de Museus 9.3 - Coordenadoria lde Artes 9.4 - Coordenadoria de Preservação e Di fusão da Memória Cultural da Paraí ba
+V - 8. Diretoria Geral de Educação 8.1 - Coordenadoria de Educação Pré-Es colar 8,2 - Coordenadoria de Ensino de 19 Grau 8,3 - Coordenadoria de Ensino de 29 Grau e Superior 8,4 - Coordenadoria de Ensino Supletivo 8.5 - Coordenadoria de Educação Física , Desportos e Recreação 8.6 - Coordenadoria de Educação Especial 8.7 - Coordenadoria de Currículo, Supervisão e Orientação Educacional 8.8 - Coordenadoria de Assistência ao E- ducando 8.9 - Inspetoria Técnica de Ensino 9. Diretoria Geral de Cultura 9.1 - Coordenadoria de Bibliotecas 9.2 - Coordenadoria de Museus 9.3 - Coordenadoria lde Artes 9.4 - Coordenadoria de Preservação e Di fusão da Memória Cultural da Paraí ba
 
 F1.04 10. Coordenadoria Técnica de Serviços de En genharia
 
-VI - Orgãos de Execução Regionalizada e Sub-Regi onalizada 11 - Centros Regionais de Educação e Cultura 11.1 - Unidades Escolares e Culturais da Re- de
+VI - Orgãos de Execução Regionalizada e Sub-Regi onalizada 11 - Centros Regionais de Educação e Cultura 11.1 - Unidades Escolares e Culturais da Rede
 
 **Art. 39** - Integram, ainda, a Estrutura da Secreta ria da Educação e Cultura, como entidades vinculadas ou Su perivisionadas :
 
@@ -61,45 +61,45 @@ F1.05 CONSELHO ESTADUAL DE CULTURA
 
 **Art. 69** - O Conselho Regional de Desportos tem por finalidade zelar pelo cumprimento de leis e normas sobre' assuntos desportivos, exercendo a sua autoridade como ôr - gão consultivo do Governo do Estado em tudo que disser res peito à proteção dada por este aos Desportos. GABINETE DO SECRETÁRIO
 
-**Art. 70** - 0 Gabinete do Secretârio tem por finali- dade assistir o Secretário em suas representações social e funcional. PROCURADORIA JURIDICA
+**Art. 70** - 0 Gabinete do Secretârio tem por finalidade assistir o Secretário em suas representações social e funcional. PROCURADORIA JURIDICA
 
-**Art. 89** - A Procuradoria Jurídica tem por finalida de emitir parecer... em processos e assuntos que envolvem ' matéria jurídica e cujo exame lhe seja detenminado pelo Se cretário, Chefe de Gabinete, Diretores Gerais, Coordenador Geral e Coordenadores Setorial e Técnico. COORDENADORIA GERAL DE PLANEJAMENTO SUPE- RIOR
+**Art. 89** - A Procuradoria Jurídica tem por finalida de emitir parecer... em processos e assuntos que envolvem ' matéria jurídica e cujo exame lhe seja detenminado pelo Se cretário, Chefe de Gabinete, Diretores Gerais, Coordenador Geral e Coordenadores Setorial e Técnico. COORDENADORIA GERAL DE PLANEJAMENTO SUPERIOR
 
 **Art. 99** - A Coordenadoria Geral de Planejamento ' Superior subordina-se, tecnicamente, à Secretaria do Plane
 
-F1.06 jamento e Coordenação Geral, no que se refere as ativida- des de Planejamento, Orçamento e Modernização Administrati va, na sua área de atuação e, ã Secretaria da Administra - ção, no que se refere às atividades de recursos humanos. ASSESSORIA DE RECURSOS HUMANOS
+F1.06 jamento e Coordenação Geral, no que se refere as atividades de Planejamento, Orçamento e Modernização Administrati va, na sua área de atuação e, ã Secretaria da Administra - ção, no que se refere às atividades de recursos humanos. ASSESSORIA DE RECURSOS HUMANOS
 
 **Art. 10** - A Assessoria de Recursos Humanos tem por finalidade estabelecer, com os demais Orgãos Secretaria, planos, programas e projetos de desenvolvimen to de recursos humanos necessários ã ação educacional cultural da Secretaria. ASSESSORIA DE PLANEJAMENTO, COORDENAÇÃO E ANÁLISE
 
 **Art. 11** - A Assessoria de Planejamento, Co ordenação e Anãlise tem por finalidade, orientar e coorde nar a elaboração de planos, programas e projetos setori - ais de educação e de cultura promovendo a sua integração ' com outras áreas de atuação do Governo. ASSESSORIA DE PROGRAMAÇÃO E EXECUÇÃO ORÇAMENTARIA
 
-**Art. 12** - A Assessoria de Programação e E xecução Orçamentária tem por finalidade elaborar de con - formidade com a legislação e as normas específicas, a pro posta do orçamento plurianual, a proposta orçamentaria a- nual, os pedidos de créditos adicionais e as modificações do orçamento. ASSESSORIA DE MODERNIZAÇÃO ADMINISTRA TIVA
+**Art. 12** - A Assessoria de Programação e E xecução Orçamentária tem por finalidade elaborar de con - formidade com a legislação e as normas específicas, a pro posta do orçamento plurianual, a proposta orçamentaria anual, os pedidos de créditos adicionais e as modificações do orçamento. ASSESSORIA DE MODERNIZAÇÃO ADMINISTRA TIVA
 
 **Art. 13** - A Assessoria de Modernização Ad
 
-F1.07 ministrativa tem por finalidade avaliar e apresentar solu- ções para os problemas de natureza administrativa e organi zacional, de forma a se alcançar os fins a que se destina' a Secretaria da Educação e Cultura em estreita articulação com os órgãos próprios da administração Estadual. ASSESSORIA DE CONVÊNIOS E ESTUDOS ESPECI AIS
+F1.07 ministrativa tem por finalidade avaliar e apresentar soluções para os problemas de natureza administrativa e organi zacional, de forma a se alcançar os fins a que se destina' a Secretaria da Educação e Cultura em estreita articulação com os órgãos próprios da administração Estadual. ASSESSORIA DE CONVÊNIOS E ESTUDOS ESPECI AIS
 
-**Art. 14** - A Assessoria de Convênios e Estudos tem por finalidade tomar as medidas necessârias Especiais à oportuna realização de acordos, convênios, contratos, a- justes e outros atos de natureza vinculada que sejam do in teresse da Secretaria. ASSESSORIA DE INFORMATICA E ESTATISTICA
+**Art. 14** - A Assessoria de Convênios e Estudos tem por finalidade tomar as medidas necessârias Especiais à oportuna realização de acordos, convênios, contratos, ajustes e outros atos de natureza vinculada que sejam do in teresse da Secretaria. ASSESSORIA DE INFORMATICA E ESTATISTICA
 
-**Art. 15** - A Assessoria de Informâtica e Esta- tística tem por finalidade coletar, tabular, analisar e in terpretar todos os dados pertinentes à Educação e à Cultu- ra no Estado da Paraíba, de forma a facilitar estudos permitir a tomada de decisões com base em avaliações cien- tificas, bem como se constituindo em Banco de Dados. COORDENADORIA SETORIAL DAS UNIDADES DE APOIO
+**Art. 15** - A Assessoria de Informâtica e Estatística tem por finalidade coletar, tabular, analisar e in terpretar todos os dados pertinentes à Educação e à Cultura no Estado da Paraíba, de forma a facilitar estudos permitir a tomada de decisões com base em avaliações cientificas, bem como se constituindo em Banco de Dados. COORDENADORIA SETORIAL DAS UNIDADES DE APOIO
 
 **Art. 16** - A Coordenadoria Setorial das Unida des de Apòio tem por finalidade coordenar, supervisienar e controlar as atividades típicas de finanças e de administra ção, compreendendo a prestação dos serviços-meio necessã- rios ao funcionamento da Secretaria da Educação e Cultura '
 
 F1.08 em estreipa consonância com as diretrizes e normas do Sis tema Estadual de Finanças e de Administração Geral. UNIDADE SETORIAL DE ADMINISTRAÇÃO
 
-**Art. 17** - A Unidade Setorial de Administra - ção tem por finalidade coordenar e executar serviços admi nistrativo gerais relativos a pessoal, material, patrimô- nio, conservação da rede escolar, documentação, transpor- tes, arquivo e comunicações administrativas, sob a super visão têcnica e administrativa da Secretaria da Adminis - tração. UNIDADE SETORIAL DE FINANÇAS
+**Art. 17** - A Unidade Setorial de Administra - ção tem por finalidade coordenar e executar serviços admi nistrativo gerais relativos a pessoal, material, patrimônio, conservação da rede escolar, documentação, transportes, arquivo e comunicações administrativas, sob a super visão têcnica e administrativa da Secretaria da Adminis - tração. UNIDADE SETORIAL DE FINANÇAS
 
 **Art. 18** - A Unidade Setorial de Finanças tem por finalidade coordenar e executar atividades relaciona - das com a administração contâbil e financeira e demais ser viços que impliquem na movimentação de dinheiro, valores' ou bens públicos, sob orientação normativa, supervisão téc nica e fiscalização da Secretaria das Finanças. DIRETORIA GERAL DE EDUCAÇÃO
 
-**Art. 19** - A Diretoria Geral de Educação tem por finalidade orientar, articular, coordenar e integrar ' os órgãos incumbidos da implementação e execução de ativi- dades, normas, programas e projetos educacionais, previa - mente aprovados pelo Secretário da Educação e Cultura, bem como zelar pelo cumprimento da legislação. DIRETORIA GERAL DE CULTURA
+**Art. 19** - A Diretoria Geral de Educação tem por finalidade orientar, articular, coordenar e integrar ' os órgãos incumbidos da implementação e execução de atividades, normas, programas e projetos educacionais, previa - mente aprovados pelo Secretário da Educação e Cultura, bem como zelar pelo cumprimento da legislação. DIRETORIA GERAL DE CULTURA
 
 **Art. 20** - A Diretoria Geral de Cultura tem por finalidade orientar, articular, coordenar e integrar os ôr-
 
-F1.0ął gãos incumbidos da implementação e execução de atividades, normas, programas e projetos culturais previamente aprova dos pelo Secretário da Educação e Cultura, bem como ze lar pela legislação aplicâvel aos assuntos culturais, COORDENADORIA TÉCNICA DE SERVIÇOS DE EN- GENHARIA
+F1.0ął gãos incumbidos da implementação e execução de atividades, normas, programas e projetos culturais previamente aprova dos pelo Secretário da Educação e Cultura, bem como ze lar pela legislação aplicâvel aos assuntos culturais, COORDENADORIA TÉCNICA DE SERVIÇOS DE ENGENHARIA
 
-**Art. 21** - A Coordenadoria Técnica de Serviços de Engenharia tem por finalidade propor princípios, critê rios, normas e prioridades relativos a terrenos, projetos de arquitetura, equipamentos e instalações escolares, em' articulação com os órgãos próprios da administração esta- dual. CENTROS REGIONAIS DE EDUCAÇÃO E CULTURA
+**Art. 21** - A Coordenadoria Técnica de Serviços de Engenharia tem por finalidade propor princípios, critê rios, normas e prioridades relativos a terrenos, projetos de arquitetura, equipamentos e instalações escolares, em' articulação com os órgãos próprios da administração estadual. CENTROS REGIONAIS DE EDUCAÇÃO E CULTURA
 
-**Art. 22** - Os Centros Regionais de Educação e Cultura têm por finalidade orientar e coordenar a operaci onalização de planos, programas e projetos, previamente a provados pelos órgãos centrais da Secretaria, através de atividades técnico-pedagógico-culturais, comunitãrios, ad- ministrativas e assistenciais, de orientação e apoio as unidades escolares e agências culturais. UNIDADES DA REDE ESCOLAR E CULTURAL
+**Art. 22** - Os Centros Regionais de Educação e Cultura têm por finalidade orientar e coordenar a operaci onalização de planos, programas e projetos, previamente a provados pelos órgãos centrais da Secretaria, através de atividades técnico-pedagógico-culturais, comunitãrios, administrativas e assistenciais, de orientação e apoio as unidades escolares e agências culturais. UNIDADES DA REDE ESCOLAR E CULTURAL
 
 **Art. 23** - Os estabelecimentos que integram as redes escolar e cultural do Estado têm por finalidade con verter em eventos educacionais e culturais, normas, progra mas e projetos emanados dos órgãos próprios da Secretaria.
 
@@ -107,19 +107,19 @@ F1.0ął gãos incumbidos da implementação e execução de atividades, normas,
 
 F1.10 FUNDAÇÃO CASA DE JOSE AMERICO
 
-**Art. 24** - A Fundação Casa de José Américo tem por finalidade a divulgação e o culto da obra e vida de José A mérico. TITULO V FINALIDADE DOS ÓRGÃOS DE ATUAÇÃO DESCONCEN- TRADA INSTITUTO DO PATRIMÔNIO HISTÓRICO E ARTISTI CO DO ESTADO DA PARAIBA
+**Art. 24** - A Fundação Casa de José Américo tem por finalidade a divulgação e o culto da obra e vida de José A mérico. TITULO V FINALIDADE DOS ÓRGÃOS DE ATUAÇÃO DESCONCENTRADA INSTITUTO DO PATRIMÔNIO HISTÓRICO E ARTISTI CO DO ESTADO DA PARAIBA
 
 **Art. 25** - O Instituto do Patrimônio Histórico e Artístico do Estado da Paraiba - (IPHAEP) - tem por finali dade promover o tombamento, classificação e inventãrio de monumentos, obras, documentos e objetos de valor histõrico e artístico, bem como a conservação, restauração e preser vação de bens culturais, móveis e imoveis, de interesse histórico e cultural.
 
 ### TÍTULO VI DISPOSIÇÕES GERAIS E FINAIS
 
-**Art. 26** - Os quantitativos dos cargos em Comis- são de Direção e Assessoramento Superior e de Direção e As sistência Intermediâria e respectivos símbolos e valores , necessarios ao funcionamento da Secretaria da Educação e Cultura, são os constantes dos anexos I e II ao presente a to .
+**Art. 26** - Os quantitativos dos cargos em Comissão de Direção e Assessoramento Superior e de Direção e As sistência Intermediâria e respectivos símbolos e valores , necessarios ao funcionamento da Secretaria da Educação e Cultura, são os constantes dos anexos I e II ao presente a to .
 
 **Art. 27** - O Secretário da Educação e Cultura po derá expedir Regimentos Complementares visando ao desdobra mento operativo dos Setores integrantes da estrutura orga-
 
-F1.11. nizacional da Secretaria da Educação e Cultura, conjuntamente com o Secretário da Administração, bem como podera criar por ato normativo, órgãos a níveis de Subcoordenação com vista à solução de problemas ou necessidades emergentes, fixando a com posição, objetivos e prazos. Parágrafo Unico - O titular de Unidade criada, nos termos deste artigo, fará jus a uma gratificação de repre sentação de até 80% (oitenta por cento) do valor de represen- tação do titular do órgão a que estiver subordinado.
+F1.11. nizacional da Secretaria da Educação e Cultura, conjuntamente com o Secretário da Administração, bem como podera criar por ato normativo, órgãos a níveis de Subcoordenação com vista à solução de problemas ou necessidades emergentes, fixando a com posição, objetivos e prazos. Parágrafo Unico - O titular de Unidade criada, nos termos deste artigo, fará jus a uma gratificação de repre sentação de até 80% (oitenta por cento) do valor de representação do titular do órgão a que estiver subordinado.
 
-**Art. 28** - Por ato do Secretário da Educação e Cultura, no prazo de 30 dias, será baixado o Regimento Inter- no fixando o desdobramento operacional dos Orgãos previstos no art. 2º, suas competências e atribuições de seus dirigen- tes, obedecidos os quantitativos, símbolos e valores fixados nos anexos I e II, à presente lei, ouvida a Secretaria da Ad- ministração. Parágrafo Unico - O Conselho Estadual de Edu- cação,o Conselho Estadual de Cultura, o Conselho Regional de Desportos, as Comissões e as entidades vinculadas ou supervi- sionadas terão Regimentos Internos próprios e complementares.
+**Art. 28** - Por ato do Secretário da Educação e Cultura, no prazo de 30 dias, será baixado o Regimento Interno fixando o desdobramento operacional dos Orgãos previstos no art. 2º, suas competências e atribuições de seus dirigentes, obedecidos os quantitativos, símbolos e valores fixados nos anexos I e II, à presente lei, ouvida a Secretaria da Administração. Parágrafo Unico - O Conselho Estadual de Educação,o Conselho Estadual de Cultura, o Conselho Regional de Desportos, as Comissões e as entidades vinculadas ou supervisionadas terão Regimentos Internos próprios e complementares.
 
 **Art. 29** - Fica expressamente revogado o Decre to n° 7.702, de 12 de agosto de 1978.
 

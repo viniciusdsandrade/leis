@@ -19,9 +19,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002928
 
-Inclui titulos e subtitulos contabeis no Consoli- dado Economico-Financeiro - CONEF.
+Inclui titulos e subtitulos contabeis no Consolidado Economico-Financeiro - CONEF.
 
-Tendo em vista o disposto na Circular n. 2.984, de 15 de ju- nho de 2000, e com base no item 4 da Circular n. 1.540, de 6 de outu- bro de 1989, ficam incluidos no Consolidado Economico-Financeiro - CONEF, documento n. 5 do Plano Contabil das Instituicoes do Sistema Financeiro Nacional - COSIF, os seguintes titulos e subtitulos conta- beis:
+Tendo em vista o disposto na Circular n. 2.984, de 15 de junho de 2000, e com base no item 4 da Circular n. 1.540, de 6 de outubro de 1989, ficam incluidos no Consolidado Economico-Financeiro - CONEF, documento n. 5 do Plano Contabil das Instituicoes do Sistema Financeiro Nacional - COSIF, os seguintes titulos e subtitulos contabeis:
 
 10.3.1.20.60-5 Recebidos por Emprestimo
 
@@ -67,7 +67,7 @@ XI - o titulo 3.0.3.10.00-7 no 30.3.1.00.00-9;
 
 XII - o titulo 3.0.3.20.00-4 no 30.3.2.00.00-2.
 
-3. Esta Carta-Circular entra em vigor na data de sua publica- cao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 28 de julho de 2000.
 

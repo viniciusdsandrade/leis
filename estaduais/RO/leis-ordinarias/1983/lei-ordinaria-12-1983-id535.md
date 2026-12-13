@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 12, DE 5 DE DEZEMBRO DE 1983. Abre crédito suple mentar no orçamento vi- gente. Faço saber que a ASSEMBLEIA LEGISLATIVA de- creta e eu sanciono a seguinte lei:
+LEI N° 12, DE 5 DE DEZEMBRO DE 1983. Abre crédito suple mentar no orçamento vigente. Faço saber que a ASSEMBLEIA LEGISLATIVA decreta e eu sanciono a seguinte lei:
 
-**Art. 1º** Fica aberto à Secretaria de Estado do Planejamento e Coordenação Geral um crédito suplementar no va- lor de Cr$ 3.500.000.000,00 (três bilhões e quinhentos milhões de cruzeiros), observando-se as classificações institucionais, econômicas e funcional-programática, conforme discriminação: SUPLEMENTA: 13.00 - Secretaria de Estado do Planejamento e Coordenação Geral 13.01 - Secretaria de Estado do Planejamento e Coordenação Geral 4130.00 - Investimentos em Regime de Execução Espe cial
+**Art. 1º** Fica aberto à Secretaria de Estado do Planejamento e Coordenação Geral um crédito suplementar no valor de Cr$ 3.500.000.000,00 (três bilhões e quinhentos milhões de cruzeiros), observando-se as classificações institucionais, econômicas e funcional-programática, conforme discriminação: SUPLEMENTA: 13.00 - Secretaria de Estado do Planejamento e Coordenação Geral 13.01 - Secretaria de Estado do Planejamento e Coordenação Geral 4130.00 - Investimentos em Regime de Execução Espe cial
 
 TOTA L
 
@@ -41,7 +41,7 @@ F1. 2 consubstanciado na Lei Complementar n° 41, de 21 de dezembro de 1981, com
 
 2421.09.00 - OUTRAS TRANSFERENCIAS DA UNIÃO
 
-**Art. 3º** Fica alterada a programação orça- mentária da despesa dessa Secretaria, estabelecida pelo Decreto n° 781, de 31/12/82. 2.296.501.562,00 I TRIMESTRE II TRIMESTRE 2.656.375.834,00 4.360.279.828,00 III TRIMESTRE IV TRIMESTRE 11.347.894.267,00
+**Art. 3º** Fica alterada a programação orçamentária da despesa dessa Secretaria, estabelecida pelo Decreto n° 781, de 31/12/82. 2.296.501.562,00 I TRIMESTRE II TRIMESTRE 2.656.375.834,00 4.360.279.828,00 III TRIMESTRE IV TRIMESTRE 11.347.894.267,00
 
 20.661.051.491,00
 

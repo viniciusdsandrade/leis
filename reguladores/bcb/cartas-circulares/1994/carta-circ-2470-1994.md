@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002470
 
-Divulga alteracao no valor-limite dos cheques trocados nas sessoes especifi- cas.
+Divulga alteracao no valor-limite dos cheques trocados nas sessoes especificas.
 
 Tendo em conta as disposicoes contidas no artigo 6. da Circular n. 1.954, de 10.05.91, e no inciso IV do item inicial da Carta-Circular n. 2.435, de 27.01.94, comunicamos que:
 
-I - fica alterado o valor-limite dos cheques tro- cados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis para R! 29,99 (vinte e nove reais e noventa e nove centavos), que vigorara a partir da sessao noturna de 11.07.94;
+I - fica alterado o valor-limite dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis para R! 29,99 (vinte e nove reais e noventa e nove centavos), que vigorara a partir da sessao noturna de 11.07.94;
 
-II - as faixas constantes da transacao PESP550 do SIS- BACEN serao ajustadas, a partir da data-base 04.07.94, para os se- guintes valores em R!:
+II - as faixas constantes da transacao PESP550 do SISBACEN serao ajustadas, a partir da data-base 04.07.94, para os seguintes valores em R!:
 
 a) faixa 1 : de 0,01 a 5,99;
 
@@ -46,7 +46,7 @@ i) faixa 9 : de 70,00 a 94,99;
 
 j) faixa 10: a partir de 95,00;
 
-III - no periodo compreendido entre a sessao noturna de 04.07.94 e a sessao especifica de 11.07.94, inclusive, o referido va- lor-limite fica fixado em R! 49,99 (quarenta e nove reais e noventa e nove centavos);
+III - no periodo compreendido entre a sessao noturna de 04.07.94 e a sessao especifica de 11.07.94, inclusive, o referido valor-limite fica fixado em R! 49,99 (quarenta e nove reais e noventa e nove centavos);
 
 IV - esta Carta-Circular entra em vigor na data de sua publicacao;
 

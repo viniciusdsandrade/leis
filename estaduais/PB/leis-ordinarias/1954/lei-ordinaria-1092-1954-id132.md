@@ -21,8 +21,8 @@ LEI N. 1.092, de 29 de novembro Abre a Secretaria do Interi. o crédito especial
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - É aberto à Secretaria do Interior e Segurança Pública, o crédito especial de cento e cinquenta mil cru zeiros () 150.000,00), destinado a atender a despesa com a aquisi- ção de um transporte policial.
+**Art. 19** - É aberto à Secretaria do Interior e Segurança Pública, o crédito especial de cento e cinquenta mil cru zeiros () 150.000,00), destinado a atender a despesa com a aquisição de um transporte policial.
 
-**Art. 20** - Revogam-se as disposições em contra- rio• Palácio do Govêrno do Istado da Paraíha, em Jo ão Pessoa, 29 de novembro de 195h, 668 da Proclamação da República. A 224, la. Gatuan
+**Art. 20** - Revogam-se as disposições em contrario• Palácio do Govêrno do Istado da Paraíha, em Jo ão Pessoa, 29 de novembro de 195h, 668 da Proclamação da República. A 224, la. Gatuan
 
 Publicado no DIÁRIO OFICIAL desta data GABINETE CIVIL DO GOVERNADOR, 3.1211954 SECRETÁRIO DO GOVÊRNO

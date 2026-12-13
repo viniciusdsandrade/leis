@@ -15,7 +15,7 @@ baixado_em: 2026-10-15
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA RESOLUÇÃO N° 68/97 Aprova o relatório final da Comissão Parlamentar de In- quérito que menciona. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RON- DÔNIA, aprovou e eu promulgo a seguinte resolução:
+ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA RESOLUÇÃO N° 68/97 Aprova o relatório final da Comissão Parlamentar de Inquérito que menciona. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, aprovou e eu promulgo a seguinte resolução:
 
 **Art. 1°** - Fica aprovado o relatório final da Comissão Parlamentar de Inquérito que apurou as causas que motivaram o agravamento da situação financeira do Banco do Estado de Rondônia - BERON, nos últimos três anos, bem como, detectou irregularidades em operações de títulos municipais e estaduais efetuados na sua agência em São Paulo, visando ainda, dimensionar à responsabilidade do Banco Central, criada pelo Ato n° P/292/97.
 

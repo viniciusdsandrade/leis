@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.B.
 
-LEI N° 152, DE 19 DE OUTUBRO DE 1948. rutoriza o, Poder Exe- cutivo a abrir um credito espe- cial até @ 180.000,00 ( Cento • oitenta mil cruzeiros )., para a construção do Grupo Escolar na vila de Barra de Santa Rosa, de municipio de Cuite. mO Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte lei¡"
+LEI N° 152, DE 19 DE OUTUBRO DE 1948. rutoriza o, Poder Executivo a abrir um credito especial até @ 180.000,00 ( Cento • oitenta mil cruzeiros )., para a construção do Grupo Escolar na vila de Barra de Santa Rosa, de municipio de Cuite. mO Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei¡"
 
 **Art. 18** - Fica o Govêrno do Estado autorizado a abrir o crédito especial até @$ 180.000,00 ( Cento e oitenta mil cruzeiros ), à Secretaria de Baucação e Saúde, para a cong trução do Grupo Escolar da vila de Barra de Santa Rosa, do my nicípio de Cuité.
 

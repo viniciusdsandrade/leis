@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.baixoguandu.es.leg.br/norma/333"
 fonte_texto: "https://sapl.baixoguandu.es.leg.br/ta/42/text"
 sha256_fonte: "7aba0397e64d77e1723bae04ef201fffcfae82b37cdd8e5dacf9e2da4a284a03"
-sha256_texto: "a2e0c686b67ff761e04faadf307b5386dc240bbcd3722a11ff29c1ce2110411c"
+sha256_texto: "deab1171845b1c531b9b2da4e6db971e3b5474e12429e56b7f105bf74a9744e4"
 capturado_em_fonte: "2026-10-27T17:02:16.384629-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -522,7 +522,7 @@ Mediante a apresentação dessa documentação, o Assistente Social do Municípi
 
 § 3º
 
-Indeferido o pedido, caberá recurso ao Prefeito Municipal, no prazo de 10 (dez) dias, contado da data em que o requerente tomar ciência do indeferimento, cabendo- lhe protocolar suas razões no Protocolo Geral da Prefeitura.
+Indeferido o pedido, caberá recurso ao Prefeito Municipal, no prazo de 10 (dez) dias, contado da data em que o requerente tomar ciência do indeferimento, cabendo-lhe protocolar suas razões no Protocolo Geral da Prefeitura.
 
 
 § 4º

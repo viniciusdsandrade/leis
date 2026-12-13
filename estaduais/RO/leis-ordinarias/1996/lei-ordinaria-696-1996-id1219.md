@@ -21,7 +21,7 @@ LEI N° 696, DE 27 DE DEZEMBRO DE 1996. Autoriza o Poder Executivo a prorrogar o
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Poder Executivo autorizado a prorrogar por prazo determinado, os contratos de trabalho celebrados de conformidade com o dispos- to no artigo 2°, da Lei n° 605, de 02 de maio de 1995, alterada pela Lei nº 646, de 27 de dezembro de 1995, a seguir:
+**Art. 1°** - Fica o Poder Executivo autorizado a prorrogar por prazo determinado, os contratos de trabalho celebrados de conformidade com o disposto no artigo 2°, da Lei n° 605, de 02 de maio de 1995, alterada pela Lei nº 646, de 27 de dezembro de 1995, a seguir:
 
 I - 1.297 (hum mil, duzentos e noventa e sete) docentes e técnicos de nível superior;
 

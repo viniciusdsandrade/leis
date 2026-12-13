@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 3.118 Dezembro , de 10 de de 1963. Cria o distrito de Bar- ra de Mamanguape, e da outras - providências.
+LEI N. 3.118 Dezembro , de 10 de de 1963. Cria o distrito de Barra de Mamanguape, e da outras - providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
@@ -27,7 +27,7 @@ a) - A LESTE, a começar na foz do rio Mamanguape , segue rumo sul pelo Oceano A
 
 b) - A SUL -, a partir da foz do rio Miriri, segue rio acima até a foz do riacho Tatú-Peba; daí, segue rio acima até as suas nascentes;
 
-c) - A OESTE, partindo das nascentes do riacho Ta- tú-Peba, segue em linha reta até as nascentes do riacho Tavares , próximo ao povoado de igual nome, que fica para o novo distrito } daí, prossegue pelo mesmo riacho, até a sua foz no rio Mamanguape;
+c) - A OESTE, partindo das nascentes do riacho Tatú-Peba, segue em linha reta até as nascentes do riacho Tavares , próximo ao povoado de igual nome, que fica para o novo distrito } daí, prossegue pelo mesmo riacho, até a sua foz no rio Mamanguape;
 
 d) - A NORTE, a começar na foz do rio Mamanguape , (margem esquerda), segue rio acima até a foz do riacho Tavares, já referido.
 
@@ -39,6 +39,6 @@ OFICIAL PUBLIC 1068 Em : 12 REPem 19-12-63
 
 Lei de Organização Judiciária.
 
-**Art. 3°** - Fica criado um Subcomissariado de Polícia que terá a jurisdição do distrito ora instituido, com os respecti- vos suplentes, na forma da lei.
+**Art. 3°** - Fica criado um Subcomissariado de Polícia que terá a jurisdição do distrito ora instituido, com os respectivos suplentes, na forma da lei.
 
 Art. 4ª - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, 10 de Dezembro de 1963; 75º da Proclamação da República.

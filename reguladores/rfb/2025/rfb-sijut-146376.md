@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146376
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146376/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146376"
-sha256_texto: "037f630cd7b489250567efabed05fb19c4c298df7fb1ffd5922c849f8061e488"
+sha256_texto: "91b519f1f7efbe3afce3c9aeb4900e1f898b9806c418bcf2a21e94409048a596"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98233, de 29 de agosto de 2025
@@ -94,7 +94,7 @@ A classificação de mercadorias nas subposições de uma mesma posição é det
 
 mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
-12. Por não se tratar de pigmento constituído por mica revestida, a mercadoria classifica- se no item residual 3206.19.90, que não apresenta subitens, correspondendo, portanto, ao seu código NCM.
+12. Por não se tratar de pigmento constituído por mica revestida, a mercadoria classifica-se no item residual 3206.19.90, que não apresenta subitens, correspondendo, portanto, ao seu código NCM.
 
 13. Ressalte-se ainda que a interpretação aqui adotada está em consonância com o atual entendimento da Comissão de Comércio do Mercosul (CCM), que aprovou o Ditame de Classificação Tarifária nº 95/96 do Comitê Técnico nº 1 (CT-1). Esse Ditame, reproduzido a seguir, foi internalizado no ordenamento jurídico nacional pelo Ato Declaratório Executivo RFB nº 14/1997, publicado em 21 de maio de 1997:
 

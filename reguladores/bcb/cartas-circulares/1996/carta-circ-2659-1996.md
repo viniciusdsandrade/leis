@@ -24,7 +24,7 @@ Levamos ao conhecimento dos interessados que ficam dispensadas as seguintes exig
 
 a) a garantia bancaria de que trata a alinea "b" do art. 13 do Comunicado DECAM no 1.025, de 10.07.87; e
 
-b) o credenciamento junto ao Banco Central do Brasil de que trata o Capitulo V do Regulamento Anexo a Car- ta-Circular no 2.297, de 08.07.92.
+b) o credenciamento junto ao Banco Central do Brasil de que trata o Capitulo V do Regulamento Anexo a Carta-Circular no 2.297, de 08.07.92.
 
 2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 

@@ -25,7 +25,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inc
 
 Decreto Legislativo n° 591, de 20 de maio de 2015, alterado pelo Decreto Legislativo n° 627, de 30 de março de 2016, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedida a Medalha do Mérito Legislativo ao 1° Tenente da Polícia Militar do Estado do Mato Grosso, WESLEY LOJOR DA COSTA, em reconheci- mento pelos relevantes serviços prestados ao Estado de Rondônia:
+**Art. 1°.** Fica concedida a Medalha do Mérito Legislativo ao 1° Tenente da Polícia Militar do Estado do Mato Grosso, WESLEY LOJOR DA COSTA, em reconhecimento pelos relevantes serviços prestados ao Estado de Rondônia:
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data d sua publicação.
 

@@ -39,11 +39,11 @@ mento tirado do Serrote do Bronzeado com a Serra do Cabeço e a tr i junção do
 
 **Art. 29** - O Município de Poço Dantas fica in - teg r ado a Comarca de Uiraúna.
 
-**Art. 39** - A instalação do Município dar - se - á em 19 de janeiro , com a posse do Prefeito, Vice- Prefeito e Verea- dores, eleitos em pleito direto e simultâneo com os demais munici pio s do Pais.
+**Art. 39** - A instalação do Município dar - se - á em 19 de janeiro , com a posse do Prefeito, Vice- Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais munici pio s do Pais.
 
 Art . 49 - Esta Lei entra em v i gor na data de sua publicação.
 
-59 - Revogam- se as disposições em contrário.
+59 - Revogam-se as disposições em contrário.
 
 PALÁCIO DO GOVERNO DA PARAÍBA , em João Pes - soa , 29de abril de 1994; 1069 da Proclamação da República.
 

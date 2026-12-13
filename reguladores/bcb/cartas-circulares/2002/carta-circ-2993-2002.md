@@ -17,9 +17,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002993
 
-Esclarece sobre a cessao de credi- tos a pessoas nao integrantes do Sistema Financeiro Nacional.
+Esclarece sobre a cessao de creditos a pessoas nao integrantes do Sistema Financeiro Nacional.
 
-Esclarecemos que a cessao de creditos a companhias securiti- zadoras de creditos financeiros e a companhias securitizadoras de creditos imobiliarios, de que trata a Resolucao 2.686, de 26 de ja- neiro de 2000, nao esta sujeita as condicoes estabelecidas no art. 6. da Resolucao 2.836, de 30 de maio de 2001.
+Esclarecemos que a cessao de creditos a companhias securiti- zadoras de creditos financeiros e a companhias securitizadoras de creditos imobiliarios, de que trata a Resolucao 2.686, de 26 de janeiro de 2000, nao esta sujeita as condicoes estabelecidas no art. 6. da Resolucao 2.836, de 30 de maio de 2001.
 
 Brasilia, 14 de janeiro de 2002.
 

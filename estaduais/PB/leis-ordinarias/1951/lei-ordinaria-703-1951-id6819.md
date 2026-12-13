@@ -21,10 +21,10 @@ O Governador do Estado da Paraiba Faço sabet que o Poder Legislativo decreta e 
 
 **Art. 12** - Fica elevado para o padrão D, o vencimento dos cargos de Guarda Presídio, constantes da Tabela B, do Quadro Único do Estado.
 
-**Art. 22** - É O Governador do Estado autori- zado a abrir o crédito que se fizer necessario a execução desta
+**Art. 22** - É O Governador do Estado autorizado a abrir o crédito que se fizer necessario a execução desta
 
 Lei no corrente ano.
 
-Art. 3e - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1951; 639 da Proclamação da Repú- blica. Ois hausa
+Art. 3e - Revogam-se as disposições em con trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1951; 639 da Proclamação da República. Ois hausa
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 3-daneiro-1952 — ScraHO

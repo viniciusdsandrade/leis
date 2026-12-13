@@ -31,33 +31,33 @@ NO D. OFICIAL PUBLICADO DESTA DATA En 23/
 
 - 2 - ta lei, observado o disposto neste artigo.
 
-**§ 12** - A remuneração dos Professores do antigo Ensino primário será paga com base em uma carga de trabalho de 20 (vinte) horas-aulas semanais e de acordo com os valores e a quali- ficação profissional constantes da Tabela 1.
+**§ 12** - A remuneração dos Professores do antigo Ensino primário será paga com base em uma carga de trabalho de 20 (vinte) horas-aulas semanais e de acordo com os valores e a qualificação profissional constantes da Tabela 1.
 
-**§ 2º** - Aos professores com exercício em unida- des de ensino, onde estiverem sendo implantadas as quatro séries i niciais do ensino de 1º grau, será paga uma remuneração mensal, à razão de Cr$ 2,76 (dois cruzeiros e setenta e seis centavos) hora-aula, até o limite de 30 (trinta) horas semanais, aí incluí - das as horas dedicadas às reuniões departamentais, atividades de recuperação e outras exigidas pela implantação do regime da lei Fe deral nº 5.692, de 11 de agosto de 1971.
+**§ 2º** - Aos professores com exercício em unidades de ensino, onde estiverem sendo implantadas as quatro séries i niciais do ensino de 1º grau, será paga uma remuneração mensal, à razão de Cr$ 2,76 (dois cruzeiros e setenta e seis centavos) hora-aula, até o limite de 30 (trinta) horas semanais, aí incluí - das as horas dedicadas às reuniões departamentais, atividades de recuperação e outras exigidas pela implantação do regime da lei Fe deral nº 5.692, de 11 de agosto de 1971.
 
 **§ 3º** - O pagamento da remuneração estabelecida no parágrafo anterior será atribuído aos professores que apresenta rem declaração do Diretor do Departamento do Insino de 12 grau, in dicando o nome da unidade escolar e o exercício em série em que a reforma de ensino este ja implantada ou em implantação.
 
-**§ 4º** - A remuneração dos professores do antigo Ensino Lédio e dos professores dos Centros de Treinamento do Esta- do será paga à razão de hora-aula, até o limite máximo de 36 (trin ta e seis) horas semanais, aí incluídas aquelas dedicadas às ativi dades departamentais, e de acordo com os valores e a qualificação profissional constantes das Tabelas 2 e 3.
+**§ 4º** - A remuneração dos professores do antigo Ensino Lédio e dos professores dos Centros de Treinamento do Estado será paga à razão de hora-aula, até o limite máximo de 36 (trin ta e seis) horas semanais, aí incluídas aquelas dedicadas às ativi dades departamentais, e de acordo com os valores e a qualificação profissional constantes das Tabelas 2 e 3.
 
-**§ 5º** - 0 disposto no parágrafo anterior apli- ca-se também aos professores de Artes Industriais, Técnicas Comer ciais, Técnicas Agrícolas e Educação para o Iar, do antigo Ensino Médio, de acordo com os valores e a qualificação profissional cons tantes da Tabela 4.
+**§ 5º** - 0 disposto no parágrafo anterior aplica-se também aos professores de Artes Industriais, Técnicas Comer ciais, Técnicas Agrícolas e Educação para o Iar, do antigo Ensino Médio, de acordo com os valores e a qualificação profissional cons tantes da Tabela 4.
 
 **§ 6º** - Aos supervisores e aos professores de Artes Industriais do antigo Ensino Prinário sera paga uma remunera ção mensal, de conformidade con a qualificação profissional e valores estabelecidos nas Tabelas 5 e 6.
 
 - 3 -
 
-**§ 7º** - O efetivo exercício da função de supervi sor do antigo Ensino Primário ou das quatro séries iniciais do ensi no do 18 grau dará direito a uma gratificação de 100% (cem por cen- to) sobre a remuneração estabelecida no parágrafo anterior e exigi- rá uma prestação de serviços, em regime de tempo integral.
+**§ 7º** - O efetivo exercício da função de supervi sor do antigo Ensino Primário ou das quatro séries iniciais do ensi no do 18 grau dará direito a uma gratificação de 100% (cem por cento) sobre a remuneração estabelecida no parágrafo anterior e exigirá uma prestação de serviços, em regime de tempo integral.
 
-**Art. 5º** - Os valores dos níveis de vencimentos dos carros a que se refere o "caput" do aritgo anterior são majora- dos em 15% (quinze por cento) calculados sobre as importâncias fixa das ou elevadas pela lei nº 3.625, de 31 de agosto de 1970.
+**Art. 5º** - Os valores dos níveis de vencimentos dos carros a que se refere o "caput" do aritgo anterior são majorados em 15% (quinze por cento) calculados sobre as importâncias fixa das ou elevadas pela lei nº 3.625, de 31 de agosto de 1970.
 
 Parágrafo Único - A majoração a que se refere este artigo se estende ao reajustamento de que trata o artico 59,da
 
 Lei nº 3.690, de 7 de julho de 1972.
 
-**Art. 62** - A diferença entre a remuneração fixa- da no artigo 4º e os valores dos vencimentos majorados na forma artigo anterior será paga a título de complementação salarial. Parágrafo Unico - A complementação salarial de que trata este artigo somente sera paga aos professores e superviso res que estejam no efetivo exercício do magistério, da supervisão, participando de curso com a devida autorização governamental, ou o- cupando cargo técnico ou de direção, no desempenho de atividades li gadas à educação.
+**Art. 62** - A diferença entre a remuneração fixada no artigo 4º e os valores dos vencimentos majorados na forma artigo anterior será paga a título de complementação salarial. Parágrafo Unico - A complementação salarial de que trata este artigo somente sera paga aos professores e superviso res que estejam no efetivo exercício do magistério, da supervisão, participando de curso com a devida autorização governamental, ou ocupando cargo técnico ou de direção, no desempenho de atividades li gadas à educação.
 
 **Art. 7º** - Ficam majorados em 15% (quinze por cento) os valores das gratificações pela representação de gabinete.
 
-**Art. 82** - O salário família será pago na impor- tância de Cr$ 12,00 (doze cruzeiros) por dependente, observada a le gislação pertinente.
+**Art. 82** - O salário família será pago na importância de Cr$ 12,00 (doze cruzeiros) por dependente, observada a le gislação pertinente.
 
 **Art. 9º** - Os salários dos servidores contrata - dos para a Administração Direta do Poder Executivo, sob o regime da Consolidação das Leis do Trabalho, poderão ser reajustados até o li mite de 15% (quinze por cento), mediante autorização expressa do Go vernador do Estado.
 
@@ -65,17 +65,17 @@ Lei nº 3.690, de 7 de julho de 1972.
 
 - 4 - Justiça e da Assembléia Legislativa e do Tribunal de Contas fica concedido reajustamento de 15% (quinze por cento) calculado sobre os seus proventos e vantagens incorporadas. Parágrafo Unico - Os atuais proventos inferio res a Cr$ 44,00 (quarenta e quatro cruzeiros) ficam reajustados pa ra Cr$ 50,00 (cinquenta cruzeiros).
 
-**Art. 11** - Ficam reajustados para Cr$ 40,00 (quarenta cruzeiros) mensais, as pensões inferiores a Cr$ 35,00 (trinta e cinco cruzeiros) concedidas à conta do Tesouro do Esta- do, e majoradas em 15% (quinze por cento) as de valor superior.
+**Art. 11** - Ficam reajustados para Cr$ 40,00 (quarenta cruzeiros) mensais, as pensões inferiores a Cr$ 35,00 (trinta e cinco cruzeiros) concedidas à conta do Tesouro do Estado, e majoradas em 15% (quinze por cento) as de valor superior.
 
 **Art. 12** - Os benefícios de que trata esta lei serão concedidos sem redução de diferenças de vencimentos e de van tagens legalmente asseguradas e sujeitas a absorção progressiva.
 
-**Art. 13** - Nos calculos decorrentes da aplica- ção desta Lei serão desprezadas as frações de cruzeiros, inclusi- ve em relação às gratificações, vantagens e adicionais calculados com base no vencimento, remuneração ou salário.
+**Art. 13** - Nos calculos decorrentes da aplicação desta Lei serão desprezadas as frações de cruzeiros, inclusive em relação às gratificações, vantagens e adicionais calculados com base no vencimento, remuneração ou salário.
 
 **Art. 14** - Para atender à despesa decorrente da execução desta lei, fica o Poder Executivo autorizado a abrir cré ditos suplementares até a importância de Cr$ 6.500.000,00 ( seis milhões e quinhentos mil cruzeiros) para reforço das dotações pró prias do orçamento vigente.
 
-Parágrafo Único - Os recursos necessários pa- ra a suplementação autorizada neste artigo serão indicados nos respectivos decretos.
+Parágrafo Único - Os recursos necessários para a suplementação autorizada neste artigo serão indicados nos respectivos decretos.
 
-**Art. 15** - As vantagens aqui estabelocidas se- rão pagos a partir de le de setembro do corrento exercício. All. 16 - Revogadas es disposições em contrá- rio, esta lei entrand em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARACA, em João Pessoa, 21 de setembro de 1973; 852 da Proclamação da Repú - blica. сниац
+**Art. 15** - As vantagens aqui estabelocidas serão pagos a partir de le de setembro do corrento exercício. All. 16 - Revogadas es disposições em contrário, esta lei entrand em vigor na data de sua publicação. PALACIO DO GOVERNO DO ESTADO DA PARACA, em João Pessoa, 21 de setembro de 1973; 852 da Proclamação da Repú - blica. сниац
 
 AOS 35 ANOS 236,00ł 233,00ł 259,00 449,00 337,00 372,00 407,00 313,00 216,00 197,0ął 770,00 544,00 598,00 656,00 847,00ł 931,0ął 494,00 1.027,00 QUINQUENAIS 30 ANOS 189,00łć 273,00 249,00 227,00 301,0oł 325,00 208,00 475,00 575,00 432,00ł 358,00 392,00 989,00ł 816,00 631,00 897,00 742,00 523,00 A OS AOS 25 ANOS 182,00 200,00ś 218,00 290,00ł 345,00 312,00 240,00 262,00łś 457,00 785,00ł 503,00 416,0ą 607,00 713,00 553,00 377,0o 862,00 951,00 SITUAÇÃO NOVA TABELA DE VENCINENTOS COM VANTAGENS QUINQUENAIS QUADRO PERMANENTE DE PROVIMENTO EFETIVO AOS 20 ANOS ANTAGENS 210,0ł 230,00 252,00 175,00 192,00 362,00ł 483,00ł 439,00 399,00 278,00ł 300,00 331,00 583,00ł 531,00 913,00 753,00 828,00šŚš 685,00Śš PODER EXECUTIVO
 
@@ -403,7 +403,7 @@ d) Curso Ginasial sem Curso de Treinamento us- cífico 150,00 173,00
 
 e) Curso Primário mis Curso de Treinamento es pecífico . 130,00ś 150,00
 
-f) Curso Primario sem Curso de Treinadento Es- pecífico 110,00 127,00 . •
+f) Curso Primario sem Curso de Treinadento Específico 110,00 127,00 . •
 
 PABELA 2 LO MOSOLO DO AMIGO MISTRO PODIO VALOR HO A/AULA NAIPICAÇAO FROFISSIOML AYUAL HOVO
 
@@ -417,7 +417,7 @@ d) Curso de 22 grau mais Complementação Peda- sósica (esquena 2, definido pel
 
 e) Curso Superior mais Suficiência. 6,30
 
-f) Curso Pedagógico de 4 (quatro) anos ou Pe- dagógico de 3 (três) anos mis estudos adi cionais 5,04 5,80 6) Curso de 28 Ciclo completo mis Suficiên - cia ..... 5,29 4,60
+f) Curso Pedagógico de 4 (quatro) anos ou Pedagógico de 3 (três) anos mis estudos adi cionais 5,04 5,80 6) Curso de 28 Ciclo completo mis Suficiên - cia ..... 5,29 4,60
 
 h) Curso de Suficiência 4,30 4,17 4,31
 
@@ -445,12 +445,12 @@ c) Curso de suficiência .......
 
 a) Curso de specialização em Supervisão mais Licencintura Flena em Pedagogia (IE ANATI VA: Orientação iscolor, dinistração esco lar, Supervisão discolar) 403,00 350,00ł
 
-b) Curso de ispecialização em Supervisão mais Curso Normal do 25 Ciclo ou equivalente nos termos do parecer 447/67 do Conselho Fede- ral de dducação ............ 265,00ł 230,00
+b) Curso de ispecialização em Supervisão mais Curso Normal do 25 Ciclo ou equivalente nos termos do parecer 447/67 do Conselho Federal de dducação ............ 265,00ł 230,00
 
 AN # XO IV TABELA 6 FAOFASSORES DE AMES INDUSTRIAIS AMIGO ENSINO PRIMARIO REMUNERAÇÃO ¡UALIFICAÇÃO PAOVTESIONAL ATUAL
 
 a) Curso Noral do 2º Ciclo nais Curso de Trei namonto Específico . 220,00 253,00
 
-b) 2º ano do 1º Ciclo do Nível Hédio mais Cur- so de Treinamento Específico . 150,00 173,00
+b) 2º ano do 1º Ciclo do Nível Hédio mais Curso de Treinamento Específico . 150,00 173,00
 
 c) Curso Primario mais Curso de Treinamento Ba pecífico 130,00 150,00

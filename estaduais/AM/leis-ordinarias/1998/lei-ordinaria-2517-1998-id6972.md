@@ -35,7 +35,7 @@ III - a alienar para a Caixa Econômica Federal, ou outra instituição financei
 
 **Art. 4** º - Se necessário, o Poder Executivo consignará nos orçamentos anual e plurianual do Estado, durante os prazos que vierem a ser estabelecidos para os empréstimos, dotações suficientes para amortização do principal e acessórios.
 
-**Art. 5º** - Revogam- se as disposições em contrário
+**Art. 5º** - Revogam-se as disposições em contrário
 
 **Art. 6º** - Esta Lei entra em vigor na data de sua publicação.
 

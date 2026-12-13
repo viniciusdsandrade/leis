@@ -17,16 +17,16 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.006, de 30 de dezembro de 19 53. salario-espôsa pre visto no parágrafo único do ar- tigo 134, da Lei n° 952, de
+LEI N. 1.006, de 30 de dezembro de 19 53. salario-espôsa pre visto no parágrafo único do artigo 134, da Lei n° 952, de
 
 de novembro de 1953.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguin te Lei:
 
-**Art. 1º** - É fixado em 0$ 150,00 (cento e cin - quenta cruzeiros) mensais, o salário-espôsa criado pelo parágra- fo único do art. 134, da Lei nº 952, de 5 de novembro de 1953.
+**Art. 1º** - É fixado em 0$ 150,00 (cento e cin - quenta cruzeiros) mensais, o salário-espôsa criado pelo parágrafo único do art. 134, da Lei nº 952, de 5 de novembro de 1953.
 
-**Art. 20** - Não haverá direito à percepção des- se salário, quando ambos os cônjuges forem servidores públicos , ou a espôsa exerça função lucrativa.
+**Art. 20** - Não haverá direito à percepção desse salário, quando ambos os cônjuges forem servidores públicos , ou a espôsa exerça função lucrativa.
 
-**Art. 3º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de dezembro de 1953; 650 da Proclamação da Repú- blica. Tour temule de lin
+**Art. 3º** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de dezembro de 1953; 650 da Proclamação da República. Tour temule de lin
 
 Publicada no DIÁRIO OFICIAL de 3 do corrente. SECRETARIA DO GOVÊRNO, 4-Janeiro-1954 SECRETARIO

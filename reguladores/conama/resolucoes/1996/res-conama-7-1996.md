@@ -17,13 +17,13 @@ baixado_em: 2026-11-21
 
 RESOLUÇÃO CONAMA nº 7, de 23 de julho de 1996 Publicada no DOU no 165, de 26 de agosto de 1996, Seção 1, páginas 16386-16390
 
-Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CO- NAMA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006
+Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONAMA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006
 
 Aprova os parâmetros básicos para análise da vegetação de restinga no Estado de São Paulo.
 
-O Presidente do CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, ad refe- rendum deste conselho, e por delegação a ele conferida pelo artigo 1o, parágrafo 1o, da Resolução nº 10 de 1º de outubro de 1993, e Considerando que o disposto no artigo 6o, do Decreto Federal nº 750, de 10 de fevereiro de 1993, resolve:
+O Presidente do CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, ad referendum deste conselho, e por delegação a ele conferida pelo artigo 1o, parágrafo 1o, da Resolução nº 10 de 1º de outubro de 1993, e Considerando que o disposto no artigo 6o, do Decreto Federal nº 750, de 10 de fevereiro de 1993, resolve:
 
-**Art. 1o** Aprovar como parâmetro básico para análise dos estágios de sucessão de ve- getação de restinga para o Estado de São Paulo, as diretrizes constantes no anexo desta Resolução.
+**Art. 1o** Aprovar como parâmetro básico para análise dos estágios de sucessão de vegetação de restinga para o Estado de São Paulo, as diretrizes constantes no anexo desta Resolução.
 
 **Art. 2o** Esta Resolução entra em vigor na data da sua publicação.
 
@@ -53,11 +53,11 @@ Biomas
 
 i) espécies indicadoras: Blutaparon portulacoides, Ipomoea spp, timutu ou pinheirinho- de-praia (Polygala cyparissias), carrapicho-de-praia (Acicarpha spathulata); gramíneas (Panicum spp, Spartina spp, Paspalum spp), grama-de-praia (Stenotaphrum secundatum), carrapicho (Cenchrus spp), ciperáceas (Androtrichum polycephalum, Fimbristylis spp, Cladium mariscus), acariçoba (Hydrocotile bonariensis), cairussu (Centella asiatica) e as cactáceas (Cereus peruvianus, Opuntia monoacantha). Se houver ocorrência de arbustos, as espécies geralmente são: camarinha (Gaylussacia brasiliensis), canelinha-do-brejo (Ocotea pulchella), caúna ou congonhinha (Ilex theezans), Dodonaea viscosa, feijão-de-praia (So- phora tomentosa), Erythroxylum amplifolium, pitanga (Eugenia uniflora), araçá-de-praia (Psidium cattleyanum), maçazinha-de-praia (Chrysobalanus icaco);
 
-j) nas praias, o substrato é composto por areia de origem marinha e conchas, perio- dicamente inundado pela maré. Nas dunas o substrato é arenoso e seco, retrabalhado pelo vento, podendo ser atingido pelos borrifos da água do mar.
+j) nas praias, o substrato é composto por areia de origem marinha e conchas, periodicamente inundado pela maré. Nas dunas o substrato é arenoso e seco, retrabalhado pelo vento, podendo ser atingido pelos borrifos da água do mar.
 
 l) endemismos não conhecidos;
 
-m) as áreas entremarés (estirâncio) constituem-se em pontos de descanso, alimen- tação e rota migratória de aves provenientes dos hemisférios boreal e austral, como o maçarico (Caladris sp e Tringa sp), batuira (Charadrius sp); pinguim (Spheniscus megu- lanicus) e gaivotão (Larus dominicassus); ponto de reprodução de tartarugas marinhas (Caretta caretta e Chelonia mydas) e ponto de descanso, alimentação e rota migratória de mamíferos marinhos: elefante-marinho (Mirouga sp), lobo-marinho (Arctocephalus sp) e leão-marinho (Otaria sp), e criptofauna característica não observável a olho nu; As áreas de dunas caracterizam-se como zona de descanso, alimentação e rota migratória de Charadriiformes e Falconiformes - falcão-peregrino (Falco peregrinus), águia-pesca- dora (Pandion haliaetus); batuira (Charadrius collaris); maçarico (Gallinago gallinago); migratória: piru-piru (Haematopus palliatus); batuiruçus (Pluvialis squatarola e Pluvialis dominica); batuira (Charadrius spp); maçaricos (Tringa spp, Calidris spp, Arenaria interpres, Numerius phaeopus, Limosa haemastica) e Passeriforme - caminheiro (Anthus sp). Nas áreas abertas ou alteradas desaparecem as espécies migratórias e ocorre a colonização por espécies oportunistas como: chopim (Molothrus bonariensis), coruja-buraqueira (Speotyto cunnicularis); anu-branco (Guira guira); gavião-carrapateiro (Milvago chimachima).
+m) as áreas entremarés (estirâncio) constituem-se em pontos de descanso, alimentação e rota migratória de aves provenientes dos hemisférios boreal e austral, como o maçarico (Caladris sp e Tringa sp), batuira (Charadrius sp); pinguim (Spheniscus megu- lanicus) e gaivotão (Larus dominicassus); ponto de reprodução de tartarugas marinhas (Caretta caretta e Chelonia mydas) e ponto de descanso, alimentação e rota migratória de mamíferos marinhos: elefante-marinho (Mirouga sp), lobo-marinho (Arctocephalus sp) e leão-marinho (Otaria sp), e criptofauna característica não observável a olho nu; As áreas de dunas caracterizam-se como zona de descanso, alimentação e rota migratória de Charadriiformes e Falconiformes - falcão-peregrino (Falco peregrinus), águia-pesca- dora (Pandion haliaetus); batuira (Charadrius collaris); maçarico (Gallinago gallinago); migratória: piru-piru (Haematopus palliatus); batuiruçus (Pluvialis squatarola e Pluvialis dominica); batuira (Charadrius spp); maçaricos (Tringa spp, Calidris spp, Arenaria interpres, Numerius phaeopus, Limosa haemastica) e Passeriforme - caminheiro (Anthus sp). Nas áreas abertas ou alteradas desaparecem as espécies migratórias e ocorre a colonização por espécies oportunistas como: chopim (Molothrus bonariensis), coruja-buraqueira (Speotyto cunnicularis); anu-branco (Guira guira); gavião-carrapateiro (Milvago chimachima).
 
 III - VEGETAÇÃO SOBRE CORDÕES ARENOSOS III.1 - ESCRUBE III.1.1 - PRIMÁRIA/ORIGINAL
 
@@ -77,7 +77,7 @@ g) subosque ausente;
 
 h) no estrato herbáceo pode haver predominância de gramíneas ou ciperáceas; no herbáceo-arbustivo, qualquer uma das espécies ocorrentes pode predominar; nas áreas abertas e secas ocorrem líquens terrestes (Cladonia spp) e briófitas;
 
-i) espécies indicadoras: Dalbergia ecastaphylla; Dodonaea viscosa; monjoleiro (Aba- rema spp), canelinha-do-brejo (Ocotea pulchella), aroeirinha (Schinus terebinthifolius); orelha-de-onça (Tibouchina holosericea), maria-mole (Guapira opposita); feijão-de-praia (Sophora tomentosa); erva-baleera (Cordia verbenacea), araçá (Psidium cattleyanum), camarinha (Gaylussacia brasiliensis), caúna ou congonhinha (Ilex spp), maçã-de-praia (Chrysobalanus icaco); Erythroxyllum spp, Pera glabrata, pinta-noiva (Ternstroemia brasi- liensis), pitanga (Eugenia uniflora); orquídeas terrestres (Epidendrum fulgens, Catasetum trulla, Cleistes libonii), sumaré ou sumbaré (Cyrtopodium polyphyllum); bromeliáceas terrestres (Nidularium innocentii; Quesnelia arvensis; Dyckia encholirioides; Aechmea nudicaulis), pteridófitas: samambaia-de-buquê (Rumohra adiantiforme); Blechnum spp, Schizaea pennula;
+i) espécies indicadoras: Dalbergia ecastaphylla; Dodonaea viscosa; monjoleiro (Aba- rema spp), canelinha-do-brejo (Ocotea pulchella), aroeirinha (Schinus terebinthifolius); orelha-de-onça (Tibouchina holosericea), maria-mole (Guapira opposita); feijão-de-praia (Sophora tomentosa); erva-baleera (Cordia verbenacea), araçá (Psidium cattleyanum), camarinha (Gaylussacia brasiliensis), caúna ou congonhinha (Ilex spp), maçã-de-praia (Chrysobalanus icaco); Erythroxyllum spp, Pera glabrata, pinta-noiva (Ternstroemia brasiliensis), pitanga (Eugenia uniflora); orquídeas terrestres (Epidendrum fulgens, Catasetum trulla, Cleistes libonii), sumaré ou sumbaré (Cyrtopodium polyphyllum); bromeliáceas terrestres (Nidularium innocentii; Quesnelia arvensis; Dyckia encholirioides; Aechmea nudicaulis), pteridófitas: samambaia-de-buquê (Rumohra adiantiforme); Blechnum spp, Schizaea pennula;
 
 j) substrato arenoso de origem marinha, seco. Em alguns trechos pode acumular água na época chuvosa, dependendo da altura do lençol freático;
 
@@ -97,7 +97,7 @@ e) trepadeiras, quando presentes, ocorrem como reptantes, sendo as mesmas espéc
 
 g) subosque ausente;
 
-h) diversidade menor em relação à vegetação original, com predominância de algu- mas espécies (dependendo do local). Podem ocorrer espécies ruderais como picão-preto (Bidens pilosa), Gleichenia spp., samambaia-das-taperas (Pteridium aquilinum) e sapé (Imperata brasiliensis);
+h) diversidade menor em relação à vegetação original, com predominância de algumas espécies (dependendo do local). Podem ocorrer espécies ruderais como picão-preto (Bidens pilosa), Gleichenia spp., samambaia-das-taperas (Pteridium aquilinum) e sapé (Imperata brasiliensis);
 
 i) as espécies indicadoras vão depender do tipo de alteração ocorrida no substrato e na drenagem;
 
@@ -121,7 +121,7 @@ g) subosque ausente;
 
 h) maior diversidade em relação ao estágio inicial podendo haver dominância de uma ou mais espécies, sendo comum invasão por vassourais: (Vernonia spp), carqueja (Baccharis trimera) e Dodonaea viscosa;
 
-i) espécies indicadoras: as mesmas da vegetação original, podendo haver predomi- nância de uma ou mais espécies;
+i) espécies indicadoras: as mesmas da vegetação original, podendo haver predominância de uma ou mais espécies;
 
 j) substrato arenoso, seco, de origem marinha;
 
@@ -163,7 +163,7 @@ c) árvores em geral de 3 a 10 m de altura, sendo que as emergentes chegam a 15 
 
 d) grande quantidade e diversidade de epífitas com destaque para as bromeliáceas, orquidáceas, aráceas, piperáceas, gesneriáceas, pteridófitas, briófitas e líquens;
 
-e) pequena quantidade e diversidade de trepadeiras, ocorrendo a presença de bau- nilha (Vanilla chamissonis), Smilax spp, abre-caminho (Lygodium spp), cará (Dioscorea spp); f ) camada fina de serapilheira (entre 4 e 5 cm), com grande quantidade de folhas não decompostas; podendo ocorrer acúmulo em alguns locais;
+e) pequena quantidade e diversidade de trepadeiras, ocorrendo a presença de baunilha (Vanilla chamissonis), Smilax spp, abre-caminho (Lygodium spp), cará (Dioscorea spp); f ) camada fina de serapilheira (entre 4 e 5 cm), com grande quantidade de folhas não decompostas; podendo ocorrer acúmulo em alguns locais;
 
 g) subosque dificilmente visualizado;
 
@@ -175,7 +175,7 @@ j) substrato arenoso de origem predominantemente marinha, seco, com as raízes f
 
 l) endemismo conhecido: cambuí (Siphoneugena guilfoyleiana), na Ilha do Cardoso - Município de Cananéia/SP;
 
-m) é importante zona de pouso, alimentação, reprodução, dormitório e rota migrató- ria de aves florestais, passeriformes e não passeriformes, muitos endêmicos como saíra peruviana (Tangara peruviana) e papa moscas de restinga (Philloscartes kronei).
+m) é importante zona de pouso, alimentação, reprodução, dormitório e rota migratória de aves florestais, passeriformes e não passeriformes, muitos endêmicos como saíra peruviana (Tangara peruviana) e papa moscas de restinga (Philloscartes kronei).
 
 III.2.2 - ESTÁGIO INICIAL DE REGENERAÇÃO DA FLORESTA BAIXA DE RESTINGA
 
@@ -191,7 +191,7 @@ e) pequena quantidade e diversidade de trepadeiras: Smilax spp, Mandevilla spp, 
 
 g) subosque ausente;
 
-h) mediana diversidade de espécies, apresentando muitas espécies da formação ori- ginal, porém no estágio de plântulas; apresenta invasoras ruderais como Solanum spp, Baccharis spp. No substrato desnudo, inicia-se a recolonização, com espécies das dunas e ruderais;
+h) mediana diversidade de espécies, apresentando muitas espécies da formação original, porém no estágio de plântulas; apresenta invasoras ruderais como Solanum spp, Baccharis spp. No substrato desnudo, inicia-se a recolonização, com espécies das dunas e ruderais;
 
 i) espécies indicadoras: mirtáceas, Tibouchina holosericea e Clusia criuva;
 
@@ -225,13 +225,13 @@ l) endemismos não conhecidos;
 
 m) fauna apresentando aumento da diversidade;
 
-III.2.4 - ESTÁGIO AVANÇADO DE REGENERAÇÃO DA FLORESTA BAIXA DE RES- TINGA
+III.2.4 - ESTÁGIO AVANÇADO DE REGENERAÇÃO DA FLORESTA BAIXA DE RESTINGA
 
 a) fisionomia arbórea aberta, podendo apresentar árvores emergentes;
 
 b) estrato predominante arbustivo-arbóreo;
 
-c) árvores com até 8 m de altura, pequena amplitude diamétrica, dificilmente ultra- passando 10 cm de diâmetro;
+c) árvores com até 8 m de altura, pequena amplitude diamétrica, dificilmente ultrapassando 10 cm de diâmetro;
 
 d) média diversidade de epífitas, representadas por líquens, briófitas, pteridófitas, bromeliáceas em grande quantidade, orquidáceas, gesneriáceas e piperáceas;
 
@@ -291,7 +291,7 @@ h) baixa diversidade de espécies, podendo haver predominância de uma ou alguma
 
 i) espécies indicadoras: gramíneas (Chusquea spp), ciperáceas, capororoca (Rapanea ferruginea), embaúba (Cecropia pachystachia), congonha (Ilex spp), podendo ocorrer espécies ruderais;
 
-j) substrato arenoso de origem predominantemente marinha, podendo ocorrer depo- sição de areia e argila de origem continental. Ocasionalmente pode haver inundação;
+j) substrato arenoso de origem predominantemente marinha, podendo ocorrer deposição de areia e argila de origem continental. Ocasionalmente pode haver inundação;
 
 l) endemismos não conhecidos;
 
@@ -313,7 +313,7 @@ h) baixa diversidade, com predominância de algumas espécies;
 
 i) espécies indicadoras: pinta-noiva (Ternstroemia brasiliensis), canelinha-do-brejo (Ocotea pulchella), Clusia criuva, Chusquea spp;
 
-j) substrato arenoso, de origem predominantemente marinha, podendo ocorrer depo- sição de areia e argila de origem continental. Ocasionalmente pode haver inundação;
+j) substrato arenoso, de origem predominantemente marinha, podendo ocorrer deposição de areia e argila de origem continental. Ocasionalmente pode haver inundação;
 
 l) endemismos não conhecidos;
 
@@ -337,13 +337,13 @@ h) média diversidade, com dominância de algumas espécies;
 
 i) espécies indicadoras, representadas principalmente pelas: mirtáceas, lauráceas, palmáceas e rubiáceas;
 
-j) substrato arenoso de origem predominantemente marinha, podendo ocorrer depo- sição de areia e argila de origem continental. Ocasionalmente pode ocorrer inundação. Raízes formando trama superficial;
+j) substrato arenoso de origem predominantemente marinha, podendo ocorrer deposição de areia e argila de origem continental. Ocasionalmente pode ocorrer inundação. Raízes formando trama superficial;
 
 l) endemismos não conhecidos;
 
 m) fauna semelhante à da formação original;
 
-IV - VEGETAÇÃO ASSOCIADA ÀS DEPRESSÕES Ocorrem entre cordões arenosos e em áreas originadas pelo assoreamento de antigas lagoas, lagunas e braços de rio, ou mesmo pelo afloramento do lençol freático. A vegeta- ção entre cordões arenosos e a dos brejos de restinga, por estarem localizadas em áreas em contínuas modificações, em função das variações do teor de umidade e dinamismo (altura e extensão) dos cordões, caracterizam-se como vegetação de primeira ocupação (Clímax Edáfico) e, portanto não são considerados estágios sucessionais. Alterações nessas formações podem levar ao desaparecimento das mesmas e/ou a substituição por outro tipo de formação.
+IV - VEGETAÇÃO ASSOCIADA ÀS DEPRESSÕES Ocorrem entre cordões arenosos e em áreas originadas pelo assoreamento de antigas lagoas, lagunas e braços de rio, ou mesmo pelo afloramento do lençol freático. A vegetação entre cordões arenosos e a dos brejos de restinga, por estarem localizadas em áreas em contínuas modificações, em função das variações do teor de umidade e dinamismo (altura e extensão) dos cordões, caracterizam-se como vegetação de primeira ocupação (Clímax Edáfico) e, portanto não são considerados estágios sucessionais. Alterações nessas formações podem levar ao desaparecimento das mesmas e/ou a substituição por outro tipo de formação.
 
 IV.1 ENTRE CORDÕES ARENOSOS
 
@@ -385,7 +385,7 @@ e) trepadeiras ausentes; f ) serapilheira ausente;
 
 g) subosque ausente;
 
-h) nos brejos onde há maior influência de água salobra ocorrem gramíneas (Paspalum maritimum, Spartina spp), ciperáceas (Scirpus sp, Cyperus spp, Scleria spp) e taboa (Thypha domingensis). Nos brejos com menor ou nenhuma influência de água salobra a diversi- dade é maior: ciperáceas (Eleocharis spp, Cyperus spp, Scleria spp, Fuirena spp), taboa (Thypha spp), a exótica lírio-do-brejo (Hedychium coronarium), onagráceas: cruz-de-malta (Ludwigia spp); melastomatáceas (Pterolepis glomerata), chapéu-de-couro (Echinodorus spp), cebolana (Crinum erubescens), orelha-de-burro (Pontederia lanceolata); gramíneas (Panicum spp), aguapé (Eichhornia crassipes), lentilha-d’água (Lemna spp), Nymphaea spp, erva-de-Santa-Luzia (Pistia stratiotes), murerê (Salvinia spp), samambaia-mosquito (Azolla spp) e briófitas - veludo (Sphagnum spp);
+h) nos brejos onde há maior influência de água salobra ocorrem gramíneas (Paspalum maritimum, Spartina spp), ciperáceas (Scirpus sp, Cyperus spp, Scleria spp) e taboa (Thypha domingensis). Nos brejos com menor ou nenhuma influência de água salobra a diversidade é maior: ciperáceas (Eleocharis spp, Cyperus spp, Scleria spp, Fuirena spp), taboa (Thypha spp), a exótica lírio-do-brejo (Hedychium coronarium), onagráceas: cruz-de-malta (Ludwigia spp); melastomatáceas (Pterolepis glomerata), chapéu-de-couro (Echinodorus spp), cebolana (Crinum erubescens), orelha-de-burro (Pontederia lanceolata); gramíneas (Panicum spp), aguapé (Eichhornia crassipes), lentilha-d’água (Lemna spp), Nymphaea spp, erva-de-Santa-Luzia (Pistia stratiotes), murerê (Salvinia spp), samambaia-mosquito (Azolla spp) e briófitas - veludo (Sphagnum spp);
 
 i) espécies indicadoras de brejo salobro - Scirpus sp, Paspalum maritimum; de brejo doce - taboa (Thypha spp), lírio-do-brejo (Hedychium coronarium), chapéu-de-couro (Echinodorus spp), cruz-de-malta (Ludwigia spp);
 
@@ -435,7 +435,7 @@ h) alta diversidade de espécies, notadamente em relação às epífitas, menor 
 
 i) espécies indicadoras: peito-de-pomba (Tapirira guianensis), cuvatã (Matayba elae- agnoides), canela-amarela, (Nectandra mollis), guanandi (Callophylum brasiliensis), ma- çaranduba (Manilkara subsericea), juçara (Euterpe edulis), muitas mirtáceas e lauráceas, poucas leguminosas, fruta-de-cavalo (Andira flaxinifolia);
 
-j) substrato turfoso, pH ácido (em torno de 2-3), trama de raízes superficial, com gran- de quantidade de material orgânico, com pequena ou nenhuma quantidade de material mineral. Presença de restos vegetais semidecompostos;
+j) substrato turfoso, pH ácido (em torno de 2-3), trama de raízes superficial, com grande quantidade de material orgânico, com pequena ou nenhuma quantidade de material mineral. Presença de restos vegetais semidecompostos;
 
 l) endemismos não conhecidos;
 
@@ -459,7 +459,7 @@ h) baixa diversidade, sendo comum a dominância de uma única espécie;
 
 i) espécies indicadoras: taboa (Typha spp), ciperáceas (Cyperus spp), capororoca (Ra- panea spp) e quaresmeira-anã (Tibouchina glazioviana);
 
-j) substrato turfoso, com grande quantidade de material orgânico e pequena ou ne- nhuma quantidade de material mineral. Presença de restos vegetais semidecompostos;
+j) substrato turfoso, com grande quantidade de material orgânico e pequena ou nenhuma quantidade de material mineral. Presença de restos vegetais semidecompostos;
 
 l) endemismos não conhecidos;
 
@@ -481,7 +481,7 @@ h) baixa diversidade, com predominância de algumas espécies;
 
 i) espécies indicadoras: Cecropia pachystachia, Rapanea spp e Clethra scabra;
 
-j) substrato turfoso, com grande quantidade de material orgânico e pequena ou nenhu- ma quantidade de material mineral. Presença de restos de vegetais semidecompostos;
+j) substrato turfoso, com grande quantidade de material orgânico e pequena ou nenhuma quantidade de material mineral. Presença de restos de vegetais semidecompostos;
 
 l) endemismos não conhecidos;
 
@@ -505,7 +505,7 @@ h) alta diversidade de espécies, principalmente em epífitas. Pode haver domin�
 
 i) espécies indicadoras: mirtáceas, lauráceas, Tapirira guianensis, Matayba elaeagnoides e Calophyllum brasiliensis;
 
-j) substrato turfoso, com grande quantidade de material orgânico, com pequena ou ne- nhuma quantidade de material mineral. Presença de restos vegetais semidecompostos;
+j) substrato turfoso, com grande quantidade de material orgânico, com pequena ou nenhuma quantidade de material mineral. Presença de restos vegetais semidecompostos;
 
 l) endemismos não conhecidos;
 
@@ -563,7 +563,7 @@ Biomas
 
 m) fauna com predominância de indivíduos de áreas abertas, com baixa diversidade.
 
-V.3 - ESTÁGIO MÉDIO DE REGENERAÇÃO DA FLORESTA DE TRANSIÇÃO RESTIN- GA-ENCOSTA
+V.3 - ESTÁGIO MÉDIO DE REGENERAÇÃO DA FLORESTA DE TRANSIÇÃO RESTINGA-ENCOSTA
 
 a) fisionomia arbustivo-arbórea;
 
@@ -587,7 +587,7 @@ l) endemismos não conhecidos;
 
 m) fauna com aumento de diversidade e quantidade em relação ao estágio inicial.
 
-V.4 - ESTÁGIO AVANÇADO DE REGENERAÇÃO DA FLORESTA DE TRANSIÇÃO RES- TINGA-ENCOSTA
+V.4 - ESTÁGIO AVANÇADO DE REGENERAÇÃO DA FLORESTA DE TRANSIÇÃO RESTINGA-ENCOSTA
 
 a) fisionomia arbórea;
 
@@ -597,9 +597,9 @@ c) árvores com até 13 m de altura, com as emergentes ultrapassando 15 m, maior
 
 d) epífitas representadas por líquens, briófitas, pteridófitas, bromeliáceas, orquidáceas, piperáceas, aráceas e gesneriáceas;
 
-e) trepadeiras representadas por leguminosas e sapindáceas, Smilax spp e Dioscorea spp; f ) camada espessa de serapilheira, com as folhas em avançado grau de decompo- sição;
+e) trepadeiras representadas por leguminosas e sapindáceas, Smilax spp e Dioscorea spp; f ) camada espessa de serapilheira, com as folhas em avançado grau de decomposição;
 
-g) presença de subosque, com as mesmas características do estágio médio, com es- pécies de mirtáceas e rubiáceas;
+g) presença de subosque, com as mesmas características do estágio médio, com espécies de mirtáceas e rubiáceas;
 
 h) média diversidade, com dominância de algumas espécies;
 
@@ -611,7 +611,7 @@ l) endemismos não conhecidos;
 
 m) fauna semelhante à da formação original.
 
-VI - DISPOSIÇÕES GERAIS Considera-se Floresta ou Mata Degradada aquela que sofreu ou vem sofrendo pertur- bações antrópicas tais como exploração de espécies de interesse comercial ou uso próprio, fogo, pastoreio, bosqueamento, entre outras, ocasionando eventual adensamento de cipós, trepadeiras e taquarais, e espécies de estágios pioneiros e iniciais de regeneração. Os parâmetros definidos para tipificar os diferentes estágios de regeneração da vegetação secundária podem variar, de uma região geográfica para outra, dependendo: A - das condições de relevo, de clima e de solo locais; B - do histórico do uso da terra;
+VI - DISPOSIÇÕES GERAIS Considera-se Floresta ou Mata Degradada aquela que sofreu ou vem sofrendo perturbações antrópicas tais como exploração de espécies de interesse comercial ou uso próprio, fogo, pastoreio, bosqueamento, entre outras, ocasionando eventual adensamento de cipós, trepadeiras e taquarais, e espécies de estágios pioneiros e iniciais de regeneração. Os parâmetros definidos para tipificar os diferentes estágios de regeneração da vegetação secundária podem variar, de uma região geográfica para outra, dependendo: A - das condições de relevo, de clima e de solo locais; B - do histórico do uso da terra;
 
 C - da fauna e da vegetação circunjacente; D - da localização geográfica. E - da área e da configuração da formação analisada A variação da tipologia das diferentes formações vegetais será analisada e considerada no exame dos casos submetidos à consideração da autoridade competente.
 

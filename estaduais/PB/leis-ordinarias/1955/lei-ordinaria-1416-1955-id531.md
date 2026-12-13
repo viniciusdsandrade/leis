@@ -21,9 +21,9 @@ LEI N. 1.416, de 26 de dezembro de 1955 Concede auxilio ao Institu to N.S. de Lo
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder um crédito até @$ 2.000.000,00 (dois milhões de cruzei - ros), destinado a auxiliar a construção de um edifício para o Ins- tituto Nossa Senhora de Lourdes, da cidade de Campina Grande.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder um crédito até @$ 2.000.000,00 (dois milhões de cruzei - ros), destinado a auxiliar a construção de um edifício para o Instituto Nossa Senhora de Lourdes, da cidade de Campina Grande.
 
-**Art. 2º** - Para etender o encargo a que se re- fere o artigo anterior, fica o Poder Executivo autorizado a abrir, com vigência em 3 (três) exercícios, o rédito especial corresponden te •
+**Art. 2º** - Para etender o encargo a que se refere o artigo anterior, fica o Poder Executivo autorizado a abrir, com vigência em 3 (três) exercícios, o rédito especial corresponden te •
 
 **Art. 30** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 26 de dezembro de 1955, 670 da Proclamação da Repúbli ca. Jiritre Врівенийта
 

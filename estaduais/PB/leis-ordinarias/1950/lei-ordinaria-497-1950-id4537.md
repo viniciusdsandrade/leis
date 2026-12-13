@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Os artigos 18, 28 e 32 da Lei n° 454, de 8 de março de 1950, passarão a ter a seguinte reda- "Art. 12 - Serão aproveitados nos cargos da carreira de dentista criados pela Lei n° de 7 de janeiro de 1950,os servidores que nes ta jata se acharem lotados ou em exercício nos qua dros de serviço profissional do Estado.
 
-**Art. 22** - O aproveitamento nos car- gos das diferentes classes de dentista, do qua - sera feito respeitado o tempo dro unico do Estado de servico dos atuais servidores, por ordem de an- tiguidade.
+**Art. 22** - O aproveitamento nos cargos das diferentes classes de dentista, do qua - sera feito respeitado o tempo dro unico do Estado de servico dos atuais servidores, por ordem de antiguidade.
 
 **Art. 3º** - Nos títulos de nomeação ou nas por tarias de admissao dos servidores passarem a integrar esta carreira, serao feitas as massificado otto da pandação tuta ocupantes. classe inicial ate o preenchimento da presente for malidade, pelo D. S. P.".
 

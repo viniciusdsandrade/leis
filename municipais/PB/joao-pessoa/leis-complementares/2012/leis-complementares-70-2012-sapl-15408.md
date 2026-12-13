@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Autor Executivo Municip
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/15408"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2012/15408/15408_texto_integral.pdf"
 sha256_fonte: "763f524eccc4216a5fc04bdbb7f12c259d12638f8f37110206d9d9cf3961fd1a"
-sha256_texto: "e34d8a10806de110ebe06d90c7af9329f530b1fe4a8c40ce965d3904fc4b5a8e"
+sha256_texto: "a1372d8af3c3b034438b85d3cc11586b780c2507076c9fa09196e570b9d18add"
 baixado_em: "2026-12-07"
 ---
 
@@ -291,7 +291,7 @@ II- promoção funcional na vertical ocorre quando o Servidor Fiscal atinge o te
 
 III- promoção especial ocorre na vertical e consiste na passagem do Servidor Fiscal para o primeiro nível da classe imediatamente seguinte, a partir da acumulação de Pontos de Desempenho Funcional - PDF.
 
-**Art. 25.** A progressão funcional pelos níveis de vencimento previstos no Anexo II desta Lei dar- se-á a cada interstício de 03 (três) anos de efetivo exercício, com acréscimo de remuneração cumulativa de 3% (três por cento) superior em relação a cada nível de vencimento imediatamente anterior. La -
+**Art. 25.** A progressão funcional pelos níveis de vencimento previstos no Anexo II desta Lei dar-se-á a cada interstício de 03 (três) anos de efetivo exercício, com acréscimo de remuneração cumulativa de 3% (três por cento) superior em relação a cada nível de vencimento imediatamente anterior. La -
 
 **Parágrafo único.** Ressalvado o disposto no artigo 39 desta Lei, não se computará para fins de progressão funcional, o tempo de serviço prestado em outros órgãos ou entidades integrantes da União, de Estados, do Distrito Federal ou de outros Municípios.
 
@@ -333,7 +333,7 @@ Parágrafo Único. A freqüência aos cursos de que trata este artigo será cons
 
 **§ 5º** As reuniões da comissão serão registradas em atas que deverão detalhar as deliberações adotadas.
 
-**Art. 30.** Os programas ou cursos de formação técnicas, ambientação, aperfeiçoamento, qualificação ou extensão (especialização lato sensu ou stricto sensu) comporão o Plano de Desenvolvimento de Recursos Humanos - PDRH do grupo de Servidores Fiscais Tributários da SEREM, organizado e executado de forma integrada a presente Lei, procurando propiciar o fortalecimento de cultura organizacional orientada para a eficácia de resultados, valorizando não apenas o Servidor Fiscal, mas também a própria atividade pública, o cliente-cidadão e a função ante sua responsabilidade ético- social.
+**Art. 30.** Os programas ou cursos de formação técnicas, ambientação, aperfeiçoamento, qualificação ou extensão (especialização lato sensu ou stricto sensu) comporão o Plano de Desenvolvimento de Recursos Humanos - PDRH do grupo de Servidores Fiscais Tributários da SEREM, organizado e executado de forma integrada a presente Lei, procurando propiciar o fortalecimento de cultura organizacional orientada para a eficácia de resultados, valorizando não apenas o Servidor Fiscal, mas também a própria atividade pública, o cliente-cidadão e a função ante sua responsabilidade ético-social.
 
 **§ 1°** Os programas e cursos do PDRH serão elaborados anualmente pela comissão prevista no art. 29 desta Lei, a partir de levantamento das necessidades organizacionais e individuais de capacitação, sendo efetivados no exercício seguinte.
 

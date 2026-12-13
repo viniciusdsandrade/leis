@@ -25,7 +25,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO,
 
 Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 30 e 70 do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-Art. 10• Fica declarada de utilidade pública a Federação das Entidades de Tratamen- to da Dependência Química de Rondônia - FETRAQUIMI, com sede no Município de Porto Velho.
+Art. 10• Fica declarada de utilidade pública a Federação das Entidades de Tratamento da Dependência Química de Rondônia - FETRAQUIMI, com sede no Município de Porto Velho.
 
 Art. 20• Esta Lei entra em vigor na data de sua publicação.
 

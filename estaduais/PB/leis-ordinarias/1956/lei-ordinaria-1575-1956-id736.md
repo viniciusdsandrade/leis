@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 II NO 1.575, DE Y DE NOVEMBRO DE 1956. Cria o Departamento de Palquiatria, e Higiene Men - tal e da outras providandas
 
-O Presidente de Assembléia fas saber que o Poder legia lativo do Estado decreta e promulga a seguinte Lei: Arte 10 - Fies desmembrado do Departamento de Saude o Serviço de Assistência & Paicopatas que passa a constituir o Departa- mento de Paiquiatria e Higiene Mental, compreendendo o Hospital Pal - quitenteo, Manicônio Judiciário, Instituto de Neuro-Psiquiatria Infan til e Higiene Mental, que terá por séde o Hospital Colônia "JulianoMe reira". Arta 29 - Constituem finalidades do Departamento de Psi quiatria • Higiene Montala
+O Presidente de Assembléia fas saber que o Poder legia lativo do Estado decreta e promulga a seguinte Lei: Arte 10 - Fies desmembrado do Departamento de Saude o Serviço de Assistência & Paicopatas que passa a constituir o Departamento de Paiquiatria e Higiene Mental, compreendendo o Hospital Pal - quitenteo, Manicônio Judiciário, Instituto de Neuro-Psiquiatria Infan til e Higiene Mental, que terá por séde o Hospital Colônia "JulianoMe reira". Arta 29 - Constituem finalidades do Departamento de Psi quiatria • Higiene Montala
 
 I - Gooperar com o Serviço Nacional de Doenças Mentais e selar pelo fiel cumprimento de legislação referente à proteção, bem estar, assistência, tratamento e amparo aos psicopatas!
 
@@ -51,7 +51,7 @@ VI - Serviço de Higiene Mental
 
 VII - Serviços Complementares.
 
-**Art. 48** - Fica criado o cargo de Diretor Geral do De- partamento de Psiquiatria e Higiene Mental, que terá o Padrãoạgi • será exercido, em comissão, por médico especializado em psiquiatria, livremente escolhido pelo Chefe do Govêrno do Estado, cabendo-lhe a chefia de todos os serviços administrativos e a direção do Hospital Colônia "Juliano Moreira", bem assim a supervisão da assistência né- dico-hospitalur.
+**Art. 48** - Fica criado o cargo de Diretor Geral do Departamento de Psiquiatria e Higiene Mental, que terá o Padrãoạgi • será exercido, em comissão, por médico especializado em psiquiatria, livremente escolhido pelo Chefe do Govêrno do Estado, cabendo-lhe a chefia de todos os serviços administrativos e a direção do Hospital Colônia "Juliano Moreira", bem assim a supervisão da assistência né- dico-hospitalur.
 
 **Art. 58** - Fican criadas as seguintes secções • respes tivas chefias, de função gratificadas
 
@@ -65,7 +65,7 @@ d) - Secção de Material ------- Chefe FG 3
 
 **Art. 60** - Ficam criadas duas (2) funções gratificadas TG 9, para os Diretores do Instituto de Neuro-Psiquiatria Infantil • do Serviço de Higiene Mental, e elevadas de 7Q 6 para PQ 9 as funções gratificadas de Diretor do Manicônio Judiciário e Diretor do Hospi - tal Psiquiátrico "Juliano Moreira.
 
-**Parágrafo único** - Os nédicos e demais funcionários ; bem assim os extranumerários, pertencentes ao quadro permanente do Estado e que atualmente prestam serviço nos diversos setores compre- endidos pelo Departamento de Paiquiatria e Higiene Mental terão para êste transferidas as suas lotações. de
+**Parágrafo único** - Os nédicos e demais funcionários ; bem assim os extranumerários, pertencentes ao quadro permanente do Estado e que atualmente prestam serviço nos diversos setores compreendidos pelo Departamento de Paiquiatria e Higiene Mental terão para êste transferidas as suas lotações. de
 
 **Art. 70** - Fica aberto pela Secretaria de Estado Saúde e Assistência Social o crédito especial de @ 500.000,00 (qui - nhentos nil cruzeiros), destinado a atender às despesas com os con - tratos de medicos, enfermeiros diplonados, auxiliares de enfermages, guardas, serventes e outras funções que se tornarem necessárias.
 
@@ -75,4 +75,4 @@ d) - Secção de Material ------- Chefe FG 3
 
 ASSEMBLEIA LEGISLATIVA João Pessca, Pb. de Paiquiatria, devoré elaborar o sou hogimento Interno, que seré submetido à aprovação do Gorêrno de Estado,
 
-**Art. 98** - Asta Lai entrará en vigor na data de ma publicaçio, revogadas as disposições en contrário. Pago da Assembléla Sagislativa do Estado de Paral- ba, 7 de Movembro de 1956. Ramis trama de ante PRESIDENT 20 RECHITÄRIO
+**Art. 98** - Asta Lai entrará en vigor na data de ma publicaçio, revogadas as disposições en contrário. Pago da Assembléla Sagislativa do Estado de Paralba, 7 de Movembro de 1956. Ramis trama de ante PRESIDENT 20 RECHITÄRIO

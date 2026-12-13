@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/6691"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6691/6691_texto_integral.pdf"
 sha256_fonte: "69a03f1737ea25ae7750d86d03200280c1fffa7c18a3fde71d85a99385538ab7"
-sha256_texto: "14190db681dfa06f57047ae9dba174c63399b1b1a0cf572551db3eb09aeeca27"
+sha256_texto: "2e436e7de037dd30a022228d36f38097c16fca13b87b67a31ddbb2d5fb03f60a"
 baixado_em: "2026-10-30"
 ---
 
@@ -47,7 +47,7 @@ III - quando por meio de administradoras (imobiliárias) que representam o propr
 
 **§ 5º** - A autoridade administrativa pode recusar o domicílio eleito pelo contribuinte, quando impossibilite ou dificulte a arrecadação do tributo, considerando-se também neste caso, como domicílio tributário, o local em que estiver situado o imóvel.
 
-**§ 6º** - Quando o contribuinte eleger domicílio fiscal fora do Município, considerar- se-á notificado do lançamento com a remessa do respectivo aviso por via postal registrada ou por edital publicado no Diário Oficial do Município.”
+**§ 6º** - Quando o contribuinte eleger domicílio fiscal fora do Município, considerar-se-á notificado do lançamento com a remessa do respectivo aviso por via postal registrada ou por edital publicado no Diário Oficial do Município.”
 
 **Artigo 2º** - Esta lei entra em vigor na data de sua publicação, produzindo eficácia a partir de 1º de janeiro de 1996, revogadas as disposições em contrário.
 

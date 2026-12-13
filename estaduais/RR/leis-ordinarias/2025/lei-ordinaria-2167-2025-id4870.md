@@ -43,7 +43,7 @@ direitos dos animais, em parceria com organizações civis e voluntáriêis
 
 111- estímulo à promoção de palestras, seminários e debates sobre temas relacionados ao bem-estar animal, combate ao abandono e incentivo à adoção responsável de animais;
 
-IV - apoio à capacitação de educadores para inclusão de temas sobre o bem-estar animal nos currículos escolares, por meio da Secretaria de Educação e outras instituiçõespúblicase privadasdo Estado,quanto ao oferecimentode programas de capacitação e atividades complementares para educadores e alunos, visando promover o conhecimento sobre o bem-estar animal e o combate aos maus- tratos, sem alteração do currículo obrigatório, mas com iniciativas de caráter educativo e complementar;
+IV - apoio à capacitação de educadores para inclusão de temas sobre o bem-estar animal nos currículos escolares, por meio da Secretaria de Educação e outras instituiçõespúblicase privadasdo Estado,quanto ao oferecimentode programas de capacitação e atividades complementares para educadores e alunos, visando promover o conhecimento sobre o bem-estar animal e o combate aos maus-tratos, sem alteração do currículo obrigatório, mas com iniciativas de caráter educativo e complementar;
 
 V - estímulo à colaboração com organizações não governamentais (ONGs),abrigos e clínicasveterinárias,visando à criação de} programas de acolhimento e cuidado de animais em situação de risco, mediante ad-cisãovoluntária.
 
@@ -65,7 +65,7 @@ Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de
 
 A autenticidade do documento pode ser conferida no
 
-W endereço informando o có-digo verificador 17060573 e o código CRCCBE47F36.
+W endereço informando o código verificador 17060573 e o código CRCCBE47F36.
 
 13101.000099 1/2025.46 17250982v2
 

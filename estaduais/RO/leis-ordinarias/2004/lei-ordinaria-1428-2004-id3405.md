@@ -27,7 +27,7 @@ I -
 
 a) ter idade mínima de 18 (dezoito) anos e máxima de 28 (vinte e oito) anos; e
 
-**Parágrafo único.** Fica dispensada a exigência do disposto na alínea "b", dos incisos I e II deste arti- go para os Militares do Estado da ativa, da Polícia Militar e do Corpo de Bombeiros Militar do Estado de Rondônia.
+**Parágrafo único.** Fica dispensada a exigência do disposto na alínea "b", dos incisos I e II deste artigo para os Militares do Estado da ativa, da Polícia Militar e do Corpo de Bombeiros Militar do Estado de Rondônia.
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 30 de dezembro de 2004, 116° da República. IVO NARCISO CASSOL Governador
 

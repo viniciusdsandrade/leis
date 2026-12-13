@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.142 , de 3 de de 19 64 março Autoriza o Poder Execu- tivo a abrir crédito especial para re - cuperação e ampliação da rêde elétri- ca de Cabedelo.
+LEI N.° 3.142 , de 3 de de 19 64 março Autoriza o Poder Executivo a abrir crédito especial para re - cuperação e ampliação da rêde elétrica de Cabedelo.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

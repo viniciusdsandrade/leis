@@ -27,7 +27,7 @@ A GOVERNADORA DO ESTADO DE RORAIMA: Faço saber que a Assembleia Legislativa apr
 
 Art. I' Nos concursospúblicos pala provimento de cargo público pela Administração
 
-Direta, Indireta, Autárquica e Fundacional no Estado de Roraima, a divulgação do gabarito far- se- á acompanhada dajustiHlcação das respostas apontadas pela banca examinadora.
+Direta, Indireta, Autárquica e Fundacional no Estado de Roraima, a divulgação do gabarito far-se- á acompanhada dajustiHlcação das respostas apontadas pela banca examinadora.
 
 Art. 2' Esta Lei entra em vigor na data de sua publicação
 

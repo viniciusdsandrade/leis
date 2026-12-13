@@ -431,7 +431,7 @@ V - acidente ou doença, moléstia ou enfermidade sem relação de causa e efeit
 
 **§ 5º** São também equiparados às paralisias os casos de afecções ósteo-músculo-articulares graves e crônicas (reumatismos graves e crônicos ou progressivos e doenças similares), nos quais esgotados os meios habituais de tratamento, permaneçam distúrbios extensos e definitivos, quer ósteo-músculo- articulares residuais, quer secundários das funções nervosas, motilidade, troficidade ou demais funções que tornem o indivíduo total e permanentemente impossibilitado para qualquer trabalho.
 
-**§ 6º** São equiparados à perda total da visão não só os casos de afecções crônicas progressivas e incuráveis que conduzirão a esta perda, como também os de visão rudimentar que apenas permitam a percepção de vultos, não susceptíveis de correção por lentes, nem removíveis por tratamento médico- cirúrgico.
+**§ 6º** São equiparados à perda total da visão não só os casos de afecções crônicas progressivas e incuráveis que conduzirão a esta perda, como também os de visão rudimentar que apenas permitam a percepção de vultos, não susceptíveis de correção por lentes, nem removíveis por tratamento médico-cirúrgico.
 
 21/07/2017 18:15:02renata.carvalho
 

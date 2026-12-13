@@ -96,7 +96,7 @@ b) reconhecimento das pessoas em situação de cuidados paliativos e realizaçã
 
 VI - unidades e hospitais especializados em cuidados prolongados: devem realizar a abordagem em cuidados paliativos para as pessoas sob seus cuidados que atendam critérios de elegibilidade aos Cuidados Prolongados na RAS, em especial usuários em fase final de vida, desde que com agravamento do quadro que justifique a indicação de cuidados hospitalares.
 
-**Parágrafo único.** A equipe de atenção primária realizará cuidados paliativos de forma integrada com os outros pontos de atenção da RAS, conforme complexidade ou intensidade de cuidados, utilizando- se do mesmo plano de cuidado e dos fluxos relacionados aos sistemas de apoio e logísticos da RAS, como transporte sanitário disponível, prontuário eletrônico integrado, acesso a declaração de óbito, entre outros." (NR)
+**Parágrafo único.** A equipe de atenção primária realizará cuidados paliativos de forma integrada com os outros pontos de atenção da RAS, conforme complexidade ou intensidade de cuidados, utilizando-se do mesmo plano de cuidado e dos fluxos relacionados aos sistemas de apoio e logísticos da RAS, como transporte sanitário disponível, prontuário eletrônico integrado, acesso a declaração de óbito, entre outros." (NR)
 
 "Seção III
 

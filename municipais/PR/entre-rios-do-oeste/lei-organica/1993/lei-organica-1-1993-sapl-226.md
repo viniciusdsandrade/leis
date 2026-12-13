@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.entreriosdooeste.pr.leg.br/norma/226"
 fonte_texto: "https://sapl.entreriosdooeste.pr.leg.br/media/sapl/public/normajuridica/1993/226/lei_organica_com_emenda_de_2015.pdf"
 sha256_fonte: "ac59cb63bd9695d082a21ddba3fe41e1eaef1062b153f0ca4dfd3cd68ff3a0b9"
-sha256_texto: "b382808b119ccba86e59c264e916bbdc5c1d9b6c673a6c82640555ca3af93ac6"
+sha256_texto: "1e72082f3fd795c53b7c866aaa249741528eb7afd667c19340ebbcafe9162b4d"
 baixado_em: "2026-10-15"
 ---
 
@@ -25,7 +25,7 @@ Nós, na condição de legítimos representantes do povo entrerriense, no cumpri
 
 ### TÍTULO I DISPOSIÇÕES PRELIMINARES
 
-**Art. 1º** O Município de Entre Rios do Oeste, pessoa jurídica de direito público interno, é unidade territorial que integra a organização político- administrativa da República Federativa do Brasil, dotada de autonomia política, administrativa, financeira e legislativa, nos termos assegurados pela Constituição da República, pela Constituição do Estado e por esta Lei Orgânica.
+**Art. 1º** O Município de Entre Rios do Oeste, pessoa jurídica de direito público interno, é unidade territorial que integra a organização político-administrativa da República Federativa do Brasil, dotada de autonomia política, administrativa, financeira e legislativa, nos termos assegurados pela Constituição da República, pela Constituição do Estado e por esta Lei Orgânica.
 
 **Art. 2º** O território do Município poderá ser dividido em distritos, criados, organizados e suprimidos, observadas as legislações federal e estadual.
 
@@ -143,7 +143,7 @@ XXVII - conceder isenções, anistias fiscais e remissão de dívidas;
 
 XXVIII - realizar debates, seminários e palestras sobre temas específicos ou de interesse coletivo;
 
-XXIX - dispor sobre o serviço funerário e cemitérios, encarregando- se da administração daqueles que forem públicos e fiscalizando os pertencentes a entidades privadas ou sob concessão;
+XXIX - dispor sobre o serviço funerário e cemitérios, encarregando-se da administração daqueles que forem públicos e fiscalizando os pertencentes a entidades privadas ou sob concessão;
 
 XXX - dispor sobre o uso, transporte e armazenamento de substâncias que coloquem em risco a saúde e a segurança da população;
 
@@ -245,7 +245,7 @@ Parágrafo Único. É vedada aos Poderes Municipais a delegação recíproca de 
 
 **Art. 13.** A Câmara reunir-se-á em sessões preparatórias a partir de 1º de janeiro, no primeiro ano da legislatura, para a posse de seus membros e eleição da Mesa.
 
-**§ 1º** Sob a presidência do Vereador mais votado entre os presentes, os demais Vereadores prestarão compromisso e tomarão posse, cabendo ao Presidente prestar o seguinte compromisso: “Prometo cumprir a Constituição Federal, a Constituição Estadual e a Lei Orgânica Municipal, observar as leis, desempenhar o mandato que me foi confiado e trabalhar pelo progresso do Município e bem- estar de seu povo”.
+**§ 1º** Sob a presidência do Vereador mais votado entre os presentes, os demais Vereadores prestarão compromisso e tomarão posse, cabendo ao Presidente prestar o seguinte compromisso: “Prometo cumprir a Constituição Federal, a Constituição Estadual e a Lei Orgânica Municipal, observar as leis, desempenhar o mandato que me foi confiado e trabalhar pelo progresso do Município e bem-estar de seu povo”.
 
 **§ 2º** Prestado o compromisso pelo Presidente, o Secretário que for designado para esse fim, fará a chamada nominal de cada Vereador, que declara: “Assim o prometo”.
 
@@ -793,7 +793,7 @@ o Presidente da Câmara Municipal.
 
 **§ 2º** Na hipótese de o Presidente da Câmara também estar impedido ou impossibilitado, assumirá administrativamente a chefia do Executivo o dirigente do órgão jurídico do Município, até sanear o impasse, dando ciência à Câmara.
 
-**§ 3º** Se durante a substituição o Vice-Prefeito ou quem vier a substituir o Prefeito cometer crime de responsabilidade ou infração político- administrativa, ficará sujeito ao processo de julgamento estabelecido para o Prefeito.
+**§ 3º** Se durante a substituição o Vice-Prefeito ou quem vier a substituir o Prefeito cometer crime de responsabilidade ou infração político-administrativa, ficará sujeito ao processo de julgamento estabelecido para o Prefeito.
 
 **§ 4º** Importam em responsabilidade os atos do Prefeito e do Vice- Prefeito que atentem contra a Constituição Federal, a Estadual, a Lei Orgânica do Município e, ainda, contra:
 
@@ -1519,7 +1519,7 @@ realizados com o auxílio do Tribunal de Contas do Estado, que inclui a remessa 
 
 **§ 5º** A renúncia de receitas de que trata o caput deste artigo deverá:
 
-I - estar acompanhada de estimativa do impacto orçamentário- financeiro no exercício de sua vigência e nos dois seguintes;
+I - estar acompanhada de estimativa do impacto orçamentário-financeiro no exercício de sua vigência e nos dois seguintes;
 
 II - atender o disposto na lei de diretrizes orçamentárias, em que fiquem resguardadas:
 

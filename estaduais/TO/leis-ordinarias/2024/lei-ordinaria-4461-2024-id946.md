@@ -4,7 +4,7 @@ uf: "TO"
 tipo: "Lei Ordinária"
 numero: "4461"
 data: 2024-07-04
-ementa: "Institui o programa estadual de acompanhamento pré-natal e pós- parto no caso de gestante no Transtorno do Espectro Autista - TEA no Estado do Tocantins."
+ementa: "Institui o programa estadual de acompanhamento pré-natal e pós-parto no caso de gestante no Transtorno do Espectro Autista - TEA no Estado do Tocantins."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE nº 6.607"
 fonte: "https://sapl.al.to.leg.br/norma/946"

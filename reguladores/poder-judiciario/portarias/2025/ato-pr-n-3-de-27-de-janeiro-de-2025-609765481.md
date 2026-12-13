@@ -92,7 +92,7 @@ TOTAL
 
 (a)
 
-Não Proces-sados 1
+Não Processados 1
 
 (b)
 

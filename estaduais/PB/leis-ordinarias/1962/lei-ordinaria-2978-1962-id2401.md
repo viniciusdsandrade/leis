@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 2.978 , de 27 de de 1962 dezembro Autoriza o Govêr- no do Estado a elevar sub pela vençoes concedidas
+LEI N.° 2.978 , de 27 de de 1962 dezembro Autoriza o Govêrno do Estado a elevar sub pela vençoes concedidas
 
 Lei n° 2.855, de 25 de ju nho de 1962.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber qua o Poder Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a e- levar no seguintes subvenções, concedidas pela Lei n° 2.855, de 25 de junho de 1962: 1) Asilo Deus e Caridade, de Campina Grande, de C$ 800.000,00 para C$ 1.200.000,00 2) Créche Félix Araújo,de Campina Grande, de... " 250.000,00 360.000,00 3) Instituto Pax, de Cam- pina Grande, de ..... " 150.000,00 360.000,00 4) Ginásio Alfredo Dantas " 50.000,00 de Campina Gronde, de 120.000,00 .... " 120.000,00 1. 1. 5) A.S.P.E.P. ... 240.000,00
+**Art. 12** - Fica o Govêrno do Estado autorizado a elevar no seguintes subvenções, concedidas pela Lei n° 2.855, de 25 de junho de 1962: 1) Asilo Deus e Caridade, de Campina Grande, de C$ 800.000,00 para C$ 1.200.000,00 2) Créche Félix Araújo,de Campina Grande, de... " 250.000,00 360.000,00 3) Instituto Pax, de Campina Grande, de ..... " 150.000,00 360.000,00 4) Ginásio Alfredo Dantas " 50.000,00 de Campina Gronde, de 120.000,00 .... " 120.000,00 1. 1. 5) A.S.P.E.P. ... 240.000,00
 
 **Art. 22** - Para fazer face às despesas constantes da presente Lei, fica o Govêrno do Estado autorizado a abrir crédi to especial necessário, no exercício financeiro de 1963.
 

@@ -131,7 +131,7 @@ VII - 1 (um) membro indicado pela Assembléia Legislativa do Estado;
 
 **§ 6.°** - Ao membro do Conselho é vedado:
 
-I - intervir em qualquer ato ou matéria do processo de desestatização em que tiver interesse conflitante com o do Programa Estadual de Desestatização-PED, bem como participar da deliberação que a respeito tomarem os demais membros do Conselho, cumprindo-lhe cientificá- los do seu impedimento e fazer constar em ata a natureza e a extensão do conflito de interesse;
+I - intervir em qualquer ato ou matéria do processo de desestatização em que tiver interesse conflitante com o do Programa Estadual de Desestatização-PED, bem como participar da deliberação que a respeito tomarem os demais membros do Conselho, cumprindo-lhe cientificá-los do seu impedimento e fazer constar em ata a natureza e a extensão do conflito de interesse;
 
 II - valer-se de informação sobre processo de desestatização ainda não divulgado para obter vantagem, para si ou para terceiros.
 
@@ -205,7 +205,7 @@ DOS PROCESSOS DE DESESTATIZAÇÃO
 
 DOS PROCEDIMENTOS DE AVALIAÇÃO
 
-**Art. 7.°** - A determinação do preço mínimo dos projetos de desestatização levará em consideração estudos elaborados com base na análise detalhada das condições de mercado, da situação econômico- financeira e das perspectivas de rentabilidade da sociedade, atividade ou bens e direitos a serem desestatizados.
+**Art. 7.°** - A determinação do preço mínimo dos projetos de desestatização levará em consideração estudos elaborados com base na análise detalhada das condições de mercado, da situação econômico-financeira e das perspectivas de rentabilidade da sociedade, atividade ou bens e direitos a serem desestatizados.
 
 **Parágrafo único** - Os estudos a que se refere este artigo serão realizados por empresa especializada, contratada por recomendação do Conselho Diretor, como previstos no inciso II do Art. 5, e deverão indicar o valor econômico da sociedade, atividade ou bens e direitos a
 
@@ -233,7 +233,7 @@ DAS AÇÕES DE CLASSE ESPECIAL
 
 ##### SEÇÃO III
 
-DA CONCESSIONÁRIA E DA PERMISSIONÁ- RIA DE SERVIÇOS E DE OBRAS PÚBLICAS
+DA CONCESSIONÁRIA E DA PERMISSIONÁRIA DE SERVIÇOS E DE OBRAS PÚBLICAS
 
 **Art. 10** - A desestatização da execução de serviços ou de obras públicas, efetivada mediante uma das modalidades previstas no art. 3.°, condiciona-se à outorga ou prorrogação, pelo Poder Público competente,
 

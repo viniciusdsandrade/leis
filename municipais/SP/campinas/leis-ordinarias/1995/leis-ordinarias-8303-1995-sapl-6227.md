@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ARLY 
 fonte: "https://sapl.campinas.sp.leg.br/norma/6227"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6227/6227_texto_integral.pdf"
 sha256_fonte: "4969fbdfbe0e2a7b797dab0f1b172dd373a34572f46f6d5d34b9f72c11cd3447"
-sha256_texto: "8f051856abf928d7066c9f8fca788e5172941b0d1a362b4737bddfc560f2e60b"
+sha256_texto: "be3b76f3671ab88f5e198968b6f08227977d52eab92f996d68034cc7e5e84175"
 baixado_em: "2026-10-30"
 ---
 
@@ -21,11 +21,11 @@ Publicada no Diário Oficial do Município em 9 de março de 1995 \_\_
 
 LEI Nº 8.303 DE 08 DE MARÇO DE 1995
 
-Obriga, no âmbito do Município, a utilização de protetores físico- químicos nas instalações coletivas e particulares de saneamento básico.
+Obriga, no âmbito do Município, a utilização de protetores físico-químicos nas instalações coletivas e particulares de saneamento básico.
 
 A Câmara Municipal aprovou e eu, seu Presidente, Romeu Santini, promulgo, nos termos do artigo 51, § 5º da Lei Orgânica do Município, a seguinte lei:
 
-**Art. 1º** A partir do próximo exercício financeiro, a contar da publicação desta lei, é obrigatória no âmbito do Município a utilização de protetores físico- químicos nas instalações coletivas e particulares de saneamento básico, com vistas à prevenção e combate à formação de incrustações e sedimentações corrosivas, que danificam e deterioram a rede de coleta, distribuição e esgotamento de água e resíduos.
+**Art. 1º** A partir do próximo exercício financeiro, a contar da publicação desta lei, é obrigatória no âmbito do Município a utilização de protetores físico-químicos nas instalações coletivas e particulares de saneamento básico, com vistas à prevenção e combate à formação de incrustações e sedimentações corrosivas, que danificam e deterioram a rede de coleta, distribuição e esgotamento de água e resíduos.
 
 **Art. 2º** Os órgãos técnicos competentes da Prefeitura produzirão em tempo hábil, a regulamentação da presente lei, nela incluindo:
 

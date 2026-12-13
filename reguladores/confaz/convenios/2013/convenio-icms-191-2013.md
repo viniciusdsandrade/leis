@@ -363,7 +363,7 @@ CLXV - Convênio ICMS 26/09 , de 3 de abril de 2009, que estabelece disciplina e
 
 CLXVI - Convênio ICMS 34/09 , de 3 de abril de 2009, que autoriza o Estado do Pará e do Piauí a conceder isenção de ICMS, relativo ao diferencial de alíquota, na entrada de bens e mercadorias pela Companhia de Saneamento do Pará - COSANPA e pela Empresa Águas e Esgotos do Piauí S.A. - AGESPISA;
 
-CLXVII - Convênio ICMS 76/09 , de 3 de julho de 2009, que autoriza as unidades federadas que menciona a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins de substituição de equipamento sem requisito de MFD;
+CLXVII - Convênio ICMS 76/09 , de 3 de julho de 2009, que autoriza as unidades federadas que menciona a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins de substituição de equipamento sem requisito de MFD;
 
 CLXVIII - Convênio ICMS 14/10 , de 26 de março de 2010, que autoriza o Estado de Santa Catarina a conceder crédito presumido para a execução do Programa Luz para Todos;
 

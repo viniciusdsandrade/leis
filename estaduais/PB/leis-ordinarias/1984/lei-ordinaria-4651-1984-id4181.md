@@ -59,8 +59,8 @@ GSA-305.7ł Oficial de Justiça
 
 Parágrafo Único - A forma e condições para o aproveitamento dos funcionários referidos neste artigo bem como sua distribuição pelas entrâncias da Justiça Comum, se rão estabelecidas em Decreto do Chefe do Poder Executivo.
 
-**Art. 39** - A partir da vigência desta Lei, novas nomeações AD HOC de servidores da Justiça (artigo 60, inciso IV do Código de Organização Judiciária), não confe- rem direito a qualquer gratificação pelo trabalho prestado , exceto a percepção de custas.
+**Art. 39** - A partir da vigência desta Lei, novas nomeações AD HOC de servidores da Justiça (artigo 60, inciso IV do Código de Organização Judiciária), não conferem direito a qualquer gratificação pelo trabalho prestado , exceto a percepção de custas.
 
-**Art. 49** - Fica o Poder Executivo autorizado a abrir, no corrente exercício financeiro, com vigência até o final do exercício 1985, Crédito Especial de até Cr$...... 86.000.000,00 (oitenta e seis milhões de cruzeiros), destina- dos a cobrir as despesas decorrentes da aplicação desta Lei.
+**Art. 49** - Fica o Poder Executivo autorizado a abrir, no corrente exercício financeiro, com vigência até o final do exercício 1985, Crédito Especial de até Cr$...... 86.000.000,00 (oitenta e seis milhões de cruzeiros), destinados a cobrir as despesas decorrentes da aplicação desta Lei.
 
 **Art. 59** - Esta Lei entra em vigor na data de sua publicação, e revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João pessoa, 29 de novembro de 1984;968 da prochamação da República. WILSON LEITE BRAGA GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça

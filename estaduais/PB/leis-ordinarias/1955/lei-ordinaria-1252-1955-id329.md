@@ -23,7 +23,7 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 10** - Fica concedido um auxílio de ... 0$ 600.000,00 (seiscentos mil cruzeiros) ao "Pronto Socorro" da c1- dade de Campina Grande, para aquisição de dois carros "Ambulân - cia" para socorros de urgencia.
 
-**Art. 2°** - O auxílio de que trata esta Lei deve- rá ser entregue à Prefeitura Municipal de Campina Grande, para o fim especificado.
+**Art. 2°** - O auxílio de que trata esta Lei deverá ser entregue à Prefeitura Municipal de Campina Grande, para o fim especificado.
 
 **Art. 3º** - Fica o Poder Executivo autorizado a abrir o crédito especial necessário, a fim de fazer face ao cun- primento da presente Lei.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 517 de 8 de fevereiro de 1951. Faz doação de um imóvel à Pre- feitura Munidpal de Princeza Isabel.
+LEI N. 517 de 8 de fevereiro de 1951. Faz doação de um imóvel à Prefeitura Munidpal de Princeza Isabel.
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 20** - Obriga-se o donatario a construir, no terreno doado, o açude público, estudado e planejado pelo Departamento Nacional de Obras contra as Secas, com a denomi nação de "Açude Cabeça do Pôrco".
 
-Parágrafo Único - O prazo para a construção a que se refere êste artigo é o que fôr estabelecido no con- vênio entre o D.N.O.C.S. e a Prefeitura de Princeza Isabel.
+Parágrafo Único - O prazo para a construção a que se refere êste artigo é o que fôr estabelecido no convênio entre o D.N.O.C.S. e a Prefeitura de Princeza Isabel.
 
 **Art. 3º** - Logo que a presente Lei entre em vigôr, providenciará o Govêrno do Estado a imediata assinatu ra do título de doação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de fevereiro de 1951; 630 da Proclamação da Republica. Montarias
 

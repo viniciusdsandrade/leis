@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 eu sarciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrro do Estado autoriza- do a construir açudes nos lugares "Riacho de Cachoeirinha" e "Salgado", nos distritos de Boa Vista e Caturité, respectivamente, dos municípios de Campina Grande e Cabaceiras e, bem assin, a aumentar a capacidade - dos Açudes "Brejo dos Santos' e "Serritha", de Catolé do Rocha.
+**Art. 12** - Fica o Govêrro do Estado autorizado a construir açudes nos lugares "Riacho de Cachoeirinha" e "Salgado", nos distritos de Boa Vista e Caturité, respectivamente, dos municípios de Campina Grande e Cabaceiras e, bem assin, a aumentar a capacidade - dos Açudes "Brejo dos Santos' e "Serritha", de Catolé do Rocha.
 
 Art. 2ª - O Poder Executivo poderá abrir credito necessário para ocorrer às despesas criadas pela preserte Lei.
 
@@ -27,13 +27,13 @@ Art. 2ª - O Poder Executivo poderá abrir credito necessário para ocorrer às 
 
 Palácio do Govêrro do Estado da Paraíba, em João Pessoa, 4 de janeiro de 1052; 64ª da Proclamação da República. JOSÉ AMÉRICO José Ferrardes de Lima (Publicado no "Diário Oficial" de 12.1.52). 99 11 19 11 19 99 11 19 89 91 99 89 99 99
 
-LEI Nº 732, de 4 de janeiro de 1052. Autoriza a abertura de crédito es- pecial de 0a 1.000.000,00, para fins que especifica.
+LEI Nº 732, de 4 de janeiro de 1052. Autoriza a abertura de crédito especial de 0a 1.000.000,00, para fins que especifica.
 
 - 33 - O GOVERAADOR DO ESTADO DA PARAIBA:
 
 eu sancioro a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autoriza- do a abrir o crédito especial de Gr$ 1.000.000,00 (hum milhão de cruzei ros) ou a realizar empréstimo até a mesma importância, para ocorrer a despesas com a corstrução de casa populares que serão vendidas, a lon- go prazo, aos servidores do Estado de condição mais humilde.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de Gr$ 1.000.000,00 (hum milhão de cruzei ros) ou a realizar empréstimo até a mesma importância, para ocorrer a despesas com a corstrução de casa populares que serão vendidas, a longo prazo, aos servidores do Estado de condição mais humilde.
 
 **Art. 29** - Para a execução do plano de cons - trução e venda de caman populares de que trata o artico anterior bai - xará o Govêrno as recessárias instruções dentro do prazo de 120 dias a contar da data da publicação desta Lei.
 

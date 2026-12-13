@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 50
 
-LEI N. 415, de 20 de janeiro Considera de utilidade pública a Fa culdade de Ciências Econômicas da Paraí- ba.
+LEI N. 415, de 20 de janeiro Considera de utilidade pública a Fa culdade de Ciências Econômicas da Paraíba.
 
 O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica considerada de utilidade pública a Faculdade de Ciências Econômicas da Paraíba.
 

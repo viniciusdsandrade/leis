@@ -19,6 +19,6 @@ LEI HO 1.025, DE 2O DE JANEINO DE 1954. ao de rubrances
 
 O Presidente de herembláia fas sabor que o Podas 49 Elalativo do Estado decreta o provalça e seguinte Tais Ari. 10 - Fica o Govêrno do Estado autorizado mbrencionar com li 10.200,00 (daz n11 e dasentos aruxelros) anuais, a Sociedade "União Beneficente, da cidade de Conceição.
 
-**Art. 28** - Para ocorrer à despesa decorrente da sub- venção de que trata a presento bei, poderá o roder lixecutivo abrir , no corrente exercício, o crédito especial que se fizer necessário.
+**Art. 28** - Para ocorrer à despesa decorrente da subvenção de que trata a presento bei, poderá o roder lixecutivo abrir , no corrente exercício, o crédito especial que se fizer necessário.
 
 **Art. 30** - Revogan-se as dimposições en contrário. Paço de Assinatóda Logislativa do Estado de Paraíba, 20 de Janeiro de 1954. PRESIDENTE Napolic Madre la Nhangd 18 SECRETÁRIO Sessa (Publicada no DIÁRIO DA ASSEMBLÉIA LEGISIATIVA do dia 25/2/1954).

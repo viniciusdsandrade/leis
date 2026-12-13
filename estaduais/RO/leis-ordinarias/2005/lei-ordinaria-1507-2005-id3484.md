@@ -329,7 +329,7 @@ V- clubes e associações de servidores ou quaisquer outras entidades congênere
 
 VI - pagamento, a qualquer título, a servidor da administração pública ou empregado de empresa pública ou de sociedade de economia mista, por serviços de consultoria ou assistência técnica, inclusive custeados com recursos provenientes de convênios, acordos, ajustes ou instrumentos congêneres, firmados com órgãos ou entidades de direito público ou privado, nacionais ou internacionais.
 
-**Parágrafo único.** Os serviços de consultoria somente serão contratados para execução de atividades que comprovadamente não possam ser desempenhadas por servidores da Administração Estadual, publi- cando-se no Diário Oficial do Estado, além do extrato do contrato, a justificativa e a autorização da con tratação.
+**Parágrafo único.** Os serviços de consultoria somente serão contratados para execução de atividades que comprovadamente não possam ser desempenhadas por servidores da Administração Estadual, publicando-se no Diário Oficial do Estado, além do extrato do contrato, a justificativa e a autorização da con tratação.
 
 **Art. 21.** Somente poderão ser incluídas no projeto de lei orçamentária dotações relativas às opera ções de crédito contratadas ou aprovadas pela Assembléia Legislativa do Estado, até 30 de junho de 2005.
 
@@ -381,7 +381,7 @@ II - acompanhar a execução das atividades, projetos ou operações especiais, 
 
 § 4o. Não se consideram como transferências voluntárias para fins do disposto neste artigo as des centralizações de recursos a Municípios para realização de ações cuja competência seja exclusiva do Es tado.
 
-§ 5o. As Subvenções Sociais poderão ser transferidas através das Unidades Orçamentárias que de senvolvam as ações específicas, ou através da unidade orçamentária Recursos Sob a Supervisão da SE- PLAD.
+§ 5o. As Subvenções Sociais poderão ser transferidas através das Unidades Orçamentárias que de senvolvam as ações específicas, ou através da unidade orçamentária Recursos Sob a Supervisão da SEPLAD.
 
 **Art. 26.** A destinação de recursos destinados a ajuda financeira, a qualquer título, à empresa com fins lucrativos, observará o disposto no art. 18, parágrafo único, e art. 19, da Lei nfi 4.320, de 1964.
 
@@ -459,7 +459,7 @@ III - V E T A D O
 
 § Io. Para efeito de compatibilidade da programação orçamentária a que se refere este artigo com a
 
-Lei Federal n2 6.404, de 15 de dezembro de 1976, serão considerados investimentos as despesas com a- quisição do ativo imobilizado, excetuadas as relativas à aquisição de bens para arrendamento mercantil.
+Lei Federal n2 6.404, de 15 de dezembro de 1976, serão considerados investimentos as despesas com aquisição do ativo imobilizado, excetuadas as relativas à aquisição de bens para arrendamento mercantil.
 
 § 2o. A despesa será discriminada nos termos do art. 5a desta Lei, segundo a classificação funcional, expressa por categoria de programação em seu menor nível, inclusive com as fontes previstas no parágra fo seguinte.
 

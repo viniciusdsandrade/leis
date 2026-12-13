@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/75932/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/75932/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "75932"
-sha256_texto: "fcde9be1b5383a165f83e52149502937cb382bfc7136a7ba3d2b06facf5c6b58"
+sha256_texto: "1e701b01c629673978925878708e81acb96ecc7b46d0d98fbb9dd9833602a41d"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/VIT nº 45, de 15 de junho de 2016
@@ -27,7 +27,7 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL , EM VITÓRIA/ES, no uso da atribuição
 
 **Parágrafo único.** A descrição dos fatos e dos motivos de direito que deram origem à exclusão de ofício objeto deste ADE, se encontra nos Autos de Infração de constituição dos Tributos abrangidos pelo SIMPLES NACIONAL ( PA 01 e 02/2014), no Termo de Verificação Fiscal nº 03-2016/073-0 e no Termo de Exclusão do SIMPLES NACIONAL nº 04-2016/073-0, dos quais o contribuinte ora excluido tem ciência neste ato.
 
-**Art.2º** Os efeitos da exclusão de ofício dar- se-ão a partirr do dia 01/03/2014, e impedirão nova opção pelo SIMPLES NACIONAL pelos próximos 10(dez) anos-calendário seguintes , conforme disposto nos §§ 1º e 2º do art.29 da Lei Complementar nº123, de 2006
+**Art.2º** Os efeitos da exclusão de ofício dar-se-ão a partirr do dia 01/03/2014, e impedirão nova opção pelo SIMPLES NACIONAL pelos próximos 10(dez) anos-calendário seguintes , conforme disposto nos §§ 1º e 2º do art.29 da Lei Complementar nº123, de 2006
 
 **Art. 3º** A pessoa jurídica poderá apresentar no prazo de 30(trinta) dias contados da data da ciência deste Ato Declaratório Executivo (ADE), impugnação dirigida ao Delegado da Receita Federal do Brasil de Julgamento, protocolada na unidade da Delegacia da Receita Federal do Brasil em Vitória /ES, conforme disposto no art.39 da Lei omplementar nº 123 , de 2006, e nos termos do Decreto nº 70.235, de 6 de março de 1972 .
 

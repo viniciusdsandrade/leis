@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 LEI N.º 5. 388 , de 08 de fevereiro de 19 91
 
-Fixa critérios para a composiçã o da remuneraç ão do cargo de Secretá- rio de Estado-Ad junto, Simbolo SE-2, e adota outras providênc ias.
+Fixa critérios para a composiçã o da remuneraç ão do cargo de Secretário de Estado-Ad junto, Simbolo SE-2, e adota outras providênc ias.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder L e g is 1ativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 12** - A remuneraç ão do cargo de Secretário de Es- tado-Adju nto, e demais cargos de proviment o em comissão classific a- dos no símbolo SE-2, correspon derá, em relação ao venciment o e a gratificaç ão de exercicio , ao indice da Tabela de Escalonam ento Ver tical constante do Anexo I, a esta Lei.
+**Art. 12** - A remuneraç ão do cargo de Secretário de Estado-Adju nto, e demais cargos de proviment o em comissão classific a- dos no símbolo SE-2, correspon derá, em relação ao venciment o e a gratificaç ão de exercicio , ao indice da Tabela de Escalonam ento Ver tical constante do Anexo I, a esta Lei.
 
-Parágrafo Onico - A remuneraç ão do Secretário de Esta- do, fixada em Cr$ 763.172,00 (setecento s e sessenta e três mil e cento e setenta e dois cruzeiros) mensais compreend erá um vencimen- to no valor de duzentos e cinquenta e quatro mil, trezentos e no- venta cruzeiros (Cr$ 254.390,0 0), e uma gratificaç ão de exercício no valor de quinhento s e oito mil e setecento s e oitenta e dois cruzeiros (Cr$ 508.782,0 0).
+Parágrafo Onico - A remuneraç ão do Secretário de Estado, fixada em Cr$ 763.172,00 (setecento s e sessenta e três mil e cento e setenta e dois cruzeiros) mensais compreend erá um vencimento no valor de duzentos e cinquenta e quatro mil, trezentos e noventa cruzeiros (Cr$ 254.390,0 0), e uma gratificaç ão de exercício no valor de quinhento s e oito mil e setecento s e oitenta e dois cruzeiros (Cr$ 508.782,0 0).
 
-**Art. 22** - A remuneraç ão dos cargos de proviment o em comissão de direção superior das autarquia s; dos órgãos de regime especial e das fundações públicas da Administr ação Estadual obede- cerá, em termos de venciment o e de gratificaç ão de exercício , a classifica ção e aos Índices da Tabela de Escalonam ento Vertical que integra o Anexo II, a esta Lei.
+**Art. 22** - A remuneraç ão dos cargos de proviment o em comissão de direção superior das autarquia s; dos órgãos de regime especial e das fundações públicas da Administr ação Estadual obedecerá, em termos de venciment o e de gratificaç ão de exercício , a classifica ção e aos Índices da Tabela de Escalonam ento Vertical que integra o Anexo II, a esta Lei.
 
 /nvs
 
@@ -35,13 +35,13 @@ Parágrafo Onico - A remuneraç ão do Secretário de Esta- do, fixada em Cr$ 76
 
 **Parágrafo único** - Para efeito de aplicação do disposto no "caput" deste artigo, a classificação dos órgãos e entidades nele referidos serão feitas mediante Decreto do Chefe do Poder Executivo.
 
-Art. JQ - Os efeitos financeiros decorrentes da apli- cação desta Lei são devidos desde lQ de janeiro de 1991.
+Art. JQ - Os efeitos financeiros decorrentes da aplicação desta Lei são devidos desde lQ de janeiro de 1991.
 
-Art. 4Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 4Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. SQ - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 08 de fevereiro de 19911 103Q da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de fevereiro de 19911 103Q da Proclamação da República.
 
 l--------------- {(\_\_ ' '-- TARC !S IO DE MIRANDA BURITY GOVERNADOR
 
@@ -73,7 +73,7 @@ Secretário de Estado SE-1 1,000 Secretário de Estado-Adjunto SE-2 0,900
 
 ANEXO II (Artigo 2Q)
 
-CARGOS DE DIREÇÃO SUPERIOR NOS ÕRGÃOS E ENTIDADES DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADA; DIRETA DESCONCENTRADA E NAS FUNDAÇÕES PÚ- BLICAS.
+CARGOS DE DIREÇÃO SUPERIOR NOS ÕRGÃOS E ENTIDADES DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADA; DIRETA DESCONCENTRADA E NAS FUNDAÇÕES PÚBLICAS.
 
 TABELA DE ESCALONAMENTO VERTICAL
 

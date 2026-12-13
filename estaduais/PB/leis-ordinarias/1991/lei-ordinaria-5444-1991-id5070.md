@@ -25,7 +25,7 @@ Art. lQ - Fica reconhecida de utilidade pública a "Fun dação João Agripino" 
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publi cação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 20 de agosto de 1991; 103Q da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de agosto de 1991; 103Q da Proclamação da República.
 
 Inaldo Rocha Leitão Secretário da Justiça
 

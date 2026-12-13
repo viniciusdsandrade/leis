@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/25723/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/25723/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "25723"
-sha256_texto: "3b36e20fc0df2d968afe2ec67b739ff94e4510700d22039c99ab56178311189f"
+sha256_texto: "1c27e4d579ccc2c10f4ab5f4451ab26c0bdf32ff47fd0f5b126ec1a038a5462b"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 259, de 8 de junho de 1993
@@ -25,7 +25,7 @@ O MINISTRO DE ESTADO DA FAZENDA, de acordo com o artigo 16, inciso III, alíneas
 
 **Art. 1º** Ficam alteradas, para os níveis abaixo indicados, as alíquotas "ad valorem" do imposto de importação incidentes sobre as seguintes mercadorias:
 
-CÓDIGO DA TAB MERCADORIA ALÍQUOTA "AD VALOREM" (%) 2921.49.9900 "Ex" 001 - Cloridrato de selegelina 0 2924.29.9900 "Ex" 001 - Ácido Ioxitalamico 0 2926.90.9900 "Ex" 001 - Esfenvalerato 0 2933.19.9900 "Ex" 001 - Pirazosulfuron etílico 0 2933.39.9900 "Ex" 001 - Nimodipina 0 2933.90.9900 "Ex" 001 - Cilazapril 0 2941.90.3699 "Ex" 001 - Amicacina 0 6914.10.0000 "Ex" 001 - Molde de porcelana para fa- bricação de luvas de borracha pelo processo de imersão. 10 CÓDIGO DA TAB MERCADORIA ALÍQUOTA "AD VALOREM" (%) 2921.49.9900 "Ex" 001 - Cloridrato de selegelina 0 2924.29.9900 "Ex" 001 - Ácido Ioxitalamico 0 2926.90.9900 "Ex" 001 - Esfenvalerato 0 2933.19.9900 "Ex" 001 - Pirazosulfuron etílico 0 2933.39.9900 "Ex" 001 - Nimodipina 0 2933.90.9900 "Ex" 001 - Cilazapril 0 2941.90.3699 "Ex" 001 - Amicacina 0 6914.10.0000 "Ex" 001 - Molde de porcelana para fa- bricação de luvas de borracha pelo processo de imersão. 10
+CÓDIGO DA TAB MERCADORIA ALÍQUOTA "AD VALOREM" (%) 2921.49.9900 "Ex" 001 - Cloridrato de selegelina 0 2924.29.9900 "Ex" 001 - Ácido Ioxitalamico 0 2926.90.9900 "Ex" 001 - Esfenvalerato 0 2933.19.9900 "Ex" 001 - Pirazosulfuron etílico 0 2933.39.9900 "Ex" 001 - Nimodipina 0 2933.90.9900 "Ex" 001 - Cilazapril 0 2941.90.3699 "Ex" 001 - Amicacina 0 6914.10.0000 "Ex" 001 - Molde de porcelana para fabricação de luvas de borracha pelo processo de imersão. 10 CÓDIGO DA TAB MERCADORIA ALÍQUOTA "AD VALOREM" (%) 2921.49.9900 "Ex" 001 - Cloridrato de selegelina 0 2924.29.9900 "Ex" 001 - Ácido Ioxitalamico 0 2926.90.9900 "Ex" 001 - Esfenvalerato 0 2933.19.9900 "Ex" 001 - Pirazosulfuron etílico 0 2933.39.9900 "Ex" 001 - Nimodipina 0 2933.90.9900 "Ex" 001 - Cilazapril 0 2941.90.3699 "Ex" 001 - Amicacina 0 6914.10.0000 "Ex" 001 - Molde de porcelana para fabricação de luvas de borracha pelo processo de imersão. 10
 
 **Art. 2º** No Código 8419.39.0000 "Ex" 002, constante da Portaria nº 124, publicada no Diário Oficial da União de 19 de março de 1993, no final da descrição do Sistema duplo de purificação de nitrogênio, onde se lê: ... "em aço inox", leia-se: .. "em aço carbono".
 

@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica criado, no município de Picuí, o distrito Judiciário de Baraúnas, com séde no povoado de igual nome, que é elevado à categoria de distrito.
 
-**Art. 2º** - O distrito de Baraúnas terá os limites estabe- lecidos pelo Decreto n° 1.775, publicado no Diário Oficial de 22 de dezembro de 1959.
+**Art. 2º** - O distrito de Baraúnas terá os limites estabelecidos pelo Decreto n° 1.775, publicado no Diário Oficial de 22 de dezembro de 1959.
 
 **Art. 3º** - Fica criado igualmente o Cartório de Registro Civil das Pessoas Naturais a instalar-se na cede do distrito de Baraúnas.
 

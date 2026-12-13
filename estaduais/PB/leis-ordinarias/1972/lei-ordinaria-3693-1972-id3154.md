@@ -17,8 +17,8 @@ baixado_em: 2026-10-13
 
 GOYÊRNO DA PARAIBA , de 15 de julho
 
-LEI N.° 3.693 de 19 72 Reconhece de Utilidade Publica a Fundação "Governador Flávio Ribeiro Cou- tinho", da cidade de Santa Rita, e dá ou tras providências.
+LEI N.° 3.693 de 19 72 Reconhece de Utilidade Publica a Fundação "Governador Flávio Ribeiro Coutinho", da cidade de Santa Rita, e dá ou tras providências.
 
-O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica reconhecida de Utilidade Pública a "Fundação Goverador Flávio Ribeiro Coutinho", instituída no dia 2 de setembro de 1963, com Sede e Foro na cidade de Santa Rita, d o Estado da Paraíba, mantenedora do "Hospital e Maternidade Governa- dor Flávio Ribeiro Coutinhoi, ex-Hospital Proletário Flávio Ribei- ro, antes pertencente à Fundação Médica Social S/A Usina Santa Ri- ta, bem como, mantenedora da Escola Doméstica Maria Honorina San - tiago, os quais de igual utilidade se reconhece.
+O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica reconhecida de Utilidade Pública a "Fundação Goverador Flávio Ribeiro Coutinho", instituída no dia 2 de setembro de 1963, com Sede e Foro na cidade de Santa Rita, d o Estado da Paraíba, mantenedora do "Hospital e Maternidade Governador Flávio Ribeiro Coutinhoi, ex-Hospital Proletário Flávio Ribeiro, antes pertencente à Fundação Médica Social S/A Usina Santa Rita, bem como, mantenedora da Escola Doméstica Maria Honorina San - tiago, os quais de igual utilidade se reconhece.
 
 Art. 2ª - Esta lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 15 de julho de 1972; 842 da Proclamação da República.

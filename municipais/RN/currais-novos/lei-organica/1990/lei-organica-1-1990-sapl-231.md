@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.curraisnovos.rn.leg.br/norma/231"
 fonte_texto: "https://sapl.curraisnovos.rn.leg.br/media/sapl/public/normajuridica/1990/231/lei_organica_do_municipio_de_currais_novos_-_001.1990_-_atualizada_ate_a_emenda_no_026.2025.pdf"
 sha256_fonte: "c34c78809fbb2c5d090157975fccd827711f8dcd76313238d917fdc8469fa428"
-sha256_texto: "82be040aa7c68286ff5af40df61f2149dd13c5a2cde29a3aa29206870c448e50"
+sha256_texto: "3ccf56d5f17979c3baabc9bf178caf2368e4e7a18e70d4eb473efd2f8146e002"
 baixado_em: "2026-10-15"
 ---
 
@@ -1665,7 +1665,7 @@ V - melhor remuneração por desempenho de atividades em locais de difícil aces
 
 VI - gestão democrática do ensino público municipal, mediante eleição direta para Diretores, Vice- Diretores e Conselhos de Escolas, escolhidos pelos corpos docentes, discentes, servidores e pais de alunos;
 
-VII - jornada de trabalho semanal de 40 (quarenta) horas para os professores que lecionarem na pré- escola e no ensino fundamental;
+VII - jornada de trabalho semanal de 40 (quarenta) horas para os professores que lecionarem na pré-escola e no ensino fundamental;
 
 VIII - o cumprimento do horário destinado à extrarregência, a cargo de cada unidade escolar, podendo ser cumprido dentro ou fora da escola;
 

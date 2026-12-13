@@ -17,11 +17,11 @@ baixado_em: 2026-10-15
 
 DECRETO LEGISLATIVO N° 698, DE 26 DE ABRIL DE 2017.
 
-Concede o Título Honorífico de Honra ao Mé- rito in memorian à Senhora Lúcia Tereza Ro- drigues dos Santos, pelos relevantes serviços prestados ao do Estado de Rondônia e ao Poder Legislativo de Rondônia.
+Concede o Título Honorífico de Honra ao Mérito in memorian à Senhora Lúcia Tereza Rodrigues dos Santos, pelos relevantes serviços prestados ao do Estado de Rondônia e ao Poder Legislativo de Rondônia.
 
 o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, combinado com os artigos 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedido o Título Honorífico de Honra ao Mérito in memorian à Se- nhora LÚCIA TEZERA RODRIGUES DOS SANTOS, pelos relevantes serviçospres- tados ao Estado de Rondônia e ao Poder Legislativo de Rondônia.
+**Art. 1°.** Fica concedido o Título Honorífico de Honra ao Mérito in memorian à Senhora LÚCIA TEZERA RODRIGUES DOS SANTOS, pelos relevantes serviçospres- tados ao Estado de Rondônia e ao Poder Legislativo de Rondônia.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

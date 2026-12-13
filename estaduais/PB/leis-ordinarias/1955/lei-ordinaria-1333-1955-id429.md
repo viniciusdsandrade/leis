@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 1.333, de 16 de novorbro de 1955 Faculta, aos professores do en- cino primario e secundario, aos ins- petores técnicos do ensino e aos ori entadores educaciorais, a anosentad cia aos 28 anos de servico publico
+LEI N. 1.333, de 16 de novorbro de 1955 Faculta, aos professores do en- cino primario e secundario, aos inspetores técnicos do ensino e aos ori entadores educaciorais, a anosentad cia aos 28 anos de servico publico
 
 O Governador do Estado da Paralba: Faço saber que o Foder Legislativo decreta e eu sanciono a seguinte Leis
 
-**Art. 18** - É facultada aos professores do en- sino primário e secundário, aos inspetores técnicos e aos ori entadores educacionais, a aposentadoria aos vinte e oito (28) anos de serviço píblico, contados na forma da legislação vie- gente.
+**Art. 18** - É facultada aos professores do ensino primário e secundário, aos inspetores técnicos e aos ori entadores educacionais, a aposentadoria aos vinte e oito (28) anos de serviço píblico, contados na forma da legislação vie- gente.
 
 **Art. 28** - A presente Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Jo ao Pessoa, 16 de novembro de 1955, 670 de Proclamação da Repú blica. Філес.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.573 de 5 de novembro de 19 56. Cria o quadro de funcioná- r1os da Casa de Detenção de Cam- pina Grande.
+LEI N. 1.573 de 5 de novembro de 19 56. Cria o quadro de funcioná- r1os da Casa de Detenção de Campina Grande.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

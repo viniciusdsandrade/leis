@@ -23,7 +23,7 @@ PSB. CADO
 
 persano ...•.
 
-**Art. 19** - Acrescente-se ao art. 16 da Lei Comple- mentar n° 06, de 19 de outubro de 1991, o seguinte inciso.
+**Art. 19** - Acrescente-se ao art. 16 da Lei Complementar n° 06, de 19 de outubro de 1991, o seguinte inciso.
 
 IV
 
@@ -39,7 +39,7 @@ PSB. CADO
 
 persano ...•.
 
-**Art. 19** - Acrescente-se ao art. 16 da Lei Comple- mentar n° 06, de 19 de outubro de 1991, o seguinte inciso.
+**Art. 19** - Acrescente-se ao art. 16 da Lei Complementar n° 06, de 19 de outubro de 1991, o seguinte inciso.
 
 IV
 
@@ -57,7 +57,7 @@ ao art. 16 da Lei Compl mentar no 06, de 19 de outubro de 1991. PUBL CADO 139, 1
 
 FAÇO SABER QUE O PODER LEGISLATIVO DECRETA E EI
 
-**Art. 19** - Acrescente-se ao art. 16 da Lei Comple- mentar nº 06, de 19 de outubro de 1991, o seguinte inciso. "Art. 16 -
+**Art. 19** - Acrescente-se ao art. 16 da Lei Complementar nº 06, de 19 de outubro de 1991, o seguinte inciso. "Art. 16 -
 
 II -
 
@@ -75,7 +75,7 @@ PSB. CADO
 
 persano ...•.
 
-**Art. 19** - Acrescente-se ao art. 16 da Lei Comple- mentar n° 06, de 19 de outubro de 1991, o seguinte inciso.
+**Art. 19** - Acrescente-se ao art. 16 da Lei Complementar n° 06, de 19 de outubro de 1991, o seguinte inciso.
 
 IV
 
@@ -91,7 +91,7 @@ PUBL CADO
 
 (4 l a- 710- • 18.05. 94. jussano
 
-**Art. 19** - Acrescente-se ao art. 16 da Lei Comple- mentar no 06, de 10 de outubro de 1991, o seguinte inciso.
+**Art. 19** - Acrescente-se ao art. 16 da Lei Complementar no 06, de 10 de outubro de 1991, o seguinte inciso.
 
 IV - ...
 
@@ -103,7 +103,7 @@ PUBL CADO
 
 (4 l a- 710- • 18/05. 34. jursane
 
-**Art. 19** - Acrescente-se ao art. 16 da Lei Comple- mentar no 06, de 10 de outubro de 1991, o seguinte inciso.
+**Art. 19** - Acrescente-se ao art. 16 da Lei Complementar no 06, de 10 de outubro de 1991, o seguinte inciso.
 
 IV - ...
 

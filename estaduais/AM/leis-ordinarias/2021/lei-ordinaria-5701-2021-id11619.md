@@ -39,7 +39,7 @@ VI – a promover aspectos de segurança que envolve essa prática.
 
 I – cicloturismo: forma de turismo que consiste em viajar utilizando a bicicleta como meio de transporte;
 
-II – turismo ecológico: segmento da atividade turística que utiliza de forma sustentável o patrimônio natural e cultural, incentiva sua conservação e busca a formação de uma consciência ambientalista, por meio da interpretação do ambiente, promovendo o bem- estar da população;
+II – turismo ecológico: segmento da atividade turística que utiliza de forma sustentável o patrimônio natural e cultural, incentiva sua conservação e busca a formação de uma consciência ambientalista, por meio da interpretação do ambiente, promovendo o bem-estar da população;
 
 III – arranjo produtivo do local: conjunto de fatores econômicos, políticos e sociais, relacionados a um mesmo território, destinados a desenvolver atividades econômicas correlatas e que apresentem vínculos de produção, interação, cooperação e aprendizagem;
 

@@ -19,7 +19,7 @@ Altera a Lei Complementar n° 10, de 11 de janeiro de 1996, que institui a Lei O
 
 O GOVERNADOR DO ESTADO DO TOCANTINS: Faço saber que a ASSEMBLEIA LEGISLATIVA DO ESTADO DO TOCANTINS decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°** A Lei Complementar nº 10, de 11 de janeiro de 1996, passa a vigorar com as seguintes alterações: “Art. 7º Na organização judiciária do Estado do Tocantins, as comarcas classificam- se como de entrância inicial, entrância intermediária e de entrância final.
+**Art. 1°** A Lei Complementar nº 10, de 11 de janeiro de 1996, passa a vigorar com as seguintes alterações: “Art. 7º Na organização judiciária do Estado do Tocantins, as comarcas classificam-se como de entrância inicial, entrância intermediária e de entrância final.
 
 **§1º** A classificação de cada comarca é a constante do Anexo VI desta Lei Complementar, que poderá ser alterada por Resolução do Tribunal de Justiça do Estado do Tocantins.
 

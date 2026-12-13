@@ -17,9 +17,9 @@ baixado_em: 2026-10-15
 
 DECRETO LEGISLATIVO N° 444, DE 29 DE AGOSTO DE 2012.
 
-Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Dr. Minis- tro Aposentado do Superior Tribunal de Justiça José Augusto Delgado.
+Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Dr. Ministro Aposentado do Superior Tribunal de Justiça José Augusto Delgado.
 
-o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo: (,
+o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo: (,
 
 **Art. 1°.** Fica concedido o Título HQ1J.-º.!í!~c:o }~\Cidadão do Estado de Rondônia ao Senhor Dr. JOSÉ AUGUSl,'O DELGADO, Ministro A~entado do Superior Tribunal de Justiça - SIJ, em reconhecimen o aos rel vantes serviços prestados ao Estado de dô ,. "'\ \ R on oma. .
 

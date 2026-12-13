@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - É aberto à Secretaria das Finanças o crédito es pecial de Cr$ 362. 400, 00 (trezentos e sessenta e dois mil e quatrocentos cru zeiros), para atender ao cumprimento da Lei n? 2.967, de 14 de Dezembro de 1962, com vigência a partir de 19 de Janeiro do corrente ano.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de Junho de 1963; 75° da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 27 de Junho de 1963; 75° da Proclamação da República.
 
 28. 6

@@ -31,7 +31,7 @@ Faço saber quP. J Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Inciso IV - omissis Alínea "i" - o Sistema de Controle Interno; "
 
-Art. 2" A seção X do Capítulo V, do Título II da Lei Complementar nO 97/2010 (Lei Orgânica do Ministério Público), publicada no DOE, em sua edição suplementar nO14.526, de 23.12.2010, passa a denominar- se DO SISTEMA DE CONTROLE INTERNO, contendo os dispositivos e as respectivas redações seguintes:
+Art. 2" A seção X do Capítulo V, do Título II da Lei Complementar nO 97/2010 (Lei Orgânica do Ministério Público), publicada no DOE, em sua edição suplementar nO14.526, de 23.12.2010, passa a denominar-se DO SISTEMA DE CONTROLE INTERNO, contendo os dispositivos e as respectivas redações seguintes:
 
 "Art. 80. O Sistema de Controle Interno de que trata o § 7~ in fine, do artigo 3~ desta Lei, com atuação prévia, concomitante e posterior aos atos administrativos, é integrado:
 

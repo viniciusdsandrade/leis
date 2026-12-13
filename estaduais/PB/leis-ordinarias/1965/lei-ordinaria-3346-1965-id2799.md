@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 65 junho
 
-LEI N.° 3.346 , de 21 de Institui o Quadro Es pecial da Rádio Tabajara da Paraíba, e dá outras provi- dências.
+LEI N.° 3.346 , de 21 de Institui o Quadro Es pecial da Rádio Tabajara da Paraíba, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1e - Fica criado o quadro Especial da Rádio Ta bajara, R.T.P. constituido dos cargos isolados, de provimento efe- tivo, classificados na forma do Anexo II, observada quanto ao ní- vel de retribuição respectivo, a escala especial de símbolos e va lores mensais, constantes do Anexo I. Parárrafo único - Os Anexos I e II, a que alude éste artigo, ficam fazendo parte integrante da presente Lei.
+Art. 1e - Fica criado o quadro Especial da Rádio Ta bajara, R.T.P. constituido dos cargos isolados, de provimento efetivo, classificados na forma do Anexo II, observada quanto ao nível de retribuição respectivo, a escala especial de símbolos e va lores mensais, constantes do Anexo I. Parárrafo único - Os Anexos I e II, a que alude éste artigo, ficam fazendo parte integrante da presente Lei.
 
 **Art. 20** - O atual cargo de direção intermediária,iso lado, de provimento em comissão de Diretor da Radio Tabajara, tam bém incluido no quadro Especial ora criado, passa a ser classifica do no símbolo CD-3.
 
@@ -29,27 +29,27 @@ Art. 1e - Fica criado o quadro Especial da Rádio Ta bajara, R.T.P. constituido 
 
 PUBLICADO NO D. OFICIAL DESTA DAJA En 221 765 Raspens: 22-8:65g
 
-- 2 - jetivos, de modo que as atividades-fins, ou de administração espe cifica, da RTP permaneçam controladas e supervisionadas pela Secre taria de Educação e Cultura, entrosando-se, estreita e harmônica - mente, con as suas atividades-meios, ou de administração geral, co mo unidade burocratica. Art. Iº - Os atuais cargos e funções, lotados n a RIP, serão enquadrados, de acôrdo com a classificarão estabelecida no Anexo II, aproveitados os servidores que já vêm exercendo fun- ções correspondentes na emissora oficial.
+- 2 - jetivos, de modo que as atividades-fins, ou de administração espe cifica, da RTP permaneçam controladas e supervisionadas pela Secre taria de Educação e Cultura, entrosando-se, estreita e harmônica - mente, con as suas atividades-meios, ou de administração geral, co mo unidade burocratica. Art. Iº - Os atuais cargos e funções, lotados n a RIP, serão enquadrados, de acôrdo com a classificarão estabelecida no Anexo II, aproveitados os servidores que já vêm exercendo funções correspondentes na emissora oficial.
 
-**§ 12** - No prazo de trinta (70) dias, a contar da pu- blicação desta Lei, o Poder Executivo expedirá Decreto estabelecen do o enquadramento dos atuais servidores, com relação nominal e respectiva classificação.
+**§ 12** - No prazo de trinta (70) dias, a contar da publicação desta Lei, o Poder Executivo expedirá Decreto estabelecen do o enquadramento dos atuais servidores, com relação nominal e respectiva classificação.
 
-**§ 22** - O enquadramento referido no parágrafo proce - dente será levado a efeito por um Grupo de Trabalho, designado pe lo Chefe do Executivo e constituido de dois (?) funcionários está veis da Secretaria de Educação e Cultura, de reconhecida experiên- cia e tirocínio de administração no Servico Público, sob a presi - dência de um tecnico da Secretaria de Estado da Administracao Ge- ral.
+**§ 22** - O enquadramento referido no parágrafo proce - dente será levado a efeito por um Grupo de Trabalho, designado pe lo Chefe do Executivo e constituido de dois (?) funcionários está veis da Secretaria de Educação e Cultura, de reconhecida experiência e tirocínio de administração no Servico Público, sob a presi - dência de um tecnico da Secretaria de Estado da Administracao Geral.
 
-**§ 30** - No enquadramento, serão observados os crité - rios de natureza, complexidade e grau de responsabilidade das tare fas especificamente atribuidas, atualmente, a cada servidor. § Le - Uma vez publicado o Decreto de enquadramento, o órgão competente da Secretaria de Estado da Administrarao Geral fará a apostila declaratória da classificarão dos títulos dos ser- vidores nominalmente relacionados.
+**§ 30** - No enquadramento, serão observados os crité - rios de natureza, complexidade e grau de responsabilidade das tare fas especificamente atribuidas, atualmente, a cada servidor. § Le - Uma vez publicado o Decreto de enquadramento, o órgão competente da Secretaria de Estado da Administrarao Geral fará a apostila declaratória da classificarão dos títulos dos servidores nominalmente relacionados.
 
 Art. 5e - Para efeito de revisão de proventos, assegu rada em virtude da Lei no 1.851, de 10 de setembro de 1958, serão igualmente, apostilados os títulos dos servidores que já se encon-
 
 - 3-łą trem na inatividade.
 
-**Parágrafo único** - quando o cargo ou função em que foi o servidor aposentado, não tiver correspondência exata na classificação ora estabelecida (Anexo II), a apostila será feita mediante certidão fornecida pela Direção da Rádio Tabajara, de que constem, especìficamente, as atribuições do servidor ao tempo da aposentadoria, para efeito de verificação da equivalência do car- go ou função, levando-se aí, em linha de conta a similaridade ou a conexidade de tais atribuições.
+**Parágrafo único** - quando o cargo ou função em que foi o servidor aposentado, não tiver correspondência exata na classificação ora estabelecida (Anexo II), a apostila será feita mediante certidão fornecida pela Direção da Rádio Tabajara, de que constem, especìficamente, as atribuições do servidor ao tempo da aposentadoria, para efeito de verificação da equivalência do cargo ou função, levando-se aí, em linha de conta a similaridade ou a conexidade de tais atribuições.
 
-**Art. 60** - O Diretor da RTP poderá propor a admissão sob regime de contrato, de servidores para o desempenho de fun- ções relacionadas com o setor artistico, tais como: Regente,Sub- regente, Músico, Cantor, Locutor, Técnico e outras assemelhadas.
+**Art. 60** - O Diretor da RTP poderá propor a admissão sob regime de contrato, de servidores para o desempenho de funções relacionadas com o setor artistico, tais como: Regente,Sub- regente, Músico, Cantor, Locutor, Técnico e outras assemelhadas.
 
-**Art. 70** - Para atender a encargos de chefia auxi- liar, e outros de natureza burocrática, artística e cultural, de- correntes das exigências e peculiaridades do serviço, não previs- tos, explicitamente, na presente Lei, a Diretão da R.I.P. poderá conceder à conta dos recursos próprios da emissora, gratificarão especial ao servidor designado para o respectivo desempenho.
+**Art. 70** - Para atender a encargos de chefia auxiliar, e outros de natureza burocrática, artística e cultural, decorrentes das exigências e peculiaridades do serviço, não previstos, explicitamente, na presente Lei, a Diretão da R.I.P. poderá conceder à conta dos recursos próprios da emissora, gratificarão especial ao servidor designado para o respectivo desempenho.
 
 **Parágrafo único** - A gratificação a que se refere ês te artigo, não ultrapassará, em qualquer hipótese, os valores men sais dos símbolos instituidos (Anexo I), conforme cada caso con - creto•
 
-**Art. 82** - Fica autorizado o Chefe do Poder Executi- vo a abrir crédito especial até à quantia de f) 89.000.000 (oiten- ta e nove milhões de cruzeiros)•
+**Art. 82** - Fica autorizado o Chefe do Poder Executivo a abrir crédito especial até à quantia de f) 89.000.000 (oitenta e nove milhões de cruzeiros)•
 
 **Art. 99** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

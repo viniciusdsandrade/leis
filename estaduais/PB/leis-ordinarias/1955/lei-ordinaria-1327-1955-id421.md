@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 55
 
-LEI N. 1.327, de 19 de novamero Abre grédito es peia! nero aul xiliar a excursão à Cachocira de Faulo EScO Mongo da turna do concluintes de La Técnica de Comércio "Sento Antônio"- de Cerebira. • Governador do Estado da Paralba: aço sabor mo o Poder Legislativo decreta e nto TOi: sori 18 - Pica aberto o corodito esrecial de 20.000,00 miros) destinado a uxiliar a excur - Congo, da turra de conclrintes da Esco ércio "'Sonto Antênio", de Guarebira, dêste Esta Con son? 30 . - A presente Iei entrará em vigor a revogadas as disposições en contrário. Palácio do Covôrno do Estado da Parañha, em João Posano, 11 de novormo de 1955, 678 da Proclareção da Repú- blica.
+LEI N. 1.327, de 19 de novamero Abre grédito es peia! nero aul xiliar a excursão à Cachocira de Faulo EScO Mongo da turna do concluintes de La Técnica de Comércio "Sento Antônio"- de Cerebira. • Governador do Estado da Paralba: aço sabor mo o Poder Legislativo decreta e nto TOi: sori 18 - Pica aberto o corodito esrecial de 20.000,00 miros) destinado a uxiliar a excur - Congo, da turra de conclrintes da Esco ércio "'Sonto Antênio", de Guarebira, dêste Esta Con son? 30 . - A presente Iei entrará em vigor a revogadas as disposições en contrário. Palácio do Covôrno do Estado da Parañha, em João Posano, 11 de novormo de 1955, 678 da Proclareção da República.
 
 Publicado no DIARIC OFICIAL de 15 do corrento. -T 600ADЬ 29 AR0 A1N

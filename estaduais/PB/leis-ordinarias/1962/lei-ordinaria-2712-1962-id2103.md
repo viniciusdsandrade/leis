@@ -17,25 +17,25 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 2.712 , de 2 de de 19 62 janeiro Autoriza o Poder Executivo a adquirir açoes da Companhia de Ar- mazena e Silos do Estado da Parai- ba (CASEP) e dá dutras providên - cias.
+LEI N.° 2.712 , de 2 de de 19 62 janeiro Autoriza o Poder Executivo a adquirir açoes da Companhia de Armazena e Silos do Estado da Paraiba (CASEP) e dá dutras providên - cias.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a pro mover todos os atos necessários à transformaçao da COMPANHIA DE ARMAZENS E SILOS DO ESTADO DA PARAÍBA (CASEP), cujo capital 80 cial é de 0$10.000.000,00(dez milhoes de cruzeiros), em socie- dade de economia mista, com a participação do Estado da Paraí- ba como acionista majoritário.
+**Art. 18** - Fica o Poder Executivo autorizado a pro mover todos os atos necessários à transformaçao da COMPANHIA DE ARMAZENS E SILOS DO ESTADO DA PARAÍBA (CASEP), cujo capital 80 cial é de 0$10.000.000,00(dez milhoes de cruzeiros), em sociedade de economia mista, com a participação do Estado da Paraíba como acionista majoritário.
 
 **Art. 22** - Para os efeitos do art. 18, o Estado ad quirirá 5.500 (cinco mil e quinhentas) ações no valor nominal de 2$1.000,00(hum mil cruzeiros) cada uma, do referido capital social da COMPANHIA DE ARMAZÊNS E SILOS DO ESTADO DA PARAÍBA ( CASEP), equivalentes a 55% do total das ações nominativas ou comuns.
 
-**Parágrafo único** - Nenhum aumento de capital pode- ra ser realizado de nodo a que venha o Estado reduzir sua par- ticipação na sociedade a menda de cinquenta e cinco por cento do capital social.
+**Parágrafo único** - Nenhum aumento de capital podera ser realizado de nodo a que venha o Estado reduzir sua participação na sociedade a menda de cinquenta e cinco por cento do capital social.
 
 **Art. 3º** - Uma vez realizada a transferência de
 
-GOVERNO DA PARAÍBA - 2ząłą açoes, o Estado, por intermédio da Procuradoria Fiscal, promove rá a reforma dos Estatutos da COMPANHIA ARMAZÉNS E SILOS DO ES- TADO DA PARAÍBA (CASEP), onde ficará estabelecido, obrigatoria- mente:
+GOVERNO DA PARAÍBA - 2ząłą açoes, o Estado, por intermédio da Procuradoria Fiscal, promove rá a reforma dos Estatutos da COMPANHIA ARMAZÉNS E SILOS DO ESTADO DA PARAÍBA (CASEP), onde ficará estabelecido, obrigatoriamente:
 
 I - Que a Companhia será dirigida por um Presi dente e dois diretores;
 
 II - Que o mandato do Presidente sera de dois (2) e os dos Diretores de três (3) anos;
 
-III - Que o Presidente será de livre nomeação do Chefe do Poder Executivo, escolhido entre pessoal de reconhe cida idoneidade moral, eficiência técnica e capacidade adminis- trativa;
+III - Que o Presidente será de livre nomeação do Chefe do Poder Executivo, escolhido entre pessoal de reconhe cida idoneidade moral, eficiência técnica e capacidade administrativa;
 
 IV - Que os Diretores serao eleitos pela Assem bléia Geral dos acionistas, sendo que um dêles em votação de que participe unicamente o representante do capital do Estado e escolhido, segundo os critérios do item III, da lista triplice indicada ao Governador do Estado, pelos partidos de oposiçao, a través da bancada oposicionista com assento na Assembléia Legis lativa;
 
@@ -45,9 +45,9 @@ VI - Que reduzida a participação do capital pri vado na Companhia a menos de u
 
 VII - Que em qualquer hipótese, um dos membros
 
-GOVERNO DA PARAÍBA - 3 - do Conselho Fiscal será eleito unicamente com os votos do re- presentante do capital privado;
+GOVERNO DA PARAÍBA - 3 - do Conselho Fiscal será eleito unicamente com os votos do representante do capital privado;
 
-VIII - Que participem, também, com represen- tantes na forma do item IV, os partidos de oposição e o capi- tal privado em qualquer órgão ou conselho de direção que ve- nha a ser criado pelos estatutos.
+VIII - Que participem, também, com representantes na forma do item IV, os partidos de oposição e o capital privado em qualquer órgão ou conselho de direção que venha a ser criado pelos estatutos.
 
 IX - Que nenhum dispositivo poderá conter os estatutos estabelecendo condições para sua reforma sem que se respeite o disposto no presente artigo além do previsto na Lei das Sociedades Anônimas.
 
@@ -55,9 +55,9 @@ IX - Que nenhum dispositivo poderá conter os estatutos estabelecendo condiçõe
 
 **Art. 58** - A COMPANHIA DE ARMAZÉNS E SILOS DO ESTADO DA PARAIBA (CASEP), trensformada em Sociedade de Econo mia Mista, executará serviços considerados de utilidade públi ca pelos estabelecimentos e agências que inatalar em qualquer ponto do Estado.
 
-**Art. 68** - A COMPANHIA DE ARMAZÉNS E SILOS DO ESTADO DA PARAIBA (CASEP) poderá negociar, estabelecer contra tos ou convênios com órgãos da administração federal visando a aquisição, arrendamento, cessao ou gerência de armazens ou s1 los de propriedade do Govêrno da União em território do Esta- do •
+**Art. 68** - A COMPANHIA DE ARMAZÉNS E SILOS DO ESTADO DA PARAIBA (CASEP) poderá negociar, estabelecer contra tos ou convênios com órgãos da administração federal visando a aquisição, arrendamento, cessao ou gerência de armazens ou s1 los de propriedade do Govêrno da União em território do Estado •
 
-**Art. 78** - Para ocorrer às despesas com aqui- sição e integralização das ações que adquirir, fica o Poder
+**Art. 78** - Para ocorrer às despesas com aquisição e integralização das ações que adquirir, fica o Poder
 
 GOVÊRNO DA PARAÍBA - 4 - Executivo autorizado a abrir, com vigência em dois exercícios, através da Secretaria das Finanças, para aplicação pelo FAGRIN, de créditos especiais até dez milhões de cruzeiros (Q$........ 10.000.000,00).
 

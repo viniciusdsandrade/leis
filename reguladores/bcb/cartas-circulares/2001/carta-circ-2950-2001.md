@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002950
 
-Dispoe sobre a prestacao de informacoes complemen- tares relativamente a Circular n. 3.004, de 2.000 - fundos de investimento em titulos e valores mo- biliarios, fundos mutuos de privatizacao - FGTS e fundos mutuos de privatizacao - FGTS carteira li- vre.
+Dispoe sobre a prestacao de informacoes complementares relativamente a Circular n. 3.004, de 2.000 - fundos de investimento em titulos e valores mobiliarios, fundos mutuos de privatizacao - FGTS e fundos mutuos de privatizacao - FGTS carteira livre.
 
-Com base no disposto no art. 5. da Circular n. 3.004, de 31 de agosto de 2000, informamos que, a partir da data-base de 31 de ja- neiro de 2001, deverao ser prestadas, em complementacao as informa- coes mensais de que trata o art. 1., inciso II, do referido normati- vo:
+Com base no disposto no art. 5. da Circular n. 3.004, de 31 de agosto de 2000, informamos que, a partir da data-base de 31 de janeiro de 2001, deverao ser prestadas, em complementacao as informacoes mensais de que trata o art. 1., inciso II, do referido normativo:
 
 I - alinea "d" (instituicoes administradoras de fundos de investimento em titulos e valores mobiliarios):
 
@@ -28,7 +28,7 @@ a) titulos de emissao do Tesouro Nacional;
 
 b) disponibilidades;
 
-II - alineas "e" e "f" (instituicoes administradoras de fun- dos mutuos de privatizacao - FGTS e de fundos mutuos de privatizacao - FGTS carteira livre): disponibilidades.
+II - alineas "e" e "f" (instituicoes administradoras de fundos mutuos de privatizacao - FGTS e de fundos mutuos de privatizacao - FGTS carteira livre): disponibilidades.
 
 Brasilia, 10 de janeiro de 2001.
 

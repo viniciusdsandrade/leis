@@ -19,19 +19,19 @@ LEI N. 2 .619 d~ 13 de dezembro de 1961
 
 Cria o Município de Serra Grande e dá outras providências.
 
-o Governador do Estado da Parafba= Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+o Governador do Estado da Parafba= Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 11** - B criado o Município de Serra Grande com séde na atual vila do mesmo noms que fica elevada à categoria de cida - de. Parágrafo ttnico - O Município de Serra Grande será con~ tituido na sua totalidade pelo territ6rio do atual distrito, que terá os mesmos limites.
 
 **Art. 21** - Enquanto não se verificarem as slsições para Prefeito, Vice-Prefeito e Vereadores no Município, o Poder Execut!, TO será exercido por um Prefeito, nomeado pelo Governador do Esta-
 
-do, além das atribuições deferidas em Lei, poderá elaborar o Orça- mento e expedir Decretos-leis "ad-referendum" da Câmara Municipal.
+do, além das atribuições deferidas em Lei, poderá elaborar o Orçamento e expedir Decretos-leis "ad-referendum" da Câmara Municipal.
 
 **Art. 3** 1 - As eleições para Prefeito, Vice-Prefeito e Ve
 
 readores do MUnicípio, realizar-se-ão em data designada pelo Tribu nal Regional Eleitoral de acôrdo com a Legislação vigente.
 
-Parágrafo ~ico - Será de sete (7) o número de Vereado- res do Munioípio.
+Parágrafo ~ico - Será de sete (7) o número de Vereadores do Munioípio.
 
 **Art. 41** - I1ca extinto o Sub-Comissariado de Polícia do antigo Distrito e criado o Comissariado de Polícia do Município de Serra Grande com os respectivos suplentes na forma da LegiSlação
 

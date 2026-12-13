@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santalucia.pr.leg.br/norma/1128"
 fonte_texto: "https://sapl.santalucia.pr.leg.br/media/sapl/public/normajuridica/2023/1128/ord-1119-2023-santa_lucia-pr.pdf"
 sha256_fonte: "a1ef846b7de7d77de54e1485ad3529ff29b90e496d9d0483d9ef06b3242b2fab"
-sha256_texto: "107d0222d903ffc8096a0fba4d45817a2ab503d25e195c321f05d97fcd676fda"
+sha256_texto: "6bc3feac26c7161b79ddac779515d50c03001b55b6d50653c13daf980427450d"
 baixado_em: "2026-10-16"
 ---
 
@@ -33,7 +33,7 @@ O Prefeito Municipal de Santa Lúcia, Estado do Paraná, faz saber que, a Câmar
 
 **Art. 1º** - Esta lei autoriza o Executivo municipal a efetuar a abertura de crédito adicional SUPLEMENTAR no orçamento do município de Santa Lúcia, para o exercício de 2022.
 
-**Art. 2º** - Fica o Executivo autorizado a abrir no orçamento- programa do Município de Santa Lúcia, para o exercício de 2023, um crédito adicional SUPLEMENTAR no valor de R$ R$1.500.000,00 (um milhão e quinhentos mil reais)., mediante as seguintes providências: 1 - Inclusão de rubricas de despesa nas dotações orçamentárias: 10.02 DEPARTAMENTO DE OBRAS E SERVIÇOS URBANOS 15.451.0008-1-114 Pavimentação e Recapeamento de Vias Urbanas 4912 44.90.51.00.00 Obras e Instalações Fonte 0601 Operação de crédito R$ 1.500.000,00
+**Art. 2º** - Fica o Executivo autorizado a abrir no orçamento-programa do Município de Santa Lúcia, para o exercício de 2023, um crédito adicional SUPLEMENTAR no valor de R$ R$1.500.000,00 (um milhão e quinhentos mil reais)., mediante as seguintes providências: 1 - Inclusão de rubricas de despesa nas dotações orçamentárias: 10.02 DEPARTAMENTO DE OBRAS E SERVIÇOS URBANOS 15.451.0008-1-114 Pavimentação e Recapeamento de Vias Urbanas 4912 44.90.51.00.00 Obras e Instalações Fonte 0601 Operação de crédito R$ 1.500.000,00
 
 **Art. 3º** - Como recursos para abertura do crédito SUPLEMENTAR de que trata a presente Lei, serão utilizadas as receitas provenientes de operações de crédito junto a Agência de Fomento do Paraná S.A., autorizada em lei específica.
 

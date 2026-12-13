@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.palminopolis.go.leg.br/norma/229"
 fonte_texto: "https://sapl.palminopolis.go.leg.br/media/sapl/public/normajuridica/1990/229/lei-organica.pdf"
 sha256_fonte: "8b9f75d2442476e32fd0d4275842a79483464fbe4b09d5c336c2007bde45c3dd"
-sha256_texto: "55e43601a1e7ae2415f045a8ad96588d3cd5c9bdead0ac7beed8f11d33623ad7"
+sha256_texto: "0a0721aee02da9981f1955fd158f95ff2330b0d578e5aa13c04b87cce3011e96"
 baixado_em: "2026-10-15"
 ---
 
@@ -285,7 +285,7 @@ XXIX – dispor sobre os serviços funerários e cemitérios;
 
 XXX – regulamentar, licenciar, permitir, autorizar e fiscalizar a fixação de cartazes e anúncios, bem como a utilização de quaisquer outros meios de publicidade e propaganda, nos locais sujeitos ao poder de polícia municipal;
 
-XXXI – prestar assistência nas emergências médico- hospitalares e pronto-socorro, por seus próprios serviços ou mediante convênio com instituições especializadas;
+XXXI – prestar assistência nas emergências médico-hospitalares e pronto-socorro, por seus próprios serviços ou mediante convênio com instituições especializadas;
 
 XXXII – organizar e manter os serviços de fiscalização, necessários ao exercício do seu poder de polícia administrativa;
 
@@ -787,7 +787,7 @@ III – para desempenhar missões temporárias, de caráter cultural ou de inter
 
 **§ 4°** - (Revogado). Texto revogado: “§ 4° - A licença para tratar de assuntos particulares não será inferior a trinta dias e o Vereador não poderá reassumir o exercício do mandato antes do término da licença.”
 
-**§ 5°** - Independentemente de requerimento, considerar- se-á como licença o não comparecimento às reuniões de Vereador privado, temporariamente, de sua liberdade, em virtude de processo criminal em curso.
+**§ 5°** - Independentemente de requerimento, considerar-se-á como licença o não comparecimento às reuniões de Vereador privado, temporariamente, de sua liberdade, em virtude de processo criminal em curso.
 
 **§ 6°** - Na hipótese do § 1°, o Vereador poderá optar pela remuneração do mandato.
 
@@ -963,7 +963,7 @@ computados os em branco e os nulos, enquanto o Município tiver menos de 200.000
 
 **Art. 60** – Em caso de impedimento do Prefeito e do Vice-Prefeito, ou vacância do cargo, assumirá a administração municipal o Presidente da Câmara.
 
-**Parágrafo único** – O Presidente da Câmara recusando- se, por qualquer motivo, a assumir o cargo de Prefeito, renunciará, incontinenti,
+**Parágrafo único** – O Presidente da Câmara recusando-se, por qualquer motivo, a assumir o cargo de Prefeito, renunciará, incontinenti,
 
 à sua função de dirigente do Legislativo, ensejando, assim, a eleição de outro membro para ocupar, como Presidente da Câmara, a Chefia do Poder Executivo.
 
@@ -1233,7 +1233,7 @@ XIX – somente por lei específica poderão ser criadas empresas públicas, soc
 
 XX – depende de autorização legislativa, em cada caso, a criação de subsidiárias das entidades mencionadas no inciso anterior, assim como a participação de qualquer delas em empresa privada;
 
-XXI – ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, exigindo-se a qualificação técnico- econômica indispensável à garantia do cumprimento das obrigações.
+XXI – ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, exigindo-se a qualificação técnico-econômica indispensável à garantia do cumprimento das obrigações.
 
 **§ 1º** – A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos deverá ter caráter educativo, informativo ou de orientação social, dela não podendo constar nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.
 
@@ -1395,7 +1395,7 @@ IV – fundação pública – a entidade dotada de personalidade jurídica de d
 
 ##### SEÇÃO I Da Publicidade dos Atos Municipais
 
-**Art. 88** – A publicação das leis e atos municipais far- se-á em órgãos da imprensa local, se houver, ou por afixação na sede da Prefeitura ou da Câmara Municipal, conforme o caso.
+**Art. 88** – A publicação das leis e atos municipais far-se-á em órgãos da imprensa local, se houver, ou por afixação na sede da Prefeitura ou da Câmara Municipal, conforme o caso.
 
 **§ 1°** - A escolha do órgão de imprensa, para a divulgação das leis e atos administrativos, far-se-á através de licitação, em que se levarão em conta não só as condições de preço, como as circunstâncias de freqüência, horário, tiragem e distribuição.
 

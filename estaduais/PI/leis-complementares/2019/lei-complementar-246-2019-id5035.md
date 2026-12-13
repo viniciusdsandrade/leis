@@ -677,7 +677,7 @@ II- sistemática de reajustes e de revisões de taxas, tarifas e outros preços 
 
 ##### Seção I! Da Sustentabilidade Econômico-Financeira dos Serviços
 
-**Art. 54.** Os serviços públicos de saneamento básico terão sustentabilidade econômico- financeira assegurada mediante remuneração que permita recuperação dos custos dos serviços prestados em regime de eficiência, nos termos a seguir: 1 - de abastecimento de água e de esgotamento sanitário: preferencialmente na forma de tarifas ou taxas, que poderão ser estabelecidos para cada um dos serviços ou para ambos conjuntamente;
+**Art. 54.** Os serviços públicos de saneamento básico terão sustentabilidade econômico-financeira assegurada mediante remuneração que permita recuperação dos custos dos serviços prestados em regime de eficiência, nos termos a seguir: 1 - de abastecimento de água e de esgotamento sanitário: preferencialmente na forma de tarifas ou taxas, que poderão ser estabelecidos para cada um dos serviços ou para ambos conjuntamente;
 
 II - de limpeza urbana e de manejo de resíduos sólidos urbanos: taxas ou tarifas e outros preços públicos, em conformidade com o regime de prestação do serviço ou de suas atividades;
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146351
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146351/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146351"
-sha256_texto: "bb6ff5345962f3aad3ecba403929e486afa1cba8e7187e48b0b4d703c2f16002"
+sha256_texto: "8e6853d73e61a60169006c1df68b10bb9cdac6236013bcfdf31b488eaab48163"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98223, de 28 de agosto de 2025
@@ -79,7 +79,7 @@ Capítulo. (grifou-se)
 
 VI.- MÁQUINAS COM FUNÇÕES MÚLTIPLAS; COMBINAÇÕES DE MÁQUINAS (Nota 3 da Seção) Geralmente uma máquina concebida para executar várias funções diferentes classifica-se segundo a principal função que a caracteriza. Máquinas com funções múltiplas são, por exemplo, as máquinas-ferramentas para trabalhar metais utilizando ferramentas intercambiáveis que lhes permitam executar diversas operações (por exemplo, fresagem, mandrilagem, brunição). Nos casos em que não é possível determinar a função principal e na ausência de disposições em contrário estipuladas no texto da Nota 3 da Seção XVI, aplica-se a Regra Geral Interpretativa 3 c); é o que ocorre, por exemplo, a máquinas com funções múltiplas suscetíveis de se incluírem indiferentemente em várias das posições 84.25 a 84.30, em várias das posições 84.58 a 84.63 ou ainda em várias das posições 84.70 a 84.72. (grifou-se)
 
-13. Com base nas informações instrutivas do processo e no manual do produto, infere- se que a escolha do aplicador especializado (e de eventual filtro de corte) determina a fonte de luz utilizada e o seu respectivo comprimento de onda. Essa escolha cabe ao especialista que opera a máquina, em função do tipo de tratamento requisitado, da tonalidade da pele do paciente, da profundidade que se deseja alcançar etc. Uma vez que os comprimentos de onda são definidos caso
+13. Com base nas informações instrutivas do processo e no manual do produto, infere-se que a escolha do aplicador especializado (e de eventual filtro de corte) determina a fonte de luz utilizada e o seu respectivo comprimento de onda. Essa escolha cabe ao especialista que opera a máquina, em função do tipo de tratamento requisitado, da tonalidade da pele do paciente, da profundidade que se deseja alcançar etc. Uma vez que os comprimentos de onda são definidos caso
 
 a caso, não é possível eleger, dentre a emissão de raios visíveis e a de raios infravermelhos, alguma que detenha caráter principal na concepção do produto. 14. Portanto, aplica-se aqui a RGI 3 c), segundo a qual a mercadoria deve classificar-se na posição situada em último lugar na ordem numérica, dentre as suscetíveis de validamente se tomarem em consideração. Isso significa que o aparelho de fototerapia classifica-se na subposição de primeiro nível 9018.90 (e não na 9018.20), a qual inclui os itens abaixo:
 

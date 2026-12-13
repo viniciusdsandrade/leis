@@ -23,7 +23,7 @@ O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Doder Legislativo decreta
 
 Parágrafo Único - O número de Servidores será limitado a dois (02) por entidade.
 
-**Art. 2º** - O Servidor Público do Poder Legislativo, colocado à dispo- sição de Entidade de Classe, nos termos desta Resolução, perceberá seus venci mentos e vantagens inerentes integrais, contando-se o respectivo período como de efetivo exercício para todos os efeitos legais.
+**Art. 2º** - O Servidor Público do Poder Legislativo, colocado à disposição de Entidade de Classe, nos termos desta Resolução, perceberá seus venci mentos e vantagens inerentes integrais, contando-se o respectivo período como de efetivo exercício para todos os efeitos legais.
 
 Parágrafo Único - Tratando-se de Servidor ocupante de Cargo de Provi mento em Comissão, somente será posto à disposição da Entidade de Classe que represente após desincompatibilizar-se do Cargo.
 

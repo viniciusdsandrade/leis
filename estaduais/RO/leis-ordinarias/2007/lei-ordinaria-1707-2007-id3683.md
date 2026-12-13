@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-LEI N° 1707, DE 15 DE JANEIRO DE 2007. Declara a opção do Estado de Rondônia pela aplica- ção das faixas de receita bruta anual até R$ 1.200.000,00 (um milhão e duzentos mil reais), para efeito de recolhimento do ICMS na forma do Simples Nacional.
+LEI N° 1707, DE 15 DE JANEIRO DE 2007. Declara a opção do Estado de Rondônia pela aplicação das faixas de receita bruta anual até R$ 1.200.000,00 (um milhão e duzentos mil reais), para efeito de recolhimento do ICMS na forma do Simples Nacional.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Nos termos do inciso 1, do artigo 19, da Lei Complementar Federal n° 123, de 14 de dezem- bro de 2006, por meio desta Lei o Estado de Rondônia declara sua opção pela aplicação das faixas de receita bruta anual até o limite de R$ 1.200.000,00 (um milhão e duzentos mil reais), para efeito de reco- Thimento do ICMS na forma do Simples Nacional.
+**Art. 1°.** Nos termos do inciso 1, do artigo 19, da Lei Complementar Federal n° 123, de 14 de dezembro de 2006, por meio desta Lei o Estado de Rondônia declara sua opção pela aplicação das faixas de receita bruta anual até o limite de R$ 1.200.000,00 (um milhão e duzentos mil reais), para efeito de reco- Thimento do ICMS na forma do Simples Nacional.
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 15 de janeiro de 2007, 119° da República. m NARCISO C ASSOL Governador

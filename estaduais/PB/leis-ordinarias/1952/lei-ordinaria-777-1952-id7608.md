@@ -23,9 +23,9 @@ LEI Nº 777, de 1 de setembro de 1952. Concede pensão.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica concedida a Exequiel Lopes Macha- do, uma pensao mensal de 0$ 400,00 (quatrocentos cruzeiros).
+**Art. 18** - Fica concedida a Exequiel Lopes Machado, uma pensao mensal de 0$ 400,00 (quatrocentos cruzeiros).
 
-**Art. 22** - A preseute Lei entrará em vigor na da- ta de sua publicação, abrindo-se para isto o crédito necessário, re- vogadas as disposições em contrário. Pago da Assembléia Legislativa do Betado da Para íba, 1 de setembro de 1952. Ivan Bichara Sobreira PRESIDENTE Corrés da Costa Brito 1° SECRETARIO Fernando Paulo Carrilho Milanez 2° SECRETARIO
+**Art. 22** - A preseute Lei entrará em vigor na data de sua publicação, abrindo-se para isto o crédito necessário, revogadas as disposições em contrário. Pago da Assembléia Legislativa do Betado da Para íba, 1 de setembro de 1952. Ivan Bichara Sobreira PRESIDENTE Corrés da Costa Brito 1° SECRETARIO Fernando Paulo Carrilho Milanez 2° SECRETARIO
 
 - 78 - (Publicada no "DIÁRIO DA ASSEMBLÉIA" de 6 de setembro de 1952) .......... ....
 
@@ -35,10 +35,10 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta �
 
 ### TÍTULO I DISPOSIÇÕES PRELININARES
 
-**Art. 19** - As autarquias vinculadas à Administra ção estadual ficam sujeitas, em tudo que disser respeito às suas a- tividades, ao contrôle administrativo estabelecido nesta Lei.
+**Art. 19** - As autarquias vinculadas à Administra ção estadual ficam sujeitas, em tudo que disser respeito às suas atividades, ao contrôle administrativo estabelecido nesta Lei.
 
 **Parágrafo único** - Considera-se autarquia a enti dade criada por Lei estadual; com personalidade juridica de direito público e afetação de patrimônio, ou de recureos, para a prestação de un serviço público ou o exercício de função administrativa.
 
-**Art. 22** - O contrôle a que se refere o artigo an terior compreenderá o exame de legitinidade e do mérito dos atos ad ministrativos das autarquias relacionadas com sua gestao econômico- financeira, bem assim com a função específica que lhes couber desen volver nos termos das leis e regulanentos respectivos.
+**Art. 22** - O contrôle a que se refere o artigo an terior compreenderá o exame de legitinidade e do mérito dos atos ad ministrativos das autarquias relacionadas com sua gestao econômico-financeira, bem assim com a função específica que lhes couber desen volver nos termos das leis e regulanentos respectivos.
 
 **Art. 32** - As autarquias serão administradas por órgãos de deliberação coletiva e por órgãos executivos, de acórdo- com o que for estabelecido em lei especial relativa a cada uma de - las.

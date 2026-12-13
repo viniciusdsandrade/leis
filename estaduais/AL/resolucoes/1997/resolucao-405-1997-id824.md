@@ -23,4 +23,4 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 1º** - Fica revogada a Resolução nº 389, de 24 de Janeiro de 1995, publicada no Diário Oficial do Estado de 27 de Janeiro de 1995.
 
-**Art. 2º** - Esta Resolução entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA- GOAS, em Maceió, 15 de dezembro de 1997. JOÃO N Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 15 de dezembro de 1997.
+**Art. 2º** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 15 de dezembro de 1997. JOÃO N Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 15 de dezembro de 1997.

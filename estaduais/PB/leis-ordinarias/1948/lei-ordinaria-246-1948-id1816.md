@@ -21,7 +21,7 @@ LEI N° 246, DE 3 DE DEZEMBRO DE 1948 Autoriza o Poder Executivo a garantir um e
 
 O Presidente da Assembléia faz saber que o Poder le gislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a ga- rantir um empréstimo ao município de Pombal, do valor de duzen - tos e quarenta m11 cruzeiros (@$ 240.000,00 ), que será destina- do a auxiliar a compra de um motor novo para a produção de luz na cidade de Pombal.
+**Art. 18** - Fica o Poder Executivo autorizado a garantir um empréstimo ao município de Pombal, do valor de duzen - tos e quarenta m11 cruzeiros (@$ 240.000,00 ), que será destinado a auxiliar a compra de um motor novo para a produção de luz na cidade de Pombal.
 
 **Art. 28** - O empréstimo de que trata o artigo ante cedente poderá ser contraído na Caixa Econômica Federal, em ou - tro qualquer estabelecimento de crédito funcionando dentro do ter ritório nacional ou ainda perante firmas comerciais. Parágrafo Untéo - O empréstimo terá o prazo de qua tro anos e será resgatável em prestações semestrais de trinta mil cruzeiros ( @ 30.000,00 ) acrescidos dos juros correspondentes.
 
@@ -29,6 +29,6 @@ O Presidente da Assembléia faz saber que o Poder le gislativo do Estado decreta
 
 **Art. 48** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
-PUBLICADA no DIÁRIO OFICIAL do dia 7 de de- zembro corrente. SECRETARIA DA ASSEMBIÈIA LEGISLATIVA, 9 de dezem bro de 1948. 1° Secretario
+PUBLICADA no DIÁRIO OFICIAL do dia 7 de dezembro corrente. SECRETARIA DA ASSEMBIÈIA LEGISLATIVA, 9 de dezem bro de 1948. 1° Secretario
 
-JOÃO PESSOA P. B. Paço da Assembléia Legislativa do Estado da Pa- raíba, em 3 de Dezembro de 1948. Havis ditinkestas pouch Guilheme Fratiz belaninzenabenti
+JOÃO PESSOA P. B. Paço da Assembléia Legislativa do Estado da Paraíba, em 3 de Dezembro de 1948. Havis ditinkestas pouch Guilheme Fratiz belaninzenabenti

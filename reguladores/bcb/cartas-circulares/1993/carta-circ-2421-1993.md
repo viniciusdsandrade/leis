@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002421
 
-Divulga alteracao no valor-limite dos cheques trocados nas sessoes especifi- cas.
+Divulga alteracao no valor-limite dos cheques trocados nas sessoes especificas.
 
 Tendo em conta as disposicoes contidas no artigo 6. da Circular n. 1.954, de 10.05.91, e no paragrafo unico do artigo 2. da Carta-Circular n. 2.172, de 22.05.91, comunicamos que:
 
-I - fica alterado o valor-limite dos cheques tro- cados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis para CR! 19.999,99 (dezenove mil, novecentos e noven- ta e nove cruzeiros reais e noventa e nove centavos), que passara a vigorar a partir de data a ser fixada pelo Executante;
+I - fica alterado o valor-limite dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis para CR! 19.999,99 (dezenove mil, novecentos e noventa e nove cruzeiros reais e noventa e nove centavos), que passara a vigorar a partir de data a ser fixada pelo Executante;
 
 II - as faixas constantes da transacao PESP550 do SISBACEN serao ajustadas, a partir da data-base de 06.12.93, para os seguintes valores em CR!:
 

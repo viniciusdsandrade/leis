@@ -121,7 +121,7 @@ IV - manifestar-se sobre a Política Estadual para inclusão dos portadores de n
 
 V - manter com os Municípios e o Ministério Público, estreito relacionamento, objetivando a concorrência de ações destinadas à inclusão dos portadores de necessidades especiais; e
 
-VI - provocar a iniciativa do Ministério Público, ministrando-lhe informações sobre fatos que constituam objeto da ação civil de que trata a Lei Federal n° 7853, de 24 de outubro de 1989, e indicando- lhes os elementos de convicção.
+VI - provocar a iniciativa do Ministério Público, ministrando-lhe informações sobre fatos que constituam objeto da ação civil de que trata a Lei Federal n° 7853, de 24 de outubro de 1989, e indicando-lhes os elementos de convicção.
 
 **Parágrafo único.** A Coordenação de que trata o caput deste artigo será, obrigatoriamente, indicado pelo Conselho, bem como ser ocupada por um portador de necessidades especiais.
 

@@ -32,11 +32,11 @@ II - propor diretrizes para elaboração e implementação das políticas e prog
 
 III - assessorar as demais Câmaras Técnicas, no que tange a educação ambiental; e
 
-IV - propor ações de educação ambiental nas políticas de conservação da biodiver- sidade, de zoneamento ambiental, de licenciamento e revisão de atividades efetivas ou potencialmente poluidoras, de gerenciamento de resíduos, de gerenciamento costeiro, de gestão de recursos hídricos, de ordenamento de recursos pesqueiros, de manejo susten- tável de recursos ambientais, de ecoturismo e melhoria de qualidade ambiental.
+IV - propor ações de educação ambiental nas políticas de conservação da biodiversidade, de zoneamento ambiental, de licenciamento e revisão de atividades efetivas ou potencialmente poluidoras, de gerenciamento de resíduos, de gerenciamento costeiro, de gestão de recursos hídricos, de ordenamento de recursos pesqueiros, de manejo sustentável de recursos ambientais, de ecoturismo e melhoria de qualidade ambiental.
 
 **Art. 2o** A Câmara Técnica de Educação Ambiental será composta por um representante dos órgãos e entidades abaixo indicados: I - Governo Federal: a) Ministério da Educação;
 
-II - Governos Estaduais: a) Estado da Paraná; b) Estado do Espírito Santo; III - Governos Municipais: a) Municípios da Região Sul; IV - Setor Empresarial: a) Confederação Na- cional do Comércio-CNC; V - Entidades da Sociedade Civil: a) Entidades Ambientalistas da Região Sul: 1 - Centro de Estudos Ambientais-CEA - Estado do Rio Grande do Sul; b) Entidades Ambientalistas da Região Centro-Oeste: 1 - Ecologia e Ação-ECOA - Estado do Mato Grosso do Sul. (revogado pela Resolução n° 360/05 e 376/06)
+II - Governos Estaduais: a) Estado da Paraná; b) Estado do Espírito Santo; III - Governos Municipais: a) Municípios da Região Sul; IV - Setor Empresarial: a) Confederação Nacional do Comércio-CNC; V - Entidades da Sociedade Civil: a) Entidades Ambientalistas da Região Sul: 1 - Centro de Estudos Ambientais-CEA - Estado do Rio Grande do Sul; b) Entidades Ambientalistas da Região Centro-Oeste: 1 - Ecologia e Ação-ECOA - Estado do Mato Grosso do Sul. (revogado pela Resolução n° 360/05 e 376/06)
 
 **Art. 3o** A Câmara Técnica de Educação Ambiental será permanente.
 

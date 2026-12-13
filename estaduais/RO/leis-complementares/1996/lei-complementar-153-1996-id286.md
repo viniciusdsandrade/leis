@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI COMPLEMENTAR N° 153 , DE 23 DE JULHO DE 1996.
 
-Institui, no âmbito da Secretaria de Estado da Educação, o Quadro e a Tabela Permanentes do Grupo Ocu- pacional-Magistério MAG 500, fixa critérios para progressão funcional, e dá outras providências.
+Institui, no âmbito da Secretaria de Estado da Educação, o Quadro e a Tabela Permanentes do Grupo Ocupacional-Magistério MAG 500, fixa critérios para progressão funcional, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA, faço sa ber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
@@ -95,7 +95,7 @@ d) percepção de direitos ou correlatos.
 
 **Art. 10** - Fica autorizado o Poder Executivo a contratar em regime celetista os seguintes profissionais de nível superior para integrarem o quadro de pessoal da Secretaria de Estado da Educação:
 
-I - Engenheiro Florestal, Agrônomo e Agrimensor, Zootecnis- ta e Médico Veterinário, para o exercício docente das disciplinas de formação profissional nas escolas agrotécnicas estaduais;
+I - Engenheiro Florestal, Agrônomo e Agrimensor, Zootecnista e Médico Veterinário, para o exercício docente das disciplinas de formação profissional nas escolas agrotécnicas estaduais;
 
 II - Fisioterapeuta, Fonoaudiólogo, Médico, Odontólogo e Psi cólogo, para exercício nos Centros de Ensino Especial.
 

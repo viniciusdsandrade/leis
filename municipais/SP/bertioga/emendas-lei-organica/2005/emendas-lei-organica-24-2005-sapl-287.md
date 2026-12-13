@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROC. CMB 857/05 \r\nJU
 fonte: "https://sapl.bertioga.sp.leg.br/norma/287"
 fonte_texto: "https://sapl.bertioga.sp.leg.br/media/sapl/public/normajuridica/2005/287/287_texto_integral.pdf"
 sha256_fonte: "a547876b49ea154dd8eb6f76d82d2ad5a87b79e7ffc08d11105284898c91533e"
-sha256_texto: "4296e6a79432d06c3d3aadae47416028da8937eee38e28e56ed34ddc5f902e08"
+sha256_texto: "7fa733e00acb9af30598154b7dae607a2bcd1f1316de8e34e14514f29093fa5b"
 baixado_em: "2026-10-16"
 ---
 
@@ -31,7 +31,7 @@ VI - fixar domicílio fora do Município.
 
 **Parágrafo único.** Incorrerá na mesma sanção o Vice- Prefeito que infrigir o disposto no inciso VI deste artigo."
 
-**Art. 2º.** Cria um inciso junto ao artigo 71, que será o XII, renumerando- se o atual, que terá a seguinte redação:
+**Art. 2º.** Cria um inciso junto ao artigo 71, que será o XII, renumerando-se o atual, que terá a seguinte redação:
 
 "Art. 71...........
 

@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **§ 1º.** A presente doação visa à efetivação, pelo Município de Santa Luzia D'Oeste, da regularização fundiária do imóvel doado, com a concessão aos seus ocupantes, nos termos das normas que regem os procedimentos de regularização fundiária, dos títulos de domínio ou escrituras translativas de propriedade.
 
-**§ 2º.** Em todas as divulgações relativas à regularização da área doada pelo Estado de Ron-dônia, observado o disposto no artigo 37, § 1º, da Constituição Federal, a partir dos meios de comunicações, em reuniões ou nos eventos de lançamento ou de entrega de títulos, deverá conter expressamente a informação de que a regularização decorre de parceria estabelecida entre o Estado de Rondônia e o Município de Santa Luzia D'Oeste.
+**§ 2º.** Em todas as divulgações relativas à regularização da área doada pelo Estado de Rondônia, observado o disposto no artigo 37, § 1º, da Constituição Federal, a partir dos meios de comunicações, em reuniões ou nos eventos de lançamento ou de entrega de títulos, deverá conter expressamente a informação de que a regularização decorre de parceria estabelecida entre o Estado de Rondônia e o Município de Santa Luzia D'Oeste.
 
 **Art. 3º.** O imóvel referido no artigo 1°, desta Lei, deverá ter os procedimentos de regularização quanto à ocupação da área, documentação, escrituração e averbações junto aos órgãos competentes, promovidos com o acompanhamento direto do Município de Santa Luzia D'Oeste, responsável pelos atos que serão praticados.
 

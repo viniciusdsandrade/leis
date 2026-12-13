@@ -25,15 +25,15 @@ Altera o valor dos proventos dos Serventuários da Justiça e da outras providê
 
 O Governador do Estado da Paraíba, Faço saber que, de acordo com o art. 31, § 39 da Cons tituição do Estado, sanciono e promulgo a seguinte Lei:
 
-**Art. 10** - Os proventos dos Serventuarios da Justiça que se encontram na inatividade e dos que para ela forem transferidos, pas- sam a obedecer aos valores constantes do Anexo a esta Lei, observadas as nor mas gerais sobre aposentadoria, contidas no Estatuto dos Funcionários Públi- cos Civis do Estado (Lei Complementar nº 8, de 29 de julho de 1976).
+**Art. 10** - Os proventos dos Serventuarios da Justiça que se encontram na inatividade e dos que para ela forem transferidos, passam a obedecer aos valores constantes do Anexo a esta Lei, observadas as nor mas gerais sobre aposentadoria, contidas no Estatuto dos Funcionários Públicos Civis do Estado (Lei Complementar nº 8, de 29 de julho de 1976).
 
-**Art. 20** - Os Serventuários terão seus proventos rea- justados sempre que houver aumento geral do funcionalismo, e nos mesmos per- centuais atribuídos aos servidores inativos.
+**Art. 20** - Os Serventuários terão seus proventos reajustados sempre que houver aumento geral do funcionalismo, e nos mesmos percentuais atribuídos aos servidores inativos.
 
 **Art. 39** - Esta Lei entra em vigor na data de sua pu-
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 29 de maio de 1978; 909 da Proclamação da República. \* - 2 Blana &
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de maio de 1978; 909 da Proclamação da República. \* - 2 Blana &
 
-ANEXO A QUE SE REFERE A LEI NO 3.983 DE 29 DE maio DE 1978 COMARCA DE COMARCA DE COMARCA DE CARGOS | 3a. ENTRÂNCIA! 2a. ENTRÂNCIA!1a. ENTRÂNCIA Tabelião, Oficial de Registro Imóveis, de Títulos e Do- cumentos, de Protestos
+ANEXO A QUE SE REFERE A LEI NO 3.983 DE 29 DE maio DE 1978 COMARCA DE COMARCA DE COMARCA DE CARGOS | 3a. ENTRÂNCIA! 2a. ENTRÂNCIA!1a. ENTRÂNCIA Tabelião, Oficial de Registro Imóveis, de Títulos e Documentos, de Protestos
 
 Letras e Escrivão dos de- Cr$ 3.000,00 Cr$ 4.000,00| Cr$ 3.500,00, mais ofícios. Oficial do Registro Civil de Casamento e Escrivão das Pessoas Naturais e de Óbi - Cr$ 2.500,00 Cr$ 3.500,00|Cr$ 3.000,00; tos Contadores, Partidores, Dis - tribuidores, Depositário Pú Cr$ 1.500,00 Cr$ 2.500,00| Cr$ 2.000,00 blico e Avaliador Judicial. Escrevente Juramentado e Por- Cr$ 1.500,00 Cr$ 2.500,00, Cr$ 2.000,00 teiro dos Auditórios Cr$ 1.000,00 ¡Cr$ 1.500,00 Cr$ 2.000,00 Oficial de Justiça Comissãrio de Vigilância .... ¡Cr$ 1.500,00}Cr$ 1.000,00; Cr$ 700,00 IB/zm1
 
@@ -49,7 +49,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 de julho de 1976).
 
-**Art. 29** - Os Serventuários terão seus proventos rea- justados sempre que houver aumento geral do funcionalismo, e nos mes- mos percentuais atribuidos aos servidores inativos.
+**Art. 29** - Os Serventuários terão seus proventos reajustados sempre que houver aumento geral do funcionalismo, e nos mesmos percentuais atribuidos aos servidores inativos.
 
 **Art. 39** - O Cargo de Escrivão de Menores da Comarca de João Pessoa, remunerado pelo Poder Público, a que se refere o arti go 48. da Lei n° 3.655, de 10 de fevereiro de 1971, respeitados os di reitos do atual ocupante, fica classificado no Símbolo QSJ-79.
 

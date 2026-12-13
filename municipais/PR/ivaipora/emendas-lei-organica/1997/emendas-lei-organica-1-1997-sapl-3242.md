@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.ivaipora.pr.leg.br/norma/3242"
 fonte_texto: "https://sapl.ivaipora.pr.leg.br/media/sapl/public/normajuridica/1997/3242/emenda_a_lei_organica_municipal_no_01-1997-supressiva.pdf"
 sha256_fonte: "a50a21d5633cc07bc40023011c1514659df32e3ca63b4df31dc737f8d91d6be8"
-sha256_texto: "2b2eddcd913bc104ae25fe1aedc3f726194eb3d4e06476c1f3f3ed2e34d50dcb"
+sha256_texto: "b78a95999d382c5def6a3d7b4231f6d1a14350243f592b9908650291a77070f3"
 baixado_em: "2026-10-15"
 ---
 
@@ -37,5 +37,5 @@ INO DA SILVA ARCEI103
 
 ARCIA
 
-TEXTO ORIGINAI:-Art.14-A Câmara MUnicipal de Ivaipora,nesta sátima legislatural conta com onze Vereadores,representantes do povo,elei- tos pelo voto direto e secreto,para um mandato de quatro anos em / eleiçaes simultáneas realizadas em todo paS.
+TEXTO ORIGINAI:-Art.14-A Câmara MUnicipal de Ivaipora,nesta sátima legislatural conta com onze Vereadores,representantes do povo,eleitos pelo voto direto e secreto,para um mandato de quatro anos em / eleiçaes simultáneas realizadas em todo paS.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144545
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144545/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144545"
-sha256_texto: "7927dab0d5c5c23224bf4ee729ec13385f31f2c0bf6ef644ff84907fd108e933"
+sha256_texto: "49bb73335bc8f7fa8ed5d1836aeb88faab6644378050ee772c8ba36e2d060f84"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 78, de 4 de junho de 2025
@@ -34,7 +34,7 @@ INTERESSADO
 
 CNPJ/CPF
 
-Assunto: Imposto sobre a Renda de Pessoa Física - IRPF IMÓVEL RURAL. BENFEITORIAS EXISTENTES. ITBI. Na hipótese de aquisição de imóvel rural, não é possível, por ausência de disposição legal, atribuir uma parcela do imposto sobre a transmissão “inter- vivos”, a qualquer título, por ato oneroso, de bens imóveis (ITBI) à terra nua
+Assunto: Imposto sobre a Renda de Pessoa Física - IRPF IMÓVEL RURAL. BENFEITORIAS EXISTENTES. ITBI. Na hipótese de aquisição de imóvel rural, não é possível, por ausência de disposição legal, atribuir uma parcela do imposto sobre a transmissão “inter-vivos”, a qualquer título, por ato oneroso, de bens imóveis (ITBI) à terra nua
 
 e uma parcela às benfeitorias destinadas à atividade rural existentes na propriedade rural, de forma a considerar essa segunda parcela como despesa da atividade rural. Dispositivos Legais: Constituição Federal de 1988, art. 150, § 6º; Lei nº 5.172, de 25 de outubro de 1966 – Código Tributário Nacional (CTN), art. 97, inciso IV; Lei nº 8.023, de 12 de abril de 1990, art. 6º; Regulamento do Imposto sobre a Renda e Proventos de Qualquer Natureza (RIR/2018), aprovado pelo Decreto nº 9.580, de 22 de novembro de 2018, arts. 55, § 2º, inciso I, e 137, inciso III; Instrução Normativa SRF nº 83, de 11 de outubro de 2001, art. 8º, inciso I; Instrução Normativa SRF nº 84, de 11 de outubro de 2001, arts. 9º, 10 e 17, inciso I, alínea “e”.
 

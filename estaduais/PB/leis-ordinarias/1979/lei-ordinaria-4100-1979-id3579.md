@@ -27,11 +27,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 39** - Os níveis de vencimentos dos cargos declarados "ex - tintos quando vagar" (Lei 3.802/75, Art. 17, letra 'B"', n° 5, 6, 9 e 10) do Quadro Suplementar, são os fixados no ANEXO VII.
 
-**Art. 49** - Os proventos do pessoal inativo da Secretaria do Po- der Legislativo, excetuados os especificados no Artigo 39, da Lei n° 3.935/77, fi- cam reajustados em 40% (quarenta por cento).
+**Art. 49** - Os proventos do pessoal inativo da Secretaria do Poder Legislativo, excetuados os especificados no Artigo 39, da Lei n° 3.935/77, ficam reajustados em 40% (quarenta por cento).
 
 **Art. 59** - Ficam reajustados para CR$ 2,600,00 (dois mil e seis centos cruzeiros), os Salários dos Servidores da Secretaria do Poder Legislativo, regidos pela Consolidação das Leis do Trabalho que percebam até CR$ 1.645,00 (Hum mil seiscentos e quarenta e cinco cruzeiros), atribuindo-se aos que aufiram acima deste valor um reajuste de 40% (quarenta por cento).
 
-**Art. 69** - Os vencimentos dos cargos do Grupo Atividades de Ní- vel Superior, Codigo PL-ANS-100, ficam reajustados de acordo com o ANEXO II.
+**Art. 69** - Os vencimentos dos cargos do Grupo Atividades de Nível Superior, Codigo PL-ANS-100, ficam reajustados de acordo com o ANEXO II.
 
 2. ESTADO DA PARAIBA
 
@@ -43,11 +43,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 ANEXO IX.
 
-**Art. 10** - É fixado em CR$ 100,00 (cem cruzeiros), por depen- dente, o valor do Salãrio-Família, observada a respeito a legislação do Estado.
+**Art. 10** - É fixado em CR$ 100,00 (cem cruzeiros), por dependente, o valor do Salãrio-Família, observada a respeito a legislação do Estado.
 
-**Art. 11** - Aos Servidores do Grupo Serviços Auxiliares será concedida uma gratificação de 50% (cinquenta por cento) sobre os seus vencimen- tos, por Ato da Mesa. Parágrafo Unico - A vantagem deste artigo serã estendida aos funcionârios que estejam à disposição da Assembléia Legislativa, no exerci- cio de funções análogas às do Grupo Serviços Auxiliares.
+**Art. 11** - Aos Servidores do Grupo Serviços Auxiliares será concedida uma gratificação de 50% (cinquenta por cento) sobre os seus vencimentos, por Ato da Mesa. Parágrafo Unico - A vantagem deste artigo serã estendida aos funcionârios que estejam à disposição da Assembléia Legislativa, no exercicio de funções análogas às do Grupo Serviços Auxiliares.
 
-**Art. 12** - O vencimento dos atuais titulares dos cargos cons- tantes dos GRUPOS-DIREÇÃO E ASSESSORAMENTO SUPERIOR (DAS) e ATIVIDADES DE APOIO ADMINISTRATIVO (GAA), de provimento em comissão, quando vagsrem, corresponderá, por forças das garantias que lhes são asseguradas no Artigo 19 § 39, da Lei nº 3.653/71, ao total retribuição mensal fixada respectivamente nos ANEXOS I e II. Art, 13 - São respeitados todos os direitos e vantagens asse gurados aos servidores do Poder Legislativo por Leis e Resoluções anteriores,
+**Art. 12** - O vencimento dos atuais titulares dos cargos constantes dos GRUPOS-DIREÇÃO E ASSESSORAMENTO SUPERIOR (DAS) e ATIVIDADES DE APOIO ADMINISTRATIVO (GAA), de provimento em comissão, quando vagsrem, corresponderá, por forças das garantias que lhes são asseguradas no Artigo 19 § 39, da Lei nº 3.653/71, ao total retribuição mensal fixada respectivamente nos ANEXOS I e II. Art, 13 - São respeitados todos os direitos e vantagens asse gurados aos servidores do Poder Legislativo por Leis e Resoluções anteriores,
 
 Art. 14- A Mesa da Assembléia Legislativa poderã constituir Comissão de Enquadramento de Cargos, tendo em vista vagas existentes no Quadro de Pessoal da Secretaria deste Poder, dentro de 180 dias, a partir da vigência desta lei, respeitados os direitos de candidatos aprovados em Concurso Público.
 
@@ -91,7 +91,7 @@ AN E X O VI
 
 GRUPO: SERVIÇOS AUXILIARES CODIGO: PL-GSA-100 CATEGORIAS CLASSE CÓDIGO FUNCIONAIS FUNCIONAL
 
-Ag. de Equip. Eletrônica de Impressão 6,050,00 PL-GSA-104 PL-GSA-104-A PL-GSA-105-A PL-GSA-105 6.050,00 Ag. de Merceologia Ag. Taquigráfico 6.050,00 PL-GSA-106 PL-GSA-106-A 5,500,00 PL-GSA-106 PL-GSA-106-B PL-GSA-106-C 4,900,00 4.400,00 PL-GSA-106-D 4,200,00 PL-GSA-112-A PL-GSA 112 Ag. Aux. de Contador Ag. Assist. de Admi- nistração PL-GSA-115 PL-GSA-115-A 4,400,00 3.800,00 PL-GSA-115 PL-GSA-115-B PL-GSA-115-C 3.500,00 PL-GSA-115-D 3.300,00 PL-GSA-116 3.300,00 Ag. de Administração PL-GSA-116-A 3.200,00 PL-GSA-116-B 3.100,00łś PL-GSA-116-C 3.000,00 PL-GSA-116-D PL-GSA-117 3.000,00 PL-GSA-117-A Ag. de Segurança PL-GSA-117-B 2.900,00 Ag. de Transporte 3.000,00 PL-GSA-118-A PL-GSA-118 Legislativo 2.900,00 PL-GSA-118-B PL-GSA-118-C 2.800,00
+Ag. de Equip. Eletrônica de Impressão 6,050,00 PL-GSA-104 PL-GSA-104-A PL-GSA-105-A PL-GSA-105 6.050,00 Ag. de Merceologia Ag. Taquigráfico 6.050,00 PL-GSA-106 PL-GSA-106-A 5,500,00 PL-GSA-106 PL-GSA-106-B PL-GSA-106-C 4,900,00 4.400,00 PL-GSA-106-D 4,200,00 PL-GSA-112-A PL-GSA 112 Ag. Aux. de Contador Ag. Assist. de Administração PL-GSA-115 PL-GSA-115-A 4,400,00 3.800,00 PL-GSA-115 PL-GSA-115-B PL-GSA-115-C 3.500,00 PL-GSA-115-D 3.300,00 PL-GSA-116 3.300,00 Ag. de Administração PL-GSA-116-A 3.200,00 PL-GSA-116-B 3.100,00łś PL-GSA-116-C 3.000,00 PL-GSA-116-D PL-GSA-117 3.000,00 PL-GSA-117-A Ag. de Segurança PL-GSA-117-B 2.900,00 Ag. de Transporte 3.000,00 PL-GSA-118-A PL-GSA-118 Legislativo 2.900,00 PL-GSA-118-B PL-GSA-118-C 2.800,00
 
 AN E X O VI (Cont.) sm CLASSE CATEGORIAS CÓDIGO FUNCIONAL
 

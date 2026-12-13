@@ -250,7 +250,7 @@ CÍRCULOS DE ALUNOS CABOS E SOLDADOS ALUNO CABO PM/BM ALUNO SOLDADO PM/BM
 
 **Art. 19.** As corporações manterão o registro de todos os dados referentes ao seu pessoal ativo e inativo, dentro das respectivas escalas
 
-numéricas, segundo as instruções baixadas pelo respectivo comandante- geral da corporação.
+numéricas, segundo as instruções baixadas pelo respectivo comandante-geral da corporação.
 
 #### CAPÍTULO V DO CARGO E DA FUNÇÃO MILITAR ESTADUAL
 
@@ -506,7 +506,7 @@ j) o porte de arma, quando oficial em serviço ativo ou em inatividade, salvo aq
 
 condenação por crimes contra a segurança nacional ou por atividade que desaconselhe aquele porte;e
 
-k) o porte de arma, pelas praças, inscrito em sua carteira de identidade militar, após nomeação para o cargo inicial da carreira, em serviço ativo ou em inatividade, exceto aqueles em inatividade por alienação mental ou condenação por crimes contra a segurança nacional ou por atividade que desaconselhe aquele porte, observando-se as restrições impostas pelo comandante- geral da Polícia Militar e do Corpo de Bombeiros Militar;
+k) o porte de arma, pelas praças, inscrito em sua carteira de identidade militar, após nomeação para o cargo inicial da carreira, em serviço ativo ou em inatividade, exceto aqueles em inatividade por alienação mental ou condenação por crimes contra a segurança nacional ou por atividade que desaconselhe aquele porte, observando-se as restrições impostas pelo comandante-geral da Polícia Militar e do Corpo de Bombeiros Militar;
 
 l) a participação, por intermédio de representantes dos círculos hierárquicos, nas discussões para elaboração de legislação pertinente à corporação, exceto em atos discricionários da gestão institucional;
 
@@ -780,7 +780,7 @@ f) Licença à Paternidade -LP.
 
 **Art. 67.** A licença especial é a autorização para afastamento total do serviço relativa a cada qüinqüênio de tempo de efetivo serviço prestado à corporação a qual pertence, concedida ao militar estadual que a requerer, sem que implique em qualquer restrição para a sua carreira.
 
-**§ 1º** A licença especial tem a duração de três meses, a ser gozada de uma só vez, podendo ser parcelada em duas ou três vezes por ano civil, quando solicitada pelo interessado e julgado conveniente pelo comandante- geral da corporação.
+**§ 1º** A licença especial tem a duração de três meses, a ser gozada de uma só vez, podendo ser parcelada em duas ou três vezes por ano civil, quando solicitada pelo interessado e julgado conveniente pelo comandante-geral da corporação.
 
 **§ 2º** O período de licença especial não interrompe a contagem do tempo de efetivo serviço.
 
@@ -794,7 +794,7 @@ ficará à disposição do órgão de pessoal da Polícia Militar/Corpo de Bombe
 
 **§ 6º** Dos períodos de licença especial já adquiridos e não gozados pelo militar estadual que vier a falecer, apenas um período será convertido em pecúnia, atribuindo-se para cada mês o valor correspondente aos seus vencimentos, em favor dos beneficiários pensionistas.
 
-**§ 7º** A concessão da licença especial é regulada pelo comandante- geral, de acordo com o interesse do serviço.
+**§ 7º** A concessão da licença especial é regulada pelo comandante-geral, de acordo com o interesse do serviço.
 
 **Art. 68.** A licença para tratar de interesse particular é a autorização para afastamento total do serviço, por um período máximo de dois anos, consecutivos ou não, concedido ao militar estadual com mais de cinco anos de efetivo serviço, que a requerer com aquela finalidade.
 
@@ -812,7 +812,7 @@ ficará à disposição do órgão de pessoal da Polícia Militar/Corpo de Bombe
 
 **§ 4º** Após inspeção de saúde realizada pela Junta Militar Estadual de Saúde, constatando-se não mais persistir a causa que motivou a concessão da licença para tratamento de saúde de pessoa da família ou mediante requerimento do militar interessado, a autoridade competente mandará revogá-la.
 
-**Art. 70.** A licença para tratamento de saúde própria será concedida pelo comandante- geral, ex officio, ao militar estadual, mediante inspeção de saúde e terá duração de até trinta dias, podendo ser prorrogada até no limite temporal que enseja a transferência ex officio para a reserva remunerada.
+**Art. 70.** A licença para tratamento de saúde própria será concedida pelo comandante-geral, ex officio, ao militar estadual, mediante inspeção de saúde e terá duração de até trinta dias, podendo ser prorrogada até no limite temporal que enseja a transferência ex officio para a reserva remunerada.
 
 **§ 1º** A licença terá início na data em que o militar estadual for julgado incapaz temporariamente para o serviço, pela Junta Militar Estadual de Saúde que conclua pela necessidade da mesma.
 
@@ -892,7 +892,7 @@ b) na inatividade, salvo para comparecer a solenidades militares e, quando autor
 
 c) no estrangeiro, quando em atividades não relacionadas com a missão do militar estadual, salvo quando expressamente determinado ou autorizado.
 
-**§ 2º** Os militares estaduais na inatividade, cuja conduta possa ser considerada como ofensiva à dignidade da classe, poderão ser temporariamente proibidos de usar uniformes por decisão do comandante- geral da corporação.
+**§ 2º** Os militares estaduais na inatividade, cuja conduta possa ser considerada como ofensiva à dignidade da classe, poderão ser temporariamente proibidos de usar uniformes por decisão do comandante-geral da corporação.
 
 **Art. 79.** O militar estadual fardado tem as obrigações correspondentes ao uniforme que usa e aos distintivos, emblemas ou insígnias que ostente.
 

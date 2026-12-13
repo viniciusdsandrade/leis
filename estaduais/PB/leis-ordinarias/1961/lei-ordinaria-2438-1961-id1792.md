@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decrota 
 
 **Parágrafo único** - Para cumprimento do dispôsto neste artigo, fica o Chefe do Executivo autorizado a adotar, através da Secretaria d e Saúde, as necessárias providências, devendo, para tal fim, abrir crédito especial até a importância de quinhentos mil cruzciros (€$ 500.000,00).
 
-**Art. 2º** - Revogadas as disposições em contrário, esta lei en- trará em vigôr na data de sua publicação. Palácio do Governo do Estado da Paraíba, en João Pessoa, 12 de Cutubro de 19611 72º da Proclamação da República. .....
+**Art. 2º** - Revogadas as disposições em contrário, esta lei entrará em vigôr na data de sua publicação. Palácio do Governo do Estado da Paraíba, en João Pessoa, 12 de Cutubro de 19611 72º da Proclamação da República. .....
 
 PEUICADO NO DO STA DATA :∞/\5 ￾ 10

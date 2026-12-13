@@ -55,7 +55,7 @@ VIII - valores a partir de R$ 4.342,00 (quatro mil, trezentos e quarenta e dois 
 
 Lei n° 3.896 de 2016.
 
-**§ 3°.** A atualização monetária prevista neste artigo será calculada da data da concessão do parcelamento até o vencimento da respectiva parcela, desde que não haja deflação nesse período, adotando- se o Índice Nacional de Preços ao Consumidor (INPC) ou outro índice que venha a substituí-lo, incidindo conforme previsto no art. 42 da Lei n° 3.896 de 2016.
+**§ 3°.** A atualização monetária prevista neste artigo será calculada da data da concessão do parcelamento até o vencimento da respectiva parcela, desde que não haja deflação nesse período, adotando-se o Índice Nacional de Preços ao Consumidor (INPC) ou outro índice que venha a substituí-lo, incidindo conforme previsto no art. 42 da Lei n° 3.896 de 2016.
 
 **Art. 3°.** O parcelamento das custas processuais dos processos criminais poderá ocorrer no juízo da condenação, caso em que a fiscalização do pagamento ficará a cargo do juízo da execução.
 

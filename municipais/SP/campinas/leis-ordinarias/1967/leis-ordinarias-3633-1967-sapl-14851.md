@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 23165 - PLO 15
 fonte: "https://sapl.campinas.sp.leg.br/norma/14851"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1967/14851/14851_texto_integral.pdf"
 sha256_fonte: "08272521f494f893e29e11667280691ec0f9d3759908d885c2d6a8ada81406c7"
-sha256_texto: "6ab751cd777a2e225087a5f684bc6c43e5e2bae192beeae6e666300d934b89c1"
+sha256_texto: "a0019fb0cffaea3f24570a19089e404e69aa427b2c8ad2b9d49b9f07cf997189"
 baixado_em: "2026-10-30"
 ---
 
@@ -33,7 +33,7 @@ TERRENO PERTENCENTE À D. CONCEIÇÃO FRANCO DE ANDRADE. “Um lote de terreno, 
 
 **Artigo 4º** - Fica o Executivo autorizado a receber em doação pura e simples, de dona Conceição Franco Andrade ou Sucessores, a faixa de terreno abaixo descrita e caracterizada, destinada à abertura de ruas, a saber: “Uma faixa de terreno, situada no Distrito de Sousas, com 2.189,00m² de área, medindo 140,00m do comprimento à largura média de 15,00m., divisando com a Rua 15 de novembro, com o antigo leito da C.C.T.L.F. e com o remanescente da propriedade”.
 
-**Artigo 5º** - As despesas decorrentes da presente lei, inclusive as relativas aos emolumentos de lavratura e registro de escritura de permuta e doação da faixa descrita no artigo anterior, bem como o imposto de tratamento imobiliária “inter- vivos”, serão de exclusiva responsabilidade da Municipalidade e correrão por conta de verbas próprias do orçamento vigente.
+**Artigo 5º** - As despesas decorrentes da presente lei, inclusive as relativas aos emolumentos de lavratura e registro de escritura de permuta e doação da faixa descrita no artigo anterior, bem como o imposto de tratamento imobiliária “inter-vivos”, serão de exclusiva responsabilidade da Municipalidade e correrão por conta de verbas próprias do orçamento vigente.
 
 **Artigo 6º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

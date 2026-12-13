@@ -93,7 +93,7 @@ h) propor às autoridades superiores soluções para assuntos de sua área de co
 
 i) examinar e encaminhar relatórios de exposição dos andamentos dos trabalhos e apresentação de sugestões, se for o caso, para informar à administração superior sobre os assuntos que dizem respeito às unidades sob sua responsabilidade;
 
-j) desempenhar funções delegadas por ordem superior, como articular- se com órgãos da administração pública ou com entidades sobre problemas de interesse comum;
+j) desempenhar funções delegadas por ordem superior, como articular-se com órgãos da administração pública ou com entidades sobre problemas de interesse comum;
 
 k) realizar outras atividades
 
@@ -219,7 +219,7 @@ g) realizar outras atividades
 
 a) assessorar o gestor nas ações que visam à regularidade procedimental dos feitos pertinentes ao setor;
 
-b) realizar a pesquisa e a seleção de textos jurídicos e comunicações de interesse, consultando livros, diários oficiais e outras fontes, para inteirar- se do processo e apurar informações pertinentes ao caso que está sendo considerado, para melhor subsidiar o gestor nas suas decisões;
+b) realizar a pesquisa e a seleção de textos jurídicos e comunicações de interesse, consultando livros, diários oficiais e outras fontes, para inteirar-se do processo e apurar informações pertinentes ao caso que está sendo considerado, para melhor subsidiar o gestor nas suas decisões;
 
 c) redigir ou elaborar documentos jurídicos, pronunciamentos, minutas e informações que comporão o processo, de natureza administrativa, fiscal, cível, comercial, trabalhista, penal ou outras, aplicando legislação, forma e terminologia adequadas ao assunto ASSESSOR JUDICIÁRIO CC/03 em questão, garantindo autenticidade dos mesmos;
 
@@ -275,7 +275,7 @@ de comunicação formal;
 
 b) Assessorar o gestor nas rotinas desenvolvidas no setor, observando o desenvolvimento, efetuando ponderações e atuando como facilitador na implantação de ASSISTENTE medidas de simplificação e CC/04 ADMINISTRATIVO melhoria;
 
-c) Desenvolver estudos prospectivos de interesse do setor, comunicando- se com as fontes de informações e efetuando as anotações necessárias, para possibilitar a preparação de estudos e emissão de relatórios por parte da chefia;
+c) Desenvolver estudos prospectivos de interesse do setor, comunicando-se com as fontes de informações e efetuando as anotações necessárias, para possibilitar a preparação de estudos e emissão de relatórios por parte da chefia;
 
 d) Assistir o superior imediato com a preparação de subsídios para o processo decisório que requerem estudos prévios.
 
@@ -375,7 +375,7 @@ g) atender advogados e partes interessadas no processo, prestando informações 
 
 h) controlar todas as fases dos processos judiciais, mantendo atualizadas as informações pertinentes ao mesmo;
 
-i) monitorar os processos através de lançamentos e baixa deles aos advogados, partes, peritos, dando- lhe vistas dos autos em livro próprio;
+i) monitorar os processos através de lançamentos e baixa deles aos advogados, partes, peritos, dando-lhe vistas dos autos em livro próprio;
 
 j) controlar despachos e sentenças, conferindo e remetendo para publicação no Diário da Justiça, a fim de intimação das partes, através de seus advogados.
 
@@ -771,7 +771,7 @@ f) atender advogados e partes interessadas no processo, prestando informações 
 
 g) controlar todas as fases dos processos judiciais, mantendo atualizadas as informações pertinentes ao mesmo;
 
-h) monitorar os processos através de lançamentos e baixa deles aos advogados, partes, peritos, dando- lhe vistas dos autos em livro próprio;
+h) monitorar os processos através de lançamentos e baixa deles aos advogados, partes, peritos, dando-lhe vistas dos autos em livro próprio;
 
 i) controlar despachos e sentenças, conferindo e remetendo para publicação no Diário da Justiça, a fim de intimação das partes, através de seus advogados.
 

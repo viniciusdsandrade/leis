@@ -19,7 +19,7 @@ CARTA-CIRCULAR N. 002539
 
 Esclarece acerca do alcance do disposto no art. 1. da Circular n. 2.563, de 27.04.95.
 
-Esclarecemos que a concessao de aval, fianca ou outras garantias pelos bancos multiplos, bancos comerciais, bancos de desen- volvimento, bancos de investimento e caixas economicas em operacoes de cessao de dividas/obrigacoes entre pessoas fisicas ou juridicas nao financeiras, no Pais, tambem deve ser registrada no subtitulo contabil de que trata o art. 1. da Circular n. 2.563, de 27.04.95, estando sujeita ao recolhimento compulsorio/encaixe obrigatorio na forma disciplinada na mesma Circular.
+Esclarecemos que a concessao de aval, fianca ou outras garantias pelos bancos multiplos, bancos comerciais, bancos de desenvolvimento, bancos de investimento e caixas economicas em operacoes de cessao de dividas/obrigacoes entre pessoas fisicas ou juridicas nao financeiras, no Pais, tambem deve ser registrada no subtitulo contabil de que trata o art. 1. da Circular n. 2.563, de 27.04.95, estando sujeita ao recolhimento compulsorio/encaixe obrigatorio na forma disciplinada na mesma Circular.
 
 Brasilia, 02 de maio de 1995
 

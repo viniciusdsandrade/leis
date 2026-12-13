@@ -63,7 +63,7 @@ X - (VETADO).
 
 [...]
 
-**Art. 62.** O desenvolvimento do Policial Civil na carreira dar- se-á por promoção, que consiste na mudança vertical da classe em que esteja posicionado para a classe imediatamente superior, com observância dos seguintes requisitos: (NR)
+**Art. 62.** O desenvolvimento do Policial Civil na carreira dar-se-á por promoção, que consiste na mudança vertical da classe em que esteja posicionado para a classe imediatamente superior, com observância dos seguintes requisitos: (NR)
 
 I - interstício de efetivo exercício policial de 5 (cinco) anos; (AC)
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.engenheiropaulodefrontin.rj.leg.br/norma/5"
 fonte_texto: "https://sapl.engenheiropaulodefrontin.rj.leg.br/media/sapl/public/normajuridica/1990/5/lei_organica.pdf"
 sha256_fonte: "52a14a9ce34d11f082fc313eb533fb47598d471a46a8c5b9ba73bfa6c0e7e2a6"
-sha256_texto: "e3d695776269eaa038466999fbedfa95b2ae1c617209dc81f33fc637cd74d113"
+sha256_texto: "8b090a62142ccc88a15f052b110d743d0fcd91cd3a9a0f13edbc943504326971"
 baixado_em: "2026-10-16"
 ---
 
@@ -93,7 +93,7 @@ XXIII-conceder licença para:
 
 a) Localização, instalação e funcionamento de estabelecimentos industriais, comerciais e de serviços;
 
-b) Afixação de cartazes, letreiros, anúncios, faixas, emblemas e utilização de alto- falantes para fins de publicidade e propaganda;
+b) Afixação de cartazes, letreiros, anúncios, faixas, emblemas e utilização de alto-falantes para fins de publicidade e propaganda;
 
 c) Exercício do comércio eventual e ou ambulante;
 
@@ -299,7 +299,7 @@ Art. 22- A não fixação da remuneração do Prefeito Municipal, do Vice-prefei
 
 Parágrafo Único- -No caso da não fixação prevalecerá a remuneração do mês de dezembro do último ano da legislatura, sendo este valor atualizado monetariamente pelo índice oficial.
 
-Art. 23- A lei fixará critérios de indenização de despesas de viagem do Prefeito, do vice- prefeito e dos vereadores.
+Art. 23- A lei fixará critérios de indenização de despesas de viagem do Prefeito, do vice-prefeito e dos vereadores.
 
 Parágrafo Único-A indenização de que trata este artigo não será considerada como remuneração.
 
@@ -659,7 +659,7 @@ II-nos projetos sobre organização dos serviços administrativos da Câmara Mun
 
 Art.55- O Prefeito poderá solicitar urgência para apreciação de projetos de sua iniciativa considerados relevantes os quais deverão ser apreciados no prazo de 30 (trinta) dias.
 
-**§ 1º** - Decorrido, sem deliberação, o prazo fixado no caput deste artigo, o projeto será obrigatoriamente incluído na ordem do dia, para que se ultime sua votação, sobrestando- se a deliberação sobre qualquer outra matéria, exceto medida provisória, veto e leis orçamentárias.
+**§ 1º** - Decorrido, sem deliberação, o prazo fixado no caput deste artigo, o projeto será obrigatoriamente incluído na ordem do dia, para que se ultime sua votação, sobrestando-se a deliberação sobre qualquer outra matéria, exceto medida provisória, veto e leis orçamentárias.
 
 **§ 2º** - O prazo referido neste artigo não ocorre no período de recesso da Câmara nem se aplica aos projetos de codificação.
 
@@ -865,7 +865,7 @@ Da consulta popular
 
 Art.76- O Prefeito Municipal poderá realizar consultas para decidir sobre assuntos do interesse específico do Município, de bairro ou de distrito, cujas medidas deverão ser tomadas diretamente pela administração municipal.
 
-Parágrafo Único-Na revisão dos nomes dados aos prédios e logradouros públicos atender- se-á ao critério de audiência prévia, nas comunidades envolvidas e interessadas.
+Parágrafo Único-Na revisão dos nomes dados aos prédios e logradouros públicos atender-se-á ao critério de audiência prévia, nas comunidades envolvidas e interessadas.
 
 Art. 77- A consulta popular poderá ser realizada sempre que a maioria absoluta dos membros da Câmara ou pelo menos 5% (cinco por cento) do eleitorado inscrito no Município, no bairro ou distrito, com a identificação do título eleitoral, apresentarem proposição nesse sentido.
 
@@ -1917,7 +1917,7 @@ II-estimular e assistir, tecnicamente, projetos comunitários e associativos de 
 
 III-urbanizar, regularizar e titular as áreas ocupadas por população de baixa renda, passíveis de urbanização.
 
-§ 2º-Na promoção de seus programas de habitação popular, o Município deverá articular- se com órgãos estaduais, regionais e federais competentes e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas e compatíveis com a capacidade econômica da população.
+§ 2º-Na promoção de seus programas de habitação popular, o Município deverá articular-se com órgãos estaduais, regionais e federais competentes e, quando couber, estimular a iniciativa privada a contribuir para aumentar a oferta de moradias adequadas e compatíveis com a capacidade econômica da população.
 
 Art. 217- O Município, em consonância com sua política urbana e segundo o disposto em seu plano diretor, deverá promover programas de saneamento básico destinados a melhorar as condições sanitárias e ambientais das áreas urbanas e os níveis de saúde da população.
 
@@ -1957,7 +1957,7 @@ Da Política do Meio Ambiente
 
 Art. 222- O Município deverá atuar no sentindo de assegurar todos os cidadãos o direito ao meio ambiente ecologicamente saudável e equilibrado, bem de uso comum do povo e essencial a qualidade de vida.
 
-Parágrafo Único-Para assegurar efetivamente a esse direito, o Município deverá articular- se com os órgãos estaduais, regionais e federais competentes e ainda, quando for a caso, com outros municípios, objetivando a solução de problemas comuns relativos á proteção ambiental.
+Parágrafo Único-Para assegurar efetivamente a esse direito, o Município deverá articular-se com os órgãos estaduais, regionais e federais competentes e ainda, quando for a caso, com outros municípios, objetivando a solução de problemas comuns relativos á proteção ambiental.
 
 Art. 223- O Município deverá atuar mediante planejamento, controle e fiscalização das atividades, públicas ou privadas, causadoras efetivas ou potenciais de alterações significativas no meio ambiente.
 

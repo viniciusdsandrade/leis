@@ -52,9 +52,9 @@ Libéria................................................. 8 (NR)
 
 ANEXO NÚMERO
 
-Ajuste Brasil/Hungria - Modelo de carta apresentan- do o resumo e a apuração dos valores líquidos a a pagar e/ou a receber................................. 1
+Ajuste Brasil/Hungria - Modelo de carta apresentando o resumo e a apuração dos valores líquidos a a pagar e/ou a receber................................. 1
 
-Ajuste Brasil / Hungria - Modelo de declaração de reembolso devido ao Banco Central do Brasil relati- vo a operações de venda de câmbio ................. 2
+Ajuste Brasil / Hungria - Modelo de declaração de reembolso devido ao Banco Central do Brasil relativo a operações de venda de câmbio ................. 2
 
 Ajuste Brasil / Hungria - Modelo de solicitação de reembolso............................................ 3
 

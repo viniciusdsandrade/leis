@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153750
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153750/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153750"
-sha256_texto: "978a6c964bfbb9a311cda55cfad3ee973ae495423dca77b1365ddd2beb00198b"
+sha256_texto: "77fa197d6fc928b5ad0f24d7d67e51a55558386cc783451110cd012d5c453240"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -84,7 +84,7 @@ A) Os brinquedos de rodas. A propulsão destes brinquedos é obtida, na maior pa
 
 Esta posição compreende, de uma parte, um conjunto de veículos motorizados, de duas rodas que se destinem essencialmente ao transporte de pessoas. Além das motocicletas do tipo comum, a presente posição compreende as motonetas (scooters), caracterizadas por possuírem rodas de pequenas dimensões e uma plataforma horizontal que liga a parte dianteira à traseira do veículo, os ciclomotores (motocicletas de fraca potência, denominados às vezes de velomotores) e os ciclos equipados com um motor auxiliar. A presente posição compreende também os aparelhos de transporte de duas rodas de propulsão elétrica concebidos para o transporte de uma só pessoa sobre vias de circulação de baixa velocidade, tais como calçadas, caminhos e ciclovias. A tecnologia utilizada permite ao condutor manter-se de pé enquanto um sistema composto de sensores giroscópicos e de um conjunto de microprocessadores embutidos mantém o equilíbrio tanto do aparelho como do condutor sobre as duas rodas independentes, situadas lado a lado. [...] (Negritou-se)
 
-9. Neste ponto da análise classificatória, é pertinente esclarecer que a Organização Mundial das Aduanas (OMA) é a entidade responsável pela criação, manutenção, atualização, interpretação e governança internacional do Sistema Harmonizado (SH), base da NCM utilizada na TEC e na Tipi. No exercício da competência de interpretação do SH, a OMA publica periodicamente uma coletânea oficial contendo todos os pareceres aprovados pelo Comitê do Sistema Harmonizado (CSH). A Instrução Normativa RFB nº 2.171, de 2 de janeiro de 2024 (DOU de 10/01/2024) aprovou o texto dos pareceres de classificação do Comitê do Sistema Harmonizado da OMA, incorporando- os à legislação brasileira. Desse modo, os entendimentos decorrentes desses pareceres são de cumprimento obrigatório por parte da Secretaria da Receita Federal do Brasil (RFB) e dos demais intervenientes no comércio exterior.
+9. Neste ponto da análise classificatória, é pertinente esclarecer que a Organização Mundial das Aduanas (OMA) é a entidade responsável pela criação, manutenção, atualização, interpretação e governança internacional do Sistema Harmonizado (SH), base da NCM utilizada na TEC e na Tipi. No exercício da competência de interpretação do SH, a OMA publica periodicamente uma coletânea oficial contendo todos os pareceres aprovados pelo Comitê do Sistema Harmonizado (CSH). A Instrução Normativa RFB nº 2.171, de 2 de janeiro de 2024 (DOU de 10/01/2024) aprovou o texto dos pareceres de classificação do Comitê do Sistema Harmonizado da OMA, incorporando-os à legislação brasileira. Desse modo, os entendimentos decorrentes desses pareceres são de cumprimento obrigatório por parte da Secretaria da Receita Federal do Brasil (RFB) e dos demais intervenientes no comércio exterior.
 
 10. A OMA emitiu dois pareceres de classificação referentes a mercadorias similares ao produto em estudo:
 

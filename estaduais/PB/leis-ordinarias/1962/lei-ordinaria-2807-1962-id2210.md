@@ -21,9 +21,9 @@ LEI N.° 2,807 , de 14 de fevereiro Autoriza o Govêrno do Estado a construir um
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1ª - Fica autorizado o Chefe do Poder Execu- tivo a construir e instalar um Pôsto Estadual de Saúde, na cida de de Serra da Raiz.
+Art. 1ª - Fica autorizado o Chefe do Poder Executivo a construir e instalar um Pôsto Estadual de Saúde, na cida de de Serra da Raiz.
 
-**Art. 28** - E autorizado, ainda, o Govêro do Esta- do a abrir pela Secretaria das Finanças, o crédito especial de C$ 300.000,00 (trezentos mil cruzeiros), destinado a atender às despesas decorrentes da presente Lei.
+**Art. 28** - E autorizado, ainda, o Govêro do Estado a abrir pela Secretaria das Finanças, o crédito especial de C$ 300.000,00 (trezentos mil cruzeiros), destinado a atender às despesas decorrentes da presente Lei.
 
 Art. 3e - Esta Lei entrará em vigor na data de sua publicação, revogadas a as disposições em contrário. Palácio do Govêrno do Estado da Páraíba, em João Pessoa, 14 de Fevereiro de 1962; 73ª da Proclamação da República
 

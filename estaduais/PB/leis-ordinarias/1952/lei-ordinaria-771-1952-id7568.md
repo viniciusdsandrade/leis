@@ -21,9 +21,9 @@ LEI Nº 770 de 22 de agôsto de 1952 fixa gratificações.
 
 Faço saber que o Poder Legislativo decreta e eu
 
-**Art. 18** - $ fixada en G$ 5,00 (cinco cruzeiros) diários a gratificação devida aos radiotelegrafistas da Polícia Mi- litar do Estado, a partir de 18 de Janeiro do corrente ano.
+**Art. 18** - $ fixada en G$ 5,00 (cinco cruzeiros) diários a gratificação devida aos radiotelegrafistas da Polícia Militar do Estado, a partir de 18 de Janeiro do corrente ano.
 
-**Art. 2°** - As despesas con a execução da presen- te Lei correrao por conta da Verba 1 - Pessoal - 8211 - 18, letra D - do Orçamento vigente - Gratificações aos radiotelegrafistas da Policia Wilitar.
+**Art. 2°** - As despesas con a execução da presente Lei correrao por conta da Verba 1 - Pessoal - 8211 - 18, letra D - do Orçamento vigente - Gratificações aos radiotelegrafistas da Policia Wilitar.
 
 **Art. 32** - Revogan-se as disposições en contrá - rio.
 
@@ -35,7 +35,7 @@ LEI Nº 771, de 22 de agôsto de 1952 Abre o crédito especial de a$ 40.000,00, 
 
 Faço saber que o Poder Legialativo decreta • su
 
-Art. Unico - Fica o Brecutivo autorizado a con- ceder o auxílio de 0$ 40.000,00 (quarenta mil cruzeiros), destinado ao custeio das despesas com a realização do 12 Congresso de Profes- sores Secundários do Nordeste, a ter lugar na cidade de Campina Gran de, em Janeiro de 1953.
+Art. Unico - Fica o Brecutivo autorizado a conceder o auxílio de 0$ 40.000,00 (quarenta mil cruzeiros), destinado ao custeio das despesas com a realização do 12 Congresso de Professores Secundários do Nordeste, a ter lugar na cidade de Campina Gran de, em Janeiro de 1953.
 
 ao Pessoa, 22 de agôsto de 1952; 64ª da Proclamação da República. JOSE AMERICO José Medeiros João Jurema (Publicada no "Diário Oficial" de 26.8.52). ~........
 

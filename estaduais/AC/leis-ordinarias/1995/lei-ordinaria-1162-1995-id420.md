@@ -564,7 +564,7 @@ Em R$ 1.000,00
 | Projeto | Valor do Investimento | 1996 | 1997/1999 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Governo Federal | Governo Estadual | Outras Fontes | Total | Governo Federal | Governo Estadual | Outras Fontes | Total |  |  |
-| 1. Projeto integrado para implantação de Pólos de Desenvol- vimento 2. Inserção de mão-de-obra no mercado de trabalho e redistribuição de renda | 9.340 11.050 | - - | - - | - - | - - | 5.138 7.735 | 4.202 3.315 | - - | 9.340 11.050 |
+| 1. Projeto integrado para implantação de Pólos de Desenvolvimento 2. Inserção de mão-de-obra no mercado de trabalho e redistribuição de renda | 9.340 11.050 | - - | - - | - - | - - | 5.138 7.735 | 4.202 3.315 | - - | 9.340 11.050 |
 | TOTAL | 20.390 | 0 | 0 | 0 | 0 | 12.873 | 7.517 | 0 | 20.390 |
 
 **MATRIZ CONSOLIDADA DE ALOCAÇÃO DE RECURSOS**
@@ -592,7 +592,7 @@ Em R$ 1.000,00
 | Projeto | Valor do Investimento | 1996 | 1997/1999 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Governo Federal | Governo Estadual | Outras Fontes | Total | Governo Federal | Governo Estadual | Outras Fontes | Total |  |  |
-| 7. Construção de Sistema Simplificado de Tratamento de Dejetos Hospitalares 8. Reforma e reequipamento das dependências da Vigilância Sanitária. 9. Reforma e ampliação das Unidades de Saúde do Estado. 10. Ampliação e reequipamento da FUNDHACRE. 11. Expansão e Melhoria da Rede Física Escolar 12. Programa de Implantação e aparelhamento de Centros Permanentes de formação profissional dos municípios de Rio Branco e Cruzeiro do Sul. 13. Ampliação, Refor-ma e reequipamento do sistema de segurança pública do Estado. | 75 189 2.352 1.072 78.956 2.200 11.131 | 68 - 1.418 40 - 616 4.374 | 7 - 142 260 23.866 264 500 | - - - - - - - | 75 - 1.560 300 23.866 880 4.874 | - - 720 80 16.164 924 3.100 | - 189 72 250 38.926 396 3.157 | - - - 442 - - - | - 189 792 772 55.090 1.320 6.257 |
+| 7. Construção de Sistema Simplificado de Tratamento de Dejetos Hospitalares 8. Reforma e reequipamento das dependências da Vigilância Sanitária. 9. Reforma e ampliação das Unidades de Saúde do Estado. 10. Ampliação e reequipamento da FUNDHACRE. 11. Expansão e Melhoria da Rede Física Escolar 12. Programa de Implantação e aparelhamento de Centros Permanentes de formação profissional dos municípios de Rio Branco e Cruzeiro do Sul. 13. Ampliação, Reforma e reequipamento do sistema de segurança pública do Estado. | 75 189 2.352 1.072 78.956 2.200 11.131 | 68 - 1.418 40 - 616 4.374 | 7 - 142 260 23.866 264 500 | - - - - - - - | 75 - 1.560 300 23.866 880 4.874 | - - 720 80 16.164 924 3.100 | - 189 72 250 38.926 396 3.157 | - - - 442 - - - | - 189 792 772 55.090 1.320 6.257 |
 | TOTAL | 95.975 | 6.516 | 25.039 | 0 | 31.555 | 20.988 | 42.990 | 442 | 64.420 |
 
 **MATRIZ CONSOLIDADA DE ALOCAÇÃO DE RECURSOS**
@@ -620,5 +620,5 @@ Em R$ 1.000,00
 | Projeto | Valor do Investimento | 1996 | 1997/1999 |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Governo Federal | Governo Estadual | Outras Fontes | Total | Governo Federal | Governo Estadual | Outras Fontes | Total |  |  |
-| 19. Construção de Unidades Habitacionais. 20. Implantação de Lotes urbanizados. 21. Implantação de infra-estrutura social nos Conjuntos Habitacionais. 22. Reestruturação e modernização do sistema de comunicação social do Estado. 23. Construção, ampliação reforma e aquisição de equipamentos para o Projeto de reintegração do menor carente. 24. Construção, amplia-ção e reforma de infra-estrutura social | 68.160 8.149 2.880 2.650 616 120 | 900 - 400 - 407 28 | 226 49 225 - 88 12 | 13.050 900 - - - - | 14.176 949 625 - 495 40 | 30.000 700 200 - 24 56 | 6.284 4.000 2.055 2.650 97 24 | 17.700 2.500 - - - - | 53.984 7.200 2.255 2.650 121 80 |
+| 19. Construção de Unidades Habitacionais. 20. Implantação de Lotes urbanizados. 21. Implantação de infra-estrutura social nos Conjuntos Habitacionais. 22. Reestruturação e modernização do sistema de comunicação social do Estado. 23. Construção, ampliação reforma e aquisição de equipamentos para o Projeto de reintegração do menor carente. 24. Construção, ampliação e reforma de infra-estrutura social | 68.160 8.149 2.880 2.650 616 120 | 900 - 400 - 407 28 | 226 49 225 - 88 12 | 13.050 900 - - - - | 14.176 949 625 - 495 40 | 30.000 700 200 - 24 56 | 6.284 4.000 2.055 2.650 97 24 | 17.700 2.500 - - - - | 53.984 7.200 2.255 2.650 121 80 |
 | TOTAL | 331.863 | 13.987 | 27.932 | 45.114 | 877.033 | 85.451 | 98.215 | 61.165 | 244.830 |

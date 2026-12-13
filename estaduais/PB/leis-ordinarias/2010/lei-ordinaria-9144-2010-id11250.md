@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA:
 
 Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** Fica incluído no Calendário de Eventos Turísticos do Estado da Paraíba a "Paixão de Cristo", realizada anualmente na sexta- feira da paixão, no Município de Pilões .
+**Art. 10** Fica incluído no Calendário de Eventos Turísticos do Estado da Paraíba a "Paixão de Cristo", realizada anualmente na sexta-feira da paixão, no Município de Pilões .
 
 Ar!. 2" Esta Lei entra em vigor na data de sua publicação.
 

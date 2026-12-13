@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/2471/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/2471/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "2471"
-sha256_texto: "d85cb6065003b5da76aa5d109f1b2a21bc331988980950f5b8d137936d250e60"
+sha256_texto: "94b17a388b97773b3fbf9d46c922c9cdfaeb5edb447e9cd0d8ab6b9c1e1a6b1d"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 90, de 27 de maio de 1998
@@ -27,7 +27,7 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso de suas atribuições e considerando o 
 
 2\. Os tanques ora alfandegados ficarão sob a jurisdição da ALF/Porto do Rio de Janeiro/RJ, que poderá baixar as rotinas operacionais que se fizerem necessárias ao controle fiscal.
 
-3\. Cumprirá à autorizada ressarcir ao Fundo Especial de De-senvolvimento e Aperfeiçoamento das Atividades de Fiscalização - FUNDAF, instituído pelo Decreto-lei No 1.437, de 17 de dezembro de 1975, de acordo com o caput do art. 4o do Decreto No 1.912, de 21 de maio de 1996, adotando-se, para esse fim, a sistemática estabelecida na Instrução Normativa SRF No 48, de 23 de agosto de 1996.
+3\. Cumprirá à autorizada ressarcir ao Fundo Especial de Desenvolvimento e Aperfeiçoamento das Atividades de Fiscalização - FUNDAF, instituído pelo Decreto-lei No 1.437, de 17 de dezembro de 1975, de acordo com o caput do art. 4o do Decreto No 1.912, de 21 de maio de 1996, adotando-se, para esse fim, a sistemática estabelecida na Instrução Normativa SRF No 48, de 23 de agosto de 1996.
 
 4\. Aos recintos ora alfandegados atribui-se o código 7.92.22.01-3, consoante determinação da Instrução Normativa SRF No 15, de 22 de fevereiro de 1991.
 

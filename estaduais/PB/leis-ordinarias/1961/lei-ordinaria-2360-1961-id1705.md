@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA
 
 LEI N.º2.360, de 23 de 30teabro de 19 51 Autoriza a elevar pensão.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei: Art. lº - Fica o Chefe do Executivo autorizado a e levar para ( 1.500,00 (hum mil e quinhentos cruzeiros) mensais , a pensão concedida a D' Ana de Albuquerque Mesquita, viúva do ex- Estacionário Fiscal, Joaquin Carneiro de Mesquita.
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Chefe do Executivo autorizado a e levar para ( 1.500,00 (hum mil e quinhentos cruzeiros) mensais , a pensão concedida a D' Ana de Albuquerque Mesquita, viúva do ex- Estacionário Fiscal, Joaquin Carneiro de Mesquita.
 
 **Art. 2º** - Por falecimento da beneficiária, a pensão a cima referida será revertida em favor de sua filha doente mental, Guiomar de Albuquerque Mesquita.
 

@@ -37,12 +37,12 @@ f) Portaria (.)
 
 **Parágrafo único** - O valor dos símbolos das fun ções gratificadas das secções de que trata o artigo anterior, se rá FG-4•
 
-**Art. 2°** - Fica extinta, na Tabela D, do Quadro Permanente - Funções Gratificadas - a função de Chefe do Servi- ço de Administração e criada a função de Chefe da Secção de Mer ceologia, FG-5.
+**Art. 2°** - Fica extinta, na Tabela D, do Quadro Permanente - Funções Gratificadas - a função de Chefe do Serviço de Administração e criada a função de Chefe da Secção de Mer ceologia, FG-5.
 
 Publicado no DIÁRIO OFICIAL desta data.
 
 **Art. 30** - Fica criado, no quadro Permanente do Estado, incluído na Tabela "B" - Cargos Isolados de Provimento Efetivo - o cargo de Diretor de Divisão, padrão Q, com a lota - ção fixada no Departamento de Saúde.
 
-**Art. 4º** - Para atender às despesas decorrentes desta Lei, fica aberto à Secretaria de Educação e Saúde, o cré- dito especial de @ 66.000,00 (sessenta e seis mil cruzeiros).
+**Art. 4º** - Para atender às despesas decorrentes desta Lei, fica aberto à Secretaria de Educação e Saúde, o crédito especial de @ 66.000,00 (sessenta e seis mil cruzeiros).
 
 **Art. 50** - Esta Lei entrará em vigor a partir de 10 de janeiro de 1956, revogadas as disposições em contra - r10. Palácio do Govêrno do Estado da Paraíba, em da João Pessoa, 23 de dezembro de 1955, 670 da Proclamação República

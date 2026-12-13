@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 Avior ep. Maurau de Cavalho D. Of° 198 de26 / 11/2015 Assembleia Legislativa do Estado de Rondônia
 
-EMENDA CONSTITUCIONAL N° 105/2015 Altera e revoga dispositivos da Constitui- ção Estadual.
+EMENDA CONSTITUCIONAL N° 105/2015 Altera e revoga dispositivos da Constituição Estadual.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3º do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto Constitucional:
 

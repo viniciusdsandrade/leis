@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Podar Legislativo decreta 
 
 **Art. 1º** - Fica o Chefe do Executivo Estadual autorizado a con ceder um auxílio de Cr$ 100.000, 00 (cem mil cruzeiros) ao poéta paraibano Zé da Luz, atualmente em precária situação econômica.
 
-**Art. 2º** - Para cumprimento do que determina o artigo anteri- or, fica, igualmente, o Chefe do Executivo autorizado a abrir o crédito especial necessário.
+**Art. 2º** - Para cumprimento do que determina o artigo anterior, fica, igualmente, o Chefe do Executivo autorizado a abrir o crédito especial necessário.
 
 **Art. 3º** - Revogadas as disposições em contrário, esta Lei m trará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de Julho de 1963; 75° da Proclamação da República.

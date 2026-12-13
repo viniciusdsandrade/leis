@@ -17,15 +17,15 @@ GOVÊRN O DA PARAIBA
 
 LEI N. 0 5. 581 , de 19 de maio de 19 92
 
-Reconhe ce de Utilidad e Pública a ASSO- CIAÇÃO MANTENEDORA DE T.V. de Itabaia- na (PB).
+Reconhe ce de Utilidad e Pública a ASSOCIAÇÃO MANTENEDORA DE T.V. de Itabaia- na (PB).
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica reconhe cida de utilidad e pública a As- sociação Mantene dora de T.V. de Itabaian a, com sede e foro na cidade de Itabaian a, neste Estado.
+Art. lQ - Fica reconhe cida de utilidad e pública a Associação Mantene dora de T.V. de Itabaian a, com sede e foro na cidade de Itabaian a, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação .
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 19 de maio de 1992; 104Q da Proclama ção da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 19 de maio de 1992; 104Q da Proclama ção da Repúbli ca.
 
 ROW>LOO GOVERNADOR ~"-;.,~· Inaldo Rocha Leitão Secretá rio da Cidadan ia e Justiça
 

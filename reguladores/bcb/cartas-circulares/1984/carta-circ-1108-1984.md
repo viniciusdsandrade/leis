@@ -120,7 +120,7 @@ IV – Cr$ 1.000 – (Documento n. 1 deste Capítulo):
 
 – no centro da cédula, como motivo principal, numa seção de corte, unida ao centro em posição inversa/oposta, destaca-se, em impressão calcográfica (talho-doce), na cor verde–oliva, um taqueômetro, sobreposto a uma planta topográfica esquematizada em linhas unidas impressas em calcografia, na cor laranja, e que se mescla com a cor verde-oliva, quando se aproximam as linhas do motivo principal;
 
-– nos ângulos inferior direito e superior esquerdo, paralelas às margens, destaca- se o valor “1.000”, seguido da expressão “mil cruzeiros”, impressos em calcografia, na cor laranja, sendo que a posição normal de leitura será sempre a do texto disposto no ângulo superior esquerdo;
+– nos ângulos inferior direito e superior esquerdo, paralelas às margens, destaca-se o valor “1.000”, seguido da expressão “mil cruzeiros”, impressos em calcografia, na cor laranja, sendo que a posição normal de leitura será sempre a do texto disposto no ângulo superior esquerdo;
 
 – a composição acima descrita está emoldurada por um retângulo, onde se encontram fundos de segurança compostos de linhas paralelas, em predominância cicloidais, espirais etc., todas impressas em ofsete irisados, predominantemente nas cores verde e castanho, nas laterais, e azul-claro, na parte central;
 
@@ -152,7 +152,7 @@ IV – Cr$ 1.000 – (Documento n. 1 deste Capítulo):
 
 – requisitos de segurança:
 
-– decalques e relevos sensíveis à visão e ao tato, na impressão calcográfica (talho- doce), utilizando-se métodos de gravados manuais, mecânicos e químicos;
+– decalques e relevos sensíveis à visão e ao tato, na impressão calcográfica (talho-doce), utilizando-se métodos de gravados manuais, mecânicos e químicos;
 
 – perfeito “registro” frente/verso, possibilitado pela impressão simultânea de ofsete;
 

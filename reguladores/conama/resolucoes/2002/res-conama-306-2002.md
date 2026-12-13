@@ -22,17 +22,17 @@ Correlações: · Artigo 4° e Anexo II alterados pela Resolução CONAMA nº 38
 
 Estabelece os requisitos mínimos e o termo de referência para realização de auditorias ambientais.
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pela Lei nº 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto nº 99.274, de 6 de junho de 1990, e tendo em vista o disposto em seu Regimento Interno, anexo à Portaria nº 326, de 15 de dezembro de 1994172, e Considerando o potencial de impacto ambiental da indústria de petróleo e gás natural, e seus derivados; Considerando que a indústria de petróleo, gás natural e seus derivados deve aprimo- rar sua cultura de controle e conhecimento dos aspectos ambientais de suas atividades, dispondo, para tanto, de sistemas de gestão e controle ambiental; Considerando que a auditoria ambiental é um instrumento que permite avaliar o grau de implementação e a eficiência dos planos e programas no controle da poluição ambiental; Considerando que os resultados da auditoria ambiental devem ser motivadores de melhoria contínua do sistema de gestão; Considerando a necessidade de orientar o disposto na Resolução CONAMA nº 265, de 27 de janeiro de 2000, no que se refere a auditorias ambientais; Considerando a necessidade de disciplinar o atendimento ao art. 9o, da Lei nº 9.966, de 28 de abril de 2000, que trata da obrigatoriedade da realização de auditorias ambientais independentes, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pela Lei nº 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto nº 99.274, de 6 de junho de 1990, e tendo em vista o disposto em seu Regimento Interno, anexo à Portaria nº 326, de 15 de dezembro de 1994172, e Considerando o potencial de impacto ambiental da indústria de petróleo e gás natural, e seus derivados; Considerando que a indústria de petróleo, gás natural e seus derivados deve aprimorar sua cultura de controle e conhecimento dos aspectos ambientais de suas atividades, dispondo, para tanto, de sistemas de gestão e controle ambiental; Considerando que a auditoria ambiental é um instrumento que permite avaliar o grau de implementação e a eficiência dos planos e programas no controle da poluição ambiental; Considerando que os resultados da auditoria ambiental devem ser motivadores de melhoria contínua do sistema de gestão; Considerando a necessidade de orientar o disposto na Resolução CONAMA nº 265, de 27 de janeiro de 2000, no que se refere a auditorias ambientais; Considerando a necessidade de disciplinar o atendimento ao art. 9o, da Lei nº 9.966, de 28 de abril de 2000, que trata da obrigatoriedade da realização de auditorias ambientais independentes, resolve:
 
 **Art. 1o** Estabelecer os requisitos mínimos e o termo de referência para realização de auditorias ambientais, objetivando avaliar os sistemas de gestão e controle ambiental nos portos organizados e instalações portuárias, plataformas e suas instalações de apoio e refinarias, tendo em vista o cumprimento da legislação vigente e do licenciamento ambiental.
 
 **Art. 2o** Para os fins do disposto nesta Resolução, são adotadas as definições constantes do anexo I.
 
-**Art. 3o** As auditorias ambientais devem ser independentes e realizadas de acordo com es- copo, metodologias e procedimentos sistemáticos e documentados, constantes do anexo II.
+**Art. 3o** As auditorias ambientais devem ser independentes e realizadas de acordo com escopo, metodologias e procedimentos sistemáticos e documentados, constantes do anexo II.
 
 **Art. 4º** As auditorias ambientais devem envolver análise das evidências objetivas que permitam determinar se a instalação do empreendedor auditado atende aos critérios estabelecidos nesta Resolução, na legislação vigente e no licenciamento ambiental.
 
-**Art. 4º** As auditorias ambientais devem envolver análise das evidências objetivas que permitam determinar se a instalação do empreendedor auditado atende aos critérios estabelecidos nesta Resolução, na legislação ambiental vigente e no licenciamento am- biental. (nova redação dada pela Resolução nº 381/06)
+**Art. 4º** As auditorias ambientais devem envolver análise das evidências objetivas que permitam determinar se a instalação do empreendedor auditado atende aos critérios estabelecidos nesta Resolução, na legislação ambiental vigente e no licenciamento ambiental. (nova redação dada pela Resolução nº 381/06)
 
 **Parágrafo único.** As constatações de não conformidade devem ser documentadas de forma clara e comprovadas por evidências objetivas de auditoria e deverão ser objeto de um plano de ação.
 
@@ -46,7 +46,7 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe s�
 
 **Parágrafo único.** O órgão ambiental competente poderá fixar diretrizes adicionais que, pelas peculiaridades da atividade e características ambientais da área, forem julgadas necessárias.
 
-**Art. 8o** O Ministério do Meio Ambiente, por meio de Portaria, irá definir, no prazo de até cento e oitenta dias, contados a partir da publicação desta Resolução, os requisitos mínimos quanto ao credenciamento, registro, certificação, qualificação, habilitação, ex- periência e treinamento profissional que os auditores ambientais deverão cumprir.
+**Art. 8o** O Ministério do Meio Ambiente, por meio de Portaria, irá definir, no prazo de até cento e oitenta dias, contados a partir da publicação desta Resolução, os requisitos mínimos quanto ao credenciamento, registro, certificação, qualificação, habilitação, experiência e treinamento profissional que os auditores ambientais deverão cumprir.
 
 **Art. 9o** As auditorias ambientais deverão ser compatibilizadas, no que couber, com os demais programas de gestão de risco estabelecidos em outros regulamentos federais.
 
@@ -56,9 +56,9 @@ JOSÉ CARLOS CARVALHO - Presidente do Conselho
 
 ANEXO I DEFINIÇÕES
 
-I - Aspecto ambiental: elemento das atividades, produtos ou serviços de uma organi- zação que pode interagir com o meio ambiente.
+I - Aspecto ambiental: elemento das atividades, produtos ou serviços de uma organização que pode interagir com o meio ambiente.
 
-II - Auditoria ambiental: processo sistemático e documentado de verificação, execu- tado para obter e avaliar, de forma objetiva, evidências que determinem se as atividades, eventos, sistemas de gestão e condições ambientais especificados ou as informações relacionadas a estes estão em conformidade com os critérios de auditoria estabelecidos nesta Resolução, e para comunicar os resultados desse processo.
+II - Auditoria ambiental: processo sistemático e documentado de verificação, executado para obter e avaliar, de forma objetiva, evidências que determinem se as atividades, eventos, sistemas de gestão e condições ambientais especificados ou as informações relacionadas a estes estão em conformidade com os critérios de auditoria estabelecidos nesta Resolução, e para comunicar os resultados desse processo.
 
 III - Constatações de auditoria: resultados da avaliação das evidências coletadas na auditoria, comparadas com os critérios de auditoria estabelecidos.
 
@@ -66,19 +66,19 @@ Licenciamento Ambiental
 
 IV - Conclusão da auditoria: julgamento ou parecer profissional expresso sobre o objeto da auditoria, baseado e limitado à apreciação das constatações de auditoria.
 
-V - Critérios de auditoria: políticas, práticas, procedimentos ou requisitos em relação aos quais o auditor compara as evidências coletadas sobre o objeto da audi- toria, entendendo-se que os requisitos incluem a legislação ambiental aplicável e o desempenho ambiental.
+V - Critérios de auditoria: políticas, práticas, procedimentos ou requisitos em relação aos quais o auditor compara as evidências coletadas sobre o objeto da auditoria, entendendo-se que os requisitos incluem a legislação ambiental aplicável e o desempenho ambiental.
 
 VI - Desempenho ambiental: resultados mensuráveis de gestão ambiental relativos ao controle de uma instalação sobre seus aspectos ambientais, com base na sua política, seus objetivos e metas ambientais.
 
-VII - Especialista técnico: profissional que provê conhecimentos ou habilidades espe- cíficas à equipe de auditoria, mas que não participa como um auditor.
+VII - Especialista técnico: profissional que provê conhecimentos ou habilidades específicas à equipe de auditoria, mas que não participa como um auditor.
 
-VIII - Equipe de Auditoria: grupo formado por auditores, ou um auditor, e especia- listas técnicos.
+VIII - Equipe de Auditoria: grupo formado por auditores, ou um auditor, e especialistas técnicos.
 
 IX - Evidência objetiva: informações verificáveis, tais como registros, documentos ou entrevistas.
 
 X - Gestão ambiental: condução, direção e controle do uso dos recursos naturais, dos riscos ambientais e das emissões para o meio ambiente, por intermédio da implementação do sistema de gestão ambiental.
 
-XI - Impacto ambiental: qualquer alteração das propriedades físicas, químicas e bio- lógicas do meio ambiente, causada por qualquer forma de matéria ou energia resultante
+XI - Impacto ambiental: qualquer alteração das propriedades físicas, químicas e biológicas do meio ambiente, causada por qualquer forma de matéria ou energia resultante
 
 das atividades humanas que, direta ou indiretamente, afetam a saúde, a segurança e o bem-estar da população, as atividades sociais e econômicas, a biota, as condições estéticas e sanitárias do meio ambiente e a qualidade dos recursos ambientais.
 
@@ -90,11 +90,11 @@ XIV - Parte interessada: indivíduo ou grupo interessado ou afetado pelo desempe
 
 XV - Plano de emergência: conjunto de medidas que determinam e estabelecem as responsabilidades setoriais e as ações a serem desencadeadas imediatamente após um incidente, bem como definem os recursos humanos, materiais e equipamentos adequados à prevenção, controle e combate à poluição ambiental.
 
-XVI - Plano de emergência individual: é o plano de emergência específico da insta- lação.
+XVI - Plano de emergência individual: é o plano de emergência específico da instalação.
 
-XVII - Plano de emergência de área: é o plano de emergência acordado entre a orga- nização, o poder público e outras organizações situadas na mesma área de influência.
+XVII - Plano de emergência de área: é o plano de emergência acordado entre a organização, o poder público e outras organizações situadas na mesma área de influência.
 
-XVIII - Sistema de gestão ambiental: a parte do sistema de gestão global que inclui estrutura organizacional, atividades de planejamento, responsabilidades, práticas, proce- dimentos, processos e recursos para desenvolver, implementar, atingir, analisar critica- mente e manter a política ambiental da instalação.
+XVIII - Sistema de gestão ambiental: a parte do sistema de gestão global que inclui estrutura organizacional, atividades de planejamento, responsabilidades, práticas, procedimentos, processos e recursos para desenvolver, implementar, atingir, analisar criticamente e manter a política ambiental da instalação.
 
 ANEXO II CONTEÚDO MÍNIMO DAS AUDITORIAS AMBIENTAIS
 

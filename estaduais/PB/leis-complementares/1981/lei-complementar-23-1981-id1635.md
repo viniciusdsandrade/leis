@@ -45,9 +45,9 @@ VII - Mantidas as respectivas autonomias, o Procurador Geral e os Procuradores d
 
 fl. 2. Organização Judiciária do Estado, sendo a primeira, preenchida por Promotores de Justiça Substitutos que a ela ascendam por promoção.
 
-**§ 2°** - O ingresso na carreira inicial do Mi- nistério Público dar-se- por concurso público de provas e tí- tulos, para o cargo de Promotor de Justiça Substituto.
+**§ 2°** - O ingresso na carreira inicial do Ministério Público dar-se- por concurso público de provas e títulos, para o cargo de Promotor de Justiça Substituto.
 
-**Art. 5°** - O Ministério Público tem como ór- gão de jurisdição superior, assim na ordem administrativa, como na disciplinar, o Conselho Superior do Ministério Público, cons tituído na forma desta Lei.
+**Art. 5°** - O Ministério Público tem como órgão de jurisdição superior, assim na ordem administrativa, como na disciplinar, o Conselho Superior do Ministério Público, cons tituído na forma desta Lei.
 
 **Art. 98** -
 
@@ -55,7 +55,7 @@ fl. 2. Organização Judiciária do Estado, sendo a primeira, preenchida por Pro
 
 IV - Ter idade não superior a 40 anos, salvo se o candidato já tiver a condição de funcionário, ou ter exer cido cargo público por mais de dez (10) anos.
 
-**Art. 19** - A promoção dos membros do Ministé- rio Público, de entrância a entrância, é feita pelo Governador do Estado, alternadamente, por merecimento e antiguidade, obe- decidas as formalidades estatuídas na Constituição e nesta Lei.
+**Art. 19** - A promoção dos membros do Ministério Público, de entrância a entrância, é feita pelo Governador do Estado, alternadamente, por merecimento e antiguidade, obedecidas as formalidades estatuídas na Constituição e nesta Lei.
 
 **Art. 27** - E facultada a permuta entre os Pro motores de Justiça da mesma entrância, bem assim, entre os Pro curadores da Justiça, ouvido o Conselho Superior do Ministério Publico.
 
@@ -63,19 +63,19 @@ IV - Ter idade não superior a 40 anos, salvo se o candidato já tiver a condiç
 
 **Art. 42** -
 
-II - Designar, sempre que o interesse da Jus- tiça o exigir, membro do Ministério Público para funcionar nou tra Comarca, em determinado feito, ato ou sessão do Juri, espe cificando o processo (ou processos) em que deva interferir, em \_ substituição ao respectivo titular.
+II - Designar, sempre que o interesse da Justiça o exigir, membro do Ministério Público para funcionar nou tra Comarca, em determinado feito, ato ou sessão do Juri, espe cificando o processo (ou processos) em que deva interferir, em \_ substituição ao respectivo titular.
 
 fl. 3.
 
 XXXII - Indicar ao órgão respectivo, Promotor de Justiça para composição de Colegiados e ou Conselhos diversos, onde tiver representação o Ministério Publico.
 
-XXXIII - Referendar os atos dos membros do Minis tério Público e do pessoal administrativo da Procuradoria Ge- ral da Justiça.
+XXXIII - Referendar os atos dos membros do Minis tério Público e do pessoal administrativo da Procuradoria Geral da Justiça.
 
 XXXIV - Exercer qualquer outra atribuição, mesmo não especificada em Lei, mas inerente ao Ministério Público ou que decorra implicitamente das que nesta Lei lhe são definidas.
 
 **Art. 46** - Os Procuradores da Justiça ocupamo último grau da carreira do Ministério Público, destinado, exclu sivamente, aos Promotores de Justiça da última entrância, e go zam do mesmo tratamento devido aos Desembargadores.
 
-Parágrafo Único - Os Procuradores da Justiça, com exercício e assento junto às Câmaras do Tribunal de Justi- ça, se distinguem pela ordem numérica ascendente, a começar pe- los do cível, observada a antiguidade no cargo, e exercem seu ofício, na forma disposta neste capítulo, por distribuição, segundo critério fixado em provimento, pelo Procurador Geral da Justiça.
+Parágrafo Único - Os Procuradores da Justiça, com exercício e assento junto às Câmaras do Tribunal de Justiça, se distinguem pela ordem numérica ascendente, a começar pelos do cível, observada a antiguidade no cargo, e exercem seu ofício, na forma disposta neste capítulo, por distribuição, segundo critério fixado em provimento, pelo Procurador Geral da Justiça.
 
 **Art. 47** - Câmaras
 
@@ -91,15 +91,15 @@ V - Integrar, na forma desta Lei, o Conselho \* - Superior do Ministério Públi
 
 fl. 4.
 
-VI - Exercer qualquer outra função que 1hes for ex- pressamente conferida em lei ou que decorra, implicitamente, das atribuições que lhes são outorgadas nesta Lei.
+VI - Exercer qualquer outra função que 1hes for expressamente conferida em lei ou que decorra, implicitamente, das atribuições que lhes são outorgadas nesta Lei.
 
 **Art. 49** - São atribuições dos Promotores de Justiça;
 
-XIV - Visitar, todos os meses, ou sempre que julgar necessário, os estabelecimentos penais ou manicômios ju diciários, comunicando ao juiz competente, bem como ao Conse- lho da Magistratura, as irregularidades encontradas, promoven- do a responsabilidade penal dos que forem encontrados em culpa, e funcionar nas execuções penais, no que couber.
+XIV - Visitar, todos os meses, ou sempre que julgar necessário, os estabelecimentos penais ou manicômios ju diciários, comunicando ao juiz competente, bem como ao Conselho da Magistratura, as irregularidades encontradas, promovendo a responsabilidade penal dos que forem encontrados em culpa, e funcionar nas execuções penais, no que couber.
 
 XXII - Remeter ao Corregedor do Ministério Públi co, até o dia dez (10) de cada mês, relação dos feitos nos quais tenham que oficiar, cujos prazos hajam sido excedidos e, bem as sim, o número de processos em que funcionaram no mês anterior.
 
-XXXIII - Acompanhar atos investigatórios, na esfe- ra policial ou administrativa, que interessem à apuração de in frações penais.
+XXXIII - Acompanhar atos investigatórios, na esfera policial ou administrativa, que interessem à apuração de in frações penais.
 
 XXIV - Requisitar informações junto a entidades particulares, respeitado o direito de sigilo.
 
@@ -107,9 +107,9 @@ XXV - Exercer qualquer outra função que lhe for conferida por lei ou que estej
 
 **Art. 50** - Compete aos Promotores de Justiça, como Curadores de Menores em Situação Irregular:
 
-II - Inspecionar e ter sob sua vigilância, estabelecimentos destinados ao recolhimento, educação e reedu- cação de menores em situação irregular, de administração públi ca ou privada.
+II - Inspecionar e ter sob sua vigilância, estabelecimentos destinados ao recolhimento, educação e reeducação de menores em situação irregular, de administração públi ca ou privada.
 
-III - Promover os processos, ou neles oficiar, relativos a prestação de alimentos devida a menores em situa- ção irregular.
+III - Promover os processos, ou neles oficiar, relativos a prestação de alimentos devida a menores em situação irregular.
 
 **Art. 51** -
 
@@ -117,9 +117,9 @@ I - Funcionar, na forma da lei processual, em
 
 fl. 5. todos os termos dos inventários, arrolamentos e partilhas, e dos feitos administrativos ou contenciosos, em que sejam interessados menores e incapazes, na forma da lei.
 
-**Art. 57** - Nas Comarcas da Capital e de Campina Grande, haverá tantos Promotores de Justiça, quantas forem as va- ras existentes, previstas no Código de Organização Judiciária do Estado.
+**Art. 57** - Nas Comarcas da Capital e de Campina Grande, haverá tantos Promotores de Justiça, quantas forem as varas existentes, previstas no Código de Organização Judiciária do Estado.
 
-**Art. 58** - Os Promotores de Justiça das Comar- cas da Capital e de Campina Grande, serão classificados em ordem numérica ascendente e por matéria, exercendo suas competências nos termos dos artigos 49 a 56 desta Lei, incumbindo-lhes:
+**Art. 58** - Os Promotores de Justiça das Comarcas da Capital e de Campina Grande, serão classificados em ordem numérica ascendente e por matéria, exercendo suas competências nos termos dos artigos 49 a 56 desta Lei, incumbindo-lhes:
 
 I - Na Comarca da Capital:
 
@@ -127,13 +127,13 @@ a) aos 1°, 2°, 3°, 4°, 5°, 6° e 7° Promotores de Justiça do Cível, func
 
 b) ao 8° Promotor de Justiça Cível, funcionar, privativamente, como Curador de Menores em Situação Irregular, nos termos do Código de Menores e, no que couber, em todos os atos e feitos da competência do Juiz da Vara de Menores;
 
-c) ao Promotor de Justiça da Curadoria do Re- gistro Público, funcionar, no que couber, em todos os atos e fei- tos da competência do Juiz da Vara da Fazenda Pública e do Regis- tro Público;
+c) ao Promotor de Justiça da Curadoria do Registro Público, funcionar, no que couber, em todos os atos e feitos da competência do Juiz da Vara da Fazenda Pública e do Registro Público;
 
-d) aos 1° e 2° Promotores de Justiça das Cura- dorias de Família, funcionarem, no que couber, em todos os atos e feitos da competência dos Juízes das la. e 2a. Varas de Família, respectivamente;
+d) aos 1° e 2° Promotores de Justiça das Curadorias de Família, funcionarem, no que couber, em todos os atos e feitos da competência dos Juízes das la. e 2a. Varas de Família, respectivamente;
 
-e) ao 1° Promotor de Justiça Criminal, funcio- nar, privativamente, nos atos e feitos da competência do Tribunal do Juri, e nas demais atribuições que lhe competirem, inclusive nos habeas-corpus, quando solicitado, junto ao Juiz da la. Vara Criminal; e
+e) ao 1° Promotor de Justiça Criminal, funcionar, privativamente, nos atos e feitos da competência do Tribunal do Juri, e nas demais atribuições que lhe competirem, inclusive nos habeas-corpus, quando solicitado, junto ao Juiz da la. Vara Criminal; e
 
-f) aos 2°, 3°, 4°, 5° e 6° Promotores de Justi ça Criminais, funcionarem em todos os atos e feitos da competên- cia dos Juízes das 2a., 3a., 4a., Sa. e 6a. Varas Criminais, res pectivamente.
+f) aos 2°, 3°, 4°, 5° e 6° Promotores de Justi ça Criminais, funcionarem em todos os atos e feitos da competência dos Juízes das 2a., 3a., 4a., Sa. e 6a. Varas Criminais, res pectivamente.
 
 fl. 6.
 
@@ -141,15 +141,15 @@ II - Na Comarca de Campina Grande;
 
 a) aos 1º, 2°, 3°, 4°, 5° e 6° Promotores de Justiça do Cível, funcionarem, no que couber, em todos os atos e feitos da competência dos Juízes das la., 2a., 3a., 4a., 5a. e 6a. Varas Cíveis, respectivamente;
 
-b) aos 1° e 2° Promotores de Justiça das Va- ras da Fazenda Pública, funcionarem, no que couber, em todos os atos e feitos da competência dos Juízes das la. e 2a. Varas da Fazenda Pública;
+b) aos 1° e 2° Promotores de Justiça das Varas da Fazenda Pública, funcionarem, no que couber, em todos os atos e feitos da competência dos Juízes das la. e 2a. Varas da Fazenda Pública;
 
-c) ao 1º Promotor de Justiça Criminal, funcio nar, privativamente, em todos os atos e feitos da competência do Tribunal do Juri, e nas demais atribuições que lhe são pertinen- tes, inclusive nos habeas-corpus, quando solicitado, junto ao Juiz da la. Vara Criminal; e
+c) ao 1º Promotor de Justiça Criminal, funcio nar, privativamente, em todos os atos e feitos da competência do Tribunal do Juri, e nas demais atribuições que lhe são pertinentes, inclusive nos habeas-corpus, quando solicitado, junto ao Juiz da la. Vara Criminal; e
 
 d) aos 2°, 3°, 4° e 5° Promotores de Justiça Criminais, funcionarem em todos os atos e feitos da competência dos Juizes das 2a., 3a., 4a. e 5a. Varas Criminais, respectiva - mente. Parágrafo Unico - As atribuições administrati vas previstas nesta Lei, também se estendem aos Promotores de Justiça da Capital e de Campina Grande. CAPITULO VI DAS ATRIBUIÇÕES DOS PROMOTORES DE JUSTIÇA DE PATOS, SOUSA, PIANCO, SANTA RITA E GUARABIRA CAJAZEIRAS,
 
 **Art. 59** - Nas Comarcas de Patos, Sousa, Piancó, Cajazeiras, Santa Rita e Guarabira, haverá tantos Promotores de Justiça quantas forem as Varas existentes, previstas no Código de Organização Judiciária do Estado, incumbindo-lhes:
 
-I - Aos 1°, 2°, 3° e 4° Promotores de Justiça da Comarca de Patos, funcionarem nos atos e feitos da competên- cia dos Juízes das la., 2a., 3a. e 4a. Varas, respectivamente.
+I - Aos 1°, 2°, 3° e 4° Promotores de Justiça da Comarca de Patos, funcionarem nos atos e feitos da competência dos Juízes das la., 2a., 3a. e 4a. Varas, respectivamente.
 
 II - Aos 1°, 2° e 3° Promotores de Justiça da Comarca de Sousa, funcionarem nos atos e feitos da competência \* dos Juízes das la., 2a. e 3a. Varas, respectivamente.
 
@@ -169,7 +169,7 @@ VI - Aos 1° e 2° Promotores de Justiça da Comar ca de Guarabira, funcionarem 
 
 **Art. 70** -
 
-X - Exercer permanente fiscalização sobre o an damento dos feitos com vista ao Ministério Público, e que se en- contrem em atraso injustificavel.
+X - Exercer permanente fiscalização sobre o an damento dos feitos com vista ao Ministério Público, e que se encontrem em atraso injustificavel.
 
 **Art. 73** -
 
@@ -189,22 +189,22 @@ II - Fixar residência permanente nas sedes das respectivas Comarcas.
 
 I - Cinco (05) cargos de Procurador da Justiça símbolo MP-4, sendo dois (02), em matéria cível e três (03), em ma téria criminal, classificados, respectivamente, como 3º, 4º,6°, 7º e 8° Procuradores da Justiça.
 
-II - Sete (07) cargos de Promotor de Justiça Cí- vel, de 3a entrância, símbolo MP-3, na Comarca da Capital.
+II - Sete (07) cargos de Promotor de Justiça Cível, de 3a entrância, símbolo MP-3, na Comarca da Capital.
 
 III - Quatro (04) cargos de Promotor de Justiça Cível, de terceira entrância, símbolo MP-3, na Comarca de Campina Grande .
 
-**Art. 3º** - Para os efeitos desta Lei, os atuais Procuradores da Justiça, ficam classificados nas respectivas Câma- ras, onde ja oficiam.
+**Art. 3º** - Para os efeitos desta Lei, os atuais Procuradores da Justiça, ficam classificados nas respectivas Câmaras, onde ja oficiam.
 
-**§ 1°** - Os atuais ocupantes das la., 2a.,3a. 4a. Promootrias de Justiça da Comarca da Capital, ficam classifica dos nas 8a. Promotoria Cível, Promotoria da Vara da Fazenda Públi- ca e do Registro Público, e 5a. e 3a. Promotorias Cíveis, respecti vamente.
+**§ 1°** - Os atuais ocupantes das la., 2a.,3a. 4a. Promootrias de Justiça da Comarca da Capital, ficam classifica dos nas 8a. Promotoria Cível, Promotoria da Vara da Fazenda Pública e do Registro Público, e 5a. e 3a. Promotorias Cíveis, respecti vamente.
 
 **§ 2°** - Os atuais ocupantes das Sa., 6a., 7a.,8a, 9a. e 10a. Promotorias de Justiça, da Comarca da Capital, ficam clas sificados nas la., 2a., 3a., 4a., 5a. e 6a. Promotorias de Justiça Criminais, respectivamente.
 
-**§ 3º** - Os atuais ocupantes das la., 2a., 3a. e 4a. Promotorias de Justiça, da Comarca de Campina Grande, ficam clas sificados nas 6a. e la. Varas Cíveis, e la. e 2a., Varas da Fazen- da Pública, respectivamente.
+**§ 3º** - Os atuais ocupantes das la., 2a., 3a. e 4a. Promotorias de Justiça, da Comarca de Campina Grande, ficam clas sificados nas 6a. e la. Varas Cíveis, e la. e 2a., Varas da Fazenda Pública, respectivamente.
 
 f1. 9.
 
 **§ 4º** - Os atuais ocupantes das 5a. 6a., 7a. 8a. ficam e 9a. Promotorias de Justiça da Comarca de Campina Grande classificados nas la., 2a., 3a., 4a. e 5a. Promotorias de Justiça Criminais, respectivamente.
 
-**Art. 4°** - Ficam revogados os artigos 8º, 60, 61, 62, 63, 64, 65, 82 e 151 e § 3º do artigo 3º, todos da Lei Comple- mentar n° 01, de 17 de fevereiro de 1971.
+**Art. 4°** - Ficam revogados os artigos 8º, 60, 61, 62, 63, 64, 65, 82 e 151 e § 3º do artigo 3º, todos da Lei Complementar n° 01, de 17 de fevereiro de 1971.
 
 **Art. 5°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João M- Pessoa, 17 de agosto de 1981; 939 da Proclamação da República. GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA

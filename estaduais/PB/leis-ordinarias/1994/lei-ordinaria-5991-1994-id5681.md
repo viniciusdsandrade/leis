@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.991 , de 06 de dezembro de 19 94
 
-Denomina de Demóstene s Cunha Lima, o Estádio de Futebol da cidade de Ara- runa-PB.
+Denomina de Demóstene s Cunha Lima, o Estádio de Futebol da cidade de Araruna-PB.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
@@ -27,7 +27,7 @@ Art. 2Q - Esta Lei entra em vigor na data de sua publicaçã o.
 
 Art. JQ - Revogam-s e as disposiçõ es em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 06 de dezembro de 1994; 106Q da Proclamaç ão da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 06 de dezembro de 1994; 106Q da Proclamaç ão da República.
 
 .Q\_--<.- CICERO DE
 

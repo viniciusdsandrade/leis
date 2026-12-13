@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.claraval.mg.leg.br/norma/1317"
 fonte_texto: "https://sapl.claraval.mg.leg.br/ta/647/text"
 sha256_fonte: "9fad19dfa30103ea1543ae35a236ba287a0aefb6188f2d13402f8c5c016fca13"
-sha256_texto: "065146e055272d13ee2ea8817673bb77d3129a4186f2364d7570d207da2f0073"
+sha256_texto: "4fc386e6305681c7f858dc7bf1afa58d5efefad91e43a92a0874da6d3b92f48c"
 capturado_em_fonte: "2026-10-27T23:03:10.146038-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,7 +24,7 @@ revogada: null
 "Dispõe sobre a adequação de salário-base ao SALARIO MINIMO NACIONAL a servidores que percebem menos do que este e dá outras providências."
 
 
-JUSCELINO BATISTA BORGES, Prefeito Municipal de Claraval, Esta- do de Minas Gerais, em pleno exercício do seu cargo e usando das atribuições que lhe são conferidas por lei, FAZ SABER que a Câmara Municipal local APROVOU e ele, em seu nome, SANCIONA e PROMULGA a seguinte lei:
+JUSCELINO BATISTA BORGES, Prefeito Municipal de Claraval, Estado de Minas Gerais, em pleno exercício do seu cargo e usando das atribuições que lhe são conferidas por lei, FAZ SABER que a Câmara Municipal local APROVOU e ele, em seu nome, SANCIONA e PROMULGA a seguinte lei:
 
 
 Art. 1º.
@@ -39,7 +39,7 @@ Será, por esta lei, automaticamente adequado ao SALÁRIO MÍNIMO NACIONAL o sal
 
 Art. 2º.
 
-Não sofrerá, em função desta lei, qualquer prejuízo o piso sala- rial dos servidores contemplados com este dispositivo legal, os reajustes salariais porventura concedidos aos demais servidores municipais entre um reajuste do salário mínimo nacional e outro.
+Não sofrerá, em função desta lei, qualquer prejuízo o piso salarial dos servidores contemplados com este dispositivo legal, os reajustes salariais porventura concedidos aos demais servidores municipais entre um reajuste do salário mínimo nacional e outro.
 
 
 Art. 3º.

@@ -25,7 +25,7 @@ Aprova as contas do Governador do Estado, referen .. te ao exercício financeiro
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA decreta:
 
-Faço saber que a Assembléia Legislativa decretou, nos termos do inciso XVII do art. 29 da Consti- tuição Estadual, combinado com a alínea "i", do inciso I do art. 166 do Regimento Interno, e eu promulgo o seguinte Decreto Legislativo:
+Faço saber que a Assembléia Legislativa decretou, nos termos do inciso XVII do art. 29 da Constituição Estadual, combinado com a alínea "i", do inciso I do art. 166 do Regimento Interno, e eu promulgo o seguinte Decreto Legislativo:
 
 **Art. 1°.** Ficam aprovadas as contas do Governador do Estado referente ao exercício de 1990.
 

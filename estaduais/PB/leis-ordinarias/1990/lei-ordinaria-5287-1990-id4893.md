@@ -17,11 +17,11 @@ GOVÊRN O DA PARAIBA
 
 LEI N. 0 5.287 , de 12 de julho de 19 90
 
-Dispõe sobre a remunera ção do Grupo Ocup~ cional OUTROS SERVIÇOS T~CNICOS-CIENTÍFICOS - STC-190 0, e adota providê ncias cor- relatas.
+Dispõe sobre a remunera ção do Grupo Ocup~ cional OUTROS SERVIÇOS T~CNICOS-CIENTÍFICOS - STC-190 0, e adota providê ncias correlatas.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O nível de vencime nto das categor ias funci~ nais do Grupo Ocupaci onal Outros Serviços Técnico s-Cientí ficos STC- 1900-, do Plano de classificação de Cargos e Funções do Serviço Ci- vil da Adminis tração Direta do Poder Executiv o, passa a ter, a par- tir de 19~de junho de 1990, os valores constan tes dos anexos I e II, a esta lei.
+**Art. 19** - O nível de vencime nto das categor ias funci~ nais do Grupo Ocupaci onal Outros Serviços Técnico s-Cientí ficos STC- 1900-, do Plano de classificação de Cargos e Funções do Serviço Civil da Adminis tração Direta do Poder Executiv o, passa a ter, a partir de 19~de junho de 1990, os valores constan tes dos anexos I e II, a esta lei.
 
 **Art. 29** - V E T A D O
 
@@ -65,7 +65,7 @@ Revogam-s e as disposiçõ es em contrário
 
 Art. 10·. - especialm ente a lei 5.203, de 06 de dezembro de 1989.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 12 de julho de 1990;1029 da Proclamaç ão da Repú- blica. ,- ql \ } ---------- L..,.-/" L- TARICtSIO DE llIRAlllDA BURITY GOVERNADOR
+PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 12 de julho de 1990;1029 da Proclamaç ão da República. ,- ql \ } ---------- L..,.-/" L- TARICtSIO DE llIRAlllDA BURITY GOVERNADOR
 
 Levy Leite Secretári o das Finanças
 
@@ -93,7 +93,7 @@ NOTA: Vigência: 19 de junho de 1990 (Artigo 19)
 
 LE I NQ 5.2 87 , de 12 de jul ho de 199 0
 
-Dis põe sob re a rem une raç ão do Gru po Oc upa cio nal OUTROS SERVIÇOS TtC NI- CO S-C IEN T1F ICO S - ST C-1 900 , e ado ta pro vid ênc ias co rre lat as.
+Dis põe sob re a rem une raç ão do Gru po Oc upa cio nal OUTROS SERVIÇOS TtC NICO S-C IEN T1F ICO S - ST C-1 900 , e ado ta pro vid ênc ias co rre lat as.
 
 O GOVERNADOR DO ESTADO DA PAR A1BA: Faç o sab er que o Po der Le gis lat ivo de cre ta e eu san - cio no a seg uin te Le i:
 

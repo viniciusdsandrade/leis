@@ -29,7 +29,7 @@ A Assembléia Legislativa do Estado de Rondô nia manteve, e eu, Silvernani Sant
 
 **Art. 3o** - Est>a Lei entra em vigor na data de sua publicação.
 
-**Art. 4o** - Revogam-se as disposiíçoes em con- trário.
+**Art. 4o** - Revogam-se as disposiíçoes em contrário.
 
 ASSEMBLÉIA LEGI iiÁTJVA, 09 de outubro de 1993.
 

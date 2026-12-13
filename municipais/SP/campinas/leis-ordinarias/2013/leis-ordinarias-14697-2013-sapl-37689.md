@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/37689"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2013/37689/37689_texto_integral.pdf"
 sha256_fonte: "8e561aa977a2704fb248ccd9628e1d7c0003d7b5d6722b308ca21ab374d670ec"
-sha256_texto: "f62e2a3beb9b7a0e8649e2613ec6845e3783c07f0ec1bc93f0f65ca071ea6fe6"
+sha256_texto: "2be2eea616d762b90fb90fa9410dd64cfb15f71603c58429e54c332317616854"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 Art. 1º- Esta lei dispõe sobre a Política Municipal dos Direitos da Criança e do Adolescente e estabelece normas gerais para a sua adequada aplicação.
 
-Art. 2º- O atendimento dos direitos da criança e do adolescente, no âmbito municipal, far- se-á através de:
+Art. 2º- O atendimento dos direitos da criança e do adolescente, no âmbito municipal, far-se-á através de:
 
 I - políticas sociais básicas de educação, saúde, recreação, esportes, cultura, lazer, profissionalização e outras, assegurando-se em todas elas o tratamento com dignidade e respeito à liberdade e à convivência familiar e comunitária, nos termos da Lei Federal n. 8.069/90;
 
@@ -45,7 +45,7 @@ II - Conselho Tutelar.
 
 Art. 4º- O Município poderá criar os programas e serviços a que aludem os incisos II e III do art. 2º desta Lei ou estabelecer consórcio intermunicipal para atendimento regionalizado, instituindo e mantendo entidades governamentais de atendimento, mediante prévia autorização do Conselho Municipal dos Direitos da Criança e do Adolescente - CMDCA.
 
-§ 1º- Os programas serão classificados como de proteção ou socioeducativos e destinar- se-ão a:
+§ 1º- Os programas serão classificados como de proteção ou socioeducativos e destinar-se-ão a:
 
 a) orientação e apoio sociofamiliar;
 

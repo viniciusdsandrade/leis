@@ -95,7 +95,7 @@ respeitado o disposto neste artigo e na forma do artigo anterior.
 
 ## ANEXO I
 
-Cargo Quanti- dade Remuneração (R$) Venci- Mento Gratificação de Exercício Policial Total
+Cargo Quantidade Remuneração (R$) Venci- Mento Gratificação de Exercício Policial Total
 
 Delegado de Polícia de 4º Classe 35 315,00 4.271,77 4.586,77 Comissário de Polícia 173 200,00 2.234,12 2.434,12 Escrivão de Polícia de 5ª Classe 209 150,00 1.300,18 1.450,18 Investigador de Polícia de 5ª Classe 452 150,00 1.300,18 1.450,18 Perito Criminal de 5ª Classe 17 200,00 2.234,12 2.434,12
 

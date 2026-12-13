@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.473 , de 6 de julho de 19 67 Reconhece de utilidade pú- blica a Escola de Datilografia "San- ta luzia", desta Capital.
+LEI N.° 3.473 , de 6 de julho de 19 67 Reconhece de utilidade pública a Escola de Datilografia "Santa luzia", desta Capital.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a Esco- la de Datilografia "Santa Luzia", desta Capital.
+**Art. 19** - Fica reconhecida de utilidade pública a Escola de Datilografia "Santa Luzia", desta Capital.
 
 **Art. 20** - Esta lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 6 de julho de 1967; ano 799 da Proclamação da República. leberiana bretanil
 

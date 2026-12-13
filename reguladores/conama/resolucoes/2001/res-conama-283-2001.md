@@ -38,7 +38,7 @@ Considerando que as ações preventivas são menos onerosas e minimizam danos à
 
 I - Resíduos de Serviços de Saúde são:
 
-a) aqueles provenientes de qualquer unidade que execute atividades de natureza médico- assistencial humana ou animal;
+a) aqueles provenientes de qualquer unidade que execute atividades de natureza médico-assistencial humana ou animal;
 
 b) aqueles provenientes de centros de pesquisa, desenvolvimento ou experimentação na área de farmacologia e saúde;
 
@@ -104,7 +104,7 @@ II - os tratamentos mencionados no § 1º deste artigo não garantirem caracter�
 
 imunoterápicos, antimicrobianos, hormônios e demais medicamentos vencidos, alterados, interditados, parcialmente utilizados ou impróprios para consumo.
 
-**§ 4º** Para garantir as condições adequadas de retorno ao fabricante ou importador, o manuseio e o transporte dos resíduos discriminados no § 1º deste artigo, deverá ser de co- responsabilidade dos importadores, distribuidores, comércio varejista, farmácias de manipulação e serviços de saúde.
+**§ 4º** Para garantir as condições adequadas de retorno ao fabricante ou importador, o manuseio e o transporte dos resíduos discriminados no § 1º deste artigo, deverá ser de co-responsabilidade dos importadores, distribuidores, comércio varejista, farmácias de manipulação e serviços de saúde.
 
 **Art. 14.** Os resíduos classificados e enquadrados como rejeitos radioativos pertencentes ao Grupo C, do Anexo I desta Resolução, obedecerão às exigências definidas pela Comissão Nacional de Energia Nuclear-CNEN.
 

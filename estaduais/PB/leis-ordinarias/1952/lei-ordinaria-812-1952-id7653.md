@@ -17,21 +17,21 @@ baixado_em: 2026-10-13
 
 - 133 -łą
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - Ficam dotados cinco (5) cargos vagos da classe "G" da Carreira de Dentista, do Quadro Permanente do Estado , com a lotaçao dos seus ocupantes fixada no Inciso 47.2 Divisao dos Serviços Distritais - a) Administraçao e Postos de Higiene e Saúde.
 
-**Art. 2º** - O Poder Executivo abrirá o crédito de .... Cr$ 42.500,00 (quarenta e dois mil e quinhentos cruzeiros), para exe- cuçao desta lei, no corrente exercício.
+**Art. 2º** - O Poder Executivo abrirá o crédito de .... Cr$ 42.500,00 (quarenta e dois mil e quinhentos cruzeiros), para execuçao desta lei, no corrente exercício.
 
-**Art. 3º** - Nos futuros orçamentos do Estado constar á a despesa decorrente da dotaçao désses cargos, revogadas as disposi- çoes em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes soa, 29 de outubro de 1952; 642 da Proclamaçao da República. JOSÉ AMÉRICO José Medeiros Joao Jurema (Publicada no "Diário Oficial" de 1.11.52).
+**Art. 3º** - Nos futuros orçamentos do Estado constar á a despesa decorrente da dotaçao désses cargos, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes soa, 29 de outubro de 1952; 642 da Proclamaçao da República. JOSÉ AMÉRICO José Medeiros Joao Jurema (Publicada no "Diário Oficial" de 1.11.52).
 
-LEI Nº 812, de 29 de outubro de 1952. Dispoe sobre a cobrança de taxa de arquivamento de atos na Junta Co- mercial, das taxas de análises e li- cenças concedidas pelo Departament o de Saúde e altera tabela constante da
+LEI Nº 812, de 29 de outubro de 1952. Dispoe sobre a cobrança de taxa de arquivamento de atos na Junta Comercial, das taxas de análises e licenças concedidas pelo Departament o de Saúde e altera tabela constante da
 
 Lei nº 49, de 12 de Dezembro de 1947.
 
 - 134 -
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - A taxa de arquivamento de atos na Junta Co mercial, cobrada em sélos do Fetado, será calculada:
 
@@ -49,11 +49,11 @@ e) na incorporação, sôbre o capital incorporado.
 
 **Art. 2º** - O sêlo de arquivamento devera ser aplicado na primeira via dos documentos a serem arquivados, dentro do prazo de oito dias, a contar da data do despacho da Junta Comereial.
 
-**Parágrafo único** - Excedendo de quinhentos cruzeiros, o sêlo poderá ser pago por verba, na Recebedoria da Capital, median- te guia expedida pela Secretaria da Junta, devendo da mesma contar a data do despacho da Junta Comercial.
+**Parágrafo único** - Excedendo de quinhentos cruzeiros, o sêlo poderá ser pago por verba, na Recebedoria da Capital, mediante guia expedida pela Secretaria da Junta, devendo da mesma contar a data do despacho da Junta Comercial.
 
 **Art. 3º** - O sêlo pago fora do prazo estabelecido no artigo anterior fica sujeito à revalidação, de acôrdo com o disposto no Regulamento do Sêlo Estadual.
 
-**Art. 42** - As taxas de análises procedidas pelo Labo- ratório Central, do Departamento de Saúde do Estado, seo as constan- tes da tabela anexa à preserte Lei.
+**Art. 42** - As taxas de análises procedidas pelo Laboratório Central, do Departamento de Saúde do Estado, seo as constantes da tabela anexa à preserte Lei.
 
 Art. 5l - As taxas a que se refere o artigo anterior serão cobradas em sêlo adesivo do Estado.
 
@@ -87,7 +87,7 @@ b) para vender produtos químicos destinados
 
 - 136 - à indústria, à agricultura, pecuária e higiêne.... G$ 100,00
 
-c) revalidação para funcionamento de far- mácia, drogaria, depósito de drogas especialidades farmaceuticas e estabe- lecimentos congêneres, anual G$ 100,00
+c) revalidação para funcionamento de farmácia, drogaria, depósito de drogas especialidades farmaceuticas e estabelecimentos congêneres, anual G$ 100,00
 
 d) térmo de responsabilidade assinado por farmacéutico 50,00 29 - Registro de:
 
@@ -99,6 +99,6 @@ b) certificado de enfermeiro prático, pro tético e optometrista 50,00 35 - Abe
 
 **Art. 92** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pes soa, 29 de outubro de 1952; 642 da Proclamaçao da República. JOSÉ AMÉRICO Osías Nacre Gomes José Medeiros João Jurema (Publicada no "Diário Oficial" de 1.11.52).
 
-- 137 - TABELA DE TAXA PARA ANÁLISES NO LABORATÓRIO CENTRAL DO DEPARTAMENTO DE SAÚDE Açucar 300,00 Agua potável 1.000,00 Aguardente, licores amargos, aperitivos e semelhan- tes 600,00 Aromas Artificiais 500,00 Balas, confeitos, bombons, pastilnas e produtos si- milares 600,00 Banhas, gorduras bovinas e ovinas. compostos gordu- rosos, compostos hidrogenados, gorduras hidrogena - das e oleos hidrogenados 800,0ął Cereais e outros vegetais, farinhas e produtos si - milares 500,00 Cópia de laudo de exame . 100,00 Compotas 300,00 Cacáu e chocolate . 300,00 Café 300,0ął Chá, Mate e Guaraná. 300,00 creme 300,00 Coalho 300,00 Condimentos 500,0z Conservas vegetais 800,00 Carnes e conservas de carne 800,0ął Corantes derivados de hulha 400,00 Cervejas 800,00 Doces em pasta, massa, calda e Geléia 400,00 Essências naturais 400,00 Fermentos químicos 600,00 Fermentos biológicos 400,00 Glicose e Xarope de Glicose 500,00
+- 137 - TABELA DE TAXA PARA ANÁLISES NO LABORATÓRIO CENTRAL DO DEPARTAMENTO DE SAÚDE Açucar 300,00 Agua potável 1.000,00 Aguardente, licores amargos, aperitivos e semelhantes 600,00 Aromas Artificiais 500,00 Balas, confeitos, bombons, pastilnas e produtos similares 600,00 Banhas, gorduras bovinas e ovinas. compostos gordurosos, compostos hidrogenados, gorduras hidrogena - das e oleos hidrogenados 800,0ął Cereais e outros vegetais, farinhas e produtos si - milares 500,00 Cópia de laudo de exame . 100,00 Compotas 300,00 Cacáu e chocolate . 300,00 Café 300,0ął Chá, Mate e Guaraná. 300,00 creme 300,00 Coalho 300,00 Condimentos 500,0z Conservas vegetais 800,00 Carnes e conservas de carne 800,0ął Corantes derivados de hulha 400,00 Cervejas 800,00 Doces em pasta, massa, calda e Geléia 400,00 Essências naturais 400,00 Fermentos químicos 600,00 Fermentos biológicos 400,00 Glicose e Xarope de Glicose 500,00
 
 - 138 - - 2 - Gelados e Sorvetes 500,00 Lactose • 400,00ł Leite . 600,0ł Leite em pó 500,00 Leite condensado 500,00 Leite evaporado 500,00 Leite fermentado 300,00 Massas alimentícias, paes, biscoitos e produtos se melhantes 600,00ł Malte 300,00 Melado e Melaço 300,00 Mel 400,00 Manteiga e Margarina 800,00 Óleos Vegetais • 800,0oął Ovos e Conservas de ovos 800,00 Produtos de confeitaria e pós para pudins 500,00 Pectinas comestíveis . 300,00 Pescado e Conservas de Pescado .. 600,00 Queijo 600,00ł Rapadura 300,0ął Registro de uma análise 100,00 Refresco de Leite .. 300,00 Refrigerantes, refrescos e produtos semelhantes 500,00ł Sal .. 300,0o Suco de Frutas . 600,00ł Uma determinação química ou física 200,00ł Vinagres 600,00ł Vinhos ... 800,00 Xaropes •••• 400,00 \* \* \* \*

@@ -19,6 +19,6 @@ LEI #" 13 Autorisa o Estado a garantir um empres timo até mil e duzentos contos
 
 **Art. 1.º** — Fica o Governo do Estado autorizado a garantir um emprestimo até mil e duzentos contos de réis (1.200:000$000) á Prefei-
 
-tura Municipal da Capital, para a construcção de um mercado modêlo e ou- tros melhoramentos. § Unico — Para a cobertura ‹desta operação financeira, a Prefeitura dará em caução ao Estado o imposto predial cobrado directamente por este, até prefazer a importancia do cmprestimo.
+tura Municipal da Capital, para a construcção de um mercado modêlo e outros melhoramentos. § Unico — Para a cobertura ‹desta operação financeira, a Prefeitura dará em caução ao Estado o imposto predial cobrado directamente por este, até prefazer a importancia do cmprestimo.
 
 Art. 2." — Revogam se as disposições em contrario. Palacio da Redempção, em João Pessòa, 2 de Dezembro de 1935, 46.° da Proclamação da Repoblica. ARGEMIRO DE FIGUEIREDO, Izidro Gomes da Silra.

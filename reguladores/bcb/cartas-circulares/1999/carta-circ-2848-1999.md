@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002848
 
-Dispensa exigencias regulamentares relativas as transferencias de recursos ao exterior no trans- porte internacional de cargas.
+Dispensa exigencias regulamentares relativas as transferencias de recursos ao exterior no transporte internacional de cargas.
 
-Levamos ao conhecimento dos interessados que ficam dispen- sadas as seguintes exigencias regulamentares:
+Levamos ao conhecimento dos interessados que ficam dispensadas as seguintes exigencias regulamentares:
 
 a) a centralizacao das operacoes de cambio de que trata a alinea "a" do paragrafo 1 do artigo 13 do capitulo V do Regulamento
 
@@ -34,7 +34,7 @@ d) a centralizacao das operacoes de cambio de que trata o item 1 do capitulo V d
 
 e) a apresentacao do Demonstrativo de Receitas e Despesas de que tratam os itens 2 e 3 do capitulo VIII do Regulamento anexo a Carta-Circular nr. 2.297, de 1992, que deve ser mantido em arquivo a disposicao do Banco Central do Brasil, pelos prazos previstos nas normas em vigor.
 
-2. Esta Carta-Circular entra em vigor na data de sua publi- cacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 23 de abril de 1999.
 

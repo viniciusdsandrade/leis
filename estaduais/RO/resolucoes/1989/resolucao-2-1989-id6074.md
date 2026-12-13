@@ -21,7 +21,7 @@ A MESA DA ASSIMBLEIA LICIELATIVA DO INTADO TI RONDONIA, tendo em vista a decisã
 
 IV - Explicação Pessoal. Nas sessões extraordiná rias não haverá o Grande Expediente.
 
-**§ 29** - O Pequeno Expediente terá duração máxi- ma de sessenta minutos.
+**§ 29** - O Pequeno Expediente terá duração máxima de sessenta minutos.
 
 **§ 39** - Será de quinze minutos no máximo, o tem po destinado à leitura da ata de sessão anterior e dos expedien tes recebidos pela Mesa.
 
@@ -49,7 +49,7 @@ b) em tramitação prioritária; c) em tramitadas mulan S 90 - Cada prupo repres
 
 **§ 14** - Na Explicação Pessce: pere Cada e pulg vra aos Deputados previamente inscritos ro ii Ivro proprio. taben o, cada qual de meninos partida pe de ve ASCE Artigo 20 - 0 Artigo 17 passa a ter a seguinte redaçao: "Artigo 17 - Enquanto não viger o Regimento In terno da Assembléia Legislativa, esta reger-se-a pela Resciuçao no 06/83, com as modificações introduzidas pela presente Resolu
 
-**Parágrafo único** - Na discussão das matérias da Ordem do Dia, sera facultado o uso da palavra por 10 (dez) minu tos, para cada Deputado, até o máximo de seis alternadanente."- Artigo 30 - Todos os demais artigos da Resolu- çao no 06/83, de 22 de março de 1 983, ficam ratificados, inclu sive o artigo 19 e seus paragraios.
+**Parágrafo único** - Na discussão das matérias da Ordem do Dia, sera facultado o uso da palavra por 10 (dez) minu tos, para cada Deputado, até o máximo de seis alternadanente."- Artigo 30 - Todos os demais artigos da Resoluçao no 06/83, de 22 de março de 1 983, ficam ratificados, inclu sive o artigo 19 e seus paragraios.
 
 ASSEMBLÉIA LEGISLATIVA Artigo 49 - Esta Resolução entra em vigor data de sua aprovação, revogadas as disposição, em contrári. Plenário das Deliberações! 13 de setembro de 1 09a C 2. President secretárit
 

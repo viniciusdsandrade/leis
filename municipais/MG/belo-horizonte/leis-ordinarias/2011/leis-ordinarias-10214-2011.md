@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei10214.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10214/2011"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7630d6abcb0130e1b7520e0016"
 sha256_fonte: "47703aa7bbc0fe3a0dc45fa3914978f200618668bcfb52c6642ce50d0392191b"
-sha256_texto: "5f3e7dca06f5d1bcda66f0245cd982b9642548407ee13173b0c5d7a432571c3d"
+sha256_texto: "091df8f646dd363e275a2ecfd3ea126dc7f53ef28a11ce2904d0c6eeaa2a1ae7"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -31,7 +31,7 @@ I - identificar, mapear e cadastrar os perfis socioeconômicos e as condições 
 
 II - fornecer subsídios para a formulação e a execução de políticas públicas que promovam a acessibilidade e a inclusão social das pessoas com deficiência ou mobilidade reduzida.
 
-**Art. 2º** - Para os efeitos desta Lei, considera- se:
+**Art. 2º** - Para os efeitos desta Lei, considera-se:
 
 I - pessoa com deficiência: aquela com perda ou anormalidade de estruturas ou funções fisiológicas, psicológicas, neurológicas ou anatômicas que gerem incapacidade ou limitação para o desempenho das atividades da vida diária, agravadas pelas condições de exclusão e vulnerabilidade sociais a que as pessoas nessa situação estão submetidas;
 

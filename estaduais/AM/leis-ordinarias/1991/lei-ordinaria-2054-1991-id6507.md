@@ -19,13 +19,13 @@ LEI Nº 2054 de 10/07/1991
 
 CORRIGE Tabelas de vencimentos e salários dos servidores públicos estaduais civis e militares da Administração Direta e Fundações do Poder Executivo. (VETO PARCIAL – Vetado o anexo III desta Lei)
 
-**Art. 1º** - Os vencimentos e gratificações dos servidores públicos estaduais da Administração Direta, Autarquias e Fundações do Poder Exe-cutivo ficam corrigidos, a partir de 01 de julho de 1991, na forma a seguir especificada.
+**Art. 1º** - Os vencimentos e gratificações dos servidores públicos estaduais da Administração Direta, Autarquias e Fundações do Poder Executivo ficam corrigidos, a partir de 01 de julho de 1991, na forma a seguir especificada.
 
 I - Os cargos integrantes dos Quadros de Pessoal dos órgãos da Administração Direta, vinculados a níveis, à exceção do disposto no ítem IV deste artigo, passam a ter esses MLMF:. níveis alterados de acordo com a correspondência constante do Anexo I, com os valores das referências salariais estabelecidos no Anexo II;
 
 II - Os vencimentos do magistério estadual da Secretaria de Estado da Educação, Cultura e Desportos, são os estabelecidos no Anexo III;
 
-III - Os níveis dos cargos do Quadro de Pessoal da Secretaria de Estado da Saúde ficam alterados na forma da correspondência estabeleci-da no Anexo I, com os vencimentos das referências salariais estabeleci-dos no Anexo IV;
+III - Os níveis dos cargos do Quadro de Pessoal da Secretaria de Estado da Saúde ficam alterados na forma da correspondência estabelecida no Anexo I, com os vencimentos das referências salariais estabelecidos no Anexo IV;
 
 IV - Os vencimentos dos cargos do Quadro da Secretaria de Estado da Economia, são os constantes do Anexo V;
 

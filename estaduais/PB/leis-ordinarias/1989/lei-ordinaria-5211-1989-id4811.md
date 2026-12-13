@@ -17,17 +17,17 @@ lt GOVERNO DA PARAlBA
 
 LEI N.º 5. 211 , de 29 de dezembro de 1989
 
-Dá novo valor ao vencimento e a repre- sentação de Categoria Funcional do Grupo Ser- viços Jurídicos do Instituto de Previdênciado Estado da Paraíba - IPEP.
+Dá novo valor ao vencimento e a representação de Categoria Funcional do Grupo Serviços Jurídicos do Instituto de Previdênciado Estado da Paraíba - IPEP.
 
 O GOVEI<NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
-**Art. 19** - O vencimento e a representação do cargo de Procurador, código IPEP-SEJ-301, do Grupo Serviços Jurídicos, do Quadro Permanente de Pessoal do Instituto de Previdência do Estado da Paraíba - IPEP, autarquia vinculada à Secretaria da Administra- ção, a que se refere o Anexo III, Tabela 1, da Lei n9 5.196, de 23 de novembro de 1989, passam a ter os valores constantes do ANEXO a esta lei.
+**Art. 19** - O vencimento e a representação do cargo de Procurador, código IPEP-SEJ-301, do Grupo Serviços Jurídicos, do Quadro Permanente de Pessoal do Instituto de Previdência do Estado da Paraíba - IPEP, autarquia vinculada à Secretaria da Administração, a que se refere o Anexo III, Tabela 1, da Lei n9 5.196, de 23 de novembro de 1989, passam a ter os valores constantes do ANEXO a esta lei.
 
 **Art. 29** - As despesas decorrentes da aplicação desta
 
-lei correrao a conta das dotações orçamentárias específicas do or- çamento do Instituto de Previdência do Estado da Paraíba - IPEP.
+lei correrao a conta das dotações orçamentárias específicas do orçamento do Instituto de Previdência do Estado da Paraíba - IPEP.
 
-**Art. 39** - Esta lei entra em vigor na data de sua pu- blicação, produzindo efeitos financeiros a partir de 19 de outubro de 1989.
+**Art. 39** - Esta lei entra em vigor na data de sua publicação, produzindo efeitos financeiros a partir de 19 de outubro de 1989.
 
 **Art. 49** - Revogam-se as disposições em contrário.
 

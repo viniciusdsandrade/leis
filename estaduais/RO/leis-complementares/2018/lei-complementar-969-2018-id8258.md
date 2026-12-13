@@ -57,7 +57,7 @@ Chefe de Divisão de Re-
 
 gistro de Preços
 
-Chefe da Divisão de Aná- lise de Termo de Refe-
+Chefe da Divisão de Análise de Termo de Refe-
 
 rência
 
@@ -65,7 +65,7 @@ TABELA 11 SUPERINTÊNDECIA DE RECURSOS HUMANOS Código Remune-
 
 ração RDS-3 Superintendente
 
-SUPERINTENDENTE Gerente de Gestão de DGS-1 Pessoas e Folha de Pa- gamento
+SUPERINTENDENTE Gerente de Gestão de DGS-1 Pessoas e Folha de Pagamento
 
 GERÊNCIA DE GESTÃO
 
@@ -185,7 +185,7 @@ ração Secretário Administra- RDS-2
 
 tivo Secretária de Gabinete DGS-6
 
-SECRETÁRIO Chefe de Divisão Elabo- ração De Termo De Re-
+SECRETÁRIO Chefe de Divisão Elaboração De Termo De Re-
 
 ferência
 
@@ -195,7 +195,7 @@ muneração Superintendente de Tecnologia da Informa- RDS-3
 
 GABINETE DO SUPERIN- ção TENDENTE
 
-Diretor do Departamen- to de Infraestrutura e
+Diretor do Departamento de Infraestrutura e
 
 Suporte Operacional
 
@@ -307,7 +307,7 @@ Presidente da Comissão Per- DGS-5
 
 manente de Sindicância Presidente da Comissão de DGS-5
 
-Processo Administrativo Dis- ciplinar Membros de Comissão DGS-6
+Processo Administrativo Disciplinar Membros de Comissão DGS-6
 
 Secretária de Apoio DGS-9
 
@@ -447,7 +447,7 @@ Diretor de Departamento de
 
 Arquitetura e Urbanismo
 
-ARQUITETURA E UR- BANISMO
+ARQUITETURA E URBANISMO
 
 Chefe de Divisão de Desenho
 
@@ -481,7 +481,7 @@ Assembleia Legislativa de Rondonia
 
 ADMINISTRATIVA
 
-Chefe de Divisão de Tecnolo- gia e Informação
+Chefe de Divisão de Tecnologia e Informação
 
 Chefe de Divisão de Biblioteca
 

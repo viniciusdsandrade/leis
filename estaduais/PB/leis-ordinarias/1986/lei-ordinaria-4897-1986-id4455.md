@@ -21,7 +21,7 @@ LEI N.° 4.897 , de 12 de de 19 86 dezembro Autoriza a concessão de pensão e d
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** -Fica o Poder Executivo autorizado a conceder uma pensão mensal e vitalícia a Sra. ANATHILDE EMÍLIA DA COSTA, viúva do ser- vidor Victor Pedro da Costa.
+**Art. 1º** -Fica o Poder Executivo autorizado a conceder uma pensão mensal e vitalícia a Sra. ANATHILDE EMÍLIA DA COSTA, viúva do servidor Victor Pedro da Costa.
 
 **Art. 2º** - A despesa decorrente da execução da presen te Lei correrá por conta das dotações próprias do orçamento do Estado.
 

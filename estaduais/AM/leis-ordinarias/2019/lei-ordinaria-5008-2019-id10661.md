@@ -29,7 +29,7 @@ DECRETA:
 
 **§ 1.º** Os debates de que trata o caput deste artigo deverão contar com a participação de instituições públicas, ONGs, entidades da sociedade civil, agências de financiamento, empresas e outros.
 
-**§ 2.º** O Poder Executivo, por meio da Secretaria de Estado de Assistência Social - SEAS, poderá desenvolver a programação e a promoção dos debates sobre o tema, bem como desenvolver ações específicas voltadas para o enfrentamento da exploração sexual infanto- juvenil.
+**§ 2.º** O Poder Executivo, por meio da Secretaria de Estado de Assistência Social - SEAS, poderá desenvolver a programação e a promoção dos debates sobre o tema, bem como desenvolver ações específicas voltadas para o enfrentamento da exploração sexual infanto-juvenil.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
 

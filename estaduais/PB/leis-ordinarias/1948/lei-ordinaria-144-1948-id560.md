@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA
 
-LEI N° 144, DE 13 DE OUTUBRO DE 1948 Institue uma pensao de 3$ 500,00 em favor de diversos ór- "O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte lei;ại Artigo 10 - Fica concedida a pensão mensal de E 500,00 (Quinhentos cruzeiros ), em favor dos órfãos Ivonete Costa Vilar, José Adalberto Costa, Ivonildo Costa Vilar, Iuiz Costa Vilar, Ivandro Costa Vilar, Eugênio Costa Vilar, Efigê- nio Costa Vilar, Maria Inês Costa Vilar, Iolanda Costa Vilar e Ivone Costa Vilar, filhos da professôra publica Ivete Vilar de Queiroz e seu marido Apolônio Costa Sales, ambos falecidos no corrente ano.
+LEI N° 144, DE 13 DE OUTUBRO DE 1948 Institue uma pensao de 3$ 500,00 em favor de diversos ór- "O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei;ại Artigo 10 - Fica concedida a pensão mensal de E 500,00 (Quinhentos cruzeiros ), em favor dos órfãos Ivonete Costa Vilar, José Adalberto Costa, Ivonildo Costa Vilar, Iuiz Costa Vilar, Ivandro Costa Vilar, Eugênio Costa Vilar, Efigênio Costa Vilar, Maria Inês Costa Vilar, Iolanda Costa Vilar e Ivone Costa Vilar, filhos da professôra publica Ivete Vilar de Queiroz e seu marido Apolônio Costa Sales, ambos falecidos no corrente ano.
 
-Parágrafo Único - À medida que os beneficiados forem se tornando maiores na forma da lei, vão sendo exclui - dos dêste benefício e os seus direitos transferidos automati- camente aos demais, permanecendo a referida pensão ate que o mais moço, por sua vez, atinja a maioridade. a A pensão de que fala esta lei será atendida a contar do mes de Agosto do corrente ano, ficando o Poder Executivo, para isto, autorizado a abrir o crédito espe cial necessario, para o corrente exercício.
+Parágrafo Único - À medida que os beneficiados forem se tornando maiores na forma da lei, vão sendo exclui - dos dêste benefício e os seus direitos transferidos automaticamente aos demais, permanecendo a referida pensão ate que o mais moço, por sua vez, atinja a maioridade. a A pensão de que fala esta lei será atendida a contar do mes de Agosto do corrente ano, ficando o Poder Executivo, para isto, autorizado a abrir o crédito espe cial necessario, para o corrente exercício.
 
 GOVERNO DA PARAÍBA SECRETARIA DA ASSEMBLEIA LEGISLATIVA
 
-Artigo 38 - Revogam-se as disposições em con- trario. Paço da Assembleia Legislativa do Estado da Paraíba, em 13 de Outubro de 1948. Hasia Milisa PRESIDENTE warh Furillenne trant 10 SECRETÁRIO
+Artigo 38 - Revogam-se as disposições em contrario. Paço da Assembleia Legislativa do Estado da Paraíba, em 13 de Outubro de 1948. Hasia Milisa PRESIDENTE warh Furillenne trant 10 SECRETÁRIO
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DA ASSEMBLÉIA, 14-Outubro-1948 1° Secretário

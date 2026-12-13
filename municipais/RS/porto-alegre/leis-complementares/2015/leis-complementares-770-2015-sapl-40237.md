@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 15.0.000008109
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/40237"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20770.pdf"
 sha256_fonte: "9fd68174c1764ad124c8937aafd335e5c9064d630b6d2a0ce4b82c13a3655e17"
-sha256_texto: "b3c3fea21c614222766d7ec1d326663e8ba2198281bd6e034525de2b99ae801a"
+sha256_texto: "9230affe7198275eb3d1a547e4ed73d4afb7f0960837072b58fd9072455b2c9e"
 baixado_em: "2026-10-28"
 ---
 
@@ -39,7 +39,7 @@ V – heliponto público o heliponto civil destinado ao uso de helicópteros em 
 
 VI – heliponto militar o heliponto destinado ao uso de helicópteros militares; e
 
-VII – área de pouso ocasional a área de pouso e decolagem em local não homolo- gado ou em local registrado para realização de pousos ocasionais, previstos em lei.
+VII – área de pouso ocasional a área de pouso e decolagem em local não homologado ou em local registrado para realização de pousos ocasionais, previstos em lei.
 
 **Art. 3º** A implantação de helipontos atenderá aos seguintes objetivos:
 
@@ -53,23 +53,23 @@ IV – disponibilizar meio de transporte urbano de natureza especial ágil e seg
 
 V – prover o Município de Porto Alegre com áreas devidamente regulamentadas para pouso de emergência de helicópteros; e
 
-VI – fomentar o lazer e o turismo no Município de Porto Alegre, ligando-o a ou- tros polos turísticos.
+VI – fomentar o lazer e o turismo no Município de Porto Alegre, ligando-o a outros polos turísticos.
 
-**Art. 4º** A análise e a aprovação de helipontos deverão observar a seguinte legis- lação:
+**Art. 4º** A análise e a aprovação de helipontos deverão observar a seguinte legislação:
 
-I – Lei Complementar nº 434, de 1º de dezembro de 1999 – Plano Diretor de De- senvolvimento Urbano Ambiental (PDDUA) –, e alterações posteriores;
+I – Lei Complementar nº 434, de 1º de dezembro de 1999 – Plano Diretor de Desenvolvimento Urbano Ambiental (PDDUA) –, e alterações posteriores;
 
 II – Lei Complementar Estadual nº 14.376, de 26 de dezembro de 2013;
 
-III – Lei Federal nº 7.565, de 19 de dezembro de 1986 – Código Brasileiro de Ae- ronáutica –, e alterações posteriores;
+III – Lei Federal nº 7.565, de 19 de dezembro de 1986 – Código Brasileiro de Aeronáutica –, e alterações posteriores;
 
 IV – Resolução nº 158, de 13 de julho de 2010, da ANAC;
 
-V – Portaria nº 1.227, de 30 de julho de 2010, da Superintendência de Infraestru- tura Aeroportuária (SIA), da ANAC;
+V – Portaria nº 1.227, de 30 de julho de 2010, da Superintendência de Infraestrutura Aeroportuária (SIA), da ANAC;
 
 VI – Resolução nº 202, de 28 de setembro de 2011 – Regulamento Brasileiro da Aviação Civil (RBAC) nº 161 –, da ANAC;
 
-VII – Portaria nº 18/GM5, de 14 de fevereiro de 1974, do Comando da Aeronáuti- ca, da ANAC;
+VII – Portaria nº 18/GM5, de 14 de fevereiro de 1974, do Comando da Aeronáutica, da ANAC;
 
 VIII – Portaria nº 256/GC5, de 13 de maio de 2011, do Comando da Aeronáutica, da ANAC;
 
@@ -81,33 +81,33 @@ X – Instrução do Comando da Aeronáutica nº 11-3, de 31 de agosto de 2012, 
 
 I – providenciar autorização prévia expedida pela ANAC;
 
-II – providenciar, quanto à influência no tráfego aéreo, manifestação do V Co- mando Aéreo Regional (V Comar);
+II – providenciar, quanto à influência no tráfego aéreo, manifestação do V Comando Aéreo Regional (V Comar);
 
-III – requerer a aprovação e o licenciamento da atividade, por parte dos órgãos municipais competentes, na forma de Projeto Especial de Impacto Urbano de 2o Grau, em face da sua classificação nos Anexos 5.2 e 11.2 da Lei Complementar nº 434, de 1999, e alterações pos- teriores;
+III – requerer a aprovação e o licenciamento da atividade, por parte dos órgãos municipais competentes, na forma de Projeto Especial de Impacto Urbano de 2o Grau, em face da sua classificação nos Anexos 5.2 e 11.2 da Lei Complementar nº 434, de 1999, e alterações posteriores;
 
-IV – requerer licença ambiental à Secretaria Municipal do Meio Ambiente, medi- ante apresentação de documentação exigida pelo órgão;
+IV – requerer licença ambiental à Secretaria Municipal do Meio Ambiente, mediante apresentação de documentação exigida pelo órgão;
 
 V – requerer, quando a obra estiver concluída, Carta de Habitação à Secretaria Municipal de Urbanismo (Smurb); e
 
-VI – notificar a ANAC, quando o heliponto estiver concluído, somente podendo entrar em operação após a emissão de seu registro ou a sua homologação por parte daquele ór- gão.
+VI – notificar a ANAC, quando o heliponto estiver concluído, somente podendo entrar em operação após a emissão de seu registro ou a sua homologação por parte daquele órgão.
 
 **§ 1º** São condições de instalação de helipontos:
 
-I – área que comporte a plataforma de pouso, com as dimensões exigidas pelo ór- gão competente da Aeronáutica; e
+I – área que comporte a plataforma de pouso, com as dimensões exigidas pelo órgão competente da Aeronáutica; e
 
 II – recuos mínimos de 5m (cinco metros) em relação a todas as divisas do lote.
 
-**§ 2º** Os documentos a serem apresentados aos órgãos municipais competentes e os procedimentos para avaliação e aprovação do pedido de implantação de heliponto serão regu- lamentados por decreto.
+**§ 2º** Os documentos a serem apresentados aos órgãos municipais competentes e os procedimentos para avaliação e aprovação do pedido de implantação de heliponto serão regulamentados por decreto.
 
-**Art. 6o** Para fins de avaliação dos impactos decorrentes da implantação de heli- ponto, quanto à qualidade de vida da população do entorno, poderá ser solicitado, a critério dos órgãos licenciadores, Estudo de Impacto Ambiental (EIA) ou Estudo de Impacto de Vizinhança (EIV).
+**Art. 6o** Para fins de avaliação dos impactos decorrentes da implantação de heliponto, quanto à qualidade de vida da população do entorno, poderá ser solicitado, a critério dos órgãos licenciadores, Estudo de Impacto Ambiental (EIA) ou Estudo de Impacto de Vizinhança (EIV).
 
-**Parágrafo único.** Entre os estudos a serem apresentados nos instrumentos de avaliação de impacto, deverá ser contemplada a geração de ruídos emitidos pelo pouso e pela de- colagem de helicópteros, prevista para o local, de modo a não trazer incômodo à coletividade vi- zinha, respeitados os limites sonoros estabelecidos na legislação pertinente à matéria.
+**Parágrafo único.** Entre os estudos a serem apresentados nos instrumentos de avaliação de impacto, deverá ser contemplada a geração de ruídos emitidos pelo pouso e pela decolagem de helicópteros, prevista para o local, de modo a não trazer incômodo à coletividade vizinha, respeitados os limites sonoros estabelecidos na legislação pertinente à matéria.
 
-**Art. 7o** A área construída destinada a heliponto fica equiparada às áreas não adensáveis descritas no inc. I do § 2o do art. 107 da Lei Complementar nº 434, de 1999, e altera- ções posteriores.
+**Art. 7o** A área construída destinada a heliponto fica equiparada às áreas não adensáveis descritas no inc. I do § 2o do art. 107 da Lei Complementar nº 434, de 1999, e alterações posteriores.
 
-**Art. 8º** Em caso de localizar-se no topo de prédios, a área construída destinada a heliponto equipara-se, em termos de volumetria, àquelas destinadas a abrigar áreas de equipa- mentos, localizadas no elemento morfológico denominado Volume Superior, conforme disposto no inc. III do art. 105 da Lei Complementar nº 434, de 1999, e alterações posteriores, as quais não são consideradas no cálculo da altura máxima das edificações permitida por essa Lei Com- plementar.
+**Art. 8º** Em caso de localizar-se no topo de prédios, a área construída destinada a heliponto equipara-se, em termos de volumetria, àquelas destinadas a abrigar áreas de equipamentos, localizadas no elemento morfológico denominado Volume Superior, conforme disposto no inc. III do art. 105 da Lei Complementar nº 434, de 1999, e alterações posteriores, as quais não são consideradas no cálculo da altura máxima das edificações permitida por essa Lei Complementar.
 
-**Art. 9º** Fica vedada a implantação de helipontos em áreas predominantemente re- sidenciais, reservas biológicas e áreas de parque natural, descritas, respectivamente, nos incs. I, VII e VIII do caput do art. 32 da Lei Complementar nº 434, de 1999, e alterações posteriores.
+**Art. 9º** Fica vedada a implantação de helipontos em áreas predominantemente residenciais, reservas biológicas e áreas de parque natural, descritas, respectivamente, nos incs. I, VII e VIII do caput do art. 32 da Lei Complementar nº 434, de 1999, e alterações posteriores.
 
 **§ 1º** Para priorizar o atendimento de emergências nas áreas de saúde e segurança pública, fica facultada a implantação de helipontos em:
 
@@ -123,23 +123,23 @@ V – locais destinados a grandes eventos públicos; e
 
 VI – outros locais que venham a ser identificados como estratégicos.
 
-**§ 2º** Para fins de transporte de usuários para diversas finalidades, também será au- torizada a implantação de helipontos em outras áreas ou edificações, com o atendimento dos re- quisitos estabelecidos nesta Lei Complementar.
+**§ 2º** Para fins de transporte de usuários para diversas finalidades, também será autorizada a implantação de helipontos em outras áreas ou edificações, com o atendimento dos requisitos estabelecidos nesta Lei Complementar.
 
 **§ 3º** Com a finalidade de incrementar o desenvolvimento turístico da região, por meio de voos turísticos e culturais, poderá ser implantado heliponto em área pública e em área privada.
 
-**§ 4º** A implantação de heliponto em área pública, bem como sua utilização, pode- rá realizar-se por meio de convênio com entidade privada.
+**§ 4º** A implantação de heliponto em área pública, bem como sua utilização, poderá realizar-se por meio de convênio com entidade privada.
 
-**Art. 10.** Os planos e os programas destinados à implantação de helipontos deve- rão contemplar previsão de modernização das estruturas administrativas municipais, visando a:
+**Art. 10.** Os planos e os programas destinados à implantação de helipontos deverão contemplar previsão de modernização das estruturas administrativas municipais, visando a:
 
-I – propiciar agilidade aos processos administrativos referentes à análise e à apro- vação dessas atividades, desde que apresentadas as devidas autorizações da Aeronáutica e da ANAC, bem como todos os documentos necessários à avaliação do projeto por parte do Municí- pio de Porto Alegre; e
+I – propiciar agilidade aos processos administrativos referentes à análise e à aprovação dessas atividades, desde que apresentadas as devidas autorizações da Aeronáutica e da ANAC, bem como todos os documentos necessários à avaliação do projeto por parte do Município de Porto Alegre; e
 
-II – manter cadastro atualizado dos helipontos homologados ou registrados junto à ANAC, conforme sua utilização pública ou privada, com destaque àqueles de caráter emergenci- al, assegurando à comunidade orientação clara quanto à sua utilização.
+II – manter cadastro atualizado dos helipontos homologados ou registrados junto à ANAC, conforme sua utilização pública ou privada, com destaque àqueles de caráter emergencial, assegurando à comunidade orientação clara quanto à sua utilização.
 
-**Art. 11.** Para os fins do disposto nesta Lei Complementar, não será objeto de li- cenciamento municipal o uso de área de pouso ocasional.
+**Art. 11.** Para os fins do disposto nesta Lei Complementar, não será objeto de licenciamento municipal o uso de área de pouso ocasional.
 
-**Art. 12.** Os helipontos já instalados que estiverem em condição irregular no Mu- nicípio de Porto Alegre deverão iniciar processo administrativo no prazo de 180 (cento e oitenta) dias, contados da data de publicação desta Lei Complementar, visando à aprovação e ao licenci- amento dessa atividade, observada a legislação pertinente à matéria, sob pena de suspensão de sua operação.
+**Art. 12.** Os helipontos já instalados que estiverem em condição irregular no Município de Porto Alegre deverão iniciar processo administrativo no prazo de 180 (cento e oitenta) dias, contados da data de publicação desta Lei Complementar, visando à aprovação e ao licenciamento dessa atividade, observada a legislação pertinente à matéria, sob pena de suspensão de sua operação.
 
-**Art. 13.** O proprietário de área em que for implantado heliponto é diretamente responsável por mantê-lo em condições operacionais, bem como livre de obstáculos que impe- çam operação segura.
+**Art. 13.** O proprietário de área em que for implantado heliponto é diretamente responsável por mantê-lo em condições operacionais, bem como livre de obstáculos que impeçam operação segura.
 
 **Art. 14.** Esta Lei Complementar entra em vigor na data de sua publicação.
 

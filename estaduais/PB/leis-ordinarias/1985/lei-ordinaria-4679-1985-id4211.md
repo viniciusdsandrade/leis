@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.º 4.679 , de 08 de de 19 85 fevereiro Autoriza a inclusão dos ce letistas no Quadro Especial e dá ou- tras providências.
+LEI N.º 4.679 , de 08 de de 19 85 fevereiro Autoriza a inclusão dos ce letistas no Quadro Especial e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica autorizado ao Poder Legislativo promo ver a transferência do regime jurídico dos servidores ocupantes de em- pregos e funções regidos pela CIT - Consolidação das Leis do Trabalho.
+**Art. 1º** - Fica autorizado ao Poder Legislativo promo ver a transferência do regime jurídico dos servidores ocupantes de empregos e funções regidos pela CIT - Consolidação das Leis do Trabalho.
 
-**Art. 2º** - A inclusão dos servidores celetistas de que trata esta Lei, no Quadro Especial será feita opcionalmente, devendo os seus ocupantes apostilarem, dentro do prazo de 30 dias os respecti- vos títulos na Secretaria Administrativa desta Assembléia.
+**Art. 2º** - A inclusão dos servidores celetistas de que trata esta Lei, no Quadro Especial será feita opcionalmente, devendo os seus ocupantes apostilarem, dentro do prazo de 30 dias os respectivos títulos na Secretaria Administrativa desta Assembléia.
 
-**Art. 3º** - Os servidores integrados ao Quadro Especi- al por força desta Lei, terão assegurados os níveis salariais de empre- go e renda, e farão jus a gratificação adicional por tempo de serviço e demais direitos e vantagens conferidas pela legislação vigente.
+**Art. 3º** - Os servidores integrados ao Quadro Especial por força desta Lei, terão assegurados os níveis salariais de emprego e renda, e farão jus a gratificação adicional por tempo de serviço e demais direitos e vantagens conferidas pela legislação vigente.
 
-**Art. 4º** - Fica o Poder Legislativo autorizado a bai- xar normas Regulamentares e Complementares necessárias à execução da presente Lei.
+**Art. 4º** - Fica o Poder Legislativo autorizado a baixar normas Regulamentares e Complementares necessárias à execução da presente Lei.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 02/desvereiro/ 1285. Sukerde
 

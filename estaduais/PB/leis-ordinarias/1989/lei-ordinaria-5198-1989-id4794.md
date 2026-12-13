@@ -17,15 +17,15 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5 .198 , de 23 de novembro de 1939
 
-Reajusta vencimentos, salários e gratifica- ções dos órgãos de regime especial, e dá outras providências.
+Reajusta vencimentos, salários e gratificações dos órgãos de regime especial, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-**Art. 19** - Os níveis de vencimentos, salários e gratifica- ções dos servidores da Superintendência de Administração do Meio Ambien- te, da Loteria do Estado da Paraíba, de "A União - Superintendência de Imprensa e Editora", da Escola de Serviço Público do Estado da Paraíba, do Instituto de Desenvolvimento Municipal e Estadual, da Superintendên- cia de Industrialização do Estado da Paraíba, do Escritório de Promoção de Exportação do Estado da Paraíba e da Comissão Estadual de Planejamen- to Agrícola, sao reajustados para os valores constantes dos Anexos I a VIII, a esta Lei.
+**Art. 19** - Os níveis de vencimentos, salários e gratificações dos servidores da Superintendência de Administração do Meio Ambiente, da Loteria do Estado da Paraíba, de "A União - Superintendência de Imprensa e Editora", da Escola de Serviço Público do Estado da Paraíba, do Instituto de Desenvolvimento Municipal e Estadual, da Superintendência de Industrialização do Estado da Paraíba, do Escritório de Promoção de Exportação do Estado da Paraíba e da Comissão Estadual de Planejamento Agrícola, sao reajustados para os valores constantes dos Anexos I a VIII, a esta Lei.
 
 **Art. 29** - ~fixado em NCz$ 38,17 (trinta e oito cruzados novos e dezessete centavos) o valor de cada cota do Auxilio Familia.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publica- çao, retroagindo seus efeitos financeiros ao dia 19 de outubro de 1989.
+**Art. 39** - Esta Lei entra em vigor na data de sua publicaçao, retroagindo seus efeitos financeiros ao dia 19 de outubro de 1989.
 
 **Art. 49** - Revogam-se as disposições em contrário.
 

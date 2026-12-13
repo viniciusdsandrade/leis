@@ -147,7 +147,7 @@ III - manter canais de comunicação direta com a sociedade, entidades e movimen
 
 IV - receber e catalogar informações referentes a indícios de irregularidades no uso de recursos públicos, obtidos por meio da internet ou outro meio apropriado;
 
-V - realizar triagem das comunicações indicadas nos incisos I a IV e encaminhá- las aos setores competentes do Tribunal, para averiguação e eventuais providências, mantendo controle e acompanhando as averiguações e providências adotadas;
+V - realizar triagem das comunicações indicadas nos incisos I a IV e encaminhá-las aos setores competentes do Tribunal, para averiguação e eventuais providências, mantendo controle e acompanhando as averiguações e providências adotadas;
 
 VI - organizar-se em unidades especializadas pela relevância das matérias ou das ações de fiscalização do Tribunal.
 
@@ -193,9 +193,9 @@ III - votar nos feitos postos em pauta em caso de divergência entre os demais j
 
 **Parágrafo único.** Não poderão gozar férias simultaneamente mais de 04 (quatro) Conselheiros, 02 (dois) Auditores e 06 (seis) Membros do Ministério Público.”
 
-**Art. 2.º** O Capítulo III da Lei n. 2.423, de 10 de dezembro de 1996, passa a denominar- se “Do Tribunal Pleno, das Câmaras, da Escola de Contas Públicas e das Delegações de Controle”.
+**Art. 2.º** O Capítulo III da Lei n. 2.423, de 10 de dezembro de 1996, passa a denominar-se “Do Tribunal Pleno, das Câmaras, da Escola de Contas Públicas e das Delegações de Controle”.
 
-**Art. 3.º** O capítulo IV da Lei n. 2.423, de 10 de dezembro de 1996, passa a denominar- se “Do Presidente, do Vice-Presidente, do Corregedor-Geral e do Ouvidor e dos Presidentes das Câmaras do Tribunal de Contas”.
+**Art. 3.º** O capítulo IV da Lei n. 2.423, de 10 de dezembro de 1996, passa a denominar-se “Do Presidente, do Vice-Presidente, do Corregedor-Geral e do Ouvidor e dos Presidentes das Câmaras do Tribunal de Contas”.
 
 **Art. 4.º** Esta Lei entra em vigor na data de sua publicação, revogadas as demais disposições em contrário, em especial:
 

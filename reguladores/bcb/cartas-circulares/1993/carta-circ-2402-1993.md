@@ -22,7 +22,7 @@ Divulga os Valores Basicos de Custeio (VBC) para a lavoura de cacau, safra 1993/
 
 **Art. 1..** Comunicamos que foram fixados os Valores Basicos de Custeio (VBC) para a lavoura de cacau, safra 1993/94, para os Estados do Acre, Amazonas, Maranhao, Mato Grosso, Para e Rondonia.
 
-**Art. 2..** Em consequencia, encontra-se anexa a fo- lha necessaria a atualizacao do Documento n. 3 do Manual de Credito Rural (MCR).
+**Art. 2..** Em consequencia, encontra-se anexa a folha necessaria a atualizacao do Documento n. 3 do Manual de Credito Rural (MCR).
 
 **Art. 3..** Esta Carta-Circular entra em vigor na data de sua publicacao.
 
@@ -32,4 +32,4 @@ DEPARTAMENTO DE NORMAS DO SISTEMA FINANCEIRO
 
 Ligia Maria Rocha e Benevides Chefe em exercicio
 
-OBS: o documento anexo encontra-se a disposicao nas Delegacias Regio- nais do Banco Central.
+OBS: o documento anexo encontra-se a disposicao nas Delegacias Regionais do Banco Central.

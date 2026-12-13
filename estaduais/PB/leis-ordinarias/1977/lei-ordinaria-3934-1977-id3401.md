@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOYERNO DA PARAIBA
 
-LEI N. 3.934 , de 08 de de 1977 novembro QUE CONCEDE O TITULO DE CI DADÃO PARAIBANO AO DR. AGOSTINHO VELLOSO DA SILVEIRA, PELOS RELE - VANTES SERVIÇOS PRESTADOS AO NOS- SO ESTADO E CONTÉM OUTRAS PROVI - DENCIAS.
+LEI N. 3.934 , de 08 de de 1977 novembro QUE CONCEDE O TITULO DE CI DADÃO PARAIBANO AO DR. AGOSTINHO VELLOSO DA SILVEIRA, PELOS RELE - VANTES SERVIÇOS PRESTADOS AO NOSSO ESTADO E CONTÉM OUTRAS PROVI - DENCIAS.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -35,7 +35,7 @@ O Presidente da Assembléia faz saber que o Poder Le gislativo do Estado decreta
 
 **Art. 11** ....
 
-I - Ordinariamente, duas vezes por ano, de 1º de feverei- ro a 30 de março, e de 1º de outubro a 30 de novembro.
+I - Ordinariamente, duas vezes por ano, de 1º de fevereiro a 30 de março, e de 1º de outubro a 30 de novembro.
 
 **Art. 49** ...... ......
 

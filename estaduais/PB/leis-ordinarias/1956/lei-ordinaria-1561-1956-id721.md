@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA
 
-LEI N. 1.561 de 19 de outubro de 1956. Reconhece de ut1l1dade pú- blica e subvenciona a Sociedade de Sao Vigente de Paulo, da Vi- la de Remigio.
+LEI N. 1.561 de 19 de outubro de 1956. Reconhece de ut1l1dade pública e subvenciona a Sociedade de Sao Vigente de Paulo, da Vila de Remigio.
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1ª - Fica reconhecida de ut111dade públi ca a Sociedade São Vicente de Paulo, da V1la de Remígio, Muni- cipio de Areia.
+Art. 1ª - Fica reconhecida de ut111dade públi ca a Sociedade São Vicente de Paulo, da V1la de Remígio, Municipio de Areia.
 
 **Art. 2°** - É o Govêrno do Estado autorizado a conceder à Sociedade São Vicente de Paulo, da V1la de Remigio, uma subvenção anual de doze mil cruzeiros ( ($ 12.000,00 ).
 
-**Art. 38** - Para ocorrer às despêsas decorren - tes desta le1, no corrente exercício, é aberto o crédito espe- cial de quatro mil cruzeiros ( 0) 4.000,00 ).
+**Art. 38** - Para ocorrer às despêsas decorren - tes desta le1, no corrente exercício, é aberto o crédito especial de quatro mil cruzeiros ( 0) 4.000,00 ).
 
 **Art. 48** - Esta lei entrará em vigôr na data de publicação, revogadas as disposições em contrário. sua Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 19 de outubro de 1956, 688 da Proclamação da Repú blica. Havia dilis
 

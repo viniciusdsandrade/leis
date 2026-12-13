@@ -19,9 +19,9 @@ AutorM~~~~~~-L.01'1~~::- · D.l(;bn° OO[f) de /VO I~~
 
 DECRETO LEGISLATIVO N° 270, DE 9 DE DEZEMBRO DE 2008.
 
-Concede a Medalha do Mérito Legis- lativo ao Cel PM Delner Freire.
+Concede a Medalha do Mérito Legislativo ao Cel PM Delner Freire.
 
-• O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔ- NIA decreta:
+• O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta:
 
 Faço saber que a Assembléia Legislativa, com fulcro no Decreto Legislativo n" 155, de 27 de setembro de 2001, alterado pelo Decreto n" 165, de 28 de julho de 2003, decretou, e eu, Neodi, Presidente, promulgo o seguinte Decreto Legislativo:
 

@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Paço saber que o Poder Logicletivo decreta 
 
 a) - No padrão Z-4, o carco de Chefe de Polícia;
 
-b) - No padrão 2-3, os cargos de Diretor Geral do De - partamento do Serviço Fúblico, Diretor do Departamento de Educação, Diretor do Departamento de Saúde, Diretor do Departamento da Produ geo, Diretor do Departamento de Obras Publicas, Diretor do Departa mento de Aguas Rurais, Diretor do Tesouro do Estado, Diretor do De partamento de Classificação de Produtos Agro-peculrios, Diretor do Departamento de Estatística, Diretor do Departamento de Serviço Social, Diretor do Departamento de Cooperativismo, Diretor do De - pertamento de Publicidade, Secretário Particular do Governador, De legado Especial de Ordem Política, Social e Iconômica, Contador Ge- ral e Tesoureiro Geral;
+b) - No padrão 2-3, os cargos de Diretor Geral do De - partamento do Serviço Fúblico, Diretor do Departamento de Educação, Diretor do Departamento de Saúde, Diretor do Departamento da Produ geo, Diretor do Departamento de Obras Publicas, Diretor do Departa mento de Aguas Rurais, Diretor do Tesouro do Estado, Diretor do De partamento de Classificação de Produtos Agro-peculrios, Diretor do Departamento de Estatística, Diretor do Departamento de Serviço Social, Diretor do Departamento de Cooperativismo, Diretor do De - pertamento de Publicidade, Secretário Particular do Governador, De legado Especial de Ordem Política, Social e Iconômica, Contador Geral e Tesoureiro Geral;
 
 c) - No padrão 2-1, os cargos de Delegado Ispecial de Investigações e Capturas, Delegado Especial de Trânsito, Delegado Especial de Vigilância Geral e Costumes, Delegados Ispeciais de Campina Grande (Polícia) ... ( VETADO ).
 

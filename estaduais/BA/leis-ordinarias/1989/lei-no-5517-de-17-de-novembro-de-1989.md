@@ -78,7 +78,7 @@ II - cada 03 (três) anos de efetivo exercício de cargos de direção e assesso
 
 III - cada 04 (quatro) anos de efetivo exercício de função gratificada de órgão ou entidade da administração centralizada ou descentralizada do Estado, correspondendo a 01 (um) nível;
 
-IV - cada 05 (cinco) anos de efetivo exercício de cargo de carreira ou 06 (seis) de cargo de direção e asses-soramento superior ou função gratificada de órgão ou entidade da administração centralizada ou descentralizada da União, de outros Estados ou dos Municípios, correspondendo a 01 (um) nível;
+IV - cada 05 (cinco) anos de efetivo exercício de cargo de carreira ou 06 (seis) de cargo de direção e assessoramento superior ou função gratificada de órgão ou entidade da administração centralizada ou descentralizada da União, de outros Estados ou dos Municípios, correspondendo a 01 (um) nível;
 
 **Parágrafo único** - As frações de tempo de serviço que não forem utilizadas servirão de desempate à primeira promoção.
 

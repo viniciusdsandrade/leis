@@ -19,7 +19,7 @@ LEIN. 3.699, DE 22 DE DEZEMBRO DE 2015. Acrescenta dispositivos à Lei n. 688, d
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Os dispositivos adiante enumerados da Lei n. 688, de 27 de dezembro de 1996, que "Insti- tuiu o Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMSiại passam a vigorar com as seguintes redações: "Art. 18..
+**Art. 1°.** Os dispositivos adiante enumerados da Lei n. 688, de 27 de dezembro de 1996, que "Instituiu o Imposto sobre Operações relativas à Circulação de Mercadorias e sobre Prestação de Serviços de Transporte Interestadual e Intermunicipal e de Comunicação - ICMSiại passam a vigorar com as seguintes redações: "Art. 18..
 
 **§ 3º.** Nas hipóteses dos incisos XIII, XIV e XXI, do artigo 17, a base de cálculo do imposto é o valor da operação ou prestação sobre o qual for cobrado o imposto no Estado de origem, e o imposto a recolher será o valor correspondente à diferença entre a alíquota interna e a interestadual, observando-se o disposto no artigo 179-A em relação ao inciso XXI, do artigo 17.
 
@@ -67,17 +67,17 @@ c) o montante relativo à diferença de alíquota interna utilizada neste Estado
 
 j) 26% (vinte e seis por cento), nas operações com: 1. álcool carburante; e 2. gasolina, exceto a de aviação.
 
-**Art. 27-A.** As alíquotas incidentes nas prestações e operações internas previstas nos itens 1, 3, 5, 9 e ", "h" e "¡", do inciso 1, do artigo 27, ficam acrescidas de 2% (dois por 12 da alínea "d" e nas alíneas "g", cento), cujo produto da arrecadação destina-se a compor recurso para financiar Fundo Estadual de Com- bate e Erradicação da Pobreza de Rondônia - FECOEP/RO, instituído pela Lei Complementar n. 842, de 27 de novembro de 2015, em atendimento ao disposto no artigo 82, do Ato das Disposições Constitucionais Transitórias da Constituição Federal, observado o disposto no artigo 180-D.
+**Art. 27-A.** As alíquotas incidentes nas prestações e operações internas previstas nos itens 1, 3, 5, 9 e ", "h" e "¡", do inciso 1, do artigo 27, ficam acrescidas de 2% (dois por 12 da alínea "d" e nas alíneas "g", cento), cujo produto da arrecadação destina-se a compor recurso para financiar Fundo Estadual de Combate e Erradicação da Pobreza de Rondônia - FECOEP/RO, instituído pela Lei Complementar n. 842, de 27 de novembro de 2015, em atendimento ao disposto no artigo 82, do Ato das Disposições Constitucionais Transitórias da Constituição Federal, observado o disposto no artigo 180-D.
 
 Art. 149...
 
-**§ 5º.** No caso de ocorrer falta de pagamento de crédito tributário estimado ou lançado pelo fisco, a Secretaria de Estado de Finanças encaminhará para inscrição em dívida ativa, no prazo de até 120 (cento e vinte) dias contados da data do vencimento, após devidamente notificado o devedor, conforme discipli- nado em Decreto do Poder Executivo.
+**§ 5º.** No caso de ocorrer falta de pagamento de crédito tributário estimado ou lançado pelo fisco, a Secretaria de Estado de Finanças encaminhará para inscrição em dívida ativa, no prazo de até 120 (cento e vinte) dias contados da data do vencimento, após devidamente notificado o devedor, conforme disciplinado em Decreto do Poder Executivo.
 
 **Art. 179-A.** Para efeito de aplicação do disposto no § 3°, do artigo 18, o imposto correspondente à diferença entre a alíquota interna e a interestadual, deverá ser partilhado entre o Estado de Rondônia e as demais unidades da Federação, na seguinte proporção: 1 - nas operações e prestações que destinem bens e serviços a consumidor final não contribuinte localizado em outra unidade da Federação:
 
-a) para o ano de 2016: 40% (quarenta por cento) para a unidade federada de destino e 60% (ses- senta por cento) para o Estado de Rondônia;
+a) para o ano de 2016: 40% (quarenta por cento) para a unidade federada de destino e 60% (sessenta por cento) para o Estado de Rondônia;
 
-b) para o ano de 2017: 60% (sessenta por cento) para a unidade federada de destino e 40% (qua- renta por cento) para o Estado de Rondônia;
+b) para o ano de 2017: 60% (sessenta por cento) para a unidade federada de destino e 40% (quarenta por cento) para o Estado de Rondônia;
 
 c) para o ano de 2018: 80% (oitenta por cento) para a unidade federada de destino e 20% (vinte por cento) para o Estado de Rondônia; e
 

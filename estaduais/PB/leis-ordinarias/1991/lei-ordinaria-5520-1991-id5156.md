@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder L e g is 1ativo decr
 
 Art. lO - Fica reconhecida de Utilidade Pública a Associação de Pais e Mestres do Conjunto Valentina de Figueiredo, com sede e foro na cidade de João Pessoa, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 

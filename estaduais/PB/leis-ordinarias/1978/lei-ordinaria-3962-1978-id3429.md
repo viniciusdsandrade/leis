@@ -19,9 +19,9 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 3.962, DE 16 DE JANEIRO DE 1978. Cria o Distrito de Gravatá no Mu nicípio de Antenor Navarro e dá outras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica criado o Distrito Administrativo e Judi- ciário denominado Gravatá, no Município de Antenor Navarro, com sede no povo ado de Roça Grande, que é elevado ao predicamento de Vila, e cujos limites são os seguintes:
+**Art. 18** - Fica criado o Distrito Administrativo e Judiciário denominado Gravatá, no Município de Antenor Navarro, com sede no povo ado de Roça Grande, que é elevado ao predicamento de Vila, e cujos limites são os seguintes:
 
 a) ao Norte, com a BR-230;
 

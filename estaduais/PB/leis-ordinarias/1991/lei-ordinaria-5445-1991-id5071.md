@@ -17,31 +17,31 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5.445 , de 28 de agosto de 19 91
 
-Reajusta vencimentos, salários,prov en- tos e pensões dos servidores públicos ci- vis e militares do Poder Executivo, e dá outras providências .
+Reajusta vencimentos, salários,prov entos e pensões dos servidores públicos civis e militares do Poder Executivo, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanctono a seguinte Lei:
 
-Art. lQ - Os níveis de vencimento, referências e sol- dos dos servidores civis e militares do Poder Executivo, são reajus- tados nos índices e condições estabelecido s nos anexos I a IX, a es- ta Lei.
+Art. lQ - Os níveis de vencimento, referências e sol- dos dos servidores civis e militares do Poder Executivo, são reajustados nos índices e condições estabelecido s nos anexos I a IX, a esta Lei.
 
-Parágrafo Onico - Os servidores contratados pelo re- gime da C.L.T. ficam reajustados nos mesmos índices e condições es- tabelecidos para os integrantes do Quadro Especial de que trata a
+Parágrafo Onico - Os servidores contratados pelo regime da C.L.T. ficam reajustados nos mesmos índices e condições estabelecidos para os integrantes do Quadro Especial de que trata a
 
 Lei Complementar nQ 25/81.
 
-Art. 2Q - Respeitados os critérios de identidade de categoria ou a equivalência de funções, ou ambos, os proventos da inatividade são reajustados nos mesmos percentuais e condições con- feridos aos servidores em atividade.
+Art. 2Q - Respeitados os critérios de identidade de categoria ou a equivalência de funções, ou ambos, os proventos da inatividade são reajustados nos mesmos percentuais e condições conferidos aos servidores em atividade.
 
-Art. JQ - Os valores das pensões pagas à conta do Te- souro do Estado e de cada cota do Auxílio-Fam ília, são reajustados em 100% (cem por cento) e nos mesmos prazos e condições estabeleci- dos no art. lo, desta Lei.
+Art. JQ - Os valores das pensões pagas à conta do Tesouro do Estado e de cada cota do Auxílio-Fam ília, são reajustados em 100% (cem por cento) e nos mesmos prazos e condições estabelecidos no art. lo, desta Lei.
 
 CAE/nvs
 
 -2-
 
-Art. 4Q - Fica o Poder Executivo autorizado a esten- der os benefícios desta Lei aos prestadores de serviço em regime "pro-tempere" ou emergenciados.
+Art. 4Q - Fica o Poder Executivo autorizado a estender os benefícios desta Lei aos prestadores de serviço em regime "pro-tempere" ou emergenciados.
 
 Art. 5Q - Para atender aos encargos decorrentes da aplicação desta Lei, o Poder Executivo fica autorizado a abrir,no corrente exercício financeiro, crédito suplementar ao Orçamento Geral do Estado até o limite de Cr$ 50.000.000.000,00 cinquenta bilhões de cruzeiros).
 
 Art. 6Q - Revogam-se as disposições em contrário.
 
-Art. 7Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 7Q - Esta Lei entra em vigor na data de sua publicação.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA1BA, em João Pe~ soa, 22 de agosto de 1991; 103Q da Proclamação da República.
 

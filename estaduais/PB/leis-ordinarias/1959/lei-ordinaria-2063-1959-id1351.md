@@ -49,11 +49,11 @@ te será e xc rcid :> por LU~I Pr ~ fei to nOl:wndo .lel0 Covcr :I':'H:or uo Cs 
 
 I-A- L
 
-No uso das prerrogativas que me são conferidas pelo art. 52, inciso 11, da Cons~ituição do Estado, e na forma do § l~, do art. 33, da Carta Magna Estadual, VBTO PARCIAk,j,;NTE o decreto legielativo , oriundo do Projeto de Lei n º 232/58, que dispõe sÔbre a criação do M~ nic{pio e da Comarca de Alhandra. são vetados, do projeto de lei, o parágrafo único do art.1 2 , e os arts. 4 2 , 52, 62 e parte do art. 82. Com o veto ao parágrafo úni co do art. 1 2 , são restringido s os limites da nova comuna aos do atu- al distrito, permanecendo na área polit i ca do municipio de João Pesso~
+No uso das prerrogativas que me são conferidas pelo art. 52, inciso 11, da Cons~ituição do Estado, e na forma do § l~, do art. 33, da Carta Magna Estadual, VBTO PARCIAk,j,;NTE o decreto legielativo , oriundo do Projeto de Lei n º 232/58, que dispõe sÔbre a criação do M~ nic{pio e da Comarca de Alhandra. são vetados, do projeto de lei, o parágrafo único do art.1 2 , e os arts. 4 2 , 52, 62 e parte do art. 82. Com o veto ao parágrafo úni co do art. 1 2 , são restringido s os limites da nova comuna aos do atual distrito, permanecendo na área polit i ca do municipio de João Pesso~
 
 os distritos de Conde e Pitimbú, cujas populações, na rápida tramita - ção do projeto, deixaram de ser consultadas. A iniciativa dos habitan t es dos do :~s distritos, na expressão do seu desejo de permanecerem na
 
-órbita do município de João Pessoa, ob j etivou-se apenas quando o pro- jeto subia à sanção gov e rn~nental. Dai o veto como unico remédi o que não anula, por outro lado , o estatuto emancipador do novo munic1pio de Alhandra. Com os vetos aos arts. 4 2 , 5 2 , e 6 2 , deixa de ser criada a co= marca, por desnecessaria em face do s restritos limites da área que pe~ maneceria sob a respectiva jurisdição e sua escassa demografia. Parte do art. 82 e suprimida c omo decorrência dos vetos aos arts. 4 2 , 52 ~ 62. Pa lácio do Govêrno do Estado da Paraíba, em João Pessoa, 24 de Abril de 195 9 ; 712 da Proclamação da República.
+órbita do município de João Pessoa, ob j etivou-se apenas quando o projeto subia à sanção gov e rn~nental. Dai o veto como unico remédi o que não anula, por outro lado , o estatuto emancipador do novo munic1pio de Alhandra. Com os vetos aos arts. 4 2 , 5 2 , e 6 2 , deixa de ser criada a co= marca, por desnecessaria em face do s restritos limites da área que pe~ maneceria sob a respectiva jurisdição e sua escassa demografia. Parte do art. 82 e suprimida c omo decorrência dos vetos aos arts. 4 2 , 52 ~ 62. Pa lácio do Govêrno do Estado da Paraíba, em João Pessoa, 24 de Abril de 195 9 ; 712 da Proclamação da República.
 
 Pedro Moreno Gondim GOVERNADOR
 

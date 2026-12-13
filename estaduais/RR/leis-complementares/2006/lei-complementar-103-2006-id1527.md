@@ -67,7 +67,7 @@ Art. 12.
 
 **§ 10.** O Soldado, o Cabo e o Sargento da ativa, ou convocados para a ativa, completando vinte e nove anos e seis meses de serviço, computado o tempo para a inatividade, independoitemente de curso e vaga, serão, mediante requerimaito do interessado, promovidos á graduação imediata.
 
-§11.0 Soldado, o Cabo e o Sargento da ativa, ou convocados para a ativa, que, por ocasião da entrada em vigor desta Lei,já possuir mais de vinte e nove anos e seis meses de serviço e ainda estiver na ativa, mediante requerimento do interessado, será, independentemente de curso ou vaga, prgiruMádD à graduação imediata, devendo, após seis meses da data da jjohiSçÍo, ser trai^ferido, ex- officio, para a reserva remunerada.
+§11.0 Soldado, o Cabo e o Sargento da ativa, ou convocados para a ativa, que, por ocasião da entrada em vigor desta Lei,já possuir mais de vinte e nove anos e seis meses de serviço e ainda estiver na ativa, mediante requerimento do interessado, será, independentemente de curso ou vaga, prgiruMádD à graduação imediata, devendo, após seis meses da data da jjohiSçÍo, ser trai^ferido, ex-officio, para a reserva remunerada.
 
 **§ 12.** Opolicial militar, promovido pelo critérÍQ^e vint^enove anos^ seis meses, não mudará de quadro.
 

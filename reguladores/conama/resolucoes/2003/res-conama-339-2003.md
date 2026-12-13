@@ -21,27 +21,27 @@ Correlações: · Revoga as Resoluções no 266/00 e 287/01
 
 Dispõe sobre a criação, normatização e o funcionamento dos jardins botânicos, e dá outras providências.
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pelos arts. 6o e 8o , da Lei no 6.938, de 31 de agosto de 1981, regu- lamentada pelo Decreto no 99.274, de 6 de junho de 1990, e tendo em vista o disposto em seu Regimento Interno, anexo à Portaria no 499, de 18 de dezembro de 200222, e Considerando a necessidade de estabelecer diretrizes para a criação de jardins botâ- nicos, normatizar funcionamentos e definir os objetivos, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, no uso das competências que lhe são conferidas pelos arts. 6o e 8o , da Lei no 6.938, de 31 de agosto de 1981, regulamentada pelo Decreto no 99.274, de 6 de junho de 1990, e tendo em vista o disposto em seu Regimento Interno, anexo à Portaria no 499, de 18 de dezembro de 200222, e Considerando a necessidade de estabelecer diretrizes para a criação de jardins botânicos, normatizar funcionamentos e definir os objetivos, resolve:
 
-**Art. 1o** Para os efeitos desta Resolução entende-se como jardim botânico a área prote- gida, constituída no seu todo ou em parte, por coleções de plantas vivas cientificamente reconhecidas, organizadas, documentadas e identificadas, com a finalidade de estudo, pesquisa e documentação do patrimônio florístico do País, acessível ao público, no todo ou em parte, servindo à educação, à cultura, ao lazer e à conservação do meio ambiente.
+**Art. 1o** Para os efeitos desta Resolução entende-se como jardim botânico a área protegida, constituída no seu todo ou em parte, por coleções de plantas vivas cientificamente reconhecidas, organizadas, documentadas e identificadas, com a finalidade de estudo, pesquisa e documentação do patrimônio florístico do País, acessível ao público, no todo ou em parte, servindo à educação, à cultura, ao lazer e à conservação do meio ambiente.
 
 **Art. 2o** Os jardins botânicos terão por objetivo:
 
 I - promover a pesquisa, a conservação, a preservação, a educação ambiental e o lazer compatível com a finalidade de difundir o valor multicultural das plantas e sua utilização sustentável;
 
-II - proteger, inclusive por meio de tecnologia apropriada de cultivos, espécies silves- tres, ou raras, ou ameaçadas de extinção, especialmente no âmbito local e regional, bem como resguardar espécies econômica e ecologicamente importantes para a restauração ou reabilitação de ecossistemas;
+II - proteger, inclusive por meio de tecnologia apropriada de cultivos, espécies silvestres, ou raras, ou ameaçadas de extinção, especialmente no âmbito local e regional, bem como resguardar espécies econômica e ecologicamente importantes para a restauração ou reabilitação de ecossistemas;
 
 III - manter bancos de germoplasma ex situ e reservas genéticas in situ;
 
 IV - realizar, de forma sistemática e organizada, registros e documentação de plantas, referentes ao acervo vegetal, visando plena utilização para conservação e preservação da natureza, para pesquisa científica e educação;
 
-V - promover intercâmbio científico, técnico e cultural com entidades e órgãos na- cionais e estrangeiros; e
+V - promover intercâmbio científico, técnico e cultural com entidades e órgãos nacionais e estrangeiros; e
 
 VI - estimular e promover a capacitação de recursos humanos.
 
 **Art. 3o** O jardim botânico criado pela União, Estado, Município, Distrito Federal ou pela iniciativa particular, deverá ser registrado no Ministério do Meio Ambiente, que supervisionará o cumprimento do disposto nesta Resolução.
 
-§ 1o Compete à Secretaria de Biodiversidade e Florestas do Ministério do Meio Am- biente, o acompanhamento e análise dos assuntos relativos à implementação da presente Resolução.
+§ 1o Compete à Secretaria de Biodiversidade e Florestas do Ministério do Meio Ambiente, o acompanhamento e análise dos assuntos relativos à implementação da presente Resolução.
 
 § 2o A concessão de registros de jardins botânicos será efetuada pelo Ministério do Meio Ambiente, por intermédio do Instituto de Pesquisas Jardim Botânico do Rio de Janeiro-JBRJ.
 
@@ -53,7 +53,7 @@ II - memorial descritivo da área protegida; e
 
 III - planejamento global contendo proposta de funcionamento, projetos de pesquisa científica e de educação ambiental. 22 Portaria revogada pela Portaria MMA nº 168, de 10 de junho de 2005.
 
-**Art. 5o** O jardim botânico será classificado em três categorias denominadas “A”, “B” e “C”, observando-se critérios técnicos que levarão em conta a sua infra-estrutura, qua- lificações do corpo técnico e de pesquisadores, objetivos, localização e especialização operacional.
+**Art. 5o** O jardim botânico será classificado em três categorias denominadas “A”, “B” e “C”, observando-se critérios técnicos que levarão em conta a sua infra-estrutura, qualificações do corpo técnico e de pesquisadores, objetivos, localização e especialização operacional.
 
 § 1o Nos casos em que não forem atendidas as exigências para a classificação, prevista nos arts. 6o , 7o e 8o desta Resolução, o jardim botânico poderá receber registro provisório com enquadramento na categoria C, desde que atenda a, no mínimo, seis das exigências da categoria para a qual requeriu o enquadramento.
 
@@ -71,7 +71,7 @@ IV - dispor de apoio administrativo e logístico compatível com as atividades a
 
 V - desenvolver programas de pesquisa visando à conservação e à preservação das espécies;
 
-VI - possuir coleções especiais representativas da flora nativa, em estruturas adequa- das;
+VI - possuir coleções especiais representativas da flora nativa, em estruturas adequadas;
 
 VII - desenvolver programas na área de educação ambiental;
 
@@ -105,7 +105,7 @@ IV - dispor de apoio administrativo e logístico compatível com as atividades a
 
 V - desenvolver programas de pesquisa visando à conservação das espécies;
 
-VI - possuir coleções especiais representativas da flora nativa, em estruturas adequa- das;
+VI - possuir coleções especiais representativas da flora nativa, em estruturas adequadas;
 
 VII - desenvolver programas na área de educação ambiental;
 
@@ -135,7 +135,7 @@ IV - dispor de apoio administrativo e logístico compatível com as atividades a
 
 V - desenvolver programas de pesquisa visando à conservação das espécies;
 
-VI - possuir coleções especiais representativas da flora nativa, em estruturas adequa- das;
+VI - possuir coleções especiais representativas da flora nativa, em estruturas adequadas;
 
 VII - desenvolver programas na área de educação ambiental;
 
@@ -159,7 +159,7 @@ III - elaborar seu regimento interno.
 
 **Art. 11.** A CNJB terá a seguinte composição:
 
-I - dois representantes, titular e suplente, dos órgãos e organizações, abaixo indica- dos:
+I - dois representantes, titular e suplente, dos órgãos e organizações, abaixo indicados:
 
 a) Ministério do Meio Ambiente;
 
@@ -171,11 +171,11 @@ d) Rede Brasileira de Jardins Botânicos; e
 
 e) Sociedade Botânica do Brasil.
 
-II - um representante de entidade científica representativa do setor botânico brasi- leiro;
+II - um representante de entidade científica representativa do setor botânico brasileiro;
 
 § 1o Os representantes, titular e suplente, da CNJB serão indicados pelo titular do órgão e organizações referidos dos incisos I e II do art. 11 e designados por ato do Ministro de Estado do Meio Ambiente, não sendo permitida a acumulação de representatividade.
 
-§ 2o O Presidente da CNJB será designado, no mesmo ato referido no parágrafo ante- rior, entre os membros da Comissão.
+§ 2o O Presidente da CNJB será designado, no mesmo ato referido no parágrafo anterior, entre os membros da Comissão.
 
 § 3o O exercício de mandato na CNJB é considerado de relevante interesse público.
 
@@ -187,13 +187,13 @@ II - um representante de entidade científica representativa do setor botânico 
 
 § 1o O enquadramento poderá a qualquer tempo ser revisto, mediante requerimento do interessado ao JBRJ, uma vez atendidas as condições para ascender à outra categoria.
 
-§ 2o Os jardins botânicos poderão recorrer da avaliação da CNJB, até trinta dias após notificação do resultado da avaliação, mediante requerimento e justificativa encaminha- dos ao JBRJ.
+§ 2o Os jardins botânicos poderão recorrer da avaliação da CNJB, até trinta dias após notificação do resultado da avaliação, mediante requerimento e justificativa encaminhados ao JBRJ.
 
-**Art. 14.** O jardim botânico deverá preferencialmente contar com áreas anexas preser- vadas, em forma de arboreto ou unidades de conservação, visando completar o alcance de seus objetivos.
+**Art. 14.** O jardim botânico deverá preferencialmente contar com áreas anexas preservadas, em forma de arboreto ou unidades de conservação, visando completar o alcance de seus objetivos.
 
 **Art. 15.** A importação, a exportação, o intercâmbio, bem como qualquer outra forma de acesso a vegetais ou a partes deles, oriundos da flora nativa ou exótica, pelos jardins botânicos, obedecerá à legislação específica.
 
-**Art. 16.** A comercialização de plantas ou de partes delas obedecerá à legislação espe- cífica.
+**Art. 16.** A comercialização de plantas ou de partes delas obedecerá à legislação específica.
 
 **Art. 17.** Os casos omissos serão resolvidos pela Secretaria de Biodiversidade e Florestas do Ministério do Meio Ambiente, ouvida a CNJB.
 

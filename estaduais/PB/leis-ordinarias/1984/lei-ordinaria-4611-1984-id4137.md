@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.611 , de 27 de de 1984 junho Considera de utilidade pública, a Associação Comunitá- ria Jardim Guahyba nesta Capital e dá outras providências.
+LEI N.° 4.611 , de 27 de de 1984 junho Considera de utilidade pública, a Associação Comunitária Jardim Guahyba nesta Capital e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

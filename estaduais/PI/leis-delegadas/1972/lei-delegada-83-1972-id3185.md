@@ -21,13 +21,13 @@ Leipes ESTADODO TRAłą 83 de 31 dentrutarde 1972 Dispõe sobre Cargos em Comiss
 
 **Art. 2º** - Fica criado no Escritório de Representação do Governo do Estado do Piauí, em Brasília-DF, o cargo em comissão de Secretário-Tesoureiro com ven cimento mensal de Cr$800,00 (oitocentos cruzeiros).
 
-**Art. 3º** - O cargo em comissão de Diretor do Escritório de Representação do Governo do Estado do Piauí, no Rio de Janeiro-GB, terá vencimento e gratifica- ção de representação mensais de Cr$500,00 (quinhentos cruzeiros) e Cr$2.500,00 (dois mil e quinhentos cruzeiros), respectivamente.
+**Art. 3º** - O cargo em comissão de Diretor do Escritório de Representação do Governo do Estado do Piauí, no Rio de Janeiro-GB, terá vencimento e gratificação de representação mensais de Cr$500,00 (quinhentos cruzeiros) e Cr$2.500,00 (dois mil e quinhentos cruzeiros), respectivamente.
 
 **Art. 4º** - Fica criado no ERGOPI-GB, o cargo em comissão de Secretário-Te - soureiro, com vencimento mensal de Cr$500,00 (quinhentos cruzeiros).
 
 **Art. 5°** - Passa a denominar-se Diretor-Substituto, o cargo em comissão de Chefe do ERGOPI-GB, que ter vencimento mensal de Cr$500,00 (quinhentos cruzei ros) e gratifícação de representação mensal de Cr$2.000,00 (dois mil cruzeiros).
 
-**Art. 6º** - Ficam criados no Escritório de Representação do Governo do Esta- do do Piauí, em Recife-Pe, os cargos em comissão de Diretor, com vencimento ' mensal de Cr$500,00 (quinhentos cruzeiros) e gratificação de representação men sal de Cr$1.500,00 (hum mil e quinhentos cruzeiros) e Diretor-Substituto, com vencimento e gratificação de representação mensais de Cr$500,00 (quinhantos cru zeiros) e Cr$1.000,00 (hum mil cruzeiros), respectivamente.
+**Art. 6º** - Ficam criados no Escritório de Representação do Governo do Estado do Piauí, em Recife-Pe, os cargos em comissão de Diretor, com vencimento ' mensal de Cr$500,00 (quinhentos cruzeiros) e gratificação de representação men sal de Cr$1.500,00 (hum mil e quinhentos cruzeiros) e Diretor-Substituto, com vencimento e gratificação de representação mensais de Cr$500,00 (quinhantos cru zeiros) e Cr$1.000,00 (hum mil cruzeiros), respectivamente.
 
 **Art. 7º** - Fica criado no ERGOPI em Recife-Pe, o cargo em comissão de Secre tário-Tesoureiro, com vencimento mensal de Cr$350,00 (trezentos e cinquenta ceuzeiros).
 

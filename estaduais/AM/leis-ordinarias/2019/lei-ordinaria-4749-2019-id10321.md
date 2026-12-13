@@ -57,7 +57,7 @@ IV - a equipe responsável, no plantão, pelo parto; e
 
 V - as rotinas e procedimentos eletivos de assistência ao parto pelos quais a gestante fizer opção.
 
-**Art. 5.º** A elaboração do Plano Individual de Parto deverá ser precedida de avaliação médica da gestante, na qual serão identificados os fatores de risco da gravidez, reavaliados a cada contato da gestante com o sistema de saúde escolhido por ela durante a assistência pré- natal, inclusive quando do atendimento preliminar ao trabalho de parto.
+**Art. 5.º** A elaboração do Plano Individual de Parto deverá ser precedida de avaliação médica da gestante, na qual serão identificados os fatores de risco da gravidez, reavaliados a cada contato da gestante com o sistema de saúde escolhido por ela durante a assistência pré-natal, inclusive quando do atendimento preliminar ao trabalho de parto.
 
 **Art. 6.º** No Plano Individual de Parto, a gestante manifestará sua opção sobre:
 
@@ -79,7 +79,7 @@ VII - o modo como serão monitorados os batimentos cardíacos fetais.
 
 **Art. 7.º** Durante a elaboração do Plano de Parto Individual, a gestante deverá ser assistida por um médico-obstetra, que deverá esclarecê-la de forma clara, precisa e objetiva sobre as implicações de cada uma das suas disposições de vontade.
 
-**Art. 8.º** Toda gestante atendida pelo Sistema Único de Saúde - SUS no Estado, nos hospitais públicos e conveniados, terá direito a ser informada, de forma clara, precisa e objetiva, sobre todas as rotinas e procedimentos eletivos de assistência ao parto, assim como as implicações de cada um deles para o bem-estar físico e emocional da gestante e do recém- nascido.
+**Art. 8.º** Toda gestante atendida pelo Sistema Único de Saúde - SUS no Estado, nos hospitais públicos e conveniados, terá direito a ser informada, de forma clara, precisa e objetiva, sobre todas as rotinas e procedimentos eletivos de assistência ao parto, assim como as implicações de cada um deles para o bem-estar físico e emocional da gestante e do recém-nascido.
 
 **Art. 9.º** As disposições de vontade constantes do Plano de Parto Individual só poderão ser contrariadas quando assim o exigirem a segurança do parto ou a saúde da mãe ou do recém-nascido.
 

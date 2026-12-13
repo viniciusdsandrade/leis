@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/6"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2002/6/6_texto_integral.pdf"
 sha256_fonte: "dd302f49d96c27de534494c8e7a9211bedae94b9d220420d665acbb71ae435da"
-sha256_texto: "8b1daa5779f34851dbb20711245442a1c8938f9ef27b82f30bcfc01a462a76d4"
+sha256_texto: "c0992b41ca36516c929dc475fc4d8f4c989e97be36571b188438abbd523b1fb5"
 baixado_em: "2026-10-31"
 ---
 
@@ -25,7 +25,7 @@ A Prefeita Municipal de Campinas, no uso de suas atribuições legais, e CONSIDE
 
 **Art. 1º.** Ficam suspensas por 180 (cento e oitenta) dias quaisquer ações municipais que se preordenem à reintegração de posse de imóveis que tenham sido objeto de contrato de compromisso de compra e venda entre a COHAB e o respectivo promitente-comprador.
 
-**Parágrafo único.** O Secretário Municipal de Habitação deverá promover todos os atos administrativos necessários à implementação e padronização de posturas de todos os órgãos da COHAB incumbidos do combate à inadimplência, refinanciamento de débitos, avaliações sócio- econômicas e quejandos, para que se cumpra integralmente o disposto neste Decreto.
+**Parágrafo único.** O Secretário Municipal de Habitação deverá promover todos os atos administrativos necessários à implementação e padronização de posturas de todos os órgãos da COHAB incumbidos do combate à inadimplência, refinanciamento de débitos, avaliações sócio-econômicas e quejandos, para que se cumpra integralmente o disposto neste Decreto.
 
 **Art. 2°.** O Presidente da COHAB diligenciará para que se promova o refinanciamento dos valores devidos - vencidos e vincendos - ou a repactuação da avença com a celebração de novo contrato, mesmo nas hipóteses em que já exista decisão judicial de reintegração.
 

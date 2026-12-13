@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 
 Autor ep. Mr. Neidson D. 0.7 209 de 11/12 12015 Assembleia Legislativa do Estado de Rondônia
 
-DECRETO LEGISLATIVO N° 615, DE 10 DE DEZEMBRO DE 2015. Concede Título Honorífico de Cidadão do Es- tado de Rondônia ao Doutor Celso Ceccatto.
+DECRETO LEGISLATIVO N° 615, DE 10 DE DEZEMBRO DE 2015. Concede Título Honorífico de Cidadão do Estado de Rondônia ao Doutor Celso Ceccatto.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1º do artigo 14, combinado com os artigos. 166 e 167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 

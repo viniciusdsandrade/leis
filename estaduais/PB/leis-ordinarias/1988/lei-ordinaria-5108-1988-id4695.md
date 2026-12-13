@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes- soa, 02 de dezembro de 1988; lOOQ da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 02 de dezembro de 1988; lOOQ da Proclamação da República.
 
 \_r~~~/~ TARCISIO DE MIRANDA BURITY GOVERNADOR
 

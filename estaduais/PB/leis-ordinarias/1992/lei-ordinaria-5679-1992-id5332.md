@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.679 , de 17 de dezembro de 19 92
 
-Autoriza o Poder Executivo a assumir perante à Caixa Econômica Federal as dívidas de responsabilidade do PARAI- BAN - Banco do Estado da Paraíba S/A e do PARAIBAN - CRtDITO IMOBILIÃRIO S/A, ambas em Liquidação Extrajudici- al.
+Autoriza o Poder Executivo a assumir perante à Caixa Econômica Federal as dívidas de responsabilidade do PARAI- BAN - Banco do Estado da Paraíba S/A e do PARAIBAN - CRtDITO IMOBILIÃRIO S/A, ambas em Liquidação Extrajudicial.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica o Poder Executivo autorizado a con- tratar, junto a Caixa Econômica Federal, a assunção das dívidas oriundas dos contratos de empréstimos e/ou refinanciamentos cele- brados entre aquela Instituição e o PARAIBAN - Banco do Estado da Paraíba S/A e PARAIBAN - Crédito Imobiliário S/A, instituições es tas que estão sob o regime de liquidação extrajudicial.
+Art. lO - Fica o Poder Executivo autorizado a contratar, junto a Caixa Econômica Federal, a assunção das dívidas oriundas dos contratos de empréstimos e/ou refinanciamentos celebrados entre aquela Instituição e o PARAIBAN - Banco do Estado da Paraíba S/A e PARAIBAN - Crédito Imobiliário S/A, instituições es tas que estão sob o regime de liquidação extrajudicial.
 
-**Parágrafo único** - A autorização conferida pela pre sente Lei inclui poderes para o Poder Executivo estipular formas de pagamento e prestar garantias, inclusive vinculação de suas re ceitas dentro dos limites de comprometimento legal, podendo, ain- da, ratificar e/ou retificar as garantias originais, bem como su~ rogar-se nas demais condições pactuadas nos contratos referidos no caput deste artigo.
+**Parágrafo único** - A autorização conferida pela pre sente Lei inclui poderes para o Poder Executivo estipular formas de pagamento e prestar garantias, inclusive vinculação de suas re ceitas dentro dos limites de comprometimento legal, podendo, ainda, ratificar e/ou retificar as garantias originais, bem como su~ rogar-se nas demais condições pactuadas nos contratos referidos no caput deste artigo.
 
-**Art. 20** - Fica o Poder Executivo autorizado a abrir créditos suplementares destinados a atender as despesas de- correntes da assunção das dívidas de que trata esta Lei.
+**Art. 20** - Fica o Poder Executivo autorizado a abrir créditos suplementares destinados a atender as despesas decorrentes da assunção das dívidas de que trata esta Lei.
 
-**Art. 30** - Os orçamentos anuais do Estado consigna- rão as dotações necessárias ao atendimento dos encargos decorren- tes da assunção das dívidas de que trata esta Lei.
+**Art. 30** - Os orçamentos anuais do Estado consignarão as dotações necessárias ao atendimento dos encargos decorrentes da assunção das dívidas de que trata esta Lei.
 
 CAE/nvs
 

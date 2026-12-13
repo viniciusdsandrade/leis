@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/55679"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55679/lei_no_16.662-2024.pdf"
 sha256_fonte: "e770fb422678c8ad0ec91370dec9cdbae4e910813238c4c1d91a9e6d46df9546"
-sha256_texto: "aa593e4a16687aaea5650f8ac693a49d143a7795b25824395c3bad7a124499e4"
+sha256_texto: "3eb0d9847099c6b01e78460fd705389596ec9fca60b9f454d6b02cfc97a88582"
 baixado_em: "2026-10-21"
 ---
 
@@ -213,7 +213,7 @@ IV - Secretaria.
 
 **§ 1º** Os mandatos do presidente e do vice-presidente cessam ao término dos seus mandatos de conselheiros.
 
-**§ 2º** Fica vetada a recondução nos mandatos de presidente e de vice- presidente.
+**§ 2º** Fica vetada a recondução nos mandatos de presidente e de vice-presidente.
 
 **§ 3º** O presidente é substituído, nos seus impedimentos, pelo vice-presidente.
 

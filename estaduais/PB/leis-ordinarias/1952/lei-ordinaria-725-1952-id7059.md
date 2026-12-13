@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 - 25 -
 
-**Art. 29** - Para ocorrer as despesas criadas nes- ta Lei, fica o Govêrno do Estado autorizado a abrir o crédito especi- al de C$ 300.000,00 (trezentos mil cruzeiros).
+**Art. 29** - Para ocorrer as despesas criadas nesta Lei, fica o Govêrno do Estado autorizado a abrir o crédito especial de C$ 300.000,00 (trezentos mil cruzeiros).
 
 **Art. 3º** - Revogam-se as disposições em contrá - rio. Palácio do Govêrno do Estado da Paraiba, em Jo- Ro Pessos, 4 de janeiro de 1052; 642 da Proclamação de República.
 
 José Ferrandes de Lima
 
-LEI Nº 725, de 4 de janeiro de 1952. Autoriza o Govêrno do Estado contratar, com emprêsas privadas, o serviço de transporte aéreo entre as principais ci- dades do Botado. O GOVERTADOR DO ESTADO DA PARAIRA: Paço saber que o Poder Legislativo decreta e eu sancioro a seguinte hei:
+LEI Nº 725, de 4 de janeiro de 1952. Autoriza o Govêrno do Estado contratar, com emprêsas privadas, o serviço de transporte aéreo entre as principais cidades do Botado. O GOVERTADOR DO ESTADO DA PARAIRA: Paço saber que o Poder Legislativo decreta e eu sancioro a seguinte hei:
 
 **Art. 19** - Fica o Govêrno do Estado autorizado a contratar cor crerêsas privadas, mediante concorrência pática, o ser viço de transporte aéreo para passageiros e carga entre as principais cidades do Estado.
 

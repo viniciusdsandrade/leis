@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 LEI Nº 818, de 5 de novembro de 1952. Abre a Secretaria de Educaçao e Saú de. o crédito especial de C$ 25.000,00 , para o fin que especifica.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - É aberto à Secretaria de Educação e Saúde, o crédito especial de 0$ 25.00,00 (vinte e circo mil cruzeiros), fim de fazer face às despesas com a aquisição de duzentas (200) ca - deiras destinadas a guarnecer os camarotes do Teatro Santa Rosa des ta Capital.
 

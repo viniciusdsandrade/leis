@@ -19,9 +19,9 @@ GOVERNO DA PARAÍBA
 
 LEI N. 2.295 de 27 Janeiro de 19 61 de Autoriza o Govêrno do Esta lo a conceder pensao a Iilhos menores le Maria Dolores da Silva.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a con- ceder uma pensão mensal de Cr$ 1.500,00 (hum mil e quinhentos cru zeiros), a Edleuza Silva, Edran Silva e Edmilson Silva, filhosme nores de Maria Dolores da Silva.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de Cr$ 1.500,00 (hum mil e quinhentos cru zeiros), a Edleuza Silva, Edran Silva e Edmilson Silva, filhosme nores de Maria Dolores da Silva.
 
 Art. 2ª - Para fazer face ao cumprimento das despe - sas da presente Lei, fica autorizado o Govêrno do Estado a abrir crédito até a importância de C$ 7.500,00 (sete mil e quinhentos cruzeiros).
 

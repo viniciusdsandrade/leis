@@ -13,7 +13,7 @@ versao_texto: "texto integral HTML da base de legislação da Câmara Municipal 
 fonte: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/85D4144FBDC29D8A03258B5D00726014?OpenDocument"
 fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/85D4144FBDC29D8A03258B5D00726014?OpenDocument"
 sha256_fonte: "43cd6a3475fa99f6ba512e9d4d77e9644f77c5563eab78fddea31fdabc2a4286"
-sha256_texto: "2edd8237b29b62d30f7147fc084a8a655b16f212af37042b85c46705d728ddfd"
+sha256_texto: "518a01c4b76dce2ae60ccc0ab938692f9d95749981358b11ecc4e0f4578d5a0c"
 baixado_em: "2026-10-28"
 revogada: null
 ---
@@ -528,7 +528,7 @@ III - Estrutura Analítica de Projeto (EAP).
 
 **§ 4º** A Estrutura Analítica do Projeto (EAP) é uma forma de organização e apresentação do escopo de um projeto de forma visual, hierárquica e com detalhamento de subatividades e subtarefas, a fim de facilitar o gerenciamento das entregas e atribuir pesos entre as mesmas para fins de medição de avanço físico e financeiro do projeto.
 
-**Art. 31.** A compatibilidade entre a execução das obras da implantação do Autódromo Parque de Guaratiba e os Projetos Básico e Executivo aprovados, bem o avanço físico- financeiro das obras baseado na Estrutura Analítica do Projeto (EAP), deverão ser fiscalizados pelo Poder Executivo Municipal, sendo-lhe asseguradas todas as prerrogativas previstas na legislação aplicável, bem como a possibilidade de realizar Auditoria e Verificação.
+**Art. 31.** A compatibilidade entre a execução das obras da implantação do Autódromo Parque de Guaratiba e os Projetos Básico e Executivo aprovados, bem o avanço físico-financeiro das obras baseado na Estrutura Analítica do Projeto (EAP), deverão ser fiscalizados pelo Poder Executivo Municipal, sendo-lhe asseguradas todas as prerrogativas previstas na legislação aplicável, bem como a possibilidade de realizar Auditoria e Verificação.
 
 **Art. 32.** Os investimentos relativos às obras de implantação do Autódromo Parque de Guaratiba serão de responsabilidade dos entes privados, obrigando-se a fazê-las por sua conta e risco, em conformidade com as especificações definidas no Projeto Básico, no Projeto Executivo e na Estrutura Analítica de Projeto aprovados pelo Poder Executivo Municipal.
 

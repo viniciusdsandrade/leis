@@ -61,21 +61,21 @@ MESA DIRETORA SECRETARIA LEGISLATIVA Presidente: ALEX REDANO Secretaria Legislat
 
 DO-e-ALE/RO ANO XIV - N° 112 18/06/2025
 
-EMENDA CONSTITUCIONAL N° 175, DE 18 DE JUNHO DE 2025. SEC. DE RECURSOS HUMANOS Acresce dispositivo às Disposi- ções Constitucionais Transitórias ATO N° 3717/2025/SEC-RH/ALERO da Constituição do Estado de Rondônia. O SECRETÁRIO GERAL DA ASSEMBLEIA LEGIS- LATIVA DO ESTADO DE RONDÔNIA, no uso de
+EMENDA CONSTITUCIONAL N° 175, DE 18 DE JUNHO DE 2025. SEC. DE RECURSOS HUMANOS Acresce dispositivo às Disposições Constitucionais Transitórias ATO N° 3717/2025/SEC-RH/ALERO da Constituição do Estado de Rondônia. O SECRETÁRIO GERAL DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, no uso de
 
 A MESA DIRETORA DA ASSEMBLEIA LE- suas atribuições legais e, nos termos do Art.28 do §4° GISLATIVA DO ESTADO DE RONDONIA, nos termos da LC n° 1056/2020, publicado em 28 de fevereiro, e, do § 3° do artigo 38 da Constituição do Estado, promul- conforme o Processo SEI n° 100.1721.000011/2025- ga a seguinte Emenda ao texto Constitucional: 19, resolve:
 
 **Art. 1°** Fica acrescido o art. 50 às Disposições PRORROGAR Constitucionais Transitórias da Constituição do Estado de Rondônia, que passa a vigorar com as seguintes alte- A Comissão de Trabalho Temporária para Levantamen- rações: to de Bens Móveis Patrimoniais do Poder Legislativo, instituída pelo ATO N° 2387/2025/SEC-RH, publicado "Art. 50. Do percentual definido em lei, nos ter- no Diário Oficial da ALE/RO n° 44 em 10 de março mos do art. 37, caput, inciso V, da Constituição Federal, excluem-se os cargos em comissão dos gabinetes parla- de 2025, no período de 30 (trinta) dias, a contar de mentares e lideranças partidárias da Assembleia Legisla- 30/05/2025. tiva do Estado de Rondônia." (NR) Porto Velho, 18 de junho de 2025.
 
-**Art. 2°** Esta Emenda Constitucional entra em vi- gor na data de sua publicação. ARILDO LOPES DA SILVA Secretário Geral ALE/RO ASSEMBLEIA LEGISLATIVA, 18 de junho de 2025. SEI n° 0476548 Deputado ALEX REDANO ATO N° 3713/2025/SEC-RH/ALERO Presidente - ALE/RO O SECRETÁRIO GERAL DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, no
+**Art. 2°** Esta Emenda Constitucional entra em vigor na data de sua publicação. ARILDO LOPES DA SILVA Secretário Geral ALE/RO ASSEMBLEIA LEGISLATIVA, 18 de junho de 2025. SEI n° 0476548 Deputado ALEX REDANO ATO N° 3713/2025/SEC-RH/ALERO Presidente - ALE/RO O SECRETÁRIO GERAL DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, no
 
-1° Vice-Presidente - ALE/RO uso de suas atribuições legais e, nos termos da Res- olução n° 461, de 13 de novembro de 2019, resolve:
+1° Vice-Presidente - ALE/RO uso de suas atribuições legais e, nos termos da Resolução n° 461, de 13 de novembro de 2019, resolve:
 
 DESIGNAR:
 
 O servidor DIEGO RAMOS SILVA, matrícula n°
 
-100021046, ocupante do Cargo de Assessor de Di- reção, para responder pelo Departamento de Elabo-
+100021046, ocupante do Cargo de Assessor de Direção, para responder pelo Departamento de Elabo-
 
 ração de Termo de Referência, no período 11 a 29 de junho de 2025.
 

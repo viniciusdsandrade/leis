@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3•778 de 19 75 , de 21 de Maio Concede o título de Cidadão Pa- raibano e da outras providências.
+LEI N.° 3•778 de 19 75 , de 21 de Maio Concede o título de Cidadão Paraibano e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -45,7 +45,7 @@ II - 11 (onze) cargos de Procurador do Estado de Segunda Classe;
 
 III - 11 (onze) cargos de Procurador do Estado de Terceira Classe.
 
-**§ 1º** - Fica estabelecida, para os efeitos deste artigo, a atual composição nominal dos integrantes da categoria de Procu-rador do Estado.
+**§ 1º** - Fica estabelecida, para os efeitos deste artigo, a atual composição nominal dos integrantes da categoria de Procurador do Estado.
 
 **§ 2°** - Os cargos de que são titulares os Procuradores da Fazenda Estadual relotados na Procuradoria Geral do Estado passam a denominar-se Procurador do Estado, obedecida a correspondência de Classes.” “Art. 25 - O ingresse na série de classes de Procurador do Estado far-se-á na Terceira Classe, mediante concurso público de provas e títulos e nomeação do Chefe do Poder Executivo.” “Art. 49 - O Procurador do Estado que preencher as exigências do item II, do art.46, será aposentado.” “Art. 80 -
 

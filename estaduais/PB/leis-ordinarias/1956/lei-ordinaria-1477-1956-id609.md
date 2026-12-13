@@ -21,7 +21,7 @@ LEI N. 1.477, de 13 de de 1956 abril Inclui dispositivo na Lei de 5 de novembro 
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Ao funcionario estudante sera per- mitido faltar ao expediente da Repartição, sem prejuizo dos vencimentos e demais vantagens inerentes ao cargo, durante o período de provas.
+**Art. 10** - Ao funcionario estudante sera permitido faltar ao expediente da Repartição, sem prejuizo dos vencimentos e demais vantagens inerentes ao cargo, durante o período de provas.
 
 **Parágrafo único** - O Diretor do Estabelecimen to de Ensino comunicará, por ofício, ao Chefe da Repartição onde fôr lotado o estudante-funcionário, as datas de início e término das provas, a fim de que as faltas do mesmo, nesse perfodo sejam devidamente justificadas.
 

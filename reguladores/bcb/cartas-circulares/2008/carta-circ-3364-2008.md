@@ -18,19 +18,19 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003364
 
-Divulga procedimentos e horários a serem observados, em dias es- peciais, no âmbito do Sistema de Transferência de Reservas - STR.
+Divulga procedimentos e horários a serem observados, em dias especiais, no âmbito do Sistema de Transferência de Reservas - STR.
 
 Tendo em conta o disposto no art . 4º da Circular nº 3.100 e no art. 6º da Circular nº 3.102, ambas de 28 de março de 2002, escla- recemos que, a cada ano, serão observados os seguintes procedimentos no dia 24 de dezembro, se dia útil para fins de operações realizadas no mercado financeiro, e no último dia útil do ano:
 
 I - o horário de funcionamento do Sistema de Transferências de Reservas - STR será das 6h30 às 14h30 e o registro das mensagens dos grupos de serviços obedecerá as grades de horários constantes do anexo a esta carta-circular;
 
-II - no último dia útil do ano, o STR não aceitará o registro de transferência por ordem de cliente, tendo em conta não haver aten- dimento ao público por parte das instituições financeiras;
+II - no último dia útil do ano, o STR não aceitará o registro de transferência por ordem de cliente, tendo em conta não haver atendimento ao público por parte das instituições financeiras;
 
 III - os resultados apurados na Centralizadora da Compensação de Cheques e Outros Papéis - Compe, relacionados à sessão diurna do próprio dia, serão liquidados no dia útil seguinte, sendo:
 
 a) os do dia 24 de dezembro, juntamente com os resultados da sessão noturna desse dia; e
 
-b) os do último dia útil do ano, no horário normal de liqui- dação da sessão noturna.
+b) os do último dia útil do ano, no horário normal de liquidação da sessão noturna.
 
 IV - a constituição e a liberação do depósito prévio para participação nas sessões da Compe e para a liquidação financeira dos resultados apurados na sessão noturna do dia útil anterior observarão os pertinentes procedimentos e horários normais.
 

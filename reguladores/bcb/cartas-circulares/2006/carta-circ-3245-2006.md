@@ -170,11 +170,11 @@ Corresponde à data do último balanço de cada ano.
 
 4.4 Investimento estrangeiro direto
 
-Propriedade de ações ou cotas do capital de empresas no País por não- residentes.
+Propriedade de ações ou cotas do capital de empresas no País por não-residentes.
 
 4.5 Investimento estrangeiro indireto
 
-Propriedade de ações ou cotas do capital de empresas por entidades sediadas no País, cuja composição de capital inclua sócios ou cotistas não-residentes ou que contem com a participação de não- residentes em seu capital.
+Propriedade de ações ou cotas do capital de empresas por entidades sediadas no País, cuja composição de capital inclua sócios ou cotistas não-residentes ou que contem com a participação de não-residentes em seu capital.
 
 4.6 Não-residentes
 
@@ -222,7 +222,7 @@ Razão Social: informar a razão social do declarante. Situação: indicar o nú
 
 Informações Simplificadas:
 
-Total do Ativo: informe o total do ativo da empresa na data-base 2005. Dívidas de curto prazo com controladoras/controladas/coligadas não residentes: informe o valor em reais das dívidas de curto prazo que a empresa possui com controladoras/controladas/coligadas não- residentes, na data-base 2005. Dívidas de curto prazo com outros não-residentes: informe o valor em reais das dívidas de curto prazo que a empresa possui com outros não- residentes, na data-base 2005. Dívidas de longo prazo com controladoras/controladas/coligadas não- residentes: informe o valor em reais das dívidas de longo prazo que a empresa possui com controladoras/controladas/coligadas não- residentes, na data-base 2005. Dívidas de longo prazo com outros não-residentes: informe o valor em reais das dívidas de curto prazo que a empresa possui com outros não- residentes, na data-base 2005. Receita Operacional Bruta: informe o valor Receita Operacional Bruta da empresa na data-base 2005. Resultado líquido após participações em 2004 e em 2005: informe o valor do resultado líquido da empresa após participações na data-base 2004 e na data-base 2005. Importações e Exportações - US$ FOB Considerar as importações e exportações em US$ sem casas decimais, dos serviços e/ou da mercadoria embarcada, independentemente do pagamento ter sido antecipado, à vista ou financiado. Informar apenas as importações e exportações de serviços e/ou mercadorias fisicamente embarcadas para o/do Brasil. Não considerar importações e exportações apenas em bases financeiras, cujos embarques foram efetivamente realizados em outros países, como, por exemplo, importações de residentes com destino a outros países que não o Brasil ou exportações de residentes fisicamente embarcadas em outros países. Importações e exportações realizadas em moedas diferentes do US$ deverão ser convertidas para o dólar à paridade de venda de 30.12.2005, encontradas no endereço do Banco Central na Internet (www.bcb.gov.br) > Câmbio e capitais estrangeiros > taxas de câmbio.
+Total do Ativo: informe o total do ativo da empresa na data-base 2005. Dívidas de curto prazo com controladoras/controladas/coligadas não residentes: informe o valor em reais das dívidas de curto prazo que a empresa possui com controladoras/controladas/coligadas não-residentes, na data-base 2005. Dívidas de curto prazo com outros não-residentes: informe o valor em reais das dívidas de curto prazo que a empresa possui com outros não-residentes, na data-base 2005. Dívidas de longo prazo com controladoras/controladas/coligadas não-residentes: informe o valor em reais das dívidas de longo prazo que a empresa possui com controladoras/controladas/coligadas não-residentes, na data-base 2005. Dívidas de longo prazo com outros não-residentes: informe o valor em reais das dívidas de curto prazo que a empresa possui com outros não-residentes, na data-base 2005. Receita Operacional Bruta: informe o valor Receita Operacional Bruta da empresa na data-base 2005. Resultado líquido após participações em 2004 e em 2005: informe o valor do resultado líquido da empresa após participações na data-base 2004 e na data-base 2005. Importações e Exportações - US$ FOB Considerar as importações e exportações em US$ sem casas decimais, dos serviços e/ou da mercadoria embarcada, independentemente do pagamento ter sido antecipado, à vista ou financiado. Informar apenas as importações e exportações de serviços e/ou mercadorias fisicamente embarcadas para o/do Brasil. Não considerar importações e exportações apenas em bases financeiras, cujos embarques foram efetivamente realizados em outros países, como, por exemplo, importações de residentes com destino a outros países que não o Brasil ou exportações de residentes fisicamente embarcadas em outros países. Importações e exportações realizadas em moedas diferentes do US$ deverão ser convertidas para o dólar à paridade de venda de 30.12.2005, encontradas no endereço do Banco Central na Internet (www.bcb.gov.br) > Câmbio e capitais estrangeiros > taxas de câmbio.
 
 Atividade Econômica Principal: selecione a atividade econômica principal da empresa conforme Classificação Nacional de Atividades Econômicas (CNAE). Clique em Salvar. Observação: a Classificação Nacional de Atividades Econômicas pode ser consultada a no endereço na internet www.cnae.ibge.gov.br.
 
@@ -248,13 +248,13 @@ Os dados de balanço seguem o padrão da legislação societária (Lei n° 6.404
 
 A demonstração de resultados segue o padrão da legislação societária (Lei n° 6.404/76), pelo que deixamos de detalhar as conceituações de cada item, constantes da própria Lei. As exceções ao padrão da legislação societária são as seguintes:
 
-- para "juros pagos ou incorridos" e "juros recebidos ou auferidos" são requeridas discriminações adicionais por residentes e não- residentes e controladas/coligadas;
+- para "juros pagos ou incorridos" e "juros recebidos ou auferidos" são requeridas discriminações adicionais por residentes e não-residentes e controladas/coligadas;
 
 - as companhias seguradoras devem incluir no item 6.3 (Outras despesas e receitas operacionais) as contas referentes a "resultados das operações de seguros" e "resultados das operações de previdência".
 
 5.6.4 Informações adicionais
 
-Nos itens "Royalties pagos a residentes" e "Royalties pagos a não- residentes" não incluir pagamentos a título de assistência técnica ou serviços prestados.
+Nos itens "Royalties pagos a residentes" e "Royalties pagos a não-residentes" não incluir pagamentos a título de assistência técnica ou serviços prestados.
 
 5.6.5 Importação e exportação (US$ - FOB)
 

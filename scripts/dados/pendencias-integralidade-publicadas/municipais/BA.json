@@ -3067,7 +3067,7 @@
     },
     {
       "path": "municipais/BA/salvador/leis-ordinarias/2016/leis-ordinarias-9069-2016-dom-6620-lo-9069.md",
-      "sha256_md": "edce95b32d66e81aa6a576f2977f031957c492781c5150063945ff448a1826ab",
+      "sha256_md": "f598d67b79e42829f069cc9e7bf1e277431f0d7393a5e231f04b327b7937e65b",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O PDF do Diário Oficial do Município traz trechos em fonte sem mapa de caracteres, que não têm leitura: o arquivo os marca em 3 pontos.",
       "evidencia": {

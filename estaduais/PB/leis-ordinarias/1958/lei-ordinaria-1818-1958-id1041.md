@@ -19,7 +19,7 @@ LO : .. 1. m 8 : 1 1958 GOVERNO DA PARAÍBA
 
 LEI N. 1.818, de 7 de janeiro de 19 58 Reconhece de ut1l1dade pi blica o "'Externato Epitacio Pessoa", desta Capital.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica reconhecida de ut1lidade pública o "Exter nato Epitácio Pessoa", situado nesta Capital, à Av. Epitácio Pessoa, n° 504.
 
@@ -31,4 +31,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 PUBLICADA NO DIÁRIO OFICIAL DE 8-janeiro-1958.
 
-VERO PARCIAL Valendo-me da faculdade que me outorga a Constitui- ção, (anto. 33, 1 1°, e 52, inciso II) veto, parcialmente, o Decre to Togislativo oricinário do Projeto de Toi n° 160/57, que rosito contrário co interêsse publico, en seus arts. 2' e 3º. ›oriuanto seja indiscutivel o merito social da nro- posição em causa, e forçoso reconhecor que não se deven introduzir despedes clicionais entre os compromiscos financeiros estabelecidos, sen una acurada ponderação de suas repercussões, no quadro coval. de alministração pública. ¿ justo, por outro 1do, convir que no covômo ora inatulado compote uma atitude de mrudência, em fuco das condições econômicas e ficanceiras do Dotado. Povolva-so ao Toder Togir ubivo, com ao presentes na rões e puru os fins conebitucionais. Pulácio do Covêrno do Botado da Paraíba, em JoãoPeg soa, 7 de Janeiro de 1950, 70° da Proclamação da República. ~ ledian COVÁR
+VERO PARCIAL Valendo-me da faculdade que me outorga a Constituição, (anto. 33, 1 1°, e 52, inciso II) veto, parcialmente, o Decre to Togislativo oricinário do Projeto de Toi n° 160/57, que rosito contrário co interêsse publico, en seus arts. 2' e 3º. ›oriuanto seja indiscutivel o merito social da nro- posição em causa, e forçoso reconhecor que não se deven introduzir despedes clicionais entre os compromiscos financeiros estabelecidos, sen una acurada ponderação de suas repercussões, no quadro coval. de alministração pública. ¿ justo, por outro 1do, convir que no covômo ora inatulado compote uma atitude de mrudência, em fuco das condições econômicas e ficanceiras do Dotado. Povolva-so ao Toder Togir ubivo, com ao presentes na rões e puru os fins conebitucionais. Pulácio do Covêrno do Botado da Paraíba, em JoãoPeg soa, 7 de Janeiro de 1950, 70° da Proclamação da República. ~ ledian COVÁR

@@ -25,6 +25,6 @@ O Presidente da Assembléia fas saber que o Poder Legislativo do Estado decreta 
 
 **Art. 20** - A subvenção em aprego será paga en décimos e constará da lei Orçanentária, a partir de 1956.
 
-**Art. 30** - Para ocorrer às despesas con a execu- ção desta lei, no corrente exercicio financeiro, fies aberto orédito especial de (} 10.000,00 ( des mil eruseiros ).
+**Art. 30** - Para ocorrer às despesas con a execução desta lei, no corrente exercicio financeiro, fies aberto orédito especial de (} 10.000,00 ( des mil eruseiros ).
 
 **Art. 49** - A presente lei entraré en vigor a par tir de la de Agosto de 1955, revogadas as diaposigões em contrá- I10. Paço da Assembléia Legialativa do Estado da Pa raíba, 18 de Novembro de 1955. Assis desmando de Carvalhe PRESIDENTE 2ª SECRETÁRIO (Publicado no DIÁRIO DO PODER LEGISIATIVO de 22-novembro-1955)

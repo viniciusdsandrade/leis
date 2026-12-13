@@ -27,7 +27,7 @@ A SUPERINTENDÊNCIA DE SEGUROS PRIVADOS - SUSEP, no uso da atribuição que lhe 
 
 I - administradores;
 
-II - demais cargos da alta administração, quando não estatutários, incluindo, no mínimo, vice- presidentes e diretores;
+II - demais cargos da alta administração, quando não estatutários, incluindo, no mínimo, vice-presidentes e diretores;
 
 III - gestores chave em funções de controle, incluindo, no mínimo, os titulares das unidades de gestão de riscos, conformidade e Auditoria Interna; e
 

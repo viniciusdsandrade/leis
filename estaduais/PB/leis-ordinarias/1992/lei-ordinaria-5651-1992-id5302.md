@@ -17,17 +17,17 @@ lt GOVERNO DA PARAÍBA
 
 LEI N. 0 5.651 , de 18 de setembro de 19 92
 
-Autoriza o Poder Executivo conceder pensão especial, e dá outras provi- dências.
+Autoriza o Poder Executivo conceder pensão especial, e dá outras providências.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lo - Fica o Chefe do Poder Executivo autori- zado a conceder, mediante decreto, pensão especial a Sr9 JOADYVA TARGINO DA NÕBREGA, genitora do ex-delegad o de polícia comission a do MAINÃ TARGINO DA NÕBREGA, em valor correspon dente a remunera- ção do cargo código GPC-601.1 1.
+Art. lo - Fica o Chefe do Poder Executivo autorizado a conceder, mediante decreto, pensão especial a Sr9 JOADYVA TARGINO DA NÕBREGA, genitora do ex-delegad o de polícia comission a do MAINÃ TARGINO DA NÕBREGA, em valor correspon dente a remuneração do cargo código GPC-601.1 1.
 
 **Art. 20** - Revogam-s e as disposiçõ es em contrário .
 
 **Art. 30** - Esta Lei entra em vigor na data de sua publicaçã o.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de setembro de 1992; 1040 da Proclamaç ão da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 18 de setembro de 1992; 1040 da Proclamaç ão da República.
 
 Inaldo Rocha Leitão Secretário da Justiça, Cidadania e Meio Ambiente
 

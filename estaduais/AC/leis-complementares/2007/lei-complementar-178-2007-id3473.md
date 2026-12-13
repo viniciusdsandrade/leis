@@ -39,7 +39,7 @@ IV - Companhia de Saneamento do Acre - SANACRE".
 
 XII - ...
 
-c) coordenar as atividades do escritório de apoio em Brasília, unidade orçamentária com autonomia administrativa e financeira, competindo- lhe, dentre outras, as seguintes atribuições: 1. representar o governador e demais autoridades estaduais, quando para isso for designado; 2. acompanhar a liberação de recursos e projetos de interesse do Estado; e 3. prestar assistência técnica, administrativa e financeira para as áreas e ações do Estado.
+c) coordenar as atividades do escritório de apoio em Brasília, unidade orçamentária com autonomia administrativa e financeira, competindo-lhe, dentre outras, as seguintes atribuições: 1. representar o governador e demais autoridades estaduais, quando para isso for designado; 2. acompanhar a liberação de recursos e projetos de interesse do Estado; e 3. prestar assistência técnica, administrativa e financeira para as áreas e ações do Estado.
 
 XXIV - Secretaria de Estado de Infra-Estrutura e Obras Públicas - SEOP:
 

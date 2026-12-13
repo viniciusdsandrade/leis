@@ -239,7 +239,7 @@ XXX - pagamento do período suprimido do intervalo intrajornada, não concedido 
 
 XXXI - valor das contribuições efetivamente pagas pelo empregador a título de previdência privada;
 
-XXXII - valor relativo a assistência médica, hospitalar e odontológica, prestada diretamente pelo empregador ou mediante seguro- saúde;
+XXXII - valor relativo a assistência médica, hospitalar e odontológica, prestada diretamente pelo empregador ou mediante seguro-saúde;
 
 XXXIII - valor correspondente a vestuários, equipamentos e outros acessórios fornecidos ao empregado e utilizados no local de trabalho para prestação dos serviços;
 

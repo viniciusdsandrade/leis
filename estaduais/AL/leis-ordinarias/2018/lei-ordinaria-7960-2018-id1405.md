@@ -99,7 +99,7 @@ III – suspensão da exigibilidade dos débitos fiscais incluídos no parcelame
 
 #### CAPÍTULO VII DO CANCELAMENTO DO PARCELAMENTO
 
-**Art. 8º** O parcelamento previsto nesta Lei será considerado cancelado, restabelecendo- se o débito fiscal sem os respectivos benefícios, nos seguintes casos:
+**Art. 8º** O parcelamento previsto nesta Lei será considerado cancelado, restabelecendo-se o débito fiscal sem os respectivos benefícios, nos seguintes casos:
 
 I – não pagamento de 2 (duas) parcelas, consecutivas ou não;
 

@@ -345,7 +345,7 @@ II – a distribuição a ser calculada pelo Poder Executivo deverá levar em co
 
 III – os Poderes, o Tribunal de Contas do Estado, o Ministério Público e a Defensoria Pública, com base na demonstração de que trata o inciso I deste artigo, publicarão ato estabelecendo os montantes que, calculados na forma deste artigo, caberão aos respectivos órgãos na limitação de empenho e de movimentação financeira, discriminados, separadamente, pelo conjunto de projetos e atividades.
 
-**Parágrafo único.** Ocorrendo o restabelecimento da receita prevista, a recomposição far- se-á obedecendo ao estabelecido no § 1º do art. 9º da Lei Complementar Federal nº 101, de 2000.
+**Parágrafo único.** Ocorrendo o restabelecimento da receita prevista, a recomposição far-se-á obedecendo ao estabelecido no § 1º do art. 9º da Lei Complementar Federal nº 101, de 2000.
 
 ##### Seção IV Das Normas Relativas ao Controle de Custos e à Avaliação dos Resultados dos Programas Financiados com Recursos dos Orçamentos
 

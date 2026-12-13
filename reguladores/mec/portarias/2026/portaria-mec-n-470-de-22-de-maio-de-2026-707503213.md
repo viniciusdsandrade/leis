@@ -40,7 +40,7 @@ Os resultados são apresentados por Unidade da Federação, em ordem alfabética
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Ensino Regular | EJA |  |  |  |  |  |  |  |  |  |  |
 |  | Educação Infantil | Ensino Fundamental | Médio | EJA Presencial |  |  |  |  |  |  |  |  |
-|  | Creche | Pré- escola | Anos Iniciais | Anos Finais |  | Fundamental | Médio |  |  |  |  |  |
+|  | Creche | Pré-escola | Anos Iniciais | Anos Finais |  | Fundamental | Médio |  |  |  |  |  |
 |  | Parcial | Integral | Parcial | Integral | Parcial | Integral | Parcial | Integral | Parcial | Integral |  |  |
 | MARANHAO |  |  |  |  |  |  |  |  |  |  |  |  |
 | Estadual Urbana | 0 | 140 | 27 | 0 | 193 | 301 | 10.683 | 0 | 180.632 | 28.308 | 667 | 25.342 |
@@ -65,7 +65,7 @@ Os resultados são apresentados por Unidade da Federação, em ordem alfabética
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 |  | Educação Especial (Alunos de Escolas Especiais, Classes Especiais e Incluídos) | EJA |  |  |  |  |  |  |  |  |  |  |
 |  | Educação Infantil | Ensino Fundamental | Médio | EJA Presencial |  |  |  |  |  |  |  |  |
-|  | Creche | Pré- escola | Anos Iniciais | Anos Finais |  | Fundamental | Médio |  |  |  |  |  |
+|  | Creche | Pré-escola | Anos Iniciais | Anos Finais |  | Fundamental | Médio |  |  |  |  |  |
 |  | Parcial | Integral | Parcial | Integral | Parcial | Integral | Parcial | Integral | Parcial | Integral |  |  |
 | MARANHAO |  |  |  |  |  |  |  |  |  |  |  |  |
 | Estadual Urbana | 0 | 9 | 3 | 0 | 30 | 18 | 276 | 0 | 5.101 | 700 | 9 | 664 |

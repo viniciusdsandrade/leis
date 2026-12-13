@@ -69,7 +69,7 @@ III - colaborar, no âmbito estadual, con os planos nacionais de educação e ' 
 
 IV - zelar pelo cumprinento das leis federais e estaduais relativas à oduca ção e à cultura o pelas decisões dos Conselhos Federais e Estaduais de Educação e Culturá;
 
-V - exercer outras atribuições necessárias ao cumprimento de sua finalida- de.
+V - exercer outras atribuições necessárias ao cumprimento de sua finalidade.
 
 DELEGADA ESTADON PLALY de ABRIL de 1969
 
@@ -109,7 +109,7 @@ III - colaborar, no âmbito estadual, con os planos nacionais de educação e ' 
 
 IV - zelar pelo cumprinento das leis federais e estaduais relativas à oduca ção e à cultura o pelas decisões dos Conselhos Federais e Estaduais de Educação e Culturá;
 
-V - exercer outras atribuições necessárias ao cumprimento de sua finalida- de.
+V - exercer outras atribuições necessárias ao cumprimento de sua finalidade.
 
 CAPÍTULO IIÙ ESTRUTURA BÁSICA
 
@@ -139,7 +139,7 @@ I - Órçãos de Administração Direta: 1 - Gabinete do Secretério; 2 - Assess
 
 II - Entidade de Administração Indireta: 1 - Fundação de Ensino Superior do Piauí.
 
-III - Órgãos Colegiados: 1 - Conselho Estadual de Educação; 2 - Conselho Estadual de Cultura. Paragrafo único - O assessoramento jurídico a Secretaria da Educação e cultura será prestado pelo Departamento Jurídico do Estado, nos térmos da le- gislação específica.
+III - Órgãos Colegiados: 1 - Conselho Estadual de Educação; 2 - Conselho Estadual de Cultura. Paragrafo único - O assessoramento jurídico a Secretaria da Educação e cultura será prestado pelo Departamento Jurídico do Estado, nos térmos da legislação específica.
 
 #### CAPÍTULO III ESTRUTURA E COMPETÊNCIAS DOS ÓRGÃOS
 
@@ -153,13 +153,13 @@ II - coordenar a representação social e política do Secretário;
 
 III - preparar o encaminhar o expediente do Secretário;
 
-IV - coordenar o fluxo de informações e as relações públicas do in- teresse da Secretaria;
+IV - coordenar o fluxo de informações e as relações públicas do interesse da Secretaria;
 
 V - coordenar as relações adninistrativas com os Podéres do Estado.
 
 ##### Seção II Da Assessoria de Programação e Orçamento
 
-**Art. 49** - À Assessoria de Programação e Orçamento, compete a execução ' das atividades relativas a programação e orçamento e organização e estatísti- ca administrativas na área da Secretaria, atendidas as disposições legais espe cíficas.
+**Art. 49** - À Assessoria de Programação e Orçamento, compete a execução ' das atividades relativas a programação e orçamento e organização e estatística administrativas na área da Secretaria, atendidas as disposições legais espe cíficas.
 
 **Parágrafo único** - Além das competências previstas na legislação específica, à Assessoria de Programação e Orçamento compete a execução das seguintes Idades:
 
@@ -179,7 +179,7 @@ II - coordenar as atividades relativas à proposição, ao estudo e à elaboraç
 
 I - coordenar as providencias para promover a criação de equipes ou gru pos de trabalho encarregaãos do contrôle financeiro contábil, e da execução ' técnica específica dos convênios;
 
-II - constituir-se em •lemento de ligação entre a Secretaria e os repre- sentantes legais das entidades convenentes no Estado.
+II - constituir-se em •lemento de ligação entre a Secretaria e os representantes legais das entidades convenentes no Estado.
 
 **Parágrafo único** - A Coordenação de Convênios não terá estrutura interna, devendo funcionar com os grupos de trabalho necessários a cada convênio, para os quais contratará pessoal pelo regime C.I.I. ou contratará pessoal do
 
@@ -195,7 +195,7 @@ II - constituir-se em •lemento de ligação entre a Secretaria e os repre- sen
 
 I - coordenar as providencias para promover a criação de equipes ou gru pos de trabalho encarregados do contrôle financeiro contábil, e da execução ' técnica específica dos convênios;
 
-II - constituir-se em •lemento de ligação entre a Secretaria e os repre- sentantes legais das entidades convenentes no Estado.
+II - constituir-se em •lemento de ligação entre a Secretaria e os representantes legais das entidades convenentes no Estado.
 
 **Parágrafo único** - A Coordenação de Convênios não terá estrutura interna, devendo funcionar com os grupos de trabalho necessários a cada convênio, para os quais contratará pessoal pelo regime C.L.T. ou contratará pessoal do
 
@@ -209,7 +209,7 @@ II - constituir-se em •lemento de ligação entre a Secretaria e os repre- sen
 
 I - coordenar as providencias para promover a criação de equipes ou gru pos de trabalho encarregados do contrôle financeiro contábil, e da execução ' técnica específica dos convênios;
 
-II - constituir-se em •lemento de ligação entre a Secretaria e os repre- sentantes legais das entidades convenentes no Estado.
+II - constituir-se em •lemento de ligação entre a Secretaria e os representantes legais das entidades convenentes no Estado.
 
 **Parágrafo único** - A Coordenação de Convênios não terá estrutura interna, devendo funcionar com os grupos de trabalho necessários a cada convênio, para os quais contratará pessoal pelo regime C.I.I. ou contratará pessoal do
 
@@ -217,39 +217,39 @@ II - constituir-se em •lemento de ligação entre a Secretaria e os repre- sen
 
 ##### Seção V Do Serviço de Estudos, Informação e Estatística
 
-**Art. 72** - Ao Serviço de Estudos, Infornação e Estatística, compete o le- vantamento e a coleta de dados sôbre Educação no Estado, bem como a análise,o estudo e a divulgação dos nestos, devendo para tanto:
+**Art. 72** - Ao Serviço de Estudos, Infornação e Estatística, compete o levantamento e a coleta de dados sôbre Educação no Estado, bem como a análise,o estudo e a divulgação dos nestos, devendo para tanto:
 
 I - Na área de levantamento e coleta de dados, e sua análise:
 
-a) elaborar normas gerais no âmbito da Secretaria, para o levantamen- to e coleta de dados sôbre a situação educacional;
+a) elaborar normas gerais no âmbito da Secretaria, para o levantamento e coleta de dados sôbre a situação educacional;
 
-b) manter estreita articulação com os com os órgãos federais e estadu ais de estatística, visando a complementariedade de suas atividades e evitan- do sua duplicação no âmbito estadual;
+b) manter estreita articulação com os com os órgãos federais e estadu ais de estatística, visando a complementariedade de suas atividades e evitando sua duplicação no âmbito estadual;
 
-c) proceder a levantamentos e coleta de dados sôbre Educação no Esta- do, em colaboração com os demais órgãos da Secretaria;
+c) proceder a levantamentos e coleta de dados sôbre Educação no Estado, em colaboração com os demais órgãos da Secretaria;
 
 d) elaborar os instrumentos de levantanentos e coleta de dados, e de- terninar a freqlência e periodicidade dessas atividades;
 
-e) proceder à apuração, codificação e análise dos dados obtidos, e e- laborar mapas, gráficos e outros instrumentos necessários a seu aproveitamen- to •
+e) proceder à apuração, codificação e análise dos dados obtidos, e elaborar mapas, gráficos e outros instrumentos necessários a seu aproveitamento •
 
 II - Na área de informação:
 
-a) organizar, e manter atualizado, um cadastro central de dados sobre o sistema estadual de ensino, bem cono sobre as unidades federais em funciona mento no Estado, abrangendo os aspectos de instalações, equipamentos, materi- al, pessoal, matrícula e aproveitamento dos alunos, e os processos educacio- nais em suas diversas fases e nodalidades;
+a) organizar, e manter atualizado, um cadastro central de dados sobre o sistema estadual de ensino, bem cono sobre as unidades federais em funciona mento no Estado, abrangendo os aspectos de instalações, equipamentos, material, pessoal, matrícula e aproveitamento dos alunos, e os processos educacionais em suas diversas fases e nodalidades;
 
 b) fornecer as informacões necessárias aos diversos setores da Secre- elaborando os sistemas de referência adequados a cada um;
 
 c) elaborar normas gerais, no âmbito da Secretaria, para registro e fornecimento de informações. [II - Na area de estudos e divulgaçao externa:
 
-a) realizar estudos visando a melhoria e expansão educacionais no Es- tado, sugerindo as medidas dêles decorrentes para o contínuo aperfeiçoamento da Educação}
+a) realizar estudos visando a melhoria e expansão educacionais no Estado, sugerindo as medidas dêles decorrentes para o contínuo aperfeiçoamento da Educação}
 
-b) articular-se especialmente com a Assessoria de Programação e Orça- mento tendo em vista as atividades de planejamento educacional;
+b) articular-se especialmente com a Assessoria de Programação e Orçamento tendo em vista as atividades de planejamento educacional;
 
 c) divulgar os estudos realizados, visando à participação da comunida de no processo educacional;
 
-d) manter contacto com instituições de pesquisa e estudos educaciona- is, visando ao intercâmbio de informações e ao aproveitamento de experiências pedagógicas adequadas è realidade do Estado.
+d) manter contacto com instituições de pesquisa e estudos educacionais, visando ao intercâmbio de informações e ao aproveitamento de experiências pedagógicas adequadas è realidade do Estado.
 
 ##### Seção VI Do Departamento de Educação Primária
 
-**Art. 80** - O Departamento de Educação Primária tem por finalidade assegu rar à criança, educação de nível primário, promovendo o desenvolvimento inte- gral e harmônico da personalidade, ben como sua integração no meio físico social, e estendendo sua ação ao adolescente e ao adulto sem escolarização ou quando esta for incompleta, con a estrutura a seguir enumerada:
+**Art. 80** - O Departamento de Educação Primária tem por finalidade assegu rar à criança, educação de nível primário, promovendo o desenvolvimento integral e harmônico da personalidade, ben como sua integração no meio físico social, e estendendo sua ação ao adolescente e ao adulto sem escolarização ou quando esta for incompleta, con a estrutura a seguir enumerada:
 
 I - Divisão de Assistência Técnico-Pedagógica
 
@@ -263,11 +263,11 @@ I - promóver, organizar e acompanhar a seleção, treinamento e aperfei goament
 
 II - prestar assistência técnica e pedagógica às unidades da rêde esco lar oficial do Estado, estendendo-a mediante acôrdo às escolas municipais particulares;
 
-III - promover a elaboração e a revisão do currículo e programas de en- sino;
+III - promover a elaboração e a revisão do currículo e programas de ensino;
 
 ##### Seção VI Do Departamento de Educação Primária
 
-**Art. 80** - O Departamento de Educação Primária tem por finalidade assegu rar à criança, educação de nível primário, promovendo o desenvolvimento inte- gral e harmônico da personalidade, ben como sua integração no meio físico social, e estendendo sua ação ao adolescente e ao adulto sem escolarização ou quando esta for incompleta, con a estrutura a seguir enumerada:
+**Art. 80** - O Departamento de Educação Primária tem por finalidade assegu rar à criança, educação de nível primário, promovendo o desenvolvimento integral e harmônico da personalidade, ben como sua integração no meio físico social, e estendendo sua ação ao adolescente e ao adulto sem escolarização ou quando esta for incompleta, con a estrutura a seguir enumerada:
 
 I - Divisão de Assistência Técnico-Pedagógica
 
@@ -281,11 +281,11 @@ I - promóver, organizar e acompanhar a seleção, treinamento e aperfei goament
 
 II - prestar assistência técnica e pedagógica às unidades da rêde esco lar oficial do Estado, estendendo-a mediante acôrdo às escolas municipais particulares;
 
-III - promover a elaboração e a revisão do currículo e programas de en- sino;
+III - promover a elaboração e a revisão do currículo e programas de ensino;
 
 ##### Seção VI Do Departamento de Educação Primária
 
-Art. 8e - O Departamento de Educação Primária tem por finalidade assegu rar à criança, educação de nível primário, promovendo o desenvolvimento inte- gral e harmônico da personalidade, ben como sua integração no meio físico e social, e estendendo sua ação ao adolescente e ao adulto sem escolarização ou quando esta fôr incompleta, con a estrutura a seguir enumerada:
+Art. 8e - O Departamento de Educação Primária tem por finalidade assegu rar à criança, educação de nível primário, promovendo o desenvolvimento integral e harmônico da personalidade, ben como sua integração no meio físico e social, e estendendo sua ação ao adolescente e ao adulto sem escolarização ou quando esta fôr incompleta, con a estrutura a seguir enumerada:
 
 I - Divisão de Assistência Técnico-Pedagógica
 
@@ -299,7 +299,7 @@ I - promover, organizar e acompanhar a seleção, treinamento e aperfei goamento
 
 II - prestar assistência técnica e pedagógica às unidades da réde esco lar oficial do Estado, estendendo-a mediante acôrdo às escolas municipais particulares;
 
-III - promover a elaboração e a revisão do currículo e programas de en- sino;
+III - promover a elaboração e a revisão do currículo e programas de ensino;
 
 -Ц-
 
@@ -307,7 +307,7 @@ IV - programar e realizar estudos e experinentações específicas para o contí
 
 V - orientar e supervisionar os programas de avaliação da áprendiza - gem e do rendimento do ensino;
 
-VI - elaborar o prograna de supervisão e proceder à avaliação periódi- ca do seu rendimento necessário;
+VI - elaborar o prograna de supervisão e proceder à avaliação periódica do seu rendimento necessário;
 
 VII - elaborar e coordenar os progranas de educação de crianças excepci onais.
 
@@ -321,7 +321,7 @@ III - registrar e manter atualizados os dados referentes à rêde escolar Estadu
 
 IV - efetuar, anualmente, o levantamento das necessidades relativas construção, reforma e conservação das unidades escolares, encaninhando-o ao ór gão competente;
 
-V - processar a autorização do funcionamento, o reconhecimento e ins- pecionar os estabelecimentos de ensino primário no Estado;
+V - processar a autorização do funcionamento, o reconhecimento e inspecionar os estabelecimentos de ensino primário no Estado;
 
 VI - fiscalizar as escolas particulares e as municipais que receben as sistência do Estado sob qualquer forna;
 
@@ -339,7 +339,7 @@ IV - promover en cooperação com outros órgãos do Estado o desenvolvi - mento
 
 ##### Seção VII Dó Departamento de Educação Média
 
-**Art. 12** - O Departamento de Educação Média tem por finalidade assegurar ao adolescente educação de nível médio facultando-lhe condições para o desen - volvimento equilibrado e livre de sua personalidade, ben cono ao adulto, capa- citando-os profissionalmente ou habilitando-os para ter acesso a estudos supe- mores, com a estrutura a seguir enunerada:
+**Art. 12** - O Departamento de Educação Média tem por finalidade assegurar ao adolescente educação de nível médio facultando-lhe condições para o desen - volvimento equilibrado e livre de sua personalidade, ben cono ao adulto, capacitando-os profissionalmente ou habilitando-os para ter acesso a estudos supe- mores, com a estrutura a seguir enunerada:
 
 I - Divisão de Assistência Técnico-Pedagógica;
 
@@ -357,11 +357,11 @@ III - pronover os estudos para revisão e atualização dos programas de ensino 
 
 IV - progranar e realizar en colaboração com outros órgãos, estudos e experimentações específicos, visando ao contínuo aperfeiçoamento dos currícu - los, dos métodos e processos e da supervisão do ensino médio;
 
-V - orientar e supervisionar os programas de avaliação da aprendiza- gem e do rendimento do ensino;
+V - orientar e supervisionar os programas de avaliação da aprendizagem e do rendimento do ensino;
 
 ##### Seção VII Dó Departamento de Educação Média
 
-**Art. 12** - O Departamento de Educação Média tem por finalidade assegurar ao adolescente educação de nível médio facultando-lhe condições para o desen - volvimento equilibrado e livre de sua personalidade, ben cono ao adulto, capa- citando-os profissionalmente ou habilitando-os para ter acesso a estudos supe- mores, com a estrutura a seguir enunerada:
+**Art. 12** - O Departamento de Educação Média tem por finalidade assegurar ao adolescente educação de nível médio facultando-lhe condições para o desen - volvimento equilibrado e livre de sua personalidade, ben cono ao adulto, capacitando-os profissionalmente ou habilitando-os para ter acesso a estudos supe- mores, com a estrutura a seguir enunerada:
 
 I - Divisão de Assistência Técnico-Pedagógica;
 
@@ -379,11 +379,11 @@ III - pronover os estudos para revisão e atualização dos programas de ensino 
 
 IV - progranar e realizar en colaboração com outros órgãos, estudos e experimentações específicos, visando ao contínuo aperfeiçoamento dos currícu - los, dos métodos e processos e da supervisão do ensino médio;
 
-V - orientar e supervisionar os programas de avaliação da aprendiza- gem e do rendimento do ensino;
+V - orientar e supervisionar os programas de avaliação da aprendizagem e do rendimento do ensino;
 
 Seçao VII Dó Departamento de Educação Média
 
-**Art. 12** - O Departamento de Educação Média tem por finalidade assegurar ao adolescente educação de nível médio facultando-lhe condições para o desen - volvimento equilibrado e livre de sua personalidade, ben cono ao adulto, capa- citando-os profissionalmente ou habilitando-os para ter acesso a estudos supe- riores, com a estrutura a seguir enunerada:
+**Art. 12** - O Departamento de Educação Média tem por finalidade assegurar ao adolescente educação de nível médio facultando-lhe condições para o desen - volvimento equilibrado e livre de sua personalidade, ben cono ao adulto, capacitando-os profissionalmente ou habilitando-os para ter acesso a estudos superiores, com a estrutura a seguir enunerada:
 
 I - Divisão de Assistência Técnico-Pedagógica;
 
@@ -401,7 +401,7 @@ III - pronover os estudos para revisão e atualização dos progranas de ensino 
 
 IV - progranar e realizar en colaboração com outros órgãos, estudos e experimentações específicos, visando ao contínuo aperfeiçoamento dos currícu - los, dos métodos e processos e da supervisão do ensino médio;
 
-V - orientar e supervisionar os progranas de avaliação da aprendiza- gem e do rendimento do ensino;
+V - orientar e supervisionar os progranas de avaliação da aprendizagem e do rendimento do ensino;
 
 -5-
 
@@ -413,11 +413,11 @@ VII - pronover a regulanentação da expedição de certificados e diplo - mas¿
 
 I - coordenar os dados e estatísticas relativos à Educação Média;
 
-II - promover a organização da réde escolar e prestar assistência ad- ministrativa as suas unidades;
+II - promover a organização da réde escolar e prestar assistência administrativa as suas unidades;
 
 III - registrar e manter atualizados os dados referentes à réde Estadu al, Municipal e Particular;
 
-IV - efetuar, anualmente, o levantamento das necessidades relativas à construção, reforma e conservação de unidades escolares, encaminhando-o ao ór- gão competente;
+IV - efetuar, anualmente, o levantamento das necessidades relativas à construção, reforma e conservação de unidades escolares, encaminhando-o ao órgão competente;
 
 V - processar a autorização de funcionamento e reconhecimento dos es tabelecimentos de ensino médio no Estado;
 
@@ -433,9 +433,9 @@ II - levar a escola a integrar-se com a comunidade e promover a parti cipação 
 
 ##### Seção VIII Do Serviço Estadual de Cultura
 
-**Art. 16** - Ao Serviço Estadual de Cultura, compete promover e orientar ' atividades, incentivando sua difusão, ben como cuidar da preservação e defe do patrimônio cultural do Estado, controlando a execução dos progranas nes- sa área, e ainda:
+**Art. 16** - Ao Serviço Estadual de Cultura, compete promover e orientar ' atividades, incentivando sua difusão, ben como cuidar da preservação e defe do patrimônio cultural do Estado, controlando a execução dos progranas nessa área, e ainda:
 
-I - articular-se com o Conselho Estadual de Cultura para a programa- ção de atividades estatísticas, científicas e literárias a serem desenvolvidas no Estado;
+I - articular-se com o Conselho Estadual de Cultura para a programação de atividades estatísticas, científicas e literárias a serem desenvolvidas no Estado;
 
 II - orientar e coordenar os meios de comunicação e difusão cultural no Estado;
 
@@ -461,11 +461,11 @@ VII - promover a regulamentaçao da expedição de certificados e diplo - mas¿
 
 I - coordenar os dádos e estatísticas relativos à Educação Média;
 
-II - promover a organização da réde escolar e prestar assistência ad- ministrativa às suas unidades;
+II - promover a organização da réde escolar e prestar assistência administrativa às suas unidades;
 
 III - registrar e manter atualizados os dados referentes à rêde Estadu al, Municipal e Particular;
 
-IV - efetuar, anualmente, o levantamento das necessidades relativas à construção, reforma e conservação de unidades escolares, encaminhando-o ao ór- gão competente;
+IV - efetuar, anualmente, o levantamento das necessidades relativas à construção, reforma e conservação de unidades escolares, encaminhando-o ao órgão competente;
 
 V - processar a autorização de funcionamento e reconhecimento dos es tabelecimentos de ensino médio no Estado;
 
@@ -481,7 +481,7 @@ II - levar a escola a integrar-se com a comunidade e promover a parti cipação 
 
 ##### Seção VIII Do Serviço Estadual de Cultura
 
-**Art. 16** - Ao Serviço Estadual de Cultura, compete promover e orientar ' atividades, incentivando sua difusão, ben como cuidar da preservação e defe do patrimonio cultural do Estado, controlando a execução dos programas nes- sa area, e ainda:
+**Art. 16** - Ao Serviço Estadual de Cultura, compete promover e orientar ' atividades, incentivando sua difusão, ben como cuidar da preservação e defe do patrimonio cultural do Estado, controlando a execução dos programas nessa area, e ainda:
 
 I - articular-se com o Conselho Estadual de Cultura para a prograna- ção de atividades estatísticas, científicas e literárias a serem desenvolvidas no Estado;
 
@@ -507,11 +507,11 @@ VII - pronover a regulamentação da expedição de certificados e diplo - mas;
 
 I - coordenar os dádos e estatísticas relativos à Educação Média;
 
-II - promover a organização da réde escolar e prestar assistência ad- ministrativa às suas unidades;
+II - promover a organização da réde escolar e prestar assistência administrativa às suas unidades;
 
 III - registrar e manter atualizados os dados referentes à réde Estadu al, Municipal e Particular;
 
-IV - efetuar, anualmente, o levantamento das necessidades relativas à construção, reforma e conservação de unidades escolares, encaminhando-o ao ór- gão competente;
+IV - efetuar, anualmente, o levantamento das necessidades relativas à construção, reforma e conservação de unidades escolares, encaminhando-o ao órgão competente;
 
 V - processar a autorização de funcionamento e reconhecimento dos es tabelecimentos de ensino médio no Estado;
 
@@ -527,7 +527,7 @@ II - levar a escola a integrar-se com a comunidade e pronover a parti cipação 
 
 ##### Seção VIII Do Serviço Estadual de Cultura
 
-**Art. 16** - Ao Serviço Estadual de Cultura, compete promover e orientar ' atividades, incentivando sua difusão, ben cono cuidar da preservação e defe do patrimônio cultural do Estado, controlando a execução dos progranas nes- sa sa área, e ainda:
+**Art. 16** - Ao Serviço Estadual de Cultura, compete promover e orientar ' atividades, incentivando sua difusão, ben cono cuidar da preservação e defe do patrimônio cultural do Estado, controlando a execução dos progranas nessa sa área, e ainda:
 
 I - articular-se com o Conselho Estadual de Cultura para a prograna- ção de atividades estatísticas, científicas e literárias a serem desenvolvidas no Estado;
 
@@ -563,7 +563,7 @@ ESTADO DO PIAII SECRETARIA DA EDUCAÇÃO E CULTURA QUADRO DE CARGOS EM COMISSÃO
 
 A NEZ O ESTADO DO PIAIÌ SECRETARIA DA EDUCAÇÃO E CULTURA QUADRO DE CARGOS EM COMISSÃO SíMBOLOS CARGOS QUATTIDADE VALOR Secretário de Estado
 
-1C 1.200,00 Diretor do Departa- mento 2C 600,00 Shefe de Gabinete 3C 500,00ł Assessor Chefe 500,00 Diretor de Serviço 500,00 Coordenador 3C 500,00 Diretor de Divisão 400,00śł Assessor Auxiliar 5C 300,00
+1C 1.200,00 Diretor do Departamento 2C 600,00 Shefe de Gabinete 3C 500,00ł Assessor Chefe 500,00 Diretor de Serviço 500,00 Coordenador 3C 500,00 Diretor de Divisão 400,00śł Assessor Auxiliar 5C 300,00
 
 Oficial de Gabinete
 
@@ -617,7 +617,7 @@ IV - articular-se con os órgãos federais, estaduais e municipais que pos sam c
 
 **Parágrafo único** - Para efeito do cumprimento do disposto no presente artig o Poder Executivo promoverá a necessária redistribuição das dotações.
 
-**Art. 25** - Revogadas as disposições em contrário, a presente Lei entrará e vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, eM Teresina, de abril de 1969. Orvalo Ribeirodectende Selada, numerada, sancionada e pronulgada a presente Lei, na Secretaria de Estado do Govêrno, aos vinte e oito dias do mês de abril do ano de mil nove- centos e sessenta e nove. SEGREEARIO DE ESCADA DO GOVERNO
+**Art. 25** - Revogadas as disposições em contrário, a presente Lei entrará e vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, eM Teresina, de abril de 1969. Orvalo Ribeirodectende Selada, numerada, sancionada e pronulgada a presente Lei, na Secretaria de Estado do Govêrno, aos vinte e oito dias do mês de abril do ano de mil novecentos e sessenta e nove. SEGREEARIO DE ESCADA DO GOVERNO
 
 mesmas ;
 
@@ -629,7 +629,7 @@ IV - articular-se com os órgãos federais, estaduais e municipais que pos sam c
 
 #### CAPÍTULO IV DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-**Art. 19** - Integran o Sistena Estadual de Educação do Piauí, como órgãos co- legiados, o Conselho Estadual de Educação e o Conselho Estadual de Cultura, cu - jas finalidades e composigão obedecem à legislogão própria.
+**Art. 19** - Integran o Sistena Estadual de Educação do Piauí, como órgãos colegiados, o Conselho Estadual de Educação e o Conselho Estadual de Cultura, cu - jas finalidades e composigão obedecem à legislogão própria.
 
 **Art. 20** - A implantaçao da nova estrutura ocorrera gredativanente, so se cg siderando implantados os novos órgãos quando publicado o respectivo Reginento e nos têrmos nele dispostos.
 
@@ -639,11 +639,11 @@ IV - articular-se com os órgãos federais, estaduais e municipais que pos sam c
 
 **Art. 23** - Fican extintas tôdas as funções gratificadas criadas em Leis e De cretos anteriores na Secretaria da Educação e Cultura.
 
-**Art. 24** - As Unidades Organentárias da Secretaria da Educação e Cultura cons tantes da Lei nº 2.950 de 02 de dezembro de 1968 (Lei de Orçamento) ficam substi tuídas, no exercício de 1.969 pelas seguintes: Gabinete do Secretário; Assesso - ria de Programação e Organento (APO); Serviço de Adninistração Geral (SAG); Coor denação de Convênios; Serviço de Estudos, Informação e Estatística; Departamento de Educação Primária; Departamento de Educação Média; Serviço Estadual de Cultu- ra; Serviço Social Escolar.
+**Art. 24** - As Unidades Organentárias da Secretaria da Educação e Cultura cons tantes da Lei nº 2.950 de 02 de dezembro de 1968 (Lei de Orçamento) ficam substi tuídas, no exercício de 1.969 pelas seguintes: Gabinete do Secretário; Assesso - ria de Programação e Organento (APO); Serviço de Adninistração Geral (SAG); Coor denação de Convênios; Serviço de Estudos, Informação e Estatística; Departamento de Educação Primária; Departamento de Educação Média; Serviço Estadual de Cultura; Serviço Social Escolar.
 
 **Parágrafo único** - Para efeito do cumprimento do disposto no presente artigo o Poder Executivo promovera a necessária redistribuição das dotações.
 
-**Art. 25** - Revogadas as disposições em contrário, a presente Lei entrará en vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina 28 de abril de 1969. Crvales kikeiro dectende Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria de Estado do Govêrno, aos vinte e oito dias do nês de abril do ano de mil nove- centos e sessenta e nove. ино AURINO NUNES FILHO SECRETARIO DE ESTADO DO GOVERNO
+**Art. 25** - Revogadas as disposições em contrário, a presente Lei entrará en vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina 28 de abril de 1969. Crvales kikeiro dectende Selada, numerada, sancionada e promulgada a presente Lei, na Secretaria de Estado do Govêrno, aos vinte e oito dias do nês de abril do ano de mil novecentos e sessenta e nove. ино AURINO NUNES FILHO SECRETARIO DE ESTADO DO GOVERNO
 
 mesmas;
 
@@ -655,7 +655,7 @@ IV - articular-se com os órgãos federais, estaduais e municipais quc pos sam c
 
 #### CAPÍTULO IV DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
-**Art. 19** - Integran o Sistena Estadual de Educação do Piauí, como órgãos co- legiados, o Conselho Estadual de Educação e o Conselho Estadual de Cultura, cu - jas finalidades e composição obedecem à legislação própria.
+**Art. 19** - Integran o Sistena Estadual de Educação do Piauí, como órgãos colegiados, o Conselho Estadual de Educação e o Conselho Estadual de Cultura, cu - jas finalidades e composição obedecem à legislação própria.
 
 **Art. 20** - A implantação da nova estrutura ocorrerá gredativamente, só se co siderando implantados os novos órgãos quando publicado o respectivo Regimento e nos têrmos nele dispostos.
 
@@ -665,8 +665,8 @@ IV - articular-se com os órgãos federais, estaduais e municipais quc pos sam c
 
 **Art. 23** - Fican extintas tôdas as funções gratificadas criadas em Leis e De cretos anteriores na Secretaria da Educação e Cultura.
 
-**Art. 24** - As Unidades Organentárias da Secretaria da Educação e Cultura cons tantes da Lei nº 2.950 de 02 de dezembro de 1968 (Lei de Organento) fican substi tuídas, no exercício de 1.969 pelas seguintes: Gabinete do Secretário; Assesso - ria de Programação e Organento (APO); Serviço de Adninistração Geral (SAG); Coor denação de Convênios; Serviço de Estudos, Informação e Estatística; Departanento de Educação Primária; Departamento de Educação Média; Serviço Estadual de Cultu- ra; Serviço Social Escolar.
+**Art. 24** - As Unidades Organentárias da Secretaria da Educação e Cultura cons tantes da Lei nº 2.950 de 02 de dezembro de 1968 (Lei de Organento) fican substi tuídas, no exercício de 1.969 pelas seguintes: Gabinete do Secretário; Assesso - ria de Programação e Organento (APO); Serviço de Adninistração Geral (SAG); Coor denação de Convênios; Serviço de Estudos, Informação e Estatística; Departanento de Educação Primária; Departamento de Educação Média; Serviço Estadual de Cultura; Serviço Social Escolar.
 
 **Parágrafo único** - Para efeito do cumprimento do disposto no presente artigo o Poder Executivo promoverá a necessária redistribuição das dotações.
 
-**Art. 25** - Revogadas as disposições em contrário, a presente Lei entrará er vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, abril de 1969. 18 de Ovalo Rieiro de chende Selada, numerada, sancionada e pronulgada a presente Lei, na Secretaria de Estado do Govêrno, aos vinte e oito dias do mês de abril do ano de mil nove- centos e sessenta e nove. ино UNES FILHO SECRETARIO DE ESTADO DO GOVERNO
+**Art. 25** - Revogadas as disposições em contrário, a presente Lei entrará er vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, abril de 1969. 18 de Ovalo Rieiro de chende Selada, numerada, sancionada e pronulgada a presente Lei, na Secretaria de Estado do Govêrno, aos vinte e oito dias do mês de abril do ano de mil novecentos e sessenta e nove. ино UNES FILHO SECRETARIO DE ESTADO DO GOVERNO

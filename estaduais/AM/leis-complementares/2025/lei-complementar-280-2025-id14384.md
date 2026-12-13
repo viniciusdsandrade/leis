@@ -37,7 +37,7 @@ VI – 2% (dois por centos) nos exercícios de 2024 e 2025, e 1% (um por cento) 
 
 a) caminhão-trator, caminhão e trator de rodas;
 
-b) veículos destinados ao transporte público coletivo de passageiros, municipal e intermunicipal, tarifado pelo Poder Público, do tipo ônibus e micro- ônibus, desde que autorizados pelo Poder Público;
+b) veículos destinados ao transporte público coletivo de passageiros, municipal e intermunicipal, tarifado pelo Poder Público, do tipo ônibus e micro-ônibus, desde que autorizados pelo Poder Público;
 
 c) veículos destinados ao transporte escolar, desde que autorizados pelo Poder Público;
 

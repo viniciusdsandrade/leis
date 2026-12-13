@@ -21,13 +21,13 @@ LEI N.° 4.177 , de 17 de de 19 80 outubro Cria a Coordenação Técnica de Serv
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica criada, na estrutura da Secretaria da Educação e Cuttura, a Coordenação Técnica de Serviços de Engenharia - CO TESE, como órgão de execução programâtica e subordinação direta ao titu- lar da Pasta.
+**Art. 10** - Fica criada, na estrutura da Secretaria da Educação e Cuttura, a Coordenação Técnica de Serviços de Engenharia - CO TESE, como órgão de execução programâtica e subordinação direta ao titular da Pasta.
 
-**Art. 29** - A Coordenação Técnica de Serviços de Enge- nharia - COTESE, compete:
+**Art. 29** - A Coordenação Técnica de Serviços de Engenharia - COTESE, compete:
 
-I - Coordenar todas as atividades necessárias à realização de obras e serviços públicos na área de atuação da secreta- ria, que forem delegadas à execução estadual, através da aplicação de quaisquer recursos oriundos de órgãos federais e entidades públicas e privadas, nacionais e estrangeiras;
+I - Coordenar todas as atividades necessárias à realização de obras e serviços públicos na área de atuação da secretaria, que forem delegadas à execução estadual, através da aplicação de quaisquer recursos oriundos de órgãos federais e entidades públicas e privadas, nacionais e estrangeiras;
 
-II - Elaborar programas e projetos, bem como executar o planejamento físico de todas as obras referidas no item ante- rior, mediante as especificações técnicas e econômicas que lhe forem pro porcionadas pelos respectivos Agentes Financeiros;
+II - Elaborar programas e projetos, bem como executar o planejamento físico de todas as obras referidas no item anterior, mediante as especificações técnicas e econômicas que lhe forem pro porcionadas pelos respectivos Agentes Financeiros;
 
 III - Assessorar tecnicamente o Secretario da Educação e Cultura no exame da viabilidade técnica e econômica dos pro - gramas e projetos prioritários da Pasta referentes a obras e/ou serviços nos próprios da Rede Estadual de Ensino;
 

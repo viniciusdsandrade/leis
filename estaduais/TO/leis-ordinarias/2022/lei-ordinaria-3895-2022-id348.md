@@ -127,7 +127,7 @@ Tt = 325, quando servidor público civil titular de cargo efetivo do Estado de p
 
 **§2º** Sem prejuízo do disposto no §3º do art. 18 da Lei Complementar Federal 109, de 29 de maio de 2001, o valor do benefício programado deve ser calculado de acordo com o montante do saldo da conta acumulado pelo participante, assegurando-se que o valor do benefício deve estar permanentemente ajustado ao referido saldo.
 
-**§3º** Os benefícios não programados devem ser definidos no regulamento, assegurando- se, no mínimo, aqueles decorrentes dos eventos de invalidez e de morte, que podem ser contratados externamente ou assegurados pelo próprio plano de benefícios.
+**§3º** Os benefícios não programados devem ser definidos no regulamento, assegurando-se, no mínimo, aqueles decorrentes dos eventos de invalidez e de morte, que podem ser contratados externamente ou assegurados pelo próprio plano de benefícios.
 
 **§4º** A concessão dos benefícios do RPC/TO é condicionada à prévia ou concomitante concessão de benefício pelo RPPS/TO.
 

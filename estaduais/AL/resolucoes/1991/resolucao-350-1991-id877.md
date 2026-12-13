@@ -23,7 +23,7 @@ O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Doder Legislativo decreta
 
 **Art. 2º** - Os valores constantes da coluna 1 da Tabela de que trata o Anexo Unico desta Resolução serão aplicados nos pagamentos dos meses de novembro, dezembro de 1991 e Gratificação Natalina e os valores constantes da Coluna 2 serão aplicados a partir do mês de ja neiro de 1992.
 
-**Art. 3º** - Os benefícios desta resolução, na forma das Cons- tituições Federal e Estadual, são extensivos ao pessoal inativo do Po der Legislativo e pensionistas.
+**Art. 3º** - Os benefícios desta resolução, na forma das Constituições Federal e Estadual, são extensivos ao pessoal inativo do Po der Legislativo e pensionistas.
 
 **Art. 40** - As despesas decorrentes desta Resolução correrão à conta de verba própria dotorçamento. vigente. ¡^ Art. 5º - Esta Resolução entrará em vigor na data de sua ' • Se publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 29 de novembro de 1991. ne
 

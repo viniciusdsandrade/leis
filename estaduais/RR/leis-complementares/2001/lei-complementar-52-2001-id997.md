@@ -955,11 +955,11 @@ O
 
 o o o o xwxr GOVERNO
 
-GAI3INETE DO GOVERNADOR Palcicio Senador Helio Campos - Praca do Centro Cvico - Centro - Boa Vista - Roraima - Br-asil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410
+GAI3INETE DO GOVERNADOR Palcicio Senador Helio Campos - Praca do Centro Cvico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410
 
 APROVI SIONAMENTO O LL1 o 0000 GABINETE DO GOVERNADOR Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 - Fax: (095) 623-2410 DE RORAIMA fluis O aqu.
 
-O sQ z Oz ww ci) z O o o A GABINETE DO GOVERNADOR Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Ror-aima - Brasil - CEP 69.301-380 GOVERNO Tels.: (0)5) 623-1663: 623-1979/ 623-1410 Fax: (095) 623-2410
+O sQ z Oz ww ci) z O o o A GABINETE DO GOVERNADOR Palacio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista - Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (0)5) 623-1663: 623-1979/ 623-1410 Fax: (095) 623-2410
 
 0 icarww- aqw-
 

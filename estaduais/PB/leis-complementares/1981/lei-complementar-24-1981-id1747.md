@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 24, DE 02 DE dezembro DE 1981 Modifica dispositi vo da Lei 
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - O artigo 65 da Lei Complementar n° 01, de 17 de fevereiro de 1971, já alterado pelas Leis Complementares n° 06, de 18.12.75 e n° 23, de 17.08.81, passa a vigorar com a seguinte redação: "Art. 65 - Os Promotores de Justiça Substitutos serão clas sificados no Simbolo MP-S, com vencimentos cor- respondentes a oitenta por cento (80%) do venci mento do Promotor de Justiça de la. entrância e, quando no exercício do cargo, terão as mes- mas atribuições, direitos e vantagens do titu- lar substituidoồạ
+**Art. 1°** - O artigo 65 da Lei Complementar n° 01, de 17 de fevereiro de 1971, já alterado pelas Leis Complementares n° 06, de 18.12.75 e n° 23, de 17.08.81, passa a vigorar com a seguinte redação: "Art. 65 - Os Promotores de Justiça Substitutos serão clas sificados no Simbolo MP-S, com vencimentos correspondentes a oitenta por cento (80%) do venci mento do Promotor de Justiça de la. entrância e, quando no exercício do cargo, terão as mesmas atribuições, direitos e vantagens do titular substituidoồạ
 
 **Art. 29** - Esta Lei entrarã em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 02 de dezembro de 1981; 93° da Proclamação da República. ( Tarcísio de Miranda Burity ) GOVERNADOR ( Ananias Pordeus Gadelha ) SECRETÁRIO DO INTERIOR E JUSTIÇA
 

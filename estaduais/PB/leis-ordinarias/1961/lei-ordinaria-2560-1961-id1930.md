@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAIBA LEl N. 2.560 de 8 de Novembro de 19 61 Autoriza o Govêrno do Estado a con- ceder uma pensão de Cr$ 5.000,00 a D. Ju dith Leite Miranda e dá outras providên- cias.
+GOVÊRNO DA PARAIBA LEl N. 2.560 de 8 de Novembro de 19 61 Autoriza o Govêrno do Estado a conceder uma pensão de Cr$ 5.000,00 a D. Ju dith Leite Miranda e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

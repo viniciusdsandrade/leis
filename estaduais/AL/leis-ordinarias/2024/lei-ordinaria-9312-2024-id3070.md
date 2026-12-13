@@ -85,7 +85,7 @@ IV – Estudos Ambientais: estudos apresentados como subsídio para a análise d
 
 V – Ecoeficiência: o resultado da produção de bens e serviços gerados por meio de processos de transformação destinados a reduzir progressivamente os impactos ecológicos negativos e a conversão dos resíduos em novas matérias-primas, produtos e fontes de energia, ao tempo em que satisfazem, a preços competitivos, as necessidades humanas visando à melhoria da qualidade de vida;
 
-VI – Produção Limpa: processo que utiliza medidas tecnológicas e gerenciais orientadas para o uso sustentável dos recursos naturais, a redução do consumo de matérias- primas, água e energia, minimizando a produção de resíduos na origem e os riscos operacionais, assim como outros aspectos ambientais adversos existentes ao longo de todo o processo de produção; e
+VI – Produção Limpa: processo que utiliza medidas tecnológicas e gerenciais orientadas para o uso sustentável dos recursos naturais, a redução do consumo de matérias-primas, água e energia, minimizando a produção de resíduos na origem e os riscos operacionais, assim como outros aspectos ambientais adversos existentes ao longo de todo o processo de produção; e
 
 VII – Corredores Ecológicos: porções de ecossistemas naturais, seminaturais ou culturas de ciclo longo ou perene, com vegetação de porte arbóreo, ligando unidades de conservação, que possibilitam entre elas o fluxo de genes e o movimento da biota, facilitando a dispersão de espécies e o repovoamento de áreas degradadas, bem como a manutenção de populações que demandam para sua sobrevivência áreas com extensão maior do que aquela das unidades individuais.
 

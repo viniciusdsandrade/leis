@@ -45,9 +45,9 @@ L\_\_\_~
 
 I - Da Estima tiva da Receit a
 
-**Art. 20** - A receita total estima da a preços de de- zembro de 1991, corresp onde a Cr$ 1.484.8 25.049 .000,00 (hum trilhão , quatro centos e oitent a e quatro bilhõe s, oitoce ntos e vinte e cinco milhõe s e quaren ta e nove mil cruzei ros).
+**Art. 20** - A receita total estima da a preços de dezembro de 1991, corresp onde a Cr$ 1.484.8 25.049 .000,00 (hum trilhão , quatro centos e oitent a e quatro bilhõe s, oitoce ntos e vinte e cinco milhõe s e quaren ta e nove mil cruzei ros).
 
-**Art. 30** - A Receita será arrecad ada nos termos da le gislaçã o vigent e e das especi ficaçõe s consta ntes dos quadro s inte- grante s desta Lei, observa do o seguin te desdob rament o:
+**Art. 30** - A Receita será arrecad ada nos termos da le gislaçã o vigent e e das especi ficaçõe s consta ntes dos quadro s integrante s desta Lei, observa do o seguin te desdob rament o:
 
 Cr$ 1.000,0 0 (A Preços de dezemb ro de 1991)
 
@@ -55,7 +55,7 @@ Cr$ 1.000,0 0 (A Preços de dezemb ro de 1991)
 
 1.2 - RECEITAS DE CAPITAL 112.45 3.066 Operaç ões de Crédito 78.117 .500 Aliena ção de Bens ..••••• •••••• ••. 20.922 .794 Outras Receit as de Capita l •.•••.. 13.412 .772
 
-2. Receit as de Outras Fontes de Entida des da Ad- minist ração Direta Descen traliza da, Indire ta, Fundos e Fundaç ões Públic as (excluí das as Transf erência s do Tesouro ) 296.68 8.034
+2. Receit as de Outras Fontes de Entida des da Administ ração Direta Descen traliza da, Indire ta, Fundos e Fundaç ões Públic as (excluí das as Transf erência s do Tesouro ) 296.68 8.034
 
 2.1 - RECEITAS CORRENTES 172.82 3.229
 
@@ -69,7 +69,7 @@ II - Da Fixação da Despes a
 
 Art. 4Q - A Despesa Total, no mesmo valor da Receita Total, é fixada em Cr$ 1.484.825 .049.000,0 0 (hum trilhão, quatrocen - tos e oitenta e quatro bilhões, oitocento s e vinte e cinco milhões e quarenta e nove mil cruzeiros) .
 
-I - No Orçamento Fiscal, em Cr$ 1.011.626 .771.000,0 0 (hum trilhãos, onze bilhões, seiscento s e vinte seis milhões e sete- centos e setenta e um mil cruzeiros ).
+I - No Orçamento Fiscal, em Cr$ 1.011.626 .771.000,0 0 (hum trilhãos, onze bilhões, seiscento s e vinte seis milhões e setecentos e setenta e um mil cruzeiros ).
 
 II - No Orçamento da Seguridad e Social, em Cr$ 242. 946.691.0 00,00 (duzentos e quarenta e dois bilhões, novecento s e qu~ renta e seis milhões, seiscento s e noventa e um mil cruzeiros ).
 
@@ -87,7 +87,7 @@ I - Despesa por Categoria Económica
 
 1.3 - RESERVA DE CONTING~NCIA 7.018.85~
 
-2. Despesa de Outras Fontes de Entidades da Admi- nistração Direta Descentra lizada,Ind ireta, Fug dos e Fundações Públicas (excluídas as Trans- ferências do Tesouro) 296.688.03 4
+2. Despesa de Outras Fontes de Entidades da Administração Direta Descentra lizada,Ind ireta, Fug dos e Fundações Públicas (excluídas as Transferências do Tesouro) 296.688.03 4
 
 2.1 - DESPESAS CORRENTES
 
@@ -109,7 +109,7 @@ Justiça Comum . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
 PODER EXECUTIVO 841.757.099
 
-Gabinete do Vice-Governador 558.024 Escritório de Representação do Governo do Estado em Brasília . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 224.272 Auditoria Geral do Estado •...•••..••..••••.•.•• 1.176.018 Gabinete Civil . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9.562.860 Gabinete Militar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 627.546 Secretaria do Planejamento . . • . . . . . . . . . . . . . . . . • . 4.880.997 Polícia Militar da Paraíba .•.•....•..••........ 37.429.138 Procuradoria Geral do Estado •.•...•..••••..•..• 2.602.000 Procuradoria Geral da Defensoria Pública ••.••.• 8.021.030 Secretaria da Administração ..••........•......• 4.700.602 Secretaria das Finanças .•.•....•..•..•••••.•..• 30.039.863 Sec.da Agricultura, Irrigação e Abastecimento •• 187.285.375 Secretaria da Educação e Cultura ...•....••.••.. 144.591.680 Secretaria da Indústria, Comércio, Turismo, Ci- ência e Tecnologia . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43.148.295 Secretaria da Cidadania e Justiça ••••••••..•.•• 8.260.482 Secretaria da Saúde . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39.517.653 Secretaria da Segurança Pública •..•.••••••••••• 13.726.048 Secretaria do Trabalho e Ação Social ••.•...•.•• 43.694.924 \ Fundo de Desenvolvimento do Estado da Paraíba •• 20. 021. 775 ! Projeto Nordeste .............................. . 11.334.080 Secretaria da Infra-Estrutura
+Gabinete do Vice-Governador 558.024 Escritório de Representação do Governo do Estado em Brasília . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 224.272 Auditoria Geral do Estado •...•••..••..••••.•.•• 1.176.018 Gabinete Civil . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9.562.860 Gabinete Militar . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 627.546 Secretaria do Planejamento . . • . . . . . . . . . . . . . . . . • . 4.880.997 Polícia Militar da Paraíba .•.•....•..••........ 37.429.138 Procuradoria Geral do Estado •.•...•..••••..•..• 2.602.000 Procuradoria Geral da Defensoria Pública ••.••.• 8.021.030 Secretaria da Administração ..••........•......• 4.700.602 Secretaria das Finanças .•.•....•..•..•••••.•..• 30.039.863 Sec.da Agricultura, Irrigação e Abastecimento •• 187.285.375 Secretaria da Educação e Cultura ...•....••.••.. 144.591.680 Secretaria da Indústria, Comércio, Turismo, Ciência e Tecnologia . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 43.148.295 Secretaria da Cidadania e Justiça ••••••••..•.•• 8.260.482 Secretaria da Saúde . . . . . . . . . . . . . . . . . . . . . . . . . . . . 39.517.653 Secretaria da Segurança Pública •..•.••••••••••• 13.726.048 Secretaria do Trabalho e Ação Social ••.•...•.•• 43.694.924 \ Fundo de Desenvolvimento do Estado da Paraíba •• 20. 021. 775 ! Projeto Nordeste .............................. . 11.334.080 Secretaria da Infra-Estrutura
 
 -5- OUTROS ENCARGOS 251. 002. 598
 
@@ -123,13 +123,13 @@ RESERVA DE CONTING~NCIA 7.018.854
 
 Reserva de Contingência . . . . . . . . . . . .. . . . . .. . . . . . 7.018.854
 
-2. Recursos Próprios de entidades da Administra- ção Direta Descentralizada, Indireta, Fundos e Fundações Públicas (excluídas as transferên- cias do Tesouro) 296.688.034
+2. Recursos Próprios de entidades da Administração Direta Descentralizada, Indireta, Fundos e Fundações Públicas (excluídas as transferências do Tesouro) 296.688.034
 
 TOTAL 1. 484. 825. 049
 
 ##### Seção III Do Orçamento de Investimento das Empresas
 
-Art. 6Q - A Despesade Investimentos das Empresas é fixada em Cr$ 141.867.654.000,00 (cento e quarenta e um bilhões oitocentos e sessenta e sete milhões, seiscentos e cinquenta e qua- tro mil cruzeiros), e apresenta o seguinte desdobramento:
+Art. 6Q - A Despesade Investimentos das Empresas é fixada em Cr$ 141.867.654.000,00 (cento e quarenta e um bilhões oitocentos e sessenta e sete milhões, seiscentos e cinquenta e quatro mil cruzeiros), e apresenta o seguinte desdobramento:
 
 Cr$ 1.000,00 (A Preços de dezembro de 1991)
 
@@ -143,13 +143,13 @@ III - RECURSOS DE OPERAÇÕES DE CRtDITO 106.639.471 (Outras Fontes) TOTAL 141.8
 
 Art. 7Q - Fica o Poder Executivo autorizado a:
 
-I - Abrir durante o exercício, crêditos suplementa- res até o limite de 25% (vint e cinco por cento), do total da Des- pesa fixada no art. Lei, .observado o disposto no art. 7Q, Inciso I, e art. 43, § lQ, Inc I, II e III, da Lei Federal nQ 4.320, de 17 de março de 1964.
+I - Abrir durante o exercício, crêditos suplementares até o limite de 25% (vint e cinco por cento), do total da Despesa fixada no art. Lei, .observado o disposto no art. 7Q, Inciso I, e art. 43, § lQ, Inc I, II e III, da Lei Federal nQ 4.320, de 17 de março de 1964.
 
 -6-
 
-**Parágrafo único** - A autorização de que trata o arti- go anterior não onerará o limite nele previsto quando destinada:
+**Parágrafo único** - A autorização de que trata o artigo anterior não onerará o limite nele previsto quando destinada:
 
-a - Suprir insuficiência nas dotações relativas a Inativos e Pensionistas, Dívida Pública Estadual, Precatórios Judi- ciais, Despesas de Exercícios Anteriores e despesas à conta de recur sos vinculados;
+a - Suprir insuficiência nas dotações relativas a Inativos e Pensionistas, Dívida Pública Estadual, Precatórios Judiciais, Despesas de Exercícios Anteriores e despesas à conta de recur sos vinculados;
 
 b - Transposição, remanejamento ou transferência de recursos no próprio órgão.
 
@@ -159,19 +159,19 @@ b - Transposição, remanejamento ou transferência de recursos no próprio órg
 
 I - Realizar operações de crédito por antecipação da Receita até o limite de 25% (vinte e cinco por cento), da Receita To tal estimada para o exercício financeiro de 1992.
 
-II - Contratar operações de crédito até o limite de Cr$ 78.117.500.000,00 (setenta e oito bilhões cento e dezessete mi- lhões e quinhentos mil cruzeiros), destinados a financiar a execução de projetos e programas específicos previstos nesta Lei, conforme disciplinado nos arts. 166, parágrafo 40, e 170, inciso IV, da Cons- tituição do Estado.
+II - Contratar operações de crédito até o limite de Cr$ 78.117.500.000,00 (setenta e oito bilhões cento e dezessete milhões e quinhentos mil cruzeiros), destinados a financiar a execução de projetos e programas específicos previstos nesta Lei, conforme disciplinado nos arts. 166, parágrafo 40, e 170, inciso IV, da Constituição do Estado.
 
 ##### Seção VI Da Atualização e da Execução da Lei Orçamentária
 
 **Art. 90** - Em cumprimento ao disposto no art. 60, da
 
-Lei de Diretrizes Orçamentárias - LDO - Lei Estadual no 5.414, de 20 de junho de 1991, a Lei Orçamentária para o exercício de 1992, será atualizada mediante a aplicação da Unidade de Referência Orçamentá- ria - URO, devendo ser utilizada para cobertura de créditos suple- mentares no limite fixado no art. 70, inciso I, desta Lei.
+Lei de Diretrizes Orçamentárias - LDO - Lei Estadual no 5.414, de 20 de junho de 1991, a Lei Orçamentária para o exercício de 1992, será atualizada mediante a aplicação da Unidade de Referência Orçamentária - URO, devendo ser utilizada para cobertura de créditos suplementares no limite fixado no art. 70, inciso I, desta Lei.
 
 **§ 10** - O Poder Executivo fica autorizado a incorpo rar à reserva de contingência a Unidade de Referência Or amentária URO.
 
 -7-
 
-2Q - Os créditos suplementares autorizados na for- § ma do disposto no caput deste artigo serão distribuídos entre os Po- deres e o Ministério Público na proporcionalidade estabelecida no item II do artigo 5Q desta Lei.
+2Q - Os créditos suplementares autorizados na for- § ma do disposto no caput deste artigo serão distribuídos entre os Poderes e o Ministério Público na proporcionalidade estabelecida no item II do artigo 5Q desta Lei.
 
 ##### Seção VII
 

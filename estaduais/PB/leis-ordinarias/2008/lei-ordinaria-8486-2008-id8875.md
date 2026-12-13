@@ -127,7 +127,7 @@ Todavia, o Projeto de Lei, no inciso XIII do artigo 3" dispõe claramente acerca
 
 O repasse em questão trata-se de tributo, conforme se apreende do Art. 3" do Código Tributário Nacional: De acordo com o art. 3 do Código Tributário Nacional, "tributo é toda prestação pecuniária compulsória, em moeda ou cujo valor nela se possa exprimir, que não constitua sanção de ato ilícito, instituída em lei e cobrada mediante atividade administrativa plenamente vinculada".
 
-Ocorre que a instituição do referenciado tributo deve- se dar através de lei, respeitando-se, ainda, a iniciativa privativa do Chefe do Poder Executivo, conforme dispõe a Carta Magna Estadual.
+Ocorre que a instituição do referenciado tributo deve-se dar através de lei, respeitando-se, ainda, a iniciativa privativa do Chefe do Poder Executivo, conforme dispõe a Carta Magna Estadual.
 
 "Art. 63 . ....................................................... .
 

@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 30 de
 
-LEI N.° 4,375 de 19 82 ABRIL DISPÕE SOBRE A CRIAÇÃO DO QUA DRO DE PESSOAL DA SECRETARIA DA COR- REGEDORIA GERAL DA JUSTIÇA, E DA OU- TRAS PROVIDÊNCIAS•
+LEI N.° 4,375 de 19 82 ABRIL DISPÕE SOBRE A CRIAÇÃO DO QUA DRO DE PESSOAL DA SECRETARIA DA CORREGEDORIA GERAL DA JUSTIÇA, E DA OUTRAS PROVIDÊNCIAS•
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica criado, na forma do ANEXO I a esta Lei, o Quadro de Pessoal da Secretaria da Corregedoria Geral da Justiça, ór ção auxiliar do Tribunal de Justiça do Estado.
 
-**Art. 2º** - Os niveis e valores de vencimentos dos car- gos pertencentes ao Quadro de Pessoal de que trata o artigo anterior, são os constantes dos ANEXOS II e III a esta Lei.
+**Art. 2º** - Os niveis e valores de vencimentos dos cargos pertencentes ao Quadro de Pessoal de que trata o artigo anterior, são os constantes dos ANEXOS II e III a esta Lei.
 
 Parágrafo Único - Os cargos a que se refere este arti (o serão distribuídos da seguinte forma: 1) os de Atividade de Apoio Administrativo - de provimento em Comissão; a) os demais, isolados e de provimento efetivo.
 
-**Art. 32** - Ao Fresidente do Tribunal de Justiça compe- te a nomeação, exoneração e demissão dos funcionários da Secretaria da Corregedoria Geral da Justiça do Estado. Parágrafo Unico - O preenchimento do cargo em comis- são de Diretor de Secretária deverá ser efetivado após ouvido o Corre gedor Geral da Justiça.
+**Art. 32** - Ao Fresidente do Tribunal de Justiça compete a nomeação, exoneração e demissão dos funcionários da Secretaria da Corregedoria Geral da Justiça do Estado. Parágrafo Unico - O preenchimento do cargo em comissão de Diretor de Secretária deverá ser efetivado após ouvido o Corre gedor Geral da Justiça.
 
 **Art. 42** - As despesas decorrentes da aplicação desta
 

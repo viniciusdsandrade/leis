@@ -21,7 +21,7 @@ LEI N° 3.333 , de 4 de de 1965 Junho Cria cargos e função gra tificada no Qua
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Ficam criados no Quadro de Pessoal da Se - cretaria do Tribunal de Justiça três cargos de Assessor de Câmara , nível IJ-1, um cargo de Motorista, nível SI-8 e uma função gratifi- cada, símbolo FG-18, de Escrivã do 4e Expediente.
+**Art. 12** - Ficam criados no Quadro de Pessoal da Se - cretaria do Tribunal de Justiça três cargos de Assessor de Câmara , nível IJ-1, um cargo de Motorista, nível SI-8 e uma função gratificada, símbolo FG-18, de Escrivã do 4e Expediente.
 
 **Art. 22** - Para ocorrer com as despesas decorrentes da presente Lei, no corrente exercício, fica o Chefe do Poder Execu tivo autorizado a abrir um crédito especial de ?$ 7.920.000 (sete mi lhões, novecentos e vinte mil cruzeiros).
 

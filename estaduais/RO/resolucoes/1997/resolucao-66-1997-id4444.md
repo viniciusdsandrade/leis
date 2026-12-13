@@ -17,11 +17,11 @@ baixado_em: 2026-10-15
 
 Antor Dep. Daniel Pereiro \_\_/ 19 [D.O. n". ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA RESOLUÇÃO N° 66/97 Acrescenta dispositivo ao § 1° do
 
-art. 33 da Resolução n° 32, de 21 de agosto de 1990. A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RON- DÔNIA, aprovou e eu promulgo a seguinte resolução:
+art. 33 da Resolução n° 32, de 21 de agosto de 1990. A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, aprovou e eu promulgo a seguinte resolução:
 
 **Art. 1°** - O § 1° do artigo 33 do Regimento Interno fica acrescido do inciso 1 com a seguinte redação: "Art.33-
 
-§1°-. 1 - O prazo de 30 (trinta) dias de que trata o parágrafo anterior poderá ser prorrogado com igual período, a requerimento consubstanciado da Comis- são, após ouvido o Plenárioiằ\_
+§1°-. 1 - O prazo de 30 (trinta) dias de que trata o parágrafo anterior poderá ser prorrogado com igual período, a requerimento consubstanciado da Comissão, após ouvido o Plenárioiằ\_
 
 **Art. 2°** - Esta Resolução entra em vigor na data de sua assinatura.
 

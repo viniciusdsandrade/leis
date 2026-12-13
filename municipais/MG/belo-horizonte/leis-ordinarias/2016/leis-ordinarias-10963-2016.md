@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei10963.doc); promulgaç�
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/10963/2016"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f76568e93280156c1911eea0171"
 sha256_fonte: "a97f5c3e9465f1c37ce0955d7d068a9faa60a5e1146c04742405b8000001dbae"
-sha256_texto: "a97a09825461641637936fe012510421670c80021003c2dfc584e65116dc29ad"
+sha256_texto: "b4a682662fce2a19be69608fbf379602a17a571cf56accec024d8ee124573aad"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -403,7 +403,7 @@ V - recursos destinados ao serviço da dívida, compreendendo amortização e en
 
 VI - recursos destinados aos fundos municipais;
 
-VII - recursos destinados ao cumprimento dos contratos de parcerias público- privadas.
+VII - recursos destinados ao cumprimento dos contratos de parcerias público-privadas.
 
 **§ 1º** - VETADO
 

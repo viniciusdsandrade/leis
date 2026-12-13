@@ -21,7 +21,7 @@ LEI N. 1.685 de 29 de de 19 57 • março Abre credito especial pa ra a conclusa
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica aberto à Secretaria de Viação e Obras Públicas do Estado o crédito especial de hum milhão de cru zeiros (C 1.000.000,00), com vigência pera os exercícios financei- ros de 1957 e 1958, destinado a conclusão do Serviço de Abastecimen to D'agua da cidade de Antenor Navarro.
+**Art. 1°** - Fica aberto à Secretaria de Viação e Obras Públicas do Estado o crédito especial de hum milhão de cru zeiros (C 1.000.000,00), com vigência pera os exercícios financeiros de 1957 e 1958, destinado a conclusão do Serviço de Abastecimen to D'agua da cidade de Antenor Navarro.
 
 **Art. 2°** - Esta Lei entrara em vigôr na data de sua publicação, ficando revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de Março de 1957, 690 da Proclamação da República. Carolini
 

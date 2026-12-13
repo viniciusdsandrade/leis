@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 15 de de 1985
 
-LEI N.° 4.720 julho Cria o Cartório de Pessoas Na turais e de Registro de Nascimentos e Obitos, no Distrito de Picos e dá ou- tras providências.
+LEI N.° 4.720 julho Cria o Cartório de Pessoas Na turais e de Registro de Nascimentos e Obitos, no Distrito de Picos e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

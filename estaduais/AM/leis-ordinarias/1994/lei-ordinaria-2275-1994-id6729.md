@@ -23,7 +23,7 @@ MODIFICA dispositivos da Lei nº 1502, de 30 de dezembro de 1981.
 
 **Art. 2º** - O Art. 79 da Lei nº 1502, de 30 de dezembro de 1981, passa MLMF:. a ter a seguinte redação: "Art. 79 - O policial - militar, ao ser declarado Aspirante-Oficial PM ou ao ser matriculado para freqüentar o Curso de Formação de Oficiais ou promovido a 3º Sargento PM, faz jus a um auxílio para aquisição de uniforme no valor de 3 (três) vezes o soldo de sua graduação".
 
-**Parágrafo único** - Idêntico direito assiste aos nomeados Ofi-ciais PM ou Sargentos PM mediante habilitação em concurso.
+**Parágrafo único** - Idêntico direito assiste aos nomeados Oficiais PM ou Sargentos PM mediante habilitação em concurso.
 
 **Art. 3º** - Revogam-se as disposições em contrário.
 

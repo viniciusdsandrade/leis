@@ -23,7 +23,7 @@ O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: 
 
 **Art. 1°** Fica reconhecida, no âmbito do Estado de Rondônia, a prática “Pega do Bezerro” como prática esportiva de interesse cultural e esportivo, com o objetivo de promover, valorizar e preservar as tradições culturais e rurais da região.
 
-**Art. 2°** A prática “Pega do Bezerro” consiste em capturar um bezerro com as mãos e colocá- lo de volta ao curral, sendo realizada conforme as tradições e costumes locais, com respeito ao bem-estar dos animais e à segurança dos participantes.
+**Art. 2°** A prática “Pega do Bezerro” consiste em capturar um bezerro com as mãos e colocá-lo de volta ao curral, sendo realizada conforme as tradições e costumes locais, com respeito ao bem-estar dos animais e à segurança dos participantes.
 
 **Art. 3°** O Estado, por meio dos seus órgãos competentes, poderá incentivar a realização de competições e eventos relacionados à prática “Pega do Bezerro”, como parte do calendário cultural e esportivo oficial.
 

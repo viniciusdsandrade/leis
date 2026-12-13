@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/545"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/485/text"
 sha256_fonte: "32e428e3f812ff6d584a66131b30cefe1149490dbdb8cd4ff5bb9b1b7b81ff62"
-sha256_texto: "a0f6d1ad9293480e4945cffcba34967bcf3b6f445541cb71ce0281d226206f74"
+sha256_texto: "88842b09b65f1d235224ee32a61394391482c9219404f247b25536a8a86022ba"
 capturado_em_fonte: "2026-10-27T19:45:42.085065-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O PREFEITO DO MUNICIPIO DE BRASILÂNDIA DE MINAS, Estado de Minas Gerais, no uso
 
 Art. 1º.
 
-Fica concedida a revisão geral da remuneração dos servido- res públicos municipais, no índice percentual de 2,06 (dois inteiros e seis décimos por cento) correspondente à variação do INPC do ano de 2017, calculado e divulgado pelo IBGE, considerando o disposto no inciso X do art.37 da Constituição da República.
+Fica concedida a revisão geral da remuneração dos servidores públicos municipais, no índice percentual de 2,06 (dois inteiros e seis décimos por cento) correspondente à variação do INPC do ano de 2017, calculado e divulgado pelo IBGE, considerando o disposto no inciso X do art.37 da Constituição da República.
 
 
 Art. 2º.

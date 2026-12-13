@@ -25,11 +25,11 @@ DISPÕE sobre o Quadro de Pessoal Estatutário da Secretaria de Governo do Gabin
 
 **Parágrafo único** - Os vencimentos dos cargos de Consultor Técnico é o fixado no Anexo XIII da Lei nº 1680, de 30.04.1985.
 
-**Art. 3º** - Os servidores estatutários lotados na Secretaria de Governo do Gabinete do Governador serão enquadrados, por Decreto do Governador, nos cargos de que trata o artigo 1º, obe-decida a equivalência estabelecida no Anexo III.
+**Art. 3º** - Os servidores estatutários lotados na Secretaria de Governo do Gabinete do Governador serão enquadrados, por Decreto do Governador, nos cargos de que trata o artigo 1º, obedecida a equivalência estabelecida no Anexo III.
 
 **§ 1º** - Ficam automaticamente enquadrados nos cargos de Consultor Técnico os funcionários ocupantes dos cargos de igual nomenclatura.
 
-**§ 2º** - Efetivado o enquadramento, ficarão automaticamente extintos os cargos de que eram titulares os servidores enqua-drados.
+**§ 2º** - Efetivado o enquadramento, ficarão automaticamente extintos os cargos de que eram titulares os servidores enquadrados.
 
 **Art. 4º** - A critério da Administração poderão ser enquadrados :
 

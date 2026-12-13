@@ -101,7 +101,7 @@ o) promover e incentivar, com vistas ao desenvolvimento do agronegócio: 1. estu
 
 p) realizar análise de conjunturas econômicas do agronegócio no Estado, organizando e mantendo atualizado um banco de dados desses setores;
 
-q) incentivar a modernização do setor rural, observando- se as diretrizes de preservação ambiental;
+q) incentivar a modernização do setor rural, observando-se as diretrizes de preservação ambiental;
 
 r) promover a socialização de conhecimentos técnicos no meio rural;
 
@@ -239,7 +239,7 @@ g) coordenar e executar, diretamente, supletivamente ou em cooperação com outr
 
 h) realizar análise de conjunturas econômicas do setor de pesca e da aquicultura, organizando e mantendo atualizado um banco de dados;
 
-i) incentivar a modernização do setor de pesca e da aquicultura, observando- se as diretrizes de preservação ambiental;
+i) incentivar a modernização do setor de pesca e da aquicultura, observando-se as diretrizes de preservação ambiental;
 
 j) manter intercâmbio com entidades nacionais e internacionais, a fim de obter cooperação técnica e financeira, objetivando o desenvolvimento sustentável da atividade de pesca e da aquicultura;
 

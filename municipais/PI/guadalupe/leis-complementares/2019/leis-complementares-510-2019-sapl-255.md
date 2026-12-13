@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guadalupe.pi.leg.br/norma/255"
 fonte_texto: "https://sapl.guadalupe.pi.leg.br/ta/133/text"
 sha256_fonte: "e9b40d53c8a19cf377261fdc41dac675ed89dbfabecf77f33afa2aa865177891"
-sha256_texto: "1c70a137d2f041a7b0c727c5647b42b0e65192625daa6386969ad422a62a42c4"
+sha256_texto: "a96e7bb4f92f7bc51498c45ce8fba278532bae6fc756a5dd848bea8b2bbfe554"
 capturado_em_fonte: "2026-10-28T12:47:16.453524-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -423,7 +423,7 @@ As vedações estabelecidas nos incisos do artigo 6o desta Lei aplicam-se, tamb�
 
 § 9º
 
-O disposto no inciso VII do caput deste artigo poderá ser atendido mediante a doação de lotes situados em outros loteamentos ou zonas, em número cujo valor total corresponda ao valor dos lotes originariamente devidos do imóvel parcelado, utilizando- se como parâmetro para a equivalência os respectivos valores venais constantes da planta de valores oficial do Município.
+O disposto no inciso VII do caput deste artigo poderá ser atendido mediante a doação de lotes situados em outros loteamentos ou zonas, em número cujo valor total corresponda ao valor dos lotes originariamente devidos do imóvel parcelado, utilizando-se como parâmetro para a equivalência os respectivos valores venais constantes da planta de valores oficial do Município.
 
 
 ##### Seção II — Dos Condomínios Fechados Horizontais

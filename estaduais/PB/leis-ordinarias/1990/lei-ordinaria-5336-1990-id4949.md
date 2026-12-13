@@ -17,13 +17,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.336 , de 29 de novembro de 19 90
 
-Reconhece de Utilidade Públi ca a Associação Comunitária de Curra- linho, com sede em Sousa, PB., e dá outras providências.
+Reconhece de Utilidade Públi ca a Associação Comunitária de Curralinho, com sede em Sousa, PB., e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanciono a seguinte Lei:
 
-Art. lO - Fica reconhecida de Utilidade Pública a Asso- ciação Comunitária de Curralinho, com sede em Sousa, PB.
+Art. lO - Fica reconhecida de Utilidade Pública a Associação Comunitária de Curralinho, com sede em Sousa, PB.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua publi- caçao.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicaçao.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 

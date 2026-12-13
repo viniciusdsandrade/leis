@@ -17,7 +17,7 @@ GOVÊ RNO DA PARAIBA
 
 LEI N. 0 5 .575 , de 15 de maio de 19 92
 
-Alter a dispo sitivo s da Lei nQ 4.907 de 23 de Dezem bro de 1986, e dá ou- tras provi dÃnc ias.
+Alter a dispo sitivo s da Lei nQ 4.907 de 23 de Dezem bro de 1986, e dá outras provi dÃnc ias.
 
 O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -29,7 +29,7 @@ Lei nQ 4.907 , de 23 de dezem bro de 1986, que dispn e sobre n Magis tério Púb
 
 VIII - Grati ficaç ão de Iacent~vo a Produ tivida de do Magi stério , por regên cia de Class e, até o limit e de 80% (oite~ ta por cento ) sobre o venci mento básic o, incid ente propo rcion al- mente as horas /aula s efetiv amen te minis trada s.
 
-IX - Grati ficaç ão de Incen tivo a Produ tivida de Té- cnica do magi stério de 40% (quar enta por cento ) sobre o venci mento básic o, ao Espe cialis ta em Educa ção que estiv er em efeti vo exerc í- cio de suas ativid ades e ao Profe ssor desig nado para exerc er funçã o técni ca no âmbit o da Secre taria da Educa ção e Cultu ra.
+IX - Grati ficaç ão de Incen tivo a Produ tivida de Técnica do magi stério de 40% (quar enta por cento ) sobre o venci mento básic o, ao Espe cialis ta em Educa ção que estiv er em efeti vo exerc í- cio de suas ativid ades e ao Profe ssor desig nado para exerc er funçã o técni ca no âmbit o da Secre taria da Educa ção e Cultu ra.
 
 5Q - Para o atend iment o ao que prece itua o incis o § VIII do Art. 51, menci onado o caput do art. lQ desta Lei, a Secre - taria da Educa ção e Cultu ra exerc erá perma nente fisca lizaç ão das
 
@@ -43,4 +43,4 @@ aulas efetivamente ministradas, junto às Unidades de Ensino.
 
 Art. 2Q - Esta Lei entra em vigor na data de sua publ! cação.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 15 de maio de 1992; 104Q da ProclamaçÃO DA República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 15 de maio de 1992; 104Q da ProclamaçÃO DA República.

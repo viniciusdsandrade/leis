@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 IRI 18 1.027, DE 20 DE JANEIRO DE 1954. de parupartto a conanaão O Prosidento da Assenblèla fas saber que o Podar Lo- clalátivo do hetado docrata e promaiza a seguinto dali
 
-**Art. 18** - O Poder Executivo concoderá e Maria Perei- ra de Araújo, viúva do soldado de Polfosa NiLiter do Istado, Joño tros 01800 de Araújo, a punsão mensel de (3 600,00 (nolzoentos cruxalros) • aos seus Illhos meneres (1 300,00 (tresentos aruseiros) dividida sani- tativamente. Art, 29 - A viúva dolzará de gosar or bennffelos dog ta Lai, doodo que contrala rovas súpelas oe passe a tor dondata desa- nesta. Parágrato único - Ocorrendo e iipébesa pruviata nas- te artizo, à panado amsagurada à viúva transferiz-se-á con Illhos.
+**Art. 18** - O Poder Executivo concoderá e Maria Pereira de Araújo, viúva do soldado de Polfosa NiLiter do Istado, Joño tros 01800 de Araújo, a punsão mensel de (3 600,00 (nolzoentos cruxalros) • aos seus Illhos meneres (1 300,00 (tresentos aruseiros) dividida sani- tativamente. Art, 29 - A viúva dolzará de gosar or bennffelos dog ta Lai, doodo que contrala rovas súpelas oe passe a tor dondata desa- nesta. Parágrato único - Ocorrendo e iipébesa pruviata nas- te artizo, à panado amsagurada à viúva transferiz-se-á con Illhos.
 
 **Art. 38** - Os memores aleangando e naloridada perde - rão o direito aos benefieios desta Lei.
 

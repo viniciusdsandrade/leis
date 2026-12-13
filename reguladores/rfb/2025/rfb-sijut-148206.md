@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/148206
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148206/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "148206"
-sha256_texto: "101f2b2286bda50da7ad3dafbe063493b6de24b91e1ac2a4c83f982b6aadd4dc"
+sha256_texto: "01d9bf0af16c828cf81640022ce2ccf4638a97415af8072a010030081be00279"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98398, de 5 de dezembro de 2025
@@ -66,7 +66,7 @@ As massas alimentícias da presente posição são produtos não fermentados, fa
 
 9. O Capítulo 19 também contém as preparações à base de cereais, farinhas, amidos, féculas ou leite, bem como de produtos de pastelaria. Em uma análise das considerações gerais das Nesh do Capítulo 19, em comparação com a composição do presente produto, poder-se-ia aventar a sua classificação em outra posição do Capítulo 19. CONSIDERAÇÕES GERAIS O presente Capítulo abrange um conjunto de produtos que têm, em geral, a característica de preparações alimentícias obtidas, quer diretamente a partir dos cereais do Capítulo 10, quer a partir de produtos do Capítulo 11 ou a partir de farinhas, sêmolas ou pós alimentícios de origem vegetal de outros Capítulos (farinhas, grumos e sêmolas de cereais, amidos, féculas, farinhas, sêmolas e pós de fruta ou de produtos hortícolas), ou, ainda, a partir de produtos das posições 04.01 a 04.04. Inclui, também, os produtos de pastelaria ou da indústria de bolachas e biscoitos, mesmo que na sua composição não entrem farinha, amido, fécula nem outros produtos provenientes dos cereais. [...] [grifou-se]
 
-10. No entanto, a Nota 1 a) do Capítulo 19 determina que as preparações que contenham mais de 20 %, em peso, de enchidos, carne, miudezas, etc., são excluídos do Capítulo, remetendo- as ao Capítulo 16, como é o caso do presente pão de queijo recheado de frango (27 5 %, em peso).
+10. No entanto, a Nota 1 a) do Capítulo 19 determina que as preparações que contenham mais de 20 %, em peso, de enchidos, carne, miudezas, etc., são excluídos do Capítulo, remetendo-as ao Capítulo 16, como é o caso do presente pão de queijo recheado de frango (27 5 %, em peso).
 
 Capítulo 19 Preparações à base de cereais, farinhas, amidos, féculas ou leite; produtos de pastelaria Notas. 1.- O presente Capítulo não compreende:
 

@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003497
 
-Esclarece sobre procedimentos adicionais para a prestação de informações relativas ao direciona- mento dos recursos captados em depó- sitos de poupança.
+Esclarece sobre procedimentos adicionais para a prestação de informações relativas ao direcionamento dos recursos captados em depósitos de poupança.
 
 Os percentuais de aplicação e as médias aritméticas de que tratam os parágrafos 98, 99, 100 e 101 da Carta-Circular nº 3.492, de 11 de março de 2011, devem ser apurados com arredondamento do valor final de cada percentual para duas casas decimais, com utilização das Regras de Arredondamento na Numeração Decimal (NBR 5891) estabelecidas pela Associação Brasileira de Normas Técnicas (ABNT).
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santanadoparaiso.mg.leg.br/norma/21"
 fonte_texto: "https://sapl.santanadoparaiso.mg.leg.br/media/sapl/public/normajuridica/1995/21/lei_organcia_-_atualizada__ate_a_emenda_052-2025.pdf"
 sha256_fonte: "79cb19a3fa45e4fb631dc3b17f4faf0ac1b4007143a8bcdb1df0662ca0d92b51"
-sha256_texto: "eac1b1bcb753f7f71cf5581435a6898af59ffa34f66fd8bc83c3863048b4a156"
+sha256_texto: "4901099e5827fa671bd57f60b7c6b8c717cb33f94d0e45b7f39d594a3d224d5d"
 baixado_em: "2026-10-15"
 ---
 
@@ -639,7 +639,7 @@ II – nos projetos sobre organização dos serviços administrativos da Câmara
 
 I – Se aquiescer, sancioná-la-á, ou:
 
-II – Se a considerar, no todo ou em parte inconstitucional ou contrária ao interesse público, vetá- la-á, total ou parcialmente.
+II – Se a considerar, no todo ou em parte inconstitucional ou contrária ao interesse público, vetá-la-á, total ou parcialmente.
 
 **§ 1º** - O silêncio do Prefeito, decorrido o prazo, importa em sanção.
 
@@ -1819,7 +1819,7 @@ Parágrafo Único: O Município manterá serviços de apoio aos pequenos produto
 
 #### CAPÍTULO VII DO TURISMO:
 
-**Art. 165** – O Município apoiará e incentivará o turismo como atividade econômica reconhecendo- o como forma de promoção e desenvolvimento social e cultural.
+**Art. 165** – O Município apoiará e incentivará o turismo como atividade econômica reconhecendo-o como forma de promoção e desenvolvimento social e cultural.
 
 **Art. 166** – Cabe ao Município obedecida a legislação federal e estadual definir a política municipal de turismo e as diretrizes e ações, devendo:
 

@@ -72,7 +72,7 @@ autoridade jurídica.
 Art. 5.º - Os programas a que se refere o artigo anterior serão
 classificados como de proteção ou sócio-educativos e destinar-se-ão à:
 
-a) orientação a apoio sócio- familiar;
+a) orientação a apoio sócio-familiar;
 
 b) apoio sócio-educativo em meio aberto;
 

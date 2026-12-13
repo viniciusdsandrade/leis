@@ -279,7 +279,7 @@ XXIV - participar das reuniões do Conselho Deliberativo limitando sua interven�
 
 **§ 1º.** A coordenação será exercida, exclusivamente, por profissional da Equipe Técnica Multidisciplinar, mediante designação da Entidade Operacional, ouvido o Conselho Deliberativo.
 
-**§ 2º.** Mediante proposta da Entidade Operacional e por decisão do Conselho Deliberativo, contratar- se-á outros profissionais para comporem a Equipe Técnica Multidisciplinar, desde que as necessidades de operacionalização e crescimento do Programa assim o recomende e que exista suporte financeiro.
+**§ 2º.** Mediante proposta da Entidade Operacional e por decisão do Conselho Deliberativo, contratar-se-á outros profissionais para comporem a Equipe Técnica Multidisciplinar, desde que as necessidades de operacionalização e crescimento do Programa assim o recomende e que exista suporte financeiro.
 
 **§ 3°.** Compete à Equipe Técnica Multidisciplinar: 1 - fazer a triagem preliminar dos casos a ela encaminhados;
 

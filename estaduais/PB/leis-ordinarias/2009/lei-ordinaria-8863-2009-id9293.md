@@ -465,7 +465,7 @@ b) - despesas com a contratação de pessoal por tempo determinado, para atender
 
 #### CAPÍTULO VIl Das Disposições Relativas à Dívida Pública Estadual
 
-**Art. 65.** As operações de crédito internas e externas reger- se-ão pelas normas das Resoluções nos 40 e 43/2001 , complementadas pelas de nos 3 e 5/2002, do Senado Federal, c na forma da Lei Complementar Federal n° 101, de 04 de maio de 2000.
+**Art. 65.** As operações de crédito internas e externas reger-se-ão pelas normas das Resoluções nos 40 e 43/2001 , complementadas pelas de nos 3 e 5/2002, do Senado Federal, c na forma da Lei Complementar Federal n° 101, de 04 de maio de 2000.
 
 #### CAPÍTULO VIII Das Disposições Gerais
 
@@ -633,7 +633,7 @@ ill- DESPESAS CORRENTES
 
 • JliROS E ENCARGOS DA DÍVIDA - Fonte: Coordenadoria de Controle do Crédito Público Estaduai/Controladoria Geral do Estado - CGEIPB.
 
-• OliTRAS DESPESAS CORRENTES - Para 2009, foi considerada a expectativa de inflação divulgada pelo Banco Central de 4,5%, aplicada sobre o valor efetivado em 2008. Para os demais anos (20 1O, 20 11 e 20 12) utilizou- se a inflação média projetada pelo Banco Central do Brasil de 4,5%, 4,5% e 4,5%, respectivamente.
+• OliTRAS DESPESAS CORRENTES - Para 2009, foi considerada a expectativa de inflação divulgada pelo Banco Central de 4,5%, aplicada sobre o valor efetivado em 2008. Para os demais anos (20 1O, 20 11 e 20 12) utilizou-se a inflação média projetada pelo Banco Central do Brasil de 4,5%, 4,5% e 4,5%, respectivamente.
 
 IV- DESPESAS DE CAPITAL
 
@@ -705,7 +705,7 @@ PESSOAL MILITAR A 20.319.541 25.431 .118 25.7 18.394
 
 Jl Receita Patrimonial 223.402 1.003.687 1.343.050 Outras Receitas Correntes 11 .497.769 10.184.949 10.503.047 Compensação Prevldenr.i;"Jiin elo RGPS parn RPPS 9535.161 9.949.138 10 .389.691 Demais Receitas Correntes 1.962.608 235.811 113.356 RECEITAS DE CAPITAL o o 730.201 Alienaçã o de Bens o o 730.201 Outras Receitas de Capital o o o RECEITAS INTRA-ORÇAMENTÁRIAS CORRENTES 430.206.043 469.985.803 515.161 .662 Receitas de Contribuições 430.206.043 469.985.803 515.161.662 Patronal 190.903.576 247.459.227 289.610.352 PESSOAL CIVIL 190.903.576 203.425.013 239.858 496 PESSOAL MILITAR o 44.034 213 49 751 856 Para Cobertura de Déficit Atuarial 239.302.467 222.526.576 225.551.310 TOTAL DAS RECEITAS PREVIDENCIÁRIAS 582.935.577 641.840.159 711.053.402
 
-DESPESAS ANO 2006 ANO 2007 ANO 2008 DESPESAS PREVIDENCIÁRIAS - RPPS (EXCETO INTRA- ORÇAMENTÁRIA S) 643.27 4.773 688.860.364 773.091.897 ADMINISTRAÇÃO 7.071.544 6.883.248 7.155.529 Despesas Correntes 6.876.859 6 002.988 6.724.493 Despesas de Capital 194.685 880.260 43 1.036 PREVID~NCIA 632.593.489 678.387.980 759.998.710 Pessoal Civil 522.661 922 565 939.713 640.744 111 Pessoal Militar 109931.567 112.448 267 119.254 599 Outras Despesas Previdenciárias 3.609.740 3.589.136 6.937.658 Compensaçao Previdenciáli<~ do RGPS para RPPS o 211 .595 317.901 Demais Despesas Previdenciárias 3.609.740 3.377.541 5.619.758 DESPESAS PREVIDENCIÁRIAS- RPPS (INTRA - ORÇAMENTÁRIAS) o o o ADMINISTRAÇÃO o o o De\_Sil\_esas Correntes o o o Despesas de Capital o o o TOTAL DAS DESPESAS PREVIDENCIÁRIAS 643.27 4. 773 688.860.364 773.091 .897
+DESPESAS ANO 2006 ANO 2007 ANO 2008 DESPESAS PREVIDENCIÁRIAS - RPPS (EXCETO INTRA-ORÇAMENTÁRIA S) 643.27 4.773 688.860.364 773.091.897 ADMINISTRAÇÃO 7.071.544 6.883.248 7.155.529 Despesas Correntes 6.876.859 6 002.988 6.724.493 Despesas de Capital 194.685 880.260 43 1.036 PREVID~NCIA 632.593.489 678.387.980 759.998.710 Pessoal Civil 522.661 922 565 939.713 640.744 111 Pessoal Militar 109931.567 112.448 267 119.254 599 Outras Despesas Previdenciárias 3.609.740 3.589.136 6.937.658 Compensaçao Previdenciáli<~ do RGPS para RPPS o 211 .595 317.901 Demais Despesas Previdenciárias 3.609.740 3.377.541 5.619.758 DESPESAS PREVIDENCIÁRIAS- RPPS (INTRA - ORÇAMENTÁRIAS) o o o ADMINISTRAÇÃO o o o De\_Sil\_esas Correntes o o o Despesas de Capital o o o TOTAL DAS DESPESAS PREVIDENCIÁRIAS 643.27 4. 773 688.860.364 773.091 .897
 
 IRESULTADO PREVIDENCIÁRIO -60.339.1971 -47.020.2041 -62.038.4951
 

@@ -23,8 +23,8 @@ O Governador do Estado da Paraíba; Faço saber que o, Poder Legislativo decreta
 
 **Art. 1°** - Fica concedida à Sociedade Benef1 - cente Artística Operaria da cidade de Pombal, a subven ção anual de seis mil cruzeiros (C$ 6.000,00).
 
-Art. 2ª - • subvenção de que trata esta lei en trará em vigor a partir de 1º de Janeiro de 1949, devendo a respectiva despesa ser fixada no orçamento do mesmo ano , sendo o pagamento efetuado ao Presidente da Sociedade sub- vencionada, por intermédio da Coletoria Estadual de Pombal.
+Art. 2ª - • subvenção de que trata esta lei en trará em vigor a partir de 1º de Janeiro de 1949, devendo a respectiva despesa ser fixada no orçamento do mesmo ano , sendo o pagamento efetuado ao Presidente da Sociedade subvencionada, por intermédio da Coletoria Estadual de Pombal.
 
-**Art. 3°** - Revogam-se as disposições em contrá- rio. Palacio do Govêrno de Estado da Paraíba em João Pess node setembro h8; 60° da Proclamação da República. Justin e a PU-
+**Art. 3°** - Revogam-se as disposições em contrário. Palacio do Govêrno de Estado da Paraíba em João Pess node setembro h8; 60° da Proclamação da República. Justin e a PU-
 
 Publicado no dia 5 de setembro corrente no DIÁRIO OFICIAL do Estado. Secretaria de Governo,. 6, de setembro... de 1948. E SECRETARIO DO GOVEANO

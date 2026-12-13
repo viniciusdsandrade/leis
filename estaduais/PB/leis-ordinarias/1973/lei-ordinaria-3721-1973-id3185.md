@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.721 , de 15 de outubro de 19 73 Concede o Título de "Cidadão Paraibano" ao Gen. Ex. Rodrigo Octá- vio Jordão Ramos, e dá outras provi- dências.
+LEI N.° 3.721 , de 15 de outubro de 19 73 Concede o Título de "Cidadão Paraibano" ao Gen. Ex. Rodrigo Octávio Jordão Ramos, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei
 

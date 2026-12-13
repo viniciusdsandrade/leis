@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA DEZEMBRO
 
-Decreto-Lei n. 221 de 29 de de 19 41. Reduz e suplementa dota- ções orçamentárias na Secreta- ria da Agricultura, Viação e O bras Publicas, no total de ... 32:660$000. O Interventor Federal: NO ESTADO DA PARAÍBA, usando das atribuições que lhe são conferidas pelo art. 69, inciso IV, do Decreto-lei federal n° 1.202, de 8 de abril de 1939, e com aprovação do Departamento Administrativo Estado, DECRETA :
+Decreto-Lei n. 221 de 29 de de 19 41. Reduz e suplementa dotações orçamentárias na Secretaria da Agricultura, Viação e O bras Publicas, no total de ... 32:660$000. O Interventor Federal: NO ESTADO DA PARAÍBA, usando das atribuições que lhe são conferidas pelo art. 69, inciso IV, do Decreto-lei federal n° 1.202, de 8 de abril de 1939, e com aprovação do Departamento Administrativo Estado, DECRETA :
 
 Art. 1l - Ficam reduzidas, no orçamento vigente, as seguin - tes dotações:
 

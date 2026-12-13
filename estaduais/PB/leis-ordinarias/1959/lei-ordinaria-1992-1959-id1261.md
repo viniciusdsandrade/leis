@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.°1,992, DE 17 DE FEVEREIRO DE 159 • Eleva pensão mensal.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - Fica elevada para () 700,00 (setecen tos cruzeiros), a pensão mensal concedida a Adelaide Cavalcanti da Silva, viúva do 10 Sargento da Polfcia M1l1tar do Estado, Col so Angelo da Silva.
 

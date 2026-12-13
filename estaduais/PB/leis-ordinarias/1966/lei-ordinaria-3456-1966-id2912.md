@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 DE 1966
 
-LEI N° 3.456, DE 31 DE dezembro Organiza o Sistema Penitenciário da Paraiba, cria o Centro de Recupera- ção dos Presidiários do Estado e dã ou tras providencias.
+LEI N° 3.456, DE 31 DE dezembro Organiza o Sistema Penitenciário da Paraiba, cria o Centro de Recuperação dos Presidiários do Estado e dã ou tras providencias.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA, usando das atribuições que lhe confere o art. 52, inciso I, da Constituição do Estado, combinado com o art. 58, do Ato Institucional n° 2, de 27 de outubro de 1965 e com o art. 32, § 39, da Emenda Constitucional n° 1, de 22 de dezembro de 1965, sanciona e promulga a seguinte lei:
 
@@ -39,7 +39,7 @@ Parágrafo Único - O Departamento de Presidios do Estado, assim como os órgão
 
 **Art. 49** - O Conselho Penitenciário do Estado é constitui do de 7 (sete) membros, sendo:
 
-a) 1 (hum) professor de Direito, especializado em assun- tos penais;
+a) 1 (hum) professor de Direito, especializado em assuntos penais;
 
 b) 1 (hum) jurista militante no Fôro Criminal:
 
@@ -55,13 +55,13 @@ f) o Diretor do Departamento de Presídios do Estado.
 
 § 2Q - Ao Procurador Geral do Estado, na qualidade de membro do Conselho, é facultado indicar substituto, dentre os membros do Mi - nistério Público.
 
-**§ 30** - Nas faltas ou impedimentos do seu presidente na- to, o Conselho sera dirigido pelo Presidente-Substituto, designado, dentre
+**§ 30** - Nas faltas ou impedimentos do seu presidente nato, o Conselho sera dirigido pelo Presidente-Substituto, designado, dentre
 
 - 3 - os seus membros, pelo Governador do Estado.
 
 **Art. 59** - Haverá, no Conselho Penitenciário, um registro central, com o mapa, sempre atualizado, dos estabelecimentos onde se cumprem penas e medidas de segurança ou trabalhem egressos.
 
-**Art. 69** - Os Juizes Corregedores enviarão relatórios pe- riódicos ao Secretário do Interior e Justiça sôbre as correições procedidas nos estabelecimentos penais. Parágrafo Unico - os relatórios a que se refere éste ar- tigo devem conter os seguintes elementos informativos:
+**Art. 69** - Os Juizes Corregedores enviarão relatórios periódicos ao Secretário do Interior e Justiça sôbre as correições procedidas nos estabelecimentos penais. Parágrafo Unico - os relatórios a que se refere éste artigo devem conter os seguintes elementos informativos:
 
 a) denominação do estabelecimento;
 
@@ -69,7 +69,7 @@ b) nome das pessoas detidas ou interadas ilegalmente ou de modo diverso do presc
 
 c) indicação da autoridade responsável pela medida ile - gal;
 
-d) providências adotadas quanto ao cumprimento do dispos to no art. 52, § 29, da Iei n° 3.322, de 4 de junho de 1965, com indicação do membro do Ministério Públi- co incumbido de sua efetivação;
+d) providências adotadas quanto ao cumprimento do dispos to no art. 52, § 29, da Iei n° 3.322, de 4 de junho de 1965, com indicação do membro do Ministério Público incumbido de sua efetivação;
 
 e) estado de conservação e de higiene do estabelecimento, indicando, se for o caso, as medidas administrativas necessárias à sua recuperação.
 
@@ -79,25 +79,25 @@ Parágrafo Único - As determinações exaradas pelo Conse - lho Penitenciário,
 
 - 4 -
 
-**Art. 89** - Os Promotores Públicos exercerão constante vi- gilância sôbre os estabelecimentos penais, na forma da lei, por iniciativa própria, sempre que constararem a existência de coação ilegal, após o que co- municarão o fato ao Secretário do Interior e Justiça.
+**Art. 89** - Os Promotores Públicos exercerão constante vigilância sôbre os estabelecimentos penais, na forma da lei, por iniciativa própria, sempre que constararem a existência de coação ilegal, após o que comunicarão o fato ao Secretário do Interior e Justiça.
 
-**Art. 90** - É criado o Centro de Recuperação dos Presidiá rios do Estado (CEREPE), entidade autárquica, dotada de personalidade jurídi ca, autonomia administrativa e financeira, vinculado à Secretaria do Interi- or e Justiça, com séde e fóro em João Pessoa e jurisdição em todo o Estado.
+**Art. 90** - É criado o Centro de Recuperação dos Presidiá rios do Estado (CEREPE), entidade autárquica, dotada de personalidade jurídi ca, autonomia administrativa e financeira, vinculado à Secretaria do Interior e Justiça, com séde e fóro em João Pessoa e jurisdição em todo o Estado.
 
-**Art. 10** - Ao CEREPE incumbe superintender as atividades dos presidiários recolhidos aos estabelecimentos penais do Estado, habilitan do-os ao aprendizado, ou aperfeiçoamento, de uma profissão que lhes assegure subsistência honesta na recuperação da vida livre. Parágrafo Unico - O CEREPE terá sempre em vista o aten- dimento das circuastâncias ambientais do futuro emprêgo de sentenciado.
+**Art. 10** - Ao CEREPE incumbe superintender as atividades dos presidiários recolhidos aos estabelecimentos penais do Estado, habilitan do-os ao aprendizado, ou aperfeiçoamento, de uma profissão que lhes assegure subsistência honesta na recuperação da vida livre. Parágrafo Unico - O CEREPE terá sempre em vista o atendimento das circuastâncias ambientais do futuro emprêgo de sentenciado.
 
 Art. 1l - As atividades departamentais do CEREPE serão objeto de regulamento aprovado pelo Chefe do Poder Executivo.
 
 Parágrafo Único - o trabalho do presidiário, em qualquer das atividades departamentais do CEREPE, será racionalizado, tendo-se em cada caso, o respectivo índice psicotécnico.
 
-**Art. 12** - O CEREPE será dirigido e representado por um Diretor-Geral, de livre escolha do Governador do Estado e demissível ad mu- tum, nomeado dentre pessoas de comprovada experiência no trato de assuntos penitenciarios.
+**Art. 12** - O CEREPE será dirigido e representado por um Diretor-Geral, de livre escolha do Governador do Estado e demissível ad mutum, nomeado dentre pessoas de comprovada experiência no trato de assuntos penitenciarios.
 
-Parágrafo Único - O Diretor-Geral do CEREPE desempenha- rá suas funções em regime de tempo integral e terá vantagens remuneratórias (] xadas por ato do Governador do Estado.
+Parágrafo Único - O Diretor-Geral do CEREPE desempenhará suas funções em regime de tempo integral e terá vantagens remuneratórias (] xadas por ato do Governador do Estado.
 
 **Art. 13** - Tôda a arrecadação do CEREPE será mensalmente recolhida, em conta propria, ao Banco do Estado da Paraíba S.A.
 
 **Art. 14** - O CEREPE utilizara, em regra, o trabalho de
 
-- 5 - presidiário, em qualquer dos seus departamentos, observada a legislação fede- ral pertinente.
+- 5 - presidiário, em qualquer dos seus departamentos, observada a legislação federal pertinente.
 
 Parágrafo Único - O pessoal técnico ou especializado, quando recrutado dentre pessoas estranhas ao regime penitenciário, sera admiti do, desde que absolutamente necessário, na conformidade da legislação traba - lhista, não podendo adquirir, em tempo algum, a categoria de funcionário pú - blico.
 
@@ -111,7 +111,7 @@ Parágrafo Único - O pessoal técnico ou especializado, quando recrutado dentre
 
 **Art. 17** - São receitas do CEREPE:
 
-a) Os recursos decorrentes de convênio ou acôrdo de coo- peração financeira eventualmente firmados com órgãos e entidades do Govêro Federal, inclusive autarquias regionais, com organismos internacionais ou pertencen tes a países estrangeiros ou instituições de direito publico ou privado;
+a) Os recursos decorrentes de convênio ou acôrdo de cooperação financeira eventualmente firmados com órgãos e entidades do Govêro Federal, inclusive autarquias regionais, com organismos internacionais ou pertencen tes a países estrangeiros ou instituições de direito publico ou privado;
 
 b) o produto de juros de depósitos bancários de recursos próprios da entidade;
 
@@ -121,19 +121,19 @@ c) o produto da alienação de materiais inservíveis e de bens patrimoniais que
 
 d) auxilios, subvenções, contribuições e doações de ent tidades públicas ou particulares;
 
-e) 10% (dez por cento) das custas a que se refere a Ta- bela "B" do Regimento de Custas instituido pela Lei no 3.358, de 2 de agosto de 1965;
+e) 10% (dez por cento) das custas a que se refere a Tabela "B" do Regimento de Custas instituido pela Lei no 3.358, de 2 de agosto de 1965;
 
 f) 30% (trinta por cento) dos lucros líquidos da Loteria do Estado da Paraíba;
 
-a) o valor das multas ou de cauções impostas aos infra- tores da lei penal;
+a) o valor das multas ou de cauções impostas aos infratores da lei penal;
 
-h) o produto do crime ou de qualquer bem ou valor que constitua proveito auferido pelo agente com a práti- ca do fato criminoso;
+h) o produto do crime ou de qualquer bem ou valor que constitua proveito auferido pelo agente com a prática do fato criminoso;
 
 i) outros recursos eventualmente destinados à entidade pelos govêrnos federal e estadual. Parágrafo (nico - Os recursos de que trata o presente artigo serão aplicados, exclusivamente, nos objetivos constantes desta lei.
 
 **Art. 18** - O ítem III e suas alíneas, da Tabela "B", apro vada pela lei n° 3.358, de 2 de agosto de 1965, passa a ter a sequinte reda- Ção:
 
-III - As custas calculadas de acôrdo com os itens ante\_ riores desta Tabela serão distribuidas de confor- midade com a participação nos processos dos Magis trados, Membros do Ministério Público e serventua rios da Justiça, da sequinte forma:
+III - As custas calculadas de acôrdo com os itens ante\_ riores desta Tabela serão distribuidas de conformidade com a participação nos processos dos Magis trados, Membros do Ministério Público e serventua rios da Justiça, da sequinte forma:
 
 a) Juiz .....
 
@@ -173,12 +173,12 @@ o) Fundo de Recuperação dos Presi - diarios do Estado.. .. 10%
 
 - 8 vado no tocante à obrigatoriedade de depósito e transfêrência dos recursos oriundos da arrecadação.
 
-**§ 20** - Nos casos previstos no parágrafo anterior, de- verá ser mencionada, por ocasião do depósito, a fim de que conste da res- pectiva quia de transferência, a circunstância de que se trata de recursos à conta do "Fundo de Recuperação dos Presidiários do Estado".
+**§ 20** - Nos casos previstos no parágrafo anterior, deverá ser mencionada, por ocasião do depósito, a fim de que conste da respectiva quia de transferência, a circunstância de que se trata de recursos à conta do "Fundo de Recuperação dos Presidiários do Estado".
 
-**Art. 21** - O CEREPE poderá realizar operações de cré- dito com qualquer órgão ou entidade pública ou privada de financiamento, in clusive as de caráter regional ou internacional, ficando o Poder Executivo autorizado a oferecer garantia, mediante aval ou qualquer outro meio idô - neo.
+**Art. 21** - O CEREPE poderá realizar operações de crédito com qualquer órgão ou entidade pública ou privada de financiamento, in clusive as de caráter regional ou internacional, ficando o Poder Executivo autorizado a oferecer garantia, mediante aval ou qualquer outro meio idô - neo.
 
-**Art. 22** - O Governador do Estado baixara em decreto, dentro de 120 (cento e vinte) dias, a contar da vigência desta lei, o Regu- lamento do CEREPE.
+**Art. 22** - O Governador do Estado baixara em decreto, dentro de 120 (cento e vinte) dias, a contar da vigência desta lei, o Regulamento do CEREPE.
 
 **Art. 23** - Fica o Poder Executivo autorizado a abrir crédito especial até o montante de Cr$ 30.000.000 (trinta milhões de cru - zeiros), com vigência em dois anos, para atender às despesas com a execu - ção da presente lei.
 
-**Art. 24** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 31 de dezembro de 1966; 78Q da Proclamação da República.
+**Art. 24** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 31 de dezembro de 1966; 78Q da Proclamação da República.

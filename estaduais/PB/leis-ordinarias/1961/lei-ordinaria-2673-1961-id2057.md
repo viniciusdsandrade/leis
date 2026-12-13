@@ -23,7 +23,7 @@ o Governaclor do Estado da Para(ba: Faço s ab er que o Poder Le[; isla t ivo de
 
 **Art. 12** - Fi ca criado o município de Juripinmg a, tendo po r sede a atual Vila do me smo nome, elevada ~ categor ia de Cida - de. § '(jnico - O município de Juripiranga compreende o terri - tório do ·atual distrito do mesmo n ome e terá os l üli tes const antes da Le i n Q 31 8 , de 7 de jan ei ro de 1949.
 
-**Art. 22** - As eleições par a Prefeito, Vice-Prefe ito e Ve- re ado res realizar-se-ão em data designada pelo Tribunal Regional! leitoral, observado o disposto no Art. 17, da Lei n 2 321, de 8 de janeiro de 1949 .
+**Art. 22** - As eleições par a Prefeito, Vice-Prefe ito e Vere ado res realizar-se-ão em data designada pelo Tribunal Regional! leitoral, observado o disposto no Art. 17, da Lei n 2 321, de 8 de janeiro de 1949 .
 
 Art . 3 2 - ( ••• VETADO).
 

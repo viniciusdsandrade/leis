@@ -21,7 +21,7 @@ Concede Título de Cidadão Paraiban o ao Superin tendente da Caixa Econômi ca,
 
 O GOVEH.NADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica concedid o o Título de Cidadão Parai- bano ao Superin tendente da Caixa Econômi ca Federal , DR. CARLOS RO- BERTO PEREIRA .
+Art. lQ - Fica concedid o o Título de Cidadão Paraibano ao Superin tendente da Caixa Econômi ca Federal , DR. CARLOS ROBERTO PEREIRA .
 
 **Art. 29** - Esta Lei entrará em vigor na data de sua publicaç ão, revogada s as disposiç ões em contrár io.
 

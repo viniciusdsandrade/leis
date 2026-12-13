@@ -18,21 +18,21 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002357
 
-Divulga inclusoes e exclusoes de codi- gos numericos no Regulamento sobre Con- tratos de Cambio e Classificacao de Operacoes, instituido pela Circular n. 2.231, de 25.09.92.
+Divulga inclusoes e exclusoes de codigos numericos no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes, instituido pela Circular n. 2.231, de 25.09.92.
 
-Tendo em vista o disposto no artigo 4. da Circular n. 2.231, de 25.9.92, e a necessidade de inclusoes e exclusoes de codi- gos numericos utilizados no registro de operacoes de cambio no SIS- BACEN, levamos ao conhecimento dos interessados as seguintes altera- coes no Regulamento sobre Contratos de Cambio e Classificacao de Ope- racoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC):
+Tendo em vista o disposto no artigo 4. da Circular n. 2.231, de 25.9.92, e a necessidade de inclusoes e exclusoes de codigos numericos utilizados no registro de operacoes de cambio no SISBACEN, levamos ao conhecimento dos interessados as seguintes alteracoes no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC):
 
 I - no titulo 10, inclusao de codigos de cidades;
 
-II - nos titulos 11 e 12, inclusao e exclusao de codi- gos de paises e de moedas;
+II - nos titulos 11 e 12, inclusao e exclusao de codigos de paises e de moedas;
 
 III - no titulo 14, inclusao e exclusao de codigos de natureza de operacao e de clientes;
 
 IV - alteracoes de texto de "observacoes" vinculadas a codigos de natureza de operacao.
 
-2. Encontram-se anexas as folhas necessarias a atualiza- cao do Regulamento sobre Contratos de Cambio e Classificacao de Ope- racoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC), cujos excertos relativos as alteracoes ora efetuadas sao divulgados, via SISBACEN, a seguir.
+2. Encontram-se anexas as folhas necessarias a atualiza- cao do Regulamento sobre Contratos de Cambio e Classificacao de Operacoes (Capitulo 1 da Consolidacao das Normas Cambiais - CNC), cujos excertos relativos as alteracoes ora efetuadas sao divulgados, via SISBACEN, a seguir.
 
-3. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia(DF), 02 de abril de 1993
 
@@ -134,8 +134,8 @@ na "observacao" 1, adicionar:
 
 na "observacao" 4 o novo texto e:
 
-"registra gastos em viagens com finalidade de tratamento de saude, custeadas com recursos de pessoas juridicas de direito publico inter- no."
+"registra gastos em viagens com finalidade de tratamento de saude, custeadas com recursos de pessoas juridicas de direito publico interno."
 
 na secao VIII - TRANSPORTES, alteracao do texto da "observacao" 1, com renumeracao das demais:
 
-observacao 1: "refere-se a fretes vinculados a operacoes comerciais (exportacao e importacao), nao classificaveis nos co- digos 20224 e 20255. "
+observacao 1: "refere-se a fretes vinculados a operacoes comerciais (exportacao e importacao), nao classificaveis nos codigos 20224 e 20255. "

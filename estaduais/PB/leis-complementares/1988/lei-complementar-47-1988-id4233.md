@@ -23,7 +23,7 @@ O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - Fica revogado o art. 83, da Lei Complementar nº 42, de 16 de dezembro de 1986.
 
-**Art. 29** - O art. 21, inciso III, passa a ter a seguin- te redação: " Art. 21 - .....
+**Art. 29** - O art. 21, inciso III, passa a ter a seguinte redação: " Art. 21 - .....
 
 III - 55 Procuradores de 2ª Classe - SEJ-303".
 

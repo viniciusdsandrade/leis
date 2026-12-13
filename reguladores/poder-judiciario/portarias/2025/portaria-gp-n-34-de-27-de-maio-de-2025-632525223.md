@@ -45,7 +45,7 @@ MAIO DE 2024 A ABRIL DE 2025
 |  | DESPESAS EXECUTADAS |  |  |  |  |  |  |  |  |  |  |  |  |  |
 |  | (Últimos 12 Meses) |  |  |  |  |  |  |  |  |  |  |  |  |  |
 | DESPESA COM PESSOAL | LIQUIDADAS | Inscritas Em Restos a Pagar |  |  |  |  |  |  |  |  |  |  |  |  |
-|  | Mai/24 | Jun/24 | Jul/24 | Ago/24 | Set/24 | Out/24 | Nov/24 | Dez/24 | Jan/25 | Fev/25 | Mar/25 | Abr/25 | TOTAL (ÚLTIMOS 12 MESES) (a) | Não Proces-sados 1 (b) |
+|  | Mai/24 | Jun/24 | Jul/24 | Ago/24 | Set/24 | Out/24 | Nov/24 | Dez/24 | Jan/25 | Fev/25 | Mar/25 | Abr/25 | TOTAL (ÚLTIMOS 12 MESES) (a) | Não Processados 1 (b) |
 | DESPESA BRUTA COM PESSOAL (I) | 42.595.820 | 41.690.459 | 43.323.235 | 41.159.524 | 42.644.857 | 45.304.798 | 72.240.206 | 53.010.681 | 57.945.001 | 44.431.983 | 44.793.798 | 43.735.417 | 572.875.780 | 9.579.124 |
 | Pessoal Ativo | 30.796.077 | 29.986.259 | 31.568.851 | 29.434.077 | 30.976.624 | 33.566.252 | 54.181.257 | 39.421.165 | 40.455.295 | 31.920.559 | 32.270.410 | 31.298.503 | 415.875.329 | 9.196.834 |
 | Vencimentos, Vantagens e Outras Despesas Variáveis | 25.705.825 | 24.910.624 | 26.514.287 | 24.391.453 | 25.944.447 | 28.528.619 | 44.050.008 | 33.661.067 | 35.459.611 | 26.620.999 | 26.994.209 | 26.043.094 | 348.824.243 | 8.817.682 |

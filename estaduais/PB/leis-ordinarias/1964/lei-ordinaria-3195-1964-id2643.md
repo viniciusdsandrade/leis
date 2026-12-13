@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Ficam equiparados ao nível F-20, os cargos de Diretor dos Colégios e Ginásios Estaduais, e no nível F-19, os de Vice-Dire tor e Secretário dos mesmos estabelecimentos.
 
-**Art. 2º** - São criados 14 (quatorze) cargos de Vice-Dire - tor, isolados de provimento em comissão, obedecida a atual lotação de seus o cupantes nos Colégios e Ginásios Estaduais de João Pessoa, Campina Grande , Cabedêlo, Santa Rita, Patos, Sapé, Bananeiras, Guarabira, Itabaiana, Maman- guape, Catole do Rocha e Cajazeiras.
+**Art. 2º** - São criados 14 (quatorze) cargos de Vice-Dire - tor, isolados de provimento em comissão, obedecida a atual lotação de seus o cupantes nos Colégios e Ginásios Estaduais de João Pessoa, Campina Grande , Cabedêlo, Santa Rita, Patos, Sapé, Bananeiras, Guarabira, Itabaiana, Mamanguape, Catole do Rocha e Cajazeiras.
 
-**Parágrafo único** - Ficam extintas as atuais funções grati- ficadas de Vice-Diretor, ora existentes, nos Coléglos Estaduais de João Pessoa e Campina Grande, que serão substituidas, respectivamente, por cargos de Vi ce-Diretor, de que trata o presente artigo.
+**Parágrafo único** - Ficam extintas as atuais funções gratificadas de Vice-Diretor, ora existentes, nos Coléglos Estaduais de João Pessoa e Campina Grande, que serão substituidas, respectivamente, por cargos de Vi ce-Diretor, de que trata o presente artigo.
 
 **Art. 3º** - Para atender de despesas decorrentes desta Lei, fica o Poder Executivo autorizado a abrir, no corrente exercício, crédito espe - cial até a quantia de Cr$ 5.000.000,00 (cinco milhões de cruzeiros).
 

@@ -19,6 +19,6 @@ GOVÊRNO DA PARAÍBA LE1 N. 1.285, de 2.0 de 19 55 de setembro Concede aumento d
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Sempre que houver aumento de vencimen- tos para o pessoal da Polícia Militar do Estado em atividade, os reformados da aludida Corporação Militar, terão um aumento em seus vencimentos, à base de dois terços (2/3), no mínimo, calcula- do de acordo com o posto ou graduação de cada um. Art. ?0 - A presente Lei entrará em vigor na da- ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, 'em João Pessoa, 20 de setembro de 1955; 67º da Proclamação da República. Faritain
+**Art. 1°** - Sempre que houver aumento de vencimentos para o pessoal da Polícia Militar do Estado em atividade, os reformados da aludida Corporação Militar, terão um aumento em seus vencimentos, à base de dois terços (2/3), no mínimo, calculado de acordo com o posto ou graduação de cada um. Art. ?0 - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, 'em João Pessoa, 20 de setembro de 1955; 67º da Proclamação da República. Faritain
 
 Publicada no DIÁRIO OFICIAL desta data. CARTER, CIVIL DO CORTADOR, 23 PEROMO-1935 SECRETANTO DO CONTO

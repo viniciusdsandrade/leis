@@ -795,7 +795,7 @@ VI - fomento às microempresas e empresas de pequeno porte com capital de giro, 
 
 VII - apoio financeiro a empreendimentos que desejam se implantar em Roraima, mediante fomento e financiamento das novas instalações;
 
-VIII - Apoio financeiro à aquisição de veículos novos, tipo táxi, ônibus, micro- ônibus e vans, com a finalidade de transporte de passageiros;
+VIII - Apoio financeiro à aquisição de veículos novos, tipo táxi, ônibus, micro-ônibus e vans, com a finalidade de transporte de passageiros;
 
 IX - fomento a programas e projetos que visem estimular, em padrões competitivos, o desenvolvimento dos setores agropecuário, agroindustrial e pesqueiro, inclusive, visando à 111 interiorização desses empreendimentos;
 
@@ -1475,7 +1475,7 @@ Considerando as arrecadações efetivadas no exercício 2014, das receitas tribu
 
 Prevista Realizada 768 805 Fonte: Balanços Gerais
 
-Portanto, o Estado cumpriu esta meta, e esse resultado no tocante ao ICMS deveu- se ao melhor planejamento e controle dentro do Departamento de Receita, especificamente nas Divisões de Fiscalização e Mercadoria em Trânsito, onde houve de forma significativa controle nos postos fiscais de entrada e fiscalizações de profundidade em grandes contribuintes. • e. Meta 5 — Reforma do Estado, Ajuste Patrimonial e Alienação de Ativos
+Portanto, o Estado cumpriu esta meta, e esse resultado no tocante ao ICMS deveu-se ao melhor planejamento e controle dentro do Departamento de Receita, especificamente nas Divisões de Fiscalização e Mercadoria em Trânsito, onde houve de forma significativa controle nos postos fiscais de entrada e fiscalizações de profundidade em grandes contribuintes. • e. Meta 5 — Reforma do Estado, Ajuste Patrimonial e Alienação de Ativos
 
 A meta 5 do Programa é alcançar os seguintes compromissos:
 

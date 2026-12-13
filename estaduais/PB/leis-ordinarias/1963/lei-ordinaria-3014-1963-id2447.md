@@ -17,23 +17,23 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.014 , de 19 de Abril de 19 63 Fixa o efetivo da Polí- cia Militar do Estado para exercício de 1963, e dá outras providências.
+LEI N.° 3.014 , de 19 de Abril de 19 63 Fixa o efetivo da Polícia Militar do Estado para exercício de 1963, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - A Polícia Militar do Estado, para o exercício de 1963, terá o efetivo de 106 Oficiais e 2.284 Praças, distribuidas de acôrdo com o Mapa nº 1, apenso.
 
-**Parágrafo único** - O efetivo do Corpo de Bombeiros, tam- bém para o mesmo ano, será de 15 Oficiais e 122 Praças, de acôrdo com o Mapa n° 12, anexo.
+**Parágrafo único** - O efetivo do Corpo de Bombeiros, também para o mesmo ano, será de 15 Oficiais e 122 Praças, de acôrdo com o Mapa n° 12, anexo.
 
 **Art. 29** - Para promoção por qualquer dos princípios refe ridos no art. 134, alínea "d"' e "¡" do Regulamento Geral da Fôrça Policial da Paraíba, aprovado pelo Decreto-Lei nº 706, de 4 de Agosto de 1945, é indis - pensável ao oficial: "d) Ter o interstício mínimo de: - Seis (6) meses, no posto de Aspirante a Oficial; - Um (1) ano, no de 2º Tenente; - Dois (2) anos, nos de 1º Tenente, Capitão, Major e Tenente-Co
 
 PUBLICADO NO I DESTA DAI / 163 Em 2 31 Rep. em 30-4-63
 
-- 2 - ronel, respectivamente." "f) Havendo vaga no quadro de acesso, sem que haja oficiais que satis- fação a letra d, dêste artigo, o interstício poderá ser até o míni - mo de seis (6) meses."
+- 2 - ronel, respectivamente." "f) Havendo vaga no quadro de acesso, sem que haja oficiais que satisfação a letra d, dêste artigo, o interstício poderá ser até o míni - mo de seis (6) meses."
 
 **Art. 3º** - São requisitos indispensáveis para promoção por merecimento, além dos referidos no art. 134, do Regulamento Geral da Fôrça Policial da Paraíba, mais os seguintes:
 
-a) Haver o Oficial atingido no respectivo quadro, por antiguidade, os primeiros dois terços (2/3), feitos os descontos do tempo não computável, na for ma do art. 135, do Regulamento supra citado. Não havendo oficiais habilitados nos primeiros dois terços (2/3) poderá ser dispensado êsse requisito, preenchi- dos os demais.
+a) Haver o Oficial atingido no respectivo quadro, por antiguidade, os primeiros dois terços (2/3), feitos os descontos do tempo não computável, na for ma do art. 135, do Regulamento supra citado. Não havendo oficiais habilitados nos primeiros dois terços (2/3) poderá ser dispensado êsse requisito, preenchidos os demais.
 
 **Art. 49** - ... (VETADO)
 
@@ -47,7 +47,7 @@ b) Cr$ 8.000,00, nas representações do Comando Geral e Subcoman - dante Geral 
 
 - 3 -
 
-**Art. 79** - Os vencimentos de Oficiais e Praças da ativa fica- rão acrescidos de 10% (dez por cento), para aquisição de vestuários, fardamen- tos e tecidos em geral, mediante tabela de fixação a ser feita pelo Comandante Geral, sendo que os oficiais, aspirantes oficiais, subtenentes e sargentos ficam percebendo mensalmente a importância da percentagem correspondente aos seus vencimentos, dos quais descontarão tôdas as aquisições obrigadas a fazer, e os cabos e soldados recebem em peças de fardamento, tanto para Oficiais co mo Praças, serão feitas por intermédio do Estabelecimento, Fardamento e E - quipamento (E. F.E.), e por uma comissão composta dos: Coronel Fiscal Admi nistrativo Geral, Tenente-Coronel Chefe do Serviço de Intendência e do Capitão Diretor do Estabelecimento de Fardamento e Equipamento.
+**Art. 79** - Os vencimentos de Oficiais e Praças da ativa ficarão acrescidos de 10% (dez por cento), para aquisição de vestuários, fardamentos e tecidos em geral, mediante tabela de fixação a ser feita pelo Comandante Geral, sendo que os oficiais, aspirantes oficiais, subtenentes e sargentos ficam percebendo mensalmente a importância da percentagem correspondente aos seus vencimentos, dos quais descontarão tôdas as aquisições obrigadas a fazer, e os cabos e soldados recebem em peças de fardamento, tanto para Oficiais co mo Praças, serão feitas por intermédio do Estabelecimento, Fardamento e E - quipamento (E. F.E.), e por uma comissão composta dos: Coronel Fiscal Admi nistrativo Geral, Tenente-Coronel Chefe do Serviço de Intendência e do Capitão Diretor do Estabelecimento de Fardamento e Equipamento.
 
 **Art. 89** - A etapa de alimentação, criada pelo Decreto-Lei nº 1.109, de 2 de Dezembro de 1953, passará a ter o valor diário de Cr$ 90, 00, r na capital ou no interior do Estado.
 
@@ -57,7 +57,7 @@ b) Cr$ 8.000,00, nas representações do Comando Geral e Subcoman - dante Geral 
 
 **Art. 11** - Somente se permite desconto dos vencimentos de
 
-- 4 - oficiais que tenham sido previstos em Lei ou pelo mesmo expressamente autori- zado.
+- 4 - oficiais que tenham sido previstos em Lei ou pelo mesmo expressamente autorizado.
 
 **Art. 12** - Revogam-se as disposições em contra rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de Abril de 1963 ; 75º da Proclamação da República. cats ir cine
 

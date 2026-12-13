@@ -23,6 +23,6 @@ LEI N. 1.935 de 30 de Dezembro de 19 58 Reconhece de utilida de publica e conced
 
 **Art. 20** - ... (VETADO)
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 30 de Dezembro de 1958, 700 da Proclamação da República. 0001
+**Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 30 de Dezembro de 1958, 700 da Proclamação da República. 0001
 
 PUBLICADO NO 1.L. TESTA LANC Em 31 / 12 / 1959

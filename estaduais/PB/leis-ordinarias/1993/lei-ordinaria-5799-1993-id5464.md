@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5. 799 • de 24 de setembro de 199 3
 
-Reconhec e de Utilidad e Pública a Associaç ão Comunit ária de São Miguel (ASCOSM), e dá ou- tras providê ncias.
+Reconhec e de Utilidad e Pública a Associaç ão Comunit ária de São Miguel (ASCOSM), e dá outras providê ncias.
 
 O GOVERN ADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

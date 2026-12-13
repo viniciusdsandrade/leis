@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ELCIO
 fonte: "https://sapl.campinas.sp.leg.br/norma/26421"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2010/26421/26421_texto_integral.pdf"
 sha256_fonte: "de4fd489d0821e86e6b5352ed3a30cc07c19e0b8a39ffb61fcf11f7049ede515"
-sha256_texto: "60e627670ad1ff62a6878bd60cc74448f1d051f9dc8160f97fa2701e7c115e28"
+sha256_texto: "df396fa8366d5ad01b2ed986e70cff86481b14513511724b181658584288589b"
 baixado_em: "2026-10-21"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Parágrafo único** - Os cartazes deverão ter a medida de 40 cm de altura por 30 cm de comprimento e contar com 06 (seis) fotos de menores desaparecidos.
 
-**Art. 2º** - Os meios de divulgação do disposto nesta Lei Ordinária, necessariamente terão além das fotos o nome do menor, a data do desaparecimento e o telefone do disque- denúncia e/ou Polícia Militar, para onde serão encaminhadas as denúncias.
+**Art. 2º** - Os meios de divulgação do disposto nesta Lei Ordinária, necessariamente terão além das fotos o nome do menor, a data do desaparecimento e o telefone do disque-denúncia e/ou Polícia Militar, para onde serão encaminhadas as denúncias.
 
 **Art. 3º** - O Poder Público regulamentará a presente lei para seu fiel cumprimento, bem como poderá firmar parceria com a iniciativa privada para a sua execução.
 

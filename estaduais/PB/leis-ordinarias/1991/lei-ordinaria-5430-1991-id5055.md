@@ -17,7 +17,7 @@ ti GOVERNO DA PARAÍBA
 
 LEI N.º 5.430 ' de 16 de julho de 19 91
 
-Reconhece de Utilidade Pública o Cen- tro de Apoio Popular Novo Quilombo (CAPNQ) e dá outras providências.
+Reconhece de Utilidade Pública o Centro de Apoio Popular Novo Quilombo (CAPNQ) e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

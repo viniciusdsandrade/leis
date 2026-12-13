@@ -35,6 +35,6 @@ Palácio Senador Hélio Campos/RR, 24 de abril de 2025
 
 Documento assinado eletronicamente por Antonio Denarium, Governador do Estado de Roraima, em 24/04/2025, às 19:44, conforme Art. 5Q,XIII. ''b'', do Decreto Ne 27.971-E/2019.
 
-A autenticidade do documento pode ser conferida no endereço informando o có-digo verificador 17133824 e o código CRC9C739DF3.
+A autenticidade do documento pode ser conferida no endereço informando o código verificador 17133824 e o código CRC9C739DF3.
 
 13101.0000985/2025.99 17250975v2

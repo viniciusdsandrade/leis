@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.cunha.sp.leg.br/norma/2283"
 fonte_texto: "https://sapl.cunha.sp.leg.br/ta/518/text"
 sha256_fonte: "8e858365158d57fe377a254856d44712966df7d0540a22860474914d58d576ea"
-sha256_texto: "bda87acaefe08a2ba1153abaa737f86954c09fe08f85695d80bd51372b77de75"
+sha256_texto: "5d8b6c000b1e189188e548574fc2b01dd4b0454b0562cc90c55a574de5aae76d"
 capturado_em_fonte: "2026-10-28T09:37:52.614676-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -42,7 +42,7 @@ Não estão sujeitos às prescrições previstas nesta Lei as infraestruturas pa
 
 Art. 2º.
 
-Para os fins de aplicação desta lei, nos termos da legislação federal vigente, observam- se as seguintes definições:
+Para os fins de aplicação desta lei, nos termos da legislação federal vigente, observam-se as seguintes definições:
 
 
 I –

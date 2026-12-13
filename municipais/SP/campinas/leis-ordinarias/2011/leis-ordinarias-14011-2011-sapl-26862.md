@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR THIAG
 fonte: "https://sapl.campinas.sp.leg.br/norma/26862"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/26862/26862_texto_integral.pdf"
 sha256_fonte: "41565421054a43103e363a4499ba2037fa0532fbaf79ddce6d18ae682ab7f461"
-sha256_texto: "9c3aa4048145db22049494ba05609524a71cffafe74c24338768473c48f7d468"
+sha256_texto: "838211beb6f1d146b238335e8121113e9174e13308721c2b83fddc42b70f8991"
 baixado_em: "2026-10-21"
 ---
 
@@ -57,7 +57,7 @@ DA PROIBIÇÃO DE ESPETÁCULOS DE PIROTECNIA
 
 **Art. 4º** - Nos logradouros públicos é proibida, terminantemente, a queima de fogos com estampidos, produzidos por morteiros, bombas, rojões, foguetes ou similares.
 
-**§ 1º** - A proibição prevista no “caput” do presente artigo poderá ser suspensa apenas durante a véspera de natal, véspera de ano novo e os festejos anuais carnavalescos ofi- ciais, no período compreendido entre a abertura e término da apresentação dos desfiles e nos limites do recinto reservado a essa finalidade.
+**§ 1º** - A proibição prevista no “caput” do presente artigo poderá ser suspensa apenas durante a véspera de natal, véspera de ano novo e os festejos anuais carnavalescos oficiais, no período compreendido entre a abertura e término da apresentação dos desfiles e nos limites do recinto reservado a essa finalidade.
 
 **§ 2º** - No caso do §1º deste artigo, o espetáculo de pirotecnia deverá ser montado em local especialmente preparado, de modo a assegurar a integridade física do público presente e da vizinhança, autorizado pelo titular da Secretaria promotora do evento, sob penalidade de aplicação das responsabilidades previstas nesta lei.
 

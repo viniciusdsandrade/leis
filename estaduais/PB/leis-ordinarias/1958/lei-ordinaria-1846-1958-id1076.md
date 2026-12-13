@@ -21,6 +21,6 @@ LEI N. 1.846, de 29 de de 19 58 agosto Autoriza a abertura do crédito de € 1.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - É o Governador do Estado autorizado a abrir o crédito espocial da quantia de 0 1.765.540,00 (um milhão setecentos e sessenta e cinco mil e quinhentos e quarenta cruzeiros), para pagamen- to aos herdeiros de D. Corina Rosas Monteiro, da indenização referente à desapropriação "Imbiribeira", nesta Capital, utilizada na instalação dos serviços de água do núcleo residencial "Jardin Miranar".
+**Art. 19** - É o Governador do Estado autorizado a abrir o crédito espocial da quantia de 0 1.765.540,00 (um milhão setecentos e sessenta e cinco mil e quinhentos e quarenta cruzeiros), para pagamento aos herdeiros de D. Corina Rosas Monteiro, da indenização referente à desapropriação "Imbiribeira", nesta Capital, utilizada na instalação dos serviços de água do núcleo residencial "Jardin Miranar".
 
 **Art. 21** - Revogan-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de agosto de 1958, 702 da Proclanação da República.

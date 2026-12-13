@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 2036 de 10 de de 19 59 Abril Incorpora ao município de Pilar o atual distrito Sao Miguel de Taipú, do municí- pio de Cruz do Espírito Santo.
+LEI N. 2036 de 10 de de 19 59 Abril Incorpora ao município de Pilar o atual distrito Sao Miguel de Taipú, do município de Cruz do Espírito Santo.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l2 - Fica incorporado ao município de Pi lar o território do atual distrito de São Miguel de Taipú, de Cruz do Espírito Santo, respeitados os limites fixados pela atual Lei de Divisão Administrativa do Estado.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Abril de 1959; 712 da Proclamação da Re- publica. C
+**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Abril de 1959; 712 da Proclamação da Republica. C
 
 PUBLICADO NO D.O. 0112/ 4 \_/ 1957

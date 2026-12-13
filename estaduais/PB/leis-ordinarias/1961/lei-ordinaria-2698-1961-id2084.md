@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.698 de 28 de dezembro de 19 61 Autoriza abertura de crédito para fim que especifi- ca.
+LEI N. 2.698 de 28 de dezembro de 19 61 Autoriza abertura de crédito para fim que especifica.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

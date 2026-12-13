@@ -27,7 +27,7 @@ A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do que estabel
 
 DECRETO LEGISLATIVO:
 
-**Art. 1º** - Fica referendado o Decreto Legislativo nº 373, de 07 de julho de 1989 que "Concede licença ao Deputado RAYMUNDO NONATO LOPES para exercer o cargo de Secretário de Estado de Administração e dá outras providências", nos termos do Artigo 27, alínea "c" e § 3º alínea "c" e o artigo 28, da Resolução Legisla-tiva nº 103, de 10 de dezembro de 1980 Regimento Interno da Assembléia Legislativa, durante o exercício da referida função.
+**Art. 1º** - Fica referendado o Decreto Legislativo nº 373, de 07 de julho de 1989 que "Concede licença ao Deputado RAYMUNDO NONATO LOPES para exercer o cargo de Secretário de Estado de Administração e dá outras providências", nos termos do Artigo 27, alínea "c" e § 3º alínea "c" e o artigo 28, da Resolução Legislativa nº 103, de 10 de dezembro de 1980 Regimento Interno da Assembléia Legislativa, durante o exercício da referida função.
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua promulgação.
 

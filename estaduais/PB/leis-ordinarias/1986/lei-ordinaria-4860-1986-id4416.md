@@ -27,6 +27,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - Revogando as disposições em contrário, esta
 
-lei entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 09 de outubro de 1986; 989 da Proclamação da República. MILTON BEZERRA CABRAL GOVERNADOR Zélice Pereira de Morais Secretário das Finanças Carlos Alberto Pinto Mangueira Secretário da Administração
+lei entra em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 09 de outubro de 1986; 989 da Proclamação da República. MILTON BEZERRA CABRAL GOVERNADOR Zélice Pereira de Morais Secretário das Finanças Carlos Alberto Pinto Mangueira Secretário da Administração
 
 PUBLIC DO NO D. OFIAL DESTA DATA Em ///10/1986 SECRE: ARIA DO GOVERNO Paduas

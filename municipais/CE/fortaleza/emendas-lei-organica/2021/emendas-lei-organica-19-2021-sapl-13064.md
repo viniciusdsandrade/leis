@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.fortaleza.ce.leg.br/norma/13064"
 fonte_texto: "https://sapl.fortaleza.ce.leg.br/media/sapl/public/normajuridica/2021/13064/lei_organica_no19.pdf"
 sha256_fonte: "d386351f22e77c0e3bbe677347ab43dad8882f53107662039259219f69b7c9c6"
-sha256_texto: "5a4c10f5fa93069ab729576e14ece8c7739d1005c62c642b03c4a07eedc6c59f"
+sha256_texto: "048da55c05b8b6c5063ef8204d60e055d1e65762a2d479ef4a6b4b75b5f7a371"
 baixado_em: "2026-10-15"
 ---
 
@@ -29,7 +29,7 @@ A MESA DIRETORA DA CÂMARA MUNICIPAL DE FORTALEZA, no uso de sua atribuição ex
 
 **§ 1º** O Prefeito poderá nomear o Vice-Prefeito para o exercício cumulativo de cargo de Secretário Municipal ou de cargo em comissão da Administração Indireta do Município, sem a percepção de remuneração pelo exercício de quaisquer desses cargos, sendo a atribuição considerada missão especial, na forma do caput.
 
-**§ 2º** O Vice-Prefeito poderá compor Comitês ou Conselhos da Administração Direta ou Indireta do Município, sendo a atribui- ção considerada missão especial, na forma do caput.
+**§ 2º** O Vice-Prefeito poderá compor Comitês ou Conselhos da Administração Direta ou Indireta do Município, sendo a atribuição considerada missão especial, na forma do caput.
 
 **§ 3º** O disposto neste artigo não prejudica as atribuições previstas no art. 71 desta Lei Orgânica." (AC)
 

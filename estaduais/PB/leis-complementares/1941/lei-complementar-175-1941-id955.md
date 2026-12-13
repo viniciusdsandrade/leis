@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA
 
-Decreto-Lei n. 175 de 15 de Julho de 19 41. Reduz a taxa para retirada de diploma do Curso de Plantas rextels, constante do art. 26,do Regulamento aprovado pelo Decre- to-Lei n° 69, de 5/6/1940. O Interventor Federal | II: INFUNO NO ESTADO DA PARAIBA, usando das atribuições que lhe confer re o art. 6º, n° IV, do Decreto-Lei n° 1.202, de 8 de Abril de 1961 CONSIDERANDO que a Escola de Agronomia do Nordeste (Areia) nantendo o Curso de Plantas Texteis com regulamento aprovado peic exige pela retirada de diploma do me creto-Lei n° 69, de 5/6/1940 mo Curso, a taxa de 150$000 (cento e cincoenta mil réis), importan- cia superior a cobrada pelos diplomas de agronomia e técnico agrio la, fixada em 100$000; CONSIDERANDO tratar-se de um curso rápido com possibilidades restritas para os seus titulados, DECRETA :
+Decreto-Lei n. 175 de 15 de Julho de 19 41. Reduz a taxa para retirada de diploma do Curso de Plantas rextels, constante do art. 26,do Regulamento aprovado pelo Decreto-Lei n° 69, de 5/6/1940. O Interventor Federal | II: INFUNO NO ESTADO DA PARAIBA, usando das atribuições que lhe confer re o art. 6º, n° IV, do Decreto-Lei n° 1.202, de 8 de Abril de 1961 CONSIDERANDO que a Escola de Agronomia do Nordeste (Areia) nantendo o Curso de Plantas Texteis com regulamento aprovado peic exige pela retirada de diploma do me creto-Lei n° 69, de 5/6/1940 mo Curso, a taxa de 150$000 (cento e cincoenta mil réis), importancia superior a cobrada pelos diplomas de agronomia e técnico agrio la, fixada em 100$000; CONSIDERANDO tratar-se de um curso rápido com possibilidades restritas para os seus titulados, DECRETA :
 
 Art. 1e - Fica reduzida para 70$000 (setenta mil réis), a ta
 

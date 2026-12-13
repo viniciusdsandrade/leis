@@ -181,9 +181,9 @@ I – para o cargo de Analista em Regulação:
 
 a) Nível I: Nível Superior, na especialidade de ingresso estabelecida em Edital;
 
-b) Nível II: o servidor de Nível I que adquiriu ou vier a adquirir titulação de Pós- graduação em Nível de Especialização, no âmbito da especialidade de ingresso;
+b) Nível II: o servidor de Nível I que adquiriu ou vier a adquirir titulação de Pós-graduação em Nível de Especialização, no âmbito da especialidade de ingresso;
 
-c) Nível III: o servidor de Nível I ou II que adquiriu ou vier a adquirir titulação de Pós- graduação em Nível de Mestrado, no âmbito da especialidade de ingresso; e
+c) Nível III: o servidor de Nível I ou II que adquiriu ou vier a adquirir titulação de Pós-graduação em Nível de Mestrado, no âmbito da especialidade de ingresso; e
 
 d) Nível IV: o servidor de Nível I, II ou III que adquiriu ou vier a adquirir titulação de Pós-graduação em Nível de Doutorado, no âmbito da especialidade de ingresso.
 

@@ -25,7 +25,7 @@ o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARAÍBA; Faço saber que o
 
 **Art. 1°** Os dispositivos abaixo enunciados, dà Lei na 6.379, de 02 de dezembro de 1996, com as alterações introduzidas pelas Leís nOs 6.823/99 e 6.94 l/00, c/c o art. 34 da Lei nO 8.427, de 10 de dezembro de 2007, passam a vigorar com a seguinte redação:
 
-"Art. 161. O Conselho de Recursos Fiscais compor- se-á de 6 (seis) membros, além do Presidente, denominados Conselheiros, l1omeados pelo Governador do Estado, para maildato de 02 (dois) anos, renovável a critério do Poder Executivo, escolhidos da seguinte forma:
+"Art. 161. O Conselho de Recursos Fiscais compor-se-á de 6 (seis) membros, além do Presidente, denominados Conselheiros, l1omeados pelo Governador do Estado, para maildato de 02 (dois) anos, renovável a critério do Poder Executivo, escolhidos da seguinte forma:
 
 I - 01 (um) Conselheiro-Presidente, indicado pelo Secretário de Estado da Receita, dentre Auditores Fiscais Tributários do Estado, com título de Bacharel em Direito;
 

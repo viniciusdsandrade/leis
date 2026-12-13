@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 **LEI N. 1079, DE 31 DE MAIO DE 1993**
 
-**"Concede abono salarial aos ocupan-tes dos cargos dos Grupos I, II, III, IV e V da estrutura salarial da Administração Direta, Grupo Magisté-rio, Polícia Militar, Corpo de Bombeiros e cargos de Direção e Assessoramento Superior e dá outras providências."**
+**"Concede abono salarial aos ocupantes dos cargos dos Grupos I, II, III, IV e V da estrutura salarial da Administração Direta, Grupo Magistério, Polícia Militar, Corpo de Bombeiros e cargos de Direção e Assessoramento Superior e dá outras providências."**
 
 **O GOVERNADOR DO ESTADO DO ACRE**
 

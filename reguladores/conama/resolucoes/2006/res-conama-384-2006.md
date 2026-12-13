@@ -94,7 +94,7 @@ III - não dar outra destinação ao espécime, inclusive em relação ao endere
 
 IV - comunicar ao órgão ambiental competente, no prazo de cinco dias úteis, em caso de fuga do espécime sob depósito;
 
-V - garantir a segurança e a tranqüilidade dos vizinhos e transeuntes, responsabilizando- se por quaisquer danos causados a terceiros pelo animal;
+V - garantir a segurança e a tranqüilidade dos vizinhos e transeuntes, responsabilizando-se por quaisquer danos causados a terceiros pelo animal;
 
 VI - arcar com todas as despesas feitas com o espécime, inclusive com prejuízos
 
@@ -172,7 +172,7 @@ III - não dar outra destinação ao espécime, inclusive em relação ao endere
 
 IV - comunicar ao órgão ambiental competente, no prazo de cinco dias úteis, em caso de fuga do espécime sob depósito;
 
-V - garantir a segurança e a tranqüilidade dos vizinhos e transeuntes, responsabilizando- se por quaisquer danos causados a terceiros pelo animal;
+V - garantir a segurança e a tranqüilidade dos vizinhos e transeuntes, responsabilizando-se por quaisquer danos causados a terceiros pelo animal;
 
 VI - arcar com todas as despesas feitas com o espécime, inclusive com prejuízos que porventura resultem do depósito, sem direito à indenização pelo órgão ambiental competente;
 

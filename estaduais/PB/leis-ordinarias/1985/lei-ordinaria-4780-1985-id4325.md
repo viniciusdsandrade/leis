@@ -109,7 +109,7 @@ parágrafo único, da Lei n° 4.410, de 12 de agosto de 1982.
 
 **§ 28** - Cessa, em relação a cada beneficiário, e a partir da vigência desta Lei, o pagamento da Etapa Escalonada concedida aos Policiais-Militares, ficando, em consequência, revoga do o parágrafo único do artigo 28, da Lei n° 4.713, de 19 de junho de 1985.
 
-**Art. 59** - A partir da vigência desta Lei, os valores dos padrões, referências, níveis e símbolos de vencimento , gratificações, auxílios, proventos e pensões especiais dos servido- res civis e militares do Estado, serão reajustados semestralmente , nos meses de maio e novembro de cada ano.
+**Art. 59** - A partir da vigência desta Lei, os valores dos padrões, referências, níveis e símbolos de vencimento , gratificações, auxílios, proventos e pensões especiais dos servidores civis e militares do Estado, serão reajustados semestralmente , nos meses de maio e novembro de cada ano.
 
 **Art. 69** - Fica revogado o artigo 11, da Lei n° 4.713, de 19 de junho de 1985, cessando, consequentemente, o pa gamento de custas e honorários arbitrados em favor dos membros do Ministério Público, integrantes do Grupo Serviços Jurídicos e Advo gados de Ofício do Estado.
 

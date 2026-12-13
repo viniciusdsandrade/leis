@@ -19,11 +19,11 @@ GOVERNO DA PARAIBA de 19 59 LEl Nº2.184, de 29 de Outubro Cria cargo no Quadro 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 19** - Ficam criados, no Quadro Permanente do Esta- do, incluidos entre os isolados de provimento efetivo, um cargo de Au xiliar Técnico, Padrão "'" e um cargo de Porteiro Geral do Palácio das Secretarias, Padrão "I", lotados, respectivamente, no Departamento de Obras Públicas e no Serviço Central de Administração, da Secreta ri a da Viação e Obras Públicas.
+**Art. 19** - Ficam criados, no Quadro Permanente do Estado, incluidos entre os isolados de provimento efetivo, um cargo de Au xiliar Técnico, Padrão "'" e um cargo de Porteiro Geral do Palácio das Secretarias, Padrão "I", lotados, respectivamente, no Departamento de Obras Públicas e no Serviço Central de Administração, da Secreta ri a da Viação e Obras Públicas.
 
-Art. 2e - Fica extinta a função crotificada de Portei- ro, símbolo FG-2, lotada no Serviço Central de Administração, da Se- cretaria da Viação e Obras Públicas.
+Art. 2e - Fica extinta a função crotificada de Porteiro, símbolo FG-2, lotada no Serviço Central de Administração, da Secretaria da Viação e Obras Públicas.
 
-**Art. 32** - Para ocorrer, no exercício de 1959, è despe- sa decorrente desta Lei, é o Poder Executivo autorizado a abrir o cré dito especial da importância até 0$ 56.400,00 (cinquenta e seis mil e quatrocentos cruzeiros).
+**Art. 32** - Para ocorrer, no exercício de 1959, è despesa decorrente desta Lei, é o Poder Executivo autorizado a abrir o cré dito especial da importância até 0$ 56.400,00 (cinquenta e seis mil e quatrocentos cruzeiros).
 
 **Art. 49** - Revogam-se as disposiçõés en contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 29 de outubro de 1959; 710 da Proclamação da República. матя
 

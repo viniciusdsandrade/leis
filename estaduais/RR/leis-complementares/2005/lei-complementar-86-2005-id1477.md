@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DE RORAIMA: Faco saber que a Assembleia Legislativa aprov
 
 Paragrafo unico. A Bolsa de Estudo e uma prestacao pecuniaria concedida pelo Governo do Estado de Roraima para compartilhamento nos encargos referentes a frequencia em curso de ensino superior de graduacao ou pos-graduacao, visando contribuir para custear, entre outras, as despesas com mensalidades escolares, alojamento, alimentacao, transporte e material escolar.
 
-**Art. 2°** A Bolsa de Estudo sera destinada aos estudantes de baixa renda, cuja familia resida no Estado de Roraima, regularmente matriculados em cursos de graduacao ou pos- graduacao, especialmente ofertados por instituicOes de ensino superior privadas, no ambito do Estado de Roraima.
+**Art. 2°** A Bolsa de Estudo sera destinada aos estudantes de baixa renda, cuja familia resida no Estado de Roraima, regularmente matriculados em cursos de graduacao ou pos-graduacao, especialmente ofertados por instituicOes de ensino superior privadas, no ambito do Estado de Roraima.
 
 **§ 1°** Tambem podera ser concedida Bolsa de Estudo a alunos que estudem em instituicOes de ensino pUblico ou privado fora do Estado de Roraima, em cursos nao oferecidos no ambito do Estado de Roraima.
 
@@ -73,7 +73,7 @@ II - composicao familiar detalhada;
 
 III - comprovante de residencia;
 
-IV - comprovante de matricula em um curso superior de graduacao ou pos- graduacao, emitido por uma instituicao de ensino superior devidamente credenciada, para o mesmo semestre do ano letivo em que o candidato pleiteie a concessao, e
+IV - comprovante de matricula em um curso superior de graduacao ou pos-graduacao, emitido por uma instituicao de ensino superior devidamente credenciada, para o mesmo semestre do ano letivo em que o candidato pleiteie a concessao, e
 
 V - comprovante de renda familiar.
 
@@ -83,7 +83,7 @@ V - comprovante de renda familiar.
 
 **Art. 16.** Podera requerer a concessao de Bolsa de Estudo o candidato que satisfaca, cumulativamente, as seguintes condicOes:
 
-I- estar regularmente matriculado em curso superior de graduacao ou de pOs- graduacao em estabelecimento de ensino superior devidamente credenciado junto aos orgaos competentes, podendo ser em instituicOes publicas ou privadas, no ambito do Estado de Roraima ou fora do Estado, desde que em cursos nao oferecidos em Roraima;
+I- estar regularmente matriculado em curso superior de graduacao ou de pOs-graduacao em estabelecimento de ensino superior devidamente credenciado junto aos orgaos competentes, podendo ser em instituicOes publicas ou privadas, no ambito do Estado de Roraima ou fora do Estado, desde que em cursos nao oferecidos em Roraima;
 
 II - nao possuir curso de graduacao ou pos-graduacao concluido no mesmo nivel da Bolsa de Estudo pleiteada;
 

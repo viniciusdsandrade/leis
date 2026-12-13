@@ -27,11 +27,11 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 (três) membros para examinar o prédio e fazer a necessária avalia ção .
 
-**Art. 39** - Após feita a avaliação, a comissão apresen- tará ao Secretário da Agricultura o seu parecer, a fim de ser pro cessado o empenho competente.
+**Art. 39** - Após feita a avaliação, a comissão apresentará ao Secretário da Agricultura o seu parecer, a fim de ser pro cessado o empenho competente.
 
-**Art. 42** - Para atender às despesas a que se refere a presente Lei, fica o Govêrno do Estado igualmente autorizado abrir un crédito especial até a importância de 0$ 200.000,00 (du- zentos mil cruzeiros).
+**Art. 42** - Para atender às despesas a que se refere a presente Lei, fica o Govêrno do Estado igualmente autorizado abrir un crédito especial até a importância de 0$ 200.000,00 (duzentos mil cruzeiros).
 
-**Art. 58** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa 27 de Junhode 1961; 728 da Proclamação da República.
+**Art. 58** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 27 de Junhode 1961; 728 da Proclamação da República.
 
 DAT
 

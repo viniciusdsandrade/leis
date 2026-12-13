@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: MESA DA CAMARA
 fonte: "https://sapl.campinas.sp.leg.br/norma/38601"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38601/38601_texto_integral.pdf"
 sha256_fonte: "b1af035ec2c2aa6068c49b0f2f3e9f564b06285a5d0a9f97d5dd583badd10667"
-sha256_texto: "f4f71f05ec89af193c0ade8c9a1b16ccc3544fe31d0c866d184a062a7cb87a34"
+sha256_texto: "2827907a95919547ad999005c5c69a124a8a433de15223bfeaa364baa0c24704"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ A Câmara Municipal de Campinas aprovou e eu, Campos Filho, seu Presidente, prom
 
 I - carreiras dos grupos ocupacionais Nível Superior e Nível Técnico:
 
-Classe I (nível inicial da carreira) - suas atribuições exigem aplicação de conhecimentos teóricos de complexidade média relacionados às especificidades de cada área, porém de natureza não muito variada. A solução dos problemas surgidos nem sempre é conhecida, demandando, do ocupante, conhecimento satisfatório das técnicas de sua especialidade profissional. Os problemas de média complexidade exigem, algumas vezes, busca de novas soluções. A execução das atribuições dá- se, dependendo da situação, sob orientação dos profissionais de níveis hierárquicos superiores. Com a acumulação de experiência e a autonomia adquirida pelo ocupante do primeiro nível de carreira, a orientação assume caráter geral e esporádico. A permanência do profissional nesta classe justifica-se, também, pela necessidade de promover sua integração à cultura, objetivos e práticas de trabalho da Câmara.
+Classe I (nível inicial da carreira) - suas atribuições exigem aplicação de conhecimentos teóricos de complexidade média relacionados às especificidades de cada área, porém de natureza não muito variada. A solução dos problemas surgidos nem sempre é conhecida, demandando, do ocupante, conhecimento satisfatório das técnicas de sua especialidade profissional. Os problemas de média complexidade exigem, algumas vezes, busca de novas soluções. A execução das atribuições dá-se, dependendo da situação, sob orientação dos profissionais de níveis hierárquicos superiores. Com a acumulação de experiência e a autonomia adquirida pelo ocupante do primeiro nível de carreira, a orientação assume caráter geral e esporádico. A permanência do profissional nesta classe justifica-se, também, pela necessidade de promover sua integração à cultura, objetivos e práticas de trabalho da Câmara.
 
 Classe II (nível intermediário da carreira) - Compreende as atribuições que exigem pleno conhecimento das técnicas da especialidade profissional. Os problemas surgidos são de natureza complexa e demandam busca de novas soluções. As atribuições, de significativa abrangência, são desempenhadas com grande grau de autonomia. A orientação prévia, quando ocorre, se restringe a aspectos controvertidos, aplicação de novas tecnologias e casos semelhantes.
 

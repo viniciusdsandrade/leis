@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica reconhecida de utilidade pública a União dos Profescores do Ensino liédio ne Paraíb (UPMP).
 
-**Art. 29** - Fica o Chefe do Executivo autorizado a conce- der à mencionada instituição a subvenção anual de O 36.000,00 (trinta e seís nil cruzciros)
+**Art. 29** - Fica o Chefe do Executivo autorizado a conceder à mencionada instituição a subvenção anual de O 36.000,00 (trinta e seís nil cruzciros)
 
 **Art. 39** - Esta Lei entrará en vigor na data da sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 14 de agosto de 1958. Tan pr cin
 

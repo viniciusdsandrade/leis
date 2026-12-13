@@ -19,9 +19,9 @@ Kaux GOVÊRNO DA PARAÍBA Janeiro de 19 61
 
 LEI N. 2,294 de 27 de Autoriza o Governo do Esta do a conceder pensao a filhos meno - res do ex-soldado Francisco Luiz de França.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1ª - Fica o Govêrno do Estado autorizado a con- ceder uma pensão mensal de Cr$ 1.500,00 (hum mil e quinhentos cru zeiros) para Antônio luiz de França, Luiz Alberto de França e I- dilson Luiz de França, filhos menores do ex-soldado francisco Lu 1z de França.
+Art. 1ª - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de Cr$ 1.500,00 (hum mil e quinhentos cru zeiros) para Antônio luiz de França, Luiz Alberto de França e I- dilson Luiz de França, filhos menores do ex-soldado francisco Lu 1z de França.
 
 Art. 2ª - Para fazer face ao cumprimento das despe - sas da presente Lei, no corrente exercício, fica autorizado o Cho fe do Executivo a abrir crédito especial até a importância de... Cr$ 6.000,00 (seis m11 cruzeiros).
 

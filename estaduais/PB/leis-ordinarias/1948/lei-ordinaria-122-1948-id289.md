@@ -19,6 +19,6 @@ GOVERNO DA PARAÍBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P.B. CÓ
 
 LEI N° 122 Concede pensão a D. Be-, nedita Maria do Espirito, Santo, vi va do oficial da Força Publica, Jg se Domingos Ferreira. "O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte lei:"
 
-**Art. 18** - É concedida a D. Benedita Maria do Es- pírito Santo, viúva do 28 Tenente da Fôrça Policial do Estado, José Do - mingos Ferreira, uma pensão mensal de 0$ 300,00 (Trezentos cruzeiros), en quanto viver%. PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARA ÍBA, EM 17 DE SETEMBRO DE 1948. Flávio Ribeiro - Presidente ASS. Clovis Bezerra Cavalcanti - Pêlo 18 Secre tario. Antonio Sentiago - Pêlo 28 Secretario. Confere com o original VISTO Heitor/Botoune Lanf Autag de Arruda Brazer y Aux. Sxcritorio "Classe D" resp. p. EXp. de Dirett
+**Art. 18** - É concedida a D. Benedita Maria do Espírito Santo, viúva do 28 Tenente da Fôrça Policial do Estado, José Do - mingos Ferreira, uma pensão mensal de 0$ 300,00 (Trezentos cruzeiros), en quanto viver%. PAÇO DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA PARA ÍBA, EM 17 DE SETEMBRO DE 1948. Flávio Ribeiro - Presidente ASS. Clovis Bezerra Cavalcanti - Pêlo 18 Secre tario. Antonio Sentiago - Pêlo 28 Secretario. Confere com o original VISTO Heitor/Botoune Lanf Autag de Arruda Brazer y Aux. Sxcritorio "Classe D" resp. p. EXp. de Dirett
 
 PUBLICADA NO DIÁRIO OFICIAL DE 18 DE SETEMBRO DE 1948• SECRETARIA DA ASSEMBLÉIA, 19-Setembro-1948 1ª Secretário

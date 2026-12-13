@@ -24,7 +24,7 @@ O GOVERNADOR DO ESTADO DA BAHIA, faço saber que a Assembléia Legislativa decre
 
 **Art. 3º** - Serão reajustados, nos respectivos padrões, de acordo com esta Lei, os proventos dos aposentados do regime de remuneração depois da vigência da Lei nº 320, de 26 de agosto de 1960 .
 
-**Art. 4º** - Para atender aos encargos financeiros estabelecidos na presente Lei, o Poder Executivo utilizará os recursos constantes das Verbas 1.0.00 e 2.0.00 - Consigna-ção 1.1.00 e 2.2.00 - Sub-Consignação 1.1.03 e 2.2.01, sob a Codificação 05-05, do Orçamento em vigor, por onde correrão as despesas respectivas.
+**Art. 4º** - Para atender aos encargos financeiros estabelecidos na presente Lei, o Poder Executivo utilizará os recursos constantes das Verbas 1.0.00 e 2.0.00 - Consignação 1.1.00 e 2.2.00 - Sub-Consignação 1.1.03 e 2.2.01, sob a Codificação 05-05, do Orçamento em vigor, por onde correrão as despesas respectivas.
 
 **Parágrafo único** - O Poder Executivo fica autorizado, a suplementar as verbas referidas no presente artigo até importância igual às consignadas no Orçamento vigente, comprovada a necessidade do crédito adicional aqui fixado.
 

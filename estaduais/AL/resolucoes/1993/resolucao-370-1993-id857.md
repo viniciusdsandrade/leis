@@ -19,17 +19,17 @@ baixado_em: 2026-10-15
 
 RESOLUÇÃO N.° 370 de
 
-de junho de 1993. REAJUSTA OS VENCIMENTOS DOS SERVIDORES DO QUADRO DE PESSOAL DA ASSEMBLEIA LE- GISLATIVA E DA OUTRAS PROVIDENCIAS.
+de junho de 1993. REAJUSTA OS VENCIMENTOS DOS SERVIDORES DO QUADRO DE PESSOAL DA ASSEMBLEIA LEGISLATIVA E DA OUTRAS PROVIDENCIAS.
 
 O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução: Art. lº - As tabelas de vencimentos dos Servidores do Qua - do de Pessoal da Secretaria da Assembléia Legislativa do Estado de Alagoas, classificados nos Símbolos de 1 a 20, a partir de lº de ' e de lº de junho de 1993, respectivamente, passam a ser as cons maio tantes do Anexo I a esta Resolução.
 
 **Art. 2º** - As tabelas de vencimentos dos Servidores Classificados nos Símbolos ALS, a partir de lº de maio, de lº de junho e ' de lº de julho de 1993, respectivamente, passam a ser as constan - tes do Anexo II a esta Resolução, assegurando-se o que dispõe o art. lº da Resolução nº 366, de 26 de novembro de 1992.
 
-**Art. 3º** - O disposto nesta Resolução, aplica-se aos referi- dos Servidores, quando na inatividade, na forma do art. 40, §§ 4º e 5º da Constituição Federal.
+**Art. 3º** - O disposto nesta Resolução, aplica-se aos referidos Servidores, quando na inatividade, na forma do art. 40, §§ 4º e 5º da Constituição Federal.
 
 **Art. 4º** - As despesas da execução desta Resolução correrão' à conta de recursos próprios consignados na Lei Orçamentária.
 
-**Art. 5º** - Esta Resolução entrará em vigor na data de sua pu blicação e seus efeitos financeiros, ressalvado o disposto nos ' arts. lº e 2º, a partir de lº de maio de 1993, revogadas as dispo- sições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA
+**Art. 5º** - Esta Resolução entrará em vigor na data de sua pu blicação e seus efeitos financeiros, ressalvado o disposto nos ' arts. lº e 2º, a partir de lº de maio de 1993, revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA
 
 em Maceió, 25 de junho de 1993. GOAS, BENEDITO DE LIRA Presidente PUBLICADO NA SECRETARIA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALAGOAS, em Maceió, 25 de junho de 1993. Dr. ENIO BARBOSA LIMA diretor-geral
 

@@ -89,7 +89,7 @@ XIII – desempenhar outras atividades pertinentes aos objetivos e atribuições
 
 **Art. 4º** A Secretaria Coordenadora de Articulação Governamental é composta por Secretarias Executivas e órgãos, a saber:
 
-I – a coordenação compete à Secretaria Coordenadora de Articulação Governa- mental e será integrada por:
+I – a coordenação compete à Secretaria Coordenadora de Articulação Governamental e será integrada por:
 
 a) Superintendência do Cerimonial;
 
@@ -253,7 +253,7 @@ IX – desenvolver outras atividades pertinentes aos objetivos e atribuições d
 
 **Art. 19.** Compete ao Núcleo Setorial de Apoio à Juventude:
 
-I – estimular e capacitar os movimentos estudantis, divulgando idéias e preparando- os para enfrentar os temas sociais;
+I – estimular e capacitar os movimentos estudantis, divulgando idéias e preparando-os para enfrentar os temas sociais;
 
 II – promover debates sobre as questões relevantes da atualidade;
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136675
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136675/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136675"
-sha256_texto: "a2a4ae9af4facb28e9f7d4802db9e3696b4f2a4c11ebd70cdb647c861c1e4cf5"
+sha256_texto: "2872b9d2ab571ae43a2b40d0073fb79e403d8c0428bc8e565297911e91bbf92e"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 27, de 14 de março de 2024
@@ -144,7 +144,7 @@ III - o débito consolidado em qualquer modalidade de parcelamento concedido pel
 
 [...]
 
-14. Diante do exposto, em resposta ao questionamento apresentado pela consulente, pode- se afirmar que a previsão contida no art. 100, § 11, inciso I, da Constituição Federal de 1988, introduzido pela Emenda Constitucional nº 113, de 2021, não possibilita a compensação de créditos decorrentes de decisão judicial transitada em julgado com débitos relativos a tributos administrados pela RFB consolidados em qualquer modalidade de parcelamento, pelo fato de referido dispositivo não ser auto aplicável, e por existir expressa vedação na Lei Federal nº 9.430, de 1996, art. 74, § 3º, IV.
+14. Diante do exposto, em resposta ao questionamento apresentado pela consulente, pode-se afirmar que a previsão contida no art. 100, § 11, inciso I, da Constituição Federal de 1988, introduzido pela Emenda Constitucional nº 113, de 2021, não possibilita a compensação de créditos decorrentes de decisão judicial transitada em julgado com débitos relativos a tributos administrados pela RFB consolidados em qualquer modalidade de parcelamento, pelo fato de referido dispositivo não ser auto aplicável, e por existir expressa vedação na Lei Federal nº 9.430, de 1996, art. 74, § 3º, IV.
 
 CONCLUSÃO
 

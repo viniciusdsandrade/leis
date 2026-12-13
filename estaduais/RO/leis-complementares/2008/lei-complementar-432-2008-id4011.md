@@ -167,7 +167,7 @@ VI - o abono de permanência;
 
 previdenciária o valor da remuneração inerente ao respectivo cargo efetivo, quando não fizer a opção prevista no parágrafo anterior.
 
-**§ 3º.** Incide contribuição previdenciária sobre o valor do benefício do servidor em gozo de salário- maternidade, auxílio-doença e auxílio-reclusão e, sobre os valores pagos ao segurado pelo seu vínculo funcional com o Estado, em razão de decisão judicial ou administrativa.
+**§ 3º.** Incide contribuição previdenciária sobre o valor do benefício do servidor em gozo de salário-maternidade, auxílio-doença e auxílio-reclusão e, sobre os valores pagos ao segurado pelo seu vínculo funcional com o Estado, em razão de decisão judicial ou administrativa.
 
 **§ 4º.** Na hipótese de licenças ou ausências que importem em redução da base de cálculo das contribuições do servidor, considerar-se-á o valor que lhe seria devido caso não se verificasse as licenças ou ausências, na forma do disposto neste artigo.
 
@@ -499,7 +499,7 @@ V - a anulação do casamento;
 
 VI - a constituição de nova união estável ou novo casamento, nos casos de beneficiário separado judicialmente, divorciado ou ex-companheiro com ou sem a percepção de alimentos para si;
 
-VII - a cessação da percepção dos alimentos nos casos de separado judicialmente, divorciado ou ex- companheiro; e
+VII - a cessação da percepção dos alimentos nos casos de separado judicialmente, divorciado ou ex-companheiro; e
 
 VIII - a renúncia expressa.
 
@@ -517,7 +517,7 @@ VIII - a renúncia expressa.
 
 ###### Subseção X Do Auxílio-Reclusão
 
-**Art. 39.** O auxílio-reclusão do segurado, servidor ativo, será concedido ao conjunto de seus dependentes, a contar da data em que o segurado preso deixa de perceber vencimentos, salários ou proventos ou qualquer outra renda desde que não esteja em gozo de aposentadoria, gozo de auxílio- doença e mantido enquanto durar a prisão.
+**Art. 39.** O auxílio-reclusão do segurado, servidor ativo, será concedido ao conjunto de seus dependentes, a contar da data em que o segurado preso deixa de perceber vencimentos, salários ou proventos ou qualquer outra renda desde que não esteja em gozo de aposentadoria, gozo de auxílio-doença e mantido enquanto durar a prisão.
 
 **§ 1º.** O auxílio-reclusão na qualidade de benefício previdenciário limitar-se-á às normas estabelecidas pela União.
 

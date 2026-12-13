@@ -429,7 +429,7 @@ SECA.' 0 I DAS DISPOSICOES GERAIS
 
 **Art. 28.** A educacao basica tem por finalidade desenvolver o educando, assegurar-lhe a formacao comum indispensa.vel para o exercicio da cidadania e fornecer-lhe os meios para progredir no trabalho e em estudos posteriores.
 
-**Art. 29.** A educacao basica podera organizar-se em series anuais, periodos semestrais, ciclos, alternancia regular de periodos de estudos, grupos nao seriados, com base na idade, na compet'encia e em outros criterios ou por forma diversa de organizacao, sempre que o interesse do processo ensino- aprendizagem assim o recomendar.
+**Art. 29.** A educacao basica podera organizar-se em series anuais, periodos semestrais, ciclos, alternancia regular de periodos de estudos, grupos nao seriados, com base na idade, na compet'encia e em outros criterios ou por forma diversa de organizacao, sempre que o interesse do processo ensino-aprendizagem assim o recomendar.
 
 Paragrafo Unico A escola podera reclassificar os alunos, inclusive, os transferidos, tendo por base as normas curriculares nacionais, obedecidas as normas emanadas do Conselho Estadual de Educacao.
 

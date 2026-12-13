@@ -335,7 +335,7 @@ b) Gabinete do Ouvidor-Geral, integrado por:
 
 ###### Subseção III Da Diretoria Adjunta
 
-**Art. 32.** Compete à Diretoria Adjunta da Ouvidoria Geral, auxiliar direta e indiretamente o Ouvidor-Geral, no desempenho de suas atribuições, cumprindo-lhe substituí- lo em suas faltas e impedimentos, e desempenhar outras atribuições mediante expressa delegação do Ouvidor-Geral.
+**Art. 32.** Compete à Diretoria Adjunta da Ouvidoria Geral, auxiliar direta e indiretamente o Ouvidor-Geral, no desempenho de suas atribuições, cumprindo-lhe substituí-lo em suas faltas e impedimentos, e desempenhar outras atribuições mediante expressa delegação do Ouvidor-Geral.
 
 ###### Subseção IV Da Assessoria Técnica
 

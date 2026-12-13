@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18371"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1979/18371/18371_texto_integral.pdf"
 sha256_fonte: "f6b2f9a67d6448fade2e7d4c1984e74d423b6d9de346cfd3f6b4d54b95b6691f"
-sha256_texto: "39c8d1877045952ed998de4f554eb8e4dda9b6a850204218f3fe0435283e321d"
+sha256_texto: "003e5066de8afb9b368c67c2b1000fed2ee1dabd9ddb4dc768d424b66ecf467b"
 baixado_em: "2026-10-30"
 ---
 
@@ -99,7 +99,7 @@ e) – Para Supervisor de Ensino – ser portador de habilitação especifica ob
 
 **Artigo 7º** - Ficam instituídas as seguintes jornadas de trabalho:
 
-I – Para os ocupantes de cargos de Professor, 24 (vinte e quatro) horas semanais de trabalho, correspondendo a 20,00 (vinte) horas-aula e 4,00 (quatro) horas- atividade;
+I – Para os ocupantes de cargos de Professor, 24 (vinte e quatro) horas semanais de trabalho, correspondendo a 20,00 (vinte) horas-aula e 4,00 (quatro) horas-atividade;
 
 II – Para os titulares de cargos de especialistas de educação – 30,00 (trinta) horas semanais de trabalho.
 
@@ -139,7 +139,7 @@ IV – Preservar as finalidades da educação nacional inspirada nos princípios
 
 V – Esforçar-se em prol da formação integral do aluno, conscientizando-o de suas responsabilidades perante a família e à Pátria;
 
-VI – Participar de atividade cívico-educativas, sociais, culturais, escolares e extra- escolares, em benefício dos alunos e da coletividade a que serve a escola;
+VI – Participar de atividade cívico-educativas, sociais, culturais, escolares e extra-escolares, em benefício dos alunos e da coletividade a que serve a escola;
 
 VII – Diligenciar para o seu constante aperfeiçoamento ético-cívico e profissional.
 

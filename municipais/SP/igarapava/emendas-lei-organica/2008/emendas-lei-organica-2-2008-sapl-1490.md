@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.igarapava.sp.leg.br/norma/1490"
 fonte_texto: "https://sapl.igarapava.sp.leg.br/media/sapl/public/normajuridica/2008/1490/emenda_a_lei_organica_002.2008.pdf"
 sha256_fonte: "c6f37914dbdb2da2dda41f55a781396ec400264b568a5f0f73e01ee20c5487c9"
-sha256_texto: "e83340375c5b443ee4f23fff01b4eaed99a415d0a945e369db9469be4b5ae97a"
+sha256_texto: "400fc5eb8b90ff1593695a901abdc18a4b47cbb261e2a1cb0313084f3675cce4"
 baixado_em: "2026-10-15"
 ---
 
@@ -182,7 +182,7 @@ I - eleger sua Mesa ou destituí-la, na forma regimental e desta Lei Orgânica;
 
 II - elaborar o Regimento Interno; dispor sobre seus serviços administrativos, sua organização e funcionamento, criação, transformação ou extinção de cargos, empregos e funções de seus serviços e fixação das respectivas remunerações, observados os parâmetros estabelecidos na lei de diretrizes orçamentárias;
 
-IV - dar posse ao Prefeito, ao Vice-prefeito, conhecer de sua renúncia e afastá- los definitivamente do exercício do cargo, nos casos previstos em lei;
+IV - dar posse ao Prefeito, ao Vice-prefeito, conhecer de sua renúncia e afastá-los definitivamente do exercício do cargo, nos casos previstos em lei;
 
 V - representar contra o Prefeito; VI julgar o Prefeito, o Vice-prefeito e os Vereadores, nos casos previstos em lei;
 
@@ -562,7 +562,7 @@ c) ser proprietários, controladores ou diretores de empresa que goze de favor d
 
 d) patrocinar causa em que seja interessada qualquer das entidades a que se refere a alínea "a" do Inciso I".
 
-**Art. 45.** Fica incluído o artigo 33A, parágrafo único e Incisos I a III. "Art. 33 A. A Câmara de Vereadores cassará o mandato do Vereador, quando, em processo regular em que lhe fora dado amplo direito de defesa, concluir pela pratica de infração político- administrativa.
+**Art. 45.** Fica incluído o artigo 33A, parágrafo único e Incisos I a III. "Art. 33 A. A Câmara de Vereadores cassará o mandato do Vereador, quando, em processo regular em que lhe fora dado amplo direito de defesa, concluir pela pratica de infração político-administrativa.
 
 **Parágrafo único.** São infrações político-administrativas do Vereador:
 
@@ -1416,7 +1416,7 @@ Seção II - Da Política de Desenvolvimento Rural, art. 143.: ẠArt. 140 - A p
 
 DOER LEGISLATI
 
-Parágrafo 2°. A propriedade urbana cumpre sua função social quando atenda às exigências fundamentais de ordenação da cidade, expressas no Plano Diretor. Parágrafo 3°. As desapropriações de imóveis urbanos pelo Município serão feitas com prévia e justa indenização em espécie. Parágrafo 4°. Mediante lei específica para área incluída no Plano Diretor, exigir- se-á do proprietário do solo urbano não edificado, subutilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente, de:
+Parágrafo 2°. A propriedade urbana cumpre sua função social quando atenda às exigências fundamentais de ordenação da cidade, expressas no Plano Diretor. Parágrafo 3°. As desapropriações de imóveis urbanos pelo Município serão feitas com prévia e justa indenização em espécie. Parágrafo 4°. Mediante lei específica para área incluída no Plano Diretor, exigir-se-á do proprietário do solo urbano não edificado, subutilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente, de:
 
 I - parcelamento ou edificação compulsório;
 
@@ -1556,7 +1556,7 @@ IV - promover a formação de estoques de terras no Município para viabilizar p
 
 **Art. 150.** A política municipal de habitação deverá prever a articulação e integração das ações do Poder Público e a participação popular das comunidades organizadas através de suas entidades representativas, bem como os instrumentos institucionais e financeiros para sua execução.
 
-**Parágrafo único** - O plano plurianual do Município, as diretrizes orçamentárias e o orçamento anual darão prioridade ao atendimento das necessidades sociais na distribuição dos recursos públicos, destinando verbas especiais para programas de habitação para a população de baixa renda segundo avaliação sócio- econômica realizada por órgão próprio do Município.
+**Parágrafo único** - O plano plurianual do Município, as diretrizes orçamentárias e o orçamento anual darão prioridade ao atendimento das necessidades sociais na distribuição dos recursos públicos, destinando verbas especiais para programas de habitação para a população de baixa renda segundo avaliação sócio-econômica realizada por órgão próprio do Município.
 
 Praça João Gomes da Silva n° 548 - Fone/Fax (16) 3172-1023 ~ 3172-5624 - SP
 
@@ -1692,7 +1692,7 @@ IV - participar da fiscalização e inspeção de alimentos, compreendido inclus
 
 V - participar da fiscalização e controle da produção, armazenamento, transporte, guarda e utilização de substâncias e produtos psicoativos, tóxicos e teratogênicos, bem como de outros medicamentos, equipamentos imunobiológicos, hemoderivados e insumos;
 
-VI - assegurar à mulher à assistência integral à saúde, pré-natal, no parto e pós- parto, bem como nos termos da lei federal, o direito de evitar e interromper a gravidez, sem prejuízo para a saúde, garantindo o atendimento na rede pública municipal de saúde;
+VI - assegurar à mulher à assistência integral à saúde, pré-natal, no parto e pós-parto, bem como nos termos da lei federal, o direito de evitar e interromper a gravidez, sem prejuízo para a saúde, garantindo o atendimento na rede pública municipal de saúde;
 
 VII - resguardar o direito à auto-regulação da fertilidade com livre decisão do homem, da mulher ou do casal, tanto para exercer a procriação como para evitá-la, provendo meios educacionais, cientificos e assistenciais para assegura- lo, vedada qualquer forma coercitiva ou de indução por parte de instituições públicas ou privadas;
 
@@ -1862,7 +1862,7 @@ ESTADO DE SAO PAULO
 
 **§ 1º.** É vedada a cessão de prédios escolares e suas instalações para funcionamento do ensino privado de qualquer natureza.
 
-**§ 2°.** O Município desenvolverá plano e diligenciará para o recebimento e aplicação dos recursos adicionais, provenientes da contribuição social do salário- educação de que trata o artigo 212, § 5° da Constituição da República, assim como de outros recursos, conforme o artigo 211, § 1ºda Constituição da República.
+**§ 2°.** O Município desenvolverá plano e diligenciará para o recebimento e aplicação dos recursos adicionais, provenientes da contribuição social do salário-educação de que trata o artigo 212, § 5° da Constituição da República, assim como de outros recursos, conforme o artigo 211, § 1ºda Constituição da República.
 
 ESTADO DE SAO PAULO
 
@@ -1938,7 +1938,7 @@ IV - instituição, na forma da lei, além dos museus, teatros, escola de artes 
 
 DOER LEGISLATO
 
-**Art. 195.** O Município apoiará e incentivará as práticas esportivas formais e não- formais e o lazer, como direito de todos e forma de integração social.
+**Art. 195.** O Município apoiará e incentivará as práticas esportivas formais e não-formais e o lazer, como direito de todos e forma de integração social.
 
 **Art. 196.** As ações do Poder Publico Municipal e a destinação de recursos orçamentários para o setor priorizarão:
 

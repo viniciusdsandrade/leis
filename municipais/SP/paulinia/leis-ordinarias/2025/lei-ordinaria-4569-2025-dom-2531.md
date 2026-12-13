@@ -14,7 +14,7 @@ data_publicacao: "2025-05-23"
 fonte: "https://www.paulinia.sp.gov.br/portal/diario-oficial/ver/1611"
 fonte_texto: "https://www.paulinia.sp.gov.br/uploads/2531_23051505.pdf"
 sha256_fonte: "18f5461e2e792966ca1e4f0ffcbb77979c508abcf3120ca78165ccb2fd677aa2"
-sha256_texto: "47f72d7d7e02b6ac78561e98d95190df6c3aa5be689ff8d11cc3132c6323cf69"
+sha256_texto: "8261eae58d02fc079c1b62b82c60ba683a27fe40ebee3df25d610eb75c94ed7f"
 baixado_em: "2026-11-15"
 ---
 
@@ -34,9 +34,9 @@ A Câmara Municipal APROVOU e eu, Prefeito do Município de Paulínia, SANCIO-NO
 
 **§2º** O disposto neste artigo é extensivo, no que couber, aos proventos dos servidores aposentados e aos pensionistas de ex-servidores públicos municipais.
 
-**Art. 2º** As atualizações das tabelas de vencimentos constantes das Leis Comple-mentares nº 59/2016, nº 65/2017, nº 66/2017, nº 73/2020, nº 110/2023, nº 115/2024, nº 119/2025 e nº 122/2025, e das Lei Municipais nº 1.295/1990, nº 3.570/2017, nº 4.182/2022, nº 4.068/2022 e nº 4.075/2022 e alterações, serão efetuadas pelos órgãos competentes.
+**Art. 2º** As atualizações das tabelas de vencimentos constantes das Leis Complementares nº 59/2016, nº 65/2017, nº 66/2017, nº 73/2020, nº 110/2023, nº 115/2024, nº 119/2025 e nº 122/2025, e das Lei Municipais nº 1.295/1990, nº 3.570/2017, nº 4.182/2022, nº 4.068/2022 e nº 4.075/2022 e alterações, serão efetuadas pelos órgãos competentes.
 
-**Art. 3º** As despesas decorrentes desta Lei correrão a conta de Dotação Orçamen-tária das Naturezas de Despesas nº 3.1.90.07; 3.1.90.11; 3.1.90.13; 3.1.90.16; 3.1.90.94 e 3.1.91.13, suplementadas se necessário.
+**Art. 3º** As despesas decorrentes desta Lei correrão a conta de Dotação Orçamentária das Naturezas de Despesas nº 3.1.90.07; 3.1.90.11; 3.1.90.13; 3.1.90.16; 3.1.90.94 e 3.1.91.13, suplementadas se necessário.
 
 **Art. 4º** Esta Lei entra em vigor a partir de 1° de maio de 2025, sendo revogadas às disposições em contrário.
 

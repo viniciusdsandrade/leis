@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLO 243/54, PROCESSO 70
 fonte: "https://sapl.campinas.sp.leg.br/norma/14639"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1959/14639/14639_texto_integral.pdf"
 sha256_fonte: "d21bff142e7d11d451791c36f2e04b51d9d46cf9611dcc3052f584a4c01f1286"
-sha256_texto: "8bf89b581ec25398e2e0653ed5a8f20467c6d47299c98a18e9b199b2ea707390"
+sha256_texto: "dc5af44e5ab3a38d29306a6e9829cc2c3a9a3fe5783de3b7f6a835a5ad16faca"
 baixado_em: "2026-10-30"
 ---
 
@@ -43,7 +43,7 @@ II- Verificado reiterado funcionamento descontínuo do relógio, ou observada su
 
 III- Os relógios serão de tipo uniforme; com quatro mostradores; blindados contra intempéries; constituído do bloco (relógio-coluna) de materiais que possibilitem fino acabamento, tais como mármores, granito, aço inoxidável, alumínio, latão, cristais, opalina e outros; serão iluminados com luz fluorescente de sódio e de mercúrio ou com outro tipo de luz, exceto outro que provoque a formação de sombras graves. O pedestral da coluna não ocupará área maior do que um metro quadrado.
 
-IV- Será facultada ao permissionário a exploração de anúncios fixos, imediatamente abaixo ou acima dos mostradores do relógio, admitindo- se apenas um anúncio por face.
+IV- Será facultada ao permissionário a exploração de anúncios fixos, imediatamente abaixo ou acima dos mostradores do relógio, admitindo-se apenas um anúncio por face.
 
 V- A prefeitura não responderá por danos eventuais causados ao bloco (coluna-relógio) por terceiros, incumbindo, outros sim, ao permissionário, a conservação de todos os blocos em perfeitas condições de funcionamento e limpeza.
 

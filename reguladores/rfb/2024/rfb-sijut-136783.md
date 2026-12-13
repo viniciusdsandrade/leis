@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136783
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136783/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136783"
-sha256_texto: "9bb99f823c57a8379499a038bc78e756eba8f0f286a2e23b4636411ec16b9495"
+sha256_texto: "5352be18703c30217ad9dbd266e6d497cd147097c86f199c194b0d622bf69205"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 40, de 20 de março de 2024
@@ -69,7 +69,7 @@ Lei nº 9.532, de 1997.
 
 **Art. 23.** Na transferência de direito de propriedade por sucessão, nos casos de herança, legado ou por doação em adiantamento da legítima, os bens e direitos poderão ser avaliados a valor de mercado ou pelo valor constante da declaração de bens do de cujus ou do doador.
 
-**§ 1º** Se a transferência for efetuada a valor de mercado, a diferença a maior entre esse e o valor pelo qual constavam da declaração de bens do de cujus ou do doador sujeitar- se-á à incidência de imposto de renda à alíquota de quinze por cento. (...)
+**§ 1º** Se a transferência for efetuada a valor de mercado, a diferença a maior entre esse e o valor pelo qual constavam da declaração de bens do de cujus ou do doador sujeitar-se-á à incidência de imposto de renda à alíquota de quinze por cento. (...)
 
 **§ 3º** O herdeiro, o legatário ou o donatário deverá incluir os bens ou direitos, na sua declaração de bens correspondente à declaração de rendimentos do ano-calendário da homologação da partilha ou do recebimento da doação, pelo valor pelo qual houver sido efetuada a transferência. (...) Instrução Normativa SRF nº 81, de 2001.
 
@@ -79,7 +79,7 @@ Lei nº 9.532, de 1997.
 
 **§ 3°** A opção por qualquer dos critérios de avaliação a que se refere este artigo deve ser informada na Declaração Final de Espólio, sendo vedada a sua retificação. (...)
 
-**§ 6º** Na Declaração de Ajuste Anual relativa ao exercício correspondente ao ano- calendário da decisão judicial transitada em julgado, os herdeiros e os legatários
+**§ 6º** Na Declaração de Ajuste Anual relativa ao exercício correspondente ao ano-calendário da decisão judicial transitada em julgado, os herdeiros e os legatários
 
 deverão incluir os bens e direitos recebidos pelo valor informado na coluna "Valor de Transferência" da declaração de bens e direitos correspondente à Declaração Final de Espólio. (...)
 

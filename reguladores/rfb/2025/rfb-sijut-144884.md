@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144884
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144884/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144884"
-sha256_texto: "43d6eb94b485265c90aa688b75ecb765913fda1be1492d6acf4f0082aacdf34a"
+sha256_texto: "38d31df18cd747e0aac469dad62dc01ae0ee99f2ed313b9e525aac14112e0fb3"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 114, de 30 de junho de 2025
@@ -69,7 +69,7 @@ art. 80; Instrução Normativa RFB nº 1.861, de 27 de dezembro de 2018, art. 2�
 
 https://www.gov.br/receitafederal/pt-br/assuntos/aduana-e-comercio- exterior/manuais/despacho-de-importacao/topicos-1/importacao-por-conta-e- ordem-e-importacao-por-encomenda-1
 
-7. Deve-se acrescentar que esta Coordenação-Geral de Tributação (Cosit) já manifestou, por meio da Solução de Consulta Cosit nº 102, de 30 de junho de 2016 (item 14), o entendimento de que não é necessário que a pessoa jurídica importadora ─ ou seja, a empresa contratada ─, “deva ter como atividade principal as atividades de comércio exterior, como é o caso das trading companies”. Observe-se que, apesar de a Solução de Consulta Cosit nº 102, de 2016, tratar da operação de importação de mercadorias adquiridas no exterior para revenda a encomendante predeterminado, o entendimento exposto no seu item 14, ora reproduzido, aplica- se também à importação de mercadorias realizada por conta e ordem de terceiros. 8. A íntegra da Solução de Consulta Cosit nº 102, de 2016, está disponível no site da RFB na internet, no menu “Receita Federal”, opções “Acesso à informação”, “Legislação”, “Legislação”, “Normas da Receita Federal”, mediante a indicação do número do ato e do ano de sua edição, nos campos próprios, ou diretamente no endereço eletrônico abaixo indicado: https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/76416
+7. Deve-se acrescentar que esta Coordenação-Geral de Tributação (Cosit) já manifestou, por meio da Solução de Consulta Cosit nº 102, de 30 de junho de 2016 (item 14), o entendimento de que não é necessário que a pessoa jurídica importadora ─ ou seja, a empresa contratada ─, “deva ter como atividade principal as atividades de comércio exterior, como é o caso das trading companies”. Observe-se que, apesar de a Solução de Consulta Cosit nº 102, de 2016, tratar da operação de importação de mercadorias adquiridas no exterior para revenda a encomendante predeterminado, o entendimento exposto no seu item 14, ora reproduzido, aplica-se também à importação de mercadorias realizada por conta e ordem de terceiros. 8. A íntegra da Solução de Consulta Cosit nº 102, de 2016, está disponível no site da RFB na internet, no menu “Receita Federal”, opções “Acesso à informação”, “Legislação”, “Legislação”, “Normas da Receita Federal”, mediante a indicação do número do ato e do ano de sua edição, nos campos próprios, ou diretamente no endereço eletrônico abaixo indicado: https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/76416
 
 9. Por sua vez, a pessoa jurídica contratada para realizar a exportação de mercadorias por conta e ordem de terceiros é responsável por apresentar a Declaração Única de Exportação (DU-
 

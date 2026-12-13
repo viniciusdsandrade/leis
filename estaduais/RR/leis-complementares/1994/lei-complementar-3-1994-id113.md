@@ -19,15 +19,15 @@ LEI COMPLEMENTAR N2003/94 BOA VISTA-RR, 07 de Janeiro de 1994.
 
 DISPOE SOBRE A LEI ORGÂNICA DO NINISTERIO PUBLICO DO ESTADO DE RORAIMA.
 
-O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislati- va aprovou e eu sanciono a seguinte Lei:
+O GOVERNADOR DO ESTADO DE RORAIMA: Faço saber que a Assembléia Legislativa aprovou e eu sanciono a seguinte Lei:
 
 TITULO I DAS DISPOSIÇÕES GERAIS CAPITULO I DA DEFINIÇÃO, DOS PRINCÍPIOS E DAS FUNÇÕES INSTITUCIONAIS
 
-**Art. 12** - O Ministério Público e- instituição permanente, essencial ã função juris- dicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrãtico e dos interesses sociais e individuais indisponíveis. Parúgrafo Unica - São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independância funcional.
+**Art. 12** - O Ministério Público e- instituição permanente, essencial ã função jurisdicional do Estado, incumbindo-lhe a defesa da ordem jurídica, do regime democrãtico e dos interesses sociais e individuais indisponíveis. Parúgrafo Unica - São princípios institucionais do Ministério Público a unidade, a indivisibilidade e a independância funcional.
 
-**Art. 29** - O Ministério Público dispõe de autonomia funcional, administrativa e fi- nanceira, cabendo-lhe, especialmente: I - praticar atos próprios de gestão;
+**Art. 29** - O Ministério Público dispõe de autonomia funcional, administrativa e financeira, cabendo-lhe, especialmente: I - praticar atos próprios de gestão;
 
-II - praticar atos e decidir sobre a situação funcional, administrativa e fi- nanceira do pessoal ativo e inativo, dos quadros próprios da carreira e dos serviços auxiliares;
+II - praticar atos e decidir sobre a situação funcional, administrativa e financeira do pessoal ativo e inativo, dos quadros próprios da carreira e dos serviços auxiliares;
 
 III - organizar secretarias e serviços auxiliares dos órgãos de administração e execução;
 
@@ -39,11 +39,11 @@ VI - exercer a iniciativa de leis de criação, transformação e extinção dos
 
 VII - compor os seus órgãos de administração e de execução;
 
-VIII- exercer outras funções e compet2ncia inerentes A sua autonomia e finali- dades;
+VIII- exercer outras funções e compet2ncia inerentes A sua autonomia e finalidades;
 
-IX - criar e adotar metas, planos, programas, sistemas e prioridades compatí- veis com suas funções, autonomia e finalidades; X - alocar e destinar recursos de diversas fontes;
+IX - criar e adotar metas, planos, programas, sistemas e prioridades compatíveis com suas funções, autonomia e finalidades; X - alocar e destinar recursos de diversas fontes;
 
-XI - elaborar sua proposta orçamentaria, dentro dos limites da lei de diretri- zes orçamentérias, em conjunto com os Poderes Legislativo, Executivo e Judiciãrio;
+XI - elaborar sua proposta orçamentaria, dentro dos limites da lei de diretrizes orçamentérias, em conjunto com os Poderes Legislativo, Executivo e Judiciãrio;
 
 XII - elaborar e aprovar o seu regimento interno;
 
@@ -523,7 +523,7 @@ IX - manifestar-se em qualquer fase dos processos, acolhendo solicitação do ju
 
 **§ 29** - O membro do Ministério Público será responsável pelo uso indevido das informações e documentos que requisitar, inclusive nas hipóteses legais de sigilo. 41111 § 39 - serão cumpridas gratuitamente as requisições feitas pelo Ministério Público às autoridades, órgãos e entidades da Administração Pública direta, indireta ou fundacional, de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios.
 
-**§ 49** - A falta ao trabalho, em virtude de atendimento a notificação ou requisição, não autoriza desconto de vencimentos ou salário, considerando- se de efetivo exercício, para todos os efeitos, mediante comprovação escrita do membro do Ministério Público.
+**§ 49** - A falta ao trabalho, em virtude de atendimento a notificação ou requisição, não autoriza desconto de vencimentos ou salário, considerando-se de efetivo exercício, para todos os efeitos, mediante comprovação escrita do membro do Ministério Público.
 
 **§ 59** - Toda representação ou petição formulada ao Ministério Público será distribuída entre membros da instituição que tenham atribuições para apreciá-la, observados os critérios fixados pelo Colégio de Procuradores.
 
@@ -1075,7 +1075,7 @@ II - será concedida sem prejuízo dos vencimentos, vantagens ou qualquer direit
 
 **Art. 78** - A licença à gestante, por 120 (cento e vinte) dias, observará as seguintes condições: 1 - poderá ter início no primeiro dia no nono mês de gestação, salvo antecipação por prescrição médica; 11 - no caso de nascimento prematuro, a licença terá início a partir do parto; - no caso de natimorto, decorridos 30 (trinta) dias do evento a mãe será submetida a exame médico e, se julgada apta reassumirá as suas funções; e
 
-IV - em caso de aborto atestado por médico oficial, a licença dar- se-á por 30 (trinta) dias, a partir da sua ocorrência.
+IV - em caso de aborto atestado por médico oficial, a licença dar-se-á por 30 (trinta) dias, a partir da sua ocorrência.
 
 **Parágrafo único** - Na adoção ou na obtenção de guarda judicial de criança até 01 (um) ano de idade, o prazo da licença da adotante ou detentora da guarda será de 30 (trinta) dias.
 
@@ -1427,7 +1427,7 @@ DA REINTEGRAÇÃO
 
 **Art. 132** - A reintegração efetiva, que decorrerá de sentença transitada em julgado, é o retorno do membro do Ministério Público ao cargo, com ressarcimento dos vencimentos e vantagens deixados de perceber em razão do afastamento, inclusive a contagem do tempo de serviço.
 
-g IQ - Achando-se provido o cargo no qual foi reintegrado o membro do Ministério Público, o seu ocupante passará à disponibilidade remunerada, até posterior aproveitamento. g 24 - Extinto o cargo e elo existindo, na mesma entrância ou categoria, vaga a ser ocupada pelo reintegrado, será ele posto em disponibilidade remunerada, ou aproveitado, nos termos desta Lei, facultando- se-lhe a escolha da sede onde aguardará aproveitamento. g 34 - O membro do Ministério Público reintegrado será submetido à inspeção média e, se considerado incapaz, será aposentado compulsoriamente, com as vantagens a que teria direito se efetivada a reintegração.
+g IQ - Achando-se provido o cargo no qual foi reintegrado o membro do Ministério Público, o seu ocupante passará à disponibilidade remunerada, até posterior aproveitamento. g 24 - Extinto o cargo e elo existindo, na mesma entrância ou categoria, vaga a ser ocupada pelo reintegrado, será ele posto em disponibilidade remunerada, ou aproveitado, nos termos desta Lei, facultando-se-lhe a escolha da sede onde aguardará aproveitamento. g 34 - O membro do Ministério Público reintegrado será submetido à inspeção média e, se considerado incapaz, será aposentado compulsoriamente, com as vantagens a que teria direito se efetivada a reintegração.
 
 ###### SUBSEÇÃO V
 

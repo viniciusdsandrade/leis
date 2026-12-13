@@ -14,7 +14,7 @@ data_publicacao: "2022-11-09"
 fonte: "https://www.paulinia.sp.gov.br/portal/diario-oficial/ver/856"
 fonte_texto: "https://www.paulinia.sp.gov.br/uploads/62abbefc6d3e610ef2ad217209d706e12022.pdf"
 sha256_fonte: "586d273844ec674647d45459c783e92ad69ca261db9b1d8f8b31d820a658519e"
-sha256_texto: "f20589d4421269d2f174dd4076be14d41739ae5728b5d1cccb7b38a8cb41554e"
+sha256_texto: "9fae3d253336b5a27efb5e15a2692c96b516af5c070d54388b0ef7b7e86bf21c"
 baixado_em: "2026-11-15"
 ---
 
@@ -36,7 +36,7 @@ I - Orientar e informar a sociedade em geral sobre a importância da doação da
 
 II - Estimular a doação voluntária de medula óssea, visando à ampliação das possibilidades de localização de doadores compatíveis, informando sensibilizando, conscientizando e difundindo a necessidade de existência de doadores de medula óssea, bem como manter atualizados os telefones e endereços de contato do órgão responsável pela captação.
 
-III - Alertar o doador cadastrado sobre a importância de manter seus dados cadastrais atualizados e, efetivamente comparecer para realizar a doação quando chamado a faze- lo.
+III - Alertar o doador cadastrado sobre a importância de manter seus dados cadastrais atualizados e, efetivamente comparecer para realizar a doação quando chamado a faze-lo.
 
 IV - Estimular a criação de pontos fixos e móveis de coleta de sangue para fins de tiragem cadastro de doadores voluntários de medula óssea.
 

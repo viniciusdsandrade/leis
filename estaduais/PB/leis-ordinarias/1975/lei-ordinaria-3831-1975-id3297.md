@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.831 , de 22 de de 19 75 Dezembro Denomina de Hospital De- putado Janduhy Carneiro, o Hospi- tal Regional de Patos.
+LEI N.° 3.831 , de 22 de de 19 75 Dezembro Denomina de Hospital Deputado Janduhy Carneiro, o Hospital Regional de Patos.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

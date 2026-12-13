@@ -23,21 +23,21 @@ O GOVERNADOR DO ESTADO DA PARAIBA: f aço sa ber que o Poder Legislativo decreta
 
 **Art. 10** - Fica criado o Município de Riachão do Bacamarte, desmembrado do Município de Ingá, tendo por sede o povoado de igual nome, elevado à categoria de cidade.
 
-**Parágrafo único** - Os limites do Município de Ria- chão do Bacamarte são os seguintes:
+**Parágrafo único** - Os limites do Município de Riachão do Bacamarte são os seguintes:
 
 I - Ao Norte, com o Município de Serra Redon- da, começando do marco do Imper ador, daí vai por uma linha reta até o marco nO 8 localizado na Serra do catucá;
 
-11 - A Leste, com Município de Ingá, começando no marco nO 8 localizado na Serra do Catucá, daí vai por uma lin ha reta à nascente do Riacho Cutias, segue por este riacho à ju- sante até sua foz no Rio rngá, segue por este rio à jusante até a foz do Rio João Pinto;
+11 - A Leste, com Município de Ingá, começando no marco nO 8 localizado na Serra do Catucá, daí vai por uma lin ha reta à nascente do Riacho Cutias, segue por este riacho à jusante até sua foz no Rio rngá, segue por este rio à jusante até a foz do Rio João Pinto;
 
 111 - Ao Sul, com o Município de Ingá, começando na foz do Riacho João Pinto no Rio rngá, segue por este até sua nascente;
 
-rv - A Oeste, com O Município de Massaranduba , começando na nascente do Riacho João Pinto, daí vai por uma lin- ha reta ao Pico da Pedra da Torre, daí por uma linha reta ao pi-
+rv - A Oeste, com O Município de Massaranduba , começando na nascente do Riacho João Pinto, daí vai por uma linha reta ao Pico da Pedra da Torre, daí por uma linha reta ao pi-
 
-co da Pedra da Torre, daí por urna linha vai até o marco do Impera- dor, ponto de partida.
+co da Pedra da Torre, daí por urna linha vai até o marco do Imperador, ponto de partida.
 
 **Art. 20** - O Município de Riachão do Bacamar tA fica integrado à Comarca de Ingá.
 
-**Art. 30** - A instalação do Município dar-se-á em lo de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereado- res, eleitos em pleito direto e simultâneo com os deamis municípios do País.
+**Art. 30** - A instalação do Município dar-se-á em lo de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os deamis municípios do País.
 
 **Art. 40** - Esta Lei entra em vigor na data de sua publicação.
 

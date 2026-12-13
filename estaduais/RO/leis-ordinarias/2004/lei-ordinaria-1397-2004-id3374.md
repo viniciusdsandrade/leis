@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 ASSEMBLEIA LEGISLATIVA
 
-LEI N° 1397, DE 16 DE SETEMBRO DE 2004. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Proje- to de Lei que "Autoriza o Poder Executivo a firmar convênios para implementação do Programa de Su- plementação Alimentar nos termos que define e estabeleceồẠạ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+LEI N° 1397, DE 16 DE SETEMBRO DE 2004. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Autoriza o Poder Executivo a firmar convênios para implementação do Programa de Suplementação Alimentar nos termos que define e estabeleceồẠạ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Carlão de Oliveira, Presidente da Assembléia Legislativa, nos termos do § 7° do Art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a firmar convênios para fins de implementação do Pro- grama de Suplementação Alimentar com as seguintes Instituições e Unidades Políticas: 1 - Fundação de Ação Social do Estado de Rondônia - FASER;
+**Art. 1°.** Fica o Poder Executivo autorizado a firmar convênios para fins de implementação do Programa de Suplementação Alimentar com as seguintes Instituições e Unidades Políticas: 1 - Fundação de Ação Social do Estado de Rondônia - FASER;
 
 II - Sindicato das Indústrias de Panificação e Confeitarias do Estado de Rondônia - SINDIPAN e Pastoral da Criança e/ou suas representações nos municípios do Estado de Rondônia ou suas Delegacias no Estado de Rondônia;
 
@@ -27,11 +27,11 @@ III - Associações de Bairros legalmente constituídas e em funcionamento há p
 
 IV - Prefeituras de todos os municípios que integram a unidade política do Estado de Rondônia.
 
-**Art. 2°.** O Programa de Suplementação Alimentar incluirá como benefício. o fornecimento de pão vitaminado e leite, em cuja composição estarão presentes, obrigatoriamente, a macaxeira e a soja, em per- centuais capazes de atender o índice nutricional adequado a preservar a saúde da população beneficiada.
+**Art. 2°.** O Programa de Suplementação Alimentar incluirá como benefício. o fornecimento de pão vitaminado e leite, em cuja composição estarão presentes, obrigatoriamente, a macaxeira e a soja, em percentuais capazes de atender o índice nutricional adequado a preservar a saúde da população beneficiada.
 
-**Art. 3°.** O benefício estender-se-á a todas as famílias residentes no Estado de Rondônia, cuja renda familiar seja inferior a meio salário mínimo nacional vigente, e que possuam em sua unidade familiar, crianças de até seis anos de idade, desde que estejam previamente cadastradas através da Pastoral da Cri- ança ou de suas representações nos municípios do Estado de Rondônia.
+**Art. 3°.** O benefício estender-se-á a todas as famílias residentes no Estado de Rondônia, cuja renda familiar seja inferior a meio salário mínimo nacional vigente, e que possuam em sua unidade familiar, crianças de até seis anos de idade, desde que estejam previamente cadastradas através da Pastoral da Criança ou de suas representações nos municípios do Estado de Rondônia.
 
-**Art. 4°.** O benefício a ser implementado através do Programa de Suplementação Alimentar limitar- se-á aos seguintes quantitativos: 1 - cinco pães e um litro de leite para cada família com uma criança de até seis anos de idade;
+**Art. 4°.** O benefício a ser implementado através do Programa de Suplementação Alimentar limitar-se-á aos seguintes quantitativos: 1 - cinco pães e um litro de leite para cada família com uma criança de até seis anos de idade;
 
 II - seis pães e um litro de leite para cada família com duas crianças de até seis anos de idade;
 

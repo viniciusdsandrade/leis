@@ -39,12 +39,12 @@ Iil - A Oeste: com o Municlpio de Ouro Velho; com ini cio na nascente do Riacho 
 
 **Art. 20** - O Munic1pio de Amparo fica integrado a Co marca de Sumé.
 
-**Art. 30** - A lnstalaç~o do Muni cí pio dar-se-á e m 10 de Janeiro, com a posse do Prefeito,Vice-Prefeito e Verea- dores, eleitos em pleito direto e simultâneo com os demais munl- c1pios do Pais.
+**Art. 30** - A lnstalaç~o do Muni cí pio dar-se-á e m 10 de Janeiro, com a posse do Prefeito,Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais munl- c1pios do Pais.
 
 **Art. 4º** - Esta Lei entra em vigor na data de sua publicação.
 
-**Art. 5º** Revogam-se as Disposiçges em contrá- rio.
+**Art. 5º** Revogam-se as Disposiçges em contrário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, em 29 de abril de 1994; 1060 da proclamaçiio da Repúbli- ca .
+PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, em 29 de abril de 1994; 1060 da proclamaçiio da República .
 
 e,.:.e- CíCERO GOVERNADOR

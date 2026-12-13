@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR CARLO
 fonte: "https://sapl.campinas.sp.leg.br/norma/6034"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1996/6034/6034_texto_integral.pdf"
 sha256_fonte: "6937321f6a3262a165da89bafb3b08106513088dbe57d651bffa327c7fe2b139"
-sha256_texto: "f167e165c32d7c6bd787e33240ac2f7bca1c6208de69eef0b6b5411aa834d7e7"
+sha256_texto: "43ef8604b05b52c4a4f78d1c17023a61cbd80ede3a1c1c16163aa54f39537101"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **§ 1º** - A distribuição prevista no “caput” não poderá prejudicar o passeio destinado aos pedestres e a fluência normal do trânsito na via pública.
 
-**§ 2º** - Excetuam-se das exigências estabelecidas nesta lei, os folhetos informativos destinados, exclusivamente, à campanhas educacionais, de utilidade pública, de interesses do Poder Público Municipal e político- partidárias autorizada em legislação especial.”
+**§ 2º** - Excetuam-se das exigências estabelecidas nesta lei, os folhetos informativos destinados, exclusivamente, à campanhas educacionais, de utilidade pública, de interesses do Poder Público Municipal e político-partidárias autorizada em legislação especial.”
 
 **Artigo 2º** - O parágrafo único do artigo 4º , da lei nº 8.745/96, passa a ter a seguinte redação: “Artigo 4º -..........................................................................................................
 

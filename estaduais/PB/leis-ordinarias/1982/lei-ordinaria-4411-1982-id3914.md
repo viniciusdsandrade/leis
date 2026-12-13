@@ -21,7 +21,7 @@ LEI N.° 4.411 Altera dispositivos da
 
 Lei nº 4.326, de 11 de dezembro de 1981 e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l2 - Os cargos de Assessor Legislativo, constan tes do ANEXO I, da Lei nº 4.326,de 11/12/81, passam a integrar o ANEXO VI, Serviços Técnicos Legislativo, PI-STI-701-A, do Quaaro Permanente da se- cretaria da Assembléia, com os vencimentos fixados no Símbolo Fl-STi-701-A.
+O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. l2 - Os cargos de Assessor Legislativo, constan tes do ANEXO I, da Lei nº 4.326,de 11/12/81, passam a integrar o ANEXO VI, Serviços Técnicos Legislativo, PI-STI-701-A, do Quaaro Permanente da secretaria da Assembléia, com os vencimentos fixados no Símbolo Fl-STi-701-A.
 
 **Art. 22** - Os titulares dos cargos, serão automatica - mente aproveitados, mediante apostila nos respectivos titulos desde que contem com mais de 05 (cinco) anos de serviço público, no exercício da função.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.pinhalao.pr.leg.br/norma/2"
 fonte_texto: "https://sapl.pinhalao.pr.leg.br/media/sapl/public/normajuridica/2024/2/lei_organica_do_municipio_de_pinhalao.pdf"
 sha256_fonte: "b5fab055e4111ab30481eb4a223b50085e3ec70c480bc2ded52fe155b92a1d54"
-sha256_texto: "9d766d8641e137519033cb4c6101f8d2d0c61ada522bbd77caecf77e76846e89"
+sha256_texto: "3f37b4fd742a9f42873f7826e59f351224ddfc20947545405b161468a964b5c1"
 baixado_em: "2026-10-15"
 ---
 
@@ -265,7 +265,7 @@ c) patrimônio, renda ou serviços dos partidos políticos, inclusive suas funda
 
 d) livros, jornais, periódicos e o papel destinado à sua impressão.
 
-X- contratar com pessoa jurídica em débito com o sistema da seguridade social prestar- lhe benefícios ou incentivos fiscais.
+X- contratar com pessoa jurídica em débito com o sistema da seguridade social prestar-lhe benefícios ou incentivos fiscais.
 
 ### TÍTULO II DA ORGANIZAÇÃO DOS PODERES
 
@@ -281,7 +281,7 @@ Parágrafo Único – Cada legislatura terá a duração de quatro anos.
 
 **§ 1º** - O número de Vereadores somente poderá ser alterado de uma legislatura para asubseqüente.
 
-**§ 2º** - A alteração do número de vereadores, atendido o disposto neste artigo, far- se-á mediante Lei Complementar, editada até o final do ano anterior ao pleito municipal,
+**§ 2º** - A alteração do número de vereadores, atendido o disposto neste artigo, far-se-á mediante Lei Complementar, editada até o final do ano anterior ao pleito municipal,
 
 com base em dados populacionais fornecidos pelo órgão competente.
 
@@ -661,7 +661,7 @@ X- representar ao Poder competente sobre irregularidade ou abusos apurados.
 
 **§ 1º** - Não prestados os esclarecimentos, ou considerados estes insuficientes, a Comissão encaminharáa matéria ao Tribunal de Contas do Estado, para que entendemdo cabivel adote o procedimento adequado.
 
-**Art. 44** – As contas do Município ficarão, durante sessenta dias uteis, anualmente, à disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar- lhes a legitimidade, nos termos da lei.
+**Art. 44** – As contas do Município ficarão, durante sessenta dias uteis, anualmente, à disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar-lhes a legitimidade, nos termos da lei.
 
 Parágrafo Único – As contas estarão à disposição dos contribuintes, no mesmo período, em locais de fácil acesso público, na Câmara Municipal.
 
@@ -825,7 +825,7 @@ III – praticar atos pertinentes às atribuições que lhe forem outorgadas ou 
 
 ##### Seção VI Dos Atos Administrativos
 
-**Art. 59** – A Formalização dos atos administrativos da competência do Prefeito far- se-á:
+**Art. 59** – A Formalização dos atos administrativos da competência do Prefeito far-se-á:
 
 I - mediante decreto, numerado, em ordem cronológica, quando se tratar de:
 
@@ -1085,7 +1085,7 @@ IX – a instituição de fundos de qualquer natureza, sem prévia autorização
 
 imprevisíveis e urgentes, como as decorrentes de calamidade pública, mediante ato do executivo, referendado posteriormente pelo Legislativo Municipal.
 
-**Art. 71** – Os recursos correspondentes ás dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados ao Poder Legislativo Municipal, ser- lhe-ão entregues até vinte de cada mês, na forma da lei complementar a que se refere o § 9º do artigo 165 da Constituição Federal.
+**Art. 71** – Os recursos correspondentes ás dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados ao Poder Legislativo Municipal, ser-lhe-ão entregues até vinte de cada mês, na forma da lei complementar a que se refere o § 9º do artigo 165 da Constituição Federal.
 
 **Art. 72** - Os projetos de Lei relativos ao plano plurianual, as diretrizes orçamentárias e ao orçamento anual das diversas unidades gestoras da administração municipal obedecerão aos seguintes prazos para encaminhamento e votação na Câmara Municipal:
 
@@ -1627,7 +1627,7 @@ IX – definir e fiscalizar espaços territoriais e os seus componentes a serem 
 
 X – garantir área verde mínima, na forma definida em lei, para cada habitante.
 
-**Art. 118** – O sistema municipal de defesa do meio ambiente, na forma da lei, encarregar- se-á da elaboração e execução da política local de preservação ambiental.
+**Art. 118** – O sistema municipal de defesa do meio ambiente, na forma da lei, encarregar-se-á da elaboração e execução da política local de preservação ambiental.
 
 Parágrafo Único – integram o sistema que se refere este artigo:
 
@@ -2057,7 +2057,7 @@ CAPITULO IV
 
 **Art. 151** – O planejamento municipal tem por objetivos:
 
-I - estabelecer um processo de planejamento democrático, participativo, multi- disciplinar e permanente;
+I - estabelecer um processo de planejamento democrático, participativo, multidisciplinar e permanente;
 
 II – fixar as prioridades a serem realizadas pelo Municipio, observado o interesse público e o disposto no parágrafo único do artigo 10 desta Lei Orgânica;
 

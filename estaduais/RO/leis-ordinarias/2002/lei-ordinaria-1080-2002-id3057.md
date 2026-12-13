@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA JUNHO
 
-LEI N° 1080, DE 25 DE DE 2002. Declara de Utilidade Pública a Associação dos Apo- sentados, Pensionistas, Idosos e Portadores de Defi- ciência de Cacoal - AAPC.
+LEI N° 1080, DE 25 DE DE 2002. Declara de Utilidade Pública a Associação dos Aposentados, Pensionistas, Idosos e Portadores de Deficiência de Cacoal - AAPC.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

@@ -477,7 +477,7 @@ III - a bibliografia eventualmente especificada no edital normativo.
 
 **Art. 60.** O órgão ou entidade responsável pelo certame deve disponibilizar no site oficial do concurso a convocação publicada no Diário Oficial do Estado do candidato aprovado para investidura no cargo público.
 
-**§1.º** O referido órgão deve enviar o indicativo de convocação para investidura para o e- mail do candidato convocado.
+**§1.º** O referido órgão deve enviar o indicativo de convocação para investidura para o email do candidato convocado.
 
 **§2.º** A publicação do site deve ser mantida até o final do prazo de validade do concurso.
 

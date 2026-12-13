@@ -739,7 +739,7 @@ IV - adquirir bens, inclusive por meio de desapropriação por necessidade ou po
 
 <del>V - organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços públicos de interesse local, incluído o de transporte coletivo, que tem caráter essencial e que poderá ser explorado, se diretamente, por empresa pública ou sociedade de economia mista, submetidas ao regime jurídico das empresas privadas;</del>
 
-V - organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços públicos de interesse local, incluído o de transporte coletivo que tem caráter essencial, o de táxi convencional e o transporte alternativo de moto- táxi, que poderão ser explorados diretamente, por empresas públicas, sociedade de economia mista ou entidade de classe, submetidas ao regime jurídico das empresas privadas; (redação dada pela Emenda Constitucional nº 14, de 20.12.1999)
+V - organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços públicos de interesse local, incluído o de transporte coletivo que tem caráter essencial, o de táxi convencional e o transporte alternativo de mototáxi, que poderão ser explorados diretamente, por empresas públicas, sociedade de economia mista ou entidade de classe, submetidas ao regime jurídico das empresas privadas; (redação dada pela Emenda Constitucional nº 14, de 20.12.1999)
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 16
 
@@ -933,7 +933,7 @@ III - enviá-lo a menor em relação à proporção fixada na Lei Orçamentária
 
 ##### SEÇÃO V Da Criação, Incorporação, Fusão e Desmembramento dos Municípios
 
-<del>**Art. 35.** Além de outras exigências previstas em lei complementar estadual, a criação, a incorporação, a fusão e o desmembramento de Municípios far- se-ão por lei estadual, obedecendo aos seguintes requisitos:</del>
+<del>**Art. 35.** Além de outras exigências previstas em lei complementar estadual, a criação, a incorporação, a fusão e o desmembramento de Municípios far-se-ão por lei estadual, obedecendo aos seguintes requisitos:</del>
 
 **Art. 35.** A criação, a incorporação, a fusão e o desmembramento de municípios far-se-á por lei estadual, dentro do período determinado por lei complementar federal, obedecendo aos seguintes requisitos: (redação dada pela Emenda Constitucional nº 14, de 20.12.1999)
 
@@ -1101,7 +1101,7 @@ b) a de um cargo de professor com outro técnico ou científico;
 
 c) a de dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas. (redação dada pela Emenda Constitucional nº 35, de 21.03.2006)
 
-<del>XVI - a proibição de acumular, a que se refere o inciso anterior, estende- se a empregos e funções e abrange autarquias, empresas públicas, sociedades de economia mista e fundações instituídas ou mantidas pelo Poder Público;</del>
+<del>XVI - a proibição de acumular, a que se refere o inciso anterior, estende-se a empregos e funções e abrange autarquias, empresas públicas, sociedades de economia mista e fundações instituídas ou mantidas pelo Poder Público;</del>
 
 XVI - a proibição de acumular estende-se a empregos e funções e abrange autarquias, fundações, empresas públicas, sociedades de economia mista, suas subsidiárias, e sociedades controladas, direta ou indiretamente, pelo Poder Público; (redação dada pela Emenda Constitucional nº 14, de 20.12.1999)
 
@@ -1119,7 +1119,7 @@ XXI - os órgãos da administração direta ou indireta ficam obrigados a consti
 
 XXII - ao servidor público que tiver sua capacidade de trabalho reduzida, em decorrência de acidente de trabalho ou doença do trabalho, será garantida a transferência para locais ou atividades compatíveis com sua situação;
 
-XXIII - é vedada a estipulação de limite de idade para ingresso, por concurso público, na administração direta, empresa pública, sociedade de economia mista, autarquia e fundações instituídas ou mantidas pelo Poder Público, respeitando- se apenas o limite constitucional para aposentadoria compulsória;
+XXIII - é vedada a estipulação de limite de idade para ingresso, por concurso público, na administração direta, empresa pública, sociedade de economia mista, autarquia e fundações instituídas ou mantidas pelo Poder Público, respeitando-se apenas o limite constitucional para aposentadoria compulsória;
 
 XXIV - os recursos provenientes dos descontos compulsórios dos servidores públicos, bem como a contrapartida do Estado, destinados à formação de CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 26
 
@@ -2311,7 +2311,7 @@ IX - vetar, total ou parcialmente, projetos de lei aprovados pela Assembleia Leg
 
 X - decretar e fazer executar intervenção em Municípios, na forma da Constituição Federal e desta Constituição;
 
-XI - prestar a Assembleia Legislativa, no prazo de sessenta dias da abertura da sessão legislativa, as contas relativas ao exercício anterior, e apresentar- lhe o relatório de atividades;
+XI - prestar a Assembleia Legislativa, no prazo de sessenta dias da abertura da sessão legislativa, as contas relativas ao exercício anterior, e apresentar-lhe o relatório de atividades;
 
 XII - remeter mensagem e plano de governo à Assembleia Legislativa, por ocasião da abertura da sessão legislativa, expondo a situação do Estado e solicitando providências que julgar necessárias;
 
@@ -2799,7 +2799,7 @@ XIX - outras atribuições que lhe sejam conferidas pela legislação vigente ou
 
 <del>**§ 1º** A designação prevista neste artigo só poderá ser revogada a pedido do juiz ou por deliberação da maioria absoluta dos membros do Tribunal.</del> CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 71
 
-<del>**§ 2º** Sempre que necessário à eficiente prestação jurisdicional, o juiz far- se-á presente ao local do litígio.</del>
+<del>**§ 2º** Sempre que necessário à eficiente prestação jurisdicional, o juiz far-se-á presente ao local do litígio.</del>
 
 <del>**§ 3º** A Lei de Organização e Divisão Judiciárias definirá a competência do juiz referido neste artigo, ressalvada a competência privativa da Justiça Federal.</del>
 
@@ -3785,7 +3785,7 @@ VI - atendimento prioritário às famílias carentes:
 
 VII - criação de programas habitacionais pelo sistema de mutirão e autoconstrução;
 
-VIII - garantia dos serviços de saúde, ensino fundamental, creches e pré- escolar, água tratada, energia elétrica e transporte coletivo regular.
+VIII - garantia dos serviços de saúde, ensino fundamental, creches e pré-escolar, água tratada, energia elétrica e transporte coletivo regular.
 
 <del>**§ 1º** O Estado promoverá e financiará a construção de habitações populares, especialmente para a população de média e baixa renda, da área urbana, assegurando o pagamento pela equivalência salarial ou pela renda mensal dos trabalhadores autônomos.</del>
 
@@ -3975,7 +3975,7 @@ III - promover a criação de pólos agroindustriais e agrominerais, através de
 
 IV - estimular a comercialização entre produtores e consumidores;
 
-V - compatibilizar a política agrícola e extrativista com a situação sócio- econômica e cultural do meio rural amapaense;
+V - compatibilizar a política agrícola e extrativista com a situação sócio-econômica e cultural do meio rural amapaense;
 
 VI - facilitar a aquisição de insumo agrícola, priorizando os micro e pequenos produtores rurais;
 
@@ -5019,7 +5019,7 @@ CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 128
 
 **§ 2º** O relatório de qualidade ambiental refletirá quaisquer alterações naturais ou construídas ocorridas no período anterior, devendo ser apresentado até o fim do primeiro quadrimestre do ano subsequente. (incluído pela Emenda Constitucional nº 38, de 05.06.2007)
 
-**Art. 311.** O Poder Público estadual realizará o zoneamento ecológico- econômico do Estado, de modo a compatibilizar o desenvolvimento com a preservação e a conservação do meio ambiente, bem como promoverá o levantamento e o monitoramento periódico da área geográfica estadual, de acordo com a tendência e desenvolvimento científico e tecnológico, de modo que o zoneamento ecológico-econômico esteja sempre atualizado, garantindo a conservação das amostras representativas dos ecossistemas.
+**Art. 311.** O Poder Público estadual realizará o zoneamento ecológico-econômico do Estado, de modo a compatibilizar o desenvolvimento com a preservação e a conservação do meio ambiente, bem como promoverá o levantamento e o monitoramento periódico da área geográfica estadual, de acordo com a tendência e desenvolvimento científico e tecnológico, de modo que o zoneamento ecológico-econômico esteja sempre atualizado, garantindo a conservação das amostras representativas dos ecossistemas.
 
 **Art. 312.** A execução de obras, atividades industriais, processos produtivos e empreendimentos e a exploração de recursos naturais de qualquer espécie, quer pelo setor público, quer pelo setor privado, será admitida, se houver resguardo do meio ambiente ecologicamente equilibrado, ficando proibida a exploração desordenada e predatória das espécies frutíferas nativas do Estado.
 
@@ -5549,7 +5549,7 @@ III - o Ministério Público designará dois representantes, a convite da Assemb
 
 IV - Todos os bens móveis e imóveis que vierem a ser deixados pelos complexos operacionais das empresas desativadas serão destinados para os municípios que os sediarem. (redação dada pela Emenda Constitucional nº 13, de 29.09.1999)
 
-<del>**Parágrafo único.** A infraestrutura sócioeconômica localizada no município de Serra do navio, implantada pela ICOMI – Indústria e Comércio de Minérios S/A e a ser revertida ao Poder Público destinar-se-á, também, à instalação e desenvolvimento de atividades de entidades públicas de pesquisas científico- tecnológica e de extensão próprias do ensino superior. (incluído pela Emenda Constitucional nº 10, de 19.12.1997)</del>
+<del>**Parágrafo único.** A infraestrutura sócioeconômica localizada no município de Serra do navio, implantada pela ICOMI – Indústria e Comércio de Minérios S/A e a ser revertida ao Poder Público destinar-se-á, também, à instalação e desenvolvimento de atividades de entidades públicas de pesquisas científico-tecnológica e de extensão próprias do ensino superior. (incluído pela Emenda Constitucional nº 10, de 19.12.1997)</del>
 
 **§ 1º** Os bens que ocuparem espaço territorial de mais de um município serão destinados ao Estado do Amapá. (incluído pela Emenda Constitucional nº 13, de 29.09.1999)
 
@@ -5655,7 +5655,7 @@ A Mesa Diretora da Assembleia Legislativa do Estado do Amapá faz saber que a As
 
 **§ 1º** Investido em cargo eletivo, o ex-governador não perceberá o beneficio enquanto durar o mandato.
 
-**§ 2º** O benefício previsto neste artigo estende-se aos ex- governadores do extinto Território Federal do Amapá, observando-se os mesmos critérios quanto a titularidade e tempo de exercício no cargo”.
+**§ 2º** O benefício previsto neste artigo estende-se aos ex-governadores do extinto Território Federal do Amapá, observando-se os mesmos critérios quanto a titularidade e tempo de exercício no cargo”.
 
 **Art. 2º** Esta Emenda à Constituição entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
@@ -6063,7 +6063,7 @@ II - os requisitos para investidura;
 
 III - a peculiaridade dos cargos.
 
-**§ 2º** O Estado manterá escolas de governo para a formação e o aperfeiçoamento dos servidores públicos, constituindo- se a participação nos cursos um dos requisitos para promoção na carreira, facultada, para isso, a celebração de convênios ou contratos entre os entes federados. ..........................................................
+**§ 2º** O Estado manterá escolas de governo para a formação e o aperfeiçoamento dos servidores públicos, constituindo-se a participação nos cursos um dos requisitos para promoção na carreira, facultada, para isso, a celebração de convênios ou contratos entre os entes federados. ..........................................................
 
 **§ 3º** Aplicam-se aos servidores ocupantes de cargos públicos o disposto no art. 7º, IV, VII, VIII, IX, XII, XIII, XV, XVI, XVII, XVIII, XIX, XX, XXII e XXX, da Constituição Federal, podendo a lei estabelecer requisitos diferenciados de admissão quando a natureza do cargo o exigir.
 
@@ -6777,7 +6777,7 @@ XXIX - ressalvados os casos especificados na legislação, as obras, serviços, 
 
 **§ 6º** Não serão computadas, para efeito dos limites remuneratórios de que trata o inciso XI do caput deste artigo, as parcelas de caráter indenizatório previstas em lei. ............................................................................................” “Art. 47. .............................................................................. .............................................................................................
 
-**§ 2º** O Estado manterá escolas de governo para formação e o aperfeiçoamento dos servidores públicos, constituindo- se a participação nos cursos um dos requisitos para promoção na carreira, facultada, para isso, a celebração de convênios ou contratos com os demais entes federados, ou entre o Estado e os Municípios com instituições de ensino superior que ofereçam cursos afins. ............................................................................................” “Art. 48. O Estado e os Municípios deverão dotar seus planos de cargos e salários objetivando o atendimento à demanda de técnicos de nível médio e superior, de acordo com as necessidades locais, vedado o desvio de função”.
+**§ 2º** O Estado manterá escolas de governo para formação e o aperfeiçoamento dos servidores públicos, constituindo-se a participação nos cursos um dos requisitos para promoção na carreira, facultada, para isso, a celebração de convênios ou contratos com os demais entes federados, ou entre o Estado e os Municípios com instituições de ensino superior que ofereçam cursos afins. ............................................................................................” “Art. 48. O Estado e os Municípios deverão dotar seus planos de cargos e salários objetivando o atendimento à demanda de técnicos de nível médio e superior, de acordo com as necessidades locais, vedado o desvio de função”.
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 198
 
@@ -7039,7 +7039,7 @@ e) exercer atividade político partidária;
 
 f) receber, a qualquer título ou pretexto, auxílios ou contribuições de pessoas físicas, entidades públicas ou privadas, ressalvadas as exceções previstas em lei.
 
-**Parágrafo único.** Aplica-se aos membros do Ministério Público o disposto no art. 95, parágrafo único, V, da Constituição Federal.” “Art. 149. O ingresso na carreira do Ministério Público far- se-á mediante concurso público de provas e títulos,
+**Parágrafo único.** Aplica-se aos membros do Ministério Público o disposto no art. 95, parágrafo único, V, da Constituição Federal.” “Art. 149. O ingresso na carreira do Ministério Público far-se-á mediante concurso público de provas e títulos,
 
 CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 210
 
@@ -7065,7 +7065,7 @@ CONSTITUIÇÃO DO ESTADO DO AMAPÁ CONSOLIDADA Página 211
 
 ............................................................................................. “Art. 156. Lei complementar organizará a Defensoria Pública, observadas as normas gerais a que se refere o § 1º do art. 134 da Constituição Federal, assegurada aos seus integrantes a garantia da inamovibilidade e vedado o exercício da advocacia fora das atribuições institucionais. ............................................................................................” “Art. 158. Os servidores integrantes das carreiras disciplinadas nesta Seção e na anterior serão remunerados na forma do art. 47, § 4º.” ............................................................................................. “Art. 186. ............................................................................. .............................................................................................
 
-**§ 5º** A lei estimulará a descentralização geográfica das atividades de produção e comercialização de bens e de prestação de serviços, visando ao desenvolvimento intra- regional equilibrado, mediante a simplificação de obrigações administrativas, tributárias e creditícias ou, ainda, pela redução ou eliminação destas. …...………..………..………..………..………..………..…….” “Art.188. ……………………..……………………………..... ……………….…………………………………………………
+**§ 5º** A lei estimulará a descentralização geográfica das atividades de produção e comercialização de bens e de prestação de serviços, visando ao desenvolvimento intra-regional equilibrado, mediante a simplificação de obrigações administrativas, tributárias e creditícias ou, ainda, pela redução ou eliminação destas. …...………..………..………..………..………..………..…….” “Art.188. ……………………..……………………………..... ……………….…………………………………………………
 
 XI - ………......…….………………………………………….
 
@@ -7321,7 +7321,7 @@ A Mesa Diretora da Assembleia Legislativa do Estado do Amapá faz saber que a As
 
 **Art. 1º** O art. 310 da Constituição do Estado do Amapá passa a vigorar com a seguinte redação:
 
-“Art. 310. Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à Coletividade o dever de defendê-lo e preservá- lo para as presentes e futuras gerações.
+“Art. 310. Todos têm direito ao meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida, impondo-se ao Poder Público e à Coletividade o dever de defendê-lo e preservá-lo para as presentes e futuras gerações.
 
 **§ 1º** O Poder Executivo, através de seus órgãos executores das políticas ambientais, elaborará, anualmente, o relatório de qualidade ambiental do Estado do Amapá.
 
@@ -7569,7 +7569,7 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAPÁ, nos termos do art
 
 **§ 2º** A Procuradoria-Geral do Estado será chefiada pelo Procurador-Geral do Estado, com prerrogativas de Secretário de Estado, sendo o cargo provido em comissão, pelo Governador, dentre cidadãos maiores de 35 (trinta e cinco) anos, notável saber jurídico e reputação ilibada, preferencialmente dentre membros da carreira, devendo o nomeado apresentar declaração pública de bens no ato da posse e quando for exonerado.
 
-**§ 3º** Ingresso na carreira de Procurador do Estado far-se-á mediante concurso público de provas e títulos, assegurada a participação em todas as etapas da Ordem dos Advogados do Brasil, seccional do Amapá, e de membro do Ministério Público, exigindo-se do bacharel em direito, no mínimo, três anos de atividade jurídica e observando- se, nas nomeações, a ordem de classificação.
+**§ 3º** Ingresso na carreira de Procurador do Estado far-se-á mediante concurso público de provas e títulos, assegurada a participação em todas as etapas da Ordem dos Advogados do Brasil, seccional do Amapá, e de membro do Ministério Público, exigindo-se do bacharel em direito, no mínimo, três anos de atividade jurídica e observando-se, nas nomeações, a ordem de classificação.
 
 **§ 4º** Sem prejuízo do disposto no § 1º deste artigo são privativos de procuradores estáveis os cargos em comissão de Subprocurador Geral e Procurador de Estado Corregedor.
 
@@ -7809,7 +7809,7 @@ II - pessoal ativo da área de saúde quando em atividade alheia à referida ár
 
 III - assistência à saúde que não atenda ao princípio de acesso universal;
 
-IV - merenda escolar e outros programas de alimentação, ainda que executados em unidades do SUS, ressalvando- se o disposto no inciso II do art. 3o;
+IV - merenda escolar e outros programas de alimentação, ainda que executados em unidades do SUS, ressalvando-se o disposto no inciso II do art. 3o;
 
 V - saneamento básico, inclusive quanto às ações financiadas e mantidas com recursos provenientes de taxas, tarifas ou preços públicos instituídos para essa finalidade;
 

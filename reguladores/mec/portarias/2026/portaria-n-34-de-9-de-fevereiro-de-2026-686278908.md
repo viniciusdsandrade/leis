@@ -22,7 +22,7 @@ O DIRETOR-GERAL DO CAMPUS PIÚMA DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E 
 
 HUMANIDADES
 
-| Inscrição | Nome | Nota prova de Títulos | Nota Prova Didática | Nota Final | Classifi- cação |
+| Inscrição | Nome | Nota prova de Títulos | Nota Prova Didática | Nota Final | Classificação |
 | --- | --- | --- | --- | --- | --- |
 | PIHUM422025017 | Marco Aurélio Borges Costa | 94,00 | 87,67 | 89,57 | 1º |
 | PIHUM422025039 | Gilmara Gomes da Silva Sarmento | 88,00 | 76,00 | 79,60 | 2º |
@@ -33,7 +33,7 @@ HUMANIDADES
 
 TURISMO
 
-| Inscrição | Nome | Nota prova de Títulos | Nota Prova Didática | Nota Final | Classifi- cação |
+| Inscrição | Nome | Nota prova de Títulos | Nota Prova Didática | Nota Final | Classificação |
 | --- | --- | --- | --- | --- | --- |
 | PITUR422025031 | Cristiane Ferraz e Silva Suarez | 82,00 | 86,67 | 85,27 | 1º |
 | PITUR422025027 | Ewerton Henrique de Moraes | 58,00 | 94,00 | 83,20 | 2º |

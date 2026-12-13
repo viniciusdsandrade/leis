@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 14 de de 1982
 
-LEI N.° 4.381 maio Dispõe sobre regine de tra balho de cargos do Grupo Ocupaci- onal do Hagistério.
+LEI N.° 4.381 maio Dispõe sobre regine de tra balho de cargos do Grupo Ocupacional do Hagistério.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

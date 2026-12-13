@@ -17,7 +17,7 @@ ESTADO DE RORAIMA "Amazônia: Patrimônio dos Brasileiros"
 
 LEI N° 1283 DE 04 DE SETEMBRO DE 2018
 
-Dispõe sobre a obrigatoriedade da realização de exame Ecocardiograma Pediátrico nos recém- nascidos conte Síndrome de Down no Estado de Roraima e dá outras providências.
+Dispõe sobre a obrigatoriedade da realização de exame Ecocardiograma Pediátrico nos recém-nascidos conte Síndrome de Down no Estado de Roraima e dá outras providências.
 
 A GOVERNADORA DO ESTADO DE RORAIMA, no uso de suas atribuições legais, faço saber que a Assembleia Legislativa aprovou e eu sanciono a seguinte Lei:
 

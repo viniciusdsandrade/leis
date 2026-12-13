@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.angicos.rn.leg.br/norma/4"
 fonte_texto: "https://sapl.angicos.rn.leg.br/media/sapl/public/normajuridica/1998/4/emenda_a_lei_organica_003-1998.pdf"
 sha256_fonte: "c0cf68b47513b1657688a19f7b0e0abab0ece63ccd192f45b6a6891e820bd8cf"
-sha256_texto: "fdff207b4521a0cc90e893ff3099efad4afae123a0d548f0b5cc3c76cb84847e"
+sha256_texto: "c4a2ebdca445b8914052c93dcd2b97d6559c626c37e21d70b56c97128270110d"
 baixado_em: "2026-10-15"
 ---
 
@@ -31,7 +31,7 @@ A MESA DA CÂMARA MUNICIPAL DE ANGICOS: Faço saber que a Câmara Municipal apro
 
 Clóves Tibúrcio da Costa 1° SECRETARIO João Maria da Costa Pinheiro 2° SECRETÁRIO
 
-EMENDA A LEI ORGÂNICA N° 002/97 Altera o inciso IV do art. 34 da Lei Orgânica do Mu- nicipio de Angicos-RN.
+EMENDA A LEI ORGÂNICA N° 002/97 Altera o inciso IV do art. 34 da Lei Orgânica do Municipio de Angicos-RN.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE ANGICOS: Faço saber que a Câmara Municipal aprovou e eu PROMULGO a seguinte EMENDA à Lei Orgânica do Município de Angi- COS-RN :
 

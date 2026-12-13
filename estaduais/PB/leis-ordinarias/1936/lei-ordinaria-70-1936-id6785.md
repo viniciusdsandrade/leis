@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Lei n" 73, de 25 de novembro de 1936 Considera de utilidade publica a "Socieda- de Operaria Beneficente Dr. Silva Marizằ\_ A Assembléa Legislativa do Estado decreta e eu saneciono a Jei ronate:
+Lei n" 73, de 25 de novembro de 1936 Considera de utilidade publica a "Sociedade Operaria Beneficente Dr. Silva Marizằ\_ A Assembléa Legislativa do Estado decreta e eu saneciono a Jei ronate:
 
 **Art. 1.** - Considera de utilidade publica a "Sociedade Operaria Lencficente Dr. Silva. MariziẠạ en Sousa.
 

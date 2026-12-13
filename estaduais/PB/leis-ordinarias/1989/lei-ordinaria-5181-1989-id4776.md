@@ -27,7 +27,7 @@ sancion o a se~uinte Lei:
 
 Art. lQ - t conce dido aos servi dores do Poder Judi- (cent o e vinte e ciári o, um abono provi sório no valor de NCz$ 129,0 0 nove cruza dos novo s), para o mês de agost o.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blica ção.
+Art. 2Q - Esta Lei entra em vigor na data de sua publica ção.
 
 Art. 3Q - Revog am-se as dispo siçõe s em contr ário.
 

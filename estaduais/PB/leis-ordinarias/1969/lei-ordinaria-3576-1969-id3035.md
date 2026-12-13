@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA TEI NO 3.576, DE 12 DE 1AR0 DE 1960 Reorganiza a Secretaria de Ducação e cultura e dá outras providências.
 
-O Governador do Estado da Paraíba, Paço saber que, nos tersos do art. 54, inciso II, coni nado con o art. 27, 110, da constituição do istado, sanciono e promulco a seguinte ¡ei: Da Finalidade e Corpetência t. 10 - i focretario de Dumção e altur- ta a nau carm a política pucacional e cultural do intado, rediento articulação dan inicia- tivas de sua cometência emccífica con as pe outras fress, inami trio-lo alar e- cial: puter o sister a de ensino do Prize, al oranizar e fontando e crecutando os planos necessara a nua expandão racional; !) marantir educação primária gratuita a todos;
+O Governador do Estado da Paraíba, Paço saber que, nos tersos do art. 54, inciso II, coni nado con o art. 27, 110, da constituição do istado, sanciono e promulco a seguinte ¡ei: Da Finalidade e Corpetência t. 10 - i focretario de Dumção e altur- ta a nau carm a política pucacional e cultural do intado, rediento articulação dan iniciativas de sua cometência emccífica con as pe outras fress, inami trio-lo alar e- cial: puter o sister a de ensino do Prize, al oranizar e fontando e crecutando os planos necessara a nua expandão racional; !) marantir educação primária gratuita a todos;
 
 c) assegurar oportunidade de acesso ao ensino médio con que concluires o ensino primario e ratuidaue pos que desonstros chacidado intelec tual e insuficiáncia de recursos;
 
@@ -91,7 +91,7 @@ Capítulo 7 Nos Orgãos Centrais de atividades Leios
 
 #### Capítulo VI Das Regiões de Insino
 
-**Art. 13** - As atividades técnico-pedagógicas e adminis- trativas da Secretaria são descentralizadas à base de Regiões de Insino, de cujo número e organização se ocipará a regulamentação pertinente.
+**Art. 13** - As atividades técnico-pedagógicas e administrativas da Secretaria são descentralizadas à base de Regiões de Insino, de cujo número e organização se ocipará a regulamentação pertinente.
 
 - 7- Parágrafo fnico - As regiões de Ensino são subordinadas ao secretario de Ducação e Cultura, nas recebem orientação imediata:
 
@@ -99,11 +99,11 @@ a) quanto aos problemas técnicos-pedagógicos, através do Departamento de Educ
 
 b) em relação às questões administrativas, atravês do Departamento de Aministração. PITO III Da competência dos Orgãos
 
-**Art. 14** - no Gabinete do Secretário compete coordenar , supervisionar e controlar a execução das providências necessárias ao desempenho dos encargos inerentes ao titular da Pasta, no que se refere a representação, audiênci- as, despachos, reuniões e conunicações, assim cono o fluxo de informações de inte - rêsse da Secretaria.
+**Art. 14** - no Gabinete do Secretário compete coordenar , supervisionar e controlar a execução das providências necessárias ao desempenho dos encargos inerentes ao titular da Pasta, no que se refere a representação, audiências, despachos, reuniões e conunicações, assim cono o fluxo de informações de inte - rêsse da Secretaria.
 
-**Art. 15** - A AssoAsoria de Planejamento, Coordenação e Contrôle incumbe colaborar no planejamento educacional a cargo da Secretaria promo- vendo a integração dos diferentes planos e lassequando assistência técnica à sua execução, assin com corenar a elaboração da proposta orçanentária e fornecer da- des e sugestões técnicas ao Secrotário e aq Conselho Estadual de Educação.
+**Art. 15** - A AssoAsoria de Planejamento, Coordenação e Contrôle incumbe colaborar no planejamento educacional a cargo da Secretaria promovendo a integração dos diferentes planos e lassequando assistência técnica à sua execução, assin com corenar a elaboração da proposta orçanentária e fornecer dades e sugestões técnicas ao Secrotário e aq Conselho Estadual de Educação.
 
-**Art. 16** - À Procuradoria Jurídica compete assistir a o Sccretário e aos diversos órgãos da fecretaria em matéria juridica, inclusive atra- vés da elaboração de minutas de contratos, convênios, projetos de leis, decretos e regula entos.
+**Art. 16** - À Procuradoria Jurídica compete assistir a o Sccretário e aos diversos órgãos da fecretaria em matéria juridica, inclusive através da elaboração de minutas de contratos, convênios, projetos de leis, decretos e regula entos.
 
 **Art. 17** - 2o Departamento de Educação Primária compete elaborar os currículos e progranas, be como assegurar a organização escolar, a su pervisão pedagógica e o aperfeiçoanento sistemático do professorado primário.
 
@@ -119,27 +119,27 @@ prt. 18 - no perartarento de Iducação de ase incuto pronover de forma integrad
 
 - 9 - Disposicões Cerais e Transitórias
 
-**Art. 24** - fista tei será corplementada pelos requlamen tos de organização de cada una das unidades componentes da estrutura básica da se cretaria, con incicação dos órgãos de nível inferior aos nela mencionados. Parágrafo finico - Na elaboracão dos regulanentos pre- vistos nêste artino serão observados os sequintes princípios:
+**Art. 24** - fista tei será corplementada pelos requlamen tos de organização de cada una das unidades componentes da estrutura básica da se cretaria, con incicação dos órgãos de nível inferior aos nela mencionados. Parágrafo finico - Na elaboracão dos regulanentos previstos nêste artino serão observados os sequintes princípios:
 
-a) separação rigorosa das atividades adinistrativas e pedagógicas, de nodo a permitir aos educadores a servico da Secretaria dedicar- se, en caráter exclusivo, às tarefas nelagóricas e educacionais. !) descentralização, a nível regional, de tôdas as a- tivicades da secretaria, a fin de que os órgãos centrais de decisão e assessora - mento concentrem-se nas tarefas de definição da política educacional, observadas as diretrizes baixadas pelos órgãos de orientação nomativa.
+a) separação rigorosa das atividades adinistrativas e pedagógicas, de nodo a permitir aos educadores a servico da Secretaria dedicar-se, en caráter exclusivo, às tarefas nelagóricas e educacionais. !) descentralização, a nível regional, de tôdas as a- tivicades da secretaria, a fin de que os órgãos centrais de decisão e assessora - mento concentrem-se nas tarefas de definição da política educacional, observadas as diretrizes baixadas pelos órgãos de orientação nomativa.
 
-**Art. 25** - Ressalvados os casos de cometência privati va estabelecidos na restituição, é facultado a fecretário e nos dizetores de de partamentos e serviços delegar poderes para a prática de atos aduinistrativos. 5 10 - 0 ato de delegação indicará com precisão as a- tribuições que lhe servirem de objeto, assin como a autoridade delegante e a de- legada.
+**Art. 25** - Ressalvados os casos de cometência privati va estabelecidos na restituição, é facultado a fecretário e nos dizetores de de partamentos e serviços delegar poderes para a prática de atos aduinistrativos. 5 10 - 0 ato de delegação indicará com precisão as atribuições que lhe servirem de objeto, assin como a autoridade delegante e a delegada.
 
 - 10 - $ 20 - A faculdade instituida nêste artigo considerar se-á implícita en tôdas as leis e regulamentos que definam natéria de corpo- tência no ambito da Secretaria.
 
-**Art. 26** - 1 implantação da nova estrutura da Secreta- ria ocorrerá mradativamente, à proporção em que forem aprovados, por decreto do Poder Ixecutivo, os regulanentos a que se refere o art. 19 desta lei.
+**Art. 26** - 1 implantação da nova estrutura da Secretaria ocorrerá mradativamente, à proporção em que forem aprovados, por decreto do Poder Ixecutivo, os regulanentos a que se refere o art. 19 desta lei.
 
-**Art. 27** - Para efeito da organização prevista na pre- sente Lei:
+**Art. 27** - Para efeito da organização prevista na presente Lei:
 
 I - Passam a denominar-se:
 
-a) Assessoria de Planejamento, Coordenação e Contrô- le, a Issessoria de Planejarento e Coordenação;
+a) Assessoria de Planejamento, Coordenação e Contrôle, a Issessoria de Planejarento e Coordenação;
 
 h) Departamento de Administração, o Departamento de irministração Geral;
 
 c) Divisão de Serviços Cerais, a Divisão de Serviços Auxiliares do Departarento de Administração;
 
-d) Denartamento de Cultura, o Departamento de Exten- são cultural.
+d) Denartamento de Cultura, o Departamento de Extensão cultural.
 
 II - São extintos:
 
@@ -159,4 +159,4 @@ IV - Ficam criados os semintes cargos de provinento en conissão: 1 de fubsecret
 
 **Art. 20** - Para atender às despesas decorrentes desta Lei, no evercício de 1969, é o Pover remitivo autorizada a abrir, pela Secre taria de foucação e cultura, crédito especial no valor de até nos 30.000,00 ( trinta mil cruzeiros novos ).
 
-**Art. 30** - revogadas as cimposicões en contrário, es- ta lei entrará en vigor na data de sua publicação. Palácio do Covêmo do Estado da Paraíba, em João Pes soa, 12 de março de 1950; 910 da Proclaração fia nepública.
+**Art. 30** - revogadas as cimposicões en contrário, esta lei entrará en vigor na data de sua publicação. Palácio do Covêmo do Estado da Paraíba, em João Pes soa, 12 de março de 1950; 910 da Proclaração fia nepública.

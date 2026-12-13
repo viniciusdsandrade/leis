@@ -19,6 +19,6 @@ ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO n. 255 de 13 de j
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga a seguinte RESOLUÇÃO:
 
-Art. 19- O Parágrafo Unico do Art. 3ª da Resolu ção n° 249, de 13 de dezembro de 1972, passa a vigorar com a se guinte redação: Paragrafo Unico- A Comenda somente pode- rá ser concedida uma vez em cada semes-' tre, por deliberação unânime dos Deputa- dos, através de Projeto de ResoluçãoồẠồi
+Art. 19- O Parágrafo Unico do Art. 3ª da Resolu ção n° 249, de 13 de dezembro de 1972, passa a vigorar com a se guinte redação: Paragrafo Unico- A Comenda somente poderá ser concedida uma vez em cada semes-' tre, por deliberação unânime dos Deputados, através de Projeto de ResoluçãoồẠồi
 
-Art. 29- Esta Resolução entrará em vigor na - data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ES- TADUAL, em Maceió, 13 de junho de 1973. DIVALDO SURUAGY Presidente Publicada na Secretaria da Assembléia Legisla- tiva Estadual, em Maceió, 13 de junho de 1973. EDMALDO DE MEIRA BARBOSA Diretor Geral AM -
+Art. 29- Esta Resolução entrará em vigor na - data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 13 de junho de 1973. DIVALDO SURUAGY Presidente Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, 13 de junho de 1973. EDMALDO DE MEIRA BARBOSA Diretor Geral AM -

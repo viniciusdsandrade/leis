@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Eplfáclo Pessoa João Pessoa - Pb.
 
-LEI COMPLEMENTAR N° 17 , DE 25 DE JULHO DE 1979. Acresce artigo às disposições ge- rais e transitórias da Lei Complementar' nº 02, de 17 de fevereiro de 1971, e dã outras providências.
+LEI COMPLEMENTAR N° 17 , DE 25 DE JULHO DE 1979. Acresce artigo às disposições gerais e transitórias da Lei Complementar' nº 02, de 17 de fevereiro de 1971, e dã outras providências.
 
 O Presidente da Assembléia Legislativa faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei Complementar:
 
-**Art. 19** - A Lei Complementar n° 02, de 17 de fevereiro de 1971 (dispõe sobre a Organização dos Municípios) é acrescida do artigo seguin- te: "Art, 109 - Cessada a investidura no cargo de Prefeito, quem o tiver exercido, em carater permanente, fará jus, a título de representa - çao, a um subsídio mensal e vitalício igual a parte fixa dos subsídios do Prefeito do Município".
+**Art. 19** - A Lei Complementar n° 02, de 17 de fevereiro de 1971 (dispõe sobre a Organização dos Municípios) é acrescida do artigo seguinte: "Art, 109 - Cessada a investidura no cargo de Prefeito, quem o tiver exercido, em carater permanente, fará jus, a título de representa - çao, a um subsídio mensal e vitalício igual a parte fixa dos subsídios do Prefeito do Município".
 
 Parágrafo Único - A representação de que trata este artigo cor responderá ao exercício de apenas um mandato eletivo de Prefeito em um u letivo cujo lco Municipio, a ela nao fazendo jus, o detentor de mandato de subsídio sejaigual ou superior ao do cargo de Prefeito Municipaliồ
 
@@ -35,11 +35,11 @@ ESTADO DA PARAIBA ASSEMBLEIA LEGISLATIVA Casa de Epitácio Pessoa Joño Pesson -
 
 E.P. GABINETE CIVIL DO GOVERNADOR . A. N: 27-7-79 # 01-879
 
-LEI COMPLEMENTAR N° 17, DE 25 DE JULHO DE 1979. Acresce artigo às disposições ge- rais e transitórias da Lei Complementar n° œ2, de 17 de fevereiro de 1971, e dá outras provi dâncias.
+LEI COMPLEMENTAR N° 17, DE 25 DE JULHO DE 1979. Acresce artigo às disposições gerais e transitórias da Lei Complementar n° œ2, de 17 de fevereiro de 1971, e dá outras provi dâncias.
 
 O Presidente da Assembléia Legislativa faz saber que o Poder Legis lativo do Estado decreta e promulga a seguinte Lei Complementar:
 
-**Art. 18** - A Lei Complementar n° 02, de 17 de fevereiro de 1971(dia põe sobre a Organização dos Municípios) é acrescida do artigo aoguintar "Art. 109. - Cessada a investidura no cargo de Prefeito, quem o si- ver exercido, em caráter permanente, fará jua, a título de representação, a um subsídio mensal e vitalício igual a parte fixa dos subsídios do Prefeito do Municípioồại "Parágrafo Único - A representação de que trata este artigo corres- ponderá ao exercício de apenas um mandato eletivo de Prefeito em um único Mu- nicípio, a ela não facendo jus, o detentor de mandato eletívo cujo subsidio seja igual ou superior ao do cargo de Prefeito Municipalại
+**Art. 18** - A Lei Complementar n° 02, de 17 de fevereiro de 1971(dia põe sobre a Organização dos Municípios) é acrescida do artigo aoguintar "Art. 109. - Cessada a investidura no cargo de Prefeito, quem o si- ver exercido, em caráter permanente, fará jua, a título de representação, a um subsídio mensal e vitalício igual a parte fixa dos subsídios do Prefeito do Municípioồại "Parágrafo Único - A representação de que trata este artigo corresponderá ao exercício de apenas um mandato eletivo de Prefeito em um único Município, a ela não facendo jus, o detentor de mandato eletívo cujo subsidio seja igual ou superior ao do cargo de Prefeito Municipalại
 
 **Art. 29** - O átual artigo 109 da nessa Lei terá o número 110.
 

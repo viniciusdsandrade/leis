@@ -23,9 +23,9 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 Art. 1e - Fica o adicional de três décimos por cento (0,3%), criado pela Lei nº 698, de 28 de dezembro de 1951, incorporado ao imposto sobre vendas e consignações, que é assim f1 xado en dois e olto décimos por cento (2,8%).
 
-**Parágrafo único** - Por fôrça do disposto nêste artigo, perde a referida contribuição seu carater recuperativo, res peitados os direitos dos atuais portadores de apolices emitidas e hem assin dos possuidores de certificados provisórios, que conti- nuarão no gôso das vantagens outorgadas pela mencionada Lei ne 693.
+**Parágrafo único** - Por fôrça do disposto nêste artigo, perde a referida contribuição seu carater recuperativo, res peitados os direitos dos atuais portadores de apolices emitidas e hem assin dos possuidores de certificados provisórios, que continuarão no gôso das vantagens outorgadas pela mencionada Lei ne 693.
 
-**Art. 29** - É transferida para a receita ordiná ria a importância arrecadada até esta data e referente ao adicio- nal de três décimos por cento (0,3%) de que trata esta le1.
+**Art. 29** - É transferida para a receita ordiná ria a importância arrecadada até esta data e referente ao adicional de três décimos por cento (0,3%) de que trata esta le1.
 
 **Art. 30** - Revogam-se as disposições em contra rio. Palácio do Covêrno do Istado da Paraíba, em Joao Porcoa, 25 de fevereiro de 1955, 678 da Proçlamação da Repú blica• Отталії
 

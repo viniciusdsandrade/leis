@@ -149,7 +149,7 @@ XIII - apreciar as minutas de edital de licitação ou de contrato, previamente 
 
 I - prevejam ônus pela outorga da concessão ou outra forma de pagamento pelo direito de prestar os serviços públicos;
 
-II - não prevejam pagamento prévio de indenização ao anterior prestador dos serviços e transferências ou pagamentos de forma a assegurar a manutenção do equilíbrio econômico- financeiro da prestação dos serviços públicos mediante subsídios cruzados; e
+II - não prevejam pagamento prévio de indenização ao anterior prestador dos serviços e transferências ou pagamentos de forma a assegurar a manutenção do equilíbrio econômico-financeiro da prestação dos serviços públicos mediante subsídios cruzados; e
 
 III - cujo modelo contratual seja considerado prejudicial à modicidade tarifária ou à universalização de acesso aos serviços públicos de abastecimento de água e de esgotamento sanitário.
 

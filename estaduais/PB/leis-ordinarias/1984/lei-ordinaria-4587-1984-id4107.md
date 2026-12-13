@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÉRNO DA PARAIBA , de 14 de de 19 84
 
-LEI N.° 4.587 maio Denomina o Colégio Estadual de Guarabira e dá outras providên- cias.
+LEI N.° 4.587 maio Denomina o Colégio Estadual de Guarabira e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

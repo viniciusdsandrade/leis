@@ -43,7 +43,7 @@ o artigo 30 da foi n° se roforo lo Varando copal continvara representação en 
 
 para Spo-Tonentes e Sargentos e oiros) centos tos cruzeiros), vera as praças, quando re- 529,20 finaral dos soldados do serviço utivo, se OS • 500,)) (aninhentos cru- a a quantia de zeiros). Ari. Se - lien rantina a etana de / 10,00 para as praças, plento e Corando feral au- (doz c2ąłąłą (noiros) monte o dimin i-la no comunto sorestro, considerando a cômoros aliendícios, ser entretanto, au- noS bentos• OS Art. ge - Revorar-se as disposições em con trário. Palácio do Govêr o do Istado da Paraiba em ovembro de 1551; 652 na Proclanarão da Joao Pessoa, 21 de Repillica. Yas Femente, delina
 
-QUANTIDADE QUADRO EFETIVO DO ESTADO-! POLÍCIA MILITAR DA ANAIBA Coronel, Comandante Geral Ion-Coronet, Sub-Co Ten-Coronel - Ass nte 1.° Seitaris PARA O ANO DE 1952. Major Secretário Geral | Capitão, Diretor da Ins- trução So semente das Franemis- 2e Tenente, Mestre de Mú- sica Chefe do Ga- 2° Tenente. binete de Identilicaçac PA N° 1
+QUANTIDADE QUADRO EFETIVO DO ESTADO-! POLÍCIA MILITAR DA ANAIBA Coronel, Comandante Geral Ion-Coronet, Sub-Co Ten-Coronel - Ass nte 1.° Seitaris PARA O ANO DE 1952. Major Secretário Geral | Capitão, Diretor da Instrução So semente das Franemis- 2e Tenente, Mestre de Música Chefe do Ga- 2° Tenente. binete de Identilicaçac PA N° 1
 
 QUANTIDADE
 

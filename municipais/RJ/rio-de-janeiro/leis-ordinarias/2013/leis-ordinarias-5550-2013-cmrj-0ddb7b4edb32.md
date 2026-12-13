@@ -13,7 +13,7 @@ versao_texto: "texto integral HTML da base de legislação da Câmara Municipal 
 fonte: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0DDB7B4EDB32FD3603257AF0006CFF49?OpenDocument"
 fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/0DDB7B4EDB32FD3603257AF0006CFF49?OpenDocument"
 sha256_fonte: "ef5fad6ec9631eb8b0ebdd41d0a90ae9d2381ac97a486b1d319a22ff73267291"
-sha256_texto: "3510e14bf2c8d6243810154514d117882c334876b9c5b0682faf1ad2dd40adc9"
+sha256_texto: "18a7a12057c7f9ec4198160ec4014824c68367cdb43baf205f3381fbfa464de8"
 baixado_em: "2026-10-29"
 revogada: null
 ---
@@ -1251,7 +1251,7 @@ Desenvolver a economia da cultura local, com a realização de feiras semanais v
 **Resultados Esperados:** Redução do risco operacional dos serviços da Prefeitura tais como COR, Central de Regulação de Leitos, Nota Carioca, entre outros. Habilitação para novas iniciativas tais como sinalização inteligente, telemedicina, prontuário eletrônico, atendimento aos cidadãos através de canais virtuais, visão única do cidadão, integração de dados de programas assistenciais, entre outros. Maior integração e eficiência aos processos burocráticos da Prefeitura.  
   
   
-**NOTA CARIOCA 2.0 Descrição:** Nesta 2ª fase do projeto pretende-se ampliar a participação do cidadão que, estimulado a exigir a Nota Carioca, contribuirá ativamente para a redução da informalidade e da sonegação. Essa participação será motivada pelo aumento do número de sorteados nos certames de prêmios. Em 2011 foram contemplados cerca de 250 cidadãos; pretende- se ampliar este número para 5.000 ao ano.  
+**NOTA CARIOCA 2.0 Descrição:** Nesta 2ª fase do projeto pretende-se ampliar a participação do cidadão que, estimulado a exigir a Nota Carioca, contribuirá ativamente para a redução da informalidade e da sonegação. Essa participação será motivada pelo aumento do número de sorteados nos certames de prêmios. Em 2011 foram contemplados cerca de 250 cidadãos; pretende-se ampliar este número para 5.000 ao ano.  
 **Resultados Esperados:** O resultado esperado é um aumento do ISS (Imposto Sobre Serviços), sem aumento da carga tributária, mas somente com a ampliação da base (combate à sonegação). Um outro benefício paralelo é a redução do custo operacional e melhoria do cadastro de informação, liberando mão de obra para a fiscalização de campo. Para o contribuinte também haverá benefícios fiscais (p. ex.: IPTU) e redução de papel e livros fiscais.  
   
   

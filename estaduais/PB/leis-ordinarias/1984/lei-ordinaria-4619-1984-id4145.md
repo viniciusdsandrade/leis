@@ -21,7 +21,7 @@ LEI N.° 4.619 , de 02 de agosto Reconhece de Utilidade Pública e dá outras pr
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - É reconhecida de Utilidade Pública, para os efeitos de LEI, a ASSOCIAÇÃO DOS AGENTES ADMINISTRATIVOS DO MINISTERIO DA FAZENDA NA PARAÍBA - AAGAP, entidade de Direito Privado, sem fins lucra- tivos, legalmente constituida, sediada nesta cidade de João Pessoa, Esta do da Paraíba, à rua Duque de Caxias, n° 531 - 38 Andar - Centro.
+**Art. 1º** - É reconhecida de Utilidade Pública, para os efeitos de LEI, a ASSOCIAÇÃO DOS AGENTES ADMINISTRATIVOS DO MINISTERIO DA FAZENDA NA PARAÍBA - AAGAP, entidade de Direito Privado, sem fins lucrativos, legalmente constituida, sediada nesta cidade de João Pessoa, Esta do da Paraíba, à rua Duque de Caxias, n° 531 - 38 Andar - Centro.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 02 de agosto de 1984; 960 da Proclamação da República. WILSON LEITE PRAGA \ GOVERNADOR Luiz Silvio Ramalho Secretário do Interior e Justiça
 

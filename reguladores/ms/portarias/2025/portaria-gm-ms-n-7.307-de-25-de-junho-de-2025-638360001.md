@@ -115,7 +115,7 @@ b) programas de residência em áreas profissionais da saúde;
 
 IV - persistindo o empate, prevalecerá a instituição com maior número de programas de residência em saúde, nas modalidades médicas ou em áreas profissionais da saúde, nas áreas prioritárias.
 
-**§ 4º** Para fins do descrito nos incisos II, III e IV do § 3º deste artigo, consideram- se exclusivamente programas vinculados à Comissão de Residência Médica (COREME) ou à Comissão de Residência Multiprofissional (COREMU) da instituição.
+**§ 4º** Para fins do descrito nos incisos II, III e IV do § 3º deste artigo, consideram-se exclusivamente programas vinculados à Comissão de Residência Médica (COREME) ou à Comissão de Residência Multiprofissional (COREMU) da instituição.
 
 **§ 5º** Apenas serão computados os programas que contém, no mínimo, 1 (um) residente regularmente matriculado no período de avaliação.
 

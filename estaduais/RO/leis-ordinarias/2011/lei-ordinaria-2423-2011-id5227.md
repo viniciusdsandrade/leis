@@ -27,7 +27,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia L
 
 **§ 2º.** A prioridade a que se refere o caput deste artigo exige a imediata adequação do local de atendimento ao idoso, de maneira a fornecer, em ambiente apropriado, todas as condiçoes para um atendimento condizente com as exigências impostas pela Lei Federal n° 10.741, de 1° de outubro de 2003 - Estatuto do Idoso, livre de filas, respeitando-se apenas a ordem de chegada dos demais beneficiários desta Lei.
 
-**§ 3º.** Entenda-se por ambiente apropriado, aquele que ofereça fácil acesso, com rampas e elevadores próximos, assentos para todos os necessitados, além da infra- estrutura básica adequada às necessidades dos beneficiários, tais como: iluminação, ventilação, banheiros e outros.
+**§ 3º.** Entenda-se por ambiente apropriado, aquele que ofereça fácil acesso, com rampas e elevadores próximos, assentos para todos os necessitados, além da infra-estrutura básica adequada às necessidades dos beneficiários, tais como: iluminação, ventilação, banheiros e outros.
 
 **Art. 2°.** A assistência jurídica gratuita prevista no artigo 1° desta Lei pressupõe o patrocínio nos processos de natureza judicial ou extrajudicial pela Procuradoria da Assistência Judiciária, pela Defensoria Pública e por todas as entidades que prestem tais serviços mediante convênio com o Poder Público Estadual.
 

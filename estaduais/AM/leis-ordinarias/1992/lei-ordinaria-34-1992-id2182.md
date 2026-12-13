@@ -27,7 +27,7 @@ LEI PROMULGADA MLMF:.
 
 **Art. 2º** - Ficam criados os cargos de provimento efetivo constantes do Anexo I, regendo-se seus titulares pelas disposições do Estatuto dos Funcionários Públicos Civis do Estado e pelas normas do Regulamento Administrativo da Assembléia Legislativa.
 
-**Art. 3º** - A Tabela de Níveis de Vencimentos dos cargos de que tra-ta esta Lei é a estabelecida no Anexo II.
+**Art. 3º** - A Tabela de Níveis de Vencimentos dos cargos de que trata esta Lei é a estabelecida no Anexo II.
 
 **§ 1º** Os Procuradores perceberão vencimento e representação nos mesmos valores percebidos, a esse título, pelos Procuradores do Estado de 1ª Classe.
 
@@ -85,7 +85,7 @@ SUBGRUPO CARGO QUANT. CLASSE NÍVEL ATIVIDADES TÉCNICO-AOXILIARES TÉCNICO AUXI
 
 ANEXO I GRUPO III – PROFISSIONAL ADMINISTRATIVO
 
-SUBGRUPO CARGO QUANT. CLASSE NÍVEL ASSESSORAMENTO ADMINISTRATIVO ASSESSOR ADMINISTRATIVO 06 07 1ª 2ª XIII XII ATIVIDADES TÉCNICO- ADMINISTRATIVAS TÉCNICO ADMINISTRATIVO 08 12 1ª 2ª XI X TAQUÍGRAFO 10 ÚNICA IX REDATOR DE ATAS 06 ÚNICA IX APOIO ADMINISTRATIVO ASSISTENTE ADMINISTRATI VO 10 15 1ª 2ª IX VIII AGENTE ADMINISTRATIVO 20 30 1ª 2ª VII VI
+SUBGRUPO CARGO QUANT. CLASSE NÍVEL ASSESSORAMENTO ADMINISTRATIVO ASSESSOR ADMINISTRATIVO 06 07 1ª 2ª XIII XII ATIVIDADES TÉCNICO-ADMINISTRATIVAS TÉCNICO ADMINISTRATIVO 08 12 1ª 2ª XI X TAQUÍGRAFO 10 ÚNICA IX REDATOR DE ATAS 06 ÚNICA IX APOIO ADMINISTRATIVO ASSISTENTE ADMINISTRATI VO 10 15 1ª 2ª IX VIII AGENTE ADMINISTRATIVO 20 30 1ª 2ª VII VI
 
 GRUPO IV – PROFISSIONAL ESPECIALIZADO
 
@@ -131,7 +131,7 @@ CARGO REQUISITOS PARA OCUPAÇÃO ASSESSOR ADMINISTRATIVO \* Diploma de 2º Grau 
 
 TAQUÍGRAFO \* Diploma de Taquigrafia REDATOR DE ATAS \* Diploma de 2º Grau \* Diploma de Datilografia \* Comprovada prática de redação de Atas ASSISTENTE ADMINISTRATIVO \* Mínimo de 15 (quinze anos de serviço na Assembléia Legislativa (1) \* Diploma de Datilografia AGENTE ADMINISTRATIVO \* Mínimo de 10 (dez) anos de serviço na Assembléia Legislativa (1) \* Diploma de 1º Grau
 
-AUXILIAR DE ENFERMAGEM \* Curso especifico para a função \* Inscrição no Conselho ao órgão regional respectivo INSPETOR DE SEGURANÇA \* Diploma de 1º Grau \* Compleição física compatível com as atividades do cargo AGENTE DE SEGURANÇA \* 1° Grau incompleto \* Compleição física compatível com as atividade do cargo MOTORISTA \* Diploma de 1º Grau \* Habilitação especifica junto ao DETRAN, na categoria profissional, e noções de mecâni-ca de veículos. (1) – Requisito exigível apenas para reclassificação ou acesso.
+AUXILIAR DE ENFERMAGEM \* Curso especifico para a função \* Inscrição no Conselho ao órgão regional respectivo INSPETOR DE SEGURANÇA \* Diploma de 1º Grau \* Compleição física compatível com as atividades do cargo AGENTE DE SEGURANÇA \* 1° Grau incompleto \* Compleição física compatível com as atividade do cargo MOTORISTA \* Diploma de 1º Grau \* Habilitação especifica junto ao DETRAN, na categoria profissional, e noções de mecânica de veículos. (1) – Requisito exigível apenas para reclassificação ou acesso.
 
 ANEXO V FICHA DE AVALIAÇÃO
 

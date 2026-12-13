@@ -21,15 +21,15 @@ LEI N.° 4.028 , de 12 de de 19 % Dezembro Estima a Receita e Fixa a Despesa do 
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - 0 Orçamento Geral do Estado para o Exer- cício Financeiro de 1979, discriminado nos Anexos I, II, III, des- ta Lei, estima a RECEITA e fixa a DESPESA em Cr$ 4.256.784.000,00 (Quatro bilhões, duzentos e cinquenta e seis milhões e setecentos e oitenta e quatro mil cruzeiros).
+**Art. 19** - 0 Orçamento Geral do Estado para o Exercício Financeiro de 1979, discriminado nos Anexos I, II, III, desta Lei, estima a RECEITA e fixa a DESPESA em Cr$ 4.256.784.000,00 (Quatro bilhões, duzentos e cinquenta e seis milhões e setecentos e oitenta e quatro mil cruzeiros).
 
-**Art. 29** - A RECEITA discriminada no Anexo I sera realizada mediante a arrecadação dos tributos e outras receitas correntes e de capital, na forma da legislação em vigor, com o se- guinte desdobramento: 3.870.000.000 1. RECEITAS DO TESOURO 3.250.761.000 1.1 - Receitas Correntes 1.1.1 -Receitas Tributárias 1.839.600.000 7.600.000 1.1.2 -Receita Patrimonial 400.000 1.1.3 -Receita Industrial 1.1.4 -Transferências Corren- 1.348.561.000 tes ... 54.600.000 1.1.5 - Receitas Diversas 619.239.000 1.2 - Receitas de Capital 1.2.1 -Operações de Crédito 7.500.000 Кило
+**Art. 29** - A RECEITA discriminada no Anexo I sera realizada mediante a arrecadação dos tributos e outras receitas correntes e de capital, na forma da legislação em vigor, com o seguinte desdobramento: 3.870.000.000 1. RECEITAS DO TESOURO 3.250.761.000 1.1 - Receitas Correntes 1.1.1 -Receitas Tributárias 1.839.600.000 7.600.000 1.1.2 -Receita Patrimonial 400.000 1.1.3 -Receita Industrial 1.1.4 -Transferências Corren- 1.348.561.000 tes ... 54.600.000 1.1.5 - Receitas Diversas 619.239.000 1.2 - Receitas de Capital 1.2.1 -Operações de Crédito 7.500.000 Кило
 
-2. 1.2.2 -Alienação de Bens Móveis e Imóveis ..... 200.000 ... 1.2.3 -Transferências de Capi- tal 592.039.000 Capi- 1.2.4 -Outras Receitas de 19.500.000 tal ... ..... 2. RECEITAS DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCEN- TRALIZADOS (Exclusive Transferência do Tesouro).... 386.784.000 288.726.000 2.1 -Receitas Correntes 98.058.000 2.2 -Receitas de Capital 4.256.784.000 TOTAL GERAL ...
+2. 1.2.2 -Alienação de Bens Móveis e Imóveis ..... 200.000 ... 1.2.3 -Transferências de Capital 592.039.000 Capi- 1.2.4 -Outras Receitas de 19.500.000 tal ... ..... 2. RECEITAS DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADOS (Exclusive Transferência do Tesouro).... 386.784.000 288.726.000 2.1 -Receitas Correntes 98.058.000 2.2 -Receitas de Capital 4.256.784.000 TOTAL GERAL ...
 
 **Art. 30** - A DESPESA, discriminada nos Anexos II e III, sera realizada de modo a atender aos encargos do Estado com a manutenção dos serviços públicos, transferências e despesas de capi tal, conforme o desdobramento abaixo: 1. PROGRAMAÇÃO A CONTA DE RECURSOS DO TESOURO SEGUNDO AS FUNÇÕES (Em Cr$ 1,00) 01 - Legislativa 78.350.000 02 - Judiciária .... 203.055.000 03 - Administração e Planejamento 690.223.000 210.850.00îŚ 04 - Agricultura ... 05 - Comunicações .. 3.000.000 06 - Defesa Nacional e Segurança Pública 205.160.000 372.000.000 07 - Desenvolvimento Regional 08 - Educação e Cultura 765.900.000 09 - Energia e Recursos Minerais 142.078.000 10 - Habitação e Urbanismo 12.600.000 11 - Indústria, Comércio e Serviços 105.580.000 13 - Saúde e Saneamento 139.950.000 14 - Trabalho ...... 21.180.000 \*. 15 - Assistência e Previdência 409.968.000
 
-3. 500.106.000 16 - Transportes 99 - Reserva de Contingência 10.000.000 3.870.000.000 TOTAL ..••.. • 2. PROGRAMAÇÃO A CONTA DE RECURSOS DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADOS E FUN 386.784.000 DAÇÕES 4.256.784.000 TOTAL GERAL • 3. PROGRAMAÇÃO A CONTA DE RECURSOS DO TESOURO POR PODER E ÓRGÃOS. 3.1. Poder Legislativo 85.350.000 3.1.1. - Assembléia Legislativa 61.800.000 3.1.2. - Tribunal de Contas 23.550.000 3.2. Poder Judiciário 109.542.000 554.000 3.2.1. - Conselho Penitenciario 106.995.000 3.2.2. - Justiça Comum 3.2.3. - Justiça Militar 1.993.000 3.675.108.000 3.3. Poder Executivo 13.500.000 3.3.1. - Gabinete Civil 1.930.000 3.3.2. - Gabinete Militar 17.540.000 3.3.3. - Procuradoria Geral do Estado 54.030.000 3.3.4. - Procuradoria Geral da Justiça 3.3.5. - Superintendência de Comunicação So 17.400.000 cial ... 1.130.000 3.3.6. - Gabinete do Vice-Governador 3.3.7. - Secretaria da Administração 29.700.000 255.760.000 3.3.8. - Secretaria das Finanças 3.3.9. - Secretaria do Planejamento e Coor- denação Geral 27.000.000 3.3.10.- Secretaria da Agricultura e Abaste 210.850.000 cimento 3.3.11.- Secretaria da Educação e Cultura . 765.500.000 1- 3.3.12.- Secretaria da Industria e do Co- mércio 17.120.000
+3. 500.106.000 16 - Transportes 99 - Reserva de Contingência 10.000.000 3.870.000.000 TOTAL ..••.. • 2. PROGRAMAÇÃO A CONTA DE RECURSOS DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADOS E FUN 386.784.000 DAÇÕES 4.256.784.000 TOTAL GERAL • 3. PROGRAMAÇÃO A CONTA DE RECURSOS DO TESOURO POR PODER E ÓRGÃOS. 3.1. Poder Legislativo 85.350.000 3.1.1. - Assembléia Legislativa 61.800.000 3.1.2. - Tribunal de Contas 23.550.000 3.2. Poder Judiciário 109.542.000 554.000 3.2.1. - Conselho Penitenciario 106.995.000 3.2.2. - Justiça Comum 3.2.3. - Justiça Militar 1.993.000 3.675.108.000 3.3. Poder Executivo 13.500.000 3.3.1. - Gabinete Civil 1.930.000 3.3.2. - Gabinete Militar 17.540.000 3.3.3. - Procuradoria Geral do Estado 54.030.000 3.3.4. - Procuradoria Geral da Justiça 3.3.5. - Superintendência de Comunicação So 17.400.000 cial ... 1.130.000 3.3.6. - Gabinete do Vice-Governador 3.3.7. - Secretaria da Administração 29.700.000 255.760.000 3.3.8. - Secretaria das Finanças 3.3.9. - Secretaria do Planejamento e Coordenação Geral 27.000.000 3.3.10.- Secretaria da Agricultura e Abaste 210.850.000 cimento 3.3.11.- Secretaria da Educação e Cultura . 765.500.000 1- 3.3.12.- Secretaria da Industria e do Comércio 17.120.000
 
 4 . 3.3.13. - Secretaria do Interior e Justiça . 31.670.000 3.3.14. - Secretaria da Saúde . 92.450.000 3.3.15. - Secretaria da Segurança Pública .. 37.701.000 3.3.16. - Secretaria do Trabalho e Serviços Sociais .... 64.730.000 3.3.17. - Secretaria dos Transportes e Obras 447.535.000 3.3.18. - Polícia Militar do Estado da Para íba ........ 168.437.000 3.3.19. - Encargos Gerais do Estado ...... 622.374.000 3.3.20. - Fundo de Desenvolvimento do Estado da Paraiba .. 416.800.000 3.3.21. - Transferência a Municípios ....... 371.951.000 3.3.22. - Reserva de Contingência 10.000.000 TOTAL 3.870.000.000 4. PROGRAMAÇÃO À CONTA DE RECURSOS DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADOS E FUNDAÇÕES .... 386.784.000 TOTAL GERAL 4.256.784.000
 
@@ -37,17 +37,17 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 59** - As dotações destinadas a obras públicas, como também, à aquisição de imóveis e a Investimentos em Regime de Execução Especial que impliquem na execução de obras, serão movimen tadas pela SUPLAN, de acordo com os critérios adotados pelo Chefe do Poder Executivo.
 
-**Art. 69** - Para a execução deste Orçamento, fica o Poder Executivo autorizado a contratar, mediante as garantias que ajustar, operações de crédito por antecipação de receita, até o li- mite previsto no art. 46 da Constituição Estadual.
+**Art. 69** - Para a execução deste Orçamento, fica o Poder Executivo autorizado a contratar, mediante as garantias que ajustar, operações de crédito por antecipação de receita, até o limite previsto no art. 46 da Constituição Estadual.
 
 **Art. 70** - 0 Poder Executivo é autorizado a abrir créditos suplementares até o limite de 20% da Despesa fixada nesta Lei, utilizando como recursos os definidos nos artigos 43, da Lei Federal n° 4.320, de 17 de março de 1964, e 108,
 
 Lei Estadual n° •- 3.654, de 10 de fevereiro de 1971.
 
-5. Parágrafo 19 - Não se incluem nos limites deste ar tigo os créditos suplementares abertos com a cobertura de recursos colocados à disposição do Estado pela União ou outras entidades, na cionais ou estrangeiras, com destinação específica e que não te- nham sido previstos no Orçamento, observados os limites dos referi dos recursos. Parágrafo 29 - Serão suplementados, pelo valor do excesso de arrecadação sobre a previsão orçamentária os créditos orçamentarios que correspondem à aplicação do produto das receitas vinculadas.
+5. Parágrafo 19 - Não se incluem nos limites deste ar tigo os créditos suplementares abertos com a cobertura de recursos colocados à disposição do Estado pela União ou outras entidades, na cionais ou estrangeiras, com destinação específica e que não tenham sido previstos no Orçamento, observados os limites dos referi dos recursos. Parágrafo 29 - Serão suplementados, pelo valor do excesso de arrecadação sobre a previsão orçamentária os créditos orçamentarios que correspondem à aplicação do produto das receitas vinculadas.
 
-**Art. 89** - O Poder Executivo, no interesse da Admi- nistração, poderá designar órgãos centrais para movinentar dota- ções atribuídas às Unidades Orçamentárias, nos termos do Artigo n? 74, da Lei Estadual n° 3.654, de 10 de fevereiro de 1971.
+**Art. 89** - O Poder Executivo, no interesse da Administração, poderá designar órgãos centrais para movinentar dotações atribuídas às Unidades Orçamentárias, nos termos do Artigo n? 74, da Lei Estadual n° 3.654, de 10 de fevereiro de 1971.
 
-**Art. 90** - As Despesas à conta de recursos de Ou- tras Fontes, dos Órgãos da Adminístração direta descentralizados, e de Fundações instituídas pelo Poder Público serão discriminadas em seus orçamentos próprios, aprovados em conformidade com a legisla ção vigente, os quais deverão apresentar a mesma forma do Orçamen- to Geral do Estado.
+**Art. 90** - As Despesas à conta de recursos de Outras Fontes, dos Órgãos da Adminístração direta descentralizados, e de Fundações instituídas pelo Poder Público serão discriminadas em seus orçamentos próprios, aprovados em conformidade com a legisla ção vigente, os quais deverão apresentar a mesma forma do Orçamento Geral do Estado.
 
 **Art. 10** - A Reserva de Contingência será utilizada para reforçar preferencialmente, dotações relativas a encargos com pessoal.
 
@@ -83,7 +83,7 @@ VALOR CR$ 26 - Colégio Imaculada Conceição. CAMPINA GRANDE
 
 27 - Instituto Evangélico João Clíma co Ximenes.. CAMPINA GRANDE
 
-28 - Casa do Estudante. CATOLÉ DO ROCHA 6.000,00 29 - Colégio Normal Francisca Mendes CATOLE DO ROCHA 3.000,00 30 - Ginásio Central de Estudantes Cato CATOLÉ DO ROCHA leenses. 2.500,00 31 - Escola do Circulo de Trabalhado- res Cristais CATOLE DO ROCHA 2.500,00 32 - Instituto Hanri Briault. CATOLÉ DO ROCHA 4.000,00 33 - Colégio Técnico D. Vital CATOLE DO ROCHA 90.000,00 34 - Ginásio de Catingueira. CATINGUEIRA 4.000,00 35 - Ginásio D. Mata. COREMAS 4.000,00 36 - Colégio D. Vital . COREMAS
+28 - Casa do Estudante. CATOLÉ DO ROCHA 6.000,00 29 - Colégio Normal Francisca Mendes CATOLE DO ROCHA 3.000,00 30 - Ginásio Central de Estudantes Cato CATOLÉ DO ROCHA leenses. 2.500,00 31 - Escola do Circulo de Trabalhadores Cristais CATOLE DO ROCHA 2.500,00 32 - Instituto Hanri Briault. CATOLÉ DO ROCHA 4.000,00 33 - Colégio Técnico D. Vital CATOLE DO ROCHA 90.000,00 34 - Ginásio de Catingueira. CATINGUEIRA 4.000,00 35 - Ginásio D. Mata. COREMAS 4.000,00 36 - Colégio D. Vital . COREMAS
 
 37 - Colégio Dr. Pastor Paulino. DIAMANTE
 
@@ -95,7 +95,7 @@ VALOR CR$ 26 - Colégio Imaculada Conceição. CAMPINA GRANDE
 
 43 - Centro Proletário de Mandacarú JOÃO PESSOA 20.000,00 JOÃO PESSOA 44 - Academia Paraibana de Poesia.
 
-... 45 - Centro Proletário Beneficente Al- berto de Brito.................. JOÃO PESSOA
+... 45 - Centro Proletário Beneficente Alberto de Brito.................. JOÃO PESSOA
 
 46 - Instituto Rio Branco............. JOÃO PESSOA 45.292,00 47 - Inst. Biblico Betel Brasileiro... JOÃO PESSOA
 
@@ -121,7 +121,7 @@ E CULTURA VALOR 50 - Ginasio Municipal Ivan Bichara Sobreira.......... LAGOA DE 
 
 69 - Ginasio Ma. Dulce Barbosa.. QUE IMADAS 7.500,00 70 - Colégio Técnico de Rio Tinto RIO TINTO
 
-71 -Ginásio "Teotonio Neto".... SANTANA DOS GARROTES 4.000,00 72 - Escola Cineciste de 1° Grau "Go- vernador Ivan Bichara Sobreira." S. JOSÉ DA LAGOA TA- PADA
+71 -Ginásio "Teotonio Neto".... SANTANA DOS GARROTES 4.000,00 72 - Escola Cineciste de 1° Grau "Governador Ivan Bichara Sobreira." S. JOSÉ DA LAGOA TA- PADA
 
 CONTINUA...
 
@@ -167,13 +167,13 @@ de Alagoa Nova ... ...... 2 - Assoc. de Proteção à Maternidade e Assistência
 
 6 - Soc. Janduí Melo de Proteção à Ma ternidade e à Infância de Brejo do Cruz.. BREJO DO CRUZ
 
-... 7 - Assoc. e Proteção a Maternidade e Assistência a Infância de Borborema BORBOREMA 40.200,00 & - Assoc. de Proteção à Maternidade e à Infância de Cajazeiras. CAJAZEIRAS 20.000,00 9 - Casa da Criança João Moura. CAMPINA GRANDE 22.000,0îŚ 10 - Casa do Menino de Campina Grande... CAMPINA GRANDE 15.000,00 11 - Soc. Mantenedora da Faculdade de Me dicina de Campina Grande. CAMPINA GRANDE 25.000,00 12 - Assoc. Evangélica de Assistência So cial - ASSEVAN .. CAMPINA GRANDE 6.000,00 .... 13 - Hospital Pedro I da Loja Maçônica ' Regeneração Campinense.. 10.292,00 CAMPINA GRANDE 14 - Soc. de Prot. à Maternidade e à In- fância de Catole do Rocha. CATOLÉ DO ROCHA
+... 7 - Assoc. e Proteção a Maternidade e Assistência a Infância de Borborema BORBOREMA 40.200,00 & - Assoc. de Proteção à Maternidade e à Infância de Cajazeiras. CAJAZEIRAS 20.000,00 9 - Casa da Criança João Moura. CAMPINA GRANDE 22.000,0îŚ 10 - Casa do Menino de Campina Grande... CAMPINA GRANDE 15.000,00 11 - Soc. Mantenedora da Faculdade de Me dicina de Campina Grande. CAMPINA GRANDE 25.000,00 12 - Assoc. Evangélica de Assistência So cial - ASSEVAN .. CAMPINA GRANDE 6.000,00 .... 13 - Hospital Pedro I da Loja Maçônica ' Regeneração Campinense.. 10.292,00 CAMPINA GRANDE 14 - Soc. de Prot. à Maternidade e à Infância de Catole do Rocha. CATOLÉ DO ROCHA
 
 CONTINUA. ......
 
 F1.2- CONTINUAÇÃO. VALOR CR$
 
-SECRETARIA DE SAUDE 15 - Casa do Pobre - Hospital Pe. Be CATOLE DO ROCHA 25.292,00 lisario Dantas 16 - Assoc, de Prot. aos Menores Aban donados, Amparo à Criança e As- sistencia à Maternidade N.Sra . CONCEIÇÃO 5.000,0ął de Fátima. 17 - Assoc, de Prot. à Maternidade e Assistência à Inf. Dr. Pastor ' DIAMANTE
+SECRETARIA DE SAUDE 15 - Casa do Pobre - Hospital Pe. Be CATOLE DO ROCHA 25.292,00 lisario Dantas 16 - Assoc, de Prot. aos Menores Aban donados, Amparo à Criança e Assistencia à Maternidade N.Sra . CONCEIÇÃO 5.000,0ął de Fátima. 17 - Assoc, de Prot. à Maternidade e Assistência à Inf. Dr. Pastor ' DIAMANTE
 
 Paulino. 18 - Soc. de Proteçao e Assit. à Ma JACARAÚ 20.000.00 ternidade e a Inf. de Jacaraú.. 19 - COPEAI - Hospital Pe. José Couti JOÃO PESSOA 3.000,00 nho. 20 - Hospital Infantil Dr. João Soa- JOÃO PESSOA 45.000,00 res JOÃO PESSOA 21 - Hospital Napoleão Laureano. 40.000,00 22 - Hospital Padre Zé. JOÃO PESSOA
 
@@ -181,7 +181,7 @@ Paulino. 18 - Soc. de Proteçao e Assit. à Ma JACARAÚ 20.000.00 ternidade e a 
 
 24 - Hospital da Loja Maçônica Bran- JOÃO PESSOA ca Dias.
 
-25 - Maternidade Herminia da Silvei- ra de Mogeiro. 40.000,00 MOGEIRO 26 - Associação de Proteção à Mater nidade e à Inf. de Olho D'Agua OLHO D'AGUA
+25 - Maternidade Herminia da Silveira de Mogeiro. 40.000,00 MOGEIRO 26 - Associação de Proteção à Mater nidade e à Inf. de Olho D'Agua OLHO D'AGUA
 
 27 - Instituto João Tavares. 16.000,00 PATOS 35.000,00 PRINCESA ISABEL 28 - Hospital S. Vicente de Paula.. 29 - Maternidade Municipal de Poci- 15.292,00 nhos.. POCINHOS 30 - Fundação N. Sra. da Conceição
 
@@ -227,11 +227,11 @@ CAIÇARA 11 - Núcleo das Abelhinhas de Cabedelo. CABEDELO
 
 CAMPINA GRANDE 17 - Aero Clube de Campina Grande.. 10.000.00 CAMPINA GRANDE 18 - Soc. Benef. Lar de Maria às Mães e à Inf. desamparada.. CAMPINA GRANDE 5.030,00 ..... 19 - Casa de Caridade de Campina Grande Padre Ibiapina.. 5.292,00 CAMPINA GRANDE 20 - SHEILLA INST. ESP. DE Pedagogia e E- vangelização.
 
-CAMPINA GRANDE .... 21 - Obras Sociais do Centro Espírita Va- rões do Senhor. 2.500,00 CAMPINA GRANDE CONTINUA.
+CAMPINA GRANDE .... 21 - Obras Sociais do Centro Espírita Varões do Senhor. 2.500,00 CAMPINA GRANDE CONTINUA.
 
 CONTINUAÇÃO F1.2- SECRETARIA DO TRABALHO E SERVIÇO SOCIAL
 
-VALOR 22 - Fraternidade Espirita Luz e Ver dade mantenedora da Casa dos Ve- lhos desamparados. 2.500,00 CAMPINA GRANDE 23 - Assoc. Evangélica de A. Social. CAMPINA GRANDE
+VALOR 22 - Fraternidade Espirita Luz e Ver dade mantenedora da Casa dos Velhos desamparados. 2.500,00 CAMPINA GRANDE 23 - Assoc. Evangélica de A. Social. CAMPINA GRANDE
 
 24 - Clube das Mães de C. do Rocha .. 4.000, 0ął C. DO ROCHA 25 - Paróquia N. Sra. dos Remédios... CATOLE DO ROCHA 2.292,00 CATOLE DO ROCHA 26 - Clube de Caridade S. José.. 4.000,00 27 - Cooperativa Artezanal de C.do Ro CATOLÉ DO ROCHA cha. 4.000,00 28 - Sind. dos Prop. Rurais de Con - ceição. CONCEIÇÃO
 
@@ -241,7 +241,7 @@ VALOR 22 - Fraternidade Espirita Luz e Ver dade mantenedora da Casa dos Ve- lhos
 
 31 - Sind. dos Trab. Rurais Ltda. .. ITABAIANA
 
-32 - União de Artistas e Operários de Itabaiana. ITABAIANA 3.000,00 33 - Soc. Benef. dos Trab. de Itabai- ana. ITABAIANA 5.000.00 34 - Atlântico Clube de Itaporanga.. ITAPORANGA
+32 - União de Artistas e Operários de Itabaiana. ITABAIANA 3.000,00 33 - Soc. Benef. dos Trab. de Itabaiana. ITABAIANA 5.000.00 34 - Atlântico Clube de Itaporanga.. ITAPORANGA
 
 JACARAÚ 35 - Sind. dos Trab. R. de Jacaraú..
 

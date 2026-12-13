@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N 499, de 25 de novembro de 19 50. Isenta do imposto de expor- tação a Refinaría de Óleos Vege- tais S/A, de Campina Grande.
+LEI N 499, de 25 de novembro de 19 50. Isenta do imposto de exportação a Refinaría de Óleos Vegetais S/A, de Campina Grande.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a servinte Lei :
 
 **Art. 19** - Fica 1sênta, pelo prazo de cinco ( 5 ) anos, do imposto de exportação, a Refinaría de Óleos Vegetais, S/A, da cidade de Campina Grande.
 
-**Art. 20** - Esta Lei entrará em vigor na da- ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de novembro de 1950; 620 da Proclamação da República. Hasé Targina
+**Art. 20** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de novembro de 1950; 620 da Proclamação da República. Hasé Targina
 
 Publieada no DIÁRIO OFICIAL de 26 docorrente. SECRETARIA DO GOVERNO, 27-NOvembro-1950

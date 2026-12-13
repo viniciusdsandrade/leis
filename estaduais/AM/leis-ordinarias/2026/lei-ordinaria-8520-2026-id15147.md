@@ -29,7 +29,7 @@ DECRETA:
 
 I – informar gestantes, famílias a sociedade em geral sobre a importância da realização do teste de glicemia durante a gestação;
 
-II – conscientizar sobre os ricos do diabetes gestacional para a mãe e para o recém- nascido, incluindo más formações congênitas, parto prematuro e complicações metabólicas;
+II – conscientizar sobre os ricos do diabetes gestacional para a mãe e para o recém-nascido, incluindo más formações congênitas, parto prematuro e complicações metabólicas;
 
 III – promover campanhas educativas em escolas, unidades de saúde e meios de comunicação;
 

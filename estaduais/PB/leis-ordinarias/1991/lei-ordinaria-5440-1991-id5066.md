@@ -21,7 +21,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.440 , de 20 de agosto de 19 91
 
-Reconhece de utilidade pública o Hospital Pedro I, com sede na cidade de Campina Grande e dá outras provi- dências.
+Reconhece de utilidade pública o Hospital Pedro I, com sede na cidade de Campina Grande e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -31,7 +31,7 @@ Art. lo - Fica reconhecido de utilidade pública o Hos pital Pedro I, com sede e
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 20 de agosto de 1991; 1030 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 20 de agosto de 1991; 1030 da Proclamação da República.
 
 Inaldo Rocha Leitão Secretário da Justiça
 

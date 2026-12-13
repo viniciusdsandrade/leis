@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146699
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146699/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146699"
-sha256_texto: "6341e177eb51b4cbe1a6085dc2e9f77d599717a1d5a10fb5c88a4702e84edcd8"
+sha256_texto: "547bdbf48578b4d8cec9028aa7da7aea82f2d01e57d4189d9a96c6345b43a9cf"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 203, de 24 de setembro de 2025
@@ -62,7 +62,7 @@ Decreto n.º 9.580/2018 (RIR/2018), artigo 146;
 
 Instrução Normativa SRF n.º 84/2001, artigo 19, § 2º; Constituição Federal, artigo 150, I.
 
-8. Por fim, apresenta o seguinte questionamento: 1) A diferença entre o VTN declarado no ano de alienação e o efetivo preço da terra nua alienada se refere a parcela não tributável para fina de imposto de renda sobre ganho de capital, devendo ser declarada no rendimento não tributável? Ou trata- se de receita considerado como se da atividade agrícola fosse, já que não há previsão de tributação de imposto de renda ganho de capital?
+8. Por fim, apresenta o seguinte questionamento: 1) A diferença entre o VTN declarado no ano de alienação e o efetivo preço da terra nua alienada se refere a parcela não tributável para fina de imposto de renda sobre ganho de capital, devendo ser declarada no rendimento não tributável? Ou trata-se de receita considerado como se da atividade agrícola fosse, já que não há previsão de tributação de imposto de renda ganho de capital?
 
 FUNDAMENTOS
 
@@ -130,7 +130,7 @@ a) considera-se valor de alienação o VTN declarado no Diat do ano da alienaç�
 
 § 1º, inciso I, da Instrução Normativa RFB nº 84, de 2001);
 
-b) caso não tenha sido apresentado o Diat relativamente ao ano de aquisição ou de alienação, ou a ambos, considera-se como custo de aquisição e como valor de alienação o valor constante nos respectivos documentos de aquisição e de alienação (arts. 10, § 2º, e 19, § 1º, inciso II, da Instrução Normativa RFB nº 84, de 2001). 17. Note-se que o caput do art. 10 da Instrução Normativa SRF nº 84, de 2001, ao referir- se ao “valor da terra nua declarado pelo alienante” (destacou-se), está a se referir ao próprio contribuinte que apura o ganho de capital (e não ao anterior alienante de quem ele adquiriu o imóvel). 18. Tal situação fica bem clara na redação da antiga Instrução Normativa SRF nº 51, de 3 de junho de 1998, cujas disposições foram incorporadas na Instrução Normativa SRF nº 84, de 2001, que a revogou. Assim dispunha a Instrução Normativa anterior (destacou-se):
+b) caso não tenha sido apresentado o Diat relativamente ao ano de aquisição ou de alienação, ou a ambos, considera-se como custo de aquisição e como valor de alienação o valor constante nos respectivos documentos de aquisição e de alienação (arts. 10, § 2º, e 19, § 1º, inciso II, da Instrução Normativa RFB nº 84, de 2001). 17. Note-se que o caput do art. 10 da Instrução Normativa SRF nº 84, de 2001, ao referir-se ao “valor da terra nua declarado pelo alienante” (destacou-se), está a se referir ao próprio contribuinte que apura o ganho de capital (e não ao anterior alienante de quem ele adquiriu o imóvel). 18. Tal situação fica bem clara na redação da antiga Instrução Normativa SRF nº 51, de 3 de junho de 1998, cujas disposições foram incorporadas na Instrução Normativa SRF nº 84, de 2001, que a revogou. Assim dispunha a Instrução Normativa anterior (destacou-se):
 
 **Art. 1º** Para efeito do disposto nos arts. 8º e 16, § 1º, da Instrução Normativa SRF nº 048, de 26 de maio de 1998, a apuração de ganho de capital, na alienação de imóvel rural, por contribuinte que não houver apresentado o Documento de Informação e Apuração do Imposto sobre a Propriedade Territorial Rural - DIAT, relativo ao ano da alienação ou da aquisição, ou a ambos, far-se-á mediante a
 

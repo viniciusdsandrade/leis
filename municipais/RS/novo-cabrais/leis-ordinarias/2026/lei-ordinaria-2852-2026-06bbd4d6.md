@@ -23,7 +23,7 @@ Providências.
 MAIQUEL ANDRIEL SECKLER BUTZKE, Prefeito Municipal
 de Novo Cabrais, em exercício, Estado do Rio Grande do Sul, no uso
 de suas atribuições e com base do disposto no artigo 57, Inciso IV, da
-Lei Orgânica do Municí-pio de Novo Cabrais, faz saber que a Câmara
+Lei Orgânica do Município de Novo Cabrais, faz saber que a Câmara
 Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 Art. 1º - Fica o Poder Executivo autorizado a contratar 01(um)
 Técnico em Informática, para atender a necessidade temporária de

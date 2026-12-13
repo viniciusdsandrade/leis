@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136938
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136938/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136938"
-sha256_texto: "f3630e964a99284d4bfc79585a37bc3101b3d8dcf74bd38315c0f832b7c3089a"
+sha256_texto: "8a6cd6146ba9f45db3a6268f7a2e44c3122c94e4d8fddf88f97a022f557a7b2f"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 64, de 26 de março de 2024
@@ -106,7 +106,7 @@ LEI 13.467/2017. TRANSCENDÊNCIA NÃO CONFIGURADA. INTERVALO
 
 INTERJORNADAS. TURNOS ININTERRUPTOS DE REVEZAMENTO. PETROLEIRO. LEI 5.811/1972. A jurisprudência desta Corte Superior consolidou o entendimento de que a Lei 5.811/72, ao regulamentar a duração do trabalho da categoria dos petroleiros, nada dispôs acerca do intervalo interjornadas, motivo pelo qual é aplicável à hipótese o disposto no artigo 66 da CLT, o qual assegura ao empregado o período mínimo de onze horas consecutivas para descanso entre duas jornadas de trabalho, e que, portanto, a ausência de concessão do intervalo interjornadas aos petroleiros enseja o pagamento das horas suprimidas como extras, nos termos da Súmula 110 e da Orientação Jurisprudencial 355 da SBDI-1, ambas do TST. Decisão regional em sintonia com a jurisprudência iterativa, notória e atual desta Corte. (...) (TST, Ag-AIRR - 1066-61.2017.5.05.0161, Relator Desembargador Convocado: Fábio Túlio Correia Ribeiro, Data de Julgamento: 25/10/2023, 6ª Turma, Data de Publicação: DEJT 27/10/2023) (os grifos não constam do original)
 
-22. Para ratificar o entendimento exposto até aqui, serão analisados a seguir os dispositivos do CTN, que tratam da tributação pelo imposto sobre a renda. 23. O art. 113 estabelece que a obrigação tributária pode ser principal ou acessória. Diz- se principal a de caráter pecuniário, estabelecida em lei, e que surge a partir da ocorrência do fato gerador. Veja a íntegra do seu comando:
+22. Para ratificar o entendimento exposto até aqui, serão analisados a seguir os dispositivos do CTN, que tratam da tributação pelo imposto sobre a renda. 23. O art. 113 estabelece que a obrigação tributária pode ser principal ou acessória. Diz-se principal a de caráter pecuniário, estabelecida em lei, e que surge a partir da ocorrência do fato gerador. Veja a íntegra do seu comando:
 
 **Art. 113.** A obrigação tributária é principal ou acessória.
 

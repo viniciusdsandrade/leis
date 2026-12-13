@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a constru ir un prédio destinado a Coletoria Estadual de São João do Cariri.
 
-**Art. 2º** - Fica igualmente autorisado o Govêrno do Estado a abrir pela Secretaria competente un crédito especial de até ($ 500.000,00 (quinhentos mil cruzeiros) para ocorrer as despesas à construção do referi- do predio.
+**Art. 2º** - Fica igualmente autorisado o Govêrno do Estado a abrir pela Secretaria competente un crédito especial de até ($ 500.000,00 (quinhentos mil cruzeiros) para ocorrer as despesas à construção do referido predio.
 
 **Art. 3º** - Esta lei entrará em vigor na data de sua publi cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 12 de (utubro de 1961; 72º da Proclamação da República. eare sane
 

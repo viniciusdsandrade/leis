@@ -19,7 +19,7 @@ baixado_em: 2026-10-13
 
 Faço saber que o Poder Legislativo decreta e eu
 
-Art. Unico - Fica o Executivo autorizado a con- ceder o auxilio de 0$ 40.000,00 (quarenta mil cruzeiros), destinado ao custeio das despesas com a realização do 12 Congresso de Profes- sores Secundários do Nordeste, a ter lugar na cidade de Campina Gran de, em Janeiro de 1953. Palácio do Govêrno do Estado da Paraíba, em Jo- ão Pessoa, 22 de agôsto de 1952; 648 da Proclamação da Repúblioa.
+Art. Unico - Fica o Executivo autorizado a conceder o auxilio de 0$ 40.000,00 (quarenta mil cruzeiros), destinado ao custeio das despesas com a realização do 12 Congresso de Professores Secundários do Nordeste, a ter lugar na cidade de Campina Gran de, em Janeiro de 1953. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de agôsto de 1952; 648 da Proclamação da Repúblioa.
 
 Joao Jurema
 
@@ -31,7 +31,7 @@ Art. 1i - Fica e Govêrno do Estado autorizado a abrir o crédito especial no va
 
 - 73 -
 
-**Art. 22** - A presente Lei entrará em vigor a par- tir da sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de agôsto de 1952; 642 da Proclamação da República.
+**Art. 22** - A presente Lei entrará em vigor a partir da sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de agôsto de 1952; 642 da Proclamação da República.
 
 João Jurema
 
@@ -39,6 +39,6 @@ João Jurema
 
 LEI Nº 773, de 22 de agôsto de 1952. Abre o crédito especial de ...... G$ 50.000,00 para fim que especifica.
 
-Art. Único - Autoriza o Poder Executivo a abrir o crédito especial de 0$ 50.000,00 (cinquenta mil cruzeiros), desti nado a auxiliar a realização da 7ª Assembléia de Geógrafos Brasilei rOS. Palácio do Govêrno do Estado da Paraiba, em Jo- ao Pessoa, 22 de agôsto de 1952; 642 da Proclamação da República.
+Art. Único - Autoriza o Poder Executivo a abrir o crédito especial de 0$ 50.000,00 (cinquenta mil cruzeiros), desti nado a auxiliar a realização da 7ª Assembléia de Geógrafos Brasilei rOS. Palácio do Govêrno do Estado da Paraiba, em Joao Pessoa, 22 de agôsto de 1952; 642 da Proclamação da República.
 
 João Jurena

@@ -29,7 +29,7 @@ Art. 1" Fica instituída a Região Metropolitana de Campina Grande, integrada pe
 
 **§ 1°** As despesas com a manutenção do Conselho Administrativo deverão constar em dotações próprias no orçamento de cada município participaute da Região Metropolitaua.
 
-**§ 2°** O Conselho Administrativo terá apoio técnico- administrativo da SUPLAN, da Secretaria de Estado de Plauejamento e Gestão, Secretaria de Estado da Educação e Cultura, Secretaria de Estado da Saúde, no que
+**§ 2°** O Conselho Administrativo terá apoio técnico-administrativo da SUPLAN, da Secretaria de Estado de Plauejamento e Gestão, Secretaria de Estado da Educação e Cultura, Secretaria de Estado da Saúde, no que
 
 couber, executando as decisões do Conselho.
 

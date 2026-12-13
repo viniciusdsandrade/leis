@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149975
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149975/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149975"
-sha256_texto: "14db0d16f3812e472d2522284e6fc944dbf1c6a636f3fbed82e2e34b33653540"
+sha256_texto: "3b657f204f780d73c255643b7dc520fec4aa9284a0a5316b0b8cf0c33fd87010"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 40, de 16 de março de 2026
@@ -99,7 +99,7 @@ pode ser considerado despesa de custeio necessária à percepção da receita e 
 
 14. Conforme acima demonstrado, a RFB já firmou o entendimento de que o valor pago
 
-a título de aluguel dos imóveis utilizados para o funcionamento da serventia extrajudicial pode ser considerado despesa de custeio necessária à percepção da receita e à manutenção da fonte produtora, mesmo na hipótese de o aluguel ser pago a empresa que tenha como um de seus sócios o titular do serviço notarial. Assinalou, em complemento, que o valor pago a título de aluguel deve ser condizente com os valores praticados pelo mercado, estar devidamente escriturado em livro- caixa e, ainda, ser comprovado mediante a apresentação de documentação hábil e idônea. 15. Resta, no entanto, que seja elucidado aspecto não abordado na Solução de Consulta Cosit nº 329, de 2018, qual seja, o fato de se tratar de uma sociedade limitada unipessoal - SLU a pessoa jurídica locadora do imóvel em que os serviços da serventia extrajudicial são prestados. Vejamos, nesse contexto, a legislação fiscal e a societária a ser aplicada no caso em baila: RIR/2018
+a título de aluguel dos imóveis utilizados para o funcionamento da serventia extrajudicial pode ser considerado despesa de custeio necessária à percepção da receita e à manutenção da fonte produtora, mesmo na hipótese de o aluguel ser pago a empresa que tenha como um de seus sócios o titular do serviço notarial. Assinalou, em complemento, que o valor pago a título de aluguel deve ser condizente com os valores praticados pelo mercado, estar devidamente escriturado em livro-caixa e, ainda, ser comprovado mediante a apresentação de documentação hábil e idônea. 15. Resta, no entanto, que seja elucidado aspecto não abordado na Solução de Consulta Cosit nº 329, de 2018, qual seja, o fato de se tratar de uma sociedade limitada unipessoal - SLU a pessoa jurídica locadora do imóvel em que os serviços da serventia extrajudicial são prestados. Vejamos, nesse contexto, a legislação fiscal e a societária a ser aplicada no caso em baila: RIR/2018
 
 ##### Seção II Das despesas escrituradas no livro-caixa
 

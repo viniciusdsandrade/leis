@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153729
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153729/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153729"
-sha256_texto: "49fc2e4b1b89fee52c2941f0359f0be2f5eda0f8a4bf129f2638c50b2d5481dc"
+sha256_texto: "777de3db2db3fd28daa88fa4a3843f18b9322747929a3252a446d85f3fbd7d2f"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -72,7 +72,7 @@ A presente posição compreende os medicamentos constituídos por produtos mistu
 
 b) Acondicionados para venda a retalho para usos terapêuticos ou profiláticos. Consideram-se como tais os produtos (por exemplo, o bicarbonato de sódio e o pó de tamarindo) que, em virtude do seu acondicionamento e principalmente da presença, sob qualquer forma, de indicações apropriadas (natureza da enfermidade contra a qual devem ser ministrados, modo de usar, posologia, etc.), deixem clara a destinação para venda direta aos utilizadores (particulares, hospitais, etc.), sem novo acondicionamento, para os fins acima referidos.
 
-Estas indicações (em qualquer língua) podem constar no próprio recipiente ou embalagem, nos prospectos juntos ao produto ou de qualquer outro modo, não sendo suficiente a simples menção do seu grau de pureza (farmacêutico ou outro) para classificá- lo nesta posição.
+Estas indicações (em qualquer língua) podem constar no próprio recipiente ou embalagem, nos prospectos juntos ao produto ou de qualquer outro modo, não sendo suficiente a simples menção do seu grau de pureza (farmacêutico ou outro) para classificá-lo nesta posição.
 
 (Negritou-se)
 

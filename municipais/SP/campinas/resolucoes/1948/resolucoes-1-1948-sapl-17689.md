@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/17689"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1948/17689/17689_texto_integral.pdf"
 sha256_fonte: "403179ed7c01bed324a834d900d5e7e645de8442f5d042f51cf620e767f5ba4f"
-sha256_texto: "c630a1af264697d805ff475446ad443e3e3d1873e8da3f35413756f7fe43de3d"
+sha256_texto: "0339519574b0d6d0a170b76718b4f7296c271cba3534be4146f48db5b752f0f9"
 baixado_em: "2026-10-30"
 ---
 
@@ -43,7 +43,7 @@ VII - Declarar vagos os lugares dos vereadores, por falecimento, renúncia ou pe
 
 VIII - Autorizar ou denegar licença para formação de culpa, às autoridades policiais e da Justiça, contra vereadores a quem se atribuam crimes;
 
-IX - Criar e extinguir os cargos municipais nos têrmos da Lei Orgânica dos Municípios, regular- lhes as atribuições e fixar-lhes os vencimentos,
+IX - Criar e extinguir os cargos municipais nos têrmos da Lei Orgânica dos Municípios, regular-lhes as atribuições e fixar-lhes os vencimentos,
 
 X - Decretar os impostos, taxas, emolumentos e outras fontes e receita, regulando a época e a forma de lançamento e arrecadação.
 

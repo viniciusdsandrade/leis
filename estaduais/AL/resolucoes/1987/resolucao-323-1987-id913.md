@@ -19,7 +19,7 @@ VIvI ESTADO DE ALAGOAS ASSEMBLEIA LEGISLATIN/ ESTADUAL RESOLUÇÃO N.º 323 de 1
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Regislativo decreta e promulga a seguinte resolução:
 
-**Art. 1º** - As operações de crédito, criação de carjos, fixação ou rea- justes de vencimentos, salários e vantagens, abertura de créditos especiais e conces são de subvenções e auxílios, de interesse do Estado, subordina -se às normas fixa - das nesta Resolução.
+**Art. 1º** - As operações de crédito, criação de carjos, fixação ou reajustes de vencimentos, salários e vantagens, abertura de créditos especiais e conces são de subvenções e auxílios, de interesse do Estado, subordina -se às normas fixa - das nesta Resolução.
 
 Parágrafo Único - Subordinam-se, também, ao disposto nesta Resolução' as operações de crédito realizadas pelos municípic: e as que figuram como interve - nientes as autarquias, fundações, empresas púbiicas e sociedades de economia mista ' estaduais.
 
@@ -33,13 +33,13 @@ III - o dispêndio anual com a respectiva liquidação, compreen dendo principal
 
 **§ 1º** - Para os efeitos desta Resolução, compreende-se como dívida con solidada toda e i alquer obrigação contraida pelo Estado e Municípios, em decorrên - cia de financiamo tos ou empréstimos, mediante a celebração de contratos, emissão e aceite de títulos ou concessão de quaisquer garantias, que representem compromisso' assumido em um exo cício subsequente.
 
-**§ 2** - Na apuração dos limites fixados nos ítens I.II é JII deste Ar- tigo, será deduzido la receita o valor correspondente às operações de crédito.
+**§ 2** - Na apuração dos limites fixados nos ítens I.II é JII deste Artigo, será deduzido la receita o valor correspondente às operações de crédito.
 
-**§ 3º** . A receita líquida apurada nos termos do parágrafo antelior se- rá corrida, mensalmente, através de índice aplicável à espécie.
+**§ 3º** . A receita líquida apurada nos termos do parágrafo antelior será corrida, mensalmente, através de índice aplicável à espécie.
 
 ASSEMBLÉIA LEGISLATIVA ESTADUAL. F1.02
 
-Art. 3r - Os limites fixador no art. ? não se aplicam às operações de crédito contratadas pilo Estado e Municípios com recursos provenientes do Fundo Nacio nal de Apoio ao Desem olvimento Urbano (FNDU), do Fundo de Apoio ao Desenvolvimen :o • Social (FAS) e da Caix; Econômica Federal (CEF), e, bem assim, às operações de críli- to para a antecipação da receita autorizada no orçamento anual, que não poderão exce- der a 25% (vinte e cinco por cento) da receita estimada para o exercício financeiro e serão obrigatoriamente liquidadas até 30 (trinta) dias depois do encerramento deste.
+Art. 3r - Os limites fixador no art. ? não se aplicam às operações de crédito contratadas pilo Estado e Municípios com recursos provenientes do Fundo Nacio nal de Apoio ao Desem olvimento Urbano (FNDU), do Fundo de Apoio ao Desenvolvimen :o • Social (FAS) e da Caix; Econômica Federal (CEF), e, bem assim, às operações de críli- to para a antecipação da receita autorizada no orçamento anual, que não poderão exceder a 25% (vinte e cinco por cento) da receita estimada para o exercício financeiro e serão obrigatoriamente liquidadas até 30 (trinta) dias depois do encerramento deste.
 
 **§ 1º** - O dispêndio mensal com a liquidação das operações de crédito cara antecipação da reccita, compreendendo o principal e acessórios, não poderá ser supe - rior a 5% (cinco por cento) da receita orçamentária do exercício.
 
@@ -49,11 +49,11 @@ Art. 3r - Os limites fixador no art. ? não se aplicam às operações de crédi
 
 Parágrafo Único - Respeitados os limites fixados no irt.2º desta Lesolu - ção, não se aplica a proibição contida neste artigo às operações de crédito que objetivem financiar a aquisição de máquinas, equipamentos e implementos agrícolas ou de máquinas e equipanentos rodoviários.
 
-**Art. 5º** - Os pedidos de autorização para as operações de crédito; criação ' de cargos, fixação ou reajuste de vencimentos, salários e vantages, abertura de créditos especiais e concessão de subvenções e auxílios deverão ser encaminhados, à Assembléia Le- gislativa Estadual, através de mensagem fundamentada e devidamente instruida com documen- tos hábeis elaborados pelas entidades interessadas, com os pronunciamentos conclusivos ' dos seguintes órgãos, no âmbito estadual;: a - Secretaria de Planejamento b - Secretaria da Fazenda
+**Art. 5º** - Os pedidos de autorização para as operações de crédito; criação ' de cargos, fixação ou reajuste de vencimentos, salários e vantages, abertura de créditos especiais e concessão de subvenções e auxílios deverão ser encaminhados, à Assembléia Legislativa Estadual, através de mensagem fundamentada e devidamente instruida com documentos hábeis elaborados pelas entidades interessadas, com os pronunciamentos conclusivos ' dos seguintes órgãos, no âmbito estadual;: a - Secretaria de Planejamento b - Secretaria da Fazenda
 
 Parágrafo Único - No âmbito de sua competência, os órgãos acima nominados' acostarão, às suas exposições de motivos conforme o caso, as peças a seguir arroladas: a - capacidade de endividamento do Estado, através de quadros analíticos; b - d nonstrativo do déficit ou superavit financeiro;
 
-c - d nonstrativo da receita e da despesa estimadas e executadas, no pe - ·\_ ›d0; a - de estrativo do excesso de arrecadação, destacando os recursos já cor rometidos e os não comprometidos; e - pre isão e total do comprometimento das quotas-parte do Fundo de Par - tici ação dos Estados e outros assemelhados; f - demonstrativo dos débitos para com os fornecedores entidades prestadoras de serviços, estabelecimentos creditícios, encargos sociais, previden- ciários e fiscais; g - origen dos recurcos orçamentários para cobertuta de despesas adicia nais.
+c - d nonstrativo da receita e da despesa estimadas e executadas, no pe - ·\_ ›d0; a - de estrativo do excesso de arrecadação, destacando os recursos já cor rometidos e os não comprometidos; e - pre isão e total do comprometimento das quotas-parte do Fundo de Par - tici ação dos Estados e outros assemelhados; f - demonstrativo dos débitos para com os fornecedores entidades prestadoras de serviços, estabelecimentos creditícios, encargos sociais, previdenciários e fiscais; g - origen dos recurcos orçamentários para cobertuta de despesas adicia nais.
 
 F1.03
 

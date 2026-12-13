@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.623 de 6 de dezembro de 19 56 Eleva, padrão de cargo pú- blico e da outras providencias.
+LEI N. 1.623 de 6 de dezembro de 19 56 Eleva, padrão de cargo público e da outras providencias.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -27,6 +27,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 3°** - As despesas decorrentes da presente le1 correrão por conta do crédito especial a que se refere o artigo 1l, da lei n° 1516, de 3 de agosto de 1956.
 
-**Art. 4°** - Revogam-se as disposições em contra- rio. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 6 de dezembro de 1956, 68ª da Proclamação da Republica.
+**Art. 4°** - Revogam-se as disposições em contrario. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 6 de dezembro de 1956, 68ª da Proclamação da Republica.
 
 PUBLICADA NO DIARIO OFICIAL DE 7-DEZEMBRO-1956. GABINETE CIVIL, 7-DEZEMBRO-1956.

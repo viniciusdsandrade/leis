@@ -29,21 +29,21 @@ I - Ao Norte e Leste , com o Distrito de Santo An dré , começando na Foz d o R
 
 II - A Leste, com o Município de são João do Cari ri, começando na foz do Riacho dos Cordeiros no Rio Taperoá , daí por uma linha reta vai à foz do Riacho Mondubim no Riacho Quixaba , segue por es t e riacho à montante até sua nascente ;
 
-III - Ao Sul , com o Município de Serra Branca , co- meçando na nascente do Riacho Quixaba , daí segue pela rodovia PB- 216 , são José dos Cordeiros/ são João do Cariri , segue por esta até se u cruzamento com o Riacho do Farias daí por uma l inha reta até a foz do Riacho do Franco no Rio dos Cordeiros;~
+III - Ao Sul , com o Município de Serra Branca , começando na nascente do Riacho Quixaba , daí segue pela rodovia PB- 216 , são José dos Cordeiros/ são João do Cariri , segue por esta até se u cruzamento com o Riacho do Farias daí por uma l inha reta até a foz do Riacho do Franco no Rio dos Cordeiros;~
 
 ·1 ·~~ .O61 .. \_\_ç; .5 . s.,,.~ ;; t:1 :-: C!•/! l. . '.·. ~11\_ lJ . . . . · - ':..DOJ. ~ ·- ~ ·
 
 Fl . 02
 
-IV - A Oeste , com o Município de São José dos Cordei r os, começando na foz do Riacho do Franco no Rio dos Cor deiros segue por uma linha reta até o Pico da Serra do Ca l umbé , por o u tra linha reta vai ao centro da Lagoa do Meio, daí por outra li- nha reta vai à foz do Riacho da Marcação no Riacho do Livramento ; com o Município de Taperoá , começa na foz do Riacho Ma r cação no Riacho Livramento , segue este Riacho à jusante até a foz do Riacho da Tocaia, segue por este riacho à montanha até a foz do Riacho Marco , segue por este riacho à mon tanha até sua nascente, daí por uma linha reta até a foz do Riacho do Garrote no Rio Taperoá.
+IV - A Oeste , com o Município de São José dos Cordei r os, começando na foz do Riacho do Franco no Rio dos Cor deiros segue por uma linha reta até o Pico da Serra do Ca l umbé , por o u tra linha reta vai ao centro da Lagoa do Meio, daí por outra linha reta vai à foz do Riacho da Marcação no Riacho do Livramento ; com o Município de Taperoá , começa na foz do Riacho Ma r cação no Riacho Livramento , segue este Riacho à jusante até a foz do Riacho da Tocaia, segue por este riacho à montanha até a foz do Riacho Marco , segue por este riacho à mon tanha até sua nascente, daí por uma linha reta até a foz do Riacho do Garrote no Rio Taperoá.
 
-**Art. 20** - O Município de Pariri fica inte- grado a Comarca de Serra Branca.
+**Art. 20** - O Município de Pariri fica integrado a Comarca de Serra Branca.
 
-**Art. 3o** - A instalação do Município dar - se - á em lO de janeiro, com a posse do Prefeito , Vice - Prefeito e Verea dores , eleitos e m p l eito direto e simultâneo com os demais municí- pios do Pais .
+**Art. 3o** - A instalação do Município dar - se - á em lO de janeiro, com a posse do Prefeito , Vice - Prefeito e Verea dores , eleitos e m p l eito direto e simultâneo com os demais municípios do Pais .
 
 Art . 40 - Esta Lei entra em vigor na data de sua publicação .
 
-Ar t . so - Revogam- se as di s po s ições em con - t rário .
+Ar t . so - Revogam-se as di s po s ições em con - t rário .
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 29 de abr i l de 1994;1060 da Proclamaçã o da República .
 

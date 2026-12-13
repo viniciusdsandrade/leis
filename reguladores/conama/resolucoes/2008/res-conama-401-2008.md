@@ -126,7 +126,7 @@ II - a advertência sobre os riscos à saúde humana e ao meio ambiente; e
 
 III - a necessidade de, após seu uso, serem devolvidos aos revendedores ou à rede de assistência técnica autorizada para repasse aos fabricantes ou importadores.
 
-**Parágrafo único.** No caso de importação, as informações de que trata este artigo constituem- se pré-requisito para o desembaraço aduaneiro. (Revogado pela Resolução nº 424/2010)
+**Parágrafo único.** No caso de importação, as informações de que trata este artigo constituem-se pré-requisito para o desembaraço aduaneiro. (Revogado pela Resolução nº 424/2010)
 
 **Art. 17.** Os fabricantes, importadores, distribuidores, comerciantes destas pilhas e baterias, ou de produtos que as contenham para seu funcionamento, serão incentivados, em parceria com o poder público e sociedade civil, a promover campanhas de educação ambiental, bem como pela veiculação de informações sobre a responsabilidade pós-consumo e por incentivos à participação do consumidor neste processo.
 

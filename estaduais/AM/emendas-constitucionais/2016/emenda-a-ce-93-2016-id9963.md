@@ -21,7 +21,7 @@ A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma estabe
 
 EMENDA CONSTITUCIONAL:
 
-**Art. 1.º** Modifica o Capítulo XV da Constituição do Estado do Amazonas, acrescentando- lhe nova temática e as Seções I, II e III, devidamente nomeadas, passando a vigorar com a seguinte redação: “CAPÍTULO XV DA HABITAÇÃO E DO SANEAMENTO BÁSICO
+**Art. 1.º** Modifica o Capítulo XV da Constituição do Estado do Amazonas, acrescentando-lhe nova temática e as Seções I, II e III, devidamente nomeadas, passando a vigorar com a seguinte redação: “CAPÍTULO XV DA HABITAÇÃO E DO SANEAMENTO BÁSICO
 
 ##### SEÇÃO I DISPOSIÇÃO GERAL SESSÃO II DA HABITAÇÃO
 

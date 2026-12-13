@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 2.736 , de 2 de de 19 62 JANEIRO Considera de utilidade pública, concede subvenção e dá outras provi- dências.
+LEI N.° 2.736 , de 2 de de 19 62 JANEIRO Considera de utilidade pública, concede subvenção e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica reconhecido de utilidade pública o Sindicato dos Contabilistas do Estado da Paraíba, com séde nesta Capital, ao qual floa igualmente concedida uma subven- çao anual de G$36.000,00(trinta e seis m11 cruzeiros) pagá - vel em prestaçoes mensais de G$3.000,00(três nil cruzeiros).
+**Art. 18** - Fica reconhecido de utilidade pública o Sindicato dos Contabilistas do Estado da Paraíba, com séde nesta Capital, ao qual floa igualmente concedida uma subvençao anual de G$36.000,00(trinta e seis m11 cruzeiros) pagá - vel em prestaçoes mensais de G$3.000,00(três nil cruzeiros).
 
 **Art. 2º** - Fica aberto, pela Secretaria das F1 - nanças o crédito especial de 0$36.000,00(trinta e seis mil cruzeiros) para cumprimento desta Lei, no exercício de 1960, próximo vindouro.
 
-Art. 3ª - Esta Lei entrará em vigor no dia 1º de janeiro de 1960, revogadas as disposições em contrário. Palácio do Govêrno do Estado de Paraíba, em João Pessoa, 2 de Janeiroro de 1962; 732 da Proclamação da/ Repú- blica.
+Art. 3ª - Esta Lei entrará em vigor no dia 1º de janeiro de 1960, revogadas as disposições em contrário. Palácio do Govêrno do Estado de Paraíba, em João Pessoa, 2 de Janeiroro de 1962; 732 da Proclamação da/ República.

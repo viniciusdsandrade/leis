@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N.º 5.427 , de 16 de julho de 19 91
 
-Reconhe ce de Utilidad e Pública o Clu- be de Mães "MARIA CECfLIA DE SOUZA" e dá outras providê ncias.
+Reconhe ce de Utilidad e Pública o Clube de Mães "MARIA CECfLIA DE SOUZA" e dá outras providê ncias.
 
 O GOVERNADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** - Fica reconhe cida de Utilidad e Pública o Clube de Mães "MARIA CECfLIA DE SOUZA" com sede e foro na cidade de Jericó, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação .
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação .
 
 **Art. 30** - Revogam -se as disposiç ões em contrár io.
 

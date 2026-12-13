@@ -23,6 +23,6 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial de cinquenta mil cruzeiros $ 50.000,00, destinado ao pagamento de dívidas provenientes do enterramento de indigentes e ocorrer, no presente exercício, com essa despesa.
 
-**Art. 20** - Revogam-se as disposições em contrá- rio. Palácio do Govêrno do Estado da Paraiba, em Jg ão Pessoa, 16 de dezembro de 1955, 67º da Proclamação da Repúb11- ca •
+**Art. 20** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em Jg ão Pessoa, 16 de dezembro de 1955, 67º da Proclamação da Repúb11- ca •
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, /2O-dezempro-1955

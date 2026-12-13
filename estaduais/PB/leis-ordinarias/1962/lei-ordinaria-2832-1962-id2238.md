@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 1962
 
-LEI N.° 2.832 , de 23 de abril Faz doação de próprio do esta- do à decola Comercial Cariris, da cida- de de S. Joao do Cariri.
+LEI N.° 2.832 , de 23 de abril Faz doação de próprio do estado à decola Comercial Cariris, da cidade de S. Joao do Cariri.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 18** - Fica autorizado o Chefe do Executi vo a fazer doaçno do antico edifício da Cadeia Pública à Escola Comercial Cariris, da cidade de S. João do Cariri.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de abril de 1962; 742 da Proclamação da Re- pública. redia
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de abril de 1962; 742 da Proclamação da República. redia
 
 PUBLICADO NO D. OFICIAL DESTA DATA → 1362

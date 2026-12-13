@@ -29,9 +29,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 sionistas.
 
-**Art. 49** - O abono previsto nesta Lei não servirá de ba- se-de-cálculo para a concessão de qualquer vantagem.
+**Art. 49** - O abono previsto nesta Lei não servirá de base-de-cálculo para a concessão de qualquer vantagem.
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publi- cação, retroagindo seus efeitos financeiros ao dia 19 de outubro de 1991.
+**Art. 59** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos financeiros ao dia 19 de outubro de 1991.
 
 **Art. 69** - Revogam-se as disposições em contrário.
 

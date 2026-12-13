@@ -21,9 +21,9 @@ DECRETO LEGISLATIVO N° 692, DE 5 DE ABRIL DE 2017.
 
 Susta os efeitos do artigo 5° da Portaria n° 1.254/GAB/SEJUS, de 31 de novembro de 2015, que "Dispõe sobre a jornada de trabalho da Secretaria de Estado de Justiça - SEJUS."
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica sustado, nos termos do artigo 29, inciso XIX da Constituição do Es- tado de Rondônia, o artigo 5° da Portaria n? 1.254/GAB/SEJUS, de 31 de novembro de 2015, que "Dispõe sobre jornada de trabalho da Secretaria de Estado de Justiça- SEJUS," regulamentando a escala de plantão dos servidores Agentes Penitenciários e Sócio educadores.
+**Art. 1°.** Fica sustado, nos termos do artigo 29, inciso XIX da Constituição do Estado de Rondônia, o artigo 5° da Portaria n? 1.254/GAB/SEJUS, de 31 de novembro de 2015, que "Dispõe sobre jornada de trabalho da Secretaria de Estado de Justiça- SEJUS," regulamentando a escala de plantão dos servidores Agentes Penitenciários e Sócio educadores.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

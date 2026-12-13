@@ -59,7 +59,7 @@ II - a despesa de transferência em favor de entidade pública ou privada, legal
 
 **Parágrafo único** - As importâncias com que forem reabertas as contas serão consideradas cotas liberadas no exercício vigente e atenderão, primeiramente, à liquidação dos resíduos passivos.
 
-**Art. 60** - As despesas com subvenções sociais são empenhaveis em favor das entidades beneficiárias, a requerimento destas, dentro do próprio exercício fi- nanceiro a que pertençam e desde que apresente a documentação exigida pela lei.
+**Art. 60** - As despesas com subvenções sociais são empenhaveis em favor das entidades beneficiárias, a requerimento destas, dentro do próprio exercício financeiro a que pertençam e desde que apresente a documentação exigida pela lei.
 
 **Parágrafo único** - Não se concederá ou pagará, conforne o caso, subvenção ' social a instituição que:
 
@@ -69,13 +69,13 @@ II - não tenha sido fundada, organizada e registrada no órgão competen te de 
 
 III - não tenha prestado contas da aplicação de subvenção ordinária ou extraordinária anteriormente recebida, acompanhada do balanço do exercício;
 
-IV - não tenha sido considerada em condições de funcionamento satisfa- tório pelo órgão competente de fiscalização;
+IV - não tenha sido considerada em condições de funcionamento satisfatório pelo órgão competente de fiscalização;
 
 V - não tenha feito prova de regularidade do mandato de sua diretoria.
 
-**Art. 70** - Ficam anuladas as inscrições de despesas em restos a pagar ante- riores ao exercício de 1967, não pagas até a data da vigência desta Lei-Delegada, levando-se à conta patrimonial a variação decorrente das baixas.
+**Art. 70** - Ficam anuladas as inscrições de despesas em restos a pagar anteriores ao exercício de 1967, não pagas até a data da vigência desta Lei-Delegada, levando-se à conta patrimonial a variação decorrente das baixas.
 
-**Art. 80** - Os pagamentos que vierem a ser requeridos pelos credores, após as baixas de que trata o artigo anterior; serão devidamente apurados, e, reconheci- da a dívida pelo ordenador da despesa, caberá ao Secretário das Finanças autori- zar o restabelecimento da inscrição para atender ao compromisso.
+**Art. 80** - Os pagamentos que vierem a ser requeridos pelos credores, após as baixas de que trata o artigo anterior; serão devidamente apurados, e, reconhecida a dívida pelo ordenador da despesa, caberá ao Secretário das Finanças autorizar o restabelecimento da inscrição para atender ao compromisso.
 
 **Parágrafo único** - Aplicam-se as disposições dêste artigo aos processos em curso na data da vigência desta Lei-Delegada, sôbre os pagamentos já requeridos.
 
@@ -85,7 +85,7 @@ Art. 9g - Revogadas as disposições em contrário, a presente Lei-Delegada entr
 
 **Parágrafo único** - As importâncias com que forem reabertas as contas serão consideradas cotas liberadas no exercício vigente e atenderão, primeiramente, à liquidação dos resíduos passivos.
 
-**Art. 60** - As despesas com subvenções sociais são empenhaveis em favor das entidades beneficiárias, a requerimento destas, dentro do próprio exercício fi- nanceiro a que pertençam e desde que apresente a documentação exigida pela lei.
+**Art. 60** - As despesas com subvenções sociais são empenhaveis em favor das entidades beneficiárias, a requerimento destas, dentro do próprio exercício financeiro a que pertençam e desde que apresente a documentação exigida pela lei.
 
 **Parágrafo único** - Não se concederá ou pagará, conforne o caso, subvenção ' social a instituição que:
 
@@ -95,13 +95,13 @@ II - não tenha sido fundada, organizada e registrada no órgão competen te de 
 
 III - não tenha prestado contas da aplicação de subvenção ordinária ou extraordinária anteriormente recebida, acompanhada do balanço do exercício;
 
-IV - não tenha sido considerada em condições de funcionamento satisfa- tório pelo órgão competente de fiscalização;
+IV - não tenha sido considerada em condições de funcionamento satisfatório pelo órgão competente de fiscalização;
 
 V - não tenha feito prova de regularidade do mandato de sua diretoria.
 
-**Art. 70** - Ficam anuladas as inscrições de despesas em restos a pagar ante- riores ao exercício de 1967, não pagas até a data da vigência desta Lei-Delegada, levando-se à conta patrimonial a variação decorrente das baixas.
+**Art. 70** - Ficam anuladas as inscrições de despesas em restos a pagar anteriores ao exercício de 1967, não pagas até a data da vigência desta Lei-Delegada, levando-se à conta patrimonial a variação decorrente das baixas.
 
-**Art. 80** - Os pagamentos que vierem a ser requeridos pelos credores, após as baixas de que trata o artigo anterior; serão devidamente apurados, e, reconheci- da a dívida pelo ordenador da despesa, caberá ao Secretário das Finanças autori- zar o restabelecimento da inscrição para atender ao compromisso.
+**Art. 80** - Os pagamentos que vierem a ser requeridos pelos credores, após as baixas de que trata o artigo anterior; serão devidamente apurados, e, reconhecida a dívida pelo ordenador da despesa, caberá ao Secretário das Finanças autorizar o restabelecimento da inscrição para atender ao compromisso.
 
 **Parágrafo único** - Aplicam-se as disposições dêste artigo aos processos em curso na data da vigência desta Lei-Delegada, sôbre os pagamentos já requeridos.
 

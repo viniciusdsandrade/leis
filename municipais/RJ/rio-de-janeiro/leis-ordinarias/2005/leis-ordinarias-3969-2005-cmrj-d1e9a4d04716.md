@@ -13,7 +13,7 @@ versao_texto: "texto integral HTML da base de legislação da Câmara Municipal 
 fonte: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D1E9A4D04716C9FE032576AC0072EB58?OpenDocument"
 fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/D1E9A4D04716C9FE032576AC0072EB58?OpenDocument"
 sha256_fonte: "e2e87e92e8bbc2557bcfa8aba98576059635f92b4103b304ac52afa34ec5ab70"
-sha256_texto: "bfe76a6079ef325acfaf621cfe48c0039f26292d0311b4694bf92d17a902db21"
+sha256_texto: "df3a77db0ea3970a8b43a0c1f18bceba9f858ab23de2dee259bfb2bb52b2c988"
 baixado_em: "2026-10-29"
 revogada: null
 ---
@@ -25,7 +25,7 @@ LEI N.º 3.969 DE 31 DE MARÇO DE 2005 LEI REVOGADA *Inclui no Calendário Ofici
 
 **Art. 1.º** Ficam incluídas no Calendário Oficial de Eventos da Cidade do Rio de Janeiro, as Feiras de Solidariedade organizadas pelas paróquias integrantes da Diocese do Rio de Janeiro.
 
-**Art. 2.º** O Poder Executivo Municipal, através de seus organismos competentes, oferecerá a infra- estrutura à realização dos eventos indicados no art. 1º, sem qualquer ônus para os seus promotores, no que se refere a operações que visem a obstrução de vias públicas, reforço de iluminação e coleta do lixo produzido.
+**Art. 2.º** O Poder Executivo Municipal, através de seus organismos competentes, oferecerá a infra-estrutura à realização dos eventos indicados no art. 1º, sem qualquer ônus para os seus promotores, no que se refere a operações que visem a obstrução de vias públicas, reforço de iluminação e coleta do lixo produzido.
 
 **Art. 3.º** Esta Lei entra em vigor na data de sua publicação.
 

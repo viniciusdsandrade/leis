@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 Delegada \_ de 07 demoremilde 1974
 
-Lei N. 49 Dá nova redação à Legisla- ção de Pessoal da Secretaria da Fazenda.
+Lei N. 49 Dá nova redação à Legislação de Pessoal da Secretaria da Fazenda.
 
-O Governador da Estado do Diaui XXXXXXXXXXXXXXXXXXXXXXXXXX%› No uso de suas atribuições legais e com fundamento no ATO INSTITU- CIONAL nº 8, de 2 de abril de 1969 e Resolução n° 122, de 22 de março de 1974, da Assembléia Legislativa do Estado, faz promulgar' a seguinte Lei-Delegada.
+O Governador da Estado do Diaui XXXXXXXXXXXXXXXXXXXXXXXXXX%› No uso de suas atribuições legais e com fundamento no ATO INSTITUCIONAL nº 8, de 2 de abril de 1969 e Resolução n° 122, de 22 de março de 1974, da Assembléia Legislativa do Estado, faz promulgar' a seguinte Lei-Delegada.
 
 **Art. 19** - O artigo 39 da Lei-Delegada n° 94, de 20 de junho de 1973, passa a vigorar com a seguinte redacão:
 

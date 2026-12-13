@@ -25,10 +25,10 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 PUBLICADO NO D. ( DESTA DATA
 
-— 2 - separação de dez (10) metros; ao nascente, em linha curva, a companhando a estrada do Boi Só medindo cento e sessenta e oi to (168) metros, a partir do encontro da citada estrada com a divisa dos terrenos da Polícia Militar até o limite com a gran ja do Dr. Targino Pereira; ao poente, em linha reta, numa ex tensão de cento e sessenta e oito (168) metros, paralela à es trada e equidistante de cem (100) metros, separando dos terre- nos pertencentes ao Estado e que constituem a parte restante da área da antiga Usina Cruz do Peixe.
+— 2 - separação de dez (10) metros; ao nascente, em linha curva, a companhando a estrada do Boi Só medindo cento e sessenta e oi to (168) metros, a partir do encontro da citada estrada com a divisa dos terrenos da Polícia Militar até o limite com a gran ja do Dr. Targino Pereira; ao poente, em linha reta, numa ex tensão de cento e sessenta e oito (168) metros, paralela à es trada e equidistante de cem (100) metros, separando dos terrenos pertencentes ao Estado e que constituem a parte restante da área da antiga Usina Cruz do Peixe.
 
-**Parágrafo único** - Confere-se à Associação Paraiba- na de Imprensa a atribuição de distribuir os lotes, em númer o de quarenta, com os beneficiários, de acôrdo com os critérios a serem fixados pela Assembléia Geral da entidade.
+**Parágrafo único** - Confere-se à Associação Paraibana de Imprensa a atribuição de distribuir os lotes, em númer o de quarenta, com os beneficiários, de acôrdo com os critérios a serem fixados pela Assembléia Geral da entidade.
 
-**Art. 2º** - A área ora doada reverterá, automatica - mente ao Patrimônio do Estado, se, no prazo de três (3) anos, não forem iniciadas as obras de que trata o artigo precedente , sem que assista à entidade beneficiada qualquer direito a inde- nização ou reclamação.
+**Art. 2º** - A área ora doada reverterá, automatica - mente ao Patrimônio do Estado, se, no prazo de três (3) anos, não forem iniciadas as obras de que trata o artigo precedente , sem que assista à entidade beneficiada qualquer direito a indenização ou reclamação.
 
-**Art. 3º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de Dezembro de 1962; 742 da Proclámação da Repúbli- ca • oral
+**Art. 3º** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de Dezembro de 1962; 742 da Proclámação da República • oral

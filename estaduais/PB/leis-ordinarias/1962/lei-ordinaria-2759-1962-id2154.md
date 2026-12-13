@@ -21,9 +21,9 @@ LEI N.° 2.759 , de 8 de de 19 62 Janeiro Cria, no municipio de Sou za, o distri
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica criado no município de Souza, o dis trito judiciário de Aparecida, com séde no povoado de igual deno minação e com os limites fixados na lei que fixa a Divisão Admi- nistrativa e Judiciária do Estado.
+**Art. 19** - Fica criado no município de Souza, o dis trito judiciário de Aparecida, com séde no povoado de igual deno minação e com os limites fixados na lei que fixa a Divisão Administrativa e Judiciária do Estado.
 
-**Parágrafo único** - O Distrito de Aparecida passará a ter os seguintes limites: Ao Norte - Partindo do ponto em que a linha tele- gráfica Souza-Pombal atravessa a estrada carroçável Aparecida - são Francisco, segue daí acompanhando a referida linha telegráfica até alcançar a linha divisória que serve de limite com o muni cípio de Pombal; A Leste - Dêste ponto, segue tôda a linha divisó - ria que serve de limite com o município de Pombal, até o Sítio Escurinho que também divisa os municípios de São José da Lagoa Tapada e Coremas;
+**Parágrafo único** - O Distrito de Aparecida passará a ter os seguintes limites: Ao Norte - Partindo do ponto em que a linha telegráfica Souza-Pombal atravessa a estrada carroçável Aparecida - são Francisco, segue daí acompanhando a referida linha telegráfica até alcançar a linha divisória que serve de limite com o muni cípio de Pombal; A Leste - Dêste ponto, segue tôda a linha divisó - ria que serve de limite com o município de Pombal, até o Sítio Escurinho que também divisa os municípios de São José da Lagoa Tapada e Coremas;
 
 - 2- GOVERNO DA PARAÍBA Ao Sul - Serve de limite a linha divisória com o município de São José da Lagoa Tapada, até o Sítio Belém Velho (exclusive); A Oeste - Partindo dêste Sítio, segue em direção norte servindo de limite o Riacho do Leitão até o encontro com o Rio Piranhas; segue por éste, até o ponto em que o mesmo re cebe as águas do Rio do Peixe; segue por êste rio até encontrar a Estrada de Rodagem BR-23 e, daí, até alcançar a zona suburba- na de Aparecida, prosseguindo pela estrada carroçável Aparecida -São Francisco até o cruzamento com a linha telegráfica, ponto de partida.
 

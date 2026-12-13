@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE Nº 020/25;\r\n25.
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/51486"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2026/51486/lc1076.pdf"
 sha256_fonte: "80e1459d07a324e1a3d75ad5e85295a1ee7260a9ca7229e1eb453c13988bc622"
-sha256_texto: "bbe62379997dcac371887f820638d0a59883434b39b3325b2a9ae2b4b817e65c"
+sha256_texto: "0715e6f1eadb183933019f26e9d2b4e1e6b3359fc086933eec7b3ec20722d64a"
 baixado_em: "2026-10-28"
 ---
 
@@ -409,7 +409,7 @@ urbanísticos diferenciados, considerando as características do terreno e a via
 
 **§ 2º** Sem prejuízo da execução da malha viária e das demais obras de urbanização necessárias, os projetos de parcelamento do solo voltados à Habitação de Interesse Social poderão reduzir os percentuais de destinação para equipamentos públicos urbanos e comunitários.
 
-**Art. 41.** Na regularização fundiária, além da adaptação dos padrões de destinação de áreas públicas, poderão ser admitidos parâmetros diferenciados para o sistema viário, levando- se em conta as condições cadastrais e a configuração consolidada da ocupação.
+**Art. 41.** Na regularização fundiária, além da adaptação dos padrões de destinação de áreas públicas, poderão ser admitidos parâmetros diferenciados para o sistema viário, levando-se em conta as condições cadastrais e a configuração consolidada da ocupação.
 
 **Art. 42.** Aprovado o projeto urbanístico de parcelamento do solo, o interessado deverá submetê-lo ao Registro de Imóveis no prazo de 180 (cento e oitenta) dias, sob pena de caducidade.
 
@@ -469,7 +469,7 @@ loteador comprove que a primeira hipoteca está vinculada ao financiamento das o
 
 ##### Seção II Do Desmembramento
 
-**Art. 52.** Desmembramento é o parcelamento do solo que consiste na subdivisão de imóvel em lotes destinados à edificação, aproveitando o sistema viário oficial e enquadrando- se nos padrões urbanísticos estabelecidos para a ZOT correspondente, conforme o Anexo 2 desta
+**Art. 52.** Desmembramento é o parcelamento do solo que consiste na subdivisão de imóvel em lotes destinados à edificação, aproveitando o sistema viário oficial e enquadrando-se nos padrões urbanísticos estabelecidos para a ZOT correspondente, conforme o Anexo 2 desta
 
 Lei Complementar.
 
@@ -595,7 +595,7 @@ III – à comprovação do pagamento da guia de arrecadação correspondente, n
 
 **Art. 62.** Na destinação de áreas públicas, não será exigido do requerente o cumprimento de qualquer obrigação que dependa de desapropriação a cargo do Município ou que, em razão de impedimento reconhecido por decisão judicial, não possa ser integralmente atendida, hipótese em que será exigida a conversão da obrigação ou sua compensação pecuniária, nos termos desta Lei Complementar.
 
-**Art. 63.** O licenciamento edilício poderá ocorrer simultaneamente à execução das obras de urbanização do parcelamento do solo, ficando a emissão da Carta de Habitação (Habite- se) condicionada à comprovação do cadastramento oficial do logradouro junto ao sistema viário do Município.
+**Art. 63.** O licenciamento edilício poderá ocorrer simultaneamente à execução das obras de urbanização do parcelamento do solo, ficando a emissão da Carta de Habitação (Habite-se) condicionada à comprovação do cadastramento oficial do logradouro junto ao sistema viário do Município.
 
 **Parágrafo único.** Enquanto persistir a garantia hipotecária de lotes ao Município para fins de obras de urbanização, não será admitida a aprovação de projetos de edificação sobre esses lotes.
 
@@ -1049,7 +1049,7 @@ V – edificações destinadas a instituições de ensino formal, de nível fund
 
 **Art. 115.** O Poder Executivo poderá suspender, por decreto, a concessão da OODC em unidades territoriais específicas, quando houver diagnóstico técnico do Centro de Inteligência Territorial (CIT) que identifique a necessidade de incremento da infraestrutura urbana.
 
-**Art. 116.** O Poder Executivo poderá formalizar, por meio de Termo de Outorga com Contrapartida (TOC), a prestação de contrapartida não pecuniária pela OODC, admitindo- se, para esse fim, a entrega de imóvel, permuta de área construída, fornecimento de bens, execução de obras ou prestação de serviços, inclusive de engenharia.
+**Art. 116.** O Poder Executivo poderá formalizar, por meio de Termo de Outorga com Contrapartida (TOC), a prestação de contrapartida não pecuniária pela OODC, admitindo-se, para esse fim, a entrega de imóvel, permuta de área construída, fornecimento de bens, execução de obras ou prestação de serviços, inclusive de engenharia.
 
 **Parágrafo único.** A contrapartida prevista no caput deste artigo somente será admitida quando vinculada aos objetivos da política urbana do Município e às finalidades previstas nos arts. 26 e 31 do Estatuto da Cidade.
 

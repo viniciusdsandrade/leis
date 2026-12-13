@@ -22,7 +22,7 @@ a) apresentar demonstrativo de suas posições em 31.10.80, 30.11.80 e 31.12.80,
 
 b) registrar no verso do mapa o valor das exigibilidades e das aplicações de cada região. conforme modelo anexo;
 
-c) efetuar, nos prazos regulamentares, os recolhimentos por eventuais deficiências regionais, não se admitindo compensações entre regiões. 2. A partir da posição de 31.01.81, será obrigatória a apresentação de demonstrati- vos para cada região, mediante o preenchimento do mesmo documento, estabelecendo-se, então, o controle da distribuição regional dos recursos, segundo as finalidades e limites regulamentares. D.O.U. 09.10.80 Brasília (DF), 08 de outubro de 1980 DEPARTAMENTO DO CRÉDITO RURAL Geraldo Martins Teixeira — Chefe
+c) efetuar, nos prazos regulamentares, os recolhimentos por eventuais deficiências regionais, não se admitindo compensações entre regiões. 2. A partir da posição de 31.01.81, será obrigatória a apresentação de demonstrativos para cada região, mediante o preenchimento do mesmo documento, estabelecendo-se, então, o controle da distribuição regional dos recursos, segundo as finalidades e limites regulamentares. D.O.U. 09.10.80 Brasília (DF), 08 de outubro de 1980 DEPARTAMENTO DO CRÉDITO RURAL Geraldo Martins Teixeira — Chefe
 
 Este texto não substitui o publicado no DOU e no Sisbacen.
 

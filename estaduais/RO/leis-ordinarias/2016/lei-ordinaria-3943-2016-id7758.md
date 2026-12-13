@@ -89,7 +89,7 @@ g) à destinação adequada de resíduos urbanos, rurais, industriais, de servi�
 
 **Art. 4º.** Os recursos do FEPRAM poderão ser aplicados mediante convênios, termos de parceria, acordos, ajustes ou quaisquer outros instrumentos previstos em lei, a serem celebrados com Órgãos ou Entidades da Administração Direta ou Indireta da União, dos Estados, do Distrito Federal e dos Municípios, organizações da sociedade civil de interesse público ou organizações não governamentais brasileiras sem fins lucrativos.
 
-**Art. 5°.** A SEDAM fara a gestão administrativa, financeira e orçamentária do FEPRAM, cabendo- lhe, além de outras atividades necessárias ao cumprimento desta Lei: 1 - decidir sobre a aplicação dos recursos do FEPRAM, observado o disposto no artigo 3° desta Lei;
+**Art. 5°.** A SEDAM fara a gestão administrativa, financeira e orçamentária do FEPRAM, cabendo-lhe, além de outras atividades necessárias ao cumprimento desta Lei: 1 - decidir sobre a aplicação dos recursos do FEPRAM, observado o disposto no artigo 3° desta Lei;
 
 II - elaborar e apresentar relatórios e balanços anuais relativos aos recursos do FEPRAM;
 

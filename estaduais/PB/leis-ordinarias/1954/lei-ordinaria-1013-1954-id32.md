@@ -23,6 +23,6 @@ LEI K$ 1.013, DE 8 DE JANEIBO DE 1954. O fresidente da Assembléia faz saber que
 
 **Art. 20** - Para ocorrer às despesas decorrentes da presente Lei, fica o Poder Executivo autorizado a abrir o necessí rio crédito.
 
-**Art. 39** - A presente Lei entraró en vigor na da t a de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paral- ba,
+**Art. 39** - A presente Lei entraró en vigor na da t a de sua publicação, revogadas as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paralba,
 
 Janeiro de 1954. de Vitulas Caterbate PRESIDE IX 18 SECRETARIO 20 SECRETÁRIO (Publicado no DIÁROP DA ASSEMBLÉIA DEGISLATIVA do dia 12 - 1 - 1954

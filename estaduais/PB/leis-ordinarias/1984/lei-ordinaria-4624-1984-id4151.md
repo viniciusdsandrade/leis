@@ -21,7 +21,7 @@ LEI N.° 4.624 , de 31 de agosto Autoriza a contratação de empréstimo para fi
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a con trair empréstimo com o Banco Nacional de Desenvolvimento Econômi- co e Social - BNDES até o valor correspondente a 1.641.598 ORTN , equivalentes nesta data a Cr$ 24.000.000.000,00 (vinte e quatro bi - lhões de cruzeiros), para financiamento do III programa de Rodo- vias Vicinais do Estado.
+**Art. 1º** - Fica o Poder Executivo autorizado a con trair empréstimo com o Banco Nacional de Desenvolvimento Econômico e Social - BNDES até o valor correspondente a 1.641.598 ORTN , equivalentes nesta data a Cr$ 24.000.000.000,00 (vinte e quatro bi - lhões de cruzeiros), para financiamento do III programa de Rodovias Vicinais do Estado.
 
 **Art. 2º** - As condições de financiamento, no que respeita ao desembolso, prazos de carência, de amortização, e de forma de pagamento, serão negociados entre o Governo do Estado e o BNDES, de acordo com as Normas operacionais do III programa de Rodovias Vicinais.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.963 , de 13 de de 19 62 dezembro Concede auxílio à Federação Carnavalesca de Jo- ao Pessoa e dá outras providên- cias.
+LEI N. 2.963 , de 13 de de 19 62 dezembro Concede auxílio à Federação Carnavalesca de Joao Pessoa e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

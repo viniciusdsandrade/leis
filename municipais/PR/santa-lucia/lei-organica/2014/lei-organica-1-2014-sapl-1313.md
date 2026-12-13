@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santalucia.pr.leg.br/norma/1313"
 fonte_texto: "https://sapl.santalucia.pr.leg.br/media/sapl/public/normajuridica/2014/1313/lei_organica.pdf"
 sha256_fonte: "53b7747e60674c73f5c7a0463d7c3e2ee41bbbe658a6a2646cff5cfaa80e481f"
-sha256_texto: "5c58f768e1fcc93f7f73ba1ba8afb8acfd0363cb04d034b4862fa9d31358d22e"
+sha256_texto: "7a69b6eaf88888fc527dc0ced76e813eb2af07f626174f9463f0adb541f92883"
 baixado_em: "2026-10-15"
 ---
 
@@ -1735,7 +1735,7 @@ V - a obrigatoriedade de área destinada a praças e campos de esporte e de laze
 
 VI - a implementação de equipamentos e instalações adequados à prática de atividades físicas e desportivas a pessoas com de�ciência, sobretudo no âmbito escolar.
 
-**§ 1º** O Município manterá registro das entidades ou associações desportivas de educação física ou de recreação, cujas atividades serão regulamentadas em lei, sujeitando- se à �scalização municipal e obrigando-se a manter pro�ssional especializado nas modalidades de atividades desenvolvidas.
+**§ 1º** O Município manterá registro das entidades ou associações desportivas de educação física ou de recreação, cujas atividades serão regulamentadas em lei, sujeitando-se à �scalização municipal e obrigando-se a manter pro�ssional especializado nas modalidades de atividades desenvolvidas.
 
 **§ 2º** O Município incentivará, mediante benefícios �scais, os investimentos do setor privado aplicados ao desporto.
 

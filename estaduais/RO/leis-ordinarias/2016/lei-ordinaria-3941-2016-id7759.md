@@ -31,7 +31,7 @@ Anexos II a LIII desta Lei, expressos em Unidade Padrão Fiscal do Estado de Ron
 
 ANEXO I ATIVIDADES E EMPREENDIMENTOS SUJEITOS AO LICENCIAMENTO AMBIENTAL UNIDADE POTENCIAL ITEM ATIVIDADE DE PORTE TAXA POLUIDOR MEDIDA MINIMO PEQUENO MEDIO GRANDE EXCEPCIONAL
 
-PESQUISA MINERAL área total reque- rida ao DNPM de 2.0001 de 10.0001 de 30.0001 até 1.1 - Pesquisa mineral com guia até 2 acima de 60
+PESQUISA MINERAL área total requerida ao DNPM de 2.0001 de 10.0001 de 30.0001 até 1.1 - Pesquisa mineral com guia até 2 acima de 60
 
 ANEXO II! em hectares MÉDIO até 10 até 30
 
@@ -73,7 +73,7 @@ ANEXO IV ALTO
 
 hectares (ha) até 20
 
-de recursos hídricos - Extração de minérios de me- de 5.0001 até de 1.0001 até área útil em de 10.0001 3.5 até 1 tais preciosos - fora de recursos acima de 20
+de recursos hídricos - Extração de minérios de mede 5.0001 até de 1.0001 até área útil em de 10.0001 3.5 até 1 tais preciosos - fora de recursos acima de 20
 
 ANEXO IV ALTO hectares (ha) até 20
 
@@ -113,7 +113,7 @@ ANEXO VI ALTO acima de 20 hectares (ha) até 20 tipos rochosos não destinados �
 
 ANEXO VI acima de 20 ALTO outras rochas e minerais associ- hectares (ha) até 20 adas à indústria diversa - Extração e/ou beneficiamento de calcário/dolomita, gipstita e outras área útil em de 5,0001 até de 1.0001 até de 10.0001 rochas e minerais associadas para 4.7 até 2 acima de 20
 
-ANEXO VIII ALTO hectares (ha) até 20 uso na fabricação de adubos, fertili- zantes e produtos químicos
+ANEXO VIII ALTO hectares (ha) até 20 uso na fabricação de adubos, fertilizantes e produtos químicos
 
 - Extração de outros minerais de 1.0001 até de 5.0001 até área útil em de 10.0001 4.8 até 2 não-metálicos não especifica- acima de 20
 
@@ -227,7 +227,7 @@ ANEXO XIII ALTO acima de 12.000 área útil em m? até 1.000 11.3 de 6.000.0001 
 
 ANEXO XIII acima de 12.000 ALTO area útil em m- até 1.000 11.2 de 6.000.0001 - Refino e moagem de açucar de 1.000.0001 de 3.000.0001 até 12.000 ate 6.000 até 3.000 acima de 12.000
 
-ANEXO XIII ALTO área útil em m- ate 1.000 - Usinas de açucar 11.1 de 3.000.0001 de 6.000,0001 de 1.000.0001 FABRICAÇÃO E REFINO DE AÇÚCAR
+ANEXO XIII ALTO área útil em mate 1.000 - Usinas de açucar 11.1 de 3.000.0001 de 6.000,0001 de 1.000.0001 FABRICAÇÃO E REFINO DE AÇÚCAR
 
 Preparação de especiarias. de 1.000.0001 de 2.000.0001 de 5.000.0001 13.5 até 1.000 área útil em m' molhos, temperos e condimen- MÉDIO até
 
@@ -237,7 +237,7 @@ ANEXO XIII até 5.000 até 10.000 outros alimentos conservados 2.000 de 1.000.00
 
 ANEXO XIII acima de 10.000 alimentícios até 10.000 até 5.000 2.000 FABRICAÇÃO DE BEBIDAS
 
-- Fabricação. retificação. ho- mogeneização e mistura de de 3.000.0001 de 1.000.0001 de 10.000.0001 aguardentes e outras bebidas área útil em m' 14.1 até 1.000 acima de 30.000
+- Fabricação. retificação. homogeneização e mistura de de 3.000.0001 de 1.000.0001 de 10.000.0001 aguardentes e outras bebidas área útil em m' 14.1 até 1.000 acima de 30.000
 
 ANEXO XV até 3.000 até 30.000 até 10.000 ALTO destiladas de 3.000.0001 de 1.000.0001 de 10.000.0001 área útil em m° - Fabricação de vinho 14.2 até 1.000 acima de 30.000
 
@@ -279,7 +279,7 @@ ANEXO XVII até 3.000 até 10.000 até 6.000 até 1.000 de 3.000.0001 de 1.000.0
 
 ANEXO XVII até 10.000 até 3.000 até 6.000 - Comercio varejista e atacadis- de 7.000.0001 de 3.500.000ł de 1.0001 ta de madeira. artefatos e pro- até 1.000 18.4 área útil em m' MÉDIO acima de 10.000
 
-ANEXO XVII até 3.500 até 10.000 até 7.000 dutos derivados - Fabricação de madeira lami- nada e de chapas de madeira de 10.000.0001łł de 5.000 de 15.000 até 5.000 18.5 área útil em m? acima de 30.000 ALTO
+ANEXO XVII até 3.500 até 10.000 até 7.000 dutos derivados - Fabricação de madeira laminada e de chapas de madeira de 10.000.0001łł de 5.000 de 15.000 até 5.000 18.5 área útil em m? acima de 30.000 ALTO
 
 ANEXO XVII prensada compensada. até 30.000 até 15.000 até 10.000 ou aglomerada Fabricação de chapas de madeira compensada. prensada de 3.500.0001 de 1.0001 de 7.000.0001 18.6 área útil em m? até 1.000 acima de 10.000 MÉDIO
 
@@ -461,7 +461,7 @@ de de 250.0001 - Fabricação de artefatos de de 2.000.0001 10.000.0001 área ú
 
 ANEXO II acima de 30.000 até 30.000 to. gesso e estuque
 
-de de 1000.0001 - Fabricação de massa de con- de 5.000.0001 10.000.0001 área útil em m' até 1000 39.2 até 10.000 até 5000.000 creto e argamassa para constru- acima de 30.000
+de de 1000.0001 - Fabricação de massa de conde 5.000.0001 10.000.0001 área útil em m' até 1000 39.2 até 10.000 até 5000.000 creto e argamassa para constru- acima de 30.000
 
 ANEXO II MÉDIO até 30.000 ção FABRICAÇÃO DE PRODUTOS CERÂMICOS
 
@@ -645,13 +645,13 @@ ANEXO II acima de 30.000 até 30.000 telefonia e radiotelegrafia. de microondas 
 
 ANEXO II nicação e semelhantes. inclusi- até 30.000 ve peças 2.0 FABRICAÇÃO DE APARELHOS RECEPTORES DE RÁDIO E TELEVISÃO E DE REPRODUÇÃO, GRAVAÇÃO OU AMPLIFICAÇÃO DE SOM E VÍDEO
 
-de - Fabricação de aparelhos re- de 250.0001 de 2.000.0001 10.000.0001 MÉDIO até 2.000 até 10.000 até 250 área útil em m' ceptores de rádio e televisão e 59.1
+de - Fabricação de aparelhos rede 250.0001 de 2.000.0001 10.000.0001 MÉDIO até 2.000 até 10.000 até 250 área útil em m' ceptores de rádio e televisão e 59.1
 
 ANEXO II acima de 30.000 ate 30.000 de reprodução, gravação ou amplificação de som e video FABRICAÇÃO DE APARELHOS, EQUIPAMENTOS E INSTRUMENTOS PARA USOS MÉDICO-HOSPITALARES, ODONTOLÓGICOS E LABORATÓRIOS
 
 - Fabricação de aparelhos. equipamentos e mobiliários de de 250.0001 de 2.000.0001 para instalações hospitalares. 10.000.0001 MÉDIO área útil em m? até 250 60.1 até 2.000
 
-ANEXO II até 10.000 acima de 30.000 em consultórios médicos e até 30.000 odontológicos e para laborató- rios
+ANEXO II até 10.000 acima de 30.000 em consultórios médicos e até 30.000 odontológicos e para laboratórios
 
 - Fabricação de instrumentos e de de 250.0001 de 2.000.0001 utensílios para usos médicos. 10.000.0001 60.2 até 2.000 MÉDIO área útil em m? até 250 acima de 30.000 até 10.000
 
@@ -665,7 +665,7 @@ ANEXO II até 10.000 acima de 30.000 MÉDIO até 30.000 para controle de process
 
 TROLE DO PROCESSO PRODUTIVO - Fabricação de máquinas. aparelhos e equipamentos de de 250.0001 de 2.000.0001 10.000.0001 área útil em m- até 2.000 62.1 até 250 sistemas eletrônicos dedicados MÉDIO acima de 30.000 até 10.000
 
-ANEXO II até 30.000 a automação industrial e contro- le do processo produtivo. FABRICAÇÃO DE APARELHOS, INSTRUMENTOS E MATERIAIS ÓTICOS, FOTOGRÁFICOS E CINEMATOGRÁFICOS
+ANEXO II até 30.000 a automação industrial e controle do processo produtivo. FABRICAÇÃO DE APARELHOS, INSTRUMENTOS E MATERIAIS ÓTICOS, FOTOGRÁFICOS E CINEMATOGRÁFICOS
 
 de - Fabricação de aparelhos foto- de 2.000.0001 de 250.0001 10.000.0001 até 250 área útil em m? gráficos e cinematográficos. 63.1 MÉDIO até 10.000 até 2.000
 
@@ -823,7 +823,7 @@ ANEXO 1 até 999999 75.1 n. de veículos sos. inflamáveis e/ou químico. XLVII 
 
 ANEXO 75.2 1 até 99999ąłą ALTO sos. inflamáveis e/ou químicos. XLVII carga exceto transporte interestadual Transporte hidroviário de produtos e/ou resíduos perigo- n. de embarca-
 
-ANEXO 1 até 99999îęșŚę 75.3 ALTO sos. inflamáveis e/ou químico. ções XLVII exceto transporte interestadual - Coleta e transporte de óleo lubrificante usado ou contami- nado e de resíduos e/ou efluen- n. de veícu- tes sanitários oriundos de fossa los. vagões de
+ANEXO 1 até 99999îęșŚę 75.3 ALTO sos. inflamáveis e/ou químico. ções XLVII exceto transporte interestadual - Coleta e transporte de óleo lubrificante usado ou contaminado e de resíduos e/ou efluen- n. de veícu- tes sanitários oriundos de fossa los. vagões de
 
 ANEXO 75.4 1 até 999999 séptica. sumidouro. caixa de ALTO carga e embar- XLVII gordura, caixa de esgoto, tubu- cações lação. galeria. drenagem ou correlatos. exceto transporte interestadual - Coleta e transporte de resi- n. de veículos. duos sólidos urbanos. da cons-
 
@@ -913,9 +913,9 @@ até 100
 
 ANEXO II ALTO duras e transposição de bacias (hectare)
 
-de - Usinas de produção de con- de 1.000.0001 de 5.000.0001 77.15 até 1.000 área útil em m° MÉDIO
+de - Usinas de produção de conde 1.000.0001 de 5.000.0001 77.15 até 1.000 área útil em m° MÉDIO
 
-ANEXO II 10.000.0001 acima de 20.000 creto pre-misturado. até 5.000 até 10.000 até 20.000 de - Usinas de produção de con- de 1.000.0001 de 5.000.0001 77.16 área útil em m' até 1.000
+ANEXO II 10.000.0001 acima de 20.000 creto pre-misturado. até 5.000 até 10.000 até 20.000 de - Usinas de produção de conde 1.000.0001 de 5.000.0001 77.16 área útil em m' até 1.000
 
 ANEXO II acima de 20.000 10.000.0001 ALTO creto asfáltico até 5.000 até 10.000 até 20.000
 
@@ -955,7 +955,7 @@ ANEXO II número de até 25.000 até 75.000 rede de abastecimento etc) habitante
 
 ANEXO II cimento de água até 50 tro) - Sistema de drenagem de águas de 1.0001 distância em de 10.0001 de 50.0001 até 1 de águas pluviais (galerias acima de 100 até 10 km (quilôme- 78.5 até 50 até 100 BAIXO
 
-ANEXO II subterrâneas pluviais e/ou tro) superficiais Serviços de tratamento e dispo- sição final de efluentes oriun- dos de limpeza de fossa sépti- de de 5.000.0001 de 1.000.0001 MÉDIO até 1.000 cas. sumidouros. caixas de area útil em m' 78.6 10.000.0001ł acima de 20.000
+ANEXO II subterrâneas pluviais e/ou tro) superficiais Serviços de tratamento e disposição final de efluentes oriundos de limpeza de fossa sépti- de de 5.000.0001 de 1.000.0001 MÉDIO até 1.000 cas. sumidouros. caixas de area útil em m' 78.6 10.000.0001ł acima de 20.000
 
 ANEXO II até 5.000 até 10.000 esgoto. tubulações. galerias. até 20.000 drenagem e correlatos. exceto transporte
 
@@ -1009,9 +1009,9 @@ ANEXO II até 1.000 até 3.000 até 10.000 ção civil de 500.0001 de 1.000.0001
 
 ANEXO II BAIXO até 1.000 até 3.000 até 10.000 Comércio atacadista de defen- de 500.0001 de 1.000.0001 de 3.000.0001 área útil em m' sivos agrícolas, adubos. fertili- 81.4 até 500 acima de 10.000 BAIXO
 
-ANEXO II ate 1.000 até 3.000 até 10.000 zantes e corretivos do solo Comercio atacadista e/ou vare- jista de óleo lubrificante. inclu- de 3.000.0001 de 500.0001 de 1.000.0001 81.5 indo atividade de fracionamen- até 500 área útil em ma BAIXO acima de 10.000
+ANEXO II ate 1.000 até 3.000 até 10.000 zantes e corretivos do solo Comercio atacadista e/ou varejista de óleo lubrificante. inclu- de 3.000.0001 de 500.0001 de 1.000.0001 81.5 indo atividade de fracionamen- até 500 área útil em ma BAIXO acima de 10.000
 
-ANEXO II até 1.000 até 3.000 até 10.000 to e acondicionamento associa- da Comércio atacadista e varejista de produtos de limpeza. com de 500.0001 de 3.000.0001 de 1.000.0001 81.6 área útil em m- até 500 acima de 10.000 BAIXO
+ANEXO II até 1.000 até 3.000 até 10.000 to e acondicionamento associada Comércio atacadista e varejista de produtos de limpeza. com de 500.0001 de 3.000.0001 de 1.000.0001 81.6 área útil em m- até 500 acima de 10.000 BAIXO
 
 ANEXO II atividade de fracionamento e até 1.000 até 3.000 até 10.000 acondicionamento associada Comércio varejista de combus- capacidade de de 45.0001 até de 150.0001 de 90.0001 até
 
@@ -1091,7 +1091,7 @@ ANEXO II 84.1 até 30.000 MÉDIO de saúde. policlínicas - com procedimentos co
 
 ANEXO II de saúde. policlínicas - sem até 30.000 procedimentos complexos • Laboratórios de análises de 250.0001 de 2000.0001 de 500.0001 clínicas, radiológicas, químicas. até 250 área útil em m' 84.3 até 500 MÉDIO até 2.000 até 10.000 acima de 10.000
 
-ANEXO II físico-químicas. microbiológi- cas, toxicológicas e ambientais. de 250.0001 de 500.0001 de 2000.0001 até 250 área útil em m' - Hospitais e clínicas veteriná- até 500 84.4 até 2.000 até 10.000 acima de 10.000
+ANEXO II físico-químicas. microbiológicas, toxicológicas e ambientais. de 250.0001 de 500.0001 de 2000.0001 até 250 área útil em m' - Hospitais e clínicas veteriná- até 500 84.4 até 2.000 até 10.000 acima de 10.000
 
 ANEXO II BAIXO rias PARCELAMENTO DO SOLO E ASSENTAMENTOS
 
@@ -1193,21 +1193,21 @@ de 10.0001 a Área útil em ha Jardim zoológico 90.1 de 1.0001 a 5 de 5.0001 a 
 
 ## ANEXO XLV
 
-Número de Animais (Nú- mero total de de fauna Comercialização animais. inclu- silvestre nativa e exótica. par- indo matrizes e de 501 até
+Número de Animais (Número total de de fauna Comercialização animais. inclu- silvestre nativa e exótica. par- indo matrizes e de 501 até
 
-ANEXO até 100 90.2 de 101 até 300 de 301 até 500 MÉDIO acima de 1000 nascidos em tes. produtos e subprodutos. 1000 XLVI cativeiro. ou abatidos/ co- mercializados por ano) Número de Animais (Número total de animais. incluindo matri- Criador de passeriformes sil-
+ANEXO até 100 90.2 de 101 até 300 de 301 até 500 MÉDIO acima de 1000 nascidos em tes. produtos e subprodutos. 1000 XLVI cativeiro. ou abatidos/ comercializados por ano) Número de Animais (Número total de animais. incluindo matri- Criador de passeriformes sil-
 
-ANEXO zes e nascidos em Até 100 BAIXO vestres nativos - amador 90.3 XLVII cativeiro. ou abatidos/ comer- cializados por ano)
+ANEXO zes e nascidos em Até 100 BAIXO vestres nativos - amador 90.3 XLVII cativeiro. ou abatidos/ comercializados por ano)
 
-Número de Animais (Nú- mero total de animais. inclu- Criador de passeriformes sil- indo matrizes e de 501 até
+Número de Animais (Número total de animais. inclu- Criador de passeriformes sil- indo matrizes e de 501 até
 
-ANEXO 90.4 de 101 até 300 até 100 de 301 até 500 BAIXO acima de 1000 vestres nativos - Comercial nascidos em 1000 XLVII cativeiro. ou abatidos/ co- mercializados por ano) Número de Animais (Nú- mero total de animais. inclu- Criadouro científico de fauna de 501 até indo matrizes e 90.5 de 301 até 500 de 101 até 300 até 100 BAIXO acima de 1000
+ANEXO 90.4 de 101 até 300 até 100 de 301 até 500 BAIXO acima de 1000 vestres nativos - Comercial nascidos em 1000 XLVII cativeiro. ou abatidos/ comercializados por ano) Número de Animais (Número total de animais. inclu- Criadouro científico de fauna de 501 até indo matrizes e 90.5 de 301 até 500 de 101 até 300 até 100 BAIXO acima de 1000
 
-ANEXO XLV nascidos em silvestre para fins de pesquisa. 1000 cativeiro. ou abatidos/ co- mercializados por ano) Número de Animais (Número total de animais. incluindo matri- Centro de triagem da fauna de 501 até BAIXO 90.6 zes e nascidos em até 100
+ANEXO XLV nascidos em silvestre para fins de pesquisa. 1000 cativeiro. ou abatidos/ comercializados por ano) Número de Animais (Número total de animais. incluindo matri- Centro de triagem da fauna de 501 até BAIXO 90.6 zes e nascidos em até 100
 
-ANEXO XLV de 301 até 500 de 101 até 300 acima de 1000 silvestre 1000 cativeiro. ou abatidos/ comer- cializados por ano) Número de Animais (Número total de animais. incluindo matri- de 501 até Mantenedor de fauna silvestre acima de 1000 90.7 até 100 zes e nascidos em de 101 até 300 BAIXO
+ANEXO XLV de 301 até 500 de 101 até 300 acima de 1000 silvestre 1000 cativeiro. ou abatidos/ comercializados por ano) Número de Animais (Número total de animais. incluindo matri- de 501 até Mantenedor de fauna silvestre acima de 1000 90.7 até 100 zes e nascidos em de 101 até 300 BAIXO
 
-ANEXO XLV de 301 até 500 1000 cativeiro, ou abatidos/ comer- cializados por ano)
+ANEXO XLV de 301 até 500 1000 cativeiro, ou abatidos/ comercializados por ano)
 
 ANEXO II Tabelas de valores da TLP, TLI e TLO dos empreendimentos e atividades em geral (com exceção daqueles especificados nos anexos III a LIII) PORTE POTENCIAL POLUIDOR TLP (em UPFs) TLI (em UPFs) TLO (em UPFs) Baixo
 
@@ -1551,7 +1551,7 @@ Tabela de valores da TLP, TLI e TLO dos empreendimentos descritos nos ITENS 76.2
 
 ANEXO XXI (em UPFs) TLP
 
-CIAL PO- LUIDOR POTEN- Médio Médio Médio Médio Médio Excepcio- Pequeno PORTE Mínimo Grande Médio nal
+CIAL POLUIDOR POTEN- Médio Médio Médio Médio Médio Excepcio- Pequeno PORTE Mínimo Grande Médio nal
 
 Tabela de valores da TLP, TLI e TLO do empreendimento descrito no ITEM 76.5 do ANEXO I (em UPFs) TLO
 
@@ -1559,9 +1559,9 @@ Tabela de valores da TLP, TLI e TLO do empreendimento descrito no ITEM 76.5 do A
 
 ANEXO XXII laur (em UPFs) TLP
 
-CIAL PO- LUIDOR POTEN- Médio Médio Médio Médio Médio Excepcio- Pequeno Mínimo PORTE Grande Médio nal
+CIAL POLUIDOR POTEN- Médio Médio Médio Médio Médio Excepcio- Pequeno Mínimo PORTE Grande Médio nal
 
-ANEXO XXIII Tabela de valores da TLP, TLI e TLO das atividades e empreendimentos descritos no ITEM 76.6 e 76.7 do ANEXO I POTEN- LI LP LO PORTE CIAL PO- LUIDOR
+ANEXO XXIII Tabela de valores da TLP, TLI e TLO das atividades e empreendimentos descritos no ITEM 76.6 e 76.7 do ANEXO I POTEN- LI LP LO PORTE CIAL POLUIDOR
 
 Alto
 
@@ -1611,7 +1611,7 @@ Médio Grande
 
 Alto
 
-Médio Excepcio- nal
+Médio Excepcional
 
 Alto
 
@@ -1771,7 +1771,7 @@ Tabela de valores da TLP, TLI eTLO do empreendimento descrito no item 81.10 do A
 
 ANEXO XL (em UPFs) (em UPFs) TLP TLP
 
-CIAL PO- CIAL PO- LUIDOR LUIDOR POTEN- POTEN- Médio Médio Médio Médio Médio Médio Médio Médio Médio Médio Excepcio- Excepcio- Pequeno Mínimo Pequeno PORTE Grande PORTE Mínimo Grande Médio Médio nal nal
+CIAL PO- CIAL POLUIDOR LUIDOR POTEN- POTEN- Médio Médio Médio Médio Médio Médio Médio Médio Médio Médio Excepcio- Excepcio- Pequeno Mínimo Pequeno PORTE Grande PORTE Mínimo Grande Médio Médio nal nal
 
 ANEXO XLII Tabela de valores da TLP, TLI e TLO do empreendimento descrito no ITEM 85 do ANEXO 1 POTENCIAL POLUI- PORTE TLP (em UPFs) TLI (em UPFs) TLO (em UPFs) DOR Mínimo Médio
 
@@ -1841,9 +1841,9 @@ Excepcional Baixo
 
 ANEXO XLVII TABELA DE VALORES DA TAXA DE AUTORIZAÇÃO AMBIENTAL TIPO DE AUTORIZAÇÃO AMBIENTAL VALOR EM UPF-RO - Autorização para supressão de vegetação e para intervenção em Área de Preservação Permanente, nos casos previstos na legislação (por área solicitada) Até 20 hectares 10 UPFs Acima de 20 hectares até 30 hectares 30 UPFs Acima de 30 hectares até 40 hectares 40 UPFs Acima de 40 40 UPFs + 1 UPFs por hectare excedente - Autorização para corte seletivo de árvores (por número de árvores) Até 30 árvores 2 UPFs Acima de 30 árvores até 100 árvores 4 UPFs Acima de 100 árvores 4 UPFs + 0,04 UPFs por árvore excedente
 
-- Autorização para uso de fogo em queima controlada (por área solicitada) Até 10 hectares ISENTO Acima de 10 hectares até 35 hectares 5 UPFs Acima de 35 hectares 5 UPFs + 1 UPFs por hectare excedente - Autorização para exploração florestal na modalidade de plano de manejo florestal sustentável com propósito comercial (por área a ser explorada) Até 100 hectares 1 UPFs Acima de 100 hectares 1 UPFs + 0.01 UPFs por hectare excedente - Renovoção de Autorização para exploroção florestal no modalidade de plano de manejo florestal sustentável com propósito comercial (por volumetria remanescente) 0,008 UPFs por metro cúbico de madeira remanescente a ser explorada - Autorização para execução de obras emergenciais Em zona urbana 5 UPFs Em zona rural 10 UPFs - Autorização para transporte rodoviário, ferroviário ou hidroviário de produtos perigosos, inflamáveis ou químicos (por veículo, vagão de carga ou embarcação) Embarcação 10 UPFs por embarcação Veículo ou vagão de carga 5 UPFs por veículo ou vagão - Autorização para coleta e transporte de óleo lubrificante usado ou contaminado e/ou de resíduos e/ou efluentes sanitários oriundos de fossa séptica, sumidouro, caixa de gordura, caixa de esgoto, tubulação, galeria, drenagem ou correlatos (por veículo, vagão de carga ou embarcação) Embarcação 10 UPFs por embarcação Veículo ou vagão de carga 5 UPFs por veículo ou vagão - Autorização para coleta e transporte de resíduos sólidos urbanos, da construção civil e/ou de serviços de saúde (por veículo, vagão de carga ou embarca- ção) Embarcação 10 UPFs por embarcação Veículo ou vagão de carga 5 UPFs por veículo ou vagão
+- Autorização para uso de fogo em queima controlada (por área solicitada) Até 10 hectares ISENTO Acima de 10 hectares até 35 hectares 5 UPFs Acima de 35 hectares 5 UPFs + 1 UPFs por hectare excedente - Autorização para exploração florestal na modalidade de plano de manejo florestal sustentável com propósito comercial (por área a ser explorada) Até 100 hectares 1 UPFs Acima de 100 hectares 1 UPFs + 0.01 UPFs por hectare excedente - Renovoção de Autorização para exploroção florestal no modalidade de plano de manejo florestal sustentável com propósito comercial (por volumetria remanescente) 0,008 UPFs por metro cúbico de madeira remanescente a ser explorada - Autorização para execução de obras emergenciais Em zona urbana 5 UPFs Em zona rural 10 UPFs - Autorização para transporte rodoviário, ferroviário ou hidroviário de produtos perigosos, inflamáveis ou químicos (por veículo, vagão de carga ou embarcação) Embarcação 10 UPFs por embarcação Veículo ou vagão de carga 5 UPFs por veículo ou vagão - Autorização para coleta e transporte de óleo lubrificante usado ou contaminado e/ou de resíduos e/ou efluentes sanitários oriundos de fossa séptica, sumidouro, caixa de gordura, caixa de esgoto, tubulação, galeria, drenagem ou correlatos (por veículo, vagão de carga ou embarcação) Embarcação 10 UPFs por embarcação Veículo ou vagão de carga 5 UPFs por veículo ou vagão - Autorização para coleta e transporte de resíduos sólidos urbanos, da construção civil e/ou de serviços de saúde (por veículo, vagão de carga ou embarcação) Embarcação 10 UPFs por embarcação Veículo ou vagão de carga 5 UPFs por veículo ou vagão
 
-- Autorização para desassoreamento e limpeza de corpos ou cursos d'água (por tamanho em hectare da área a ser desassoreada) Até 2 hectares 2UPFs Acima de 2 hectares 2UPFs + 0,3 UPFs por hectare excedente - Autorização para criação de passeriformes silvestres nativos - amador 1 UPF - Autorização para criação de passeriformes silvestres nativos - comercial (por número total de animais, incluindo matrizes e nascidos em ca- tiveiro, ou abatidos/ comercializados) Até 100 5 UPF De 101 até 300 10 UPF De 301 até 500 15 UPF De 501 até 1000 30 UPF Até 1000 45 UPF - Outras autorizações ambientais 2 UPF
+- Autorização para desassoreamento e limpeza de corpos ou cursos d'água (por tamanho em hectare da área a ser desassoreada) Até 2 hectares 2UPFs Acima de 2 hectares 2UPFs + 0,3 UPFs por hectare excedente - Autorização para criação de passeriformes silvestres nativos - amador 1 UPF - Autorização para criação de passeriformes silvestres nativos - comercial (por número total de animais, incluindo matrizes e nascidos em cativeiro, ou abatidos/ comercializados) Até 100 5 UPF De 101 até 300 10 UPF De 301 até 500 15 UPF De 501 até 1000 30 UPF Até 1000 45 UPF - Outras autorizações ambientais 2 UPF
 
 ANEXO XLVIII TABELA DE VALORES DA TAXA DE CERTIDÃO AMBIENTAL CERTIDÃO VALOR EM UPF-RO - Certidão de cumprimento de condicionantes de licença, autoriza-
 
@@ -1869,7 +1869,7 @@ acima de 15
 
 \*Certidões que, a critério do órgão ambiental, puderem ser emitidas ISENTO automaticamente pela internet
 
-ANEXO XLIX TAXA DE AVERBAÇÃO TIPO DE AVERBAÇÃO VALOR EM UPF-RO - Averbação de retificação da atividade, do local da atividade, do có- digo da atividade, do prazo de validade da licença ou autorização e ISENTO outros erros materiais: - Averbação de alteração ou retificação da titularidade;
+ANEXO XLIX TAXA DE AVERBAÇÃO TIPO DE AVERBAÇÃO VALOR EM UPF-RO - Averbação de retificação da atividade, do local da atividade, do código da atividade, do prazo de validade da licença ou autorização e ISENTO outros erros materiais: - Averbação de alteração ou retificação da titularidade;
 
 - Averbação de alteração ou retificação do endereço do titular;
 
@@ -1877,7 +1877,7 @@ ANEXO XLIX TAXA DE AVERBAÇÃO TIPO DE AVERBAÇÃO VALOR EM UPF-RO - Averbação
 
 lar: - Averbação de alteração do técnico responsável;
 
-- Averbação de alteração, inclusão ou exclusão de condições de vali- dade, com base em parecer técnico superveniente do Órgão Ambien- ISENTO tal; - Outras averbações previstas em lei ou regulamento
+- Averbação de alteração, inclusão ou exclusão de condições de validade, com base em parecer técnico superveniente do Órgão Ambien- ISENTO tal; - Outras averbações previstas em lei ou regulamento
 
 ANEXO L TAXA DE ANÁLISE DE ESTUDO DE IMPACTO AMBIENTAL E RESPECTIVO RELATÓRIO DE IMPACTO AMBIENTAL - EIA/RIMA DESCRIÇÃO DA ATIVIDADE VALOR EM UPF-RO - Análise de EIA/RIMA de atividade ou empreendimento de porte mínimo
 
@@ -1895,7 +1895,7 @@ preendimento de Médio potencial poluidor - Análise de Relatório de Monitorame
 
 preendimento de Alto potencial poluidor
 
-ANEXO LII TAXA DE SERVIÇOS FLORESTAIS TIPO DE SERVIÇO VALOR EM UPF-RO - Vistoria prévia para implantação de plano de manejo florestal sustentável (área projetada) Até 100 hectares 15 UPFs Acima de 100 hectares 15 UPFs + 0,2 UPFs por hectare excedente - Vistoria para constatação de passivos em área de plano de manejo florestal sustentável (área explorada) Até 100 hectares Acima de 100 hectares 5 UPF + 0,1 UPFs por hectare - Vistoria para verificação e acompanhamento de recuperação de áreas de% #adas ou alteradas (por área a ser vistoriada) Até 100 hectares 25 UPFs Acima de 100 hectares 25 UPFs + 0,15 UPFs por hectare excedente - Vistoria de áreas vinculadas à reposição florestal ((por área a ser vistoriada) Até 50 hectares 8 UPFs De 50 até 100 hectares 10 UPFs Acima de 100 hectares 10 UPFs + 0,10 UPFs por hectare excedente - Outras Vistorias Florestais ((por área a ser vistoriada) Até 30 hectares 10 UPFs 10 UPFs + 0,10 UPFs por hectare De 30 até 100 hectares excedente Acima de 100 hectares 10 UPFs + 0,15 UPFs por hectare excedente - Emissão de lacre/código identificador de cadeia de custódia de produto florestal 0,008 UPF por lacre / código iden- tificador
+ANEXO LII TAXA DE SERVIÇOS FLORESTAIS TIPO DE SERVIÇO VALOR EM UPF-RO - Vistoria prévia para implantação de plano de manejo florestal sustentável (área projetada) Até 100 hectares 15 UPFs Acima de 100 hectares 15 UPFs + 0,2 UPFs por hectare excedente - Vistoria para constatação de passivos em área de plano de manejo florestal sustentável (área explorada) Até 100 hectares Acima de 100 hectares 5 UPF + 0,1 UPFs por hectare - Vistoria para verificação e acompanhamento de recuperação de áreas de% #adas ou alteradas (por área a ser vistoriada) Até 100 hectares 25 UPFs Acima de 100 hectares 25 UPFs + 0,15 UPFs por hectare excedente - Vistoria de áreas vinculadas à reposição florestal ((por área a ser vistoriada) Até 50 hectares 8 UPFs De 50 até 100 hectares 10 UPFs Acima de 100 hectares 10 UPFs + 0,10 UPFs por hectare excedente - Outras Vistorias Florestais ((por área a ser vistoriada) Até 30 hectares 10 UPFs 10 UPFs + 0,10 UPFs por hectare De 30 até 100 hectares excedente Acima de 100 hectares 10 UPFs + 0,15 UPFs por hectare excedente - Emissão de lacre/código identificador de cadeia de custódia de produto florestal 0,008 UPF por lacre / código identificador
 
 ANEXO LIII TAXA DE SERVIÇOS AMBIENTAIS DIVERSOS DESCRIÇÃO DA ATIVIDADE VALOR EM UPF-RO - Desarquivamento de processo de licenciamento
 

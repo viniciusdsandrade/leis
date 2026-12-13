@@ -1999,7 +1999,7 @@ TOTAL 150.000,00 TOTAL 150.000,00
 
 META: Aquisição de insumos, medicamentos e equipamentos para atender a Unidade de Oncologia de Roraima - UNACON, Serviço de Cabeça e Pescoço, Setor de Fonoaudiologia do Estado de Roraima.
 
-Justificativa: Disponibilizar recursos objetivando dotar Unidade de Oncologia de Roraima - UNACON de infra- estrutura adequada para atender a demanda dos serviços da área de oncologia.
+Justificativa: Disponibilizar recursos objetivando dotar Unidade de Oncologia de Roraima - UNACON de infra-estrutura adequada para atender a demanda dos serviços da área de oncologia.
 
 Edição N°: 4121 Boa Vista-RR, 14 de janeiro de 2022 Página 187
 

@@ -14,7 +14,7 @@ extrator: "dioly-raw-v2"
 sha256_classificador: "21dff5e46a840bc9d87c9c81a0e8753e03ca0a7e50c98a0393dc479b5644c163"
 sha256_extrator_geometria: "3d954c48700d49328c6d71f3d841cfc40394642e81e338c23d7c27cae175dcd5"
 sha256_pdf: "a780ea749c335ef4bb7422892eb97926eaa1444af1e3ecdddcd4218d520306e8"
-sha256_texto: "3cfc33320ef1517ec83e79fc4092c2ae6909f7eb9c02af8f70e48a513f11d656"
+sha256_texto: "0d3e51fa20fbe7e1aab803c0ed1b36d904e40ae29e7e39a6d6d576d53385260e"
 publicacao: "DOM nº 8150 de 11/11/2021"
 data_publicacao: 2021-11-11
 codigo_identificador: "DOM-8150-LO-9604"
@@ -100,7 +100,7 @@ IV - auxiliar o Tesouro Municipal na captação de recursos financeiros, podendo
 
 V - auxiliar o Município na realização de investimentos em infraestrutura e nos serviços públicos municipais em geral;
 
-VI - auxiliar o Município em projetos de concessão ou de parceria público- privada, podendo, para tanto, dar garantias ou assumir
+VI - auxiliar o Município em projetos de concessão ou de parceria público-privada, podendo, para tanto, dar garantias ou assumir
 
 obrigações;
 

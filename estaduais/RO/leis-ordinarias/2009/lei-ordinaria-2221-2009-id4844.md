@@ -101,7 +101,7 @@ III - participação social na formulação, execução, acompanhamento, monitor
 
 **Art. 9°** O SIESAN tem como base as seguintes diretrizes:
 
-I - promoção da intersetorialidade das políticas, programas e ações governamentais e não- governamentais;
+I - promoção da intersetorialidade das políticas, programas e ações governamentais e não-governamentais;
 
 II - descentralização das ações e articulação, em regime de colaboração, entre as esferas de governo;
 

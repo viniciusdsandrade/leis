@@ -23,7 +23,7 @@ Art. Io Para efeitos desta Lei, entender-se-á por violência contra a mulher qu
 
 **Art. 2o** Entende-se que a violência contra a mulher abrange a violência física, sexual e psicológica:
 
-I - Ocorrida no âmbito da família ou unidade doméstica ou em qualquer relação interpessoal, quer o agressor compartilhe, tenha compartilhado ou não da mesma residência com a mulher, incluindo- se, entre outras formas, o estupro, maus tratos e abuso sexual;
+I - Ocorrida no âmbito da família ou unidade doméstica ou em qualquer relação interpessoal, quer o agressor compartilhe, tenha compartilhado ou não da mesma residência com a mulher, incluindo-se, entre outras formas, o estupro, maus tratos e abuso sexual;
 
 II - Ocorrida na comunidade e cometida por qualquer pessoa, incluindo, entre outras formas, o estupro, abuso sexual, tortura, tráfico de mulheres, prostituição forçada, seqüestro e assédio sexual no local de trabalho, bem como nas instituições educacionais, serviços de saúde ou qualquer outro local;
 

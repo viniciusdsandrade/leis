@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA
 
 LEI N. 883, de 20 de de 19 53. fevereiro Considera de utilidade pública a Escola Técnica de Comér cio Underwood e o Ginasio Nossa Senhora das Graças.
 
-O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Lei:
+O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica considerada como de utilidade pública, a Escola Técnica de Comércio Undervood, desta Capital, bem como o Ginásio Nossa Senhora das Graças que funciona anexo.
 

@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002868
 
-Estabelece procedimentos para registro declaratorio eletronico dos investimentos externos em contratos fu- turos de produtos agropecuarios, de que trata a Circular n. 2.922, de 1999.
+Estabelece procedimentos para registro declaratorio eletronico dos investimentos externos em contratos futuros de produtos agropecuarios, de que trata a Circular n. 2.922, de 1999.
 
 Com base no disposto no art. 3. da Circular n. 2.922, de 24 de agosto de 1999, levamos ao conhecimento dos interessados o regulamento anexo, relativo ao registro declaratorio eletronico de que trata o art. 1. da referida Circular.
 
@@ -44,7 +44,7 @@ I - PEMP500, para inclusao dos dados cadastrais da bolsa de mercadorias e de fut
 
 II - PRDE500, para cadastramento da modalidade;
 
-III - PRDE510, para geracao do registro declaratorio ele- tronico.
+III - PRDE510, para geracao do registro declaratorio eletronico.
 
 **Art. 4.** As bolsas de mercadorias e de futuros, responsaveis pelo registro do investimento, devem, mensalmente, ate o 5. (quinto) dia util do mes subsequente, por meio da transacao PRDE510/Opcoes 3 a 7 do SISBACEN, prestar, com base no ultimo dia util do mes anterior, informacoes sobre as posicoes detidas e efetuar eventuais confirmacoes requeridas pelo Sistema.
 
@@ -76,4 +76,4 @@ CAPITULO III Das Disposicoes Gerais
 
 Paragrafo unico. Cabe as bolsas de mercadorias e de futuros disponibilizar ao Banco Central do Brasil, por intermedio de sistema informatizado on-line por elas desenvolvido, os dados a que se refere o caput deste artigo.
 
-**Art. 11.** A nao observancia das disposicoes deste Regu- lamento implica suspensao da validade do registro e de quaisquer movimentacoes relativas as operacoes aqui tratadas, enquanto nao sanadas as irregularidades.
+**Art. 11.** A nao observancia das disposicoes deste Regulamento implica suspensao da validade do registro e de quaisquer movimentacoes relativas as operacoes aqui tratadas, enquanto nao sanadas as irregularidades.

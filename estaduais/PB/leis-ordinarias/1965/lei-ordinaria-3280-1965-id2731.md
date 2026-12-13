@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Fica o Govêrno do Estado igualmente autorizado a abrir crédito especial pela Secretaria competente, para o cumprimento d a presente Lei.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. 'Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de março de 1965; ano 77º da Proclamação da República.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. 'Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de março de 1965; ano 77º da Proclamação da República.
 
 PUBLICADO NO D. OFICI DESTA DATA → 1265 Em 301

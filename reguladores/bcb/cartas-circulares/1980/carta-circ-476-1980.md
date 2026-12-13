@@ -20,7 +20,7 @@ CARTA-CIRCULAR N° 476
 
 Às Instituições Financeiras
 
-Comunicamos que o Imposto sobre Operações de Crédito incidente nos financia- mentos industriais do PROÁLCOOL será calculado à alíquota de 6,9% apenas sobre o principal, em todos os desembolsos efetuados a partir de 23.04.80.
+Comunicamos que o Imposto sobre Operações de Crédito incidente nos financiamentos industriais do PROÁLCOOL será calculado à alíquota de 6,9% apenas sobre o principal, em todos os desembolsos efetuados a partir de 23.04.80.
 
 2. Em conseqüência, encontram-se anexas as folhas necessárias atualização do MNI, que incorporam também as modificações introduzidas pela Circular n° 535, de 22.05.80.
 
@@ -42,11 +42,11 @@ Finalidades dos Créditos - 6
 
 Item alterado
 
-2 — Os financiamentos industriais darão cobertura exclusivamente aos investi- mentos relacionados com a execução da planta industrial incluída nos projetos, tais como:
+2 — Os financiamentos industriais darão cobertura exclusivamente aos investimentos relacionados com a execução da planta industrial incluída nos projetos, tais como:
 
 alínea incluída
 
-m) Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre operações re- lativas a Títulos e Valores Mobiliários;
+m) Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre operações relativas a Títulos e Valores Mobiliários;
 
 ...........................................................................................................................................................
 
@@ -58,7 +58,7 @@ Dotações - 7
 
 Itens alterados
 
-7 — Tendo por base o somatório dos resultados obtidos na forma dos itens 4 e 6 e o cronograma de desembolso, calculam-se os encargos financeiros durante a construção, no caso de destilaria anexas, ou durante o período de carência, no caso de destilarias autônomas, median- te aplicação das taxas a seguir indicadas;
+7 — Tendo por base o somatório dos resultados obtidos na forma dos itens 4 e 6 e o cronograma de desembolso, calculam-se os encargos financeiros durante a construção, no caso de destilaria anexas, ou durante o período de carência, no caso de destilarias autônomas, mediante aplicação das taxas a seguir indicadas;
 
 ...........................................................................................................................................................
 
@@ -66,9 +66,9 @@ Itens alterados
 
 Itens incluídos
 
-5 — Tendo por base o resultado obtido na forma do item anterior, calcula-se o Im- posto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Va- lores Mobiliários, mediante aplicação da alíquota vigente.
+5 — Tendo por base o resultado obtido na forma do item anterior, calcula-se o Imposto sobre Operações de Crédito, Câmbio e Seguro, e sobre Operações relativas a Títulos e Valores Mobiliários, mediante aplicação da alíquota vigente.
 
-6 — Sobre o valor encontrado na forma do item anterior aplica-se o percentual correspondente ao limite do financiamento, obtendo-se a parcela do empréstimo que será desti- nada à cobertura do Imposto sobre Operações de Crédito.
+6 — Sobre o valor encontrado na forma do item anterior aplica-se o percentual correspondente ao limite do financiamento, obtendo-se a parcela do empréstimo que será destinada à cobertura do Imposto sobre Operações de Crédito.
 
 CRÉDITO INDUSTRIAL E PROGRAMAS ESPECIAIS 28
 

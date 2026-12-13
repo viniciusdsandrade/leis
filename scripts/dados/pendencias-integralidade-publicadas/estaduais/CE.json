@@ -866,7 +866,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1971/lei-9439-1971-id9455.md",
-      "sha256_md": "c8b2dc7cf161072735855cc2a04cbb477fd08c1b32e4ff249a4b1bca3d09e146",
+      "sha256_md": "3cf48881a0439f76589fd61a575ddeac1e6ce1a588d65d76edb59c79ce3cff6b",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "A página da fonte avisa que o anexo, ou o resto da lei, está no arquivo anexo a ela ou no Diário Oficial, sem transcrição: o arquivo traz só o que a página traz.",
       "evidencia": {
@@ -1100,7 +1100,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1971/lei-9550-1971-id9651.md",
-      "sha256_md": "afdbc4f367d2865c268ef1a026ae13b17352bf5659493634d5d7bda41a113358",
+      "sha256_md": "9a01865ecdbb3f8b862392a203523a5d6292985ebd9f9780cf359caf24fd3f91",
       "estado": "ausencia_confirmada_na_fonte_textual_por_aviso_explicito",
       "motivo": "A página da fonte avisa que o anexo, ou o resto da lei, está no arquivo anexo a ela ou no Diário Oficial, sem transcrição: o arquivo traz só o que a página traz.",
       "evidencia": {
@@ -1192,7 +1192,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1972/lei-9658-1972-id10257.md",
-      "sha256_md": "e0d579543ec0bc61e187bdd52b73d6982c31e6d60ff630f6e48bec61ad220547",
+      "sha256_md": "0ece68f898272a9b3d7586a662ec7416ab88f479f990208a7928a1348ff47678",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1250,7 +1250,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1972/lei-9682-1972-id10265.md",
-      "sha256_md": "7b9bcea0a611e343b3b8f32dc8d91aa0c7580198c0815a086fdc37749cd3aaa2",
+      "sha256_md": "960ca0fbd63a9434369ec8317cd064d63ca97797ca43e8b5ac673b12b6ede530",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1432,7 +1432,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1976/lei-10072-1976-id10151.md",
-      "sha256_md": "ca56c83e9cc1e5bd66b4f6d3306fb0d969b0d7892afcc55a2c0d8853247dddb3",
+      "sha256_md": "aa0ddcbfb67fa67b948a3e8b9d2663e850469274eff9d95b8c0fc900410e3a89",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1576,7 +1576,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1978/lei-10206-1978-id10542.md",
-      "sha256_md": "a8eee585281c3c34259517f6bf845cd27e458b93724bba485f1236033ae82f59",
+      "sha256_md": "c5a9028ae01b69057206679f4d9ba81041f70d1b1d2e11758d81af26551db7ff",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -1603,7 +1603,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/1978/lei-10227-1978-id10563.md",
-      "sha256_md": "d135d021dfbdca78fbc8884ee12b25fa1eacf643ab803ceff4e33cb798aad6d9",
+      "sha256_md": "c4aa23f2b6a7a51f8a387248b321aa1bde0757a3f92697047e2dac17aba967b6",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -2407,7 +2407,7 @@
     },
     {
       "path": "estaduais/CE/leis-ordinarias/2012/lei-15186-2012-id1704.md",
-      "sha256_md": "657e9e2373c3f70c39c2458f3c8199a616f43f4fc1cb13c371a597fb3a7454ce",
+      "sha256_md": "0e5224738668bbab5f345ce75db9a54cb00674232bf761da9f8e9e659f1beaf9",
       "estado": "suplemento_ausente_na_transcricao",
       "motivo": "A página da fonte termina no título de um anexo, sem o conteúdo dele: o arquivo também.",
       "evidencia": {

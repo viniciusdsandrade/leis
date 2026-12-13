@@ -17,13 +17,13 @@ li GOVERNO DA PARAÍBA
 
 LEI N. 0 5.746 , de 09 de junho de 19 93
 
-Reajusta vencimentos dos cargos dos serviços auxiliares do Ministério Pú- blico e dá outras providências.
+Reajusta vencimentos dos cargos dos serviços auxiliares do Ministério Público e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-Art. lO - Os vencimentos básicos dos cargos efeti- vos dos serviços auxiliares do Ministério Público ficam reajusta- dos em cinquenta vírgula zero seis por cento (50,06%).
+Art. lO - Os vencimentos básicos dos cargos efetivos dos serviços auxiliares do Ministério Público ficam reajustados em cinquenta vírgula zero seis por cento (50,06%).
 
-**Art. 20** - Os vencimentos básicos dos cargos comis- sionados são os fixados no anexo desta Lei.
+**Art. 20** - Os vencimentos básicos dos cargos comissionados são os fixados no anexo desta Lei.
 
 lO - A remuneração dos cargos comissionados obe- § decerão ao disposto no art. 13 da Lei Complementar no 15, de 26 de fevereiro de 1993.
 
@@ -41,7 +41,7 @@ CAE/nvs
 
 -02-
 
-Art. SQ - As desp esas deco rren tes da pre- sent e Lei corr erão à cont a da dota ção próp ria cons igna da no or- çame nto do Esta do ao Min istér io Púb lico , supl eme ntad a, se nece s sári o, no term o da Legi slaç ão em vigo r.
+Art. SQ - As desp esas deco rren tes da pre- sent e Lei corr erão à cont a da dota ção próp ria cons igna da no orçame nto do Esta do ao Min istér io Púb lico , supl eme ntad a, se nece s sári o, no term o da Legi slaç ão em vigo r.
 
 **Art. 60** - Esta Lei entr a em vigo r na data de sua publ icaç ão, retro agin do seus efei tos fina ncei ros a lQ de març o de 1993 .
 

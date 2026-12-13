@@ -185,7 +185,7 @@ II - as inerentes ao exercício de direção, participação em .órgãos colegi
 
 I - Professor Graduado - exercício das atividades de Ensino Médio, Médio Profissionalizante e Superior, participação em atividades de pesquisa ou extensão, em caráter coletivo ou individual, seleção e orientação de monitores e orientação de monografia de graduação;
 
-II - Professor Mestre - além das atribuições da classe . de Professor Graduado, atividades de ensino em cursos de pós-graduação lato sensu, elaboração e execução de projetos de pesquisa ou elaboração, coordenação e execução de projetos de extensão, orientação de alunos de pós-graduação lato sensu e bolsista de iniciação científica, aperfeiçoamento e participação em banca de concurso público para Professor Graduado e Professor Mestre e processo seletivo de Professor Substituto; 111 - Professor Doutor - além das atribuições da classe de Professor Mestre, atividades de ensino em curso de pós- graduação stricto sensu, coordenação de projetos de pesquisa, orientação ~
+II - Professor Mestre - além das atribuições da classe . de Professor Graduado, atividades de ensino em cursos de pós-graduação lato sensu, elaboração e execução de projetos de pesquisa ou elaboração, coordenação e execução de projetos de extensão, orientação de alunos de pós-graduação lato sensu e bolsista de iniciação científica, aperfeiçoamento e participação em banca de concurso público para Professor Graduado e Professor Mestre e processo seletivo de Professor Substituto; 111 - Professor Doutor - além das atribuições da classe de Professor Mestre, atividades de ensino em curso de pós-graduação stricto sensu, coordenação de projetos de pesquisa, orientação ~
 
 •
 

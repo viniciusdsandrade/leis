@@ -49,7 +49,7 @@ V - realização de seleções e concursos públicos para cargos do quadro funci
 
 VI - promoção e divulgação de eventos técnicos, culturais e educativos atinentes às finalidades das comissões permanentes e temporárias.
 
-**Parágrafo único.** A seleção das despesas a serem custeadas pelo Fundo deve ser direcionada para consecução do interesse público, em compatibilidade com os fins institucionais da Assembleia Legislativa, e balizada por ações que conduzam ao bem- estar físico, psíquico e social dos servidores.
+**Parágrafo único.** A seleção das despesas a serem custeadas pelo Fundo deve ser direcionada para consecução do interesse público, em compatibilidade com os fins institucionais da Assembleia Legislativa, e balizada por ações que conduzam ao bem-estar físico, psíquico e social dos servidores.
 
 **Art. 5.º** A gestão do Fundo de Fomento à Atividade Legislativa cabe ao Presidente da Assembleia Legislativa, consoante prescreve o artigo 2.º, §4.º da Lei Estadual n. 4.375, de 19 de agosto de 2016, competindo-lhe, precipuamente:
 

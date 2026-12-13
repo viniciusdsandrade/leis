@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 3.030 de 19 70 setembro , de 09 de Reconhece de utilidade pública o Gina sio Comercial de Caaporã e dá outras provi- dências.
+LEI N. 3.030 de 19 70 setembro , de 09 de Reconhece de utilidade pública o Gina sio Comercial de Caaporã e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei :
 

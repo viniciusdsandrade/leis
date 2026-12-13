@@ -37,7 +37,7 @@ II - estimular a produção em maior escala, do leite e seus derivados, fortalec
 
 III - elevar a capacidade competitiva dos produtos lácteos de Rondônia, pela melhoria dos padrões y/Jâe qualidade, produtividade, preço e pela expansão de seus mercados;
 
-IV - promover a interiorização do desenvolvimento em consonância com o zoneamento sócio- econômico ecológico, através do ordenamento espacial das atividades produtivas, estimulando o surgimento de novas bacias leiteiras dinâmicas e competitivas;
+IV - promover a interiorização do desenvolvimento em consonância com o zoneamento sócio-econômico ecológico, através do ordenamento espacial das atividades produtivas, estimulando o surgimento de novas bacias leiteiras dinâmicas e competitivas;
 
 V - promover e estimular a criação de centros integrados de produção agrosilvopastoril;
 
@@ -149,7 +149,7 @@ XIV - Serviço de Apoio às Micros e Pequenas Empresas de Rondônia - SEBRAE;
 
 XV - Conselho Regional de Medicina Veterinária - CRMV;
 
-XVI - Associação de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER- RO;
+XVI - Associação de Assistência Técnica e Extensão Rural do Estado de Rondônia - EMATER-RO;
 
 XVII - Associação dos Engenheiros Agrônomos do Estado de Rondônia - AEARON;
 

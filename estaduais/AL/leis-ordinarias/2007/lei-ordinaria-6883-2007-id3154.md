@@ -27,7 +27,7 @@ DISPÕE SOBRE OS CARGOS EM COMISSÃO DE SECRETARIADO PARLAMENTAR DO QUADRO DE PE
 
 **Art. 2º** Os ocupantes dos cargos em comissão de secretário parlamentar serão lotados nos gabinetes parlamentares respectivos e reger-se-ão pelas normas estatutárias e disciplinares aplicáveis aos demais servidores da Assembleia Legislativa. (Redação dada pela Lei nº 7.411, de 04.09.2012).
 
-“Art. 2º Os ocupantes dos cargos em comissão de secretário parlamentar terão exercício exclusivamente nos gabinetes parlamentares, e reger- se-ão pelas normas estatutárias e disciplinares aplicáveis aos demais servidores da Assembléia Legislativa.”
+“Art. 2º Os ocupantes dos cargos em comissão de secretário parlamentar terão exercício exclusivamente nos gabinetes parlamentares, e reger-se-ão pelas normas estatutárias e disciplinares aplicáveis aos demais servidores da Assembléia Legislativa.”
 
 **Art. 3º** A indicação para os cargos em comissão de secretariado parlamentar e a fixação dos respectivos níveis de retribuição serão feitas pelo titular do gabinete, com efeitos a partir da posse e respectivo exercício, proibida a retroação, observada ainda a disponibilidade de verba na forma do art. 10.
 

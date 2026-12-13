@@ -21,7 +21,7 @@ LEI N.° 4.670 de 19 84 Dã nome de "Professor Se verino Lopes Loureiro". a uma 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 10- Fica denominada de "Professor Severino Lo- pes Loureiro" a uma das Escolas de l0 e 20 Graûs, da Cidade de Campina Gran de •
+Art. 10- Fica denominada de "Professor Severino Lopes Loureiro" a uma das Escolas de l0 e 20 Graûs, da Cidade de Campina Gran de •
 
 Art. 20- Esta Lei entrarã em vigor na data de sua pu blicação, revogadas as disposições em contrario. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa de 1984;960 da Proclamação da República. de dezembro
 

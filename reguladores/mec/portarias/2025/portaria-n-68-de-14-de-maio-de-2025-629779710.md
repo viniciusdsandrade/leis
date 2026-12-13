@@ -26,7 +26,7 @@ A PRESIDENTA DA FUNDAÇÃO JOAQUIM NABUCO, no uso das atribuições que lhe fora
 | Meta III | Publicar 50 textos de divulgação científica em diferentes formatos acessíveis ao público não especialiazado. |
 | Meta IV | Publicar 50 textos em anais de eventos científicos. |
 | Meta V | Publicar 4 (quatro) capítulos de livros nas áreas de Cultura e Ciências Sociais Aplicadas. |
-| Meta VI | Realizar 57 eventos científicos educacionais e/ou culturais (simpósios, mesas redondas, colóquios, exposições, atividades lúdico-educativas, entre outros) para divulgação dos acervos e do conhecimento nas áreas de Educação, das Ciências Humanas e Sociais e no campo técnico- científico. |
+| Meta VI | Realizar 57 eventos científicos educacionais e/ou culturais (simpósios, mesas redondas, colóquios, exposições, atividades lúdico-educativas, entre outros) para divulgação dos acervos e do conhecimento nas áreas de Educação, das Ciências Humanas e Sociais e no campo técnico-científico. |
 | Meta VII | Realizar 28 pesquisas nas áreas da Educação, Cultura e das Ciências Sociais Aplicadas e Humanas. |
 | Meta VIII | Promover 33 cursos/minicursos entre presenciais e remotos para o aprimoramento técnico científico e o desenvolvimento local sustentável. |
 | Meta IX | Oferecer 3 (três) cursos stricto sensu. |

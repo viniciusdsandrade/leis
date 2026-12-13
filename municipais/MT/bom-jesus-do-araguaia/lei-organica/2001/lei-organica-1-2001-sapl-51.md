@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.bomjesusdoaraguaia.mt.leg.br/norma/51"
 fonte_texto: "https://sapl.bomjesusdoaraguaia.mt.leg.br/media/sapl/public/normajuridica/2001/51/lei_organica_atualizada_2020_1.pdf"
 sha256_fonte: "0ad4ac3b259277b15afb83358e1e090f6fb704e037b83aa58e2267a701e5817d"
-sha256_texto: "7fa33ebd71e10a35dc53c790e946944696769291f0e02718f3e34cf9d4e648d4"
+sha256_texto: "bef0dab2086a8d3ad6e68aad105eae4e408ebeb8b54328ffa8fbb1e320d9b930"
 baixado_em: "2026-10-15"
 ---
 
@@ -71,7 +71,7 @@ SUB-SEÇÃO III DO VEREADOR SERVIDOR PÚBLICO 31
 
 SUB-SEÇÃO IV DAS LICENÇAS 31
 
-SUB- SEÇÃO V DA CONVOCAÇÃO DOS SUPLENTES 32
+SUBSEÇÃO V DA CONVOCAÇÃO DOS SUPLENTES 32
 
 ##### SEÇÃO III DO PROCESSO LEGISLATIVO 32
 
@@ -983,7 +983,7 @@ II – o Vereador licenciado na forma do inciso III do artigo anterior, se a mis
 
 III – a licença maternidade, será concedida segundo os mesmos critérios e condições da legislação pertinente;
 
-IV – o Vereador investido em cargo de Secretário Municipal ou Diretor Equivalente considerar- se-á automaticamente licenciado, podendo optar pelos vencimentos.
+IV – o Vereador investido em cargo de Secretário Municipal ou Diretor Equivalente considerar-se-á automaticamente licenciado, podendo optar pelos vencimentos.
 
 SUB-SEÇÃO V DA CONVOCAÇÃO DOS SUPLENTES
 
@@ -1469,7 +1469,7 @@ XXI – requerer à autoridade competente a prisão administrativa do Servidor P
 
 XXII – superintender a arrecadação dos tributos e preços, bem como a guarda e aplicação da receita, autorizando as despesas e os pagamentos, dentro das disponibilidades orçamentarias, ou dos créditos autorizados pela Câmara;
 
-XXIII – aplicar as multas previstas na legislação e nos contratos ou convênios bem como relevá- los quando for o caso;
+XXIII – aplicar as multas previstas na legislação e nos contratos ou convênios bem como relevá-los quando for o caso;
 
 XXIV – realizar audiências públicas no mínimo uma vez por ano, com entidades da sociedade civil organizada e com a comunidade em geral;
 
@@ -3119,7 +3119,7 @@ II – criar e manter viveiros de mudas destinadas a arborização de vias e log
 
 #### CAPÍTULO IX DA POLITICA RURAL
 
-**Art. 399** O município promoverá todos os meios ao seu alcance junto ao governo estadual e federal ações que visem desenvolver as atividades rurais do município, a fixação do homem a terra, dando- lhe as oportunidades previstas na legislação pertinente.
+**Art. 399** O município promoverá todos os meios ao seu alcance junto ao governo estadual e federal ações que visem desenvolver as atividades rurais do município, a fixação do homem a terra, dando-lhe as oportunidades previstas na legislação pertinente.
 
 **Art. 400** O município criará através de lei o Conselho Municipal do Desenvolvimento Rural Sustentável.
 
@@ -3145,7 +3145,7 @@ III – garantir a utilização racional dos recursos naturais.
 
 #### CAPÍTULO X DA POLÍTICA ECONÔMICA
 
-**Art. 407** O município promoverá o seu desenvolvimento econômico, agindo de modo que as atividades econômicas realizadas em seu território contribuam para elevar o nível de vida e o bem- estar social da população local, bem como para valorizar o trabalho humano.
+**Art. 407** O município promoverá o seu desenvolvimento econômico, agindo de modo que as atividades econômicas realizadas em seu território contribuam para elevar o nível de vida e o bem-estar social da população local, bem como para valorizar o trabalho humano.
 
 Parágrafo Único: Para a consecução do objetivo mencionada neste artigo, o município atuará de forma exclusiva em articulação com a União e o Estado.
 

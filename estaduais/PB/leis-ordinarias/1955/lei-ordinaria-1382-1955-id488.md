@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAIBA LEl N. 1.382, de 16 de dezembro de 1955 Abrę pela Secretaria de Educa- ção o crédito especial de ' •...:•• 20.000, Avolução do Bnsino na Pa- destinado a nova ediçao
+GOVÊRNO DA PARAIBA LEl N. 1.382, de 16 de dezembro de 1955 Abrę pela Secretaria de Educação o crédito especial de ' •...:•• 20.000, Avolução do Bnsino na Pa- destinado a nova ediçao
 
 livro rafbaiỊạ do Professor Jose Batista de Melo.
 
@@ -23,6 +23,6 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 19** - É aberto à Secretaria de Educação e Saúde, o crédito especial de $ 20.000,00 (vinte mil cruzeiros), destinado a nova edição do livre "Evolução do Ensino na Paraíba", do Professor José Batista de Mélo.
 
-**Art. 2°** - Revogam-se as disposições em contrá rio. Palácio do Govêrho do Estado da Paraíba, em João Pessoa, 16 de dezembro de 1955, 678 da Proclamação da Repú- blica. peters Товарівима
+**Art. 2°** - Revogam-se as disposições em contrá rio. Palácio do Govêrho do Estado da Paraíba, em João Pessoa, 16 de dezembro de 1955, 678 da Proclamação da República. peters Товарівима
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 20 dezembro-1955/ L SECRETÁRIO DO GOVERN

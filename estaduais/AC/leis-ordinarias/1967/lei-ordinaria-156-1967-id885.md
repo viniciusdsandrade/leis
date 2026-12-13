@@ -207,7 +207,7 @@ DA DESPESA
 
 16 - Gratificação pela participação em órgão de deliberação coletiva
 
-17 - Gratificação a professor por aulas dadas além das normais - (pró- labore)
+17 - Gratificação a professor por aulas dadas além das normais - (pró-labore)
 
 18 - Diárias
 

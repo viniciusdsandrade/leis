@@ -25,7 +25,7 @@ Art . .1º Fica e ri ado o Munic:ipio de CaLurité . clcsmembrad o do Munidpjo d
 
 Par&grafo Únjeo - Os limites do Município de Catu ri t~ são os segujntes:
 
-T - Ao Norte : com o Município de Campina Grande,ini cn- a ndo n a ponta Leste da Serra do Monte nas coordenada s 9185,4 KMN e 817,4 KME , dai vai por uma linha reta at~ o cruzamento da rodo- via Boqueirão/ Volta com o Rio são Pedro , segue por este rio a ju- sante at~ sua foz no Rio Bodocong6 .
+T - Ao Norte : com o Município de Campina Grande,ini cn- a ndo n a ponta Leste da Serra do Monte nas coordenada s 9185,4 KMN e 817,4 KME , dai vai por uma linha reta at~ o cruzamento da rodovia Boqueirão/ Volta com o Rio são Pedro , segue por este rio a jusante at~ sua foz no Rio Bodocong6 .
 
 II - Ao Leste : com o Municipio de Queimadas, com in i - cio na foz do Rio sio Pedro no Rio Bodoeong6 , segue por este rio à jusante até seu cruzamento com a rodovia do Umbuzeiro Preto n o lugar Malhadinha .
 
@@ -43,7 +43,7 @@ IV - A Oest e : com o Mun icipi o de Roq ueiri linh a reta até o cruz a Pico d 
 
 fica Art . 22 - O Mun icíp i o de Catu rilé i nteg r ado à Com arca de Boqu eirão .
 
-dar- se - á Ar t . 32 - A ins ta laç? o do Mun icí p i o ,V) ce - Pref eito e Ve rea- em 1!! de Jane i r o, com a poss e do Pref eito ~nco com os dem ais muni - dore s , elei tos e m ple i to dire to e s i mult r.i.pi os do Pa f s.
+dar-se - á Ar t . 32 - A ins ta laç? o do Mun icí p i o ,V) ce - Pref eito e Ve rea- em 1!! de Jane i r o, com a poss e do Pref eito ~nco com os dem ais muni - dore s , elei tos e m ple i to dire to e s i mult r.i.pi os do Pa f s.
 
 Esta Lei entr a e m vigo r na data de Art . 42 -
 

@@ -33,7 +33,7 @@ IV-VETADO
 
 V - desenvolver formações específicas para proHlssiollais da saúde, mobilidade urbai-ta e assistênciasocial, visando o atendimento humanizado da população idosa; VI - fomentar a participação atava dos idosos eln conselhos, audiências e ações comunitárias que envolvam políticas públicas.
 
-Art. 3' A implementação do Programa poderá ocorrer por meio de convênios e parcerias com municípios, instituições de ensino, organizações da sociedade civil e iniciativa priva-da.
+Art. 3' A implementação do Programa poderá ocorrer por meio de convênios e parcerias com municípios, instituições de ensino, organizações da sociedade civil e iniciativa privada.
 
 Art.4'VETADO
 

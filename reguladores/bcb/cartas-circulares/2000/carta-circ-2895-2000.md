@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002895
 
-Dispoe sobre o fornecimento de dados no ambito do zoneamento agricola, de conformidade com o dispos- to na Resolucao n. 2.403, de 1997.
+Dispoe sobre o fornecimento de dados no ambito do zoneamento agricola, de conformidade com o disposto na Resolucao n. 2.403, de 1997.
 
-Com base no art. 3. da Resolucao n. 2.403, de 25 de junho de 1997, e em razao de solicitacao do Servico de Monitoramento do Pro- grama de Garantia da Atividade Agropecuaria (PROAGRO), do Ministerio da Agricultura e do Abastecimento, divulgamos nova relacao de dados a serem encaminhados aquela Pasta, em substituicao a constante do anexo a Carta-Circular n. 2.757, de 12 de agosto de 1997, abrangendo cultu- ras permanentes enquadradas no Programa.
+Com base no art. 3. da Resolucao n. 2.403, de 25 de junho de 1997, e em razao de solicitacao do Servico de Monitoramento do Programa de Garantia da Atividade Agropecuaria (PROAGRO), do Ministerio da Agricultura e do Abastecimento, divulgamos nova relacao de dados a serem encaminhados aquela Pasta, em substituicao a constante do anexo a Carta-Circular n. 2.757, de 12 de agosto de 1997, abrangendo culturas permanentes enquadradas no Programa.
 
 Brasilia, 3 de fevereiro de 2000.
 
@@ -36,7 +36,7 @@ SUBGRUPO - 1B: 01 - data de registro dos dados do "GRUPO 1"; 02 - numero da oper
 
 GRUPO - 2 (\*)
 
-01 - data de registro dos dados do "GRUPO 2"; 02 - data inicial da semeadura; 03 - data final da semeadura; 04 - percentual de emergencia em relacao a area total do empreendi- mento enquadrado; 05 - plantio direto, 06 - codigo do solo onde implantada a cultura; 07 - ciclo do cultivar utilizado no plantio; 08 - mes(es) previsto(s) para colheita; 09 - ano(s) previsto(s) para colheita;
+01 - data de registro dos dados do "GRUPO 2"; 02 - data inicial da semeadura; 03 - data final da semeadura; 04 - percentual de emergencia em relacao a area total do empreendimento enquadrado; 05 - plantio direto, 06 - codigo do solo onde implantada a cultura; 07 - ciclo do cultivar utilizado no plantio; 08 - mes(es) previsto(s) para colheita; 09 - ano(s) previsto(s) para colheita;
 
 GRUPO - 3
 

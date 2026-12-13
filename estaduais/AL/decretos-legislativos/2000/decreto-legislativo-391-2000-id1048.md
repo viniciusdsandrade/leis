@@ -17,10 +17,10 @@ baixado_em: 2026-10-15
 
 D.O.05/09/00 ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL de 25 de agosto
 
-DECRETO LEGISLATIVO N: 391 de 2000 SUBSTITUI MEMBRO DA COMISSÃO PARLAMENTAR DE INQUERITO, CRIADA PELO DECRETO LEGIS- LATIVA N° 390/00.
+DECRETO LEGISLATIVO N: 391 de 2000 SUBSTITUI MEMBRO DA COMISSÃO PARLAMENTAR DE INQUERITO, CRIADA PELO DECRETO LEGISLATIVA N° 390/00.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo:
 
-**Art. 19** - Integra,o Deputado JÚNIOR LEÃO como membro da Co- missão Parlamentar de Inquérito, instituída pelo Decreto Legis- lativo n° 390/00, de 25 de maio de 2000, em substituição ao De- putado CELSO LUIZ.
+**Art. 19** - Integra,o Deputado JÚNIOR LEÃO como membro da Comissão Parlamentar de Inquérito, instituída pelo Decreto Legislativo n° 390/00, de 25 de maio de 2000, em substituição ao Deputado CELSO LUIZ.
 
-**Art. 20** - Este Decreto Legislativo entrará em vigor na da- ta de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL , em Maceió, 25 de agosto de 2000. Deputada ZIANE COSTA Presidente morim Roch Diretor Geral
+**Art. 20** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL , em Maceió, 25 de agosto de 2000. Deputada ZIANE COSTA Presidente morim Roch Diretor Geral

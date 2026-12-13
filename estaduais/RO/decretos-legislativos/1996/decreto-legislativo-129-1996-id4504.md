@@ -19,10 +19,10 @@ ASSEMBLÉIA LEGISLATIVA
 
 DECRETO LEGISLATIVO N° 129, DE 22 DE MAIO DE 1996.
 
-Aprova o nome do Senhor José .Aleixo da Silva para o cargo de Administrador do Município de São Francisco do Gua- poré.
+Aprova o nome do Senhor José .Aleixo da Silva para o cargo de Administrador do Município de São Francisco do Guaporé.
 
-A ASSEMBLÉIA LEG SLATIVA DO ESTADO DE RONDÓ- NIA, decreta:
+A ASSEMBLÉIA LEG SLATIVA DO ESTADO DE RONDÓNIA, decreta:
 
 o do Senhor José .Aleixoda Silva para o anc co do Guaporé.
 
-~~L~o tra em vigor na data de sua publi- cação,
+~~L~o tra em vigor na data de sua publicação,

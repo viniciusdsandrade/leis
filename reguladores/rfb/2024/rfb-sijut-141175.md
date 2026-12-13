@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141175
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141175/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141175"
-sha256_texto: "25cba63497e1eacd56331ce71381124c8ab27aefa5585ec0de360387b2bbaa65"
+sha256_texto: "ee527ff8d5518b1dcd3a21f5de0f8f0b6b9f866f98cbec6f1f028ee5219dfed1"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Interna Cosit nº 6, de 7 de outubro de 2024
@@ -166,7 +166,7 @@ c) para pagamento do crédito inscrito em Dívida Ativa: 1. sessenta por cento, 
 
 **§ 5º** É facultada a realização de depósito à disposição da seguridade social, sujeito ao mesmo percentual do item 1 da alínea "b" do inciso III, desde que dentro do prazo legal para apresentação de defesa.
 
-**§ 6º** À correção monetária e aos acréscimos legais de que trata este artigo aplicar- se-á a legislação vigente em cada competência a que se referirem.
+**§ 6º** À correção monetária e aos acréscimos legais de que trata este artigo aplicar-se-á a legislação vigente em cada competência a que se referirem.
 
 **§ 8º.** Sobre as contribuições devidas e apuradas com fundamento no inciso IV do caput do art. 127 e no § 1º do art. 348 incidirão juros moratórios de cinco
 
@@ -208,7 +208,7 @@ Texto disponível em https://www.gov.br/pgfn
 
 de 2016, que dispensa a apresentação de contestação, o oferecimento de contrarrazões, a interposição de recursos, bem como a desistência dos já interpostos, em temas sobre os quais exista jurisprudência consolidada do STF em matéria constitucional ou de Tribunais Superiores em matéria infraconstitucional, em sentido desfavorável à Fazenda Nacional. Aproveitando o ensejo da consulta que nos foi submetida para exame, entende-se conveniente, dada a similaridade dos assuntos, incluir na lista de dispensa de impugnação judicial o tema referente à inexigibilidade de juros de mora e de multa sobre a indenização prevista no art. 96, inciso IV da Lei nº 8.213, de 1991, se o período a ser indenizado for anterior à vigência da MP nº 1.523, de 1996. Com efeito, o referido ato normativo também deu nova redação ao inciso IV, do
 
-art. 96, da Lei nº 8.213, de 1991, para impor a incidência de juros de mora e de multa sobre a indenização da contribuição previdenciária nele mencionada, senão vejamos: [...] Como o conteúdo do inciso IV, do art. 96, da Lei nº 8.213, de 1991, na redação dada pela MP nº 1.523, de 1996, é praticamente idêntico ao conferido pela mesma medida provisória ao art. 45 da Lei nº 8.212, de 1991, (atual art. 45-A) e que as considerações feitas anteriormente são aplicáveis ipsis litteris, reputa-se desnecessário repeti-las novamente. Assim, vislumbra-se improvável a reversão do entendimento do STJ, enquadrando- se o tema na previsão do art. 2º, VII, da Portaria PGFN nº 502, de 2016. Reitera-se que a matéria não ostenta contornos constitucionais, o que inviabiliza a sua submissão, via recurso extraordinário, à apreciação da Suprema Corte.
+art. 96, da Lei nº 8.213, de 1991, para impor a incidência de juros de mora e de multa sobre a indenização da contribuição previdenciária nele mencionada, senão vejamos: [...] Como o conteúdo do inciso IV, do art. 96, da Lei nº 8.213, de 1991, na redação dada pela MP nº 1.523, de 1996, é praticamente idêntico ao conferido pela mesma medida provisória ao art. 45 da Lei nº 8.212, de 1991, (atual art. 45-A) e que as considerações feitas anteriormente são aplicáveis ipsis litteris, reputa-se desnecessário repeti-las novamente. Assim, vislumbra-se improvável a reversão do entendimento do STJ, enquadrando-se o tema na previsão do art. 2º, VII, da Portaria PGFN nº 502, de 2016. Reitera-se que a matéria não ostenta contornos constitucionais, o que inviabiliza a sua submissão, via recurso extraordinário, à apreciação da Suprema Corte.
 
 Desse modo, sugere-se a inclusão de tema no item 1.8 - s (Contribuição Previdenciária) da lista relativa ao art. 2º, inciso VII, da Portaria PGFN nº 502, de 2016, nos seguintes termos:
 

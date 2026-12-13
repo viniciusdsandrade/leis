@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.148 , de 24 de de 19 64 março Autoriza o Govêrno do Estado a construir um Grupo Esco- lar em Campina Grande.
+LEI N.° 3.148 , de 24 de de 19 64 março Autoriza o Govêrno do Estado a construir um Grupo Escolar em Campina Grande.
 
 O GOVERNADOR DÓ ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

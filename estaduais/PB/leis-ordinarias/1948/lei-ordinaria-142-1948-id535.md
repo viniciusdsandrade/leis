@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 QOVERNO DO ESTADO DA PARAIBA de 1940 OUTUBRO
 
-LEI N. 142 de 9 de Autoriza o Poder Executivo a ga- ranțir um emprestino interno destina- do a construçao do Lercado Publico da cidado de Patos.
+LEI N. 142 de 9 de Autoriza o Poder Executivo a ga- ranțir um emprestino interno destinado a construçao do Lercado Publico da cidado de Patos.
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Poder Executivo autorizado a garantir um empréstimo ao município de Patos do valor até um milhão e duzentos mil cruzeiros ( 1.200.000,00) cujo produto scrá destinado à construção do Mercado Público da cidade do mesmo nome.
 
-**Art. 20** - C empréstimo de que trata o artig o enterior poderá ser contraido no panco do Brasil, na Caixa Econômica Federal ou em qualquer Instituto, autarquia ou estabelecimento de crédito do país, pelo prazo máximo de oito anos, a juros módicos e resgatável em prestações anu- ais.
+**Art. 20** - C empréstimo de que trata o artig o enterior poderá ser contraido no panco do Brasil, na Caixa Econômica Federal ou em qualquer Instituto, autarquia ou estabelecimento de crédito do país, pelo prazo máximo de oito anos, a juros módicos e resgatável em prestações anuais.
 
-**Art. 3º** - Para assegurar o cumprimento das o- brigações decorrentos da operação prevista nesta lei, município mutuário reservará, mediante recolhimento aos co fres do Estado, anualmente, da arrecadação do imposto de indústria e profissão, a quentia necessária ao pagamento da
+**Art. 3º** - Para assegurar o cumprimento das obrigações decorrentos da operação prevista nesta lei, município mutuário reservará, mediante recolhimento aos co fres do Estado, anualmente, da arrecadação do imposto de indústria e profissão, a quentia necessária ao pagamento da
 
 Publicado no dia 13 de outubro corrente no DIÁRIO OFICIAL doẠstado- secretaria do Governo 3 de outubro de 1948.
 

@@ -31,7 +31,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 I - conscientizar a sociedade sobre a importância do combate aos maus-tratos e à crueldade contra os animais;
 
-II - incentivar a participação da comunidade na prevenção e na denúncia de casos de maus- tratos e crueldade contra os animais;
+II - incentivar a participação da comunidade na prevenção e na denúncia de casos de maus-tratos e crueldade contra os animais;
 
 III - promover o debate sobre políticas públicas de enfrentamento aos maus-tratos e crueldade contra os animais;
 

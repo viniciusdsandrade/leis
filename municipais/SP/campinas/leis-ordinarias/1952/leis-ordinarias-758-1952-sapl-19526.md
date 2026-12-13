@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 4478 , PLO 151
 fonte: "https://sapl.campinas.sp.leg.br/norma/19526"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1952/19526/19526_texto_integral.pdf"
 sha256_fonte: "684c9f5fc48476515d11783e79b76bb55edff314c5de2733981678873d92c5b9"
-sha256_texto: "06f59984c6799d7faaf2061e4363dd505d805420b8e7a95db7a7ba592a5c1d51"
+sha256_texto: "60ae54d969ad722543c43672c31b2db21b526b99bae35cfe4b91ff56013c4885"
 baixado_em: "2026-10-30"
 ---
 
@@ -195,7 +195,7 @@ III - sobre qualquer outro assunto de exclusiva competência da Seção, mediant
 
 d) - por intermédio do Serviço de Lançamentos de Atividades dos Contribuintes: 1 - os serviços atinentes a lançamentos e informações em processos sobre Impostos de Indústrias e Profissões, dos Impostos de Licença e Publicidade; 2 - todas as demais medidas tendentes a manter a regularidade e desenvolvimento dos serviços a seu cargo.
 
-e) - por intermédio do Serviço de Lançamentos dos Tributos Imobiliários: 1 - os serviços atinentes a lançamentos e informações em processos sobre Imposto Predial, Territorial e sobre as taxas de água, esgoto, limpeza das vias pú-blicas, remoção de lixo domiciliar e conservação de estradas de rodagem e outros que forem criados; 2 - todas as demais medidas tendentes a manter, regularizar e desenvolver os serviços a seu cargo.
+e) - por intermédio do Serviço de Lançamentos dos Tributos Imobiliários: 1 - os serviços atinentes a lançamentos e informações em processos sobre Imposto Predial, Territorial e sobre as taxas de água, esgoto, limpeza das vias públicas, remoção de lixo domiciliar e conservação de estradas de rodagem e outros que forem criados; 2 - todas as demais medidas tendentes a manter, regularizar e desenvolver os serviços a seu cargo.
 
 #### CAPÍTULO IV Do Departamento Legal Artigo 5º. - Ao Departamento Legal compete:
 
@@ -367,7 +367,7 @@ III - Contratados. Artigo 17. - O Corpo de Bombeiros, como entidade de constitui
 
 **Artigo 21.** - Aos funcionários do Q.P. fica ressalvado o direito de optarem expressamente, a qualquer tempo, pelo ingresso no Q.O., sendo-lhes assegurada, entretanto, a situação pessoal de direitos e vantagens.
 
-**§ 1º.** - Os cargos do Q.P. ficarão extintos à medida que se vagarem, por qualquer motivo; independentemente de decreto ou ato declaratório dessa medida. Artigo 22. - Aos funcionários do Quadro Administrativo (Q.A.) ocupantes de cargos isolados e que exercem funções de natureza braçal, fica facultado o ingresso no Quadro de Operários (Q.O.), nas condições referidas no Artigo 21 e seu parágrafo. Artigo 23. - Fica elevado para 70% a percentagem sobre os vencimentos cor- respondentes aos cargos anteriormente considerados em regime de tempo integral, enquanto mantidos sob esse regime. Artigo 24. - Os titulares de cargos cujas denominações tenham sido alteradas, continuarão no exercício das respectivas funções, independentemente de qualquer formalidade, com todos os direitos e vantagens assegurados por esta lei. Artigo 25. - O funcionário que ao se aposentar esteja no exercício de cargo em comissão, há mais de 4 anos, terá os proventos de sua aposentadoria calculados na base dos vencimentos desse cargo. Artigo 26. - Os funcionários do Q.A., Q.E. e C.B. que, pelas disposições desta Lei, não forem beneficiados com aumento de vencimentos igual ou superior a 20 %, perceberão o adicional necessário para atingir esse aumento mínimo, até que sejam nomeados, a qualquer título, para cargo de maior vencimento.
+**§ 1º.** - Os cargos do Q.P. ficarão extintos à medida que se vagarem, por qualquer motivo; independentemente de decreto ou ato declaratório dessa medida. Artigo 22. - Aos funcionários do Quadro Administrativo (Q.A.) ocupantes de cargos isolados e que exercem funções de natureza braçal, fica facultado o ingresso no Quadro de Operários (Q.O.), nas condições referidas no Artigo 21 e seu parágrafo. Artigo 23. - Fica elevado para 70% a percentagem sobre os vencimentos correspondentes aos cargos anteriormente considerados em regime de tempo integral, enquanto mantidos sob esse regime. Artigo 24. - Os titulares de cargos cujas denominações tenham sido alteradas, continuarão no exercício das respectivas funções, independentemente de qualquer formalidade, com todos os direitos e vantagens assegurados por esta lei. Artigo 25. - O funcionário que ao se aposentar esteja no exercício de cargo em comissão, há mais de 4 anos, terá os proventos de sua aposentadoria calculados na base dos vencimentos desse cargo. Artigo 26. - Os funcionários do Q.A., Q.E. e C.B. que, pelas disposições desta Lei, não forem beneficiados com aumento de vencimentos igual ou superior a 20 %, perceberão o adicional necessário para atingir esse aumento mínimo, até que sejam nomeados, a qualquer título, para cargo de maior vencimento.
 
 **§ 1º.** - O adicional provisório a que se refere este artigo será suprimido se a promoção lograda pelo beneficiado oferecer melhoria de vencimentos, igual ou maior do que o seu valor.
 

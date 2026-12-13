@@ -19,10 +19,10 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOAO PESSOA P. F.
 
 LEI N° 253, DE 10 DE DEZEMBRO DE 1948
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica adicionado ao tempo de serviç• da professora D. Laura Cantalice da Trindade, do Quadro Uni- co do Estado, o periodo de cinco (5) anos, um (1) mês e nove (9) dias em que serviu como professora da escola particular "São José", anexa à Escola Paroquial de Nossa Senhora de Lour des desta Capital, subvencionada pelo Estado.
+**Art. 18** - Fica adicionado ao tempo de serviç• da professora D. Laura Cantalice da Trindade, do Quadro Unico do Estado, o periodo de cinco (5) anos, um (1) mês e nove (9) dias em que serviu como professora da escola particular "São José", anexa à Escola Paroquial de Nossa Senhora de Lour des desta Capital, subvencionada pelo Estado.
 
-**Art. 28** - Revogam-se as disposições em contrá- rio. Paço da Assembléia Legislativa do Estado da Pa- raíba, em 10 de Dezembro de 1948. Jead Gilhome ante YEPM/
+**Art. 28** - Revogam-se as disposições em contrário. Paço da Assembléia Legislativa do Estado da Paraíba, em 10 de Dezembro de 1948. Jead Gilhome ante YEPM/
 
 Publicada no DIRIO OFICIAL de 11 de decenbro corrente. PORTARTA DA ASSESIDIA LATOLITTA, 17 de dezembro de 1948.

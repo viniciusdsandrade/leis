@@ -17,7 +17,7 @@ PODER LEGISLATIVO ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 LEI N. 4.942, DE 4 DE OUTUBRO DE 2019.
 
-DISPÕE sobre a isenção de pagamento de taxas de revalidação de diplomas de graduação, pós- graduação, mestrado, doutorado para os refugiados no Estado do Amazonas.
+DISPÕE sobre a isenção de pagamento de taxas de revalidação de diplomas de graduação, pós-graduação, mestrado, doutorado para os refugiados no Estado do Amazonas.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 

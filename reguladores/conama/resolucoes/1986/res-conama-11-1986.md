@@ -27,7 +27,7 @@ I - Alterar o inciso XVl e acrescentar o inciso XVII ao artigo 2o, da Resoluçã
 
 XVI - Qualquer atividade que utilizar carvão vegetal, derivados ou produtos similares, em quantidade superior a dez toneladas por dia.
 
-XVII - Projetos Agropecuários que contemplem áreas acima de 1.000 ha ou menores, neste caso, quando se tratar de áreas significativas em termos percentuais ou de impor- tância do ponto de vista ambiental, inclusive nas áreas de proteção ambiental.”
+XVII - Projetos Agropecuários que contemplem áreas acima de 1.000 ha ou menores, neste caso, quando se tratar de áreas significativas em termos percentuais ou de importância do ponto de vista ambiental, inclusive nas áreas de proteção ambiental.”
 
 II - Esta Resolução entra em vigor na data de sua publicação.
 

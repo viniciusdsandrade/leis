@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Norma_624_20090625_1.ht
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/36190"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Lc%20624.pdf"
 sha256_fonte: "d9af3527b162acb445c16535ad703863646f7fffc72b0bf5eaa5e805ddbbe0ba"
-sha256_texto: "4af104658e8f7b6b9c047c62c98033f88cb971c8093abcdf7e134542e082df83"
+sha256_texto: "277381dd41bebf480e5b88058a3e3b7acbd2f53abb7c4281fc33842f0b98fa65"
 baixado_em: "2026-10-28"
 ---
 
@@ -45,7 +45,7 @@ O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal 'aprovo
 
 **Art. 1º** Na Unidade de Estruturação Urbana (UEU) 02 da Macrozo- na (MZ) 04, ficam alterados os limites das Subunidades 01 e 02, e-fica criada a Subunidade 07 — Cooperativa dos Moradores da Colina do Prado —, conforme o Croqui 1 do Anexo desta Lei Complementar.
 
-**Art. 2º** Na UEU 04 da MZ 06, ficam alterados os limites das Subu- nidades 02, 07 — Gootepa — e 08, conforme o Eroqui 2 do Anexo desta Lei Com- plementar. =
+**Art. 2º** Na UEU 04 da MZ 06, ficam alterados os limites das Subunidades 02, 07 — Gootepa — e 08, conforme o Eroqui 2 do Anexo desta Lei Complementar. =
 
 **Art. 3º** Na UEU 22 da MZ 08, ficam alterados os limites da Subu-
 
@@ -53,11 +53,11 @@ nidade 02, e fica criada a. Subunidade 07 — Pitangueira, —, conforme o Croqu
 
 **Art.4º** Na UEU 22 da MZ 08, ficam alterados os limites das Subu- |
 
-nidades 01 e 02,e ficam criadas as Subunidades 06 — Primavera — e 11, confor- me o Croqui 4 do Anexo desta Lei Complementar. |
+nidades 01 e 02,e ficam criadas as Subunidades 06 — Primavera — e 11, conforme o Croqui 4 do Anexo desta Lei Complementar. |
 
-**Art. 5º** Na UEU 22 da MZ 08, ficam alterados os limites das Subu- nidades 01 e 02, e ficam criadas as Subunidades 05 — Condomínio Mariante e Sertão Ie II — e 08, conforme o Croqui 5 do Anexo desta Lei isentar
+**Art. 5º** Na UEU 22 da MZ 08, ficam alterados os limites das Subunidades 01 e 02, e ficam criadas as Subunidades 05 — Condomínio Mariante e Sertão Ie II — e 08, conforme o Croqui 5 do Anexo desta Lei isentar
 
-Art.,6º Na UEU 22 da MZ 08, ficam alterados os limites das Subu- nidades 01, 02, 03 e 04, e ficam criadas as Subunidades 08, 09 e 10 — Loteamen- to Quinta do Portal —, conforme o Croqui 6 do Anexo desta Lei Complementar.
+Art.,6º Na UEU 22 da MZ 08, ficam alterados os limites das Subunidades 01, 02, 03 e 04, e ficam criadas as Subunidades 08, 09 e 10 — Loteamento Quinta do Portal —, conforme o Croqui 6 do Anexo desta Lei Complementar.
 
 já
 
@@ -73,7 +73,7 @@ PRETCI LUNA IVRVIVIGIPAL VE PURIUALEVHE ' |
 
 ' 4
 
-**Art. 7º** Na UEU: 08 da MZ 06, ficâm alterados os limites da Subu- nidade 01, é ficam criadas as Subunidades 03 — Cooperativa Habitacional Santo Antônio e Moradas da Colina — e 04, conforme o Croqui 7 do Anexo desta Lei Complementar.
+**Art. 7º** Na UEU: 08 da MZ 06, ficâm alterados os limites da Subunidade 01, é ficam criadas as Subunidades 03 — Cooperativa Habitacional Santo Antônio e Moradas da Colina — e 04, conforme o Croqui 7 do Anexo desta Lei Complementar.
 
 **Art. 8º** Na UEU 10 da MZ 06, ficam alterados os lihites da Subu-:
 
@@ -91,15 +91,15 @@ PRETCI LUNA IVRVIVIGIPAL VE PURIUALEVHE ' |
 
 nidade 02, e fica criada a Subunidade 07; na UEU 16 da MZ 08, ficam alterados
 
-os limites das Subunidades 01 e 09, e ficam criadas as Subunidades 17, 20 e 21; a Subunidade 07 da UEU 12 da MZ 05 e a Subunidade 21 da UEU 16 da MZ 08 correspondem às áreas Estrada João Passuelo e Loteamento Luiz Guazzeli; con- forme o Croqui 10 do Anexo desta Lei Complementar.
+os limites das Subunidades 01 e 09, e ficam criadas as Subunidades 17, 20 e 21; a Subunidade 07 da UEU 12 da MZ 05 e a Subunidade 21 da UEU 16 da MZ 08 correspondem às áreas Estrada João Passuelo e Loteamento Luiz Guazzeli; conforme o Croqui 10 do Anexo desta Lei Complementar.
 
-**Art. 11.** Ficam alterados os limites entre a UEU 16 da MZ 08 e a UEU 12 da MZ 05; na UEU 16 da MZ 08, ficam alterados os limites das Subuni- dades 01 e 09; na UEU 12 da MZ 05, ficam alterados os limites da Subunidade 01, e fica criada a Subunidade 05 — Vila Topázio -; conioime o Croqui 11 do
+**Art. 11.** Ficam alterados os limites entre a UEU 16 da MZ 08 e a UEU 12 da MZ 05; na UEU 16 da MZ 08, ficam alterados os limites das Subunidades 01 e 09; na UEU 12 da MZ 05, ficam alterados os limites da Subunidade 01, e fica criada a Subunidade 05 — Vila Topázio -; conioime o Croqui 11 do
 
 Anexo desta Lei Complementar: f
 
-**Art. 12.** Ficam alterados os limites entre a UEU 16 da MZ 08 e à UEU 12 da MZ 05; na UEU 16 da/MZ 08, ficam alterados os limites das Subuni- dades 08 e 12; na UEU 12 da MZ 05, ficam alterados os limites das Subunidades 01, 03 e 04, e fica criada a Subunidade 06, a Subunidade 03 da UEU 12 da MZ 05 e a Subunidade 08 da UEU 16 da MZ 08 correspondem à área Lydia Sperb; conforme o Croqui 12 do Anexo desta Lei Complementar.
+**Art. 12.** Ficam alterados os limites entre a UEU 16 da MZ 08 e à UEU 12 da MZ 05; na UEU 16 da/MZ 08, ficam alterados os limites das Subunidades 08 e 12; na UEU 12 da MZ 05, ficam alterados os limites das Subunidades 01, 03 e 04, e fica criada a Subunidade 06, a Subunidade 03 da UEU 12 da MZ 05 e a Subunidade 08 da UEU 16 da MZ 08 correspondem à área Lydia Sperb; conforme o Croqui 12 do Anexo desta Lei Complementar.
 
-“ Art. 13. Na UEU 26 da MZ 05, ficam alterados os limites da Subu- nidade 01, e fica criada a Subunidade 13 — Loteamento Campo Novo —, confor- me o Croqui 13 do Anexo desta Lei Complementar.
+“ Art. 13. Na UEU 26 da MZ 05, ficam alterados os limites da Subunidade 01, e fica criada a Subunidade 13 — Loteamento Campo Novo —, conforme o Croqui 13 do Anexo desta Lei Complementar.
 
 **Art. 14.** Ficam alterados os limites entre a UEU 08 da MZ 07 ea UEU 40 da MZ 08; na UEU 40 da MZ 08, ficam alterados os limites da Subuni- - dade 01; na UEU 08 da MZ 07, ficam alterados os limites da Subunidade 01, e
 
@@ -115,27 +115,27 @@ conforme o Crogui: 14 do Anexo desta Lei Complementar.
 
 **Art. 15.** Ficam alterados os limites entrê a UEU 06 da MZ 07 ea
 
-“UEU 50 da MZ 08; na UEU 50. da MZ 08, ficam alterados os limites da Subuni- dade 01; na UEU 06 da MZ 07, ficam alterados os limites das Subunidades' 01,
+“UEU 50 da MZ 08; na UEU 50. da MZ 08, ficam alterados os limites da Subunidade 01; na UEU 06 da MZ 07, ficam alterados os limites das Subunidades' 01,
 
 02 e 03, é ficam criadas as Subunidagdes 05, 06 e 07 — Beco Cecílio Monza -; conforme o Croqui 15 do Anexo desta Lei Complementar.
 
-**Art. 16.** Ficam alterados os limites entreia UEU 50 da MZ 08 ea UEU 24 da MZ 06; na UEU 24 da MZ 06, ficam alterados os limites da Subuni- dade. 02, e ficam criadas as Subunidades 05. — Portal dos Pinheirós — e 06; na UEU 50 da MZ 08, ficam. alterados os limites da Subunidade 01; conforme o Croqui 16 do Anexo desta Lei Complementar.
+**Art. 16.** Ficam alterados os limites entreia UEU 50 da MZ 08 ea UEU 24 da MZ 06; na UEU 24 da MZ 06, ficam alterados os limites da Subunidade. 02, e ficam criadas as Subunidades 05. — Portal dos Pinheirós — e 06; na UEU 50 da MZ 08, ficam. alterados os limites da Subunidade 01; conforme o Croqui 16 do Anexo desta Lei Complementar.
 
-**Art. 17.** Ficam alterados os limites entre a UEU 50 da MZ 08 ea UEU 24 da MZ 06; na UEU 24 da MZ 06, ficam alterados os limites da Subuni- dade 01, e ficam criadas as Subunidades 03 —'Vila Pitinga I e II — e 04; confor- me o Croqui 17 do Anexo desta Lei Complementar.
+**Art. 17.** Ficam alterados os limites entre a UEU 50 da MZ 08 ea UEU 24 da MZ 06; na UEU 24 da MZ 06, ficam alterados os limites da Subunidade 01, e ficam criadas as Subunidades 03 —'Vila Pitinga I e II — e 04; conforme o Croqui 17 do Anexo desta Lei Complementar.
 
-**Art. 18.** Na UEU 50 da MZ 08, ficam alterados os limites da Subu- nidade 04, e fica criada a Subunidade 09 — COMNBEL -, conforme o Croqui 18. do Anexo desta Lei Complementar.
+**Art. 18.** Na UEU 50 da MZ 08, ficam alterados os limites da Subunidade 04, e fica criada a Subunidade 09 — COMNBEL -, conforme o Croqui 18. do Anexo desta Lei Complementar.
 
-**Art. 19.** Na UEU 58 da MZ 08, ficam alterados os limites da Subu- nidade 01, e fica criada a Subunidade 04 — Parque Agrícola Albion —, conforme o-Croqui 19 do Anexo desta Lei Complementar.
+**Art. 19.** Na UEU 58 da MZ 08, ficam alterados os limites da Subunidade 01, e fica criada a Subunidade 04 — Parque Agrícola Albion —, conforme o-Croqui 19 do Anexo desta Lei Complementar.
 
-**Art. 20.** Na UEU 48 da MZ 08, ficam alterados os limites da Subu- nidade 01, e fica criada a Subunidade 04 — Beco do Sabino —, conforme o Croqui 20 do Anexo desta Lei Complementar:
+**Art. 20.** Na UEU 48 da MZ 08, ficam alterados os limites da Subunidade 01, e fica criada a Subunidade 04 — Beco do Sabino —, conforme o Croqui 20 do Anexo desta Lei Complementar:
 
-**Art. 21.** Na UEU 60 da MZ 08, ficam alterados os limites da Subu- nidade 01, e fica criada a Subunidade 02 — Beco do Pradinho —, conforme o Cro-
+**Art. 21.** Na UEU 60 da MZ 08, ficam alterados os limites da Subunidade 01, e fica criada a Subunidade 02 — Beco do Pradinho —, conforme o Cro-
 
 “qui 21 do Anexo desta Lei Complementar.
 
 | Art. 22. Na UEU 80 da MZ 08, ficam alterados os limites da Subu- nidâde 01, e fica criada a Subunidade 03 — Beco do Arthur —, conforme o “Croqui 22 do Anexo desta Lei Complementar.
 
-**Art. 23.** Na UEU 62 da MZ 08, ficam alterados os lilnites das Su- bunidades 01 e 02, e fica criada a Subunidade 07 — Beco do Jesuíno (Elízia Go-
+**Art. 23.** Na UEU 62 da MZ 08, ficam alterados os lilnites das Subunidades 01 e 02, e fica criada a Subunidade 07 — Beco do Jesuíno (Elízia Go-
 
 e \* í » , A tos Vl dd - NM
 
@@ -149,13 +149,13 @@ mes da Costa) e Beco do-Jesuíno, 500 —, conforme o Croqui 23 do Anexo desta
 
 Lei Complementar.
 
-| Art. 24. Na UEU.62 da MZ 08, ficam alterados os limites da Subu- nidade 01, e fica criada a Subunidade 10 — Av. Lami, 3280 e 3500--, conforme o Croqui 24 do Anexo desta Lei Complementar.
+| Art. 24. Na UEU.62 da MZ 08, ficam alterados os limites da Subunidade 01, e fica criada a Subunidade 10 — Av. Lami, 3280 e 3500--, conforme o Croqui 24 do Anexo desta Lei Complementar.
 
-“ Art..25. Na UEU 62 da MZ 08, | ficam alterados 'os limites das Su- bunidades 01,02 e 04, e ficam criadas as Subunidades 08 — Clara fNunts — e 09, conforme o Eroqui Zeà do Anexo desta Lei Complementar.
+“ Art..25. Na UEU 62 da MZ 08, | ficam alterados 'os limites das Subunidades 01,02 e 04, e ficam criadas as Subunidades 08 — Clara fNunts — e 09, conforme o Eroqui Zeà do Anexo desta Lei Complementar.
 
 **Art. 26.** Na UEU 38 da MZ 08, ficam alterados os limites da Subu-' nidade 03, e fica criada a Subunidade 04 — Estrada Gedeon. Leite, 2545 —, con-, farm o Ro qui 26 do Anexo desta Lei Complementar.
 
-**Art. 27.** Ficam instituídas como Áreas Especiais de Interesse Soci- al II —- AEIS II — as áreas correspondentes aos loteamentos irregulates e clandes- tinos discriminados no Anexo desta Lei Complementar.
+**Art. 27.** Ficam instituídas como Áreas Especiais de Interesse Social II —- AEIS II — as áreas correspondentes aos loteamentos irregulates e clandestinos discriminados no Anexo desta Lei Complementar.
 
 **Art. 28.** Fica definido q seguinte regime urbanístico para as áreas correspondentes aos loteamentos irregulares e clandestinos: discriminados no
 
@@ -175,7 +175,7 @@ t
 
 - zendo necessária, ocorrer por meio de decreto.
 
-8 2º As edificações constantes na planta cadastral, base do Estudo de Viabilidade Urbanística, poderão ser regularizadas independentemente dos padrões definidos nesta Lei Complementar, em qualquer tempo, e as demais de- verão atender ao disposto nesta Lei Complementar.
+8 2º As edificações constantes na planta cadastral, base do Estudo de Viabilidade Urbanística, poderão ser regularizadas independentemente dos padrões definidos nesta Lei Complementar, em qualquer tempo, e as demais deverão atender ao disposto nesta Lei Complementar.
 
 —
 
@@ -185,7 +185,7 @@ FREPCII URNA IVIVNILIFAL VE PUNTO ALEGMKE
 
 —
 
-Art. 29: Esta Lei Complementar entra em vigor na data de sua pu- blicação.
+Art. 29: Esta Lei Complementar entra em vigor na data de sua publicação.
 
 PREFEITURA MUNICIPAL DE PORTO ALEGRE, 25 de junho de 2009.
 
@@ -205,13 +205,13 @@ PREPCILUMA- IVIVIVIGIPAL VE PUMIU ALEUGHE.
 
 1. Cooperativa Habitacional Santo Antônio e Moradas da Colina Macrozona 06 UEU 08 Altera Os limites da subunidade 01. - E
 
-Cria a subunidade 04 cujo Regime Urbanístico será igual ao da subuni- dade 01:
+Cria a subunidade 04 cujo Regime Urbanístico será igual ao da subunidade 01:
 
 Cria a subunidade 03 como AEIS E
 
 | 2. Loteamento Quinta do Portal. dd a: | Macrozona 08 UEU 22 o Altera os limites das subunidades 01, 02, 03 e 04
 
-Cria'as subunidades 08 cujo Regime Urbanístico será igual ao, da subu- nidade 02 e, 09 cujo regime urbanístico será igual ao da subunidade 03
+Cria'as subunidades 08 cujo Regime Urbanístico será igual ao, da subunidade 02 e, 09 cujo regime urbanístico será igual ao da subunidade 03
 
 “ Criaa Subunidade. 10'como AEIS II,
 
@@ -247,7 +247,7 @@ Altera limites da subunidade 01 !
 
 Cria a subunidade 03 como AEIS 1
 
-Cria a subuhidade 04 cujo Regime Urbanístico será igual ao da subuni- dade 01
+Cria a subuhidade 04 cujo Regime Urbanístico será igual ao da subunidade 01
 
 t ! |)
 
@@ -337,7 +337,7 @@ Cria a subunidade 07 como AEIS Ip
 
 Macrozona 08 UEU 16
 
-Altera os limites das subunidades 01 e 09 à Cria as subunidades 17 cujo Regime Urbanístico será igual ao da subu- nidade 09 e 20 cujo Regime Urbanístico será igual ao da subunidade 01 Cria a subunidade 21 como AEIS [1 . —Ç
+Altera os limites das subunidades 01 e 09 à Cria as subunidades 17 cujo Regime Urbanístico será igual ao da subunidade 09 e 20 cujo Regime Urbanístico será igual ao da subunidade 01 Cria a subunidade 21 como AEIS [1 . —Ç
 
 Eden es meo vias cute afeta
 
@@ -345,7 +345,7 @@ Eden es meo vias cute afeta
 
 20. Beco do Paladino E a Macrozona 05 UEU 26 EE Altera os limites da subunidade 01 ão: / Cria a subunidade 13 como AEIS || es
 
-' 21. Beco Cecílio Monza E Macrozona 08 UEU 50 É Altera o limite da-subunidade 01 Macrozona 07 VUEU 06 Altera os limites entre a MZ 07 VEU- 06 e MZ 08 UEU-50 Altera os limites das subunidades 01, 02 e 03 Cria as subunidades 05 cujo Regime Urbanístico será igual ao da subu- nidade 01 e 06 cujo Regime Urbanístico será igual ao da subunidade 02 Cria a subunidade 07 como AEIS Il
+' 21. Beco Cecílio Monza E Macrozona 08 UEU 50 É Altera o limite da-subunidade 01 Macrozona 07 VUEU 06 Altera os limites entre a MZ 07 VEU- 06 e MZ 08 UEU-50 Altera os limites das subunidades 01, 02 e 03 Cria as subunidades 05 cujo Regime Urbanístico será igual ao da subunidade 01 e 06 cujo Regime Urbanístico será igual ao da subunidade 02 Cria a subunidade 07 como AEIS Il
 
 ]
 

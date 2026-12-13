@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADORA DELE
 fonte: "https://sapl.campinas.sp.leg.br/norma/2412"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2003/2412/2412_texto_integral.pdf"
 sha256_fonte: "4f9e70c0416a2a2343cfd30f5fed251e9d40ff6631c186a391598b9127bff780"
-sha256_texto: "1acb16a9ba5c5ab27a623ef8959267cf62d7a4c49e2c584ed49bae527dc0dac3"
+sha256_texto: "b749cb5e101bee77b01d59f5b6751f73baf42171d5befec0146623314c922679"
 baixado_em: "2026-10-22"
 ---
 
@@ -23,7 +23,7 @@ LEI Nº. 11.652 DE 18 DE SETEMBRO DE 2003 CRIA O PROGRAMA DA AGENDA 21 NO MUNIC�
 
 A Câmara Municipal aprovou e eu, Prefeita do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Art.1º** - Fica criado no âmbito do Município de Campinas o Programa da Agenda 21 local, com a finalidade de normalizar, facilitar e ingressar as ações necessárias ao planejamento sócio- econômico ambiental participativo.
+**Art.1º** - Fica criado no âmbito do Município de Campinas o Programa da Agenda 21 local, com a finalidade de normalizar, facilitar e ingressar as ações necessárias ao planejamento sócio-econômico ambiental participativo.
 
 **Art. 2º** - VETADO
 

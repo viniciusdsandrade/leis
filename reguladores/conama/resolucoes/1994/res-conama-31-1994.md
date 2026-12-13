@@ -19,7 +19,7 @@ RESOLUÇÃO CONAMA nº 31, de 7 de dezembro de 1994 Publicada no DOU no 248, de 
 
 Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONAMA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006
 
-Define vegetação primária e secundária nos estágios ini- cial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado de Pernambuco.
+Define vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado de Pernambuco.
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que
 
@@ -27,7 +27,7 @@ Biomas lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada 
 
 Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199252, e tendo em vista o disposto em seu Regimento Interno, e Considerando a necessidade de se definir vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica em cumprimento ao disposto no artigo 6o do Decreto no 750, de 10 de fevereiro de 1993, na Resolução CONAMA nº 10, de 1º de outubro de 1993, e a fim de orientar os procedimentos para licenciamento de atividades florestais no Estado de Pernambuco, resolve:
 
-**Art. 1o** Vegetação primária é aquela de máxima expressão local, com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar signifi- cativamente suas características originais de estrutura e de espécies, onde são observadas área basal média superior a 30 m²/ha, DAP médio superior a 0,18 m e altura total média superior a 20 m.
+**Art. 1o** Vegetação primária é aquela de máxima expressão local, com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies, onde são observadas área basal média superior a 30 m²/ha, DAP médio superior a 0,18 m e altura total média superior a 20 m.
 
 **Art. 2o** Vegetação secundária ou em regeneração é aquela resultante dos processos naturais de sucessão, após supressão total ou parcial de vegetação primária por ações antrópicas ou causas naturais, podendo ocorrer árvores remanescentes da vegetação primária.
 
@@ -65,7 +65,7 @@ d) epífitas aparecendo com maior número de indivíduos e espécies em relaçã
 
 e) trepadeiras, quando presentes, são predominantemente lenhosas;
 
-f) serapilheira presente, variando de espessura de acordo com as estações do ano e a loca- lização;
+f) serapilheira presente, variando de espessura de acordo com as estações do ano e a localização;
 
 g) diversidade biológica significativa;
 
@@ -75,7 +75,7 @@ i) a composição florística está representada principalmente pelas seguintes 
 
 III - Estágio avançado de regeneração:
 
-a) fisionomia arbórea dominante sobre as demais, formando dossel fechado e relativa- mente uniforme no porte, podendo apresentar árvores emergentes; a altura média é superior a 15 m;
+a) fisionomia arbórea dominante sobre as demais, formando dossel fechado e relativamente uniforme no porte, podendo apresentar árvores emergentes; a altura média é superior a 15 m;
 
 b) espécies emergentes ocorrendo com diferentes graus de intensidade;
 

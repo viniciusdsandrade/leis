@@ -21,7 +21,7 @@ LEI N.° 2.877 , de 24 de julho de 1962 Autoriza a abertura de crédi to supleme
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir o cré dito até ao limite de seiscentos milhões de cruzeiros (0$600.000.000,00)su plementar às dotações de pessoal, a fim de atender às despesas decorren- tes de elevações de vencimentos, salários, proventos e demais vantagena • concedidos após a publicação da Lei nº 2.208, de 7 de dezembro de 1959 ( Orçamento de 1960, prorrogado para o exercício vigente).
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o cré dito até ao limite de seiscentos milhões de cruzeiros (0$600.000.000,00)su plementar às dotações de pessoal, a fim de atender às despesas decorrentes de elevações de vencimentos, salários, proventos e demais vantagena • concedidos após a publicação da Lei nº 2.208, de 7 de dezembro de 1959 ( Orçamento de 1960, prorrogado para o exercício vigente).
 
 **Parágrafo único** - A distribuição do crédito de que trata este artigo, pelas diversas rubricas orçamentárias, ficará a cargo da Con tadoria Geral do Estado.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/35955"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/35955/35955_texto_integral.pdf"
 sha256_fonte: "48b3d8fe37a2b130734eee6d734b5a9cc4ef9ca2e01f1672ef600d9b3a1da8ce"
-sha256_texto: "27d3959a6f3f1878b0c17c3255413199f9eca58caa1dece85dc1ac1107b4eaa4"
+sha256_texto: "b4614126aa594c1d3a496444a4736d6205cefcab2ce53c5252af4daa8683d6da"
 baixado_em: "2026-10-21"
 ---
 
@@ -147,7 +147,7 @@ III - suspensão da exigibilidade dos créditos incluídos em parcelamento, nos 
 
 IV - confissão extrajudicial nos termos dos arts. 348, 353 e 354 do Código de Processo Civil, e sujeição das pessoas físicas e jurídicas à aceitação plena e irretratável das condições estabelecidas nesta Lei; e
 
-V - autorização para que as parcelas sejam debitadas automaticamente em conta- corrente mantida em instituição bancária credenciada pela Administração Municipal, quando se tratar de parcelamento com mais de três parcelas, exceto para os contribuintes que não possuam conta-corrente nessas instituições bancárias.
+V - autorização para que as parcelas sejam debitadas automaticamente em conta-corrente mantida em instituição bancária credenciada pela Administração Municipal, quando se tratar de parcelamento com mais de três parcelas, exceto para os contribuintes que não possuam conta-corrente nessas instituições bancárias.
 
 **Art. 18.** O contribuinte interessado em regularizar sua situação fiscal deverá firmar acordo, obedecidos os requisitos desta Lei, nos seguintes termos:
 

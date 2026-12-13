@@ -21,11 +21,11 @@ Dá novos valores aos níveis de ven cimentos das categorias funcionais do Grupo
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 19** -· Os níveis de vencimento das Categorias do Gru- po Ocupacional Serviço de Saúde, Código SSA-1200, do Quadro Permanente da Superintendê ncia de Administraçã o do Meio Ambiente - SUDEMA, passam a ter os valores constantes do Anexo único, tabela 1, a esta Lei.
+**Art. 19** -· Os níveis de vencimento das Categorias do Grupo Ocupacional Serviço de Saúde, Código SSA-1200, do Quadro Permanente da Superintendê ncia de Administraçã o do Meio Ambiente - SUDEMA, passam a ter os valores constantes do Anexo único, tabela 1, a esta Lei.
 
 **Art. 29** - V E T A D O.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publi- caçao, retroagindo os seus efeitos financeiros a 19 de fevereiro de 1990.
+**Art. 39** - Esta Lei entra em vigor na data de sua publicaçao, retroagindo os seus efeitos financeiros a 19 de fevereiro de 1990.
 
 **Art. 49** - Revogam-se as disposições em contrário.
 
@@ -43,11 +43,11 @@ n9 48/90, ql.<. atribui novos valores aoc; níveis J "' v.'..cr::i\_:n:>J)t ·'.
 
 SUDEMA.
 
-Faço-o em relação ao art. 29, resulta~te de emende tada pela Assembléi a Legislativ a e que estabelec e, para os níveis ini- ciais do Grupo Ciência, Pesquisa e Tecnologi a -CIPES-11 00, os '""smos valores atribuído s às categoria s do Grupo de que trata o Projeto.
+Faço-o em relação ao art. 29, resulta~te de emende tada pela Assembléi a Legislativ a e que estabelec e, para os níveis iniciais do Grupo Ciência, Pesquisa e Tecnologi a -CIPES-11 00, os '""smos valores atribuído s às categoria s do Grupo de que trata o Projeto.
 
-O dispositiv o a que nego sanção contém duas ofensas ã Consti- tuição Estadual: primeiro, vincula os valores de retribuiçã o de d.uas categoria s funcionai s diferente s; segundo, faz elevar a despesa previ-, ta.
+O dispositiv o a que nego sanção contém duas ofensas ã Constituição Estadual: primeiro, vincula os valores de retribuiçã o de d.uas categoria s funcionai s diferente s; segundo, faz elevar a despesa previ-, ta.
 
-A Carta Estadual veda, expressam ente, a vinculaçã o ou equipa- raçao de venci1nent os, para efeito de r1;;muneraç~io l1<.1 serviço (art. 30, inciso XVII). Ao mesmo tempo, decl<i.ru 7.nadm.issi ve} e aumenl:o de despesa prevista nos Projetos de Lei de iniciativa exclusiva do Go- vernador (Art. 64, inciso I).
+A Carta Estadual veda, expressam ente, a vinculaçã o ou equipa- raçao de venci1nent os, para efeito de r1;;muneraç~io l1<.1 serviço (art. 30, inciso XVII). Ao mesmo tempo, decl<i.ru 7.nadm.issi ve} e aumenl:o de despesa prevista nos Projetos de Lei de iniciativa exclusiva do Governador (Art. 64, inciso I).
 
 A ocorrênci a, poi.~ta11to, desses dc>~•.n é1t;~.-:~:;~:... 1 .:, (:()}-:!~-~ •. .-.~"":·.•)~; :i Consti tt1ição Estaclual levaw~mo ii VE:'J1P,]~ <) d:Lf-31){)8 · ·( ; "') :~ ;r\_ J.'(~J: ~·:·e::· '.: ... i:·.,.
 

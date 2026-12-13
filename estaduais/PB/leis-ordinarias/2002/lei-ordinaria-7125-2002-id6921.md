@@ -83,7 +83,7 @@ f) Proceder a avaliação periódica de suas atividades junto aos parlamentares,
 
 **§ 3°** - Compete à Gerência Administrativa:
 
-a) Supervisionar as atividades relacionadas à matéria econômico- financeira e exercer a coordenação dos registros de natureza contábil;
+a) Supervisionar as atividades relacionadas à matéria econômico-financeira e exercer a coordenação dos registros de natureza contábil;
 
 b) Elaborar proposta orçamentária anual da Escola, de acordo com as diretrizes apresentadas pela Diretoria Geral a ser submetida à deliberação da Mesa Diretora;
 

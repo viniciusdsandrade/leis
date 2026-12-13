@@ -29,33 +29,33 @@ O Governador do Estado do Piauí \*А@0xxxxxxx×Radex хорівикіхи xdexx
 
 Estado,
 
-**Art. 19** - A Secretaria Geral da Junta Comercial do constituída dos Serviços de Administração, Controle e Execução do Regis tro do Comércio, é o órgão administrativo da Junta Comercial, tendo por objetivo orientar, supervisionar e controlar as atividades de adminis- tração geral e específica da Junta Comercial do Estado.
+**Art. 19** - A Secretaria Geral da Junta Comercial do constituída dos Serviços de Administração, Controle e Execução do Regis tro do Comércio, é o órgão administrativo da Junta Comercial, tendo por objetivo orientar, supervisionar e controlar as atividades de administração geral e específica da Junta Comercial do Estado.
 
-**Art. 29** - A Secretaria Geral da Junta Comercial compete a exe cução de todos os atos e determinações da Junta relacionados com o Re- gistro do Comércio e com a administração interna de Pessoal, Material, Patrimônio, Orçamento, Finanças, Serviços de Expediente, Portaria, Ze- ladoria, Vigilância, Informação e Fiscalização de processos, além de outros que se evidenciam necessários ao regular funcionamento da Junta. CAPITULO II Da Estrutura Basica
-
-**Art. 39** - A Secretaria da Junta Comercial do Estado tem a se guinte estrutura básica:
-
-Estado,
-
-**Art. 19** - A Secretaria Geral da Junta Comercial do constituída dos Serviços de Administração, Controle e Execução do Regis tro do Comércio, é o órgão administrativo da Junta Comercial, tendo por objetivo orientar, supervisionar e controlar as atividades de adminis- tração geral e específica da Junta Comercial do Estado.
-
-**Art. 29** - A Secretaria Geral da Junta Comercial compete a exe cução de todos os atos e determinações da Junta relacionados com o Re- gistro do Comércio e com a administração interna de Pessoal, Material, Patrimônio, Orçamento, Finanças, Serviços de Expediente, Portaria, Ze- ladoria, Vigilância, Informação e Fiscalização de processos, além de outros que se evidenciam necessários ao regular funcionamento da Junta. CAPITULO II Da Estrutura Básica
+**Art. 29** - A Secretaria Geral da Junta Comercial compete a exe cução de todos os atos e determinações da Junta relacionados com o Registro do Comércio e com a administração interna de Pessoal, Material, Patrimônio, Orçamento, Finanças, Serviços de Expediente, Portaria, Zeladoria, Vigilância, Informação e Fiscalização de processos, além de outros que se evidenciam necessários ao regular funcionamento da Junta. CAPITULO II Da Estrutura Basica
 
 **Art. 39** - A Secretaria da Junta Comercial do Estado tem a se guinte estrutura básica:
 
 Estado,
 
-**Art. 19** - A Secretaria Geral da Junta Comercial do constituída dos Serviços de Administração, Controle e Execução do Regis tro do Comércio, é o órgão administrativo da Junta Comercial, tendo por objetivo orientar, supervisionar e controlar as atividades de adminis- tração geral e específica da Junta Comercial do Estado.
+**Art. 19** - A Secretaria Geral da Junta Comercial do constituída dos Serviços de Administração, Controle e Execução do Regis tro do Comércio, é o órgão administrativo da Junta Comercial, tendo por objetivo orientar, supervisionar e controlar as atividades de administração geral e específica da Junta Comercial do Estado.
 
-**Art. 29** - A Secretaria Geral da Junta Comercial compete a exe cução de todos os atos e determinações da Junta relacionados com o Re- gistro do Comércio e com a administração interna de Pessoal, Material, Patrimônio, Orçamento, Finanças, Serviços de Expediente, Portaria, Ze- ladoria, Vigilância, Informação e Fiscalização de processos, além de outros que se evidenciam necessários ao regular funcionamento da Junta. CAPITULO II Da Estrutura Básica
+**Art. 29** - A Secretaria Geral da Junta Comercial compete a exe cução de todos os atos e determinações da Junta relacionados com o Registro do Comércio e com a administração interna de Pessoal, Material, Patrimônio, Orçamento, Finanças, Serviços de Expediente, Portaria, Zeladoria, Vigilância, Informação e Fiscalização de processos, além de outros que se evidenciam necessários ao regular funcionamento da Junta. CAPITULO II Da Estrutura Básica
+
+**Art. 39** - A Secretaria da Junta Comercial do Estado tem a se guinte estrutura básica:
+
+Estado,
+
+**Art. 19** - A Secretaria Geral da Junta Comercial do constituída dos Serviços de Administração, Controle e Execução do Regis tro do Comércio, é o órgão administrativo da Junta Comercial, tendo por objetivo orientar, supervisionar e controlar as atividades de administração geral e específica da Junta Comercial do Estado.
+
+**Art. 29** - A Secretaria Geral da Junta Comercial compete a exe cução de todos os atos e determinações da Junta relacionados com o Registro do Comércio e com a administração interna de Pessoal, Material, Patrimônio, Orçamento, Finanças, Serviços de Expediente, Portaria, Zeladoria, Vigilância, Informação e Fiscalização de processos, além de outros que se evidenciam necessários ao regular funcionamento da Junta. CAPITULO II Da Estrutura Básica
 
 **Art. 39** - A Secretaria da Junta Comercial do Estado tem a se guinte estrutura básica:
 
 1. Órgão Técnico de Execução 1.1. Departamento do Registro de Comércio 1.1.1. Serviço de Exame de Documento 1.1.2. Serviço de Autorização e Cadastro 1.1.3. Serviço do Registro e Arquivamento 2. Órgãos da Administração 2.1. Departamento de Administração e Finanças 2.1.1. Serviço de Pessoal 2.1.2. Serviço de Material, Patrimônio e Atividades Gerais 2.1.3. Serviço de Orçamento e Finanças CAPITULO III Do Pessoal Técnico Administrativo
 
-**Art. 49** - Os Quadros de Pessoal, de cargos em Comissão e de Funções Gratificadas da Secretaria Geral da Junta Comercial do Estado são os constan- tes dos Anexos I, II e III, com as respectivas denominações, níveis salariais e símbolos. CAPITULO IV Das Disposições Gerais e Transitórias
+**Art. 49** - Os Quadros de Pessoal, de cargos em Comissão e de Funções Gratificadas da Secretaria Geral da Junta Comercial do Estado são os constantes dos Anexos I, II e III, com as respectivas denominações, níveis salariais e símbolos. CAPITULO IV Das Disposições Gerais e Transitórias
 
-**Art. 59** - Os atuais servidores da Secretaria Geral da Junta Comer- cial do Estado, observado o nível de escolaridade exigido para o exercício dos cargos constantes do Anexo III serão enquadrados nos respectivos níveis sala riais, do Anexo IV adotado como critério único de enquadramento, o tempo de serviço público prestado à Administração Estadual, na forma a seguir: Até 1 ano de serviço prestado à Adm. Estadual - Nível - A Mais de 1 e até 2 anos
+**Art. 59** - Os atuais servidores da Secretaria Geral da Junta Comercial do Estado, observado o nível de escolaridade exigido para o exercício dos cargos constantes do Anexo III serão enquadrados nos respectivos níveis sala riais, do Anexo IV adotado como critério único de enquadramento, o tempo de serviço público prestado à Administração Estadual, na forma a seguir: Até 1 ano de serviço prestado à Adm. Estadual - Nível - A Mais de 1 e até 2 anos
 
 Mais de 2 e até 3 anos
 
@@ -69,15 +69,15 @@ ano s Acima de 8 anos
 
 **Art. 69** - O Poder Executivo, promoverá o enquadramento direto de to do o pessoal com lotação na Secretaria Geral da Junta Comercial do Estado.
 
-**Art. 79** - Fica assegurado aos servidores de que trata a presente Lei -Delegada a contagem de tempo de serviço no cargo ou emprego atual, para to- dos os efeitos legais.
+**Art. 79** - Fica assegurado aos servidores de que trata a presente Lei -Delegada a contagem de tempo de serviço no cargo ou emprego atual, para todos os efeitos legais.
 
-**Art. 89** - Fica assegurado aos servidores à disposição da Junta Co- mercial o direito de exercer opção pela lotação definitiva na Junta, na forma do disposto no § 19 do art. 39 do Decreto n° 2.054, de 04.06.75.
+**Art. 89** - Fica assegurado aos servidores à disposição da Junta Comercial o direito de exercer opção pela lotação definitiva na Junta, na forma do disposto no § 19 do art. 39 do Decreto n° 2.054, de 04.06.75.
 
 1. Órgão Técnico de Execução 1.1. Departamento do Registro de Comércio 1.1.1. Serviço de Exame de Documento 1.1.2. Serviço de Autorização e Cadastro 1.1.3. Serviço do Registro e Arquivamento 2. Orgãos da Administração 2.1. Departamento de Administração e Finanças 2.1.1. Serviço de Pessoal 2.1.2. Serviço de Material, Patrimônio e Atividades Gerais 2.1.3. Serviço de Orçamento e Finanças CAPITULO III Do Pessoal Técnico Administrativo
 
-**Art. 49** - Os Quadros de Pessoal, de cargos em Comissão e de Funções Gratificadas da Secretaria Geral da Junta Comercial do Estado são os constan- tes dos Anexos I, II e III, com as respectivas denominações, níveis salariais e simbolos. CAPITULO IV Das Disposições Gerais e Transitórias
+**Art. 49** - Os Quadros de Pessoal, de cargos em Comissão e de Funções Gratificadas da Secretaria Geral da Junta Comercial do Estado são os constantes dos Anexos I, II e III, com as respectivas denominações, níveis salariais e simbolos. CAPITULO IV Das Disposições Gerais e Transitórias
 
-**Art. 59** - Os atuais servidores da Secretaria Geral da Junta Comer- cial do Estado, observado o nível de escolaridade exigido para o exercício dos cargos constantes do Anexo III serão enquadrados nos respectivos níveis sala riais, do Anexo IV adotado como critério único de enquadramento, o tempo de serviço público prestado à Administração Estadual, na forma a seguir: Até 1 ano de serviço prestado à Adm. Estadual - Nível - A Mais de l e até 2 anos Mais de 2 e até 3
+**Art. 59** - Os atuais servidores da Secretaria Geral da Junta Comercial do Estado, observado o nível de escolaridade exigido para o exercício dos cargos constantes do Anexo III serão enquadrados nos respectivos níveis sala riais, do Anexo IV adotado como critério único de enquadramento, o tempo de serviço público prestado à Administração Estadual, na forma a seguir: Até 1 ano de serviço prestado à Adm. Estadual - Nível - A Mais de l e até 2 anos Mais de 2 e até 3
 
 anos Mais de 3 e até 4 anos Mais de 4 e até 5 anos
 
@@ -87,19 +87,19 @@ ano s Acima de 8 anos
 
 **Art. 69** - O Poder Executivo, promovera o enquadramento direto de to do o pessoal com lotação na Secretaria Geral da Junta Comercial do Estado.
 
-**Art. 79** - Fica assegurado aos servidores de que trata a presente Lei -Delegada a contagem de tempo de serviço no cargo ou emprego atual, para to- dos os efeitos legais.
+**Art. 79** - Fica assegurado aos servidores de que trata a presente Lei -Delegada a contagem de tempo de serviço no cargo ou emprego atual, para todos os efeitos legais.
 
-**Art. 89** - Fica assegurado aos servidores à disposição da Junta Co- mercial o direito de exercer opção pela lotação definitiva na Junta, na forma do disposto no § 19 do art. 3º do Decreto n° 2.054, de 04.06.75.
+**Art. 89** - Fica assegurado aos servidores à disposição da Junta Comercial o direito de exercer opção pela lotação definitiva na Junta, na forma do disposto no § 19 do art. 3º do Decreto n° 2.054, de 04.06.75.
 
 1. Órgão Técnico de Execução 1.1. Departamento do Registro de Comércio 1.1.1. Serviço de Exame de Documento 1.1.2. Serviço de Autorização e Cadastro 1.1.3. Serviço do Registro e Arquivamento 2. Orgãos da Administração 2.1. Departamento de Administração e Finanças 2.1.1. Serviço de Pessoal 2.1.2. Serviço de Material, Patrimônio e Atividades Gerais 2.1.3. Serviço de Orçamento e Finanças
 
 #### CAPÍTULO III Do Pessoal Técnico Administrativo
 
-**Art. 49** - Os Quadros de Pessoal, de cargos em Comissão e de Funções Gratificadas da Secretaria Geral da Junta Comercial do Estado são os constan- tes dos Anexos I, II e III, com as respectivas denominações, níveis salariais e símbolos.
+**Art. 49** - Os Quadros de Pessoal, de cargos em Comissão e de Funções Gratificadas da Secretaria Geral da Junta Comercial do Estado são os constantes dos Anexos I, II e III, com as respectivas denominações, níveis salariais e símbolos.
 
 #### CAPÍTULO IV Das Disposições Gerais e Transitórias
 
-**Art. 59** - Os atuais servidores da Secretaria Geral da Junta Comer- cial do Estado, observado o nível de escolaridade exigido para o exercício dos cargos constantes do Anexo III serão enquadrados nos respectivos níveis sala riais, do Anexo IV adotado como critério único de enquadramento, o tempo de serviço público prestado à Administração Estadual, na forma a seguir: Até 1 ano de serviço prestado à Adm. Estadual - Nível - A
+**Art. 59** - Os atuais servidores da Secretaria Geral da Junta Comercial do Estado, observado o nível de escolaridade exigido para o exercício dos cargos constantes do Anexo III serão enquadrados nos respectivos níveis sala riais, do Anexo IV adotado como critério único de enquadramento, o tempo de serviço público prestado à Administração Estadual, na forma a seguir: Até 1 ano de serviço prestado à Adm. Estadual - Nível - A
 
 Mais de 1 e até 2 anos Mais de 2 e até 3 anos
 
@@ -111,11 +111,11 @@ Acima de 8 anos
 
 **Art. 69** - O Poder Executivo, promoverá o enquadramento direto de to do o pessoal com lotação na Secretaria Geral da Junta Comercial do Estado.
 
-**Art. 79** - Fica assegurado aos servidores de que trata a presente Lei -Delegada a contagem de tempo de serviço no cargo ou emprego atual, para to- dos os efeitos legais.
+**Art. 79** - Fica assegurado aos servidores de que trata a presente Lei -Delegada a contagem de tempo de serviço no cargo ou emprego atual, para todos os efeitos legais.
 
-**Art. 89** - Fica assegurado aos servidores ā disposição da Junta Co- mercial o direito de exercer opção pela lotação definitiva na Junta, na fgrma do disposto no § 19 do art. 3º do Decreto nº 2.054, de 04.06.75.
+**Art. 89** - Fica assegurado aos servidores ā disposição da Junta Comercial o direito de exercer opção pela lotação definitiva na Junta, na fgrma do disposto no § 19 do art. 3º do Decreto nº 2.054, de 04.06.75.
 
-**Art. 99** - Fica extinta a Delegacia da Junta, criada pelo art. 89 da Lei-Delegada n° 137, de 09.08.74 com sede no município de Parnaíba. Parágrafo Unico - A Secretaria de Administração relotará o pessoal integrante da Delegacia da Junta de Parnaíba, sem prejuízo dos direitos, van- tagens e regime jurídico a que estiverem vinculados.
+**Art. 99** - Fica extinta a Delegacia da Junta, criada pelo art. 89 da Lei-Delegada n° 137, de 09.08.74 com sede no município de Parnaíba. Parágrafo Unico - A Secretaria de Administração relotará o pessoal integrante da Delegacia da Junta de Parnaíba, sem prejuízo dos direitos, vantagens e regime jurídico a que estiverem vinculados.
 
 **Art. 10** - Fica extinto o cargo isolado de Assessor Técnico, criado pelo art. 12 da Lei n° 2.799, de 25.04.67.
 
@@ -127,7 +127,7 @@ Acima de 8 anos
 
 **Art. 15** - Revogadas as disposições em contrário, a presente Lei-De- legada entrará em vigor na data de sua publicação. ' agosto PALACIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, de 1982. GOVERNADOR DOV ESTADO DE GOVERNO SECRETÁRIO Manoetrito FAZENDA SECRETÁRIO SECRETARIO DE INDOSTRIA E COMERCIO ADMINISTRAÇÃO ECRETARI
 
-**Art. 99** - Fica extinta a Delegacia da Junta, criada pelo art. 89 da Lei-Delegada n° 137, de 09.08.74 com sede no município de Parnaíba. Parágrafo Unico - A Secretaria de Administração relotarã o pessoal integrante da Delegacia da Junta de Parnaíba, sem prejuízo dos direitos, van- tagens e regime jurídico a que estiverem vinculados.
+**Art. 99** - Fica extinta a Delegacia da Junta, criada pelo art. 89 da Lei-Delegada n° 137, de 09.08.74 com sede no município de Parnaíba. Parágrafo Unico - A Secretaria de Administração relotarã o pessoal integrante da Delegacia da Junta de Parnaíba, sem prejuízo dos direitos, vantagens e regime jurídico a que estiverem vinculados.
 
 **Art. 10** - Fica extinto o cargo isolado de Assessor Técnico, criado pelo art. 12 da Lei n° 2.799, de 25.04.67.
 
@@ -139,7 +139,7 @@ Acima de 8 anos
 
 **Art. 15** - Revogadas as disposições em contrário, a presente Lei-De- legada entrará em vigor na data de sua publicação. ' agosto PALÁCIO DO GOVERNO DO ESTADO DO PIAUÍ, em Teresina, de 1982. O ESTADO GOVERNADOR DE GOVERNO SECRETÁRIO Marstliito SECRETÁRIO NDA SECRETARIO DE INDOSTRIA E COMERCIO NOMO NO ADMINISTRAÇÃ ECRETARIC
 
-**Art. 99** - Fica extinta a Delegacia da Junta, criada pelo art. 89 da Lei-Delegada n° 137, de 09.08.74 com sede no município de Parnaíba. Parágrafo Unico - A Secretaria de Administração relotará o pessoal integrante da Delegacia da Junta de Parnaíba, sem prejuízo dos direitos, van- tagens e regime jurídico a que estiverem vinculados.
+**Art. 99** - Fica extinta a Delegacia da Junta, criada pelo art. 89 da Lei-Delegada n° 137, de 09.08.74 com sede no município de Parnaíba. Parágrafo Unico - A Secretaria de Administração relotará o pessoal integrante da Delegacia da Junta de Parnaíba, sem prejuízo dos direitos, vantagens e regime jurídico a que estiverem vinculados.
 
 **Art. 10** - Fica extinto o cargo isolado de Assessor Técnico, criado pelo art. 12 da Lei n° 2.799, de 25.04.67.
 
@@ -193,7 +193,7 @@ FG-8 Chefe da Zeladoria FG-1 Chefe do Serviço de Execução do Re- FG-4 Chefe d
 
 FG-8 gistro do Comércio Chefe da Seção de Sociedades Anôni- FG-8 FG-1
 
-Chefe do Serviço de Registro e Arquivamen- to Chefe da Seção de Firmas e Razões So
+Chefe do Serviço de Registro e Arquivamento Chefe da Seção de Firmas e Razões So
 
 FG-1 ciais Chefe da Seção de Arquivo e Assenta-
 
@@ -217,7 +217,7 @@ FG-8 Chefe da Zeladoria FG-1 Chefe do Serviço de Execução do Re- FG-4 Chefe d
 
 FG-8 gistro do Comércio Chefe da Seção de Sociedades Anôni- FG-8 FG-1
 
-Chefe do Serviço de Registro e Arquivamen- to Chefe da Seção de Firmas e Razões So
+Chefe do Serviço de Registro e Arquivamento Chefe da Seção de Firmas e Razões So
 
 FG-1 ciais Chefe da Seção de Arquivo e Assenta-
 
@@ -241,7 +241,7 @@ FG-8 Chefe da Zeladoria FG-1 Chefe do Serviço de Execução do Re- FG-4 Chefe d
 
 FG-8 gistro do Comércio Chefe da Seção de Sociedades Anôni- FG-8 FG-1
 
-Chefe do Serviço de Registro e Arquivamen- to Chefe da Seção de Firmas e Razões So
+Chefe do Serviço de Registro e Arquivamento Chefe da Seção de Firmas e Razões So
 
 FG-1 ciais Chefe da Seção de Arquivo e Assenta-
 

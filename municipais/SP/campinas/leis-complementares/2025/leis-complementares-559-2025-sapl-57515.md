@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/57515"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57515/lei_complementar_no_559_-_2025.pdf"
 sha256_fonte: "f0ba39cc61bb1470d208e02ce32b29d98b20f4eaaad4901b5a5954ae23732c74"
-sha256_texto: "fb248da057fe0412d471639c99ef68e2cc35e16ce7337964bd511d087695b264"
+sha256_texto: "b9581d58d0c78538d36414ced70d7d0c8fd6d7c64fa6f8d5aae648981e038d40"
 baixado_em: "2026-10-21"
 ---
 
@@ -55,7 +55,7 @@ III - que a edificação e suas instalações estejam adequadas à atividade pre
 
 IV - que o imóvel possua vagas para estacionamento de veículos que atendam à legislação vigente ou possua convênio com estacionamento privativo de veículos, locação de terreno ou imóvel vago, desde que adaptados e utilizados somente para esse fim, num raio de 500m (quinhentos metros);
 
-V - que não se perturbe o sossego público com sons ou ruídos acima dos limites estabelecidos pela norma NBR-10151 - “Avaliação do ruído em áreas habitadas, visando o conforto da comunidade” - ou por norma brasileira que venha a substituí- la, medidos por meio de medidor de intensidade de som;
+V - que não se perturbe o sossego público com sons ou ruídos acima dos limites estabelecidos pela norma NBR-10151 - “Avaliação do ruído em áreas habitadas, visando o conforto da comunidade” - ou por norma brasileira que venha a substituí-la, medidos por meio de medidor de intensidade de som;
 
 VI - que seja apresentado Auto de Vistoria do Corpo de Bombeiros - AVCB ou Certificado de Licença do Corpo de Bombeiros - CLCB válido.
 

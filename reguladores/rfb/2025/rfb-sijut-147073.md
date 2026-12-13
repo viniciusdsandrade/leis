@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147073
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147073/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147073"
-sha256_texto: "91615fc9534f1ecffd56b1f61009ee60770b723d36dfd2bf439407d8cbfa5073"
+sha256_texto: "6a84e0fff64ed217cec3718a299a8cf71778aaed4c2fba0d929842b33ba66cbd"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98332, de 13 de outubro de 2025
@@ -93,7 +93,7 @@ líquido cujos gases raros foram eliminados); ar comprimido; amálgamas, exceto 
 
 17. Para melhor entendimento da posição 28.53 recorre-se às Notas Explicativas do Sistema Harmonizado (Nesh), que constituem elemento subsidiário de caráter fundamental para a correta interpretação do conteúdo da posição, aprovadas pelo Decreto nº 435, de 27 de janeiro de 1992, e atualizadas pela Instrução Normativa RFB nº 2.169, de 2023, que trazem os seguintes esclarecimentos:
 
-D.- AR LÍQUIDO E AR COMPRIMIDO O ar liquefeito industrialmente apresenta-se em recipientes de aço ou de latão, de paredes duplas, entre as quais se fez o vácuo. Produz queimaduras graves e torna frágeis as matérias orgânicas elásticas. Por destilação fracionada contínua, utiliza- se para obtenção de oxigênio, nitrogênio (azoto) e gases raros. Devido à sua rápida evaporação, emprega-se nos laboratórios como agente refrigerante. Misturado com carvão de madeira e com outras matérias, constitui um poderoso explosivo que se utiliza em minas. Esta posição também compreende: 1) O ar líquido, depois de eliminados os gases raros. 2) O ar comprimido. [Grifo nosso]
+D.- AR LÍQUIDO E AR COMPRIMIDO O ar liquefeito industrialmente apresenta-se em recipientes de aço ou de latão, de paredes duplas, entre as quais se fez o vácuo. Produz queimaduras graves e torna frágeis as matérias orgânicas elásticas. Por destilação fracionada contínua, utiliza-se para obtenção de oxigênio, nitrogênio (azoto) e gases raros. Devido à sua rápida evaporação, emprega-se nos laboratórios como agente refrigerante. Misturado com carvão de madeira e com outras matérias, constitui um poderoso explosivo que se utiliza em minas. Esta posição também compreende: 1) O ar líquido, depois de eliminados os gases raros. 2) O ar comprimido. [Grifo nosso]
 
 18. A mercadoria sob consulta, denominada “ar sintético medicinal comprimido”, possui concentração de oxigênio (O2) e nitrogênio (N2) equivalente à do ar atmosférico. Em função disso, mercadologicamente o “ar sintético medicinal comprimido” é utilizado em hospitais em substituição ao ar atmosférico comprimido. Isso posto, visto que o ar atmosférico e o ar sintético são mercadorias equivalentes, tanto em composição quanto em aplicação mercadológica, conclui-se a expressão “ar comprimido” abarca igualmente tanto o “ar atmosférico” quanto o “ar sintético”. Assim, a mercadoria sob análise está enquadrada na posição 28.53, por aplicação da RGI/SH nº 1 e em conformidade com os esclarecimentos extraídos das Notas Explicativas da respectiva posição.
 

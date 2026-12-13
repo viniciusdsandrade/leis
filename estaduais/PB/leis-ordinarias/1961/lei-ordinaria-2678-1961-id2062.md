@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Taço saber que o Poder Legislativo deoreta 
 
 **Art. 39** - Fica criado, igualmente, o Cartório de Registro Civil das Pessoas Naturais a instalar-se no distrito de S. José.
 
-**Art. 49** - Esta Lei entrará em vigor na data de sua publioação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 22 de dezembro de 1961; 722 da Proclamação da Repúbli- ca. edis
+**Art. 49** - Esta Lei entrará em vigor na data de sua publioação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 22 de dezembro de 1961; 722 da Proclamação da República. edis
 
 PUBLICADO NO D.O. LESTA LAIN 1m 24/ 12 / 1961 LAGA

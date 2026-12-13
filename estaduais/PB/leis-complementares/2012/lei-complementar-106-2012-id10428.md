@@ -41,7 +41,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 I - tendência de conurbação. 11 - necessidade de organização e execução de funções públicas de interesse comum.
 
-III - existência de relação de integração de natureza sócio- econômica ou de serviços.
+III - existência de relação de integração de natureza sócio-econômica ou de serviços.
 
 **Art. 5°** Ao Conselho de Desenvolvimento observados os interesses metropolitanos de interesse comum compete:
 

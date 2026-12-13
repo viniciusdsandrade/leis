@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.formoso.mg.leg.br/norma/417"
 fonte_texto: "https://sapl.formoso.mg.leg.br/media/sapl/public/normajuridica/2006/417/lei_organica_do_municipio_de_formoso.pdf"
 sha256_fonte: "7c8005ca9a6abba3c965a2e475ba6aa3a8ebc5cd061c2a4a903cf0ab88e756a8"
-sha256_texto: "82c102fa76a088d164f298f7cf65b64d5a703b663f76db35219a8007dc93dc64"
+sha256_texto: "7b83a793cf89289f07e0e39ea806c1d6090dcd4ff723c2886eed9aa206cf4859"
 baixado_em: "2026-10-16"
 ---
 
@@ -207,7 +207,7 @@ c) construção e conservação de estradas vicinais;
 
 d) edificação e conservação de prédios públicos municipais;
 
-XXVI - regulamentar e fiscalizar os serviços de táxi e demais veículos de aluguel, que poderão ser operados através de concessão ou permissão, com fixação de itinerário, pontos de parada, tarifas, taxímetros e demais exigências necessárias ao bem- estar, conforto e segurança do usuário;
+XXVI - regulamentar e fiscalizar os serviços de táxi e demais veículos de aluguel, que poderão ser operados através de concessão ou permissão, com fixação de itinerário, pontos de parada, tarifas, taxímetros e demais exigências necessárias ao bem-estar, conforto e segurança do usuário;
 
 XXVII - ordenar as atividades urbanas, fixando condições e horários para funcionamento de estabelecimentos industriais, comerciais e de serviços, observadas as normas federais e estaduais pertinentes;
 
@@ -215,7 +215,7 @@ XXVIII - conceder ou renovar licença para:
 
 a) localização e funcionamento de estabelecimentos industriais, comerciais e de serviços;
 
-b) afixação de cartazes, letreiros, anúncios, emblemas e utilização de alto- falantes para fins de publicidade e propaganda;
+b) afixação de cartazes, letreiros, anúncios, emblemas e utilização de alto-falantes para fins de publicidade e propaganda;
 
 c) exercício do comércio eventual ou ambulante;
 
@@ -395,7 +395,7 @@ II – eleger sua Mesa, bem como destituí-la na forma desta Lei Orgânica e de 
 
 III – dispor sobre sua organização, funcionamento, polícia, criação, transformação ou extinção dos cargos, empregos e funções de seus serviços e fixação da respectiva remuneração, observados os parâmetros estabelecidos na Lei de Diretrizes Orçamentárias;
 
-IV – dar posse ao Prefeito e ao Vice-Prefeito, conhecer de sua renúncia e afastá- los, definitivamente, do exercício do cargo, nos termos desta Lei;
+IV – dar posse ao Prefeito e ao Vice-Prefeito, conhecer de sua renúncia e afastá-los, definitivamente, do exercício do cargo, nos termos desta Lei;
 
 V – conceder licença, para afastamento, ao Prefeito, ao Vice-Prefeito e aos Vereadores;
 
@@ -1087,7 +1087,7 @@ CAPITULO II DO PODER EXECUTIVO
 
 **§ 2º.** Será considerado eleito Prefeito o candidato que, registrado por partido político, obtiver a maioria absoluta dos votos, não computados os brancos e nulos.
 
-**§ 3º.** Se nenhum candidato alcançar maioria absoluta na primeira votação, far- se-á nova eleição em até vinte dias após a proclamação do resultado, concorrendo os dois candidatos mais votados e considerando-se eleito aquele que obtiver a maioria dos votos válidos.
+**§ 3º.** Se nenhum candidato alcançar maioria absoluta na primeira votação, far-se-á nova eleição em até vinte dias após a proclamação do resultado, concorrendo os dois candidatos mais votados e considerando-se eleito aquele que obtiver a maioria dos votos válidos.
 
 **§ 4º.** Na hipótese dos parágrafos anteriores, remanescendo em segundo lugar mais de um candidato com a mesma votação, qualificar-se-á o mais idoso.
 
@@ -1129,7 +1129,7 @@ d) fixar domicílio fora do Município.
 
 **§ 2º.** Em qualquer dos casos, os eleitos deverão completar o período dos seus antecessores.
 
-**Art. 74.** O Prefeito, ou Vice-Prefeito, quando em exercício, não poderá ausentar- se do município ou afastar-se do cargo, sem licença da Câmara municipal, sob pena da perda do cargo, salvo por período não superior a 15 (quinze) dias consecutivos.
+**Art. 74.** O Prefeito, ou Vice-Prefeito, quando em exercício, não poderá ausentar-se do município ou afastar-se do cargo, sem licença da Câmara municipal, sob pena da perda do cargo, salvo por período não superior a 15 (quinze) dias consecutivos.
 
 **Art. 75.** O Prefeito poderá licenciar-se:
 
@@ -1265,7 +1265,7 @@ II - perder ou tiver suspensos os direitos políticos;
 
 III - o decretar a Justiça Eleitoral, nos casos previstos na Constituição da República;
 
-IV - renunciar por escrito, considerando também como tal o não- comparecimento para a posse no prazo previsto nesta Lei Orgânica.
+IV - renunciar por escrito, considerando também como tal o não-comparecimento para a posse no prazo previsto nesta Lei Orgânica.
 
 ##### SEÇÃO IV DOS AUXILIARES DO PREFEITO
 
@@ -1383,7 +1383,7 @@ III - as peculiaridades dos cargos.
 
 I - adicional por tempo de serviço, concedido por qüinqüênio de efetivo serviço público, na forma estabelecida em lei.
 
-II - licença- prêmio, com duração de três meses, adquiridas a cada período de cinco anos de exercício ininterrupto de serviço público, admitida sua conversão em espécie, por opção do servidor;
+II - licença-prêmio, com duração de três meses, adquiridas a cada período de cinco anos de exercício ininterrupto de serviço público, admitida sua conversão em espécie, por opção do servidor;
 
 III - adicionais de insalubridade, periculosidade e penosidade, na forma da lei;
 
@@ -2299,7 +2299,7 @@ IV – participar da fiscalização e inspeção de alimentos compreendidos incl
 
 V – participar da fiscalização e controle da produção, armazenamento, transporte guarda e utilização de substâncias e produtos psicoativos., tóxicos, teratogênicos, bem como de outros medicamentos equipamentos imunobiológicos, hemoderivados e insumos;
 
-VI – assegurar à mulher a assistência integral à saúde, pré-natal, no parto, e pós- parto, bem como nos termos da lei federal, o direito de evitar e interromper a gravidez sem prejuízo para a saúde, garantindo o atendimento na rede publica municipal de saúde;
+VI – assegurar à mulher a assistência integral à saúde, pré-natal, no parto, e pós-parto, bem como nos termos da lei federal, o direito de evitar e interromper a gravidez sem prejuízo para a saúde, garantindo o atendimento na rede publica municipal de saúde;
 
 VII – resguardar o direito a auto-regulação da fertilidade com livre decisão do homem, da mulher, ou do casal, tanto para exercer a procriação como para evitá-la provendo meios educacionais, científicos e assistenciais para assegurá-lo, vedada qualquer forma coercitiva ou de indução por parte de instituições públicas ou privadas;
 
@@ -2545,7 +2545,7 @@ II – garantir uma educação igualitária, desenvolvendo o espírito crítico 
 
 **Art. 225.** O Município aplicará, anualmente, no mínimo 25 % (vinte e cinco por cento) da receita resultante de impostos, compreendida a proveniente de transferências, na manutenção e desenvolvimento de ensino fundamental e da educação infantil, nos termos do artigo 212 da Constituição Federal.
 
-**§ 1º.** O Município desenvolverá planos e diligenciará para o recebimento e aplicação dos recursos adicionais, provenientes da contribuição social e do salário- educação de que trata o artigo 212, § 5º, da Constituição Federal.
+**§ 1º.** O Município desenvolverá planos e diligenciará para o recebimento e aplicação dos recursos adicionais, provenientes da contribuição social e do salário-educação de que trata o artigo 212, § 5º, da Constituição Federal.
 
 **§ 2º.** A lei definirá as despesas que se caracterizam como manutenção e de desenvolvimento do ensino.
 

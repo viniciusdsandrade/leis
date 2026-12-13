@@ -61,13 +61,13 @@ I - Gratificação c) Gerência de Ar- GFS-2 II 0 45 devidamente de Função Soc
 
 d) Gerência de Admi- Conselho nistração...................06 respectivo
 
-e) qualquer especiali- dade..........................20
+e) qualquer especialidade..........................20
 
 a) Assistente de Almoxarifado.........01
 
 b) Assistente de Pa-
 
-II - Gratificação trimônio................01 Ensino Médio de Função GFO-3 III c) Assistente de 0 10 Completo Operacional Protocolo Admi- nistrativo................02
+II - Gratificação trimônio................01 Ensino Médio de Função GFO-3 III c) Assistente de 0 10 Completo Operacional Protocolo Administrativo................02
 
 d) Assistente de Plenário.................06
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/4074"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1999/4074/4074_texto_integral.pdf"
 sha256_fonte: "8835eae18b57897e687f25f28f80ba79d0d55321de8d7a38b7af5b66d1198f83"
-sha256_texto: "873e0503b08d0c2428dbca9e00a8831178cd8c763ab52da16deb59ce851188f3"
+sha256_texto: "d739f3aa8763ccf09dc8b8ff928062359c4a2e5dd6331f11346aeb68085ddfae"
 baixado_em: "2026-10-30"
 ---
 
@@ -35,11 +35,11 @@ II - parte da passagem de pedestres, localizada na quadra 41, quarteirão 2955 d
 
 Incorpol Empreendimentos e Comércio Ltda., e deverão sofrer reavaliação antes da lavratura das escrituras, e terão, à data dessa reavaliação, os seus preços convertidos em quantidades de UFIR.
 
-**Art. 4º** - O pagamento dos preços pelas vendas das áreas tratadas nesta lei de- verá ser feito à vista.
+**Art. 4º** - O pagamento dos preços pelas vendas das áreas tratadas nesta lei deverá ser feito à vista.
 
 **§ 1º** - As escrituras deverão ser lavradas dentro do prazo de 30 (trinta) dias contados da data da homologação da concorrência.
 
-**§ 2º** - Na hipótese de as escrituras não serem lavradas, por culpa dos interessa- dos, no prazo estipulado no parágrafo anterior, o Poder Executivo poderá de- terminar a reavaliação dos imóveis, para adequação de seus preços às eventuais alterações de valores do mercado imobiliário.
+**§ 2º** - Na hipótese de as escrituras não serem lavradas, por culpa dos interessados, no prazo estipulado no parágrafo anterior, o Poder Executivo poderá determinar a reavaliação dos imóveis, para adequação de seus preços às eventuais alterações de valores do mercado imobiliário.
 
 **Art. 5º** - O produto da venda das áreas ora autorizada, será revertido ao Fundo Especial para Pagamento de Indenizações a Expropriados, criado pela Lei nº 4.851, de 15 de dezembro de 1.978, regulamentada pelo Decreto nº 5.634, de 22 de fevereiro de 1.979.
 

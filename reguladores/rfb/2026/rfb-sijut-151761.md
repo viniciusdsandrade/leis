@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151761
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151761/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "151761"
-sha256_texto: "c7a3778fa088e0bf36b75d998ee9233797aa5dd44db6f69a87034d72551cf7d3"
+sha256_texto: "16495fa19987c85c4a9ecdc629e891507de925a82875cca3dece26007e9e1d44"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -213,7 +213,7 @@ art. 31. A empresa contratante de serviços executados mediante cessão de mão 
 
 23. Em suma, há três elementos cumulativos para que a prestação de serviço seja considerada cessão de mão de obra: (i) colocação da mão de obra à disposição da empresa contratante; (ii) prestação dos serviços contratados nas dependências da contratante ou de
 
-terceiros; e (iii) segurados que realizem serviços contínuos, relacionados ou não com a atividade- fim da empresa contratante, quaisquer que sejam a natureza e a forma de contratação.
+terceiros; e (iii) segurados que realizem serviços contínuos, relacionados ou não com a atividade-fim da empresa contratante, quaisquer que sejam a natureza e a forma de contratação.
 
 24. Por sua vez, a consulente entende que, para a caracterização da cessão de mão de obra, é necessário que: (i) a contratada ceda empregados segurados para a cessionária; (ii) a mão de obra fique inteiramente subordinada e à disposição da contratante; (iii) ocorra impedimento para a utilização pela contratada do labor dos funcionários cedidos; (iv) a cessão envolva a prestação de serviços contínuos, de necessidade permanente da contratante, que se repetem e se renovam periodicamente; e (v) previsão contratual de efetiva cessão de mão de obra e do número de funcionários que seriam cedidos.
 
@@ -243,7 +243,7 @@ Dispositivos Legais: Lei nº 6.019, de 3 de janeiro de 1974, Lei nº 8.212, de 2
 
 [...]
 
-8. Segundo a conceituação previdenciária, pode-se dizer que ocorre cessão de mão- de obra quando a empresa contratada cede trabalhadores, colocando-os à disposição da empresa contratante, para realizar serviços contínuos, em suas dependências ou nas de terceiros. Três seriam, assim, os requisitos fundamentais para que a prestação de serviço seja considerada cessão de mão de obra:
+8. Segundo a conceituação previdenciária, pode-se dizer que ocorre cessão de mão-de obra quando a empresa contratada cede trabalhadores, colocando-os à disposição da empresa contratante, para realizar serviços contínuos, em suas dependências ou nas de terceiros. Três seriam, assim, os requisitos fundamentais para que a prestação de serviço seja considerada cessão de mão de obra:
 
 a) os trabalhadores devem ser colocados à disposição da empresa contratante;
 
@@ -401,7 +401,7 @@ conservação e serviços advocatícios. As atividades de treinamento em desenvo
 
 § 5º-B, inciso I.
 
-48. A compatibilidade da atividade-fim com o Simples Nacional — assegurada pelo art. 18, § 5º-B, inciso I, combinado com o § 1º do art. 17 — opera em relação às demais vedações do caput do art. 17, mas não afasta a vedação específica do inciso XII quando a prestação se der mediante cessão ou locação de mão de obra, por força do filtro instituído pelo § 5º-H do art. 18. Em outras palavras, a consulente pode ser optante pelo Simples Nacional em razão de sua atividade- fim, mas estará sujeita à exclusão do regime caso preste seus serviços mediante cessão de mão de obra nos termos do art. 31, § 3º, da Lei nº 8.212, de 24 de julho de 1991.
+48. A compatibilidade da atividade-fim com o Simples Nacional — assegurada pelo art. 18, § 5º-B, inciso I, combinado com o § 1º do art. 17 — opera em relação às demais vedações do caput do art. 17, mas não afasta a vedação específica do inciso XII quando a prestação se der mediante cessão ou locação de mão de obra, por força do filtro instituído pelo § 5º-H do art. 18. Em outras palavras, a consulente pode ser optante pelo Simples Nacional em razão de sua atividade-fim, mas estará sujeita à exclusão do regime caso preste seus serviços mediante cessão de mão de obra nos termos do art. 31, § 3º, da Lei nº 8.212, de 24 de julho de 1991.
 
 49. Em síntese, a amplitude da exceção trazida no art. 17, § 1º, da Lei Complementar nº 123, de 14 de dezembro de 2006, deve ser dimensionada segundo o art. 18, § 5º-H, da mesma lei, que lista as únicas atividades que podem ser realizadas mediante cessão de mão obra por optantes
 

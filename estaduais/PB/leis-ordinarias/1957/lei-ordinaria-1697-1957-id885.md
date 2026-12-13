@@ -31,4 +31,4 @@ GOVÊRNO DA PARAIBA
 
 Lei n° 1.697/8./57 rente exercício.
 
-Art. 4e - Esta Lei entrara em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 8 de abr11 de 1957, 690 da Proclamação da República. Farsa Mida
+Art. 4e - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 8 de abr11 de 1957, 690 da Proclamação da República. Farsa Mida

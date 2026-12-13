@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/57362"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57362/decreto_legislativo_no_6.142-2025.pdf"
 sha256_fonte: "fba7fb098d97d4fd63f3c07e4a0485c82f0a81f6f7510f7fd567c55810aabfdf"
-sha256_texto: "7b09d8e34e3767f73a2034902932a7dbd461b771e1c32dbfa268d96e29433c96"
+sha256_texto: "e6ea7b3460a83c77fe5a6f89288849d7392a3dae23f43f93d44f8d15c82713d8"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito "Zumbi dos Palmares" a Marcelo Lopes de Lima.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Marcelo Lopes de Lima por sua contribuição à valorização da comunidade negra e da cultura afro- brasileira.
+**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Marcelo Lopes de Lima por sua contribuição à valorização da comunidade negra e da cultura afro-brasileira.
 
 **Art. 2º** Ao homenageado será entregue diploma conforme especificações do art. 44 da Resolução nº 1.017, de 28 de agosto de 2024.
 

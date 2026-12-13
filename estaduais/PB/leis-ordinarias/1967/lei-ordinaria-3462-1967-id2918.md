@@ -47,7 +47,7 @@ e) prestar assistência às cooperativas, no sentido de forne cer incentivo e co
 
 f) instalar e manter estabelecimentos comerciais necessá - rios no seu funcionamento;
 
-g) instalar e manter agências, filiais, sucursais e depósi- tos em qualouer parte do território nacional;
+g) instalar e manter agências, filiais, sucursais e depósitos em qualouer parte do território nacional;
 
 h) promover a instalação e o funcionanento de nercados expe didores rurais.
 
@@ -79,9 +79,9 @@ b) a elaborar os Estatutos da emprêsa, com observância d a compotente legisla�
 
 c) a garantir, mediante fiança, aval ou endôsso, ou qual - cuer outra modalidade, os operações de crédito negociadas pela COPAP, até o limite fixado en decreto pelo Governador do Estado;
 
-d) a subscrever, sempre que necessário, ações corresponden- tes a aumentos do capital social, obedecidas as nornas legais em vigor;
+d) a subscrever, sempre que necessário, ações correspondentes a aumentos do capital social, obedecidas as nornas legais em vigor;
 
-e) a abrir, neste e nos futuros exercícios, os créditos ne- cessários à integralização das ações subscritas nelo Estado;
+e) a abrir, neste e nos futuros exercícios, os créditos necessários à integralização das ações subscritas nelo Estado;
 
 f) a promovor a reserva de áreas de propriedade do Estado e desapropriações na forma da legislação vizente, mara instalação de nu - cleos de abastecimento; 7) a abrir crédito especial até o limite de (9 200.000.000 (duzentos nilhões de cruzeiros), para atender as despesas de cualcuer no- tureza con a constituição, instalação e nanutenção da sociedade, de que trata a presente lei.
 
@@ -89,10 +89,10 @@ f) a promovor a reserva de áreas de propriedade do Estado e desapropriações n
 
 - 4 - estrangeiras, inclusite de caráter regional, e con pessoas fisicas ou jurídicas; receber em doação bens de qualauer natureza pertencentes a entidades de dircito público interno ou externo, assim como contrair empréstinos, desde que para apli- cacão exclusiva nos objetivos desta lei. Art. Sº - A COPAP é declarada de utilidade pública ... (VETA DO). Parávrafo único - As custas e emolumentos de qualquer nature za e que estiver sujeita a COPAP en qualquer repartição do Estado, inclusive as subordinadas no Poder Judiciário, serão pazos com a redução de 50% (cincuenta por cento). Art. de - A diretoria da COPAP será composta de tres nembros, e eitos em assembléia geral.
 
-**Art. 10** - O pcasoal recrutado pela COPAP para os seus servi- ços será discintinado nela le delação trabalhista e, em nenhuna hinotese, poderá obter a condição e direitos inerentes ao servidor público.
+**Art. 10** - O pcasoal recrutado pela COPAP para os seus serviços será discintinado nela le delação trabalhista e, em nenhuna hinotese, poderá obter a condição e direitos inerentes ao servidor público.
 
 **§ 18** - O sistema de remuneração do pessoal da COPAP ben como os honorários de sua Diretoria serão propostos à Assembléia Geral depois de abro- vados pelo Governador do Estado, nos têrnos fixados pelo reginento interno da En- prêse.
 
 § 2s - Aos servidores estaduais postos à sua disposição, ne- diante ato do Chefe do Poder Executivo, a COPAP poderá atribuir complenentação sa lerial equivalento, no mirino, à diferença porventura existente entre o total dos vencimentos, direitos e vantagens cue continuaren nercebendo nos órgãos de origem e a renuneração fixado para qual função no COPIP, nos têrnos da parágrafo ante - pior. Art, 1l - Esta Lei entrará en vigor na data de sua publicação, revozadas as disposições em contrário. Falácio do Governo do Egtado da Paraíba, en João Possos, 12 de janciro de 1967; 790 da Proclanação da República:
 
-VETO PARCIAL A Companhia Comercializadora de Produtos Agrícolas da Paraí ba (COPAP), criada pelo projeto de lei que estou sancionando parcialmente, tem por objetivo atuar diretamente na regularização do mercado de produtos agríco- las. Nêsse sentido, foi dada à COPAP uma estrutura flexível, pos sibilitando-lhe concorrer com entidades privadas, para estabelecimento do e- quilíbrio do mercado em níveis que favoreçam o produtor sem prejudicar os inte rêsses do consumidor. Dentro dêsse escôpo, não deverá a COPAP incumbir-se da exe- cução e fiscalização das normas expedidas pela SUNAB, conforme previsto no art. 29, letra b, para que não seja descaracterizada a sua finalidade. Por outro lado, a isenção tributária estabelecida no art.89 colocaria a COPAP em posição de privilégio perante as emprêsas particulares com as quais deverá normalmente concorrer, não se justificando, por êsse moti- vo, qualquer discriminação. Diante do exposto, valendo-me do que preceitua o art. 52, inciso II, da Constituição do Estado, nego sanção ao art. 29, letra b, e a parte do art. 89, do projeto de lei que "autoriza a criação da Companhia Comer cializadora de Produtos Agrícolas da Paraíba (COPAP)", determinando o encami nhamento do presente VETO PARCIAL à Assembléia Legislativa, para os fins pre - vistos no art. 33, $ 19 da mesma Constituição. João Agripino COVERVADOR
+VETO PARCIAL A Companhia Comercializadora de Produtos Agrícolas da Paraí ba (COPAP), criada pelo projeto de lei que estou sancionando parcialmente, tem por objetivo atuar diretamente na regularização do mercado de produtos agrícolas. Nêsse sentido, foi dada à COPAP uma estrutura flexível, pos sibilitando-lhe concorrer com entidades privadas, para estabelecimento do equilíbrio do mercado em níveis que favoreçam o produtor sem prejudicar os inte rêsses do consumidor. Dentro dêsse escôpo, não deverá a COPAP incumbir-se da execução e fiscalização das normas expedidas pela SUNAB, conforme previsto no art. 29, letra b, para que não seja descaracterizada a sua finalidade. Por outro lado, a isenção tributária estabelecida no art.89 colocaria a COPAP em posição de privilégio perante as emprêsas particulares com as quais deverá normalmente concorrer, não se justificando, por êsse motivo, qualquer discriminação. Diante do exposto, valendo-me do que preceitua o art. 52, inciso II, da Constituição do Estado, nego sanção ao art. 29, letra b, e a parte do art. 89, do projeto de lei que "autoriza a criação da Companhia Comer cializadora de Produtos Agrícolas da Paraíba (COPAP)", determinando o encami nhamento do presente VETO PARCIAL à Assembléia Legislativa, para os fins pre - vistos no art. 33, $ 19 da mesma Constituição. João Agripino COVERVADOR

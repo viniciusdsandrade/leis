@@ -693,7 +693,7 @@ I - sejam acessórias, instrumentais ou complementares aos assuntos que constitu
 
 II - não sejam inerentes às categorias funcionais abrangidas por plano de cargos do quadro de pessoal do órgão ou entidade, salvo expressa disposição legal em contrário, ou quando se tratar de cargo ou categoria em extinção.
 
-**§2°** Para os efeitos deste artigo, não serão considerados os contratos de terceirização de mão-de- obra para execução de serviços de limpeza, vigilância e segurança patrimonial e outros de atividades- meio, desde que as categorias funcionais específicas existentes no quadro de pessoal do órgão ou entidade sejam remanescentes de fusões institucionais ou de quadros anteriores, não comportando a existência de vagas para novas admissões ou contratações.
+**§2°** Para os efeitos deste artigo, não serão considerados os contratos de terceirização de mão-de- obra para execução de serviços de limpeza, vigilância e segurança patrimonial e outros de atividades-meio, desde que as categorias funcionais específicas existentes no quadro de pessoal do órgão ou entidade sejam remanescentes de fusões institucionais ou de quadros anteriores, não comportando a existência de vagas para novas admissões ou contratações.
 
 CAPITULO V DA POLÍTICA DE APLICAÇÃO DE RECURSOS PELAS AGÊNCIAS FINANCEIRAS OFICIAIS DE FOMENTO
 
@@ -1215,7 +1215,7 @@ Ampliação Realizada unidade PJ 3 => Aparelhamcnto de Laboratório de SEINF
 
 Radiocoimmicação Instrumento Adquirido unidade PJ PROGRAMA: Elaboração e Execução de Obras Públicas c Urbanismo METAS FÍSICAS Ações Unidade Tipo 2011 Unidade Produto Medida Executora => Reforma e Ampliação da Sede c SEINF
 
-Estacionamento da Secretaria de Infra- estrutura UnidadeReformada unidadi' PJ => Manutenção e Recuperação de Prédios SEINF
+Estacionamento da Secretaria de Infra-estrutura UnidadeReformada unidadi' PJ => Manutenção e Recuperação de Prédios SEINF
 
 Públicos Prédio Recuperado unidade AT => Elaboração e Gestão de Projetos de Obras SEINF
 

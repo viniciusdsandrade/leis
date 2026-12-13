@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA de 1965
 
 LEI N.° 3.248 , de 2
 
-Concede vantager a Ofi- ciais e Praças da Polícia Militar do Estado, da atfva e reformados e dá ou tras providências.
+Concede vantager a Oficiais e Praças da Polícia Militar do Estado, da atfva e reformados e dá ou tras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Ficam assegurados os benefícios desta Lei aos militares que, embora não fazendo parte do efetivo da Corporação, tenham, por ocasião de qualquer daquêles movimentos armados, feito parte dos Batalhões Provisbrios que aquí se organizaram para a sua repressão, ou de alguma uni - dade do Exército Nacional que haja combatido ativamente a Revolução Haulista.
 
-**Art. 3º** - São assegurados os benefícios desta Lei aos mi- litares inativos qué, durante os períodos referidos, ou em um dêles, integra - vam o efetivo da Polícia Militar do Estado ou faziam parte das Unidades acima
+**Art. 3º** - São assegurados os benefícios desta Lei aos militares inativos qué, durante os períodos referidos, ou em um dêles, integra - vam o efetivo da Polícia Militar do Estado ou faziam parte das Unidades acima
 
 PUBLICADO NO D. OFICIAL DESTA DATA / 1765
 

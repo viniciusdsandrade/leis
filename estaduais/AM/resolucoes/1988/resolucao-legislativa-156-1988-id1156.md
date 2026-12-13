@@ -1279,7 +1279,7 @@ X - Outros servidores, a critério e por expressa decisão da Presidência da As
 
 **Parágrafo único.** Para a perfeita execução do disposto neste artigo dar-se-á efetiva aplicação da delegação de competência.
 
-**Art. 94.** As Bandeiras do Brasil e do Estado do Amazonas serão hasteadas no edificio- sede do Poder Legislativo às 07:00 (sete) horas e arriada às 18:00 (dezoito) horas.
+**Art. 94.** As Bandeiras do Brasil e do Estado do Amazonas serão hasteadas no edificio-sede do Poder Legislativo às 07:00 (sete) horas e arriada às 18:00 (dezoito) horas.
 
 **Parágrafo único.** Quando decretado luto nacional, serão as bandeiras mantidas a meio- pau; quando estadual o luto nessa posição permanecerá apenas o pavilhão amazonense.
 

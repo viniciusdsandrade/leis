@@ -301,7 +301,7 @@ II - ao Centro de Estudos e Pesquisa da Procuradoria cabe efetuar apoio às pesq
 
 III - ao Núcleo de Acompanhamento Judicial cabe executar o cadastramento, a manutenção de dossiês, o acompanhamento e o controle dos processos judiciais ativos, preferencialmente através de sistema informatizado, com objetivo de prestar informações ao Procurador-Geral, para providências cabíveis, especialmente em cumprimento aos prazos legais.
 
-IV - ao Núcleo de Controle Externo, órgão de consultoria e assessoramento técnico- jurídico em matéria de controle externo a cargo da Assembleia Legislativa, cabe prestar consultoria e assessoria técnico-jurídica nos processos relativos ao controle externo exercido pela Assembleia Legislativa, previstos na Constituição Estadual; prestar consultoria e assessoria técnico-jurídica nos projetos das leis orçamentárias; acompanhar a execução orçamentária do Estado; prestar consultoria e assessoria técnico-jurídica, no que couber, em relação à função fiscalizadora da Assembleia Legislativa; coletar e colacionar informações de interesse da Assembleia Legislativa relacionadas ao controle externo; informar e sugerir à Mesa Diretora, ao Presidente da Comissão de Tributação, Finanças e Orçamento e ao Procurador-Geral as medidas necessárias a serem adotadas em relação ao controle externo.
+IV - ao Núcleo de Controle Externo, órgão de consultoria e assessoramento técnico-jurídico em matéria de controle externo a cargo da Assembleia Legislativa, cabe prestar consultoria e assessoria técnico-jurídica nos processos relativos ao controle externo exercido pela Assembleia Legislativa, previstos na Constituição Estadual; prestar consultoria e assessoria técnico-jurídica nos projetos das leis orçamentárias; acompanhar a execução orçamentária do Estado; prestar consultoria e assessoria técnico-jurídica, no que couber, em relação à função fiscalizadora da Assembleia Legislativa; coletar e colacionar informações de interesse da Assembleia Legislativa relacionadas ao controle externo; informar e sugerir à Mesa Diretora, ao Presidente da Comissão de Tributação, Finanças e Orçamento e ao Procurador-Geral as medidas necessárias a serem adotadas em relação ao controle externo.
 
 **§1º** O Colegiado da Procuradoria organiza-se e funciona em conformidade com o Regimento Interno, aprovado através de Ato da Mesa Diretora.
 
@@ -2295,7 +2295,7 @@ Executar atividades rotineiras e burocráticas, realizar controle e emissão de 
 
 ANEXO V À LEI Nº 4.209, DE 11 DE AGOSTO DE 2023.
 
-ATRIBUIÇÕES DOS CARGOS NATUREZA ESPECIAL DOS GABINETES DAS VICE- PRESIDÊNCIAS, DAS SECRETARIAS DA MESA DIRETORA, DAS LIDERANÇAS E DAS COMISSÕES PERMANENTES
+ATRIBUIÇÕES DOS CARGOS NATUREZA ESPECIAL DOS GABINETES DAS VICE-PRESIDÊNCIAS, DAS SECRETARIAS DA MESA DIRETORA, DAS LIDERANÇAS E DAS COMISSÕES PERMANENTES
 
 ATRIBUIÇÕES
 
@@ -2361,7 +2361,7 @@ CNE-11 1.032,82 344,28 1.377,10
 
 ANEXO VII À LEI Nº 4.209, DE 11 DE AGOSTO DE 2023.
 
-TABELA DE CARGOS EM COMISSÃO DO GRUPO DE ASSESSORAMENTO POLÍTICO- PARLAMENTAR - GAPP DE GABINETE DE DEPUTADO
+TABELA DE CARGOS EM COMISSÃO DO GRUPO DE ASSESSORAMENTO POLÍTICO-PARLAMENTAR - GAPP DE GABINETE DE DEPUTADO
 
 Denominação Nível Símbolo SECRETÁRIO PARLAMENTAR SP GAPP SECRETÁRIO PARLAMENTAR SP-1 GAPP-1 SECRETÁRIO PARLAMENTAR SP-2 GAPP-2 SECRETÁRIO PARLAMENTAR SP-3 GAPP-3 SECRETÁRIO PARLAMENTAR SP-4 GAPP-4 SECRETÁRIO PARLAMENTAR SP-5 GAPP-5 SECRETÁRIO PARLAMENTAR SP-6 GAPP-6 SECRETÁRIO PARLAMENTAR SP-7 GAPP-7 SECRETÁRIO PARLAMENTAR SP-8 GAPP-8 SECRETÁRIO PARLAMENTAR SP-9 GAPP-9 SECRETÁRIO PARLAMENTAR SP-10 GAPP-10 SECRETÁRIO PARLAMENTAR SP-11 GAPP-11 SECRETÁRIO PARLAMENTAR SP-12 GAPP-12 SECRETÁRIO PARLAMENTAR SP-13 GAPP-13
 
@@ -2385,6 +2385,6 @@ Digitar textos e documentos; operar programas informatizados; manter banco de da
 
 ANEXO IX À LEI Nº 4.209, DE 11 DE AGOSTO DE 2023.
 
-TABELA DE REMUNERAÇÃO DOS CARGOS DO GRUPO DE ASSESSORAMENTO POLÍTICO- PARLAMENTAR - GAPP DE GABINETE DE DEPUTADO
+TABELA DE REMUNERAÇÃO DOS CARGOS DO GRUPO DE ASSESSORAMENTO POLÍTICO-PARLAMENTAR - GAPP DE GABINETE DE DEPUTADO
 
 Símbolo Vencimento Representação Remuneração GAPP 5.437,50 1.812,50 7.250,00 GAPP-1 3.825,00 1.275,00 5.100,00 GAPP-2 3.150,00 1.050,00 4.200,00 GAPP-3 2.700,00 900,00 3.600,00 GAPP-4 2.475,00 825,00 3.300,00 GAPP-5 2.250,00 750,00 3.000,00 GAPP-6 2.025,00 675,00 2.700,00 GAPP-7 1.800,00 600,00 2.400,00 GAPP-8 1.575,00 525,00 2.100,00 GAPP-9 1.462,50 487,50 1.950,00 GAPP-10 1.350,00 450,00 1.800,00 GAPP-11 1.237,50 412,50 1.650,00 GAPP-12 1.125,00 375,00 1.500,00 GAPP-13 1.032,82 344,28 1.377,10

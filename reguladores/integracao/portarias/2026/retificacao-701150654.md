@@ -20,7 +20,7 @@ Na Portaria SEDEC/MIDR n° 1293, de 17 de abril de 2026, publicada no Diário Of
 
 Autoriza o empenho e a transferência de recursos ao município de Manoel Viana/RS, para execução de ações de Proteção e Defesa Civil.
 
-Leia- se: Autoriza o empenho e a transferência de recursos ao município de São Gabriel/BA, para execução de ações de Proteção e Defesa Civil.
+Leia-se: Autoriza o empenho e a transferência de recursos ao município de São Gabriel/BA, para execução de ações de Proteção e Defesa Civil.
 
 Na epígrafe onde se le: Art. 1º Autorizar o empenho e a transferência de recursos ao município de Manoel Viana/RS para a execução de ações de Resposta, conforme o protocolo de solicitação registrado no Sistema Integrado de Informações sobre Desastres (S2iD) e contido no processo SEI n.º 59052.038891/2026-51, no valor de R$ 56.304,00 (cinquenta e seis mil trezentos e quatro reais).
 

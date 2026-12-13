@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA ASS EMBLEIA LEGISLATIVA João Pessoa, P. B. IBI H8 1.256, DE 29 DE AGOSTO DE 1955. Concede pensão a d. Rita de Casala Araújo.
 
-O Presidente da Assembléia fas saber que o Poder Le- gislativo do Estado decreta e promlza a seguinte Lais
+O Presidente da Assembléia fas saber que o Poder Legislativo do Estado decreta e promlza a seguinte Lais
 
 **Art. 18** - Pica concedida a d. Rita de Cásala de Aran Jo, viúva do ex-servidor do Estado, Augusto Coêlho de Cartalho, pensão mensal de ($ 800,00 (oitocentos cruzeiros). irt. 2. - Para o cumprimento desta Lei, no presente exercício, fica o Governador do Estado autorizado a abrir o crédito especial até a importância de @) 4.800,00 (quatro mil e oitocento a cruzeiros).
 

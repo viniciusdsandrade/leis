@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143526
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143526/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143526"
-sha256_texto: "9ed3aaddf3b66ae0feeea24a5d3186f3813ed4544cffdc67a076ce1e8b9778f1"
+sha256_texto: "c99f26a03bb286869f6704f5e66383195cd740d31f1b6eae73471613d90185d8"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 58, de 27 de março de 2025
@@ -118,7 +118,7 @@ e citopatologia, medicina nuclear e análises e patologias clínicas, medicina n
 
 24. Segundo esclarece o art. 30, caput, combinado com o art. 38, inciso II, da Instrução Normativa RFB nº 1.234, de 11 de janeiro de 2012, “são considerados serviços hospitalares aqueles
 
-que se vinculam às atividades desenvolvidas pelos hospitais, voltados diretamente à promoção da saúde, prestados pelos estabelecimentos assistenciais de saúde que desenvolvem as atividades previstas nas atribuições 1 a 4 da Resolução RDC nº 50, de 21 de fevereiro de 2002, da Anvisa”. Veja- se a redação integral do citado artigo (sublinhou-se):
+que se vinculam às atividades desenvolvidas pelos hospitais, voltados diretamente à promoção da saúde, prestados pelos estabelecimentos assistenciais de saúde que desenvolvem as atividades previstas nas atribuições 1 a 4 da Resolução RDC nº 50, de 21 de fevereiro de 2002, da Anvisa”. Veja-se a redação integral do citado artigo (sublinhou-se):
 
 **Art. 30.** Para os fins previstos nesta Instrução Normativa, são considerados serviços hospitalares aqueles que se vinculam às atividades desenvolvidas pelos hospitais, voltados diretamente à promoção da saúde, prestados pelos estabelecimentos assistenciais de saúde que desenvolvem as atividades previstas nas atribuições 1 a 4 da Resolução RDC nº 50, de 21 de fevereiro de 2002, da Anvisa (Redação dada pelo(a) Instrução Normativa RFB nº 1540, de 05 de janeiro de 2015)
 

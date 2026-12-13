@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/154150
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/154150/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "154150"
-sha256_texto: "21204b8ebe25a5b8434ffbeb886d7b4b6487755a0698f545f96e902bbdb3f4a9"
+sha256_texto: "903951d1d73cff80f17467d3d476ad6e9ac1c666677765d0fe48086970ae47a0"
 baixado_em: "2026-11-14"
 ---
 # Solução de Consulta Cosit nº 200, de 16 de outubro de 2026
@@ -173,7 +173,7 @@ solidário para a condição de contribuinte. Assim, é juridicamente possível 
 
 CONCLUSÃO
 
-28. Por todo o exposto, propõe-se que a presente consulta seja solucionada concluindo- se que é juridicamente possível que a universidade (autarquia federal e considerada Instituição Científica, Tecnológica e de Inovação – ICT) realize importações por sua conta e ordem, sob amparo
+28. Por todo o exposto, propõe-se que a presente consulta seja solucionada concluindo-se que é juridicamente possível que a universidade (autarquia federal e considerada Instituição Científica, Tecnológica e de Inovação – ICT) realize importações por sua conta e ordem, sob amparo
 
 DOCUMENTO VALIDADO de imunidade tributária, nas quais a fundação de apoio, que faça a gestão administrativa e financeira de seus projetos de ensino, pesquisa, extensão, desenvolvimento institucional, científico e tecnológico e estímulo à inovação nos termos da Lei nº 8.958, de 20 de dezembro de 1994, promova o despacho aduaneiro de importação em seu nome, observado que a universidade, na qualidade de adquirente, realize a transação comercial em seu nome e com recursos próprios.
 

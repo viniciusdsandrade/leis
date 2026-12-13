@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/139047
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/139047/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "139047"
-sha256_texto: "9c4014d1485215d7ea7ee1e92f8c1a235d59279136fe648cf465b6522da6bd88"
+sha256_texto: "25dc46f02c0c85380d6dbfc42d1b24414def0797998792c8070c3ffc1a1f0421"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 196, de 27 de junho de 2024
@@ -66,7 +66,7 @@ deve ser informado o seu endereço físico e virtual. (grifou-se)
 
 CONCLUSÃO
 
-15. Diante do exposto, responde-se à consulente que os dados referentes ao endereço eletrônico e telefone, constantes do Comprovante de Inscrição e de Situação Cadastral, referem- se à própria entidade, não havendo proibição na legislação de que tais dados sejam de terceiros a ela vinculados, sendo de livre escolha do sujeito passivo. A informação do endereço físico e virtual do representante, referido no § 2º do art. 6º da IN RFB nº 2.119, de 2022, diz respeito exclusivamente à entidade domiciliada no exterior.
+15. Diante do exposto, responde-se à consulente que os dados referentes ao endereço eletrônico e telefone, constantes do Comprovante de Inscrição e de Situação Cadastral, referem-se à própria entidade, não havendo proibição na legislação de que tais dados sejam de terceiros a ela vinculados, sendo de livre escolha do sujeito passivo. A informação do endereço físico e virtual do representante, referido no § 2º do art. 6º da IN RFB nº 2.119, de 2022, diz respeito exclusivamente à entidade domiciliada no exterior.
 
 Assinatura digital EDUARDO KIMURA Auditor-Fiscal da Receita Federal do Brasil
 

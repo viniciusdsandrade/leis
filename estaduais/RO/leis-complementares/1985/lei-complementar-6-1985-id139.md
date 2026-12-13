@@ -925,7 +925,7 @@ DO CONCURSO DE INGRESSO
 
 V.- .J
 
-**Art. 48** - A carreira do Ministério Público inicia- se no cargo de Promotor de Justiça Substituto de primeira entrâjn cia, provido mediante concurso público de provas e títulos, cuja realização far-se-á, a juízo do Procurador-Geral de Justiça e em época por ele determinada, de acordo com o regulamento aprovado pe\_ Io Conselho Superior.
+**Art. 48** - A carreira do Ministério Público inicia-se no cargo de Promotor de Justiça Substituto de primeira entrâjn cia, provido mediante concurso público de provas e títulos, cuja realização far-se-á, a juízo do Procurador-Geral de Justiça e em época por ele determinada, de acordo com o regulamento aprovado pe\_ Io Conselho Superior.
 
 **§ 19** - Havendo também vagas nas classes ou eji trâncias mais elevadas, os aprovados serão desde logo nomeados pa\_ ra os respectivos cargos, observada a ordem de classificação no concurso, de acordo com a hierarquia estabelecida no artigo 58.
 
@@ -1171,7 +1171,7 @@ V - a atuação em região inóspita ou em cornar ca que apresente singular difi
 
 V.. .J
 
-acarreta a promoção do respectivo Promotor de Justiça, mas fica- lhe assegurado o direito de perceber a diferença de vencimentos.
+acarreta a promoção do respectivo Promotor de Justiça, mas fica-lhe assegurado o direito de perceber a diferença de vencimentos.
 
 **§ 19** - Quando promovido, o Promotor de Justiça de comarca cuja entrância tiver sido elevada, poderá requerer ao Procurador-Geral , no prazo de dez dias, que sua promoção se efetj\_ ve onde já se encontre.
 
@@ -1865,7 +1865,7 @@ Art. 17^ - Autuadas a portaria, a sindicância e as peças informativas que a ac
 
 **§ 19** - 0 presidente mandará notificar o indicia do do teor da portaria inaugural e das deliberações da comissão, íntimando-o para comparecer â audiência preliminar.
 
-**§ 29** - Na audiência serão tomadas as declarações do denunciante e inquirir- se-á o indiciado.
+**§ 29** - Na audiência serão tomadas as declarações do denunciante e inquirir-se-á o indiciado.
 
 **Art. 175** - Após interrogatório, o indiciado terá três dias para apresentar defesa prévia, rol de testemunhas e re querer a produção de outras provas, que poderão ser indeferidas
 

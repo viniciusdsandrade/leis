@@ -21,7 +21,7 @@ LEI N.° 3.159 , de 6 de abril de 19 64 Autoriza o Govêrno do ES tado a concede
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de Cr$ 10. 000, 00 (dez mil cruzeiros) a D. Lídía Neves de Paiva, viúva do 19 Tenente Reformado da Polícia Militar do Estado, Pedro Al- ves de Paiva.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a conceder uma pensão mensal de Cr$ 10. 000, 00 (dez mil cruzeiros) a D. Lídía Neves de Paiva, viúva do 19 Tenente Reformado da Polícia Militar do Estado, Pedro Alves de Paiva.
 
 **Art. 2º** - Fica, ainda, o Govêrno do Estado autorizado a abrir o crédito especial necessário, para atender às despesas decorrentes do artigo anterior.
 

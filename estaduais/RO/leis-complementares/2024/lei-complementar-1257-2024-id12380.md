@@ -97,7 +97,7 @@ II - Técnico Judiciário.
 
 #### CAPÍTULO III DO INGRESSO NA CARREIRA
 
-**Art. 10.** O ingresso em qualquer dos cargos de provimento efetivo da Carreira Judiciária dar- se-á no padrão inicial estabelecido para cada carreira, após aprovação em concurso público de provas ou de provas e títulos.
+**Art. 10.** O ingresso em qualquer dos cargos de provimento efetivo da Carreira Judiciária dar-se-á no padrão inicial estabelecido para cada carreira, após aprovação em concurso público de provas ou de provas e títulos.
 
 **Art. 11.** São requisitos de escolaridade para ingresso na Carreira Judiciária:
 
@@ -163,7 +163,7 @@ VIII - gratificação de capacitação.
 
 **§ 3°** A gratificação de atividade de docência será concedida a servidor que, na qualidade de instrutor, acumular o pleno exercício das atividades do seu cargo com atividades de docência para o público interno do Poder Judiciário do Estado de Rondônia.
 
-**§ 4°** O pagamento da gratificação de atividade de docência será efetuado em forma de hora- aula, cujo valor será discriminado por nível de habilitação profissional em ato próprio.
+**§ 4°** O pagamento da gratificação de atividade de docência será efetuado em forma de hora-aula, cujo valor será discriminado por nível de habilitação profissional em ato próprio.
 
 **§ 5°** A gratificação prêmio será concedida em reconhecimento aos servidores que se destacarem no desempenho de suas atribuições, bem como pela apresentação de ideias, iniciativas ou práticas inovadoras no Poder Judiciário do Estado de Rondônia.
 

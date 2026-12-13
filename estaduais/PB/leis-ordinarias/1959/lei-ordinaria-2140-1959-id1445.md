@@ -19,7 +19,7 @@ GOVERNO DA PARAIBA LEl N. 2.140 de 17 de Junho de 19 59 Dispõe sôbre o cargo d
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. le - O cargo de Diretor do Teatro Santa Rosa fica classificado no padrão "T".
 
-**Art. 22** - Para ocorrer à despesa ora criada, é o Chefe do Executivo autorizado a abrir o respectivo crédito até a importân- cia de ($12.000,00 (doze mil cruzeiros), no exercício de 1959.
+**Art. 22** - Para ocorrer à despesa ora criada, é o Chefe do Executivo autorizado a abrir o respectivo crédito até a importância de ($12.000,00 (doze mil cruzeiros), no exercício de 1959.
 
 **Art. 3º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 17 de Junho de 1959; 710 da Proclanação da República
 

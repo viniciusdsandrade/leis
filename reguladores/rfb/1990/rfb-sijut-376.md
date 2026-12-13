@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/376/vi
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/376/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "376"
-sha256_texto: "8ad7bb2b35d4f839de3e5e1df9a6b5a6f88464de7b702715783ec859a4c7b8b7"
+sha256_texto: "2b684087f75be91d7f0aa4706d49029fb54c0c360f19159a08e704d101996468"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório SRF nº 3, de 16 de janeiro de 1990
@@ -29,7 +29,7 @@ O SECRETÁRIO DA RECEITA FEDERAL, no uso de suas atribuições, DECLARA:
 
 II - Alteração dos Códigos de Rendimentos dos beneficiários pessoas físicas a serem informados na DIRF/89, quanto a:
 
-Rendimentos auferidos por sócios de 0570 (até 01/03/89) sociedades civis de profissão legal mente regulamentada. 0297 (após 01/03/89) Letras Hipotecárias,Juros de Cader- neta de Poupança, inclusive Cader- neta Pecúlio, resgate de Plano. 1880 PAIT e de Previdência Privada
+Rendimentos auferidos por sócios de 0570 (até 01/03/89) sociedades civis de profissão legal mente regulamentada. 0297 (após 01/03/89) Letras Hipotecárias,Juros de Caderneta de Poupança, inclusive Caderneta Pecúlio, resgate de Plano. 1880 PAIT e de Previdência Privada
 
 <table>        <tbody>          <tr>            <td>              Rendimentos auferidos por sócios de    0570 (até 01/03/89)              <div>                sociedades civis de profissão legal              </div>              mente regulamentada.                   0297 (após 01/03/89)              Letras Hipotecárias,Juros de Cader-              neta de Poupança, inclusive Cader-              neta Pecúlio, resgate de Plano.             1880              PAIT e de Previdência Privada            </td>          </tr>        </tbody>      </table>
 

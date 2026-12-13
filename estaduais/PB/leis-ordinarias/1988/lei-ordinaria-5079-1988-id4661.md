@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 88 , de 01 de setembro
 
-LEI N.° 5.079 Reconhece de Utilidade Pú- blica a Sociedade Beneficente da Cidade de Bayeux.
+LEI N.° 5.079 Reconhece de Utilidade Pública a Sociedade Beneficente da Cidade de Bayeux.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legisiativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - Fica reconhecida de Utilidade Publica, A SOCIEDA DE BENEFICENTE da Cidade de Bayeux, localizada na Rua Marechal C. e Sil- va nº 118, Bairro do Sesi, na Cidade de Bayeux-Pb.
+**Art. 10** - Fica reconhecida de Utilidade Publica, A SOCIEDA DE BENEFICENTE da Cidade de Bayeux, localizada na Rua Marechal C. e Silva nº 118, Bairro do Sesi, na Cidade de Bayeux-Pb.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua publica- ção.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa , 01 de setembro de 1988; 1000 da Proclamação da República. TARCÍSIO DE MIRANDA BURITY GOVERNADOR Santos Lima Waldyr Lira ‹ dos Secretário a Justiça de sa Benevides Selon Henrique Secretário Chefe do Gabinete Civil
 

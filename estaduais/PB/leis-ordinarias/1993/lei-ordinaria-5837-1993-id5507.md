@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.837 , de 28 de dezembro de 19 93
 
-Autoriza a abertura de crédito especial destinado as despesas com a reabertura do PARAIBAN - Banco do Estado da Paraí- ba S.A., e dá outras providências.
+Autoriza a abertura de crédito especial destinado as despesas com a reabertura do PARAIBAN - Banco do Estado da Paraíba S.A., e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
@@ -25,7 +25,7 @@ Art. lQ - Fica o Poder Executivo autorizado a abrir crédito especial, ao orçam
 
 Lei nQ 5.669, de 16 de novembro de 1992, e será aplicado na mesma forma disciplinada na referida Lei.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 

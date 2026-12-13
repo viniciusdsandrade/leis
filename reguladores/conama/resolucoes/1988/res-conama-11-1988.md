@@ -19,15 +19,15 @@ RESOLUÇÃO CONAMA nº 11, de 14 de dezembro de 1988 Publicada no DOU, de 11 de 
 
 Dispõe sobre as queimadas de manejo nas Unidades de Conservação.
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o artigo 8o da Lei nº 6.938, de 31 de agosto de 1981, e o artigo 7o do De- creto nº 88.351, de 1º de junho de 198311, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o artigo 8o da Lei nº 6.938, de 31 de agosto de 1981, e o artigo 7o do Decreto nº 88.351, de 1º de junho de 198311, resolve:
 
 **Art. 1o** As Unidades de Conservação contendo ecossistemas florestais, mesmo quando atingidas pela ação do fogo, devem sempre continuar a ser mantidas, com vistas à sua recuperação natural através dos processos da sucessão ecológica.
 
-§ 1o A madeira queimada qualquer que seja a causa do incêndio, não poderá ser comer- cializada.
+§ 1o A madeira queimada qualquer que seja a causa do incêndio, não poderá ser comercializada.
 
 § 2o Admite-se o uso da madeira queimada unicamente na confecção de cercas, pontes e outras benfeitorias da própria Unidade de Conservação.
 
-**Art. 2o** Desde que previsto no respectivo Plano Diretor de Manejo, é permitida a cons- trução ou abertura de aceiros, caminhos e pequenas barragens no interior das Unidades de Conservação, tendo em vista evitar e combater incêndios e sua propagação.
+**Art. 2o** Desde que previsto no respectivo Plano Diretor de Manejo, é permitida a construção ou abertura de aceiros, caminhos e pequenas barragens no interior das Unidades de Conservação, tendo em vista evitar e combater incêndios e sua propagação.
 
 § 1o A construção ou abertura de caminhos de qualquer natureza, a ser feita no interior de uma Unidade de Conservação, não deve servir para o trânsito de pessoas, animais domésticos ou veículos entre pontos situados no exterior da mesma, exceto se para isso houver autorização do CONAMA.
 
@@ -45,7 +45,7 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe 
 
 § 4o Durante as queimada de manejo deve haver sempre de prontidão um grupo de pessoas, com veículos e equipamentos necessários para o combate às chamas de modo a assegurar o seu controle eficaz.
 
-§ 5o Não serão feitas queimadas de manejo em áreas florestais das Unidades de Con- servação, exceto se para isso houver autorização expressa do CONAMA.
+§ 5o Não serão feitas queimadas de manejo em áreas florestais das Unidades de Conservação, exceto se para isso houver autorização expressa do CONAMA.
 
 **Art. 4o** Esta resolução entra em vigor na data de sua publicação.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/6173"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1996/6173/6173_texto_integral.pdf"
 sha256_fonte: "02827d29d35d1febab38fbc00abb9281acae5430fbbec7a6981f8a3427edf614"
-sha256_texto: "ac69b36251a39753db4dd5b59ef6c428084399544c5931f322ff9f7c95658639"
+sha256_texto: "471672d1cd6e4237d7e234bfe8971da890caa9879a5494d46e7f9da4d02e1f8b"
 baixado_em: "2026-10-21"
 ---
 
@@ -309,7 +309,7 @@ X - articulação entre os planos, projetos estaduais e federais de transportes,
 
 I - incentivo ao desenvolvimento de atividades agropecuárias, agro-industriais e florestais, com manejo ambientalmente adequado dos recursos naturais, a partir dos levantamentos do uso real do solo e das classes de capacidade de uso;
 
-II - quando ocorrer a perda das características produtivas de exploração agropecuária, agro- industrial e florestal, devidamente atestada em laudo técnico a ser aprovado pelo INCRA, deverão ser definidos novos usos, tais como: atividade de interesse científico, de preservação, culturais, educacionais, turísticos, esportivos ou de lazer em geral não conflitantes com as atividades e as características do entorno rural remanescente, respeitando-se o módulo mínimo a ser fixado pela SEPLAMA ;
+II - quando ocorrer a perda das características produtivas de exploração agropecuária, agro-industrial e florestal, devidamente atestada em laudo técnico a ser aprovado pelo INCRA, deverão ser definidos novos usos, tais como: atividade de interesse científico, de preservação, culturais, educacionais, turísticos, esportivos ou de lazer em geral não conflitantes com as atividades e as características do entorno rural remanescente, respeitando-se o módulo mínimo a ser fixado pela SEPLAMA ;
 
 III - Compete ao Município estimular a produção agropecuária no âmbito de seu território, em conformidade com o disposto no inciso VIII do artigo 23, da Constituição Federal, dando prioridade a pequena propriedade rural, através de planos de apoio ao pequeno produtor que lhe garanta, especialmente, escoamento da produção através da abertura e conservação de estradas municipais.
 
@@ -333,7 +333,7 @@ I - Taxa de Ocupação - é o fator pelo qual deve ser multiplicada a área do l
 
 II - Coeficiente de Aproveitamento - é o fator pelo qual deve ser multiplicada a área do lote ou gleba para se obter a área máxima de construção permitida para os pavimentos superiores de uma edifìcação;
 
-**§ 5°** - Densidade de Ocupação: é o número ideal de habitantes por hectare de área líquida, previsto para garantir o equilíbrio ambiental e a compatibilidade com a oferta de infra- estrutura.
+**§ 5°** - Densidade de Ocupação: é o número ideal de habitantes por hectare de área líquida, previsto para garantir o equilíbrio ambiental e a compatibilidade com a oferta de infra-estrutura.
 
 I - Baixa densidade - é aquela inferior a 150 habitantes por hectare;
 
@@ -341,7 +341,7 @@ II - Média densidade - é aquela compreendido entre 151 e 400 habitantes por he
 
 **§ 6°** - Vetado
 
-SEÇÃO 1 - DOS CRITÉRIOS E DIRETRIZES PARA FORMULAÇÃO E REVISÃO DA LEGISLAÇÃO URBANÍSTICA Artigo 29 -Vetado. Artigo 30 - Nas zonas onde fique demonstrada a saturação da capacidade potencial de infra- estrutura e da sustentabilidade ambiental, o Município deverá reduzir convenientemente os índices de ocupação do solo na forma da legislação específica. Artigo 31 - A regularização fundiária de favelas deverá ser condicionada pela prévia avaliação das condições geotécnicas e geomorfológicas do conjunto de assentamento e de cada uma de suas unidades, de modo a impedir a continuidade da ocupação em áreas de risco, na forma do disposto na Lei Orgânica do Município. Artigo 32 - Para garantir a melhor localização dos equipamentos, assim como a preservação e melhor aproveitamento dos recursos naturais, o município poderá aceitar que a doação de áreas de lazer e institucionais de terrenos incluídos nos perímetros das Zonas Habitacionais de Interesse Social ou de Operações Urbanas seja feita em outro terreno incluído no mesmo perímetro, de acordo com o plano geral de ocupação definido para a ZHIS ou para a Operação Urbana Respectiva. CAPITULO IV- DO PROCESSO DE PLANEJAMENTO URBANO Artigo 33 - O Planejamento Municipal ordenará o crescimento do Município, estabelecendo as prioridades de investimentos e as diretrizes de parcelamento, uso e ocupação do solo bem como os instrumentos que serão aplicados para incentivo e controle do desenvolvimento urbano. Artigo 34 - A Secretaria Municipal de Planejamento e Meio Ambiente - SEPLAMA coordenará as ações de planejamento necessárias à implantação deste Plano Diretor, com o apoio, no que couber, do Conselho Municipal de Desenvolvimento Urbano - CMDU e do Conselho Municipal do Meio Ambiente - COMDEMA e do Conselho de Defesa do Patrimônio Cultural de Campinas - CONDEPACC.
+SEÇÃO 1 - DOS CRITÉRIOS E DIRETRIZES PARA FORMULAÇÃO E REVISÃO DA LEGISLAÇÃO URBANÍSTICA Artigo 29 -Vetado. Artigo 30 - Nas zonas onde fique demonstrada a saturação da capacidade potencial de infra-estrutura e da sustentabilidade ambiental, o Município deverá reduzir convenientemente os índices de ocupação do solo na forma da legislação específica. Artigo 31 - A regularização fundiária de favelas deverá ser condicionada pela prévia avaliação das condições geotécnicas e geomorfológicas do conjunto de assentamento e de cada uma de suas unidades, de modo a impedir a continuidade da ocupação em áreas de risco, na forma do disposto na Lei Orgânica do Município. Artigo 32 - Para garantir a melhor localização dos equipamentos, assim como a preservação e melhor aproveitamento dos recursos naturais, o município poderá aceitar que a doação de áreas de lazer e institucionais de terrenos incluídos nos perímetros das Zonas Habitacionais de Interesse Social ou de Operações Urbanas seja feita em outro terreno incluído no mesmo perímetro, de acordo com o plano geral de ocupação definido para a ZHIS ou para a Operação Urbana Respectiva. CAPITULO IV- DO PROCESSO DE PLANEJAMENTO URBANO Artigo 33 - O Planejamento Municipal ordenará o crescimento do Município, estabelecendo as prioridades de investimentos e as diretrizes de parcelamento, uso e ocupação do solo bem como os instrumentos que serão aplicados para incentivo e controle do desenvolvimento urbano. Artigo 34 - A Secretaria Municipal de Planejamento e Meio Ambiente - SEPLAMA coordenará as ações de planejamento necessárias à implantação deste Plano Diretor, com o apoio, no que couber, do Conselho Municipal de Desenvolvimento Urbano - CMDU e do Conselho Municipal do Meio Ambiente - COMDEMA e do Conselho de Defesa do Patrimônio Cultural de Campinas - CONDEPACC.
 
 **§ 1º** - O Conselho Municipal de Desenvolvimento Urbano - CMDU, deverá ser, permanentemente, informado de todos as iniciativas previstas neste artigo.
 
@@ -579,7 +579,7 @@ XI - os mecanismos de compensação financeira (incentivos tributários, isenç�
 
 SEÇÃO I - DOS OBJETIVOS E DAS FORMAS DE ATUAÇÃO MUNICIPAL Artigo 61 - A política habitacional do município visa facilitar o acesso à moradia, entendido como necessidade básica dos cidadãos, pela realização dos seguintes objetivos, em colaboração com outras esferas de governo:
 
-I - regularização fundiária e melhoria de assentamentos carentes, dotando-os da infra- estrutura, dos equipamentos e dos serviços urbanos, considerando as normas da Lei Orgânica Municipal existentes na data da publicação desta Lei. Artigo 62 - A política municipal de habitação compreende as seguintes formas de atuação:
+I - regularização fundiária e melhoria de assentamentos carentes, dotando-os da infra-estrutura, dos equipamentos e dos serviços urbanos, considerando as normas da Lei Orgânica Municipal existentes na data da publicação desta Lei. Artigo 62 - A política municipal de habitação compreende as seguintes formas de atuação:
 
 I - apoio técnico às iniciativas autogeridas de cooperativas e associações:
 
@@ -843,7 +843,7 @@ XV- estabelecimento prévio de critérios para os procedimentos normativos, rela
 
 a) exploração de águas subterrâneas e percentuais mínimos de permeabilidade do solo;
 
-b) implantação de atividades turísticas, recreativas e culturais na zona rural, respeitando o módulo mínimo do INCRA e considerando o impacto ambiental decorrente, no sentido de evitá- lo, ou minimizá-lo;
+b) implantação de atividades turísticas, recreativas e culturais na zona rural, respeitando o módulo mínimo do INCRA e considerando o impacto ambiental decorrente, no sentido de evitá-lo, ou minimizá-lo;
 
 c) manejo de atividades minerarias condicionados às exigências de EIA/RIMA e PRAD.
 
@@ -929,7 +929,7 @@ a) definição de critérios específicos para ocupação dos diferentes setores
 
 b) definição de critérios de controle e de requalificação das áreas já comprometidas pelo adensamento;
 
-c) priorização dos investimentos públicos para as áreas ocupadas e com carência de infra- estrutura;
+c) priorização dos investimentos públicos para as áreas ocupadas e com carência de infra-estrutura;
 
 d) abertura de novas possibilidades de adensamento e de localização de atividades geradoras de emprego em locais potencializados pelos investimentos públicos, notadamente em viário, transporte e drenagem,
 
@@ -1017,7 +1017,7 @@ V - estabelecimento de critérios de reserva de áreas permeáveis, considerando
 
 VI - revisão das possibilidades de usos e adensamento hoje concentradas apenas ao longo da Rodovia Francisco Aguirre Proença e da Av. John Boyd Dunlop;
 
-VII - permissão de ocupação de média densidade, compatibilizada com a capacidade da infra- estrutura na AP 26;
+VII - permissão de ocupação de média densidade, compatibilizada com a capacidade da infra-estrutura na AP 26;
 
 VIII - estabelecimento de critérios para adensamento desde que seja garantida a adequação do sistema viário na AP 28;
 

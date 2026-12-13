@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.799 , de 13 de de 19 85 DEZEMBRO Autoriza a doação do imóvel, situado na Av. Cabo Branco, na cidade de João Pessoa-Pb, Propriedade do Estado da Paraí- ba, para a Fundação "Casa José Américo", e de outras providên-
+LEI N.° 4.799 , de 13 de de 19 85 DEZEMBRO Autoriza a doação do imóvel, situado na Av. Cabo Branco, na cidade de João Pessoa-Pb, Propriedade do Estado da Paraíba, para a Fundação "Casa José Américo", e de outras providên-
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Chefe do Poder Executivo autorizado a doar o prédio nọ 3.336 e respectivo terreno, situado na Avenida Ca bo Branco, na Praia de Tambaú, nesta cidade de João Pessoa-Pb, cons- truído de tijolos e coberto de telhas, com estrutura de elevação de concreto armado e alvenaria dupla, com várias dependências e terreno com parte própria, medindo 40,00m de largura na frente e nos fundos, por 126,00m de comprimento de ambos os lados, limitando-se: ao Leste, com a Av. Cabo Branco; ao Sul, com o Edifício João Marques de Almei da; ao Norte, com a casa 332, da Avenida Cabo Branco e ao Oeste, com a Avenida da Litorânea. Está registrado no Cartório de Imóveis
+**Art. 1º** - Fica o Chefe do Poder Executivo autorizado a doar o prédio nọ 3.336 e respectivo terreno, situado na Avenida Ca bo Branco, na Praia de Tambaú, nesta cidade de João Pessoa-Pb, construído de tijolos e coberto de telhas, com estrutura de elevação de concreto armado e alvenaria dupla, com várias dependências e terreno com parte própria, medindo 40,00m de largura na frente e nos fundos, por 126,00m de comprimento de ambos os lados, limitando-se: ao Leste, com a Av. Cabo Branco; ao Sul, com o Edifício João Marques de Almei da; ao Norte, com a casa 332, da Avenida Cabo Branco e ao Oeste, com a Avenida da Litorânea. Está registrado no Cartório de Imóveis
 
 "Zona Norte", Eunápio Torres, sob nº R. 5-9701, no Livro 2-AG, Fls. 101 em data de 18.12.1980.
 

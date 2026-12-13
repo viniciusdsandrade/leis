@@ -45,7 +45,7 @@ ubicado no Diário Oficia L753do dia + / 6 /200
 
 seminarios e outras atividades extracurriculares, bem como a realização de, no mínimo, um fórum anual em cada estabelecimento de ensino com o objetivo de contribuir para o desenvolvimento de valores e atitudes que possam erradicar a violência nessas instituições.
 
-**Parágrafo único.** As instituições de ensino promoverão atividades culturais, esportivas e de arte- educação para integrar os alunos novatos, de sorte a inibir a prática do trote ou qualquer outra comemoração que possa ser caracterizada como violência.
+**Parágrafo único.** As instituições de ensino promoverão atividades culturais, esportivas e de arte-educação para integrar os alunos novatos, de sorte a inibir a prática do trote ou qualquer outra comemoração que possa ser caracterizada como violência.
 
 **Art. 4º** As ações do programa serão desenvolvidas através de um núcleo central, de núcleos regionais e grupos de trabalho, conforme previstos na presente Lei.
 

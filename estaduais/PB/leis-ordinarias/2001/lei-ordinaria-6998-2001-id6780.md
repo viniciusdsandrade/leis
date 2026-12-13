@@ -117,7 +117,7 @@ VIII - outras despesas de capital - demais despesas não previstas nos itens V, 
 
 **§ 1°** - Os grupos de despesas, estabelecidos neste artigo, deverão ser considerados também para fins de execução orçamentária.
 
-**§ 2°** - A modalidade de aplicação de que trata este artigo destina- se a indicar, na execução orçamentária, se os recursos serão aplicados diretamente pela unidade detentora do crédito orçamentária, ou transferidos, ainda que na forma de descentralização, a outras esferas de governo, órgãos ou entidades, de acordo com a especificação estabelecida pela Portaria n.º 5, de 20 de maio de 1999, do Ministério do Planejamento, Orçamento e Gestão.
+**§ 2°** - A modalidade de aplicação de que trata este artigo destina-se a indicar, na execução orçamentária, se os recursos serão aplicados diretamente pela unidade detentora do crédito orçamentária, ou transferidos, ainda que na forma de descentralização, a outras esferas de governo, órgãos ou entidades, de acordo com a especificação estabelecida pela Portaria n.º 5, de 20 de maio de 1999, do Ministério do Planejamento, Orçamento e Gestão.
 
 •-
 

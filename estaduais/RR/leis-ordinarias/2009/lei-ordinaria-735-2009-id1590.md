@@ -493,7 +493,7 @@ precatórios à apreciação da Procuradoria Geral do Estado, observadas as orie
 
 **Art. 40.** A inclusão de dotações na Lei Orçamentária de 2010 destinadas ao pagamento de precatórios parcelados, tendo em vista o disposto no art. 78 do Ato das Disposições Constitucionais Transitórias - ADCT, da Constituição Federal far-se-á de acordo com os seguintes critérios:
 
-I - os créditos individualizados por beneficiário, cujo valor seja superior a 60 (sessenta) salários- mínimos, serão objeto de parcelamento em até 10 (dez) parcelas iguais, anuais e sucessivas, estabelecendo-se que o valor de cada parcela não poderá ser inferior a esse valor, excetuando-se o resíduo, se houver;
+I - os créditos individualizados por beneficiário, cujo valor seja superior a 60 (sessenta) salários-mínimos, serão objeto de parcelamento em até 10 (dez) parcelas iguais, anuais e sucessivas, estabelecendo-se que o valor de cada parcela não poderá ser inferior a esse valor, excetuando-se o resíduo, se houver;
 
 II - os precatórios originários de desapropriação de imóvel residencial do credor, desde que comprovadamente único à época da emissão na posse, cujos valores individualizados ultrapassem o limite disposto no inciso I, serão divididos em duas parcelas, iguais e sucessivas, estabelecendo-se que o valor de cada parcela não poderá ser inferior a 60 (sessenta) salários mínimos, excetuando-se o resíduo, se houver;
 
@@ -1651,7 +1651,7 @@ Radiocomunicação Produtofiscalizado unidade PJ
 
 PROGRAMA:Elaboração e Execuçãode ObrasPúblicas e Urbanismo METASFÍSICAS Ações Unidade Tipo 2010 Unidade Produto Medida Executora
 
-SEINF => Reforma e Ampliação da Sede e Estacionamentoda Secretaria de Infra- estrutura
+SEINF => Reforma e Ampliação da Sede e Estacionamentoda Secretaria de Infra-estrutura
 
 Unidade Ampliada m1 PJ 500
 

@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5.815 , de 04 de novembro de 1993
 
-Reconhece de Utilidade Pública e dá ou- tras providências.
+Reconhece de Utilidade Pública e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei:
 
-Art. lQ - Fica reconhecida de utilidade pública a As- sociação São Rafael, com sede e foro na Cidade de Mogeiro, Estado da Paraíba.
+Art. lQ - Fica reconhecida de utilidade pública a Associação São Rafael, com sede e foro na Cidade de Mogeiro, Estado da Paraíba.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 04 de novembro de 1993; 105Q da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 04 de novembro de 1993; 105Q da Proclamação da República.
 
 '
 

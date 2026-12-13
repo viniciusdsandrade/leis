@@ -49,7 +49,7 @@ Art. I ° Os artigos 22, 30 e 34 da Lei Complementar Estadual nO 18, de 13 de ju
 
 **§ 9°** A intimação, observado o disposto no Regimento Interno, ocorrerá por publicação no Diário Oficial Eletrônico com comunicação ainda, em caráter informativo, mediante e-mail aos jurisdicionais, seus contadores e advogados credenciados.
 
-**§ 10.** Na hipótese de problemas técnicos na edição ou o publicação do Diário Oficial Eletrônico do Tribunal de Contas aplica- se o disposto no art. 59-C desta Lei.
+**§ 10.** Na hipótese de problemas técnicos na edição ou o publicação do Diário Oficial Eletrônico do Tribunal de Contas aplica-se o disposto no art. 59-C desta Lei.
 
 [···1
 

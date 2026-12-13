@@ -21,7 +21,7 @@ LEI N. 2.933 , de 19 de de 1962 novembro Concede aumento de venci mentos e salá
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Os vencimentos dos funcionários públicos civis do Estado, exclusive os membros da Magistratura, Ministério Público e Jus- tiça Militar, passam a ter os seguintes níveis e valores mensais: NIVEIS VALORES MENSAIS (Q$) F-1 10.000,00 F-2 10.400,00 F-3 10.800,00Ś₴ F-4 11.200,00 F-5 11.600,00
+**Art. 1º** - Os vencimentos dos funcionários públicos civis do Estado, exclusive os membros da Magistratura, Ministério Público e Justiça Militar, passam a ter os seguintes níveis e valores mensais: NIVEIS VALORES MENSAIS (Q$) F-1 10.000,00 F-2 10.400,00 F-3 10.800,00Ś₴ F-4 11.200,00 F-5 11.600,00
 
 F— 12.500,00 F-7 13.400,00 F-
 
@@ -39,7 +39,7 @@ PUBLICADO NO D. ORCIAL DESTA DATA \_ 12 / 1262 Em 211 hep. em : 29.//. 62
 
 - 3 - terá os seguintes niveis e valores diários: NÍVEIS VALORES DIARIOS (G$) D-1 • 300,0ął 305,00 310,00 D\_A 315,00ął 320,00ł 325,00ł 330,00 335,00 340,00 D-10 345,00 D-11 350,00śł D-12 355,00 D-13 360,00ł D-14 365,00 D-15 370,00 D-16 375,00 D-17 380,00 D-13 335,00
 
-**Parágrafo único** - Os atunis ocupantes das funções das referên- cias 1 a 13 passam a ser classificados, automática e respectivanente, nos ní - veis D.1 a D-18, fixados neste artigo.
+**Parágrafo único** - Os atunis ocupantes das funções das referências 1 a 13 passam a ser classificados, automática e respectivanente, nos ní - veis D.1 a D-18, fixados neste artigo.
 
 **Art. 4º** - Os extranumerarios contratados terão os seus sala - rios reajustados nas seguintes bases: SALÁRIOS (CS) SITUAÇÃO ATUAL Até C$ 5.000,00, para 9.000,00 De mais de 0$ 5.000,00 ate 6.200,00 10.000,00 De c$ 6.400,00 para 10.400,00 6.550,00 10.500,00 6.600,00 10.600,00 6.800,00 10.800,00 7.000,00 11.000,00 /.100,00 11.200,00 7.400,00 11.000,00 7.500,00 11.700,00 7.600,00 11.900,00 7.700,00 12.100,00
 
@@ -55,7 +55,7 @@ PUBLICADO NO D. ORCIAL DESTA DATA \_ 12 / 1262 Em 211 hep. em : 29.//. 62
 
 **Art. 8º** - A gratificação de representação dos Secretarios d e Estado é fixada em 0$ 25.000,00 (vinte e cinco nil cruzeiros) mensais.
 
-**Art. 9º** - Não poderá ingressar en cargo público de qualquer na tureza ou categoria, quen não apresentar certificado de conclusão de curso pri- mario.
+**Art. 9º** - Não poderá ingressar en cargo público de qualquer na tureza ou categoria, quen não apresentar certificado de conclusão de curso primario.
 
 **Art. 10** - As autarquias estaduais fican autorizadas a conceder aos seus servidores os benefícios previstos nesta Lei, no que lhes fôr aplicá - vel.
 

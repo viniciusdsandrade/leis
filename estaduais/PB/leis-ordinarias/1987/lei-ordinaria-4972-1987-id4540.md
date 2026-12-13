@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA , de 06 de
 
-LEI N.° 4.972 de 19 87 outubro Estabelece limite de retribuição na Administração Pública Estadu- al e determina outras providên - cias.
+LEI N.° 4.972 de 19 87 outubro Estabelece limite de retribuição na Administração Pública Estadual e determina outras providên - cias.
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO, no exeI cício do cargo de GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 

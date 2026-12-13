@@ -95,7 +95,7 @@ III — receber percentagens ou custas processuais em razao de suas atribuicOes,
 
 III — Ao quadro de Cargos Comissionados dos orgaos e servicos auxiliares da Defensoria Publica do Estado, conforme anexo III da Lei Complementar n° 037 de 19 de maio de 2000."
 
-GAB1NETE DO GOVERNADOR PalOcio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vis-ta Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA fhds O liuro d aste44
+GAB1NETE DO GOVERNADOR PalOcio Senador Helio Campos - Praca do Centro Civico - Centro - Boa Vista Roraima - Brasil - CEP 69.301-380 GOVERNO Tels.: (095) 623-1663/ 623-1979/ 623-1410 — Fax: (095) 623-2410 DE RORAIMA fhds O liuro d aste44
 
 "AMAZONIA: PATRIMONIO DOS BRASILEIROS"
 

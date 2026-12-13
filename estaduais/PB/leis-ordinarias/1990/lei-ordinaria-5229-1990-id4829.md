@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Fica reconhecida de Utilidade Pública, a AMORVADOIS - Associação dos Moradores do Valentina Dois, do Conjunto Re sidencial Valentina de Figueiredo Dois, neste Estado.
 
-Art. 2Q - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário.
+Art. 2Q - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janeiro de 1990; 102Q da Proclamação da República.
 

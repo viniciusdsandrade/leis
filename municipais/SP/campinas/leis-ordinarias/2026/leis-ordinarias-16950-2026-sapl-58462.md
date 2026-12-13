@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/58462"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58462/lei_no_16.950-2026.pdf"
 sha256_fonte: "e734026e83c6e4ca0030a7f4aa3dd93c6a66ea106bb5af4e107743c6cad8242b"
-sha256_texto: "7bdb82667908a112de1a11c97efc046d369e7d928beaa9cca93e464916b71a32"
+sha256_texto: "6a8c363108f89e4693b06fdb9f06387ca311256ed979dbc3d648ade790147829"
 baixado_em: "2026-10-22"
 ---
 
@@ -887,7 +887,7 @@ II - em decorrência de condenação transitada em julgado por crime doloso, con
 
 **Art. 112.** Todos os prazos previstos nesta Lei serão contabilizados em dias úteis.
 
-**Art. 113.** Os conselheiros tutelares em exercício na data da publicação desta Lei permanecerão no exercício de seus mandatos até o respectivo término, aplicando- se-lhes, a partir da vigência desta Lei, as disposições relativas a deveres, impedimentos, infrações disciplinares e processo disciplinar nela previstas.
+**Art. 113.** Os conselheiros tutelares em exercício na data da publicação desta Lei permanecerão no exercício de seus mandatos até o respectivo término, aplicando-se-lhes, a partir da vigência desta Lei, as disposições relativas a deveres, impedimentos, infrações disciplinares e processo disciplinar nela previstas.
 
 **Art. 114.** Os processos disciplinares instaurados sob a égide da Lei nº 13.510, de 22 de dezembro de 2008, que estiverem em curso na data da publicação desta Lei serão concluídos pela Comissão de Ética Permanente constituída nos termos desta Lei, com aproveitamento integral dos atos processuais já praticados, observadas as seguintes regras:
 

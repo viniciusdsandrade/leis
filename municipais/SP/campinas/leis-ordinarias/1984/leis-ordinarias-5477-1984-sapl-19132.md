@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/19132"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1984/19132/19132_texto_integral.pdf"
 sha256_fonte: "8f60f8ba7cb088fe059a8978e7f416be6e6f475c531510aafbf28cecc18417b3"
-sha256_texto: "299f1cfccb0d6feb5b3232792fbcccd78815c3a5577692c2dc89d5e0412c2fac"
+sha256_texto: "2e2257391782b6cce027cead3ad7dd63d2de9604de6995ce29bcccb407a67a83"
 baixado_em: "2026-10-30"
 ---
 
@@ -57,7 +57,7 @@ e) estágio especializado para cursos de pós-graduação, tipo Residência Méd
 
 f) colaboração com áreas de ensino básico de Medicina e Biologia que necessitem do uso das radiações nas pesquisas e trabalhos científicos.
 
-**Artigo 4º** - Os serviços de assistência médica compreendam cuidados de prevenção, tratamento e recuperação de natureza - clinica e cirúrgica, serviços complementares de diagnóstico e trata-mento, e assistência radioterápica e oncologia.
+**Artigo 4º** - Os serviços de assistência médica compreendam cuidados de prevenção, tratamento e recuperação de natureza - clinica e cirúrgica, serviços complementares de diagnóstico e tratamento, e assistência radioterápica e oncologia.
 
 **Artigo 5º** - As condutas médico-terapêutica e eventuais modificações serão normalizados por uma Comissão Mista, a ser designada pelo Hospital de Clinicas da Unicamp e o Departamento de Radioterapia do Hospital Municipal.
 

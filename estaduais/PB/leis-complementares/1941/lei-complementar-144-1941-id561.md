@@ -15,9 +15,9 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Decreto-Lei n. 144 de 11 de JANEIRO de 19 41 Dispõe sobre a exportação de sementes de oiticica, algodão e ger- gelim. O Interventor Federal: no Estado da Paraiba, na conformidade do artigo 6%, n° IV, do decreto
+Decreto-Lei n. 144 de 11 de JANEIRO de 19 41 Dispõe sobre a exportação de sementes de oiticica, algodão e gergelim. O Interventor Federal: no Estado da Paraiba, na conformidade do artigo 6%, n° IV, do decreto
 
-lei federal n° 1.202, de 8 de abril de 1939, DECRETA: Art: 1° - A exportação de sementes de oiticica, algodão e gergelim fica condicionada á licença especial do Governo, para cada emb anque. Art° 2° - Nenhum despacho de exportação das referidas semen- tes será processado sem que sêja apresentada a licença de que trata o artigo anterior, ficando sujeito as penalidades regulamentares o funcionário que agir em desacôrdo com a presente exigência. Art: 3° - Revogam-se as disposições em contrário. João Pessốa, 11 de Janeiro de 1941, 62° da Procla- mação da Republica. Muy bauwein
+lei federal n° 1.202, de 8 de abril de 1939, DECRETA: Art: 1° - A exportação de sementes de oiticica, algodão e gergelim fica condicionada á licença especial do Governo, para cada emb anque. Art° 2° - Nenhum despacho de exportação das referidas sementes será processado sem que sêja apresentada a licença de que trata o artigo anterior, ficando sujeito as penalidades regulamentares o funcionário que agir em desacôrdo com a presente exigência. Art: 3° - Revogam-se as disposições em contrário. João Pessốa, 11 de Janeiro de 1941, 62° da Proclamação da Republica. Muy bauwein
 
 ASSEMBLEIA LEGISLATIVA João Pessoa, P. B.
 

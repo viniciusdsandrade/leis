@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/47763"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2019/47763/47763_texto_integral.pdf"
 sha256_fonte: "288a29b423a9637db9474172f37a7bc95951c53f0031d36e264c375bbe3a851d"
-sha256_texto: "d5b662c268e79986b43384e6edb04c379fe29c07cafcd6d01185503c190a3553"
+sha256_texto: "f5535a0b6bef7cd3c59e4b71a54787addb598d59c9bcd820f88c5f6327dbfcf0"
 baixado_em: "2026-10-30"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-30"
 
 DECRETO LEGISLATIVO Nº 4.869, DE 5 DE NOVEMBRO DE 2019
 
-Concede Medalha Arautos da Paz à Associação de Desenvolvimento Hu- mano ABRACESOLIDÁRIO.
+Concede Medalha Arautos da Paz à Associação de Desenvolvimento Humano ABRACESOLIDÁRIO.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 

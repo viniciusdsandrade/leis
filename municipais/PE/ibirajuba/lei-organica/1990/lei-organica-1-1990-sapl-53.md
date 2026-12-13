@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.ibirajuba.pe.leg.br/norma/53"
 fonte_texto: "https://sapl.ibirajuba.pe.leg.br/media/sapl/public/normajuridica/1990/53/lei_organica_municipio_de_ibirajuba_-_pe.pdf"
 sha256_fonte: "e435e4ef28740285fc454aec79b28568351c1662d1da2635a81855e6f5a72d66"
-sha256_texto: "dd2be4a42c87cff4d7bdc98cd4d8fc78711df63536035ca9256b8b410fff6715"
+sha256_texto: "6aa58a2b516a497fb51830b5cd992b277f31385a5bc7468a50a2105939aaaaa2"
 baixado_em: "2026-10-15"
 ---
 
@@ -503,7 +503,7 @@ DO ORÇAMENTO
 
 **Art. 29º** – Os Orçamentos Anual e Plano Plurianual de investimento do Município obedecerão às disposições da Constituição da República Federativa do Brasil, bem como os ditames da Constituição do Estado de Pernambuco, e em sua legislação complementar, as normas gerais de direito e às disposições desta Lei Orgânica.
 
-**Art. 30º** - O Orçamento será uno, incorporando-se na receita obrigatoriamente todos os tributos, rendas e suprimentos de fundos incluindo- se discriminadamente nas despesas as dotações necessárias ao custeio dos serviços públicos.
+**Art. 30º** - O Orçamento será uno, incorporando-se na receita obrigatoriamente todos os tributos, rendas e suprimentos de fundos incluindo-se discriminadamente nas despesas as dotações necessárias ao custeio dos serviços públicos.
 
 **§ 1º** - A Lei do Orçamento não conterá dispositivos estranhos à previsão da receita e a fixação de despesas para os serviços anteriores criados.
 
@@ -635,7 +635,7 @@ XI – organizar, reformar ou suprimir os serviços, dentro das verbas do Orçam
 
 XII – prestar à Câmara, por ofício, dentro de 30 (trinta) dias as informações solicitadas pela mesma e referente aos negócios do Município;
 
-XIII – comparecer espontaneamente à Câmara, para expor ou solicitar- lhe providência de competência do Poder Legislativo, sobre assuntos de interesse público;
+XIII – comparecer espontaneamente à Câmara, para expor ou solicitar-lhe providência de competência do Poder Legislativo, sobre assuntos de interesse público;
 
 XIV – nomear, conceder portaria de louvor e punir funcionários aplicando penalidades, inclusive, a máxima de demissão a bem do serviço público;
 

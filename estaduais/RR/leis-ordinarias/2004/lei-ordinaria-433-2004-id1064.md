@@ -243,7 +243,7 @@ XXIV - executar outras atribuições inerentes a função.
 
 SUBSEÇÃO n Da Diretoria Técnico-Pedagógica
 
-**Art. 10.** Caberá à Diretoria Técnico-Pedagógica da Escola dirigir todas as atividades didático-pedagógicas, garantido eficiência e eficácia no processo ensino- aprendizagem.
+**Art. 10.** Caberá à Diretoria Técnico-Pedagógica da Escola dirigir todas as atividades didático-pedagógicas, garantido eficiência e eficácia no processo ensino-aprendizagem.
 
 **Art. 11.** Compete à Diretoria Pedagógica da ETSUS/RR:
 
@@ -269,7 +269,7 @@ VIII - dimensionar e oferecer vagas nos diversos cursos, de acordo com as necess
 
 IX - avaliar, por meio de instrumentos específicos, o desempenho de docentes e alunos durante o curso e a realização de estágio;
 
-X - desenvolver e viabilizar cursos de atualização para o corpo técnico- administrativo;
+X - desenvolver e viabilizar cursos de atualização para o corpo técnico-administrativo;
 
 XI - propor a instalação e extinção de cursos, em comum acordo com a Área de Integração Escola - Empresa, ouvido o Conselho Técnico-Administrativo da Escola;
 
@@ -475,7 +475,7 @@ b) cadastro de empresas e instituições vinculadas às áreas de atuação da E
 
 XV - promover eventos internos para a socialização de novas tecnologias;
 
-XVI - incentivar a participação de docentes, discentes e funcionários técnico- administrativos em eventos externos, para a socialização de conhecimentos e divulgação das atividades desenvolvidas pela Escola; e
+XVI - incentivar a participação de docentes, discentes e funcionários técnico-administrativos em eventos externos, para a socialização de conhecimentos e divulgação das atividades desenvolvidas pela Escola; e
 
 XVII - coordenar as atividades de divulgação de serviços da Escola nos vários segmentos da comunidade.
 

@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002780
 
-Altera o formulario "CREDITO IMOBILIARIO - CAPTACAO E REPAS- SES DE RECURSOS EXTERNOS ", instituido pela Carta-Circular n. 2.575, de 09.05.95.
+Altera o formulario "CREDITO IMOBILIARIO - CAPTACAO E REPASSES DE RECURSOS EXTERNOS ", instituido pela Carta-Circular n. 2.575, de 09.05.95.
 
-Tendo em vista a edicao da Resolucao n. 2.395, de 25.06.97, que facultou a aplicacao de recursos captados para os fins previstos na Resolucao n. 2.170, de 30.06.95, em Notas do Tesou- ro Nacional, Serie "D"(NTN-D) e da Resolucao n. 2.440, de 12.11.97, que permitiu a aplicacao dos recursos captados para aqueles mesmos fins em Notas do Banco Central do Brasil, Serie Especial (NBC-E) e em Notas do Tesouro Nacional, Serie "I" (NTN-I), esclarecemos que o for- mulario "CREDITO IMOBILIARIO - CAPTACAO E REPASSES DE RECURSOS EX- TERNOS", instituido pela Carta-Circular n. 2.575, de 05.09.95, passa- ra a ter a forma e as instrucoes de preenchimento estabelecidas no modelo anexo.
+Tendo em vista a edicao da Resolucao n. 2.395, de 25.06.97, que facultou a aplicacao de recursos captados para os fins previstos na Resolucao n. 2.170, de 30.06.95, em Notas do Tesouro Nacional, Serie "D"(NTN-D) e da Resolucao n. 2.440, de 12.11.97, que permitiu a aplicacao dos recursos captados para aqueles mesmos fins em Notas do Banco Central do Brasil, Serie Especial (NBC-E) e em Notas do Tesouro Nacional, Serie "I" (NTN-I), esclarecemos que o formulario "CREDITO IMOBILIARIO - CAPTACAO E REPASSES DE RECURSOS EXTERNOS", instituido pela Carta-Circular n. 2.575, de 05.09.95, passa- ra a ter a forma e as instrucoes de preenchimento estabelecidas no modelo anexo.
 
 Brasilia, 8 de janeiro de 1998.
 

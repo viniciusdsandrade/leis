@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137630
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137630/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137630"
-sha256_texto: "839b9e74cdc368ae60e45ac142381e2ce682a91634bc5aa77a5a3d92a8aa73f4"
+sha256_texto: "b1ad48b593d728ea373bb7a4a26a1f92159a2503ce548aa36fdb153a267305ac"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 106, de 24 de abril de 2024
@@ -221,7 +221,7 @@ II - administrativo comum, quando:
 
 a) o cargo de presidente do conselho de administração ou de diretor-presidente de ambas tenha por titular a mesma pessoa;
 
-b) o cargo de presidente do conselho de administração de uma e o de diretor- presidente de outra sejam exercidos pela mesma pessoa;
+b) o cargo de presidente do conselho de administração de uma e o de diretor-presidente de outra sejam exercidos pela mesma pessoa;
 
 c) uma mesma pessoa exercer cargo de direção, com poder de decisão, em ambas as pessoas jurídicas.
 

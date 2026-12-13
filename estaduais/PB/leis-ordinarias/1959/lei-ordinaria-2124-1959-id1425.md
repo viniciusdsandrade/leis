@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 1059
 
-LEI N. 2,124 da 11 de Maio Subvenciona a Guarda Notur- na da cidade de Monteiro.
+LEI N. 2,124 da 11 de Maio Subvenciona a Guarda Noturna da cidade de Monteiro.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a soguinte Lei: Art. le - Fica o Chefe do Executivo Estadual autorizado a conceder uma subvenção anual de C$ 24.000,00 (vinte e quatro m11 cruzeiros) à Guarda Noturna da cidade de Monteiro.
 

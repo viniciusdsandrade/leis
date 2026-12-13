@@ -21,13 +21,13 @@ Reajusta vencime ntos, salários , r~ presenta ções, gratific ações e proven
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 19** - Os niveis de vencime ntos e as represen tações-d os cargos e funções bem como as gratific ações dos servido res das Secreta rias do Tribuna l de Justiça e da Correge doria da Justiça do Estado são reajus- tados de acordo com os Anexos I a XII, da presente Lei.
+**Art. 19** - Os niveis de vencime ntos e as represen tações-d os cargos e funções bem como as gratific ações dos servido res das Secreta rias do Tribuna l de Justiça e da Correge doria da Justiça do Estado são reajustados de acordo com os Anexos I a XII, da presente Lei.
 
 **Art. 29** - Respeita dos os critério s de identida de de cate - gerias e de equivalê ncia de funções , definido s no art. 73, em seu § 19, da Constitu ição do Estado, e bem assim o disposto nos artigos 39, § 49, e 37, XV, da Constitu ição Federal em vigor, os provento s dos funcion ários a posentad os são reajusta dos nos mesmos percent uais concedid os aos servido - res em atividad e.
 
 **Art. 39** - Fica reajusta do 900% lnovecen tos por cento) o va lor de cada cota do Auxilio -Familia .
 
-**Art. 49** - Passam a integra r o Grupo Direção e Assessorame~ to Especia l, Código TJ-SPJ e CJ-SPJ no nivel 2, os atuais cargos de Dire- tor da Secreta ria da OAB, Diretor do Conselho Peniten ciário e Diretor da Secreta ria da Correge doria da Justiça , com a denomin ação de Secretá rio Adminis trativo da OAB, Secretá rio Adminis trativo do Conselho Peniten ciá - rio e Secretá rio Adminis trativo da Correge doria da Justiça , respectivame~ te.
+**Art. 49** - Passam a integra r o Grupo Direção e Assessorame~ to Especia l, Código TJ-SPJ e CJ-SPJ no nivel 2, os atuais cargos de Diretor da Secreta ria da OAB, Diretor do Conselho Peniten ciário e Diretor da Secreta ria da Correge doria da Justiça , com a denomin ação de Secretá rio Adminis trativo da OAB, Secretá rio Adminis trativo do Conselho Peniten ciá - rio e Secretá rio Adminis trativo da Correge doria da Justiça , respectivame~ te.
 
 PCJHLIC/\UO NO D. OFICIAL DE~TA DATA
 

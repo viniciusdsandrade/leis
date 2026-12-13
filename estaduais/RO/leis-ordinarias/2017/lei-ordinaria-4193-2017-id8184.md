@@ -18,7 +18,7 @@ Auto,,-I~~~~~~p...::...'1 D. O. nO ~-4
 
 LEI N° 4.193, DE 29 DE NOVEMBRO DE 2017.
 
-Dispõe sobre a reserva de vagas para o primeiro emprego nas empresas prestado- ras de serviços ao Estado de Rondônia, as- sim como nas concessionárias e permissio- nárias de serviços públicos estaduais e dá outras providências.
+Dispõe sobre a reserva de vagas para o primeiro emprego nas empresas prestadoras de serviços ao Estado de Rondônia, assim como nas concessionárias e permissionárias de serviços públicos estaduais e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO,
 
@@ -28,7 +28,7 @@ Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, 
 
 **Parágrafo único.** Considera-se como primeiro emprego a atividade laboral destinada a pessoas que não tenham experiência profissional comprovada em carteira de trabalho ou por contrato de prestação de serviços, independentemente da idade.
 
-**Art. 2°.** A observância do percentual de vagas reservadas por esta Lei dar-se-á du- rante todo o período de duração do contrato.
+**Art. 2°.** A observância do percentual de vagas reservadas por esta Lei dar-se-á durante todo o período de duração do contrato.
 
 **Art. 3°.** Na hipótese de não preenchimento da cota prevista no caput do art. 1° as vagas remanescentes deverão ser preenchidas por jovens com idade entre 18 e 24 anos.
 

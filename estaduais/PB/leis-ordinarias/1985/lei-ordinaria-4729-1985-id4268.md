@@ -119,7 +119,7 @@ II - aprovar o orçamento anual da entidade e a correspondente programação fin
 
 III - submeter à apreciação do Governador do Es tado as propostas sobre admissão de pes soal, de iniciativa do Diretor Executivo, na forma do que dispõe o inciso III do ar tigo 24;
 
-IV - ajustar os salários dos servidores, toda vez que ocorram os reajustes do funciona- lismo, em geral, do Estado;
+IV - ajustar os salários dos servidores, toda vez que ocorram os reajustes do funcionalismo, em geral, do Estado;
 
 V - apreciar quaisquer acordos, convênios ou contratos a serem celebrados com o Insti tuto;
 

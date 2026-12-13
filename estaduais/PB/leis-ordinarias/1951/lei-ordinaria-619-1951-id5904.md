@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA de 19 5.1
 
 LEI N. 619 de 24. de novembro espo 017 11500,00, in a (128 que pepecifica. O VICEGovernador do Estado da Paraiba, Paço sabor o o Poder Legislativo decreta e eu sanciono a reprinte Lei :
 
-**Art. 18** - Fica o Govêrno do Estaño autoriza- do a abrir o crósito especial de C 115.000,00 (conto e quinze mil cruzciros) destinado a completar o pararento das proctações de empristino de uo trata o art. 18 da Tel 537, de 5 de setem- bro de 1 951.
+**Art. 18** - Fica o Govêrno do Estaño autorizado a abrir o crósito especial de C 115.000,00 (conto e quinze mil cruzciros) destinado a completar o pararento das proctações de empristino de uo trata o art. 18 da Tel 537, de 5 de setembro de 1 951.
 
 **Art. 28** - Ravoram-se ne disposições em con - trario. Palácio do Govârno do Estudo da Parafha, om João Poeros, P de novenhro do 1 951; 638 na Proclamação da Me- mibrien.
 

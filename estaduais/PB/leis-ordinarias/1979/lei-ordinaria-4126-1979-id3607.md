@@ -21,17 +21,17 @@ LEI N.° 4.126 Cria a Escola Estadual Agro técnica de Catolé do Rocha e outras
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art.18** - Fica criada a Escola Estadual Agro- técnica de Catolé do Rocha, destinada à formaçao integral do adolescente a nível de 2ª Grau, do setor primário con habili dade de Técnico em Agropecuária, objetivendo:
+**Art.18** - Fica criada a Escola Estadual Agro-técnica de Catolé do Rocha, destinada à formaçao integral do adolescente a nível de 2ª Grau, do setor primário con habili dade de Técnico em Agropecuária, objetivendo:
 
-a) - proporcionar formação profissional atra- vés da vivência dos problemas resis de Agropecuária;
+a) - proporcionar formação profissional através da vivência dos problemas resis de Agropecuária;
 
 b) - despertar interesse pelo setor primário da economia;
 
-c) - ampliar a área de ação do estabelecimen- to,proporcionando à comunidade rural a adoção de práticas agropecuárias eficientes;
+c) - ampliar a área de ação do estabelecimento,proporcionando à comunidade rural a adoção de práticas agropecuárias eficientes;
 
 d) - desenvolver o espirito de colaboração e auxílio mutuos;
 
-e) - integrar o técnico no processo de desen- volvimento da região, levando-o a perceber a importância do seu trabalho.
+e) - integrar o técnico no processo de desenvolvimento da região, levando-o a perceber a importância do seu trabalho.
 
 **Art.20** - Alén do curso regular, a Escola Esta dual Agrotécnica de Catolé do Rocha poderá desenvolver pro gramas de Educação Agrícola, que atendam às necessidades da região, podendo, inclusive, fazer funcionar o ensino de 1ª Grau, mediante aprovação do Conselho Estadual de Educação.
 
@@ -49,9 +49,9 @@ IV - Conselho Técnico-Administrativo
 
 V - Conselho de Classe
 
-VI - Conselho Comunitário Parágrafo Unico - A organização e competência dos órgãos que estruturam a Escola serão definidos no seu Re- gimento Interno, aprovado pelo Conselho Estadual de Educação.
+VI - Conselho Comunitário Parágrafo Unico - A organização e competência dos órgãos que estruturam a Escola serão definidos no seu Regimento Interno, aprovado pelo Conselho Estadual de Educação.
 
-**Art.5º** - Para efeito da implantação da Escola, ficam criados os cargos constantes do Anexo I,da presente Lei. Paragrafo Único - Os demais cargos e funções - necessários ao funcionamento da Escola serão providos com ser- vidores pertencentes ao Grupo Ocupacional do Magistério, ou do Quadro Permanente do Estado, postos à disposição da Escola. Art, 69 - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palacio do Governo do Estado da Paraíba, em J. Pessoa, em 27 de dezembro de 1979,91° da Proclamaçao da Repú-- blica.
+**Art.5º** - Para efeito da implantação da Escola, ficam criados os cargos constantes do Anexo I,da presente Lei. Paragrafo Único - Os demais cargos e funções - necessários ao funcionamento da Escola serão providos com servidores pertencentes ao Grupo Ocupacional do Magistério, ou do Quadro Permanente do Estado, postos à disposição da Escola. Art, 69 - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palacio do Governo do Estado da Paraíba, em J. Pessoa, em 27 de dezembro de 1979,91° da Proclamaçao da Repú-- blica.
 
 DIVISÃO DE ATIVIDADE ADXI LANS DIRETORIA DE ATIVIDATA TEXA PEDACÖGICA. SETOR DIRETORIA Estatutário-DAS-5 DAI-1 DAI-1 de 27 de dezembro de 1979 FORMA DE VINCULO INSTRUÇÃO GRAU DE QUADRO DE PESSOAL Superior QUANT'ILADE -A QUE SE REFERE O ART. 59 DA LEI n° 1.120
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.brasileira.pi.leg.br/norma/78"
 fonte_texto: "https://sapl.brasileira.pi.leg.br/media/sapl/public/normajuridica/1993/78/lei_organica_brasileira.pdf"
 sha256_fonte: "cc99f5c3bd742d7e9e3139e670dfd66e2b77ef950961438ff9c2db0e7042381c"
-sha256_texto: "fcf1b4f1b95d0d56dbc66c97cfca4c963a88e71a175ff6062c14e4f4af3bfc0b"
+sha256_texto: "ea742d61c882d35311921465cfb1b8d8bae8232466c21e7027627556c8d3f74b"
 baixado_em: "2026-10-16"
 ---
 
@@ -809,7 +809,7 @@ Parágrafo Único – Nos casos de projeto de resolução e de projetos de decre
 
 **§ 1º** - O controle externo da Câmara será exercido com o auxílio do Tribunal de Contas do Estado ou órgão estadual a que for atribuído essa incumbência, e compreenderá a apreciação das contas do Prefeito e da Mesa da Câmara, o acompanhamento das atividades financeiras e orçamentárias do Município, o desempenho de funções de auditoria financeira e orçamentária, bem como o julgamento das contas dos administradores e demais responsáveis por valores públicos.
 
-**§ 2º** - As contas do Prefeito e da Câmara Municipal, prestadas anualmente, serão julgadas pela Câmara dentro de 60(sessenta) dias, após o recebimento do parecer prévio do Tribunal de Contas ou órgão estadual a que for atribuída essa incumbência, considerando- se julgadas nos termos das conclusões do parecer, se não houver deliberação dentro do prazo.
+**§ 2º** - As contas do Prefeito e da Câmara Municipal, prestadas anualmente, serão julgadas pela Câmara dentro de 60(sessenta) dias, após o recebimento do parecer prévio do Tribunal de Contas ou órgão estadual a que for atribuída essa incumbência, considerando-se julgadas nos termos das conclusões do parecer, se não houver deliberação dentro do prazo.
 
 **§ 3º** - Somente por decisão de dois terços dos membros da Câmara Municipal deixará de prevalecer o parecer emitido pelo Tribunal de Contas do Estado ou órgão estadual incumbido dessa missão.
 
@@ -981,7 +981,7 @@ Parágrafo Único – O Prefeito será julgado, pela prática de crime de respon
 
 **Art. 69** – São infrações político-administrativas do Prefeito Municipal as previstas em Lei Federal.
 
-Parágrafo Único – O Prefeito será julgado, pela prática de infrações político- administrativas, perante a Câmara.
+Parágrafo Único – O Prefeito será julgado, pela prática de infrações político-administrativas, perante a Câmara.
 
 **Art. 70** – Será declarado vago, pela Câmara Municipal, o cargo de Prefeito quando;
 

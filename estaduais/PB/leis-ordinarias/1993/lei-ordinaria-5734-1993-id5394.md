@@ -17,11 +17,11 @@ GOVERNO DA PARAÍBA
 
 LEI N. 0 5.734 , de 12 de maio de 1993
 
-Reconhece de Utilidade Pública a As- sociação Comunitária de Caldas Bran- dão, com sede e foro na cidade de Cal das Brandão, Estado da Paraíba, e dá outras providências .
+Reconhece de Utilidade Pública a Associação Comunitária de Caldas Brandão, com sede e foro na cidade de Cal das Brandão, Estado da Paraíba, e dá outras providências .
 
 O GOVERNADO R DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a Associação Comunitária de Caldas Brandão - ACOCAB, com sede e fo- ro no município de Caldas Brandão, neste Estado.
+**Art. 10** - Fica reconhecida de Utilidade Pública a Associação Comunitária de Caldas Brandão - ACOCAB, com sede e foro no município de Caldas Brandão, neste Estado.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua publicação.
 

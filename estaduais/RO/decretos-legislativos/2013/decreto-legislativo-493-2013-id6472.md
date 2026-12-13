@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 
 Autor Wep. Cidelino Follador D. Of 151 de 1= 110 12013 Assembleia Legislativa do Estado de Rondônia.
 
-DECRETO LEGISLATIVO N° 493, DE 25 DE SETEMBRO DE 2013. Concede Título Honorífico de Cidadão do Estado de Rondônia a Senhora Guilher- mina Moreira Farina.
+DECRETO LEGISLATIVO N° 493, DE 25 DE SETEMBRO DE 2013. Concede Título Honorífico de Cidadão do Estado de Rondônia a Senhora Guilhermina Moreira Farina.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14, combinado com os artigos 166 e167 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 

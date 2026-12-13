@@ -175,7 +175,7 @@ REDAÇÃO ORIGINAL: “Art. 6º A Secretaria de Estado da Cultura – SECULT ser
 
 ###### Subseção III Da Coordenadoria de Preservação da Memória - Pró-Memória
 
-**Art. 19.** À Coordenadoria de Preservação da Memória - Pró-Memória compete executar as ações culturais atinentes à preservação do patrimônio cultural do Estado, desenvolvendo e executando os projetos que objetivem o fomento, a promoção, a divulgação, a preservação, a democratização do acesso e a publicização dos acervos de natureza histórico- culturais, priorizando os originários do Estado de Alagoas.
+**Art. 19.** À Coordenadoria de Preservação da Memória - Pró-Memória compete executar as ações culturais atinentes à preservação do patrimônio cultural do Estado, desenvolvendo e executando os projetos que objetivem o fomento, a promoção, a divulgação, a preservação, a democratização do acesso e a publicização dos acervos de natureza histórico-culturais, priorizando os originários do Estado de Alagoas.
 
 ###### Subseção IV Da Superintendência de Equipamentos Culturais (Subseção IV acrescentada pela Lei Delegada n° 29, de 15.04.2003).
 

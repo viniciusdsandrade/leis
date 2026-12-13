@@ -21,9 +21,9 @@ LEI N.° 3.353 julho , de 30 de de 19 65 Disciplina o ropine de renune recão do
 
 O GOVERNADOR DO ESTADO DA PARAIBA Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Além dos professores licenciados en Filosofia , Ciências e letras, serão encundrados no § 1º do crt. 68, de Lei n° 3.347, de 21 de junho de 1965, os titulares de cargos isolados de provinento ofetivo de professor que sejan possuidores de diploma ou título equivalente, ou de regis tro de Professor fornecido pelo órgão competente do livistério de Educação e Culturo, ficando, deste forma, revogado o § 28, do art. 68, de referida lei estadual n° 3.347. Parágrefo único - Dentro de trinte (30) dias contados da vi gência da presente lei, os professores beneficiados por éste ertigo serão re- lacionados pela Diretoria dos respectivos estabelecinentos de ensino onde fo rem lotados, para o nocescário encucůrarento adunistrativo.
+**Art. 1º** - Além dos professores licenciados en Filosofia , Ciências e letras, serão encundrados no § 1º do crt. 68, de Lei n° 3.347, de 21 de junho de 1965, os titulares de cargos isolados de provinento ofetivo de professor que sejan possuidores de diploma ou título equivalente, ou de regis tro de Professor fornecido pelo órgão competente do livistério de Educação e Culturo, ficando, deste forma, revogado o § 28, do art. 68, de referida lei estadual n° 3.347. Parágrefo único - Dentro de trinte (30) dias contados da vi gência da presente lei, os professores beneficiados por éste ertigo serão relacionados pela Diretoria dos respectivos estabelecinentos de ensino onde fo rem lotados, para o nocescário encucůrarento adunistrativo.
 
-**Art. 28** - Para cfeito de enquedrosento na escola especial de símbolos e voncinentos de corgos de nível universitário, o de professor fica- rá clascificado na letre b, do art. 4º, da Lei nº 3.347, já citada, correspon dente ao símbolo UI-}.
+**Art. 28** - Para cfeito de enquedrosento na escola especial de símbolos e voncinentos de corgos de nível universitário, o de professor ficará clascificado na letre b, do art. 4º, da Lei nº 3.347, já citada, correspon dente ao símbolo UI-}.
 
 **§ 18** - Os salários dos professores contretados licenciados
 
@@ -35,11 +35,11 @@ PUBLICADO NO D. OFICIAL DESTA DAJA Em. 3112-8-6511765 Em 3112-8-681 17605 Ry. u:
 
 **§ 38** - Os professores que não possuan nenhum dos títulos mencionados nos 9§ 18 e 2º dêste artigo, noneados ou contratados, mas que es tejam autorizados a lecionar, pelo órgão conetente do finistório de Educa- ceo e Cultura perceberão remuneranão correspondento a dois tôrgo (2/3) dos vencinentos do símbolo UI-1.
 
-**§ 4º** - Os Orientadores Educacionnis, equivarados por lei aos professores catedráticos, para efeito de enquedrarento no escala espe- cial de sínbolos e vencimentos, ficarão classificados no forno déste ertico o seus perégrafos.
+**§ 4º** - Os Orientadores Educacionnis, equivarados por lei aos professores catedráticos, para efeito de enquedrarento no escala especial de sínbolos e vencimentos, ficarão classificados no forno déste ertico o seus perégrafos.
 
-**§ 58** - As Assistentes Sociais, que atualrente prestem ser- viços profissionais, sob contrato, terão seus salários equiparados aos vencj mentos dos cercos isolados, de provinento efetivo, e de nível universitário, de que tratei es erts. 48, letre "b" e 62 da Lei nº 3.347, de 21 de junho de 1965.
+**§ 58** - As Assistentes Sociais, que atualrente prestem serviços profissionais, sob contrato, terão seus salários equiparados aos vencj mentos dos cercos isolados, de provinento efetivo, e de nível universitário, de que tratei es erts. 48, letre "b" e 62 da Lei nº 3.347, de 21 de junho de 1965.
 
-**§ 68** - Os professores de Arte Drematica, contretados pela Secretaria de Aducação, terño seus salários equiperados aos vencinentos dos carços isolados, de provinento efetivo e de nível uiversitério, de oue tre- ta os ente. 49, letra "b" o 6ª da lei nº 3.347, de 21 de junho de 1965.
+**§ 68** - Os professores de Arte Drematica, contretados pela Secretaria de Aducação, terño seus salários equiperados aos vencinentos dos carços isolados, de provinento efetivo e de nível uiversitério, de oue treta os ente. 49, letra "b" o 6ª da lei nº 3.347, de 21 de junho de 1965.
 
 **Art. 3º** - Atendendo è natureza estecial da atividade do ma fistério, a exigencia expressa no art. 9º da lei n° 3.347, de 21 de junho de 1965, adantar-se-é ens divorcos proectos en que se desdolro e responcabilida de do lestre, ficando estabelecido porén que será cricido do professor, pelo nenos, o dôbro de sue obrigação atual.
 
@@ -53,6 +53,6 @@ PUBLICADO NO D. OFICIAL DESTA DAJA Em. 3112-8-6511765 Em 3112-8-681 17605 Ry. u:
 
 **Art. 68** - Será chessificado no nívo]. F-26 o cervo de Socroté- rio dos Coléctos Estadunto e Institutos de Aducação e no níval F-17, o de Biblio tecério tequivisto dos nestes estabelechientos.
 
-**Art. 78** - Para fezer fece es despesas decorrentes do curri - monto deste lei, fies o Covôrno do listado entoriando e chrir o crédito especial. necespério. Art. Ce - eta Lei entrerá en vicor, en relação cos princí- pios e nornas que adota, ne dete de me ublicecão, selvo cuento co câno efetivo don ser benefícios, mue serão devidos e pertir de 10 de jeneiro de 1066.
+**Art. 78** - Para fezer fece es despesas decorrentes do curri - monto deste lei, fies o Covôrno do listado entoriando e chrir o crédito especial. necespério. Art. Ce - eta Lei entrerá en vicor, en relação cos princípios e nornas que adota, ne dete de me ublicecão, selvo cuento co câno efetivo don ser benefícios, mue serão devidos e pertir de 10 de jeneiro de 1066.
 
 **Art. 98** - Movoren-se es dis osi-ões en contrício. Palácio do Governo do Estado de Pereiba, en Joño Pesson, cn 30 de julho de 1965; ano 7/8 de Proclenação da Re ih?:

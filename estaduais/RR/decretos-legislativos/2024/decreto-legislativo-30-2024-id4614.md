@@ -20,7 +20,7 @@ l$il?Pi!$K @ ASSEMBLEIA l,EGISI.ALVA no ESTADO DE RORAiaaA l$:$1 !:!1lü
 
 DECRETOLEGISLATIVON.030/2024
 
-Declara de utilidade públi-ca o Instituto Inova Roraima.
+Declara de utilidade pública o Instituto Inova Roraima.
 
 A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RORAIA/[A faz saber que o Plenário aprovou e eu, Presidente da Assembleia Legislativa, promulgo o seguinte Decreto Legislativo :
 

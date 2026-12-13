@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 2.257 de 27 de Maio de 1950 Autoriza o Poder Executivo a conce- der auxílio à Faculdade de Serviço Social da cidade de Campina Grande e da outras providências.
+LEI N. 2.257 de 27 de Maio de 1950 Autoriza o Poder Executivo a conceder auxílio à Faculdade de Serviço Social da cidade de Campina Grande e da outras providências.
 
 O Governador do Estado da Paraíba : Faço suber que o Poder Legislativo decreta e cu sanciono a seguin te Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a conceder um auxi- lio da importância de 0$300.000,00 (trezentos mil cruzeiros) à Faculdade de Ser- viço Social, da Ordem de São Vicente de Paula, da cidode de Campina Grande, des tinado à construção de sua sede.
+**Art. 1º** - Fica o Poder Executivo autorizado a conceder um auxilio da importância de 0$300.000,00 (trezentos mil cruzeiros) à Faculdade de Serviço Social, da Ordem de São Vicente de Paula, da cidode de Campina Grande, des tinado à construção de sua sede.
 
 **Art. 2º** - Para ocorrer as despesas con a execução da presente Lei, é o Poder Executivo igualmente autorizado a abrir o crédito especial da quantia de 0$300.000,00 (trezentos mil cruzeiros), revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paruíba, em João Pessoa,
 

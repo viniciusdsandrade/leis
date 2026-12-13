@@ -169,7 +169,7 @@ c) dezoito (18) anos para Vereador.
 
 **Art. 13.** A organização político-administrativa do Estado do Rio Grande do Norte compreende o Estado e seus Municípios, todos autônomos, nos termos da Constituição Federal, desta Constituição e de suas leis orgânicas.
 
-**Art. 14.** A criação, a incorporação, a fusão e o desmembramento de Municípios, devem preservar a continuidade e a unidade histórico-cultural do ambiente urbano, e far- se-ão por lei estadual, dentro do período determinado por Lei Complementar Federal, e dependerão de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos, após divulgação dos Estudos de Viabilidade Municipal, apresentados e publicados na forma da lei. (Redação dada pela Emenda Constitucional nº 13, de 2014)
+**Art. 14.** A criação, a incorporação, a fusão e o desmembramento de Municípios, devem preservar a continuidade e a unidade histórico-cultural do ambiente urbano, e far-se-ão por lei estadual, dentro do período determinado por Lei Complementar Federal, e dependerão de consulta prévia, mediante plebiscito, às populações dos Municípios envolvidos, após divulgação dos Estudos de Viabilidade Municipal, apresentados e publicados na forma da lei. (Redação dada pela Emenda Constitucional nº 13, de 2014)
 
 **Art. 15.** É vedado ao Estado e aos Municípios:
 
@@ -329,7 +329,7 @@ XIV – perda do mandato do Prefeito, nos termos do art. 28, parágrafo único, 
 
 **§ 2º** O parecer prévio, emitido pelo Tribunal de Contas do Estado sobre as contas que o Prefeito deve, anualmente, prestar, só deixa de prevalecer por decisão de dois terços (2/3) dos membros da Câmara Municipal.
 
-**§ 3º** As contas dos Municípios ficam, durante sessenta (60) dias, anualmente, à disposição de qualquer contribuinte, para exame e apreciação, o qual pode questionar- lhes a legitimidade, nos termos da lei.
+**§ 3º** As contas dos Municípios ficam, durante sessenta (60) dias, anualmente, à disposição de qualquer contribuinte, para exame e apreciação, o qual pode questionar-lhes a legitimidade, nos termos da lei.
 
 **Art. 23.** A alienação, a qualquer título, de quaisquer espécies de bens dos Municípios, depende de prévia autorização legislativa e licitação.
 
@@ -719,7 +719,7 @@ lei quando editada no âmbito de sua competência interna. (Incluído pela Emend
 
 **§ 3º** Os Gabinetes Parlamentares são unidades autônomas em relação à estrutura administrativa da Assembleia Legislativa, constituindo-se como a extensão do mandato, dotados de servidores ocupantes de cargos de provimento em comissão, de livre nomeação e exoneração, observadas as regras dispostas na Constituição Federal e nesta Constituição, a fim de viabilizar o exercício da atividade político-parlamentar. (Incluído pela Emenda Constitucional nº 18, de 2019)
 
-**§ 4º** Poderão os Gabinetes Parlamentares funcionar de forma descentralizada, com dotação orçamentária própria, através de Unidades de Representação Parlamentar, regulamentadas por Resolução, a fim de assegurar o exercício da atividade político- parlamentar do Deputado Estadual. (Incluído pela Emenda Constitucional nº 18, de 2019)
+**§ 4º** Poderão os Gabinetes Parlamentares funcionar de forma descentralizada, com dotação orçamentária própria, através de Unidades de Representação Parlamentar, regulamentadas por Resolução, a fim de assegurar o exercício da atividade político-parlamentar do Deputado Estadual. (Incluído pela Emenda Constitucional nº 18, de 2019)
 
 **Art. 34.** Salvo disposição constitucional em contrário, as deliberações da Assembleia Legislativa e de suas Comissões são tomadas por maioria dos votos, presente a maioria absoluta de seus membros.
 
@@ -1005,7 +1005,7 @@ III – de iniciativa popular, subscrita por, no mínimo, três por cento do ele
 
 **§ 1º** A Constituição não pode ser emendada na vigência de intervenção federal, de estado de defesa ou de estado de sítio.
 
-**§ 2º** A proposta de emenda é discutida e votada em dois (2) turnos, considerando- se aprovada se obtiver, em ambos, três quintos (3/5) dos votos dos membros da Assembleia.
+**§ 2º** A proposta de emenda é discutida e votada em dois (2) turnos, considerando-se aprovada se obtiver, em ambos, três quintos (3/5) dos votos dos membros da Assembleia.
 
 **§ 3º** A emenda à Constituição é promulgada pela Mesa da Assembleia Legislativa, com o respectivo número de ordem.
 
@@ -1143,7 +1143,7 @@ X – representar ao Poder competente sobre irregularidades ou abusos apurados, 
 
 **§ 4º** O Tribunal de Contas encaminha à Assembleia Legislativa, relativamente às suas atividades, trimestral e anualmente, relatório operacional.
 
-**§ 5º** O julgamento da regularidade das contas, pelo Tribunal de Contas, baseia- se em levantamentos realizados através de inspeções e auditorias, e em pronunciamentos dos administradores, emitindo os respectivos certificados.
+**§ 5º** O julgamento da regularidade das contas, pelo Tribunal de Contas, baseia-se em levantamentos realizados através de inspeções e auditorias, e em pronunciamentos dos administradores, emitindo os respectivos certificados.
 
 **§ 6º** (Revogado pela Emenda Constitucional nº 18, de 2019)
 
@@ -1259,7 +1259,7 @@ V – (Reposicionado pela Emenda Constitucional nº 13, de 2014)
 
 **§ 3º** É considerado eleito Governador o candidato que, registrado por partido político, obtenha a maioria absoluta de votos, não computados os em branco e os nulos. (Incluído por reposicionamento pela Emenda Constitucional nº 13, de 2014)
 
-**§ 4º** Se nenhum candidato alcançar a maioria absoluta na primeira votação, faz- se nova eleição em até vinte (20) dias após a proclamação do resultado, concorrendo os dois (2) candidatos mais votados e considerando-se eleito aquele que obtenha a maioria dos votos válidos. (Incluído por reposicionamento pela Emenda Constitucional nº 13, de 2014)
+**§ 4º** Se nenhum candidato alcançar a maioria absoluta na primeira votação, faz-se nova eleição em até vinte (20) dias após a proclamação do resultado, concorrendo os dois (2) candidatos mais votados e considerando-se eleito aquele que obtenha a maioria dos votos válidos. (Incluído por reposicionamento pela Emenda Constitucional nº 13, de 2014)
 
 **§ 5º** Se, antes de realizado o segundo turno, ocorrer morte, desistência ou impedimento legal de candidato, convoca-se, dentre os remanescentes, o de maior votação. (Incluído por reposicionamento pela Emenda Constitucional nº 13, de 2014)
 
@@ -2743,7 +2743,7 @@ VI – profissionalização educacional em todos os níveis, pelo ensino de um o
 
 **Art. 143.** O Estado garante a todos o pleno exercício dos direitos culturais e o acesso às fontes da cultura nacional, apoia e incentiva a valorização e a difusão das manifestações culturais.
 
-**§ 1º** O Estado protege as manifestações das culturas populares, indígenas e afro- brasileiras, e das de outros participantes do processo civilizatório nacional.
+**§ 1º** O Estado protege as manifestações das culturas populares, indígenas e afro-brasileiras, e das de outros participantes do processo civilizatório nacional.
 
 **§ 2º** A lei dispõe sobre a fixação de datas comemorativas de alta significação para os diferentes segmentos étnicos nacionais.
 
@@ -3037,7 +3037,7 @@ XVI – quando institucionalizado, observada completa separação de adultos con
 
 **Art. 158.** (Revogado pela Emenda Constitucional nº 13, de 2014)
 
-**Art. 159.** A família, a sociedade e o Estado têm o dever de amparar as pessoas idosas, assegurando sua participação na comunidade, defendendo sua dignidade e bem- estar e garantindo-lhes o direito à vida.
+**Art. 159.** A família, a sociedade e o Estado têm o dever de amparar as pessoas idosas, assegurando sua participação na comunidade, defendendo sua dignidade e bem-estar e garantindo-lhes o direito à vida.
 
 **§ 1º** Os programas de amparo aos idosos são executados, preferencialmente, em seus lares.
 

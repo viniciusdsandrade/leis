@@ -184,7 +184,7 @@ Os dados pessoais e funcionais são coletados através de formulários quando do
 
 Formulação dos Assentamento Funcionais dos servidores ativos, aposentados e pensionistas do órgão.
 
-Nome, CPF, RG, formação acadê- mica, estado civil, raça, endereço residencial, número de telefone fixo residencial, número celular pessoal, e-mail pessoal, etc
+Nome, CPF, RG, formação acadêmica, estado civil, raça, endereço residencial, número de telefone fixo residencial, número celular pessoal, e-mail pessoal, etc
 
 Data de Nascimento, sexo, nacionalidade, naturalidade, tipo sanguíneo etc. Autorização de acesso à Declaração do Imposto de Renda,
 
@@ -206,7 +206,7 @@ Nome, data de nascimento, naturalidade, filiação, e-mail, celular, título de 
 
 local de nascimento, nacionalidade.
 
-Declaração sobre vínculo familiar para fins de apuração de situação de nepotismo Diplomas e certifi-cados de cursos. Diplomas, certificados de cursos,
+Declaração sobre vínculo familiar para fins de apuração de situação de nepotismo Diplomas e certificados de cursos. Diplomas, certificados de cursos,
 
 experiências profissionais.
 
@@ -422,7 +422,7 @@ Histórico de estadias em meios de
 
 1\. O hóspede fornece seus dados pessoais ao meio de hospedagem no momento da reserva ou check-in, podendo fazê-lo por login no GOV.BR (preferencial), por formulário eletrônico disponibilizado pelo meio de hospedagem ou presencialmente, mediante informação verbal ou preenchimento físico da ficha. O meio de hospedagem deve apresentar o aviso de privacidade informando as finalidades e o tratamento dos dados.
 
-hospedagens, motivo das viagens (lazer, negócios), meio de trans-porte. Dados de acompanhantes: Nome completo, data de nascimento, CPF, sexo.
+hospedagens, motivo das viagens (lazer, negócios), meio de transporte. Dados de acompanhantes: Nome completo, data de nascimento, CPF, sexo.
 
 O dado pode ser preenchido pelo recepcionista por meio da verificação de documento e de forma verbal na recepção.
 

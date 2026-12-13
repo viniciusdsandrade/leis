@@ -723,7 +723,7 @@ Art. 1Wi. O pagamento da remuneração feries efetuado até 2 (dois) dias antes 
 
 **§ 34** - O servidor exonerado do cargo efetivo, ou em crmissá o, perceberá lndeniãação relativa ao período das férias a que tiver direito e ao incewipleto na proporção de 1/12 (ui( doze avos) por más de efetivo exercício função super.or a 14 (quatorze) dias,.
 
-**§ 49** - A Inderdzaçáo se na remunera- do em que for publicado o O
+**§ 49** - A Inderdzaçáo se na remunerado em que for publicado o O
 
 **Art. 107** - rl servidor que ra direta e pe rm rn =ntem.entecom X ou sub,Lancias +adioativ (vinte) dias consecutivos de It rias, tre de at ivi dad< profissional, ta la em qual quer hipóte.5E a ar pnulay
 
@@ -899,7 +899,7 @@ Art. 12B - Ao servid entor de cargo de provimento efetivo, estável poderá dida
 
 **§ 49** - Nâo se concederá nova licença antes de decá„ (dois) anos do término da anterior, contados desde a data tenha reassumido o exercício do cargo.
 
-**§ 59** - Não se concederá a licença a servidores non ad removidos ou transfer-idos antes de completar 2 (dais') anos de exercício.
+**§ 59** - Não se concederá a licença a servidores non ad removidos ou transferidos antes de completar 2 (dais') anos de exercício.
 
 SEÇAO VIII
 
@@ -1247,7 +1247,7 @@ XIII - manter espírito de coopera4au com os coiegas der trabalho; e
 
 XIV - representar contra ledalidadc, 0111155-ao ou abuso de poder. § IQ A r e pr e n t.,ação de que trata o inciso XIV será encaminhada pela via hierárquica e apreciada pela autoridade superior àquela contra a qual é formulada, assegurando-se ao representando ampla defesa.
 
-§ 2Q - Será considerado como co- autor o siperior hierárqu iço que, recebendo denúncia ou representação a respeito de ibxegularidade no serviço ou de falta cometida, Por servidor seu subordinado, deixar de tomar às pi ovidèncias necessárias a 5116 apuração.
+§ 2Q - Será considerado como co-autor o siperior hierárqu iço que, recebendo denúncia ou representação a respeito de ibxegularidade no serviço ou de falta cometida, Por servidor seu subordinado, deixar de tomar às pi ovidèncias necessárias a 5116 apuração.
 
 #### CAPÍTULO II
 

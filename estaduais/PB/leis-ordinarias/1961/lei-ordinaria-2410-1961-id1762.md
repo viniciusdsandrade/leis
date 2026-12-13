@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI N.2.110, de 12 de de 19 61 Cutubro Autoriza o Govêrno do Ba tado a conceder pensao.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a conce der pensão mensal de 0$ 2.000,00 (dois mil cruzeiros) a Dª Maria de Lourdes Serrano, filha do funcionário estadual, Já falecido, Io maz Serrano de Carvalho.
 

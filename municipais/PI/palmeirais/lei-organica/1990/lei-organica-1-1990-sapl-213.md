@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.palmeirais.pi.leg.br/norma/213"
 fonte_texto: "https://sapl.palmeirais.pi.leg.br/media/sapl/public/normajuridica/1990/213/213_texto_integral.pdf"
 sha256_fonte: "9fbc83ae0f1bc1d8452d4d26ea52e06ceeac8e4fc91952a79efabd1b0e984a6b"
-sha256_texto: "bcf454c051cd189fb039549e2e453c47b2b32c6b8d5d100d31f31313732763ef"
+sha256_texto: "b37260806d27ea9a48e25afad7da375342a038aaa7fe50890b69ae9168036571"
 baixado_em: "2026-10-16"
 ---
 
@@ -305,7 +305,7 @@ e) iluminação pública;
 
 f) limpeza pública, coleta domiciliar e destinação final do lixo.
 
-X - estabelecer servidão administrativa necessárias à realização de seus serviços; XI - elaborar e executar o Plano Diretor de desenvolvi- mento Integrado;
+X - estabelecer servidão administrativa necessárias à realização de seus serviços; XI - elaborar e executar o Plano Diretor de desenvolvimento Integrado;
 
 XII - promover o adequado ordenamento territorial de sua zona urbana e núcleos habitacionais rurais:
 
@@ -329,7 +329,7 @@ XIV - prover a denominação, numeração e emplacamento de logradouros público
 
 XV - conceder licença para:
 
-a) localização, instalação e funcionamento de estabeleci- mentos industriais, comerciais e de serviços;
+a) localização, instalação e funcionamento de estabelecimentos industriais, comerciais e de serviços;
 
 b) afixação de cartazes, letreiros, anúncios, faixas emblemas e utilização de alto-falantes, para fins de publicidade e propaganda;
 
@@ -377,7 +377,7 @@ IX - promover a recreação e o lazer;
 
 X - executar programas de alimentação escolar;
 
-XI - prestar assistência nas emergências médico - hospitalares de pronto- socorro, por seus próprios serviços, ou mediante convênio com instituição especializada;
+XI - prestar assistência nas emergências médico - hospitalares de pronto-socorro, por seus próprios serviços, ou mediante convênio com instituição especializada;
 
 XII - cuidar da saúde e assistência pública, da proteção e garantia das pessoas portadoras de deficiência;
 
@@ -415,7 +415,7 @@ XXII - Promover o melhoramento de rebanhos e reflorestamento.
 
 **Art. 19** - Ao Município é vedado:
 
-I - estabelecer cultos religiosos ou igrejas subvencioná-los, embaraçar- lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público; 11 - recusar fé aos documentos públicos; 111 - subvencionar ou auxiliar, de qualquer modo, com recursos pertencentes aos cofres públicos, quer pela imprensa, rádio, televisão, serviço de alto-falante ou qualquer outro meio de comunicação, propaganda político-partidária ou com fins estranhos à administração;
+I - estabelecer cultos religiosos ou igrejas subvencioná-los, embaraçar-lhes o funcionamento ou manter com eles ou seus representantes relações de dependência ou aliança, ressalvada, na forma da lei, a colaboração de interesse público; 11 - recusar fé aos documentos públicos; 111 - subvencionar ou auxiliar, de qualquer modo, com recursos pertencentes aos cofres públicos, quer pela imprensa, rádio, televisão, serviço de alto-falante ou qualquer outro meio de comunicação, propaganda político-partidária ou com fins estranhos à administração;
 
 IV - manter a publicidade de atos, programas, obras, serviços e campanhas de públicos que não tenham caráter educativo, informativo ou de orientação social, assim como a publicidade da qual constem nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos.
 
@@ -1007,7 +1007,7 @@ V - instituir tributos municipais, bem como autorizar isenções e anistias fisc
 
 **§ 1º** - Os Projetos de Lei serão apresentados à Câmara Municipal, firmados pelos interessados, anotados os números do título de eleitor e da respectiva zona eleitoral.
 
-**§ 2º** - Os projetos de iniciativa popular poderão ser regi- dos sem observância da técnica legislativa, bastando que definam a pretensão dos proponentes.
+**§ 2º** - Os projetos de iniciativa popular poderão ser regidos sem observância da técnica legislativa, bastando que definam a pretensão dos proponentes.
 
 **§ 3º** - O Presidente da Câmara Municipal, preenchidas as condições de admissibilidade previstas nesta lei, não poderá negar seguimento ao projeto, devendo encaminhá-lo às comissões competentes.
 
@@ -1093,15 +1093,15 @@ III - ser titulares de mais de um cargo ou mandato público eletivo;
 
 IV - patrocinar causas em que seja interessada qualquer das entidades mencionadas no inciso I deste artigo;
 
-V - ser proprietários, controladores ou diretores de em- presa que goze de favor decorrente do contrato celebrado com o Município ou nela exerçam função remunerada;
+V - ser proprietários, controladores ou diretores de empresa que goze de favor decorrente do contrato celebrado com o Município ou nela exerçam função remunerada;
 
 VI - fixar residência fora do Município.
 
-**Parágrafo único** - O Prefeito será julgado pela prática do crime de responsabilidade perante o Tribunal de Justiça do Esta- do.
+**Parágrafo único** - O Prefeito será julgado pela prática do crime de responsabilidade perante o Tribunal de Justiça do Estado.
 
 **Art. 82** - São infrações político-administrativas do Prefeito Municipal as previstas em lei federal.
 
-**Parágrafo único** - O Prefeito será julgado pela prática de infrações político- administrativas perante a Câmara Municipal.
+**Parágrafo único** - O Prefeito será julgado pela prática de infrações político-administrativas perante a Câmara Municipal.
 
 **Art. 83** - Será declarado vago pela Câmara Municipal o cargo de Prefeito quando:
 
@@ -1125,7 +1125,7 @@ IV - perder ou tiver suspensos os direitos políticos.
 
 ##### SEÇÃO IV DAS ATRIBUIÇÕES DO PREFEITO
 
-**Art. 86** - Ao Prefeito compete dar cumprimento às delibe- rações da Câmara Municipal, dirigir, fiscalizar e defender os interesses do Município, bem como adotar, de acordo com a lei, todas as medidas administrativas de utilidade pública, sem exceder as verbas orçamentárias.
+**Art. 86** - Ao Prefeito compete dar cumprimento às deliberações da Câmara Municipal, dirigir, fiscalizar e defender os interesses do Município, bem como adotar, de acordo com a lei, todas as medidas administrativas de utilidade pública, sem exceder as verbas orçamentárias.
 
 **Art. 87** - Compete privativamente ao Prefeito:
 
@@ -1135,7 +1135,7 @@ II - iniciar o processo legislativo, na forma e nos casos previstos nesta
 
 Lei Orgânica;
 
-III - sancionar, vetar, promulgar e fazer publicar as leis aprovadas pela Câmara Municipal e expedir decretos e regula- mentos para sua fiel execução;
+III - sancionar, vetar, promulgar e fazer publicar as leis aprovadas pela Câmara Municipal e expedir decretos e regulamentos para sua fiel execução;
 
 IV - enviar à Câmara Municipal o plano plurianual de investimentos, projeto de lei de diretrizes orçamentárias e as propostas de orçamento anual do Município, previstos nesta lei, nos termos do
 
@@ -1155,7 +1155,7 @@ X - decretar, nos termos legais, desapropriação por necessidade e utilidade p�
 
 XI - celebrar convênios com entidades públicas ou privadas para a realização de objetivos de interesse do Município;
 
-XII - prestar à Câmara Municipal, dentro de 30 (trinta) dias, as informações solicitadas, podendo o prazo ser prorroga- do, a pedido, face à complexidade da matéria ou à dificuldade de obtenção dos dados;
+XII - prestar à Câmara Municipal, dentro de 30 (trinta) dias, as informações solicitadas, podendo o prazo ser prorrogado, a pedido, face à complexidade da matéria ou à dificuldade de obtenção dos dados;
 
 XIII - publicar, até 30 (trinta) dias após o encerramento de cada bimestre, relatório resumido da execução orçamentária;
 
@@ -1167,7 +1167,7 @@ XVI - decretar calamidade pública quando ocorrerem fatos que a justifiquem;
 
 XVII - convocar extraordinariamente a Câmara;
 
-XVIII - fixar as tarifas dos serviços públicos concedi- dos e permitidos, bem como daqueles explorados pelo próprio Município, conforme critérios estabelecidos na legislação municipal;
+XVIII - fixar as tarifas dos serviços públicos concedidos e permitidos, bem como daqueles explorados pelo próprio Município, conforme critérios estabelecidos na legislação municipal;
 
 XIX - decretar a prisão administrativa de servidor público municipal omisso ou remisso na prestação de contas do dinheiro público;
 
@@ -1175,11 +1175,11 @@ XX - dar denominação a prédios próprios Municípios e logradouros públicos,
 
 XXI - superintender a arrecadação dos tributos as despesas e os pagamentos, dentro das disponibilidades orçamentário ou dos créditos autorizados pela Câmara Municipal;
 
-XXII - aplicar as multas previstas na legislação e nos contratos ou convênios, bem como relevá-Ias quando impostas ir- regularmente;
+XXII - aplicar as multas previstas na legislação e nos contratos ou convênios, bem como relevá-Ias quando impostas irregularmente;
 
 XXIII - resolver sobre os requerimentos, reclamações ou representações que lhe forem dirigidas;
 
-XXIV - transferir, temporária ou definitivamente, a se- de da Prefeitura;
+XXIV - transferir, temporária ou definitivamente, a sede da Prefeitura;
 
 XXV - nomear e exonerar Secretários Municipais;
 
@@ -1193,7 +1193,7 @@ XXIX - encaminhar aos órgãos competentes os planos de aplicação e as presta�
 
 XXX - fazer publicar os atos oficiais;
 
-XXXI - oficializar, obedecidas as normas urbanísticas aplicáveis, às vias de logradouros públicos, mediante denomina- ção aprovada pela Câmara Municipal;
+XXXI - oficializar, obedecidas as normas urbanísticas aplicáveis, às vias de logradouros públicos, mediante denominação aprovada pela Câmara Municipal;
 
 XXXII - aprovar projetos de edificação, e loteamento, arruamento e zoneamento urbano ou para fins urbanos;
 
@@ -1201,7 +1201,7 @@ XXXIII - contrair empréstimos e realizar operações de crédito, mediante pré
 
 XXXIV - providenciar sobre a administração dos bens do Município e sua alienação, na forma da lei;
 
-XXXV - organizar e dirigir, nos termos da lei, os ser- viços relativos às terras do Município;
+XXXV - organizar e dirigir, nos termos da lei, os serviços relativos às terras do Município;
 
 XXXVI - desenvolver o sistema viário do Município;
 
@@ -1287,7 +1287,7 @@ II - valorização e dignificação social e funcional do servidor público, por
 
 III - remuneração adequada à complexidade e responsabilidade das tarefas e ao nível de escolaridade exigido para seu desempenho e compatível com o mercado de trabalho do Município para a função respectiva.
 
-**§ 2º** - Fica assegurado aos servidores do Município da administração direta, isonomia de vencimento para cargos de atribuições iguais ou assemelhados do mesmo poder ou entre servi- dores dos Poderes Executivo e Legislativo, ressalvadas as vantagens de caráter individual e as relativas à natureza ou local de trabalho.
+**§ 2º** - Fica assegurado aos servidores do Município da administração direta, isonomia de vencimento para cargos de atribuições iguais ou assemelhados do mesmo poder ou entre servidores dos Poderes Executivo e Legislativo, ressalvadas as vantagens de caráter individual e as relativas à natureza ou local de trabalho.
 
 **§ 3º** - O Estatuto dos Servidores do Município, os planos de carreira e suas modificações serão aprovados pela Câmara Municipal.
 
@@ -1341,7 +1341,7 @@ III - ao contrato para prestação de serviços técnicos especializados.
 
 I - a investidura em cargos ou emprego público depende de aprovação prévia em concurso de provas ou de provas e títulos, ressalvadas as
 
-nomeações para cargos em comissão, declara- do em lei de livre nomeação e exoneração;
+nomeações para cargos em comissão, declarado em lei de livre nomeação e exoneração;
 
 II - a investidura em cargo ou emprego público municipal que não exija formação escolar para seu desempenho deverá ser precedida de concurso público de provas de aptidão física e psíquica;
 
@@ -1453,7 +1453,7 @@ I - mediante decreto, numerado, em ordem cronológica, quando se tratar de:
 
 a) regulamentação de lei;
 
-b) criação ou extinção de gratificações, quando autoriza- das em lei;
+b) criação ou extinção de gratificações, quando autorizadas em lei;
 
 c) abertura de créditos especiais e suplementares;
 
@@ -1515,7 +1515,7 @@ decreto.
 
 **Art. 121** - O Município poderá ceder a particulares, para serviços de caráter transitório, conforme regulamentação a ser expedida pelo Prefeito Municipal, máquinas e operadores da Prefeitura, desde que os serviços da Municipalidade não sofram prejuízo e o interessado recolha, previamente, a remuneração arbitrada e assine termo, e far-se-á mediante contrato por prazo determinado, sob pena de nulidade do ato.
 
-**§ 1º** - A licitação poderá ser dispensada nos casos permi- tidos na legislação aplicável.
+**§ 1º** - A licitação poderá ser dispensada nos casos permitidos na legislação aplicável.
 
 **§ 2º** - A permissão, que poderá incidir sobre qualquer bem público, será feita mediante licitação, a título precário e por decreto.
 
@@ -1527,7 +1527,7 @@ decreto.
 
 **Art. 124** - O Município, preferentemente à venda ou à doação de bens imóveis, concederá direito real de uso, mediante concorrência.
 
-**Parágrafo único** - A concorrência poderá ser dispensada quando o uso se destinar ao concessionário de serviço público, a entidades assistenciais, ou verificar- se relevante interesse público na concessão, devidamente justificado.
+**Parágrafo único** - A concorrência poderá ser dispensada quando o uso se destinar ao concessionário de serviço público, a entidades assistenciais, ou verificar-se relevante interesse público na concessão, devidamente justificado.
 
 **Art. 125** - A alienação e concessão de terras públicas dependerá de prévia autorização da Câmara Municipal, por maioria absoluta de seus membros.
 
@@ -1801,7 +1801,7 @@ II - pelo remanejamento, transferência e transposição de recursos de uma cate
 
 **§ 4º** - Rejeitadas as contas, obrigatoriamente serão remetidas ao Ministério Público para os fins de direito.
 
-**Art. 157** - O Prefeito e as entidades da administração in- direta municipal, objetivando a efetivação do controle externo, enviarão ao Tribunal de Contas do Estado:
+**Art. 157** - O Prefeito e as entidades da administração indireta municipal, objetivando a efetivação do controle externo, enviarão ao Tribunal de Contas do Estado:
 
 I - orçamento do exercício em vigor, até o dia 15 de janeiro;
 
@@ -1811,7 +1811,7 @@ III - o plano plurianual e plano diretor de desenvolvimento integrado, se houver
 
 IV - o balanço geral do Município, até noventa dias após o encerramento do exercício.
 
-**Parágrafo único** - As providências dos incisos II e IV de- vem ser cumpridas, também, perante a Câmara Municipal.
+**Parágrafo único** - As providências dos incisos II e IV devem ser cumpridas, também, perante a Câmara Municipal.
 
 ##### SEÇÃO VIII DA PRESTAÇÃO E TOMADA DE CONTAS
 
@@ -1825,7 +1825,7 @@ I - avaliar o cumprimento das metas previstas no plano plurianual e a execução
 
 II - comprovar a legalidade e avaliar os resultados, quanto à eficiência da gestão orçamentária, financeira e patrimonial nas entidades da administração municipal, bem como da aplicação de recursos públicos municipais por entidades de direito privado;
 
-III - exercer o controle dos empréstimos e dos financia- mentos, avais e garantias, bem como dos direitos e haveres do Município.
+III - exercer o controle dos empréstimos e dos financiamentos, avais e garantias, bem como dos direitos e haveres do Município.
 
 ### TÍTULO VII DA ORDEM ECONÔMICA
 
@@ -1903,7 +1903,7 @@ c) estímulos fiscais e financeiros;
 
 d) serviços de suporte informativo ou de mercado.
 
-**Art. 167** - E de responsabilidade do Município, no campo de sua competência, a realização de investimentos para formar e manter a infra-estrutura básica capaz de atrair, apoiar ou incentivar o desenvolvimento de atividades produtivas, sejam direta- mente ou mediante delegação ao setor privado para esse fim.
+**Art. 167** - E de responsabilidade do Município, no campo de sua competência, a realização de investimentos para formar e manter a infra-estrutura básica capaz de atrair, apoiar ou incentivar o desenvolvimento de atividades produtivas, sejam diretamente ou mediante delegação ao setor privado para esse fim.
 
 **Parágrafo único** - A atuação do Município dar-se-á, inclusive, no meio rural, para a fixação de contingentes populacionais, possibiliotando-lhes acesso aos meios de produção e geração de renda e estabelecendo a necessária infra-estrutura destinada a viabilizar esse propósito.
 
@@ -1941,7 +1941,7 @@ IV - autorização para utilizarem modelo simplificado de notas fiscais de servi
 
 **Parágrafo único** - O tratamento diferenciado previsto neste artigo será dado aos contribuintes citados, desde que atendam às condições estabelecidas na legislação específica.
 
-**Art. 174** - O Município, em caráter precário e por prazo limitado definido em ato do Prefeito, permitirá às microempresas se estabeleceram na residência de seus titulares, desde que não prejudiquem as normas ambientais, de segurança, de silêncio, de trânsito e de saúde pública. Parágrafo único - As microempresas, desde que trabalha- das exclusivamente pela família, não terão seus bens, ou os de seus proprietários, sujeitos à penhora pelo Município para paga- mento de débito decorrente de sua atividade produtiva.
+**Art. 174** - O Município, em caráter precário e por prazo limitado definido em ato do Prefeito, permitirá às microempresas se estabeleceram na residência de seus titulares, desde que não prejudiquem as normas ambientais, de segurança, de silêncio, de trânsito e de saúde pública. Parágrafo único - As microempresas, desde que trabalha- das exclusivamente pela família, não terão seus bens, ou os de seus proprietários, sujeitos à penhora pelo Município para pagamento de débito decorrente de sua atividade produtiva.
 
 **Art. 175** - Fica assegurada às microempresas ou às empresas de pequeno porte a simplificação ou a eliminação, através de ato do Prefeito, de procedimentos administrativos em seu relacionamento com a Administração Municipal, direta ou indireta.
 
@@ -1959,7 +1959,7 @@ IV - autorização para utilizarem modelo simplificado de notas fiscais de servi
 
 § 1º- A ação do Município deverá orientar-se para:
 
-I - ampliar o acesso a lotes mínimos dotados de infra- estrutura básica e servidos por transportes coletivos;
+I - ampliar o acesso a lotes mínimos dotados de infra-estrutura básica e servidos por transportes coletivos;
 
 II - estimular e assistir, tecnicamente, projetos comunitários e associativos de construção de habitação e serviços;
 
@@ -1983,7 +1983,7 @@ IV - levar à prática, pelas autoridades competentes, tarifas sociais para os s
 
 CAPÍTULO DOS TRANSPORTES PÚBLICOS
 
-**Art. 182** - Ao Município cabe organizar e prestar direta- mente, ou sob regime de concessão ou permissão, serviços públicos de interesse local como o transporte coletivo, que tem caráter essencial.
+**Art. 182** - Ao Município cabe organizar e prestar diretamente, ou sob regime de concessão ou permissão, serviços públicos de interesse local como o transporte coletivo, que tem caráter essencial.
 
 **Art. 183** - Ficam reservados preferencialmente dois assentos nos transportes coletivos urbanos e rurais do Município, para os deficientes físicos, ou mulheres grávidas, ou idosos, na forma da lei.
 
@@ -2013,7 +2013,7 @@ V - apoio às atividades agroindustriais, agropecuária e pesqueiras.
 
 **Parágrafo único** - excluem-se as áreas de preservação ambiental prevista em lei.
 
-**Art. 190** - A ação da política agrícola prevista no Art. 187 terá por base a formação de comunidade agrícola de peque- nos produtores sem terra e a exploração de unidades familiares definidas em lei.
+**Art. 190** - A ação da política agrícola prevista no Art. 187 terá por base a formação de comunidade agrícola de pequenos produtores sem terra e a exploração de unidades familiares definidas em lei.
 
 ### TÍTULO VIII DA ORDEM SOCIAL
 
@@ -2143,7 +2143,7 @@ V - atendimento ao educando, no ensino fundamental, através de programas suplem
 
 **Art. 206** - O Município promoverá a educação pré-escolar e o ensino de 12 grau, com a colaboração da sociedade e a cooperação técnica e financeira da União e do Estado, visando ao pleno desenvolvimento da pessoa, seu preparo para o exercício da cidadania e sua qualificação para o trabalho.
 
-**Art. 207** - O Poder Público Municipal assegurará, na promoção da educação pré- escolar e do ensino de 1º grau, a observância dos seguintes princípios:
+**Art. 207** - O Poder Público Municipal assegurará, na promoção da educação pré-escolar e do ensino de 1º grau, a observância dos seguintes princípios:
 
 I - igualdade de condições para acesso e permanência na escola; 11 - garantia de padrão de qualidade; 111 - gestão democrática do ensino, na forma da lei;
 
@@ -2203,7 +2203,7 @@ AIt. 215 - O Município deverá atuar no sentido de assegurar a todos os cidadã
 
 **Parágrafo único** - Para assegurar efetivamente esse direito, o Município deverá articular-se com os estaduais, regionais e federais competentes e, quando for o caso, com outros Municípios, objetivando a solução de problemas comuns relativos à proteção ambiental,
 
-**Art. 216** - O Município deverá atuar mediante planeja mento, controle e fiscalização das atividades públicas ou priva- das causadoras efetivas ou potenciais de alterações significativas no meio ambiente.
+**Art. 216** - O Município deverá atuar mediante planeja mento, controle e fiscalização das atividades públicas ou privadas causadoras efetivas ou potenciais de alterações significativas no meio ambiente.
 
 **§ 1º** - O Município, ao promover a ordenação de seu território, definirá zoneamento e diretrizes gerais de ocupação que assegurem a proteção dos recursos naturais, em consonância com o disposto na legislação estadual pertinente.
 
@@ -2217,7 +2217,7 @@ AIt. 215 - O Município deverá atuar no sentido de assegurar a todos os cidadã
 
 **§ 2º** - O Município participará do sistema integrado de gerenciamento de recursos hídricos previsto no artigo 237, VIII, da Constituição Estadual, isoladamente ou em consórcio com outros Municípios da mesma bacia hidrográfica, assegurando, para tanto, meios financeiros e institucionais.
 
-**§ 3º** - O Município deverá considerar as condições de drenagens, distribuição, volume e quantidade das águas superficiais e subterrâneas na área urbana e sua respectiva área de in- fluência. Art.. 219 - A exploração, na área urbana, de jazidas supridoras de material pára a construção civil só será permitida por processos manuais de escavação.
+**§ 3º** - O Município deverá considerar as condições de drenagens, distribuição, volume e quantidade das águas superficiais e subterrâneas na área urbana e sua respectiva área de influência. Art.. 219 - A exploração, na área urbana, de jazidas supridoras de material pára a construção civil só será permitida por processos manuais de escavação.
 
 **Art. 220** - O Município promoverá a limpeza das vias e logradouros públicos, a renovação e destinação do lixo domiciliar, industrial e hospitalar, além de outros resíduos de qualquer natureza.
 
@@ -2241,7 +2241,7 @@ I - aplicação de percentual dos recursos públicos destinados à saúde na ass
 
 II - criação de programas de prevenção e atendimento especializado para os portadores de deficiência física sensorial e mental, bem como de integração social do adolescente portador de deficiência, mediante o treinamento para o trabalho, e a convivência e o acesso aos bens e serviços coletivos, com a eliminação de preconceitos e obstáculos arquitetônicos.
 
-**Art. 226** - A família, a sociedade e o Município têm dever de amparar as pessoas idosas, assegurar sua participação na comunidade, defendendo sua dignidade e bem-estar, garantindo- lhes o direito à vida.
+**Art. 226** - A família, a sociedade e o Município têm dever de amparar as pessoas idosas, assegurar sua participação na comunidade, defendendo sua dignidade e bem-estar, garantindo-lhes o direito à vida.
 
 **Parágrafo único** - Os programas de amparo aos idosos serão executados preferencialmente em seus lares.
 
@@ -2269,7 +2269,7 @@ III - Os administradores regionais perceberão 50% (cinqüenta por cento) da rem
 
 **Art. 233** - Ficam estáveis todos os locatários do Mercado Público, sendo considerado como prazo para este fim um ano após a locação.
 
-**Parágrafo único** - Salvo os casos de abandono dos referi- dos pontos comerciais.
+**Parágrafo único** - Salvo os casos de abandono dos referidos pontos comerciais.
 
 **Art. 234** - Serão destinados no mercado público municipal, dois boxes de açougue para uso comunitário.
 

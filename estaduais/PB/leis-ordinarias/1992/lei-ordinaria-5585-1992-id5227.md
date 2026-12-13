@@ -17,15 +17,15 @@ GOVÊR NO DA PARAIBA
 
 LEI N. 0 5.585 , de 20 de maio de 19 92
 
-Reconh ece de Utilida de Públic a o CEN- TRO DE APOIO AO MENOR CARENTE DE PIAN- CÕ - CEAMCAP e dá outras provid ências .
+Reconh ece de Utilida de Públic a o CENTRO DE APOIO AO MENOR CARENTE DE PIAN- CÕ - CEAMCAP e dá outras provid ências .
 
 O GOVER NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 10** - Fica reconh ecido de utilida de públic a o CEN TRO DE APOIO AO MENOR CARENTE DE PIANCÕ - CEAMCAP, sem fins lucrat i- vos, com sede e foro na cidade de Piancó , neste Estado .
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicaçã o.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicaçã o.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 20 de maio de 1992; 1040 da Proclam ação da Repúbl ica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 20 de maio de 1992; 1040 da Proclam ação da Repúbl ica.
 
 1/) ~LDO ?uNH~ ~· GOVERNADOR
 

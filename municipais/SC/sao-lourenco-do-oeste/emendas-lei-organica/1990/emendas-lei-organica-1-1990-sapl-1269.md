@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saolourencodooeste.sc.leg.br/norma/1269"
 fonte_texto: "https://sapl.saolourencodooeste.sc.leg.br/media/sapl/public/normajuridica/1990/1269/emenda_n._01-90_-_1990.pdf"
 sha256_fonte: "30fb36398d23569513406983ec1441f65a80907c85371a808da2ae8b442fcde2"
-sha256_texto: "1b83c7d2be286743c0bbc795c6318e94b2561a379eaa8b97acb6591ec92819b6"
+sha256_texto: "d7a19efa7fd69b9dafd70aec253f0d39b61951f86b7522ef02a29aa47715904d"
 baixado_em: "2026-10-15"
 ---
 
@@ -23,11 +23,11 @@ Rua Duque de Caxias, 789 - Fone (0497) 44.1088
 
 EMENDA N° 01/90 á Lei Orgânica do Municipio. ALTERA A REDAÇÃO DO ARTIGO 168 E DO ÍTEM I DO ARTIGO 25 DA LEI ORGÂNICA DO MUNICÍ PIO E ACRESCENTA ITEM AOS ARTIGOS 26 E 55.
 
-A MESA DA CÂMARA DE VEREADORES DE SÃO LOURENÇO D'OESTE, ESTADO DE SANTA CATARI NA, NO USO DA COMPETENCIA QUE LHE CONFE- RE O ARTIGO 35 DA L.O.M., PROMULGA SEGUIMTE EMENDA À LEI ORGÂNICA MUNICIPAL:
+A MESA DA CÂMARA DE VEREADORES DE SÃO LOURENÇO D'OESTE, ESTADO DE SANTA CATARI NA, NO USO DA COMPETENCIA QUE LHE CONFERE O ARTIGO 35 DA L.O.M., PROMULGA SEGUIMTE EMENDA À LEI ORGÂNICA MUNICIPAL:
 
-**Art. 1º** - 0 artigo 168 da Lei Organânica do Municipio passa a vigorar com a seguimte redaçao: "Art. 168 - Até a entrada em vigor da Lei Complementar, a que se refere o art. 165, § 9º - I, da Constituição Federal, serao obedecidas as seguintes normas: " 1 - o projeto de lei do Plano Plurianual, para vigênvia até o final do mandato em curso do Prefeito e o projeto de Lei Or- çamentária anula serão encaminhados à Câmara até 3 (três) meses antes do encerramento do exercício financeiro e devolvidos pa- ra sançao ate p encerramento da Sessão Legislativa." "!| - o projeto de Lei de Diretrizes Orçamentárias será emcami nhado até 5 (cinco) meses antes do encerramento do exercício financeiro e devolvido para sanção até um mês e meio antes encerramento da Sessão Legislativa."
+**Art. 1º** - 0 artigo 168 da Lei Organânica do Municipio passa a vigorar com a seguimte redaçao: "Art. 168 - Até a entrada em vigor da Lei Complementar, a que se refere o art. 165, § 9º - I, da Constituição Federal, serao obedecidas as seguintes normas: " 1 - o projeto de lei do Plano Plurianual, para vigênvia até o final do mandato em curso do Prefeito e o projeto de Lei Orçamentária anula serão encaminhados à Câmara até 3 (três) meses antes do encerramento do exercício financeiro e devolvidos para sançao ate p encerramento da Sessão Legislativa." "!| - o projeto de Lei de Diretrizes Orçamentárias será emcami nhado até 5 (cinco) meses antes do encerramento do exercício financeiro e devolvido para sanção até um mês e meio antes encerramento da Sessão Legislativa."
 
-**Art. 2°** - O Ítem I do art. 25 da Lei Orgânica do Município passa a vigo- rar com a seguinte redação: " 1 - tributos municipais, sua arrecadação e distribuição de rendas."
+**Art. 2°** - O Ítem I do art. 25 da Lei Orgânica do Município passa a vigorar com a seguinte redação: " 1 - tributos municipais, sua arrecadação e distribuição de rendas."
 
 **Art. 3º** - Fica acrescido ao art. 55 da L.O.M. o item XXXVII com a seguia te redaçao: "Art. 55 - ..=\*= " XXXVII - celebrar acordos, contratos, convênios e outros ajustes de interesse do Município, "ad referendum" da Câmara Municipal de Vereadores."
 

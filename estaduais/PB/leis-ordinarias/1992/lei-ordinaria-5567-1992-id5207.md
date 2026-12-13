@@ -23,7 +23,7 @@ O GOVER NADOR DO ESTAD O DA PARAÍ BA: Fac;o saber que o Poder Legislativo decre
 
 Artigo lQ - O artigo 5Q, da Lei 5.565, de 08 de abril de 1992, passa a vigora r com a seguin te redaçã o:
 
-"Artigo 5Q - O Chefe do Poder Execut ivo estend erá, por Decret o, os benefí cios desta lei aos servido res dos órgãos de regime especi al, autarq uias, fundaçõ es e em- presas pfiblic as."
+"Artigo 5Q - O Chefe do Poder Execut ivo estend erá, por Decret o, os benefí cios desta lei aos servido res dos órgãos de regime especi al, autarq uias, fundaçõ es e empresas pfiblic as."
 
 Artigo 2Q - Esta Lei entra em vigor na data de sua publica ção, revoga das as dispos ições em contrá rio.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.774 , de 18 de de 19 74 dezembro Dá denominação de "Desembarga- dor José de Farias" ao Forum da Comarca de Alagoa Grande.
+LEI N.° 3.774 , de 18 de de 19 74 dezembro Dá denominação de "Desembargador José de Farias" ao Forum da Comarca de Alagoa Grande.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

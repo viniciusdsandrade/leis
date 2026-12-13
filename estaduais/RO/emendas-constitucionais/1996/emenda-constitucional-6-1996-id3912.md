@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 EMENDA CONSTITUCIONAL N° 06
 
-Altera, acrescenta e suprime disposi- tivos à Constituição Estadual.
+Altera, acrescenta e suprime dispositivos à Constituição Estadual.
 
 A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38, da Constituição Estadual, promulga a seguinte Emenda ao texto constitucional:
 
@@ -29,9 +29,9 @@ XVI - Organização, efetivos, garantias, direitos e deveres da Polícia Militar
 
 **Art. 24** - São servidores públicos militares do Estado os integrantes da Polícia Militar e do Corpo de Bombeiros Militar.
 
-**§ 1°** - A patentes, com prerrogativas, direitos e deveres a elas ine- rentes, são asseguradas em plenitude aos oficiais da ativa, da reserva ou reformados da Polícia Militar e Corpo de Bombeiros Militar, sendo-lhes privativos os títulos, postos e uniformes militares.
+**§ 1°** - A patentes, com prerrogativas, direitos e deveres a elas inerentes, são asseguradas em plenitude aos oficiais da ativa, da reserva ou reformados da Polícia Militar e Corpo de Bombeiros Militar, sendo-lhes privativos os títulos, postos e uniformes militares.
 
-**§ 2°** - As patentes dos oficiais da Polícia Militar e Corpo de Bombei- ros Militar, são conferidas pelo Governador do Estado.
+**§ 2°** - As patentes dos oficiais da Polícia Militar e Corpo de Bombeiros Militar, são conferidas pelo Governador do Estado.
 
 **§ 3°** - O Oficial da Polícia Militar e Corpo de Bombeiros, só perderá ,o po to e a patente se for julgado indígno do oficialato ou com ele incompatível, por deci- ão d Tribunal de Justiça, em tempo de paz, ou de Tribunal Especial, em tempo de guer-
 
@@ -57,7 +57,7 @@ Ill -Corpo de Bombeiros Militar.
 
 **Art. 148** - .
 
-**§ 3°** - O Corpo de Bombeiros Militar, força auxiliar, reserva do Exército e instituição permanente, baseada na sua hierarquia e disciplina, subordinado dire- tamente ao Governador do Estado, cabe a prevenção e combate a incêndio, bem como a exec ção de atividade de defesa civil.
+**§ 3°** - O Corpo de Bombeiros Militar, força auxiliar, reserva do Exército e instituição permanente, baseada na sua hierarquia e disciplina, subordinado diretamente ao Governador do Estado, cabe a prevenção e combate a incêndio, bem como a exec ção de atividade de defesa civil.
 
 I -o Comando Geral do Corpo de Bombeiros Militar, será exercido po QfiCI1do último posto do quadro de combatentes da própria Corporação, portador do u o de ormação de Bombeiro Militar - CFOIBM, Curso de Bombeiros para Oficiais -
 
@@ -71,6 +71,6 @@ ESTADO DE RONDÓNIA
 
 CBO, Curso de Especialização de Bombeiro Militar ou Curso de Aperfeiçoamento de Oficiais Bombeiro Militar, ressalvado o disposto na legislação federal, o qual terá direito e prerrogativas de Secretário de Estado.
 
-II - o Corpo d ~ ilitar, desenvolverá atividades educati- vas relativa às suas atribuições". \
+II - o Corpo d ~ ilitar, desenvolverá atividades educativas relativa às suas atribuições". \
 
 DEPUTADO César C 2° Secretário

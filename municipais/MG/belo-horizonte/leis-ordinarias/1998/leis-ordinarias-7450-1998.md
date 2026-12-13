@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei7450.doc); promulgaçã
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/7450/1998"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761c32571d011c950b2e570867"
 sha256_fonte: "befee4ff607a5db73169baf5d045f2fe93e1b4cb6a94162eaba3da5fa0bf0786"
-sha256_texto: "8868abd97968d575841dfd873b9803e3345bf3dfb82e83c6cfc2dc88c421fe2e"
+sha256_texto: "02ad80889087144837323243c2d8b6c07fd571e1aaa4c8f0f8f961a081f6bb87"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -25,7 +25,7 @@ revogada: null
 
 O Povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Passa a denominar- se Moacyr Carvalho a Rua Antenor Araújo (cód. 4.272), no Bairro das Indústrias.
+**Art. 1º** - Passa a denominar-se Moacyr Carvalho a Rua Antenor Araújo (cód. 4.272), no Bairro das Indústrias.
 
 **Art. 2º** - O Executivo providenciará a colocação de placas indicativas, bem como a devida comunicação à CEMIG, à COPASA, à ECT e à TELEMIG.
 

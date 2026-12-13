@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.envira.am.leg.br/norma/2"
 fonte_texto: "https://sapl.envira.am.leg.br/media/sapl/public/normajuridica/2026/2/lei_organica_do_municipio_de_envira_atualizada_ate_a_emenda_no_04.2026.pdf"
 sha256_fonte: "d852d67fa83db4a95a0b45ee0441253ca593f99455a3ff1af6e40a2841fd8450"
-sha256_texto: "7bbe44a8ef0312ddcd51584b5325f8fdd64397414ab18d5c2275b6d2a8081c42"
+sha256_texto: "3620117f658b289036d697d7edab39425c31a92facaef4cab3b95d8131018b5e"
 baixado_em: "2026-10-15"
 ---
 
@@ -401,7 +401,7 @@ IV - (Revogado pela Emenda à Lei Orgânica nº 04, de 2026).
 
 ##### Seção II Da Instalação da Câmara e Posse dos Vereadores
 
-**Art. 10.** No dia 1º de janeiro do primeiro ano de cada legislatura, a Câmara Municipal reunir- se-á em sessão solene de instalação, independente de número, para que os Vereadores eleitos prestem compromisso e tomem posse. (Redação dada pela Emenda à Lei Orgânica nº 04, de 2026)
+**Art. 10.** No dia 1º de janeiro do primeiro ano de cada legislatura, a Câmara Municipal reunir-se-á em sessão solene de instalação, independente de número, para que os Vereadores eleitos prestem compromisso e tomem posse. (Redação dada pela Emenda à Lei Orgânica nº 04, de 2026)
 
 **§ 1º** A sessão solene de instalação da Câmara e posse dos Vereadores será presidida pelo Vereador mais idoso dentre os presentes, o qual designará um Vereador para secretariá-lo. (Redação dada pela Emenda à Lei Orgânica nº 04, de 2026)
 
@@ -427,7 +427,7 @@ Emenda à Lei Orgânica nº 04, de 2026)
 
 **§ 2º** A votação para composição da Mesa Diretora será feita por escrutínio aberto, através de chapas de votação ou por cargo individualmente. (Incluído pela Emenda à Lei Orgânica nº 04, de 2026)
 
-**§ 3º** Se nenhuma chapa obtiver maioria absoluta de votos ou se houver empate, proceder- se-á, imediatamente, a novo escrutínio, até que seja eleita uma chapa ou, ainda, se a votação for por cargo individualmente, far-se-á a eleição de Presidente e, em havendo empate, o mais idoso será o Presidente eleito, o qual conduzirá a eleição para os demais cargos da Mesa. (Incluído pela Emenda à Lei Orgânica nº 04, de 2026)
+**§ 3º** Se nenhuma chapa obtiver maioria absoluta de votos ou se houver empate, proceder-se-á, imediatamente, a novo escrutínio, até que seja eleita uma chapa ou, ainda, se a votação for por cargo individualmente, far-se-á a eleição de Presidente e, em havendo empate, o mais idoso será o Presidente eleito, o qual conduzirá a eleição para os demais cargos da Mesa. (Incluído pela Emenda à Lei Orgânica nº 04, de 2026)
 
 **Art. 12.** A eleição da Mesa para o segundo biênio realizar-se-á obrigatoriamente na última sessão ordinária da segunda sessão legislativa, empossando-se os eleitos em 1º de janeiro do ano subsequente. (Redação dada pela Emenda à Lei Orgânica nº 04, de 2026)
 
@@ -665,7 +665,7 @@ Emenda à Lei Orgânica nº 04, de 2026)
 
 **Art. 25.** A remuneração do Prefeito e Vice-Prefeito e dos Vereadores será fixada pela Câmara Municipal no último ano da legislatura, até 30 (trinta) dias antes das eleições municipais, vigorando para a legislatura seguinte, observando os dispostos na Constituição Federal.
 
-**Art. 26.** A remuneração do Prefeito, Vice-Prefeito e dos Vereadores será determinando- se o valor em moeda corrente do País, vedada qualquer vinculação.
+**Art. 26.** A remuneração do Prefeito, Vice-Prefeito e dos Vereadores será determinando-se o valor em moeda corrente do País, vedada qualquer vinculação.
 
 **§ 1º** A remuneração de que trata este artigo, será atualizado pelo índice de inflação, com a prioridade estabelecida no Decreto Legislativo e na Resolução.
 
@@ -1025,7 +1025,7 @@ Lei Orgânica nº 04, de 2026)
 
 VI - se a Comissão opinar pelo prosseguimento, o Presidente designará, desde logo, o início da instrução e determinará os atos, diligências e audiências que se fizerem necessários para o depoimento do denunciado e a inquirição das testemunhas; (Incluído pela Emenda à Lei Orgânica nº 04, de 2026)
 
-VII - o denunciado deverá ser intimado de todos os atos do processo, pessoalmente, ou na pessoa de seu procurador, com a antecedência, pelo menos, de vinte e quatro horas, sendo- lhe permitido assistir às diligências e audiências, bem como formular perguntas e reperguntas às testemunhas e requerer o que for de interesse da defesa; (Incluído pela
+VII - o denunciado deverá ser intimado de todos os atos do processo, pessoalmente, ou na pessoa de seu procurador, com a antecedência, pelo menos, de vinte e quatro horas, sendo-lhe permitido assistir às diligências e audiências, bem como formular perguntas e reperguntas às testemunhas e requerer o que for de interesse da defesa; (Incluído pela
 
 Emenda à Lei Orgânica nº 04, de 2026)
 
@@ -1137,7 +1137,7 @@ XXVIII - encaminhar aos órgãos competentes do Estado e da União os planos de 
 
 **Art. 60-A.** Compete ainda ao Prefeito: (Incluído pela Emenda à Lei Orgânica nº 04, de 2026)
 
-I - prestar à Câmara, dentro de quinze dias corridos, as informações solicitadas, podendo o prazo ser prorrogado, a pedido, pela complexidade da matéria ou pela dificuldade de obtenção de dados solicitados, sob pena de cassação de mandato por infração político- administrativa, nos termos deste Lei Orgânica; (Incluído pela Emenda à Lei Orgânica nº 04, de 2026)
+I - prestar à Câmara, dentro de quinze dias corridos, as informações solicitadas, podendo o prazo ser prorrogado, a pedido, pela complexidade da matéria ou pela dificuldade de obtenção de dados solicitados, sob pena de cassação de mandato por infração político-administrativa, nos termos deste Lei Orgânica; (Incluído pela Emenda à Lei Orgânica nº 04, de 2026)
 
 II - solicitar o auxílio das forças policiais, para garantir o cumprimento de seus atos, bem como fazer uso da guarda municipal, na forma da lei; (Incluído pela Emenda à Lei Orgânica nº 04, de 2026)
 
@@ -1285,7 +1285,7 @@ IV - serviços de natureza técnica especializada, não constantes do quadro de 
 
 **Parágrafo único.** A contratação temporária deverá observar prazo determinado, justificativa formal da necessidade e publicação em diário oficial eletrônico municipal ou outro órgão oficial de imprensa do Município. (Incluído pela Emenda à Lei Orgânica nº 04, de 2026)
 
-**Art. 74-A.** Fica vedada a contratação, bem como a celebração de parcerias ou convênios com os Poderes Executivo e Legislativo do Município, de fundações, organizações não- governamentais ou organizações da sociedade civil que tenham contra si ou seus gestores condenação com trânsito em julgado ou proferida por órgão colegiado, pela prática dos crimes descritos no art. 65-A desta Lei Orgânica. (Incluído pela Emenda à Lei Orgânica nº 04, de 2026)
+**Art. 74-A.** Fica vedada a contratação, bem como a celebração de parcerias ou convênios com os Poderes Executivo e Legislativo do Município, de fundações, organizações não-governamentais ou organizações da sociedade civil que tenham contra si ou seus gestores condenação com trânsito em julgado ou proferida por órgão colegiado, pela prática dos crimes descritos no art. 65-A desta Lei Orgânica. (Incluído pela Emenda à Lei Orgânica nº 04, de 2026)
 
 #### CAPÍTULO II DOS SERVIDORES PÚBLICOS MUNICIPAIS
 
@@ -1627,7 +1627,7 @@ III - o orçamento da seguridade social, abrangendo a todas as unidades e órgã
 
 **Art. 100.** São vedados nas leis orçamentárias ou na sua execução:
 
-I - a inclusão de dispositivos estranhos à pressão da receita e a fixação da despesa, excluindo- se autorização para abertura de créditos adicionais suplementares e contratações de
+I - a inclusão de dispositivos estranhos à pressão da receita e a fixação da despesa, excluindo-se autorização para abertura de créditos adicionais suplementares e contratações de
 
 operações de qualquer natureza e objetivo;
 
@@ -1865,7 +1865,7 @@ d) venda de título na forma da legislação pertinente.
 
 **Art. 119.** O órgão competente do Município será obrigado independentemente de despacho de qualquer autoridade, a inquérito administrativo e a propor se for o caso, a competente ação civil e penal contra qualquer servidor, sempre que forem apresentadas denúncias contra o extravio ou danos de bens municipais.
 
-**Art. 120.** Na concorrência para a venda de bens imóveis, a fase de habilitação limitar- se-á comprovação do recolhimento de quantia inferior a 10% (dez por cento) da avaliação.
+**Art. 120.** Na concorrência para a venda de bens imóveis, a fase de habilitação limitar-se-á comprovação do recolhimento de quantia inferior a 10% (dez por cento) da avaliação.
 
 **Art. 121.** Na vende de bens imóveis isoladamente ou globalmente, em até o limite previsto na legislação federal, a administração poderá permitir o leilão.
 
@@ -1937,7 +1937,7 @@ VI - as condições de prorrogação, caducidade, rescisão e reversão da conce
 
 **Art. 132.** As tarifas dos serviços públicos prestados diretamente pelo Município ou por órgão de sua administração descentralização serão fixadas pelo Prefeito Municipal, cabendo à Câmara Municipal definir os serviços que serão remunerados pelo custo, acima do custo e abaixo do custo, tendo em vista seu interesse econômico e social.
 
-**Parágrafo único.** Na formação de custo dos serviços de natureza industrial comportar- se-ão, além das despesas operacionais e administrativas, as reservas para depreciação e reposição dos equipamentos e instalações, bem como, previsão para expansão dos serviços.
+**Parágrafo único.** Na formação de custo dos serviços de natureza industrial comportar-se-ão, além das despesas operacionais e administrativas, as reservas para depreciação e reposição dos equipamentos e instalações, bem como, previsão para expansão dos serviços.
 
 **Art. 133.** O Município poderá consolidar-se com outros Municípios para a realização de obras ou prestações de serviços públicos de interesse comum.
 
@@ -2209,7 +2209,7 @@ Emenda à Lei Orgânica nº 04, de 2026)
 
 XVII - o planejamento e execução das ações de todas as linhas de atuação da vigilância sanitária, epidemiológica, ambiental e de saúde do trabalhador, capazes de diminuir, eliminar ou prevenir riscos e intervir sobre os problemas sanitários decorrentes da produção e circulação de produtos e serviços e do meio ambiente, objetivando a proteção da saúde dos trabalhadores e da população em geral; (Incluído pela Emenda à Lei Orgânica nº 04, de 2026)
 
-XVIII - o planejamento e execução das ações de vigilância epidemiológica, proporcionando a informação indispensável para conhecer, detectar ou prever qualquer mudança que possa ocorrer nos determinantes e condicionantes do processo saúde- doença, com a finalidade de recomendar e adotar as medidas de prevenção e controle da doença; (Incluído pela Emenda à
+XVIII - o planejamento e execução das ações de vigilância epidemiológica, proporcionando a informação indispensável para conhecer, detectar ou prever qualquer mudança que possa ocorrer nos determinantes e condicionantes do processo saúde-doença, com a finalidade de recomendar e adotar as medidas de prevenção e controle da doença; (Incluído pela Emenda à
 
 Lei Orgânica nº 04, de 2026)
 
@@ -3339,7 +3339,7 @@ II - a efetividade, regularidade e qualidade dos serviços, para cuja realizaç�
 
 III - rigor sanitário nos logradouros ou instalações de uso coletivo público ou em instituições privadas.
 
-**Art. 202.** A atuação do Município no que tange à defesa do consumidor efetivar- se-á pela:
+**Art. 202.** A atuação do Município no que tange à defesa do consumidor efetivar-se-á pela:
 
 I - fiscalização sanitária;
 
@@ -3605,7 +3605,7 @@ III - conjuntos urbanos, sítios ou lugares paisagísticos culturais e arqueoló
 
 #### CAPÍTULO XIV DA POLÍTICA URBANA
 
-**Art. 220.** A Política Urbana a ser formulada no âmbito do processo de planejamento municipal terá por objetivo o pleno desenvolvimento das funções sociais da cidade e o bem- estar dos seus habitantes, em consonância com as políticas social e econômica do Município. (Redação dada pela Emenda à Lei Orgânica nº 04, de 2026)
+**Art. 220.** A Política Urbana a ser formulada no âmbito do processo de planejamento municipal terá por objetivo o pleno desenvolvimento das funções sociais da cidade e o bem-estar dos seus habitantes, em consonância com as políticas social e econômica do Município. (Redação dada pela Emenda à Lei Orgânica nº 04, de 2026)
 
 **§ 1º** As funções sociais da cidade dependem do acesso de todos os cidadãos, aos bens e aos serviços urbanos, assegurando-lhes condições de vida e moradia compatíveis com o estágio
 
@@ -4147,7 +4147,7 @@ dentro do prazo de sessenta dias após a abertura da sessão legislativa; ……
 
 XII - (revogado);
 
-XIII - dar posse ao Prefeito e ao Vice-Prefeito, conhecer de sua renúncia e afastá- los, definitivamente, do exercício do cargo, nos termos da lei;
+XIII - dar posse ao Prefeito e ao Vice-Prefeito, conhecer de sua renúncia e afastá-los, definitivamente, do exercício do cargo, nos termos da lei;
 
 XIV - conceder licença ao Prefeito, ao Vice-Prefeito e aos Vereadores;
 
@@ -4211,7 +4211,7 @@ II - para tratar, sem remuneração, de interesse particular, desde que o perío
 
 **§ 5º** (Revogado).” (NR)
 
-**Art. 23.** A Seção IX do Capítulo II do Título III da Lei Orgânica do Município passa a denominar- se “Do Processo Legislativo”, desdobrando-se em:
+**Art. 23.** A Seção IX do Capítulo II do Título III da Lei Orgânica do Município passa a denominar-se “Do Processo Legislativo”, desdobrando-se em:
 
 I - Subseção I, denominada “Disposições Gerais”, composta pelo artigo 38;
 
@@ -4981,7 +4981,7 @@ previsto na Emenda Constitucional nº 29, de 13 de setembro de 2000, e na
 
 Emenda Constitucional nº 86, de 17 de março de 2015. ……………………………………………………………………………….........................................” (NR)
 
-**Art. 65.** A Seção II do Capítulo XI do Título IV da Lei Orgânica do Município passa a desdobrar- se em:
+**Art. 65.** A Seção II do Capítulo XI do Título IV da Lei Orgânica do Município passa a desdobrar-se em:
 
 I - Subseção I, denominada “Da Educação”, composta pelos artigos 165 a 176-B;
 
@@ -5243,7 +5243,7 @@ I - as formas de expressão e os modos de criar, fazer e viver;
 
 II - as criações científicas, artísticas e tecnológicas;
 
-III - as obras, objetos, documentos e edificações de valor histórico, cultural, natural, arquitetônico e demais espaços destinados às manifestações artístico- culturais;
+III - as obras, objetos, documentos e edificações de valor histórico, cultural, natural, arquitetônico e demais espaços destinados às manifestações artístico-culturais;
 
 IV - os conjuntos urbanos e sítios de valor histórico, cultural, natural, arquitetônico paisagístico, artístico, bibliográfico, espeleológico, arqueológico, etnológico, etnográfico e científico;
 
@@ -5373,7 +5373,7 @@ VIII - incentivo às competições desportivas locais e microrregionais.
 
 **§ 3º** Os serviços municipais de esportes e recreação serão articulados entre si e com as atividades culturais do Município, visando à implantação e ao desenvolvimento do turismo.” (NR)
 
-**Art. 81.** A Seção III do Capítulo XI do Título IV da Lei Orgânica do Município passa a desdobrar- se em:
+**Art. 81.** A Seção III do Capítulo XI do Título IV da Lei Orgânica do Município passa a desdobrar-se em:
 
 I - Subseção I, denominada “Da Criança e Adolescente”, composta pelos artigos 182 a 184;
 
@@ -5419,7 +5419,7 @@ IV - participação da sociedade, por meio de organizações representativas, na
 
 **§ 4º** O Município, com o auxílio financeiro da União e do Estado e com recursos próprios, promoverá a construção de creches nos bairros e setores carentes de tais equipamentos.” (NR)
 
-**Art. 83.** O artigo 183 da Lei Orgânica do Município passa a vigorar com a seguinte redação: “Art. 183. O Município manterá, com a cooperação técnica e financeira da União e do Estado, programas de saúde materno-infantil, creches, educação pré- escolar, ensino fundamental, educação profissionalizante e assistência integral à criança e ao adolescente, com a participação deliberativa e operacional de entidades não governamentais, através das seguintes estratégias:
+**Art. 83.** O artigo 183 da Lei Orgânica do Município passa a vigorar com a seguinte redação: “Art. 183. O Município manterá, com a cooperação técnica e financeira da União e do Estado, programas de saúde materno-infantil, creches, educação pré-escolar, ensino fundamental, educação profissionalizante e assistência integral à criança e ao adolescente, com a participação deliberativa e operacional de entidades não governamentais, através das seguintes estratégias:
 
 I - criação e implementação de programas para o atendimento à criança e a adolescentes em situação de risco;
 
@@ -5573,7 +5573,7 @@ IV - garantir aos povos indígenas o pleno exercício dos direitos civis e polí
 
 **§ 6º** O Município promoverá e incentivará formas de valorização e proteção da cultura indígena, de suas tradições, dos usos, dos costumes e da religiosidade, assegurando-lhes o direito a sua autonomia e organização social.
 
-**§ 7º** Cabe ao Poder Público municipal e à coletividade apoiar as sociedades indígenas na organização de programas de estudos e pesquisas de suas formas de expressão cultural, de acordo com os interesses dessas sociedades, assegurando- lhes a propriedade do seu patrimônio cultural.
+**§ 7º** Cabe ao Poder Público municipal e à coletividade apoiar as sociedades indígenas na organização de programas de estudos e pesquisas de suas formas de expressão cultural, de acordo com os interesses dessas sociedades, assegurando-lhes a propriedade do seu patrimônio cultural.
 
 **§ 8º** Fica vedada, no município de Envira, qualquer forma de deturpação externa da cultura indígena, violência às comunidades ou a seus membros, bem como sua utilização para fins de exploração.
 

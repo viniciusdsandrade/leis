@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/26513"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2010/26513/26513_texto_integral.pdf"
 sha256_fonte: "73a79fa5146e30726e509fd9b98884afb924c31bf7baec9096e4c0a0e55279e1"
-sha256_texto: "a0010da8287ed63ae5409a2e030945d493735296c91f64182fbf271fc9bc3d28"
+sha256_texto: "c0d6236746d73968d1f8bfbcbf36d1cd6eca7fb8f649c0c4558fd88247fa80d2"
 baixado_em: "2026-10-21"
 ---
 
@@ -97,7 +97,7 @@ Art. 7º- Poderão ser apresentados projetos de Lei dispondo sobre as seguintes 
 
 I - atualização da planta genérica de valores do Município;
 
-II - revisão e atualização da legislação sobre Imposto Predial e Territorial Urbano, suas alí- quotas, forma de cálculo, condições de pagamento, descontos, isenções e imunidades, com ênfase nos vazios urbanos de conformidade com o Plano Diretor do Município.
+II - revisão e atualização da legislação sobre Imposto Predial e Territorial Urbano, suas alíquotas, forma de cálculo, condições de pagamento, descontos, isenções e imunidades, com ênfase nos vazios urbanos de conformidade com o Plano Diretor do Município.
 
 III - revisão e atualização da legislação sobre a contribuição de melhoria decorrente de obras públicas;
 

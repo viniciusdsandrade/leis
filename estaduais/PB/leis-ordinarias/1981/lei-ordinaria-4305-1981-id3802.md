@@ -21,7 +21,7 @@ LEI N.° 4.305 , de 18 de novembro Concede o Titulo de Cida dão Benemérito da 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica concedido o Título de Cidadão Beneméri- to do Estado da Paraíba ao Maestro Gazzi Galvão de Sã, fundador da Esco- la de Música'Anthenor Navarrol, em 31 de agosto de 1931, junto ao Lyceu Paraibano.
+**Art. 1°** - Fica concedido o Título de Cidadão Benemérito do Estado da Paraíba ao Maestro Gazzi Galvão de Sã, fundador da Escola de Música'Anthenor Navarrol, em 31 de agosto de 1931, junto ao Lyceu Paraibano.
 
 **Art. 2°** - Revogadas as disposições em contrário, esta
 

@@ -21,7 +21,7 @@ LEI N.° 4.560 de 19 83 Dezembro Reconhece de Utilidade Pũ- blica, a Associaç�
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecida de Utilidade Pública a As sociação dos Municipios das Espinharas - AMEP, com sede e foro na ci- dade de Patos.
+**Art. 10** - Fica reconhecida de Utilidade Pública a As sociação dos Municipios das Espinharas - AMEP, com sede e foro na cidade de Patos.
 
 **Art. 20** - Esta Lei entrarã em vigor na data de sua publicação revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 05 de dezembro de 1983; 950 da Proclamação da República. WILSON LEITE BRAGA Governador Luiz Silvio Ramalho Secretario do Interior e Justiça
 

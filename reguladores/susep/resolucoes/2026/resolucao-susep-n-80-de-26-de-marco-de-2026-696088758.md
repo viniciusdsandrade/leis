@@ -108,7 +108,7 @@ II - coordenar a realização dos processos de avaliação de desempenho individ
 
 III - coordenar ações para contratação e acompanhamento do programa de estágio supervisionado;
 
-IV - gerir os processos de afastamentos para capacitação, incluindo pós- graduação;
+IV - gerir os processos de afastamentos para capacitação, incluindo pós-graduação;
 
 V - propor e coordenar as ações de gerenciamento da cultura e do clima organizacional;
 

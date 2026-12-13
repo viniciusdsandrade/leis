@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152779
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152779/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152779"
-sha256_texto: "f26d2920dbbcaac950ae6972ca7a4c1b8d88b7feefad8409346dd41622aeb0d2"
+sha256_texto: "5f739217b7c2b6055738d1f36c0f1e8b262478cd0473002a0e4bded08de9b82a"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -201,7 +201,7 @@ V - portos de embarque e de desembarque.
 
 27. Nesse contexto, considerando a finalidade predominante dessas obrigações, relacionada à adequada definição dos procedimentos de controle aduaneiro e, consequentemente,
 
-ao controle do trânsito internacional de mercadorias e à regularidade do serviço aduaneiro, conclui- se que as infrações fundadas no art. 69, caput e § 1º, da Lei nº 10.833, de 2003, possuem natureza predominantemente administrativa.
+ao controle do trânsito internacional de mercadorias e à regularidade do serviço aduaneiro, conclui-se que as infrações fundadas no art. 69, caput e § 1º, da Lei nº 10.833, de 2003, possuem natureza predominantemente administrativa.
 
 28. Por essa razão, presume-se administrativa a natureza das infrações aduaneiras previstas no art. 69, caput e § 1º, da Lei nº 10.833, de 2003, reproduzidas no inciso III do art. 711 do Regulamento Aduaneiro.
 

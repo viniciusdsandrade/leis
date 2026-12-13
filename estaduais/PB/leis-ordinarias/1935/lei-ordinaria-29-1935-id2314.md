@@ -15,6 +15,6 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 29 Isenta de multa os contribuintes que saldo- rem seus debitos até 31 de janeiro proximo A Assembléa Legislativa do Estado da Parahyba decreta e eu sanc- ciono a seguinte Lei: 1. 1° — Ficam isentos de multa todos os contribuintes de impo de liquidarem seus debitos, até 31 de janeiro de 1931 tos em atraso,
+LEI N. 29 Isenta de multa os contribuintes que saldo- rem seus debitos até 31 de janeiro proximo A Assembléa Legislativa do Estado da Parahyba decreta e eu sancciono a seguinte Lei: 1. 1° — Ficam isentos de multa todos os contribuintes de impo de liquidarem seus debitos, até 31 de janeiro de 1931 tos em atraso,
 
 **Art. 2°** -- Revogam-se as disposições em contrario. em Jão Pessõa, 20 de dezembro de 1935, Palacio da Redempção, 47° da Proclamação da Republica. ARGEMIRO DE FIGUEIREDO Isidro Gomes dn Silva

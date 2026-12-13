@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.893 de 19 76 dezembro , de 29 de Denomina de Dr. Antonio Batista Santiago o Colégio Es tadual de Itabaiana e da ou- tras providências.
+LEI N.° 3.893 de 19 76 dezembro , de 29 de Denomina de Dr. Antonio Batista Santiago o Colégio Es tadual de Itabaiana e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica denominado de Dr. Antonio Batista San- tiago o Colégio Estadual de Itabaiana.
+**Art. 19** - Fica denominado de Dr. Antonio Batista Santiago o Colégio Estadual de Itabaiana.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 29 de dezembro de 1976; 88º da Proclamação da Republica.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 29 de dezembro de 1976; 88º da Proclamação da Republica.

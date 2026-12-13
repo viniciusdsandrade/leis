@@ -31,7 +31,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta
 
 **Art. 5º** - Os efeitos deste Decreto Legislativo são extensivos aos servidores inativos.
 
-**Art. 69** - As despesas decorrentes da execução deste Decreto Le gislativo correrão à conta de dotações próprias consignadas no Or- çamento Estadual
+**Art. 69** - As despesas decorrentes da execução deste Decreto Le gislativo correrão à conta de dotações próprias consignadas no Orçamento Estadual
 
 **Art. 7º** - Este Decreto Legislativo entrará em vigor na data ' de sua publicação e seus efeitos financeiros retroagirão a 1º de setembro de 1993, revogando-se as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA -
 

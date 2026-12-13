@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 17.0.000014043
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/41179"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20813.pdf"
 sha256_fonte: "db30cde1546154d1c2912aa35e8a232e3277aba8be1f0c52940919ddab276384"
-sha256_texto: "3c0c0a26ab81f2f6a4b1baf39c541b69f7d28fea73dbe07bc943113e1fd497e9"
+sha256_texto: "38630d5464d4db110e0c4cee93c91be1ea19969295531061f00f8d08140b76e2"
 baixado_em: "2026-10-28"
 ---
 
@@ -23,7 +23,7 @@ PREFEITURA MUNICIPAL DE PORTO ALEGRE
 
 nn LEI COMPLEMENTAR Nº 813, DE 20 DE MARÇO DE 2017. ai
 
-Altera o caput do art. 4º e o caput do art. 5º e in- clui incs. Ie II no caput e 88 1º,2º e 3º no art. 4º da Lei Complementar nº 332, de 2 de dezembro de 1994 — que determina a obrigatoriedade da co- locação da numeração predial em local visível =, e alterações posteriores, dispondo sobre as sanções aplicadas em caso de seu descumprimento.
+Altera o caput do art. 4º e o caput do art. 5º e inclui incs. Ie II no caput e 88 1º,2º e 3º no art. 4º da Lei Complementar nº 332, de 2 de dezembro de 1994 — que determina a obrigatoriedade da colocação da numeração predial em local visível =, e alterações posteriores, dispondo sobre as sanções aplicadas em caso de seu descumprimento.
 
 O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei:
 

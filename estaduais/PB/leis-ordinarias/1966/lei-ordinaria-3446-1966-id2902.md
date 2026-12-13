@@ -21,7 +21,7 @@ LEI N.° 3.446 de 19 66 , de 7 de DEZEMBRO Autoriza a abertura de crédito espec
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir, ao Ministério Público, o crédito especial na importância de Cr$ 1.200.000 (hum milhão e duzentos mil cruzeiros) para ocorrer, no corrente exercício, ao pagamento de gratificação de representação ao Procurador Geral do Esta- do •
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir, ao Ministério Público, o crédito especial na importância de Cr$ 1.200.000 (hum milhão e duzentos mil cruzeiros) para ocorrer, no corrente exercício, ao pagamento de gratificação de representação ao Procurador Geral do Estado •
 
 **Art. 2º** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 7 de dezembro de 1966;789 da Proclamação da República.
 

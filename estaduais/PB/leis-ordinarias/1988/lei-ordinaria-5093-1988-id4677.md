@@ -19,15 +19,15 @@ baixado_em: 2026-10-13
 
 LEI N,Q 5.093 , de 03 de outubro <;!e 19 88
 
-INSTITUI O FUNDO DE APOIO AO DESENVOLVIMEN- TO MUNICIPAL DO ESTADO DA PARAIBA - FDM
+INSTITUI O FUNDO DE APOIO AO DESENVOLVIMENTO MUNICIPAL DO ESTADO DA PARAIBA - FDM
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono íi. seguinte Lei;
 
-**Art. 19** - Fica instituído o Fundo de Apoio ao Desenvolvi- mento Municipal do Estado da Paraíba - FDM.
+**Art. 19** - Fica instituído o Fundo de Apoio ao Desenvolvimento Municipal do Estado da Paraíba - FDM.
 
-**Art. 22** - O Fundo de Apoio ao Desenvolvimento Municipal - FDM tem por objetivo ampliar e intensificar o processo de desenvolvime~ to local, municipal e regional, através do suprimento de meios necessá- rios à realização de estudos, planos locais, municipais e regionais, c~ pacitação de recursos humanos e desenvolvimento organizacional, bem co- mo de outras ações afins estimuladoras e indutoras do desenvolvimento municipal e estadual.
+**Art. 22** - O Fundo de Apoio ao Desenvolvimento Municipal - FDM tem por objetivo ampliar e intensificar o processo de desenvolvime~ to local, municipal e regional, através do suprimento de meios necessários à realização de estudos, planos locais, municipais e regionais, c~ pacitação de recursos humanos e desenvolvimento organizacional, bem como de outras ações afins estimuladoras e indutoras do desenvolvimento municipal e estadual.
 
-**Art. 32** - Constituirão recursos do Fundo de Apoio ao De- senvolvimento Municipal - FDM:
+**Art. 32** - Constituirão recursos do Fundo de Apoio ao Desenvolvimento Municipal - FDM:
 
 I - dotação do Governo do Estado, consignada anualmente no orçamento, e crédito adicionais que lhe sejam destinados;
 
@@ -53,7 +53,7 @@ Ar t. 4• - O Ga bin ete do Pla nej am ent o e Açã o Go ver nam en- tal - GAP
 
 l - FDM.
 
-Pa rág raf o Ún ico - Ca ber á ao IDEME, a tít ulo de tax a de adm ini str açã o, o equ iva len te a 5% (ci nco po r cen to) do tot al de re- cur sos do FDM.
+Pa rág raf o Ún ico - Ca ber á ao IDEME, a tít ulo de tax a de adm ini str açã o, o equ iva len te a 5% (ci nco po r cen to) do tot al de recur sos do FDM.
 
 Ar t. 5• - O Ban co do Est ado da Pa raí ba S.A . - PARAIBAN atu ará com o Ag ent e Fin anc eir o e fie l de po sit ári o dos rec do de Ap oio ao De sen vol vim urs os do Fu~ ent o Mu nic ipa l - FDM enq uan zad a a sua lib era ção par a to não au tor i- uti liz aç ão .
 
@@ -65,7 +65,7 @@ Ar t. 7• - O Po der Ex ecu tiv o dis cip lin ará , em reg ula me n- to a ser 
 
 as atri bui çõe s e resp ons abil idad es par a sua ope raci ona liza ção .
 
-Art . 8º - Est a Lei ent rará em vig or na dat a de sua pu- blic açã o, revo gad as as disp osiç ões em con trár io.
+Art . 8º - Est a Lei ent rará em vig or na dat a de sua public açã o, revo gad as as disp osiç ões em con trár io.
 
 PALÁCIO DO GOVERNO DO ESTADO DA PAR AIBA, em João Pes soa , de outu bro de 198 8, 100 º da Proc lam ação da Rep úbli ca.
 

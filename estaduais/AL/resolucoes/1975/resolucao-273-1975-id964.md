@@ -21,4 +21,4 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decret
 
 **Art. 12** - Fica concedida ao Deputado José Tavares, uma licença de quinze (15) dias para tratamento de saúde, a partir - de 09 de maio de 1975.
 
-**Art. 29** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL • em Maceió, (5 de junho de 1975. GUILHERME PALMEIRA PRESIDENTE Publicada na Secretaria da Assembléia Legislativa Esta- dual, em Maceió, (5 de junho de 1975. EDWALDO DE MEIRA BARBOSA DIRETOR GERAL. \*MR\*
+**Art. 29** - Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA ESTADUAL • em Maceió, (5 de junho de 1975. GUILHERME PALMEIRA PRESIDENTE Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, (5 de junho de 1975. EDWALDO DE MEIRA BARBOSA DIRETOR GERAL. \*MR\*

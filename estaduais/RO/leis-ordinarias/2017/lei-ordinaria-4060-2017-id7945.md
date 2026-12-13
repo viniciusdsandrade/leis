@@ -29,23 +29,23 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia L
 
 **Art. 1°.** Fica o Poder Executivo autorizado a instituir no âmbito do Estado o Plano Estadual de Prevenção ao Suicídio.
 
-**Parágrafo único.** O Plano Estadual de Prevenção ao Suicídio tem por objetivo iden- tificar possíveis sintomas; tratar o transtorno mental e/ou psicológico que pode incluir depressão, transtorno bipolar, esquizofrenia, alcoolismo e abuso de drogas; e prover o acompanhamento de indivíduos que apresentem o perfil, minimizando a evolução dos quadros que podem chegar ao suicídio.
+**Parágrafo único.** O Plano Estadual de Prevenção ao Suicídio tem por objetivo identificar possíveis sintomas; tratar o transtorno mental e/ou psicológico que pode incluir depressão, transtorno bipolar, esquizofrenia, alcoolismo e abuso de drogas; e prover o acompanhamento de indivíduos que apresentem o perfil, minimizando a evolução dos quadros que podem chegar ao suicídio.
 
 **Art. 2°.** Fica facultada à Secretaria Estadual de Saúde o desenvolvimento do Plano Estadual de Prevenção ao Suicídio, em parceria com as Secretarias Municipais de Saúde, instituições acadêmicas, organizações da sociedade civil, organismos governamentais e não governamentais, com base nas seguintes diretrizes sem o prejuízo de outras a serem instituídas:
 
-I - promoção de palestras na semana que compreenda o dia 10 de setembro, que de- verão ser direcionadas aos profissionais de saúde, visando identificar possíveis pacientes que se enquadrem no perfil;
+I - promoção de palestras na semana que compreenda o dia 10 de setembro, que deverão ser direcionadas aos profissionais de saúde, visando identificar possíveis pacientes que se enquadrem no perfil;
 
-II - exposição com cartazes citando eventuais sintomas, alertando para possível di- agnóstico e aumentando o acesso público às informações sobre todos os aspectos da pre- venção de comportamento suicida;
+II - exposição com cartazes citando eventuais sintomas, alertando para possível diagnóstico e aumentando o acesso público às informações sobre todos os aspectos da prevenção de comportamento suicida;
 
-III - idealização de canais de atendimento aos diagnosticados, ou àqueles que se en- contram com possível sintoma de tentativa de suicídio; e 390 /Arigolândia Porto Velho|RO.
+III - idealização de canais de atendimento aos diagnosticados, ou àqueles que se encontram com possível sintoma de tentativa de suicídio; e 390 /Arigolândia Porto Velho|RO.
 
 ajor Amarante
 
 IV - direcionamento de atividades para o público alvo do programa, principalmente os mais vulneráveis, promovendo a conscientização com relação a questões de bem estar mental, comportamentos suicidas, as consequências de estresse e gestão efetiva de crise.
 
-**Art. 3º.** Fica ainda autorizado a criação de um sistema de coleta de dados integrado a Secretaria Estadual de Saúde, a fim de identificar e monitorar possíveis casos para ava- liação e cuidado promovendo a interdisciplinaridade entre os profissionais que irão atuar no segmento.
+**Art. 3º.** Fica ainda autorizado a criação de um sistema de coleta de dados integrado a Secretaria Estadual de Saúde, a fim de identificar e monitorar possíveis casos para avaliação e cuidado promovendo a interdisciplinaridade entre os profissionais que irão atuar no segmento.
 
-**Art. 4°.** As despesas decorrentes da aplicação desta Lei correrão por conta de dota- ções orçamentárias próprias, suplementadas se necessário.
+**Art. 4°.** As despesas decorrentes da aplicação desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 5°.** Esta Lei entra em vigor na data de sua publicação.
 

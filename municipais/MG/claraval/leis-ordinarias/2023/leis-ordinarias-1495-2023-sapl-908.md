@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.claraval.mg.leg.br/norma/908"
 fonte_texto: "https://sapl.claraval.mg.leg.br/ta/240/text"
 sha256_fonte: "a538ff59e02f426bc1da90daea479faddc58ab36f9782df52746df62b7031492"
-sha256_texto: "343b158dc483d734fe4e8e378e0d2d80731cc4c83a00d4a13abddb9cfb832b50"
+sha256_texto: "b9255d2615f42e448bc5f371560f1cb00706adab4f0a9d6d863516d82b66a24f"
 capturado_em_fonte: "2026-10-27T22:45:20.771057-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O Prefeito de Município de Claraval, Luiz Gonzaga Cintra, no uso de suas atribu
 
 Art. 1º.
 
-Fica o servidor público do poder legislativo municipal autorizado a ausentar- se do trabalho no dia do seu aniversário natalício, sem prejuízo de sua remuneração.
+Fica o servidor público do poder legislativo municipal autorizado a ausentar-se do trabalho no dia do seu aniversário natalício, sem prejuízo de sua remuneração.
 
 
 § 1º

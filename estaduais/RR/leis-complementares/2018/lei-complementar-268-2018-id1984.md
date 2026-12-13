@@ -209,7 +209,7 @@ Palácio Senador Hélio Campo$ 7
 
 I - pela morte do pensionista;
 
-II - para filho, inclusive os enteados, até 21 (vint- e um) anos de idade ou, se estiver cursando graduação em nível superior, até 24 (vinte e quatr •) anos ou, se inválido, de qualquer idade;
+II - para filho, inclusive os enteados, até 21 (vinte um) anos de idade ou, se estiver cursando graduação em nível superior, até 24 (vinte e quatr •) anos ou, se inválido, de qualquer idade;
 
 III - para filho ou irmão inválido, pela cessação d. invalidez;
 
@@ -287,7 +287,7 @@ Palácio Senador Hélio Campos
 
 **Art. 14.** Considera-se como tempo de efetivo serviço, para fins do art. 6°, inciso III da EC n° 41/2003, o tempo de contribuição em empresas públ. as e sociedades de economia mista para os fins de aposentadoria.
 
-**Art. 15.** Esta Lei Complementar entra em vigor n: data da sua publicação, revogando- se todas as disposições em contrário.
+**Art. 15.** Esta Lei Complementar entra em vigor n: data da sua publicação, revogando-se todas as disposições em contrário.
 
 Palácio Senador Hélio Campos, 12 de junho de 2118.
 

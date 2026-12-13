@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - Fica o Poder Executivo autorizado a abrir o crédito especial de ($ 800.000 (oitocentos mi]. cruzeiros), destinado a atender às despe sas de indenização de prejuizos causados no automóvel "Volkswagen", placa 53.33 PB, de propriedade, que era, da falecida Maria da Conceição Coutinho de Quei - roz, danificado pela camioneta oficial, chapa 80-033-SPE-PB, do Tribunal de Justiça do Estado, tudo conforme consta do processo CCQ/1212/64.
 
-**Art. 28** - A presente Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, em João Pegsoa, 22 de de 1965; 778 da Proclanação da Repúblion Dezembro ediă
+**Art. 28** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, em João Pegsoa, 22 de de 1965; 778 da Proclanação da Repúblion Dezembro ediă
 
 PUBLICADO NO D ORCIAL DESTA DATA / 13.6 Г Em 28, 12

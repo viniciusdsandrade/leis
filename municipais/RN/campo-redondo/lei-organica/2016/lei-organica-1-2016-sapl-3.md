@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.camporedondo.rn.leg.br/norma/3"
 fonte_texto: "https://sapl.camporedondo.rn.leg.br/media/sapl/public/normajuridica/2016/3/lei_organica_municipal_001_2016_0000001_1.pdf"
 sha256_fonte: "9b08eea456671ce2556067eaaaea7e5c3ad1ed1a11b57025e8d6c63ec716d359"
-sha256_texto: "289573685f11eea6fb850278e81980e89961a42513599f4593990edff7e10fbe"
+sha256_texto: "d420cc48293adb97a10d84e1c86e12990cbefe8b15ab40260f19cb99ed46c981"
 baixado_em: "2026-10-15"
 ---
 
@@ -468,7 +468,7 @@ XX – solicitar intervenção do Estado no Município em conformidade com a Con
 
 **§ 2º** Independentemente da convocação a que se refere o inciso XIII, poderá qualquer autoridade municipal prestar esclarecimentos ou solicitar providências legislativas em hora e dia designados pela Câmara para ouvi-la.
 
-**§ 3º** É fixado em quinze dias, prorrogável por igual período, desde que solicitado e devidamente justificado, o prazo para que os pedidos de informação de que trata o inciso XIV deste artigo sejam atendidos, importando em infração político- administrativa do Prefeito a informação falsa, a recusa ou o não cumprimento do prazo.
+**§ 3º** É fixado em quinze dias, prorrogável por igual período, desde que solicitado e devidamente justificado, o prazo para que os pedidos de informação de que trata o inciso XIV deste artigo sejam atendidos, importando em infração político-administrativa do Prefeito a informação falsa, a recusa ou o não cumprimento do prazo.
 
 **§ 4º** Havendo alteração do número de habitantes, apurada por órgão federal competente, após a fixação dos subsídios de que trata o inciso XVII deste artigo, poderá, por iniciativa da Mesa Executiva da Câmara e mediante lei ordinária, ser alterado o valor dos subsídios dos Vereadores de acordo com os limites estabelecidos no artigo 29, VI, da Constituição Federal, e atendidos os demais dispositivos constitucionais.
 
@@ -1602,7 +1602,7 @@ X – a transferência voluntária de recursos e a concessão de empréstimos, m
 
 **§ 4º** É permitida a vinculação de receitas próprias geradas pelos impostos a que se refere o artigo 93 e dos recursos de que trata o artigo 96 desta Lei, para a prestação de garantia ou contra garantia à União e para pagamento de débitos para com esta.
 
-**Art. 105.** Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados à Câmara Municipal, ser- lhe-ão entregues até o dia vinte de cada mês, na forma de lei complementar federal.
+**Art. 105.** Os recursos correspondentes às dotações orçamentárias, compreendidos os créditos suplementares e especiais, destinados à Câmara Municipal, ser-lhe-ão entregues até o dia vinte de cada mês, na forma de lei complementar federal.
 
 **Art. 106.** A despesa com pessoal ativo e inativo do Município não poderá exceder os limites estabelecidos em lei complementar federal.
 
@@ -2248,7 +2248,7 @@ II - o desenvolvimento e repasse de novas metodologias e tecnologias para aprimo
 
 #### CAPÍTULO VI Do Ambiente
 
-**Art. 179.** Todos têm direito ao ambiente saudável e ecologicamente equilibrado — bem do uso comum do povo e essencial à adequada qualidade de vida —, impondo-se ao Poder Público Municipal e à coletividade o dever de defendê-lo e preservá- lo para o benefício da atual e das futuras gerações.
+**Art. 179.** Todos têm direito ao ambiente saudável e ecologicamente equilibrado — bem do uso comum do povo e essencial à adequada qualidade de vida —, impondo-se ao Poder Público Municipal e à coletividade o dever de defendê-lo e preservá-lo para o benefício da atual e das futuras gerações.
 
 **§ 1º** Para assegurar a efetividade desse direito, incumbe ao Poder Público:
 
@@ -2338,7 +2338,7 @@ III - controle de vetores sob a óptica da proteção à saúde pública.
 
 **Art. 188.** O Município instituirá, isoladamente ou em conjunto com o Estado, e com a participação popular, programa de saneamento urbano e rural com o objetivo de promover a defesa preventiva da saúde pública, respeitada a capacidade de suporte do ambiente aos impactos causados e as diretrizes estabelecidas no Plano Diretor municipal.
 
-**§ 1º** As prioridades e a metodologia das ações de saneamento deverão nortear- se pela avaliação do quadro sanitário da área a ser beneficiada, devendo ser o objetivo principal das ações a reversão e a melhoria do perfil epidemiológico.
+**§ 1º** As prioridades e a metodologia das ações de saneamento deverão nortear-se pela avaliação do quadro sanitário da área a ser beneficiada, devendo ser o objetivo principal das ações a reversão e a melhoria do perfil epidemiológico.
 
 **§ 2º** O Município desenvolverá mecanismos institucionais que compatibilizem as ações de saneamento básico, de habitação, de desenvolvimento urbano, de preservação do ambiente e de gestão dos recursos hídricos e buscará integração com outros municípios nos casos que exigirem ações conjuntas.
 

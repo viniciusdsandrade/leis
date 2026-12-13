@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei8469.doc); promulgaçã
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/8469/2002"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f761b9d90a7011be5c3cae80814"
 sha256_fonte: "0dd85477dbc622bef1d10f253b37982457115ae9120523d086e8ba6c7eed9003"
-sha256_texto: "f10f749ff81bcf0123c7175a7aa9b83c710a29f7ba8f426c534e345a8d7e23ff"
+sha256_texto: "372941bf56537a0c30fb475ccc2cc79d64472de5f0c765fcb7a3872a5962a8a8"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -123,7 +123,7 @@ VI - remanejar os créditos orçamentários consignados entre as unidades admini
 
 **Art. 11** - O Executivo divulgará, antes do início da execução orçamentária de 2003, o quadro geral das receitas e o detalhamento das despesas, especificando, por projetos e atividades, os elementos de despesas e respectivos desdobramentos, com os valores corrigidos na forma do disposto nos arts. 4º e 5º desta Lei.
 
-**Parágrafo único** - Serão divulgados bimestralmente, conforme quadros do Anexo III desta Lei, demonstrativo de acompanhamento da execução orçamen-tária, contendo as receitas e as despesas no período, da seguinte forma:
+**Parágrafo único** - Serão divulgados bimestralmente, conforme quadros do Anexo III desta Lei, demonstrativo de acompanhamento da execução orçamentária, contendo as receitas e as despesas no período, da seguinte forma:
 
 I - em relação às receitas correntes, às receitas de capital e à receita total sintéticas serão especificados os valores :
 

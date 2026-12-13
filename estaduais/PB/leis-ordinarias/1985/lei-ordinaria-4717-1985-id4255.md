@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 3º** - A área de que trata a presente Lei reverte rá ao patrimônio do Estado, caso o IPEP não inicie a construção, a que se refere o artigo precedente, no prazo de 01 (um) ano.
 
-**Art. 4º** - Fica a Procuradoria Geral do Estado, atra- vés da Unidade de Processo Patrimonial, autorizada a promover todos os atos necessários à efetivação da presente doação.
+**Art. 4º** - Fica a Procuradoria Geral do Estado, através da Unidade de Processo Patrimonial, autorizada a promover todos os atos necessários à efetivação da presente doação.
 
 **Art. 58** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

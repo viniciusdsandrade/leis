@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.arturnogueira.sp.leg.br/norma/5070"
 fonte_texto: "https://sapl.arturnogueira.sp.leg.br/media/sapl/public/normajuridica/2026/5070/emenda_loman_009.pdf"
 sha256_fonte: "f8431a0fdd24965cf4d73034b0c50bb26ed463d9bcda36cf587eb7a3a629fd66"
-sha256_texto: "fb6f2b71a4a4681e8107d2dae78d8854d6801bcfc9e949ddd41cb681477a9b66"
+sha256_texto: "1050622d32cdad8b62f4f82a2e6d95410a9f3c52d0c60133119d920f26e71c09"
 baixado_em: "2026-10-15"
 ---
 
@@ -41,5 +41,5 @@ III - ocorrendo a vacância faltando seis meses para o fim do mandato, far-se-á
 
 1316 RABALHO E PROCE
 
-**Art. 4°.** Esta emenda à Lei Orgânica entrará em vigor na data de sua publicação, revogando as disposições em contrário. Câmara Municipal de Artur Nogueira, em 6 de outubro de 2026. mdega VEREADOR ANDERSON HENRIQUE TELES DOS REIS Presidente da Câmara Municipal VEREADOR RICARDO RIELI DUZZI 1° Secretário VEREADOR JOSÉ PÉDRO DE JESUS PAES 2° Secretário Autor do Projeto de Emenda à LOMAN n° 002/2026: Vereadores Anderson Henri- que Teles dos Reis, João Batista Santos Dias, Guilherme José Carlini, Cícero Fran- cisco de Oliveira, Cristina Alves Ferreira Cruz, Dailton Silva Barbosa, Milton Bar- bosa Santos, Amarildo Boer, Ricardo Rieli Duzzi, José Pedro de Jesus Paes e Ti- ago Froner Vigna. Publicado no SAPL - Serviço de Apoio ao Processo Legislativo da Câmara Municipal (https://sapl.arturnogueira.sp.leg.br/) na data supra. RODRIGO CESAR BAÇO Chefe de Divisão de Secretaria
+**Art. 4°.** Esta emenda à Lei Orgânica entrará em vigor na data de sua publicação, revogando as disposições em contrário. Câmara Municipal de Artur Nogueira, em 6 de outubro de 2026. mdega VEREADOR ANDERSON HENRIQUE TELES DOS REIS Presidente da Câmara Municipal VEREADOR RICARDO RIELI DUZZI 1° Secretário VEREADOR JOSÉ PÉDRO DE JESUS PAES 2° Secretário Autor do Projeto de Emenda à LOMAN n° 002/2026: Vereadores Anderson Henrique Teles dos Reis, João Batista Santos Dias, Guilherme José Carlini, Cícero Francisco de Oliveira, Cristina Alves Ferreira Cruz, Dailton Silva Barbosa, Milton Barbosa Santos, Amarildo Boer, Ricardo Rieli Duzzi, José Pedro de Jesus Paes e Tiago Froner Vigna. Publicado no SAPL - Serviço de Apoio ao Processo Legislativo da Câmara Municipal (https://sapl.arturnogueira.sp.leg.br/) na data supra. RODRIGO CESAR BAÇO Chefe de Divisão de Secretaria
 

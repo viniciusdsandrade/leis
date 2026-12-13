@@ -21,11 +21,11 @@ LEI N° 2.882 , de 30 de de 19 62 julho Dispõe sôbre favores fiscais a Coopera
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - As Cooperativas de produção, consumo e crédito, organizadas, em funcionamento ou as que vierem a ser constitufdas na Pa- rafba, quando devidamente criadas na for ma da legislação federal vigent e e registradas nos órgãos competentes, gozarão, nos termos do art. 103, da Constituição Estadual, da isenção de todos os impostos estaduais, dentro de normas fixadas nesta Lei.
+**Art. 12** - As Cooperativas de produção, consumo e crédito, organizadas, em funcionamento ou as que vierem a ser constitufdas na Parafba, quando devidamente criadas na for ma da legislação federal vigent e e registradas nos órgãos competentes, gozarão, nos termos do art. 103, da Constituição Estadual, da isenção de todos os impostos estaduais, dentro de normas fixadas nesta Lei.
 
 **Art. 2º** - As vantagens desta Lei se estendem às coopera tivas exclusivamente de natureza civil, classificadas no art. 38, da Lei Fe deral n° 22,239, de 19.12.1932, Art, 3º - A tódas as cooperativas, exceto as consideradas como sociedades mercantis, referidas no art. 38, da Lei citada acima, con cede o Estado, os seguintes favores, a título de fomento ao cooperativis - mo:
 
-a) isenção de selos, taxas e emolumentos, para legaliza - ção de seus atos, contratos, requerimentos, livros de escrituração e docu- mentos;
+a) isenção de selos, taxas e emolumentos, para legaliza - ção de seus atos, contratos, requerimentos, livros de escrituração e documentos;
 
 PUBLICADO NO D. OFICIAL DESTA\_DATA 7\_11762 Em 31 /
 
@@ -43,7 +43,7 @@ a) vendam exclusivarente aos seus associados;
 
 b) as vendas sejam feitas dentro dos limites fixados nos res pectivos estatutos sociais. Parágrafo únicê - Uma wez não obedecidas os limites de vendas estabelecidas nos estatutos, recairão os impostos devidos sobre os excessos de vendas, o que se apurará no final de cada exercício.
 
-c) mantenham sistematicamente e atualizada a escrituração das suas vendas, de modo a facilitar a fiscalização do Estado. Art, 69 - As cooperativas de crédito, os Bancos e Caixas Rurais somente gozarão os favores desta Lei se derarem exclusivamente com seus associados, exceto quanto a depósitos, e dentro dos limites fixados pelos estatutos, ou que realizarem mais de 2/3 de suas operações de crédi- to ativo com pequenos agricultores domiciliados no Estado, ou com outras cooperativas. Art, 79 - Para os efeitos fiscais, as cooperativas mistas, as cooperativas centrais e as federações de cooperativas, ficam sujeitas às mesmas prerrogativas e obrigações estabelecidas na presente Lel, devendo manter escrituração em separado, para cada setor de atividades a que dediquem.
+c) mantenham sistematicamente e atualizada a escrituração das suas vendas, de modo a facilitar a fiscalização do Estado. Art, 69 - As cooperativas de crédito, os Bancos e Caixas Rurais somente gozarão os favores desta Lei se derarem exclusivamente com seus associados, exceto quanto a depósitos, e dentro dos limites fixados pelos estatutos, ou que realizarem mais de 2/3 de suas operações de crédito ativo com pequenos agricultores domiciliados no Estado, ou com outras cooperativas. Art, 79 - Para os efeitos fiscais, as cooperativas mistas, as cooperativas centrais e as federações de cooperativas, ficam sujeitas às mesmas prerrogativas e obrigações estabelecidas na presente Lel, devendo manter escrituração em separado, para cada setor de atividades a que dediquem.
 
 -З-
 
@@ -55,8 +55,8 @@ c) mantenham sistematicamente e atualizada a escrituração das suas vendas, de 
 
 **Art. 10** - As cooperativas em geral, mesmo quando favoreci das pelas isenções previstas nesta Lei, estão sujeitas em qualquer tempo, à fiscalização da Secretaria das Finanças, a qual, apurando que não estão sen do respeitadas as determinações legais ou que está havendo desvirtuamento de suas finalidades estatutárias, mediante processo regular, ouvido o Departa
 
--4- mento de Assistência ao Cooperativismo, passará a cobrar os impostos e taxas a que estão sujeitos, neste Estado, os comerciantes do mesmo ra- mo, acrescidos das multas regulamentares, o mesmo ocorrendo com os tributos municipais que no caso couberem,
+-4- mento de Assistência ao Cooperativismo, passará a cobrar os impostos e taxas a que estão sujeitos, neste Estado, os comerciantes do mesmo ramo, acrescidos das multas regulamentares, o mesmo ocorrendo com os tributos municipais que no caso couberem,
 
 **Art. 11** - Fica revogado o Decreto nº 1.338, de 6 de mar ço de 1939, bem assim qualquer outra disposição que contrarie o estabele cido nesta Lei.
 
-**Art. 12** - A presente Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Parafba, em João Pes- soa, 30 de julho de 1962; 749 da Proclamação da República.
+**Art. 12** - A presente Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Parafba, em João Pessoa, 30 de julho de 1962; 749 da Proclamação da República.

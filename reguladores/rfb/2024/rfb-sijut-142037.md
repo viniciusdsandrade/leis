@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142037
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142037/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142037"
-sha256_texto: "8fe96599be661c65662901bc9fcd900dacbd6c613b5065028cad7213e268434d"
+sha256_texto: "12d2a3d7c48fdf17655d3c3c30a8e54ef553307e10f20daaaa6870d710b4fcad"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98365, de 25 de outubro de 2024
@@ -60,7 +60,7 @@ a) Os artigos das posições 73.07, 73.12, 73.15, 73.17 ou 73.18, bem como os ar
 
 12. As Nesh da referida posição esclarecem: A.- PARAFUSOS PARA METAIS, PARAFUSOS PARA MADEIRA, PINOS OU PERNOS, PORCAS E TIRA-FUNDOS Normalmente, todos estes artigos se apresentam roscados, quando acabados, exceto alguns pinos ou pernos que podem ser fixados por intermédio de chavetas,
 
-por exemplo. Servem para reunir entre si duas ou mais peças, de tal forma que se torne possível separá-las ulteriormente sem as danificar. Os pinos ou pernos e os parafusos para metais têm forma cilíndrica e rosca apertada e pouco inclinada; podem ser de cabeça não fendida (facetada) - fixando-se com uma chave - ou de cabeça fendida ou chanfrada. Os pinos ou pernos caracterizam- se, em geral, por não terem a haste roscada em toda a sua extensão e por penetrarem num orifício não previamente roscado, o que não acontece com os parafusos para metais; além disso, fixam-se com uma porca, o que raramente ocorre com os parafusos para metais. Incluem-se nesta posição os pinos ou pernos e parafusos para metais, de qualquer tipo e qualquer que seja a sua forma e uso, incluindo os pinos ou pernos em U, os pinos ou pernos sem cabeça, constituídos por hastes cilíndricas roscadas numa extremidade ou em toda a sua extensão, e os de hastes curtas roscadas em ambas as extremidades. As porcas são peças complementares para fixar os pinos ou pernos nas peças que se pretendem reunir; podem ser facetadas, com orelhas, borboletas, etc. e são geralmente roscadas em toda a sua extensão; utilizam-se por vezes com contraporcas. Cabem também neste grupo os esboços de pinos ou pernos e de porcas que consistem geralmente em artigos não roscados.
+por exemplo. Servem para reunir entre si duas ou mais peças, de tal forma que se torne possível separá-las ulteriormente sem as danificar. Os pinos ou pernos e os parafusos para metais têm forma cilíndrica e rosca apertada e pouco inclinada; podem ser de cabeça não fendida (facetada) - fixando-se com uma chave - ou de cabeça fendida ou chanfrada. Os pinos ou pernos caracterizam-se, em geral, por não terem a haste roscada em toda a sua extensão e por penetrarem num orifício não previamente roscado, o que não acontece com os parafusos para metais; além disso, fixam-se com uma porca, o que raramente ocorre com os parafusos para metais. Incluem-se nesta posição os pinos ou pernos e parafusos para metais, de qualquer tipo e qualquer que seja a sua forma e uso, incluindo os pinos ou pernos em U, os pinos ou pernos sem cabeça, constituídos por hastes cilíndricas roscadas numa extremidade ou em toda a sua extensão, e os de hastes curtas roscadas em ambas as extremidades. As porcas são peças complementares para fixar os pinos ou pernos nas peças que se pretendem reunir; podem ser facetadas, com orelhas, borboletas, etc. e são geralmente roscadas em toda a sua extensão; utilizam-se por vezes com contraporcas. Cabem também neste grupo os esboços de pinos ou pernos e de porcas que consistem geralmente em artigos não roscados.
 
 13. Diante do exposto, entende-se que a mercadoria em questão deve se classificar na posição 73.18, que se divide nas seguintes subposições de 1º nível: 7318.1 - Artigos roscados:
 
@@ -70,7 +70,7 @@ por exemplo. Servem para reunir entre si duas ou mais peças, de tal forma que s
 
 7318.21.00 -- Arruelas (anilhas) de pressão e outras arruelas (anilhas) de segurança 7318.22.00 -- Outras arruelas (anilhas) 7318.23.00 -- Rebites 7318.24.00 -- Chavetas e contrapinos ou troços 7318.29.00 -- Outros
 
-15. Visto que o produto não se enquadra nos textos das subposições 7318.21 a 7318.24, resta- lhe a subposição de 2º nível residual, 7318.29, que não possui desdobramentos regionais, resultando no código NCM 7318.29.00. 16. Por fim, cabe ressaltar que a Solução de Consulta não convalida informações apresentadas pelo consulente, conforme o art. 46, da IN RFB nº 2.057, de 2021. Portanto, para a adoção do código supracitado, é necessária a devida correlação das características determinantes da mercadoria com
+15. Visto que o produto não se enquadra nos textos das subposições 7318.21 a 7318.24, resta-lhe a subposição de 2º nível residual, 7318.29, que não possui desdobramentos regionais, resultando no código NCM 7318.29.00. 16. Por fim, cabe ressaltar que a Solução de Consulta não convalida informações apresentadas pelo consulente, conforme o art. 46, da IN RFB nº 2.057, de 2021. Portanto, para a adoção do código supracitado, é necessária a devida correlação das características determinantes da mercadoria com
 
 a descrição contida na respectiva ementa.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/1642"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2000/1642/1642_texto_integral.pdf"
 sha256_fonte: "5b4385b200bf1314d31fc52f36052bf7d2bbfee0723fca1f1a16f115036a5905"
-sha256_texto: "967fabd9cfa8e86475fa3d93a754a6930c17f7efdd7f5f8d6e1b855a37eef3e5"
+sha256_texto: "bb09d01acc610ed85111e9c01b5c73efc392737a2906ba76ede7584101b433a8"
 baixado_em: "2026-10-22"
 ---
 
@@ -35,7 +35,7 @@ III – receber, analisar e remeter ao F.N.D.E., com parecer conclusivo, as pres
 
 IV – realizar campanhas educativas de esclarecimento sobre alimentação;
 
-V – realizar estudos a respeito de hábitos alimentares locais, levando-os em conta quando da elaboração dos cardápios para a merenda escolar, que deverá dar preferência aos produtos semi- elaborados e in natura.
+V – realizar estudos a respeito de hábitos alimentares locais, levando-os em conta quando da elaboração dos cardápios para a merenda escolar, que deverá dar preferência aos produtos semi-elaborados e in natura.
 
 **§ 1º** – A execução das proposições estabelecidas pelo Conselho de Alimentação Escolar ficará a cargo da Secretaria Municipal de Educação.
 

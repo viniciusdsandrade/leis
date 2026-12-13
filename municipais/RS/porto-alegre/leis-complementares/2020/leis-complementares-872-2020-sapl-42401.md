@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 19.0.000147730
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/42401"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2020/42401/lc_872_com_e_sem_veto.pdf"
 sha256_fonte: "27da6f9c52bb78cedb5beaeae0703abc7687544d2111ebf37793bfbd9af470d8"
-sha256_texto: "73f93cfff56b46b78a614a25229971f62d0936af3be42580a618336a2b986ca6"
+sha256_texto: "1d61548c2136a2a6ed0d6597370c92a09eb43b3c630be56c8ccdcab0a60f4948"
 baixado_em: "2026-10-28"
 ---
 
@@ -723,7 +723,7 @@ PRODUÇÃO MAIS LIMPA (P+L) – aplicação contínua de uma estratégia econôm
 
 RESERVATÓRIOS DE GEE – componentes do sistema climático, no qual ficam armazenados gases de efeito estufa ou seu precursor.
 
-RESILIÊNCIA – capacidade de um sistema absorver perturbações e reorganizar- se, enquanto está sujeito a forças de mudança, sendo capaz de manter o essencial das suas funções, estrutura, identidade e retroalimentações. Processo que conecta um rol de capacidades adaptativas para uma trajetória positiva de funcionamento e adaptação depois de um distúrbio.
+RESILIÊNCIA – capacidade de um sistema absorver perturbações e reorganizar-se, enquanto está sujeito a forças de mudança, sendo capaz de manter o essencial das suas funções, estrutura, identidade e retroalimentações. Processo que conecta um rol de capacidades adaptativas para uma trajetória positiva de funcionamento e adaptação depois de um distúrbio.
 
 RESILIÊNCIA COMUNITÁRIA – habilidade de indivíduos e comunidades de lidarem com um estado de estresse contínuo e de longo termo, conseguindo suportar choques externos na sua infraestrutura social, encontrando forças e recursos internos desconhecidos para sua organização, adaptação e enfrentamento dessas ameaças, tanto antes como durante os momentos de urgência.
 

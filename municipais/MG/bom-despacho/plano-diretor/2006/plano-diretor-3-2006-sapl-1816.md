@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.bomdespacho.mg.leg.br/norma/1816"
 fonte_texto: "https://sapl.bomdespacho.mg.leg.br/ta/103/text"
 sha256_fonte: "603a1069eb6ce1bf4d353455763fbf87729842d2607f47682e69aec8fdf889c5"
-sha256_texto: "6a5aaf40b925ea255bb360621bc518c592e52fe54b9d163e6f4b0dc8bf115364"
+sha256_texto: "7a16535d51ac01692cf25a42ef3440cd58c2640a1840c4f38b33c952656096c7"
 capturado_em_fonte: "2026-10-27T19:31:05.006386-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -35,7 +35,7 @@ revogada: null
 
 Art. 1º.
 
-Fica instituído o Plano Diretor de Bom Despacho, como instrumento orientador e normativo dos processos de transformação do Município nos aspectos políticos, sócio- econômicos, físico-ambientais e administrativos.
+Fica instituído o Plano Diretor de Bom Despacho, como instrumento orientador e normativo dos processos de transformação do Município nos aspectos políticos, sócio-econômicos, físico-ambientais e administrativos.
 
 
 Art. 2º.
@@ -73,7 +73,7 @@ garantia de condições para um desenvolvimento socialmente justo, economicament
 
 V –
 
-combate às causas da pobreza e a redução das desigualdades sociais, assegurando- se a todos, acesso aos recursos, infra-estruturas e serviços públicos que lhes proporcionem meios físicos e psicossociais indispensáveis à conquista de sua própria autonomia;
+combate às causas da pobreza e a redução das desigualdades sociais, assegurando-se a todos, acesso aos recursos, infra-estruturas e serviços públicos que lhes proporcionem meios físicos e psicossociais indispensáveis à conquista de sua própria autonomia;
 
 
 VI –
@@ -118,7 +118,7 @@ promover a adequada distribuição e assegurar o suprimento de infra-estruturas 
 
 VII –
 
-garantir a justa distribuição dos ônus e benefícios das obras e serviços de infra- estrutura;
+garantir a justa distribuição dos ônus e benefícios das obras e serviços de infra-estrutura;
 
 
 VIII –
@@ -757,7 +757,7 @@ incluir as famílias carentes em programas governamentais e não governamentais 
 
 III –
 
-promover programas que visem o bem-estar das crianças, dos adolescentes, dos idosos, dos portadores de necessidades especiais, dos portadores de doenças infecto- contagiosas e dos toxicômanos;
+promover programas que visem o bem-estar das crianças, dos adolescentes, dos idosos, dos portadores de necessidades especiais, dos portadores de doenças infecto-contagiosas e dos toxicômanos;
 
 
 IV –
@@ -943,7 +943,7 @@ apoiar a divulgação das atividades e eventos esportivos e recreativos;
 
 VII –
 
-descentralizar e democratizar a gestão e as ações em esportes e lazer, valorizando- se as iniciativas e os centros comunitários dos bairros;
+descentralizar e democratizar a gestão e as ações em esportes e lazer, valorizando-se as iniciativas e os centros comunitários dos bairros;
 
 
 VIII –
@@ -1868,7 +1868,7 @@ assegurar transparência nas ações administrativas e financeiras, inclusive me
 
 Art. 41.
 
-A política de participação popular objetiva valorizar e garantir o envolvimento dos munícipes, de forma organizada, na gestão pública e nas atividades políticas e sócio- culturais da comunidade.
+A política de participação popular objetiva valorizar e garantir o envolvimento dos munícipes, de forma organizada, na gestão pública e nas atividades políticas e sócio-culturais da comunidade.
 
 
 Parágrafo único

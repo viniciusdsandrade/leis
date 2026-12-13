@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/148324
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148324/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "148324"
-sha256_texto: "4219a9816295941fd184612428247f802e3f23a985be64f33e236bf99c88654b"
+sha256_texto: "cb393ef162daa7fac1e0239a89f47b546f1d2aa9f795a8ce1ae77c4d4631fd80"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Interna Cosit nº 5, de 11 de dezembro de 2025
@@ -345,7 +345,7 @@ ao sigilo.
 
 33. Situação diversa se aplica em relação ao histórico das empresas em que determinada pessoa física figurou como sócia ou administradora, com a indicação das datas de entrada e saída em cada sociedade. Neste caso, seu atendimento demandaria a apresentação de listagem consolidada e abrangente que extrapola a simples consulta a registros públicos disponíveis ao requerente, exigindo a compilação de dados dispersos. Tal informação não se encontra disponível de forma direta em consulta aos documentos societários registrados nas Juntas Comerciais, de modo que a extração de tais dados exigiria trabalhos adicionais de análise e consolidação de informações, configurando um esforço desproporcional e desvinculado da finalidade da RFB, e em afronta ao dever de sigilo funcional previsto no art. 116, inciso VIII, da Lei nº 8.112, de 1990.
 
-34. Além disso, a divulgação de tais consolidações permitiria, por meio de cruzamento e associação com outras informações acessíveis publicamente, inferir a capacidade econômico- financeira da pessoa física, o que atrai a proteção ao sigilo fiscal previsto no art. 198 do CTN.
+34. Além disso, a divulgação de tais consolidações permitiria, por meio de cruzamento e associação com outras informações acessíveis publicamente, inferir a capacidade econômico-financeira da pessoa física, o que atrai a proteção ao sigilo fiscal previsto no art. 198 do CTN.
 
 CONCLUSÃO
 

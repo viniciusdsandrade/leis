@@ -22,9 +22,9 @@ Altera as faixas constantes da transacao PESP550 do Sistema de Informacoes Banco
 
 Tendo em conta as disposicoes contidas no artigo 2. da Circular n. 2.644, de 29.11.95, comunicamos que:
 
-I - fica mantido em R! 299,99 (duzentos e noventa e nove reais e noventa e nove centavos) o valor limite dos cheques tro- cados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis (SCCOP);
+I - fica mantido em R! 299,99 (duzentos e noventa e nove reais e noventa e nove centavos) o valor limite dos cheques trocados nas sessoes especificas do Servico de Compensacao de Cheques e Outros Papeis (SCCOP);
 
-II - as faixas constantes da transacao PESP550 do Sis- tema de Informacoes Banco Central (SISBACEN), a partir da data-base de 06.12.99, compreenderao os seguintes valores em R!:
+II - as faixas constantes da transacao PESP550 do Sistema de Informacoes Banco Central (SISBACEN), a partir da data-base de 06.12.99, compreenderao os seguintes valores em R!:
 
 a) faixa 1: de 0,01 a 89,99;
 
@@ -46,9 +46,9 @@ i) faixa 9: de 10.000,00 a 24.999,99;
 
 j) faixa 10: a partir de 25.000,00.
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
-3. Fica revogada a Carta-Circular n. 2.825, de 2 de de- zembro de 1998.
+3. Fica revogada a Carta-Circular n. 2.825, de 2 de dezembro de 1998.
 
 Brasilia, 01 de dezembro de 1999.
 

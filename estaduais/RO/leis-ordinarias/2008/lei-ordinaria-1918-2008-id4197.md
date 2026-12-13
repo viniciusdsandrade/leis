@@ -511,7 +511,7 @@ Ali. 41. São vedados quaisquer procedimentos pelos ordenadores de despesa que v
 
 -y
 
-**Parágrafo único.** A contabilidade registrará os atos e fatos relativos à gestão orçamentário- financeira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
+**Parágrafo único.** A contabilidade registrará os atos e fatos relativos à gestão orçamentário-financeira efetivamente ocorrida, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
 
 **Art. 42.** Para fins de apreciação da proposta orçamentária, do acompanhamento e da fiscalização orçamentária a que, ~~erefere o artigo 135, § 1Q, da Constituição Estadual, será assegurado, à comissão responsável, o acesso irrestrito, para fins de consulta, ao SIAFEM.
 

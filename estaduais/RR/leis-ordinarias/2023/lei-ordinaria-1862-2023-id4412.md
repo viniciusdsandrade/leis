@@ -23,7 +23,7 @@ Faço saber que a ASSEMBLEIA LEG]SLAT]VA ])O ESTADO DE RORAIMA aprovou, o Govema
 
 Art. I' Será instituída, no âmbito do Estado, a meia entrada para o ingresso em estabelecimentos e/ou casas de diversões, praças esportivas ou similares, que promovam espetáculosde lazer, entretenimento e difusão cultural aos policiais militares, civis, bombeiros militares e policiais penais.
 
-**Parágrafo único.** Para efetivos desta lei, considera-se-á como casa de diversões ou estabelecimentos que realizem espetáculosmusicais, artístico, circense, teatrais, cinemato- gráficos, feiras, exposições zoológicas, pontos turísticos, estádios, atividades sociais, recreati- vas, culturais, esportivas e quaisquer outras que proporcionem lazer, cultura e entretenimento.
+**Parágrafo único.** Para efetivos desta lei, considera-se-á como casa de diversões ou estabelecimentos que realizem espetáculosmusicais, artístico, circense, teatrais, cinematográficos, feiras, exposições zoológicas, pontos turísticos, estádios, atividades sociais, recreativas, culturais, esportivas e quaisquer outras que proporcionem lazer, cultura e entretenimento.
 
 Art. 2' A Oeaê-entradacorrespondea 50% (cinquentapor cento)do valor do ingresso cobrado, sem restrição de data e horário.
 

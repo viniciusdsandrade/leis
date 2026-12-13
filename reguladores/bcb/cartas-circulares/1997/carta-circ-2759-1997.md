@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002759
 
 Esclarece sobre a submissao, ao Banco Central do Brasil, de campanhas de cap- tacao de recursos do publico.
 
-Tendo em vista as disposicoes dos arts. 2. e 3. da Re- solucao n. 1.854, de 31.07.91, esclarecemos que o Banco Central do Brasil nao analisara, por considerar inadequadas, campanhas de capta- cao de recursos do publico que contemplem a distribuicao de premios mediante sorteio, concurso ou operacao assemelhada.
+Tendo em vista as disposicoes dos arts. 2. e 3. da Resolucao n. 1.854, de 31.07.91, esclarecemos que o Banco Central do Brasil nao analisara, por considerar inadequadas, campanhas de capta- cao de recursos do publico que contemplem a distribuicao de premios mediante sorteio, concurso ou operacao assemelhada.
 
 Brasilia, 14 de agosto de 1997.
 

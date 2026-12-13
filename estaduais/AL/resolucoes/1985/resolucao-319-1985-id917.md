@@ -21,4 +21,4 @@ O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Doder Legislativo decreta
 
 **Art. 1º** - Fica aprovada a Prestação de Contas da Mesa Diretora da Assembléia Legislativa, referente ao exercício financei
 
-**Art. 2º** - Esta Resolução entrará em vigor a partir da ro de 1984. data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, Q/% de dezembro de 1985. ROBERTO TORRES Presidente Publicado na Secretaria da Assembléia Legislativa Esta- dual, am Maceió, 26 de dezembro de 1985. Diretora Geral em Exercício 'mes'
+**Art. 2º** - Esta Resolução entrará em vigor a partir da ro de 1984. data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, Q/% de dezembro de 1985. ROBERTO TORRES Presidente Publicado na Secretaria da Assembléia Legislativa Estadual, am Maceió, 26 de dezembro de 1985. Diretora Geral em Exercício 'mes'

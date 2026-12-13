@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA
 
 LEI Nº 659, de 5 de dezembro de 1951. Abre crédito especial para auxi- ljar o Conselho Regional de Desportos deste Estado.
 
-O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei:
+O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica aberto o crédito especial de $ 20 000,00 (vinte mil cruzeiros), destinado a auxiliar o Conselho Regional de Desportos dêste Estado.
 

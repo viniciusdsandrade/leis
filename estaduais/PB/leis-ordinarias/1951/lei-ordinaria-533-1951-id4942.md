@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 533, de 21 de fevereiro de 19 51. Concede pensão a viúva de ser- vidor público.
+LEI N. 533, de 21 de fevereiro de 19 51. Concede pensão a viúva de servidor público.
 
-O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decre- ta e eu sanciono a seguinte Lei: Art. lº - Fica concedida a Deolinda Targi no Belmont, Ligia da Costa Belmont e Severino da Costa Bel- mont, viúva e filhos de Augusto de Azevedo Belmont, antigo servidor público, a pensão mensal de ($ 900,00.
+O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica concedida a Deolinda Targi no Belmont, Ligia da Costa Belmont e Severino da Costa Belmont, viúva e filhos de Augusto de Azevedo Belmont, antigo servidor público, a pensão mensal de ($ 900,00.
 
-**Art. 20** - O Poder Executivo fica autoriza do a abrir, no corrente exercício, o crédito especial neces- sario ao atendimento da presente lei.
+**Art. 20** - O Poder Executivo fica autoriza do a abrir, no corrente exercício, o crédito especial necessario ao atendimento da presente lei.
 
 **Art. 38** - A presente lei entrara em vi - gôr na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de fevereiro de 1951; 632 da Proclamação da Republica. Ame
 

@@ -219,7 +219,7 @@ estudantes pode originar vínculo empregatício com a pessoa física ou com a pe
 
 **Art. 26.** Os servidores e estudantes envolvidos em atividades de prestação institucional de serviços devem comunicar ao NIT do IFG o potencial de registro de propriedade intelectual, quando for o caso.
 
-**Parágrafo único.** Na situação prevista no caput deste artigo, os servidores e os estudantes obrigam- se, na defesa do interesse institucional, a manterem sigilo das informações, como forma de garantir a proteção da propriedade intelectual com potencial de registro ou patente.
+**Parágrafo único.** Na situação prevista no caput deste artigo, os servidores e os estudantes obrigam-se, na defesa do interesse institucional, a manterem sigilo das informações, como forma de garantir a proteção da propriedade intelectual com potencial de registro ou patente.
 
 **Art. 27.** Todas as partes diretamente envolvidas na prestação institucional de serviços podem requerer termo de sigilo das informações decorrentes das atividades realizadas.
 

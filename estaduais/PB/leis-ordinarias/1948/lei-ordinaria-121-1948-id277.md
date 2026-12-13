@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 CÓPIA
 
-LEI N° 121 Reestrutura e repadroniza a Carreira de Medico do Quadro Uni- co do Estado, e da outras providen- cias. "O Presidente da Assembléia faz saber que o Po der Legislaivo do Estado decreta e promulga a seguinte lei:"
+LEI N° 121 Reestrutura e repadroniza a Carreira de Medico do Quadro Unico do Estado, e da outras providencias. "O Presidente da Assembléia faz saber que o Po der Legislaivo do Estado decreta e promulga a seguinte lei:"
 
 **Art. 18** - A Carreira de Médico, da tabela E do Quadro Ùnico do Estado, passa a ter a sua reestruturação modificada pêla seguinte forma: SITUAÇÃO ANTERIOR SITUAÇÃO NOVA Nº de cargos Classe Obs • Nº de cargos Classe Obs •
 

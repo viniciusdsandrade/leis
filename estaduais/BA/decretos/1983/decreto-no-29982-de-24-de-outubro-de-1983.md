@@ -198,7 +198,7 @@ Cláusula quarta - Ficam as Unidades da Federação mencionadas na Cláusula pri
 
 I — as empresas interessadas requeiram o benefício dentro do prazo máximo de 60 (sessenta) dias, contados da data da ratificação deste Convênio;
 
-II - o débito remanescente seja corrigido monetariamente até a data- da apresentação do requerimento.
+II - o débito remanescente seja corrigido monetariamente até a datada apresentação do requerimento.
 
 Cláusula quinta - Ficam as Unidades da Federação mencionadas na cláusula primeira autorizadas a;
 

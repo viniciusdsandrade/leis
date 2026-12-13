@@ -4,7 +4,7 @@ uf: "BA"
 tipo: "Lei Ordinária"
 numero: "2001"
 data: 1964-01-10
-ementa: "Eleva para Cr$20.000,00 a pensão conce-dida pelo Estado a MARIA ISABEL VIEIRA MACEDO."
+ementa: "Eleva para Cr$20.000,00 a pensão concedida pelo Estado a MARIA ISABEL VIEIRA MACEDO."
 versao_texto: "texto do Portal de Legislação da Bahia"
 publicacao: ""
 fonte: "https://www.legislabahia.ba.gov.br/documentos/lei-no-2001-de-10-de-janeiro-de-1964"
@@ -16,7 +16,7 @@ A MESA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DA BAHIA PROMULGA E FAZ PUBLICAR, NO
 
 LEI Nº 2.001 DE 10 DE JANEIRO DE 1964
 
-Eleva para Cr$20.000,00 a pensão conce-dida pelo Estado a MARIA ISABEL VIEIRA MACEDO.
+Eleva para Cr$20.000,00 a pensão concedida pelo Estado a MARIA ISABEL VIEIRA MACEDO.
 
 A ASSEMBLÉIA LEGISLATIVA
 

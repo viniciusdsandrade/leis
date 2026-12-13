@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.barramansa.rj.leg.br/norma/4261"
 fonte_texto: "https://sapl.barramansa.rj.leg.br/ta/1207/text"
 sha256_fonte: "0a3d223467e23ce7824bee344c42dd7e5a10eb0c30a5ed45e529b78c9e03eeba"
-sha256_texto: "f7c80224ebbcc5a954b21576dcb6a8599d964e6fe20b87e69b6a149b32b5fb74"
+sha256_texto: "20003d0b3b1719e82f31dca8f610f690d7f5927afab322de32b4c5c4903d06af"
 capturado_em_fonte: "2026-10-27T17:50:30.683003-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -32,7 +32,7 @@ LEI Nº 4348 ,DE 30 DE SETEMBRO DE 2014
 
 Art. 1º.
 
-Fica criado o'cargo de confiança, de nomenclatura "Diretor Médico da UPA Região Leste", que se trata da Unidade de Pronto Atendimento da Região Leste, vinculada à Secretaria Municipal de Saúde e que será provido por profissional de nível superior, habilitado para esse fim e perceberá remuneração equivalente aos cargos de que trata a Lei n 3492, de 4 de junho de 2004, tendo como principal atribuição a gerência técnico- administrativa e garantia de funcionamento da unidade.
+Fica criado o'cargo de confiança, de nomenclatura "Diretor Médico da UPA Região Leste", que se trata da Unidade de Pronto Atendimento da Região Leste, vinculada à Secretaria Municipal de Saúde e que será provido por profissional de nível superior, habilitado para esse fim e perceberá remuneração equivalente aos cargos de que trata a Lei n 3492, de 4 de junho de 2004, tendo como principal atribuição a gerência técnico-administrativa e garantia de funcionamento da unidade.
 
 
 Art. 2º.

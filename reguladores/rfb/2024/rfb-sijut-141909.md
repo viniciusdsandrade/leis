@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/141909
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/141909/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "141909"
-sha256_texto: "81ac4484302e526c7953d815c7113f732672e3f8567bba5d36a3f4db5d6585df"
+sha256_texto: "172db07dd1983c4ec7af60dd92121347833df97bd0254455e3df254bbfba88f0"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 285, de 25 de novembro de 2024
@@ -101,7 +101,7 @@ f) Para atender ao art. 9º, II, da IN RFB 770/07, sobre quais tipos de máquina
 
 máquinas/equipamentos de preparação da matéria prima (filtros, papéis, fumo...) que alimenta as máquinas de montagem do cigarro? E se alguma máquina tiver de ser substituída por outra de mesma função mas diferente modelo? E se essa substituição não implicar o aumento ou diminuição da capacidade de produção anterior?
 
-g) Quanto ao modo de entregar tais informações à RFB – em atenção ao art. 9º, II, da IN RFB 770/07 –, deve ser por meio de processo administrativo novo? Ou deve- se dirigir manifestação (requerimento) ao mesmo processo administrativo instaurado para o pedido de registro especial do respectivo CNPJ?
+g) Quanto ao modo de entregar tais informações à RFB – em atenção ao art. 9º, II, da IN RFB 770/07 –, deve ser por meio de processo administrativo novo? Ou deve-se dirigir manifestação (requerimento) ao mesmo processo administrativo instaurado para o pedido de registro especial do respectivo CNPJ?
 
 FUNDAMENTOS
 

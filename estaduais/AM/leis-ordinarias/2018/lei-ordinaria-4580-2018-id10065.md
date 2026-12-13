@@ -209,7 +209,7 @@ VI - assinar, com vistas à consecução dos objetivos da UGP-PADEAM, convênios
 
 VII - expedir instruções normativas necessárias ao correto desempenho das atividades;
 
-VIII - administrar e supervisionar os objetivos da UGP-PADEAM, responsabilizando- se pelo pessoal, bens e equipamentos;
+VIII - administrar e supervisionar os objetivos da UGP-PADEAM, responsabilizando-se pelo pessoal, bens e equipamentos;
 
 IX - expedir instruções normativas de competência das Subcoordenadorias e Assessorias;
 

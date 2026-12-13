@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147932
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147932/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147932"
-sha256_texto: "2e07a717be4ac279c0ebdc91d8ee4e2450b89a75a4ff0986f8a3132d22eb343f"
+sha256_texto: "719159e2ba166bebf6d499782c4dec242190ba9aee5e8cc3d18cd71c129837a6"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98380, de 14 de novembro de 2025
@@ -74,7 +74,7 @@ a mesma classificação do aparelho como um todo. Em outras palavras, a placa fi
 
 A classificação de mercadorias nas subposições de uma mesma posição é determinada, para efeitos legais, pelos textos dessas subposições e das Notas de subposição respectivas, bem como, mutatis mutandis, pelas Regras precedentes, entendendo-se que apenas são comparáveis subposições do mesmo nível. Na acepção da presente Regra, as Notas de Seção e de Capítulo são também aplicáveis, salvo disposições em contrário. (sublinhou-se)
 
-11. Neste ponto, aplica-se novamente, mutatis mutandis, a Nota 2 b) do Capítulo 90, dada a inexistência de subposição de primeiro nível específica para partes. Assim, a placa classifica- se na mesma subposição de primeiro nível apropriada ao Holter, que é a 9018.1 (“Aparelhos de eletrodiagnóstico (incluindo os aparelhos de exploração funcional e os de verificação de parâmetros fisiológicos)”).
+11. Neste ponto, aplica-se novamente, mutatis mutandis, a Nota 2 b) do Capítulo 90, dada a inexistência de subposição de primeiro nível específica para partes. Assim, a placa classifica-se na mesma subposição de primeiro nível apropriada ao Holter, que é a 9018.1 (“Aparelhos de eletrodiagnóstico (incluindo os aparelhos de exploração funcional e os de verificação de parâmetros fisiológicos)”).
 
 12. A subposição de primeiro nível 9018.1 divide-se nas subposições de segundo nível abaixo relacionadas:
 

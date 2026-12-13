@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 3.853 , de 20 de de 19 76 julho Concede o Título de Cida dão Paraibano ao Sr. Angelo Cal- mon de Sã e dã outras providên- cias.
+LEI N. 3.853 , de 20 de de 19 76 julho Concede o Título de Cida dão Paraibano ao Sr. Angelo Calmon de Sã e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

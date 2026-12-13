@@ -303,7 +303,7 @@ sessões abertas ao público, pela Comissão Estadual de Zoneamento do Estado, q
 
 § 4o- A Comissão publicará seu parecer sobre os pedidos de alteração e o colocará em local visível, para que interessados conheçam sua manifestação.
 
-§ 5o - A Comissão receberá eventuais recursos e pedidos de reconsideração relativos a seus pareceres sobre as questões mencionadas no "caput" deste artigo, no prazo de dez (10) dias úteis de sua divulgação, devendo manifestar- se no prazo de cinco (5) dias úteis do recebimento e encaminhar sua decisão ao Governador do Estado.
+§ 5o - A Comissão receberá eventuais recursos e pedidos de reconsideração relativos a seus pareceres sobre as questões mencionadas no "caput" deste artigo, no prazo de dez (10) dias úteis de sua divulgação, devendo manifestar-se no prazo de cinco (5) dias úteis do recebimento e encaminhar sua decisão ao Governador do Estado.
 
 § 6o - Caso as modificações forem acatadas e implicarem a necessidade de alteração desta Lei Complementar, o Governador do Estado encaminhará Projeto de Lei Complementari^Assembléia Legislativa do Estado.
 

@@ -21,6 +21,6 @@ LEI N° 3.883 , de 29 de de 19 76 dezembro Concede o Título de Cidadão e dã o
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica concedido o título de CIDADÃO PARAI- BANO ao compositor e cantor LUIZ CONZAGA, pelos relevantes ser- viços prestados à Paraíba e ao Brasil, como divulgador da música nordestina.
+**Art. 1°** - Fica concedido o título de CIDADÃO PARAIBANO ao compositor e cantor LUIZ CONZAGA, pelos relevantes serviços prestados à Paraíba e ao Brasil, como divulgador da música nordestina.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Palacio do Governo do Estado da Paraíba, em João Pessoa, 29 de dezembro de 1976; 88º da Proclamação da República. каши . CE Vi vetta de lis al

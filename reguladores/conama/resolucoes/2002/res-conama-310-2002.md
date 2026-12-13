@@ -23,7 +23,7 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE-CONAMA, de conformidade com as competência
 
 **Art. 1o** O manejo florestal sustentável da bracatinga (Mimosa scabrella) em florestas nativas nas áreas cobertas por vegetação secundária, nos estágios médios e avançado de regeneração no Estado de Santa Catarina, somente será admitida nos termos desta Resolução.
 
-**Art. 2o** Para os fins exclusivos desta Resolução, serão consideradas como estágio ini- cial as formações florestais de bracatinga que apresentem densidade acima de dois mil e quinhentos indivíduos de bracatinga por hectare, com DAP igual ou acima de cinco centímetros.
+**Art. 2o** Para os fins exclusivos desta Resolução, serão consideradas como estágio inicial as formações florestais de bracatinga que apresentem densidade acima de dois mil e quinhentos indivíduos de bracatinga por hectare, com DAP igual ou acima de cinco centímetros.
 
 **Parágrafo único.** Fica proibido o corte para fins de exploração de outras espécies arbóreas encontradas na área.
 
@@ -49,7 +49,7 @@ c) identificação, análise e controle dos impactos ambientais, atendendo à le
 
 d) adoção de procedimentos de exploração florestal que minimizem os danos ao ecossistema;
 
-e) existência de mecanismo de propagação por sementes que garanta a sua produção sustentada; f ) manutenção de níveis populacionais da espécie manejada de forma a assegurar a pro- teção das espécies de flora e fauna, em particular as espécies ameaçadas de extinção; 58 Portaria revogada pela Portaria MMA nº 499, de 18 de dezembro de 2002.
+e) existência de mecanismo de propagação por sementes que garanta a sua produção sustentada; f ) manutenção de níveis populacionais da espécie manejada de forma a assegurar a proteção das espécies de flora e fauna, em particular as espécies ameaçadas de extinção; 58 Portaria revogada pela Portaria MMA nº 499, de 18 de dezembro de 2002.
 
 g) estabelecimento de áreas e de retiradas máximas anuais, observando-se o ciclo de corte da espécie manejada;
 
@@ -65,11 +65,11 @@ b) manutenção de ao menos cinqüenta indivíduos reprodutivos da espécie (mat
 
 § 4o A solicitação de exploração prevista neste artigo deverá ser feita por meio do Plano de Manejo Florestal Sustentável-PMFS, e se refere somente a bracatinga.
 
-**Art. 5o** Para as formações de bracatinga que se apresentem com densidade entre mil e três mil árvores por hectare, com DAP igual ou acima de cinco centímetros, excepcio- nalmente, conforme mencionado no art. 3o, será permitido o manejo de povoamentos explorados por corte seletivo, com a exploração limitada a setenta por cento dos indiví- duos da espécie.
+**Art. 5o** Para as formações de bracatinga que se apresentem com densidade entre mil e três mil árvores por hectare, com DAP igual ou acima de cinco centímetros, excepcionalmente, conforme mencionado no art. 3o, será permitido o manejo de povoamentos explorados por corte seletivo, com a exploração limitada a setenta por cento dos indivíduos da espécie.
 
 § 1o A autorização de manejo florestal sustentável em até setenta por cento da área fica limitada às propriedades rurais de até quinze hectares ou em até cinco por cento da área total, nas demais propriedades.
 
-§ 2o A solicitação de exploração prevista neste artigo deverá ser feita por meio do Re- querimento Simplificado de Corte-RSC, constante do anexo I, e apresentado ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis-IBAMA pelo proprietário do imóvel.
+§ 2o A solicitação de exploração prevista neste artigo deverá ser feita por meio do Requerimento Simplificado de Corte-RSC, constante do anexo I, e apresentado ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis-IBAMA pelo proprietário do imóvel.
 
 **Art. 6o** Para maximizar a produtividade das formações florestais em estágio inicial que apresentem grande densidade de bracatinga (Mimosa scabrella), poderá ser efetuado o corte seletivo ou raleamento, de modo que a densidade desta espécie não supere de dois mil e quinhentos indivíduos por hectare.
 
@@ -81,7 +81,7 @@ b) manutenção de ao menos cinqüenta indivíduos reprodutivos da espécie (mat
 
 **Art. 9o** Nos casos de plantio de bracatinga (Mimosa scabrella), seja em sistema de monocultura, reflorestamentos mistos ou em sistemas agroflorestais, devidamente comprovado por meio do registro no IBAMA e posterior fiscalização, a autorização de corte será realizada a partir de uma comunicação direta ao IBAMA, seguindo o roteiro do anexo III.
 
-**Art. 10.** O PMFS, o RSC e a SS somente serão aprovados em propriedades que com- provarem, previamente:
+**Art. 10.** O PMFS, o RSC e a SS somente serão aprovados em propriedades que comprovarem, previamente:
 
 I - a averbação, manutenção e recuperação adequadas da Reserva Legal; e
 
@@ -93,7 +93,7 @@ II - manutenção e recuperação das áreas de preservação permanente e de ou
 
 § 1o A Autorização para Transporte de Produtos Florestais-ATPF será fornecida ao detentor do PMFS, do RSC ou da SS, quando este for destinatário da matéria-prima florestal, ou ao comprador que estiver registrado no IBAMA, mediante a apresentação da Declaração de Venda de Produtos Florestais-DVPF, conforme Portaria Normativa nº 125-N, de 22 de novembro de 1993, do IBAMA.
 
-§ 2o A ATPF será fornecida com os campos um a oito e quatorze a dezesseis preen- chidos, e após a expedição da Autorização para Exploração.
+§ 2o A ATPF será fornecida com os campos um a oito e quatorze a dezesseis preenchidos, e após a expedição da Autorização para Exploração.
 
 **Art. 13.** O PMFS, previsto no art. 4o, o RSC, previsto no art. 5o e a SS, prevista no art. 8o ou a comunicação de plantio, prevista no art. 9o poderão ser encaminhados para outros órgãos, no âmbito estadual ou municipal, desde que estes apresentem estrutura técnica adequada para análise, conforme regulamentação pertinente, e sejam integrantes do SISNAMA.
 
@@ -103,7 +103,7 @@ II - manutenção e recuperação das áreas de preservação permanente e de ou
 
 **Art. 15.** O IBAMA fiscalizará a execução do PMFS, do RSC e do SS, com vistas ao cumprimento desta Resolução.
 
-**Parágrafo único.** Verificadas irregularidades ou ilicitudes na execução deve o IBA- MA:
+**Parágrafo único.** Verificadas irregularidades ou ilicitudes na execução deve o IBAMA:
 
 I - diligenciar providências e aplicar as sanções cabíveis;
 
@@ -117,11 +117,11 @@ IV - representar ao respectivo conselho profissional competente em que estiver r
 
 **Art. 17.** O descumprimento do disposto nesta Resolução sujeitará os infratores às penalidades criminais e administrativas previstas na Lei nº 9.605, de 12 de fevereiro de 1998, no Decreto nº 3.179, de 21 de setembro de 1999, e em outras normas aplicáveis, sem prejuízo de reparação dos danos causados, na forma do § 1o do art. 14, da Lei nº 6.938, de 1981.
 
-**Art. 18.** As questões operacionais referentes a esta Resolução devem ser complemen- tadas através de regulamentações interinstitucionais envolvendo o IBAMA os órgãos estaduais e/ou municipais relacionados.
+**Art. 18.** As questões operacionais referentes a esta Resolução devem ser complementadas através de regulamentações interinstitucionais envolvendo o IBAMA os órgãos estaduais e/ou municipais relacionados.
 
 **Art. 19.** As autorizações concedidas nos termos desta Resolução terão validade máxima de cinco anos.
 
-**Parágrafo único.** Admite-se a renovação da autorização, preenchidos os requisitos pre- vistos nesta Resolução e demais normas aplicáveis, após comprovação pelo empreendedor do cumprimento de suas obrigações, no âmbito da autorização anterior.
+**Parágrafo único.** Admite-se a renovação da autorização, preenchidos os requisitos previstos nesta Resolução e demais normas aplicáveis, após comprovação pelo empreendedor do cumprimento de suas obrigações, no âmbito da autorização anterior.
 
 **Art. 20.** Esta Resolução entra em vigor na data de sua publicação.
 
@@ -129,7 +129,7 @@ MARCUS PESTANA - Presidente do Conselho Interino
 
 ANEXO I REQUERIMENTO SIMPLIFICADO DE CORTE-RCS
 
-Ilm° Sr. Superintendente Estadual do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis-IBAMA/SC, , abaixo assinado, residente à , Distrito de , Município de , Unidade da Federação de , nacionalidade , profissão , estado civil , CPF nº \_\_\_\_.\_\_\_\_.\_\_\_\_-\_\_\_, RG/Órgão Emissor/UF , requer a Vossa Senhoria Autorização para corte de bracatinga, conforme prevê a Resolução CONAMA nº 310/02, arts. 5o, 6o e 7o, a ser efetuado em sua propriedade, conforme especificações abaixo dis- criminadas: 1 - Nome da propriedade; 2 - Localização georeferenciada; 3 - Área da propriedade (ha); 4 - Área a ser manejada (ha); 5 - Área de Reserva Legal (ha); 6 - Método de manejo definindo as áreas dos talhões e os períodos de corte; 7 - Estimativa do volume de madeira e/ou lenha a ser explorado; 8 – Elaborado p/ responsável técnico (nome, endereço completo, CGC ou CPF, profissão, número de registro no IBAMA, número de registro no respectivo conselho profissional competente e número do visto/região, se for o caso); 9 - Executor/responsável técnico (nome, endereço completo, CGC ou CPF, profissão, número de registro no IBAMA, número de registro do respectivo conselho profissional competente e número do visto/região, se for caso). Para completar as informações, juntam-se os seguintes documentos:
+Ilm° Sr. Superintendente Estadual do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis-IBAMA/SC, , abaixo assinado, residente à , Distrito de , Município de , Unidade da Federação de , nacionalidade , profissão , estado civil , CPF nº \_\_\_\_.\_\_\_\_.\_\_\_\_-\_\_\_, RG/Órgão Emissor/UF , requer a Vossa Senhoria Autorização para corte de bracatinga, conforme prevê a Resolução CONAMA nº 310/02, arts. 5o, 6o e 7o, a ser efetuado em sua propriedade, conforme especificações abaixo discriminadas: 1 - Nome da propriedade; 2 - Localização georeferenciada; 3 - Área da propriedade (ha); 4 - Área a ser manejada (ha); 5 - Área de Reserva Legal (ha); 6 - Método de manejo definindo as áreas dos talhões e os períodos de corte; 7 - Estimativa do volume de madeira e/ou lenha a ser explorado; 8 – Elaborado p/ responsável técnico (nome, endereço completo, CGC ou CPF, profissão, número de registro no IBAMA, número de registro no respectivo conselho profissional competente e número do visto/região, se for o caso); 9 - Executor/responsável técnico (nome, endereço completo, CGC ou CPF, profissão, número de registro no IBAMA, número de registro do respectivo conselho profissional competente e número do visto/região, se for caso). Para completar as informações, juntam-se os seguintes documentos:
 
 a) prova de propriedade atualizada;
 
@@ -159,7 +159,7 @@ Proprietário Testemunha: Nome: RG/Nº Assinatura
 
 ANEXO III COMUNICAÇÃO PARA EXPLORAÇÃO DA BRACATINGA (MIMOSA SCABRELLA) PLANTADA
 
-Ilm° Sr. Superintendente Estadual do Instituto Brasileiro do Meio Ambiente e dos Recur- sos Naturais Renováveis - IBAMA/SC, , abaixo assinado, residente à , Distrito de , Município de , Unidade da Federação de , nacionalidade , profissão , estado civil , CPF nº \_\_\_\_.\_\_\_\_.\_\_\_\_-\_\_\_, RG/Órgão Emissor/UF , comunica a Vossa Senhoria a exploração da bracatinga (Mimosa scabrella) plantada, a ser efetuado em sua propriedade, conforme prevê a Resolução CONAMA nº 310/02, art. 9º, de acordo com as especificações discriminadas a seguir: 1 - Localização da propriedade georeferenciada; 2 - Área da propriedade (ha); 3 - Área de corte (ha); 4 - Área para Reserva Legal (ha); 5 - Identificação do Responsável técnico (nome, endereço completo, CGC ou CPF, profissão, número de registro no IBAMA, número de registro do respectivo conselho profissional competente e número do visto/região, se for o caso); 6 - Estimativa do volume de madeira e/ou lenha a ser explorado; 7 - Laudo do responsável técnico, incluindo avaliação da forma de plantio e condução do povoamento, bem como registro do povoamento no IBAMA. Para completar as informações, juntam-se os seguintes documentos:
+Ilm° Sr. Superintendente Estadual do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - IBAMA/SC, , abaixo assinado, residente à , Distrito de , Município de , Unidade da Federação de , nacionalidade , profissão , estado civil , CPF nº \_\_\_\_.\_\_\_\_.\_\_\_\_-\_\_\_, RG/Órgão Emissor/UF , comunica a Vossa Senhoria a exploração da bracatinga (Mimosa scabrella) plantada, a ser efetuado em sua propriedade, conforme prevê a Resolução CONAMA nº 310/02, art. 9º, de acordo com as especificações discriminadas a seguir: 1 - Localização da propriedade georeferenciada; 2 - Área da propriedade (ha); 3 - Área de corte (ha); 4 - Área para Reserva Legal (ha); 5 - Identificação do Responsável técnico (nome, endereço completo, CGC ou CPF, profissão, número de registro no IBAMA, número de registro do respectivo conselho profissional competente e número do visto/região, se for o caso); 6 - Estimativa do volume de madeira e/ou lenha a ser explorado; 7 - Laudo do responsável técnico, incluindo avaliação da forma de plantio e condução do povoamento, bem como registro do povoamento no IBAMA. Para completar as informações, juntam-se os seguintes documentos:
 
 a) prova de propriedade atualizada;
 
@@ -167,7 +167,7 @@ b) comprovante de pagamento do Imposto Territorial Rural-ITR do ano anterior;
 
 c) croqui esquemático da propriedade;
 
-d) croqui de acesso à propriedade em relação ao município onde a mesma está loca- lizada; Limites da Área de Reserva Legal:
+d) croqui de acesso à propriedade em relação ao município onde a mesma está localizada; Limites da Área de Reserva Legal:
 
 Nestes Termos, pede deferimento. , de de 20\_\_\_
 

@@ -65,7 +65,7 @@ Art. 22,1 , I I Il III ! IV V VI + ' - -Vil I I, -"1 1 CLt,55" 1\ "T 926,17 972,
 
 ,t\ rt. 7 V OS proventos clt; ~~ensão e aposentadoria mantidos pela -,:--A:·1in}) Prevl(lencia - PHPR..J:;V~ ((lnCelllentes ao GruDo . OC1.lD~cion(}i - - •• , • '.>' - ; - • • \_o, \ -,..-.q~a\_eTIO UI) r,staun ..;' da I aralua. u..:'. ~\_:(ao resoeitar - as SeJ2u.ú"ik'':; - -rci2.ras: -
 
-aqueies conce-didos ('1111 fulcro no disDosro nCl Arr\_ f,'-' e 7'-'
+aqueies concedidos ('1111 fulcro no disDosro nCl Arr\_ f,'-' e 7'-'
 
 i - .'-.i n° 41/200:; e Art. 3 da EC 11' 4712005 e cujo titular tinha direito. à V
 

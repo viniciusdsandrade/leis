@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/45003"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/45003/45003_texto_integral.pdf"
 sha256_fonte: "8f156d4b598b923dc6607de1bf06688f37af662b13ec39998ec4de380dca1b41"
-sha256_texto: "0b398f1053d67b650f15f7970c6e496c8dad3987a6ef9b9a5d77ba581531fde2"
+sha256_texto: "a2ad0ead6ec17a47e61aa7387defb882724f1e9a5e8df9d4030244d212af7588"
 baixado_em: "2026-10-21"
 ---
 
@@ -55,7 +55,7 @@ XIII - propor ao órgão de educação do Município ações inovadoras que obje
 
 XIV - elaborar o Regimento Interno, observando o disposto nesta Lei; e
 
-XV - elaborar o Plano de Ação do ano em curso e/ou subsequente, a fim de acompanhar a execução do PNAE nas escolas de sua rede de ensino, bem como nas escolas conveniadas e demais estruturas pertencentes ao Programa, contendo previsão de despesas necessárias para o exercício de suas atribuições e encaminhá- lo à EEx antes do início do ano letivo.
+XV - elaborar o Plano de Ação do ano em curso e/ou subsequente, a fim de acompanhar a execução do PNAE nas escolas de sua rede de ensino, bem como nas escolas conveniadas e demais estruturas pertencentes ao Programa, contendo previsão de despesas necessárias para o exercício de suas atribuições e encaminhá-lo à EEx antes do início do ano letivo.
 
 **§ 1º** O presidente é o responsável pela assinatura do Parecer Conclusivo do CAE; em seu impedimento legal, o vice-presidente o fará.
 

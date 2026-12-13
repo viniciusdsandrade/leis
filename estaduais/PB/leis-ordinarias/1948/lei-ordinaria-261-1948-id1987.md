@@ -21,7 +21,7 @@ LEI N° 261, DE 10 DE DEZEMBRO DE 1948 Autoriza o Poder Executivo a abrir o cred
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a a- brir, no corrente exercício, o crédito especial de & 10.000,00 ( Dez mil cruzeiros ) para auxiliar o "Centro Paraibano", da c1 dade de Fortaleza, capital do Ceará.
+**Art. 18** - Fica o Poder Executivo autorizado a abrir, no corrente exercício, o crédito especial de & 10.000,00 ( Dez mil cruzeiros ) para auxiliar o "Centro Paraibano", da c1 dade de Fortaleza, capital do Ceará.
 
 **Art. 28** - O referido auxílio sera entregue ao Pre sidente da instituição beneficiada.
 

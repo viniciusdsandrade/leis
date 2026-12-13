@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 7201 , PLO 33/
 fonte: "https://sapl.campinas.sp.leg.br/norma/22855"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1955/22855/22855_texto_integral.pdf"
 sha256_fonte: "351fc2ff0cb010da90f2e21d8ffab5458aaf9c1c9677551dfcdf0c5915573fb0"
-sha256_texto: "41c0b82b6c801c2cbd730815e426bf77fc34560330f3a2d01d0a33463554f4b8"
+sha256_texto: "aad403b4be234c00e07e7f279b95bb758b6212dc4d9598a82a44b5ddcce93585"
 baixado_em: "2026-10-30"
 ---
 
@@ -19,6 +19,6 @@ baixado_em: "2026-10-30"
 
 LEI N°. 1307, DE 17 DE JUNHO DE 1955 AUTORIZA RECEBER DOAÇÃO DE ÁREAS DE TERRENO NO "JARDIM IV CENTENÁRIO"
 
-A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei: Artigo 1°. - Fica o Sr. Prefeito Municipal autorizado a receber em doação pura e simples, as áreas que nos Projetos de arruamento e loteamento do “Jardim IV Centenário” de propriedade do Sr. Miguel Vicente Cury, constituem ruas, avenidas, passagens para pedestres, praças e quaisquer outros logradouros, e bem assim a receber, sem ônus para o Município, das áreas que nos mesmos projetos constituem vielas sanitárias, traçadas pelo Departamento de Águas e Esgotos. Artigo 2º. - Esta Lei entrará em vigor na data de sua publicação, revogadas as dis- posições em contrário.
+A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a seguinte Lei: Artigo 1°. - Fica o Sr. Prefeito Municipal autorizado a receber em doação pura e simples, as áreas que nos Projetos de arruamento e loteamento do “Jardim IV Centenário” de propriedade do Sr. Miguel Vicente Cury, constituem ruas, avenidas, passagens para pedestres, praças e quaisquer outros logradouros, e bem assim a receber, sem ônus para o Município, das áreas que nos mesmos projetos constituem vielas sanitárias, traçadas pelo Departamento de Águas e Esgotos. Artigo 2º. - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 Paço Municipal de Campinas, aos 17 de junho de 1955 DR. LAERTE DE MORAES Prefeito Municipal Substituto Publicada no Departamento do Expediente da Prefeitura Municipal, em 17 de junho de 1955 Diretor ADMAR MAIA

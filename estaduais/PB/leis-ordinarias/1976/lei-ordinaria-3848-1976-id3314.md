@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.848 junho , de 15 de de 19 76 Define o Sistema Estadu al de Transito, transforma Departamento Estadual de Trân- sito em Autarquia, e dá outras providências.
+LEI N.° 3.848 junho , de 15 de de 19 76 Define o Sistema Estadu al de Transito, transforma Departamento Estadual de Trânsito em Autarquia, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Poder Legislativo decreta e eu sanciono a seguinte Lei : TITULO I Do Sistema Estadual de Trânsito
 
-Art.19-0 Sistema Estadual de Trânsito, integrante da Administração de Trânsito, é um subsistema do Sistema Nacional, com- petindo-lhe atribuições normativas e executivas no âmbito territori al do Estado da Paraíba.
+Art.19-0 Sistema Estadual de Trânsito, integrante da Administração de Trânsito, é um subsistema do Sistema Nacional, competindo-lhe atribuições normativas e executivas no âmbito territori al do Estado da Paraíba.
 
 **Art. 29** - Compõem o Sistema Estadual de Trânsito:
 
-I - o Conselho Estadual de Trânsito - CETRAN, ór gão subordinado diretamente ao Secretário da Segurança Pública, ten- do por competência fixar normas e orientar a execução da Política de trânsito adotada pelo Conselho Nacional de Trânsito, no território do Estado da Paraíba.
+I - o Conselho Estadual de Trânsito - CETRAN, ór gão subordinado diretamente ao Secretário da Segurança Pública, tendo por competência fixar normas e orientar a execução da Política de trânsito adotada pelo Conselho Nacional de Trânsito, no território do Estado da Paraíba.
 
 II - o Departamento Estadual de Trânsito -DETRAN, órgão executivo, cuja natureza jurídica, finalidade, competência, or ganização e funcionamento são os definidos nesta lei.
 
@@ -35,25 +35,25 @@ II - o Departamento Estadual de Trânsito -DETRAN, órgão executivo, cuja natur
 
 -2- TITULO II DO DETRAN CAPITULO I Da Natureza, Fins e Competência
 
-**Art. 39** - O Departamento Estadual de Trânsito - - DETRAN, transformado em Autarquia, nos termos desta lei, tem personalidade jurídica, autonomia administrativa e financeira, se- de e foro na capital do Estado, gozara de todas as prerrogativas legais asseguradas aos órgãos públicos, e vincula-se à Secretaria da Segurança Pública.
+**Art. 39** - O Departamento Estadual de Trânsito - - DETRAN, transformado em Autarquia, nos termos desta lei, tem personalidade jurídica, autonomia administrativa e financeira, sede e foro na capital do Estado, gozara de todas as prerrogativas legais asseguradas aos órgãos públicos, e vincula-se à Secretaria da Segurança Pública.
 
 **§ 19** - A jurisdição do DETRAN estende-se a todo o Estado da Paraíba.
 
-**§ 29** - A vinculação referida neste artigo é defi- nida pela observância dos seguintes aspectos relacionados à super visão administrativa e financeira do DETRAN:
+**§ 29** - A vinculação referida neste artigo é definida pela observância dos seguintes aspectos relacionados à super visão administrativa e financeira do DETRAN:
 
 a) aprovação de planos e programas de trabalho;
 
-b) aprovação da proposta do orçamento pluri- anual, do orçamento-programa, e de suas al terações;
+b) aprovação da proposta do orçamento plurianual, do orçamento-programa, e de suas al terações;
 
 c) recebimento sistemático de relatórios, bole tins, balanços e informações em geral;
 
-d) encaminhamento do Regulamento, do Quadro de Pessoal, e de suas modificações, à aprova- ção do Governador do Estado;
+d) encaminhamento do Regulamento, do Quadro de Pessoal, e de suas modificações, à aprovação do Governador do Estado;
 
 e) aprovação de critérios para gastos de publi cidade, divulgação e relações públicas;
 
-f) realização de auditorias e avaliação perió- dica das atividades do DETRAN.
+f) realização de auditorias e avaliação periódica das atividades do DETRAN.
 
-**Art. 49** - O DETRAN é o órgão executor das atividades de disciplinamento e controle do trânsito, no Estado da Paraíba, nos limites da competência estabelecida na definição do Sistema Nacio- nal de Trânsito.
+**Art. 49** - O DETRAN é o órgão executor das atividades de disciplinamento e controle do trânsito, no Estado da Paraíba, nos limites da competência estabelecida na definição do Sistema Nacional de Trânsito.
 
 **Art. 59** - Compete ao DETRAN:
 
@@ -67,7 +67,7 @@ III - expedir a Carteira Nacional de Habitação e a autorização para dirigir 
 
 IV - registrar a Carteira Nacional de Habitação expedida por outra repartição de trânsito;
 
-V - expedir ou visar a Permissão Internacional para Conduzir o Certificado Internacional para Automóveis e a Ca - derneta de Passagem nas Alfândegas, quando autorizado pelo Conse- lho Nacional de Trânsito;
+V - expedir ou visar a Permissão Internacional para Conduzir o Certificado Internacional para Automóveis e a Ca - derneta de Passagem nas Alfândegas, quando autorizado pelo Conselho Nacional de Trânsito;
 
 VI - autorizar as Circunscrições Regionais a ex pedir a Carteira Nacional de Habilitação;
 
@@ -75,13 +75,13 @@ VII - decidir sobre a apreensão de documentos de habilitação para dirigir vei
 
 VIII - arrecadar as multas aplicadas por força de infração à legislação de trânsito;
 
-IX - representar às entidades e aos órgãos pú- blicos para fins de recebimento das multas impostas aos condutores de veículos oficiais;
+IX - representar às entidades e aos órgãos públicos para fins de recebimento das multas impostas aos condutores de veículos oficiais;
 
 X - cassar documentos de habilitação, quando couber a aplicação de tal penalidade, e comunicar ao Departamento Nacional de Trânsito e a outros órgãos públicos interessados nessa cassação, bem como prestar-lhes outras informações para proibir que os impedidos de conduzir veículos, em sua jurisdição, venham a fazê-lo em outra;
 
 XI - expedir certificados de habilitação aos di retores e instrutores de escolas de aprendizagem e a examinadores de trânsito, de acordo com as instruções do Conselho Nacional de Trânsito;
 
-XII - articular-se com as Prefeituras Municipais, tendo em vista a fixação de itinerários e pontos de parada nas ci- dades, com referência às linhas municipais e intermunicipais;
+XII - articular-se com as Prefeituras Municipais, tendo em vista a fixação de itinerários e pontos de parada nas cidades, com referência às linhas municipais e intermunicipais;
 
 XIII - disciplinar e fiscalizar a circulação de taxis, juntamente com as Prefeituras Municipais;
 
@@ -101,7 +101,7 @@ XIX - organizar e manter atualizado o Registro Estadual de Carteiras de Habilita
 
 XX - planejar e levar a efeito atividades educa cionais relacionadas com o trânsito;
 
-XXI - elaborar e coordenar a execução de progra- mas de aperfeiçoamento de pessoal encarregado da administração fiscalização do trânsito;
+XXI - elaborar e coordenar a execução de programas de aperfeiçoamento de pessoal encarregado da administração fiscalização do trânsito;
 
 XXII - coletar, criticar, tratar, recuperar e dis seminar informações, inclusive de natureza estatística, relativas ao trânsito;
 
@@ -113,7 +113,7 @@ XXV - fixar os modelos de livros de registros de movimento de entrada e saída d
 
 XXVI - estabelecer modelos de livros de registro de uso das placas "Experiênci'"' e "Fabricante s" e autenticá-los. CAPITULO II Da Organização Geral
 
-**Art. 69** - O DETRAN terá a seguinte estrutura basi- ca:
+**Art. 69** - O DETRAN terá a seguinte estrutura basica:
 
 I - ÓRGÃO DELIBERATIVO Conselho Diretor - CD
 
@@ -129,9 +129,9 @@ V - ÓRGÃOS AUXILIARES DA DIRETORIA GERAL.
 
 **§ 19** - O Conselho Diretor será a reunião dos direto res do DETRAN para tomada de decisão referente a assuntos de inte - resse geral e coordenação executiva das atividades do DETRAN, bem co mo a fixação dos objetivos, diretrizes, programas, orçamentos e pro cedimentos, conforme dispuser o Regimento.
 
-**§ 29** - Poderão ser convocados a tomar parte no Con- selho Diretor, sem direito a voto, os titulares dos órgãos de asses soramento e auxiliares, a critério do Diretor Geral.
+**§ 29** - Poderão ser convocados a tomar parte no Conselho Diretor, sem direito a voto, os titulares dos órgãos de asses soramento e auxiliares, a critério do Diretor Geral.
 
-**§ 39** - A Junta Administrativa de Recursos de Infra- ções - JARI, será composta de três membros, designados pelo Governa dor do Estado, sendo:
+**§ 39** - A Junta Administrativa de Recursos de Infrações - JARI, será composta de três membros, designados pelo Governa dor do Estado, sendo:
 
 a) um Presidente, indicado pelo Conselho Estadual de Transito;
 
@@ -153,7 +153,7 @@ d) Diretoria de Administração - DA
 
 **§ 60** - Os demais órgãos do DETRAN, serão definidos
 
--6 - no Regulamento da Autarquia a ser aprovado por Decreto do Chefe do Poder Executivo, mediante proposta do Conselho Diretor, consubstanci ada em Resolução, e encaminhada pelo Secretário da Segurança Públi- ca.
+-6 - no Regulamento da Autarquia a ser aprovado por Decreto do Chefe do Poder Executivo, mediante proposta do Conselho Diretor, consubstanci ada em Resolução, e encaminhada pelo Secretário da Segurança Pública.
 
 **§ 70** - As Circunscrições Regionais de Trânsito te - rão sua estrutura, competência e finalidades definidas no Regulamen to do DETRAN, levando-se em consideração a importância urbana das sedes municipais sob sua jurisdição e o número de veículos de cada região.
 
@@ -175,19 +175,19 @@ III - os orçamentos plurianuais de investimento e os orçamentos-programas anua
 
 IV - a programação financeira;
 
-V - o plano de Classificação de Cargos, Empre- gos e Salários;
+V - o plano de Classificação de Cargos, Empregos e Salários;
 
 VI - as Normas Gerais sobre Pessoal, Material, Finanças e Patrimônio;
 
 VII - a alienação de bens patrimoniais;
 
-VIII - as normas para contratação de obras e ser- viços;
+VIII - as normas para contratação de obras e serviços;
 
 IX - a adjudicação de serviço;
 
 X - demonstrações de execuções orçamentárias , balancetes e o balanço geral.
 
-**Parágrafo único** - São sujeitas à homologação do Go- vernador do Estado as decisões do Conselho Diretor relativas aos in cisos II, III, V e VII.
+**Parágrafo único** - São sujeitas à homologação do Governador do Estado as decisões do Conselho Diretor relativas aos in cisos II, III, V e VII.
 
 **Art. 89** - Compete à Junta Administrativa de Recur - sos de Infrações - JARI, processar e julgar os recursos relativos à
 
@@ -211,7 +211,7 @@ II - Diretor de Planejamento e Engenharia:
 
 a) planejar as atividades do DETRAN, na área da engenharia de trânsito;
 
-b) efetuar o levantamento, analise e tratamento das informações de natureza estatística, re- lacionadas ao trânsito;
+b) efetuar o levantamento, analise e tratamento das informações de natureza estatística, relacionadas ao trânsito;
 
 c) controlar o trânsito, empregando técnicas de engenharia;
 
@@ -275,7 +275,7 @@ IX - os recursos decorrentes de contratos e convê nios; X outras rendas eventua
 
 **Art. 12** - O pessoal do DETRAN será regido pelas nor mas da Legislação Trabalhista.
 
-**§ 19** - A admissão de pessoal será feita, obrigatoria mente, mediante contrato, após aprovação em exames seletivos que in- cluirão a apresentação dos antecedentes educacionais e profissionais devidamente comprovados ou em concursos públicos, nos termos de Reso lução do Conselho Diretor.
+**§ 19** - A admissão de pessoal será feita, obrigatoria mente, mediante contrato, após aprovação em exames seletivos que incluirão a apresentação dos antecedentes educacionais e profissionais devidamente comprovados ou em concursos públicos, nos termos de Reso lução do Conselho Diretor.
 
 **§ 28** - Os cargos em comissão dos órgãos executivos de direção superior serão providos pelo Chefe do Poder Executivo, sen do da competência do Diretor Geral da Autarquia a nomeação para demais cargos comissionados.
 
@@ -283,21 +283,21 @@ IX - os recursos decorrentes de contratos e convê nios; X outras rendas eventua
 
 Anexos I, II e III, desta lei.
 
-**Art. 14** - Do plano de classificação constarão, basi- camente, a terminologia e descrição do cargo ou emprego, sua relação com outros cargos ou empregos, as condições de trabalho, o salário que lhe corresponde, as atribuições específicas e outras informações que auxiliem na sua análise e avaliação, de forma a obter-se retribu ição salarial compatível com a complexidade e dificuldade das atribui ções ou responsabilidades efetivamente cometidas.
+**Art. 14** - Do plano de classificação constarão, basicamente, a terminologia e descrição do cargo ou emprego, sua relação com outros cargos ou empregos, as condições de trabalho, o salário que lhe corresponde, as atribuições específicas e outras informações que auxiliem na sua análise e avaliação, de forma a obter-se retribu ição salarial compatível com a complexidade e dificuldade das atribui ções ou responsabilidades efetivamente cometidas.
 
-**Parágrafo único** - Constarão, também, do Plano de Clas sificação, os cargos em comissão e funções gratificadas, com a deno- minação, o símbolo, os quantitativos e a retribuição salarial corres pondente.
+**Parágrafo único** - Constarão, também, do Plano de Clas sificação, os cargos em comissão e funções gratificadas, com a denominação, o símbolo, os quantitativos e a retribuição salarial corres pondente.
 
 **Art. 15** - O expediente semanal sera de quarenta (40) horas, cabendo ao Conselho Diretor estabelecer a distribuição dessa carga horária e fixar regimes especiais de trabalho, de acordo com as necessidades e peculiaridades dos serviços do DETRAN. CAPITULO VI Das Disposições Gerais
 
 **Art. 16** - Os servidores estaduais que, na data da instalação da Autarquia, estiverem prestando serviço no atual DETRAN,
 
--10- poderão, observados os critérios de provas de seleção, optar, dentro do prazo de noventa (90) dias, por seu aproveitamento no Quadro Per- manente de Pessoal da entidade, sob o regime da Consolidação das Leis do Trabalho.
+-10- poderão, observados os critérios de provas de seleção, optar, dentro do prazo de noventa (90) dias, por seu aproveitamento no Quadro Permanente de Pessoal da entidade, sob o regime da Consolidação das Leis do Trabalho.
 
 **Art. 17** - Aos servidores que forem aproveitados no Quadro Permanente de Pessoal do DETRAN, são asseguradas as seguintes garantias:
 
 I - estabilidade, àqueles que a possuirem à data da opção;
 
-II - cômputo do tempo de serviço anterior presta- do à Administração Pública, inclusive a licença especial não gozada;
+II - cômputo do tempo de serviço anterior prestado à Administração Pública, inclusive a licença especial não gozada;
 
 III - direito de renúncia à sujeição ao regime da CLT, dentro dos cento e oitenta (180) dias subsequentes à opção;
 
@@ -323,7 +323,7 @@ II - ficarão sujeitos as normás administrativas do DETRAN:
 
 **Art. 22** - A admissão de pessoal, a qualquer título, dependerá da existência de vaga e de prévia autorização do Governa dor do Estado.
 
-**Art. 23** - Os membros da Junta Administrativa de Re- cursos de Infrações - JARI e Conselho Diretor farão jus a gratifica ções pelas sessões a que efetivamente comparecerem, não podendo ex ceder de quatro (4) o número das reuniões remuneradas por mês.
+**Art. 23** - Os membros da Junta Administrativa de Recursos de Infrações - JARI e Conselho Diretor farão jus a gratifica ções pelas sessões a que efetivamente comparecerem, não podendo ex ceder de quatro (4) o número das reuniões remuneradas por mês.
 
 **Parágrafo único** - O valor da gratificação de que trata este artigo será fixado por Resolução do Conselho Diretor, e homologado pelo Secretário da Segurança Pública.
 
@@ -331,7 +331,7 @@ II - ficarão sujeitos as normás administrativas do DETRAN:
 
 **Art. 25** - A parcela da Taxa Rodoviária Unica criada pelo Decreto-Lei n° 999, de 21 de outubro de 1969, alterado pelo
 
-Decreto-Lei n° 1.242, de 30 de outubro de 1972, que cabe ao Estado da Paraíba, será distribuída, por Decreto do Chefe do Poder Exe- cutivo, que estabelecerá os percentuais para os seguintes órgãos:
+Decreto-Lei n° 1.242, de 30 de outubro de 1972, que cabe ao Estado da Paraíba, será distribuída, por Decreto do Chefe do Poder Executivo, que estabelecerá os percentuais para os seguintes órgãos:
 
 I - Programa Especial de Vias Expressas (PROGRES) ;
 
@@ -351,15 +351,15 @@ o Governador do Estado autorizado a transferir, sempre que se zer necessãrio, r
 
 **Art. 27** - Aos infratores da legislação de trânsito se rão aplicadas as normas de que tratam a lei federal n° 5.108, de 21 de setembro de 1966 (Código Nacional de Trânsito) e o Decreto 62.127, de 16 de janeiro de 1968 (Regulamento do Código Nacional de Trânsito).
 
-**Art. 28** - Os servidores do DETRAN, inclusive os con- tratados pelo regime de Consolidação das Leis do Trabalho contribui rão, obrigatoriamente, para o Instituto de Previdência do Estado da Paraíba - IPEP, os quais gozarão dos benefícios oferecidos por esse Instituto. CAPITULO VII Das Disposições Transitórias
+**Art. 28** - Os servidores do DETRAN, inclusive os contratados pelo regime de Consolidação das Leis do Trabalho contribui rão, obrigatoriamente, para o Instituto de Previdência do Estado da Paraíba - IPEP, os quais gozarão dos benefícios oferecidos por esse Instituto. CAPITULO VII Das Disposições Transitórias
 
 **Art. 29** - Passam a integrar o Patrimônio do DETRAN os móveis, imóveis, veículos, documentos e demais bens de proprieda de do Estado, atualmente utilizados pelo Departamento Estadual de Trânsito da Secretaria da Segurança Pública.
 
-**§ 19** - O Chefe do Poder Executivo designara uma co- missão para tombar, avaliar e incorporar à Autarquia todo o acervo do órgão transformado por esta lei.
+**§ 19** - O Chefe do Poder Executivo designara uma comissão para tombar, avaliar e incorporar à Autarquia todo o acervo do órgão transformado por esta lei.
 
 **§ 29** - A comissão terá o prazo de trinta (30) dias pa ra a conclusão dos trabalhos a ela cometidos.
 
-**Art. 30** - Ficam transferidas para a Autarquia insti- tuída. nesta lei todas as dotações atribuídas no vigente orçamento do Estado ao atual Departamento Estadual de Trânsito.
+**Art. 30** - Ficam transferidas para a Autarquia instituída. nesta lei todas as dotações atribuídas no vigente orçamento do Estado ao atual Departamento Estadual de Trânsito.
 
 **Art. 31** - A implantação dos serviços do DETRAN far- -se-á progressivamente, em função das suas necessidades operacionais, na medida das disponibilidades financeiras e das prioridades estabe lecidas pelo Conselho Diretor.
 

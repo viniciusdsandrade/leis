@@ -27,11 +27,11 @@ Art . 12 - Fic a criado o municipio de J a c"ra ú , tendo por
 
 séde a atual vila do mesmo nome, el evada à cateGoria de cidade.
 
-**Parágrafo único** - O munic i pi o de Jacaraú compr e ende o te r ritório do dis t r i to do mesmo n ome e t erá os li mit es cons tan- te a da Lei n 2 ] 18 , de 7 de j an eiro de 1949 .
+**Parágrafo único** - O munic i pi o de Jacaraú compr e ende o te r ritório do dis t r i to do mesmo n ome e t erá os li mit es cons tante a da Lei n 2 ] 18 , de 7 de j an eiro de 1949 .
 
 **Art. 2** 2 - As elei ço es pa:-a Prefeit o , Vice- Prefe it o e Ve-
 
-ve adores r ealizar- s<:- ão em data des i gnada pelo Trib una l Elei t o- ral , observado o disposto no art. 17, da Lei n 2 321 , d e 8 de Ja
+ve adores r ealizar- s<:- ão em data des i gnada pelo Trib una l Elei t oral , observado o disposto no art. 17, da Lei n 2 321 , d e 8 de Ja
 
 neiro de 1949. Art. ]2 - Fica também criada a c omarca de J acaraú, d e l i entrância , com to d os 08 c argos n ecessários ao f un cio n am ento da
 
@@ -53,7 +53,7 @@ GO V ERNO DA PARAfBA - 2 -
 
 cendo o Cart6rio d o Registro Civi l das Pessoas NRtursis do ant~
 
-eo distrito de JAc ara~ , e fica criado , na Dova Comarca , Um Car- tório de Tabeliao P~blico e de Notas , Oficial do Registro de
+eo distrito de JAc ara~ , e fica criado , na Dova Comarca , Um Cartório de Tabeliao P~blico e de Notas , Oficial do Registro de
 
 Im ó veis , Registro FAc Yltativo de Titulas e Documentos , de Pro -
 

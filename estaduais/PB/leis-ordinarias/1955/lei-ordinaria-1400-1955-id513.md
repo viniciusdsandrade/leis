@@ -21,8 +21,8 @@ LEI N° 1.400, DE 26 DE DEZEMBRO DE 1955. Reconhecde de utilidade pý blica a So
 
 **Art. 18** - Fica reconhecida de utIlidade pública a. Sociedade Beneficente "Lar de Mariar, da oldade de Campina Grande,
 
-**Art. 28** - A mesna Sociedade é conoedida uma subren- ção anual de 0 36,000,00 (trinta e seia mil cruseiros), com vigên- cia a partir de 18 de Janeiro de 1956.
+**Art. 28** - A mesna Sociedade é conoedida uma subren- ção anual de 0 36,000,00 (trinta e seia mil cruseiros), com vigência a partir de 18 de Janeiro de 1956.
 
 **Art. 38** - Para atender ao oumprimento denta Lei,11 ca aberto, no próxino exercício, o crédito especial de € 36.000,00 (trinta e seis mil cruzeiros).
 
-**Art. 48** - Revogan-se a e disposiçõos eu contrário. Paço da Assembléia Legislativa do Estado da Paraí- ba, 26 de Dezembro de 1955. fruano de Carreta PRESIDENTE витавні 28 SECRETÁRIO (Publicada no DIÁRIO DO PODER IEGISLATIVO DE 1-Janeiro-1956)
+**Art. 48** - Revogan-se a e disposiçõos eu contrário. Paço da Assembléia Legislativa do Estado da Paraíba, 26 de Dezembro de 1955. fruano de Carreta PRESIDENTE витавні 28 SECRETÁRIO (Publicada no DIÁRIO DO PODER IEGISLATIVO DE 1-Janeiro-1956)

@@ -21,7 +21,7 @@ LEI N° 1746, DE 10 DE JULHO DE 2007. Obriga os hospitais públicos ou particula
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º.** Ficam os hospitais públicos ou privados obrigados a comunicarem, formalmente, à delegacia de polícia mais próxima, sobre os atendimentos de pessoas vítimas de agressão, discriminando em pormenor, quando do atendimento a mulheres, crianças, adolescentes e idosos em seus pronto- socorros no Estado de Rondônia.
+**Art. 1º.** Ficam os hospitais públicos ou privados obrigados a comunicarem, formalmente, à delegacia de polícia mais próxima, sobre os atendimentos de pessoas vítimas de agressão, discriminando em pormenor, quando do atendimento a mulheres, crianças, adolescentes e idosos em seus pronto-socorros no Estado de Rondônia.
 
 **Art. 2°.** Os dados de preenchimento na comunicação formal descrita no artigo 1º desta Lei deverão contemplar:
 

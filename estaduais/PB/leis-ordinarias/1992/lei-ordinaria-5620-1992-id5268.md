@@ -23,11 +23,11 @@ O GOV ERN ADO R DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decre
 
 **Art. 10** - Fica reco nhec ida de Util idad e Púb lica a As- soci ação Bra sile ira das Mulh eres de Carr eira Jurí dica - Com issão da Para íba, com sede nest a Cap ital.
 
-**Art. 20** - Esta Lei entr a em vigo r na data de sua pu- blic ação .
+**Art. 20** - Esta Lei entr a em vigo r na data de sua public ação .
 
 **Art. 30** - Revo gam- se as disp osiç ões em con trár io.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 06 de julh o de 1992 ; 1040 da Proc lama ção da Rep úbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de julh o de 1992 ; 1040 da Proc lama ção da Rep úbli ca.
 
 Inal do Roch a Leit ão Secr etár io da Just iça, Cida dani a e Meio Amb iente
 

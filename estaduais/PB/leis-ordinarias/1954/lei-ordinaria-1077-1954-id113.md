@@ -19,10 +19,10 @@ GOVÊRNO DA PARAÍBA LEl N. 1.077, de 19 de novembro de 1954 Syspende descontos 
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Ficam suspensa, nos meses de novem- bro e dezembro do corrente ano, com exceção do prêmio de seguro, os descontos em fôlha de pagamento de vencimentos dos servidores públicos feitos pelas Repartições Estaduais e destinados ao Mon- tépio do Estado da Paraíba.
+**Art. 1°** - Ficam suspensa, nos meses de novembro e dezembro do corrente ano, com exceção do prêmio de seguro, os descontos em fôlha de pagamento de vencimentos dos servidores públicos feitos pelas Repartições Estaduais e destinados ao Mon- tépio do Estado da Paraíba.
 
-**Art. 20** - No mês de janeiro de 1955, os descon- tos serão restabelecidos, não podendo o MEP cobrar sôbre os mes- mos nenhuma majoração, inclusive juros de mora ou outro qualquer.
+**Art. 20** - No mês de janeiro de 1955, os descontos serão restabelecidos, não podendo o MEP cobrar sôbre os mesmos nenhuma majoração, inclusive juros de mora ou outro qualquer.
 
-**Art. 39** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de novembro de 1954, 662 da Proclamação da Repú- blica. Kenneraltaque
+**Art. 39** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 19 de novembro de 1954, 662 da Proclamação da República. Kenneraltaque
 
 Publicado no DIÁRIO OFICIAL desta data GABINETE CIVIL DO GOVERNADOR, 24.11.1954 SECRETÁRIO DO GOVERNO

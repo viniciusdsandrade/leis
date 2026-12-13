@@ -188,7 +188,7 @@ b) gás natural, até 31/12/94 (Conv. ICMS 89/94).
 
 XXIV - o inciso XXXIII do art. 71:
 
-XXXIII - nas operações com os veículos automotores relacionados no § 18, promovidas pelos estabelecimentos fabricantes, importa-dores ou empresas concessionárias, nos percentuais, períodos e condições previstos no referido parágrafo ( Convs. ICMS 37/92, 71/92, 77/92, 132/92, 133/92, 86/93, 87/93, 44/94 e 88/94);
+XXXIII - nas operações com os veículos automotores relacionados no § 18, promovidas pelos estabelecimentos fabricantes, importadores ou empresas concessionárias, nos percentuais, períodos e condições previstos no referido parágrafo ( Convs. ICMS 37/92, 71/92, 77/92, 132/92, 133/92, 86/93, 87/93, 44/94 e 88/94);
 
 XXV - o inciso XLIV do art. 71:
 

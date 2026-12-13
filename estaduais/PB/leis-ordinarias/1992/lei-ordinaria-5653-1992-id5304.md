@@ -21,13 +21,13 @@ Reconhece de Utilidade Pública e dá ou tras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública a AS- SOCIAÇÃO DE DESENVOLVIMENTO COMUNITÃRIO DE EMAS, com sede e foro na cidade de Emas, neste Estado.
+Art. lQ - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO DE DESENVOLVIMENTO COMUNITÃRIO DE EMAS, com sede e foro na cidade de Emas, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data da sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data da sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 25 de setembro de 1992; 104Q da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 25 de setembro de 1992; 104Q da Proclamação da República.
 
 t2-·e.-- C!CERO LUCEN GOVERNADOR, EM
 

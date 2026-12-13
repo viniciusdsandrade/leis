@@ -65,7 +65,7 @@ XII - horas extras; e
 
 XIII - outras parcelas cujo caráter indenizatório esteja definido em lei.
 
-**§ 6º.** A contribuição previdenciária incidirá sobre os benefícios de salário-maternidade, auxílio- doença e auxílio-reclusão.
+**§ 6º.** A contribuição previdenciária incidirá sobre os benefícios de salário-maternidade, auxílio-doença e auxílio-reclusão.
 
 **§ 7º.** Poderá integrar a remuneração de contribuição a parcela percebida pelo segurado em decorrência de local de trabalho, na forma já estabelecida pelo § 1° do artigo 13 da Lei Complementar n° 432, de 3 de março de 2008.
 

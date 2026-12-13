@@ -191,7 +191,7 @@ III - interrompe a suspensão mencionada no caput deste artigo e sujeita o compr
 
 **Art. 20.** As medidas corretivas para recuperação das Áreas de Preservação Permanente dar-se-ão pela condução da regeneração natural, plantio, enriquecimento florestal preferencialmente com espécies nativas, seguindo critérios técnicos que melhor atendam o cumprimento da função ambiental dessas áreas e observado o disposto em regulamento específico.
 
-**Art. 21.** Nas áreas de ocupação antrópica consolidada em área urbana fica assegurado o uso alternativo do solo previsto no inciso VI, do artigo 3.º, da Lei Federal n. 12.651, de 25 de maio de 2012, respeitadas as Áreas de Preservação Permanente, observando- se o processo de adequação e os limites previstos na Resolução CONAMA n. 369, de 28 de março de 2006.
+**Art. 21.** Nas áreas de ocupação antrópica consolidada em área urbana fica assegurado o uso alternativo do solo previsto no inciso VI, do artigo 3.º, da Lei Federal n. 12.651, de 25 de maio de 2012, respeitadas as Áreas de Preservação Permanente, observando-se o processo de adequação e os limites previstos na Resolução CONAMA n. 369, de 28 de março de 2006.
 
 **Art. 22.** Respeitada a manutenção da vegetação das Áreas de Preservação Permanente, as praias formadas ao longo dos rios no Estado do Amazonas são bens públicos de uso comum do povo, sendo assegurado, sempre, livre e franco acesso a elas, em qualquer direção e sentido, ressalvadas as competências da União para definição de áreas de interesse de segurança nacional ou as inclusões em áreas protegidas por legislação específica.
 

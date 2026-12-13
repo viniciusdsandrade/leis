@@ -35,7 +35,7 @@ II - . . . . .. . . . . . . .. . . . . . . . . . . . . . . . . . . . .. . . . . 
 
 III - . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . .. . .. . .. .
 
-IV - Para o nível D, os que estejam cursando o • ni- vel superior; ou tenham vinte e um anos e um dia de serviço pú- blico.
+IV - Para o nível D, os que estejam cursando o • nivel superior; ou tenham vinte e um anos e um dia de serviço público.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos a 10 de novembro de 1993.
 
@@ -45,8 +45,8 @@ aA L tllrlll.Y'.ADó NO D. O Pl Qf'>TA DATA . .\_Q~, . l~ J ltNAIX1)f.~. . ·. .
 
 \* GOVERNO DO ESTADO DA PARAIBA \_2 \_
 
-Art. 3Q - Revogam-se as disposições em con- trário.
+Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 106Q da Proclamação da Re- pública.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 06 de dezembro de 1994; 106Q da Proclamação da República.
 
 a:.-- c tCERO DE GOVERNADO

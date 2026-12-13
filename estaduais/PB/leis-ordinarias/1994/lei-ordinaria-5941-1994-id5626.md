@@ -17,17 +17,17 @@ li GOVERNO DA PARA1BA
 
 LEI N. 0 5.941 , de 15 de junho de 1994
 
-DISCIPLINA A CONVERSÃO EM UNIDADE REAL DE VALOR -URV- DOS VENCIMEN- TOS, SOLDOS, REFE~NCIAS,SALÃRIOS PROVENTOS E PENSÕES DOS SERVIDO- RES PÚBLICOS DO PODER EXECUTIVO , PROMOVE AJUSTAMENTOS, E DÃ OUTRAS PROVID~NCIAS.
+DISCIPLINA A CONVERSÃO EM UNIDADE REAL DE VALOR -URV- DOS VENCIMENTOS, SOLDOS, REFE~NCIAS,SALÃRIOS PROVENTOS E PENSÕES DOS SERVIDORES PÚBLICOS DO PODER EXECUTIVO , PROMOVE AJUSTAMENTOS, E DÃ OUTRAS PROVID~NCIAS.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e cu sanc10no a seguinte Lei:
 
 Art. lQ - Os valores de vencimentos, soldos, referêg cias e salários dos servidores públicos do Poder Executivo, serão convertidos em Unidade Real de Valor - URV - observadas às dispos± ções desta lei, e da Lei Complementar nQ 15, de 26 de fevereiro de 1993, na forma dos Anexos I a XVIII.
 
-lQ - Os valores nominais vigentes nos meses de no- § vembro e dezembro de 1993 e janeiro e fevereiro de 1994, serão di- vididos pelos valores em cruzeiros reais correspondentes em URV no último dia daqueles meses, independente da data do pagamento, sen- do a média aritmética do quadrimestre aqui referido, a expressão de valor de qualquer componente da remuneração.
+lQ - Os valores nominais vigentes nos meses de no- § vembro e dezembro de 1993 e janeiro e fevereiro de 1994, serão divididos pelos valores em cruzeiros reais correspondentes em URV no último dia daqueles meses, independente da data do pagamento, sendo a média aritmética do quadrimestre aqui referido, a expressão de valor de qualquer componente da remuneração.
 
-2Q - As remunerações convertidas nas condições do § parágrafo anterior que não alcançarem sessenta e quatro inteiros e setenta e nove centésimos (64,79) de URV, serão complementadas me- diante abono especial em URV até que atinjam aquele valor.
+2Q - As remunerações convertidas nas condições do § parágrafo anterior que não alcançarem sessenta e quatro inteiros e setenta e nove centésimos (64,79) de URV, serão complementadas mediante abono especial em URV até que atinjam aquele valor.
 
-Art. 2Q - Para efeito das gratificações estabelecidas nos arts. 197, V e VI da Lei Complementar nQ 39, de 26 de dezembro de 1985, são fixados em 1,67 (um inteiro e sessenta e sete centési- mos)e 1,91 (um inteiro e noventa e um centésimos)de URV, respectiv
+Art. 2Q - Para efeito das gratificações estabelecidas nos arts. 197, V e VI da Lei Complementar nQ 39, de 26 de dezembro de 1985, são fixados em 1,67 (um inteiro e sessenta e sete centésimos)e 1,91 (um inteiro e noventa e um centésimos)de URV, respectiv
 
 mente º' valam do ponto de produ~e e ; p~:~la m~i=,
 
@@ -35,7 +35,7 @@ Fl.02
 
 **Art. 30** - Os valores dos venciment os do~ cargos de símbolos SE-2, SE-3, SE-4 e ACI-1800, em Cruz~iros Reais, para o mês de março são os fixados nos Anexos XVIII, Tabe'la 1, e XVI 1, e serão convertid os pelo valor da URV vigente no dia 31 de março de 1994, na forma dos Anexos XVIII, Tabela 2 e XVI, Tabela 2.
 
-**Parágrafo único** - Os venciment os dos car- gos de símbolos SEJ-300 e SAJ-1400 são convertid os dividindo -se os valores nominais vigentes no mês de março de 1994 pelo valor da URV vigente no dia 31 do mesmo mês, na forma dos Anexos I e VII.
+**Parágrafo único** - Os venciment os dos cargos de símbolos SEJ-300 e SAJ-1400 são convertid os dividindo -se os valores nominais vigentes no mês de março de 1994 pelo valor da URV vigente no dia 31 do mesmo mês, na forma dos Anexos I e VII.
 
 **Art. 40** - Os venciment os previstos na Lei nQ 5.873, de 18 de abril de 1994, serão convertid os em URV mediante a divisão dos valores expressos em Cruzeiros Reais pela URV do dia 19 do mesmo mês, na forma do Anexo XVII.
 
@@ -47,7 +47,7 @@ Art. 6Q - O disposto nesta lei estende-s e as autarquia s, órgãos de regime es
 
 Art. 7Q - o disposto nesta lei aplica-se aos proventos de inatividad e e às pensões.
 
-Art. 8Q - Sempre que o valor, em moeda corrente, das despesas de pessoal do Estado, no mês vincendo,., tenda a ultrapass ar o limite estabelec ido no art. 38 do Ato das Disposiçõ es Constituc ionais Transitór ias da Constituiç ão Federal, a Comissão Interpode res, instituída pela Lei Complemen tar nQ 15, de 26 de feve- reiro de 1993, recomenda rá critérios para o fiel cumprimen to do dis- positivo constituc ional, a serem regulamen tados por Decreto do Gover nador do Estado.
+Art. 8Q - Sempre que o valor, em moeda corrente, das despesas de pessoal do Estado, no mês vincendo,., tenda a ultrapass ar o limite estabelec ido no art. 38 do Ato das Disposiçõ es Constituc ionais Transitór ias da Constituiç ão Federal, a Comissão Interpode res, instituída pela Lei Complemen tar nQ 15, de 26 de fevereiro de 1993, recomenda rá critérios para o fiel cumprimen to do dispositivo constituc ional, a serem regulamen tados por Decreto do Gover nador do Estado.
 
 § lO - Para observãnc ia do disposto neste artigo, oTribunal de Contas do Estado manifesta r-se-á, subsidiand o à Comissão Interpode res, à luz da documenta ção que o Poder Executivo e ordinariam ente obrigado a encaminha r à CÕrte, através da Secretari a de Finanças.
 
@@ -63,7 +63,7 @@ Art. 9Q - Esta Lei entra em vigor na data de sua publicaç ão, retroagi ndo seu
 
 **Art. 10** - Revogam -se as disposiç ões em contrár io.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de junho de 1994; 106Q da Proclam ação da Repú- blica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 15 de junho de 1994; 106Q da Proclam ação da República.
 
 éZ:-..c.-- C!CERO DE GOVERNADOR
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ISTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA. P. B.
 
-LEI N° 297 DE 2I DE DEZEMBRO DE 1948 Restaura denominações pri mitivas de vila e distri- to.
+LEI N° 297 DE 2I DE DEZEMBRO DE 1948 Restaura denominações pri mitivas de vila e distrito.
 
 O Presidente da Assembléia faz saber que. o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 

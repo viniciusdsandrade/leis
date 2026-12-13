@@ -21,13 +21,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.489 15 outubro ' de de de 1991
 
-Reconhece de Utilidade Pública a As- sociação Ornitológica da Paraíba e dá outras providências.
+Reconhece de Utilidade Pública a Associação Ornitológica da Paraíba e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica reconhecida de Utilidade Pública a As sociação Ornitológica da Paraíba, com sede e fôro nesta Capital.
 
-**Art. 29** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 29** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 39** - Revogam-se as disposições em contrário.
 

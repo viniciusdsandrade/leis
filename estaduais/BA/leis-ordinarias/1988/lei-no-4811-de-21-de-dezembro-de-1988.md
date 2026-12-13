@@ -90,7 +90,7 @@ O GOVERNADOR DO ESTADO DA BAHIA, faço saber que, consoante comunicação da Ass
 | 3.16.Secretaria da Agricultura | 82.571.232 | 148.010.395 | 230.581.627 |
 | 3.17.Secretaria do Desenvolvimento Urbano | 532.836.852 | 244.817.339 | 777.654.191 |
 | 3.18.Secretaria dos Recursos Hídricos e Irrigação | 99.832.602 | 21.123.314 | 120.955.916 |
-| 3.19.Secretaria da Indústria, Comér-cio e Turismo | 164.927.717 | 60.558.101 | 225.485.818 |
+| 3.19.Secretaria da Indústria, Comércio e Turismo | 164.927.717 | 60.558.101 | 225.485.818 |
 | 3.20.Secretaria das Minas e Energia | 111.314.565 | 71.216.437 | 182.531.002 |
 | 3.21.Secretaria dos Transportes e Comunicações | 222.886.554 | 51.612.273 | 274.498.827 |
 | 3.22.Encargos Gerais do Estado | 1.063.916.602 |  | 1.063.916.602 |

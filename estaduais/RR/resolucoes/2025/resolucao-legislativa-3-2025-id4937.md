@@ -105,7 +105,7 @@ c) realizar e apoiar estudos e pesquisas sobre a realidade socioeconómica e cul
 
 Vll - Coordenadoria de Turismo
 
-a) Fornecer informações técnicas, estudos e análises sobre questões relacionadas ao turismo, mediante solicita-ção ;
+a) Fornecer informações técnicas, estudos e análises sobre questões relacionadas ao turismo, mediante solicitação ;
 
 b) auxiliar na discussãoe aprimoramento das políticas públicas de turismo;
 

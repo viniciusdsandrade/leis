@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N. 0 6.043 , de 08 de maio de. 1995
 
-Denomina de Escola Estadual de lQ Grau MARÇAL LIMA NETO a Escola Es- tadual de Várzea - Município de Princesa Isabel-Pb.
+Denomina de Escola Estadual de lQ Grau MARÇAL LIMA NETO a Escola Estadual de Várzea - Município de Princesa Isabel-Pb.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Art. lQ - Fica denominado de Escola Estadual de lQ grau MARÇAL LIMA NETO, a Escola Estadual do Povoado de Várzea no Município de Princesa Isabel-Pb.
 
-Art. 2Q - Esta lei entra em vigor na data de sua publi- cação, revogadas as disposições em contrário.
+Art. 2Q - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa 08 de maio de 1995; 107Q da Proclamação da República.
 

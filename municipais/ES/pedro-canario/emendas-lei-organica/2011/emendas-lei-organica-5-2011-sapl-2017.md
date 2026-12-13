@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.pedrocanario.es.leg.br/norma/2017"
 fonte_texto: "https://sapl.pedrocanario.es.leg.br/media/sapl/public/normajuridica/2011/2017/emenda_a_lei_organica_05-2011.pdf"
 sha256_fonte: "6c1c41727df0bc2465b83feb66bf0f80ec81b4cc7e39ff4a9dc0001378051d5c"
-sha256_texto: "473d9ab8f6c7b7a6f6d6ce71fcfd6b4fb27d325da5edc8eeac97d381cb2e005b"
+sha256_texto: "3bad5b41e20d1c46ff864686390d48bf8582c4e385341a8ba0b23ec69e5419ce"
 baixado_em: "2026-10-16"
 ---
 
@@ -27,9 +27,9 @@ A MEsA DTREToRA »a cÂvr.q.RA MLiNrcrpAL DE pEDRo cANÁRro, ESTADO »O nSpÍnfT
 
 Art. 1'- O artigo 68 da Lei Orgânica do Município de Pedro Canário (ES) passa a ter a seguinte redação:
 
-'Aú. 68 - O Prefeito Municipal e o Vice- prefeito não poderão ausentar-se do Município, do Estado do e do País por mais de quinze dias sem prévia autorização da Câmara Municipal; nem residir fora do Município de Pedro Canário sob pena de perda do cargo."
+'Aú. 68 - O Prefeito Municipal e o Vice-prefeito não poderão ausentar-se do Município, do Estado do e do País por mais de quinze dias sem prévia autorização da Câmara Municipal; nem residir fora do Município de Pedro Canário sob pena de perda do cargo."
 
-Art.2' - Acrescenta- se ao art. 35 0 inciso VII que tem a seguinte redação:
+Art.2' - Acrescenta-se ao art. 35 0 inciso VII que tem a seguinte redação:
 
 'Art.35- ..... Wl-que residir fora do Município de Pedro Canáriol'
 

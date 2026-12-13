@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 3.278 , de 29 de de 19 65 março Autoriza o Govêrno do Esta- do a adquirir livros e dá outras providências.
+LEI N. 3.278 , de 29 de de 19 65 março Autoriza o Govêrno do Estado a adquirir livros e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica o Govêrno do Estado da Paraíba autorizado a adquirir, para distribuição com as Professoras primárias, quinhentos (500) exemplares do livro "História de Campina Grande', do escritor Elpídio de Al- meida.
+**Art. 1º** - Fica o Govêrno do Estado da Paraíba autorizado a adquirir, para distribuição com as Professoras primárias, quinhentos (500) exemplares do livro "História de Campina Grande', do escritor Elpídio de Almeida.
 
 **Art. 2º** - Para cumprimento do que faculta o artigo ante - rior, fica o Govêrno do Estado autorizado a abrir, à Secretaria competente, o crédito especial de Cr$ 1.000.000 (hum milhão de cruzeiros), com vigência no presente exercício financeiro.
 

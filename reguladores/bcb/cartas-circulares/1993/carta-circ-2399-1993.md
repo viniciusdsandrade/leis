@@ -18,17 +18,17 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002399
 
-Altera Valores Basicos de Custeio (VBC) das safras 1991/1992 e 1992 e dispoe sobre medidas complementares decorren- tes.
+Altera Valores Basicos de Custeio (VBC) das safras 1991/1992 e 1992 e dispoe sobre medidas complementares decorrentes.
 
-**Art. 1..** Comunicamos que foram alterados os Va- lores Basicos de Custeio (VBC) das safras 1991/1992 e 1992, conforme folhas anexas, destinadas a atualizacao dos documentos n.s 2.1 e 2.2 do Manual de Credito Rural (MCR).
+**Art. 1..** Comunicamos que foram alterados os Valores Basicos de Custeio (VBC) das safras 1991/1992 e 1992, conforme folhas anexas, destinadas a atualizacao dos documentos n.s 2.1 e 2.2 do Manual de Credito Rural (MCR).
 
 **Art. 2..** As parcelas de financiamento de custeio das safras 1991/1992 e 1992, formalizado a partir da publicacao das Resolucoes n.s 1.843, de 23.07.91, e 1.892, de 08.01.92, podem ser suplementadas com base nos Valores Basicos de Custeio (VBC) alterados por esta Carta-Circular, mediante aditivo ao instrumento de credito.
 
 paragrafo 1.. Nao se aplica o disposto neste artigo as parcelas de credito ja liberadas.
 
-paragrafo 2.. Ocorrendo suplementacao de credito na forma ora admitida, considera-se elevado na mesma proporcao o mon- tante de recursos proprios a serem aplicados pelo mutuario.
+paragrafo 2.. Ocorrendo suplementacao de credito na forma ora admitida, considera-se elevado na mesma proporcao o montante de recursos proprios a serem aplicados pelo mutuario.
 
-**Art. 3..** Fica autorizado enquadrar no Programa de Garantia da Atividade Agropecuaria (PROAGRO) o credito suplementar concedido na forma do artigo anterior, e correspondentes recursos proprios, mediante clausula especifica no aditivo de elevacao de cre- dito, observadas as condicoes previstas no art. 1., paragrafo unico, da Resolucao n. 1.881, de 30.10.91.
+**Art. 3..** Fica autorizado enquadrar no Programa de Garantia da Atividade Agropecuaria (PROAGRO) o credito suplementar concedido na forma do artigo anterior, e correspondentes recursos proprios, mediante clausula especifica no aditivo de elevacao de credito, observadas as condicoes previstas no art. 1., paragrafo unico, da Resolucao n. 1.881, de 30.10.91.
 
 **Art. 4..** Esta Carta-Circular entra em vigor em 01.09.93.
 

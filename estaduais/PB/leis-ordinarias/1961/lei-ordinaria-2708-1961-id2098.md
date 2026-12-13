@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **§ 12** - Para o ato de nomeação, serão exigidos dos candidatos os requisitos previstos na Lei Orgânica do Ensino Se cundário.
 
-**§ 28** - Os catedráticos estão obrigados a minis - trar nove (9) aulas semanais, sendo paga a aula excedente à ra- zão de Cr$ 60,00 (sessenta cruzeiros).
+**§ 28** - Os catedráticos estão obrigados a minis - trar nove (9) aulas semanais, sendo paga a aula excedente à razão de Cr$ 60,00 (sessenta cruzeiros).
 
 **Art. 48** - O corpo administrativo compor-se-á de
 
@@ -39,16 +39,16 @@ un Diretor, cargo en comissão, padrão "O", de um Secretário, car go de provim
 
 **Parágrafo único** - Os cargos de Secretário e Bibli otecário-Arquivista serão preenchidos por funcionários que pos - suam certificado de cursos especializados.
 
-**Art. 5º** - O Ginásio Estadual de Itaporanga insta- lar-se-á em prédio préviamente escolhido pela Diretoria.
+**Art. 5º** - O Ginásio Estadual de Itaporanga instalar-se-á em prédio préviamente escolhido pela Diretoria.
 
 **§ 1º** - O Ginásio Estadual de Itaporanga cobrará uma taxa anual de matrícula e bem assim uma de inscrição aos can didatos no concurso de admissão ao primeiro ano.
 
-**§ 2º** - A taxa a que se refere o parágrafo anteri- or será aplicada em favor do próprio educandário, por indicação de uma comissão composta do seu Diretor, de dois representantes, respectivamente, do corpo docente e do discente na forma estipu- lada pelo Regimento Interno do Ginásio.
+**§ 2º** - A taxa a que se refere o parágrafo anterior será aplicada em favor do próprio educandário, por indicação de uma comissão composta do seu Diretor, de dois representantes, respectivamente, do corpo docente e do discente na forma estipulada pelo Regimento Interno do Ginásio.
 
-**Art. 62** - Fica o Govêrno do Estado autorizado a a brir crédito especial até Cr$ 100.000,00 para cobertura das des- pesas previstas na presente Lei.
+**Art. 62** - Fica o Govêrno do Estado autorizado a a brir crédito especial até Cr$ 100.000,00 para cobertura das despesas previstas na presente Lei.
 
 **Art. 7º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 29 de Dezembro de 1961; 72º da Proclamaçao da República. eai
 
 VETO PARCIAL Prevalecendo-me da faculdade que me concede o
 
-art. 52, inciso II, da Constituição Estadual, veto parcialmente, o Decreto Legislativo nº 421/61, provindo do Projeto de Lei n° 197/61, que cria é Gi násio Estadual de Itaporanga e dá outras providências. Com efeito, uma vez criado o estabelecimento, de penderá o seu funcionamento da indispensável aulização da Diretoria do Ensino Secundário, mediante providências a serem adotadas pelo Govêrno do Estado, através da Secretaria de Educação e Cutura. Em sendo assim, não se justificaria a criação i mediata de cargos de Professor Catedrático, para as cadeiras das diver - sas séries, senão apenas quando o Ginásio reunir condições legais de efe- tivo funcionamento. Deixo, portanto, de dar sanção ao art. 3º do De - creto em análise e determino que se o devolva acompanhado das razões dêste VETO, ao Poder Legislativo, para os efeitos previstos na Carta Mag na Estadual. Palácio do Govêrno do Estado da Paraíba, em Jo ão Pessoa, 29 de dezembro de 1961; 729 da Proclamação da República. GOVERMADOR
+art. 52, inciso II, da Constituição Estadual, veto parcialmente, o Decreto Legislativo nº 421/61, provindo do Projeto de Lei n° 197/61, que cria é Gi násio Estadual de Itaporanga e dá outras providências. Com efeito, uma vez criado o estabelecimento, de penderá o seu funcionamento da indispensável aulização da Diretoria do Ensino Secundário, mediante providências a serem adotadas pelo Govêrno do Estado, através da Secretaria de Educação e Cutura. Em sendo assim, não se justificaria a criação i mediata de cargos de Professor Catedrático, para as cadeiras das diver - sas séries, senão apenas quando o Ginásio reunir condições legais de efetivo funcionamento. Deixo, portanto, de dar sanção ao art. 3º do De - creto em análise e determino que se o devolva acompanhado das razões dêste VETO, ao Poder Legislativo, para os efeitos previstos na Carta Mag na Estadual. Palácio do Govêrno do Estado da Paraíba, em Jo ão Pessoa, 29 de dezembro de 1961; 729 da Proclamação da República. GOVERMADOR

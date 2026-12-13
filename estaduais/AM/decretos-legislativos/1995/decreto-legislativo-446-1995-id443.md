@@ -27,7 +27,7 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do qu
 
 DECRETO LEGISLATIVO:
 
-**Art. 1º** - Fica convocada a Assembléia Legislativa do Estado do Amazonas, em caráter extraordiná-rio, no período de 06 à 14 de fevereiro de 1995, a fim de proceder diagnóstico da conjuntura circunscrita à Zona Franca de Manaus.
+**Art. 1º** - Fica convocada a Assembléia Legislativa do Estado do Amazonas, em caráter extraordinário, no período de 06 à 14 de fevereiro de 1995, a fim de proceder diagnóstico da conjuntura circunscrita à Zona Franca de Manaus.
 
 **Art. 2º** - Este Decreto entrará em vigor na data de sua publicação, sem qualquer gravame econômico-financeiro ao Estado.
 

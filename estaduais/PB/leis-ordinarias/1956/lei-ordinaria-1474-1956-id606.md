@@ -21,9 +21,9 @@ LEI N.1.474, de 11 de abri1 de 1956 Cria serviços de abastecimento tagua em cid
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam criados os abastecimentos da- gua das cidades de Alagoa Grande, Guarabira, Catolé do Rocha, Mamanguape e Antenor Navarro, todos subordinados ao Departa - mento de Saneamento do Estado e com sedes, respectivamente, na quelas cidades.
+**Art. 19** - Ficam criados os abastecimentos dagua das cidades de Alagoa Grande, Guarabira, Catolé do Rocha, Mamanguape e Antenor Navarro, todos subordinados ao Departa - mento de Saneamento do Estado e com sedes, respectivamente, na quelas cidades.
 
-Art. 2ª - Aos serviços ora criados compete o contrôle técnico e administrativo das instalações de abaste cimento dágua das respectivas cidades, garantindo a conserva- ção dos mesmos e o seu funcionamento, de acôrdo com as reco - mendações tecnicas ditadas pelo Departamento de Saneamento do Estado•
+Art. 2ª - Aos serviços ora criados compete o contrôle técnico e administrativo das instalações de abaste cimento dágua das respectivas cidades, garantindo a conservação dos mesmos e o seu funcionamento, de acôrdo com as reco - mendações tecnicas ditadas pelo Departamento de Saneamento do Estado•
 
 **Art. 30** - Ficam criadas as seguintes funções, nos referidos abastecimentos:
 
@@ -75,9 +75,9 @@ II - Extranumerários Diaristas: 1 Guarda R-5 1 Auxiliar de Serviço R-4 6 Encar
 
 **Art. 49** - As funções de Administrador serão subg tituidas pelos cargos de Diretor, padrão Q, ocupados por enge - nheiros civis, desde que o abastecimento atinja a um mínimo de 3.000 (três m11) derivações.
 
-**Art. 50** - O Govêrno do Estado providenciará pa- ra que sejam organizados os regulamentos dos serviços ora cria- dos •
+**Art. 50** - O Govêrno do Estado providenciará para que sejam organizados os regulamentos dos serviços ora criados •
 
-**Art. 68** - Fica aberto o crédito de $ 270.000,00 (duzentos e setenta mil cruzeiros) para ocorrer às despesas de - correntes da presente lei, relativamente às funções não previs- tas no Orçamento para 1956.
+**Art. 68** - Fica aberto o crédito de $ 270.000,00 (duzentos e setenta mil cruzeiros) para ocorrer às despesas de - correntes da presente lei, relativamente às funções não previstas no Orçamento para 1956.
 
 **Art. 7°** - Revogam-se as disposições em contra - rio•
 

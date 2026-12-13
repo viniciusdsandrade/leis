@@ -23,7 +23,7 @@ O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 18** - Fica o Poder Executivo autorizado a abrir crédito especi-l, com vigência en dois exercícios finan - ceiros, até a importância de @ 150.000,00 (cento e cinquenta m11 cruzeiros) em favor do Instituto Histórico e Geográfico Paraibano como contribuição do Govêrno do Estado às comemorações do 500 ani versário daquela instituição cultural, que terão luger no próximo ano.
 
-**Parágrafo único** - A referida importância se- rá entregue ao Presidente do Instituto Histórico e Geográfico Pa- raibano por intermédio da Secretaria das Finanças do Estado, me diante apresentação de documentos exigidos por Lei.
+**Parágrafo único** - A referida importância será entregue ao Presidente do Instituto Histórico e Geográfico Paraibano por intermédio da Secretaria das Finanças do Estado, me diante apresentação de documentos exigidos por Lei.
 
 **Art. 20** - São revogadas as disposições em cog trario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1954, 660 da Proclamação da Repú - blica• ateniena
 

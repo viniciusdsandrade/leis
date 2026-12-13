@@ -179,7 +179,7 @@ TABELA XV
 
 SERVENTUÁRIO DE JUSTIÇA
 
-CARGOS VALOR (NCz$ 1,00) – Escrivão das Varas Criminais, das Varas de Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratuita. – Escrivão do Judicial e Anexos do Interior – Escreventes das Varas Criminais, das Varas do Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratuita. – Oficial de Justiça das Varas Criminais, das Varas do Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratui-ta. – Oficial de Justiça de 1ª Entrância – Oficial de Justiça das Varas Cíveis da Capital
+CARGOS VALOR (NCz$ 1,00) – Escrivão das Varas Criminais, das Varas de Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratuita. – Escrivão do Judicial e Anexos do Interior – Escreventes das Varas Criminais, das Varas do Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratuita. – Oficial de Justiça das Varas Criminais, das Varas do Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratuita. – Oficial de Justiça de 1ª Entrância – Oficial de Justiça das Varas Cíveis da Capital
 
 7.000 7.000 6.500 6.200 6.000 5.880
 

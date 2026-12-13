@@ -29,7 +29,7 @@ Reporto-me a Vossa Excelência para comunicar que, nos termos do § 1º do art. 
 
 decreto, interferindo na autonomia deste Poder e violando os Princípios Republicano e da Separação de Poderes, insculpidos, respectivamente, nos arts. 1º e 2º da Carta Magna Outrossim os arts. 10, § 6º, e 41, I, estabelecem que a Lei Orçamentária Anual do exercício de 2019 corresponde à lei específica de que trata o art. 26 da Lei Complementar Federal nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal – LRF) para o repasse de créditos orçamentários a entidades privadas sem fins lucrativos, detentoras de título de Utilidade Pública Estadual que atuem nas áreas de assistência social, saúde, educação, cultura, esporte, meio ambiente, desenvolvimento econômico e turismo. No entanto, a previsão proposta ultrapassa os procedimentos previstos na LRF e, consequentemente, contraria o interesse público, visto que a destinação de recursos para, direta ou indiretamente, cobrir necessidades de pessoas físicas ou déficits de pessoas jurídicas deverá ser autorizada por elementos cumulativos, quais sejam: a) lei específica; b) atendimento das condições estabelecidas na lei de diretrizes orçamentárias; e c) previsão no orçamento ou em seus créditos adicionais. Estas, Senhor Presidente, são as razões que me levaram a vetar parcialmente o Projeto de Lei nº 613/2018, em especial o § 6º do art. 10 e
 
-o inciso I do art. 41, por contrariedade ao interesse público, e os arts. 54, §§ 3º e 4º, e 56, por inconstitucionalidade formal e material, submetendo- as à apreciação dos Senhores Membros da Assembleia Legislativa do Estado de Alagoas.
+o inciso I do art. 41, por contrariedade ao interesse público, e os arts. 54, §§ 3º e 4º, e 56, por inconstitucionalidade formal e material, submetendo-as à apreciação dos Senhores Membros da Assembleia Legislativa do Estado de Alagoas.
 
 JOSÉ RENAN VASCONCELOS CALHEIROS FILHO Governador
 
@@ -163,7 +163,7 @@ SECRETÁRIO DE ESTADO DO MEIO AMBIENTE E DOS RECURSOS HÍDRICOS Av. Fernandes Li
 
 SECRETÁRIA DE ESTADO DA MULHER E DOS DIREITOS HUMANOS Preço MARIA JOSÉ DA SILVA
 
-SECRETÁRIO DE ESTADO DO PLANEJAMENTO, GESTÃO E PATRIMÔNIO Pagamento à vista por cm² R$ 6,16 FABRÍCIO MARQUES SANTOS Para faturamento por cm² R$ 7,40 SECRETÁRIA DE ESTADO DE PREVENÇÃO À VIOLÊNCIA ESVALDA AMORIM BITTENCOURT DE ARAÚJO Publicações SECRETÁRIO DE ESTADO DA SAÚDE CARLOS CHRISTIAN REIS TEIXEIRA Os textos deverão ser digitados em Word (normal), em fonte Times New Roman, tama- nho 8 e largura de 9,3 cm, sendo encaminhados diretamente ao parque gráfico à Av. SECRETÁRIO DE ESTADO DO TRABALHO E EMPREGO Fernandes Lima, s/n, Km 7, Gruta de Lourdes - Maceió/AL, no horário das 08h às 15h ou ARTHUR JESSÉ MENDONÇA DE ALBUQUERQUE pelo e-mail materias@imprensaoficialal.com.br.
+SECRETÁRIO DE ESTADO DO PLANEJAMENTO, GESTÃO E PATRIMÔNIO Pagamento à vista por cm² R$ 6,16 FABRÍCIO MARQUES SANTOS Para faturamento por cm² R$ 7,40 SECRETÁRIA DE ESTADO DE PREVENÇÃO À VIOLÊNCIA ESVALDA AMORIM BITTENCOURT DE ARAÚJO Publicações SECRETÁRIO DE ESTADO DA SAÚDE CARLOS CHRISTIAN REIS TEIXEIRA Os textos deverão ser digitados em Word (normal), em fonte Times New Roman, tamanho 8 e largura de 9,3 cm, sendo encaminhados diretamente ao parque gráfico à Av. SECRETÁRIO DE ESTADO DO TRABALHO E EMPREGO Fernandes Lima, s/n, Km 7, Gruta de Lourdes - Maceió/AL, no horário das 08h às 15h ou ARTHUR JESSÉ MENDONÇA DE ALBUQUERQUE pelo e-mail materias@imprensaoficialal.com.br.
 
 SECRETÁRIO DE ESTADO DO DESENVOLVIMENTO ECONOMICO E TURISMO RAFAEL DE GÓES BRITO Reclamações sobre matérias publicadas deverão ser feitas no prazo máximo de 10 dias.
 
@@ -429,7 +429,7 @@ os recursos.
 
 **Art. 42.** As transferências voluntárias entre o Estado e os Municípios, consignadas na Lei Orçamentária Anual e em seus créditos adicionais a título de cooperação, auxílio ou assistência financeira, dependerão da comprovação pelo ente beneficiado, no ato da assinatura do ajuste, das regularidades necessárias, atendendo ao disposto no art. 25 da Lei Complementar Federal nº 101, de 2000.
 
-**§ 1º** A transferência dos recursos na forma do caput deste artigo dar- se-á mediante a celebração de convênio, contrato de repasse, termo de cooperação ou outro instrumento congênere, que devem obedecer ao que determina a Lei Federal nº 8.666, de 1993, e suas alterações, e a Lei Complementar Federal nº 101, de 2000, e suas alterações
+**§ 1º** A transferência dos recursos na forma do caput deste artigo dar-se-á mediante a celebração de convênio, contrato de repasse, termo de cooperação ou outro instrumento congênere, que devem obedecer ao que determina a Lei Federal nº 8.666, de 1993, e suas alterações, e a Lei Complementar Federal nº 101, de 2000, e suas alterações
 
 **§ 2º** Deverá constar na Lei Orçamentária dos Municípios créditos orçamentários correspondentes à contrapartida das transferências voluntárias.
 
@@ -1827,7 +1827,7 @@ III – a vinculação de seus representantes a qualquer empresa ou entidade que
 
 **§ 6º** A concessão do benefício de que trata o caput deste artigo deverá estar definida na lei orçamentária para o exercício de 2019, que passará a ser à lei específica de que trata o art. 26 da Lei Complementar Federal nº 101, de 2000.
 
-**Art. 11.** As entidades privadas beneficiadas com recursos públicos de quaisquer títulos submeter- se-ão à fiscalização do Poder concedente, para verificação do cumprimento das metas e objetivos referentes aos recursos recebidos.
+**Art. 11.** As entidades privadas beneficiadas com recursos públicos de quaisquer títulos submeter-se-ão à fiscalização do Poder concedente, para verificação do cumprimento das metas e objetivos referentes aos recursos recebidos.
 
 **Art. 12.** As receitas próprias das autarquias, fundações públicas, fundos que tenham estruturas administrativas e/ou operacionais próprias, empresas públicas, sociedades de economia mista e demais entidades controladas, direta ou indiretamente, pelo Estado serão programadas para atender prioritariamente aos gastos com pessoal e encargos sociais, serviço da dívida, contrapartida de financiamentos e de convênios, contratos de repasse, termos de cooperação, termo de fomento, acordo de cooperação e outros instrumentos congêneres com Entidades Federais, e outras despesas com custeio administrativo e operacional.
 

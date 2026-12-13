@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 82 Concede a chira e filhos do São Sebastião de Umbuzeiro, Pedro de Alcantara Filho, a pen- são mensal de seicentos mil réis +600$000). A Assembléa Degislativa do Estudo dccreta e eu sancciono a lei st- guinte:
+LEI N. 82 Concede a chira e filhos do São Sebastião de Umbuzeiro, Pedro de Alcantara Filho, a pensão mensal de seicentos mil réis +600$000). A Assembléa Degislativa do Estudo dccreta e eu sancciono a lei st- guinte:
 
 **Art. 1°** - Fica concedida á viúva e filtos do ex. estacionario fis-
 

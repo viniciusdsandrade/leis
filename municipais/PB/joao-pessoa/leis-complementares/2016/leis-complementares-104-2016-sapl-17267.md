@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.joaopessoa.pb.leg.br/norma/17267"
 fonte_texto: "https://sapl.joaopessoa.pb.leg.br/media/sapl/public/normajuridica/2016/17267/17267_texto_integral.pdf"
 sha256_fonte: "a695e37a96f0ad0b240763c19cd4c8fad3ececbd14e8edf27a88ee21eb2b4593"
-sha256_texto: "dbb14e8d8eb17cf2fdd0f3447a520189cec920dc26c0624044d5e39af3719ea6"
+sha256_texto: "c64cbf50231c44c1990f13326e0febccbda5c6882776a7365b435c1fac7fa36b"
 baixado_em: "2026-12-07"
 ---
 
@@ -61,5 +61,5 @@ III - de suspensão do processo por parcelamento ativo.
 
 **Art. 2º** Enquanto não sobrevier o ato normativo referido no §2° do artigo 136-C, inserido na Lei Complementar n°. 53, de 23 de dezembro de 2008 pelo artigo 1º desta Lei Complementar, o limite de alçada será o equivalente a 100 (cem) UFIR/JP.
 
-**Art. 3º** Esta Lei Complementar entra em vigor na data de sua publicação, revogando- se o artigo 275 da Lei Complementar n° . 53, de 23 de dezembro de 2008. PAÇO DO GABINETE DA PREFEITURA MUNICIPAL DE JOÃO PESSOA-PB, EM 30 DE NOVEMBRO DE 2016. Prefeito PUBUICADO NO SEMANANO C02/1a03 10d2 de 2016 Revel SEGAP Orleide Mº O. Lear Mat. 63.905-2 3 de 3
+**Art. 3º** Esta Lei Complementar entra em vigor na data de sua publicação, revogando-se o artigo 275 da Lei Complementar n° . 53, de 23 de dezembro de 2008. PAÇO DO GABINETE DA PREFEITURA MUNICIPAL DE JOÃO PESSOA-PB, EM 30 DE NOVEMBRO DE 2016. Prefeito PUBUICADO NO SEMANANO C02/1a03 10d2 de 2016 Revel SEGAP Orleide Mº O. Lear Mat. 63.905-2 3 de 3
 

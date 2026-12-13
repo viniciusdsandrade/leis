@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18660"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1981/18660/18660_texto_integral.pdf"
 sha256_fonte: "748d4c404403a4512ebe203d2221f5d6375ba0b423444974cfc30f34e949cca7"
-sha256_texto: "34049d7701243f15d9e23e78c9ed1962c4a7d931e97ae9f9747bed11ab5e2d4c"
+sha256_texto: "56c45cb68262a1dbeada5e4ecd66522205775231c8611d3c56ec2c4e931ac277"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ A Câmara Municipal de Campinas aprovou e eu, Prefeito do Município de Campinas
 
 **§ 2º** - Os Secretários Municipais e os Presidentes das Empresas, Sociedades e Companhias de Economia Mista e Autarquias Municipais vencerão mensalmente subsídios ou pró-labore correspondentes a 2/3(dois terço) dos subsídios do Prefeito Municipal, com verba de representação correspondente a 50% (cinqüenta por cento).
 
-**§ 3º** - Os Diretores de Empresas, Sociedades e Companhias de Economia Mista e Autarquias Municipais, bem assim, os nomeados em comissão para funções em Quadro da Prefeitura, não poderão vencer, mensalmente, pró- labore ou vencimento superior a 80% (oitenta por cento) dos atribuídos aos Presidentes daquelas entidades ou aos Secretários Municipais, com verba de representação correspondente a 50% (cinqüenta por cento).
+**§ 3º** - Os Diretores de Empresas, Sociedades e Companhias de Economia Mista e Autarquias Municipais, bem assim, os nomeados em comissão para funções em Quadro da Prefeitura, não poderão vencer, mensalmente, pró-labore ou vencimento superior a 80% (oitenta por cento) dos atribuídos aos Presidentes daquelas entidades ou aos Secretários Municipais, com verba de representação correspondente a 50% (cinqüenta por cento).
 
 **§ 4º** - Os vencimentos ou renumeração e vantagens atribuídas aos servidores municipais, inclusive o adicional por tempo de serviço, e os proventos de aposentadoria, terão como limite máximo o subsídio e verba de representação atribuídos aos Secretários Municipais.
 

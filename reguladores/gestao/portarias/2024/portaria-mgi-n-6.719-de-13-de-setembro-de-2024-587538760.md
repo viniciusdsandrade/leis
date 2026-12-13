@@ -155,7 +155,7 @@ As ações de formação e de capacitação deverão abordar temas relacionados 
 
 Ocupantes de cargos de liderança, independentemente do nível, deverão participar de formação complementar específica, periodicamente, com conteúdo adequado a gestoras e gestores de equipes.
 
-Os relatórios dos Planos de Desenvolvimento de Pessoas dos órgãos e entidades integrantes do SIPEC deverão consolidar e apresentar as ações formativas realizadas pelas equipes e dirigentes, contendo a carga- horária destinada ao tema, no ano.
+Os relatórios dos Planos de Desenvolvimento de Pessoas dos órgãos e entidades integrantes do SIPEC deverão consolidar e apresentar as ações formativas realizadas pelas equipes e dirigentes, contendo a carga-horária destinada ao tema, no ano.
 
 A capacitação promoverá o desenvolvimento de temas direcionados à rotina de trabalho, dentre eles:
 

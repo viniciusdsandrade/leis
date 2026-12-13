@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Não substitui o texto 
 fonte: "https://sapl.corbelia.pr.leg.br/norma/420"
 fonte_texto: "https://sapl.corbelia.pr.leg.br/media/sapl/public/normajuridica/2000/420/elom_005_-_2000_06_28_-_revisao.pdf"
 sha256_fonte: "eb8844ccfeb6df0bbb92b9b55aa4782940eeb6867723c8489b37e9cff8203465"
-sha256_texto: "b6bca8005af804d2b898dcbd752a491ac43503ad8bcf6b1fb7fa405eda152fc2"
+sha256_texto: "903cab4fdfd2dd04af56c85e6830f43d8d3d88c28adda6c648a4fa535c052f7f"
 baixado_em: "2026-10-16"
 ---
 
@@ -269,7 +269,7 @@ I - até quinze mil habitantes, nove Vereadores;
 
 II - de quinze mil e um até trinta mil habitantes, onze vereadores.
 
-**§ 2º** A fixação do numero de Vereadores e sua alteração, quando for o caso, dar- se-á por decreto legislativo até 06 (seis) meses antes das eleições municipais.
+**§ 2º** A fixação do numero de Vereadores e sua alteração, quando for o caso, dar-se-á por decreto legislativo até 06 (seis) meses antes das eleições municipais.
 
 ##### Seção II Das Sessões da Câmara
 
@@ -943,11 +943,11 @@ V- deixar de apresentar a Câmara, no devido tempo e em forma regular, a propost
 
 VI - descumprir o plano plurianual, a lei de diretrizes orçamentárias e o orçamento anual;
 
-VII - praticar, contra expressa disposição de lei, ato de sua competência ou omitir- se na sua prática;
+VII - praticar, contra expressa disposição de lei, ato de sua competência ou omitir-se na sua prática;
 
 VIII - omitir-se ou negligenciar na defesa de bens, rendas, direitos ou interesses do Município
 
-IX - ausentar-se do Município, por tempo superior ao permitido em lei, ou afastar- se do cargo, sem autorização da Câmara Municipal;
+IX - ausentar-se do Município, por tempo superior ao permitido em lei, ou afastar-se do cargo, sem autorização da Câmara Municipal;
 
 X - proceder de modo incompatível com a dignidade e decoro do cargo.
 
@@ -1723,7 +1723,7 @@ I - formação de consciência sanitária individual, nas primeiras idades do en
 
 II - serviços hospitalares e dispensários, cooperando com a União e o Estado, bem como com as iniciativas particulares e filantrópicas;
 
-III - combate as moléstias especificas, contagiosas e infecto- contagiosas;
+III - combate as moléstias especificas, contagiosas e infecto-contagiosas;
 
 IV - combate ao uso de tóxicos e substâncias entorpecentes;
 

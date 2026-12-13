@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.doresdoindaia.mg.leg.br/norma/766"
 fonte_texto: "https://sapl.doresdoindaia.mg.leg.br/ta/572/text"
 sha256_fonte: "f59afd728c78fef4e8159f727c03a65814df2200967824525a41a7a4016d7f94"
-sha256_texto: "c85fc6b2a45156df4e1f1153f55f9ca60a77784d77e3bd7039cba14b30ab48fa"
+sha256_texto: "f566d7be20a104a6d9157480d262059aaab7ed2b6426e8cf38936725dcc91d2d"
 capturado_em_fonte: "2026-10-28T10:17:49.354426-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -67,7 +67,7 @@ a distribuição através do Centro não inviabiliza ações da iniciativa priva
 
 VII –
 
-cadastrar recebimento das doações/arrecadações, registrando- as em livro próprio que conterá, no mínimo, relação dos bens doados os dados do doador, com assinatura dos mesmos.
+cadastrar recebimento das doações/arrecadações, registrando-as em livro próprio que conterá, no mínimo, relação dos bens doados os dados do doador, com assinatura dos mesmos.
 
 
 VIII –

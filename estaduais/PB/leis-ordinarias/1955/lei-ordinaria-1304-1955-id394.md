@@ -23,4 +23,4 @@ O Governador do Estado da Paraíba; Paço erbor pre o Podes Lertaletivo decreta 
 
 **Art. 18** - Fie estido o corro de féenteo e Tecedução, palião "!I', lotate n. Socartante dee Pinanes.
 
-**Art. 20** - Fico eriado o corro de Assistente Técnico de Recontração, palato "P", lotado no Serviço Contral de Adrintstenção da Secreteria das Fina ças. Ari. 30 - Peta Ici entrará e: vigor n data do sur mild/orção, povorelas de dieogiados er contrário. Palácio do Govêrno do Estado da Paralia, em João Postos, / de reverbro de 1955, 678 de Proclaração da Repú- blica. Foretani Interoperass
+**Art. 20** - Fico eriado o corro de Assistente Técnico de Recontração, palato "P", lotado no Serviço Contral de Adrintstenção da Secreteria das Fina ças. Ari. 30 - Peta Ici entrará e: vigor n data do sur mild/orção, povorelas de dieogiados er contrário. Palácio do Govêrno do Estado da Paralia, em João Postos, / de reverbro de 1955, 678 de Proclaração da República. Foretani Interoperass

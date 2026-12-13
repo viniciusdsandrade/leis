@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.rorainopolis.rr.leg.br/norma/356"
 fonte_texto: "https://sapl.rorainopolis.rr.leg.br/media/sapl/public/normajuridica/2021/356/lei_organica_municipal.pdf"
 sha256_fonte: "0c2231c7f73d9079594818e444bb29a2862837a4a9306f46c5ba7b841eae81b9"
-sha256_texto: "e7f938586da94993c606c482ca8b13ca8491eec1e09f1413788c5344e84269a9"
+sha256_texto: "79dc025bd19d6fba2439fbd2b710295517926f33262c2e514145b7424c3ef305"
 baixado_em: "2026-10-15"
 ---
 
@@ -746,7 +746,7 @@ IV - dar posse ao Prefeito e ao Vice-Prefeito quando eleitos, conhecer de sua re
 
 V - conceder licença ao Prefeito, ao Vice-Prefeito e aos vereadores para afastamento do cargo;
 
-VI - autorizar, por maioria absoluta de seus membros, o Prefeito e o Vice Prefeito ausentar- se do município, por mais de 15 (quinze) dias ou do território nacional por qualquer tempo. (NR) (Emenda n.05 de 17 de dezembro de 2013)
+VI - autorizar, por maioria absoluta de seus membros, o Prefeito e o Vice Prefeito ausentar-se do município, por mais de 15 (quinze) dias ou do território nacional por qualquer tempo. (NR) (Emenda n.05 de 17 de dezembro de 2013)
 
 VII - fixar, para cada exercício financeiro, a remuneração, em forma de subsídio, do Prefeito, do Vice-Prefeito, bem como dos Secretários Municipais; e, de seus membros para a Legislatura seguinte. (NR) (Emenda n.05 de h7 de dezembro de 2013)
 

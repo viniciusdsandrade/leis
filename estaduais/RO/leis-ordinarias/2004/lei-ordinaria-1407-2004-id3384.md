@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA
 
-LEI N° 1407, DE 20 DE SETEMBRO DE 2004. Declara de utilidade pública a Associação Benefi- cente São José, em Ouro Preto D'Oeste.
+LEI N° 1407, DE 20 DE SETEMBRO DE 2004. Declara de utilidade pública a Associação Beneficente São José, em Ouro Preto D'Oeste.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 

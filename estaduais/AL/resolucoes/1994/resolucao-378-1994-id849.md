@@ -25,9 +25,9 @@ O Presidente da ASSEMBLÉIA LEGISLATIVA faz saber que o Poder Legislativo decret
 
 **Art. 2º** - Fica assegurado aos servidores classificados nos Símbolos de 01 à 20 e ALS, o que dispõe o § 1º do art. lº da Resolu ção nº 373, de 14 de setembro de 1993 e o art. 1º da Resolução nº 366, de 26 de novembro de 1992, respectivamente.
 
-**Art. 3º** - O disposto nesta Resolução aplica-se aos servido- res inativos do Poder Legislativo, no que dispõe o art. 40, §§ 4º e 5º da Constituição Federal.
+**Art. 3º** - O disposto nesta Resolução aplica-se aos servidores inativos do Poder Legislativo, no que dispõe o art. 40, §§ 4º e 5º da Constituição Federal.
 
-**Art. 4º** - As despesas com a execução desta Resolução corre- rão à conta de recursos próprios consignados na Lei Orçamentária.
+**Art. 4º** - As despesas com a execução desta Resolução correrão à conta de recursos próprios consignados na Lei Orçamentária.
 
 **Art. 5º** - Esta Resolução entrará em vigor na data de sua pu blicação, e seus efeitos financeiros a partir de lº de março de 1994, revogadas às disposições em contrário. SALA DAS SESSÕES DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE ALA
 

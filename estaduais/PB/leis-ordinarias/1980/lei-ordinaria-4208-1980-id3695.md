@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica denominada de 'Dr. Luiz Gonzaga Burity", a rodovia que liga a BR-230 ao Município de Ingã, recentemente inaugura da pelo Governador do Estado.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 15 de dezembro de 1980; 92° da Proclamação da República. blonizgerralati ( Clóvis Bezerra Cavalcanti ) GOVERNADOR. EM EXERCICIO ) Sílvinó Sobrinho (Joše SECRETARIO DOS TRANSPORTES E OBRAS
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 15 de dezembro de 1980; 92° da Proclamação da República. blonizgerralati ( Clóvis Bezerra Cavalcanti ) GOVERNADOR. EM EXERCICIO ) Sílvinó Sobrinho (Joše SECRETARIO DOS TRANSPORTES E OBRAS
 
 DESTA DATA 161 13 1:80

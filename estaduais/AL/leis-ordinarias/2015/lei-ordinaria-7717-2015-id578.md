@@ -51,7 +51,7 @@ IX – acompanhar as ações do Poder Executivo relativas às políticas de gên
 
 X – acompanhar e opinar sobre a elaboração de programas sociais e legislações nas questões de interesse da mulher;
 
-XI – receber e examinar denúncias relativas à discriminação da mulher e encaminhá- las aos órgãos competentes para as providências cabíveis, acompanhando sua apuração;
+XI – receber e examinar denúncias relativas à discriminação da mulher e encaminhá-las aos órgãos competentes para as providências cabíveis, acompanhando sua apuração;
 
 XII – apoiar as atividades das entidades da sociedade civil relacionadas com a questão da mulher, sem interferir em seu conteúdo e orientação, a fim de preservar sua autonomia;e
 

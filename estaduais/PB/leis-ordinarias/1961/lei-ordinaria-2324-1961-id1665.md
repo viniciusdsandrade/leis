@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - Fica elevada para ($ 120.000,00 (cento • vin te mil cruzeiros) a subvenção anual concedida ao Centro Social'Pa dre Dehon", desta Capital, ex-vi da Lei n° 1.970, de 29 de Janei ro de 1959•
 
-**Art. 22** - Para ocorrer à despesa de que trata o artigo precedente, no corrente exercício, fica autorizado o Poder Execu- tivo a abrir o crédito especial de 0$ 96.000,00 (noventa e seis mil cruzeiros).
+**Art. 22** - Para ocorrer à despesa de que trata o artigo precedente, no corrente exercício, fica autorizado o Poder Executivo a abrir o crédito especial de 0$ 96.000,00 (noventa e seis mil cruzeiros).
 
 **Art. 30** - A subvenção em aprêço será incluida, anual - mente, na Lei Orçamentária do Estado, a partir do exercício de 1962, revogadas as disposições em contrário. em João Pes - Palácio do Govêrno do Estado da Paraíba, soa 29 de Julho de 1961; 722 da Proclamação da Republica• воми 3001
 

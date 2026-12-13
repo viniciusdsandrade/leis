@@ -17,7 +17,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.204 , de 06 de dezembro de 1989
 
-Dá novos valores aos níveis de vencimen- to das Categorias Funcionais do Grupo Servi- ços de Assistência Judiciária SAJ-1400, e dá outras providências.
+Dá novos valores aos níveis de vencimento das Categorias Funcionais do Grupo Serviços de Assistência Judiciária SAJ-1400, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Paço saber que o Poder Legislativo decreta e eu sancic1no a seg111nte l.ei:
 
@@ -31,7 +31,7 @@ Os níveis de vencimento dos Defensores Públi-
 
 Lei correrao a conta das dotações próprias consignadas no Orçamento Ge ral do Estado para o Poder Executivo.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publi- caçao, produzindo efeitos financeiros a partir de 19 de outubro de 198 9 •
+**Art. 49** - Esta Lei entra em vigor na data de sua publicaçao, produzindo efeitos financeiros a partir de 19 de outubro de 198 9 •
 
 **Art. 59** - Revogam-se as disposições em contrário.
 

@@ -19,7 +19,7 @@ GOVERNADORIA - CASA CIVIL
 
 LEI N° 5.667, DE 30 DE NOVEMBRO DE 2023. Cria a Ajuda de Custo para Atividade Voluntária de Fiscalização, Educação e Apoio Técnico- Administrativo de Trânsito - ACAVT, no âmbito do Departamento Estadual de Trânsito - DETRAN, revoga a Lei n° 4.111, de 17 de julho de 2017, e dá outras providências. O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Ao empregado público ou servidor do Departamento Estadual de Trânsito - DETRAN que, voluntariamente, em período de folga, realizar atividades de fiscalização, educação e apoio técnico- administrativo de trânsito, exclusivamente desenvolvidas fora do horário normal de expediente, nos feriados e finais de semana, conceder-se-á ajuda de custo para atender às despesas de transporte, locomoção urbana e alimentação.
+**Art. 1°** Ao empregado público ou servidor do Departamento Estadual de Trânsito - DETRAN que, voluntariamente, em período de folga, realizar atividades de fiscalização, educação e apoio técnico-administrativo de trânsito, exclusivamente desenvolvidas fora do horário normal de expediente, nos feriados e finais de semana, conceder-se-á ajuda de custo para atender às despesas de transporte, locomoção urbana e alimentação.
 
 **§ 1°** A verba de que trata o caput é denominada de Ajuda de Custo para Atividade Voluntária de Fiscalização, Educação e Apoio Técnico-Administrativo de Trânsito - ACAVT.
 

@@ -21,7 +21,7 @@ GOVERNO DA PARAIBA .
 
 LEI N. 530, de 17 de :fevereiro de 1951.
 
-, , Trans:fere a sede do Hunicipio de são João do Cariri para a cida- de do mesmo nome.
+, , Trans:fere a sede do Hunicipio de são João do Cariri para a cidade do mesmo nome.
 
 o Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

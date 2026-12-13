@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA LEl N.2.309 de 27 de Junho de 19 61 Autoriza a abertura de c
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a constru- ir na Vila de Pirauá, do Município de Umbuzeiro, um prédio para a instalaçao de um Grupo Escolar.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a construir na Vila de Pirauá, do Município de Umbuzeiro, um prédio para a instalaçao de um Grupo Escolar.
 
 **Art. 2º** - Para dar execução ao artigo anterior, é aberto o crédito especial de $ 300.000,00 (trezentos mil cruzeiros).
 

@@ -1930,7 +1930,7 @@ Complementar
 
 Interpretação:
 
-A operadora deverá possuir uma política de risco de crédito, que envolve a avaliação dos critérios de aceitação, estabelecendo limites para cada contraparte, através de análise da capacidade econômico- financeira, tempo de atividade e histórico de relacionamento do cliente no mercado, quando couber. Os ativos sujeitos ao risco de crédito deverão ser classificados minimamente com base no perfil do atraso para cada tipo de contratação (por exemplo: coletivo empresarial e coletivo por adesão) de modo a detectar as operações que necessitam de um maior grau de acompanhamento ou que demandem ações mais enérgicas, inclusive de cunho judicial.
+A operadora deverá possuir uma política de risco de crédito, que envolve a avaliação dos critérios de aceitação, estabelecendo limites para cada contraparte, através de análise da capacidade econômico-financeira, tempo de atividade e histórico de relacionamento do cliente no mercado, quando couber. Os ativos sujeitos ao risco de crédito deverão ser classificados minimamente com base no perfil do atraso para cada tipo de contratação (por exemplo: coletivo empresarial e coletivo por adesão) de modo a detectar as operações que necessitam de um maior grau de acompanhamento ou que demandem ações mais enérgicas, inclusive de cunho judicial.
 
 (ANS, 2018); (ANS, 2019)
 
@@ -2886,7 +2886,7 @@ Possíveis Formas de Obtenção de Evidências:
 
 A análise da conformidade se dará pela verificação dos contratos ou documentos internos com os prestadores de serviço de saúde, das cláusulas de obrigatoriedade de disponibilização para a operadora dos certificados, diplomas e alvarás necessários ao funcionamento da rede prestadora, segundo a legislação municipal, estadual e federal, dentro do prazo legal ou de validade, incluindo a verificação das formas de controle e de atualização de documentos, ressaltando-se a necessidade do acompanhamento dos prazos de validade dos documentos.
 
-Os procedimentos de contratualização da rede de prestadores de serviço devem contemplar, dentre outros itens: (1) para os profissionais de saúde que atuam em consultórios isolados: o registro no Conselho Profissional correspondente e a licença sanitária do consultório isolado e registro no Cadastro Nacional de Estabelecimentos de Saúde - CNES; (2) para os estabelecimentos de saúde (excetuando- se os consultórios isolados): licença de funcionamento sanitário; anotação de responsabilidade técnica e inscrição da empresa junto ao(s) Conselho(s) Profissional(ais) correspondente(s); e registro no Cadastro Nacional de Estabelecimentos de Saúde - CNES. Igualmente, devem ser considerados nestes procedimentos outras autorizações, certificações, alvarás e licenciamentos exigidos pela legislação municipal, estadual e federal, de acordo com a área de abrangência geográfica dos produtos da operadora.
+Os procedimentos de contratualização da rede de prestadores de serviço devem contemplar, dentre outros itens: (1) para os profissionais de saúde que atuam em consultórios isolados: o registro no Conselho Profissional correspondente e a licença sanitária do consultório isolado e registro no Cadastro Nacional de Estabelecimentos de Saúde - CNES; (2) para os estabelecimentos de saúde (excetuando-se os consultórios isolados): licença de funcionamento sanitário; anotação de responsabilidade técnica e inscrição da empresa junto ao(s) Conselho(s) Profissional(ais) correspondente(s); e registro no Cadastro Nacional de Estabelecimentos de Saúde - CNES. Igualmente, devem ser considerados nestes procedimentos outras autorizações, certificações, alvarás e licenciamentos exigidos pela legislação municipal, estadual e federal, de acordo com a área de abrangência geográfica dos produtos da operadora.
 
 Do mesmo modo, deve haver procedimentos documentados para verificação da renovação do registro junto aos Conselhos Profissionais correspondentes dos profissionais que atuam em consultórios isolados e, para os demais estabelecimentos de saúde, renovação da licença sanitária, certificado de anotação de responsabilidade técnica, certificado de inscrição da empresa junto ao(s) Conselho(s) Profissional(ais) e de outras autorizações, certificações, alvarás e licenciamentos concedidos por período determinado.
 
@@ -3312,7 +3312,7 @@ Essencial
 
 Interpretação:
 
-O sistema de referência e contra referência em saúde foi criado para melhorar a atenção global ao paciente. Através de uma troca de informações eficaz entre os diferentes níveis de assistência, permite- se a criação de um ambiente favorável à abordagem do paciente como um todo (SANTOS, 2015).
+O sistema de referência e contra referência em saúde foi criado para melhorar a atenção global ao paciente. Através de uma troca de informações eficaz entre os diferentes níveis de assistência, permite-se a criação de um ambiente favorável à abordagem do paciente como um todo (SANTOS, 2015).
 
 Os sistemas de acesso regulado à atenção à saúde constituem-se de estruturas operacionais, que medeiam uma oferta determinada e uma demanda por serviços de saúde, de forma a racionalizar o acesso de acordo com graus de riscos e normas definidas em protocolos de atenção à saúde e em fluxos assistenciais.
 
@@ -3354,7 +3354,7 @@ Interpretação:
 
 De acordo com o Ministério da Saúde, a busca ativa é um procedimento fundamental no conjunto de ações de cuidados primários em saúde e vigilância epidemiológica, tendo por objetivo a identificação precoce de casos suspeitos e uma rápida confirmação para orientar a adequação de medidas de controle e follow-up, principalmente no caso de doenças graves e agravos de notificação compulsória.
 
-A busca ativa pode também ser compreendida como uma das formas de identificação de uma população- alvo, como em medidas de rastreamento populacional para determinadas patologias que necessitam de prevenção ou controle (ex. Cânceres rastreáveis, hanseaníase, tuberculose pulmonar, diabetes e outros). Na busca ativa, como a própria expressão indica, o serviço de saúde busca os beneficiários de forma ativa, direcionando para o serviço mais adequado, sem aguardar que as pessoas sintam a necessidade de buscar um serviço de saúde qualquer, por exemplo, para a busca de um exame diagnóstico com resultado positivo para uma patologia grave. Muitas vezes a "busca ativa" é usada como o oposto da simples "demanda espontânea", situação na qual o sistema de saúde aguarda passivamente a procura espontânea do beneficiário pelo serviço.
+A busca ativa pode também ser compreendida como uma das formas de identificação de uma população-alvo, como em medidas de rastreamento populacional para determinadas patologias que necessitam de prevenção ou controle (ex. Cânceres rastreáveis, hanseaníase, tuberculose pulmonar, diabetes e outros). Na busca ativa, como a própria expressão indica, o serviço de saúde busca os beneficiários de forma ativa, direcionando para o serviço mais adequado, sem aguardar que as pessoas sintam a necessidade de buscar um serviço de saúde qualquer, por exemplo, para a busca de um exame diagnóstico com resultado positivo para uma patologia grave. Muitas vezes a "busca ativa" é usada como o oposto da simples "demanda espontânea", situação na qual o sistema de saúde aguarda passivamente a procura espontânea do beneficiário pelo serviço.
 
 Podem ser citados como exemplos de ações de busca ativa, envio de material explicativo para o domicílio do beneficiário, contatos telefônicos e ida ao domicílio do beneficiário.
 
@@ -3738,7 +3738,7 @@ Interpretação:
 
 A avalição econômico-financeira é a análise quantitativa dos custos e resultados de uma intervenção em programas e projetos. Sua finalidade é identificar a melhor utilização dos recursos através da estimativa e comparação de custos e consequências das opções existentes para a consecução de um objetivo dentro do programa (ZUNIGA, 1994).
 
-A avaliação econômico-financeira deve ser utilizada para elaboração de plano de ação, pois implica um processo de tomada de decisões mais embasado, uma vez que observa um parâmetro totalmente objetivo e racional, considerando um sistema consistente de valores para a consecução dos objetivos do programa. Os gestores então podem realizar os processos de decisão de forma transparente, indicando os critérios de decisão e a prioridade na alocação de recursos de acordo com a avaliação econômico- financeira (ROVIRA, 2004).
+A avaliação econômico-financeira deve ser utilizada para elaboração de plano de ação, pois implica um processo de tomada de decisões mais embasado, uma vez que observa um parâmetro totalmente objetivo e racional, considerando um sistema consistente de valores para a consecução dos objetivos do programa. Os gestores então podem realizar os processos de decisão de forma transparente, indicando os critérios de decisão e a prioridade na alocação de recursos de acordo com a avaliação econômico-financeira (ROVIRA, 2004).
 
 Assim, a avaliação econômico-financeira dos resultados do Programa é etapa essencial para a tomada de decisões no sentido de fazer ajustes e modificações no plano de ação do programa.
 
@@ -9458,7 +9458,7 @@ MIRALDO, C., A utilização de sistema de informação para gestão das demandas
 
 NASCIMENTO, D.C.O et al, Estratégia de marketing em um plano de saúde: utilização de ferramenta MASP na resolução de problemas e na conquista da fidelização de clientes no norte fluminense. XXX ENCONTRO NACIONAL DE ENGENHARIA DE PRODUÇÃO, São Carlos, SP, 2010.
 
-OPAS - Organização Pan-Americana da Saúde e ANS-Agência Nacional de Saúde. Conhecimento técnico- científico para qualificação da saúde suplementar. Brasília. DF: OPAS; Reio de Janeiro: ANS, 2015, 192 p.
+OPAS - Organização Pan-Americana da Saúde e ANS-Agência Nacional de Saúde. Conhecimento técnico-científico para qualificação da saúde suplementar. Brasília. DF: OPAS; Reio de Janeiro: ANS, 2015, 192 p.
 
 PIVA, L. C. et al., Relação entre satisfação, retenção e rentabilidade de clientes no setor de planos de saúde. Revista de Ciências da Administração , v. 9, n. 19, p. 54-80, set./dez. 2007.
 

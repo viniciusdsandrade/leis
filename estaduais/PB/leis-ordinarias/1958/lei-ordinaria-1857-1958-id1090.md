@@ -23,9 +23,9 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo do Estad
 
 **Art. 10** - É assegurada a estabilidade no serviço ativ o militar, independente do engajamento e do reengajamento, aos Sargen - tos da Polícia M1l1tar do Estado, que contem ou venham a contar dez (10) anos ou mais de serviço militar.
 
-**Art. 20** - Os Sargentos serao obrigatoriamente submeti - dos à inspeção de saúde, trienalmente, e reformados se considerados f sicamente incapazes para o serviço militar, na conformidade da legis- lação em vigor.
+**Art. 20** - Os Sargentos serao obrigatoriamente submeti - dos à inspeção de saúde, trienalmente, e reformados se considerados f sicamente incapazes para o serviço militar, na conformidade da legislação em vigor.
 
-**Art. 30** - Será passivel de exclusão ou expulsão o sar - gento, que, em-sentañça passada em julgado, fôr condenado à pena res- tritiva da l1berdade individual superior a dois (2) anos, ou declara- do em processo regular e por decisão de órgão militar competente para o julgamento, responsável pela prática de ato prejudicial à ordem pú- blica, nocivo à disciplina militar ou atentatória ao Estado ou às 10g tituições constitucionais.
+**Art. 30** - Será passivel de exclusão ou expulsão o sar - gento, que, em-sentañça passada em julgado, fôr condenado à pena restritiva da l1berdade individual superior a dois (2) anos, ou declarado em processo regular e por decisão de órgão militar competente para o julgamento, responsável pela prática de ato prejudicial à ordem pública, nocivo à disciplina militar ou atentatória ao Estado ou às 10g tituições constitucionais.
 
 Art. 4e - Esta Lei entrará em vigor na data de sua pu - blicação, revogadas às disposições em contrário. Palácio do Govêrno do Batado da Faraiba, em João Pessoa 13 de setembro de 1958, 700 da Proclamação da Repúólica. sedio prade
 

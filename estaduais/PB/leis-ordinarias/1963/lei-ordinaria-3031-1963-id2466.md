@@ -21,7 +21,7 @@ LEI N.° 3.031 , de 23 de Abril de 19 63 Abre crédito especial de Cr$ 300.000,0
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir à Secretaria de Educação e Cultura o crédito especial de Cr$ 300. 000, 00 (trezen tos mil cruzeiros) para ocorrer às despesas com a publicação das obras comple- tas do poeta SILVINO OLAVO.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a abrir à Secretaria de Educação e Cultura o crédito especial de Cr$ 300. 000, 00 (trezen tos mil cruzeiros) para ocorrer às despesas com a publicação das obras completas do poeta SILVINO OLAVO.
 
 **Art. 2º** - A despesa decorrente da presente Lei cons - tará do Orçamento do Estado, para o exercício de 1963.
 

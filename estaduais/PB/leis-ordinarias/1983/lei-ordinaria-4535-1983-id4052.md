@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÉRNO DA PARAIBA de 19 83 , de 18 de
 
-LEI N.° 4.535 novembro Dã nome a Conjunto Ha- bitacional da cidade de Catolé do Rocha e/ou outras providências.
+LEI N.° 4.535 novembro Dã nome a Conjunto Habitacional da cidade de Catolé do Rocha e/ou outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

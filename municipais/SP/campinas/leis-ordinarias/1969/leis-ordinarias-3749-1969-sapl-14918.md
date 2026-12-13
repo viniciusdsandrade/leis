@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 20342 - PLO 13
 fonte: "https://sapl.campinas.sp.leg.br/norma/14918"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1969/14918/14918_texto_integral.pdf"
 sha256_fonte: "d4c3d077bd2dc3d437ba7c97400a912b7d9ba5aa49d4c8950a22a6f2171e0506"
-sha256_texto: "e926bab2afadf555d6b2422584026e4e0c2f6667d66b569275aa2ea83db4d671"
+sha256_texto: "aa191725e22a49e6a098db861e85a255f623fbc6fde666f8d0fcd26a95a338a0"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal decreta e eu, Dr. Romeu Santini, seu presidente, promulgo, n
 
 **Artigo 2º** - Os resíduos gasosos, fumaças, gases, poeiras, ou qualquer estado da matéria, provenientes de atividades industriais, comerciais, residenciais ou correlatas só poderão ser lançadas na atmosfera, direta ou indiretamente, quando não venham a polui-la.
 
-**§ 1º** - Considera-se poluição, as alterações qualificativas ou quantitativas da composição do ar, que possam constituir prejuízo à saúde, à segurança a ao bem- estar da população.
+**§ 1º** - Considera-se poluição, as alterações qualificativas ou quantitativas da composição do ar, que possam constituir prejuízo à saúde, à segurança a ao bem-estar da população.
 
 **§ 2º** - Quando os lançamentos na atmosfera, referidos neste artigo, apesar de
 

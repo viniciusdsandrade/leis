@@ -55,15 +55,15 @@ do Estado do Amazonas – CODEAMA os dados necessários ao licenciamento da unid
 
 **Art. 8º** - Fica proibido em todo o território do Estado do Amazonas a produção, comercialização, o uso e a distribuição dos produtos agrotóxicos organoclorados.
 
-Parágrafo Único - Constituem exceção à proibição constan-te neste artigo.
+Parágrafo Único - Constituem exceção à proibição constante neste artigo.
 
 a) O uso de iscas fornecidas à base de Aldrin e Dedecacloro;
 
 b) O uso de cupinicidas à base de Áldrin para o emprego em florestamento e reflorestamento;
 
-c) A aplicação em campanhas de saúde pública por entida-des competentes, fazendo-se prévia comunicação ao Conselho Estadual de Ciência e Tecnologia.
+c) A aplicação em campanhas de saúde pública por entidades competentes, fazendo-se prévia comunicação ao Conselho Estadual de Ciência e Tecnologia.
 
-d) O uso emergencial na agricultura, a critério do Conse-lho Estadual de Ciência e Tecnologia, sob orientação das Secretarias de Saúde e de Produção Rural, fixando-se na autorização o tempo e a área de uso.
+d) O uso emergencial na agricultura, a critério do Conselho Estadual de Ciência e Tecnologia, sob orientação das Secretarias de Saúde e de Produção Rural, fixando-se na autorização o tempo e a área de uso.
 
 e) Admitir a comercialização, o uso e a distribuição de produtos do princípio ativo "Paraquat" somente sob a forma de venda aplicada.
 

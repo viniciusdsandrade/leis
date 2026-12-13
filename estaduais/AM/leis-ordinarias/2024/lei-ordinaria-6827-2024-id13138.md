@@ -93,7 +93,7 @@ I – auto declaração de Scale Up, por meio de registro de acordo com a determ
 
 II – sede, matriz e domicílio no Estado do Amazonas; e
 
-III – receita bruta superior a R$ 360.000 (trezentos e sessenta mil reais), em cada ano- calendário e igual ou inferior a R$ 4.800.000,00(quatro milhões e oitocentos mil reais).
+III – receita bruta superior a R$ 360.000 (trezentos e sessenta mil reais), em cada ano-calendário e igual ou inferior a R$ 4.800.000,00(quatro milhões e oitocentos mil reais).
 
 **§ 1º** Considera-se receita bruta, para fins do disposto nesta Lei, o produto da venda de bens e serviços nas operações de conta própria, o preço dos serviços prestados e o resultado nas operações em conta própria, o preço dos serviços prestados e o resultado nas operações em conta alheia, não incluídas as vendas canceladas e os descontos incondicionais concedidos.
 
@@ -113,7 +113,7 @@ III – a capacitação ao empreendedor, para que possa compreender e executar o
 
 **§ 1º** Findo o contrato a que se refere o caput, sem ter havido o alcance integral ou somente havendo o alcance parcial do resultado almejado, o órgão ou entidade contratante poderá, mediante auditoria técnica e financeira, prorrogar seu prazo de duração ou elaborar relatório final, dando-o por encerrado.
 
-**§2º** O pagamento decorrente de contratação prevista no caput será efetuado proporcionalmente aos trabalhos executados no projeto, consoante o cronograma físico- financeiro aprovado, com a possibilidade de adoção de remunerações adicionais associadas ao alcance de metas de desempenho no projeto.
+**§2º** O pagamento decorrente de contratação prevista no caput será efetuado proporcionalmente aos trabalhos executados no projeto, consoante o cronograma físico-financeiro aprovado, com a possibilidade de adoção de remunerações adicionais associadas ao alcance de metas de desempenho no projeto.
 
 **§ 3º** Para os fins referidos no caput, a Administração Pública poderá, mediante justificativa expressa, contratar concomitante mais de uma Scale Up com pelo menos um dos objetivos de:
 

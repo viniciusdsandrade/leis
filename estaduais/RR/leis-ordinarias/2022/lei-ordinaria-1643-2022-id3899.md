@@ -105,7 +105,7 @@ Chefiar e administrar as unidades de biblioteca CD[-] CHEFE DE pública. Prestar
 
 Chefiar e coordenar a execução de atividades, CDl-l CHEFEDESERVICOS 1.393.42 auxiliando os gerentes de núcleo e chefes de divisão no desempenho de suas competências.
 
-Coordenar a execução das atividades didático- pedagógicas. Assessorar na elaboração e avaliação da proposta pedagógica da instituição de ensino. Coordenar a integração entre o corpo docente e a CNEED-V COORDENADOR equipe técnica. Prestar assessoramento,orientar e PEDAGOGICO 1.393,42 supervisionar a execução da proposta pedagógica pelos docentes. Assessorar os gestores na sua área de competência;orientar medidas e ações de melhoria do processo ensino-aprendizagem; exercer ousas atividades correlatas.
+Coordenar a execução das atividades didático-pedagógicas. Assessorar na elaboração e avaliação da proposta pedagógica da instituição de ensino. Coordenar a integração entre o corpo docente e a CNEED-V COORDENADOR equipe técnica. Prestar assessoramento,orientar e PEDAGOGICO 1.393,42 supervisionar a execução da proposta pedagógica pelos docentes. Assessorar os gestores na sua área de competência;orientar medidas e ações de melhoria do processo ensino-aprendizagem; exercer ousas atividades correlatas.
 
 Exercer a gerência de unidade em nível de CDl-ll GEJ{ENTEDEAREA 1.254,08 execução instrumental ou programática, em subordinação às divisões ou núcleos, na forma disposta em regulamento próprio.
 

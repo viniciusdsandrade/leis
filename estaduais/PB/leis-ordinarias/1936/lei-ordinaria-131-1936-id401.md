@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N. 131 Fica officializado o Curso Com- percial mantido pelo Collegio "Nos- sa senhora da LuzẠạ em Guarabira. A Assembléa Legislativa do Estado decreta e en sancciono a lei a kninte:
+LEI N. 131 Fica officializado o Curso Com- percial mantido pelo Collegio "Nossa senhora da LuzẠạ em Guarabira. A Assembléa Legislativa do Estado decreta e en sancciono a lei a kninte:
 
 Art. 1" - Fica officializado o Curso Comercial. mantido pelo
 

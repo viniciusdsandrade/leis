@@ -21,7 +21,7 @@ LEI N. 1.609, de 20 de nove bro de 19 56 Isente do pagamento de taxas de consuno
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Lorialetivo decreta e eu sencioro a soruinto Lei:
 
-Art. 1f - Pican isentos do pagemento dos texes de consumo dárua o "Hospital Resionel" e o "Colégio Hossa Se- nhora de Juz", de Guarobira.
+Art. 1f - Pican isentos do pagemento dos texes de consumo dárua o "Hospital Resionel" e o "Colégio Hossa Senhora de Juz", de Guarobira.
 
 **Art. 28** - Este Ini entrará em vicor a partir da sua publicação, revesados as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em hão Pessoa, 20 de novembro de 1956, 688 de Proclamação da Repúbl1- Hario Nidiro ca •
 

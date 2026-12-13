@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s .111 ' de 02 de dezembro de 19 88
 
-Reconhece de Utilidade Pública a ASSOCIAÇÃO DE AMIGOS E MORADORES DO BOA VISTA, BAIRRO DE VÃRZEA NOVA, munici pio de Santa Rita, e dá outras providên- cias.
+Reconhece de Utilidade Pública a ASSOCIAÇÃO DE AMIGOS E MORADORES DO BOA VISTA, BAIRRO DE VÃRZEA NOVA, munici pio de Santa Rita, e dá outras providências.
 
-O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lQ - Fica reconhecida de Utilidade Pública a ASSO- CIAÇÃO DOS AMIGOS E MORADORES DO BOA VISTA, BAIRRO DE VÃRZEA NOVA, mu- nicípio de Santa Rita - Pb.
+O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lQ - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO DOS AMIGOS E MORADORES DO BOA VISTA, BAIRRO DE VÃRZEA NOVA, município de Santa Rita - Pb.
 
 Art. 2Q - A presente Lei entra em vigor na data de sua publicação.
 
@@ -41,7 +41,7 @@ Reconh ece de Utilida de Públic a o GRtMIO PARAIBANO DE FUTEBOL DE MESA, e dá 
 
 O GOVERNADOR DO ESTADO DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanciono a $eguinte Lei; Art. lQ - Fica reconh ecido de Utilida de Públic a, o GRt- MIO PARAIBANO DE FUTEBOL DE MESA, localiz ado na quadra 530 Lote 05 nQ 168 Mangab eira I - João Pessoa - Pb.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publi- caçao.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicaçao.
 
 Art. 3Q - Revoga m-se as dispos ições em contrá rio.
 
@@ -89,9 +89,9 @@ vil de Ca rre ira .
 
 Ar t. 70 - Fic a rec las sif ica do no Sim bol o SE -2, o car go de~hefe do Est ado Ma ior da Po lic ia Mi lit ar. Ar t. 80 - Pa ra os fin s de im pla nta ção do Sis tem a cri a- do por est a Le i, fic a o Ch efe do Po der Ex ecu tiv o aut ori zad o a:
 
-I - Pro mo ver a ree str utu raç ão e org ani zaç ão dos or- gão s, que o int egr am , bem com o a ext inç ão dos de s- ne ces sár ios ;
+I - Pro mo ver a ree str utu raç ão e org ani zaç ão dos orgão s, que o int egr am , bem com o a ext inç ão dos de s- ne ces sár ios ;
 
-II - tra nsf orm ar e rec las sif ica r os car go s de pro vim eg to em com iss ão, ada pta nd o-o s à nov a est rut ura or- ga niz aci on al;
+II - tra nsf orm ar e rec las sif ica r os car go s de pro vim eg to em com iss ão, ada pta nd o-o s à nov a est rut ura orga niz aci on al;
 
 III - exp edi r os dem ais ato s nor ma tiv os ne ces sár ios a exe cuç ão de sta Le i. Ar t. 90 - Rev oga m-s e as dis po siç õe s em co ntr ári o. Ar t. 10 - Es ta Le i en tra em vig or na da ta de sua pu bli caç ão.
 
@@ -113,11 +113,11 @@ Reajusta valores do vencimento e do soldo dos policiais civis e militares, e dá
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Ficam reajustados em 100 (cem) pontos percen- tuais os valores do vencimento dos policiais civis e do soldo dos poli- ciais-militares.
+**Art. 19** - Ficam reajustados em 100 (cem) pontos percentuais os valores do vencimento dos policiais civis e do soldo dos policiais-militares.
 
 **Art. 29** - ~ mantida, em seus valores atuais, a percepçao dos abonos provisórios de que tratam as Leis n9s. 5.072, de 23 de agosto de 1988, e 5.097, de 24 de novembro de 1988.
 
-**Art. 39** - Esta Lei entra em vigor na data de sua publica- ção, produzindo seus efeitos financeiros a partir do dia 19 de janeiro de 1989.
+**Art. 39** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos financeiros a partir do dia 19 de janeiro de 1989.
 
 **Art. 49** - Revogam-se as disposições em contrário.
 

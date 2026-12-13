@@ -21,7 +21,7 @@ LEI Nº 765, de 20 de agôsto de 1052. Autoriza abertura de credito espe cial. O
 
 **Art. 19** - Fico o Govêrno do Estado sutcrizado a abrir o credito especial necessário, pora occrrer às despesas cria - das pelo Lei n° 569, de 10 de Outubro de 1951.
 
-**Art. 21** - Esta Lei entrará em vigor no data de sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en Jo- ão Pessos 20 de agôsto de 1952; 641 da Proclamação da República. JOSÉ AMÉRICO João Jurema (Publicado no "Diário Oficial" de 26.8.52). " " " " " " " """ " " IEI N° 766, de 20 de agôsto de 1952. Abre o crédito especial de ...... Cr$ 17.000,00, pera o fim que especifica.
+**Art. 21** - Esta Lei entrará em vigor no data de sua publicaçao, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessos 20 de agôsto de 1952; 641 da Proclamação da República. JOSÉ AMÉRICO João Jurema (Publicado no "Diário Oficial" de 26.8.52). " " " " " " " """ " " IEI N° 766, de 20 de agôsto de 1952. Abre o crédito especial de ...... Cr$ 17.000,00, pera o fim que especifica.
 
 O GOVERNADOR DO ESTADO DA PARAIRA: Faço saber que o Poder Lepicletivo decreta e eu sanciono a seguinte Lei:
 

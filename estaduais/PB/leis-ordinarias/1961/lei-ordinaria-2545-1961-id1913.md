@@ -21,7 +21,7 @@ LEI N. 2.545 de 8 de Novembro Reconhece de utilidade pú blica, subrenciona e d�
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica reconhecida de utilidade pública a Socie- dade de Assistência Dentária à Materidade e à Infância, de Ante - nor Navarro.
+**Art. 12** - Fica reconhecida de utilidade pública a Sociedade de Assistência Dentária à Materidade e à Infância, de Ante - nor Navarro.
 
 **Art. 28** - O Chefe do Executivo fica autorizado a conce - der uma subvenção anual de 0$ 48.000,00 (quarenta e oito mil cru - zeiros) à referida sociedade, obrigando-se esta a fazer relatório e prestações de contas da aplicação recebida do Estado, condição in dispensável para o pagamento dos exercícios subsequentes.
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 QOVERNO DO ESTADO DA PARAIBA de 194 8 AGOSTO
 
-LEI N. 95 de 25 de Eleva para @$ 72.000,00 a subvenção anual concedida 1o Estado ao " Hospital Regio- nal de Cajazeiras
+LEI N. 95 de 25 de Eleva para @$ 72.000,00 a subvenção anual concedida 1o Estado ao " Hospital Regional de Cajazeiras
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :.
 
@@ -27,4 +27,4 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 38** - Esta lei entrará em vigor a par t 1r de sua publicação, revogadas as disposições em contrário . Palácio do Governo do Estado da Paraíba em João Pessoa, 25 de Agôsto de 1948; 60° da Proclamação da República. facilio Guianarals -CCT-
 
-Publicado no dia 28 de agosto de 1948 no DIARIO OFI- CIAL do Estado. Secretaria do Govêrno, 28 de agosto... de 19.48. SECRETARIO
+Publicado no dia 28 de agosto de 1948 no DIARIO OFICIAL do Estado. Secretaria do Govêrno, 28 de agosto... de 19.48. SECRETARIO

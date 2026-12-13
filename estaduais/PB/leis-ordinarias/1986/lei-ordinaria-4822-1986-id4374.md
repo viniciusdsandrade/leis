@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.822 , de 04 de de 1986 junho Reconhece de Utilidade Pública o "Grupo Teatral Espe- rança" com sede na cidade de Cajazeiras e dá outras provi - dências.
+LEI N.° 4.822 , de 04 de de 1986 junho Reconhece de Utilidade Pública o "Grupo Teatral Esperança" com sede na cidade de Cajazeiras e dá outras provi - dências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

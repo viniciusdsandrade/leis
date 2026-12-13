@@ -180,7 +180,7 @@ Para declarar a existência de ativos no exterior é necessário registrar no "C
 
 -País: Informar país de residência, sede ou domicílio do não- residente;
 
--CNAE: Atividade econômica geradora de receitas das pessoas jurídicas, de acordo com a Classificação Nacional de Atividades Econômicas - CNAE - 2.0. Aplica-se por analogia aos titulares não- residentes.
+-CNAE: Atividade econômica geradora de receitas das pessoas jurídicas, de acordo com a Classificação Nacional de Atividades Econômicas - CNAE - 2.0. Aplica-se por analogia aos titulares não-residentes.
 
 3.3.7.1 Operacionalização do Cadastro
 

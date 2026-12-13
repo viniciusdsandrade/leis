@@ -21,7 +21,7 @@ Lei DELICADA is de 15 de nato de 1910 Dispõe sôbre a classificação de cargos
 
 **Art. 18** - Os cargos de Arquiteto, Engenheiro Mecânico, Engenhei ro Eletricista, Nutricionista, Eletrotécnico e Auxiliar de Enferma gem são classificados nos grupos e níveis de acôrdo com o Anexo a esta Lei.
 
-Art. 2l - Revogadas as disposições em contrário, esta Lei Dele- gada entrárá em vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 13 de mais de 1970. ні алісо tiñone.
+Art. 2l - Revogadas as disposições em contrário, esta Lei Delegada entrárá em vigor na data de sua publicação. PALÁCIO DO GOVÊRNO DO ESTADO DO PIAUÍ, em Teresina, 13 de mais de 1970. ні алісо tiñone.
 
 ANÉXO
 

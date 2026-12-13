@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.carmodamata.mg.leg.br/norma/1"
 fonte_texto: "https://sapl.carmodamata.mg.leg.br/media/sapl/public/normajuridica/2001/1/lei_organica-_consolidada.pdf"
 sha256_fonte: "f9574b4350f6e6e989c0a16651df99b92877e2f49ce0642a89b4704bcc342b07"
-sha256_texto: "bd8a54a9105bb404437073f5510009d032dd0905c182c4c6e58e40d640926583"
+sha256_texto: "031f855e66468485fa56da210a06938e49e7de6b05d9bf86dd5877fdd5f2fe59"
 baixado_em: "2026-10-15"
 ---
 
@@ -83,7 +83,7 @@ IX- valorizar e desenvolver a sua vocação de centro aglutinador e irradiador d
 
 **§ 2º** - Todos podem reunir-se pacificamente, sem armas, em locais abertos ao público, independentemente de autorização, desde que não frustrem outra reunião anteriormente convocada para o mesmo local, sendo apenas exigido aviso prévio à autoridade competente, que, no Município, é o Prefeito ou aquele a quem ele delegar a atribuição.
 
-**§ 3º** - Nos processos administrativos, qualquer que seja o objeto e o procedimento, observar- se-ão, entre outros requisitos de validade, a publicidade, o contraditório, a ampla defesa e o despacho ou a decisão motivados.
+**§ 3º** - Nos processos administrativos, qualquer que seja o objeto e o procedimento, observar-se-ão, entre outros requisitos de validade, a publicidade, o contraditório, a ampla defesa e o despacho ou a decisão motivados.
 
 **§ 4º** - Todos têm o direito de requerer e obter informação sobre projetos, atos ou quaisquer outras atividades do Poder Público, ressalvadas aquelas cujo sigilo seja, temporariamente, imprescindível à segurança da sociedade e do Município, nos termos da lei, dentro de 15 (quinze) dias a contar do protocolo do requerimento, podendo ser prorrogado por igual período, devendo a decisão ser motivada e cientificado o requerente no prazo máximo de 48 horas, após o termino do prazo inicial.
 
@@ -537,7 +537,7 @@ III - seja estabelecida a prestação direta do serviço pelo Município.
 
 **§ 2º** - A retomada será feita sem indenização nos casos previstos nos incisos I e II do parágrafo anterior, bem como, salvo disposição em contrário do contrato, ao término deste.
 
-**§ 3º** - A permissão de serviço público, sempre a título precário, dar-se-á por decreto, após edital de chamamento de interessados para a escolha do melhor pretendente, procedendo- se à licitação com estrita observância das normas gerais da União e da legislação municipal pertinente.
+**§ 3º** - A permissão de serviço público, sempre a título precário, dar-se-á por decreto, após edital de chamamento de interessados para a escolha do melhor pretendente, procedendo-se à licitação com estrita observância das normas gerais da União e da legislação municipal pertinente.
 
 **§ 4º** - A concessão só será feita com autorização legislativa e mediante contrato, observada a legislação referente à licitação e contratação.
 
@@ -647,7 +647,7 @@ IV – Nos casos de votação secreta, quando expressamente autorizada por esta 
 
 **§ 3º** - O Secretário pode comparecer à Câmara ou a qualquer de suas comissões, por sua iniciativa e após entendimento com a Mesa, para expor assunto de relevância de sua Secretaria.
 
-**§ 4º** - A Mesa da Câmara pode, de ofício ou a requerimento do Plenário, encaminhar, por escrito, pedido de informação a secretário, a dirigente de entidade da administração indireta e a outras autoridades municipais, e a recusa, ou o não- atendimento no prazo de trinta dias, ou a prestação de informação falsa constituem infração administrativa, sujeita a responsabilização.
+**§ 4º** - A Mesa da Câmara pode, de ofício ou a requerimento do Plenário, encaminhar, por escrito, pedido de informação a secretário, a dirigente de entidade da administração indireta e a outras autoridades municipais, e a recusa, ou o não-atendimento no prazo de trinta dias, ou a prestação de informação falsa constituem infração administrativa, sujeita a responsabilização.
 
 ##### Seção III
 
@@ -1061,7 +1061,7 @@ IV - apoiar o controle externo no exercício de sua missão institucional.
 
 **Art. 89** - As contas do Prefeito, referentes à gestão financeira do ano anterior, serão julgadas pela Câmara mediante parecer prévio do Tribunal de Contas, nos termos da Constituição do Estado, o qual somente deixará de prevalecer por decisão de dois terços dos membros da Câmara.
 
-**§ 1º** - Para efeito de exame e apreciação, as contas do Município ficarão, durante sessenta dias, anualmente, à disposição de qualquer cidadão, que poderá questionar- lhes a legalidade ou legitimidade, nos termos da lei.
+**§ 1º** - Para efeito de exame e apreciação, as contas do Município ficarão, durante sessenta dias, anualmente, à disposição de qualquer cidadão, que poderá questionar-lhes a legalidade ou legitimidade, nos termos da lei.
 
 **§ 2º** - No primeiro e no último ano de mandato do Prefeito, o Município enviará ao Tribunal de Contas inventário de todos os seus bens móveis e imóveis.
 
@@ -1235,11 +1235,11 @@ V - comparecer à Câmara, nos casos e para os fins previstos nesta Lei Orgânic
 
 VI - praticar os atos pertinentes às atribuições que lhe forem outorgadas ou delegadas pelo Prefeito.
 
-**Art. 103** - O Secretário é processado e julgado perante a Câmara, nas infrações político- administrativas, observado, no que couber, o disposto nos arts. 100 e.101
+**Art. 103** - O Secretário é processado e julgado perante a Câmara, nas infrações político-administrativas, observado, no que couber, o disposto nos arts. 100 e.101
 
 ##### Seção V Da Procuradoria do Município
 
-**Art. 104** - A Procuradoria do Município é o órgão que o representa judicialmente, cabendo- lhe também as atividades de consultoria e assessoramento jurídicos ao Poder Executivo, e, privativamente, a execução de dívida ativa.
+**Art. 104** - A Procuradoria do Município é o órgão que o representa judicialmente, cabendo-lhe também as atividades de consultoria e assessoramento jurídicos ao Poder Executivo, e, privativamente, a execução de dívida ativa.
 
 **§ 1º** - O ingresso na classe inicial da carreira de Procurador Municipal far-se-á mediante concurso público de provas e títulos.
 
@@ -1731,7 +1731,7 @@ I - a disposição inadequada e a eliminação de resíduo tóxico;
 
 II - a caça profissional, amadora e esportiva;
 
-III - a emissão de sons, ruídos e vibrações que prejudiquem a saúde, o sossego e o bem- estar públicos.
+III - a emissão de sons, ruídos e vibrações que prejudiquem a saúde, o sossego e o bem-estar públicos.
 
 **Art. 142** - É vedado ao Poder Público contratar e conceder isenções, incentivos e benefícios fiscais a quem estiver em situação de irregularidade diante das normas de proteção ambiental.
 
@@ -1771,7 +1771,7 @@ IV - acesso aos níveis mais elevados de ensino, da pesquisa e da criação art�
 
 V - atendimento à criança em creche, pré-escola e no ensino de primeiro grau, por meio de programas suplementares de material didático-escolar, de assistência à saúde e de alimentação, inclusive, para a carente, nos períodos não-letivos;
 
-VI - expansão e manutenção da rede municipal de ensino, com a dotação de infra- estrutura física e equipamentos adequados;
+VI - expansão e manutenção da rede municipal de ensino, com a dotação de infra-estrutura física e equipamentos adequados;
 
 VII - preservação dos aspectos humanísticos e profissionalizantes do ensino de segundo grau;
 
@@ -1953,7 +1953,7 @@ Da Família, da Criança, do Adolescente, do Idoso e do Portador de Deficiência
 
 **§ 1º** - Será punido na forma da lei qualquer atentado do Poder Público, por ação ou omissão, aos direitos fundamentais da criança, do adolescente, do idoso e do portador de deficiência.
 
-**Art. 159** - O Município, em conjunto com a sociedade, criará e manterá programas sócio- educativos destinados ao atendimento de criança e adolescente privados das condições
+**Art. 159** - O Município, em conjunto com a sociedade, criará e manterá programas sócio-educativos destinados ao atendimento de criança e adolescente privados das condições
 
 necessárias ao seu pleno desenvolvimento e incentivará os programas de iniciativa das comunidades, mediante apoio técnico e financeiro, vinculado ao orçamento, de forma a garantir-se o completo atendimento dos direitos constantes desta Lei Orgânica.
 
@@ -1971,11 +1971,11 @@ necessárias ao seu pleno desenvolvimento e incentivará os programas de iniciat
 
 ##### Seção I Disposições Gerais
 
-**Art. 162** - O pleno desenvolvimento das funções sociais da cidade, a garantia do bem- estar de sua população e o cumprimento da função social da propriedade, objetivos da política urbana executada pelo Poder Público, serão assegurados mediante:
+**Art. 162** - O pleno desenvolvimento das funções sociais da cidade, a garantia do bem-estar de sua população e o cumprimento da função social da propriedade, objetivos da política urbana executada pelo Poder Público, serão assegurados mediante:
 
 I - formulação e execução do planejamento urbano;
 
-II - distribuição espacial adequada da população, das atividades sócio-econômicas, da infra- estrutura básica e dos equipamentos urbanos e comunitários;
+II - distribuição espacial adequada da população, das atividades sócio-econômicas, da infra-estrutura básica e dos equipamentos urbanos e comunitários;
 
 III - integração e complementaridade das atividades urbanas e rurais, no âmbito da região
 
@@ -2011,7 +2011,7 @@ II - contenção de excessiva concentração urbana;
 
 III - indução à ocupação do solo urbano edificável ocioso ou subutilizado;
 
-IV - parcelamento do solo e adensamento condicionados, adequada disponibilidade de infra- estrutura e de equipamentos urbanos e comunitários;
+IV - parcelamento do solo e adensamento condicionados, adequada disponibilidade de infra-estrutura e de equipamentos urbanos e comunitários;
 
 V - urbanização, regularização e titulação das áreas ocupadas por população de baixa renda;
 
@@ -2265,7 +2265,7 @@ V - promover a conscientização da população para preservação e difusão do
 
 ### TÍTULO VII DISPOSIÇÕES GERAIS
 
-**Art. 189** - Todo agente público, qualquer que seja sua categoria ou a natureza do cargo, e o dirigente, a qualquer título, de entidade da administração indireta, obrigam- se, ao serem empossados e exonerados, ou demitidos, a declarar seus bens, sob pena de nulidade, de pleno direito, do ato de posse.
+**Art. 189** - Todo agente público, qualquer que seja sua categoria ou a natureza do cargo, e o dirigente, a qualquer título, de entidade da administração indireta, obrigam-se, ao serem empossados e exonerados, ou demitidos, a declarar seus bens, sob pena de nulidade, de pleno direito, do ato de posse.
 
 **Parágrafo único** - Obrigam-se a declaração de bens, registrada em cartório de títulos e documentos, os ocupantes de cargos eletivos nos poderes Legislativo e Executivo, os secretários municipais, diretores e equivalentes e os dirigentes de entidades da administração indireta, no ato da posse no término de seu exercício, sob pena de responsabilização.
 

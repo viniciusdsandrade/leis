@@ -25,7 +25,7 @@ Faço.saber que a Assembleia Legislativa alprovoue eu sancxono a seguinte Lei. C
 
 de 13 de Art. le 0 $ 1Q do art. 71-A da Lei Complementar nQ 194, fevereiro de 2012, passa a vigorar com a seguinte redução "Art 71 A
 
-$ 1e 0 Soldado do Quadro de Praças Combatente - QPC PM/.BM, ao completar 5 (ci-nco) anos de tempo de efetivo serviço na corporação, estando no mznzmo no comportamento "bom", observada a antigui.dadee a di.sponibilidade de vaga, fará ]us a promoção a graduação de Cabo PM/BM." (NR)
+$ 1e 0 Soldado do Quadro de Praças Combatente - QPC PM/.BM, ao completar 5 (cinco) anos de tempo de efetivo serviço na corporação, estando no mznzmo no comportamento "bom", observada a antigui.dadee a di.sponibilidade de vaga, fará ]us a promoção a graduação de Cabo PM/BM." (NR)
 
 Art. 2e VETADO
 

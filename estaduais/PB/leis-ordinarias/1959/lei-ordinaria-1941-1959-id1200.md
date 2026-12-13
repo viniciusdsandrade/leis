@@ -23,10 +23,10 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica criada a Comarca de Rio Tinto, de 1ª entran cia, com todos os cargos indispensáveis ao funcionamento da Justiça pre visto em Lei, cuja jurisdição respeitará os limites do Município de igual nome.
 
-**Art. 2º** - É criado na Comarca de Rio Tinto um Cartório de Tabelião Público e Notas, Oficial do Registro de Imóveis, Registro Fa- cultativo de Títulos e Documentos, de Protestos de Letras e Escri v ã o do Cível, Orfãos e seus anexos, do Crime e Execuções Criminais.
+**Art. 2º** - É criado na Comarca de Rio Tinto um Cartório de Tabelião Público e Notas, Oficial do Registro de Imóveis, Registro Facultativo de Títulos e Documentos, de Protestos de Letras e Escri v ã o do Cível, Orfãos e seus anexos, do Crime e Execuções Criminais.
 
 **Art. 3º** - Fica pertencendo à nova Comarca o Cartório de Registro Civil das Pessoas Naturais do extinto Distrito de Rio Tinto , respeitados os direitos do atual serventuário.
 
-**Art. 4º** - Esta Lei entrará em vigor a partir de 19 de Ja- neiro de 1959, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Janeiro de 1959; 719 da Proclaração da República. ectro
+**Art. 4º** - Esta Lei entrará em vigor a partir de 19 de Janeiro de 1959, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Janeiro de 1959; 719 da Proclaração da República. ectro
 
 PUBLICADO NO D.O. DESTA PATA ef. Em 14 / 1 / 1959

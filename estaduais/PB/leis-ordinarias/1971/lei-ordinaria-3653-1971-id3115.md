@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 VETO rejeitado pelo Poder legislativo, restabelecida a natéria conf. "Diário da Assembléia de 16.6.3971 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.653 , de 08 de de 19 71 fevereiro Dispõe sôbre a estrutura do Qua- dro de Pessoal da Secretaria da Assembléia Legislativa, e da outras providências.
+LEI N.° 3.653 , de 08 de de 19 71 fevereiro Dispõe sôbre a estrutura do Quadro de Pessoal da Secretaria da Assembléia Legislativa, e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Esta lei estabelece o Quadro Permanente do Pessoal da Secretaria da Assembléia Legislativa do Estado, disci - plina o seu provimento e dispõe sôbre o aproveitamento dos atuais servidores, visando a atender às disposições constitucionais de e- quiparação de vencimentos dos servidores dos três Poderes do Esta- do •
+**Art. 12** - Esta lei estabelece o Quadro Permanente do Pessoal da Secretaria da Assembléia Legislativa do Estado, disci - plina o seu provimento e dispõe sôbre o aproveitamento dos atuais servidores, visando a atender às disposições constitucionais de equiparação de vencimentos dos servidores dos três Poderes do Estado •
 
 **Art. 22** - Os Serviços da Secretaria da Assembléia Le gislativa, a partir desta lei, compreendem os seguintes Quadros:
 
@@ -31,9 +31,9 @@ anexos I e II desta lei.
 
 II - Suplementar, integrado pelos atuais cargos e fun ções, considerados automaticamente extintos os cargos vagos à data desta lei e os que vagarem posteriormente.
 
-**Art. 32** - Os cargos do Quadro Permanente são de pro- vimento efetivo ou em comissão.
+**Art. 32** - Os cargos do Quadro Permanente são de provimento efetivo ou em comissão.
 
-**§ 18** - Os cargos de provimento efetivo são dispostos em classe única ou séries de classes, distribuidas por grupos ocu- pacionais e serviços, correspondendo a cada classe níveis de 1 a 17, na forma do Anexo I.
+**§ 18** - Os cargos de provimento efetivo são dispostos em classe única ou séries de classes, distribuidas por grupos ocupacionais e serviços, correspondendo a cada classe níveis de 1 a 17, na forma do Anexo I.
 
 1971 9 02 Repi
 
@@ -49,9 +49,9 @@ II - Suplementar, integrado pelos atuais cargos e fun ções, considerados autom
 
 **Art. 68** - As atribuições, responsabilidades caracteríaticas de cada cargo serão definidas em resolução específicas
 
-**Parágrafo único** - Enquanto não fôr votado o novo Regulamento da Secretaria, será observado o atual, com as modifica- ções adotadas na presente lei.
+**Parágrafo único** - Enquanto não fôr votado o novo Regulamento da Secretaria, será observado o atual, com as modificações adotadas na presente lei.
 
-**Art. 72** - Para atender aos encargos de chefia, as sessoramento e secretariado, obedecidos os níveis fixados no Anexo III, o Regulamento da Secretaria da Assembléia estabelecerá o nume- ro e a denominação das funções gratificadas, cujo exercício sera privativo de funciondrios da Secretaria da Assembléia, ou de quem a ela estiver prestando serviço, e não/conetituirá emprêgo.
+**Art. 72** - Para atender aos encargos de chefia, as sessoramento e secretariado, obedecidos os níveis fixados no Anexo III, o Regulamento da Secretaria da Assembléia estabelecerá o numero e a denominação das funções gratificadas, cujo exercício sera privativo de funciondrios da Secretaria da Assembléia, ou de quem a ela estiver prestando serviço, e não/conetituirá emprêgo.
 
 **Parágrafo único** - O valor da função gratificada ' sera somado ao vencimento do servidor, enquanto Este exercê-la.
 
@@ -59,7 +59,7 @@ Art. 8ª - Os atuais servidores da Secretaria d a Assembléia Legislativa poder�
 
 - 3 -
 
-**§ 18** - Na concorrência para o mesmo cargo, os servi- dores serão classificados com observância dos seguintes critérios de prioridade, pela ordem indicada:
+**§ 18** - Na concorrência para o mesmo cargo, os servidores serão classificados com observância dos seguintes critérios de prioridade, pela ordem indicada:
 
 I - ... VETADO
 
@@ -71,11 +71,11 @@ IV - ••• VETADO
 
 V - Assiduidade, apurada pelo percentual de faltas sôbre o tempo de serviço prestado ao Poder Legislativo;
 
-VI - Disciplina, aferida pelo número e grau das pena- lidades sofridas.
+VI - Disciplina, aferida pelo número e grau das penalidades sofridas.
 
 **§ 28** - Consideram-se cargos, funções ou emprêgos de natureza semelhante ou afim, de que trata o Inciso II, os que reu - nam, simultâneamente, atribuições e denominações semelhantes ou a - fins às do cargo pleiteado no Quadro Permanente.
 
-**§ 3º** - Aplicados os critérios de classificação esta- belecidos neste artigo e havendo empate, a classificação será feita através de prova.
+**§ 3º** - Aplicados os critérios de classificação estabelecidos neste artigo e havendo empate, a classificação será feita através de prova.
 
 **Art. 98** - (... VETADO) depende de prestação de prova o enquadramento nas seguintes classes:
 
@@ -109,7 +109,7 @@ Art. 1l - Nas séries de classes, o enquadramento ' dos servidores habilitados s
 
 I - nas séries constituidas de 3 classes:
 
-a) na classe inicial - até sete (7) anos de servi- ço;
+a) na classe inicial - até sete (7) anos de serviço;
 
 b) na classe intermediária - mais de sete (7) anos de serviço;
 
@@ -119,25 +119,25 @@ II - nas séries constituídas de quatro (4) classes:
 
 a) na classe inicial - até cinco (5) anos de servi ço;
 
-b) na 2ª classe - mais de cinco (5) anos de servi- ço;
+b) na 2ª classe - mais de cinco (5) anos de serviço;
 
 c) na 3ª classe - mais de dez (10) anos de serviço;
 
-d) na 4ª classe - mais de quinze (15) anos de ser- viço. No caso de empate, na concorrên-
+d) na 4ª classe - mais de quinze (15) anos de serviço. No caso de empate, na concorrên-
 
 **Parágrafo único** - cia para a mesma classe, o desempate será feito através dos crité rios fixados nos incisos V e VI, do parágrafo 1º, e no parágrafo 38, do art. 88 desta lei.
 
-**Art. 12** - O enquadramento dos servidores da Secre- taria da Assembléia deverá ser requerido no prazo de trinta (30)
+**Art. 12** - O enquadramento dos servidores da Secretaria da Assembléia deverá ser requerido no prazo de trinta (30)
 
 - 5 - dias, a contar da data de publicação desta lei, devendo ser conclui do o do funcionário habilitado em cento e oitenta (180) dias, a par tir do encerramento do prazo para requerimento.
 
 **Parágrafo único** - As vantagens decorrentes do enqua dramento serão devidas aos servidores enquadrados a partir de le de janeiro de 1971.
 
-**Art. 13** - Ficam transformados em cargos de provimen to em comissão os seguintes cargos, atualmente de provimento efeti- vo, com a denominação que se segue: Denominação atual Denominação Proposta Número Secretário Executivo
+**Art. 13** - Ficam transformados em cargos de provimen to em comissão os seguintes cargos, atualmente de provimento efetivo, com a denominação que se segue: Denominação atual Denominação Proposta Número Secretário Executivo
 
 Diretor Geral da Secretaria do Poder Legislativo Sub-Secretário p/ Assun Diretor da Divisão de Anais
 
-tos Legislativos Diretor da Divisão de Expedi Sub-Secretário p/Assun- ente e Administração tos Administrativos Diretor da Divisão Le - Diretor da Divisão do Servi- ço Legislativo gislativo Diretor da Divisão Ta - Diretor da Divisão do Servi-
+tos Legislativos Diretor da Divisão de Expedi Sub-Secretário p/Assun- ente e Administração tos Administrativos Diretor da Divisão Le - Diretor da Divisão do Serviço Legislativo gislativo Diretor da Divisão Ta - Diretor da Divisão do Servi-
 
 ço Taquigráfico quigráfica Diretor da Divisão de Do Supervisor do Diário da As -
 
@@ -145,7 +145,7 @@ cumentação e Arquivo sembléia Diretor da Divisão de ' Assistente Técnico à
 
 Serviços Gerais Diretor da Divisão de OI Assistente Técnico às Comis-
 
-sões çamento, Pessoal e Mate- rial Assistente Técnico de Impren Assessor de Imprensa
+sões çamento, Pessoal e Material Assistente Técnico de Impren Assessor de Imprensa
 
 sa Encarregado de Relações Pú - Assessor de Relações Pú-
 
@@ -155,17 +155,17 @@ missões
 
 - 6 -
 
-**§ 12** - Ficam, igualmente, transformados em cargos de provimento em comissão, os atuais cargos de Assessor Legislati- vo e Tesoureiro, ambos de provimento efetivo.
+**§ 12** - Ficam, igualmente, transformados em cargos de provimento em comissão, os atuais cargos de Assessor Legislativo e Tesoureiro, ambos de provimento efetivo.
 
-§ 2ª - Os cargos transformados em comissão sômen- te serão providos por esta forma, quando vierem a vagar, assegura- dos aos atuais titulares todos os direitos e vantagens decorrentes de lei.
+§ 2ª - Os cargos transformados em comissão sômente serão providos por esta forma, quando vierem a vagar, assegurados aos atuais titulares todos os direitos e vantagens decorrentes de lei.
 
-§ 3ª - No impedimento dos atuais titulares, os ' cargos ora transformados poderão ser providos em comissão pelo pe- ríodo do impedimento.
+§ 3ª - No impedimento dos atuais titulares, os ' cargos ora transformados poderão ser providos em comissão pelo período do impedimento.
 
-**§ 42** - Ao Secretário Executivo compete dirigir to dos os trabalhos da Secretaria, auxiliado pelo Sub-Secretário para Assuntos Legislativos e pelo Sub-Secretário para Assuntos Adminis- trativos, competindo-lhe as mesmas atribuições, responsabilidades, prerrogativas, direitos e vantagens estabelecidos no atual Regula- mento da Secretaria da Assembléia e demais leis a ¿le pertinentes.
+**§ 42** - Ao Secretário Executivo compete dirigir to dos os trabalhos da Secretaria, auxiliado pelo Sub-Secretário para Assuntos Legislativos e pelo Sub-Secretário para Assuntos Administrativos, competindo-lhe as mesmas atribuições, responsabilidades, prerrogativas, direitos e vantagens estabelecidos no atual Regulamento da Secretaria da Assembléia e demais leis a ¿le pertinentes.
 
 **§ 58** - O Sub-Secretário para Assuntos Legislati - vos terá a seu cargo dirigir os trabalhos de natureza legislativa, inclusive o de confecção dos Anais da Assembléia, ficando a §le di retamente subordinadas as Divisões Legislativa e Taquigrafia e de Documentação e Arquivo, sem prejuízo das atribuições do Secretá rio Executivo.
 
-**§ 69** - O Sub-Secretário pera Assuntos Administra- tivos tera a seu cargo dirigir os trabalhos relacionados com a ad- ministração, subordinando-se a Ele diretamente as Divisões de Ser- viços Gerais e de Orçamento, Pessoal e Material, sem prejuizo das atribuições do Secretário Executivo.
+**§ 69** - O Sub-Secretário pera Assuntos Administrativos tera a seu cargo dirigir os trabalhos relacionados com a administração, subordinando-se a Ele diretamente as Divisões de Serviços Gerais e de Orçamento, Pessoal e Material, sem prejuizo das atribuições do Secretário Executivo.
 
 **Art. 14** - Os cargos que permanecerem vagos após o decurso do prazo fixado para o pedido de enquadramento dos servido res legislativos, poderão ser providos pelos atuais servidores do Poder Executivo que se encontrem prestando serviço no Poder Legia- lativo, desde que preencham os requisitos para o provimento
 
@@ -175,43 +175,43 @@ missões
 
 **Art. 15** - O enquadramento previsto nesta lei será processado através de Portaria da Comissão Executiva da Assembléia a pós verificação, em processo próprio e individual, do preenchimento das condições estabelecidas, ficando as apostilas dos títulos respeg tivos a cargo do setor de pessoal da Secretaria da Assembléia.
 
-**Art. 16** - O servidor que for enquadrado em cergo cujo vencimento seja inferior ao que atualmente percebe, terá direi- to à diferença, que fica caracterizada como vantagem pessoal identi- ficável nominalmente, a qual será percebida até que seja totalmente absorvida pelos aumentos do padrão de vencimento ou salário, inclusi ve quando concedido sob a forma de Abono.
+**Art. 16** - O servidor que for enquadrado em cergo cujo vencimento seja inferior ao que atualmente percebe, terá direito à diferença, que fica caracterizada como vantagem pessoal identificável nominalmente, a qual será percebida até que seja totalmente absorvida pelos aumentos do padrão de vencimento ou salário, inclusi ve quando concedido sob a forma de Abono.
 
 **Parágrafo único** - No caso de elevação de vencimen to ou salário, em decorrência da aplicação do critério do mérito, a absorção de que trata êste artigo será apenas de cinquenta (50) por cento do aumento.
 
-**Art. 17** - O servidor enquadrado nos têrmos dos ar tigos anteriores, adquire a condição de funcionário e terá estabili- dade, observado o prazo fixado no artigo 71 da Constituição do Esta- do •
+**Art. 17** - O servidor enquadrado nos têrmos dos ar tigos anteriores, adquire a condição de funcionário e terá estabilidade, observado o prazo fixado no artigo 71 da Constituição do Estado •
 
 **Art. 18** - Os servidores que se aposentaram nos cargos transformados em comissão pelo artigo 13 e seus parágrafos , terão os seus proventos calculados sôbre o total da retribuição fixa da no Anexo II, a partir da vigência desta lei.
 
-**Art. 19** - Aos atuais servidores do Poder Legisla- tivo, ativos e inativos, é concedida uma majoração de vinte por cen- to (20%), calculada sôbre o padrão de vencimento vigente para o car- go na data da publicação desta lei, com efeito a partir de 1l de se-
+**Art. 19** - Aos atuais servidores do Poder Legislativo, ativos e inativos, é concedida uma majoração de vinte por cento (20%), calculada sôbre o padrão de vencimento vigente para o cargo na data da publicação desta lei, com efeito a partir de 1l de se-
 
 - 8 = tembro de 1970.
 
-**§ 18** - O abono concedido pela Resolução nº 306, de 17 de fevereiro de 1967, bem como a gratificação de representação fi- cam incorporados ao salário ou vencimento dos funcionários da Assem - bléia Legislativa, para efeito do cálculo de majoração de que trata êste artigo e para todos os fins legais, consideradas extintas aque - las vantagens depois de incorporadas.
+**§ 18** - O abono concedido pela Resolução nº 306, de 17 de fevereiro de 1967, bem como a gratificação de representação ficam incorporados ao salário ou vencimento dos funcionários da Assem - bléia Legislativa, para efeito do cálculo de majoração de que trata êste artigo e para todos os fins legais, consideradas extintas aque - las vantagens depois de incorporadas.
 
 **§ 28** - ... VETADO
 
-**§ 32** - Os valores de vencimentos dos atuais ocupan tes dos cargos de Secretário Executivo, Sub-Secretário para Assuntos Legislativos, Sub-Secretário para Assuntos Administrativos, Diretor da Divisão Legislativa, Diretor da Divisão Taquigráfica, Assessor Le- gislativo, Tesoureiro e Secretário das Comissões, corresponderão a o total da retribuição mensal fixada no Anexo II, vigorando os novos va lores a partir da data da majoração de que trata o presente artigo.
+**§ 32** - Os valores de vencimentos dos atuais ocupan tes dos cargos de Secretário Executivo, Sub-Secretário para Assuntos Legislativos, Sub-Secretário para Assuntos Administrativos, Diretor da Divisão Legislativa, Diretor da Divisão Taquigráfica, Assessor Legislativo, Tesoureiro e Secretário das Comissões, corresponderão a o total da retribuição mensal fixada no Anexo II, vigorando os novos va lores a partir da data da majoração de que trata o presente artigo.
 
 **Art. 20** - São majorados em cinquenta por cento (50%) o salário família e o salário-esposa devidos a todos os servido res da Assembléia Legislativa.
 
-**Art. 21** - Fica mantida a gratificação adicional con cedida aos funcionários da Secretaria da Assembléia Legislativa pela Resolução ne 191, de 26 de janeiro de 1959, que passará a ser deferi- da a partir do primeiro quinquênio, na forma estabelecida pera os ser vidores civis da Administração Direta do Poder Executivo.
+**Art. 21** - Fica mantida a gratificação adicional con cedida aos funcionários da Secretaria da Assembléia Legislativa pela Resolução ne 191, de 26 de janeiro de 1959, que passará a ser deferida a partir do primeiro quinquênio, na forma estabelecida pera os ser vidores civis da Administração Direta do Poder Executivo.
 
-**Art. 22** - Os cargos de Assistente Jurlaido do Co - missões e à Mesa, isolados de provimento efetivo, integrantes do Qua- dro Especial de Assessoria Jurídica, constituido de quatro (4) cargos, passarão a denominar-se Assessor Jurídico, com a remuneração d e Cr$ 1.400,00 (hum mil e quatrocentos cruzeiros), com efeito a partir de 1e de setembro de 1970, assegurados aos seus titulares todos os di reitos e vantagens que lhes são conferidas por lei.
+**Art. 22** - Os cargos de Assistente Jurlaido do Co - missões e à Mesa, isolados de provimento efetivo, integrantes do Quadro Especial de Assessoria Jurídica, constituido de quatro (4) cargos, passarão a denominar-se Assessor Jurídico, com a remuneração d e Cr$ 1.400,00 (hum mil e quatrocentos cruzeiros), com efeito a partir de 1e de setembro de 1970, assegurados aos seus titulares todos os di reitos e vantagens que lhes são conferidas por lei.
 
 **Art. 23** - Poderá ser instituido, pela Comissão Exe cutiva da Assembleia Legislativa, sistema de prestação de serviço em regime de tempo integral, mediante gratificação de até cem por cento (100%) sôbre os vencimentos do cargo respectivo, nos casos de absolu-
 
 - 9 - ta necessidade.
 
-**Parágrafo único** - O regime de tempo integral com- preenderá, obrigatbriamente, prestação de serviço durante expediente superior em, pelo menos, um têrço (1/3) ao expediente normal da Se - cretaria da Assembléia Legislativa.
+**Parágrafo único** - O regime de tempo integral compreenderá, obrigatbriamente, prestação de serviço durante expediente superior em, pelo menos, um têrço (1/3) ao expediente normal da Se - cretaria da Assembléia Legislativa.
 
-**Art. 24** - Aplicam-se aos servidores do Poder Le - gislativo, (... VETADO) os critérios de promoção e acesso estabeleci- dos para o pessoal integrante do Quadro Permanente do Serviço Civil da Administração Direta do Poder Executivo.
+**Art. 24** - Aplicam-se aos servidores do Poder Le - gislativo, (... VETADO) os critérios de promoção e acesso estabelecidos para o pessoal integrante do Quadro Permanente do Serviço Civil da Administração Direta do Poder Executivo.
 
-**Art. 25** - Para atender aos encargos decorrentes desta lei, fica o Poder Executivo autorizado a abrir crédito especi- al no valor de até Cr$ 100.000,00 (cem mil cruzeiros).
+**Art. 25** - Para atender aos encargos decorrentes desta lei, fica o Poder Executivo autorizado a abrir crédito especial no valor de até Cr$ 100.000,00 (cem mil cruzeiros).
 
 **Art. 26** - Esta lei entrará em vigor na data à e sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 08 de fevereiro de 1971; 83º da Proclamação da República. га .
 
-ANEXO I SERVIÇOS, GRUPOS OCUPACIONAIS, CLASSES, VENCIMENTOS E QUALIFICAÇÕES ES- SENCIAIS DE PROVIMENTO DA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA. Cargo de Provimento Efetivo SERVIÇOS, GRUPOS OCUPACIO CÓDIGOS Qualificação Nú- Vencimento NAIS E CLASSES Nível Essencial mensal ше- ( a ) CrS ro ServiçO: ADMINISTRAÇÃO GERAL 1.0.0łąś Grupo Ocupacional: ESCRITÓRIO 1.0.00 Assistente de Administração 1.1.01.14 345,00
+ANEXO I SERVIÇOS, GRUPOS OCUPACIONAIS, CLASSES, VENCIMENTOS E QUALIFICAÇÕES ESSENCIAIS DE PROVIMENTO DA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA. Cargo de Provimento Efetivo SERVIÇOS, GRUPOS OCUPACIO CÓDIGOS Qualificação Nú- Vencimento NAIS E CLASSES Nível Essencial mensal ше- ( a ) CrS ro ServiçO: ADMINISTRAÇÃO GERAL 1.0.0łąś Grupo Ocupacional: ESCRITÓRIO 1.0.00 Assistente de Administração 1.1.01.14 345,00
 
 (b)
 
@@ -287,7 +287,7 @@ Be G
 
 161,00 2.2.02.06 Telefonista
 
-2.3.00 Grupo Ocupacional: MANUTEN- ÇÃO E MECANICA Bombeiro Hidráulico 177,00 A e G
+2.3.00 Grupo Ocupacional: MANUTENÇÃO E MECANICA Bombeiro Hidráulico 177,00 A e G
 
 2.3.01.07 177,00ął A e G
 
@@ -391,8 +391,8 @@ Tesoureiro .. PLC-5 . ..
 
 ANEXO III FUNÇÕES GRATIFICADAS DA SECRETARIA DA ASSEMBLEIA LEGISLATIVA RETRIBUIÇÃO MENSAL - Cr$ SIMBOLO 180,00 F-10 160,00 P-9 140,00 F-8 120,00 F-7 100,00 F-6 90,00 F-5 80,00 70,00 F-3 60,00 F-2 50,00 F-1
 
-VETO PARCIAL No uso da atribuição que me confere o artigo 60, in ciso IV, da Constituição do Estado, VETO os incisos I e IV do § 1º do artigo 82, a expressão "respeitado o ingresso por concurso", con tida no artigo 9º, o Parágrafo único do artigo 17, o § 2º do arti- go 19 e a expressão" no que couber" do artigo 24, tudo do projeto de lei nº 10/71, de 27 de janeiro do corrente ano, que " dispõe sôbre a estrutura do Quadro de Pessoal da Secretaria da Assembléia Legislativa e dá outras providências ". Os incisos I e IV do § 1º do artigo 88, como foram elaborados pelo legislador, vão de encontro aos critérios fixados para o enquadramento dos servidores civis da administração direta do Poder Ixecutivo, contrariando o disposto no § 12 do artigo 78 , da Constituição do Estado, que manda aplicar aos funcionários dos Poderes Legislativo e Judiciário os mesmos princípios estabeleci - dos nos sistemas de classificação de cargos para aqueles servido - res, nao se justificando, assim, a sua manutençao, sob pena de con correr o Executivo para a distorção de critérios uniformes de en - quadramento de servidores já em vigor. O veto oposto à expressão "respeitado o ingresso por concurso", contida no artigo 9º se justifica face aos critérios es tabelecidos para o enquadramento dos servidores civis da adminis - tração direta do Poder Executivo, que devem prevalecer, pelos mesmos motivos anteriormente expostos, para os servidores dos Poderes Le- gislativo e Judiciário. O sistema de enquadramento, criado pela Lei 3.625, de 31 de agosto de 1970, permite o aproveitamento do servi- dor em cargo diverso daquêle do qual é titular, respeitado o nível de escolaridade para o seu provimento, dai decorrendo a necessida-
+VETO PARCIAL No uso da atribuição que me confere o artigo 60, in ciso IV, da Constituição do Estado, VETO os incisos I e IV do § 1º do artigo 82, a expressão "respeitado o ingresso por concurso", con tida no artigo 9º, o Parágrafo único do artigo 17, o § 2º do artigo 19 e a expressão" no que couber" do artigo 24, tudo do projeto de lei nº 10/71, de 27 de janeiro do corrente ano, que " dispõe sôbre a estrutura do Quadro de Pessoal da Secretaria da Assembléia Legislativa e dá outras providências ". Os incisos I e IV do § 1º do artigo 88, como foram elaborados pelo legislador, vão de encontro aos critérios fixados para o enquadramento dos servidores civis da administração direta do Poder Ixecutivo, contrariando o disposto no § 12 do artigo 78 , da Constituição do Estado, que manda aplicar aos funcionários dos Poderes Legislativo e Judiciário os mesmos princípios estabeleci - dos nos sistemas de classificação de cargos para aqueles servido - res, nao se justificando, assim, a sua manutençao, sob pena de con correr o Executivo para a distorção de critérios uniformes de en - quadramento de servidores já em vigor. O veto oposto à expressão "respeitado o ingresso por concurso", contida no artigo 9º se justifica face aos critérios es tabelecidos para o enquadramento dos servidores civis da adminis - tração direta do Poder Executivo, que devem prevalecer, pelos mesmos motivos anteriormente expostos, para os servidores dos Poderes Legislativo e Judiciário. O sistema de enquadramento, criado pela Lei 3.625, de 31 de agosto de 1970, permite o aproveitamento do servidor em cargo diverso daquêle do qual é titular, respeitado o nível de escolaridade para o seu provimento, dai decorrendo a necessida-
 
-- 2 -ł de de prestação de provas para o enquadramento em determinados cat gos, mesmo independentemente de o servidor haver ingressado no ser viço publico, com ou sem concurso. ó Parágrafo único do artigo 17, como está redigido, pretende assegurar a estabilidade dos servidores que já a possuem apenas nos casos de enquadramento em cargos semelhantes ou afins aos que ocupam atualmente. Transformar tal dispositivo em lei, se ria prejudicar direito adquirido daquêles que à data da promulga - ção da Constituição de 1967 já estavam amparados pelo instituto da estabilidade, caso viessem a se enquadrar em cargos diversos dos que vinham ocupando, segundo permite o sistema de enquadramento atual. Por outro lado, o abono concedido pela Lei nº 3.555, de 9.12.1968, face à decisão judicial que reconheceu à Assembléia Legislativa, durante a vigência da legislação anterior à atual Constituição do Brasil, a competência para fixar, através de Reso- lução, os vencimentos ou salários de seus servidores, deixou deser pago, estando a matéria em exame pelos órgãós de assessoramento ju rídico do Poder Executivo. Manter esse dispositivo no presente Projeto de lei seria o mesmo que decidir sôbre a matéria antes do pronunciamento final sôbre o direito ou não à percepção do abono. Pretendeu, ainda, o legislador a aplicação dos cri- térios de promoção e acesso estabelecidos para os servidores civis da administração direta do Poder Executivo apenas no que couber para os servidores do Poder Legislativo. A expressão "no que couber", contida no artigo 24, do Projeto de lei em analise, é inteiramente dispensável, uma vez que tais critérios são os únicos adotados pelo Estado abrangendo os servidores dos três Podêres, em sua totalidade. A conservaç ã o dessa expressão no referido artigo poderá causar interpretação dúbia quanto à obrigatòriedade constitucional da adoção de crité-
+- 2 -ł de de prestação de provas para o enquadramento em determinados cat gos, mesmo independentemente de o servidor haver ingressado no ser viço publico, com ou sem concurso. ó Parágrafo único do artigo 17, como está redigido, pretende assegurar a estabilidade dos servidores que já a possuem apenas nos casos de enquadramento em cargos semelhantes ou afins aos que ocupam atualmente. Transformar tal dispositivo em lei, se ria prejudicar direito adquirido daquêles que à data da promulga - ção da Constituição de 1967 já estavam amparados pelo instituto da estabilidade, caso viessem a se enquadrar em cargos diversos dos que vinham ocupando, segundo permite o sistema de enquadramento atual. Por outro lado, o abono concedido pela Lei nº 3.555, de 9.12.1968, face à decisão judicial que reconheceu à Assembléia Legislativa, durante a vigência da legislação anterior à atual Constituição do Brasil, a competência para fixar, através de Resolução, os vencimentos ou salários de seus servidores, deixou deser pago, estando a matéria em exame pelos órgãós de assessoramento ju rídico do Poder Executivo. Manter esse dispositivo no presente Projeto de lei seria o mesmo que decidir sôbre a matéria antes do pronunciamento final sôbre o direito ou não à percepção do abono. Pretendeu, ainda, o legislador a aplicação dos critérios de promoção e acesso estabelecidos para os servidores civis da administração direta do Poder Executivo apenas no que couber para os servidores do Poder Legislativo. A expressão "no que couber", contida no artigo 24, do Projeto de lei em analise, é inteiramente dispensável, uma vez que tais critérios são os únicos adotados pelo Estado abrangendo os servidores dos três Podêres, em sua totalidade. A conservaç ã o dessa expressão no referido artigo poderá causar interpretação dúbia quanto à obrigatòriedade constitucional da adoção de crité-
 
-- 3 - rios únicos de promoção e acesso para todos os servidores do Esta 20 • Assim sendo, nego sanção aos dispositivos enuncia- dos como inconstitucionais e contrários ao interêsse público, que faço com amparo no artigo 60, inciso IV, já citados, combina- dos com o artigo 35 da Carta Magna Estadual. Encaminhe-se à Assembléia Legislativa para os fins ' constitucionais previstos. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 08 de fevereiro de 1971; 832 da Proclamação da República. GOVERNADOI
+- 3 - rios únicos de promoção e acesso para todos os servidores do Esta 20 • Assim sendo, nego sanção aos dispositivos enuncia- dos como inconstitucionais e contrários ao interêsse público, que faço com amparo no artigo 60, inciso IV, já citados, combinados com o artigo 35 da Carta Magna Estadual. Encaminhe-se à Assembléia Legislativa para os fins ' constitucionais previstos. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 08 de fevereiro de 1971; 832 da Proclamação da República. GOVERNADOI

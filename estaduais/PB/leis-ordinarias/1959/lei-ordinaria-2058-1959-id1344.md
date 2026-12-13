@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a conceder à Prefeitura Municipal de Cabedelo o auxílio de trezentos mil cruzeiros (6$ 300.000,00), destinado à manutenção do Posto de P'uericultura local.
 
-**Art. 2º** - Fico aberto, pela Secretaria de Saúde e Assis- tência Social, o crédito especial correspondente à despesa ora criada.
+**Art. 2º** - Fico aberto, pela Secretaria de Saúde e Assistência Social, o crédito especial correspondente à despesa ora criada.
 
 **Art. 39** - Esta Lei entrará en vigor na data de sua publi cação, revogada as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 23 de Abril de 1959; 71º da 'rocianação da República.
 

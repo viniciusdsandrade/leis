@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.joaquimtavora.pr.leg.br/norma/712"
 fonte_texto: "https://sapl.joaquimtavora.pr.leg.br/media/sapl/public/normajuridica/2010/712/lei_1.167_-_salarios_camara.pdf"
 sha256_fonte: "fa90ab7755835af319e8f4ecc1e6a7269bc04983f3e6746916dc484715715aff"
-sha256_texto: "6bcf0a93dec4bafc0ff2f742d309c4876ea69f1fa5022c374e9c7019396bd8e7"
+sha256_texto: "bffdcd557433ad1f5e08b244554d8d1974a44253748067c4c393543231d3687f"
 baixado_em: "2026-10-20"
 ---
 
@@ -27,7 +27,7 @@ A Mesa Executiva da Câmara Municipal de Joaquim Távora, Estado do Paraná em c
 
 **Art. 2º** - Poderá o presidente da Câmara designar servidor(es) para acompanhamento e/ou assessoramento durante as sessões ordinárias e extraordinárias, mediante pagamento de horas extras e/ou adaptação da carga horária semanal, neste caso mediante aprovação do plenário.
 
-**Art. 3º** - Os servidores passarão por constante capacitação técnica em suas atividades, através de participação em cursos, palestras, graduação, pós- graduação entre outros, em suas respectivas áreas de atuação, disponibilizando a Câmara condições para tanto.
+**Art. 3º** - Os servidores passarão por constante capacitação técnica em suas atividades, através de participação em cursos, palestras, graduação, pós-graduação entre outros, em suas respectivas áreas de atuação, disponibilizando a Câmara condições para tanto.
 
 **Art. 4º** - As despesas decorrentes desta lei correrão por conta de dotações orçamentárias próprias.
 

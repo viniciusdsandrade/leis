@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/151653
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/151653/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "151653"
-sha256_texto: "8f71c98223ea3c4b675a190550cab107fb0e57f5539ad427e1e4e5bf55e1888c"
+sha256_texto: "3296d2ffca726416c8f733ec48dcd3059087d9fd382938b3d2b68ea2b6a096e3"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -95,7 +95,7 @@ CARVALHO FILHO, José dos Santos. Manual de Direito Administrativo. 34 ed. São 
 
 37. É com essa preocupação que a consulente traz ao debate lições doutrinárias que abordam diretamente essa possibilidade: (...) 64. Pela boa-fé argumentativa, insta assentar que alguns autores consideram que o marco temporal para fastar o reconhecimento da denúncia espontânea, seria o Termo de Início da Ação Fiscal nos termos em que disposto no art. 7º, inciso I do
 
-Decreto nº 70.235/1972. Em relação a esta questão, pela argúcia argumentativa, mais uma vez trazemos à baila manifestação de GIANNICO, 2022, em seu trabalho/pesquisa: (...) Com isso, ainda que a doutrina não tenha endereçado esse ponto de maneira efetiva, deixou algumas “pistas” para o desenvolvimento futuro do tema. Ressalta- se, assim, que não seriam somente os procedimentos de fiscalização que teriam o condão de quebrar a espontaneidade, mas todo e qualquer ato desenvolvido pelo Fisco para investigar o ilícito em questão. O rol de procedimentos administrativos capazes de invalidar a denúncia espontânea é expandido. Como desdobramento
+Decreto nº 70.235/1972. Em relação a esta questão, pela argúcia argumentativa, mais uma vez trazemos à baila manifestação de GIANNICO, 2022, em seu trabalho/pesquisa: (...) Com isso, ainda que a doutrina não tenha endereçado esse ponto de maneira efetiva, deixou algumas “pistas” para o desenvolvimento futuro do tema. Ressalta-se, assim, que não seriam somente os procedimentos de fiscalização que teriam o condão de quebrar a espontaneidade, mas todo e qualquer ato desenvolvido pelo Fisco para investigar o ilícito em questão. O rol de procedimentos administrativos capazes de invalidar a denúncia espontânea é expandido. Como desdobramento
 
 desse raciocínio, tem-se que “procedimento fiscal” (ou “procedimento fiscal de fiscalização” ou somente “fiscalização”) é apenas um dos vários tipos possíveis de “procedimento administrativo fiscal” (ou simplesmente “procedimento administrativo”). O primeiro é uma espécie do gênero “procedimento administrativo”, expressão que é, inclusive, utilizada no parágrafo único do art. 138 do CTN, como fator limitante à aplicação da denúncia espontânea. Logo, o próprio Código Tributário utiliza o termo em sua acepção mais abrangente. Como desdobramento, outros procedimentos administrativos poderiam produzir este mesmo efeito, entre eles algumas ações conduzidas pela área de Monitoramento da RFB. (...)
 

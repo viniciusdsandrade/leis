@@ -16,7 +16,7 @@ baixado_em: 2026-11-21
 ---
 # Carta Circular nº 464, de 16 de julho de 1980
 
-CARTA-CIRCULAR N° 464 Às Instituições Financeiras do Sistema Nacional de Crédito Rural Esclarecemos que os dossiês referentes a financiamentos rurais devem ser manti- dos nas agencias operadoras, para fins de inspeção pelo Banco Central. 2. Assim, é vedada a centralização da guarda dos documentos nas matrizes ou coordenadorias regionais, cujos controles devem ser exercidos com base em cópias. D.O.U. 18.07.80 Brasília (DF), 16 de julho de 1980 DEPARTAMENTO DO CRÉDITO RURAL Francisco S. de Paula Pessoa — Chefe Substituto
+CARTA-CIRCULAR N° 464 Às Instituições Financeiras do Sistema Nacional de Crédito Rural Esclarecemos que os dossiês referentes a financiamentos rurais devem ser mantidos nas agencias operadoras, para fins de inspeção pelo Banco Central. 2. Assim, é vedada a centralização da guarda dos documentos nas matrizes ou coordenadorias regionais, cujos controles devem ser exercidos com base em cópias. D.O.U. 18.07.80 Brasília (DF), 16 de julho de 1980 DEPARTAMENTO DO CRÉDITO RURAL Francisco S. de Paula Pessoa — Chefe Substituto
 
 Este texto não Substitui o publicado no DOU e no Sisbacen.
 

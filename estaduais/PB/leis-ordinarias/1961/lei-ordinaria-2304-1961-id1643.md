@@ -51,4 +51,4 @@ GOVERNO DA PARAÍBA VERCIRENTOS RIVEIS 20.004,00
 
 ........
 
-**Art. 22** - Para atender à despesa de que trata o arti- co precedente, fica aberto o crédito especial de C909.618,00(no vocentos e nove mil, seiscentos e dezoito cruzeiros). - Bata lei entrará em vigor a partir de 19 de seterpro do corre te ano, revocadas as disposiyões en contrário. do Govêrno do Estudo da Paraíba, en João Pes- Faláci 7º da Proclamação da Repíblica. de Junho de 1951; 501,11 Lest
+**Art. 22** - Para atender à despesa de que trata o artico precedente, fica aberto o crédito especial de C909.618,00(no vocentos e nove mil, seiscentos e dezoito cruzeiros). - Bata lei entrará em vigor a partir de 19 de seterpro do corre te ano, revocadas as disposiyões en contrário. do Govêrno do Estudo da Paraíba, en João Pes- Faláci 7º da Proclamação da Repíblica. de Junho de 1951; 501,11 Lest

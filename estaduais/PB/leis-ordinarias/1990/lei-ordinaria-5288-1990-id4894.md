@@ -27,7 +27,7 @@ Art. 2Q - Esta Lei entra em vigo r na data de sua publ icaçã o.
 
 Art. 3Q - Revo gam- se as disp osiçõ es em cont rário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA,em João Pess oa, 12 de julho de 1990 ;102Q da Procl amaç ão da Repú bli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA,em João Pess oa, 12 de julho de 1990 ;102Q da Procl amaç ão da Repú blica.
 
 7 a..- ' . f!L--.> (.\_\_ TARC !SIO DE MIRANDA BURITY GOVERNADOR
 

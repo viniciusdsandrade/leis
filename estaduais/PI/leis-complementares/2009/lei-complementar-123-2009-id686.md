@@ -21,7 +21,7 @@ LEI COMPLEMENTAR N° 123 , DE 15 DE ACAl DE 2009.
 
 FAÇO saber que a Assembleia Legislativa decreta e eu sanciono a seguinte
 
-Lei Compiementar: Art. I° A letra "b" do inciso VI do art. 41 da Lei n° 3.716, de 12 de dezem- bro de 1979 - Lei de Organização Judiciária do Estade do Piauí, passa a vigorar com a
+Lei Compiementar: Art. I° A letra "b" do inciso VI do art. 41 da Lei n° 3.716, de 12 de dezembro de 1979 - Lei de Organização Judiciária do Estade do Piauí, passa a vigorar com a
 
 & Art. 41 VI.-
 

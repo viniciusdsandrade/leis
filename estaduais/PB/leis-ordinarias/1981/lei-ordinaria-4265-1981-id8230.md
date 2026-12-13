@@ -23,13 +23,13 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica criado o Distrito Administrativo e Judi ciário de Riachão, parte integrante do Municipio de Araruna.
 
-**Art. 2°** - O Distrito ora criado terá por sede o povoa- do de igual nome, cujos limites são os seguintes:
+**Art. 2°** - O Distrito ora criado terá por sede o povoado de igual nome, cujos limites são os seguintes:
 
 a) Ao Norte, com Tacima, igualmente coincidindo com os limites dos Municípios de Araruna-Tacima;
 
 b) Ao Sul, com Riacho da Areia e propriedade Umburana, situada no Distrito de Araruna; as
 
-c) A Oeste, limites da fazenda Girão (em reta até Peladas, divisa das fazendas Cacimba do Gado Querido, seguindo a dire- ção Tacima, pelas localidades Grota da Fôrca e Burro Vermelho, sempre obedecendo limites da fazenda Cacimba do Gado até a fazenda Grossos, se guindo a estrada asfáltica até os limites com Tacima;
+c) A Oeste, limites da fazenda Girão (em reta até Peladas, divisa das fazendas Cacimba do Gado Querido, seguindo a direção Tacima, pelas localidades Grota da Fôrca e Burro Vermelho, sempre obedecendo limites da fazenda Cacimba do Gado até a fazenda Grossos, se guindo a estrada asfáltica até os limites com Tacima;
 
 d) A Leste, Riacho de Areia que limita o Município de Araruna a Dona Inês.
 

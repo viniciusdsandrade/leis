@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; REPUBLICADA POR CONTER 
 fonte: "https://sapl.campinas.sp.leg.br/norma/49586"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/49586/49586_texto_integral.pdf"
 sha256_fonte: "dd4108e4b1f5c0f3a48fdcdec234fe746bbb7d7679f7258d9e121b1989595df6"
-sha256_texto: "4591e603a2dc0598ddf39e7ff9524cf87c593f51e410549242b16c8bcb05ed99"
+sha256_texto: "baa92caf6e7eafa076b913d48f2f431644d3f54321956bf0dc1725eccbdfad78"
 baixado_em: "2026-10-21"
 ---
 
@@ -117,7 +117,7 @@ III -...................................
 
 IV - áreas ao longo de brejos ou várzeas úmidas, associados a cursos d’água, em faixa marginal com largura mínima correspondente à APP já estabelecida para o curso d’água.
 
-**§ 1º** As áreas previstas neste artigo deverão ser destinadas à preservação da fauna e flora, permitindo- se o plantio de essências nativas com o objetivo de recuperar as matas ciliares e enriquecer a vegetação secundária, sendo que qualquer intervenção deverá ser licenciada pelos órgãos competentes.
+**§ 1º** As áreas previstas neste artigo deverão ser destinadas à preservação da fauna e flora, permitindo-se o plantio de essências nativas com o objetivo de recuperar as matas ciliares e enriquecer a vegetação secundária, sendo que qualquer intervenção deverá ser licenciada pelos órgãos competentes.
 
 **§ 2º** As áreas previstas neste artigo não poderão ter seu fluxo gênico interrompido com cercamento de qualquer espécie.” (NR)
 

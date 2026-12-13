@@ -21,6 +21,6 @@ LEI N.° 2.964 , de 14 de dezembro de 19 62 Autoriza o Poder Exe cutivo a abrir 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a a brir, pela Secretaria da Viação e Obras Públicas, o crédito es- pecial de C$ 10.000.000,00 (dez milhões de cruzeiros) destinado a atender aos trabalhos de urgente recuperação de próprios esta duais, onde funcionam estabelecimentos de ensino primário, no Estado.
+**Art. 12** - Fica o Govêrno do Estado autorizado a a brir, pela Secretaria da Viação e Obras Públicas, o crédito especial de C$ 10.000.000,00 (dez milhões de cruzeiros) destinado a atender aos trabalhos de urgente recuperação de próprios esta duais, onde funcionam estabelecimentos de ensino primário, no Estado.
 
 **Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João de dezembro de 1962; 74ª da Proclamação da Repúbl1- Pessoa, 14 ca.

@@ -21,7 +21,7 @@ LEI N. 2.318 de 15 de Julho de 19 61 riza a concessão de auxílio.
 
 O Governador do Estado da Paraíba: rago saber que o Poder Iemalativo decreta e eu sanciono a seguinte Iei; Art. lº - Fice o devèrno do Estado interizado a conceder un auxílio de dã 150.200,20 (orrto e cirmente mil cruzeiros) no pró ximo Seminário de Gastrenterolo ia a se realizar nesta Capital, to corrente aro.
 
-**Art. 29** - O surdido de que treta o artigo rherior será poro à Sociedade de Gostrenteroloria e hutri Fo de Parafba, median- te requerirento do seu Presidente.
+**Art. 29** - O surdido de que treta o artigo rherior será poro à Sociedade de Gostrenteroloria e hutri Fo de Parafba, mediante requerirento do seu Presidente.
 
 **Art. 3º** - Fica ainda o Chefe do Executivo autorizado a abrir o crédito especial necessário l exccução da presente lei, re vogadas as disposições es contrério. Palácio do Govêrno do Estado da Paraíba, em Joao Fessoa, 15 de Julio de 2961; 728 da Bro mação de Reginaica.
 

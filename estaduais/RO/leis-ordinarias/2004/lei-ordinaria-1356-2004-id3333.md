@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 1356, DE 14 DE JULHO DE 2004. Autoriza o Poder Executivo a abrir crédito adicional suplementar e criar elemento de despesa até o mon- tante de R$ 19.373.958,72 em favor do Fundo Esta- dual de Saúde - FES e da Fundação de Hematologia e Hemoterapia do Estado de Rondônia - FHEME- RON.
+LEI N° 1356, DE 14 DE JULHO DE 2004. Autoriza o Poder Executivo a abrir crédito adicional suplementar e criar elemento de despesa até o montante de R$ 19.373.958,72 em favor do Fundo Estadual de Saúde - FES e da Fundação de Hematologia e Hemoterapia do Estado de Rondônia - FHEMERON.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
@@ -23,13 +23,13 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **Art. 2º.** Os recursos necessários à execução do disposto no artigo anterior decorrerão de anulação parcial das dotações orçamentárias e de excesso de arrecadação, indicadas nos Anexos 1 e II desta Lei e • nos montantes especificados.
 
-**Parágrafo único.** O excesso de arrecadação indicado no caput deste artigo é proveniente de ajuste de Receita, nos termos do artigo 1° da Portaria n° 482, de 17 de abril de 2003 - Gestão Plena do Sistema Es- tadual.
+**Parágrafo único.** O excesso de arrecadação indicado no caput deste artigo é proveniente de ajuste de Receita, nos termos do artigo 1° da Portaria n° 482, de 17 de abril de 2003 - Gestão Plena do Sistema Estadual.
 
 **Art. 3°.** Fica o Poder Executivo autorizado a abrir crédito suplementar no valor de R$ 70.000,00 (setenta mil reais), em favor do Fundo Estadual de Saúde - FES, para o atendimento da despesa abaixo discriminada: R$ 1,00 VALOR A ELEMENTO DISCRIMINAÇÃO FT P/A DE DESPESA SUPLEMENTAR Construção, reforma e ampliação de 70.000,00
 
 1299 44.90.51.00 unidades de saúde. 70.000,00
 
-**§ 1°.** Para a cobertura do crédito autorizado neste artigo, fica o Poder Executivo autorizado a pro- cessar a anulação parcial de dotação orçamentária de emenda parlamentar ao Orçamento Geral do Estado no corrente exercício, conforme discriminado a seguir:
+**§ 1°.** Para a cobertura do crédito autorizado neste artigo, fica o Poder Executivo autorizado a processar a anulação parcial de dotação orçamentária de emenda parlamentar ao Orçamento Geral do Estado no corrente exercício, conforme discriminado a seguir:
 
 R$ 1,00 N° DA VALOR A ELEMENTO UNIDADE ORÇAMENTÁRIA FT P/A
 
@@ -41,9 +41,9 @@ DEDUZIR Departamento de Viação e Obras
 
 Publicas do Estado 70.000,00
 
-**§ 2º.** O crédito autorizado neste artigo em favor do FES será exclusivamente utilizado para amplia- ção do Hospital do município de Jaru.
+**§ 2º.** O crédito autorizado neste artigo em favor do FES será exclusivamente utilizado para ampliação do Hospital do município de Jaru.
 
-**Art. 4°.** Fica o Poder Executivo autorizado a abrir crédito suplementar no valor de R$ 300.000,00 (trezentos mil reais), em favor do Fundo Estadual de Saúde - FES, para o atendimento das despesas abai- xo discriminadas: R$ 1,00 VALOR A ELEMENTO DISCRIMINAÇÃO FT P/A DE DESPESA SUPLEMENTAR Construção, reforma e ampliação de 44.90.51.00 200.000,00
+**Art. 4°.** Fica o Poder Executivo autorizado a abrir crédito suplementar no valor de R$ 300.000,00 (trezentos mil reais), em favor do Fundo Estadual de Saúde - FES, para o atendimento das despesas abaixo discriminadas: R$ 1,00 VALOR A ELEMENTO DISCRIMINAÇÃO FT P/A DE DESPESA SUPLEMENTAR Construção, reforma e ampliação de 44.90.51.00 200.000,00
 
 1299 unidades de saúde. Distribuição de medicamentos de uso 100.000,00 33.90.30.00 2765
 
@@ -51,7 +51,7 @@ excepcional.
 
 300.000,00
 
-**§ 1°.** Para a cobertura do crédito autorizado neste artigo, fica o Poder Executivo autorizado a pro- cessar a anulação parcial de dotação orçamentária de emenda parlamentar ao Orçamento Geral do Estado no corrente exercício, conforme discriminado a seguir: R$ 1,00 VALOR A ELEMENTO N° DA UNIDADE ORÇAMENTÁRIA P/A FT
+**§ 1°.** Para a cobertura do crédito autorizado neste artigo, fica o Poder Executivo autorizado a processar a anulação parcial de dotação orçamentária de emenda parlamentar ao Orçamento Geral do Estado no corrente exercício, conforme discriminado a seguir: R$ 1,00 VALOR A ELEMENTO N° DA UNIDADE ORÇAMENTÁRIA P/A FT
 
 EMENDA
 
@@ -61,7 +61,7 @@ DEDUZIR Secretaria de Estado da Agricultura -
 
 SEAPES. 300.000,00
 
-**§ 2°.** O crédito autorizado neste artigo em favor do FES será exclusivamente utilizado para amplia- ção da Unidade de Saúde do município de Presidente Médici e na aquisição de medicamentos para distri- buição à população do referido município.
+**§ 2°.** O crédito autorizado neste artigo em favor do FES será exclusivamente utilizado para ampliação da Unidade de Saúde do município de Presidente Médici e na aquisição de medicamentos para distribuição à população do referido município.
 
 **Art. 5°.** Esta Lei entra em vigor na data de sua publicação Palácio do Governo do Estado de Rondônia, em 14 de julho de 2004, 116° da República.
 

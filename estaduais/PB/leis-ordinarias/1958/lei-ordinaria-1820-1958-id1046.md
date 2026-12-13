@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Paço saber que o Foder Legisletivo decreta 
 
 **Art. 18** - As irportância dos adienterentos que, sob qualquer título, tenham sido feitos polo Govêrno Estadual às Prefei turas Hunieireis, sorão descontados das soras devidas pelo Estado nos respectivos municípios, provenientes das cifres de que trata o art. 58, da Constituição Estadual, regularentado pela Lei n° 211, de 18 de Noverbro de 1948.
 
-**Art. 20** - Esta Lei entrará en vigor na data de sua pu- blicação, revogades as disposições en contrário. Palácio do Govêrno do Estado da Fareíba, em João Pes - Ece, 25 do Janotar de 1958, 708 da Proclaração da Repiton. Frauas, de 1.
+**Art. 20** - Esta Lei entrará en vigor na data de sua publicação, revogades as disposições en contrário. Palácio do Govêrno do Estado da Fareíba, em João Pes - Ece, 25 do Janotar de 1958, 708 da Proclaração da Repiton. Frauas, de 1.
 
 700 1O P0: Prt: 1058

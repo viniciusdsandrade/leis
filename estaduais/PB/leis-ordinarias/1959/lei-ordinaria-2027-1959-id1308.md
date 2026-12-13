@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 2º** - Cria-se igualmente a função gratificada de Secre tário FG-10.
 
-**Art. 3º** - Fica o Chefe do Poder Executivo autorizado a a- brir o crédito até a importância de 0$ 48.000,00 (quarenta e oito mi] cruzeiros), para ocorrer ao pagamento da despesa excedente da dota - ção constante do orçamento vigente.
+**Art. 3º** - Fica o Chefe do Poder Executivo autorizado a abrir o crédito até a importância de 0$ 48.000,00 (quarenta e oito mi] cruzeiros), para ocorrer ao pagamento da despesa excedente da dota - ção constante do orçamento vigente.
 
 **Art. 42** - Esta Lei entrará em vigor na data de sua publica ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de abril de 1959, 71º da Proclamação da República. searame
 

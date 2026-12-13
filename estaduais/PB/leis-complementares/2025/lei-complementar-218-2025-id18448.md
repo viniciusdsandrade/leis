@@ -33,7 +33,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **§ 7º** A ausência injustificada de membro rotativo do Conselho Superior a três reuniões solenes, ordinárias ou extraordinárias consecutivas, ou a cinco alternadas, implicará na perda automática do seu mandato, declarada pelo órgão colegiado, devendo ser apreciadas pelo Conselho, em cada sessão, as justificativas de ausência apresentadas, deliberando, por maioria, sobre o acolhimento destas, na forma do Regimento Interno.
 
-**§ 8º** O pedido de vista formulado não impede que os demais membros do Conselho Superior votem sobre a matéria, desde que estejam habilitados a fazê- lo, devendo o Conselheiro que o formular restituir os autos na próxima sessão, podendo ser renovado por apenas uma vez, mediante justificativa, na qual será dado continuidade ao julgamento independentemente de nova publicação da referida pauta ou de devolução voluntária dos autos;" (NR) "Art. 56...... 1/20
+**§ 8º** O pedido de vista formulado não impede que os demais membros do Conselho Superior votem sobre a matéria, desde que estejam habilitados a fazê-lo, devendo o Conselheiro que o formular restituir os autos na próxima sessão, podendo ser renovado por apenas uma vez, mediante justificativa, na qual será dado continuidade ao julgamento independentemente de nova publicação da referida pauta ou de devolução voluntária dos autos;" (NR) "Art. 56...... 1/20
 
 **§ 3º** - O concurso terá Edital divulgado através de aviso publicado, pelo menos, duas vezes, sendo a íntegra no portal da Defensoria Pública e no Diário Eletrônico da Defensoria Pública, sem prejuízo de publicações em outros meios de comunicação que a instituição julgue pertinente. ..." (NR)
 

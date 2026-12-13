@@ -544,7 +544,7 @@ VI) representação da obra contendo as coordenadas geográficas das posições 
 
 VII) representação da trajetória dos cabos ou dutos submarinos sob o corpo d'água, contendo as coordenadas dos pontos junto às margens e dos pontos de inflexão, se for o caso (para os processos de lançamento de cabos e dutos submarinos ou estruturas similares);
 
-VIII)representação das plataformas e seu arranjo submarino, por meio de coordenadas do ponto central ou de giro da plataforma (para os processos de posicionamento de plataformas e unidades de produção de petróleo ou gás e seu ar- ranjo submarino); e
+VIII)representação das plataformas e seu arranjo submarino, por meio de coordenadas do ponto central ou de giro da plataforma (para os processos de posicionamento de plataformas e unidades de produção de petróleo ou gás e seu arranjo submarino); e
 
 IX) representação das estruturas flutuantes, por meio das coordenadas de seu ponto central (para os processos de instalação de estruturas flutuantes não destinadas à navegação).
 

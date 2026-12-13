@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 20 de
 
-LEI N° 4.004 de 19 78 julho Reconhece de utilidade pú blica a Associação de Proteção à Maternidade e Assistência à Infân- cia, da cidade de Imaculada.
+LEI N° 4.004 de 19 78 julho Reconhece de utilidade pú blica a Associação de Proteção à Maternidade e Assistência à Infância, da cidade de Imaculada.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de utilidade publica a Asso- ciação de Proteção à Maternidade e Assistência à Infância, da cidade de Imaculada, neste Estado.
+**Art. 1º** - Fica reconhecida de utilidade publica a Associação de Proteção à Maternidade e Assistência à Infância, da cidade de Imaculada, neste Estado.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua pu - blicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de julho de 1978; 909 da Proclamação da República. 2 Share S IVAN BICHARA SOBREIRA wie funge Humberto

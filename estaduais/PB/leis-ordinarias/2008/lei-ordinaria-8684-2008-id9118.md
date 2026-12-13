@@ -93,7 +93,7 @@ I - a manifestação do efetivo interesse público, considerados a natureza, a r
 
 IV - a definição da forma de remuneração do parceiro privado pelos bens ou serviços disponibilizados e a indicação de prazo para amortização do capital investido pelo mesmo;
 
-V - a pertinência do projeto de parceria público- privada com os objetivos gerais de Governo, privilegiando-se as áreas prioritárias constantes do Plano Plurianual - PPA;
+V - a pertinência do projeto de parceria público-privada com os objetivos gerais de Governo, privilegiando-se as áreas prioritárias constantes do Plano Plurianual - PPA;
 
 VI - a apresentação de estudo técnico de viabilidade do projeto, mediante demonstração das metas e resultados a serem atingidos e os respectivos prazos de execução, bem como os critérios objetivos de avaliação de desempenho a serem utilizados;
 
@@ -143,7 +143,7 @@ V - suspender, por ato próprio, qualquer processo admini strati vo vinculado e,
 
 VI - deliberar a respeito da política tarifária, dos reajustes, dos conceitos e metodologias próprios dos contratos vinculados ao Programa de Parceira Público-Privada, juntamente com as autoridades competentes, em especial as Agências Reguladoras e/ou Executi vas;
 
-VII - fiscali zar a execução da parceria público- privada, juntamente com as autoridades competentes, em especial, com as Agências Reguladoras e/ou Executivas relativas ao objeto da parceria público-privada;
+VII - fiscali zar a execução da parceria público-privada, juntamente com as autoridades competentes, em especial, com as Agências Reguladoras e/ou Executivas relativas ao objeto da parceria público-privada;
 
 VIII - apreciar os relatórios gerenciais dos contratos de parceria público-privada elaborados pelos órgãos referidos nesta Lei;
 

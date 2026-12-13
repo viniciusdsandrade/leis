@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.lagoabonitadosul.rs.leg.br/norma/1"
 fonte_texto: "https://sapl.lagoabonitadosul.rs.leg.br/media/sapl/public/normajuridica/2001/1/lei_organica_municipal_-_sem_emendas.pdf"
 sha256_fonte: "a3144a8f1a5d5618f3a9a0ee99f81f3123f832888221c5c1c1e3d0921d03a4f9"
-sha256_texto: "ac749ba8a79dd8aaf5c8562f4ea30a3e7a53dd26a8fa09f74236562eb3f20a02"
+sha256_texto: "a4eb66887641dfec2e0ef4e8d72b66704deb348fc39272fbec4b8e527f7a47d8"
 baixado_em: "2026-10-15"
 ---
 
@@ -127,7 +127,7 @@ XXIV - Legislar sobre a apreensão e depósito de semoventes, mercadorias e móv
 
 XXV - Dispor sobre a organização e execução dos serviços públicos locais;
 
-XXVI - Manter com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população, programas de educação pré- escolar e de ensino fundamental;
+XXVI - Manter com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população, programas de educação pré-escolar e de ensino fundamental;
 
 XXVII - Denominar prédios municipais, vias e logradouros públicos, assim como autorizar as mudanças de suas denominações;
 
@@ -289,7 +289,7 @@ Art. 17°- Ao Vice-Presidente compete, além das atribuições contidas no Regim
 
 II - Promulgar e fazer publicar, obrigatoriamente, as Resoluções e os Decretos Legislativos sempre que o Presidente, ainda que se ache em exercício, deixar de fazê-lo no prazo estabelecido;
 
-III - Promulgar e fazer publicar, obrigatoriamente, as Leis quando o Prefeito Municipal e o Presidente da Câmara, sucessivamente, tenham deixado de fazê- lo, sob pena de perda do mandato da Mesa. SEÇAO V Do Secretário
+III - Promulgar e fazer publicar, obrigatoriamente, as Leis quando o Prefeito Municipal e o Presidente da Câmara, sucessivamente, tenham deixado de fazê-lo, sob pena de perda do mandato da Mesa. SEÇAO V Do Secretário
 
 Art. 18°- Ao Secretário compete, além das atribuições contidas no Regimento Interno: 1 - Acompanhar e supervisionar a redação das atas das sessões e proceder a leitura das mesmas;
 
@@ -771,7 +771,7 @@ Parágrafo único: Aplica-se a esses servidores o disposto na Constituição Fed
 
 Art. 77°- O Município responderá pelos danos que seus agentes, nessa qualidade, causarem a terceiros, sendo obrigatório o uso de ação regressiva contra o responsável nos casos de dolo ou culpa, na forma da Constituição Federal.
 
-Art. 78°- E vedado, a quantos prestem serviços ao Município, atividade político- partidária nas horas e locais de trabalho.
+Art. 78°- E vedado, a quantos prestem serviços ao Município, atividade político-partidária nas horas e locais de trabalho.
 
 Art. 79°- O pagamento da remuneração mensal dos servidores públicos do Município e das autarquias será realizado até o último dia de trabalho prestado.
 

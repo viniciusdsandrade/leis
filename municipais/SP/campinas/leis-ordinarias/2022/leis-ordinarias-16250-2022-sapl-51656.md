@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/51656"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2022/51656/51656_texto_integral.pdf"
 sha256_fonte: "e7115523172fb321c9d433898b0811db4c9ec15993e71d1406d17a8c070f36a0"
-sha256_texto: "f739be7c0c2e56d15c0e3b95e9c0ace876b57df6e1240dbb060a9c7d3314ad7d"
+sha256_texto: "5730907bb51f28864030fad3ea30ffb55c6144ee986f66def78b821b451cd8fa"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-21"
 
 LEI Nº 16.250, DE 5 DE MAIO DE 2022
 
-Reconhece o Centro Popular de Compras - Camelódromo como de inte- resse cultural, social e turístico para o município de Campinas e dá outras providências.
+Reconhece o Centro Popular de Compras - Camelódromo como de interesse cultural, social e turístico para o município de Campinas e dá outras providências.
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei:
 

@@ -21,7 +21,7 @@ Dispõe sobre a criação e a extinção de cargos no Ministério Público Estad
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Ficam criados no quadro do Ministério Públi- co Estadual os seguintes cargos:
+Art. lQ - Ficam criados no quadro do Ministério Público Estadual os seguintes cargos:
 
 a) na Comarca da Capital, 01 (hum) cargo de Promotor de Justiça, Símbolo MP-3;
 
@@ -29,11 +29,11 @@ b) na Comarca de Campina Grande, 01 (hum) cargo de Pro motor de Justiça, símbo
 
 c) na Comarca de Pombal, 01 (hum) cargo de Promotor de Justiça, Símbolo MP-2;
 
-d) na Comarca de Itaporanga, 01 (hum) cargo de Promo- tor de Justiça, Símbolo MP-2;
+d) na Comarca de Itaporanga, 01 (hum) cargo de Promotor de Justiça, Símbolo MP-2;
 
-e) na Comarca de Esperança, 02 (dois) cargos de Promo- tor de Justiça, Símbolo MP-2;
+e) na Comarca de Esperança, 02 (dois) cargos de Promotor de Justiça, Símbolo MP-2;
 
-f) na Comarca de Santa Luzia, 01 (hum) cargo de Promo- tor de Justiça, Símbolo MP-2;
+f) na Comarca de Santa Luzia, 01 (hum) cargo de Promotor de Justiça, Símbolo MP-2;
 
 g) na Comarca de Alhandra, 01 (hum) cargo de Promotor de Justiça, Símbolo MP-2;
 
@@ -57,17 +57,17 @@ c) na Comarc a de Alhand ra, 01 (hum) cargo de Promot or de Justiç a, Símbol o
 
 d) na Comarc a de Cruz do Espíri to Santo, 01 (hum) cargo de Promot or de Justiç a, Símbol o MP-2.
 
-Art. 3Q - Fica criado nas Comarc as de Pombal , Itapora nga e Espera nça, respec tivame nte, 01 (hum) cargo de Pro- motor de Justiça Curado r do Meio Ambien te, do Consum idor, do Pa- trimôn io Públic o, dos bens e direito s de valor artísti co, esté- tico, histór ico, turísti co e paisag ístico, símbol o MP-2.
+Art. 3Q - Fica criado nas Comarc as de Pombal , Itapora nga e Espera nça, respec tivame nte, 01 (hum) cargo de Promotor de Justiça Curado r do Meio Ambien te, do Consum idor, do Pa- trimôn io Públic o, dos bens e direito s de valor artísti co, estético, histór ico, turísti co e paisag ístico, símbol o MP-2.
 
 Art. 4Q - Ficam criado s no quadro do Minist ério Públic o Estadu al, para os fins da Lei institu idora dos Juizad os Especi ais, os seguin tes cargos :
 
 a) na Comarc a da Capita l, 02 (dois) cargos de Promot or de Justiç a, Símbol o MP-3;
 
-b) na Comarc a de Campin a Grande , 02 (dois) car- gos de Promot or de Justiç a, Símbol o MP-3;
+b) na Comarc a de Campin a Grande , 02 (dois) cargos de Promot or de Justiç a, Símbol o MP-3;
 
 c) 60 (sessen ta) cargos de Promot or de Justiç a, Símbol o MP-2.
 
-Parágr afo Onico - Os cargos a que alude o caput deste artigo soment e serão objeto de provim ento em Curado ria Es- peciai s Cíveis , após Resolu ção do Egrégi o Colégi o de Procur ado- res de Justiç a, nos termos da Lei Orgâni ca do Minist ério Públi- co.
+Parágr afo Onico - Os cargos a que alude o caput deste artigo soment e serão objeto de provim ento em Curado ria Especiai s Cíveis , após Resolu ção do Egrégi o Colégi o de Procur ado- res de Justiç a, nos termos da Lei Orgâni ca do Minist ério Público.
 
 Art. SQ - As despes as decorr entes de aplicaç ão desta Lei correrã o à conta das dotaçõ es orçame ntárias própri as, consign adas no Orçame nto do Estado ao Minist ério Públic o, suple- mentad as, se necess ário, nos termos da legisla ção em vigor.
 

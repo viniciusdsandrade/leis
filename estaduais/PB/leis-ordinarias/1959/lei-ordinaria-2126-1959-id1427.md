@@ -21,9 +21,9 @@ LEI N. 2.126 dz 11 de Maio Autoriza a abertura do crédito especial de 0$441.756
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Poder Executivo autorizado a abrir o crédito espe- cial de 0$441.756,70 (quatrocentos e quarenta e um mil setecentos e cinquen- ta e seis cruzeiros e setenta centavos), para pagamento aos Serviços Elétricos Municipais de Campina Grande das taxas de consumo de luz e energia elétrica fornecidos a repartições e autarquias estaduais, naquele Município, durante o exercício de 1958.
+**Art. 19** - Fica o Poder Executivo autorizado a abrir o crédito especial de 0$441.756,70 (quatrocentos e quarenta e um mil setecentos e cinquenta e seis cruzeiros e setenta centavos), para pagamento aos Serviços Elétricos Municipais de Campina Grande das taxas de consumo de luz e energia elétrica fornecidos a repartições e autarquias estaduais, naquele Município, durante o exercício de 1958.
 
-**Art. 2º** - A presente Lei vigorará a partir de sua publicação, revo- gadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Maio de 1959, 71º da Proclamação da República.
+**Art. 2º** - A presente Lei vigorará a partir de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 11 de Maio de 1959, 71º da Proclamação da República.
 
 PUBLEADO NO D.O. TA PATA
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/53434"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2023/53434/53434_texto_integral.pdf"
 sha256_fonte: "b24370836736962adee7100930ef1b66392c05bced423436b92f7b8eccfe1617"
-sha256_texto: "fb5b7911e5aa84ed530b23aba28fdeaa5a073983a968120c01c55113991ed747"
+sha256_texto: "80e6c9415678c68104f8bb673fd4a4ba8d62e5adc0460c7423df7535ae8dfb4b"
 baixado_em: "2026-10-21"
 ---
 
@@ -479,7 +479,7 @@ V - realizar atendimento presencial ou por meio eletrônico aos servidores, apoi
 
 VI - analisar e instruir processos administrativos referentes a pedidos de exoneração, demissão e rescisão, de profissionais e estagiários;
 
-VII - colaborar na elaboração dos instrumentos de planejamento financeiro- orçamentário e na execução de instrução de pagamentos no que se refere à prestação de serviços por meio de contratos, programas e convênios na sua área de atuação;
+VII - colaborar na elaboração dos instrumentos de planejamento financeiro-orçamentário e na execução de instrução de pagamentos no que se refere à prestação de serviços por meio de contratos, programas e convênios na sua área de atuação;
 
 VIII - apoiar a Coordenadoria Departamental na melhoria de fluxos, procedimentos e sistemas informatizados de gestão e administração de pessoal.
 
@@ -1125,7 +1125,7 @@ V - ser campo de estágio para processos formativos do SUS.
 
 **Art. 82.** Compete aos serviços de assistência domiciliar:
 
-I - atender, em todo o município, pacientes portadores de doenças crônico- degenerativas agudizadas, portadores de patologias que necessitem de cuidados paliativos e portadores de incapacidade funcional, provisória ou permanente, sendo também priorizados os atendimentos a idosos com dificuldades especiais, que denotem necessidade de atendimento domiciliar, sendo esses pacientes dependentes de cuidados de equipe multiprofissional de média e alta complexidade;
+I - atender, em todo o município, pacientes portadores de doenças crônico-degenerativas agudizadas, portadores de patologias que necessitem de cuidados paliativos e portadores de incapacidade funcional, provisória ou permanente, sendo também priorizados os atendimentos a idosos com dificuldades especiais, que denotem necessidade de atendimento domiciliar, sendo esses pacientes dependentes de cuidados de equipe multiprofissional de média e alta complexidade;
 
 II - buscar a melhoria da qualidade de vida, promoção de saúde, autonomia do paciente e/ou cuidador e entendimento e apropriação das patologias e cuidados ao paciente.
 

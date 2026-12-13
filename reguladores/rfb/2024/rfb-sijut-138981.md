@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138981
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138981/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138981"
-sha256_texto: "099c554adca42c840d618a9eff814354169796185ba387607238e849e2ce09e4"
+sha256_texto: "1c5e4624532375a4fc9a17ea3362e80ee01e8f2d9fe6470c6052c3390e7f0d31"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 189, de 25 de junho de 2024
@@ -132,7 +132,7 @@ art. 9º do Ripi/2010, quando da saída, com destino a estabelecimento de tercei
 
 CONCLUSÃO
 
-21. Ante o exposto, tem-se que o estabelecimento industrial que dá saída a matérias- primas, produtos intermediários ou materiais de embalagem adquiridos no mercado interno, sem efetuar neles qualquer operação de industrialização, a outro estabelecimento, para industrialização ou revenda, é considerado, em relação a essa operação, estabelecimento comercial de bens de produção, obrigatoriamente equiparado a estabelecimento industrial. À consideração superior.
+21. Ante o exposto, tem-se que o estabelecimento industrial que dá saída a matérias-primas, produtos intermediários ou materiais de embalagem adquiridos no mercado interno, sem efetuar neles qualquer operação de industrialização, a outro estabelecimento, para industrialização ou revenda, é considerado, em relação a essa operação, estabelecimento comercial de bens de produção, obrigatoriamente equiparado a estabelecimento industrial. À consideração superior.
 
 Assinatura digital ANA FLÁVIA JUVENTINO Auditora-Fiscal da Receita Federal do Brasil
 

@@ -85,7 +85,7 @@ II – Cr$ 500 - (lançada em circulação eis 15.11.72), equivalente à Cz$ 0,5
 
 - reverso:
 
-- dístico BANCO CENTRAL DO BRASIL; - algarismos indicativos cio valor; - seqüência de Cartas Geográficas, históricas, nas suas diferentes fases - Descobrimento, Comércio, Colonização, Independência e Integração representando a evolução do espaço físico- territorial brasileiro; - indicação do fabricante: Casa de Moeda do Brasil;
+- dístico BANCO CENTRAL DO BRASIL; - algarismos indicativos cio valor; - seqüência de Cartas Geográficas, históricas, nas suas diferentes fases - Descobrimento, Comércio, Colonização, Independência e Integração representando a evolução do espaço físico-territorial brasileiro; - indicação do fabricante: Casa de Moeda do Brasil;
 
 - dimensões: 172 mm x 78 mm;
 
@@ -107,7 +107,7 @@ Carta-Circular nº. 1.375, de 20.03.86 – At. MNI nº. 922
 
 -no centro, em calcografia (talho-doce), na cor predominante verde, em grande destaque e como motivo principal, duas efígies do Barão do Rio Branco, em posições inversas e opostas uma à outra e sobressaindo do centro trabalhado com ornamentos de linhas unidas. As efígies, em posição de três quartos de perfil, estão voltadas para as margens laterais da cédula;
 
-- paralelas às margens superior e inferior, impressas em calcografia, no sentido horizontal, nas cores mescladas verde e marrom alaranjado, destacam-se, sobre a tarja de linhas unidas e lendo- se das margens laterais para o interior da cédula, o valor “1.000”, em caracteres alinhados horizontalmente, e, em duas linhas paralelas, o dístico “Banco Central”, na primeira, e “do Brasil”, na segunda. Contornos brancos ocupam dois terços do comprimento da cédula, interligando o motivo principal. As tarjas estão dispostas de tal modo que, sempre que se observar a efígie da direita posicionada em pé, em relação a ela, a tarja inferior terá leitura invertida e a superior, no ângulo superior esquerdo, leitura posicionada;
+- paralelas às margens superior e inferior, impressas em calcografia, no sentido horizontal, nas cores mescladas verde e marrom alaranjado, destacam-se, sobre a tarja de linhas unidas e lendo-se das margens laterais para o interior da cédula, o valor “1.000”, em caracteres alinhados horizontalmente, e, em duas linhas paralelas, o dístico “Banco Central”, na primeira, e “do Brasil”, na segunda. Contornos brancos ocupam dois terços do comprimento da cédula, interligando o motivo principal. As tarjas estão dispostas de tal modo que, sempre que se observar a efígie da direita posicionada em pé, em relação a ela, a tarja inferior terá leitura invertida e a superior, no ângulo superior esquerdo, leitura posicionada;
 
 - nos ângulos superior direito e inferior esquerdo, em grande destaque sobre o campo branco, o valor “1.000”, em algarismos caracteristicamente impressos com o “tema” da tarja invertida, ou seja, linhas brancas, o valor ficará sempre em posição correta de leitura, no ângulo superior direito;
 

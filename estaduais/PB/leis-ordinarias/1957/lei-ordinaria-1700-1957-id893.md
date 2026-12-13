@@ -23,7 +23,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 18** - É instituído, na Secretaria da 4gr1 cultura, Indústria e Conércio, o Fundo de Forento da Produção.
 
-**Art. 2°** - Constituer recursos do Fundo insti- tuido na presente Lei:
+**Art. 2°** - Constituer recursos do Fundo instituido na presente Lei:
 
 a) - a renda de tôdas as fazendas, granjas, hortos, oficinas e postos de montas subordinados à Secretaria da agricultura;
 
@@ -43,11 +43,11 @@ g) - a taxa de registro de fábricas e indústrias;
 
 h) - as dotações orçamentardas e outros recursos que lhe forer destinados.
 
-**Art. 3°** - Todas as importâncias destinadas ao Fundo serão recolhidas ao banco do Estado da Paraíba S/A., à or- dem e disposição do Govêrno do Estado, sob a denominação deiFun- do de Fomento da Produção".
+**Art. 3°** - Todas as importâncias destinadas ao Fundo serão recolhidas ao banco do Estado da Paraíba S/A., à ordem e disposição do Govêrno do Estado, sob a denominação deiFun- do de Fomento da Produção".
 
 art. 4º - a movimentação dos recursos far-se-á por neio de adiantamento, autorizados pelo secretário da 4gricu] tura quando de importâncias não superiores a 0$ 50.000,00 (cinque ta mil cruzeiros) e pelo Chefe do Poder Executivo nos demais ca - sos.
 
-**Art. 58** - Fica criada, na Secretaria da Agricul- tura, a Divisão Econômica, incumbida da arrecadação e aplicação dos recursos do Fundo.
+**Art. 58** - Fica criada, na Secretaria da Agricultura, a Divisão Econômica, incumbida da arrecadação e aplicação dos recursos do Fundo.
 
 **Art. 68** - A Divisão Econômica será dirigida por um Agrônono de reconhecida capacidade técnica e administrativa, ne diante gratificação mensal de 6 1.000,00 (hum nil cruzeiros).
 
@@ -61,19 +61,19 @@ c) - o escrituração da distribuição e revenda do material e aninais que edqu
 
 d) - a execução dos registros de que trata a pre sente Lei;
 
-e) - instituir, gratuitamente, o registro pesso- al de rendeiros e meieiros;
+e) - instituir, gratuitamente, o registro pessoal de rendeiros e meieiros;
 
 f) - a realização de leilbes e a venda de animais e material da Secretaria da Agricultura.
 
-**Art. 80** - à revenda de animais e maquinas agríco- las sera feita a agricultores e criadores registrados na Secreta- ria, mediante paganento à vista ou à prazo não excedente de três
+**Art. 80** - à revenda de animais e maquinas agrícolas sera feita a agricultores e criadores registrados na Secretaria, mediante paganento à vista ou à prazo não excedente de três
 
 - 3 - (3) anos.
 
-**Art. 98** - A Divisão Econômica reretera, mensal- mente, ao Secretário da Agricultura, una demonstração do movimento realizado, e à Secretaria das finanças, até 31 de Janeiro de cada a no, a prestação de contas acompanhada do balanço financeiro do exer cício, para a devida apreciação e julgamento pelos órgãos competen- tes •
+**Art. 98** - A Divisão Econômica reretera, mensalmente, ao Secretário da Agricultura, una demonstração do movimento realizado, e à Secretaria das finanças, até 31 de Janeiro de cada a no, a prestação de contas acompanhada do balanço financeiro do exer cício, para a devida apreciação e julgamento pelos órgãos competentes •
 
 **Art. 10°** - A requisição de suprimentos será fej ta mediante cheques nominais, assinados pelo Diretor da Divisão e Visados pelo Secretario da Agricultura.
 
-**Art. 11** - Destina-se o Fundo de Fomento da Pro- dução à execução de programas que visem ao desenvolvimento agro-pe- cuário, industrial e mineralógico, e ao custeio de serviços experi- rentais e de pesquisas científicas, compreendendo:
+**Art. 11** - Destina-se o Fundo de Fomento da Produção à execução de programas que visem ao desenvolvimento agro-pe- cuário, industrial e mineralógico, e ao custeio de serviços experi- rentais e de pesquisas científicas, compreendendo:
 
 a) - a aquisição e instalação de fazendas de ex perimentação agrícola, de criação e de multiplicação de serentes;
 
@@ -87,7 +87,7 @@ e) - a aquisição de raterial para laboratórios e gabinetes de analises, estud
 
 f) - a publicação de trabalhos científicos, téc nicos e de divulgação agrícola;
 
-g) - a instalação de postos de inseminação ar- tificial;
+g) - a instalação de postos de inseminação artificial;
 
 h) - a realização de exposição de animais e de produtos agrícolas e industriais; 1) - a aquisição e preparo de adubos, corretivos, inseticidas, sôros, vacinas e medicamentos veterinarios para uso da
 
@@ -95,7 +95,7 @@ h) - a realização de exposição de animais e de produtos agrícolas e industr
 
 j) - a execução de medidas nara recuperação e pro teção do solo; 1) - o estímulo a industrias rurais e da pesca;
 
-n) - a aquisição e montagem de câmaras de expur gos e de naquinas de beneficiamento, embalagen de sementes, fru- tas e outros vegetais;
+n) - a aquisição e montagem de câmaras de expur gos e de naquinas de beneficiamento, embalagen de sementes, frutas e outros vegetais;
 
 n) - a construção de instalações de armazens pa ra •s serviços da Secretaria;
 

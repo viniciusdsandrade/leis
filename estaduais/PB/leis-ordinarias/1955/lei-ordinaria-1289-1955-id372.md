@@ -21,4 +21,4 @@ LEI NO 1,289, DE NO DE SETEMBRO DE 1955. considera de utilidado, Pr blica o "Cen
 
 O Presidente da Assembléia faz saber que o Poder La gislativo do Estado decreta • promulga a seguinto le1s
 
-**Art. 18** - $ considerado de ut1l1dade pública o "Cen- tro dos Proprietários de João Pessoaiại sediado nesta Capital. Art, 28 - Bata Lei entrará en vigor a partir de sua publicação, revogadas as disposições em contrario. Paço de dasembléia Legislativa do Estado da Paraiba, 29 de Setembro de 1955. Ramir temanos de Cana pl. PRESIDENT balans, hlmisi intonio unes De inanto 28 SECRETARL (Publicada no DIÁRIO DA ASSEMBLBFIA de 2-Outubro-1955)
+**Art. 18** - $ considerado de ut1l1dade pública o "Centro dos Proprietários de João Pessoaiại sediado nesta Capital. Art, 28 - Bata Lei entrará en vigor a partir de sua publicação, revogadas as disposições em contrario. Paço de dasembléia Legislativa do Estado da Paraiba, 29 de Setembro de 1955. Ramir temanos de Cana pl. PRESIDENT balans, hlmisi intonio unes De inanto 28 SECRETARL (Publicada no DIÁRIO DA ASSEMBLBFIA de 2-Outubro-1955)

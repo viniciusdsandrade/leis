@@ -63,7 +63,7 @@ Da Diretoria de Articulação Nacional (AC)
 
 I – articular, junto a entidades públicas, projetos estratégicos para o Governo de Alagoas;
 
-II – promover articulações interinstitucionais junto a Organizações Não Governa-mentais e Agências de Desenvolvimento;
+II – promover articulações interinstitucionais junto a Organizações Não Governamentais e Agências de Desenvolvimento;
 
 III – articular a captação de recursos para projetos de interesse do Governo de Alagoas;
 

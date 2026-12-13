@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002722
 
-Divulga inclusao de codigo no Regu- lamento sobre Contratos de Cambio e Classificacao de Operacoes.
+Divulga inclusao de codigo no Regulamento sobre Contratos de Cambio e Classificacao de Operacoes.
 
-Levamos ao conhecimento dos interessados que com base no art. 4o da Circular no 2.231, de 25.09.92, e tendo em vista o dispos- to na Resolucao no 2.356, de 27.02.97, estamos incluindo o codigo de natureza de operacao - 65540 CAPITAIS BRASILEIROS A LONGO PRAZO - Investimentos em Portfolio no Exterior - "Depositary Receipts", no titulo 14, do Regulamento sobre Contrato de Cambio (Capitulo 1 da Consolidacao das Normas Cambiais - CNC).
+Levamos ao conhecimento dos interessados que com base no art. 4o da Circular no 2.231, de 25.09.92, e tendo em vista o disposto na Resolucao no 2.356, de 27.02.97, estamos incluindo o codigo de natureza de operacao - 65540 CAPITAIS BRASILEIROS A LONGO PRAZO - Investimentos em Portfolio no Exterior - "Depositary Receipts", no titulo 14, do Regulamento sobre Contrato de Cambio (Capitulo 1 da Consolidacao das Normas Cambiais - CNC).
 
 2. Encontram-se anexas as folhas necessarias a atualizacao do referido manual.
 
-3. Esta Carta-Circular entra em vigor na data de sua publi- cacao.
+3. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 28 de fevereiro de 1997
 

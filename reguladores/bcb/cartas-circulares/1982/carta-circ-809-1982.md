@@ -76,7 +76,7 @@ b) evidenciem capacidade de desenvolvimento da exploração;
 
 c) acatem as prescrições tecnológicas determinadas pela orientação técnica, mediante apresentação de carta-compromisso (Documento n. 1 deste capítulo). 3 - Considera-se inadimplente, ficando sujeito às sanções indicadas no item seguinte, o beneficiário que: (\*)
 
-a) abandonar ou relegar a segundo plano a atividade de produção de matéria- prima para o fabrico de álcool;
+a) abandonar ou relegar a segundo plano a atividade de produção de matéria-prima para o fabrico de álcool;
 
 b) entregar ou utilizar as mudas obtidas, total ou parcialmente, para outros fins que não a formação de lavouras para produção de álcool;
 
@@ -106,7 +106,7 @@ I - a escolha dos cultivares deve recair sobre os recomendados por instituição
 
 II - na falta da recomendação de que trata o inciso anterior, a escolha deve recair nos cultivares explorados em maior escala na região, comprovado por declaração do órgão oficial de assistência técnica que atua na área do futuro projeto;
 
-III - não é financiável a formação de viveiros para fornecimento de manivas a terceiros, exceto para cooperativas e fornecedores previamente contratados, devidamente justificados à CENAL e por ela autorizados. 5 - Os financiamentos para fundação ou ampliação de lavouras de destilarias anexas e de seus fornecedores devem ser deferidos proporcionalmente ao volume de matéria- prima utilizada na produção de álcool direto, nas mesmas condições adotadas para as destilarias autônomas, desde que previamente apreciados pelo Instituto do Açúcar e do Álcool (IAA). (\*) 6 - Para os fins do item anterior, as propostas devem ser apresentadas pelos agentes financeiros, por intermédio das agências interessadas, via telex, ao Departamento de Modernização da Agroindústria Açucareira do Instituto do Açúcar e do Álcool, situado à Praça
+III - não é financiável a formação de viveiros para fornecimento de manivas a terceiros, exceto para cooperativas e fornecedores previamente contratados, devidamente justificados à CENAL e por ela autorizados. 5 - Os financiamentos para fundação ou ampliação de lavouras de destilarias anexas e de seus fornecedores devem ser deferidos proporcionalmente ao volume de matéria-prima utilizada na produção de álcool direto, nas mesmas condições adotadas para as destilarias autônomas, desde que previamente apreciados pelo Instituto do Açúcar e do Álcool (IAA). (\*) 6 - Para os fins do item anterior, as propostas devem ser apresentadas pelos agentes financeiros, por intermédio das agências interessadas, via telex, ao Departamento de Modernização da Agroindústria Açucareira do Instituto do Açúcar e do Álcool, situado à Praça
 
 SEÇÃO: Financiamentos – 3
 

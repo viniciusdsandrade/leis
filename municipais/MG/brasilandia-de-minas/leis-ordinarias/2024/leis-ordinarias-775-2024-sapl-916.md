@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/916"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/813/text"
 sha256_fonte: "bb6c750c909fe6fc55aee4da8557d40b2c5fb1c845df0126ea42a07b0cd50830"
-sha256_texto: "d97b46b6658f32acabae049aaf5aa9a1caa960d376572db9e8d91f0a509dd8b5"
+sha256_texto: "edc46de30d6aab3d2aace0337a3646a337a2ebcd8f77386d3a6d2737c14d47d1"
 capturado_em_fonte: "2026-10-27T19:37:20.717439-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -24,7 +24,7 @@ revogada: null
 Autoriza a transferência de recursos financeiros em favor de Mitra Diocesana de Paracatu MG e da outra providência.
 
 
-O PREFEITO DO MUNICÍPIO DE BRASILÂNDIA DE MINAS, Estado de Mi-nas Gerais, no uso da atribuição que lhe confere o artigo 86, inciso VII da Lei Orgânica, faz saber que a Câmara Municipal decreta e ele, em seu nome, sanciona e promulga a seguinte
+O PREFEITO DO MUNICÍPIO DE BRASILÂNDIA DE MINAS, Estado de Minas Gerais, no uso da atribuição que lhe confere o artigo 86, inciso VII da Lei Orgânica, faz saber que a Câmara Municipal decreta e ele, em seu nome, sanciona e promulga a seguinte
 
 
 Art. 1º.

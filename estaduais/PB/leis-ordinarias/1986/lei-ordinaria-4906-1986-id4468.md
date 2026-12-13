@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica revogado o § 29, acrescido pela Lei nº 4.877, de 28 de outubro de 1986, ao artigo 190, da Lei n° 3.654, de 10 de fevereiro de 1971.
 
-**Art. 2º** - O § 18, do artigo 193, da Lei n° 3.654, de 10 de fevereiro de 1971, com a redação dada pela Lei n° 4.877, de 28 de ou- tubro de 1986, passa a vigorar com a seguinte redação: "As inspeções serão realizadas, normalmente, por fun- cionários dos órgãos de auditoria financeira e orça - mentária do Tribunal de Contas".
+**Art. 2º** - O § 18, do artigo 193, da Lei n° 3.654, de 10 de fevereiro de 1971, com a redação dada pela Lei n° 4.877, de 28 de outubro de 1986, passa a vigorar com a seguinte redação: "As inspeções serão realizadas, normalmente, por funcionários dos órgãos de auditoria financeira e orça - mentária do Tribunal de Contas".
 
-**Art. 38** - Ficam revogados os §§ 3ª, 48, 59 e 69,acres- cidos pela Lei n° 4.878, de 28 de outubro de 1986, ao art. 23 da Lei 3.627, de 31 de agosto de 1970.
+**Art. 38** - Ficam revogados os §§ 3ª, 48, 59 e 69,acrescidos pela Lei n° 4.878, de 28 de outubro de 1986, ao art. 23 da Lei 3.627, de 31 de agosto de 1970.
 
 **Art. 49** - O art. 14, da Lei n° 3.627, de 31 de agosto de 1970, com a redação dada pela Lei n° 4.878, de 28 de outubro de 1986, pas sa a vigorar da seguinte maneira: " A Procuradoria, como órgão do Ministério Público junto ao Tribunal, cabe promover a defesa da Adminis - tração e da Fazenda Pública".
 

@@ -2511,7 +2511,7 @@ Gráfico 1: Distribuição da População Estudada por Segmento 3,00% 2,42%
 
 94,58% Ativos Aposentados Pensões
 
-Analisando a composição da população de militares do Estado de Roraima, verifica- se que o total de aposentados e pensionistas representa uma parcela de 5,42% do grupo. Esta distribuição aponta para uma proporção de 17,44 militares ativos para cada servidor aposentado ou dependente em gozo de benefício, conforme demonstrado no quadro a seguir.
+Analisando a composição da população de militares do Estado de Roraima, verifica-se que o total de aposentados e pensionistas representa uma parcela de 5,42% do grupo. Esta distribuição aponta para uma proporção de 17,44 militares ativos para cada servidor aposentado ou dependente em gozo de benefício, conforme demonstrado no quadro a seguir.
 
 Quadro 7. Proporção entre Militares Ativos / Aposentados e Pensionistas Aposentados e Proporção Ativos / Aposentados e Discriminação Ativos Pensionistas Pensionistas Quantitativo 94,58% 5,42% 17,44
 

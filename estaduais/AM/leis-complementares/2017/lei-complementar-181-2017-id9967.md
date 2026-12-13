@@ -249,7 +249,7 @@ IV - requerimento do Presidente da AMAZONPREV.
 
 I - ............................................................................................................................
 
-c) o balanço e as contas anuais da Instituição, e os demais aspectos econômico- financeiros, para encaminhamento e deliberação do Conselho de Administração;
+c) o balanço e as contas anuais da Instituição, e os demais aspectos econômico-financeiros, para encaminhamento e deliberação do Conselho de Administração;
 
 “Art. 80. A Taxa de Administração de que trata o artigo anterior será composta por importância, em dinheiro, vertida, pelos Poderes Executivo, Legislativo, Judiciário, Ministério Público, Defensoria Pública e Tribunal de Contas, à AMAZONPREV, especificamente para cobrir os gastos dessa natureza, no percentual de 0,5% (cinco décimos por cento), incidente sobre o montante total das remunerações, proventos e pensões, pagos aos segurados ativos, inativos e aos pensionistas vinculados aos Fundos de que trata esta Lei Complementar.
 
@@ -295,7 +295,7 @@ II - ...........................................................................
 
 c) o companheiro ou companheira que comprove a união estável como entidade familiar;
 
-d) cônjuge divorciado, separado judicialmente ou de fato, e o(a) ex- companheiro(a), desde que credores de alimentos estabelecidos judicialmente ou em acordo extrajudicial referendado pela Defensoria Pública ou pelo Ministério Público do Estado do Amazonas.
+d) cônjuge divorciado, separado judicialmente ou de fato, e o(a) ex-companheiro(a), desde que credores de alimentos estabelecidos judicialmente ou em acordo extrajudicial referendado pela Defensoria Pública ou pelo Ministério Público do Estado do Amazonas.
 
 **§4.º** A percepção do benefício pelos cônjuges, companheiros e credores de alimentos se submete aos prazos estabelecidos no artigo 32 desta Lei Complementar.
 

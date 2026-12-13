@@ -20,7 +20,7 @@ Assembleia Legislativa do Estado de Rondônia
 
 LEI N° 4.227, DE 18 DE DEZEMBRO DE 2017.
 
-Dispõe sobre a obrigatoriedade de apresen- tar a caderneta de vacinação no ato da ma- trícula nas escolas públicas e privadas do Estado de Rondônia aos alunos de 6 meses a 14 anos da creche ao ensino fundamental.
+Dispõe sobre a obrigatoriedade de apresentar a caderneta de vacinação no ato da matrícula nas escolas públicas e privadas do Estado de Rondônia aos alunos de 6 meses a 14 anos da creche ao ensino fundamental.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO,
 
@@ -28,11 +28,11 @@ Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, 
 
 **Art. 10.** Fica estabelecida a obrigatoriedade dos pais ou responsáveis, apresentarem no ato da matrícula escolar à Caderneta de Vacinação em dia.
 
-**Art. 2°.** O público-alvo atingido pelo disposto no art. 1° desta Lei, serão os estudan- tes da creche ao ensino fundamental, das escolas públicas e privadas do Estado de Ron- dônia com idade entre 6 meses há 14 anos.
+**Art. 2°.** O público-alvo atingido pelo disposto no art. 1° desta Lei, serão os estudantes da creche ao ensino fundamental, das escolas públicas e privadas do Estado de Rondônia com idade entre 6 meses há 14 anos.
 
-**Art. 3°.** Em caso de recusa, ou ausência da Caderneta de Vacinação, não será permi- tida à matrícula ou rematrícula do estudante em hipótese alguma.
+**Art. 3°.** Em caso de recusa, ou ausência da Caderneta de Vacinação, não será permitida à matrícula ou rematrícula do estudante em hipótese alguma.
 
-**Parágrafo único.** Fica o Poder Executivo autorizado a implantar campanha publici- tária e educativa, para conhecimento e conscientização de toda população do Estado de Rondônia, nos mais variados meios de comunicação, como: Rádio, TV, Sites e etc.
+**Parágrafo único.** Fica o Poder Executivo autorizado a implantar campanha publicitária e educativa, para conhecimento e conscientização de toda população do Estado de Rondônia, nos mais variados meios de comunicação, como: Rádio, TV, Sites e etc.
 
 **Art. 5°.** Esta Lei entra em vigor na data de sua publicação.
 

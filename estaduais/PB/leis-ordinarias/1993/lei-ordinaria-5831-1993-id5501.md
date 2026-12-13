@@ -17,7 +17,7 @@ lt GOVERNO DA PARAÍBA
 
 LEI N. 0 5.831 , de 20 de dezembro de 1993.
 
-Estabelece nova organização dos níveis dos cargos efetivos da Secretaria do Tribunal e das Serventias do Foro Ju- dicial deste Poder Judiciário.
+Estabelece nova organização dos níveis dos cargos efetivos da Secretaria do Tribunal e das Serventias do Foro Judicial deste Poder Judiciário.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -25,7 +25,7 @@ Art. lO - O inciso I, do art. 20 da Lei no 5.634, de 15 de agosto de 1992, passa
 
 **Art. 20** - . . . . . .. . . . . . . . . .. .. . . . . . . .. ... . . . . . . . . . . . I Cinco níveis verticais, de A a E, em ordem cre~ - cente, correspondendo, cada um, a um acréscimo de vinte e cinco por cento (25%) sobre o vencimento imediatamente anterior;
 
-**Art. 30** - O parágrafo ao, do art. 20, da Lei no 5.573, de 29 de abril de 1992, passa a vigorar com a seguinte re- dação:
+**Art. 30** - O parágrafo ao, do art. 20, da Lei no 5.573, de 29 de abril de 1992, passa a vigorar com a seguinte redação:
 
 **Art. 20** - Omissis Parágrafo 10 - Omissis Parágrafo 20 - Omissis Parágrafo 30 - Omissis Parágrafo 40 - Omissis
 
@@ -39,21 +39,21 @@ Parágrafo 80 - Cada cargo compreende cinco níveis verticais, de A a E, em orde
 
 I - Para o Nível A, aqueles que preencherem os requisitos para o provimento inicial;
 
-II - Para o Nível B, os que tenham 07 (sete) anos e um dia de serviço público, ou que contem com curso de a- perfeiçoamento, treinamento, curso específico em instituição oficial ou reconhecida, ministrada pelo Tribunal de Justiça ou à sua ordem;
+II - Para o Nível B, os que tenham 07 (sete) anos e um dia de serviço público, ou que contem com curso de aperfeiçoamento, treinamento, curso específico em instituição oficial ou reconhecida, ministrada pelo Tribunal de Justiça ou à sua ordem;
 
-III - Para o Nível C, os que tenham 14 (qua- torze) anos e um dia de serviço público, ou que tenham obtido no desenvolvimento de suas atribuições específicas, sendo a avalia- ção de desempenho, pontuação máxima, obedecidos os seguintes cri térios:
+III - Para o Nível C, os que tenham 14 (quatorze) anos e um dia de serviço público, ou que tenham obtido no desenvolvimento de suas atribuições específicas, sendo a avaliação de desempenho, pontuação máxima, obedecidos os seguintes cri térios:
 
 1 - produtividade, onde levar-se-á em conta o rendimento do servidor no desenvolvimento de sua atribuição e sua capacidade de elaborar, criar e realizar tarefas;
 
-2 - eficiência, onde se considera a qualida- de dos trabalhos executados;
+2 - eficiência, onde se considera a qualidade dos trabalhos executados;
 
-3 - assiduidade, onde se considera a respon- sabilidade do servidor no comparecimento diário ao trabalho;
+3 - assiduidade, onde se considera a responsabilidade do servidor no comparecimento diário ao trabalho;
 
 4 - pontualidade, onde verificar-se-á o fiel cumprimento do horário de trabalho.
 
 IV - Para o Nível D, os que tenham 21 (vinte e um) anos e um dia de serviço público, e que estejam cursando o nível superior;
 
-V - Para o Nível E, os que tenham 28 (vinte e oito) anos e um dia de serviço público, ou que possuam título de nível superior salvo Escrivão, que deverá possuir curso e a- perfeiçoamento relativo às atribuições do cargo.
+V - Para o Nível E, os que tenham 28 (vinte e oito) anos e um dia de serviço público, ou que possuam título de nível superior salvo Escrivão, que deverá possuir curso e aperfeiçoamento relativo às atribuições do cargo.
 
 -3-
 
@@ -61,9 +61,9 @@ V - Para o Nível E, os que tenham 28 (vinte e oito) anos e um dia de serviço p
 
 **Art. 50** - Esta Lei entra em vigor na data de sua publicaçã o, retroagind o seus efeitos a lo de novembro de 1993.
 
-**Art. 60** - Revogam-s e as disposiçõ es em con- trário.
+**Art. 60** - Revogam-s e as disposiçõ es em contrário.
 
-PALÃCIO DO PALÃCIO DO ESTADO DA PARA!BA, em João Pessoa, 20 de dezembro de 1993; 1050 da Proclamaç ão da Re- pública.
+PALÃCIO DO PALÃCIO DO ESTADO DA PARA!BA, em João Pessoa, 20 de dezembro de 1993; 1050 da Proclamaç ão da República.
 
 -4-
 

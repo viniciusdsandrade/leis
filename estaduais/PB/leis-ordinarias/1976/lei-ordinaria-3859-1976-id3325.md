@@ -17,19 +17,19 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA outubro de 1976 , de 15 de
 
-LEI N.° 3.859 Reajusta os valores de Vencimentos do Quadro de Pes- soal da Assembléia Legislativa e dá outras providências.
+LEI N.° 3.859 Reajusta os valores de Vencimentos do Quadro de Pessoal da Assembléia Legislativa e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Os valores de vencimentos correspondentes aos cargos integrantes do Grupo-Direção e Assessoramento Superiores, do Grupo-Atividades de Apoio Administrativo, e do Grupo-Serviços Au xiliares do Quadro de Pessoal da Secretaria da Assembléia Legislati va ficam reajustados, respectivamente, na conformidade do que dis- põem os Anexos I, II e III desta Lei.
+**Art. 19** - Os valores de vencimentos correspondentes aos cargos integrantes do Grupo-Direção e Assessoramento Superiores, do Grupo-Atividades de Apoio Administrativo, e do Grupo-Serviços Au xiliares do Quadro de Pessoal da Secretaria da Assembléia Legislati va ficam reajustados, respectivamente, na conformidade do que dispõem os Anexos I, II e III desta Lei.
 
 **Art. 29** - As Funções Gratificadas designadas pelos símbolos FG-1, FG-2 e FG-}, criadas na conformidade do que dispõem os Arts. 24, 27 e 28 da Lei n° 3.902, de 16 de setembro de 1975, ficam reajustados de acordo, com o disposto no Anexo IV desta Lei.
 
-**Art. 39** - O funcionário da Assembléia designado pa- ra exercer a Função Gratificada de Assessor de Gabinete, Símbolo FG-1, criada pelo Art. 27 da Lei n° 3.802, de 16 de setembro de 1975, perceberá, cumulativamente com o seu vencimento, o valor fi- nanceiro correspondente à gratificação dessa Função.
+**Art. 39** - O funcionário da Assembléia designado para exercer a Função Gratificada de Assessor de Gabinete, Símbolo FG-1, criada pelo Art. 27 da Lei n° 3.802, de 16 de setembro de 1975, perceberá, cumulativamente com o seu vencimento, o valor financeiro correspondente à gratificação dessa Função.
 
 **Art. 49** - Respeitado o disposto no Art. 21 da Lei no 3.902, de 16 de setembro de 1975, os funcionários inativos da As sembléia Legislativa ficam com seus vencimentos reajustados em 40% (quarenta por cento).
 
-**Art. 59** - O salário-Família dos servidores do Po- der Legislativo terá o seu valor reajustado para Cr$ 30,00 (trinta
+**Art. 59** - O salário-Família dos servidores do Poder Legislativo terá o seu valor reajustado para Cr$ 30,00 (trinta
 
 - 2 - cruzeiros), observada a legislação pertinente.
 
@@ -37,7 +37,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 79** - Ressalvado o disposto no Parágrafo Unico do Art. 12 da Lei n° 3.902, de 16 de setembro de 1975, os atuais ocupantes de cargos "extintos quando vagar", terão os valores dos seus vencimentos reajustados em 30% (trinta por cento).
 
-**Art. 89** - Para fazer face às despesas decorrentes desta Lei fica o Poder Executivo autorizado a abrir crédito adicio- nal no Orçamento da Assembléia Legislativa até o valor de Cr$ ..... 350.000,00 (trezentos e cinquenta mil cruzeiros).
+**Art. 89** - Para fazer face às despesas decorrentes desta Lei fica o Poder Executivo autorizado a abrir crédito adicional no Orçamento da Assembléia Legislativa até o valor de Cr$ ..... 350.000,00 (trezentos e cinquenta mil cruzeiros).
 
 **Art. 99** - Esta Lei entrará em vigor a partir de 19 de outubro do corrente ano, revogadas disposições em contrário. Palácio do Governo do Estado da Paraíba, em • João Pessoa, 15 de outubro de 1976; 889 da Proclamação da República. Sofole
 

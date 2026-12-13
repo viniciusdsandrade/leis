@@ -235,7 +235,7 @@ Praça do Centro Cívico s/n° • CEP: 69.301-380 • Boa Vista-RR - Brasil PAB
 
 •AMAZÔNIA: PATRIMÔNIO DOSBRASILEIROS"
 
-§ 3o As diárias de viagem a serviço sofrerão desconto correspondente ao auxílio- alimentação a que fizer jus o servidor, exceto aquelas eventualmente pagas em finais de semanas ou feriados, observada a proporcionalidade prevista no § Io.
+§ 3o As diárias de viagem a serviço sofrerão desconto correspondente ao auxílio-alimentação a que fizer jus o servidor, exceto aquelas eventualmente pagas em finais de semanas ou feriados, observada a proporcionalidade prevista no § Io.
 
 **Art. 28.** O auxílio-alimentação não será:
 

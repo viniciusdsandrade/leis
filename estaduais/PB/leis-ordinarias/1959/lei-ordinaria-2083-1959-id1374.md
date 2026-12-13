@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA de 1959
 
 LEI N. 2.083 de 5 de Maio Autoriza a concessão de ủe •
 
-O Governador do Estado da Paraíba: rego saber que o Foder Legislativo decreta e eu sanciono a seguinte Lei: Art. le - Fica o Toder Executivo nutorizado a conceder ao Colégio da Imaculada Conceição de Cumpina Grande um muxílio de qua- trocentos mil cruzeiros (R$ 400.000,00) destinodo ao prosseguimento da construção do suditório do mesmo Educandário.
+O Governador do Estado da Paraíba: rego saber que o Foder Legislativo decreta e eu sanciono a seguinte Lei: Art. le - Fica o Toder Executivo nutorizado a conceder ao Colégio da Imaculada Conceição de Cumpina Grande um muxílio de quatrocentos mil cruzeiros (R$ 400.000,00) destinodo ao prosseguimento da construção do suditório do mesmo Educandário.
 
 Art. 2e - O Foder Mccutivo abrirá o crédito especial e - quivalente ao auxílio concedido.
 

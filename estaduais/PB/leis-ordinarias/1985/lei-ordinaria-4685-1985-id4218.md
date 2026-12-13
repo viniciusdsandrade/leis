@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 • GOVÊRNO DA PARAIBA
 
-LEI N.° 4.685 , de 13 de de 19 85 fevereiro Dispõe sobre a criação de Varas, Ofí cios e Cargos nas comarcas de João Pes - soa, Campina Grande, Bayeux, Santa Rita, Cajazeiras e Guarabira, e dá outras pro- vidências.
+LEI N.° 4.685 , de 13 de de 19 85 fevereiro Dispõe sobre a criação de Varas, Ofí cios e Cargos nas comarcas de João Pes - soa, Campina Grande, Bayeux, Santa Rita, Cajazeiras e Guarabira, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,11 +25,11 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 I - NA COMARCA DA CAPITAL:
 
-a) dez (10) cargos de Juiz de Direito, de 39 en- trância, símbolo PJ-3;
+a) dez (10) cargos de Juiz de Direito, de 39 entrância, símbolo PJ-3;
 
 b) duas (2) Varas, denominadas 3ª e 4ª Varas de Família;
 
-c) três (3) Varas, denominadas 80, 99, e 10g Va- ras Cíveis;
+c) três (3) Varas, denominadas 80, 99, e 10g Varas Cíveis;
 
 d) duas (02) Varas, denominadas 20 e 3ª Varas da Fazenda Pública;
 
@@ -37,7 +37,7 @@ e) uma (1) Vara, denominada Vara dos Registros Públicos;
 
 f) dois (02) Cartórios para os 39 e 49 Ofícios de Família;
 
-g) três (03) Cartórios para os 89, 99 e 109 Ofí- cios Cíveis;
+g) três (03) Cartórios para os 89, 99 e 109 Ofícios Cíveis;
 
 h) dois (02) Cartórios para os 20 e 30 Ofícios da Fazenda Pública;
 
@@ -47,13 +47,13 @@ i) três (03) cargos de Escrivão do Cível, 3ª entrância;
 
 j) dois (02) cargos de Escrivão do Ofício de Família, de 3ª entrância; 1) dois (02) cargos de Escrivão dos Ofí - cios da Fazenda Pública, de 3ª entrãn- cia;
 
-m) dois (02) cargos de Escrivão Substitu- to do Ofício de Família, de 3ª entrân- cia;
+m) dois (02) cargos de Escrivão Substituto do Ofício de Família, de 3ª entrância;
 
-n) três (03) cargos de Escrivão Substitu- to do Cível, de 3ª entrância;
+n) três (03) cargos de Escrivão Substituto do Cível, de 3ª entrância;
 
-o) dois (02) cargos de Escrivão Substitu- to do Ofício da Fazenda Pública, de 3ª entrância;
+o) dois (02) cargos de Escrivão Substituto do Ofício da Fazenda Pública, de 3ª entrância;
 
-p) vinte (20) cargos de Oficial de Justi- ça de Comarca de 3ª entrância, código PCJ-616, do Grupo Polícia Civil e Jus- tiça, do Serviço Civil da Administra - ção Direta do Poder Executivo.
+p) vinte (20) cargos de Oficial de Justiça de Comarca de 3ª entrância, código PCJ-616, do Grupo Polícia Civil e Justiça, do Serviço Civil da Administra - ção Direta do Poder Executivo.
 
 II - NA COMARCA DE CAMPINA GRANDE:
 
@@ -87,9 +87,9 @@ p) um (01) cargo de Escrivão Substituto do 78 Ofício Cível, de 3ª entrância
 
 q) um (01) cargo de Escrivão Substituto do Ofí cio de Menores, de 3ª entrância;
 
-r) um (01) cargo de Escrivão Substituto da Fa- zenda Pública, de 3ª entrância;
+r) um (01) cargo de Escrivão Substituto da Fazenda Pública, de 3ª entrância;
 
-s) oito (08) cargos de Oficial de Justiça de Comarca de 3ª Intrância, Código PCJ-616, do Grupo Polícia Civil e Justiça, do Serviço Civil da Administração Direta do Poder Exe- cutivo.
+s) oito (08) cargos de Oficial de Justiça de Comarca de 3ª Intrância, Código PCJ-616, do Grupo Polícia Civil e Justiça, do Serviço Civil da Administração Direta do Poder Executivo.
 
 III - NA COMARCA DE BAYEUX:
 
@@ -103,11 +103,11 @@ d) dois (02) cargos de Escrivão do 29 e 39 Ofi cios;
 
 e) dois (02) cargos de Escrivão Substituto do 29 e 38 Ofícios;
 
-f) quatro (04) cargos de Oficial de Justiça de Comarca de 2ª entrância, Código PCJ-615, do Grupo Polícia Civil e Justiça, do Serviço Civil da Administração Direta do Poder Exe- cutivo.
+f) quatro (04) cargos de Oficial de Justiça de Comarca de 2ª entrância, Código PCJ-615, do Grupo Polícia Civil e Justiça, do Serviço Civil da Administração Direta do Poder Executivo.
 
 IV - NA COMARCA DE SANTA RITA:
 
-a) um (01) cargo de Juiz de Direito, de 2ª en- trância, símbolo PJ-2;
+a) um (01) cargo de Juiz de Direito, de 2ª entrância, símbolo PJ-2;
 
 b) uma (01) Vara, denominada 3ª Vara;
 
@@ -117,11 +117,11 @@ d) um (01) cargo de Escrivão do 38 Ofício, de 2ª entrancia;
 
 e) um (01) cargo de Escrivão Substituto do 39 Ofício, de 2ª entrância;
 
-f) dois (02) cargos de Oficial de Justiça de Comarca de 2ª entrância, código PCJ-615, do Grupo Policia Civil e Justiça, do Serviço Civil da Administração Direta do Poder Exe- cutivo.
+f) dois (02) cargos de Oficial de Justiça de Comarca de 2ª entrância, código PCJ-615, do Grupo Policia Civil e Justiça, do Serviço Civil da Administração Direta do Poder Executivo.
 
 V - NA COMARCA DE CAJAZEIRAS
 
-a) um (01) cargo de Juiz de Direito, de 2ª en- trância, símbolo PJ-2;
+a) um (01) cargo de Juiz de Direito, de 2ª entrância, símbolo PJ-2;
 
 b) uma (01) Vara, denominada 3ª Vara,
 
@@ -131,7 +131,7 @@ d) um (01) cargo de Escrivão do 38 Ofício, de 2ª entrância;
 
 e) um (ol) cargo de Escrivão Substituto do 39 Ofício, de 2ª entrância;
 
-f) dois (02) cargos de Oficial de Justiça de Comarca de 2ª entrância, Código PCJ- 615, do Grupo Polícia Civil e Justiça, do Serviço Civil da Administração Dire- ta do Poder Executivo.
+f) dois (02) cargos de Oficial de Justiça de Comarca de 2ª entrância, Código PCJ- 615, do Grupo Polícia Civil e Justiça, do Serviço Civil da Administração Direta do Poder Executivo.
 
 VI - NA COMARCA DE GUARABIRA:
 
@@ -167,15 +167,15 @@ IV - Juri e Execuções Criminais.
 
 **§ 29** - Entre as Varas Distritais confinantes a competência será firmada por prevenção.
 
-**Art. 59** - Compete, ainda, aos Juízes de Direi- to das Varas Distritais:
+**Art. 59** - Compete, ainda, aos Juízes de Direito das Varas Distritais:
 
 I - Como Juiz de Família, exercer as atribui - ções do artigo 68, do Código de Organização Judiciária;
 
 II - Como Juiz de Casamento, exercer as atribui ções do artigo 70, inciso III, do Código de Organização Judiciária.
 
-**Art. 69** - Nos processos de competência do Tri- bunal do Júri, os Juízes das Varas Distritais procederão à instrução processual, e, após a pronúncia, com trânsito em julgado, remeterão os autos do Tribunal do Júri, para os devidos fins.
+**Art. 69** - Nos processos de competência do Tribunal do Júri, os Juízes das Varas Distritais procederão à instrução processual, e, após a pronúncia, com trânsito em julgado, remeterão os autos do Tribunal do Júri, para os devidos fins.
 
-**Art. 78** - Compete, também, aos Juízes de Direi- to das Varas Distritais, processar e julgar HABEAS CORPUS dentro sua área de jurisdição, salvo se o paciente for indiciado em inqueri- to distribuido a outra Vara, competindo ao respectivo Juiz de Direito processar e julgar o pedido.
+**Art. 78** - Compete, também, aos Juízes de Direito das Varas Distritais, processar e julgar HABEAS CORPUS dentro sua área de jurisdição, salvo se o paciente for indiciado em inquerito distribuido a outra Vara, competindo ao respectivo Juiz de Direito processar e julgar o pedido.
 
 **Art. 89** - Ficam criados dois (02) Cartórios do Cível e do Crime, no Conjunto Habitacional Ernesto Geisel e Conjunto Habitacional Mangabeira, nesta Capital, com as atribuições de Tabelio nato, e dois (02) de Casamento, Nascimento e Óbito, nos mesmos Conjun tos Habitacionais.
 
@@ -193,7 +193,7 @@ II - oito (08) cargos de Escrivão do Registro Civil, de 3ª entrância;
 
 III - dois (02) cargos de Escrivão Substituto dos 18 e 28 Ofícios Distritais, de 39 entrância;
 
-IV - oito (08) cargos de Escrivão Substituto do Registro Civil, de 3ª entrância. Art. ll - Ficam deferidas atribuições de Tabe- lionato ao Cartório da 7ª Vara Cível, da Comarca de Campina Grande (artigo 19, inciso II, alínea "c").
+IV - oito (08) cargos de Escrivão Substituto do Registro Civil, de 3ª entrância. Art. ll - Ficam deferidas atribuições de Tabelionato ao Cartório da 7ª Vara Cível, da Comarca de Campina Grande (artigo 19, inciso II, alínea "c").
 
 **Art. 12** - Ficam criados na Comarca de Campina Grande, três (03) Cartórios de Registro Civil, localizados nos Con - juntos Severino Cabral, Álvaro Gaudêncio e Bodocongó II, na cidade de Campina Grande, com atribuições de nascimento e óbito.
 
@@ -201,7 +201,7 @@ IV - oito (08) cargos de Escrivão Substituto do Registro Civil, de 3ª entrânc
 
 **Art. 14** - Fica criado, na Comarca de Bayeux, um (01) Cartório do Registro Civil, localizado no Conjunto Cidade Mã rio Andreazza-Mutirão, com atribuições de nascimento e óbito.
 
-Parágrafo Único - A circunscrição do Cartório de que trata este artigo, compreende toda a área situada à margem es querda da BR-101-230, com inicio na interseção do Rio Marés com BR-101-230 (limite João Pessoa-Bayeux), até alcançar os limites des- se município.
+Parágrafo Único - A circunscrição do Cartório de que trata este artigo, compreende toda a área situada à margem es querda da BR-101-230, com inicio na interseção do Rio Marés com BR-101-230 (limite João Pessoa-Bayeux), até alcançar os limites desse município.
 
 **Art. 15** - Ficam criados:
 
@@ -213,7 +213,7 @@ b) um (01) cargo de Escrivão do Registro Civil;
 
 c) um (01) cargo de Escrivão Substituto do Cartório do Registro Civil.
 
-Parágrafo Único - Ficam deferidas atribuições de Tabelionato aos Cartórios do 39 Ofício, respectivamente, das Co- marcas de Santa Rita, Cajazeiras e Guarabira.
+Parágrafo Único - Ficam deferidas atribuições de Tabelionato aos Cartórios do 39 Ofício, respectivamente, das Comarcas de Santa Rita, Cajazeiras e Guarabira.
 
 **Art. 16** - A Comarca que por dois (02) anos con secutivos não oferecer condições de preenchimento, será declarada ex tinta pelo Tribunal de Justiça.
 
@@ -221,15 +221,15 @@ Parágrafo Único - Ficam deferidas atribuições de Tabelionato aos Cartórios 
 
 **Art. 18** - Os artigos 62 e 124, letra "i",do Có digo de Organização Judiciária, passam a vigorar com a seguinte reda çãO: "Artigo 62 - Haverá em cada comarca de 1ª, 2ª e 30 entrâncias, um (01) Juiz de paz, com dois (2) Suplentes, denominados 18 e 29, nomeados pelo Governador do Estado, pelo prazo de 4 anos, na forma prevista pelo artigo 112, da Lei Orgânica da Magistratura Nacional".
 
-Parágrafo Único - Competirá ao Presidente do Tri bunal de Justiça determinar a lotação do Juiz de Paz de 3ª entrância. "Art. 124 - ... "i" - ter prática forense adquirida no exer cício da advocacia ou do Ministério Público, ou como serventuário da Jus- tiça, durante prazo superior a dois (02) anos, salvo se aprovado em curso da Escola Superior da Magistratura".
+Parágrafo Único - Competirá ao Presidente do Tri bunal de Justiça determinar a lotação do Juiz de Paz de 3ª entrância. "Art. 124 - ... "i" - ter prática forense adquirida no exer cício da advocacia ou do Ministério Público, ou como serventuário da Justiça, durante prazo superior a dois (02) anos, salvo se aprovado em curso da Escola Superior da Magistratura".
 
-**Art. 19** - O artigo 30 do Código de Organização Judiciária do Estado passa a vigorar com a redação seguinte: "Art. 30 - A Corregedoria Geral da Justiça, ór- gão de fiscalização, disciplina e orientação ad
+**Art. 19** - O artigo 30 do Código de Organização Judiciária do Estado passa a vigorar com a redação seguinte: "Art. 30 - A Corregedoria Geral da Justiça, órgão de fiscalização, disciplina e orientação ad
 
-ministrativa, com jurisdição em todo o Estado e sede na Capital, será exercida por um desem bargador, com o título de Corregedor Geral, au xiliado por dois (02) juizes de 20 ou 30 en- trâncias e por uma assessoria jurídicaiỊ
+ministrativa, com jurisdição em todo o Estado e sede na Capital, será exercida por um desem bargador, com o título de Corregedor Geral, au xiliado por dois (02) juizes de 20 ou 30 entrâncias e por uma assessoria jurídicaiỊ
 
 **Art. 20** - A instalação das Varas de Família, da Fazenda Pública e das Distritais da Capital, bem como as Varas de Familia e da Fazenda Pública de Campina Grande, far-se-á a par - 1986, tir da vigência desta lei; as demais, a partir de janeiro de em qualquer caso, se atendidas as exigências do artigo 22.
 
-**Art. 21** - Enquanto não forem instaladas as Va ras criadas por esta lei, os Juízes continuarão com a competência e atribuições estabelecidas no vigente Código de Organização Judiciá- ria.
+**Art. 21** - Enquanto não forem instaladas as Va ras criadas por esta lei, os Juízes continuarão com a competência e atribuições estabelecidas no vigente Código de Organização Judiciária.
 
 **Art. 22** - O Chefe do Poder Executivo adotará as providências necessárias à aquisição de prédios e instalação con digna das Varas e Ofícios criados por esta lei.
 

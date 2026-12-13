@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA outubro , de 15 de de 1970
 
-LEI N.° 3.860 Dispõe sobre o Quadro de Pes- soal da Secretaria do Tribunal Justiça e da outras providencias.
+LEI N.° 3.860 Dispõe sobre o Quadro de Pessoal da Secretaria do Tribunal Justiça e da outras providencias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - O Quadro de Pessoal da Secretaria do Tri- bunal de Justiça, tera sua estrutura estabelecida de acordo com es ta lei.
+**Art. 1º** - O Quadro de Pessoal da Secretaria do Tribunal de Justiça, tera sua estrutura estabelecida de acordo com es ta lei.
 
 **Art. 2º** - Os cargos ora criados serão classificados como de provimento efetivo e de provimento em comissão, enquadran- do-se basicamente aos seguintes grupos: DE PROVIMENTO EM COMISSÃO
 
@@ -45,29 +45,29 @@ IV - Outras Atividades de Nível Superior, designado pelo código TJ-ANS-400, co
 
 V - Outras Atividades de Nível Médio, designado pe lo código IJ-ANM-500, compreenderá os cargos para os quais seja e xigido diploma ou certificado de conclusão de curso de grau médio funcionais ou habilitação equivalente, integrado das categorias constantes do Anexo V. serviço,
 
-**Art. 4º** - Observadas as necessidades de outros grupos, com características próprias, diferentes dos cons- tantes desta Lei, poderão ser criados por Decreto do Poder Execu- tivo.
+**Art. 4º** - Observadas as necessidades de outros grupos, com características próprias, diferentes dos constantes desta Lei, poderão ser criados por Decreto do Poder Executivo.
 
 **Art. 5°** - A forma de ingresso no Quadro de Pessoal ora criado sera estabelecida por Decreto do Poder Executivo, que
 
 - 3 - discinlinara:
 
-a) as condições para enquadramento dos atuais ser- vidores da Secretaria do Tribunal de Justiça em cada uma das categorias funcionais;
+a) as condições para enquadramento dos atuais servidores da Secretaria do Tribunal de Justiça em cada uma das categorias funcionais;
 
-b) o nível de escolaridade exigido para cada cate- goria funcional;
+b) o nível de escolaridade exigido para cada categoria funcional;
 
 c) o tempo de serviço necessário para o enquadra - nento nas diversas classes de cada categoria funcional; e
 
 d) as atribuições de cada uma das categorias.
 
-**Art. 6°** - Excetuam-se do disposto no artigo ante- rior os cargos de provimento em comissão, que serão providos me- diante ato do Presidente do Tribunal de Justiça, a quem compete a escolha.
+**Art. 6°** - Excetuam-se do disposto no artigo anterior os cargos de provimento em comissão, que serão providos mediante ato do Presidente do Tribunal de Justiça, a quem compete a escolha.
 
 **Art. 7°** - Concluída a implantação do Quadro de Pes soal, os atuais servidores da Secretaria do Tribunal de Justiça que não lograram enquadramento constituirão Quadro Suplementar, o qual sera extinto à medida que forem vagando os cargos.
 
-**Art. 8º** - O ingresso no Quadro de Pessoal é esten- dido a todos os servidores que prestam serviço na Secretaria do Tribunal de Justiça, ou que tenham sido colocados à sua disposi- ção até a data da vigência desta Lei.
+**Art. 8º** - O ingresso no Quadro de Pessoal é estendido a todos os servidores que prestam serviço na Secretaria do Tribunal de Justiça, ou que tenham sido colocados à sua disposição até a data da vigência desta Lei.
 
-**Art. 9º** - Os cargos de Secretário e Subsecretário do Tribunal de Justiça, Assessor de Câmara, Tesoureiro e Diretor da Secretaria da Ordem dos Advogados, constantes do Anexo I, so- mente serão providos em comissão, quando vierem a vagar ou nos a- fastamentos legais dos atuais titulares efetivos, aos quais ficam assegurados todos os direitos e vantagens decorrentes desta Lei.
+**Art. 9º** - Os cargos de Secretário e Subsecretário do Tribunal de Justiça, Assessor de Câmara, Tesoureiro e Diretor da Secretaria da Ordem dos Advogados, constantes do Anexo I, somente serão providos em comissão, quando vierem a vagar ou nos afastamentos legais dos atuais titulares efetivos, aos quais ficam assegurados todos os direitos e vantagens decorrentes desta Lei.
 
-**Art. 10** - Sao considerados extintos todos os car- gos em comissão criados pela Lei n° 3.645, de 08 de fevereiro de 1971, quando providos os criados na forma deste diploma legal.
+**Art. 10** - Sao considerados extintos todos os cargos em comissão criados pela Lei n° 3.645, de 08 de fevereiro de 1971, quando providos os criados na forma deste diploma legal.
 
 Art. 1F Para atender aos encargos de chefia de
 
@@ -75,11 +75,11 @@ Seção e Serviço ficam criadas as funções gratificadas constantes do Anexo V
 
 -4-
 
-**Art. 12** - As funções gratificadas a que se refere o artigo anterior são privativas de servidores da Secretaria do Tribunal de Justiça ou de quem a ela estiver prestando serviço. Parágrafo unico - São declaradas extintas as fun- ções gratificadas previstas no Anexo III, da Lei n° 3.645/71.
+**Art. 12** - As funções gratificadas a que se refere o artigo anterior são privativas de servidores da Secretaria do Tribunal de Justiça ou de quem a ela estiver prestando serviço. Parágrafo unico - São declaradas extintas as funções gratificadas previstas no Anexo III, da Lei n° 3.645/71.
 
 **Art. 13** - A atual gratificação adicional por tempo de serviço concedida aos servidores da Secretaria do Tribunal de Justiça, passará a ser paga, a partir da vigência desta lei, na forma disciplinada pela Lei n° 3.625, de 31 de agosto de 1970, pa ra os servidores civis da Administração Direta do Poder Executi - Vo .
 
-**Art. 14** - Para o atendimento das despesas com a a- plicação desta Lei, fica o Poder Executivo autorizado a abrir, no corrente exercício financeiro, crédito suplementar de até Cr$ ... 700.000,00 (setecentos mil cruzeiros).
+**Art. 14** - Para o atendimento das despesas com a aplicação desta Lei, fica o Poder Executivo autorizado a abrir, no corrente exercício financeiro, crédito suplementar de até Cr$ ... 700.000,00 (setecentos mil cruzeiros).
 
 **Art. 15** - Revogadas as disposições em contrário, es ta lei entra em vigor na data de sua publicação. Palácio do Governo do Estado da Paraíba, em João Pessoa, 15 de outubro de 1976; 88° da Proclamação da República. ilo
 
@@ -91,7 +91,7 @@ ANEXO I A QUE SE REFERE O ARTIGO 3° DA LEI N° 3.860 DE 15 DE OUTUBRO DE 1976 D
 
 N°
 
-1.506,00 1.506,00 1.506,00 1.506,00 1.506,00 1.506,00 2.408,00 2.408,00 1.506,00 2.408,00 1.506,00 REPRESEN- TAÇÃO
+1.506,00 1.506,00 1.506,00 1.506,00 1.506,00 1.506,00 2.408,00 2.408,00 1.506,00 2.408,00 1.506,00 REPRESENTAÇÃO
 
 VENCIMENTO: 1.506,00 2.408,00 1.506,00 1.506,00 1.506,00 1.506,00 1.506,00 1.506,00 1.506,00 2.408,00 2.408,00
 
@@ -119,7 +119,7 @@ xiliar ........ 1.092,00 GSA-302.6
 
 GSA-303.6
 
-) Agente Administrativo Au- xiliar ......... GSA-303.5 980,0ą 910,0ąź
+) Agente Administrativo Auxiliar ......... GSA-303.5 980,0ą 910,0ąź
 
 ( GSA-303.4
 

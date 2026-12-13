@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 1.368 de 30 de Setembro de 19 58 Autoriza o Governo do Estado, a assumir a ręsponsabilidade solida- ria de emprestimo.
+LEI N. 1.368 de 30 de Setembro de 19 58 Autoriza o Governo do Estado, a assumir a ręsponsabilidade solidaria de emprestimo.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Governo do Estado com a necessaria au- torização para assumir a responsabilidade solidaria do empréstimo a ser contraído pela Prefeitura Municipal de Taperoá com o Banco do Nor deste do Brasil S.A., ou em qualquer outro estabelecimento de credito do país até a importância de um milhão de cruzeiros (0 1.000.000,00), destinado à ampliação dos serviços da iluminação pública, na séde do referido município de Taperoá e a instalação de uma pequena usina des tinada aos serviços da iluminação publica, no povoado de Assunção, ou seja Istaca-Zero.
+**Art. 1º** - Fica o Governo do Estado com a necessaria autorização para assumir a responsabilidade solidaria do empréstimo a ser contraído pela Prefeitura Municipal de Taperoá com o Banco do Nor deste do Brasil S.A., ou em qualquer outro estabelecimento de credito do país até a importância de um milhão de cruzeiros (0 1.000.000,00), destinado à ampliação dos serviços da iluminação pública, na séde do referido município de Taperoá e a instalação de uma pequena usina des tinada aos serviços da iluminação publica, no povoado de Assunção, ou seja Istaca-Zero.
 
-**Art. 2º** - O emprestimo a que se refere o artigo anteri- or, será amortizado segundo as cláusulas que forem estabelecidas no competente instrumento do contrato, devendo a municipalidade oferecer garantia, conforme autorização constante da Lei Municipal nº 17, de 29 de dezembro de 1957, até cinquenta por cento (50%), por conta da quota federal do imposto de renda, bem como de outros impostos cobra- dos pela Prefeitura, se necessário, até completo ressarcimento do ca- pital e juros respectivos.
+**Art. 2º** - O emprestimo a que se refere o artigo anterior, será amortizado segundo as cláusulas que forem estabelecidas no competente instrumento do contrato, devendo a municipalidade oferecer garantia, conforme autorização constante da Lei Municipal nº 17, de 29 de dezembro de 1957, até cinquenta por cento (50%), por conta da quota federal do imposto de renda, bem como de outros impostos cobrados pela Prefeitura, se necessário, até completo ressarcimento do capital e juros respectivos.
 
 **Art. 3º** - Esta Lei entrara em vigor na data de sua pu - blicação, revogadas as disposições em contrário.
 

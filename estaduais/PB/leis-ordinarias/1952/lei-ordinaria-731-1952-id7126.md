@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 - 31 - O GOVERFADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu ganciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autoriza- do a construir pelo D.V.O.P. (Departamento de Viação e Obras Públi - cas), da Secretaria da Agricultura, Visção e Obras Públicon, edifí - cios destinados a hoteis ras cidades de Patos, Areia, Sapé, Bananei- ras, Sta. Luzia, Souza, Pombal, e Catolé do Roche, com as respecti - vas instalações e em terrenos a serem doados pelas Prefeituras daque les Nunicípios.
+**Art. 1º** - Fica o Poder Executivo autorizado a construir pelo D.V.O.P. (Departamento de Viação e Obras Públi - cas), da Secretaria da Agricultura, Visção e Obras Públicon, edifí - cios destinados a hoteis ras cidades de Patos, Areia, Sapé, Bananeiras, Sta. Luzia, Souza, Pombal, e Catolé do Roche, com as respecti - vas instalações e em terrenos a serem doados pelas Prefeituras daque les Nunicípios.
 
-**Parágrafo único** - Ao D.V.O.P. (Departamen- to de Viação e Obras Públicas) cumprirá proceder o levantamento das olantas dos edifícios em apreço, e, ben assin, a elaborar os seus or gamentos.
+**Parágrafo único** - Ao D.V.O.P. (Departamento de Viação e Obras Públicas) cumprirá proceder o levantamento das olantas dos edifícios em apreço, e, ben assin, a elaborar os seus or gamentos.
 
 **Art. 2º** - O crédito necessário às citadas construções deverá correr por conta da Lei nº 524, de 8 de Fevereiro de 1951, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de janeiro de 1952; 648 de Proclamação de República.
 
@@ -31,7 +31,7 @@ LEI Nº 731, de 4 de javeiro de 1952. Autoriza a construção de açudes
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sarciono a seguinte lei:
 
-**Art. 1º** - Fica o Govêrro do Estado autoriza- do a construir açudes nos lugares "Riacho de Cachoeirinha" e "Salgado", nos distritos de Boa Vista e Caturité, reapectivamente, dos municípios de Campina Grande e Cabaceiras e, bem assim, a aumentar a capacidade - dos açudes "Brejo dos Santos" e "Serritha", de Catolé do Rocha.
+**Art. 1º** - Fica o Govêrro do Estado autorizado a construir açudes nos lugares "Riacho de Cachoeirinha" e "Salgado", nos distritos de Boa Vista e Caturité, reapectivamente, dos municípios de Campina Grande e Cabaceiras e, bem assim, a aumentar a capacidade - dos açudes "Brejo dos Santos" e "Serritha", de Catolé do Rocha.
 
 Art. 2ª - O Poder Executivo poderá abrir credito necessário para ocorrer às despesas criadas pela presente Lei.
 
@@ -39,4 +39,4 @@ Art. 2ª - O Poder Executivo poderá abrir credito necessário para ocorrer às 
 
 José Ferrardes de Lima (Publicado no "Diário Oficial" de 12.1.52).
 
-LEI Nº 732, de 4 de janeiro de 1052. Autoriza e abertura de crédito es- pecial de Cê 1.000.000,00, para fins que especifica
+LEI Nº 732, de 4 de janeiro de 1052. Autoriza e abertura de crédito especial de Cê 1.000.000,00, para fins que especifica

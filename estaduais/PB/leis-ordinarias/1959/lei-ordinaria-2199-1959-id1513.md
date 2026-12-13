@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Governo do Estado autorizado a abrir pela Secretaria de Saúde e Assistência Social, o crédito especial de 0$ ....... 300.000,00 (trezentos mil cruzeiros) para construção de um prédio para o Posto de Saúde, no município de Água Branca.
 
-**Art. 2º** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessos, 11 de Novembro de 19591 71º da Proclamação da Républica,
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessos, 11 de Novembro de 19591 71º da Proclamação da Républica,
 
 PUBLICADO NO D.O. DESTA PATA Em. \_ / 19.

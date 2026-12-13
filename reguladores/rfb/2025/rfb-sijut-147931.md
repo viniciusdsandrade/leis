@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147931
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147931/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147931"
-sha256_texto: "2680f5d503ed1b4dd416a6b526d5f6c0ef393d2a81a90d4f7218eaead5960bf7"
+sha256_texto: "0e2b9498399e341bd8a81bf216c2c85086ecb5cab9ca6244047a08f01f651857"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98379, de 14 de novembro de 2025
@@ -62,7 +62,7 @@ Classificação da mercadoria: 7. A classificação fiscal de mercadorias fundam
 
 b) Os produtos misturados, as obras compostas de matérias diferentes ou constituídas pela reunião de artigos diferentes e as mercadorias
 
-apresentadas em sortidos acondicionados para venda a retalho, cuja classificação não se possa efetuar pela aplicação da Regra 3 a), classificam- se pela matéria ou artigo que lhes confira a característica essencial, quando for possível realizar esta determinação.
+apresentadas em sortidos acondicionados para venda a retalho, cuja classificação não se possa efetuar pela aplicação da Regra 3 a), classificam-se pela matéria ou artigo que lhes confira a característica essencial, quando for possível realizar esta determinação.
 
 10. A primeira questão a ser respondida é se o conjunto apresentado se enquadra como um sortido acondicionado para venda a retalho. A este respeito, as Notas Explicativas da RGI 3 b) explicam o seguinte:
 

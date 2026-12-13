@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/21657"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/21657/21657_texto_integral.pdf"
 sha256_fonte: "6054d45b47f26e1a84a619c774702b3e5da23be95e95503549bf34c05b65c11a"
-sha256_texto: "377f42d2227baec4d570c5bbd9b803ebf4b80281b84e5874ab85b14c7cdb16e1"
+sha256_texto: "e693f27d1edf6ac587890ed9af3d6b1decc53fc3b9519719b932385da00b013b"
 baixado_em: "2026-10-22"
 ---
 
@@ -135,7 +135,7 @@ VII – áreas de estacionamentos cobertos.
 
 **§ 6º.** - Para os casos previstos no § 4º deste artigo, apurando-se área construída comum coberta que exceda a área construída comum coberta das unidades concluídas, esta área será lançada na área remanescente do imóvel.
 
-**§ 7º.** - Na inexistência das matrículas individuais ou do registro público da convenção, incorporação ou especificação de condomínio e verificado que, de fato, o imóvel já se encontra desmembrado em unidades autônomas, o lançamento do IPTU poderá ser desmembrado em unidades autônomas por meio de especificação de condomínio homologada pela Administração Pública Municipal, acompanhada do respectivo quadro de áreas, de acordo com as exigências definidas em normas regulamentadoras, observando- se as disposições dos artigos 5º, 6º e 6ºA e inciso II do art. 22 desta Lei.
+**§ 7º.** - Na inexistência das matrículas individuais ou do registro público da convenção, incorporação ou especificação de condomínio e verificado que, de fato, o imóvel já se encontra desmembrado em unidades autônomas, o lançamento do IPTU poderá ser desmembrado em unidades autônomas por meio de especificação de condomínio homologada pela Administração Pública Municipal, acompanhada do respectivo quadro de áreas, de acordo com as exigências definidas em normas regulamentadoras, observando-se as disposições dos artigos 5º, 6º e 6ºA e inciso II do art. 22 desta Lei.
 
 § 8º.- Verificando-se divergência entre a área total construída existente no condomínio e a somatória das áreas privativas e comuns constantes das unidades autônomas, a administração tributária poderá efetuar a devida correção mediante apresentação de quadro de áreas atualizado.
 

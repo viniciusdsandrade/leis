@@ -13,7 +13,7 @@ versao_texto: "texto integral HTML da base de legislação da Câmara Municipal 
 fonte: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E03C57B021C86DB1032576AC0072E7C5?OpenDocument"
 fonte_texto: "https://aplicnt.camara.rj.gov.br/APL/Legislativos/contlei.nsf/0/E03C57B021C86DB1032576AC0072E7C5?OpenDocument"
 sha256_fonte: "66834298f4e379ee0b694dad72ada4093a2cca89c70bdd19fddee583943fbede"
-sha256_texto: "8ac951e12b14c0e48a2c058dcaad82d1aefff15b5193f9851e007aca9a845956"
+sha256_texto: "fdbca3dd81a4b74c2d66c8cc11dab25d46ed5336224ce3a3c1b3884bc26bcd62"
 baixado_em: "2026-10-29"
 revogada: null
 ---
@@ -184,7 +184,7 @@ Projetar melhor aproveitamento dos próprios municipais de acordo com as caracte
 **METAS**  
 · Construir novas sedes de unidades administrativas, racionalizando espaços.  
 · Dar prosseguimento às reformas e ampliações nas escolas da rede municipal.  
-· Ampliar para 900 o número de creches e unidades de atendimento pré- escolar.  
+· Ampliar para 900 o número de creches e unidades de atendimento pré-escolar.  
 · Recuperar e melhorar a qualidade das instalações da rede de bibliotecas, centros culturais e demais unidades culturais.  
 · Ampliar a rede de bibliotecas, centros culturais e demais unidades culturais.  
 · Recuperar e melhorar a qualidade das instalações das unidades de saúde.  

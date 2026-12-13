@@ -34,7 +34,7 @@ d) 63205 Aplicacoes em Renda Fixa - MERCOSUL;
 
 II - CAPITAIS ESTRANGEIROS A LONGO PRAZO:
 
-a) 70009 Emprestimos a Residentes no Brasil - Resolu- cao 63;
+a) 70009 Emprestimos a Residentes no Brasil - Resolucao 63;
 
 b) 70016 Emprestimos a Residentes no Brasil - Outros;
 
@@ -48,10 +48,10 @@ f) 70449 Titulos Mobiliarios Brasileiros - Titulos da Divida Externa Brasileira;
 
 g) 70432 Titulos Mobiliarios Brasileiros - Outros;
 
-2. Tendo em vista o disposto na Resolucao n. 2.028, de 25.11.93, fica criado e incluido nesta Carta-Circular, para os efei- tos do Decreto n. 995, de 25.11.93, o codigo "70384 - CAPITAIS ES- TRANGEIROS A LONGO PRAZO - Investimentos Diretos no Brasil - Renda Fixa - Resolucao n. 2.028".
+2. Tendo em vista o disposto na Resolucao n. 2.028, de 25.11.93, fica criado e incluido nesta Carta-Circular, para os efeitos do Decreto n. 995, de 25.11.93, o codigo "70384 - CAPITAIS ESTRANGEIROS A LONGO PRAZO - Investimentos Diretos no Brasil - Renda Fixa - Resolucao n. 2.028".
 
 3. Para os fins do disposto no paragrafo unico do artigo 1. do Decreto n. 995, de 25.11.93, os organismos internacionais, agencias governamentais e entidades internacionais sao os pagadores no exterior classificaveis sob os codigos previstos na Consolidacao das Normas Cambiais - CNC, Capitulo 1, Titulo 14, Secao IV, item 1.
 
-4. Esta Carta-Circular entra em vigor na data de sua pu- blicacao. Brasilia (DF), 26 de novembro de 1993.
+4. Esta Carta-Circular entra em vigor na data de sua publicacao. Brasilia (DF), 26 de novembro de 1993.
 
 DEPARTAMENTO DE CAMBIO Alcindo Ferreira CHEFE

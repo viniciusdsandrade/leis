@@ -16,7 +16,7 @@ baixado_em: 2026-11-21
 ---
 # Carta Circular nº 512, de 13 de novembro de 1980
 
-CARTA-CIRCULAR N° 512 Às Instituições Financeiras do Sistema Nacional de Crédito Rural COLHEITADEIRAS AUTOMOTRIZES — Para fins do que dispõe o MCR 10- 1-8, comunicamos que foi apresentado a este Banco Central o “Certificado de Registro de Fabri- cação”, com validade até 31.12.80, das colheitadeiras:
+CARTA-CIRCULAR N° 512 Às Instituições Financeiras do Sistema Nacional de Crédito Rural COLHEITADEIRAS AUTOMOTRIZES — Para fins do que dispõe o MCR 10- 1-8, comunicamos que foi apresentado a este Banco Central o “Certificado de Registro de Fabricação”, com validade até 31.12.80, das colheitadeiras:
 
 a) modelos SANTAL 115 e SANTAL ROTOR, produzidas pela SANTAL EQUIPAMENTOS S.A.;
 
@@ -26,6 +26,6 @@ c) modelo SLC 2.200, produzida pela SLC S.A. INDÚSTRIA E COMÉRCIO. 2. Em conse
 
 Este texto não substitui o publicado no DOU e no Sisbacen. ATUALIZAÇÃO MCR N° 039 CRÉDITO RURAL Créditos de Investimento — 10 Documento alterado Documento n° 1 1 — COLHEITADEIRAS AUTOMOTRIZES ...........................................................................................................................................................
 
-b) indústrias que têm projetos aprovados pelo Conselho de Desenvolvimento In- dustrial (CDI), conforme Certificado Aditivo ou Certificado de Registro de Fabricação apresen- tado ao Banco Central, com prazo de validade até 31.12.80: INDUSTRIA MODELO Inclusão - NORA S.A. IMPLEMENTOS AGRÍCOLAS NORA 300 DS-180
+b) indústrias que têm projetos aprovados pelo Conselho de Desenvolvimento Industrial (CDI), conforme Certificado Aditivo ou Certificado de Registro de Fabricação apresentado ao Banco Central, com prazo de validade até 31.12.80: INDUSTRIA MODELO Inclusão - NORA S.A. IMPLEMENTOS AGRÍCOLAS NORA 300 DS-180
 
 — SANTAL EQUIPAMENTOS S.A. SANTAL 115 SANTAL ROTOR — SLC S.A. INDÚSTRIA E COMÉRCIO (ex-SCHNEIDER, LOGEMAN & COMPANHIA LIMITADA) SLC 2200

@@ -155,7 +155,7 @@ Capítulo será concedido e pago pelo regime previdenciário responsável pela c
 
 **Art. 19.** Na hipótese de acúmulo constitucional de cargos, o tempo de contribuição referente a cada cargo será computado isoladamente, não sendo permitida a contagem do tempo anterior a que se refere o art. 17 para concessão de mais de um benefício.
 
-**Art. 20.** Compete ao IPERON a emissão de certidão de tempo de contribuição para ex- servidor público filiado ao RPPS de Rondônia e a averbação de tempo de contribuição proveniente de outros regimes, para o servidor ativo.
+**Art. 20.** Compete ao IPERON a emissão de certidão de tempo de contribuição para ex-servidor público filiado ao RPPS de Rondônia e a averbação de tempo de contribuição proveniente de outros regimes, para o servidor ativo.
 
 **Parágrafo único.** É vedada a desaverbação de tempo prestado a outro regime quando o tempo averbado tiver gerado a concessão de vantagens remuneratórias ao servidor público em atividade.
 
@@ -673,7 +673,7 @@ IV - para filho ou pessoa a ele equiparada ou para o irmão inválido, de ambos 
 
 V - com a anulação do casamento, mediante sentença transitada em julgado;
 
-VI - para o separado e o divorciado, judicialmente ou extrajudicialmente, ou para o ex- companheiro, que perceba alimentos para si, caso decisão judicial ou acordo extrajudicial tenha estabelecido um período determinado ou caso venha requerer outro benefício de pensão, decorrente de outro casamento ou de nova união estável;
+VI - para o separado e o divorciado, judicialmente ou extrajudicialmente, ou para o ex-companheiro, que perceba alimentos para si, caso decisão judicial ou acordo extrajudicial tenha estabelecido um período determinado ou caso venha requerer outro benefício de pensão, decorrente de outro casamento ou de nova união estável;
 
 VII - pela superveniência de condições econômicas que garantam o próprio sustento, quando forem requisito para a concessão do benefício;
 

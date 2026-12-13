@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 Lei correrá por conta das dotações próprias do orçamento do Estado.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua pu- blicação, retroagindo os seus benefícios a partir de 19 de setembro de 1984.
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, retroagindo os seus benefícios a partir de 19 de setembro de 1984.
 
 **Art. 4º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes - soa, 15 de outubro de 1984; 969 da Proclamação da República. Pedro Adelson Guedes dos Santos Secretario das Finanças
 

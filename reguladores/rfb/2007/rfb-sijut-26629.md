@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/26629/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/26629/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "26629"
-sha256_texto: "5dd6d2f6cdae6735f7f6c7f3941e18fc2dd94da24cbf094b62f59375a755ed19"
+sha256_texto: "46219be9c343ad42a5f65d405b15f9349a7c790c71d75a7dfaea5fcdb5385717"
 baixado_em: "2026-10-21"
 ---
 # Portaria MF nº 323, de 19 de dezembro de 2007
@@ -29,7 +29,7 @@ I - UNIDADES CENTRAIS 2 - Atividades Específicas:2.7 COORDENAÇÃO-GERAL DE FIS
 
 "Art. 5º As DRF, classificadas e localizadas conforme os Anexo I, são subordinadas ao Superintendente da Receita Federal do Brasil da respectiva região fiscal."
 
-"Art. 98-A. À Divisão de Escrituração Digital - Didig compete gerenciar a implementação da escrituração digital, em coor-denação com as administrações tributárias estaduais e municipais e com outros órgãos com competências análogas, e dos instrumentos de suporte à auditoria digital."
+"Art. 98-A. À Divisão de Escrituração Digital - Didig compete gerenciar a implementação da escrituração digital, em coordenação com as administrações tributárias estaduais e municipais e com outros órgãos com competências análogas, e dos instrumentos de suporte à auditoria digital."
 
 "Art. 104. À Divisão de Setores de Risco - Diris compete gerenciar os instrumentos de controles fiscais especiais e os procedimentos fiscais em setores econômicos de risco elevado de evasão fiscal, aspectos de segurança do controle fiscal em processos relativos a regimes especiais de escrituração, de marcação e rotulagem de produtos e a selos de controle de produtos nacionais e importados."
 

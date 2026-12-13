@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/55842"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/55842/lei_no_16.675-2024.pdf"
 sha256_fonte: "0d006618985821b6222c01c57ee7216e9c650e04efd40ecdbf819b87d1638b97"
-sha256_texto: "dfdb82aa858cfccf395abfa6dbff9e773f647e1494424407c730f22f3cbcbbf6"
+sha256_texto: "125f5128a8449c8f499789e0211decc0d72e8ffcc9146750a8c80cf0bfc3a575"
 baixado_em: "2026-10-21"
 ---
 
@@ -155,9 +155,9 @@ IV - 1 (um) representante do mestre de cerimônia - MC do movimento cultural hip
 
 V - 1 (um) representante da Secretaria Municipal de Cultura e Turismo.
 
-**§ 8º** Os 4 (quatro) secretários executivos que representam os elementos do movimento cultural hip- hop serão eleitos por votação aberta e maioria simples apenas entre seus pares titulares e suplentes do movimento cultural hip-hop.
+**§ 8º** Os 4 (quatro) secretários executivos que representam os elementos do movimento cultural hip-hop serão eleitos por votação aberta e maioria simples apenas entre seus pares titulares e suplentes do movimento cultural hip-hop.
 
-**§ 9º** A Comissão Executiva será composta, em sua totalidade, de 6 (seis) integrantes, considerando- se o secretário municipal de Cultura e Turismo membro permanente, na forma do disposto no § 4º deste artigo.
+**§ 9º** A Comissão Executiva será composta, em sua totalidade, de 6 (seis) integrantes, considerando-se o secretário municipal de Cultura e Turismo membro permanente, na forma do disposto no § 4º deste artigo.
 
 #### CAPÍTULO VI DAS ELEIÇÕES, DA COMISSÃO ELEITORAL E DA COMISSÃO ORGANIZADORA
 
@@ -181,7 +181,7 @@ II - 2 (dois) representantes do movimento cultural hip-hop.
 
 I - residir no município de Campinas, no mínimo, há dois anos da data da inscrição do processo eleitoral;
 
-II - comprovar, na forma prevista no Regimento Interno, ser praticante do movimento cultural hip- hop em um dos seus 4 (quatro) elementos, sendo eles:
+II - comprovar, na forma prevista no Regimento Interno, ser praticante do movimento cultural hip-hop em um dos seus 4 (quatro) elementos, sendo eles:
 
 a) breaking;
 

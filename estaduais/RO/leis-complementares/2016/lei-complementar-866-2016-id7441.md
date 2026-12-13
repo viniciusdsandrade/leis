@@ -35,7 +35,7 @@ b) encontrar-se em efetivo exercício;
 
 c) possuir formação acadêmica mínima em licenciatura plena e/ou luto sensu;
 
-d) possuir experiência mínima de 3 (três) anos nas áreas de administração pública e gestão educacional, comprovada por meio do curriculum lattes, e apresentar conhecimentos técnico- administrativo e pedagógico;
+d) possuir experiência mínima de 3 (três) anos nas áreas de administração pública e gestão educacional, comprovada por meio do curriculum lattes, e apresentar conhecimentos técnico-administrativo e pedagógico;
 
 e) não estar inadimplente com a prestação de contas de recursos financeiros recebidos pela Secretaria de Estado da Educação; e
 

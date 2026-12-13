@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/16685"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1992/16685/16685_texto_integral.pdf"
 sha256_fonte: "80ec80d94f8807c1a8256dda160e03bb894205a68c25c1bfe6c26d941d2206e3"
-sha256_texto: "31f8b2efce3ca72a17d5568adcf7d18e593fe13f34587594fefb5a3043044314"
+sha256_texto: "bc7437e795a3b178358b1a2b73674d02fd93aafd0ba7e7e105478348d5c1c50c"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Artigo 2º** - A Prefeitura Municipal de Campinas promoverá a reforma e a adaptação do imóvel, bem com a instalação de equipamentos e destinação de recursos humanos ao efetivo funcionamento do serviço público.
 
-**Artigo 3º** - O pronto-Socorro Médico funcionará com atendimento médico- ambulatorial permanente e exercerá a função de assistência social, encaminhando os casos hospitalares .
+**Artigo 3º** - O pronto-Socorro Médico funcionará com atendimento médico-ambulatorial permanente e exercerá a função de assistência social, encaminhando os casos hospitalares .
 
 **Artigo 4º** - As despesas decorrentes com a execução desta lei correrão por conta de dotação próprio consignada no orçamento, suplementada se necessário.
 

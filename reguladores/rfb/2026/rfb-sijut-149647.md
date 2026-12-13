@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/149647
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/149647/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "149647"
-sha256_texto: "d269f5f7140708a68f98cff807f044bafdd16006c65382bd811e461207e97def"
+sha256_texto: "9fe5b44e3b95a57b5e1245b42c08718ac26262c2841ea5ef59036d324a93babb"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98048, de 23 de fevereiro de 2026
@@ -64,7 +64,7 @@ de 11 de outubro de 1988, e promulgado pelo Decreto nº 97.409, de 23 de dezembr
 
 8. A RGI/SH nº 1 dispõe que os títulos das Seções, Capítulos e Subcapítulos têm apenas valor indicativo, para os efeitos legais, a classificação é determinada pelos textos das posições e das Notas de Seção e de Capítulo e, desde que não sejam contrárias aos textos das
 
-referidas posições e Notas, pelas Regras seguintes (RGI/SH 2 a 5). A RGI/SH nº 6, por sua vez, dispõe que a classificação de mercadorias nas subposições de uma mesma posição é determinada, para os efeitos legais, pelos textos dessas subposições e das Notas de subposição respectivas, entendendo- se que apenas são comparáveis subposições do mesmo nível.
+referidas posições e Notas, pelas Regras seguintes (RGI/SH 2 a 5). A RGI/SH nº 6, por sua vez, dispõe que a classificação de mercadorias nas subposições de uma mesma posição é determinada, para os efeitos legais, pelos textos dessas subposições e das Notas de subposição respectivas, entendendo-se que apenas são comparáveis subposições do mesmo nível.
 
 9. Além disso, no que se refere aos desdobramentos regionais, temos por fundamento a Regra Geral Complementar do Mercosul nº 1 – RGC/NCM 1 – que dispõe que as Regras Gerais para interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
@@ -90,7 +90,7 @@ Tipi nº 1 – RGC/Tipi 1 – que dispõe que as Regras Gerais para interpretaç
 
 REGRA 3
 
-Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar- se da forma seguinte:
+Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar-se da forma seguinte:
 
 a) A posição mais específica prevalece sobre as mais genéricas. Todavia, quando duas ou mais posições se refiram, cada uma delas, a apenas uma parte das matérias constitutivas de um produto misturado ou de um artigo composto, ou a apenas um dos componentes de sortidos acondicionados para venda a retalho, tais posições devem considerar-se, em relação a esses produtos ou artigos, como igualmente específicas, ainda que uma delas apresente uma descrição mais precisa ou completa da mercadoria.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/19307"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1975/19307/19307_texto_integral.pdf"
 sha256_fonte: "11a671fe8826cc0df48e6db7b40d2ae022401efdf088d86de303ef4ad6e69b2a"
-sha256_texto: "604200d9b8814e84ab78aad0c9804decabc84af9fbfef3e32edf15515c8695a7"
+sha256_texto: "133e8461fe19d810bf6ac31c2995e9152685f3cd5b827b08dd826b376054860c"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ Eu, Prefeito do Município de Campinas, sanciono e promulgo a lei que segue, con
 
 I — Gleba n.o 2, destacada da Fazenda Santa Genebra, medindo: 163,50m, mais 3,00m, mais 25,00m em linha quebrada, de frente pelo alinhamento da rua 1; 138,60m nos fundos, onde confronta cota terras da Fazenda Santa Genebra; 127,00m em linha sinuosa, lateralmente a esquerda, margeando o córrego que faz divisa com terras da Fazenda Santa Eliza e 119,00m lateralmente à direita, onde confronta com a Gleba n.o 1, com 18.904,00m2, avaliada em cento e oitenta e nave mil e quarenta cruzeiros (Cr$ 189.040,00).
 
-II — Gleba n.o 3, destacada da Fazenda Santa Genebra, medindo: 354,00m de frente, pelo alinhamento da rua 1; 510,00m nos fundos, onde confronta com terras da Fazenda Santa Genebra; 141,00m lateral-mente a direita, onde confronta com a Gleba n.o 4; 23,00m, mais 5).50m em linha quebrada, lateralmente à esquerda, onde confronta com faixa; destinada ao Departamento de Estradas de Rodagem
+II — Gleba n.o 3, destacada da Fazenda Santa Genebra, medindo: 354,00m de frente, pelo alinhamento da rua 1; 510,00m nos fundos, onde confronta com terras da Fazenda Santa Genebra; 141,00m lateralmente a direita, onde confronta com a Gleba n.o 4; 23,00m, mais 5).50m em linha quebrada, lateralmente à esquerda, onde confronta com faixa; destinada ao Departamento de Estradas de Rodagem
 
 do Estado São Paulo e 51,39m em curva de concordância da rua 1 com a faixa destinada ao Departamento citado, com 55.590,00m2 de arca, avaliada em quinhentos e cinqüenta e cinco mil e novecentos cruzeiros (Cr$ 555.900,00).
 

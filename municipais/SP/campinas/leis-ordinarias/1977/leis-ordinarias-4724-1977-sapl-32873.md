@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/32873"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1977/32873/32873_texto_integral.pdf"
 sha256_fonte: "e5afb73d1f9b18b995aad4a0b2311fb1869126431048fb305a9cfa16e5d9ae5a"
-sha256_texto: "6a5a41aee04efb28eb86a644ee41921651734f6c133a6dbc1ed71a64ba657511"
+sha256_texto: "3abb77859849995e65fb1ed3a510232a3e8a158bfb5ba3e21e9568e968e44e84"
 baixado_em: "2026-10-30"
 ---
 
@@ -37,7 +37,7 @@ A Câmara Municipal de Campinas aprovou e eu, Prefeito do Município de Campinas
 
 **Artigo 4º** – A escritura será lavrada no prazo de 60 (sessenta) dias, contados da data da publicação desta lei.
 
-**Artigo 5º** - As despesas decorrentes da permuta autorizada por esta lei, serão divididas proporcionalmente entre os permutantes, sendo que o imposto de transmissão “inter- vivos” ficará a cargo dos Srs. Antônio Carlos Viotti e Emigdio Aldo Tosi.
+**Artigo 5º** - As despesas decorrentes da permuta autorizada por esta lei, serão divididas proporcionalmente entre os permutantes, sendo que o imposto de transmissão “inter-vivos” ficará a cargo dos Srs. Antônio Carlos Viotti e Emigdio Aldo Tosi.
 
 Parágrafo Único – As despesas de responsabilidade da Prefeitura Municipal correrão por conta de dotação própria do orçamento vigente, codificada sob nº 3.1.0/03.07.0212.63/3.1.4.0, suplementada se necessário.
 

@@ -63,7 +63,7 @@ CONSIDERANDO que o veto parcial aposto à Lei n. 1.998, de I' de jul.ho de 2024,
 
 LEI N. 1.998,DE I' DE JULHO DE 2024
 
-Partes vetadas da Lei n. 1998, de I' de julho de 2024, que dispõe sobre diretrizes para a impl-ementação de bibliotecas comunitárias no âmbito do estado de Roraima.
+Partes vetadas da Lei n. 1998, de I' de julho de 2024, que dispõe sobre diretrizes para a implementação de bibliotecas comunitárias no âmbito do estado de Roraima.
 
 O PRESIDENTEDA ASSEMBLEIALEGISLATIVA DO ESTADO]DEROjtAIMA, nos termos do $ 8' do art. 43 da Constituição Estadual, promulga:
 

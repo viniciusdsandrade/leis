@@ -21,9 +21,9 @@ Autoriza a doação de um terreno do domi nio do Estado ao Município de Bayeux,
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder L e g is 1ativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Fica o Poder Executivo autorizado a doar ao Município de Bayeux um terreno com 15 (quinze) ha, localizado no Alto da Boa Vista, naquele Município, destacado de uma área maior pertencente ao patrimônio estadual, limitando-se, ao norte, com terras do domínio do Estado, numa extensão de 591 1 50mi ao sul, com o gasoduto da Petrobrás, numa extensão de 600,90mi ao leste e oes- te, também com terras do Estado, com a extensão, respectivamente, de 242,50m e 271,50m.
+Art. lQ - Fica o Poder Executivo autorizado a doar ao Município de Bayeux um terreno com 15 (quinze) ha, localizado no Alto da Boa Vista, naquele Município, destacado de uma área maior pertencente ao patrimônio estadual, limitando-se, ao norte, com terras do domínio do Estado, numa extensão de 591 1 50mi ao sul, com o gasoduto da Petrobrás, numa extensão de 600,90mi ao leste e oeste, também com terras do Estado, com a extensão, respectivamente, de 242,50m e 271,50m.
 
-Art. 2Q - O terreno descrito no artigo anterior des- tina-se à construção, pela donatária de casas populares para a po- pulação carente do Município.
+Art. 2Q - O terreno descrito no artigo anterior destina-se à construção, pela donatária de casas populares para a população carente do Município.
 
 Art. 3Q - Caso a Prefeitura Municipal de Bayeux não dê. ao terreno a destinação prevista nesta Lei no prazo de 02 (dois) anos, contado da data de assinatura da escritura e doação, o mesmo reverterá ao patrimônio estadual.
 

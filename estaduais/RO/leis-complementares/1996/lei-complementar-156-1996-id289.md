@@ -21,7 +21,7 @@ Fixa valores à verba de representação a que se refere a Lei Complementar n° 
 
 %^J O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-Art. Io - Ficam fixados, nos termos da Lei Complementar n° 133, de 22 de junho de 1995, os valores da remuneração dos cargos símbolo (CCS), da Administração Direta do Poder Executivo, compondo- se de rubrica única denominada de "Representação", na forma e valores constantes no quadro abaixo:
+Art. Io - Ficam fixados, nos termos da Lei Complementar n° 133, de 22 de junho de 1995, os valores da remuneração dos cargos símbolo (CCS), da Administração Direta do Poder Executivo, compondo-se de rubrica única denominada de "Representação", na forma e valores constantes no quadro abaixo:
 
 SÍMBOLO GRATIFICAÇÃO DE REPRESENTAÇÃO CCS-1 228,06 > \* CCS-2 310,62 CCS-3 350,18
 

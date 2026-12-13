@@ -57,7 +57,7 @@ III - indicação dos afastamentos previstos na Lei Complementar n. 39, de 29 de
 
 **§ 5°** A Gratificação de Sexta-Parte será calculada nos termos do § 4° do art. 36 da Constituição Estadual.
 
-**§ 6°** O Adicional de Titulação, incidente sobre o vencimento básico do servidor, será concedido aos detentores de títulos escolares, universitários e de especialização, expedidos por instituições reconhecidas pelo Ministério da Educação e Cultura - MEC ou pela Secretaria de Estado de Educação - SEE, quando couber, nos percentuais definidos nos Anexos II, III, IV e V desta lei, observando-se os seguintes aspectos: 1 - não serão considerados os títulos quando exigidos como pré- requisito para o exercício do cargo;
+**§ 6°** O Adicional de Titulação, incidente sobre o vencimento básico do servidor, será concedido aos detentores de títulos escolares, universitários e de especialização, expedidos por instituições reconhecidas pelo Ministério da Educação e Cultura - MEC ou pela Secretaria de Estado de Educação - SEE, quando couber, nos percentuais definidos nos Anexos II, III, IV e V desta lei, observando-se os seguintes aspectos: 1 - não serão considerados os títulos quando exigidos como pré-requisito para o exercício do cargo;
 
 II - o adicional incorporar-se-á à remuneração do servidor que tenha, no mínimo, dez anos de efetivo exercício no cargo e que a esteja percebendo por três anos consecutivos no ato da aposentadoria.
 

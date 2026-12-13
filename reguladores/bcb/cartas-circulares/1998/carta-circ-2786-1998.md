@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002786
 
 Altera o prazo fixado para registro no sistema RECOR de operacoes de credito rotativo, de que trata a Resolucao n. 2.410, de 31.07.97.
 
-Fica alterado, de 30.01.98 para 16.02.98, o prazo es- tabelecido no paragrafo 4. da Carta-Circular n. 2.779, de 26.12.97, para registro, no Sistema Comum de Operacoes Rurais (RECOR), das ope- racoes de credito rotativo formalizadas ate 30.12.97.
+Fica alterado, de 30.01.98 para 16.02.98, o prazo estabelecido no paragrafo 4. da Carta-Circular n. 2.779, de 26.12.97, para registro, no Sistema Comum de Operacoes Rurais (RECOR), das operacoes de credito rotativo formalizadas ate 30.12.97.
 
 Brasilia, 05 de fevereiro de 1998.
 

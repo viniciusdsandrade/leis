@@ -29,7 +29,7 @@ DECRETO LEGISLATIVO
 
 LANEA, neste Estado, nos termos do Decreto N2 18.366, de rilho de 1996, do Governador do Estado.
 
-**Art. 22** Este Decreto Legislativo entra em vigor na data de sua pu- blicaçao. is \* A
+**Art. 22** Este Decreto Legislativo entra em vigor na data de sua publicaçao. is \* A
 
 **Art. 32** Revogam-se as disposições em contrario.
 

@@ -71,13 +71,13 @@ Fone/Fax: (95) 21217930 / 21217932
 
 **§1°** para os servidores de nível médio e médio técnico, serão observados os seguintes percentuais e limites: - 10% (dez por cento) ao servidor que concluir curso de graduação, na modalidade tecnólogo superior ou curso de graduação, na modalidade bacharelado/licenciatura, para os cargos de nível médio e médio técnico portadores de certificado de Graduação, nas áreas de Direito, Administração, Economia, Contabilidade, Tecnologia da Informação, Serviço Social, Ciências Atuariais e Jorna ismo, comprovado por meio de diploma devidamente reconhecido por órgão competent ;
 
-II - 15% (quinze por cento) ao servidor que ncluir, com aproveitamento, curso de pós- graduação, com carga horária mínima d 360 (trezentos e sessenta) horas-aula, comprovado por meio de certificado devidame te reconhecido por órgão competente;
+II - 15% (quinze por cento) ao servidor que ncluir, com aproveitamento, curso de pós-graduação, com carga horária mínima d 360 (trezentos e sessenta) horas-aula, comprovado por meio de certificado devidame te reconhecido por órgão competente;
 
-III - 20% (vinte por cento) ao servidor que c ncluir, com aproveitamento, curso de pós- graduação em nível de mestrado, comprovado por meio de certificado devidamente reconhecido por órgão competente;
+III - 20% (vinte por cento) ao servidor que c ncluir, com aproveitamento, curso de pós-graduação em nível de mestrado, comprovado por meio de certificado devidamente reconhecido por órgão competente;
 
 IV - 25% (vinte e cinco por cento) ao servidor que concluir, com aproveitamento, curso de pós-graduação em nível de doutorado, comprbvado por meio de certificado devidamente reconhecido por órgão competente;
 
-**§2°** Para os servidores de nível superior, serão observados os seguintes percentuais e limites: 1 - 10% (dez por cento) ao servidor que concluir, com aproveitamento, curso de pós- graduação, com carga horária mínima de 360 (trezentos e sessenta) horas-aula, comprovado por meio de certificado devidamente reconhecido por órgão competente; 11 — 15% (quinze por cento) com aproveitam nto, pós-graduação em nível de mestrado, comprovado por meio de título ou certifi ado devidamente reconhecido por órgão competente; — 20% (vinte por cento) ao servidor que c ncluir, com aproveitamento, pós-graduação em nível de doutorado, comprovado por meio de título ou certificado devidamente reconhecido por órgão competente.
+**§2°** Para os servidores de nível superior, serão observados os seguintes percentuais e limites: 1 - 10% (dez por cento) ao servidor que concluir, com aproveitamento, curso de pós-graduação, com carga horária mínima de 360 (trezentos e sessenta) horas-aula, comprovado por meio de certificado devidamente reconhecido por órgão competente; 11 — 15% (quinze por cento) com aproveitam nto, pós-graduação em nível de mestrado, comprovado por meio de título ou certifi ado devidamente reconhecido por órgão competente; — 20% (vinte por cento) ao servidor que c ncluir, com aproveitamento, pós-graduação em nível de doutorado, comprovado por meio de título ou certificado devidamente reconhecido por órgão competente.
 
 **§3°** Em relação às hipóteses dos parágra s §1° e §2° deste artigo, somente serão admitidos títulos nas áreas de conhecimento i elacionadas direta e imediatamente com as atividades administrativas meio e Jim do Instituto de Previdência do Estado de Roraima.
 
@@ -197,7 +197,7 @@ Fone/Fax: (95) 21217930 / 21217932 5
 
 **Art. 22.** VETADO.
 
-**Art. 23.** Altera-se a nomenclatura do Cargo Efetivo de "Analista Técnico Jurídico", constante do Anexo I, Tabela III, da Lei n° 832 de 26 de dezembro de 2011, que passa a denominar- se "Analista Jurídico-Advogado", permanecendo as atribuições do cargo constante do Anexo III, Tabela IV da Lei n°. 832 de 26 de dezembro de 2011.
+**Art. 23.** Altera-se a nomenclatura do Cargo Efetivo de "Analista Técnico Jurídico", constante do Anexo I, Tabela III, da Lei n° 832 de 26 de dezembro de 2011, que passa a denominar-se "Analista Jurídico-Advogado", permanecendo as atribuições do cargo constante do Anexo III, Tabela IV da Lei n°. 832 de 26 de dezembro de 2011.
 
 **Art. 24.** Altera-se a nomenclatura da "Diretoria de Finanças" para "Diretoria de Investimento e Arrecadação".
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/1602"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2001/1602/1602_texto_integral.pdf"
 sha256_fonte: "0111e0f62bfb4bf6fb65c714ab861a63c2cad38849641d153dc4c9386e496f9d"
-sha256_texto: "81d0a48f0e0f445485ae68c29e341e1d2460665cbe01f7d977033fa31f1b5242"
+sha256_texto: "ab6d1b51496b331959672dec1193929a72a7cca6cbc2e23250e4f6d6ca18f27c"
 baixado_em: "2026-10-22"
 ---
 
@@ -179,7 +179,7 @@ III - três dias após a publicação, quando por meio de edital, publicado no D
 
 IV - no dia seguinte ao envio da notificação, nos demais casos.
 
-**Art. 24** - Os prazos serão contínuos, excluindo-se na sua contagem o dia do início e incluindo- se o do vencimento.
+**Art. 24** - Os prazos serão contínuos, excluindo-se na sua contagem o dia do início e incluindo-se o do vencimento.
 
 **Parágrafo único** - Os prazos só se iniciam ou vencem no dia de expediente normal no órgão em que corra o processo ou deva ser praticado o ato.
 

@@ -23,13 +23,13 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DO AMAZONAS, na forma do qu
 
 LEI PROMULGADA
 
-**Art. 1º** - Ao funcionário público estadual que, após cumprir 02 (dois) anos ininterruptos de licença médica concedidos pela Junta Médica Oficial do Estado do Amazonas ou por Junta que for conside-rada como habilitada para tal função, haja sido ou venha a ser aposentado por invalidez, além dos pro-ventos e vantagens a que tiver direito, será conce-dido o valor de 01 (hum) piso salarial do Estado por qüinqüênio e/ou fração de qüinqüênio de serviço prestado.
+**Art. 1º** - Ao funcionário público estadual que, após cumprir 02 (dois) anos ininterruptos de licença médica concedidos pela Junta Médica Oficial do Estado do Amazonas ou por Junta que for considerada como habilitada para tal função, haja sido ou venha a ser aposentado por invalidez, além dos pro-ventos e vantagens a que tiver direito, será concedido o valor de 01 (hum) piso salarial do Estado por qüinqüênio e/ou fração de qüinqüênio de serviço prestado.
 
-**§ 1º** - A concessão de que trata o "caput" deste artigo será automática, independendo de requeri-mento do funcionário inválido ou de seu procurador, devendo ser efetuado sem impedimento ou burocracia, desde que conste no processo, para os já aposentados por invalidez, parecer médico que comprove de-pendência de medicamento, dificuldade de locomoção ou deficiência física permanente.
+**§ 1º** - A concessão de que trata o "caput" deste artigo será automática, independendo de requerimento do funcionário inválido ou de seu procurador, devendo ser efetuado sem impedimento ou burocracia, desde que conste no processo, para os já aposentados por invalidez, parecer médico que comprove dependência de medicamento, dificuldade de locomoção ou deficiência física permanente.
 
-**§ 2º** - A Secretaria de Administração procede-rá imediata verificação para concessão do benefício aos funcionários aposentados por invalidez, tendo o prazo não prorrogável de 30 (trinta) dias, a contar da publicação desta Lei.
+**§ 2º** - A Secretaria de Administração procederá imediata verificação para concessão do benefício aos funcionários aposentados por invalidez, tendo o prazo não prorrogável de 30 (trinta) dias, a contar da publicação desta Lei.
 
-**Art. 2º** - Estão revogadas todas as disposi-ções em contrário.
+**Art. 2º** - Estão revogadas todas as disposições em contrário.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua publicação.
 

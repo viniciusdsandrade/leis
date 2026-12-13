@@ -17,7 +17,7 @@ GOVERNO DA PARA1BA
 
 LEI N.o 5.914 ,de 29 de abril de 1994
 
-CRIA o MUNICtPIO DE POCO DE JOS~ DE MOURA E DETERMINA OU- TRAS PROVIDtNCIAS.
+CRIA o MUNICtPIO DE POCO DE JOS~ DE MOURA E DETERMINA OUTRAS PROVIDtNCIAS.
 
 O GOVERNADOR DO ESTADO DA PARAtBA: Faço saber que o P oder Legislativo decreta c eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAtBA: Faço saber que o P oder Legislativo decreta 
 
 **Parágrafo único** - O Município de Poço de José de Moura tem os seguintes limites:
 
-I - Ao Sul, com o Município de são José do Rio do Peixe, servindo de limite a estrada carroçáve1 que segue o Ho- tel Brejo das Freiras ao Sítio Cabaças;
+I - Ao Sul, com o Município de são José do Rio do Peixe, servindo de limite a estrada carroçáve1 que segue o Hotel Brejo das Freiras ao Sítio Cabaças;
 
 II - A Leste, partindo do Sítio Cabaças até o sí tio Fazenda Nova, respeitando-se a confrotação do Município de . - U~rauna;
 
@@ -43,7 +43,7 @@ r" . . ' n. o (\T;TCIAl o ' o, , I'
 
 ca integrado à Comarca de são João do Rio do Peixe.
 
-**Art. 30** - A instalação do Município dar- se-á em 10 de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municípios do País.
+**Art. 30** - A instalação do Município dar-se-á em 10 de janeiro, com a posse do Prefeito, Vice-Prefeito e Vereadores, eleitos em pleito direto e simultâneo com os demais municípios do País.
 
 **Art. 40** - Esta Lei entra em vigor na data de sua publicação.
 

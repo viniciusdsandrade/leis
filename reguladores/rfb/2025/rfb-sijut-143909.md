@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143909
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143909/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143909"
-sha256_texto: "8ad8fb25f5e5c420ff0e47001867fd1e97152f191a2d28a80cfbb736f89b68d4"
+sha256_texto: "b2f57fd5a65ad59b9d0154a561baf94c4f71a83e96556a77a69bb2e21a12409c"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Disit/SRRF06 nº 6008, de 16 de abril de 2025
@@ -146,7 +146,7 @@ ADEMAR DE CASTRO NETO Auditor-Fiscal da Receita Federal do Brasil
 
 ORDEM DE INTIMAÇÃO
 
-Aprovo a Solução de Consulta, vinculando-a à Solução de Consulta Cosit nº 131, de 16 de maio de 2024, nos termos do art. 34 da Instrução Normativa RFB nº 2.058, de 2021. Publique- se na forma do art. 43 da referida Instrução Normativa. Dê-se ciência à consulente.
+Aprovo a Solução de Consulta, vinculando-a à Solução de Consulta Cosit nº 131, de 16 de maio de 2024, nos termos do art. 34 da Instrução Normativa RFB nº 2.058, de 2021. Publique-se na forma do art. 43 da referida Instrução Normativa. Dê-se ciência à consulente.
 
 Assinatura Digital HELDER GERALDO MIRANDA DE OLIVEIRA Auditor-Fiscal da Receita Federal do Brasil Chefe da Divisão de Tributação da SRRF06
 

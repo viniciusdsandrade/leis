@@ -21,8 +21,8 @@ LEI N.° 2.719 , de 2 de de 19 62 Janeiro Autoriza o Govêrno do Estado a conced
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Esfado autorizado a conceder uma pensao de G$4.000,00(quatro mil cruzeiros) mensais a D. Izabel de Araújo Carvalho, viúva do ex-Agente Pisoal, Eu- rico de Souza Carvalho.
+**Art. 18** - Fica o Govêrno do Esfado autorizado a conceder uma pensao de G$4.000,00(quatro mil cruzeiros) mensais a D. Izabel de Araújo Carvalho, viúva do ex-Agente Pisoal, Eurico de Souza Carvalho.
 
-**Art. 22** - Para fazer face à despesa decorrente da presente Lei, fica igualmente, o Poder Executivo, autorizado a abir um crédito especial necessário, pela Secretaria competen- te.
+**Art. 22** - Para fazer face à despesa decorrente da presente Lei, fica igualmente, o Poder Executivo, autorizado a abir um crédito especial necessário, pela Secretaria competente.
 
-**Art. 32** - A presente Lei entrará em vigor na data de sua publicaçao, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 2 de Janeiro de 1962; 73° da Proclamaçao da Repúbli- ca. se01
+**Art. 32** - A presente Lei entrará em vigor na data de sua publicaçao, revogadas as disposiçoes em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 2 de Janeiro de 1962; 73° da Proclamaçao da República. se01

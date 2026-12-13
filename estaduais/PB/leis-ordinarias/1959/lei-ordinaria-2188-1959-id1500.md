@@ -19,9 +19,9 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.183 de 6 de Novembro de 1959 Abre crédito especial pa ra fins que especifica.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica aberto pela dccretaria do Interior e Se- gurança Pública, o crédito especial de 0$ 100.000,00 (cem mil cruzeiros) destinado a atenderao paganento, no corrente exercício, de despesas ex- traordinárias efetuadas com os membros da Comissão Judiciária, designada para apuração dos fatos delituosos ocorridos na cidade de areia, no dia 8 de Fevereiro do corrente ano.
+**Art. 19** - Fica aberto pela dccretaria do Interior e Segurança Pública, o crédito especial de 0$ 100.000,00 (cem mil cruzeiros) destinado a atenderao paganento, no corrente exercício, de despesas extraordinárias efetuadas com os membros da Comissão Judiciária, designada para apuração dos fatos delituosos ocorridos na cidade de areia, no dia 8 de Fevereiro do corrente ano.
 
 **Art. 2º** - Esta Lei entrará en vigor na data de sua pu - blicação, revogados as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, en João Pessoa, 6 de dovembro de 1059; 719 dn Proclanação da República.
 

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/140740
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/140740/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "140740"
-sha256_texto: "af421c6c201a4d4588cee89dc18dc9df8a4e97c85ddc21d27019b7e8a25fb8de"
+sha256_texto: "2cfe1c145d44b0b9bbfa9de98ab9e8965a49bdf21fb41a9575b219b431f2cada"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 267, de 27 de setembro de 2024
@@ -142,7 +142,7 @@ IV - valores decorrentes do ajuste a valor presente, de que trata o inciso VIII 
 
 14. Esclareça-se que, na hipótese de insuficiência de eventuais saldos de créditos da não cumulatividade da Contribuição para o PIS/Pasep e da Cofins para reduzirem a zero os montantes dessas contribuições a serem recolhidos aos cofres públicos em determinado mês, não se admite o registro dessa insuficiência como um passivo fiscal a ser coberto pelos resultados de meses posteriores. Essa insuficiência gera pagamento. Apenas os resultados positivos podem resultar no registro de um ativo fiscal. 15. O Ato Declaratório Interpretativo SRF nº 3, de 29 de março de 2007, estabelece:
 
-**Art. 1º** O valor dos créditos da Contribuição para o PIS/Pasep e da Contribuição Social para o Financiamento da Seguridade Social (Cofins), apurados no regime não- cumulativo não constitui:
+**Art. 1º** O valor dos créditos da Contribuição para o PIS/Pasep e da Contribuição Social para o Financiamento da Seguridade Social (Cofins), apurados no regime não-cumulativo não constitui:
 
 I - receita bruta da pessoa jurídica, servindo somente para dedução do valor devido das referidas contribuições;
 
@@ -256,7 +256,7 @@ Assinatura digital Assinatura digital GUSTAVO SALTON ROTUNNO A. LIMA DA ROSA OTH
 
 ORDEM DE INTIMAÇÃO
 
-Aprovo a Solução de Consulta, vinculando-a parcialmente à Solução de Consulta nº 257, de 2024. Publique-se, na forma do art. 43 da Instrução Normativa RFB nº 2.058, de 2021. Dê- se ciência à consulente.
+Aprovo a Solução de Consulta, vinculando-a parcialmente à Solução de Consulta nº 257, de 2024. Publique-se, na forma do art. 43 da Instrução Normativa RFB nº 2.058, de 2021. Dê-se ciência à consulente.
 
 Assinatura digital RODRIGO AUGUSTO VERLY DE OLIVEIRA Auditor-Fiscal da Receita Federal do Brasil Coordenador-Geral da Cosit
 

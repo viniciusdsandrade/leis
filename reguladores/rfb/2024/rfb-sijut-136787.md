@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136787
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136787/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136787"
-sha256_texto: "88a8c1f2f79463da232ee748964f5d374b78c2db5e462787685f0ea0d4c4e155"
+sha256_texto: "93f6e6ee07283b8b9d2f83fcd5c3de2143742100bc163ed2ecec0059c2351702"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98010, de 27 de fevereiro de 2024
@@ -67,7 +67,7 @@ e) Os produtos de padaria inteira ou parcialmente cozidos, necessitando estes ú
 
 Posição 19.05
 
-A) Produtos de padaria, pastelaria ou da indústria de bolachas e biscoitos, mesmo adicionados de cacau. Nesta posição estão compreendidos todos os produtos de padaria, pastelaria ou da indústria de bolachas e biscoitos; os ingredientes mais vulgarmente utilizados são as farinhas de cereais, a levedura e o sal, embora possam conter igualmente outros ingredientes, tais como: glúten, fécula, farinhas de leguminosas, extrato de malte, leite, determinadas sementes como a da dormideira (papoula), cominho, anis (erva- doce), açúcar, mel, ovos, matérias gordas, queijos, fruta, cacau em qualquer proporção, carne, peixe, etc., e ainda os produtos designados por “melhoradores de panificação”. Estes últimos destinam-se, principalmente, a facilitar a manipulação da
+A) Produtos de padaria, pastelaria ou da indústria de bolachas e biscoitos, mesmo adicionados de cacau. Nesta posição estão compreendidos todos os produtos de padaria, pastelaria ou da indústria de bolachas e biscoitos; os ingredientes mais vulgarmente utilizados são as farinhas de cereais, a levedura e o sal, embora possam conter igualmente outros ingredientes, tais como: glúten, fécula, farinhas de leguminosas, extrato de malte, leite, determinadas sementes como a da dormideira (papoula), cominho, anis (erva-doce), açúcar, mel, ovos, matérias gordas, queijos, fruta, cacau em qualquer proporção, carne, peixe, etc., e ainda os produtos designados por “melhoradores de panificação”. Estes últimos destinam-se, principalmente, a facilitar a manipulação da
 
 massa, a acelerar a sua fermentação, a melhorar as características ou a apresentação dos produtos e a prolongar a duração da sua conservação. Os produtos da presente posição podem também ser obtidos a partir de uma massa à base de farinha, sêmola ou pó de batata. Encontram-se compreendidos na presente posição: [...] 10) Os produtos de pastelaria, em cuja composição entram substâncias muito variadas: farinha, fécula, manteiga ou outras matérias gordas, açúcar, leite, creme de leite (nata), ovos, cacau, chocolate, café, mel, fruta, licores, aguardente, albumina, queijo, carne, peixe, aromatizantes, leveduras ou outros fermentos, etc. [...] [sublinhou-se]
 

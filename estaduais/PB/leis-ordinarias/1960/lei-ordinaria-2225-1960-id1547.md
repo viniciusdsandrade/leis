@@ -31,7 +31,7 @@ PEDE GLO LO L.O. 1960
 
 **Parágrafo único** - Os titulares dos postos e graduações atin Bidos pela presente Lei, terão os seus títulos apostilados, até sessenta (60) dias após a sua publicação.
 
-**Art. 2º** - O Chefe do Poder Executivo fica autorizado a abrir crédito adicional até a importância de 0$10.000.000,00(dez milhões de cru- zeiros), para atender, no corrente exercício, à despesa com a execução da presente Lei.
+**Art. 2º** - O Chefe do Poder Executivo fica autorizado a abrir crédito adicional até a importância de 0$10.000.000,00(dez milhões de cruzeiros), para atender, no corrente exercício, à despesa com a execução da presente Lei.
 
 **Art. 3º** - Esta Lei terá vigência concomitantemente com a
 

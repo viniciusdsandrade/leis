@@ -67,7 +67,7 @@ XI - patrocinar os direitos e interesses do consumidor lesado e outros direitos 
 
 XII - atuar no âmbito estadual, na defesa de instituições filantrópicas e micro empresas que comprovem não possuir recursos financeiros para tal;
 
-XIII - patrocinar a defesa administrativa e judicial de servidores públicos civis e militares, que comprovadamente, não disponham de recursos para faze- lo;
+XIII - patrocinar a defesa administrativa e judicial de servidores públicos civis e militares, que comprovadamente, não disponham de recursos para faze-lo;
 
 XIV - participar obrigatoriamente dos programas de penas alternativas e demais projetos que envolvam o encarcerado e a melhor aplicação do direito na área penitenciária.
 
@@ -785,7 +785,7 @@ Ili - em cento e oitenta dias, para as infrações puníveis com advertência ou
 
 **§ 1º** - O termo inicial do prazo prescricional é marcado pela data em que o fato punível se tornar conhecido.
 
-**§ 2º** Ás infrações disciplinares também capituladas como crime, aplicam- se os prazos prescricionais previstos na lei penal.
+**§ 2º** Ás infrações disciplinares também capituladas como crime, aplicam-se os prazos prescricionais previstos na lei penal.
 
 **§ 3º** - A instauração do processo administrativo disciplinar é causa de interrupção da prescrição, até a decisão final proferida pela autoridade competente.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.beberibe.ce.leg.br/norma/918"
 fonte_texto: "https://sapl.beberibe.ce.leg.br/media/sapl/public/normajuridica/2009/918/lorg.pdf"
 sha256_fonte: "291a195c7243646d38091a07c194eb1cdeb72eb8eaf4fa5da5a58fdc144aded4"
-sha256_texto: "3f59733cca2c66273b0085614318bf6f7886d07708cea114f6179595b7a69d5c"
+sha256_texto: "32a85f439ef20f1b0077ac40180dfbf23afcb5a3308a9a5b21b59ffd64fb8895"
 baixado_em: "2026-10-15"
 ---
 
@@ -471,7 +471,7 @@ II - do Prefeito;
 
 III - de cinco por cento, no mínimo, do eleitorado municipal.
 
-**§ 1º** A proposta será discutida e votada em dois turnos, com interstícios mínimos de 10 (dez) dias, considerando- se aprovada se obtiver, em ambas, dois terços dos votos dos membros da Câmara Municipal.
+**§ 1º** A proposta será discutida e votada em dois turnos, com interstícios mínimos de 10 (dez) dias, considerando-se aprovada se obtiver, em ambas, dois terços dos votos dos membros da Câmara Municipal.
 
 **§ 2º** A emenda será promulgada pela Mesa Diretora da Câmara Municipal, com respectivo número de ordem.
 
@@ -1759,7 +1759,7 @@ XV – estimular a pesquisa, o desenvolvimento e a utilização de fontes de ene
 
 XVI – promover medidas judiciais e administrativas de responsabilidade dos causadores de poluição ou de degradação ambiental;
 
-XVII – criar parques, reservas ecológicas, áreas de proteção ambiental e outras unidades de conservação, mantê- los sob especial proteção e dotá-los da infra-estrutura indispensável às suas finalidades;
+XVII – criar parques, reservas ecológicas, áreas de proteção ambiental e outras unidades de conservação, mantê-los sob especial proteção e dotá-los da infra-estrutura indispensável às suas finalidades;
 
 XVIII – impedir a evasão, a destruição e a descaracterização de obras de arte e de outros bens de valor histórico, artístico, cultural ou ecológico;
 

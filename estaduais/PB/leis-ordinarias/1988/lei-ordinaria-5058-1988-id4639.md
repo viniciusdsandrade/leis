@@ -21,7 +21,7 @@ LEI N.° 5.058ź de Reconhece de Utilidade Pública a Associação de Amigos e M
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art.1º** - Fica reconhecida de Utilidade Pública, a Associa- ção de Amigos e Moradores do Bairro Brasília, localizada na trav. • José de Vasconcelos, n° 26, Bairro Brasilia em Bayeux-Pb.
+**Art.1º** - Fica reconhecida de Utilidade Pública, a Associação de Amigos e Moradores do Bairro Brasília, localizada na trav. • José de Vasconcelos, n° 26, Bairro Brasilia em Bayeux-Pb.
 
 **Art. 2º** - Esta Lei entra em vigor na data de sua publicação.
 

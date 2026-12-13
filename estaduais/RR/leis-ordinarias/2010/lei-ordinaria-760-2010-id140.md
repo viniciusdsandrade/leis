@@ -355,7 +355,7 @@ Art. 1°Ocomércio de artigos de conveniência era drogarias deverá 1- o Orçam
 
 II -cartões telefônicos erecarga para celular, aparelhos celulares, cd, III - o Orçamento de Investimento das Empresas em que oEstado;, direta dvd e fitas; ou indiretamente, detéma maioria do capital, com direito avoto. !!}"\*!«\*\*\* elásticas ecompressivás, artigos de cama, mesa ebanho; CAPÍTULO II ZS. ' IS(lue'ros\* carregadores, filmes fotográficos, cartão de DOSORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL memória para máquina digital, câmeras digitais, filmadora, colas rápidas E DE INVESTIMENTO DAS EMPRESAS c óculos para sol; . K SEÇÃO I;
 
-V - mel e derivados, desde que industrializados e devidamente Da estimativa da receita total registrados; Art. 2o Areceita total estimada nos Orçamentos Fiscal, da Segurida-de
+V - mel e derivados, desde que industrializados e devidamente Da estimativa da receita total registrados; Art. 2o Areceita total estimada nos Orçamentos Fiscal, da Seguridade
 
 VI -bebidas não alcoólicas, como: refrigerantes, sucos industrializados, Social ede Investimentos éde R$ 1.688.863.278,00 (um bilhão, água mineral, iogurtes, energéticos, chás, lácteos e refrigerantes orais, . seiscentos eoitenta e oitomilhões, oitocentos e sessenta etrês mil•» em suas embalagens originais; duzentos e setenta eoito reais), observando que; em separado, est^» o
 

@@ -18,13 +18,13 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003354
 
-Define tipo de custódia no Sistema Especial de Liquidação e de Custó- dia (Selic) para títulos públicos federais vinculados a garantia su- plementar a empréstimo em moeda estrangeira.
+Define tipo de custódia no Sistema Especial de Liquidação e de Custódia (Selic) para títulos públicos federais vinculados a garantia suplementar a empréstimo em moeda estrangeira.
 
-Fica definido o seguinte tipo de custódia para títulos públicos federais vinculados a garantia suplementar ao empréstimo em moeda es- trangeira concedido pelo Banco Central do Brasil a instituições fi- nanceiras, de que tratam as Resoluções nos. 3.622, de 9 de outubro de 2008, e 3.633, de 3 de novembro de 2008:
+Fica definido o seguinte tipo de custódia para títulos públicos federais vinculados a garantia suplementar ao empréstimo em moeda estrangeira concedido pelo Banco Central do Brasil a instituições financeiras, de que tratam as Resoluções nos. 3.622, de 9 de outubro de 2008, e 3.633, de 3 de novembro de 2008:
 
-Tipo 12 - Garantia suplementar a empréstimo em moeda estrangei- ra.
+Tipo 12 - Garantia suplementar a empréstimo em moeda estrangeira.
 
-2. Para o cumprimento da exigibilidade referida no parágrafo ante- rior fica criada a seguinte conta no Sistema Especial de Liquidação e de Custódia (Selic), a ser aberta a pedido da instituição financeira interessada, a partir de 1º de dezembro de 2008:
+2. Para o cumprimento da exigibilidade referida no parágrafo anterior fica criada a seguinte conta no Sistema Especial de Liquidação e de Custódia (Selic), a ser aberta a pedido da instituição financeira interessada, a partir de 1º de dezembro de 2008:
 
 XXXX.12.00-DV, para instituição liquidante.
 

@@ -21,11 +21,11 @@ LEI N° 4.446 DE 09 DE DEZEMBRO DE 1982. Fixa as Tabelas de progressão Fun cion
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO DO ESTADO DECRETA E PROMULGA A SEGUINTE LEI:
 
-**Art.1°** - Os Níveis de vencimentos dos Grupos Ser viços Técnicos Legislativos - PL-STL e Grupos Serviços Técnicos Auxi- liares - PL-STA - do Quadro Permanente da Secretaria da Assembléia Le gislativa terão sua progressão funcional, a pattir de 1° de Janeiro ' de 1983, de acordo com as Tabelas VI e VII, em anexo.
+**Art.1°** - Os Níveis de vencimentos dos Grupos Ser viços Técnicos Legislativos - PL-STL e Grupos Serviços Técnicos Auxiliares - PL-STA - do Quadro Permanente da Secretaria da Assembléia Le gislativa terão sua progressão funcional, a pattir de 1° de Janeiro ' de 1983, de acordo com as Tabelas VI e VII, em anexo.
 
 Art. 2ª - A progressão funcional dos ocupantes ' dos cargos - PL-STL e PL-STA, sera adotada, de acordo com o tempo de serviço publico e obedecidos os seguíntes critérios: a)-para o Nivel II, os que contarem mais de 07(- (sete) anos; b)-para o Nível III, os que contarem mais de 14 (quatorze) anos; c)-para o Nível IV, os que contarem nais de 21 (vinte e um) anos; d)-para o Nível V, os que contarem mais de 28 (vinte e oito) anos.
 
-Art. 3º- Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembleia Legislativa do Estado da Pa- raíba, em João Pessoa, 09, de dezembro de 1982. (FERNANDO PAULO CARRILHO MILANEZ) Fresidente PEE LACERDA NETO) 19 Secreterio " ALMEIDA 2$ Secretário
+Art. 3º- Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições en contrário. Paço da Assembleia Legislativa do Estado da Paraíba, em João Pessoa, 09, de dezembro de 1982. (FERNANDO PAULO CARRILHO MILANEZ) Fresidente PEE LACERDA NETO) 19 Secreterio " ALMEIDA 2$ Secretário
 
 ESIADO LECISLATIVA !REMELE! Cusa de Epitacio Presce
 

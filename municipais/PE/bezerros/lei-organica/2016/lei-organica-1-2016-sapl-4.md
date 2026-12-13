@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.bezerros.pe.leg.br/norma/4"
 fonte_texto: "https://sapl.bezerros.pe.leg.br/media/sapl/public/normajuridica/2016/4/lei_organica_do_municipio_dos_bezerros_2016.pdf"
 sha256_fonte: "b093c0102b44631c1acfebeed2cfd43b0a99c9b7eaaaaf3c3253e70f61cd9aef"
-sha256_texto: "b6b578d9d0917c4c60d3e8a28f0b5b8eb1736afed76b41f23ec0c2c816f0afa7"
+sha256_texto: "dca0f6c7579889611ff4fd74a59f7a6b64daf36f9c6707300972bfd1b073d104"
 baixado_em: "2026-10-15"
 ---
 
@@ -187,7 +187,7 @@ III - a habilitação e reabilitação das pessoas portadoras de necessidades es
 
 IV - a igualdade absoluta entre os cidadãos, coibindo a discriminação por motivo de origem, raça, cor, sexo, idade, estado civil, crença religiosa, orientação sexual, convicção política e filosófica ou quaisquer outras formas.
 
-#### CAPÍTULO IV DA ORGANIZAÇÃO POLÍTICO- ADMINISTRATIVA
+#### CAPÍTULO IV DA ORGANIZAÇÃO POLÍTICO-ADMINISTRATIVA
 
 **Art. 5º.** O Município de Bezerros, pessoa jurídica de direito público interno, com autonomia política, administrativa e financeira.
 
@@ -247,7 +247,7 @@ XIV - elaborar e executar o Orçamento Plurianual, a Lei de Diretrizes Orçament
 
 XV - elaborar Planos de Desenvolvimento;
 
-XVI - constituir guarda municipal, destinada à proteção de seus bens, serviços e instalações, podendo ainda participar de processo de segurança municipal, integrando- se nas ações das unidades policiais, mediante lei específica;
+XVI - constituir guarda municipal, destinada à proteção de seus bens, serviços e instalações, podendo ainda participar de processo de segurança municipal, integrando-se nas ações das unidades policiais, mediante lei específica;
 
 XVII - promover, com a elaboração do Estado a sinalização das vias urbanas, das estradas municipais e política de educação para a segurança do trânsito;
 
@@ -1587,7 +1587,7 @@ II - mediante processo administrativo, em que lhe seja assegurada ampla defesa;
 
 **§ 6º** Extinto o cargo ou declarada a sua desnecessidade, o servidor estável ficará em disponibilidade, com remuneração proporcional ao tempo de serviço, até seu adequado aproveitamento em outro cargo.
 
-**§ 7º** Ao servidor público quando investido no mandato de Vereador ou vice- prefeito é assegurado o exercício funcional em órgãos e entidades da administração direta e indireta situados no Município do seu domicílio eleitoral, observada a compatibilidade de horário.
+**§ 7º** Ao servidor público quando investido no mandato de Vereador ou vice-prefeito é assegurado o exercício funcional em órgãos e entidades da administração direta e indireta situados no Município do seu domicílio eleitoral, observada a compatibilidade de horário.
 
 **§ 8º** Aos servidores que, regidos pelo regime CLT passarem para o regime jurídico único estatutário, serão assegurados todos os direitos de que eram titulares no regime anterior, exceto a indenização por tempo de serviço que será contado para efeito de aposentadoria, quinquenios e demais vantagens inerentes ao servidor estatutário, ficando, todavia, garantido o direito a percepção do FGTS, mesmo acendendo ao quadro de pessoal estatutário.
 
@@ -2171,7 +2171,7 @@ III – reajustamento de valor do benefício ou serviço, a fim de preservar o s
 
 **Art. 169.** As ações governamentais obedecerão a processo permanente de planejamento, com a finalidade de garantir a unidade de intenção e de atuação dos órgãos e entidades municipais e integrá-los às ações da União, Estado e de organismo regionais que se relacionem com o Município.
 
-**§ 1º** Para efeito de formulação, execução e avaliação permanente das políticas e do planejamento governamental, o Município será dividido em regiões político- administrativas, na forma da lei.
+**§ 1º** Para efeito de formulação, execução e avaliação permanente das políticas e do planejamento governamental, o Município será dividido em regiões político-administrativas, na forma da lei.
 
 **§ 2º** Na definição das regiões político-administrativas devem ser observadas as legislações pertinentes e assegurada a unidade histórico-cultural, demográfica, social e econômica do ambiente urbano.
 
@@ -2935,7 +2935,7 @@ da população desalojada, em locais dotados de infraestrutura, equipamentos col
 
 **Art. 247.** As áreas públicas não utilizadas ou subutilizadas serão destinadas, prioritariamente, obedecido o plano diretor do Município, a programas e projetos habitacionais de interesse social e/ou amenização ambiental.
 
-**Art. 248.** É obrigatória a apresentação de relatório de impacto ambiental e econômico- social, na implantação de conjuntos habitacionais com mais de 100 (cem) unidades. CAPITULO II DO TRANSPORTE E DO TRÂNSITO URBANO
+**Art. 248.** É obrigatória a apresentação de relatório de impacto ambiental e econômico-social, na implantação de conjuntos habitacionais com mais de 100 (cem) unidades. CAPITULO II DO TRANSPORTE E DO TRÂNSITO URBANO
 
 **Art. 249.** O sistema de transporte urbano é um serviço público essencial a que todo cidadão tem direito.
 

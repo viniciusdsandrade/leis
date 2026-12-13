@@ -21,17 +21,17 @@ AUTORIZA o Poder Executivo a contratar com financiadores Estrangeiros nos Termos
 
 **Art.1º** - fica o Poder Executivo autorizado a:
 
-I - Contratar com financiadores estrangeiros nos termos e condições aprovadas pelo Banco Central do Brasil e mediante prévia autorização do Senado Federal, emprés-timos de ate US$ 10.000.000,00 ( Dez Milhões de Dólares) ou seu equivalente em outras moedas ; MLMF:.
+I - Contratar com financiadores estrangeiros nos termos e condições aprovadas pelo Banco Central do Brasil e mediante prévia autorização do Senado Federal, empréstimos de ate US$ 10.000.000,00 ( Dez Milhões de Dólares) ou seu equivalente em outras moedas ; MLMF:.
 
-II - Garantir o pagamento do principal, juros e demais encargos financeiros de correntes do empréstimo do que trata esta Lei, através da outorgação às entidades fi-nanceiras de seus tributos, nos limites suficientes.
+II - Garantir o pagamento do principal, juros e demais encargos financeiros de correntes do empréstimo do que trata esta Lei, através da outorgação às entidades financeiras de seus tributos, nos limites suficientes.
 
-**Art. 2º** - Os recursos financeiros obtidos com base nesta Lei, serão aplicados na aquisição de equipamentos para a Superintendência de Polícia Judiciária, no âm-bito do Protocolo de Cooperação assinado com o Governo da República Francesa.
+**Art. 2º** - Os recursos financeiros obtidos com base nesta Lei, serão aplicados na aquisição de equipamentos para a Superintendência de Polícia Judiciária, no âmbito do Protocolo de Cooperação assinado com o Governo da República Francesa.
 
 **Art. 3º** - Fica o Poder Executivo autorizado a:
 
-I - Abrir, no corrente exercício, crédito suplementar até o limite necessário, com vista a atender aos encargos financeiros contratualmente estabelecidos, decorren-tes do empréstimo.
+I - Abrir, no corrente exercício, crédito suplementar até o limite necessário, com vista a atender aos encargos financeiros contratualmente estabelecidos, decorrentes do empréstimo.
 
-II - Incluir, nos orçamentos dos exercícios seguintes, as dotações que se fa-çam necessárias a cobertura das obrigações contratuais decorrentes desta Lei.
+II - Incluir, nos orçamentos dos exercícios seguintes, as dotações que se façam necessárias a cobertura das obrigações contratuais decorrentes desta Lei.
 
 III - Firmar os contratos, aditivos e outros instrumentos públicos e particulares, necessários a obtenção do empréstimo e para outorga das garantias de que trata a presente Lei.
 

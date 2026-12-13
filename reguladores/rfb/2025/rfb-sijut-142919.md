@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142919
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142919/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142919"
-sha256_texto: "ded81d3e14d4c039b7a4e823b4e50ab9a00fb59102347306536d4b69acdfa562"
+sha256_texto: "8d58aaaa0f1f467bab73f90929105723196a448b74457fcd72cbbe9c965800fc"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 12, de 18 de fevereiro de 2025
@@ -56,7 +56,7 @@ se constate, a qualquer tempo, que não foram descritos adequadamente os fatos a
 
 II - restringe-se aos pagamentos efetuados pelo contribuinte relativos ao próprio tratamento e ao de seus dependentes;
 
-10 Tratando-se de redução de tributo, deve ser utilizada a intepretação literal, por força do art. 111, inciso I, da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), ou seja, somente as hipóteses de despesas dedutíveis previstas exaustivamente na legislação tributária podem ser aceitas. Nesse sentido, frisa-se que o valor gasto para fins de dedutibilidade circunscreve- se ao serviço prestado como tratamento no desempenho da atividade profissional. 11 No que se refere à quiropraxia, há decisão judicial definitiva contrária à Resolução COFFITO nº 220, de 2021, que pretendeu tornar essa prática exclusiva dos profissionais de fisioterapia. Confira-se ementa do Acórdão TRF da 3ª Região, publicado em 20/10/2014: APELAÇÃO/REEXAME NECESSÁRIO Nº 0004375-43.2009.4.03.6100/SP. 2009.61.00.004375-1/SP
+10 Tratando-se de redução de tributo, deve ser utilizada a intepretação literal, por força do art. 111, inciso I, da Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), ou seja, somente as hipóteses de despesas dedutíveis previstas exaustivamente na legislação tributária podem ser aceitas. Nesse sentido, frisa-se que o valor gasto para fins de dedutibilidade circunscreve-se ao serviço prestado como tratamento no desempenho da atividade profissional. 11 No que se refere à quiropraxia, há decisão judicial definitiva contrária à Resolução COFFITO nº 220, de 2021, que pretendeu tornar essa prática exclusiva dos profissionais de fisioterapia. Confira-se ementa do Acórdão TRF da 3ª Região, publicado em 20/10/2014: APELAÇÃO/REEXAME NECESSÁRIO Nº 0004375-43.2009.4.03.6100/SP. 2009.61.00.004375-1/SP
 
 EMENTA
 

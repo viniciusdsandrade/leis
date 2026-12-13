@@ -35,7 +35,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.729777/2023-03 / 335480211</p>
   <p class="dou-paragraph" >30020 - REG. SANEANTES - Registro de produtos saneantes / 1198776234</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >MEGAZYME PREMIUM</p>
   <p class="dou-paragraph" >25351.725648/2013-05 / 346280005</p>
   <p class="dou-paragraph" >389 - REG. SANEANTES - Alteração de Rotulagem de Produto / 1119740231</p>
@@ -45,7 +45,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.324988/2017-05 /</p>
   <p class="dou-paragraph" >3199 - Cancelamento de Notificação de Produto de Risco 1 por ato de ofício. / 0186480247</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >PRÁTICO 400</p>
   <p class="dou-paragraph" >25351.397057/2018-07 / 346280046</p>
   <p class="dou-paragraph" >389 - REG. SANEANTES - Alteração de Rotulagem de Produto / 1121562230</p>
@@ -70,7 +70,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.350795/2016-11 /</p>
   <p class="dou-paragraph" >3199 - Cancelamento de Notificação de Produto de Risco 1 por ato de ofício. / 0186484240</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >PRÁTICO 100</p>
   <p class="dou-paragraph" >25351.254871/2011-12 / 346280002</p>
   <p class="dou-paragraph" >389 - REG. SANEANTES - Alteração de Rotulagem de Produto / 1121545238</p>
@@ -100,7 +100,7 @@ representacao_corpo: "html-nativo-texto-dou-v1"
   <p class="dou-paragraph" >25351.440573/2023-18 /</p>
   <p class="dou-paragraph" >3199 - Cancelamento de Notificação de Produto de Risco 1 por ato de ofício. / 0196600246</p>
   <p class="dou-paragraph" >--------------------------------------</p>
-  <p class="dou-paragraph" >Cosmoderma industria e com. ltda- me / 09.601.610/0001-15</p>
+  <p class="dou-paragraph" >Cosmoderma industria e com. ltda-me / 09.601.610/0001-15</p>
   <p class="dou-paragraph" >ENZYMAX 6</p>
   <p class="dou-paragraph" >25351.509390/2015-21 / 346280040</p>
   <p class="dou-paragraph" >389 - REG. SANEANTES - Alteração de Rotulagem de Produto / 1119738237</p>

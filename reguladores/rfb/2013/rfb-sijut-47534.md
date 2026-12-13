@@ -14,14 +14,14 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/47534/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/47534/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "47534"
-sha256_texto: "6d67ad2d086afd8155680a7bed1a9e30151e146f904de365ef9e92c10db01041"
+sha256_texto: "8bd1f916cf4b27efec39aab78db1c065a2c1aeaab165cddf2266a4f3a0a370a9"
 baixado_em: "2026-10-20"
 ---
 # Ato Declaratório Executivo DRF/VRA nº 33, de 4 de novembro de 2013
 
 Inclusão do Registro de Ajudante de Despachante Aduaneiro da inscrição que menciona.
 
-O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM VOLTA REDONDA -RJ, NA 7ª REGIÃO FISCAL, no uso de suas atribuições conferidas pelo art. 303, do Regimento In-terno da Secretaria da Receita Federal do Brasil, aprovado pela Portaria MF 203, de 14 de maio de 2012, publicada no DOU de 17 de maio de 2012, com fundamento no §3º, do art 810, do Decreto nº 6759, de 5 de fevereiro de 2009, alterado pelo Decreto nº 7213, de 15 de junho de 2010, e nos termos do art 13, da Instrução Normativa RFB nº 1209, de 7 de novembro de 2011, resolve:
+O DELEGADO ADJUNTO DA RECEITA FEDERAL DO BRASIL EM VOLTA REDONDA -RJ, NA 7ª REGIÃO FISCAL, no uso de suas atribuições conferidas pelo art. 303, do Regimento Interno da Secretaria da Receita Federal do Brasil, aprovado pela Portaria MF 203, de 14 de maio de 2012, publicada no DOU de 17 de maio de 2012, com fundamento no §3º, do art 810, do Decreto nº 6759, de 5 de fevereiro de 2009, alterado pelo Decreto nº 7213, de 15 de junho de 2010, e nos termos do art 13, da Instrução Normativa RFB nº 1209, de 7 de novembro de 2011, resolve:
 
 **Art. 1°** Incluir no Registro de Ajudante de Despachantes Aduaneiros, à seguinte inscrição:
 

@@ -383,7 +383,7 @@ IV - Encerrada a fase de apreciação do Relatório de Grupos da 5ª Conferênci
 
 #### CAPÍTULO XI — DISPOSIÇÕES GERAIS
 
-**Art. 35** Serão conferidos certificados de participação na 5ª Conferência Nacional de Saúde Mental - Domingos Sávio às pessoas Delegadas, integrantes da Comissão Organizadora, Comitê Executivo, Comissão de Formulação e Relatoria e Comissão de Mobilização e Comunicação, Comissão de Infraestrutura e Acessibilidade, Comissão de Arte e Cultura, Convidadas, Convidados, pessoas expositoras, pessoas relatoras, equipes de apoio, assessoria e monitoria, especificando- se a condição da sua efetiva participação na Conferência.
+**Art. 35** Serão conferidos certificados de participação na 5ª Conferência Nacional de Saúde Mental - Domingos Sávio às pessoas Delegadas, integrantes da Comissão Organizadora, Comitê Executivo, Comissão de Formulação e Relatoria e Comissão de Mobilização e Comunicação, Comissão de Infraestrutura e Acessibilidade, Comissão de Arte e Cultura, Convidadas, Convidados, pessoas expositoras, pessoas relatoras, equipes de apoio, assessoria e monitoria, especificando-se a condição da sua efetiva participação na Conferência.
 
 **Art. 36** Será disponibilizado atendimento às intercorrências, emergências e urgências de saúde aos participantes durante os dias de realização da Etapa Nacional da Conferência.
 

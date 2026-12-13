@@ -23,7 +23,7 @@ ESTADO N PRALA Leiñ. 130 de 12 de fullo de 1974 Reorganiza o Gabinete Militar d
 
 **Art. 1º** - Fica reorganizado o Gabinete Militar do Governador a que se refere a Lei Delegada n° 84, de 31 de outubro de 1972.
 
-**Art. 2º** - O Gabinete Militar do Governador é órgão diretamente su- bordinado ao Chefe do Executivo, com a finalidade de assisti-lo na ad- ministração dos negócios públicos que disserem respeito às Áreas Milita res e à Segurança Pública, competindo-lhe:
+**Art. 2º** - O Gabinete Militar do Governador é órgão diretamente subordinado ao Chefe do Executivo, com a finalidade de assisti-lo na administração dos negócios públicos que disserem respeito às Áreas Milita res e à Segurança Pública, competindo-lhe:
 
 I - assistir direta e indiretamente o Governador na área de sua competência;
 
@@ -33,19 +33,19 @@ III - efetuar contactos de natureza militar;
 
 IV - zelar pela segurança pessoal do Governador, de seus familiares e, quando fôr o caso, do Chefe de Estado ou outras autoridades convidadas pelo Governador;
 
-V - manter a segurança dos palácios e de outros locais onde se en- contre o Governador;
+V - manter a segurança dos palácios e de outros locais onde se encontre o Governador;
 
 VI - dirigir os Serviços de Segurança, transportes e comunicações dos palácios governamentais;
 
 - UL
 
-VII - colaborar na manutenção da disciplina do pessoal dos palá- cios governamentais;
+VII - colaborar na manutenção da disciplina do pessoal dos palácios governamentais;
 
 VIII - estabelecer os contactos do Governador do Estado com as autoridades militares;
 
-IX - manter o Governador do Estado informado sobre os principais assuntos de interesse militar e de segurança pública em es- treita colaboração com a Secretaria da Justiça e Segurança .Pública;
+IX - manter o Governador do Estado informado sobre os principais assuntos de interesse militar e de segurança pública em estreita colaboração com a Secretaria da Justiça e Segurança .Pública;
 
-X - desempenhar-se da representação militar do Governador do Es- tado;
+X - desempenhar-se da representação militar do Governador do Estado;
 
 XI - exercer as demais tarefas necessárias ao cumprimento de suas finalidades;
 
@@ -83,13 +83,13 @@ g) Serviço de Transporte e Comunicações junto ao ERGOPI na Guanabara.
 
 - UL
 
-VII - colaborar na manutenção da disciplina do pescoal dos palá- cios governamentais;
+VII - colaborar na manutenção da disciplina do pescoal dos palácios governamentais;
 
 VIII - estabelecer os contactos do Governador do Estado com as autoridades militares;
 
-IX - manter o Governador do Estado informado sobre os principais assuntos de interesse militar e de segurança pública em es- treita colaboração com a Secretaria da Justiça e Segurança .Pública;
+IX - manter o Governador do Estado informado sobre os principais assuntos de interesse militar e de segurança pública em estreita colaboração com a Secretaria da Justiça e Segurança .Pública;
 
-X - desempenhar-se da representação militar do Governador do Es- tado;
+X - desempenhar-se da representação militar do Governador do Estado;
 
 XI - exercer as demais tarefas necessárias ao cumprimento de suas finalidades;
 
@@ -127,13 +127,13 @@ g) Serviço de Transporte e Comunicações junto ao ERGOPI na Guanabara.
 
 - UL
 
-VII - colaborar na manutenção da disciplina do pessoal dos palá- cios governamentais;
+VII - colaborar na manutenção da disciplina do pessoal dos palácios governamentais;
 
 VIII - estabelecer os contactos do Governador do Estado com as autoridades militares;
 
-IX - manter o Governador do Estado informado sobre os principais assuntos de interesse militar e de segurança pública em es- treita colaboração com a Secretaria da Justiça e Segurança •Pública;
+IX - manter o Governador do Estado informado sobre os principais assuntos de interesse militar e de segurança pública em estreita colaboração com a Secretaria da Justiça e Segurança •Pública;
 
-X - desempenhar-se da representação militar do Governador do Es- tado;
+X - desempenhar-se da representação militar do Governador do Estado;
 
 XI - exercer as demais tarefas necessárias ao cumprimento de suas finalidades;
 
@@ -175,7 +175,7 @@ g) Serviço de Transporte e Comunicações junto ao ERGOPI na Guanabara.
 
 **Art. 4º** - À Chefia do Gabinete Militar compete:
 
-I - superintender, dirigir, coordenar e controlar todos as ati- vidades atinentes ao Gabinete Militar, de modo a assegurar na esfera de sua competência, eficiente assistência ao Go- vernador do Estado;
+I - superintender, dirigir, coordenar e controlar todos as atividades atinentes ao Gabinete Militar, de modo a assegurar na esfera de sua competência, eficiente assistência ao Governador do Estado;
 
 II - estudar problemas e papeis relacionados com interesses mili tares civis de segurança pública; ' III - exercer atividades de representação social e política do Go vernador em áreas específicas, mediante determinação do Che fe do Executivo.
 
@@ -183,11 +183,11 @@ II - estudar problemas e papeis relacionados com interesses mili tares civis de 
 
 **Art. 5º** - À Subchefia compete assessorar o Chefe do Gabinete Mi
 
-a responder pela Chefia do Gabinete nos impedimentos do seu titu- lar.
+a responder pela Chefia do Gabinete nos impedimentos do seu titular.
 
 Seção 111 Da Assessoria de Segurança
 
-**Art. 6º** - À Assessoria de Segurança incumbe orientar, coorde- nar, dirigir e controlar as seguintes atividades:
+**Art. 6º** - À Assessoria de Segurança incumbe orientar, coordenar, dirigir e controlar as seguintes atividades:
 
 I - segurança do Governador, seus familiares e convidados;
 
@@ -195,7 +195,7 @@ II - segurança dos palácios;
 
 III - identificação dos servidores dos Palácios;
 
-IV - a disciplina dos servidores subalternos vinculados ao Ga- binete Militar;
+IV - a disciplina dos servidores subalternos vinculados ao Gabinete Militar;
 
 V - a circulação de veículos nas áreas internas e externas dos Palácios.
 
@@ -213,7 +213,7 @@ II - preparar e encaminhar o expdiente;
 
 III - coordenar o fluxo de informações de interesse do Gabinete;
 
-IV - exercer outras finalidades necessárias ao cumprimento de du- as finalidades.
+IV - exercer outras finalidades necessárias ao cumprimento de duas finalidades.
 
 ##### Seção VI Do Serviço de Auministração Geral
 
@@ -227,11 +227,11 @@ I - programação orçamentária;
 
 II - organização e estatística administrativa atendidas os dispo sitivos legais específicos.
 
-- 03 litar em todos os assuntos de sua atribuição, devendo estar apto a responder pela Chefia do Gabinete nos impedimentos do seu titu- lar•
+- 03 litar em todos os assuntos de sua atribuição, devendo estar apto a responder pela Chefia do Gabinete nos impedimentos do seu titular•
 
 ##### Seção III Da Assessoria de Segurança
 
-**Art. 6º** - À Assessoria de Segurança incumbe orientar, coorde- nar, dirigir e controlar as seguintes atividades:
+**Art. 6º** - À Assessoria de Segurança incumbe orientar, coordenar, dirigir e controlar as seguintes atividades:
 
 I - segurança do Governador, seus familiares e convidados;
 
@@ -239,7 +239,7 @@ II - segurança dos palácios;
 
 III - identificação dos servidores dos Palácios;
 
-IV - a disciplina dos servidores subalternos vinculados ao Ga- binete Militar;
+IV - a disciplina dos servidores subalternos vinculados ao Gabinete Militar;
 
 V - a circulação de veículos nas áreas internas e externas dos Palácios.
 
@@ -257,7 +257,7 @@ II - preparar e encaminhar o expdiente;
 
 III - coordenar o fluxo de informações de interesse do Gabinete;
 
-IV - exercer outras finalidades necessárias ao cumprimento de du- as finalidades.
+IV - exercer outras finalidades necessárias ao cumprimento de duas finalidades.
 
 ##### Seção VI Do Serviço de Administração Geral
 
@@ -273,27 +273,27 @@ II - organização e estatística administrativa atendidas os dispo sitivos lega
 
 - 04
 
-Seção VIII Pagadoria Da Art. l1 - À Pagadoria compete exercer todas as atividades inerentes ao movimento financeiro do Gabinete, desincumbindo-se do pagamento do pessoal, das prestações de contas do Gabinete, dos contactos com o setor especifico da Secretaria da Fazenda e das movimentações de contas bancá- rias do Gabinete, em consonância com as normas estabelecidas pelo Chefe do Gabinete Militar.
+Seção VIII Pagadoria Da Art. l1 - À Pagadoria compete exercer todas as atividades inerentes ao movimento financeiro do Gabinete, desincumbindo-se do pagamento do pessoal, das prestações de contas do Gabinete, dos contactos com o setor especifico da Secretaria da Fazenda e das movimentações de contas bancárias do Gabinete, em consonância com as normas estabelecidas pelo Chefe do Gabinete Militar.
 
 ##### Seção IX Do Serviço de Mordomia
 
 **Art. 12** - A Mordomia tem por finalidade desempenhar-se da Administra ção, conservação e manutenção dos Palácios Governamentais, competindo-lhe:
 
-I - inventariar e conservar todo o mobiliário e outros bens dos Palá- cios;
+I - inventariar e conservar todo o mobiliário e outros bens dos Palácios;
 
 II - executar tarefas de limpesa e conservação dos Palácios e Jardins;
 
 III - executar os serviços de copa e cozinha dos Palácios Governamentais;
 
-IV - promover o suprimento de material necessário ao perfeito funciona- mento dos Palácios Governamentais, na área de sua competência;
+IV - promover o suprimento de material necessário ao perfeito funcionamento dos Palácios Governamentais, na área de sua competência;
 
 V - exercer fiscalização e controlar os serviços do pessoal subalterno;
 
-VI - exercer as demais tarefas para o perfeito cumprimento de suas fi- nalidades.
+VI - exercer as demais tarefas para o perfeito cumprimento de suas finalidades.
 
 ##### Seção X Do Serviço de Material
 
-**Art. 13** - Ao Serviço de Material compete guarda, conservação, contro- le e distribuição de material do Gabinete Militar, bem como aquisição, pe didos e requisições de acordo com as necessidades do Gabinete e dentro dos trâmites legais.
+**Art. 13** - Ao Serviço de Material compete guarda, conservação, controle e distribuição de material do Gabinete Militar, bem como aquisição, pe didos e requisições de acordo com as necessidades do Gabinete e dentro dos trâmites legais.
 
 ##### Seção XI Do Serviço de Transporte e Comunicações na Guanabara
 
@@ -301,39 +301,39 @@ VI - exercer as demais tarefas para o perfeito cumprimento de suas fi- nalidades
 
 #### Capítulo III Das Disposições Finais e Transitórias
 
-**Art. 15** - A Chefia e Subchefia do Gabinete Militar do Governador se- rão exercidas por Oficiais Superiores, do Serviço Ativo, do Quadro. de Combatentes da Polícia Militar do Piauí, e de livre escolha do Chefe do Poder Executivo.
+**Art. 15** - A Chefia e Subchefia do Gabinete Militar do Governador serão exercidas por Oficiais Superiores, do Serviço Ativo, do Quadro. de Combatentes da Polícia Militar do Piauí, e de livre escolha do Chefe do Poder Executivo.
 
 Parágrafo Único - O Oficial mais antigo dentro da hierarquia militar seré o Chefe do Gabinete Militar.
 
 **Art. 16** - A Assessoria de Segurança poderá ser exercida por Major ou Capitão, do serviço ativo, do Quadro de Combatentes da Polícia Militar ' do Piauí.
 
-**Art. 17** - Os cargos de Ajudantes-de-Ordens do Governador serão exer- cidos por Oficiais Intermediários ou Subalternos do serviço ativo do Quadro de Combatentes da Polícia Militar do Piauí.
+**Art. 17** - Os cargos de Ajudantes-de-Ordens do Governador serão exercidos por Oficiais Intermediários ou Subalternos do serviço ativo do Quadro de Combatentes da Polícia Militar do Piauí.
 
 - 05
 
-**Art. 18** - Os Oficiais integrantes do Gabinete Militar ficarão di- retamente subordinados ao Chefe do Poder Executivo e são considerados em exercício de Cargo Policial-Militar relevante.
+**Art. 18** - Os Oficiais integrantes do Gabinete Militar ficarão diretamente subordinados ao Chefe do Poder Executivo e são considerados em exercício de Cargo Policial-Militar relevante.
 
-**Art. 19** - O Chefe do Gabinete Militar poderá, consideradas as ne- cessidades da Segurança do Governador, seus familiares e outras auto- ridades, requisitar pessoal da Polícia Militar do Piauí e funcionári- os civis do Estado.
+**Art. 19** - O Chefe do Gabinete Militar poderá, consideradas as necessidades da Segurança do Governador, seus familiares e outras autoridades, requisitar pessoal da Polícia Militar do Piauí e funcionários civis do Estado.
 
 **Parágrafo único** - O Comandante e demais Oficiais da Unidade Subunidade de Guardas do Palacio do Governo, serão de livre escolha ' do Chefe de Gabinete Militar.
 
-**Art. 20** - O Chefe do Gabinete Militar terá prerrogativas e direi- tos de Secretario de Estado.
+**Art. 20** - O Chefe do Gabinete Militar terá prerrogativas e direitos de Secretario de Estado.
 
-**Art. 21** - O Subchefe do Gabinete, terá seu cargo em equivalência com o de Diretor do Departamento autônomo, para efeito de prerrogati- vas e direitos.
+**Art. 21** - O Subchefe do Gabinete, terá seu cargo em equivalência com o de Diretor do Departamento autônomo, para efeito de prerrogativas e direitos.
 
 **Art. 22** - Fica estabelecida a gratificação de 70% (setenta por cen toÍ, do que percebe o Subchefe do Gabinete, ao Assessor de Segurança , e 50% (cinquenta por cento) aos Ajudantes-de-Ordens.
 
-**Art. 23** - Os cargos de Chefia da Secretaria do Gabinete, do Servi ço de Auministração Geral, da Assessoria de Programação e Orçamento , da Pagadoria e da Mordomia, serão exercidos em comissão. Y Art. 24 - As funções exercidas por pessoal auxiliar serão de pro- vimento efetivo, devendo seus ocupantes, serem admitidos mediante con curso ou pela Consolidação das Leis Trabalhistas.
+**Art. 23** - Os cargos de Chefia da Secretaria do Gabinete, do Servi ço de Auministração Geral, da Assessoria de Programação e Orçamento , da Pagadoria e da Mordomia, serão exercidos em comissão. Y Art. 24 - As funções exercidas por pessoal auxiliar serão de provimento efetivo, devendo seus ocupantes, serem admitidos mediante con curso ou pela Consolidação das Leis Trabalhistas.
 
 **Art. 25** - Os cargos de Auxiliares de Segurança serão preenchidos por funcionários do Estado que tenham, no mínimo, 5 (cinco) anos de experiência de serviço policial e/ou policial-militar.
 
 **Art. 26** - Ficam criados os cargos em comissão e os de provimento efetivo, com seus respectivos padrões.
 
-**Art. 27** - A Gratificação de Representação do pessoal militar se- rá regulado em Decreto do Poder Executivo.
+**Art. 27** - A Gratificação de Representação do pessoal militar será regulado em Decreto do Poder Executivo.
 
 **Art. 28** - Os padrões ora criados têm os seguintes valores: Valor Padrão Cr# 1.400,00 GM Cr$ 1.o00‚o0 GM 1 600,00 Cr$ GM 2 400,00 Cr$ GM 3
 
-**Art. 29** - A gratificação de representação do pessoal civil obe- decerá o critério seguinte: Valor Padrão 700,00 Cr$ GM 500,00 Cr$ GM 1 400,00 Cr$ GM 2 300,00 Cr$ GM 3
+**Art. 29** - A gratificação de representação do pessoal civil obedecerá o critério seguinte: Valor Padrão 700,00 Cr$ GM 500,00 Cr$ GM 1 400,00 Cr$ GM 2 300,00 Cr$ GM 3
 
 ANEXO I Pessoal Militar Cargos Em Comissão Discriminação Quantid ade
 
@@ -355,7 +355,7 @@ Secretário do Gabinete 2 C
 
 Chefe do Gabinete
 
-ANEXO III Pessoal Civil Cargos de Provimento Efetivo Padrão Quantidade Discriminação Assessor de Transporte e Comunica- ções na Guanabara GM
+ANEXO III Pessoal Civil Cargos de Provimento Efetivo Padrão Quantidade Discriminação Assessor de Transporte e Comunicações na Guanabara GM
 
 GM 1 Ajudante do Serviço de Material
 
@@ -367,7 +367,7 @@ GM 2 Auxiliar de Segurança GM 2
 
 Fiscal de Limpeza GM 2 Condutor de Veículos
 
-Auxiliar de Transportes e Comunica- ções na Guanabara GM 2
+Auxiliar de Transportes e Comunicações na Guanabara GM 2
 
 GM 2
 
@@ -379,13 +379,13 @@ Garçon GM 2
 
 Auxiliar de Serviço de Material
 
-**Art. 30** - Ficam extintos os cargos em comissão no Órgão reestrutu- rado.
+**Art. 30** - Ficam extintos os cargos em comissão no Órgão reestruturado.
 
 **Art. 31** - A Assistência Jurídica do Gabinete Militar continuará sen do prestada pela Procuradoria Jurídica do Estado.
 
 **Art. 32.** - Revogadas as disposições em contrário a presente Lei Dele gada entrará em vigor na data de sua publicação. PALACTO DO GOVERNO DA ESTADO DO PIAUF, eM TOROSiMA, 12 de Julho
 
-**Art. 30** - Ficam extintos os cargos em comissão no Órgão reestrutu- rado.
+**Art. 30** - Ficam extintos os cargos em comissão no Órgão reestruturado.
 
 **Art. 31** - A Assistência Jurídica do Gabinete Militar continuará sen do prestada pela Procuradoria Jurídica do Estado.
 

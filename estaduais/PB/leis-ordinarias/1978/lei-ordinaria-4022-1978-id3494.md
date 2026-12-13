@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA Novembro
 
-LEI N.° 4.022 , de 30 de de 19 78 Cria Comarcas, Varas, Ofí cios e Cargos, e dispõe sobre mate- ria vinculada ao Código de Organiza ção Judiciária do Estado.
+LEI N.° 4.022 , de 30 de de 19 78 Cria Comarcas, Varas, Ofí cios e Cargos, e dispõe sobre materia vinculada ao Código de Organiza ção Judiciária do Estado.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono e promulgo a seguinte Lei:
 
-**Art. 19** - Para atender às modificações estabeleci - das pelo Código de Organização Judiciária do Estado (Resolução 01/75, do Tribunal de Justiça da Paraíba), com as alterações cons- tantes da Resolução nº 01/78, do mesmo Tribunal, ficam criadas as Comarcas, as Varas, os Ofícios e os cargos, seguintes:
+**Art. 19** - Para atender às modificações estabeleci - das pelo Código de Organização Judiciária do Estado (Resolução 01/75, do Tribunal de Justiça da Paraíba), com as alterações constantes da Resolução nº 01/78, do mesmo Tribunal, ficam criadas as Comarcas, as Varas, os Ofícios e os cargos, seguintes:
 
 I - Na Comarca de João Pessoa:
 
@@ -33,9 +33,9 @@ c) Três (3) Cargos de Escrivão do Crime de 3a. Entrância;
 
 d) Três (3) Cargos de Escrivão Substituto do Crime, de 3a. Entrância;
 
-e) Uma (1) Vara Cível, denominada 7a. Vara Ci- vel;
+e) Uma (1) Vara Cível, denominada 7a. Vara Civel;
 
-f) Uma (1) Vara Cível, denominada Vara da Fa- zenda Publica e do Registro Publico;
+f) Uma (1) Vara Cível, denominada Vara da Fazenda Publica e do Registro Publico;
 
 g) Uma (1) Vara Civel denominada 2a. Vara de Família;
 
@@ -43,11 +43,11 @@ g) Uma (1) Vara Civel denominada 2a. Vara de Família;
 
 ESTADO DA PARAÍBA
 
-LEI NO 4.022, DE 30 DE novembro DE 1978 Cria Comarcas, Varas, OfI cios e Cargos, e dispõe sobre maté- ria vinculada ao Código de Organiza ção Judiciária do Estado.
+LEI NO 4.022, DE 30 DE novembro DE 1978 Cria Comarcas, Varas, OfI cios e Cargos, e dispõe sobre matéria vinculada ao Código de Organiza ção Judiciária do Estado.
 
 O Governador do Estado da Paraíba Faço saber que, de acordo com o art. 31, § 30 da Constituição do Estado, sanciono e promulgo a seguinte Lei:
 
-**Art. 10** - Para atender as modificações estabelecidas do pelo Código de Organização Judiciãria do Estado (Resolução n° 01/75, Tribunal de Justiça da Parałba), com as alterações constantes da Resolução nº 01/78, do mesmo Tribunal, ficam criadas as Comarcas, as Varas, os Ofi- cios e os cargos seguintes:
+**Art. 10** - Para atender as modificações estabelecidas do pelo Código de Organização Judiciãria do Estado (Resolução n° 01/75, Tribunal de Justiça da Parałba), com as alterações constantes da Resolução nº 01/78, do mesmo Tribunal, ficam criadas as Comarcas, as Varas, os Oficios e os cargos seguintes:
 
 I - Na comarca de João Pessoa:
 
@@ -55,9 +55,9 @@ a) Três (3) Varas Criminais, denominadas 4a.,5a. e 6a. Varas Criminais;
 
 b) Três (3) Cartórios do 49, 59 e 69 Oficios Crimi nais;
 
-c) Três (3) Cargos de Escrivão do Crime de 3a. en- trância;
+c) Três (3) Cargos de Escrivão do Crime de 3a. entrância;
 
-d) Três (3) Cargos de Escrivão Substituto do Cri- me, de 3a. entrância;
+d) Três (3) Cargos de Escrivão Substituto do Crime, de 3a. entrância;
 
 e) Uma (l) Vara Cível, denominada 7a. Vara Civel;
 
@@ -71,7 +71,7 @@ a) Duas (2) Varas Criminais, denominadas 4a. e 5a. Varas Criminais;
 
 b) Dois (2) Cartorios do 49 e 50 Ofícios Criminais;
 
-c) Dois (2) Cargos de Escrivão do Crime de 3a. en- trância;
+c) Dois (2) Cargos de Escrivão do Crime de 3a. entrância;
 
 2.
 
@@ -97,7 +97,7 @@ b) Dois (2) Cargos de Oficial de Justiça, n7 vel-10.
 
 V - Na Comarca de Patos:
 
-a) Duas (2) Varas, denominadas 3a. e 4a. Va- ras;
+a) Duas (2) Varas, denominadas 3a. e 4a. Varas;
 
 b) Um (1) Cartório do 40 Ofício;
 
@@ -117,13 +117,13 @@ c) Dois (2) Cargos de Juiz Substituto de 3a. entrância, símbolo PJ-2.
 
 **§ 19** - A instalação das Comarcas criadas neste artigo dar-se-ã quando comprovados os requisitos estabelecidos no artigo 80, da vigente Organização Judiciãria do Estado (Resolução no 03/70).
 
-**§ 20** - A criação dos cargos necessários ao fun- cionamento dos serviços judiciarios das comarcas referidas neste artigo, dependera de Mensagem de iniciativa do Chefe do Poder Exe- cutivo ao Legislativo Estadual, assim que o Tribunal de Justiça da Paraiba comprove a possibilidade da instalação.
+**§ 20** - A criação dos cargos necessários ao funcionamento dos serviços judiciarios das comarcas referidas neste artigo, dependera de Mensagem de iniciativa do Chefe do Poder Executivo ao Legislativo Estadual, assim que o Tribunal de Justiça da Paraiba comprove a possibilidade da instalação.
 
 **Art. 40** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João \* Pessoa, 30 de novembro de 1978; 900 da Proclamação da República. Dizia Tenste feto 1 GOVERNADOR Paula lullen: . ( Adgilton Coelho Costa )
 
 ESTADO DA PARAIBA
 
-LEI NQ 4.022 de 30 de Novembro de 1978. Cria Comarcas, Varas, Ofí- cios e Cargos, e dispõe sobre mate- ria vinculada ao Código de Organiza ção Judiciária do Estado.
+LEI NQ 4.022 de 30 de Novembro de 1978. Cria Comarcas, Varas, Ofícios e Cargos, e dispõe sobre materia vinculada ao Código de Organiza ção Judiciária do Estado.
 
 O Governador do Estado da Paraíba Faço saber que, de acordo com o art. 31,$ 38 da Constituição do Estado, sanciono e promulgo a seguinte Lei:
 
@@ -141,9 +141,9 @@ d) Três (3) Cargos de Escrivão Substituto do Cri me, de 3a. Entrância;
 
 e) Uma (1) Vara Cível, denominada la. Vara Civel
 
-f) Uma (1) Vara Civel, denoninada Vara da Fazen- da Públ ca e do Registro Publico;
+f) Uma (1) Vara Civel, denoninada Vara da Fazenda Públ ca e do Registro Publico;
 
-g) Uma (1) Vara Cível denominada 2a. Vara de Fa- mília;
+g) Uma (1) Vara Cível denominada 2a. Vara de Família;
 
 2.
 
@@ -151,7 +151,7 @@ h) Doze (12) Cargos de Oficial de Justiça,ní vel-11. I1 - Na Comarca de Campin
 
 a) Duas (2) Varas Criminais, denominadas 4a. e 5a. Varas Criminais;
 
-b) Dois (2) Cartórios do 49 e 58 Ofícios Cri- minais;
+b) Dois (2) Cartórios do 49 e 58 Ofícios Criminais;
 
 c) Dois (2) Cargos de Escrivão do Crime de 3a. Entrância;
 
@@ -159,21 +159,21 @@ d) Dois (2) Cargos de Escrivão substituto do Crime de 3a. Entrância;
 
 e) Uma (1) Vara Cível, denominada 4a. Vara Cí vel;
 
-f) Uma (1) Vara da Fazenda Publica, denomina- da 2a. Vara da Fazenda Pública;
+f) Uma (1) Vara da Fazenda Publica, denominada 2a. Vara da Fazenda Pública;
 
-g) Oito (8) Cargos de Oficial de Justiça, ní- vel-1l.
+g) Oito (8) Cargos de Oficial de Justiça, nível-1l.
 
 III - Na Comarca de Santa Rita:
 
 a) Uma (1) Vara, denominada 2a. Vara;
 
-b) Dois (2) Cargos de Oficial de Justiça, ní- vel-10;
+b) Dois (2) Cargos de Oficial de Justiça, nível-10;
 
 IV - Na Comarca de Cajazeiras:
 
 a) Uma (1) Vara, denominada 2a. Vara;
 
-b) Dois (2) Cargos de Oficial de Justiça, ní- vel-10;
+b) Dois (2) Cargos de Oficial de Justiça, nível-10;
 
 V - Na Comarca de Patos:
 
@@ -193,10 +193,10 @@ b) Quatro (4) Cargos de Juiz de Direito, sím bolo PJ-2;
 
 c) Dois (2) Cargos de Juiz Substituto de 3a. Entrância, símbolo PJ-2.
 
-**Art. 39** - Ficam criadas as Comarcas de Arara, Ima culada, incluído o Município de Mãe d'Água, Remígio, Santana dos Garrotes, incluído o Município de Nova Olinda, São Bento, São Ma- mede e São José de Lagôa Tapada, incluído o Município de Nazarezi nho, todas de la. Entrância.
+**Art. 39** - Ficam criadas as Comarcas de Arara, Ima culada, incluído o Município de Mãe d'Água, Remígio, Santana dos Garrotes, incluído o Município de Nova Olinda, São Bento, São Mamede e São José de Lagôa Tapada, incluído o Município de Nazarezi nho, todas de la. Entrância.
 
 **§ 19** - A instalação das Comarcas criadas neste ar tigo dar-se-a quando comprovados os requisitos estabelecidos no artigo 89, da vigente Organização Judiciária do Estado (Resolução nº 03/70). 01/75
 
-**§ 29** - A criação dos cargos necessários ao funcio namento dos serviços judiciarios das comarcas referidas neste ar- tigo, dependera de Mensagem de iniciativa do Chefe do Poder Exe- cutivo ao Legislativo Estadual, assim que o Tribunal de Justiça da Paraiba comprove a possibilidade da instalação.
+**§ 29** - A criação dos cargos necessários ao funcio namento dos serviços judiciarios das comarcas referidas neste artigo, dependera de Mensagem de iniciativa do Chefe do Poder Executivo ao Legislativo Estadual, assim que o Tribunal de Justiça da Paraiba comprove a possibilidade da instalação.
 
 **Art. 49** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 30 de novembro de 1978; 900 da Proclamação da República. GOVERNADOR ( Adailton Coelho Costa )

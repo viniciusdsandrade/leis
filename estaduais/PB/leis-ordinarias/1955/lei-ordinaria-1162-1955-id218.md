@@ -23,4 +23,4 @@ O Governador do Estado da Paraba, Faço saber que o Poder Legislativo decreta eu
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 19-garço-1955 SECRETÁRIO DO GOVÊRNO
 
-Não é aconselhável, no momento em que o Estado se encontra sobrecarregado de compromissos de ordem financeira, ai car com cutras despesas que venham agravar a situação do Tesouro. A subvenção em causa, a despeito da simpatia que merece do Executivo, poderá aguardar melhor ensêjo. •volva-se à Assembléia para os fins previs- tos no $ 30 do mesmo artigo. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 16 de março de 1955, 679 da Proclamação da República.
+Não é aconselhável, no momento em que o Estado se encontra sobrecarregado de compromissos de ordem financeira, ai car com cutras despesas que venham agravar a situação do Tesouro. A subvenção em causa, a despeito da simpatia que merece do Executivo, poderá aguardar melhor ensêjo. •volva-se à Assembléia para os fins previstos no $ 30 do mesmo artigo. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 16 de março de 1955, 679 da Proclamação da República.

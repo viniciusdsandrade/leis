@@ -23,7 +23,7 @@ Que denomina de "Dr. AMÉRICO MAIA DE VASCONCELOS", o Hospital Dis trital de Cat
 
 Faço saber que o Poder Legislativo decreta e eu
 
-**Art. 19** - Fica denominado de HOSPITAL DISTRITAL "DR. AMÉRICO MAIA DE VASCONCELOS", o Hospital Distrital de Catolé do Ro- cha.
+**Art. 19** - Fica denominado de HOSPITAL DISTRITAL "DR. AMÉRICO MAIA DE VASCONCELOS", o Hospital Distrital de Catolé do Rocha.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua
 

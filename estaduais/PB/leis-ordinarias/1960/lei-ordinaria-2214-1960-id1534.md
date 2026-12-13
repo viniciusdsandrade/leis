@@ -19,10 +19,10 @@ GOVÊRNO DA PARAÍBA de 1960 de Fevereiro
 
 LEI N. 2.214 de 12 do abertura Autoriza a crédito de Cr$ 58.200,00 para o s fins que especifica.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito de Cr$ 58.200,00 (cinquenta e oito mil e duzentos cru- zeiros) destinado à dotação de um cargo de Veterinário Chefe, Pa drão "p', e de um cargo de Veterinário Ajudante, Padrão "N' ‚cr1 ados pela Lei nº 282, de 20 de Dezembro de 1948 e lotados no Ser viço de Defesa Sanitária Animal, subordinado à Secretaria da A- gricultura, Indústria e Comércio.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito de Cr$ 58.200,00 (cinquenta e oito mil e duzentos cruzeiros) destinado à dotação de um cargo de Veterinário Chefe, Pa drão "p', e de um cargo de Veterinário Ajudante, Padrão "N' ‚cr1 ados pela Lei nº 282, de 20 de Dezembro de 1948 e lotados no Ser viço de Defesa Sanitária Animal, subordinado à Secretaria da A- gricultura, Indústria e Comércio.
 
-**Art. 2º** - Esta Lei vigorará a partir de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 12 de Fevereiro de 1960; 71º da Progiamação da República. мис
+**Art. 2º** - Esta Lei vigorará a partir de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes soa, 12 de Fevereiro de 1960; 71º da Progiamação da República. мис
 
 PUBLLADO NO D.O. 10 60 m 14 / 2

@@ -169,7 +169,7 @@ IV - orientar e çontro]u' o respectivo Fundo Estadual do Trabalho de Ror'Rima-F
 
 incluindo sua gestão patrírnonial, envolvendo i} recuperação de créditos e a alienação de bens e direitos;
 
-V - elaborar c aprovar seu Regimento Interno, observando- se os critérios da Resolução CODEFAT que trata do funcionamento dos Conselhos;
+V - elaborar c aprovar seu Regimento Interno, observando-se os critérios da Resolução CODEFAT que trata do funcionamento dos Conselhos;
 
 VI - exercer a fiscalização dos recursos financeiros destinados ao SINE dGpositildas om conta especial de titularidade do Fundo llstadual do Trabalho de Roraima- FET/lIR;
 

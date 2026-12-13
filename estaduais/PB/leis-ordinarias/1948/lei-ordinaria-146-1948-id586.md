@@ -21,9 +21,9 @@ LEI N. 146 de 15 de OUTUBRO de 1948 Concede um auxílio de ---\* e o cada ente d
 
 O Governador do Estado da Paraba,: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte lei :
 
-**Art. 1°** - Fica concedida a cada uma das socie- dades "União Beneficente de Artistas e Operários' e "Cíí culo Católico", da cidade de Patos, o auxílio de cinco mil cruzeiros (€ 5.000,00).
+**Art. 1°** - Fica concedida a cada uma das sociedades "União Beneficente de Artistas e Operários' e "Cíí culo Católico", da cidade de Patos, o auxílio de cinco mil cruzeiros (€ 5.000,00).
 
-**Art. 22** - O auxílio de que trata o artigo an- terior será incluido no orçamento de 1949, em cujo exerci- cio terá vigência.
+**Art. 22** - O auxílio de que trata o artigo anterior será incluido no orçamento de 1949, em cujo exercicio terá vigência.
 
 **Art. 3°** - Revogam-se as disposições em contrá rio. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 15 de outubro de 1948; 602 da Proclamação da República. 8400 Усилити е мер =CCT=
 

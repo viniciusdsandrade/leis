@@ -31,7 +31,7 @@ O PRESIDENTE DA MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS, n
 
 **Art. 4.º** A fiscalização e a aplicação de multas serão de responsabilidade de órgãos e instituições estaduais, determinados pelo Poder Executivo.
 
-**Art. 5.º** Para melhor utilização dos valores arrecadados com multas, o Pode Executivo poderá reverter parte de tais montantes para o custeio de programas e ações de prevenção e conscientização sobre este tema e apoio a entidades e projetos voltados para o bem- estar animal, com preferência para a cidade em que ocorreu o atropelamento.
+**Art. 5.º** Para melhor utilização dos valores arrecadados com multas, o Pode Executivo poderá reverter parte de tais montantes para o custeio de programas e ações de prevenção e conscientização sobre este tema e apoio a entidades e projetos voltados para o bem-estar animal, com preferência para a cidade em que ocorreu o atropelamento.
 
 **Art. 6.º** O Poder Executivo poderá regulamentar a presente Lei para a sua fiel execução.
 

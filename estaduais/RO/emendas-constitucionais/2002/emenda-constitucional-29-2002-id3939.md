@@ -21,7 +21,7 @@ EMENDA CONSTITUCIONAL N° 029/2002
 
 Acrescenta dispositivos à Constituição Estadual.
 
-A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte emenda ao texto consti- tucional:
+A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIV A DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte emenda ao texto constitucional:
 
 **Art. 1°** Fica acrescentado o § 13 ao artigo 24 da Constituição Estadual, com a seguinte redação:
 

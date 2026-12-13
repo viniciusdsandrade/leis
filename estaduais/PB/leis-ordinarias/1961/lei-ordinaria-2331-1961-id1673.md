@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N. 2.331 de 8 de Agôsto de 19 61 Autoriza o Govêrno do Estado a assumir responsabilida de solidária de empréstimo aver cintraido pela Prefeitura Muni- cipal de Isperança.
+LEI N. 2.331 de 8 de Agôsto de 19 61 Autoriza o Govêrno do Estado a assumir responsabilida de solidária de empréstimo aver cintraido pela Prefeitura Municipal de Isperança.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e en sanciono a seguinte Lei:
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a assumir a responsabilidade solidária de empréstimo, até o montante de (r. 5.000.000,00 (cinco milhões de cruzeiros), a ser contraido pela Prefeitura Municipal de Esperança, com a Caixa Econômica Federal ou com qualquer outro estabelecimento de crédito.
 
-**Art. 2º** - 0 empréstimo de que trata o artigo anterior te- rá aplicação exclusiva na execução da construção de um Mercado Fú blico no nunicípio de Esperança, e para o qual, por lei municipal, será oferecido em parcela a ser ajustada, da quota prevista no §49 do artigo 15, da Constituição da Repúblico.
+**Art. 2º** - 0 empréstimo de que trata o artigo anterior terá aplicação exclusiva na execução da construção de um Mercado Fú blico no nunicípio de Esperança, e para o qual, por lei municipal, será oferecido em parcela a ser ajustada, da quota prevista no §49 do artigo 15, da Constituição da Repúblico.
 
 **Art. 31** - Esta bei entrará em vigor na data de sua publi cação, ficando revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Fessoa, de Agôsto de 1961; 728 da Proclamação da República,
 

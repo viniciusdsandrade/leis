@@ -199,7 +199,7 @@ Lei e no respectivo regulamento.
 
 ##### Seção I Das Organizações Sociais
 
-Art. 7°, As pessoas jurídicas de direito privado, sem fins econorrucos e/ou lucrativos, cujas atividades sejam dirigidas à promoção ou à execução de políticas públicas e das atividades públicas não- exclusivas definidas no artigo 3° desta Lei, poderão se habilitar à titulação como Organização Social - OS, para fins de assunção e execução, tão somente no seu âmbito de atuação, de atividades e serviços atualmente desempenhados por órgãos públicos e entidades vinculadas ao Poder Público Estadual, desde que comprovem o registro de seu ato constitutivo e atendam os seguintes requisitos:
+Art. 7°, As pessoas jurídicas de direito privado, sem fins econorrucos e/ou lucrativos, cujas atividades sejam dirigidas à promoção ou à execução de políticas públicas e das atividades públicas não-exclusivas definidas no artigo 3° desta Lei, poderão se habilitar à titulação como Organização Social - OS, para fins de assunção e execução, tão somente no seu âmbito de atuação, de atividades e serviços atualmente desempenhados por órgãos públicos e entidades vinculadas ao Poder Público Estadual, desde que comprovem o registro de seu ato constitutivo e atendam os seguintes requisitos:
 
 I - natureza social de seus objetivos relativos à respectiva área de atuação;
 
@@ -445,7 +445,7 @@ CAP.ÍTULO VI DOS INSTRUMENTOS DE DESCENTRALIZAÇÃO
 
 ##### Seção I Do Contrato de Gestão
 
-**Art. 21.** A execução das atividades públicas não-exclusivas, por meio de organizações sociais, dar- se-á mediante contrato de gestão, firmado entre o Poder Público e a organização assim titulada, por acordo de vontades, que discriminará as.atribuições, responsabilidades e obrigações das partes. ,//, /' /' /) , /// (V /// . < (
+**Art. 21.** A execução das atividades públicas não-exclusivas, por meio de organizações sociais, dar-se-á mediante contrato de gestão, firmado entre o Poder Público e a organização assim titulada, por acordo de vontades, que discriminará as.atribuições, responsabilidades e obrigações das partes. ,//, /' /' /) , /// (V /// . < (
 
 c
 
@@ -885,9 +885,9 @@ No art. 47 da Lei n° 3.122, de 10 de julho de 2013, publicada no Diário Oficia
 
 Onde se lê:
 
-"Art. 47. A formação de parceria para execução descentralizada de atividades, por meio de convênio, contrato de gestão ou termo de parceria, com entidades priva- das sem fins lucrativos, executadas as provenientes de emenda parlamentar, deve- rá ser precedida de chamamento público ou concurso de projetos a ser realizado por órgão ou entidade concedente, visando à seleção de projetos ou entidades que tomem eficaz o objeto do ajuste."
+"Art. 47. A formação de parceria para execução descentralizada de atividades, por meio de convênio, contrato de gestão ou termo de parceria, com entidades privadas sem fins lucrativos, executadas as provenientes de emenda parlamentar, deverá ser precedida de chamamento público ou concurso de projetos a ser realizado por órgão ou entidade concedente, visando à seleção de projetos ou entidades que tomem eficaz o objeto do ajuste."
 
-Leia-se: "Art. 47. A formação de parceria para execução descentralizada de atividades, por ' meio de convênio, contrato de gestão ou termo de parceria, com entidades priva- das sem fins lucrativos, excetuadas as provenientes de emenda parlamentar, deve- rá ser precedida de chamamento público ou concurso de projetos, a ser realizado por órgão ou entidade concedente, visando à seleção de projetos ou entidades que tomem eficaz o objeto do ajuste."
+Leia-se: "Art. 47. A formação de parceria para execução descentralizada de atividades, por ' meio de convênio, contrato de gestão ou termo de parceria, com entidades privadas sem fins lucrativos, excetuadas as provenientes de emenda parlamentar, deverá ser precedida de chamamento público ou concurso de projetos, a ser realizado por órgão ou entidade concedente, visando à seleção de projetos ou entidades que tomem eficaz o objeto do ajuste."
 
 - ----
 

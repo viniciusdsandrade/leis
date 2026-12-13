@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.joaquimtavora.pr.leg.br/norma/1062"
 fonte_texto: "https://sapl.joaquimtavora.pr.leg.br/media/sapl/public/normajuridica/2018/1062/lei_complementar_011_-_regime_disciplinar_servidores_publicos.pdf"
 sha256_fonte: "237abcf1287b722c0904ee5eff0c2c7394ca14dc39db7330201537d2898f096f"
-sha256_texto: "aff549b2806abab5e92156218d209f067b243c4266bacfb06804e84dd5696fe0"
+sha256_texto: "1baa4c6f8626cd0882d8cad8a0fe2f996e0073a750092c331b482a6a4184f3d6"
 baixado_em: "2026-10-20"
 ---
 
@@ -91,7 +91,7 @@ II - recusar fé a documentos públicos;
 
 III - opor resistência injustificada ao andamento de documento, processo ou execução de serviço;
 
-IV - promover manifestações de apreço ou desapreço dentro da repartição ou tornar- se solidário com elas;
+IV - promover manifestações de apreço ou desapreço dentro da repartição ou tornar-se solidário com elas;
 
 V - coagir ou aliciar subordinados ou companheiros de trabalho no sentido de filiar ou desfiliarem-se a associação profissional, sindical ou a partido político;
 

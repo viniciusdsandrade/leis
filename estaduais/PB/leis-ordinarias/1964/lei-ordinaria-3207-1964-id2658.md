@@ -25,14 +25,14 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Parágrafo único** - A Secção de Estatística a que alude êste artigo, é a que consta no Capítulo próprio, § 5º, dos Orçamentos do Estado pa ra os exercícios de 1932, 1933, 1934 e 1935.
 
-**Art. 2º** - Só poderão fazer jús às vantagens do artigo prece- dente, os servidores, inclusive os alcançados pela Lei n° 2.624, de 15 de de - zembro de 1961, que contarem, na data da publicação desta, mais de trinta e cinco (35) anos de serviços prestados ao Estado, com pelo menos dois (2) anos de exercício na mesma Secretaria, ou mais de vinte e cinco (25) anos de servi- ços prestados ao Estado, ininterruptamente, com pelo menos três (3) anos de
+**Art. 2º** - Só poderão fazer jús às vantagens do artigo precedente, os servidores, inclusive os alcançados pela Lei n° 2.624, de 15 de de - zembro de 1961, que contarem, na data da publicação desta, mais de trinta e cinco (35) anos de serviços prestados ao Estado, com pelo menos dois (2) anos de exercício na mesma Secretaria, ou mais de vinte e cinco (25) anos de serviços prestados ao Estado, ininterruptamente, com pelo menos três (3) anos de
 
 - 2 - exercício naquele órgão da Fazenda, mesmo que já se encontrem na inatividade (Lei n° 1.851, de 10 de setembro de 1958).
 
-**Parágrafo único** - É, ainda, condição indispensável que os servidores enquadrados neste artigo tenham ocupado, durante tôdo o período da atividade, cargos de atribuições profissionais semelhantes, correlatas ou a- fins às do cargo exercido na aludida Secção quanto à natureza e ao ramo de co - nhecimentos inerentes ao seu desempenho.
+**Parágrafo único** - É, ainda, condição indispensável que os servidores enquadrados neste artigo tenham ocupado, durante tôdo o período da atividade, cargos de atribuições profissionais semelhantes, correlatas ou afins às do cargo exercido na aludida Secção quanto à natureza e ao ramo de co - nhecimentos inerentes ao seu desempenho.
 
 **Art. 3º** - Passam a integrar o Quadro a que se refere o art. 19, da Lei n° 2.684, de 23 de dezembro de 1961, os dois (2) cargos isolados de correntes da Lei nº 2.624, de 15 de dezembro de 1961, respeitado o dispôsto no caput do art. 3º, do Decreto nº 2.899, de 28 de junho de 1962, cujo parágra fo único fica assim redigido: "Parágrafo único - Na impossibilidade do total cum primento da exigência estabelecida neste artigo, o provimento dos aludidos cargos far-se-á a critério do Govêrnador do Estado, en - quanto não entrar em vigor o enquadramento previsto na Lei de Clas sificação dos Cargos do Poder Executivo, ora em estudoồỊịi
 
 **Art. 4º** - O órgão competente da Secretaria dos Negócios da Administração apostilará os títulos dos funcionários atingidos por esta Lei.
 
-**Art. 5º** - Revogadas as disposições em contrário, a presen- te Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de novembro de 1964; ano 769 da Proclamação da Repúblio
+**Art. 5º** - Revogadas as disposições em contrário, a presente Lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de novembro de 1964; ano 769 da Proclamação da Repúblio

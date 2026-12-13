@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA ASSEMBLÉIA LEGISLATIVA Casa de Epitácio Pessoa João Pessoa - Pb.
 
-LEI N° 4.418 DE 30 DE AGOSTO DE 1982 Reconhece de utilidade pública a PUNDA ÇÃO BENTO FERREIRA DE ALENCAR mantene- dora do Hospital e Maternidade MARIA ' GOMES DE OLIVEIRA da cidade de Brejo do Cruz, Pb, e dá outras providências .
+LEI N° 4.418 DE 30 DE AGOSTO DE 1982 Reconhece de utilidade pública a PUNDA ÇÃO BENTO FERREIRA DE ALENCAR mantenedora do Hospital e Maternidade MARIA ' GOMES DE OLIVEIRA da cidade de Brejo do Cruz, Pb, e dá outras providências .
 
 O Presidente da Assembléia Legislativa faz saber que Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a PUNDA- ÇÃO BENTO FERREIRA DE ALENCAR, mantenedora do Hospital e Mater- nidade MARIA GOMES DE OLIVEIRA, localizada na chade de Brejo do Cruz, deste Estado.
+**Art. 19** - Fica reconhecida de utilidade pública a PUNDA- ÇÃO BENTO FERREIRA DE ALENCAR, mantenedora do Hospital e Maternidade MARIA GOMES DE OLIVEIRA, localizada na chade de Brejo do Cruz, deste Estado.
 
 **Art. 2º** - Revogam-se as disposições em contrário.
 

@@ -18,11 +18,11 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002454
 
-- Programa Federal de Desregulamentacao - Decreto n. 99.179, de 15.03.90 - Coo- perativas de Credito - Eleicao de Mem- bros de Orgaos Estatutarios - Instrucao de Processos - Institui modelo de de- claracao.
+- Programa Federal de Desregulamentacao - Decreto n. 99.179, de 15.03.90 - Cooperativas de Credito - Eleicao de Membros de Orgaos Estatutarios - Instrucao de Processos - Institui modelo de declaracao.
 
 O processo de eleicao de membros de orgaos estatuta- rios de cooperativas de credito, na forma da legislacao e normativos vigentes, alem da documentacao prevista no MNI - 9-2-2 1/4, deve ser instruido com declaracao firmada por administrador(es), no efetivo exercicio da funcao, observado o modelo anexo.
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 09 de maio de 1994.
 
@@ -38,21 +38,21 @@ DECLARAMOS, sob as penas da lei, para fins de aprova- cao dos atos deliberados n
 
 I- a assembleia foi convocada com antecedencia minima de 10 (dez) dias, de forma triplice e cumulativa, atraves de:
 
-a) editais afixados em locais apropriados das depen- dencias comumente mais frequentadas pelos associados;
+a) editais afixados em locais apropriados das dependencias comumente mais frequentadas pelos associados;
 
 b) publicacao em jornal de circulacao regular;
 
-c) comunicacao aos associados por intermedio de circu- lares;
+c) comunicacao aos associados por intermedio de circulares;
 
-II- a ata da assembleia foi transcrita integralmente no livro proprio e esta assinada pela mesa e pela comissao designada pe- la assembleia;
+II- a ata da assembleia foi transcrita integralmente no livro proprio e esta assinada pela mesa e pela comissao designada pela assembleia;
 
 III- foram fielmente observadas as disposicoes legais e regulamentares atinentes ao "quorum" de instalacao e ao de delibe- racao da assembleia realizada;
 
-IV- nao existe parentesco, ate o segundo grau, em li- nha reta ou colateral, entre os integrantes do grupo compreendido pe- los eleitos e pelos membros ja componentes dos orgaos estatutarios;
+IV- nao existe parentesco, ate o segundo grau, em linha reta ou colateral, entre os integrantes do grupo compreendido pelos eleitos e pelos membros ja componentes dos orgaos estatutarios;
 
 V- os conjuges dos eleitos nao participam de quaisquer orgaos da cooperativa;
 
-VI - os eleitos para o conselho fiscal nao mantem vin- culo empregaticio com os proprios administradores; e
+VI - os eleitos para o conselho fiscal nao mantem vinculo empregaticio com os proprios administradores; e
 
 VII- os eleitos preenchem os requisitos estabelecidos na Resolucao n. 1.763, de 31.10.90.
 
@@ -60,4 +60,4 @@ VII- os eleitos preenchem os requisitos estabelecidos na Resolucao n. 1.763, de 
 
 Cidade, dia mes e ano
 
-Nome, cargo e Assinatura(s) do(s) Administra- dor(es)
+Nome, cargo e Assinatura(s) do(s) Administrador(es)

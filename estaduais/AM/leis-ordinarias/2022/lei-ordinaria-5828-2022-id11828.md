@@ -199,7 +199,7 @@ V – Secretaria Executiva, composta pelo Secretário Executivo e demais servido
 
 **§ 1º** A presidência e a vice-presidência do CEDCA serão exercidas paritariamente e preferencialmente de forma alternada por representante do Poder Público Estadual e por representante da sociedade civil, para cumprir mandato de dois anos, podendo ser reconduzidas por mais dois anos por deliberação do Plenário.
 
-**§ 2º** No caso de substituição de conselheiros que exerçam a presidência ou a vice- presidência do CEDCA/AM, o respectivo segmento indicará o substituto para conclusão do mandato.
+**§ 2º** No caso de substituição de conselheiros que exerçam a presidência ou a vice-presidência do CEDCA/AM, o respectivo segmento indicará o substituto para conclusão do mandato.
 
 **§ 3º** As atribuições e competências da Mesa Diretora do CEDCA/AM constarão do regimento interno.
 

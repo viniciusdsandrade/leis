@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campodotenente.pr.leg.br/norma/132"
 fonte_texto: "https://sapl.campodotenente.pr.leg.br/media/sapl/public/normajuridica/2023/132/diario_projeto_17.pdf"
 sha256_fonte: "aa5a579004009510f5d837063fcb72dd7317b9b460f15d785388e7dbe7ea0b90"
-sha256_texto: "af7153d06e7a7e71e845bf45c09ef54a9f0b51801ab818bc195e8fe994950c2f"
+sha256_texto: "855bb6f20fee69d43d6780d7b2b48fad737770eae4125f4562034df34bddcb29"
 baixado_em: "2026-10-20"
 ---
 
@@ -147,7 +147,7 @@ IV – For condenado em sentença irrecorrível, por crime ou contravenção pen
 
 **Art. 16** – Os recursos do Fundo Municipal de Proteção e Defesa dos Animais serão destinados, principalmente, a ações, programas e projetos que contemplem os seguintes objetivos:
 
-I – Resgate e recuperação de animais abandonados, vítimas de maus- tratos ou que se encontrem em situações de risco em virtude de catástrofes naturais ou em decorrência de atos humanos;
+I – Resgate e recuperação de animais abandonados, vítimas de maus-tratos ou que se encontrem em situações de risco em virtude de catástrofes naturais ou em decorrência de atos humanos;
 
 II – Atividades profissionais de consultas, medicamentos, tratamentos, cirurgias veterinárias e no controle populacional de animais domésticos, especialmente de cães e gatos;
 

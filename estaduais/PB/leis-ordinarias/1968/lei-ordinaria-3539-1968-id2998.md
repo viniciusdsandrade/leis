@@ -21,7 +21,7 @@ LEI N.° 3.539, , de 20 de de 1968 junho Dá denominação a Grupo Riscolar loca
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 19** - Fica denominado Grupo Escolar "Artur Vilarim", o esta- belecimento de ensino primário localizado no nistrito de "Riacho de Santo intô - nio", do município de boqueirão.
+**Art. 19** - Fica denominado Grupo Escolar "Artur Vilarim", o estabelecimento de ensino primário localizado no nistrito de "Riacho de Santo intô - nio", do município de boqueirão.
 
 **Art. 20** - Esta lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Covêmo do Estado da Parafha, em João Pessoa, 20 de junho de 1968; 800 da Proclamação da república.
 

@@ -19,11 +19,11 @@ GOVERNO DA PARAIBA LEl N. 2.061 de 24 de Abril de 1959 De nova redação e dispo
 
 O Governador do Estado da Paraíba: Pago saber que o Poder Legislativo decreta e eu ronci ono a peguinte Dei:
 
-**Art. 19** - O artico 10 da Dei nº 1.920, de 14 de Acos- to de 1958, passa a tor a seguinte relação: "O atual ocupante de circo publico de carreira, em capiter interino, será efetivado no respectivo car se enrenentar os seguintes requisitos: CO,
+**Art. 19** - O artico 10 da Dei nº 1.920, de 14 de Acosto de 1958, passa a tor a seguinte relação: "O atual ocupante de circo publico de carreira, em capiter interino, será efetivado no respectivo car se enrenentar os seguintes requisitos: CO,
 
 a) - irova de que tem cinco (5) anos de exerelei o no congo ou conte dez (10) anor de ininterminte sor vico publico rrentado do Intedo, tomando-so como bane r do arvico, os ricrositivos -›t. 19 9 constantes dor 29, 95.3 de 5 de Nove bro de 1052 CC0 neto: cos divin de Ra ndo). 1rt. 20 - Sone lee sincioné - Tei, 1058, rio cujo tempo de sorviço em de
 
-o ae da publica- ção da Lei n° 1.828, estêja enquadrado n ene
+o ae da publicação da Lei n° 1.828, estêja enquadrado n ene
 
 artigo interior.
 

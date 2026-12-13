@@ -61,21 +61,21 @@ I - Gratificação c) Gerência de Arqui- GFS-2 II 0 45 especializada, devi- de 
 
 d) Gerência de Admi - Conselho respectivo nistração..................06
 
-e) Qualquer especiali- dade.........................20
+e) Qualquer especialidade.........................20
 
-a) Assistente de Al- moxarifado...........01
+a) Assistente de Almoxarifado...........01
 
 b) Assistente de Pa-
 
-II - Gratificação trimônio................01 Ensino Médio de Função Ope- GFO-3 III c) Assistente de Pro- 0 10 Completo racional tocolo Administrati- vo..........................02
+II - Gratificação trimônio................01 Ensino Médio de Função Ope- GFO-3 III c) Assistente de Pro- 0 10 Completo racional tocolo Administrativo..........................02
 
-d) Assistente de Ple- nário......................06
+d) Assistente de Plenário......................06
 
 III - Função a) Assistente de Agen- Ensino Médio FG-2 - 0 6 Gratificada 2 damento....................01 Completo
 
-b) Assistente de Dis- tribuição..................01
+b) Assistente de Distribuição..................01
 
-c) Assistente de Ajui- zamento...................04
+c) Assistente de Ajuizamento...................04
 
 IV- Função Gratificada de Assistente Técnico de Assistente Bacharel em FG-ATJEF - Juiz de Entrância 0 40 Técnico de Juiz Direito Final de Entrância Final Bacharel em
 

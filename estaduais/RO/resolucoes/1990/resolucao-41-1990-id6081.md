@@ -19,17 +19,17 @@ ASSEMBLÉIA LEGISLATIVA
 
 RESOLUÇÃO Nº 41
 
-Institui Programa Emergencial de Contenção de Despesas do Poder Legislativo, e dá outras provi- dências.
+Institui Programa Emergencial de Contenção de Despesas do Poder Legislativo, e dá outras providências.
 
 A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDONIA, aprovou e eu promulgo a seguinte Resolução:
 
-**Art. 1º** - Fica suspensa pelo prazo de 90(noven- ta) dias a concessão de qualquer passagem, diárias, despesas de hospedagem, locação de veículos e aeronaves, e quaisquer outras despesas análogas, salvo em extrema necessidade.
+**Art. 1º** - Fica suspensa pelo prazo de 90(noventa) dias a concessão de qualquer passagem, diárias, despesas de hospedagem, locação de veículos e aeronaves, e quaisquer outras despesas análogas, salvo em extrema necessidade.
 
-**Art. 2º** - O consumo de combustível fica restri- to as atividades essenciais ao pleno funcionamento da Casa, ficando o seu controle a cargo da Diretoria Geral.
+**Art. 2º** - O consumo de combustível fica restrito as atividades essenciais ao pleno funcionamento da Casa, ficando o seu controle a cargo da Diretoria Geral.
 
 **Art. 3º** - Esta Resolução entra em vigor na data de sua publicação.
 
-**Art. 4º** - Revogam-se as disposições em contrá- rio.
+**Art. 4º** - Revogam-se as disposições em contrário.
 
 ASSEMBLÉIA LEGISLATIVA, 25 de setembro de 1991.
 

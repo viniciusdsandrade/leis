@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.• 4.082, DE 30 DE JULHO DE 19 79. Autoriza criar uma Escola de 1° Gráu e dá outras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 1°** - Fica o Poder Executivo autorizado a criar na Colônia Agrícola de Camaratuba, uma Escola de 1º Gráu, de 1ª. Categoria.
 

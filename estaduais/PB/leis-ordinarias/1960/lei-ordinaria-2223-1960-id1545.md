@@ -19,9 +19,9 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.223 de 16 de de 1960 Março Assegura ao servidor pú blice de Estado, adicionar ao seu tem po de serviço, • exercicio de ativida de no Conselho da Ordem dos Advogades de Brasil.
 
-O Governador do Estado da Paraíba: Faço saber que • Peder Legislativo decreta e eu sancione a se- guinte Lei:
+O Governador do Estado da Paraíba: Faço saber que • Peder Legislativo decreta e eu sancione a seguinte Lei:
 
-**Art. 1º** - Fica assegurado ao servidor público de Estado • di- reito de, ao seu tempo de serviço, acrescentar, cumulativamente ou não, co- mo se federal fôsse, para todos os efeitos, • tempo durante o qual tenha si de membro do Conselho da Ordem dos Advogados do Brasil, Secção da Paraíba, por se tratar de Órgão Autônomo do Serviço Público Federal, de atividade não remunerada.
+**Art. 1º** - Fica assegurado ao servidor público de Estado • direito de, ao seu tempo de serviço, acrescentar, cumulativamente ou não, como se federal fôsse, para todos os efeitos, • tempo durante o qual tenha si de membro do Conselho da Ordem dos Advogados do Brasil, Secção da Paraíba, por se tratar de Órgão Autônomo do Serviço Público Federal, de atividade não remunerada.
 
 **Art. 2º** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Ipão Pessoa, 16 de Março de 1960, 72º da Proclamação da República. неам
 

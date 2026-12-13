@@ -17,13 +17,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N.º 5.587 , de 20 de maio de 19 92
 
-Reconhece de Utilidade Pública o Gru- po Verde de Ecologia e de Preservação Ambiental, e dá outras providências .
+Reconhece de Utilidade Pública o Grupo Verde de Ecologia e de Preservação Ambiental, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 Art. lQ - Fica reconhecido de utilidade pública o Grupo Verde de Ecologia e de Preservação Ambiental, com sede e foro no município de Piancó, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 

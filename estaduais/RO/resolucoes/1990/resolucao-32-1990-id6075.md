@@ -263,7 +263,7 @@ Capítulo único - DOS SERVIÇOS DA ADMINISTRAÇÃO 257 a 259
 
 ### Título XII - DAS DISPOSIÇÕES DIVERSAS .
 
-#### Capítulo I - DA POSSE DO GOVERNADOR E DO VICE- GOVERNADOR 265 a 267
+#### Capítulo I - DA POSSE DO GOVERNADOR E DO VICE-GOVERNADOR 265 a 267
 
 Capítulo 11 - DO PROCESSO NOS CRIMES DE RESPON SABILIDADE DO GOVERNADOR, DO VI CE-GOVERNADOR E DE SECRETÁRIOS DE ESTADO. ...... ............ ...... .. 268
 
@@ -409,7 +409,7 @@ XVIII - deliberar conclusivamente, em grau de recurso, sobre decisões relativas
 
 XIX - prestar, anualmente, as contas do Po der Legislativo, nos termos da legislação.
 
-**Art. 12** - Os membros da Mesa Diretora reunir- se-ão, obrigatoriamente uma vez por mês, e sempre que necessa rio, com a presença da maioria de seus membros e suas delibe rações serão tomadas por maioria de votos, cabendo recursos para o plenário. Parágrafo Gnico - Todas as propostas relativas aos serviços da Assembléia, ou sobre seu pessoal, só serão submetidas à deliberação do Plenário, com parecer da Mesa Di retora, que terá, para tal fim, o prazo improrrogável de 10 (dez) dias.
+**Art. 12** - Os membros da Mesa Diretora reunir-se-ão, obrigatoriamente uma vez por mês, e sempre que necessa rio, com a presença da maioria de seus membros e suas delibe rações serão tomadas por maioria de votos, cabendo recursos para o plenário. Parágrafo Gnico - Todas as propostas relativas aos serviços da Assembléia, ou sobre seu pessoal, só serão submetidas à deliberação do Plenário, com parecer da Mesa Di retora, que terá, para tal fim, o prazo improrrogável de 10 (dez) dias.
 
 -
 
@@ -619,7 +619,7 @@ ASSEMBLÉ:IA LEGISLATIV A
 
 **Art. 24** - As Comissões da Assembléia poderão contar com serviço de assistência técnica, constituído de elementos contratados nos termos da legislação vigente ou re quisitados de órgãos do Estado.
 
-**Art. 25** - As Comissões Permanentes organizar- se-ao dividindo-se o número de membros da Assembléia pelo nu mero de membros de cada Comissão e número de Deputados de ca da Partido pelo quociente assim obtido. O quociente final r~ presentará o número de lugares a que tem direito cada Parti do.
+**Art. 25** - As Comissões Permanentes organizar-se-ao dividindo-se o número de membros da Assembléia pelo nu mero de membros de cada Comissão e número de Deputados de ca da Partido pelo quociente assim obtido. O quociente final r~ presentará o número de lugares a que tem direito cada Parti do.
 
 **Art. 26** - O Suplente de Deputado não poderá ser eleito para a Presidência ou Vice-presidência de Comissão.
 
@@ -1029,7 +1029,7 @@ ASSEMBLÉIA LEG ISLATIV A
 
 ##### Seção V Da Vacância
 
-**Art. 82** - As vagas, na Assembléia, verificar- se-ao em virtude de:
+**Art. 82** - As vagas, na Assembléia, verificar-se-ao em virtude de:
 
 I - falecimento; 11 - renúncia; 111 - perda de mandato.
 
@@ -1103,7 +1103,7 @@ b) facultar ao réu ou seu defensor o oferecimento de alegações orais ou escri
 
 c) oferecer parecer prévio, em 24(vin te e quatro) horas, sobre a manutenção ou não da prisão, pro pondo o projeto de resolução respectivo, que será submetido até a sessão seguinte à deliberação do Plenário, pelo voto se creto da maioria de seus membros;
 
-d) em qualquer hipótese, prosseguir- se-a na forma dos incisos subseqnentes para a autorização, ou nao, da formação de culpa; 11 - na Comissão de Constituição e Justiça sera fornecida cópia do pedido de licença ao Deputado, que terá o prazo de 15 (quinze) sessões para apresentar defesa es crita e indicar provas; 111 - se a defesa não for apresentada, o Presidente da Comissão nomeará defensor dativo para oferecê- la no mesmo prazo;
+d) em qualquer hipótese, prosseguir-se-a na forma dos incisos subseqnentes para a autorização, ou nao, da formação de culpa; 11 - na Comissão de Constituição e Justiça sera fornecida cópia do pedido de licença ao Deputado, que terá o prazo de 15 (quinze) sessões para apresentar defesa es crita e indicar provas; 111 - se a defesa não for apresentada, o Presidente da Comissão nomeará defensor dativo para oferecê-la no mesmo prazo;
 
 IV - apresentada a defesa, a Comissão pro cederá às diligências e à instrução probatória que entender necessárias, findas as quais proferirá parecer no prazo de 10 (dez) sessões, concluindo pelo deferimento ou indeferimento do pedido de licença ou pela autorização, ou não, da formação de culpa, no caso de flagrante;
 
@@ -1121,7 +1121,7 @@ VII - a decisão será comunicada pelo Presi dente ao Tribunal de Justiça dentr
 
 Capítulo 11 DOS LíDERES
 
-**Art. 95** - Os Deputados são agrupados por repre sentações partidárias ou de Blocos Parlamentares, cabendo- lhes escolher o Líder quando a representação for igualou su perior a 1/8 (um oitavo) da composição da Assembléia.
+**Art. 95** - Os Deputados são agrupados por repre sentações partidárias ou de Blocos Parlamentares, cabendo-lhes escolher o Líder quando a representação for igualou su perior a 1/8 (um oitavo) da composição da Assembléia.
 
 **§ 1º** - Cada Líder poderá indicar um Vice-Líder, na proporção de um por três Deputados, ou fração, que consti tuam sua representação.
 
@@ -2745,7 +2745,7 @@ ASSEMBLÉIA LEGISLATIV A
 
 § 2Q - Serão observados, no inqu~rito, o código de processo penal e os regulamentos policiais em vigor, no que forem aplicáveis.
 
-§ 3Q - Em caso de flagrante delito, realizar- se-á a prisão do agente da infração, que será entregue com o respectivo auto à autoridade judiciária competente, observado o disposto no § lQ do Art. 32 da Constituição Estadual.
+§ 3Q - Em caso de flagrante delito, realizar-se-á a prisão do agente da infração, que será entregue com o respectivo auto à autoridade judiciária competente, observado o disposto no § lQ do Art. 32 da Constituição Estadual.
 
 § 4Q - A atribuição do policiamento da Assem bl~ia será definido no regulamento especial dos serviços da direção geral da Casa.
 

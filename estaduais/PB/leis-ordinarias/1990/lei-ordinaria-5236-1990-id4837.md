@@ -23,9 +23,9 @@ O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decret
 
 **Art. 19** - Fica denom inada de "JOSt LEITE DE SOUZA" , a Escol a Estad ual de 19 e 29 graus de Mont eiro.
 
-**Art. 29** - Esta Lei entra rá em vigor na data de sua pu- blica ção, revog adas as dispo siçõe s em contr ário.
+**Art. 29** - Esta Lei entra rá em vigor na data de sua publica ção, revog adas as dispo siçõe s em contr ário.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 17 de janei ro de 1990; 1029 da Procl amaç ão da Repú blica.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de janei ro de 1990; 1029 da Procl amaç ão da Repú blica.
 
 \_) ~ ~fl.J--J TARC ÍSIO DE MIRANDA BURITY GOVERNADOR
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.piresdorio.go.leg.br/norma/650"
 fonte_texto: "https://sapl.piresdorio.go.leg.br/media/sapl/public/normajuridica/2013/650/emenda_n_036.pdf"
 sha256_fonte: "65e0e471bdbae771fb3a96435b0b9c2ea74fce6335308d7ab5ba1723a2673d32"
-sha256_texto: "4128826a2bd91b22acbbe4e5e0596662f49185ee081c2640e809c498229fc34d"
+sha256_texto: "5dee242f0681fe80cf407ab33143e44db97b0581b15988a642203cb0434839b4"
 baixado_em: "2026-10-15"
 ---
 
@@ -31,7 +31,7 @@ LEI ORGÂNICA DO MUNICÍPIO, PROMULGA A SEGUINTE EMENDA AO TEXTO DA LEI ORGÂNIC
 
 **§ 1°** - Para a incorporação da gratificação de função ou de representação, a que se refere esse artigo, quando o servidor houver exercido mais de um cargo ou função, ser-lhe-á atribuída, se assim o preferir o interessado, a de maior valor, desde que tenha percebido por periodo não inferior a seis meses e, nos demais casos, atribuir-se-á a do cargo, função ou gratificação imediatamente inferior, ou ainda, a que estiver sendo percebida na data da aposentadoria.
 
-**§ 2°** - No caso de extinção, posterior a aposentadoria, da vantagem pela qual o servidor haja manifestado preferência, quando do ingresso na inatividade, aplicar- se-á, no que couber, o disposto no parágrafo anterior.
+**§ 2°** - No caso de extinção, posterior a aposentadoria, da vantagem pela qual o servidor haja manifestado preferência, quando do ingresso na inatividade, aplicar-se-á, no que couber, o disposto no parágrafo anterior.
 
 **§ 3°** - As vantagens previstas nos parágrafos anteriores serão reajustadas, na mesma proporção, sempre que forem majoradas para o servidor em atividade. Redação de 05 de abril de 1990.
 

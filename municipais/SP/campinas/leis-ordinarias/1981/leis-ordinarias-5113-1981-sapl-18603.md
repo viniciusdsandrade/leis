@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/18603"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1981/18603/18603_texto_integral.pdf"
 sha256_fonte: "924aa6bc88f163e9b7e89d83340fdbe84d4c4246e315792138f6c0f644568b4c"
-sha256_texto: "358e004782bb17f22cd10a459bf5091cfae3fb9a112baad4cbd1e5b2925ace7c"
+sha256_texto: "f17a1623a8b75424b6f6d6f0914068cc6135dca4a68a5e78dd08dca44650e536"
 baixado_em: "2026-10-30"
 ---
 
@@ -55,7 +55,7 @@ ensaios exigidos e recomposição dos serviços porventura julgados em desacordo
 
 **Artigo 7º** - Será cobrada pela municipalidade, das empreitadas, uma taxa de 3% do valor da obra a ser executada, para fins de verificação do projeto, fiscalização dos serviços em execução ou outros.
 
-**Artigo 8º** - Aos serviços executados (trecho), serão, (VETADOS) fornecidos atestados de recebimento provisório, sendo que o recebimento definitivo, dar- se após 24 meses de recebimento provisório, no qual então, após vistoria do serviço executado, será fornecido o atestado de recebimento definitivo da obra, e conseqüente pelo Departamento de Obras e Viação.
+**Artigo 8º** - Aos serviços executados (trecho), serão, (VETADOS) fornecidos atestados de recebimento provisório, sendo que o recebimento definitivo, dar-se após 24 meses de recebimento provisório, no qual então, após vistoria do serviço executado, será fornecido o atestado de recebimento definitivo da obra, e conseqüente pelo Departamento de Obras e Viação.
 
 **Artigo 9º** - Durante o prazo mencionado no artigo 8º, para recebimento definitivo da obra, a empreiteira ficará responsável pelos defeitos que venham a apresentar o serviço, cabendo, durante este tempo, a obrigação de corrigi-los de imediato, por meio de expedição de Ordem de Serviço expedida pelo Setor Fiscal.
 

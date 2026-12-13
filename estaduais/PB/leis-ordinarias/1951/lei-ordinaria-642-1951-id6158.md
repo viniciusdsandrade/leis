@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 612 de 30 de de 19 51. NOVEMBRO Orçamento do Estado para o ex- ercício de 1952.
+LEI N. 612 de 30 de de 19 51. NOVEMBRO Orçamento do Estado para o exercício de 1952.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - O Orçamento do Estado para o Exercício Financeiro de 1952 é o constante dos anexos 1 e 2, integran tes desta Lei, em que a Receita é estimada em ........... $ 203 778 000,00 (duzentos e três milhões, setecentos e ses - senta e oito mil cruzeiros) e a Despesa fixada em ....... (¡ 203 778 000,00 (duzentos e três milhões, setecentos e seten ta e oito mil cruzeiros).
 
-**Art. 22** - A Receita será realizada mediante a arre cadação dos tributos, rendas e outras contribuições ordina- rias e extraordinárias, na forma da Legislação em vigor e das especificações constantes do Anexo n° 1, sob os seguin- tes grupos: 1. RECEITA ORDINÁRIA 169 128 000,00
+**Art. 22** - A Receita será realizada mediante a arre cadação dos tributos, rendas e outras contribuições ordinarias e extraordinárias, na forma da Legislação em vigor e das especificações constantes do Anexo n° 1, sob os seguintes grupos: 1. RECEITA ORDINÁRIA 169 128 000,00
 
 I - Receita Tributaria 60 000,00
 
@@ -37,7 +37,7 @@ Publicada no DIÁRIO OFICIAL de 2 do corrente. SECRETARIA DO GOVERNO, 3-Dezembro
 
 2.
 
-**Art. 3º** - A Despesa será realizada com a satisfa - ção dos encargos do Estado e o custeio e manutenção dos ser viços públicos, na forma do Anexo ne 2, sob os seguintes tí tulos: 1. Poder Legislativo 5 949 000,00 2. Govêrno do Estado ... 9 228 500,00 3. Secretaria do Interior e Segu - rança Publica ................ 31 040 650,00 4. Secretaria de Educação e Saúde. 54 110 720,00 5. Segretaria da Agricultura, Via- çao e Obras Publicas ..... 53 332 920,00 6. Secretaria das Finanças 41 606 990,00 7. Poder Judiciário ... 8 509 220,00 ...... TOTAL DA DESPESA
+**Art. 3º** - A Despesa será realizada com a satisfa - ção dos encargos do Estado e o custeio e manutenção dos ser viços públicos, na forma do Anexo ne 2, sob os seguintes tí tulos: 1. Poder Legislativo 5 949 000,00 2. Govêrno do Estado ... 9 228 500,00 3. Secretaria do Interior e Segu - rança Publica ................ 31 040 650,00 4. Secretaria de Educação e Saúde. 54 110 720,00 5. Segretaria da Agricultura, Viaçao e Obras Publicas ..... 53 332 920,00 6. Secretaria das Finanças 41 606 990,00 7. Poder Judiciário ... 8 509 220,00 ...... TOTAL DA DESPESA
 
 **Art. 42** - O Governador do Estado fica autorizado a abrir, no segundo semestre do exercício de 1952, créditos suplementares às dotações orçamentárias da Despesa, até máximo de $ 15 000 000,00 (quinze milhões de cruzeiros), as sim como realizar operações de crédito por antecipação Receita até a quantia de 0$ 10 000 000,00 (dez milhões de cruzeiros).
 

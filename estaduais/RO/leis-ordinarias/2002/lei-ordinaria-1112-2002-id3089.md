@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **Art. 2o** Para exercerem suas atividades com menores de 16 (dezesseis) anos, em qualquer parte do território estadual, ficam os instrutores de escolinhas, clubes esportivos e centros culturais e recreativos obrigados a se cadastrarem no Conselho Tutelar do respectivo município. § Io Ao se cadastrar no Conselho Tutelar da Criança e do Adolescente do Município onde irá exercer as suas atividades, o instrutor receberá uma autorização provisória, com validade de 06 (seis) me ses.
 
-§ 2o Para receber a autorização provisória para o exercício da atividade, o instrutor deverá ser a- provado em entrevista de avaliação psicológica, social e de capacitação profissional, a ser aplicada por servidores do Conselho Municipal Tutelar.
+§ 2o Para receber a autorização provisória para o exercício da atividade, o instrutor deverá ser aprovado em entrevista de avaliação psicológica, social e de capacitação profissional, a ser aplicada por servidores do Conselho Municipal Tutelar.
 
 § 3o Após o período probatório, se o instrutor não infringir o regulamento de conduta para o exer cício da atividade, o Conselho Tutelar expedirá a licença definitiva, através de uma carteira de registro, contendo todos os dados do instrutor.
 

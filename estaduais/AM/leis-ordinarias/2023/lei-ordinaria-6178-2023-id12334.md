@@ -23,7 +23,7 @@ A ASSEMBLEIA LEGISLATIVA DO ESTADO DO AMAZONAS
 
 DECRETA:
 
-**Art. 1º** Assegura a criação do serviço telefônico via Whatsapp para denúncia de maus- tratos contra a Pessoa com Deficiência no âmbito do Estado do Amazonas.
+**Art. 1º** Assegura a criação do serviço telefônico via Whatsapp para denúncia de maus-tratos contra a Pessoa com Deficiência no âmbito do Estado do Amazonas.
 
 **Parágrafo único.** O serviço previsto no caput deste artigo será disponibilizado através do envio de mensagens via aplicativo Whatsapp para o recebimento de denúncias de maus-tratos contra pessoas com deficiência, realizado por familiar ou qualquer cidadão que perceba indícios ou testemunhe tais atos de violência.
 

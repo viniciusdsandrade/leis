@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Poder Executivo autorizado a criar a Esco- 1a de 2° Grau no Município de Salgado de São Félix.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de novembro de 1980; 92° da Proclamação da República. ( Tarcísio de Miranda Burity ) COVERNADOR ( Giselda Navarro Dutra ) SECRETARIA DA EDUCAÇÃO E CULTURA
+**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 07 de novembro de 1980; 92° da Proclamação da República. ( Tarcísio de Miranda Burity ) COVERNADOR ( Giselda Navarro Dutra ) SECRETARIA DA EDUCAÇÃO E CULTURA

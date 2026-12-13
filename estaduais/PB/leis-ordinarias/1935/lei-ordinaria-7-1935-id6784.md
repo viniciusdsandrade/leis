@@ -17,6 +17,6 @@ baixado_em: 2026-10-13
 
 LEI NỊỊ7 Concede á Academia de CommercioạẠồEpitacio Pessña" uma subvenção annua. A Assembléa Legislativa do Estado da Parahyba decreta e eu saneciono a lei seguinte:
 
-**Art. 1.°** - Fica concedida á Academia de Commercio "Epitaclo Pes- sta" emquanto preencher os seus fins, uma subvenção annual de quinze con- tos de réis (15:000$000).
+**Art. 1.°** - Fica concedida á Academia de Commercio "Epitaclo Pes- sta" emquanto preencher os seus fins, uma subvenção annual de quinze contos de réis (15:000$000).
 
 **Art. 2.°** - Revogam-se as disposições em contrario. Palacio da Redempção, em João Pessôa, 22 de novembro de 1935, 46.° da Proclamação da Republica. ARGEMIRO DE FIGUEIREDO José Marques da Silva Mariz

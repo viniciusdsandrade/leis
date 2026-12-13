@@ -15,13 +15,13 @@ baixado_em: 2026-10-13
 
 LEI N. 6, DE 4 DE DEZEMBRO DE 1963
 
-“Concede título de Cidadão Acreano aos Doutores João Belchior Marques Goulart, Aliomar Baleeiro, Pedro Cavalcanti D’Albu- querque Neto e Mário Marques da Costa.”
+“Concede título de Cidadão Acreano aos Doutores João Belchior Marques Goulart, Aliomar Baleeiro, Pedro Cavalcanti D’Albuquerque Neto e Mário Marques da Costa.”
 
 O GOVERNADOR DO ESTADO DO ACRE
 
 FAÇO SABER que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** São concedidos títulos de “Cidadão Acreano”, aos Doutores João Belchi- or Marques Goulart, Aliomar Baleeiro, Pedro Cavalcanti D’Albuquerque Neto e Mário Marques da Costa.
+**Art. 1º** São concedidos títulos de “Cidadão Acreano”, aos Doutores João Belchior Marques Goulart, Aliomar Baleeiro, Pedro Cavalcanti D’Albuquerque Neto e Mário Marques da Costa.
 
 **Parágrafo único.** Poder Executivo providenciará sobre o cumprimento do disposto neste artigo.
 

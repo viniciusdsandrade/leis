@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 18** - Fica reconhecida de utilidade pública a Asso ciação dos Servidores da FSESP de João Pessoa, com Séde e Foro nesta Ca pital.
 
-**Art. 29** - Esta Lei entrará e vigor na data de sua pu- blicação, revogadas as disposições em contrário PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João pessoa, 16 de junho de 1986; 989 da Proclamação da República. viranda sua calar. RIVANDO BEZERRA CAVALCANTI GOVERNADOR Sabino Ramalho Lopes Resp. p/ Secretário do Interior e Justiça
+**Art. 29** - Esta Lei entrará e vigor na data de sua publicação, revogadas as disposições em contrário PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João pessoa, 16 de junho de 1986; 989 da Proclamação da República. viranda sua calar. RIVANDO BEZERRA CAVALCANTI GOVERNADOR Sabino Ramalho Lopes Resp. p/ Secretário do Interior e Justiça
 
 To 18!

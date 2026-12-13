@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ine GOYERNO DA PARAIBA , de 17 de de 19 62
 
-LEI N.° 2.831 abril Reconhece de utilidade públi- ca e subvenciona o Instituto Campinense de Neuro-Psiquiatria e Reabilitação Fun cional, a por ti
+LEI N.° 2.831 abril Reconhece de utilidade pública e subvenciona o Instituto Campinense de Neuro-Psiquiatria e Reabilitação Fun cional, a por ti
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - É concedida uma subvenção anual de Cr$ 360.000,00 (trezentos e sessenta mil cruzeiros) ao referido Instituto a partir do ano de 1963.
 
-**Art. 31** - Revogadas as disposições em contrá rio, a presente lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 17 de abril de 1962; 742 da Proclamação da Repúbli- ca. odu
+**Art. 31** - Revogadas as disposições em contrá rio, a presente lei entrará em vigor na data de sua publicação. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 17 de abril de 1962; 742 da Proclamação da República. odu
 
 MEDICADO NO L 1.19: 4 1962 JAAA

@@ -28,7 +28,7 @@
     },
     {
       "path": "municipais/PR/santa-lucia/lei-organica/2014/lei-organica-1-2014-sapl-1313.md",
-      "sha256_md": "38aae1fc721dbffeea01d1d6d8eec65da1b92fa7cbc3bacf6e3fef60a4943dec",
+      "sha256_md": "d92c2ac5f6753f8e32aa49acfbc4db34f9aa717095096bbef370e3b8968ca1b0",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O texto da fonte traz 245 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
       "evidencia": {

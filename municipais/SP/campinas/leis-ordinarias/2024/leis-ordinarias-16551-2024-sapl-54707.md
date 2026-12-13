@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/54707"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2024/54707/lei_no_16.551-2024.pdf"
 sha256_fonte: "2da6304447d51a82572be59b65f92736072053672a515c00a0745ec9bd908fcc"
-sha256_texto: "351636bef50d8a3f9cb5debaaba5f058ab8f78b3ce91f42c52895a0c9e231bc4"
+sha256_texto: "03a510f4a52cefc1a9f3c911bb17dd72e2d8c435b5ad1c86f46f6bc303d10d77"
 baixado_em: "2026-10-21"
 ---
 
@@ -49,7 +49,7 @@ V - valorizar a comunicação não verbal de pessoas com TEA.
 
 **§ 2º** A concessão do Selo Amiga das Pessoas com Transtorno do Espectro Autista - TEA terá validade de dois anos, podendo ser renovada mediante novo pedido e avaliação.
 
-**Art. 4º** A pessoa jurídica que possuir o selo de que trata esta Lei poderá utilizá- lo para fins de divulgação desde que informada a data de validade do selo, podendo estampá- -lo nas dependências do seu estabelecimento.
+**Art. 4º** A pessoa jurídica que possuir o selo de que trata esta Lei poderá utilizá-lo para fins de divulgação desde que informada a data de validade do selo, podendo estampá- -lo nas dependências do seu estabelecimento.
 
 **Art. 5º** A concessão do Selo Amiga das Pessoas com Transtorno do Espectro Autista - TEA não tem caráter pecuniário e não enseja qualquer benefício ou isenção fiscal aos seus beneficiários.
 

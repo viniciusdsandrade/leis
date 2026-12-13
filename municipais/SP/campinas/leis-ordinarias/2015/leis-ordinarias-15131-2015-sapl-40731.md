@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/40731"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2015/40731/40731_texto_integral.pdf"
 sha256_fonte: "8f0dfbc02307c813ee069fc74adf720fd04997104211306c41032dce52380513"
-sha256_texto: "ec3cc538947a199cd9342b1fde1510f10e0cb338758ebfc774d48d22397ba3fc"
+sha256_texto: "4c02b64588784e0daaa8afd0c55dde97183cb668a70065a23d667398f90ed9c9"
 baixado_em: "2026-10-21"
 ---
 
@@ -93,7 +93,7 @@ c) abertos mediante a utilização de recursos na forma prevista no art. 43, § 
 
 **Parágrafo único** - Não onerarão o limite previsto no caput deste artigo os créditos:
 
-I - destinados a suprir insuficiências nas dotações orçamentárias relativas a pessoal e encargos sociais, benefícios previdenciários, Pasep, auxílio- alimentação e vale-transporte aos servidores do Legislativo, débitos constantes de precatórios judiciais e despesas de exercícios anteriores;
+I - destinados a suprir insuficiências nas dotações orçamentárias relativas a pessoal e encargos sociais, benefícios previdenciários, Pasep, auxílio-alimentação e vale-transporte aos servidores do Legislativo, débitos constantes de precatórios judiciais e despesas de exercícios anteriores;
 
 II - que promoverem remanejamento dentro da mesma ação.
 
@@ -105,7 +105,7 @@ CEASA – CENTRAIS DE ABASTECIMENTO DE CAMPINAS S/A ......... 32.285.000,00 CIAT
 
 TOTAL ......................................................................................... 132.240.970,00
 
-**Art. 8º** - Poderá o chefe do Executivo realizar operações de crédito por antecipação de receita, com a finalidade de manter o equilíbrio orçamentário- financeiro do Município, observados os limites fixados para Estados e Municípios em resolução do Senado Federal.
+**Art. 8º** - Poderá o chefe do Executivo realizar operações de crédito por antecipação de receita, com a finalidade de manter o equilíbrio orçamentário-financeiro do Município, observados os limites fixados para Estados e Municípios em resolução do Senado Federal.
 
 **Art. 9º** - Fica o Poder Executivo autorizado a contrair financiamentos com agências nacionais e/ou internacionais oficiais de crédito para aplicações em investimentos fixados nesta Lei, bem como oferecer as contragarantias necessárias à obtenção de garantia do Tesouro Nacional para realização desses financiamentos.
 

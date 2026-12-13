@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.saojosedobarreiro.sp.leg.br/norma/989"
 fonte_texto: "https://sapl.saojosedobarreiro.sp.leg.br/media/sapl/public/normajuridica/2007/989/989_texto_integral.pdf"
 sha256_fonte: "75ee1ce6979227169ff2b25471913079270dd5c6a1f6b604f53dda5ad571fd32"
-sha256_texto: "176871aca608b42a150b634092f8962569e64f80027a330646fb485b2c7eeb30"
+sha256_texto: "4b4cc262a929d6b36a3eed71683c4e174c773b4f9dc4a75a2a2115183d02440a"
 baixado_em: "2026-10-16"
 ---
 
@@ -449,7 +449,7 @@ VIII - Criar comissões especiais de inquérito sobre fato determinado que se in
 
 IX - Solicitar informações ao Prefeito sobre assuntos referentes à administração, que deverão ser atendidos no prazo de 15 dias, sob pena de crime de responsabilidade;
 
-X - Convocar os titulares das Secretarias, das Diretorias e Assessoria da Administração Direta, bem como, os dirigentes da Administração Indireta do município, para prestar, pessoalmente, esclarecimentos sobre matéria de sua competência, importando em infração político- administrativa o não comparecimento na data prevista, ou, fora do prazo de quinze dias, exceto, se com autorização da Câmara;
+X - Convocar os titulares das Secretarias, das Diretorias e Assessoria da Administração Direta, bem como, os dirigentes da Administração Indireta do município, para prestar, pessoalmente, esclarecimentos sobre matéria de sua competência, importando em infração político-administrativa o não comparecimento na data prevista, ou, fora do prazo de quinze dias, exceto, se com autorização da Câmara;
 
 XI - Outorgar, pelo voto, de no mínimo, dois terços de seus membros, títulos e honrarias previstos em Lei as pessoas que, reconhecidamente, tenham prestado relevantes serviços ao Município;
 
@@ -1125,7 +1125,7 @@ VIII - Deixar, conforme regulado nesta Lei, anualmente, à disposição de qualq
 
 ###### SUBSEÇÃO VII Da Responsabilidade
 
-**Art. 69** - O Prefeito ou quem lhe faça as vezes, observado o artigo 29, X, da Constituição Federal, em razão de seus atos, contravenções penais, crimes comuns, de responsabilidade e infrações político- administrativas, será processado, julgado e apenado em processos independentes.
+**Art. 69** - O Prefeito ou quem lhe faça as vezes, observado o artigo 29, X, da Constituição Federal, em razão de seus atos, contravenções penais, crimes comuns, de responsabilidade e infrações político-administrativas, será processado, julgado e apenado em processos independentes.
 
 ###### SUBSEÇÃO VIII Da Extinção do Mandato
 
@@ -1179,7 +1179,7 @@ XI - proceder de modo incompatível com a dignidade e o decoro do cargo;
 
 XII - revogado.
 
-**Parágrafo único** - Sobre o substituto do Prefeito incidem as infrações político- administrativas de que trata este artigo, sendo-lhe aplicável o processo pertinente, ainda que cessada a substituição.
+**Parágrafo único** - Sobre o substituto do Prefeito incidem as infrações político-administrativas de que trata este artigo, sendo-lhe aplicável o processo pertinente, ainda que cessada a substituição.
 
 **Art. 73** - O processo de cassação do mandato do Prefeito será aquele estabelecido pelo
 
@@ -1399,7 +1399,7 @@ III - vedação do exercício por cônjuge, de direito ou de fato, descendentes 
 
 I - tratando-se de mandato eletivo federal, estadual ou distrital, ficará afastado do cargo, emprego ou função;
 
-II - investido no mandato do Prefeito, será afastado do cargo, emprego ou função, sendo- lhe facultado optar pela remuneração que lhe convier;
+II - investido no mandato do Prefeito, será afastado do cargo, emprego ou função, sendo-lhe facultado optar pela remuneração que lhe convier;
 
 III - investido no mandato de Vereador, havendo compatibilidade de horários, desempenharão ambos as atribuições e perceberá as vantagens do seu cargo, emprego ou função, sem prejuízo da remuneração do cargo eletivo, e, não havendo compatibilidade, será aplicada a norma do inciso anterior;
 
@@ -2403,7 +2403,7 @@ IX - Que deixar de apresentar até 30 de dezembro de cada sessão legislativa su
 
 **§ 4º** - Na hipótese do inciso VII a declaração de extinção caberá ao Vice- Presidente da Câmara Municipal.
 
-**Art. 38** - A Câmara de Vereadores cassará o mandato do Vereador quando em processo regular em que é dado ao acusado amplo direito de defesa, concluir pela prática de infração político- administrativa.
+**Art. 38** - A Câmara de Vereadores cassará o mandato do Vereador quando em processo regular em que é dado ao acusado amplo direito de defesa, concluir pela prática de infração político-administrativa.
 
 **§ 1º** - São infrações político-administrativas:
 

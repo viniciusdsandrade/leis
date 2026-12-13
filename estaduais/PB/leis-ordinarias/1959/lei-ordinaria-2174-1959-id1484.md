@@ -23,6 +23,6 @@ O Governador do Estado da Paraiba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 22** - Para ocorrer às despesas decorrentes da pre sente Lei, no corrente exercício, fica aberto à Secretaria das Fi - nanças na rubrica - SUBVENÇÕES - o crédito especial de (r$ 60.000,00 (sessenta mil cruzeiros).
 
-**Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 14 de outubro de 1959; 712 da Proclamação da República. dedia
+**Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário, Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 14 de outubro de 1959; 712 da Proclamação da República. dedia
 
 PUBINADO NO D.O. 1m 16 10 1959

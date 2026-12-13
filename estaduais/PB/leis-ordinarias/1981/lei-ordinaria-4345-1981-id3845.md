@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** Fica denominado de Coronel ANTONIO DE SOUZA GO MES, o Grupo Escolar do Conjunto Habitacional Bivar Olynto, na Cidade de Patos-Pb.
 
-**Art. 2º** Esta Lei entrará en vigor na data de sua publi- cação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 17 de dezembro de 1981; 93º da Proclamação da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA (Giselda Navarro Dutra) SECRETÁRIA DA EDUCAÇÃO E CULTURA
+**Art. 2º** Esta Lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 17 de dezembro de 1981; 93º da Proclamação da República. (Tarcísio de Miranda Burity) GOVERNADOR (Ananias Pordeus Gadelha) SECRETÁRIO DO INTERIOR E JUSTIÇA (Giselda Navarro Dutra) SECRETÁRIA DA EDUCAÇÃO E CULTURA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Fm291/2/1922 Dueles

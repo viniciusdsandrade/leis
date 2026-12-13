@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Poder Executivo autorizado a doar ao "Bo - tafogo Futebol Clube", desta Capital, a área de vinte e três mil, trezentos e dez metros quadrados (23. 310 m'), medindo 105 (cento e cinco) metros de frerte por 222 (duzentos e vinte e dois) metros de comprimento, localizada no Loteamento Tambauzinho, nesta cidade, e compreendido entre as projetadas ru as 3, 5, 12 e 14.
 
-**§ 1°** - A área a ser doada, que se destinará, exclusivamen- te, à construção de uma praça de esportes, reverterá, automaticamente, ao pa trimônio do Estado, se, no prazo de dois (2) anos, não fôr iniciada a constru - ção a que se destina, sem que assista à entidade beneficiada qualquer direito a indenização ou reclamação.
+**§ 1°** - A área a ser doada, que se destinará, exclusivamente, à construção de uma praça de esportes, reverterá, automaticamente, ao pa trimônio do Estado, se, no prazo de dois (2) anos, não fôr iniciada a constru - ção a que se destina, sem que assista à entidade beneficiada qualquer direito a indenização ou reclamação.
 
 **§ 29** - O projeto de construção da praça de esportes de que trata o parágrafo anteríor deverá ser, prèviamente, submetido ao exame e a - provação das Secretarias de Educação e Cultura (SEC) e Viação e Obras Públi - cas (SVOP).
 

@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003441
 
-Esclarece sobre a remessa do do- cumento de código 4050 - Consolidado Econômico-Financeiro (Conef) pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil.
+Esclarece sobre a remessa do documento de código 4050 - Consolidado Econômico-Financeiro (Conef) pelas instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil.
 
 Esclarecemos que a remessa do documento de código 4050 - Consolidado Econômico-Financeiro (Conef), para transferência de arquivo ao Banco Central do Brasil, de que trata o parágrafo único do art. 2º da Circular nº 2.984, de 15 de junho de 2000, com a redação dada pelo art. 4º da Circular nº 3.402, de 28 de agosto de 2008, somente é obrigatória para as instituições financeiras e demais instituições autorizadas a funcionar pelo Banco Central do Brasil que possuírem, em qualquer dos meses do trimestre, participações em empresas não financeiras:
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.matrincha.go.leg.br/norma/390"
 fonte_texto: "https://sapl.matrincha.go.leg.br/media/sapl/public/normajuridica/2008/390/lei-organica-municipal-de-2008.pdf"
 sha256_fonte: "e7e0c9ac5a04314cf489d7c0535b44ee4b15d41ebc2740a4a1c7d879f068c03b"
-sha256_texto: "26b588ebc051afb5d03dde6b539795f93a240c83e33c675aa540b62f9b77a7d8"
+sha256_texto: "e226fa232d49ec8677932c19171c276d0ec52e9a12016ab6c4edee6a0285f198"
 baixado_em: "2026-10-15"
 ---
 
@@ -97,7 +97,7 @@ XXVIII - criar e extinguir cargos públicos e fixar-lhes os vencimentos;
 
 XXX - instituir o regime jurídico do pessoal;
 
-XXXI - prestar assistência nas emergências médico – hospitalares de pronto- socorro, por seus próprios serviços mediante convênio com instituições especializadas;
+XXXI - prestar assistência nas emergências médico – hospitalares de pronto-socorro, por seus próprios serviços mediante convênio com instituições especializadas;
 
 XXXII - aplicar penalidade, por infração de suas leis e regulamentos;
 
@@ -405,7 +405,7 @@ Parágrafo Único : O Prefeito será julgado, pela prática de infrações polí
 
 Parágrafo Único : Os cargos de Secretários Municipais são de livre nomeação e demissão do prefeito.
 
-**Art. 77º** - A lei municipal estabelecerá as atribuições dos auxiliares diretos do Prefeito, definindo- lhes a competência, deveres e responsabilidade.
+**Art. 77º** - A lei municipal estabelecerá as atribuições dos auxiliares diretos do Prefeito, definindo-lhes a competência, deveres e responsabilidade.
 
 **Art. 78º** - São condições essenciais para a investidura no cargo de Secretário Municipal: I - ser brasileiro; II - estar no exercício dos direitos políticos; III - ser maior de dezoito anos;
 
@@ -643,7 +643,7 @@ Parágrafo Único : Constituirá exigência e indispensável a apresentação, n
 
 Parágrafo Único : O dever do município não isenta a responsabilidade de pessoas, instituições e empresas que produzam riscos à saúde de indivíduos e da coletividade.
 
-**Art. 150º** - Compete ao Município: I - formular uma política social integrada aos programas de desenvolvimento sócio- econômico do País; II - implantar farmácia comunitária básica nas regiões mais distantes da sede e com maior contingente populacional; III - canalizar recursos para instalação, conservação e manutenção de Unidade de Saúde; IV - destinar recursos para a promoção de melhoria na área de saneamento básico, através de integração e cooperação de entidades públicas e privadas nas ações de saúde; V - intensificar o controle de doenças transmissíveis; VI - o atendimento especializado á mulher quanto ao diagnóstico precoce do câncer e prestação de assistência a criança; VII - orientação educacional sobre doenças sexualmente transmissíveis, planejamento familiar, aleitamento materno, higiene pessoal e ambiental e doenças na primeira infância; VIII - desenvolver campanhas periódicas de combate à verminose.
+**Art. 150º** - Compete ao Município: I - formular uma política social integrada aos programas de desenvolvimento sócio-econômico do País; II - implantar farmácia comunitária básica nas regiões mais distantes da sede e com maior contingente populacional; III - canalizar recursos para instalação, conservação e manutenção de Unidade de Saúde; IV - destinar recursos para a promoção de melhoria na área de saneamento básico, através de integração e cooperação de entidades públicas e privadas nas ações de saúde; V - intensificar o controle de doenças transmissíveis; VI - o atendimento especializado á mulher quanto ao diagnóstico precoce do câncer e prestação de assistência a criança; VII - orientação educacional sobre doenças sexualmente transmissíveis, planejamento familiar, aleitamento materno, higiene pessoal e ambiental e doenças na primeira infância; VIII - desenvolver campanhas periódicas de combate à verminose.
 
 **Art. 151º** - As ações e serviços de saúde são de natureza pública, cabendo ao Poder Público sua normatização e controle, devendo sua execução ser feita preferencialmente, através de serviços de terceiros.
 
@@ -729,13 +729,13 @@ Parágrafo Único : As estradas deverão ser construídas e/ou manejadas de form
 
 ### TÍTULO V DOS BALANCETES E BALANÇOS MUNICIPAIS
 
-**Art. 184º** - Os resultados da gestão financeira municipal referente a cada mês serão obrigatoriamente consignados no balancete financeiro, no qual se deverão demonstrar a receita e a despesa orçamentária no período, bem como os recebimentos e os pagamentos de natureza extra- orçamentária nele efetivos conjugados com os saldos em espécies, provindo do mês anterior e com os quais se transferem para o mês seguinte.
+**Art. 184º** - Os resultados da gestão financeira municipal referente a cada mês serão obrigatoriamente consignados no balancete financeiro, no qual se deverão demonstrar a receita e a despesa orçamentária no período, bem como os recebimentos e os pagamentos de natureza extra-orçamentária nele efetivos conjugados com os saldos em espécies, provindo do mês anterior e com os quais se transferem para o mês seguinte.
 
 Parágrafo Único : os balancetes financeiros mensais serão componentes obrigatórios das contas anuais do prefeito, como desdobramento essenciais do balanço financeiro anual do Município.
 
 **Art. 185º** - Deverá o Prefeito apresentar uma via do balancete mensal à Câmara Municipal e remeter outra ao Tribunal de Contas dos Município, dentro de quarenta e cinco dias após o vencimento do mês, sob pena de crime de responsabilidade, com os seguintes documentos: I - demonstrativo analítico da receita e despesa compreendendo a receita prevista com a arrecadação e o comparativo da despesa autorizada com a realizada; II - comprovantes do recebimento do recolhimento aos cofres municipais, das receitas arrecadadas pela União ou pelo estado e as transferências ou entregues ao Município; III - quadro das rendas locais recebidas no mês, por gênero e espécie, confeccionado de modo a totalizar os conhecimentos da arrecadação; IV - Comprovantes de recolhimento de receitas extra-orçamentárias, decorrentes de depósitos recebidos de outros créditos e valores de natureza financeira, independentemente de autorização orçamentária; V - exemplares de decretos de abertura de créditos adicionais e das leis que os tenham autorizado, salvo de a autorização, quanto aos créditos suplementares, constar da própria lei do orçamento, hipótese em que será exarada somente cópia do decreto da abertura de cada crédito;
 
-VI - notas de empenho e de outras deliberações de saldo emitido no mês; VII - ordens de pagamento e de adiantamento cumpridas no mês com quitação passadas a credor, podendo ser substituídas, quando for o caso, por folha de pagamento, quitadas ou por recibo; VIII - comprovante da existência dos saldos firmados como transferidos para o mês ou exercício seguinte; Parágrafo Primeiro : Os comprovantes de que trata o inciso II deste artigo deverão estar autenticados pelo órgão Federal ou Estadual, conforme o caso, que tiver efetivado a entrega do numerário ao Município. Parágrafo Segundo : Os balancetes, com os documentos que deverão obrigatoriamente instruí- los, considerar-se-ão apresentados à Câmara e ao Tribunal de Contas dos Município no dia em que o serviço de protocolo deste os tiver recebido.
+VI - notas de empenho e de outras deliberações de saldo emitido no mês; VII - ordens de pagamento e de adiantamento cumpridas no mês com quitação passadas a credor, podendo ser substituídas, quando for o caso, por folha de pagamento, quitadas ou por recibo; VIII - comprovante da existência dos saldos firmados como transferidos para o mês ou exercício seguinte; Parágrafo Primeiro : Os comprovantes de que trata o inciso II deste artigo deverão estar autenticados pelo órgão Federal ou Estadual, conforme o caso, que tiver efetivado a entrega do numerário ao Município. Parágrafo Segundo : Os balancetes, com os documentos que deverão obrigatoriamente instruí-los, considerar-se-ão apresentados à Câmara e ao Tribunal de Contas dos Município no dia em que o serviço de protocolo deste os tiver recebido.
 
 DISPOSIÇÕES GERAIS E TRANSITÓRIAS
 

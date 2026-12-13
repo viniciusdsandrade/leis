@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 27 de dezembro de 1984
 
-LEI N.° 4.672 Autoriza a Renegociação de divida junto ao Banco do Esta- do da Paraíba, e da outras provi- dências.
+LEI N.° 4.672 Autoriza a Renegociação de divida junto ao Banco do Estado da Paraíba, e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legisiativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica o Chefe do Poder Executivo autorizado a assinar, junto ao Banco do Estado da Paraíba S/A, Aditivo Contratual modificando as condições do empréstimo con- traido pela Prefeitura Municipal de João Pessoa, a que se refe re a Lei Municipal n° 3.062, de 07.10.1980.
+**Art. 19** - Fica o Chefe do Poder Executivo autorizado a assinar, junto ao Banco do Estado da Paraíba S/A, Aditivo Contratual modificando as condições do empréstimo contraido pela Prefeitura Municipal de João Pessoa, a que se refe re a Lei Municipal n° 3.062, de 07.10.1980.
 
 **Art. 28** - Em cumprimento ao disposto no artigo anterior, o Estado da Paraíba, na qualidade de devedor solidário, participará da operação até o limite de 320.000 (tre zentos e vinte mil) ORINs.
 
 **Art. 39** -As condições da operação, no que diz respeito a juros, desembolso, prazos de carência e de amor tização e forma de pagamento, serão negociadas entre o Governo do Estado e o Banco do Estado da Paraíba S/A.
 
-**Art. 49** - Para garantia da operação de que trata a presente Lei, fica o Poder Executivo autorizado a vin- cular Cotas do Imposto Sobre Circulação de Mercadorias e a consignar, anualmente, no orçamento, durante o prazo de vigên cia do contrato, recursos necessários à amortização do princi- pal, juros e correção monetária.
+**Art. 49** - Para garantia da operação de que trata a presente Lei, fica o Poder Executivo autorizado a vincular Cotas do Imposto Sobre Circulação de Mercadorias e a consignar, anualmente, no orçamento, durante o prazo de vigên cia do contrato, recursos necessários à amortização do principal, juros e correção monetária.
 
 AND D. OFICIAL PUPLIC.Y BETA DATA Em 281 12 / 184 Almerde
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 9725 ,PLO 71/5
 fonte: "https://sapl.campinas.sp.leg.br/norma/29089"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1957/29089/29089_texto_integral.pdf"
 sha256_fonte: "52cdb5b866497c899a8dd5da1a021fae606f0f2f22305e70aa51ee0b00a2c904"
-sha256_texto: "3613e1e122ff636b3b028ba02c6a4b162fda332d5ef6d9abbd6c367f6c8fe84e"
+sha256_texto: "44943cfbccfa2b839bb367c0af5431450ab714615819fd20349fa4d8076375ca"
 baixado_em: "2026-10-30"
 ---
 
@@ -97,7 +97,7 @@ DA JORNADA DE TRABALHO
 
 **Artigo 15º** – Aos domingos, feriados nacionais e locais bem como no período noturno, as horas extraordinárias terão um acréscimo de 25% (vinte e cinco por cento), sobre o salário-hora normal.
 
-**Artigo 16º** – As horas extraordinárias trabalhadas à noite, em domingos ou feriados locais ou nacionais, serão remuneradas com o acréscimo ao salário- hora normal de 50% (cinquenta por cento).
+**Artigo 16º** – As horas extraordinárias trabalhadas à noite, em domingos ou feriados locais ou nacionais, serão remuneradas com o acréscimo ao salário-hora normal de 50% (cinquenta por cento).
 
 **Artigo 17º** – Para os efeitos desta Lei é considerado período noturno de trabalho o compreendido entre as 20 (vinte) horas de um dia e as 6 (seis) horas do dia seguinte.
 

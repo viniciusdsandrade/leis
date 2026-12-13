@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.146 , de 23 de de 1964 março Autoriza o Governo do Estado a conceder auxfito ao "Ginási- o N. S. Auxiliadora", de Sousa.
+LEI N.° 3.146 , de 23 de de 1964 março Autoriza o Governo do Estado a conceder auxfito ao "Ginásio N. S. Auxiliadora", de Sousa.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 

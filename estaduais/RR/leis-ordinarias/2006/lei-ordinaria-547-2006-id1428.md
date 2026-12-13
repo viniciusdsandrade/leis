@@ -517,7 +517,7 @@ XVI - aprovar os critérios e normas referentes ao armazenamento de Recursos Hí
 
 **Art. 46.** A Secretaria Executiva do Conselho Estadual de Recursos Hídricos compete:
 
-I - coordenar a elaboração do Plano Estadual de Recursos Hídricos e encaminhá- lo à aprovação do Conselho Estadual de Recursos Hídricos;
+I - coordenar a elaboração do Plano Estadual de Recursos Hídricos e encaminhá-lo à aprovação do Conselho Estadual de Recursos Hídricos;
 
 II - fomentar a captação de recursos para financiar ações e atividades do Plano Estadual de Recursos Hídricos, supervisionando e coordenando suaaplicação;
 

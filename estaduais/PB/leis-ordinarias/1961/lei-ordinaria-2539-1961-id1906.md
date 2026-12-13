@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 61
 
-LEI N. 2.539 dz 8 de Novembro Autoriza a doação de uma Ambulância ao Hospital e Mater- nidade Sinhá Caineiro.
+LEI N. 2.539 dz 8 de Novembro Autoriza a doação de uma Ambulância ao Hospital e Maternidade Sinhá Caineiro.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

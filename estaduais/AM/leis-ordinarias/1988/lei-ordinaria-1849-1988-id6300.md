@@ -19,7 +19,7 @@ LEI Nº 1849 de 24/06/1988
 
 AUTORIZA o Poder Executivo a contrair empréstimo com entidade financeiras internacionais até o limite de U$ 35.000.000,00.
 
-**Art. 1º** - Fica o Chefe do Poder Executivo autorizado como representante constitucional da pessoa de direito público interno - Estado do Amazonas, Unidade da República Federativa do Brasil, a contrair empréstimo com entidades financeiras internacio-nais até o limite de US$ 35.000.000,00 (trinta e cinco milhões de dólares).
+**Art. 1º** - Fica o Chefe do Poder Executivo autorizado como representante constitucional da pessoa de direito público interno - Estado do Amazonas, Unidade da República Federativa do Brasil, a contrair empréstimo com entidades financeiras internacionais até o limite de US$ 35.000.000,00 (trinta e cinco milhões de dólares).
 
 **Art. 2º** - Os recursos do empréstimo destinam-se à aplicação em obras e atividades comunitárias para atendimento à população mais carente da Capital e do Interior, à execução dos Pro-jetos Meu Filho e ARAR - Área Assistencial e Recreativa.
 

@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 81
 
-LEI N.° 4.318 , de 07 de dezembro Autoriza a contratação de emprésti mo junto ao BNDE - Banco Nacional de Desenvol- vimento Econômico -, para financiamento do Pro grama Rural Integrado do Baixo Paraiba - Bacia Leiteira, e dã outras providências.
+LEI N.° 4.318 , de 07 de dezembro Autoriza a contratação de emprésti mo junto ao BNDE - Banco Nacional de Desenvolvimento Econômico -, para financiamento do Pro grama Rural Integrado do Baixo Paraiba - Bacia Leiteira, e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica o Poder Executivo autorizado a contrair empréstimo de até 1.089.245 ORTN's (hum milhão, oitenta e nove mil, du zentos e quarenta e cinco), equivalentes, em outubro de 1981, a CR$ . 1.350.000.000,00 (hum bilhão e trezentos e cinquenta milhões) junto ao BNDE - BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO, para financiamen- to do PROGRAMA RURAL INTEGRADO DO BAIXO PARAIBA - BACIA LEITEIRA.
+**Art. 1°** - Fica o Poder Executivo autorizado a contrair empréstimo de até 1.089.245 ORTN's (hum milhão, oitenta e nove mil, du zentos e quarenta e cinco), equivalentes, em outubro de 1981, a CR$ . 1.350.000.000,00 (hum bilhão e trezentos e cinquenta milhões) junto ao BNDE - BANCO NACIONAL DE DESENVOLVIMENTO ECONOMICO, para financiamento do PROGRAMA RURAL INTEGRADO DO BAIXO PARAIBA - BACIA LEITEIRA.
 
-**Art. 2°** - As condições de financiamento, no que se re- fere ao desembolso, prazo de carência, de amortização e forma de pa- gamento, serão negociadas entre o Governo do Estado da Paraíba e BNDE, de acordo com as normas operacionais da linha de financiamento FRE - Fundo de Reaparelhamento Econômico.
+**Art. 2°** - As condições de financiamento, no que se refere ao desembolso, prazo de carência, de amortização e forma de pagamento, serão negociadas entre o Governo do Estado da Paraíba e BNDE, de acordo com as normas operacionais da linha de financiamento FRE - Fundo de Reaparelhamento Econômico.
 
-**Art. 3º** - Para garantia do financiamento de que trata a presente lei, fica autorizado o Poder Executivo a vincular as cotas do ICM - Imposto Sobre Circulação de Mercadorias, obrigando-se a con- signar, anualmente, em seu orçamento, durante a vigência do contrato, recursos necessários à amortização do principal e encargos.
+**Art. 3º** - Para garantia do financiamento de que trata a presente lei, fica autorizado o Poder Executivo a vincular as cotas do ICM - Imposto Sobre Circulação de Mercadorias, obrigando-se a consignar, anualmente, em seu orçamento, durante a vigência do contrato, recursos necessários à amortização do principal e encargos.
 
 **Art. 4°** - Para utilização dos recursos nas finalidades previstas por esta Lei, o Poder Executivo fica autorizado a promover •' a abertura dos créditos adicionais que se fizerem necessários.
 

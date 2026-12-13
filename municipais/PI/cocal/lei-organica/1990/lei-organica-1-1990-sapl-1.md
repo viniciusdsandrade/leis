@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Texto de 1990, com edi�
 fonte: "https://sapl.cocal.pi.leg.br/norma/1"
 fonte_texto: "https://sapl.cocal.pi.leg.br/media/sapl/public/normajuridica/1990/1/lei_organica_municipal_atualizada_2024.pdf"
 sha256_fonte: "034b6094abcfe5b05311f75a3c6fbe39d985235c6fe32d57032ad76de81c7fa1"
-sha256_texto: "089b20ba97a2a38c13979ea239d6a6ebed42ff3ba053ea3dd9f8027b5b2c4d25"
+sha256_texto: "9aeb0ee8ca835c6404d019d67d56023622dcb5ebf243c980bc06e62d7a9d7b2e"
 baixado_em: "2026-10-15"
 ---
 
@@ -169,7 +169,7 @@ Titulo I DA ORGANIZAÇÃO MUNICIPAL
 
 SEÇÃO! Disposições Gerais
 
-**Art. 1°** - O Município de Cocal, Estado do Piaui, pessoa Jurídica de direito público interno, no pleno uso de autonomia política, administrativa e financeira, reger- se-á por esta Lei Orgânica e pelas leis que adota, observando os princípios constitucionais estaduais e federais. (Artigo com nova redação dada pela emenda a Lei Orgânica na 1 de 3/11/2001)
+**Art. 1°** - O Município de Cocal, Estado do Piaui, pessoa Jurídica de direito público interno, no pleno uso de autonomia política, administrativa e financeira, reger-se-á por esta Lei Orgânica e pelas leis que adota, observando os princípios constitucionais estaduais e federais. (Artigo com nova redação dada pela emenda a Lei Orgânica na 1 de 3/11/2001)
 
 I - revogado; (emendo a Lei Orgânica n" 1 de 3/1 J1200J).
 
@@ -295,7 +295,7 @@ XXIII - dispor sobre os serviços funerários e de cemitérios;
 
 XXIV - regulamentar, licenciar, permitir, autorizar e fiscalizar a afixação de cartazes e anúncios, bem como a utilização de quaisquer outros meios de publicidades e propagandas nos locais sujeitos ao poder de polícia municipal;
 
-XXV - prestar assistência nas emergências médico-hospitalares de pronto- socorro, por seus próprios serviços ou mediante convênio com instituição especializada;
+XXV - prestar assistência nas emergências médico-hospitalares de pronto-socorro, por seus próprios serviços ou mediante convênio com instituição especializada;
 
 XXVI - organizar e manter os serviços de fiscalização necessários ao exercício' do seu poder de polícia administrativa;
 
@@ -635,7 +635,7 @@ LEI ORGÂNICA DO MUNICÍPIO DE COCAL E AS DEMAIS LEIS, DESEMPENHAR COM LEALDADE 
 
 **Art. 31** - O mandato da mesa será de 2(dois) anos, vedada à recondução para o mesmo cargo na eleição imediatamente subseqüente.
 
-**Art. 32** - A mesa da Câmara será composta de um presidente, de um vice- presidente, de um secretário, e de um tesoureiro:
+**Art. 32** - A mesa da Câmara será composta de um presidente, de um vice-presidente, de um secretário, e de um tesoureiro:
 
 **§ 1°** - Havendo acréscimo no número de vereadores, a composição da mesa poderá ser acrescida de outros membros. -,
 
@@ -921,7 +921,7 @@ VI - A idade mínima de vinte e um anos;
 
 **Art. 57** - O Prefeito e o vice-prefeito tomarão posse no dia 10 de janeiro do ano subseqüente à eleição, em sessão solene da Câmara Municipal, prestando o compromisso de manter, defender e cumprir a Lei Orgânica, observar as leis da União, do Estado do Piauí e do Município, promover o bem geral dos municipes e exercer o cargo sob a inspiração da democracia, da legitimidade e da legalidade.
 
-Parágrafo Único - Decorridos os lO(dez) dias da data fixada pará a posse, o prefeito ou o vice- prefeito, salvo motivo de força maior, não tiver assumido o cargo, será este declarado vago.
+Parágrafo Único - Decorridos os lO(dez) dias da data fixada pará a posse, o prefeito ou o vice-prefeito, salvo motivo de força maior, não tiver assumido o cargo, será este declarado vago.
 
 **Art. 58** - Substituirá o prefeito, no caso de impedimento, e suceder-lhe-á, no de vaga, o vice-prefeito.
 
@@ -1071,7 +1071,7 @@ Parágrafo Único - o prefeito será julgado pela prática de crime de -.. respo
 
 **Art. 70** - são infrações políticas - administrativas do prefeito municipal as previstas em lei federal.
 
-Parágrafo Único - o prefeito será julgado pela prática de infrações político- administrativas perante a Câmara.
+Parágrafo Único - o prefeito será julgado pela prática de infrações político-administrativas perante a Câmara.
 
 **Art. 71** - será declarado vago, pela Câmara Municipal, o cargo de prefeito quando:
 

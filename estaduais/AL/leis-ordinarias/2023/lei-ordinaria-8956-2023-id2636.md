@@ -595,7 +595,7 @@ III – promover a proteção, nos termos da legislação em vigor, sobre a prop
 
 **Art. 37.** É vedado ao dirigente, ao criador ou a qualquer servidor, militar, empregado ou prestador de serviços de ICT ou da FAPEAL divulgar, noticiar ou publicar qualquer aspecto de criações que tenham participado, diretamente de seu desenvolvimento ou tomado conhecimento por força de suas atividades, sem antes obter expressa autorização da ICT ou da FAPEAL.
 
-**Art. 38.** É assegurada ao criador participação mínima de 5% (cinco por cento) e máxima de 33% (trinta e três por cento) nos ganhos econômicos auferidos pela ICT, resultantes de contratos de transferência de tecnologia e de licenciamento para outorga de direito de uso ou de exploração de criação protegida da qual tenha sido o inventor, obtentor ou autor, aplicando- se, no que couber, o disposto no parágrafo único do art. 93 da Lei Federal nº 9.279, de 14 de maio de 1996.
+**Art. 38.** É assegurada ao criador participação mínima de 5% (cinco por cento) e máxima de 33% (trinta e três por cento) nos ganhos econômicos auferidos pela ICT, resultantes de contratos de transferência de tecnologia e de licenciamento para outorga de direito de uso ou de exploração de criação protegida da qual tenha sido o inventor, obtentor ou autor, aplicando-se, no que couber, o disposto no parágrafo único do art. 93 da Lei Federal nº 9.279, de 14 de maio de 1996.
 
 **§ 1º** A participação de que trata o caput deste artigo poderá ser partilhada pela ICT entre os membros da equipe de pesquisa e desenvolvimento tecnológico que tenham contribuído para a criação.
 

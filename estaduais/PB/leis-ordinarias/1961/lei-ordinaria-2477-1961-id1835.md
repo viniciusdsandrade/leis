@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAIBA LIl N. 2.477, de 23 de Outubro de 1961 Autoriza o 'ovêrno do Estado a conceder pensao e dá outras providên- cias.
+GOVÊRNO DA PARAIBA LIl N. 2.477, de 23 de Outubro de 1961 Autoriza o 'ovêrno do Estado a conceder pensao e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Iei:
 
@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 22** - A pensão ...(VETADO) somente terá efeito enqua to a referida viúva nao contrair novas núpcias e o seu filho menor não atingir a maioridade.
 
-**Art. 32** - Fica autorizado igualmente o Govêrno do Estado, a abrir, pela Secretaria das Finanças, o crédito necessário para a- tender às despesas decorrentes da presente Lei.
+**Art. 32** - Fica autorizado igualmente o Govêrno do Estado, a abrir, pela Secretaria das Finanças, o crédito necessário para atender às despesas decorrentes da presente Lei.
 
 **Art. 42** - Revogadas as disposições em contrário, esta Lel entrará em vigor na data de sua publicaçao. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de outubro de 1961; 72ª da Proclamaçao da República.

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/150978
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/150978/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "150978"
-sha256_texto: "87f4354b9fd371a1880d12ccb200de47dbede3a811faa18671a685e1e3aa7d7d"
+sha256_texto: "2fe20c1e87002b4d70f0668f2281383cd61280441bf1426b19a4914a5aed7d2d"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98139, de 23 de abril de 2026
@@ -92,7 +92,7 @@ a) O ácido acético é o produto da destilação a seco da madeira, que também
 
 c) Os principais ésteres do ácido acético são: [...] 10) Os acetatos de glicerol (mono-, di-, triacetina). (Negritou-se)
 
-10. É pertinente observar que, segundo as Nesh, a posição 29.15 inclui os ésteres de ácidos monocarboxílicos acíclicos saturados, sendo que o produto é resultante da reação de esterificação do ácido láurico, um ácido monocarboxílico acíclico saturado, com o glicerol, atendendo ao conteúdo das Notas Explicativas. Além disso, dentre os exemplos trazidos pelas Nesh, encontram- se os acetatos de glicerol (ésteres do ácido acético com o glicerol), substâncias similares ao dilaurato de glicerila (éster do ácido láurico com o glicerol).
+10. É pertinente observar que, segundo as Nesh, a posição 29.15 inclui os ésteres de ácidos monocarboxílicos acíclicos saturados, sendo que o produto é resultante da reação de esterificação do ácido láurico, um ácido monocarboxílico acíclico saturado, com o glicerol, atendendo ao conteúdo das Notas Explicativas. Além disso, dentre os exemplos trazidos pelas Nesh, encontram-se os acetatos de glicerol (ésteres do ácido acético com o glicerol), substâncias similares ao dilaurato de glicerila (éster do ácido láurico com o glicerol).
 
 11. Diante das informações até aqui apresentadas, evidencia-se que a mercadoria é condizente com o conteúdo da posição 29.15, a qual contém as seguintes subposições de primeiro nível: Ácidos monocarboxílicos acíclicos saturados e seus anidridos, halogenetos, 29.15 peróxidos e peroxiácidos; seus derivados halogenados, sulfonados, nitrados ou nitrosados. 2915.1 - Ácido fórmico, seus sais e seus ésteres: 2915.2 - Ácido acético e seus sais; anidrido acético: 2915.3 - Ésteres do ácido acético: 2915.40 - Ácidos mono-, di- ou tricloroacéticos, seus sais e seus ésteres 2915.50 - Ácido propiônico, seus sais e seus ésteres 2915.60 - Ácidos butanoicos, ácidos pentanoicos, seus sais e seus ésteres 2915.70 - Ácido palmítico, ácido esteárico, seus sais e seus ésteres 2915.90 - Outros
 

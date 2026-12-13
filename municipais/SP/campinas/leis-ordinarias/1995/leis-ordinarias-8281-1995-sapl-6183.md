@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR LUIZ 
 fonte: "https://sapl.campinas.sp.leg.br/norma/6183"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1995/6183/6183_texto_integral.pdf"
 sha256_fonte: "f7a1abcbe35f8fc26ea94c406bd435416bb46f168974836c5ab3bbcbd7a131b9"
-sha256_texto: "ca9f9ca044ce9151c06fab5c563db1ef09f1750e0af6e61bdcd48e61844e0c5c"
+sha256_texto: "c0ea8d7c05dcbdeab7671e06e876450fa79c49d7b478a7bdbf93bbc38ed4fc71"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,7 +25,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Artigo 1º** - Será concedido alvará de funcionamento às farmácias e drogarias alopatas, quando comprovada a existência de farmacêutico responsável através de contrato de trabalho ou documento admitido em lei.
 
-Parágrafo Único – Estender-se-á também esta concessão, a proprietários e co- proprietários de farmácias e drogarias alopatas, que apresentarem como documento a Carteira do Conselho Regional de Farmácia.
+Parágrafo Único – Estender-se-á também esta concessão, a proprietários e co-proprietários de farmácias e drogarias alopatas, que apresentarem como documento a Carteira do Conselho Regional de Farmácia.
 
 **Artigo 2º** - Esta lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 

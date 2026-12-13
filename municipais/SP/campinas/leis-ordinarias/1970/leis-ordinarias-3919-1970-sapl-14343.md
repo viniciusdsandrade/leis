@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PROCESSO 26500 , PLO 12
 fonte: "https://sapl.campinas.sp.leg.br/norma/14343"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1970/14343/14343_texto_integral.pdf"
 sha256_fonte: "1b71b0d839519e4388184981b06fe2d2d9f53cd10be34e745b3ec2b345cf9a06"
-sha256_texto: "305c84332a9bbcd4582fdec8f94180cecc4d832fb6c13e3ce7b648a23edb9fa6"
+sha256_texto: "ecebdaaffdf4b0b714eef00d9c3987f12bd9097efeae36f83d32eb8f96976d54"
 baixado_em: "2026-10-30"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal decreta e eu, Prefeito do Município de Campinas, promulgo a
 
 A) 3.1.3.0 – SERVIÇOS DE TERCEIROS ITEM II – Para atender os serviços do Corpo Taquigráfico ....... Cr$ 8.000,00
 
-B) 4.1.4.0 – MATERIAL PERMANENTE ITEM I – Móveis, máquinas de escritório, arquivos de aço e outros materiais de uso permanente para insta- lação dos serviços em geral ........................................ Cr$ 5.500,00 Cr$ 13,500,00
+B) 4.1.4.0 – MATERIAL PERMANENTE ITEM I – Móveis, máquinas de escritório, arquivos de aço e outros materiais de uso permanente para instalação dos serviços em geral ........................................ Cr$ 5.500,00 Cr$ 13,500,00
 
 **Artigo 3º** - O valor do presente crédito será coberto com o recurso proveniente das anulações de que trata o artigo anterior.
 

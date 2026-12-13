@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 12** - É facultado aos sacerdotes católicos , protestantes militantes nas igrejas instaladas no território paraibano e aos despachantes terrestres estaduais o direito de se inscreverem como segurados no Montepio do Estado da Paraíba (MEP).
 
-**Art. 28** - Ao formular o pedido de inscrição, que será dirigido ao Presidente do MIP, declarará o requerente o valor sôbre o qual pagará suas contribuições mensais, não po- dendo o mesmo ser inferior ao salário mínimo vigente, nem su perior ao dôbro do que vigorar para a Capital do Estado.
+**Art. 28** - Ao formular o pedido de inscrição, que será dirigido ao Presidente do MIP, declarará o requerente o valor sôbre o qual pagará suas contribuições mensais, não podendo o mesmo ser inferior ao salário mínimo vigente, nem su perior ao dôbro do que vigorar para a Capital do Estado.
 
 **Parágrafo único** - A contribuição mensal a que se refere êste artigo será equivalente à percentagem adotada no Regulamento do MEP para os funcionários em geral, calcula d a sôbre o valor declarado pelo segurado.
 
@@ -33,7 +33,7 @@ PESTA TAIA 1: 62 23/ 2
 
 **Art. 3º** - Uma vez inscrito o segurado de que tra ta esta Lei gozará de todos os direitos e vantagens ora' asse gurados ou que venham a ser assegurados aos funcionários em geral.
 
-**Art. 4º** - Uma vez matriculados no Montepio fi- cam obrigados a recolher 10% sôbre a quantia convencionada , compreendendo 5% como contribuição de funcionário público e 5% relativa à parte destinada ao empregador, devendo estas contribuições ser recolhidas diretamente ao MIP, ou atra - vés da Coletoria Estadual do lugar de résidência do segurado, até o décimo dia útil de cada mês.
+**Art. 4º** - Uma vez matriculados no Montepio ficam obrigados a recolher 10% sôbre a quantia convencionada , compreendendo 5% como contribuição de funcionário público e 5% relativa à parte destinada ao empregador, devendo estas contribuições ser recolhidas diretamente ao MIP, ou atra - vés da Coletoria Estadual do lugar de résidência do segurado, até o décimo dia útil de cada mês.
 
 **Art. 5º** - Não terão direito aos benefícios desta
 

@@ -17,7 +17,7 @@ GOVÊ RNO DA PARAIBA
 
 LEI N. 0 5. 493 , de 14 de novem bro de 19 91
 
-Estend e benef ícios das Leis nos. 5.445 / 91 e 5.458 /91,ao s servid ores dos órgão s que espec ifica, e dá outras provid ên- cias.
+Estend e benef ícios das Leis nos. 5.445 / 91 e 5.458 /91,ao s servid ores dos órgão s que espec ifica, e dá outras provid ências.
 
 O GOVE RNAD OR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

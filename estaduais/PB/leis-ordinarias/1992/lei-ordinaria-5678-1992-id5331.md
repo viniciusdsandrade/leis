@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.678 , de 17 de dezembro de 1992
 
-Reconhece de Utilidade Pública o CEN- TRO DE ESTUDOS TtCNICOS-CIENT!FICOS DA PARA!BA.
+Reconhece de Utilidade Pública o CENTRO DE ESTUDOS TtCNICOS-CIENT!FICOS DA PARA!BA.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10nn a seguinte Lei:
 
 Art. lO - Fica reconhecida de Utilidade Pública o Centro de Estudos Técnicos-Científicos da Paraíba-CETEP, com sede na cidade de João Pessoa-Pb.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 Art. JQ - Revogam-se as disposições em contrário.
 

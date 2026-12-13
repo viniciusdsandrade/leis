@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136882
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136882/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136882"
-sha256_texto: "bce5e12610b34f1f3ee521fa4c876bbbf03afe192caef02759fb2a5f57de9dad"
+sha256_texto: "28bdb498cc5a52bb5e1cdba56f96c7019116c89c0ede618963e402cf097d0e46"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 42, de 20 de março de 2024
@@ -89,7 +89,7 @@ Decreto nº 3.048, de 6 de maio de 1999
 
 **Art. 219.** A empresa contratante de serviços executados mediante cessão ou empreitada de mão-de-obra, inclusive em regime de trabalho temporário, deverá reter onze por cento do valor bruto da nota fiscal, fatura ou recibo de prestação de serviços e recolher a importância retida em nome da empresa contratada, observado o disposto no § 5º do art. 216. (Redação dada pelo Decreto nº 4.729, de 2003)
 
-**§ 1º** Exclusivamente para os fins deste Regulamento, entende-se como cessão de mão- de-obra a colocação à disposição do contratante, em suas dependências ou nas de terceiros, de segurados que realizem serviços contínuos, relacionados ou não com a atividade fim da empresa, independentemente da natureza e da forma de contratação, inclusive por meio de trabalho temporário na forma da Lei nº 6.019, de 3 de janeiro de 1974, entre outros.
+**§ 1º** Exclusivamente para os fins deste Regulamento, entende-se como cessão de mão-de-obra a colocação à disposição do contratante, em suas dependências ou nas de terceiros, de segurados que realizem serviços contínuos, relacionados ou não com a atividade fim da empresa, independentemente da natureza e da forma de contratação, inclusive por meio de trabalho temporário na forma da Lei nº 6.019, de 3 de janeiro de 1974, entre outros.
 
 **§ 2º** Enquadram-se na situação prevista no caput os seguintes serviços realizados mediante cessão de mão-de-obra: (...)
 

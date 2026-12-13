@@ -335,7 +335,7 @@ XVIII - encaminhar ao Conselho Estadual de Assistência Social os assuntos de su
 
 **Art. 22.** Os projetos de enfrentamento da pobreza compreendem a instituição de investimento econômico-social, buscando subsidiar, financeira e tecnicamente, iniciativas que lhes garantam meios, capacidade produtiva e de gestão para melhoria das condições gerais de subsistência, elevação do padrão de qualidade de vida, preservação do meio ambiente e sua organização social.
 
-**Art. 23.** O incentivo a projetos de enfrentamento da pobreza assentar- se-á na articulação e na participação de diferentes áreas governamentais e na cooperação entre organismos governamentais, não governamentais e da sociedade civil, podendo para isso firmar instrumentos de parceria.
+**Art. 23.** O incentivo a projetos de enfrentamento da pobreza assentar-se-á na articulação e na participação de diferentes áreas governamentais e na cooperação entre organismos governamentais, não governamentais e da sociedade civil, podendo para isso firmar instrumentos de parceria.
 
 ##### Seção IV Das Entidades e Organizações de Assistência Social
 

@@ -10,7 +10,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.parnamirim.rn.leg.br/norma/553"
 fonte_texto: "https://sapl.parnamirim.rn.leg.br/media/sapl/public/normajuridica/1990/553/lei_organica_municipal_consolidada_.pdf"
 sha256_fonte: "fee0c37c8c1a60992973cd8420172675cfd4543e0a68e3cc0351ddadbeb667e5"
-sha256_texto: "8e78404d611db57f8f4843b3b1aea6410aa045c01c6cfb2b9bf042358bbe91fa"
+sha256_texto: "ead2b34f9f11c430cc9b06d6d5b0b89a7fa2a37342eecccc7bcabd4ad6867aa2"
 baixado_em: "2026-10-15"
 ---
 
@@ -390,7 +390,7 @@ XXXII - regulamentar, licenciar, permitir, autorizar e fiscalizar a fixação de
 
 XXXII – regulamentar, licenciar, permitir, autorizar e fiscalizar a fixação de cartazes e anúncios, bem como a utilização de quaisquer outros meios de publicidade de propaganda, nos locais sujeitos ao poder de polícia municipal; (redação dada pela Emenda Revisional n.º 01/2020).
 
-XXXIII - prestar assistência nas emergências médico- hospitalares, de pronto-socorro, por seus próprios serviços ou mediante convênio com instituição especializada;
+XXXIII - prestar assistência nas emergências médico-hospitalares, de pronto-socorro, por seus próprios serviços ou mediante convênio com instituição especializada;
 
 XXXIV - fiscalizar e manter os serviços de fiscalização necessários ao exercício do seu poder de polícia administrativa;
 
@@ -494,7 +494,7 @@ III - criar distinção entre brasileiros ou preferência entre si;
 
 LEI ORGÂNICA DO MUNICÍPIO DE PARNAMIRIM/RN
 
-IV - subvencionar ou auxiliar de qualquer modo, com recursos pertencentes aos cofres públicos, quer pela imprensa, rádio, televisão, serviço de alto-falante ou qualquer meio de comunicação, propaganda político- partidária ou fins estranhos à administração;
+IV - subvencionar ou auxiliar de qualquer modo, com recursos pertencentes aos cofres públicos, quer pela imprensa, rádio, televisão, serviço de alto-falante ou qualquer meio de comunicação, propaganda político-partidária ou fins estranhos à administração;
 
 V - manter a publicidade de atos, programas, obras, serviços e campanhas de órgãos públicos que não tenham caráter educativo, informativo ou de orientação social, assim como a publicidade da qual consta em nomes simbólicos ou imagens que caracterizem promoção pessoal de autoridade ou servidores públicos;
 
@@ -834,7 +834,7 @@ LEI ORGÂNICA DO MUNICÍPIO DE PARNAMIRIM/RN
 
 decretos legislativos e resoluções.
 
-**§ 2º** - A função de controle é de caráter político- administrativo e se exerce sobre o Prefeito, Secretários e Diretores equivalentes, Mesa do legislativo e Vereadores; não se exerce, entretanto, sobre os agentes administrativos, sujeitos apenas à ação hierárquica.
+**§ 2º** - A função de controle é de caráter político-administrativo e se exerce sobre o Prefeito, Secretários e Diretores equivalentes, Mesa do legislativo e Vereadores; não se exerce, entretanto, sobre os agentes administrativos, sujeitos apenas à ação hierárquica.
 
 **§ 3º** - A função de assessoramento consiste em sugerir medidas de interesse público ao executivo, mediante indicação, podendo, ainda, a Câmara sugerir, igualmente, aos órgãos públicos Federais e Estaduais e mesmo os de caráter particular, medidas de interesse da coletividade.
 
@@ -1598,7 +1598,7 @@ LEI ORGÂNICA DO MUNICÍPIO DE PARNAMIRIM/RN
 
 **Art. 65** - Em caso de impedimento do Prefeito e do Vice-Prefeito, ou vacância dos respectivos cargos, assume a administração municipal o Presidente da Câmara.
 
-**Parágrafo único** - O presidente da Câmara recusando- se, por qualquer motivo, a assumir o cargo de Prefeito,
+**Parágrafo único** - O presidente da Câmara recusando-se, por qualquer motivo, a assumir o cargo de Prefeito,
 
 LEI ORGÂNICA DO MUNICÍPIO DE PARNAMIRIM/RN
 
@@ -1818,7 +1818,7 @@ perante as Instâncias Superiores da Justiça.
 
 Parágrafo único- As infrações político administrativas do Prefeito Municipal, sujeitas a julgamento pela Câmara dos Vereadores e sancionados com cassação do mandato, e o respectivo processo serão feitos mediante inquérito. (redação dada pela Emenda Revisional n.º 01/2020)
 
-**Art. 77** - São infrações político-administrativas do Prefeito as previstas em Lei Federal. Parágrafo Único - O Prefeito é julgado, pela prática de infrações político- administrativas, perante a Câmara Municipal.
+**Art. 77** - São infrações político-administrativas do Prefeito as previstas em Lei Federal. Parágrafo Único - O Prefeito é julgado, pela prática de infrações político-administrativas, perante a Câmara Municipal.
 
 **Art. 77** - Será declarado vago pela Câmara Municipal o cargo de Prefeito, além dos casos já previstos, quando: (redação dada pela Emenda Revisional n.º 01/2020)
 
@@ -1882,7 +1882,7 @@ LEI ORGÂNICA DO MUNICÍPIO DE PARNAMIRIM/RN
 
 VII - descumprir o orçamento aprovado para o exercício financeiro; (redação dada pela Emenda Revisional n.º 01/2020)
 
-VIII- praticar pessoalmente ato contra expressa disposição de lei, ou omitir- se na prática daqueles de sua competência; (redação dada pela Emenda Revisional n.º 01/2020)
+VIII- praticar pessoalmente ato contra expressa disposição de lei, ou omitir-se na prática daqueles de sua competência; (redação dada pela Emenda Revisional n.º 01/2020)
 
 IX - deixar de prestar contas; (redação dada pela
 
@@ -1894,7 +1894,7 @@ XI - ausentar-se do Município, por tempo superior ao permitido nesta Lei Orgân
 
 XII - proceder de modo incompatível com a dignidade e o decoro do cargo. (redação dada pela Emenda Revisional n.º 01/2020)
 
-**Parágrafo único** - Sobre o Vice-Prefeito, ou quem vier a substituir o Prefeito, incidem as infrações político- administrativas de que trata este artigo, sendo-lhe
+**Parágrafo único** - Sobre o Vice-Prefeito, ou quem vier a substituir o Prefeito, incidem as infrações político-administrativas de que trata este artigo, sendo-lhe
 
 LEI ORGÂNICA DO MUNICÍPIO DE PARNAMIRIM/RN
 
@@ -1910,7 +1910,7 @@ Emenda Revisional n.º 01/2020).
 
 III - a garantia de amplo direito de defesa e acompanhamento de todos os atos do procedimento; (redação dada pela Emenda Revisional n.º 01/2020)
 
-IV - a conclusão do processo em até 90 (noventa) dias a contar do recebimento da denúncia, findo os quais o processo será incluído na ordem do dia, sobrestando- se deliberação quanto a qualquer outra matéria; (redação dada pela Emenda Revisional n.º 01/2020)
+IV - a conclusão do processo em até 90 (noventa) dias a contar do recebimento da denúncia, findo os quais o processo será incluído na ordem do dia, sobrestando-se deliberação quanto a qualquer outra matéria; (redação dada pela Emenda Revisional n.º 01/2020)
 
 V - a perda do mandato pelo voto favorável de 2/3
 
@@ -1990,7 +1990,7 @@ V - comparecer à Câmara Municipal sempre que for convocado por esta,para prest
 
 **Art. 82** - Os Secretários Municipais e Coordenadores Regionais são solidariamente responsáveis com o Prefeito pelos atos que assinarem, ordenarem ou participarem. (redação dada pela Emenda Revisional n.º 01/2020)
 
-**Art. 83** - A competência do Secretário Regional limita- se à região para o qual foi nomeado. Parágrafo Único - Ao Secretário Regional, compete:
+**Art. 83** - A competência do Secretário Regional limita-se à região para o qual foi nomeado. Parágrafo Único - Ao Secretário Regional, compete:
 
 **Art. 83** - A competência do Coordenador Regional limita-se à região para a qual foi nomeado. (redação dada pela Emenda Revisional n.º 01/2020)
 
@@ -2138,9 +2138,9 @@ III- a remuneração do pessoal.
 
 LEI ORGÂNICA DO MUNICÍPIO DE PARNAMIRIM/RN
 
-I - o exercício de cargo de provimento em comissão ou de função gratificada no âmbito da Administração Pública Direta e Fundacional dos poderes Legislativo e Executivo Municipal, por cônjuge, companheiro, ou parente em linha reta, colateral ou por afinidade, até o 3° (terceiro) grau de Agentes Públicos (prefeito, vice- prefeito, secretário municipal, secretários municipais adjuntos e vereadores) e de serviço, investidos em cargos de direção e assessoramento, inclusive em circunstâncias que caracterizem ajuste para burlar a regra deste artigo, mediante reciprocidade nas nomeações e designações;
+I - o exercício de cargo de provimento em comissão ou de função gratificada no âmbito da Administração Pública Direta e Fundacional dos poderes Legislativo e Executivo Municipal, por cônjuge, companheiro, ou parente em linha reta, colateral ou por afinidade, até o 3° (terceiro) grau de Agentes Públicos (prefeito, vice-prefeito, secretário municipal, secretários municipais adjuntos e vereadores) e de serviço, investidos em cargos de direção e assessoramento, inclusive em circunstâncias que caracterizem ajuste para burlar a regra deste artigo, mediante reciprocidade nas nomeações e designações;
 
-II - a contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público no âmbito da Administração Pública Direta, Indireta e Fundacional dos poderes Legislativo e Executivo Municipal, por cônjuge, companheiro, ou parente em linha reta, colateral ou por afinidade, até o (terceiro) grau, de Agentes Públicos (prefeito, vice- prefeito, secretários municipais e vereadores) e de servidores em cargos de direção e assessoramento;
+II - a contratação por tempo determinado para atender à necessidade temporária de excepcional interesse público no âmbito da Administração Pública Direta, Indireta e Fundacional dos poderes Legislativo e Executivo Municipal, por cônjuge, companheiro, ou parente em linha reta, colateral ou por afinidade, até o (terceiro) grau, de Agentes Públicos (prefeito, vice-prefeito, secretários municipais e vereadores) e de servidores em cargos de direção e assessoramento;
 
 III - a contratação, em casos excepcionais de despesas ou inexigibilidade de licitação, de pessoas jurídicas da qual seja sócio ou empregado no âmbito da Administração Pública Direta, Indireta e Fundacional dos poderes Legislativo e Executivo, com afinidade até o 3° (terceiro) grau, de Agentes Públicos (prefeito, vice-
 
@@ -2736,7 +2736,7 @@ definido em lei municipal.
 
 I - o produto de arrecadação do imposto da União sobre rendas e proventos de qualquer natureza, incidente da fonte, sobre rendimentos pagos a qualquer título, pela administração direta, autarquia e fundações municipais;
 
-II - 50 % (cinquenta por cento) do produto da arrecada- ção do imposto e da União sobre propriedade territorial rural, relativo aos imóveis situados no Município;
+II - 50 % (cinquenta por cento) do produto da arrecadação do imposto e da União sobre propriedade territorial rural, relativo aos imóveis situados no Município;
 
 LEI ORGÂNICA DO MUNICÍPIO DE PARNAMIRIM/RN
 
@@ -3434,7 +3434,7 @@ II - os modos de criar, fazer e viver;
 
 III - as criações científicas, artísticas e tecnológicas;
 
-IV - as obras, objetos, documentos, edificações e demais espaços destinados às manifestações artístico- culturais;
+IV - as obras, objetos, documentos, edificações e demais espaços destinados às manifestações artístico-culturais;
 
 V - os conjuntos urbanos e sítios de valor histórico, paisagístico, artístico, arqueológico, paleontológico, ecológico e científico.
 
@@ -3496,7 +3496,7 @@ pessoa humana e da paternidade responsável, o planejamento familiar é livre de
 
 **§ 5º** - O Município, em convênio com o Estado, assegurará a assistência familiar na pessoa de cada um dos que a integram, criando mecanismos, para coibir a violência no âmbito de suas relações.
 
-**Art. 185** - A proteção e a assistência à família baseiam- se nos seguintes princípios:
+**Art. 185** - A proteção e a assistência à família baseiam-se nos seguintes princípios:
 
 I - prevalência dos direitos humanos;
 
@@ -3676,7 +3676,7 @@ a) a utilização inadequada dos imóveis urbanos;
 
 b) a proximidade de usos incompatíveis ou inconvenientes;
 
-c) o parcelamento do solo, a edificação ou o uso excessivos ou inadequados em relação à infra- estrutura urbana;
+c) o parcelamento do solo, a edificação ou o uso excessivos ou inadequados em relação à infra-estrutura urbana;
 
 d) a instalação de empreendimentos ou atividades que possam funcionar como pólos geradores de tráfego, sem a previsão da infraestrutura correspondente;
 
@@ -3892,7 +3892,7 @@ representa, no mínimo, 1% (um por cento) das receitas orçamentárias do munic�
 
 **§ 2º** - São isentas de impostos municipais as operações de transferência de imóveis desapropriados para fins de reforma agrária.
 
-**Art. 208** - Na política agrária, agrícola e de abastecimento, o Município executará, isolado ou conjuntamente com o Estado e a União, ações levando- se em conta, especificamente:
+**Art. 208** - Na política agrária, agrícola e de abastecimento, o Município executará, isolado ou conjuntamente com o Estado e a União, ações levando-se em conta, especificamente:
 
 I - a comercialização agrícola e abastecimento;
 
@@ -3944,7 +3944,7 @@ III - exercer o poder normativo e a direção superior da COMDECOM, orientando, 
 
 217-A - O Poder Executivo elaborará inventário e regulamentação do uso, ocupação e fruição dos bens naturais e culturais de interesses turísticos, observando as competências da União e do Estado.
 
-**§ 1º** - Para efeito de elaboração da Lei, define- se Turismo como: uma atividade econômica, social e
+**§ 1º** - Para efeito de elaboração da Lei, define-se Turismo como: uma atividade econômica, social e
 
 LEI ORGÂNICA DO MUNICÍPIO DE PARNAMIRIM/RN
 

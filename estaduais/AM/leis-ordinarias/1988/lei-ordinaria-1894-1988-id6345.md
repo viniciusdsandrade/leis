@@ -125,7 +125,7 @@ TRIBUNAL DE CONTAS DO MUNICÍPIO
 
 Conselheiro Procurador Procurador Adjunto Auditor Auditor Adjunto Auditor Assistente 367.880 349.490 331.120 331.120 298.070 268.160 763.310 725.190 687.090 687.090 618.480 556.630 1.131.190 1.074.680 1.018.210 1.018.210 916.550 824.790 TABELA II
 
-CARGOS VENC. (Cz$ 1,00) REPR. (Cz$ 1,00) TOTAL (Cz$ 1,00) - Secretário de Estado, Procurador Geral do Estado, Procurador Geral de Justiça, Comandante da Polícia Militar e Secretário do Gabinete do Vice-Governador - Subsecretário de Estado, Secretá-rio Particular do Vice-Governador, Subsecretário Executivo de Governo para Assuntos Técnicos, Subprocura-dor Geral do Estado e de Justiça e Subchefe da Casa Civil. 367.880 294.370 763.310 610.820 1.131.190 905.190
+CARGOS VENC. (Cz$ 1,00) REPR. (Cz$ 1,00) TOTAL (Cz$ 1,00) - Secretário de Estado, Procurador Geral do Estado, Procurador Geral de Justiça, Comandante da Polícia Militar e Secretário do Gabinete do Vice-Governador - Subsecretário de Estado, Secretário Particular do Vice-Governador, Subsecretário Executivo de Governo para Assuntos Técnicos, Subprocura-dor Geral do Estado e de Justiça e Subchefe da Casa Civil. 367.880 294.370 763.310 610.820 1.131.190 905.190
 
 TABELA III
 
@@ -177,7 +177,7 @@ TABELA XII
 
 SERVENTUÁRIO DE JUSTIÇA
 
-CARGOS VALOR (Cz$ 1,00) – Escrivão das Varas Criminais, das Varas de Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratuita. – Escrivão do Judicial e Anexos do Interior – Escreventes das Varas Criminais, das Varas do Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratuita. – Oficial de Justiça das Varas Criminais, das Varas do Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratui-ta. – Oficial de Justiça de 1ª Entrância – Oficial de Justiça das Varas Cíveis da Capital 110.200 110.200 93.630 80.230 66.800 64.100
+CARGOS VALOR (Cz$ 1,00) – Escrivão das Varas Criminais, das Varas de Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratuita. – Escrivão do Judicial e Anexos do Interior – Escreventes das Varas Criminais, das Varas do Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratuita. – Oficial de Justiça das Varas Criminais, das Varas do Júri Popular, da Vara Especializada de Menores, da Vara de Execuções Criminais e Varas de Assistência Judiciária Gratuita. – Oficial de Justiça de 1ª Entrância – Oficial de Justiça das Varas Cíveis da Capital 110.200 110.200 93.630 80.230 66.800 64.100
 
 TABELA XIII
 

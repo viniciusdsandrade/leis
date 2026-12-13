@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 art. 20 - Os beneficiados pelo disposto no art. 1º desta Lei, farão prova junto sos órgãos conpetentes do Govêrno do istado, e receberão um título de aposentudoria o qual dovorá ser regularmente apostilado no Tesouro do Estado.
 
-**Art. 38** - O Govêrno do Estado está autorizado a abrir o crédito necessário para ocorrer as despesas con o cumprinento desta Loi no exer- cício atual.
+**Art. 38** - O Govêrno do Estado está autorizado a abrir o crédito necessário para ocorrer as despesas con o cumprinento desta Loi no exercício atual.
 
 **Art. 49** - Esta Lei entrará en vi por na data de sua publi cação, revogadas as disposições en contrário. Palácio do Govêrno do istado da Paraíba, em Joño Pes
 

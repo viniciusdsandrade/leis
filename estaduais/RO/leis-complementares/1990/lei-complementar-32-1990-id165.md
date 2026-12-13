@@ -31,6 +31,6 @@ II - exercer a fiscalização contábil, financeira, orçamentária, operacional
 
 **Art. 35** - Compete, ainda, ao Tribunal de Contas do Estado:
 
-I - apreciar as contas prestadas anualmente pelo Governador) db Espado e pelos Prefeitos Municipais, nos ter- mos do art. 37 desta Lei Complementar;
+I - apreciar as contas prestadas anualmente pelo Governador) db Espado e pelos Prefeitos Municipais, nos termos do art. 37 desta Lei Complementar;
 
 II - acompanhar a arrecadação da receita a cargo do Estado d bs Municipios e das entidades referidas no art. I2, inciso I, desta Lei, mediante inspeções e auditorias, ou i ^

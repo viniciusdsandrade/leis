@@ -43,7 +43,7 @@ VI - encaminhar a CNCDO/RO os documentos de autorização de doação, imediatam
 
 VII - avaliar e processar tecidos oculares humanos para fins de utilização em transplantes ou enxertos;
 
-VIII - garantir a realização dos exames laboratoriais necessários à identificação de possíveis contra- indicações que impossibilitem a utilização do enxerto;
+VIII - garantir a realização dos exames laboratoriais necessários à identificação de possíveis contra-indicações que impossibilitem a utilização do enxerto;
 
 IX - disponibilizar todos os tecidos oculares obtidos, para distribuição pela CNCDO/RO;
 

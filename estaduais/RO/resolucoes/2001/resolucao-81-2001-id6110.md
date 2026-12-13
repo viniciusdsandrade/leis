@@ -25,7 +25,7 @@ A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, aprovou e eu promulgo a seguin
 
 **Parágrafo único.** Caberá aos servidores beneficiados pOí estes CUíSOS, o pagamento de 30% (trinta por cento) do valor das mensalidades.
 
-**Art. 2°.** As despesas decorrentes da aplicação desta Resolução correrão à conta de dotação orçamen- tária da Assembléia Legislativa.
+**Art. 2°.** As despesas decorrentes da aplicação desta Resolução correrão à conta de dotação orçamentária da Assembléia Legislativa.
 
 J~~ \_\_
 

@@ -55,7 +55,7 @@ III - A Função Comissionada Técnica - FCT, será percebida como retribuição
 
 **Art. 4°** As funções, gratificações e produtividade se equiparam a retribuição, conforme regulamentação prevista no art. 58 da Lei Complementar n° 053 de 31 de dezembro de 2001.
 
-**Art. 5º** Farão jus à percepção de funções, gratificações e produtividade de Serviços na Saúde, os servidores efetivos, temporários, comissionados, além de servidores do ex- território de Roraima e servidores estatutários de outros Orgãos, cedidos ou a disposição da Secretaria de Estado da Saúde, com exceção para a hipótese prevista no inciso III do art. 2° desta Lei, que não será aplicada aos servidores comissionados.
+**Art. 5º** Farão jus à percepção de funções, gratificações e produtividade de Serviços na Saúde, os servidores efetivos, temporários, comissionados, além de servidores do ex-território de Roraima e servidores estatutários de outros Orgãos, cedidos ou a disposição da Secretaria de Estado da Saúde, com exceção para a hipótese prevista no inciso III do art. 2° desta Lei, que não será aplicada aos servidores comissionados.
 
 **Art. 6º** Os servidores que farão jus ao recebimento de produtividade previsto nesta Lei, não poderão receber cumulativamente valores pagos por carga horária e a referida produtividade, que em caso positivo deverá ser priorizado o cumprimento de carga horária antes da realização de serviços em regime de produtividade.
 

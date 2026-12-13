@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 3.050 DE DE 1963 17 DE JUNHO Cria o municipio de Desterro de Malta o dá oU tras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 19** - Fica orlado o diatrito de Desterro de Malta, tenio por sóde o povoado de Desterro, que pasmará à categoria de Vila.
 
@@ -35,7 +35,7 @@ Art. 3e - Enquanto não se verificaren as eleições para Frofeito, Plos-Prefeit
 
 **Art. 48** - de eleições para Profeito, Tlo0-Pretal- to e Vereadores roalizar-se-ão en dete designada polo Iriba - nal Regional Eleitoral, de soôrdo com a legiolação em vigomi Parágrato únloo - Será de soto (7) o minero de Ve readores à Cânara Munialpal do municipio era oriado.
 
-**Art. 5°** - Pies extinto o Subeonisseriado de Polí- cia do extinto distrito de Desterro e oriado em seu lugar, • Comisoariado de Políoia do munieípio ora oriado.
+**Art. 5°** - Pies extinto o Subeonisseriado de Polícia do extinto distrito de Desterro e oriado em seu lugar, • Comisoariado de Políoia do munieípio ora oriado.
 
 **Art. 68** - Fios mantido o Cartório do Regietro 0% Til que Pessoao Naturale do antigo dimirito de Desterro, J02 peitados os direitos do atual serventuário. Art, 71 - Para ocorrer às despesas co e execução da presente lei, fios o Poder Exseutivo autoriaado a abrir • erédito especial de Gô 300.000,00 (trezentos nil ozuxeiros).
 

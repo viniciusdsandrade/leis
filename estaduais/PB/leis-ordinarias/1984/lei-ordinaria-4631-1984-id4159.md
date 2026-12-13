@@ -21,8 +21,8 @@ LEI N.° 4.631 , de 17 de de 19 84 setembro Dá nova redação ao Artigo 12 da L
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - O Artigo 12 da Lei n° 4.315, de 04 de de- zembro de 1981, passa a ter a seguinte redação: "O Conselho Diretor ser constituído por 05 (cinco) Membros designados pelo Governador do Estado, com mandato de 04 (quatro) anos.
+**Art. 18** - O Artigo 12 da Lei n° 4.315, de 04 de dezembro de 1981, passa a ter a seguinte redação: "O Conselho Diretor ser constituído por 05 (cinco) Membros designados pelo Governador do Estado, com mandato de 04 (quatro) anos.
 
-**Art. 20** - Revogadas as disposições em contrário, es- ta Lei entrara em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de setembro de 1984; 968 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR José Loureiro Lopes Secretário da Educação e Cultura
+**Art. 20** - Revogadas as disposições em contrário, esta Lei entrara em vigor na data de sua publicação. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de setembro de 1984; 968 da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR José Loureiro Lopes Secretário da Educação e Cultura
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 3/ 07/185%

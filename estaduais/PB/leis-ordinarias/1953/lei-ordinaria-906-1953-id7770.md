@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAÍBA LEIN. 906, de 3 de de 19 53. agosto Autoriza o Poder Executi- vo a conceder 1sençao de impos tos.
+GOVERNO DA PARAÍBA LEIN. 906, de 3 de de 19 53. agosto Autoriza o Poder Executivo a conceder 1sençao de impos tos.
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Governador autorizado a con- ceder, pelo prazo de dez (10) anos, à firma Teonas & Cia. Itda., isenção de todos os impostos estaduais relacionados com instala ção, funcionamento e atividade mercantis, neste Estado, de uma fábrica de tubos de aço galvanizados, arames para pregos, emba- lagem e farpados e parafusos em geral.
+**Art. 10** - Fica o Governador autorizado a conceder, pelo prazo de dez (10) anos, à firma Teonas & Cia. Itda., isenção de todos os impostos estaduais relacionados com instala ção, funcionamento e atividade mercantis, neste Estado, de uma fábrica de tubos de aço galvanizados, arames para pregos, embalagem e farpados e parafusos em geral.
 
 **Parágrafo único** - 0 prazo de 1senção, refer1- do neste artigo, contar-se-a a partir do início dos serviços de instalação da industria.
 

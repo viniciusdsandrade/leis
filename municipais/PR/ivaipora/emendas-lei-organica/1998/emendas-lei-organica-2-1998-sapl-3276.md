@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.ivaipora.pr.leg.br/norma/3276"
 fonte_texto: "https://sapl.ivaipora.pr.leg.br/media/sapl/public/normajuridica/1998/3276/emenda_a_lei_organica_municipal_no_02-1998_modificativa.pdf"
 sha256_fonte: "9204265de3b00c4f5d5d7cdf580b075a3c98419637306ce59aeb00b99af07ef9"
-sha256_texto: "264d2c49fb1786a954d5b594454697142062f0707225f3639efb9add1aa3163a"
+sha256_texto: "4698c68f2ad109c56c2b091f4154d81f01c06150fa9f5740373dc919baabab6a"
 baixado_em: "2026-10-15"
 ---
 
@@ -107,7 +107,7 @@ EMENDA MODIFICATIVA NP- 02/98 Sumula: Modifica o Artigo 22 e seus Incisos da Lei
 
 PARECER
 
-As Comissães supra mencionadas, em con- junto, ao examinarem a aludida Emenda Modificativa, concluíram sera mesma logica e constitucional.
+As Comissães supra mencionadas, em conjunto, ao examinarem a aludida Emenda Modificativa, concluíram sera mesma logica e constitucional.
 
 As Comissoes entendendo da necessidade da mesma, emitem parecer opinando pela sua aprovaçao.
 
@@ -125,7 +125,7 @@ EDITAL DE CONVOCAÇÃO N ° 06/98
 
 O Presidente da Cãmara de Vereadores de Ivaipora, Estado do Paraná, no uso de
 
-suas atribuiçães regimentais e de acor- do com a Lei Ordânica do Municipio,
+suas atribuiçães regimentais e de acordo com a Lei Ordânica do Municipio,
 
 CONVOCA:
 

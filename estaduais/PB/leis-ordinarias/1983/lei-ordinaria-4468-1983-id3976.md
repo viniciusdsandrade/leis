@@ -25,6 +25,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua pu blicação.
 
-**Art. 3º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA; em João Pes- soa, 22 de junho de 1983; 95º da Proclamação da República. LEITE WILSON GOVERNADOR ( LUIZ SIINIO RAMALHO ) SECRETARIO DO IMTERIOR E JUSTIÇA
+**Art. 3º** - Revogam-se as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA; em João Pessoa, 22 de junho de 1983; 95º da Proclamação da República. LEITE WILSON GOVERNADOR ( LUIZ SIINIO RAMALHO ) SECRETARIO DO IMTERIOR E JUSTIÇA
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 24 / finha/ 1983 suleite

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.santalucia.pr.leg.br/norma/1254"
 fonte_texto: "https://sapl.santalucia.pr.leg.br/media/sapl/public/normajuridica/2024/1254/lei_complementar_31_2024_dispoe_sobre_o_codigo_posturas_do_municipio_de_santa_lucia_pdf.pdf"
 sha256_fonte: "68820e2a22bdcab1fd3515aae19c99dbfae520683b0b8a540fb078b2c2c2d890"
-sha256_texto: "65d38466dae6c17eec6d3aac80f8a3a3c2bfc8d89891d650b6053513440c0b93"
+sha256_texto: "464159f537ddd02f8d9b6b810ec0d1cb6ecaa5323e750c557102cc89b86fa78a"
 baixado_em: "2026-10-16"
 ---
 
@@ -201,7 +201,7 @@ DO COMÉRCIO AMBULANTE
 
 **Art. 28.** Enquadram-se nesta categoria as feiras livres e de arte e artesanato.
 
-**Art. 29.** As feiras-livres serão sempre de caráter transitório e de venda exclusivamente a varejo e destinar- se-ão ao abastecimento supletivo de gêneros alimentícios e artigos de primeira necessidade.
+**Art. 29.** As feiras-livres serão sempre de caráter transitório e de venda exclusivamente a varejo e destinar-se-ão ao abastecimento supletivo de gêneros alimentícios e artigos de primeira necessidade.
 
 **Art. 30.** As feiras, de qualquer natureza, serão localizadas, orientadas e fiscalizadas pela Secretaria de Obras, Secretaria de Agricultura e Meio Ambiente e Secretaria de Saúde e Ação Social, ao qual cabe redimensioná- las, remanejá-las ou proibir o seu funcionamento.
 

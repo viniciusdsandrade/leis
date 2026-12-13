@@ -445,7 +445,7 @@ VI - de Órgãos representativos dos Tribunais e Órgãos autônomos.
 
 https://sei.sistemas.ro.gov.br/sei/controlador.php?acao=documento\_imprimir\_web&acao\_origem=arvore\_visualizar&id\_documento=16912801&infra… 12/27
 
-**Art. 26.** A dotação orçamentária e o pagamento de Precatórios constarão na Unidade Orçamentária Recursos sob a Supervisão da SEFIN - RS- SEFIN.
+**Art. 26.** A dotação orçamentária e o pagamento de Precatórios constarão na Unidade Orçamentária Recursos sob a Supervisão da SEFIN - RS-SEFIN.
 
 **§ 1°** A RS-SEFIN deverá abrir domicílio bancário específico para depósitos e pagamentos de precatórios.
 
@@ -931,7 +931,7 @@ emendas parlamentares.
 
 **§ 5°** A abertura de créditos adicionais não previstos neste artigo dependerão de autorização legislativa específica.
 
-**Art. 83.** As Entidades Privadas beneficiadas com recursos públicos, a qualquer título, submeter- se-ão à fiscalização do Poder concedente, com a finalidade de verificar o cumprimento de metas e objetivos para os quais receberam os recursos.
+**Art. 83.** As Entidades Privadas beneficiadas com recursos públicos, a qualquer título, submeter-se-ão à fiscalização do Poder concedente, com a finalidade de verificar o cumprimento de metas e objetivos para os quais receberam os recursos.
 
 **Art. 84.** As Unidades Orçamentárias do Poder Executivo, na elaboração de suas propostas orçamentárias e ajustes do seu Plano Plurianual para o exercício de 2021, deverão compatibilizar seus projetos de acordo com as diretrizes especificadas no Plano de Desenvolvimento Estadual Sustentável de Rondônia - PDES.
 

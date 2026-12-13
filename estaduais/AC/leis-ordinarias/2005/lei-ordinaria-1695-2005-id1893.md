@@ -257,7 +257,7 @@ DIRETOR-PRESIDENTE
 
 CONSELHO DE GESTÃO DA EDUCAÇÃO PROFISSIONAL
 
-Gerência de Pesquisa e Desen-volvimento de novos Produtos da Educação Profissional
+Gerência de Pesquisa e Desenvolvimento de novos Produtos da Educação Profissional
 
 Assessoria Jurídica
 
@@ -297,7 +297,7 @@ Centro de EP em Saúde Maria Moreira da Rocha
 
 coo
 
-Centro de Formação e Tecno-logias da Floresta - CEFLORA
+Centro de Formação e Tecnologias da Floresta - CEFLORA
 
 coo
 

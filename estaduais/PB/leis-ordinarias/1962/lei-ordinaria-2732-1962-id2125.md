@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. 2.732 , de 2 de JANEIRO de 1962 Autoriza o Govêrno do Estado a elevar a subvenção da Escola Comer- cio "Adelino Pinto", da cidade de An tenor Navarro.
+LEI N. 2.732 , de 2 de JANEIRO de 1962 Autoriza o Govêrno do Estado a elevar a subvenção da Escola Comercio "Adelino Pinto", da cidade de An tenor Navarro.
 
 O GOVERNADOR DO ESTADO DA PARAIBA Faço saber que o Poder Legisiativo, decreta e eu sanciono a seguinte Lei :
 

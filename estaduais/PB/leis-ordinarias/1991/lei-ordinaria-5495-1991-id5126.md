@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lo - A Escola Estadual de lO Grau do Distrito de Guarita em Itabaiana passa a denominar-se Escola Estadual de lO Grau José Pedro de Araújo.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicacão.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicacão.
 
 **Art. 30** - Revogam-se as disposicões em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 14 de novembro de 1991; 1030 da Proclamacão da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 14 de novembro de 1991; 1030 da Proclamacão da República.
 
 12--~ C!CERO DE GOVERNADOR
 

@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 MENSAGEM NO 033/93. EXCELENTISSIMO SENHOR GOVERNADOR DO ESTADO.
 
-O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ES- TADO DE RONDONIA, comunica a Vossa Excelência que promulgou Complementar n° 075, de 12 de abril de 1993, nos ter- a Lei mos do § 79 do art. 42 da Constituição Estadual. Y2 de abril de 1993.
+O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDONIA, comunica a Vossa Excelência que promulgou Complementar n° 075, de 12 de abril de 1993, nos ter- a Lei mos do § 79 do art. 42 da Constituição Estadual. Y2 de abril de 1993.
 
 LEI COMPLEMENTAR N° 075, DE 12 DE ABRIL DE 1993. Materia vetada pelo Governador do Estado e Legislativa, mantida pela Assembleia Lei de do Projeto Complementar que "Cria o Fundo de Planejamento e Execução de Eletrificação Rural do Estado de Rondônia". A Assembléia Legislativa do Estado de Rondônia eu, Silvernani da Assembléia manteve e Santos, Presidente Legislativa, nos do art. 42 da Constituição $ 79 termos do Estadual, promulgo a seguinte Lei: - Fica criado, nos termos do $ 29, do
 
 Art. da Constituição do Estado de Rondônia, o Fundo de
 
-art. 161, Execução de Eletrificação Rural do Estado de Planejamento e Rondônia, diretamente subordinado à Secretaria de Estado da Agricultura, Abastecimento e Reforma Agrária - SEAGRI, com autonomia adminis- trativa e financeira.
+art. 161, Execução de Eletrificação Rural do Estado de Planejamento e Rondônia, diretamente subordinado à Secretaria de Estado da Agricultura, Abastecimento e Reforma Agrária - SEAGRI, com autonomia administrativa e financeira.
 
 **Parágrafo único** - A autonomia técnica ficará a cargo das Centrais Elétricas do Estado de Rondônia - CERON. Fundo de Planejamento e Execução
 
@@ -33,13 +33,13 @@ I - ciamentos aos produtores rurais; desenvolvimento socio-econô- acelerar o
 
 II - mico do homem do campo;
 
-III - incrementar as condições para a implan- tação das micro-agro-indústrias com a devida infra-estru- tura.
+III - incrementar as condições para a implantação das micro-agro-indústrias com a devida infra-estru- tura.
 
 **Art. 30** - Constituirão recursos do FERRO:
 
 I - dotação orçamentária específica do Estado; doações e subsídios da União, do Estado,
 
-II - dos Municipios e de outras entidades nacionais e estrangei- ras;
+II - dos Municipios e de outras entidades nacionais e estrangeiras;
 
 III - empréstimos ou reçursos a fundo perdido de qualquer origem; convênios com outros fundos de investi-
 
@@ -49,9 +49,9 @@ V - receitas eventuais.
 
 Diário Oficia N° 2762i0 dia 26104193 Pubicado no
 
-**§ 10** - Os recursos de que trata o inciso I, deste artigo, serao de 3% (tres por cento) das receitas cor- rentes, apurados em balancetes do mês anterior. $ 29 - A Secretaria de Estado da Fazenda - SE- FAZ, deverá transferir mensalmente ao Banco do Estado de Rondônia S/A - BERON, os recursos que trata este artigo.
+**§ 10** - Os recursos de que trata o inciso I, deste artigo, serao de 3% (tres por cento) das receitas correntes, apurados em balancetes do mês anterior. $ 29 - A Secretaria de Estado da Fazenda - SEFAZ, deverá transferir mensalmente ao Banco do Estado de Rondônia S/A - BERON, os recursos que trata este artigo.
 
-**Art. 49** - A Secretaria de Estado da Agricul- tura, Abastecimento e Reforma Agrária - SEAGRI, será o órgão gestor do Fundo de Planejamento e Execução de Eletrificação Rondônia - FERRO e o Banco do Estado de Rondônia Rural de S/A - BERON, o seu agente financeiro.
+**Art. 49** - A Secretaria de Estado da Agricultura, Abastecimento e Reforma Agrária - SEAGRI, será o órgão gestor do Fundo de Planejamento e Execução de Eletrificação Rondônia - FERRO e o Banco do Estado de Rondônia Rural de S/A - BERON, o seu agente financeiro.
 
 **Art. 59** - O Fundo de Planejamento e Execução de Eletrificação Rural de Rondônia - FERRO, dara acesso ao à pequenos e financiamento produtores Associações e Cooperativas rurais, conforme definição rurais. federal, observadas as seguintes condições:
 
@@ -63,7 +63,7 @@ III - Estado e do Município onde estiver localizada a Uniao, do propriedade. fi
 
 **Art. 69** - 0
 
-Lei Complementar, será pago com a produção agrícola e agro- pecuária.
+Lei Complementar, será pago com a produção agrícola e agropecuária.
 
 **Art. 7º** - A quitação do débito de que trata o artigo anterior, obedecerá os seguintes critérios:
 
@@ -83,10 +83,10 @@ ASSEMBLEIA LEGISLATIVA
 
 **Art. 99** - Os projetos, maquinários e obras de financiados, construção civil, pela Lei presente poderão ser adquiridos de Indústrias, Complementar, só Comércio e Profissionais Liberais, estabelecidos com sede e domicilio fiscal no Estado de Rondonia.
 
-**Art. 10** - Fica o Poder Executivo, autorizado a valor de Cr$ 100.000.000,00 (cem abrir crédito especial no milhões de cruzeiros), destinados a custear as despesa ini- ciais com a implantação e financiamento dos primeiros proje- tos de eletrificação rural.
+**Art. 10** - Fica o Poder Executivo, autorizado a valor de Cr$ 100.000.000,00 (cem abrir crédito especial no milhões de cruzeiros), destinados a custear as despesa iniciais com a implantação e financiamento dos primeiros projetos de eletrificação rural.
 
 **Art. 11** - 0 Poder Executivo, no prazo de 90 (noventa) dias, baixará o competente regulamento, para o cumprimento da presente Lei Complementar.
 
 **Art. 12** - Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Art. 13** - Revogam-se as disposições em contrá- rio. ASSEMBLÉIA LEGISLATIVA, de abril de 1993.
+**Art. 13** - Revogam-se as disposições em contrário. ASSEMBLÉIA LEGISLATIVA, de abril de 1993.

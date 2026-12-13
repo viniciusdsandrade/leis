@@ -43,7 +43,7 @@ V – incentivar o estudante para acesso ao Ensino Médio e Ensino Superior.
 
 #### CAPÍTULO II DOS INCENTIVOS FINANCEIROS
 
-**Art. 5º** A oferta de incentivo financeiro fornecido aos beneficiários do programa dar- se-á por meio de:
+**Art. 5º** A oferta de incentivo financeiro fornecido aos beneficiários do programa dar-se-á por meio de:
 
 I – incentivo à retomada, no valor de R$ 500,00 (quinhentos reais);
 

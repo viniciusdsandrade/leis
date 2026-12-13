@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/20128/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/20128/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "20128"
-sha256_texto: "143096748e27f38ad27a44d223b5245d520cf20af223ebc74b6509d261c49559"
+sha256_texto: "d94d74282418799ea3e6d5cbfc0bae8bae8f7c3fbc6c6fe6fb04a806e3e86e7b"
 baixado_em: "2026-10-21"
 ---
 # Norma de Execução Conjunta Coana / Cotec nº 1, de 13 de abril de 1993
@@ -41,4 +41,4 @@ RENATO CARRERI PALOMBA
 Coordenador-Geral do Sistema de Controle Aduaneiro  
   
 MAGNO AUGUSTUS PAWLOWSKI  
-Coordenador-Geral de Tecno-logia e de Sistemas de In- formação
+Coordenador-Geral de Tecnologia e de Sistemas de Informação

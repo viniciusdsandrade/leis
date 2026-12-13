@@ -21,7 +21,7 @@ LEI N.° 2.864
 
 de 19 junho , de 25 de Concede guxílio aos Círcu los e à Federação dos Operários do Estado da Paraíba.
 
-O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Poder Executivo autorizado a conce- der um auxilio na importância de C$ 500.000,00 (quinhentos mil cru zeiros) aos Círculos Operários e a sua Federação como contribui - ção para viagem dos seus delegados ao Congresso Nacional Circulis ta, a realizar-se no Estado de São Paulo.
+O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. lº - Fica o Poder Executivo autorizado a conceder um auxilio na importância de C$ 500.000,00 (quinhentos mil cru zeiros) aos Círculos Operários e a sua Federação como contribui - ção para viagem dos seus delegados ao Congresso Nacional Circulis ta, a realizar-se no Estado de São Paulo.
 
 **Art. 28** - Esta lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Peg soa, da Republica. 25 de junho de 1962; 74° de Proclamaçao EAR \_17 PF
 

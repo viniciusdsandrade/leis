@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei5641-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/5641/1989"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f769fbe234101a01a05a8aa0234"
 sha256_fonte: "333d325cd991eaff505d39a0cb2abe1103e31432e0927de0ad1232787cc0a0af"
-sha256_texto: "0ba6ed21ce9861d67165517bfd6ba0ba4ef2cbf3597d9100930adc22076cd4f9"
+sha256_texto: "a34628473db59030a08562ebb964921fbdeec6ed9a75168d985d87fe40f8e072"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -1421,7 +1421,7 @@ I - Na transmissão do domínio útil, 1/3 (um terço)do valor venal do imóvel;
 
 II - Na transmissão do domínio direto, 2/3 (dois terços) do valor venal do imóvel;
 
-III - Na instituição ou venda do direito real de usufruto, uso ou habitação, inclusive a transferência onerosa ao nu- proprietário, 1/3 (um terço) do valor venal do imóvel;
+III - Na instituição ou venda do direito real de usufruto, uso ou habitação, inclusive a transferência onerosa ao nu-proprietário, 1/3 (um terço) do valor venal do imóvel;
 
 IV - Na transmissão da nua propriedade, 2/3 (dois terços) do valor venal do imóvel;
 

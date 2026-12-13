@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/44811"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2017/44811/44811_texto_integral.pdf"
 sha256_fonte: "dfd6a93682a998ac28645e7eaf23dae7af3436ec4613fdba81928638ec020b3d"
-sha256_texto: "79c4fa30cb73f2d605d7e3de40839c4383d320fdd481d58d37b0d14c373a6c42"
+sha256_texto: "77513a4044ae246c566483e438e9844eb9beb5e018f966acd3901f13f54c49ee"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito “Zumbi dos Palmares” a Flavia Mellysse de Souza.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido Diploma de Mérito “Zumbi dos Palmares” a Flavia Mellysse de Souza por sua contribuição à valorização da comunidade negra e da cultura afro- brasileira.
+**Art. 1º** Fica concedido Diploma de Mérito “Zumbi dos Palmares” a Flavia Mellysse de Souza por sua contribuição à valorização da comunidade negra e da cultura afro-brasileira.
 
 **Art. 2º** À homenageada será entregue diploma conforme especificações do art. 17 da Resolução nº 717, de 16 de dezembro de 1999.
 

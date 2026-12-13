@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 20
 
-LEI N.° de de 1988 junho 5.036 Autoriza o Poder Executivo a abrir cré- ditos suflementares até o limite de CZ$ ... 31.022.265.000,00 e dá outras providências.
+LEI N.° de de 1988 junho 5.036 Autoriza o Poder Executivo a abrir créditos suflementares até o limite de CZ$ ... 31.022.265.000,00 e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Poder Executivo autorizado a abrir Crédi tos Suplementares ao Orçamento do Estado - Lei n° 4.989, de 15 de dezem - bro de 1987, até o limite de CZ$ 31.022.265.000,00 (trinta e hum bilhões, vinte e dois milhões e duzentos e sessenta e cinco mil cruzados), utili - zando os recursos do Excesso de Arrecadação das Receitas do Tesouro , de acordo com o art. 43, § 18, inciso II, da Lei Federal n° 4.320, de 17 de março de 1964, sendo:
 
-I - CZ$ 22.300.000.000,00 (vinte e dois bilhões e trezen- tos milhões de cruzados), para pagamento de Pessoal e Encargos Sociaisdos Orgãos da Administração Direta, Direta Descentralizada e Indireta, insti- tuídas pelo Poder Público a seguir indicados:
+I - CZ$ 22.300.000.000,00 (vinte e dois bilhões e trezentos milhões de cruzados), para pagamento de Pessoal e Encargos Sociaisdos Orgãos da Administração Direta, Direta Descentralizada e Indireta, instituídas pelo Poder Público a seguir indicados:
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 2/ / 06 / 1988 GABINETE (VIL DO GOVERNADOR
 
@@ -59,7 +59,7 @@ III - Cz$ 6.412.865.000,00 (Seis bilhões, quatrocen tos e doze milhões e oitoc
 
 875.00ął 38000 - FUNDO DE DESENVOLVIMENTO DO ESTADO 38101 - RECURSOS SOB A SUPERVISÃO DO GABINETE DO 875.000 PLANEJAMENTO E AÇÃO GOVERNAMENTAL 07090451.150 - PROJETOS ESPECIAIS DE DESENVOLVIMENTO E- 510.000 CONÔMICO SOCIAL 07391831.154 - OPERACIONALIZAÇÃO DO PLANO DO POVO 200.000 10.000 07391832.200 - ADMINISTRAÇÃO DO PLANO DO POVO 08482461.149 - REVITALIZAÇÃO DO CENTRO HISTÓRICO 10.000 JOÃO PESSOA 5.000 08482471.144 - RESTAURAÇÃO DO TEATRO SEVERINO CABRAL 50.000 08653631.145 - HOTEL TURÍSTICO DE CAMPINA GRANDE 11633541.161 - CENTRO DE EXPOSIÇÕES DE CONFECÇÕES 30.00ął CALÇADOS 60.000 11653641.160 - COMPLEXO TURÍSTICO COSTA DO SOL 300.000 39000 - RESERVA DE CONTINGENCIA 300.000 39000 - RESERVA DE CONTINGENCIA 300.000 99999999.999 - RESERVA DE CONTINGENCIA 2.698.147 40000 - TRANSFERÊNCIAS A MUNICÍPIOS 2.698.14łł 40101 - TRANSFERÊNCIAS A MUNICIPIOS 07381812.143 - COTA-PARTE DOS MUNICÍPIOS NA ARRECADA ÇÃO DO IMPOSTO SOBRE A CIRCULAÇÃO DE 2.606.961 MERCADORIAS 07381812.144 - COTA-PARTE DOS MUNICÍPIOS NA ARRECADA ÇÃO DO IMPOSTO SOBRE A TRANSMISSÃO DE 91.186 BENS IMÖVEIS
 
-**Art. 2º** - O Poder Executivo podera efetuar o remane- jamento dos valores constantes do art. 18, da presente Lei para a- tender despesas entre os Órgãos, projetos e atividades, indicados nesse artigo, até o limite do 25% (vinte e cinco por cento).
+**Art. 2º** - O Poder Executivo podera efetuar o remanejamento dos valores constantes do art. 18, da presente Lei para atender despesas entre os Órgãos, projetos e atividades, indicados nesse artigo, até o limite do 25% (vinte e cinco por cento).
 
 **Art. 3º** - Esta Lei entra em vigor na data de sua publicação.
 

@@ -43,7 +43,7 @@ III - prestar assistência juridica aos municípios;
 
 IV - prestar assistência jurídica aos necessitados;
 
-V - defender, em juízo, ou fora dele, ativa e pas sivamente, atos do Governador do Estado, praticados nesta qualidade; U. - promover a representação do Estado nas Assem bléias Gerais e reunioesl de Cotistas das entidades nas quais o Estado te nha participação ou interesse; VI propor as alterações de estrutura e de compe- tência das entidades da inistraçao Indireta do Estado, bem como a extin ção das mesmas ou criação outras, ouvido o Secretário Chefe da Casa Ci- vil;
+V - defender, em juízo, ou fora dele, ativa e pas sivamente, atos do Governador do Estado, praticados nesta qualidade; U. - promover a representação do Estado nas Assem bléias Gerais e reunioesl de Cotistas das entidades nas quais o Estado te nha participação ou interesse; VI propor as alterações de estrutura e de competência das entidades da inistraçao Indireta do Estado, bem como a extin ção das mesmas ou criação outras, ouvido o Secretário Chefe da Casa Civil;
 
 \*y ,v>. ^ k? ^>
 
@@ -119,7 +119,7 @@ a) Estagiários;
 
 b) Comissão de Concurso;
 
-V - Unidade Setorial dos Sistemas Estaduais e Admi- nistração e Finanças:
+V - Unidade Setorial dos Sistemas Estaduais e Administração e Finanças:
 
 a) Departamento de Administração.
 
@@ -135,7 +135,7 @@ Art\. 52 - Além das atribuições definidas em lei compete ao Procurador Geral 
 
 V propor ao Governador a declaração de nulidade de atos administrativo^ da administração direta ou indireta;
 
-II - propor representação sobre inconstitucionali- dade de leis, consoante os fins previstos na Constituição da República Fe derativa do Brasil;
+II - propor representação sobre inconstitucionalidade de leis, consoante os fins previstos na Constituição da República Fe derativa do Brasil;
 
 III - representar, a pedido do Governador do Estado, ao Tribunal competente acerca da inconstitucionalidade de leis em atos es taduais e municipais, por determinação do Governador do Estado ou solicita ção do Prefeito ou Presidente da Câmara Municipal, respectivamente;
 
@@ -201,7 +201,7 @@ Parágrafo Ünico - 0 Corregedor da Procuradoria Geral do Estado será auxiliado
 
 **Art. 11** Y Ao Corregedor da Procuradoria Geral do Estado compete:
 
-realizar correições ordinárias, para verifica- ção da regularidade e efic ícia dos serviços prestados pelos ocupantes da carreira;
+realizar correições ordinárias, para verificação da regularidade e efic ícia dos serviços prestados pelos ocupantes da carreira;
 
 II - proceder, de ofício ou por determinação do Pro curador Geral, correiçoes extraordinárias nas unidades da Procuradoria Ge ral do Estado, para sanar abusos que comprometam sua atuação;
 
@@ -241,7 +241,7 @@ VII - minutar decretos de declaração de utilidade ou necessidade pública e de
 
 I - representar a Fazenda do Estado em processos ou ações de qualquer natureza cujo objetivo principal, incidente ou acessório, verse sobre direitos reais, posse, patrimônio imobiliário e águas do domí nio do Estado;
 
-II - promover ações discriminatórias de terras devo- lutas do Estado;
+II - promover ações discriminatórias de terras devolutas do Estado;
 
 III - promover, por via amigável ou judicial, as desa propriaçoes de interesse do Estado;
 
@@ -303,7 +303,7 @@ II - organizar seminários, cursos, estágios, treina me ntos e atividades corre
 
 jll \- divulgar matérias doutrinária, legislativa e jurisprudencial;
 
-Wrvyeditar revistas de estudos jurídicos e bole- tins periódicos; V\\- efetuar o fichamento sistemático de pareceres e trabalhos forenses, bem como d^ legislação, doutrina e jurisprudência, re
+Wrvyeditar revistas de estudos jurídicos e boletins periódicos; V\\- efetuar o fichamento sistemático de pareceres e trabalhos forenses, bem como d^ legislação, doutrina e jurisprudência, re
 
 lacionados com as atividades e os fins da Administração Publica;
 
@@ -311,7 +311,7 @@ VI - elaborar pesquisas bibliográficas por solicita ção dos órgãos da Procu
 
 VII - elaborar súmulas para uniformização da juris prudência administrativa do Estado.
 
-**§ 12** - As súmulas a que se refere o inciso VII serão submetidas ao exame do Procurador Geral do Estado e passarão a vigorar a- pós homologação do Governador do Estado e publicação no Diário Oficial,com numeração seguida.
+**§ 12** - As súmulas a que se refere o inciso VII serão submetidas ao exame do Procurador Geral do Estado e passarão a vigorar após homologação do Governador do Estado e publicação no Diário Oficial,com numeração seguida.
 
 **§ 22** - Nenhum órgão da Administração Pública, centra lizada ou descentralizada, poderá decidir em divergência com as súmulas.
 
@@ -415,7 +415,7 @@ Art. 27-0 concurso terá validade por 02 (dois) anos, a contar da data da public
 
 ##### SEÇÃO III DA POSSE
 
-Art. 29^ PrWurador do Estado deverá tomar posse no prazo de 30 (trinta) dias, yxoi jtados\da publicação do decreto de nomeação no Diá- rio Oficial, prorrogáví Ipor iguVl tempo, a critério do Procurador Geral. do. Estado.
+Art. 29^ PrWurador do Estado deverá tomar posse no prazo de 30 (trinta) dias, yxoi jtados\da publicação do decreto de nomeação no Diário Oficial, prorrogáví Ipor iguVl tempo, a critério do Procurador Geral. do. Estado.
 
 i
 
@@ -473,7 +473,7 @@ III - a qualidade dos trabalhos forenses;
 
 IV - a aprovação em cursos regularmente freqüentados , comprovados por diplomas ou certificados;
 
-V - a capacidade de liderança, de iniciativa e preste- za de decisão;
+V - a capacidade de liderança, de iniciativa e presteza de decisão;
 
 VI - trabalhos jurídicos publicados.
 

@@ -83,7 +83,7 @@ baixado_em: 2026-10-13
 
 **IV** - suspensão das atividades dos estabelecimentos, se causarem risco ou ameaça de natureza higiênico–sanitária ou no caso de embaraço da ação fiscalizadora; e
 
-**V -** interdição total ou parcial do estabelecimento, quando a infração consistir na falsificação ou adulteração de produtos ou se verificar a inexistência de condições higiênico- sanitárias adequadas.
+**V -** interdição total ou parcial do estabelecimento, quando a infração consistir na falsificação ou adulteração de produtos ou se verificar a inexistência de condições higiênico-sanitárias adequadas.
 
 **§ 1º** As multas poderão ser elevadas até o máximo de cinquenta vezes, quando o volume do negócio do infrator faça prever que a punição será ineficaz.
 

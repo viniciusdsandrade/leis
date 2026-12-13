@@ -169,7 +169,7 @@ I – o local onde, cumulativamente, possua residência e exerça profissão;
 
 II – caso possua residência e exerça profissão em mais de um local, o endereço constante da Declaração de Imposto de Renda.
 
-**§ 3º** Na impossibilidade de se precisar o domicílio tributário da pessoa natural nos termos dos §§ 1º e 2º deste artigo, a autoridade administrativa poderá fixá- lo tomando por base o endereço que vier a ser apurado em órgãos públicos, nos cadastros de domicílio eleitoral e nos cadastros de empresa seguradora e concessionária de serviço público, dentre outros.
+**§ 3º** Na impossibilidade de se precisar o domicílio tributário da pessoa natural nos termos dos §§ 1º e 2º deste artigo, a autoridade administrativa poderá fixá-lo tomando por base o endereço que vier a ser apurado em órgãos públicos, nos cadastros de domicílio eleitoral e nos cadastros de empresa seguradora e concessionária de serviço público, dentre outros.
 
 **§ 4º** No caso de pessoas jurídicas de direito privado, não sendo possível determinar a vinculação do veículo na data da ocorrência do fato gerador, nos termos do inciso II do § 1º deste artigo, presume-se como domicílio o local do estabelecimento onde haja indícios de utilização do veículo com predominância sobre os demais estabelecimentos da mesma pessoa jurídica.
 

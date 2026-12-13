@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/57435"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2025/57435/decreto_legislativo_no_6.164-2025.pdf"
 sha256_fonte: "a2767b3cea7ff00602620e97dd6698d95779f447c056b4e362fddff77bbd9dad"
-sha256_texto: "5c629cde10ab9cc9546ac5055c0f4ea3556645f4c9cae69aaed9504bd5513320"
+sha256_texto: "e2528333613284ce2134850464c0bd229ac1d6f102cf6dcf2dee08748a8b3126"
 baixado_em: "2026-10-30"
 ---
 
@@ -23,7 +23,7 @@ Concede Diploma de Mérito "Zumbi dos Palmares" a Cleber Geraldo da Silva.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu promulgo o seguinte Decreto Legislativo:
 
-**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Cleber Geraldo da Silva por sua contribuição à valorização da comunidade negra e da cultura afro- brasileira.
+**Art. 1º** Fica concedido Diploma de Mérito "Zumbi dos Palmares" a Cleber Geraldo da Silva por sua contribuição à valorização da comunidade negra e da cultura afro-brasileira.
 
 **Art. 2º** Ao homenageado será entregue diploma conforme especificações do art. 44 da Resolução nº 1.017, de 28 de agosto de 2024.
 

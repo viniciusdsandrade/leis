@@ -21,6 +21,6 @@ LEI N. 1.75, de 7 de Arro de 1955 contida? 5 os 29 de
 
 O Governador do Estado da Paralba: Paço mary no o Poror Tenicletivo decreta e or espeteno e cocuiale Lei:
 
-**Art. 16** - A lopnro, doridarento coperovada, ou relevor ortre acontecironto quo para se marras cero topfeticas de reôrennios" é o "ertir Jur ieiendol a ano no refero, para " ave em los, o & 25 do ort. , de Ceratituição do Batado. Parárreto íriso - ( Denuado eleito Leris - Intre a se intelar, se pře n der torar nesse dentro dos trinta (20) dios a ruintes à facialeção de trecléta, dada a coerrência de e des irredimentos de me pra foto petter, cominteará o fa- pes de Assentléia Iopialativo, coro porentia do son randato to à no noc ro poderá presunir renunciedo.
+**Art. 16** - A lopnro, doridarento coperovada, ou relevor ortre acontecironto quo para se marras cero topfeticas de reôrennios" é o "ertir Jur ieiendol a ano no refero, para " ave em los, o & 25 do ort. , de Ceratituição do Batado. Parárreto íriso - ( Denuado eleito Leris - Intre a se intelar, se pře n der torar nesse dentro dos trinta (20) dios a ruintes à facialeção de trecléta, dada a coerrência de e des irredimentos de me pra foto petter, cominteará o fapes de Assentléia Iopialativo, coro porentia do son randato to à no noc ro poderá presunir renunciedo.
 
 **Art. 20** - Isto Ind entrorá em vigêr na data de ma molicação, vereradas as diereioñes er contrário. Palácio de Covêrno do Patado da Parelha, em Jo to Terror, 7 de novembro de 1055 678 da Proclamação da República. Osias Macrepa

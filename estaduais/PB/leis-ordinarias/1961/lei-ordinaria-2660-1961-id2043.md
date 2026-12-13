@@ -19,13 +19,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.660 dz 28 de dezembro de 1961 Cria o município de Seridó, e dá outras providências.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado o município de Seridó, desmembra- do do município de Soledade, com séde na atual vila do mesmo nome, que fica elevada à categoria de cidade.
+**Art. 12** - Fica criado o município de Seridó, desmembrado do município de Soledade, com séde na atual vila do mesmo nome, que fica elevada à categoria de cidade.
 
 **Parágrafo único** - O município de Seridó, é constituido pelos territórios do distrito de igual denominação e do distrito de São Vicente, também desmembrado do município de Soledade, com os mesmos limites que a êstes foram estabelecidos pela Lei 1.198, de 2 de abril de 1955, que "Fixa a Divisão Administrativa e Judiciária do Estado".
 
-**Art. 29** - Enquanto não se verificarem as eleições para Prefeito, Vice-Prefeito e Vereadores do município de Seridó, o Go- vernador do Estado nomeará um Prefeito, que exercerá o cargo, com todas as atribuições legais que lhe são inerentes.
+**Art. 29** - Enquanto não se verificarem as eleições para Prefeito, Vice-Prefeito e Vereadores do município de Seridó, o Governador do Estado nomeará um Prefeito, que exercerá o cargo, com todas as atribuições legais que lhe são inerentes.
 
 **Art. 3º** - Fica extinto o Sub-Comissariado de Polícia do distrito de Seridó e criado em seu lugar o Comissariado de Polícia do município ora criado, com os respectivos Suplentes na forma da
 
@@ -35,6 +35,6 @@ Lei Vigente.
 
 23/ 12 1 61
 
-- 2 - especial até a importância de Cr$ 300.000,00 (trezentos mil cru- zeiros).
+- 2 - especial até a importância de Cr$ 300.000,00 (trezentos mil cruzeiros).
 
-**Art. 5º** - Esta Lei entrará em vigor no dia 10 de janeiro de 1962, quando será instalado o município de Seridó. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 22 de dezembro de 1961; 72º da Proclamação da Repúbli- ca•
+**Art. 5º** - Esta Lei entrará em vigor no dia 10 de janeiro de 1962, quando será instalado o município de Seridó. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 22 de dezembro de 1961; 72º da Proclamação da República•

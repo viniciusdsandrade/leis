@@ -47,4 +47,4 @@ ANEXO I ORÇAMENTO DE INVESTIMENTO SUPLEMENTA CRÉDITO ESPECIAL F NATUREZA CÓDI
 
 ANEXO II ORÇAMENTO FISCAL CRÉDITO ESPECIAL REDUZ NATUREZA F CÓDIGO ESPECIFICAÇÃO VALOR DA N T DESPESA Recursos Sob a Supervisão da Secretaria de Planejamento 40.01.04.122.1012.2244 Manutenção e funcionamento da administra - 4.5.50.42.00 00 350.000,00 ção direta TOTAL 350.000,00
 
-ANEXO III PPA 2000-2003ą Valores para os anos em R$ Programa 2003 2002 2001 2000 Objetivo N° Nome 2.350.000,00 2.600.000,00 2.101.000,00 2.200.000,00 Morar melhor Universalizar o serviço de saneamento básico, 1009 reduzir o déficit habitacional e melhorar a infra- estrutura urbana e rural para a população em estado de exclusão social.
+ANEXO III PPA 2000-2003ą Valores para os anos em R$ Programa 2003 2002 2001 2000 Objetivo N° Nome 2.350.000,00 2.600.000,00 2.101.000,00 2.200.000,00 Morar melhor Universalizar o serviço de saneamento básico, 1009 reduzir o déficit habitacional e melhorar a infra-estrutura urbana e rural para a população em estado de exclusão social.

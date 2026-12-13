@@ -57,17 +57,17 @@ III - indicação de dotação orçamentária específica; e
 
 IV - termo inicial e final da execução das atividades.
 
-**Art. 5°** As contratações somente poderão ser feitas com observância da dotação orçamentária espe- cífica, ouvidas a Secretaria de Estado de Planejamento, Coordenação Geral e Administração - SEPLAD, a Secretaria de Estado de Finanças - SEFIN e a Secretaria de Estado sob cuja supervisão se encontrar o órgão ou entidade contratante, conforme estabelecido em regulamento.
+**Art. 5°** As contratações somente poderão ser feitas com observância da dotação orçamentária específica, ouvidas a Secretaria de Estado de Planejamento, Coordenação Geral e Administração - SEPLAD, a Secretaria de Estado de Finanças - SEFIN e a Secretaria de Estado sob cuja supervisão se encontrar o órgão ou entidade contratante, conforme estabelecido em regulamento.
 
 **Parágrafo único.** O número total de contratados, nos moldes previstos nesta Lei, não poderá exceder a quantia correspondente a 5% (cinco por cento) do quadro de servidores públicos estaduais ocupantes de cargos de provimento efetivo, nem as despesas relativas à numeração dos mesmos poderão superar o valor correspondente a 3% (três por cento) da folha de pagamento dos servidores públicos ocupantes de cargos de provimento efetivo, da Administração Direta, Autárquica e Fundacional do Estado.
 
-**Art. 6°** É terminantemente proibida a contratação nos termos desta Lei, de servidores da Adminis- tração Direta ou Indireta da União, dos Estados, do Distrito Federal e dos Municípios, bem como de empregados ou servidores de suas subsidiárias e controladas, sob pena de nulidade do contrato, salvo as exceções previstas no artigo 37, inciso XVI, da Constituição Federal.
+**Art. 6°** É terminantemente proibida a contratação nos termos desta Lei, de servidores da Administração Direta ou Indireta da União, dos Estados, do Distrito Federal e dos Municípios, bem como de empregados ou servidores de suas subsidiárias e controladas, sob pena de nulidade do contrato, salvo as exceções previstas no artigo 37, inciso XVI, da Constituição Federal.
 
 **Parágrafo único.** A infração do disposto neste artigo importará responsabilidade administrativa da autoridade e do contratante, inclusive, se for o caso, solidariedade quanto à devolução dos valores pagos ao contratado.
 
 **Art. 7º** O salário do pessoal contratado nos termos desta Lei será fixado em importância igual ao valor da remuneração inicial constante dos planos de cargos e salários do serviço público, para servidores ocupantes de cargos de provimento efetivo que desempenhem função semelhante.
 
-**§ 1°** Para os efeitos deste artigo, não se consideram as vantagens de natureza individual dos servido- res ocupantes de cargos de provimento efetivo tomados como paradigma.
+**§ 1°** Para os efeitos deste artigo, não se consideram as vantagens de natureza individual dos servidores ocupantes de cargos de provimento efetivo tomados como paradigma.
 
 **§ 2º** Na hipótese de repasses de recursos federais, o salário do pessoal contratado será o estabelecido nos termos firmados no convênio ou ajuste.
 
@@ -83,7 +83,7 @@ III - ser novamente contratado, com fundamento nesta Lei, antes de decorridos 24
 
 GOVERNO DO ESTADO DE RONDÔNIA
 
-**Parágrafo único.** A inobservância do disposto neste artigo importará na rescisão do contrato ou na declaração da sua insubsistência, sem prejuízo da responsabilidade administrativa das autoridades envol- vidas na transgressão.
+**Parágrafo único.** A inobservância do disposto neste artigo importará na rescisão do contrato ou na declaração da sua insubsistência, sem prejuízo da responsabilidade administrativa das autoridades envolvidas na transgressão.
 
 **Art. 10** As infrações disciplinares atribuídas ao pessoal contratado nos termos desta Lei serão apurados mediante sindicância, concluída no prazo de 30 (trinta) dias e assegurada ampla defesa, sendo aplicáveis as penas de advertência, suspensão de até 90 (noventa) dias e demissão.
 
@@ -103,7 +103,7 @@ II - por iniciativa do contratado.•
 
 **§ 1º** A extinção do contrato, nos casos do inciso II, será comunicada com a antecedência mínima de 30 (trinta) dias, sob pena de ter o contratado que indenizar à Administração Pública, dos prejuízos que desse fato lhe resultarem.
 
-**§ 2º** A extinção do contrato, por iniciativa do órgão ou entidade contratante, exclusivamente decor- rente de conveniência administrativa, importará no pagamento ao contratado de indenização correspon- dente à metade do que lhe caberia referente ao restante do contrato.
+**§ 2º** A extinção do contrato, por iniciativa do órgão ou entidade contratante, exclusivamente decorrente de conveniência administrativa, importará no pagamento ao contratado de indenização correspondente à metade do que lhe caberia referente ao restante do contrato.
 
 **Art. 13** As contratações de que trata esta Lei, não implicam em investidura em cargo público, inexistindo ato de nomeação ou posse.
 

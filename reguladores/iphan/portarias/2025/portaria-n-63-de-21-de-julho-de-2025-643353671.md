@@ -51,11 +51,11 @@ Prazo de Validade: 03 (três) meses
 
 Empreendedor: Empresa de Engenharia e Hotéis Guajará Ltda
 
-Empreendimento: Implantação do sistema de esgotamento sanitário da Sub-bacia Tamandaré 03 - Sub- bacia 3.1, área do complexo do Ver o Peso - 1ª etapa
+Empreendimento: Implantação do sistema de esgotamento sanitário da Sub-bacia Tamandaré 03 - Sub-bacia 3.1, área do complexo do Ver o Peso - 1ª etapa
 
 Processo nº 01492.000637/2024-50
 
-Projeto: Acompanhamento Arqueológico na ADA de Implantação do sistema de esgotamento sanitário da Sub-bacia Tamandaré 03 - Sub- bacia 3.1, área do complexo do Ver o Peso - 1ª etapa
+Projeto: Acompanhamento Arqueológico na ADA de Implantação do sistema de esgotamento sanitário da Sub-bacia Tamandaré 03 - Sub-bacia 3.1, área do complexo do Ver o Peso - 1ª etapa
 
 Arqueólogo Coordenador: João Aires Ataíde da Fonseca Júnior
 

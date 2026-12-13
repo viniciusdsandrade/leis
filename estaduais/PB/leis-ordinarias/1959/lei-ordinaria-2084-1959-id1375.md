@@ -21,10 +21,10 @@ LEI N. 2.084 de 5 de Maio Autoriza e concessao de auxílio à Fundaçao do Mospi
 
 O Governador do Estado da Paraíba: Paço saber que o Poder Executivo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica autorizado o Govêrno do Estado a concede r à Fundição "Elísio de Sousa", das Sociedades Beneficentes Associadas da Paraíba, um auxílio até ($ 500.000,00 (quinhentos mil cruzeiros) - destinado ao prosseguimento da construção do Hospital "Elísio de Sou- sa", nesta Capital.
+**Art. 1º** - Fica autorizado o Govêrno do Estado a concede r à Fundição "Elísio de Sousa", das Sociedades Beneficentes Associadas da Paraíba, um auxílio até ($ 500.000,00 (quinhentos mil cruzeiros) - destinado ao prosseguimento da construção do Hospital "Elísio de Sousa", nesta Capital.
 
-**Art. 2º** - O Poder Executivo abrirá o crédito especial ne- cessário à abertura da despesa ora criada.
+**Art. 2º** - O Poder Executivo abrirá o crédito especial necessário à abertura da despesa ora criada.
 
-**Art. 3º** - Ista Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de Maio le 1959; 718 da Proclamação da República. edia
+**Art. 3º** - Ista Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 5 de Maio le 1959; 718 da Proclamação da República. edia
 
 PUBLIADO NO D.C. ПЕА ТАД

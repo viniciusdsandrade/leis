@@ -29,7 +29,7 @@ Art 1° O art. 6®, da Lei Complementar n° 051, de 28 de dezembro de 2001, pass
 
 "Art. 6° O ingresso no Quadro de Oficiais Policiais Militares - QOPM, dar-se-á no poi 2° Tenente PM, por ato do Governador do Estado, após aprovação em Curso de Formaçã] Oficiais PM, ou equivalente, e o devido estágio probatório como Aspirante-a-Oficial (NR) S
 
-**Parágrafo único.** A admissão em Curso de Formação de Oficiais PM, ou equivalente, de que trata o caput deste artigo dar-se-á por aprovação em concurso público de provas e títulos, onde constem exames de conhecimentos, psicológico, médico, físico e de investigação psico- social, todos em caráter eliminatório, de acordo com o respectivo edital." (NR)
+**Parágrafo único.** A admissão em Curso de Formação de Oficiais PM, ou equivalente, de que trata o caput deste artigo dar-se-á por aprovação em concurso público de provas e títulos, onde constem exames de conhecimentos, psicológico, médico, físico e de investigação psico-social, todos em caráter eliminatório, de acordo com o respectivo edital." (NR)
 
 **Art. 2°** O parágrafo único, do artigo 7°, da Lei Complementar n° 051, de 28 de dezembro de 2001, passa a vigorar com a seguinte redação:
 

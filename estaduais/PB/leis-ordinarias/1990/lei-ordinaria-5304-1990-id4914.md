@@ -19,7 +19,7 @@ GOV ÊRNO DA PARAIBA
 
 LEI N.º 5. 304 , de
 
-Esta belec e novo s valo res de remu neraç ão para cargo s de prov imen to em comi ssão, do Po- der Exec utivo , e adot a prov idên cias corr ela- tas.
+Esta belec e novo s valo res de remu neraç ão para cargo s de prov imen to em comi ssão, do Poder Exec utivo , e adot a prov idên cias corr ela- tas.
 
 O GOV ERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu
 
@@ -27,7 +27,7 @@ sancio no a seguinte l\_\_ei:
 
 pro-
 
-**Art. 10** - Os níve is de remu neraç ao dos carg os de acion ais Dire ção e As- vime nto em comi ssão que integ ram os Grup os Ocup stênc ia Inter medi á- sesso rame nto Supe rior - DAS- 100 e Dire ção e Assi de 1990 , a ter os va- ria - DAI- 200 passa m, a part ir de 10 de agos to lores cons tante s dos Anex os I e II, a esta lei.
+**Art. 10** - Os níve is de remu neraç ao dos carg os de acion ais Dire ção e As- vime nto em comi ssão que integ ram os Grup os Ocup stênc ia Inter medi á- sesso rame nto Supe rior - DAS- 100 e Dire ção e Assi de 1990 , a ter os varia - DAI- 200 passa m, a part ir de 10 de agos to lores cons tante s dos Anex os I e II, a esta lei.
 
 pu-
 

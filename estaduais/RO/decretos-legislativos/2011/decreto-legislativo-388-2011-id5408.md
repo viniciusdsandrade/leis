@@ -19,9 +19,9 @@ DECRETO LEGISLATIVO N° 388, DE 9 DE JUNHO DE 2011.
 
 Concede o Título Honorífico de Cidadão do Estado de Rondônia para Pastores.
 
-o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedida, pelos relevantes serviços prestados ao Estado, o Título Ho- norífico de Cidadão do Estado de Rondônia para os seguintes Pastores:
+**Art. 1°.** Fica concedida, pelos relevantes serviços prestados ao Estado, o Título Honorífico de Cidadão do Estado de Rondônia para os seguintes Pastores:
 
 1- Abimailson Lima dos Santos;
 

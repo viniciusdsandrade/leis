@@ -167,7 +167,7 @@ IV - os Subdefensores Públicos-Gerais, que, para concorrerem, deverão renuncia
 
 **§ 7º** A ausência injustificada de membro rotativo do Conselho Superior a três reuniões solenes, ordinárias ou extraordinárias consecutivas, ou a cinco alternadas, implicará na perda automática do seu mandato, declarada pelo órgão colegiado, devendo ser apreciadas pelo Conselho, em cada sessão, as justificativas de ausência apresentadas, deliberando, por maioria, sobre o acolhimento destas, na forma do Regimento Interno.
 
-**§ 8°** O pedido de vista formulado não impede que os demais membros do Conselho Superior votem sobre a matéria, desde que estejam habilitados a fazê- lo, devendo o Conselheiro que o formular, restituir os autos na próxima sessão, podendo ser renovado por apenas uma vez, mediante justificativa, na qual será dada continuidade ao julgamento independentemente de nova publicação da referida pauta ou de devolução voluntária dos autos." (NR)
+**§ 8°** O pedido de vista formulado não impede que os demais membros do Conselho Superior votem sobre a matéria, desde que estejam habilitados a fazê-lo, devendo o Conselheiro que o formular, restituir os autos na próxima sessão, podendo ser renovado por apenas uma vez, mediante justificativa, na qual será dada continuidade ao julgamento independentemente de nova publicação da referida pauta ou de devolução voluntária dos autos." (NR)
 
 "Art. 25. Em caso de impedimento, suspe1çao, afastamento ou vacância, os membros do Conselho Superior serão substituídos da seguinte forma:
 
@@ -491,7 +491,7 @@ XI - Defensor Público-Coordenador do CAEP;
 
 XII - Defensor Público-Secretário de Execução." (NR)
 
-"Art. 55. O ingresso na carreira de Defensor Público do Estado far- se-á no cargo de Defensor Público do Estado de Categoria Inicial - DP-1, mediante aprovação em concurso público de provas e títulos, regulamentado pelo Conselho Superior, com a participação da Ordem dos Advogados do Brasil.
+"Art. 55. O ingresso na carreira de Defensor Público do Estado far-se-á no cargo de Defensor Público do Estado de Categoria Inicial - DP-1, mediante aprovação em concurso público de provas e títulos, regulamentado pelo Conselho Superior, com a participação da Ordem dos Advogados do Brasil.
 
 **Parágrafo único.** Sempre que se entender necessano, havendo cargos vagos e com disponibilidade orçamentária, proceder-se-á à abertura de concurso, pelo Conselho Superior, observadas as seguintes regras e procedimentos:
 

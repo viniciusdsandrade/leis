@@ -111,7 +111,7 @@ SSA-1.508 Nutricionista 12 SSA-1.510 Assistente Social 14 SSA-1.511 Psicólogo ~
 
 Códi20 Empre20 Público Quantidade SSA-1.521 Técnico de Enfermagem 57 SSA-1.522 Técnico de Laboratório 07 SSA-1.523 Técnico em Radiologia 09
 
-VIII - Empregos Públicos com Lotação no Hospital de Doenças Infecto- contagiosas Dr. Clementino Fraga
+VIII - Empregos Públicos com Lotação no Hospital de Doenças Infecto-contagiosas Dr. Clementino Fraga
 
 a) Categoria de Nível Superior
 

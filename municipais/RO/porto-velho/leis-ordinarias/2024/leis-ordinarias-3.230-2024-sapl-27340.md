@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.portovelho.ro.leg.br/norma/27340"
 fonte_texto: "https://sapl.portovelho.ro.leg.br/ta/4605/text"
 sha256_fonte: "e6da330f451b664d2e203d51684f6a4d86296e70857fa3c1dbbb0534962a3ca4"
-sha256_texto: "2cfb5d4c1eb089ed565e05662dd5b88984855df924337372a969395a339178d8"
+sha256_texto: "ed6f577685041f7fe7432ebf94be4fc67e4a5056f3b5c3cbb6a72be4cb64453b"
 capturado_em_fonte: "2026-10-21T03:45:07.367457-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-21"
@@ -91,7 +91,7 @@ respeito à pri vacidade proteção e salvaguarda do cidadão contra intrusões 
 
 III –
 
-proteção de dados garantia de segurança e confidencialidade dos dados pessoais e sensíveis coletados, armazenados, processados e compartilhados por sistemas de sensíveis coletados, armazenados, processados e compartilhados por sistemas de inteligência ar-tificial;
+proteção de dados garantia de segurança e confidencialidade dos dados pessoais e sensíveis coletados, armazenados, processados e compartilhados por sistemas de sensíveis coletados, armazenados, processados e compartilhados por sistemas de inteligência artificial;
 
 
 IV –

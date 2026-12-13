@@ -21,6 +21,6 @@ LEI N. 61: de 17 de novembro de 19 51. Cria subvençao ao Asilo da Ve- Ihico nes
 
 O Governador do Estado da Paraíba, Faço sabor que o Poder Legislativo decreta e eu sanciono a servinte Tei:
 
-**Art. 1º** - Tica concedida ao Asilo da Velhi ce nesamparada, de Itabaiana, um subvenção anual de .....' > 000,00 (vinte e quato mil cruzeiros) a ser paga em pres- tações mensats de ' 2 000,00 (doie mil cruzeiros). Int. 20 - Para atender a despesa da subven não da presente tei, fica aberto o crédito de l) 8 100,00 (01 to mil cruzeiros), no corrente exercício. 1rt. 32 - A sulvenção em apreco figurará nos futuros orçamentos, revogadas as disnosições em contrá- rio. Palácio do Govêrno do Estado da Parafha, em Joño Pessoa, 17 de novembro de 1051; 638 da Proclamação da Tenublica. You tenends de liman
+**Art. 1º** - Tica concedida ao Asilo da Velhi ce nesamparada, de Itabaiana, um subvenção anual de .....' > 000,00 (vinte e quato mil cruzeiros) a ser paga em prestações mensats de ' 2 000,00 (doie mil cruzeiros). Int. 20 - Para atender a despesa da subven não da presente tei, fica aberto o crédito de l) 8 100,00 (01 to mil cruzeiros), no corrente exercício. 1rt. 32 - A sulvenção em apreco figurará nos futuros orçamentos, revogadas as disnosições em contrário. Palácio do Govêrno do Estado da Parafha, em Joño Pessoa, 17 de novembro de 1051; 638 da Proclamação da Tenublica. You tenends de liman
 
 Publioada no DIARIO OFICIAL desta data. SECHETARIA DO CORO, 21-HOTEXbrO-1931

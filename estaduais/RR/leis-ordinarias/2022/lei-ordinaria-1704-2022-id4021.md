@@ -103,7 +103,7 @@ conservação.
 
 **Parágrafo único.** O plano de manejo de uma .unidade:de conservação deve ser elaborado no prazo de cinco anos a partir da data de sua criação
 
-**Art. 14.** Esta lei entra em vigor na data de sua publicação, revogando- se as disposições em contrário, em especial,a Lei Estadual nQ555, de 14 de julho de 2006
+**Art. 14.** Esta lei entra em vigor na data de sua publicação, revogando-se as disposições em contrário, em especial,a Lei Estadual nQ555, de 14 de julho de 2006
 
 Palácio Senador Hélio Campos/RR, 15 de julho de 2022
 

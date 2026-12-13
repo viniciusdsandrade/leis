@@ -17,11 +17,11 @@ baixado_em: 2026-10-15
 
 DECRETO LEGISLATIVO N° 389, DE 22 DE JUNHO DE 2011.
 
-Concede Título Honorífico de Ci- dadão do Estado de Rondônia ao Rev. Jorge Luiz Kopper.
+Concede Título Honorífico de Cidadão do Estado de Rondônia ao Rev. Jorge Luiz Kopper.
 
-o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Rev. JORGE LUIZ KOPPER, pelos relevantes serviços prestados ao Estado de Ron- dônia.
+**Art. 1°.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Rev. JORGE LUIZ KOPPER, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na
 

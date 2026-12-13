@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA LEl N. 1.630 de 11 de dezembro de 19 56 Autoriza a doação
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1ª - Fica o Poder Executivo autorizado a doar, à Escola Profissional "Padre José Anchieta", terreno de domínio do Estado no Jardim Tambaúzinho, representado pela qua- dra 6 e respectivo pavilhão, de acôrdo com planta levantada pe- 1o Departamento de Obras Públicas.
+Art. 1ª - Fica o Poder Executivo autorizado a doar, à Escola Profissional "Padre José Anchieta", terreno de domínio do Estado no Jardim Tambaúzinho, representado pela quadra 6 e respectivo pavilhão, de acôrdo com planta levantada pe- 1o Departamento de Obras Públicas.
 
 **Art. 2°** - Revogam-se as disposições em contrá r10. Palácio do Govêrno do Estado da Paraiba, em João Pessoa, 11 de dezembro de 1956, 688 da Proclamação da Repú blica. taria Mileiro
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 1951 Janeiro
 
-LEI N. 508, de 22 de Concede subvenção à Facul- dade de Medicina da Paraíba.
+LEI N. 508, de 22 de Concede subvenção à Faculdade de Medicina da Paraíba.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,6 +25,6 @@ Art. 1e - Fica concedida à Faculdade de Me dicina da Paraíba a subvenção anu
 
 **Art. 20** - A subvenção referida no artigo anterior será paga em duodécimos.
 
-**Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de Janeiro de 1951; 630 da Proclamação da Re- pública. Mase Targins
+**Art. 30** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrario. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 22 de Janeiro de 1951; 630 da Proclamação da República. Mase Targins
 
 PUBLICADO NO DIÁRIO OFICIAL DESTA DATA. SECRETARIA DO GOVÊRNO, 23-Jane1ro-1951

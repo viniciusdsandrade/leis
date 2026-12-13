@@ -94,7 +94,7 @@
     },
     {
       "path": "estaduais/PI/leis-ordinarias/2015/lei-6733-2015-id3890.md",
-      "sha256_md": "407a8425afc0219b1d4dbdec288c6ae6f23b5989f50b98c4d718074ec5d08a76",
+      "sha256_md": "84f1d2610a1f364e63bc879780a88622e9a9992bcc2fe3c8970f250d8d8e0f59",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O texto da fonte traz 26 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
       "evidencia": {
@@ -112,7 +112,7 @@
     },
     {
       "path": "estaduais/PI/leis-ordinarias/2016/lei-6776-2016-id3876.md",
-      "sha256_md": "2bf2ff866a9151a5deaa2dd364cc672e3e0062b71f3db624607e4961b0999738",
+      "sha256_md": "8de473245b97a43eed84385385b679c3088182d0970a1d1bb47dc8be88833a1a",
       "estado": "texto_ilegivel_na_transcricao",
       "motivo": "O texto da fonte traz 1615 caracteres perdidos (U+FFFD) no lugar de letras ou sinais.",
       "evidencia": {

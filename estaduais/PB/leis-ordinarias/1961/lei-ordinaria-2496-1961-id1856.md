@@ -21,8 +21,8 @@ LEI N. 2.496 de 23 Ele outubro de 105] Autoriza o Govêrno do Estado a abrir cr�
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san- olono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de G$ 600.000,00 (seiscentos mil cruzei- ros), para a construção do prédio destinado à Coletoria Es tadual de Caatingueira.
+**Art. 12** - Fica o Govêrno do Estado autorizado a abrir o crédito especial de G$ 600.000,00 (seiscentos mil cruzeiros), para a construção do prédio destinado à Coletoria Es tadual de Caatingueira.
 
 **Art. 2º** - O presente crédito terá vigência em dois exercícios financeiros.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraba, em João Pes- soa, 23 de outubro de 1961; 722 da Proclamação da República. adio p
+**Art. 3º** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições en contrário. Palácio do Govêrno do Estado da Paraba, em João Pessoa, 23 de outubro de 1961; 722 da Proclamação da República. adio p

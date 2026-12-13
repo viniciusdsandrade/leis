@@ -73,7 +73,7 @@ VI – aptidão física e mental.
 
 **§ 1º** A natureza das atribuições de cargo determinado pode justificar a exigência de outros requisitos específicos, desde que estabelecidos em lei.
 
-**§ 2º** As pessoas portadoras de deficiência é assegurado o direito de inscrição a concurso público para provimento de cargo cujas atribuições estejam aptas a exercer, sendo- lhes reservadas até 20% (vinte por cento) das vagas oferecidas.
+**§ 2º** As pessoas portadoras de deficiência é assegurado o direito de inscrição a concurso público para provimento de cargo cujas atribuições estejam aptas a exercer, sendo-lhes reservadas até 20% (vinte por cento) das vagas oferecidas.
 
 **Art. 6º** O provimento inicial dos cargos públicos far-se-á mediante ato de autoridade competente de cada Poder, completando-se a investidura com a posse.
 
@@ -961,7 +961,7 @@ XI – tratar com urbanidade as pessoas;
 
 XII – representar contra ilegalidade, omissão ou abuso do poder.
 
-**Parágrafo único.** A representação de que trata o inciso XII será encaminhada pela via hierárquica e apreciada pela autoridade superior aquela contra a qual é formulada, assegurando- se ao representado ampla defesa.
+**Parágrafo único.** A representação de que trata o inciso XII será encaminhada pela via hierárquica e apreciada pela autoridade superior aquela contra a qual é formulada, assegurando-se ao representado ampla defesa.
 
 #### CAPÍTULO II DAS PROIBIÇÕES
 
@@ -1281,7 +1281,7 @@ Secção I Do Inquérito
 
 **Art. 171.** O servidor será indiciado com a especificação dos fatos a ele imputados e das respectivas provas, bem como indicação do ilícito por que indiciado.
 
-**§ 1º** instaurado o processo, o indiciado será citado por mandato expedido pelo presidente da comissão, para apresentar defesa escrita no prazo de 10 (dez) dias, assegurando- se-lhe vista do processo da repartição.
+**§ 1º** instaurado o processo, o indiciado será citado por mandato expedido pelo presidente da comissão, para apresentar defesa escrita no prazo de 10 (dez) dias, assegurando-se-lhe vista do processo da repartição.
 
 **§ 2º** Havendo dois ou mais indiciados, o prazo será de 20 (vinte) dias.
 

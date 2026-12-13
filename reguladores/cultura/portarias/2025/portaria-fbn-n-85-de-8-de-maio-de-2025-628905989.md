@@ -214,7 +214,7 @@ V - as intercorrências registradas pelo participante ao longo da execução do 
 
 **Art. 39.** Não se confundirá para quaisquer efeitos a avaliação do plano de trabalho do participante com a avaliação de desempenho, que possui regulamentação própria.
 
-**Art. 40.** A avaliação do plano de trabalho deverá ocorrer em até 20 (vinte) dias após a data- limite do registro, realizado pelo participante, referente à descrição dos trabalhos realizados e de eventuais intercorrências.
+**Art. 40.** A avaliação do plano de trabalho deverá ocorrer em até 20 (vinte) dias após a data-limite do registro, realizado pelo participante, referente à descrição dos trabalhos realizados e de eventuais intercorrências.
 
 **Art. 41.** A avaliação atribuirá os seguintes conceitos para a execução do plano de trabalho:
 

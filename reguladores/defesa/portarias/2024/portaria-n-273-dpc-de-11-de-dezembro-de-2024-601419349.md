@@ -37,7 +37,7 @@ III - Curso de Primeiros Socorros (CPSO).
 
 **Art. 2º** Durante o período do credenciamento, a empresa estará vinculada à Capitania dos Portos do Rio de Janeiro, conforme previsto no art. 3.1 da NORMAM-104/DPC.
 
-**Art. 3º** Havendo interesse da Empresa em estender a validade do credencia- mento após o término da vigência estabelecida no art. 4º desta Portaria até o limite de 36 meses da data da publicação em DOU, poderá, de acordo com o inciso 3.2.10 da NORMAM-104/DPC, apresentar novo contrato de locação com a ANTÔNIO DA SILVA BRITO TREINAMENTOS E CONSULTORIA EM SEGURANÇA DO TRABALHO, com prazo de vigência adequado.
+**Art. 3º** Havendo interesse da Empresa em estender a validade do credenciamento após o término da vigência estabelecida no art. 4º desta Portaria até o limite de 36 meses da data da publicação em DOU, poderá, de acordo com o inciso 3.2.10 da NORMAM-104/DPC, apresentar novo contrato de locação com a ANTÔNIO DA SILVA BRITO TREINAMENTOS E CONSULTORIA EM SEGURANÇA DO TRABALHO, com prazo de vigência adequado.
 
 **Art. 4º** Esta Portaria entra em vigor na data de sua publicação em DOU e o presente credenciamento tem validade até 9 de outubro de 2025.
 

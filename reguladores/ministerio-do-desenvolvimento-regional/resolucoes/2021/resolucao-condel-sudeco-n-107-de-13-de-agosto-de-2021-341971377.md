@@ -37,7 +37,7 @@ I. As diretrizes previstas no art. 3º da Lei n.º 7.827, de 27.09.1989;
 
 II. As diretrizes e orientações gerais estabelecidas pelo Ministério do Desenvolvimento Regional (MDR), por meio da Portaria n.º 1.369, de 2/7/2021;
 
-III. Os princípios e objetivos estabelecidos pela Política Nacional de Desenvolvimento Regional (PNDR), com prioridades para as carteiras de projetos prioritários de que trata o inciso III do art. 4º e observadas as escalas geográficas e sub- regiões especiais estabelecidas no art. 5º do Decreto n.º 9.810, de 30.05.2019;
+III. Os princípios e objetivos estabelecidos pela Política Nacional de Desenvolvimento Regional (PNDR), com prioridades para as carteiras de projetos prioritários de que trata o inciso III do art. 4º e observadas as escalas geográficas e sub-regiões especiais estabelecidas no art. 5º do Decreto n.º 9.810, de 30.05.2019;
 
 IV. As políticas setoriais e macroeconômicas do Governo Federal;
 

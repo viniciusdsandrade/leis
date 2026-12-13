@@ -21,11 +21,11 @@ Concede Pensão Especial à Conta do Tesouro ao Sr. JOS! CAVALCANTI.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - t concedida a pensão especial, à conta do tesouro, ao Sr. JOS! CAVALCANTI, por seus serviços prestados à cul- tura paraibana.
+Art. lQ - t concedida a pensão especial, à conta do tesouro, ao Sr. JOS! CAVALCANTI, por seus serviços prestados à cultura paraibana.
 
-Parágrafo Onico - A pensão corresponderá à remunera- ção atribuída ao cargo de Símbolo SE-4.
+Parágrafo Onico - A pensão corresponderá à remuneração atribuída ao cargo de Símbolo SE-4.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pú- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua públicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 

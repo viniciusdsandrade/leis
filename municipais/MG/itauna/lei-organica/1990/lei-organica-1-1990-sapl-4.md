@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; LEI ORGÂNICA DO MUNIC�
 fonte: "https://sapl.itauna.mg.leg.br/norma/4"
 fonte_texto: "https://sapl.itauna.mg.leg.br/media/sapl/public/normajuridica/1990/4/lei_organica_atualizada_em_marco_de_2026.pdf"
 sha256_fonte: "3355f9be6968993cae895e777e0b929b40227d9559889496925ee0e91ce5de31"
-sha256_texto: "165ecb90c0b48aa2c2e0b40e62ab37089624a15a9371463346e11b4789acc7bd"
+sha256_texto: "74612b411bf82adcf8208675d07ba9200f3f841f2536130f4596cafd067c5d3e"
 baixado_em: "2026-10-15"
 ---
 
@@ -875,7 +875,7 @@ IX - conceder licença ao Prefeito, a fim de interromper o exercício de suas fu
 
 X- autorizar o Prefeito e o Vice-Prefeito Municipal a se ausentarem do Município, Estado ou País, quando a ausência exceder a 15 (quinze) dias;
 
-XI - processar e julgar o Prefeito, Vice-Prefeito e o Secretário Municipal, nas infrações político- administrativas;
+XI - processar e julgar o Prefeito, Vice-Prefeito e o Secretário Municipal, nas infrações político-administrativas;
 
 XII - destituir do cargo o Prefeito, após condenação por crime comum ou de responsabilidade, ou por infração político-administrativa, e o Vice-Prefeito e o Secretário Municipal, após a condenação por crime comum ou por infração político-administrativa;
 
@@ -1019,7 +1019,7 @@ VII - impugnar as proposições que lhe pareçam contrárias à Constituição, 
 
 VIII - dar posse aos Vereadores e convocar o suplente;
 
-IX - nomear, exonerar, aposentar ou promover servidor da Câmara, bem como conceder- lhe licença, ouvidos os demais integrantes da Mesa Diretora;
+IX - nomear, exonerar, aposentar ou promover servidor da Câmara, bem como conceder-lhe licença, ouvidos os demais integrantes da Mesa Diretora;
 
 X- ordenar as despesas de administração da Câmara;
 
@@ -1933,7 +1933,7 @@ IV - os conjuntos urbanos e sítios de valor histórico, paisagístico, artísti
 
 Pág. 44
 
-V- as obras, documentos, edificações e demais espaços destinados às manifestações artístico- culturais.
+V- as obras, documentos, edificações e demais espaços destinados às manifestações artístico-culturais.
 
 **Parágrafo único** - O teatro, a música, por suas múltiplas formas, a dança e a expressão corporal, o folclore, as artes plásticas, as cantigas de roda, entre outras, são consideradas manifestações culturais.
 
@@ -2157,7 +2157,7 @@ margens do rio São João e de seus afluentes envolvidos, bem como de lagoas e s
 
 I- cumprimento da função social da propriedade;
 
-II - distribuição espacial adequada da população, das atividades sócio-econômicas, da infra- estrutura básica e dos equipamentos urbanos e comunitários;
+II - distribuição espacial adequada da população, das atividades sócio-econômicas, da infra-estrutura básica e dos equipamentos urbanos e comunitários;
 
 III - execução do plano diretor conforme o estatuído na lei de n.º 1.970, de 01-12-86, e suas alterações;
 
@@ -2355,7 +2355,7 @@ Pág. 55
 
 **Art. 172** - O Município envidará esforços e se utilizará de todos os meios para estimular a implantação e manutenção em Itaúna, por si ou em convênio com o Estado e empresas, de unidades do Corpo de Bombeiros e da Polícia Florestal.
 
-**Art. 173.** O subsídio de que trata o § 4º do artigo 39 da Constituição Federal somente poderá ser fixado ou alterado por lei específica, observada a iniciativa privativa, em cada caso, assegurada a revisão geral anual na primeira quinzena do mês de janeiro com índice único que não poderá ser inferior ao “Índice Nacional de Preços ao Consumidor – INPC, calculado pelo IBGE” ou outro indicador que venha a substituí- lo, nos termos do art. 37 desta Lei Orgânica. • Art. 173 com redação dada pela Emenda à Lei Orgânica nº 01/2012.
+**Art. 173.** O subsídio de que trata o § 4º do artigo 39 da Constituição Federal somente poderá ser fixado ou alterado por lei específica, observada a iniciativa privativa, em cada caso, assegurada a revisão geral anual na primeira quinzena do mês de janeiro com índice único que não poderá ser inferior ao “Índice Nacional de Preços ao Consumidor – INPC, calculado pelo IBGE” ou outro indicador que venha a substituí-lo, nos termos do art. 37 desta Lei Orgânica. • Art. 173 com redação dada pela Emenda à Lei Orgânica nº 01/2012.
 
 Pág. 56
 

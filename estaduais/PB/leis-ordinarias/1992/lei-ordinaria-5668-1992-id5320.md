@@ -25,7 +25,7 @@ Art. lQ - Fica concedid o o Título de Cidadão Paraiba - no ao DR. PIERRE LANDO
 
 Art. 2Q - Esta Lei entrará em vigor na data de sua publicaç ão.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 13 de novembro de 1992; 1042 d
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 13 de novembro de 1992; 1042 d
 
 GOVERNADOR E
 

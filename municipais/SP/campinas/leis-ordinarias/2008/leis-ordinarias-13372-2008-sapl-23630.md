@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/23630"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2008/23630/23630_texto_integral.pdf"
 sha256_fonte: "25a9ab70d7f82bb6423c2decb8073c9f25d19929169357cb2abac99f21dd18ef"
-sha256_texto: "cba0f1df920f24dd14c59ea674b4597a61a2bc5e5388c8a43141c0b7cc3fd5f5"
+sha256_texto: "fc44e380cee9514d14a481351ded1fe92243c17b5b0000cbe5859411594defa9"
 baixado_em: "2026-10-22"
 ---
 
@@ -205,7 +205,7 @@ IV – Projeto: instrumento de programação para alcançar o objetivo de um pro
 
 V – Operação Especial: despesas que não contribuem para a manutenção, expansão ou aperfeiçoamento das ações de governo, das quais não resulta um produto, e não geram contraprestação direta sob a forma de bens ou serviços.
 
-**Parágrafo único** - Cada atividade, projeto e operação especial identificará a função e a sub- função às quais se vinculam.
+**Parágrafo único** - Cada atividade, projeto e operação especial identificará a função e a sub-função às quais se vinculam.
 
 **Art. 12** - Os orçamentos das entidades autárquicas, fundacionais e fundos municipais compreenderão:
 

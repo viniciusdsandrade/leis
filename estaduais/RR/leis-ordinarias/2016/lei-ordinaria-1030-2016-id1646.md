@@ -313,7 +313,7 @@ Praça do Centro Cívico s/n^ - CEP: 69.301-380 -Boa Vista-RR- Brasil GOVERNO E-
 
 C^—^^-^li
 
-**§2°** O servidor investido em mandato eletivo ou classista não poderá ser removido ou redistribuído de oficiopara localidade diversa daquela onde exerce o mandato (AC). Art.l02-B. O servidor da Educação Básica do Estado de Roraima não poderá ausentar- se do País para estudo ou missão oficial sem autorização do Governador do Estado. (AC)
+**§2°** O servidor investido em mandato eletivo ou classista não poderá ser removido ou redistribuído de oficiopara localidade diversa daquela onde exerce o mandato (AC). Art.l02-B. O servidor da Educação Básica do Estado de Roraima não poderá ausentar-se do País para estudo ou missão oficial sem autorização do Governador do Estado. (AC)
 
 **§1°** A ausência não excederá a 04 (quatro) anos, e finda a missão ou estudo, somente decorrido igual período, será permitida nova ausência. (AC)
 
@@ -329,7 +329,7 @@ C^—^^-^li
 
 **Art. 34.** O artigo 104 da Lei n° 892, de 25 de janeiro de 2013, passa a vigorar acrescido do §6°, com a seguinte redação:
 
-**§6°** Findo o interstício previsto no artigo 47 desta Lei, e não realizada a avaliação de desempenho prevista no § 3odeste artigo no prazo de 6 (seis) meses, a progressão dar- se-á deforma automática.(AC)
+**§6°** Findo o interstício previsto no artigo 47 desta Lei, e não realizada a avaliação de desempenho prevista no § 3odeste artigo no prazo de 6 (seis) meses, a progressão dar-se-á deforma automática.(AC)
 
 **Art. 35.** Os artigos 108 e 109 da Lei n° 892, de 25 de janeiro de 2013, passam a vigorar com as seguintes redações:
 

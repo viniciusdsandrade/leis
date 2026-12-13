@@ -239,11 +239,11 @@ V - tiver sofrido prisão decorrente de decisão judicial transitada em julgado,
 
 **Art. 23.** Para ser concedida a progressão vertical são exigidas as seguintes formações:
 
-I - para Classe "B": formação de nível superior, Licenciatura Plena, acumulada com pós- graduação lato sensu, Especialização na área de educação;
+I - para Classe "B": formação de nível superior, Licenciatura Plena, acumulada com pós-graduação lato sensu, Especialização na área de educação;
 
-II - para Classe "C": formação de nível superior, Licenciatura Plena, acumulada com pós- graduação slrictosensu, Mestrado na área de educação;
+II - para Classe "C": formação de nível superior, Licenciatura Plena, acumulada com pós-graduação slrictosensu, Mestrado na área de educação;
 
-III - para Classe "D": formação de nível superior, Licenciatura Plena, acumulada com pós- graduação stricto sensu, Doutorado na área de educação. § Io Os certificados de graduação e de pós-graduação, para os fins desta Lei, deverão atender as normas emanadas pelo sistema de ensino nacional.
+III - para Classe "D": formação de nível superior, Licenciatura Plena, acumulada com pós-graduação stricto sensu, Doutorado na área de educação. § Io Os certificados de graduação e de pós-graduação, para os fins desta Lei, deverão atender as normas emanadas pelo sistema de ensino nacional.
 
 § 2o VETADO
 

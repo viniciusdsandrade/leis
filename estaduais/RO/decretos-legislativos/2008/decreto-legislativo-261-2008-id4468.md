@@ -20,13 +20,13 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 DECRETO LEGISLATIVO N° 261, DE 25 DE JUNHO DE 2008.
 
-Concede Título Honorífico de Ci- dadão do Estado de Rondônia ao Senhor Valdeci Cavalcante Ma- chado.
+Concede Título Honorífico de Cidadão do Estado de Rondônia ao Senhor Valdeci Cavalcante Machado.
 
-o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RON- DÔNIA decreta:
+o PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA decreta:
 
-Faço saber que a Assembléia Legislativa decretou, nos termos da alínea ')" do inciso I do parágrafo único do artigo 166 do Regimento Interno, e eu, Neodi Carlos, promulgo o se- guinte Decreto Legislativo:
+Faço saber que a Assembléia Legislativa decretou, nos termos da alínea ')" do inciso I do parágrafo único do artigo 166 do Regimento Interno, e eu, Neodi Carlos, promulgo o seguinte Decreto Legislativo:
 
-**Art. 10.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Se- nhor VALDECI CAVALCANTE MACHADO, pelos relevantes serviços prestados ao Esta- do de Rondônia.
+**Art. 10.** Fica concedido o Título Honorífico de Cidadão do Estado de Rondônia ao Senhor VALDECI CAVALCANTE MACHADO, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publicação.
 

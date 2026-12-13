@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153748
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153748/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153748"
-sha256_texto: "e86d0f47ff490c7cb46a4b4ba5ee978b917ec64f578fc5557cee9554ac32f12c"
+sha256_texto: "cec7b671d5d4104e6afbb8590d370a46952c6ca833c82e36e01657bc25015bed"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -75,7 +75,7 @@ Classificação da mercadoria: 4. A classificação fiscal de mercadorias fundam
 
 REGRA 3
 
-Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar- se da forma seguinte:
+Quando pareça que a mercadoria pode classificar-se em duas ou mais posições por aplicação da Regra 2 b) ou por qualquer outra razão, a classificação deve efetuar-se da forma seguinte:
 
 a) A posição mais específica prevalece sobre as mais genéricas. Todavia, quando duas ou mais posições se refiram, cada uma delas, a apenas uma parte das matérias
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR TADEU
 fonte: "https://sapl.campinas.sp.leg.br/norma/37149"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37149/37149_texto_integral.pdf"
 sha256_fonte: "f1d2f90c0f19e00fdbdf6500ee42c3de358525ed0d574a0801680a34d7401f26"
-sha256_texto: "7694804791735ff2cacd7d1206d99d2cab48c4ff3a4e01e2946c3b3fdaa5ea68"
+sha256_texto: "8e710464412f794f2154130e96bfcdaddb0aeafba4969afcf3fb92403d89a219"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 3º** Durante a Semana Municipal de Prevenção ao Acidente Vascular Cerebral (AVC) serão promovidos eventos alusivos à data e realizadas campanhas esclarecendo a população sobre como identificar os sintomas, quais fatores de risco e como prevenir a doença.
 
-**Art. 4º** As despesas decorrentes da execução desta Lei correrão por conta de dota-ções orçamentárias próprias, suplementadas se necessário.
+**Art. 4º** As despesas decorrentes da execução desta Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 5º** O Poder Executivo regulamentará a presente Lei no prazo de 90 (noventa) dias, a contar da sua publicação.
 

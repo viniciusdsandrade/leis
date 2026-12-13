@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146962
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146962/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146962"
-sha256_texto: "e3faec9c115d4522e59ed2c7e53c2fdb43510cc1b9a7fcb31c62bbe7b3743075"
+sha256_texto: "cc60a1ef60065167fdd0e172b5bffd2dba30930c2693c0b29453729f25ce3148"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98293, de 17 de setembro de 2025
@@ -67,7 +67,7 @@ posição 38.08. No mesmo sentido, a Nota 1 do Capítulo 38 (“Produtos diverso
 
 a) Os produtos de constituição química definida, apresentados isoladamente, exceto os seguintes: (...) 2) Os inseticidas, rodenticidas, fungicidas, herbicidas, inibidores de germinação e reguladores de crescimento para plantas, desinfetantes e produtos semelhantes, apresentados nas formas ou embalagens previstas na posição 38.08; (Grifou-se) 11. Portanto, conforme as Nesh e a Nota acima reproduzidas indicam, não há óbice à classificação na posição 38.08 de compostos de constituição química definida apresentados isoladamente, quando apresentem alguma das funções abarcadas por tal posição (como a de desinfetante) e estejam acondicionados em embalagens ou formas adequadas para a venda a retalho. 12. Por outro lado, a Nota Legal 2 da Seção VI (“Produtos das Indústrias Químicas ou das Indústrias Conexas”), que contém a posição 28.28, pleiteada pelo consulente, apresenta a seguinte determinação: 2.- Ressalvadas as disposições da Nota 1, acima, qualquer produto que, em razão da sua apresentação em doses ou do seu acondicionamento para venda a retalho, se inclua numa das posições 30.04, 30.05, 30.06, 32.12, 33.03, 33.04, 33.05, 33.06, 33.07, 35.06, 37.07 ou 38.08 deverá classificar-se por uma destas posições e não por qualquer outra posição da Nomenclatura. (grifou-se)
 
-13. Sendo assim, por força da Nota Legal de Seção supracitada, o produto deve classificar- se na posição 38.08 da Nomenclatura.
+13. Sendo assim, por força da Nota Legal de Seção supracitada, o produto deve classificar-se na posição 38.08 da Nomenclatura.
 
 14. Importante salientar ainda que, em relação à possibilidade de classificação da mercadoria na posição 34.02 (“Agentes orgânicos de superfície (exceto sabões); preparações tensoativas, preparações para lavagem (incluindo as preparações auxiliares para lavagem) e preparações para limpeza, mesmo que contenham sabão, exceto as da posição 34.01” (grifou-se)), tal enquadramento não se admite pelo fato de a mercadoria em análise não se tratar de uma preparação e, adicionalmente, não conter agente orgânico de superfície em sua formulação, como prevê o ADI SRF Nº 12, de 12 de agosto de 2003:
 

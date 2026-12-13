@@ -21,7 +21,7 @@ Homologa o Resultado Final do Processo Seletivo para Professor Substituto na ár
 
 A Vice-Diretora no Exercício da Direção do Campus Senador Helvídio Nunes de Barros, no uso de suas atribuições legais, considerando o Processo N° 23111.021037/2022-90, o Edital n° 06/2023, publicado Extrato no Diário Oficial da União n° 79, Seção 3, página 85, de 26 de Abril de 2023, resolve:
 
-**Art. 1º** - Homologar o resultado final do Processo Seletivo para a contratação de Professor Substituto, Classe Auxiliar, Nível I, em regime de Tempo Integral-40h, com lotação na Coordenação do Curso de Adminis-tração do Campus Senador Helvídio Nunes de Barros, na cidade de Picos-PI, da forma como segue:
+**Art. 1º** - Homologar o resultado final do Processo Seletivo para a contratação de Professor Substituto, Classe Auxiliar, Nível I, em regime de Tempo Integral-40h, com lotação na Coordenação do Curso de Administração do Campus Senador Helvídio Nunes de Barros, na cidade de Picos-PI, da forma como segue:
 
 Área de Ciências Contábeis - habilitar os candidatos: SÔNIA MARIA BEZERRA (1º lugar) e MARCUS VINÍCIUS SOUZA DO NASCIMENTO (2º lugar) e classificar para contratação a primeira colocada.
 

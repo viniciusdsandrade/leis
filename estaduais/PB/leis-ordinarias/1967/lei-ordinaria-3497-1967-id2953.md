@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N° 3.497 , de 26 de outubro de 19 67 Reconhece de utilidade pública a Comissão de Planejamento e Execução de is sistencia ao Indigente - PEAL, com se- de na cidado de João Pessoa.
+LEI N° 3.497 , de 26 de outubro de 19 67 Reconhece de utilidade pública a Comissão de Planejamento e Execução de is sistencia ao Indigente - PEAL, com sede na cidado de João Pessoa.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 

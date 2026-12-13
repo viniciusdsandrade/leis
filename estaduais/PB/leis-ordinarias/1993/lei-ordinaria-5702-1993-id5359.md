@@ -21,13 +21,13 @@ Disciplina a apreensão e devolução de veículos auto-motores, e determina ou 
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lQ - Esta Lei disciplina a apreensão e devo- lução de veículos auto-motores, no ãmbito das Polícias Civil e Mi litar, por condução irregular prevista em Lei.
+Art. lQ - Esta Lei disciplina a apreensão e devolução de veículos auto-motores, no ãmbito das Polícias Civil e Mi litar, por condução irregular prevista em Lei.
 
-Art. 2Q - A disciplina a que alude o artigo ante- rior se expressará em documento digno de "fé pública", exarado em 03 (três) vias.
+Art. 2Q - A disciplina a que alude o artigo anterior se expressará em documento digno de "fé pública", exarado em 03 (três) vias.
 
 § lQ - Entende-se como "fé pública" para este fim:
 
-I - o timbre da Secretaria da Segurança Pú- blica;
+I - o timbre da Secretaria da Segurança Pública;
 
 II - o timbre do Departamento Estadual de Trãn sito - DETRAN.
 
@@ -47,7 +47,7 @@ IV - nome legíve l, assina tura e cargo ou função da autorid ade polici al ap
 
 V - numera ção em ordem cresce nte e sucess iva, rigoros amente , por veí culo apreen dido.
 
-§ 3Q - As vias exarad as na forma do pará- grafo anterio r, dar-se -ão median te:
+§ 3Q - As vias exarad as na forma do parágrafo anterio r, dar-se -ão median te:
 
 I - lª via ao condut or do veículo a- preend idoi
 
@@ -55,11 +55,11 @@ II - 2ª via à Secret aria da Segura nça Públic ai
 
 III - 3ª via ao Departa mento Estadu al de Trânsi to - DETRAN.
 
-§ 4Q - As vias exarad as por ocasiã o da de- volução do veículo auto-m otor, dar-se -ão nas formas dos §§ 2Q e 3Q deste artigo , observ ada a estrita coincid ência dos dados cons- tantes nestes .
+§ 4Q - As vias exarad as por ocasiã o da devolução do veículo auto-m otor, dar-se -ão nas formas dos §§ 2Q e 3Q deste artigo , observ ada a estrita coincid ência dos dados constantes nestes .
 
-Art. 3Q - A Secret aria da Segura nça Públi- ca e o Departa mento Estadu al de Trânsi to - DETRAN, farão public ar no Diário Oficia l do Estado todo ato de apreen são e devolu ção de veículo auto-m otor, imedia tament e após sua efetuaç ão.
+Art. 3Q - A Secret aria da Segura nça Pública e o Departa mento Estadu al de Trânsi to - DETRAN, farão public ar no Diário Oficia l do Estado todo ato de apreen são e devolu ção de veículo auto-m otor, imedia tament e após sua efetuaç ão.
 
-§ lQ - o Estado será respon sabiliz ado por qualqu er dano que possa vir a sofrer o veículo apreen dido, obri- gando- se ao pagame nto da indeniz ação quando da devolu ção do mes- mo.
+§ lQ - o Estado será respon sabiliz ado por qualqu er dano que possa vir a sofrer o veículo apreen dido, obrigando- se ao pagame nto da indeniz ação quando da devolu ção do mesmo.
 
 2Q - A publica ção do ato de que trata o §
 

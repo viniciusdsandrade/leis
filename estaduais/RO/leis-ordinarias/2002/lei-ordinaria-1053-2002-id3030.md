@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **Art. 1°** Fica criado o Corpo Voluntário de Militares do Estado da Reserva Remunerada, com a finalidade de convocação para o serviço ativo em caráter transitório na forma prevista no artigo 9° do
 
-Decreto-Lei n° 09-A, de 9 de março de 1982, e artigo 3° desta Lei, para atuar em situações especiais e atividades enumeradas no parágrafo único do artigo 4°, suprindo a carência de pessoal técnico- especializado na realização de atividades militares.
+Decreto-Lei n° 09-A, de 9 de março de 1982, e artigo 3° desta Lei, para atuar em situações especiais e atividades enumeradas no parágrafo único do artigo 4°, suprindo a carência de pessoal técnico-especializado na realização de atividades militares.
 
 **§ 1º** Os Militares do Estado da Reserva Remunerada que tiverem interesse em ser convocados para o serviço ativo em caráter transitório, devem se inscrever, voluntariamente, no Corpo Voluntário de Militares do Estado da Reserva Remunerada através dos órgãos de pessoal das respectivas Corporações Militares.
 

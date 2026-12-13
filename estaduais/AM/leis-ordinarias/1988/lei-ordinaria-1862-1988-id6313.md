@@ -23,7 +23,7 @@ AUTORIZA o Poder Executivo contratar empréstimo que menciona.
 
 **Art. 2º** - Para a garantia do principal e acessórios do empréstimo contraído para as finalidades indicadas no artigo anterior, fica o Poder Executivo autorizado a utilizar parcelas de quotas do Fundo de Participação dos Estados - FPE e/ou do Imposto de Circulação de Mercadorias - ICM ou outros recursos que vierem substituí-los, na forma da legislação em vigor, bem como na sua insuficiência, parte dos depósitos bancários, conferindo à Caixa Econômica Federal - CEF, os poderes bastantes para que as garantias possam ser prontamente exequíveis no caso de inadimplemento.
 
-Parágrafo Único - Os poderes previstos neste artigo só po-derão ser exercidos pela Caixa Econômica Federal - CEF, na hipóte-se do Estado não ter efetuado, no vencimento, o pagamento das obrigações assumidas no contrato de empréstimo celebrado.
+Parágrafo Único - Os poderes previstos neste artigo só poderão ser exercidos pela Caixa Econômica Federal - CEF, na hipóte-se do Estado não ter efetuado, no vencimento, o pagamento das obrigações assumidas no contrato de empréstimo celebrado.
 
 **Art. 3º** - O Poder Executivo consignará nos orçamentos anual e plurianual de Estado, durante o prazo que vier a ser estabelecido para o empréstimo, dotações suficientes à amortização do principal e acessórios resultantes do cumprimento desta Lei.
 

@@ -19,7 +19,7 @@ Autor coletia de D. O. n°. Assembleia Legislativa do Estado de Rondônia.
 
 LEI COMPLEMENTAR N° 770, DE 7 DE ABRIL DE 2014. Revoga dispositivos da Lei Complementar n° 633, de 13 de setembro de 2011.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e eu, nos termos do § 7º do arti- go 42 da constituição Estadual, promulgo a seguinte Lei complementar: . Fica revogado o artigo 8° e o inciso IV do artigo 11 da Lei Complementar n°
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa decretou, e eu, nos termos do § 7º do artigo 42 da constituição Estadual, promulgo a seguinte Lei complementar: . Fica revogado o artigo 8° e o inciso IV do artigo 11 da Lei Complementar n°
 
 **Art. 1°** 633, de 13 de setembro de 2011.
 

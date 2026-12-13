@@ -15,13 +15,13 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 13, DE 5 DE DEZEMBRO DE 1983. Estrutura o quadro do Ministério Públicodo Es tado de Rondônia. Faço saber que a ASSEMBLEIA LEGISLATIVA de- creta e eu sanciono a seguinte lei:
+LEI N° 13, DE 5 DE DEZEMBRO DE 1983. Estrutura o quadro do Ministério Públicodo Es tado de Rondônia. Faço saber que a ASSEMBLEIA LEGISLATIVA decreta e eu sanciono a seguinte lei:
 
-**Art. 1º** O quadro efetivo do Ministério Pú- blico do Estado de Rondônia é composto de sete (7) cargos de Pro curador de Justiça e trinta e oito (38) cargos de Promotor de Justiça, assim distribuídos:
+**Art. 1º** O quadro efetivo do Ministério Público do Estado de Rondônia é composto de sete (7) cargos de Pro curador de Justiça e trinta e oito (38) cargos de Promotor de Justiça, assim distribuídos:
 
 I - no segundo grau de jurisdição:
 
-a) um cargo de Procurador Geral de Jus- tiça;
+a) um cargo de Procurador Geral de Justiça;
 
 b) seis cargos de Procurador de Justiça.
 
@@ -33,7 +33,7 @@ b) oito cargos de Promotor de Justiça Substituto, sendo três da capital e cinc
 
 **Parágrafo único** - Em cada seção judiciária do Estado haverá um Promotor de Justiça Substituto, sendo que, no interior, este cargo será preenchido por membro do Ministério Público recém ingresso na carreira, e, na capital, mediante pro moção de membro da segunda entrância.
 
-**Art. 2º** As despesas decorrentes da criação dos cargos vagos no Ministério Público correrão à conta das do- tações consignadas no orçamento próprio.
+**Art. 2º** As despesas decorrentes da criação dos cargos vagos no Ministério Público correrão à conta das dotações consignadas no orçamento próprio.
 
 OTREVOD 467 do cia. 8 1121183 Diário Pebitado
 

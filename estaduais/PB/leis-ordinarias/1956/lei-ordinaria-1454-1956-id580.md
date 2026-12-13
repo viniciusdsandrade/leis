@@ -21,9 +21,9 @@ LEI N. 1.454g de 21 de março Cria carro, no quadro da Secretaria do Tribunal Ju
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decrota e cu sancioro a seguinte Lei:
 
-**Art. 18** - Fica criado, no quedro de Secretaria do Tribunal de Justiça, un corro isolado de Cficial de Justi- ça, padrão "G", de provimento ofotivo.
+**Art. 18** - Fica criado, no quedro de Secretaria do Tribunal de Justiça, un corro isolado de Cficial de Justiça, padrão "G", de provimento ofotivo.
 
-**Art. 20** - Fica o Govêrno autorizado a abrir o necossário crédito paro atendor às despesas decorrentes da e- xecução da presente Lei.
+**Art. 20** - Fica o Govêrno autorizado a abrir o necossário crédito paro atendor às despesas decorrentes da execução da presente Lei.
 
 **Art. 30** - Esta Loi entrará em vigor na datade sua publicação, revogedos as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 21 de março de 1956, 688 da Proclamação da Repú blica. Hario Missica
 

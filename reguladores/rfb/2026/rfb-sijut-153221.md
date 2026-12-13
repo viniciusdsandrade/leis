@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153221
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153221/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153221"
-sha256_texto: "e206f83d6a38d295c77ede27d6b3307bd6733c6f4a8283d81a41d1e30db0b5ce"
+sha256_texto: "48159af00147ecef700cb750f1f5693b1310279f3afaaba467831bba688a03bb"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -100,7 +100,7 @@ FUNDAMENTOS
 
 I - têm efeito vinculante no âmbito da RFB; (...)
 
-Solução de Consulta Cosit nº 160, de 14 de junho de 2024 (...) DA CARACTERIZAÇÃO DO INGRESSO DE DIVISAS PARA FINS DE APLICAÇÃO DA ISENÇÃO E DA NÃO INCIDÊNCIA DAS CONTRIBUIÇÕES SOCIAIS (...) 18. Conforme observado, as disposições da legislação da Contribuição para o PIS/Pasep e da Cofins que exigem o ingresso de divisas para a aplicação de desonerações tributárias devem ser interpretadas tendo em conta as simplificações operacionais permitidas pela legislação monetária e cambial. 19. Em que pese a análise contida na Solução de Divergência supracitada basear- se na já revogada Circular Bacen nº 3.691, de 16 de dezembro de 2013, a Resolução BCB nº 277, de 31 de dezembro de 2022, traz dispositivo que caracteriza o ingresso de receitas oriundas de exportação de maneira semelhante (...) (...) Resolução BCB nº 277, de 31 de dezembro de 2022
+Solução de Consulta Cosit nº 160, de 14 de junho de 2024 (...) DA CARACTERIZAÇÃO DO INGRESSO DE DIVISAS PARA FINS DE APLICAÇÃO DA ISENÇÃO E DA NÃO INCIDÊNCIA DAS CONTRIBUIÇÕES SOCIAIS (...) 18. Conforme observado, as disposições da legislação da Contribuição para o PIS/Pasep e da Cofins que exigem o ingresso de divisas para a aplicação de desonerações tributárias devem ser interpretadas tendo em conta as simplificações operacionais permitidas pela legislação monetária e cambial. 19. Em que pese a análise contida na Solução de Divergência supracitada basear-se na já revogada Circular Bacen nº 3.691, de 16 de dezembro de 2013, a Resolução BCB nº 277, de 31 de dezembro de 2022, traz dispositivo que caracteriza o ingresso de receitas oriundas de exportação de maneira semelhante (...) (...) Resolução BCB nº 277, de 31 de dezembro de 2022
 
 **Art. 46.** As receitas de exportação podem ser ingressadas ou recebidas no Brasil em reais ou em moeda estrangeira, independentemente da moeda constante da negociação comercial, prévia ou posteriormente ao embarque da mercadoria ou à prestação dos serviços, observadas as disposições gerais sobre o ingresso e o recebimento de recursos no Brasil.
 

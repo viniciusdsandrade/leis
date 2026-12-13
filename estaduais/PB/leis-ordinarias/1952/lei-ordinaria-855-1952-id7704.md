@@ -27,7 +27,7 @@ LEI Nº 855, de 15 de dezembro de 1552. Autoriza o Govêrro do Estado a corce de
 
 **Art. 1º** - Fica autorizado o Govêrno do Estado a con ceder ao menor marcel Paustino da Silva, filho do servidor público fa lecido José l'austino da Silva, uma pensao mensal de E 550,00 (qui - nhentos e cirquenta cruzeiros).
 
-**Art. 2º** - Para ocorrer às despeso: com a execução da pregente Lei, no exercício em curso, o Govêrno do Estado abrirá um crédito especial até a importância de Cf 4.000,00 (quetro mil cruzei- ros).
+**Art. 2º** - Para ocorrer às despeso: com a execução da pregente Lei, no exercício em curso, o Govêrno do Estado abrirá um crédito especial até a importância de Cf 4.000,00 (quetro mil cruzeiros).
 
 **Art. 3º** - Revogan-se as disposições em contrário. Paço da Ass mbléia Legislativa do Estado da Paraí-
 

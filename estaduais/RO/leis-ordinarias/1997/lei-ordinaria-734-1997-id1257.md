@@ -21,7 +21,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 #### CAPÍTULO I DAS DISPOSIÇÕES PRELIMINARES
 
-**Art. 1°** - Em cumprimento ao disposto no Art. 134, da Constituição Estadual, esta Lei fixa as diretrizes orçamentárias do Estado para o exercício econômico- financeiro de 1998, compreendendo:
+**Art. 1°** - Em cumprimento ao disposto no Art. 134, da Constituição Estadual, esta Lei fixa as diretrizes orçamentárias do Estado para o exercício econômico-financeiro de 1998, compreendendo:
 
 I - as metas e prioridades da administração pública estadual;
 
@@ -85,7 +85,7 @@ VI - quadro demonstrativo do Programa Anual de Trabalho do Governo, em termos de
 
 **Art. 9°** - Os recursos, à conta do Tesouro, destinados a transferência para fundações, autarquias e empresas, integrarão as propostas do orçamento Fiscal e da Seguridade Social.
 
-**Art. 10** - Os orçamentos Fiscal, e da Seguridade Social discriminarão as despesas por unidade orçamentária, segundo a classificação funcional- programática, expressa por categorias de programação em seu menor nível, indicando para cada uma, a modalidade de aplicação e o grupo de despesa a que se refere, observada a seguinte ordenação:
+**Art. 10** - Os orçamentos Fiscal, e da Seguridade Social discriminarão as despesas por unidade orçamentária, segundo a classificação funcional-programática, expressa por categorias de programação em seu menor nível, indicando para cada uma, a modalidade de aplicação e o grupo de despesa a que se refere, observada a seguinte ordenação:
 
 I - pessoal e encargos sociais;
 

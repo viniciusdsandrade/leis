@@ -19,7 +19,7 @@ D O. n~~~~<{j§~~J~~t.M\_/~ v. ~LE n~j33 1 ~ I 1-110+
 
 EMENDA CONSTITUCIONAL N° 059/2007
 
-Dá nova redação ao § 4° e acrescenta o § 5° ao artigo 11 da Constituição Estadual, disci- plinando o exercício de cargos em comissão dos órgãos da Administração Direta e Indi- reta do Estado.
+Dá nova redação ao § 4° e acrescenta o § 5° ao artigo 11 da Constituição Estadual, disciplinando o exercício de cargos em comissão dos órgãos da Administração Direta e Indireta do Estado.
 
 A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO, nos termos do § 3° do artigo 38 da Constituição Estadual, promulga a seguinte Emenda ao texto Constitucional.
 
@@ -27,13 +27,13 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO, nos termos do § 3° do ar
 
 "Art. 11 .
 
-**§ 4°.** Com exceção do servidor efetivo, é vedada a nomeação para quaisquer dos cargos em comissão dos órgãos da Administração Direta e Indireta do Estado, de cônjuges, companheiros civis e parentes consangüíneos, civil e por afinidade, em linha reta e colate- ral, até segundo grau, do Governador, do Vice-Governador, de Secretários de Estado, de dirigentes máximos de fundações e autarquias, e de membros do Poder Judiciário, da As- sembléia Legislativa, do Tribunal de Contas, do Ministério Público e da Defensoria Públi- ca".
+**§ 4°.** Com exceção do servidor efetivo, é vedada a nomeação para quaisquer dos cargos em comissão dos órgãos da Administração Direta e Indireta do Estado, de cônjuges, companheiros civis e parentes consangüíneos, civil e por afinidade, em linha reta e colateral, até segundo grau, do Governador, do Vice-Governador, de Secretários de Estado, de dirigentes máximos de fundações e autarquias, e de membros do Poder Judiciário, da Assembléia Legislativa, do Tribunal de Contas, do Ministério Público e da Defensoria Pública".
 
-**Art. 2°.** Fica acrescentado o § 5° ao artigo 11 da Constituição Estadual, com a se- guinte redação:
+**Art. 2°.** Fica acrescentado o § 5° ao artigo 11 da Constituição Estadual, com a seguinte redação:
 
 "Art. 11 . \
 
-§ 5'~ As vedações previstas no parágrafo anterior não se aplicam quando a designa- ção ou nomeação do servidor tido como parente para a ocupação do cargo missionado ou de função gratificada forem anteriores ao ato de posse do agente ou se id r público gera- dor da incompatibilidade, bem quando o casamento, ou o início da uni- es ável, for poste- / rior ao tempo em que os cônjuges ou companheiros já estavam no ex rcíci dos cargos o funções, em situação que não caracterize ajuste prévio para burlar a p o· I o geral de p - tica de nepotismo".
+§ 5'~ As vedações previstas no parágrafo anterior não se aplicam quando a designação ou nomeação do servidor tido como parente para a ocupação do cargo missionado ou de função gratificada forem anteriores ao ato de posse do agente ou se id r público gerador da incompatibilidade, bem quando o casamento, ou o início da uni- es ável, for poste- / rior ao tempo em que os cônjuges ou companheiros já estavam no ex rcíci dos cargos o funções, em situação que não caracterize ajuste prévio para burlar a p o· I o geral de p - tica de nepotismo".
 
 T
 

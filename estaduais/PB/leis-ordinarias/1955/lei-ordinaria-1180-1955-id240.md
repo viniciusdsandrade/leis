@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.180, de 29 de março de 19 55 Autoriza o Executivo a fa zer doação de 200 hectares de terra da Colonia de Mangabei- ra, para o fim que especifica.
+LEI N. 1.180, de 29 de março de 19 55 Autoriza o Executivo a fa zer doação de 200 hectares de terra da Colonia de Mangabeira, para o fim que especifica.
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica o Executivo do Estado autoriza do a fazer doação ao Instituto de Fermentação, do Serviço Nacio - nal de Pesquisas Agronômicas do Ministério da Agricultura, de uma area de duzentos (200) hectares de terra da Colônia Penal de Man- gabeira, município desta Capital, destinado ao desenvolvimento da produção de sucos de frutas, bebidas fermentadas, produtos e sub- produtos de caju e outras frutas típicas do nordeste.
+**Art. 10** - Fica o Executivo do Estado autoriza do a fazer doação ao Instituto de Fermentação, do Serviço Nacio - nal de Pesquisas Agronômicas do Ministério da Agricultura, de uma area de duzentos (200) hectares de terra da Colônia Penal de Mangabeira, município desta Capital, destinado ao desenvolvimento da produção de sucos de frutas, bebidas fermentadas, produtos e sub-produtos de caju e outras frutas típicas do nordeste.
 
 **Art. 29** - Não sendo iniciadas, no prazo de um (1) ano, as instalações do Instituto, volverá ao patrimônio do Estado o terreno doado por fôrça desta Lei.
 

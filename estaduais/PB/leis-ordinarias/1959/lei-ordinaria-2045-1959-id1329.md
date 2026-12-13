@@ -21,10 +21,10 @@ LEI N.º2 045, DE ABRIL DE 19 59.
 
 Autoriza, concessão de uma pensao a viuva Creuza Fer reira da Silva.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 Art. 1ª - Fica o Governo do Estado autorizado a conceder à Dona Creusa Ferreira da Silva, viúva do ex-cabo da Polícia Militar do Estado, Antônio Nunes da Silva, e aos seus filhos menores, Cilemar Nunes da Silva, Zélia Nunes da Silva, Ma ria do Socorro da Silva, Alcindo Bezerra da Silva e Maria de Fa tima da Silva, uma pensão mensal de e 2.000,00 (dois mil cruzel ros), sendo a metade para a vi iva e o restante dividido entre os referidos mena es.
 
 **Art. 2°** - O Executivo Estadual fica autorizado • abrir o crédito especial de d 21.000,00 (vinte e quatro mil cru zeiros), pela Secretaria das Finanças, para ocorrer às despesas no próximo exercício de 1959.
 
-Art. 3e - Esta loi entrará en vigor, a partir de 1ª de Janeiro de 1959, revogadas as dispogições en contrario. Paço da Assembléia Legislativa do Estado da Pa- raíba, 20 de Abril de 1959. tha SECRETARIO
+Art. 3e - Esta loi entrará en vigor, a partir de 1ª de Janeiro de 1959, revogadas as dispogições en contrario. Paço da Assembléia Legislativa do Estado da Paraíba, 20 de Abril de 1959. tha SECRETARIO

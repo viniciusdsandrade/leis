@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153708
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153708/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153708"
-sha256_texto: "8489cea661ecae9681bcc3c23e1f7942072daba325c404af9cc8458918d1c394"
+sha256_texto: "3797f9454defdfc6483e53718f5527e513043e69f808f0e330e63b82551e5e74"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -122,7 +122,7 @@ b) As tintas de impressão que, tendo uma composição qualitativa análoga à d
 
 (grifou-se)
 
-18. Os vernizes à base de polímeros sintéticos modificados, dispersos nem meio aquoso, mesmo com a presença adicional de um solvente hidrossolúvel, como é o caso da mercadoria em análise, visto que o consulente informa que o percentual de solvente, incluso água, é de 49,4 %, em peso, estão enquadrados na posição 32.09, por aplicação da RGI/SH nº 1 e em conformidade com os esclarecimentos extraídos das Notas Explicativas da respectiva posição. Essa posição desdobra- se nas seguintes subposições:
+18. Os vernizes à base de polímeros sintéticos modificados, dispersos nem meio aquoso, mesmo com a presença adicional de um solvente hidrossolúvel, como é o caso da mercadoria em análise, visto que o consulente informa que o percentual de solvente, incluso água, é de 49,4 %, em peso, estão enquadrados na posição 32.09, por aplicação da RGI/SH nº 1 e em conformidade com os esclarecimentos extraídos das Notas Explicativas da respectiva posição. Essa posição desdobra-se nas seguintes subposições:
 
 3209.10 - À base de polímeros acrílicos ou vinílicos 3209.90 - Outros
 

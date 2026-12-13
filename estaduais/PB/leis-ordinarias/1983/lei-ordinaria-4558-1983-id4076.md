@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - Fica o Governo do Estado autorizado a fazer funcionar o Curso Pedagôgico, para formação de professores, na Escola Esta dual de 10 e 20 graus Ministro ALCIDES VIEIRA CARNEIRO, em Princesa Isa - bel.
 
-**Art. 2º** Esta Lei entrara em vigor na data de sua pu - blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes- soa, 05 de dezembro de 1983; 950 da Proclamação da Rapública. WILSON LEITE BRAGA QOVERNADOR José Jackson Carneiro de Carvalho Secretário da Educação e Cultura
+**Art. 2º** Esta Lei entrara em vigor na data de sua pu - blicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 05 de dezembro de 1983; 950 da Proclamação da Rapública. WILSON LEITE BRAGA QOVERNADOR José Jackson Carneiro de Carvalho Secretário da Educação e Cultura
 
 PUBLICADO NO D. OFICIAL DESTA DATA 6927/ 12 / 183

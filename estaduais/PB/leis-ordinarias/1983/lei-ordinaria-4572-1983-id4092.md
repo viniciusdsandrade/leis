@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 13 de
 
-LEI N.° 4.572 dezembro de 1983 Reconhece de Utilidade Pu- blica a Associação dos Atletas e Ex -Profissionais da Paraiba.
+LEI N.° 4.572 dezembro de 1983 Reconhece de Utilidade Publica a Associação dos Atletas e Ex -Profissionais da Paraiba.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

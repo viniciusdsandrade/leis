@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; ; trechos tachados iden
 fonte: "https://sapl.saomigueldoguapore.ro.leg.br/norma/9"
 fonte_texto: "https://sapl.saomigueldoguapore.ro.leg.br/media/sapl/public/normajuridica/1990/9/lei_organica_atualizada.pdf"
 sha256_fonte: "9a89e5218df164c23c3f3119f3c7e3b72bdee8842ffee38a77d9c1926dc254d2"
-sha256_texto: "ddb7f406b967acb36a07cb8eed09060de07b976afd729b22ec71da19409681ff"
+sha256_texto: "f842a8a39169c82b958d1adc27813e425690b9e081f3a89a644bac7b1dee9cc7"
 baixado_em: "2026-10-16"
 ---
 
@@ -1191,7 +1191,7 @@ I – ao sindicato dos Servidores Públicos Municipais de São Miguel do Guapor�
 
 II – a Assembléia Geral fixará a contribuição que será descontada em folha, para custeio do sistema confederativo de representação sindical respectiva, independente da contribuição prevista em Lei;
 
-III – nenhum servidor será obrigado a filiar-se ou manter- se filiado ao sindicato;
+III – nenhum servidor será obrigado a filiar-se ou manter-se filiado ao sindicato;
 
 IV – é obrigatória a participação do sindicato nas negociações coletivas de trabalho;
 
@@ -1391,7 +1391,7 @@ III – desapropriação com pagamento mediante títulos da dívida Pública Mun
 
 **Art. 86.** A política de desenvolvimento agrícola do Município será planejada e executada, na forma da Lei, seguindo o zoneamento sócio-econômico e ecológico do Estado de Rondônia, com a participação efetiva do setor de produção, envolvendo produtores, trabalhadores rurais, consumidores, Órgãos Governamentais e privados ligados ao setor agropecuário.
 
-**Art. 87.** A Política de desenvolvimento agrícola tem como objeto o fortalecimento sócio- econômico do Município, a fixação do homem do campo, com padrão de vida digno do ser humano e diminuição das discrepâncias sociais da zona urbana com a rural.
+**Art. 87.** A Política de desenvolvimento agrícola tem como objeto o fortalecimento sócio-econômico do Município, a fixação do homem do campo, com padrão de vida digno do ser humano e diminuição das discrepâncias sociais da zona urbana com a rural.
 
 **Art. 88.** O planejamento do desenvolvimento agrícola do Município, será materializado, através de planos, programas e projetos abrangendo os seguintes pontos, além de outros:
 

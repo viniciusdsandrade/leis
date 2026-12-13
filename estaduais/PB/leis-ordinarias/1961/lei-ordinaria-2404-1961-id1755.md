@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA
 
-LEI N. 2.404, de 12 de Outubro de 19 61 Autoriza o Governo do Esta- do a elevar a pensão de Felicidade da Cos ta Rodrigues de Aquino.
+LEI N. 2.404, de 12 de Outubro de 19 61 Autoriza o Governo do Estado a elevar a pensão de Felicidade da Cos ta Rodrigues de Aquino.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar de C$.. 1.500,00 para ($ 5.000,00 (cinco mil cruzeiros) mensais, a pensão concedi- da a D. Felicidade da Costa Rodrigues de Aquino, viúva do ex-deputado José Rodrigues de Aquino, pelo Decreto nº 864, de 4 de setembro de 1946.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a elevar de C$.. 1.500,00 para ($ 5.000,00 (cinco mil cruzeiros) mensais, a pensão concedida a D. Felicidade da Costa Rodrigues de Aquino, viúva do ex-deputado José Rodrigues de Aquino, pelo Decreto nº 864, de 4 de setembro de 1946.
 
-**Art. 2º** - Para fazer face ao que dispõs o artigo anterior, fi- ca o Chefe do Executivo autorizado a abrir o crédito especial de $ ...... 14.000,00 (quatorze mil cruzeiros), no corrente exercício.
+**Art. 2º** - Para fazer face ao que dispõs o artigo anterior, fica o Chefe do Executivo autorizado a abrir o crédito especial de $ ...... 14.000,00 (quatorze mil cruzeiros), no corrente exercício.
 
 **Art. 39** - Esta Lei entrará em vigor data de sua publicação, re vogadas as disposições em contrário. Palício do Govêrno do Estado da Paraíba, em João Poesoa, L de Outubro de 1961, 72º da Proclamação da República. .....
 

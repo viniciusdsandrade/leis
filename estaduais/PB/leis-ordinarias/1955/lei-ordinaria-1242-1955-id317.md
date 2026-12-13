@@ -21,7 +21,7 @@ LEI N.1.242, de 25 de julho de 19 55 Reconhace de utilidade pu - blica a Confere
 
 O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-Art. 1ª - Fica reconhecida de ut1lidade públi- ca a Conferência Vicentina da cidade de Santa Luzia, dêste Estado.
+Art. 1ª - Fica reconhecida de ut1lidade pública a Conferência Vicentina da cidade de Santa Luzia, dêste Estado.
 
 **Art. 29** - A presente Ie1 entrará em vigor na da de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 25 de Julho de 1955, 679 da Proclamação da Repúbli ca. Asias de fan
 

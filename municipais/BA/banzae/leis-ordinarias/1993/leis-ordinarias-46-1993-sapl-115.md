@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.banzae.ba.leg.br/norma/115"
 fonte_texto: "https://sapl.banzae.ba.leg.br/ta/115/text"
 sha256_fonte: "16374ee897fe4d0f615976bb93ab7520c271ec9a0ad60bb21f8bef07736bccde"
-sha256_texto: "c6342fbb127a2ff40382d46863f4f140bacf936d7bb86bdc5362c42f49cdff49"
+sha256_texto: "de652f216448c4fb42d14494102ae4c40ea6547361429265c283f2b6f1573e06"
 capturado_em_fonte: "2026-10-27T17:11:04.491117-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -34,7 +34,7 @@ A secretaria municipal de saúde- SE-MUS, tem a finalidade de planejar, dirigir,
 
 I –
 
-Elaborar o plano setorial de saúde, de acordo com as políticas e diretrizes estabelecidas pelo SUS, adequando- o a disponibilidade de recursos pelos integrantes do sistema nos diversos níveis e integrando-o ao plano de Desenvolvimento do município;
+Elaborar o plano setorial de saúde, de acordo com as políticas e diretrizes estabelecidas pelo SUS, adequando-o a disponibilidade de recursos pelos integrantes do sistema nos diversos níveis e integrando-o ao plano de Desenvolvimento do município;
 
 
 II –

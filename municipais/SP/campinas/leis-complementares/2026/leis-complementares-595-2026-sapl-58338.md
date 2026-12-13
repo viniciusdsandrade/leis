@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/58338"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58338/lei_complementar_no_595_-_2026.pdf"
 sha256_fonte: "26bbfca4ff5d4c3215d4bd4ad0130e355a8e6039c536af12a4f105afd26551d4"
-sha256_texto: "d344e42c16316ff36c360e086a59f3494a1b65d5c6803ec5445f46caac5deff4"
+sha256_texto: "6b4a58a040f871493dd9cae2572af2015f4a738c34ef8fe751536b166c3cf9f4"
 baixado_em: "2026-10-21"
 ---
 
@@ -19,7 +19,7 @@ baixado_em: "2026-10-21"
 
 LEI COMPLEMENTAR Nº 595, DE 18 DE JUNHO DE 2026
 
-Altera a Lei Complementar nº 560, de 11 de dezembro de 2025, que "disci- plina a exigência do Estudo de Impacto de Vizinhança - EIV/RIV e dispõe sobre sua elaboração e análise, no âmbito do município de Campinas".
+Altera a Lei Complementar nº 560, de 11 de dezembro de 2025, que "disciplina a exigência do Estudo de Impacto de Vizinhança - EIV/RIV e dispõe sobre sua elaboração e análise, no âmbito do município de Campinas".
 
 O PREFEITO MUNICIPAL DE CAMPINAS. Faço saber que a Câmara Municipal aprovou e eu sanciono e promulgo a seguinte Lei Complementar:
 

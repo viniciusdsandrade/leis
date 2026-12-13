@@ -17,11 +17,11 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.285 , de 12 de julho de 1990
 
-Dispõe sobre a remuneração das Catego- rias Funcionais do Grupo Magistério- MAG-400.
+Dispõe sobre a remuneração das Categorias Funcionais do Grupo Magistério- MAG-400.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Os níveis de vencimento inicial das Catego- rias Funcionais do Grupo Magistério - MAG-400, passam a ter os valo- res constantes do Anexo I, Tabelas 1 e 2, a esta lei.
+**Art. 10** - Os níveis de vencimento inicial das Categorias Funcionais do Grupo Magistério - MAG-400, passam a ter os valores constantes do Anexo I, Tabelas 1 e 2, a esta lei.
 
 **Art. 20** - Os níveis de vencimento dos integrantes do Quadro Suplementar do Magistério (Regentes de Ensino e Assistentes em Educação) passam a vigorar de acordo com o Anexo II, TAbelas 1 e 2.
 
@@ -29,23 +29,23 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **§ 10** - V E T A D O.
 
-**§ 20** - O !ndice aplicado para correção do vencimento do Grupo Magistério - MAG-400 - estende-se aos prestadores de servi- ço em regime "pro-tempere".
+**§ 20** - O !ndice aplicado para correção do vencimento do Grupo Magistério - MAG-400 - estende-se aos prestadores de serviço em regime "pro-tempere".
 
-**Art. 4o** - Adquirirá estabilidade no serviço público, o servidor que, admitido a qualquer título, tenha completado ou ve- nha a completar cinco anos de efetivo serviço público.
+**Art. 4o** - Adquirirá estabilidade no serviço público, o servidor que, admitido a qualquer título, tenha completado ou venha a completar cinco anos de efetivo serviço público.
 
 /nvs
 
 'l ~.;o D. OFICIAL uc .-,f A DA TA t'Ai.\_jf ;\_\_\_\_ O f / 19 \_\_2o .;,\ jlN Jff E '•. IVIL DO GO VE RN AD OR
 
-Art. SQ - Aos candidatos considerados APTOS no último concurso do Magistério Público do Estado, é assegurada a faculdade de ingresso na carreira do Magistério, desde que na região para a qual se inscreveram tenham sido nomeados to- dos os candidatos CLASSIFICADOS e seja constatada a existên- cia de vaga.
+Art. SQ - Aos candidatos considerados APTOS no último concurso do Magistério Público do Estado, é assegurada a faculdade de ingresso na carreira do Magistério, desde que na região para a qual se inscreveram tenham sido nomeados todos os candidatos CLASSIFICADOS e seja constatada a existência de vaga.
 
-**Parágrafo único** - A Secretaria da Administra- ção, publicará, dentro de 15 dias, a relação dos candidatos aptos ao magistério, com as respectivas notas e ordem de elas sificação.
+**Parágrafo único** - A Secretaria da Administração, publicará, dentro de 15 dias, a relação dos candidatos aptos ao magistério, com as respectivas notas e ordem de elas sificação.
 
-Art. 6Q - As'atividades inerentes à educação e a saúde são consideradas de "excepcional interesse públi- co", para os fins previstos no artigo 37, inciso IX da Cons- tituição Federal e 30, inciso XIII da Constituição do Estado.
+Art. 6Q - As'atividades inerentes à educação e a saúde são consideradas de "excepcional interesse público", para os fins previstos no artigo 37, inciso IX da Constituição Federal e 30, inciso XIII da Constituição do Estado.
 
 Art. 7Q - Esta Lei entra em vigor na data de sua publicação, produzindo efeitos desde lQ de junho de 1990.
 
-Art. 8Q - Revogam-se as disposições em contrá- rio.
+Art. 8Q - Revogam-se as disposições em contrário.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 12 de julho de 1990 i 102Q da Proclamação da República.
 

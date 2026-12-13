@@ -91,7 +91,7 @@ X - propiciar situações prejudiciais aos interesses dos serviços da Assemblé
 
 XI - receber comissões ou vantagens de qualquer espécie, não regulamentada, em razão de suas ati vidades funcionais;
 
-XII - referir-se de modo depreciativo a pessoas ou a atos administrativos, em informações, parece- res ou despachos;
+XII - referir-se de modo depreciativo a pessoas ou a atos administrativos, em informações, pareceres ou despachos;
 
 XIII - trabalhar para terceiros em horário de expediente;
 
@@ -137,7 +137,7 @@ E Ocupação Técnico -Atividades 16 Procurador Jurídicas (T.A.J)
 
 CAPITULO III DA ESPECIFICAÇÃO E ATRIBUIÇÕES GERAIS DOS CARGOS DE PROVIMENTO EFETIVO
 
-**Art. 14.** A especificação dos cargos de provimento efetivo é a identificação dos pré-requisitos exi gidos para a realização do Concurso Público e as atribuições gerais são registros de seu conteúdo ocupa- cional, que permitem o estabelecimento do perfil do cargo e da qualificação exigida do ocupante.
+**Art. 14.** A especificação dos cargos de provimento efetivo é a identificação dos pré-requisitos exi gidos para a realização do Concurso Público e as atribuições gerais são registros de seu conteúdo ocupacional, que permitem o estabelecimento do perfil do cargo e da qualificação exigida do ocupante.
 
 **Art. 15.** A especificação (pré-requisitos) e atribuições gerais dos cargos de provimento efetivo são as seguintes:
 
@@ -217,7 +217,7 @@ Geral cias Jurídi Advogados do relativas ao exercício das competências da cas
 
 Planejar, organizar, coordenar e avaliar os Curso Su trabalhos técnico-legislativos das unidades Sub- Secretário perior em afins, estabelecendo a metodologia adequada e 07 Diploma Legislativo Ciências estratégias de ação relativos ao exercício das Jurídicas competências da Assembléia Legislativa, na ausência do titular. Coordenar e supervisionar os trabalhos de Curso Su Registro na procuradoria, consultoria e assessoria jurídica, Sub-Procurador perior em Ordem dos 08 relativos ao exercício das competências da Geral Ciências Advogados do Assembléia Legislativa, na ausência e impe Jurídicas Brasil-OAB dimentos do Procurador Geral. Dirigir, supervisionar e avaliar os trabalhos das unidades do Departamento, identifican Diretor de De Ensino do a metodologia adequada e estratégias
 
-partamento Médio gerenciais, propiciando suporte para o e- xercício das competências da Assembléia Legislativa. H H Gerenciar, supervisionar, acompanhar e controlar os trabalhos inerentes à respectiva H M gerência e setores afins, aplicando a meto s dologia adequada de trabalho, estratégias Ensino 10 Gerente gerenciais e administrativas, propiciando Médio racionalização e agilização dos trabalhos, á conjuntamente com os Chefes de Setores, u z propiciando suporte para o exercício das <w tf competências da Assembléia Legislativa. w Supervisionar, acompanhar e controlar os Ü trabalhos inerentes ao respectivo setor, a- plicando a metodologia adequada, estraté Chefe Ensino 11 gias gerenciais e administrativas, conjun de Setor Médio tamente com o Gerente, propiciando supor te para o exercício das competências da Assembléia Legislativa. cê: < Prestar assessoramento técnico-legislativo em todo o processo legislativo e nos proce Assessor da Curso dimentos político-parlamentares, zelando
+partamento Médio gerenciais, propiciando suporte para o exercício das competências da Assembléia Legislativa. H H Gerenciar, supervisionar, acompanhar e controlar os trabalhos inerentes à respectiva H M gerência e setores afins, aplicando a meto s dologia adequada de trabalho, estratégias Ensino 10 Gerente gerenciais e administrativas, propiciando Médio racionalização e agilização dos trabalhos, á conjuntamente com os Chefes de Setores, u z propiciando suporte para o exercício das <w tf competências da Assembléia Legislativa. w Supervisionar, acompanhar e controlar os Ü trabalhos inerentes ao respectivo setor, aplicando a metodologia adequada, estraté Chefe Ensino 11 gias gerenciais e administrativas, conjun de Setor Médio tamente com o Gerente, propiciando supor te para o exercício das competências da Assembléia Legislativa. cê: < Prestar assessoramento técnico-legislativo em todo o processo legislativo e nos proce Assessor da Curso dimentos político-parlamentares, zelando
 
 Mesa Diretora Superior pelo cumprimento do Regimento Interno, ai propiciando suporte para o exercício das < competências da Assembléia Legislativa.
 
@@ -307,7 +307,7 @@ L(Te.gLis.Ela.t)ivEaspOeci.aTléizca.d-as Oc(IA.DJT)eJcu-rAtE-. nc Contro Interl
 
 no
 
-Alter sem Legi10slativo Técni-co Técniulcto-r Cons Consultor Le1gislativo M84édico
+Alter sem Legi10slativo Técnico Técniulcto-r Cons Consultor Le1gislativo M84édico
 
 O95dontólogo Sub-29 10 Total
 
@@ -477,7 +477,7 @@ IV - Vantagem Pessoal de Quintos - Lei Complementar n° 68, de 09 de dezembro de
 
 V - Vantagem Pessoal - Lei n°. 101 de 1996, Lei 68 de 1992, Lei 594, de 18 de novembro de 1994 e Lei 673, de 22 de outubro de 1996.
 
-**Art. 46.** Eventuais diferenças salariais negativas na remuneração dos atuais ocupantes de cargos e- fetivos, decorrentes da aplicação desta Lei, serão pagas a título de Vantagem Pessoal de Adequação Sala rial- VPAS, garantindo, assim, a irredutibilidade remuneratória entre a novaremuneração e a última per cebida antes da vigência desta Lei.
+**Art. 46.** Eventuais diferenças salariais negativas na remuneração dos atuais ocupantes de cargos efetivos, decorrentes da aplicação desta Lei, serão pagas a título de Vantagem Pessoal de Adequação Sala rial- VPAS, garantindo, assim, a irredutibilidade remuneratória entre a novaremuneração e a última per cebida antes da vigência desta Lei.
 
 #### CAPÍTULO IV DOS ADICIONAIS
 
@@ -559,7 +559,7 @@ II - faltas injustificadas ou por suspensão disciplinar, apuradas em Processo A
 
 ##### SEÇÃO I Da Gratificação de Incentivo à Qualificação Profissional via Escola do Legislativo
 
-**Art. 59.** A Gratificação de Incentivo à Qualificação Profissional pela Escola do Legislativo destina- se aos servidores do Quadro Efetivo e em pleno exercício de suas atividades, que tenham realizado cursos ou treinamentos promovidos exclusivamente pela Escola do Legislativo ou Poder Legislativo, com carga horária mínima igual ou superior a 250 (duzentos e cinqüenta) horas, observando-se os seguintes parâme tros:
+**Art. 59.** A Gratificação de Incentivo à Qualificação Profissional pela Escola do Legislativo destina-se aos servidores do Quadro Efetivo e em pleno exercício de suas atividades, que tenham realizado cursos ou treinamentos promovidos exclusivamente pela Escola do Legislativo ou Poder Legislativo, com carga horária mínima igual ou superior a 250 (duzentos e cinqüenta) horas, observando-se os seguintes parâme tros:
 
 I - a carga horária mínima do curso a ser considerado será de 16 (dezesseis) horas; /
 
@@ -613,7 +613,7 @@ II - servidores colocados à disposição de outros órgãos sem ônus ou afasta
 
 § 2o. O valor da Gratificação de Efetivo Exercício será de R$ 296,50 (duzentose noventa e seis reais e cinqüenta centavos) correspondente a 5% (cinco por cento) do Valor de Referência da CarreiraD, Refe rência 16, constante da Tabela Salarial (R$ 5. 929,89).
 
-§ 3o. Compete ao Superior Imediato informar ao Departamento de Recursos Humanos, os casos de a- fastamento do servidor, bem como qualquer alteração afim.
+§ 3o. Compete ao Superior Imediato informar ao Departamento de Recursos Humanos, os casos de afastamento do servidor, bem como qualquer alteração afim.
 
 #### CAPÍTULO VII DA GRATIFICAÇÃO DE FUNÇÃO DE CONFIANÇA E/OU VENCIMENTO DE CARGO DE PROVIMENTO EM COMISSÃO
 

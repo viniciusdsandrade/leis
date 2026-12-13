@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei6733-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/6733/1994"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7650d8c0ce0150dcead9050076"
 sha256_fonte: "f769efcc072bef4cf9a8fde7b006479db632442bad2ef1afc3b2d312a3c8c150"
-sha256_texto: "99af73a82a3a287c8ca86afca6bf7969e5cc31d9d7a0852d8ebbbe6d5a0c5a80"
+sha256_texto: "e1320e682857c5d33ac06e7903f8f42d90071485e1c29da37c5dbfbeb65d5f55"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -53,7 +53,7 @@ IV - cópia da carteira de saúde;
 
 V - comprovante de inscrição como contribuinte da Previdência Social, na qualidade de autônomo.
 
-**Parágrafo único** - A ficha de levantamento sócio- econômico de que trata o inciso III do artigo será dispensada caso o interessado comprovar ter mais de 5 (cinco) anos no exercício da atividade ou for deficiente físico em condições de exercê-la.
+**Parágrafo único** - A ficha de levantamento sócio-econômico de que trata o inciso III do artigo será dispensada caso o interessado comprovar ter mais de 5 (cinco) anos no exercício da atividade ou for deficiente físico em condições de exercê-la.
 
 **Art. 4°** - As autorizações serão outorgadas em estrita obediência à ordem da data de entrada dos requerimentos, sendo liberadas à medida que vagarem as cadeiras existentes ou quando seu número for ampliado.
 

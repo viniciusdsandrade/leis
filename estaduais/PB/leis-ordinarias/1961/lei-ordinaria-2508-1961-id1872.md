@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAIBA de 19 61. de Outubro \_El N. 82.508 dz 24 Autoriza o Govêrno do Estado a elevar subvençaes e dá outra. providen- cias•
+GOVÊRNO DA PARAIBA de 19 61. de Outubro \_El N. 82.508 dz 24 Autoriza o Govêrno do Estado a elevar subvençaes e dá outra. providencias•
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono seguinte Lei:
 

@@ -19,9 +19,9 @@ baixado_em: 2026-10-13
 
 **Art. 4º** - O desembargador afastado do exercício será substituido:
 
-I - Pelo que ocupar na outra Camara lugar correspon- dente ao seu;
+I - Pelo que ocupar na outra Camara lugar correspondente ao seu;
 
-II - Pelos Juizes de Capital, observada a órdem numé- rica das varas e, a seguir, pelo Juiz da comarca mais próxima, enten dendo-se como tal a de mais fácil acesso.
+II - Pelos Juizes de Capital, observada a órdem numérica das varas e, a seguir, pelo Juiz da comarca mais próxima, enten dendo-se como tal a de mais fácil acesso.
 
 **Parágrafo único** - Só se convocará substituto em caso de afastamento de mais de dois desembargadores de qualquer das Cá - maras. O substituto a convocar-se será sempre o do desembargador que, por último, se houver afastado.
 
@@ -31,15 +31,15 @@ Osias Nacre Gomes
 
 LEI Nº 786 de 22 de setembro de 1952 Autoriza a concessão de isenção tri butária.
 
-- 107 - Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte lei:
+- 107 - Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte lei:
 
-**Art. 1º** - Fica o Goverro do Estado autorizado a con- ceder à Fábrica Veneza, da firma Comércio Indústria de Doces e Con - servas Itda., desta Capital, isenção, pelo prazo de cinco (5) anos , dos impostos de Vendas e Consignações.
+**Art. 1º** - Fica o Goverro do Estado autorizado a conceder à Fábrica Veneza, da firma Comércio Indústria de Doces e Con - servas Itda., desta Capital, isenção, pelo prazo de cinco (5) anos , dos impostos de Vendas e Consignações.
 
 **Art. 2º** - Revogam-se as disposições em contrário. Palacio do Govêrno do Estado da Paraíba, em Joao Pes soa, 22 de setembro de 1952; 648 da Proclamação da República.
 
 Joao Jurema
 
-LEI Nº 787 de 1º de Outubro de 1952 Cria cargos de Professor, Diretor e Se- cretario do Colegio Estadual de Campina Grar de-
+LEI Nº 787 de 1º de Outubro de 1952 Cria cargos de Professor, Diretor e Secretario do Colegio Estadual de Campina Grar de-
 
 Faço saber que o Poder Legislativo decreta e eu san - ciono a seguinte Lei:
 

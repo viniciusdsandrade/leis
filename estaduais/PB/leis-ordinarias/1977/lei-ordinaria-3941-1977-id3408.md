@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.941 , de 30 de novembro de 1977 Cria o Distrito de São Francisco e dã outras providên- cias.
+LEI N.° 3.941 , de 30 de novembro de 1977 Cria o Distrito de São Francisco e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,9 +25,9 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - O Distrito ora instituído terá os seguin tes limites:
 
-a) Ao Norte, pelos limites do Município de Matara- ca, começando no lugar Cumaru, segue rio abaixo até a sua foz no oce- ano Atlântico;
+a) Ao Norte, pelos limites do Município de Matara- ca, começando no lugar Cumaru, segue rio abaixo até a sua foz no oceano Atlântico;
 
-b) Ao Sul, partindo do alto do Tambã, no Oceano Atlântico, segue em linha reta até atingir a ponte sobre o rio Gale- go, na estrada para São Francisco; deste ponto por outra reta até al cançar o lugar Santa Rita, daí prossegue até atingir o povoado Tra- cueira, que fica para o novo Distrito;
+b) Ao Sul, partindo do alto do Tambã, no Oceano Atlântico, segue em linha reta até atingir a ponte sobre o rio Galego, na estrada para São Francisco; deste ponto por outra reta até al cançar o lugar Santa Rita, daí prossegue até atingir o povoado Tra- cueira, que fica para o novo Distrito;
 
 c) Ao Oeste, começando no povoado Tracueira, dai prossegue em linha reta rumo Norte até atingir o povoado Cumaru, que fica para o Distrito ora criado.
 
@@ -43,4 +43,4 @@ P:" (CAL) NO D. OFICA DECIA DATA 12 / 1977
 
 **Art. 4º** - Esta lei entrará em vigor na data de sua publicação, ficando revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João
 
-de novembro Pessoa, de 1977; 899 da Proclamação da Repúbli- ca. Zele IVAN BICHARA SOBREIRA Filzo Nogueira Matos
+de novembro Pessoa, de 1977; 899 da Proclamação da República. Zele IVAN BICHARA SOBREIRA Filzo Nogueira Matos

@@ -19,6 +19,6 @@ PUBLICADO NO "DIÁRIO DA AS\_ SEMBLÉIA", DE / 1959 ESTADO DA PARAÍBA ASSEMBLÉ
 
 LEI N.°2 094, DE 6 DE MAI O DE 19 59 concado audito à 3g o perefreiồại de de Ofrate
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 28** - Fica concedido o auxilto de la arcas 200.000,00 (duzentos ai1 cruseiros) à Escola Profianional "2 Desembro" e so "Ginásio Afonso Pereira", de aldade de Viraina, da tinado e ser aplicado no edifício en que funcionas oe citados tabelecimentos de ensinoạ& 1rt. 28 - Para ocorrer às despesas decorren - tos deste Lai é aberto à seeretarta de Educação e Caltura o enóda to especial de a 200,000,00 (damentos ml) eraseiras), com vigên - ole em dois (2) esarofeioen 1rr, 30 - tato Las antrará dn vigo na de sua pablioação, ficando retocadas es deposições eu contrário. embléia Lagielativa de Botado da Pa Pago ralha, 6 de Maio de 1959. PRESIDE ВітИ ма aiskrécteitan 28 ENCERTÍNIO

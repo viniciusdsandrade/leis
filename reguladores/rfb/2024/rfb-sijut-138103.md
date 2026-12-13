@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138103
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138103/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138103"
-sha256_texto: "0c0e939e87ff87018b672122e6ec6f36ef1e7c320e1d53aac8898b27f1b69d0c"
+sha256_texto: "2ec5e3d911c3d394b75dfa3cdf43a72c1f69ed80c770e1e045dae0dc9aaa039c"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 130, de 16 de maio de 2024
@@ -157,13 +157,13 @@ II - pelos residentes no País que estiverem ausentes no exterior por período s
 
 4. As pessoas físicas que se ausentarem do País, sem animus definitivo, terão seus rendimentos tributados em razão do prazo de permanência no exterior na forma a seguir (arts. 14, § 3º, e 743 do RIR/94).
 
-4.1. Durante os primeiros doze meses de ausência, contados de data a data, os rendimentos estarão sujeitos à tributação vigente no Brasil, por manter a pessoa física a condição de residente no País. Os rendimentos de fonte estrangeira, transferidos ou não para o Brasil, serão tributados sob a forma de recolhimento mensal (carnê-leão). O contribuinte, mesmo que ainda se encontre no exterior, sujeita- se aos mesmos prazos e condições de obrigatoriedade de entrega da Declaração de Ajuste Anual;
+4.1. Durante os primeiros doze meses de ausência, contados de data a data, os rendimentos estarão sujeitos à tributação vigente no Brasil, por manter a pessoa física a condição de residente no País. Os rendimentos de fonte estrangeira, transferidos ou não para o Brasil, serão tributados sob a forma de recolhimento mensal (carnê-leão). O contribuinte, mesmo que ainda se encontre no exterior, sujeita-se aos mesmos prazos e condições de obrigatoriedade de entrega da Declaração de Ajuste Anual;
 
 4.2. Após doze meses de ausência, os rendimentos recebidos de fontes situadas no Brasil passarão a ser tributados exclusivamente na fonte à alíquota de 25% (vinte e cinco por cento), por passar, a pessoa física, à condição de residente no exterior, sujeitando-se a apresentar a declaração abrangendo os rendimentos auferidos no período de 1º de janeiro até o mês em que se caracterizar a perda da condição de residente no Brasil. (Grifos editados)
 
 25. Diante disso, a partir do dia seguinte àquele em que a consulente completar doze meses consecutivos de ausência do País, seus rendimentos decorrentes do trabalho, auferidos de fontes brasileiras, estarão sujeitos à tributação pelo IRRF mediante a aplicação da alíquota fixa de 25% (vinte e cinco por cento). Neste caso, a fonte pagadora deverá, ao realizar a
 
-remessa ou o pagamento dos rendimentos à consulente, efetuar a retenção do imposto, observando a referida alíquota. Tratando-se de tributação na modalidade exclusiva, tais rendimentos não deverão sofrer nova tributação pelo Imposto sobre a Renda no Brasil. 26. Conforme relatou a consulente, a hipótese acima se concretizou em fevereiro de 2023, perdurando até junho do mesmo ano, quando de sua última visita ao Brasil. Não tendo decorridos 12 meses entre sua última estada no País e 31 de dezembro de 2023, presume-se que sua condição de residente no Brasil lhe imputa o dever de apresentar Declaração de Ajuste Anual do Imposto sobre a Renda da Pessoa Física referente ao exercício de 2024, ano- calendário de 2023, conforme o disposto na Instrução Normativa 2.178, de 5 de março de 2024:
+remessa ou o pagamento dos rendimentos à consulente, efetuar a retenção do imposto, observando a referida alíquota. Tratando-se de tributação na modalidade exclusiva, tais rendimentos não deverão sofrer nova tributação pelo Imposto sobre a Renda no Brasil. 26. Conforme relatou a consulente, a hipótese acima se concretizou em fevereiro de 2023, perdurando até junho do mesmo ano, quando de sua última visita ao Brasil. Não tendo decorridos 12 meses entre sua última estada no País e 31 de dezembro de 2023, presume-se que sua condição de residente no Brasil lhe imputa o dever de apresentar Declaração de Ajuste Anual do Imposto sobre a Renda da Pessoa Física referente ao exercício de 2024, ano-calendário de 2023, conforme o disposto na Instrução Normativa 2.178, de 5 de março de 2024:
 
 **Art. 2º** Está obrigada a apresentar a Declaração de Ajuste Anual referente ao exercício de 2024 a pessoa física residente no Brasil que, no ano-calendário de 2023:
 

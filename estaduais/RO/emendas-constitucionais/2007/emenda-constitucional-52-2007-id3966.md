@@ -17,7 +17,7 @@ ESTADO DE RONDÔNIA ASSEMBLÉIA LEGISLATIVA
 
 EMENDA CONSTITUCIONAL N° 052/2007
 
-Dá nova redação ao § 1° do artigo 104 e ao § 2° do arti- go 252 da Constituição Estadual.
+Dá nova redação ao § 1° do artigo 104 e ao § 2° do artigo 252 da Constituição Estadual.
 
 A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3~ do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto constitucional:
 
@@ -25,7 +25,7 @@ A MESA DIRETORA DA ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do
 
 "1 04 .
 
-**§ 1°.** A Procuradoria-Geral do Estado será dirigida pelo Procurador Geral, devendo o cargo em comis- são, de livre nomeação do Governador do Estado, ser exercido por integrantes da Procuradoria-Geral do Es- tado ou por advogado, de notório saber jurídico e registro na Ordem dos Advogados do Brasil, Secção de Rondônia - OAB/RO.
+**§ 1°.** A Procuradoria-Geral do Estado será dirigida pelo Procurador Geral, devendo o cargo em comissão, de livre nomeação do Governador do Estado, ser exercido por integrantes da Procuradoria-Geral do Estado ou por advogado, de notório saber jurídico e registro na Ordem dos Advogados do Brasil, Secção de Rondônia - OAB/RO.
 
 **Art. 252** .
 

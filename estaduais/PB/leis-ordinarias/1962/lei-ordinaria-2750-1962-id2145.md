@@ -21,13 +21,13 @@ LEI N.° 2,750 , de 2 de janeiro de 19 62 Cria o Serviço Especial de Assistênc
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo, decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica criado o Serviço Especial de Assig tência Técnica aos Municípios, diretamente subordinado ao Che- fe do Poder Executivo, destinado a prestar às municipalidades paraibanas que a solicitarem, a Assistência Técnica a que se refere o art. 24, da Constituição Federal.
+**Art. 1°** - Fica criado o Serviço Especial de Assig tência Técnica aos Municípios, diretamente subordinado ao Chefe do Poder Executivo, destinado a prestar às municipalidades paraibanas que a solicitarem, a Assistência Técnica a que se refere o art. 24, da Constituição Federal.
 
 **Art. 22** - O Serviço Especial de Assistência Técni ca aos Municípios (SETMA) compreende:
 
 I - Setor de Estudo, Planejamento e Urbanização;
 
-II - Setor de Organização da Administração Munici- pal;
+II - Setor de Organização da Administração Municipal;
 
 III - Setor de Assistênda Orçamentária e Contábil;
 
@@ -41,15 +41,15 @@ GOVERNO DA PARAÍBA - 2 -
 
 VI - Secção de Administração.
 
-**Art. 32** - O SEINA ficará sob a orientação, supervi- são e coordenaçao de um Superintendente, nomeado pelo Governador do Estado, e de um Assistente à Superintendência, indicado pela Associaçao Paraibana dos Municípios, sem onus para o Estado.
+**Art. 32** - O SEINA ficará sob a orientação, supervisão e coordenaçao de um Superintendente, nomeado pelo Governador do Estado, e de um Assistente à Superintendência, indicado pela Associaçao Paraibana dos Municípios, sem onus para o Estado.
 
 **Parágrafo único** - A Chefia dos setores integrantes do SETMA será confiada a técnicos de reconhecida competencia, pa ra êsse fim especialmente contratados.
 
-**Art. 48** - Os serviços administrativos do SETMA se- rao executados por funcionários requisitados de outras reparti - ções e serviços estaduais, por proposta do Superitendente e a critério do Governador do Estado, assim como por funcionários das Prefeituras Municipais postos à sua disposição.
+**Art. 48** - Os serviços administrativos do SETMA serao executados por funcionários requisitados de outras reparti - ções e serviços estaduais, por proposta do Superitendente e a critério do Governador do Estado, assim como por funcionários das Prefeituras Municipais postos à sua disposição.
 
 **Art. 52** - O SETMA poderá contratar os serviços de técnicos para a realizaçao de estudos e trabalhos que lhe este - jam afetos, respeitados os preceitos da legislação respectiva e os limites das dotações orçamentárias.
 
-**Art. 6º** - O SETMA poderá assinar convênios com os municípios para a organização, ampliação ou prestaçao dos seus serviços e, dentro das suas finalidades, firmar ajustes com or- gaos governamentais ou instituições privadas para assistência técnica em administraçao.
+**Art. 6º** - O SETMA poderá assinar convênios com os municípios para a organização, ampliação ou prestaçao dos seus serviços e, dentro das suas finalidades, firmar ajustes com orgaos governamentais ou instituições privadas para assistência técnica em administraçao.
 
 **Art. 7º** - O Superintendente do SEIMA será considera do assessor do Governador do Estado para assuntos municipais.
 
@@ -59,7 +59,7 @@ GOVÊRNO DA PARAÍBA - 3 - cia aos Municípios, padrao "2-7", incluído entre os
 
 **Art. 98** - Fica o Poder Executivo autorizado a regu lamentar, por Decreto, a presente Lei.
 
-Art. 10% - A Taxa de Assistência Social fica acres cida de uma cota especial, cobrada à razão de 0,80% (oitenta cen tésimos por cento) sôbre a arrecadação do impôsto sôbre Vendas e Consignações e cujo produto é vinculado à emecução dos servi- ços afetos ao SETMA, devendo a receita da referida Taxa ser es- criturada discriminadamente: a) cota dos serviços de Assistên- cia Social; b) cota do Serviço de Assistência Técnica aos Mu- nicípios.
+Art. 10% - A Taxa de Assistência Social fica acres cida de uma cota especial, cobrada à razão de 0,80% (oitenta cen tésimos por cento) sôbre a arrecadação do impôsto sôbre Vendas e Consignações e cujo produto é vinculado à emecução dos serviços afetos ao SETMA, devendo a receita da referida Taxa ser escriturada discriminadamente: a) cota dos serviços de Assistência Social; b) cota do Serviço de Assistência Técnica aos Municípios.
 
 Art. 1l - Para ocorrer à despesa com a instalaçao e funcionamento do SETMA, fica o Poder Executivo autorizado a abrir créditos especiais até a importância de G$15.000.000,00( quinze milhoes de cruzeiros).
 

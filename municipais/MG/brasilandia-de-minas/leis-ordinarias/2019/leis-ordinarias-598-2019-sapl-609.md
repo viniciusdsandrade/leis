@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/609"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/539/text"
 sha256_fonte: "8efd76ce8aa92f49bea465f1748f5445298a175b3b1910f7adf71499e4d9eac1"
-sha256_texto: "293f6e09d4ab326c051aa7cec45219208055d40c314f399c211c76029b889383"
+sha256_texto: "7b1d1c62123d25c2b63fa795faef14f1bf4d1bed73aa9ca3f81d8f204efe1737"
 capturado_em_fonte: "2026-10-27T19:43:40.294305-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -29,7 +29,7 @@ O PREFEITO DO MUNICÍPIO DE BRASILÂNDIA DE MINAS GERAIS, Estado de Minas Gerais
 
 Art. 1º.
 
-A estrada municipal com início na Rodovia LMG 680, e término no Povo- ado Genipapo, passará a denominar-se de "Estrada Municipal Heli Geraldo Garcia "Zé da Lica."
+A estrada municipal com início na Rodovia LMG 680, e término no Povoado Genipapo, passará a denominar-se de "Estrada Municipal Heli Geraldo Garcia "Zé da Lica."
 
 
 Art. 2º.

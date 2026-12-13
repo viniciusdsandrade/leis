@@ -193,7 +193,7 @@ Subseção Única Da Avaliação do Desempenho
 
 **Art. 17.** O processo de Avaliação e Desempenho será realizado anualmente e terá como referencial:
 
-I - alcance de metas estabelecidas pela SEDAP em plano de trabalho individual, as quais poderão ser redefinidas conforme as circunstâncias, e características da atuação funcional do servidor, levando- se em consideração as condições físicas, materiais e humanas oferecidas pela SEDAP, devidamente justificadas;
+I - alcance de metas estabelecidas pela SEDAP em plano de trabalho individual, as quais poderão ser redefinidas conforme as circunstâncias, e características da atuação funcional do servidor, levando-se em consideração as condições físicas, materiais e humanas oferecidas pela SEDAP, devidamente justificadas;
 
 II - qualidade do trabalho executado, mensurada em escala previamente definida;
 

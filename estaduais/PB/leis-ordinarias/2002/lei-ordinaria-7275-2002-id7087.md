@@ -31,7 +31,7 @@ Art. 2º- O teto estabelecido no artigo antecedente será alcançado com o ating
 
 **Art. 3º** - A atribuição do prêmio sujeitar-se-á apresentação de relatórios mensais das atividades desenvolvidas, aprovados pela Defensor Público-Geral do Estado, à vista de parecer de Comissão a ser instituída pelo mesmo.
 
-Parágrafo Único - O Defensor Público-Geral do Estado, subtrairá a pontuação desconforme, em qualidade e quantidade, com o padrão jurídico- administrativo estabelecido, podendo autorizar o pagamento mensal até o limite máximo de 10% sobre o total de Defensores Público da ativa.
+Parágrafo Único - O Defensor Público-Geral do Estado, subtrairá a pontuação desconforme, em qualidade e quantidade, com o padrão jurídico-administrativo estabelecido, podendo autorizar o pagamento mensal até o limite máximo de 10% sobre o total de Defensores Público da ativa.
 
 **Art. 4º** - Não se atribuirá o prêmio ao Defensor Público que estiver:
 
@@ -51,7 +51,7 @@ IV - Não obtiver, pelo menos, 50º/o dos pontos de que trata o art. 2º desta L
 
 -Art. 6º- O Defensor Público-Geral controlará os pagamentos dos prêmios, podendo glosar os valores que estiverem em desacordo com esta Lei ou com a Resolução do Conselho Superior referida no art. 2º.
 
-**Art. 7º** - A receita para fazer frente ao pagamento dos prêmios, originar- se-ão dos recursos destinados aos honorários advocatícios da sucumbência, especificamente, de 50% do que for arrecadado para o Fundo Especial da Defensoria Pública - FEDP, com amparo no art. 79, da Lei Complementar 39/02 e no Decreto n• 23.654, de 03.12.2002.
+**Art. 7º** - A receita para fazer frente ao pagamento dos prêmios, originar-se-ão dos recursos destinados aos honorários advocatícios da sucumbência, especificamente, de 50% do que for arrecadado para o Fundo Especial da Defensoria Pública - FEDP, com amparo no art. 79, da Lei Complementar 39/02 e no Decreto n• 23.654, de 03.12.2002.
 
 Art 8° ~O Gerente do FEDP, fica autorizado à transferir mensalmente o saldo previsto no artigo anterior, para a Comissão do Prêmio Produtividade do Defensor Público efetuar o pagamento correspondente, após o devido visto do Defensor Público-Geral.
 

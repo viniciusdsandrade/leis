@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; PLCE 031-25;\r\n18.0.00
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/50385"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2025/50385/lc1049.pdf"
 sha256_fonte: "2fbcef272180c803ae504293141cb12722ea9d877dc4c062881e07fae3793bc4"
-sha256_texto: "3cd42fd3818e6082cc82f013a6961c3bfb601196786f316758bfdfac1f4b7c0b"
+sha256_texto: "5f78648dc09523053d1b3e7e272abb4551a35ea15d2aef047bc9fdd0b4138b9e"
 baixado_em: "2026-10-28"
 ---
 
@@ -433,7 +433,7 @@ II – parcela complementar.
 
 **Parágrafo único.** A parcela complementar da função gratificada será paga em seu valor normal, conforme disposto na tabela de pagamentos, ao integrante da carreira de que trata o caput deste artigo.
 
-**Art. 30.** Observado o disposto nos arts. 28 e 29 desta Lei Complementar, aplicam- se à parcela complementar todas as demais regras de pagamento aplicáveis às funções gratificadas.
+**Art. 30.** Observado o disposto nos arts. 28 e 29 desta Lei Complementar, aplicam-se à parcela complementar todas as demais regras de pagamento aplicáveis às funções gratificadas.
 
 **Art. 31.** Durante os primeiros 5 (cinco) anos de vigência desta Lei Complementar fica dispensado o atendimento dos requisitos de classe para ocupação das funções gratificadas da Guarda Civil Metropolitana.
 
@@ -1289,7 +1289,7 @@ e) requisitos: ocupar cargo da classe de Guarda Civil Metropolitano Inspetor I o
 
 f) atribuições:
 
-1. exercer a direção superior da Guarda Civil Metropolitana, responsabilizando- se pelo bom funcionamento de suas estruturas e pelo planejamento de sua atuação, executando atividades de nível essencialmente estratégico e de alta complexidade;
+1. exercer a direção superior da Guarda Civil Metropolitana, responsabilizando-se pelo bom funcionamento de suas estruturas e pelo planejamento de sua atuação, executando atividades de nível essencialmente estratégico e de alta complexidade;
 
 2. estabelecer a política de atuação da Guarda Civil Metropolitana, consoante princípios definidos pelo Prefeito Municipal e pelo Secretário Municipal de Segurança;
 

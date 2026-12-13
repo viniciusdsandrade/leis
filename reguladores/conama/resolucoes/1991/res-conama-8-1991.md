@@ -26,7 +26,7 @@ O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe 
 
 **Art. 2o** A não observância desta Resolução sujeitará os infratores às penas previstas na legislação vigente.
 
-Art 3o Esta Resolução entra em vigor na data de sua publicação, revogadas as dispo- sições em contrário.
+Art 3o Esta Resolução entra em vigor na data de sua publicação, revogadas as disposições em contrário.
 
 EDUARDO DE SOUZA MARTINS - Presidente do Conselho
 

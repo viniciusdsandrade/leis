@@ -21,7 +21,7 @@ LEI N.° de 19 62 2.917 , de 13 de agosto Concede subvenção à "Maternidade Ca
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica concedida uma subvenção anual de CA 600.000,00 (seiscentos mil cruzeiros) àẠạaternidade Caçu- la Leite", da cidade de Conceição, pagável em prestações men- sais. será
+**Art. 1º** - Fica concedida uma subvenção anual de CA 600.000,00 (seiscentos mil cruzeiros) àẠạaternidade Caçula Leite", da cidade de Conceição, pagável em prestações mensais. será
 
 Art. 2ª - A despesa ora criada no art. 12 consignada nos futuros orçamentos, ... VETADO.
 
@@ -29,4 +29,4 @@ Art. 2ª - A despesa ora criada no art. 12 consignada nos futuros orçamentos, .
 
 PUBLICADO NO D. OFICIAL DESTA DATA 1 7062 Era 151\_
 
-VETO PARCIAL Usando da atribuição que me confere o art. 33, $ 1º da, Constituição do Estado, VETO, parcialmente, o Decreto Legislativo n° 760, de 4 de Julho do corrente ano, que concede subvenção à Maternidade "Caçula Leite", da cidade de Conceição. A restrição atinge, apenas, no artigo 2°, a expressão : "a partir do próximo ano de 1961", por inexequibilidade, já que estamos no exer\_ cício de 1962. Devolva-se à Assembléia Legislativa, para os fins pre- vistos na Carta Estadual. (Pedro Moreno Gondim) GOVERNADOR - .
+VETO PARCIAL Usando da atribuição que me confere o art. 33, $ 1º da, Constituição do Estado, VETO, parcialmente, o Decreto Legislativo n° 760, de 4 de Julho do corrente ano, que concede subvenção à Maternidade "Caçula Leite", da cidade de Conceição. A restrição atinge, apenas, no artigo 2°, a expressão : "a partir do próximo ano de 1961", por inexequibilidade, já que estamos no exer\_ cício de 1962. Devolva-se à Assembléia Legislativa, para os fins previstos na Carta Estadual. (Pedro Moreno Gondim) GOVERNADOR - .

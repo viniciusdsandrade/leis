@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 LEJ N.º s. 639 , de 17 de agosto de 1992
 
-Reconhece de Utilidade Pública a As- sociação dos Hortigranjeiros do Con- go, e dá outras providências.
+Reconhece de Utilidade Pública a Associação dos Hortigranjeiros do Con- go, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA P ARA1BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconhecida de utilidade pública a Associação dos Hortigranjeiros do Congo, com sede e foro no muni- cípio do Congo, neste Estado.
+Art. lO - Fica reconhecida de utilidade pública a Associação dos Hortigranjeiros do Congo, com sede e foro no município do Congo, neste Estado.
 
 **Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de agosto de 1992; 1040 da Proclamação da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 17 de agosto de 1992; 1040 da Proclamação da República.
 
 R~LDO CUN GOVERNADOR
 

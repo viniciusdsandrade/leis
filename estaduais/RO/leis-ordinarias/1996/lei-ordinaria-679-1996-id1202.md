@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA, faço saber que a Assembléia Legislativa d
 
 **Art. 1°** - Fica declarada de Utilidade Pública a Fundação Wilma Zermiani-Pequeno Paraíso, em Ouro Preto do Oeste.
 
-**Art. 2o** - Esta Lei entra em vigor na data da sua publica- çao.
+**Art. 2o** - Esta Lei entra em vigor na data da sua publicaçao.
 
 **Art. 3o** - Revogam-se as disposições em contrário.
 

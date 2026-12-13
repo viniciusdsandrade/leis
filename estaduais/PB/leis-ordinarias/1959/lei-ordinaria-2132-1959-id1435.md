@@ -21,13 +21,13 @@ LEI N. 2.132, de 14 de Maio de 19 59 Extingue a Taxa de Merenda Escolar e instit
 
 O Governador do Estado da Paraíba: Fafo saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art.12** - É extinta a Taxa de Merenda Escolar, ficando criada, em substituição, a Taxa para Fins Hospitalares e Merenda Es- colar, com a mesma incidência da primeira, de acôrdo com o disposto na Lei nº 49, de 12 de Dezembro de 1947 e Decreto-Lei n° 642, de 9 de Janeiro de 1945.
+**Art.12** - É extinta a Taxa de Merenda Escolar, ficando criada, em substituição, a Taxa para Fins Hospitalares e Merenda Escolar, com a mesma incidência da primeira, de acôrdo com o disposto na Lei nº 49, de 12 de Dezembro de 1947 e Decreto-Lei n° 642, de 9 de Janeiro de 1945.
 
 **Art. 22** - A taxa para Fins Hospitalares e Merenda Esco lar será cobrada em sêlo especial, permanecendo em vigor o valor de C$2,00 (dois cruzeiros) estipulado na Lei n° 1.725, de 17 de Maio de 1957•
 
 **Art. 30** - A receita oriunda da Taxa de que trata a pre sente Lei terá aplicação específica, cinquenta por cento destinados a cooperar na manutenção de hospitais e ambulatórios e cinquenta por cento para a Campanha de Merenda Escolar no Estado.
 
-**Art. 4°** - Mensalmente, poderá a Secretaria das Finan- ças, se julgar conveniente, depositar em conta especial, em estabele cimento bancário designado pelo Chefe do Executivo, importância cor-
+**Art. 4°** - Mensalmente, poderá a Secretaria das Finanças, se julgar conveniente, depositar em conta especial, em estabele cimento bancário designado pelo Chefe do Executivo, importância cor-
 
 PUBLICADO TRI . 1959
 

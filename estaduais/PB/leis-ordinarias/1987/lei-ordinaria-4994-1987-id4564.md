@@ -21,9 +21,9 @@ LEI N.° 4.994 de 19 87 dezembro Autoriza o Governo do Estado a proceder lançam
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Governo do Estado autorizado a proceder lançamento no mercado de Obrigações do Tesouro do Estado da Paraiba- OTPB, até o montante de 4.600.000 (quatro milhões e seiscentas mil), correspon- dentes, nesta data, a CZ$ 2.132.008.000,00 (dois bilhões, cento e trinta e dois milhões, oito mil cruzados), destinados ao financiamento dodeficit financeiro projetado para o exercicio de 1987 e os respectivos compromis- sos transferidos para os exercicios seguintes.
+**Art. 1º** - Fica o Governo do Estado autorizado a proceder lançamento no mercado de Obrigações do Tesouro do Estado da Paraiba- OTPB, até o montante de 4.600.000 (quatro milhões e seiscentas mil), correspondentes, nesta data, a CZ$ 2.132.008.000,00 (dois bilhões, cento e trinta e dois milhões, oito mil cruzados), destinados ao financiamento dodeficit financeiro projetado para o exercicio de 1987 e os respectivos compromissos transferidos para os exercicios seguintes.
 
-**Art. 2º** - Os juros e encargos incidentes nas operações de lançamento dos títulos serão os praticados pelo mercado à época das nego- ciações, ficando o Governo do Estado autorizado a renegociar a dívida me- diante o lançamento de novos títulos exclusivamente para aquela finalida- de •
+**Art. 2º** - Os juros e encargos incidentes nas operações de lançamento dos títulos serão os praticados pelo mercado à época das negociações, ficando o Governo do Estado autorizado a renegociar a dívida mediante o lançamento de novos títulos exclusivamente para aquela finalidade •
 
 **Art. 3º** - O Governo do Estado fará incluir no Orçamento Geral do Estado as dotações necessárias à amortização e encargos dos títu los lançados.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: EXECUTIVO MUNI
 fonte: "https://sapl.campinas.sp.leg.br/norma/25912"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2009/25912/25912_texto_integral.pdf"
 sha256_fonte: "60a8578eea892f3b4f1c3ca83f204eacc300c65135ff243031b32dab13672155"
-sha256_texto: "28f010808605861bd467c13bbde885e8dc13af38cbf1eb84f0b44172b056a67f"
+sha256_texto: "457cc4f77e685adaafe490ce38d469c591ce6a2d8e5b8a2945d22706bbe122ef"
 baixado_em: "2026-10-22"
 ---
 
@@ -41,7 +41,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **Art. 6º** – Fica a Prefeitura Municipal de Campinas autorizada a revogar a outorga, mediante ato próprio, independentemente de notificação judicial ou extrajudicial, no caso da concessionária praticar desvio de finalidade ou descumprir qualquer dispositivo desta Lei, caso em que o domínio útil do imóvel será revertido ao Município sem quaisquer ônus.
 
-**§ 1°** - No caso de revogação da outorga da concessão, a concessionária deverá restituir o bem público em prazo não superior a 30 (trinta) dias, contados da data da revogação, obrigando- se, enquanto estiver sob sua guarda, a zelar pelo seu bom estado de conservação.
+**§ 1°** - No caso de revogação da outorga da concessão, a concessionária deverá restituir o bem público em prazo não superior a 30 (trinta) dias, contados da data da revogação, obrigando-se, enquanto estiver sob sua guarda, a zelar pelo seu bom estado de conservação.
 
 **§ 2°** - A revogação de que trata este artigo não confere direito da concessionária à indenização de qualquer natureza, inclusive por benfeitorias introduzidas no imóvel.
 

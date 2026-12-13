@@ -23,6 +23,6 @@ LEI N° 3.325, DE 17 DE MARÇO DE 2014. Reconhece a música gospel e os eventos 
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos do § 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Ficam reconhecidos como manifestação cultural a música gospel e os even- tos a ela relacionados, exceto aqueles promovidos por igrejas.
+**Art. 1°.** Ficam reconhecidos como manifestação cultural a música gospel e os eventos a ela relacionados, exceto aqueles promovidos por igrejas.
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 17 de março de 2014. Deputado HERMÍNIO COELHO ALEIRO Presidente - Rua Major Amarantes, 390 - Arigolândia - Porto Velho - RO CEP: 76801-91I / Fone: (69) 3216-2800 / 3216-2824 / Site: www.ale.ro.gov.br

@@ -29,7 +29,7 @@ DECRETA:
 
 **Parágrafo único.** O requerente, ao encaminhar a solicitação de permissão de uso do Selo Pesca Artesanal do Estado do Amazonas - Identificação de Origem, ao órgão estadual competente, deverá atender os requisitos estabelecidos por regulamentação estadual.
 
-**Art. 3º** O Selo Pesca Artesanal do Estado do Amazonas - Identificação de Origem, aplica- se ao pescado vinculado à atividade pesqueira artesanal capturado conforme a legislação de ordenamento pesqueiro vigente.
+**Art. 3º** O Selo Pesca Artesanal do Estado do Amazonas - Identificação de Origem, aplica-se ao pescado vinculado à atividade pesqueira artesanal capturado conforme a legislação de ordenamento pesqueiro vigente.
 
 **Art. 4º** Os interessados na obtenção do Selo Pesca Artesanal do Estado do Amazonas - Identificação de Origem, deverão realizar o requerimento perante o órgão estadual competente, mediante a apresentação da:
 

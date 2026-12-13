@@ -219,7 +219,7 @@ XXIII – o art. 48:
 
 **§ 1º** A remuneração dos servidores integrantes do Grupo Ocupacional Tributação e Finanças será revista conforme o disposto no inciso X do art. 37 da Constituição Federal.
 
-**§ 2º** Fica assegurado ao cargo de Assessor Econômico-Financeiro o vencimento- base, do Padrão VIII, de que trata este artigo, sendo extinto o cargo com a sua vacância.” (NR)
+**§ 2º** Fica assegurado ao cargo de Assessor Econômico-Financeiro o vencimento-base, do Padrão VIII, de que trata este artigo, sendo extinto o cargo com a sua vacância.” (NR)
 
 XXIV – o § 2º do art. 49:
 

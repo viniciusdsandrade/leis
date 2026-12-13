@@ -43,7 +43,7 @@ Capacitação de recursos humanos. 3390.3300 00 10.000,00 1301.041281203.1142
 
 1301.041211021.2242 Implantação do Sistema Estadual de Planejamento. 4490.5200 00 200.000,00
 
-1301.041221015.2244 Manutenção e funcionamento da SE- PLAD. 3390.1400 00 130.000,00 3390.3000 00 100.000,00 3390.3600 00 30.000,00 3390.3900 00 50.000,00 4490.5100 07 700.000,00
+1301.041221015.2244 Manutenção e funcionamento da SEPLAD. 3390.1400 00 130.000,00 3390.3000 00 100.000,00 3390.3600 00 30.000,00 3390.3900 00 50.000,00 4490.5100 07 700.000,00
 
 TOTAL 1.500.000,00
 
@@ -55,7 +55,7 @@ Secretaria de Estado da Agricultura, Produção e do Desenvolvimento Eco nômico
 
 Concessão de empréstimo-micro crédito. 4450.4200 00 2.250.000,00 1901.226611009.1109
 
-Agência de Defesa Sanitária Agrosil- vopastoril do Estado de Rondônia
+Agência de Defesa Sanitária Agrosilvopastoril do Estado de Rondônia
 
 1923.206011017.1088 Estruturação de postos de classificação de produtos. 4490.5100 00 40.000,00 4490.5200 00 10.000,00 1923.041221015.2261 Manutenção dos serviços administrati vos. 00 60.000,00 4490.5100 00 50.000,00 4490.5200 00 40.000,00
 

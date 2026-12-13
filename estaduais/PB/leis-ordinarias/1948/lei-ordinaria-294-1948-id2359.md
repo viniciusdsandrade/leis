@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P. B.
 
-LEI Nº 294 DE 27 DE DEZEMBRO DE 1948 Abre o crédito de $200.000, (duzentos mil cruzeiros) pa ra a construçao de dois (2) Grupos Escolares no munici- pio de Patos.
+LEI Nº 294 DE 27 DE DEZEMBRO DE 1948 Abre o crédito de $200.000, (duzentos mil cruzeiros) pa ra a construçao de dois (2) Grupos Escolares no municipio de Patos.
 
 O Presidente da Assembléia faz saber que Poder Legislativo decreta e promulga a seguinte Lei :
 

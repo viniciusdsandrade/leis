@@ -21,7 +21,7 @@ LEI N. 1.223, de 12 de Reconhece de utilidade pu blica a "União Paraibana dos E
 
 O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. 1ª - Ficam reconhecidas de ut111dade pú- blica a "União Paraibana dos Estudantes Secundários" e a "Uniã o Estadual dos Estudantes da Paraíba", ambas sediadas nesta Capi - tal.
+Art. 1ª - Ficam reconhecidas de ut111dade pública a "União Paraibana dos Estudantes Secundários" e a "Uniã o Estadual dos Estudantes da Paraíba", ambas sediadas nesta Capi - tal.
 
 **Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 12 de Julho de 1955, 678 da Proclamação da Repúbl1- ca • JoriA
 

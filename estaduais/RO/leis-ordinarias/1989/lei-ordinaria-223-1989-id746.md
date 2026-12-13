@@ -23,7 +23,7 @@ Institui o imposto sobre operações relativas a circulação de mercado rias e 
 
 Lei :
 
-Art. 1- - Fica instituído o imposto sobre ope rações relativas à circulação de mercadorias e sobre prestação de serviços de transporte interestadual e intermunicipal e de co- municação-ICMS, com base na alínea "b", do inciso I, do artigo 155, da Constituição da República Federativa do Brasil.
+Art. 1- - Fica instituído o imposto sobre ope rações relativas à circulação de mercadorias e sobre prestação de serviços de transporte interestadual e intermunicipal e de comunicação-ICMS, com base na alínea "b", do inciso I, do artigo 155, da Constituição da República Federativa do Brasil.
 
 #### CAPÍTULO I DO FATO GERADOR
 
@@ -73,7 +73,7 @@ mento, de idêntica titularidade ou não, localizado na mesma área ou em área 
 
 des sejam integradas;
 
-VII - no fornecimento de alimentação, bebi- das e outras mercadorias, por qualquer estabelecimento, incluidos os
+VII - no fornecimento de alimentação, bebidas e outras mercadorias, por qualquer estabelecimento, incluidos os
 
 serviços prestados;
 
@@ -99,7 +99,7 @@ saida:
 
 I - a transmissão de propriedade de mer
 
-cadoria, quando esta não transitar pelo estabelecimento do transmi- tente;
+cadoria, quando esta não transitar pelo estabelecimento do transmitente;
 
 II - o consumo ou a integração no ativo
 
@@ -161,7 +161,7 @@ submetido a industr possa constituir em insumo agrope-
 
 cuário ou industrial , para consumo, de complemento de
 
-industrialização, ac neficiamento, transformação e aper- feiçoamento;
+industrialização, ac neficiamento, transformação e aperfeiçoamento;
 
 ^.
 
@@ -169,7 +169,7 @@ fl.5
 
 GOVERNO DO ESTADO DE RONDÔNIA
 
-II - O produto resultante dos seguintes processos, ainda que submetidos a qualquer forma de acondicionamen- to ou embalagem:
+II - O produto resultante dos seguintes processos, ainda que submetidos a qualquer forma de acondicionamento ou embalagem:
 
 a) abate de animais, salga e secagem de produtos de origem animal;
 
@@ -177,7 +177,7 @@ b) abate de árvores e desbastamento, descascamento, esquadriamento, desdobramen
 
 c) desfibramento, descaroçamento,des cascamento, lavagem, secagem, desidratação, esterilização, prensa gem, polimento ou qualquer outro processo de beneficiamento, de produtos extrativos e agropecuários;
 
-d) fragmentação, pulverização, lapida ção, classificação, concentração (inclusive por separação magnéti ca e flotação), homogeneização, desaguamento (inclusive secagem, desidratação e filtragem), levigação, aglomeração, realizada por briquetagem, modulação, sinterização, calcinação, pelotização e serragem para desdobramento de blocos, de substâncias minerais, bem como demais processos, ainda que exijam, adição de outras substân- cias;
+d) fragmentação, pulverização, lapida ção, classificação, concentração (inclusive por separação magnéti ca e flotação), homogeneização, desaguamento (inclusive secagem, desidratação e filtragem), levigação, aglomeração, realizada por briquetagem, modulação, sinterização, calcinação, pelotização e serragem para desdobramento de blocos, de substâncias minerais, bem como demais processos, ainda que exijam, adição de outras substâncias;
 
 e) resfriamento e congelamento.
 
@@ -263,13 +263,13 @@ V - na saida de que trata o inciso VIII do
 
 artigo 32:
 
-a) o valor total da operação, na hi- potese da alinea "a";
+a) o valor total da operação, na hipotese da alinea "a";
 
 b) o preço corrente da mercadoria for-
 
 necida ou empregada, n da alinea "b";
 
-na prestação de serviços de trans- porte interestadual e ipal e de comunicação, o preço de ser- viço.
+na prestação de serviços de transporte interestadual e ipal e de comunicação, o preço de serviço.
 
 ^\_ J
 
@@ -307,7 +307,7 @@ inciso III do artigo\ô® ,\ ressalvado o disposto do artigo 13, a base de cálc
 
 I - o preço corrente da mercadoria, ou
 
-de sua similar, no atacadista do local da operação caso o re- metente seja produt ator ou gerador, inclusive de energia; L J
+de sua similar, no atacadista do local da operação caso o remetente seja produt ator ou gerador, inclusive de energia; L J
 
 fl.9
 
@@ -341,7 +341,7 @@ sim entendido a soma do custo da matéria-prima, material secundário, mão-de-o
 
 **Parágrafo único** - 0 disposto neste artigo não se aplica as operações, com produtos primários, hipótese em que será aplicada, no que coubeV a\norma do artigo anterior.
 
-Nas operações e prestações interesta- duais, entre estabe contribuintes diferentes, caso haja
+Nas operações e prestações interestaduais, entre estabe contribuintes diferentes, caso haja
 
 reajuste do valor dep ssa ou da prestação, a diferença fica
 
@@ -353,7 +353,7 @@ r GOVERNO DO ESTADO DE RONDÔNIA — ^
 
 sujeita ao imposto no estabelecimento do remetente ou do prestador.
 
-**Art. 15** - Na saída de mercadoria para o exte rior, a base de cálculo do imposto é o valor da operação,- nela in- cluido o valor dos tributos, das contribuições e das demais importân cias cobradas ou debitadas ao adquirente e realizadas até o embarque, inclusive.
+**Art. 15** - Na saída de mercadoria para o exte rior, a base de cálculo do imposto é o valor da operação,- nela incluido o valor dos tributos, das contribuições e das demais importân cias cobradas ou debitadas ao adquirente e realizadas até o embarque, inclusive.
 
 **Art. 16** - Nas prestações sem preço determinado,
 
@@ -415,7 +415,7 @@ DAS ALÍQUOTAS
 
 Nas operações e prestações internas,
 
-o imposto será calcul arite a aplicação das seguintes aliquo- tas:
+o imposto será calcul arite a aplicação das seguintes aliquotas:
 
 v\_. J
 
@@ -463,7 +463,7 @@ capitulo vii
 
 doAconÀribuinte
 
-Contribuinte é qualquer pessoa, fisi- ca ou juridica, que rea eVação de circulação de mercadoria ou prestação de serviços de as \corno fato gerador do imposto. v\_ J
+Contribuinte é qualquer pessoa, fisica ou juridica, que rea eVação de circulação de mercadoria ou prestação de serviços de as \corno fato gerador do imposto. v\_ J
 
 fl.13
 
@@ -519,7 +519,7 @@ DOS RESPONSÁVEIS
 
 **Art. 29** - É responsável por substituição:
 
-I - o industrial ou comerciante atacadis- ta, relativamente ao imposto devido pelas saídas subseqüentes, pro movidas por quaisquer estabelecimentos localizados neste Estado;
+I - o industrial ou comerciante atacadista, relativamente ao imposto devido pelas saídas subseqüentes, pro movidas por quaisquer estabelecimentos localizados neste Estado;
 
 II - o contribuinte estabelecido neste Es
 
@@ -529,7 +529,7 @@ III - o alienante de mercadoria, em relação ao imposto relativo a operação s
 
 IV - o contribuinte que receber mercado rias ou serviços em regime de diferimento, em relação ao imposto di ferido, inclusive quando a operação ou prestação subseqüente for isenta ou nao tributada.
 
-§ ubstituição prevista no inciso I des- te artigo poderá ser apl operações ou prestações interesta- duais, mediante acordo c s, Estados.
+§ ubstituição prevista no inciso I deste artigo poderá ser apl operações ou prestações interestaduais, mediante acordo c s, Estados.
 
 v.. J
 
@@ -537,7 +537,7 @@ v.. J
 
 r GOVERNO DO ESTADO DE RONDÔNIA \ GOVERNADO RI A
 
-**§ 25** - No interesse da administração fazendá- ria, o Secretario de Estado da Fazenda, mediante Resolução, em re lação as operações com mercadorias de que trata o inciso I pode de terminar:
+**§ 25** - No interesse da administração fazendária, o Secretario de Estado da Fazenda, mediante Resolução, em re lação as operações com mercadorias de que trata o inciso I pode de terminar:
 
 I - a suspensão do regime de substitui ção tributaria;
 
@@ -603,7 +603,7 @@ ber para despacho ou trans, te e que esteja desacompanhada no todo
 
 ou em parte de document ai ou acompanhada de documentação, adulterada, inutilizada' ou ja declarada inidonea;
 
-4 - quanto à mercadoria que entre- gar a destinatário div ndicado no documento fiscal;
+4 - quanto à mercadoria que entregar a destinatário div ndicado no documento fiscal;
 
 v\_ J
 
@@ -779,7 +779,7 @@ intermunicipal e de comunicação com o montante cobrado nas anterio res pelo me
 
 Art. 36-0 imposto devido resultará da dife rença a maior entre o imposto debitado, relativos às operações tri butadas com mercadorias ou nas prestações e o creditado relativamen te as operações e prestações anteriores:
 
-adoria, a vista de cada ope- ração ou prestação:
+adoria, a vista de cada operação ou prestação:
 
 aidas de produtos primários, em estado natural ou semi-
 
@@ -931,7 +931,7 @@ que, utilizados no processo industrial, não sejam consumidos ou não integrem o
 
 IV - o valor do imposto referente aos ser
 
-viços de transporte e de comunicação, salvo se utilizados pelo es tabelecimento ao qual tenham sido prestados na execução de serviços da mesma natureza, na comercialização de mercadorias ou em pr-ocesso de produção, extração, industrialização ou geração de energia;
+viços de transporte e de comunicação, salvo se utilizados pelo es tabelecimento ao qual tenham sido prestados na execução de serviços da mesma natureza, na comercialização de mercadorias ou em processo de produção, extração, industrialização ou geração de energia;
 
 V - o valor do imposto referente a ser
 
@@ -1025,7 +1025,7 @@ Art. 48-0 valor do imposto devido será con vertido em quantidade de OTN (Obriga
 
 § 2- - A apuração de valor do imposto em cruza dos será feita pela multiplicação da quantidade de OTN (Obrigações do Tesouro Nacional) pelo valor unitário diário desta na data do efe tivo pagamento.
 
-**Art. 49** - Para fins de pagamento, cálculo de multa proporcional, lançamento e inscrição como dívida ativa, o cré- dito tributário de imposto será, sempre, determinado em cruzados e
+**Art. 49** - Para fins de pagamento, cálculo de multa proporcional, lançamento e inscrição como dívida ativa, o crédito tributário de imposto será, sempre, determinado em cruzados e
 
 em numero de OTN (Obr\i^a\ões do Tesouro Nacional) correspondentes.
 
@@ -1051,7 +1051,7 @@ Art. 53-0 crédito tributário atualizado mcne- tariamente, inclusive o decorren
 
 § l2 - Os juros previstos neste artigo serão contados:
 
-I - a partir do mês de que expirar o pra- zo de pagamento;
+I - a partir do mês de que expirar o prazo de pagamento;
 
 II - no caso de parcelamento, ate o mês da celebração do respectivo termo de acordo e, a partir daí, nova con tagem ate o mês do efetivo pagamento de cada parcela.
 
@@ -1095,7 +1095,7 @@ II - cem base nc que se dispuser em Reso lução de Secretário de Estado da Faz
 
 ando o regime especial compreender ccntribuinte do IPI ser previamente, a Secretaria da Receita Federal do Ministério d
 
-a proibida qualquer concessão de re- gime especial fora das \indicadas nos incisos deste artigo. egime especial e revogavel,a qualquer ^\_ J
+a proibida qualquer concessão de regime especial fora das \indicadas nos incisos deste artigo. egime especial e revogavel,a qualquer ^\_ J
 
 fl. 31
 
@@ -1157,7 +1157,7 @@ comprovação, ou na aze-la, bem cemo nos casos em que a mesma
 
 for considerada in , o montante das operações será arbitrado pela autoridade f ps meios ao seu alcance, deduzindo-se,
 
-para efeito de apu i\ferença do imposto, os recolhimentos de- vidamente comprova contribuinte ou pelos registros da re-
+para efeito de apu i\ferença do imposto, os recolhimentos devidamente comprova contribuinte ou pelos registros da re-
 
 V partição. J
 
@@ -1217,7 +1217,7 @@ tribuinte .
 
 A fim de resguardar a correta execu-
 
-çao desta Lei, o Depar Administração Tributária - DAT, po- dera determinar, em c cionais e temporariamente, na forma
+çao desta Lei, o Depar Administração Tributária - DAT, podera determinar, em c cionais e temporariamente, na forma
 
 a ser disciplinada em da Secretaria de Estado da Fazenda,
 
@@ -1301,7 +1301,7 @@ evidenciado saldo credor da conta-caixa, este será tributado come omissão de r
 
 Art. 78-0 movimento real tributável, realiza do pelo estabelecimento em determinado período, pederá ser apurado através de levantamento fiscal, em que serão considerados o valor das mercadorias entradas, o das mercadorias saídas e dcs estoques inicial e final, as despesas, demais encargos e lucro líquido do estabeleci mento, como ainda outros elementos informativos.
 
-§ l9 - No caso de não escrituração do livro Re gistro de Inventário, poder sco arbitrar o valor de estoque que, ate prova em contrario, se base para o levantamento do mon- tante das operações em q o imposto.
+§ l9 - No caso de não escrituração do livro Re gistro de Inventário, poder sco arbitrar o valor de estoque que, ate prova em contrario, se base para o levantamento do montante das operações em q o imposto.
 
 § 2o- \- antamento fiscal poderá ser renova- dc sempre que forem apur s não considerados quando de sua elaboração.
 
@@ -1369,7 +1369,7 @@ gistrar, na escrita fiscal, credito
 
 do imposto em desacordo c slação Tributária, ressalvado o disposto nc inciso seguin a de 60% (sessenta por cento);
 
-istrar, na. escrita fiscal, crédito do imposto correspondente umento fiscal inidoneo ou que não \ corresponda a uma operação tação regular - multa de 200% (du- zentos por cento);
+istrar, na. escrita fiscal, crédito do imposto correspondente umento fiscal inidoneo ou que não \ corresponda a uma operação tação regular - multa de 200% (duzentos por cento);
 
 v\_ J
 
@@ -1533,7 +1533,7 @@ registradora, terminal ponto de venda ou equipamentos similares sem
 
 a autorização da autoridade fiscal competente - multa de 50 (cinqüen ta) UPF por equipamento;
 
-X - deixar de comunicar a repartição fa- zendária as alterações cadastrais, o reinicio ou a paralização tem porária de suas atividades, bem como deixar de entregar os taloná- rios de notas fiscais não utilizados, para custódia até o reinicio de suas operações - multa de 3 (três) UPF;
+X - deixar de comunicar a repartição fazendária as alterações cadastrais, o reinicio ou a paralização tem porária de suas atividades, bem como deixar de entregar os talonários de notas fiscais não utilizados, para custódia até o reinicio de suas operações - multa de 3 (três) UPF;
 
 XI - deixar de escriturar, na forma esta
 
@@ -1589,7 +1589,7 @@ em desacordo com a Legislação Tributária aplicável ou nele consignar informa
 
 XXI - deixar de apresentar ou de manter em
 
-boa guarda, pelo período legal, na forma prevista na Legislação Tri- butaria, ou utilizar de forma indevida, livros e documentos, inclusi ve discos magnéticos - multa de 10 (dez) UPF;
+boa guarda, pelo período legal, na forma prevista na Legislação Tributaria, ou utilizar de forma indevida, livros e documentos, inclusi ve discos magnéticos - multa de 10 (dez) UPF;
 
 XXII - utilizar sem autorização máquina re gistradora, terminal ponto de venda, sistemas de processamento de dados ou equipamentos similares, que emitam neta fiscal ou documen
 
@@ -1597,7 +1597,7 @@ to que a substitua, bem como utilizá-los em estabelecimento diverso para o qual
 
 XXIII - utilizar máquina registradora, ter- minai ponto de venda pamento similar cem o lacre de segurança rompido ou retirado s rvância da Legislação Tributária - multa de 10 (dez) UPF;
 
-!V - utilizar ou falsificar carimbo, im- pressos e equipamento o exclusivo das repartições fazendárias, v J
+!V - utilizar ou falsificar carimbo, impressos e equipamento o exclusivo das repartições fazendárias, v J
 
 fl.45
 
@@ -1695,7 +1695,7 @@ Para único - Ccmpete a autoridade incumbi-
 
 da de executar administ e as decisões, o dever de encaminhar
 
-ac órgão do Ministério o tia sua jurisdição, os elementos com- probatórios da infração e refere este artigo. \ Art Nenhum pr-ocesso per infração à Legis- lação Tributaria será a ,\ sem^que haja despacho expresso, nes- ^ J
+ac órgão do Ministério o tia sua jurisdição, os elementos comprobatórios da infração e refere este artigo. \ Art Nenhum processo per infração à Legislação Tributaria será a ,\ sem^que haja despacho expresso, nes- ^ J
 
 fl.48
 
@@ -1809,7 +1809,7 @@ monstrado em relação a cada mes ou periodo considerado;
 
 VII - o valor da penalidade aplicada;
 
-VIII - a determinação da exigência e a in- timação para cumpri-la ou impugná-la no prazo legal;
+VIII - a determinação da exigência e a intimação para cumpri-la ou impugná-la no prazo legal;
 
 IX - o esclarecimento de que, havendo re
 
@@ -1839,13 +1839,13 @@ r GOVERNO DO ESTADO DE RONDÔNIA
 
 Estado da Fazenda.
 
-**Art. 107** - 0 Auto de Infração deverá ser la vrado no local onde se verificar a infração, ainda que aí não seja o domicílio de autuado, podendo ser preenchido à mão ou à máquina, inu- tilizando-se os espaços em branco.
+**Art. 107** - 0 Auto de Infração deverá ser la vrado no local onde se verificar a infração, ainda que aí não seja o domicílio de autuado, podendo ser preenchido à mão ou à máquina, inutilizando-se os espaços em branco.
 
 **Art. 108** - 0 Auto de Infração reporta-se à data da ocorrência do fato gerador da infração e rege-se pela Legis lação Tributária vigente à época, ainda que posteriormente modifica da ou revogada.
 
 **Art. 109** - 0 Auto de Infração será lavrado com clareza, sem entrelinhas, rasuras ou emendas, não ressalvadas no pró prio auto.
 
-**Art. 110** - As incorreções ou omissões do Auto de Infração não acarretarão a s/^a nulidade, quando nele constarem ele- mentos suficientes para dete om segurança, a natureza da in-
+**Art. 110** - As incorreções ou omissões do Auto de Infração não acarretarão a s/^a nulidade, quando nele constarem elementos suficientes para dete om segurança, a natureza da in-
 
 fração e a pessoa do infrato
 
@@ -1859,7 +1859,7 @@ r GOVERNO DO ESTADO DE RONDÔNIA ^
 
 ainda pelo chefe da repartição a que estiver subordinado, sendo cien tifiçado o infrator da correção, por escrito, caso em que lhe se rá dado novo prazo para defesa.
 
-**Art. 111** - Se, após a lavratura do Auto de In fração e ainda no curso do processo, for verificada falta mais grave ou erro na capitulação da pena, será lavrado, no mesmo processo, ter mo de aditamento ou retificação, do qual será intimado o autuado,res- tituindo-se-lhe novo prazo de trinta dias para complementar a defesa.
+**Art. 111** - Se, após a lavratura do Auto de In fração e ainda no curso do processo, for verificada falta mais grave ou erro na capitulação da pena, será lavrado, no mesmo processo, ter mo de aditamento ou retificação, do qual será intimado o autuado,restituindo-se-lhe novo prazo de trinta dias para complementar a defesa.
 
 **Art. 112** - Após a lavratura do Auto de Infra ção, o autuante inscrevera no Livro de Registro de Termos de Ocorrên cias do autuado, termo do qual deverá constar relato dos fatos da in fração verificada, de modo a possibilitar a reconstituição do proces so .
 
@@ -1975,11 +1975,11 @@ esclarecimento de dúvidas, e responder pelas despesas resultantes.
 
 **§ 52** - A autoridade competente, na hipótese do
 
-pa.rágrafo anterior, arbitrará os custos com as diligências ou exames solicitados, exigindo o deposito correspondente, no prazo de 05(cin- co) dias da data da notificação do deferimento.
+pa.rágrafo anterior, arbitrará os custos com as diligências ou exames solicitados, exigindo o deposito correspondente, no prazo de 05(cinco) dias da data da notificação do deferimento.
 
-**Art. 120** - A petição de diligência ou exames será despachada no prazo de 05 (cinco) dias contados da data da pro- tocolização, quer o despacho seja concessivo ou denegatorio do pedi do.
+**Art. 120** - A petição de diligência ou exames será despachada no prazo de 05 (cinco) dias contados da data da protocolização, quer o despacho seja concessivo ou denegatorio do pedi do.
 
-**Art. 121** - A realização de diligência devera re- cair preferentemente em funcionários alheios ao feito, os quais nao
+**Art. 121** - A realização de diligência devera recair preferentemente em funcionários alheios ao feito, os quais nao
 
 poderão se escusar em realiza-las, nem contestar a sua validade.
 
@@ -1999,9 +1999,9 @@ querendo as provas que pretenda apresentar e juntando deste logo as
 
 que constarem de documentos que tiver em seu poder.
 
-§ l2 - de impugnação parcial da exigên- cia fiscal, a defesa apenas a os efeitos regulares se o su- jeito passivo promover, den razo legal, o pagamento da impor- tancia que reconhecer devida.
+§ l2 - de impugnação parcial da exigência fiscal, a defesa apenas a os efeitos regulares se o sujeito passivo promover, den razo legal, o pagamento da importancia que reconhecer devida.
 
-**§ 22** - ento, para o recolhimento da par- te do debito a que faz refere aragrafo anterior, será previa- mente visado pela repartição cqmpetente. V. J
+**§ 22** - ento, para o recolhimento da parte do debito a que faz refere aragrafo anterior, será previamente visado pela repartição cqmpetente. V. J
 
 fl.56
 
@@ -2033,9 +2033,9 @@ no Auto de Infração ou na representação, ou forem apurados fatos no vos, env
 
 **Parágrafo único** - Do mesmo modo proceder-se-á após diligencias para elucidação de faltas, em que se teve de subme ter a verificação ou exames técnicos, documentos, livros, objetos ou mercadorias a que se referir o processo.
 
-**Art. 126** Recebida a defesa, a repartição pre- paradora providenciará, até ro dia útil seguinte, o seu en- caminhamento a autoridade e, que ordenará a sua juntada aos autos com os documentos cmpanharem.
+**Art. 126** Recebida a defesa, a repartição preparadora providenciará, até ro dia útil seguinte, o seu encaminhamento a autoridade e, que ordenará a sua juntada aos autos com os documentos cmpanharem.
 
-Art. autor da peça básica dar-se-á imediata "vista" aos autos, recimento de contestação, nc pra- zo de 10 (dez) dias prorrog mèytade, em casos especiais, me- ^ J
+Art. autor da peça básica dar-se-á imediata "vista" aos autos, recimento de contestação, nc prazo de 10 (dez) dias prorrog mèytade, em casos especiais, me- ^ J
 
 fl.57
 
@@ -2095,7 +2095,7 @@ mente será arquivada, sem conhecimento de seus termos, dando-se ciên cia do fa
 
 ##### SEÇÃO IX DO JULGAMENTO DE PRIMEIRA INSTÂNCIA
 
-**Art. 1** cebidos e registrados no Serviço Regional de Tributação, depo eita a necessária apreciação e exarado relatório circunstan dentro de 15 (quinze) dias, os autos serão encaminhados ao ado\ Regional da Fazenda a quem com- pete decidir em primeira ins obre a procedência da autuação L J
+**Art. 1** cebidos e registrados no Serviço Regional de Tributação, depo eita a necessária apreciação e exarado relatório circunstan dentro de 15 (quinze) dias, os autos serão encaminhados ao ado\ Regional da Fazenda a quem compete decidir em primeira ins obre a procedência da autuação L J
 
 fl.59
 
@@ -2169,7 +2169,7 @@ instância recorrera de oficio, com efeito suspensivo ao Conselho de Recursos Fi
 
 mente a Fazenda Estadual.
 
-§ l2 - ada a interposição do recur- so de oficio quando:
+§ l2 - ada a interposição do recurso de oficio quando:
 
 ancia excluída não exceder ao valor correspondente a 10 igente à data da decisão;
 
@@ -2223,7 +2223,7 @@ I - de primeira instância, esgotado o prazo para recurso voluntário sem que es
 
 II - de segunda instância.
 
-**Parágrafo único** - Serão também definitivas as decisões de primeira instância, na parte que não forem objeto de re- curso voluntário ou nao estiverem sujeitas a recurso de oficio.
+**Parágrafo único** - Serão também definitivas as decisões de primeira instância, na parte que não forem objeto de recurso voluntário ou nao estiverem sujeitas a recurso de oficio.
 
 **Art. 149** - De toda decisão contrária ao sujei to passivo proferida em Processo Administrativo Tributário - PAT, se rá feita intimaçao, fixando-se prazo para seu cumprimento ou para de- Ia recorrer, quando cabivel essa providencia.
 
@@ -2239,7 +2239,7 @@ goza de presunção de certeza e liquidez e tem o efeito de prova pré- -constit
 
 ADMINISTRATIVO TRIBUTÁRIO
 
-**Art. 1** ido ocorrer a infração descrita no inciso I do artigo 81 des •a cobrança do imposto e da mul- ta, obedecerá rito especial imari\o, em instância administrativa única, nao cabendo, em conse (e declaração do próprio ccntri- buinte na Guia de Informação o Mensal, qualquer reclamação V ou recurso.
+**Art. 1** ido ocorrer a infração descrita no inciso I do artigo 81 des •a cobrança do imposto e da multa, obedecerá rito especial imari\o, em instância administrativa única, nao cabendo, em conse (e declaração do próprio ccntri- buinte na Guia de Informação o Mensal, qualquer reclamação V ou recurso.
 
 fl.63
 
@@ -2269,7 +2269,7 @@ do prazo, em relação ao periodo considerado, o total do imposto a re colher, p
 
 0 julgamento do Processo Administra
 
-tivo Tributário relativ ção decorrente de mercadorias apreen- didas, obedecerá rito e sumária. v
+tivo Tributário relativ ção decorrente de mercadorias apreendidas, obedecerá rito e sumária. v
 
 fl.64
 
@@ -2327,9 +2327,9 @@ tante somente será feita após o pagamento do valor total da arremata çao.
 
 **§ 22** - Se o valor da arremataçao não for suficiente para o pagamento do crédito tributário devido, o valor rema nescente será inscrito em Dívida Ativa.
 
-2 - Nos casos de apreensão de mercado- rias de fácil deterior de semoventes, cuja liberação não tenha sido providenciada no ixado na notificação da decisão proferi da no julgamento defin do processo, o leilão poderá ser substi- tuido por licitação na prevista na parte final do artigo 160.
+2 - Nos casos de apreensão de mercadorias de fácil deterior de semoventes, cuja liberação não tenha sido providenciada no ixado na notificação da decisão proferi da no julgamento defin do processo, o leilão poderá ser substituido por licitação na prevista na parte final do artigo 160.
 
-Tratando-se de mercadoria de fácil de- terioração, esta circ ia deverá ser expressamente mencionada j v\_ )
+Tratando-se de mercadoria de fácil deterioração, esta circ ia deverá ser expressamente mencionada j v\_ )
 
 fl.66
 
@@ -2407,7 +2407,7 @@ reito a eles relativos.
 
 t.1169 - A Certidão Negativa, ou con efeitos de negativa, expedida CO n dolo ou fraude, que contenha erro contra, a
 
-Fazenda Estadual, implic ar^ pessoalmente o funcionário que a expedir, pela totalidade do ore di .c tributário, sem prejuízo da responsabili- dade criminal e funcicna L cue no caso couber.
+Fazenda Estadual, implic ar^ pessoalmente o funcionário que a expedir, pela totalidade do ore di .c tributário, sem prejuízo da responsabilidade criminal e funcicna L cue no caso couber.
 
 ^ J
 
@@ -2431,7 +2431,7 @@ livros ou documentos fiscais ou comerciais, ou obtida através deles, independer
 
 **Art. 171** - Havendo prova ou fundada suspeita de que a mercadoria, objeto e livros fiscais se encontram em residência particular ou em dependência de estabelecimento comercial,industrial, produtor, profissional ou qualquer outro utilizado também como mora dia, tomada a necessária cautela para evitar a sua remoção clandes tina, será promovida judicialmente a busca e apreensão se o morador ou detentor, pessoalmente tintimado, recusar-se a fazer a ; --.-••- ga.
 
-- No caso de suspeita de estar em si- tuaçao irregular mercad e se encontre, para despacho, em esta- ção de transporte ferro rodoviário, aéreo, fluvial ou maríti- mo, serão tomadas as m necessárias a sua retenção até que se proceda a verificação. k\_ J
+- No caso de suspeita de estar em si- tuaçao irregular mercad e se encontre, para despacho, em estação de transporte ferro rodoviário, aéreo, fluvial ou marítimo, serão tomadas as m necessárias a sua retenção até que se proceda a verificação. k\_ J
 
 fl.69
 
@@ -2459,7 +2459,7 @@ DISPOSIÇÕES FINAIS E TRANSITÓRIAS
 
 **Art. 176** - Até que seja editada a Resolução a que se refere o inciso IV do § 22 do artigo 155 da Constituição Fede ral serão aplicados as seguintes alíquotas:
 
-I - operações e prestações interes- taduais - 12% (doze polr /:enfto) ;
+I - operações e prestações interestaduais - 12% (doze polr /:enfto) ;
 
 II - operações e prestações de expor- taçao - 13% (treze poifc
 

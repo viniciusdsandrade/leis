@@ -21,11 +21,11 @@ baixado_em: 2026-10-13
 
 **Art. 28** - Revogam-se as disposições em con
 
-Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de janeiro de 1052; 64º da Proclamação da Repúbli- ca • JOSÉ AMERICO Osias Nacre Gomes
+Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 3 de janeiro de 1052; 64º da Proclamação da República • JOSÉ AMERICO Osias Nacre Gomes
 
 LEI Nº 707. de 3 de janeiro de 1952. Subvenciona o "Grupo Escolar Santo Antônio" e a "Escola Profissional Irineu Joffily", de Campina Grande. O GOVERMADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica concedida uma subvenção men- sal de 0$ 2 000,00 (dois mil cruzeiros) ao "Grupo Escolar Santo
+**Art. 18** - Fica concedida uma subvenção mensal de 0$ 2 000,00 (dois mil cruzeiros) ao "Grupo Escolar Santo
 
 - 4 - António" e "Escola Profissional Irineu Joffily", ambos da cidade de Campina Grande.
 
@@ -37,4 +37,4 @@ Palácic do Govêrno do Estado da Pareíba, em João Pessos, 3 de janeiro de 195
 
 IEI Nº 708, de 3 de janeiro de 1952. Autoriza o Estaño a assumir a res ponsabilidade solidária do empréstimo em favor do municipio de Piencó, bem assim, de emissao de apolices. O GOVERIADOR DO ESTADO DA PARAIBA, Faço saber que o Poder legislativo decreta e eu manciono a seguirte Lei:
 
-**Art. 12** - Fica o Estado autorizado a assu- mir a responsabilidade solidária de um empréstimo de ......... O$ 900 000,00 (novecentos mil cruzeiros) a ser contraído pelo mu
+**Art. 12** - Fica o Estado autorizado a assumir a responsabilidade solidária de um empréstimo de ......... O$ 900 000,00 (novecentos mil cruzeiros) a ser contraído pelo mu

@@ -21,9 +21,9 @@ Dispõe sobre a atualização dos níveis de vencimento das Categorias Funcionai
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O nível inicial de vencimento das Categorias Funcionais STC-1901 a STC-1907, do Grupo Ocupacional Outros Serviços Técnico-Científicos passa a corresponder a 535 (quinhentos e trinta e cinco) vezes o valor mensal do Bônus do Tesouro Nacional (BTN), do Go- verno Federal.
+**Art. 19** - O nível inicial de vencimento das Categorias Funcionais STC-1901 a STC-1907, do Grupo Ocupacional Outros Serviços Técnico-Científicos passa a corresponder a 535 (quinhentos e trinta e cinco) vezes o valor mensal do Bônus do Tesouro Nacional (BTN), do Governo Federal.
 
-**§ 19** - A atualização dos níveis de vencimento dar-se-á a partir do mês de novembro de 1989, e prevalecerá até a implantação, no Estado da Paraíba, do regime jurídico único para os servidores pu- blicas previsto no art. 39, da Constituição Federal.
+**§ 19** - A atualização dos níveis de vencimento dar-se-á a partir do mês de novembro de 1989, e prevalecerá até a implantação, no Estado da Paraíba, do regime jurídico único para os servidores publicas previsto no art. 39, da Constituição Federal.
 
 **§ 29** - A atualização é extensiva aos salários básicos dos ocupantes das funções de que trata o parágrafo único do art. 39,da
 

@@ -28,7 +28,7 @@ Art.I' Fica concedida a Comenda Ordem do Mérito Legislativo de Roraima, na Cate
 
 Legislativo n. 005, de 14 de junho de 2006, alterado pelo Decreto Legislativo n. 016, de 1 1 de maio de 2010.
 
-Art.2' A Mesa Diretora adotará as providências necessárias para a realização de Ses- são Solene de entrega da homenagem constante no presente instrumento normativo.
+Art.2' A Mesa Diretora adotará as providências necessárias para a realização de Sessão Solene de entrega da homenagem constante no presente instrumento normativo.
 
 Art.3' Este Decreto Legislativo entra em vigor na data de sua publicação.
 

@@ -461,7 +461,7 @@ II - Demais Poderes, no período de 8 a 26 de agosto.
 
 Anexo I - Metas Fiscais desta Lei, o Poder Executivo poderá efetuar revisões no cronograma de desembolso e na programação financeira.
 
-**Art. 15.** Os recursos correspondentes às dotações orçamentárias destinados aos órgãos dos Poderes Legislativo e Judiciário, do Ministério Público, da Defensoria Pública e do Tribunal de Contas, ser- lhes-ão entregues até o dia 20 de cada mês, em duodécimos.
+**Art. 15.** Os recursos correspondentes às dotações orçamentárias destinados aos órgãos dos Poderes Legislativo e Judiciário, do Ministério Público, da Defensoria Pública e do Tribunal de Contas, ser-lhes-ão entregues até o dia 20 de cada mês, em duodécimos.
 
 Lei N° 5.403, DE 18 DE JULHO 2022. (0030478300) SEI 0035.068182/2022-32 / pg. 10
 

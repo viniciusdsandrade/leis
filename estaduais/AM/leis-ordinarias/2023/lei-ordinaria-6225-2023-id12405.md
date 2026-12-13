@@ -279,7 +279,7 @@ VI – inclusão das Subseções XV, XVI e XVII à Seção III do Capítulo VI, 
 
 ###### Subseção XVII Da Secretaria de Estado do Desporto e Lazer
 
-**Art. 48-C.** A Secretaria de Estado do Desporto e Lazer, órgão formulador e executor de políticas públicas, tem como finalidades a formulação, a implementação e a execução de políticas públicas de desporto, lazer e juventude, promovendo e estimulando a prática desportiva, paradesportiva e recreativa, em todas as faixas etárias, e objetivando o desenvolvimento e bem- estar dos jovens. ”
+**Art. 48-C.** A Secretaria de Estado do Desporto e Lazer, órgão formulador e executor de políticas públicas, tem como finalidades a formulação, a implementação e a execução de políticas públicas de desporto, lazer e juventude, promovendo e estimulando a prática desportiva, paradesportiva e recreativa, em todas as faixas etárias, e objetivando o desenvolvimento e bem-estar dos jovens. ”
 
 **Art. 30.** Com a ressalva do disposto nos parágrafos únicos dos artigos 9º e 23, esta Lei entra em vigor na data de sua publicação.
 

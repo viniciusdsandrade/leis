@@ -21,9 +21,9 @@ LEI N. 1.884, de 4 de Dezembro Concede pensão a Diva Guedes Pe rcira, viuva do 
 
 O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica concedida a dona Diva Guedes Pereira, viúv a do ex-servidor do Estudo, Severino Guedes Pereira e a seus filhos menores Marco Ubiratan Guedes Pereira, Maria Lucia Guedes Pereira, Clívia Maria Gue des Pereira e Cleide Guedes Percira, uma pensão mensal na quantia de 3.000,00(três mi1 cruzeiros). § único - A pensão concedida na presente Lei comprcende du- as partes: uma de ($1.500,00(hum mil e quinhentos cruzeiros), que se desti- na à viúva dona Diva Guedes Pereira e uma de 6$1.500,00 hun mil e quinlicn - tos cruzeiros), que se destina aos filhos menores mencionados neste artigo, cabendo C$375,00(trezentos e setenta e cinco cruzeiros) a cada menor.
+**Art. 1°** - Fica concedida a dona Diva Guedes Pereira, viúv a do ex-servidor do Estudo, Severino Guedes Pereira e a seus filhos menores Marco Ubiratan Guedes Pereira, Maria Lucia Guedes Pereira, Clívia Maria Gue des Pereira e Cleide Guedes Percira, uma pensão mensal na quantia de 3.000,00(três mi1 cruzeiros). § único - A pensão concedida na presente Lei comprcende duas partes: uma de ($1.500,00(hum mil e quinhentos cruzeiros), que se destina à viúva dona Diva Guedes Pereira e uma de 6$1.500,00 hun mil e quinlicn - tos cruzeiros), que se destina aos filhos menores mencionados neste artigo, cabendo C$375,00(trezentos e setenta e cinco cruzeiros) a cada menor.
 
-**Art. 2º** - A viúva dona Diva Guedes Pereira perderá o direi- to à pensão de que trata esta Lei logo que contraia núpcias; os filhos meno res, tão logo atinjam a maioridade.
+**Art. 2º** - A viúva dona Diva Guedes Pereira perderá o direito à pensão de que trata esta Lei logo que contraia núpcias; os filhos meno res, tão logo atinjam a maioridade.
 
 Art. 3ª - Esta Lei entrará em vigor a partir da publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de dezembro de 1958, 70º da Proclamação da República.
 

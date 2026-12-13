@@ -23,9 +23,9 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 1º** - É o Poder Executivo autorizado a doar ao Tribunal Regional do Trabalho da 13ª Região, o prédio e terreno, situa - dos à avenida Coremas, nesta Capital, conforme se descreve a seguir:
 
-a) Área medindo 1.020 m2, situados à avenida Coremas, limitando-se ao norte com terreno anexo pertencen- te ao Governo do Estado; ao sul, com a casa nº 62, da avenida Coremas; ao leste, com a avenida Come- mas e a oeste, com a avenida Corálio Soares, bem co mo o prédio de n° 66, nela edificado;
+a) Área medindo 1.020 m2, situados à avenida Coremas, limitando-se ao norte com terreno anexo pertencente ao Governo do Estado; ao sul, com a casa nº 62, da avenida Coremas; ao leste, com a avenida Come- mas e a oeste, com a avenida Corálio Soares, bem co mo o prédio de n° 66, nela edificado;
 
-b) area medindo 964,86 m2, encravada no Setor 1, Qua- dra 8, lote 180, situada à avenida Coremas, com OS seguintes limites: ao norte, corálo com a rua soa res; ao sul com o prédio do antigo colégio Stella Maris (atral TRI) e ao leste com a avénida Coremas
+b) area medindo 964,86 m2, encravada no Setor 1, Quadra 8, lote 180, situada à avenida Coremas, com OS seguintes limites: ao norte, corálo com a rua soa res; ao sul com o prédio do antigo colégio Stella Maris (atral TRI) e ao leste com a avénida Coremas
 
 **Art. 2º** - Esta lei entrará en vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pe SSO de junho de 1986; 989 da Proclamação da Repúb aindat. Wanda GOVERNADOR Sabino Ramalho Lopes Secretário do Interior e Justiça
 

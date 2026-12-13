@@ -89,7 +89,7 @@ II - por meio de videoconferência, conforme o disposto no artigo 2º do Decreto
 
 **§ 1º** Na ausência do Coordenador, o Coordenador-adjunto assume suas funções.
 
-**§ 2º** Na ausência do Coordenador e respectivo Coordenador- adjunto, os conselheiros que compõem a Comissão escolherão 01 (um) de seus membros para assumir as funções da coordenação na reunião.
+**§ 2º** Na ausência do Coordenador e respectivo Coordenador-adjunto, os conselheiros que compõem a Comissão escolherão 01 (um) de seus membros para assumir as funções da coordenação na reunião.
 
 **Art. 11.** A participação do Conselheiro na Comissão é considerada prestação de serviço público relevante, não remunerada.
 

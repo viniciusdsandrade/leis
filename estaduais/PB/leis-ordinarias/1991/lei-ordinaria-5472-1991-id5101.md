@@ -17,7 +17,7 @@ GOVÊ RNO DA PARAIBÀ.
 
 LEI N. 0 5. 4 72 , de 07 de outub ro de 1991
 
-Recon hece de Utilid ade Públic a a Cen- tral Paraib ana de Assoc iações comun i- tária e Benef icente - CEPAB, no Muni- cípio de João Pesso a-Pb.
+Recon hece de Utilid ade Públic a a Central Paraib ana de Assoc iações comun i- tária e Benef icente - CEPAB, no Município de João Pesso a-Pb.
 
 O GOVE RNAD OR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O GOVE RNAD OR DO ESTAD O DA PARAÍ BA: Faço saber que o Poder Legislativo decr
 
 **Art. 29** - Esta Lei entrar á em vigor na data de sua public ação, revoga das as dispo sições em contr ário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa,07 de outub ro de 1991; 1039 da Procla mação da Repúb lica.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa,07 de outub ro de 1991; 1039 da Procla mação da Repúb lica.
 
 Inaldo Rocha Leitão Secre tário da Cidad ania e Justiç a
 

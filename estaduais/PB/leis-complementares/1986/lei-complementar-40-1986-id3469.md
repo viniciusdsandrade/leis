@@ -45,11 +45,11 @@ IX - Nos Municípios de população superior a duzentos mil habitantes, 100% (ce
 
 **Art. 29** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Paço da resembasa test paival do Batado/da parai ba, em João Pessoa, 11 de julho de EVALDO GONÇALVES DE QUEIROZ PRESIDENTE SEVERENO REMALÃO LOLTE 19 SECRETÁRIO лами publicado no EFRAIM DE ARAUJO MORAIS 29 SECRETARIO Aps.do dia 1577186
 
-GOVERNO DO ESTADO DA PARAIBA PROCURADORIA GERAL DO ESTADO OFÍCIO N° 22/87 João Pessoa, 22 de janeiro de 1987. Senhor Diretor: Encareço a V. Sa. mandar republicar por incorre- ção os artigos da Lei Complementar nº 42, de 16.12.86, publica estã da no Diário Oficial de 25.12.86, cuja redação correta transcrito no anexo a este. Agradecendo antecipadamente as providências de V. Sa. aproveito a oportunidade para apresentar protestos de apreço e consideração. ARLINDO CAROLINO ) DELGADO Procurador Geral do Estado Ilmo. Sr. Dr. JOSÉ BARBOSA DE SOUZA MD. Diretor Geral da Secretaria do Governo NE SIA
+GOVERNO DO ESTADO DA PARAIBA PROCURADORIA GERAL DO ESTADO OFÍCIO N° 22/87 João Pessoa, 22 de janeiro de 1987. Senhor Diretor: Encareço a V. Sa. mandar republicar por incorreção os artigos da Lei Complementar nº 42, de 16.12.86, publica estã da no Diário Oficial de 25.12.86, cuja redação correta transcrito no anexo a este. Agradecendo antecipadamente as providências de V. Sa. aproveito a oportunidade para apresentar protestos de apreço e consideração. ARLINDO CAROLINO ) DELGADO Procurador Geral do Estado Ilmo. Sr. Dr. JOSÉ BARBOSA DE SOUZA MD. Diretor Geral da Secretaria do Governo NE SIA
 
 GOVERNO DO ESTADO DA PARAIBA PROCURADORIA GERAL DO ESTADO
 
-LEI COMPLEMENTAR N° 42/86 DE 16.12.86 Dispõe sobre a Procurado- ria Geral do Estado e institui o Estatuto dos Procuradores do Esta do.
+LEI COMPLEMENTAR N° 42/86 DE 16.12.86 Dispõe sobre a Procuradoria Geral do Estado e institui o Estatuto dos Procuradores do Esta do.
 
 **Art. 48** ......ął
 
@@ -61,11 +61,11 @@ I - NÍVEL DE DIREÇÃO SUPERIOR E ESPECIAL: - Procuradoria Geral do Estado - Co
 
 **Art. 25** - .....
 
-**§ 29** - A promoção por antiguidade será deferida ao Procurador mais antigo na classe a que perten cer, podendo, entretanto, o Conselho de Procura- dores, pelo quorum qualificado de dois terços dos seus componentes, e por motivos relevantes, re- cusar-lhe a indicação, passando, neste caso, ao colocado na posição imediatamente anterior.
+**§ 29** - A promoção por antiguidade será deferida ao Procurador mais antigo na classe a que perten cer, podendo, entretanto, o Conselho de Procuradores, pelo quorum qualificado de dois terços dos seus componentes, e por motivos relevantes, recusar-lhe a indicação, passando, neste caso, ao colocado na posição imediatamente anterior.
 
 **Art. 26** - .....
 
-I - competência profissional, demonstrada atra- vés de trabalhos realizados estritamente no desempenho do cargo de Procurador do Estado;
+I - competência profissional, demonstrada através de trabalhos realizados estritamente no desempenho do cargo de Procurador do Estado;
 
 **Art. 31** - 0 Conselho de Procuradores proferira decisão antes do Procurador do Estado completar 2 (dois) anos de exercício.
 
@@ -73,9 +73,9 @@ I - competência profissional, demonstrada atra- vés de trabalhos realizados es
 
 **Art. 55** - A pena de suspensão não poderá exceder
 
-GOVERNO DO ESTADO DA PARAÍBA - 2 de noventa (90) dias e sera aplicada em caso de falta grave, assim definida pelo Conselho de Pro- curadores, ou de reincidência de falta punida com repreensão.
+GOVERNO DO ESTADO DA PARAÍBA - 2 de noventa (90) dias e sera aplicada em caso de falta grave, assim definida pelo Conselho de Procuradores, ou de reincidência de falta punida com repreensão.
 
-**Art. 77** - Aos membros do Conselho de Procuradores do Estado, será atribuída uma gratificação, por sessão ordinária a que comparecerem, correspon- dente ao valor de vencimento a que faz jus o ser- vidor de menor nível do Quadro Permanente do Esta do •
+**Art. 77** - Aos membros do Conselho de Procuradores do Estado, será atribuída uma gratificação, por sessão ordinária a que comparecerem, correspondente ao valor de vencimento a que faz jus o servidor de menor nível do Quadro Permanente do Esta do •
 
 **Art. 81** - .....
 

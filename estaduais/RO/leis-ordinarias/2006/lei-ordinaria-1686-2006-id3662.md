@@ -23,10 +23,10 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa d
 
 **Art. 2º.** Os recursos necessários à execução do disposto no artigo anterior decorrerão de excesso de arrecadação, indicados no Anexo I desta Lei e nos montantes especificados.
 
-**Parágrafo único.** O excesso de arrecadação indicado no caput deste artigo é proveniente de transfe- rência de recursos realizada da união via Banco do Brasil, conforme Anexo 10, da Lei n° 4.320/64 e NL 00864/2006.
+**Parágrafo único.** O excesso de arrecadação indicado no caput deste artigo é proveniente de transferência de recursos realizada da união via Banco do Brasil, conforme Anexo 10, da Lei n° 4.320/64 e NL 00864/2006.
 
 **Art. 3°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 15 de dezembro de 2006, 118° da República. IVO NARCISO CASSOL Governador
 
 CRÉDITO SUPLEMENTAR EXCESSO DE ARRECADAÇÃO
 
-ANEXO I NATUREZA CÓDIGO ESPECIFICAÇÃO DA N VALOR DESPESA T SECRETARIA DE ESTADO DO ESPOR- TE, DA CULTURA E DO LAZER - SECEL 2001.133921215.1198 CONSTRUÇÃO, RESTAURAÇÃO, REFORMA E AMPLIAÇÃO DE MONU- MENTOS E ESPAÇOS CULTURAIS. 3212 10.000.000,00 4490 TOTAL 10.000.000,00
+ANEXO I NATUREZA CÓDIGO ESPECIFICAÇÃO DA N VALOR DESPESA T SECRETARIA DE ESTADO DO ESPORTE, DA CULTURA E DO LAZER - SECEL 2001.133921215.1198 CONSTRUÇÃO, RESTAURAÇÃO, REFORMA E AMPLIAÇÃO DE MONUMENTOS E ESPAÇOS CULTURAIS. 3212 10.000.000,00 4490 TOTAL 10.000.000,00

@@ -21,7 +21,7 @@ LEI N. 1002, de 28 de dezembro de 19 53. Abre crédito especial.
 
 O Governador do Estado da Paralba; Faço saber que o Poder Legislativo decreta e eu sanciono a presente Lei:
 
-Art. 1e - É o Executivo autorizado a abrir o crédito especial até a importância de quinhehtos mil cruzeiros (C). 500.000,00), destinado a aux1l1ar a construção do Restaurante Po- pular do Serviço de Alimentação da Previdência Social (SAPS), em João Pessoa.
+Art. 1e - É o Executivo autorizado a abrir o crédito especial até a importância de quinhehtos mil cruzeiros (C). 500.000,00), destinado a aux1l1ar a construção do Restaurante Popular do Serviço de Alimentação da Previdência Social (SAPS), em João Pessoa.
 
 **Art. 29** - O crédito aberto de acôrdo com a presente lei, terá a vigência de três exercício, revogadas as dig posições em contrário. Palacio do Govêrno do Estado da Paraíba em João Pessoa, 28 de dezembro de 1953; 650 da Proclamação da Repú - blica. por tennes de lines
 

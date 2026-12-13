@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAÍBA LE N. 1.493 de 28 de junho de 19 56 Aumenta os vencimentos dos Desembargadores, Procura- dor e Sub-Procurağor Geral do Estado, em observancia a Lei nº 1.430, de 10 de fevereiro de 1956,.
+GOVÊRNO DA PARAÍBA LE N. 1.493 de 28 de junho de 19 56 Aumenta os vencimentos dos Desembargadores, Procurador e Sub-Procurağor Geral do Estado, em observancia a Lei nº 1.430, de 10 de fevereiro de 1956,.
 
 art. 1º, e as Consti fo unico.
 
@@ -25,11 +25,11 @@ O Governador do Estado da Paraiba, Faço saber que o Poder Legislativo decreta e
 
 **Art. 2°** - São classificados:
 
-I - No padrão 2, os cargos de Desembargador do Tribunal de Justiça, Procurador Geral do Estado, Secre- tários de Estado e de Secretário do Govêrno.
+I - No padrão 2, os cargos de Desembargador do Tribunal de Justiça, Procurador Geral do Estado, Secretários de Estado e de Secretário do Govêrno.
 
 II - No padrão I, o cargo de Sub-Procurador Geral do Estado.
 
-**Art. 2º** - No prazo de trinta (30) dias da publicação desta lei, deverão ser apostilados na Secreta- ria do Interior e Segurança Pública os títulos dos ocupan
+**Art. 2º** - No prazo de trinta (30) dias da publicação desta lei, deverão ser apostilados na Secretaria do Interior e Segurança Pública os títulos dos ocupan
 
 Publicada no DIÁRTO OFICIAL de 18 do corrente. GABINTE: CIVIL, 2-junho-1956 SECRETARTO DO GOVERNO
 
@@ -37,6 +37,6 @@ Publicada no DIÁRTO OFICIAL de 18 do corrente. GABINTE: CIVIL, 2-junho-1956 SEC
 
 **Art. 4º** - Os vencimentos estabelecidos nesta Lei serão pagos a partir da vigência da lei n° 1.430, de 10 de Fe vereiro de 1956, cujos dispositivos ficam revogados por esta lei.
 
-**Art. 50** - Fica o Poder Executivo autorizado, pa- ra atender às despesas decorrentes da execução desta lei, a g brir os créditos que se fizerem necessários, até o limite de 3 356.000,00 (trezentos e cinquenta e seis mil cruzeiros).
+**Art. 50** - Fica o Poder Executivo autorizado, para atender às despesas decorrentes da execução desta lei, a g brir os créditos que se fizerem necessários, até o limite de 3 356.000,00 (trezentos e cinquenta e seis mil cruzeiros).
 
 **Art. 60** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraiha, em João Pessoa, 28 de junho de 1956, 688 da Proclamação da República. Haris Aibrius

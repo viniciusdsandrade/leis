@@ -29,7 +29,7 @@ O VICE-GOVERNADOR, no exercício do cargo de GOVERNADOR DO ESTADO DE RONDÔNIA: 
 
 I - manter as mãos no volante até que seja instruído agir de outra forma, ainda que o agente de segurança não esteja próximo ao veículo;
 
-II - manifestar que possui a Carteira Azul ao agente de segurança e, se solicitado, apresentá- la;
+II - manifestar que possui a Carteira Azul ao agente de segurança e, se solicitado, apresentá-la;
 
 III - responder aos questionamentos do agente de segurança, evitando realizar movimentos bruscos; e
 

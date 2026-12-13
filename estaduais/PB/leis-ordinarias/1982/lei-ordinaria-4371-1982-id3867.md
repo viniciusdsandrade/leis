@@ -21,7 +21,7 @@ LEI N.° 4.371 AUTORIZA O PODER EXECUTIVO A ADQUIRIR O CONTROLE ACIONÁRIO DA S.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a adqui- rir o acervo da S.A. Indústria Têxtil de Mandacaru, à Cooperativa Cen tral Agrícola da Paraíba Ltda-COCEPA.
+**Art. 12** - Fica o Poder Executivo autorizado a adquirir o acervo da S.A. Indústria Têxtil de Mandacaru, à Cooperativa Cen tral Agrícola da Paraíba Ltda-COCEPA.
 
 **Art. 2°** - Para administrar e operar o acervo referido no artigo anterior, será constituída una cooperativa formada pelos ex -funcionários da S.A.Indústria Têxtil de Mandacaru, que passarão ter toda a responsabilidade gerencial da Empresa.
 
@@ -29,7 +29,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 42** - Deverá ser aberto crédito para o orçamento do exercício seguinte, a fim de atender às obrigações firmadas na pre sente Lei.
 
-**Art. 59** - O reembolso financeiro ao Tesouro do Estado, pela transferência do acervo à cooperativa a que se refere o Art. 20 desta Lei, se fará no prazo de 20 (vinte) anos, sem correção monetá- ria, e com carência de 6 (seis) anos.
+**Art. 59** - O reembolso financeiro ao Tesouro do Estado, pela transferência do acervo à cooperativa a que se refere o Art. 20 desta Lei, se fará no prazo de 20 (vinte) anos, sem correção monetária, e com carência de 6 (seis) anos.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 041 anaio / 10 32 Larleiste
 

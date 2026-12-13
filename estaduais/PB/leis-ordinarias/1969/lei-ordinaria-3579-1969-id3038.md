@@ -21,7 +21,7 @@ LEI N.° 3.573 , de 24 de março Reconhece de utilidade públi ca o "Centro Caja
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-art. 10 - Fica reconhecido de utilizado pública o "Centro Caja zeirense de João Pereca", sociviade de caráter cultural, e social con médo e fô- ro na cirañe de iqual noro, nesto patado.
+art. 10 - Fica reconhecido de utilizado pública o "Centro Caja zeirense de João Pereca", sociviade de caráter cultural, e social con médo e fôro na cirañe de iqual noro, nesto patado.
 
 art. 20 - invaradas as disposições em contrário, esta toi en - trará en vigor na data de sua pudicação. palacio do fovêmo do totado da parala, en João pessoa, 24 110 da Proclaração da Pepública. do ranco de 1060;
 

@@ -35,11 +35,11 @@ Av. Faquar n° 2562, Bairro: Olaria - Porto Velho/RO CEP: 76.801-189 - Fone: (69
 
 I - apoiar o desenvolvimento de práticas e projetos de transformação inovadora na Assembleia Legislativa do Estado de Rondônia;
 
-II - fortalecer o relacionamento entre a ALE-RO e a sociedade, ampliando o alcance de metas estra- tegicas;
+II - fortalecer o relacionamento entre a ALE-RO e a sociedade, ampliando o alcance de metas estrategicas;
 
 III - possibilitar a atuação temporária de pessoas físicas que se disponham a executar projetos inovadores junto à ALE-RO;
 
-IV - estimular o desenvolvimento da inovação no ambiente produtivo da gestão pública, fortale- cendo a cultura de inovação na ALE-RO;
+IV - estimular o desenvolvimento da inovação no ambiente produtivo da gestão pública, fortalecendo a cultura de inovação na ALE-RO;
 
 V - propiciar a disseminação das informações geradas nos projetos, estimulando o acesso e a efetividade dos trabalhos realizados; e
 
@@ -57,19 +57,19 @@ VI - incentivar a produção e disseminação das produções científicas gerad
 
 **Art. 10** Esta Lei entra em vigor na data de sua publicação.
 
-Dispõe sobre a isenção de cobrança de taxas para expedição de segunda via da Carteira de Identidade de Pessoa com Deficiência, no âmbito do Estado de Ron- dônia e determina outras providências.
+Dispõe sobre a isenção de cobrança de taxas para expedição de segunda via da Carteira de Identidade de Pessoa com Deficiência, no âmbito do Estado de Rondônia e determina outras providências.
 
 Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°** Ficam isentas as pessoas com deficiência da cobrança de taxas de expedição de segunda via da Carteira de Identidade de Pessoa com Deficiência, cuja atribuição de expedição seja do Instituto de Identificação Civil e Criminal do Estado de Rondônia.
 
-**Art. 2°** Para os efeitos desta Lei, considera-se pessoa com deficiência aquela que tem impedi- mento de longo prazo de natureza física, mental, intelectual ou sensorial, a qual, em interação com uma ou 3089
+**Art. 2°** Para os efeitos desta Lei, considera-se pessoa com deficiência aquela que tem impedimento de longo prazo de natureza física, mental, intelectual ou sensorial, a qual, em interação com uma ou 3089
 
 mais barreiras, pode obstruir sua participação plena e efetiva na sociedade em igualdade de condições com as demais pessoas.
 
-**Art. 3°** Para a expedição da segunda via da Carteira de Identidade de Pessoa com Deficiência, será exigido do requerente os mesmos documentos comprobatórios exigidos para a expedição de 1ª via, con- forme Lei Federal em vigor. No caso de ser o requerente pessoa com deficiência física, será também exigido a apresentação de Relatório Médico ou Laudo Médico com a indicação do código da Classificação Estatística Internacional de Doenças e Problemas relacionados à Saúde - CID.
+**Art. 3°** Para a expedição da segunda via da Carteira de Identidade de Pessoa com Deficiência, será exigido do requerente os mesmos documentos comprobatórios exigidos para a expedição de 1ª via, conforme Lei Federal em vigor. No caso de ser o requerente pessoa com deficiência física, será também exigido a apresentação de Relatório Médico ou Laudo Médico com a indicação do código da Classificação Estatística Internacional de Doenças e Problemas relacionados à Saúde - CID.
 
-**Art. 4°** As despesas resultantes da execução desta Lei correrão à conta das dotações orçamentá- rias ja consignadas no orçamento vigente, suplementadas se necessário.
+**Art. 4°** As despesas resultantes da execução desta Lei correrão à conta das dotações orçamentárias ja consignadas no orçamento vigente, suplementadas se necessário.
 
 **Art. 5°** Esta Lei entra em vigor na data de sua publicação.
 

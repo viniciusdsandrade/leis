@@ -19,6 +19,6 @@ baixado_em: 2026-10-13
 
 LEI N. °3.379, DE 14 DE DEZEMBRO DE 19 65. Hastaboloco matéria votada
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 88** - São alevadas do primaira para noguz de entrência as esquintes comarenos sapó, Ararans, Gaitá, I½ Lar, Cras do Ispírito Santo, Cabedélo o Pedras de Pôco. Pago da Ascenbléia Laglelativa de Intado de Paraíba, on João Pareos, 14 de dementro de 2965. Malibli PRESIDENTE hita Feislaeva 18/ SEGRETARIO Mante ou Farin Bul 21 SECHETARIO.

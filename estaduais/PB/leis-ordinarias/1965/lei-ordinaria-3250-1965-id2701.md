@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Para os fins do artigo anterior, o interessado de verá fazer prova do tempo de serviço prestado por meio de certidão fornecida pelo Secretario de Educação e Cultura.
 
-**Art. 3º** - Esta Lei entrará em vigor na data de sua publica- ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de Janeiro de 1965; ano 779 da Proclamação da República. ascenes
+**Art. 3º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 4 de Janeiro de 1965; ano 779 da Proclamação da República. ascenes
 
 DO DESTA
 

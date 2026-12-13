@@ -17,7 +17,7 @@ li GOVERNO DA PARAÍBA
 
 LEIN. 0 5.771 , de 12 de julho de 19 93
 
-Reconhece de Utilidade Pública a Asso- ciação Comunitária São Francisco com sede e foro na cidade de Aguiar, e dá outras providências .
+Reconhece de Utilidade Pública a Associação Comunitária São Francisco com sede e foro na cidade de Aguiar, e dá outras providências .
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Fa<;o saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 

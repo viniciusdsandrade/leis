@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA de 19 55•
 
-LEI N. 1.26l!, de 15 de setembro Autoriza a abertura de crédito es- pecial de 3 150.000,00, para aquisiçao de terreno.
+LEI N. 1.26l!, de 15 de setembro Autoriza a abertura de crédito especial de 3 150.000,00, para aquisiçao de terreno.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica o Poder Executivo autorizado a a- bir um crédito especial de () 150.000,00 (cento e cinquenta mil cru- zeiros), destinado à aquisição, em uma das praias do litoral parai- bano, de tereno para construção da Colônia de Férias dos menores in ternos no Preventório Eunice Weaver.
+**Art. 18** - Fica o Poder Executivo autorizado a a- bir um crédito especial de () 150.000,00 (cento e cinquenta mil cruzeiros), destinado à aquisição, em uma das praias do litoral paraibano, de tereno para construção da Colônia de Férias dos menores in ternos no Preventório Eunice Weaver.
 
-**Art. 20** - A presente Lei entrará em vigor na da- ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de setembro de 1955; 670 da Proclamação da República. rite
+**Art. 20** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de setembro de 1955; 670 da Proclamação da República. rite
 
 publicado no DIÁRIO OFICIAL de 18 do corrento/

@@ -21,13 +21,13 @@ LEI N.° 4.656 de 19 84 dezembro Altera parcialmente o percentual de reajuste pr
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 18** - Fica alterado o percentual de reajuste pre visto no artigo 14 da Lei n° 4.588, de 19 de junho de 1984, no que refere aos Anexos I (Tabelas 1, 3 e 5), XVII (Tabelas 1 e 2), XIX (Ta- bela 1), XXI (Tabela Unica) e XXII (Tabela Unica) da referida Lei, de forma a que os valores e níveis mensais de retribuição passem a obede- cer aos indicadores constantes dos textos publicados com esta Lei e re- lativos às mencionadas tabelas.
+**Art. 18** - Fica alterado o percentual de reajuste pre visto no artigo 14 da Lei n° 4.588, de 19 de junho de 1984, no que refere aos Anexos I (Tabelas 1, 3 e 5), XVII (Tabelas 1 e 2), XIX (Tabela 1), XXI (Tabela Unica) e XXII (Tabela Unica) da referida Lei, de forma a que os valores e níveis mensais de retribuição passem a obedecer aos indicadores constantes dos textos publicados com esta Lei e relativos às mencionadas tabelas.
 
-**Art. 29** - A representação devida aos membros da Ma- gistratura, da Justiça Militar, do Ministério Público, dos Conselheiros, Auditores, Procuradores e Procurador Geral do Tribunal de Contas, e dos integrantes do Grupo Ocupacional Serviços Jurídicos, a que se referem respectivamente os Anexos II, III, IV, V, VI e VIII (Tabelas Únicas) da
+**Art. 29** - A representação devida aos membros da Magistratura, da Justiça Militar, do Ministério Público, dos Conselheiros, Auditores, Procuradores e Procurador Geral do Tribunal de Contas, e dos integrantes do Grupo Ocupacional Serviços Jurídicos, a que se referem respectivamente os Anexos II, III, IV, V, VI e VIII (Tabelas Únicas) da
 
 Lei n° 4.588, de 19 de junho de 1984, fica acrescida de quinze pontos percentuais.
 
-Parágrafo Único - O acréscimo previsto neste artigo repercute na remuneração dos Secretários de Estado, obedecida a propor- cionalidade estabelecida na tabela 1, do anexo IX, à Lei n° 4.588, de 19 de junho de 1984, de forma a resguardar a equivalência com os venci- mentos do Simbolo PJ-4, a que se refere o anexo II (Tabela Única) da re ferida Lei.
+Parágrafo Único - O acréscimo previsto neste artigo repercute na remuneração dos Secretários de Estado, obedecida a proporcionalidade estabelecida na tabela 1, do anexo IX, à Lei n° 4.588, de 19 de junho de 1984, de forma a resguardar a equivalência com os vencimentos do Simbolo PJ-4, a que se refere o anexo II (Tabela Única) da re ferida Lei.
 
 E PUBLICADO NO D. OFICIAL DESTA DATA Em 0 51 12 / 1954
 

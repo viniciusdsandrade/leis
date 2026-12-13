@@ -23,11 +23,11 @@ CIAS.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica reconhecida de utilidade pública a So- ciedade Nordestina de Produção Animal - SNPA, com sede e foro na ci dade de Areia-PB, no Campus III.
+**Art. 19** - Fica reconhecida de utilidade pública a Sociedade Nordestina de Produção Animal - SNPA, com sede e foro na ci dade de Areia-PB, no Campus III.
 
 **Art. 29** - Esta Lei entrará em vigor na data de sua p~ blicação, revogadas as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 24 de agosto de 1994; 1069 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 24 de agosto de 1994; 1069 da Proclamação da República.
 
 t2.:--- C1CERO DE
 

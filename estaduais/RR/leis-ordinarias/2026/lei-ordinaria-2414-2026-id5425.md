@@ -31,7 +31,7 @@ II - incentivar ações educativas voltadas à prevenção de acidentes e à pro
 
 III - estimular a realização de seminários, palestras, campanhas educativas, cursos e atividades institucionais voltadas à saúde e segurança do trabalhador; e
 
-IV - fortalecer políticas públicas voltadas à proteção da vida, à integridade física e ao bem- estar dos trabalhadores no estado de Roraima.
+IV - fortalecer políticas públicas voltadas à proteção da vida, à integridade física e ao bem-estar dos trabalhadores no estado de Roraima.
 
 **Art. 3º** O Poder Público Estadual poderá, em parceria com conselhos profissionais, associações profissionais, entidades representativas da área de segurança e saúde no trabalho, instituições de ensino e órgãos públicos ou privados, promover atividades, campanhas educativas, seminários e eventos alusivos à data.
 

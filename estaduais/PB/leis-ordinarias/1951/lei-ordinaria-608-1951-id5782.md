@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA de 19 51.
 
-LEI N. 608 de 13 de novembro Regstrutura a carreira de Ins- petor Tecnico, do Quadro Unico do Estado.
+LEI N. 608 de 13 de novembro Regstrutura a carreira de Inspetor Tecnico, do Quadro Unico do Estado.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,12 +25,12 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 **Art. 20** - Os ocupantes das atuais classes A e G da carreira de Inspetor Técnico passam automàticamente a ocupar as classes J e I da nova estrutura, respectivamente.
 
-**Art. 3º** - O provimento dos cargos da clas- se inicial da carreira ora recstruturada será feito en cará- ter efetivo, devendo a nomeação recair em ocupahtes da carrei ra de Professor, de preferência antigos diretores de prupos escolares, com serviços prestados à fiscalização do ensino.
+**Art. 3º** - O provimento dos cargos da classe inicial da carreira ora recstruturada será feito en caráter efetivo, devendo a nomeação recair em ocupahtes da carrei ra de Professor, de preferência antigos diretores de prupos escolares, com serviços prestados à fiscalização do ensino.
 
-**Art. 42** - Para ocorrer à despesa decorren- te da ezecução desta lei, no corrente exercício, fica o Po - der Executivo autorizado a abrir crédito ospecial até ... Q
+**Art. 42** - Para ocorrer à despesa decorrente da ezecução desta lei, no corrente exercício, fica o Po - der Executivo autorizado a abrir crédito ospecial até ... Q
 
 Publioada no DIÁRIO OFICIAL de 15 do corrente. SECRETARIA DO COVERNO, 18-Novempro-1951 foi prio A
 
 C? 40 000,00 (quarenta mil cruzeiros).
 
-**Art. 59** - Esta Lei entrará em vigor na da- ta de sua publicação, rovogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Possoa, 13 de novembro de 1951; 632 da Proclamação Republica. en finando de dina
+**Art. 59** - Esta Lei entrará em vigor na data de sua publicação, rovogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraiba, em João Possoa, 13 de novembro de 1951; 632 da Proclamação Republica. en finando de dina

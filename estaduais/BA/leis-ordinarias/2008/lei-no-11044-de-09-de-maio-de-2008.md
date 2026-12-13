@@ -18,7 +18,7 @@ Autoriza o Poder Executivo a contratar operação de crédito externa, na forma 
 
 O GOVERNADOR DO ESTADO DA BAHIA, faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a contratar, em nome do Estado da Bahia, junto ao Banco Internacional para Reconstrução e Desenvolvimento - BIRD, operação de crédito externa até o limite de US$ 30,000,000 (trinta milhões de dólares americanos), observadas as condições e as exigências dos órgãos encarregados da política econômica- financeira do Governo da União.
+**Art. 1º** - Fica o Poder Executivo autorizado a contratar, em nome do Estado da Bahia, junto ao Banco Internacional para Reconstrução e Desenvolvimento - BIRD, operação de crédito externa até o limite de US$ 30,000,000 (trinta milhões de dólares americanos), observadas as condições e as exigências dos órgãos encarregados da política econômica-financeira do Governo da União.
 
 **Parágrafo único** - Os recursos resultantes da operação de crédito autorizada neste artigo destinam-se ao financiamento do Projeto Integrado do Estado da Bahia: Pobreza Rural - Projeto de Combate à Pobreza Rural no Interior da Bahia - PRODUZIR III.
 

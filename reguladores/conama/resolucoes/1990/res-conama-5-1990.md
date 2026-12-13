@@ -19,7 +19,7 @@ RESOLUÇÃO CONAMA nº 5, de 17 de outubro de 1990 Publicada no DOU, de 6 de dez
 
 Dispõe sobre a criação da Área de Relevante Interesse Ecológico Serra da Abelha – Rio da Prata/SC
 
-O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o inciso IX, do artigo 17 do seu Regimento Interno, e considerando tam- bém o que dispõe os artigos 215, 216 e 225 da Constituição Federal, bem como o artigo 9o, alínea VI da Lei no 7.804, de 18 de julho de 1989, o artigo 7o do Decreto Federal nº 99.274, de 6 de junho de 1990 e o artigo 7o do Decreto Federal nº 89.336, de 31 de janeiro de 1984, resolve:
+O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe confere o inciso IX, do artigo 17 do seu Regimento Interno, e considerando também o que dispõe os artigos 215, 216 e 225 da Constituição Federal, bem como o artigo 9o, alínea VI da Lei no 7.804, de 18 de julho de 1989, o artigo 7o do Decreto Federal nº 99.274, de 6 de junho de 1990 e o artigo 7o do Decreto Federal nº 89.336, de 31 de janeiro de 1984, resolve:
 
 Enviar à Presidência da República a seguinte proposta de Decreto:
 
@@ -35,13 +35,13 @@ João Maltezo, com azimute de 210°32’ e distância de 295 m, até o marco nº
 
 I - Quaisquer atividades que possam por em risco a integridade dos ecossistemas e a harmonia da paisagem;
 
-II - As competições esportivas que possam de qualquer modo danificar os ecossis- temas;
+II - As competições esportivas que possam de qualquer modo danificar os ecossistemas;
 
 III - O pastoreio excessivo, que possa afetar desfavoravelmente a cobertura vegetal;
 
 IV - A colheita de produtos naturais, quando a mesma colocar em risco a conservação dos ecossistemas;
 
-V - A instalação de indústrias potencialmente capazes de prejudicar o meio ambi- ente;
+V - A instalação de indústrias potencialmente capazes de prejudicar o meio ambiente;
 
 VI - A construção de edificações que venham a alterar significativamente a paisagem local;
 

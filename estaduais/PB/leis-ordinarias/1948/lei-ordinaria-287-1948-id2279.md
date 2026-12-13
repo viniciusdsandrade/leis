@@ -25,10 +25,10 @@ O Presidente da Assembléia faz saber que Poder Legislativo do Estado decreta e 
 
 **Parágrafo único** - A comissão mencionada nes te artigo será integrada por membros do Instituto Histórico e Geográfico da Paraiba, da Academia Paraibana de Letras do Corpo Docente do Colégio Estadual da Paraíba, sob a presi dência do Secretário da Educação e Saúde.
 
-**Art. 30** - A título de remuneração, receberá o Autor a quantia de 0$150.000,00 (cento e cinquenta mil cru- zeiros), na forma a ser estabelecida em contráto.
+**Art. 30** - A título de remuneração, receberá o Autor a quantia de 0$150.000,00 (cento e cinquenta mil cruzeiros), na forma a ser estabelecida em contráto.
 
 **Art. 50** - Revogam-se as disposições em con trario.
 
 Paço da Assembléia Legislativa do Estado da Paraiba, em23 de Dezembro de 1948. Hariodidinala Joal filhos parte Claiga bastanti MLL.
 
-Publicada no DIÁRIO OFICIAL de 25 de dezem- bro corrente• SECRETARIA DA ASSEMBLÉIA, 27-Dezembro 1948 1ª Secretário
+Publicada no DIÁRIO OFICIAL de 25 de dezembro corrente• SECRETARIA DA ASSEMBLÉIA, 27-Dezembro 1948 1ª Secretário

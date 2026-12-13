@@ -119,7 +119,7 @@ REDAÇÃO ORIGINAL: “Subseção I - Do Secretário Adjunto”
 
 **Art. 6º** Compete ao Subsecretário auxiliar direta e imediatamente o titular da Pasta no desempenho de suas atribuições, cumprindo-lhe substituí-lo em suas faltas ou impedimentos, e desempenhar outras atribuições, mediante expressa delegação de competência. (Redação dada pela Lei n° 6.641, de 13.12.2005).
 
-REDAÇÃO ORIGINAL: “Art. 6o Compete ao Secretário Adjunto auxiliar direta e imediatamente o titular da Pasta no desempenho de suas atribuições, cumprindo- lhe substitui-lo em suas faltas ou impedimentos, e desempenhar outras atribuições, mediante expressa delegação de competência.”
+REDAÇÃO ORIGINAL: “Art. 6o Compete ao Secretário Adjunto auxiliar direta e imediatamente o titular da Pasta no desempenho de suas atribuições, cumprindo-lhe substitui-lo em suas faltas ou impedimentos, e desempenhar outras atribuições, mediante expressa delegação de competência.”
 
 ###### Subseção II Da Secretaria Executiva do Gabinete
 

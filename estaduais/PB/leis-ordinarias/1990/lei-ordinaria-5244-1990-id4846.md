@@ -17,17 +17,17 @@ GOVÊRN O DA PARAIBA
 
 LEI N.º 5. 244 , de 19 de março de 1990
 
-Dispõe sobre os valores dos níveis ini ciais de vencime nto de categor ias fun- cionais do Grupo Polícia Civil, e dá outras providê ncias.
+Dispõe sobre os valores dos níveis ini ciais de vencime nto de categor ias funcionais do Grupo Polícia Civil, e dá outras providê ncias.
 
 O GOVERN ADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Os valores dos níveis iniciais de vencime n- to das categor ias funcion ais designad as pelos códigos GPC - 601 a GPC - 606, do Grupo Ocupaci onal Polícia Civil, passam a ser os cons- tantes do Anexo único a esta Lei.
+Art. lO - Os valores dos níveis iniciais de vencime n- to das categor ias funcion ais designad as pelos códigos GPC - 601 a GPC - 606, do Grupo Ocupaci onal Polícia Civil, passam a ser os constantes do Anexo único a esta Lei.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação , retroagi ndo seus efeitos financei ros ao dia lo de feverei- ro de 1990.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação , retroagi ndo seus efeitos financei ros ao dia lo de fevereiro de 1990.
 
 **Art. 30** - Revogam -se as disposiç ões em contrár io.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 19 de março de 1990; 1020 da Proclama ção da Repúbli ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 19 de março de 1990; 1020 da Proclama ção da Repúbli ca.
 
 \_ç "°'"---~--'' L '>. TARC! S IO DE MIRANDA BURITY fll--5 ),- GOVERNADOR
 

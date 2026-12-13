@@ -23,7 +23,7 @@ O Governador do Estado da Paralba, Faço saber que o Poder Ingielativo decrete e
 
 **Art. 18** - O estico 9e de hei n° 216, de 20 de A- costo de 1957, fica essin redigido: Este Lei entroré en vigor no dia 28 de dezembro do corrente ano.
 
-**Art. 20** - A prosente Lei entretí en viror na da- ta de sua publienção, revorados as disposições en contrário. Palfeio do Govêrno do Intelo na Pereiba, en Joño Pescos, 2 de dozombro de 19 5; 655 de Proclamadão de Romístico. Otias here/mas
+**Art. 20** - A prosente Lei entretí en viror na data de sua publienção, revorados as disposições en contrário. Palfeio do Govêrno do Intelo na Pereiba, en Joño Pescos, 2 de dozombro de 19 5; 655 de Proclamadão de Romístico. Otias here/mas
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 5-Dezembro-1955
 

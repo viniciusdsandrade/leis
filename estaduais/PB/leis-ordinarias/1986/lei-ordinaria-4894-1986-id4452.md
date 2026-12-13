@@ -21,9 +21,9 @@ LEI N.° 4.894 de 1986 dezembro Estima a Receita e fixa a Despesa do Estado para
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - O Orçamento Geral do Estado para o exercício financeiro de 1987, composto pelas Receitas e Despesas do Tesouro Estadual e de Entidades da Administração Direta Descentralizada e Fundações pelo Po der Público, estima a Receita em Cz$ 8.044.000.000,00 (oito bilhões e qua- renta e quatro milhões de cruzados), e fixa a Despesa em igual importância.
+**Art. 1º** - O Orçamento Geral do Estado para o exercício financeiro de 1987, composto pelas Receitas e Despesas do Tesouro Estadual e de Entidades da Administração Direta Descentralizada e Fundações pelo Po der Público, estima a Receita em Cz$ 8.044.000.000,00 (oito bilhões e quarenta e quatro milhões de cruzados), e fixa a Despesa em igual importância.
 
-**Art. 2º** - A Receita decorrerá da arrecadação de tribu- tos e de outras receitas correntes e de capital, na forma da legislação vi gente, discriminada no Anexo I, com o seguinte desdobramento: Cz$ 1,00 1. RECEITAS DO TESOURO 7.005.390.000 1.1 - RECEITAS CORRENTES 4.685.650.700 1.1.1 - Receita Tributária 2.110.084.400 1.1.2 - Receita Patrimonial 265.000.000 1.1.3 - Transferências Correntes 2.251.944.300 1.1.4 - Outras Receitas Correntes 58.622.000 1.2 - RECEITAS DE CAPITAL 2.319.739.300 2. RECEITAS DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRALI- ZADA E FUNDAÇÕES (Exclusive transferências do Tesouro) 1.038.610.000
+**Art. 2º** - A Receita decorrerá da arrecadação de tributos e de outras receitas correntes e de capital, na forma da legislação vi gente, discriminada no Anexo I, com o seguinte desdobramento: Cz$ 1,00 1. RECEITAS DO TESOURO 7.005.390.000 1.1 - RECEITAS CORRENTES 4.685.650.700 1.1.1 - Receita Tributária 2.110.084.400 1.1.2 - Receita Patrimonial 265.000.000 1.1.3 - Transferências Correntes 2.251.944.300 1.1.4 - Outras Receitas Correntes 58.622.000 1.2 - RECEITAS DE CAPITAL 2.319.739.300 2. RECEITAS DOS ÓRGÃOS DA ADMINISTRAÇÃO DIRETA DESCENTRALIZADA E FUNDAÇÕES (Exclusive transferências do Tesouro) 1.038.610.000
 
 OFICIAL SECRETARIA DO GOVERNO
 

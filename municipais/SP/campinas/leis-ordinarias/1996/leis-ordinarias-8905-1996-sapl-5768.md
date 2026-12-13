@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/5768"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1996/5768/5768_texto_integral.pdf"
 sha256_fonte: "38690a31d05b066713ca6f6e6aabf912658e59ef4dd5e05ea2c4155a16e2a394"
-sha256_texto: "24fae0d31f1c02df7fe936d534787f45ed192a02ee7e636016b382c9ef040413"
+sha256_texto: "1f58042bb67ad4674feb69eba850390841b35b21601ee351e2bd0888a6f511c3"
 baixado_em: "2026-10-30"
 ---
 
@@ -109,7 +109,7 @@ II - As despesas serão autorizadas em dotações específicas, detalhadas em n�
 
 III - O orçamento deverá contar Anexo dos Fundos Municipais, indicando o montante da dotação orçamentária para cada um deles e discriminando a origem dos recursos que o compõem.
 
-**Parágrafo único** - No curso da execução orçamentária as receitas serão registradas pelo valor bruto arrecadado, sem quaisquer deduções, e as despesas, indistintamente, realizadas em obediência aos estágios de empenho, liquidação e pagamento, sujeitando- se, ainda, às normas vigentes sobre licitações e contratos.
+**Parágrafo único** - No curso da execução orçamentária as receitas serão registradas pelo valor bruto arrecadado, sem quaisquer deduções, e as despesas, indistintamente, realizadas em obediência aos estágios de empenho, liquidação e pagamento, sujeitando-se, ainda, às normas vigentes sobre licitações e contratos.
 
 **Art. 7º** - Na fixação das despesas não se admitirá a vinculação de receitas que contrarie o disposto no artigo 167, inciso IV, da Constituição Federal, particularmente se o valor ou percentual vinculado se referir ao total do orçamento ou ao total de grupos de receita, conforme sua classificação, quando estes englobarem a arrecadação de impostos municipais e ou os transferidos por outras esferas de governo, bem como as receitas que por sua natureza já se vinculam a determinados tipos de despesas.
 

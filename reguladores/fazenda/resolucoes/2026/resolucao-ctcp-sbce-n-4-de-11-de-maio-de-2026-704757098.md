@@ -80,7 +80,7 @@ IX - encaminhar ao Plenário do CTCP/SBCE os documentos, relatórios ou recomend
 
 **§ 3º** Cada órgão ou entidade participante terá direito a um voto.
 
-**§ 4º** As decisões serão tomadas por maioria simples dos membros presentes, admitindo- se o registro de posições divergentes nos documentos elaborados.
+**§ 4º** As decisões serão tomadas por maioria simples dos membros presentes, admitindo-se o registro de posições divergentes nos documentos elaborados.
 
 **§ 5º** Na hipótese de empate nas votações sobre as deliberações referidas no § 2º, a Coordenação do GT Metodologias registrará a divergência e encaminhará as propostas ao CTCP/SBCE.
 

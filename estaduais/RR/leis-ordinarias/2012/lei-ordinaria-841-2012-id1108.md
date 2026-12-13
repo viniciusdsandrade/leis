@@ -91,7 +91,7 @@ VI - os padrões higiênico-sanitários e tecnológicos de produtos de origem an
 
 VII - os produtos c subprodutos existentes nos mercados de consumo, para efeito de verificação do cumprimento das normas estabelecidas; e
 
-VIII - os exames tecnológicos, microbiológicos, histológicos e químicos de matérias- primas, quando necessários.
+VIII - os exames tecnológicos, microbiológicos, histológicos e químicos de matérias-primas, quando necessários.
 
 **Parágrafo único.** Para a realização das análises referentes aos produtos de origem animal, a ADERR utilizará como referência os laboratórios especializados da rede oficial ou articular, quando credenciados e conveniados na forma da Lei.
 

@@ -39,7 +39,7 @@ Art. 90
 
 II - Comarcas de Segunda Entrância: Ariquemes, Caçoai, Cerejeiras, Colorado D' Oeste, Guajará- Mirim, Jaru, Ouro Preto D'Oeste, Pimenta Bueno, Rolim de Moura e Vilhena; (NR)
 
-III - Comarcas de Primeira Entrância: Alta Floresta D'Oeste, Alvorada D'Oeste, Buritis, CostaMar ques, Espigão D'Oeste, Machadinho D'Oeste, Mirante da Serra, Nova Brasilândia D'Oeste, Nova Mamo- ré, São Francisco do Guaporé, São Miguel do Guaporé e Santa Luzia D'Oeste. (NR).
+III - Comarcas de Primeira Entrância: Alta Floresta D'Oeste, Alvorada D'Oeste, Buritis, CostaMar ques, Espigão D'Oeste, Machadinho D'Oeste, Mirante da Serra, Nova Brasilândia D'Oeste, Nova Mamoré, São Francisco do Guaporé, São Miguel do Guaporé e Santa Luzia D'Oeste. (NR).
 
 Art. 94.
 
@@ -57,7 +57,7 @@ III -1 (um) Juizado Especial com competência cumulativa para processar e julgar
 
 #### CAPÍTULO III DAS COMARCAS DE COLORADO D'OESTE, CEREJEIRAS E OURO PRETO D'OESTE (NR)
 
-**Art. 109.** Nas Comarcas de Colorado D'Oeste, Cerejeiras e Ouro Preto D'Oeste, a prestação jurisdi- cional será realizada por meio de: (NR)
+**Art. 109.** Nas Comarcas de Colorado D'Oeste, Cerejeiras e Ouro Preto D'Oeste, a prestação jurisdicional será realizada por meio de: (NR)
 
 I -1 (uma) Vara Cível genérica, com competência para cumular o Juizado da Infância e da Juventu de, a Corregedoria Permanente dos Cartórios Extrajudiciais e assuntos de Registros Públicos; (NR)
 
@@ -87,7 +87,7 @@ I- suprir a falta decorrente da convocação dejuizes prevista nos arts. 18 e 24
 
 II - suprir a falta dos Juizes convocados para substituir Desembargadores, no caso de gozo de fé rias, recessos, licenças de quaisquer naturezaou vacância, na forma da lei; (AC)
 
-III - auxiliar ou substituir Juizes Titulares, perante as Varas da Capital, mediante ato da Corregedo- ria-Geral da Justiça. (AC)
+III - auxiliar ou substituir Juizes Titulares, perante as Varas da Capital, mediante ato da Corregedoria-Geral da Justiça. (AC)
 
 § 6o. Os Juizes de Direito mencionados no § 2o poderão ser convocados para auxiliar os órgãos ad ministrativos do Tribunal de Justiça, nos termos dos arts. 18 e 24 deste Código, bem como para substituir Desembargadores, no caso de gozo de férias, recessos, licenças de quaisquer natureza ou vacância, na forma da lei. (AC)
 

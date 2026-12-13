@@ -54,7 +54,7 @@ b) os documentos forem encaminhados indevidamente, após a sessão de troca, a a
 
 6 - As normas, estabelecidas na alínea “a” do item 3 e nos itens 4 e 5 aplicam-se também aos cheques de valor inferior ao limite a que se refere à alínea “d” do item 4-3-3-8, trocados nas sessões especificas desses documentos.
 
-7 - Os prazos para devolução dos cheques liquidados por meio do Sistema Nacional encontram- se indicados no documento n. 2 deste capítulo. O Executante divulgará a relação das praças de difícil acesso (Lista Negra).
+7 - Os prazos para devolução dos cheques liquidados por meio do Sistema Nacional encontram-se indicados no documento n. 2 deste capítulo. O Executante divulgará a relação das praças de difícil acesso (Lista Negra).
 
 8 - Os motivos determinantes da devolução devem ser sempre explicitados no verso dos documentos, de forma legível e sem rasura. No caso de cheques e fichas de compensação, os motivos são indicados obrigatoriamente por meio do carimbo de devolução.
 

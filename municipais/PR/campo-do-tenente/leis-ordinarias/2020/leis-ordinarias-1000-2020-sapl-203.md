@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campodotenente.pr.leg.br/norma/203"
 fonte_texto: "https://sapl.campodotenente.pr.leg.br/media/sapl/public/normajuridica/2020/203/publicacao_diario_oficial_-_projeto_de_lei_010.pdf"
 sha256_fonte: "37a7fa8b740b25566b5ec87069679589af6c229078d0146ac1cf48cd35f9d216"
-sha256_texto: "3f5ac5e94b79f39d6ce759c9afd1f3ab60e6170289d78c92640bc1bd17ff329e"
+sha256_texto: "5fa51b6fec1df0d6bb3899b27bf8e81895b94657a3bed4239dc251f40610234a"
 baixado_em: "2026-10-20"
 ---
 
@@ -229,7 +229,7 @@ VI - indicação dos fatos e fundamentos legais pertinentes.
 
 #### CAPÍTULO X DA INSTRUÇÃO
 
-**Art. 29.** As atividades de instrução destinadas a averiguar e comprovar os dados necessários à tomada de decisão realizam- se de ofício ou mediante impulsão do órgão responsável pelo processo, sem prejuízo do direito dos interessados de propor atuações probatórias.
+**Art. 29.** As atividades de instrução destinadas a averiguar e comprovar os dados necessários à tomada de decisão realizam-se de ofício ou mediante impulsão do órgão responsável pelo processo, sem prejuízo do direito dos interessados de propor atuações probatórias.
 
 § 1oO órgão competente para a instrução fará constar dos autos os dados necessários à decisão do processo.
 
@@ -403,7 +403,7 @@ IV - após exaurida a esfera administrativa.
 
 #### CAPÍTULO XVI DOS PRAZOS
 
-**Art. 66.** Os prazos começam a correr a partir da data da ciência oficial, excluindo-se da contagem o dia do começo e incluindo- se o do vencimento.
+**Art. 66.** Os prazos começam a correr a partir da data da ciência oficial, excluindo-se da contagem o dia do começo e incluindo-se o do vencimento.
 
 § 1oConsidera-se prorrogado o prazo até o primeiro dia útil seguinte se o vencimento cair em dia em que não houver expediente ou este for encerrado antes da hora normal.
 

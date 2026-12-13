@@ -43,7 +43,7 @@ a) - para a Município de origem, a perda de requisito exigido nesta Lel;
 
 b) - descontinuidade territorial; e
 
-c) - quebra de continuidade e da unidade histórico- cultural do ambiente urbano.
+c) - quebra de continuidade e da unidade histórico-cultural do ambiente urbano.
 
 of,
 
@@ -191,7 +191,7 @@ Dispo° nobre a uriaglo fuelo, incorporação e desmembramento de Municípios.
 
 O GoVEREADOR DO ESTADO DE MOSAINA, faço saber que a Assembléia Legislativa do Estado promulgou e eu sansiono a seguiu te Lei Complementar.
 
-**Art. 10.** A criação, a incorporação, a fusão e o das to de Municípios preservarão a continuidade territorial nnidade.bistãrico cultural do ambiente urbano, tar-se são r Lr1 Estadual, obedecidos os requisitos previstos nesta Lei Com plementar, e dependerá° de consulta 'prévia, mediante plebiecitO, ás gopulaçóeè diretamente interessadas. E 19. O processo de criação de Município iniciar- se-e mediante representação assinada, no mloimospor 100 (cem) eleito rea demidilka4okeleitoralmente na área emancipanda Irã pelo menos 1 NO ano, canis e respectivas firmas reconhecidas. g
+**Art. 10.** A criação, a incorporação, a fusão e o das to de Municípios preservarão a continuidade territorial nnidade.bistãrico cultural do ambiente urbano, tar-se são r Lr1 Estadual, obedecidos os requisitos previstos nesta Lei Com plementar, e dependerá° de consulta 'prévia, mediante plebiecitO, ás gopulaçóeè diretamente interessadas. E 19. O processo de criação de Município iniciar-se-e mediante representação assinada, no mloimospor 100 (cem) eleito rea demidilka4okeleitoralmente na área emancipanda Irã pelo menos 1 NO ano, canis e respectivas firmas reconhecidas. g
 
 I - os signatários da representação elegerão entre ?51....Ietcmass4 -emancipação composta de Presidente, Vice -ProMádente, flimprotAx10, 1sigrfiro.e . de mais três membros que' encaminharão a • raslWtaCacó gsmblélaLegisletiva, acompanhado dos seguintes do • cupept • .a) a representação de 100 (cem) eleitores, devida , tecColaprova e .residentes e domiciliados na ires emanoiPandal to •12) cOPia da Ata que elegeu a Comissão EmanCipacio —
 
@@ -219,7 +219,7 @@ COMINO hl) 11TAlsl IIB itowdra
 
 5 lv. Autorizada a consulta plebiscitiria, o Pre Bidente da Assembléia Legislativa enviara ao Tribunal Regional Elei Coral o Decreto Legislativo acompanhado de cópia do processo emanci patõrio.
 
-5 Ya. Comunicará aos Prefeitos cujoit municipalida- des serio atingidos a entiatincia do processo de atedie; de novo Muni cipio.
+5 Ya. Comunicará aos Prefeitos cujoit municipalidades serio atingidos a entiatincia do processo de atedie; de novo Muni cipio.
 
 Art, 4v. O Tribunal Regional Mmitoral segulamienta rã e zhializari o plebiscito no prazo mirim de 90 (noventa) dias con flà tados da data da publicado do Decreto Legislativo que o autorizou. 0\*-
 

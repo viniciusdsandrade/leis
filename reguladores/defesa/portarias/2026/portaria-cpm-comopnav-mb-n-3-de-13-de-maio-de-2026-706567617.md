@@ -38,7 +38,7 @@ As embarcações de pequeno porte poderão trafegar entre os navios e pontos de 
 
 É autorizado o tratamento e pintura nos conveses e costados, devendo o navio cercar-se das medidas necessárias para evitar a queda de pessoas e material no mar. Poderão ser arriadas pranchas e chalanas, sem licença prévia do Agente da Autoridade Marítima, as quais, entretanto, deverão ser recolhidas ao final da faina ou ao pôr do sol.
 
-As embarcações de salvatagem poderão ser arriadas para treinamento da tripulação, in- dependente de licença. Os exercícios deverão ser registrados no Diário de Navegação, nas datas em que foram realizados, constando os pormenores mais interessantes da faina realizada. O seu uso, para transporte de material e pessoal, só poderá ser feito mediante autorização específica da CPM/DelCFrio/AgSJBarra.
+As embarcações de salvatagem poderão ser arriadas para treinamento da tripulação, independente de licença. Os exercícios deverão ser registrados no Diário de Navegação, nas datas em que foram realizados, constando os pormenores mais interessantes da faina realizada. O seu uso, para transporte de material e pessoal, só poderá ser feito mediante autorização específica da CPM/DelCFrio/AgSJBarra.
 
 O costado do navio deverá ser iluminado no bordo do mar, para permitir melhor fiscalização das autoridades competentes. As chatas ou barcaças atracadas a contrabordo dos navios para fornecimento de combustíveis, limpeza de tanque ou qualquer outra finalidade, deverão estar devidamente iluminadas no período noturno.
 

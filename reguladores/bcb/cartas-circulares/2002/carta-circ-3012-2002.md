@@ -36,7 +36,7 @@ I) AGLOMERADO BANCÁRIO: conjunto de, no máximo, oito instituições financeira
 
 II) CONGLOMERADO: conjunto de até oito instituições financeiras detentoras de conta Reservas Bancarias com controlador comum, direto ou indireto, das quais uma presta os serviços típicos de PSTI, mesmo que qualquer das demais seja participante do Sistema de Transferência de Reservas - STR; ou
 
-III) CONTINGÊNCIA: conjunto de, no máximo, oito institui- ções financeiras detentoras de conta Reservas Bancárias não partici - pantes de um mesmo conglomerado financeiro, compartilhando os servi- ços de um PSTI, apenas em situação de contingência, de forma indepen- dente de outros aglomerados bancários.
+III) CONTINGÊNCIA: conjunto de, no máximo, oito instituições financeiras detentoras de conta Reservas Bancárias não partici - pantes de um mesmo conglomerado financeiro, compartilhando os serviços de um PSTI, apenas em situação de contingência, de forma independente de outros aglomerados bancários.
 
 5. Na prestação dos serviços para AGLOMERADOS e CONGLOMERA- DOS, o PSTI deve:
 
@@ -72,9 +72,9 @@ a) permitir que as instituições possam compartilhar servidores de aplicação 
 
 b) ter disponível, para supervisão pelo Banco Central do Brasil, os programas-fonte de seus programas de acesso ao STR, os diagramas de conexão ao STR e os diagramas de programas, máquinas e de telecomunicações, envolvendo a instituição e o PSTI;
 
-VI) prover elementos computacionais independentes para cada instituição, caso os aplicativos sejam providos pelas instituições, definindo-se como elementos computacionais todas as máquinas e infra- estrutura necessárias à aplicação.
+VI) prover elementos computacionais independentes para cada instituição, caso os aplicativos sejam providos pelas instituições, definindo-se como elementos computacionais todas as máquinas e infra-estrutura necessárias à aplicação.
 
-7. A instituição financeira participante de AGLOMERADO ban- cário, conforme definido no inciso I do item 4, deve:
+7. A instituição financeira participante de AGLOMERADO bancário, conforme definido no inciso I do item 4, deve:
 
 I) zelar pela guarda e integridade de sua chave criptográfica secreta para assinatura digital, que não pode, em nenhuma hipótese, estar localizado nas máquinas servidoras do PSTI;
 

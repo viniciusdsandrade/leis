@@ -23,7 +23,7 @@ DECRETA:
 
 **Art. 1º** Ficam estabelecidas as diretrizes para o funcionamento das escolas estaduais situadas na zona rural do Estado do Amazonas durante o período de estiagem, com o objetivo de garantir a continuidade do processo educativo e a igualdade no acesso à educação para os estudantes dessas localidades, conforme disposto abaixo:
 
-I – durante o período de estiagem, estudantes, professores, pedagogos, corpo técnico- administrativo e gestores poderão ser remanejados para locais seguros, livres das intempéries, de lamaçal e de outros riscos;
+I – durante o período de estiagem, estudantes, professores, pedagogos, corpo técnico-administrativo e gestores poderão ser remanejados para locais seguros, livres das intempéries, de lamaçal e de outros riscos;
 
 II – garantia do fornecimento contínuo de água potável nas escolas, por meio de caminhões-pipa ou sistemas de captação de água da chuva, quando necessário;
 

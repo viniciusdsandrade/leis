@@ -23,8 +23,8 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 19** - Fica o Govêrno do Estado autorizado a sus - pender, nos meses de novembro e dezembro do corrente exercício, com exceção dos relativos ao prêmio de seguro, os descontos em fôlh as de pagamento de vencimentos dos servidores públicos estaduais, deg tinadas ao Montepio do Estado da Paraíba.
 
-**Art. 28** - No mês de janeiro de 1960, os referidos deg contos serão restabelecidos, não podendo o Montepio do Estado da Paraíba cobrar sôbre os mesmos nenhuma majoração, inclusive prove- niente de juros de móra.
+**Art. 28** - No mês de janeiro de 1960, os referidos deg contos serão restabelecidos, não podendo o Montepio do Estado da Paraíba cobrar sôbre os mesmos nenhuma majoração, inclusive proveniente de juros de móra.
 
-**Art. 32** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 1l de novembro de 1959; 71º da Proclanação da República. Sediò
+**Art. 32** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 1l de novembro de 1959; 71º da Proclanação da República. Sediò
 
 PUBLICADO NO D.O. DESTA LATAR Em 2/AL \_/ 19—i

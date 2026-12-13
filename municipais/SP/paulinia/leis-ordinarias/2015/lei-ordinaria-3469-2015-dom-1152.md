@@ -14,7 +14,7 @@ data_publicacao: "2015-10-21"
 fonte: "https://www.paulinia.sp.gov.br/portal/diario-oficial/ver/193"
 fonte_texto: "https://www.paulinia.sp.gov.br/uploads/a99974dfef1ae301e329db0019c61bdb2015.pdf"
 sha256_fonte: "e459569a52b2579c8ca5a3f3c056f76cf25602084ec32d6a540f3b76315117f2"
-sha256_texto: "70ef50f23a7be697d4c56e4517fe8302c91892054c7c149e9efc5fedd4155691"
+sha256_texto: "0f0bb2d98ccc493bd9b44ab1affadb74417b2c53c3dead53b037534ce330ae1b"
 baixado_em: "2026-11-15"
 ---
 
@@ -486,7 +486,7 @@ I - prioridade para atendimento das funções essenciais relacionadas à saúde 
 
 II - ampliação do acesso dos cidadãos e localidades de baixa renda aos serviços;
 
-III - geração dos recursos necessários para realização dos investimentos, objeti-vando o cumprimento das metas e objetivos do serviço, devendo a ARSPP e o Poder Concedente, sempre que solicitado pelos agentes financiadores, anuir prontamente aos contratos de financiamento necessários à realização de investimentos na concessão, de forma vinculada, e de modo a não impactar negativamente no cronograma de investimentos;
+III - geração dos recursos necessários para realização dos investimentos, objetivando o cumprimento das metas e objetivos do serviço, devendo a ARSPP e o Poder Concedente, sempre que solicitado pelos agentes financiadores, anuir prontamente aos contratos de financiamento necessários à realização de investimentos na concessão, de forma vinculada, e de modo a não impactar negativamente no cronograma de investimentos;
 
 IV - inibição do consumo supérfluo e do desperdício de recursos;
 

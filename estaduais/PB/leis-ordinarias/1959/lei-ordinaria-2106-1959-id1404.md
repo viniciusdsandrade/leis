@@ -15,13 +15,13 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DA PARAIBA LEl N. 2.106 de 8 de Maio de 1959 Fica autorizado o Govêrno do Estado a subvencionar o Gi- násio Diocesano de Isperança.
+GOVERNO DA PARAIBA LEl N. 2.106 de 8 de Maio de 1959 Fica autorizado o Govêrno do Estado a subvencionar o Ginásio Diocesano de Isperança.
 
-O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu san- ciono a seguinte Lei:
+O Governador do Estado de Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Pica o Govêrno do Istado autorizado a sub- vencionar o Ginásio Discesano de Esperança, na importância de CO.. 100.000,00 anuais.
+**Art. 1º** - Pica o Govêrno do Istado autorizado a subvencionar o Ginásio Discesano de Esperança, na importância de CO.. 100.000,00 anuais.
 
-**Art. 2º** - Para ocorrer às despesas de presente Lei , fica, ainda, o Govêrno do Estado autorizado a abrir o crédito cor- respondente para o exercício de 1959.
+**Art. 2º** - Para ocorrer às despesas de presente Lei , fica, ainda, o Govêrno do Estado autorizado a abrir o crédito correspondente para o exercício de 1959.
 
 **Art. 3º** - Tota Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Falácio do Govêrno do Estado da Faraíba, em João Peg soa, 8 de Maio de 1959; 710 de Proclamação de República. Dedio por anes
 

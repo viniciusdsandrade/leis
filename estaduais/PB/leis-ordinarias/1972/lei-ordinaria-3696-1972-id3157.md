@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 1972 , de 14 de
 
-LEI N.° 3.696 setembro Autoriza o Poder Executivo a con - trair empréstino junto a estabelecimento de crédito ostrangeiro, para os fins que espe- cifica e dá outras providôncias.
+LEI N.° 3.696 setembro Autoriza o Poder Executivo a con - trair empréstino junto a estabelecimento de crédito ostrangeiro, para os fins que especifica e dá outras providôncias.
 
-O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. le - Fica o Poder Executivo autorizado a contratar com financiadores estrangeiros, através do Banco do Es- tado da Peraíba S/A, cono Agente Financeiro do Istado, emprésti - nos externos no valor total de até US$ 10.000.000,00 (dez milhões de dólares norte-americanos) ou o seu equivalente em outras moe - das, destinados ao financianento parcial do Plano Rodoviário Esta qual, compreendendo os seguintes Projetos Prioritários:
+O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Art. le - Fica o Poder Executivo autorizado a contratar com financiadores estrangeiros, através do Banco do Estado da Peraíba S/A, cono Agente Financeiro do Istado, emprésti - nos externos no valor total de até US$ 10.000.000,00 (dez milhões de dólares norte-americanos) ou o seu equivalente em outras moe - das, destinados ao financianento parcial do Plano Rodoviário Esta qual, compreendendo os seguintes Projetos Prioritários:
 
-I - PB-55 - Sistema Rodoviário do Brejo Parai- bano-Povinentação do trecho Pirpirituba-Ba naneiras.
+I - PB-55 - Sistema Rodoviário do Brejo Paraibano-Povinentação do trecho Pirpirituba-Ba naneiras.
 
 II - FB-344 - Patos-Piancó-Itaporanga-Conceição Linite PB/PE - Implantação e pavimentação do trecho Patos-Piancó-Itaporanga.
 
@@ -35,10 +35,10 @@ a) - oferecer, se necessário, como garantia das operações a que se refere o a
 
 b) - abrir, até o linite de Cr$ 65.000.000,00 (sessenta e cinco milhoes de cruzeiros), os créditos adicionais ne cessários à utilização dos financiamentos que obtiver.
 
-**Art. 3º** - Os orçamentos gerais do Estado para os exercícios financeiros vindovros conterão dotações suficientes para a liquidação das obrigações decorrentes do contrato autoriza- do por esta Iei.
+**Art. 3º** - Os orçamentos gerais do Estado para os exercícios financeiros vindovros conterão dotações suficientes para a liquidação das obrigações decorrentes do contrato autorizado por esta Iei.
 
-**Art. 4º** - O cumprimento do disposto na presen te Iei fica condicionado à autorização do Senado Pederal para o en dividamento nela previsto e à aprovação financeira dos órgãos téc- nicos competentes do Governo Federal.
+**Art. 4º** - O cumprimento do disposto na presen te Iei fica condicionado à autorização do Senado Pederal para o en dividamento nela previsto e à aprovação financeira dos órgãos técnicos competentes do Governo Federal.
 
 **Art. 52** - O Chefe do Poder Executivo podera designar representante para assinatura do contrato de que trata a presente Lei.
 
-**Art. 62** - Revogadas as disposições em contrá- rio, esta Lei entrará en vigor na data de sua publicação. Palácio do Governo do istado da Paraíba, en João Pessoa, 14 de setembro de 1972; 848 da Proclanação da Berú - blica. emana are
+**Art. 62** - Revogadas as disposições em contrário, esta Lei entrará en vigor na data de sua publicação. Palácio do Governo do istado da Paraíba, en João Pessoa, 14 de setembro de 1972; 848 da Proclanação da Berú - blica. emana are

@@ -33,12 +33,12 @@ III - o provento básico, no caso de aposentado;
 
 IV - o triplo do soldo, no caso de militar ativo e ina tivo.
 
-**§ 29** - A base de cálculo estabelecida no parágrafo an terior não será acrescida de nenhum elemento, qualquer que seja o pretex to que o vincule ao significado de vencimento, salário, provento ou sol- do .
+**§ 29** - A base de cálculo estabelecida no parágrafo an terior não será acrescida de nenhum elemento, qualquer que seja o pretex to que o vincule ao significado de vencimento, salário, provento ou soldo .
 
-**Art. 28** - Após procedidos os cálculos do abono conce- dido por esta Lei, proceder-se-á à complementação prevista nos parágra - fos primeiro e segundo do artigo 19 da Lei n° 4.698, de 17 de maio de 1985.
+**Art. 28** - Após procedidos os cálculos do abono concedido por esta Lei, proceder-se-á à complementação prevista nos parágra - fos primeiro e segundo do artigo 19 da Lei n° 4.698, de 17 de maio de 1985.
 
 PUBLIC i: NO D. OFICIAL 1 \_TA DATA Em 09 11 / 1985 SECRET RIO DO GOVERNO
 
-**Art. 39** - Os benefícios previstos nesta Lei su jeitam-se ao desconto previdenciário e não poderão servir de ba- se-de-cálculo a nenhuma vantagem, nem se incorporam ao vencimento, salário, provento ou soldo.
+**Art. 39** - Os benefícios previstos nesta Lei su jeitam-se ao desconto previdenciário e não poderão servir de base-de-cálculo a nenhuma vantagem, nem se incorporam ao vencimento, salário, provento ou soldo.
 
-**Art. 49** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de novembro de 1985; 979 da Proclamação da Repú- blica. NELSON LEITE BRA GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Carlos Alberto Pinto Mangueira Secretário da Administração Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral
+**Art. 49** - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 08 de novembro de 1985; 979 da Proclamação da República. NELSON LEITE BRA GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Carlos Alberto Pinto Mangueira Secretário da Administração Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral

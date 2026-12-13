@@ -19,12 +19,12 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOAO PESSOA, P.B.
 
 LEI N° 191, DE 9 DE NOVEMBRO DE 1948 Restaura as antigas denomi- Joao do Cariri.
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 18** - As vilas de Caraibeiras, Aradecô • Mucuitú, do município de S. João do Carirí, voltarão a ter as suas denominações de "Caraúbas", "São José dos Cordeiros" • «Sto. André", respectivamente.
 
 **Art. 28** - A presente Lei' entrará en vigor no dia 18 de Janeiro de 1949•
 
-**Art. 38** - Revogan-se as disposições em contrá- rio• Paço da Assembléia Legislativa do Estado da Pa- raíba, en 9 de Novembro de 1948. Hariedibrisahaut PRESIDENTE Lash bricherme trante / 10 SECRETARI (28 SECRETÁRIO
+**Art. 38** - Revogan-se as disposições em contrário• Paço da Assembléia Legislativa do Estado da Paraíba, en 9 de Novembro de 1948. Hariedibrisahaut PRESIDENTE Lash bricherme trante / 10 SECRETARI (28 SECRETÁRIO
 
 PUBLICada no Diário oficial do dia de no- vem co corrente. MOREIANIA DE 46GRAICIA DGISLATIYAZ de - novarico de 2948. 1° Jecretario

@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137903
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137903/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137903"
-sha256_texto: "09bd29dedd20098a9d4eeb7e320fa85e8073456b637ee88b869ccdcf8cecc1c0"
+sha256_texto: "ad3953968dc57096ec34cbba4bfd765a2da4cdca51ce59054f0256cc730f80b3"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98085, de 1º de abril de 2024
@@ -64,7 +64,7 @@ Capítulo.
 
 Os produtos desta posição podem ser adoçados com edulcorantes sintéticos (sorbitol, por exemplo), em lugar de açúcar. Outras substâncias podem ser acrescentadas aos produtos da presente posição (amido, por exemplo), desde que não alterem a característica essencial de fruta ou de outras partes comestíveis de plantas. (grifou-se) 12. Cumpre observar que as Nesh acima reproduzidas indicam que as preparações de fruta contidas na posição NCM/SH 20.08 devem ainda manter a característica essencial de fruta. No produto em análise, é realizada uma prensagem da fruta (polpa do coco), para extrair seu suco, com o posterior processamento deste líquido por filtração, pasteurização e outros processos, retirando-se a possibilidade de classificação do produto na posição NCM/SH 20.08, já que este não mais mantém a característica essencial da fruta (sua polpa foi retirada quase completamente, apenas restando os componentes solúveis). 13. Nesse ponto, cumpre notar que a posição NCM/SH 20.09, em princípio, também poderia oferecer abrigo ao produto de que aqui se cuida, visto que compreende, entre outros, os sucos de fruta, não fermentados, sem adição de álcool, mesmo com adição de açúcar e outros edulcorantes. 14. Cabe então trazer a lume trechos das Nesh da supracitada posição, que esclarecem:
 
-Os sucos (sumos) de fruta ou de produtos hortícolas da presente posição, em geral, obtêm- se por abertura mecânica ou prensagem de fruta ou de produtos hortícolas, frescos, sãos e maduros, quer essa pressão consista - como acontece relativamente aos citros (citrinos) - numa extração por meio de máquinas denominadas “extratores”, cujo funcionamento é semelhante ao dos espremedores de uso doméstico, quer consista numa espremedura, precedida ou não de uma trituração (é o caso das maçãs) ou de um tratamento por água fria, por água quente ou por vapor (é o caso, em particular, dos tomates, das groselhas e de alguns produtos hortícolas, como a cenoura e o aipo). Os sucos (sumos) desta posição incluem também a água de coco.
+Os sucos (sumos) de fruta ou de produtos hortícolas da presente posição, em geral, obtêm-se por abertura mecânica ou prensagem de fruta ou de produtos hortícolas, frescos, sãos e maduros, quer essa pressão consista - como acontece relativamente aos citros (citrinos) - numa extração por meio de máquinas denominadas “extratores”, cujo funcionamento é semelhante ao dos espremedores de uso doméstico, quer consista numa espremedura, precedida ou não de uma trituração (é o caso das maçãs) ou de um tratamento por água fria, por água quente ou por vapor (é o caso, em particular, dos tomates, das groselhas e de alguns produtos hortícolas, como a cenoura e o aipo). Os sucos (sumos) desta posição incluem também a água de coco.
 
 Os sucos (sumos) da presente posição podem apresentar-se concentrados (congelados ou não), ou sob a forma de cristais ou em pó, desde que, nesta última forma, sejam inteiramente, ou quase inteiramente, solúveis em água. Tais produtos obtêm-se, normalmente, por processos em que intervém quer o calor, combinado ou não com o vácuo, quer o frio (liofilização).
 
@@ -76,7 +76,7 @@ Desde que não se classifiquem noutras posições da Nomenclatura, a presente po
 
 A) As preparações para utilização na alimentação humana, quer no estado em que se encontram, quer depois de tratamento (cozimento, dissolução ou ebulição em água, leite etc.).
 
-B) As preparações constituídas, inteira ou parcialmente, por substâncias alimentícias que entrem na preparação de bebidas ou de alimentos destinados ao consumo humano. Incluem- se, entre outras, nesta posição as preparações constituídas por misturas de produtos químicos (ácidos orgânicos, sais de cálcio, etc.) com substâncias alimentícias (farinhas, açúcares, leite em pó, por exemplo), para serem incorporadas em preparações alimentícias, quer como ingredientes destas preparações, quer para melhorar-lhes algumas das suas características (apresentação, conservação, etc.) (ver as Considerações Gerais do Capítulo 38).
+B) As preparações constituídas, inteira ou parcialmente, por substâncias alimentícias que entrem na preparação de bebidas ou de alimentos destinados ao consumo humano. Incluem-se, entre outras, nesta posição as preparações constituídas por misturas de produtos químicos (ácidos orgânicos, sais de cálcio, etc.) com substâncias alimentícias (farinhas, açúcares, leite em pó, por exemplo), para serem incorporadas em preparações alimentícias, quer como ingredientes destas preparações, quer para melhorar-lhes algumas das suas características (apresentação, conservação, etc.) (ver as Considerações Gerais do Capítulo 38).
 
 (grifou-se)
 

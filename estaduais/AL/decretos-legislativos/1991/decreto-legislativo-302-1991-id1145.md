@@ -17,7 +17,7 @@ baixado_em: 2026-10-15
 
 ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL
 
-DECRETO LEGISLATIVO Nº 302 de 31 de janeiro de 19 91 FIXA O SUBSIDIO, E A REPRESENTAÇÃO DO GOVERNA- DOR E DO VICE-GOVERNADOR DO ESTADO DE ALAGOAS PARA O EXERCÍCIO FINANCEIRO DE 1991.
+DECRETO LEGISLATIVO Nº 302 de 31 de janeiro de 19 91 FIXA O SUBSIDIO, E A REPRESENTAÇÃO DO GOVERNADOR E DO VICE-GOVERNADOR DO ESTADO DE ALAGOAS PARA O EXERCÍCIO FINANCEIRO DE 1991.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga o seguinte Decreto Legislativo: Art. lº - O subsídio do Governador do Estado de Alagoas é fixado em igual valor da remuneração mensal do Deputado Estadual, ex- cepcionando os valores de ajuda de custo e da remuneração por sessão extraordinária.
 
@@ -25,6 +25,6 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta
 
 **Art. 3°** do Estado de Alagoas uma Representação equivalente a 20%(vinte por cento) de sua remuneração.
 
-**Art. 49** - As despesas decorrentes com a execução deste De- creto Legislativo correrão por conta de verba própria das dotações - específicas do orçamento do Estado de Alagoas no exercício de 1991.
+**Art. 49** - As despesas decorrentes com a execução deste Decreto Legislativo correrão por conta de verba própria das dotações - específicas do orçamento do Estado de Alagoas no exercício de 1991.
 
-**Art. 50** - Este Decreto Legislativo entrará em vigor na da- ta de sua publicação, revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, er Maceió, 31 de janeiro de 1991. PRESIDENTE 1° VICE-PRESIDENTE 29 VICE-PRESIDENTE 4/Pre 238 VICE-PRESIDENTE
+**Art. 50** - Este Decreto Legislativo entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSOES DA ASSEMBLEIA LEGISLATIVA ESTADUAL, er Maceió, 31 de janeiro de 1991. PRESIDENTE 1° VICE-PRESIDENTE 29 VICE-PRESIDENTE 4/Pre 238 VICE-PRESIDENTE

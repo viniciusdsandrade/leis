@@ -21,17 +21,17 @@ LEI N° 3.899 , de 22 de de 19 77 junho Autoriza a contratação de emprés timo
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica o Governo do Estado da Paraiba autori zado a contratar empréstimos, no valor de Cr$ 70.000,000,00 (seten- ta milhões de cruzeiros), junto à Caixa Econômica Federal, através do Fundo de Apoio ao Desenvolvimento (FAS), destinado à aquisição de material e construção de estabelecimentos penais em diversas ci- dades do Estado.
+**Art. 1º** - Fica o Governo do Estado da Paraiba autori zado a contratar empréstimos, no valor de Cr$ 70.000,000,00 (setenta milhões de cruzeiros), junto à Caixa Econômica Federal, através do Fundo de Apoio ao Desenvolvimento (FAS), destinado à aquisição de material e construção de estabelecimentos penais em diversas cidades do Estado.
 
-**Art. 2º** - As condições do financiamento, no que res- peita ao desembolso, prazos de carência e amortização e forma de pa gamento, serão negociados entre o Governo do Estado e a Caixa Econô mica Federal.
+**Art. 2º** - As condições do financiamento, no que respeita ao desembolso, prazos de carência e amortização e forma de pa gamento, serão negociados entre o Governo do Estado e a Caixa Econô mica Federal.
 
-**Art. 38** - Os encargos do financiamento a ser contra- tado não poderão exceder os limites estabelecidos pelo Banco Cen - tral do Brasil para operações da espécie.
+**Art. 38** - Os encargos do financiamento a ser contratado não poderão exceder os limites estabelecidos pelo Banco Cen - tral do Brasil para operações da espécie.
 
-**Art. 49** - Para garantia do financiamento de que tra- ta a presente lei, fica autorizado o Poder Executivo a vincular quo tas do Imposto sobre Circulação de Mercadorias - I.C.M., se obriga a consignar anualmente, em seu Orçamento, durante o prazo de vigên- cia do contrato, recursos necessários à amortização do principal, ju ros e correção monetária.
+**Art. 49** - Para garantia do financiamento de que trata a presente lei, fica autorizado o Poder Executivo a vincular quo tas do Imposto sobre Circulação de Mercadorias - I.C.M., se obriga a consignar anualmente, em seu Orçamento, durante o prazo de vigência do contrato, recursos necessários à amortização do principal, ju ros e correção monetária.
 
 **Art. 59** - Para utilização dos recursos nas finalida-
 
-des previstas por esta lei, o Poder Executivo fica autorizado promover a abertura dos créditos adicionais que se fizerem neces- sários, em favor da Secretaria do Interior e Justiça.
+des previstas por esta lei, o Poder Executivo fica autorizado promover a abertura dos créditos adicionais que se fizerem necessários, em favor da Secretaria do Interior e Justiça.
 
 **Art. 69** - A administração estadual consignará nos Orçamentos dos exercícios financeiros subsequentes, as dotações necessárias ã cobertura das amortizações do principal e encargos da operação contratada.
 

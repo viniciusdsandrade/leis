@@ -23,7 +23,7 @@ LEI N° 1.671, DE 19 DE MARÇO DE1957. dos Barbeirori denta Capital.
 
 O Presidente da Assembléia fas saber que o Poder Legia lativo do Estado decreta e promilga a seguinte laia
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conca- der una subvenção mensal de (1 300,00 (tresentos cruzeiros) à socie- dade C1v1l "União dos Barbeirosa, de João Pessoa"
+**Art. 18** - Fica o Govêrno do Estado autorizado a conca- der una subvenção mensal de (1 300,00 (tresentos cruzeiros) à sociedade C1v1l "União dos Barbeirosa, de João Pessoa"
 
 **Art. 28** - A prosento lol entraré en vigor na dete sua publicação.
 

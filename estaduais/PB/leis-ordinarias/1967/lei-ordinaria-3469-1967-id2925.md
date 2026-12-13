@@ -23,7 +23,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica declarada de utilidade pública a socie dade de economia mista SANEAMENTO DA CAPITAL S/A - SANECAP, cria - da nos térmos do art. 49, da Lei 2.985, de 11 de março de 1963, e Decreto nº 4.295, de 28 de dezembro de 1966.
 
-**§ 1º** - O SANECAP gozará dos favores de desapro - priação por utilidade pública, na forma da legislação vigente, e seus ato s constitutivos e modificativos, assim como seus bens, receitas, serviços, di- reitos e operações serão isentos de quaisquer tributos estaduais.
+**§ 1º** - O SANECAP gozará dos favores de desapro - priação por utilidade pública, na forma da legislação vigente, e seus ato s constitutivos e modificativos, assim como seus bens, receitas, serviços, direitos e operações serão isentos de quaisquer tributos estaduais.
 
 **§ 2°** - As custas e emolumentos a que estiver sujei - to o SANECAP, em qualquer repartição do Estado, da administração direta ou descentralizada, inclusive as subordinadas ao Poder Judiciário, serão pagos com reduçao de 50% (cinquenta por cento).
 

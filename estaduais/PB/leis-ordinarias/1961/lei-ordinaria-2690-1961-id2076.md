@@ -23,7 +23,7 @@ o GOVERNADOR DO ESTADO DA PARA ' BA' Faço saber QU3 o Pod er Leg is lativo, dec
 
 Art . l0 - Fica criado o Município de Frei Martinho, desmembrado do Município de Picui, com séde na atual vila do mesmo nome que fica elevada à categoria de cidade.
 
-**Parágrafo único** - O ~funicipio de Frei ~~ tinho é constituido pelo s territ6rios do distrito de igual no- me , com os limites que a êste foram estabelecido s pela Le i nO . 2.211, de 11 de janeiro de 1960.
+**Parágrafo único** - O ~funicipio de Frei ~~ tinho é constituido pelo s territ6rios do distrito de igual nome , com os limites que a êste foram estabelecido s pela Le i nO . 2.211, de 11 de janeiro de 1960.
 
 - se verificarem
 

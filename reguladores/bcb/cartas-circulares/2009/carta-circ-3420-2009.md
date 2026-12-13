@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003420
 
-Divulga procedimentos e horários a serem observados, em dias espe- ciais, no âmbito do Sistema de Transferência de Reservas - STR.
+Divulga procedimentos e horários a serem observados, em dias especiais, no âmbito do Sistema de Transferência de Reservas - STR.
 
 Tendo em conta o disposto no art. 4º da Circular nº 3.100, de 28 de março de 2002 e no art. 6º da Circular nº 3.440, de 2 de março de 2009, esclarecemos que, a cada ano, serão observados os seguintes procedimentos no dia 24 de dezembro, se dia útil para fins de operações realizadas no mercado financeiro, e no último dia útil do ano:
 

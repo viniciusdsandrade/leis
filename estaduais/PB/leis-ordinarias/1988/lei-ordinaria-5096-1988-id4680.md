@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEIN . 0 5.096 , de 22 de novem bro de 19 88
 
-Recon hece de Utilid ade Públic a a As- sociaç ão dos Advog ados do Vale do Piancó - ASSADVAP.
+Recon hece de Utilid ade Públic a a Associaç ão dos Advog ados do Vale do Piancó - ASSADVAP.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

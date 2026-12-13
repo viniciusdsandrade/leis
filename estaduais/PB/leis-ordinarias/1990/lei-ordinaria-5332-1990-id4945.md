@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 LEI N.º 5. 332 , de 27 de novembro de 1990
 
-Identifica mercadorias e bens con- siderados supérfluos para efeito do dis- posto no Inciso III, do Art. 11 da Lei no 5.122, de 27 de janeiro de 1989, e dá outras providências.
+Identifica mercadorias e bens considerados supérfluos para efeito do disposto no Inciso III, do Art. 11 da Lei no 5.122, de 27 de janeiro de 1989, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei;
 
-**Art. 10** - Para efeito do disposto no inciso III,do art. 11, da Lei no 5.122, de 27 de janeiro de 1989, consideram-se mercado- rias ou bens supérfluos:
+**Art. 10** - Para efeito do disposto no inciso III,do art. 11, da Lei no 5.122, de 27 de janeiro de 1989, consideram-se mercadorias ou bens supérfluos:
 
 I - fumo, cigarro e demais artigos de tabacaria;
 
@@ -51,7 +51,7 @@ VIII - armas e munições.
 
 fWLICADÓ NO D. OPICIAL DESTA DATA .... ;JJ; li / 19!!\_\_ ~TE e v!L DO GOVERNADOR
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 10 de ja- neiro de 1991.
+**Art. 30** - Esta Lei entra em vigor na data de sua publicação, produzindo seus efeitos a partir de 10 de janeiro de 1991.
 
 PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 2 7 de novembro de 1990: 1020 da Proclamação da República.
 

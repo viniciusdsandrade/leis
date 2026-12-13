@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAÍBA de 19 41.
 
-Decreto-Lei n. 183 de 12 de Agosto Cria a função gratifica- da de Diretor do Asilo Colô nia "Getúlio Vargas". O Interventor Federal: IN- do sopausano aminete e do 1отg o 1505, o con troção DECRETA:
+Decreto-Lei n. 183 de 12 de Agosto Cria a função gratificada de Diretor do Asilo Colô nia "Getúlio Vargas". O Interventor Federal: IN- do sopausano aminete e do 1отg o 1505, o con troção DECRETA:
 
-**Art. 1º** - Fica criada a função gratificada de Diretor do Asi 10 Colônia "Getúlio Vargas, com a gratificação anual de 9:600$000 (nove contos e seiscentos mil réis), privativa da carreira de médi- co do Quadro Unico do Estado.
+**Art. 1º** - Fica criada a função gratificada de Diretor do Asi 10 Colônia "Getúlio Vargas, com a gratificação anual de 9:600$000 (nove contos e seiscentos mil réis), privativa da carreira de médico do Quadro Unico do Estado.
 
 **Art. 2°** - A despesa correspondente à criação dessa função co rerá, no corrente exercício, à conta da consignação 8414 - Leprosa rio Rio do Meio - Sub-consignação l - Manutenção.
 

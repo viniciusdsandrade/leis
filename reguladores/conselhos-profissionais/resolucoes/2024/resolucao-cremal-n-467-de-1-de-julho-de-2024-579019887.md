@@ -77,7 +77,7 @@ relatório de participação, conforme ANEXO III.
 
 **Art. 2°** A despesa com locomoção, via intermunicipal ou interestadual, será paga ao conselheiro quando o deslocamento ocorrer por veículo próprio e será ressarcida mediante requerimento e autorização do tesoureiro ou presidente (Anexo IV), desde que obedecidos os seguintes critérios:
 
-Quando o conselheiro for solicitado a utilizar meio próprio de locomoção nos deslocamentos intermunicipais ou interestaduais, entendendo- se como tal veículo particular automotor utilizado por sua conta e risco, havendo o ressarcimento de despesas com combustível, que observará o valor por quilômetro rodado, constante no inciso III, do artigo 8º desta Resolução e tendo como parâmetro a média de gastos com combustíveis e manutenção dos veículos do Conselho Federal de Medicina citados na Resolução CFM nº 2.175/2017;
+Quando o conselheiro for solicitado a utilizar meio próprio de locomoção nos deslocamentos intermunicipais ou interestaduais, entendendo-se como tal veículo particular automotor utilizado por sua conta e risco, havendo o ressarcimento de despesas com combustível, que observará o valor por quilômetro rodado, constante no inciso III, do artigo 8º desta Resolução e tendo como parâmetro a média de gastos com combustíveis e manutenção dos veículos do Conselho Federal de Medicina citados na Resolução CFM nº 2.175/2017;
 
 A distância entre os municípios de origem e destino será definida com base em informações prestadas pelo GoogleMaps (mapa eletrônico acessível na página de internet: www.google.com.br/maps);
 

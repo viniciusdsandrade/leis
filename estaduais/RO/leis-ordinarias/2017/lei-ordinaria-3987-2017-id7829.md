@@ -23,19 +23,19 @@ Deputado MAURÃO DE CARVALHO Presidente FALE/RO
 
 Assembleia Legislativa de Rondonia
 
-LEI N° 3.987, DE 2 DE MARÇO DE 2017. Dispõe sobre o desenvolvimento de pro- gramas de orientação vocacional e profis- sional em benefício dos alunos de ensino médio no Estado de Rondônia. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
+LEI N° 3.987, DE 2 DE MARÇO DE 2017. Dispõe sobre o desenvolvimento de programas de orientação vocacional e profissional em benefício dos alunos de ensino médio no Estado de Rondônia. A ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3° e 7º do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Todo estabelecimento de ensino, público ou privado, desenvolverá em bene- fício dos alunos do ensino médio programas de orientação vocacional e profissional.
+**Art. 1°.** Todo estabelecimento de ensino, público ou privado, desenvolverá em benefício dos alunos do ensino médio programas de orientação vocacional e profissional.
 
-**Art. 2°.** Os programas de orientação vocacional e profissional terão caráter extracur- ricular e interdisciplinar.
+**Art. 2°.** Os programas de orientação vocacional e profissional terão caráter extracurricular e interdisciplinar.
 
-**§ 1º.** O desenvolvimento dos programas de que trata esta Lei associarão técnicas, metodologias e atividades aptas a identificar os valores, interesses e aptidões do educan- do, de modo a permitir que um melhor conhecimento de si mesmo contribua eficazmente para a identificação da vocação profissional.
+**§ 1º.** O desenvolvimento dos programas de que trata esta Lei associarão técnicas, metodologias e atividades aptas a identificar os valores, interesses e aptidões do educando, de modo a permitir que um melhor conhecimento de si mesmo contribua eficazmente para a identificação da vocação profissional.
 
 **§ 2º.** Integrarão o conteúdo dos programas de orientação vocacional e profissional:
 
-I - o estudo do mercado de trabalho, de sua evolução e perspectivas de desenvolvi- mento;
+I - o estudo do mercado de trabalho, de sua evolução e perspectivas de desenvolvimento;
 
-II - a exposição das possibilidades de formação e qualificação profissional, com ên- fase especial na oferta de cursos gratuitos e de bolsas de estudos; e
+II - a exposição das possibilidades de formação e qualificação profissional, com ênfase especial na oferta de cursos gratuitos e de bolsas de estudos; e
 
 III - o planejamento da carreira, seus métodos e limites.
 
@@ -47,13 +47,13 @@ Cep.:. 76.801-911 69 3216.2816 www.ale.ro.gov.br STADUAIS
 
 Assembleia Legisiativa de Rondônia
 
-**Art. 4º.** A orientação vocacional e profissional será ministrada por pedagogo com habilitação em orientação educacional, por profissional com licenciatura plena e pós- graduação em orientação educacional ou por psicólogo com habilitação específica na área de orientação profissional.
+**Art. 4º.** A orientação vocacional e profissional será ministrada por pedagogo com habilitação em orientação educacional, por profissional com licenciatura plena e pós-graduação em orientação educacional ou por psicólogo com habilitação específica na área de orientação profissional.
 
-**Art. 5º.** A inclusão dos programas de orientação vocacional e profissional no projeto pedagógico do estabelecimento de ensino privado será elemento indispensável à autori- zação de funcionamento e ao reconhecimento dos seus cursos, constituindo-se, ainda, em objeto da avaliação periódica dos cursos de ensino médio.
+**Art. 5º.** A inclusão dos programas de orientação vocacional e profissional no projeto pedagógico do estabelecimento de ensino privado será elemento indispensável à autorização de funcionamento e ao reconhecimento dos seus cursos, constituindo-se, ainda, em objeto da avaliação periódica dos cursos de ensino médio.
 
 **Art. 6°.** As atividades do programa de orientação vocacional e profissional poderão ser executadas através de parcerias com as faculdades particulares e Universidade Federal do Estado de Rondônia.
 
-**Art. 7º.** O Poder Executivo regulamentará está Lei, quanto à aplicabilidade e fiscali- zação, no prazo de 60 (sessenta) dias a contar da data da publicação.
+**Art. 7º.** O Poder Executivo regulamentará está Lei, quanto à aplicabilidade e fiscalização, no prazo de 60 (sessenta) dias a contar da data da publicação.
 
 Deputado MAURAO DE CARVALHO Presidente -ALE/RO
 

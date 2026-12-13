@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR FRANC
 fonte: "https://sapl.campinas.sp.leg.br/norma/18777"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2007/18777/18777_texto_integral.pdf"
 sha256_fonte: "4f18588b37dd62f7e23eb0f973936e3892aa983e5910ed99288465c39fbef764"
-sha256_texto: "c1ddfb9624fb66e2cec5f51fb283c09bc343b238c9e9d6724d973b39d833af08"
+sha256_texto: "bef5f644e2bd5f1089ee2ee5185d006766f3fd9897eea0dd1294eeb3a68d251e"
 baixado_em: "2026-10-22"
 ---
 
@@ -35,7 +35,7 @@ III – Criar alternativas para os meses de janeiro, fevereiro e julho, consider
 
 **§2º** -..............................................................................................
 
-**§3º** - A Comissão Avaliadora será formada de acordo com o consenso geral dos membros da APTC”. “Art. 7º - Os membros da Comissão Avaliadora assistirão a todos os espetáculos e indicarão os vencedores nas diversas categorias”. “Art. 8º - O Poder Executivo juntamente com a APTC (Associação dos Profissionais de Teatro de Campinas) deverão discutir a maneira apropriada e legal para que os ingressos da campanha municipal de popularização do teatro cheguem à população com valores sempre inferiores aos cobrados nas bilheterias dos teatros municipais em temporadas normais”. “Art. 9º - Será vetada a participação de grupos infratores e de espetáculos que não atendam ao perfil da Campanha Municipal de Popularização do Teatro”. “Art. 10 - No caso de o número de filiados e interessados ultrapassar o número de datas disponíveis, passarão por uma avaliação prévia de uma comissão dando- se preferência aos espetáculos produzidos e estreados no ano anterior”. “Art. 11 - A ocupação e gerenciamento das datas disponíveis serão definidas por consenso geral dos membros da APTC.”.
+**§3º** - A Comissão Avaliadora será formada de acordo com o consenso geral dos membros da APTC”. “Art. 7º - Os membros da Comissão Avaliadora assistirão a todos os espetáculos e indicarão os vencedores nas diversas categorias”. “Art. 8º - O Poder Executivo juntamente com a APTC (Associação dos Profissionais de Teatro de Campinas) deverão discutir a maneira apropriada e legal para que os ingressos da campanha municipal de popularização do teatro cheguem à população com valores sempre inferiores aos cobrados nas bilheterias dos teatros municipais em temporadas normais”. “Art. 9º - Será vetada a participação de grupos infratores e de espetáculos que não atendam ao perfil da Campanha Municipal de Popularização do Teatro”. “Art. 10 - No caso de o número de filiados e interessados ultrapassar o número de datas disponíveis, passarão por uma avaliação prévia de uma comissão dando-se preferência aos espetáculos produzidos e estreados no ano anterior”. “Art. 11 - A ocupação e gerenciamento das datas disponíveis serão definidas por consenso geral dos membros da APTC.”.
 
 **Art. 2º** - O Poder Executivo deverá regulamentar esta lei no prazo de 30 (trinta) dias após sua publicação.
 

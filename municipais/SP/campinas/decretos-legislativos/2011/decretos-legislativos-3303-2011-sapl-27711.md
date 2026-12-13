@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/27711"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2011/27711/27711_texto_integral.pdf"
 sha256_fonte: "1ff30418c7138d4b705958367b7e91afae6f8e8e31a3285ca0e79dbc965ed550"
-sha256_texto: "6b1f50aaadf078c5cc1da2687dd6dde6b1df300ea74a085c4275d2b05f0e406e"
+sha256_texto: "ae006914426e410a0cb240998919ac3e776a88c45ec1673c88f3a31aaeac32c8"
 baixado_em: "2026-10-30"
 ---
 
@@ -25,5 +25,5 @@ DECRETO LEGISLATIVO N° 3.303, DE 20 DE JUNHO DE 2011. CONCEDE MEDALHA DE MÉRIT
 
 **Art. 2°** - Aos homenageados serão entregues medalhas, conforme especificação do artigo 17, da Resolução n° 717, de 16 de dezembro de 1999
 
-**Art. 3°** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no or- camento, suplementadas, se necessário. Art, 4° - Este Decreto Legislativo entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 22 de junho de 2011 PEDRO SERAFIM PUBLICADO NA SECRETARIA DA CÂMARA MUNICIPAL DE CAMPINAS AOS 20 DE JUNHO DE 2011. ISRAEL MAZZO DIRETOR GERAL
+**Art. 3°** - As despesas decorrentes do cumprimento deste Decreto Legislativo correrão por conta de verbas próprias da Secretaria da Câmara Municipal, consignadas no orcamento, suplementadas, se necessário. Art, 4° - Este Decreto Legislativo entra em vigor na data de sua publicação, revogadas as disposições em contrário. Campinas, 22 de junho de 2011 PEDRO SERAFIM PUBLICADO NA SECRETARIA DA CÂMARA MUNICIPAL DE CAMPINAS AOS 20 DE JUNHO DE 2011. ISRAEL MAZZO DIRETOR GERAL
 

@@ -21,7 +21,7 @@ LEI N.° 4.713 junho Reajusta vencimentos, salários, gratificações, soldos e 
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - São reajustados os níveis de retribuição dos servidores civis do Estado - ativos e inativos - de conformidade com os cri- térios desta Lei e valores mensais fixados em seus Anexos, de acordo com o seguinte detalhamento:
+**Art. 19** - São reajustados os níveis de retribuição dos servidores civis do Estado - ativos e inativos - de conformidade com os critérios desta Lei e valores mensais fixados em seus Anexos, de acordo com o seguinte detalhamento:
 
 I - o vencimento dos cargos de provimento efetivo inte grantes dos Quadros Permanentes do Serviço Civil da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça, da Corregedoria-Geral da Justiça e da Secretaria do Tribunal de Contas (Anexo I - Tabelas 1, 2, 3, 4, 5, 6, 7 e 8);
 
@@ -31,7 +31,7 @@ III - a retribuição dos cargos de provimento em comissão dos Quadros Permanen
 
 PUBLICADO NO D. OFICIAL REPUBLICADO NO D. OFICIAL DESTA DATA DESIA DATA Em ./ 19 Em /// .../ 19 SEORETARIA DO GOVERNO ECRE RI LO GOVERNO
 
-IV - o vencimento dos cargos que compõem as ca tegorias funcionais (Professor e Especialistas em Educação) do Gru- po Magistério - MAG-400, e bem assim a retribuição dos cargos de pro vimento em comissão que lhe são pertinentes (Anexo XII - Tabelas 1, 2 e 3);
+IV - o vencimento dos cargos que compõem as ca tegorias funcionais (Professor e Especialistas em Educação) do Grupo Magistério - MAG-400, e bem assim a retribuição dos cargos de pro vimento em comissão que lhe são pertinentes (Anexo XII - Tabelas 1, 2 e 3);
 
 V - o vencimento dos cargos que compõem as ca tegorias funcionais do Grupo Tributação, Arrecadação e Fiscalização - TAF-500; dos cargos de provimento efetivo de Técnico de Controle Externo e de Auxiliar de Controle Externo do Tribunal de Contas e de Técnico de Controle Interno e de Auxiliar de Controle Interno da Auditoria-Geral do Estado (Anexo XIII - Tabelas 1, 2 e 3);
 
@@ -49,7 +49,7 @@ XI - o vencimento dos cargos que integram o Quadro Suplementar do Poder Executiv
 
 XII - o valor das funções gratificadas da Secre taria do Tribunal de Justiça, da Corregedoria-Geral da Justiça e da Secretaria do Tribunal de Contas (Anexo XX - Tabelas 1, 2 e 3);
 
-XIII - os salários dos servidores da Administra- ção Direta do Poder Executivo, da Secretaria do Tribunal de Justiça, da Secretaria do Tribunal de Contas e do Quadro de Pessoal Civil da Polícia Militar, regidos pelo Direito do Trabalho (Anexo XXI - Tabe las l e 2);
+XIII - os salários dos servidores da Administração Direta do Poder Executivo, da Secretaria do Tribunal de Justiça, da Secretaria do Tribunal de Contas e do Quadro de Pessoal Civil da Polícia Militar, regidos pelo Direito do Trabalho (Anexo XXI - Tabe las l e 2);
 
 XIV - os salários dos servidores do Quadro Espe cial da Administração Direta do Poder Executivo, criado pela Lei Complementar n° 25/81 (Anexo XXII - Tabela Unica).
 
@@ -57,11 +57,11 @@ XIV - os salários dos servidores do Quadro Espe cial da Administração Direta 
 
 **§ 29** - Os servidores regidos pelo Direito do Trabalho ou que pertençam ao Quadro Especial da Lei Complementar n° 25/81 que ocupem funções para as quais se exija diploma de curso su perior terão o piso salarial mínimo em valor correspondente ao ní - vel de vencimento inicial estabelecido para as categorias funcionais do Grupo Outras Atividades de Nível Superior - ANS-900 (Anexo XV -Ta bela Unica).
 
-**Art. 28** - O soldo dos Policiais-Militares - a- tivos e inativos - fica reajustado para os valores constantes do A- nexo XXIII, obedecidos os indices de Escalonamento Vertical fixados no artigo 112, da Lei nº 4.410, de 12 de agosto de 1982.
+**Art. 28** - O soldo dos Policiais-Militares - ativos e inativos - fica reajustado para os valores constantes do A- nexo XXIII, obedecidos os indices de Escalonamento Vertical fixados no artigo 112, da Lei nº 4.410, de 12 de agosto de 1982.
 
-Parágrafo Único - A etapa Escalonada paga atu- almente em caráter especial aos Policiais-Militares, fica reduzida, em relação a cada beneficiário, à metade de seu soldo.
+Parágrafo Único - A etapa Escalonada paga atualmente em caráter especial aos Policiais-Militares, fica reduzida, em relação a cada beneficiário, à metade de seu soldo.
 
-**Art. 38** - Os proventos dos funcionários civis inativos são reajustados de acordo com o Anexo XXIV - Tabela Única, respeitados, quando for o caso, os critérios de identidade de cate- goria e/ou a equivalência de funções com os servidores em atividade, estabelecidos no § 18, do artigo 73, da Constituição do Estado da Paraiba.
+**Art. 38** - Os proventos dos funcionários civis inativos são reajustados de acordo com o Anexo XXIV - Tabela Única, respeitados, quando for o caso, os critérios de identidade de categoria e/ou a equivalência de funções com os servidores em atividade, estabelecidos no § 18, do artigo 73, da Constituição do Estado da Paraiba.
 
 **Art. 49** - A concessão de gratificação de as - sessoria especial para servidores estaduais obedecerá, em termos per centuais incidentes sobre a retribuição, aos seguintes limites: 50₴
 
@@ -73,7 +73,7 @@ III - nível DAS-5 35%
 
 IV - nivel DAS-6
 
-Parágrafo Único - Observados os limites fixa- dos no "caput" deste artigo, ficam majoradas em 100% (cem por cento) as gratificações de assessoria especial cuja concessão não tenha o- corrido em correspondência a nível próprio de retribuição.
+Parágrafo Único - Observados os limites fixados no "caput" deste artigo, ficam majoradas em 100% (cem por cento) as gratificações de assessoria especial cuja concessão não tenha ocorrido em correspondência a nível próprio de retribuição.
 
 **Art. 59** - As pensões pagas à conta do Estado são reajustadas em 100% (cem por cento).
 
@@ -83,7 +83,7 @@ Parágrafo Único - Observados os limites fixa- dos no "caput" deste artigo, fic
 
 **Art. 89** - São reajustados em 90% (noventa por cento) os valores dos níveis de vencimento das categorias funcionais que integram o Quadro de Pessoal dos Órgãos de Regime Especial insti tuídos em razão da Lei n° 4.585, de 14 de março de 1984.
 
-**Art. 99** - A Progressão Funcional dos titulares de cargos de provimento efetivo de Técnico de Controle Externo e de Auxiliar de Controle Externo do Tribunal de Contas (Anexo XIII - Ta- bela 2) e de Técnico de Controle Interno e de Auxiliar de Controle Interno da Auditoria-Geral do Estado (Anexo XIII - Tabela 3), cons- tituída de cinco (5) níveis, dar-se-á para o nível imediatamente su- ionário, à medida em que este for comple- perior ao ocupado pelo fum tando, respectivamente, 7, 14, 21 e 28 anos de serviço público.
+**Art. 99** - A Progressão Funcional dos titulares de cargos de provimento efetivo de Técnico de Controle Externo e de Auxiliar de Controle Externo do Tribunal de Contas (Anexo XIII - Tabela 2) e de Técnico de Controle Interno e de Auxiliar de Controle Interno da Auditoria-Geral do Estado (Anexo XIII - Tabela 3), constituída de cinco (5) níveis, dar-se-á para o nível imediatamente su- ionário, à medida em que este for comple- perior ao ocupado pelo fum tando, respectivamente, 7, 14, 21 e 28 anos de serviço público.
 
 **Art. 10** - A Progressão Funcional dos ocupantes de cargos de provimento efetivo do Grupo Policia Civil e Justiça - PCJ-600, constituída de cinco (5) níveis - (Anexo XIV), dar-se-á pa-
 
@@ -101,11 +101,11 @@ Parágrafo Único - A gratificação instituída no "caput" deste artigo é inco
 
 **Art. 14** - O cargo de provimento efetivo de Inspetor de Engenharia, do Quadro de Pessoal do Tribunal de Contas- na de fevereiro de 1985, passa a deno- criado pela Lei n° 4.601 minar-se Inspetor de Engenharia, simbolo TC-IE-l.
 
-**Art. 15** - O percentual financeiro de Incenti- vo à Produtividade, instituido pela Lei n° 4.384, de 14 de maio de 1982, modificada pela Lei n° 4.554, de 05 de dezembro de 1983, pas- sa a ser devido aos integrantes do Grupo Magistério, com as seguin- tes alterações:
+**Art. 15** - O percentual financeiro de Incentivo à Produtividade, instituido pela Lei n° 4.384, de 14 de maio de 1982, modificada pela Lei n° 4.554, de 05 de dezembro de 1983, passa a ser devido aos integrantes do Grupo Magistério, com as seguintes alterações:
 
 I - aos Professores - nas condições atuais in cluindo-se as férias, feriados, sábados, domingos e ponto facultati vO;
 
-II - aos Especialistas em Educação (MAG-402-8) que estiverem no efetivo exercício de suas atribuições em estabele- cimentos da rede oficial de ensino, à base de 15% (quinze por cento) do respectivo vencimento.
+II - aos Especialistas em Educação (MAG-402-8) que estiverem no efetivo exercício de suas atribuições em estabelecimentos da rede oficial de ensino, à base de 15% (quinze por cento) do respectivo vencimento.
 
 Parágrafo Único - A vantagem financeira de que trata o "caput" deste artigo a ser paga no período de férias terá por base-de-cálculo o valor percebido no mes anterior ao afastamento.
 
@@ -113,7 +113,7 @@ Parágrafo Único - A vantagem financeira de que trata o "caput" deste artigo a 
 
 Lei n° 4.268, de 28 de julho de 1981, e 23, da Lei n° 4.273, de de agosto de 1981 e demais disposições em contrário.
 
-**Art. 17** - Fica o Poder Executivo autorizado a abrir, ao Orçamento Geral do Estado, no corrente exercício financei- ro, Credito Suplementar de, até CR$ 276.500.000 (duzentos e setenta e seis bilhões e quinhentos milhões de cruzeiros), destinado a refor çar as dotações orçamentárias próprias, para suportar os encargos de- correntes desta Lei.
+**Art. 17** - Fica o Poder Executivo autorizado a abrir, ao Orçamento Geral do Estado, no corrente exercício financeiro, Credito Suplementar de, até CR$ 276.500.000 (duzentos e setenta e seis bilhões e quinhentos milhões de cruzeiros), destinado a refor çar as dotações orçamentárias próprias, para suportar os encargos decorrentes desta Lei.
 
 **Art. 18** - Esta Lei entra em vigor no dia 19 de julho de 1985. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 20 de junho de 1985; 97ª da Proclamação da República. WILSON LEITE BRAGA GOVERNADOR Pedro Adelson Guedes dos Santos Secretário das Finanças Carlos Alberto Pinto Mangueira Secretário da Administração Marcelo de Figueiredo Lopes Secretário do Planejamento e Coordenação Geral
 

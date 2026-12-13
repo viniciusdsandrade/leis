@@ -17,7 +17,7 @@ ESTADO OA PARAÍBA ASSEMBLÉIA LEGISLATIVA CASA DE EPITACÍO PESSOA
 
 DECRETO LEGISLATIVO N° 49/94
 
-Define a remuneração do Governador, Vice-Governador e Secretários de Es- tado^
+Define a remuneração do Governador, Vice-Governador e Secretários de Estado^
 
 A ASSEMBLEIA LEGISLATIVA DECRETA:
 

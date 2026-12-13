@@ -21,7 +21,7 @@ Dá nova redação ao § 2° e acrescenta o § 3° ao art. 8° da Lei Complement
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIV A DO ESTADO,
 
-Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do arti- go 42 da Constituição Estadual, promulgo a seguinte Lei Complementar:
+Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei Complementar:
 
 **Art. 1°.** O § 2° do art. 8° da Lei Complementar n° 701, de 5 de março de 2013, passa a vigorar com a seguinte redação:
 
@@ -33,7 +33,7 @@ Faço saber que a Assembleia Legislativa decretou, e Eu, nos termos do § 7° do
 
 "Art. 8° .
 
-**§ 3°.** O disposto no parágrafo anterior do presente artigo, aplica-se a todos os servi- dores públicos civis e militares do Estado de Rondônia."
+**§ 3°.** O disposto no parágrafo anterior do presente artigo, aplica-se a todos os servidores públicos civis e militares do Estado de Rondônia."
 
 **Art. 3°.** Esta Lei Complementar entra em vigor na data de sua publicação.
 

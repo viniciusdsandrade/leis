@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.710 , de 29 de de 19 85 maio Reconhece de utilidade pú blica o Grupo Espírita "CIRINEUS DO CAMINHO" com sede na cidade de Ca- jazeiras-Pb.
+LEI N.° 4.710 , de 29 de de 19 85 maio Reconhece de utilidade pú blica o Grupo Espírita "CIRINEUS DO CAMINHO" com sede na cidade de Cajazeiras-Pb.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

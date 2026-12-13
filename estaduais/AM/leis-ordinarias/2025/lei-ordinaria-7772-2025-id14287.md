@@ -575,7 +575,7 @@ II – disponibilização de recursos humanos e materiais complementares ou supl
 
 III – compartilhamento de informações e tecnologias;
 
-IV – coordenação das operações de resposta emergencial e recuperação pós- desastre.
+IV – coordenação das operações de resposta emergencial e recuperação pós-desastre.
 
 **§ 3º** As equipes enviadas em apoio deverão, sempre que a situação exigir, atuar de forma a não sobrecarregar os recursos locais do Estado ou país assistido, dispondo de meios próprios de transporte, alimentação, alojamento, equipamentos de proteção individual e outros materiais necessários para a execução de suas operações.
 

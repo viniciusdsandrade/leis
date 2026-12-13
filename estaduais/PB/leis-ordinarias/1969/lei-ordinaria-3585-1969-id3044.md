@@ -21,8 +21,8 @@ LEI N.° 3,585 , de 22 de abril de 19 69 Reconhece de utilidude pública o Giná
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica reconhecido de utilidade pú- blica o Ginásio Agrícola Assis Chateaubriand, de Lagoa Séca.
+**Art. 10** - Fica reconhecido de utilidade pública o Ginásio Agrícola Assis Chateaubriand, de Lagoa Séca.
 
-**Art. 2º** - Esta Lei entrará em vigor na da- ta de sua publicação, revogadas as disposições. Palúcio do Governo do Estado da Paruíba, em João Pessoa, 22 de abril de 1969; 810 da Proclamação da República.
+**Art. 2º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições. Palúcio do Governo do Estado da Paruíba, em João Pessoa, 22 de abril de 1969; 810 da Proclamação da República.
 
 PUBLICADO NO D C DESTA DATA Em 241\_4 1062 Teresa Almeida

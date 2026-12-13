@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/49656"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2020/49656/49656_texto_integral.pdf"
 sha256_fonte: "e4eef6983ded39b6651d29a664d6bdaad802aa26a25e800860866287e396bc18"
-sha256_texto: "59bcaa39429699007c19cc425307cd909bb361117d69c6ea4edb02d7199d7885"
+sha256_texto: "336099d86c02f8120606d2fbaeb648125634a27f89ebcd3d06060c4b1971e7d2"
 baixado_em: "2026-10-21"
 ---
 
@@ -61,7 +61,7 @@ outro que venha a substituí-lo, acompanhada da declaração constante do Anexo 
 
 **Art. 8º** A Prefeitura Municipal de Campinas poderá, a qualquer momento, proceder à análise do projeto apresentado e realizar diligências para fiscalização durante e após a execução da obra.
 
-**Art. 9º** O Alvará de Execução poderá, enquanto vigente, receber termo aditivo para que nele constem eventuais alterações de dados, ou projeto modificativo, em decorrência de alterações no projeto original, conforme o art. 25 da Lei Complementar nº 9, de 23 de dezembro de 2003, ou outra que venha a substituí- la.
+**Art. 9º** O Alvará de Execução poderá, enquanto vigente, receber termo aditivo para que nele constem eventuais alterações de dados, ou projeto modificativo, em decorrência de alterações no projeto original, conforme o art. 25 da Lei Complementar nº 9, de 23 de dezembro de 2003, ou outra que venha a substituí-la.
 
 **Art. 10.** Constatado desvio entre qualquer parâmetro construtivo determinado pelas leis urbanísticas em vigência e aqueles definidos no projeto objeto de aprovação, serão aplicadas as seguintes penalidades: I - embargo imediato da obra;
 

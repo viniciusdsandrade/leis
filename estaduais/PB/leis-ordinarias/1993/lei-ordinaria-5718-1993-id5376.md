@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 5.718 , de 25 de fevere iro de 19 93
 
-Altera dispo sitivo da Lei no 5.645 , de 28 de agosto de 1992, e dá ou- tras provid ências .
+Altera dispo sitivo da Lei no 5.645 , de 28 de agosto de 1992, e dá outras provid ências .
 
 O GOVERNADOR DO ESTAD O DA PARA ÍBA: Faço saber que o Poder Legislativo decreta e eu sancio no a seguin te Lei:
 

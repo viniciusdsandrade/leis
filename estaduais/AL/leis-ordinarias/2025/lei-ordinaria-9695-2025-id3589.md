@@ -207,7 +207,7 @@ I – o valor da hora-aula-aluno praticado pelo PRONATEC, instituído pela Lei F
 
 II – o valor de duplo cômputo de matrículas estabelecido no âmbito do FUNDEB, conforme Lei Federal nº 14.113, de 2020, com suas regulamentações específicas publicadas pelo Ministério da Educação.
 
-**§ 2º** Quando o cálculo de referência for anual e não diretamente vinculado à hora- aula-aluno, a SEDUC poderá definir, em regulamentação própria, a forma de rateio para adequação proporcional às necessidades de pagamento de parceiros e prestação de contas.
+**§ 2º** Quando o cálculo de referência for anual e não diretamente vinculado à hora-aula-aluno, a SEDUC poderá definir, em regulamentação própria, a forma de rateio para adequação proporcional às necessidades de pagamento de parceiros e prestação de contas.
 
 **Art. 27.** As ofertas de educação profissional devem atender, preferencialmente, aos estudos de demanda da SEDUC ou por esta adotados, e ser realizadas mediante a apresentação de um Plano Financeiro de Pactuação, que incluirá os custos previstos e as fontes de financiamento.
 

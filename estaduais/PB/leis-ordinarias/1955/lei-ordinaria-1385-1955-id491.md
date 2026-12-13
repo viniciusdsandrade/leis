@@ -25,6 +25,6 @@ O Governador do Estado da Paralba: Faço saber que o Poder Legislativo decreta e
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publicação e terá a vigência de dois exercícios.
 
-**Art. 3º** - Ficam revogadas as disposições em contfário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de dezembro de 1955, 672 da Proclamação da Repú- blica.
+**Art. 3º** - Ficam revogadas as disposições em contfário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 17 de dezembro de 1955, 672 da Proclamação da República.
 
 Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 21 dezembro-1955

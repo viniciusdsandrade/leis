@@ -27,7 +27,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** Fica o Poder Executivo autorizado a destinar recursos para a implantação de Programa de Utilização de Mão-de-Obra Carcerária.
 
-**Parágrafo único.** O Programa de Utilização de Mão- de-Obra Carcerária atenderá aos sentenciados do regime prisional fechado ou semi-aberto.
+**Parágrafo único.** O Programa de Utilização de Mão-de-Obra Carcerária atenderá aos sentenciados do regime prisional fechado ou semi-aberto.
 
 **Art. 2º** Para cumprir a finalidade educativa do Programa, o Poder Executivo deverá celebrar convênios com entidades e órgãos governamentais ou não-governamentais, objetivando a formação profissional e o treinamento dos sentenciados.
 

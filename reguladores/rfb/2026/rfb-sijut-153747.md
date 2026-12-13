@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/153747
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/153747/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "153747"
-sha256_texto: "15a392299631bc4ea7e146906dbd88259f7473e8e7cbc8c142358b998bf30933"
+sha256_texto: "ba76ee9fcd51526562dd20eb56e9935f04e20a5cb7a3157b9bf733fbc8396a75"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -115,7 +115,7 @@ por mais de dois artigos diferentes que, à primeira vista, são classificados e
 
 13. Quanto à exigência de que os artigos sejam apresentados em conjunto para a satisfação de uma necessidade específica ou para o exercício de uma atividade determinada, a consulente alegou, em suma, que tais artigos ajudam no processo de aprendizagem e serão manuseados com frequência durante o aprendizado, de forma conjunta ou individual.
 
-14. Assim sendo, observa-se que, conquanto os artigos em questão sejam apresentados em conjunto na maleta de alumínio, eles não serão utilizados ao mesmo tempo no exercício de uma atividade determinada, pois a aprendizagem, por si só, é um conceito amplo e pode-se afirmar que tudo que é utilizado durante o curso nas atividades práticas e teóricas destina- se à aprendizagem do aluno. No caso em exame, é certo que cada atividade específica desenvolvida
+14. Assim sendo, observa-se que, conquanto os artigos em questão sejam apresentados em conjunto na maleta de alumínio, eles não serão utilizados ao mesmo tempo no exercício de uma atividade determinada, pois a aprendizagem, por si só, é um conceito amplo e pode-se afirmar que tudo que é utilizado durante o curso nas atividades práticas e teóricas destina-se à aprendizagem do aluno. No caso em exame, é certo que cada atividade específica desenvolvida
 
 no curso não exigirá, necessariamente, a utilização de todos os artigos que compõem o conjunto acondicionado na maleta.
 

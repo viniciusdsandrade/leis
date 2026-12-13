@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/136935
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/136935/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "136935"
-sha256_texto: "a758c53f566d51ed3badb8399c889fb69fd1816efb4e0a604b39e7fefbdd0b16"
+sha256_texto: "254ef40695e932dcfcc3d227498c886a015b76a6f1b5005d8d744126c25dec57"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 59, de 26 de março de 2024
@@ -106,7 +106,7 @@ De acordo. Ao Coordenador-Geral de Tributação. Assinatura digital Assinatura d
 
 ORDEM DE INTIMAÇÃO
 
-Aprovo a presente Solução de Consulta e declaro a sua ineficácia parcial. Publique- se e divulgue-se nos termos dos arts. 43 e 44 da IN RFB nº 2.058, de 9 de dezembro de 2021. Dê-se ciência à consulente.
+Aprovo a presente Solução de Consulta e declaro a sua ineficácia parcial. Publique-se e divulgue-se nos termos dos arts. 43 e 44 da IN RFB nº 2.058, de 9 de dezembro de 2021. Dê-se ciência à consulente.
 
 Assinatura digital RODRIGO AUGUSTO VERLY DE OLIVEIRA Auditor-Fiscal da Receita Federal do Brasil Coordenador-Geral da Cosit
 

@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N.º 5.110 , de 02 de dezembro de 19 88
 
-Reconhece de Utilidade Pública o "CLUBE DA CRIANÇA GLAUCE BURITY", com sé- de na cidade de João Pessoa - Pb.
+Reconhece de Utilidade Pública o "CLUBE DA CRIANÇA GLAUCE BURITY", com séde na cidade de João Pessoa - Pb.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ Fica reconhecid o de Utilidade Pública, o "CLUBE DA CRIANÇA GLAUCE BURITY", com sede nesta Capital e dá outras provi- dências.
+Art. lQ Fica reconhecid o de Utilidade Pública, o "CLUBE DA CRIANÇA GLAUCE BURITY", com sede nesta Capital e dá outras providências.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publi- cação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. JQ - Revogam-s e as disposiçõ es em contrário .
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR SERGI
 fonte: "https://sapl.campinas.sp.leg.br/norma/25881"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2009/25881/25881_texto_integral.pdf"
 sha256_fonte: "1c70155971774f9cfee54230977c4d2d87111d5c6e00d4e7be2977ab8d79f367"
-sha256_texto: "97c0a448eca8e6f6f60e91118e4edda41b55a7759b612488bbe9535ba9c20a58"
+sha256_texto: "6667d00b1a908faa76b1e93060b58cc6b89a9faf5a59862d74bd6ca239549fa9"
 baixado_em: "2026-10-22"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e
 
 **§ 2°** - A partir desta declaração poderão estabelecer-se as bases para projetos e programas de colaboração nos diferentes campos da vida social, econômica, política, educacional e cultural nos moldes do parágrafo anterior, que se oficializarão através de convênios entre ambas as cidades.
 
-**§ 3°** - As cidades contratantes facilitarão os contatos entre as instituições comunitárias interessadas, bem como entre as empresas, órgãos oficiais e organizações não- governamentais de cada nação, competentes pelos setores objeto dos convênios.
+**§ 3°** - As cidades contratantes facilitarão os contatos entre as instituições comunitárias interessadas, bem como entre as empresas, órgãos oficiais e organizações não-governamentais de cada nação, competentes pelos setores objeto dos convênios.
 
 **Art. 2º** - Reconhecido oficialmente o título pela cidade de Cabinda, a Prefeitura Municipal de Campinas promoverá, por seus órgãos competentes, as medidas previstas no artigo anterior.
 

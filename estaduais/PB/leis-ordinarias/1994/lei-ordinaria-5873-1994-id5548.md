@@ -23,11 +23,11 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - A Orquestra Sinfônica da Paraiba - OSPB, é um órgão vinculado diretamente ao Gabinete do Secretário da Educação e Cultura, com as atribuições que lhe são conferidas nesta lei e em seu regulamento.
 
-§ lQ - A direção da OSPB caberá ao Diretor Ad- ministrativo e ao Diretor Artistice, este também incumbido das atribuições de Regente Titular.
+§ lQ - A direção da OSPB caberá ao Diretor Administrativo e ao Diretor Artistice, este também incumbido das atribuições de Regente Titular.
 
-§ 2Q - Subordinada a OSPB, funcionará a Orques- tra Sinfônica Jovem, composta de no máximo setenta (70) estudan- tes de música, contratados, na forma do art. 3Q, por dois anos , renovável por igual periodo, na condição de estagiários.
+§ 2Q - Subordinada a OSPB, funcionará a Orquestra Sinfônica Jovem, composta de no máximo setenta (70) estudantes de música, contratados, na forma do art. 3Q, por dois anos , renovável por igual periodo, na condição de estagiários.
 
-Art. 2Q - Os servidores da OSPB pertencerão ao qu~ dro permanente do Estado, na forma do Plano de Cargos e Carrei- ras do Estado da Paraiba.
+Art. 2Q - Os servidores da OSPB pertencerão ao qu~ dro permanente do Estado, na forma do Plano de Cargos e Carreiras do Estado da Paraiba.
 
 § lQ - São servidores efetivos da Orquestra Sin fônica da Paraiba os atuais ocupantes dos cargos referidos no
 

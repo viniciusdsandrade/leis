@@ -327,7 +327,7 @@ l) Esporte e lazer; e
 
 m) Trabalho.
 
-**Art. 13** A articulação intersetorial e em rede pode considerar outros setores corresponsáveis, atentando- se às necessidades apresentadas pelas pessoas com albinismo, os objetivos das ações a serem desenvolvidas, as condições dos territórios, entre outras variáveis, visando o atendimento integral de forma a contribuir para a superação de condições geradoras de iniquidade e sequelas resultantes.
+**Art. 13** A articulação intersetorial e em rede pode considerar outros setores corresponsáveis, atentando-se às necessidades apresentadas pelas pessoas com albinismo, os objetivos das ações a serem desenvolvidas, as condições dos territórios, entre outras variáveis, visando o atendimento integral de forma a contribuir para a superação de condições geradoras de iniquidade e sequelas resultantes.
 
 #### CAPÍTULO IV — DO MONITORAMENTO E AVALIAÇÃO
 

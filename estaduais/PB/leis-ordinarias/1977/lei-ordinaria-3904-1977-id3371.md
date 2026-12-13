@@ -23,6 +23,6 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 1°** - Fica denominado de Professor Crispim Coelho o Colégio Estadual de Cajazeiras.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa,14 de Julho de 1977; 89° da Proclamação da República. Farina Beniz
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa,14 de Julho de 1977; 89° da Proclamação da República. Farina Beniz
 
 PICIAL PURLICAC DESTA DATA / 12 Em

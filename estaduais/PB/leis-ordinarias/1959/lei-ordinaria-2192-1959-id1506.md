@@ -23,6 +23,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial de ( 300.000,00 (trezentos mil cruzeiros), para atender, no corrente exercício, ao pagamento de substituições n o Ministério Publico.
 
-**Art. 2º** - A presente Lei entrará en vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Istado da Paraíba, em João Pes- soa, 6 de novembro de 1959; 718 da Proclamação da República.
+**Art. 2º** - A presente Lei entrará en vigor na data de sua publicação, revogadas as disposições en contrário. Palácio do Govêrno do Istado da Paraíba, em João Pessoa, 6 de novembro de 1959; 718 da Proclamação da República.
 
 PUDLICADO NO 1O. LESTA LATA C Fm/0/11 / 1959

@@ -21,9 +21,9 @@ LEI N. 3.637 , de 10 de de 1970 dezembro Reconhece de utilidade publica o Ginás
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica reconhecida de utilidade pública o Gi- násio Comercial "Herman Lundgren" da cidade de Rio Tinto.
+**Art. 1°** - Fica reconhecida de utilidade pública o Ginásio Comercial "Herman Lundgren" da cidade de Rio Tinto.
 
-**Art. 28** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 10 de dezembro de 1970; 828 da Proclamação da República. раяз
+**Art. 28** - Esta Lei entrará em vigor na data de sua pu blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de dezembro de 1970; 828 da Proclamação da República. раяз
 
 CA BOGVN G NO D. OFICIAL 10 70
 

@@ -14,12 +14,12 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/3099/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/3099/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "3099"
-sha256_texto: "b4f887602fb707ce49cedbfcdd79f2d2cfe9c29ceccbdbb3dc2ff87b6d5151e8"
+sha256_texto: "1a911099e160555b690817bbd0e8c7b55a03d66dbf518c02d62ecf6a391d865b"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CCA nº 388, de 7 de dezembro de 1990
 
-"Autoriza, a título precário, a instalação de um Depósito Especial Alfandegados - DEA, em Ma- rechal Hermes."
+"Autoriza, a título precário, a instalação de um Depósito Especial Alfandegados - DEA, em Marechal Hermes."
 
 O COORDENADOR DO SISTEMA ADUANEIRO, no uso de suas atribuições, tendo em vista a delegação de competência contida no inciso X, item único da Portaria SRF, nº 221, de 01.04.85, e o que consta do Processo nº 10166.002213/90-94, DECLARA:
 

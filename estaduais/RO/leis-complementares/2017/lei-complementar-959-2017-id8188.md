@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 2°.** É vedado o recebimento cumulativo do vencimento básico com as verbas das rubricas 073 e 1210.
 
-**Art. 3º.** O reenquadramento dos servidores efetivos dar-se-á conforme o estabelecido no Grupo Ocupacional de Vencimentos, nas Classes e Referências do Anexo I desta Lei Complementar, computando- se o tempo de admissão no Poder Público Estadual, sendo respeitada a irredutibilidade de vencimento."
+**Art. 3º.** O reenquadramento dos servidores efetivos dar-se-á conforme o estabelecido no Grupo Ocupacional de Vencimentos, nas Classes e Referências do Anexo I desta Lei Complementar, computando-se o tempo de admissão no Poder Público Estadual, sendo respeitada a irredutibilidade de vencimento."
 
 **Art. 2°.** Ficam acrescentados à Lei Complementar n° 808, de 23 de dezembro de 2014, os artigos 4° e 5°, conforme segue: "Art. 4°. As progressões mencionadas na Tabela de Vencimentos, Classes e Referências desta Lei Complementar ocorrerão no interstício de 24 (vinte e quatro) meses.
 

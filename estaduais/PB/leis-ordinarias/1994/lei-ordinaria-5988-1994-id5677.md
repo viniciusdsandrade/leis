@@ -17,7 +17,7 @@ II GOVERNO DA PARA1BA
 
 LEI N.º s. 988 , de 06 de dezembro de 19 94
 
-Denomina de Dr. !SAIAS SILVA, o Hemo centro da Paraíba, localizado em João Pessoa - PB e dá outras provi- dências.
+Denomina de Dr. !SAIAS SILVA, o Hemo centro da Paraíba, localizado em João Pessoa - PB e dá outras providências.
 
 O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -27,7 +27,7 @@ O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. Jo - Revogam-s e as disposiçõ es em contrário .
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa,06 de dezembro de 1994; 1060 da Proclamaç ão da Repúbli- ca.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa,06 de dezembro de 1994; 1060 da Proclamaç ão da República.
 
 .J2--- c!CERO DE GOVERNADO
 

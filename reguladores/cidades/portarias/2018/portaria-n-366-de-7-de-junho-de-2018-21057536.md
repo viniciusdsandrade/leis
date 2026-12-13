@@ -581,7 +581,7 @@ d) a última parcela deve corresponder a, no mínimo, 5% (cinco por cento) do to
 
 1.7 A liberação da subvenção econômica referente à execução do Trabalho Social se dará conforme ato normativo específico.
 
-1.8 A subvenção econômica do PNHR, exclusivamente para os beneficiários finais enquadrados no Grupo 3, objetivando complementar o valor necessário a assegurar o equilíbrio econômico- financeiro das operações de financiamento devida aos Agentes Financeiros, contemplará os itens e valores a seguir especificados:
+1.8 A subvenção econômica do PNHR, exclusivamente para os beneficiários finais enquadrados no Grupo 3, objetivando complementar o valor necessário a assegurar o equilíbrio econômico-financeiro das operações de financiamento devida aos Agentes Financeiros, contemplará os itens e valores a seguir especificados:
 
 a) taxa de administração, devida mensalmente, correspondente a R$ 25,00 (vinte e cinco reais) paga à vista, em espécie, ao valor presente calculado à taxa referencial do Sistema Especial de Liquidação e Custódia (SELIC), estimada quando da aprovação e reformulação do orçamento do FGTS, no prazo da operação de financiamento, para aqueles beneficiários cuja renda bruta familiar anual esteja situada no intervalo superior a R$ 43.200,00 (quarenta e três mil e duzentos reais) e R$ 78.000,00 (setenta e oito mil reais); e
 

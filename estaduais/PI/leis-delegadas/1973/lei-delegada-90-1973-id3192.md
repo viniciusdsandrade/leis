@@ -37,7 +37,7 @@ Chefe de Serviço Distrital (2 de obras - Operações, 2 Administrativos - Finan
 
 Chefes de Serviços: De Conservação, Equipamento Rodoviário, Trânsito, Assistencia aos Municípios, Estudos e Projetos, Pro gramação e Controle, Pesquisas e Normas Técnicas, Construção, Obras de Arte e Melhor mentos, Arquite tura e Paisagismo, Orçamento, Contabilidade, Recur sos Humanos, Naterial, Coordenação auxiliar e Te souraria •
 
-8F Chefes de Seção: De Conservação Rodoviária, Conserva Patrimonial , Transporte, Segurança de Tráfego, Transporte de - Passageiros e Cargas, Telecomunicações, Estudos , Projetos, Elaboração de Programas, Controle de Pa- drões, Normas e Publicações, Programação e Métodos, Implantação, Pavimentação, Obras de arte, Melhora- mentos, Controle Orçamentário, Liquidação, Contabi lidade Financeira, Contabilidade Patrimonial, Ca dastro, Financeira de Pessoal, Desenvolvimento de Pessoal, Controle de Naterial, Protocolo, Laborató rio Central, Depósito Geral, Arquivo, Zeladoria,Re gistro de Processo, Pesquisas de Auditoria, Ofici- na Mecânica, Chefes de Residências
+8F Chefes de Seção: De Conservação Rodoviária, Conserva Patrimonial , Transporte, Segurança de Tráfego, Transporte de - Passageiros e Cargas, Telecomunicações, Estudos , Projetos, Elaboração de Programas, Controle de Padrões, Normas e Publicações, Programação e Métodos, Implantação, Pavimentação, Obras de arte, Melhoramentos, Controle Orçamentário, Liquidação, Contabi lidade Financeira, Contabilidade Patrimonial, Ca dastro, Financeira de Pessoal, Desenvolvimento de Pessoal, Controle de Naterial, Protocolo, Laborató rio Central, Depósito Geral, Arquivo, Zeladoria,Re gistro de Processo, Pesquisas de Auditoria, Oficina Mecânica, Chefes de Residências
 
 Assessor Administrativo
 
@@ -55,7 +55,7 @@ Secretério de Chefia de Distrito Rodoviário Estady al
 
 4F Secretário de Divisão 5F
 
-Chefes de Setores: Defquipamento, Material de Expedientedo Depósito ' Geral, Peças Acessório e Equipamento do Depósito ' Geral, Gasolina, Óleo Diesel, Lanternagem, Maqui - nos Operatrizes, Eletricidade, Lubrificação, Segu- rança, Serraria, Ferraria, 2 de Almoxarifado Distri tal, 2 de Oficinas Distrital
+Chefes de Setores: Defquipamento, Material de Expedientedo Depósito ' Geral, Peças Acessório e Equipamento do Depósito ' Geral, Gasolina, Óleo Diesel, Lanternagem, Maqui - nos Operatrizes, Eletricidade, Lubrificação, Segurança, Serraria, Ferraria, 2 de Almoxarifado Distri tal, 2 de Oficinas Distrital
 
 2F Encarregado de Portaria
 

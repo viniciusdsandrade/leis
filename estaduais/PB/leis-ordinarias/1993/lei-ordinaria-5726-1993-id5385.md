@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s. 726 , de 22 de abri l de 1993
 
-Reco nhece de Utili dade Públ ica o Cen- tro Evan gélic o de Assi stênc ia à Cria n- ça e ao Adol escen te e dá outr as prov i- dênc ias.
+Reco nhece de Utili dade Públ ica o Centro Evan gélic o de Assi stênc ia à Cria n- ça e ao Adol escen te e dá outr as prov i- dênc ias.
 
 O GOVERNADOR DO ESTA DO DA PAR AÍBA : Faço saber que o Pode r Legislativo decreta e eu sanci ono a segui nte Lri:
 
 **Art. 10** - Fica recon hecid a de utili dade públ ica o Cent ro Evan gélic o de Assi stênc ia à Crian ça e ao Adol escen te "CENC~' e dá outr as prov idên cias.
 
-**Art. 20** - Esta Lei entra em vigo r na data de sua pu- blica ção.
+**Art. 20** - Esta Lei entra em vigo r na data de sua publica ção.
 
 **Art. 3o** - Revo gam- se as disp osiçõ es em cont rário .
 

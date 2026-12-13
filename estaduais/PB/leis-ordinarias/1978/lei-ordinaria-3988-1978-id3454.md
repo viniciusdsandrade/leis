@@ -21,6 +21,6 @@ LEI N.° 3.988 , de 29 de maio Reconhece de Utilidade Pú blica a FUNDAÇÃO NOS
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de Utilidade Publica FUNDAÇÃO NOSSA SENHORA DA CONCEIÇÃO, da cidade de Pocinhos, com se- de na mesma cidade.
+**Art. 1º** - Fica reconhecida de Utilidade Publica FUNDAÇÃO NOSSA SENHORA DA CONCEIÇÃO, da cidade de Pocinhos, com sede na mesma cidade.
 
 **Art. 2º** - Esta Lei entrara em vigor na data da sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João maio de 1978; 909 da Proclamação da República. Pessoa, 29de atailton Cilho Enlé.

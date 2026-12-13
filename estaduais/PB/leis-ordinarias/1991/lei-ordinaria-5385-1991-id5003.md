@@ -25,7 +25,7 @@ O GOVERNA DOR DO ESTADO DA PARAÍBA: Faço saber que o Poder L e g is 1ativo dec
 
 Art. lo - Ficam criados, na Estrutura Organizac ional da Fundação de Saúde do Estado da Paraíba - FUSEP, entidade supervisio nada pela Secretari a da Saúde, os cargos de proviment o em comissão e funções gratifica - das constante s dos ANEXOS I a VII, a esta Lei.
 
-**Art. 20** - são extintos, na estrutura da Fundaç~o de Saú- de do Estado da Paraíba - FUSEP, os cargos de proviment o em comissão relacio- nados ao ANEXO VIII, a esta Lei.
+**Art. 20** - são extintos, na estrutura da Fundaç~o de Saúde do Estado da Paraíba - FUSEP, os cargos de proviment o em comissão relacionados ao ANEXO VIII, a esta Lei.
 
 **Art. 30** - Esta Lei entra em vigor na data de sua public~ çao.
 

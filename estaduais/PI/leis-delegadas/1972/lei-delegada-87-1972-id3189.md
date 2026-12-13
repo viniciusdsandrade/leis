@@ -19,9 +19,9 @@ baixado_em: 2026-10-13
 
 Lei n. Reorganiza a estrutura administrativa do Instituto de Assistência e Previdência - do Estado do Piauí (IAPEP), e da outras pro vidências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições e com fundamento no Ato Institucional n° 8, de 02 de abril de 1969 e Resolução n° 114, de 21 de março de 1972, da Assembléia - Legislativa do Estado, faz promulgar a seguinte Lei-Delegada:
 
-**Art. 1º** - Os quadros de pessoal, de cargos em comissão e de funções gra tificadas do Instituto de Assistência e Previdência do Estado do Piauí(IAPEP) são os constantes dos Anexos 1,2 e 3 com os respectivos padrões de vencimen- tos.
+**Art. 1º** - Os quadros de pessoal, de cargos em comissão e de funções gra tificadas do Instituto de Assistência e Previdência do Estado do Piauí(IAPEP) são os constantes dos Anexos 1,2 e 3 com os respectivos padrões de vencimentos.
 
-**Art. 2º** - Os cargos do atual quadro de pessoal passam a ter a denomina- ção do Anexo 5.
+**Art. 2º** - Os cargos do atual quadro de pessoal passam a ter a denominação do Anexo 5.
 
 **Art. 3º** - Com o enquadramento dos funcionários nos cargos do Anexo 1, ficam extintos os cargos do atual quadro de pessoal do IAPEP.
 

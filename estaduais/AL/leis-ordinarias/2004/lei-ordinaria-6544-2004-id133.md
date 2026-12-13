@@ -21,9 +21,9 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual d
 
 #### CAPÍTULO I DAS GENERALIDADES
 
-**Art. 1º** Esta Lei estabelece critérios e condições que asseguram aos Soldados, Ca- bos e Subtenentes da ativa da Policia Militar e Corpo de Bombeiros Militar do Estado de Ala- goas o acesso na hierarquia policial-militar mediante promoção.
+**Art. 1º** Esta Lei estabelece critérios e condições que asseguram aos Soldados, Cabos e Subtenentes da ativa da Policia Militar e Corpo de Bombeiros Militar do Estado de Alagoas o acesso na hierarquia policial-militar mediante promoção.
 
-**Parágrafo único.** A promoção a que se refere este artigo tem por finalidade básica o preenchimento de vagas pertinentes ao grau hierárquico superior, no ciclo das praças, nas graduações de Cabo e 3º Sargento; e ao preenchimento de vagas no primeiro posto do oficia- lato do Quadro de Oficiais de Administração (QOA), Especialistas em Comunicação, Músicos e Motomecanização (QOE) das respectivas corporações, com base nos efetivos fixados em lei para as diferentes qualificações militares.
+**Parágrafo único.** A promoção a que se refere este artigo tem por finalidade básica o preenchimento de vagas pertinentes ao grau hierárquico superior, no ciclo das praças, nas graduações de Cabo e 3º Sargento; e ao preenchimento de vagas no primeiro posto do oficialato do Quadro de Oficiais de Administração (QOA), Especialistas em Comunicação, Músicos e Motomecanização (QOE) das respectivas corporações, com base nos efetivos fixados em lei para as diferentes qualificações militares.
 
 **Art. 2º** O militar, em nenhuma hipótese, será promovido para o preenchimento de vagas em quadro, especialidade ou qualificação diferente da que estiver inserido.
 
@@ -37,11 +37,11 @@ III – merecimento intelectual para o Posto de 2º Tenente.
 
 #### CAPÍTULO II DAS PROMOÇÕES A SOLDADO DE SEGUNDA CLASSE, PRIMEIRA CLASSE, CABO E TERCEIRO SARGENTO
 
-Art 4º Concluso o Curso de Formação de Praça ou o Curso de Formação Comple- mentar para Praça é considerado mais antigo, para fim de aplicação desta Lei, o militar que obteve, ao final do respectivo curso, maior grau de aproveitamento intelectual em relação a seus pares, numa mesma turma.
+Art 4º Concluso o Curso de Formação de Praça ou o Curso de Formação Complementar para Praça é considerado mais antigo, para fim de aplicação desta Lei, o militar que obteve, ao final do respectivo curso, maior grau de aproveitamento intelectual em relação a seus pares, numa mesma turma.
 
 Página 1
 
-**Parágrafo único.** As disposições deste artigo não se aplicam à promoção do mili- tar a soldado de primeira classe, que será regida por comandos próprios previstos nos §§ 2º e 3º do art. 5º.
+**Parágrafo único.** As disposições deste artigo não se aplicam à promoção do militar a soldado de primeira classe, que será regida por comandos próprios previstos nos §§ 2º e 3º do art. 5º.
 
 **Art. 5º** O ingresso do militar no ciclo das praças é feito na graduação de soldado de 3ª classe, satisfeitas as exigências previstas na legislação especifica.
 
@@ -51,7 +51,7 @@ Página 1
 
 I – esteja, no mínimo, classificado na categoria de comportamento BOM;
 
-II – não esteja respondendo a processo administrativo disciplinar por falta atentató- ria ao sentimento do dever, ao decoro e ao pundonor militar;
+II – não esteja respondendo a processo administrativo disciplinar por falta atentatória ao sentimento do dever, ao decoro e ao pundonor militar;
 
 III – não esteja preso para cumprimento de sentença judicial transitada em julgado; e
 
@@ -131,23 +131,23 @@ k) não se encontrar na situação de desaparecido, extraviado ou desertor.
 
 Página 3
 
-**Parágrafo único.** O acesso ao primeiro posto no Quadro de Oficiais Especialistas Capelães e Assistentes Sociais (QOE) dar-se-á entre concursados, após conclusão com apro- veitamento em Estágio de Adaptação de Oficiais, preenchidas as demais exigências da Lei a que se refere este artigo.
+**Parágrafo único.** O acesso ao primeiro posto no Quadro de Oficiais Especialistas Capelães e Assistentes Sociais (QOE) dar-se-á entre concursados, após conclusão com aproveitamento em Estágio de Adaptação de Oficiais, preenchidas as demais exigências da Lei a que se refere este artigo.
 
 **Art. 11.** Os subtenentes pertencentes às Qualificações Militares particulares que não possuam especialidades correlatas que os habilitem ao Quadro de Oficiais Especialistas (QOE), concorrem ao ingresso no Quadro de Oficiais de Administração (QOA), em condições de igualdade com os combatentes, desde que haja concluído com aproveitamento o Curso de Habilitação de Oficiais de Administração.
 
-**Art. 12.** A matrícula no Curso de Habilitação de Oficiais será efetuada pelo critério de antiguidade, obedecidas as demais exigências da Lei que institui o Sistema de Ensino Mili- tar, respeitando o limite de vagas fixado para o respectivo curso.
+**Art. 12.** A matrícula no Curso de Habilitação de Oficiais será efetuada pelo critério de antiguidade, obedecidas as demais exigências da Lei que institui o Sistema de Ensino Militar, respeitando o limite de vagas fixado para o respectivo curso.
 
-**Parágrafo único.** Os concluintes do Curso de Habilitação de Oficiais que alcança- rem classificação dentro do número de vagas existentes no seu Quadro serão promovidos ao primeiro posto, por ato do Chefe do Executivo Estadual, na data do encerramento do curso. O acesso ao primeiro posto para os remanescentes fica condicionado à existência de vagas no Quadro, obedecida à ordem de classificação intelectual obtida no curso e demais exigências da Lei de Promoções de Oficiais e Praças.
+**Parágrafo único.** Os concluintes do Curso de Habilitação de Oficiais que alcançarem classificação dentro do número de vagas existentes no seu Quadro serão promovidos ao primeiro posto, por ato do Chefe do Executivo Estadual, na data do encerramento do curso. O acesso ao primeiro posto para os remanescentes fica condicionado à existência de vagas no Quadro, obedecida à ordem de classificação intelectual obtida no curso e demais exigências da Lei de Promoções de Oficiais e Praças.
 
 CAPITULO IV DAS DISPOSIÇÕES FINAIS
 
-**Art. 13.** Os integrantes do QOA e QOE exercerão em todos os órgãos da Corpora- ção funções de caráter burocrático e especializado que, por sua natureza, não sejam privativas de outros Quadros.
+**Art. 13.** Os integrantes do QOA e QOE exercerão em todos os órgãos da Corporação funções de caráter burocrático e especializado que, por sua natureza, não sejam privativas de outros Quadros.
 
 **Art. 14.** Os Oficiais do QOA e QOE só poderão exercer as funções específicas de seus Quadros e constantes dos Quadros de Organização da Instituição a que pertencem.
 
-**Art. 15.** Os Oficiais QOA e QOE concorrem às substituições nas funções privati- vas de seus respectivos Quadros, nos termos estabelecidos nos Quadros de Organização da Instituição Militar a que pertencem.
+**Art. 15.** Os Oficiais QOA e QOE concorrem às substituições nas funções privativas de seus respectivos Quadros, nos termos estabelecidos nos Quadros de Organização da Instituição Militar a que pertencem.
 
-**§ 1º** Excepcionalmente na carência de oficial do Quadro de Oficiais Combatentes para o exercício de função prevista no quadro de organização, esta poderá ser exercida, tem- porariamente, por Oficial do Quadro de Administração de posto correspondente ou por Subte- nente Combatente habilitado para o QOA.
+**§ 1º** Excepcionalmente na carência de oficial do Quadro de Oficiais Combatentes para o exercício de função prevista no quadro de organização, esta poderá ser exercida, temporariamente, por Oficial do Quadro de Administração de posto correspondente ou por Subtenente Combatente habilitado para o QOA.
 
 **§ 2º** Os Oficiais do QOA poderão exercer cargo de Chefia de caráter administrativo.
 
@@ -155,17 +155,17 @@ CAPITULO IV DAS DISPOSIÇÕES FINAIS
 
 Página 4
 
-**Art. 17.** De acordo com as necessidades da Instituição Militar o seu Comandante Geral poderá providenciar a matrícula de Oficiais do QOA e QOE em cursos de especializa- ção correlacionados com suas atividades profissionais.
+**Art. 17.** De acordo com as necessidades da Instituição Militar o seu Comandante Geral poderá providenciar a matrícula de Oficiais do QOA e QOE em cursos de especialização correlacionados com suas atividades profissionais.
 
 **Art. 18.** Ressalvadas as restrições expressas na presente Lei, os Oficiais do QOA e QOE têm os mesmos deveres, direitos, regalias, prerrogativas, vencimentos e vantagens dos Oficiais do Quadro de Oficiais Combatentes (QOC) de igual posto.
 
 **Art. 19.** A Polícia Militar e o Corpo de Bombeiros Militar providenciarão para que os Soldados, Cabos e Subtenentes, em tempo hábil, estejam habilitados para o acesso à nova graduação ou posto.
 
-**Art. 20.** O Curso de Formação Complementar para Praças, a critério dos coman- dantes gerais das corporações e observadas as disponibilidades de meios, poderá ser realizado no próprio órgão de lotação do militar, sob o planejamento e supervisão do órgão de ensino competente.
+**Art. 20.** O Curso de Formação Complementar para Praças, a critério dos comandantes gerais das corporações e observadas as disponibilidades de meios, poderá ser realizado no próprio órgão de lotação do militar, sob o planejamento e supervisão do órgão de ensino competente.
 
-**Parágrafo único.** O Curso de Habilitação de Oficiais, necessariamente, será reali- zado em academia de Polícia Militar ou Bombeiro Militar.
+**Parágrafo único.** O Curso de Habilitação de Oficiais, necessariamente, será realizado em academia de Polícia Militar ou Bombeiro Militar.
 
-**Art. 21.** O militar promovido nas condições estabelecidas nesta Lei, estará apto a galgar progressivamente as demais graduações e postos da sua qualificação, desde que preen- chidos os requisitos a elas inerentes.
+**Art. 21.** O militar promovido nas condições estabelecidas nesta Lei, estará apto a galgar progressivamente as demais graduações e postos da sua qualificação, desde que preenchidos os requisitos a elas inerentes.
 
 **Art. 22.** Aplicam-se aos critérios de promoção definidos nesta Lei, no que couber, as disposições contidas na Lei nº 6.514, de 23 de setembro de 2004.
 
@@ -181,9 +181,9 @@ VI – (...)
 
 a) Curso de Formação de Praças ou equivalente – 3º Sargento e 2º Sargento; (...)
 
-**§ 3º** Para efeito de aplicação da alínea "a" do inciso VI deste artigo, são equivalen- tes os Cursos de Formação de Sargentos, de Formação de Praças e Complementar de Formação para Praças.
+**§ 3º** Para efeito de aplicação da alínea "a" do inciso VI deste artigo, são equivalentes os Cursos de Formação de Sargentos, de Formação de Praças e Complementar de Formação para Praças.
 
-**Art. 37.** Os dispositivos desta Lei aplicam-se aos Aspirantes a Oficial, aos Soldados e Cabos, no que lhes for pertinente, resguardadas disposições contidas em Leis es- pecíficas.”
+**Art. 37.** Os dispositivos desta Lei aplicam-se aos Aspirantes a Oficial, aos Soldados e Cabos, no que lhes for pertinente, resguardadas disposições contidas em Leis específicas.”
 
 Página 5
 
@@ -199,7 +199,7 @@ IV – ingresso na nova Qualificação como mais moderno na graduação.
 
 **§ 1º** Fica vedada a mudança de Qualificação Combatente para qualquer outra, em graduação superior a Soldado de 1ª Classe.
 
-**§ 2º** A mudança de Qualificação de que trata este artigo só será permitida uma úni- ca vez.
+**§ 2º** A mudança de Qualificação de que trata este artigo só será permitida uma única vez.
 
 Art 25. As disposições desta norma aplicam-se, igualmente, aos militares músicos.
 

@@ -3884,7 +3884,7 @@
     },
     {
       "path": "federal/decretos/1968/dec-63284-1968-09-26.md",
-      "sha256_md": "7b4add804deec33dac0332c06df65bf147c7c409b5d0d39f4142f16c4c009244",
+      "sha256_md": "c750733aa4ef290a7bc58c75f9a2fc0934b5df14735cec69a0051531e1be9aeb",
       "estado": "objeto_proprio_ausente_na_transcricao",
       "motivo": "Aprovação própria aponta suplemento; fonte e MD terminam no fecho/assinaturas/notas/rótulo sem texto, tabela ou conteúdo visual do objeto. Rótulo/link não é suplemento transcrito.",
       "evidencia": {
@@ -12956,7 +12956,7 @@
     },
     {
       "path": "federal/decretos/1973/dec-73298-1973-12-12.md",
-      "sha256_md": "be59c3ffe2b15c9b39e973acd323d218cf61b051317c5d5972c20a5af08f4dd3",
+      "sha256_md": "b4f3ece1c88c8eb156e76bedd70a8884d83b2991e9e4a9efee0915493fecd973",
       "estado": "suplemento_ausente_na_transcricao",
       "motivo": "Suplemento próprio referido pelo decreto ausente da transcrição: somente fecho, assinaturas, nota ou rótulo/link vazio, sem corpo do objeto.",
       "evidencia": {
@@ -148178,7 +148178,7 @@
     },
     {
       "path": "federal/decretos/1948/dec-25890-1948-12-01.md",
-      "sha256_md": "64929e6915ada9073b7cace7229ded7dabe7774ed900ade0257163c075c6072d",
+      "sha256_md": "02485cc5867c39bf07268bcb87621711e35fe60d152e14541f0f817872b17cb3",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -148466,7 +148466,7 @@
     },
     {
       "path": "federal/decretos/1917/dec-12374-1917-01-17.md",
-      "sha256_md": "e6784d56717a9fe525008d10e03c91b9823e5c0e7c96b46d5779cda1ede0d9c3",
+      "sha256_md": "0c4c05b99bde2d5418bfe51abcef3fae8def33f54580718e9b1a99d7368a7098",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -148718,7 +148718,7 @@
     },
     {
       "path": "federal/decretos/1955/dec-37215-1955-04-23.md",
-      "sha256_md": "92751432caed3cbb822ea17fb2aabffb00edc614a4c6309ee29db15a5647d4b7",
+      "sha256_md": "89e0a364c8541942dec55451d5fb25aa89d40329f6b5a566599e10f34369e83b",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -149510,7 +149510,7 @@
     },
     {
       "path": "federal/decretos/1954/dec-35246-1954-03-24.md",
-      "sha256_md": "9c94f8dcdb3138b8694c38562bdb9fc7144e3717673ca8dc19bb2db00c6b24a7",
+      "sha256_md": "a0fd8ce103c4769e0bbd8c98b62d0440df15bc3f95c92fa7d759911a236237cc",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -149888,7 +149888,7 @@
     },
     {
       "path": "federal/decretos/1947/dec-23094-1947-05-27.md",
-      "sha256_md": "f35f7db46800c011f5e6b1195aa90a9eb1a89a411a2f5ee1c002f9e22f8a75c8",
+      "sha256_md": "c31da53ff15be9ccd0187eb2ba080c3f6ba918746ff13fbc3a20fd4836833f20",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -149906,7 +149906,7 @@
     },
     {
       "path": "federal/decretos/1893/dec-1530-1893-08-30.md",
-      "sha256_md": "fe70de733e717f5f11ebc0842d68329ca4f01476c213d12b4889df9ba421d7f5",
+      "sha256_md": "0ca2489dfe43e034d806be58c20256866d11b366bc6ee075c80a349bc89f9c7e",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -149996,7 +149996,7 @@
     },
     {
       "path": "federal/decretos/1940/dec-5847-1940-06-22.md",
-      "sha256_md": "3903284150017bf452562623702d4769464aec28ea2aaaf0234e197b8bcf051e",
+      "sha256_md": "78fc1ce0b1d6a8c0db6103b56972f93be30617d438852bbe5cd87ef9bff99c0a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -150104,7 +150104,7 @@
     },
     {
       "path": "federal/decretos/1911/dec-8736-1911-05-25.md",
-      "sha256_md": "ececc68d538ce11b363ed6ff4f0637080c7fad8af3317fa352708905f1970ab7",
+      "sha256_md": "de5f3126d2b8459f474cd6e885ee909066b4b07460e24ab6e44044ca16201a40",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -150140,7 +150140,7 @@
     },
     {
       "path": "federal/decretos/1944/dec-17136-1944-11-13.md",
-      "sha256_md": "12183f9a574e866a64bf0d3273215060c2dcc5aa1d7296f250ce1dd9ff3123c3",
+      "sha256_md": "a154e6a3e982b56bf72a0cc0eca68f6604cb931b982ebcde49641aff8fa4f579",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -150158,7 +150158,7 @@
     },
     {
       "path": "federal/decretos/1932/dec-21141-1932-03-10.md",
-      "sha256_md": "d73213ac85df037d817460330259588d1171d69179f69316fd91ae9dc1ae2adb",
+      "sha256_md": "698bca70f1eb7ae6f49ad9c6d955f12a78962b422600e3e910175e095ca3cec8",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -150392,7 +150392,7 @@
     },
     {
       "path": "federal/decretos/1921/dec-15230-1921-12-31.md",
-      "sha256_md": "79263be2445d8126c39cae44f9c05f4968ce892487f63198ce5dfb39e2636391",
+      "sha256_md": "06a15e808c66ca7357836cbd8c36f034e1aa337220b5e053802768b97ad9f827",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -150428,7 +150428,7 @@
     },
     {
       "path": "federal/decretos/1914/dec-10991-1914-07-15.md",
-      "sha256_md": "bb0b76f8cf2d21e6a8c0f8af2605d1d386042f0c9c7ba2c1d55464121ca27540",
+      "sha256_md": "02ab9da3d6a4bd70a2973e24eba905bfbe32a3e03853069633a869cee2b7f390",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -150752,7 +150752,7 @@
     },
     {
       "path": "federal/decretos/1953/dec-34008-1953-09-30.md",
-      "sha256_md": "2314d6482bbdc910d8d6eb2d1ba4c2963f6ac0a46a4ecb309865ad63a9f9c6b9",
+      "sha256_md": "39bd45316f13632bc77142aba768328e55fad93d47988a93e9693cdea3b492ec",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -151004,7 +151004,7 @@
     },
     {
       "path": "federal/decretos/1934/dec-73-1934-09-28.md",
-      "sha256_md": "40f7db75107521827499d2f555882a3cbdc0900ad66785cbde84335ceca71316",
+      "sha256_md": "4a4918fde4c00fec618c0d882d6f01171d21c7f5b1ea6a9b30a7b5ef3c21b6f0",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -151058,7 +151058,7 @@
     },
     {
       "path": "federal/decretos/1897/dec-2573-1897-08-03.md",
-      "sha256_md": "557a256e60be225846ede2b3b9ff6236ab90658c5ff6bbbd027dbb3be76ced16",
+      "sha256_md": "be9f14aa618c2a1f220ab7d488d537aea289838b1995ffab576580f9f263e2f1",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -151076,7 +151076,7 @@
     },
     {
       "path": "federal/decretos/1931/dec-19962-1931-05-08.md",
-      "sha256_md": "c34ddadf3f57b3b37433f5b796522e6c85e1849228f99b9c7e9cfcddcaebd1d9",
+      "sha256_md": "a85356b8b9b9c20a56155ac840cc31592051696641478a06932ab2369ecbf7af",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -151112,7 +151112,7 @@
     },
     {
       "path": "federal/decretos/1942/dec-10118-1942-07-31.md",
-      "sha256_md": "a4b2352240e80e438c2fdaca0137ee0d5cc8d3d9a4c01e9ac5e53db893368e80",
+      "sha256_md": "e9846c471ac91bacff8f1e0008d4b5a30af5cd03e8e10a8e864ed190f9450fdc",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -151364,7 +151364,7 @@
     },
     {
       "path": "federal/decretos/1953/dec-34240-1953-10-15.md",
-      "sha256_md": "91759ae41b483652098157419a8039abc1d12d64b50981739c9ddfa774be6437",
+      "sha256_md": "dfd08e0835a2273ab8043ce8414608c152729be652cb78ab3b5670f2ec2e4dea",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -152120,7 +152120,7 @@
     },
     {
       "path": "federal/decretos/1931/dec-20775-1931-12-11.md",
-      "sha256_md": "69584e746348596b1e6baa4321e7a368af9e4e3d9d0ac3c0348c5e4146f7d0e9",
+      "sha256_md": "3c5f02636c2a684661ae62c866f344a261045704bb8a1d57892eb640911353b7",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -152138,7 +152138,7 @@
     },
     {
       "path": "federal/decretos/1897/dec-2464-1897-02-17.md",
-      "sha256_md": "0f2cdde053d31a4198f5465072fc382b2fd30926ad41176d9020b26f655497de",
+      "sha256_md": "38139252f858e6dce6a4ef6cc28dd6a442156eddbd811762e7f5a1ee7b98acab",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -152228,7 +152228,7 @@
     },
     {
       "path": "federal/decretos/1948/dec-24876-1948-04-26.md",
-      "sha256_md": "abc92046a162673ff4708318d0b04ba380f82118ad4d5bdec1b6afcdb7b01280",
+      "sha256_md": "64531b00efb3dbc975aad4a4d1f0fb4ed20a92b219e60dfb78b1bca392265385",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -152246,7 +152246,7 @@
     },
     {
       "path": "federal/decretos/1948/dec-25070-1948-06-08.md",
-      "sha256_md": "75eb9dda549a4a008d88095fbdafbcef8b49cd6d3f4bb3b129c442b9a450c254",
+      "sha256_md": "08da31d42b5218b3ffba62bffa4553c0e44447f70054c7d608f8951af8303b02",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -152300,7 +152300,7 @@
     },
     {
       "path": "federal/decretos/1915/dec-11820-1915-12-15.md",
-      "sha256_md": "3cf13fd8de6144402361747e144564aaaff95ab1db1071084d81f412476d82b7",
+      "sha256_md": "33a401a2439fc12e889d351ec28e58548d77cb77b64f71c51c7e68379bbfaec2",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -152318,7 +152318,7 @@
     },
     {
       "path": "federal/decretos/1940/dec-5543-1940-04-25.md",
-      "sha256_md": "7f5739bf48133c613d97721652744f00b03562a280511085149b5110a21434bf",
+      "sha256_md": "8709bc81c6b0b696dc37975769d03fd8d7f3eac0fd4b0ce7cc0294467c40ee59",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -152462,7 +152462,7 @@
     },
     {
       "path": "federal/decretos/1944/dec-17377-1944-12-16.md",
-      "sha256_md": "f7f8f6634896be32240f1f7d54e7aab77ae56f5a5f74f40f77df9aa868a937e8",
+      "sha256_md": "3d6bd95d24343acf228ac9354c7eb329fa97c54df6fc4ca40602801c9d83533a",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -152516,7 +152516,7 @@
     },
     {
       "path": "federal/decretos/1932/dec-22262-1932-12-26.md",
-      "sha256_md": "58f760145bd8878eb50605b57e99c40b0ca2faa796ce141d4faebdea6330834e",
+      "sha256_md": "b44ee045191de0ec0c4dafc51455093ee628141fcab6a6403dec33d37af33728",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -152606,7 +152606,7 @@
     },
     {
       "path": "federal/decretos/1960/dec-48945-1960-09-14.md",
-      "sha256_md": "92fcee4b665f72879ce3ae497a6d96fbe21cf7c22499854f029d06a503795b02",
+      "sha256_md": "439d86e7d13938f2ff4bb17a151db5aefb30e177669fd5fc5ec83e3ceafacebb",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -152660,7 +152660,7 @@
     },
     {
       "path": "federal/decretos/1914/dec-10788-1914-02-25.md",
-      "sha256_md": "7794c8748f2b91bdb893f63ae14e6859008bdd0a70cd9992eac7926df0a670d3",
+      "sha256_md": "9f431aebcf5db042b645e25a0f2667fa2ac5297a7875accc0b6f15864117c119",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem (traço ou chave de tabela, figura ou quadro escaneado): o arquivo traz o texto sem ela.",
       "evidencia": {

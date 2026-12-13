@@ -29,7 +29,7 @@ $ 2e Poderá ter reforço sobre a orientação e [reinamento nas consultas de ac
 
 Art. 2g A ministração do procedimento deveráser feita pdr profissionais da saúde, com qualificação conteúdo e carga horária mínima definida.
 
-Art. 3e Deve ser afixada, em local visível para o l)úblico em geral, cartaz com a informação sobre a realização de orientação e treinamento da manobra de Heimlich (manobra de desengasgo) e prevenção de morte s.úbta de recém- nascidos durante o pós-natal em todas as unidades de saúde pút:laicae privada do estado
+Art. 3e Deve ser afixada, em local visível para o l)úblico em geral, cartaz com a informação sobre a realização de orientação e treinamento da manobra de Heimlich (manobra de desengasgo) e prevenção de morte s.úbta de recém-nascidos durante o pós-natal em todas as unidades de saúde pút:laicae privada do estado
 
 Art. 4e O Poder Executivo regulamentará esta Lei no clue couber
 

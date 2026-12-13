@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 22 de de 19 76
 
-LEI N.° 3.849 junho Autoriza doação de imóvel ao Ministério da Saúde e dã ou- tras providências.
+LEI N.° 3.849 junho Autoriza doação de imóvel ao Ministério da Saúde e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica o Poder Executivo autorizado a doar ao Ministério da Saúde um terreno com 8.831 (oito mil oitocentos e trinta e um metros quadrados) de área, situado na Rua Geraldo Von Sohsten, com 77,50 metros na frente e 53,50 metros nos fundos, por 136,00 metros do lado esquerdo e 130,00 metros do lado direito, nes ta Capital, confrontando-se ao Sul com a Rua Prof. Geraldo Von Sohs ten; ao Norte, com a Colônia "Juliano Moreira"; a Oeste, com o Ins- tituto de Pesos e Medidas e Colônia "Juliano Moreira" e a Leste, com a Rua Projetada para construção do edificio-sede dos Orgãos do Mi- nistério da Saúde.
+**Art. 1º** - Fica o Poder Executivo autorizado a doar ao Ministério da Saúde um terreno com 8.831 (oito mil oitocentos e trinta e um metros quadrados) de área, situado na Rua Geraldo Von Sohsten, com 77,50 metros na frente e 53,50 metros nos fundos, por 136,00 metros do lado esquerdo e 130,00 metros do lado direito, nes ta Capital, confrontando-se ao Sul com a Rua Prof. Geraldo Von Sohs ten; ao Norte, com a Colônia "Juliano Moreira"; a Oeste, com o Instituto de Pesos e Medidas e Colônia "Juliano Moreira" e a Leste, com a Rua Projetada para construção do edificio-sede dos Orgãos do Ministério da Saúde.
 
 **Art. 2º** - O imóvel de que trata este artigo reverte ra, automaticamente, ao patrimônio do Estado se, no prazo de 2 (dois) anos, não for realizada a obra a que se destina, inexistindo para o beneficiário qualquer direito à reclamação ou indenização.
 

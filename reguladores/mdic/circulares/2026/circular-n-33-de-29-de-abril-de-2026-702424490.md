@@ -786,7 +786,7 @@ j) X = US$ 36.926,54/t
 
 144\. Em relação à energia elétrica, primeiramente, foi levantado o preço na Indonésia de 0,073 US$/KWh no endereço eletrônico www.GlobalPetrolPrices.com.
 
-145\. Para se definir o consumo de energia por tonelada de aço LQ grau 201, 304, 316, 310, 410 e 420 produzido pela usina, adotou- se o índice de consumo médio de energia nos 4 trimestres de P5 e em cada estágio de produção da peticionária, de modo a se ter o consumo em kWh/t de aço produzido.
+145\. Para se definir o consumo de energia por tonelada de aço LQ grau 201, 304, 316, 310, 410 e 420 produzido pela usina, adotou-se o índice de consumo médio de energia nos 4 trimestres de P5 e em cada estágio de produção da peticionária, de modo a se ter o consumo em kWh/t de aço produzido.
 
 146\. Deve-se notar que, da mesma forma que no caso de matérias-primas, o desempenho energético das plantas siderúrgicas tende a ser estável, com oscilações insignificantes ao longo do tempo. Desta maneira, o consumo de energia elétrica será estendido para todos os países investigados.
 
@@ -1144,7 +1144,7 @@ j) X = US$ 36.926,54/t.
 
 186\. Em relação à energia elétrica, primeiramente foi levantado o preço na Índia de 0,129 US$/KWh no endereço eletrônico www.GlobalPetrolPrices.com.
 
-187\. Para se definir o consumo de energia por tonelada de aço LQ grau 201, 304, 316, 310, 410 e 420 produzido pela usina, adotou- se o índice de consumo médio de energia nos 4 trimestres de P5 e em cada estágio de produção da peticionária, de modo a se ter o consumo em kWh/t de aço produzido.
+187\. Para se definir o consumo de energia por tonelada de aço LQ grau 201, 304, 316, 310, 410 e 420 produzido pela usina, adotou-se o índice de consumo médio de energia nos 4 trimestres de P5 e em cada estágio de produção da peticionária, de modo a se ter o consumo em kWh/t de aço produzido.
 
 188\. Deve-se notar que, da mesma forma que no caso de matérias-primas, o desempenho energético das plantas siderúrgicas tende a ser estável, com oscilações insignificantes ao longo do tempo. Desta maneira, o consumo de energia elétrica será estendido para todos os países investigados.
 

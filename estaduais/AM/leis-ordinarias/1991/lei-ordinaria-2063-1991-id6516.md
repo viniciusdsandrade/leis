@@ -21,7 +21,7 @@ CONSIDERA de Utilidade Pública a Associação Conselho Comunitário Jerusalém 
 
 Art. 1º- Fica considerado de Utilidade Pública a ASSOCIACÃO CONSELHO COMUNITÁRIO JERUSALÉM, com sede e foro na cidade de Manaus, capital do Estado do Amazonas.
 
-Parágrafo Único - Incumbe à Secretaria de Estado de Jus-tiça o exame da documentação a que se refere a Lei nº86, de 04 de dezembro de 1963, alterada pela Lei nº 15 de 01 de agosto de 1 986. MLMF:.
+Parágrafo Único - Incumbe à Secretaria de Estado de Justiça o exame da documentação a que se refere a Lei nº86, de 04 de dezembro de 1963, alterada pela Lei nº 15 de 01 de agosto de 1 986. MLMF:.
 
 **Art. 2º** - Revogam-se as disposições em contrário.
 

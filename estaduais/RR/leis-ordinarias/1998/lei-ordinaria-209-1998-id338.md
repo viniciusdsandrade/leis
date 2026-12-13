@@ -131,7 +131,7 @@ b) proibição de saída de animais ou produtos de origem animal;
 
 c) proibição da saída de materiais que constituam riscos de difusão da doença;
 
-d) emissão de laudo de registro da existência de doença, podendo estender- se à área perifocal;
+d) emissão de laudo de registro da existência de doença, podendo estender-se à área perifocal;
 
 e) publicação ou declaração oficial de infecção;
 

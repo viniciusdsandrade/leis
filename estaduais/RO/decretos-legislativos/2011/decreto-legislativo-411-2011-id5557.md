@@ -17,10 +17,10 @@ baixado_em: 2026-10-15
 
 Autor Lep Webrai D. O. 148 de 21/11 12011 Assembleia Legislativa do Estado de Rondônia.
 
-DECRETO LEGISLATIVO N° 411, DE 9 DE NOVEMBRO DE 2011. Concede a Medalha do Mérito Le- gislativo ao Senhor Sargento da Polícia Militar Cláudio Ferreira Machado.
+DECRETO LEGISLATIVO N° 411, DE 9 DE NOVEMBRO DE 2011. Concede a Medalha do Mérito Legislativo ao Senhor Sargento da Polícia Militar Cláudio Ferreira Machado.
 
-O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, pro- mulga o seguinte Decreto Legislativo:
+O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do inciso IX do § 1° do artigo 14 do Regimento Interno, promulga o seguinte Decreto Legislativo:
 
-**Art. 1°.** Fica concedida a Medalha do Mérito Legislativo ao Senhor Sargento da Po- lícia Militar, CLÁUDIO FERREIRA MACHADO, pelos relevantes serviços prestados ao Estado de Rondônia.
+**Art. 1°.** Fica concedida a Medalha do Mérito Legislativo ao Senhor Sargento da Polícia Militar, CLÁUDIO FERREIRA MACHADO, pelos relevantes serviços prestados ao Estado de Rondônia.
 
 **Art. 2°.** Este Decreto Legislativo entra em vigor na data de sua publjeação. ASSEMBLEIA LEGISLATIVA, 9 de novembro de 2011. você Deputado VALTER ARAUJO Presidente - ALE/RO Rua Major Amarantes, 390 - Arigolândia - Porto Velho - RO CEP: 76.801-911 / Fone: 69 3216 - 2800 / 3216 - 2824 | Site: www.ale.ro.gov.br

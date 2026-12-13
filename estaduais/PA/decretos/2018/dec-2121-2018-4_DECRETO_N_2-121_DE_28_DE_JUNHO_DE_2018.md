@@ -136,7 +136,7 @@ II - bens que atendam às exigências técnicas e de qualidade da administraçã
 
 **§ 6º** Na pré-qualificação aberta de produtos, poderá ser exigida a comprovação de qualidade.
 
-**§ 7º** É obrigatória a divulgação dos produtos e dos interessados que forem pré- qualificados.
+**§ 7º** É obrigatória a divulgação dos produtos e dos interessados que forem pré-qualificados.
 
 ##### Seção II Do Cadastramento
 

@@ -57,7 +57,7 @@ Parágrafo Único - Caso o Governador do Estado não efetive a nomeação do Pro
 
 **Art. 7º** - As eleições para a formação da lista tríplice serão realizadas no primeiro dia útil do mês de dezembro dos anos pares.
 
-**Art. 8º** - O Procurador Geral de Justiça em seus impedi-mentos e ausências temporários, bem como no caso de vacância do cargo até o seu provimento, será substituído, automaticamente, por Procurador de Justiça por ele designado, dentre os membros do Colégio de Procuradores.
+**Art. 8º** - O Procurador Geral de Justiça em seus impedimentos e ausências temporários, bem como no caso de vacância do cargo até o seu provimento, será substituído, automaticamente, por Procurador de Justiça por ele designado, dentre os membros do Colégio de Procuradores.
 
 **Art. 9º** - A destituição do Procurador Geral de Justiça far-se-á na forma do disposto no Art. 128, § 4º da Constituição Federal e parágrafo único, do Art. 87, da Constituição Estadual.
 

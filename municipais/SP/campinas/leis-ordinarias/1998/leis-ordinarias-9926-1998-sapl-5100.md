@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR ANTON
 fonte: "https://sapl.campinas.sp.leg.br/norma/5100"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1998/5100/5100_texto_integral.pdf"
 sha256_fonte: "24702e2a6aecf886d03d3eb1098e2de8f25db47147f4a1d9f2a4dc31374b8de1"
-sha256_texto: "af282454f9684050e42e48aac3f5f141d47e5dc5bff6581e551db78a41f7e219"
+sha256_texto: "dad0e36dc274ec1a1ec39a955f00156de6c7d6e15bc479890512bdbf71cef513"
 baixado_em: "2026-10-30"
 ---
 
@@ -75,7 +75,7 @@ c) No interior de cemitérios;
 
 d) Nas caixas de correios, de alarme de incêndio e coletoras de lixo;
 
-e) Nas guias de calçamento, nos passeios e revestimentos de logradouros públicos, nas escadarias de edifícios, próprios públicos e particulares, excetuando- se os casos permitidos em leis especiais;
+e) Nas guias de calçamento, nos passeios e revestimentos de logradouros públicos, nas escadarias de edifícios, próprios públicos e particulares, excetuando-se os casos permitidos em leis especiais;
 
 f) Quando, por qualquer forma, prejudicarem a areação ou ensolação do prédio em que estiverem colocados;
 

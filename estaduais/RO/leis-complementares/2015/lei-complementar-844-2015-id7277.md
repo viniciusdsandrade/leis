@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI COMPLEMENTAR N. 844 , DE 27 DE NOVEMBRO DE 2015. Altera a Lei Complementar n. 220, de 28 de dezembro de 1999, que "Cria o Conselho Estadual de Desenvol- vimento Rural de Rondônia, e dá outras providências."
+LEI COMPLEMENTAR N. 844 , DE 27 DE NOVEMBRO DE 2015. Altera a Lei Complementar n. 220, de 28 de dezembro de 1999, que "Cria o Conselho Estadual de Desenvolvimento Rural de Rondônia, e dá outras providências."
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei Complementar:
 
-**Art. 1°.** Os artigos 1°, 2°, 3°, 4°, 5°, 5°-A, 6° e 7°, da Lei Complementar n. 220, de 28 de dezembro de 1999, que "Cria o Conselho Estadual de Desenvolvimento Rural de Rondônia, e dá outras providenci- asẠạ passam ter a seguinte redação: "Art. 1°. Fica criado o Conselho Estadual de Desenvolvimento Rural Sustentável - CEDRS, órgão colegiado integrante da estrutura organizacional da Secretaria de Estado da Agricultura - SEAGRI, cujo Presidente e Vice-Presidente, respectivamente, são o Secretário de Estado da Agricultura e o Secretário Adjunto, a fim de promover, em consonância com programas e políticas do Governo Federal, que visam o desenvolvimento rural sustentável do Estado, o fortalecimento da agricultura familiar, o acesso à terra e à diversificação das economias rurais, integrado pelos seguintes órgãos públicos, ou os que vierem lhe su- ceder, e entidades civis:
+**Art. 1°.** Os artigos 1°, 2°, 3°, 4°, 5°, 5°-A, 6° e 7°, da Lei Complementar n. 220, de 28 de dezembro de 1999, que "Cria o Conselho Estadual de Desenvolvimento Rural de Rondônia, e dá outras providenci- asẠạ passam ter a seguinte redação: "Art. 1°. Fica criado o Conselho Estadual de Desenvolvimento Rural Sustentável - CEDRS, órgão colegiado integrante da estrutura organizacional da Secretaria de Estado da Agricultura - SEAGRI, cujo Presidente e Vice-Presidente, respectivamente, são o Secretário de Estado da Agricultura e o Secretário Adjunto, a fim de promover, em consonância com programas e políticas do Governo Federal, que visam o desenvolvimento rural sustentável do Estado, o fortalecimento da agricultura familiar, o acesso à terra e à diversificação das economias rurais, integrado pelos seguintes órgãos públicos, ou os que vierem lhe suceder, e entidades civis:
 
 I - Secretaria de Estado da Agricultura - SEAGRI;
 
@@ -69,7 +69,7 @@ XXIII - Federação da Agricultura e Pecuária do Estado de Rondônia - FAPERON;
 
 XXIV - Associação Rondoniense de Municípios - AROM;
 
-XXV - Sistema de Cooperativas de Crédito Rural com Interação Solidária - CRESOL BASE RON- DÔNIA;
+XXV - Sistema de Cooperativas de Crédito Rural com Interação Solidária - CRESOL BASE RONDÔNIA;
 
 XXVI - Associação de Crédito Cidadão de Rondônia - ACRECID / BANCO DO POVO;
 
@@ -91,15 +91,15 @@ XXXIV - Centro de Estudos da Cultura e do Meio Ambiente da Amazônia - Centro de
 
 XXXV - Federação de Pescadores e Aquicultores do Estado de Rondônia - FEPEARO.
 
-**§ 1º.** Cada órgão ou entidade participante do CEDRS indicará ao Presidente do Conselho o seu re- presentante e respectivo suplente, a serem designados por Portaria do Secretário de Estado da Agricultura, para mandato de 2 (dois) anos, permitida a recondução tantas vezes quantas assim se manifestar o Órgão ou entidade representada. oure
+**§ 1º.** Cada órgão ou entidade participante do CEDRS indicará ao Presidente do Conselho o seu representante e respectivo suplente, a serem designados por Portaria do Secretário de Estado da Agricultura, para mandato de 2 (dois) anos, permitida a recondução tantas vezes quantas assim se manifestar o Órgão ou entidade representada. oure
 
-**§ 2°.** Nos impedimentos eventuais nas reuniões, o Presidente e Vice-Presidente, nominados no ca- put deste artigo, serão substituídos pelo Secretário Executivo do Conselho.
+**§ 2°.** Nos impedimentos eventuais nas reuniões, o Presidente e Vice-Presidente, nominados no caput deste artigo, serão substituídos pelo Secretário Executivo do Conselho.
 
-**Art. 2°.** O Conselho Estadual de Desenvolvimento Rural Sustentável - CEDRS, por maioria sim- ples dos integrantes presentes a cada reunião, deliberará por meio de Resoluções.
+**Art. 2°.** O Conselho Estadual de Desenvolvimento Rural Sustentável - CEDRS, por maioria simples dos integrantes presentes a cada reunião, deliberará por meio de Resoluções.
 
 **Art. 3°.** O Conselho reunir-se-á mensalmente, em sessão ordinária, e, extraordinariamente, quando necessário, convocada pelo seu Presidente, ou, pela maioria dos seus membros.
 
-**§ 1°.** . As reuniões do Conselho serão instaladas com a maioria absoluta dos seus membros, em pri- meira convocação e, em segunda convocação, 30min (trinta minutos) após, com os que estiverem presen- tes, não podendo, este número, ser inferior a 1/3 (um terço) dos seus integrantes.
+**§ 1°.** . As reuniões do Conselho serão instaladas com a maioria absoluta dos seus membros, em primeira convocação e, em segunda convocação, 30min (trinta minutos) após, com os que estiverem presentes, não podendo, este número, ser inferior a 1/3 (um terço) dos seus integrantes.
 
 **§ 2º.** Nas deliberações do CEDRS, o seu Presidente ou substituto eventual terá o voto de qualidade. $ 3°. •. Poderão ser convidados a participar das reuniões do CEDRS, a juízo dos seus membros, sem direito a voto, especialistas, autoridades e outros representantes dos setores público e privado, quando necessário ao aprimoramento ou esclarecimento de matéria incluída na ordem do dia. . São objetivos gerais e específicos do Conselho Estadual de Desenvolvimento Rural Susten-
 
@@ -107,17 +107,17 @@ XXXV - Federação de Pescadores e Aquicultores do Estado de Rondônia - FEPEARO
 
 **Art. 5°.** São competências do Conselho Estadual de Desenvolvimento Rural Sustentável - CEDRS:
 
-IV - promover a adequação das políticas públicas estaduais às necessidades do desenvolvimento ru- ral sustentável, em articulação com as respectivas políticas públicas do âmbito Federal;
+IV - promover a adequação das políticas públicas estaduais às necessidades do desenvolvimento rural sustentável, em articulação com as respectivas políticas públicas do âmbito Federal;
 
 VI - acompanhar e avaliar a execução dos programas de desenvolvimento rural sustentável que promovam o fortalecimento da agricultura familiar, a reforma agrária e a diversificação das economias rurais;
 
 VII - articular-se com as unidades administrativas dos agentes financeiros, com vistas a solucionar eventuais dificuldades encontradas em nível municipal na concessão de financiamentos fundiários, de infraestrutura e serviços municipais e financiamentos produtivos aos agricultores familiares, relatando fatos relevantes ao Conselho Nacional de Desenvolvimento Rural Sustentável, quando for o caso;
 
-VIII - avaliar e aprovar as propostas de financiamentos para aquisição de terras do Programa Naci- onal de Crédito Fundiário;
+VIII - avaliar e aprovar as propostas de financiamentos para aquisição de terras do Programa Nacional de Crédito Fundiário;
 
 IX - deliberar sobre outros assuntos, matérias ou proposições, apresentadas por qualquer um dos seus membros.
 
-**Art. 5°-A.** Serão constituídas junto ao CEDRS, como órgãos de apoio, as Câmaras Setoriais ligadas às principais cadeias de produção do agronegócio rondoniense, definidas e instaladas, por meio de Porta- ria expedida pelo Secretário de Estado da Agricultura, designando os respectivos órgãos e entidades civis integrantes.
+**Art. 5°-A.** Serão constituídas junto ao CEDRS, como órgãos de apoio, as Câmaras Setoriais ligadas às principais cadeias de produção do agronegócio rondoniense, definidas e instaladas, por meio de Portaria expedida pelo Secretário de Estado da Agricultura, designando os respectivos órgãos e entidades civis integrantes.
 
 **§ 2º.** Funcionarão em caráter permanente as Câmaras Técnicas e tratarão sobre os seguintes temas:
 
@@ -131,9 +131,9 @@ d) crédito rural.
 
 **§ 3º.** O CEDRS poderá instituir, também, Câmaras Técnicas provisórias e/ou Grupos de Trabalho, mediante aprovação do Conselho, para tratar de assuntos específicos, que não sejam de competência das Câmaras Técnicas permanentes, e propor encaminhamentos.
 
-**§ 4º.** Quando da elaboração da Portaria de instituição das Câmaras Técnicas, permanentes ou provi- sórias, serão designadas as instituições da sociedade civil e/ou órgãos governamentais dentre as constan- tes no artigo 1° desta Lei Complementar.
+**§ 4º.** Quando da elaboração da Portaria de instituição das Câmaras Técnicas, permanentes ou provisórias, serão designadas as instituições da sociedade civil e/ou órgãos governamentais dentre as constantes no artigo 1° desta Lei Complementar.
 
-**Art. 6°.** O Conselho Estadual de Desenvolvimento Rural Sustentável - CEDRS, para sua operacio- nalização, dispõe de uma Secretaria Executiva, apoiada pela Secretaria de Estado da Agricultura - SEA- GRI, com as seguintes atribuições:
+**Art. 6°.** O Conselho Estadual de Desenvolvimento Rural Sustentável - CEDRS, para sua operacionalização, dispõe de uma Secretaria Executiva, apoiada pela Secretaria de Estado da Agricultura - SEAGRI, com as seguintes atribuições:
 
 I - apoiar administrativa e operacionalmente o funcionamento do CEDRS;
 
@@ -141,7 +141,7 @@ II - organizar as reuniões do CEDRS, registrar os seus conteúdos em atas próp
 
 VI - coordenar a elaboração da proposta do Plano Estadual de Desenvolvimento Rural Sustentável, a ser submetida ao Plenário;
 
-VII - colaborar para o funcionamento adequado dos Conselhos Municipais de Desenvolvimento Ru- ral Sustentável - CMDRS, interagindo com o CEDRS;
+VII - colaborar para o funcionamento adequado dos Conselhos Municipais de Desenvolvimento Rural Sustentável - CMDRS, interagindo com o CEDRS;
 
 VIII - exercer outras atribuições sob a orientação do Conselho.
 
@@ -149,7 +149,7 @@ VIII - exercer outras atribuições sob a orientação do Conselho.
 
 I - convocar e presidir as reuniões do colegiado;
 
-II - solicitar a elaboração de estudos, informações e posicionamento sobre temas de relevante inte- resse público;
+II - solicitar a elaboração de estudos, informações e posicionamento sobre temas de relevante interesse público;
 
 III - firmar as atas das reuniões;
 

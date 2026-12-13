@@ -49,7 +49,7 @@ Art. 8". VETADO.
 
 Parágrafo único, VETADO,
 
-**Art. 9º.** Fica doado ao Estado o sítio virtual: www.ritaqueiroz.com.br para sua administração pós- morte com o conteúdo de biografia, premiações, galeria virtual, vídeos, exposições, projeto, reportagens e publicações de obras da artista nas últimas quatro décadas, bem como, jornais, livros, vídeos, projetos culturais e outros documentos que fazem parte do acervo histórico, artístico e cultural da artista, cabendo
+**Art. 9º.** Fica doado ao Estado o sítio virtual: www.ritaqueiroz.com.br para sua administração pós-morte com o conteúdo de biografia, premiações, galeria virtual, vídeos, exposições, projeto, reportagens e publicações de obras da artista nas últimas quatro décadas, bem como, jornais, livros, vídeos, projetos culturais e outros documentos que fazem parte do acervo histórico, artístico e cultural da artista, cabendo
 
 **Art. 10.** Haverá a promoção de ações educativas, divulgar e incentivar à visitação com estratégias de comunicação para sociedade e turistas.
 

@@ -111,7 +111,7 @@ detalhada da referida deficiência, bem como as tecnologias assistivas e as dema
 
 **Art. 15.** Em nenhuma hipótese, o aluno com deficiência poderá ser impedido de participar de quaisquer atividades acadêmicas em razão de sua condição de pessoa com deficiência.
 
-**Art. 16.** A acessibilidade e inclusão social da pessoa com deficiência deverá ser garantida em todas modalidades dos cursos de ensino público superior estadual, pesquisa, extensão ou pós- graduação das Instituições Públicas de Ensino Superior, seja por meio do ensino presencial, à distância ou qualquer atividade remota.
+**Art. 16.** A acessibilidade e inclusão social da pessoa com deficiência deverá ser garantida em todas modalidades dos cursos de ensino público superior estadual, pesquisa, extensão ou pós-graduação das Instituições Públicas de Ensino Superior, seja por meio do ensino presencial, à distância ou qualquer atividade remota.
 
 **Parágrafo único.** No caso de ensino à distância, atividade remota ou não presencial, as Instituições Públicas de Ensino deverão fornecer equipamentos de tecnologia assistiva, materiais didáticos e pedagógicos acessíveis e demais estrutura necessária de acordo com a deficiência do aluno, bem como a adequação das plataformas digitais.
 

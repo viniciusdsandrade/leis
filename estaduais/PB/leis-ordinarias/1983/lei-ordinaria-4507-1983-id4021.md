@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 27 de setembro de 1983
 
-LEI N.° 4.507 Denomina de "Abdon Miranda" o Grupo Escolar da Fazenda São José do Miranda, em Guarabira, e dã ou- tras providências.
+LEI N.° 4.507 Denomina de "Abdon Miranda" o Grupo Escolar da Fazenda São José do Miranda, em Guarabira, e dã outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 10** - Fica denominado de "Abdon Miranda", o Gru- po Escolar situado na Fazenda São José do Miranda, no município oarai- bano de Guarabira.
+**Art. 10** - Fica denominado de "Abdon Miranda", o Grupo Escolar situado na Fazenda São José do Miranda, no município oarai- bano de Guarabira.
 
 **Art. 20** - Esta Lei entrarã em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pes soa 27 de setembro de 1983; 950 da Proclamação da República. WILSON LEITE BRAGA Governador JOSE JACKSON CARNEIRO DE CARVALHO Secretãrio da Educação e Cultura
 

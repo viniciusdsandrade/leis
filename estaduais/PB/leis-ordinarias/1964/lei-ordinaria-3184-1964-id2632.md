@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA , de 20
 
-LEI N.° 3.184 de 19 64. Julho de Confere cidadania pa- raibana ao Cel. Ednardo D'Ávila Me lo, atual Comandante do 159 Regimen to de Infantaria.
+LEI N.° 3.184 de 19 64. Julho de Confere cidadania paraibana ao Cel. Ednardo D'Ávila Me lo, atual Comandante do 159 Regimen to de Infantaria.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

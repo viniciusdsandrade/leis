@@ -103,7 +103,7 @@ III - GRUPO OCUPACIONAL SUPERIOR - GOS Cargo: Agente Superior de Serviço
 
 01. Administrador
 
-Curso superior de Adminis- tração 02. Analista de Tecnologia da Informação Curso superior de Ciências da
+Curso superior de Administração 02. Analista de Tecnologia da Informação Curso superior de Ciências da
 
 Computação 03. Arquiteto Curso superior de Arquitetura e
 

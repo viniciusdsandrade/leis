@@ -19,11 +19,11 @@ LEI Nº 2322 de 29/12/1994
 
 CRIA na estrutura do Tribunal de Contas do Estado do Amazonas, Função de Confiança de Assistente Militar e fixa a respectiva Gratificação de Representação e dá outras providências. (ERRATA – D.Of. nº 28.114 de 17.01.95).
 
-**Art. 1°** - Fica criada, na estrutura do Tribunal de Contas do Estado, a Função de Confiança de As-sistente Militar.
+**Art. 1°** - Fica criada, na estrutura do Tribunal de Contas do Estado, a Função de Confiança de Assistente Militar.
 
 **Parágrafo único** - A Função de Assistente Militar subordinada diretamente ao Presidente do Tribunal de Contas do Estado do Amazonas, será exercida por um oficial da ativa do Quadro de Combatentes da Polícia Militar do Amazonas. MLMF:.
 
-**Art. 2°** - O Oficial exercente da Função de Assistente Militar será escolhido livremente pelo Presidente do Tribunal de Contas e colocado à disposição deste por Ato Gover-namental, sem prejuízo da remuneração de seu posto, à conta do órgão de origem.
+**Art. 2°** - O Oficial exercente da Função de Assistente Militar será escolhido livremente pelo Presidente do Tribunal de Contas e colocado à disposição deste por Ato Governamental, sem prejuízo da remuneração de seu posto, à conta do órgão de origem.
 
 **Art. 3°** - A gratificação de representação devida ao Assistente Militar, pelo exercício dessa função de confiança equivalerá àquela devida ao Secretário - Geral do TCE/AM.
 

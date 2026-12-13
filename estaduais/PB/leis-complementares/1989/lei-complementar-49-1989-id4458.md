@@ -29,9 +29,9 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **§ 39** - VETADO.
 
-**Art. 29** - As classes que compõem as categorias funcio - nais Procuradores do Estado e Advogado de Ofício, terão nível único, não se lhes aplicando, em consequência, o d i s p o s t o n o s ar- tigos 340, da Lei Complementar n° 39/85, e 38, da Lei 4.780, de 10 de dezembro de 1985 ...VETADO.
+**Art. 29** - As classes que compõem as categorias funcio - nais Procuradores do Estado e Advogado de Ofício, terão nível único, não se lhes aplicando, em consequência, o d i s p o s t o n o s artigos 340, da Lei Complementar n° 39/85, e 38, da Lei 4.780, de 10 de dezembro de 1985 ...VETADO.
 
-**Art. 39** - Esta Lei entra em vigor em 19 de março de 1989, revogadas a Lei Complementar n° 38, de 10 de dezembro de 1985, o § 29, do art. 45, da Lei Complementar n° 42, de 16 de dezembro de 1986, e de- mais disposições em contrário ...VETADO.
+**Art. 39** - Esta Lei entra em vigor em 19 de março de 1989, revogadas a Lei Complementar n° 38, de 10 de dezembro de 1985, o § 29, do art. 45, da Lei Complementar n° 42, de 16 de dezembro de 1986, e demais disposições em contrário ...VETADO.
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em 29! 03 / 1989 CABINETE IVIL DO GOVERNADOR
 

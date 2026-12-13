@@ -33,7 +33,7 @@ I - advertência, quando da primeira autuação da infração; e
 
 II - multa, a partir da segunda autuação.
 
-**Parágrafo único.** A multa prevista no inciso II deste artigo será fixada entre R$ 500,00 (quinhentos reais) e R$ 5.000,00 (cinco mil reais), a depender das circunstâncias da infração, tendo seu valor atualizado pelo Indice de Preços ao Consumidor Amplo - IPCA, ou outro índice que venha substituí- lo, devendo ser revertido em favor de fundos e programas de proteção aos direitos da mulher, criança, adolescente ou idoso.
+**Parágrafo único.** A multa prevista no inciso II deste artigo será fixada entre R$ 500,00 (quinhentos reais) e R$ 5.000,00 (cinco mil reais), a depender das circunstâncias da infração, tendo seu valor atualizado pelo Indice de Preços ao Consumidor Amplo - IPCA, ou outro índice que venha substituí-lo, devendo ser revertido em favor de fundos e programas de proteção aos direitos da mulher, criança, adolescente ou idoso.
 
 **Art. 3°** O Poder Executivo fica autorizado a regulamentar a presente Lei em todos os aspectos necessários para a sua efetiva aplicação.
 

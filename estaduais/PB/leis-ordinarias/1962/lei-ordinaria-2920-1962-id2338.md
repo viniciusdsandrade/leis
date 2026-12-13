@@ -19,7 +19,7 @@ ESTADO DA PARAÍBA ASSEMBLEIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.°2.920, DE 20 DE AGOSTO DE 1962. Autoriza o govano do sete do a conceder pensao.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei: Arto 18 - Fioa o Governo do Estado autoriza- do a conceder a Polimina Maria de Carvalho Sales, Viúva & • sorvidor pibl100 estadual, uma pensão mensal de 08 1.500,00 (bum nil e quinhentos craseiros).
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: Arto 18 - Fioa o Governo do Estado autorizado a conceder a Polimina Maria de Carvalho Sales, Viúva & • sorvidor pibl100 estadual, uma pensão mensal de 08 1.500,00 (bum nil e quinhentos craseiros).
 
 **Art. 28** - F10a, 1gualmento, o Chefe do Exoog tivo autorizado a abrir o orédito especial necessário, na in - portanola de sete mil e quinhentos orareiros (06 7.500,00) ra ocorrer de despesas decorrentes denta lei. Arte 38 - Beta Lei entrará en vigor na data- de eua publioação, rorogadas ao diaposições en contrário. Paço da Assembléia Legielativa do Batado Paraibo, en João Pornos, 20 de ag0880 do 2962, benesta site Del 20 SEOREREZIO Del Carnude 2ª SECRETARIO
 

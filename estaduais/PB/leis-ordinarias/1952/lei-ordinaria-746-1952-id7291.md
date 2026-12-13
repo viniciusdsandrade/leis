@@ -21,15 +21,15 @@ LEI Nº 745 de 19 de junho de 1952. rova subordinação a órgão da admi Dá ni
 
 **Art. 19** - A Junta Comercial do Estado passa a subordi ner-se à Secretaria do Interior e Segurança Pública.
 
-**Art. 29** - O Quadro Único de cargos e funções, consti- tuido na forma do disposto no art. 49, parégrafo único, do Decreto -Lei 140, de 30 de Dezembro de 1940, passa a denominar-se Quadro Permanente ( Q.P. ).
+**Art. 29** - O Quadro Único de cargos e funções, constituido na forma do disposto no art. 49, parégrafo único, do Decreto -Lei 140, de 30 de Dezembro de 1940, passa a denominar-se Quadro Permanente ( Q.P. ).
 
-Art. 3ª - Esta Lei entrará em vigor na data de sua pu blicação, revogados as disposições em contrário. Palácio do Govêrno do Estrdo de Paraíba, em João Pes- soa, 19 de junho de 1952; 642 de Proclamação da República. JOSÉ AMÉRICO Osías Nacre Gomes
+Art. 3ª - Esta Lei entrará em vigor na data de sua pu blicação, revogados as disposições em contrário. Palácio do Govêrno do Estrdo de Paraíba, em João Pessoa, 19 de junho de 1952; 642 de Proclamação da República. JOSÉ AMÉRICO Osías Nacre Gomes
 
 Jose Fernandes de Lima José Medeiros (Publicado ro "Diário Oficial" de 21.6.5?). IEI 1º 746 de 19 de junho de 1952 Autoriza o Goverro do Estado a ad-
 
 - 51 - quirir um terreno afim de nele ser construido um Grupo Escolar. O GOVERMADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu san- cioro a seguinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a adqui- rir um terrero, no boirro de Cruz das Armas, desta Capital, afim de rele ser construido um Grupo Escolar, no mínimo, com quatro ( 4) salas.
+**Art. 1º** - Fica o Poder Executivo autorizado a adquirir um terrero, no boirro de Cruz das Armas, desta Capital, afim de rele ser construido um Grupo Escolar, no mínimo, com quatro ( 4) salas.
 
 **Art. 29** - Fica, igualmente, o Poder Executivo autori zado a abrir o crédito especial de Cr$ 450.000,00 (quatrocentos e cinquenta mil cruzeiros) para ocorrer às despesas com a aquisiçao do terreno e construçao do prédio destinado ao Grupo Escolar.
 

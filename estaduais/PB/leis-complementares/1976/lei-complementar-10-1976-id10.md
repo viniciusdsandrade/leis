@@ -25,15 +25,15 @@ O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta 
 
 I - 1) Fixar, no último ano de cada legislatu- subsídios dos Prefeitos e ra, para vigorar na legislatura seguinte, os Vice-Prefeitos eleitos, bem como dos Prefeitos cuja nomeação não coinci da com o início da legislatura, e dos Vereadores.
 
-**Art. 51** - Os subsídios do Prefeito são constitui- passar as seguintes proporções, em relação aos subsídios dos Deputados Estaduais, parte fixa e parte variável, excluídas quaisquer outras van- tagens. percentagem aos subsídios dos Habitantes do Município Deputados Estaduais Até 7.500 15% 25% até De 7.501 a 15.000 até 35% De 15-001 a 30.000
+**Art. 51** - Os subsídios do Prefeito são constitui- passar as seguintes proporções, em relação aos subsídios dos Deputados Estaduais, parte fixa e parte variável, excluídas quaisquer outras vantagens. percentagem aos subsídios dos Habitantes do Município Deputados Estaduais Até 7.500 15% 25% até De 7.501 a 15.000 até 35% De 15-001 a 30.000
 
 - 2 - De 30.001 60.000 até a 50% 60.001 De 120.000 até a 65% 120.001 De 200.000 até a 80% De mais de 200.000 a 90%
 
-**§ 19** - A representação de que trata este ar- tigo correspondera a 30% (trinta por cento) do vencimento ão Prefeito.
+**§ 19** - A representação de que trata este artigo correspondera a 30% (trinta por cento) do vencimento ão Prefeito.
 
-**§ 29** - Ao Vice-Prefeito serão fixados subsí- dios nunca superiores a 50% (cinquenta por cento) dos fixados ao Prefeito.
+**§ 29** - Ao Vice-Prefeito serão fixados subsídios nunca superiores a 50% (cinquenta por cento) dos fixados ao Prefeito.
 
-**§ 39** - O substituto do Prefeito, quando em exercício, receberá subsídios iguais aos daquele, vedada a per cepção de qualquer outra retribuíção paga pelos cofres munici- pais-
+**§ 39** - O substituto do Prefeito, quando em exercício, receberá subsídios iguais aos daquele, vedada a per cepção de qualquer outra retribuíção paga pelos cofres municipais-
 
 **§ 49** - Os dados de população para efeito do disposto neste artigo são os correspondentes à data base do úl timo censo, acrescidos do percentual anual de crescimento, cal culado em índice fixado pelo IBGE."
 

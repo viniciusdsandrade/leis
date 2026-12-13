@@ -21,8 +21,8 @@ LEI N.° 3.67ą , de 20 de de 19 71 dezembro Reconhece de utilidade pública a A
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica reconhecida de utilidade pú- blica a Associação de Proteção e Assistência à Maternidade e à In- fância de Conde, que tem como sede o município de Conde, dêste Es- tado.
+**Art. 1º** - Fica reconhecida de utilidade pública a Associação de Proteção e Assistência à Maternidade e à Infância de Conde, que tem como sede o município de Conde, dêste Estado.
 
-**Art. 22** - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1971; 83º da Proclamação da Repú- blica.
+**Art. 22** - A presente Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 20 de dezembro de 1971; 83º da Proclamação da República.
 
 :, 231

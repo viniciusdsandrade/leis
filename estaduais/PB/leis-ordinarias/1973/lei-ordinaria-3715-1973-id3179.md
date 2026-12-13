@@ -27,7 +27,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 PUBLICADO NO D. OFICIAL DESTA DATA Em /01\_07 / 1923 Atierca
 
-LEI COMPLEMENTAR N° 04, DE 03 DE AGOSTO DE 1973. Dá nova redação ao § 2º, do Art. 51, da Lei Complementar n° 2, de 17 de Fevereiro de 1971, que dispõe sôbre a Organização dos Municípios, e dá ou- tras providências.
+LEI COMPLEMENTAR N° 04, DE 03 DE AGOSTO DE 1973. Dá nova redação ao § 2º, do Art. 51, da Lei Complementar n° 2, de 17 de Fevereiro de 1971, que dispõe sôbre a Organização dos Municípios, e dá outras providências.
 
 O PRESIDENTE DA ASSEMBLEIA FAZ SABER QUE O PODER LEGISLATIVO DO ESTADO DECRETA E PROMULGA A SEGUINTE LEI:
 
@@ -35,9 +35,9 @@ O PRESIDENTE DA ASSEMBLEIA FAZ SABER QUE O PODER LEGISLATIVO DO ESTADO DECRETA E
 
 PUBLICADO NO D. OFICIAL DESTA DATA ' 19ž3 im 151\_ 08
 
-Quando em exercício, o substituto do Prefeito perceberá subsí- dios igual ao daquele.
+Quando em exercício, o substituto do Prefeito perceberá subsídios igual ao daquele.
 
-**Art. 29** - Até sessenta dias após a publicação desta lei, e so - mente na presente legislatura, as Câmaras Municipais poderão fixar os subsí - dios dos Vice-Prefeitos, bem como os dos Prefeitos que não os tiveram estabe- lecidos, até a vigência da presente Lei.
+**Art. 29** - Até sessenta dias após a publicação desta lei, e so - mente na presente legislatura, as Câmaras Municipais poderão fixar os subsí - dios dos Vice-Prefeitos, bem como os dos Prefeitos que não os tiveram estabelecidos, até a vigência da presente Lei.
 
 Parágrafo Único - São consideradas válidas, para todos os efei tos legais, as resoluções das Câmaras Municipais que fixaram os subsídios dos Vice-Prefeitos bem como dos Prefeitos na hipótese deste artigo, com base na
 

@@ -23,4 +23,4 @@ O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo, decreta 
 
 **Art. 12** - Fica o Poder Executivo autorizado a abrir, através da Secretaria da Viação e Obras Públicas, um crédito especial de Gr$100.000,00 (cem mil cruzeiros), à Asso ciação Atlética da Escola de Agronomia do Nordeste, em Areda, neste Estado, como auxílio pró-construção da Praça de Espor tes "Leonardo da Silveira", naquele estabelecimento.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 2 de Janeiro de 19€2; 732 da Proclamaçao da Repú- blica. 200н
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 2 de Janeiro de 19€2; 732 da Proclamaçao da República. 200н

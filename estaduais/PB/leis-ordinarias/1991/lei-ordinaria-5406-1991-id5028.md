@@ -17,13 +17,13 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5. 406 , de 21 de maio de 1991
 
-Reconhece de Utilidade Pública a As- sociação Comunitária Educativa dos Moradores de Ipueira dos Linhares (ACEMIL) e dá outras providências.
+Reconhece de Utilidade Pública a Associação Comunitária Educativa dos Moradores de Ipueira dos Linhares (ACEMIL) e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
-Art. lO - Fica reconhecida de Utilidade Pública a As sociação Comunitária Educativa dos Moradores de Ipueira dos Linha- res, com sede e fôro na Cidade de Condado, neste Estado.
+Art. lO - Fica reconhecida de Utilidade Pública a As sociação Comunitária Educativa dos Moradores de Ipueira dos Linhares, com sede e fôro na Cidade de Condado, neste Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data de sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data de sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 

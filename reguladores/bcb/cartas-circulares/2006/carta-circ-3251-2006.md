@@ -18,7 +18,7 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 003251
 
-Divulga procedimentos relativos a devolução de documentos pela Cen- tralizadora da Compensação de Cheques e Outros Papéis - Compe.
+Divulga procedimentos relativos a devolução de documentos pela Centralizadora da Compensação de Cheques e Outros Papéis - Compe.
 
 Tendo em conta o disposto na Circular 772, de 8 de abril de 1983, e nas Circulares 3.226, de 18 de fevereiro de 2004, 3.254 e 3.255, de 31 de agosto de 2004, comunicamos que ficam alteradas as disposições relativas a devolução de documentos pela Centralizadora da Compensação de Cheques e Outros Papéis (Compe), que passam a vigorar na forma da seção 03-06-04, do Manual de Normas e Instruções (MNI) em anexo, em substituição ao anexo V da Carta-Circular 3.173 de 28 de fevereiro de 2005, com as seguintes alterações:
 
@@ -48,7 +48,7 @@ SEÇÃO: Documentos em Devolução - 4 (\*)
 
 1 - Nos Sistemas Integrados Regionais de Compensação (SIRC) e nos Sistemas Locais são considerados liquidados os documentos que não forem devolvidos até o dia útil seguinte à data contida no carimbo de compensação, ressalvados os casos abaixo: (Lei 8021 art 2º; Res 1631 Regulamento anexo (RA) art 6º; Res 1682 art 1º; Circ 772 1; Circ 1584 art 7º II; Circ 2444 art 1º parágrafo único; Circ 2557 art 1º; Circ 2558 art 1º parágrafo único I,II; Cta-Circ 3251 1) (NR)
 
-a) podem ser devolvidos até o segundo dia útil seguinte à data acima referida os cheques de valor igual ou inferior ao valor- limite quando trocados nas sessões específicas desses documentos: (Circ 772 1; Cta-Circ 3251 1)
+a) podem ser devolvidos até o segundo dia útil seguinte à data acima referida os cheques de valor igual ou inferior ao valor-limite quando trocados nas sessões específicas desses documentos: (Circ 772 1; Cta-Circ 3251 1)
 
 b) os Participantes dispõem de mais um dia útil de prazo para devolução, no caso de: (Circ 772 1; Cta-Circ 3251 1)
 

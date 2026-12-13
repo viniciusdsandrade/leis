@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 2.534 da 8 de Novembro de 19 61 Reconheçe de utilidade pública e con cede subvenção à Sociedade Musical " São José", da cidade de Joazeirinho.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Iei: Art. lº - Fica reconhecida de utilidade publica a Socie- dade Musical "São José", da cidade de Joaseirinho, dêste Estado •
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Iei: Art. lº - Fica reconhecida de utilidade publica a Sociedade Musical "São José", da cidade de Joaseirinho, dêste Estado •
 
 **Art. 22** - É o Govêrno do Estado autorizado a conceder à Sociedade Musical "São José", a subvenção mensal de Cr$ 2.000, 00 (dois mil cruzeiros).
 

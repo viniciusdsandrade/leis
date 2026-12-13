@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/135611
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/135611/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "135611"
-sha256_texto: "7e138034639efb6d503e4e74999c2ec0d8a9c1de13d4a76dced0d6d43bdb7c0f"
+sha256_texto: "cfa3868be891c470c1fbea093ce7a2d85af9c760a041dccc106a33c14ce96fbd"
 baixado_em: "2026-10-16"
 ---
 # Instrução Normativa RFB nº 2172, de 9 de janeiro de 2024
@@ -808,7 +808,7 @@ b) do documento de identificação e do ato de designação/nomeação do titula
 
 6. Alternativamente, a solicitação pode ser enviada por meio de:
 
-I - mensagem eletrônica, desde que a Unidade Solicitante tenha e-mail institucional, endereçada ao e- mail de uma das unidades da RFB;
+I - mensagem eletrônica, desde que a Unidade Solicitante tenha e-mail institucional, endereçada ao email de uma das unidades da RFB;
 
 II - correspondência física para o endereço de uma das unidades da RFB;
 

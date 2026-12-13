@@ -17,11 +17,11 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.539 , de 09 de janeiro de 19 92
 
-Reconhece de Utilidade Pública a As- sociação Pessoense dos Aposentados e Pensionistas do Instituto Nacional de Seguridade Social (INSS) e dá outras providências.
+Reconhece de Utilidade Pública a Associação Pessoense dos Aposentados e Pensionistas do Instituto Nacional de Seguridade Social (INSS) e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei :
 
-Art. lQ - Fica reconhecida de Utilidade Pública a As- sociação Pessoense dos Aposentados e Pensionistas do Instituto Na- cional de Seguridade Social (INSS), com sede e foro em João Pessoa, à Rua Bancário Francisco Mendes, 49 - Bairro dos Estados, neste Es- tado.
+Art. lQ - Fica reconhecida de Utilidade Pública a Associação Pessoense dos Aposentados e Pensionistas do Instituto Nacional de Seguridade Social (INSS), com sede e foro em João Pessoa, à Rua Bancário Francisco Mendes, 49 - Bairro dos Estados, neste Estado.
 
 **Art. 20** - Esta Lei entrará em vigor na data de sua p~
 
@@ -29,7 +29,7 @@ blicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 09 de janeiro de 1992; 1040 da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 09 de janeiro de 1992; 1040 da Proclamação da República.
 
 ~ Inaldo Rocha Leitão Secretário da Cidadania e Justiça
 

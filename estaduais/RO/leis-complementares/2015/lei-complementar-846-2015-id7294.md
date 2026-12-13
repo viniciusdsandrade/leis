@@ -253,7 +253,7 @@ XVII - encaminhar a Diretoria Técnica de Patrimônio e Leilões, dentro de praz
 
 **Art. 68.** A Gerência Financeira vinculada e subordinada diretamente a Diretoria Administrativa e Financeira, gerenciada pelo seu Gerente, compete:
 
-II - assistir a Diretoria Administrativa e Financeira na execução das atividades de controle contábil- financeiro e de arrecadação;
+II - assistir a Diretoria Administrativa e Financeira na execução das atividades de controle contábil-financeiro e de arrecadação;
 
 **Art. 69.** A Divisão de Finanças vinculada a Diretoria Administrativa e Financeira e subordinada Diretamente a Gerência Financeira, compete:
 

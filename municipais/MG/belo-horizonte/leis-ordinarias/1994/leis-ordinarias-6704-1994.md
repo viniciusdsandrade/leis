@@ -12,7 +12,7 @@ versao_texto: "texto integral oficial do SIL da CMBH (lei6704-atual.doc); promul
 fonte: "https://www.cmbh.mg.gov.br/atividade-legislativa/pesquisar-legislacao/lei/6704/1994"
 fonte_texto: "https://cmbhsildownload.cmbh.mg.gov.br/silinternet/servico/download/documentoDaNorma?idDocDaNorma=2c907f7689557b9201896019f6590010"
 sha256_fonte: "76fcb77a54f62d9cd03d072d20e56b9dfaeca9448462a63689b7b07f176acd3a"
-sha256_texto: "20d6c66ec3e8793b816245e23f63a079dfbdc9e625b18a6eaaa5d459199be83e"
+sha256_texto: "7dc8fd4ba2755a9a3e75a5fd518bdf6f6bbd4bbc9f7e12a4dc9a3a4d1613a49a"
 baixado_em: "2026-12-07"
 revogada: null
 ---
@@ -79,7 +79,7 @@ b) à custa de anulação de dotações destinadas a projetos já iniciados, em 
 
 **Art. 9°** - O Plano Municipal de Obras para 1995 deverá ser elaborado considerando-se a seguinte classificação:
 
-I - obras de investimento estruturantes são as intervenções relativas à implantação de novos equipamentos de infra- estrutura urbana e civis inseridas no contexto de planejamento global da cidade;
+I - obras de investimento estruturantes são as intervenções relativas à implantação de novos equipamentos de infra-estrutura urbana e civis inseridas no contexto de planejamento global da cidade;
 
 II - obras de investimento não-estruturantes são as intervenções de caráter local, inseridas dentro de programas de ação de órgãos específicos;
 

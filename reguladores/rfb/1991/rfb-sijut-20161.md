@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/20161/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/20161/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "20161"
-sha256_texto: "54f3a8139929abc9fdc16fe0b36e524f0c24681d217023a97d624061937c3c01"
+sha256_texto: "0191e0822dc38aba43909745cc08e822a936b2e9401afaecc28bc5a821adfeb9"
 baixado_em: "2026-10-21"
 ---
 # Norma de Execução CSAR nº 25, de 23 de outubro de 1991
@@ -55,7 +55,7 @@ Campo 16 - nome do contribuinte e código do imóvel
 
 1.4 - No DARF emitido Eletronicamente o campo 14 virá em branco, devendo ser preenchido com o mesmo valor do campo 19,se pago até a data do vencimento.
 
-2\. O crédito ao Tesouro e a prestação de contas referentes á arrecadação do ITR/91 serão feitas na sistemática prevista para os de- mais tributos e contribuições federais.
+2\. O crédito ao Tesouro e a prestação de contas referentes á arrecadação do ITR/91 serão feitas na sistemática prevista para os demais tributos e contribuições federais.
 
 2.1 - Tratando-se da arrecadação de exercícios anteriores em que não exista DARF, a prestação de contas será feita de acordo com a NE nº 036, de 23/11/90.
 

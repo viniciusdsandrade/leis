@@ -17,7 +17,7 @@ li GOVERN O DA PARAÍB A
 
 LEI N. 0 s.882 , de 22 de abril de 19 94
 
-Cria Servent ia Extraju dicial de Re- gistro Civil das Pessoas Naturai s, Res- pectivos Cargos e dá outras prov±dê n- cias.
+Cria Servent ia Extraju dicial de Registro Civil das Pessoas Naturai s, Respectivos Cargos e dá outras prov±dê n- cias.
 
 O GOVERN ADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei:
 
@@ -27,11 +27,11 @@ O GOVERN ADOR DO ESTADO DA PARAÍB A: Faço saber que o Poder Legislativo decret
 
 art. 19, com as atribuiç ões definida s em Lei.
 
-**Art. 39** - o ingresso no serviço registra ! de que tra- ta Lei, exercíc io em caráter privado e não remunera do pelos cofres público s, depende de concurso público de provas e títulos , cabendo ao Presiden te do Tribuna l de Justiça a delegaçã o de poderes ao exer cício das atribuiç ões da respecti va Servent ia (CF, art. 236, caput, e seu § 39) • Parágraf o único - Até que seja realizad o o referido concurso , a delegaçã o provisó ria de poderes de que trata este arti go, é também atribuiç ão do Presiden te do Tribuna l de Justiça.
+**Art. 39** - o ingresso no serviço registra ! de que trata Lei, exercíc io em caráter privado e não remunera do pelos cofres público s, depende de concurso público de provas e títulos , cabendo ao Presiden te do Tribuna l de Justiça a delegaçã o de poderes ao exer cício das atribuiç ões da respecti va Servent ia (CF, art. 236, caput, e seu § 39) • Parágraf o único - Até que seja realizad o o referido concurso , a delegaçã o provisó ria de poderes de que trata este arti go, é também atribuiç ão do Presiden te do Tribuna l de Justiça.
 
 **Art. 49** - Esta Lei entra em vigor na data de sua publ~ cação, revogada s as disposiç ões em contrár io.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pes- soa, 22 de abril de 1994; 1069 da Proclam aç-o da Repúbli ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pessoa, 22 de abril de 1994; 1069 da Proclam aç-o da Repúbli ca.
 
 a..-...e- C!CERO DE Governa dor
 

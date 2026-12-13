@@ -15,17 +15,17 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 1676, DE 30 DE OUTUBRO DE 2006. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Proje- to de Lei que "Institui o Passe-Livre para estudantes nos serviços intermunicipais de transportes, no âmbi- to do Estado de Rondôniaằ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Kaká Mendonça, Vice-Presidente no exercício da Presidência, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+LEI N° 1676, DE 30 DE OUTUBRO DE 2006. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Institui o Passe-Livre para estudantes nos serviços intermunicipais de transportes, no âmbito do Estado de Rondôniaằ A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Kaká Mendonça, Vice-Presidente no exercício da Presidência, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** Fica instituído o passe-livre para os estudantes nos serviços intermunicipais de transportes coletivos explorados, permitidos ou concedidos pelo Estado.
 
 **§ 1°.** São considerados estudantes, para o efeito da presente Lei, aqueles regularmente matriculados no ensino fundamental, médio e superior, alunos dos cursos presenciais de educação de jovens e adultos. técnicos e profissionalizantes, legalmente reconhecido pelo Ministério da Educação e Cultura - MEC.
 
-**§ 2°.** São considerados também estudantes, aqueles regularmente matriculados em cursinhos pré- vestibulares, legalmente cadastrados pela Prefeitura para esses fins.
+**§ 2°.** São considerados também estudantes, aqueles regularmente matriculados em cursinhos pré-vestibulares, legalmente cadastrados pela Prefeitura para esses fins.
 
 **Art. 2°.** A gratuidade do transporte coletivo será concedida mediante a apresentação da carteira de estudante emitida pelo órgão responsável.
 
-**Art. 3º.** A gratuidade para estudantes será concedida em todos os dias da semana, no período com- preendido entre 01 de fevereiro e 31 de janeiro do ano subseqüente.
+**Art. 3º.** A gratuidade para estudantes será concedida em todos os dias da semana, no período compreendido entre 01 de fevereiro e 31 de janeiro do ano subseqüente.
 
 **Art. 4°.** A carteira de estudante de que trata o art. 2° desta Lei conterá:
 
@@ -37,8 +37,8 @@ III - fotografia 3x4 do titular; e
 
 IV - assinatura da autoridade competente.
 
-**Art. 5°.** Tal benefício terá validade em todos os transportes coletivos que circulem no âmbito inter- municipal.
+**Art. 5°.** Tal benefício terá validade em todos os transportes coletivos que circulem no âmbito intermunicipal.
 
-**Art. 6°.** O Poder Executivo regulamentará a presente Lei no prazo de 90 (noventa) dias de sua pu- blicação.
+**Art. 6°.** O Poder Executivo regulamentará a presente Lei no prazo de 90 (noventa) dias de sua publicação.
 
 **Art. 7°.** Esta Lei entra em vigor na data de sua publicação. ASSEMBLEIA LEGISLATIVA, 30 de outubro de 2006. Deputado Kaka Mendonça 1° Vice-Presidente o-exercício da Presidência

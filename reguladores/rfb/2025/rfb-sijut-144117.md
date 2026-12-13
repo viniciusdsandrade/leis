@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144117
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144117/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144117"
-sha256_texto: "77d21116054198ae451f94dc73771908e58a2cf08c674136888b978e657d7f91"
+sha256_texto: "56a8ce7cd5dd04e728dc355483e555a267d41482f963691fdbe5ad93bf6f9a18"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98125, de 5 de maio de 2025
@@ -55,7 +55,7 @@ FUNDAMENTOS
 
 possibilidade de ampla edição de arquivos de vídeo tornaria o produto inapto para monitoramento. Portanto, a posição 85.43 não é passível de ser levada em consideração, tendo em vista a Nota 3 da
 
-Seção XVI, que exige que o aparelho seja classificado na posição relativa à sua função principal. 10. A posição 85.21 se divide em subposições de primeiro nível: 8521.10 - De fita magnética 8521.90.00 - Outros 11. A RGI 6 determina que: 6. A classificação de mercadorias nas subposições de uma mesma posição é determinada, para efeitos legais, pelos textos dessas subposições e das Notas de Subposição respectivas, assim como, "mutatis mutandis", pelas Regras precedentes, entendendo-se que apenas são comparáveis subposições do mesmo nível. Para os fins da presente Regra, as Notas de Seção e de Capítulo são também aplicáveis, salvo disposições em contrário. 12. A mercadoria em questão grava o vídeo em cartões SD, e não em fitas magnéticas. Classifica- se, pela RGI 6, na subposição de primeiro nível 8521.90.00, que não possui desdobramentos regionais na Nomenclatura Comum do Mercosul. 13. A Regra Geral Complementar da Tipi (RGC/Tipi) 1, determina que as Regras Gerais para
+Seção XVI, que exige que o aparelho seja classificado na posição relativa à sua função principal. 10. A posição 85.21 se divide em subposições de primeiro nível: 8521.10 - De fita magnética 8521.90.00 - Outros 11. A RGI 6 determina que: 6. A classificação de mercadorias nas subposições de uma mesma posição é determinada, para efeitos legais, pelos textos dessas subposições e das Notas de Subposição respectivas, assim como, "mutatis mutandis", pelas Regras precedentes, entendendo-se que apenas são comparáveis subposições do mesmo nível. Para os fins da presente Regra, as Notas de Seção e de Capítulo são também aplicáveis, salvo disposições em contrário. 12. A mercadoria em questão grava o vídeo em cartões SD, e não em fitas magnéticas. Classifica-se, pela RGI 6, na subposição de primeiro nível 8521.90.00, que não possui desdobramentos regionais na Nomenclatura Comum do Mercosul. 13. A Regra Geral Complementar da Tipi (RGC/Tipi) 1, determina que as Regras Gerais para
 
 Interpretação do Sistema Harmonizado se aplicarão, mutatis mutandis, para determinar, no âmbito de cada código, quando for o caso, o “Ex” aplicável, entendendo-se que apenas são comparáveis “Ex” de um mesmo código. 14. O código NCM 8521.90.00 possui o seguinte Ex-tarifário do IPI: Ex 01 - Aparelhos de reprodução de imagem e som em disco por meio óptico ou optomagnético. 15. O aparelho consultado não se enquadra no Ex 01 do código 8521.90.00, por ser aparelho predominantemente de gravação de vídeo e por não utilizar discos ópticos ou optomagnéticos como suporte.
 

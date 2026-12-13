@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: PREFEITURA MUN
 fonte: "https://sapl.campinas.sp.leg.br/norma/9664"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2006/9664/9664_texto_integral.pdf"
 sha256_fonte: "3f85a900b12054ec2889c698d915fea1ef7888015e7f13df358e30d09677b334"
-sha256_texto: "fbd92c040bd014cbee05cff5de9491b2e677e9f3f039d74696f29316bfb63380"
+sha256_texto: "654e4c593bff71ace0eac1321f70a4bd128fa7bd0bf36adc946b49dbe0c11414"
 baixado_em: "2026-10-22"
 ---
 
@@ -41,7 +41,7 @@ VI – 25 (vinte e cinco) empregos de motorista de ambulância.
 
 **Parágrafo único** – Na vacância, os empregos de que trata esta Lei serão automaticamente extintos.
 
-**Art. 2º** - A contratação do pessoal a que se refere esta lei será precedida de processo seletivo simplificado sujeito a ampla divulgação, inclusive através do Diário Oficial do Município, e dar- se-á pelo regime da Consolidação das Leis do Trabalho – CLT, por prazo determinado de 1 (um) ano, prorrogável por igual período.
+**Art. 2º** - A contratação do pessoal a que se refere esta lei será precedida de processo seletivo simplificado sujeito a ampla divulgação, inclusive através do Diário Oficial do Município, e dar-se-á pelo regime da Consolidação das Leis do Trabalho – CLT, por prazo determinado de 1 (um) ano, prorrogável por igual período.
 
 **Art. 3º** - Os vencimentos correspondentes aos empregos criados por esta Lei são os constantes do Anexo único, que integra esta Lei.
 

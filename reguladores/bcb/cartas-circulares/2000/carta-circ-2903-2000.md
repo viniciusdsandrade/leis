@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002903
 
 Altera o documento n. 15 - Estatistica Economico- Financeira (ESTFIN) do COSIF e esclarece acerca de seu preenchimento.
 
-Tendo em vista o disposto na Resolucao n. 2.682, de 21 de dezembro de 1999, e na Carta-Circular n. 2.899, de 1. de marco de 2000, e com fundamento no item 4 da Circular n. 1.540, de 6 de outu- bro de 1989, ficam criados no Plano Contabil das Instituicoes do Sis- tema Financeiro Nacional - COSIF os codigos de aglutinacao 11 a 19, para os Creditos de Risco Nivel AA ate H, para fins de elaboracao do documento n. 15 - Estatistica Economico-Financeira (ESTFIN) e inclui- dos nos seguintes titulos contabeis:
+Tendo em vista o disposto na Resolucao n. 2.682, de 21 de dezembro de 1999, e na Carta-Circular n. 2.899, de 1. de marco de 2000, e com fundamento no item 4 da Circular n. 1.540, de 6 de outubro de 1989, ficam criados no Plano Contabil das Instituicoes do Sistema Financeiro Nacional - COSIF os codigos de aglutinacao 11 a 19, para os Creditos de Risco Nivel AA ate H, para fins de elaboracao do documento n. 15 - Estatistica Economico-Financeira (ESTFIN) e incluidos nos seguintes titulos contabeis:
 
 I - codigo 11:
 
@@ -60,17 +60,17 @@ IX - codigo 19:
 
 2. Em decorrencia, ficam eliminados do COSIF os codigos ESTFIN 1, 2 e 3 representativos dos creditos normais, em atraso e em liqui- dacao, respectivamente.
 
-3. Os titulos e subtitulos contabeis constantes do COSIF 2.1 - Relacao de Contas, que estejam indicados na coluna "F" (ESTFIN) do campo aglutinacao com os numeros 11 a 19 sujeitam-se ao desdobramento estatistico previsto no documento n. 15, segundo a classificacao eco- nomica do tomador ou beneficiario da operacao, observada a aglutina- cao referida no item 1 desta Carta-Circular.
+3. Os titulos e subtitulos contabeis constantes do COSIF 2.1 - Relacao de Contas, que estejam indicados na coluna "F" (ESTFIN) do campo aglutinacao com os numeros 11 a 19 sujeitam-se ao desdobramento estatistico previsto no documento n. 15, segundo a classificacao economica do tomador ou beneficiario da operacao, observada a aglutina- cao referida no item 1 desta Carta-Circular.
 
-4. A existencia de saldo, por ocasiao dos balancetes mensais, em qualquer dos titulos e subtitulos que estejam indicados na coluna "F", implica o preenchimento do documento n. 15 - Estatistica Econo- mico-Financeira, sendo que os totais equivalentes aos codigos 11.0.0.0.0-2 CREDITOS RISCO NIVEL AA, 12.0.0.0.0-5 CREDITOS RISCO NIVEL A, 13.0.0.0.0-8 CREDITOS RISCO NIVEL B, 14.0.0.0.0-1 CREDITOS RISCO NIVEL C, 15.0.0.0.0-4 CREDITOS RISCO NIVEL D, 16.0.0.0.0-7 CREDITOS RISCO NIVEL E, 17.0.0.0.0-0 CREDITOS RISCO NIVEL F, 18.0.0.0.0-3 CREDITOS RISCO NIVEL G e 19.0.0.0.0-6 CREDITOS RISCO NIVEL H devem corresponder aos somatorios dos saldos dos titulos constantes da coluna "F", indicados com os n.s 11 a 19, respectiva- mente.
+4. A existencia de saldo, por ocasiao dos balancetes mensais, em qualquer dos titulos e subtitulos que estejam indicados na coluna "F", implica o preenchimento do documento n. 15 - Estatistica Economico-Financeira, sendo que os totais equivalentes aos codigos 11.0.0.0.0-2 CREDITOS RISCO NIVEL AA, 12.0.0.0.0-5 CREDITOS RISCO NIVEL A, 13.0.0.0.0-8 CREDITOS RISCO NIVEL B, 14.0.0.0.0-1 CREDITOS RISCO NIVEL C, 15.0.0.0.0-4 CREDITOS RISCO NIVEL D, 16.0.0.0.0-7 CREDITOS RISCO NIVEL E, 17.0.0.0.0-0 CREDITOS RISCO NIVEL F, 18.0.0.0.0-3 CREDITOS RISCO NIVEL G e 19.0.0.0.0-6 CREDITOS RISCO NIVEL H devem corresponder aos somatorios dos saldos dos titulos constantes da coluna "F", indicados com os n.s 11 a 19, respectivamente.
 
-5. As operacoes de credito, arrendamento mercantil e outras operacoes com caracteristicas de concessao de credito devem ser in- formadas pelo seu valor contabil na forma definida no item 13 da Car- ta-Circular n. 2.899, de 2000, observado que para as operacoes de ar- rendamento mercantil o valor contabil deve corresponder ao valor presente das contraprestacoes dos contratos, utilizando-se a taxa in- terna de retorno de cada contrato na forma do disposto na Circular n. 1.429, de 20 de janeiro de 1989, valor esse que deve estar registrado na correspondente conta de compensacao.
+5. As operacoes de credito, arrendamento mercantil e outras operacoes com caracteristicas de concessao de credito devem ser informadas pelo seu valor contabil na forma definida no item 13 da Carta-Circular n. 2.899, de 2000, observado que para as operacoes de arrendamento mercantil o valor contabil deve corresponder ao valor presente das contraprestacoes dos contratos, utilizando-se a taxa interna de retorno de cada contrato na forma do disposto na Circular n. 1.429, de 20 de janeiro de 1989, valor esse que deve estar registrado na correspondente conta de compensacao.
 
-6. Ficam incluidas no documento n. 15, com o codigo 20, infor- macoes relativas ao total de provisoes para creditos de liquidacao duvidosa assim distribuidas:
+6. Ficam incluidas no documento n. 15, com o codigo 20, informacoes relativas ao total de provisoes para creditos de liquidacao duvidosa assim distribuidas:
 
 20.0.0.0.0-8 PROVISOES PARA CREDITOS DE LIQUIDACAO DUVIDOSA NOS NIVEIS DE RISCO 20.1.0.0.0-5 RISCO NIVEL AA 20.2.0.0.0-2 RISCO NIVEL A 20.3.0.0.0-9 RISCO NIVEL B 20.4.0.0.0-6 RISCO NIVEL C 20.5.0.0.0-3 RISCO NIVEL D 20.6.0.0.0-0 RISCO NIVEL E 20.7.0.0.0-7 RISCO NIVEL F 20.8.0.0.0-4 RISCO NIVEL G 20.9.0.0.0-1 RISCO NIVEL H .
 
-7. Esta Carta-Circular entra em vigor na data de sua publica- cao.
+7. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 23 de marco de 2000.
 

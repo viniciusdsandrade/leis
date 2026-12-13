@@ -28,7 +28,7 @@ a) quando optarem pela alternativa de vinculação de LTN ao compulsório, se n�
 
 b) deverão preencher cartões de autógrafos junto à GEDIP, para a movimentação da conta específica, exceto se as pessoas autorizadas a movimentá-la já estiverem credenciadas;
 
-c) a solicitação de vincular LTN em custódia aos depósitos compulsórios efetivar- se-á mediante preenchimento de modelo fornecido pelo Banco Central do Brasil anexo nº II, devendo uma das vias, devidamente autenticada, ser apresentada à Gerência de Operações Bancárias (GEBAN);
+c) a solicitação de vincular LTN em custódia aos depósitos compulsórios efetivar-se-á mediante preenchimento de modelo fornecido pelo Banco Central do Brasil anexo nº II, devendo uma das vias, devidamente autenticada, ser apresentada à Gerência de Operações Bancárias (GEBAN);
 
 d) o pedido de desvinculação será instruído através de formulários próprios, também fornecidos pelo Banco Central do Brasil modelo anexo III, encaminhados à GEDIP, com trânsito preliminar pela GEBAN.
 

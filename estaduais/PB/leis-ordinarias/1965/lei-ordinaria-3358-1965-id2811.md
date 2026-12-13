@@ -39,7 +39,7 @@ Art. 3? - Ressalvado o dispôsto nos $ $ 1? e 2º, do art. 14, bem assim no art.
 
 **Art. 49** - Na conta dos autos serão incluidos, além das custas as despesas de condução, publicação de editais e avisos, de documentos, selos de petições e fôlhas, despesas com serviço postal e telegráfico ou telefônico, ta xas judiciárias, papel, bem como outras quaisquer despesas processuais.
 
-**Art. 5º** - Contar-se-ão ainda como custas, as despesas com a guarda e conservaçao dos bens depositados, despesas com arrolamento e remoção nas ações de despejo, reintegração de posse, nunciação de obra no- va e ações demolitórias.
+**Art. 5º** - Contar-se-ão ainda como custas, as despesas com a guarda e conservaçao dos bens depositados, despesas com arrolamento e remoção nas ações de despejo, reintegração de posse, nunciação de obra nova e ações demolitórias.
 
 **Art. 69** - Para os atos que se houverem de praticar fora de Cartório ou Auditório, a parte que tiver requerido ou promovido a diligên - cia, fornecerá a condução aos Juizes, Promotores e demais Serventuários da Justiça.
 
@@ -49,13 +49,13 @@ Art. 3? - Ressalvado o dispôsto nos $ $ 1? e 2º, do art. 14, bem assim no art.
 
 **Art. 79** - Quando se efetuar no mesmo lugar, seguidamen-
 
-- 3 - te, mais de um ato ou diligência, relativo a feitos diversos, as despesas d e condução e estada das pessoas integrantes do Juizo, devidas pelos mesmos fei- tos, serão divididas em partes iguais.
+- 3 - te, mais de um ato ou diligência, relativo a feitos diversos, as despesas d e condução e estada das pessoas integrantes do Juizo, devidas pelos mesmos feitos, serão divididas em partes iguais.
 
 **Art. 89** - A conta das custas será feita na ação, de acôrdo com as tabelas da presente Lei.
 
 **Art. 99** - As despesas de condução dos Oficiais de Justiça, dos peritos ou outros Serventuários, quando devidas, serao cobradas de confor midade com a distância a ser percorrida, levando-se em conta o custo do trans porte adequado à prática do ato.
 
-**Art. 10** - Nas certidões, alvarás, ofícios, cartas de sen - tenças e outras peças extraidas dos autos, livros ou documentos, em que a s custas e emolumentos são contados por fôlha, ou página, a primeira página de- verá conter quinze (15) linhas e as páginas seguintes vinte e cinco (25) linhas.
+**Art. 10** - Nas certidões, alvarás, ofícios, cartas de sen - tenças e outras peças extraidas dos autos, livros ou documentos, em que a s custas e emolumentos são contados por fôlha, ou página, a primeira página deverá conter quinze (15) linhas e as páginas seguintes vinte e cinco (25) linhas.
 
 **Parágrafo único** - Serão devidas custas e emolumentos pe la primeira e última páginas, ainda que tenham sido utilizadas somente em par te.
 
@@ -63,19 +63,19 @@ Art. 3? - Ressalvado o dispôsto nos $ $ 1? e 2º, do art. 14, bem assim no art.
 
 **Art. 11** - Contra a cobrança de custas e emolumentos, bem como despesas indevidas, poderá o interessado reclamar, por petiçao, no Juiz do feito.
 
-**Parágrafo único** - Ouvido o Serventuario, no prazo de cin - co (5) dias o Juiz proferirá sua decisão, da qual caberá recurso para os Corre- gedores respectivos e da decisão dêstes para o Conselho Superior da Justiça, no
+**Parágrafo único** - Ouvido o Serventuario, no prazo de cin - co (5) dias o Juiz proferirá sua decisão, da qual caberá recurso para os Corregedores respectivos e da decisão dêstes para o Conselho Superior da Justiça, no
 
 - 4 - prazo de cinco (5) dias.
 
 **Art. 12** - As dúvidas suscitadas sobre a aplicação das Ta - belas que acompanham esta Lei, serão resolvidas pelo Juiz do feito quando se tratar de custas e despesas judiciais e pelos Corregedores respectivos quan d o se tratar de emolumentos de atos notariais e extra-judiciais, cabendo recurso, em qualquer dos casos, para o Conselho Superior da Justiça.
 
-**Art. 13** - A apreciação e o julgamento das infrações a esta Lei, imputadas a Juiz, inclusive os Corregedores, serao da competência origi- nária do Conselho Superior da Justiça, ao qual caberá a aplicaçao da pena disci plinar, havendo recurso para o Tribunal de Justiça. CAPITULO IV Do pagamento das custas
+**Art. 13** - A apreciação e o julgamento das infrações a esta Lei, imputadas a Juiz, inclusive os Corregedores, serao da competência originária do Conselho Superior da Justiça, ao qual caberá a aplicaçao da pena disci plinar, havendo recurso para o Tribunal de Justiça. CAPITULO IV Do pagamento das custas
 
-**Art. 14** - As custas fixadas para as ações ou processos não compreendem a execução da sentença e serão pagas em duas prestações de cinquenta por cento (50%) cada uma. A primeira prestação, logo após o des- pacho à petição inicial, e a segunda, antes da sentença de primeira instância.
+**Art. 14** - As custas fixadas para as ações ou processos não compreendem a execução da sentença e serão pagas em duas prestações de cinquenta por cento (50%) cada uma. A primeira prestação, logo após o despacho à petição inicial, e a segunda, antes da sentença de primeira instância.
 
 **§ 19** - As custas com a interposição de recurso serão pa - gas antes do envio dos autos ao Tribunal de Justiça. $ 2º - O preparo dos autos que deverão ser remetidos à Superior Instância será feito na Comarca, devendo o Escrivão aplicar ao pro - cesso em sêlos estaduais o valor dos atos judiciais que naquela Corte serão pra ticados e cujo pagamento é feito nessa modalidade, conforme dispõe êste Regi - mento. Quanto aos atos devidos aos Serventuários do Tribunal, o Escrivão providenciará seu envio pelo Departamento Nacional de Correios e Telégrafos ,
 
-- 5 - Estabelecimento Bancário, ou qualquer outro meio idôneo, diretamente ao Se- cretário daquela Casa que fará sua distribuição a quem de direito, devendo o comprovante da remessa ser anexado aos autos. As despesas de remessa correrão por conta da parte.
+- 5 - Estabelecimento Bancário, ou qualquer outro meio idôneo, diretamente ao Secretário daquela Casa que fará sua distribuição a quem de direito, devendo o comprovante da remessa ser anexado aos autos. As despesas de remessa correrão por conta da parte.
 
 **§ 39** - Os emolumentos relativos aos atos notariais extra- -judiciais serão exigíveis logo que concluidos.
 
@@ -99,7 +99,7 @@ Art. 3? - Ressalvado o dispôsto nos $ $ 1? e 2º, do art. 14, bem assim no art.
 
 **Art. 20** - As custas contadas aos Advogados quando não funcionarem como representantes da Assistência Judiriária, reverterão para a Ordem dos Advogados, Secção da Paraíba.
 
-**§ 19** - Na Comarca da Capital essas custas, bem assim as destinadas à Associação dos Magistrados e Associação do Ministério Público, serao entregues, pelo Escrivão do feito, aos respectivos Tesoureiros ou pes - soas indicadas pela Diretoria dessas entidades, dentro do prazo de cinco ( 5) dias, mediante guia em duplicata, ficando a primeira via em poder do Tesou- reiro e a segunda, onde será lançado o recibo do pagamento, com o Escrivão, que a juntará aos autos. No interior serao recolhidos às Repartições Fis cais do Estado, por meio de guias que serão extraidas em quatro (4) vias, de - vendo as primeira e segunda ficarem na Repartiçao, a terceira nos autos, jun- tamente com o recibo de recolhimento, e a quarta, ser enviada no fim de cada mês à Ordem e Associações, em João Pessoa.
+**§ 19** - Na Comarca da Capital essas custas, bem assim as destinadas à Associação dos Magistrados e Associação do Ministério Público, serao entregues, pelo Escrivão do feito, aos respectivos Tesoureiros ou pes - soas indicadas pela Diretoria dessas entidades, dentro do prazo de cinco ( 5) dias, mediante guia em duplicata, ficando a primeira via em poder do Tesoureiro e a segunda, onde será lançado o recibo do pagamento, com o Escrivão, que a juntará aos autos. No interior serao recolhidos às Repartições Fis cais do Estado, por meio de guias que serão extraidas em quatro (4) vias, de - vendo as primeira e segunda ficarem na Repartiçao, a terceira nos autos, juntamente com o recibo de recolhimento, e a quarta, ser enviada no fim de cada mês à Ordem e Associações, em João Pessoa.
 
 **§ 2º** - Essas guias são isentas de sêlos e deverao conter ,
 
@@ -113,9 +113,9 @@ Art. 3? - Ressalvado o dispôsto nos $ $ 1? e 2º, do art. 14, bem assim no art.
 
 **Art. 22** - Sem prejuizo de outras penalidades disciplina - res previstas emLei, os Serventuários e auxiliares da Justiça que receber em custas e emolumentos indevidos ou excessivos, ou infringirem as disposiç o e s desta Lei e das tabelas anexas, além da obrigação de restituir em dobro, a im portância indevida, serão punidos com multas que variam de Cr$ 200 (duzen - tos cruzeiros) a Cr$ 5.000 (cinco mil cruzeiros), verificada a má fé do infra - tor.
 
-**§ 19** - A multa constitui renda do Estado, devendo seu pa- gamento, assim como a restituição prevista neste artigo ser efetuados no pra- zo de cinco (5) dias pelo Serventuário ou auxiliar da Justiça, sob pena de sus - pensão do exercício de suas funções.
+**§ 19** - A multa constitui renda do Estado, devendo seu pagamento, assim como a restituição prevista neste artigo ser efetuados no prazo de cinco (5) dias pelo Serventuário ou auxiliar da Justiça, sob pena de sus - pensão do exercício de suas funções.
 
-**§ 20** - O pagamento da multa de que trata o parágrafo ante rior será feito em selos inutilizados no processo em que se aplicar a penalida- de.
+**§ 20** - O pagamento da multa de que trata o parágrafo ante rior será feito em selos inutilizados no processo em que se aplicar a penalidade.
 
 - 8 -
 
@@ -139,19 +139,19 @@ VII - Os assentos de nascimento, casamento e óbito de pessoas reco - nhecidamen
 
 **Art. 24** - A Fazenda Pública, vencida, não fica sujeita a
 
-- 9 - pagamento de custas aos funcionários ou serventuários que percebam vencimen- tos.
+- 9 - pagamento de custas aos funcionários ou serventuários que percebam vencimentos.
 
 #### CAPÍTULO V II Disposições Gerais
 
 **Art. 25** - Para efeito de fixação de custas, quando o feito se referir a venda ou arrendamento de bens de menores e incapazes, prevalece rá o prêço obtido em praça ou leilão.
 
-**Parágrafo único** - Se a venda realizar-se por outros melos, a pedido dos pais do menor, prevalecerá o prêço indicado na petição ou no alva- rá de licença.
+**Parágrafo único** - Se a venda realizar-se por outros melos, a pedido dos pais do menor, prevalecerá o prêço indicado na petição ou no alvará de licença.
 
 **Art. 26** - Nos embargos de terceiros prevalecerá o valor dos bens que o embargante declarar no articulado.
 
 **Art. 27** - Nos executivos fiscais não podem as custas ul - trapassar o triplo da divida ajuizada, caso em que, reembolsadas as despesas das diligências efetuadas, serão as custas proporcionalmente rateadas, pelo Juiz em despacho.
 
-**Parágrafo único** - Nos executivos fiscais cujo valor for in- ferior a Cr$ 500 (quinhentos cruzeiros) não haverá rateio, sendo as custas con - tadas pela metade.
+**Parágrafo único** - Nos executivos fiscais cujo valor for inferior a Cr$ 500 (quinhentos cruzeiros) não haverá rateio, sendo as custas con - tadas pela metade.
 
 **Art. 28** - A presente Lei incidirá sôbre os feitos judiciais em andamento e os atos extra-judiciais não concluidos, na parte em que houver sido feita, a partir da data de sua publicação.
 
@@ -159,7 +159,7 @@ VII - Os assentos de nascimento, casamento e óbito de pessoas reco - nhecidamen
 
 - 10 - plicação das tabelas anexas.
 
-**Art. 29** - Esta Lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de agosto de 1965; ano 77º da Proclamação da República. 20/18 rale
+**Art. 29** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 2 de agosto de 1965; ano 77º da Proclamação da República. 20/18 rale
 
 TABELA "A" ÍTEM ALÍNEA JULGAMENTO NO CÍVEL DE GRAU DE RECURSO
 
@@ -185,7 +185,7 @@ Distribuição ...
 
 c) Aos Desembargadores em função singular no Cível ou VII no Crime, relatorio sobre qualquer matéria
 
-Aos funcionarios da Secretaria do Tribunal de Justiça IX pelas certidoes, alvaras, editais e outros atos pre - vistos na Tabela "B", dos Escrivães, os mesmos e molumentos taxados para êsses serventuários - 7 tem VI - Tabela B. NOTAS 1 - Os emolumentos serão rateados em partes iguais entre os com - ponentes do órgão julgador. 2 - Nas Apelações e Agravos, havendo mais de um recorrente, serao divididos em partes iguais, implicando o pagamento de cada par- cela no preparo do respectivo recurso. 3 - Os emolumentos serão rateados consoante Portaria expedida pe- lo Conselho Superior da Justiça.
+Aos funcionarios da Secretaria do Tribunal de Justiça IX pelas certidoes, alvaras, editais e outros atos pre - vistos na Tabela "B", dos Escrivães, os mesmos e molumentos taxados para êsses serventuários - 7 tem VI - Tabela B. NOTAS 1 - Os emolumentos serão rateados em partes iguais entre os com - ponentes do órgão julgador. 2 - Nas Apelações e Agravos, havendo mais de um recorrente, serao divididos em partes iguais, implicando o pagamento de cada parcela no preparo do respectivo recurso. 3 - Os emolumentos serão rateados consoante Portaria expedida pelo Conselho Superior da Justiça.
 
 TABELA "E"
 
@@ -209,7 +209,7 @@ b) Desquite 500.000
 
 c) Cominatória, Declaratória, Venda e Arrematação de Bens, Ratificaçao de Protestos Maritimos, Processos de Na - turalizaçao, Atentados, Interpelações e Medidas Pre ventivas .. 200.000
 
-d) Mandados de Segurança e Ações Possessórias, Nulidade de Patente de Invenção e Marca de Indústria ou Comér- cio ... 200.000
+d) Mandados de Segurança e Ações Possessórias, Nulidade de Patente de Invenção e Marca de Indústria ou Comércio ... 200.000
 
 e) Processo Criminal - Juiz Singular 100.000
 
@@ -247,7 +247,7 @@ IV - a) Sòmente receberão custas os Magistrados, Membros do Ministério Públi
 
 b) Efetuando o pagamento das custas às pessoas que tenham funciona do no feito, qualquer importância depositada pela parte em excesso lhe será res tituida, incontinenti, pelo Escrivão que deligenciará sua intimação. A entrega,
 
-mediante recibo dos autos, será feita independentemente de despacho judicial. Não encontrada a parte ou não comparecendo esta a Cartório, no prazo de dez (10) dias, a contar da sua intimação, o Escrivão certificará o ocorrido e conclui- rá os autos ao Juiz que poderá determinar nova diligência, a ser feita por Oficial de Justiça. Realizada esta e não comparecendo a parte em dez (10) dias, ou não sendo encontrada, o Juiz determinará o recolhimento da quantia à Ordem dos Advogados, Secção da Paraíba, obedecido o rito do art. 20 e seus parágrafos , déste Regimento.
+mediante recibo dos autos, será feita independentemente de despacho judicial. Não encontrada a parte ou não comparecendo esta a Cartório, no prazo de dez (10) dias, a contar da sua intimação, o Escrivão certificará o ocorrido e concluirá os autos ao Juiz que poderá determinar nova diligência, a ser feita por Oficial de Justiça. Realizada esta e não comparecendo a parte em dez (10) dias, ou não sendo encontrada, o Juiz determinará o recolhimento da quantia à Ordem dos Advogados, Secção da Paraíba, obedecido o rito do art. 20 e seus parágrafos , déste Regimento.
 
 c) Nas ações de competência originária do Tribunal de Justiça a s custas serao pagas em selos, no montante de 20 % (vinte por cento) do previsto nos itens I ou Il desta Tabela, conforme seja a aplicável ao caso.
 
@@ -255,9 +255,9 @@ d) As precatórias para avaliação ou venda em hasta pública de bens, pa garã
 
 e) As demais precatórias pagarão 20% (vinte por cento) das custas pre vistas nos itens I ou II da presente Tabela, conforme seja a adequada no tipo da ação da qual foi extraída.
 
-f) As execuções de sentença, excetuadas as decorrentes de ações exe- cutivas, que nao mais pagarão custas, terão o valor destas calculado sôbre 30% (trinta por cento) do previsto nos itens I ou II desta Tabela, conforme seja o a - plicável ao feito.
+f) As execuções de sentença, excetuadas as decorrentes de ações executivas, que nao mais pagarão custas, terão o valor destas calculado sôbre 30% (trinta por cento) do previsto nos itens I ou II desta Tabela, conforme seja o a - plicável ao feito.
 
-g) O valor da ação compreenderá o principal, pena convencional, quan- do pedida, e os juros vencidos até a propositura da mesma.
+g) O valor da ação compreenderá o principal, pena convencional, quando pedida, e os juros vencidos até a propositura da mesma.
 
 h) As perícias, no tocante aos honorários dos peritos, serão arbitra - das pelo Juiz, após a conclusão dos trabalhos, num montante de até 20 % (vinte
 
@@ -265,7 +265,7 @@ por cento) das a que tenha direito o Escrivão. As custas de perícias que exi -
 
 j) As despesas com publicações de editais, avisos, serviço postal, te legráfico e telefônico serão pagas por quem requerer a diligência. Os casos omissos serao decididos pelo Juiz em despacho motivado.
 
-k) As custas serao pagas ao Escrivão do feito, que fará o rateio res- pectivo, dentro de 48 (quarenta e oito) horas, o mesmo ocorrendo com o prepa - ro dos recursos. 1) Quanto aos mandados de segurança, o disposto na letra d do ítem II desta tabela refere-se, únicamente, àqueles de valor inestimável. As custas dos que têm valor declarado sao calculadas conforme estabelece o ítem I da mesma tabela.
+k) As custas serao pagas ao Escrivão do feito, que fará o rateio respectivo, dentro de 48 (quarenta e oito) horas, o mesmo ocorrendo com o prepa - ro dos recursos. 1) Quanto aos mandados de segurança, o disposto na letra d do ítem II desta tabela refere-se, únicamente, àqueles de valor inestimável. As custas dos que têm valor declarado sao calculadas conforme estabelece o ítem I da mesma tabela.
 
 m) Nas falências e concordatas as custas serão calculadas e cobra - das sôbre o valor do ativo declarado ou apurado, aplicado o dispôsto no ítem I. As custas nos processos de habilitação de crédito e restituição de mercadori a s serão reduzidas a trinta por cento (30 %) do que dispõe o ítem I da presente tabe 1a.
 
@@ -273,9 +273,9 @@ n) Nas açoes executivas fiscais, havendo embargos, com os mesmos
 
 será depositada, pelo executado, a primeira prestação das custas, obedecido, m mais, o dispôsto no artigo 14 e seus parágrafos, dêste Regimento. Elas sò - mente serão distribuidas entre Juiz, Promotor e Serventuários após transitar em julgado a sentença. Reconhecendo essa o débito apenas parcialmente, o saldo das custas será devolvido à parte, de acôrdo com o que estatui a letra b do ítem IV desta Tabela. Julgada improcedente a ação, as custas serão devolvi - das ao executado e unicamente os servidores que tomaram parte no feito e que não percebem dos cofres públicos cobrarão da Repartição que a ajuizou as custas a que têm direito, calculados de acôrdo com o pedido inicial.
 
-o) Nos inventários a primeira parcela será calculada sóbre Cr$..... 1.000.000 (hum milhão de cruzeiros) e nos arrolamentos sôbre Cr$ 300. 000 (tre zentos mil cruzeiros) sendo o seu depósito feito pelo inventariante ou arrolant e após prestar o compromisso de estilo, completado o pagamento após o cálculo do imposto de transmissão de propriedade "Causa Mortis", sendo o valor do fei- to e da quantia a ser partilhada entre os herdeiros, compreendendo-se entre es- tes o meeiro.
+o) Nos inventários a primeira parcela será calculada sóbre Cr$..... 1.000.000 (hum milhão de cruzeiros) e nos arrolamentos sôbre Cr$ 300. 000 (tre zentos mil cruzeiros) sendo o seu depósito feito pelo inventariante ou arrolant e após prestar o compromisso de estilo, completado o pagamento após o cálculo do imposto de transmissão de propriedade "Causa Mortis", sendo o valor do feito e da quantia a ser partilhada entre os herdeiros, compreendendo-se entre estes o meeiro.
 
-p) Havendo reconvenção as custas serão majoradas de trinta por cen- to (30%). O pagamento desta majoração será feito pelo reconvinte, pelo modo determinado para o pagamento das custas da ação, mas a responsabilidade dos litigantes será fixada no julgado.
+p) Havendo reconvenção as custas serão majoradas de trinta por cento (30%). O pagamento desta majoração será feito pelo reconvinte, pelo modo determinado para o pagamento das custas da ação, mas a responsabilidade dos litigantes será fixada no julgado.
 
 q) No caso de nova distribuição do feito caberá aos Servidores que ne le já atuaram, inclusive Juiz e Membro do Ministério Público, a parcela das custas já exigível.
 
@@ -299,7 +299,7 @@ VI - Visto em Balanço em Casa Comercial 1.000 29 Atos do Ministério Público 1
 
 39 Atos do Distribuidor
 
-I - Ao distribuidor, em escrituras, serao atribuidas custas no valor de 15% das atribuidas ao Tabeli- ão
+I - Ao distribuidor, em escrituras, serao atribuidas custas no valor de 15% das atribuidas ao Tabelião
 
 VI - CERTIDÕES Negativas por pessoa física ou Jurídica inclusive buscas: 1) até 5 anos Cr$ 1.500
 
@@ -331,7 +331,7 @@ Emolumento Máximo . 80.000
 
 III - Averbação ..
 
-IV - Notificação, inclusive certidão e margem do registro e do documento, alem da con- dução Perimetro urbano
+IV - Notificação, inclusive certidão e margem do registro e do documento, alem da condução Perimetro urbano
 
 Perímetro rural 1.000
 
@@ -383,7 +383,7 @@ VIII - Reconhecimento de firma
 
 IX - Autenticação de documentos em fotocópias di go fotostática e equivalentes .
 
-X - Averbação nos livros em face de decisão ju- dicial ...•
+X - Averbação nos livros em face de decisão judicial ...•
 
 XI - Certidão ou traslado
 
@@ -399,7 +399,7 @@ b) Além de 20 anos.............. 2.000 NOTAS 1a. Nas permutas os emolumentos se
 
 TABELA "E" DOS OFICIAIS DO REGISTRO CIVIL DAS PESSOAS NATURAIS 1 - Dos atos que lhe sejam permitidos praticar como Tabeliães de Notas, o taxado para estes. DO CASAMENTO
 
-a) Pela autuação dos documentos apresentados pelos nubentes bem todo e qualquer ato para essa finali dade, celebração no Cartório ou na sala das audi- ências inclusive certidão Cr$ 7.000
+a) Pela autuação dos documentos apresentados pelos nubentes bem todo e qualquer ato para essa finali dade, celebração no Cartório ou na sala das audiências inclusive certidão Cr$ 7.000
 
 b) Fora do Cartório ou audiência, excluida a condução que será fornecida pelos interessados 10.000
 
@@ -409,17 +409,17 @@ d) Afixação de edital de outro Cartório 2.000 DOS ASSENTOS, INCLUSIVE A CERTI
 
 a) Fora do prazo ....... 2.000
 
-b) Fora do prazo sujeito a petiçao ao Juiz 2.500 Do registro ou inscrição de emancipação, interdi ção, ausência e aquisição definitiva de naciona- lidade brasileira ou da transcrição de registro de nascimento, casamento ou óbito verifica no estrangeiro, inclusive certidão fornecida a par te............... 5.000
+b) Fora do prazo sujeito a petiçao ao Juiz 2.500 Do registro ou inscrição de emancipação, interdi ção, ausência e aquisição definitiva de nacionalidade brasileira ou da transcrição de registro de nascimento, casamento ou óbito verifica no estrangeiro, inclusive certidão fornecida a par te............... 5.000
 
 a) Retificação ...... 4.000
 
 b) Averbação............ 1.000 De certidão de inteiro teor até 5 anos 1.500 De mais de 5 anos até 15 anos 2.000
 
-De mais de 15 anos até 30 anos 2.500 De mais de 30 anos 3.000 NOTAS 1a. Se a parte indicar o dia, mês e ano terá direito ao desconto de 20 %. 2a. As certidões fornecidas para fins de alistamen t o militar, eleitoral, para assistência judiciária, e bem assim, em virtude de requisição de autorida de Judicial, policial ou do Ministério Público são isentas de custas e de sêlo, não podendo ser usa- das para fins diversos do indicado.
+De mais de 15 anos até 30 anos 2.500 De mais de 30 anos 3.000 NOTAS 1a. Se a parte indicar o dia, mês e ano terá direito ao desconto de 20 %. 2a. As certidões fornecidas para fins de alistamen t o militar, eleitoral, para assistência judiciária, e bem assim, em virtude de requisição de autorida de Judicial, policial ou do Ministério Público são isentas de custas e de sêlo, não podendo ser usadas para fins diversos do indicado.
 
 TABELA "F" ATOS DOS OFICIAIS DE PROTESTOS DE LETRAS E TÍTULOS
 
-I - Da apresentação, protesto e registro de instrumento de protesto quando houver, de letra de câmbio, pro missoria, duplicata ou qualquer outro título, inclu- sive intimação e notificação processual ou por edi- tal, alem das despesas de edital e conduçao, sobre o valor do título:
+I - Da apresentação, protesto e registro de instrumento de protesto quando houver, de letra de câmbio, pro missoria, duplicata ou qualquer outro título, inclusive intimação e notificação processual ou por edital, alem das despesas de edital e conduçao, sobre o valor do título:
 
 a) Valor até Cr$ 1.000
 
@@ -431,7 +431,7 @@ d) De mais de Cr$ 10.000 até Cr$ 20.000 1.500
 
 e) Acima de Cr$ 20. 000 mais Cr$ 8 por mil ou fra çao .
 
-II - De certidao de protesto, por pessoa ainda que se re- fira ao nome por extenso ou abreviado
+II - De certidao de protesto, por pessoa ainda que se refira ao nome por extenso ou abreviado
 
 a) Até 5 anos ..... 1.500 b)De mais de 5 anos até 10 anos 2.000
 
@@ -471,4 +471,4 @@ b) Idem loteamento rural, por gleba.. 1.000
 
 c) Averbação à margem da inscrição, o mesmo ta - xado no ítem II
 
-d) De intimação, além das despesas de condução ou publicação pela imprensa, por lote .. 2.000 NOTA A qualificação do loteamento como rural ou ur- bano dependerá da destinação ou utilização do imó - vel.
+d) De intimação, além das despesas de condução ou publicação pela imprensa, por lote .. 2.000 NOTA A qualificação do loteamento como rural ou urbano dependerá da destinação ou utilização do imó - vel.

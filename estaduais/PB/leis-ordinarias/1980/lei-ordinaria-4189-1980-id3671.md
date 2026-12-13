@@ -21,15 +21,15 @@ LEI N.° 4.189 , de 12 de de 19 80 novembro Cria cargos na Secretaria da Seguran
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Ficam criados dezesseis (16) cargos de Dele gados Distritals, Nível DAS-5 e oito (08) cargos de Assistente Social, NI vel ANS-901, sendo quatro (04) Delegados Distritais e quatro (04) Assis- tentes Sociais para JOÃO PESSOA e igual numero para CAMPINA GRANDE e dois (02) Delegados Distritais para cada um dos seguintes Municípios: PATOS, SOUSA, CAJAZEIRAS e GUARABIRA.
+**Art. 1°** - Ficam criados dezesseis (16) cargos de Dele gados Distritals, Nível DAS-5 e oito (08) cargos de Assistente Social, NI vel ANS-901, sendo quatro (04) Delegados Distritais e quatro (04) Assistentes Sociais para JOÃO PESSOA e igual numero para CAMPINA GRANDE e dois (02) Delegados Distritais para cada um dos seguintes Municípios: PATOS, SOUSA, CAJAZEIRAS e GUARABIRA.
 
-**Art. 2º** - Os cargos criados na forma do artigo ante- rior têm sua lotação fixada na Secretaria da Segurança Püblica.
+**Art. 2º** - Os cargos criados na forma do artigo anterior têm sua lotação fixada na Secretaria da Segurança Püblica.
 
-**Art. 3º** - O Poder Executivo, através de Decreto, dis- porá sobre as atribuições, jurisdição e competência dos cargos criados por força da presente lei.
+**Art. 3º** - O Poder Executivo, através de Decreto, disporá sobre as atribuições, jurisdição e competência dos cargos criados por força da presente lei.
 
-**Art. 4°** - Os cargos de Delegados Distritais de que trata esta lei, serão providos por graduados em Ciências Jurídicas e So- ciais.
+**Art. 4°** - Os cargos de Delegados Distritais de que trata esta lei, serão providos por graduados em Ciências Jurídicas e Sociais.
 
-**Art. 5°** - O Poder Executivo fica autorizado a abrir no corrente exercício, o crédito suplementar de até CR$ 3.000,000,00 (Três Milhões de Cruzelros), destinado a ocorrer a despesas com a execução des- ta Lei.
+**Art. 5°** - O Poder Executivo fica autorizado a abrir no corrente exercício, o crédito suplementar de até CR$ 3.000,000,00 (Três Milhões de Cruzelros), destinado a ocorrer a despesas com a execução desta Lei.
 
 ДІВ:! 8ü colonias
 
@@ -43,13 +43,13 @@ LEI N.° 4.189 , de 12 de de 1980 novembro Cria cargos na Secretaria da Seguran�
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Ficam criados dezesseis (16) cargos de Dele gados Distritais, Nivel DAS-5 e oito (08) cargos de Assistente Social, Ni vel DAS-6, sendo quatro (04) Delegados Distritais e quatro (04) Assisten- tes Sociais para JOÃO PESSOA e igual número para CAMPINA GRANDE e dois (02) Delegados Distritais para cada um dos seguintes Municípios: PATOS , SOUSA, CAJAZEIRAS e GUARABIRA.
+**Art. 1°** - Ficam criados dezesseis (16) cargos de Dele gados Distritais, Nivel DAS-5 e oito (08) cargos de Assistente Social, Ni vel DAS-6, sendo quatro (04) Delegados Distritais e quatro (04) Assistentes Sociais para JOÃO PESSOA e igual número para CAMPINA GRANDE e dois (02) Delegados Distritais para cada um dos seguintes Municípios: PATOS , SOUSA, CAJAZEIRAS e GUARABIRA.
 
 **Art. 2°** - Os cargos criados na forma do artigo anteri or têm sua lotação fixada na Secretaria da Segurança Pública.
 
-**Art. 3º** - O Poder Executivo, através de Decreto, dis- porá sobre as atribuições, jurisdição e competência dos cargos criados por força da presente lei.
+**Art. 3º** - O Poder Executivo, através de Decreto, disporá sobre as atribuições, jurisdição e competência dos cargos criados por força da presente lei.
 
-**Art. 4°** - Os cargos de Delegados Distritais de que trata esta lei, serão providos por graduados em Ciências Jurídicas e So- ciais.
+**Art. 4°** - Os cargos de Delegados Distritais de que trata esta lei, serão providos por graduados em Ciências Jurídicas e Sociais.
 
 **Art. 5º** - O Poder Executivo fica autorizado a abrir, no corrente exercício, o crédito especial de até CR$ 3.000,000,00 ( Três Milhões de Cruzeiros), destinado a ocorrer a despesas com a execução des ta Lei.
 

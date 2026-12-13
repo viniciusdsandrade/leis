@@ -248,7 +248,7 @@ A Assembleia Constituinte do Estado do Maranhão usando dos poderes que lhe fora
 
 ### TÍTULO I Disposições Preliminares
 
-**Art. 1º** - O Estado do Maranhão e os Municípios integram, com autonomia político- administrativa, a República Federativa do Brasil.
+**Art. 1º** - O Estado do Maranhão e os Municípios integram, com autonomia político-administrativa, a República Federativa do Brasil.
 
 **§ 1º** - Todo o poder emana do povo, que o exerce por meio de representantes eleitos ou diretamente, nos termos da Constituição Federal e desta Constituição.
 
@@ -1686,7 +1686,7 @@ II – Polícia Civil;
 
 III – Corpo de Bombeiros Militar.
 
-**Parágrafo único** – O sistema de segurança pública de que trata este artigo subordina- se ao Governador do Estado.
+**Parágrafo único** – O sistema de segurança pública de que trata este artigo subordina-se ao Governador do Estado.
 
 **Art. 113** – Ao órgão central do Sistema de Segurança Pública cabe a organização e coordenação dos órgãos responsáveis pela segurança pública, para garantir a eficiência deles. (modificado pela Emenda à Constituição nº 023, de 18/12/98).
 
@@ -1836,7 +1836,7 @@ b) sobre o valor total da operação, quando mercadorias forem fornecidas com se
 
 II – não incidirá sobre:
 
-a) operações que destinem ao exterior produtos industrializados, excluídos os semi- elaborados definidos em lei complementar;
+a) operações que destinem ao exterior produtos industrializados, excluídos os semi-elaborados definidos em lei complementar;
 
 b) operações que destinem a outros Estados petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica;
 
@@ -2432,7 +2432,7 @@ XI – representar ao Poder competente sobre irregularidades ou abusos apurados.
 
 **Art. 174** – O Estado e os Municípios, com observância dos preceitos estabelecidos na Constituição Federal, atuarão no sentido da realização do desenvolvimento econômico
 
-e da justiça social, com finalidade de assegurar a elevação dos níveis de vida e bem- estar da população.
+e da justiça social, com finalidade de assegurar a elevação dos níveis de vida e bem-estar da população.
 
 **§ 1º** - Como agente normativo e regulador da atividade econômica, o Estado exercerá, na forma da lei, as funções de fiscalização, incentivo e planejamento, sendo livre a iniciativa privada, desde que não contrarie o interesse público.
 
@@ -2762,7 +2762,7 @@ Emenda à Constituição nº 052/2007).
 
 **Art. 228** – O patrimônio cultural do Estado é constituído dos bens materiais e imateriais portadores de referência à identidade, à ação e à memória dos diferentes grupos que se destacaram na defesa dos valores nacionais e estaduais, entre os quais:
 
-I – as obras, objetos, documentos, monumentos e outras manifestações artístico- culturais;
+I – as obras, objetos, documentos, monumentos e outras manifestações artístico-culturais;
 
 II – os conjuntos urbanos e sítios de valor histórico, paisagístico, artístico, arqueológico, paleontológico, ecológico e científico;
 
@@ -2832,7 +2832,7 @@ II – o tratamento diferenciado para o desporto profissional e amador.
 
 § 2º- O Estado e os Municípios da Ilha de Upaon-Açu desenvolverão em conjunto um programa de recuperação e conservação dos seus rios, riachos, lagos e fontes naturais, bem como o estabelecimento de suas paisagens naturais notáveis.
 
-**Art. 240** – A atividade econômica e social conciliar-se-á com a proteção ao meio ambiente. A utilização dos recursos naturais será feita de forma racional para preservar as espécies nos seus caracteres biológicos, na sua ecologia, harmonia e funcionalidade dos ecossistemas, para evitar danos à saúde, à segurança e ao bem- estar das populações.
+**Art. 240** – A atividade econômica e social conciliar-se-á com a proteção ao meio ambiente. A utilização dos recursos naturais será feita de forma racional para preservar as espécies nos seus caracteres biológicos, na sua ecologia, harmonia e funcionalidade dos ecossistemas, para evitar danos à saúde, à segurança e ao bem-estar das populações.
 
 **Art. 241** – Na defesa do meio ambiente, o Estado e os Municípios levarão em conta as condições dos aspectos locais e regionais, e assegurarão:
 
@@ -3072,7 +3072,7 @@ III – o Projeto de Lei Orçamentária do Estado será encaminhado até quatro 
 
 **Art. 17** - O Estado promoverá, no prazo de cinco anos, as medidas administrativas e judiciais, necessárias ao inicio e conclusão dos trabalhos discriminatórios de suas terras devolutas.
 
-**Art. 18** - O Forte Vera Cruz, na cidade de Rosário, e o Forte de Santo Antonio da Barra, na Ilha de Upaon-Açu, serão tombados para constituírem patrimônio histórico- cultural do Estado, com a sua transformação em museu.
+**Art. 18** - O Forte Vera Cruz, na cidade de Rosário, e o Forte de Santo Antonio da Barra, na Ilha de Upaon-Açu, serão tombados para constituírem patrimônio histórico-cultural do Estado, com a sua transformação em museu.
 
 **Art. 19** - Fica criada a Região Metropolitana da Grande São Luís, com a abrangência, organização e funções definidas em lei complementar.
 
@@ -4612,7 +4612,7 @@ Art. 3°- A Constituição Estadual passa a vigorar acrescida do Art. 102–A:
 
 “Art. 102 – A. O Ministério Público junto ao Tribunal de Contas é essencial à função de controle externo exercida pelo Estado, aplicando-se aos seus membros as disposições desta seção pertinentes a direitos, vedações e forma de investidura.
 
-§ 1º- Ao Ministério Público junto ao Tribunal de Contas, aplicam- se os princípios institucionais da unidade, da indivisibilidade e da independência funcional.
+§ 1º- Ao Ministério Público junto ao Tribunal de Contas, aplicam-se os princípios institucionais da unidade, da indivisibilidade e da independência funcional.
 
 § 2º- Os Procuradores do Ministério Público junto ao Tribunal de Contas formarão lista tríplice dentre seus integrantes, na forma da Lei Orgânica do Tribunal, para escolha de seu Procurador-Geral, que será nomeado pelo Governador do Estado, para mandato de dois anos, permitida uma recondução.
 
@@ -4914,7 +4914,7 @@ IV –..........................................................................
 
 c) aferição do merecimento conforme o desempenho e pelos critérios objetivos de produtividade, presteza e segurança no exercício da jurisdição e pela freqüência e aproveitamento em cursos reconhecidos de aperfeiçoamento;
 
-d) na apuração de antigüidade, o tribunal somente poderá recusar o juiz mais antigo pelo voto fundamentado de dois terços de seus membros, conforme procedimento próprio, e assegurada ampla defesa, repetindo- se a votação até fixar-se a indicação;
+d) na apuração de antigüidade, o tribunal somente poderá recusar o juiz mais antigo pelo voto fundamentado de dois terços de seus membros, conforme procedimento próprio, e assegurada ampla defesa, repetindo-se a votação até fixar-se a indicação;
 
 e) não será promovido o juiz que, injustificadamente, retiver autos em seu poder além do prazo legal, não podendo devolvê-los ao cartório sem o devido despacho ou decisão;
 

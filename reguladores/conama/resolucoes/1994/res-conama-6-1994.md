@@ -23,9 +23,9 @@ Estabelece definições e parâmetros mensuráveis para análise de sucessão ec
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada pela Lei no
 
-Biomas 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199244, e tendo em vista o disposto em seu Regimento Interno, e Considerando o disposto no § 1o, do artigo 1o, da Resolução CONAMA nº 10, de 1 de outubro de 1993, publicada no DOU, de 3/11/93, que determina a apresentação de pa- râmetros mensuráveis para análise dos estágios de sucessão ecológica da Mata Atlântica, resolve:
+Biomas 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199244, e tendo em vista o disposto em seu Regimento Interno, e Considerando o disposto no § 1o, do artigo 1o, da Resolução CONAMA nº 10, de 1 de outubro de 1993, publicada no DOU, de 3/11/93, que determina a apresentação de parâmetros mensuráveis para análise dos estágios de sucessão ecológica da Mata Atlântica, resolve:
 
-**Art. 1o** Considera-se vegetação florestal primária no Estado do Rio de Janeiro a for- ma de vegetação de máxima expressão local, com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies.
+**Art. 1o** Considera-se vegetação florestal primária no Estado do Rio de Janeiro a forma de vegetação de máxima expressão local, com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originais de estrutura e de espécies.
 
 **Art. 2o** As formações florestais abrangidas pela Mata Atlântica, no Estado do Rio de Janeiro, compreendem a Floresta Ombrófila Densa e a Floresta Estacional Semidecidual que, em seus estágios sucessionais secundários, apresentam os seguintes parâmetros estipulados com base em amostragens que consideraram indivíduos arbóreos com DAP médio de 10 cm.
 
@@ -45,7 +45,7 @@ g) ausência de subosque;
 
 h) serapilheira, quando existente, forma uma camada fina pouco decomposta, contínua ou não;
 
-i) as espécies herbáceas ou de pequeno porte mais comuns e indicadoras desse está- gio são: alecrim-do-campo Baccharis dracunculifolia (Compositae), assa-peixe Vernonia polyanthes (Compositae), cambará Lantana camara (Verbenaceae), guaximba Urena lobata (Malvaceae), guizo-de-cascavel Crotalaria mucronata (Leguminosae), erva-colégio- Elephantopus mollis (Compositae), juá Solanum aculeatissimum (Solanaceae), jurubeba Solanum paniculatum (Solanaceae), pindoba Attalea humilis (Palmae), pixirica Clidemia hirta (Melastomataceae), sapê Imperata brasiliensis (Gramineae), samambaia-das-taperas Pteridium aquilinum (Polypodiaceae), oficial-de-sala Asclepias curassavica (Asclepiada- 44 Lei revogada pela Lei no 9.649, de 27 de maio de 1998
+i) as espécies herbáceas ou de pequeno porte mais comuns e indicadoras desse estágio são: alecrim-do-campo Baccharis dracunculifolia (Compositae), assa-peixe Vernonia polyanthes (Compositae), cambará Lantana camara (Verbenaceae), guaximba Urena lobata (Malvaceae), guizo-de-cascavel Crotalaria mucronata (Leguminosae), erva-colégio- Elephantopus mollis (Compositae), juá Solanum aculeatissimum (Solanaceae), jurubeba Solanum paniculatum (Solanaceae), pindoba Attalea humilis (Palmae), pixirica Clidemia hirta (Melastomataceae), sapê Imperata brasiliensis (Gramineae), samambaia-das-taperas Pteridium aquilinum (Polypodiaceae), oficial-de-sala Asclepias curassavica (Asclepiada- 44 Lei revogada pela Lei no 9.649, de 27 de maio de 1998
 
 ceae), vassourinha Sida spp. (Malvaceae), falsa-poaia Borreria verticillata (Rubiaceae), cipó-cabeludo Mikania spp. (Compositae),
 
@@ -83,7 +83,7 @@ d) há cipós, trepadeiras e abundância de epífitas;
 
 e) a área basal média é superior a 28 m2/ha; f ) serapilheira sempre presente, com intensa decomposição;
 
-g) as espécies arbóreas podem ser remanescentes do estágio médio acrescidas de ou- tras que caracterizam esse estágio, como: canela-santa Vochysia laurifolia (Vochysiaceae), araribá Centrolobium robustum (Leguminosae), canela Ocotea, Nectandra, Cryptocarya (Lauraceae), canjerana Cabralea canjerana (Meliaceae), cedro Cedrela fissilis (Meliaceae), xixá Sterculia chicha (Sterculiaceae), sapucaia Lecythis pisonis (Lecythidaceae), cotieira Johannesia princeps (Euphorbiaceae), garapa Apuleia leiocarpa (Leguminosae), figueira Ficus spp. (Moraceae), jequitibá-branco Cariniana legalis (Lecythidaceae), jequitibá-rosa Cariniana estrellensis, jequitibá-rosa Couratari pyramidata (Lecythidaceae), bicuíba Virola oleifera (Miristicaceae), vinhático Plathymenia foliolosa (Leguminosae), perobas Aspidos-
+g) as espécies arbóreas podem ser remanescentes do estágio médio acrescidas de outras que caracterizam esse estágio, como: canela-santa Vochysia laurifolia (Vochysiaceae), araribá Centrolobium robustum (Leguminosae), canela Ocotea, Nectandra, Cryptocarya (Lauraceae), canjerana Cabralea canjerana (Meliaceae), cedro Cedrela fissilis (Meliaceae), xixá Sterculia chicha (Sterculiaceae), sapucaia Lecythis pisonis (Lecythidaceae), cotieira Johannesia princeps (Euphorbiaceae), garapa Apuleia leiocarpa (Leguminosae), figueira Ficus spp. (Moraceae), jequitibá-branco Cariniana legalis (Lecythidaceae), jequitibá-rosa Cariniana estrellensis, jequitibá-rosa Couratari pyramidata (Lecythidaceae), bicuíba Virola oleifera (Miristicaceae), vinhático Plathymenia foliolosa (Leguminosae), perobas Aspidos-
 
 perma spp. (Apocynaceae), guapeba Pouteria sp. (Sapotaceae), pau-d’alho Gallezia inte- grifolia (Phyttolaccaceae), airi Astrocaryum aculeatissimum (Palmae), aricanga Geonoma spp. (Palmae), palmito Euterpe edulis (Palmae), pindobuçu Attalea dubia (Palmae)
 
@@ -91,7 +91,7 @@ h) o subosque é menos expressivo que no estágio médio e geralmente muito rico
 
 § 4o Os parâmetros definidos neste artigo não são aplicáveis para restingas que serão objeto de regulamentação específica.
 
-**Art. 3o** Os parâmetros apresentados para tipificar os diferentes estágios de sucessão ecológica secundária variam de uma região geográfica para outra e dependem das condi- ções topográficas, edáficas, climáticas, assim como do uso pretérito que teve a área onde se situa uma determinada formação florestal, devendo os casos de dúvida ou aqueles não previstos nesta Resolução serem analisados e definidos pelo Órgão competente.
+**Art. 3o** Os parâmetros apresentados para tipificar os diferentes estágios de sucessão ecológica secundária variam de uma região geográfica para outra e dependem das condições topográficas, edáficas, climáticas, assim como do uso pretérito que teve a área onde se situa uma determinada formação florestal, devendo os casos de dúvida ou aqueles não previstos nesta Resolução serem analisados e definidos pelo Órgão competente.
 
 **Art. 4o** Esta Resolução entra em vigor na data de sua publicação, revogadas as dispo- Biomas sições em contrário.
 

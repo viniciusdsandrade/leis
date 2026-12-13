@@ -15,23 +15,23 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 1224 , DE 24 DE SETEMBRO DE 2003. Dispõe sobre a proibição do agenciamento de servi- ços funerários nas dependências dos estabelecimen- tos públicos de saúde e das unidades médico-legais e dá outras providências.
+GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA LEIN° 1224 , DE 24 DE SETEMBRO DE 2003. Dispõe sobre a proibição do agenciamento de serviços funerários nas dependências dos estabelecimentos públicos de saúde e das unidades médico-legais e dá outras providências.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** Fica expressamente proibida, no território do Estado de Rondônia, a presença de pessoas nas dependências dos estabelecimentos públicos de saúde e das unidades médico-legais, com fins de agenci- amento ou venda de produtos ou serviços de agências funerárias.
+**Art. 1°** Fica expressamente proibida, no território do Estado de Rondônia, a presença de pessoas nas dependências dos estabelecimentos públicos de saúde e das unidades médico-legais, com fins de agenciamento ou venda de produtos ou serviços de agências funerárias.
 
-**Art. 2°** O estabelecimento público de saúde que constatar o óbito de paciente, comunicará imedia- tamente o ocorrido aos respectivos familiares, observadas as disposições desta Lei.
+**Art. 2°** O estabelecimento público de saúde que constatar o óbito de paciente, comunicará imediatamente o ocorrido aos respectivos familiares, observadas as disposições desta Lei.
 
-**Parágrafo único.** Constatada a morte de paciente, internado ou removido para estabelecimento pú- blico de saúde, compete exclusivamente a este a responsabilidade pelo cadáver, até que sejam ultimadas todas as providências necessárias à liberação do corpo aos familiares.
+**Parágrafo único.** Constatada a morte de paciente, internado ou removido para estabelecimento público de saúde, compete exclusivamente a este a responsabilidade pelo cadáver, até que sejam ultimadas todas as providências necessárias à liberação do corpo aos familiares.
 
-**Art. 3º** A comunicação de que trata o artigo anterior se fará através do serviço específico, regula- mentado pela Secretaria de Estado da Saúde, que funcionará nas dependências dos estabelecimentos de saúde, diuturna e ininterruptamente.
+**Art. 3º** A comunicação de que trata o artigo anterior se fará através do serviço específico, regulamentado pela Secretaria de Estado da Saúde, que funcionará nas dependências dos estabelecimentos de saúde, diuturna e ininterruptamente.
 
-**Art. 4°** Somente com a presença dos familiares no estabelecimento público de saúde será entregue, pessoalmente, o formulário de declaração de óbito e liberado o cadáver para translado por funerária con- tratada pela família.
+**Art. 4°** Somente com a presença dos familiares no estabelecimento público de saúde será entregue, pessoalmente, o formulário de declaração de óbito e liberado o cadáver para translado por funerária contratada pela família.
 
 **Art. 5º** No caso de falecimento de indigentes e de pessoas cujos familiares ou responsáveis não atendam à comunicação prevista no art. 2°, a remoção dar-se-á na forma da legislação vigente.
 
-**Art. 6°** É vedada a comunicação do óbito à família por intermédio do servidor do estabelecimento público de saúde que não integre o serviço previsto nesta Lei, e nenhum servidor deverá comunicar o óbi- to as agências funerárias.
+**Art. 6°** É vedada a comunicação do óbito à família por intermédio do servidor do estabelecimento público de saúde que não integre o serviço previsto nesta Lei, e nenhum servidor deverá comunicar o óbito as agências funerárias.
 
 **Parágrafo único.** Exclui-se do disposto neste artigo, o médico que esteja assistindo o paciente no momento do óbito, estando os familiares do falecido presente na unidade de saúde, e a comunicação seja direta e pessoal.
 

@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.sertania.pe.leg.br/norma/83"
 fonte_texto: "https://sapl.sertania.pe.leg.br/media/sapl/public/normajuridica/2008/83/lo-1350-2008_2409.pdf"
 sha256_fonte: "6d875ed1c2375b264bab8f6265045491eb6f09ceec98a7d085ff22cc16864d75"
-sha256_texto: "7be2bb8abc26299afc0fde58d3ba30a7ee050d5db3f278f5b3597f5c245c8dbe"
+sha256_texto: "1a0e82f14d5cb1bd3aace8a9be63cbe9a22dbfa34923da2f991e543e3242edea"
 baixado_em: "2026-10-16"
 ---
 
@@ -21,13 +21,13 @@ GABINETE DO PREFEITO
 
 LEI Nº 1.350/08
 
-EMENTA: Cria a denominação de Esco- la de Música Demétrio Dias Araújo, a Escola de Música de Sertânia.
+EMENTA: Cria a denominação de Escola de Música Demétrio Dias Araújo, a Escola de Música de Sertânia.
 
-O Prefeito Constitucional do Município de Sertânia, Estado de Per- nambuco, no uso de suas atribuições conferidas pelo Art. 47, inciso IV, da Lei Orgânica Muni- cipal.
+O Prefeito Constitucional do Município de Sertânia, Estado de Pernambuco, no uso de suas atribuições conferidas pelo Art. 47, inciso IV, da Lei Orgânica Municipal.
 
 Faço saber que a Câmara aprovou e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica denominada de Escola de Música Demétrio Dias Araú- jo, a Escola de Música de Sertânia que funciona no prédio da Estação Ferroviária.
+**Art. 1º** - Fica denominada de Escola de Música Demétrio Dias Araújo, a Escola de Música de Sertânia que funciona no prédio da Estação Ferroviária.
 
 Art. 2º- Esta Lei entrará em vigor na data de sua publicação.
 

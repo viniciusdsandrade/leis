@@ -27,12 +27,12 @@ O Presidente da Asseabléia Laz saber que o Podar Lagialativo do Estado decreta 
 
 **Art. 38** - Revogan-se as disposições en ocatráries Paço da Assembléia Legislativa do Estado da Paral ba, 10 de Dezembro de 1958. PRESIDENTE EM EXERCÍCIO
 
-querida pelo interessado ao Secretário das Finanças, quando estiver a dí- vida ainda em cobrança amigável, e ao Juiz da Fazenda, quando em cobrança judicial.
+querida pelo interessado ao Secretário das Finanças, quando estiver a dívida ainda em cobrança amigável, e ao Juiz da Fazenda, quando em cobrança judicial.
 
 **Art. 6º** - As disposições desta Lei não aproveitam aos que já liquidaram seus débitos para com a Fazenda Estadual.
 
 **Art. 7º** - O direito dos autuantes e notificantes, no ca so de pagamento com a redução de que cogita o art. 4º, se reduz a 30 e a 10% do que fôr efetivamente recolhido a título de multa ou notificação.
 
-**Art. 8º** - A dispensa de multa ou notificação por autori dade administrativa não prejudicara, salvo disposição legal, o direito dos funcionarios autuantes ou notificantes às suas quotas-partes, que serão sem pre devidas pelo infrator beneficiado com a relevação. Não se compreende como relevação a decisão que for proferida, em qualquer instância, devida- mente fundamentada e com apôio na Lei e no princípio de equidade.
+**Art. 8º** - A dispensa de multa ou notificação por autori dade administrativa não prejudicara, salvo disposição legal, o direito dos funcionarios autuantes ou notificantes às suas quotas-partes, que serão sem pre devidas pelo infrator beneficiado com a relevação. Não se compreende como relevação a decisão que for proferida, em qualquer instância, devidamente fundamentada e com apôio na Lei e no princípio de equidade.
 
-**Art. 99** - Esta Lei entrara em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 16 de Dezembro de 1958, 70º da Proclamação da República.
+**Art. 99** - Esta Lei entrara em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, en João Pessoa, 16 de Dezembro de 1958, 70º da Proclamação da República.

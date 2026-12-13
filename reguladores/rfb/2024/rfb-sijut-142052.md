@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/142052
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/142052/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "142052"
-sha256_texto: "c8060838f848558e0cbb4a840b91a4ae2737258f0b3d29a9bfeb0c5cf8029d15"
+sha256_texto: "905129a2a9cff92c3e18f23ff0d909843c1096e9e4b770fac57164dba4e76abd"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98418, de 26 de novembro de 2024
@@ -81,7 +81,7 @@ A classificação de mercadorias nas subposições de uma mesma posição é det
 
 Seção e de Capítulo são também aplicáveis, salvo disposições em contrário.
 
-As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo- se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
+As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
 Ex 03 - Revestimento para canais de irrigação, de PVC flexível ou semelhante, com ilhoses para fixação no solo Ex 04 - Cinto, colete, boia e equipamento semelhante de salvamento Ex 05 - Brincos e pulseiras para identificação de animais Ex 06 - Cabos para ferramentas, utensílios e aparelhos Ex 07 - Parafusos e porcas Ex 08 - Recipiente com serpentina e depósito para gelo, próprio para gelar bebidas Ex 09 - Leques e ventarolas Ex 10 - Bolsas para coleta de sangue e seus componentes e bolsas de diálise peritoneal (infusão e drenagem)
 

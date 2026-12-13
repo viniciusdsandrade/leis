@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002508
 
-Esclarece acerca da destinacao de re- cursos ingressados no Pais nos termos dos Regulamentos Anexos I, II, III e IV a Resolucao n. 1.289, de 20.03.87.
+Esclarece acerca da destinacao de recursos ingressados no Pais nos termos dos Regulamentos Anexos I, II, III e IV a Resolucao n. 1.289, de 20.03.87.
 
-Tendo em vista duvidas suscitadas por instituicoes do mercado financeiro relativamente a destinacao de recursos ingressados no Pais nos termos dos Regulamentos Anexos I, II, III e IV a Resolu- cao n. 1.289, de 20.03.87, esclarecemos que mencionados recursos, en- quanto nao aplicados nas alternativas de investimento admitidas na regulamentacao em vigor, devem ser mantidos disponiveis em conta-cor- rente.
+Tendo em vista duvidas suscitadas por instituicoes do mercado financeiro relativamente a destinacao de recursos ingressados no Pais nos termos dos Regulamentos Anexos I, II, III e IV a Resolucao n. 1.289, de 20.03.87, esclarecemos que mencionados recursos, enquanto nao aplicados nas alternativas de investimento admitidas na regulamentacao em vigor, devem ser mantidos disponiveis em conta-cor- rente.
 
 Brasilia, 09 de novembro de 1994.
 

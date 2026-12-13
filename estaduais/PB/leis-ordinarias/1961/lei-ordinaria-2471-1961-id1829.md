@@ -25,7 +25,7 @@ Art. 1ª - Fica criado, nêste Estado, o Ginásio Estadual de Guarabira, situado
 
 **Art. 28** - O Govêrno do Estado, através da Secretaria de E- ducação e Cultura e de seus órgãos técnicos, providenciará todos os meios necessários, perante a Diretoria do Ensino Secundário, no sentido da autorização para o seu funcionamento e de sua instala - ção, para o próximo ano de 1961.
 
-**Art. 31** - Ficam criados treze (13) cargos de Professor Ca- tedrático, de provimento efetivo, (... VETADOQ), padrão "N", e cor- respondentes às cadeiras das diversas séries, devendo o poder pu- blico fazer as nomeações à medida que funcionem as mesmas.
+**Art. 31** - Ficam criados treze (13) cargos de Professor Catedrático, de provimento efetivo, (... VETADOQ), padrão "N", e correspondentes às cadeiras das diversas séries, devendo o poder publico fazer as nomeações à medida que funcionem as mesmas.
 
 **§ 18** - Para o ato de nomeação, serão exigidos dos candi datos os requisitos previstos na Lei Organica do Ensino Secunda - rio•
 
@@ -35,11 +35,11 @@ Art. 1ª - Fica criado, nêste Estado, o Ginásio Estadual de Guarabira, situado
 
 PUBLICADO NO D.O. DESTA PATA Rep. Ет.
 
-2- provimento efetivo, Padrão "L", e de um Bibliotecário Arquivis- ta e de um Tesoureiro, ... (VETADO), Padrão "K"; os demaia fun- cionários serão aproveitados dos quadros do magistério primário e secundário oficial.
+2- provimento efetivo, Padrão "L", e de um Bibliotecário Arquivista e de um Tesoureiro, ... (VETADO), Padrão "K"; os demaia funcionários serão aproveitados dos quadros do magistério primário e secundário oficial.
 
 **Parágrafo único** - Os cargos de Secretário e Biblioteca - rio-Arquivista serao preenchidos por funcionários que possuam certificado de cursos especializados.
 
-**Art. 5º** - O Ginásio Estadual de Guarabira instalar-se-á no prédio da Escola Técnica de Comércio "Santo Antônio" de Gua- rabira .
+**Art. 5º** - O Ginásio Estadual de Guarabira instalar-se-á no prédio da Escola Técnica de Comércio "Santo Antônio" de Guarabira .
 
 **§ 12** - Não é permitida a cobrança de taxas seja qual fôr a sua natureza.
 
@@ -49,13 +49,13 @@ PUBLICADO NO D.O. DESTA PATA Rep. Ет.
 
 **Art. 72** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 16 de outubro de 1961; 72º da Proclamaçao da República.
 
-VETO PARCIAL No uso das atribuições queme confere o art. 33, § 12, da Constituição do Estado, VETO PARCIALMENTE o Decreto Legislati- vo nº 195, de 29 de setembro p. passado, oriundo do Projeto d e
+VETO PARCIAL No uso das atribuições queme confere o art. 33, § 12, da Constituição do Estado, VETO PARCIALMENTE o Decreto Legislativo nº 195, de 29 de setembro p. passado, oriundo do Projeto d e
 
-Lei nº 183/60, que cria o Ginásio Estadual de Guarabira, na cida- de do mesmo nome, e dá outras providências. O Veto ora apôsto atinge, em parte, os artigos 3º e 42, e todo o § 2º do art. 58. No primeiro caso (art. 3º), não posso dar acolhida a expressão "... respectivos às cátedras de que são fundadores", por contrariar preceito explícito e peremptório da Carta Magna do Faís (art. 168, inciso VI), a saber: "A Legislaçao do ensino adotará os seguin t es princípios: . . . . .
+Lei nº 183/60, que cria o Ginásio Estadual de Guarabira, na cidade do mesmo nome, e dá outras providências. O Veto ora apôsto atinge, em parte, os artigos 3º e 42, e todo o § 2º do art. 58. No primeiro caso (art. 3º), não posso dar acolhida a expressão "... respectivos às cátedras de que são fundadores", por contrariar preceito explícito e peremptório da Carta Magna do Faís (art. 168, inciso VI), a saber: "A Legislaçao do ensino adotará os seguin t es princípios: . . . . .
 
-VI - para o provimento das cátedras, no ensino Secundário Oficial (...) exigir-se-á con- curso de títulos e prevas. Aos professo- res admitidos por concurso de títulos e provas, será assegurada a vitaliciedade". A Lei Orgânica do Ensino, de sua parte prescreve i- gualmente, em absoluta consonância com o texto constitucional (
+VI - para o provimento das cátedras, no ensino Secundário Oficial (...) exigir-se-á concurso de títulos e prevas. Aos professores admitidos por concurso de títulos e provas, será assegurada a vitaliciedade". A Lei Orgânica do Ensino, de sua parte prescreve igualmente, em absoluta consonância com o texto constitucional (
 
-art. 79, inciso 2): "O provimento, em caráter efetivo, dos professores dos estabelecimento de ensino secundário federais e equiparados, dependerá da prestação de concurso". Quanto ao art. 4º, fica vetada a expressão. "cargos de provimento em comissão", logo após a indicação do cargo de Tesoureiro. Segundo as normas da melhor técnica e a racionali- zação do Serviço Público, os cargos de Bibliotecário-Arquivista ed de Tesoureiro, pela sua própria natureza, devem ser isolados
+art. 79, inciso 2): "O provimento, em caráter efetivo, dos professores dos estabelecimento de ensino secundário federais e equiparados, dependerá da prestação de concurso". Quanto ao art. 4º, fica vetada a expressão. "cargos de provimento em comissão", logo após a indicação do cargo de Tesoureiro. Segundo as normas da melhor técnica e a racionalização do Serviço Público, os cargos de Bibliotecário-Arquivista ed de Tesoureiro, pela sua própria natureza, devem ser isolados
 
 - 2 - e de provimento efetivo, nunca, de provimento em comissão. Mas não é só: a condição imposta pelo § 21, do
 

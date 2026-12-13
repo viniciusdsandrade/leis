@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOYERNO DA PARAIBA de 19 76 outubro
 
-LEI N. 3.862 , de 22 de Suprime subvenções e auxí- lios constantes da Lei n° 3.830 de 22 de dezembro de 1975.
+LEI N. 3.862 , de 22 de Suprime subvenções e auxílios constantes da Lei n° 3.830 de 22 de dezembro de 1975.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

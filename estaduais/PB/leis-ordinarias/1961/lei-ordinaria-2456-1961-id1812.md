@@ -21,12 +21,12 @@ LEI N. 2.456 de 12 de Outubro de 19 61 Autoriza ao Govêrno do Estado a conceder
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legialativo decreta e eu sancio. no a seguinte Lei:
 
-**Art. 18** - Fica o Govêrno do Estado autorizado a conce- der uma subvenção anual de ($100.000,00(cem mil oruzeiros), ao G1- násio "São José", de Alagoa Grande.
+**Art. 18** - Fica o Govêrno do Estado autorizado a conceder uma subvenção anual de ($100.000,00(cem mil oruzeiros), ao G1- násio "São José", de Alagoa Grande.
 
 **Art. 2°** - Fica igualmente o Poder Executivo autorizado a abrir o crédito especial da importância de 0$100.000,00(cem i1l cruzeiros), para ocorrer ao pagamento referente ao corrente exerci cio.
 
-**Art. 32** - A subvenção deverá constar dos futuros orça- mentos.
+**Art. 32** - A subvenção deverá constar dos futuros orçamentos.
 
-**Art. 4º** - Esta Lei entrará em vigor na data de sua pu- blicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 12 de outubro de 1961; 72ª da Proclamação da República.
+**Art. 4º** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes - soa, 12 de outubro de 1961; 72ª da Proclamação da República.
 
 PUDICADO NO I LESTA LAA Em 17/ 10/1061

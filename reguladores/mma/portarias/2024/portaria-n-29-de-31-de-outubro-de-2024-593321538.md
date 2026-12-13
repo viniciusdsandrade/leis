@@ -223,7 +223,7 @@ a) a localidade a partir da qual exercer as suas funções remotamente; ou
 
 b) caso implique menor despesa para a administração pública federal, o endereço oficial do JBRJ.
 
-IV - o participante do PGD somente fará jus ao pagamento do auxílio transporte nos casos em que houver deslocamentos de sua residência para o local de trabalho e vice- versa, nos termos da Instrução Normativa nº 207, de 21 de outubro de 2019.
+IV - o participante do PGD somente fará jus ao pagamento do auxílio transporte nos casos em que houver deslocamentos de sua residência para o local de trabalho e vice-versa, nos termos da Instrução Normativa nº 207, de 21 de outubro de 2019.
 
 V - não será concedido o auxílio-moradia ao participante em teletrabalho quando em regime de execução integral.
 

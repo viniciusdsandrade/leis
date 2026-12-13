@@ -19,6 +19,6 @@ ESTADO DE ALAGOAS ASSEMBLÉIA LEGISLATIVA ESTADUAL RESOLUÇÃO n. 281 de 1 de de
 
 O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA FAZ SABER QUE O PODER LEGISLATIVO decreta e promulga a seguinte resolução:
 
-**Art. 1°** - Fica concedida ao Deputado NELSON COSTA uma licença de quinze (15) dias para tratamento de saúde, a par- tir de 1º de dezembro de 1975.
+**Art. 1°** - Fica concedida ao Deputado NELSON COSTA uma licença de quinze (15) dias para tratamento de saúde, a partir de 1º de dezembro de 1975.
 
-**Art. 2º** - Esta resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSENBLEIA LEGISLATIVA ESTADUAL, em Maceió, 1 de dezembro de 1975. GUILHERE PALETRA Presidente Publicada na Secretaria da Assembléia Legislativa Esta- dual, em Maceió, 1 de dezembro de 1975. Diretor Geral.
+**Art. 2º** - Esta resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSENBLEIA LEGISLATIVA ESTADUAL, em Maceió, 1 de dezembro de 1975. GUILHERE PALETRA Presidente Publicada na Secretaria da Assembléia Legislativa Estadual, em Maceió, 1 de dezembro de 1975. Diretor Geral.

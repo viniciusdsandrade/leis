@@ -1063,7 +1063,7 @@ Chefia
 
 CRONOGRAMA ANUAL DO CICLO PGD INSS
 
-| Etapa do Ciclo PGD | Periodi-cidade | Início | Fim | Responsável |
+| Etapa do Ciclo PGD | Periodicidade | Início | Fim | Responsável |
 | --- | --- | --- | --- | --- |
 | Elaboração do plano de entregas da Unidade de Execução (referente ao ano seguinte) | Anual | 01/11 | 15/11 | Chefia da UE |
 | Análise e aprovação do plano de entregas | Anual | 16/11 | 30/11 | Chefia da US |

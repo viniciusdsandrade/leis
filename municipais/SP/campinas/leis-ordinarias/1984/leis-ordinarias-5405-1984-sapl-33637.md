@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/33637"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1984/33637/33637_texto_integral.pdf"
 sha256_fonte: "54066c06beb22d9ac0c8ccf034970c7676e42955cb3c7356187af7ac6d259c3f"
-sha256_texto: "3529bfa4d44a5ea0b9d364c07eb3e343716e6f45c991ad5829ae39517463def3"
+sha256_texto: "5d6e69180da2ef0048266f3cb299e3fae8422517b66eed4ea5169f315aaf0e81"
 baixado_em: "2026-10-30"
 ---
 
@@ -31,7 +31,7 @@ II - Parte da passagem para pedestres, localizada na quadra “C”, quarteirão
 
 **Artigo 3º** - Para a aquisição das partes da passagem de pedestres, os preços mínimos serão os constantes do protocolado nº 17.163, de 11 de julho de 1977, em nome de Edison Mingatto, que serão atualizados até o dia anterior ao da publicação do Edital de Concorrência.
 
-**Artigo 4º** - O pagamento dos preços referidos no artigo anterior deverão ser à vista, dentro de até 30 (trinta), contados da data da homologação de concorrência, outorgando- se, em seguida, as respectivas escrituras.
+**Artigo 4º** - O pagamento dos preços referidos no artigo anterior deverão ser à vista, dentro de até 30 (trinta), contados da data da homologação de concorrência, outorgando-se, em seguida, as respectivas escrituras.
 
 **Parágrafo único** - O Poder Executivo poderá determinar a anulação da concorrência ou a reavaliação dos imóveis, para a atualização dos respectivos preços, quando o seu pagamento não for efetuado no prazo previsto neste artigo.
 

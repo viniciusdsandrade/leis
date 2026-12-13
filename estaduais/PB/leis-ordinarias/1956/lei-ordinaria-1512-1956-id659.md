@@ -27,6 +27,6 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 art. 2° da Le1 1.095, de 29/11/1954, ficam elevadas do símbolo FG-3 ao FG-6.
 
-**Art. 30** - Para atender às despesas com a execy ção da presente Le1, no corrente exerofolo, fica o Chefe do PQ der Executivo autorizado a abrir o crédito especial de f...... 55.200,00 (cinquenta e cinco mil e duzentos oruzeiros). Palácio do Govêrno do Estado da Paraíba, João Pessoa, 20 de agosto de 1956, 680 da Proclamação da Repú- blica. aas
+**Art. 30** - Para atender às despesas com a execy ção da presente Le1, no corrente exerofolo, fica o Chefe do PQ der Executivo autorizado a abrir o crédito especial de f...... 55.200,00 (cinquenta e cinco mil e duzentos oruzeiros). Palácio do Govêrno do Estado da Paraíba, João Pessoa, 20 de agosto de 1956, 680 da Proclamação da República. aas
 
 PUBLICADA NO DIARIO OFICIAL DISTA DATA. GABINETE CIVIL, 22-agosto-1956. (Joacil de Brito Pereira) SECRETARIO DO GOVÊRNO

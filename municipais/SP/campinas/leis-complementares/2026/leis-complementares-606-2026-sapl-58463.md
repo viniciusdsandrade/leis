@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/58463"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2026/58463/lei_complementar_no_606_-_2026.pdf"
 sha256_fonte: "20fe971f3532b102b68d15c0aa9abed448a63bc138fe47d75790f99fa242c5ff"
-sha256_texto: "8430541cd1aac0a2cbe9e64f489048ba379c1a3ad4609b146499a47b545a0c77"
+sha256_texto: "708caca8d4105ccb5fb7e23ea1f38a3a7c326c03e5d1b782b537c96b8dfd6da7"
 baixado_em: "2026-10-21"
 ---
 
@@ -71,7 +71,7 @@ II - restituição de valores eventualmente pagos; e
 
 III - desconstituição ou suspensão de outras medidas administrativas regularmente aplicadas.
 
-**§ 3º** As medidas administrativas de lacração eventualmente impostas permanecerão vigentes até a efetiva apresentação de AVCB ou CLCB válidos, nos termos da legis- lação aplicável.
+**§ 3º** As medidas administrativas de lacração eventualmente impostas permanecerão vigentes até a efetiva apresentação de AVCB ou CLCB válidos, nos termos da legislação aplicável.
 
 **Art. 3º** Ficam revogados os incisos I a III do caput do art. 22 da Lei Complementar nº 559, de 11 de dezembro de 2025.
 

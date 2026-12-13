@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 Autor DEp. Hermínio Colluo D.O. n° 194 dE 223/10/2018
 
-LEI N° 4.401, DE 19 DE OUTUBRO DE 2018. Dispõe sobre a proibição dos postos de com- bustíveis continuarem o abastecimento dos veículos após acionada a trava automática de segurança da bomba de abastecimento.
+LEI N° 4.401, DE 19 DE OUTUBRO DE 2018. Dispõe sobre a proibição dos postos de combustíveis continuarem o abastecimento dos veículos após acionada a trava automática de segurança da bomba de abastecimento.
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 3º e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1°.** Fica proibido, no âmbito do Estado de Rondônia, que os postos de combus- tíveis (chamados postos de gasolina), permitam preencher o tanque de combustível dos veículos após o travamento automático de segurança da bomba de abastecimento.
+**Art. 1°.** Fica proibido, no âmbito do Estado de Rondônia, que os postos de combustíveis (chamados postos de gasolina), permitam preencher o tanque de combustível dos veículos após o travamento automático de segurança da bomba de abastecimento.
 
-**Art. 2º.** Os postos de combustíveis localizados no Estado de Rondônia ficam obri- gados a colocar avisos contendo a proibição de continuar o abastecimento dos veículos após o acionamento da trava automática de segurança da bomba.
+**Art. 2º.** Os postos de combustíveis localizados no Estado de Rondônia ficam obrigados a colocar avisos contendo a proibição de continuar o abastecimento dos veículos após o acionamento da trava automática de segurança da bomba.
 
 **Art. 3°.** O cartaz ou placa contendo o aviso previsto no artigo 2° desta Lei deverá ser afixado em lugar visível aos motoristas e aos funcionários do posto preferencialmente junto as bombas de combustíveis.
 
@@ -31,7 +31,7 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA: Faço saber que a
 
 **Art. 5º.** O descumprimento do disposto nesta Lei sujeitará o infrator a multar de 1.000 (mil) UPF/RO (Unidade Padrão Fiscal do Estado de Rondônia), aplicada em dobro nos casos de reincidência.
 
-**Art. 6º.** Os postos de combustíveis localizados no âmbito do Estado de Rondônia te- rão 60 (sessenta) dias para cumprir a determinação desta Lei, a contar da data de sua pu- blicação.
+**Art. 6º.** Os postos de combustíveis localizados no âmbito do Estado de Rondônia terão 60 (sessenta) dias para cumprir a determinação desta Lei, a contar da data de sua publicação.
 
 Cep: 76.801-911 69 3216.2816 www.ale:ro.gov.br
 

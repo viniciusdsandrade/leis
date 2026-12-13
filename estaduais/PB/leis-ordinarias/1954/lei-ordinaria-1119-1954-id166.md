@@ -27,7 +27,7 @@ O Governador do Estado da Paraíba,: Faço saber que o Poder Legislativo decreta
 
 " " IIƠII
 
-**Art. 22** - Os atuais ocupantes efetivos dos cargos da clesse "B", já extinta, serão elevados à classe imedia- tamente superior.
+**Art. 22** - Os atuais ocupantes efetivos dos cargos da clesse "B", já extinta, serão elevados à classe imediatamente superior.
 
 **§ 1º** - Os ocupantes interinos dos cargos da classe "B"' e os Regentes de Classe, referência II, que fica extin ta, serão nomcados, em caráter efetivo, na letra inicial da car - reira, depois de aprovados no concurso de títulos, para o qual se rão inscritos "ex-officio" pelo Departamento de Educação.
 
@@ -39,6 +39,6 @@ Publicado no DIÁRIO OFICIAL desta data. GADINITE CIVIL DO GOVERNADOR, 31.12.195
 
 **Art. 30** - Os atuais ocupantes das Classes "C", 'D} "E"' e "F", passarão a ocupar a classe imediatamente superior.
 
-**Art. 40** - A presente Lei entrará em vigor a par- tir de 10 de janeiro de 1955.
+**Art. 40** - A presente Lei entrará em vigor a partir de 10 de janeiro de 1955.
 
 **Art. 50** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 28 de dezembro de 1954, 668 da Proclamação da República.

@@ -19,7 +19,7 @@ GOVERNO DO ESTADO DE RONDÔNIA GOVERNADORIA - CASA CIVIL
 
 LEI N° 6.459, DE 2 DE JULHO DE 2026.
 
-Institui a Política Estadual de Monitoramento e Proteção Animal no âmbito do estado de Rondônia e estabelece diretrizes para a utilização de tecnologias de monitoramento remoto na prevenção e combate aos maus- tratos contra animais.
+Institui a Política Estadual de Monitoramento e Proteção Animal no âmbito do estado de Rondônia e estabelece diretrizes para a utilização de tecnologias de monitoramento remoto na prevenção e combate aos maus-tratos contra animais.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa decreta e eu sanciono a seguinte Lei:
 
@@ -33,7 +33,7 @@ II - o incentivo à utilização de novas tecnologias voltadas à fiscalização
 
 III - a integração entre os órgãos estaduais, municipais e entidades da sociedade civil que atuem na proteção animal;
 
-IV - o fortalecimento das ações preventivas e educativas relacionadas ao combate aos maus- tratos; e
+IV - o fortalecimento das ações preventivas e educativas relacionadas ao combate aos maus-tratos; e
 
 V - o apoio à coleta de informações destinadas à apuração de infrações administrativas, ambientais e penais.
 

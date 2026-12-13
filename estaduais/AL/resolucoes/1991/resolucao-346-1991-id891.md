@@ -21,7 +21,7 @@ O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta
 
 **Art. 1º** - O Anexo II de que trata a Lei n° 4961, de 29 de dezembro de 1987, passa a vigorar com as modificações constantes desta Resolução.
 
-**Art. 2º** - Os cargos classificados no Símbolo - ALS são pri- vativos de portadores de nível educacional universitário, assegurando¿se aos atuais ocupantes todos os direitos ao seu exercício.
+**Art. 2º** - Os cargos classificados no Símbolo - ALS são privativos de portadores de nível educacional universitário, assegurando¿se aos atuais ocupantes todos os direitos ao seu exercício.
 
 **Art. 3º** - Os Serviços Jurídicos da Assembléia Legislativa - Estadual reger-se-ão pelo disposto na Lei n° 4365, de 07 de junho de 1982, com a seguinte estrutura de cargos: Procurador Geral do Poder Legislativo
 

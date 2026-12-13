@@ -17,17 +17,17 @@ GOVÊRNO DA PARAIBA
 
 LEI N. 0 5.344 , de 10 de dezembro de 1990
 
-Reconhece de Utilidade Pública o Cen- tro Artístico e Operário Florestense (C.A.O.F.) e dá outras providências.
+Reconhece de Utilidade Pública o Centro Artístico e Operário Florestense (C.A.O.F.) e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública o Cen- tro Artístico e Operário Florestense, com sede e fôro na Cidade de Nova Floresta, neste Estado.
+Art. lQ - Fica reconhecida de Utilidade Pública o Centro Artístico e Operário Florestense, com sede e fôro na Cidade de Nova Floresta, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua publi- cação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pes- soa, 10 de dezembro de 1990; 102Q da Proclamação da República.
+PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 10 de dezembro de 1990; 102Q da Proclamação da República.
 
 ,... I TARCÍSIO DE ~IRA~ GOVERNADOR
 

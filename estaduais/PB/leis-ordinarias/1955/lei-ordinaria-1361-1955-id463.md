@@ -19,7 +19,7 @@ GOVÊRNO DA PARAÍBA de 1955 LE N. 1.361, de 30 de novembro rçamento do Estado 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 12** - O Orçamento do Estado para o exercí cio financeiro de 1956 é o constante dos Anexo 1 e 2, integran- tes desta Ie1, sendo a Receita estimada em @$ 355.071.424,00 (tre zentos e cinquenta e cinco milhões, setenta e um mil, quatrocen tos e vinte e quatro cruzeiros) e a Despêsa fixada em ($ ....... 374.997.365,00 (trezentos e setenta e quatro milhões, novecen - tos e noventa e sete mil, trezentos e sessenta e cinco cruzei - ros), com o déficit previsto de @$ 19.925.941,00 (dezenove milhões, novecentos e vinte e cinco mil, novecentos e quarenta e um cru- zeirog).
+**Art. 12** - O Orçamento do Estado para o exercí cio financeiro de 1956 é o constante dos Anexo 1 e 2, integrantes desta Ie1, sendo a Receita estimada em @$ 355.071.424,00 (tre zentos e cinquenta e cinco milhões, setenta e um mil, quatrocen tos e vinte e quatro cruzeiros) e a Despêsa fixada em ($ ....... 374.997.365,00 (trezentos e setenta e quatro milhões, novecen - tos e noventa e sete mil, trezentos e sessenta e cinco cruzei - ros), com o déficit previsto de @$ 19.925.941,00 (dezenove milhões, novecentos e vinte e cinco mil, novecentos e quarenta e um cru- zeirog).
 
 **Art. 2º** - A Receita sera realizada mediante ar recadação dos tributos e outras contribuições ordinarias • ex - traordinárias, na forma da Legislação em vigor e das especifica ções constantes do Anexo n° 1, sob os seguintes grupos: 1 - RECEITA ORDINÁRIA:
 

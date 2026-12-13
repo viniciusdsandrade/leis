@@ -27,7 +27,7 @@ LEI N° 4.059, DE 22 DE MAIO DE 2017. Dispõe sobre vigilância armada 24 (vinte
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia Legislativa do Estado de Rondônia decretou, e eu, nos termos dos §§ 5° e 7° do artigo 42 da Constituição Estadual, promulgo a seguinte Lei:
 
-**Art. 1º.** Os bancos públicos e privados e as cooperativas de crédito com sede no Es- tado de Rondônia manterão, em suas agências, vigilância armada diuturnamente, perfa- zendo as 24 (vinte e quatro) horas por dia, inclusive nos finais de semana e feriados.
+**Art. 1º.** Os bancos públicos e privados e as cooperativas de crédito com sede no Estado de Rondônia manterão, em suas agências, vigilância armada diuturnamente, perfazendo as 24 (vinte e quatro) horas por dia, inclusive nos finais de semana e feriados.
 
 **§ 1º.** Os vigilantes de que trata o caput desse artigo deverão permanecer no interior da instituição, em local seguro, onde possam se proteger em decorrência de eventuais sinistros, de posse do botão de pânico e terminal telefônico, para possível acionamento rápido policial.
 
@@ -39,9 +39,9 @@ O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia L
 
 **Parágrafo único.** Transcorrido o prazo concedido e verificado o descumprimento da exigência, será aplicada uma multa diária equivalente à 5.000 (cinco mil) UPF/RO, e na reincidência a multa será aplicada em dobro. OUTIDO ajor Amaranté 390 Arigolândia Porto Velho|R‹ ep.: 76.801-911 69 3216.2816 www.ale.ro.gov.b
 
-**Art. 4°.** O Poder Executivo estabelecerá os regulamentos necessários para o cum- primento desta Lei no prazo de 90 (noventa) dias, contados a partir de sua publicação, onde determinará o(s) órgão(os) responsável(eis) pelas providências administrativas e de fiscalização.
+**Art. 4°.** O Poder Executivo estabelecerá os regulamentos necessários para o cumprimento desta Lei no prazo de 90 (noventa) dias, contados a partir de sua publicação, onde determinará o(s) órgão(os) responsável(eis) pelas providências administrativas e de fiscalização.
 
-**Art. 5°.** As agências bancárias e as cooperativas de crédito têm 90 (noventa) dias, a contar a partir da data da publicação desta Lei, para se adequarem às exigências nela con- tidas.
+**Art. 5°.** As agências bancárias e as cooperativas de crédito têm 90 (noventa) dias, a contar a partir da data da publicação desta Lei, para se adequarem às exigências nela contidas.
 
 **Art. 6°.** Esta Lei entra em vigor na data de sua publicação.
 

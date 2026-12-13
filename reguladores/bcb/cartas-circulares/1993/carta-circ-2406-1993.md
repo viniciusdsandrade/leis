@@ -20,9 +20,9 @@ CARTA-CIRCULAR N. 002406
 
 Divulga demonstrativo de acompanhamento das aplicacoes dos recursos proprios das cooperativas de credito rural.
 
-**Art. 1.** - Comunicamos que as cooperativas de credito rural deverao encaminhar ao Banco Central do Brasil/Departa- mento de Organizacao do Sistema Financeiro-DE0RF, ate o 5. (quinto) dia util de cada mes, informacoes relativas as operacoes de credito rural contratadas com recursos proprios, na forma do modelo de de- monstrativo anexo, cuja codificacao no Catalogo de Documentos (CADOC) e 44.5.3.035-4.
+**Art. 1.** - Comunicamos que as cooperativas de credito rural deverao encaminhar ao Banco Central do Brasil/Departa- mento de Organizacao do Sistema Financeiro-DE0RF, ate o 5. (quinto) dia util de cada mes, informacoes relativas as operacoes de credito rural contratadas com recursos proprios, na forma do modelo de demonstrativo anexo, cuja codificacao no Catalogo de Documentos (CADOC) e 44.5.3.035-4.
 
-**Art. 2.** - Os mapas contemplando as posicoes de 31.07.93 e 31.08.93, deverao ser remetidos ate o dia 07.10.93, junta- mente com o demonstrativo de setembro de 1993.
+**Art. 2.** - Os mapas contemplando as posicoes de 31.07.93 e 31.08.93, deverao ser remetidos ate o dia 07.10.93, juntamente com o demonstrativo de setembro de 1993.
 
 **Art. 3.** - Esta Carta-Circular entra em vigor na data de sua publicacao.
 
@@ -224,7 +224,7 @@ LIBERACOES POR FINALIDADES/PRODUTOS NO MES
 
 (100)-
 
-Os signatarios deste mapa se responsabilizam pela veracida- de dos dados nele contidos e pela total compatibilidade das posicoes com os registros contabeis desta Instituicao.
+Os signatarios deste mapa se responsabilizam pela veracidade dos dados nele contidos e pela total compatibilidade das posicoes com os registros contabeis desta Instituicao.
 
 -Local, Data e Assinaturas Autorizadas - - - - -
 
@@ -234,4 +234,4 @@ Instrucoes de Preenchimento
 
 Campo 01 - informar o nome da cooperativa de credito rural; Campo 02 - informar no formato MM.AA a posicao do demonstrativo;
 
-Campos 03 a 18 - informar o valor efetivamente liberado aos mutuarios no mes da posicao; Campos 19 a 34 - informar o valor efetivamente recolhido pelos mutua- rios no mes da posicao; Campos 35 a 50 - informar o saldo das aplicacoes no ultimo dia do mes da posicao; Campo 73 - informar o valor correspondente a soma dos campos 51 a 72; Campo 77 - informar o valor correspondente a soma dos campos 74 a 76; Campo 87 - informar o valor correspondente a soma dos campos 79 a 86; campo 96 - informar o valor correspondente a soma dos campos 88 a 95; campo 99 - informar o valor correspondente a soma dos campos 78, 87, 96, 97 e 98; campo 100 - informar o valor correspondente a soma dos campos 73, 77 e 99.
+Campos 03 a 18 - informar o valor efetivamente liberado aos mutuarios no mes da posicao; Campos 19 a 34 - informar o valor efetivamente recolhido pelos mutuarios no mes da posicao; Campos 35 a 50 - informar o saldo das aplicacoes no ultimo dia do mes da posicao; Campo 73 - informar o valor correspondente a soma dos campos 51 a 72; Campo 77 - informar o valor correspondente a soma dos campos 74 a 76; Campo 87 - informar o valor correspondente a soma dos campos 79 a 86; campo 96 - informar o valor correspondente a soma dos campos 88 a 95; campo 99 - informar o valor correspondente a soma dos campos 78, 87, 96, 97 e 98; campo 100 - informar o valor correspondente a soma dos campos 73, 77 e 99.

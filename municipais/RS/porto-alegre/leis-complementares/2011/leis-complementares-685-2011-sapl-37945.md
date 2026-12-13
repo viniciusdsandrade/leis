@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 2.074469.11.8 
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/37945"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/2011/37945/lei_complementar_no_685.pdf"
 sha256_fonte: "fafd94f6645f76d4bbf9acdf6fb1d5aafdb9aa5fb57722c28935fc58798b0950"
-sha256_texto: "a284d8ed5b74702b362ba2e85a80bcde0691de2722d88b54833756db41be73f3"
+sha256_texto: "f0d615171229f6b2abbc540b7df0c90dbaa003df5a24999b3f5681a74f099031"
 baixado_em: "2026-12-07"
 ---
 
@@ -19,11 +19,11 @@ baixado_em: "2026-12-07"
 
 LEI COMPLEMENTAR Nº 685, DE 28 DE DEZEMBRO DE 2011.
 
-Altera os arts. 2º, inc. II, al. c, 3º, inc. II, al. b, a denominação do Capítulo V e os arts. 49, 50, 51, 52 e inclui Seção IV com art. 52-A nesse Capítulo, todos na Lei Complementar nº 7, de 7 de dezem- bro de 1973, e alterações posteriores, dispondo sobre a Taxa de Aprovação e Licença de Parcelamento do Solo, Edifi- cações e Obras.
+Altera os arts. 2º, inc. II, al. c, 3º, inc. II, al. b, a denominação do Capítulo V e os arts. 49, 50, 51, 52 e inclui Seção IV com art. 52-A nesse Capítulo, todos na Lei Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, dispondo sobre a Taxa de Aprovação e Licença de Parcelamento do Solo, Edificações e Obras.
 
 O PREFEITO MUNICIPAL DE PORTO ALEGRE Faço saber que a Câmara Municipal aprovou e eu, no uso das atribuições que me confere o inciso II do artigo 94 da Lei Orgânica do Município, sanciono a seguinte Lei Complementar:
 
-**Art. 1º** Fica alterada a al. c do inc. II do art. 2º da Lei Complemen- tar nº 7, de 7 de dezembro de 1973, e alterações posteriores, conforme segue:
+**Art. 1º** Fica alterada a al. c do inc. II do art. 2º da Lei Complementar nº 7, de 7 de dezembro de 1973, e alterações posteriores, conforme segue:
 
 “Art. 2º ....................................................................................
 
@@ -33,11 +33,11 @@ II – .........................................................................
 
 ...................................................................................................
 
-c) Taxa de Aprovação e Licença de Parcelamento do Solo, Edifica- ções e Obras;
+c) Taxa de Aprovação e Licença de Parcelamento do Solo, Edificações e Obras;
 
 .........................................................................................” (NR)
 
-**Art. 2º** Fica alterada a al. b do inc. II do art. 3º da Lei Complemen- tar nº 7, de 1973, e alterações posteriores, conforme segue:
+**Art. 2º** Fica alterada a al. b do inc. II do art. 3º da Lei Complementar nº 7, de 1973, e alterações posteriores, conforme segue:
 
 “Art. 3º .....................................................................................
 
@@ -51,17 +51,17 @@ b) Aprovação e Licença de Parcelamento do Solo, Edificações e Obras, de Fis
 
 .........................................................................................” (NR)
 
-**Art. 3º** Fica alterada a denominação do Capítulo V da Lei Comple- mentar nº 7, de 1973, e alterações posteriores, conforme segue:
+**Art. 3º** Fica alterada a denominação do Capítulo V da Lei Complementar nº 7, de 1973, e alterações posteriores, conforme segue:
 
 “CAP ÍTULO V DA TAXA DE APROVAÇÃO E LICENÇA DE PARCELAMENTO DO SOLO, EDIFICAÇÕES E OBRAS” (NR)
 
-**Art. 4º** No Capítulo V da Lei Complementar nº 7, de 1973, e alte- rações posteriores, ficam alterados os arts. 49, 50, 51 e 52, e fica incluída Seção IV com art. 52-A, conforme segue:
+**Art. 4º** No Capítulo V da Lei Complementar nº 7, de 1973, e alterações posteriores, ficam alterados os arts. 49, 50, 51 e 52, e fica incluída Seção IV com art. 52-A, conforme segue:
 
 “.................................................................................................
 
 **Art. 49.** A Taxa de Aprovação e Licença de Parcelamento do Solo, Edificações e Obras é devida pelo contribuinte do Imposto sobre a Propriedade Predial e Territorial Urbana (IPTU) que pretenda parcelar o solo do imóvel ou, sobre esse, edificar ou realizar obras em geral que dependam de licenciamento.
 
-**Parágrafo único.** A Taxa referida no caput deste artigo incide, ain- da, sobre qualquer ato administrativo ou serviço prestado pelo Município de Porto Alegre, relacionados com a execução de obras.
+**Parágrafo único.** A Taxa referida no caput deste artigo incide, ainda, sobre qualquer ato administrativo ou serviço prestado pelo Município de Porto Alegre, relacionados com a execução de obras.
 
 ...................................................................................................
 
@@ -71,11 +71,11 @@ b) Aprovação e Licença de Parcelamento do Solo, Edificações e Obras, de Fis
 
 ..................................................................................................
 
-**Art. 51.** A tax a, diferenciada em função da natureza do ato admi- nistrativo, é calculada conforme tabela anexa a esta Lei Complementar, tendo por base a Unidade Financeira Municipal (UFM).
+**Art. 51.** A tax a, diferenciada em função da natureza do ato administrativo, é calculada conforme tabela anexa a esta Lei Complementar, tendo por base a Unidade Financeira Municipal (UFM).
 
 ...................................................................................................
 
-**Art. 52.** A tax a será lançada quando do requerimento, simultanea- mente com a arrecadação, independentemente de deferimento ou aprovação.
+**Art. 52.** A tax a será lançada quando do requerimento, simultaneamente com a arrecadação, independentemente de deferimento ou aprovação.
 
 ##### Seção IV Da Isenção
 
@@ -85,13 +85,13 @@ b) Aprovação e Licença de Parcelamento do Solo, Edificações e Obras, de Fis
 
 Lei Complementar.
 
-**Art. 6º** Os prazos para efetivação dos serviços de aprovação e li- cença de parcelamento do solo, edificações e obras serão fixados em decreto no prazo de 90 (noventa) dias, contados da data de publicação desta Lei Comple- mentar.
+**Art. 6º** Os prazos para efetivação dos serviços de aprovação e licença de parcelamento do solo, edificações e obras serão fixados em decreto no prazo de 90 (noventa) dias, contados da data de publicação desta Lei Complementar.
 
-**Art. 7º** Os expedientes únicos protocolizados até a data da publica- ção desta Lei Complementar serão custeados até o seu final, desde que vincula- dos ao objeto inicial, pela legislação vigente quando da protocolização.
+**Art. 7º** Os expedientes únicos protocolizados até a data da publicação desta Lei Complementar serão custeados até o seu final, desde que vinculados ao objeto inicial, pela legislação vigente quando da protocolização.
 
-**Art. 8º** Esta Lei Complementar entra em vigor na data de sua pu- blicação.
+**Art. 8º** Esta Lei Complementar entra em vigor na data de sua publicação.
 
-**Parágrafo único.** O disposto nos arts. 1º a 4º desta Lei Comple- mentar produzirá seus efeitos em 180 (cento e oitenta) dias, contados da data de sua publicação.
+**Parágrafo único.** O disposto nos arts. 1º a 4º desta Lei Complementar produzirá seus efeitos em 180 (cento e oitenta) dias, contados da data de sua publicação.
 
 PREFEITURA MUNIC IPAL DE PORTO ALEGRE, 28 de dezembro de 2011.
 
@@ -139,7 +139,7 @@ e) Revalidação de projeto de parcelamento 50
 
 (\*) Obs.: NL = número de lotes resultantes do parcelamento.
 
-III – Aprovação de condomínio por unidades autônomas de habita- ções unifamiliares
+III – Aprovação de condomínio por unidades autônomas de habitações unifamiliares
 
 a) Terrenos com área de até 600m² 100
 
@@ -153,9 +153,9 @@ e) Terrenos com área acima de 5.000m², até 22.500m² 500
 
 f) Terrenos com área acima de 22.500m² (AOI – Área de Ocupação Intensiva) 700
 
-g) Terrenos com área acima de 22.500m² (AOR – Área de Ocupa- ção Rarefeita) 200
+g) Terrenos com área acima de 22.500m² (AOR – Área de Ocupação Rarefeita) 200
 
-IV – Aprovação de condomínio por unidades autônomas de habita- ções multifamiliares
+IV – Aprovação de condomínio por unidades autônomas de habitações multifamiliares
 
 a) Terrenos com área de até 600m² 100
 
@@ -195,7 +195,7 @@ j) Reconsideração de aprovação de projeto por arquivamento ou indeferimento 
 
 k) Modificação de projeto MQM\*
 
-(\*) Obs.: VF = 100 UFMs para cada 100m² ou fração; MQM = metro quadrado modificado, a maior ou me- nor, conforme valor (em UFM) do metro quadrado deste item.
+(\*) Obs.: VF = 100 UFMs para cada 100m² ou fração; MQM = metro quadrado modificado, a maior ou menor, conforme valor (em UFM) do metro quadrado deste item.
 
 VI – Vistoria de projeto de edificação
 
@@ -307,7 +307,7 @@ b) Aprovação de projeto urbanístico da Gerência de Regularização
 
 de Loteamentos – GRL 1.000
 
-XI – Análise, aprovação e licenciamento de parcelamento do solo e edificação pela Comissão de Análise e Aprovação de Demanda Ha- bitacional Prioritária – CAADHAP
+XI – Análise, aprovação e licenciamento de parcelamento do solo e edificação pela Comissão de Análise e Aprovação de Demanda Habitacional Prioritária – CAADHAP
 
 a) Elaboração e emissão de diretrizes para áreas de até 5.000m² 750
 
@@ -363,9 +363,9 @@ y) Aprovação de projeto urbanístico, 2ª fase, para áreas acima de
 
 z) Aprovação de projeto urbanístico, 2ª fase, para áreas acima de 100.000m2, até 200.000m² 500 aa) Aprovação de projeto urbanístico, 2ª fase, para áreas acima de 200.000m2, até 300.000m² 600 bb) Aprovação de projeto urbanístico, 2ª fase, para áreas acima de 300.000m² 700 cc) Aprovação de projeto urbanístico, 3ª fase, para áreas acima de 22.500m2, até 40.000m² 200 dd) Aprovação de projeto urbanístico, 3ª fase, para áreas acima de 40.000m2, até 100.000m² 300 ee) Aprovação de projeto urbanístico, 3ª fase, para áreas acima de 100.000m2, até 200.000m² 400 ff) Aprovação de projeto urbanístico, 3ª fase, para áreas acima de 200.000m2, até 300.000m² 500 gg) Aprovação de projeto urbanístico, 3ª fase, para áreas acima de 300.000m² 600 hh) Licenciamento urbanístico para áreas até 40.000 m² 200 ii) Licenciamento urbanístico para áreas acima de 40.000m2, até 100.000m² 300 jj) Licenciamento urbanístico para áreas acima de 100.000m2, até 200.000m² 400 kk) Licenciamento urbanístico para áreas acima de 200.000m2, até 300.000m² 500 ll) Licenciamento urbanístico para áreas acima de 300.000m² 600
 
-Obs.: Serão isentos das taxas estabelecidas neste item os empre- endimentos cujos requerentes tenham renda familiar de até 3 (três) salários mínimos, bem como reduzidas as taxas em 50% (cinquenta por cento) em casos de renda familiar de até 6 (seis) salários mínimos.
+Obs.: Serão isentos das taxas estabelecidas neste item os empreendimentos cujos requerentes tenham renda familiar de até 3 (três) salários mínimos, bem como reduzidas as taxas em 50% (cinquenta por cento) em casos de renda familiar de até 6 (seis) salários mínimos.
 
-XII – Análise e aprovação de EVU de parcelamento do solo e edifi- cação pela Comissão de Análise Urbanística e Gerenciamento – CAUGE
+XII – Análise e aprovação de EVU de parcelamento do solo e edificação pela Comissão de Análise Urbanística e Gerenciamento – CAUGE
 
 a) Elaboração e emissão de diretrizes para áreas de até 5.000m² 750
 
@@ -463,7 +463,7 @@ y) Aprovação de projeto urbanístico, 2ª fase, para áreas acima de 40.000m2,
 
 z) Aprovação de projeto urbanístico, 2ª fase, para áreas acima de 100.000m2, até 200.000m2 500 aa) Aprovação de projeto urbanístico, 2ª fase, para áreas acima de 200.000m2, até 300.000m2 600 bb) Aprovação de projeto urbanístico, 2ª fase, para áreas acima de 300.000m2. 700 cc) Aprovação de projeto urbanístico, 3ª fase, para áreas acima de 22.500m2, até 40.000m2 200 dd) Aprovação de projeto urbanístico, 3ª fase, para áreas acima de 40.000m2, até 100.000m2 300 ee) Aprovação de projeto urbanístico, 3ª fase, para áreas acima de 100.000m2, até 200.000m2 400 ff) Aprovação de projeto urbanístico, 3ª fase, para áreas acima de 200.000m2, até 300.000m2 500 gg) Aprovação de projeto urbanístico, 3ª fase, para áreas acima de 300.000m2 600 hh) Licenciamento urbanístico para áreas até 40.000 m2 200 ii) Licenciamento urbanístico para áreas acima de 40.000m2, até 100.000m2 300 jj) Licenciamento urbanístico para áreas acima de 100.000m2, até 200.000m2 400 kk) Licenciamento urbanístico para áreas acima de 200.000m2, até 300.000m2 500 ll) Licenciamento urbanístico para áreas acima de 300.000m2 600
 
-XIV – Estudo e autorização pela Comissão de Viabilidade de Edifi- cações e Atividades – CVEA
+XIV – Estudo e autorização pela Comissão de Viabilidade de Edificações e Atividades – CVEA
 
 a) Estudo e autorização por meio de emissão de parecer 500
 
@@ -481,11 +481,11 @@ a) Estudo e autorização por meio de emissão de parecer 500
 
 b) Reconsideração de parecer 250
 
-XVII – Estudo e autorização pela Comissão Consultiva para Prote- ção contra Incêndio – CCPI
+XVII – Estudo e autorização pela Comissão Consultiva para Proteção contra Incêndio – CCPI
 
 a) Estudo e autorização por meio de emissão de parecer 500
 
 b) Reconsideração de parecer 250
 
-(Todas as taxas desta Tabela serão cobradas quando do requeri- mento, em face do exercício do poder de polícia, independentemente de deferimento ou aprovação.)
+(Todas as taxas desta Tabela serão cobradas quando do requerimento, em face do exercício do poder de polícia, independentemente de deferimento ou aprovação.)
 

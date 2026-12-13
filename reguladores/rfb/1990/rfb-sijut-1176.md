@@ -14,12 +14,12 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/1176/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/1176/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "1176"
-sha256_texto: "975608e676de50be8a7f6b71f5afc01154c66de355a1bcad146a5f59ffbb1969"
+sha256_texto: "267e6fe841d31521f23a37c959bf08e3b2629f92f7fd2b96d3250f23de9c2581"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório CSAR nº 20, de 23 de julho de 1990
 
-"Declara que está autorizada a arrecadar o I.I. e o IPI - Vinculado a agência do banco que men- ciona."
+"Declara que está autorizada a arrecadar o I.I. e o IPI - Vinculado a agência do banco que menciona."
 
 O COORDENADOR DO SISTEMA DE ARRECADAÇÃO, no uso de suas atribuições, declara:
 

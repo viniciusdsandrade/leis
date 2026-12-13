@@ -21,10 +21,10 @@ O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e
 
 **Art. 12** - Fica o Govêrno do Estado autorizado a asuu mir responsabilidade solidária de empréstimo a ser contraído pela Prefeitura Municipal de Pombal, junto à Caixa Econômica Federal, ou Banco Nacional de Desenvolvimento Econômico, até a importância de 0$8.000.000,00(oito milhões de cruzeiros), con tando, para isgo, com a autorização legal da Câmara Municipal.
 
-**Art. 22** - A importância a que alude o artigo primei- ro se destinará às construções de séde da Edilidade, do Forum e Camara Municiapal.
+**Art. 22** - A importância a que alude o artigo primeiro se destinará às construções de séde da Edilidade, do Forum e Camara Municiapal.
 
-**Art. 3º** - Na hipótese de o Estado, como fiador, pa- gar alguna das prestações do empréstimo, ficará sub-rogado no recebimento do impôsto de Indústria e Profissao, parte variá - vel, até o ressarcimento completo da quantia dispendida.
+**Art. 3º** - Na hipótese de o Estado, como fiador, pagar alguna das prestações do empréstimo, ficará sub-rogado no recebimento do impôsto de Indústria e Profissao, parte variá - vel, até o ressarcimento completo da quantia dispendida.
 
-**Art. 42** - Revogadas as disposições em contrário, es- ta Lei entrará em vigor na data de sua publicação.
+**Art. 42** - Revogadas as disposições em contrário, esta Lei entrará em vigor na data de sua publicação.
 
-GOVÊRNO DA PARAÍBA - 2- Palácio do Govêrno do Estado da Faraíba, em Joao Pessoa, 7 de fevereiro de 1962; 73º da Proclamação da Re- pública. таши
+GOVÊRNO DA PARAÍBA - 2- Palácio do Govêrno do Estado da Faraíba, em Joao Pessoa, 7 de fevereiro de 1962; 73º da Proclamação da República. таши

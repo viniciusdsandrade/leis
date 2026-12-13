@@ -218,7 +218,7 @@ b) os funcionários e peritos do Banco Central, do Ministério da Agricultura, d
 
 c) o devedor se obriga a proporcionar as informações que o agente financeiro, o Banco Central ou o órgão técnico solicitarem, a respeito da execução do projeto;
 
-d) durante a vigência da operação, o mutuário somente poderá utilizar a área irrigada e drenada (sistematizada) para a fundação ou custeio de culturas preconizadas pelas Secretarias de Agricultura para os respectivos programas de aproveitamento de várzeas de cada Estado. (\*) 20 - É vedado o uso da área beneficiada com culturas de café, cacau, cana-de- açúcar, mandioca para fins energéticos, seringueira, reflorestamento, guaraná, dendê, pimenta- do-reino e pastagens permanentes. (\*) 21 - Nas várzeas apenas drenadas, admite-se o uso transitório da área com pastagens, desde que conste do projeto técnico a impossibilidade de plantio de culturas anuais nos primeiros dois ou três anos. (\*)
+d) durante a vigência da operação, o mutuário somente poderá utilizar a área irrigada e drenada (sistematizada) para a fundação ou custeio de culturas preconizadas pelas Secretarias de Agricultura para os respectivos programas de aproveitamento de várzeas de cada Estado. (\*) 20 - É vedado o uso da área beneficiada com culturas de café, cacau, cana-de- açúcar, mandioca para fins energéticos, seringueira, reflorestamento, guaraná, dendê, pimenta-do-reino e pastagens permanentes. (\*) 21 - Nas várzeas apenas drenadas, admite-se o uso transitório da área com pastagens, desde que conste do projeto técnico a impossibilidade de plantio de culturas anuais nos primeiros dois ou três anos. (\*)
 
 CAPÍTULO: Programa Nacional de Aproveitamento de Várzeas Irrigáveis (PROVÁRZEAS) –
 

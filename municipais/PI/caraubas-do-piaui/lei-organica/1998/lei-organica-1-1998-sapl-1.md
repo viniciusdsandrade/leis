@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.caraubasdopiaui.pi.leg.br/norma/1"
 fonte_texto: "https://sapl.caraubasdopiaui.pi.leg.br/media/sapl/public/normajuridica/1998/1/lei_organica.pdf"
 sha256_fonte: "b6cf54d8e6a377204c0490a38ac173f2994b807bb7ac0ee06ccb8663a3a28368"
-sha256_texto: "9f63b6c9cbde9e337da596d997838eedc52a1933a865cf7dcd86957974249c6c"
+sha256_texto: "828897ff39a12b32311eba9d20662d56bdd4f988e0b83e7a600f2002144f143c"
 baixado_em: "2026-10-15"
 ---
 
@@ -193,7 +193,7 @@ I - população, eleitorado e arrecadação não inferiores a quinta parte exigi
 
 II - existência, na povoado-sede, de, pelo menos, cinqüenta moradias, escola pública e posto de saúde.
 
-**Parágrafo único.** A comprovação do atendimento às exigências enumeradas neste artigo dar- se-á mediante:
+**Parágrafo único.** A comprovação do atendimento às exigências enumeradas neste artigo dar-se-á mediante:
 
 a) declaração emitida pela Fundação Instituto Brasileiro de Geografia e Estatística, ou pelo órgão que venha a substituí-la, de estimativa de população;
 
@@ -483,7 +483,7 @@ VI - que perder ou tiver suspensos os direitos políticos.
 
 **§ 2º.** Nos casos previstos nos incisos III a IV, a perda será declarada pela mesa da Câmara, de ofício ou mediante provocação de qualquer de seus membros ou partidos políticos representados na casa, assegurada ampla defesa.
 
-**§ 3º.** Além de outros casos definidos no Regimento Interno da Câmara Municipal, considerar- se-á incompatível com o decoro parlamentar, o abuso das prerrogativas asseguradas ao vereador ou a percepção de vantagens ilícitas ou imorais.
+**§ 3º.** Além de outros casos definidos no Regimento Interno da Câmara Municipal, considerar-se-á incompatível com o decoro parlamentar, o abuso das prerrogativas asseguradas ao vereador ou a percepção de vantagens ilícitas ou imorais.
 
 **Art. 26.** O Vereador poderá licenciar-se somente:
 
@@ -925,9 +925,9 @@ Parágrafo Único. Aplica-se à elegibilidade para o prefeito e vice-prefeito o 
 
 **Art. 57.** O Prefeito e o Vice-Prefeito tomarão posse no dia 1º de janeiro do ano subseqüente à eleição, em sessão solene da Câmara Municipal, prestando o compromisso de manter, defender e cumprir a Lei Orgânica, observar as leis da União, do Estado do Piauí e do Município, promover o bem geral dos munícipes e exercer o cargo sob a inspiração da democracia, da legitimidade e da legalidade.
 
-Parágrafo Único. Decorrido os 10 (dez) dias da data fixada para a posse, o prefeito ou vice- prefeito, salvo motivo de força maior, não tiver assumido o cargo, será este declarado vago.
+Parágrafo Único. Decorrido os 10 (dez) dias da data fixada para a posse, o prefeito ou vice-prefeito, salvo motivo de força maior, não tiver assumido o cargo, será este declarado vago.
 
-**Art. 58.** Substituirá o prefeito, no caso de impedimento, e suceder-lhe-á, no de vaga, o vice- prefeito.
+**Art. 58.** Substituirá o prefeito, no caso de impedimento, e suceder-lhe-á, no de vaga, o vice-prefeito.
 
 **§ 1º.** O vice-prefeito não poderá se recusar a substituir o prefeito, sob pena de extinção do mandato.
 
@@ -1097,7 +1097,7 @@ I - os secretários municipais ou diretores equivalentes.
 
 **Parágrafo único.** Os cargos de que trata este artigo são de livre nomeação e demissão do prefeito.
 
-**Art. 73.** A lei municipal estabelecerá as atribuições dos auxiliares direto do prefeito, definindo- lhes competência, deveres e responsabilidades.
+**Art. 73.** A lei municipal estabelecerá as atribuições dos auxiliares direto do prefeito, definindo-lhes competência, deveres e responsabilidades.
 
 **Art. 74.** São condições essenciais para a investidura no cargo de secretário ou diretor equivalente:
 
@@ -1183,7 +1183,7 @@ IV - em qualquer caso que exija o afastamento para o exercício de mandato eleti
 
 V - para efeito de beneficio previdenciário, no caso de afastamento, os valores serão determinados como se no exercício estivesse.
 
-**Art. 80.** É vedada a administração direta ou indireta, inclusive instituídas ou mantidas pelo poder público, a contratação de serviços e obras de empresas que não atendam normas relativas à saúde e segurança do trabalho, bem como se utilizarem de práticas discriminatórias na seleção de mão- de-obra. (correção da redação)
+**Art. 80.** É vedada a administração direta ou indireta, inclusive instituídas ou mantidas pelo poder público, a contratação de serviços e obras de empresas que não atendam normas relativas à saúde e segurança do trabalho, bem como se utilizarem de práticas discriminatórias na seleção de mão-de-obra. (correção da redação)
 
 **Art. 80.** É vedada a administração direta ou indireta, inclusive fundações instituídas ou mantidas pelo poder público, a contratação de serviços e obras de empresas que não atendam normas relativas à saúde e segurança do trabalho, bem como se utilizarem de práticas discriminatórias na seleção de mão-de-obra.
 
@@ -1795,7 +1795,7 @@ II - assegurem a destinação de seu patrimônio a outra escola comunitária, fi
 
 **§ 3º.** As desapropriações de imóveis urbanos serão feitas com prévia e justa indenização em dinheiro.
 
-**Art. 156.** É facultado ao poder público municipal, mediante lei específica para área incluída no plano diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não identificado, sub- utilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente:
+**Art. 156.** É facultado ao poder público municipal, mediante lei específica para área incluída no plano diretor, exigir, nos termos da lei federal, do proprietário do solo urbano não identificado, sub-utilizado ou não utilizado, que promova seu adequado aproveitamento, sob pena, sucessivamente:
 
 I - parcelamento ou edificação compulsória;
 

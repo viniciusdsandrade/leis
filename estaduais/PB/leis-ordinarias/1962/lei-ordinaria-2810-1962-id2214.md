@@ -21,9 +21,9 @@ LEI N.° 2,810 , de 15 de fevereiro de 19 62 Dispõe sôbre classificação de r
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber qua o Podar Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - O Vovêrno do Estado, por intermédio da Secretaria de Agricultura, Indústria e Comércio, promoverá, dentro do prazo de cento e oitente (180) dias, sob a orientação técnica do Serviço Florestal, Acôrdo da Paraíba, a classificação das vá - rias regioes e das florestas protetoras e remanescentes, proceden- do, para tal fim, ao reconhecimento de tôda área florestal da Para íba (art. 10, Parágrafo Unico, do Código Florestal - Decreto Fede- ral n° 23.793, de 23 de janeiro de 1951). Parágrafo Unico - A classificação a que se refere êste dispositivo fica sujeita à revisão pelas autoridades federais.
+**Art. 12** - O Vovêrno do Estado, por intermédio da Secretaria de Agricultura, Indústria e Comércio, promoverá, dentro do prazo de cento e oitente (180) dias, sob a orientação técnica do Serviço Florestal, Acôrdo da Paraíba, a classificação das vá - rias regioes e das florestas protetoras e remanescentes, procedendo, para tal fim, ao reconhecimento de tôda área florestal da Para íba (art. 10, Parágrafo Unico, do Código Florestal - Decreto Federal n° 23.793, de 23 de janeiro de 1951). Parágrafo Unico - A classificação a que se refere êste dispositivo fica sujeita à revisão pelas autoridades federais.
 
-**Art. 22** - As florestas sao isentas de qualquer im- posto, e não determinam, para efeito tributário, aumento de valor da terra, de propriedade privada, em que se encontram, sobretudo as chamadas florestas protetoras, que impoem isenção tributária mesmo sôbre a terra que ocupam (art. 17 e Parágrafo Unico, do Código Flo restal).
+**Art. 22** - As florestas sao isentas de qualquer imposto, e não determinam, para efeito tributário, aumento de valor da terra, de propriedade privada, em que se encontram, sobretudo as chamadas florestas protetoras, que impoem isenção tributária mesmo sôbre a terra que ocupam (art. 17 e Parágrafo Unico, do Código Flo restal).
 
 PUBLICADO NO D.O. Im 16/ 2
 

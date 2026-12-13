@@ -103,7 +103,7 @@ II - Secretaria Executiva.
 
 I - Comandante-Geral do Corpo de Bombeiros Militar, que presidirá;
 
-II - Chefe do Estado Maior Geral do Corpo de Bombeiros Militar, que será o vice- presidente;
+II - Chefe do Estado Maior Geral do Corpo de Bombeiros Militar, que será o vice-presidente;
 
 III - Diretor de Prevenção e Serviços Técnicos do Corpo de Bombeiros Militar;
 

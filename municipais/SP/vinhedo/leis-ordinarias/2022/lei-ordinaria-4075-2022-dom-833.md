@@ -14,7 +14,7 @@ data_publicacao: "2022-05-20"
 fonte: "https://www.vinhedo.sp.gov.br/portal/diario-oficial/ver/874"
 fonte_texto: "https://www.vinhedo.sp.gov.br/uploads/diario_202229191721ccf5d986b305abc926c5137266efff9d.pdf"
 sha256_fonte: "8cb8cb70a8d5b0bd06755da3c399456b6a8bffa77fb41b4651def5d8ab213d5d"
-sha256_texto: "c14c2429cc3f67efa6d62409ef19dbce9556389d8900d4dc7417d215324d5d4f"
+sha256_texto: "26e48ceec490f32747f78d69ff124d8c1cb76480a1ea4bf2ef7b3c4dc2cead07"
 baixado_em: "2026-11-19"
 ---
 
@@ -58,7 +58,7 @@ IV– participação da população, por meio de organizações representativas,
 
 V– primazia da responsabilidade do Estado na condução da Política de Assistência Social em cada esfera de governo;
 
-VI– centralidade na família para concepção e implementação dos benefícios, ser- viços, programas e projetos, tendo como base o território.
+VI– centralidade na família para concepção e implementação dos benefícios, serviços, programas e projetos, tendo como base o território.
 
 **Parágrafo único.** Para o enfrentamento da pobreza, a assistência social realiza-se de forma integrada às políticas setoriais visando universalizar a proteção social e atender às contingências sociais.
 
@@ -160,7 +160,7 @@ Lei Municipal nº 4.075/2022 – Folha 5.
 
 **§1º** O PAIF deve ser ofertado exclusivamente no Centro de Referência de Assistência Social – CRAS.
 
-**§2º** Os serviços socioassistenciais de Proteção Social Básica poderão ser executa- dos pelas Equipes Volantes.
+**§2º** Os serviços socioassistenciais de Proteção Social Básica poderão ser executados pelas Equipes Volantes.
 
 **Art. 11.** A proteção social especial ofertará precipuamente os seguintes serviços socioassistenciais, nos termos da Tipificação Nacional dos Serviços Socioassistenciais, sem prejuízo de outros que vierem a ser instituídos:
 
@@ -220,7 +220,7 @@ III - Centro POP.
 
 Assistência Social – CREAS, respectivamente, e pelas e organizações de assistência social, de forma complementar.
 
-**§ 1º** O CRAS é a unidade pública municipal, de base territorial, localizada em áreas com maiores índices de vulnerabilidade e risco social, destinada à articulação e exe- cução de serviços, programas e projetos socioassistenciais de proteção social básica às famílias no seu território de abrangência.
+**§ 1º** O CRAS é a unidade pública municipal, de base territorial, localizada em áreas com maiores índices de vulnerabilidade e risco social, destinada à articulação e execução de serviços, programas e projetos socioassistenciais de proteção social básica às famílias no seu território de abrangência.
 
 **§ 2º** O CREAS é a unidade pública de abrangência municipal destinada à prestação de serviços a indivíduos e famílias que se encontram em situação de risco pessoal ou social, por violação de direitos ou contingência, que demandam intervenções especializadas da Assistência Social.
 
@@ -230,15 +230,15 @@ Assistência Social – CREAS, respectivamente, e pelas e organizações de assi
 
 I. territorialização – oferta capilarizada de serviços com áreas de abrangência de- Lei Municipal nº 4.075/2022 – Folha 7.
 
-finidas baseada na lógica da proximidade do cotidiano de vida dos cidadãos; res- peitando as identidades dos territórios locais, e considerando as questões relativas às dinâmicas sociais, distâncias percorridas e fluxos de transportes, com o intuito de potencializar o caráter preventivo, educativo e protetivo das ações em todo o município, mantendo simultaneamente a ênfase e prioridade nos territórios de maior desproteção social.
+finidas baseada na lógica da proximidade do cotidiano de vida dos cidadãos; respeitando as identidades dos territórios locais, e considerando as questões relativas às dinâmicas sociais, distâncias percorridas e fluxos de transportes, com o intuito de potencializar o caráter preventivo, educativo e protetivo das ações em todo o município, mantendo simultaneamente a ênfase e prioridade nos territórios de maior desproteção social.
 
 II. universalização – a fim de que a proteção social básica e a proteção social especial sejam asseguradas na totalidade dos territórios dos municípios e com capacidade de atendimento compatível com o volume de necessidades da população;
 
-III. regionalização – participação, quando for o caso, em arranjos institucionais que envolvam municípios circunvizinhos e o governo estadual, visando assegurar a prestação de serviços socioassistenciais de proteção social especial cujos custos ou baixa demanda municipal justifiquem rede regional e desconcentrada de servi- ços no âmbito do Estado.
+III. regionalização – participação, quando for o caso, em arranjos institucionais que envolvam municípios circunvizinhos e o governo estadual, visando assegurar a prestação de serviços socioassistenciais de proteção social especial cujos custos ou baixa demanda municipal justifiquem rede regional e desconcentrada de serviços no âmbito do Estado.
 
-**Art. 17.** As ofertas socioassistenciais nas unidades públicas pressupõem a consti- tuição de equipe de referência na forma das Resoluções nº 269, de 13 de dezembro de 2006; nº 17, de 20 de junho de 2011; e nº 9, de 25 de abril de 2014, do CNAS e demais guias de orientação de cada serviço.
+**Art. 17.** As ofertas socioassistenciais nas unidades públicas pressupõem a constituição de equipe de referência na forma das Resoluções nº 269, de 13 de dezembro de 2006; nº 17, de 20 de junho de 2011; e nº 9, de 25 de abril de 2014, do CNAS e demais guias de orientação de cada serviço.
 
-**Parágrafo único.** Os diagnósticos e estudos socioterritoriais e os dados da Vigilância Socioas- sistencial são fundamentais para a definição da forma de oferta da proteção social básica e especial.
+**Parágrafo único.** Os diagnósticos e estudos socioterritoriais e os dados da Vigilância Socioassistencial são fundamentais para a definição da forma de oferta da proteção social básica e especial.
 
 **Art. 18.** O SUAS afiança as seguranças sociais abaixo elencadas, observado as normas gerais e específícas de cada oferta socioassistencial:
 
@@ -614,7 +614,7 @@ Lei Municipal nº 4.075/2022 – Folha 18.
 
 DOS PROJETOS DE ENFRENTAMENTO A POBREZA
 
-**Art. 38.** Os projetos de enfrentamento da pobreza compreendem a instituição de investimento econômico-social à grupos populares, buscando subsidiar, financei- ra e tecnicamente, iniciativas que lhes garantam meios, capacidade produtiva e de gestão para melhoria das condições gerais de subsistência, elevação do padrão da qualidade de vida, a preservação do meio-ambiente e sua organização social.
+**Art. 38.** Os projetos de enfrentamento da pobreza compreendem a instituição de investimento econômico-social à grupos populares, buscando subsidiar, financeira e tecnicamente, iniciativas que lhes garantam meios, capacidade produtiva e de gestão para melhoria das condições gerais de subsistência, elevação do padrão da qualidade de vida, a preservação do meio-ambiente e sua organização social.
 
 ##### Seção VII
 
@@ -632,7 +632,7 @@ DO FINANCIAMENTO DA POLÍTICA MUNICIPAL DE ASSISTÊNCIA SOCIAL
 
 **Parágrafo único.** O orçamento da assistência social deverá ser inserido na Lei Orçamentária Anual, devendo os recursos alocados no Fundo Municipal de Assistência Social serem voltados à operacionalização, prestação, aprimoramento e viabilização dos serviços, programas, projetos e benefícios socioassistenciais.
 
-**Art. 42.** Caberá ao órgão gestor da assistência social responsável pela utilização dos recursos do respectivo Fundo Municipal de Assistência Social o controle e o acom- panhamento dos serviços, programas, projetos e benefícios socioassistenciais, por meio dos respectivos órgãos de controle, independentemente de ações do órgão repassador dos recursos.
+**Art. 42.** Caberá ao órgão gestor da assistência social responsável pela utilização dos recursos do respectivo Fundo Municipal de Assistência Social o controle e o acompanhamento dos serviços, programas, projetos e benefícios socioassistenciais, por meio dos respectivos órgãos de controle, independentemente de ações do órgão repassador dos recursos.
 
 **Parágrafo único.** Os entes transferidores poderão requisitar informações referentes à aplicação dos recursos oriundos do seu fundo de assistência social, para fins de análise e acompanhamento
 
@@ -644,7 +644,7 @@ de sua boa e regular utilização.
 
 DO FUNDO MUNICIPAL DE ASSISTÊNCIA SOCIAL
 
-**Art. 43.** Fica criado o Fundo Municipal de Assistência Social – FMAS, fundo público de gestão orçamentária, financeira e contábil, com objetivo de proporcionar recursos para cofinanciar a gestão, serviços, programas, projetos e benefícios so- cioassistenciais.
+**Art. 43.** Fica criado o Fundo Municipal de Assistência Social – FMAS, fundo público de gestão orçamentária, financeira e contábil, com objetivo de proporcionar recursos para cofinanciar a gestão, serviços, programas, projetos e benefícios socioassistenciais.
 
 **Art. 44.** Constituirão receitas do Fundo Municipal de Assistência Social – FMAS:
 
@@ -668,7 +668,7 @@ VIII – outras receitas que venham a ser legalmente instituídas.
 
 **§1º** A dotação orçamentária prevista para o Fundo Municipal de Assistência Social será automaticamente transferida a sua conta, tão logo sejam realizadas as receitas correspondentes.
 
-**§2º** Os recursos que compõem o Fundo serão depositados em instituições finan- ceiras oficiais, em conta especial sobre a denominação – Fundo Municipal de As- sistência Social – FMAS.
+**§2º** Os recursos que compõem o Fundo serão depositados em instituições financeiras oficiais, em conta especial sobre a denominação – Fundo Municipal de Assistência Social – FMAS.
 
 **§3º** As contas recebedoras dos recursos do cofinanciamento federal das ações socioassistenciais serão abertas pelo Fundo Nacional de Assistência Social.
 

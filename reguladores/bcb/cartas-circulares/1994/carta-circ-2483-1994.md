@@ -20,7 +20,7 @@ CARTA-CIRCULAR N. 002483
 
 Esclarece relativamente a atualizacao das operacoes que especifica.
 
-Esclarecemos, relativamente a aplicacao das disposi- coes de que tratam os arts. 6. e 7. da Resolucao n. 2.097, de 27.07.94, e 6. da Circular n. 2.456, de 28.07.94, que, em se tratando das operacoes realizadas no ambito do mercado financeiro com remune- racao com base na Taxa Referencial - TR cuja data-base, no mes de agosto, ocorreu no dia primeiro, a atualizacao respectiva com utili- zacao da TR calculada e divulgada segundo nova metodologia estabele- cida na mencionada Resolucao far-se-a ja a partir daquela data-base.
+Esclarecemos, relativamente a aplicacao das disposicoes de que tratam os arts. 6. e 7. da Resolucao n. 2.097, de 27.07.94, e 6. da Circular n. 2.456, de 28.07.94, que, em se tratando das operacoes realizadas no ambito do mercado financeiro com remuneracao com base na Taxa Referencial - TR cuja data-base, no mes de agosto, ocorreu no dia primeiro, a atualizacao respectiva com utilizacao da TR calculada e divulgada segundo nova metodologia estabelecida na mencionada Resolucao far-se-a ja a partir daquela data-base.
 
 Brasilia, 04 de agosto de 1994
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.641 , de 23 de de 1984 outubro Concede o Título de Ci dadão Paraíbano e dá outras provi- dências.
+LEI N.° 4.641 , de 23 de de 1984 outubro Concede o Título de Ci dadão Paraíbano e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

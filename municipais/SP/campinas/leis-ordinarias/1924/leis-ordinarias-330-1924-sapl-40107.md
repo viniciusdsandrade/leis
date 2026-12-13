@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/40107"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1924/40107/40107_texto_integral.pdf"
 sha256_fonte: "02086cfd7688ca424357cbc8d14bea60f15d2e0ce40e4607ff42b4be0c3b8a45"
-sha256_texto: "b7dd1d74d4adbaec2a96711f53c3e686a8fea0feece96b08a16bfa457ee400d5"
+sha256_texto: "0b49be7fec969150d74f5ab544fdb686fcb49832ba475e9be1b997dcb92b1593"
 baixado_em: "2026-10-30"
 ---
 
@@ -55,15 +55,15 @@ Art. 1.ª — Fica declarada m no sentido de se destruir a vitalidade dos carunc
 
 Art. 2.\* — Revogam-se as di
 
-Art. 2.\* — Todo o café colhido diariamente, será expurgado Mando, portanto, a todas a no mesmo dia, ou, ao mais tardar, no dia immediato e o expurgo será mento e execução da presente le feito de modo a não se deixarem escapar pelo vão os insectos adultos. façam cumprir tão inteiramente ec Quando o processo de expurgo adoptado seja demorado ( fer- mentação ou vapores de sulphureto de carbono ), será feito em ca- Campinas, 26 de Junho de 1 maras fechadas.
+Art. 2.\* — Todo o café colhido diariamente, será expurgado Mando, portanto, a todas a no mesmo dia, ou, ao mais tardar, no dia immediato e o expurgo será mento e execução da presente le feito de modo a não se deixarem escapar pelo vão os insectos adultos. façam cumprir tão inteiramente ec Quando o processo de expurgo adoptado seja demorado ( fermentação ou vapores de sulphureto de carbono ), será feito em ca- Campinas, 26 de Junho de 1 maras fechadas.
 
 Art. 3." — Fica o Prefeito autorizado a crear um corpo pro- Dr. visorio de fiscalização, para a execução desta lei. Publicada na Secretaria da Pr
 
-**Art. 4.°** — Os infractores serão punidos com a multa de Rs. 505000, acrescida da pena de oito (8) dias de prisão, nas reinci- dencias, sendo, neste caso, o serviço feito pela Municipalidade, á custa do infractor.
+**Art. 4.°** — Os infractores serão punidos com a multa de Rs. 505000, acrescida da pena de oito (8) dias de prisão, nas reincidencias, sendo, neste caso, o serviço feito pela Municipalidade, á custa do infractor.
 
 Art. 5." — O Prefeito fará as operações de credito necessarias Dr. Miguel de Barros Pentendo, 1 a execução desla lei, que entrará immediatamente em vigor. rt. 6.\* — A presente lei é decretada sem prejuizo de quas etc. uer medidas que, nesse sentido, sejam adoptadas pelo governo de Faço saber que a Camara de Art. 7." — Revogam-se as disposições em contrario.
 
-LEI M. Mando, portanto, a todas as autoridades a quem o conheci- mento e execução da presente lei competir que a cumpram e a ( Sobre o prolongamento da rua. façam cumprir tão inteiramente como nella se contem. trecho de rua Barão do Parnai Campinas, 23 de Junho de 1924. A Camara Municipal de Cam Dr. Miguel de Barros Penteado.
+LEI M. Mando, portanto, a todas as autoridades a quem o conhecimento e execução da presente lei competir que a cumpram e a ( Sobre o prolongamento da rua. façam cumprir tão inteiramente como nella se contem. trecho de rua Barão do Parnai Campinas, 23 de Junho de 1924. A Camara Municipal de Cam Dr. Miguel de Barros Penteado.
 
 Art. 1.\* — Fica a Prefeitura : Publicada na Secretaria da Prefeitura, aos 23 de Junho de 1924. Tongamento da rua Salles de Olivei
 

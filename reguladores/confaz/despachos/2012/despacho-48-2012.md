@@ -92,7 +92,7 @@ CONVÊNIOICMS 34/12 - Autoriza o Estado de Santa Catarina a conceder isenção n
 
 CONVÊNIOICMS 35/12 - Altera Convênio ICMS 05/93, que autoriza os Estados da Bahia eMaranhão a conceder isenção do ICMS incidente sobre o fornecimento dealimentação pelo Restaurante/Escola do SENAC, nas condições que indica.
 
-CONVÊNIOICMS 36/12 - Altera o Convênio ICMS 76/09, que autoriza os Estados do Amapáe Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissorde Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD parafins de substituição de equipamento sem requisito de MFD.
+CONVÊNIOICMS 36/12 - Altera o Convênio ICMS 76/09, que autoriza os Estados do Amapáe Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissorde Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD parafins de substituição de equipamento sem requisito de MFD.
 
 CONVÊNIOICMS 37/12 - Altera os Convênios ICMS 77/11, 87/11, 99/11, 100/11 e 101/11que alteram convênios ICMS.
 

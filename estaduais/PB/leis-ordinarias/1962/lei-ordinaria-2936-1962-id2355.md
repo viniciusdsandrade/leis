@@ -21,7 +21,7 @@ LEI N.° Cria a Escola Normal Esta cias. de Santa Rita e dá outras providên-
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica criada a Escola Normal Estadual de Santa Rita, destinada à formação de professoras primárias, através do curso pe- dagógico (Ensino Normal do 29 Ciclo).
+**Art. 1º** - Fica criada a Escola Normal Estadual de Santa Rita, destinada à formação de professoras primárias, através do curso pedagógico (Ensino Normal do 29 Ciclo).
 
 **Art. 2º** - A Escola Normal Estadual de Santa Rita minis trará o curso pedagógico em três (3) séries anuais, devendo observar todos os preceitos constantes da legislação do Ensino Normal do Departamento de Educação.
 
@@ -37,7 +37,7 @@ TIAL • PUBL' 19762 Em. 24; 1: -12 - 62
 
 **§ 3°** - Os cargos de Professores Catedráticos, só poderão ser providos efetivamente mediante concurso realizado na forma da Lei.
 
-**Art. 49** - Sempre que tiver de dirigir instruções para o fun cionamento regualr da Escola Normal Estadual de Santa Rita, a Divisão do En- sino Normal se valerá, nos casos omissos, da experiência do Instituto de Edu- cação do Estado.
+**Art. 49** - Sempre que tiver de dirigir instruções para o fun cionamento regualr da Escola Normal Estadual de Santa Rita, a Divisão do Ensino Normal se valerá, nos casos omissos, da experiência do Instituto de Educação do Estado.
 
 **Art. 59** - Até que tenha prédio próprio, a Escola Normal Estadual de Santa Rita, funcionará em qualquer prédio público ou particular que se adapte ao seu funcionamento.
 

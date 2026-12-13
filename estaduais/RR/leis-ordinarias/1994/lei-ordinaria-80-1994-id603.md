@@ -127,7 +127,7 @@ b) meíb£»ria do sistema de comunicações.
 
 II - noyânibito do Poder Judiciário:
 
-a) constziuçao, amplxaçao, reforma e ma- nutenção dos próprios utilizados pele Poder Judiciário;
+a) constziuçao, amplxaçao, reforma e manutenção dos próprios utilizados pele Poder Judiciário;
 
 b) aperfeiçoamento e modernização da jus
 
@@ -151,7 +151,7 @@ b) melhoria do sistema de comunicações;e .-;• c) recrutamento, seleção e c
 
 #### CAPÍTULO V DA POLÍTICA DE APLICAÇÃO DAS AGÊNCIAS FINANCEIRAS OFICIAIS ESTADUAIS
 
-**Art. 16** - Asllns tituiçoes Financeiras Estadu- ais atuarão, prioritariamente, no apbio^c íeditício aos programas e projetos do Governo Estadual, de formava s. e tornarem instrumentos pa
+**Art. 16** - Asllns tituiçoes Financeiras Estaduais atuarão, prioritariamente, no apbio^c íeditício aos programas e projetos do Governo Estadual, de formava s. e tornarem instrumentos pa
 
 - 05 -
 
@@ -193,7 +193,7 @@ b) Despesas de Capital: Investimentos; , Inversões Financeiras; Amortização d
 
 **§ 32** - Os projetos e atividades descreverão objetivos que caracterizem a ação pública esperada.
 
-**Art. 20** - Sem prejuízo das metas e prioridades incorporadas no Plano Plurianual de Investimentos, relativo ao qua- driênio 1992/1995, são considerados prioritários para a Administra ção Pública Estadual:
+**Art. 20** - Sem prejuízo das metas e prioridades incorporadas no Plano Plurianual de Investimentos, relativo ao quadriênio 1992/1995, são considerados prioritários para a Administra ção Pública Estadual:
 
 I - investimentos em saúde, educação, habitação popular, proteção ao meio, abastecimento, assistência social, sanea mento básico, fomento à pesquisa científica e tecnológica, esporte, cultura e segurança;
 

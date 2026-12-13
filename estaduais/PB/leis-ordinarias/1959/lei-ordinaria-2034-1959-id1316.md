@@ -21,7 +21,7 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 **Art. 1º** - Fica o Poder Executivo Estadual autorizado a constru ir um předio publico, destinado a um Posto de Saúde, na vila de Camalaú, do município de Monteiro.
 
-**Art. 2º** - Fica igualmente autorizado o Poder Executivo Estadu- al a abrir o crédito especial de G$100.000,00 (cem mil cruzeiros) para aten- der à presente Lei.
+**Art. 2º** - Fica igualmente autorizado o Poder Executivo Estadual a abrir o crédito especial de G$100.000,00 (cem mil cruzeiros) para atender à presente Lei.
 
 **Art. 3º** - Esta Lei entrará em vigor na data de sua públicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 8 de Abril de 1959; 71º da Proclamação da República.
 

@@ -21,7 +21,7 @@ Altera a redação da Lei Complementar no 15, de 26 de fevereiro de 1993.
 
 O Governador do Estado da Paraíba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - O inciso XII do art. 40, na Lei Complementar no 15, de 26 de fevereiro de 1993, passa a viger com a seguinte reda- ção:
+Art. lO - O inciso XII do art. 40, na Lei Complementar no 15, de 26 de fevereiro de 1993, passa a viger com a seguinte redação:
 
 **Art. 40** . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ... . . . .. . . . . . . . . . . . .. . .. . . . .. . . . . . ..
 

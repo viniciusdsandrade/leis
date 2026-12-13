@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/147710
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/147710/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "147710"
-sha256_texto: "46066e84d43a8e02607e60bbb4bcb4a70b4666c74aeaa25711aa415cd7f8d09c"
+sha256_texto: "24b7eeded08a6540768284eb56e1bb80afacefc1f0240adf2ad243cd11782dd8"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 232, de 13 de novembro de 2025
@@ -44,7 +44,7 @@ art. 15, I, e art. 22, § 17; Instrução Normativa RFB nº 2.110, de 2022, art.
 
 RELATÓRIO
 
-A interessada identificada em epígrafe, pessoa jurídica de direito público constituída sob a forma de autarquia municipal da área da saúde, doravante referida como consulente, dirige- se à Secretaria Especial da Receita Federal do Brasil – RFB para formular consulta sobre interpretação da legislação tributária relativa a tributo da esfera de competência da União, na forma da Instrução Normativa RFB nº 2.058, de 9 de dezembro de 2021.
+A interessada identificada em epígrafe, pessoa jurídica de direito público constituída sob a forma de autarquia municipal da área da saúde, doravante referida como consulente, dirige-se à Secretaria Especial da Receita Federal do Brasil – RFB para formular consulta sobre interpretação da legislação tributária relativa a tributo da esfera de competência da União, na forma da Instrução Normativa RFB nº 2.058, de 9 de dezembro de 2021.
 
 2. A consulente informa que o Município ao qual se vincula é beneficiário da desoneração da folha de pagamento das remunerações pagas, devidas ou creditadas a qualquer
 

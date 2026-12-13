@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 1078/12 Norma_
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/39044"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/lc%20718.pdf"
 sha256_fonte: "8119b98ca788a1944428ebed4842f20e32f0155ed3322b7156c5485135b47673"
-sha256_texto: "3fcb282f6628c8ebdf5c901a265652a4661e48a9012d1c974590469fe2e98b7d"
+sha256_texto: "d54759cfe5f62bf0aaba8af714f734ec23c7f518792e8f26b5351907f145d771"
 baixado_em: "2026-10-28"
 ---
 
@@ -19,15 +19,15 @@ baixado_em: "2026-10-28"
 
 LEI COMPLEMENTAR Nº 718, DE 19 DE SETEMBRO DE 2013.
 
-Altera o caput do art. 2º e o inc. II do caput e o § 2º do art. 3º e inclui inc. IX no caput do art. 2º da Lei Complementar nº 589, de 19 de fevereiro de 2008, dispondo sobre composição e mandato dos membros do Conselho Municipal de Acompanha- mento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valo- rização dos Profissionais da Educação – Conselho Municipal do Fundeb.
+Altera o caput do art. 2º e o inc. II do caput e o § 2º do art. 3º e inclui inc. IX no caput do art. 2º da Lei Complementar nº 589, de 19 de fevereiro de 2008, dispondo sobre composição e mandato dos membros do Conselho Municipal de Acompanhamento e Controle Social do Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização dos Profissionais da Educação – Conselho Municipal do Fundeb.
 
 O PRESIDENTE DA CÂMARA MUNICIPAL DE PORTO ALEGRE
 
-Faço saber, no uso das atribuições que me obriga o § 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal manteve e eu promulgo a Lei Comple- mentar nº 718, de 19 de setembro de 2013, como segue:
+Faço saber, no uso das atribuições que me obriga o § 7° do art. 77 da Lei Orgânica do Município de Porto Alegre, que a Câmara Municipal manteve e eu promulgo a Lei Complementar nº 718, de 19 de setembro de 2013, como segue:
 
 **Art. 1º** No art. 2º da Lei Complementar nº 589, de 19 de fevereiro de 2008, fica alterado o caput, e fica incluído o inc. IX no caput, conforme segue:
 
-“Art. 2º O Conselho Municipal do Fundeb será composto por 12 (doze) conse- lheiros e igual número de suplentes, constituído da seguinte forma:
+“Art. 2º O Conselho Municipal do Fundeb será composto por 12 (doze) conselheiros e igual número de suplentes, constituído da seguinte forma:
 
 ....................................................................................................................................
 
@@ -39,7 +39,7 @@ IX – 1 (um) representante das creches comunitárias conveniadas com o Executiv
 
 ....................................................................................................................................
 
-II – pelos respectivos pares, em processo eletivo organizado para esse fim, nos ca- sos previstos nos incs. II a IX do caput do art. 2º desta Lei Complementar.
+II – pelos respectivos pares, em processo eletivo organizado para esse fim, nos casos previstos nos incs. II a IX do caput do art. 2º desta Lei Complementar.
 
 ....................................................................................................................................
 

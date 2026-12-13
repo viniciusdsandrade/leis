@@ -25,7 +25,7 @@ RONDÔNIA
 
 Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-";- Art. 19 A distribuição, comercialização e | prestação de serviços, no território do Estado de Rondônia, de | todo e qualquer produto agrotoxico e outros biocidas, estão con- dicionadas a prévio cadastramento dos mesmos perante a Secreta - rr| ;:| ria de Estado da Agricultura. ''CS. \* :\*' .c~- | \*V\*~v § 1° Para efeito desta Lei, definem-se como
+";- Art. 19 A distribuição, comercialização e | prestação de serviços, no território do Estado de Rondônia, de | todo e qualquer produto agrotoxico e outros biocidas, estão condicionadas a prévio cadastramento dos mesmos perante a Secreta - rr| ;:| ria de Estado da Agricultura. ''CS. \* :\*' .c~- | \*V\*~v § 1° Para efeito desta Lei, definem-se como
 
 agrotóxicos e outros biocidas, as substâncias e/ou processos quí micos ou biológicos destinados a preservar da ação danosa de se res vivos considerados nocivos, os setores de produção, armazena mento e beneficiamento de produtos agropecuários, além de flores tas nativas ou implantadas, outros ecossistemas e ambientes do mésticos, urbanos, rurais, hídricos e industriais.
 
@@ -63,7 +63,7 @@ e) resolução Normativa da Câmara Técnica de Alimentos (CTA) do Conselho Naci
 
 **§ 39** A fiscalização do uso de agrotóxicos e/ ou biocidas também será nos locais de sua aplicação.
 
-**Art. 59** Fica constituída a Comissão Estadual de Controle de Agrotóxicos e Biocidas (CECAB) com a finalidade de expedir normas referentes â fiscalização, implantação de recei- tuários, aplicação de multas aos infratores, julgamento de re cursos e outras atribuições relacionadas com os fins constantes desta Lei.
+**Art. 59** Fica constituída a Comissão Estadual de Controle de Agrotóxicos e Biocidas (CECAB) com a finalidade de expedir normas referentes â fiscalização, implantação de receituários, aplicação de multas aos infratores, julgamento de re cursos e outras atribuições relacionadas com os fins constantes desta Lei.
 
 **§ 19** A Comissão Estadual a que se refere este artigo, nomeada pelo Governador do Estado, será composta por um representante de cada um dos seguintes órgãos:
 
@@ -119,7 +119,7 @@ II n
 
 /fS
 
-**§ 19** A solicitação de impugnação será formali zada através de petição dirigida â CECAB, em qualquer tempo, a partir do registro do produto na Secretaria de Estado da Agri cultura, devidamente instruída com laudo técnico firmado por, no mínimo, dois profissionais habilitados na área de biociên- cias.
+**§ 19** A solicitação de impugnação será formali zada através de petição dirigida â CECAB, em qualquer tempo, a partir do registro do produto na Secretaria de Estado da Agri cultura, devidamente instruída com laudo técnico firmado por, no mínimo, dois profissionais habilitados na área de biociências.
 
 **§ 29** Apresentada a solicitação de impugna ção, será notificada a empresa cadastrante, que poderá ofere cer-lhe contradita após o que será o respectivo expediente sub metido â decisão da CECAB.
 

@@ -29,7 +29,7 @@ Art. 2Q - O município ora criado terá os mesmos 11 a1te. determinados ao distr
 
 **Art. 3** 2 - As eleições para Prefeito, Vice-Prefeito e Vereadores, realizar-se-ão em data designada pelo Tribunal R~ Cional Bleitoral, de acôrdo com a legislaçao em vigor.
 
-**Parágrafo único** - Será de sete (7) o número de Ve- readores do município.
+**Parágrafo único** - Será de sete (7) o número de Vereadores do município.
 
 **Art. 4** Q - O município de Puxinanà oontinuará sob • ~Y1et10ao da Comarca de Pocinhos, en'luanto nao for criada a
 

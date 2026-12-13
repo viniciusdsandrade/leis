@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 05 de de 19 87
 
-LEI N.° 4.970 outubro Modifica o artigo 49 da Lei Esta- dual n° 4.093 de 17 de setembro de 1979 e da outras providências.
+LEI N.° 4.970 outubro Modifica o artigo 49 da Lei Estadual n° 4.093 de 17 de setembro de 1979 e da outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Artigo 19 - 0 artigo 49 da Lei Estadual n° 4.093 de 17 de setembro de 1979, passa a ter a seguinte redação: "Artigo 48 - É o Poder Executivo, autorizado a criar um Cartório de Registro Civil de Nascimentos e Óbitos, no Distrito ora insti tuido, parte integrante do Município de Lucena, na forma legislação em vi gor".
 

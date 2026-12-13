@@ -12,7 +12,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/152508
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/152508/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "152508"
-sha256_texto: "a9981f3a3367c96fdbedae7c53d43435d8f1dc77332600dc8fd49da89f8d415e"
+sha256_texto: "3d2fd6829556cccfc72cd9a4b7ab9b800033565999156e1552a6ffdd6fcd6239"
 baixado_em: "2026-10-15"
 vigente_fonte: true
 evidencia_revogacao: "vigente:true"
@@ -88,7 +88,7 @@ A classificação de mercadorias nas subposições de uma mesma posição é det
 
 Seção e de Capítulo são também aplicáveis, salvo disposições em contrário.
 
-As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo- se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
+As Regras Gerais para Interpretação do Sistema Harmonizado se aplicarão, "mutatis mutandis", para determinar dentro de cada posição ou subposição, o item aplicável e, dentro deste último, o subitem correspondente, entendendo-se que apenas são comparáveis desdobramentos regionais (itens e subitens) do mesmo nível.
 
 (texto do item fechado 8415.90.90) da Nomenclatura Comum do Mercosul (NCM/SH), constante da Tarifa Externa Comum (TEC), aprovada pela Resolução Gecex n.º 272, de 2021, e da Tabela de Incidência do Imposto sobre Produtos Industrializados (Tipi), aprovada pelo Decreto n.º 11.158, de 2022, a placa receptora de sinais de infravermelho objeto da consulta formulada neste processo classifica-se no código NCM/SH 8415.90.90.
 

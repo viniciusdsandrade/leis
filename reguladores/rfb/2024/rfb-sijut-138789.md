@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/138789
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/138789/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "138789"
-sha256_texto: "31e1e1f6cc6f54644498ab1ce32d8581fb85edfc6d35df95141ea92aa1c5960d"
+sha256_texto: "373a1fcc044c66286378fb7777d45fd9c63b0c511a9ec184297bd71780a78064"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 158, de 14 de junho de 2024
@@ -84,7 +84,7 @@ g) quem presta serviço de natureza urbana ou rural, em caráter eventual, a uma
 
 h) a pessoa física que exerce, por conta própria, atividade econômica de natureza urbana, com fins lucrativos ou não; (Incluído pela Lei nº 9.876, de 1999). (...) 14. Como se observa, o instituto do Contribuinte Individual possui abrangência mais ampla do que o MEI. Nesse sentido, é viável que determinado contribuinte seja segurado obrigatório da previdência na forma de Contribuinte Individual no exercício de atividade cuja natureza seja incompatível com a atividade de empresa e que, no exercício de atividade empresarial autorizada pelo CGSN, seja optante pelo MEI. 15. Ressalva a isso se faz em relação à própria natureza do instituto do Microempreendedor Individual. Isso porque o MEI é “uma política pública que tem por objetivo a formalização de pequenos empreendimentos e a inclusão social e previdenciária” (art. 18-E, caput, da Lei Complementar nº 123, de 2006), que tem foco, portanto, na proteção do microempreendedor como um todo. Tanto que sua contribuição previdenciária não é a patronal, mas a de contribuinte individual (art. 18-A, § 3º, inciso IV).
 
-16. Nesse sentido, para fins de apuração do limite de receita bruta anual, o art. 100, § 9º, da Resolução CGSN nº 140, de 2018, determina somar as receitas brutas que um mesmo empresário individual tenha auferido por meio de mais de uma inscrição cadastral (CNPJ) no mesmo ano- calendário, como empresário individual ou MEI, ou atue também como pessoa física (CPF) caracterizada, para fins previdenciários, como contribuinte individual ou segurado especial. 17. Por fim, lembra-se que todas as vedações estabelecidas ao enquadramento como microempresa ou empresa de pequeno porte (estabelecidas no art. 3º da Lei Complementar nº 123, de 2006), ao enquadramento no Simples Nacional (estabelecidas no art. 17 da Lei Complementar nº 123), bem como o exercício de atividade empresarial não permitida pelo MEI (ocupação não prevista no Anexo XI da Resolução CGSN nº 140, de 2018, impedem a opção pelo MEI.
+16. Nesse sentido, para fins de apuração do limite de receita bruta anual, o art. 100, § 9º, da Resolução CGSN nº 140, de 2018, determina somar as receitas brutas que um mesmo empresário individual tenha auferido por meio de mais de uma inscrição cadastral (CNPJ) no mesmo ano-calendário, como empresário individual ou MEI, ou atue também como pessoa física (CPF) caracterizada, para fins previdenciários, como contribuinte individual ou segurado especial. 17. Por fim, lembra-se que todas as vedações estabelecidas ao enquadramento como microempresa ou empresa de pequeno porte (estabelecidas no art. 3º da Lei Complementar nº 123, de 2006), ao enquadramento no Simples Nacional (estabelecidas no art. 17 da Lei Complementar nº 123), bem como o exercício de atividade empresarial não permitida pelo MEI (ocupação não prevista no Anexo XI da Resolução CGSN nº 140, de 2018, impedem a opção pelo MEI.
 
 CONCLUSÃO
 

@@ -27,4 +27,4 @@ Art. 2ª - Revogan-se as disposições en contrá rio. Palácio do Govêrno do E
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 25-Setembro-1953
 
-**Art. 30** - Revogam-se as disposições em contra r10. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 24 de setembro de 1953; 650 da Proclamação da Re- publica.
+**Art. 30** - Revogam-se as disposições em contra r10. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 24 de setembro de 1953; 650 da Proclamação da Republica.

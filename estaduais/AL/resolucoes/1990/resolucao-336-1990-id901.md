@@ -21,7 +21,7 @@ RESOLUÇÃO N.º de 1990 336 de 20 de abril REAJUSTA VENCIMENTOS E DÁ OUTRAS PR
 
 O Presidente da ASSEMBLEIA LEGISLATIVA faz saber que o Poder Legislativo decreta e promulga a seguinte resolução:
 
-**Art. 1º** - Os vencimentos dos cargos e funções do Quadro de Pessoal da Secre- taria da Assembléia Legislativa Estadual serão, a partir de 1° de abril de 1990, majo- rados em 20% (vinte por cento).
+**Art. 1º** - Os vencimentos dos cargos e funções do Quadro de Pessoal da Secretaria da Assembléia Legislativa Estadual serão, a partir de 1° de abril de 1990, majorados em 20% (vinte por cento).
 
 **Art. 2°** - A estrutura e vencimento dos cargos classificados no Símbolo ALS passam a ser os constantes do Anexo II a esta Resolução, agrupando-se os ocupantes dos atuais símbolos ALS-4 e ALS-5 no Símbolo ALS-4, com o valor da nova tabela.
 
@@ -31,17 +31,17 @@ Parágrafo Único - Aos ocupantes dos Cargos classificados no Símbolo ALS, re f
 
 **Art. 4º** - Os cargos em Comissão e Funções Gratificadas, com os Símbolos valores constantes no Anexo III, receberão o mesmo tratamento concedido pelo Poder Exe para os integrantes do seu Quadro na forma do disposto no art. 39, § 19, da cutivo, Constituição Federal.
 
-**Art. 5º** - Os cargos em Comissão de Assessor Especial de Gabinete PIDAS-6, da Estrutura dos Gabinetes dos Deputados, ficam transformados em Assessor Especial de Ga- binete PLDAS-3:
+**Art. 5º** - Os cargos em Comissão de Assessor Especial de Gabinete PIDAS-6, da Estrutura dos Gabinetes dos Deputados, ficam transformados em Assessor Especial de Gabinete PLDAS-3:
 
 **Art. 6º** - Os cargos de Assistente Técnico da Mesa Diretora ALS-4, ficam transformados em Ascessor Técnico da Mesa Diretora ALS-4.
 
 **Art. 7º** - Os vencimentos dos cargos classificados em NE e SJPL, passam ser os constantes do Anéxo I a esta Resolução.
 
-**Art. 8º** - O índice estabelecido para o cálculo de Gratificação de Represen- tação assegurada aos integrantes dos cargos classificados no NE e SJPL pela Lei n° 4960, de 28.11.87, com as modificações introduzidas pela Resolução n° 335, de 29,12.89, passa a ser de cinco (5) inteiros.
+**Art. 8º** - O índice estabelecido para o cálculo de Gratificação de Representação assegurada aos integrantes dos cargos classificados no NE e SJPL pela Lei n° 4960, de 28.11.87, com as modificações introduzidas pela Resolução n° 335, de 29,12.89, passa a ser de cinco (5) inteiros.
 
 **Art. 9º** - A partir de 1º de maio de 1990, o valor do vencimento básico dos Cargos Classificados em NE e SJPL, será reajustado no mesmo índice e época em que se der a majoração da parte fixa da remuneração dos Membros do Poder Legisla tivo Estadual.
 
-**Art. 10** - Não incidirá sobre os vencimentos dos cargos classificados no NE e SJPL a majoração de 20% (vinte por cento), de que trata o art. 1º desta Resolu- ção, nem o aumento decorrente da prefixação de reajustamento geral de safarios a ser definido pelo Governo Federal para o corrente mês de abril de 1990.
+**Art. 10** - Não incidirá sobre os vencimentos dos cargos classificados no NE e SJPL a majoração de 20% (vinte por cento), de que trata o art. 1º desta Resolução, nem o aumento decorrente da prefixação de reajustamento geral de safarios a ser definido pelo Governo Federal para o corrente mês de abril de 1990.
 
 **Art. 11** - A gratificação adicional por tempo de serviço prevista no art.49, XV, da Constituição Estadual, será calculada na base de 5% (cinco ›por cento) por quinquênio de serviço, sobre o vencimento básico mais a representação e/ou grati. ficação.
 

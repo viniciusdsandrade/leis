@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/146668
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/146668/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "146668"
-sha256_texto: "4cedf3410549dc0241cc175101773c6bfd95e383c330e3e35bfa0bead5d2e2d1"
+sha256_texto: "c8f7c0543ce6e033a88ffa4c74e1a16b12b1fdc36e2979168bb6c82d0c7bc476"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 193, de 23 de setembro de 2025
@@ -90,7 +90,7 @@ Decreto nº 6.003, de 2006:
 
 físicas a que se refere o art. 12, inciso I, da Lei no 8.212, de 24 de julho de 1991.
 
-**Art. 2o** São contribuintes do salário-educação as empresas em geral e as entidades públicas e privadas vinculadas ao Regime Geral da Previdência Social, entendendo- se como tais, para fins desta incidência, qualquer firma individual ou sociedade que assuma o risco de atividade econômica, urbana ou rural, com fins lucrativos ou não, bem assim a sociedade de economia mista, a empresa pública e demais sociedades instituídas e mantidas pelo Poder Público, nos termos do art. 173, § 2 o, da Constituição.
+**Art. 2o** São contribuintes do salário-educação as empresas em geral e as entidades públicas e privadas vinculadas ao Regime Geral da Previdência Social, entendendo-se como tais, para fins desta incidência, qualquer firma individual ou sociedade que assuma o risco de atividade econômica, urbana ou rural, com fins lucrativos ou não, bem assim a sociedade de economia mista, a empresa pública e demais sociedades instituídas e mantidas pelo Poder Público, nos termos do art. 173, § 2 o, da Constituição.
 
 Instrução Normativa RFB nº 2.110, de 2022:
 
@@ -144,7 +144,7 @@ II- A contribuição do salário-educação é devida pelo produtor rural, pesso
 
 O STJ consolidou entendimento de que o produtor (empregador) rural pessoa física sem inscrição no CNPJ não é sujeito passivo da contribuição para o salário-educação por não se enquadrar no conceito de "empresas" de que trata o art. 15 da Lei nº 9.424, de 1996. Observação: a dispensa não se aplica aos casos em que existam indícios de fraude, nem quando o produtor rural pessoa física estiver inscrito no CNPJ, a qualquer título.
 
-13. As dúvidas colocadas pelo consulente centram-se na hipótese em que o produtor rural pessoa física não inscrito no CNPJ integra o quadro societário de empresa obrigada a essa inscrição e podem ser sintetizadas no sentido de saber se o fato de esse produtor rural integrar o quadro societário de sociedade empresária urbana ou rural, inscrita no CNPJ e sujeita ao salário- educação, torna a pessoa física (produtor rural), integrante do referido quadro, contribuinte do salário-educação em relação à sua atividade de produtor rural.
+13. As dúvidas colocadas pelo consulente centram-se na hipótese em que o produtor rural pessoa física não inscrito no CNPJ integra o quadro societário de empresa obrigada a essa inscrição e podem ser sintetizadas no sentido de saber se o fato de esse produtor rural integrar o quadro societário de sociedade empresária urbana ou rural, inscrita no CNPJ e sujeita ao salário-educação, torna a pessoa física (produtor rural), integrante do referido quadro, contribuinte do salário-educação em relação à sua atividade de produtor rural.
 
 14. O art. 49-A do Código Civil expressa a distinção da personalidade jurídica da
 

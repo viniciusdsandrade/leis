@@ -675,7 +675,7 @@ ASSUNTO DA PETIÇÃO: 30020 REG. SANEANTES - Registro de produtos saneantes
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-NOME DA EMPRESA: BRILHO XIKE PRODUTOS DE LIMPEZA LTDA- ME
+NOME DA EMPRESA: BRILHO XIKE PRODUTOS DE LIMPEZA LTDA-ME
 
 AUTORIZAÇÃO: 3.03499-0
 
@@ -1399,7 +1399,7 @@ ASSUNTO DA PETIÇÃO: 30020 REG. SANEANTES - Registro de produtos saneantes
 
 \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_
 
-NOME DA EMPRESA: Cosmoderma industria e com. ltda- me
+NOME DA EMPRESA: Cosmoderma industria e com. ltda-me
 
 AUTORIZAÇÃO: 3.04628-1
 

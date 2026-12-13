@@ -21,9 +21,9 @@ LEI N° 3.230, DE 28 DE OUTUBRO DE 2013 Altera e revoga dispositivos da Lei n° 
 
 **Art. 1°.** A ementa da Lei n° 2.775, de 11 de junho de 2012, passa a vigorar com a seguinte redação: "Dispõe sobre o porte de arma de fogo aos integrantes do quadro efetivo de Agentes Penitenciários do Estado de RondôniaẠạ
 
-**Art. 2°.** O artigo 1° da Lei n° 2.775, de 2012, passa a vigorar com a seguinte reda- ção: "Art. 1°. O porte de arma de fogo será deferido aos integrantes do quadro efetivo de Agentes Penitenciários do Estado de Rondônia."
+**Art. 2°.** O artigo 1° da Lei n° 2.775, de 2012, passa a vigorar com a seguinte redação: "Art. 1°. O porte de arma de fogo será deferido aos integrantes do quadro efetivo de Agentes Penitenciários do Estado de Rondônia."
 
-**Art. 3°.** O artigo 2° da Lei n° 2.775, de 2012, passa a vigorar com a seguinte reda- ção: "Art. 2º. A concessão deferida aos integrantes do quadro efetivo de Agentes Peni- tenciários autorizará o porte de arma de fogo, ainda que fora de serviço, em todo o Estado de Rondônia, devendo sempre ser conduzida com o respectivo Certificado de Registro de Arma de Fogo e com a Carteira de Identidade Funcional."
+**Art. 3°.** O artigo 2° da Lei n° 2.775, de 2012, passa a vigorar com a seguinte redação: "Art. 2º. A concessão deferida aos integrantes do quadro efetivo de Agentes Penitenciários autorizará o porte de arma de fogo, ainda que fora de serviço, em todo o Estado de Rondônia, devendo sempre ser conduzida com o respectivo Certificado de Registro de Arma de Fogo e com a Carteira de Identidade Funcional."
 
 **Art. 4°.** Revoga o artigo 4° da Lei n° 2.775, de 11 de junho de 2012.
 

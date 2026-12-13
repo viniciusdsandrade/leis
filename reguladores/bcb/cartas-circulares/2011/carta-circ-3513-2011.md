@@ -24,7 +24,7 @@ Divulga relação das instituições financeiras pertencentes ao "Grupo A" e ao 
 
 Divulgamos, em anexo, as relações discriminando a composição do "Grupo A" e do "Grupo B", conforme estabelecido no art. 10, § 2º, da Circular nº 3.274, de 10 de fevereiro de 2005.
 
-2. Fica revogada a Carta-Circular nº 3.474, de 13 de de- zembro de 2010.
+2. Fica revogada a Carta-Circular nº 3.474, de 13 de dezembro de 2010.
 
 Brasília, 4 de julho de 2011.
 

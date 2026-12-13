@@ -43,7 +43,7 @@ IV - outras que lhe forem destinadas.
 
 **Art. 6º** - A FUNDAÇÃO PARQUES E RESERVAS FLORESTAIS DO AMAZONAS terá por objetivo a implantação, a estruturação e a administração, sob posse direta, preservado o domínio público, das Unidades de Conservação Ambiental criadas pelo Decreto nº 12.836, de 09 de março de 1990, do Parque Ecológico do Puraquequara, localizado no Município de mesma denominação, compreendendo toda a área do Puraquequara, cujo limite deverá ser estabelecido pelo Poder Executivo, e outras que vierem de ser instituídas, competindo-lhe:
 
-I - instituir programas de proteção às Unidades de Conserva-ção Ambiental, visando o controle de poluição resultante de atividades humanas à natureza;
+I - instituir programas de proteção às Unidades de Conservação Ambiental, visando o controle de poluição resultante de atividades humanas à natureza;
 
 II - apoiar, na área de seu interesse, as atividades de caráter científico pertinentes à preservação do meio ambiente;
 

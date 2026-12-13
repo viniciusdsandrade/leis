@@ -73,7 +73,7 @@ t
 
 r GOVERNADORIA "^
 
-centes a pessoa natural ou ã pessoa jurídica do direito privado far- se-á voluntária ou compulsoriamente.
+centes a pessoa natural ou ã pessoa jurídica do direito privado far-se-á voluntária ou compulsoriamente.
 
 **Art. 6°** - Proceder-se-ã ao tombamento voluntário, a pedido do proprietário, e por escrito, devendo os bens se revestirem dos requisitos necessários para constituirem-se parte integrante do Patrimônio Histórico e Artístico do Estado,a juízo do Conselho Estadual de Cultura, cuja inscrição deverá ser feita em qualquer Livro de Tombo.
 

@@ -18,9 +18,9 @@ baixado_em: 2026-11-20
 
 CARTA-CIRCULAR N. 002679
 
-Dispensa a prestacao de informacoes re- lativas ao recolhimento compulsorio/en- caixe obrigatorio sobre a concessao de aval, fianca ou outras garantias, de que trata a Circular n. 2.563, de 27.04.95.
+Dispensa a prestacao de informacoes relativas ao recolhimento compulsorio/en- caixe obrigatorio sobre a concessao de aval, fianca ou outras garantias, de que trata a Circular n. 2.563, de 27.04.95.
 
-Tendo em conta a edicao da Circular n. 2.704, de 03.07.96, comunicamos que as instituicoes mencionadas no art. 2. da Circular n. 2.563, de 27.04.95, estao dispensadas da remessa ao Banco Central do demonstrativo divulgado pela Carta-Circular n. 2.542, de 05.05.95, para fins do recolhimento compulsorio/encaixe obrigatorio sobre a concessao de aval, fianca ou outras garantias em operacoes de emprestimos/financiamentos entre pessoas fisicas ou juridicas nao fi- nanceiras.
+Tendo em conta a edicao da Circular n. 2.704, de 03.07.96, comunicamos que as instituicoes mencionadas no art. 2. da Circular n. 2.563, de 27.04.95, estao dispensadas da remessa ao Banco Central do demonstrativo divulgado pela Carta-Circular n. 2.542, de 05.05.95, para fins do recolhimento compulsorio/encaixe obrigatorio sobre a concessao de aval, fianca ou outras garantias em operacoes de emprestimos/financiamentos entre pessoas fisicas ou juridicas nao financeiras.
 
 Brasilia, 9 de setembro de 1996.
 

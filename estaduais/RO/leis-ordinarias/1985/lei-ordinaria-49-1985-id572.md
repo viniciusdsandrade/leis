@@ -27,7 +27,7 @@ GRUPO I - Direção e Assessoramento Supe - riores-PJ-DAS;
 
 GRUPO II - Direção e Assistência Intermedia rias-PJ-DAI;
 
-GRUPO III- Atividades Tecnico-Científico-Es pecializadas-PJ-TCE; GRUPO IV - Atividades de Nível Medio-PJ-NM; GRUPO V - Empregos de Nível Médio-PJ-ENM; GRUPO VI - Atividades de Apoio Técnico-PJ-AT; GRUPO VII- Serviços Auxiliares e de Seguran- ça-PJ-SA.
+GRUPO III- Atividades Tecnico-Científico-Es pecializadas-PJ-TCE; GRUPO IV - Atividades de Nível Medio-PJ-NM; GRUPO V - Empregos de Nível Médio-PJ-ENM; GRUPO VI - Atividades de Apoio Técnico-PJ-AT; GRUPO VII- Serviços Auxiliares e de Segurança-PJ-SA.
 
 **Art. 2o** - Define-se por:
 
@@ -39,7 +39,7 @@ d^V & ,< t>J> a\*: ^ k>
 
 r
 
-II - Funções de Direção e Assistência In- termediárias-PJ-DAI, a serem exercidas somente por funcionários ou servidores do Tribunal;
+II - Funções de Direção e Assistência Intermediárias-PJ-DAI, a serem exercidas somente por funcionários ou servidores do Tribunal;
 
 III - Atividades Técnico-Cientifxco-Espe - cializadas-PJ-TCE para provimento por pessoas portadoras de diploma ou certificado de conclusão de curso superior;
 

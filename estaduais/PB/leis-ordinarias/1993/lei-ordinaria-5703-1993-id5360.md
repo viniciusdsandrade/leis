@@ -23,13 +23,13 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 Art. lQ - Os artigos 20 e 28 da Lei nQ 5.360, de 17 de janeiro de 1991, passam a ter a seguinte redação:
 
-**Art. 20** - Constituem requisitos de escolaridade pa- ra o ingresso nos cargos de:
+**Art. 20** - Constituem requisitos de escolaridade para o ingresso nos cargos de:
 
 I - Agente Fiscal da Fazenda Estadual-TAF-501: Diploma de Curso de Nível Superior;
 
 II - •....••••••••.....• •••••.•..••••••••• ..••• . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . .
 
-**Art. 28** - A ascensão ocorrerá a requerimento do seE vidor para a classe superior da categoria funcional a que perten- ça, observada a existência de vaga, avaliação de desempenho na pro moção por merecimento e, ainda, a observãncia dos seguintes cri- térios:
+**Art. 28** - A ascensão ocorrerá a requerimento do seE vidor para a classe superior da categoria funcional a que pertença, observada a existência de vaga, avaliação de desempenho na pro moção por merecimento e, ainda, a observãncia dos seguintes critérios:
 
 I - Por merecimento:
 
@@ -39,13 +39,13 @@ CAE/nvs
 
 ~C.'tDO NO D. OFI ClA l DiS TA DATA a- \_j fj \_~ 19\_ il. ,\_W lt!'·n iTE Civl L
 
--2- 1 - para a classe TAF-501.2 os inte- grantes da classe TAF-501.1 que possuam diploma de curso superi- or, contem mais de quatro (4) anos de exercício e comprovação de participação em curso de treinamento na área tributária de no mí- nimo cento e cinquenta (150) horas-aula;
+-2- 1 - para a classe TAF-501.2 os integrantes da classe TAF-501.1 que possuam diploma de curso superior, contem mais de quatro (4) anos de exercício e comprovação de participação em curso de treinamento na área tributária de no mínimo cento e cinquenta (150) horas-aula;
 
-2 - para a classe TAF-501.3 os inte- grantes da classe TAF-501.2 que possuam diploma de curso superi- or, contem mais de sete (7) anos de exercício e comprovem a par- ticipação em cursos de treinamento na área tributária - contínuo ou intercalado - cuja sorna totalize, no mínimo, duzentas (200) ho ras-aula;
+2 - para a classe TAF-501.3 os integrantes da classe TAF-501.2 que possuam diploma de curso superior, contem mais de sete (7) anos de exercício e comprovem a participação em cursos de treinamento na área tributária - contínuo ou intercalado - cuja sorna totalize, no mínimo, duzentas (200) ho ras-aula;
 
-3 - para a classe TAF-501.4 os inte- grantes da classe TAF-501.3 que possuam diploma de curso superi- or, contem mais de dez (10) anos de exercício e comprovem a par- ticipação em cursos de treinamento na área tributária - contínuo ou intercalado - cuja sorna totalize, no mínimo, duzentos e cinco- enta (250) horas-aula;
+3 - para a classe TAF-501.4 os integrantes da classe TAF-501.3 que possuam diploma de curso superior, contem mais de dez (10) anos de exercício e comprovem a participação em cursos de treinamento na área tributária - contínuo ou intercalado - cuja sorna totalize, no mínimo, duzentos e cincoenta (250) horas-aula;
 
-4 - para a classe TAF-501.5 os inte- grantes da classe TAF-501.4 que possuam diploma de curso superi- or, contem mais de quinze (15) anos de exercício e comprovem a conclusão de curso de especialização, na área tributária, de du- ração igual ou superior a trezentas e sessenta (360) horas-aula.
+4 - para a classe TAF-501.5 os integrantes da classe TAF-501.4 que possuam diploma de curso superior, contem mais de quinze (15) anos de exercício e comprovem a conclusão de curso de especialização, na área tributária, de duração igual ou superior a trezentas e sessenta (360) horas-aula.
 
 b) . . . . . . . . . . . . ... . ... . . . . .. . .... . . . . . . . . . . .. . . . . . . .... . ... . . . ... . . .
 
@@ -55,15 +55,15 @@ II - .•••••••••.•....••• •••••••••�
 
 **Art. 39** - Ficam transformados em cargos de Auxiliar de Fiscalização de Mercadorias em Trânsito, TAF-502.2,do Grupo Tributação, Arrecadação e Fiscalização, TAF-500, os cargos referidos no Anexo II, desta Lei.
 
-§ lQ - Os cargos de Auxiliar de Fiscaliza- ção de Mercadorias em Trânsito, resultantes da transformação a
+§ lQ - Os cargos de Auxiliar de Fiscalização de Mercadorias em Trânsito, resultantes da transformação a
 
--3- ocu pan - se ref ere o cap ut des te art igo , fica m pro vid os pel os que ma do des de que cre den cia dos na for tes dos car gos tra nsf orm ado s, a re- de dez em bro de 197 9, até a dat art . 109 da Lei 4.1 25, de 27 nsi - no art . 18 do Ato das Dis pos içõ es Co nst itu cio nai s Tra fer ida l. tór ias da Co nst itu içã o Fed era
+-3- ocu pan - se ref ere o cap ut des te art igo , fica m pro vid os pel os que ma do des de que cre den cia dos na for tes dos car gos tra nsf orm ado s, a rede dez em bro de 197 9, até a dat art . 109 da Lei 4.1 25, de 27 nsi - no art . 18 do Ato das Dis pos içõ es Co nst itu cio nai s Tra fer ida l. tór ias da Co nst itu içã o Fed era
 
 de Au xil iar 20 - o qu ant ita tiv o do car go § Ane xo em Trâ nsi to est abe lec ido no de Fis cal iza ção de Me rca dor ias içã o por orm ado s, dan do- se a dis tri bu I, con sid era os car gos tra nsf for ma do s no Par ágr afo an ter ior , na cla sse s, dos ocu pan tes ref eri eir o de 199 1. da Lei no 5.3 60, de 17 de jan
 
 vig or no dia Ar t. 40 - Est a Lei en tra rá em rio . das as dis pos içõ es em con trá 05 de jan eir o de 199 3, rev oga
 
-DA PARA!BA, em PAl.ACIO DO GOVERNO DO ESTADO da Re- de 199 3; 105 0 da Pro cla ma ção Joã o Pes soa , oa de jan eir o pú bli ca.
+DA PARA!BA, em PAl.ACIO DO GOVERNO DO ESTADO da Rede 199 3; 105 0 da Pro cla ma ção Joã o Pes soa , oa de jan eir o pú bli ca.
 
 ANEXO I \* SERVIÇO CIVIL DA ADMINISTRAÇÃO DIRETA DO PODER EXECUTIVO GRUPO OCUPACIONAL: TRIBUTAÇÃO, ARRECADAÇÃO E FISCALIZAÇÃO CÓDIGO: TAF-500
 

@@ -55,7 +55,7 @@ baixado_em: 2026-10-13
 
 **VI -** Pessoal de Apoio.
 
-**Parágrafo único.** O Conselho Estadual de Educação reunir-se-á ordinária e semanal-mente e suas Câmaras, extraordinariamente, sempre que convocadas pelo Presidente do Conselho.
+**Parágrafo único.** O Conselho Estadual de Educação reunir-se-á ordinária e semanalmente e suas Câmaras, extraordinariamente, sempre que convocadas pelo Presidente do Conselho.
 
 **Art. 4º** O Colegiado do Conselho Estadual de Educação é formado de quinze membros, indicados pelo seu Presidente em lista tríplice para nomeação pelo Governador do Estado, incluindo representantes dos diversos graus de ensino, do magistério oficial e particular e dos diversos segmentos da comunidade, dentre pessoas de notório saber em matéria de educação e comprovada experiência educacional.
 

@@ -14,12 +14,12 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/5824/v
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/5824/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "5824"
-sha256_texto: "4e017a72bf04669e1c72e4da45b3b09a6e70575a18623a6876771fcdacd44d7a"
+sha256_texto: "2c327cd31e2025ed5beeb76f16a6a7782a911314ffa73b46668d3a58f5cc15f5"
 baixado_em: "2026-10-21"
 ---
 # Ato Declaratório Normativo CST nº 8, de 13 de julho de 1990
 
-"Dispõe sobre o lucro na alienação de imóveis, espe- cificamente, na permuta entre pessoas físicas."
+"Dispõe sobre o lucro na alienação de imóveis, especificamente, na permuta entre pessoas físicas."
 
 O COORDENADOR DO SISTEMA DE TRIBUTAÇÃO, no uso de suas atribuições, e tendo em vista o disposto no § 3º do artigo 3º da Lei 7.713, de 22 de dezembro de 1988,
 

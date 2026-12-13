@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOAO PESSOA, P.B.
 
-LEI N° 170, DE 5 DE NOVEMBRO DE 1948 Restaura a antiga denomi- nação da vila e distrito de Curima tau, do município de Caiçara. ẠO Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:"
+LEI N° 170, DE 5 DE NOVEMBRO DE 1948 Restaura a antiga denominação da vila e distrito de Curima tau, do município de Caiçara. ẠO Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:"
 
 **Art. 18** - A vila e distrito de Curimatau, do municipio de Caiçara, voltarão à sua antiga denominação de Belém.
 
 **Art. 28** - A presente Lei entrara em vigor a 18 de Janeiro de 1949•
 
-**Art. 38** - Revogam-se as disposições em con- trario. Paço da Assembleia Legislativa do Estado da Paraíba, em 5 de Novembro de 1948. PRESIDENTE Infinitivime Trants 10 SECRETARIO esratavelauh.
+**Art. 38** - Revogam-se as disposições em contrario. Paço da Assembleia Legislativa do Estado da Paraíba, em 5 de Novembro de 1948. PRESIDENTE Infinitivime Trants 10 SECRETARIO esratavelauh.
 
 PUBLICADA no Diásio OfIotel de de noventro SECRETARIA DE ARRiEMBLEIA, dE DOMICIbrO de 29418- 1° scaretario

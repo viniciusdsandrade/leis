@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 LEI NO 12 DE 15 DE NOVEMBRO DE 1991.
 
-Autoriza o Poder Executivo a abrir cré ditos Adicionais até o limite de Cr$ 19.130.000.000,00 (Dezenove Bi lhões e Cento e Trinta Milhões de cru- zeiros).
+Autoriza o Poder Executivo a abrir cré ditos Adicionais até o limite de Cr$ 19.130.000.000,00 (Dezenove Bi lhões e Cento e Trinta Milhões de cruzeiros).
 
 Ó GOVERNADOR DO ESTADO DE RORAIMA, faz saber ijue a Assem bléia Legislativa do Estado aprovou e eu sanciono a seguinte LEI:
 

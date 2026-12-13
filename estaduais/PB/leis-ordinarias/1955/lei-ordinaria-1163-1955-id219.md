@@ -29,25 +29,25 @@ Publicado no DIÁRIO OFICIAL desta data. GABINETE CIVIL DO GOVERNADOR, 19-março
 
 **Art. 20** - São classificados:
 
-a) no padrão X, os cargos de Secretários do In terior e Segurança Pública, Secretário de Educação e Saúde, Secre- tário da Agricultura, Viação e Obras Públicas e Secretário das F1- nanças;
+a) no padrão X, os cargos de Secretários do In terior e Segurança Pública, Secretário de Educação e Saúde, Secretário da Agricultura, Viação e Obras Públicas e Secretário das F1- nanças;
 
 b) no padrão U, os cargos de Secretário do Go vêrno, Consultor Jurídico e Chefe de Polícia;
 
-c) no padrão 5, os cargos de Diretor Geral do Departamento do Serviço Público, Diretor do Departamento do Servi- ço Social, Diretor do Departamento Estadual de Bstatística, Dirg tor do Departamento de Classificação de Produtos Agro-Pecuários, D1 retor do Departamento de Publicidade, Diretor do Departamento de Presídios do Estado, Diretor da Radio Tabajara, Diretor do Departa mento de Educação, Diretor do Departamento de Saúde, Diretor do De partamento da Produção, Diretor do Departamento de Assistência ao Cooperativismo, Diretor do Departamento de Obras Públicas, Diretor do Departamento de Saneamento do Estado, Diretor do Departamento da Fazenda, Assistente Técnico da Secretaria des Pinanças, Contador Ge ral do Estado, Delegado de Ordem Política, Social e Econônica, De- legado de Investigações e Capturas, Delegado de Trânsito, Delegado de Vigilância Geral e Costumes e dois Delegados Especiais de Campi
+c) no padrão 5, os cargos de Diretor Geral do Departamento do Serviço Público, Diretor do Departamento do Serviço Social, Diretor do Departamento Estadual de Bstatística, Dirg tor do Departamento de Classificação de Produtos Agro-Pecuários, D1 retor do Departamento de Publicidade, Diretor do Departamento de Presídios do Estado, Diretor da Radio Tabajara, Diretor do Departa mento de Educação, Diretor do Departamento de Saúde, Diretor do De partamento da Produção, Diretor do Departamento de Assistência ao Cooperativismo, Diretor do Departamento de Obras Públicas, Diretor do Departamento de Saneamento do Estado, Diretor do Departamento da Fazenda, Assistente Técnico da Secretaria des Pinanças, Contador Ge ral do Estado, Delegado de Ordem Política, Social e Econônica, Delegado de Investigações e Capturas, Delegado de Trânsito, Delegado de Vigilância Geral e Costumes e dois Delegados Especiais de Campi
 
 - 3 - na Grande;
 
-d) no padrão R, os cargos de Oficial de Gabine te do Governador do Estado, Diretor da Colônia de Readaptação Agrí cola de Mangabeira, Diretor da Recebedoria de João Pessoa, Diretor da Recebedoria de Campina Grande e Tesoureiro Geral do Departamen- to da Fazenda; •) no padrão Q, os cargos de Diretores de Divi são do Departamento do Serviço Público, Diretor da Divisão de P1s- calização e Inspeção do Departamento da Fazenda, Diretor da Divi - são da Receita e Diretor da Divisão da Despesa, também lotados no Departamento da Fazenda e os Delegados Regionais;
+d) no padrão R, os cargos de Oficial de Gabine te do Governador do Estado, Diretor da Colônia de Readaptação Agrí cola de Mangabeira, Diretor da Recebedoria de João Pessoa, Diretor da Recebedoria de Campina Grande e Tesoureiro Geral do Departamento da Fazenda; •) no padrão Q, os cargos de Diretores de Divi são do Departamento do Serviço Público, Diretor da Divisão de P1s- calização e Inspeção do Departamento da Fazenda, Diretor da Divi - são da Receita e Diretor da Divisão da Despesa, também lotados no Departamento da Fazenda e os Delegados Regionais;
 
-f) no padrão P, o cargo de Sub-Contador, lota- do na Secretaria das Finanças;
+f) no padrão P, o cargo de Sub-Contador, lotado na Secretaria das Finanças;
 
-g) no padrão 0, os cargos de Diretor da Biblig teca Pública, Farmacêutico do Departamento de Saúde, Assistente Tég nico do Serviço Social, Diretor da Divisão de Pesquisas e Orienta- ção Educacional, Diretor do Serviço de Documentação e Diretor de Expediente e Contabilidade da Secretaria da Agricultura;
+g) no padrão 0, os cargos de Diretor da Biblig teca Pública, Farmacêutico do Departamento de Saúde, Assistente Tég nico do Serviço Social, Diretor da Divisão de Pesquisas e Orientação Educacional, Diretor do Serviço de Documentação e Diretor de Expediente e Contabilidade da Secretaria da Agricultura;
 
 h) no padrão N, os cargos de Secretario da Jun ta Comercial, Secretário do Conselho Penitenciário, Secretário da Faculdade de Filosofia da Paraiba, Secretário do Colégio Bstadual de Campina Grande e o Chefe da Secretaria da Ordem dos Advogados; 1) no padrão M, os cargos de Merceologista;
 
 j) no padrão K, os cargos de Mecanógrafo de Contadoria Geral;
 
-k) no padrão J, os cargos de Tesoureiro do De- partamento de Publieidade, do Departamento de Polícia Civil, do Sa neamento de João Pessoa, do Saneamento de Campina Grande, do Depar tamento do Serviço Social e da Faculdade de F1losofia da Paraíba; 1) no padrão I, os cargos de Inspetor de Coope rativismo, do Departamento de Assistência ao Cooperativismo e B1-
+k) no padrão J, os cargos de Tesoureiro do Departamento de Publieidade, do Departamento de Polícia Civil, do Sa neamento de João Pessoa, do Saneamento de Campina Grande, do Depar tamento do Serviço Social e da Faculdade de F1losofia da Paraíba; 1) no padrão I, os cargos de Inspetor de Coope rativismo, do Departamento de Assistência ao Cooperativismo e B1-
 
 - 4 - bliotecário da Faculdade de F1losofia da Paraíba}
 
@@ -55,13 +55,13 @@ m) no padrão H, os cargos de Ajudante de Inspe tor da Inspetoria de Polícia Ma
 
 n) no padrão F, o cargo de B1bl1otecário do Co légio Estadual de João Pessoa;
 
-o) no padrão E, o cargo de Ajudante de Almoxa- rife da Assistência a Psicopatas.
+o) no padrão E, o cargo de Ajudante de Almoxarife da Assistência a Psicopatas.
 
-**Art. 30** - Ficam criados: 2 cargos de Merceolg gista, padrão M, lotados, 1 na Colônia Getúlio Vargas e outro no Departamento de Saúde; 1 cargo de Secretário do Colégio Estadual de João Pessoa, padrão N$ 1 cargo de Datiloscopista, padrão F, 10 tado no Instituto de Polícia Técnica; 1 cargo de Fiscal de Patri- mônio do Estado, padrão I} 1 cargo de Diretor de Divisão de Sele- ção e Aperfeiçoamento, padrão Q, lotado no D.S.P.} 1 cargo de Téc- nico de Mecanização, padrão N, lotado na Secretaria das Finanças , todos isolados de provimento efetivo integrantes do Quadro Perma - nente do Estado; 1 função gratificada de Chefe de Secção de Sele- ção e Aperfeiçoamento, FG-3, no D.5.P.; 1 função gratificada de Chefe do Serviço de Administração, FC-4, no Instituto de Polícia Técnica.
+**Art. 30** - Ficam criados: 2 cargos de Merceolg gista, padrão M, lotados, 1 na Colônia Getúlio Vargas e outro no Departamento de Saúde; 1 cargo de Secretário do Colégio Estadual de João Pessoa, padrão N$ 1 cargo de Datiloscopista, padrão F, 10 tado no Instituto de Polícia Técnica; 1 cargo de Fiscal de Patrimônio do Estado, padrão I} 1 cargo de Diretor de Divisão de Seleção e Aperfeiçoamento, padrão Q, lotado no D.S.P.} 1 cargo de Técnico de Mecanização, padrão N, lotado na Secretaria das Finanças , todos isolados de provimento efetivo integrantes do Quadro Perma - nente do Estado; 1 função gratificada de Chefe de Secção de Seleção e Aperfeiçoamento, FG-3, no D.5.P.; 1 função gratificada de Chefe do Serviço de Administração, FC-4, no Instituto de Polícia Técnica.
 
 **Art. 42** - Fica desdobrada a atual Divisão do Pessoal, Seleção e Aperfeiçoamento em duas: Divisão do Pessoal e Divisão de Seleção e Aperfeiçoamento.
 
-**Parágrafo único** - À Divisão de Seleção e Aper- feiçoamento caberá selecionar e aperfeiçoar o pessoal destinado ao serviço do Estado, bem assim, presidir ao processamento das prono- ções •
+**Parágrafo único** - À Divisão de Seleção e Aperfeiçoamento caberá selecionar e aperfeiçoar o pessoal destinado ao serviço do Estado, bem assim, presidir ao processamento das prono- ções •
 
 **Art. 58** - A carreira de Agrônono passa a ter a seguinte estrutura: 3 cargos da classe & 2 cargos da classe R
 
@@ -69,7 +69,7 @@ o) no padrão E, o cargo de Ajudante de Almoxa- rife da Assistência a Psicopata
 
 **Art. 69** - Os atuais titulares das classe Q, P, 0, N e M da carreira reestruturada no artigo anterior passarão a ocupar, automatica e respectivamente as classes 8, R, Q, P e 0.
 
-**Art. 72** - São criados mais 2 cargos de Engenhed ro Civil, padrão Q, 1solados e de provimento efetivo, integrantes do Quadro Permanente do Estado, passando a ter igual padrão o úni- co ora existente.
+**Art. 72** - São criados mais 2 cargos de Engenhed ro Civil, padrão Q, 1solados e de provimento efetivo, integrantes do Quadro Permanente do Estado, passando a ter igual padrão o único ora existente.
 
 **Art. 80** - Bleva-se também para 0, o padrão dos cargos de químico, do Quadro Permanente do Estado.
 
@@ -89,7 +89,7 @@ II - GABINETE MILITAR 1 Chefe de Garage, padrão J 1 Sub-Chefe de Garage, padrã
 
 **Art. 11** - Nas carreiras abaixo discriminadas, cri am-se os cargos seguintes; 1 cargo de Almoxarife classe I 2 cargos de Arquivista classo G 4 cargos de Contabilista classe G 10 cargos de Fiscal de Trânsito clásse E 10 cargos de Guarda Civil classe E 10 cargos de Investigador classe E 3 cargos de Motorista classe H
 
-**Art. 12** - As carreiras de Estatístico e de Esta- tístico-Auxiliar ficam assim reestruturadas: ESTATÍSTICO 2 cargos da classe M 2 cargos da classe I 2 cargos da classe K 3 cargos da classe J 5 cargos da classe I ESTATÍSTICO-AUXILIAR 2 cargos da classe H 3 cargos da classe G
+**Art. 12** - As carreiras de Estatístico e de Estatístico-Auxiliar ficam assim reestruturadas: ESTATÍSTICO 2 cargos da classe M 2 cargos da classe I 2 cargos da classe K 3 cargos da classe J 5 cargos da classe I ESTATÍSTICO-AUXILIAR 2 cargos da classe H 3 cargos da classe G
 
 -7 - 4 cargos da classe F 5 cargos da classe E 10 cargos da classe D
 
@@ -97,7 +97,7 @@ II - GABINETE MILITAR 1 Chefe de Garage, padrão J 1 Sub-Chefe de Garage, padrã
 
 **Art. 13** - As carreiras de Atendente, Educadora Sanitária, Guarda-Sanitário e Técnico de Laboratório, voltam a ter esta estrutura: Atendente classes: A, B, C, D e E Educadora Sanitária classes: B, C, D • E Guarda-Sanitário classes: C, D, E • F Técnico de Laboratório classes: 0, H e I
 
-**§ 10** - Passarão automatica e respectivamente às classes A, B, C, D • B, os atuais ocupantes das classes C, D, B, F e Q, da carreira de Atendente} às classes B, C, D e E, os atuais ocupantes das classes D, E, F e G da carreira de Educadora Sanita - ria; às classes C, D, E e F, os atuais ocupantes das classes E, F, G e H da carreira de Guarda Sanitário; às classes 0, H e I, os a- tuais ocupantes das classes I, J • K da carreira de Técnico de Labo ratório.
+**§ 10** - Passarão automatica e respectivamente às classes A, B, C, D • B, os atuais ocupantes das classes C, D, B, F e Q, da carreira de Atendente} às classes B, C, D e E, os atuais ocupantes das classes D, E, F e G da carreira de Educadora Sanita - ria; às classes C, D, E e F, os atuais ocupantes das classes E, F, G e H da carreira de Guarda Sanitário; às classes 0, H e I, os atuais ocupantes das classes I, J • K da carreira de Técnico de Labo ratório.
 
 **§ 2°** - Fica assegurado o direito à percepção de diferença de vencimentos, mesmo no caso de promoção, ao funcionário que, por fôrça da reestruturação de que trata êste artigo, venha a sofrer diminuição do seu ordenado. art. I4 - 7 carreira de Denvista, integrante do Quadro Permanente do Estado, fica reestruturada dêste modos 2 cargos da classe Q 2 cargos da classe P
 
@@ -113,7 +113,7 @@ II - GABINETE MILITAR 1 Chefe de Garage, padrão J 1 Sub-Chefe de Garage, padrã
 
 -9 referências I a XI da escala figurada no artigo precedente.
 
-**Art. 18** - A escala de salários dos extranumerá rios diaristas tem a sua estrutura alterada para as seguintes ba- ses: Salário diário Referências ₩$ 26,00
+**Art. 18** - A escala de salários dos extranumerá rios diaristas tem a sua estrutura alterada para as seguintes bases: Salário diário Referências ₩$ 26,00
 
 28,00
 
@@ -157,7 +157,7 @@ II - GABINETE MILITAR 1 Chefe de Garage, padrão J 1 Sub-Chefe de Garage, padrã
 
 **Art. 24** - Os funcionários e extranumerários meg salistas e diaristas atingidos pelas reestruturas desta le1, terão trinta (30) dias para apostilar seus títulos • portarias.
 
-**Art. 25** - Dentro do prazo de noventa (90) dias o Poder Executivo deverá reorganizar as séries funcionais e fun - ções isoladas atingidas pela reestruturação da Tabela Numérica in- serta nesta lei.
+**Art. 25** - Dentro do prazo de noventa (90) dias o Poder Executivo deverá reorganizar as séries funcionais e fun - ções isoladas atingidas pela reestruturação da Tabela Numérica inserta nesta lei.
 
 **Art. 26** - Os vencimentos dos oficiais e praças da Polícia Militar são classificados nos seguintes valores: Coronel ........... • @ 6.500,00 6.000,0ął Tenente Coronel • 5.000,0ął Major ... Capitão .. 4.200,00 3.500,0ął 1° Tenente 3.000,00 2° Tenente 2.500,00 Aspirante 2.000,0ął Sub-Tenente le Sargento e Artifice de 1.720,0ął classe .. 2° Sargento e Artífice de 2ª 1.520,00 classe .. 3ª Sargento e Artífice de 3ª 1.420,0ął classe ..
 

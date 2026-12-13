@@ -25,7 +25,7 @@ o PRESIDENTE DA ASSEMBLEIA LEGISLATIVA DO ESTADO, Faço saber que a Assembleia\ 
 
 "Art. 2° .
 
-IV - Povos e Comunidades Tradicionais - grupos culturalmente diferenciados e que se reconheçam como tais, que possuem formas próprias de organização social, que ocu- pam e usam territórios e recursos naturais como condição para sua reprodução cultural, social, religiosa, ancestral e econômica, utilizando conhecimentos, inovações e práticas gerados e transmitidos pela tradição, vivendo e se sustentando, e aos seus, do extrativis- mo sustentável e da agricultura familiar."
+IV - Povos e Comunidades Tradicionais - grupos culturalmente diferenciados e que se reconheçam como tais, que possuem formas próprias de organização social, que ocupam e usam territórios e recursos naturais como condição para sua reprodução cultural, social, religiosa, ancestral e econômica, utilizando conhecimentos, inovações e práticas gerados e transmitidos pela tradição, vivendo e se sustentando, e aos seus, do extrativismo sustentável e da agricultura familiar."
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação.
 

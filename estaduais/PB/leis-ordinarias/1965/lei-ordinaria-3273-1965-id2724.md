@@ -17,12 +17,12 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.273 , de 25 de de 1965 março Autoriza o Poder Execu- tivo a abrir crédito especial e dá outras providências.
+LEI N.° 3.273 , de 25 de de 1965 março Autoriza o Poder Executivo a abrir crédito especial e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica o Govêrno do Estado autorizado a abrir, pe la Secretaria de Educação e Cultura, crédito especial até a quantia de ......... Cr$ 100. 000. 000 (cem milhões de cruzeiros), destinado a atender aos encargos financeiros decorrentes da participação do Govêrno do Estado, nas comemora - ções do aniversário do nascimento do Doutor Epitácio da Silva Pessoa, em maio do corrente ano.
 
-**Art. 2º** - O Chefe do Poder Executivo baixará Decreto dis- ciplinando a aplicação do mencionado crédito, nos têrmos das sugestões formu- ladas pela Comissão Executiva do Centenário do preclaro brasileiro, e da pro - gramaçao estabelecida pela referida Comissão.
+**Art. 2º** - O Chefe do Poder Executivo baixará Decreto disciplinando a aplicação do mencionado crédito, nos têrmos das sugestões formuladas pela Comissão Executiva do Centenário do preclaro brasileiro, e da pro - gramaçao estabelecida pela referida Comissão.
 
 **Art. 3º** - A presente Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, de março de 1965; ano 779 da Proclamação da República.

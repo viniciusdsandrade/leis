@@ -23,7 +23,7 @@ O GOVEI~NADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta
 
 Art. lO - Fica reconhecida de Utilidade Pública a UNIÃO ESP!RITA CRISTÃ DEUS CRISTO E CARIDADE, com sede e foro na cidade de João Pessoa, Capital do Estado.
 
-**Art. 20** - Esta Lei entra em vigor na data da sua pu- blicação.
+**Art. 20** - Esta Lei entra em vigor na data da sua publicação.
 
 **Art. 30** - Revogam-se as disposições em contrário.
 

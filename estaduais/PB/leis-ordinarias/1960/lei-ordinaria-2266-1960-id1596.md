@@ -23,9 +23,9 @@ DE 19 60
 
 LEI N. °2.266, DE 13 de Julho Dispoe sobre o planeJame: to administrativo do Estado.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei: Art. le - O planejamento administrativo do tado será organizado pelo Governador, nos têrmos deste Lei, e de penderá de aprovação da Assembléia Legialativa (art, Lil e pará - Eraro, da Constituição).
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei: Art. le - O planejamento administrativo do tado será organizado pelo Governador, nos têrmos deste Lei, e de penderá de aprovação da Assembléia Legialativa (art, Lil e pará - Eraro, da Constituição).
 
-**Art. 28** - O planejamento consistirá da um pla- no quinquenal e um plano anual coordenados.
+**Art. 28** - O planejamento consistirá da um plano quinquenal e um plano anual coordenados.
 
 § 1ª - Os planos de que trata o artigo deteral narão, no periodo respectivo, as linhas fundamentala da políti ea de desenvolvinento e as netas especificas de administração.
 

@@ -21,7 +21,7 @@ LEI Nº 715, de 4 de janeiro de 155? Dispõe sôbre a forma de cobrança do impo
 
 O GOVERNADOR DO ESTADO DA PARAIBA, Faço saber que o Poder Legislativo decreta e eu sanciono A seguinte Lei:
 
-**Art. 19** - O imposto de exportação será cobrado de acôrdo com o valor real de transação, apurado pela guia ban- cária ou documento equivalente do fechamerto do câmbio, deduzi- dos 30% correspondentes às despesas.
+**Art. 19** - O imposto de exportação será cobrado de acôrdo com o valor real de transação, apurado pela guia bancária ou documento equivalente do fechamerto do câmbio, deduzidos 30% correspondentes às despesas.
 
 **Art. 2º** - Ficam revogados os artigos 41,42 e 43 do Decreto-lei nº 445, de 18 de junho de 1943, e 39, 49, 58, 68, 79, 89, 99, 10 e 11, do Decreto-lei nº 568, de 16 de maio 1944.
 

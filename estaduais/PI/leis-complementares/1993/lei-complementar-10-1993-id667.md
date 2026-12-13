@@ -41,7 +41,7 @@ O Governador do Estado do Piaui Faço saber que o Poder Legislativo decreta e eu
 
 I - compulsoriamente, aos 60 (sessenta anos) de idade, com proventos proporcionais ao tempo de serviço;
 
-II - por invalidez permanente, com proventos inte grais, quando decorrente de acidente em servi ço, moléstia profissional ou doença grave, con tagiosa ou incurável, comprovada e especifica- da em lei;
+II - por invalidez permanente, com proventos inte grais, quando decorrente de acidente em servi ço, moléstia profissional ou doença grave, con tagiosa ou incurável, comprovada e especificada em lei;
 
 F1. 02
 
@@ -53,11 +53,11 @@ Parágrafo Único - A verificação e a \_ cessação da incapacidade para o võ
 
 **Art. 49** - O provento da aposentadoria calculado com as vantagens de caráter permanente e revisto na mesma data e proporção, sempre que se modificar a remuneração dos servidores em atividade.
 
-**Art. 50** - O Piloto de Aviação, servidor públi co estadual, será sujeito ao Regime Jurídico Único disciplinado pela Lei Nº 4.546, de 29 de setembro de 1992 e regulado pelo De- creto Nº 8.864, de 24 de fevereiro de 1993, sem prejuizo da apli cação da Lei Federal Nº 7.183, de 05 de abril de 1984 e outras regras legais pertinentes ao Ministério da Aeronáutica, no que couber .
+**Art. 50** - O Piloto de Aviação, servidor públi co estadual, será sujeito ao Regime Jurídico Único disciplinado pela Lei Nº 4.546, de 29 de setembro de 1992 e regulado pelo Decreto Nº 8.864, de 24 de fevereiro de 1993, sem prejuizo da apli cação da Lei Federal Nº 7.183, de 05 de abril de 1984 e outras regras legais pertinentes ao Ministério da Aeronáutica, no que couber .
 
 Parágrafo Único - É condição essencial para a admissão de Piloto de Aviação, no serviço público estadual, a prova de habilitação expedida pelo Ministério da Aeronáutica prestação de concurso público, na forma da Lei.
 
-**Art. 69** - Fica criada, na estrutura orgâni- ca do Gabinete Militar do Governador, a Divisão de Transporte Aé reo, que será dirigida por um Piloto de Aviação.
+**Art. 69** - Fica criada, na estrutura orgânica do Gabinete Militar do Governador, a Divisão de Transporte Aé reo, que será dirigida por um Piloto de Aviação.
 
 F1. 02
 
@@ -69,11 +69,11 @@ Parágrafo Único - A verificação e a cessação da incapacidade para o vôo d
 
 **Art. 49** - O provento da aposentadoria sera calculado com as vantagens de caráter permanente e revisto na mesma data e proporção, sempre que se modificar a remuneração dos servidores em atividade.
 
-**Art. 50** - O Piloto de Aviação, servidor públi co estadual, será sujeito ao Regime Jurídico Único disciplinado pela Lei Nº 4.546, de 29 de setembro de 1992 e regulado pelo De- creto Nº 8.864, de 24 de fevereiro de 1993, sem prejuízo da apli cação da Lei Federal Nº 7.183, de 05 de abril de 1984 e outras regras legais pertinentes ao Ministério da Aeronáutica, no que couber.
+**Art. 50** - O Piloto de Aviação, servidor públi co estadual, será sujeito ao Regime Jurídico Único disciplinado pela Lei Nº 4.546, de 29 de setembro de 1992 e regulado pelo Decreto Nº 8.864, de 24 de fevereiro de 1993, sem prejuízo da apli cação da Lei Federal Nº 7.183, de 05 de abril de 1984 e outras regras legais pertinentes ao Ministério da Aeronáutica, no que couber.
 
 Parágrafo Único - É condição essencial para a admissão de Piloto de Aviação, no serviço público estadual, a prova de habilitação expedida pelo Ministério da Aeronáutica prestação de concurso público, na forma da Lei.
 
-**Art. 69** - Fica criada, na estrutura orgâni- ca do Gabinete Militar do Governador, a Divisão de Transporte Aé reo, que será dirigida por um Piloto de Aviação.
+**Art. 69** - Fica criada, na estrutura orgânica do Gabinete Militar do Governador, a Divisão de Transporte Aé reo, que será dirigida por um Piloto de Aviação.
 
 Fl. 03
 
@@ -81,17 +81,17 @@ Fl. 03
 
 I - 01 (um) Cargo em Comissão, de Direção e Assessoramento Superior, Símbolo DAS-3, de Chefe da Divisão de Transpor te Aéreo;
 
-II - 02 (dois) Cargos em Comissão, de Dire- ção e Assessoramento Superior, Símbo- 1o DAS-2, de Administrador de Hangar.
+II - 02 (dois) Cargos em Comissão, de Direção e Assessoramento Superior, Símbo- 1o DAS-2, de Administrador de Hangar.
 
 **Art. 89** - Fica criado o Quadro Permanente de Piloto de Aviação do Governo do Estado, constituído de 08 (oito) Cargos de Provimento Efetivo, de Piloto de Aviação, Ca tegorias A e B, na forma do Anexo I, desta Lei.
 
 **Art. 99** - O vencimento básico do cargo de Piloto de Aviação, Categorias A e B, passa a ser o constante do Anexo II, desta Lei.
 
-**Art. 10** - Além do vencimento, serão pagas aos Pilotos de Aviação, as seguintes gratificações e adicio- nais:
+**Art. 10** - Além do vencimento, serão pagas aos Pilotos de Aviação, as seguintes gratificações e adicionais:
 
 I - Gratificação de Representação de Gabi- te, correspondente a 100% (cem por cen to) do vencimento:
 
-II - Gratificação de Risco de Vida, corres- pondente a 40% (quarenta por cento) do vencimento;
+II - Gratificação de Risco de Vida, correspondente a 40% (quarenta por cento) do vencimento;
 
 III - Gratificação de Dedicação Exclusiva, correspondente a 40% (quarenta por cen to) do vencimento;
 
@@ -101,17 +101,17 @@ F1. 03
 
 I - 01 (um) Cargo em Comissão, de Direção e Assessoramento Superior, Simbolo DAS-3, de Chefe da Divisão de Transpor te Aéreo;
 
-II - 02 (dois) Cargos em Comissão, de Dire- ção e Assessoramento Superior, Símbo- lo DAS-2, de Administrador de Hangar.
+II - 02 (dois) Cargos em Comissão, de Direção e Assessoramento Superior, Símbolo DAS-2, de Administrador de Hangar.
 
 **Art. 89** - Fica criado o Quadro Permanente de Piloto de Aviação do Governo do Estado, constituído de 08 (oito) Cargos de Provimento Efetivo, de Piloto de Aviação, Ca tegorias A e B, na forma do Anexo I, desta Lei.
 
 **Art. 99** - O vencimento básico do cargo de Piloto de Aviação, Categorias A e B, passa a ser o constante do Anexo II, desta Lei.
 
-**Art. 10** - Além do vencimento, serão pagas aos Pilotos de Aviação, as seguintes gratificações e adicio- nais:
+**Art. 10** - Além do vencimento, serão pagas aos Pilotos de Aviação, as seguintes gratificações e adicionais:
 
 I - Gratificação de Representação de Gabi- te, correspondente a 100% (cem por cen to) do vencimento:
 
-II - Gratificação de Risco de Vida, corres- pondente a 40% (quarenta por cento) do vencimento;
+II - Gratificação de Risco de Vida, correspondente a 40% (quarenta por cento) do vencimento;
 
 III - Gratificação de Dedicação Exclusiva, correspondente a 40% (quarenta por cen to) do vencimento;
 
@@ -139,7 +139,7 @@ IV - Adicional por Hora Noturna, correspondente a 40% (quarenta por cento) do ve
 
 Parágrafo Único - Não se consideram integrantes da remuneração, as importâncias pagas a título de ajuda de custo, diárias e auxilio moradia.
 
-**Art. 11** - O servidor que exerça as atividades de Pilo to de Aviação e atenda o disposto no artigo 17 do Ato das Disposições Constitucionais Transitórias da Constituição Estadual passa a inte- grar o cargo e categoria correspondente à habilitação técnica expedida pelo Ministério da Aeronáutica.
+**Art. 11** - O servidor que exerça as atividades de Pilo to de Aviação e atenda o disposto no artigo 17 do Ato das Disposições Constitucionais Transitórias da Constituição Estadual passa a integrar o cargo e categoria correspondente à habilitação técnica expedida pelo Ministério da Aeronáutica.
 
 **Art. 12** - As despesas decorrentes da aplicação desta
 
@@ -151,7 +151,7 @@ IV - Adicional por Hora Noturna, correspondente a 40% (quarenta por cento) do ve
 
 Parágrafo Único - Não se consideram integrantes da remuneração, as importâncias pagas a título de ajuda de custo, diárias e auxílio moradia.
 
-**Art. 11** - O servidor que exerça as atividades de Pilo to de Aviação e atenda o disposto no artigo 17 do Ato das Disposições Constitucionais Transitórias da Constituição Estadual passa a inte- grar o cargo e categoria correspondente à habilitação técnica expedida pelo Ministério da Aeronáutica.
+**Art. 11** - O servidor que exerça as atividades de Pilo to de Aviação e atenda o disposto no artigo 17 do Ato das Disposições Constitucionais Transitórias da Constituição Estadual passa a integrar o cargo e categoria correspondente à habilitação técnica expedida pelo Ministério da Aeronáutica.
 
 **Art. 12** - As despesas decorrentes da aplicação desta
 

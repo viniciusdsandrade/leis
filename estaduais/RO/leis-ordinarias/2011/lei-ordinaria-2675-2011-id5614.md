@@ -161,7 +161,7 @@ V - sistema de informação;
 
 VI - sistema de aferição de satisfação do usuário;
 
-VII - comprovação de regularidade jurídica, qualificação técnica, qualificação econômico- financeira, regularidade fiscal, trabalhista e previdenciária da entidade, obedecendo, no que couber, as diretrizes da Lei Federal n. 8.666/93 sobre habilitação; e
+VII - comprovação de regularidade jurídica, qualificação técnica, qualificação econômico-financeira, regularidade fiscal, trabalhista e previdenciária da entidade, obedecendo, no que couber, as diretrizes da Lei Federal n. 8.666/93 sobre habilitação; e
 
 VIII - economicidade.
 

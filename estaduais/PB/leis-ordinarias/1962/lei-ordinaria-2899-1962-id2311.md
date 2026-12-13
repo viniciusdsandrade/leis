@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 2,899 , de 9 de de 19 62 agosto Autoriza o Governo do Estado a conceder auxílio Maternida d e ao Hospital e "Caçula Leite", de Concei- çao •
+LEI N.° 2,899 , de 9 de de 19 62 agosto Autoriza o Governo do Estado a conceder auxílio Maternida d e ao Hospital e "Caçula Leite", de Conceiçao •
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 19** - Fica o Govêrno do Estado autorizado conceder, pela Secretaria da Saúde e Assistência Social, com vi gência em dois (2) exercícios, um auxílio de Cr$ 2.000.000,00 dois milhoes de cruzeiros), ao Hospital e Maternidade "Caçulalei te", da cidade de Conceição, para conclusão de suas obras e ing talações.
 
-**Art. 2º** - Fica o Chefe do Poder Executivo autori- zado a abrir neste e no prózimo exercício, o crédito especial ne cessário para pagar as despesas criadas no artigo anterior.
+**Art. 2º** - Fica o Chefe do Poder Executivo autorizado a abrir neste e no prózimo exercício, o crédito especial ne cessário para pagar as despesas criadas no artigo anterior.
 
 **Art. 3º** - A Secretaria de Saúde manterá fiscaliza ção no emprêgo do auxílio concedido e exigirá a necessária pres- taçao de contas.
 

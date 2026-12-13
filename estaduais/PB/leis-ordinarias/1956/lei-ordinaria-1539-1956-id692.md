@@ -25,6 +25,6 @@ O Governador do Estado da Paralbai Faço saber que o Poder Legislativo decreta e
 
 **Art. 20** - JETADO.
 
-**Art. 30** - A presente le1 entrará en vigor, na data de sua publicação, revogadas as disposições em contrárie. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 29 de setembro de 1956, 689 da Proclamação de Re- pública. Poria didris CTAL
+**Art. 30** - A presente le1 entrará en vigor, na data de sua publicação, revogadas as disposições em contrárie. Palácio do Govêrno do Estado da Paraíba, João Pessoa, 29 de setembro de 1956, 689 da Proclamação de República. Poria didris CTAL
 
 O Projeto de la1 no 153/56 não comporta, senão parcialmente, a sanção executiva. Valho-no da outorga conferida polo art. 33, $ 10, da Constituição Bstadual para votar o art. 20 da referida proposição, que contraría o interêsse público, da maneira como se oferece à apreciação dêste Poder. Temos, efetivamente, recusado acolhimento a ng didas desse tipo, quando assumem aspecto imperativo, por enten der que daí resulta cerceamento da plena atividade administra- tive, para cujo eficiente exercício se faz necessário assegu - rar liberdade de decisão, no imbito de sua competência e en la ce de elementos que só a tarefa da execução pode devidamente a preciar. Volte à Assembléia Legislativa, para om fina constitucionais.

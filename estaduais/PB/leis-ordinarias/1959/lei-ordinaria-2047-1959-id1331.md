@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA LEl N. 2047 de 20 de Abril de 1959 Autoriza o Govêrno do as
 
 O Governador do Estado da Paraíba: Paço saber que o Poler Legislativo decreta e eu sanciono a seguinte Iei:
 
-**Art. 1º** - Fica o Covêrno do Estado autorizado a conceder un suxílio até de 100.000,00 (cem mil cruseiros) ao Congresso Es- tadual de Medicina a se realizer entre 27 de Abril e 3 de Maio pró ximo.
+**Art. 1º** - Fica o Covêrno do Estado autorizado a conceder un suxílio até de 100.000,00 (cem mil cruseiros) ao Congresso Estadual de Medicina a se realizer entre 27 de Abril e 3 de Maio pró ximo.
 
 **Art. 2º** - As despesas correrão por conta do exercício financeiro de corrente ano.
 

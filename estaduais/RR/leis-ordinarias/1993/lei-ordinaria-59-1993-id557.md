@@ -155,7 +155,7 @@ DA NAO-INCIDÊNCIA
 
 Art. 7Q - o imposto não incide sobre operação: ;
 
-I - que destine ao exterior produtos industrializados, excluídos os semi- elaborados definidos em Lei Complementar Federal, assim entendido como semi- elaborado o produto industrializado de qualquer origem, inacabado, que necessite, para a utilização que lhe é própria de nova industrialização.
+I - que destine ao exterior produtos industrializados, excluídos os semi-elaborados definidos em Lei Complementar Federal, assim entendido como semi-elaborado o produto industrializado de qualquer origem, inacabado, que necessite, para a utilização que lhe é própria de nova industrialização.
 
 II - que destine a outro Estado petróleo, inclusive lubrificantes, combustíveis líquidos e gasosos dele derivados, e energia elétrica; III - com ouro, quando definido em Lei como ativo financeiro ou instrumento cambial; i
 
@@ -269,7 +269,7 @@ III - o preço FOB estabelecimento comercial à vista nas vendas a outros comerc
 
 **§ 29** - Na hipótese do inciso III, caso o estabelecimento remetente não efetue venda a outros comerciantes ou industriais, a base de cálculo deve ser equivalente a 75% (setenta e cinco por cento) do preço de venda no varejo, observado o disposto no parágrafo anterior.
 
-**§ 39** - Nas hipóteses deste artigo, caso o estabelecimento remetente não tenha efetuado operações de vendas da mercadoria objeto da operação, aplica- se a regra contida no artigo 14.
+**§ 39** - Nas hipóteses deste artigo, caso o estabelecimento remetente não tenha efetuado operações de vendas da mercadoria objeto da operação, aplica-se a regra contida no artigo 14.
 
 **§ 49** - Nas saídas para estabelecimento situado neste Estado, pertencente ao mesmo titular, em substituição aos preços previstos nos incisos I a III, poderá o estabelecimento remetente atribuir à operação outro valor, desde que não inferior ao custo das mercadorias. Art« 17 ~ Nas prestações sem preço determinado, a base de cálculo do imposto é o preço corrente do serviço.
 
@@ -1341,7 +1341,7 @@ V - taxa de Emolumentos.
 
 **Parágrafo único** - Considera-se poder de polícia a atividade da administração que, limitando ou disciplinando direito, interesse ou liberdade, regula a prática de ato ou abstenção de fato, em razão de interesse público concernente à segurança, à higiene, à ordem, aos costumes, à disciplina da produção e do mercado, ao exercício de atividades econômicas dependentes de concessão ou autorização do Poder Público, à tranqüilidade pública ou ao respeito à propriedade e aos direitos individuais e coletivos.'
 
-**Art. 125** - Os serviços públicos a que se refere o artigo anterior consideram- se:
+**Art. 125** - Os serviços públicos a que se refere o artigo anterior consideram-se:
 
 I - utilizados pelo contribuinte:
 

@@ -15,11 +15,11 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-LEI N° 1378, DE 24 DE AGOSTO DE 2004. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 321.000,00 e criar elementos de despesas em favor da Secretaria de Es- tado da Agricultura, Produção e do Desenvolvimen- to Econômico e Social - SEAPES.
+LEI N° 1378, DE 24 DE AGOSTO DE 2004. Autoriza o Poder Executivo a abrir crédito adicional suplementar até o montante de R$ 321.000,00 e criar elementos de despesas em favor da Secretaria de Estado da Agricultura, Produção e do Desenvolvimento Econômico e Social - SEAPES.
 
 O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembléia Legislativa decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar e criar elementos de despesas para o atendimento de despesas correntes no presente exercício até o montante de R$ 321.000,00 (trezentos e vinte e um mil reais), em favor da Secretaria de Estado da Agricultura, Produção e do Desen- volvimento Econômico e Social - SEAPES.
+**Art. 1°.** Fica o Poder Executivo autorizado a abrir crédito adicional suplementar e criar elementos de despesas para o atendimento de despesas correntes no presente exercício até o montante de R$ 321.000,00 (trezentos e vinte e um mil reais), em favor da Secretaria de Estado da Agricultura, Produção e do Desenvolvimento Econômico e Social - SEAPES.
 
 **Art. 2º.** Os recursos necessários à execução do disposto no artigo anterior decorrerão de anulação parcial das dotações orçamentárias, indicadas no Anexo II desta Lei e nos montantes especificados.
 

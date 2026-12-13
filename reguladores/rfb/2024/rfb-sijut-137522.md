@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/137522
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/137522/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "137522"
-sha256_texto: "3e7985f4ceed27704d50b31a6000f438bf52881baa36d8a18708ffcb05b4a59b"
+sha256_texto: "6b4bfe699d7c99c82e99881a0a54fa8012d9d1195c986b654db3bbacd40334fe"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98, de 19 de abril de 2024
@@ -52,7 +52,7 @@ RELATÓRIO
 
 A Pessoa Jurídica acima identificada apresenta consulta acerca da compensação decorrente de decisão judicial transitada em julgado, especialmente com relação à retificação da Guia de Recolhimento do Fundo de Garantia do Tempo de Serviço e Informações à Previdência Social (GFIP) de período anterior a dezembro/2006, quando ausentes os arquivos necessários para promover a retificação em razão do prazo de guarda dos documentos, haja vista os arts. 150, §4º e 173, I, da Lei nº 5.172, de 25 de outubro de 1966 – Código Tributário Nacional (CTN). 2. A Consulente afirma que:
 
-a) Em fevereiro de 2004, impetrou Mandado de Segurança para afastar a cobrança da Contribuição Previdenciária de que trata o art. 22, incisos I e II da Lei nº 8.212, de 24 de julho de 1991 (Cota Patronal e SAT), e da Contribuição destinada a terceiros (outras entidades e fundos), incidentes sobre os primeiros quinze dias que antecedem o auxílio- doença e sobre o salário-maternidade;
+a) Em fevereiro de 2004, impetrou Mandado de Segurança para afastar a cobrança da Contribuição Previdenciária de que trata o art. 22, incisos I e II da Lei nº 8.212, de 24 de julho de 1991 (Cota Patronal e SAT), e da Contribuição destinada a terceiros (outras entidades e fundos), incidentes sobre os primeiros quinze dias que antecedem o auxílio-doença e sobre o salário-maternidade;
 
 b) A referida ação foi julgada totalmente procedente com trânsito em julgado em 20/06/2022;
 
@@ -60,7 +60,7 @@ c) Promoveu o levantamento do crédito previdenciário decorrente da ação judi
 
 d) Para elaboração do cálculo, utilizou os resumos da folha de pagamento do período (para extração dos valores referentes a cada rubrica), relatórios auxiliares da folha de pagamento, arquivos GFIP, Guias de Pagamento da Previdência Social (GPS), DCTF-Web e DARFs numerados, aferindo o montante do crédito considerando apenas o CNPJ matriz;
 
-e) Possui quatro filiais que, apesar de não terem sido elencadas expressamente no polo ativo da ação judicial, também possuem créditos previdenciários a serem levantados decorrentes das verbas correspondentes aos 15 primeiros dias que antecedem o auxílio- doença e sobre o salário-maternidade;
+e) Possui quatro filiais que, apesar de não terem sido elencadas expressamente no polo ativo da ação judicial, também possuem créditos previdenciários a serem levantados decorrentes das verbas correspondentes aos 15 primeiros dias que antecedem o auxílio-doença e sobre o salário-maternidade;
 
 f) Para o efetivo aproveitamento deste crédito, entende haver possibilidade da compensação administrativa, nos termos da Instrução Normativa RFB Nº 2.055, de 6 de
 
@@ -292,7 +292,7 @@ Normativa RFB nº 2.110, de 17 de outubro de 2022, verbis:
 
 **Art. 34.** Não integram a base de cálculo para fins de incidência das contribuições sociais previdenciárias: (Lei nº 8.212, de 1991, art. 28, § 9º; e Regulamento da Previdência Social, de 1999, art. 214, § 9º)
 
-I - os benefícios da Previdência Social, nos termos e limites legais, salvo o salário- maternidade no caso da contribuição a cargo das seguradas; (Lei nº 8.212, de 1991, art. 28, § 9º, alínea "a"; Regulamento da Previdência Social, de 1999, art. 214, § 2º, e § 9º, inciso I; e Parecer SEI nº 18.361/2020/ME; Solução de Consulta Cosit nº 127, de 14 de setembro de 2021) (...)
+I - os benefícios da Previdência Social, nos termos e limites legais, salvo o salário-maternidade no caso da contribuição a cargo das seguradas; (Lei nº 8.212, de 1991, art. 28, § 9º, alínea "a"; Regulamento da Previdência Social, de 1999, art. 214, § 2º, e § 9º, inciso I; e Parecer SEI nº 18.361/2020/ME; Solução de Consulta Cosit nº 127, de 14 de setembro de 2021) (...)
 
 XXXIII - a remuneração paga pelo empregador ao empregado nos 15 (quinze) primeiros dias que antecedem o auxílio por incapacidade temporária; e (Nota PGFN/CRJ nº 115/2017; Parecer SEI nº 16.120/2020/ME e Parecer SEI nº 1.446/2021/ME) (...) (sem grifos no original)
 

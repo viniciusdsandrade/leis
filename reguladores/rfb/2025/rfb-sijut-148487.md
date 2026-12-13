@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/148487
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/148487/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "148487"
-sha256_texto: "35b31282edd8550a0bbf5b0c6b12fb81aad89f68e9e1dcff0956a2942aadb2f7"
+sha256_texto: "4bbdc355173137ac219b361869b8d458e1bce13d4623cb108b3ccb2b86b41f0b"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98390, de 2 de dezembro de 2025
@@ -98,7 +98,7 @@ Dentre as matérias-primas utilizadas na fabricação das pastas, citam-se, alé
 
 12. Percebe-se, pelo método de fabricação e pelas Nesh dos Capítulos 47 e 48, que o produto sob consulta é obtido diretamente da moldagem de pasta de papel feita a partir do bagaço
 
-de cana-de-açúcar. O papel ou o cartão propriamente dito sequer chegou a ser constituído. E não se trata de tigela de pasta (ouate) de celulose ou de mantas de fibras de celulose, pois tais matérias- primas são constituídas de um número variável de camadas muito finas de fibras celulósicas ligeiramente feltradas, sobrepostas e laminadas de tal modo que tendem a separar-se durante a secagem, o que não é o caso do produto sob consulta.
+de cana-de-açúcar. O papel ou o cartão propriamente dito sequer chegou a ser constituído. E não se trata de tigela de pasta (ouate) de celulose ou de mantas de fibras de celulose, pois tais matérias-primas são constituídas de um número variável de camadas muito finas de fibras celulósicas ligeiramente feltradas, sobrepostas e laminadas de tal modo que tendem a separar-se durante a secagem, o que não é o caso do produto sob consulta.
 
 13. A posição sugerida pelo consulente – 48.19 – abrange apenas artigos constituídos de papel, cartão, pasta (ouate) de celulose ou de mantas de fibra de celulose. Não engloba produtos obtidos diretamente a partir da pasta de papel.
 

@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA
 
 LEI N. 1.842, de 26 de agosto de 19 58 Concede subvonçao ao Seminário Honor Nossa Se- mora de Aceungao, de Dioce- se de Cajazoiras.
 
-O Governador do Estado da Paraíba: Pejo peter que o rocer no peletivo dccret: o eu sancio- no a peguito bei:
+O Governador do Estado da Paraíba: Pejo peter que o rocer no peletivo dccret: o eu sanciono a peguito bei:
 
 **Art. 12** - Pica concedida no de inério Lenor Hossa Senho ro da Asmação ca Diocero ce Cajaneiras, una subvenção anuel de D.• 60.000,00 (se porta u1 ermetros), pagavel e prestações nonsois. Art. de - A suvecção concedita no artigo crerior cons teré, dos orgo ontos do inteto, e pertir de 1958 inclusive.
 

@@ -19,6 +19,6 @@ baixado_em: 2026-10-15
 
 O PRESIDENTE DA ASSEMBLEIA LEGISLATIVA FAZ SABER QUE O PUDER LEGISLATIVO decreta e promulga a seguinte RESOLUÇAO:
 
-Art. 1º- Fica conferida a "Medalha do Mérito Ta- vares Bastos", a Sua Eminência o Cardeal D. Avelar Brandão Vilela.
+Art. 1º- Fica conferida a "Medalha do Mérito Tavares Bastos", a Sua Eminência o Cardeal D. Avelar Brandão Vilela.
 
-Art. 2¿¿Esta Resolução entrará en vigor na data de sua publicação revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTA- DUAL, em Maceió, 13 de abril de 1973. Divaldo Papuagy DIVALDO SURUAGY Presidente Publicado na Secretaria da Assembléia Legislati- va Estadual, em Maceió, 13 de abril de 1973. Diretor Geral
+Art. 2¿¿Esta Resolução entrará en vigor na data de sua publicação revogadas as disposições em contrário. SALA DAS SESSÕES DA ASSEMBLÉIA LEGISLATIVA ESTADUAL, em Maceió, 13 de abril de 1973. Divaldo Papuagy DIVALDO SURUAGY Presidente Publicado na Secretaria da Assembléia Legislativa Estadual, em Maceió, 13 de abril de 1973. Diretor Geral

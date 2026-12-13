@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.577 , de 14 de de 1959 rerço reconhece de utilicade pública a No sociação de Proteção à vaternidade e à Infân- cia de Alhandra.
+LEI N.° 3.577 , de 14 de de 1959 rerço reconhece de utilicade pública a No sociação de Proteção à vaternidade e à Infância de Alhandra.
 
 O GOVERNADOR DO ESTADO DA PARAIBAI Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei: Ari. 19 - Fica reconhocida de utilidade pública a reso - ciação de proteção à intomidado e à Infância, sediada an Minandra, neste lista 00.
 

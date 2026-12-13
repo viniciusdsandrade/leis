@@ -45,7 +45,7 @@ V - rendas eventuais, inclusive as resultantes da prestação de serviços e pro
 
 **Art. 6º** - A UNITROP terá por objetivo o fortalecimento das instituições de ensino e pesquisa voltadas ao conhecimento Região Amazônica, competindo-lhe:
 
-I - Organizar, fomentar e financiar pesquisa científica a pesquisadores em todas as disciplinas do conhecimento científico relacionadas ao Homem e meio ambiente amazônicos, cujos resultados serão utiliza-dos para formular uma política correta de desenvolvimento sócio-econômico regional;
+I - Organizar, fomentar e financiar pesquisa científica a pesquisadores em todas as disciplinas do conhecimento científico relacionadas ao Homem e meio ambiente amazônicos, cujos resultados serão utilizados para formular uma política correta de desenvolvimento sócio-econômico regional;
 
 II- Promover, organizar e financiar cursos de nível superior, tanto de graduação como de pós-graduação, nas áreas específicas do conhecimento, com o objeto de melhorar a qualidade e manter atualizados os recursos humanos existentes na Região, e de divulgar o conhecimento da Amazônia;
 
@@ -57,7 +57,7 @@ I - CONSELHO CIENTÍFICO;
 
 II - CONSELHO FISCAL, cuja composição obedecerá o preceituado no Art. 164, § 3º da Constituição Estadual;
 
-III - DIRETORIA, composta por 01 (um) Presiden-te, 01 (um) Diretor Científico Nacional, 01 (um) Diretor Científico Internacional e 01 (um) Diretor Administrativo-Financeiro.
+III - DIRETORIA, composta por 01 (um) Presidente, 01 (um) Diretor Científico Nacional, 01 (um) Diretor Científico Internacional e 01 (um) Diretor Administrativo-Financeiro.
 
 **§ 1º** - A Composição e a competência dos órgãos de que trata este artigo, bem como os respectivos mandatos, serão estabelecidos nos Estatutos, assegurados, no Conselho Científico, as representações de órgãos e entidades públicas e particulares vinculadas à Pesquisa e ao ensino.
 

@@ -147,7 +147,7 @@ b) assistência pré-escolar;
 
 c) assistência médica e odontológica.
 
-III - gastos com propaganda, promoção e divulgação institucional, excetuando- se aqueles que, por razões de financiamento ou vinculação programática, sejam alocados em projetos ou ações finalísticas próprias;
+III - gastos com propaganda, promoção e divulgação institucional, excetuando-se aqueles que, por razões de financiamento ou vinculação programática, sejam alocados em projetos ou ações finalísticas próprias;
 
 IV - sentenças judiciais transitadas em julgado, constantes de precatórios judiciários, conforme dispõe o art 100 da Constituição Federal, e de outros débitos judiciais periódicos vincendos.
 
@@ -289,7 +289,7 @@ firmados pelos órgãos ou entidades a que pertencer o servidor ou por aquele em
 
 Art 29. São vedados quaisquer procedimentos pelos ordenadores de despesa que viabilizem a execução de despesas sem comprovada e suficiente disponibilidade de dotação orçamentária
 
-§ Io A contabilidade registrará os atos e fatos relativos à gestão orçamentária- financeira efetivamente ocorridos, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
+§ Io A contabilidade registrará os atos e fatos relativos à gestão orçamentária-financeira efetivamente ocorridos, sem prejuízo das responsabilidades e providências derivadas da inobservância do caput deste artigo.
 
 § 2o É vedada a realização de atos de gestão orçamentária, financeira e patrimonial no âmbito dos sistemas de orçamento, programação financeira e contabilidade, após o último dia útil do exercício, exceto para fins de apuração do resultado, os quais deverão ocorrer até o trigésimo dia de seu encerramento.
 
@@ -455,7 +455,7 @@ c) outras despesas correntes.
 
 § Io À Secretaria do Planejamento e Desenvolvimento, no âmbito do Poder Executivo, caberá analisar os projetos e atividades finalísticas, inclusive suas metas, cuja execução poderá ser adiada sem afetar os resultados finais dos programas governamentais contemplados na lei orçamentária
 
-§ 2o Caso ocorra a recuperação da receita prevista, total ou parcialmente, far- se-á a recomposição das dotações limitadas de forma proporcional às reduções realizadas.
+§ 2o Caso ocorra a recuperação da receita prevista, total ou parcialmente, far-se-á a recomposição das dotações limitadas de forma proporcional às reduções realizadas.
 
 ###### SUBSEÇÃO I Das Alterações da Lei Orçamentária
 

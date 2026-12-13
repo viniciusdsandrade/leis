@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.º 3.605 , de 3 de dezembro de 19 69 Fica reconhecido de utilidade pú- blica, o Círculo de Trabalhadores Cristãos de João Pessoa.
+LEI N.º 3.605 , de 3 de dezembro de 19 69 Fica reconhecido de utilidade pública, o Círculo de Trabalhadores Cristãos de João Pessoa.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

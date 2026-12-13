@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DE RONDÔNIA ASSEMBLEIA LEGISLATIVA
 
-LEI N° 1780, DE 26 DE SETEMBRO DE 2007. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Proje- to de Lei que "Altera dispositivos da Lei n° 150, de 06 de março de 1987, com redação dada pela Lei n° 676, de 27 de novembro de 1996ồạồi A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Neodi Carlos, Presidente da As- sembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
+LEI N° 1780, DE 26 DE SETEMBRO DE 2007. Matéria vetada pelo Governador do Estado e mantido o texto pela Assembléia Legislativa, do Projeto de Lei que "Altera dispositivos da Lei n° 150, de 06 de março de 1987, com redação dada pela Lei n° 676, de 27 de novembro de 1996ồạồi A Assembléia Legislativa do Estado de Rondônia manteve, e eu, Neodi Carlos, Presidente da Assembléia Legislativa, nos termos do § 7° do art. 42 da Constituição Estadual, promulgo a seguinte Lei:
 
 **Art. 1°.** O parágrafo único do artigo 1° da Lei n° 150, de 6 de março de 1987, passa a vigorar com a seguinte redação: "Art. 1°
 
-**Parágrafo único.** O acesso ao primeiro posto far-se-á entre os subtenentes e 1° sargento PM, de con- formidade com as normas estabelecidas na presente Lei". (NR)
+**Parágrafo único.** O acesso ao primeiro posto far-se-á entre os subtenentes e 1° sargento PM, de conformidade com as normas estabelecidas na presente Lei". (NR)
 
 **Art. 2°.** Os incisos III e IV do artigo 9° da Lei n° 150, de 06 de março de 1987, passam a vigorar com a seguinte redação: "Art. 9°
 

@@ -48,7 +48,7 @@ II - Geradores: são pessoas, físicas ou jurídicas, públicas ou privadas, res
 
 III - Transportadores: são as pessoas, físicas ou jurídicas, encarregadas da coleta e do transporte dos resíduos entre as fontes geradoras e as áreas de destinação;
 
-IV - Agregado reciclado: é o material granular proveniente do beneficiamento de resíduos de construção que apresentem características técnicas para a aplicação em obras de edificação, de infra- estrutura, em aterros sanitários ou outras obras de engenharia;
+IV - Agregado reciclado: é o material granular proveniente do beneficiamento de resíduos de construção que apresentem características técnicas para a aplicação em obras de edificação, de infra-estrutura, em aterros sanitários ou outras obras de engenharia;
 
 V - Gerenciamento de resíduos: é o sistema de gestão que visa reduzir, reutilizar ou reciclar resíduos, incluindo planejamento, responsabilidades, práticas, procedimentos e recursos para desenvolver e implementar as ações necessárias ao cumprimento das etapas previstas em programas e planos;
 
@@ -76,7 +76,7 @@ e social, com controle social e sob a premissa do desenvolvimento sustentável. 
 
 I - Classe A - são os resíduos reutilizáveis ou recicláveis como agregados, tais como:
 
-a) de construção, demolição, reformas e reparos de pavimentação e de outras obras de infra- estrutura, inclusive solos provenientes de terraplanagem;
+a) de construção, demolição, reformas e reparos de pavimentação e de outras obras de infra-estrutura, inclusive solos provenientes de terraplanagem;
 
 b) de construção, demolição, reformas e reparos de edificações: componentes cerâmicos (tijolos, blocos, telhas, placas de revestimento etc.), argamassa e concreto;
 

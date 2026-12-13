@@ -67,13 +67,13 @@ III - Recursos colocados à sua disposição por Órgãos responsáveis pelo des
 
 **Art. 4º** - Para a obtenção de financiamento, as organizações prepararão Projetos com apoio da CEPA/AM e EMATER/AM.
 
-**Art. 5º** - A seleção dos Projetos atenderá às demandas expressas atra-vés de organizações formais, informais ou em processo de formação, obedecido aos seguintes critérios:
+**Art. 5º** - A seleção dos Projetos atenderá às demandas expressas através de organizações formais, informais ou em processo de formação, obedecido aos seguintes critérios:
 
 I - Necessidade de aperfeiçoamento de organização existente;
 
 II - Comprovação da capacidade das organizações beneficiárias no pagamento da contrapartida financeira, no gerenciamento da implantação, operacionalização, execução, manutenção e continuidade do Projeto;
 
-III - Comprovação da capacidade do Projeto de gerar recursos suficientes para a sua operacionalização, manutenção e continuidade, para con-tribuir financeiramente para o fortalecimento do Fundo de Desenvolvimento Comunitário;
+III - Comprovação da capacidade do Projeto de gerar recursos suficientes para a sua operacionalização, manutenção e continuidade, para contribuir financeiramente para o fortalecimento do Fundo de Desenvolvimento Comunitário;
 
 IV - Quantidades de beneficiários envolvidos.
 

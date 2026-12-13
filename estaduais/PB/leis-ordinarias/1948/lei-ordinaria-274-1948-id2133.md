@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA P. B.
 
-LEI N° 274, DE 15 DE DEZEMBRO DE 1948 Aumenta para \* 400,00 men- sais a pensao de D. Francelina de Almeida Cardoso.
+LEI N° 274, DE 15 DE DEZEMBRO DE 1948 Aumenta para \* 400,00 mensais a pensao de D. Francelina de Almeida Cardoso.
 
 O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 

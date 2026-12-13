@@ -21,6 +21,6 @@ LEI N. 874, de 211 de 19 53. janeiro de Autoriza a abertura do crédito especial
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguin te Lei:
 
-**Art. 10** - É o Executivo autorizado a abrir o crédito especial de ) 60.000,00 (sessenta mil cruzeiros), para o- correr a despesas com a comemoração do Natal dos Pobres, a reali- zar-se em 25 de dezembro de 1952, nesta Canital. Art. ?2 - Revogam-se as disposições em contra- rioi Palácio do Govêrno do Estado da Paraíba, em Jo ão Pessoa, ? de Janeiro de 1953; 658 da Proclamação da República.
+**Art. 10** - É o Executivo autorizado a abrir o crédito especial de ) 60.000,00 (sessenta mil cruzeiros), para ocorrer a despesas com a comemoração do Natal dos Pobres, a realizar-se em 25 de dezembro de 1952, nesta Canital. Art. ?2 - Revogam-se as disposições em contra- rioi Palácio do Govêrno do Estado da Paraíba, em Jo ão Pessoa, ? de Janeiro de 1953; 658 da Proclamação da República.
 
 Publicada no DIARIO OFICIAL desta data. SECRETARIA DO GOVERNO, 28-Janeiro-1953 Are

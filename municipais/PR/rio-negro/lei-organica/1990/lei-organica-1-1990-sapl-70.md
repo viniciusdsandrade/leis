@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.rionegro.pr.leg.br/norma/70"
 fonte_texto: "https://sapl.rionegro.pr.leg.br/media/sapl/public/normajuridica/2023/70/lei_organica_de_rio_negro_-_pr.pdf"
 sha256_fonte: "7f6f87c4885a979664a270724037019429bb56cdefb32d62113886c987bffe85"
-sha256_texto: "9230cfe346e4ba3d45e411249677157ddfb138aa3884a45735a0ae464a5e5820"
+sha256_texto: "5d420a5c45568b6ec1844ad63e82be469577e300bcca508c06729275ed155b87"
 baixado_em: "2026-10-15"
 ---
 
@@ -87,7 +87,7 @@ III - instituir e arrecadar tributos de sua competência, bem como aplicar suas 
 
 IV - organizar e prestar, diretamente ou sob regime de concessão ou permissão, os serviços públicos de interesse local, incluindo o de transporte coletivo que tem caráter essencial;
 
-V - manter, com a cooperação técnica e financeira da União e do Estado, programas de educação pré- escolar, de educação especial e ensino fundamental;
+V - manter, com a cooperação técnica e financeira da União e do Estado, programas de educação pré-escolar, de educação especial e ensino fundamental;
 
 VI - prestar, com a cooperação técnica e financeira da União e do Estado, serviços de atendimento à saúde da população;
 
@@ -141,7 +141,7 @@ XXV - quanto aos estabelecimentos industriais, comerciais e de prestação de se
 
 a) conceder ou renovar a licença para sua abertura e funcionamento;
 
-b) revogar a licença daqueles cujas atividades se tornarem prejudiciais à saúde, à higiene, ao bem- estar, à recreação, ao sossego público e aos bons costumes;
+b) revogar a licença daqueles cujas atividades se tornarem prejudiciais à saúde, à higiene, ao bem-estar, à recreação, ao sossego público e aos bons costumes;
 
 c) promover o fechamento daqueles que funcionarem sem licença, ou depois da revogação desta;
 
@@ -421,7 +421,7 @@ i) proceder a verificação de quorum, de ofício ou a requerimento de Vereador(
 
 j) interpretar o Regimento para aplicação às questões emergentes, sem prejuízo de competência do Plenário para deliberar a respeito, se o requerer qualquer Vereador(a);
 
-k) encaminhar os processos e os expedientes às Comissões Permanentes, para parecer, controlando- lhes o prazo, e, esgotado este sem pronunciamento, nomear relator(a) ad hoc nos casos previstos no Regimento;
+k) encaminhar os processos e os expedientes às Comissões Permanentes, para parecer, controlando-lhes o prazo, e, esgotado este sem pronunciamento, nomear relator(a) ad hoc nos casos previstos no Regimento;
 
 l) interromper o(a) orador(a) que se desviar da questão em debate ou faltar com o respeito devido à Câmara ou a qualquer de seus membros, adverti-lo(a), chamá-lo(a) à ordem, e, em caso de insistência, cassar-lhe a palavra, podendo, ainda, suspender a sessão, quando não atendido e as circunstâncias o exigirem;
 
@@ -539,7 +539,7 @@ XIV - aprovação da política de desenvolvimento urbano, atendidas as diretrize
 
 XV - medidas de interesse local, mediante suplementação da Legislação Federal e Estadual, no que couber, regulando a nível municipal as matérias de competência suplementar do Município;
 
-XVI - autorizar ao Prefeito Municipal, mediante Lei específica para área incluída previamente no Plano Diretor da cidade, nos termos da Lei Federal, impor ao proprietário do solo urbano não edificado, sub- utilizado ou não utilizado, que promova seu adequado aproveitamento, aplicando-lhe, sucessivamente, as seguintes penas:
+XVI - autorizar ao Prefeito Municipal, mediante Lei específica para área incluída previamente no Plano Diretor da cidade, nos termos da Lei Federal, impor ao proprietário do solo urbano não edificado, sub-utilizado ou não utilizado, que promova seu adequado aproveitamento, aplicando-lhe, sucessivamente, as seguintes penas:
 
 a) parcelamento ou edificação compulsória;
 
@@ -1479,7 +1479,7 @@ Lei Orgânica nº 28/2020)
 
 **Art. 89-A** A nomeação de cônjuge, companheiro ou parente em linha reta, colateral ou por afinidade, até o terceiro grau, da autoridade nomeante, para o exercício de cargo em comissão ou de confiança ou, ainda, de função gratificada na administração pública direta e indireta do Município, compreendido o ajuste mediante designações recíprocas, viola a Constituição Federal. (Redação dada pela Emenda à Lei Orgânica nº 29/2021)
 
-**Art. 90** Ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam as obrigações de pagamento, mantidas as condições efetivas de proposta, nos termos da lei, a qual permitirá somente as exigências de qualificação técnico- econômica indispensável à garantia do cumprimento das obrigações.
+**Art. 90** Ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam as obrigações de pagamento, mantidas as condições efetivas de proposta, nos termos da lei, a qual permitirá somente as exigências de qualificação técnico-econômica indispensável à garantia do cumprimento das obrigações.
 
 **Art. 91** Os atos de improbidade administrativa importarão na suspensão dos direitos políticos, na perda de função pública, na indisponibilidade de bens e no ressarcimento ao erário, na forma e gradação prevista em lei, sem prejuízo da ação penal cabível.
 
@@ -2085,7 +2085,7 @@ a) a utilização inadequada dos imóveis urbanos;
 
 b) a proximidade de usos incompatíveis ou inconvenientes;
 
-c) o parcelamento do solo, a edificação ou o uso excessivos ou inadequados em relação à infra- estrutura urbana;
+c) o parcelamento do solo, a edificação ou o uso excessivos ou inadequados em relação à infra-estrutura urbana;
 
 d) a instalação de empreendimentos ou atividades que possam funcionar como pólos geradores de tráfego, sem a previsão da infra-estrutura correspondente;
 

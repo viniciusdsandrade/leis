@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; cópia de consulta da C
 fonte: "https://sapl.campinas.sp.leg.br/norma/33935"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/1986/33935/33935_texto_integral.pdf"
 sha256_fonte: "e63246b5a77fd405bb788f3e8f8e671b30bbcffbfb6c3c5f23fbf44d380766e1"
-sha256_texto: "2778e91c09848fc51366c13a05a81c805b4d857cbcf4d2d0b3e55b8200d94663"
+sha256_texto: "00cd66620354a09ae2237dc2f28eb72722e02f6352c603642a3797bd0ffb5d4c"
 baixado_em: "2026-10-30"
 ---
 
@@ -27,7 +27,7 @@ AUTORIZA A PREFEITURA MUNICIPAL DE CAMPINAS A COMPLEMENTAR A PENSÃO MENSAL PAGA
 
 A Câmara Municipal aprovou e eu, Prefeito do Município de Campinas, sanciono e promulgo a seguinte lei:
 
-**Artigo 1°** - A Prefeitura Municipal de Campinas fica autorizada a complementar a pensão mensal paga pelo Instituto Nacional de Previdência Social - INPS - às viúvas de ex- servidores municipais integrante do Quadro Operário.
+**Artigo 1°** - A Prefeitura Municipal de Campinas fica autorizada a complementar a pensão mensal paga pelo Instituto Nacional de Previdência Social - INPS - às viúvas de ex-servidores municipais integrante do Quadro Operário.
 
 Parágrafo Único - A complementação de que trata este artigo será concedida até a importância correspondente ao menor vencimento padrão do cargo de Escriturário- Datilógrafo do Quadro Administrativo.
 

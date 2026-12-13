@@ -21,8 +21,8 @@ LEI N. 1.715 de 23 de Abril de 1957. Autoriza a abertura de credito especial de 
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta • eu sanciono a seguinte Lei:
 
-**Art. 1°** - É o Poder Bxecutivo autorizado a a- brir o crédito especial de ($ 70.000,00 (setenta mil cruzeiros) para auxílio à Sociedade de Proteção e Assistência aos Pescado- res da Paraíba.
+**Art. 1°** - É o Poder Bxecutivo autorizado a abrir o crédito especial de ($ 70.000,00 (setenta mil cruzeiros) para auxílio à Sociedade de Proteção e Assistência aos Pescadores da Paraíba.
 
-**Art. 28** - O auxílio de que trata a presente le1 será destinado à aquisição de embarcações para a pesca, di- retamente pela Sociedade ou por seus associados, mediante finag ciamento.
+**Art. 28** - O auxílio de que trata a presente le1 será destinado à aquisição de embarcações para a pesca, diretamente pela Sociedade ou por seus associados, mediante finag ciamento.
 
 Art. 3ª - Esta le1 entrará en vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 23 de abril de 1957, 69º de Proclamação da Repá - blica.

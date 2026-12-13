@@ -19,7 +19,7 @@ Assembleia Legislativa do Estado de Rondônia. .
 
 EMENDA CONSTITUCIONAL N° 083/2013
 
-Revoga parágrafos do artigo 98 da Cons- tituição Estadual.
+Revoga parágrafos do artigo 98 da Constituição Estadual.
 
 A MESA DIRETORA DA ASSEMBLEIA LEGISLATIVA DO ESTADO DE RONDÔNIA, nos termos do § 3° do artigo 38 da Constituição do Estado, promulga a seguinte Emenda ao texto constitucional:
 

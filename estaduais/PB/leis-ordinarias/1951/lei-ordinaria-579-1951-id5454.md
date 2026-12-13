@@ -25,6 +25,6 @@ Art. 1l - Fica concedida a "ASsociação dos Servidores Públicos do Istado da P
 
 **Art. 29** - A subven ão referida no artigo anterior será paga em duodécimos.
 
-**Art. 30** - Esta Lei entrara em vigor a par- tir de Janeiro do próximo ano, revogadas as disposiçõos em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de outubro de 1951; 638 da Proclamação da 3g publica.
+**Art. 30** - Esta Lei entrara em vigor a partir de Janeiro do próximo ano, revogadas as disposiçõos em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 15 de outubro de 1951; 638 da Proclamação da 3g publica.
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 16-Outubro-1951 SECRYŘIO ™

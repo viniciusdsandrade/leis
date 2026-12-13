@@ -39,7 +39,7 @@ I - inscreva-se como Micro Empresa no Cadastro Geral da Fazenda do Imposto sobre
 
 O - tenha receita bruta em moeda corrente do país equivalente a até 500 Unidades Fiscais do Estado de Roraima - UFERR, tomando-se para efeito de cálculo o valor da UFERR do mês da concessão do benefício, bem como a totalidade dos 12 (doze) meses ou fração que compreendeo ano base. § Io - Integram a receita bruta aquelas auferidas pela empresa no ano base, decorrentes da exploração habitual de suas atividades, quer na prestação de serviços, no comércio de mercadorias, na venda de máquinas e equipamentos do ativo permanente, quer provenientes de rendimentos e aplicação de qualquer natureza.
 
-§ 2o - Define-se como ano base, para os fins desta Lei, cada ano- calendário em relação ao que lhe é subsequente.
+§ 2o - Define-se como ano base, para os fins desta Lei, cada ano-calendário em relação ao que lhe é subsequente.
 
 **§ 3°** - Considera-se anobase paraefeito de apuração da receita bruta anual da Micro Empresa o período compreendido entre Io de janeiro e 31 de dezembro de cada ano-calendário.
 

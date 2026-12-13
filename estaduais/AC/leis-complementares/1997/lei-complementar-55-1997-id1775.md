@@ -49,7 +49,7 @@ a) mercadoria sujeita ao regime de pagamento antecipado do imposto;
 
 **b)** bens ou serviços adquiridos por contribuinte do imposto, destinados a uso, consumo ou ativo permanente;
 
-**c)** energia elétrica e petróleo, inclusive lubrificantes e combus- tíveis líquidos e gasosos dele derivados, quando não destinado à comercialização ou à industrialização; e
+**c)** energia elétrica e petróleo, inclusive lubrificantes e combustíveis líquidos e gasosos dele derivados, quando não destinado à comercialização ou à industrialização; e
 
 **d)** mercadoria a ser comercializada sem destinatário certo ou destinada a estabelecimento em situação cadastral irregular.
 

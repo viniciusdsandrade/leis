@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.tomazina.pr.leg.br/norma/792"
 fonte_texto: "https://sapl.tomazina.pr.leg.br/media/sapl/public/normajuridica/2021/792/lei_501-2021_-_altera_lei_227-2007_e_260-2009_fundeb.pdf"
 sha256_fonte: "3c47fea3653691006bb5815dd0b8de7545022e1c536d765c33ce471569a1f86d"
-sha256_texto: "19274d2c471a02290c07cef0270b58f370bdef932c680bb5e3aac213025a26ec"
+sha256_texto: "52e64a4f5472181cb9f157129ea8c8081f5185c85e48b20a3d028146104596f1"
 baixado_em: "2026-10-16"
 ---
 
@@ -31,7 +31,7 @@ A Câmara Municipal de Tomazina, aprovou e eu, Prefeito Municipal, sanciono a se
 
 **Art. 2** - O conselho a que se refere o artigo 1º é constituído por (15) quinze membros titulares, acompanhados de seus respectivos suplentes, conforme representação e indicação a seguir discriminados:
 
-I) 2 (dois) representantes do Poder Executivo municipal, dos quais pelo menos 1 (um) da Secretaria Municipal de Educação ou órgão educacional equivalente; II) 1 (um) representante dos professores da educação básica pública municipal; III) 1 (um) representante dos diretores das escolas básicas públicas municipal; IV) 1 (um) representante dos servidores técnico- administrativos das escolas básicas públicas municipal;
+I) 2 (dois) representantes do Poder Executivo municipal, dos quais pelo menos 1 (um) da Secretaria Municipal de Educação ou órgão educacional equivalente; II) 1 (um) representante dos professores da educação básica pública municipal; III) 1 (um) representante dos diretores das escolas básicas públicas municipal; IV) 1 (um) representante dos servidores técnico-administrativos das escolas básicas públicas municipal;
 
 V) 2 (dois) representantes dos pais de alunos da educação básica pública municipal; VI) 2 (dois) representantes dos estudantes da educação básica pública, dos quais 1 (um) indicado pela entidade de estudantes secundaristas. VII) 1 (um) representante do respectivo Conselho Municipal de Educação (CME); VIII) 1 (um) representante do Conselho Tutelar; IX) 2 (dois) representantes de organizações da sociedade civil;
 

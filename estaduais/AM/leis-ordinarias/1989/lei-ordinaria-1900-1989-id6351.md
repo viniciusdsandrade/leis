@@ -21,7 +21,7 @@ CONSIDERA de Utilidade Pública o Clube de Mães “Stª Rita”
 
 **Art. 1º** - Fica considerado de utilidade pública o Clube de Mães "Santa Rita" com sede e foro na cidade de Manaus, Capital do Estado do Amazonas.
 
-Parágrafo Único - Incumbe à Secretaria de Estado da Jus-tiça, nos termos da Lei nº 86, de 04 de dezembro de 1963, o exame da documentação a que se refere o citado Diploma MLMF:. Legal, no seu artigo 1º, alterado pela Lei nº 15, de 1º de agosto de 1986.
+Parágrafo Único - Incumbe à Secretaria de Estado da Justiça, nos termos da Lei nº 86, de 04 de dezembro de 1963, o exame da documentação a que se refere o citado Diploma MLMF:. Legal, no seu artigo 1º, alterado pela Lei nº 15, de 1º de agosto de 1986.
 
 **Art. 2º** - Revogam-se as disposições em contrário.
 

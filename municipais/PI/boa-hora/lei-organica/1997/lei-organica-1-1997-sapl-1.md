@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Norma fundamental do mu
 fonte: "https://sapl.boahora.pi.leg.br/norma/1"
 fonte_texto: "https://sapl.boahora.pi.leg.br/media/sapl/public/normajuridica/1997/1/44_boa_hora_lei.pdf"
 sha256_fonte: "fdc03b3a910aa1c0e643e388d55e7fb02cb56845bb3c34a5a25c2d6b3441d7fe"
-sha256_texto: "068958483591edf51a80f8c6e9a4b48a62b6816bab4313caec6287d4d788ef96"
+sha256_texto: "873d4e6f14f7854f9a4dec5a7cba5fb0033a7fb76edadeb607fd72ceeaa4d362"
 baixado_em: "2026-10-15"
 ---
 
@@ -337,7 +337,7 @@ XII - promover o desenvolvimento do meio rural, através de planos e açoes, que
 
 II - recusar fé aos documentos públicos;
 
-IV - subvencionar ou auxiliar, de qualquer modo, com recursos pertencentes aos cofres púbicos, quer pela imprensa, rádio, televisão serviços de alto-falante ou qualquer outro meio, propaganda político- partidária ou com fins estranhos à administração;
+IV - subvencionar ou auxiliar, de qualquer modo, com recursos pertencentes aos cofres púbicos, quer pela imprensa, rádio, televisão serviços de alto-falante ou qualquer outro meio, propaganda político-partidária ou com fins estranhos à administração;
 
 V - manter a publicidade de atos, programas, obras, serviços e campanhas de órgãos públicos que não tenham caráter educativo, informativo ou de orientação social, assim como a publicidade da qual constem nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores públicos;
 
@@ -393,7 +393,7 @@ XIV - assumir compromissos financeiros para a execução de programas ou projeto
 
 **§ 2º** - A Câmara se reunirá em sessões ordinárias extraordinárias ou solenes, conforme dispuser o seu Regime Interno
 
-**§ 3º** - A convocação extraordinária da Câmara Municipal far- se-á:
+**§ 3º** - A convocação extraordinária da Câmara Municipal far-se-á:
 
 I - pelo Prefeito, quando este a entender necessária;
 
@@ -1243,7 +1243,7 @@ b) execução de obras e serviços municipais, nos termos da lei.
 
 **Art. 105.** - A utilização e administração dos bens públicos de uso especial, como mercados, matadouros, estações, recintos de espetáculos e campos de esporte, serão feitas na forma das leis e regulamentos respectivos. SEÇAO I Das Licitações
 
-**Art. 106.** - As licitações para compras, obras e serviços regem- se, na administração direta e nas autarquias, pelo que dispõe a legislação federal e esta lei.
+**Art. 106.** - As licitações para compras, obras e serviços regem-se, na administração direta e nas autarquias, pelo que dispõe a legislação federal e esta lei.
 
 **Art. 107.** - A licitação é dispensável nas compras ou execução de obras e serviços de pequena monta, entendidos como tal, os que envolverem quantia inferior a 5 (cinco) vezes, no caso de compras e serviços, e a 50 (cinqüenta) vezes, no caso de obras, o valor da maior unidade de referência vigente no país.
 
@@ -1259,7 +1259,7 @@ II - 8 (oito) dias para tomada de preços;
 
 III - 3 (três) dias para convite.
 
-**Parágrafo único.** - Os prazos previstos nos itens I e II, contar- se-ão da primeira publicação do edital, excluindo-se o dia do começo e incluindo-se o do vencimento até às 18:00h (dezoito horas). Se o vencimento não cair em dia útil deverá ser transferido para o primeiro
+**Parágrafo único.** - Os prazos previstos nos itens I e II, contar-se-ão da primeira publicação do edital, excluindo-se o dia do começo e incluindo-se o do vencimento até às 18:00h (dezoito horas). Se o vencimento não cair em dia útil deverá ser transferido para o primeiro
 
 **Art. 109.** - Entre as modalidades de licitação para alienação de bens públicos inclui-se o leilão, que poderá ser utilizado independentemente do valor, observando-se o prazo mínimo de publicidade de quinze dias.
 
@@ -1495,7 +1495,7 @@ I - formação de consciência sanitária individual nas primeiras idades, atrav
 
 II - serviços hospitalares e dispensários, cooperado com a União e o Estado, bem como com as iniciativas particulares e filantrópicas;
 
-III - combate às moléstias especificas, contagiosas e infecto- contagiosas;
+III - combate às moléstias especificas, contagiosas e infecto-contagiosas;
 
 IV - combate ao uso de tóxico;
 
@@ -1543,7 +1543,7 @@ V - construção de obras com instalações higiênicas adequadas para o abate d
 
 Il - colaboração com as entidades assistências que visem a proteção e educação da criança;
 
-III - amparo às pessoas idosas, assegurando sua participação na comunidade, defendendo sua dignidade e bem-estar e garantindo- lhe o direito à vida;
+III - amparo às pessoas idosas, assegurando sua participação na comunidade, defendendo sua dignidade e bem-estar e garantindo-lhe o direito à vida;
 
 IV - colaboração com a União, com o Estado e com outro Município para a solução do problema dos menores carentes ou desajustados, através de processo adequados de permanente recuperação.
 

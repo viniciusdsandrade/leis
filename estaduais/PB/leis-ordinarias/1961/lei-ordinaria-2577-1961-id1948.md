@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA de 19 61
 
-LEI N. 2.577 dz. 8 de Novembro Autoriza o Poder Executivo a conceder pensao a Da Maria Laura Dias e dá outras provi- dências.
+LEI N. 2.577 dz. 8 de Novembro Autoriza o Poder Executivo a conceder pensao a Da Maria Laura Dias e dá outras providências.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- nor Esguinte Lei:
 

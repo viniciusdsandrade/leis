@@ -207,7 +207,7 @@ f) isolamento elétrico, se houver.
 
 5.2.2.5 A escada portátil de uso individual deve ser apoiada em piso estável e possuir bases (sapatas) antiderrapantes ou outra medida que impeça o seu escorregamento.
 
-5.2.2.6 No transporte de escada portátil de uso individual por meio de racks, deve- se garantir que ela seja acondicionada de forma a evitar danos a sua estrutura.
+5.2.2.6 No transporte de escada portátil de uso individual por meio de racks, deve-se garantir que ela seja acondicionada de forma a evitar danos a sua estrutura.
 
 5.2.2.7 Escada portátil de encosto de uso individual
 

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3.765 , de 28 de novembro de 19 74 Reconhece de Utilidade Públi- ca o TEATRO Sousa Do eS DE Soustas da cidade de Sousa-Pb e da providencias.
+LEI N.° 3.765 , de 28 de novembro de 19 74 Reconhece de Utilidade Pública o TEATRO Sousa Do eS DE Soustas da cidade de Sousa-Pb e da providencias.
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

@@ -19,7 +19,7 @@ ESTADO DA PARA BA ASSEMBLÉIA LEGISLATIVA João Pessoa, Pb.
 
 LEI N.° 3.966 , DE 16 DE JANEIRO DE 19 78. Autoriza a criação de Escola e dá outras providências.
 
-O Presidente da Assembléia faz saber que o Poder Legis- lativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
 **Art. 1°** - Fica o Poder Executivo aoturizado a criar e instalar uma ESCOLA DE 1° GRAU, na cidade de PILÖEZINHOS.
 

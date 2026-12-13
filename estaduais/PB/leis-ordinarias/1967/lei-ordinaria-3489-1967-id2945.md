@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Parágrafo único** - Fica revalidada a logislação estadual vigente, referente aos símbolos estaduais e seu uso.
 
-**Art. 2°** - São considerados feriados estaduais o 5 d e agósto, em comemoração à fundação da Paraíba, en 1585, e o 26 de Julho, em ho- menagem a memória do ex-Presidente João Pessoa.
+**Art. 2°** - São considerados feriados estaduais o 5 d e agósto, em comemoração à fundação da Paraíba, en 1585, e o 26 de Julho, em homenagem a memória do ex-Presidente João Pessoa.
 
 **Art. 38** - A presente Lei entrará en vigor na data d e sua publicação, revogadas as disposições em contrário? Palácio do Govêmo do Batado do Paraíbal em João Pessoa, de agósto de 1967; 798 da Proclamação da República.
 

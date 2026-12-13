@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.2.206 de 26 de Novembro de 1959 Autoriza o Poder Executivo a conceder pen- sao.
+LEI N.2.206 de 26 de Novembro de 1959 Autoriza o Poder Executivo a conceder pensao.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 12** - Fica o Poder Executivo autorizado a conceder a Beatriz de Melo Andrade, viúva do ex-servidor público, Nilo de An- drade, uma pensão de c$ 1.200,00 (hum mil e duzentos cruzeiros).
+**Art. 12** - Fica o Poder Executivo autorizado a conceder a Beatriz de Melo Andrade, viúva do ex-servidor público, Nilo de Andrade, uma pensão de c$ 1.200,00 (hum mil e duzentos cruzeiros).
 
-**Art. 2º** - Fica, igualmente, o Poder Executivo autoriza do a abrir o crédito especial de C$ 10.800,00 (dez mil e oitocentos- cruzeiros) a fim de ocorrer es despesas desta Lei, no presente exer- cício.
+**Art. 2º** - Fica, igualmente, o Poder Executivo autoriza do a abrir o crédito especial de C$ 10.800,00 (dez mil e oitocentos- cruzeiros) a fim de ocorrer es despesas desta Lei, no presente exercício.
 
 **Art. 38** - Esta Lei entrará em vigor no dia 12 de Abril de 1959, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa 26 de novembro de 1959; 712 da Proclanação da Hepública.
 

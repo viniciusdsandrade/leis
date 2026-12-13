@@ -21,11 +21,11 @@ LEI N.° 3.779 Autoriza a criação, sob a for mista, de economia de sociedade m
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Fica o Poder Executivo autorizado a criar uma sociedade de economia mista, sob a denominação de Pa- raíba Turismo S/A - PB-TUR, destinada a planejar, coordenar e exe cutar a política estadual de turismo, vinculada à Secretaria da A gricultura, Indústria e Comércio (SAIC).
+**Art. 1º** - Fica o Poder Executivo autorizado a criar uma sociedade de economia mista, sob a denominação de Paraíba Turismo S/A - PB-TUR, destinada a planejar, coordenar e exe cutar a política estadual de turismo, vinculada à Secretaria da A gricultura, Indústria e Comércio (SAIC).
 
 **§ 1°** - A PB-TUR, de duração indeterminada, te rã sede e foro na cidade de João Pessoa, personalidade juridica d direito privado, patrimônio próprio e autonomia administrativa.
 
-**§ 2°** - A PB-TUR reger-se-á por esta Lei, pe- la legislação aplicável às sociedades por ações e às empresas capital autorizado e pelos seus estatutos.
+**§ 2°** - A PB-TUR reger-se-á por esta Lei, pela legislação aplicável às sociedades por ações e às empresas capital autorizado e pelos seus estatutos.
 
 **Art. 2º** - O capital autorizado inicial da PB-TUR sera de Cr$ 50.000.000,00 (cinquenta milhões de cruzeiros), dividido em 50.000.000 (cinquenta milhões) de ações ordinárias do valor nominal de Cr$ 1,00 (hum cruzeiro) cada uma.
 
@@ -35,21 +35,21 @@ O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta 
 
 86 .. Mep: 31.5: 75
 
-2 . tegralização de capital, os bens móveis e imóveis, direitos e a- ções de propriedade do Estado, de finalidade e destinação relacio nados com o desempenho da política de turismo no território parai bano.
+2 . tegralização de capital, os bens móveis e imóveis, direitos e ações de propriedade do Estado, de finalidade e destinação relacio nados com o desempenho da política de turismo no território parai bano.
 
 **§ 1º** - O valor dos bens, direitos e ações re feridos no "caput" deste artigo, será apurado mediante avaliação realizada por comissão constituída de três (3) peritos, designa - dos pelo Governador do Estado.
 
 **§ 2º** - Se o valor dos bens exceder à quantia prevista, para o capital subscrito pelo Estado, o excesso serã contabilizado pela empresa cono crédito deste para integralização dos futuros aumentos de capital.
 
-**§ 3º** - O Poder Executivo poderá transferir à PB-TUR, a exploração de museus e outras instituições que possua ou administre, com o objetivo de manter e divulgar tradições cul- turais da Paraiba.
+**§ 3º** - O Poder Executivo poderá transferir à PB-TUR, a exploração de museus e outras instituições que possua ou administre, com o objetivo de manter e divulgar tradições culturais da Paraiba.
 
 **§ 4º** - O Poder Executivo transferirá igual - mente à PB-TUR dotações orçamentárias destinadas à restauração, manutenção e conservação dos bens de que trata o "caput" deste ar tigo e seu § 3º.
 
-**Art. 4°** - A PB-TUR fica autorizada a cobrar taxas pelos serviços que prestar ou puser à disposição das pes- soas e entidades vinculadas às atividades de seu setor, na forma que for estabelecida nos seus estatutos.
+**Art. 4°** - A PB-TUR fica autorizada a cobrar taxas pelos serviços que prestar ou puser à disposição das pessoas e entidades vinculadas às atividades de seu setor, na forma que for estabelecida nos seus estatutos.
 
-**Art. 5°** - A PB-TUR fica autorizada a receber doações e legados de pessoas físicas e jurídicas, para incorpora- ção ao seu patrimônio.
+**Art. 5°** - A PB-TUR fica autorizada a receber doações e legados de pessoas físicas e jurídicas, para incorporação ao seu patrimônio.
 
-**Art. 6°** - A Paraíba Turismo S/A - PB-TUR - será administrada por uma Diretoria nomeada pelo Governador do Es tado, constituida de um Presidente e dois Diretores eleitos pela Assembléia Geral de acionistas, com mandato de dois anos, renová- vel.
+**Art. 6°** - A Paraíba Turismo S/A - PB-TUR - será administrada por uma Diretoria nomeada pelo Governador do Es tado, constituida de um Presidente e dois Diretores eleitos pela Assembléia Geral de acionistas, com mandato de dois anos, renovável.
 
 **Parágrafo único** - Os membros da Diretoria fi 03%
 
@@ -65,7 +65,7 @@ III - Classificação de cargos;
 
 IV - Política salarial; e
 
-V - Outras normas administrativas de nature- za semipermanente.
+V - Outras normas administrativas de natureza semipermanente.
 
 **Parágrafo único** - Os Estatutos devem ser ela borados de modo a prover a PB-TUR do necessário embasamento insti tucional para:
 
@@ -83,33 +83,33 @@ f) incentivar e promover programas de treina mento e capacitação de recursos h
 
 4 . pre que possível, a estrutura de órgãos mantidos para esse fim;
 
-g) manter com as instituições federais, esta duais e municipais o intercâmbio necessário ao apoio e efetivação de providências que visem ao aperfeiçoamento e expansão do turis- mo, inclusive para tombamento, conservação, recuperação e explora ção do patrimônio histórico e artístico no Estado da Paraíba,
+g) manter com as instituições federais, esta duais e municipais o intercâmbio necessário ao apoio e efetivação de providências que visem ao aperfeiçoamento e expansão do turismo, inclusive para tombamento, conservação, recuperação e explora ção do patrimônio histórico e artístico no Estado da Paraíba,
 
 h) classificar e fiscalizar as empresas tu - rísticas privadas, com observância do disposto na legislação fede ral;
 
 i) estimular a criação, nos Municípios, de órgãos incumbidos do desenvolvimento do turismo;
 
-j) firmar convênios e contratos com órgãos publicos e privados, objetivando o desempenho de ação relacionada com a implantação, melhoria e expansão de programas e projetos tu rísticos na Paraíba; 1) estimular e promover a oficialização e realização de congressos, certames, feiras, exposições e quais- quer outras atividades que contribuam para a manutenção e incre - mento do turismo no território paraibano;
+j) firmar convênios e contratos com órgãos publicos e privados, objetivando o desempenho de ação relacionada com a implantação, melhoria e expansão de programas e projetos tu rísticos na Paraíba; 1) estimular e promover a oficialização e realização de congressos, certames, feiras, exposições e quaisquer outras atividades que contribuam para a manutenção e incre - mento do turismo no território paraibano;
 
 m) estimular e promover o artesanato regio - nal;
 
-n) desempenhar todas e quaisquer atividades que lhe caibam em razão do disposto em legislação federal e esta- dual; e
+n) desempenhar todas e quaisquer atividades que lhe caibam em razão do disposto em legislação federal e estadual; e
 
 o) administrar os incentivos que venham ser criados, para estímulo ao setor.
 
-**Art. 8º** - Para o cumprimento de suas finali- dades, a PB-TUR poderá pleitear os incentivos de que trata o De - creto-Lei Federal n° 1.191/71, e legislação subsequente, obter e contratar financiamentos com entidades publicas ou privadas, na - cionais e estrangeiras, mediante garantias que ajustar, vinculan- do seu patrimônio, quando os recursos dos empréstimos se destina- rem à implantação, melhoria ou expansão de empreendimentos econô-
+**Art. 8º** - Para o cumprimento de suas finalidades, a PB-TUR poderá pleitear os incentivos de que trata o De - creto-Lei Federal n° 1.191/71, e legislação subsequente, obter e contratar financiamentos com entidades publicas ou privadas, na - cionais e estrangeiras, mediante garantias que ajustar, vinculan- do seu patrimônio, quando os recursos dos empréstimos se destinarem à implantação, melhoria ou expansão de empreendimentos econô-
 
-5. mica e financeiramente viáveis, mediante prévia aprovação do Po- der Executivo estadual, através da Secretaria de Estado a que es- tiver vinculada.
+5. mica e financeiramente viáveis, mediante prévia aprovação do Poder Executivo estadual, através da Secretaria de Estado a que estiver vinculada.
 
 **Art. 9°** - Poderá a PB-TUR participar societa riamente de empreendimentos turísticos na Paraíba, com observân - cia do disposto na parte final do artigo 8º.
 
-**Art. 10** - O Governo do Estado declarara de utilidade pública os imóveis de que a PB-TUR necessita para o de- sempenho de suas atividades, ficando a empresa investida de pode- res para tomar providências visando às desapropriações correspon- dentes.
+**Art. 10** - O Governo do Estado declarara de utilidade pública os imóveis de que a PB-TUR necessita para o desempenho de suas atividades, ficando a empresa investida de poderes para tomar providências visando às desapropriações correspondentes.
 
-**Art. 11** - Os cargos da PB-TUR somente pode - rão ser preenchidos mediante concurso publico de provas e, subsi- diariamente, de títulos, salvo os de direção e os casos de contra tação, por prazo determinado, de profissionais especializados, a- plicando-se a todos o regime jurídico da legislação trabalhista.
+**Art. 11** - Os cargos da PB-TUR somente pode - rão ser preenchidos mediante concurso publico de provas e, subsidiariamente, de títulos, salvo os de direção e os casos de contra tação, por prazo determinado, de profissionais especializados, aplicando-se a todos o regime jurídico da legislação trabalhista.
 
-**Parágrafo único** - Poderá a empresa ter à sua disposição, para execução de seus serviços, funcionarios da admi- nistração direta ou indireta do Estado.
+**Parágrafo único** - Poderá a empresa ter à sua disposição, para execução de seus serviços, funcionarios da administração direta ou indireta do Estado.
 
-**Art. 12** - Fica o Poder Executivo autorizado a abrir, no corrente exercício, pela SAIC, o crédito especial até o limite de Cr$ 500.000,00 (quinhentos mil cruzeiros), para aten- der às despesas com a instalação da PB-TUR.
+**Art. 12** - Fica o Poder Executivo autorizado a abrir, no corrente exercício, pela SAIC, o crédito especial até o limite de Cr$ 500.000,00 (quinhentos mil cruzeiros), para atender às despesas com a instalação da PB-TUR.
 
 **§ 1º** - Os recursos necessários cobertura do credito especial de que trata este artigo serão indicados em
 

@@ -19,6 +19,6 @@ GOVERNO DA PARAIBA de 19 60 LEl N. 2.228 de 31 de Março de Autoriza abertura cr
 
 **Art. 12** - Fica o Poder Executivo autorizado a abrir o crédito especial da quantia de C$ 84.000,00 (oitenta e quatro mil cruzeiros) a fim de ser dotado um cargo da classe "S" da car reira de Dentista, do Quadro Permanente do Estado.
 
-**Art. 22** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pes- soa, 31 de Março de 1960; 722 da Proclamação da República. Iné perman e fine
+**Art. 22** - Revogam-se as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 31 de Março de 1960; 722 da Proclamação da República. Iné perman e fine
 
 PUBLICADO NO D.O. STA LATA e Fm 9 / 4 19.60

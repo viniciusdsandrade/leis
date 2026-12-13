@@ -35,7 +35,7 @@ II - em operações que não excedam 300 (trezentas) U nidades Fiscais do Estado
 
 III - nas operações que destinem ao financiamento das atividades primárias e secundárias de produção.
 
-Parágrafo Único - O aval prestado somente uma uni- ca vez para cada beneficiário.
+Parágrafo Único - O aval prestado somente uma unica vez para cada beneficiário.
 
 Art. í do beneficiário con 32-0 Poder .Executivo exigira tra-garantias que assegurem o retbfrijo dos recursos do Tesouro Esta
 

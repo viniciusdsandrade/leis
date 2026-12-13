@@ -161,7 +161,7 @@ V - de entidades técnicas, organizações da sociedade civil e de defesa do con
 
 ##### Seção I Disposições Gerais
 
-**Art. 14.** O Plano Estadual de Saneamento Básico será editado pelo Poder Executivo Estadual, sob a coordenação da Secretaria de Estado da Infraestrutura - SElE, com a participação dos Municípios envolvidos, e considerará as regiões metropolitanas. aglomerações urbanas e micro- regiões, criadas na forma do art. 24 da Constituição do Estado da Paraíba.
+**Art. 14.** O Plano Estadual de Saneamento Básico será editado pelo Poder Executivo Estadual, sob a coordenação da Secretaria de Estado da Infraestrutura - SElE, com a participação dos Municípios envolvidos, e considerará as regiões metropolitanas. aglomerações urbanas e micro-regiões, criadas na forma do art. 24 da Constituição do Estado da Paraíba.
 
 **Parágrafo único.** O Plano Estadual de Saneamento Básico subsidiará os Planos Regionais e Municipais.
 

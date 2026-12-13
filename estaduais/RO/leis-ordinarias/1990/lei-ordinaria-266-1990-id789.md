@@ -23,7 +23,7 @@ O PRESIDENTE DA ASSEMBLÉIA LEGISLATIVA DO ESTA DO DE RONDONIA: Faço saber que 
 
 **Art. 10** - Fica criada a Fundação Cultural do ES tado de Rondônia.
 
-**Art. 20** - A Fundação tem sede e foro na cidade de Porto Velho, podendo, em consequencia do seu interesse socio- cultural, criar Delegacias, Escritorios de Representação ou Pos tos em quaisquer cidades do Estado.
+**Art. 20** - A Fundação tem sede e foro na cidade de Porto Velho, podendo, em consequencia do seu interesse sociocultural, criar Delegacias, Escritorios de Representação ou Pos tos em quaisquer cidades do Estado.
 
 **Art. 39** - Compete ao Poder Executivo tomar as providências indispensáveis à execução da Presente Lei, adotan do as medidas necessárias à implantação definitiva da Fundação. de
 

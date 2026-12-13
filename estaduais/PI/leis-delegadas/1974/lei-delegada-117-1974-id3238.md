@@ -17,9 +17,9 @@ baixado_em: 2026-10-13
 
 Lej → Delegada ESTADO N PRALI de 03 deabil de 1974
 
-Fixa vencimento do Coordenador da Assesso- ria Geral de Acompanhamento e Comunicação do Go- verno do Estado - AGE -, e dé outras providênci- as • GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições e com fundamento no Ato Institucional nº 8, de 02.04.69 e Resolução nº 122, de 22.03.74, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei Delegada:
+Fixa vencimento do Coordenador da Assessoria Geral de Acompanhamento e Comunicação do Governo do Estado - AGE -, e dé outras providências • GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições e com fundamento no Ato Institucional nº 8, de 02.04.69 e Resolução nº 122, de 22.03.74, da Assembléia Legislativa do Estado, faz promulgar a seguinte Lei Delegada:
 
-**Art. 1º** - É fixado em Cr$ 2.000,00 (dois mil cruzeiros) o vencimento men- sal do Coordenador da Assessoria Geral de Acompanhamento e Comunicação do Governo do Estado, ficando-lhe assegurada, mensalmente, gratificação de representação nova lor de Cr$ 3.000,00 (três mil cruzeiros).
+**Art. 1º** - É fixado em Cr$ 2.000,00 (dois mil cruzeiros) o vencimento mensal do Coordenador da Assessoria Geral de Acompanhamento e Comunicação do Governo do Estado, ficando-lhe assegurada, mensalmente, gratificação de representação nova lor de Cr$ 3.000,00 (três mil cruzeiros).
 
 **Art. 2º** - As despesas decorrentes desta Lei Delegada correrão à conta de dotação orçamentária própria.
 

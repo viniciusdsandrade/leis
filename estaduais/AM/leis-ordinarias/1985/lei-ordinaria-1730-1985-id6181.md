@@ -23,9 +23,9 @@ DISPÕE sobre o Quadro de Pessoal Estatutário da Secretária de Estado da Saúd
 
 **Art. 2º** - Os valores dos vencimentos são os estabelecidos no Anexo II desta Lei.
 
-**Art. 3º** - Os servidores estatutários lotados na Secretaria de Estado da Saúde serão enquadrados, por Decreto do Governador, nos cargos de que trata o artigo 1º, obe-decida a equivalência estabelecida no Anexo III.
+**Art. 3º** - Os servidores estatutários lotados na Secretaria de Estado da Saúde serão enquadrados, por Decreto do Governador, nos cargos de que trata o artigo 1º, obedecida a equivalência estabelecida no Anexo III.
 
-**Parágrafo único** - Efetivado o enquadramento, ficarão automaticamente extintos os cargos de que eram titulares os servidores enqua-drados.
+**Parágrafo único** - Efetivado o enquadramento, ficarão automaticamente extintos os cargos de que eram titulares os servidores enquadrados.
 
 **Art. 4º** - Os funcionários no exercício da função de Técnico de Estatística, portadores da qualificação essencial constante do Manual de Cargos da Secretaria de Estado da Saúde poderão, a critério da Administração, ser enquadrados na classe inicial da série de classes de Assistente Técnico.
 

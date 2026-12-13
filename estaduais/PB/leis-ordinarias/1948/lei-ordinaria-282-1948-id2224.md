@@ -19,9 +19,9 @@ ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOÃO PESSOA, P. B.
 
 LEI N° 282, DE 20 DE DEZEMBRO DE 1948 Cria o Serviço Estadual de Defesa Sanitaria Animal.
 
-O Presidente da Assembléia faz saber que o Po- der Legislativo do Estado decreta e promulga a seguinte Lei:
+O Presidente da Assembléia faz saber que o Poder Legislativo do Estado decreta e promulga a seguinte Lei:
 
-**Art. 18** - Fica criado o Serviço Estadual de De fesa Sanitaria Animal (SEDSA), subordinado à Secretaria da A gricultura e Obras Públicas e destinado à proteção dos reba- nhos, em cooperação com o Serviço de Defesa Sanitária Animal, do Ministério da Agricultura.
+**Art. 18** - Fica criado o Serviço Estadual de De fesa Sanitaria Animal (SEDSA), subordinado à Secretaria da A gricultura e Obras Públicas e destinado à proteção dos rebanhos, em cooperação com o Serviço de Defesa Sanitária Animal, do Ministério da Agricultura.
 
 **Art. 28** - O SEDSA. terá na cidade de Campina Gran de a sua séde, e postos auxiliares nas cidades de Guarabira, la tos, Monteiro, Itaporanga e Cajazeiras.
 

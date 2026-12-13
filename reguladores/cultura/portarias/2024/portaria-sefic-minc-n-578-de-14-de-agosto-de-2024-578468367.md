@@ -75,7 +75,7 @@ Valor Aprovado: R$ 199.749,39
 
 Prazo de Captação: 15/08/2024 à 31/12/2024
 
-Resumo do Projeto: A Proposta Cultural visa realizar uma troca de saberes e experiências artísticas através das expressões da cultura Hip Hop nas periferias do estado da Bahia, na cidade de Salvador com a presença de artistas convidados, convidadas de Fortaleza- Ceará e Belém do Pará. Com este intercâmbio buscaremos nacionalizar o acesso à cultura, fortalecendo estados do norte- nordeste com atividades formativas, apresentações e premiações em Salvador. A proposta parte da iniciativa de integrantes da Construção Nacional Hip Hop e moradores destes estados considerando nesse sentido, a presença de corpos de homens e mulheres negros e negras implicados (as) nesta mobilização.
+Resumo do Projeto: A Proposta Cultural visa realizar uma troca de saberes e experiências artísticas através das expressões da cultura Hip Hop nas periferias do estado da Bahia, na cidade de Salvador com a presença de artistas convidados, convidadas de Fortaleza- Ceará e Belém do Pará. Com este intercâmbio buscaremos nacionalizar o acesso à cultura, fortalecendo estados do norte-nordeste com atividades formativas, apresentações e premiações em Salvador. A proposta parte da iniciativa de integrantes da Construção Nacional Hip Hop e moradores destes estados considerando nesse sentido, a presença de corpos de homens e mulheres negros e negras implicados (as) nesta mobilização.
 
 246475 - Ousadia Consciente
 

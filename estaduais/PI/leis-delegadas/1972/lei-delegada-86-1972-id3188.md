@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-Lei: Delegada ESTŁDODO PLAŁY 86 de 04 de dezembro de 1942 Dá nova redação à Lei Delegada n° 80, de 16 de maio de 1972, que transforma em Au tarquia o Departamento Estadual de Trânsito' (DETRAN), dispõe sobre sua organização e da outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições e com fundamento no Ato Institucional n° 8, de 02 . de abril de 1969 e Resolução n° 114, de 21 de março de 1972, da Assembléia - Legislativa do Estado, e Considerando a necessidade de dotar o Departamento Estadual de Trân- sito de instrumento legal adequado à sua natureza jurídica de entidade autár quica; Considerando a necessidade de estabelecer uma estrutura administrati va interna mais eficiente para o bom cumprimento das finalidades do órgao, - faz promulgar a seguinte Lei Delegada:
+Lei: Delegada ESTŁDODO PLAŁY 86 de 04 de dezembro de 1942 Dá nova redação à Lei Delegada n° 80, de 16 de maio de 1972, que transforma em Au tarquia o Departamento Estadual de Trânsito' (DETRAN), dispõe sobre sua organização e da outras providências. GOVERNADOR DO ESTADO DO PIAUI No uso de suas atribuições e com fundamento no Ato Institucional n° 8, de 02 . de abril de 1969 e Resolução n° 114, de 21 de março de 1972, da Assembléia - Legislativa do Estado, e Considerando a necessidade de dotar o Departamento Estadual de Trânsito de instrumento legal adequado à sua natureza jurídica de entidade autár quica; Considerando a necessidade de estabelecer uma estrutura administrati va interna mais eficiente para o bom cumprimento das finalidades do órgao, - faz promulgar a seguinte Lei Delegada:
 
 **Art. 1°** - A leiDelegada n° 80, de 16.05.72, passa a vigorar com a se guinte redaç ao :
 
@@ -47,7 +47,7 @@ IX - Autorizar às Circunscrições Regionais de Trânsito a expedir' a Carteira
 
 X - Decidir quanto à apreensão de documentos de habilitação para dirigir veículos;
 
-XI - Arrecadar as multas aplicadas por força de infração à legis- lação de Trânsito;
+XI - Arrecadar as multas aplicadas por força de infração à legislação de Trânsito;
 
 XII - Elaborar estatística de Trânsito;
 
@@ -55,7 +55,7 @@ XIII - Representar às entidades e aos órgãos públicos, para fins de recebime
 
 XIV - Expedir Certificado de Habilitação aos diretores, instruto - res de escola de aprendizagem e examinadores de trânsito, de acordo com as instruções do Conselho Nacional de Trânsito;
 
-XV - Estabelecer modelo de livros de registro de movimento de en- trada e saída de veículos de estabelecimento onde se executarem reformas - ou recuperações, compra, venda ou desmontagem de veículos, usados ou não , e rubricá-los. CAPITULO II Da Supervisão e Controle Programático
+XV - Estabelecer modelo de livros de registro de movimento de entrada e saída de veículos de estabelecimento onde se executarem reformas - ou recuperações, compra, venda ou desmontagem de veículos, usados ou não , e rubricá-los. CAPITULO II Da Supervisão e Controle Programático
 
 **Art. 4º** - A Secretaria da Justiça e Segurança Pública exercerá ' a supervisão e o controle programático do Detran, visando a assegurar:
 
@@ -65,13 +65,13 @@ b) - a harmonia com a política e a programaçao do governo, no - setor de atua�
 
 c) a eficiência administrativa;
 
-d) a autonomia administrativa, operacional e financeira da enti- dade ;
+d) a autonomia administrativa, operacional e financeira da entidade ;
 
 **Art. 5º** - Compete à Secretaria da Justiça e Segurança Pública:
 
 I - Designar o representante da Secretaria para o Conselho de - Controle do Detran;
 
-II - Examinar os relatórios, contas, balancetes e balanços da en- tidade, submetendo-os à aprovaç ao do Governador do Estado;
+II - Examinar os relatórios, contas, balancetes e balanços da entidade, submetendo-os à aprovaç ao do Governador do Estado;
 
 III - Realizar, periodicamente, auditagem e avaliação de rendimento e de produtividade dos serviços, a acompanhar a execução do orçamento-pro - grama e da programação financeira da Autarquia;
 
@@ -117,7 +117,7 @@ II - Um representante da Secretaria da Fazenda;
 
 III - Um representante da Secretaria do Planejamento.
 
-**Art. 11** - Além das atribuições que lhe forem cometidas em regu- lamento, caberá ao Conselho de Controle exercer, permanentemente, a mais
+**Art. 11** - Além das atribuições que lhe forem cometidas em regulamento, caberá ao Conselho de Controle exercer, permanentemente, a mais
 
 ampla fiscalização sobre a administração do Detran, especialmente:
 
@@ -131,7 +131,7 @@ V - Responder às consultas feitas pelo Diretor-Geral e pelo Con selho de Coorde
 
 VI - Comunicar ao Diretor-Geral, por escrito, quaisquer irregula ridades verificadas no exame das matérias de sua competência.
 
-**Art. 12** - A Diretor-Geral terá o prazo de 10 (dez) dias, a con- tar da data da comunicação prevista no ítem anterior, para informar ao Conselho de Controle sobre as providências adotadas para sanar as irregu laridades e punir os seus responsáveis.
+**Art. 12** - A Diretor-Geral terá o prazo de 10 (dez) dias, a contar da data da comunicação prevista no ítem anterior, para informar ao Conselho de Controle sobre as providências adotadas para sanar as irregu laridades e punir os seus responsáveis.
 
 **Parágrafo único** - Na hipótese de considerar o Diretor-Geral res ponsável pelas irregularidades, o Conselho de Controle denunciará o fato diretamente ao Secretário da Justiça e Segurança Pública.
 
@@ -159,7 +159,7 @@ I - Dirigir, planejar, coordenar e controlar as atividades e a execução dos se
 
 II - Representar legalmente a Autarquia em juízo e fora dele;
 
-III - Remeter ao Conselho de Controle os balancetes mensais e ao Secretário da Justiça e Segurança Pública, no fim de cada exercício fi - nanceiro, o balanço anual, acompanhado de relatório e documentos julga - dos necessários à prestação de contas junto ao Tribunal de Contas do Es- tado;
+III - Remeter ao Conselho de Controle os balancetes mensais e ao Secretário da Justiça e Segurança Pública, no fim de cada exercício fi - nanceiro, o balanço anual, acompanhado de relatório e documentos julga - dos necessários à prestação de contas junto ao Tribunal de Contas do Estado;
 
 IV - Encaminhar e submeter à apreciação do Conselho de Coordenaę ção Administrativa as propostas orçamentárias e de programação financeira bem como as matérias de sua competência e outros assuntos que julgar con veniente;
 
@@ -171,9 +171,9 @@ VII - Presidir as reuniões do Conselho de Coordenação Administrati va e compa
 
 VIII - Admitir e dispensar servidores sujatos ao regime da legis‡ lação trabalhista, aplicando-lhes penalidades e decidindo sobre quais - quer questões pertinentes à relação de emprego;
 
-IX - Nomear os ocupantes de cargos em comissão e designar servi- dores para funções gratificadas;
+IX - Nomear os ocupantes de cargos em comissão e designar servidores para funções gratificadas;
 
-X - Delegar atribuições, de acordo com o que dispuser o regula- mento;
+X - Delegar atribuições, de acordo com o que dispuser o regulamento;
 
 XI - Baixar normas e instruções relativas ao funcionamento dos órgãos executivos e de assessoramento.
 
@@ -185,7 +185,7 @@ XI - Baixar normas e instruções relativas ao funcionamento dos órgãos execut
 
 **Art. 20** - As Diretorias Especializadas compreendem uma Diretoria Técnica e uma Diretoria Administrativa.
 
-**Parágrafo único** - Os Diretores das Diretorias Especializadas se rão nomeados pelo Diretor-Geral, dentre pessoas de reconhecida capacida- de, tendo os seus nomes previamente aprovados pelo Governador do Estado. Sub-Seção I Da Diretoria Técnica
+**Parágrafo único** - Os Diretores das Diretorias Especializadas se rão nomeados pelo Diretor-Geral, dentre pessoas de reconhecida capacidade, tendo os seus nomes previamente aprovados pelo Governador do Estado. Sub-Seção I Da Diretoria Técnica
 
 **Art. 21** - Compete à Diretoria Técnica:
 
@@ -281,7 +281,7 @@ j) Outras rendas eventuais ou extraordinárias que, por dispo sição legal ou p
 
 CAPITULO VI DO PESSOAL
 
-**Art. 31** - O pessoal da Autarquia será admitido mediante con- curso ou contrato, e reger-se-á pelas normas da legislação trabalhis- ta.
+**Art. 31** - O pessoal da Autarquia será admitido mediante concurso ou contrato, e reger-se-á pelas normas da legislação trabalhista.
 
 **§ 1º** - A admissão do pessoal, entretanto, dependera de aprova ção dos candidatos inscritos em exame seletivo de provas e títulos, ou de provas de caráter público, nos termos das instruções baixadas pelo Conselho de Coordenação Administrativa.
 
@@ -295,7 +295,7 @@ DA JUNTA ADMINISTRATIVA DE RECURSOS DE INFRAÇÕES
 
 **Art. 34** - Fica criada junto ao Detran a Junta Administrativa de Recursos de Infração (JARI), nos termos dos arts. 112 e 115 da Lei n° 5.108, de 21.09.66 (Código Nacional de Trânsito), combinado com a Resolu ção n° 408/68 do Conselho Nacional de Trânsito:
 
-**Parágrafo único** - Funcionará no Detran a Junta Administrati- va de Recursos de Infrações (JARI), composta de 3 (três) membros, com su plentes em igual número», todos com 1 (um) ano de mandato, designados pe lo Governador do Estado, e representarão, respectivamente, o Conselho Es tadual de Trânsito, o Detran e os condutores de veículos.
+**Parágrafo único** - Funcionará no Detran a Junta Administrativa de Recursos de Infrações (JARI), composta de 3 (três) membros, com su plentes em igual número», todos com 1 (um) ano de mandato, designados pe lo Governador do Estado, e representarão, respectivamente, o Conselho Es tadual de Trânsito, o Detran e os condutores de veículos.
 
 **Art. 35** - O Presidenteda Junta Administrativa de Recursos de Infrações (JARI) será o representante do Conselho Estadual de Trânsito.
 
@@ -321,7 +321,7 @@ DA JUNTA ADMINISTRATIVA DE RECURSOS DE INFRAÇÕES
 
 **Art. 43** - Ficam transferidas para a Autarquia instituída nes ta Lei todas as dotações arribuídas no vigente orçamento do Estado ao De partamento Estadual de Trânsito (Detran).
 
-**Art. 44** - O Detran gozará de todas as prerrogativas e direi- tos assegurados à Fazenda Pública Estadual.
+**Art. 44** - O Detran gozará de todas as prerrogativas e direitos assegurados à Fazenda Pública Estadual.
 
 **Parágrafo único** - Para as causas judiciais em que for parte' o Detran, será competente o Foro dos Feitos da Fazenda Estadual.
 
@@ -331,11 +331,11 @@ DA JUNTA ADMINISTRATIVA DE RECURSOS DE INFRAÇÕES
 
 **Art. 47** - O Detran poderá cobrar taxas e emolumentos de acordo com, a tabela a ser fixada por ato do Diretor-Geral, na forma da legislação federal vigente.
 
-**Art. 48** - Aos infratores da Legislação de Trânsito serão aplicadas as normas processuais de que tratam a Lei Federal n° 5.108, de 21.09.1966 (Có- digo Nacional de Trânsito) e o Decreto n° 62.127, de 16.01.1968 (Regulamento - do Código Nacional de Trânsito).
+**Art. 48** - Aos infratores da Legislação de Trânsito serão aplicadas as normas processuais de que tratam a Lei Federal n° 5.108, de 21.09.1966 (Código Nacional de Trânsito) e o Decreto n° 62.127, de 16.01.1968 (Regulamento - do Código Nacional de Trânsito).
 
-**Art. 49** - Dentro do prazo de 180 dias, a contar da publicação des- ta Lei, o Governador do Estado, por Decreto, expedirá o Regulamento do Detran' e da Junta Administrativa de Recursos de Infrações (JARI).
+**Art. 49** - Dentro do prazo de 180 dias, a contar da publicação desta Lei, o Governador do Estado, por Decreto, expedirá o Regulamento do Detran' e da Junta Administrativa de Recursos de Infrações (JARI).
 
-**Art. 50** - Esta Lei Delegada entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 04 de dezemb de 1972. tote
+**Art. 50** - Esta Lei Delegada entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 04 de dezemb de 1972. tote
 
 **Art. 45** - A Polícia Militar do Piauí prestará efetiva colaboraçao ao Detran nos serviços do policiamento e orientação de Trânsito, na forma da legislação vigente.
 
@@ -343,8 +343,8 @@ DA JUNTA ADMINISTRATIVA DE RECURSOS DE INFRAÇÕES
 
 **Art. 47** - O Detran poderá cobrar taxas e emolumentos de acordo com, a tabela a ser fixada por ato do Diretor-Geral, na forma da legislação federal vigente.
 
-**Art. 48** - Aos infratores da Legislação de Trânsito serão aplicadas as normas processuais de que tratam a Lei Federal n° 5.108, de 21.09.1966 (Có- digo Nacional de Trânsito) e o Decreto n° 62.127, de 16.01.1968 (Regulamento - do Código Nacional de Trânsito).
+**Art. 48** - Aos infratores da Legislação de Trânsito serão aplicadas as normas processuais de que tratam a Lei Federal n° 5.108, de 21.09.1966 (Código Nacional de Trânsito) e o Decreto n° 62.127, de 16.01.1968 (Regulamento - do Código Nacional de Trânsito).
 
-**Art. 49** - Dentro do prazo de 180 dias, a contar da publicação des- ta Lei, o Governador do Estado, por Decreto, expedirá o Regulamento do Detran' e da Junta Administrativa de Recursos de Infrações (JARI).
+**Art. 49** - Dentro do prazo de 180 dias, a contar da publicação desta Lei, o Governador do Estado, por Decreto, expedirá o Regulamento do Detran' e da Junta Administrativa de Recursos de Infrações (JARI).
 
-**Art. 50** - Esta Lei Delegada entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 04 de dezembr de 1972. lote
+**Art. 50** - Esta Lei Delegada entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DO PIAUI, em Teresina, 04 de dezembr de 1972. lote

@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 3072 , de 10 de de 1963 Setembro Dispõe sôbre a or ganização e funcionamento do Tri bunal de Justiça e dá outras pro- vidências.
+LEI N.° 3072 , de 10 de de 1963 Setembro Dispõe sôbre a or ganização e funcionamento do Tri bunal de Justiça e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA! Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
@@ -83,6 +83,6 @@ Art. 9ọ - O Desembargador que se afastar do exercício, por qualquer motivo, s
 
 **§ 2º** - A substituição de Desembargador impedido ou susei to será feita na conformidade do disposto no Regimento Interno do Tribunal.
 
-**Art. 10** - Fica extinta a função de Desembargador Correge dor Geral da Justiça, competindo ao Juiz Corregedor a Correição das Comar- cas da Capital e de Campina Grande, sem prejuizo de suas demais atribuições.
+**Art. 10** - Fica extinta a função de Desembargador Correge dor Geral da Justiça, competindo ao Juiz Corregedor a Correição das Comarcas da Capital e de Campina Grande, sem prejuizo de suas demais atribuições.
 
 **Art. 11** - A presente Lei entrará em vigor trinta (30) dias após a sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Setembro de 1963; 759 da Proclamação da República. Anitre Fadalha

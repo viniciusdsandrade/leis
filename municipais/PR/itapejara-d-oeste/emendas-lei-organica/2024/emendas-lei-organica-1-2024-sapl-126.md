@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.itapejaradoeste.pr.leg.br/norma/126"
 fonte_texto: "https://sapl.itapejaradoeste.pr.leg.br/media/sapl/public/normajuridica/2024/126/lo_-_redacao_final_para_publicacao_11-06-2024_1.pdf"
 sha256_fonte: "900d0be4e038f45affaa8de17ae203c38a6b35edf330fabfcd849f3873c8061c"
-sha256_texto: "b858cbac4c20396e61a13f840745fb8b675a3207126d71a6890f6759fe662825"
+sha256_texto: "06382f88c1ca025090ecb3faa586ecefc12876c6cd46cb972e747f0e2ff10087"
 baixado_em: "2026-10-15"
 ---
 
@@ -359,7 +359,7 @@ III - enviá-lo a menor em relação à proporção fixada na Lei Orçamentária
 
 ##### SEÇÃO III DA MESA
 
-**Art. 35.** No dia seguinte à sessão de instalação, os vereadores reunir-se-ão sob a presidência do mais votado entre os presentes, e presente a maioria absoluta, elegerão os componentes da mesa, por votação nominal e aberta e maioria absoluta de votos, considerando- se automaticamente empossados os eleitos.
+**Art. 35.** No dia seguinte à sessão de instalação, os vereadores reunir-se-ão sob a presidência do mais votado entre os presentes, e presente a maioria absoluta, elegerão os componentes da mesa, por votação nominal e aberta e maioria absoluta de votos, considerando-se automaticamente empossados os eleitos.
 
 **§ 1°** Se nenhum candidato obtiver maioria absoluta, proceder-se-á imediatamente, a novo escrutínio, no qual considerar-se-á eleito o mais votado ou no caso de empate o mais idoso.
 
@@ -2001,7 +2001,7 @@ V – atendimento ao educando, no ensino fundamental, através de programas supl
 
 **Art. 174.** O município, sempre que for possível, suprirá a merenda escolar, quando esta faltar ou for insuficiente, em todas as escolas da rede pública municipal;
 
-**Art. 175.** Compete ao município recensear os educandos no ensino fundamental, fazer- lhe a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola.
+**Art. 175.** Compete ao município recensear os educandos no ensino fundamental, fazer-lhe a chamada e zelar, junto aos pais ou responsáveis, pela frequência à escola.
 
 **Art. 176.** O ensino é livre à iniciativa privada atendidas as seguintes condições:
 
@@ -2155,7 +2155,7 @@ IV - conjugação de esforços com o executivo para a obtenção de canais de ra
 
 **§ 3°** as pessoas físicas ou jurídicas que exerçam atividades, poluidoras terão, definidos em lei estadual, as responsabilidades e as medidas a serem adotadas com os resíduos por elas produzidos, e obrigado sobre pena suspensão do licenciamento a cumprir as diretrizes estabelecidas pelo órgão competente na forma da lei.
 
-**Art. 196.** O sistema municipal de defesa do meio ambiente, na forma da lei, encarregar- se-á da elaboração e execução da política local de preservação ambiental.
+**Art. 196.** O sistema municipal de defesa do meio ambiente, na forma da lei, encarregar-se-á da elaboração e execução da política local de preservação ambiental.
 
 **Parágrafo único.** Integram o sistema a que se refere o caput deste artigo:
 

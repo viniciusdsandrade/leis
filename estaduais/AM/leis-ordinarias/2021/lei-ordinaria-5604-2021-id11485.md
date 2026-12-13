@@ -177,7 +177,7 @@ proceder, no mínimo, anualmente, através da Imprensa Oficial, a chamamento pú
 
 **Art. 20.** A ARSAM estabelecerá a regulamentação econômica do SPTHI na qual estejam contemplados, dentre outros aspectos, as metodologias de apropriação dos custos dos serviços, da apropriação dos resultados da produtividade, do cálculo das tarifas, da remuneração dos operadores e a definição dos níveis, índices balizadores e periodicidade das revisões e dos reajustes tarifários.
 
-**§ 1.º** As tarifas do SPTHI serão calculadas segundo metodologias e técnicas estabelecidas pela ARSAM, assegurado o equilíbrio econômico-financeiro da atividade, levando- se em conta o custo do serviço, o poder aquisitivo dos usuários, a manutenção dos níveis de qualidade de serviço estipulados para as linhas, e a expansão e o melhoramento dos serviços.
+**§ 1.º** As tarifas do SPTHI serão calculadas segundo metodologias e técnicas estabelecidas pela ARSAM, assegurado o equilíbrio econômico-financeiro da atividade, levando-se em conta o custo do serviço, o poder aquisitivo dos usuários, a manutenção dos níveis de qualidade de serviço estipulados para as linhas, e a expansão e o melhoramento dos serviços.
 
 **§ 2.º** O valor fixado para a tarifa deverá ser devidamente respeitado, assim como o cumprimento da periodicidade dos reajustes e revisões tarifárias.
 

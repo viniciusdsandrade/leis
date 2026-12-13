@@ -25,9 +25,9 @@ O Governador do Estado da Paraíba; Faço saber que o Poder Legislativo decreta 
 
 **Art. 22** - A remuneração da professora substi tuta correspondera a um terço (1/3) da que percebe a titular, quan do esta se afastar do cargo com vencimentos integrais, por moti vo de licença para tratamento de saúde, 11cença prêmio, ou co - missão em outro serviço, no interêsse da administração.
 
-**§ 1°** - Será integral o pagamento à professo- ra substituta, sempre que a titular se afastar do cargo sem ven cimentos.
+**§ 1°** - Será integral o pagamento à professora substituta, sempre que a titular se afastar do cargo sem ven cimentos.
 
-**§ 29** - Conceder-se-á um terço (1/3) dos ven- cimentos do cargo à professora, titular ou substituta, que, em regime de acumulação, fôr designada para reger outra cadeira, em horário compatível com o de sua classe.
+**§ 29** - Conceder-se-á um terço (1/3) dos vencimentos do cargo à professora, titular ou substituta, que, em regime de acumulação, fôr designada para reger outra cadeira, em horário compatível com o de sua classe.
 
 **Art. 3°** - Fica o Poder Executivo autorizado a abrir o crédito especial de @$ 250.000,00 (duzentos e cinquenta
 

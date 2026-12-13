@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DA PARAIBA SECRETARIA DA ASSEMBLÉIA LEGISLATIVA JOAO PEBEDA, P.B.
 
-LEI N° 172, DE 5 DE NOVEMBRO DE 1948 Concede pensão a D. Ade- lina Bezerra Cavalcanti. rO Presidente da Assembléia faz saber que • Poder Legislativo do Estado decreta e promulga a seguinte Lei&"
+LEI N° 172, DE 5 DE NOVEMBRO DE 1948 Concede pensão a D. Adelina Bezerra Cavalcanti. rO Presidente da Assembléia faz saber que • Poder Legislativo do Estado decreta e promulga a seguinte Lei&"
 
 **Art. 18** - Fica concedida a D. Adelina Bezer ra Cavalcanti uma pensão mensal de trezentos cruzeiros.... ( ($ 300,00).
 
-**Art. 28** - 0 Poder Executivo abriré o crédi- to especial necessário ao atendimento da presente Lei, no corrente exercicio.
+**Art. 28** - 0 Poder Executivo abriré o crédito especial necessário ao atendimento da presente Lei, no corrente exercicio.
 
 **Art. 38** - A presente Lei entrara em vigor na data de sua publicação, revogadas as disposições em contra rio• Paço da Assembleia Legislativa do Estado da Paraíba, em 5 de Novembro de 1948. Priodidiro bant, PRESIDENTE Joel islane ente 10 SECRETARIO emitzenatavakane 28 SECRETARI
 

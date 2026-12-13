@@ -21,6 +21,6 @@ O GOVERNADOR DO ESTADO DE RONDÔNIA: Faço saber que a Assembleia Legislativa de
 
 **Art. 1º.** O parágrafo único do artigo 4° da Lei n° 3.507, de 3 de fevereiro de 2015, passa a vigorar com a seguinte redação: "Art. 4°
 
-**Parágrafo único.** O estudante fará jus à bolsa de estágio com valor correspondente a R$ 1.100,00 (um mil e cem reais) para nível superior, e R$ 900,00 (novecentos reais) para nível médio, auxílio- transporte e recesso anual de 30 (trinta) dias a ser gozado preferencialmente durante as férias, sem prejuízo da bolsa que se destina a ajuda de custoạ
+**Parágrafo único.** O estudante fará jus à bolsa de estágio com valor correspondente a R$ 1.100,00 (um mil e cem reais) para nível superior, e R$ 900,00 (novecentos reais) para nível médio, auxílio-transporte e recesso anual de 30 (trinta) dias a ser gozado preferencialmente durante as férias, sem prejuízo da bolsa que se destina a ajuda de custoạ
 
 **Art. 2°.** Esta Lei entra em vigor na data de sua publicação. Palácio do Governo do Estado de Rondônia, em 14 de dezembro de 2017, 130° da República. CONFÚCIO AIRES MOURA Governador

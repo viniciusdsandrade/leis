@@ -21,7 +21,7 @@ LEI N.º 3.594, , de 15 de de 1969 setembro Dispõe sôbre ratificação de atos
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei :
 
-**Art. 1º** - Ficam ratificados os atos do Governador do Estado e Secretário das Finanças praticados en decorrência da lei n° 3.132, de 31 de de- zembro de 1963, especialmente os consubstanciados nos Decretos 3.785, de 18.01. 65, 4.014, de 02.12.65, 4.147, de 04.03.66 e 4.286, de 06.12.66.
+**Art. 1º** - Ficam ratificados os atos do Governador do Estado e Secretário das Finanças praticados en decorrência da lei n° 3.132, de 31 de dezembro de 1963, especialmente os consubstanciados nos Decretos 3.785, de 18.01. 65, 4.014, de 02.12.65, 4.147, de 04.03.66 e 4.286, de 06.12.66.
 
 **Art. 2º** - O Chefe do Executivo e o Secretário das Finanças po derão delegar poderes especiais a terceiros para o fim expresso de, em seus no- nes, assinar apolices que o Estado da Paraíba venha a caucionar junto ao Banco do Nordeste do Brasil S/A., por conta do empréstimo 30/TF/BR, concedido ao Sa - neamento de Campina Grande S. A. (SANESA), com a interveniência do Estado, no valor de US$ 2,179,793.60 (dois milhões, cento e setenta e nove mil, setecentos e noventa e três dólares e sessenta centavos).
 

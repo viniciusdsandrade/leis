@@ -17,15 +17,15 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.691 , de 7 de julho de 19 72 Reajusta os vencimentos dos oficiais e praças da Polícia Militar do Esta- do e dá outras providências.
+LEI N.° 3.691 , de 7 de julho de 19 72 Reajusta os vencimentos dos oficiais e praças da Polícia Militar do Estado e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - É concedido aos servidores militares, a- tivos e reformados, reajustamento em seus vencimentos, de acordo ' com os valores constantes do Anexo Unico desta Lei.
+**Art. 12** - É concedido aos servidores militares, ativos e reformados, reajustamento em seus vencimentos, de acordo ' com os valores constantes do Anexo Unico desta Lei.
 
-**Art. 2º** - E fixado em 15% (quinze por cento) o va- lor da gratificação de fardamento, atribuída aos oficiais e praças da ativa, enquanto que a gratificação de aquartelamento deferida ' aos oficiais da ativa fica estabelecida em 15% (quinze por cento ) e a etapa de alimentação dos praças em 50% (cincoenta por cento) , tudo calculado sobre os níveis de vencimentos resultantes desta lei.
+**Art. 2º** - E fixado em 15% (quinze por cento) o valor da gratificação de fardamento, atribuída aos oficiais e praças da ativa, enquanto que a gratificação de aquartelamento deferida ' aos oficiais da ativa fica estabelecida em 15% (quinze por cento ) e a etapa de alimentação dos praças em 50% (cincoenta por cento) , tudo calculado sobre os níveis de vencimentos resultantes desta lei.
 
-**Art. 30** - E atribuída uma gratificação de represen tação ao oficial que exercer a função de comandante nos batalhões' da Polícia Militar e Corpo de Bombeiro, correspondente a 20% (vin- te por cento) do valor do vencimento base fixado para o posto de coronel.
+**Art. 30** - E atribuída uma gratificação de represen tação ao oficial que exercer a função de comandante nos batalhões' da Polícia Militar e Corpo de Bombeiro, correspondente a 20% (vinte por cento) do valor do vencimento base fixado para o posto de coronel.
 
 - 9 07 72 OIlmeida
 
@@ -35,7 +35,7 @@ O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e
 
 **Art. 52** - Nos cálculos decorrentes da aplicação' desta Lei serão desprezadas as frações de cruzeiro, inclusive em relação às gratificações, vantagens e adicionais calculados com base no vencimento ou salário.
 
-**Art. 62** - Para atender à despesa decorrente des- ta Lei o Poder Executivo fica autorizado a abrir crédito suple - mentar até a importância de € 2.400.000,00 (dois milhões e qua - trocentos mil cruzeiros) para reforço das dotações próprias do orçamento vigente. Parágrafo Unico - Os recursos necessários para a suplementação de que trata este artigo serão indicados nos res - pectivos Decretos.
+**Art. 62** - Para atender à despesa decorrente desta Lei o Poder Executivo fica autorizado a abrir crédito suple - mentar até a importância de € 2.400.000,00 (dois milhões e qua - trocentos mil cruzeiros) para reforço das dotações próprias do orçamento vigente. Parágrafo Unico - Os recursos necessários para a suplementação de que trata este artigo serão indicados nos res - pectivos Decretos.
 
 **Art. 79** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em João Pessoa, 7 de julho de 1972, 842 da Proclamação da República.
 

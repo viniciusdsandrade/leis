@@ -49,7 +49,7 @@ III – mesorregião: uma subdivisão dos estados brasileiros que congrega diver
 
 IV – microrregião: um agrupamento de municípios limítrofes, para integrar a organização, o planejamento e a execução de funções públicas de interesse comum, criado mediante Lei Complementar.
 
-**Parágrafo único.** Nos processos licitatórios realizados nos termos desta Lei, admite- se a adoção de outro critério distinto para delimitação do âmbito local e regional, justificadamente, em edital, desde que previstos em regulamento específico do órgão ou entidade contratante e que atenda aos objetivos previstos no art. 3.º desta Lei.
+**Parágrafo único.** Nos processos licitatórios realizados nos termos desta Lei, admite-se a adoção de outro critério distinto para delimitação do âmbito local e regional, justificadamente, em edital, desde que previstos em regulamento específico do órgão ou entidade contratante e que atenda aos objetivos previstos no art. 3.º desta Lei.
 
 **Art. 5.º** Para os fins de aplicação do disposto desta lei, aplicam-se as seguintes regras de enquadramento às Microempresas (ME), Empresas de Pequeno Porte (EPP), Sociedades Cooperativas, Agricultores Familiares, Produtores Rurais pessoa física e Microempreendedores Individuais (MEI):
 

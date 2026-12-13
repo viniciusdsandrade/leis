@@ -721,7 +721,7 @@ XII - Corpo Musical.
 
 § 4o O CFAO é responsável pela pesquisa científica, execução e coordenação do planejamento pedagógico dos cursos de formação, habilitação e aperfeiçoamento de oficiais, através dos cursos de graduação e pós-graduação stricto-sensu ou lato-sensu.
 
-§ 5o O CFAP é responsável pela formação, habilitação e aperfeiçoamento de praças, através dos cursos de educação tecnológica de graduação e pós- graduação, bem como, dos cursos de educação técnica de nível médio.
+§ 5o O CFAP é responsável pela formação, habilitação e aperfeiçoamento de praças, através dos cursos de educação tecnológica de graduação e pós-graduação, bem como, dos cursos de educação técnica de nível médio.
 
 **§ 6°** O Museu do Soldado do Fogo é o centro histórico e cultural da Corporação, sendo responsável pela preservação da história e da cultura bombeiro militar, integrando-se aos órgãos de preservação histórica do Estado e com a sociedade.
 

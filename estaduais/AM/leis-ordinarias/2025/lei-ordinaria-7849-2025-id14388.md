@@ -123,7 +123,7 @@ VI – cultura;
 
 VII – secretaria institucional que desenvolva política de atendimento à criança e ao adolescente no Estado do Amazonas;
 
-**§ 3º** A representação da sociedade civil no CEDCA/AM, diferentemente da representação governamental, não poderá ser previamente estabelecida, devendo submeter- se periodicamente ao processo de escolha realizado conforme as diretrizes do FEDCA/AM.
+**§ 3º** A representação da sociedade civil no CEDCA/AM, diferentemente da representação governamental, não poderá ser previamente estabelecida, devendo submeter-se periodicamente ao processo de escolha realizado conforme as diretrizes do FEDCA/AM.
 
 **Art. 6º** Os membros governamentais do CEDCA/AM serão designados por ato do Governador do Estado do Amazonas, levando em consideração o compromisso assumido para uma prática ética, que atenda às exigências dos saberes associados às políticas de acompanhamento, avaliação, controle e deliberação das ações públicas de promoção e defesa desenvolvidas pelo Sistema de Garantia de Direitos Humanos da Criança e do Adolescente, para mandato de quatro anos e empossados.
 

@@ -131,7 +131,7 @@ IV - vencimento da GRU.
 
 ##### Seção I — Das viagens internacionais
 
-**Art. 13.** O afastamento do país para aperfeiçoamento, realizado em virtude de participação em cursos, seminários, encontros, licença para capacitação ou eventos assemelhados, deverá ser efetivado observando- se as determinações contidas em norma específica.
+**Art. 13.** O afastamento do país para aperfeiçoamento, realizado em virtude de participação em cursos, seminários, encontros, licença para capacitação ou eventos assemelhados, deverá ser efetivado observando-se as determinações contidas em norma específica.
 
 **Art. 14.** O afastamento do país poderá ser concedido apenas a 1 (um) proposto para cada evento.
 

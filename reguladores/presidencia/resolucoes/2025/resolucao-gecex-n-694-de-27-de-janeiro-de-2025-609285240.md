@@ -1309,7 +1309,7 @@ Combinações de máquinas para montagem automática de talões de pneus, compos
 
 907
 
-Máquinas semiautomáticas para confecção de pneus verdes (pneus semi- acabados), para produção de pneus com diâmetros de talão compreendidos entre 12 e 24 polegadas, dotadas de: estação para junção de flancos (paredes laterais), "liner" e "innerliner" (mantas de borracha para vedação), bordos têxteis ou metálicos, lonas, enchimentos, frisos ou frisos com enchimento; estação para junção da primeira e segunda cinturas, bandina e banda de rodagem; dispositivo de descarga de pneus verdes; com controle lógico programável (CLP).
+Máquinas semiautomáticas para confecção de pneus verdes (pneus semi-acabados), para produção de pneus com diâmetros de talão compreendidos entre 12 e 24 polegadas, dotadas de: estação para junção de flancos (paredes laterais), "liner" e "innerliner" (mantas de borracha para vedação), bordos têxteis ou metálicos, lonas, enchimentos, frisos ou frisos com enchimento; estação para junção da primeira e segunda cinturas, bandina e banda de rodagem; dispositivo de descarga de pneus verdes; com controle lógico programável (CLP).
 
 8477.80.90
 

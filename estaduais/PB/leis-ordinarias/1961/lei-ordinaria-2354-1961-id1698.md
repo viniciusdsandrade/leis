@@ -19,7 +19,7 @@ GOVERNO DA PARAÍBA
 
 LEI N. 2.354 de 23 de Setembro de 19 61 Autoriza o Chefe do Executi vo a elevar pensão.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decrete e eu san- ciono a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decrete e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Pica o Chefe do Executivo autorizado a ele var de ià 3.000,00 (três mil cruzeiros) para (r 4.000,00 (quatro mil cruzeiros) a pensão nensal concedida a Fulina de Farias Ra mos, viúva do ex-servidor público do Estado, Heronides Ramos.
 

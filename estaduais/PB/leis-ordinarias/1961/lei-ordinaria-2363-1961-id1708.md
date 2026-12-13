@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA de 19 51.
 
-LEI N.3.303, de 23 de SetembrO Autoriza o Govêrno do Estado a elevar pensão de d. Haria Anólia Pe- reira Coêlho e dá outr s providencias. • Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
+LEI N.3.303, de 23 de SetembrO Autoriza o Govêrno do Estado a elevar pensão de d. Haria Anólia Pereira Coêlho e dá outr s providencias. • Governador do Estado da Paraíba: Paço saber que o Poder Legislativo decreta e eu sancio no a seguinte Lei:
 
-**Art. 1º** - Pice o Govêrno do Estado autorizado a elevar para 092.000,00(âcis mil cruzeiros) mensais a atual pensão con- cedida a d. Laria Amilia Poreira Coêlho, viúva do ex-funcioná - rio estadual dr. Leonel da Costa Coêlho. Ari. 2º - Fica o Chefe do Executivo autorizado a abrir o crédito necessário ao cumprimento da presente Lei.
+**Art. 1º** - Pice o Govêrno do Estado autorizado a elevar para 092.000,00(âcis mil cruzeiros) mensais a atual pensão concedida a d. Laria Amilia Poreira Coêlho, viúva do ex-funcioná - rio estadual dr. Leonel da Costa Coêlho. Ari. 2º - Fica o Chefe do Executivo autorizado a abrir o crédito necessário ao cumprimento da presente Lei.
 
-**Art. 3º** - Este Lei entrará en vigor na dita de sua pu- blicação, revogadas as disposições em contrário. Polício do Govêrno do Estaco da Paraíba, en Joao Pessoa, de setembro de 1061; 728 da Proclamação da Repíblica.
+**Art. 3º** - Este Lei entrará en vigor na dita de sua publicação, revogadas as disposições em contrário. Polício do Govêrno do Estaco da Paraíba, en Joao Pessoa, de setembro de 1061; 728 da Proclamação da Repíblica.
 
 чин
 

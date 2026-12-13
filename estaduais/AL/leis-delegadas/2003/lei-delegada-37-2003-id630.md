@@ -43,7 +43,7 @@ V – a realização da contabilidade geral do Fundo, com obediência da legisla
 
 VI – a ordenação de empenhos e autorizações de despesas à conta do Fundo;
 
-VII – a apresentação ao Conselho Estadual de Educação Profissional - CEEP, sempre que este solicitar ou sempre que necessário, de análise e avaliação da situação econômico- financeira do Fundo;
+VII – a apresentação ao Conselho Estadual de Educação Profissional - CEEP, sempre que este solicitar ou sempre que necessário, de análise e avaliação da situação econômico-financeira do Fundo;
 
 VIII – o encaminhamento ao Tribunal de Contas do Estado da contabilidade geral e das demonstrações financeiras do Fundo; e
 

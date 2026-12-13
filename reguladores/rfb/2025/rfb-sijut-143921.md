@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/143921
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/143921/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "143921"
-sha256_texto: "66448b3b3f1543d1354c017976aaf222c95200591290b080bb5fe4651a9e0076"
+sha256_texto: "a5e06873fee8ed61bb092ee9f195efed319643d2be6db79ed2532640c2b1ab1f"
 baixado_em: "2026-10-16"
 ---
 # Solução de Consulta Cosit nº 98077, de 27 de março de 2025
@@ -91,7 +91,7 @@ Pastelaria:Conjunto de bolos, doces ou outras iguarias doces ou salgadas feitas 
 
 1905.90.10 Pão de forma 1905.90.20 Bolachas e biscoitos 1905.90.90 Outros
 
-21. Por não corresponder aos textos anteriores, a preparação alimentícia em exame classifica- se no item NCM 1905.90.90, em consonância com a RGC 1, que corresponde ao seu código NCM/SH. 22. O código NCM/SH 1905.90.90 possui o seguinte Ex do IPI: 01 Pão do tipo comum
+21. Por não corresponder aos textos anteriores, a preparação alimentícia em exame classifica-se no item NCM 1905.90.90, em consonância com a RGC 1, que corresponde ao seu código NCM/SH. 22. O código NCM/SH 1905.90.90 possui o seguinte Ex do IPI: 01 Pão do tipo comum
 
 23. Concluímos que a preparação alimentícia conhecida como “joelho” não se enquadra no Ex 01 da Tipi, associado ao código NCM/SH 1905.90.90.
 

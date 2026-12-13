@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 LEI N.0 5.383 , de 30 de janeiro de 1991
 
-Reconhece de Utilidade Públi- ca a Central de Serviços de Alcoo- licos Anônimos, com sede a rua Pa- dre Azevedo 409 lQ andar - João Pessoa- Pb.
+Reconhece de Utilidade Pública a Central de Serviços de Alcoo- licos Anônimos, com sede a rua Padre Azevedo 409 lQ andar - João Pessoa- Pb.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o P o d e r L e g i s l a ti v o decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecida de utilidade pública a Central de Serviço de Alcoolicos Anônimos, com sede a cidade de João Pessoa, neste Esta- do.
+Art. lQ - Fica reconhecida de utilidade pública a Central de Serviço de Alcoolicos Anônimos, com sede a cidade de João Pessoa, neste Estado.
 
-Art. 2Q - Esta Lei entra em vigor na data de sua pu- blicação.
+Art. 2Q - Esta Lei entra em vigor na data de sua publicação.
 
 Art. 3Q - Revogam-se as disposições em contrário.
 

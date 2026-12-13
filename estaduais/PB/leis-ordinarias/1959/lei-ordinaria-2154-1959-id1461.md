@@ -21,7 +21,7 @@ LEI N. 2.154 de 10 de Setembro de 19 59 Autoriza o Poder Executi vo a abrir cred
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se guinte Lei:
 
-**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial até a importância de Q$ 1.000.000,00 (hum milhão de cruzeiros), pa- ra atender, no corrente exercicio, aos encargos criados pela Lei nº 2,067, de 29 de Abril de 1959 - Lei de Organização Judiciária do Estado.
+**Art. 1º** - Fica o Poder Executivo autorizado a abrir o crédito especial até a importância de Q$ 1.000.000,00 (hum milhão de cruzeiros), para atender, no corrente exercicio, aos encargos criados pela Lei nº 2,067, de 29 de Abril de 1959 - Lei de Organização Judiciária do Estado.
 
 **Art. 2º** - A presente Lei tera vigor na data de sua publica - ção, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em João Pessoa, 10 de Setembro de 1959, 71º da Proclamação da República. Pré demoni e para
 

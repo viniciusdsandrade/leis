@@ -23,7 +23,7 @@ peciais sobre transferência "ex- 01. 96ŚŘś oficio" para Reserva Remunerada e
 
 O Governador de Estado do Piauí FAÇO saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - As promoções, em condições especiais dos Policiais Militares da Polícia Militar do Piauí, bem como as transfe- rências "ex-ofício" para a Reserva Remunerada, terão por base os anos de serviço, tempo de efetivo serviço e o tempo de permanência no posto ou na graduação.
+**Art. 1º** - As promoções, em condições especiais dos Policiais Militares da Polícia Militar do Piauí, bem como as transferências "ex-ofício" para a Reserva Remunerada, terão por base os anos de serviço, tempo de efetivo serviço e o tempo de permanência no posto ou na graduação.
 
 **Art. 2º** - Ao Subtenente PM ou BM será concedido, em condições especiais, o direito à promoção ao posto imediatamente superior, desde que tenha ultrapassado trinta anos de serviço, dois dos quais naquela graduação.
 
@@ -35,7 +35,7 @@ Der. Off.:sl a- peciais sobre transferência "ex- Tata: 19: 01 96 oficio" para R
 
 O Governador do Estado do Piauí FAÇO saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - As promoções, em condições especiais dos Policiais Militares da Polícia Militar do Piauí, bem como as transfe- rências "ex-ofício" para a Reserva Remunerada, terão por base os anos de serviço, tempo de efetivo serviço e o tempo de permanência no posto ou na graduação.
+**Art. 1º** - As promoções, em condições especiais dos Policiais Militares da Polícia Militar do Piauí, bem como as transferências "ex-ofício" para a Reserva Remunerada, terão por base os anos de serviço, tempo de efetivo serviço e o tempo de permanência no posto ou na graduação.
 
 **Art. 2º** - Ao Subtenente PM ou BM será concedido, em condições especiais, o direito à promoção ao posto imediatamente superior, desde que tenha ultrapassado trinta anos de serviço, dois dos quais naquela graduação.
 
@@ -45,11 +45,11 @@ O Governador do Estado do Piauí FAÇO saber que o Poder Legislativo decreta e e
 
 LEI COMPLEMENTAR N° 7 FL. 02
 
-**Parágrafo único** - O policial militar agregado nas condiçoes deste artigo, assim permanecera no exercicio do oficialato no prazo maximo de ate noventa dias, findo o qual sera transferido "ex-ofício" para a Reserva Remunerada, independentemente de requeri- mento.
+**Parágrafo único** - O policial militar agregado nas condiçoes deste artigo, assim permanecera no exercicio do oficialato no prazo maximo de ate noventa dias, findo o qual sera transferido "ex-ofício" para a Reserva Remunerada, independentemente de requerimento.
 
 **Art. 4º** - O oficial no posto de Coronel QOPM, QOBM ou QOPMS e o Capitão PM, integrante do QOA ou do QE que conte com mais de trinta anos de efetivo serviço, seis dos quais de permanência nesse posto, será transferido "ex-ofício" para a Reserva Remunerada.
 
-**Art. 5º** - O policial militar que estiver respon- dendo a processo no foro civil ou militar, ou cumprindo sentença condenatória, não gozará dos benefícios desta Lei.
+**Art. 5º** - O policial militar que estiver respondendo a processo no foro civil ou militar, ou cumprindo sentença condenatória, não gozará dos benefícios desta Lei.
 
 **Art. 6º** - VE TA DO. Parágrago único - V E T A D O.
 
@@ -61,17 +61,17 @@ LEI COMPLEMENTAR N° 7 FL. 02
 
 LEI COMPLEMENTAR Nº 7 , DE 08 DE JaHrO DE 1996. FL. 02
 
-**Parágrafo único** - O policial militar agregado nas condições deste artigo, assim permanecerá no exercício do oficialato no prazo máximo de até noventa dias, findo o qual será transferido "ex-ofício" para a Reserva Remunerada, independentemente de requeri- mento.
+**Parágrafo único** - O policial militar agregado nas condições deste artigo, assim permanecerá no exercício do oficialato no prazo máximo de até noventa dias, findo o qual será transferido "ex-ofício" para a Reserva Remunerada, independentemente de requerimento.
 
 **Art. 4º** - O oficial no posto de Coronel QOPM, QOBM ou QOPMS e o Capitão PM, integrante do QA ou do QE que conte com mais de trinta anos de efetivo serviço, seis dos quais de permanência nesse posto, será transferido "ex-ofício" para a Reserva Remunerada.
 
-**Art. 5º** - 0 policial militar que estiver respon- dendo a processo no foro civil ou militar, ou cumprindo sentença condenatória, não gozará dos benefícios desta Lei.
+**Art. 5º** - 0 policial militar que estiver respondendo a processo no foro civil ou militar, ou cumprindo sentença condenatória, não gozará dos benefícios desta Lei.
 
 **Art. 6º** - VE TA DO. Parágrago único - V E T A D O.
 
 **Art. 7º** - A promoção para o posto de Coronel dar-se-á, alternada e sucessivamente pelos critérios de antiguidade e merecimento. Art. gº - Assegura-se aos oficiais QOPMF, as promoções graduais e sucessivas até o final de suas carreiras, conforme forem se criando, de acordo com a necessidade do serviço, as vagas em legislação específica.
 
-**Art. 9º** - Aos cabos e soldados da Polícia Militar do Piauí, portadores de curso de primeiro grau, contando com mais de quinze anos de efetivo serviço, classificado, no mínimo, no compor- tamento BOM, fica assegurado o direito à promoção a graduação imediata, dentro de seu quadro e nos limites de vagas.
+**Art. 9º** - Aos cabos e soldados da Polícia Militar do Piauí, portadores de curso de primeiro grau, contando com mais de quinze anos de efetivo serviço, classificado, no mínimo, no comportamento BOM, fica assegurado o direito à promoção a graduação imediata, dentro de seu quadro e nos limites de vagas.
 
 **Art. 10** - Ao policial militar, eleito presidente de entidade representativa da classe da instituição é assegurado o direito à licença para desempenho do mandato, sem prejuízo de vencimentos, vantagens, direitos e prerrogativas inerentes ao seu posto ou graduação.
 

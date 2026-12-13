@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N. °2.640, de 20 de Dezembro de 19 61. cria, no municipio de redra bavrada, c distrito de Nova Palmeira, e da outras pro- vidências.
+LEI N. °2.640, de 20 de Dezembro de 19 61. cria, no municipio de redra bavrada, c distrito de Nova Palmeira, e da outras providências.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sancio- no a seguinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica criado no município de Pedra Lavrada, o distrito de Nova Palmeira, com sede no povoado de igual nome, que é elevado a categoria de distrito e cujos limites são os seguin - tes: AO NORTE: Com a linha que serve de limite do município de Pedra Lavrada com o de Picuí; AO SUL: Com a estrada de pedestre que vem do Estado do Rio Grande do Norte, passando na propriedade dos herdeiros de Leg poldino Caetano rumo a Cumarús, até encontrar a estrada carroçá - vel que serve de limite ao Leste; A LESTE: Com a estrada carroçável que nasce na proprie- dade Pedro Paulo, rumo a zona da Caatinga, passando nas proprie - dades Cordeiro, Papa-Pina e outras, até encontrar a linha que ser ve de limite Sul, com o município de Picuí; A OESTE: Com o município de Parelhas, no Estado do Rio Grande do Norte.
+**Art. 12** - Fica criado no município de Pedra Lavrada, o distrito de Nova Palmeira, com sede no povoado de igual nome, que é elevado a categoria de distrito e cujos limites são os seguin - tes: AO NORTE: Com a linha que serve de limite do município de Pedra Lavrada com o de Picuí; AO SUL: Com a estrada de pedestre que vem do Estado do Rio Grande do Norte, passando na propriedade dos herdeiros de Leg poldino Caetano rumo a Cumarús, até encontrar a estrada carroçá - vel que serve de limite ao Leste; A LESTE: Com a estrada carroçável que nasce na propriedade Pedro Paulo, rumo a zona da Caatinga, passando nas proprie - dades Cordeiro, Papa-Pina e outras, até encontrar a linha que ser ve de limite Sul, com o município de Picuí; A OESTE: Com o município de Parelhas, no Estado do Rio Grande do Norte.
 
 Art. 2e - Fica criado no distrito de Nova Palmeira un Cartório do Registro Civil das Pessoas Naturais, na forma da Lei em vigor.
 

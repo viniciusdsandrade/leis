@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/144637
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/144637/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "144637"
-sha256_texto: "f9d9f40373931a836c40d95d1da921e55b722ebdf8a203006dbf8a2391931830"
+sha256_texto: "3709406acc54bfa218a2005f45ed68ccffe62ca355817ba7cc2ab94fb5383aec"
 baixado_em: "2026-10-15"
 ---
 # Solução de Consulta Cosit nº 98137, de 28 de maio de 2025
@@ -57,7 +57,7 @@ Capítulo 48 -Papel e cartão; obras de pasta de celulose, papel ou de cartão.
 
 Capítulo 49 -Livros, jornais, gravuras e outros produtos das indústrias gráficas; textos manuscritos ou datilografados, planos e plantas.
 
-9. Para tanto, há que se verificar o que determina a Nota Legal 12, do Capítulo 48: [...] 12.- Com exclusão dos artigos das posições 48.14 e 48.21, o papel, cartão, pasta (ouate) de celulose e as obras destas matérias, impressos com dizeres ou ilustrações que não tenham caráter acessório, relativamente à sua utilização original, incluem- se no Capítulo 49.
+9. Para tanto, há que se verificar o que determina a Nota Legal 12, do Capítulo 48: [...] 12.- Com exclusão dos artigos das posições 48.14 e 48.21, o papel, cartão, pasta (ouate) de celulose e as obras destas matérias, impressos com dizeres ou ilustrações que não tenham caráter acessório, relativamente à sua utilização original, incluem-se no Capítulo 49.
 
 (grifos acrescidos)
 

@@ -21,7 +21,7 @@ LEI N. 645 de 3 de dezembro de 19 51. Restaura, sob a\_denominação de Divisao 
 
 O Governador do Estado da Paralba, Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - Fica restaurada, sob a denomina- ção de Bivisão de Organização e Coordenação, a Divisão Departamento do Serviço Público extinta pela Lei n° 54, de 3 de dezembro de 1947, a qual terá as seguintes atribuições:
+**Art. 19** - Fica restaurada, sob a denominação de Bivisão de Organização e Coordenação, a Divisão Departamento do Serviço Público extinta pela Lei n° 54, de 3 de dezembro de 1947, a qual terá as seguintes atribuições:
 
 a) estudar pormenorizadamente a organiza - ção dos serviços públicos e propor medidas tendentes a sua racionalização;
 
@@ -31,15 +31,15 @@ e) estudar a lotação r relotação das repar tições;
 
 d) examinar as propostas de reforma dos serviços;
 
-e) estudar e rever os regulamentos relati- vos a administração pública e os regimentos das repartições;
+e) estudar e rever os regulamentos relativos a administração pública e os regimentos das repartições;
 
-f) estudar as condições e processos de tra balho, afim de serem fixados métodos e normas para eficiên- cia de sua execução.
+f) estudar as condições e processos de tra balho, afim de serem fixados métodos e normas para eficiência de sua execução.
 
-**Art. 22** - O Arquivo Bstadual, atualmente su bordinado à Secretaria do Interior e Segurança Pública, pas- sa a denominar-se Serviço de Documentação e constituir-se-a orgão integrante do Departamento do Serviço Público, tendo por finalidade:
+**Art. 22** - O Arquivo Bstadual, atualmente su bordinado à Secretaria do Interior e Segurança Pública, passa a denominar-se Serviço de Documentação e constituir-se-a orgão integrante do Departamento do Serviço Público, tendo por finalidade:
 
 Publicada no DIÁRIO OFICIAL desta data. SECRETARIA DO GOVERNO, 6-Dezembro-195-
 
-a) coligir, ordenar e conservar textos do- cumentários, dados descritivos, estatísticos e demais docu- mentos que se relacionem com a vida administrativa do Esta- do ;
+a) coligir, ordenar e conservar textos documentários, dados descritivos, estatísticos e demais documentos que se relacionem com a vida administrativa do Estado ;
 
 b) executar o levantamento do tempo de ser viço dos servidores públicos estaduais;
 
@@ -51,4 +51,4 @@ d) prestar informações aos demais orgãos do D.S.P. e às repartições públi
 
 **Art. 49** - É criado na Tabela B de Cargos Isolados de Provimento Efetivo, do Quadro Único do Estado, mais um cargo de Diretor de Divisão, padrão N, lotado no De partamento do Serviço Público.
 
-**Art. 59** - Esta Lei entrará em vigor da da- ta de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 3 de dezembro de 1951; 632 da Proclamação da República. fio pouca le de lina
+**Art. 59** - Esta Lei entrará em vigor da data de sua publicação, revogadas as disposições em contrário. Palácio do Govêrno do Estado da Paraíba, em Joao Pessoa, 3 de dezembro de 1951; 632 da Proclamação da República. fio pouca le de lina

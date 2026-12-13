@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA , de 26 de
 
-LEI N.° 4.807 de 19 85 DEZEMBRO Altera o Código de Organização Judi- ciária do Estado.
+LEI N.° 4.807 de 19 85 DEZEMBRO Altera o Código de Organização Judiciária do Estado.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -31,7 +31,7 @@ IV - receita tributária estadual igual à exigida para criação de município.
 
 **Art. 39** - Dá nova redação ao parágrafo único do arti go 11: "Art. 11 - ......:••'
 
-**Parágrafo único** - Do ato de instalação lavrar-se-á termo circunstanciado no livro de audiências do Juizo, fazendo-se comu- nicação às autoridades."
+**Parágrafo único** - Do ato de instalação lavrar-se-á termo circunstanciado no livro de audiências do Juizo, fazendo-se comunicação às autoridades."
 
 **Art. 49** - É revogado o inciso III do artigo 12 e
 
@@ -39,21 +39,21 @@ FUBLICADO NO D. OFICIAL DESTA DATA Em 271 /2 / 1985 SECRETARIA DO GOVERNO
 
 =02= renumerado o atual inciso IV.
 
-**Art. 59** - Dá nova redação ao Caput do art. 16: "Art. 16 - O Tribunal de Justiça é presidi- do por um dos seus membros. Dois outros, exercerão as fun - ções de Vice-Presidente e Corregedor da Justiça, respectiva mente."
+**Art. 59** - Dá nova redação ao Caput do art. 16: "Art. 16 - O Tribunal de Justiça é presidido por um dos seus membros. Dois outros, exercerão as fun - ções de Vice-Presidente e Corregedor da Justiça, respectiva mente."
 
 **Art. 68** - Ao art. 20
 
 VIII - Acrescentar a letra
 
-c) - representação para intervenção e m Municipio quando formulada pelo Procurador Geral da Justiça (Constituição Federal, art. 15, § 38, letra d e Constitui- ção Estadual, art. 113, inc. 69).
+c) - representação para intervenção e m Municipio quando formulada pelo Procurador Geral da Justiça (Constituição Federal, art. 15, § 38, letra d e Constituição Estadual, art. 113, inc. 69).
 
 XV - Nova redação: "Determinar remoção ou disponibilidade de magistrado nos termos do parágrafo 38 do art. 113 o da Constituição da República."
 
-XVI - Nova redação à letra: "b) - Lista tríplice para nomeação de De- sembargador integrante do Quinto Constitucional."
+XVI - Nova redação à letra: "b) - Lista tríplice para nomeação de Desembargador integrante do Quinto Constitucional."
 
-**Art. 78** - 0 art. 30 passará a vigorar com a se- guinte redação: "Art. 30 - A Corregedoria da Justiça, órgão de fiscalização, disciplina e orientação administrativa, com jurisdição em todo o Estado e sede na Capital, será exerci- da por um Desembargador, com o título de Corregedor, auxi - liado por dois Juízes Corregedores de 3a. entrância, respei tadas as situações existentes.
+**Art. 78** - 0 art. 30 passará a vigorar com a seguinte redação: "Art. 30 - A Corregedoria da Justiça, órgão de fiscalização, disciplina e orientação administrativa, com jurisdição em todo o Estado e sede na Capital, será exercida por um Desembargador, com o título de Corregedor, auxi - liado por dois Juízes Corregedores de 3a. entrância, respei tadas as situações existentes.
 
-**§ 19** - o Corregedor, que sera eleito jun tamente com o Presidente e o Vice-Presidente para igual pe- ríodo e empossado no mesmo ato, ficará afastado de suas fun ções ordinárias, salvo como vogal perante o Tribunal Pleno e o Conselho da Magistratura."
+**§ 19** - o Corregedor, que sera eleito jun tamente com o Presidente e o Vice-Presidente para igual período e empossado no mesmo ato, ficará afastado de suas fun ções ordinárias, salvo como vogal perante o Tribunal Pleno e o Conselho da Magistratura."
 
 **Art. 89** - E revogado o inciso II do art. 60.
 
@@ -61,9 +61,9 @@ XVI - Nova redação à letra: "b) - Lista tríplice para nomeação de De- semb
 
 =03= "II - Exercer as funções de Juiz de casamen to, registro público, do trabalho, da fazenda pública e de Juiz Eleitoral de acordo com a lei."
 
-**Art. 10** - Nova redação ao art. 65: "Art. 65 - Compete aos Juizes de Direito das la., 2a., 3a., 4a., 5a., 6a., 8a., 9a. e 10a. Varas Cíveis processar e julgar, por distribuição, as causas de procedi- mentos comum, especial, de execução e de jurisdição conten- ciosa e voluntária.
+**Art. 10** - Nova redação ao art. 65: "Art. 65 - Compete aos Juizes de Direito das la., 2a., 3a., 4a., 5a., 6a., 8a., 9a. e 10a. Varas Cíveis processar e julgar, por distribuição, as causas de procedimentos comum, especial, de execução e de jurisdição contenciosa e voluntária.
 
-**§ 19** - As Varas da Fazenda Pública serão também contempladas com a distribuição de processos de exe- cução por título extra judicial, inventário e arrolamentos.
+**§ 19** - As Varas da Fazenda Pública serão também contempladas com a distribuição de processos de execução por título extra judicial, inventário e arrolamentos.
 
 **§ 28** - O Juiz de Direito que conhecer do testamento, terá jurisdição preventa para processar o inven tario ou arrolamento."
 
@@ -81,7 +81,7 @@ III - Nomear curadores, tomar-lhes as con tas, removê-los e destituí-los nos c
 
 **Art. 13** - O inciso IV do art. 69 terá a seguinte redação: "Art. 69 - .....
 
-IV - Expedir mandado de apreensão de me- nores, diretaménte ou por precatória, salvo em casos de in- cidente em ação de separação judicial, divórcio, nulidade ou anulação de casamento.
+IV - Expedir mandado de apreensão de menores, diretaménte ou por precatória, salvo em casos de incidente em ação de separação judicial, divórcio, nulidade ou anulação de casamento.
 
 =04=
 
@@ -97,13 +97,13 @@ d) deliberar sobre sua posse e guarda;
 
 e) decretar a perda ou suspensão do pã- trio poder e a destituição de tutela;
 
-f) designar curador especial em casos de adoção, de apresentação de queixa ou de representação e em outros procedi- mentos judiciais ou extra-judiciais;
+f) designar curador especial em casos de adoção, de apresentação de queixa ou de representação e em outros procedimentos judiciais ou extra-judiciais;
 
 g) conceder-lhe emancipação, nos termos da lei civil, quando faltarem os pais;
 
 h) determinar o registro de nascimento e de obito, bem assim, a averbação d e sua retificação ou cancelamento, nos casos previstos em lei;
 
-XIV - Nomear comissários, a título gratui- to, dentre pessoas reconhecidamente idôneas;
+XIV - Nomear comissários, a título gratuito, dentre pessoas reconhecidamente idôneas;
 
 XV - Promover e incentivar, sempre que possivel, atividades destinadas ao aperfeiçoamento e espe - cialização de pessoal técnico do Juizado, bem como dirigi - das à conscientização da comunidade. (Art. 121, § único - Có digo de Menores)."
 
@@ -113,7 +113,7 @@ I - Em todo o Estado, as ações em que o Estado da Paraiba, as suas autarquias 
 
 II - Na Comarca:
 
-a) Ações em que os Municípios da Co- marca da Capital; respectivas autarquias e empregas públi - cas, figurarem como autores, réus ou intervenientes;
+a) Ações em que os Municípios da Comarca da Capital; respectivas autarquias e empregas públi - cas, figurarem como autores, réus ou intervenientes;
 
 =05=
 
@@ -127,7 +127,7 @@ a) as causas que diretamente se refiram aos Registros Públicos;
 
 b) impugnações relativas ao loteamento de imóveis;
 
-c) os pedidos de restauração, suprimen- to, retificação, anulação e cancelamento de registros públi cos, procedimentos especiais relativos as ações constantes deste item e todos os feitos que delas derivarem e forem de pendentes;
+c) os pedidos de restauração, suprimento, retificação, anulação e cancelamento de registros públi cos, procedimentos especiais relativos as ações constantes deste item e todos os feitos que delas derivarem e forem de pendentes;
 
 d) as medidas cautelares em causas d e . sua competência.
 
@@ -135,7 +135,7 @@ II - Ordenar registro de periódico, de ofici nas impressoras, empresa de râdio
 
 III - Dirimir as dúvidas a que se refere o pa rágrafo único do art. 103 da Lei 6.404, de 15 de dezembro de 1976 (Lei das Sociedades Anônimas);
 
-IV - Decidir, salvo o caso de execução d e sentença proferida por outro Juiz, quaisquer dúvidas levan- tadas por tabeliães e oficiais dos registros públicos e jul gar as suspeições contra eles arguidas. registro, Parâgrafo único - Quando o averbação e retificação resultarem de execução de sentença, o Juiz competente para determinar qualquer desses atos será o do processo de execução.
+IV - Decidir, salvo o caso de execução d e sentença proferida por outro Juiz, quaisquer dúvidas levantadas por tabeliães e oficiais dos registros públicos e jul gar as suspeições contra eles arguidas. registro, Parâgrafo único - Quando o averbação e retificação resultarem de execução de sentença, o Juiz competente para determinar qualquer desses atos será o do processo de execução.
 
 V - Como Juiz de casamento:
 
@@ -145,27 +145,27 @@ b) dispensar a publicação de proclamas, suprir consentimentos, decidir impedim
 
 =06=
 
-**Art. 16** - Fica revogado o atual art. 71 do Códi- go de Organização Judiciária do Estado.
+**Art. 16** - Fica revogado o atual art. 71 do Código de Organização Judiciária do Estado.
 
-**Art. 17** - Nova redação ao art. 72: "Art. 72 - Aos Juízes de Direito das la. 2a., 3a., 4a., 5a., 6a., 8a., 9a. e 10a. Varas Cíveis, sal- vo em materia privativa, compete, por distribuição, proces- sar medidas cautelares, o que importará na prevenção da cau sa principal."
+**Art. 17** - Nova redação ao art. 72: "Art. 72 - Aos Juízes de Direito das la. 2a., 3a., 4a., 5a., 6a., 8a., 9a. e 10a. Varas Cíveis, salvo em materia privativa, compete, por distribuição, processar medidas cautelares, o que importará na prevenção da cau sa principal."
 
 **Art. 18** - Nova redação ao art. 73: "Art. 73 - Ao Juiz da la. Vara Criminal com pete processar e julgar:
 
 a) Os feitos da competência do Tribunal do Júri e presidir ao seu julgamento;
 
-b) Habeas-Corpus, salvo se o paciente for indiciado em inquêrito distribuido a outra Vara, compe- tindo ao respectivo Juiz processar e julgar o pedido."
+b) Habeas-Corpus, salvo se o paciente for indiciado em inquêrito distribuido a outra Vara, competindo ao respectivo Juiz processar e julgar o pedido."
 
 **Art. 19** - Ao Juiz das execuções penais compete:
 
-a) funcionar nas execuções penais de senten ciados que cumprirem pena ou medida de segurança na Comar- ca;
+a) funcionar nas execuções penais de senten ciados que cumprirem pena ou medida de segurança na Comarca;
 
-b) fiscalizar periodicamente os estabeleci- mentos destinados ao cumprimento de pena e medida de segu - rança;
+b) fiscalizar periodicamente os estabelecimentos destinados ao cumprimento de pena e medida de segu - rança;
 
 c) cumprir precatôria em matéria criminal;
 
 d) decretar prescrição em processo de sua competência."
 
-**Art. 20** - Nova redação ao art. 74; "Art. 74 - Aos Juízes de Direito das 2a., 3a., 4a., 5a. e 6a. Varas Criminais, compete o processo e julgamento, por distribuição, dos feitos criminais não com- preendidos na competência dos Juízes das la. e 7a. Varas Ciiminais."
+**Art. 20** - Nova redação ao art. 74; "Art. 74 - Aos Juízes de Direito das 2a., 3a., 4a., 5a. e 6a. Varas Criminais, compete o processo e julgamento, por distribuição, dos feitos criminais não compreendidos na competência dos Juízes das la. e 7a. Varas Ciiminais."
 
 =07= Das atribuições dos Juízes de Direito de Campina Grande
 
@@ -175,7 +175,7 @@ art. 12 desta lei.
 
 **Art. 22** - Compete aos Juízes de Direito das la., 2a., 3a., 4a., 5a. e 6a. Varas Cíveis as atribuições Caput do art. 10 desta lei.
 
-**Art. 23** - Ao Juiz da 2a. Vara Cível compete pri- vativamente, como Juiz de Registros Públicos, ressalvada competência do Juiz de Menores:
+**Art. 23** - Ao Juiz da 2a. Vara Cível compete privativamente, como Juiz de Registros Públicos, ressalvada competência do Juiz de Menores:
 
 I - Processar e julgar:
 
@@ -191,15 +191,15 @@ II - Ordenar registro de periódico, de oficinas - impressoras, empresa de radio
 
 III - Dirimir as dúvidas a que se refere o parágra fo único do art. 103 da Lei 6.404, de 15 de dezembro d e 1976 (Lei das Sociedades Anônimas);
 
-IV - Decidir, salvo o caso de execução de senten- ça proferida por outro Juiz, quaisquer dúvidas levantadas por tabeliães e oficiais de Registros Públicos e julgar as suspeições contra eles argüidas.
+IV - Decidir, salvo o caso de execução de sentença proferida por outro Juiz, quaisquer dúvidas levantadas por tabeliães e oficiais de Registros Públicos e julgar as suspeições contra eles argüidas.
 
 **Parágrafo único** - Quando o registro, averbação e
 
-=08= retificação resultarem de execução de sentença, o Juiz com- petente para determinar qualquer desses atos, será o do pro cesso de execução. Como Juiz de Casamento:
+=08= retificação resultarem de execução de sentença, o Juiz competente para determinar qualquer desses atos, será o do pro cesso de execução. Como Juiz de Casamento:
 
 a) celebrar casamentos e proceder à ratifica ção do casamento nuncupativo;
 
-b) dispensar publicação de proclamas, suprir consentimentos, decidir impedimentos e tudo mais que se re- lacionar com o processo de habilitação matrimonial.
+b) dispensar publicação de proclamas, suprir consentimentos, decidir impedimentos e tudo mais que se relacionar com o processo de habilitação matrimonial.
 
 **Art. 24** - E revogado o art. 79.
 
@@ -209,7 +209,7 @@ b) dispensar publicação de proclamas, suprir consentimentos, decidir impedimen
 
 a) processar e julgar os feitos em que União, os Municipios da Comarca de Campina Grande, respecti vas autarquias e empresas públicas figurarem como autores, rêus ou intervenientes;
 
-b) as vistorias e justificações destinadas a fazer prova perante a administração federal, estadual ou municipal, centralizada ou descentralizada, quando o reque- rente for domiciliado na Comarca de Campina Grande;
+b) as vistorias e justificações destinadas a fazer prova perante a administração federal, estadual ou municipal, centralizada ou descentralizada, quando o requerente for domiciliado na Comarca de Campina Grande;
 
 c) os mandados de segurança. Art, 27 - Aos Juízes de Direito das la,, 2a.,3a., 4a., 5a. e 6a. Varas Cíveis, salvo em matéria privativa, com pete, por distribuição, processar medidas cautelares, o que importará na prevenção da causa principal.
 
@@ -225,7 +225,7 @@ b) Habeas-Corpus, salvo se o paciente foi in diciado em inquérito distribuido a
 
 **Art. 30** - Ao Juiz de Direito das Execuções Pe - nais, compete:
 
-a) funcionar nas execuções penais de senten- ciados que cumprirem pena na Comarca;
+a) funcionar nas execuções penais de sentenciados que cumprirem pena na Comarca;
 
 b) fiscalizar periodicamente os estabeleci - mentos destinados ao cumprimento de pena e medida de segu - rança;
 
@@ -233,9 +233,9 @@ c) cumprir precatórias em matéria criminal;
 
 d) decretar prescrição.
 
-**Art. 31** - Aos Juízes de Direito das 2a., 3a,4a. e 5a. Varas Criminais, compete o processo e julgamento, por distribuição, dos feitos criminais não compreendidos n a competência dos Juízes das la. e 2a. Varas Criminais. Art: 32 - A competência para celebração de casa mentos fica dividida entre os Juízes de Direito das 2a. e 6a. Varas Cíveis, funcionando aquele com o 18 Cartório de Registro Civil de Casamento, nascimento e óbitos e o últi- mo com o 28 Cartório. Da competência dos Juízes de Direito das Comar- das de Sousa, Cajazeiras, Guarabira, Santa Rita, Pianco e Esperança.
+**Art. 31** - Aos Juízes de Direito das 2a., 3a,4a. e 5a. Varas Criminais, compete o processo e julgamento, por distribuição, dos feitos criminais não compreendidos n a competência dos Juízes das la. e 2a. Varas Criminais. Art: 32 - A competência para celebração de casa mentos fica dividida entre os Juízes de Direito das 2a. e 6a. Varas Cíveis, funcionando aquele com o 18 Cartório de Registro Civil de Casamento, nascimento e óbitos e o último com o 28 Cartório. Da competência dos Juízes de Direito das Comar- das de Sousa, Cajazeiras, Guarabira, Santa Rita, Pianco e Esperança.
 
-**Art. 33** - O art. 94 passa a ter a seguinte reda ção: "Art. 94 - Compete aos Juízes de Direito das la., 2a., 3a. e 4a. Varas da Comarca de Sousa, processar e Julgar, por distribuição, os feitos Cíveis, Criminais e Ad- ministrativos."
+**Art. 33** - O art. 94 passa a ter a seguinte reda ção: "Art. 94 - Compete aos Juízes de Direito das la., 2a., 3a. e 4a. Varas da Comarca de Sousa, processar e Julgar, por distribuição, os feitos Cíveis, Criminais e Administrativos."
 
 **Art. 34** - Compete ao Juiz de Direito da 4a. Vara, privativamente, processar e julgar as ações de alimentos, se anulação de casamen- paração judicial, divorcio, nulidade e to, bem como as ações trabalhistas e de acidentes de traba- 1ho.
 
@@ -243,7 +243,7 @@ d) decretar prescrição.
 
 **Art. 35** - Compete ao Juiz de Direito da 3a. Vara, privativamente:
 
-I - Como Juiz da Fazenda Pública, as atribui- ções definidas no art. 14, inciso II desta lei.
+I - Como Juiz da Fazenda Pública, as atribuições definidas no art. 14, inciso II desta lei.
 
 **Art. 36** - Compete aos Juízes de Direito das la., julgar, 2a. e 3a. Varas da Comarca de Bayeux, processar e por distribuição, os feitos cíveis, criminais, e administrati vos.
 
@@ -257,17 +257,17 @@ b) habeas-corpus, salvo se o paciente for indiciado em inquérito distribuido a 
 
 c) as ações de acidente de trabalho.
 
-II - Funcionar nas execuções criminais de sen- tenciados que cumprirem pena na Comarca.
+II - Funcionar nas execuções criminais de sentenciados que cumprirem pena na Comarca.
 
 III - Fiscalizar periodicamente os estabeleci - mentos destinados ao cumprimento de pena e medida de seguran ça.
 
 IV - Como Juiz de Casamento, as atribuições de finidas no inciso V, do art. 15 desta lei.
 
-V - Como Juiz da Fazenda Pública, as atribui- ções do inciso II, do art. 14 desta lei.
+V - Como Juiz da Fazenda Pública, as atribuições do inciso II, do art. 14 desta lei.
 
 **Art. 38** - Ao Juiz da 2a. Vara compete privativa - mente:
 
-I - Como Juiz de ausentes, interditos e meno- res as atribuições definidas no Código de Organização Judi - ciaria do Estado, arts. 68 e 69.
+I - Como Juiz de ausentes, interditos e menores as atribuições definidas no Código de Organização Judi - ciaria do Estado, arts. 68 e 69.
 
 **Art. 39** - Ao Juiz de Direito da 3a. Vara compete privativamente, processar e julgar: referente à parceria
 
@@ -297,7 +297,7 @@ b) habeas-corpus, salvo se o paciente for indiciado em inquérito distribuido a 
 
 II - Funcionar nas execuções criminais de sen - tenciados que cumprirem pena na Comarca.
 
-III - Fiscalizar, periodicamente, os estabeleci- mentos destinados ao cumprimento de pena e medida de segurança.
+III - Fiscalizar, periodicamente, os estabelecimentos destinados ao cumprimento de pena e medida de segurança.
 
 **Art. 43** - Compete ao Juiz da 3a. Vara, privativa - mente:
 
@@ -317,17 +317,17 @@ a) os feitos da competência do Tribunal do Júri e presidir aos seus julgamento
 
 b) habeas-corpus, salvo se o paciente for competindo indiciado em inquêrito distribuido a outra Vara, ao respectivo Juiz processar e julgar o pedido;
 
-c) as ações de acidente de trabalho e re- clamações trabalhistas.
+c) as ações de acidente de trabalho e reclamações trabalhistas.
 
-II - Funcionar nas execuções criminais de sen- tenciados que cumprirem pena na Comarca;
+II - Funcionar nas execuções criminais de sentenciados que cumprirem pena na Comarca;
 
 III - Fiscalizar, periodicamente, os estabeleci mentos destinados ao cumprimento de pena e medida de seguran gai
 
-IV - Como Juiz de Casamento as atribuições de- finidas no inciso V, do art. 15;
+IV - Como Juiz de Casamento as atribuições definidas no inciso V, do art. 15;
 
-V - Como Juiz da Fazenda Pública, as atribui- ções definidas no art. 14, inciso II, desta lei.
+V - Como Juiz da Fazenda Pública, as atribuições definidas no art. 14, inciso II, desta lei.
 
-**Art. 46** - Compete ao Juiz da 3a. Vara, privativa- mente, processar e julgar:
+**Art. 46** - Compete ao Juiz da 3a. Vara, privativamente, processar e julgar:
 
 a) as ações de despejo referentes à parce ria agrícola, arrendamento rural e ações conexas;
 
@@ -349,11 +349,11 @@ II - Funcionar nas execuções criminais de sen tenciados que cumprirem pena na 
 
 III - Fiscalizar periodicamente o cumprimento de pena de medida de segurança.
 
-IV - Como Juiz do Registro Público, as atri - buições definidas no art. 15, incisos I, II, III e IV, des- ta lei.
+IV - Como Juiz do Registro Público, as atri - buições definidas no art. 15, incisos I, II, III e IV, desta lei.
 
 V - Como Juiz de casamento as atribuições de finidas no art. 15, inciso V, desta lei.
 
-**Art. 49** - Ao Juiz de Direito da 2a. Vara, compe- te, privativamente:
+**Art. 49** - Ao Juiz de Direito da 2a. Vara, compete, privativamente:
 
 I - Julgar e processar as ações de despejo referente a parceria agricola, arrendamento rural e ações conexas;
 
@@ -367,7 +367,7 @@ a) as ações de acidente de trabalho;
 
 b) as ações de alimentos, separação judi cial, divôrcio, nulidade e anulação de casamento;
 
-II - Como Juiz da Fazenda Pûblica as atribui- ções definidas no art, 14, inciso II, desta lei,
+II - Como Juiz da Fazenda Pûblica as atribuições definidas no art, 14, inciso II, desta lei,
 
 **Art. 51** - Aos Juízes de Direito das la. e 2a. Va ras da Comarca de Esperança, compete processar e julgar, por distribuição, os feitos cíveis, criminais e administrativos.
 
@@ -421,7 +421,7 @@ d) - licença prêmio."
 
 **Art. 176** - ..... trinta
 
-**§ 19** - Se a licença exceder de (30) dias, ou se o requerente já houver gozado licença para tratamento de saúde ou por motivo de doença em pessoa d e sua família, por esse período ou por periodo superior, n o mesmo ano, a sua concessão dependerá de laudo fornecido pe- la Junta Médica do Tribunal de Justiça."
+**§ 19** - Se a licença exceder de (30) dias, ou se o requerente já houver gozado licença para tratamento de saúde ou por motivo de doença em pessoa d e sua família, por esse período ou por periodo superior, n o mesmo ano, a sua concessão dependerá de laudo fornecido pela Junta Médica do Tribunal de Justiça."
 
 **Art. 60** - A licença prêmio será concedida d e acordo com o que prescreve o Estatuto dos Funcionários Pú - blicos Civis do Estado.
 
@@ -439,7 +439,7 @@ I - Em cada Comarca:
 
 b) Um Oficial de Registro Civil d e
 
-=16= nascimento, casamento, óbitos, emancipação, interdição, au- sência e opção de nacionalidade.
+=16= nascimento, casamento, óbitos, emancipação, interdição, ausência e opção de nacionalidade.
 
 II - Na Capital:
 
@@ -447,15 +447,15 @@ c) treze (13) Cartórios de nascimento óbitos, localizado no Centro, Cruz das A
 
 III - Na Comarca de Cabedelo:
 
-a) Um Cartório de Registro Civil, nasci- mentos e Obitos, no Conjunto Renascer.
+a) Um Cartório de Registro Civil, nascimentos e Obitos, no Conjunto Renascer.
 
 IV - Na Comarca de Patos:
 
-a) Um Cartório de Registro Civil, nasci- mentos e Obitos, no Bairro do Jatobã, compreendendo o Cam - pus Universitârio e o Conjunto Mutirão.
+a) Um Cartório de Registro Civil, nascimentos e Obitos, no Bairro do Jatobã, compreendendo o Cam - pus Universitârio e o Conjunto Mutirão.
 
 V - Na Comarca de Cajazeiras:
 
-a) Um Cartório de Registro Civil, nasci- mentos e Obitos, no bairro das Casas Populares, compreenden do os bairros Por do Sol, Sol Nascente e o Conjunto Mutirão.
+a) Um Cartório de Registro Civil, nascimentos e Obitos, no bairro das Casas Populares, compreenden do os bairros Por do Sol, Sol Nascente e o Conjunto Mutirão.
 
 **Art. 63** - Os Cartórios criados pela presente lei, terão os seus limites fixados por Resolução do Tribunal de Justiça.
 
@@ -503,7 +503,7 @@ a) estar presente às audiências, quando possível, e executar as ordens do Jui
 
 **Art. 76** - Acrescenta letras ao art. 260:
 
-J) proceder avaliação preliminar nas pe- nhoras, arrestos e sequestros que realizar; 1) solicitar diretamente ā autoridade policial força pública necessária para efetivação de dili - gência.
+J) proceder avaliação preliminar nas penhoras, arrestos e sequestros que realizar; 1) solicitar diretamente ā autoridade policial força pública necessária para efetivação de dili - gência.
 
 **Art. 77** - Nova redação ao art. 268: "art. 268 - Os serviços judiciais do Civel e do Crime da Capital serão exercidos da seguinte forma:
 
@@ -531,7 +531,7 @@ d) os Cartórios da Fazenda Pública, Fa - milia e Menores funcionarão nos feit
 
 **Art. 80** - Nova redação ao art. 271: Cível e › "art. 271 - Os serviços judiciais serão do Crime das Comarcas referidas no artigo anterior, exercidas da seguinte forma:
 
-I - Nas Comarcas de Patos e Souza - os Cartórios dos 18, 29, 39 e 49 Ofícios funcionarão respecti- vamente nos feitos distribuidos aos Juízes das la., 2a., 3a. e 4a. Varas¡
+I - Nas Comarcas de Patos e Souza - os Cartórios dos 18, 29, 39 e 49 Ofícios funcionarão respectivamente nos feitos distribuidos aos Juízes das la., 2a., 3a. e 4a. Varas¡
 
 II - Nas Comarcas de Bayeux, Cajazeiras, Guarabira e Santa Rita, os Cartórios dos 19, 29 e 39 Ofi - cios funcionarão respectivamente nos feitos distribuidos aos Juízes das la., 2a. e 3a. Varas;
 
@@ -547,7 +547,7 @@ III - Nas Comarcas de Piancó e Esperança, os Cartórios dos 19 e 20 Ofícios f
 
 b) ofensa dirigida ao Juiz, outra autori dade ou membro do Ministério Público;
 
-e) nos demais casos previsto neste Códi- go.
+e) nos demais casos previsto neste Código.
 
 **Art. 84** - Nova redação a letra b do art. 278: "b) desvio e retenção de dinheiro e ou - tros valores recebidos em razão do cargo ou ofício.
 
@@ -567,7 +567,7 @@ e) nos demais casos previsto neste Códi- go.
 
 **Art. 90** - E revogado o inciso III, do art.295.
 
-**Art. 91** - Na execução por quantia certa, contra a Fazenda Pública (art. 730 do CPC), o Presidente do Tribu- nal farã a requisição exprimindo a importância em cruzeiro e traduzindo-a sob a forma de Obrigações Reajustáveis do Te souro Nacional (ORTN), desprezada a fração."
+**Art. 91** - Na execução por quantia certa, contra a Fazenda Pública (art. 730 do CPC), o Presidente do Tribunal farã a requisição exprimindo a importância em cruzeiro e traduzindo-a sob a forma de Obrigações Reajustáveis do Te souro Nacional (ORTN), desprezada a fração."
 
 **Art. 92** - Nova redação ao art. 316: "art. 316 - Para atender as modificações ao Código de Organização Judiciãria do Estado, o Tribunal Justiça enviara ao Governador do Estado, para iniciativa processo legislativo, proposta para criação das Varas, Ofícios e Cargos:
 
@@ -575,7 +575,7 @@ I - Na Comarca da Capital:
 
 a) uma (1) Vara denominada 7a ar a Criminal (Execuções Penais);
 
-b) um (1) Cartório do 78 Ofício Cri- minal (Cartório das Execuções Penais);
+b) um (1) Cartório do 78 Ofício Criminal (Cartório das Execuções Penais);
 
 c) um (1) cargo de Juiz de Direito de 3a. entrância, simbolo PJ-3;
 
@@ -623,7 +623,7 @@ b) um (1) Cartório do 28 Oficio;
 
 c) um (1) cargo de Juiz de Direito de la, entrância, simbolo PJr1;
 
-d) um (1) cargo de escrivão de la, entrân- cia;
+d) um (1) cargo de escrivão de la, entrância;
 
 e) um (1) cargo de escrivão substituto de la. entrância;
 
@@ -687,10 +687,10 @@ g) Gurinhem. n Prata, compreendendo Mas comarcas ria Parágrafo 2° - A instala�
 
 **Art. 105** - O Código de Organização Judiciária do Estado - Resolução n° 01/75, do Tribunal de Justiça - sera renumerado e adaptado a esta lei e às anteriores.
 
-**Art. 106** - O Juiz da 1ª Vara Criminal da Co- marca da Capital poderá requerer remoção para a Vara das Exe - cuções Penais.
+**Art. 106** - O Juiz da 1ª Vara Criminal da Comarca da Capital poderá requerer remoção para a Vara das Exe - cuções Penais.
 
 **Art. 107** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAIBA, em João Pessoa, 26 de dezembro de 1985; 979 da Proclamação da República. ILSON LEITE BRAG GOVERNADOR Severino Judivan Cabral de Souza Secretário do Interior e Justiça
 
-ESTADO DA PARA BA TETC PARCIAI O art. 104 do projeto de Lei que altera o Código de Organização Judiciária do Estado, determina a transferência do Município de Conde para a Comarca de João Pessoa, A modificação proposta pelo Egrégio Tribunal de Justiça e acolhida pela Assembléia Legislativa não merece a chan- cela do Executivo, pois é contraria flagrantemente ao interesse pú blico. E que, em recente lei que tomou o no 4685 de 13.02.85 art. 29 foi criada por proposta do Egrégio Tribunal, a Comarca de Alhan dra integrada pelo Municipio de Conde, Agora, antes de sua instala ção, pretende-se desfalcar a nova Comarca de um dos seus princi- pais componentes - Conde - inviabilizando-se com essa medida, a sua instalação, sabido que os prerrequisitos legais não serão mais atingidos. Lembre-se que a lei exige para a intalação de no- va Comarca certo número de eleitores, de habitantes, extensão ter ritorial expressiva, receita tributaria e movimento forense. Com a retirada do Minicipio de Conde, os pressupostos legais não serão atingidos, prejudicando todo o empenho para a instalação de Alhan- dra. Ocorre lembrar por outro lado, que o Governo Esta- dual no intuito de viabilizar a criação e instalação da Comarca de Alhandra, atendendo insistentes apelos dos dirigentes locais, man- dou construir um "Forum" que abrigarã os trabalhos da Justiça Uma Cadeia Pública, onde o Erário investiu vultuosas quantias. Os prédios em referência exigidos pela própria Justiça, já estão con- cluidos e em condições de pleno funcionamento. Para implementar a nova Comarca, o Governo tem aju dado o Erário Municipal de Alhandra nos serviços basicos da cidade que espera ser alçada à categoria de sede de Comarca.
+ESTADO DA PARA BA TETC PARCIAI O art. 104 do projeto de Lei que altera o Código de Organização Judiciária do Estado, determina a transferência do Município de Conde para a Comarca de João Pessoa, A modificação proposta pelo Egrégio Tribunal de Justiça e acolhida pela Assembléia Legislativa não merece a chancela do Executivo, pois é contraria flagrantemente ao interesse pú blico. E que, em recente lei que tomou o no 4685 de 13.02.85 art. 29 foi criada por proposta do Egrégio Tribunal, a Comarca de Alhan dra integrada pelo Municipio de Conde, Agora, antes de sua instala ção, pretende-se desfalcar a nova Comarca de um dos seus principais componentes - Conde - inviabilizando-se com essa medida, a sua instalação, sabido que os prerrequisitos legais não serão mais atingidos. Lembre-se que a lei exige para a intalação de nova Comarca certo número de eleitores, de habitantes, extensão ter ritorial expressiva, receita tributaria e movimento forense. Com a retirada do Minicipio de Conde, os pressupostos legais não serão atingidos, prejudicando todo o empenho para a instalação de Alhandra. Ocorre lembrar por outro lado, que o Governo Estadual no intuito de viabilizar a criação e instalação da Comarca de Alhandra, atendendo insistentes apelos dos dirigentes locais, mandou construir um "Forum" que abrigarã os trabalhos da Justiça Uma Cadeia Pública, onde o Erário investiu vultuosas quantias. Os prédios em referência exigidos pela própria Justiça, já estão concluidos e em condições de pleno funcionamento. Para implementar a nova Comarca, o Governo tem aju dado o Erário Municipal de Alhandra nos serviços basicos da cidade que espera ser alçada à categoria de sede de Comarca.
 
-ESTADO DA PARAIBA Agora, com a transferência do Municipio de Conde para a Comarca da Capital, cria-se sério obstâculo que impede a instalção da Comarca de Alhandra, fulminando todo um trabalho de quase um ano alimenta- do pela esperança dos habitantes da região na concretização do am- bicioso projeto de emancipação, no campo judicial. A frustração a- tingiria por igual os demais municipios que serão incorporados a nova unidade judiciária. Argumente-se ainda, que aincorporação do Munici- pio de Conde à Comarca de Alhandra, só trarã beneficios para a po- pulação compreendida pela nova Comarca que terã maior facilidade em obter a necessária prestação jurisdicional, tendo em considera- ção a distância e mesmo a maior facilidade de atendimento em Co - marca de menor volume de trabalho. Considerada assim, matéria contrária ao interesse público, pelas razões expostas, com base no art, 35 da Constituição Estadual aponho o meu veto parcial ao diploma em analise fazendo suprimir de seu art. 104 o Municipio de Conde conservando no máis, todo o seu conteúdo que fica sancionado. Publique-se e comunique-se a Egrégia Assembléia Legislativa, para os fins legais. João Pessoa, 26 de dezembro
+ESTADO DA PARAIBA Agora, com a transferência do Municipio de Conde para a Comarca da Capital, cria-se sério obstâculo que impede a instalção da Comarca de Alhandra, fulminando todo um trabalho de quase um ano alimenta- do pela esperança dos habitantes da região na concretização do am- bicioso projeto de emancipação, no campo judicial. A frustração a- tingiria por igual os demais municipios que serão incorporados a nova unidade judiciária. Argumente-se ainda, que aincorporação do Municipio de Conde à Comarca de Alhandra, só trarã beneficios para a população compreendida pela nova Comarca que terã maior facilidade em obter a necessária prestação jurisdicional, tendo em consideração a distância e mesmo a maior facilidade de atendimento em Co - marca de menor volume de trabalho. Considerada assim, matéria contrária ao interesse público, pelas razões expostas, com base no art, 35 da Constituição Estadual aponho o meu veto parcial ao diploma em analise fazendo suprimir de seu art. 104 o Municipio de Conde conservando no máis, todo o seu conteúdo que fica sancionado. Publique-se e comunique-se a Egrégia Assembléia Legislativa, para os fins legais. João Pessoa, 26 de dezembro

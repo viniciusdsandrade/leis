@@ -21,7 +21,7 @@ LEI N.° 3.295 de 19 65 abril , de 13 de Autoriza o Govêrno do Estado a concede
 
 O GOVERNADOR DO ESTADO DA PARAIBA I Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 12** - Fica o Govêrno do Estado autorizado a con- ceder a Dona Maria Duarte Lianza, viúva de José Lianza Filho, fun- cionário público estadual, a pensão mensal de $ 10.000 (dez mi1 cru zeiros).
+**Art. 12** - Fica o Govêrno do Estado autorizado a conceder a Dona Maria Duarte Lianza, viúva de José Lianza Filho, funcionário público estadual, a pensão mensal de $ 10.000 (dez mi1 cru zeiros).
 
 **Art. 2°** - Fica, igualmente, o Govêrno do Estado auto rizado a abrir o crédito especial de l) 60.000 (sessenta mil cruzel ros), para ocorrer às despesas decorrentes da presente Lei, n o exercício vigente.
 

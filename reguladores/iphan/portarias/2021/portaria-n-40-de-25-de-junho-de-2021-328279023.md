@@ -143,7 +143,7 @@ Prazo de Validade: 03 (três) meses
 
 Empreendedor: Secretaria de Estado da Infraestrutura do Governo do Estado do Maranhão - SINFRA
 
-Empreendimento: Área para as obras de restauração com melhoramento da Rodovia Estadual MA-006 trecho Fortaleza dos Nogueiras/ Alto Parnaíba; Sub- trecho 1: Fortaleza dos Nogueiras/ Entrocamento BR-230 (A) e Sub-trecho 2: Entrocamento BR-230 (B)/ Alto Parnaíba
+Empreendimento: Área para as obras de restauração com melhoramento da Rodovia Estadual MA-006 trecho Fortaleza dos Nogueiras/ Alto Parnaíba; Sub-trecho 1: Fortaleza dos Nogueiras/ Entrocamento BR-230 (A) e Sub-trecho 2: Entrocamento BR-230 (B)/ Alto Parnaíba
 
 Processo nº 01494.900170/2017-09
 

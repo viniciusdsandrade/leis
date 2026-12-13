@@ -27,7 +27,7 @@ Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Parágrafo único.** A autorização de que trata este artigo tem como limite o valor em real, na data de celebração do contrato de empréstimo correspondente ao valor em dólar, especificado no caput.
 
-**Art. 2°** Para garantia da operação de que que trata o artigo anterior, o Poder Executivo fica autorizado a oferecer contra- garantia às garantias da União, podendo, para tanto, vincular as quotas de repartição constitucional das receitas tributárias estabelecidas nos arts. 157 e 159, complementadas pelas receitas próprias, nos termos do art. 167, § 4°, da Constituição Federal, ou outras garantias em direito admitidas.
+**Art. 2°** Para garantia da operação de que que trata o artigo anterior, o Poder Executivo fica autorizado a oferecer contra-garantia às garantias da União, podendo, para tanto, vincular as quotas de repartição constitucional das receitas tributárias estabelecidas nos arts. 157 e 159, complementadas pelas receitas próprias, nos termos do art. 167, § 4°, da Constituição Federal, ou outras garantias em direito admitidas.
 
 **Art. 3°** A contrapartida do Governo do Estado e comunidades rurais será de US$ 7 milhões (Sete milhões de dólares).
 

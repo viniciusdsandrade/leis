@@ -119,7 +119,7 @@ Os selos para Certidão, Registro de Imóveis, Registro de Nascimento e Registro
 
 TIPOS DE SELOS UTILIZAÇÃO SERVENTIAS USUÁRIAS SUBTIPOS DE SELOS
 
-A) Registral Registro de Imóveis, Pro-testo, Títulos e Documen-tos, Marítimo, Distribuição, RCPN e RCPJ. Ofícios de Justiça com atribuições, RGI, RCPN, RCPJ, Registro Marítimo, Registros de Distribuição, Protestos e Títulos e Documentos. 1 ato
+A) Registral Registro de Imóveis, Pro-testo, Títulos e Documentos, Marítimo, Distribuição, RCPN e RCPJ. Ofícios de Justiça com atribuições, RGI, RCPN, RCPJ, Registro Marítimo, Registros de Distribuição, Protestos e Títulos e Documentos. 1 ato
 
 B) Registro de Assento de Óbito Registro de Assento de Óbito Serventias com atribuições de Registro Civil de Pessoas Naturais. 1 ato
 

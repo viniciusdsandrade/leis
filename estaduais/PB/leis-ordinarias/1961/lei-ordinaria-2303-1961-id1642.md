@@ -25,6 +25,6 @@ O Governador do Estado da Paraíba: Fago saber que o Foder Legislativo decreta e
 
 **Art. 3º** - É igualmente o Poder Executivo autorizado abrir o crédito especial até a importância de ($1.440.000,00( hum milão, quatrocentos e quarenta mil cruzeiros), para atender desposa ora criada.
 
-**Art. 48** - Ista lei entrará em vigor na data de sua publi- cação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em Joao Pessoa 15 de Junto de 1961; 71ª da Procíamação da Repúbl еан
+**Art. 48** - Ista lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio do Governo do Estado da Paraíba, em Joao Pessoa 15 de Junto de 1961; 71ª da Procíamação da Repúbl еан
 
 PUDEL ACO NO D.O Im 16/ 6 / 64

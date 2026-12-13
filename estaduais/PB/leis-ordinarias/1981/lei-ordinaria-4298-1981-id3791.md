@@ -17,17 +17,17 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAIBA
 
-LEI N.° 4.298 de 1981 , de 06 de novembro Autoriza o Poder Executivo a contrair empréstimos, garantir os que ve- nham a ser negociados pela Administração Indireta, e determina outras providências.
+LEI N.° 4.298 de 1981 , de 06 de novembro Autoriza o Poder Executivo a contrair empréstimos, garantir os que venham a ser negociados pela Administração Indireta, e determina outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 19** - O Poder Executivo fica autorizado a contra tar operações de crédito até o limite máximo de ORTN 200.000 (duzen- tas mil Obrigações Reajustaveis do Tesouro Nacional). Parágrafo Unico - Os órgãos da Administração Indire- ta poderão negociar as operações de crédito, de que trata esta lei,com a garantia ou contragarantia do Poder Executivo, desde que o total das operações que venham a ser realizadas pela Administração Direta e In- direta não ultrapasse o valor autorizado a que se refere o "caput" des te artigo.
+**Art. 19** - O Poder Executivo fica autorizado a contra tar operações de crédito até o limite máximo de ORTN 200.000 (duzentas mil Obrigações Reajustaveis do Tesouro Nacional). Parágrafo Unico - Os órgãos da Administração Indireta poderão negociar as operações de crédito, de que trata esta lei,com a garantia ou contragarantia do Poder Executivo, desde que o total das operações que venham a ser realizadas pela Administração Direta e Indireta não ultrapasse o valor autorizado a que se refere o "caput" des te artigo.
 
-**Art. 2°** - O produto das operações de crédito autori- zadas por esta Lei destinar-se-á à implementação do Programa de Inte- riorização de Unidades Hoteleiras do Estado da Paraíba.
+**Art. 2°** - O produto das operações de crédito autorizadas por esta Lei destinar-se-á à implementação do Programa de Interiorização de Unidades Hoteleiras do Estado da Paraíba.
 
-**Art. 3º** - Os prazos, carências, taxas de juros, des- pesas de comissão e outros encargos incidentes, serão negociados pre- viamente com os agentes financeiros, atendidos os limites admitidos pelo Banco Central do Brasil para tais operações.
+**Art. 3º** - Os prazos, carências, taxas de juros, despesas de comissão e outros encargos incidentes, serão negociados previamente com os agentes financeiros, atendidos os limites admitidos pelo Banco Central do Brasil para tais operações.
 
-**Art. 4°** - Para tornar possível a celebração dos ins- trumentos relativos às operações de crédito referidas no artigo 1º da \*' presente Lei, fica o Poder Executivo autorizado a oferecer em garan-
+**Art. 4°** - Para tornar possível a celebração dos instrumentos relativos às operações de crédito referidas no artigo 1º da \*' presente Lei, fica o Poder Executivo autorizado a oferecer em garan-
 
 PUBLICADO NO D. OFILIA DESTA DATA 5/L1+/1281
 

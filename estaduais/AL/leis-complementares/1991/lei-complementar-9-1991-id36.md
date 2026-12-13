@@ -27,11 +27,11 @@ O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo decreta e 
 
 I - continuidade do exercício, junto aos Órgãos. ou unidades administrativas em que sirvam, pelos servidores que, integrantes do Qua - dro de Pessoal do Município de origem, es- provisória, prestando serviços no territó- na data do início da Administração' rio do novo Município;
 
-II - responsabilidade do novo Município quanto' à remuneração dos servidores de que trata' o inciso anterior, bem assim quanto às brigações previdenciárias e outras decor - rentes do vínculo funcional, apenas a con- tar do mês subsequente àquele em que ocor- cer o primeiro credito, pelo Estado,
+II - responsabilidade do novo Município quanto' à remuneração dos servidores de que trata' o inciso anterior, bem assim quanto às brigações previdenciárias e outras decor - rentes do vínculo funcional, apenas a contar do mês subsequente àquele em que ocor- cer o primeiro credito, pelo Estado,
 
 arcela de recursos tributários repartidos
 
-III - arrecadação dos impostos municipais relati vos a bens, transações comerciais e servi- ços situados, realizadas ou prestados, res- pectivamente, no territorio do novo Municí pio, pela propria administração provisória
+III - arrecadação dos impostos municipais relati vos a bens, transações comerciais e serviços situados, realizadas ou prestados, respectivamente, no territorio do novo Municí pio, pela propria administração provisória
 
 -2-
 

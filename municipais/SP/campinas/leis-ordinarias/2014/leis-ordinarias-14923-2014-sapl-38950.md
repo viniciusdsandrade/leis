@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; "
 fonte: "https://sapl.campinas.sp.leg.br/norma/38950"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2014/38950/38950_texto_integral.pdf"
 sha256_fonte: "6d4fd263e510fa14627c4090b6a3d91d6019777a1e831a05d324918d6f5a7b19"
-sha256_texto: "a48eca9b70dea72dc350e10c372d01038603568cd7f9b22ac63e2ac1d4068ea1"
+sha256_texto: "5a90475f05c8fa071cd222da231fe3f9faca1cebeb5f2ea7b60b83482937102d"
 baixado_em: "2026-10-21"
 ---
 
@@ -57,7 +57,7 @@ DA POLÍTICA MUNICIPAL DE FOMENTO À ECONOMIA SOLIDÁRIA
 
 **Art. 4º** - A Política Municipal de Fomento à Economia Solidária reger-se-á pelos princípios e regras previstos nesta Lei, constituindo um sistema público destinado a auxiliar a criação, o desenvolvimento, a consolidação, a sustentabilidade e a expansão dos Empreendimentos de Economia Solidária, incluindo as cadeias e arranjos produtivos solidários, redes e outras formas de integração e cooperação entre eles, e outras atividades relacionadas ao fomento da Economia Solidária, voltados à população trabalhadora.
 
-**Art. 5º** - Para os efeitos desta Lei, a Economia Solidária constitui-se de iniciativas coletivas organizadas sob a forma de empreendimentos para a produção de bens e cultura, prestação de serviços, consumo, comercialização, realização de operações de crédito e outras atividades econômicas, baseando- se na autogestão democrática, na cooperação, na solidariedade e garantindo a partilha equitativa das riquezas produzidas entre seus membros participantes.
+**Art. 5º** - Para os efeitos desta Lei, a Economia Solidária constitui-se de iniciativas coletivas organizadas sob a forma de empreendimentos para a produção de bens e cultura, prestação de serviços, consumo, comercialização, realização de operações de crédito e outras atividades econômicas, baseando-se na autogestão democrática, na cooperação, na solidariedade e garantindo a partilha equitativa das riquezas produzidas entre seus membros participantes.
 
 **Art. 6º** - A Política Pública Municipal de Fomento à Economia Solidária é regida pelos seguintes princípios:
 

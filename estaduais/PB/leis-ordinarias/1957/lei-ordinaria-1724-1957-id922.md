@@ -17,10 +17,10 @@ baixado_em: 2026-10-13
 
 ALU NO D.O. ..... 149/ 5/127 GOVÊRNO DA PARAÍBA
 
-LEI N. 1.724 de 17 de MAIO de 1957 Reconhece de utilidade pu- blica a "Sociedade Beneficient • dos Trabalhadores", de Itabaiana.
+LEI N. 1.724 de 17 de MAIO de 1957 Reconhece de utilidade publica a "Sociedade Beneficient • dos Trabalhadores", de Itabaiana.
 
 O Governador do Estado da Paraíba: Faço saber que • Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1°** - Fica reconhecida de ut111dade pública a "Sociedade Beneficiente dos Trabalhadores", da cidade de I- tabaiana.
 
-**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio de Govêrno de Estado da Paraíba, en Jo- ão Pessoa, 17 de Maio de 1957, 698 da Proclamação da República.
+**Art. 2°** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário. Palácio de Govêrno de Estado da Paraíba, en João Pessoa, 17 de Maio de 1957, 698 da Proclamação da República.

@@ -21,11 +21,11 @@ Reconhece de Utilidade Pública a Associação Comunitária dos Amigos do Lar.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lO - Fica reconhecida de Utilidade Pública a ASSOCIA- ÇÃO DOS AMIGOS DO LAR, localizada na cidade de Bayeux, em nosso Estado.
+Art. lO - Fica reconhecida de Utilidade Pública a ASSOCIAÇÃO DOS AMIGOS DO LAR, localizada na cidade de Bayeux, em nosso Estado.
 
 **Art. 20** - Revogam-se as disposições em contrário.
 
-**Art. 30** - Esta Lei entra em vigor na data de sua publica- çao. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 28 de setembro de 1988, 1000 da Proclamação da República.
+**Art. 30** - Esta Lei entra em vigor na data de sua publicaçao. PALÃCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa 28 de setembro de 1988, 1000 da Proclamação da República.
 
 \_r P.- J.. ~rn TARC!SIO DE MIRANDA BURITY ),- - GOVERNADOR
 

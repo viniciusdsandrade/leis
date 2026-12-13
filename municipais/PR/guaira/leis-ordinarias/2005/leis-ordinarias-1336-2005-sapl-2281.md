@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.guaira.pr.leg.br/norma/2281"
 fonte_texto: "https://sapl.guaira.pr.leg.br/ta/797/text"
 sha256_fonte: "ca71cb904ee533a3e280b9ad2a4e80c76fbb735ea5bde78e87f737f6f8ecab0b"
-sha256_texto: "7406b34da1528f05d1faad0e4f16d7f076b6e6a0520a50d7d02e56757751cbd0"
+sha256_texto: "7c7077f3b99c58785240cb3bb1319620494f2445fd7e04a194968d93cce64bfe"
 capturado_em_fonte: "2026-10-28T13:26:57.282488-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-28"
@@ -49,7 +49,7 @@ O Poder Público Municipal fica autorizado a disponibilizar áreas pertencentes 
 
 § 1º
 
-As áreas a serem utilizadas no Programa deverão fazer frente para a via pública existente, contar com a infra- estrutura básica necessária, de acordo com as posturas municipais.
+As áreas a serem utilizadas no Programa deverão fazer frente para a via pública existente, contar com a infra-estrutura básica necessária, de acordo com as posturas municipais.
 
 
 § 2º

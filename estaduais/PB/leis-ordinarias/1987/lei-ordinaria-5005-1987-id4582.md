@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 GOVERNO DA PARAÍBA , de 29 de
 
-LEI N.° 5.005 de 19 87 dezembro Denomina de Irmã Benigna da Costa a Escola Estadual, no bairro do Juá Do- ce e dá outras providências.
+LEI N.° 5.005 de 19 87 dezembro Denomina de Irmã Benigna da Costa a Escola Estadual, no bairro do Juá Doce e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1º** - Fica denominada de Irmã Benigna da Costa a Es- cola Estadual construída no bairro do Juá Doce na cidade de Patos.
+**Art. 1º** - Fica denominada de Irmã Benigna da Costa a Escola Estadual construída no bairro do Juá Doce na cidade de Patos.
 
 **Art. 2º** - Esta Lei entrará em vigor na data de sua publi cação revogadas as disposições em contrário. PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 29 de dezembro de 1987; 999 da Proclamação da República. TARCISIO DE MIRANDA BURITY GOVERNADOR Rui Gomes Dantas SECRETÁRIO DA EDUCAÇÃO Luciano Mariz Maia Secretário do Governo
 

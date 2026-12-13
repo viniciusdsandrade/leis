@@ -1630,7 +1630,7 @@ liquidação extrajudicial/intervenção;
 
 16. Inscrever os créditos da Sociedade junto a suas dependências ou departamentos no país;
 
-17. Inscrever, transitoriamente, o valor das contas ativas de resultado pendente, excluin-do eventuais saldos devedores da conta Lucros e Perdas, que serão transferidos para o item 27.
+17. Inscrever, transitoriamente, o valor das contas ativas de resultado pendente, excluindo eventuais saldos devedores da conta Lucros e Perdas, que serão transferidos para o item 27.
 
 OBSERVAÇÃO:
 

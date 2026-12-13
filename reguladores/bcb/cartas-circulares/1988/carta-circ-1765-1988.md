@@ -220,7 +220,7 @@ SEÇÃO:
 
 3 - Os depósitos voluntários de que se trata devem ser atualizados pelo mesmo índice de variação do valor nominal da Obrigação do Tesouro Nacional (OTN), acrescidos de juros de 6,3% (seis, inteiros e três décimos por cento) ao ano. (Res. 1.253-IV, Res. 1-396-1; Res. 1.441-II) :
 
-4 - O disposto no item anterior aplica-se aos depósitos efetuados a partir de 10.01.88 e aos saldos das contas existentes, após o crédito de rendimentos nas próximas datas- bases.
+4 - O disposto no item anterior aplica-se aos depósitos efetuados a partir de 10.01.88 e aos saldos das contas existentes, após o crédito de rendimentos nas próximas datas-bases.
 
 (Res. 1:447-III)
 

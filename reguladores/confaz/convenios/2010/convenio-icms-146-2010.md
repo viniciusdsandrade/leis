@@ -4,7 +4,7 @@ orgao: "Conselho Nacional de Política Fazendária (CONFAZ)"
 tipo: "Convênio ICMS"
 numero: "146"
 data: 2010-09-24
-ementa: "Altera o Convênio ICMS 76/09, que autoriza os Estados do Amapá e Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins de substituição de equipamento sem requisito de MFD."
+ementa: "Altera o Convênio ICMS 76/09, que autoriza os Estados do Amapá e Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins de substituição de equipamento sem requisito de MFD."
 revogada: null
 versao_texto: "texto do portal do CONFAZ (www.confaz.fazenda.gov.br), com as notas de alteração, prorrogação e revogação que o portal acrescenta ao ato; não substitui a publicação no Diário Oficial da União"
 publicacao: "Publicado no DOU de 28.09.10, pelo Despacho 464/10 ."
@@ -23,7 +23,7 @@ Retificação no DOU de 07.10.10.
 
 Ratificação Nacional no DOU de 15.10.10, pelo Ato Declaratório 11/10 .
 
-Altera o Convênio ICMS 76/09, que autoriza os Estados do Amapá e Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita- detalhe - MFD para fins de substituição de equipamento sem requisito de MFD.
+Altera o Convênio ICMS 76/09, que autoriza os Estados do Amapá e Pará a conceder crédito presumido do ICMS na aquisição de equipamento Emissor de Cupom Fiscal - ECF, com requisito de Memória de Fita-detalhe - MFD para fins de substituição de equipamento sem requisito de MFD.
 
 **O Conselho Nacional de Política Fazendária - CONFAZ,** na sua 139ª reunião ordinária, realizada em Belo Horizonte, MG, no dia 24 de setembro de 2010, tendo em vista o disposto na Lei Complementar nº 24, de 7 de janeiro de 1975, resolve celebrar o seguinte:
 

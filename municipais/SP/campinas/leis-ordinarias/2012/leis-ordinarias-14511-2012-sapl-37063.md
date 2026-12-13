@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; AUTORIA: VEREADOR DR. E
 fonte: "https://sapl.campinas.sp.leg.br/norma/37063"
 fonte_texto: "https://sapl.campinas.sp.leg.br/media/sapl/public/normajuridica/2012/37063/37063_texto_integral.pdf"
 sha256_fonte: "7494c1ad80d013e7f278661c1d07e35421e53ba31c968de838b623b9802ae73d"
-sha256_texto: "9e154e578e0d16a33184fd8129725442abcdcb2b8811159d6c13c592662dca77"
+sha256_texto: "070616efb0be529db38b762d323b422bd6c78014d46e3636c5f5cdaf232ecd21"
 baixado_em: "2026-10-21"
 ---
 
@@ -29,7 +29,7 @@ A Câmara Municipal aprovou e eu, seu Presidente, Thiago Ferrari, promulgo nos t
 
 **Art. 3º** O Município de Campinas poderá celebrar convênios, parcerias, termos de cooperação com o Ministério do Meio Ambiente, empresas, entidades civis e órgãos não governamentais para viabilizar a Semana Municipal de Conscientização sobre a Importância da Amazônia para o Brasil e para o Mundo.
 
-**Art. 4°** As despesas decorrentes da execução da presente Lei correrão por conta de dota-ções orçamentárias próprias, suplementadas se necessário.
+**Art. 4°** As despesas decorrentes da execução da presente Lei correrão por conta de dotações orçamentárias próprias, suplementadas se necessário.
 
 **Art. 5º** Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário
 

@@ -17,19 +17,19 @@ baixado_em: 2026-10-13
 
 LEI N.º 5.64l , de 28 de agosto de 1992
 
-Reajusta vencimentos, salários, sol- dos, proventos e pensões dos servido- res do Poder Executivo, e dá outras providências.
+Reajusta vencimentos, salários, sol- dos, proventos e pensões dos servidores do Poder Executivo, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10110 a seguinte Lei;
 
-Art. lQ - Ficam reajustados em 157% (cento e cin- quenta e sete por cento) os valores dos níveis iniciais de venci- mento, referências, salários, proventos e soldos dos servidores ci vis e militares, ativos e inativos, do Poder Executivo.
+Art. lQ - Ficam reajustados em 157% (cento e cinquenta e sete por cento) os valores dos níveis iniciais de vencimento, referências, salários, proventos e soldos dos servidores ci vis e militares, ativos e inativos, do Poder Executivo.
 
 S 10 - O benefício ora concedido será extensivo aos servidores das Autarquias, Orgãos de Regime Especial e Fundações mantidas pelo Estado.
 
 S 20 - O reajuste de que trata este artigo será ef~ tuado em duas parcelas iguais, não cumulativas de 78,5% (setenta e oito vírgula cinco por cento), nos meses de agosto e setembro de 1992.
 
-**Art. 20** - Os cargos de provimento em comissão e as funções de confiança serão reajustados na forma prevista no arti- go precedente.
+**Art. 20** - Os cargos de provimento em comissão e as funções de confiança serão reajustados na forma prevista no artigo precedente.
 
-Art. JQ - Os valores das pensões pagas a conta do Tesouro do Estado e de cada cota do auxílio família serão reajus- tados nos mesmos Índices e condições estabelecidos no artigo ri- meiro, desta Lei.
+Art. JQ - Os valores das pensões pagas a conta do Tesouro do Estado e de cada cota do auxílio família serão reajustados nos mesmos Índices e condições estabelecidos no artigo ri- meiro, desta Lei.
 
 CAE/nvs
 

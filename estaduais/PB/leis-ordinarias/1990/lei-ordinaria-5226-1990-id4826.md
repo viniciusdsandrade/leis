@@ -19,11 +19,11 @@ GOVERNO DA P ARA1BA
 
 LEI N.º 5. 226 , de 17 de janeiro de 1990
 
-Reconhece de Utilidade Pública a Associa- ção de Mães Risoleta Neves, e determina outras providências.
+Reconhece de Utilidade Pública a Associação de Mães Risoleta Neves, e determina outras providências.
 
 O GOVERNADOR DO ESTADO DA PARA1BA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-Art. lQ - Fica reconhecida de Utilidade Pública a Asso- ciação de Mães Risoleta Neves, com sede na cidade de João Pessoa-Pb.
+Art. lQ - Fica reconhecida de Utilidade Pública a Associação de Mães Risoleta Neves, com sede na cidade de João Pessoa-Pb.
 
 Art. 2Q - Esta Lei entrará em vigor a partir da data de sua publicação, revogando-se as disposições em contrário.
 

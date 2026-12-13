@@ -42,7 +42,7 @@ Governo do Estado de Rondônia 02. decididos pelo critério de maioria absoluta 
 
 **Art. 3º** - Revogam-se as disposições em contrário. Palácio do Governo do Estado de Rondô nia, em 14 de junho de 1995, 1070 da República. VALDER RAUPE DE MATOS Governador GOVERNO DE Rua Dom Pedro II - 608 Palácio Getúlio Vargas - Centro RONDÔNIA Tel.: (069) 223-3000 - Fax: (069) 224-3520 CEP: 78900-000 - Porto Velho-RO UNIÃO E TRABALHO
 
-Oficial ASSEMBLÉIA LEGISLATIVA Pubicado no DO ESTADO DE RONDÔNIA Of. S/68/95. Porto Velho/RO, 24 de agosto de 1995. Senhor Secretário, Solicitamos de Vossa Excelência providências no sentido da publicação em tempo hábil, de errata ao Diário Ofi- cial do Estado nº 3286, de 16 de junho de 1995, por ter saído com incorreção. Na oportunidade, reafirmamos protestos de consi- deração e apreço. Deputado FRANCISCO SALES 19 SECRETÁRIO A Sua Excelência, o Senhor JOSÉ DE ALMEIDA JÚNIOR DD. Secretário-Chefe da Casa Civil NESTA RUA MAJOR AMARANTES, S/N° - BAIRRO ARIGOLANDIA FONES: (069) 223.3585 - 223.3601 PORTO VELHO - RONDÔNIA
+Oficial ASSEMBLÉIA LEGISLATIVA Pubicado no DO ESTADO DE RONDÔNIA Of. S/68/95. Porto Velho/RO, 24 de agosto de 1995. Senhor Secretário, Solicitamos de Vossa Excelência providências no sentido da publicação em tempo hábil, de errata ao Diário Oficial do Estado nº 3286, de 16 de junho de 1995, por ter saído com incorreção. Na oportunidade, reafirmamos protestos de consideração e apreço. Deputado FRANCISCO SALES 19 SECRETÁRIO A Sua Excelência, o Senhor JOSÉ DE ALMEIDA JÚNIOR DD. Secretário-Chefe da Casa Civil NESTA RUA MAJOR AMARANTES, S/N° - BAIRRO ARIGOLANDIA FONES: (069) 223.3585 - 223.3601 PORTO VELHO - RONDÔNIA
 
 ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA ERRATA Ao Diário Oficial do Estado n° 3286, de 16 de ju nho de 1995, no Art. 19 da Lei Complementar n° 129, de 14 de junho de 1995. ONDE SE LÊ:
 
@@ -52,12 +52,12 @@ I -
 
 II -
 
-III - seja considerado apto em exame psicotécni- co, aplicado por psicólogos por meio de provas escritas, desen volvidas para esse fim. LEIA-SE:
+III - seja considerado apto em exame psicotécnico, aplicado por psicólogos por meio de provas escritas, desen volvidas para esse fim. LEIA-SE:
 
 **Art. 1°** "Art. 33
 
 **§ 19** I
 
-III - seja considerado apto em exame psicotécni- co específico, aplicado por psicólogos por meio de provas es- critas, desenvolvidas para esse fim. RUA MAJOR AMARANTES, S/N° - BAIRRO ARIGOLANDIA FONES: (069) 223.3585 - 223.3601 PORTO VELHO - RONDONIA
+III - seja considerado apto em exame psicotécnico específico, aplicado por psicólogos por meio de provas escritas, desenvolvidas para esse fim. RUA MAJOR AMARANTES, S/N° - BAIRRO ARIGOLANDIA FONES: (069) 223.3585 - 223.3601 PORTO VELHO - RONDONIA
 
 1º 373760 da28108195 Oficiai Diário 037AIBJ8ND22A Pubicado no 0R 30 00AT23 00 TOBE D

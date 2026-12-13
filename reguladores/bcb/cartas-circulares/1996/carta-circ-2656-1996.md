@@ -20,9 +20,9 @@ CARTA-CIRCULAR N. 002656
 
 Esclarece sobre a utilizacao das Notas do Tesouro Nacional, serie D (NTN-D), adquiridas para a finalidade de que trata o art. 1. da Circular n. 2.670, de 01.03.96.
 
-Esclarecemos que as Notas do Tesouro Nacional, Serie D (NTN-D), adquiridas para fins do direcionamento de que trata a Circu- lar n. 2.670, de 01.03.96, e computadas na alinea "e" do inciso V, item 1, da Carta-Circular n. 2.630, de 01.03.96, n`o podem ser utili- zadas para cumprimento de exigibilidade de qualquer modalidade de re- colhimento compulsºrio/encaixe obrigatorio.
+Esclarecemos que as Notas do Tesouro Nacional, Serie D (NTN-D), adquiridas para fins do direcionamento de que trata a Circular n. 2.670, de 01.03.96, e computadas na alinea "e" do inciso V, item 1, da Carta-Circular n. 2.630, de 01.03.96, n`o podem ser utilizadas para cumprimento de exigibilidade de qualquer modalidade de recolhimento compulsºrio/encaixe obrigatorio.
 
-2. Esta Carta-Circular entra em vigor na data de sua pu- blicacao.
+2. Esta Carta-Circular entra em vigor na data de sua publicacao.
 
 Brasilia, 12 de junho de 1996.
 

@@ -17,21 +17,21 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 4.111 , de 22 de de 1979 novembro Cria o Distrito de São Domingos, e dá outras pro- vidências.
+LEI N.° 4.111 , de 22 de de 1979 novembro Cria o Distrito de São Domingos, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
-**Art. 1°** - Fica criado no Município de Pombal, o Dis trito Administrativo e Judiciário denominado de São Domingos, cu- jos limites são os seguintes:
+**Art. 1°** - Fica criado no Município de Pombal, o Dis trito Administrativo e Judiciário denominado de São Domingos, cujos limites são os seguintes:
 
 a) Ao Norte, começando pela fazenda Cajazeiras, des cendo pela BR-230 e indo até o Sítio Riachão.
 
 b) Ao Sul, com o Distrito de Várzea Comprida, e as propriedades "Cajazeiras", 'Maitá" e "Figueiras".
 
-c) A Leste, começando pelo Sítio Riachão e prolon- gando-se até os Sítios Estreito e Jurema.
+c) A Leste, começando pelo Sítio Riachão e prolongando-se até os Sítios Estreito e Jurema.
 
-d) A Oeste, limita-se com o Município de Souza, partindo da propriedade "Cajazeiras" e prolongando-se até os limi- tes do Distrito de Varzea Comprida.
+d) A Oeste, limita-se com o Município de Souza, partindo da propriedade "Cajazeiras" e prolongando-se até os limites do Distrito de Varzea Comprida.
 
-**Art. 2°** - Fica o Poder Executivo autorizado a criar um Cartório de pessoas naturais de registro de nascimento e óbito, e bem assim, uma Sub-Delegacia de Polícia, com os respectivos su- plentes, com jurisdição no Distrito ora instituído, na forma da Lei.
+**Art. 2°** - Fica o Poder Executivo autorizado a criar um Cartório de pessoas naturais de registro de nascimento e óbito, e bem assim, uma Sub-Delegacia de Polícia, com os respectivos suplentes, com jurisdição no Distrito ora instituído, na forma da Lei.
 
 **Art. 3°** - A instalação do novo Distrito, dar-se-á trinta dias após a publicação desta Lei, perante o Juiz de Direito da Comarca, do qual faça parte.
 

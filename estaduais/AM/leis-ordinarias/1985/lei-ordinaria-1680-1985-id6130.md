@@ -67,7 +67,7 @@ XXI - Os valores das Funções Gratificadas da Assembléia Legislativa são os f
 
 **Art. 2º** - Os vencimentos e salários básicos, representações e gratificações dos servidores públicos da Administração Direta e das Autarquias do Poder Executivo, da Secretaria do Tribunal de Justiça, da Assembléia Legislativa, do Tribunal de Contas e do Conselho de Contas dos Municípios, não abrangidos pelas Tabelas I a XXI, desta Lei, ficam reajustados em 89% (oitenta e nove por cento), a partir de 1º de maio de 1985.
 
-Parágrafo Único - Fica o Poder Executivo autorizado a corrigir, através de Decreto, as distorções nas Tabelas de Salários das Autarquias, se ocorrer eliminação da diferença dos valores existentes entre os níveis salariais básicos, decorren-tes da aplicação do percentual fixado por esta Lei.
+Parágrafo Único - Fica o Poder Executivo autorizado a corrigir, através de Decreto, as distorções nas Tabelas de Salários das Autarquias, se ocorrer eliminação da diferença dos valores existentes entre os níveis salariais básicos, decorrentes da aplicação do percentual fixado por esta Lei.
 
 **Art. 3º-O** piso salarial do Estado fica fixado em Cr$ 333.500 (trezentos e trinta e três mil e quinhentos cruzeiros), a partir de 1º de maio de 1985, aplicável aos órgãos da Administração Direta e Autarquias do Poder Executivo, Poder Judiciário, Poder Legislativo, Tribunal de Contas e Conselho de Contas dos Municípios.
 
@@ -111,7 +111,7 @@ e) licença para tratamento de saúde ou em virtude de gestação.
 
 **Art. 13** - Os proventos de aposentadoria e de disponibilidade dos servidores estatutários dos Poderes Executivo, Judiciário e Legislativo, do Tribunal de Contas e do Conselho de Contas dos Municípios, terão sempre por base o valor do vencimento, reajustado nos termos desta Lei, do cargo de igual nomenclatura de que era titular no Quadro do órgão onde o servidor foi inativado.
 
-Parágrafo Único - Aplicar-se-á sobre os proventos atuais o disposto no artigo 2º desta Lei, quando não mais existir cargo de igual denominação ao de que o aposentado ou disponível era titular no órgão onde era lotado, ressalvada a hipótese de transformação de nomenclatura do cargo ocupado no momento de sua transferência para a inatividade, caso em que será apli-cado o disposto no "caput" deste artigo.
+Parágrafo Único - Aplicar-se-á sobre os proventos atuais o disposto no artigo 2º desta Lei, quando não mais existir cargo de igual denominação ao de que o aposentado ou disponível era titular no órgão onde era lotado, ressalvada a hipótese de transformação de nomenclatura do cargo ocupado no momento de sua transferência para a inatividade, caso em que será aplicado o disposto no "caput" deste artigo.
 
 **Art. 14** - VETADO
 

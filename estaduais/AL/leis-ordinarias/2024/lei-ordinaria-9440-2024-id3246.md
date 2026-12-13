@@ -17,7 +17,7 @@ LEI Nº 9.440, DE 27 DE DEZEMBRO DE 2024.
 
 ALTERA A LEI ESTADUAL Nº 5.077, DE 12 DE JUNHO DE 1989, QUE TRATA DO ITCD; A LEI ESTADUAL Nº 5.900, DE 27 DE DEZEMBRO DE 1996, QUE DISPÕE SOBRE O ICMS; ALTERA A LEI ESTADUAL Nº 5.981, DE 1997 QUE CONSOLIDA OS CRITÉRIOS DE APURAÇÃO, DEFINE OS PRAZOS DE ENTREGA DAS PARCELAS DO PRODUTO DA ARRECADAÇÃO DOS IMPOSTOS QUE MENCIONA E DAS TRANSFERÊNCIAS, ASSEGURADAS AOS MUNICÍPIOS ALAGOANOS; A LEI ESTADUAL Nº 6.149, DE 11 DE MAIO DE 2000, QUE INSTITUI O INCENTIVO À ATIVIDADE FAZENDÁRIA – IAF; A LEI ESTADUAL Nº 6.167, DE 31 DE JULHO DE 2000, QUE DISPÕE SOBRE O REGIME DE DIFERIMENTO DO ICMS NAS OPERAÇÕES COM ÁLCOOL ETÍLICO HIDRATADO COMBUSTÍVEL QUE ESPECIFICA; A LEI ESTADUAL Nº 6.474, DE 24 DE MAIO DE 2004, QUE ESTABELECE A ANTECIPAÇÃO TRIBUTÁRIA DO ICMS NAS AQUISIÇÕES INTERESTADUAIS; A LEI ESTADUAL Nº 6.558, DE 30 DE DEZEMBRO DE 2004, QUE INSTITUI O FUNDO ESTADUAL DE COMBATE E ERRADICAÇÃO DA POBREZA – FECOEP; A LEI ESTADUAL Nº 6.771, DE 16 DE NOVEMBRO DE 2006, QUE DISPÕE SOBRE O PROCESSO ADMINISTRATIVO TRIBUTÁRIO – PAT; A
 
-LEI ESTADUAL Nº 6.991, DE 24 DE OUTUBRO DE 2008, QUE DISPÕE SOBRE A CRIAÇÃO DO PROGRAMA DE ESTÍMULO À CIDADANIA FISCAL DO ESTADO DE ALAGOAS; E A LEI ESTADUAL Nº 8.084, DE 28 DE DEZEMBRO DE 2018, QUE INSTITUI O INCENTIVO À MODERNIZAÇÃO DA RELAÇÃO FISCO- CONTRIBUINTE, COMO FORMA DE GARANTIR EFETIVIDADE AO PROGRAMA CONTRIBUINTE ARRETADO.
+LEI ESTADUAL Nº 6.991, DE 24 DE OUTUBRO DE 2008, QUE DISPÕE SOBRE A CRIAÇÃO DO PROGRAMA DE ESTÍMULO À CIDADANIA FISCAL DO ESTADO DE ALAGOAS; E A LEI ESTADUAL Nº 8.084, DE 28 DE DEZEMBRO DE 2018, QUE INSTITUI O INCENTIVO À MODERNIZAÇÃO DA RELAÇÃO FISCO-CONTRIBUINTE, COMO FORMA DE GARANTIR EFETIVIDADE AO PROGRAMA CONTRIBUINTE ARRETADO.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS Faço saber que o Poder Legislativo Estadual decreta e eu sanciono a seguinte Lei:
 
@@ -299,7 +299,7 @@ IV – o § 2º ao art. 26, renumerando-se o parágrafo único para § 1º:
 
 V – o § 4º ao art. 96:
 
-“Art. 96. Os contribuintes que, antes de qualquer procedimento fiscal, procurarem espontaneamente a repartição fiscal de seu domicílio para sanar irregularidades, além da incidência de juros de mora, conforme couber, sujeitar- se-ão aos seguintes acréscimos moratórios:
+“Art. 96. Os contribuintes que, antes de qualquer procedimento fiscal, procurarem espontaneamente a repartição fiscal de seu domicílio para sanar irregularidades, além da incidência de juros de mora, conforme couber, sujeitar-se-ão aos seguintes acréscimos moratórios:
 
 **§ 4º** Não se aplica o disposto no § 3º no caso em que o descumprimento da obrigação acessória tiver beneficiado terceiros com qualquer vantagem indevida, inclusive quando relacionada à falsificação na forma ou no conteúdo dos documentos iscais, competindo ao contribuinte de que trata o caput deste artigo demonstrar a inocorrência de tal circunstância.” (AC)
 

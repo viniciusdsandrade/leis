@@ -169,7 +169,7 @@ I - cumprimento das metas estabelecidas no Plano Plurianual e na Lei de Diretriz
 
 II - gestão orçamentária, financeira, operacional e patrimonial dos órgãos e entidades do Estado, da aplicação de subvenção e renúncia de receita, ben1 como da aplicação de recursos públicos por pessoas físicas e entidades de direito privado;
 
-III - operações de crédito, avais, garantias, contra- garantias, direitos e haveres do Estado;
+III - operações de crédito, avais, garantias, contra-garantias, direitos e haveres do Estado;
 
 IV - quaisquer procedimentos administrativos dos quais resultem receitas, realização de despesa ou assunção de obrigações de natureza pecuniária pelas quais responda os órgãos e/ou entidades da Administração Pública Estadual nos órgãos da administração estadual;
 
@@ -261,7 +261,7 @@ dispensando-se a solicitação, no caso do inciso I, se o curso for programado p
 
 **Art. 23.** Ao servidor que, em decorrência da aplicação da presente Lei, passar a perceber remuneração mensal inferior à que vinha recebendo, é assegurado o pagamento da diferença como vantagem pessoal irreajustável, a ser absorvida pelas promoções funcionais previstas nesta Lei ou na concessão de reajuste ou vantagem de qualquer natureza.
 
-**Art. 24.** Os atuais Auditores de Contas Públicas que concluírem, até dezembro de 2009, cursos de graduação e de pós- graduação, indicados no art.1 \ desta Lei, farão jus à promoção funcional de acordo com as normas previstas na Lei n° 7.941, de 05 de janeiro de 2006 . ~
+**Art. 24.** Os atuais Auditores de Contas Públicas que concluírem, até dezembro de 2009, cursos de graduação e de pós-graduação, indicados no art.1 \ desta Lei, farão jus à promoção funcional de acordo com as normas previstas na Lei n° 7.941, de 05 de janeiro de 2006 . ~
 
 **Art. 25.** Esta Lei entrará em vigor na data de sua publicação.
 

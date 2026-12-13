@@ -19,7 +19,7 @@ GOVÊRNO DA PARAIBA LIl N. 2.718 de 2 de Janeiro de 19 62 Autoriza o Govêrno do
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu san ciono a seguinte Lei:
 
-**Art. 1º** - Fica o Govêrno do Estado autorizado a ele var para (r$240.000,00(duzentos e quarenta mil cruzeiros) a sub- vençao concedida anteriormente ao "PAVILHAO DE TUBERCULOSOS", ane xo ao Hospital Regional de Cajazeiras.
+**Art. 1º** - Fica o Govêrno do Estado autorizado a ele var para (r$240.000,00(duzentos e quarenta mil cruzeiros) a subvençao concedida anteriormente ao "PAVILHAO DE TUBERCULOSOS", ane xo ao Hospital Regional de Cajazeiras.
 
 **Art. 22** - As despesas decorrentes da presente Lei conatará do Orçamento do Estado para o exercício de 1962.
 

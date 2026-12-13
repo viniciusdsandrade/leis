@@ -37,7 +37,7 @@ Art. 2º: O processo eleitoral será regido pela Resolução COFFITO nº 519, de
 
 Art. 3º: O sorteio público aleatório para a formação da Comissão Eleitoral e eventual cadastro de reserva, entre os profissionais residentes na cidade-sede do CREFITO-11 e na região metropolitana, será realizado no dia 13 de fevereiro de 2023, às 08h00, no auditório da sede desta Autarquia, localizado em SCS Quadra 8, Venâncio Shopping, Bloco B60, 4º andar, Sala 440, Setor Comercial Sul, Brasília/DF, CEP 70333-900.
 
-**§1º** - Que, para fins de sorteio da Comissão Eleitoral, a listagem dos profissionais de-verá contemplar todos aqueles profissionais e residentes na circunscrição da sede do CREFITO-11, ou seja, no Distrito Federal.
+**§1º** - Que, para fins de sorteio da Comissão Eleitoral, a listagem dos profissionais deverá contemplar todos aqueles profissionais e residentes na circunscrição da sede do CREFITO-11, ou seja, no Distrito Federal.
 
 **§2º** - A listagem desses profissionais será divulgada no sítio eletrônico deste Conselho Profissional, com antecedência mínima de 3 (três dias) da data do sorteio, conforme prevê a Resolução COFFITO nº 519, de 13 de março de 2020.
 

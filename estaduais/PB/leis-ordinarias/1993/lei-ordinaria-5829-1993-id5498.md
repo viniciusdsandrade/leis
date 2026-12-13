@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N. 0 s ,829 , de 26 de novembro• de 1993
 
-Reconhece de Utilidade Pública a Ass~ ciação Menores com Cristo de Guarabi- ra e dá outras providências.
+Reconhece de Utilidade Pública a Ass~ ciação Menores com Cristo de Guarabira e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,7 +25,7 @@ O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta 
 
 **Art. 22** - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições.
 
-PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 26 de novembro de 1993; 1052 da Proclamação da RepÚbli- ca.
+PALÁCIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 26 de novembro de 1993; 1052 da Proclamação da RepÚblica.
 
 GOVERNADO~
 

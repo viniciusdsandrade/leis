@@ -25,7 +25,7 @@ O Chefe do Departamento do Meio Circulante - Mecir, no exercício das atribuiç�
 
 R E S O L V E:
 
-**Art. 1º** Esta Carta Circular divulga os procedimentos a se- rem adotados pelas instituições financeiras em relação à retenção de cédulas danificadas por dispositivos antifurto, em conformidade com o disposto no art. 2º da Circular nº 3.538, de 1º de junho de 2011.
+**Art. 1º** Esta Carta Circular divulga os procedimentos a serem adotados pelas instituições financeiras em relação à retenção de cédulas danificadas por dispositivos antifurto, em conformidade com o disposto no art. 2º da Circular nº 3.538, de 1º de junho de 2011.
 
 ##### Seção I Dos procedimentos para as cédulas danificadas supostamente por dispositivo antifurto, retidas pelas instituições financeiras, do público não bancário ou de sua propriedade.
 
@@ -51,7 +51,7 @@ I - na hipótese de cédula danificada por dispositivo antifurto, a instituiçã
 
 II - caso não seja possível determinar que a cédula tenha sido danificada por dispositivo antifurto, o valor correspondente será creditado na conta Reservas Bancárias ou Conta de Liquidação da instituição financeira, a qual deverá:
 
-a) efetuar o crédito do valor correspondente devido na conta corrente do portador correntista, no prazo de 24 (vinte e qua- tro) horas após receber o crédito do valor; ou
+a) efetuar o crédito do valor correspondente devido na conta corrente do portador correntista, no prazo de 24 (vinte e quatro) horas após receber o crédito do valor; ou
 
 b) comunicar a disponibilidade do valor correspondente ao portador não correntista, no prazo máximo de 3 (três) dias úteis, após a sua recepção.
 

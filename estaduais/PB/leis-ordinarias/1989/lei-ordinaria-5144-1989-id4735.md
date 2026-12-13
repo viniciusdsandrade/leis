@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 LEI N.º 5.144 , de 31 de maio de 1989
 
-Reajusta valores de vencimentos de servidores estaduais, e dá outras pro- vidências.
+Reajusta valores de vencimentos de servidores estaduais, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
@@ -25,13 +25,13 @@ Art. lQ - São reajustados para os valores constantes dos
 
 anexos I e II a esta Lei, os niveis de vencimento das categorias funcio nais especificada s.
 
-**Art. 29** - A retribuição dos cargos de provimento em co- missão do Serviço Civil da Administraçã o Direta do Poder Executivo pas- sa a ser a constante do Anexo III, Tabelas 1 a 4.
+**Art. 29** - A retribuição dos cargos de provimento em comissão do Serviço Civil da Administraçã o Direta do Poder Executivo passa a ser a constante do Anexo III, Tabelas 1 a 4.
 
-**Art. 39** - ~ fixado em NCz$ 299,05 (duzentos e noventa e nove cruzados novos e cinco centavos) o valor do soldo do Coronel, Sim- bolo PM-14, obdecidos para os demais postos e graduações os lndices da Tabela de Escalonament o Vertical da Lei nQ 4.975, de 17 de outubro de 1985.
+**Art. 39** - ~ fixado em NCz$ 299,05 (duzentos e noventa e nove cruzados novos e cinco centavos) o valor do soldo do Coronel, Simbolo PM-14, obdecidos para os demais postos e graduações os lndices da Tabela de Escalonament o Vertical da Lei nQ 4.975, de 17 de outubro de 1985.
 
 **Art. 49** - Revogam-se as disposições em contrário.
 
-**Art. 59** - Esta Lei entra em vigor na data de sua publica- ção, retroagindo seus efeitos ao dia lQ de maio de 1989.
+**Art. 59** - Esta Lei entra em vigor na data de sua publicação, retroagindo seus efeitos ao dia lQ de maio de 1989.
 
 ' V
 

@@ -33,15 +33,15 @@ TA DATA 1÷70 Z.D
 
 **§ 10** - Para os fins previstos néste artigo, a FUNGER poderá celebrar acôrdos, convénios e contratos con entidades públicas • privadas, federais, estaduais e municipais.
 
-**§ 29** - A FUNGER podorá estendor seus serviços a todo o ter- ritório do Estado da Paraíba, instalando e operando dependéncias hospitala - res complementares, nediante proposta do seu Conselho Deliborativo, aprovada pelo Governador do Estado.
+**§ 29** - A FUNGER podorá estendor seus serviços a todo o território do Estado da Paraíba, instalando e operando dependéncias hospitala - res complementares, nediante proposta do seu Conselho Deliborativo, aprovada pelo Governador do Estado.
 
 **Art. 48** - O patrimônio da FUNGER será constituído des
 
-I - bens nóveis o imóveis integrantes do Hospital da Polí- cia Militar do Estado, adquiridos pelo proprio Batado ou qualquer de suas an tarquias;
+I - bens nóveis o imóveis integrantes do Hospital da Polícia Militar do Estado, adquiridos pelo proprio Batado ou qualquer de suas an tarquias;
 
 II - doaçõos e subvenções, de pessoas físicas ou oriundas de entidades públicas e privadas, nacionais, estrangoiras e internacionais;
 
-III - dotaçõos orçamentárias consignadas pela União, pelo Be- tado, pelos Municípios e respectivas autarquias, emprésas públicas e socieda des de econonia mista;
+III - dotaçõos orçamentárias consignadas pela União, pelo Betado, pelos Municípios e respectivas autarquias, emprésas públicas e socieda des de econonia mista;
 
 IV - bens noveis o inóveis, livres de ônus, transferidos eu caráter definitivo, por entidades publicas o privadas, nacionais, estrangoi- ras o internacionais;
 
@@ -49,7 +49,7 @@ V - rendas líquidas derivadas dos serviços prestados • d a aplicação dos s
 
 **Art. 58** - A FUNGER podera indiante autorização do seu Conag Lho Deliberativo e aprovação do Governador de /fetado, contrair emprestimos no país, o no exterior, respoitadas as formalidades logais.
 
-**Art. 68** - Vedada a manutenção en Caixa de importáncia supe- rior a 10 (des) salários níninos vigentos no Estado, os recursos financeiros da FUNGAR serão obrigatóriamente desentiada na Banco do Estado da Paraíba S/A (BEP) e movinentados modianto cheques nominativos, assinados pelo respec tiro Diretor Exocutivo e pelo encarregado dos seus serviços financeiros.
+**Art. 68** - Vedada a manutenção en Caixa de importáncia superior a 10 (des) salários níninos vigentos no Estado, os recursos financeiros da FUNGAR serão obrigatóriamente desentiada na Banco do Estado da Paraíba S/A (BEP) e movinentados modianto cheques nominativos, assinados pelo respec tiro Diretor Exocutivo e pelo encarregado dos seus serviços financeiros.
 
 - 3-
 
@@ -121,9 +121,9 @@ VIII- propor ao Govornador do Estado a expansão dos sorvi - ços da FUNGER.
 
 I - representar a FUNGER, en juízo ou fora dóle;
 
-II - participar, son diroito a voto, das reuniõos do Conse- lho Deliberativo;
+II - participar, son diroito a voto, das reuniõos do Conselho Deliberativo;
 
-III- propor ao Conselho Deliberativo quaisquer normas que permitom mantor a ampliar, com a máxina eficiência possívol, os órgãos o ser- viços da FUNGER;
+III- propor ao Conselho Deliberativo quaisquer normas que permitom mantor a ampliar, com a máxina eficiência possívol, os órgãos o serviços da FUNGER;
 
 IV - dirigir o Hospital Edson Ramalho o os demais órgãos • sorviços tochicos e administrativos da FINGER de acórdo con os respoctivos Eg tatutos e Reginento Intorno;
 
@@ -147,6 +147,6 @@ III - Presidente do Montepio do Estado da Paraíba (MBP).
 
 **Art. 14** - Cabe ao Conselho Fiscal da FUNGER acompanhar e f18 calizar o cumprimonto de tódas as normas estatutarias e rogimentais da entida de, bom como a aplicação dos respectivos recursos, podendo promover as modi - das que julgar nocessárias à presorvação do patrisónio, da finalidade e dos normas regulamentares.
 
-**Art. 15** - O Chefe do Podor Executivo designara coniasão pa - ra, sob a prosidência do Secretário do Interior e Justiça, promover os atos institutivos da FUNGER e olaborar os respoctivos Estatutos, que sarão aprova- dos modiante Decreto.
+**Art. 15** - O Chefe do Podor Executivo designara coniasão pa - ra, sob a prosidência do Secretário do Interior e Justiça, promover os atos institutivos da FUNGER e olaborar os respoctivos Estatutos, que sarão aprovados modiante Decreto.
 
 **Art. 16** - Esta Lo1 entrará en vigor na data de sua publica - ção, rovogadas as disposiçõos em contrário. Palácio do Govérno do Estado da Paraíba, em João PosBoa, 28 da RepúblIca. do 1969; 818 da Proclamação de novembro

@@ -43,7 +43,7 @@ IV - Câmaras Técnicas.
 
 #### CAPÍTULO II DO PLENÁRIO
 
-**Art. 5.º** O Plenário do CEMAAM é o órgão máximo decisório e será constituído por representantes, titulares e suplentes, do Poder Público e da Sociedade Civil Organizada, garantindo- se a paridade entre estes, com a seguinte composição:
+**Art. 5.º** O Plenário do CEMAAM é o órgão máximo decisório e será constituído por representantes, titulares e suplentes, do Poder Público e da Sociedade Civil Organizada, garantindo-se a paridade entre estes, com a seguinte composição:
 
 I - Órgãos do Poder Público, na qualidade de membros natos:
 

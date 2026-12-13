@@ -17,11 +17,11 @@ baixado_em: 2026-10-13
 
 ESTADO DE ALAGOAS
 
-LEI COMPLEMENTAR N° 11 /92 ALTERA DISPOSITIVOS DAS LEIS COMPLEMENTARES 01 E 06 DE 27.03.90 E 18.07.91, RESPECTIVA- MENTE E ADOTA OUTRAS PROVIDENCIAS.
+LEI COMPLEMENTAR N° 11 /92 ALTERA DISPOSITIVOS DAS LEIS COMPLEMENTARES 01 E 06 DE 27.03.90 E 18.07.91, RESPECTIVAMENTE E ADOTA OUTRAS PROVIDENCIAS.
 
 O GOVERNADOR DO ESTADO DE ALAGOAS A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE ALAGOAS DECRETA E EU PROMULGO A SEGUINTE LEI COMPLEMENTAR:
 
-**Art. 1º** Os incisos I e IV do Artigo 20 da Lei Comple - mentar nº 01, de 27 de Março de 1 990, com a modificação introdu- zida pelo Artigo 10 da Lei Complementar no 06, de 18 de julho de 1 991, passam a ter a seguinte redação: "Art. 2º - ...
+**Art. 1º** Os incisos I e IV do Artigo 20 da Lei Comple - mentar nº 01, de 27 de Março de 1 990, com a modificação introduzida pelo Artigo 10 da Lei Complementar no 06, de 18 de julho de 1 991, passam a ter a seguinte redação: "Art. 2º - ...
 
 I - População estimada igual ou superior a 5.500 (cinco mil e quinhentos) habitantes;
 

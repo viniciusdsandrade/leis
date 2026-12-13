@@ -12,7 +12,7 @@ versao_texto: "versão padrão pública do texto articulado oficial, capturada e
 fonte: "https://sapl.brasilandiademinas.mg.leg.br/norma/774"
 fonte_texto: "https://sapl.brasilandiademinas.mg.leg.br/ta/622/text"
 sha256_fonte: "3d58116708998f01714e2370e6c9f1f3c5b5c79d768fe1fc66894cd11672faec"
-sha256_texto: "852fed17b599c9cb1ce8ba9de8144f4405a5913191af08f09bff7d7c18a4f175"
+sha256_texto: "568c2740b2d2d3efb8dff1d8b6619af5de9470e1ec3335cb1867e003880e2581"
 capturado_em_fonte: "2026-10-27T19:40:23.044118-03:00"
 fuso_dia_captura: "America/Recife"
 baixado_em: "2026-10-27"
@@ -59,7 +59,7 @@ Poderá ainda a Administração Pública Municipal, no interesse do serviço e m
 
 Art. 3º.
 
-Quando os serviços exigirem atividades continuas de regime de turnos ou escalas, em período igual ou superior a doze horas ininterruptas, em função de atendimento ao público ou trabalho no período noturno, é facultado ao dirigente máximo do órgão ou da entidade autorizar os servidores a cumprir jornada de trabalho de seis horas diárias e carga horária de trinta horas semanais, devendo- se, neste caso, dispensar o intervalo para refeições.
+Quando os serviços exigirem atividades continuas de regime de turnos ou escalas, em período igual ou superior a doze horas ininterruptas, em função de atendimento ao público ou trabalho no período noturno, é facultado ao dirigente máximo do órgão ou da entidade autorizar os servidores a cumprir jornada de trabalho de seis horas diárias e carga horária de trinta horas semanais, devendo-se, neste caso, dispensar o intervalo para refeições.
 
 
 § 1º

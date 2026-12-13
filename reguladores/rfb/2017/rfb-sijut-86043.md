@@ -14,7 +14,7 @@ fonte: "https://normasinternet2.receita.fazenda.gov.br/#/consulta/externa/86043/
 fonte_api: "https://normasinternet2.receita.fazenda.gov.br/api/consulta-externa/ato/86043/visao/original"
 fonte_indice: "https://normas.receita.fazenda.gov.br/api/indexacao/ato/pesquisar"
 id_rfb: "86043"
-sha256_texto: "2a67c69229a475d89ea3cd43fdfd6e41590f30721819028818599e8fcbe27075"
+sha256_texto: "1bbbb0aa809621f3d84f55b71b3ba0afb362cff70a15b77d10cefba7d2ae8bd3"
 baixado_em: "2026-10-16"
 ---
 # Ato Declaratório Executivo DRF/REC nº 85, de 8 de setembro de 2017
@@ -25,7 +25,7 @@ O DELEGADO DA RECEITA FEDERAL DO BRASIL EM RECIFE/PE, no uso das atribuições q
 
 **Art. 1º.** HABILITADA a operar como beneficiária do Regime Especial de Incentivo para o Desenvolvimento da Infra-Estrutura (REIDI), a empresa POÇO FUNDO ENERGIA S/A – CNPJ nº 11.296.694/0001-72, sita na Rua Francisco da Cunha, 178 – Sala 13 – Boa Viagem - Recife/PE - CEP 51020-041, na forma da Instrução Normativa RFB nº 758, de 25/07/2007, conforme Portaria nº 220, de 21 de julho de 2017, do Ministério de Minas e Energia, e, ainda, pelo que consta do processo administrativo fiscal nº 10010.001581/0817-92.
 
-**Art. 2º.** O benefício no REIDI poderá ser usufruído nas aquisições e importações realizadas no período de 5 (cinco) anos contado da data da habilitação da pessoa jurídica, titular do projeto de infra- estrutura. (Lei nº 11.488/2007, art. 5º).
+**Art. 2º.** O benefício no REIDI poderá ser usufruído nas aquisições e importações realizadas no período de 5 (cinco) anos contado da data da habilitação da pessoa jurídica, titular do projeto de infra-estrutura. (Lei nº 11.488/2007, art. 5º).
 
 **Art. 3º.** A referida habilitação é específica para Projeto de Geração de Energia Elétrica da Pequena Central Hidrelétrica denominada PCH Poço Fundo, detalhado na Portaria nº 220, de 21 de julho de 2017, expedida pelo MME, cujo prazo estimado para conclusão da obra é de 24 (vinte e quatro) meses.
 

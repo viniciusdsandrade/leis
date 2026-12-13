@@ -17,7 +17,7 @@ m GOVERNO DA PARAÍBA
 
 LEI N.º s. 788 , de 03 de setembro de 19 ~~
 
-Reconhece de Utilidade Pública a Asso- ciação Beneficente dos Moradores do Va le Gramame, do Sítio Gramame, de João Pessoa, Paraíba, e dá outras provi- dências.
+Reconhece de Utilidade Pública a Associação Beneficente dos Moradores do Va le Gramame, do Sítio Gramame, de João Pessoa, Paraíba, e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanc10no a seguinte Lei;
 

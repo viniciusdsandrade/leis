@@ -442,7 +442,7 @@ b.2) Outras Despesas (diárias, jetons, ajuda de custos e indenizações trabalh
 
 **6.1.17.3** Quando a alienação for de navios, independerá de autorização legislativa e será procedida mediante licitação, preferencialmente através de leilão.
 
-**6.1.17.4** A Administração, preferentemente à venda ou doação de bens imóveis, outorgará concessão de direito real de uso, mediante prévia autorização legislativa e concorrência. A concorrência poderá ser dispensada, quando o uso se destinar à concessionário de serviço público, a entidades assistenciais, ou verificar- se relevante interesse público na concessão, devidamente justificado.
+**6.1.17.4** A Administração, preferentemente à venda ou doação de bens imóveis, outorgará concessão de direito real de uso, mediante prévia autorização legislativa e concorrência. A concorrência poderá ser dispensada, quando o uso se destinar à concessionário de serviço público, a entidades assistenciais, ou verificar-se relevante interesse público na concessão, devidamente justificado.
 
 **6.1.17.5** Entende-se por investidura à adjudicação aos proprietários de imóveis lindeiros, por preço nunca inferior ao da avaliação, de área remanescente ou resultante de obra pública, inaproveitável isoladamente, obecedida a legislação pertinente.
 

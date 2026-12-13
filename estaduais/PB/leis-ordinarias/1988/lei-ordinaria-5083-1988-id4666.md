@@ -17,13 +17,13 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAÍBA , de 06 de de 1988
 
-LEI N.° 5.083 setembro Reconhece de Utilidade Públi- ca a Associação dos Moradores e Ami- gos de Pilões-AMAP; e dá outras pro- vidências.
+LEI N.° 5.083 setembro Reconhece de Utilidade Pública a Associação dos Moradores e Amigos de Pilões-AMAP; e dá outras providências.
 
 O GOVERNADOR DO ESTADO DA PARAÍBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica reconhecida de Utilidade Pública a Associa ção dos Moradores e Amigos de Pilões-AMAP, com sede e foro na cidade de Pilões-PB.
 
-**Art. 2º** - Esta lei entra em vigor na data de sua publica- ção.
+**Art. 2º** - Esta lei entra em vigor na data de sua publicação.
 
 **Art. 3º** - Revogam-se as disposições em contrário. PALACIO DO GOVERNO DO ESTADO DA PARAÍBA, em João Pessoa, 06 de setembro de 1988; 1000 da Proclamação da República . TARCÍSIO DE MIRANDA BURITY GOVERNADOR Waldyr Lira dos Santos Lima Secretário da Justiça Solon Henriques de Sã e Benevides Secretario Chefe do Gabinete Ci
 

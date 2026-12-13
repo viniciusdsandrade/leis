@@ -17,13 +17,13 @@ baixado_em: 2026-11-21
 
 RESOLUÇÃO CONAMA nº 5, de 4 de maio de 1994 Publicada no DOU no 101, de 30 de maio de 1994, Seção 1, páginas 7912-7913
 
-Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONA- MA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006
+Correlações: · Em cumprimento ao art. 6o do Decreto no 750/93 e art. 1o, § 1o da Resolução CONAMA no 10/93 · Convalidada pela Resolução CONAMA nº 388/07 para fins do disposto na Lei 11.428, de 22 de dezembro de 2006
 
-Define vegetação primária e secundária nos estágios ini- cial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado da Bahia.
+Define vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica, a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado da Bahia.
 
 O CONSELHO NACIONAL DO MEIO AMBIENTE - CONAMA, no uso das atribuições que lhe são conferidas pela Lei no 6.938, de 31 de agosto de 1981, alterada pela Lei no 8.028, de 12 de abril de 1990, regulamentadas pelo Decreto no 99.274, de 6 de junho de 1990, e Lei no 8.746, de 9 de dezembro de 1993, considerando o disposto na Lei no 8.490, de 19 de novembro de 199243, e tendo em vista o disposto em seu Regimento Interno, e Considerando a necessidade de se definir vegetação primária e secundária nos estágios inicial, médio e avançado de regeneração da Mata Atlântica em cumprimento ao disposto no artigo 6o. do Decreto no 750, de 10 de fevereiro de 1993, na Resolução CONAMA no 10, de 1 de outubro de 1993, e a fim de orientar os procedimentos de licenciamento de atividades florestais no Estado da Bahia, resolve:
 
-**Art. 1o** Vegetação primária é aquela de máxima expressão local, com grande diversi- dade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originas de estrutura e de espécies.
+**Art. 1o** Vegetação primária é aquela de máxima expressão local, com grande diversidade biológica, sendo os efeitos das ações antrópicas mínimos, a ponto de não afetar significativamente suas características originas de estrutura e de espécies.
 
 **Art. 2o** Vegetação secundária ou em regeneração é aquela resultante dos processos naturais de sucessão, após supressão total ou parcial da vegetação primária por ações antrópicas ou causas naturais, podendo ocorrer árvores remanescentes da vegetação primária.
 
@@ -47,13 +47,13 @@ h) Ausência de subosque;
 
 i) A florística está representada em maior frequência para as florestas ombrófila densa e estacional semidecidual: bete (Piper); tiririca (Scleria); erva-de-rato (Pshychotria) (Pa- licourea); canela-de-velho, mundururu (Clidemia) (Miconia) (Henriettea); quaresmeira 43 Lei revogada pela Lei nº 9.649, de 27 de maio de 1998
 
-(Tibouchina); corindiba (Trema); bananeirinha, paquevira (Heliconia); (Telepteris); pia- çaba, indaiá (Attalea); sapé (Imperata); unha-de-gato (Mimosa); assa-peixe (Vernonia); lacre, capianga (Vismia). Para as demais formações florestais: gogoia, coerana (Solanum) (Cestrum); velame, pinhão-bravo (Croton) (Jatropha) (Cnidoscolus); cansanção (Cnidoscolus); jurema, can- deia, calumbi (Mimosa) (Piptadenia); cipós (Anemopaegma) (Pyrostegia): cipó-tingui (Serjania).
+(Tibouchina); corindiba (Trema); bananeirinha, paquevira (Heliconia); (Telepteris); pia- çaba, indaiá (Attalea); sapé (Imperata); unha-de-gato (Mimosa); assa-peixe (Vernonia); lacre, capianga (Vismia). Para as demais formações florestais: gogoia, coerana (Solanum) (Cestrum); velame, pinhão-bravo (Croton) (Jatropha) (Cnidoscolus); cansanção (Cnidoscolus); jurema, candeia, calumbi (Mimosa) (Piptadenia); cipós (Anemopaegma) (Pyrostegia): cipó-tingui (Serjania).
 
 II - Estágio médio de regeneração:
 
 a) Fisionomia arbórea e/ou arbustiva predominando sobre a herbácea, podendo constituir estratos diferenciados; a altura média é de 5 a 12 m para as florestas ombrófila densa e estacional semidecidual e de 3 a 5 m para as demais formações florestais;
 
-b) Cobertura arbórea variando de aberta a fechada, com ocorrência eventual de in- divíduos emergentes;
+b) Cobertura arbórea variando de aberta a fechada, com ocorrência eventual de indivíduos emergentes;
 
 c) Distribuição diamétrica apresentando amplitude moderada, com predomínio dos pequenos diâmetros: DAP médio de 8 a 18 cm para as florestas ombrófila densa e esta-
 
@@ -77,7 +77,7 @@ b) Espécies emergentes ocorrendo com diferentes graus de intensidade;
 
 c) Copas superiores horizontalmente amplas;
 
-d) Epífitas presentes em grande número de espécies e com grande abundância, prin- cipalmente na floresta ombrófila;
+d) Epífitas presentes em grande número de espécies e com grande abundância, principalmente na floresta ombrófila;
 
 e) Distribuição diamétrica de grande amplitude: DAP médio superior a 18 cm para as florestas ombrófila densa e estacional semidecidual e DAP médio superior a 12 cm para as demais formações florestais; f ) Trepadeiras geralmente lenhosas, sendo mais abundantes e ricas em espécies na floresta estacional;
 
@@ -87,7 +87,7 @@ h) Diversidade biológica muito grande devido à complexidade estrutural;
 
 i) Estratos herbáceo, arbustivo e um notadamente arbóreo;
 
-j) Florestas neste estágio podem apresentar fisionomia semelhante à vegetação primá- ria;
+j) Florestas neste estágio podem apresentar fisionomia semelhante à vegetação primária;
 
 k) Subosque normalmente menos expressivo do que no estágio médio;
 
@@ -101,7 +101,7 @@ densa e estacional semidecidual: oiti (Licania) (Couepia); louros (Ocotea) (Nect
 
 **Parágrafo único.** As restingas serão objeto de regulamentação específica.
 
-**Art. 5o** Os parâmetros de altura média e DAP médio definidos nesta Resolução, excetu- ando-se manguezais e restingas, estão válidos para todas as demais formações florestais existentes no território do Estado da Bahia previstas no Decreto no 750/93; os demais parâmetros podem apresentar diferenciações em função das condições de relevo, clima e solos locais; e do histórico do uso da terra.
+**Art. 5o** Os parâmetros de altura média e DAP médio definidos nesta Resolução, excetuando-se manguezais e restingas, estão válidos para todas as demais formações florestais existentes no território do Estado da Bahia previstas no Decreto no 750/93; os demais parâmetros podem apresentar diferenciações em função das condições de relevo, clima e solos locais; e do histórico do uso da terra.
 
 **Art. 6o** Esta Resolução entrará em vigor na data de sua publicação, revogadas as disposições em contrário.
 

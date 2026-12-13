@@ -27,7 +27,7 @@ A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, aprovou e eu promulgo a seguin
 
 **Art. 2°** - O Projeto Assembléia Novo Tempo, consiste em transferir a sede da Assembléia Legislativa do Estado, temporariamente mediante Ato da Mesa Diretora.
 
-**Art. 3°** - A sede da Assembléia Legislativa será transferida para a Câma- ra Municipal de um município do interior do Estado, onde realizar-se-à uma sessão em dia e hora marcada pelo Presidente da Mesa Diretora.
+**Art. 3°** - A sede da Assembléia Legislativa será transferida para a Câmara Municipal de um município do interior do Estado, onde realizar-se-à uma sessão em dia e hora marcada pelo Presidente da Mesa Diretora.
 
 **Art. 4°** - A transferência da sede de que trata o artigo anterior será feita no máximo duas vezes por mês.
 
@@ -37,7 +37,7 @@ A ASSEMBLÉIA LEGISLATIVA DO ESTADO DE RONDÔNIA, aprovou e eu promulgo a seguin
 
 **Art. 7°** - As despesas decorrentes da presente Resolução correrão por conta de dotação orçamentária própria.
 
-**Art. 8°** - As sessões ojeto Assembléia Novo Tempo, re- ger-se-ão pelo Regimento Interno.
+**Art. 8°** - As sessões ojeto Assembléia Novo Tempo, reger-se-ão pelo Regimento Interno.
 
 vi or na data de sua publicação.
 

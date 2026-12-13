@@ -17,7 +17,7 @@ baixado_em: 2026-10-13
 
 GOVÊRNO DA PARAIBA
 
-LEI N.° 3.221 , de 25 de novembro de 19 64 Reconhece de utilidade publica e autoriza o Govêrno do Es- tado a conceder subvençao ao Cen - tro dos Estudantes Paraibanos.
+LEI N.° 3.221 , de 25 de novembro de 19 64 Reconhece de utilidade publica e autoriza o Govêrno do Estado a conceder subvençao ao Cen - tro dos Estudantes Paraibanos.
 
 O GOVERNADOR DO ESTADO DA PARAIBA: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 

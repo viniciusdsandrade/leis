@@ -11,7 +11,7 @@ versao_texto: "texto integral anexado no SAPL municipal; Processo 0687/1997 Norm
 fonte: "https://legislacao.portoalegre.rs.gov.br/norma/29024"
 fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Emenda%2011.pdf"
 sha256_fonte: "7d26b0d3b11b99a2bb36de9be409c919923284d0f2ea8f090085c44acb754698"
-sha256_texto: "98fd01eb9bc1e8da3f5340bfbd94bb00d7bd165c12d039f5eef2b38f6681ecdc"
+sha256_texto: "fdf684e1a5af9c511b8cbed70fd59f7d5f49a8830da44ddcd447471d5d9f920d"
 baixado_em: "2026-10-28"
 ---
 
@@ -45,7 +45,7 @@ nicipio de Porto Alegre, os seguintes paragrafos:
 
 qual podera questionar sua legitimidade.
 
-$ 6º - A exposiçao das contas sera feita nas dependencias da Ca- mara Municipal de Porto Alegre, em horario a ser estabelecido pela Comissão de Economia, Finanças e Orçamento, que designara, tambem, pessoa autorizada para
+$ 6º - A exposiçao das contas sera feita nas dependencias da Camara Municipal de Porto Alegre, em horario a ser estabelecido pela Comissão de Economia, Finanças e Orçamento, que designara, tambem, pessoa autorizada para
 
 prestar informações aos interessados.
 
@@ -53,7 +53,7 @@ $ 7º - Cabera a mencionada Comissão receber eventuais petições apresentadas 
 
 bidas, informando, posteriormente, aos interessados, os resultados apurados.
 
-5 8º - Ate 48 (quarenta e oito) horas antes da exposição das con- tas, a Mesa Diretora fara publicar Edital na ee que notificara horario
+5 8º - Ate 48 (quarenta e oito) horas antes da exposição das contas, a Mesa Diretora fara publicar Edital na ee que notificara horario
 
 e local em que as mesmas poderão ser Vistas, 2º
 

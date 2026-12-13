@@ -27,7 +27,7 @@ O GOVE RNAD OR DO ESTA DO DA PARA ÍBA: Faço saber que o Poder Legislativo decr
 
 **Art. 30** - Revog am-se as dispo siçõe s em contr ário.
 
-PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 07 de janeir o de 199 4 ; 106J» da Procl amaç ão da Repú- blica .
+PALÃCIO DO GOVERNO DO ESTADO DA PARA!BA, em João Pesso a, 07 de janeir o de 199 4 ; 106J» da Procl amaç ão da República .
 
 .e..:-e.- C!CERO DE GOVERNADOR EM E
 

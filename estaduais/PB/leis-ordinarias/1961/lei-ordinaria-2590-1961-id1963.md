@@ -15,7 +15,7 @@ baixado_em: 2026-10-13
 
 > Texto obtido por OCR a partir de PDF escaneado; pode conter erros de reconhecimento.
 
-GOVÊRNO DA PARAIBA LE.l N. 2.590 dz 8 de Novembro de 19 61 Autoriza\_o Govêrno do Estado a con- ceder uma pensao mensal a Joao Izidoro da Costa.
+GOVÊRNO DA PARAIBA LE.l N. 2.590 dz 8 de Novembro de 19 61 Autoriza\_o Govêrno do Estado a conceder uma pensao mensal a Joao Izidoro da Costa.
 
 O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Iei:
 

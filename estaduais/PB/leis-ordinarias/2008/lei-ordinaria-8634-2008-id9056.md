@@ -97,15 +97,15 @@ II- Classe B: os portadores de diploma de graduação e de Curso de Aperfeiçoam
 
 III - Classe C: os portadores de diploma de graduação e de Curso de Especialização na área específica do cargo ou em área afim, com carga horária mínima de 360 (trezentas e sessenta) horas;
 
-IV - Classe D: os portadores de diploma de pós- graduação em nível de Mestrado, com defesa de dissertação, na área específica do cargo ou em área afim;
+IV - Classe D: os portadores de diploma de pós-graduação em nível de Mestrado, com defesa de dissertação, na área específica do cargo ou em área afim;
 
-V - Classe E: os portadores de diploma de pós- graduação em nível de Doutorado, com defesa de tese, na área específica do cargo ou em área afim.
+V - Classe E: os portadores de diploma de pós-graduação em nível de Doutorado, com defesa de tese, na área específica do cargo ou em área afim.
 
 Parágrafo Único. As classes desdobrar-se-ão em Níveis de Referência de um a sete expressos em algarismos romanos.
 
 Seção 11 Do Ingresso na Carreira
 
-**Art. 6°** O ingresso na carreira dos cargos que compõem o Plano de Cargos, Carreira e Remuneração do Grupo Ocupacional Outras Atividades de Nível Superior, código ANS - 900, far- se-á na Classe "A", mediante concurso público de provas ou de provas e
+**Art. 6°** O ingresso na carreira dos cargos que compõem o Plano de Cargos, Carreira e Remuneração do Grupo Ocupacional Outras Atividades de Nível Superior, código ANS - 900, far-se-á na Classe "A", mediante concurso público de provas ou de provas e
 
 títulos, observados os critérios de habilitação e/ou de qualificação exigidos para cada cargo.
 
@@ -137,7 +137,7 @@ I- Progressão Funcional Vertical; 11 - Progressão Funcional Hori~l.
 
 **§ 2°** A Progressão Vertical far-se-á mantendo-se o mesmo nível de referência em que se encontrava o servidor, quando da consecução do processo.
 
-**Art. 13.** A Progressão Funcional Vertical ocorrerá mediante requerimento do interessado ao Secretário de Estado da Administração, ao qual deverão ser anexados documentos probatórios de efetivação dos cursos, na área ou em área afim, correlacionados a seu cargo, ou comprovação de exercício de cargo comissionado, assegurando- lhe o acesso à classe imediatamente superior a do seu exercício, respeitados os interstícios citados no artigo anterior.
+**Art. 13.** A Progressão Funcional Vertical ocorrerá mediante requerimento do interessado ao Secretário de Estado da Administração, ao qual deverão ser anexados documentos probatórios de efetivação dos cursos, na área ou em área afim, correlacionados a seu cargo, ou comprovação de exercício de cargo comissionado, assegurando-lhe o acesso à classe imediatamente superior a do seu exercício, respeitados os interstícios citados no artigo anterior.
 
 **Parágrafo único.** Os documentos probatórios apresentados para aJcance de uma Progressão Funcional não servirão como prova para progressões posteriores.
 

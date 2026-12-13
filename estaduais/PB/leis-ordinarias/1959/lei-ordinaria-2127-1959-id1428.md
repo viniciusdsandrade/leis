@@ -19,11 +19,11 @@ GOVERNO DA PARAIBA
 
 LEI N. 2.127 de 11 de de 1959 Maio Dispõe sôbre a revogação parcial de Lei, e dá outras provi dencias.
 
-O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a se- guinte Lei:
+O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta e eu sanciono a seguinte Lei:
 
 **Art. 1º** - Fica revogada a expressão - com denominação de "Gama e Melo", contida na última parte do art. 1º da Lei nº 1.906, de 17 de Dezembro de 1958, bem como o art. 2º do mencionado Estatuto legal.
 
-**Art. 2º** - O Grupo Escolar a que se refere o art. 19 da mencio- nada no art. anterior, terá a denominação de "CelJose Pereira Lima".
+**Art. 2º** - O Grupo Escolar a que se refere o art. 19 da mencionada no art. anterior, terá a denominação de "CelJose Pereira Lima".
 
 **Art. 3°** - (VETADO)
 
@@ -31,4 +31,4 @@ O Governador do Estado da Paraíba: Faço saber que o Poder Legislativo decreta 
 
 PUD: O I D. O. Em 13 / 1921
 
-VETO PARCIAL No uso da attribuição que me confere o art. 52, inciso II, da Constituição do Estado, e na forma do parágrafo 1º, do art. 33, da Carta Magna Estadual, VETO PARCIALMENTE o decreto legislativo, priundo do Projeto de lei n° 92/59, que dispõc sôbre a revogação parcial de Lei e dá outras pro vidências. VETO o art. 3º do decreto legislativo, que dispõe sôbre a transferencia de escolas e turnos de aulas nos Grupos Escolares "Gama e Meld' e "Cel. José Pereira Lima", Trata-se de assunto da alçada do Executivo, ob- jeto característico de decisão administrativa, expressa por decréto. O Execu tivo procederá a distribuição de escolas e turmos segundo as conveniências da administração. Por outro lado, com o veto, permanecerá o Grupo "Gama e Me lo", no pleno exercício de suas atvidades escolares, em nada restringindo-se a homenagem que, em Princésa, é dedicada à memória do ilustre paraibano. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 11 de "aio de 1959; 71º da 'roclamação da República. PUBI! ADO NO D.O. Pedro Moreno Gondim TA DATA GOVERNADOR : 0/3/ 5/1959
+VETO PARCIAL No uso da attribuição que me confere o art. 52, inciso II, da Constituição do Estado, e na forma do parágrafo 1º, do art. 33, da Carta Magna Estadual, VETO PARCIALMENTE o decreto legislativo, priundo do Projeto de lei n° 92/59, que dispõc sôbre a revogação parcial de Lei e dá outras pro vidências. VETO o art. 3º do decreto legislativo, que dispõe sôbre a transferencia de escolas e turnos de aulas nos Grupos Escolares "Gama e Meld' e "Cel. José Pereira Lima", Trata-se de assunto da alçada do Executivo, objeto característico de decisão administrativa, expressa por decréto. O Execu tivo procederá a distribuição de escolas e turmos segundo as conveniências da administração. Por outro lado, com o veto, permanecerá o Grupo "Gama e Me lo", no pleno exercício de suas atvidades escolares, em nada restringindo-se a homenagem que, em Princésa, é dedicada à memória do ilustre paraibano. Palácio do Govêrno do Estado da Paraíba, em João Pessoa , 11 de "aio de 1959; 71º da 'roclamação da República. PUBI! ADO NO D.O. Pedro Moreno Gondim TA DATA GOVERNADOR : 0/3/ 5/1959

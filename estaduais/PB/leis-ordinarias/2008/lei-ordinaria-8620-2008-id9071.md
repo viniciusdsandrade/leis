@@ -261,7 +261,7 @@ II - voltadas para as ações de saúde e educação e de atendimento direto e g
 
 **Art. 24.** Somente poderão ser incluídas, no Projeto da
 
-Lei Orçamentária, dotações relativas às operações de créditos contratadas ou com autorizações concedidas até 30 de setembro de 2007, ressalvando- se aquelas relacionadas com a dívida mobiliária estadual(2,
+Lei Orçamentária, dotações relativas às operações de créditos contratadas ou com autorizações concedidas até 30 de setembro de 2007, ressalvando-se aquelas relacionadas com a dívida mobiliária estadual(2,
 
 **Art. 25.** Os recursos para compor a contrapartida de empréstimos internos e externos, para o pagamento de sinal, amortização, juros e outros encargos, observados os cronogramas financeiros das respectivas operações, não poderão ter destinação diversa das referidas finalidades, exceto se comprovado documentalmente erro de origem técnica ou legal na alocação desses recursos ou por meio da abertura de créditos adicionais com autorização específica.
 
@@ -543,7 +543,7 @@ Ministério Público e à Defensoria Pública, até o término do mês subseqüe
 
 **§ 2º** Os Poderes, o Tribunal de Contas do Estado, o Tribunal de Contas dos Municípios, o Ministério Público e a Defensoria Pública, com base na c~municação de que trata o parágrafo anterior, publicarão ato, até o final do mês subseqüente ao encerramento do respectivo bimestre, estabelecendo os montantes disponíveis para empenho e movimentação financeira em cada um dos conjuntos de despesas mencionados no caput deste artigo.
 
-**§ 3º** Caso ocorra recuperação d<t receita prevista, far- se-á a recomposição das dotações limitadas de forma proporcional às reduções realizadas.
+**§ 3º** Caso ocorra recuperação d<t receita prevista, far-se-á a recomposição das dotações limitadas de forma proporcional às reduções realizadas.
 
 **Art. 68.** São vedados quaisquer procedimentos, no âmbito dos sistemas de orçamento, de programação financeira e de contabilidade que viabilizem a execução de despesas sem disponibilidade de dotação orçamentária.
 
@@ -861,7 +861,7 @@ ANEXO II AÇÕES E METAS PRIORIT ÁRIAS
 
 2. Área de Saúde
 
-- Construção do Hospital de Emergência e Trauma de Campina Grande; - Conclusão, reforma, ampliação e manutenção de unidades médico- hospitalares: Hospital Clementina Fraga, Hospital Arlinda Marques, Hospital Regional de Pombal, Hospital do Câncer de Campina Grande e Hospitais de Taperoá, São Bento, Itabaiana, Cacimba de Dentro, Queimadas e Umbuzeiro ~
+- Construção do Hospital de Emergência e Trauma de Campina Grande; - Conclusão, reforma, ampliação e manutenção de unidades médico-hospitalares: Hospital Clementina Fraga, Hospital Arlinda Marques, Hospital Regional de Pombal, Hospital do Câncer de Campina Grande e Hospitais de Taperoá, São Bento, Itabaiana, Cacimba de Dentro, Queimadas e Umbuzeiro ~
 
 - Concurso público para médicos e servidores técnico-administrativos para a área de saúde do Estado; - Programa de Hospitais de Pequeno Porte; - Consolidação da rede de atendimento em emergência e trauma do Estado; - Aquisição de Ambulâncias; - Programa de Medicamentos Excepcionais; - Consolidação e Ampliação dos Serviços de Atendimento de Urgência - SAMU Estadual; - Programa itinerante de diagnóstico e cirurgias de média e alta complexidade; - Programa de Atenção Básica e Vigilância epidemiológica; - Casa de recuperação de dependentes químicos; - Consolidação do LIFESA; - Instalação de uma unidade Hospitalar no Município de Bayeux; - Implementação de Políticas de Atenção à Saúde do Adolescente e Jovem; - Implementação de Políticas de Atenção à Saúde da Mulher; - Implantação de Serviços de Atenção à Saúde da Mulher Vítima de Violência; - Incorporação dos Direitos Sexuais e Reprodutivos nas Políticas de Saúde; - Atenção à Saúde da População Negra; - Implementação de Políticas de Atenção à Saúde do Adolescente e Jovem; - Ampliação do setor de Oncologia do Hospital da FAP em Campina Grande; - Construção de uma Unidade Hospitalar na cidade de Patos; Aquisição de equipamentos para hemodiálise . e Tomógrafo computadorizado para o Complexo de Saúde do Hospital Regional de Cajazeiras;
 
