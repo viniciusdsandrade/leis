@@ -36,6 +36,7 @@ test_comum_celulas_word.py
 test_comum_campos_word.py
 test_comum_retencao_word.py
 test_numeracao_word.py
+test_palavras_coladas.py
 test_planilha_word.py
 test_uso_privado.py
 test_colunas_pdf.py

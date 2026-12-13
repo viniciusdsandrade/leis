@@ -1,0 +1,99 @@
+---
+titulo: "Lei Complementar municipal nº 274, de 25 de março de 1992"
+tipo: "Lei complementar"
+tipo_na_fonte: "Lei Complementar municipal"
+numero: "274"
+data: "1992-03-25"
+municipio: "Porto Alegre"
+uf: "RS"
+codigo_ibge: "4314902"
+versao_texto: "texto integral anexado no SAPL municipal; Processo 15001500/1991 Norma_274_19920325_1.html (https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/Norma_274_19920325_1.html)"
+fonte: "https://legislacao.portoalegre.rs.gov.br/norma/26393"
+fonte_texto: "https://legislacao.portoalegre.rs.gov.br/media/sapl/public/normajuridica/sirel/LC%20274.pdf"
+sha256_fonte: "0ca07e689a241a94ec0b0c29ed80da52725a8340edab4d950adc008a56b607b5"
+sha256_texto: "33a780ada0f2a93b2ed8a2a00ac75ca8c3d49b79fadf8c0806343f1baa7c99cd"
+baixado_em: "2026-12-07"
+---
+
+# Lei Complementar municipal nº 274, de 25 de março de 1992
+
+C"AMARA MUNICIPAL DE PORTO ALEGRE AV. LOUREIRO DA SILVA, 265 - FONE -28·6055 PROC. Nº 1500/91
+
+PLCL NQ 29/91
+
+Estabelece a separaçio do "lixq ordinário domiciliar" e do "1ixo especia1", disciplina a coleta seletiva em todo o Municipio e dá outras providências, alterando a Lei Complementar nQ 234, de 10 de outubro de 1990 (Có digo de Limpeza Urbana).
+
+Faço saber, no uso das atribuições que me obrigam os parágrafos 5º e 7º, do arte 77, da Lei Orgânica, que a Câmara Municipal manteve e eu promulgo a seguinte Lei Complementar:
+
+**Art. 1º.** Ficam acrescidos ao arte 12 da Lei Complementar nº 234, de 10 de outubro de 1990 (Código de Limpeza Urbana), os incisos 111, IV e V, como segue: "111 - o lixo ordinário domiciliar será acondiclonado e apresentado à coleta separado em 'lixo orgânico' e 'lixo seco', visando à Coleta Se letiva, obeàecendo à seguinte c1assificaçio (multa de 1 a 2,5 URMs.):
+
+a) classifica-se como 'lixo orgânico': os restos de cozinha, de jardim, papel higiênico, guardanapos de papel, lenços de papel e absorventes borra de cafê, erva-mate, pó de limpeza caseira, tocos de cigarros e cinza.
+
+b) classifica-se como 'lixo seco': vidros {quebrados ou nio}, papel e papelão, metais, plásticos, restos de tecido, restos de madeira.
+
+IV - os Órgãos Públicos Municipais do Executivo e Legis1ativo deverão implantar sistema interno de separaçio do lixo para fins de apresentação à Coleta Seletiva.
+
+V - As escolas da Rede Municipal de Ensino deveria desenvolver pr~ gramas internos de separação do lixo, atendendo à Lei nº 6586, de 12 de janeiro de 1991."
+
+r;tt'~ 1 ' " \..-
+
+CÂMARA MUNICIPAL DE PORTO ALEGRE AV. LOUREIRO DA SILVA, 25& - FONE -28·6055 PROC. Nº 1500/91
+
+PlCl Nº 29/91
+
+**Art. 2º.** É dada nova redação ao Art. 14 da Lei Complementar nº 234, de 10 de outubro de 1990 (Código de Limpeza Urbana), como segue:
+
+"Art. 14. A Coleta Seletiva do lixo ordinirio domiciliar processar-se-i regularmente, sendo que o lixo seco e o lixo orgânico deverão ser coletados com a utilização de equipamentos que favoreçam o seu reaproveitamento. Parigrafo único. do preferencialmente a núcleos de catadores devidamente organi~ados e cadastrados no DMLU."
+
+**Art. 3º.** Suprimam-se os artigos 20~ 21 e 22 e di nova redação ao artigo 23 da lei Complementar nº 234, de 10 de outubro de 1990 (Código de Limpeza Urbana), como segue:
+
+serviços de saúde deverão implantar sistema interno de gerenciamento, controle e separação do lixo para fins de apresentação ã coleta, segundo normas a sêrem definidas em Decreto Municipal. Parigrafo único. As normas a serem definidas em Decreto Municipal previsto no 'caput' deverão observar os seguintes preceitos:
+
+a) os residuos serão classificados de acordo com o seu estado f1- sico e o risco potencial de transmissão de agente infeccioso;
+
+b) as possibilidades de transferência do agente infeccioso para o organismo humano e o número de casos de doenças microbianas em relação ao to tal de admissões hospitalares;
+
+c) obedecerá aos atuais conceitos epidemio1ógicos;
+
+d) f patogenicidade dos ãgentes infecciosos, seu 'habitat' e sua possibilidade de sobrevivência nas condições do lixo;
+
+e) o tratamento a ser dado a estes residuos preferencialmente visará ao seu reaproveitamento, ou, em caso de sua impossibilidade, dever i minimizar, ao máximo, o impacto ambiental."
+
+C~MARA MU~ICIPAL DE PORTO ALEGRE AV. LOUREIRO DA SILVA, 255 - FONE -28·6055 PROC. Nº 1500/91
+
+PlCL Nº 29/91
+
+**Art. 4º.** Fica acrescido ao arte 25 da Lei Complementar nº 234, de 10 de outubro de 1990 (Código de Limpeza Urbana), o § 42, com a seguinte redação: "§ 4º. Os recipientes a que se referem os §§ 1º e 2º conterão 1e- A
+
+treiro de fáci 1 leitura para o público em geral, com os dizeres '1ixo orga- ,'<
+
+nico' e '1ixo seco' , respectivamente".
+
+**Art. 5º.** Fica alterada a redação do arte 27 da Lei Complementar nº 234, de 10 de outubro de 1990 (Código de Limpeza Urbana), como segue:
+
+b1icos, onde haja a venda de gêneros a1imenticios, produtos hortifrutigranjeiros ou outros produtos de interesse do ponto de vista do abastecimento p~ b1ico, é obrigatória a colocação de recipientes de recolhimento de lixo de, no minimo, 40 (quarenta) litros, colocados em local visivel e acessivel ao público em quantidade minima de 2 (dois) recipientes por banca instalada, contendo letreiro de fácil leitura com os dizeres: 'lixo orgânico' e 'lixo seco'. Multa de 1 a 2,5 URMs.~
+
+**Art. 6º.** Fica acrescido ao arte 31 da Lei Complementar nº 234, de 10 de outubro de 1990 (Código de Limpeza Urbana), parágrafo único, como segue: "parágrafo único. ~ obrigatória a colocação de recipientes de re- . . colhimento de lixo, de 60 (sessenta) litros, colocados em local visivel e a- cessivel ao público e~ quantidade minima de 2 (dois) recipientes, contendo letreiro de fácil leitura com os dizeres: 'lixo orgânico' e 'lixo seco."
+
+**Art. 7º.** Fica alterado o arte 33 da Lei Complementar nº 234, de 10 de outubro de 1990 (Código de Limpeza Urbana), como segue:
+
+"Art. 33. Os veiculos de qualquer espécie destinados i venda de alimentos de consumo imediato deverão ter recipientes de lixo neles fixados ou colocados no solo, a seu lado, de metal, plásticos ou qua1qu~r outro ma-
+
+CÂMARA MUNICIPAL DE PORTO ALEGRE AV. LOUREIRO 'o•••.SILVA, 255 - FONE -28·6055 PROC. N2 1500/91
+
+PLCL N2 29/91
+
+teria1 rtgido, que tenha capacidade para comportar sacos de, no minimo, 40 (quarenta) litros. Multa de 0,5 a 1 URM.
+
+**Parágrafo único.** Os recipientes a que se refere o 'caput l deverão conter letreiro de fácil leitura para o público em geral com os dizeres: 'li xo orginico' e 'lixo seco."
+
+Art. 82• Fica acrescido ao art. 61 da Lei Complementar n2 234, de 10 de outubro de 1990 (Código de Limpeza Urbana), o § 22, remunerando-se o parágrafo único do mesmo para § 12, como segue: "§ 22• O lixo orginico proveniente de estabelecimentos de cQmir- cio alimenticio e de fornecimento de alimentação sofrerá tratamento para efeito de aproveitamento como ração animal."
+
+b 1icação.
+
+**Art. 10.** Revogam-se as disposições em contrário.
+
+Gabinete da Presidência da Cimara Municipal de Porto Alegre, 25 de março de 1992.
+
+/Il 1104.•• 10.100• 11"1 • PM
+
