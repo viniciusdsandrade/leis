@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "817"
 data: 2017-08-30
-ementa: "APROVA O NOME INDICADO PELO SECRETÁRIO DE ESTADO DA EDUCAÇÃO, PARA COMPOR O CONSELHO ESTADUAL DE EDUCAÇÃO &#8211; CEE/AM."
+ementa: "APROVA O NOME INDICADO PELO SECRETÁRIO DE ESTADO DA EDUCAÇÃO, PARA COMPOR O CONSELHO ESTADUAL DE EDUCAÇÃO – CEE/AM."
 publicacao: "e-DOALEAM n. 992"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.am.leg.br/norma/9915"

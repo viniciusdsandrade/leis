@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7552"
 data: 2013-10-11
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE PORTADORES DE TRANSTORNO AUTÍSTICO DO AGRESTE DE ALAGOAS &#8211; APTAAA."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE PORTADORES DE TRANSTORNO AUTÍSTICO DO AGRESTE DE ALAGOAS – APTAAA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/349"

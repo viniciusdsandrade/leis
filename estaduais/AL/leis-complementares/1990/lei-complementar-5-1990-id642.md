@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Complementar"
 numero: "5"
 data: 1990-09-27
-ementa: "DISPÕE SOBRE A CRIAÇÃO DA &#8220;FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE ALAGOAS&#8221;, E DÁ PROVIDÊNCIAS CORRELATAS."
+ementa: "DISPÕE SOBRE A CRIAÇÃO DA “FUNDAÇÃO DE AMPARO À PESQUISA DO ESTADO DE ALAGOAS”, E DÁ PROVIDÊNCIAS CORRELATAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/642"

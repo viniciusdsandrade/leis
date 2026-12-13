@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6225"
 data: 2001-01-15
-ementa: "INSTITUI A LOTERIA SOCIAL DO ESTADO DE ALAGOAS &#8211; LOTEAL E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "INSTITUI A LOTERIA SOCIAL DO ESTADO DE ALAGOAS – LOTEAL E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/203"

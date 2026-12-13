@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "122"
 data: 1974-05-10
-ementa: "DISPÕE SOBRE O INGRESSO DOS PRAÇAS NO QUADRO DE OFICIAIS DE ADMINISTRAÇÃO &#8211; QOA E NO QUADRO DE OFICIAIS ESPECIALISTAS &#8211; QOE, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE O INGRESSO DOS PRAÇAS NO QUADRO DE OFICIAIS DE ADMINISTRAÇÃO – QOA E NO QUADRO DE OFICIAIS ESPECIALISTAS – QOE, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3249"

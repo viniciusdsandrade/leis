@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4417"
 data: 2018-11-26
-ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE BASQUETE DE VILHENA &#8211; ASBAVI, COM SEDE NO MUNICÍPIO DE VILHENA."
+ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE BASQUETE DE VILHENA – ASBAVI, COM SEDE NO MUNICÍPIO DE VILHENA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 215"
 fonte: "https://sapl.al.ro.leg.br/norma/8650"

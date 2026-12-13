@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7576"
 data: 2014-01-24
-ementa: "DISPÕE SOBRE A POLÍTICA ESTADUAL DE FOMENTO DA ECONOMIA SOLIDÁRIA &#8211; PEFES, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A POLÍTICA ESTADUAL DE FOMENTO DA ECONOMIA SOLIDÁRIA – PEFES, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/212"

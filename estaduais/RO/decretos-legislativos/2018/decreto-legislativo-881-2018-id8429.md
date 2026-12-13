@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "881"
 data: 2018-06-01
-ementa: "13 &#8211; PROJ. DEC. LEG. Nº 288/18 &#8211; DEPUTADO LÉO MORAES &#8211; CONCEDE A MEDALHA DO MÉRITO LEGISLATIVO AO TC PM MARCOS CLEITON FREIRE LOPES, NATURAL DE BELÉM &#8211; PA."
+ementa: "13 – PROJ. DEC. LEG. Nº 288/18 – DEPUTADO LÉO MORAES – CONCEDE A MEDALHA DO MÉRITO LEGISLATIVO AO TC PM MARCOS CLEITON FREIRE LOPES, NATURAL DE BELÉM – PA."
 publicacao: "D.O.ALE Nº 094"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/8429"

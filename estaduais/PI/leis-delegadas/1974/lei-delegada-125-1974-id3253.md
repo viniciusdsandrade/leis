@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "125"
 data: 1974-05-30
-ementa: "DISPÕE SOBRE O DEPARTAMENTO ESTADUAL DE TRÂNSITO &#8211; DETRAN E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE O DEPARTAMENTO ESTADUAL DE TRÂNSITO – DETRAN E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3253"

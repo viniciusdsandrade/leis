@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4238"
 data: 2018-03-27
-ementa: "DÁ NOVA REDAÇÃO AO PARÁGRAFO ÚNICO DO ARTIGO 1º DA LEI Nº 2.721, DE 20 DE ABRIL DE 2012, QUE &#8220;CRIA O FUNDO ESTADUAL DE DEFESA DO CONSUMIDOR &#8211; FUNDEC.&#8221;"
+ementa: "DÁ NOVA REDAÇÃO AO PARÁGRAFO ÚNICO DO ARTIGO 1º DA LEI Nº 2.721, DE 20 DE ABRIL DE 2012, QUE “CRIA O FUNDO ESTADUAL DE DEFESA DO CONSUMIDOR – FUNDEC.”"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 057"
 fonte: "https://sapl.al.ro.leg.br/norma/8259"

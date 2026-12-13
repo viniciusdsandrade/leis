@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4172"
 data: 2017-11-07
-ementa: "CRIA O PROGRAMA DE GESTÃO FINANCEIRA NAS UNIDADES INTEGRADAS DA SEGURANÇA PÚBLICA &#8211; PROGES/UNISP, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "CRIA O PROGRAMA DE GESTÃO FINANCEIRA NAS UNIDADES INTEGRADAS DA SEGURANÇA PÚBLICA – PROGES/UNISP, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 208"
 fonte: "https://sapl.al.ro.leg.br/norma/8374"

@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6223"
 data: 2001-01-08
-ementa: "DISPÕE SOBRE A ESTRUTURA DO INSTITUTO DE TERRAS E REFORMA AGRÁRIA DE ALAGOAS &#8211; ITERAL"
+ementa: "DISPÕE SOBRE A ESTRUTURA DO INSTITUTO DE TERRAS E REFORMA AGRÁRIA DE ALAGOAS – ITERAL"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/201"

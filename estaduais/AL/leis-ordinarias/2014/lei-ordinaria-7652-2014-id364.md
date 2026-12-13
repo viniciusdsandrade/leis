@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7652"
 data: 2014-07-11
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA O LAR FRANCISCO DE ASSIS &#8211; GRUPO ESPÍRITA IRMÃO SARMENTO."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA O LAR FRANCISCO DE ASSIS – GRUPO ESPÍRITA IRMÃO SARMENTO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/364"

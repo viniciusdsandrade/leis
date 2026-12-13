@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6108"
 data: 1999-07-05
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO COMUNITÁRIA DA FAZENDA BOM NOME &#8211; ASCOBOM, NO MUNICÍPIO DE PÃO DE AÇÚCAR, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO COMUNITÁRIA DA FAZENDA BOM NOME – ASCOBOM, NO MUNICÍPIO DE PÃO DE AÇÚCAR, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/450"

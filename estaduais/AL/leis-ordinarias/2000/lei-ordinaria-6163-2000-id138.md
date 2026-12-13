@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6163"
 data: 2000-07-04
-ementa: "CONCEDE TÍTULO DE &#8220;CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS&#8221; AO ECONOMISTA ARNON AFFONSO DE FARIAS MELLO NETO."
+ementa: "CONCEDE TÍTULO DE “CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS” AO ECONOMISTA ARNON AFFONSO DE FARIAS MELLO NETO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/138"

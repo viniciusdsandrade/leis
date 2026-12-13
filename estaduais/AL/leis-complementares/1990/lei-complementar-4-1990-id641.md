@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Complementar"
 numero: "4"
 data: 1990-04-20
-ementa: "DISPÕE SOBRE AS ELEIÇÕES DESTINADAS À FORMAÇÃO DE LISTA TRÍPLICE PARA A ESCOLHA E NOMEAÇÃO DO PROCURADOR&#8211;GERAL DE JUSTIÇA E ADOTA OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE AS ELEIÇÕES DESTINADAS À FORMAÇÃO DE LISTA TRÍPLICE PARA A ESCOLHA E NOMEAÇÃO DO PROCURADOR–GERAL DE JUSTIÇA E ADOTA OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/641"

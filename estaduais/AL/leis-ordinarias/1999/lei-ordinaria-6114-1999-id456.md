@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6114"
 data: 1999-07-19
-ementa: "CONCEDE TÍTULO DE &#8220;CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS&#8221;, AO EMINENTE ARCEBISPO DE MACEIÓ, DOM EDVALDO GONÇALVES AMARAL."
+ementa: "CONCEDE TÍTULO DE “CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS”, AO EMINENTE ARCEBISPO DE MACEIÓ, DOM EDVALDO GONÇALVES AMARAL."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/456"

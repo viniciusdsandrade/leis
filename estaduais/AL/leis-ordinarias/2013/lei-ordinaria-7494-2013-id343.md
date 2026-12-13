@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7494"
 data: 2013-06-14
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DAS MULHERES DE PALMEIRA DOS ÍNDIOS &#8211; AMPI."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DAS MULHERES DE PALMEIRA DOS ÍNDIOS – AMPI."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/343"

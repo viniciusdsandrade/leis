@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "814"
 data: 2018-04-12
-ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO SOLDADO DA POLÍCIA MILITAR DO ESTADO DE RONDÔNIA &#8211; PM/RO 1ª CLASSE O SENHOR JOSIMAR PASTORE AVELINO."
+ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO SOLDADO DA POLÍCIA MILITAR DO ESTADO DE RONDÔNIA – PM/RO 1ª CLASSE O SENHOR JOSIMAR PASTORE AVELINO."
 publicacao: "D.O.ALE Nº 062"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/8306"

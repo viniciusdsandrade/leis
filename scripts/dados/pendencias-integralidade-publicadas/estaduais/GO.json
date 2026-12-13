@@ -13186,7 +13186,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1939/dl-2045-1939-id102419.md",
-      "sha256_md": "5858346562dc3627ead15b806832530f052d3999c5431e91419e3d125f6d7c60",
+      "sha256_md": "363849aee4e87c0cd34cf64c6db2782c6d675df2424edf6c1730b7c4a2b2c5f0",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -17830,7 +17830,7 @@
     },
     {
       "path": "estaduais/GO/decretos-lei/1939/dl-2739-1939-id102566.md",
-      "sha256_md": "2c6b7a5351cf547b6d2c3fd786644f447e6c2dbf469c090f6a41318e8b0818fc",
+      "sha256_md": "d5243e3aeb4bad5b2904eb6a8b23c0805476a0291c280e5af9625bd05c1cf6a9",
       "estado": "texto_por_ocr_sem_revisao",
       "motivo": "O texto do ato veio por OCR do arquivo digitalizado ligado à página da fonte, sem revisão: pode ter erro de reconhecimento, inclusive no número e na data.",
       "evidencia": {
@@ -155741,7 +155741,7 @@
     },
     {
       "path": "estaduais/GO/decretos/2003/dec-5825-2003-id61362.md",
-      "sha256_md": "f1ef4270f59ac97a431db2dbfd7f41fa89c1aefe13f215f9eef90bf15169a4f7",
+      "sha256_md": "36cd1a688036dc69b8c9b6ef4fb14156f9c1983660a2c627cf056e5015dc6f84",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {
@@ -157931,7 +157931,7 @@
     },
     {
       "path": "estaduais/GO/decretos/2023/dec-10311-2023-id107697.md",
-      "sha256_md": "58fbd4e36ae0e43a3c576e6d93ed11c01cafbb16f71d8043b4b9194ba475d48c",
+      "sha256_md": "c79f990cd09b63f9f22032826b301401f84a808652833f3728ff5b54609c45cf",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "Página da fonte com imagem no corpo do ato (tabela, figura ou mapa): o arquivo traz o texto sem ela.",
       "evidencia": {

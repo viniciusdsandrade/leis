@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6130"
 data: 1999-12-17
-ementa: "RECONHECE COMO ENTIDADE DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DO MOVIMENTO DE AÇÃO POPULAR&#8211;AMAP."
+ementa: "RECONHECE COMO ENTIDADE DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DO MOVIMENTO DE AÇÃO POPULAR–AMAP."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/472"

@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6180"
 data: 2000-08-08
-ementa: "DISPÕE SOBRE A ESTRUTURA DA JUNTA COMERCIAL DO ESTADO DE ALAGOAS &#8211; JUCEAL."
+ementa: "DISPÕE SOBRE A ESTRUTURA DA JUNTA COMERCIAL DO ESTADO DE ALAGOAS – JUCEAL."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/157"

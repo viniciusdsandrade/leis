@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4789"
 data: 2019-03-01
-ementa: "INSTITUI, NO ESTADO DO AMAZONAS, O &#8220;SISTEMA MULHER NA POLÍTICA&#8221;."
+ementa: "INSTITUI, NO ESTADO DO AMAZONAS, O “SISTEMA MULHER NA POLÍTICA”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM nº 1273"
 fonte: "https://sapl.al.am.leg.br/norma/10373"

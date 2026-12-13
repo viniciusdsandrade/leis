@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Resolução"
 numero: "640"
 data: 2017-06-30
-ementa: "ALTERA O ART. 83, DA RESOLUÇÃO LEGISLATIVA Nº 469, DE 19 DE MARÇO DE 2010 &#8211; REGIMENTO INTERNO. (PROCEDIMENTOS SOBRE O APARTE)"
+ementa: "ALTERA O ART. 83, DA RESOLUÇÃO LEGISLATIVA Nº 469, DE 19 DE MARÇO DE 2010 – REGIMENTO INTERNO. (PROCEDIMENTOS SOBRE O APARTE)"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 960"
 fonte: "https://sapl.al.am.leg.br/norma/9882"

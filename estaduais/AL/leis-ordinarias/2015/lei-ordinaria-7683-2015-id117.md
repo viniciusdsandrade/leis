@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7683"
 data: 2015-01-13
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ASSOCIAÇÃO CULTURAL PROFESSORA MARIA LUIZA &#8211; ASMALU."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A ASSOCIAÇÃO CULTURAL PROFESSORA MARIA LUIZA – ASMALU."
 observacao_fonte: "A fonte dá a data 2015-01-16; a epígrafe e o fecho do texto dão 2015-01-13."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"

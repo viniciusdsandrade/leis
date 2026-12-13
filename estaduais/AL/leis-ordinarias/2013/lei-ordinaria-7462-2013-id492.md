@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7462"
 data: 2013-04-08
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A COMUNIDADE GÊNESIS&#8211;COMUGE."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA ESTADUAL A COMUNIDADE GÊNESIS–COMUGE."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/492"

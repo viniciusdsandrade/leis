@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "818"
 data: 2017-08-30
-ementa: "APROVA OS NOMES INDICADOS PELO SECRETÁRIO DE ESTADO DA EDUCAÇÃO, PARA COMPOR O CONSELHO DE ALIMENTAÇÃO &#8211; CAE/AM."
+ementa: "APROVA OS NOMES INDICADOS PELO SECRETÁRIO DE ESTADO DA EDUCAÇÃO, PARA COMPOR O CONSELHO DE ALIMENTAÇÃO – CAE/AM."
 publicacao: "e-DOALEAM n. 992"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.am.leg.br/norma/9916"

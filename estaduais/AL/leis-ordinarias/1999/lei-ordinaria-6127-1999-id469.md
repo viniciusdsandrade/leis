@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6127"
 data: 1999-12-16
-ementa: "CRIA A SECRETARIA DE ESTADO DA INDÚSTRIA, COMÉRCIO E SERVIÇO &#8211; SEICS E DÁ OUTRAS PROVIDÊNCIAS CORRELATAS."
+ementa: "CRIA A SECRETARIA DE ESTADO DA INDÚSTRIA, COMÉRCIO E SERVIÇO – SEICS E DÁ OUTRAS PROVIDÊNCIAS CORRELATAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/469"

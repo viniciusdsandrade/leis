@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Delegada"
 numero: "4"
 data: 2003-02-06
-ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA EXECUTIVA DE ESPORTE E LAZER &#8211; SEEL, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA EXECUTIVA DE ESPORTE E LAZER – SEEL, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/595"

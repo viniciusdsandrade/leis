@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4376"
 data: 2018-09-19
-ementa: "INSTITUI O &#8220;DIA DE MOBILIZAÇÃO DOS HOMENS PELO FIM DA VIOLÊNCIA CONTRA AS MULHERES&#8221;."
+ementa: "INSTITUI O “DIA DE MOBILIZAÇÃO DOS HOMENS PELO FIM DA VIOLÊNCIA CONTRA AS MULHERES”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 174"
 fonte: "https://sapl.al.ro.leg.br/norma/8555"

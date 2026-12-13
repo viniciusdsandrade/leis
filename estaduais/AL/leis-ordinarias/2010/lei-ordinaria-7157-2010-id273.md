@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7157"
 data: 2010-06-11
-ementa: "ALTERA A LEI ESTADUAL Nº 6.923, DE 8 DE FEVEREIRO DE 2008, QUE DISPÕE SOBRE O PLANO PLURIANUAL PARA O PERÍODO DE 2008 &#8211; 2011, E DÁ OUTRAS PROVIDÊNCIAS"
+ementa: "ALTERA A LEI ESTADUAL Nº 6.923, DE 8 DE FEVEREIRO DE 2008, QUE DISPÕE SOBRE O PLANO PLURIANUAL PARA O PERÍODO DE 2008 – 2011, E DÁ OUTRAS PROVIDÊNCIAS"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/273"

@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4664"
 data: 2018-09-18
-ementa: "INSTITUI O &#8220;DIA ESTADUAL DAS ASSOCIAÇÕES ANTIALCOÓLICAS E DE COMBATE A OUTRAS DROGAS&#8221;, NO ÂMBITO DO ESTADO DO AMAZONAS."
+ementa: "INSTITUI O “DIA ESTADUAL DAS ASSOCIAÇÕES ANTIALCOÓLICAS E DE COMBATE A OUTRAS DROGAS”, NO ÂMBITO DO ESTADO DO AMAZONAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.846"
 fonte: "https://sapl.al.am.leg.br/norma/10185"

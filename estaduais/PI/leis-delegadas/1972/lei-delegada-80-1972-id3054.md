@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "80"
 data: 1972-05-16
-ementa: "TRANSFORMA EM AUTARQUIA O DEPARTAMENTO ESTADUAL DE TRÂNSITO &#8211; DETRAN, DISPÕE SOBRE SUA ORGANIZAÇÃO E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "TRANSFORMA EM AUTARQUIA O DEPARTAMENTO ESTADUAL DE TRÂNSITO – DETRAN, DISPÕE SOBRE SUA ORGANIZAÇÃO E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3054"

@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4257"
 data: 2018-04-20
-ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO GRUPO DE VOLUNTÁRIOS AJUDAR &#8211; GRUPO AJUDAR, COM SEDE NO MUNICÍPIO DE PORTO VELHO."
+ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO GRUPO DE VOLUNTÁRIOS AJUDAR – GRUPO AJUDAR, COM SEDE NO MUNICÍPIO DE PORTO VELHO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 073"
 fonte: "https://sapl.al.ro.leg.br/norma/8326"

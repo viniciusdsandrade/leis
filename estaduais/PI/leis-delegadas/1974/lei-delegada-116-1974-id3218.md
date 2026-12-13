@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "116"
 data: 1974-04-02
-ementa: "REORGANIZA A ESTRUTURA ADMINISTRATIVA DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ESTADO DO PIAUÍ &#8211; DER-PI E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "REORGANIZA A ESTRUTURA ADMINISTRATIVA DO DEPARTAMENTO DE ESTRADAS DE RODAGEM DO ESTADO DO PIAUÍ – DER-PI E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3218"

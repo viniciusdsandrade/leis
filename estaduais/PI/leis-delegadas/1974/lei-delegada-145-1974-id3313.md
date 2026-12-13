@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "145"
 data: 1974-08-12
-ementa: "DISPÕE SOBRE A ESTRUTURA BÁSICA DO SERVIÇO SOCIAL DO ESTADO &#8211; SERSE, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A ESTRUTURA BÁSICA DO SERVIÇO SOCIAL DO ESTADO – SERSE, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3313"

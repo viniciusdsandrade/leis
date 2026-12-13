@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "23"
 data: 1969-06-02
-ementa: "FIXA O QUADRO DE PESSOAL DO DEPARTAMENTO DE ADMINISTRAÇÃO GERAL &#8211; DAG, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "FIXA O QUADRO DE PESSOAL DO DEPARTAMENTO DE ADMINISTRAÇÃO GERAL – DAG, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3107"

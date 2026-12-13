@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "830"
 data: 2018-09-04
-ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO FISCAL DA FUNDAÇÃO TELEVISÃO E RÁDIO CULTURA DO AMAZONAS &#8211; FUNTEC."
+ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO FISCAL DA FUNDAÇÃO TELEVISÃO E RÁDIO CULTURA DO AMAZONAS – FUNTEC."
 publicacao: "e-DOALEAM N. 1.180"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.am.leg.br/norma/10171"

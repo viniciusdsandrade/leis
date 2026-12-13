@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7655"
 data: 2014-09-10
-ementa: "DISPÕE SOBRE A OBRIGATORIEDADE DE PERMANÊNCIA DE PESSOAL TREINADO EM LÍNGUAS BRASILEIRA DE SINAIS &#8211; LIBRAS, NAS UNIDADES DE SAÚDE DO ESTADO DE ALAGOAS"
+ementa: "DISPÕE SOBRE A OBRIGATORIEDADE DE PERMANÊNCIA DE PESSOAL TREINADO EM LÍNGUAS BRASILEIRA DE SINAIS – LIBRAS, NAS UNIDADES DE SAÚDE DO ESTADO DE ALAGOAS"
 observacao_fonte: "A fonte dá a data 2014-09-19; a epígrafe e o fecho do texto dão 2014-09-10."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"

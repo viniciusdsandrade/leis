@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "143"
 data: 1974-08-12
-ementa: "DISPÕE SOBRE A ESTRUTURA E ATRIBUIÇÕES DA ASSESSORIA DE ACOMPANHAMENTO E COMUNICAÇÃO DO GOVERNO DO ESTADO DO PIAUÍ &#8211; AGE E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A ESTRUTURA E ATRIBUIÇÕES DA ASSESSORIA DE ACOMPANHAMENTO E COMUNICAÇÃO DO GOVERNO DO ESTADO DO PIAUÍ – AGE E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3311"

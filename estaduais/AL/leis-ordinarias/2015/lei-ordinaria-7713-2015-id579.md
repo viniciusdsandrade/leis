@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7713"
 data: 2015-07-29
-ementa: "CONCEDE O TÍTULO DE CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS AO DESPORTISTA NELSON DE JESUS SILVA, O &#8220;DIDA&#8221;."
+ementa: "CONCEDE O TÍTULO DE CIDADÃO HONORÁRIO DO ESTADO DE ALAGOAS AO DESPORTISTA NELSON DE JESUS SILVA, O “DIDA”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/579"

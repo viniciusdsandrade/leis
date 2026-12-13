@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "64"
 data: 1971-08-30
-ementa: "DISPÕE SOBRE A FIXAÇÃO DO QUADRO DE PESSOAL DO INSTITUTO DE ASSISTÊNCIA E PREVIDÊNCIA DO ESTADO DO PIAUÍ &#8211; IAPEP."
+ementa: "DISPÕE SOBRE A FIXAÇÃO DO QUADRO DE PESSOAL DO INSTITUTO DE ASSISTÊNCIA E PREVIDÊNCIA DO ESTADO DO PIAUÍ – IAPEP."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3074"

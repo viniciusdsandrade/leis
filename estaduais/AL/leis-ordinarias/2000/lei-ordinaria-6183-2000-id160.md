@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6183"
 data: 2000-08-11
-ementa: "CRIA O FUNDO DE PROMOÇÃO SOCIAL DE ALAGOAS &#8211; PROSOCIAL."
+ementa: "CRIA O FUNDO DE PROMOÇÃO SOCIAL DE ALAGOAS – PROSOCIAL."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/160"

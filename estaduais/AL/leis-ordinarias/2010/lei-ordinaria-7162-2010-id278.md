@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7162"
 data: 2010-06-18
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA O INSTITUTO MÃOS DA SOLIDARIEDADE &#8211;IMS"
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA O INSTITUTO MÃOS DA SOLIDARIEDADE –IMS"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/278"

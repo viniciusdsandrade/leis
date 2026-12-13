@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Resolução"
 numero: "518"
 data: 2011-11-24
-ementa: "CRIA A COMENDA DOUTORA &#8220;ZILDA ARNS&#8221;"
+ementa: "CRIA A COMENDA DOUTORA “ZILDA ARNS”"
 publicacao: "DOE"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.al.leg.br/norma/307"

@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Complementar"
 numero: "29"
 data: 2003-07-17
-ementa: "AUTORIZA O PODER EXECUTIVO A INSTITUIR A FUNDAÇÃO DOS ESPORTES DO PIAUÍ &#8211; FUNDESPI, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "AUTORIZA O PODER EXECUTIVO A INSTITUIR A FUNDAÇÃO DOS ESPORTES DO PIAUÍ – FUNDESPI, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE Nº 107"
 fonte: "https://sapl.al.pi.leg.br/norma/65"

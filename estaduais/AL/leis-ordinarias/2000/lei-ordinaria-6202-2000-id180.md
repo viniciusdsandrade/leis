@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6202"
 data: 2000-12-21
-ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DA EDUCAÇÃO &#8211; SEE."
+ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DA EDUCAÇÃO – SEE."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/180"

@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "34"
 data: 1969-09-12
-ementa: "DESMEMBRA DA ESCOLA NORMAL &#8220;MONSENHOR LINDOLFO UCHOA&#8221;, O COLÉGIO ESTADUAL DE FLORIANO E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DESMEMBRA DA ESCOLA NORMAL “MONSENHOR LINDOLFO UCHOA”, O COLÉGIO ESTADUAL DE FLORIANO E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3096"

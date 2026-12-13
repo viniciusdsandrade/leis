@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Delegada"
 numero: "37"
 data: 2003-04-23
-ementa: "INSTITUI O FUNDO ESTADUAL DE EDUCAÇÃO PROFISSIONAL DO ESTADO DE ALAGOAS &#8211; FEEP, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "INSTITUI O FUNDO ESTADUAL DE EDUCAÇÃO PROFISSIONAL DO ESTADO DE ALAGOAS – FEEP, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/630"

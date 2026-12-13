@@ -4,7 +4,7 @@ uf: "RR"
 tipo: "Lei Ordinária"
 numero: "2242"
 data: 2025-08-25
-ementa: "Altera ementa e <em>caput</em> do art. 1º, acrescendo parágrafos e <em>caput</em> do art. 2º da Lei nº 161, de 30 de dezembro de 1996 e dá outras providências."
+ementa: "Altera ementa e caput do art. 1º, acrescendo parágrafos e caput do art. 2º da Lei nº 161, de 30 de dezembro de 1996 e dá outras providências."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E"
 fonte: "https://sapl.al.rr.leg.br/norma/5016"

@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Resolução"
 numero: "665"
 data: 2018-07-12
-ementa: "CONCEDE A MEDALHA DO MÉRITO &#8220;RUY ARAÚJO&#8221; AO SENHOR ANIELLO MIRANDA AUFIERO."
+ementa: "CONCEDE A MEDALHA DO MÉRITO “RUY ARAÚJO” AO SENHOR ANIELLO MIRANDA AUFIERO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM N. 1.151"
 fonte: "https://sapl.al.am.leg.br/norma/10253"

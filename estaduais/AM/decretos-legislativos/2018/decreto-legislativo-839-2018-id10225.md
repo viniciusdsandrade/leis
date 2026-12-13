@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "839"
 data: 2018-11-14
-ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO DE ALIMENTAÇÃO ESCOLAR &#8211; CAE/AM."
+ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO DE ALIMENTAÇÃO ESCOLAR – CAE/AM."
 publicacao: "e-DOALEAM N. 1.216"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.am.leg.br/norma/10225"

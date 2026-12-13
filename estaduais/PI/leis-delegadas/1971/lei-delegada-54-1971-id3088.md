@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "54"
 data: 1971-03-05
-ementa: "DISPÕE SOBRE FIXAÇÃO DO QUADRO DE PESSOAL DO SERVIÇO SOCIAL DO ESTADO &#8211; SERSE."
+ementa: "DISPÕE SOBRE FIXAÇÃO DO QUADRO DE PESSOAL DO SERVIÇO SOCIAL DO ESTADO – SERSE."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3088"

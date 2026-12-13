@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6222"
 data: 2001-01-08
-ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DE EMPREGO, RENDA E RELAÇÕES DE TRABALHO &#8211; SERT."
+ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DE EMPREGO, RENDA E RELAÇÕES DE TRABALHO – SERT."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/200"

@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Delegada"
 numero: "22"
 data: 2003-04-08
-ementa: "CRIA A DIRETORIA DE TEATROS DO ESTADO DE ALAGOAS &#8211; DITEAL E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "CRIA A DIRETORIA DE TEATROS DO ESTADO DE ALAGOAS – DITEAL E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/613"

@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4452"
 data: 2018-12-28
-ementa: "INSTITUI A &#8220;SEMANA ESTADUAL DA SAÚDE VASCULAR&#8221; NO ÂMBITO DO ESTADO DE RONDÔNIA."
+ementa: "INSTITUI A “SEMANA ESTADUAL DA SAÚDE VASCULAR” NO ÂMBITO DO ESTADO DE RONDÔNIA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 237"
 fonte: "https://sapl.al.ro.leg.br/norma/8790"

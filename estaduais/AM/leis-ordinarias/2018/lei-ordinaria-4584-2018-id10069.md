@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4584"
 data: 2018-04-19
-ementa: "INSTITUI O &#8220;DIA DOS CONCILIADORES E MEDIADORES JUDICIAIS E EXTRAJUDICIAIS&#8221;."
+ementa: "INSTITUI O “DIA DOS CONCILIADORES E MEDIADORES JUDICIAIS E EXTRAJUDICIAIS”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.746"
 fonte: "https://sapl.al.am.leg.br/norma/10069"

@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7609"
 data: 2014-04-09
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE DEFICIENTES FÍSICOS DE SÃO JOSÉ DA TAPERA &#8211; ADEFISJOTA."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE DEFICIENTES FÍSICOS DE SÃO JOSÉ DA TAPERA – ADEFISJOTA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/250"

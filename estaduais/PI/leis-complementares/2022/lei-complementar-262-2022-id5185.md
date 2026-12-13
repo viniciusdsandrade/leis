@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Complementar"
 numero: "262"
 data: 2022-03-30
-ementa: "<vlibraswidget>\"INSTITUI A MICRORREGIÃO DE ÁGUA E ESGOTO DO PIAUÍ- MRAE- E SUA RESPECTIVA ESTRUTURA DE GOVERNANÇA, ALTERA A LEI COMPLEMENTAR Nº 246, DE 30 DE DEZEMBRO DE 2019 E DÁ OUTRAS PROVIDÊNCIAS\".</vlibraswidget>"
+ementa: "\"INSTITUI A MICRORREGIÃO DE ÁGUA E ESGOTO DO PIAUÍ- MRAE- E SUA RESPECTIVA ESTRUTURA DE GOVERNANÇA, ALTERA A LEI COMPLEMENTAR Nº 246, DE 30 DE DEZEMBRO DE 2019 E DÁ OUTRAS PROVIDÊNCIAS\"."
 versao_texto: "original (arquivo anexado ao SAPL); parte da fonte do PDF não tem mapa de caracteres, e as letras desses trechos foram lidas pelo desenho; as páginas em duas colunas foram lidas coluna a coluna"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/5185"

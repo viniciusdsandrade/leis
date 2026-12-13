@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4509"
 data: 2017-09-13
-ementa: "DISPÕE SOBRE O SISTEMA ÚNICO DE ASSISTÊNCIA SOCIAL NO ESTADO DO AMAZONAS &#8211; SUAS/AM E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE O SISTEMA ÚNICO DE ASSISTÊNCIA SOCIAL NO ESTADO DO AMAZONAS – SUAS/AM E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.603"
 fonte: "https://sapl.al.am.leg.br/norma/9929"

@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Complementar"
 numero: "75"
 data: 2006-11-21
-ementa: "CRIA NO QUADRO DE PESSOAL EFETIVO DA COORDENADORIA 2 (DOIS) CARGOS EFETIVOS NO GRUPO OCUPACIONAL SUPERIOR &#8211; GOS, QUE ESPECIFICA."
+ementa: "CRIA NO QUADRO DE PESSOAL EFETIVO DA COORDENADORIA 2 (DOIS) CARGOS EFETIVOS NO GRUPO OCUPACIONAL SUPERIOR – GOS, QUE ESPECIFICA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE Nº 218"
 fonte: "https://sapl.al.pi.leg.br/norma/114"

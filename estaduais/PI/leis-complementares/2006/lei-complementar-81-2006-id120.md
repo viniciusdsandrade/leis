@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Complementar"
 numero: "81"
 data: 2006-12-29
-ementa: "&#8220;DISPÕE SOBRE A CRIAÇÃO DO QUADRO DE PESSOAL EFETIVO DA FUNDAÇÃO RÁDIO E TELEVISÃO EDUCATIVA DO PIAUÍ E DÁ OUTRAS PROVIDÊNCIAS&#8221;."
+ementa: "“DISPÕE SOBRE A CRIAÇÃO DO QUADRO DE PESSOAL EFETIVO DA FUNDAÇÃO RÁDIO E TELEVISÃO EDUCATIVA DO PIAUÍ E DÁ OUTRAS PROVIDÊNCIAS”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE Nº 244"
 fonte: "https://sapl.al.pi.leg.br/norma/120"

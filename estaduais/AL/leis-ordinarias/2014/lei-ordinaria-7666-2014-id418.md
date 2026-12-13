@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7666"
 data: 2014-12-15
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE AMIGOS DO AUTISTA DE ALAGOAS &#8211; AMA-AL"
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE AMIGOS DO AUTISTA DE ALAGOAS – AMA-AL"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/418"

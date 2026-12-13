@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4370"
 data: 2018-09-10
-ementa: "AUTORIZA O PODER EXECUTIVO A INCLUIR N ORÇAMENTO ANUAL, O PROGRAMA EDUCACIONAL DE RESISTÊNCIA ÀS DROGAS E À VIOLÊNCIA &#8211; PROERD."
+ementa: "AUTORIZA O PODER EXECUTIVO A INCLUIR N ORÇAMENTO ANUAL, O PROGRAMA EDUCACIONAL DE RESISTÊNCIA ÀS DROGAS E À VIOLÊNCIA – PROERD."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 166"
 fonte: "https://sapl.al.ro.leg.br/norma/8550"

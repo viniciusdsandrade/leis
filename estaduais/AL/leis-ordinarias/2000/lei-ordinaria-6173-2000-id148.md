@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6173"
 data: 2000-07-31
-ementa: "DISPÕE SOBRE A ESTRUTURA DO ESCRITÓRIO DE REPRESENTAÇÃO DO ESTADO DE ALAGOAS &#8211; ESEAL"
+ementa: "DISPÕE SOBRE A ESTRUTURA DO ESCRITÓRIO DE REPRESENTAÇÃO DO ESTADO DE ALAGOAS – ESEAL"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/148"

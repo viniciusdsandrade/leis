@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6160"
 data: 2000-06-26
-ementa: "INSTITUI A GRATIFICAÇÃO DE ATIVIDADE MÉDICA &#8211; GAMED, E DÁ PROVIDÊNCIAS CORRELATAS"
+ementa: "INSTITUI A GRATIFICAÇÃO DE ATIVIDADE MÉDICA – GAMED, E DÁ PROVIDÊNCIAS CORRELATAS"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/112"

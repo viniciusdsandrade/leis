@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7739"
 data: 2015-10-06
-ementa: "DECLARA DE UTILIDADE PÚBLICA A &#8220;ASSOCIAÇÃO BENEFICENTE E CULTURAL APRÍGIO BEZERRA DA SILVA&#8221;."
+ementa: "DECLARA DE UTILIDADE PÚBLICA A “ASSOCIAÇÃO BENEFICENTE E CULTURAL APRÍGIO BEZERRA DA SILVA”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/739"

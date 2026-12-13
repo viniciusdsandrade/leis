@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "2812"
 data: 2012-08-08
-ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO LOCAL DOS PEQUENOS AGRICULTORES &#8211; ALPA DO MUNICÍPIO DE MIRANTE DA SERRA"
+ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO LOCAL DOS PEQUENOS AGRICULTORES – ALPA DO MUNICÍPIO DE MIRANTE DA SERRA"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE Nº 2032"
 fonte: "https://sapl.al.ro.leg.br/norma/5822"

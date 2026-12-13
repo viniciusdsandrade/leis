@@ -4,7 +4,7 @@ uf: "RR"
 tipo: "Lei Ordinária"
 numero: "2267"
 data: 2025-10-22
-ementa: "Autoriza o Poder Executivo a celebrar contratos de cessão onerosa de direito à nomeação de eventos e equipamentos públicos estaduais (<em>naming rights</em>)."
+ementa: "Autoriza o Poder Executivo a celebrar contratos de cessão onerosa de direito à nomeação de eventos e equipamentos públicos estaduais (naming rights)."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.ALERR"
 fonte: "https://sapl.al.rr.leg.br/norma/5069"

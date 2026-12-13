@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4155"
 data: 2017-10-17
-ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE ENSINO MUSICAL E ARTÍSTICO &#8211; PREPARARTE, COM SEDE NO MUNICÍPIO DE ROLIM DE MOURA."
+ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE ENSINO MUSICAL E ARTÍSTICO – PREPARARTE, COM SEDE NO MUNICÍPIO DE ROLIM DE MOURA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. nº 194"
 fonte: "https://sapl.al.ro.leg.br/norma/8093"

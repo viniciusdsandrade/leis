@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Delegada"
 numero: "12"
 data: 2003-03-17
-ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA COORDENADORA DE INFRAESTRUTURA &#8211; SEINFRA, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA COORDENADORA DE INFRAESTRUTURA – SEINFRA, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/603"

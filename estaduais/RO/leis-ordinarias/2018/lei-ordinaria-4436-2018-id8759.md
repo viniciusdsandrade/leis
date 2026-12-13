@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4436"
 data: 2018-12-17
-ementa: "INSTITUI TAXA DE UTILIZAÇÃO DE PISTA DE TESTE &#8211; TUPT NO ÂMBITO DO DEPARTAMENTO ESTADUAL DE TRÂNSITO &#8211; DETRAN E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "INSTITUI TAXA DE UTILIZAÇÃO DE PISTA DE TESTE – TUPT NO ÂMBITO DO DEPARTAMENTO ESTADUAL DE TRÂNSITO – DETRAN E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E Nº 230"
 fonte: "https://sapl.al.ro.leg.br/norma/8759"

@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4395"
 data: 2018-10-18
-ementa: "DECLARA DE UTILIDADE PÚBLICA A &#8220;SOPROTEJI&#8221; &#8211; ASSOCIAÇÃO PROTETORA DE ANIMAIS DE JI-PARANÁ, COM SEDE NO MUNICÍPIO DE JI-PARANÁ."
+ementa: "DECLARA DE UTILIDADE PÚBLICA A “SOPROTEJI” – ASSOCIAÇÃO PROTETORA DE ANIMAIS DE JI-PARANÁ, COM SEDE NO MUNICÍPIO DE JI-PARANÁ."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.ALE nº 191"
 fonte: "https://sapl.al.ro.leg.br/norma/8616"

@@ -4,7 +4,7 @@
   "pendentes": [
     {
       "path": "municipais/RS/porto-alegre/leis-complementares/2009/leis-complementares-621-2009-sapl-36186.md",
-      "sha256_md": "ea7e4a7d63747c4ada9678f2549af573493cdbdd70574690643cc3f39bb52044",
+      "sha256_md": "0a603f41e5ce9508aedc0850c98800916604f879ef0c64c1b059a479f8844c33",
       "estado": "conteudo_visual_sem_transcricao",
       "motivo": "O .docx da fonte traz no corpo do ato uma imagem (o anexo, em tabela ou mapa) que o textutil não extrai: o arquivo traz o texto sem ela.",
       "evidencia": {

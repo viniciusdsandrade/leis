@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6174"
 data: 2000-07-31
-ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DA INDÚSTRIA, COMÉRCIO E SERVIÇOS &#8211; SEICS."
+ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DA INDÚSTRIA, COMÉRCIO E SERVIÇOS – SEICS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/151"

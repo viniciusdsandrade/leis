@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Delegada"
 numero: "11"
 data: 2003-02-17
-ementa: "ALTERA O ANEXO ÚNICO DA LEI Nº 6.340, DE 03 DE DEZEMBRO DE 2002, E CRIA O CARGO DE ASSESSOR TÉCNICO DO CONSELHO ESTADUAL DE PROTEÇÃO AMBIENTAL &#8211; CEPRAM."
+ementa: "ALTERA O ANEXO ÚNICO DA LEI Nº 6.340, DE 03 DE DEZEMBRO DE 2002, E CRIA O CARGO DE ASSESSOR TÉCNICO DO CONSELHO ESTADUAL DE PROTEÇÃO AMBIENTAL – CEPRAM."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/602"

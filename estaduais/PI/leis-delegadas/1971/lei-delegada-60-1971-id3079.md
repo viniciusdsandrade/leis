@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "60"
 data: 1971-07-26
-ementa: "CRIA O ESCRITÓRIO DE REPRESENTAÇÃO DO GOVERNO DO ESTADO DO PIAUÍ EM BRASÍLIA &#8211; ERGOPI-BR E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "CRIA O ESCRITÓRIO DE REPRESENTAÇÃO DO GOVERNO DO ESTADO DO PIAUÍ EM BRASÍLIA – ERGOPI-BR E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3079"

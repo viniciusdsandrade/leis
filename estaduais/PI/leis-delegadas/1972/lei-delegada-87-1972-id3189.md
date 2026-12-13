@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "87"
 data: 1972-12-14
-ementa: "REORGANIZA A ESTRUTURA ADMINISTRATIVA DO INSTITUTO DE ASSISTÊNCIA E PREVIDÊNCIA DO ESTADO DO PIAUÍ &#8211; IAPEP, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "REORGANIZA A ESTRUTURA ADMINISTRATIVA DO INSTITUTO DE ASSISTÊNCIA E PREVIDÊNCIA DO ESTADO DO PIAUÍ – IAPEP, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3189"

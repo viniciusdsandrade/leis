@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Complementar"
 numero: "62"
 data: 2005-12-26
-ementa: "DISPÕE SOBRE A REESTRUTURAÇÃO DOS GRUPOS TRIBUTAÇÃO, ARRECADAÇÃO E FISCALIZAÇÃO &#8211; TAF, ADMINISTRAÇÃO FINANCEIRA E CONTÁBIL &#8211; AFC E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A REESTRUTURAÇÃO DOS GRUPOS TRIBUTAÇÃO, ARRECADAÇÃO E FISCALIZAÇÃO – TAF, ADMINISTRAÇÃO FINANCEIRA E CONTÁBIL – AFC E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE Nº 242"
 fonte: "https://sapl.al.pi.leg.br/norma/98"

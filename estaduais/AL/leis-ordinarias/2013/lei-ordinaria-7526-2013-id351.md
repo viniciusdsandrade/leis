@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7526"
 data: 2013-07-17
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE DESENVOLVIMENTO, SAÚDE, MEIO AMBIENTE E SÓCIO CULTURAL PARCEIROS DA VIDA &#8211; APV."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE DESENVOLVIMENTO, SAÚDE, MEIO AMBIENTE E SÓCIO CULTURAL PARCEIROS DA VIDA – APV."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/351"

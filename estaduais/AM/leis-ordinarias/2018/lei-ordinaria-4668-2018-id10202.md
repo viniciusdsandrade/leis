@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4668"
 data: 2018-10-26
-ementa: "DECLARA O MOVIMENTO COMUNITÁRIO VIDA E ESPERANÇA &#8211; MCVE COMO UTILIDADE PÚBLICA."
+ementa: "DECLARA O MOVIMENTO COMUNITÁRIO VIDA E ESPERANÇA – MCVE COMO UTILIDADE PÚBLICA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.872"
 fonte: "https://sapl.al.am.leg.br/norma/10202"

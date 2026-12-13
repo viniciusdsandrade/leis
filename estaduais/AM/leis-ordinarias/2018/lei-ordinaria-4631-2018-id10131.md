@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4631"
 data: 2018-07-18
-ementa: "INSTITUI NO ÂMBITO DO ESTADO DO AMAZONAS, O &#8220;DIA ESTADUAL DA MULHER EMPREENDEDORA&#8221;, A SER COMEMORADO ANUALMENTE EM 19 DE NOVEMBRO."
+ementa: "INSTITUI NO ÂMBITO DO ESTADO DO AMAZONAS, O “DIA ESTADUAL DA MULHER EMPREENDEDORA”, A SER COMEMORADO ANUALMENTE EM 19 DE NOVEMBRO."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. n. 33.805"
 fonte: "https://sapl.al.am.leg.br/norma/10131"

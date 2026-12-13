@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4418"
 data: 2016-12-22
-ementa: "ALTERA, NA FORMA QUE ESPECIFICA, A LEI Nº 4.278, DE 28 DE DEZEMBRO DE 2015, QUE &#8220;INSTITUI O FUNDO ESTADUAL DE SEGURANÇA PÚBLICA &#8211; FESP-AM, E DÁ OUTRAS PROVIDÊNCIAS&#8221;."
+ementa: "ALTERA, NA FORMA QUE ESPECIFICA, A LEI Nº 4.278, DE 28 DE DEZEMBRO DE 2015, QUE “INSTITUI O FUNDO ESTADUAL DE SEGURANÇA PÚBLICA – FESP-AM, E DÁ OUTRAS PROVIDÊNCIAS”."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.432"
 fonte: "https://sapl.al.am.leg.br/norma/9689"

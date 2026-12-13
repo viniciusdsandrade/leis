@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Resolução"
 numero: "555"
 data: 2015-07-02
-ementa: "CONCEDE COMENDA &#8220; TAVARES BASTOS&#8221; AO ROBERTO FIRMINO BARBOSA DE OLIVEIRA."
+ementa: "CONCEDE COMENDA “ TAVARES BASTOS” AO ROBERTO FIRMINO BARBOSA DE OLIVEIRA."
 publicacao: "DOE"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.al.leg.br/norma/440"

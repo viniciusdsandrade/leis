@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Resolução"
 numero: "625"
 data: 2016-12-28
-ementa: "DISPÕE SOBRE A CRIAÇÃO DA FRENTE PARLAMENTAR EM DEFESA DA CRUZ VERMELHA BRASILEIRA &#8211; FILIAL AMAZONAS, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DISPÕE SOBRE A CRIAÇÃO DA FRENTE PARLAMENTAR EM DEFESA DA CRUZ VERMELHA BRASILEIRA – FILIAL AMAZONAS, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 869"
 fonte: "https://sapl.al.am.leg.br/norma/9655"

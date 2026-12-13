@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4768"
 data: 2019-01-11
-ementa: "INSTITUI A CAMPANHA DE PREVENÇÃO DO CÂNCER DE COLO DE ÚTERO DENOMINADA &#8220;MARÇO LILÁS&#8221;, NO ÂMBITO DO ESTADO DO AMAZONAS E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "INSTITUI A CAMPANHA DE PREVENÇÃO DO CÂNCER DE COLO DE ÚTERO DENOMINADA “MARÇO LILÁS”, NO ÂMBITO DO ESTADO DO AMAZONAS E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.919"
 fonte: "https://sapl.al.am.leg.br/norma/10345"

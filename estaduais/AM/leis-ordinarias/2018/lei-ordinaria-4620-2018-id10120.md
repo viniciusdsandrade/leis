@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4620"
 data: 2018-07-11
-ementa: "DECLARA COMO PATRIMÔNIO CULTURAL DO ESTADO DO AMAZONAS, DE NATUREZA IMATERIAL, O EVENTO CULTURAL POPULAR &#8220;BOI DE RUA&#8221;."
+ementa: "DECLARA COMO PATRIMÔNIO CULTURAL DO ESTADO DO AMAZONAS, DE NATUREZA IMATERIAL, O EVENTO CULTURAL POPULAR “BOI DE RUA”."
 observacao_fonte: "A fonte dá a data 2018-07-16; a epígrafe do texto dá 2018-07-11."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. n. 33.803"

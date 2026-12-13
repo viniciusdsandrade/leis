@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7623"
 data: 2014-05-13
-ementa: "CRIA A SECRETARIA DE ESTADO DE RESSOCIALIZAÇÃO E INCLUSÃO SOCIAL &#8211; SERIS E ALTERA A LEI DELEGADA Nº 44, DE 8 DE ABRIL DE 2011."
+ementa: "CRIA A SECRETARIA DE ESTADO DE RESSOCIALIZAÇÃO E INCLUSÃO SOCIAL – SERIS E ALTERA A LEI DELEGADA Nº 44, DE 8 DE ABRIL DE 2011."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/263"

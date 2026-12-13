@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "876"
 data: 2018-05-30
-ementa: "&#8211; CONCEDE MEDALHA DE MÉRITO LEGISLATIVO AO CAPITÃO DA POLÍCIA MILITAR DE RONDÔNIA, SENHOR PHILIPPE RODRIGUES MENEZES."
+ementa: "– CONCEDE MEDALHA DE MÉRITO LEGISLATIVO AO CAPITÃO DA POLÍCIA MILITAR DE RONDÔNIA, SENHOR PHILIPPE RODRIGUES MENEZES."
 publicacao: "D.O.ALE Nº 093"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/8422"

@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7486"
 data: 2013-06-12
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ORGANIZAÇÃO MUNDIAL DOS ESCRITORES &#8211; OME."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ORGANIZAÇÃO MUNDIAL DOS ESCRITORES – OME."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/345"

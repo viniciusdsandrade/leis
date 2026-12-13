@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Resolução"
 numero: "799"
 data: 2017-03-08
-ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO FISCAL DA AGÊNCIA DE DESENVOLVIMENTO SUSTENTÁVEL DO AMAZONAS &#8211; ADS."
+ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO FISCAL DA AGÊNCIA DE DESENVOLVIMENTO SUSTENTÁVEL DO AMAZONAS – ADS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "e-DOALEAM n. 900"
 fonte: "https://sapl.al.am.leg.br/norma/9728"

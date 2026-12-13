@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "811"
 data: 2018-04-12
-ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO CABO DA POLÍCIA MILITAR DO ESTADO DE RONDÔNIA &#8211; PM/RO O SENHOR JORGE DE OLIVEIRA CAMPOS JÚNIOR."
+ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO CABO DA POLÍCIA MILITAR DO ESTADO DE RONDÔNIA – PM/RO O SENHOR JORGE DE OLIVEIRA CAMPOS JÚNIOR."
 publicacao: "D.O.ALE Nº 062"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/8303"

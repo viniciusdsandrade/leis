@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4639"
 data: 2018-07-23
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A FEDERAÇÃO DAS ASSOCIAÇÕES DE PAIS E AMIGOS DOS EXCEPCIONAIS DO ESTADO DO AMAZONAS &#8211; FEAPAES/AM."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A FEDERAÇÃO DAS ASSOCIAÇÕES DE PAIS E AMIGOS DOS EXCEPCIONAIS DO ESTADO DO AMAZONAS – FEAPAES/AM."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. n. 33.808"
 fonte: "https://sapl.al.am.leg.br/norma/10144"

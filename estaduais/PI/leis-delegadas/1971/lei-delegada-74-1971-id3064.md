@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Lei Delegada"
 numero: "74"
 data: 1971-12-20
-ementa: "DISPÕE SOBRE A INATIVIDADE DOS POLICIAIS MILITARES DA POLÍCIA MILITAR DO PIAUÍ &#8211; PMPI."
+ementa: "DISPÕE SOBRE A INATIVIDADE DOS POLICIAIS MILITARES DA POLÍCIA MILITAR DO PIAUÍ – PMPI."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.pi.leg.br/norma/3064"

@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7669"
 data: 2014-12-17
-ementa: "DECLARA DE UTILIDADE PÚBLICA A ORGANIZAÇÃO DE APOIO AOS AGRICULTORES E CRIADORES DO SERTÃO E SEMIÁRIDO DE ALAGOAS &#8211; OACSAL"
+ementa: "DECLARA DE UTILIDADE PÚBLICA A ORGANIZAÇÃO DE APOIO AOS AGRICULTORES E CRIADORES DO SERTÃO E SEMIÁRIDO DE ALAGOAS – OACSAL"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/421"

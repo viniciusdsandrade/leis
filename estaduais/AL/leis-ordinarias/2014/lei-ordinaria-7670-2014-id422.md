@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7670"
 data: 2014-12-17
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA O INSTITUTO CÉU ABERTO &#8211; ICA, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA O INSTITUTO CÉU ABERTO – ICA, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/422"

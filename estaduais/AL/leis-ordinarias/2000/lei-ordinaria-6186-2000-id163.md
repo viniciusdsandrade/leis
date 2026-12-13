@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6186"
 data: 2000-08-11
-ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DE ADMINIS-TRAÇÃO, RECURSOS HUMANOS E PATRIMÔNIO &#8211; SEARHP."
+ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DE ADMINIS-TRAÇÃO, RECURSOS HUMANOS E PATRIMÔNIO – SEARHP."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/163"

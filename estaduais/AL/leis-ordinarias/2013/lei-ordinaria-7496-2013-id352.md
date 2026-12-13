@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "7496"
 data: 2013-06-14
-ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO ESTADUAL DOS RONDONISTAS DE ALAGOAS &#8211; PROJETO RONDON &#8211; AL."
+ementa: "CONSIDERA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO ESTADUAL DOS RONDONISTAS DE ALAGOAS – PROJETO RONDON – AL."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/352"

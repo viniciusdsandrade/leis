@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Lei Ordinária"
 numero: "4402"
 data: 2018-11-01
-ementa: "INSTITUI A &#8220;SEMANA ESTADUAL DE ADOÇÃO E CONSTRUÇÃO FAMILIAR&#8221; NO ÂMBITO DO ESTADO DE RONDÔNIA."
+ementa: "INSTITUI A “SEMANA ESTADUAL DE ADOÇÃO E CONSTRUÇÃO FAMILIAR” NO ÂMBITO DO ESTADO DE RONDÔNIA."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E nº201"
 fonte: "https://sapl.al.ro.leg.br/norma/8771"

@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6149"
 data: 2000-05-11
-ementa: "INSTITUI O INCENTIVO À ATIVIDADE FAZENDÁRIA &#8211; IAF, E ADOTA PROVIDÊNCIAS CORRELATAS."
+ementa: "INSTITUI O INCENTIVO À ATIVIDADE FAZENDÁRIA – IAF, E ADOTA PROVIDÊNCIAS CORRELATAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: ""
 fonte: "https://sapl.al.al.leg.br/norma/101"

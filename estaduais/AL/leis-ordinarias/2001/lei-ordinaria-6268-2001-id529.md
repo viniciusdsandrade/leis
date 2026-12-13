@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6268"
 data: 2001-09-21
-ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DA CULTURA &#8211; SECULT."
+ementa: "DISPÕE SOBRE A ESTRUTURA DA SECRETARIA DE ESTADO DA CULTURA – SECULT."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/529"

@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4517"
 data: 2017-09-26
-ementa: "DECLARA DE UTILIDADE E INTERESSE PÚBLICO A &#8220;ASSOCIAÇÃO DÊ UMA CHANCE À VIDA&#8221; E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DECLARA DE UTILIDADE E INTERESSE PÚBLICO A “ASSOCIAÇÃO DÊ UMA CHANCE À VIDA” E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE - n. 33.612"
 fonte: "https://sapl.al.am.leg.br/norma/9949"

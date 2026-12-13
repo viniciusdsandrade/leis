@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "823"
 data: 2018-05-29
-ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO PENITENCIÁRIO DO ESTADO DO AMAZONAS &#8211; COPEN."
+ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO PENITENCIÁRIO DO ESTADO DO AMAZONAS – COPEN."
 publicacao: "e-DOALEAM N. 1.132"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.am.leg.br/norma/10101"

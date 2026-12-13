@@ -4,7 +4,7 @@ uf: "RO"
 tipo: "Decreto Legislativo"
 numero: "817"
 data: 2018-04-12
-ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO SOLDADO DA POLÍCIA MILITAR DO ESTADO DE RONDÔNIA &#8211; PM/RO 1ª CLASSE O SENHOR JEAN CARLOS DE PAULA."
+ementa: "CONCEDE MEDALHA DO MÉRITO LEGISLATIVO AO SOLDADO DA POLÍCIA MILITAR DO ESTADO DE RONDÔNIA – PM/RO 1ª CLASSE O SENHOR JEAN CARLOS DE PAULA."
 publicacao: "D.O.ALE Nº 062"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.ro.leg.br/norma/8309"

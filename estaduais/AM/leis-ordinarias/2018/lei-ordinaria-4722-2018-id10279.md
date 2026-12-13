@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Lei Ordinária"
 numero: "4722"
 data: 2018-12-14
-ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE SERVIÇO SOCIAL E AMPARO AO CIDADÃO &#8211; ASSAC, E DÁ OUTRAS PROVIDÊNCIAS."
+ementa: "DECLARA DE UTILIDADE PÚBLICA A ASSOCIAÇÃO DE SERVIÇO SOCIAL E AMPARO AO CIDADÃO – ASSAC, E DÁ OUTRAS PROVIDÊNCIAS."
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "D.O.E. N. 33.901"
 fonte: "https://sapl.al.am.leg.br/norma/10279"

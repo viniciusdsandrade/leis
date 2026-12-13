@@ -4,7 +4,7 @@ uf: "RR"
 tipo: "Decreto Legislativo"
 numero: "63"
 data: 2024-10-29
-ementa: "Concede a Comenda Orgulho de Roraima <em>in memoriam</em> ao professor Dr. Rafael da Silva Oliveira."
+ementa: "Concede a Comenda Orgulho de Roraima in memoriam ao professor Dr. Rafael da Silva Oliveira."
 publicacao: "D.ALERR"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.rr.leg.br/norma/4728"

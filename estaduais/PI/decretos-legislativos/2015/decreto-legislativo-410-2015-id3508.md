@@ -4,7 +4,7 @@ uf: "PI"
 tipo: "Decreto Legislativo"
 numero: "410"
 data: 2015-05-13
-ementa: "DISPÕE SOBRE A ATRIBUIÇÃO DO TÍTULO DE CIDADÃO HONORÁRIO PIAUIENSE AO JORNALISTA, ADVOGADO E &acute;PROFESSOR ANTONIO JURANDY PORTO ROSA."
+ementa: "DISPÕE SOBRE A ATRIBUIÇÃO DO TÍTULO DE CIDADÃO HONORÁRIO PIAUIENSE AO JORNALISTA, ADVOGADO E ´PROFESSOR ANTONIO JURANDY PORTO ROSA."
 publicacao: ""
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.pi.leg.br/norma/3508"

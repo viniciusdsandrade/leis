@@ -4,7 +4,7 @@ uf: "AL"
 tipo: "Lei Ordinária"
 numero: "6136"
 data: 1999-12-30
-ementa: "DISPÕE SOBRE O PARCELAMENTO DO IMPOSTO SOBRE A PROPRIEDADE DE VEÍCULOS AUTOMOTORES &#8211; IPVA, E DÁ OUTRAS PROVIDÊNCIA"
+ementa: "DISPÕE SOBRE O PARCELAMENTO DO IMPOSTO SOBRE A PROPRIEDADE DE VEÍCULOS AUTOMOTORES – IPVA, E DÁ OUTRAS PROVIDÊNCIA"
 versao_texto: "original (arquivo anexado ao SAPL)"
 publicacao: "DOE"
 fonte: "https://sapl.al.al.leg.br/norma/478"

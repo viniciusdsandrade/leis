@@ -4,7 +4,7 @@ uf: "AM"
 tipo: "Decreto Legislativo"
 numero: "801"
 data: 2017-03-22
-ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO ESTADUAL DOS DIREITOS DA MULHER &#8211; CEDIM/AM."
+ementa: "APROVA OS NOMES INDICADOS PARA COMPOR O CONSELHO ESTADUAL DOS DIREITOS DA MULHER – CEDIM/AM."
 publicacao: "e-DOALEAM n. 909"
 versao_texto: "original (arquivo anexado ao SAPL)"
 fonte: "https://sapl.al.am.leg.br/norma/9737"
