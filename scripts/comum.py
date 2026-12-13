@@ -29,6 +29,7 @@ import planilha_word
 import tabelas_word
 import caracteres_invisiveis
 import colunas_pdf
+import hifen_de_linha
 import uso_privado
 import windows1252
 
@@ -2014,16 +2015,16 @@ def texto_pdf_para_md(texto, topo=8, pe=5, manter_primeira=None, manter_numeros=
     for ln in linhas:
         if not ln:
             if atual:
-                paras.append(" ".join(atual))
+                paras.append(functools.reduce(hifen_de_linha.unir, atual))
                 atual = []
             continue
         # citação quebrada na linha ("nos termos da / Lei nº 16.301…") continua a frase
-        if atual and inicio_bloco.match(ln) and not FIM_CONECTIVO.search(atual[-1]):
-            paras.append(" ".join(atual))
+        if atual and inicio_bloco.match(ln) and not FIM_CONECTIVO.search(atual[-1]) and not hifen_de_linha.continua(atual[-1], ln):
+            paras.append(functools.reduce(hifen_de_linha.unir, atual))
             atual = []
         atual.append(re.sub(r"\s{2,}", " ", ln))
     if atual:
-        paras.append(" ".join(atual))
+        paras.append(functools.reduce(hifen_de_linha.unir, atual))
     out = []
     for p in paras:
         lvl = next((lv for rx, lv in HEADINGS if rx.match(p)), None)
