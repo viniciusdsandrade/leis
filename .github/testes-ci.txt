@@ -30,6 +30,7 @@ test_colisoes_lote_municipal.py
 test_colunas_sapl.py
 test_comum_decodificar.py
 test_comum_executar.py
+test_comum_sem_html.py
 test_comum_datas_conferidas.py
 test_comum_celulas_word.py
 test_comum_campos_word.py

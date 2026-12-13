@@ -224,6 +224,36 @@ def caminhos(uf, pasta, ano, slug):
     )
 
 
+DE_TEXTO = {"titulo", "ementa", "versao_texto", "publicacao"}
+LIGADURAS = {"\ufb00": "ff", "\ufb01": "fi", "\ufb02": "fl", "\ufb03": "ffi", "\ufb04": "ffl"}
+DE_LINHA = {"a", "b", "i", "u", "em", "strong", "font", "span", "sup", "sub", "small"}
+DE_BLOCO = {"p", "br", "hr", "div", "table", "thead", "tbody", "tr", "td", "th", "ul", "ol", "li", "html", "head", "body", "title", "meta",
+            "link", "img", "o:p", "vlibraswidget"}
+ENTIDADE = re.compile(r"&(#\d+|#[xX][0-9a-fA-F]+|[A-Za-z][A-Za-z0-9]*);")
+LIGACAO = re.compile(r"<a\b[^>]*?\bhref=[\"']?([^\"'\s>]*)[^>]*>(.*?)</a>", re.I | re.S)
+MARCACAO = re.compile(r"</?(%s)(?:\s[^<>]*)?/?>" % "|".join(sorted(DE_LINHA | DE_BLOCO)), re.I)
+
+
+def sem_html(valor):
+    """O texto de um campo do cabeçalho que a fonte dá em HTML: sem as marcas, com as entidades lidas.
+
+    O endereço de uma ligação externa só fica se o texto dela não o diz ("DOPA" vira "DOPA (http://…)"). Sinais de menor e
+    maior que não são marca ("n<100 dias", "a verba <<Socorros Públicos>>") ficam."""
+    def ligacao(m):
+        visivel = " ".join(MARCACAO.sub(" ", m[2]).split())
+        return f"{visivel} ({m[1]})" if m[1].startswith("http") and "http" not in visivel else m[2]
+
+    def entidade(m):
+        lida = _html.unescape(m[0])
+        return _html.unescape(f"&{m[1][0]}{m[1][1:].lower()};") if lida == m[0] else lida
+    if not re.search(r"[<&]", valor):
+        return valor
+    valor = re.sub("(?s)(?:<!DOCTYPE|<meta |<html)(?:.*</html>|.*)", " ", valor)  # a página inteira, colada no meio da ementa
+    valor = MARCACAO.sub(lambda m: "" if m[1].lower() in DE_LINHA else " ", LIGACAO.sub(ligacao, valor))
+    valor = ENTIDADE.sub(entidade, ENTIDADE.sub(entidade, valor))
+    return " ".join("".join(LIGADURAS.get(c, c) for c in valor).split())
+
+
 def cabecalho(meta):
     """Linhas do front matter de `meta`, uma lista de pares (chave, valor)."""
     linhas = []
@@ -253,7 +283,7 @@ def gravar(md_path, fonte_path, html_bruto, meta, corpo_md):
     """Grava o HTML bruto (gzip) e o .md com front matter. `meta` é uma lista de pares (chave, valor)."""
     if correcao := datas_conferidas()[1].get(os.path.relpath(md_path, RAIZ_ESTADUAIS)):
         meta, corpo_md = com_data_conferida(meta, corpo_md, correcao)
-    meta = [(k, windows1252.ler(v) if isinstance(v, str) and k != "fonte" else v) for k, v in meta]
+    meta = [(k, windows1252.ler(sem_html(v) if k in DE_TEXTO else v) if isinstance(v, str) and k != "fonte" else v) for k, v in meta]
     corpo_md = windows1252.ler(corpo_md)
     os.makedirs(os.path.dirname(fonte_path), exist_ok=True)
     with gzip.open(fonte_path, "wb") as f:

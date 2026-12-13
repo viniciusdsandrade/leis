@@ -13,7 +13,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from comum import AVISO_OCR_COLUNAS, decodificar, documento_para_md, normalizar_chave, ocr_disponivel, yaml_str
+from comum import AVISO_OCR_COLUNAS, decodificar, documento_para_md, normalizar_chave, ocr_disponivel, sem_html, yaml_str
 from robots_txt import RedeConformeRobots
 from granularidade_sapl import EPIGRAFE, EPIGRAFES_ANTIGAS, alertas_multiplos_atos, alertas_outras_publicacoes, classe, numero_base
 
@@ -961,7 +961,7 @@ def executar(fontes, rps, modo="organicas", max_documentos=0, ano_filtro=None, s
                             titulo = n["__str__"]
                             meta = {"titulo": titulo, "tipo": tipo_canonico, "tipo_na_fonte": tipo["descricao"],
                                     "numero": numero, "data": data, "municipio": nome, "uf": uf,
-                                    "codigo_ibge": str(codigo), "versao_texto": "; ".join(filter(None, ["texto integral anexado no SAPL municipal", n.get("observacao", "").strip(), *notas_texto])) if notas_texto else "texto integral anexado no SAPL municipal; " + n.get("observacao", ""),
+                                    "codigo_ibge": str(codigo), "versao_texto": "; ".join(filter(None, ["texto integral anexado no SAPL municipal", sem_html(n.get("observacao") or ""), *notas_texto])) if notas_texto else "texto integral anexado no SAPL municipal; " + sem_html(n.get("observacao") or ""),
                                     "fonte": identity, "fonte_texto": url,
                                     "sha256_fonte": hashlib.sha256(b).hexdigest(), "sha256_texto": digest,
                                     "baixado_em": dt.date.today().isoformat()}
