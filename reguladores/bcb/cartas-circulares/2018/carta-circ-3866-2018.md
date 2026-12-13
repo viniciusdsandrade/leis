@@ -27,21 +27,21 @@ RESOLVE:
 
 I - no Leiaute:
 
-Anexo 10 - Código do Fator de Ponderação de Exposição: alteração da descrição do domínio 014;
+a. Anexo 10 - Código do Fator de Ponderação de Exposição: alteração da descrição do domínio 014;
 
-Anexo 11 - Código do Mitigador de Risco: alteração da descrição do código 124.
+b. Anexo 11 - Código do Mitigador de Risco: alteração da descrição do código 124.
 
 II - nas Instruções de Preenchimento:
 
-Tabela 003 - Contas:
+a. Tabela 003 - Contas:
 
-alteração da descrição da função das contas 112.93.05 e 535.01;
+1\. alteração da descrição da função das contas 112.93.05 e 535.01;
 
-alteração de citação normativa nas contas 550.13, 650.01, 650.02, 660.01 e 660.02;
+2\. alteração de citação normativa nas contas 550.13, 650.01, 650.02, 660.01 e 660.02;
 
-Tabela 010 - Fatores de Ponderação de Exposições: alteração da descrição do domínio 014;
+b. Tabela 010 - Fatores de Ponderação de Exposições: alteração da descrição do domínio 014;
 
-Tabela 011 - Mitigadores de Risco: alteração da descrição do código 124;
+c. Tabela 011 - Mitigadores de Risco: alteração da descrição do código 124;
 
 #### Capítulo VI - SISTEMA LIMITES - Limites Operacionais: alteração de redação substituindo a citação às Transações PTRA700 e PTRA 800, do Sistema de Informações Banco Central (Sisbacen), por PTRA1300 e PTRA1310, respectivamente.
 

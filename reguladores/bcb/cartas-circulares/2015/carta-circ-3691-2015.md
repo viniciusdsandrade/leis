@@ -30,15 +30,15 @@ I - Tabela 003-E - Detalhamento RWA&lt;sub>OPAD&lt;/sub> - alteração nas descr
 
 II - Tabela 010 - Código do Fator de Ponderação - alteração de códigos conforme a seguir:
 
-código 005 - substituído pelo código 008;
+a. código 005 - substituído pelo código 008;
 
-código 030 - substituído pelo código 032;
+b. código 030 - substituído pelo código 032;
 
-código 041 - substituído pelo código 042;
+c. código 041 - substituído pelo código 042;
 
-código 053 - substituído pelo código 063;
+d. código 053 - substituído pelo código 063;
 
-código 055 - substituído pelo código 062;
+e. código 055 - substituído pelo código 062;
 
 **Art. 3º** Os novos modelos auxiliares à apuração dos limites e dos seus detalhamentos encontram-se disponíveis no endereço eletrônico mencionado no art. 1º desta Carta Circular.
 

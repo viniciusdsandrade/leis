@@ -52,19 +52,19 @@ I - inclusão do campo “Total de Clientes”;
 
 II - alteração nos Anexos ao leiaute do documento de código 3040:
 
-Anexo 3: Modalidade Operação, no domínio “02 - Empréstimos”:
+a. Anexo 3: Modalidade Operação, no domínio “02 - Empréstimos”:
 
-exclusão dos subdomínios “01 - cheque especial e conta garantida”, “05 - capital de giro com prazo de vencimento inferior a 30 d” e “06 - capital de giro com prazo vencim. igual ou superior 30 d”;
+1\. exclusão dos subdomínios “01 - cheque especial e conta garantida”, “05 - capital de giro com prazo de vencimento inferior a 30 d” e “06 - capital de giro com prazo vencim. igual ou superior 30 d”;
 
-inclusão dos subdomínios “13 - cheque especial”, “14 - conta garantida”, “15 - capital de giro com prazo de vencimento até 365 d” e “16 - capital de giro com prazo vencimento superior 365 d”;
+2\. inclusão dos subdomínios “13 - cheque especial”, “14 - conta garantida”, “15 - capital de giro com prazo de vencimento até 365 d” e “16 - capital de giro com prazo vencimento superior 365 d”;
 
 b) Anexo 26: Informações Adicionais: inclusão do domínio “15 - Ente Consignante” e de seus subdomínios “01 - público”, “02 - privado” e “03 - INSS”.
 
 III - alteração da denominação do campo “Faturamento anual” para “Faturamento Anual PJ ou Renda Mensal PF”, com a função de registrar:
 
-para cliente pessoa jurídica, o faturamento anual bruto;
+a. para cliente pessoa jurídica, o faturamento anual bruto;
 
-para cliente pessoa física, a renda mensal bruta.
+b. para cliente pessoa física, a renda mensal bruta.
 
 **Parágrafo único.** O leiaute e as instruções de preenchimento relativos às inclusões e exclusões referidas neste artigo estão disponíveis na página do Banco Central do Brasil, na internet, no endereço eletrônico www.bcb.gov.br/?DOC3040.
 

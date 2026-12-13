@@ -29,15 +29,15 @@ I - No Anexo 2 (“Natureza da Operação - NatuOp”) do Leiaute do Documento 3
 
 II - No Anexo 3 (“Modalidade Operação - Mod”) do Leiaute do Documento 3040:
 
-alteração da descrição do domínio 03 para “Direitos creditórios descontados”;
+a. alteração da descrição do domínio 03 para “Direitos creditórios descontados”;
 
-inclusão, no domínio 03, do subdomínio 98, com descrição “Outros direitos creditórios descontados”;
+b. inclusão, no domínio 03, do subdomínio 98, com descrição “Outros direitos creditórios descontados”;
 
 III - No item “C”, subitem 3, alínea “b” do Manual de Informações de Negociação de Operações:
 
-alteração da “Natureza da operação” descrita no tópico “Dados Básicos da Operação” para “01 - Operações concedidas pela própria instituição”;
+a. alteração da “Natureza da operação” descrita no tópico “Dados Básicos da Operação” para “01 - Operações concedidas pela própria instituição”;
 
-alteração do conteúdo do tópico “Informação Adicional da Operação” para “Não informa”.
+b. alteração do conteúdo do tópico “Informação Adicional da Operação” para “Não informa”.
 
 **Art. 3º** Esta Carta Circular entra em vigor na data de sua publicação.
 

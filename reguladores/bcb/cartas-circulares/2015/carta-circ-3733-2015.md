@@ -32,9 +32,9 @@ RESOLVE:
 
 I – Inclusão de novos itens:
 
-“10) As operações não indexadas contratualmente e relacionadas a “Disponibilidades e Aplicações Interfinanceiras de Liquidez” (Tabela 010, código A10) e “Depósitos” (Tabela 010, código P10) devem ser mapeadas como “Sem remuneração” (Tabela 011, código 998).”; e
+a. “10) As operações não indexadas contratualmente e relacionadas a “Disponibilidades e Aplicações Interfinanceiras de Liquidez” (Tabela 010, código A10) e “Depósitos” (Tabela 010, código P10) devem ser mapeadas como “Sem remuneração” (Tabela 011, código 998).”; e
 
-“11) As operações contratualmente indexadas a moedas estrangeiras (inclusive ouro), taxas de juros pós-fixadas, ações, commodities ou a qualquer outro indexador, cujos parâmetros de liquidação já tenham sido fixados, devem ser informadas como risco de taxa de juros prefixada considerando o prazo a decorrer até a sua liquidação."
+b. “11) As operações contratualmente indexadas a moedas estrangeiras (inclusive ouro), taxas de juros pós-fixadas, ações, commodities ou a qualquer outro indexador, cujos parâmetros de liquidação já tenham sido fixados, devem ser informadas como risco de taxa de juros prefixada considerando o prazo a decorrer até a sua liquidação."
 
 II – Inserção de texto na coluna “Para” da TABELA 011 – Fatores de Risco de Mercado, código 998:
 

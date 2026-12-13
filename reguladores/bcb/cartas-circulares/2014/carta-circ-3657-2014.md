@@ -26,7 +26,7 @@ RESOLVE:
 
 I - modelos do requerimento referido no item 1 do Anexo II à Circular nº 3.683, de 2013:
 
-autorização para funcionamento de instituição de pagamento:
+a. autorização para funcionamento de instituição de pagamento:
 
 1\. requerimento de manifestação favorável à proposta do empreendimento relativo à constituição de instituição de pagamento, disponível para **download** no Sisorf 8.13.10.9;
 

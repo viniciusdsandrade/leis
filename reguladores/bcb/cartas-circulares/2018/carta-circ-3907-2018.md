@@ -52,11 +52,11 @@ Chefe do Departamento de Gestão Estratégica, Integração e Suporte da Fiscali
 
 &lt;h1 align="center"> ANEXO&lt;/h1>
 
-O Icaap\* compreende a identificação, gestão e mensuração dos riscos, incluindo a mensuração da necessidade de capital para fazer face a perdas em um cenário de crise severa. O plano de capital deve ser compatível com o planejamento estratégico da instituição.
+1\. O Icaap\* compreende a identificação, gestão e mensuração dos riscos, incluindo a mensuração da necessidade de capital para fazer face a perdas em um cenário de crise severa. O plano de capital deve ser compatível com o planejamento estratégico da instituição.
 
 \*Neste texto, o termo Icaap refere-se ao processo caso não esteja explicitado que se trata do relatório.
 
-As informações a serem apresentadas estão definidas no modelo de relatório que contém o resultado da autoavaliação. As tabelas previstas nos capítulos III e IV do modelo de relatório devem ser preenchidas no formato apresentado nesta Carta Circular e também disponibilizadas ao Banco Central do Brasil em arquivo eletrônico, na forma a ser por ele estabelecida. Para as demais informações, o formato é livre, desde que toda a informação aqui requerida seja apresentada. É fundamental que sejam feitas as devidas referências aos documentos internos da instituição que abordam cada tema.
+2\. As informações a serem apresentadas estão definidas no modelo de relatório que contém o resultado da autoavaliação. As tabelas previstas nos capítulos III e IV do modelo de relatório devem ser preenchidas no formato apresentado nesta Carta Circular e também disponibilizadas ao Banco Central do Brasil em arquivo eletrônico, na forma a ser por ele estabelecida. Para as demais informações, o formato é livre, desde que toda a informação aqui requerida seja apresentada. É fundamental que sejam feitas as devidas referências aos documentos internos da instituição que abordam cada tema.
 
 &lt;h1 align="center"> MODELO DE RELATÓRIO DE ICAAP &lt;/h1>
 
@@ -64,98 +64,98 @@ As informações a serem apresentadas estão definidas no modelo de relatório q
 
 ##### Seção I — Dados gerais da instituição
 
-Nome da instituição (o termo instituição denomina ou a instituição financeira isolada ou o conglomerado prudencial que esteja apresentando o relatório de Icaap);
+1\. Nome da instituição (o termo instituição denomina ou a instituição financeira isolada ou o conglomerado prudencial que esteja apresentando o relatório de Icaap);
 
-Nome do diretor responsável pelos processos e controles relativos à estrutura de gerenciamento de capital;
+2\. Nome do diretor responsável pelos processos e controles relativos à estrutura de gerenciamento de capital;
 
-Nome do diretor responsável pelo gerenciamento de riscos (CRO), conforme Art. 44. da Resolução nº 4.557, de 23 de fevereiro de 2017;
+3\. Nome do diretor responsável pelo gerenciamento de riscos (CRO), conforme Art. 44. da Resolução nº 4.557, de 23 de fevereiro de 2017;
 
-Departamento (ou área) responsável pela elaboração do documento e dados de contato;
+4\. Departamento (ou área) responsável pela elaboração do documento e dados de contato;
 
-Descrição da estrutura organizacional (organograma funcional) envolvida no Icaap;
+5\. Descrição da estrutura organizacional (organograma funcional) envolvida no Icaap;
 
-Nível de abrangência do Icaap: individual ou conglomerado prudencial, apresentando, se for o caso, a relação de todas as entidades (empresas e fundos de investimento) que integram o conglomerado abrangido no Icaap.
+6\. Nível de abrangência do Icaap: individual ou conglomerado prudencial, apresentando, se for o caso, a relação de todas as entidades (empresas e fundos de investimento) que integram o conglomerado abrangido no Icaap.
 
 ##### Seção II — Estratégia
 
-Breve descrição da estratégia corporativa.
+1\. Breve descrição da estratégia corporativa.
 
 ##### Seção III — Perfil de risco da instituição
 
-Breve descrição do apetite a riscos da instituição e de suas métricas e limites, analisando a sua relação com as estratégias estabelecidas pela alta administração.  
+1\. Breve descrição do apetite a riscos da instituição e de suas métricas e limites, analisando a sua relação com as estratégias estabelecidas pela alta administração.  
 Apetite a riscos: refere-se ao nível de risco que a instituição se propõe a assumir, conforme descrito na RAS (Art. 5º da Resolução nº 4.557, de 23 de fevereiro de 2017). Anexar a Declaração de Apetite por Riscos (RAS) mais recente.
 
 ##### Seção IV — Riscos relevantes
 
-Devem ser considerados, no mínimo, os riscos citados no Art. 3º, incisos I e II, da Circular nº 3.846, de 13 de setembro de 2017. Para cada um deles:
+1\. Devem ser considerados, no mínimo, os riscos citados no Art. 3º, incisos I e II, da Circular nº 3.846, de 13 de setembro de 2017. Para cada um deles:
 
-Breve comentário sobre a exposição a cada um dos riscos relevantes, quantificando-os, ou avaliando o seu nível quando não for possível quantificá-los. Esclarecer se os níveis de risco são aceitáveis ou não, considerando o apetite a risco da instituição. Se não forem, explicar as medidas que estão sendo implementadas para reduzi-los.
+1\. Breve comentário sobre a exposição a cada um dos riscos relevantes, quantificando-os, ou avaliando o seu nível quando não for possível quantificá-los. Esclarecer se os níveis de risco são aceitáveis ou não, considerando o apetite a risco da instituição. Se não forem, explicar as medidas que estão sendo implementadas para reduzi-los.
 
-Breve comentário sobre a avaliação da adequação da governança interna e do gerenciamento, controle e monitoramento de riscos, apontando eventuais deficiências com as respectivas correções e/ou planos propostos para resolvê-las.
+1\. Breve comentário sobre a avaliação da adequação da governança interna e do gerenciamento, controle e monitoramento de riscos, apontando eventuais deficiências com as respectivas correções e/ou planos propostos para resolvê-las.
 
 ##### Seção V — Capital
 
-Breve análise sobre os resultados quantitativos da necessidade de capital mensurada pela instituição, discriminados por categorias de risco e considerados os efeitos de diversificação (caso existam). Deve-se apresentar uma breve comparação dos resultados atuais frente às necessidades de capital mensuradas no Relatório de Icaap anterior.  
+1\. Breve análise sobre os resultados quantitativos da necessidade de capital mensurada pela instituição, discriminados por categorias de risco e considerados os efeitos de diversificação (caso existam). Deve-se apresentar uma breve comparação dos resultados atuais frente às necessidades de capital mensuradas no Relatório de Icaap anterior.  
 Caso a instituição calcule e incorpore algum efeito de diversificação, deve haver conservadorismo na mensuração.
 
-Breve análise comparativa entre os resultados quantitativos da necessidade de capital com o capital efetivamente mantido pela instituição, considerados o Capital Principal, Nível I (Principal + Complementar) e Patrimônio de Referência (Nível I + Nível II).
+2\. Breve análise comparativa entre os resultados quantitativos da necessidade de capital com o capital efetivamente mantido pela instituição, considerados o Capital Principal, Nível I (Principal + Complementar) e Patrimônio de Referência (Nível I + Nível II).
 
 ##### Seção VI — Planejamento de Capital
 
-Breve análise sobre o plano de capital, considerando a política de distribuição de dividendos e de capitalização, para um horizonte de três anos e alinhado aos objetivos estratégicos da instituição.
+1\. Breve análise sobre o plano de capital, considerando a política de distribuição de dividendos e de capitalização, para um horizonte de três anos e alinhado aos objetivos estratégicos da instituição.
 
-Breve comentário sobre o plano de contingências voltado para o capital.
+2\. Breve comentário sobre o plano de contingências voltado para o capital.
 
 ##### Seção VII — Conclusões e planos de ação
 
-Resumo das principais conclusões obtidas sobre a autoavaliação da adequação do capital e sobre a adequação da governança interna da instituição envolvida no Icaap.  
+1\. Resumo das principais conclusões obtidas sobre a autoavaliação da adequação do capital e sobre a adequação da governança interna da instituição envolvida no Icaap.  
 Caso tenham sido identificadas deficiências ou inadequações, realizar os apontamentos, indicando correções e/ou planos propostos para saná-las.
 
 ##### Seção VIII — Considerações gerais
 
-Resumo das principais dificuldades enfrentadas no Icaap, desafios e outras considerações relevantes.
+1\. Resumo das principais dificuldades enfrentadas no Icaap, desafios e outras considerações relevantes.
 
-Descrição das principais alterações no processo de gestão de riscos e capital nos últimos 12 meses.
+2\. Descrição das principais alterações no processo de gestão de riscos e capital nos últimos 12 meses.
 
 #### CAPÍTULO II — GOVERNANÇA DO ICAAP
 
 ##### Seção I — Disposições Gerais
 
-Descrição das atribuições e evidenciação de comprometimento do Conselho de Administração (quando houver) e da Alta Administração (representada pelos principais dirigentes da instituição ou principais tomadores de decisão: presidente, vice-presidentes e diretores executivos) em relação à avaliação da adequação de capital frente aos riscos aos quais a instituição está exposta.
+1\. Descrição das atribuições e evidenciação de comprometimento do Conselho de Administração (quando houver) e da Alta Administração (representada pelos principais dirigentes da instituição ou principais tomadores de decisão: presidente, vice-presidentes e diretores executivos) em relação à avaliação da adequação de capital frente aos riscos aos quais a instituição está exposta.
 
-Identificação dos mecanismos gerais utilizados pela instituição para assegurar a aderência de seus processos aos princípios de governança interna envolvidos na condução do Icaap.
+2\. Identificação dos mecanismos gerais utilizados pela instituição para assegurar a aderência de seus processos aos princípios de governança interna envolvidos na condução do Icaap.
 
-Descrição do fluxo interno das informações relativas ao Icaap, incluindo os tipos de relatórios gerenciais reportados à Alta Administração e ao Conselho de Administração (quando houver).
+3\. Descrição do fluxo interno das informações relativas ao Icaap, incluindo os tipos de relatórios gerenciais reportados à Alta Administração e ao Conselho de Administração (quando houver).
 
 #### CAPÍTULO III — ESTRATÉGIA CORPORATIVA
 
 ##### Seção I — Disposições Gerais
 
-Descrição da estratégia corporativa, demonstrando como a instituição será capaz de gerar resultados que garantam a sustentabilidade do capital, sempre respeitando o apetite para riscos declarado, e atentando para novos riscos que possam surgir a partir dela. Destaque-se que a demonstração deve ser compatível com o orçamento da instituição. Devem ser destacadas metas de resultados e de índices de capital.
+1\. Descrição da estratégia corporativa, demonstrando como a instituição será capaz de gerar resultados que garantam a sustentabilidade do capital, sempre respeitando o apetite para riscos declarado, e atentando para novos riscos que possam surgir a partir dela. Destaque-se que a demonstração deve ser compatível com o orçamento da instituição. Devem ser destacadas metas de resultados e de índices de capital.
 
-Apresentação dos seguintes elementos:
+2\. Apresentação dos seguintes elementos:
 
-Análise Estratégica
+2\. Análise Estratégica
 
-fatos relevantes (positivos/negativos);
+1\. fatos relevantes (positivos/negativos);
 
-ameaças e oportunidades (cenário econômico, concorrencial e regulamentar);
+1\. ameaças e oportunidades (cenário econômico, concorrencial e regulamentar);
 
-Macrodirecionamento Estratégico
+2\. Macrodirecionamento Estratégico
 
-descrição da missão, visão, cultura e valores da instituição;
+1\. descrição da missão, visão, cultura e valores da instituição;
 
-Descrição do Modelo de Negócios
+2\. Descrição do Modelo de Negócios
 
-linhas de negócio visadas pela instituição e produtos destinados a cada uma delas;
+1\. linhas de negócio visadas pela instituição e produtos destinados a cada uma delas;
 
-metas de crescimento e de participação no mercado;
+1\. metas de crescimento e de participação no mercado;
 
-fatores críticos de sucesso e vantagens competitivas nas principais linhas de negócio visadas pela instituição;
+1\. fatores críticos de sucesso e vantagens competitivas nas principais linhas de negócio visadas pela instituição;
 
-iniciativas estratégicas mais relevantes adotadas para a manutenção ou obtenção de vantagens competitivas nas principais linhas de negócio visadas pela instituição;
+1\. iniciativas estratégicas mais relevantes adotadas para a manutenção ou obtenção de vantagens competitivas nas principais linhas de negócio visadas pela instituição;
 
-apresentação das informações solicitadas sobre projeções de ativos/passivos/PL, receitas/despesas e indicadores macroeconômicos, de acordo com as Tabelas 1a, 1b, 1c e 2:
+1\. apresentação das informações solicitadas sobre projeções de ativos/passivos/PL, receitas/despesas e indicadores macroeconômicos, de acordo com as Tabelas 1a, 1b, 1c e 2:
 
 Tabela 1a – Balanço – Cenário de Normalidade – (Valores em Reais)
 
@@ -173,15 +173,15 @@ Tabela 2 – Indicadores Macroeconômicos em Cenário de Normalidade
 
 <table> 	<tbody> 		<tr> 			<td> 				<p> 					 <strong>Variáveis</strong></p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td colspan="3"> 				<p> 					Horizonte de Projeção (anos)</p> 			</td> 		</tr> 		<tr> 			<td> 				 </td> 			<td> 				<p> 					<strong>Dezembro do ano Base</strong></p> 			</td> 			<td> 				<p> 					<strong>Ano1</strong></p> 			</td> 			<td> 				<p> 					<strong>Ano2</strong></p> 			</td> 			<td> 				<p> 					<strong>Ano3</strong></p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Produto Interno Bruto (% a.a.)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Taxa Selic (% a.a.)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					IPCA livre (% acumulado no ano)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Taxa de Câmbio Real/Dólar</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Ibovespa</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Crédito Doméstico (R$ milhões)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Desemprego (%)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					EMBI+ (p.b.)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Índice CRB (commodities)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					PIB dos Estados Unidos (% a.a.)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Taxa de Juros das <em>Treasuries</em> de 10 anos (%)</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					VIX</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 	</tbody> </table>
 
-Descrição do processo de elaboração do orçamento.
+3\. Descrição do processo de elaboração do orçamento.
 
-Apresentação da lista dos documentos internos que embasam os itens anteriores e respectivas datas de atualização.
+4\. Apresentação da lista dos documentos internos que embasam os itens anteriores e respectivas datas de atualização.
 
 #### CAPÍTULO IV — GESTÃO E MENSURAÇÃO DE RISCOS
 
 ##### Seção I — Riscos x Capital
 
-Apresentação das informações solicitadas de acordo com a Tabela 3:
+1\. Apresentação das informações solicitadas de acordo com a Tabela 3:
 
 Tabela 3 – Riscos x Capital– (Valores em Reais)
 
@@ -191,18 +191,18 @@ Tabela 3 – Riscos x Capital– (Valores em Reais)
 
 ##### Seção II — Governança de Risco
 
-Descrição do apetite a riscos da instituição, alinhado aos seus objetivos estratégicos.  
+1\. Descrição do apetite a riscos da instituição, alinhado aos seus objetivos estratégicos.  
 Apresentação da sua relação com o plano de capital e com os exercícios de teste de estresse previstos na Seção II do Capítulo III da Resolução 4.557, de 23 de fevereiro de 2017. Descrição das métricas utilizadas para o monitoramento do apetite a riscos.
 
-Descrição do processo de definição da política de riscos na instituição.
+2\. Descrição do processo de definição da política de riscos na instituição.
 
-Descrição da estrutura corporativa de gestão de riscos e de suas principais atividades, funções e responsabilidades, com foco nos processos e sistemas utilizados na identificação e avaliação agregada dos riscos incorridos pela instituição.
+3\. Descrição da estrutura corporativa de gestão de riscos e de suas principais atividades, funções e responsabilidades, com foco nos processos e sistemas utilizados na identificação e avaliação agregada dos riscos incorridos pela instituição.
 
-Descrição da forma de disseminação das políticas de risco da instituição.
+4\. Descrição da forma de disseminação das políticas de risco da instituição.
 
-Descrição sucinta do processo de coleta e de consolidação das informações sobre riscos, inclusive sobre o processo de avaliação, validação e aprovação dos relatórios antes de sua apresentação à Alta Administração.
+5\. Descrição sucinta do processo de coleta e de consolidação das informações sobre riscos, inclusive sobre o processo de avaliação, validação e aprovação dos relatórios antes de sua apresentação à Alta Administração.
 
-Descrição da estrutura e dos procedimentos para identificação e monitoramento dos riscos idiossincráticos e os oriundos das empresas participadas não integrantes do Conglomerado Prudencial.
+6\. Descrição da estrutura e dos procedimentos para identificação e monitoramento dos riscos idiossincráticos e os oriundos das empresas participadas não integrantes do Conglomerado Prudencial.
 
 ##### Seção III — Riscos relevantes
 
@@ -222,43 +222,43 @@ f) Principais premissas e limitações dos modelos e dos dados disponíveis para
 
 g) autoavaliação sobre a adequação das metodologias utilizadas para quantificação dos riscos, considerando o perfil da instituição e identificando eventuais necessidades de melhorias.
 
-Descrição e autoavaliação dos Riscos de Pilar 1:
+1\. Descrição e autoavaliação dos Riscos de Pilar 1:
 
-risco de crédito (Art. 6º, inciso I, Resolução 4.557/2017);
+1\. risco de crédito (Art. 6º, inciso I, Resolução 4.557/2017);
 
-risco de mercado (Art. 6º, inciso II, Resolução 4.557/2017);
+1\. risco de mercado (Art. 6º, inciso II, Resolução 4.557/2017);
 
-risco operacional (Art. 6º, inciso IV, Resolução 4.557/2017);
+1\. risco operacional (Art. 6º, inciso IV, Resolução 4.557/2017);
 
 Além dos itens a) a g) descritos na introdução desta seção, incluir o seguinte item para este risco:
 
-apresentar resumo do histórico de perdas operacionais, segregadas por tipos de eventos, destacando as maiores perdas.\*
+h. apresentar resumo do histórico de perdas operacionais, segregadas por tipos de eventos, destacando as maiores perdas.\*
 
 \* A gestão de risco operacional, o sistema de controles internos e os efeitos da função de conformidade poderão constar de anexos ao Icaap, constituídos dos relatórios previstos respectivamente nas Resoluções 4.557/2017, 2.554/1998 e 4.595/2017.
 
-Descrição e autoavaliação dos Riscos de Pilar 1 que não tenham sido completamente cobertos na mensuração de capital do Pilar 1, tais como:
+2\. Descrição e autoavaliação dos Riscos de Pilar 1 que não tenham sido completamente cobertos na mensuração de capital do Pilar 1, tais como:
 
-riscos residuais decorrentes de técnicas de mitigação de risco de crédito;
+2\. riscos residuais decorrentes de técnicas de mitigação de risco de crédito;
 
-riscos residuais decorrentes de securitização de ativos ou de produtos complexos de derivativos;
+2\. riscos residuais decorrentes de securitização de ativos ou de produtos complexos de derivativos;
 
-riscos de fronteira entre operacional e crédito, tais como fraude em crédito;
+2\. riscos de fronteira entre operacional e crédito, tais como fraude em crédito;
 
-outros riscos residuais.
+2\. outros riscos residuais.
 
-Descrição e autoavaliação dos demais riscos, como:
+3\. Descrição e autoavaliação dos demais riscos, como:
 
-risco de taxa de juros na carteira bancária - IRRBB (Art. 6º, inciso III, Resolução 4.557/2017);
+3\. risco de taxa de juros na carteira bancária - IRRBB (Art. 6º, inciso III, Resolução 4.557/2017);
 
 Além dos itens a) a g) descritos na introdução desta seção, incluir os seguintes itens para este risco:
 
-descrição dos principais determinantes do IRRBB, incluindo o descasamento entre ativos e passivos, em relação a prazos, taxas, indexadores e moedas;
+h. descrição dos principais determinantes do IRRBB, incluindo o descasamento entre ativos e passivos, em relação a prazos, taxas, indexadores e moedas;
 
-premissas utilizadas na modelagem de opcionalidades embutidas, mudanças na estrutura temporal dos fluxos de caixa de depósitos sem vencimento contratual definido e agregação de moedas;
+i. premissas utilizadas na modelagem de opcionalidades embutidas, mudanças na estrutura temporal dos fluxos de caixa de depósitos sem vencimento contratual definido e agregação de moedas;
 
-o resultado e a descrição da mensuração do IRRBB na abordagem de resultado de intermediação financeira (ΔNII e *earnings at risk*, por exemplo) e na abordagem de valor econômico (ΔEVE, por exemplo);
+j. o resultado e a descrição da mensuração do IRRBB na abordagem de resultado de intermediação financeira (ΔNII e *earnings at risk*, por exemplo) e na abordagem de valor econômico (ΔEVE, por exemplo);
 
-o resultado e a descrição da mensuração de perdas e ganhos embutidos (*embedded gains & losses*) dos instrumentos da carteira bancária sensíveis a variações das taxas de juros e que não são marcados a mercado.
+k. o resultado e a descrição da mensuração de perdas e ganhos embutidos (*embedded gains & losses*) dos instrumentos da carteira bancária sensíveis a variações das taxas de juros e que não são marcados a mercado.
 
 Apresentação das informações solicitadas de acordo com a tabela 4:
 
@@ -266,67 +266,67 @@ Tabela 4 – Informações sobre o IRRBB – (Valores em Reais)
 
 <table> 	<tbody> 		<tr> 			<td> 				<p> 					<strong>Mensuração do IRRBB </strong></p> 			</td> 			<td> 				<p> 					<strong>Valor em Reais na Data Base do Relatório</strong></p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Mensuração do IRRBB na abordagem de resultado de intermediação financeira</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Mensuração do IRRBB na abordagem de valor econômico</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 		<tr> 			<td> 				<p> 					Mensuração de perdas e ganhos embutidos</p> 			</td> 			<td> 				<p> 					 </p> 			</td> 		</tr> 	</tbody> </table>
 
-risco de crédito da contraparte (Art. 21, § 3º, Inciso I, da Resolução 4.557/2017);
+3\. risco de crédito da contraparte (Art. 21, § 3º, Inciso I, da Resolução 4.557/2017);
 
-risco de concentração de crédito (Art. 21, § 3º, Inciso VI, da Resolução 4.557/2017), atentando para os seguintes pontos:
+3\. risco de concentração de crédito (Art. 21, § 3º, Inciso VI, da Resolução 4.557/2017), atentando para os seguintes pontos:
 
-devem ser consideradas, no mínimo, a concentração por nome, setor econômico e tipo de mitigador de risco;
+i. devem ser consideradas, no mínimo, a concentração por nome, setor econômico e tipo de mitigador de risco;
 
-o capital para risco de concentração deve ser quantificado; a simples mitigação do risco por meio de estrutura de limites ou monitoramento de indicadores, como o Índice Herfindahl- Hirschman (IHH) não é suficiente;
+ii. o capital para risco de concentração deve ser quantificado; a simples mitigação do risco por meio de estrutura de limites ou monitoramento de indicadores, como o Índice Herfindahl- Hirschman (IHH) não é suficiente;
 
-caso o risco de concentração seja totalmente capturado pelo modelo de capital econômico para risco de crédito, deve ser apresentada justificativa teórica sobre o tratamento dado pelo modelo.
+iii. caso o risco de concentração seja totalmente capturado pelo modelo de capital econômico para risco de crédito, deve ser apresentada justificativa teórica sobre o tratamento dado pelo modelo.
 
-Além disso, na Tabela 3 devem ser informados o valor consolidado, as estimativas das contribuições do risco de crédito sem risco de concentração e do risco de concentração.
+iv. Além disso, na Tabela 3 devem ser informados o valor consolidado, as estimativas das contribuições do risco de crédito sem risco de concentração e do risco de concentração.
 
-risco de liquidez (Art. 6º, inciso V, Resolução 4.557/2017)
+3\. risco de liquidez (Art. 6º, inciso V, Resolução 4.557/2017)
 
 Além dos itens a) a g) descritos na introdução desta seção, incluir o seguinte item para este risco:
 
-descrever sucintamente o processo de gestão do descasamento estrutural de liquidez da instituição.
+h. descrever sucintamente o processo de gestão do descasamento estrutural de liquidez da instituição.
 
-risco de estratégia;
+3\. risco de estratégia;
 
-risco de reputação;
+3\. risco de reputação;
 
-risco de contágio
+3\. risco de contágio
 
 Observar que o gerenciamento de riscos do conglomerado prudencial deve considerar, no mínimo:
 
-os riscos associados às demais entidades controladas por seus integrantes ou das quais estes participem (Art. 53, Resolução 4.557/2017);
+i. os riscos associados às demais entidades controladas por seus integrantes ou das quais estes participem (Art. 53, Resolução 4.557/2017);
 
-o risco de a instituição vir a prestar suporte financeiro a entidade financeira ou não-financeira que não integre seu conglomerado - *step-in risk* (Art. 15, inciso V, Resolução 4.557/2017);
+ii. o risco de a instituição vir a prestar suporte financeiro a entidade financeira ou não-financeira que não integre seu conglomerado - *step-in risk* (Art. 15, inciso V, Resolução 4.557/2017);
 
-risco de fundos de pensão
+3\. risco de fundos de pensão
 
 Além dos itens a) a g) descritos na introdução desta seção, incluir os seguintes itens para este risco:
 
-no mínimo relacionar os planos de benefícios definidos patrocinados pela instituição, situação de déficit/superávit por plano e premissas utilizadas na mensuração, características gerais do plano, valor do passivo atuarial e características associadas (tábua de mortalidade aplicada, taxa de desconto), valor do ativo atuarial e perfil dos investimentos do plano, apuração do valor do capital (econômico) necessário para cobertura dos riscos decorrentes dos eventuais descasamentos entre ativos e passivos atuariais;
+h. no mínimo relacionar os planos de benefícios definidos patrocinados pela instituição, situação de déficit/superávit por plano e premissas utilizadas na mensuração, características gerais do plano, valor do passivo atuarial e características associadas (tábua de mortalidade aplicada, taxa de desconto), valor do ativo atuarial e perfil dos investimentos do plano, apuração do valor do capital (econômico) necessário para cobertura dos riscos decorrentes dos eventuais descasamentos entre ativos e passivos atuariais;
 
-risco de seguros, previdência e capitalização
+3\. risco de seguros, previdência e capitalização
 
 Além dos itens a) a g) descritos na introdução desta seção, incluir o seguinte item para este risco:
 
-no mínimo descrever os riscos materiais associados, como esses riscos são tratados e considerar eventuais impactos no capital da instituição; reportar o capital requerido pela Susep;
+h. no mínimo descrever os riscos materiais associados, como esses riscos são tratados e considerar eventuais impactos no capital da instituição; reportar o capital requerido pela Susep;
 
-outros riscos relevantes.
+3\. outros riscos relevantes.
 
 ##### Seção IV — Agregação de riscos
 
-Descrição das metodologias e das hipóteses assumidas para a realização de ajustes relativos à agregação de riscos. Detalhar os efeitos de diversificação considerados e outros ajustes (inclusive de ativos e/ou empresas não cobertos no Icaap), quando existirem.
+1\. Descrição das metodologias e das hipóteses assumidas para a realização de ajustes relativos à agregação de riscos. Detalhar os efeitos de diversificação considerados e outros ajustes (inclusive de ativos e/ou empresas não cobertos no Icaap), quando existirem.
 
 ##### Seção V — Testes de estresse
 
-Descrição das metodologias dos testes de estresse, especificando as premissas consideradas. Os testes de estresse devem ser realizados para cenários adversos, considerando os riscos específicos da instituição, incluindo os riscos de crédito, de concentração de crédito, de mercado, de variação das taxas de juros para os instrumentos classificados na carteira bancária (IRRBB), operacional, liquidez e demais riscos relevantes.
+1\. Descrição das metodologias dos testes de estresse, especificando as premissas consideradas. Os testes de estresse devem ser realizados para cenários adversos, considerando os riscos específicos da instituição, incluindo os riscos de crédito, de concentração de crédito, de mercado, de variação das taxas de juros para os instrumentos classificados na carteira bancária (IRRBB), operacional, liquidez e demais riscos relevantes.
 
-Apresentação do arcabouço metodológico, a governança e a documentação (na forma de anexos referenciados no relatório).
+2\. Apresentação do arcabouço metodológico, a governança e a documentação (na forma de anexos referenciados no relatório).
 
-Descrição do processo de elaboração dos cenários de estresse, incluindo os cenários do teste de estresse integrado previsto no art. 14 da Resolução 4.557, de 2017. Apresentar a definição de cada cenário adverso e do cenário base, em termos qualitativos e quantitativos. Não se admite que os cenários de estresse propostos pela instituição se constituam em replicações de cenários construídos externamente à instituição, nem mesmo de cenários formulados pelo Banco Central do Brasil. A reflexão e o debate inerentes ao processo de construção dos cenários de estresse e de identificação dos riscos que lhes são subjacentes são elementos fundamentais do exercício de teste de estresse integrado.
+3\. Descrição do processo de elaboração dos cenários de estresse, incluindo os cenários do teste de estresse integrado previsto no art. 14 da Resolução 4.557, de 2017. Apresentar a definição de cada cenário adverso e do cenário base, em termos qualitativos e quantitativos. Não se admite que os cenários de estresse propostos pela instituição se constituam em replicações de cenários construídos externamente à instituição, nem mesmo de cenários formulados pelo Banco Central do Brasil. A reflexão e o debate inerentes ao processo de construção dos cenários de estresse e de identificação dos riscos que lhes são subjacentes são elementos fundamentais do exercício de teste de estresse integrado.
 
-Apresentação dos resultados dos exercícios, segundo os cenários considerados pela instituição, bem como o cenário fornecido pelo BCB conforme previsto no Inciso II do Artigo 19 da Resolução 4.557, de 2017.
+4\. Apresentação dos resultados dos exercícios, segundo os cenários considerados pela instituição, bem como o cenário fornecido pelo BCB conforme previsto no Inciso II do Artigo 19 da Resolução 4.557, de 2017.
 
-Apresentação dos usos e aplicações da ferramenta de teste de estresse no arcabouço de gestão de risco da instituição.
+5\. Apresentação dos usos e aplicações da ferramenta de teste de estresse no arcabouço de gestão de risco da instituição.
 
-Apresentação das informações solicitadas de acordo com as tabelas 5a, 5b, 5c e 6 a seguir:
+6\. Apresentação das informações solicitadas de acordo com as tabelas 5a, 5b, 5c e 6 a seguir:
 
 Tabela 5a – Balanço – Cenário de estresse (Valores em Reais)
 
@@ -352,77 +352,77 @@ Tabela 6 – Indicadores Macroeconômicos em Cenário de Estresse\*
 
 ##### Seção VI — Risco Socioambiental
 
-Descrição do tratamento do risco socioambiental, incluindo descrição da estrutura de governança, bem como políticas e procedimentos de gestão do risco nas atividades e operações da instituição
+1\. Descrição do tratamento do risco socioambiental, incluindo descrição da estrutura de governança, bem como políticas e procedimentos de gestão do risco nas atividades e operações da instituição
 
-Explicação sobre como o risco decorrente da exposição a danos socioambientais gerados pelas atividades da instituição é considerado no processo de avaliação e de mensuração da necessidade de capital para os riscos identificados.
+2\. Explicação sobre como o risco decorrente da exposição a danos socioambientais gerados pelas atividades da instituição é considerado no processo de avaliação e de mensuração da necessidade de capital para os riscos identificados.
 
 ##### Seção VII — Considerando a gestão de riscos como um todo
 
-Apresentação de forma sucinta sobre a avaliação da infraestrutura tecnológica que suporta os processos de gestão de risco e de capital. Se houver, descrever os projetos relacionados ao tema em andamento, mencionando os principais benefícios esperados.
+1\. Apresentação de forma sucinta sobre a avaliação da infraestrutura tecnológica que suporta os processos de gestão de risco e de capital. Se houver, descrever os projetos relacionados ao tema em andamento, mencionando os principais benefícios esperados.
 
-Descrição dos objetivos e das informações contidas nos principais relatórios produzidos para a Alta Administração que auxiliem no processo da gestão corporativa de riscos.
+2\. Descrição dos objetivos e das informações contidas nos principais relatórios produzidos para a Alta Administração que auxiliem no processo da gestão corporativa de riscos.
 
-Descrição dos processos estabelecidos pela diretoria de riscos e/ou pela unidade de gestão corporativa de riscos para monitorar a eficácia do gerenciamento corporativo de riscos.
+3\. Descrição dos processos estabelecidos pela diretoria de riscos e/ou pela unidade de gestão corporativa de riscos para monitorar a eficácia do gerenciamento corporativo de riscos.
 
-Apresentação da autoavaliação geral da adequação do gerenciamento de riscos da instituição. Caso tenham sido identificadas deficiências, realizar os apontamentos, indicando correções e/ou planos propostos para saná-las.
+4\. Apresentação da autoavaliação geral da adequação do gerenciamento de riscos da instituição. Caso tenham sido identificadas deficiências, realizar os apontamentos, indicando correções e/ou planos propostos para saná-las.
 
 ##### Seção VIII — Validação
 
-Apresentação da documentação referente ao processo de validação e aprovação pela diretoria da instituição e pelo conselho de administração, se houver. O processo de validação deve ser independente do desenvolvimento do Icaap e deve avaliar os itens descritos nos incisos I a VI do art. 4º da Circular 3.846, de 13 de setembro de 2017.
+1\. Apresentação da documentação referente ao processo de validação e aprovação pela diretoria da instituição e pelo conselho de administração, se houver. O processo de validação deve ser independente do desenvolvimento do Icaap e deve avaliar os itens descritos nos incisos I a VI do art. 4º da Circular 3.846, de 13 de setembro de 2017.
 
 #### CAPÍTULO V — PLANEJAMENTO DE CAPITAL
 
 ##### Seção I — Plano de Capital
 
-Descrição do plano de capital, alinhado ao planejamento estratégico da instituição, considerando, entre outros, os seguintes aspectos:
+1\. Descrição do plano de capital, alinhado ao planejamento estratégico da instituição, considerando, entre outros, os seguintes aspectos:
 
-política de distribuição futura de dividendos e de pagamento de juros sobre o capital próprio;
+1\. política de distribuição futura de dividendos e de pagamento de juros sobre o capital próprio;
 
-principais fontes de capital da instituição, esclarecendo, para cada uma delas, a participação proporcional e as possibilidades de expansão;
+1\. principais fontes de capital da instituição, esclarecendo, para cada uma delas, a participação proporcional e as possibilidades de expansão;
 
-avaliação prospectiva dos requerimentos de capital, discriminando cada tipo de risco, os diferentes *buffers* regulatórios e eventuais aplicações de requerimentos adicionais de capital pelo Supervisor.
+1\. avaliação prospectiva dos requerimentos de capital, discriminando cada tipo de risco, os diferentes *buffers* regulatórios e eventuais aplicações de requerimentos adicionais de capital pelo Supervisor.
 
-Descrição do plano de contingência para o caso em que as fontes de capital previstas no plano de capital se revelem inviáveis ou insuficientes, ou para a ocorrência de fatos não previstos no plano de capital.
+2\. Descrição do plano de contingência para o caso em que as fontes de capital previstas no plano de capital se revelem inviáveis ou insuficientes, ou para a ocorrência de fatos não previstos no plano de capital.
 
-Apresentação das projeções de capital requerido e disponível, nos cenários base e de estresse, tal como estipulado na seção sobre Teste de Estresse.
+3\. Apresentação das projeções de capital requerido e disponível, nos cenários base e de estresse, tal como estipulado na seção sobre Teste de Estresse.
 
-Descrição dos processos de acompanhamento e de revisão do plano de capital.
+4\. Descrição dos processos de acompanhamento e de revisão do plano de capital.
 
-Apresentação da autoavaliação geral do gerenciamento de capital, do plano de capital e do plano de contingências, considerando, dentre outros aspectos:
+5\. Apresentação da autoavaliação geral do gerenciamento de capital, do plano de capital e do plano de contingências, considerando, dentre outros aspectos:
 
-comparação, em relação ao exercício anterior, entre o Patrimônio de Referência estimado e o Patrimônio de Referência efetivo, comentando as principais razões para as diferenças detectadas.
+5\. comparação, em relação ao exercício anterior, entre o Patrimônio de Referência estimado e o Patrimônio de Referência efetivo, comentando as principais razões para as diferenças detectadas.
 
-comparação entre os indicadores de capital projetados no relatório de Icaap anterior com o realizado e descrição das principais fontes de diferenças.
+5\. comparação entre os indicadores de capital projetados no relatório de Icaap anterior com o realizado e descrição das principais fontes de diferenças.
 
-comparação entre o aumento de capital planejado (de acordo com o relatório anterior, se for o caso) e o efetivamente ocorrido, explicitando a justificativa da não ocorrência, se for o caso.
+5\. comparação entre o aumento de capital planejado (de acordo com o relatório anterior, se for o caso) e o efetivamente ocorrido, explicitando a justificativa da não ocorrência, se for o caso.
 
-Apresentação da lista dos documentos internos que embasam os itens anteriores e suas respectivas datas de atualização.
+6\. Apresentação da lista dos documentos internos que embasam os itens anteriores e suas respectivas datas de atualização.
 
 #### CAPÍTULO VI — AUDITORIA INTERNA
 
 ##### Seção I — Disposições gerais
 
-Descrição do escopo de atuação da auditoria interna, em relação a:
+1\. Descrição do escopo de atuação da auditoria interna, em relação a:
 
-avaliação dos riscos e de seus controles internos;
+1\. avaliação dos riscos e de seus controles internos;
 
-verificação da utilização efetiva e adequada das ferramentas de gestão de risco (teste de uso);
+1\. verificação da utilização efetiva e adequada das ferramentas de gestão de risco (teste de uso);
 
-metodologias utilizadas para a gestão dos riscos;
+1\. metodologias utilizadas para a gestão dos riscos;
 
-cumprimento das normas internas e regulamentares;
+1\. cumprimento das normas internas e regulamentares;
 
-adequação e avaliação dos sistemas e da integridade das bases de dados;
+1\. adequação e avaliação dos sistemas e da integridade das bases de dados;
 
-periodicidade dos trabalhos;
+1\. periodicidade dos trabalhos;
 
-estrutura de reporte.
+1\. estrutura de reporte.
 
 Caso algumas das funções mencionadas anteriormente estejam designadas a outra área, indicar a área responsável.
 
-Apresentação resumida das principais conclusões e apontamentos relativos à revisão da gestão dos riscos e à revisão do processo de verificação da adequação de capital (Icaap), assim como das medidas corretivas propostas (quando houver).
+2\. Apresentação resumida das principais conclusões e apontamentos relativos à revisão da gestão dos riscos e à revisão do processo de verificação da adequação de capital (Icaap), assim como das medidas corretivas propostas (quando houver).
 
-Apresentação da autoavaliação geral sobre a adequação da função da auditoria interna e/ou das demais áreas envolvidas. Caso tenham sido identificadas deficiências, realizar os apontamentos, indicando correções e/ou planos propostos para saná-las.
+3\. Apresentação da autoavaliação geral sobre a adequação da função da auditoria interna e/ou das demais áreas envolvidas. Caso tenham sido identificadas deficiências, realizar os apontamentos, indicando correções e/ou planos propostos para saná-las.
 
 #### CAPÍTULO VII — PLANOS DE AÇÃO
 
