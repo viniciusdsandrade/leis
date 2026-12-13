@@ -241,6 +241,12 @@ def corpo_regenerado(meta, bruto):
             _EDICAO_DOM[pdf] = dom.Edicao(pdf)
         motivo, corpo, _pagina, _quadro = dom.avaliar(_EDICAO_DOM[pdf], {"numero": meta["numero"], "data": meta["data"]}, info)
         return corpo, motivo
+    if "recortado da página do Diário Oficial do Município" in (meta.get("versao_texto") or ""):
+        import baixar_bibjuri_campinas as bibjuri
+        import baixar_dom_campinas as dom
+        info = next(i for i in bibjuri.TIPOS.values() if i["tipo"] == meta["tipo"])
+        motivo, corpo, _pagina, _quadro = dom.avaliar_anexo(dom.Edicao(fonte_em_cache(meta)), {"numero": meta["numero"], "data": meta["data"]}, info)
+        return corpo, motivo
     if "bibjuri.campinas.sp.gov.br" in meta["fonte_texto"]:
         import baixar_bibjuri_campinas as bibjuri
         from comum import decodificar
